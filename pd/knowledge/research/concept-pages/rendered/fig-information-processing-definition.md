@@ -5,7 +5,7 @@
 - クラス：「情報処理」
 - 性質（属性）：「受けるもの」「すること」「信号の例」「別の呼び名」
 - つながり（関連）：「信号」「情報処理のデザインパターン」
-- 制約：「情報の量を、意味の量と読まない」「二つを、切り離して読まない」「二つは大まかな枠で、収まらない所が出る」
+- 制約：「二つを、切り離して読まない」「二つは大まかな枠で、収まらない所が出る」「情報の量を、意味の量と読まない」
 - 下位の組（主に見る面）：「記号情報処理」「感情処理」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
@@ -84,9 +84,9 @@
 <text class="uml-link__name" x="735.0" y="517" font-size="17" text-anchor="middle" fill="#0f172a">感情処理</text>
 </a>
 <rect x="20" y="572" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="606" font-size="17" text-anchor="start" fill="#0f172a">{情報の量を、意味の量と読まない}</text>
-<text x="36" y="638" font-size="17" text-anchor="start" fill="#0f172a">{二つを、切り離して読まない}</text>
-<text x="36" y="670" font-size="17" text-anchor="start" fill="#0f172a">{二つは大まかな枠で、収まらない所が出る}</text>
+<text x="36" y="606" font-size="17" text-anchor="start" fill="#0f172a">{二つを、切り離して読まない}</text>
+<text x="36" y="638" font-size="17" text-anchor="start" fill="#0f172a">{二つは大まかな枠で、収まらない所が出る}</text>
+<text x="36" y="670" font-size="17" text-anchor="start" fill="#0f172a">{情報の量を、意味の量と読まない}</text>
 <polyline points="900.0,392 1192,392 1192,632.0 1180,632.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>情報処理を一つのクラスとして見る（ページの印から描いた図）</figcaption>

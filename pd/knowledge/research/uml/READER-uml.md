@@ -4,7 +4,7 @@
 <p>このページは、pjdhiro の依頼で Claude が仕様を調べ、OMG が仕様を出している UML という、システムを図に描くための言語を解説しています。</p>
 <p>問い：UML とは、何を決める、どんな言語なのでしょうか。</p>
 <p>今のところの答え：システムをモデルとして描くために、語と記号の組と、その意味と描き方を決めた言語です。</p>
-<p>骨格：言われ方と語の来歴から始め、切り出されたわけと陰に隠れる事柄を見て、一旦の定義を置き、五段階、このサイトの中で何を描くか、発達の段階へと進みます。</p>
+<p>骨格：一旦の定義を先に置き、言われ方と語の来歴、切り出されたわけと陰に隠れる事柄を見て、五段階、このサイトの中で何を描くか、発達の段階へと進みます。</p>
 </div>
 
 このサイトに UML の要素と印を当てた結果は、次のページにあります。
@@ -36,6 +36,13 @@
 🚧 工事中
 
 </details>
+
+## UML を、一旦どう定義するか
+
+<!--CP:definition-->
+<!--OPEN-->
+
+<div><p>このサイトでは、UML を、システムをモデルとして描くために、語・意味・記号を決めた共通の言語と一旦定義します。このサイトが借りるのは、その中の、論の概念を描くクラス図の要素と、サイトの組み立て（ファイルと使われ方）を描く要素と、標準の印です。</p></div>
 
 ## UML は、どう言われてきたか
 
@@ -80,14 +87,6 @@
 ### 標準の印
 
 <div><p>Standard Profile が前もって決めている印のうち、ファイルと関係に付くものです。</p><div class="tablefit ks-stack"><table><tr><th>印</th><th>付く語</th><th>定義（原文）</th><th>短く</th></tr><tr><td><code>«File»</code></td><td>Artifact</td><td>A physical file in the context of the system developed.（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a>）</td><td>作るシステムの中の、物理的なファイル</td></tr><tr><td><code>«Document»</code></td><td>Artifact</td><td>A human-readable file. Subclass of «File».（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a>）</td><td>人が読むファイル</td></tr><tr><td><code>«Script»</code></td><td>Artifact</td><td>A script file that can be interpreted by a computer system. Subclass of «File».（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a>）</td><td>計算機が解釈して動かすファイル</td></tr><tr><td><code>«Derive»</code></td><td>Abstraction</td><td>Specifies a derivation relationship among model elements that are usually, but not necessarily, of the same type. A derived dependency specifies that the client may be computed from the supplier. …（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a>）</td><td>相手から計算で作れる、という関係。ふつうは同じ型の要素どうしだが、そうでなくてもよい</td></tr><tr><td><code>«Refine»</code></td><td>Abstraction</td><td>Specifies a refinement relationship between model elements at different semantic levels, such as analysis and design. … The mapping may or may not be computable…（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a>）</td><td>違う意味の段で書いた要素どうしの関係。計算で作れるとは限らない</td></tr><tr><td><code>«Trace»</code></td><td>Abstraction</td><td>Specifies a trace relationship between model elements or sets of model elements that represent the same concept in different models. … it is rarely computable and is usually informal.（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a>）</td><td>同じ概念を別のモデルで表した関係。ふつうは形式ばらない。計算で作れることはまれ</td></tr></table></div><p>Usage に付く標準の印は、次の五つです（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a>）。</p><ul><li>«Call»：ある操作が、別の操作を呼ぶ。</li><li>«Send»：ある操作が、信号を送る。</li><li>«Create»：あるクラスが、別のクラスの実例を作る。</li><li>«Instantiate»：あるクラスの操作が、別のクラスの実例を作る。</li><li>«Responsibility»：ある要素が、ほかの要素との関係で負う約束や務め。</li></ul></div>
-
-
-## UML を、一旦どう定義するか
-
-<!--CP:definition-->
-<!--OPEN-->
-
-<div><p>このサイトでは、UML を、システムをモデルとして描くために、語・意味・記号を決めた共通の言語と一旦定義します。このサイトが借りるのは、その中の、論の概念を描くクラス図の要素と、サイトの組み立て（ファイルと使われ方）を描く要素と、標準の印です。</p></div>
 
 ## 創造の5段階にあてはめると
 

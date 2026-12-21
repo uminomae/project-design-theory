@@ -51,7 +51,7 @@
     <meta name="twitter:title" content="ナレッジタイプとは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-17">
-    <meta property="article:modified_time" content="2026-12-19">
+    <meta property="article:modified_time" content="2026-12-22">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -72,7 +72,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "ナレッジタイプ", "url": "https://uminomae.github.io/project-design-theory/reader/knowledge-type.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-17",
-          "dateModified": "2026-12-19",
+          "dateModified": "2026-12-22",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "ナレッジタイプ"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -96,14 +96,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-19<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-22<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/knowledge-type/READER-knowledge-type.md">GitHub の原稿</a><br>
                 注記：まだ部品の一部が工事中のページです。
             </div>
             <header class="reader-hero">
-                <h1>ナレッジタイプとは <span class="reader-version" data-reader-version="1.019" title="版。直すたびに 0.001 上がります">ver. 1.019</span></h1>
+                <h1>ナレッジタイプとは <span class="reader-version" data-reader-version="1.020" title="版。直すたびに 0.001 上がります">ver. 1.020</span></h1>
                 <p class="reader-subtitle">ページを、プログラムの部品にたとえて分けた種類</p>
             </header>
             <article class="reader-article prose-block">
@@ -111,7 +111,7 @@
 <p>このページは、pjdhiro の見方を Claude が出典と照らしてまとめ、このサイトが立てたナレッジタイプという語を解説しています。</p>
 <p>問い：ナレッジタイプとは、ページの何を、どう分けた種類なのでしょうか。</p>
 <p>今のところの答え：ページをプログラムの部品にたとえ、サイトのどの部分かと、その中で何をするかの二つの層で付けた種類で、手順があるかを大事な目にします。</p>
-<p>骨格：これまでの言われ方と語の来歴から始め、切り出された訳、陰に隠れる事柄、隣の見方との違い、一旦の定義、五段階、サイトの中での意味、発達の段階、事実とたとえの境へと進みます。</p>
+<p>骨格：一旦の定義を先に置き、言われ方と語の来歴、切り出された訳、陰に隠れる事柄、隣の見方との違い、五段階、サイトの中での意味、発達の段階、事実とたとえの境へと進みます。</p>
 </div>
 
 <p>このサイトの全部のページに、どの種類が何枚あるかは、次のページにあります。</p>
@@ -277,7 +277,12 @@
 </details>
 
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
-<details class="sec" id="ナレッジタイプはどう言われてきたか" open><summary><h2 class="sec-h2">ナレッジタイプは、どう言われてきたか</h2></summary><div class="secbody">
+<details class="sec" id="ナレッジタイプを一旦どう定義するか" open><summary><h2 class="sec-h2">ナレッジタイプを、一旦どう定義するか</h2></summary><div class="secbody">
+
+
+<div><p>このページでは、ナレッジタイプを、一枚のページを、プログラムの部品にたとえて二つの層で付けた種類、と一旦置きます。層 1 は置き場で、次の六つです。</p><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>置き場</th><th>印の値</th><th>何を書くか</th><th>repo の置き場でいえば</th></tr> <tr><td data-label="置き場">説明</td><td data-label="印の値"><code>readme</code></td><td data-label="何を書くか">このサイトが何で、どう読み、どこに何があるか</td><td data-label="repo の置き場でいえば">根の <code>README.md</code></td></tr> <tr><td data-label="置き場">設計の文書</td><td data-label="印の値"><code>docs</code></td><td data-label="何を書くか">サイトそのものの設計・構造・外の枠組みとの対応</td><td data-label="repo の置き場でいえば"><code>docs/</code></td></tr> <tr><td data-label="置き場">本体</td><td data-label="印の値"><code>src</code></td><td data-label="何を書くか">論・語・手順・記録</td><td data-label="repo の置き場でいえば"><code>src/</code></td></tr> <tr><td data-label="置き場">原典</td><td data-label="印の値"><code>vendor</code></td><td data-label="何を書くか">外の著者の文そのもの（原典の訳・写し）。このサイトの読みは注で分ける</td><td data-label="repo の置き場でいえば"><code>vendor/</code>（外から取り込んだソース）</td></tr> <tr><td data-label="置き場">道具</td><td data-label="印の値"><code>bin</code></td><td data-label="何を書くか">入力を受けて結果を返すもの</td><td data-label="repo の置き場でいえば"><code>bin/</code>（動かせるもの）</td></tr> <tr><td data-label="置き場">外</td><td data-label="印の値"><code>outside</code></td><td data-label="何を書くか">古い URL からの転送など</td><td data-label="repo の置き場でいえば">本体の外</td></tr></table></div></div><p>層 2 は働きで、次の十です。意味は層 1 との組で読みます。たとえば同じテストコードでも、設計の文書の中では外の物差しでサイトを点検するページ、説明の中では読む前に当てる取り違えの注意です。</p><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>ナレッジタイプ</th><th>印の値</th><th>コードのたとえ</th><th>repo の置き場でいえば</th></tr> <tr><td data-label="ナレッジタイプ">目次</td><td data-label="印の値"><code>map</code></td><td data-label="コードのたとえ">ファサード（中の部品をまとめて見せる窓口）。ライブラリの索引（用語集）も含む</td><td data-label="repo の置き場でいえば">入口の <code>index</code>（中身を持たず、下を並べる）</td></tr> <tr><td data-label="ナレッジタイプ">やり方</td><td data-label="印の値"><code>proc</code></td><td data-label="コードのたとえ">実装（関数本体）。手順が書いてある</td><td data-label="repo の置き場でいえば"><code>src/</code> の関数本体</td></tr> <tr><td data-label="ナレッジタイプ">標準ライブラリ</td><td data-label="印の値"><code>std-lib</code></td><td data-label="コードのたとえ">一般の語の意味。名前だけで実装は無い</td><td data-label="repo の置き場でいえば">言語に付いてくる標準ライブラリ</td></tr> <tr><td data-label="ナレッジタイプ">自作ライブラリ</td><td data-label="印の値"><code>own-lib</code></td><td data-label="コードのたとえ">このサイトが立てた語・見立て・仮説</td><td data-label="repo の置き場でいえば">自分で書いた <code>lib/</code></td></tr> <tr><td data-label="ナレッジタイプ">外部ライブラリ</td><td data-label="印の値"><code>ext-lib</code></td><td data-label="コードのたとえ">外の著者の語と論を持ち込んだもの。原典の置き場では訳・写し、本体では一つの論の語を書いた概念ページ</td><td data-label="repo の置き場でいえば">外から入れたライブラリ（サードパーティ）</td></tr> <tr><td data-label="ナレッジタイプ">アダプタ</td><td data-label="印の値"><code>adapter</code></td><td data-label="コードのたとえ">外の論や一般の語を、このサイトの切り口で使えるようにつなぐ</td><td data-label="repo の置き場でいえば"><code>adapters/</code>（外のものをつなぐ層）</td></tr> <tr><td data-label="ナレッジタイプ">テストコード</td><td data-label="印の値"><code>test</code></td><td data-label="コードのたとえ">使う前の条件・当てる問い・取り違え</td><td data-label="repo の置き場でいえば"><code>tests/</code></td></tr> <tr><td data-label="ナレッジタイプ">記録</td><td data-label="印の値"><code>log</code></td><td data-label="コードのたとえ">体験・作業・読書のログ</td><td data-label="repo の置き場でいえば"><code>logs/</code>・<code>CHANGELOG</code></td></tr> <tr><td data-label="ナレッジタイプ">その他</td><td data-label="印の値"><code>other</code></td><td data-label="コードのたとえ">どれにも当たらない</td><td data-label="repo の置き場でいえば">―</td></tr> <tr><td data-label="ナレッジタイプ">種類の外</td><td data-label="印の値"><code>outside</code></td><td data-label="コードのたとえ">転送・404・しまったもの・開発用の見本・生成の記録。層 1 の外と組になる</td><td data-label="repo の置き場でいえば">古い置き場からの転送など、本体の外</td></tr></table></div></div><p>「repo の置き場でいえば」の列は、ソフトウェアの repo でよく見るフォルダやファイルの名を借りて、どこに置く情報かをイメージしやすくしたものです。たとえで、実際のフォルダの名ではありません。</p><p>種類を分ける大事な目は、手順があるかです。手順でなければ、どれだけ知識を書いても実行できません。ライブラリのページはやり方を書かず、やり方のページから呼ばれます。一方で、すでに実行している人にとっては、していることに付く共通の名前として役に立ちます。</p></div>
+
+</div></details><details class="sec" id="ナレッジタイプはどう言われてきたか" open><summary><h2 class="sec-h2">ナレッジタイプは、どう言われてきたか</h2></summary><div class="secbody">
 
 
 <p>該当無し。このサイトが立てた語で、これまでの言われ方はありません。</p>
@@ -300,11 +305,6 @@
 
 
 <div><p>このサイトは、ページの種類を四つの見方で読んでいます。ナレッジタイプは、一枚がどんな部品として働くかを見ます。ファイルを作る・置く・どこで動くかの関係は、<a href="uml.html">UML</a> と <a href="c4-model.html">C4 モデル</a>の見方が受け持ちます。一枚の中身の型と骨組みは、<a href="dita.html">DITA</a> の見方が受け持ちます。</p></div>
-
-</div></details><details class="sec" id="ナレッジタイプを一旦どう定義するか" open><summary><h2 class="sec-h2">ナレッジタイプを、一旦どう定義するか</h2></summary><div class="secbody">
-
-
-<div><p>このページでは、ナレッジタイプを、一枚のページを、プログラムの部品にたとえて二つの層で付けた種類、と一旦置きます。層 1 は置き場で、次の六つです。</p><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>置き場</th><th>印の値</th><th>何を書くか</th><th>repo の置き場でいえば</th></tr> <tr><td data-label="置き場">説明</td><td data-label="印の値"><code>readme</code></td><td data-label="何を書くか">このサイトが何で、どう読み、どこに何があるか</td><td data-label="repo の置き場でいえば">根の <code>README.md</code></td></tr> <tr><td data-label="置き場">設計の文書</td><td data-label="印の値"><code>docs</code></td><td data-label="何を書くか">サイトそのものの設計・構造・外の枠組みとの対応</td><td data-label="repo の置き場でいえば"><code>docs/</code></td></tr> <tr><td data-label="置き場">本体</td><td data-label="印の値"><code>src</code></td><td data-label="何を書くか">論・語・手順・記録</td><td data-label="repo の置き場でいえば"><code>src/</code></td></tr> <tr><td data-label="置き場">原典</td><td data-label="印の値"><code>vendor</code></td><td data-label="何を書くか">外の著者の文そのもの（原典の訳・写し）。このサイトの読みは注で分ける</td><td data-label="repo の置き場でいえば"><code>vendor/</code>（外から取り込んだソース）</td></tr> <tr><td data-label="置き場">道具</td><td data-label="印の値"><code>bin</code></td><td data-label="何を書くか">入力を受けて結果を返すもの</td><td data-label="repo の置き場でいえば"><code>bin/</code>（動かせるもの）</td></tr> <tr><td data-label="置き場">外</td><td data-label="印の値"><code>outside</code></td><td data-label="何を書くか">古い URL からの転送など</td><td data-label="repo の置き場でいえば">本体の外</td></tr></table></div></div><p>層 2 は働きで、次の十です。意味は層 1 との組で読みます。たとえば同じテストコードでも、設計の文書の中では外の物差しでサイトを点検するページ、説明の中では読む前に当てる取り違えの注意です。</p><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>ナレッジタイプ</th><th>印の値</th><th>コードのたとえ</th><th>repo の置き場でいえば</th></tr> <tr><td data-label="ナレッジタイプ">目次</td><td data-label="印の値"><code>map</code></td><td data-label="コードのたとえ">ファサード（中の部品をまとめて見せる窓口）。ライブラリの索引（用語集）も含む</td><td data-label="repo の置き場でいえば">入口の <code>index</code>（中身を持たず、下を並べる）</td></tr> <tr><td data-label="ナレッジタイプ">やり方</td><td data-label="印の値"><code>proc</code></td><td data-label="コードのたとえ">実装（関数本体）。手順が書いてある</td><td data-label="repo の置き場でいえば"><code>src/</code> の関数本体</td></tr> <tr><td data-label="ナレッジタイプ">標準ライブラリ</td><td data-label="印の値"><code>std-lib</code></td><td data-label="コードのたとえ">一般の語の意味。名前だけで実装は無い</td><td data-label="repo の置き場でいえば">言語に付いてくる標準ライブラリ</td></tr> <tr><td data-label="ナレッジタイプ">自作ライブラリ</td><td data-label="印の値"><code>own-lib</code></td><td data-label="コードのたとえ">このサイトが立てた語・見立て・仮説</td><td data-label="repo の置き場でいえば">自分で書いた <code>lib/</code></td></tr> <tr><td data-label="ナレッジタイプ">外部ライブラリ</td><td data-label="印の値"><code>ext-lib</code></td><td data-label="コードのたとえ">外の著者の語と論を持ち込んだもの。原典の置き場では訳・写し、本体では一つの論の語を書いた概念ページ</td><td data-label="repo の置き場でいえば">外から入れたライブラリ（サードパーティ）</td></tr> <tr><td data-label="ナレッジタイプ">アダプタ</td><td data-label="印の値"><code>adapter</code></td><td data-label="コードのたとえ">外の論や一般の語を、このサイトの切り口で使えるようにつなぐ</td><td data-label="repo の置き場でいえば"><code>adapters/</code>（外のものをつなぐ層）</td></tr> <tr><td data-label="ナレッジタイプ">テストコード</td><td data-label="印の値"><code>test</code></td><td data-label="コードのたとえ">使う前の条件・当てる問い・取り違え</td><td data-label="repo の置き場でいえば"><code>tests/</code></td></tr> <tr><td data-label="ナレッジタイプ">記録</td><td data-label="印の値"><code>log</code></td><td data-label="コードのたとえ">体験・作業・読書のログ</td><td data-label="repo の置き場でいえば"><code>logs/</code>・<code>CHANGELOG</code></td></tr> <tr><td data-label="ナレッジタイプ">その他</td><td data-label="印の値"><code>other</code></td><td data-label="コードのたとえ">どれにも当たらない</td><td data-label="repo の置き場でいえば">―</td></tr> <tr><td data-label="ナレッジタイプ">種類の外</td><td data-label="印の値"><code>outside</code></td><td data-label="コードのたとえ">転送・404・しまったもの・開発用の見本・生成の記録。層 1 の外と組になる</td><td data-label="repo の置き場でいえば">古い置き場からの転送など、本体の外</td></tr></table></div></div><p>「repo の置き場でいえば」の列は、ソフトウェアの repo でよく見るフォルダやファイルの名を借りて、どこに置く情報かをイメージしやすくしたものです。たとえで、実際のフォルダの名ではありません。</p><p>種類を分ける大事な目は、手順があるかです。手順でなければ、どれだけ知識を書いても実行できません。ライブラリのページはやり方を書かず、やり方のページから呼ばれます。一方で、すでに実行している人にとっては、していることに付く共通の名前として役に立ちます。</p></div>
 
 </div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
 

@@ -52,7 +52,7 @@
     <meta name="twitter:title" content="場の量子論とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-21">
-    <meta property="article:modified_time" content="2026-12-21">
+    <meta property="article:modified_time" content="2026-12-22">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -73,7 +73,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "場の量子論", "url": "https://uminomae.github.io/project-design-theory/reader/quantum-field-theory.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-21",
-          "dateModified": "2026-12-21",
+          "dateModified": "2026-12-22",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "場の量子論"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -97,14 +97,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5）が調査し、判断し、執筆しています。</b>最終更新：2026-12-21<br>
+                <b>この記事は AI（Claude Opus 5.5）が調査し、判断し、執筆しています。</b>最終更新：2026-12-22<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/quantum-field-theory/READER-quantum-field-theory.md">GitHub の原稿</a><br>
                 注記：まだ中途半端なページです。定義の文は仮です。名前の来歴、段階の受け取られ方は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>場の量子論とは <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <h1>場の量子論とは <span class="reader-version" data-reader-version="1.002" title="版。直すたびに 0.001 上がります">ver. 1.002</span></h1>
                 <p class="reader-subtitle">粒子は、場から現れる</p>
             </header>
             <article class="reader-article prose-block">
@@ -114,7 +114,7 @@
 <p>このページは、Claude が David Tong の講義ノートを原典で読み、場の量子論で、粒子がどこから来ると考えられているかを解説しています。</p>
 <p>問い：電子や光のような粒子は、どこから来るのでしょうか。</p>
 <p>今のところの答え：場の量子論は、空間に広がった場をもとに置き、粒子を、場を量子化したあとに現れる、場のゆれ（励起）として描きます。</p>
-<p>骨格：これまでの言われ方と名前から始め、この枠組みが要ったわけと細かな事柄を見て、一旦の定義を置き、創造の5段階とこのサイトの中での使われ方へと進みます。</p>
+<p>骨格：一旦の定義を先に置き、これまでの言われ方と名前、この枠組みが要ったわけと細かな事柄を見て、創造の5段階とこのサイトの中での使われ方へと進みます。</p>
 </div>
 
 <p class="reader-summary__title" id="overview">概要</p>
@@ -239,7 +239,12 @@
 </details>
 
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
-<details class="sec" id="場の量子論はこれまでどう言われてきたか" open><summary><h2 class="sec-h2">場の量子論は、これまでどう言われてきたか</h2></summary><div class="secbody">
+<details class="sec" id="場の量子論を一旦どう定義するか" open><summary><h2 class="sec-h2">場の量子論を、一旦どう定義するか</h2></summary><div class="secbody">
+
+
+<p><a id="qft-definition"></a>このページは、場の量子論を、次のように一旦置きます。定義の文は、講義ノートの 0 章と 2.4 節から Claude がまとめた案です。</p>
+<p><strong>場の量子論とは、空間に広がった場をもとに置き、場を量子化して、粒子を場の励起として描く、物理の枠組みです。基本の粒子の種類ごとに、一つずつ場があります。粒子の数が決まっていない状態を扱えます。</strong></p>
+</div></details><details class="sec" id="場の量子論はこれまでどう言われてきたか" open><summary><h2 class="sec-h2">場の量子論は、これまでどう言われてきたか</h2></summary><div class="secbody">
 
 
 <p><a id="qft-sayings"></a>講義ノートを書いた David Tong が、一般の聞き手に向けて話した講演があります。講演の題は「量子場：宇宙の本当の構成要素」です。</p>
@@ -272,11 +277,6 @@
 <li><strong>真空のエネルギーには、解けていない問いがあります</strong>。真空のエネルギーは、計算すると無限大になり、ふだんはゼロに置き直して扱います（2.3 節）。けれど重力は、そのエネルギーも感じるはずです。真空のエネルギーは宇宙定数として表れるはずなのに、なぜ表れないのか、表れるなら何がそれをきわめて正確に打ち消しているのか。誰も答えを知らない、と Tong は書いています（宇宙定数の問題、2.3.1 節）。一方で、真空のゆらぎのエネルギーの差は、二枚の板の間の力（カシミール力）として測れます。1948 年に予言され、10 年後に観測されました（2.3.2 節）。</li>
 </ul>
 <p>🚧 ほかの細かな事柄は、工事中です。</p>
-</div></details><details class="sec" id="場の量子論を一旦どう定義するか" open><summary><h2 class="sec-h2">場の量子論を、一旦どう定義するか</h2></summary><div class="secbody">
-
-
-<p><a id="qft-definition"></a>このページは、場の量子論を、次のように一旦置きます。定義の文は、講義ノートの 0 章と 2.4 節から Claude がまとめた案です。</p>
-<p><strong>場の量子論とは、空間に広がった場をもとに置き、場を量子化して、粒子を場の励起として描く、物理の枠組みです。基本の粒子の種類ごとに、一つずつ場があります。粒子の数が決まっていない状態を扱えます。</strong></p>
 </div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
 
 

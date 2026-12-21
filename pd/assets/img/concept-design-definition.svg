@@ -20,13 +20,13 @@
 <rect class="uml-link__hit" x="379.0" y="297" width="442" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="391.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">配慮：先々まで、多くの面に配慮して決める</text>
 </a>
-<a class="uml-link" href="#デザインはこれまでどう言われてきたか" aria-label="性質「二つの意味」の章へ"><title>性質「二つの意味」の章へ</title>
-<rect class="uml-link__hit" x="379.0" y="353" width="442" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="391.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">二つの意味：意匠と計画が、一つの語に入る</text>
-</a>
 <a class="uml-link" href="#デザインを一旦どう定義するか" aria-label="性質「見た目の形」の章へ"><title>性質「見た目の形」の章へ</title>
+<rect class="uml-link__hit" x="379.0" y="353" width="442" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="391.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">見た目の形：決めていく働きが、表に現れた一面</text>
+</a>
+<a class="uml-link" href="#デザインはこれまでどう言われてきたか" aria-label="性質「二つの意味」の章へ"><title>性質「二つの意味」の章へ</title>
 <rect class="uml-link__hit" x="379.0" y="409" width="442" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="391.0" y="443" font-size="19" text-anchor="start" fill="#0f172a">見た目の形：決めていく働きが、表に現れた一面</text>
+<text class="uml-link__name" x="391.0" y="443" font-size="19" text-anchor="start" fill="#0f172a">二つの意味：意匠と計画が、一つの語に入る</text>
 </a>
 <a class="uml-link" href="plan.html" aria-label="計画のページへ"><title>計画のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
