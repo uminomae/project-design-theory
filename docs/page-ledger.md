@@ -44,8 +44,8 @@
 | `love-driven-dev.html` | Love駆動開発と呼びたいもの β | 1.405 | 1.404 | 随時更新中（ベータ版） | ○ | 1.289・12-04（+116） | - | - | 12-14・1.378（+27） |
 | `love-trajectory.html` | 私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする | 1.037 | = | 随時更新中（ベータ版） | ○ | 1.006・12-03（+31） | 1.006→1.015・12-14（+22） | - | 12-13・1.015（+22） |
 | `project-word-misreadings.html` | プロジェクトの語は、どこで取り違えられるか | 1.003 | = | 随時更新中（ベータ版） | ○ | - | - | - | - |
-| `psyche-asis-summary.html` | 心の現状分析手法（まとめ） | 1.036 | = | 随時更新中（ベータ版） | ○ | 1.013・12-14（+23） | - | 1.009・12-13（+27） | 12-16・1.017（+20） |
-| `psyche-asis.html` | 心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例 | 1.268 | 1.267 | 随時更新中（ベータ版） | ○ | 1.218・12-14（+50） | - | 1.214・12-13（+54） | 12-20・1.263（+6） |
+| `psyche-asis-summary.html` | 心の現状分析手法（まとめ） | 1.037 | 1.036 | 随時更新中（ベータ版） | ○ | 1.013・12-14（+24） | - | 1.009・12-13（+28） | 12-22・1.037（+1） |
+| `psyche-asis.html` | 心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例 | 1.269 | 1.267 | 随時更新中（ベータ版） | ○ | 1.218・12-14（+51） | - | 1.214・12-13（+55） | 12-22・1.269（+1） |
 | `psyche-effectuation.html` | エフェクチュエーションを実際にやるときの、細かな知識 | 1.070 | 1.069 | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.038（+33） |
 | `reading-directions.html` | Claude から LLM への申し送り | 1.067 | = | 随時更新中（ベータ版） | ○ | 1.028・12-02（+39） | - | - | 12-13・1.045（+22） |
 | `shelf-ai-collab.html` | AI協働のやり方 ノート集：プロジェクトデザイン論を作るプロジェクトで、AI と協働した記録 | 1.024 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-20・1.023（+2） |
@@ -278,7 +278,7 @@
 | `ldd-viewpoints-en.html` | Love-Driven Development seen from five viewpoints | = | Updated over time (beta) | ○ | 12-16 |
 | `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | = | Updated over time (beta) | ○ | 12-14 |
 | `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | = | Updated over time (beta) | ○ | 12-16 |
-| `psyche-asis-en.html` | A Method for Analyzing the Current State of the Mind (in My Case): a current-state analysis framework, one case from pjdhiro&#x27;s practice | = | Updated over time (beta) | ○ | 12-20 |
+| `psyche-asis-en.html` | A Method for Analyzing the Current State of the Mind (in My Case): a current-state analysis framework, one case from pjdhiro&#x27;s practice | ≠ | Updated over time (beta) | ○ | 12-22 |
 | `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 |
 | `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site | = | Updated over time (beta) | ○ | 12-14 |
 | `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | = | Updated over time (beta) | ○ | 12-16 |
