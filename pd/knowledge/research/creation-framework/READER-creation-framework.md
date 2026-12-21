@@ -47,6 +47,51 @@
 
 </details>
 
+## 創造の現状分析フレームワークを、一旦どう定義するか
+
+<!--CP:definition-->
+<!--OPEN-->
+
+<a id="cf-definition"></a>このページは、創造の現状分析フレームワークを、次のように一旦置きます。定義の文は、Claude の案です。
+
+**創造の現状分析フレームワークとは、分析を目的として、場・波・縁・渦・束という五つの語を、物事が生まれる動きを見る枠として持ち、目の前の物事に当てて、いまどこで何が起きているかを捉える、pjdhiro の思考の枠組みです。五つの語の中身は、「創造とは」の創造の五段階と同じです。創造には段階がある、という仮説とその検証は「創造とは」が持ち、このページは、語を枠として使うことを持ちます。**
+<!--UML:attr 持たないもの | 段階の仮説の検証（「創造とは」が持つ）-->
+
+ここでいうフレームワークは、二つの意味を持ちます。一つは、論どうしを並べて比べるための、共通の語の組です（McGinnis と Ostrom の意味）。もう一つは、物事を表に当てて見て、収まらない所を「その他」として残す、最後まで決まりきらない枠です（フレームワーク法の意味）。どちらの意味でも、枠は先を当てることも、因果を置くこともしません。
+
+今の枠は、創造の構造の今の解釈で組んでいます。今の解釈は、五つの段です。創造の構造がどうなっているかは探索の途中で、五つの段なのかどうかも、これから直されていきます。構造の解釈が直されれば、枠の語も、それに合わせて直します。
+
+### 五つの語と、当てるときの見極め
+
+<div id="cf-words-doc">
+
+<a id="cf-words"></a>五つの語の定義は、「創造とは」の暫定の定義から写しました（「[創造の五段階](../cs/reader/five-stages.html)」）。
+
+<figure class="glow-card reader-figure" data-zoom data-zoom-title="創造の五段階 — 構造とプロセス（Ver.1.3）"><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の五段階：構造とプロセス（Five Stages of Creation）。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3。「創造とは」の図）</figcaption></figure>
+
+- 場：波が立つ前の、安定した海のような状態。
+- 波：場の中に差が生まれ、揺れとして立ち上がる。差が分かれて向かい合う。
+- 縁：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる。
+- 渦：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう。
+- 束：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる。
+
+当てるときに見極める点は、次のとおりです。どれも「創造とは」の暫定の定義に書かれています。
+
+- 縁：何と何がぶつかっているかを問います。対立や衝突を通らずに新しいものが生まれる形は、この五段階には似ていません。ぶつかる相手は、良いものだけではありません。
+- 渦：混ざって区別が消えるのは、渦ではありません。二つは見分けられるまま、切り離せなくなります。
+- 縁と渦は、ほとんど同時に起きます。段の境目は、くっきりとは区切れません。
+- 場の「無」は、何もないことではありません。動きを一瞬止めて見たときの安定で、認知しづらいことを指します。
+- 回転は、渦だけのものではありません。波を含めて、どの段にも見られます。渦巻く形が見えたから渦、とは当てません。
+- 当てはめすぎに気をつけます。縁は、何かと関わること一般ではありません。段の数が五つそろっても、最後が解散で終わるなら、向きは逆です。
+
+</div>
+
+<aside id="cf-listen-1" class="reader-listening glow-card" aria-labelledby="cf-listen-1-title">
+  <h3 id="cf-listen-1-title" class="reader-listening__title">あわせて聴きたい</h3>
+  <p>二つが合わさって、一つになる</p>
+  <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/0AiRpK3u9OeM37Wsdkk8eJ" title="Spotifyで聴く AKINO「創聖のアクエリオン」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+</aside>
+
 ## フレームワークは、これまでどう言われてきたか
 
 <!--CP:sayings-->
@@ -123,11 +168,15 @@ McGinnis と Ostrom（2014）は、社会と生態のつながりを見る枠組
 
 </div>
 
-### 遠い分野での当てはまり方 — Claude が探した事例
+🚧 ほかの細かな事柄は、工事中です。
 
-<a id="cf-range"></a>同じ五つの語が、遠い分野の物事にどう当たるかを並べます。「[創造とは](../cs/?modal=domains)」は、30 の分野の論ごとに、何と何が向かい合い（対立）、どうぶつかり（衝突）、どうまとまったか（統合・新たな安定。または至らなかった形）を記録しています。論ごとに、どのスケールの話か（論の微細さ）も書いてあります。その記録と、このサイトのほかのページから、五つの段がすべて読めるものを Claude が候補に挙げ、pjdhiro が選びました。 原典が五つの段で書いているわけではありません。論の記述を五つの段に当てたのは Claude です。 手順をたどる一例は、やり方のページ「[創造の現状分析フレームワーク（やり方）](creation-framework-use.html#cfu-walk)」にあります。
+## 分野をまたいだ当てはまり方 — Claude が探した事例
 
-#### 1　場の量子論 — 場から電子が生まれる（試し）
+<!--OPEN-->
+
+<a id="cf-range"></a>同じ五つの語が、分野をまたいでどう当たるかを並べます。「[創造とは](../cs/?modal=domains)」は、30 の分野の論ごとに、何と何が向かい合い（対立）、どうぶつかり（衝突）、どうまとまったか（統合・新たな安定。または至らなかった形）を記録しています。論ごとに、どのスケールの話か（論の微細さ）も書いてあります。その記録と、このサイトのほかのページから、五つの段がすべて読めるものを Claude が候補に挙げ、pjdhiro が選びました。 原典が五つの段で書いているわけではありません。論の記述を五つの段に当てたのは Claude です。 手順をたどる一例は、やり方のページ「[創造の現状分析フレームワーク（やり方）](creation-framework-use.html#cfu-walk)」にあります。
+
+### 1　場の量子論 — 場から電子が生まれる（試し）
 
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/FBeALt3rxEA" title="動画「Quantum Field Theory」（Fermilab・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=FBeALt3rxEA">Quantum Field Theory</a>」（Fermilab・YouTube）。フェルミ国立加速器研究所の物理学者 Don Lincoln が、粒子を場の波として見る見方を 5 分半で話しています</figcaption></figure>
 
@@ -144,7 +193,7 @@ McGinnis と Ostrom（2014）は、社会と生態のつながりを見る枠組
 原典：[David Tong の講義ノート「Quantum Field Theory」（ケンブリッジ大学）](https://davidtong.org/teaching/quantum-field-theory/)（2 章 2.4 節・5 章 5.1〜5.3 節・6 章 式 (6.66)）
 
 
-#### 2　般若心経 — 観自在菩薩が、深く行じるとき
+### 2　般若心経 — 観自在菩薩が、深く行じるとき
 
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/InkJE2PMX3Y?start=5" title="動画「般若心経【全国曹洞宗青年会】」（全国曹洞宗青年会・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=InkJE2PMX3Y&amp;t=5s">般若心経【全国曹洞宗青年会】</a>」（全国曹洞宗青年会の公式チャンネル・YouTube）</figcaption></figure>
 
@@ -159,7 +208,7 @@ McGinnis と Ostrom（2014）は、社会と生態のつながりを見る枠組
 
 原典：『般若波羅蜜多心經』玄奘訳（[大正蔵 8 巻 No.251、848 頁](https://21dzk.l.u-tokyo.ac.jp/SAT2018/T0251.html)）
 
-#### 3　国生み — 『古事記』上巻の、天地のはじめ
+### 3　国生み — 『古事記』上巻の、天地のはじめ
 
 <figure class="glow-card reader-figure" data-zoom data-zoom-title="小林永濯「伊弉諾尊と伊弉冉尊」（1885 年ごろ）"><img src="../assets/img/kobayashi-izanagi-izanami.jpg" alt="雲の上に立つ二柱の神。男神が長い矛を下の海へ差し下ろし、女神がそばで見ている。下には波立つ海" width="592" height="1307" loading="lazy" style="max-width:min(100%,280px);height:auto;display:block;margin:0 auto"><figcaption>小林永濯「伊弉諾尊と伊弉冉尊」（1885 年ごろ）。天の浮橋から矛を差し下ろし、潮をかき回す場面です（<a href="https://commons.wikimedia.org/wiki/File:Kobayashi_Izanami_and_Izanagi.jpg">Wikimedia Commons</a>・パブリックドメイン）。</figcaption></figure>
 
@@ -175,7 +224,7 @@ McGinnis と Ostrom（2014）は、社会と生態のつながりを見る枠組
 
 原典：『古事記』上巻（[Wikisource の本文](https://zh.wikisource.org/wiki/古事記/上卷)で読んだ）。
 
-#### 4　受精 — 精子と卵が出会い、融け合う
+### 4　受精 — 精子と卵が出会い、融け合う
 
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/_5OvgQW6FG4" title="動画「Fertilization」（Nucleus Medical Media・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=_5OvgQW6FG4">Fertilization</a>」（Nucleus Medical Media・YouTube）。ヒトの受精を、細胞の大きさで描いたアニメーションです。5 分 42 秒で、日本語の字幕があります</figcaption></figure>
 
@@ -192,7 +241,7 @@ McGinnis と Ostrom（2014）は、社会と生態のつながりを見る枠組
 原典：[Inoue ら（2005）](https://doi.org/10.1038/nature03362)・[Bianchi ら（2014）](https://doi.org/10.1038/nature13203)
 
 
-#### 5　ジュリア集合 — 一つの式をくり返す、複素数の平面（試し）
+### 5　ジュリア集合 — 一つの式をくり返す、複素数の平面（試し）
 
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/-V8HnG9XB2g" title="動画「Folding a Circle into a Julia Set #2」（Karl Sims・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=-V8HnG9XB2g">Folding a Circle into a Julia Set #2</a>」（Karl Sims・YouTube）。円を、逆の式 <code>z = ±√(z − c)</code> で何度も折りたたむと、ジュリア集合の形になります。平方根の <code>+</code> と <code>−</code> の二つの答えが、形を二つ重ねて折りたたみます（<a href="https://www.karlsims.com/julia.html">作者の解説</a>）</figcaption></figure>
 
@@ -206,7 +255,7 @@ McGinnis と Ostrom（2014）は、社会と生態のつながりを見る枠組
 
 波と束は、値を遡る向きのくり返しで、渦は、値を前へ打つ向きのくり返しです。向きの違う二つの操作を一つの並びに置き、五つの段に当てたのは Claude で、仮です。式と図は、「[起業家の漸化式と、ジュリア集合](julia-potential.html#jp-vortex)」で動かせます。
 
-#### 6　散逸構造 — 下から温められた液体の層（ベナール対流）
+### 6　散逸構造 — 下から温められた液体の層（ベナール対流）
 
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/9Ru_bjW3eL8" title="動画「Rayleigh Bénard Konvektion unterschiedliche Schichtdicken」（waldschrat・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=9Ru_bjW3eL8">Rayleigh Bénard Konvektion unterschiedliche Schichtdicken</a>」（waldschrat・YouTube）。熱い皿に、流れが見えるように銅の粉を混ぜたシリコーン油を入れ、層を少しずつ厚くしていきます。六角形に近い細胞が並びます</figcaption></figure>
 
@@ -222,7 +271,7 @@ McGinnis と Ostrom（2014）は、社会と生態のつながりを見る枠組
 
 原典：[Prigogine（1977）](https://www.nobelprize.org/uploads/2018/06/prigogine-lecture.pdf)・[Rayleigh（1916）](https://doi.org/10.1080/14786441608635602)・[Bénard（1901）](https://archive.org/details/lestourbillonsce00bena)
 
-#### 7　チームの中間点 — 締切のある仕事の、半ばの転換
+### 7　チームの中間点 — 締切のある仕事の、半ばの転換
 
 - 枠：締切のある仕事をする一つのチームの、初回の会合から締切まで。Gersick は、八つのチームの全期間を観察しました。
 - 場：初回の会合で決まった枠組みのまま、チームは慣性で進みます（第一の局面）。
@@ -265,53 +314,6 @@ McGinnis と Ostrom（2014）は、社会と生態のつながりを見る枠組
 原典：『萬川集海』冊 2 [コマ 23](https://www.digital.archives.go.jp/img/4465135#23)〜[コマ 28](https://www.digital.archives.go.jp/img/4465135#28)。翻字は崩し字を Claude が読んだもので、読み違いがありえます。この条の一部は「[忍術の伝書に書かれた、心の持ち方](ninja-mind.html#nm-bansen-2-28r)」にもあります。
 
 </details>
-
-🚧 ほかの細かな事柄は、工事中です。
-
-## 創造の現状分析フレームワークを、一旦どう定義するか
-
-<!--CP:definition-->
-<!--OPEN-->
-
-<a id="cf-definition"></a>このページは、創造の現状分析フレームワークを、次のように一旦置きます。定義の文は、Claude の案です。
-
-**創造の現状分析フレームワークとは、分析を目的として、場・波・縁・渦・束という五つの語を、物事が生まれる動きを見る枠として持ち、目の前の物事に当てて、いまどこで何が起きているかを捉える、pjdhiro の思考の枠組みです。五つの語の中身は、「創造とは」の創造の五段階と同じです。創造には段階がある、という仮説とその検証は「創造とは」が持ち、このページは、語を枠として使うことを持ちます。**
-<!--UML:attr 持たないもの | 段階の仮説の検証（「創造とは」が持つ）-->
-
-ここでいうフレームワークは、二つの意味を持ちます。一つは、論どうしを並べて比べるための、共通の語の組です（McGinnis と Ostrom の意味）。もう一つは、物事を表に当てて見て、収まらない所を「その他」として残す、最後まで決まりきらない枠です（フレームワーク法の意味）。どちらの意味でも、枠は先を当てることも、因果を置くこともしません。
-
-今の枠は、創造の構造の今の解釈で組んでいます。今の解釈は、五つの段です。創造の構造がどうなっているかは探索の途中で、五つの段なのかどうかも、これから直されていきます。構造の解釈が直されれば、枠の語も、それに合わせて直します。
-
-### 五つの語と、当てるときの見極め
-
-<div id="cf-words-doc">
-
-<a id="cf-words"></a>五つの語の定義は、「創造とは」の暫定の定義から写しました（「[創造の五段階](../cs/reader/five-stages.html)」）。
-
-<figure class="glow-card reader-figure" data-zoom data-zoom-title="創造の五段階 — 構造とプロセス（Ver.1.3）"><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の五段階：構造とプロセス（Five Stages of Creation）。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3。「創造とは」の図）</figcaption></figure>
-
-- 場：波が立つ前の、安定した海のような状態。
-- 波：場の中に差が生まれ、揺れとして立ち上がる。差が分かれて向かい合う。
-- 縁：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる。
-- 渦：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう。
-- 束：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる。
-
-当てるときに見極める点は、次のとおりです。どれも「創造とは」の暫定の定義に書かれています。
-
-- 縁：何と何がぶつかっているかを問います。対立や衝突を通らずに新しいものが生まれる形は、この五段階には似ていません。ぶつかる相手は、良いものだけではありません。
-- 渦：混ざって区別が消えるのは、渦ではありません。二つは見分けられるまま、切り離せなくなります。
-- 縁と渦は、ほとんど同時に起きます。段の境目は、くっきりとは区切れません。
-- 場の「無」は、何もないことではありません。動きを一瞬止めて見たときの安定で、認知しづらいことを指します。
-- 回転は、渦だけのものではありません。波を含めて、どの段にも見られます。渦巻く形が見えたから渦、とは当てません。
-- 当てはめすぎに気をつけます。縁は、何かと関わること一般ではありません。段の数が五つそろっても、最後が解散で終わるなら、向きは逆です。
-
-</div>
-
-<aside id="cf-listen-1" class="reader-listening glow-card" aria-labelledby="cf-listen-1-title">
-  <h3 id="cf-listen-1-title" class="reader-listening__title">あわせて聴きたい</h3>
-  <p>二つが合わさって、一つになる</p>
-  <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/0AiRpK3u9OeM37Wsdkk8eJ" title="Spotifyで聴く AKINO「創聖のアクエリオン」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
-</aside>
 
 ## 創造の5段階にあてはめると
 
@@ -377,7 +379,7 @@ McGinnis と Ostrom（2014）は「WHY A FRAMEWORK?」の節を、Gale ほか（
 - Gale, N. K., Heath, G., Cameron, E., Rashid, S., & Redwood, S. (2013). Using the framework method for the analysis of qualitative data in multi-disciplinary health research. *BMC Medical Research Methodology*, 13, 117. [doi:10.1186/1471-2288-13-117](https://doi.org/10.1186/1471-2288-13-117)
 - Wallas, G. (1926). *The Art of Thought*. Jonathan Cape. [Internet Archive](https://archive.org/details/theartofthought)
 
-遠い分野の事例の原典（各事例の終わりにも置いています）：
+分野をまたいだ事例の原典（各事例の終わりにも置いています）：
 
 - 場の量子論：Tong, D. *Quantum Field Theory*（University of Cambridge の講義ノート）。2 章 2.4 節・5 章 5.1〜5.3 節・6 章 式 (6.66)。[講義ノート](https://davidtong.org/teaching/quantum-field-theory/)
 - 般若心経：『般若波羅蜜多心經』玄奘訳。大正蔵 8 巻 No.251、848 頁。[SAT 大蔵経テキストデータベース](https://21dzk.l.u-tokyo.ac.jp/SAT2018/T0251.html)

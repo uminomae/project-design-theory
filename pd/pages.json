@@ -1851,14 +1851,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
    "path": "pd/reader/creation-framework-use.html",
-   "title": "創造の現状分析フレームワーク（やり方） | Project Design",
+   "title": "創造の現状分析フレームワーク（やり方） — 物事がいまどの段にあるかを、三つの手順で見る | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "proc",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.009",
+   "version": "1.010",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -1872,14 +1872,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/creation-framework.html",
    "path": "pd/reader/creation-framework.html",
-   "title": "創造の現状分析フレームワークとは | Project Design",
+   "title": "創造の現状分析フレームワークとは — 物事が生まれる動きを、五つの語で見る枠 | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "beta",
-   "version": "1.005",
+   "version": "1.006",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html"
