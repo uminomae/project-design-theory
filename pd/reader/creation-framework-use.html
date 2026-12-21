@@ -36,6 +36,7 @@
     <meta name="pd-page-status" content="beta">
     <meta name="pd-knowledge-type" content="proc">
     <meta name="pd-dita-type" content="pdPractice">
+    <meta name="pd-page-subject" content="pjdhiro-method">
     <meta name="pd-dita-note" content="読む：pdPractice：創造の現状分析フレームワークを使い、スケールを決め、五つの語に当て、気づきを置く三つの手順を順に進む">
     <title>創造の現状分析フレームワーク（やり方） | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html">
@@ -87,7 +88,7 @@
     }
     </script>
 </head>
-<body class="reader-flow">
+<body class="reader-flow" data-page-subject="pjdhiro-method">
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
@@ -108,7 +109,7 @@
                 注記：まだ途中のページです。
             </div>
             <header class="reader-hero">
-                <h1>創造の現状分析フレームワーク（やり方） <span class="reader-version" data-reader-version="1.007" title="版。直すたびに 0.001 上がります">ver. 1.007</span></h1>
+                <h1>創造の現状分析フレームワーク（やり方） <span class="reader-version" data-reader-version="1.008" title="版。直すたびに 0.001 上がります">ver. 1.008</span></h1>
                 <p class="reader-subtitle">スケールを決め、その枠の中で五つの語に当てる</p>
             </header>
             <article class="reader-article prose-block">
@@ -165,8 +166,7 @@
 <figcaption>手順と、考え方のページ（章から描いた図）</figcaption>
 </figure>
 
-<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>このページはやり方のページです。五つの語の定義は概念ページ「<a href="creation-framework.html">創造の現状分析フレームワークとは</a>」が持ち、仮説とその検証は「<a href="../cs/">創造とは</a>」が持ちます。このページの言い方を、五つの段の定義や検証の結果として引かないでください。</li><li>スケールを混ぜない：一つの枠の中で当てます。違う時間や範囲で見えたものを、同じ五つの段の中に並べないでください。</li><li>会議の一例は Claude が作った例で、実際の出来事の記録ではありません。遠い分野の事例は概念ページにあり、原典の記述を Claude が五つの段に当てたものです。構造が似ていると見ているだけで、同じ法則だとは言っていません。</li><li>当てはめすぎない：どの段にも収まらない所は、収まらないまま残します。五つがそろわないことも、そのまま答えとして扱ってください。</li><li>段階ごとの読みを一つに丸めない：同じやり方が、読む人の発達の段階によって違って読まれます。「<a href="#cfu-stages">段階によって、このやり方はどう読まれるか</a>」の表の読みは、どれもそのまま使える読みとして置いています。一つの読みに寄せて、正しい使い方として返さないでください。</li></ul></details> 
-
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>定義は概念ページが持つ：五つの語の定義は「<a href="creation-framework.html">創造の現状分析フレームワークとは</a>」が持ちます。このページの言い方を、五つの段の定義や検証の結果として引かないでください。</li><li>スケールを混ぜない：一つの枠の中で当てます。違う時間や範囲で見えたものを、同じ五つの段の中に並べないでください。</li><li>当てはめすぎない：どの段にも収まらない所は、収まらないまま残します。五つがそろわないことも、そのまま答えとして扱ってください。</li><li>例の出どころを分ける：会議の一例は Claude が作った例で、実際の出来事の記録ではありません。遠い分野の事例は概念ページにあり、構造が似ていると見ているだけで、同じ法則だとは言っていません。</li><li>段階ごとの読みを一つに丸めない：「<a href="#cfu-stages">段階によって、このやり方はどう読まれるか</a>」の表の読みは、どれもそのまま使える読みです。</li><li>いつ使うか・何を返すかは、巻末の節「<a href="#cfu-ai">AI がこのページを使うとき</a>」にあります。</li></ul></details>
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
 <details class="sec" id="なぜそれをやるのか" open><summary><h2 class="sec-h2">なぜ、それをやるのか</h2></summary><div class="secbody">
 
@@ -295,6 +295,37 @@
 </tbody>
 </table></div>
 </div>
+
+</div></details><details class="sec" id="ai-がこのページを使うとき" open><summary><h2 class="sec-h2">AI がこのページを使うとき</h2></summary><div class="secbody">
+
+
+<p><a id="cfu-ai"></a>このページは、AI に読ませて使うこともできます。たとえば、目の前の物事を五つの語に当てながら、スケールの決め方や気づきの置き方を一緒に確かめたいときです。そのとき AI に守ってほしいことを、畳みに置いています。</p>
+<details class="acc"><summary>AI に守ってほしいこと</summary>
+
+<h4 id="いつ使うか">いつ使うか</h4>
+<ul>
+<li>目の前の物事が、いまどこで何が起きているかを、五つの語（場・波・縁・渦・束）で見たいとき</li>
+<li>手順の 1 から 3 を、確かめる問いに答えながら一巡したいとき</li>
+</ul>
+<h4 id="定義と検証はほかのページが持つ">定義と検証は、ほかのページが持つ</h4>
+<ul>
+<li>五つの語の定義は、概念ページ「<a href="creation-framework.html">創造の現状分析フレームワークとは</a>」が持ち、仮説とその検証は「<a href="../cs/">創造とは</a>」が持ちます。このページの言い方を、五つの段の定義や検証の結果として引かないでください</li>
+</ul>
+<h4 id="スケールを混ぜない当てはめすぎない">スケールを混ぜない・当てはめすぎない</h4>
+<ul>
+<li>一つの枠の中で当ててください。違う時間や範囲で見えたものを、同じ五つの段の中に並べないでください</li>
+<li>どの段にも収まらない所は、収まらないまま残してください。五つがそろわないことも、そのまま答えとして扱ってください</li>
+</ul>
+<h4 id="例の出どころを分ける">例の出どころを分ける</h4>
+<ul>
+<li>会議の一例は Claude が作った例で、実際の出来事の記録ではありません</li>
+<li>遠い分野の事例は概念ページにあり、原典の記述を Claude が五つの段に当てたものです。構造が似ていると見ているだけで、同じ法則だとは言っていません</li>
+</ul>
+<h4 id="段階ごとの読みを一つに丸めない">段階ごとの読みを一つに丸めない</h4>
+<ul>
+<li>「<a href="#cfu-stages">段階によって、このやり方はどう読まれるか</a>」の表の読みは、どれもそのまま使える読みです。一つの読みに寄せて、正しい使い方として返さないでください</li>
+</ul>
+</details> 
 
 </div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
 
