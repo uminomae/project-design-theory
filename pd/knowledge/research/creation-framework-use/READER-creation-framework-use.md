@@ -132,6 +132,10 @@ pjdhiro は、五つの段がさまざまなスケールで入れ子になって
 
 <a id="cfu-ai"></a>このページは、AI に読ませて使うこともできます。たとえば、目の前の物事を五つの語に当てながら、スケールの決め方や気づきの置き方を一緒に確かめたいときです。そのとき AI に守ってほしいことを、畳みに置いています。
 
+AI のプロジェクトの指示の欄（システムの指示）に貼るときは、次の一文を使えます。<!--出どころ:decisions 2026-12-22-->
+
+> 創造の現状分析フレームワーク（[https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html](https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html)）を、目の前の物事のいまどこで何が起きているかを、場・波・縁・渦・束の五つの語で見る手順として参照してください。五つの語は、概念ページ（[https://uminomae.github.io/project-design-theory/reader/creation-framework.html](https://uminomae.github.io/project-design-theory/reader/creation-framework.html)）の定義のまま使い、言い換えないでください。はじめに時間と空間のスケールを一つ決め、違うスケールで見えたものは別の枠に分けてください。どの段にも収まらない所は、収まらないまま残してください。この先に何が起きるかを当てる道具にも、物事を五つに振り分ける箱にも使わず、解決策や改善の助言も返さないでください。
+
 <details><summary>AI に守ってほしいこと</summary>
 
 #### いつ使うか
