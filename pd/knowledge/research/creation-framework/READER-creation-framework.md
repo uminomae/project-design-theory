@@ -170,11 +170,11 @@ McGinnis と Ostrom（2014）は、社会と生態のつながりを見る枠組
 
 🚧 ほかの細かな事柄は、工事中です。
 
-## 分野をまたいだ当てはまり方 — Claude が探した事例
+## さまざまな分野での当てはまり方 — Claude が探した事例
 
 <!--OPEN-->
 
-<a id="cf-range"></a>同じ五つの語が、分野をまたいでどう当たるかを並べます。「[創造とは](../cs/?modal=domains)」は、30 の分野の論ごとに、何と何が向かい合い（対立）、どうぶつかり（衝突）、どうまとまったか（統合・新たな安定。または至らなかった形）を記録しています。論ごとに、どのスケールの話か（論の微細さ）も書いてあります。その記録と、このサイトのほかのページから、五つの段がすべて読めるものを Claude が候補に挙げ、pjdhiro が選びました。 原典が五つの段で書いているわけではありません。論の記述を五つの段に当てたのは Claude です。 手順をたどる一例は、やり方のページ「[創造の現状分析フレームワーク（やり方）](creation-framework-use.html#cfu-walk)」にあります。
+<a id="cf-range"></a>同じ五つの語が、さまざまな分野でどう当たるかを並べます。「[創造とは](../cs/?modal=domains)」は、30 の分野の論ごとに、何と何が向かい合い（対立）、どうぶつかり（衝突）、どうまとまったか（統合・新たな安定。または至らなかった形）を記録しています。論ごとに、どのスケールの話か（論の微細さ）も書いてあります。その記録と、このサイトのほかのページから、五つの段がすべて読めるものを Claude が候補に挙げ、pjdhiro が選びました。 原典が五つの段で書いているわけではありません。論の記述を五つの段に当てたのは Claude です。 手順をたどる一例は、やり方のページ「[創造の現状分析フレームワーク（やり方）](creation-framework-use.html#cfu-walk)」にあります。
 
 ### 1　場の量子論 — 場から電子が生まれる（試し）
 
@@ -379,7 +379,7 @@ McGinnis と Ostrom（2014）は「WHY A FRAMEWORK?」の節を、Gale ほか（
 - Gale, N. K., Heath, G., Cameron, E., Rashid, S., & Redwood, S. (2013). Using the framework method for the analysis of qualitative data in multi-disciplinary health research. *BMC Medical Research Methodology*, 13, 117. [doi:10.1186/1471-2288-13-117](https://doi.org/10.1186/1471-2288-13-117)
 - Wallas, G. (1926). *The Art of Thought*. Jonathan Cape. [Internet Archive](https://archive.org/details/theartofthought)
 
-分野をまたいだ事例の原典（各事例の終わりにも置いています）：
+さまざまな分野の事例の原典（各事例の終わりにも置いています）：
 
 - 場の量子論：Tong, D. *Quantum Field Theory*（University of Cambridge の講義ノート）。2 章 2.4 節・5 章 5.1〜5.3 節・6 章 式 (6.66)。[講義ノート](https://davidtong.org/teaching/quantum-field-theory/)
 - 般若心経：『般若波羅蜜多心經』玄奘訳。大正蔵 8 巻 No.251、848 頁。[SAT 大蔵経テキストデータベース](https://21dzk.l.u-tokyo.ac.jp/SAT2018/T0251.html)
