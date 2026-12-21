@@ -708,7 +708,8 @@
     "https://uminomae.github.io/project-design-theory/blog/posts/2026-11-28-friday.html",
     "https://uminomae.github.io/project-design-theory/blog/posts/2026-11-28-kousou-confusion.html",
     "https://uminomae.github.io/project-design-theory/blog/posts/2026-11-28-opinion-bending.html",
-    "https://uminomae.github.io/project-design-theory/blog/posts/2026-12-13-psyche-asis.html"
+    "https://uminomae.github.io/project-design-theory/blog/posts/2026-12-13-psyche-asis.html",
+    "https://uminomae.github.io/project-design-theory/blog/posts/2026-12-22-note-gemini.html"
    ]
   },
   {
@@ -789,6 +790,26 @@
    "calls": [
     "https://uminomae.github.io/project-design-theory/blog/",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/blog/posts/2026-12-22-note-gemini.html",
+   "path": "blog/posts/2026-12-22-note-gemini.html",
+   "title": "note に「Geminiと図とthree.jsの2026年」を出した記録 | pjdhiro blog | Project Design",
+   "lang": "ja",
+   "knowledgeType": "log",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-question",
+   "ditaType": "pdRecord",
+   "status": null,
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/blog/"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/blog/",
+    "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/ks/"
    ]
   },
   {
@@ -6606,7 +6627,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.026",
+   "version": "1.027",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
