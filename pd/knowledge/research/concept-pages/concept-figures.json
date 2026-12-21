@@ -759,6 +759,27 @@
       "zoom_title": "エフェクチュエーションのクラス図"
     },
     {
+      "id": "quantum-field-theory-definition",
+      "page": "quantum-field-theory",
+      "anchor": "READER-quantum-field-theory.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "場の量子論を一つのクラスとして、もとに置くもの・粒子・扱えるもの・つながり・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-quantum-field-theory.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-quantum-field-theory-definition.svg",
+      "alt": "中央に「場の量子論」の Class（もとに置くもの・粒子・扱えるもの）があります。創造の現状分析フレームワーク・創造の形とのつながりの線と、読み違えを止める制約の注があります。",
+      "caption": "場の量子論を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-21",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "場の量子論のクラス図"
+    },
+    {
       "id": "heart-sutra-definition",
       "page": "heart-sutra",
       "anchor": "READER-heart-sutra.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",

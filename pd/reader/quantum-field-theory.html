@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/quantum-field-theory.html を直接編集しないでください。
+  正本:   knowledge/research/quantum-field-theory/READER-quantum-field-theory.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「場の量子論とは」のページです（工事中）。場の量子論（quantum field theory）を定義する概念ページ。空間に広がった場をもとに置き、場を量子化して、粒子を場の励起として描く物理の枠組みを、David Tong の講義ノートを原典に、粒子がどこから来るかの一点に絞って解説する。
+  引いた外の出典は David Tong の講義ノート「Quantum Field Theory」（0 章・2 章・5 章）で、Claude が本文を確かめた。Royal Institution の講演の動画を埋め込むが、動画の中身は本文の出所にしていない。定義の文は Claude の案。創造の5段階への当てはめは Claude の仮。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="ext-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
+    <title>場の量子論とは | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/quantum-field-theory.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="場の量子論（quantum field theory）を定義する概念ページ。空間に広がった場をもとに置き、場を量子化して、粒子を場の励起として描く物理の枠組みを、David Tong の講義ノートを原典に、粒子がどこから来るかの一点に絞って解説する。">
+    <meta property="og:title" content="場の量子論とは">
+    <meta property="og:description" content="場の量子論（quantum field theory）を定義する概念ページ。空間に広がった場をもとに置き、場を量子化して、粒子を場の励起として描く物理の枠組みを、David Tong の講義ノートを原典に、粒子がどこから来るかの一点に絞って解説する。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/quantum-field-theory.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="場の量子論とは">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-21">
+    <meta property="article:modified_time" content="2026-12-21">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "場の量子論とは",
+          "description": "場の量子論（quantum field theory）を定義する概念ページ。空間に広がった場をもとに置き、場を量子化して、粒子を場の励起として描く物理の枠組みを、David Tong の講義ノートを原典に、粒子がどこから来るかの一点に絞って解説する。",
+          "keywords": "場の量子論, quantum field theory, QFT, 場, 粒子, 励起, David Tong, 概念ページ, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/quantum-field-theory.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/quantum-field-theory.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "場の量子論", "url": "https://uminomae.github.io/project-design-theory/reader/quantum-field-theory.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "ja",
+          "datePublished": "2026-12-21",
+          "dateModified": "2026-12-21",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "場の量子論"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「場の量子論とは」のページです（工事中）。場の量子論（quantum field theory）を定義する概念ページ。空間に広がった場をもとに置き、場を量子化して、粒子を場の励起として描く物理の枠組みを、David Tong の講義ノートを原典に、粒子がどこから来るかの一点に絞って解説する。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2026-12-21<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/quantum-field-theory/READER-quantum-field-theory.md">GitHub の原稿</a><br>
+                注記：まだ中途半端なページです。定義の文は仮です。名前の来歴、段階の受け取られ方は工事中です。
+            </div>
+            <header class="reader-hero">
+                <h1>場の量子論とは <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">粒子は、場から現れる</p>
+            </header>
+            <article class="reader-article prose-block">
+<!-- 工事中（2026-12-21）。reader/quantum-field-theory.html に組み立てる（noindex）。種類は外部ライブラリの概念ページ（pdTerm）。原典は Tong の講義ノート「Quantum Field Theory」。本文の一文ごとに、講義ノートの章・節・式で出所を確かめた。四元数・SU(2) との結び目は、このページでは書かない（Claude の読みで埋めない）。 -->
+
+<div class="reader-lead glow-card" id="qft-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、Claude が David Tong の講義ノートを原典で読み、場の量子論で、粒子がどこから来ると考えられているかを解説しています。</p>
+<p>問い：電子や光のような粒子は、どこから来るのでしょうか。</p>
+<p>今のところの答え：場の量子論は、空間に広がった場をもとに置き、粒子を、場を量子化したあとに現れる、場のゆれ（励起）として描きます。</p>
+<p>骨格：これまでの言われ方と名前から始め、この枠組みが要ったわけと細かな事柄を見て、一旦の定義を置き、創造の5段階とこのサイトの中での使われ方へと進みます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">注意</span>このページは、物理の教科書の標準の説明を、式を使わずに短く紹介するものです。講義ノートの英文の訳は Claude の訳です。</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>電子や光のような粒子は、どこから来るのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>場の量子論では、場がもとにあり、粒子は場から導かれるものと見ます。粒子は、場を量子化したあとに初めて現れます（Tong の講義ノート、0 章）。</p>
+<p>光（光子）は電磁場から、電子は電子の場から現れます。自然に現れる基本の粒子の種類ごとに、一つずつ場があります（同じ所）。</p>
+</div>
+
+<details id="fig-quantum-field-theory-definition-props" data-peek hidden><summary>場の量子論のクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：外部ライブラリ（ext-lib）</li>
+<li>クラス：「場の量子論」</li>
+<li>性質（属性）：「もとに置くもの」「粒子」「扱えるもの」</li>
+<li>つながり（関連）：「創造の現状分析フレームワーク」「創造の形」</li>
+<li>制約：「粒子を、はじめからある小さな玉と読まない」「真空を、何も無い所と読まない」「真空のエネルギーの問いを、解けたと読まない」「物理の外の話に重ねるたとえを、物理の主張と読まない」</li>
+<li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>場の量子論のクラス図</b> <a class="info-i" href="#fig-quantum-field-theory-definition-props" aria-label="場の量子論のクラス図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-quantum-field-theory-definition" data-zoom data-zoom-title="場の量子論のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 608" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「場の量子論」の Class（もとに置くもの・粒子・扱えるもの）があります。創造の現状分析フレームワーク・創造の形とのつながりの線と、読み違えを止める制約の注があります。">
+<rect width="1200" height="608" fill="#ffffff"/>
+<rect x="300.0" y="110" width="600" height="246" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">場の量子論</text>
+<rect x="300.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="375.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="375.0,70 375.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M367.0,94.0 L375.0,110 L383.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="385.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="300.0" y1="178" x2="900.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#場の量子論を一旦どう定義するか" aria-label="性質「もとに置くもの」の章へ"><title>性質「もとに置くもの」の章へ</title>
+<rect class="uml-link__hit" x="306.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="318.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">もとに置くもの：場（基本の粒子の種類ごとに一つ）</text>
+<text x="886.0" y="219" font-size="14" text-anchor="end" fill="#334155">«教科書の事実»</text>
+</a>
+<a class="uml-link" href="#場の量子論を一旦どう定義するか" aria-label="性質「粒子」の章へ"><title>性質「粒子」の章へ</title>
+<rect class="uml-link__hit" x="306.0" y="241" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="318.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">粒子：場を量子化したあとに現れる、場の励起</text>
+<text x="886.0" y="275" font-size="14" text-anchor="end" fill="#334155">«教科書の事実»</text>
+</a>
+<a class="uml-link" href="#場の量子論を一旦どう定義するか" aria-label="性質「扱えるもの」の章へ"><title>性質「扱えるもの」の章へ</title>
+<rect class="uml-link__hit" x="306.0" y="297" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="318.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">扱えるもの：粒子の数が決まっていない状態</text>
+<text x="886.0" y="331" font-size="14" text-anchor="end" fill="#334155">«教科書の事実»</text>
+</a>
+<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="68" font-size="16" text-anchor="middle" fill="#0f172a">創造の現状分析フレームワーク</text>
+<text x="145" y="92" font-size="11" text-anchor="middle" fill="#334155">やり方のページの事例 1 で、五つの語に当てる</text>
+<polyline points="270,73.0 300.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="ldd-creation.html" aria-label="創造の形のページへ"><title>創造の形のページへ</title>
+<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">創造の形</text>
+<text x="145" y="184" font-size="13" text-anchor="middle" fill="#334155">名前の付き方の話に、場の励起を添える</text>
+<path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<polyline points="270,165.0 300.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
+<rect x="955.0" y="40" width="225.0" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1067.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1067.0" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+</a>
+<polyline points="900.0,134 915.0,134 915.0,68 939.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M955.0,68 L939.0,76.0 L939.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<rect x="955.0" y="120" width="225.0" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1067.0" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1067.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+</a>
+<polyline points="900.0,134 915.0,134 915.0,148 939.0,148.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M955.0,148 L939.0,156.0 L939.0,140.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1172.0" y="196" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
+<text x="923.0" y="212" font-size="14" text-anchor="start" fill="#334155">実現</text>
+<rect x="20" y="436" width="1160" height="152" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="470" font-size="17" text-anchor="start" fill="#0f172a">{粒子を、はじめからある小さな玉と読まない}</text>
+<text x="36" y="502" font-size="17" text-anchor="start" fill="#0f172a">{真空を、何も無い所と読まない}</text>
+<text x="36" y="534" font-size="17" text-anchor="start" fill="#0f172a">{真空のエネルギーの問いを、解けたと読まない}</text>
+<text x="36" y="566" font-size="17" text-anchor="start" fill="#0f172a">{物理の外の話に重ねるたとえを、物理の主張と読まない}</text>
+<polyline points="900.0,336 1192,336 1192,512.0 1180,512.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>場の量子論を一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
+
+<details class="acc"><summary>要点 — 定義・このページの視点・固さ</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>中身</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="項目">このページの定義</td>
+<td data-label="中身">空間に広がった場をもとに置き、場を量子化して、粒子を場の励起として描く、物理の枠組み</td>
+</tr>
+<tr>
+<td data-label="項目">このページの視点</td>
+<td data-label="中身">粒子がどこから来るかの一点に絞り、教科書の標準の説明を原典の節で確かめて並べる</td>
+</tr>
+<tr>
+<td data-label="項目">固さ</td>
+<td data-label="中身">本文の物理の記述は、教科書の標準の説明です。創造の5段階への当てはめは、Claude の仮です</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="場の量子論はこれまでどう言われてきたか" open><summary><h2 class="sec-h2">場の量子論は、これまでどう言われてきたか</h2></summary><div class="secbody">
+
+
+<p><a id="qft-sayings"></a>講義ノートを書いた David Tong が、一般の聞き手に向けて話した講演があります。講演の題は「量子場：宇宙の本当の構成要素」です。</p>
+<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/zNVQfWC_evg" title="動画「Quantum Fields: The Real Building Blocks of the Universe - with David Tong」（The Royal Institution・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=zNVQfWC_evg">Quantum Fields: The Real Building Blocks of the Universe - with David Tong</a>」（The Royal Institution・YouTube）</figcaption></figure>
+
+<p>講義ノートは、古い物理での電子と光の扱いの違いから始まります。古い物理では、電子は自然のいちばん小さな部品と置かれていました。光は、電磁場のさざ波として、場から導かれるものでした（0 章）。</p>
+<p>量子の世界では、電子も光も、波のようにも粒子のようにもふるまいます。では、粒子と場のどちらをもとに置けばよいのか、と Tong は問います（0 章）。講義ノートの答えは、場をもとに置く見方がいちばん役に立つ、です（0 章）。</p>
+<p>物理学者の Julian Schwinger の言葉も、講義ノートに引かれています。場の方程式から始めると、粒子ははじめからそこにはない。場の方程式を解いたときに、粒子が現れるのが見える、という言葉です（5.3 節）。</p>
+</div></details><details class="sec" id="場の量子論という名前はどこから来たか" open><summary><h2 class="sec-h2">場の量子論という名前は、どこから来たか</h2></summary><div class="secbody">
+
+
+<p><a id="qft-origin"></a>英語では quantum field theory と呼ばれ、QFT と略されます（0 章）。</p>
+<p>名前のとおり、場を量子化する理論です。量子化は、古い物理の式から量子の理論を作る手順です。講義ノートの 2 章は、古い物理の量を演算子に置き換える手順（正準量子化）を、場に当てていきます（2.1 節）。</p>
+<p>🚧 名前が初めて使われた時期と人は、工事中です。</p>
+</div></details><details class="sec" id="なぜ場の量子論が要ったのか" open><summary><h2 class="sec-h2">なぜ、場の量子論が要ったのか</h2></summary><div class="secbody">
+
+
+<p><a id="qft-why"></a>Tong は、なぜ場の量子論なのか、に二つの答えを挙げています（0 章）。</p>
+<p>一つめは、量子力学と特殊相対論を合わせると、粒子の数が保たれなくなるからです。粒子は、宇宙の始まりに作られて、ずっと残るものではありません。粒子は生まれ、消えます。一つの粒子を表す式を、相対論に合うように書き直そうとすると、どれもうまくいきません。粒子の数が決まっていない状態を扱うために、新しい枠組みが要りました。それが場の量子論です（0 章）。</p>
+<p>二つめは、同じ種類の粒子は、どれもまったく同じだからです。80 億光年先の超新星から来た陽子と、地球の加速器で作った陽子は、まったく同じです。Tong は、宇宙を満たす同じ「もと」から作られているので同じなのだ、という説明を挙げ、だいたいそのとおりのことが起きている、と書いています。その「もと」が、陽子の場です。詳しく見れば、クォークとグルーオンの場です（0 章）。</p>
+</div></details><details class="sec" id="場の量子論の陰に隠れる細かな事柄" open><summary><h2 class="sec-h2">場の量子論の陰に隠れる細かな事柄</h2></summary><div class="secbody">
+
+
+<p><a id="qft-details"></a>粒子が場から現れる、の一言の下には、細かな区別があります。講義ノートで確かめた所を、五つ挙げます。</p>
+<ul>
+<li><strong>場は、無数の振動の重ね合わせとして書けます</strong>。場は、運動量ごとに違う振動数でゆれる、無数の単振動の重ね合わせとして書けます。場を量子化することは、その無数の振動を量子化することです（2.1 節）。</li>
+<li><strong>真空は、粒子が一つもない、いちばん低いエネルギーの状態です</strong>。そこに、粒子を一つ生む演算子（生成演算子）を当てると、粒子が一つある状態になります。何度も当てると、粒子がいくつもある状態になります（2.3〜2.4 節）。</li>
+<li><strong>場のスピンが、粒子の性質を決めます</strong>。スピン 0 の場を量子化すると、スピン 0 の粒子が現れます（2.4 節）。スピン 1/2 の場は、フェルミ粒子として量子化しなければなりません。整数のスピンの場はボース粒子として、半整数のスピンの場はフェルミ粒子として量子化する、という定理があります（スピンと統計の定理、5.2 節）。</li>
+<li><strong>やり方を取り違えると、理論が成り立ちません</strong>。スピン 1/2 の場を、スピン 0 の場と同じやり方で量子化すると、エネルギーに底がなくなります（5.1〜5.2 節）。フェルミ粒子として量子化すると、二つの粒子が同じ状態に入れなくなります（パウリの排他原理、5.2.1 節）。止まっている粒子は、固有の角運動量 1/2 をもちます（同じ所）。</li>
+<li><strong>真空のエネルギーには、解けていない問いがあります</strong>。真空のエネルギーは、計算すると無限大になり、ふだんはゼロに置き直して扱います（2.3 節）。けれど重力は、そのエネルギーも感じるはずです。真空のエネルギーは宇宙定数として表れるはずなのに、なぜ表れないのか、表れるなら何がそれをきわめて正確に打ち消しているのか。誰も答えを知らない、と Tong は書いています（宇宙定数の問題、2.3.1 節）。一方で、真空のゆらぎのエネルギーの差は、二枚の板の間の力（カシミール力）として測れます。1948 年に予言され、10 年後に観測されました（2.3.2 節）。</li>
+</ul>
+<p>🚧 ほかの細かな事柄は、工事中です。</p>
+</div></details><details class="sec" id="場の量子論を一旦どう定義するか" open><summary><h2 class="sec-h2">場の量子論を、一旦どう定義するか</h2></summary><div class="secbody">
+
+
+<p><a id="qft-definition"></a>このページは、場の量子論を、次のように一旦置きます。定義の文は、講義ノートの 0 章と 2.4 節から Claude がまとめた案です。</p>
+<p><strong>場の量子論とは、空間に広がった場をもとに置き、場を量子化して、粒子を場の励起として描く、物理の枠組みです。基本の粒子の種類ごとに、一つずつ場があります。粒子の数が決まっていない状態を扱えます。</strong></p>
+</div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
+
+
+<div class="cp-stage-tools">
+<a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
+</div>
+
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の五段階：構造とプロセス（Five Stages of Creation）。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+
+<p><a id="qft-five-stages"></a>やり方のページ「<a href="creation-framework-use.html">創造の現状分析フレームワークで物事を見る</a>」の事例 1 で、場から電子が生まれる教科書の説明を、場・波・縁・渦・束の五つの語に当てています。原典は五つの段で書いていません。当てたのは Claude で、仮です。</p>
+</div></details><details class="sec" id="このサイトの中で場の量子論は何を指すか" open><summary><h2 class="sec-h2">このサイトの中で、場の量子論は何を指すか</h2></summary><div class="secbody">
+
+
+<p><a id="qft-in-site"></a>このサイトでは、場の量子論を、次の所で引いています。どれも、構造が似ていると見ているだけで、同じ法則だとは言っていません。</p>
+<ul>
+<li><a href="creation-framework-use.html">創造の現状分析フレームワークで物事を見る</a>：事例 1 で、場から電子が生まれる説明を、五つの語に当てています</li>
+<li><a href="ldd-creation.html">創造は、どんな形をしているのか — Love駆動開発</a>：電子という名前が、場のある揺れ方に人が当てた言葉である所を、名前の付き方の話に添えています</li>
+<li><a href="looking-closer.html">重力の井戸とは：細かく見ていくと、何が起きるか</a>：電荷のまわりの電子と陽電子の対が、電荷を遮る話を引いています</li>
+</ul>
+</div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中</p>
+<p>他の単語は、<a href="mind-state-words.html">心の状態で言葉はどう誤解されるのか</a>で見られます。</p>
+</div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+
+
+<ul>
+<li>真空のエネルギーは、なぜ宇宙定数に表れないのか。</li>
+<li>場から粒子が現れる、という説明を、物理の外の物事を見るのに借りるとき、どこまで似ていると言えるのか。</li>
+</ul>
+</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+<p>David Tong の講義ノート「Quantum Field Theory」の 0 章・2.1 節・2.3〜2.4 節・5.1〜5.3 節を、Claude が本文で読んで確かめました。動画の題とチャンネルは、YouTube の動画の情報で確かめました。動画の中身は、このページの本文の出所にしていません。このサイトの中での使われ方は、Claude が公開のページから並べました。定義の文は Claude の案で、pjdhiro の判定を待っています。</p>
+</div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>Tong, D. <em>Quantum Field Theory</em>（University of Cambridge Part III Mathematical Tripos の講義ノート）. <a href="https://davidtong.org/teaching/quantum-field-theory/">講義ノートのページ</a>。引いた所：0 章 Introduction（1 章の PDF の冒頭）・2.1 節・2.3 節・2.3.1 節・2.3.2 節・2.4 節・5.1〜5.3 節</li>
+<li>The Royal Institution.「<a href="https://www.youtube.com/watch?v=zNVQfWC_evg">Quantum Fields: The Real Building Blocks of the Universe - with David Tong</a>」（YouTube）</li>
+</ul>
+</details>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="site-architecture.html">このサイトのページの種類</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

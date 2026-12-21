@@ -1600,6 +1600,14 @@ PAGES = [
         "flow",
     ),
     (
+        # 場の量子論とは（工事中）。場をもとに置き、粒子を場の励起として描く物理の枠組みを、Tong の講義ノートを原典に
+        # 定義する外部ライブラリの概念ページ。やり方のページ creation-framework-use.html の事例 1 から呼ばれる（2026-12-21）
+        ROOT / "knowledge/research/quantum-field-theory/READER-quantum-field-theory.md",
+        ROOT / "scripts/reader-quantum-field-theory-template.html",
+        ROOT / "reader/quantum-field-theory.html",
+        "flow",
+    ),
+    (
         # 忍術の伝書に書かれた、心の持ち方（工事中）。萬川集海・正忍記・忍秘伝の心の持ち方の条を、写本の画像で読んで
         # 書ごとに並べる。翻字は崩し字を Claude が読んだもの。画像は載せず所蔵者のビューアへリンク（2026-12-11）
         ROOT / "knowledge/research/ninja-mind/READER-ninja-mind.md",

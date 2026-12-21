@@ -744,6 +744,20 @@
       "override": {}
     },
     {
+      "id": "quantum-field-theory",
+      "title": "場の量子論とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/quantum-field-theory/READER-quantum-field-theory.md",
+      "html": "pd/reader/quantum-field-theory.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "yes", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "origin": {"value": "partial", "note": "英語の名前と略だけ。初めて使われた時期と人は「🚧 工事中」（2026-12-21）"},
+        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"}
+      }
+    },
+    {
       "id": "enneagram",
       "title": "エニアグラムとは",
       "type": "concept",
