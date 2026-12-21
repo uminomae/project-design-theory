@@ -81,6 +81,7 @@
     "https://uminomae.github.io/project-design-theory/reader/emotion.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-contagion.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-interpersonal.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/enneagram.html",
     "https://uminomae.github.io/project-design-theory/reader/euler-formula.html",
@@ -164,6 +165,7 @@
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
+    "https://uminomae.github.io/project-design-theory/reader/psychological-safety-interpersonal.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-well-being.html",
     "https://uminomae.github.io/project-design-theory/reader/quantum-field-theory.html",
@@ -208,6 +210,7 @@
     "https://uminomae.github.io/project-design-theory/reader/three-axes.html",
     "https://uminomae.github.io/project-design-theory/reader/time.html",
     "https://uminomae.github.io/project-design-theory/reader/to-james.html",
+    "https://uminomae.github.io/project-design-theory/reader/trust-interpersonal.html",
     "https://uminomae.github.io/project-design-theory/reader/trust.html",
     "https://uminomae.github.io/project-design-theory/reader/uml.html",
     "https://uminomae.github.io/project-design-theory/reader/unmeasured-abilities.html",
@@ -2433,6 +2436,35 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/empathy-interpersonal.html",
+   "path": "pd/reader/empathy-interpersonal.html",
+   "title": "共感を、人間関係のスキルの四つの段で読む | Project Design",
+   "lang": "ja",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-question",
+   "ditaType": "concept",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/empathy.html",
+    "https://uminomae.github.io/project-design-theory/reader/interpersonal-abilities.html",
+    "https://uminomae.github.io/project-design-theory/reader/psychological-safety-interpersonal.html",
+    "https://uminomae.github.io/project-design-theory/reader/trust-interpersonal.html",
+    "https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html"
+   ],
+   "adapts": {
+    "hub": "人間関係のスキル",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
+     "https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html"
+    ]
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/empathy.html",
    "path": "pd/reader/empathy.html",
    "title": "共感とは | Project Design",
@@ -2442,7 +2474,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.063",
+   "version": "1.064",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -2459,6 +2491,7 @@
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-contagion.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-interpersonal.html",
     "https://uminomae.github.io/project-design-theory/reader/influences-psychology.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
@@ -3469,7 +3502,6 @@
     "https://uminomae.github.io/project-design-theory/reader/emotion-history.html",
     "https://uminomae.github.io/project-design-theory/reader/emotion.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
-    "https://uminomae.github.io/project-design-theory/reader/empathy-interpersonal.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/euler-formula.html",
     "https://uminomae.github.io/project-design-theory/reader/euler-unfolded.html",
@@ -3522,7 +3554,6 @@
     "https://uminomae.github.io/project-design-theory/reader/project-word-misreadings.html",
     "https://uminomae.github.io/project-design-theory/reader/project.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/psychological-safety-interpersonal.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-well-being.html",
     "https://uminomae.github.io/project-design-theory/reader/quantum-field-theory.html",
@@ -5496,6 +5527,34 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/psychological-safety-interpersonal.html",
+   "path": "pd/reader/psychological-safety-interpersonal.html",
+   "title": "心理的安全性を、人間関係のスキルの四つの段で読む | Project Design",
+   "lang": "ja",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-question",
+   "ditaType": "concept",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/interpersonal-abilities.html",
+    "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html",
+    "https://uminomae.github.io/project-design-theory/reader/trust-interpersonal.html",
+    "https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html"
+   ],
+   "adapts": {
+    "hub": "人間関係のスキル",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html",
+     "https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html"
+    ]
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html",
    "path": "pd/reader/psychological-safety.html",
    "title": "心理的安全性とは | Project Design",
@@ -5505,7 +5564,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "beta",
-   "version": "1.060",
+   "version": "1.061",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -5522,6 +5581,7 @@
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/psychological-safety-interpersonal.html",
     "https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html",
     "https://uminomae.github.io/project-design-theory/reader/trust.html"
    ]
@@ -6301,6 +6361,7 @@
     "https://uminomae.github.io/project-design-theory/reader/emotion.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-contagion.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-interpersonal.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/enneagram.html",
     "https://uminomae.github.io/project-design-theory/reader/euler-formula.html",
@@ -6385,6 +6446,7 @@
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
+    "https://uminomae.github.io/project-design-theory/reader/psychological-safety-interpersonal.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-well-being.html",
     "https://uminomae.github.io/project-design-theory/reader/quantum-field-theory.html",
@@ -6429,6 +6491,7 @@
     "https://uminomae.github.io/project-design-theory/reader/three-axes.html",
     "https://uminomae.github.io/project-design-theory/reader/time.html",
     "https://uminomae.github.io/project-design-theory/reader/to-james.html",
+    "https://uminomae.github.io/project-design-theory/reader/trust-interpersonal.html",
     "https://uminomae.github.io/project-design-theory/reader/trust.html",
     "https://uminomae.github.io/project-design-theory/reader/uml.html",
     "https://uminomae.github.io/project-design-theory/reader/unmeasured-abilities.html",
@@ -6540,7 +6603,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.025",
+   "version": "1.026",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -7132,6 +7195,34 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/trust-interpersonal.html",
+   "path": "pd/reader/trust-interpersonal.html",
+   "title": "信頼を、人間関係のスキルの四つの段で読む | Project Design",
+   "lang": "ja",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-question",
+   "ditaType": "concept",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/interpersonal-abilities.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
+    "https://uminomae.github.io/project-design-theory/reader/trust.html",
+    "https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html"
+   ],
+   "adapts": {
+    "hub": "人間関係のスキル",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/trust.html",
+     "https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html"
+    ]
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/trust.html",
    "path": "pd/reader/trust.html",
    "title": "信頼とは | Project Design",
@@ -7141,7 +7232,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.040",
+   "version": "1.041",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -7173,7 +7264,8 @@
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html",
     "https://uminomae.github.io/project-design-theory/reader/self-realization.html",
-    "https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html"
+    "https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html",
+    "https://uminomae.github.io/project-design-theory/reader/trust-interpersonal.html"
    ]
   },
   {
