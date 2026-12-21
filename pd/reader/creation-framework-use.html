@@ -103,13 +103,13 @@
         <div class="reader-wrap">
             <div class="draft-banner">
                 <b>この記事は AI（Claude Opus 5.5）が調査し、判断し、執筆しています。</b>最終更新：2026-12-22<br>
-                最終レビュー：まだ受けていません。<br>
+                最終レビュー：ChatGPT（gpt-6.2-astra）・2026-12-22・<a href="https://github.com/uminomae/project-design-theory/blob/96f54c22903207237f431ef92bbcc655760b1aa0/pd/knowledge/research/creation-framework-use/READER-creation-framework-use.md">ver. 1.008</a>。そのあとに更新があります。<br>
                 状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/creation-framework-use/READER-creation-framework-use.md">GitHub の原稿</a><br>
                 注記：まだ途中のページです。
             </div>
             <header class="reader-hero">
-                <h1>創造の現状分析フレームワーク（やり方） <span class="reader-version" data-reader-version="1.008" title="版。直すたびに 0.001 上がります">ver. 1.008</span></h1>
+                <h1>創造の現状分析フレームワーク（やり方） <span class="reader-version" data-reader-version="1.009" title="版。直すたびに 0.001 上がります">ver. 1.009</span></h1>
                 <p class="reader-subtitle">スケールを決め、その枠の中で五つの語に当てる</p>
             </header>
             <article class="reader-article prose-block">
@@ -118,7 +118,7 @@
 <div class="reader-lead glow-card" id="cfu-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の見方を Claude がまとめ、<a href="creation-framework.html">創造の現状分析フレームワーク</a>を使って、目の前の物事を見るやり方を書いています。</p>
 <p>問い：五つの語（場・波・縁・渦・束）を、目の前の物事にどう当てればよいのでしょうか。</p>
-<p>今のところの答え：時間と空間のどのスケールで見るかを先に決め、その枠の中で、五つの語の定義に当てます。違うスケールで見えたものは、別の枠に分けます。</p>
+<p>今のところの答え：時間と空間のスケールを先に決めて枠を置き、その中で五つの語の定義に当て、生まれた気づきを次の問いとして置きます。</p>
 <p>骨格：なぜやるのかを置き、スケールを決める、五つの語に当てる、気づきを置く、の三つの手順を順に進み、会議の一例でたどって、段階ごとの読まれ方で終えます。</p>
 </div>
 
@@ -154,7 +154,6 @@
 <text x="1320" y="40" font-size="17" text-anchor="middle" fill="#64748b">«use»（やり方を書いたページ）0 枚</text>
 <rect x="30" y="80" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="40" y="103" font-size="15" fill="#0f172a">創造の現状分析フレームワークとは</text>
-<path d="M570,156 C430,156 470,97.0 330,97.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <path d="M570,200 C430,200 470,97.0 330,97.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <path d="M570,244 C430,244 470,97.0 330,97.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <rect x="570" y="80" width="360" height="192" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -166,19 +165,19 @@
 <figcaption>手順と、考え方のページ（章から描いた図）</figcaption>
 </figure>
 
-<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>定義は概念ページが持つ：五つの語の定義は「<a href="creation-framework.html">創造の現状分析フレームワークとは</a>」が持ちます。このページの言い方を、五つの段の定義や検証の結果として引かないでください。</li><li>スケールを混ぜない：一つの枠の中で当てます。違う時間や範囲で見えたものを、同じ五つの段の中に並べないでください。</li><li>当てはめすぎない：どの段にも収まらない所は、収まらないまま残します。五つがそろわないことも、そのまま答えとして扱ってください。</li><li>例の出どころを分ける：会議の一例は Claude が作った例で、実際の出来事の記録ではありません。遠い分野の事例は概念ページにあり、構造が似ていると見ているだけで、同じ法則だとは言っていません。</li><li>段階ごとの読みを一つに丸めない：「<a href="#cfu-stages">段階によって、このやり方はどう読まれるか</a>」の表の読みは、どれもそのまま使える読みです。</li><li>いつ使うか・何を返すかは、巻末の節「<a href="#cfu-ai">AI がこのページを使うとき</a>」にあります。</li></ul></details>
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>定義の置き場を分ける：五段階の暫定の定義と仮説の検証は「創造とは」に、分析の枠としての定義は「<a href="creation-framework.html">創造の現状分析フレームワークとは</a>」にあります。このページの例を、検証の結果として引かないでください。</li><li>スケールを混ぜない：一つの枠の中で当てます。違う時間や範囲で見えたものを、同じ五つの段の中に並べないでください。</li><li>当てはめすぎない：どの段にも収まらない所は、収まらないまま残します。五つがそろわないことも、そのまま答えとして扱ってください。</li><li>例の出どころを分ける：会議の一例は Claude が作った例で、実際の出来事の記録ではありません。遠い分野の事例は概念ページにあり、構造が似ていると見ているだけで、同じ法則だとは言っていません。</li><li>段階ごとの読みを一つに丸めない：「<a href="#cfu-stages">段階によって、このやり方はどう読まれるか</a>」の表の読みは、どれもそのまま使える読みです。</li><li>いつ使うか・何を返すかは、巻末の節「<a href="#cfu-ai">AI がこのページを使うとき</a>」にあります。</li></ul></details>
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
 <details class="sec" id="なぜそれをやるのか" open><summary><h2 class="sec-h2">なぜ、それをやるのか</h2></summary><div class="secbody">
 
 
-<p><a id="cfu-why"></a>当てると、いまどこで何が起きているかへの気づきが生まれます。その気づきが次の渦を生むことが、この枠の狙いです（<a href="creation-framework.html#cf-five-stages" data-import="creation-framework.html#cf-five-stages-doc" data-import-title="気づきという渦">気づきを渦と見る考え方</a>）。</p>
-<p>五つの段は、さまざまなスケールで入れ子になって起きます（<a href="creation-framework.html#cf-scale" data-import="creation-framework.html#cf-scale-doc" data-import-title="スケールと入れ子">スケールと入れ子</a>）。そのため、手順は、スケールを決めることから始めます。</p>
+<p><a id="cfu-why"></a>当てると、いまどこで何が起きているかに気づくことがあります。pjdhiro は、その気づきが次の渦を生むことを、この枠の狙いと見ています（<a href="creation-framework.html#cf-five-stages" data-import="creation-framework.html#cf-five-stages-doc" data-import-title="気づきという渦">気づきを渦と見る考え方</a>）。</p>
+<p>pjdhiro は、五つの段がさまざまなスケールで入れ子になって起きると見ています（<a href="creation-framework.html#cf-scale" data-import="creation-framework.html#cf-scale-doc" data-import-title="スケールと入れ子">スケールと入れ子</a>）。そのため、手順は、スケールを決めることから始めます。</p>
 </div></details><details class="sec" id="手順" open><summary><h2 class="sec-h2">手順</h2></summary><div class="secbody">
 
 
 <p><a id="cfu-steps"></a>手順は三つで、この順に進みます。一つの物事を見るたびに、1 から 3 までを一巡します。</p>
 <h3 id="1-スケールを決める--時間と空間">1　スケールを決める — 時間と空間</h3>
-<p><a id="cfu-scale"></a>時間と空間のどのスケールで見ているかを、はじめに決めます。五つの段は入れ子で起きるので、スケールを決めないまま当てると、長い時間の渦と、短い時間の波とが、一つの絵の中で混ざります。</p>
+<p><a id="cfu-scale"></a>時間と空間のどのスケールで見ているかを、はじめに決めます。スケールを決めないまま当てると、違うスケールで見えたものが、一つの絵の中で混ざります。</p>
 <p>確かめる問いは、次の三つです。</p>
 <ul>
 <li>時間のスケールはどれか。たとえば、一つの対話・一つの仕事・数年の歩み。</li>
@@ -186,10 +185,9 @@
 <li>違うスケールで見えたものを、別の枠に分けたか。</li>
 </ul>
 <p>決めるのは、どのスケールで見ているかだけです。どのスケールが正しいかは決めません。別のスケールで見えたものは捨てずに、別の枠として並べておきます。</p>
-<p>スケールと入れ子の考え方は、<a href="creation-framework.html#cf-scale" data-import="creation-framework.html#cf-scale-doc" data-import-title="スケールと入れ子">概念ページの節</a>で開けます。</p>
 <h3 id="2-五つの語に当てる--いまどの段か">2　五つの語に当てる — いまどの段か</h3>
 <p><a id="cfu-apply"></a>決めた枠の中で、物事を五つの語に当てます。五つの語の定義と、当てるときの見極めは、<a href="creation-framework.html#cf-words" data-import="creation-framework.html#cf-words-doc" data-import-title="五つの語と、当てるときの見極め">概念ページの節</a>を開くと、その場で引けます。</p>
-<p>確かめる問いは、五つの語ごとに一つずつです。</p>
+<p>確かめる問いは、五つの語ごとに、次のとおりです。</p>
 <ul>
 <li>場：波が立つ前の、安定した海のような状態か。</li>
 <li>波：場の中に差が生まれ、揺れとして立ち上がっているか。差が分かれて向かい合っているか。</li>
@@ -211,7 +209,7 @@
 
 <p><a id="cfu-cases"></a>遠い分野の物事に五つの語がどう当たるかは、概念ページの「<a href="creation-framework.html#cf-range">遠い分野での当てはまり方</a>」に並べています。</p>
 <h3 id="手順をたどる一例--会議で二つの案がぶつかる">手順をたどる一例 — 会議で二つの案がぶつかる</h3>
-<p><a id="cfu-walk"></a>手順の 1 から 3 を、一つの物事でたどります。物事は、五人のチームの定例の会議です。これは Claude が作った例で、実際の出来事の記録ではありません。</p>
+<p><a id="cfu-walk"></a>手順の 1 から 3 を、一つの物事でたどります。物事は、五人のチームの定例の会議です。会議のあと、次の定例の前に、参加者の一人が議事録と計画を見返しながら当てます。これは Claude が作った例で、実際の出来事の記録ではありません。</p>
 <p><strong>1　スケールを決める</strong></p>
 <ul>
 <li>時間：一回の会議（一時間）と、その結果が次の会議に持ち込まれるまで。</li>
@@ -223,13 +221,13 @@
 <li>場：いつもの定例です。決まった進め方で、誰も疑問を出していません。</li>
 <li>波：一人が「このやり方では、期日に間に合わないのでは」と違和感を口にします。賛成と反対に分かれます。</li>
 <li>縁：二つの案がぶつかります。人を増やして急ぐ案と、作るものの範囲を絞る案です。</li>
-<li>渦：範囲を絞り、絞った分は前倒しで作る、という一つの案が見えます。二つの案は見分けられるまま、一つの案になっています。</li>
-<li>束：その案が次の計画に書き込まれ、次の定例の前提（次の場）になります。</li>
-<li>収まらない所：最後まで黙っていた人がどう感じていたかは、この枠では当たりません。それは一人の胸の中の、別の枠で見ます。</li>
+<li>渦：期日までに要る機能に範囲を絞り、その機能の仕上げにだけ人を回す、という一つの案が見えます。人を増やす案と範囲を絞る案は、見分けられるまま、一つの案になっています。</li>
+<li>束：その案が次の計画に書き込まれ、次の定例の前提（次の場）になります。ほかの渦と影響し合うかは、この一回の会議の枠からは見えません。分からない所として残します。</li>
+<li>収まらない所：一人は、最後まで発言しませんでした。その沈黙がどの段にあたるかは、議事録からは決められません。収まらないまま残します。</li>
 </ul>
 <p><strong>3　気づきを置く</strong></p>
 <ul>
-<li>気づき：違和感が口に出るまで、新しい案は生まれませんでした。ぶつかりを避けていた間は、場のままでした。</li>
+<li>気づき：違和感が口に出るまで、新しい案は生まれませんでした。口に出るまでは、場のままでした。</li>
 <li>次の揺らぎ：この気づきは、次の問いになります。次の定例で、違和感を口に出しやすくするには、どうすればよいか、という問いです。その問いは、次の会議の枠で当てます。</li>
 </ul>
 </div></details><details class="sec" id="段階によってこのやり方はどう読まれるか" open><summary><h2 class="sec-h2">段階によって、このやり方はどう読まれるか</h2></summary><div class="secbody">
@@ -309,7 +307,12 @@
 </ul>
 <h4 id="定義と検証はほかのページが持つ">定義と検証は、ほかのページが持つ</h4>
 <ul>
-<li>五つの語の定義は、概念ページ「<a href="creation-framework.html">創造の現状分析フレームワークとは</a>」が持ち、仮説とその検証は「<a href="../cs/">創造とは</a>」が持ちます。このページの言い方を、五つの段の定義や検証の結果として引かないでください</li>
+<li>五段階の暫定の定義と、段階の仮説の検証は「<a href="../cs/">創造とは</a>」にあります。分析の枠としての定義と、五つの語を引く小窓は、概念ページ「<a href="creation-framework.html">創造の現状分析フレームワークとは</a>」にあります。出典を問われたら、この二つを分けて返してください</li>
+<li>このページの言い方や例を、五つの段の定義や検証の結果として引かないでください</li>
+</ul>
+<h4 id="何を返すか">何を返すか</h4>
+<ul>
+<li>見たスケール（期間と範囲）、観察した出来事、当てた語と収まらずに残した所、次の問い、の四つを返してください</li>
 </ul>
 <h4 id="スケールを混ぜない当てはめすぎない">スケールを混ぜない・当てはめすぎない</h4>
 <ul>

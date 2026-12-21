@@ -233,6 +233,24 @@
         "version": "1.014"
       }
     ],
+    "creation-framework-use.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-22",
+        "commit": "96f54c22903207237f431ef92bbcc655760b1aa0",
+        "version": "1.008",
+        "model": "ChatGPT（gpt-6.2-astra）"
+      }
+    ],
+    "creation-framework.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-22",
+        "commit": "96f54c22903207237f431ef92bbcc655760b1aa0",
+        "version": "1.004",
+        "model": "ChatGPT（gpt-6.2-astra）"
+      }
+    ],
     "creative-thinking.html": [
       {
         "kind": "ai",
