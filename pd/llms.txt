@@ -142,6 +142,16 @@ Public explainer pages, written to be uniquely readable by LLMs without external
 - Status: updated over time (beta). Written by Claude; pjdhiro's own words are quoted in marked cards.
 - English version: https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html — "A Method for Analyzing the Current State of the Mind (in My Case)", a short edition (not a full translation) condensed and translated by Claude from the Japanese version 1.161 (2026-12-12). It keeps the five ways of looking, the key points, pjdhiro's comparisons (bzero(), a blackboard and a calm sea surface for shikan; program specifications and processing for the three axes) and the cautions for use, and leaves most of the folds on ninja books and clinical research to the Japanese page. The Japanese page may be newer.
 
+### 創造の現状分析フレームワークとは
+- URL: https://uminomae.github.io/project-design-theory/reader/creation-framework.html
+- One-line: A concept page defining the creation as-is analysis framework — a thinking framework pjdhiro has used for 25 years: hold the five words field, wave, edge, vortex and bundle (場・波・縁・渦・束) as a frame, apply them to what is in front of you, and see where and what is happening now. A framework for creative thinking, used beyond creative work. Defines the five words and the points to check when applying them, the nesting of scales, and lists Claude's applications to distant fields (quantum field theory, the Heart Sutra, the Kojiki creation myth, fertilization, Julia sets, Bénard convection, team midpoint transitions). The hypothesis that creation has stages, and its testing, belong to the separate site section 「創造とは」 (cs/).
+- Status: updated over time (beta). Written by Claude; pjdhiro's views are quoted and marked.
+
+### 創造の現状分析フレームワーク（やり方）
+- URL: https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html
+- One-line: A how-to (procedure) page for using the creation as-is analysis framework: (1) decide the scale in time and space, (2) apply the five words within that frame, (3) place the resulting insight as the next fluctuation. Gives check questions for each step, walks through one example (two plans clashing in a team meeting, an example Claude made), and lists how readers at different developmental stages may read the method. Definitions of the five words open in small windows from the concept page.
+- Status: updated over time (beta). Written by Claude.
+
 ### 私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする
 - URL: https://uminomae.github.io/project-design-theory/reader/love-trajectory.html
 - One-line: Traces pjdhiro's year (2025 to November 2026) up to the birth of what is called Love-Driven Development: naming a way of running projects that worked but only its owner could read, widening it together with AI, splitting it into areas (What Is Creation, What Is Consciousness, Kesson-Driven Thinking and others), cutting back what AI had inflated by checking primary sources, rewriting it in plain words, re-checking pjdhiro's own views, until the split areas lined up on one line. Each chapter places pjdhiro's words with links to public posts and records of the time. In what was meant as analysis, it was the one writing who changed.
