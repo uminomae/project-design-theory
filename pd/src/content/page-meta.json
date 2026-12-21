@@ -153,6 +153,9 @@
   "reader/emotional-processing.html": [
    "class"
   ],
+  "reader/empathy-interpersonal.html": [
+   "interface"
+  ],
   "reader/empathy.html": [
    "class"
   ],
@@ -383,6 +386,9 @@
   ],
   "reader/psychological-safety-en.html": [
    "class"
+  ],
+  "reader/psychological-safety-interpersonal.html": [
+   "interface"
   ],
   "reader/psychological-safety.html": [
    "class"

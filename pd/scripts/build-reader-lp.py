@@ -1155,6 +1155,20 @@ PAGES = [
         "flow",
     ),
     (
+        # 心理的安全性を、人間関係のスキルの四つの段で読む（工事中・アダプタ）。概念ページ「心理的安全性とは」と人間関係のスキルの定義をつなぐ（2026-12-22）
+        ROOT / "knowledge/research/psychological-safety/READER-psychological-safety-interpersonal.md",
+        ROOT / "scripts/reader-psychological-safety-interpersonal-template.html",
+        ROOT / "reader/psychological-safety-interpersonal.html",
+        "flow",
+    ),
+    (
+        # 共感を、人間関係のスキルの四つの段で読む（工事中・アダプタ）。概念ページ「共感とは」と人間関係のスキルの定義をつなぐ（2026-12-22）
+        ROOT / "knowledge/research/empathy/READER-empathy-interpersonal.md",
+        ROOT / "scripts/reader-empathy-interpersonal-template.html",
+        ROOT / "reader/empathy-interpersonal.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/defense-mechanisms/READER-stages-defense.md",
         ROOT / "scripts/reader-stages-defense-template.html",
         ROOT / "reader/stages-defense.html",

@@ -395,6 +395,8 @@ pjdhiro は、心理的安全性が高い状態を、次のように見ていま
 
 信頼そのものは、概念ページ「[信頼とは](trust.html)」の第二部で、期待・信仰・理想化・安心や依存・愛着と並べて見ています。
 
+このページの章を、人間関係のスキルの一旦の定義の四つの段に当て、信頼が土台の側に置かれていることを見たものは、「[心理的安全性を、人間関係のスキルの四つの段で読む](psychological-safety-interpersonal.html)」にあります（工事中）。
+
 出典：[Edmondson (2002)](https://www.hbs.edu/ris/Publication%20Files/02-062_0b5726a8-443d-4629-9e75-736679b870fc.pdf) *Managing the risk of learning: Psychological safety in work teams*. HBS Working Paper 02-062（本文で確認。pp.8–10）／[Edmondson & Lei (2014)](https://doi.org/10.1146/annurev-orgpsych-031413-091305) *Annual Review of Organizational Psychology and Organizational Behavior* 1:23–43（本文で確認。pp.24–25）
 
 <!--TURN-->
