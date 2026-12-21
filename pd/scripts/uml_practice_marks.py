@@ -27,6 +27,9 @@ COLUMNS = {"やり方を書いたページ": "use", "考え方を書いたペー
 LINK = re.compile(r"\]\((?:\.\./[a-z0-9-]+/)?([a-z0-9-]+)\.html")
 # 「手順 N」の章は、ほかの置き場の下のページ（../cs/reader/名.html）も名で読む（2026-12-21）
 DEEP = re.compile(r"\]\((?:\.\./(?:[a-z0-9-]+/)+)?([a-z0-9-]+)\.html")
+# 小窓で呼ぶリンク（<a href="名.html#…" data-import=…>）も、手順の節の関連として読む（2026-12-21）
+HREF = re.compile(r'<a href="(?:\.\./(?:[a-z0-9-]+/)+)?([a-z0-9-]+)\.html')
+ROOT = Path(__file__).resolve().parents[2]
 FONT = "Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif"
 
 
@@ -39,9 +42,24 @@ def parse(md):
     m = MARK.findall(md)
     if len(m) != 1:
         raise ValueError(f"<!--UML:operations …--> が {len(m)} 個（ページに一つ）")
+    # 箱の題は、ページそのものを指すリンクの字を先に取り、章（#）を指すリンクの字は無いときだけ使う。
+    # 小窓で呼ぶ <a href="名.html#…" data-import=…> の形も読む（2026-12-21）
+    found = []
+    for mm in re.finditer(r"\[([^\]]+?)\]\((?:\.\./(?:[a-z0-9-]+/)+)?([a-z0-9-]+)\.html(#?)", md):
+        found.append((mm.start(), mm.group(3) == "#", mm.group(2), mm.group(1)))
+    for mm in re.finditer(r'<a href="(?:\.\./(?:[a-z0-9-]+/)+)?([a-z0-9-]+)\.html(#?)[^"]*"[^>]*>([^<]+)</a>', md):
+        found.append((mm.start(), mm.group(2) == "#", mm.group(1), mm.group(3)))
     titles = {}
-    for t, p in re.findall(r"\[([^\]]+?)\]\((?:\.\./(?:[a-z0-9-]+/)+)?([a-z0-9-]+)\.html", md):
+    for _, sect, p, t in sorted(found, key=lambda x: (x[1], x[0])):
         titles.setdefault(p, t.split("：")[0])
+    # 関連の箱がクラスの名と同じ字になって行き先が読めないときは、行き先のページの題を使う（2026-12-21）
+    for p, t in list(titles.items()):
+        if t.strip() == m[0].strip():
+            page = ROOT / "pd" / "reader" / f"{p}.html"
+            if page.exists():
+                tt = re.search(r"<title>([^<|]+)", page.read_text(encoding="utf-8"))
+                if tt:
+                    titles[p] = tt.group(1).strip()
     ops = []
     for sec in re.split(r"\n## ", md)[1:]:
         head = sec.split("\n", 1)[0]
@@ -94,7 +112,7 @@ def steps(md):
                     k += 1
                 elif ln.strip() and k:
                     break
-        links = {"use": set(), "assoc": set(DEEP.findall(sub))}
+        links = {"use": set(), "assoc": set(DEEP.findall(sub)) | set(HREF.findall(sub))}
         ops.append((f"{h.group(1)}. " + h.group(2).split(" — ")[0].strip(), k, links))
     return ops
 
