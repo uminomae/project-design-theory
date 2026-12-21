@@ -63,6 +63,8 @@
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html",
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
     "https://uminomae.github.io/project-design-theory/reader/conflict.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework.html",
     "https://uminomae.github.io/project-design-theory/reader/creative-thinking.html",
     "https://uminomae.github.io/project-design-theory/reader/debt-shapes.html",
     "https://uminomae.github.io/project-design-theory/reader/debt.html",
@@ -1845,6 +1847,56 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
+   "path": "pd/reader/creation-framework-use.html",
+   "title": "創造の現状分析フレームワークで物事を見る | Project Design",
+   "lang": "ja",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework.html",
+    "https://uminomae.github.io/project-design-theory/reader/heart-sutra.html",
+    "https://uminomae.github.io/project-design-theory/reader/julia-potential.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-creation.html",
+    "https://uminomae.github.io/project-design-theory/reader/ninja-mind.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/reader/creation-framework.html",
+   "path": "pd/reader/creation-framework.html",
+   "title": "創造の現状分析フレームワークとは | Project Design",
+   "lang": "ja",
+   "knowledgeType": "own-lib",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/glossary.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
+    "https://uminomae.github.io/project-design-theory/reader/creative-thinking.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-creation.html",
+    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/creative-thinking-en.html",
    "path": "pd/reader/creative-thinking-en.html",
    "title": "What Is Creative Thinking? | Project Design",
@@ -2683,7 +2735,7 @@
    "authorship": "claude-request",
    "ditaType": "glossgroup",
    "status": "draft",
-   "version": "1.031",
+   "version": "1.032",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -2697,6 +2749,7 @@
     "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender.html",
     "https://uminomae.github.io/project-design-theory/reader/compassion.html",
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework.html",
     "https://uminomae.github.io/project-design-theory/reader/creative-thinking.html",
     "https://uminomae.github.io/project-design-theory/reader/debt.html",
     "https://uminomae.github.io/project-design-theory/reader/decision-making.html",
@@ -6163,6 +6216,8 @@
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html",
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
     "https://uminomae.github.io/project-design-theory/reader/conflict.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework.html",
     "https://uminomae.github.io/project-design-theory/reader/creative-thinking.html",
     "https://uminomae.github.io/project-design-theory/reader/debt-shapes.html",
     "https://uminomae.github.io/project-design-theory/reader/debt.html",
@@ -6416,7 +6471,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.022",
+   "version": "1.023",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"

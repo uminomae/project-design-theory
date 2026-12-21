@@ -1243,6 +1243,27 @@
       "zoom_title": "理解負債のクラス図"
     },
     {
+      "id": "creation-framework-definition",
+      "page": "creation-framework",
+      "anchor": "READER-creation-framework.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "創造の現状分析フレームワークを一つのクラスとして、性質・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-creation-framework.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-creation-framework-definition.svg",
+      "alt": "中央に「創造の現状分析フレームワーク」の Class（見る語・使う所・持たないもの）があります。創造の五段階・心の現状分析手法・Love駆動開発とのつながりの線、創造的思考との区別の線、読み違えを止める三つの制約の注があります。",
+      "caption": "創造の現状分析フレームワークを一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-21",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "創造の現状分析フレームワークのクラス図"
+    },
+    {
       "id": "three-axes-definition",
       "page": "three-axes",
       "anchor": "READER-three-axes.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
@@ -2942,6 +2963,27 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "プロジェクトの語の取り違えの図"
+    },
+    {
+      "id": "creation-framework-use-uml",
+      "page": "creation-framework-use",
+      "anchor": "READER-creation-framework-use.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-creation-framework-use.md の UML の印と、章「手順」の番号の節"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-creation-framework-use.svg",
+      "alt": "創造の現状分析フレームワークの三つの手順（スケールを決める・五つの語に当てる・気づきを置く）と、考え方を書いたページの図。",
+      "caption": "手順と、考え方のページ（章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_practice_marks.py（正本 md の印と章から作る。表が無いので、章「手順」の番号の節から読む）",
+      "updated": "2026-12-21",
+      "stale_when": "印・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "創造の現状分析フレームワークで物事を見るときの図"
     },
     {
       "id": "loss-first-uml",

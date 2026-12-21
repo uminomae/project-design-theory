@@ -4,6 +4,9 @@
 - ページに置く印は一行：<!--UML:operations クラスの名-->。このページの章は、そのクラスの操作（Operation）の中身を書く。
   クラスの定義は、別の概念ページが <!--UML:class クラスの名--> で形にする。
 - 章（## の見出し）のうち、表を持つものが一つの操作。名は見出しの「 — 」の前。表の行（問い）が操作の中身。
+- 表は、表から描けるときに使う一つの形でしかない（pjdhiro・2026-12-21）。表を持つ章が無いページは、
+  章「## 手順」の中の「### N　名 — …」の節を、順のある操作として読む。問いは、節の中の「確かめる問い」に
+  続く箇条。節の中のリンクは、どの列かが無いので関連として読む。
 - 表の列と線の種類の対応は、ここで一度だけ決める（COLUMNS）。ページごとには書かない。
   やり方を書いたページ → «use»（その操作をするとき頼るやり方）
   考え方を書いたページ → 関連（Association）
@@ -19,6 +22,8 @@ MARK = re.compile(r"<!--UML:operations (.+?)-->")
 COLUMNS = {"やり方を書いたページ": "use", "考え方を書いたページ": "assoc"}
 # 同じ置き場のページ（名.html）も、ほかの置き場のページ（../reader/名.html）も、名で読む（2026-12-20）
 LINK = re.compile(r"\]\((?:\.\./[a-z0-9-]+/)?([a-z0-9-]+)\.html")
+# 「手順 N」の章は、ほかの置き場の下のページ（../cs/reader/名.html）も名で読む（2026-12-21）
+DEEP = re.compile(r"\]\((?:\.\./(?:[a-z0-9-]+/)+)?([a-z0-9-]+)\.html")
 FONT = "Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif"
 
 
@@ -32,7 +37,7 @@ def parse(md):
     if len(m) != 1:
         raise ValueError(f"<!--UML:operations …--> が {len(m)} 個（ページに一つ）")
     titles = {}
-    for t, p in re.findall(r"\[([^\]]+?)\]\((?:\.\./[a-z0-9-]+/)?([a-z0-9-]+)\.html", md):
+    for t, p in re.findall(r"\[([^\]]+?)\]\((?:\.\./(?:[a-z0-9-]+/)+)?([a-z0-9-]+)\.html", md):
         titles.setdefault(p, t.split("：")[0])
     ops = []
     for sec in re.split(r"\n## ", md)[1:]:
@@ -53,8 +58,36 @@ def parse(md):
         # 章の番号（「1　」）は操作の名に入れない（2026-12-20）
         ops.append((re.sub(r"^\d+[　 ]+", "", head.split(" — ")[0].strip()), len(rows), links))
     if not ops:
-        raise ValueError("表を持つ章が無い")
+        ops = steps(md)
+    if not ops:
+        raise ValueError("表を持つ章も、章「手順」の番号の節も無い")
     return {"class": m[0].strip(), "ops": ops, "titles": titles}
+
+
+def steps(md):
+    """表の無いやり方のページ：章「## 手順」の中の「### N　名 — …」を、順のある操作として読む（2026-12-21）"""
+    ops = []
+    sec = next((s for s in re.split(r"\n## ", md)[1:] if s.split("\n", 1)[0].strip() == "手順"), None)
+    if sec is None:
+        return ops
+    for sub in re.split(r"\n### ", sec)[1:]:
+        head = sub.split("\n", 1)[0]
+        h = re.match(r"(\d+)[　 ]+(.+)", head)
+        if not h:
+            continue
+        k, seen = 0, False
+        for ln in sub.split("\n"):
+            if "確かめる問い" in ln:
+                seen, k = True, 0
+                continue
+            if seen:
+                if ln.startswith("- "):
+                    k += 1
+                elif ln.strip() and k:
+                    break
+        links = {"use": set(), "assoc": set(DEEP.findall(sub))}
+        ops.append((f"{h.group(1)}. " + h.group(2).split(" — ")[0].strip(), k, links))
+    return ops
 
 
 def draw(m):

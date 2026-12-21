@@ -1521,6 +1521,22 @@ PAGES = [
         "flow",
     ),
     (
+        # 創造の現状分析フレームワークとは（工事中・呼び名は仮）。場・波・縁・渦・束を物事を見る枠として使う、pjdhiro の
+        # 思考の枠組みを定義する自作ライブラリの概念ページ。段階の仮説と検証は cs が持つ（2026-12-21）
+        ROOT / "knowledge/research/creation-framework/READER-creation-framework.md",
+        ROOT / "scripts/reader-creation-framework-template.html",
+        ROOT / "reader/creation-framework.html",
+        "flow",
+    ),
+    (
+        # 創造の現状分析フレームワークで物事を見る（工事中）。スケールを決め、五つの語に当て、気づきを置く
+        # やり方のページ（proc）。枠の定義は creation-framework.html（2026-12-21）
+        ROOT / "knowledge/research/creation-framework-use/READER-creation-framework-use.md",
+        ROOT / "scripts/reader-creation-framework-use-template.html",
+        ROOT / "reader/creation-framework-use.html",
+        "flow",
+    ),
+    (
         # 洞察とは（工事中）。洞察という語を定義する標準ライブラリの概念ページ。これまでの言われ方を原典で並べ、
         # このサイトの使い方（言葉にし得ない所を指し示すやり方）を仮の定義として置く（#271・2026-12-18）
         ROOT / "knowledge/research/insight/READER-insight.md",

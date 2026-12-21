@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/creation-framework.html を直接編集しないでください。
+  正本:   knowledge/research/creation-framework/READER-creation-framework.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「創造の現状分析フレームワークとは」のページです（工事中）。場・波・縁・渦・束という五つの語を、物事が生まれる動きを見る枠として持ち、目の前の物事に当てて、いまどこで何が起きているかを捉える、pjdhiro の思考の枠組み（創造の現状分析フレームワーク）を定義する概念ページ。創造には段階がある、という仮説とその検証は「創造とは」が持つ。
+  引いた外の出典は McGinnis & Ostrom (2014)・Gale et al. (2013)・Wallas (1926) で、Claude が本文を確かめた。定義の文は Claude の案。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-view">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="own-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
+    <title>創造の現状分析フレームワークとは | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/creation-framework.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="場・波・縁・渦・束という五つの語を、物事が生まれる動きを見る枠として持ち、目の前の物事に当てて、いまどこで何が起きているかを捉える、pjdhiro の思考の枠組み（創造の現状分析フレームワーク）を定義する概念ページ。創造には段階がある、という仮説とその検証は「創造とは」が持つ。">
+    <meta property="og:title" content="創造の現状分析フレームワークとは">
+    <meta property="og:description" content="場・波・縁・渦・束という五つの語を、物事が生まれる動きを見る枠として持ち、目の前の物事に当てて、いまどこで何が起きているかを捉える、pjdhiro の思考の枠組み（創造の現状分析フレームワーク）を定義する概念ページ。創造には段階がある、という仮説とその検証は「創造とは」が持つ。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/creation-framework.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="創造の現状分析フレームワークとは">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-21">
+    <meta property="article:modified_time" content="2026-12-21">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "創造の現状分析フレームワークとは",
+          "description": "場・波・縁・渦・束という五つの語を、物事が生まれる動きを見る枠として持ち、目の前の物事に当てて、いまどこで何が起きているかを捉える、pjdhiro の思考の枠組み（創造の現状分析フレームワーク）を定義する概念ページ。創造には段階がある、という仮説とその検証は「創造とは」が持つ。",
+          "keywords": "創造の現状分析フレームワーク, 創造の五段階, 場・波・縁・渦・束, フレームワーク, 思考の枠組み, Ostrom, 概念ページ, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/creation-framework.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/creation-framework.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "創造の現状分析フレームワーク", "url": "https://uminomae.github.io/project-design-theory/reader/creation-framework.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "ja",
+          "datePublished": "2026-12-21",
+          "dateModified": "2026-12-21",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "創造の現状分析フレームワーク"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「創造の現状分析フレームワークとは」のページです（工事中）。場・波・縁・渦・束という五つの語を、物事が生まれる動きを見る枠として持ち、目の前の物事に当てて、いまどこで何が起きているかを捉える、pjdhiro の思考の枠組み（創造の現状分析フレームワーク）を定義する概念ページ。創造には段階がある、という仮説とその検証は「創造とは」が持つ。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2026-12-21<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/creation-framework/READER-creation-framework.md">GitHub の原稿</a><br>
+                注記：まだ中途半端なページです。定義の文は仮です。五つの段への当てはめ、段階の受け取られ方は工事中です。
+            </div>
+            <header class="reader-hero">
+                <h1>創造の現状分析フレームワークとは <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">物事が生まれる動きを、場・波・縁・渦・束の五つの語で見る枠</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="cf-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro が物事を見るときに使っている思考の枠組みを、Claude が「創造とは」の記録と照らしてまとめ、創造の現状分析フレームワークとして解説しています。</p>
+<p>問い：物事が生まれる動きの、いまどこで何が起きているかを、どんな語で見ればよいのでしょうか。</p>
+<p>今のところの答え：場・波・縁・渦・束という五つの語を見る枠として持ち、目の前の物事に当てて、いま起きていることを捉えます。</p>
+<p>骨格：フレームワークという語の言われ方と、この呼び名の来歴から始め、「創造とは」の仮説との分け方を見て、一旦の定義を置き、このサイトの中での使われ方へと進みます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>物事が生まれる動きの、いまどこで何が起きているかを、どんな語で見ればよいのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>pjdhiro は、場・波・縁・渦・束という五つの語を、物事を見る枠として使っています。目の前の物事に五つの語を当てて、いま揺らぎが立っているのか、ぶつかり合っているのか、まとまりかけているのかを捉えます。</p>
+<p>五つの語の中身は、「<a href="../cs/">創造とは</a>」が置く創造の五段階と同じです。「創造とは」が持つのは、創造には段階がある、という仮説と、その検証です。このページが持つのは、同じ五つの語を、現場で物事を見る枠として使うことです。二つに分けて書きますが、二つは同じ語の二つの使い方です。</p>
+</div>
+
+<details id="fig-creation-framework-definition-props" data-peek hidden><summary>創造の現状分析フレームワークのクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
+<li>クラス：「創造の現状分析フレームワーク」</li>
+<li>性質（属性）：「見る語」「使う所」「持たないもの」「生むもの」</li>
+<li>つながり（関連）：「創造の五段階」「心の現状分析手法」「Love駆動開発」</li>
+<li>区別するもの：「創造的思考」</li>
+<li>制約：「枠を、先を当てる道具と読まない」「違うスケールの五つの段を、一つの枠で混ぜて読まない」「枠を、物事を五つに振り分ける箱と読まない」「何にでも当てはまることを、正しさの証と読まない」</li>
+<li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>創造の現状分析フレームワークのクラス図</b> <a class="info-i" href="#fig-creation-framework-definition-props" aria-label="創造の現状分析フレームワークのクラス図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-creation-framework-definition" data-zoom data-zoom-title="創造の現状分析フレームワークのクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 664" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「創造の現状分析フレームワーク」の Class（見る語・使う所・持たないもの）があります。創造の五段階・心の現状分析手法・Love駆動開発とのつながりの線、創造的思考との区別の線、読み違えを止める三つの制約の注があります。">
+<rect width="1200" height="664" fill="#ffffff"/>
+<rect x="300.0" y="110" width="600" height="302" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">創造の現状分析フレームワーク</text>
+<rect x="300.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="375.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="375.0,70 375.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M367.0,94.0 L375.0,110 L383.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="385.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="300.0" y1="178" x2="900.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#創造の現状分析フレームワークを一旦どう定義するか" aria-label="性質「見る語」の章へ"><title>性質「見る語」の章へ</title>
+<rect class="uml-link__hit" x="306.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="318.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">見る語：場・波・縁・渦・束</text>
+</a>
+<a class="uml-link" href="#創造の現状分析フレームワークを一旦どう定義するか" aria-label="性質「使う所」の章へ"><title>性質「使う所」の章へ</title>
+<rect class="uml-link__hit" x="306.0" y="241" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="318.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">使う所：目の前の物事を見る・論を並べて比べる・概念を段に当てる</text>
+</a>
+<a class="uml-link" href="#創造の現状分析フレームワークを一旦どう定義するか" aria-label="性質「持たないもの」の章へ"><title>性質「持たないもの」の章へ</title>
+<rect class="uml-link__hit" x="306.0" y="297" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="318.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">持たないもの：段階の仮説の検証（「創造とは」が持つ）</text>
+</a>
+<a class="uml-link" href="#創造の5段階" aria-label="性質「生むもの」の章へ"><title>性質「生むもの」の章へ</title>
+<rect class="uml-link__hit" x="306.0" y="353" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="318.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">生むもの：気づきという渦（揺らぎとなり、次の渦を生む）</text>
+</a>
+<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">創造の五段階</text>
+<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">同じ語の、仮説としての使い方</text>
+<polyline points="270,73.0 300.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">心の現状分析手法</text>
+<text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">関係を縁の段に当てる</text>
+<polyline points="270,165.0 300.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
+<rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
+<text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">開発の形を五つの語に当てる</text>
+<path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<polyline points="270,257.0 300.0,257.0" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="creative-thinking.html" aria-label="創造的思考のページへ"><title>創造的思考のページへ</title>
+<rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">創造的思考</text>
+<text x="145" y="368" font-size="11" text-anchor="middle" fill="#334155">«区別» 人の思考の段か、物事が生まれる動きを見る語か</text>
+<path transform="translate(250 320) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<polyline points="300.0,349.0 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,341.0 L270,349.0 L286.0,357.0" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
+<rect x="955.0" y="40" width="225.0" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1067.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1067.0" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+</a>
+<polyline points="900.0,134 915.0,134 915.0,68 939.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M955.0,68 L939.0,76.0 L939.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<rect x="955.0" y="120" width="225.0" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1067.0" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1067.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+</a>
+<polyline points="900.0,134 915.0,134 915.0,148 939.0,148.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M955.0,148 L939.0,156.0 L939.0,140.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1172.0" y="196" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
+<text x="923.0" y="212" font-size="14" text-anchor="start" fill="#334155">実現</text>
+<rect x="20" y="492" width="1160" height="152" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="526" font-size="17" text-anchor="start" fill="#0f172a">{枠を、先を当てる道具と読まない}</text>
+<text x="36" y="558" font-size="17" text-anchor="start" fill="#0f172a">{違うスケールの五つの段を、一つの枠で混ぜて読まない}</text>
+<text x="36" y="590" font-size="17" text-anchor="start" fill="#0f172a">{枠を、物事を五つに振り分ける箱と読まない}</text>
+<text x="36" y="622" font-size="17" text-anchor="start" fill="#0f172a">{何にでも当てはまることを、正しさの証と読まない}</text>
+<polyline points="900.0,392 1192,392 1192,568.0 1180,568.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>創造の現状分析フレームワークを一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
+
+<details class="acc"><summary>要点 — 定義・このページの視点・固さ</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>中身</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="項目">このページの定義</td>
+<td data-label="中身">分析を目的として、場・波・縁・渦・束という五つの語を、物事が生まれる動きを見る枠として持ち、目の前の物事に当てて、いまどこで何が起きているかを捉える、pjdhiro の思考の枠組み</td>
+</tr>
+<tr>
+<td data-label="項目">「創造とは」との分け方</td>
+<td data-label="中身">「創造とは」は、創造には段階がある、という仮説と、30 の分野の論での検証を持つ。このページは、同じ語を枠として使うことを持つ</td>
+</tr>
+<tr>
+<td data-label="項目">このページの視点</td>
+<td data-label="中身">フレームワークを、決まった答えを出す道具ではなく、見るための語の組として見る</td>
+</tr>
+<tr>
+<td data-label="項目">呼び分け</td>
+<td data-label="中身">分析を目的とするときは創造の現状分析フレームワーク。そうでないときは、創造の構造・創造の段階</td>
+</tr>
+<tr>
+<td data-label="項目">固さ</td>
+<td data-label="中身">pjdhiro がこの枠で物事を見ていることは、記録からの事実です。何にでも当てはまるかは、30 の分野で試している途中です</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="フレームワークはこれまでどう言われてきたか" open><summary><h2 class="sec-h2">フレームワークは、これまでどう言われてきたか</h2></summary><div class="secbody">
+
+
+<p><a id="cf-sayings"></a>フレームワークという語は、研究で、理論やモデルと分けて使われてきました。</p>
+<p>McGinnis と Ostrom（2014）は、社会と生態のつながりを見る枠組みの論文で、三つを分けています。フレームワークは、概念の基本の語彙を与え、診断・記述・処方の問いを整えるものです。理論は、特定の因果の関係を置きます。モデルは、特定の場面での関数の関係を置きます。二人は、フレームワークが、理論どうしを比べるのに使えるメタ理論の言語を与える、とも書いています（<a href="https://doi.org/10.5751/ES-06387-190230">McGinnis &amp; Ostrom, 2014</a>、「WHY A FRAMEWORK?」の節）。</p>
+<p>質的研究の分析にも、フレームワークの語があります。Gale ほか（2013）は、フレームワーク法を、行に事例、列にコードを置いた表で、データをまとめるやり方として書いています。分析の枠は、合意したコードとカテゴリの組です。合わないデータを見落とさないように「その他」のコードを持つこと、最後の記録を読み終えるまで枠は決まらないことも書いています（<a href="https://doi.org/10.1186/1471-2288-13-117">Gale et al., 2013</a>）。</p>
+<p>二つの言われ方は、フレームワークを、答えを出すものより先に、見るための語の組として置く所が共通しています。</p>
+</div></details><details class="sec" id="創造の現状分析フレームワークという語はどこから来たか" open><summary><h2 class="sec-h2">創造の現状分析フレームワークという語は、どこから来たか</h2></summary><div class="secbody">
+
+
+<p><a id="cf-origin"></a>「創造の現状分析フレームワーク」は、このサイトで付けた呼び名です（2026-12-21）。呼び分けは、使う目的で決めます。分析を目的として五つの語を使うときは、創造の現状分析フレームワークと呼びます。そうでないとき、物事が生まれる形そのものを言うときは、創造の構造や創造の段階と呼びます。</p>
+<p>五つの語は、「創造とは」のトップページが書くとおり、pjdhiro の体感から来たもので、30 の分野を調べる前からありました。このサイトは、これまで五つの語を「創造の五段階」と呼び、「創造とは」で、段階の仮説として調べてきました。</p>
+<p>一方で、pjdhiro は、同じ五つの語を、調べより先に、物事を見る枠として使っていました。このページは、その使い方のほうに名前を付けます。</p>
+</div></details><details class="sec" id="なぜ創造の現状分析フレームワークという語が切り出されたのか" open><summary><h2 class="sec-h2">なぜ、創造の現状分析フレームワークという語が切り出されたのか</h2></summary><div class="secbody">
+
+
+<p><a id="cf-why"></a>切り出したわけは、二つあります。</p>
+<p>一つめは、二つの話を分けるためです。創造には段階がある、という仮説は、検証の対象です。「創造とは」は、30 の分野の論を原典で読んで並べ、似た形が報告されているかを見ています。五つの語を現場で物事を見る枠として使うことは、検証の結果を待たずに、もう起きています。pjdhiro は、現場ではなんとなく使ってしまっている、と見ています。一つの名前のままでは、検証の途中の仮説と、使っている枠とが混ざって読まれます。</p>
+<p>二つめは、引くためです。pjdhiro のやり方を紹介するページは、この枠を使って、実際にどう見るかを、事例を交えて書く予定です。そのとき、枠の定義が一か所にあると、やり方のページから呼べます。</p>
+<p>30 の分野の調べは、この枠が何にでも当てはまってしまうので、本当にそうかを試すものとして始まった、と pjdhiro は位置づけています。何にでも当てはまることは、枠の強さとも、枠のゆるさとも読めます。このページは、どちらとも決めずに置きます。</p>
+</div></details><details class="sec" id="近い概念とどこが違うか" open><summary><h2 class="sec-h2">近い概念と、どこが違うか</h2></summary><div class="secbody">
+
+
+<p><a id="cf-neighbors"></a><strong>創造の五段階（「創造とは」）</strong>：同じ五つの語です。「<a href="../cs/">創造とは</a>」の五段階は、物事が生まれるときの構造と過程を書く、暫定の定義と仮説です（<a href="../cs/reader/five-stages.html">創造の五段階</a>）。このページの枠は、その語を、物事を見るときに当てる使い方です。仮説が直されれば、枠の語も直ります。</p>
+<p><strong>心の現状分析手法</strong>：このサイトで、もう一つ現状分析のフレームワークと呼んでいるやり方です（「<a href="psyche-asis.html">心の現状分析手法</a>」の題は「現状分析のフレームワーク」）。同じ語で呼びますが、成り立ちが違います。心の現状分析手法は、既存の論をいくつか部品として使い、受け取り・処理・出力の流れでつないだものです。創造の現状分析フレームワークは、pjdhiro の体感から来た五つの語を、そのまま見る枠として使うものです。</p>
+<p><strong>創造的思考の段階（Wallas、1926）</strong>：Wallas は、一つの思考の成し遂げを、準備・あたため・ひらめき・確かめ、の四つの段に分けました。問いは、意識した努力をどこに向けられるかです。四つの段は、ふだんの思考の流れでは、いつも重なり合う、とも書いています（<a href="https://archive.org/details/theartofthought">Wallas, 1926</a>、第四章）。人の思考の中の段を見る所が近いです。違うのは、五つの語が見る物事が、人の思考に限らない所です。詳しくは「<a href="creative-thinking.html">創造的思考とは</a>」に置いています。</p>
+</div></details><details class="sec" id="創造の現状分析フレームワークの陰に隠れる細かな事柄" open><summary><h2 class="sec-h2">創造の現状分析フレームワークの陰に隠れる細かな事柄</h2></summary><div class="secbody">
+
+
+<p><a id="cf-details"></a>取り違えやすい所を、四つ挙げます。</p>
+<ul>
+<li>枠は、この先に何が起きるかを当てる道具ではありません。いまどこで何が起きているかを見るための語です。</li>
+<li>枠は、物事を五つの箱に振り分けるものではありません。五つの段は同時に走り、入り込み合う、と「創造とは」は書いています。どの段にも収まらない所が出ることもあります。</li>
+<li>何にでも当てはまることは、枠が正しい証ではありません。当てはまらない所を探すために、30 の分野の調べがあります。</li>
+<li>五つの段は、さまざまなスケールで入れ子になって起きます。一つの物事の中にも、もっと短い時間や狭い範囲の五つの段があります。枠を当てるときは、時間と空間のどのスケールで見ているかを決め、違うスケールのものは別の枠で扱います。</li>
+</ul>
+<p>🚧 ほかの細かな事柄は、工事中です。</p>
+</div></details><details class="sec" id="創造の現状分析フレームワークを一旦どう定義するか" open><summary><h2 class="sec-h2">創造の現状分析フレームワークを、一旦どう定義するか</h2></summary><div class="secbody">
+
+
+<p><a id="cf-definition"></a>このページは、創造の現状分析フレームワークを、次のように一旦置きます。定義の文は、Claude の案です。</p>
+<p><strong>創造の現状分析フレームワークとは、分析を目的として、場・波・縁・渦・束という五つの語を、物事が生まれる動きを見る枠として持ち、目の前の物事に当てて、いまどこで何が起きているかを捉える、pjdhiro の思考の枠組みです。五つの語の中身は、「創造とは」の創造の五段階と同じです。創造には段階がある、という仮説とその検証は「創造とは」が持ち、このページは、語を枠として使うことを持ちます。</strong></p>
+<p>ここでいうフレームワークは、二つの意味を持ちます。一つは、論どうしを並べて比べるための、共通の語の組です（McGinnis と Ostrom の意味）。もう一つは、物事を表に当てて見て、収まらない所を「その他」として残す、最後まで決まりきらない枠です（フレームワーク法の意味）。どちらの意味でも、枠は先を当てることも、因果を置くこともしません。</p>
+<p>今の枠は、創造の構造の今の解釈で組んでいます。今の解釈は、五つの段です。創造の構造がどうなっているかは探索の途中で、五つの段なのかどうかも、これから直されていきます。構造の解釈が直されれば、枠の語も、それに合わせて直します。</p>
+</div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
+
+
+<div class="cp-stage-tools">
+<a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
+</div>
+
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の五段階：構造とプロセス（Five Stages of Creation）。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+
+<p><a id="cf-five-stages"></a>pjdhiro は、この枠を五つの段に当てると、気づきという渦を生むものだと見ています。枠を目の前の物事に当てると、いまどこで何が起きているかへの気づきが生まれます。その気づきは揺らぎとなって、次の渦を生みます。次の渦を生むことが、この枠の狙いです。</p>
+<p>揺らぎは、五つの段では、場に波が立つ所にあたります（「<a href="../cs/reader/five-stages.html">創造とは</a>」の定義は、場に揺らぎ、波が立つ、と書いています）。</p>
+</div></details><details class="sec" id="このサイトの中で創造の現状分析フレームワークは何を指すか" open><summary><h2 class="sec-h2">このサイトの中で、創造の現状分析フレームワークは何を指すか</h2></summary><div class="secbody">
+
+
+<p><a id="cf-in-site"></a>このサイトでは、この枠を、次の所で使っています。</p>
+<ul>
+<li><a href="../cs/">創造とは</a>：30 の分野の論を、五つの語に当てて並べ、似た形が報告されているかを見ています</li>
+<li>概念ページの章「創造の5段階にあてはめると」：一つの概念を、五つの語に当てて見ています（例：<a href="creative-thinking.html">創造的思考とは</a>）</li>
+<li><a href="psyche-asis.html">心の現状分析手法</a>：二人の関係が親しさや近さを伴う所を、縁の段に当てて見ています</li>
+<li><a href="ldd-creation.html">Love駆動開発</a>：開発の形を、五つの語に当てて書いています</li>
+</ul>
+<p>枠を使って実際にどう見るかは、やり方のページ「<a href="creation-framework-use.html">創造の現状分析フレームワークで物事を見る</a>」にあります（工事中）。</p>
+</div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中</p>
+<p>他の単語は、<a href="mind-state-words.html">心の状態で言葉はどう誤解されるのか</a>で見られます。</p>
+</div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+
+
+<ul>
+<li>何にでも当てはまることは、枠の強さなのか、ゆるさなのか。</li>
+<li>当てはまらない物事は、どんな形で見つかるのか。</li>
+<li>五つの語のどれにも収まらない所を、枠はどう扱うのか。</li>
+<li>創造の構造は、五つの段なのか。探索が進むと、枠の語はどう変わるのか。</li>
+</ul>
+</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+<p>McGinnis と Ostrom（2014）は「WHY A FRAMEWORK?」の節を、Gale ほか（2013）は本文を、Wallas（1926）は第四章を、Claude が本文で読んで確かめました。「創造とは」との分け方と、このサイトの中での使われ方は、Claude が repo の記録と公開のページから並べました。呼び名・フレームワークの語を添える意味・心の現状分析手法との揃え方は、pjdhiro が選びました。定義の文は Claude の案で、pjdhiro の判定を待っています。</p>
+</div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>McGinnis, M. D., &amp; Ostrom, E. (2014). Social-ecological system framework: initial changes and continuing challenges. <em>Ecology and Society</em>, 19(2), 30. <a href="https://doi.org/10.5751/ES-06387-190230">doi:10.5751/ES-06387-190230</a></li>
+<li>Gale, N. K., Heath, G., Cameron, E., Rashid, S., &amp; Redwood, S. (2013). Using the framework method for the analysis of qualitative data in multi-disciplinary health research. <em>BMC Medical Research Methodology</em>, 13, 117. <a href="https://doi.org/10.1186/1471-2288-13-117">doi:10.1186/1471-2288-13-117</a></li>
+<li>Wallas, G. (1926). <em>The Art of Thought</em>. Jonathan Cape. <a href="https://archive.org/details/theartofthought">Internet Archive</a></li>
+</ul>
+</details>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="site-architecture.html">このサイトのページの種類</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

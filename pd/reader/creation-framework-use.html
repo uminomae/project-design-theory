@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/creation-framework-use.html を直接編集しないでください。
+  正本:   knowledge/research/creation-framework-use/READER-creation-framework-use.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  五つの語（場・波・縁・渦・束）を、目の前の物事にどう当てればよいのか。時間と空間のどのスケールで見るかを先に決め、その枠の中で五つの語の定義に当てるやり方のページ。違うスケールで見えたものは別の枠に分け、当てて生まれた気づきを次の揺らぎとして置く。事例は場の量子論・般若心経・国生み・受精・ジュリア集合・ベナール対流。枠の定義は概念ページ「創造の現状分析フレームワークとは」にある。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-view">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-dita-type" content="pdPractice">
+    <meta name="pd-dita-note" content="読む：pdPractice：創造の現状分析フレームワークを使い、スケールを決め、五つの語に当て、気づきを置く三つの手順を順に進む">
+    <title>創造の現状分析フレームワークで物事を見る | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="五つの語（場・波・縁・渦・束）を、目の前の物事にどう当てればよいのか。時間と空間のどのスケールで見るかを先に決め、その枠の中で五つの語の定義に当てるやり方のページ。違うスケールで見えたものは別の枠に分け、当てて生まれた気づきを次の揺らぎとして置く。事例は場の量子論・般若心経・国生み・受精・ジュリア集合・ベナール対流。枠の定義は概念ページ「創造の現状分析フレームワークとは」にある。">
+    <meta property="og:title" content="創造の現状分析フレームワークで物事を見る">
+    <meta property="og:description" content="五つの語（場・波・縁・渦・束）を、目の前の物事にどう当てればよいのか。時間と空間のどのスケールで見るかを先に決め、その枠の中で五つの語の定義に当てるやり方のページ。違うスケールで見えたものは別の枠に分け、当てて生まれた気づきを次の揺らぎとして置く。事例は場の量子論・般若心経・国生み・受精・ジュリア集合・ベナール対流。枠の定義は概念ページ「創造の現状分析フレームワークとは」にある。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/creation-framework.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="創造の五段階の図。場・波・縁・渦・束の五つの段が、構造とプロセスとして描かれている">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/creation-framework.jpg">
+    <meta name="twitter:title" content="創造の現状分析フレームワークで物事を見る">
+    <meta name="twitter:description" content="五つの語（場・波・縁・渦・束）を、目の前の物事にどう当てればよいのか。時間と空間のどのスケールで見るかを先に決め、その枠の中で五つの語の定義に当てるやり方のページ。違うスケールで見えたものは別の枠に分け、当てて生まれた気づきを次の揺らぎとして置く。事例は場の量子論・般若心経・国生み・受精・ジュリア集合・ベナール対流。枠の定義は概念ページ「創造の現状分析フレームワークとは」にある。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-21">
+    <meta property="article:modified_time" content="2026-12-21">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "創造の現状分析フレームワークで物事を見る",
+          "description": "五つの語（場・波・縁・渦・束）を、目の前の物事にどう当てればよいのか。時間と空間のどのスケールで見るかを先に決め、その枠の中で五つの語の定義に当てるやり方のページ。違うスケールで見えたものは別の枠に分け、当てて生まれた気づきを次の揺らぎとして置く。事例は場の量子論・般若心経・国生み・受精・ジュリア集合・ベナール対流。枠の定義は概念ページ「創造の現状分析フレームワークとは」にある。",
+          "keywords": "創造の現状分析フレームワーク, 創造の五段階, 場・波・縁・渦・束, スケール, 入れ子, 気づき, プロジェクトデザイン論",
+          "image": "https://uminomae.github.io/project-design-theory/assets/ogp/creation-framework.jpg",
+          "url": "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-21",
+          "dateModified": "2026-12-21",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "創造の現状分析フレームワーク"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「創造の現状分析フレームワークで物事を見る」のページです（工事中）。五つの語（場・波・縁・渦・束）を、目の前の物事にどう当てればよいのか。時間と空間のどのスケールで見るかを先に決め、その枠の中で五つの語の定義に当てるやり方のページ。違うスケールで見えたものは別の枠に分け、当てて生まれた気づきを次の揺らぎとして置く。事例は場の量子論・般若心経・国生み・受精・ジュリア集合・ベナール対流。枠の定義は概念ページ「創造の現状分析フレームワークとは」にある。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2026-12-21<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/creation-framework-use/READER-creation-framework-use.md">GitHub の原稿</a><br>
+                注記：まだ途中のページです。
+            </div>
+            <header class="reader-hero">
+                <h1>創造の現状分析フレームワークで物事を見る <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">スケールを決め、その枠の中で五つの語に当てる</p>
+            </header>
+            <article class="reader-article prose-block">
+<!-- 工事中（2026-12-21）。reader/creation-framework-use.html に組み立てる（noindex）。種類はやり方（proc）。概念ページ creation-framework.html の枠を使うやり方。章の並びは Claude が置いた仮。事例は pjdhiro の事例を待つ。 -->
+
+<div class="reader-lead glow-card" id="cfu-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の見方を Claude がまとめ、創造の現状分析フレームワークを使って、目の前の物事を見るやり方を書いています。</p>
+<p>問い：五つの語（場・波・縁・渦・束）を、目の前の物事にどう当てればよいのでしょうか。</p>
+<p>今のところの答え：時間と空間のどのスケールで見るかを先に決め、その枠の中で、五つの語の定義に当てます。違うスケールで見えたものは、別の枠に分けます。</p>
+<p>骨格：なぜやるのかを置き、スケールを決める、五つの語に当てる、気づきを置く、の三つの手順を順に進み、事例へ進みます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>五つの語（場・波・縁・渦・束）を、目の前の物事にどう当てれば、いまどこで何が起きているかが見えるのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>五つの段は、さまざまなスケールで入れ子になって起きる、と pjdhiro は見ています。一つの物事の中にも、もっと短い時間や狭い範囲の五つの段があります。そこで、時間と空間のどのスケールで見ているかだけを先に決めます。その枠の中で、物事を五つの語の定義に当てます。違うスケールで見えたものは混ぜずに、別の枠で扱います。当てて生まれた気づきは、次の揺らぎとして置きます。</p> 
+<p>枠そのものの定義は「<a href="creation-framework.html">創造の現状分析フレームワークとは</a>」にあります。</p>
+</div>
+
+<figure class="glow-card reader-figure" data-zoom data-zoom-title="三つの手順"><img src="../assets/img/creation-framework-use-steps.svg" alt="三つの手順の図。一、時間と空間のスケールを決めて枠を置く。二、その枠の中で、場・波・縁・渦・束の五つの語に当てる。どの段にも収まらない所は、収まらないまま残す。三、当てて生まれた気づきを、次の揺らぎとして置く。別のスケールで見えたものは、混ぜずに別の枠で当てる。" width="1200" height="520" loading="lazy" style="max-width:100%;height:auto"><figcaption>三つの手順。枠を決め、その中で五つの語に当て、気づきを置きます。</figcaption></figure>
+
+<details id="fig-creation-framework-use-uml-props" data-peek hidden><summary>創造の現状分析フレームワークで物事を見るときの図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（クラスの操作と、操作が頼るページ）</li>
+<li>ページの種類（ナレッジタイプ）：やり方（proc）</li>
+<li>クラス：「創造の現状分析フレームワーク」</li>
+<li>操作：「1. スケールを決める」「2. 五つの語に当てる」「3. 気づきを置く」</li>
+<li>読み取り元：operations の印と、章・表</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>創造の現状分析フレームワークで物事を見るときの図</b> <a class="info-i" href="#fig-creation-framework-use-uml-props" aria-label="創造の現状分析フレームワークで物事を見るときの図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-creation-framework-use-uml" data-zoom data-zoom-title="創造の現状分析フレームワークで物事を見るときの図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 280" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="創造の現状分析フレームワークの三つの手順（スケールを決める・五つの語に当てる・気づきを置く）と、考え方を書いたページの図。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="180" y="40" font-size="17" text-anchor="middle" fill="#64748b">関連（考え方を書いたページ）2 枚</text>
+<text x="1320" y="40" font-size="17" text-anchor="middle" fill="#64748b">«use»（やり方を書いたページ）0 枚</text>
+<rect x="30" y="80" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="103" font-size="15" fill="#0f172a">創造の現状分析フレームワークとは</text>
+<rect x="30" y="120" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="143" font-size="15" fill="#0f172a">創造の五段階</text>
+<path d="M570,156 C430,156 470,97.0 330,97.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,200 C430,200 470,137.0 330,137.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,244 C430,244 470,97.0 330,97.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<rect x="570" y="80" width="360" height="192" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750.0" y="116" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">創造の現状分析フレームワーク</text><line x1="570" y1="132" x2="930" y2="132" stroke="#334155" stroke-width="2"/>
+<text x="586" y="162" font-size="19" fill="#0f172a">1. スケールを決める()  <tspan fill="#94a3b8" font-size="15">問い 3</tspan></text>
+<text x="586" y="206" font-size="19" fill="#0f172a">2. 五つの語に当てる()  <tspan fill="#94a3b8" font-size="15">問い 5</tspan></text>
+<text x="586" y="250" font-size="19" fill="#0f172a">3. 気づきを置く()  <tspan fill="#94a3b8" font-size="15">問い 2</tspan></text>
+</svg>
+<figcaption>手順と、考え方のページ（章から描いた図）</figcaption>
+</figure>
+
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>このページはやり方のページです。五つの語の定義は概念ページ「<a href="creation-framework.html">創造の現状分析フレームワークとは</a>」が持ち、仮説とその検証は「<a href="../cs/">創造とは</a>」が持ちます。このページの言い方を、五つの段の定義や検証の結果として引かないでください。</li><li>スケールを混ぜない：一つの枠の中で当てます。違う時間や範囲で見えたものを、同じ五つの段の中に並べないでください。</li><li>事例は、原典の記述を Claude が五つの段に当てたものです。原典が五つの段で書いているわけではありません。構造が似ていると見ているだけで、同じ法則だとは言っていません。「試し」と付いた事例は、当て方そのものがまだ吟味の途中です。</li><li>当てはめすぎない：どの段にも収まらない所は、収まらないまま残します。五つがそろわないことも、そのまま答えとして扱ってください。</li></ul></details>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="なぜそれをやるのか" open><summary><h2 class="sec-h2">なぜ、それをやるのか</h2></summary><div class="secbody">
+
+
+<p><a id="cfu-why"></a>当てると、いまどこで何が起きているかへの気づきが生まれます。pjdhiro は、この気づきを、五つの段でいう渦と見ています。気づきは揺らぎとなって、次の渦を生みます。次の渦を生むことが、この枠の狙いです。</p>
+<p>五つの段は、さまざまなスケールで入れ子になって起きる、と pjdhiro は見ています。そのため、手順は、スケールを決めることから始めます。</p>
+</div></details><details class="sec" id="手順" open><summary><h2 class="sec-h2">手順</h2></summary><div class="secbody">
+
+
+<p><a id="cfu-steps"></a>手順は三つで、この順に進みます。一つの物事を見るたびに、1 から 3 までを一巡します。</p>
+<h3 id="1-スケールを決める--時間と空間">1　スケールを決める — 時間と空間</h3>
+<p><a id="cfu-scale"></a>時間と空間のどのスケールで見ているかを、はじめに決めます。五つの段は入れ子で起きるので、スケールを決めないまま当てると、長い時間の渦と、短い時間の波とが、一つの絵の中で混ざります。</p>
+<p>確かめる問いは、次の三つです。</p>
+<ul>
+<li>時間のスケールはどれか。たとえば、一つの対話・一つの仕事・数年の歩み。</li>
+<li>空間のスケールはどれか。たとえば、一人の心・二人のあいだ・チーム・組織や社会。</li>
+<li>違うスケールで見えたものを、別の枠に分けたか。</li>
+</ul>
+<p>決めるのは、どのスケールで見ているかだけです。どのスケールが正しいかは決めません。別のスケールで見えたものは捨てずに、別の枠として並べておきます。</p>
+<p>スケールと入れ子の考え方は、「<a href="creation-framework.html#cf-details">創造の現状分析フレームワークとは</a>」にあります。</p>
+<h3 id="2-五つの語に当てる--いまどの段か">2　五つの語に当てる — いまどの段か</h3>
+<p><a id="cfu-apply"></a>決めた枠の中で、物事を五つの語に当てます。五つの語の定義は、「創造とは」の暫定の定義から写しました（「<a href="../cs/reader/five-stages.html">創造の五段階</a>」）。</p>
+<figure class="glow-card reader-figure" data-zoom data-zoom-title="創造の五段階 — 構造とプロセス（Ver.1.3）"><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の五段階：構造とプロセス（Five Stages of Creation）。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3。「創造とは」の図）</figcaption></figure>
+
+<p>確かめる問いは、五つの語ごとに一つずつです。</p>
+<ul>
+<li>場：波が立つ前の、安定した海のような状態か。</li>
+<li>波：場の中に差が生まれ、揺れとして立ち上がっているか。差が分かれて向かい合っているか。</li>
+<li>縁：異質なものが出会い、ぶつかる境目はどこか。そこで新しい関係や法則が生まれているか。</li>
+<li>渦：ひとつのまとまりとして立ち上がっているか。二つが見分けられるのに、一つであるかのようか。</li>
+<li>束：渦どうしが影響し合い、新しい形として残る集まりになっているか。それがまた次の場になっているか。</li>
+</ul>
+<p>五つの段は、順に進むとは限りません。同時に走り、入り込み合う、と「創造とは」は書いています。一つの枠の中で、二つ以上の段が同時に見えることもあります。どの段にも収まらない所が出たら、収まらないまま残します。</p>
+<p>当てるときに見極める点は、次のとおりです。どれも「創造とは」の暫定の定義に書かれています。</p>
+<ul>
+<li>縁：何と何がぶつかっているかを問います。対立や衝突を通らずに新しいものが生まれる形は、この五段階には似ていません。ぶつかる相手は、良いものだけではありません。</li>
+<li>渦：混ざって区別が消えるのは、渦ではありません。二つは見分けられるまま、切り離せなくなります。</li>
+<li>縁と渦は、ほとんど同時に起きます。段の境目は、くっきりとは区切れません。</li>
+<li>場の「無」は、何もないことではありません。動きを一瞬止めて見たときの安定で、認知しづらいことを指します。</li>
+<li>回転は、渦だけのものではありません。波を含めて、どの段にも見られます。渦巻く形が見えたから渦、とは当てません。</li>
+<li>当てはめすぎに気をつけます。縁は、何かと関わること一般ではありません。段の数が五つそろっても、最後が解散で終わるなら、向きは逆です。</li>
+</ul>
+<p>次の二つは、原典で確かめ直す前の手がかりです。一つめは「創造とは」の今までの版の解説から、二つめは 30 の分野の調べの報告から拾いました。</p>
+<ul>
+<li>見えやすい手がかり：場は、問いが立つ前の漠然とした状態。波は、違和感や「何かがおかしい」という感じ。縁は、違う視点が交わり、対話や葛藤が起きている所。渦は、新しい構造が「見えた」瞬間。束は、再利用できる知識・技法・制度として定着した形。</li>
+<li>ほかの論から挙がっている候補：どの段にも、その段に固有の至らない形があります。束から場へは、同じ所に戻らず、らせんになります。縁にはいくつもの型があり、境目は線でなく、帯のような幅を持ちます。</li>
+</ul>
+<aside id="cfu-listen-1" class="reader-listening glow-card" aria-labelledby="cfu-listen-1-title">
+  <h3 id="cfu-listen-1-title" class="reader-listening__title">あわせて聴きたい</h3>
+  <p>二つが合わさって、一つになる</p>
+  <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/0AiRpK3u9OeM37Wsdkk8eJ" title="Spotifyで聴く AKINO「創聖のアクエリオン」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+</aside>
+
+<h3 id="3-気づきを置く--次の揺らぎへ">3　気づきを置く — 次の揺らぎへ</h3>
+<p><a id="cfu-insight"></a>当てて生まれた気づきを、次の揺らぎとして置きます。</p>
+<p>確かめる問いは、次の二つです。</p>
+<ul>
+<li>当ててみて、どんな気づきが生まれたか。</li>
+<li>その気づきは、次にどんな揺らぎになりうるか。</li>
+</ul>
+<p>気づきを渦と見る考え方は、「<a href="creation-framework.html#cf-five-stages">創造の現状分析フレームワークとは</a>」にあります。</p>
+</div></details><details class="sec" id="事例" open><summary><h2 class="sec-h2">事例</h2></summary><div class="secbody">
+
+
+<p><a id="cfu-cases"></a>「<a href="../cs/?modal=domains">創造とは</a>」は、30 の分野の論ごとに、何と何が向かい合い（対立）、どうぶつかり（衝突）、どうまとまったか（統合・新たな安定。または至らなかった形）を記録しています。論ごとに、どのスケールの話か（論の微細さ）も書いてあります。その記録と、このサイトのほかのページから、五つの段がすべて読めるものを Claude が候補に挙げ、pjdhiro が選びました。</p>
+<p>原典が五つの段で書いているわけではありません。論の記述を五つの段に当てたのは Claude です。</p>
+<h3 id="claude-が探した事例">Claude が探した事例</h3>
+<h4 id="1-場の量子論--場から電子が生まれる試し">1　場の量子論 — 場から電子が生まれる（試し）</h4>
+<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/FBeALt3rxEA" title="動画「Quantum Field Theory」（Fermilab・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=FBeALt3rxEA">Quantum Field Theory</a>」（Fermilab・YouTube）。フェルミ国立加速器研究所の物理学者 Don Lincoln が、粒子を場の波として見る見方を 5 分半で話しています</figcaption></figure>
+
+<ul>
+<li>枠：空間いっぱいに広がった電子の場と、光の場。</li>
+<li>場：粒子が一つもない、場のいちばん低いエネルギーの状態（真空）。</li>
+<li>波：場は、運動量ごとに違う振動数でゆれる、無数の振動の重ね合わせとして書けます。</li>
+<li>縁：電子の場は、光の場と一つの項で結びつきます。その項では、電子の場 <code>ψ̄</code> と <code>ψ</code> が両側から、光の場 <code>A</code> を挟んでいます（<code>ψ̄ γ A ψ</code>）。<code>γ</code> はディラックの行列です。</li>
+<li>渦：真空に、電子を一つ生む演算子を当てると、電子が一つある状態になります。止まっている電子は、固有の角運動量 1/2（スピン）をもちます。粒子は、はじめからあるのではなく、場の方程式を解いたときに現れます。</li>
+<li>束：スピン 1/2 の粒子は、二つが同じ状態に入れません（パウリの排他原理）。電子は一つずつ別の状態に並びます。</li>
+<li>至らない形：スピン 1/2 の場を、スピン 0 の場と同じやり方で量子化すると、エネルギーに底がなくなり、理論が成り立ちません。</li>
+</ul>
+<p>一つの論文ではなく、教科書の標準の説明です。粒子が現れる、という言い方は、講義ノートに引かれた Schwinger の言葉によります。教科書の記述を五つの段に当てたのは Claude で、仮です。</p>
+<p>原典：<a href="https://davidtong.org/teaching/quantum-field-theory/">David Tong の講義ノート「Quantum Field Theory」（ケンブリッジ大学）</a>（2 章 2.4 節・5 章 5.2〜5.3 節・6 章 式 (6.66)）</p>
+<h4 id="2-般若心経--観自在菩薩が深く行じるとき">2　般若心経 — 観自在菩薩が、深く行じるとき</h4>
+<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/InkJE2PMX3Y?start=5" title="動画「般若心経【全国曹洞宗青年会】」（全国曹洞宗青年会・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=InkJE2PMX3Y&amp;t=5s">般若心経【全国曹洞宗青年会】</a>」（全国曹洞宗青年会の公式チャンネル・YouTube）</figcaption></figure>
+
+<ul>
+<li>枠：観自在菩薩が、深く般若波羅蜜多を行じるときの見え方。</li>
+<li>場：「是諸法空相」。すべてのものが、空という在り方をしています。</li>
+<li>波：「照見五蘊皆空」の五蘊。色・受・想・行・識と、身と心が分かれて見え、生と滅、垢と浄、増と減の対が向かい合います。</li>
+<li>縁：「色不異空、空不異色」。色と空という異なる二つが、互いに異ならないと言われて出会います。</li>
+<li>渦：「色即是空、空即是色」。二つが見分けられるのに、一つであるかのようになります。</li>
+<li>束：「心無罣礙」から咒まで。心にさまたげが無い在り方として智慧が残り、咒として唱え継がれます。</li>
+</ul>
+<p>この当てはめは、「<a href="heart-sutra.html#hs-five-stages">般若心経とは</a>」の章から写しました。写し元の章は、どの段も「〜と読めるのではないか」と書いています。経の句の順は場から束の順ではないので、並べ直してあります。</p>
+<h4 id="3-国生み--古事記上巻の天地のはじめ">3　国生み — 『古事記』上巻の、天地のはじめ</h4>
+<figure class="glow-card reader-figure" data-zoom data-zoom-title="小林永濯「伊弉諾尊と伊弉冉尊」（1885 年ごろ）"><img src="../assets/img/kobayashi-izanagi-izanami.jpg" alt="雲の上に立つ二柱の神。男神が長い矛を下の海へ差し下ろし、女神がそばで見ている。下には波立つ海" width="592" height="1307" loading="lazy" style="max-width:min(100%,280px);height:auto;display:block;margin:0 auto"><figcaption>小林永濯「伊弉諾尊と伊弉冉尊」（1885 年ごろ）。天の浮橋から矛を差し下ろし、潮をかき回す場面です（<a href="https://commons.wikimedia.org/wiki/File:Kobayashi_Izanami_and_Izanagi.jpg">Wikimedia Commons</a>・パブリックドメイン）。</figcaption></figure>
+
+<ul>
+<li>枠：天と地、そこに生まれる国土。神々の代の話です。</li>
+<li>場：「國稚如浮脂而久羅下那州多陀用弊流之時」。国はまだ若く、浮いた脂のように、くらげのように漂っています。</li>
+<li>波：独りで現れては身を隠す神々のあとに、男と女の対の神が続いて現れ、伊耶那岐と伊耶那美に至ります。</li>
+<li>縁：二柱の神は、天の御柱を右と左から廻って出会います。女神の身には「成々不成合處」（成り合わない所）が、男神の身には「成々而（成）餘處」（成り余る所）があります。</li>
+<li>渦：「美斗能麻具波比」。二柱は、二つのまま交わって一つになります。</li>
+<li>束：淡路島から始まる八つの島が先に生まれ、まとめて「大八嶋國」と呼ばれます。さらに六つの島が生まれ、国を生み終えると、続いて神々が生まれます。</li>
+<li>至らない形：最初に廻ったときは、女神が先に声をかけます。二柱は交わって子を生みますが、水蛭子は葦の船で流され、次に生まれた淡嶋も子の数に入りません。二柱は天つ神に占ってもらい、廻り直します。</li>
+</ul>
+<p>矛で潮をかき回し、その滴りが積もって淤能碁呂島になる所は、ここでは段に置いていません。</p>
+<p>原典：『古事記』上巻（<a href="https://zh.wikisource.org/wiki/古事記/上卷">Wikisource の本文</a>で読んだ）。</p>
+<h4 id="4-受精--精子と卵が出会い融け合う">4　受精 — 精子と卵が出会い、融け合う</h4>
+<ul>
+<li>枠：マウスの精子と卵が出会い、一つの細胞になるまで。</li>
+<li>場：卵が、透明帯という殻に包まれています。</li>
+<li>波：精子が泳いで来ます。</li>
+<li>縁：精子は透明帯を抜けて、卵の膜にぶつかります。精子の表面のたんぱく質 Izumo1 と、卵の表面のたんぱく質 Juno が、互いを認め合います。</li>
+<li>渦：精子と卵の膜が融け合い、遺伝的に新しい、一つの個体になります。</li>
+<li>束：融け合ったあと、卵の膜から Juno が速やかに消えます。著者らは、これがふつう一つの精子とだけ融け合う仕組みだろうと見ています。</li>
+<li>至らない形：Izumo を欠く精子は、透明帯を抜けて卵に届いても、卵と融け合えません。Juno を欠く卵も、ふつうの精子と融け合いません。</li>
+</ul>
+<p>論文の記述を五つの段に当てたのは Claude で、仮です。</p>
+<p>原典：<a href="https://doi.org/10.1038/nature03362">Inoue ら（2005）</a>・<a href="https://doi.org/10.1038/nature13203">Bianchi ら（2014）</a></p>
+<h4 id="5-ジュリア集合--一つの式をくり返す複素数の平面試し">5　ジュリア集合 — 一つの式をくり返す、複素数の平面（試し）</h4>
+<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/-V8HnG9XB2g" title="動画「Folding a Circle into a Julia Set #2」（Karl Sims・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=-V8HnG9XB2g">Folding a Circle into a Julia Set #2</a>」（Karl Sims・YouTube）。円を、逆の式 <code>z = ±√(z − c)</code> で何度も折りたたむと、ジュリア集合の形になります。平方根の <code>+</code> と <code>−</code> の二つの答えが、形を二つ重ねて折りたたみます（<a href="https://www.karlsims.com/julia.html">作者の解説</a>）</figcaption></figure>
+
+<ul>
+<li>枠：複素数の平面の上で、一つの <code>c</code> を決め、値を二乗して <code>c</code> を足す、をくり返します。</li>
+<li>場：平面のどの点も、出発点になりえます。</li>
+<li>波：今の値を <code>w</code> とすると、一つ前の値はふつう <code>+√(w − c)</code> と <code>−√(w − c)</code> の二通りあり、遡るたびに二つに分かれます。<code>w = c</code> のときだけ、二通りが同じ点 <code>0</code> に重なります。</li>
+<li>縁：くり返しても値が遠くへ飛ばない出発点を集めると、一つの集合ができます。その集合の境目が、ジュリア集合です。</li>
+<li>渦：0 から前へ打った値は、<code>c</code> によっては、回りながら一点へ寄っていきます。</li>
+<li>束：遡りを深くするほど、分かれた点は境目に寄り、境目の形を描きます。</li>
+<li>至らない形：その集合の外から出発した値は、遠くへ飛んでいき、形に残りません。</li>
+</ul>
+<p>数学の記述を五つの段に当てたのは Claude で、仮です。式と図は、「<a href="julia-potential.html#jp-vortex">起業家の漸化式と、ジュリア集合</a>」で動かせます。</p>
+<h4 id="6-散逸構造--下から温められた液体の層ベナール対流">6　散逸構造 — 下から温められた液体の層（ベナール対流）</h4>
+<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/9Ru_bjW3eL8" title="動画「Rayleigh Bénard Konvektion unterschiedliche Schichtdicken」（waldschrat・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=9Ru_bjW3eL8">Rayleigh Bénard Konvektion unterschiedliche Schichtdicken</a>」（waldschrat・YouTube）。熱い皿に、流れが見えるように銅の粉を混ぜたシリコーン油を入れ、層を少しずつ厚くしていきます。六角形に近い細胞が並びます</figcaption></figure>
+
+<ul>
+<li>枠：下から温められた、薄い液体の層。</li>
+<li>場：平均の状態から外れる小さなゆらぎが、いつも起きては打ち消されています。</li>
+<li>波：温度の勾配がある値を越えると、一部のゆらぎが育ちます。</li>
+<li>縁：浮力と、それを抑える粘性・熱伝導が競り合います。ベナールが実験した、上の面が開いた薄い層では、表面張力の温度による違いも効きます。越えたあとは、いくつもの乱れの型のうち、いちばん速く育つ型が優勢になります。</li>
+<li>渦：育ったゆらぎが、外とのエネルギーのやりとりで支えられた秩序になり、層が細胞に分かれます。</li>
+<li>束：ばらばらの多角形が、ゆっくり正六角形の網に近づいていきます（ベナールの実験で報告された傾向）。</li>
+<li>至らない形：温度の勾配が分かれ目の値より小さいと、ゆらぎが消えて元に戻ります。</li>
+</ul>
+<p>この当てはめは、「<a href="ldd-creation.html#創造は場波縁渦束と進む">創造は、どんな形をしているのか</a>」の記述から写しました。物理学の記録の論 8 と、複雑系科学の記録の論 1 にも入っています。</p>
+<p>原典：<a href="https://www.nobelprize.org/uploads/2018/06/prigogine-lecture.pdf">Prigogine（1977）</a>・<a href="https://doi.org/10.1080/14786441608635602">Rayleigh（1916）</a>・<a href="https://archive.org/details/lestourbillonsce00bena">Bénard（1901）</a></p>
+<details class="acc"><summary>おまけ — 忍術の伝書から</summary>
+
+<p>『萬川集海』から、五つの段がすべて読める条を二つ置きます。</p>
+<p><strong>刄心 — 一人の胸の中（試し）</strong></p>
+<ul>
+<li>枠：一人の胸の中の、ふだんの務め。</li>
+<li>場：胸の中には、私欲の心（人心）と、道の心（道心）が交じっています。</li>
+<li>波：人心と道心が、向かい合います。</li>
+<li>縁：道心を主人にして、人心を従わせるよう、ふだんから務めます。私欲が次第に薄れ、表れにくい道心が、雲の晴れた月のように明らかに表れます。</li>
+<li>渦：仁義忠信の道に通じると、わが心は「忍」の一字になります。忍の一字は、刃と心の二つの字を合わせた形です。</li>
+<li>束：心が忍の字になれば、外の物に犯されることがなく、何事にも少しも倒れず、義理の勇になります。</li>
+</ul>
+<p>原典：『萬川集海』冊 2 <a href="https://www.digital.archives.go.jp/img/4465135#18">コマ 18</a>。翻字と大意は「<a href="ninja-mind.html#nm-bansen-2-18r">忍術の伝書に書かれた、心の持ち方</a>」にあります。</p>
+<p><strong>二字之事 — 天地の中の、一つの理の巡り（試し）</strong></p>
+<ul>
+<li>枠：天地の全体。一つの理から人と物が生まれ、元に帰るまでの巡りです。原典は同じ形を一人の身と心にも当てて書いていますが、それは別の枠で見ます。</li>
+<li>場：「敢テ不生敢テ不滅ニシテ天地ノ間ニ充満シテ」。生まれも滅びもしない一つの理が、天地に満ちています。</li>
+<li>波：「此一氣ノ始リ動ヲ陽ト云」。一つの気が動いて陽となり、動きが終わって静かなものを陰と言います。原典は、静かなものを水、動くものを波とも書いています。</li>
+<li>縁：「皆是五行ノ相生相尅」。五つの気が、互いに生かし合い、ぶつかり合います。</li>
+<li>渦：「一躰分身」。人と物の違いは数知れないのに、もとは一つの理から生まれた一つの体です。雪・霜・氷は別々に見えても、解ければ同じ水になる、とたとえます。</li>
+<li>束：「環ノ端ナキカ如シ」。形は仮のもので、死ぬと元に帰り、そこからまた始まります。</li>
+</ul>
+<p>縁の「相生相尅」は、語が出るだけで、ぶつかる様子は書かれていません。原典は形を、しばらくの、仮のものと書いています。</p>
+<p>原典：『萬川集海』冊 2 <a href="https://www.digital.archives.go.jp/img/4465135#23">コマ 23</a>〜<a href="https://www.digital.archives.go.jp/img/4465135#28">コマ 28</a>。翻字は崩し字を Claude が読んだもので、読み違いがありえます。この条の一部は「<a href="ninja-mind.html#nm-bansen-2-28r">忍術の伝書に書かれた、心の持ち方</a>」にもあります。</p>
+</details>
+
+<h3 id="pjdhiro-の創造の経験">pjdhiro の創造の経験</h3>
+<p>🚧 pjdhiro が Claude と、このサイトとその repo を作ってきた歩みを、五つの段で見る事例です。工事中です。作った跡は「<a href="ai-42days-1.html">AI 協働 42 日の記録</a>」にあります。</p>
+</div></details><details class="sec" id="段階によってこのやり方はどう読まれるか" open><summary><h2 class="sec-h2">段階によって、このやり方はどう読まれるか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中</p>
+</div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+
+
+<p>五つの語の定義と図は、「創造とは」から写しました。章の並びと、事例を五つの語に当てたのは Claude で、仮です。</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="creation-framework.html">創造の現状分析フレームワークとは</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

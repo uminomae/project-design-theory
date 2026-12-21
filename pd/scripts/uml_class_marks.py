@@ -150,6 +150,8 @@ def sections(md):
         if not m:
             continue
         base = gfm_id(m.group(2))
+        if base == gfm_id("創造の5段階にあてはめると"):
+            base = FIVE_SEC_ID  # 章の id は前の題のまま保たれる（concept_pages_markup.keep_ids・2026-12-21）
         n = seen.get(base, 0)
         seen[base] = n + 1
         out.append((i, m.group(2), base if n == 0 else f"{base}-{n}"))
