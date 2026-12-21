@@ -13,7 +13,7 @@
 | 小区分 | 触れている 44 / 296（触れていない 252） |
 | 中区分 | 触れている 19 / 66 |
 | 大区分 | 触れている 8 / 13（触れていない：E・G・H・J・M） |
-| 読み物のページ | 242（区分に当てた 133・当てない 109） |
+| 読み物のページ | 243（区分に当てた 134・当てない 109） |
 
 区分に当てないページ：about・abilities・ai-society・cognitive-abilities・susumekata・theory-frame・competency-frameworks・wef-2027-skills・wef-2027-skills-en・talent-management・complex-plane・creative-thinking-en・creation-framework・creation-framework-use・influences-management・kaken-map・business-words・business-words-en・ldd-viewpoints・ldd-viewpoints-en・ldd-creation・ldd-creation-en・ldd-physics・ldd-physics-en・ldd-unconscious・ldd-unconscious-en・ldd-concept・love-driven-dev-refs・love-driven-dev-refs-en・love-trajectory・site-history・site-history-2・ai-42days-1・ai-42days-2・ai-42days-3・ai-10x-2027・ai-comprehension-debt・reading-directions・shelf-ai-society・design-flow・shelf-love・shelf-mind・shelf-number・shelf-org・shelf-self・shelf-translations・material-checklist・site-evaluation・thinking-definitions・holding・three-axes・insight・insight-en・agile・shadow・leadership・effectuation・heart-sutra・ninja-mind・falling・protected-holes・interpersonal-skills・meeting・nemawashi・negotiation・conflict・knowledge-map・debt・enneagram・cognitive-surrender・fear-stages-personality・fear-stages-use・psyche-asis・psyche-asis-en・psyche-asis-summary・psyche-effectuation・time・information-processing・signal・emotional-contagion・value・acceptance・interpretation・compassion・symbolic-processing・information-processing-patterns・trust・ai-collab・ai-collab-en・ai-kabeuchi・ai-kabeuchi-en・ai-kabeuchi-self・ai-kabeuchi-self-en・shelf-ai-collab・shelf-ai-collab-en・site-architecture・site-knowledge-type・site-dita・site-uml・site-c4・site-grimoire・site-game-world・site-multiview・c4-model・uml・dita・knowledge-type・glossary・convergent-pointing。並び・目次・道案内・転送のページ（中身は呼ぶ先のページの側）と、このサイトを測った結果のページと、pjdhiro の一年の記録（love-trajectory）。
 
@@ -53,7 +53,7 @@
 
 | 中区分 | 触れている | 小区分 |
 |---|---|---|
-| 16 素粒子、原子核、宇宙物理学およびその関連分野 | 1 / 3 | ● 16010 素粒子、原子核、宇宙線および宇宙物理に関連する理論（gravity-love・gravity-well・einstein-rosen-bridge・looking-closer）<br>○ 16020 素粒子、原子核、宇宙線および宇宙物理に関連する実験<br>○ 80040 量子ビーム科学および加速器科学 |
+| 16 素粒子、原子核、宇宙物理学およびその関連分野 | 1 / 3 | ● 16010 素粒子、原子核、宇宙線および宇宙物理に関連する理論（gravity-love・gravity-well・einstein-rosen-bridge・looking-closer・quantum-field-theory）<br>○ 16020 素粒子、原子核、宇宙線および宇宙物理に関連する実験<br>○ 80040 量子ビーム科学および加速器科学 |
 | 17 天文学およびその関連分野 | 0 / 1 | ○ 17010 天文学 |
 | 91 量子情報およびその関連分野 | 0 / 3 | ○ 91010 量子情報ハードウェア<br>○ 91020 量子情報システム<br>○ 91030 量子情報基礎理論・応用 |
 
