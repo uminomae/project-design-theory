@@ -17,6 +17,8 @@
 // JSON の文字に q（pjdhiro の言葉）があれば、小窓では概要の前にその言葉を札（ql）付きで出す。行き先の # より前で概要を引く。
 // 「拡大する」ボタン：容器のすぐ前に一つだけ JS で置く（容器の中は描き直しで消えるため。JS の無い画面には出さない）。
 // 押すとウィンドウいっぱいのモーダルで図を開き、その中でも図のリンク（概要のモーダル）が効く（2026-12-09）。
+// モーダルの図の大きさ：広い画面は全体が一画面に入る大きさ、狭い縦向きは高さいっぱいで横に送る。
+// 低い横向き（スマートフォンを横にしたとき）は幅いっぱいで縦に送る。高さに合わせると字が 4px ほどになり読めないため（2026-12-22）。
 
 const DATA_URLS = {
     '': new URL('../content/design-flow.json', import.meta.url),
@@ -207,6 +209,7 @@ const MODAL_CSS = `
 .df-zoom-modal__body{flex:1;min-height:0;overflow:auto;padding:.6rem}
 .df-zoom-modal__body .df-svg{width:min(100%,calc((100dvh - 5rem) * var(--df-ar, 1.24)))!important;margin:0 auto}
 @media (max-width:700px){.df-zoom-modal__body .df-svg{width:max(600px,calc((100dvh - 5rem) * var(--df-ar, 1.24)))!important}}
+@media (orientation:landscape) and (max-height:500px){.df-zoom-modal__body .df-svg{width:100%!important}}
 `;
 
 let modal = null;
