@@ -36,10 +36,10 @@
 | `creation-framework-use.html` | 創造の現状分析フレームワーク（やり方） — 物事がいまどの段にあるかを、三つの手順で見る | 1.012 | = | 随時更新中（ベータ版） | ○ | 1.008・12-22（+4） | - | - | 12-22・1.010（+3） |
 | `creation-framework.html` | 創造の現状分析フレームワークとは — 物事が生まれる動きを、五つの語で見る枠 | 1.009 | = | 随時更新中（ベータ版） | ○ | 1.004・12-22（+5） | - | - | 12-22・1.006（+4） |
 | `ldd-concept.html` | Love駆動開発の定義 — 何を駆動源と見て、何を指す名前か | 1.004 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-21・1.002（+3） |
-| `ldd-creation.html` | Love駆動開発：創造は、どんな形をしているのか | 1.025 | 1.024 | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.008（+17） |
+| `ldd-creation.html` | Love駆動開発：創造は、どんな形をしているのか | 1.025 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.008（+17） |
 | `ldd-physics.html` | Love駆動開発：物理と、構造はどこまで似ているか | 1.024 | = | 随時更新中（ベータ版） | ○ | 1.002・12-14（+22） | - | - | 12-16・1.010（+14） |
 | `ldd-unconscious.html` | Love駆動開発：無意識とは | 1.025 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.008（+17） |
-| `ldd-viewpoints.html` | Love駆動開発：五つの視点で見る | 1.033 | 1.032 | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.014（+19） |
+| `ldd-viewpoints.html` | Love駆動開発：五つの視点で見る | 1.033 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.014（+19） |
 | `love-driven-dev-refs.html` | Love駆動開発と呼びたいもの：出典と参照 | 1.021 | = | 随時更新中（ベータ版） | ○ | 1.019・12-21（+2） | - | - | 12-16・1.008（+13） |
 | `love-driven-dev.html` | Love駆動開発と呼びたいもの β | 1.413 | = | 随時更新中（ベータ版） | ○ | 1.289・12-04（+124） | - | - | 12-14・1.378（+35） |
 | `love-trajectory.html` | 私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする | 1.037 | = | 随時更新中（ベータ版） | ○ | 1.006・12-03（+31） | 1.006→1.015・12-14（+22） | - | 12-13・1.015（+22） |
@@ -144,7 +144,7 @@
 | `knowledge-trust.html` | 知への信頼とは | 1.042 | = | 工事中 | × | 1.015・12-14（+27） | - | - | - |
 | `knowledge-type.html` | ナレッジタイプとは | 1.020 | = | 工事中 | × | - | - | - | - |
 | `kousou.html` | 構想とは | 1.068 | = | 工事中 | × | 1.042・12-14（+26） | - | - | - |
-| `ldd-input.html` | Love駆動開発：入力を整える | 1.008 | 1.007 | 工事中 | × | - | - | - | - |
+| `ldd-input.html` | Love駆動開発：入力を整える | 1.008 | = | 工事中 | × | - | - | - | - |
 | `leadership.html` | リーダーシップとは | 1.028 | = | 工事中 | × | - | - | - | - |
 | `life-drivers.html` | 駆動源とは：人生の駆動源は、何として見られてきたか | 1.078 | = | 工事中 | × | 1.077・12-21（+1） | - | - | - |
 | `looking-closer.html` | 重力の井戸とは：細かく見ていくと、何が起きるか | 1.028 | = | 工事中 | × | 1.003・12-03（+25） | 1.003→1.027・12-21（+1） | - | - |
@@ -152,7 +152,7 @@
 | `love-history.html` | Love とは | 1.052 | = | 工事中 | × | 1.031・12-14（+21） | - | - | - |
 | `man.html` | 数学の関数の man | 1.038 | = | 工事中 | × | 1.009・12-04（+29） | 1.009→1.037・12-21（+1） | - | - |
 | `management-drivers.html` | 経営学の考え方は、どこまで効くか | 1.037 | = | 工事中 | × | 1.012・12-04（+25） | 1.012→1.036・12-21（+1） | - | - |
-| `material-checklist.html` | 教材としての評価チェックシート | 1.027 | 1.026 | 工事中 | × | 1.003・12-04（+24） | 1.003→1.025・12-21（+2） | - | - |
+| `material-checklist.html` | 教材としての評価チェックシート | 1.027 | = | 工事中 | × | 1.003・12-04（+24） | 1.003→1.025・12-21（+2） | - | - |
 | `meeting.html` | 会議とは | 1.003 | = | 工事中 | × | - | - | - | - |
 | `metacognition.html` | メタ認知とは | 1.044 | = | 随時更新中（ベータ版） | × | 1.010・12-03（+34） | 1.010→1.041・12-21（+3） | - | 11-22・1.004（+40） |
 | `method-conditions.html` | プロジェクト手法の適用条件 | 1.036 | = | 工事中 | × | 1.014・12-10（+22） | 1.014→1.035・12-21（+1） | - | - |
@@ -179,13 +179,13 @@
 | `project.html` | プロジェクトとは | 1.027 | = | 工事中 | × | 1.005・12-12（+22） | - | - | - |
 | `protected-holes.html` | 恐れの種類とは | 1.047 | = | 工事中 | × | 1.021・12-13（+26） | - | - | - |
 | `psychological-safety-interpersonal.html` | 心理的安全性を、人間関係のスキルの四つの段で読む | 1.001 | = | 工事中 | × | - | - | - | - |
-| `psychological-safety.html` | 心理的安全性とは | 1.066 | 1.065 | 随時更新中（ベータ版） | × | 1.028・12-12（+38） | 1.028→1.060・12-21（+6） | - | 11-14 |
+| `psychological-safety.html` | 心理的安全性とは | 1.066 | = | 随時更新中（ベータ版） | × | 1.028・12-12（+38） | 1.028→1.060・12-21（+6） | - | 11-14 |
 | `psychological-well-being.html` | 心理的ウェルビーイングとは | 1.036 | = | 工事中 | × | 1.004・12-03（+32） | - | - | - |
 | `quantum-field-theory.html` | 場の量子論とは | 1.003 | = | 工事中 | × | - | - | - | - |
 | `reasoning.html` | 推論とは | 1.052 | = | 工事中 | × | 1.020・12-02（+32） | 1.020→1.050・12-21（+2） | - | - |
 | `rotation-multiplication.html` | 回転の掛け算とは | 1.037 | = | 工事中 | × | 1.007・12-01（+30） | 1.007→1.018・12-14（+19） | - | - |
 | `self-other-boundary.html` | 自他境界とは | 1.033 | = | 工事中 | × | 1.006・12-12（+27） | - | - | - |
-| `self-realization.html` | 自己実現とは | 1.052 | 1.051 | 随時更新中（ベータ版） | × | 1.012・12-02（+40） | 1.012→1.049・12-21（+3） | - | 11-28・1.010（+42） |
+| `self-realization.html` | 自己実現とは | 1.052 | = | 随時更新中（ベータ版） | × | 1.012・12-02（+40） | 1.012→1.049・12-21（+3） | - | 11-28・1.010（+42） |
 | `self-stage-circle.html` | 能動・受動と Falling を、自他と認知の円に置く（試し） | 1.068 | = | 工事中 | × | 1.047・12-14（+21） | - | - | 12-02・1.008（+60） |
 | `shadow.html` | シャドーとは | 1.027 | = | 工事中 | × | - | - | - | - |
 | `shelf-ai-society.html` | AI 社会の諸問題 | 1.021 | = | 工事中 | × | 1.005・12-13（+16） | - | - | - |
@@ -280,12 +280,12 @@
 | `business-words-en.html` | Love-Driven Development: Where are the words of business misunderstood? | = | Updated over time (beta) | ○ | 12-16 |
 | `creative-thinking-en.html` | What Is Creative Thinking? | = | Updated over time (beta) | ○ | 12-14 |
 | `insight-en.html` | What Is Insight? | = | Under construction | × | - |
-| `ldd-creation-en.html` | Love-Driven Development: What shape does creation take? | ≠ | Updated over time (beta) | ○ | 12-16 |
+| `ldd-creation-en.html` | Love-Driven Development: What shape does creation take? | = | Updated over time (beta) | ○ | 12-16 |
 | `ldd-physics-en.html` | Love-Driven Development: How far does it resemble physics in structure? | = | Updated over time (beta) | ○ | 12-16 |
 | `ldd-unconscious-en.html` | Love-Driven Development: What is the unconscious? | = | Updated over time (beta) | ○ | 12-16 |
-| `ldd-viewpoints-en.html` | Love-Driven Development: Seen from five viewpoints | ≠ | Updated over time (beta) | ○ | 12-16 |
-| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | ≠ | Updated over time (beta) | ○ | 12-14 |
-| `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | ≠ | Updated over time (beta) | ○ | 12-16 |
+| `ldd-viewpoints-en.html` | Love-Driven Development: Seen from five viewpoints | = | Updated over time (beta) | ○ | 12-16 |
+| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | = | Updated over time (beta) | ○ | 12-14 |
+| `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | = | Updated over time (beta) | ○ | 12-16 |
 | `psyche-asis-en.html` | People Side of Current State Analysis: Five Views of the Mind | = | Updated over time (beta) | ○ | 12-22 |
 | `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 |
 | `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site | = | Updated over time (beta) | ○ | 12-14 |
