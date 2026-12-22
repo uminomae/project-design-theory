@@ -17,6 +17,7 @@
 6. アダプタ・テストコード・記録（§8.7）：印が一行か、表と章から読めるか。テストコードの確かめる場合が、
    アダプタの表の 1 列目と同じ並びか（二枚をまたぐ点検）。
 7. 段 6：やり方・アダプタ・テストコード・記録のページは、図「（ページ）-uml」を開いて置き、置いた図が今の印と形から描いたものと同じか。
+   アダプタの図の代替テキスト（alt）に、約束の名・操作・満たすものの名が出ているか（満たすものが六つまでの図だけ。2026-12-22）。
 8. 公開の概念ページ（concept-pages.json の type が concept で、html を持つもの）は、どれも印を持つ（2026-12-17。印の無いページを残さない）。
    class の印のページは、class のほかの印（性質・下位・関連・制約など）を一つは持つ（2026-12-20。class だけは空の図）。
    noindex で章の見出しが 🚧 工事中のページは、止めずに知らせる。
@@ -233,6 +234,16 @@ def main():
         hub = m.group(1) if m else (json.loads((REPO / j.group(1)).read_text(encoding="utf-8"))["adapts"]["hub"] if j else None)
         if hub is not None and hub != a["name"]:
             errs.append(f"{rel}：head の束ねる約束「{hub}」が、約束の印の名「{a['name']}」と違う")
+
+    # 図の代替テキスト（2026-12-22・#273）：ほかのページの件を写して作ると、前のページの名が残る。約束の名・操作・満たすものが
+    # 代替テキストに出ているかを見る。満たすものが七つ以上の図と、このサイトの枠を並べる表の図は、まとめて言い表すので見ない
+    for page, (rel, a) in form["interface"].items():
+        f = figs.get(f"{page}-uml")
+        if not f or len(a["realizations"]) > 6 or any(o in uml_form_marks.SITE_COLS for o in a["ops"]):
+            continue
+        gone = [x for x in [a["name"], *a["ops"], *a["realizations"]] if x not in (f.get("alt") or "")]
+        if gone:
+            errs.append(f"concept-figures.json：{page}-uml の alt に、印と表の名が無い：{'・'.join(gone)}")
 
     notes += scope_notes(classes, marked)
     notes += map_notes()
