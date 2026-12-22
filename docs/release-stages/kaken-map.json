@@ -1,7 +1,7 @@
 {
  "counts": {
-  "pages": 248,
-  "mapped_pages": 137,
+  "pages": 249,
+  "mapped_pages": 138,
   "sho": 296,
   "touched": 44,
   "chu": 66,
@@ -725,7 +725,8 @@
        "name": "数理解析学",
        "pages": [
         "julia-potential",
-        "julia-potential-hs"
+        "julia-potential-hs",
+        "julia-set"
        ]
       },
       {
@@ -2610,6 +2611,7 @@
   "inseparable-abilities": "能力とは：思考・心理・身体知が分けられないところ",
   "einstein-rosen-bridge": "アインシュタイン＝ローゼン橋とは",
   "looking-closer": "重力の井戸とは：細かく見ていくと、何が起きるか",
+  "julia-set": "ジュリア集合とは",
   "quantum-field-theory": "場の量子論とは",
   "negative-capability": "ネガティブ・ケイパビリティとは",
   "emotion": "感情とは",

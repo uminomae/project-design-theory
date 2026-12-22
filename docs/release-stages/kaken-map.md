@@ -13,7 +13,7 @@
 | 小区分 | 触れている 44 / 296（触れていない 252） |
 | 中区分 | 触れている 19 / 66 |
 | 大区分 | 触れている 8 / 13（触れていない：E・G・H・J・M） |
-| 読み物のページ | 248（区分に当てた 137・当てない 111） |
+| 読み物のページ | 249（区分に当てた 138・当てない 111） |
 
 区分に当てないページ：about・abilities・ai-society・cognitive-abilities・susumekata・theory-frame・competency-frameworks・wef-2027-skills・wef-2027-skills-en・talent-management・complex-plane・creative-thinking-en・creation-framework・creation-framework-use・influences-management・kaken-map・business-words・business-words-en・ldd-viewpoints・ldd-viewpoints-en・ldd-creation・ldd-creation-en・ldd-physics・ldd-physics-en・ldd-unconscious・ldd-unconscious-en・ldd-concept・ldd-input・love-driven-dev-refs・love-driven-dev-refs-en・love-trajectory・site-history・site-history-2・ai-42days-1・ai-42days-2・ai-42days-3・ai-10x-2027・ai-comprehension-debt・reading-directions・shelf-ai-society・design-flow・shelf-love・shelf-mind・shelf-number・shelf-org・shelf-self・shelf-translations・material-checklist・site-evaluation・thinking-definitions・holding・three-axes・insight・insight-en・agile・shadow・leadership・effectuation・heart-sutra・ninja-mind・falling・protected-holes・interpersonal-skills・meeting・nemawashi・negotiation・conflict・knowledge-map・debt・enneagram・cognitive-surrender・fear-stages-personality・fear-stages-use・psyche-asis・psyche-asis-en・psyche-asis-summary・psyche-effectuation・time・information-processing・signal・emotional-contagion・value・acceptance・interpretation・compassion・human-information-processing・symbolic-processing・information-processing-patterns・trust・ai-collab・ai-collab-en・ai-kabeuchi・ai-kabeuchi-en・ai-kabeuchi-self・ai-kabeuchi-self-en・shelf-ai-collab・shelf-ai-collab-en・site-architecture・site-knowledge-type・site-dita・site-uml・site-c4・site-grimoire・site-game-world・site-multiview・c4-model・uml・dita・knowledge-type・glossary・convergent-pointing。並び・目次・道案内・転送のページ（中身は呼ぶ先のページの側）と、このサイトを測った結果のページと、pjdhiro の一年の記録（love-trajectory）。
 
@@ -43,7 +43,7 @@
 | 中区分 | 触れている | 小区分 |
 |---|---|---|
 | 11 代数学、幾何学およびその関連分野 | 2 / 2 | ● 11010 代数学（fundamental-theorem-of-algebra・fundamental-theorem-of-algebra-analogy・rotation-multiplication・subtraction-kinds・three-and-seven）<br>● 11020 幾何学（angle-rotation・euler-unfolded・zen-circle-hs） |
-| 12 解析学、応用数学およびその関連分野 | 3 / 3 | ● 12010 基礎解析学（angle-rotation・euler-formula・euler-unfolded・orthogonal-axis-tools・fundamental-theorem-of-algebra・herschel-quetelet-probabilities-ja・man・subtraction-kinds・zen-circle-hs）<br>● 12020 数理解析学（julia-potential・julia-potential-hs）<br>● 12030 数学基礎、応用数学および統計数学（herschel-quetelet-probabilities-ja・peirce-law-of-mind-ja・quetelet-lettres-probabilites-ja） |
+| 12 解析学、応用数学およびその関連分野 | 3 / 3 | ● 12010 基礎解析学（angle-rotation・euler-formula・euler-unfolded・orthogonal-axis-tools・fundamental-theorem-of-algebra・herschel-quetelet-probabilities-ja・man・subtraction-kinds・zen-circle-hs）<br>● 12020 数理解析学（julia-potential・julia-potential-hs・julia-set）<br>● 12030 数学基礎、応用数学および統計数学（herschel-quetelet-probabilities-ja・peirce-law-of-mind-ja・quetelet-lettres-probabilites-ja） |
 | 13 物性物理学およびその関連分野 | 1 / 5 | ● 13010 数理物理、物性基礎論および量子系（clausius-art-der-bewegung-ja・orthogonal-axis-tools・helmholtz-erhaltung-der-kraft-ja・herapath-mathematical-physics-ja・kronig-theorie-der-gase-ja・maxwell-dynamical-theory-of-gases-ja・looking-closer）<br>○ 13020 電子物性・光物理および原子分子物理<br>○ 13030 磁性、超伝導および強相関系<br>○ 13040 生物物理、化学物理およびソフトマターの物理<br>○ 80040 量子ビーム科学および加速器科学 |
 | 14 プラズマ学およびその関連分野 | 0 / 4 | ○ 14010 プラズマ科学<br>○ 14020 核融合学<br>○ 14030 プラズマ応用科学<br>○ 80040 量子ビーム科学および加速器科学 |
 | 15 地球惑星科学およびその関連分野 | 0 / 5 | ○ 15010 宇宙惑星科学<br>○ 15020 大気水圏科学<br>○ 15030 地球人間圏科学<br>○ 15040 固体地球科学<br>○ 15050 地球生命科学 |
