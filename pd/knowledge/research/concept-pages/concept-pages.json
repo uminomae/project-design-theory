@@ -977,9 +977,9 @@
       "type": "concept",
       "src": "pd/knowledge/research/what-is-interpersonal-skills/READER-what-is-interpersonal-skills.md",
       "html": "pd/reader/what-is-interpersonal-skills.html",
-      "words": [],
+      "words": ["interpersonal-skills"],
       "figure_now": "no",
-      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "no", "outline": "no", "sayings": "yes", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "definition": "yes", "facets": "no", "five-stages": "no", "in-this-site": "yes", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {}
     },
     {

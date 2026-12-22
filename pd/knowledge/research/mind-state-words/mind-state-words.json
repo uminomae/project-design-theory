@@ -2090,6 +2090,46 @@
       "ja": "率いる人として、自分で新しい組織をつくるか、人類への自分の最善の寄与と思うことを一人で行う傾向がある。組織で触媒や変革の役を取るのを好む人もいるが、変革の仕事が済んだと感じると、すぐにその役を離れる",
       "en": "As leaders, they tend to build their own novel organizations or work alone; some take on the roles of catalysts or transformers in organizations, but readily leave these when they feel their transformational work is done",
       "label": "新しい組織か、一人で"
+    },
+    {
+      "id": "conf-iskill",
+      "stage": "conformist",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "30",
+      "heading": null,
+      "ja": "分け合うことや守り合うことのような、人間関係の基本のスキル（basic interpersonal skills）を知る、社会化されたと言える最初の段階",
+      "label": "人間関係の基本のスキル"
+    },
+    {
+      "id": "st-iskill",
+      "stage": "strategist",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "64",
+      "heading": null,
+      "ja": "持っている専門が何であれ、経験から学んだ人間関係のスキル（interpersonal skills）と世慣れた知恵が、それを高めていることが多そうだ、と原典は見ている",
+      "label": "専門を高めるスキル"
+    },
+    {
+      "id": "st-iskill-risk",
+      "stage": "strategist",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "70–71",
+      "heading": null,
+      "ja": "この段階の一部の人は、人を惹きつける道徳的な指導者になる。原典は、惹きつける力と道徳の確信と人間関係のスキルが組み合わさると、抑えが無ければ危ういものになりうる、と書く",
+      "label": "抑えの無いときの危うさ"
+    },
+    {
+      "id": "ca-iskill",
+      "stage": "construct-aware",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "83",
+      "heading": null,
+      "ja": "公の場で働くことを選ぶとき、磨かれた人間関係のスキル（fine-tuned interpersonal skills）と、ほかの人の複雑で動いていく人柄への洞察を頼りにすることが多い",
+      "label": "磨かれたスキルと洞察"
     }
   ],
   "readings": [
@@ -5144,6 +5184,107 @@
           "un-names"
         ]
       }
+    },
+    {
+      "id": "interpersonal-skills-self-protective",
+      "word": "interpersonal-skills",
+      "stage": "self-protective",
+      "text": "人間関係のスキルは、相手が何を求めているかを読んで、思うように動かす手立てとして受け取られるのかもしれない。自分の側を知られないことも、その手立てに入るのかもしれない",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "interpersonal-skills-conformist",
+      "word": "interpersonal-skills",
+      "stage": "conformist",
+      "text": "人間関係のスキルは、分け合い、守り合い、感じよくふるまって、仲間に受け入れられることとして受け取られるのかもしれない。波風を立てないことが、うまくやれているしるしになるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-iskill",
+          "conf-oth-3",
+          "conf-boat"
+        ]
+      }
+    },
+    {
+      "id": "interpersonal-skills-expert",
+      "word": "interpersonal-skills",
+      "stage": "expert",
+      "text": "人間関係のスキルは、専門の腕前と比べて、二の次のものに見えるのかもしれない。学ぶなら、正しいやり方のある手順として磨こうとするのかもしれない",
+      "basis": {
+        "items": [
+          "ex-solo",
+          "ex-eff"
+        ]
+      }
+    },
+    {
+      "id": "interpersonal-skills-achiever",
+      "word": "interpersonal-skills",
+      "stage": "achiever",
+      "text": "人間関係のスキルは、人の気持ちや動機を知って、目標に届くために生かす力として受け取られるのかもしれない。相手の話を、自分の解釈を足さずに聞くことも、その中に入るのかもしれない",
+      "basis": {
+        "items": [
+          "ach-oth-2",
+          "ach-oth-5"
+        ]
+      }
+    },
+    {
+      "id": "interpersonal-skills-pluralist",
+      "word": "interpersonal-skills",
+      "stage": "pluralist",
+      "text": "人間関係のスキルという言い方は、人との関わりを、場面を問わず使える技のように扱う言葉に聞こえるのかもしれない。大切なのは、どの声にも場があることと、関わりの過程のほうだと感じるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-oth-2",
+          "pl-oth-4",
+          "pl-process"
+        ]
+      }
+    },
+    {
+      "id": "interpersonal-skills-strategist",
+      "word": "interpersonal-skills",
+      "stage": "strategist",
+      "text": "人間関係のスキルは、経験から身につき、ほかの力を高めるものとして受け取られるのかもしれない。人が育つのを助けるために使う一方で、相手の求めと力を軽んじてしまう危うさは、本人から見えにくいのかもしれない",
+      "basis": {
+        "items": [
+          "st-iskill",
+          "st-oth-3",
+          "st-recipient",
+          "st-iskill-risk"
+        ]
+      }
+    },
+    {
+      "id": "interpersonal-skills-construct-aware",
+      "word": "interpersonal-skills",
+      "stage": "construct-aware",
+      "text": "人間関係のスキルは、相手の複雑さに気づき、共にいることの中で働くものとして受け取られるのかもしれない。スキルを使っても、相手の経験を全部は分からない、という感じが残るのかもしれない",
+      "basis": {
+        "items": [
+          "ca-iskill",
+          "ca-oth-3",
+          "ca-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "interpersonal-skills-unitive",
+      "word": "interpersonal-skills",
+      "stage": "unitive",
+      "text": "人間関係のスキルは、身につけて使う技としては、あまり意識されないのかもしれない。相手に今と違う人であることを求めずに関わることが、先にあるのかもしれない",
+      "basis": {
+        "items": [
+          "un-oth-1",
+          "un-oth-2"
+        ]
+      }
     }
   ],
   "tables": {
@@ -7263,6 +7404,59 @@
         {
           "stage": "unitive",
           "reading": "creation-framework-unitive"
+        }
+      ],
+      "kind": "adapter"
+    },
+    {
+      "id": "interpersonal-skills",
+      "page": "what-is-interpersonal-skills",
+      "lang": "ja",
+      "term": "人間関係のスキル",
+      "yomi": "にんげんかんけいのすきる",
+      "title": "「人間関係のスキル」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "人間関係のスキルの受け取られ方（推測）"
+      },
+      "notes": [
+        "クック＝グロイター（2013 年）は、人間関係のスキル（interpersonal skills）の語を、順応、戦略家、構成への気づきの段階の説明で使っています。この表は、その記述と、ほかの段階の、人との関わり方の記述を根拠に、「人間関係のスキル」という語の受け取られ方を推測したものです。",
+        "自己保護、専門家、達成者、多元、ユニティブの段階の説明には、この語は出てきません。この五つの行は、人との関わり方などの記述を根拠にしました。根拠の列の頭にある面の名（自分と他人・規則や正しさ など）が、どの特徴を根拠にしたかを示します。",
+        "推測の列は、同じ行の根拠を人間関係のスキルに当てた Claude の推測です。原典にこの形の表はありません。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "interpersonal-skills-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "interpersonal-skills-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "interpersonal-skills-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "interpersonal-skills-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "interpersonal-skills-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "interpersonal-skills-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "interpersonal-skills-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "interpersonal-skills-unitive"
         }
       ],
       "kind": "adapter"
