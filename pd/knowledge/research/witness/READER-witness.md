@@ -71,15 +71,15 @@
 
 目撃者に休んでも、何か特別なものが見えるわけではない、とウィルバーは続けます。見えたものは、また一つの対象だからです。休んでいると、雲が自分の気づきの中に浮かんでいるように感じられ、見る者と見られるものが「One Taste」（一つの味）になる、と結びます。
 
-『The Eye of Spirit』（1997）の最後の章の抜粋も、同じ順で書かれています。初めは「体に気づいている。だから、ただの体ではない」と外していきます。目撃者は対象でなく、経験でもない、と言います。目撃者を始めることはできず、もう起きていると気づけるだけだ、とも書きます。そして、目撃者に休んでいると、目撃者そのものも、見るものと別のものでなく、すべての中に消える、と書きます。
+『The Eye of Spirit』（1997）の抜粋も、同じ順で書かれています。初めは「体に気づいている。だから、ただの体ではない」と外していきます。目撃者は対象でなく、経験でもない、と言います。目撃者を始めることはできず、もう起きていると気づけるだけだ、とも書きます。そして、目撃者に休んでいると、目撃者そのものも、見るものと別のものでなく、すべての中に消える、と書きます。
 
-ウィルバーの目撃者は、東洋の原典の文を引きながら組み立てられています。1979 年の『No Boundary』は、目撃者を「Inner Witness」「Absolute Subjectivity」などと呼び、まずシャンカラの言葉として、三つの状態（目覚め・夢・眠り）の目撃者である実在の文を引きます（1981 年版 p.54）。この文は、『ヴィヴェーカ・チューダーマニ』125–126 の内容に当たります。この本は、Madhavananda の対訳本ではシャンカラの作として出ています。サンスクリットの本文では、目撃者は「三つの状態の目撃者（avasthātrayasākṣī）」で、「私」という思いの土台（ahaṃpratyayalambana）とされます。
+ウィルバーの目撃者の書き方には、東洋の原典に先例があります。体・感覚の器官・心を「私ではない」と一つずつ外していく順は、ラマナの『私は誰か』の否定の並びと同じ形です（問 1・2）。目覚め・夢・眠りの三つの状態を通して続く目撃者は、『ヴィヴェーカ・チューダーマニ』125–126 に「三つの状態の目撃者（avasthātrayasākṣī）」として出てきます。この本は、Madhavananda の対訳本ではシャンカラの作として出ています。そこで目撃者は、「私」という思いの土台（ahaṃpratyayalambana）とされます。
 
-続けてウィルバーは、ラマナの『私は誰か』から、体・感覚の器官・心を「私ではない」と外す文を引きます（同 pp.56–57）。この否定の並びは、ラマナの本文の語と合います。ラマナの本文に目撃者の語は無く、「知られるものは知る者でない、目撃されるものは目撃者でない」とまとめたのはウィルバーです。その先で、見る者を探しても対象としては見つからず、見る者と世界が二つでなくなる、と続けます。外していく段と、二つでなくなる段を一つの道に並べたのは、引いた原典の文には無い、ウィルバーの組み立てです。1999 年の『One Taste』では、ヴェーダーンタは「I-I」を、仏教は「no I」を強調するが、指すものは同じだ、と書いています（pp.58–59）。
+ラマナの本文に、目撃者の語はありません。また、外していく段と、見る者と見られるものが一つになる段を一つの道に並べる形は、ここで読んだ原典の文にはありません。ウィルバーは、上の抜粋で、この目撃する気づきを、伝統は霊そのもの・悟った心そのもの・仏性そのもの・神そのものとしてきた、と書きますが、どの伝統かは名指ししていません。
 
 <details><summary>注 — ウィルバーの中の、状態の語と、状態でないという語</summary>
 
-同じ章で、ウィルバーは、目撃が安定し、目覚め・夢・眠りを通して途切れずに続くようになる、とも書きます。目撃者は状態ではないという文と、目撃が育って続くという文が、一つの章に並んでいます。このページでは、どちらかに寄せて読みません。
+『The Eye of Spirit』の同じ抜粋で、ウィルバーは、目撃が安定し、目覚め・夢・眠りを通して途切れずに続くようになる、とも書きます。目撃者は状態ではないという文と、目撃が育って続くという文が、一つの章に並んでいます。このページでは、どちらかに寄せて読みません。
 
 </details>
 
@@ -88,14 +88,12 @@
 <details><summary>出典</summary>
 
 - ブリハッド・アーラニヤカ 3.4.2・シュヴェーターシュヴァタラ 6.11・シャンカラ『ウパデーシャ・サーハスリー』15.16・18.26：GRETIL のサンスクリットの本文（[ブリハッド・アーラニヤカ](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bRhadAraNyakopaniSadkANva-recension-comm.txt)・[シュヴェーターシュヴァタラ](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_zvetAzvataropaniSad.txt)・[ウパデーシャ・サーハスリー](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_zaMkara-upadezasAhasrI.txt)）。訳は Claude。
-- サーンキヤ・カーリカー 19：[GRETIL の本文](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_IzvarakRSNa-sAMkhyakArikA.txt)と、Colebrooke の英訳（1837、[Internet Archive の文字](https://archive.org/download/sankhyakrikorme00cgoog/sankhyakrikorme00cgoog_djvu.txt)、p.72 付近）。
+- サーンキヤ・カーリカー 19：[GRETIL の本文](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_IzvarakRSNa-sAMkhyakArikA.txt)と、Colebrooke の英訳（1837。Gauḍapāda の注の H. H. Wilson による訳と合わせた一冊。[Internet Archive の文字](https://archive.org/download/sankhyakrikorme00cgoog/sankhyakrikorme00cgoog_djvu.txt)、p.72 付近）。
 - ラマナ・マハルシ『Who am I?（Nan Yar?）』T. M. P. Mahadevan 訳、Sri Ramanasramam、第 8 版 2010（[PDF](https://www.gururamana.org/Resources/Books/Who_Am_I_English.pdf)、pp.12–14）。
-- デイクマン 1996「'I' = Awareness」（著者のサイトの本文、[Wayback の記録](https://web.archive.org/web/20010408025042/http://www.deikman.com:80/awareness.html)）。
+- デイクマン 1996「'I' = Awareness」、*Journal of Consciousness Studies* 3(4), pp.350–356（誌の書誌は、2007 年に出た[トルコ語訳](https://dergipark.org.tr/en/download/article-file/10234)の注による。読んだのは著者のサイトの本文で、誌の版の頁は照らしていない。[Wayback の記録](https://web.archive.org/web/20010408025042/http://www.deikman.com:80/awareness.html)）。
 - Gamma, A., & Metzinger, T. (2021). [The Minimal Phenomenal Experience questionnaire (MPE-92M)](https://doi.org/10.1371/journal.pone.0253694). *PLOS ONE* 16(7), e0253694（p.1）。
 - ウィルバー 1998：Ken Wilber, "[So Who Are You?](https://www.lionsroar.com/so-who-are-you/)", *Lion's Roar*, 1998-09-01（頁の末に『One Taste』の材料とある）。
 - ウィルバー『The Eye of Spirit』の抜粋：Ken Wilber, "[Always Already: The Brilliant Clarity of Ever-Present Awareness](https://integrallife.com/always-already-the-brilliant-clarity-of-ever-present-awareness/)", Integral Life, 2016-12-10（節「Ever-Present Awareness」「The Eye of Spirit」「And It Is All Undone」）。
-- ウィルバー『No Boundary』：Ken Wilber, *No Boundary: Eastern and Western Approaches to Personal Growth*, Shambhala, 1981（初版 1979）pp.54–57（[Internet Archive の本の頁](https://archive.org/details/noboundaryeaster0000wilb/page/54/mode/2up)）。
-- ウィルバー『One Taste』：Ken Wilber, *One Taste: The Journals of Ken Wilber*, Shambhala, 1999, pp.58–59（[Internet Archive の本の頁](https://archive.org/details/onetastejournals0000wilb/page/58/mode/2up)）。
 - 『ヴィヴェーカ・チューダーマニ』124–127：Swami Madhavananda 訳 *Vivekacūḍāmaṇi of Śrī Śaṅkarācārya*（Advaita Ashrama）。サンスクリットと英訳は [Ambuda の文字](https://ambuda.org/proofing/vivekcuuddaamnnih-aangglaanuvaadshith/download/text)（第 14 刷 1995）で読み、[1970 年の第 8 版の走査](https://archive.org/details/vivekachudamani-1970)と照らした。
 
 </details>
@@ -137,7 +135,7 @@
 
 <details><summary>出典</summary>
 
-- ヨーガ・スートラ 4.21：[GRETIL の本文](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_pataJjali-yogasUtra.txt)と、Woods の英訳（1914、[Internet Archive の文字](https://archive.org/download/yogasystemofpata00wooduoft/yogasystemofpata00wooduoft_djvu.txt)、序のスートラだけの訳 pp.xxx–xli）。
+- ヨーガ・スートラ 4.21：[GRETIL の本文](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_pataJjali-yogasUtra.txt)と、Woods の英訳（1914、[Internet Archive の文字](https://archive.org/download/yogasystemofpata00wooduoft/yogasystemofpata00wooduoft_djvu.txt)、巻頭の、注を付けないスートラだけの訳 pp.xxx–xli。4.21 は p.xli）。
 
 </details>
 
@@ -156,10 +154,10 @@
 
 <details><summary>出典</summary>
 
-- 『無我相経』（相応部 22.59）：[SuttaCentral のパーリ語](https://suttacentral.net/sn22.59/pli/ms)と [Sujato 訳](https://suttacentral.net/sn22.59/en/sujato)（10.1）。
-- アヌルッダ『アビダンマッタ・サンガハ』2.5・4.10 と注『ヴィバーヴィニー』：Vipassana Research Institute のチャッタ・サンガーヤナ版の XML（[`romn/abh07t.nrf.xml`](https://github.com/VipassanaTech/tipitaka-xml/blob/master/romn/abh07t.nrf.xml)）。訳は Claude。
+- 『無我相経』（相応部 22.59）：[SuttaCentral のパーリ語](https://suttacentral.net/sn22.59/pli/ms)と [Sujato 訳](https://suttacentral.net/sn22.59/en/sujato)（7.1–10.1）。
+- アヌルッダ『アビダンマッタ・サンガハ』4.8・4.10 と注『ヴィバーヴィニー』（第 1 章の前の、勝義の法の注）：Vipassana Research Institute のチャッタ・サンガーヤナ版の XML（[`romn/abh07t.nrf.xml`](https://github.com/VipassanaTech/tipitaka-xml/blob/master/romn/abh07t.nrf.xml)）。訳は Claude。
 - ヒューム『人間本性論』1.4.6 と付録：L. A. Selby-Bigge 編 *A Treatise of Human Nature*, Oxford: Clarendon Press, 1888, pp.252–253・633–636（[Internet Archive の走査](https://archive.org/details/atreatiseofhuman00humeuoft)）。
-- ACT：Zhang, C.-Q., Leeming, E., Smith, P., Chung, P.-K., Hagger, M. S., & Hayes, S. C. (2017). [Acceptance and Commitment Therapy for Health Behavior Change](https://doi.org/10.3389/fpsyg.2017.02350). *Frontiers in Psychology* 8, 2350（節「Self-as-Context」）。
+- ACT：Zhang, C.-Q., Leeming, E., Smith, P., Chung, P.-K., Hagger, M. S., & Hayes, S. C. (2018). [Acceptance and Commitment Therapy for Health Behavior Change: A Contextually-Driven Approach](https://doi.org/10.3389/fpsyg.2017.02350). *Frontiers in Psychology* 8, 2350（節「Self-as-Context」）。
 - オファロンの STAGES：🚧 出典は工事中（照合の記録はこのサイトのスクリーナーの調べにある。公開の文に引けるかを確かめる）。
 - ほかは前の章の出典と同じ。
 
@@ -215,7 +213,7 @@ pjdhiro のこの書き方が、目撃者の言い方のどれに近いかは、
 
 <!--CP:how-made-->
 
-文責は Claude です。原典の本文を読んで確かめた所だけを書きました。サンスクリットの訳は Claude の訳で、人の校閲はしていません。ウィルバーの本（『No Boundary』『The Eye of Spirit』『One Taste』）は、本の頁では読めていません。ウィルバーの文は、雑誌の公開の頁と、Integral Life が共有を勧めて出した章の抜粋で読みました。
+文責は Claude です。原典の本文を読んで確かめた所だけを書きました。サンスクリットの訳は Claude の訳で、人の校閲はしていません。ウィルバーの文は、雑誌の公開の頁と、Integral Life が共有を勧めて出した章の抜粋で読みました。
 
 ## 出典
 

@@ -32,7 +32,7 @@
 
 出典：Carlile, P. R. (2004). [The Dynamics of Firm Knowledge and Competitive Advantage: A Framework and Case Example](https://warwick.ac.uk/fac/soc/wbs/conf/olkc/archive/oklc6/papers/carlile.pdf)（学会の発表原稿。原稿の日付は 2004 年 12 月 16 日で、2005 年 3 月 17〜19 日の第 6 回 OKLC〔[会議の記録](https://warwick.ac.uk/fac/soc/wbs/conf/olkc/archive/oklc6/)〕で発表。本文で確認。pp.5–7）。
 
-原文：「a common language is still required, but the current one is no longer sufficient」「not simply differences in meaning, but differences in interests as well」（Carlile 2004）
+原文：「a common language is still required, but the current one is no longer sufficient」「not simply differences in meaning, but differences in interests as well」（Carlile 2004, p.6）
 
 ## このページについて
 

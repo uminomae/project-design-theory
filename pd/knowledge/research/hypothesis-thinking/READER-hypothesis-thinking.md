@@ -70,7 +70,7 @@
 | アメリカ心理学会『心理学辞典』の項「アブダクション」 | 出来事や現象を調べて、ありうる説明の仮説を生み出す過程。どの仮説を正しいと採るかでなく、どれを試すべきかを決めるためのもの |
 | 同じ辞典の項「仮説演繹法」 | 反証できる仮説から予測を立て、予測が観察と合うかで、その仮説を試す科学の方法 |
 | 日本の事典の項「仮説」（『デジタル大辞泉』・『日本大百科全書』の牧二郎・『世界大百科事典』の黒崎宏） | 現象を説明するために仮に立てる説。検証を通じて事実と合えば定説になる。牧は、仮説の提起を、科学の研究で最も創造的な営みの一つと書く |
-| 『世界大百科事典』の項「発見法」（伊東俊太郎） | 発見に関わる推論は、仮説を提起する〈発想〉。パースは、これをアブダクションと呼んだ |
+| 『世界大百科事典』の項「発見法」（伊東俊太郎） | 発見に関わる推論は、仮説を提起する〈発想〉。アリストテレスが取り上げた〈還元 apagōgē〉を、パースはアブダクションと訳した |
 | 内田和成、ダイヤモンド・オンラインの対談（2021 年） | 仮説は、情報収集の途中や分析の前にもつ「仮の答え」。仮説思考は、情報が少ない段階から、常に問題の全体像や結論を考えること |
 | 内田和成の講演の報告、慶應丸の内シティキャンパス（2006 年） | 結果から先に考えること。情報を網羅して集めてから結論を考える「網羅思考」と対にする |
 | 『人材マネジメント用語集』の項「仮説思考」 | 情報収集の途中や分析の前に仮の結論を出し、それを検証して真の結論を導く手法 |
@@ -95,7 +95,7 @@
 
 <details><summary>出典</summary>
 
-出典：Whewell, W. (1858) *Novum Organon Renovatum*, 3rd ed. London: John W. Parker and Son（[Internet Archive の大学図書館の本の走査](https://archive.org/details/novumorganonren01whewgoog)で本文照合済。Book II, Chapter IV。pp.59・64・69。p.59 は走査で頁の印が落ちていたので、前後の頁から数えた）／Peirce, C. S. (1878) "Deduction, Induction, and Hypothesis"（[『Chance, Love, and Logic』の再録](https://archive.org/details/chanceloveandlog00peiruoft)で本文照合済。pp.131–136）／Dewey, J. (1910) *How We Think*（[Internet Archive](https://archive.org/details/howwethink00deweiala) で本文照合済。p.75）／Douven, I. "[Abduction](https://plato.stanford.edu/entries/abduction/)", *The Stanford Encyclopedia of Philosophy*（2011 年初出、2025 年 6 月改訂）と補遺「[Peirce on Abduction](https://plato.stanford.edu/entries/abduction/peirce.html)」（本文照合済）／"[abduction](https://dictionary.apa.org/abduction)"・"[hypothetico-deductive method](https://dictionary.apa.org/hypothetico-deductive-method)", *APA Dictionary of Psychology*（アメリカ心理学会の公開の頁。本文照合済）／「[仮説](https://kotobank.jp/word/仮説-44765)」の『デジタル大辞泉』、『日本大百科全書』（牧二郎）、『改訂新版 世界大百科事典』（黒崎宏）（コトバンク。本文照合済）／伊東俊太郎「[発見法](https://kotobank.jp/word/発見法-1195833)」、『改訂新版 世界大百科事典』（コトバンク。本文照合済）／「[ワークマン式「仮説思考」はあなたの会社でも使える！](https://diamond.jp/articles/-/260025)」、ダイヤモンド・オンライン、2021 年 2 月 6 日（内田和成と土屋哲雄の対談。構成・橋本淳司。1 頁目の内田の発言を本文照合済）／「[内田 和成「20の引き出しと仮説思考」](https://www.keiomcc.com/magazine/sekigaku45/)」、慶應丸の内シティキャンパス『MCCマガジン』、2006 年 11 月 14 日（講演の報告。報告者の地の文で、内田の直接の言葉ではない。本文照合済）／「[仮説思考](https://kotobank.jp/word/仮説思考-1125528)」、『人材マネジメント用語集』（コトバンク。本文照合済）。訳は Claude。
+出典：Whewell, W. (1858) *Novum Organon Renovatum*, 3rd ed. London: John W. Parker and Son（[Internet Archive の大学図書館の本の走査](https://archive.org/details/novumorganonren01whewgoog)で本文照合済。Book II, Chapters IV–V。pp.59・64・69。p.69 の文は Chapter V。p.59 は走査で頁の印が落ちていたので、前後の頁から数えた）／Peirce, C. S. (1878) "Deduction, Induction, and Hypothesis"（[『Chance, Love, and Logic』の再録](https://archive.org/details/chanceloveandlog00peiruoft)で本文照合済。pp.131–136）／Dewey, J. (1910) *How We Think*（[Internet Archive](https://archive.org/details/howwethink00deweiala) で本文照合済。p.75）／Douven, I. "[Abduction](https://plato.stanford.edu/entries/abduction/)", *The Stanford Encyclopedia of Philosophy*（2011 年初出、2025 年 6 月改訂）と補遺「[Peirce on Abduction](https://plato.stanford.edu/entries/abduction/peirce.html)」（本文照合済）／"[abduction](https://dictionary.apa.org/abduction)"・"[hypothetico-deductive method](https://dictionary.apa.org/hypothetico-deductive-method)", *APA Dictionary of Psychology*（アメリカ心理学会の公開の頁。本文照合済）／「[仮説](https://kotobank.jp/word/仮説-44765)」の『デジタル大辞泉』、『日本大百科全書』（牧二郎）、『改訂新版 世界大百科事典』（黒崎宏）（コトバンク。本文照合済）／伊東俊太郎「[発見法](https://kotobank.jp/word/発見法-1195833)」、『改訂新版 世界大百科事典』（コトバンク。本文照合済）／「[ワークマン式「仮説思考」はあなたの会社でも使える！](https://diamond.jp/articles/-/260025)」、ダイヤモンド・オンライン、2021 年 2 月 6 日（内田和成と土屋哲雄の対談。構成・橋本淳司。1 頁目の内田の発言を本文照合済）／「[内田 和成「20の引き出しと仮説思考」](https://www.keiomcc.com/magazine/sekigaku45/)」、慶應丸の内シティキャンパス『MCCマガジン』、2006 年 11 月 14 日（講演の報告。報告者の地の文で、内田の直接の言葉ではない。本文照合済）／「[仮説思考](https://kotobank.jp/word/仮説思考-1125528)」、『人材マネジメント用語集』（コトバンク。本文照合済）。訳は Claude。
 
 </details>
 
@@ -151,7 +151,7 @@ Peirce (1877) "The Fixation of Belief", *Popular Science Monthly* 12:1–15（[C
 
 <details><summary>出典</summary>
 
-出典：パースの二つの文献の書誌・頁・原文は、「[パースの創造的な愛と、アブダクション](peirce-love-abduction.html)」の「[三つの推論](peirce-love-abduction.html#pa-three)」「[遊びの中で、仮説が生まれる](peirce-love-abduction.html#pa-musement)」の出典の畳みにあります。Peirce (1878) "Deduction, Induction, and Hypothesis"（[『Chance, Love, and Logic』の再録](https://archive.org/details/chanceloveandlog00peiruoft)で本文照合済。pp.131–136）。Peirce (1908) "A Neglected Argument for the Reality of God"（[The Hibbert Journal 第 7 巻第 1 号の原誌（Internet Archive）](https://archive.org/details/sim_the-hibbert-journal-a-quarterly-review-of-religion_1908-1909_7_1)で本文照合済。pp.100–104）。
+出典：パースの二つの文献の書誌・頁・原文は、「[パースの創造的な愛と、アブダクション](peirce-love-abduction.html)」の「[三つの推論](peirce-love-abduction.html#pa-three)」「[遊びの中で、仮説が生まれる](peirce-love-abduction.html#pa-musement)」の出典の畳みにあります。Peirce (1878) "Deduction, Induction, and Hypothesis"（[『Chance, Love, and Logic』の再録](https://archive.org/details/chanceloveandlog00peiruoft)で本文照合済。pp.131–136）。Peirce (1908) "A Neglected Argument for the Reality of God"（[The Hibbert Journal 第 7 巻第 1 号の原誌（Internet Archive）](https://archive.org/details/sim_the-hibbert-journal-a-quarterly-review-of-religion_1908-1909_7_1)で本文照合済。ミュージングは pp.92–93、探究の三つの段階は pp.100–104）。
 
 </details>
 
@@ -254,14 +254,14 @@ Peirce (1877) "The Fixation of Belief", *Popular Science Monthly* 12:1–15（[C
 
 ### 考えを動かすものと、創る人を動かすもの
 
-表は、考えを動かすものを並べています。創る人を、心の側から何が創ることへ向かわせるかは、読み物「[創造の駆動源は何？](https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html#cd-psychology)」の心理の面に置いています。たとえば、精神分析家のウィニコットは、どんな種類の芸術家にも、伝えたいという切迫した要求と、それよりさらに切迫した見つけられたくない要求とが同居するジレンマを読み取れると思う、と書きました。芸術家が、その人のすべてを傾けている仕事を終えるところを思い描けないのは、そのためかもしれない、とも書いています。リソとハドソンは、エニアグラムの 1996 年の本で、芸術や美に向かって生きる型（タイプ 4）について、その生き方で自分が誰かを見つけたいと望む、と書きました。創る動機として、自分を伝えることと隠すことの二つを挙げ、どちらもこの型に特に当てはまる、と書いています。この二つの動機の対立を、創造の五段階の渦と並べて見る見方は、「[創造の駆動源は何？](https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html#cd-self-search)」の心理の面に置いています。
+表は、考えを動かすものを並べています。創る人を、心の側から何が創ることへ向かわせるかは、読み物「[創造の駆動源は何？](https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html#cd-psychology)」の心理の面に置いています。たとえば、精神分析家のウィニコットは、どんな種類の芸術家にも、伝えたいという切迫した要求と、それよりさらに切迫した見つけられたくない要求とが同居するジレンマを読み取れると思う、と書きました。芸術家が、その人のすべてを傾けている仕事を終えるところを思い描けないのは、そのためかもしれない、とも書いています。これは臨床の観察から立てた論で、この同居を直に確かめた実証の研究は、まだ見つけられていません。リソとハドソンは、エニアグラムの 1996 年の本で、芸術や美に向かって生きる型（タイプ 4）について、その生き方で自分が誰かを見つけたいと望む、と書きました。創る動機として、自分を伝えることと隠すことの二つを挙げ、どちらもこの型に特に当てはまる、と書いています。この二つの動機の対立を、創造の五段階の渦と並べて見る見方は、「[創造の駆動源は何？](https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html#cd-self-search)」の心理の面に置いています。
 <!--UML:distinct 創る人の駆動源 | 創る人を動かす-->
 
 <details><summary>出典</summary>
 
-出典：Winnicott (1965) "Communicating and Not Communicating Leading to a Study of Certain Opposites", in *The Maturational Processes and the Facilitating Environment*, pp.179–192（[International Universities Press 版の Internet Archive の走査](https://archive.org/details/maturationalproc0000dwwi)。貸出の形の本で、本の中の検索で段ごとに読みました。論文を頭から通しては読んでいません）。二つの傾きの文は p.185。訳は Claude。
+出典：Winnicott (1965) "Communicating and Not Communicating Leading to a Study of Certain Opposites"（論文は 1963 年。本の文献表の記載による）, in *The Maturational Processes and the Facilitating Environment*, pp.179–192（[International Universities Press 版の Internet Archive の走査](https://archive.org/details/maturationalproc0000dwwi)。誰でも全文を読める形の走査で、本の中の検索で段ごとに読みました。論文を頭から通しては読んでいません）。二つの傾きの文は p.185。訳は Claude。
 
-Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin（第 6 章 Type Four。電子書籍で本文照合済。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso)で読める。頁は、電子書籍に埋められた印刷版の頁の印で書いた。p.135）。
+Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin（第 6 章 Type Four。電子書籍で本文照合済。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso)で読める。頁は、電子書籍に埋められた印刷版の頁の印で書き、Internet Archive の印刷版の走査で照らし直した。p.136）。
 
 </details>
 
@@ -333,7 +333,7 @@ Love駆動開発は、プロジェクトを動かしているものを「Love �
 
 <!--CP:how-made-->
 
-文責は Claude です。原典の本文を読んで確かめた所だけを書きました。デューイは、パブリックドメインの本の走査の文字で読み、頁はその版の頁です。パースの文献は、ほかの読み物で本文照合したものを、読み直さずに使っています。ウィニコットの論文は、貸出の形の本を、本の中の検索で段ごとに読みました。言われ方の章の原典は、事典と辞書の公開の頁、公有の本の走査、出版社の記事で本文を読みました。英文の訳は、どれも Claude です。
+文責は Claude です。原典の本文を読んで確かめた所だけを書きました。デューイは、パブリックドメインの本の走査の文字で読み、頁はその版の頁です。パースの文献は、ほかの読み物で本文照合したものを、読み直さずに使っています。ウィニコットの論文は、誰でも全文を読める形の本の走査を、本の中の検索で段ごとに読みました。言われ方の章の原典は、事典と辞書の公開の頁、公有の本の走査、出版社の記事で本文を読みました。英文の訳は、どれも Claude です。
 
 ## 出典
 

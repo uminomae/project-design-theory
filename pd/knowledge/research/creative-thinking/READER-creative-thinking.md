@@ -174,8 +174,8 @@ PISA の説明は、この二つを分けています。考えを広げる思考
 | 見分けること | 「Discovery is discernment, selection.」（訳 p.51）<br>訳：発見とは、見分けること、選ぶことである。 |
 | 美の感覚 | 「it is this special aesthetic sensibility that plays the part of the delicate sieve」（訳 p.60）<br>訳：細かなふるいの役を果たすのは、この特別な美の感覚である。 |
 | 四つの段階 | ウォーラスは、ヘルムホルツの述べた三つの段に「Preparation」「Incubation」「Illumination」と名を付け、ヘルムホルツが述べていない第四の段「Verification」を足す（pp.80–81）。四つは、日々の考えの流れでは「constantly overlap each other」（p.81） |
-| 気分を作る | 「Since more of their energy is being used to create moods from which they believe they will be inspired, their work becomes sporadic.」（リソとハドソン p.149）<br>訳：霊感が来ると思う気分を作ることに、より多くの力が使われるので、仕事は途切れがちになる。 |
-| 書き留めないかぎり | 「Brilliant poetry, heart-rending music, and portentous winter novels pour from their imaginations—as long as they never try to write them down.」（リソとハドソン pp.156–157）<br>訳：すばらしい詩、胸を裂くような音楽、重々しい冬の小説が、想像の中から流れ出る。ただし、書き留めようとしないかぎりで。 |
+| 気分を作る | 「Since more of their energy is being used to create moods from which they believe they will be inspired, their work becomes sporadic.」（リソとハドソン pp.149–150）<br>訳：霊感が来ると思う気分を作ることに、より多くの力が使われるので、仕事は途切れがちになる。 |
+| 書き留めないかぎり | 「Brilliant poetry, heart-rending music, and portentous winter novels pour from their imaginations—as long as they never try to write them down.」（リソとハドソン p.158）<br>訳：すばらしい詩、胸を裂くような音楽、重々しい冬の小説が、想像の中から流れ出る。ただし、書き留めようとしないかぎりで。 |
 
 </div>
 
@@ -191,7 +191,7 @@ PISA の説明は、この二つを分けています。考えを広げる思考
 
 Wallas (1926) *The Art of Thought*. Jonathan Cape（[クレアモント神学校の図書館が上げた写し（Internet Archive）](https://archive.org/details/theartofthought)で本文照合済。第四章 pp.80–81）。
 
-Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin（第 6 章 Type Four。電子書籍で本文照合済。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso)で読める。頁は、電子書籍に埋められた印刷版の頁の印で書いた。pp.144–145・149・156–157）。訳は Claude。
+Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin（第 6 章 Type Four。電子書籍で本文照合済。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso)で読める。頁は、電子書籍に埋められた印刷版の頁の印で書き、Internet Archive の印刷版の走査で照らし直した。pp.144–145・149–150・158）。訳は Claude。
 
 Knoblich, Ohlsson, Haider & Rhenius ([1999](https://doi.org/10.1037/0278-7393.25.6.1534)) "Constraint relaxation and chunk decomposition in insight problem solving", *Journal of Experimental Psychology: Learning, Memory, and Cognition* 25(6):1534–1555（[ケルン大学の公開 PDF](https://www.kognition.uni-koeln.de/literature/Knoblich_etal_1999.pdf) で本文照合済。照合は「[創造とは](https://uminomae.github.io/project-design-theory/cs/)」の心理学の記録のときのもの）。
 

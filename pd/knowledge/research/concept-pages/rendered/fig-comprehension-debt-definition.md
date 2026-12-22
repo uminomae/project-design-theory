@@ -26,19 +26,19 @@
 <line x1="306.5" y1="178" x2="893.5" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <text x="324.5" y="219" font-size="19" text-anchor="start" fill="#0f172a">問い：積もった理解負債は AI で清算されるか</text>
 <text x="324.5" y="275" font-size="19" text-anchor="start" fill="#0f172a">今の答え：AI で起きるかもしれない</text>
-<a class="uml-link" href="#理解負債はai-が生んだ新しい差なのか" aria-label="性質「当てる範囲」の章へ"><title>性質「当てる範囲」の章へ</title>
+<a class="uml-link" href="#コードの外にも同じ形の差はあるのか" aria-label="性質「当てる範囲」の章へ"><title>性質「当てる範囲」の章へ</title>
 <rect class="uml-link__hit" x="312.5" y="297" width="575" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="324.5" y="331" font-size="19" text-anchor="start" fill="#0f172a">当てる範囲：コードの外の同じ形の差にも</text>
 </a>
-<a class="uml-link" href="#理解されないまま受け継がれた技術や常識の差はどう埋まったのか" aria-label="性質「過去の埋まり方」の章へ"><title>性質「過去の埋まり方」の章へ</title>
+<a class="uml-link" href="#理解が追いつく前に扱った例のほうが多い" aria-label="性質「過去の埋まり方」の章へ"><title>性質「過去の埋まり方」の章へ</title>
 <rect class="uml-link__hit" x="312.5" y="353" width="575" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="324.5" y="387" font-size="19" text-anchor="start" fill="#0f172a">過去の埋まり方：害が出てからの規制や作り直し</text>
 </a>
-<a class="uml-link" href="#人はなぜ負債を負ってまで進むのか" aria-label="性質「負う理由」の章へ"><title>性質「負う理由」の章へ</title>
+<a class="uml-link" href="#負債を負わせるものはプロジェクトを動かすものでもあるのか" aria-label="性質「負う理由」の章へ"><title>性質「負う理由」の章へ</title>
 <rect class="uml-link__hit" x="312.5" y="409" width="575" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="324.5" y="443" font-size="19" text-anchor="start" fill="#0f172a">負う理由：先へ進みたいから負い、進んだあとに返す約束が残る</text>
 </a>
-<a class="uml-link" href="#ai-は何世代も積もった負債を清算するのか" aria-label="性質「AI の働き」の章へ"><title>性質「AI の働き」の章へ</title>
+<a class="uml-link" href="#ai-は照らす助けにも誤りを広める側にもなる" aria-label="性質「AI の働き」の章へ"><title>性質「AI の働き」の章へ</title>
 <rect class="uml-link__hit" x="312.5" y="465" width="575" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="324.5" y="499" font-size="19" text-anchor="start" fill="#0f172a">AI の働き：古い記録と今の説明を照らす助け</text>
 </a>

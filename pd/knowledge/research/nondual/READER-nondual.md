@@ -246,7 +246,7 @@ I は me を呼び出し、me に応えます。応える側の I は、me が�
 
 <details><summary>出典</summary>
 
-出典：Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin（第 6 章 Type Four。電子書籍で本文照合済。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso)で読める）。気づきと気づきを越えることの張り合いと霊感の瞬間は pp.135–136。訳は Claude。
+出典：Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin（第 6 章 Type Four。電子書籍で本文照合済。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso)で読める。頁は Internet Archive の印刷版の走査で照らした）。気づきと気づきを越えることの張り合いと霊感の瞬間は pp.136–137。訳は Claude。
 
 </details>
 

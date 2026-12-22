@@ -131,6 +131,7 @@
 - シュエイバー 1995（§2・写しの p. 2）：「We call the approach the SCRUM methodology (see Takeuchi and Nonaka, 1986), after the SCRUM in rugby」<br>訳：私たちは、この進め方をスクラムの方法論と呼ぶ（竹内と野中、1986 年を見よ）。ラグビーのスクラムにちなむ。
 - サザーランド 2004：「What intrigued us was Hirotaka Takeuchi and Ikujiro Nonaka's description of the team-building process for setting up and managing a SCRUM」<br>訳：私たちの気を引いたのは、竹内弘高と野中郁次郎が書いた、スクラムを組み、動かすための、チームづくりの進め方だった。
 - スクラムガイド 2020（歴史）：「Ken Schwaber and Jeff Sutherland first co-presented Scrum at the OOPSLA Conference in 1995.」
+- スクラムガイド 2020（目的）：「We wrote the first version of the Scrum Guide in 2010」<br>訳：私たちは、2010 年にスクラムガイドの最初の版を書いた。
 
 </details>
 
