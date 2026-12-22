@@ -381,7 +381,7 @@ McGinnis と Ostrom（2014）は「WHY A FRAMEWORK?」の節を、Gale ほか（
 
 さまざまな分野の事例の原典（各事例の終わりにも置いています）：
 
-- 場の量子論：Tong, D. *Quantum Field Theory*（University of Cambridge の講義ノート）。2 章 2.4 節・5 章 5.1〜5.3 節・6 章 式 (6.66)。[講義ノート](https://davidtong.org/teaching/quantum-field-theory/)
+- 場の量子論：Tong, D. (2006–2007). *Quantum Field Theory*（University of Cambridge の講義ノート）。2 章 2.4 節・5 章 5.1〜5.3 節・6 章 式 (6.66)。[講義ノート](https://davidtong.org/teaching/quantum-field-theory/)
 - 般若心経：『般若波羅蜜多心經』玄奘訳。大正蔵 8 巻 No.251、848 頁。[SAT 大蔵経テキストデータベース](https://21dzk.l.u-tokyo.ac.jp/SAT2018/T0251.html)
 - 国生み：『古事記』上巻。[Wikisource の本文](https://zh.wikisource.org/wiki/古事記/上卷)
 - 受精：Inoue, N., Ikawa, M., Isotani, A., & Okabe, M. (2005). *Nature*, 434, 234–238. [doi:10.1038/nature03362](https://doi.org/10.1038/nature03362)・Bianchi, E., Doe, B., Goulding, D., & Wright, G. J. (2014). *Nature*, 508, 483–487. [doi:10.1038/nature13203](https://doi.org/10.1038/nature13203)

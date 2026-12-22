@@ -160,7 +160,7 @@
 - アヌルッダ『アビダンマッタ・サンガハ』2.5・4.10 と注『ヴィバーヴィニー』：Vipassana Research Institute のチャッタ・サンガーヤナ版の XML（[`romn/abh07t.nrf.xml`](https://github.com/VipassanaTech/tipitaka-xml/blob/master/romn/abh07t.nrf.xml)）。訳は Claude。
 - ヒューム『人間本性論』1.4.6 と付録：L. A. Selby-Bigge 編 *A Treatise of Human Nature*, Oxford: Clarendon Press, 1888, pp.252–253・633–636（[Internet Archive の走査](https://archive.org/details/atreatiseofhuman00humeuoft)）。
 - ACT：Zhang, C.-Q., Leeming, E., Smith, P., Chung, P.-K., Hagger, M. S., & Hayes, S. C. (2017). [Acceptance and Commitment Therapy for Health Behavior Change](https://doi.org/10.3389/fpsyg.2017.02350). *Frontiers in Psychology* 8, 2350（節「Self-as-Context」）。
-- オファロンの STAGES：🚧 出典は工事中（照合の記録はこのサイトのスクリーナーの調べにある。公開の文に引けるかを確かめる）。
+- オファロンの STAGES：O'Fallon, T. (2020). [States and STAGES: Waking up Developmentally](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf). *Integral Review* 16(1)（6.5 の取り違えは p.30）。
 - ほかは前の章の出典と同じ。
 
 </details>

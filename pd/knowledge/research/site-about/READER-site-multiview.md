@@ -1,6 +1,6 @@
 # このサイトを複眼で読む
 
-<!-- 工事中（2026-12-19）。reader/site-multiview.html に組み立てる（noindex）。種類はアダプタ（adapter）。「このサイトのページの種類」の章を、言葉を変えずに移した（設計書 §8.3 の組み直しの手順・三枚目）。図の向きの語（「上の」）だけ、元のページの名に替えた。 -->
+<!-- 工事中（2026-12-19）。reader/site-multiview.html に組み立てる（noindex）。種類はアダプタ（adapter）。「このサイトのページの種類」の章を、言葉を変えずに移した。図の向きの語（「上の」）だけ、元のページの名に替えた。 -->
 
 <div class="reader-lead glow-card" id="site-multiview-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、Claude が自分で、ページの種類の分け方・C4・UML・DITA の四つの見方と pjdhiro の三つの読みをつなぎ、並べて読んでいます。</p>

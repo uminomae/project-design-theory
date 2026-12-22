@@ -1,6 +1,6 @@
 # 頭の能力の、まだ測られていない所
 
-<!-- 工事中（2026-12-20）。reader/unmeasured-abilities.html に組み立てる（noindex）。種類は自作ライブラリ（own-lib）。目次「頭脳の能力とされてきたもの」から、思考と知能を分ける一文の「詳しく」と、章「測られていない所」を移した（設計書 §8.3 の組み直しの手順・五枚目）。 -->
+<!-- 工事中（2026-12-20）。reader/unmeasured-abilities.html に組み立てる（noindex）。種類は自作ライブラリ（own-lib）。目次「頭脳の能力とされてきたもの」から、思考と知能を分ける一文の「詳しく」と、章「測られていない所」を移した。 -->
 
 <div class="reader-lead glow-card" id="um-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いに Claude が原典を読んで答え、頭の能力の測り方が拾ってこなかった所を見ています。</p>
