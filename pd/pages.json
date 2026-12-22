@@ -1051,6 +1051,7 @@
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/ks/",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-love.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/love-history.html"
    ]
@@ -2380,7 +2381,7 @@
    "authorship": "claude-request",
    "ditaType": "pdExplainer",
    "status": "draft",
-   "version": "1.031",
+   "version": "1.032",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-number.html"
@@ -2388,7 +2389,7 @@
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/gravity-love.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html",
-    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
+    "https://uminomae.github.io/project-design-theory/reader/ldd-love.html"
    ]
   },
   {
@@ -3558,7 +3559,7 @@
    "authorship": "claude-request",
    "ditaType": "pdInquiry",
    "status": "draft",
-   "version": "1.204",
+   "version": "1.205",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
@@ -3575,6 +3576,7 @@
     "https://uminomae.github.io/project-design-theory/reader/julia-potential-hs.html",
     "https://uminomae.github.io/project-design-theory/reader/julia-set.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-love.html",
     "https://uminomae.github.io/project-design-theory/reader/life-drivers.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/no-road-ahead.html",
@@ -3937,7 +3939,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "beta",
-   "version": "1.009",
+   "version": "1.005",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -3948,6 +3950,7 @@
     "https://uminomae.github.io/project-design-theory/reader/business-words.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-love.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-creation.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-love.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
@@ -4046,20 +4049,23 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.002",
+   "version": "1.003",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html"
    ],
    "calls": [
+    "https://uminomae.github.io/project-design-theory/as/",
     "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/reader/einstein-rosen-bridge.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-love.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-creation.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/love-history.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
-    "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools.html"
+    "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools.html",
+    "https://uminomae.github.io/project-design-theory/reader/trust.html"
    ]
   },
   {
@@ -4473,7 +4479,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdInquiry",
    "status": "beta",
-   "version": "1.416",
+   "version": "1.417",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/as/",
@@ -4500,7 +4506,6 @@
     "https://uminomae.github.io/project-design-theory/reader/business-words.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
-    "https://uminomae.github.io/project-design-theory/reader/einstein-rosen-bridge.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/enneagram.html",
@@ -5848,7 +5853,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "beta",
-   "version": "1.066",
+   "version": "1.067",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -5864,6 +5869,7 @@
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-input.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-love.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-interpersonal.html",

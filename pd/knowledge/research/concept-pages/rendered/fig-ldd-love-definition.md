@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
 - クラス：「Love と呼びたいもの」
-- 性質（属性）：「言葉の当て方」「入りうるもの」「指すもの」
+- 性質（属性）：「言葉の当て方」「入りうるもの」「指すもの」「中心・場・渦」「つながり」「物差し」
 - つながり（関連）：「Love駆動開発」
 - 区別するもの：「Love」
 - 制約：「良いと感じられるものだけが入ると読まない」「外から指さして、取り出して眺められるものと読まない」「Love と呼びたいものを、恋や好意の感情に限ると読まない」
@@ -16,9 +16,9 @@
 <p class="fig-title"><b>Love と呼びたいもののクラス図</b> <a class="info-i" href="#fig-ldd-love-definition-props" aria-label="Love と呼びたいもののクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-ldd-love-definition" data-zoom data-zoom-title="Love と呼びたいもののクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 648" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「Love と呼びたいもの」をクラスとして描き、指すもの・言葉の当て方・入りうるものの三つの属性と、Love との区別、Love駆動開発への線、三つの制約を添えた図。">
-<rect width="1200" height="648" fill="#ffffff"/>
-<rect x="300.0" y="110" width="600" height="318" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 864" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「Love と呼びたいもの」をクラスとして描き、指すもの・言葉の当て方・入りうるもの・中心と場と渦・つながり・物差しの六つの属性と、Love との区別、Love駆動開発への線、三つの制約を添えた図。">
+<rect width="1200" height="864" fill="#ffffff"/>
+<rect x="300.0" y="110" width="600" height="534" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">Love と呼びたいもの</text>
 <rect x="300.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="375.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
@@ -42,6 +42,23 @@
 <text class="uml-link__name" x="318.0" y="379" font-size="19" text-anchor="start" fill="#0f172a">指すもの：恋や好意のような感情も含めて、</text>
 <text class="uml-link__name" x="318.0" y="403" font-size="19" text-anchor="start" fill="#0f172a">それらを動かしているもの</text>
 <text x="886.0" y="379" font-size="14" text-anchor="end" fill="#334155">«視点の論理»</text>
+</a>
+<a class="uml-link" href="#中心と場と渦を生む姿" aria-label="性質「中心・場・渦」の章へ"><title>性質「中心・場・渦」の章へ</title>
+<rect class="uml-link__hit" x="306.0" y="425" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="318.0" y="459" font-size="19" text-anchor="start" fill="#0f172a">中心・場・渦：動かない中心・人がその中にいる場と</text>
+<text class="uml-link__name" x="318.0" y="483" font-size="19" text-anchor="start" fill="#0f172a">その歪み・対立するものが出会って渦を生む姿</text>
+<text x="886.0" y="459" font-size="14" text-anchor="end" fill="#334155">«視点の論理»</text>
+</a>
+<a class="uml-link" href="#確かめずにつながっている安定" aria-label="性質「つながり」の章へ"><title>性質「つながり」の章へ</title>
+<rect class="uml-link__hit" x="306.0" y="505" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="318.0" y="539" font-size="19" text-anchor="start" fill="#0f172a">つながり：確かめずにつながっている安定</text>
+<text x="886.0" y="539" font-size="14" text-anchor="end" fill="#334155">«視点の論理»</text>
+</a>
+<a class="uml-link" href="#安定を物差しにする" aria-label="性質「物差し」の章へ"><title>性質「物差し」の章へ</title>
+<rect class="uml-link__hit" x="306.0" y="561" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="318.0" y="595" font-size="19" text-anchor="start" fill="#0f172a">物差し：安定からのずれが、違和感や欠けとして感じ</text>
+<text class="uml-link__name" x="318.0" y="619" font-size="19" text-anchor="start" fill="#0f172a">られるのかもしれない</text>
+<text x="886.0" y="595" font-size="14" text-anchor="end" fill="#334155">«視点の論理»</text>
 </a>
 <a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -72,11 +89,11 @@
 </a>
 <polyline points="900.0,134 915.0,134 915.0,168 939.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M955.0,168 L939.0,176.0 L939.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="923.0" y="212" font-size="14" text-anchor="start" fill="#334155">実現</text>
-<rect x="20" y="508" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="542" font-size="17" text-anchor="start" fill="#0f172a">{良いと感じられるものだけが入ると読まない}</text>
-<text x="36" y="574" font-size="17" text-anchor="start" fill="#0f172a">{外から指さして、取り出して眺められるものと読まない}</text>
-<text x="36" y="606" font-size="17" text-anchor="start" fill="#0f172a">{Love と呼びたいものを、恋や好意の感情に限ると読まない}</text>
-<polyline points="900.0,408 1192,408 1192,568.0 1180,568.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<rect x="20" y="724" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="758" font-size="17" text-anchor="start" fill="#0f172a">{良いと感じられるものだけが入ると読まない}</text>
+<text x="36" y="790" font-size="17" text-anchor="start" fill="#0f172a">{外から指さして、取り出して眺められるものと読まない}</text>
+<text x="36" y="822" font-size="17" text-anchor="start" fill="#0f172a">{Love と呼びたいものを、恋や好意の感情に限ると読まない}</text>
+<polyline points="900.0,624 1192,624 1192,784.0 1180,784.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>Love と呼びたいものを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
