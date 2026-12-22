@@ -35,13 +35,13 @@
 | `business-words.html` | Love駆動開発：事業の言葉は、どこで誤解されるか | 1.032 | 1.030 | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.010（+22） |
 | `creation-framework-use.html` | 創造の現状分析フレームワーク（やり方） — 物事がいまどの段にあるかを、三つの手順で見る | 1.014 | 1.013 | 随時更新中（ベータ版） | ○ | 1.008・12-22（+6） | - | - | 12-22・1.010（+5） |
 | `creation-framework.html` | 創造の現状分析フレームワークとは — 物事が生まれる動きを、五つの語で見る枠 | 1.019 | 1.014 | 随時更新中（ベータ版） | ○ | 1.004・12-22（+15） | - | - | 12-22・1.006（+14） |
-| `ldd-concept.html` | Love駆動開発の定義 — 何を駆動源と見て、何を指す名前か | 1.011 | 1.009 | 随時更新中（ベータ版） | ○ | - | - | - | 12-21・1.002（+10） |
+| `ldd-concept.html` | Love駆動開発の定義 — 何を駆動源と見て、何を指す名前か | 1.012 | 1.009 | 随時更新中（ベータ版） | ○ | - | - | - | 12-21・1.002（+11） |
 | `ldd-creation.html` | Love駆動開発：創造は、どんな形をしているのか | 1.025 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.008（+17） |
 | `ldd-physics.html` | Love駆動開発：物理と、構造はどこまで似ているか | 1.024 | = | 随時更新中（ベータ版） | ○ | 1.002・12-14（+22） | - | - | 12-16・1.010（+14） |
 | `ldd-unconscious.html` | Love駆動開発：無意識とは | 1.025 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.008（+17） |
 | `ldd-viewpoints.html` | Love駆動開発：五つの視点で見る | 1.034 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.014（+20） |
 | `love-driven-dev-refs.html` | Love駆動開発と呼びたいもの：出典と参照 | 1.023 | 1.022 | 随時更新中（ベータ版） | ○ | 1.019・12-21（+4） | - | - | 12-16・1.008（+15） |
-| `love-driven-dev.html` | Love駆動開発と呼びたいもの β | 1.425 | 1.415 | 随時更新中（ベータ版） | ○ | 1.289・12-04（+136） | - | - | 12-14・1.378（+47） |
+| `love-driven-dev.html` | Love駆動開発と呼びたいもの β | 1.426 | 1.415 | 随時更新中（ベータ版） | ○ | 1.289・12-04（+137） | - | - | 12-14・1.378（+48） |
 | `love-trajectory.html` | 私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする | 1.037 | = | 随時更新中（ベータ版） | ○ | 1.006・12-03（+31） | 1.006→1.015・12-14（+22） | - | 12-13・1.015（+22） |
 | `project-word-misreadings.html` | プロジェクトの語は、どこで取り違えられるか | 1.004 | = | 随時更新中（ベータ版） | ○ | - | - | - | - |
 | `psyche-asis-summary.html` | 心の現状分析手法（まとめ） | 1.037 | = | 随時更新中（ベータ版） | ○ | 1.013・12-14（+24） | - | 1.009・12-13（+28） | 12-22・1.037（+1） |
@@ -179,7 +179,7 @@
 | `production-apparatus.html` | 生産装置の変化 | 1.039 | = | 工事中 | × | 1.008・12-04（+31） | 1.008→1.019・12-14（+20） | - | - |
 | `project-management.html` | プロジェクトマネジメントとは | 1.028 | = | 工事中 | × | 1.003・12-12（+25） | - | - | - |
 | `project.html` | プロジェクトとは | 1.027 | = | 工事中 | × | 1.005・12-12（+22） | - | - | - |
-| `protected-holes.html` | 恐れの種類とは | 1.048 | = | 工事中 | × | 1.021・12-13（+27） | - | - | - |
+| `protected-holes.html` | 恐れの種類とは | 1.049 | 1.048 | 工事中 | × | 1.021・12-13（+28） | - | - | - |
 | `psychological-safety-interpersonal.html` | 心理的安全性を、人間関係のスキルの四つの段で読む | 1.002 | 1.001 | 工事中 | × | - | - | - | - |
 | `psychological-safety.html` | 心理的安全性とは | 1.069 | 1.066 | 随時更新中（ベータ版） | × | 1.028・12-12（+41） | 1.028→1.060・12-21（+9） | - | 11-14 |
 | `psychological-well-being.html` | 心理的ウェルビーイングとは | 1.036 | = | 工事中 | × | 1.004・12-03（+32） | - | - | - |
@@ -286,8 +286,8 @@
 | `ldd-physics-en.html` | Love-Driven Development: How far does it resemble physics in structure? | = | Updated over time (beta) | ○ | 12-16 |
 | `ldd-unconscious-en.html` | Love-Driven Development: What is the unconscious? | = | Updated over time (beta) | ○ | 12-16 |
 | `ldd-viewpoints-en.html` | Love-Driven Development: Seen from five viewpoints | = | Updated over time (beta) | ○ | 12-16 |
-| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | = | Updated over time (beta) | ○ | 12-14 |
-| `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | = | Updated over time (beta) | ○ | 12-16 |
+| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | ≠ | Updated over time (beta) | ○ | 12-14 |
+| `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | ≠ | Updated over time (beta) | ○ | 12-16 |
 | `psyche-asis-en.html` | People Side of Current State Analysis: Five Views of the Mind | = | Updated over time (beta) | ○ | 12-22 |
 | `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 |
 | `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site | = | Updated over time (beta) | ○ | 12-14 |
