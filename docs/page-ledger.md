@@ -45,7 +45,7 @@
 | `love-trajectory.html` | 私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする | 1.037 | = | 随時更新中（ベータ版） | ○ | 1.006・12-03（+31） | 1.006→1.015・12-14（+22） | - | 12-13・1.015（+22） |
 | `project-word-misreadings.html` | プロジェクトの語は、どこで取り違えられるか | 1.003 | = | 随時更新中（ベータ版） | ○ | - | - | - | - |
 | `psyche-asis-summary.html` | 心の現状分析手法（まとめ） | 1.037 | = | 随時更新中（ベータ版） | ○ | 1.013・12-14（+24） | - | 1.009・12-13（+28） | 12-22・1.037（+1） |
-| `psyche-asis.html` | 心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例 | 1.272 | 1.271 | 随時更新中（ベータ版） | ○ | 1.218・12-14（+54） | - | 1.214・12-13（+58） | 12-22・1.270（+3） |
+| `psyche-asis.html` | 心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例 | 1.272 | = | 随時更新中（ベータ版） | ○ | 1.218・12-14（+54） | - | 1.214・12-13（+58） | 12-22・1.270（+3） |
 | `psyche-effectuation.html` | エフェクチュエーションを実際にやるときの、細かな知識 | 1.070 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.038（+33） |
 | `reading-directions.html` | Claude から LLM への申し送り | 1.067 | = | 随時更新中（ベータ版） | ○ | 1.028・12-02（+39） | - | - | 12-13・1.045（+22） |
 | `shelf-ai-collab.html` | AI協働のやり方 ノート集：プロジェクトデザイン論を作るプロジェクトで、AI と協働した記録 | 1.024 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-20・1.023（+2） |
@@ -128,7 +128,7 @@
 | `inseparable-abilities.html` | 能力とは：思考・心理・身体知が分けられないところ | 1.038 | = | 工事中 | × | 1.014・12-12（+24） | - | - | - |
 | `insight.html` | 洞察とは | 1.008 | = | 工事中 | × | - | - | - | - |
 | `intelligence-structure.html` | 知能とは | 1.028 | = | 工事中 | × | 1.002・12-02（+26） | 1.002→1.027・12-21（+1） | - | - |
-| `interpersonal-abilities.html` | 人と関わる力は、どう研究されてきたか | 1.041 | 1.040 | 工事中 | × | 1.004・12-02（+37） | 1.004→1.036・12-21（+5） | - | - |
+| `interpersonal-abilities.html` | 人と関わる力は、どう研究されてきたか | 1.041 | = | 工事中 | × | 1.004・12-02（+37） | 1.004→1.036・12-21（+5） | - | - |
 | `interpersonal-skills.html` | 人間関係のスキルのガイド | 1.054 | = | 工事中 | × | 1.012・12-10（+42） | 1.012→1.024・12-14（+30） | - | - |
 | `interpretation.html` | 解釈とは | 1.002 | = | 工事中 | × | - | - | - | - |
 | `intrinsic-motivation-misreadings.html` | 内発的動機の誤解を、欠けの駆動で解く | 1.010 | = | 工事中 | × | - | - | - | - |
@@ -163,8 +163,8 @@
 | `nemawashi.html` | 根回しとは | 1.003 | = | 工事中 | × | - | - | - | - |
 | `ninja-mind.html` | 忍術の伝書に書かれた、心の持ち方 | 1.024 | = | 工事中 | × | 1.007・12-14（+17） | - | - | - |
 | `no-road-ahead.html` | 時間とは：時間の向き - 僕の前に道はない | 1.056 | = | 工事中 | × | 1.021・12-04（+35） | 1.021→1.031・12-14（+25） | - | - |
-| `nonaka-complement-hs.html` | やさしく読む 野中の知識創造 | 1.035 | 1.034 | 工事中 | × | 1.005・12-03（+30） | 1.005→1.033・12-21（+2） | - | - |
-| `nonaka-complement.html` | 野中郁次郎の理想を目指すとき、どこに気をつけるか | 1.059 | 1.058 | 工事中 | × | 1.023・12-03（+36） | 1.023→1.039・12-14（+20） | - | - |
+| `nonaka-complement-hs.html` | やさしく読む 野中の知識創造 | 1.035 | = | 工事中 | × | 1.005・12-03（+30） | 1.005→1.033・12-21（+2） | - | - |
+| `nonaka-complement.html` | 野中郁次郎の理想を目指すとき、どこに気をつけるか | 1.059 | = | 工事中 | × | 1.023・12-03（+36） | 1.023→1.039・12-14（+20） | - | - |
 | `nondual.html` | 不二（非二元）とは | 1.058 | = | 工事中 | × | 1.022・12-03（+36） | - | - | - |
 | `orthogonal-axis-tools.html` | 直交する軸とは | 1.035 | = | 工事中 | × | 1.005・12-01（+30） | 1.005→1.034・12-21（+1） | - | - |
 | `peirce-love-abduction.html` | パースの創造的な愛と、アブダクション | 1.057 | = | 工事中 | × | 1.023・12-03（+34） | 1.023→1.036・12-14（+21） | - | 11-14・1.003（+54） |
@@ -220,7 +220,7 @@
 | `time.html` | 時間とは | 1.020 | = | 工事中 | × | - | - | - | - |
 | `to-james.html` | ジェームズに辿り着くまで | 1.044 | = | 随時更新中（ベータ版） | × | 1.015・12-02（+29） | 1.015→1.026・12-14（+18） | - | - |
 | `trust-interpersonal.html` | 信頼を、人間関係のスキルの四つの段で読む | 1.001 | = | 工事中 | × | - | - | - | - |
-| `trust.html` | 信頼とは | 1.043 | 1.042 | 工事中 | × | 1.039・12-21（+4） | - | - | - |
+| `trust.html` | 信頼とは | 1.043 | = | 工事中 | × | 1.039・12-21（+4） | - | - | - |
 | `uml.html` | UML とは | 1.025 | = | 工事中 | × | - | - | - | - |
 | `unmeasured-abilities.html` | 頭の能力の、まだ測られていない所 | 1.003 | = | 工事中 | × | - | - | - | - |
 | `unsupported-ability-models.html` | 能力とは：広く知られたが、測定で残らなかった分け方 | 1.027 | = | 工事中 | × | 1.002・12-02（+25） | 1.002→1.026・12-21（+1） | - | - |
@@ -279,7 +279,7 @@
 | `ldd-physics-en.html` | How far does it resemble physics in structure? — Love-Driven Development | = | Updated over time (beta) | ○ | 12-16 |
 | `ldd-unconscious-en.html` | What is the unconscious? — Love-Driven Development | = | Updated over time (beta) | ○ | 12-16 |
 | `ldd-viewpoints-en.html` | Love-Driven Development seen from five viewpoints | = | Updated over time (beta) | ○ | 12-16 |
-| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | ≠ | Updated over time (beta) | ○ | 12-14 |
+| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | = | Updated over time (beta) | ○ | 12-14 |
 | `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | = | Updated over time (beta) | ○ | 12-16 |
 | `psyche-asis-en.html` | A Method for Analyzing the Current State of the Mind (in My Case): a current-state analysis framework, one case from pjdhiro&#x27;s practice | = | Updated over time (beta) | ○ | 12-22 |
 | `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 |
