@@ -1891,7 +1891,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/consciousness-hypothesis.html",
    "path": "pd/reader/consciousness-hypothesis.html",
-   "title": "意識の仮説とは | Project Design",
+   "title": "意識の仮説 | Project Design",
    "lang": "ja",
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
@@ -1916,7 +1916,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/consciousness.html",
    "path": "pd/reader/consciousness.html",
-   "title": "意識とは | Project Design",
+   "title": "意識の定義 | Project Design",
    "lang": "ja",
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
@@ -3495,7 +3495,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.057",
+   "version": "1.058",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -3913,14 +3913,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html",
    "path": "pd/reader/ldd-concept.html",
-   "title": "Love駆動開発とは — 何を駆動源と見て、何を指す名前か | プロジェクトデザイン",
+   "title": "Love駆動開発の定義 — 何を駆動源と見て、何を指す名前か | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "beta",
-   "version": "1.003",
+   "version": "1.004",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -3991,7 +3991,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.006",
+   "version": "1.007",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/as/",
@@ -4403,7 +4403,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdInquiry",
    "status": "beta",
-   "version": "1.412",
+   "version": "1.413",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/as/",
@@ -5245,7 +5245,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdInquiry",
    "status": "draft",
-   "version": "1.059",
+   "version": "1.060",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html"
@@ -5601,7 +5601,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.274",
+   "version": "1.275",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
@@ -5839,7 +5839,7 @@
    "authorship": "claude-own",
    "ditaType": "pdCatalog",
    "status": "beta",
-   "version": "1.067",
+   "version": "1.068",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html"
@@ -7606,7 +7606,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.035",
+   "version": "1.036",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",

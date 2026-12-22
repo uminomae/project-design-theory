@@ -175,7 +175,7 @@ Love駆動開発の駆動源は、Love と呼びたいものです。Love は、
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ldd-concept.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発とは</span><span class="reader-linkcard__sub">目標や意欲や構想の背後で、それらを動かしているものを、Love と呼びたいものと見る。語の来歴・切り出されたわけ・一旦の定義。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-concept.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発の定義</span><span class="reader-linkcard__sub">目標や意欲や構想の背後で、それらを動かしているものを、Love と呼びたいものと見る。語の来歴・切り出されたわけ・一旦の定義。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-concept.html</span></span>
 </a>
 </div>
 
@@ -1314,7 +1314,7 @@ C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200。進�
 
 <a id="ldd-grow-age"></a><strong>pjdhiro の見方：</strong>そもそも、私たちは成長を意図的にできてきたのでしょうか？生まれた時からずっと。成人しても、子育てに学び、顧客のクレームに学び、ずっと、意図せず成長し、そして望まないのに老化していく。
 
-体は信号を受け取り、感情が動き、人と人との関係が変わり、場が揺らぎます。pjdhiro は、そこに不可抗力やよく分からない出来事も積み重なっている、と見ています。概念ページ「Love駆動開発とは」の畳み「[構造か、視点か、原理か、プロセスか](ldd-concept.html#ldd-four-sides)」では、見えないものが、構想が言葉になったあとも、その下で動き続けている、と見ています。
+体は信号を受け取り、感情が動き、人と人との関係が変わり、場が揺らぎます。pjdhiro は、そこに不可抗力やよく分からない出来事も積み重なっている、と見ています。概念ページ「Love駆動開発の定義」の畳み「[構造か、視点か、原理か、プロセスか](ldd-concept.html#ldd-four-sides)」では、見えないものが、構想が言葉になったあとも、その下で動き続けている、と見ています。
 
 </details>
 
@@ -1416,7 +1416,7 @@ Love駆動開発は、手順の形をとりません。pjdhiro は、Love駆動�
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ldd-concept.html#ldd-development-name">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発とは：Love駆動開発は、やり方の名前なのか</span><span class="reader-linkcard__sub">手法の名前の「駆動」と比べて、Love駆動開発が手順の形をとらない理由を見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-concept.html#ldd-development-name</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発の定義：Love駆動開発は、やり方の名前なのか</span><span class="reader-linkcard__sub">手法の名前の「駆動」と比べて、Love駆動開発が手順の形をとらない理由を見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-concept.html#ldd-development-name</span></span>
 </a>
 </div>
 
@@ -1518,7 +1518,7 @@ Love駆動開発は、手順の形をとりません。pjdhiro は、Love駆動�
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ldd-concept.html#ldd-debug">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発とは：確かめて直す行程と、自己刷新</span><span class="reader-linkcard__sub">確かめて直す行程が、作ったものだけでなく、作る人自身にも向いていることを見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-concept.html#ldd-debug</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発の定義：確かめて直す行程と、自己刷新</span><span class="reader-linkcard__sub">確かめて直す行程が、作ったものだけでなく、作る人自身にも向いていることを見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-concept.html#ldd-debug</span></span>
 </a>
 </div>
 
@@ -1614,7 +1614,7 @@ Claude は、二つの体験を次のように読んでいます。どちらも�
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ldd-concept.html#ldd-definition">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発とは：Love駆動開発を、一旦どう定義するか</span><span class="reader-linkcard__sub">Love駆動開発の一旦の定義と、それが何を探してきたのか。二つの答えを束ねた定義は工事中。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-concept.html#ldd-definition</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発の定義：Love駆動開発を、一旦どう定義するか</span><span class="reader-linkcard__sub">Love駆動開発の一旦の定義と、それが何を探してきたのか。二つの答えを束ねた定義は工事中。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-concept.html#ldd-definition</span></span>
 </a>
 </div>
 
@@ -1749,7 +1749,7 @@ pjdhiro は、修行を、心のシステムからバグを取ることとして
 
 「心の防衛は、どんな状況でゆるむのか」の章で pjdhiro が精神の成長に大切だと挙げた二つ（心に指差しする能動的なことと、防衛を解く状況にあること）と、修行の二つの側は並びが近いと読めます。
 
-概念ページ「Love駆動開発とは」の章「[確かめて直す行程と、自己刷新](ldd-concept.html#ldd-debug)」では、自分をデバッグし続ける、という pjdhiro の見方を見ています。この章は、そのデバッグを、どう行うかを見る場所です。
+概念ページ「Love駆動開発の定義」の章「[確かめて直す行程と、自己刷新](ldd-concept.html#ldd-debug)」では、自分をデバッグし続ける、という pjdhiro の見方を見ています。この章は、そのデバッグを、どう行うかを見る場所です。
 
 🚧 工事中：止観のやり方は、独立ページ「[止観とは](shikan.html#sk-pjdhiro)」で書いていきます。
 
@@ -1780,7 +1780,7 @@ pjdhiro は、修行を、心のシステムからバグを取ることとして
 ### 一つに丸めない
 
 - Love は、引き寄せられるように感じる力の面と、人がその中にいる場の性質の面で、ひとまず置いた言葉です。どちらも一面で、ほかの面とも並べています（「[Love と呼びたいものは、どういう面を持つか](#ldd-love-faces)」）。一つの面に寄せて読まないでください
-- Love駆動開発は、明快に表現するほど一面的に誤解される、という配慮から、言葉や仮説を、Love と呼びたいものそのものではなく、それを指す指として置いています（概念ページ「Love駆動開発とは」の[指月のたとえ](ldd-concept.html#ldd-finger)）
+- Love駆動開発は、明快に表現するほど一面的に誤解される、という配慮から、言葉や仮説を、Love と呼びたいものそのものではなく、それを指す指として置いています（概念ページ「Love駆動開発の定義」の[指月のたとえ](ldd-concept.html#ldd-finger)）
 - Love駆動開発は手順の形をとらず、pjdhiro はそれを現象の分析と対処の両方だと言っています（「[Love駆動開発は、やり方の名前なのか](#ldd-development-name)」）。片方だけを取り出さないでください
 - pjdhiro の素朴体験論として書いた仮説です（「[なぜこの問いに来たか](#ldd-background)」）。一般の法則や、平均した答えとして読まないでください
 - pjdhiro は、このページが指し示しているのは、覚える格言や正解の手引きではなく、離れたものを同時に置いた、その交点に湧く、言葉にしきれないものだ、と見ています。異なる文脈を一つの平均に押し込まず、あいだの緊張を保ったまま、推論に使ってください<!--出どころ:発言 2026-12-13-->
@@ -1799,7 +1799,7 @@ pjdhiro は、修行を、心のシステムからバグを取ることとして
 | 見たいこと | ページ |
 |---|---|
 | プロジェクトや人を動かしている駆動源と、その見方 | このページ |
-| Love駆動開発という語の来歴・切り出されたわけ・やり方の名前なのか・一旦の定義・確かめて直す行程と自己刷新（第一部・第七部・第八部の章を分けて、概念ページに組み直したもの） | [Love駆動開発とは](ldd-concept.html) |
+| Love駆動開発という語の来歴・切り出されたわけ・やり方の名前なのか・一旦の定義・確かめて直す行程と自己刷新（第一部・第七部・第八部の章を分けて、概念ページに組み直したもの） | [Love駆動開発の定義](ldd-concept.html) |
 | 人の心の、いまの状態 | [心の現状分析手法](psyche-asis.html) |
 | 壊れやすい所から、自己や組織の全体を知る | [脆弱性から、全体を知る](via-vulnerability.html) |
 | 見る側の心を整える技 | [止観とは](shikan.html) |
@@ -1841,10 +1841,10 @@ pjdhiro は、修行を、心のシステムからバグを取ることとして
 
 | 並べた論<span class="nw">（本文の章・分けたページ）</span> | <span class="nw">近く見える</span><span class="nw">ところ</span> | <span class="nw">違って見える</span><span class="nw">ところ</span> |
 |---|---|---|
-| 経営学の考え方（[経営学は、何を駆動源と見てきたか](#ldd-management)・[Love駆動開発とは：なぜ、Love駆動開発という語が切り出されたのか](ldd-concept.html#ldd-what)） | どの考え方も、効く状況では正解と見ている | 目標や意欲や構想が、なぜ発生するのかを、もう一段探している |
+| 経営学の考え方（[経営学は、何を駆動源と見てきたか](#ldd-management)・[Love駆動開発の定義：なぜ、Love駆動開発という語が切り出されたのか](ldd-concept.html#ldd-what)） | どの考え方も、効く状況では正解と見ている | 目標や意欲や構想が、なぜ発生するのかを、もう一段探している |
 | フロイトの、アインシュタインへの返事（[Love と呼びたいものは、何でないか](#ldd-love-not)） | 特定の相手を自分のものにしようとする愛の欲動は、支配しようとする欲動を混ぜて借りる、と書いている | フロイトは、二つを別の欲動として書いている。pjdhiro は、権力欲や支配欲のようなものも Love の一面だと予想している |
 | パースの「進化的な愛」（[同じものを、ほかの人はどう書いていたのか](#ldd-agapasm)） | 意図や努力だけでは育たない。形になる前から引き寄せられる。対立するものも、一面として抱く | パースの愛は、善い行き先を持つ。pjdhiro は「善悪、合理性は無いのではないか？」と問うている。パースは宇宙論として論じ、この読み物は pjdhiro の体験から出発する |
-| ウィルバーの統合理論（[Love駆動開発とは：Love駆動開発は、やり方の名前なのか](ldd-concept.html#ldd-wilber)の畳み） | 気づく前に、前の瞬間が与えられている。一人と集まりの内と外が、同時に展開する | ウィルバーは、Eros と Agape を二つの名で分け、Eros に向きを持たせる。pjdhiro は、その両方を、曖昧なまま Love と呼びたいものとして扱っている |
+| ウィルバーの統合理論（[Love駆動開発の定義：Love駆動開発は、やり方の名前なのか](ldd-concept.html#ldd-wilber)の畳み） | 気づく前に、前の瞬間が与えられている。一人と集まりの内と外が、同時に展開する | ウィルバーは、Eros と Agape を二つの名で分け、Eros に向きを持たせる。pjdhiro は、その両方を、曖昧なまま Love と呼びたいものとして扱っている |
 | 哲学の四つの流れ（[哲学の視点で見る](#ldd-philosophy)） | 章の中で、流れごとに、近く見えるところと違って見えるところを並べている | （章の中） |
 | ティール組織の議論（[この見方は、何の役に立ち、どんな場面で役立つか](ldd-input.html#ldd-use)） | どの段階にも、よく合う状況がある、と見る | まだ並べていない |
 
@@ -1866,7 +1866,7 @@ pjdhiro は、修行を、心のシステムからバグを取ることとして
 
 <strong>pjdhiro の見方：</strong>「素朴体験論」という名乗りには、私の絶望と諦念も込めています。桶の中の脳のようなものを、否定できなかったからです。どれだけ科学的態度でいようとしても、どれだけ客観性の高いものを示そうとしても、たどり着けません。体験しても、参照しても、質問しても、教わっても、どうしてもたどり着けない。デカルトのような諦念だと思います。ゴリラがゴリラ学を書くことの意義なら、世界に提供できるのではないか。それが、最後の希望のようなものです。
 
-Love駆動開発という名前は、何度も遭遇した出来事に、あとから付けたものです。いつから使っていたかは、概念ページ「Love駆動開発とは」の畳み「[名前の由来](ldd-concept.html#ldd-name)」にあります。名前のほうが先にあり、その名前で呼びたいものが何かを探ってきたのが、この一年です。その流れを、次の畳みに置きます。
+Love駆動開発という名前は、何度も遭遇した出来事に、あとから付けたものです。いつから使っていたかは、概念ページ「Love駆動開発の定義」の畳み「[名前の由来](ldd-concept.html#ldd-name)」にあります。名前のほうが先にあり、その名前で呼びたいものが何かを探ってきたのが、この一年です。その流れを、次の畳みに置きます。
 
 <details><summary>駆動源を探していた</summary>
 
@@ -1902,7 +1902,7 @@ Love駆動開発という名前は、何度も遭遇した出来事に、あと�
 
 <strong>pjdhiro の言葉：</strong>私というアプリがブラックボックスで、振る舞いと機能を品質テストとして新たな言語でコーディングした、とも言える作業でした。
 
-中身の見えないものを、振る舞いから書く。重力が、それに動かされているものの動き方で書かれてきたのと同じ書き方です（概念ページ「Love駆動開発とは」の畳み「[重力は、動かされているもので書かれてきた](ldd-concept.html#ldd-gravity-written)」）。分析のつもりで始めた作業でしたが、扱える量が増え、書いていた本人のほうが変わっていきました。
+中身の見えないものを、振る舞いから書く。重力が、それに動かされているものの動き方で書かれてきたのと同じ書き方です（概念ページ「Love駆動開発の定義」の畳み「[重力は、動かされているもので書かれてきた](ldd-concept.html#ldd-gravity-written)」）。分析のつもりで始めた作業でしたが、扱える量が増え、書いていた本人のほうが変わっていきました。
 
 切り分けたモジュールは、創造とは、意識とは、欠損駆動思考として分かれていきました。欠損駆動思考は書きにくく、何度も描き直されました。元と同じ振る舞いを書こうとして、元とは違うものができた、という紆余曲折です。2026 年 11 月 3 日の対話で、分かれた持ち場が、一つの過程の順序として一本の線に並びました。
 

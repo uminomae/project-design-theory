@@ -1,4 +1,4 @@
-# 意識とは
+# 意識の定義
 
 正本は `READER-consciousness.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-consciousness-template.html`）→ `pd/reader/consciousness.html`。工事中（noindex・`creativeWorkStatus: Draft`）。意識とは（`as/`）の入口から呼ぶ三枚の一つ。
 

@@ -742,7 +742,7 @@
     },
     {
       "id": "consciousness",
-      "title": "意識とは",
+      "title": "意識の定義",
       "type": "concept",
       "src": "pd/knowledge/research/consciousness/READER-consciousness.md",
       "html": "pd/reader/consciousness.html",
@@ -753,7 +753,7 @@
     },
     {
       "id": "consciousness-hypothesis",
-      "title": "意識の仮説とは",
+      "title": "意識の仮説",
       "type": "concept",
       "src": "pd/knowledge/research/consciousness-hypothesis/READER-consciousness-hypothesis.md",
       "html": "pd/reader/consciousness-hypothesis.html",

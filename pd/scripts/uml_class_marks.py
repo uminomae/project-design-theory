@@ -203,7 +203,7 @@ def page_index():
         url_of.setdefault(sp, url)
         main = title.split(" | ")[0].strip()
         for d, k in ((full, main), (head, re.split(r"：| — ", main)[0].strip())):
-            for k2 in {k, re.sub(r"とは$", "", k)} - {""}:
+            for k2 in {k, re.sub(r"(とは|の定義)$", "", k)} - {""}:
                 d.setdefault(k2, set()).add(url)
     idx = {k: (next(iter(v)) if len(v) == 1 else None) for k, v in head.items()}
     idx.update({k: next(iter(v)) for k, v in full.items() if len(v) == 1})

@@ -168,7 +168,7 @@ def main(out=OUT):
     titles = {}
     for sp in site:
         tt = re.split(r" \| | — ", sp.get("title") or "")[0].strip()
-        tt = re.sub(r"とは$", "", tt).strip()
+        tt = re.sub(r"(とは|の定義)$", "", tt).strip()
         if tt:
             titles.setdefault(tt, sp.get("path"))
     for e in edges:

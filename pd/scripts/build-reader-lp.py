@@ -118,7 +118,7 @@ PAGES = [
         "flow",
     ),
     (
-        # Love駆動開発の読み物を目次と部品に分ける設計（PLAN-split-into-parts.md・2026-12-20）の、Love駆動開発とは。
+        # Love駆動開発の読み物を目次と部品に分ける設計（PLAN-split-into-parts.md・2026-12-20）の、Love駆動開発の定義。
         # 章を 1 章ずつ移す。元のページの前に作る（<!--MOVED-ANCHORS--> の表）
         ROOT / "knowledge/research/love-driven-dev/READER-ldd-concept.md",
         ROOT / "scripts/reader-ldd-concept-template.html",
@@ -1636,7 +1636,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 意識の仮説とは（工事中）。as/knowledge/hypothesis-figures/ の八枚の図を並べる自作ライブラリの概念ページ（2026-12-22）
+        # 意識の仮説（工事中）。as/knowledge/hypothesis-figures/ の八枚の図を並べる自作ライブラリの概念ページ（2026-12-22）
         ROOT / "knowledge/research/consciousness-hypothesis/READER-consciousness-hypothesis.md",
         ROOT / "scripts/reader-consciousness-hypothesis-template.html",
         ROOT / "reader/consciousness-hypothesis.html",

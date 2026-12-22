@@ -901,7 +901,7 @@
    ]
   },
   "reader/consciousness-hypothesis.html": {
-   "title": "意識の仮説とは",
+   "title": "意識の仮説",
    "overview": [
     {
      "label": "問い",
@@ -914,7 +914,7 @@
    ]
   },
   "reader/consciousness.html": {
-   "title": "意識とは",
+   "title": "意識の定義",
    "overview": [
     {
      "label": "問い",
@@ -1949,9 +1949,9 @@
    ]
   },
   "reader/ldd-concept.html": {
-   "title": "Love駆動開発とは",
+   "title": "Love駆動開発の定義",
    "image": "assets/ogp/love-driven-dev-dark.jpg",
-   "alt": "Love駆動開発とは",
+   "alt": "Love駆動開発の定義",
    "overview": [
     {
      "label": "問い",
