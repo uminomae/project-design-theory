@@ -531,7 +531,7 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 
 pjdhiro は、負債を負わせているのが何かという問いは、プロジェクトを動かしているのは何かという問いの一つの面だ、と見ています。
 
-参考：「[負債とは](debt.html)」の「[保持論点](debt.html#db-views)」にある pjdhiro の見方・「[Falling とは](falling.html)」・「[Love駆動開発と呼びたいもの](love-driven-dev.html)」の「[それが、プロジェクトの駆動源である](love-driven-dev.html#ldd-conclusion)」
+参考：「[負債とは](debt.html)」の「[保持論点](debt.html#db-views)」にある pjdhiro の見方・「[Falling とは](falling.html)」・「[Love駆動開発：Love と呼びたいもの](ldd-love.html)」の「[それが、プロジェクトの駆動源である](ldd-love.html#ldd-conclusion)」
 <!--UML:assoc Falling | 今ほしいものへ、止められずに向かう-->
 <!--UML:assoc Love駆動開発 | 負債を負わせているものは、プロジェクトを動かしているものの一つの面-->
 

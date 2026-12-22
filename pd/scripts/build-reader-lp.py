@@ -118,6 +118,13 @@ PAGES = [
         "flow",
     ),
     (
+        # Love駆動開発の読み物を目次と部品に分ける設計（PLAN-split-into-parts.md）の順 4、Love と呼びたいもの（2026-12-23）
+        ROOT / "knowledge/research/love-driven-dev/READER-ldd-love.md",
+        ROOT / "scripts/reader-ldd-love-template.html",
+        ROOT / "reader/ldd-love.html",
+        "flow",
+    ),
+    (
         # Love駆動開発の読み物を目次と部品に分ける設計（PLAN-split-into-parts.md・2026-12-20）の、Love駆動開発の定義。
         # 章を 1 章ずつ移す。元のページの前に作る（<!--MOVED-ANCHORS--> の表）
         ROOT / "knowledge/research/love-driven-dev/READER-ldd-concept.md",

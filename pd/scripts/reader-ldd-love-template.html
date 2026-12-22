@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/ldd-love.html を直接編集しないでください。
+  正本:   knowledge/research/love-driven-dev/READER-ldd-love.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - Love駆動開発と呼びたいもの β を目次と部品に分ける設計（knowledge/research/love-driven-dev/PLAN-split-into-parts.md）で、Love と呼びたいものという語の概念ページとして立てた（2026-12-23）。読み物から章を 1 章ずつ、中身を変えずに移す。元のページの古いアンカーは src/reader-flow.js がここへ送る
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  この文書は「Love駆動開発と呼びたいもの β」（https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html）から、Love と呼びたいものの章を、別のページに分けたものです。
+  Love と呼びたいものという語の概念ページ。Love のいちばん狭い切り取り方は、恋や好意のような感情で、pjdhiro が Love と呼びたいのは、その感情も含めて、それらを動かしているもの。pjdhiro には Love と言い切るほどの自信はなく、そのために「Love と呼びたいもの」と書く。良いと感じられるものだけが入るのでもなく、pjdhiro は、権力欲や支配欲のようなものも Love の一面だと予想している（フロイトがアインシュタインへの返事で、二つの欲動は一方だけで働くことがほとんど無いようだと書いた箇所を並べて見る）。面は、動かず何もないかのように見える中心／人がその中にいる場とその歪み／対立するものが出会って渦を生む姿／メタ認知の先で感じられる、確かめずにつながっている安定（一人の内省の報告で、証拠としてでなく一つの面として置く。名指せる相手の像が一時の安心をもたらしうることは実験があるが、名指せない相手とつながっている安定は、ここで見た研究では測られていない）／ずれを知らせる物差し。どれも一面。たとえは、重力・海と波と渦・粒でできた場・臍の緒・ワームホールで、どれか一つに決めていない。四つの探究（創造とは・意識とは・欠損駆動思考・愛は、重力に似ていないか）を、重力の井戸の一枚の絵の上に置いた表もある。プロジェクトの駆動源は、Love と呼びたいものと自分とのギャップが、欠けとして感じられるものなのかもしれない（Love駆動開発の一つめの問い「何に駆られてプロジェクトを行うのか」への答え）。今あるのは、切り出されたわけ・何でないか・一旦の定義・どういう面を持つか・たとえると何か・このサイトの中での置き所・段階の受け取られ方の表への入口・保持論点（場なのか渦なのか／存在そのものが、源なのか／善悪や合理性は、無いのではないか／人間・空間・時間の「間」。どれも答えを出さずに問いのまま置く）で、語の来歴・創造の5段階は工事中。
+  章は初めから開いていますが、「詳しく」の畳みは閉じた details 要素の中にあります。出典はページの終わりの章にあります。前後の文脈は元のページで読むこと。
+  pjdhiro 本人の言葉は「pjdhiro の見方／問い：」などで引用。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-view">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="own-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="pjdhiro：Love駆動開発の読み物を目次と部品に分けるときに、Love と呼びたいものという語をこのサイトでの意味で説明する概念ページとして立てた（四つのメタデータは pjdhiro が決めた。2026-12-20）">
+    <meta name="robots" content="noindex">
+    <title>Love駆動開発：Love と呼びたいもの | プロジェクトデザイン</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/ldd-love.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="Love と呼びたいものとは何でしょうか。恋や好意のような感情も含めて、それらを動かしているものです。このページは、この言い方が切り出されたわけと、権力欲や支配欲も含めて何でないか、一旦の定義、どういう面を持つか、たとえると何か、プロジェクトの駆動源とのつながりを見ます。「Love駆動開発と呼びたいもの β」から、Love と呼びたいものの章を分けている概念ページ（工事中）。">
+    <meta property="og:title" content="Love駆動開発：Love と呼びたいもの">
+    <meta property="og:description" content="Love と呼びたいものとは何でしょうか。恋や好意のような感情も含めて、それらを動かしているものです。このページは、この言い方が切り出されたわけと、権力欲や支配欲も含めて何でないか、一旦の定義、どういう面を持つか、たとえると何か、プロジェクトの駆動源とのつながりを見ます。「Love駆動開発と呼びたいもの β」から、Love と呼びたいものの章を分けている概念ページ（工事中）。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/ldd-love.html">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/love-driven-dev-dark.jpg">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Love駆動開発：Love と呼びたいもの">
+    <meta name="twitter:description" content="Love と呼びたいものとは何でしょうか。恋や好意のような感情も含めて、それらを動かしているものです。このページは、この言い方が切り出されたわけと、権力欲や支配欲も含めて何でないか、一旦の定義、どういう面を持つか、たとえると何か、プロジェクトの駆動源とのつながりを見ます。「Love駆動開発と呼びたいもの β」から、Love と呼びたいものの章を分けている概念ページ（工事中）。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-23">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "プロジェクトデザイン", "item": "https://uminomae.github.io/project-design-theory/"},
+            {"@type": "ListItem", "position": 2, "name": "Love駆動開発と呼びたいもの β", "item": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"},
+            {"@type": "ListItem", "position": 3, "name": "Love駆動開発：Love と呼びたいもの", "item": "https://uminomae.github.io/project-design-theory/reader/ldd-love.html"}
+          ]
+        },
+        {
+          "@type": "Article",
+          "headline": "Love駆動開発：Love と呼びたいもの",
+          "description": "Love と呼びたいものとは何でしょうか。恋や好意のような感情も含めて、それらを動かしているものです。このページは、この言い方が切り出されたわけと、権力欲や支配欲も含めて何でないか、一旦の定義、どういう面を持つか、たとえると何か、プロジェクトの駆動源とのつながりを見ます。「Love駆動開発と呼びたいもの β」から、Love と呼びたいものの章を分けている概念ページ（工事中）。",
+          "keywords": "Love と呼びたいもの, Love, 愛, 駆動源, 恋, 好意, Love駆動開発, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/ldd-love.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/ldd-love.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "Love と呼びたいもの", "description": "恋や好意のような感情も含めて、それらを動かしているもの。", "url": "https://uminomae.github.io/project-design-theory/reader/ldd-love.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "ja",
+          "datePublished": "2026-12-23",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Draft",
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "引用した見方の言葉"},
+          "isPartOf": {"@type": "Article", "headline": "Love駆動開発と呼びたいもの β", "url": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「Love駆動開発と呼びたいもの β」（https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html）から、Love と呼びたいものの章を、別のページに分けているものです。Love と呼びたいものという語の概念ページ。Love のいちばん狭い切り取り方は、恋や好意のような感情で、pjdhiro が Love と呼びたいのは、その感情も含めて、それらを動かしているもの。pjdhiro には Love と言い切るほどの自信はなく、そのために「Love と呼びたいもの」と書く。良いと感じられるものだけが入るのでもなく、pjdhiro は、権力欲や支配欲のようなものも Love の一面だと予想している（フロイトがアインシュタインへの返事で、二つの欲動は一方だけで働くことがほとんど無いようだと書いた箇所を並べて見る）。面は、動かず何もないかのように見える中心／人がその中にいる場とその歪み／対立するものが出会って渦を生む姿／メタ認知の先で感じられる、確かめずにつながっている安定（一人の内省の報告で、証拠としてでなく一つの面として置く。名指せる相手の像が一時の安心をもたらしうることは実験があるが、名指せない相手とつながっている安定は、ここで見た研究では測られていない）／ずれを知らせる物差し。どれも一面。たとえは、重力・海と波と渦・粒でできた場・臍の緒・ワームホールで、どれか一つに決めていない。四つの探究（創造とは・意識とは・欠損駆動思考・愛は、重力に似ていないか）を、重力の井戸の一枚の絵の上に置いた表もある。プロジェクトの駆動源は、Love と呼びたいものと自分とのギャップが、欠けとして感じられるものなのかもしれない（Love駆動開発の一つめの問い「何に駆られてプロジェクトを行うのか」への答え）。今あるのは、切り出されたわけ・何でないか・一旦の定義・どういう面を持つか・たとえると何か・このサイトの中での置き所・段階の受け取られ方の表への入口・保持論点（場なのか渦なのか／存在そのものが、源なのか／善悪や合理性は、無いのではないか／人間・空間・時間の「間」。どれも答えを出さずに問いのまま置く）で、語の来歴・創造の5段階は工事中。前後の文脈は元のページで読むこと。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <!-- 頭の注意書き：四行の決まりは docs/rules/writing.md §6-8（2026-12-04） -->
+                <b>この記事は AI（<!--MODEL-->）が調査し、執筆しています。</b>最終更新：<!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                <!--STATUS--><br>
+                <!--SOURCE--><br>
+                注記：読み物「Love駆動開発と呼びたいもの β」から、Love と呼びたいものの章を移して作っているページです。語の来歴・創造の5段階は工事中です。
+            </div>
+            <header class="reader-hero">
+                <h1>Love駆動開発：Love と呼びたいもの</h1>
+                <p class="reader-subtitle">感情も含めて、それらを動かしているもの</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
