@@ -1,6 +1,6 @@
 # 創造の現状分析フレームワーク（やり方）
 
-<!-- 随時更新中（2026-12-21 に noindex を外した）。reader/creation-framework-use.html に組み立てる。種類はやり方（proc）。概念ページ creation-framework.html の枠を使うやり方。章の並びは Claude が置いた仮。事例は pjdhiro の事例を待つ。 -->
+<!-- 随時更新中（2026-12-21 に noindex を外した）。reader/creation-framework-use.html に組み立てる。種類はやり方（proc）。概念ページ creation-framework.html の枠を使うやり方。章の並びは Claude が作った。 -->
 
 <div class="reader-lead glow-card" id="cfu-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の見方を Claude がまとめ、<a href="creation-framework.html">創造の現状分析フレームワーク</a>を使って、目の前の物事を見るやり方を書いています。</p>
@@ -174,4 +174,4 @@ AI のプロジェクトの指示の欄（システムの指示）に貼ると�
 
 <!--OPEN-->
 
-五つの語の定義と見極めは、概念ページ「[創造の現状分析フレームワークとは](creation-framework.html)」に一か所だけ書き、このページからは小窓で呼びます。章の並びと、会議の一例は Claude が作ったもので、仮です。
+五つの語の定義と見極めは、概念ページ「[創造の現状分析フレームワークとは](creation-framework.html)」に一か所だけ書き、このページからは小窓で呼びます。章の並びと、会議の一例は Claude が作りました。
