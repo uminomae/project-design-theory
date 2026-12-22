@@ -483,6 +483,8 @@ def props(md, ktype=None):
         out = ["図の種類：UML のクラス図（クラスの操作と、操作が頼るページ）",
                check_kind or "ページの種類（ナレッジタイプ）：やり方（operations の印）",
                f"クラス：「{p['class']}」", "操作：" + _q(o[0] for o in p["ops"])]
+        if p["who"]:
+            out.append(f"行う人：「{p['who']}」。向ける相手：" + "・".join(f"「{a}」" + (f"（{b}）" if b else "") for a, b in p["on"].values()))
         src = "operations の印と、章・表"
     elif "<!--UML:interface " in md:
         a = interface(md)

@@ -3,6 +3,9 @@
 形のある所は形から読み、手の印は形から読めない意味だけに使う。
 - ページに置く印は一行：<!--UML:operations クラスの名-->。このページの章は、そのクラスの操作（Operation）の中身を書く。
   クラスの定義は、別の概念ページが <!--UML:class クラスの名--> で形にする。
+- 行う人と、向ける相手（🚧 試し 6・2026-12-23。印のあるページだけに効く）：<!--UML:operations クラスの名 | 行う人-->。
+  操作になる章の中に <!--UML:on 向ける相手--> を置く。行う人と相手が同じ章は <!--UML:on 相手 | 見る人と同じ--> のように
+  二つ目の欄に書き、図では行う人へ破線で結ぶ。どちらの語も、ページの本文にある言葉を使う。
 - 章（## の見出し）のうち、目印の表を持つものが一つの操作。名は見出しの「 — 」の前。表の行（問い）が操作の中身。
   目印は、表を包む div の class「uml-ops」（例：<div class="tablefit ks-stack uml-ops">）。目印の無い表
   （段階ごとの読まれ方の表など）は読まない。決まりの列を持つのに目印の無い表は、誤りとして止める（2026-12-21）。
@@ -21,6 +24,7 @@ import sys
 from pathlib import Path
 
 MARK = re.compile(r"<!--UML:operations (.+?)-->")
+ON = re.compile(r"<!--UML:on (.+?)-->")
 UML_OPS = re.compile(r'<div class="[^"]*\buml-ops\b[^"]*">(.*?)</div>', re.S)
 COLUMNS = {"やり方を書いたページ": "use", "考え方を書いたページ": "assoc"}
 # 同じ置き場のページ（名.html）も、ほかの置き場のページ（../reader/名.html）も、名で読む（2026-12-20）
@@ -49,20 +53,22 @@ def parse(md):
         found.append((mm.start(), mm.group(3) == "#", mm.group(2), mm.group(1)))
     for mm in re.finditer(r'<a href="(?:\.\./(?:[a-z0-9-]+/)+)?([a-z0-9-]+)\.html(#?)[^"]*"[^>]*>([^<]+)</a>', md):
         found.append((mm.start(), mm.group(2) == "#", mm.group(1), mm.group(3)))
+    owner, _, who = (x.strip() for x in m[0].partition("|"))
     titles = {}
     for _, sect, p, t in sorted(found, key=lambda x: (x[1], x[0])):
         titles.setdefault(p, t.split("：")[0])
     # 関連の箱がクラスの名と同じ字になって行き先が読めないときは、行き先のページの題を使う（2026-12-21）
     for p, t in list(titles.items()):
-        if t.strip() == m[0].strip():
+        if t.strip() == owner:
             page = ROOT / "pd" / "reader" / f"{p}.html"
             if page.exists():
                 tt = re.search(r"<title>([^<|]+)", page.read_text(encoding="utf-8"))
                 if tt:
                     titles[p] = tt.group(1).strip()
-    ops = []
+    ops, on = [], {}
     for sec in re.split(r"\n## ", md)[1:]:
         head = sec.split("\n", 1)[0]
+        o = ON.findall(sec)
         # 読むのは、目印の class「uml-ops」を持つ div の中の表だけ（2026-12-21）
         marked = "\n".join(UML_OPS.findall(sec))
         lines = [ln for ln in marked.split("\n") if ln.startswith("| ")]
@@ -71,7 +77,11 @@ def parse(md):
         if stray:
             raise ValueError(f"章「{head}」に、決まりの列を持つのに目印（div の class「uml-ops」）の無い表がある")
         if not lines:
+            if o:
+                raise ValueError(f"章「{head}」に on の印があるのに、操作になる表が無い")
             continue
+        if len(o) > 1:
+            raise ValueError(f"章「{head}」に on の印が {len(o)} 個（章に一つ）")
         cols = cells(lines[0])
         where = {kind: cols.index(name) for name, kind in COLUMNS.items() if name in cols}
         if len(where) != len(COLUMNS):
@@ -84,11 +94,18 @@ def parse(md):
                     links[kind] |= set(LINK.findall(r[i]))
         # 章の番号（「1　」）は操作の名に入れない（2026-12-20）
         ops.append((re.sub(r"^\d+[　 ]+", "", head.split(" — ")[0].strip()), len(rows), links))
+        if o:
+            a, _, b = (x.strip() for x in o[0].partition("|"))
+            on[ops[-1][0]] = (a, b)
+    if bool(who) != bool(on) or (on and len(on) != len(ops)):
+        raise ValueError("行う人を書くなら、操作になる章のすべてに on の印が要る（on だけも置けない）")
+    if who and any(ln["use"] for _, _, ln in ops):
+        raise ValueError("行う人と、やり方のページの両方がある図は、まだ描けない（試し）")
     if not ops:
         ops = steps(md)
     if not ops:
         raise ValueError("表を持つ章も、章「手順」の番号の節も無い")
-    return {"class": m[0].strip(), "ops": ops, "titles": titles}
+    return {"class": owner, "ops": ops, "titles": titles, "who": who, "on": on}
 
 
 def steps(md):
@@ -134,6 +151,31 @@ def _two_lines(t, fs, room):
     return [t[:cut].rstrip(), t[cut:].strip()]
 
 
+def people(m, cx, cw, cy, oy):
+    """行う人（箱の上の人の形）と、操作ごとの向ける相手（右の箱）。相手が行う人と同じ章は、破線で結ぶ（試し 6）"""
+    e, c = html.escape, "#0f766e"
+    ax, x, w, h = cx + cw / 2, 1050, 260, 34
+
+    def arrow(d):
+        return f'<path d="{d}" fill="none" stroke="{c}" stroke-width="1.6"/>'
+    o = [f'<g fill="none" stroke="{c}" stroke-width="2.2"><circle cx="{ax}" cy="24" r="11"/>'
+         f'<path d="M{ax},35 V64 M{ax - 20},46 H{ax + 20} M{ax},64 L{ax - 15},86 M{ax},64 L{ax + 15},86"/></g>',
+         f'<text x="{ax}" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">{e(m["who"])}</text>',
+         arrow(f"M{ax},120 V{cy - 2} M{ax - 6},{cy - 13} L{ax},{cy - 2} L{ax + 6},{cy - 13}"),
+         f'<text x="{ax + 14}" y="{(120 + cy) / 2 + 6}" font-size="15" fill="{c}">行う</text>']
+    for n, _, _ in m["ops"]:
+        (t, same), y = m["on"][n], oy[n]
+        fs = next((f for f in range(17, 9, -1) if _em(t) * f <= w - 20), 10)
+        o.append(arrow(f"M{cx + cw},{y} H{x - 2} M{x - 13},{y - 6} L{x - 2},{y} L{x - 13},{y + 6}"))
+        o.append(f'<rect x="{x}" y="{y - h / 2}" width="{w}" height="{h}" rx="6" fill="#f0fdfa" stroke="{c}" stroke-width="1.5"/>'
+                 f'<text x="{x + w / 2}" y="{y + 6}" font-size="{fs}" text-anchor="middle" fill="#0f172a">{e(t)}</text>')
+        if same:
+            rx = x + w + 60
+            o.append(f'<path d="M{x + w},{y} H{rx} V52 H{ax + 34}" fill="none" stroke="#c2410c" stroke-width="1.8" stroke-dasharray="7 5"/>'
+                     f'<text x="{(ax + rx) / 2}" y="42" font-size="17" text-anchor="middle" fill="#c2410c">{e(same)}</text>')
+    return o
+
+
 def draw(m):
     """中にクラスと操作、左に関連のページ、右に «use» のページを並べる（試し）"""
     e = html.escape
@@ -142,6 +184,8 @@ def draw(m):
         return sorted(pages, key=lambda p: (-sum(p in ln[kind] for _, _, ln in m["ops"]), p))
     up, ap = order("use"), order("assoc")
     W, top, ph, gap, rh = 1500, 80, 34, 6, 44
+    if m["who"]:
+        top = 190  # 行う人を、箱の上に置く分
     H = max(len(up), len(ap), 4) * (ph + gap) + top + 40
     cx, cw = 570, 360
     # 操作の行：名と「()」が箱に収まらなければ、二行に折る。終わりの行の後ろに「問い k」を置くので、
@@ -168,8 +212,9 @@ def draw(m):
     H = max(H, top + bh + 40)  # 操作が多いと、箱が図の下の端を越えていた（2026-12-22）
     cy = top + max(0, (H - top - 40 - bh) / 2)
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="{FONT}" role="img">', '<rect width="100%" height="100%" fill="#ffffff"/>',
-         f'<text x="180" y="40" font-size="17" text-anchor="middle" fill="#64748b">関連（考え方を書いたページ）{len(ap)} 枚</text>',
-         f'<text x="1320" y="40" font-size="17" text-anchor="middle" fill="#64748b">«use»（やり方を書いたページ）{len(up)} 枚</text>']
+         f'<text x="180" y="{top - 40}" font-size="17" text-anchor="middle" fill="#64748b">関連（考え方を書いたページ）{len(ap)} 枚</text>',
+         f'<text x="1320" y="{top - 40}" font-size="17" text-anchor="middle" fill="#64748b">«use»（やり方を書いたページ）{len(up)} 枚</text>' if not m["who"] else
+         f'<text x="1180" y="{top - 40}" font-size="17" text-anchor="middle" fill="#64748b">誰に・何に向けるか</text>']
 
     def col(pages, x, w):
         pos = {}
@@ -213,6 +258,8 @@ def draw(m):
         for j, line in enumerate(ls):
             tail = f'  <tspan fill="#94a3b8" font-size="15">問い {k}</tspan>' if j == len(ls) - 1 else ""
             o.append(f'<text x="{cx + 16}" y="{oy[n] + 6 + 22 * j}" font-size="{fs}" fill="#0f172a">{e(line)}{tail}</text>')
+    if m["who"]:
+        o += people(m, cx, cw, cy, oy)
     o.append("</svg>")
     return "\n".join(o) + "\n"
 
