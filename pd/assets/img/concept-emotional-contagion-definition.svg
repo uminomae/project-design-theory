@@ -21,17 +21,17 @@
 <rect class="uml-link__hit" x="306.0" y="321" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="318.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">渡すもの：自分の中に湧いた感情や、体の反応</text>
 </a>
-<a class="uml-link" href="empathy.html" aria-label="共感のページへ"><title>共感のページへ</title>
+<a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">共感</text>
-<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">研究での定義を置く節</text>
+<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
+<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">入力の段として持つ</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 300.0,124" fill="none" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
+<polyline points="294,73.0 300.0,124" fill="none" stroke="#2e3a6e" stroke-width="2"/><path d="M270,73.0 L282,65.0 L294,73.0 L282,81.0 Z" fill="#ffffff" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="empathy.html" aria-label="共感のページへ"><title>共感のページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
-<text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">入力の段</text>
+<text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">共感</text>
+<text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">研究での定義を置く節</text>
 <path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,165.0 300.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>

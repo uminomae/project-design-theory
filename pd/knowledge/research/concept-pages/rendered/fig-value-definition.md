@@ -4,7 +4,8 @@
 - ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
 - クラス：「価値」
 - 性質（属性）：「感じ取る元」「形」
-- つながり（関連）：「情動伝染」「感情処理」
+- この概念を部分に持つもの（集約の全体）：「感情処理」（処理の段）
+- つながり（関連）：「情動伝染」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -14,7 +15,7 @@
 <p class="fig-title"><b>価値のクラス図</b> <a class="info-i" href="#fig-value-definition-props" aria-label="価値のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-value-definition" data-zoom data-zoom-title="価値のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 394" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="価値のクラス図（ページの印から描いた図）。感情処理（処理の段）につながる。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 394" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="価値のクラス図（ページの印から描いた図）。感情処理の部分（処理の段）として描く。">
 <rect width="1200" height="394" fill="#ffffff"/>
 <rect x="300.0" y="110" width="600" height="214" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">価値</text>
@@ -33,17 +34,17 @@
 <text class="uml-link__name" x="318.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">形：多くの次元の釣り合い（レーダーチャートのように）</text>
 <text x="886.0" y="299" font-size="14" text-anchor="end" fill="#334155">«たとえ»</text>
 </a>
-<a class="uml-link" href="emotional-contagion.html" aria-label="情動伝染のページへ"><title>情動伝染のページへ</title>
+<a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">情動伝染</text>
-<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">価値の判断に効く</text>
+<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
+<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">処理の段として持つ</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 300.0,124" fill="none" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
+<polyline points="294,73.0 300.0,124" fill="none" stroke="#2e3a6e" stroke-width="2"/><path d="M270,73.0 L282,65.0 L294,73.0 L282,81.0 Z" fill="#ffffff" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="emotional-contagion.html" aria-label="情動伝染のページへ"><title>情動伝染のページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
-<text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">処理の段</text>
+<text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">情動伝染</text>
+<text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">価値の判断に効く</text>
 <path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,165.0 300.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>

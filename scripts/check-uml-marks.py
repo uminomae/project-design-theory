@@ -222,6 +222,13 @@ def main():
             both = parts[c["class"]][1] & {n for k in ("general", "assoc", "distinct") for n, _ in c[k]}
             if both:
                 errs.append(f"{rel}：部分（part）の相手を、一般化・関連・区別にも置いている（{'・'.join(sorted(both))}）")
+    # 部分の側から全体へ、関連などを重ねて置かない（部分の側の図の線は、全体の側の part の印から道具が引く）
+    for _, (rel, md, bad) in marked.items():
+        if not bad:
+            c = uml_class_marks.parse(md)
+            again = {n for n, _ in uml_class_marks.wholes(c["class"])} & {n for k in ("general", "assoc", "distinct") for n, _ in c[k]}
+            if again:
+                errs.append(f"{rel}：全体の側に部分（part）の印があるのに、全体（{'・'.join(sorted(again))}）への一般化・関連・区別の印も置いている（部分の側の印を外す）")
     for whole, (rel, ps) in parts.items():
         for p in sorted(ps):
             if p == whole or whole in parts.get(p, ("", ()))[1]:

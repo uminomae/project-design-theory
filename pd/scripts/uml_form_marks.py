@@ -466,6 +466,9 @@ def props(md, ktype=None):
             out.append("性質（属性）：" + _q(a[0] for a in c["attr"]))
         if c["part"]:
             out.append("部分（集約。部分は、それだけでも成り立つ）：" + _q(a[0] for a in c["part"]))
+        whole = uml_class_marks.wholes(c["class"])
+        if whole:
+            out.append("この概念を部分に持つもの（集約の全体）：" + "・".join(f"「{a}」（{b}）" for a, b in whole))
         if c["assoc"]:
             out.append("つながり（関連）：" + _q(a[0] for a in c["assoc"]))
         if c["distinct"]:

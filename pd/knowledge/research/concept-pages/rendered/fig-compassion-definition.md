@@ -4,7 +4,7 @@
 - ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
 - クラス：「慈悲」
 - 性質（属性）：「置き所」
-- つながり（関連）：「感情処理」
+- この概念を部分に持つもの（集約の全体）：「感情処理」（出力の段）
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -14,7 +14,7 @@
 <p class="fig-title"><b>慈悲のクラス図</b> <a class="info-i" href="#fig-compassion-definition-props" aria-label="慈悲のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-compassion-definition" data-zoom data-zoom-title="慈悲のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 314" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="慈悲のクラス図（ページの印から描いた図）。感情処理（出力の段）につながる。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 314" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="慈悲のクラス図（ページの印から描いた図）。感情処理の部分（出力の段）として描く。">
 <rect width="1200" height="314" fill="#ffffff"/>
 <rect x="410.0" y="110" width="380" height="134" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">慈悲</text>
@@ -30,10 +30,10 @@
 <a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
-<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">出力の段</text>
+<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">出力の段として持つ</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 410.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="294,73.0 410.0,124" fill="none" stroke="#2e3a6e" stroke-width="2"/><path d="M270,73.0 L282,65.0 L294,73.0 L282,81.0 Z" fill="#ffffff" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
