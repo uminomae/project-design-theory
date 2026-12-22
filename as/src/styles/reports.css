@@ -384,6 +384,11 @@
   --reports-slide-btn-rgb: var(--reports-palette-rgb);
 }
 
+/* 記録の窓は、右上の部品（.site-bar・1100）より前に出す。閉じるボタンが隠れないため */
+#reports-md-modal {
+  z-index: var(--as-z-modal-top);
+}
+
 .reports-md-modal-content {
   background: var(--as-offcanvas-bg);
   color: rgba(var(--color-heading), 0.92);

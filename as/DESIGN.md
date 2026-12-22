@@ -78,6 +78,7 @@ Z-index は `--as-z-*` semantic tokens に集約 (cs/as/ks 命名同型):
 content (1, 2) → raised (5) → ui-low (10) → ui-mid (15-21)
 → ui-high (58) → topbar (60) → about-overlay (72) → hud (100)
 → dev-overlay (1001) → dev-panel (1200) → slides (1500-1510)
+→ modal-top (100002)
 ```
 
 Shadow:
