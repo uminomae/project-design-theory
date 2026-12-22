@@ -744,6 +744,39 @@
       "override": {}
     },
     {
+      "id": "consciousness",
+      "title": "意識とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/consciousness/READER-consciousness.md",
+      "html": "pd/reader/consciousness.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {}
+    },
+    {
+      "id": "consciousness-hypothesis",
+      "title": "意識の仮説とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/consciousness-hypothesis/READER-consciousness-hypothesis.md",
+      "html": "pd/reader/consciousness-hypothesis.html",
+      "words": [],
+      "figure_now": "yes",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "no", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {}
+    },
+    {
+      "id": "survival-trust-signals",
+      "title": "生存と信頼の信号とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/survival-trust-signals/READER-survival-trust-signals.md",
+      "html": "pd/reader/survival-trust-signals.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "no", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "yes", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {}
+    },
+    {
       "id": "julia-set",
       "title": "ジュリア集合とは",
       "type": "concept",

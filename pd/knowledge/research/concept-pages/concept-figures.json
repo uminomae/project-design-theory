@@ -780,6 +780,69 @@
       "zoom_title": "エフェクチュエーションのクラス図"
     },
     {
+      "id": "consciousness-definition",
+      "page": "consciousness",
+      "anchor": "READER-consciousness.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "意識を一つのクラスとして、性質・つながり・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-consciousness.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-consciousness-definition.svg",
+      "alt": "中央に「意識」の Class と性質があり、ほかの概念とのつながりの線と、読み違えを止める制約の注があります。",
+      "caption": "意識を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-22",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "意識のクラス図"
+    },
+    {
+      "id": "consciousness-hypothesis-definition",
+      "page": "consciousness-hypothesis",
+      "anchor": "READER-consciousness-hypothesis.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "意識の仮説を一つのクラスとして、性質・つながり・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-consciousness-hypothesis.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-consciousness-hypothesis-definition.svg",
+      "alt": "中央に「意識の仮説」の Class と性質があり、ほかの概念とのつながりの線と、読み違えを止める制約の注があります。",
+      "caption": "意識の仮説を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-22",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "意識の仮説のクラス図"
+    },
+    {
+      "id": "survival-trust-signals-definition",
+      "page": "survival-trust-signals",
+      "anchor": "READER-survival-trust-signals.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "生存と信頼の信号を一つのクラスとして、性質・つながり・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-survival-trust-signals.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-survival-trust-signals-definition.svg",
+      "alt": "中央に「生存と信頼の信号」の Class と性質があり、ほかの概念とのつながりの線と、読み違えを止める制約の注があります。",
+      "caption": "生存と信頼の信号を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-22",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "生存と信頼の信号のクラス図"
+    },
+    {
       "id": "julia-set-definition",
       "page": "julia-set",
       "anchor": "READER-julia-set.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",

@@ -1,14 +1,14 @@
 {
  "counts": {
-  "pages": 249,
-  "mapped_pages": 138,
+  "pages": 252,
+  "mapped_pages": 139,
   "sho": 296,
   "touched": 44,
   "chu": 66,
   "chu_touched": 19,
   "dai": 13,
   "dai_touched": 8,
-  "unmapped_n": 111
+  "unmapped_n": 113
  },
  "dai": [
   {
@@ -46,6 +46,7 @@
         "to-james",
         "william-james-self-ja",
         "inseparable-abilities",
+        "consciousness",
         "knowledge-trust"
        ]
       },
@@ -2611,6 +2612,7 @@
   "inseparable-abilities": "能力とは：思考・心理・身体知が分けられないところ",
   "einstein-rosen-bridge": "アインシュタイン＝ローゼン橋とは",
   "looking-closer": "重力の井戸とは：細かく見ていくと、何が起きるか",
+  "consciousness": "意識とは",
   "julia-set": "ジュリア集合とは",
   "quantum-field-theory": "場の量子論とは",
   "negative-capability": "ネガティブ・ケイパビリティとは",

@@ -588,7 +588,8 @@ html[lang="en"] #taglines {
 .reading-source { font-size: .85rem !important; color: var(--reading-sub); }
 
 /* ── 原典から照合し直した記録の一覧（2026-11-10・#95。中身は src/reports/reviewed-records.js が描く）
-   一行に、記録の名前（押すと記録を窓で開く）と、何を調べたかの一行・照合した日を並べる ── */
+   一行に、記録の名前（押すと記録を窓で開く）と、何を調べたかの一行・照合した日を並べる。
+   入口の目次（概念ページへの案内・時期ごとの仮説と定義）も同じ項目の形を使う（2026-12-22） ── */
 .reviewed-records-list {
   list-style: none;
   margin: 0;

@@ -1629,6 +1629,27 @@ PAGES = [
         "flow",
     ),
     (
+        # 意識とは（工事中）。意識の語が論ごとに違うものを指すことを原典で並べ、一旦の定義を置く標準ライブラリの概念ページ（2026-12-22）
+        ROOT / "knowledge/research/consciousness/READER-consciousness.md",
+        ROOT / "scripts/reader-consciousness-template.html",
+        ROOT / "reader/consciousness.html",
+        "flow",
+    ),
+    (
+        # 意識の仮説とは（工事中）。as/knowledge/hypothesis-figures/ の八枚の図を並べる自作ライブラリの概念ページ（2026-12-22）
+        ROOT / "knowledge/research/consciousness-hypothesis/READER-consciousness-hypothesis.md",
+        ROOT / "scripts/reader-consciousness-hypothesis-template.html",
+        ROOT / "reader/consciousness-hypothesis.html",
+        "flow",
+    ),
+    (
+        # 生存と信頼の信号とは（工事中）。意識とは（as/）の章を移した自作ライブラリの概念ページ（2026-12-22）
+        ROOT / "knowledge/research/survival-trust-signals/READER-survival-trust-signals.md",
+        ROOT / "scripts/reader-survival-trust-signals-template.html",
+        ROOT / "reader/survival-trust-signals.html",
+        "flow",
+    ),
+    (
         # ジュリア集合とは（工事中）。式のくり返しでふるまいが荒れる点の集まりを、Milnor の講義録と Douady–Hubbard・McMullen を原典に
         # 定義する外部ライブラリの概念ページ。切り口は、二対一の折り返しが同じなら同じ形が現れること（#280・2026-12-22）
         ROOT / "knowledge/research/julia-set/READER-julia-set.md",
