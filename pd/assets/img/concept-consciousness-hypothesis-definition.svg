@@ -47,7 +47,7 @@
 <text class="uml-link__name" x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
 <polyline points="798.5,134 890,134 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1172" y="116" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
+<text x="1172" y="116" font-size="14" text-anchor="end" fill="#334155">保留</text>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
 <rect x="930" y="140" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
