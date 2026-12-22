@@ -93,9 +93,9 @@ date: 2026-11-10
 
 </details>
 
-<details><summary>よくある誤解：太陽は本当に動いていないのですか？</summary>
+<details><summary>図の受け取り方：太陽は本当に動いていないのですか？</summary>
 
-<a id="gw-faq"></a>**誤解：** 太陽は宇宙の中で静止している。
+<a id="gw-faq"></a>**受け取り方：** 太陽は宇宙の中で静止している。
 
 <!--UML:constraint 太陽が宇宙で静止していると読まない-->
 
@@ -105,9 +105,9 @@ date: 2026-11-10
 
 </details>
 
-<details><summary>よくある誤解：太陽の中心には何もないのですか？</summary>
+<details><summary>図の受け取り方：太陽の中心には何もないのですか？</summary>
 
-<a id="gw-faq-empty"></a>**誤解：** 太陽の中心は空っぽである。
+<a id="gw-faq-empty"></a>**受け取り方：** 太陽の中心は空っぽである。
 
 <!--UML:constraint 太陽の中心が空っぽだと読まない-->
 

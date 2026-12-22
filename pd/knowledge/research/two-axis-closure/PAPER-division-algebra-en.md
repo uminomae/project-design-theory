@@ -123,7 +123,7 @@ All of these are presented as structural similarity, not as literal identity—n
 
 ## 6. Discussion — The Adjudication of Readings and the Level of the Claims
 
-<!--SOURCE: READER §7（実証との突き合わせ: 何が外れ何が残ったか）・§8（よくある誤解）。
+<!--SOURCE: READER §7（実証との突き合わせ: 何が外れ何が残ったか）・§8（予想される受け取り方）。
 読みごとに established/interpretive/speculative を明示。採用＝設計原理としての3・7（構造だけで掛け算と割り算を保つ）、
 見送り＝「3と7しかない」「8人では成立しない」等の強い読み。反証条件の明文化。-->
 This section confronts the readings presented in §4 and §5 with the evidence and adjudicates how far one may claim. The adjudication is by a three-layer inspection standard. **Theorems** (the parts with proofs: the classification theorems, the properties of the Fano plane) are hard. The **assumptions of correspondence** (the mapping onto reality: person = imaginary direction, value = division) remain assumptions. And a correspondence in which the mathematical structure does no work on the reality side degenerates into **numerology**—mere ornament in which numbers merely match. The following adjudications are by this standard. The state of a reading is recorded with the vocabulary of this program's adjudication ledger (RR-010)—adopted / direction fixed / candidate reading / under exploration / set aside. The presentation of candidates is by the language model (Fable 5); the adjudication of adoption is by the conviction of the proposer (pjdhiro), matched against his experience (the felt sense of fit).

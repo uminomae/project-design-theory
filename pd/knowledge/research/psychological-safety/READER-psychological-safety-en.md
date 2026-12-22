@@ -51,7 +51,7 @@ On that basis, pjdhiro sees a state of high psychological safety as follows.
 <strong>pjdhiro's view (translated by Claude):</strong> I think a mature state of defense is what we call high psychological safety.
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-They are connected with anxiety. The link to shame comes from pjdhiro's first impression on hearing the words; the word in Edmondson's (1999) definition is not shame but embarrass. Cook-Greuter writes that what becomes the main fear, and how people protect themselves, differ by <a href="#what-looks-threatening-changes-with-the-stage-of-development">stage of development</a>. pjdhiro sees a state without psychological safety as a state of <a href="#the-mind-has-ways-of-protecting-itself">defense against anxiety</a>, and places shame anxiety as one of the anxieties within it. On that basis, pjdhiro sees a state of <a href="#defenses-differ-in-maturity">mature defense</a> as what we call high psychological safety. Not being embarrassed for speaking up is part of the content of Edmondson's (1999) definition (<a href="#how-has-the-literature-on-psychological-safety-written-about-anxiety-and-embarrassment">How has the literature on psychological safety written about anxiety and embarrassment?</a>). pjdhiro also sees that the reassurance and safety sought in a spirit of self-protection or opportunism can include a state like dependence produced by psychological defense mechanisms. Perhaps workplace measures so often miss the mark because of these differences in how the term is received: for example, taking it to mean that you are safe as long as you are not punished, that it can be created by declaring "Please say anything," or that it is about one's own reassurance and safety. We look at these one by one in the chapter <a href="#common-misunderstandings">Common misunderstandings</a>. The shape of measures and rules also tends to change with the stage of the people who push them; at the Conformist and Expert stages they can be read as tending to take the shape of a single "right answer" (<a href="#the-stage-of-those-who-push-the-measures">The stage of those who push the measures</a>).
+They are connected with anxiety. The link to shame comes from pjdhiro's first impression on hearing the words; the word in Edmondson's (1999) definition is not shame but embarrass. Cook-Greuter writes that what becomes the main fear, and how people protect themselves, differ by <a href="#what-looks-threatening-changes-with-the-stage-of-development">stage of development</a>. pjdhiro sees a state without psychological safety as a state of <a href="#the-mind-has-ways-of-protecting-itself">defense against anxiety</a>, and places shame anxiety as one of the anxieties within it. On that basis, pjdhiro sees a state of <a href="#defenses-differ-in-maturity">mature defense</a> as what we call high psychological safety. Not being embarrassed for speaking up is part of the content of Edmondson's (1999) definition (<a href="#how-has-the-literature-on-psychological-safety-written-about-anxiety-and-embarrassment">How has the literature on psychological safety written about anxiety and embarrassment?</a>). pjdhiro also sees that the reassurance and safety sought in a spirit of self-protection or opportunism can include a state like dependence produced by psychological defense mechanisms. Perhaps workplace measures so often miss the mark because of these differences in how the term is received: for example, taking it to mean that you are safe as long as you are not punished, that it can be created by declaring "Please say anything," or that it is about one's own reassurance and safety. We look at these one by one in the chapter <a href="#shifts-in-how-it-is-received">Shifts in how it is received</a>. The shape of measures and rules also tends to change with the stage of the people who push them; at the Conformist and Expert stages they can be read as tending to take the shape of a single "right answer" (<a href="#the-stage-of-those-who-push-the-measures">The stage of those who push the measures</a>).
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">Structure</span>
@@ -59,7 +59,7 @@ They are connected with anxiety. The link to shame comes from pjdhiro's first im
 <li><b>Part 1 Seeing it through stages of development</b>: We widen the opening table and look at how the main fears and defenses differ by stage.</li>
 <li><b>Part 2 Seeing it as defense against anxiety</b>: We trace the history of the term in order of years, and look at a state without psychological safety as the movement of protecting the mind from anxiety. Shame anxiety, which pjdhiro placed from their first impression of the words, is one of the anxieties within it, and we keep it apart from the word the literature uses (embarrassment). We also see that defenses differ in maturity.</li>
 <li><b>Part 3 To understand the two viewpoints</b>: We look at the difference between the absence of threat and the presence of cues of safety, and at the difference from trust.</li>
-<li><b>Part 4 Why measures miss the mark</b>: We look at why workplace measures tend to miss the mark, one misunderstanding of the term at a time.</li>
+<li><b>Part 4 Why measures miss the mark</b>: We look at why workplace measures tend to miss the mark, one shift in how the term is received at a time.</li>
 <li><b>So what should we do?</b>: At the end of Part 4, we place a view of where to head.</li>
 <li><b>Open questions</b>: We list the questions that have not yet been answered.</li>
 </ul>
@@ -261,7 +261,7 @@ The definition is not an individual's feeling but a belief shared by the team. T
 
 The paper sets up and tests the hypothesis that team psychological safety promotes learning behavior. The examples of learning behavior it gives are seeking feedback, sharing information, asking for help, talking about errors, and experimenting.
 
-How this confidence tends to be received in a shrunken form in the workplace is looked at in <a href="#common-misunderstandings">Common misunderstandings</a> in Part 4.
+How this confidence may be received in a shrunken form in the workplace is looked at in <a href="#shifts-in-how-it-is-received">Shifts in how it is received</a> in Part 4.
 
 Sources: [Edmondson (1999)](https://doi.org/10.2307/2666999) *Administrative Science Quarterly* 44(2):350–383 (checked in the text. Examples of learning behavior and the risks p.351; definition, confidence, trust and root p.354; hypothesis p.355; discussion p.375) / [Schein (1995)](https://hdl.handle.net/1721.1/2581) *Organizational and managerial culture as a facilitator or inhibitor of organizational transformation*. MIT Sloan Working Paper 3831 (checked in the text. The two anxieties pp.4–5; defenses and daily information p.6; psychological safety pp.6–7)
 
@@ -355,7 +355,7 @@ We arrange five pairs into the side concerned with threat and the side of cues o
 
 </div>
 
-The "biological" in the question quoted in the section on physical safety in the chapter on common misunderstandings can be read, following the word "lower-order needs" that comes after it, as placed on the side of Maslow's safety needs; it can also be read, as in Porges's framework, as a state of the body's autonomic nervous system. The two are different ways of cutting. In Porges's framework, feeling safe is itself written of as a state of the body.
+The "biological" in the question quoted in the section on physical safety in the chapter on shifts in how it is received can be read, following the word "lower-order needs" that comes after it, as placed on the side of Maslow's safety needs; it can also be read, as in Porges's framework, as a state of the body's autonomic nervous system. The two are different ways of cutting. In Porges's framework, feeling safe is itself written of as a state of the body.
 
 ### Where does the word reptile appear?
 
@@ -403,13 +403,13 @@ Sources: [Edmondson (2002)](https://www.hbs.edu/ris/Publication%20Files/02-062_0
 
 In Part 3 we looked at the views needed to understand the two viewpoints.
 
-In Part 4 we look at why workplace measures tend to miss the mark, one misunderstanding of the term at a time.
+In Part 4 we look at why workplace measures tend to miss the mark, one shift in how the term is received at a time.
 
 <!--/TURN-->
 
 <!--PART:Part 4|Why measures miss the mark-->
 
-## Common misunderstandings
+## Shifts in how it is received
 
 <!--OPEN-->
 
@@ -525,7 +525,7 @@ Sources: [Edmondson (1999)](https://doi.org/10.2307/2666999) p.354 / [Edmondson 
 
 <!--OPEN-->
 
-So far we have looked at why measures tend to miss the mark, one misunderstanding at a time. At the end of Part 1, we inferred that depending on the stage of those who push them, measures may tend to take the shape of a single "right answer." Then what should we do?
+So far we have looked at why measures tend to miss the mark, one shift in how it is received at a time. At the end of Part 1, we inferred that depending on the stage of those who push them, measures may tend to take the shape of a single "right answer." Then what should we do?
 
 <strong>pjdhiro's view (translated by Claude):</strong> One solution is to have the higher-order perspective of the stages of development through metacognition, and I thought that's why mindfulness and meditation have become popular. My aim is less relaxation or concentration than something like growth or purification at a more basic level.
 

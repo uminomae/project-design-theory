@@ -140,7 +140,7 @@
       "example": ["design", "kousou"]
     },
     {
-      "id": "misreadings", "order": 19, "section": "body", "ja": "よくある誤解・では、どうすればよいのか", "required": "when",
+      "id": "misreadings", "order": 19, "section": "body", "ja": "受け取り方のずれ・では、どうすればよいのか", "required": "when",
       "when": "誤解が要点の一行に収まらないとき",
       "purpose": "誤解を、なぜそう受け取られるかと一緒に一つずつ見て、そのあとの扱い方を書く",
       "detect": {"heading": ["誤解", "取り違え", "受け取り方", "どうすれば"], "summary": ["誤解"]},
