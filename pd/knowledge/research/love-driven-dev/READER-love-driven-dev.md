@@ -953,46 +953,24 @@ pjdhiro は、重力、海と波と渦、粒でできた場、臍の緒、ワー
 
 <!--OPEN-->
 
-Love と呼びたいものと同じものを、ほかの人がすでに論じていたとしたら、それはどう書かれているのでしょうか。
+<a id="ldd-agapasm"></a>Love と呼びたいものと同じものを、ほかの人がすでに論じていたとしたら、それはどう書かれているのでしょうか。
 
-<a id="ldd-agapasm"></a>パースは、1893 年の論文「進化的な愛（Evolutionary Love）」で、進化の様式を三つに分けました。偶然の変異による進化、機械的な必然による進化、そして、創造的な愛による進化（agapasm・アガパズム）です。パースは前の二つを、アガパズムの退化した形と位置づけ、愛の運動は円く、同じ一つの衝動で、作ったものを独立へ押し出し、調和へ引き寄せる、と書いています。
+パースは、1893 年の論文「進化的な愛（Evolutionary Love）」で、進化を進めるはたらきの一つを、創造的な愛（agapasm・アガパズム）と呼びました。力んでも育たないこと、形になる前から引き寄せられること、対立するものも一面として抱くことは、Love と呼びたいものに近く見えます。善い行き先を持つか、宇宙論として論じるかは違います。この並べ方は Claude の読みです。
 
-その論の紹介を検索で見て、pjdhiro は次のように見ています。
+この章の本文は、別のページに分けました。
 
-<strong>pjdhiro の見方：</strong>やはり、ネットで検索して出てくるアガパズムの紹介を見ると、駆動源と開発を表していますよね。私が車輪の再発明をしているかのようです。
-
-論の上で似ているところと違うところを並べると、次のようになります。
-
-- 近い：意図や努力だけでは育たない。パースは、直接の努力ではほとんど何もできず、考えは来る用意ができる前に力んでも出てこない、と書きます。そのうえで、心の深いはたらきが合図をしたら努力する、と努力の側も捨てていません。pjdhiro は、開発を、気づいていない私と周りの環境によって開発されていく現象と見て、主体は私だ、と添えています（[開発とは、何を指すか](#ldd-development)）。
-- 近い：形になる前から引き寄せられる。パースは、考えに、持つ前から引き寄せられる、と書きます。pjdhiro は、Love の場の歪みに引き寄せられるように漂っているのが宇宙や私たちだ、という仮説を置いています（[Love を重力に重ねると、何が見えてくるのか](#ldd-well)）。
-- 近い：対立するものも、一面として抱く。パースの愛は、憎しみを反対物に持ちません。pjdhiro は、権力欲や支配欲のようなものも Love の一面だと予想しています（[Love と呼びたいものは、何でないか](ldd-love.html#ldd-love-not)）。
-- 違う：善い行き先を持つか。パースの愛は、憎むべきものを愛らしいものにする向きを持ちます。pjdhiro は「善悪、合理性は無いのではないか？」と問うています（[Love と呼びたいもの：保持論点](ldd-love.html#ldd-love-good-evil)）。
-- 違う：宇宙論として論じるか。パースは、愛を宇宙で働く進化の様式として論じます。この読み物は、pjdhiro の体験から出発し、物理や理論とは、構造が似ているかどうかを見ています。
-
-パースの原文の鍵の文と、この並べ方の詳しいところは、独立ページ「[パースの創造的な愛と、アブダクション](peirce-love-abduction.html#pa-similar)」に置いています。
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="peirce-love-abduction.html#pa-similar">
+<img class="reader-linkcard__thumb" src="../assets/ogp/peirce-love-abduction.png" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">パースの創造的な愛と、アブダクション：パースと、似ているのではないか</span><span class="reader-linkcard__sub">近いところと違うところの表、原文の鍵の文、原典を読む順。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html#pa-similar</span></span>
+</a>
+</div>
 
 <details><summary>出典</summary>
 
 <!--REF:哲学-->
 
 C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200。進化の三つの様式（tychasm・anancasm・agapasm）と、前の二つを agapasm の退化した形とする文、愛の運動は円いという文を、[The Monist 第 3 巻第 2 号の原誌（Internet Archive）](https://archive.org/details/sim_monist_1893-01_3_2)と、再録の [Cohen 編『Chance, Love, and Logic』（1923・パブリックドメイン）](https://archive.org/details/chanceloveandlog00peiruoft)で本文と照らしました。直接の努力・持つ前の引き寄せ・憎しみを反対物に持たない愛の箇所と頁は、独立ページ「[パースの創造的な愛と、アブダクション](peirce-love-abduction.html#pa-love)」に置いています。全文の日本語訳を原文と並べたページは「[パース「進化的な愛」を、日本語で読む](../translations/peirce-evolutionary-love-ja.html)」です（訳は Claude によるもので、人の校閲はまだです）。
-
-</details>
-
-<details><summary>読書ガイド：パースの「進化的な愛」を、原典で読むなら</summary>
-
-この章で触れたパースの論文を、自分で読むときの置き場を並べました。どこから読むかは Claude の案です。
-
-<div class="tablefit">
-
-| 読むもの | どこから | 無料で読める写し | 日本語で読む |
-|---|---|---|---|
-| パース「進化的な愛」（1893） | 第 1 節（愛の運動は円い・憎むべきものを愛らしくする）と、三つの様式を定める段 | [The Monist 第 3 巻第 2 号の原誌（Internet Archive）](https://archive.org/details/sim_monist_1893-01_3_2)・[Wikisource](https://en.wikisource.org/wiki/Evolutionary_Love)・[Cohen 編『Chance, Love, and Logic』（Internet Archive）](https://archive.org/details/chanceloveandlog00peiruoft)（英語） | [パース「進化的な愛」を、日本語で読む](../translations/peirce-evolutionary-love-ja.html)（全文の対訳。訳は Claude で、人の校閲はまだ） |
-| パース「心の法則」（1892） | 「進化的な愛」が、考えを小さな人格と呼ぶ根拠として指す前の論文 | 対訳ページから原誌の走査へ | [パース「心の法則」を、日本語で読む](../translations/peirce-law-of-mind-ja.html)（全文の対訳。訳は Claude で、人の校閲はまだ） |
-
-</div>
-
-日本語の論文と訳書、ほかの論文を読む順は、独立ページ「[パースの創造的な愛と、アブダクション](peirce-love-abduction.html#pa-reading)」の巻末に並べています。
 
 </details>
 
@@ -1614,7 +1592,7 @@ Love駆動開発は、手順の形をとりません。pjdhiro は、Love駆動�
 |---|---|---|
 | 経営学の考え方（[経営学は、何を駆動源と見てきたか](#ldd-management)・[Love駆動開発の定義：なぜ、Love駆動開発という語が切り出されたのか](ldd-concept.html#ldd-what)） | どの考え方も、効く状況では正解と見ている | 目標や意欲や構想が、なぜ発生するのかを、もう一段探している |
 | フロイトの、アインシュタインへの返事（[Love と呼びたいものは、何でないか](ldd-love.html#ldd-love-not)） | 特定の相手を自分のものにしようとする愛の欲動は、支配しようとする欲動を混ぜて借りる、と書いている | フロイトは、二つを別の欲動として書いている。pjdhiro は、権力欲や支配欲のようなものも Love の一面だと予想している |
-| パースの「進化的な愛」（[同じものを、ほかの人はどう書いていたのか](#ldd-agapasm)） | 意図や努力だけでは育たない。形になる前から引き寄せられる。対立するものも、一面として抱く | パースの愛は、善い行き先を持つ。pjdhiro は「善悪、合理性は無いのではないか？」と問うている。パースは宇宙論として論じ、この読み物は pjdhiro の体験から出発する |
+| パースの「進化的な愛」（[パースの創造的な愛と、アブダクション：パースと、似ているのではないか](peirce-love-abduction.html#pa-similar)） | 意図や努力だけでは育たない。形になる前から引き寄せられる。対立するものも、一面として抱く | パースの愛は、善い行き先を持つ。pjdhiro は「善悪、合理性は無いのではないか？」と問うている。パースは宇宙論として論じ、この読み物は pjdhiro の体験から出発する |
 | ウィルバーの統合理論（[Love駆動開発の定義：Love駆動開発は、やり方の名前なのか](ldd-concept.html#ldd-wilber)の畳み） | 気づく前に、前の瞬間が与えられている。一人と集まりの内と外が、同時に展開する | ウィルバーは、Eros と Agape を二つの名で分け、Eros に向きを持たせる。pjdhiro は、その両方を、曖昧なまま Love と呼びたいものとして扱っている |
 | 哲学の四つの流れ（[哲学の視点で見る](#ldd-philosophy)） | 章の中で、流れごとに、近く見えるところと違って見えるところを並べている | （章の中） |
 | ティール組織の議論（[この見方は、何の役に立ち、どんな場面で役立つか](ldd-input.html#ldd-use)） | どの段階にも、よく合う状況がある、と見る | まだ並べていない |
