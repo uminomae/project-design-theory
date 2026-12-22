@@ -12,9 +12,9 @@
 <p class="fig-title"><b>エフェクチュエーションの操作の図</b> <a class="info-i" href="#fig-psyche-effectuation-uml-props" aria-label="エフェクチュエーションの操作の図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-psyche-effectuation-uml" data-zoom data-zoom-title="エフェクチュエーションの操作の図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1200" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="エフェクチュエーションのクラス図。操作は6つ：なぜ、それをやるのか・手中の鳥・許容できる損失・クレイジーキルト・レモネード・飛行機のパイロット。右に、操作が頼るやり方のページ 13 枚を «use» の点線で、左に、考え方のページ 27 枚を関連の線で結ぶ。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1240" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="エフェクチュエーションのクラス図。操作は6つ：なぜ、それをやるのか・手中の鳥・許容できる損失・クレイジーキルト・レモネード・飛行機のパイロット。右に、操作が頼るやり方のページ 13 枚を «use» の点線で、左に、考え方のページ 27 枚を関連の線で結ぶ。">
 <rect width="100%" height="100%" fill="#ffffff"/>
-<text x="180" y="40" font-size="17" text-anchor="middle" fill="#64748b">関連（考え方を書いたページ）27 枚</text>
+<text x="180" y="40" font-size="17" text-anchor="middle" fill="#64748b">関連（考え方を書いたページ）28 枚</text>
 <text x="1320" y="40" font-size="17" text-anchor="middle" fill="#64748b">«use»（やり方を書いたページ）13 枚</text>
 <rect x="30" y="80" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="40" y="103" font-size="15" fill="#0f172a">心理的防衛機制とは</text>
@@ -45,31 +45,33 @@
 <rect x="30" y="600" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="40" y="623" font-size="15" fill="#0f172a">知への信頼とは</text>
 <rect x="30" y="640" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="663" font-size="15" fill="#0f172a">リーダーシップとは</text>
+<text x="40" y="663" font-size="15" fill="#0f172a">鍛える・修行する</text>
 <rect x="30" y="680" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="703" font-size="15" fill="#0f172a">駆動源とは</text>
+<text x="40" y="703" font-size="15" fill="#0f172a">リーダーシップとは</text>
 <rect x="30" y="720" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="743" font-size="15" fill="#0f172a">Love駆動開発と呼びたいもの β</text>
+<text x="40" y="743" font-size="15" fill="#0f172a">駆動源とは</text>
 <rect x="30" y="760" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="783" font-size="15" fill="#0f172a">メタ認知とは</text>
+<text x="40" y="783" font-size="15" fill="#0f172a">Love駆動開発と呼びたいもの β</text>
 <rect x="30" y="800" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="823" font-size="15" fill="#0f172a">計画とは</text>
+<text x="40" y="823" font-size="15" fill="#0f172a">メタ認知とは</text>
 <rect x="30" y="840" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="863" font-size="15" fill="#0f172a">プロジェクトマネジメントとは</text>
+<text x="40" y="863" font-size="15" fill="#0f172a">計画とは</text>
 <rect x="30" y="880" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="903" font-size="15" fill="#0f172a">心理的安全性とは</text>
+<text x="40" y="903" font-size="15" fill="#0f172a">プロジェクトマネジメントとは</text>
 <rect x="30" y="920" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="943" font-size="15" fill="#0f172a">自他境界とは</text>
+<text x="40" y="943" font-size="15" fill="#0f172a">心理的安全性とは</text>
 <rect x="30" y="960" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="983" font-size="15" fill="#0f172a">プロジェクトの現状を、どう分析するか</text>
+<text x="40" y="983" font-size="15" fill="#0f172a">自他境界とは</text>
 <rect x="30" y="1000" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="1023" font-size="15" fill="#0f172a">ソフトスキル・非認知能力とは</text>
+<text x="40" y="1023" font-size="15" fill="#0f172a">プロジェクトの現状を、どう分析するか</text>
 <rect x="30" y="1040" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="1063" font-size="15" fill="#0f172a">プロジェクトデザイン論の入口 — 概論</text>
+<text x="40" y="1063" font-size="15" fill="#0f172a">ソフトスキル・非認知能力とは</text>
 <rect x="30" y="1080" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="1103" font-size="15" fill="#0f172a">考える構えとは</text>
+<text x="40" y="1103" font-size="15" fill="#0f172a">プロジェクトデザイン論の入口 — 概論</text>
 <rect x="30" y="1120" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="1143" font-size="15" fill="#0f172a">信頼とは</text>
+<text x="40" y="1143" font-size="15" fill="#0f172a">考える構えとは</text>
+<rect x="30" y="1160" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1183" font-size="15" fill="#0f172a">信頼とは</text>
 <rect x="1170" y="80" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="1180" y="103" font-size="15" fill="#0f172a">心の現状分析手法</text>
 <rect x="1170" y="120" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
@@ -96,75 +98,76 @@
 <text x="1180" y="543" font-size="15" fill="#0f172a">仮説思考とは</text>
 <rect x="1170" y="560" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="1180" y="583" font-size="15" fill="#0f172a">ものの見方の広さスクリーナー</text>
-<path d="M570,534.0 C430,534.0 470,537.0 330,537.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,534.0 C430,534.0 470,577.0 330,577.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,534.0 C430,534.0 470,697.0 330,697.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,534.0 C430,534.0 470,737.0 330,737.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M930,534.0 C1070,534.0 1030,337.0 1160,337.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,332.0 L1170,337.0 L1156,342.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M570,578.0 C430,578.0 470,337.0 330,337.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,578.0 C430,578.0 470,97.0 330,97.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,578.0 C430,578.0 470,457.0 330,457.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,578.0 C430,578.0 470,617.0 330,617.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,578.0 C430,578.0 470,777.0 330,777.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,578.0 C430,578.0 470,297.0 330,297.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,578.0 C430,578.0 470,1017.0 330,1017.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,578.0 C430,578.0 470,1097.0 330,1097.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M930,578.0 C1070,578.0 1030,457.0 1160,457.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,452.0 L1170,457.0 L1156,462.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,578.0 C1070,578.0 1030,137.0 1160,137.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,132.0 L1170,137.0 L1156,142.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,578.0 C1070,578.0 1030,577.0 1160,577.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,572.0 L1170,577.0 L1156,582.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M570,622.0 C430,622.0 470,137.0 330,137.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,622.0 C430,622.0 470,97.0 330,97.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,622.0 C430,622.0 470,177.0 330,177.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,622.0 C430,622.0 470,217.0 330,217.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,622.0 C430,622.0 470,257.0 330,257.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,622.0 C430,622.0 470,297.0 330,297.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M930,622.0 C1070,622.0 1030,257.0 1160,257.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,252.0 L1170,257.0 L1156,262.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,622.0 C1070,622.0 1030,137.0 1160,137.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,132.0 L1170,137.0 L1156,142.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,622.0 C1070,622.0 1030,497.0 1160,497.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,492.0 L1170,497.0 L1156,502.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,622.0 C1070,622.0 1030,217.0 1160,217.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,212.0 L1170,217.0 L1156,222.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,622.0 C1070,622.0 1030,97.0 1160,97.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,92.0 L1170,97.0 L1156,102.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M570,666.0 C430,666.0 470,417.0 330,417.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,666.0 C430,666.0 470,497.0 330,497.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,666.0 C430,666.0 470,657.0 330,657.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,666.0 C430,666.0 470,897.0 330,897.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,666.0 C430,666.0 470,937.0 330,937.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,666.0 C430,666.0 470,1137.0 330,1137.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M930,666.0 C1070,666.0 1030,177.0 1160,177.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,172.0 L1170,177.0 L1156,182.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,666.0 C1070,666.0 1030,217.0 1160,217.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,212.0 L1170,217.0 L1156,222.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,666.0 C1070,666.0 1030,97.0 1160,97.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,92.0 L1170,97.0 L1156,102.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,666.0 C1070,666.0 1030,417.0 1160,417.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,412.0 L1170,417.0 L1156,422.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M570,710.0 C430,710.0 470,137.0 330,137.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,710.0 C430,710.0 470,97.0 330,97.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,710.0 C430,710.0 470,177.0 330,177.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,710.0 C430,710.0 470,217.0 330,217.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,710.0 C430,710.0 470,257.0 330,257.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M930,710.0 C1070,710.0 1030,257.0 1160,257.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,252.0 L1170,257.0 L1156,262.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,710.0 C1070,710.0 1030,137.0 1160,137.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,132.0 L1170,137.0 L1156,142.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,710.0 C1070,710.0 1030,537.0 1160,537.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,532.0 L1170,537.0 L1156,542.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,710.0 C1070,710.0 1030,177.0 1160,177.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,172.0 L1170,177.0 L1156,182.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,710.0 C1070,710.0 1030,297.0 1160,297.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,292.0 L1170,297.0 L1156,302.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,710.0 C1070,710.0 1030,97.0 1160,97.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,92.0 L1170,97.0 L1156,102.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,710.0 C1070,710.0 1030,337.0 1160,337.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,332.0 L1170,337.0 L1156,342.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,710.0 C1070,710.0 1030,377.0 1160,377.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,372.0 L1170,377.0 L1156,382.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,710.0 C1070,710.0 1030,417.0 1160,417.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,412.0 L1170,417.0 L1156,422.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M570,754.0 C430,754.0 470,377.0 330,377.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,754.0 C430,754.0 470,817.0 330,817.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,754.0 C430,754.0 470,857.0 330,857.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,754.0 C430,754.0 470,977.0 330,977.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,754.0 C430,754.0 470,1057.0 330,1057.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M930,754.0 C1070,754.0 1030,177.0 1160,177.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,172.0 L1170,177.0 L1156,182.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,754.0 C1070,754.0 1030,297.0 1160,297.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,292.0 L1170,297.0 L1156,302.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,754.0 C1070,754.0 1030,217.0 1160,217.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,212.0 L1170,217.0 L1156,222.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,754.0 C1070,754.0 1030,97.0 1160,97.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,92.0 L1170,97.0 L1156,102.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,754.0 C1070,754.0 1030,377.0 1160,377.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,372.0 L1170,377.0 L1156,382.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<rect x="570" y="458.0" width="360" height="324" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="750.0" y="494.0" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">エフェクチュエーション</text><line x1="570" y1="510.0" x2="930" y2="510.0" stroke="#334155" stroke-width="2"/>
-<text x="586" y="540.0" font-size="19" fill="#0f172a">なぜ、それをやるのか()  <tspan fill="#94a3b8" font-size="15">問い 3</tspan></text>
-<text x="586" y="584.0" font-size="19" fill="#0f172a">手中の鳥()  <tspan fill="#94a3b8" font-size="15">問い 5</tspan></text>
-<text x="586" y="628.0" font-size="19" fill="#0f172a">許容できる損失()  <tspan fill="#94a3b8" font-size="15">問い 5</tspan></text>
-<text x="586" y="672.0" font-size="19" fill="#0f172a">クレイジーキルト()  <tspan fill="#94a3b8" font-size="15">問い 5</tspan></text>
-<text x="586" y="716.0" font-size="19" fill="#0f172a">レモネード()  <tspan fill="#94a3b8" font-size="15">問い 4</tspan></text>
-<text x="586" y="760.0" font-size="19" fill="#0f172a">飛行機のパイロット()  <tspan fill="#94a3b8" font-size="15">問い 5</tspan></text>
+<path d="M570,554.0 C430,554.0 470,537.0 330,537.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,554.0 C430,554.0 470,577.0 330,577.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,554.0 C430,554.0 470,657.0 330,657.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,554.0 C430,554.0 470,737.0 330,737.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,554.0 C430,554.0 470,777.0 330,777.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M930,554.0 C1070,554.0 1030,337.0 1160,337.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,332.0 L1170,337.0 L1156,342.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M570,598.0 C430,598.0 470,337.0 330,337.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,598.0 C430,598.0 470,97.0 330,97.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,598.0 C430,598.0 470,457.0 330,457.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,598.0 C430,598.0 470,617.0 330,617.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,598.0 C430,598.0 470,817.0 330,817.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,598.0 C430,598.0 470,297.0 330,297.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,598.0 C430,598.0 470,1057.0 330,1057.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,598.0 C430,598.0 470,1137.0 330,1137.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M930,598.0 C1070,598.0 1030,457.0 1160,457.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,452.0 L1170,457.0 L1156,462.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M930,598.0 C1070,598.0 1030,137.0 1160,137.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,132.0 L1170,137.0 L1156,142.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M930,598.0 C1070,598.0 1030,577.0 1160,577.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,572.0 L1170,577.0 L1156,582.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M570,642.0 C430,642.0 470,137.0 330,137.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,642.0 C430,642.0 470,97.0 330,97.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,642.0 C430,642.0 470,177.0 330,177.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,642.0 C430,642.0 470,217.0 330,217.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,642.0 C430,642.0 470,257.0 330,257.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,642.0 C430,642.0 470,297.0 330,297.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M930,642.0 C1070,642.0 1030,257.0 1160,257.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,252.0 L1170,257.0 L1156,262.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M930,642.0 C1070,642.0 1030,137.0 1160,137.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,132.0 L1170,137.0 L1156,142.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M930,642.0 C1070,642.0 1030,497.0 1160,497.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,492.0 L1170,497.0 L1156,502.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M930,642.0 C1070,642.0 1030,217.0 1160,217.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,212.0 L1170,217.0 L1156,222.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M930,642.0 C1070,642.0 1030,97.0 1160,97.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,92.0 L1170,97.0 L1156,102.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M570,686.0 C430,686.0 470,417.0 330,417.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,686.0 C430,686.0 470,497.0 330,497.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,686.0 C430,686.0 470,697.0 330,697.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,686.0 C430,686.0 470,937.0 330,937.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,686.0 C430,686.0 470,977.0 330,977.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,686.0 C430,686.0 470,1177.0 330,1177.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M930,686.0 C1070,686.0 1030,177.0 1160,177.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,172.0 L1170,177.0 L1156,182.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M930,686.0 C1070,686.0 1030,217.0 1160,217.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,212.0 L1170,217.0 L1156,222.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M930,686.0 C1070,686.0 1030,97.0 1160,97.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,92.0 L1170,97.0 L1156,102.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M930,686.0 C1070,686.0 1030,417.0 1160,417.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,412.0 L1170,417.0 L1156,422.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M570,730.0 C430,730.0 470,137.0 330,137.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,730.0 C430,730.0 470,97.0 330,97.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,730.0 C430,730.0 470,177.0 330,177.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,730.0 C430,730.0 470,217.0 330,217.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,730.0 C430,730.0 470,257.0 330,257.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M930,730.0 C1070,730.0 1030,257.0 1160,257.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,252.0 L1170,257.0 L1156,262.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M930,730.0 C1070,730.0 1030,137.0 1160,137.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,132.0 L1170,137.0 L1156,142.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M930,730.0 C1070,730.0 1030,537.0 1160,537.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,532.0 L1170,537.0 L1156,542.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M930,730.0 C1070,730.0 1030,177.0 1160,177.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,172.0 L1170,177.0 L1156,182.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M930,730.0 C1070,730.0 1030,297.0 1160,297.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,292.0 L1170,297.0 L1156,302.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M930,730.0 C1070,730.0 1030,97.0 1160,97.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,92.0 L1170,97.0 L1156,102.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M930,730.0 C1070,730.0 1030,337.0 1160,337.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,332.0 L1170,337.0 L1156,342.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M930,730.0 C1070,730.0 1030,377.0 1160,377.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,372.0 L1170,377.0 L1156,382.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M930,730.0 C1070,730.0 1030,417.0 1160,417.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,412.0 L1170,417.0 L1156,422.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M570,774.0 C430,774.0 470,377.0 330,377.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,774.0 C430,774.0 470,857.0 330,857.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,774.0 C430,774.0 470,897.0 330,897.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,774.0 C430,774.0 470,1017.0 330,1017.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,774.0 C430,774.0 470,1097.0 330,1097.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M930,774.0 C1070,774.0 1030,177.0 1160,177.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,172.0 L1170,177.0 L1156,182.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M930,774.0 C1070,774.0 1030,297.0 1160,297.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,292.0 L1170,297.0 L1156,302.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M930,774.0 C1070,774.0 1030,217.0 1160,217.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,212.0 L1170,217.0 L1156,222.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M930,774.0 C1070,774.0 1030,97.0 1160,97.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,92.0 L1170,97.0 L1156,102.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M930,774.0 C1070,774.0 1030,377.0 1160,377.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,372.0 L1170,377.0 L1156,382.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<rect x="570" y="478.0" width="360" height="324" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750.0" y="514.0" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">エフェクチュエーション</text><line x1="570" y1="530.0" x2="930" y2="530.0" stroke="#334155" stroke-width="2"/>
+<text x="586" y="560.0" font-size="19" fill="#0f172a">なぜ、それをやるのか()  <tspan fill="#94a3b8" font-size="15">問い 3</tspan></text>
+<text x="586" y="604.0" font-size="19" fill="#0f172a">手中の鳥()  <tspan fill="#94a3b8" font-size="15">問い 5</tspan></text>
+<text x="586" y="648.0" font-size="19" fill="#0f172a">許容できる損失()  <tspan fill="#94a3b8" font-size="15">問い 5</tspan></text>
+<text x="586" y="692.0" font-size="19" fill="#0f172a">クレイジーキルト()  <tspan fill="#94a3b8" font-size="15">問い 5</tspan></text>
+<text x="586" y="736.0" font-size="19" fill="#0f172a">レモネード()  <tspan fill="#94a3b8" font-size="15">問い 4</tspan></text>
+<text x="586" y="780.0" font-size="19" fill="#0f172a">飛行機のパイロット()  <tspan fill="#94a3b8" font-size="15">問い 5</tspan></text>
 </svg>
 <figcaption>エフェクチュエーションの操作と、頼るやり方・考え方（章と表から描いた図）</figcaption>
 </figure>

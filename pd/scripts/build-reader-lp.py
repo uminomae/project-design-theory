@@ -134,6 +134,14 @@ PAGES = [
         "flow",
     ),
     (
+        # 同じ設計の §5 の順 3、やり方のページ「鍛える・修行する」（2026-12-23）。
+        # 元のページの前に作る（<!--MOVED-ANCHORS--> の表）
+        ROOT / "knowledge/research/love-driven-dev/READER-ldd-practice.md",
+        ROOT / "scripts/reader-ldd-practice-template.html",
+        ROOT / "reader/ldd-practice.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/love-driven-dev/READER-love-driven-dev.md",
         ROOT / "scripts/reader-love-driven-dev-template.html",
         ROOT / "reader/love-driven-dev.html",

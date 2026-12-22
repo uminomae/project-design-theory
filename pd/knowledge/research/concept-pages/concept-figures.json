@@ -3217,6 +3217,27 @@
       "zoom_title": "開発の言葉を確かめるときの図"
     },
     {
+      "id": "ldd-practice-uml",
+      "page": "ldd-practice",
+      "anchor": "READER-ldd-practice.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-ldd-practice.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-ldd-practice.svg",
+      "alt": "Love駆動開発の操作「どう鍛えるのか、どう修行するのか」の図。二つの側：自分の心のしくみと、その中で起きていることを知る・心の守りをゆるめ、弱さや悪さを受け容れて、感情を処理する。",
+      "caption": "操作と、頼るやり方・考え方のページ（表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_practice_marks.py（正本 md の印と表から作る）",
+      "updated": "2026-12-23",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "鍛え方と修行の仕方の図"
+    },
+    {
       "id": "ai-comprehension-debt-uml",
       "page": "ai-comprehension-debt",
       "anchor": "READER-ai-comprehension-debt.md の UML の印の近く（ページに開いて置く）",

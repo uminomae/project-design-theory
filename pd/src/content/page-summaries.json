@@ -2014,6 +2014,17 @@
     "from": "description"
    }
   },
+  "reader/ldd-practice.html": {
+   "title": "Love駆動開発：鍛える・修行する",
+   "image": "assets/ogp/love-driven-dev-dark.jpg",
+   "alt": "Love駆動開発：鍛える・修行する",
+   "overview": [
+    {
+     "text": "物事の見方や感じ方、感情や思考は、努力や我慢で達成できるものなのでしょうか。押さえ込むと、かえってとらわれることがあります。心で起きていることを知り、弱さや悪さを受け容れて、感情を処理する、pjdhiro の修行の仕方です。「Love駆動開発と呼びたいもの β」から、鍛え方と修行の仕方の章を分けたページ（工事中）。"
+    }
+   ],
+   "from": "description"
+  },
   "reader/ldd-unconscious.html": {
    "title": "Love駆動開発：無意識とは",
    "image": "assets/ogp/love-driven-dev-dark.jpg",
@@ -3106,7 +3117,7 @@
     },
     {
      "label": "今の答え",
-     "text": "語を説明するページ・原典の訳・問いを立てて探るページが多く、このサイト向けに足した型のどれにも当たらない残り（その他）は少ないです（各ページの印で数えた 254 枚のうち、語の説明の pdTerm 79 枚・原典の訳の pdTranslation 29 枚・問いの pdInquiry 24 枚、その他は concept 16 枚・task 1 枚・reference 4 枚）。 多い型は、どれも DITA の元の型から特殊化して、このサイト向けに足した十一の型の一つです（章「読み替え：DITA の型を、このサイトに当てる」）。"
+     "text": "語を説明するページ・原典の訳・問いを立てて探るページが多く、このサイト向けに足した型のどれにも当たらない残り（その他）は少ないです（各ページの印で数えた 255 枚のうち、語の説明の pdTerm 79 枚・原典の訳の pdTranslation 29 枚・問いの pdInquiry 24 枚、その他は concept 16 枚・task 1 枚・reference 4 枚）。 多い型は、どれも DITA の元の型から特殊化して、このサイト向けに足した十一の型の一つです（章「読み替え：DITA の型を、このサイトに当てる」）。"
     }
    ]
   },
