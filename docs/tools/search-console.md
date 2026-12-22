@@ -29,3 +29,5 @@ SEO を済ませたページは、main に出したあと、インデックス�
 プロパティ `https://uminomae.github.io/` に、このサイトの sitemap を四つ送ってある（2026-12-13。pjdhiro が決めた）：`project-design-theory/sitemap.xml`・`project-design-theory/cs/sitemap.xml`・`…/ks/sitemap.xml`・`…/as/sitemap.xml`。sitemap を足すのは、新しい場所が sitemap を持ったときだけ。
 
 送った直後の状態は、どれも「取得できませんでした」だった。ファイルは 200・application/xml で返り、XML として読める（pd は 184 件）。`/pjdhiro/sitemap.xml` は 2025-01-13 から同じ表示のまま。次に Search Console を開いたときに状態を見て、まだ取れていなければ報告する。
+
+2026-12-22 に見ると、送った六つ（上の四つと `/sitemap.xml`・`/pjdhiro/sitemap.xml`）とも「取得できませんでした」のままだった。六つとも 200・application/xml で返り、XML として読める。原因は分かっていない。sitemap が読まれないあいだは、検索に出すと決めたページは一枚ずつインデックス登録をリクエストし、URL 検査で登録を確かめる。
