@@ -2790,6 +2790,8 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
         return ('<script type="application/json" class="moved-anchors">'
                 + json.dumps(table, ensure_ascii=False) + "</script>")
     page = re.sub(r"(?:<p>)?<!--MOVED-ANCHORS:([^>]+?)-->(?:</p>)?", _moved, page)
+    # 出どころの印は、ひな形に置いたものも出さない（上の body_md と同じ決まり・2026-12-23）
+    page = re.sub(r"<!--出どころ:.*?-->", "", page)
     PAGE_IDS[OUT.name] = set(re.findall(r'\bid="([^"]+)"', page))
     # 書き出す前に、埋まらなかった帯の印と、リンクにならなかった Markdown のリンクを止める（scripts/page_marks.py・2026-12-18。
     # check.sh の scripts/check-html-residue.py も、公開の HTML の全部で同じものを見る）
