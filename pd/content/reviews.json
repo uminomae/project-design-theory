@@ -62,6 +62,16 @@
         "model": "ChatGPT（GPT-6.2 Sol）",
         "base": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
         "base_version": "1.007"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-22",
+        "commit": "5610b2e75915f0133127cf2340e1cf77bd28a874",
+        "version": "1.034",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "base": "a0b4b4039497406859a8ddf8a28dd6c93c3340d7",
+        "base_version": "1.033",
+        "note": "「どう定義されてきたか」の章だけ"
       }
     ],
     "anshin.html": [
@@ -1463,6 +1473,16 @@
         "model": "ChatGPT（GPT-6.2 Sol）",
         "base": "f85f986ae9d15f2a00cd0550f7cbf97f4bef71d1",
         "base_version": "1.005"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-22",
+        "commit": "5610b2e75915f0133127cf2340e1cf77bd28a874",
+        "version": "1.036",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "base": "a0b4b4039497406859a8ddf8a28dd6c93c3340d7",
+        "base_version": "1.035",
+        "note": "「どう定義されてきたか」の章だけ"
       }
     ],
     "peirce-evolutionary-love-ja.html": [
@@ -1992,6 +2012,16 @@
         "model": "ChatGPT（GPT-6.2 Sol）",
         "base": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
         "base_version": "1.008"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-22",
+        "commit": "5610b2e75915f0133127cf2340e1cf77bd28a874",
+        "version": "1.037",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "base": "a0b4b4039497406859a8ddf8a28dd6c93c3340d7",
+        "base_version": "1.036",
+        "note": "「どう定義されてきたか」の章だけ"
       }
     ],
     "susumekata.html": [
