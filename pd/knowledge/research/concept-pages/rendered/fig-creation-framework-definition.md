@@ -6,7 +6,7 @@
 - 性質（属性）：「見る語」「使う所」「持たないもの」「生むもの」
 - つながり（関連）：「創造の五段階」「心の現状分析手法」「Love駆動開発」「自我の発達段階」
 - 区別するもの：「創造的思考」
-- 制約：「枠を、先を当てる道具と読まない」「枠を、物事を五つに振り分ける箱と読まない」「何にでも当てはまることを、正しさの証と読まない」「違うスケールの五つの段を、一つの枠で混ぜて読まない」
+- 制約：「枠を、先を当てる道具と読まない」「何にでも当てはまることを、正しさの証と読まない」「違うスケールの五つの段を、一つの枠で混ぜて読まない」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -16,8 +16,8 @@
 <p class="fig-title"><b>創造の現状分析フレームワークのクラス図</b> <a class="info-i" href="#fig-creation-framework-definition-props" aria-label="創造の現状分析フレームワークのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-creation-framework-definition" data-zoom data-zoom-title="創造の現状分析フレームワークのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 732" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「創造の現状分析フレームワーク」の Class（見る語・使う所・持たないもの）があります。創造の五段階・心の現状分析手法・Love駆動開発とのつながりの線、創造的思考との区別の線、読み違えを止める四つの制約の注があります。">
-<rect width="1200" height="732" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「創造の現状分析フレームワーク」の Class（見る語・使う所・持たないもの）があります。創造の五段階・心の現状分析手法・Love駆動開発とのつながりの線、創造的思考との区別の線、読み違えを止める四つの制約の注があります。">
+<rect width="1200" height="700" fill="#ffffff"/>
 <rect x="300.0" y="110" width="600" height="326" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">創造の現状分析フレームワーク</text>
 <rect x="300.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -85,12 +85,11 @@
 </a>
 <polyline points="900.0,134 915.0,134 915.0,148 939.0,148.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M955.0,148 L939.0,156.0 L939.0,140.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="923.0" y="192" font-size="14" text-anchor="start" fill="#334155">実現</text>
-<rect x="20" y="560" width="1160" height="152" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<rect x="20" y="560" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="594" font-size="17" text-anchor="start" fill="#0f172a">{枠を、先を当てる道具と読まない}</text>
-<text x="36" y="626" font-size="17" text-anchor="start" fill="#0f172a">{枠を、物事を五つに振り分ける箱と読まない}</text>
-<text x="36" y="658" font-size="17" text-anchor="start" fill="#0f172a">{何にでも当てはまることを、正しさの証と読まない}</text>
-<text x="36" y="690" font-size="17" text-anchor="start" fill="#0f172a">{違うスケールの五つの段を、一つの枠で混ぜて読まない}</text>
-<polyline points="900.0,416 1192,416 1192,636.0 1180,636.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<text x="36" y="626" font-size="17" text-anchor="start" fill="#0f172a">{何にでも当てはまることを、正しさの証と読まない}</text>
+<text x="36" y="658" font-size="17" text-anchor="start" fill="#0f172a">{違うスケールの五つの段を、一つの枠で混ぜて読まない}</text>
+<polyline points="900.0,416 1192,416 1192,620.0 1180,620.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>創造の現状分析フレームワークを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
