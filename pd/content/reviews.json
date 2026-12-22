@@ -277,6 +277,13 @@
         "commit": "61bdbd08a74815d7d1fd8f48be3ab0472922d5d4",
         "version": "1.008",
         "model": "ChatGPT（GPT-6.2 Astra）"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-23",
+        "commit": "1edf57769734898a2c1422a2eea72c28399a7119",
+        "version": "1.015",
+        "model": "ChatGPT（GPT-6.2 Sol）"
       }
     ],
     "creation-framework.html": [
@@ -286,6 +293,13 @@
         "commit": "61bdbd08a74815d7d1fd8f48be3ab0472922d5d4",
         "version": "1.004",
         "model": "ChatGPT（GPT-6.2 Astra）"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-23",
+        "commit": "1edf57769734898a2c1422a2eea72c28399a7119",
+        "version": "1.020",
+        "model": "ChatGPT（GPT-6.2 Sol）"
       }
     ],
     "creative-thinking.html": [
