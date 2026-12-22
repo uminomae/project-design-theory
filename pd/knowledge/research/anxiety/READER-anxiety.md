@@ -293,7 +293,7 @@ pjdhiro の見方の一つめ、不安は大事な感情だ、という見方に
 
 <strong>pjdhiro の見方：</strong>不安の防衛　という側面は大事です。私はその中の恥不安という不安の視点を一つおきましたが、包括的にいうならば　不安の防衛　なんですよね。心理的安全性がないという状態は。
 
-この見方では、心理的安全性が無い状態は、湧いた不安から守りに戻っている状態です。恥不安は、その不安の一つです。エドモンドソンは、誤りを認めたり助けを求めたりすると、力が無いように見られ、体面を失う危険があるので、人はそうした行動を控えやすい、と書いています。恥をかく危険は、向き合う手前で人を守りに戻す不安の一つとして読めます（Claude の読み）。
+この見方では、心理的安全性が無い状態は、湧いた不安から守りに戻っている状態です。恥不安は、その不安の一つです。シャインは、レヴィンの理論を振り返った 1995 年の論文で、何かが間違っている、不完全だと認めると、力や自尊、ときには自分らしさまで失うのではないか、という感じを、学ぶ不安と呼びました。誤りを認めることは、面目を失うことにもなりうる、とも書いています。面目を失う危険は、向き合う手前で人を守りに戻す不安の一つとして読めます（Claude の読み）。
 
 守りに戻ることは、無くすべきことだけではありません。前の章で見たように、ヴァイラントは、守りを「未熟な」ものから「成熟した」ものまで、水準に分けて並べました。心理的安全性は、この並びのどこにあるのでしょうか。
 
@@ -349,7 +349,7 @@ pjdhiro の見方の一つめ、不安は大事な感情だ、という見方に
 
 <details><summary>出典</summary>
 
-出典：新田信也のウェブサイト「精神分析統合理論」の頁「[新しい心の分析教室：様々な精神医学（精神分析）用語（Ⅱ）](https://www.seishin-bunseki.jp/category/2015422.html)」（節「解離と防衛」。本文照合済）／同「[解離理論](https://www.seishin-bunseki.jp/category/2010409.html)」（節「解離と解離性障害に関する私の理論構成」の②「防衛と解離の対等性」。本文照合済）／[Schein (1995)](https://hdl.handle.net/1721.1/2581) *Organizational and managerial culture as a facilitator or inhibitor of organizational transformation*. MIT Sloan Working Paper 3831（本文照合済。防衛 p.6・心理的安全 pp.6–7）／[Edmondson (1999)](https://doi.org/10.2307/2666999) *Administrative Science Quarterly* 44(2):350–383（本文照合済。体面を失う危険 pp.351–352）
+出典：新田信也のウェブサイト「精神分析統合理論」の頁「[新しい心の分析教室：様々な精神医学（精神分析）用語（Ⅱ）](https://www.seishin-bunseki.jp/category/2015422.html)」（節「解離と防衛」。本文照合済）／同「[解離理論](https://www.seishin-bunseki.jp/category/2010409.html)」（節「解離と解離性障害に関する私の理論構成」の②「防衛と解離の対等性」。本文照合済）／[Schein (1995)](https://hdl.handle.net/1721.1/2581) *Organizational and managerial culture as a facilitator or inhibitor of organizational transformation*. MIT Sloan Working Paper 3831（本文照合済。防衛 p.6・心理的安全 pp.6–7）／[Schein (1995)](https://hdl.handle.net/1721.1/2576) *Kurt Lewin's change theory in the field and in the classroom: Notes toward a model of managed learning*. MIT Sloan Working Paper 3821（本文照合済。学ぶ不安の中身と面目 p.4）
 
 </details>
 

@@ -236,14 +236,14 @@ pjdhiro の見方では、防衛が守ろうとする不安の一つが、恥不
 
 チームの研究では、エドモンドソンの 1999 年の論文が、心理的安全性をチームのこととして定めました。チームが、対人関係のリスクを取っても安全な場だ、という共有された信念、と定義されています。発言した人に、気まずい思いをさせない（embarrass しない）、拒まない、罰しない、という確信で、互いの尊重と信頼から生まれる、とされています。
 
-誤りを認めたり助けを求めたりすると、力が無いように見られ、体面を失う危険があるので、人はそうした行動を控えやすい、とも書かれています。シャインが学ぶ不安として書いた、面目を失うことと重なる所です（Claude の読み）。この論文は、チームの心理的安全性が学習行動を後押しする、という仮説を立てて調べています。
+誤りを認めたり助けを求めたりすると、力が無いように見られ、体面を失う危険があるので、人はそうした行動を控えやすい、とも書かれています。シャインが学ぶ不安として書いた、面目を失うことと重なる所です（Claude の読み）。この論文は、チームの心理的安全性が学習行動を後押しする、という仮説を立てて調べています。学習行動の例は、助けを求める、誤りについて話す、試してみる、などです。
 
 この論文に、身の安全を指す語は出てきません。
 <!--UML:constraint 身の安全のことと読まない-->
 
 シャインが書いたのは、学ぶ一人の人の感じでした。こちらは、チームで共有された信念です。この確信が、現場でどう縮んで受け取られうるかは、第四部の<a href="#受け取り方のずれ">受け取り方のずれ</a>で見ます。
 
-出典：[Edmondson (1999)](https://doi.org/10.2307/2666999) *Administrative Science Quarterly* 44(2):350–383（本文で確認。体面を失う危険 p.351・定義と確信 p.354・仮説 p.355）／[Schein (1995)](https://hdl.handle.net/1721.1/2581) *Organizational and managerial culture as a facilitator or inhibitor of organizational transformation*. MIT Sloan Working Paper 3831（本文で確認。二つの不安 pp.4–5・防衛と日々の知らせ p.6・心理的安全 pp.6–7）／[Schein (1995)](https://hdl.handle.net/1721.1/2576) MIT Sloan Working Paper 3821（本文で確認。学ぶ不安の中身と面目 p.4）
+出典：[Edmondson (1999)](https://doi.org/10.2307/2666999) *Administrative Science Quarterly* 44(2):350–383（本文で確認。学習行動の例と体面を失う危険 p.351・定義と確信 p.354・仮説 p.355）／[Schein (1995)](https://hdl.handle.net/1721.1/2581) *Organizational and managerial culture as a facilitator or inhibitor of organizational transformation*. MIT Sloan Working Paper 3831（本文で確認。二つの不安 pp.4–5・防衛と日々の知らせ p.6・心理的安全 pp.6–7）／[Schein (1995)](https://hdl.handle.net/1721.1/2576) MIT Sloan Working Paper 3821（本文で確認。学ぶ不安の中身と面目 p.4）
 
 ### ブラウン（2010 年）の恥と弱さ
 

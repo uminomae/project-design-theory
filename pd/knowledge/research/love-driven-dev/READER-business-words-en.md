@@ -107,9 +107,9 @@ Words about the mind, such as psychological safety, GRIT, intrinsic motivation a
 
 | Item | Content |
 |---|---|
-| Definition | A shared belief held by members of a team that the team is safe for interpersonal risk taking. It rests on trust and respect, and points to a climate in which people are comfortable being themselves (Edmondson, 1999). Schein writes of it as a condition that lowers learning anxiety so that disconfirming information can be received (Schein, 1995) |
+| Definition | Schein writes of it as a condition that lowers learning anxiety so that disconfirming information can be received. Learning anxiety is the feeling that admitting errors may cost us our effectiveness, our self-esteem and maybe even our identity (Schein, 1995). Research on teams has also defined it as a shared belief that the team is safe for interpersonal risk taking (1999) |
 | Common misunderstandings | Getting along well; having no strictness. A system in which one is not punished. Something that can be made by declaring "please say anything" and putting systems in place. Something that is better the higher it is, in any organization |
-| Interpretation from the viewpoint of Love-Driven Development | The source encompasses both not having to fear punishment or ridicule, and being trusted and respected. In the field, only the former, which is easy to confirm with mechanisms and systems, is sometimes used. In the words of pjdhiro's question: hasn't it turned, before we knew it, into something with the nuance of caring only for lower-order needs? |
+| Interpretation from the viewpoint of Love-Driven Development | The definition in research on teams encompasses both not having to fear punishment or ridicule, and being trusted and respected. In the field, only the former, which is easy to confirm with mechanisms and systems, is sometimes used. In the words of pjdhiro's question: hasn't it turned, before we knew it, into something with the nuance of caring only for lower-order needs? |
 | Conditions under which it works | pjdhiro sees it as perhaps working in work that deals with intangible things, such as services and design |
 
 </div>
@@ -120,7 +120,7 @@ Then, if one is psychologically safe and reassured, do good things happen?
 
 The reassurance Schein wrote of was a condition for being able to receive disconfirming information. When reassurance of the same name is sought as a condition for continuing to be protected from that information, it works on the side of keeping defense up rather than letting it down (see also: [The mind has mechanisms to protect itself](love-driven-dev-en.html#ldd-defense)).
 
-To read the theory of psychological safety, you can go from [What Is Psychological Safety](psychological-safety-en.html) to the papers of Edmondson and Schein.
+To read the theory of psychological safety, you can go from [What Is Psychological Safety](psychological-safety-en.html) to the papers of Schein and others.
 
 ### GRIT
 
