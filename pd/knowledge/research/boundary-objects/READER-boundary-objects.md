@@ -14,7 +14,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>立場も目的も違う人たちが、合意の無いまま一つの事業を回せるのは、なぜでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-<p>スターとグリーズマーは、カリフォルニア大学バークレー校の脊椎動物学博物館の立ち上げ（1907〜39 年）を調べました。館長、資金を出した後援者、素人の採集家、罠師、大学の管理者は、それぞれ違うものを求めていました。それでも事業が回ったわけを、二人は、やり方をそろえることと、境界物を作ることの二つで説明しています（1989 年、p.392）。</p>
+<p>スターとグリーズマーは、カリフォルニア大学バークレー校の脊椎動物学博物館の立ち上げ（1907〜39 年）を調べました。館長、資金を出した後援者、素人の採集家、わな猟師、大学の管理者は、それぞれ違うものを求めていました。それでも事業が回ったわけを、二人は、やり方をそろえることと、境界物を作ることの二つで説明しています（1989 年、pp.392, 402）。</p>
 <p>境界物は、いくつもの立場にまたがって住み、それぞれの求める情報を満たします。使う側の事情に合わせて変わるほど柔らかく、場所をまたいで同じものと分かるほど丈夫です（p.393）。</p>
 </div>
 
@@ -28,7 +28,7 @@
 
 **スターとグリーズマー**<br>科学の仕事は、分野の違う研究者、素人と専門家、役人と夢を語る人が混ざってできている、と書いています。一方で、場所や時間をまたいで確かな情報を残すには、協働が要ります。二人は、この二つのあいだの緊張を、論文の出発点に置いています（1989 年、p.387）。
 
-調べた事例は、一つの博物館を立ち上げた起業家たちの仕事です。館長のグリネルは研究者で、後援者のアレクサンダーは財産を継いだ素人の博物学者でした。二人は、採集家、罠師、大学の管理者を味方に付けながら、研究のための博物館を作りました（pp.391–395）。
+調べた事例は、一つの博物館を立ち上げた起業家たちの仕事です。館長のグリネルは研究者で、後援者のアレクサンダーは財産を継いだ素人の博物学者でした。二人は、採集家、協力する研究者、大学の管理者を味方に付けながら、研究のための博物館を作りました（pp.391–395, 406）。
 
 この論文は科学社会学の雑誌に載りましたが、問いの形は、立場の違う人を集めて事業を回す、という経営の問いと同じ形をしています。二人自身も、事業を「起業家」の仕事として描き、立場をまたぐ管理を、事業を形づくること、外交、相手と人を選ぶこととして書いています（pp.389–390）。
 
@@ -135,7 +135,7 @@ AI エージェントとの協働に、この見方を当てる論文も出て�
 出典：
 
 - Carlile, P. R. (2004). [The Dynamics of Firm Knowledge and Competitive Advantage: A Framework and Case Example](https://warwick.ac.uk/fac/soc/wbs/conf/olkc/archive/oklc6/papers/carlile.pdf)（学会の発表原稿。本文で確認。p.15）。
-- Liu, C. (2026). [The Organizational Behavior of Agentic AI: Context, Boundaries, and Collective Intelligence in Human-Agent Workflows](https://arxiv.org/abs/2606.30986). arXiv:2606.30986（査読前。本文で確認。p.4）。
+- Liu, C. (2026). [The Organizational Behavior of Agentic AI: Collective Intelligence in Human-Agent Workflows](https://arxiv.org/abs/2606.30986). arXiv:2606.30986（題は arXiv の登録のもの。読んだ PDF（v1）の題は「The Organizational Behavior of Agentic AI: Context, Boundaries, and Collective Intelligence in Human-Agent Workflows」。査読前。本文で確認。pp.1, 4）。
 
 ## 保持論点
 

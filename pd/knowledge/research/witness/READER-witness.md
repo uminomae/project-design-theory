@@ -137,7 +137,7 @@
 
 <details><summary>出典</summary>
 
-- ヨーガ・スートラ 4.21：[GRETIL の本文](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_pataJjali-yogasUtra.txt)と、Woods の英訳（1914、[Internet Archive の文字](https://archive.org/download/yogasystemofpata00wooduoft/yogasystemofpata00wooduoft_djvu.txt)、序のスートラだけの訳 pp.xxx–xli）。
+- ヨーガ・スートラ 4.21：[GRETIL の本文](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_pataJjali-yogasUtra.txt)と、Woods の英訳（1914、[Internet Archive の文字](https://archive.org/download/yogasystemofpata00wooduoft/yogasystemofpata00wooduoft_djvu.txt)、巻頭の、注を付けないスートラだけの訳 pp.xxx–xli。4.21 は p.xli）。
 
 </details>
 
@@ -156,10 +156,10 @@
 
 <details><summary>出典</summary>
 
-- 『無我相経』（相応部 22.59）：[SuttaCentral のパーリ語](https://suttacentral.net/sn22.59/pli/ms)と [Sujato 訳](https://suttacentral.net/sn22.59/en/sujato)（10.1）。
-- アヌルッダ『アビダンマッタ・サンガハ』2.5・4.10 と注『ヴィバーヴィニー』：Vipassana Research Institute のチャッタ・サンガーヤナ版の XML（[`romn/abh07t.nrf.xml`](https://github.com/VipassanaTech/tipitaka-xml/blob/master/romn/abh07t.nrf.xml)）。訳は Claude。
+- 『無我相経』（相応部 22.59）：[SuttaCentral のパーリ語](https://suttacentral.net/sn22.59/pli/ms)と [Sujato 訳](https://suttacentral.net/sn22.59/en/sujato)（7.1–10.1）。
+- アヌルッダ『アビダンマッタ・サンガハ』4.8・4.10 と注『ヴィバーヴィニー』（第 1 章の前の、勝義の法の注）：Vipassana Research Institute のチャッタ・サンガーヤナ版の XML（[`romn/abh07t.nrf.xml`](https://github.com/VipassanaTech/tipitaka-xml/blob/master/romn/abh07t.nrf.xml)）。訳は Claude。
 - ヒューム『人間本性論』1.4.6 と付録：L. A. Selby-Bigge 編 *A Treatise of Human Nature*, Oxford: Clarendon Press, 1888, pp.252–253・633–636（[Internet Archive の走査](https://archive.org/details/atreatiseofhuman00humeuoft)）。
-- ACT：Zhang, C.-Q., Leeming, E., Smith, P., Chung, P.-K., Hagger, M. S., & Hayes, S. C. (2017). [Acceptance and Commitment Therapy for Health Behavior Change](https://doi.org/10.3389/fpsyg.2017.02350). *Frontiers in Psychology* 8, 2350（節「Self-as-Context」）。
+- ACT：Zhang, C.-Q., Leeming, E., Smith, P., Chung, P.-K., Hagger, M. S., & Hayes, S. C. (2018). [Acceptance and Commitment Therapy for Health Behavior Change: A Contextually-Driven Approach](https://doi.org/10.3389/fpsyg.2017.02350). *Frontiers in Psychology* 8, 2350（節「Self-as-Context」）。
 - オファロンの STAGES：🚧 出典は工事中（照合の記録はこのサイトのスクリーナーの調べにある。公開の文に引けるかを確かめる）。
 - ほかは前の章の出典と同じ。
 
