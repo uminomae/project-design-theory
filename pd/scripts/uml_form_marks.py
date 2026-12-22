@@ -76,6 +76,10 @@ def _msw_items():
 JSON_ITEMS = {'id="msw-body"': _msw_items}
 
 
+def unlink(cell):
+    return re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", cell)
+
+
 def interface(md):
     name = one(md, "interface")
     rest = after(md, "interface")
@@ -114,7 +118,8 @@ def interface(md):
         raise ValueError("interface の印のあとに表が無い")
     head, rows = t[0]
     # 見方の名は、行の末尾の括弧書き（「（のちの呼び名はパワー）」など）を除いて読む
-    real = [re.sub(r"（[^（）]*）$", "", r[0]).strip() for r in rows if r and r[0]]
+    # 行の名を章へのリンクにしてあれば、その文字だけを読む（2026-12-23）
+    real = [re.sub(r"（[^（）]*）$", "", unlink(r[0])).strip() for r in rows if r and r[0]]
     # 中身の章は「## （見方）では…」か、見方の名だけの章か小見出し「## （見方）」「### （見方）」（2026-12-17）
     heads = re.findall(r"^## (.+)$", md, re.M)
     subs = [h.strip() for h in re.findall(r"^#{2,3} (.+)$", md, re.M)]
@@ -123,7 +128,7 @@ def interface(md):
     missing = [r for r in real if not any(h.startswith(r + "では") for h in heads) and r not in subs]
     if missing:
         raise ValueError(f"見方 {'・'.join(missing)} の章（「## （見方）では…」か、名だけの「## （見方）」「### （見方）」）が無い")
-    return {"name": name, "ops": head[1:], "realizations": real, "tables": [[r[0] for r in b if r] for _, b in tables(md)]}
+    return {"name": name, "ops": head[1:], "realizations": real, "tables": [[unlink(r[0]) for r in b if r] for _, b in tables(md)]}
 
 
 # 確かめる場合を md の表でなく JSON の正本から組むページの印 → その JSON から名を読む関数（2026-12-17）
