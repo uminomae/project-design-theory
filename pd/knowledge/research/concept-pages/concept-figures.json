@@ -2335,6 +2335,48 @@
       "zoom_title": "Love と呼びたいもののクラス図"
     },
     {
+      "id": "development-definition",
+      "page": "development",
+      "anchor": "READER-development.md の今の答えのすぐ後",
+      "purpose": "開発を一つのクラスとして、辞書の語義・指すもの・始まりと終わりと、三つの言い方、プロジェクト・創造・Love駆動開発とのつながりで見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-development.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-development-definition.svg",
+      "alt": "「開発」をクラスとして描き、辞書の語義・始まりと終わり・指すものの三つの属性と、辞書の開発・戦略の研究・このサイトの一旦の定義の三つの言い方、プロジェクト・創造・Love駆動開発への線、一つの制約を添えた図。",
+      "caption": "開発を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-23",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "開発のクラス図"
+    },
+    {
+      "id": "ldd-development-uml",
+      "page": "ldd-development",
+      "anchor": "READER-ldd-development.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-ldd-development.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-ldd-development.svg",
+      "alt": "«interface» 開発の見方の図。操作は三つ：何が開発に入るか・意図をどう見るか・人はどこに立つか。辞書の「開発」と Love駆動開発の二つが、点線と白い三角で、この約束を満たす。",
+      "caption": "開発の見方の約束と、それを満たす二つの「開発」（表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-23",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "二つの「開発」の図"
+    },
+    {
       "id": "life-drivers-definition",
       "page": "life-drivers",
       "anchor": "READER-life-drivers.md の冒頭の「今の答え」のすぐ後（「はじめに」の PART の前）",

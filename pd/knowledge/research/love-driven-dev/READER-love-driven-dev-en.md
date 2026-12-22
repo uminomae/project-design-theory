@@ -1707,9 +1707,9 @@ pjdhiro's view of personality as the strength and tendencies of psychological de
 
 <a id="ldd-kesson-drift"></a>The sense of lack does not always head toward creating. Descriptions of personality types offer one example. Riso and Hudson, in their 1996 book on the personality classification called the Enneagram, write that the type that lives toward art and beauty (Type Four) feels that something is missing in itself, yet cannot point to what it is (p.139).
 
-At the average levels, this sense of lack begins to turn from creating toward other ways of filling it. The type keeps creating, but the work becomes sporadic, and more of the creating comes to happen only in the imagination (pp.149–150). The type also tries to fill what is lost inside by intensifying the power that beautiful things have over the feelings (pp.149–150). When cornered, the type also comes to lean on others, trying to find someone who will love it and so cross the distance between itself and others (pp.163–164).
+At the average levels, this sense of lack begins to turn from creating toward other ways of filling it. The type keeps creating, but the work becomes sporadic, and more of the creating comes to happen only in the imagination (pp.149–150). The type also tries to fill what is lost inside by intensifying the power that beautiful things have over the feelings (pp.149–150). When cornered, the type also comes to lean on others, trying to find someone who will love it and so cross the distance between itself and others (p.164).
 
-In the healthy direction, the book writes, the type realizes itself by turning toward something objective beyond feeling and imagination, and what it makes becomes objective (pp.165–167). It also writes that inspired creativity can be sustained only within the act of creating (pp.144–145).
+In the healthy direction, the book writes, the type realizes itself by turning toward something objective beyond feeling and imagination, and what it makes becomes objective (pp.166–167). It also writes that inspired creativity can be sustained only within the act of creating (pp.144–145).
 
 It can be read that the same lack may drive creating, and may also turn aside into imagination or leaning on others. The dividing line seems to lie in whether the lack is turned toward outward action or filled inside. This reading is Claude's analogy; Riso and Hudson do not write of the lack as a driving source. What kind of classification the Enneagram is is summarized in "[What is the Enneagram?](enneagram.html)" (in Japanese).
 
@@ -1719,7 +1719,7 @@ It can be read that the same lack may drive creating, and may also turn aside in
 
 <!--REF:Psychology-->
 
-Sources: Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin (chapter 6, Type Four; full text checked in the e-book; free to read through [Internet Archive's lending](https://archive.org/details/personalitytypes0000riso); pages are given by the print-page markers embedded in the e-book; pp.139, 144–145, 149–150, 163–167). Translation by Claude.
+Sources: Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin (chapter 6, Type Four; full text checked in the e-book; free to read through [Internet Archive's lending](https://archive.org/details/personalitytypes0000riso); pages are given by the print-page markers embedded in the e-book and rechecked against the Internet Archive scan of the print edition; pp.139, 144–145, 149–150, 164, 166–167). Translation by Claude.
 
 </details>
 
@@ -1731,7 +1731,7 @@ This is the place to read the book by Riso and Hudson touched on in this reader 
 
 | What to read | Where to start | Free copy |
 |---|---|---|
-| Riso and Hudson, *Personality Types*, revised edition (1996), chapter 6, Type Four | The opening of the chapter (pp.134–139), the section on Level 1 (pp.142–146), the direction of integration (pp.165–167) | [Internet Archive's lending](https://archive.org/details/personalitytypes0000riso) (English; lending) |
+| Riso and Hudson, *Personality Types*, revised edition (1996), chapter 6, Type Four | The opening of the chapter (pp.134–139), the section on Level 1 (pp.142–146), the direction of integration (pp.166–167) | [Internet Archive's lending](https://archive.org/details/personalitytypes0000riso) (English; lending) |
 
 </div>
 
@@ -2326,7 +2326,7 @@ This seems to point in the same direction as this chapter's reading that the sta
 
 <!--REF:Psychology-->
 
-Sources: Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin (chapter 6, Type Four; full text checked in the e-book; can be read free through [lending on the Internet Archive](https://archive.org/details/personalitytypes0000riso); page numbers follow the printed-edition page markers embedded in the e-book; pp.144–145, 167).
+Sources: Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin (chapter 6, Type Four; full text checked in the e-book; can be read free through [lending on the Internet Archive](https://archive.org/details/personalitytypes0000riso); page numbers follow the printed-edition page markers embedded in the e-book and were rechecked against the Internet Archive scan of the print edition; pp.144–145, 167).
 
 </details>
 

@@ -125,6 +125,20 @@ PAGES = [
         "flow",
     ),
     (
+        # 開発とは（標準ライブラリの概念ページ・2026-12-23）。Love駆動開発での見方は次の ldd-development
+        ROOT / "knowledge/research/development/READER-development.md",
+        ROOT / "scripts/reader-development-template.html",
+        ROOT / "reader/development.html",
+        "flow",
+    ),
+    (
+        # 同じ設計の §5 の順 6、開発の見方（アダプタ・2026-12-23）。元のページの前に作る（<!--MOVED-ANCHORS--> の表）
+        ROOT / "knowledge/research/love-driven-dev/READER-ldd-development.md",
+        ROOT / "scripts/reader-ldd-development-template.html",
+        ROOT / "reader/ldd-development.html",
+        "flow",
+    ),
+    (
         # Love駆動開発の読み物を目次と部品に分ける設計（PLAN-split-into-parts.md・2026-12-20）の、Love駆動開発の定義。
         # 章を 1 章ずつ移す。元のページの前に作る（<!--MOVED-ANCHORS--> の表）
         ROOT / "knowledge/research/love-driven-dev/READER-ldd-concept.md",

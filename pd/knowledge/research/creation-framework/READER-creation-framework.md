@@ -144,19 +144,21 @@
 
 <!--OPEN-->
 
-<a id="cf-range"></a>同じ五つの語を、細胞から組織まで、七つの物事に当てます。原典が五つの段で書いているわけではありません。論の記述を五つの段に当てたのは Claude です。
+<a id="cf-range"></a>同じ五つの語を、細胞から思考、組織まで、九つの物事に当てます。原典が五つの段で書いているわけではありません。論の記述を五つの段に当てたのは Claude です。
 
 <div class="tablefit cols-3 ks-stack">
 
 | 物事 | 何と何が出会うか（縁） | 何がまとまるか（渦） |
 |---|---|---|
-| 1　受精 | 精子と、卵 | 膜が融け合い、一つの細胞になる |
-| 2　般若心経 | 色と、空 | 二つが見分けられるのに、一つであるかのように言われる |
-| 3　国生み | 伊耶那岐と、伊耶那美 | 二柱が交わり、島を生む |
-| 4　場の量子論 | 電子の場と、光の場 | 電子が一つある状態 |
-| 5　ジュリア集合 | 値が遠くへ飛ばない出発点と、飛んでいく出発点 | `c` によっては、回りながら一点へ寄っていく値 |
-| 6　散逸構造 | 浮力と、それを抑える粘性・熱伝導（Rayleigh の模型） | 層が細胞に分かれた秩序 |
-| 7　チームの中間点 | 古い型と、新しい見方 | 課題を仕上げたチームの、新しい計画への合意 |
+| [1　受精](#cf-fertilization) | 精子と、卵 | 膜が融け合い、一つの細胞になる |
+| [2　般若心経](#cf-heart-sutra) | 色と、空 | 二つが見分けられるのに、一つであるかのように言われる |
+| [3　国生み](#cf-kuniumi) | 伊耶那岐と、伊耶那美 | 二柱が交わり、島を生む |
+| [4　☯︎（太極図）](#cf-taiji) | 陰と、陽 | 互いが互いの根となり、二つが見分けられるのに、一つであるかのよう |
+| [5　ヘーゲルのアウフヘーベン](#cf-hegel) | ある考えと、それと相容れない考え | どちらも終わらせつつ保つ、一つの考え |
+| [6　場の量子論](#cf-qft) | 電子の場と、光の場 | 電子が一つある状態 |
+| [7　ジュリア集合](#cf-julia) | 値が遠くへ飛ばない出発点と、飛んでいく出発点 | `c` によっては、回りながら一点へ寄っていく値 |
+| [8　散逸構造](#cf-dissipative) | 浮力と、それを抑える粘性・熱伝導（Rayleigh の模型） | 層が細胞に分かれた秩序 |
+| [9　チームの中間点](#cf-midpoint) | 古い型と、新しい見方 | 課題を仕上げたチームの、新しい計画への合意 |
 
 </div>
 
@@ -168,7 +170,7 @@
 
 手順をたどる一例は、やり方のページ「[創造の現状分析フレームワーク（やり方）](creation-framework-use.html#cfu-walk)」にあります。
 
-### <span class="toc-sec"></span>1　受精 — 精子と卵が出会い、融け合う
+### <span class="toc-sec"></span><a id="cf-fertilization"></a>1　受精 — 精子と卵が出会い、融け合う
 
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/_5OvgQW6FG4" title="動画「Fertilization」（Nucleus Medical Media・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=_5OvgQW6FG4">Fertilization</a>」（Nucleus Medical Media・YouTube）。ヒトの受精を、細胞の大きさで描いたアニメーションです。5 分 42 秒で、日本語の字幕があります</figcaption></figure>
 
@@ -183,13 +185,13 @@
 - 渦：精子と卵の膜が融け合い、卵が精子を中へ引き込みます。ここで二つの細胞が、一つの細胞（接合体）になります。その中で、精子と卵の遺伝物質は、それぞれ 23 本の染色体を持つ二つの前核になり、互いに近づきます。
 - 束：膜が融け合ったあと、卵の膜が変わり、ほかの精子が付けなくなります。透明帯も固まります。マウスでは、融け合ったあと、卵の膜から Juno が速やかに消えます。著者らは、これがふつう一つの精子とだけ融け合う仕組みだろうと見ています。
 
-流れは動画のナレーションに沿い、Izumo1 と Juno の所は、マウスの論文によります。動画と論文の記述を五つの段に当てたのは Claude で、仮です。
+流れは動画のナレーションに沿い、Izumo1 と Juno の所は、マウスの論文によります。動画と論文の記述を五つの段に当てたのは Claude です。
 
 原典：[Inoue ら（2005）](https://doi.org/10.1038/nature03362)・[Bianchi ら（2014）](https://doi.org/10.1038/nature13203)
 
 </details>
 
-### <span class="toc-sec"></span>2　般若心経 — 観自在菩薩が、深く行じるとき
+### <span class="toc-sec"></span><a id="cf-heart-sutra"></a>2　般若心経 — 観自在菩薩が、深く行じるとき
 
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/InkJE2PMX3Y?start=5" title="動画「般若心経【全国曹洞宗青年会】」（全国曹洞宗青年会・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=InkJE2PMX3Y&amp;t=5s">般若心経【全国曹洞宗青年会】</a>」（全国曹洞宗青年会の公式チャンネル・YouTube）</figcaption></figure>
 
@@ -209,7 +211,7 @@
 
 </details>
 
-### <span class="toc-sec"></span>3　国生み — 『古事記』上巻の、天地のはじめ
+### <span class="toc-sec"></span><a id="cf-kuniumi"></a>3　国生み — 『古事記』上巻の、天地のはじめ
 
 <figure class="glow-card reader-figure" data-zoom data-zoom-title="小林永濯「伊弉諾尊と伊弉冉尊」（1885 年ごろ）"><img src="../assets/img/kobayashi-izanagi-izanami.jpg" alt="雲の上に立つ二柱の神。男神が長い矛を下の海へ差し下ろし、女神がそばで見ている。下には波立つ海" width="592" height="1307" loading="lazy" style="max-width:min(100%,280px);height:auto;display:block;margin:0 auto"><figcaption>小林永濯「伊弉諾尊と伊弉冉尊」（1885 年ごろ）。天の浮橋から矛を差し下ろし、潮をかき回す場面です（<a href="https://commons.wikimedia.org/wiki/File:Kobayashi_Izanami_and_Izanagi.jpg">Wikimedia Commons</a>・パブリックドメイン）。</figcaption></figure>
 
@@ -230,9 +232,57 @@
 
 </details>
 
-<a id="cf-qft"></a>
+### <span class="toc-sec"></span><a id="cf-taiji"></a>4　☯︎（太極図） — 相反する二つが、一つであるかのよう
 
-### <span class="toc-sec"></span>4　場の量子論 — 場から電子が生まれる
+<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/ezmR9Attpyc" title="動画「The hidden meanings of yin and yang」（TED-Ed・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=ezmR9Attpyc">The hidden meanings of yin and yang</a>」（John Bellaimey・TED-Ed・YouTube）。☯︎ の図が何を表すかを説くアニメーションです。4 分 10 秒で、日本語の字幕があります</figcaption></figure>
+
+- 枠：一つの太極から、陰と陽が分かれ、万物が生まれるまで。『太極図説』（周敦頤・北宋）の、初めの段です。
+- 至らない形：この段には書かれていません。
+
+<details><summary>五つの語に当てると — 場・波・縁・渦・束</summary>
+
+- 場：「自無極而為太極」。陰と陽に分かれる前の、太極です。
+- 波：「太極動而生陽，動極而靜，靜而生陰」。太極が動いて陽を生み、動きが極まって静まり、静まって陰を生みます。
+- 縁：「分陰分陽，兩儀立焉」。陰と陽に分かれ、二つが向かい合って立ちます。
+- 渦：「一動一靜，互為其根」。動と静は、互いに相手の根となります。陰と陽は見分けられるのに、どちらも相手なしには立ちません。原典は「陰陽，一太極也」とも書いています。
+- 束：「二氣交感，化生萬物。萬物生生，而變化無窮焉」。二つの気が感じ合って万物を生み、変化は窮まりません。
+
+原典では、「互為其根」は「分陰分陽」のすぐ前にあります。五つの段に合わせて順を入れ替え、当てたのは Claude です。原典は、陰と陽がぶつかるとは書いていません。周敦頤の図は、円などを縦に重ねた図で、渦を巻く今の ☯︎ とは形が違います。
+
+**思考の論では — ヤヌス的思考**
+
+精神科医のローゼンバーグは、相反する二つ以上の考えを同時に思い描く働きを「ヤヌス的思考」（Janusian thinking）と呼び、創造の過程に見いだしました。東洋の例には、陰と陽を挙げています。ただし、できあがった概念があることは、それがこの働きから生まれた証拠にはならない、とも断っています。
+
+原典：周敦頤『太極図説』（[Wikisource の本文](https://zh.wikisource.org/wiki/太極圖說)で読んだ）・[Rothenberg（1971）](https://doi.org/10.1001/archpsyc.1971.01750090001001)（[写し](http://nrs.harvard.edu/urn-3:HUL.InstRepos:30203400)）
+
+</details>
+
+### <span class="toc-sec"></span><a id="cf-hegel"></a>5　ヘーゲルのアウフヘーベン — つぼみと、花と、実
+
+<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/H5JGE3lhuNo?start=190" title="動画「PHILOSOPHY - Hegel」（The School of Life・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=H5JGE3lhuNo&amp;t=190s">PHILOSOPHY - Hegel</a>」（The School of Life・YouTube）。ヘーゲルの考えを紹介するアニメーションで、3 分 10 秒から 4 分 22 秒までが弁証法の章です。英語の動画で、日本語は自動翻訳の字幕で読めます。つぼみのたとえは出てきません</figcaption></figure>
+
+- 枠：哲学の一つの考えが、それと相容れない考えに出会い、次の考えになるまで。ヘーゲルは『精神現象学』の序文で、これを植物の育ちにたとえています。
+- 至らない形：真と偽の対立を固まったものと見ると、考えの違いに矛盾だけを見てしまい、真理が進んでいく展開とは見られません（同じ序文）。
+
+<details><summary>五つの語に当てると — 場・波・縁・渦・束</summary>
+
+- 場：ある考えが、当たり前として通っています。たとえでは、つぼみです。
+- 波：それと食い違う考えが現れます。花が開くと、つぼみは消えます。
+- 縁：二つは、互いに相容れないものとして押しのけ合います（「verdrängen sich auch als unverträglich miteinander」）。つぼみは花に論駁された、とも言えます。
+- 渦：アウフヘーベン（止揚）です。ドイツ語の aufheben には、「保つ」と「終わらせる」の二つの意味があります。止揚されたものは、対立するものとの統一に入り、直接さを失っても、消えてはいません（『論理学』）。
+- 束：つぼみも花も実も、一つの生きた統一の契機になります。どれも同じように欠かせず、そのことが全体の命をなします。前の考えも、こうして次の考えの中に残ります。
+
+序文のたとえと、『論理学』の「aufheben」の注は、別々の本の記述です。二つを一つの並びに置き、五つの段に当てたのは Claude です。
+
+この動きは「正・反・合」と呼ばれることが多いのですが、ここで読んだ範囲に、その呼び名はありません。序文は、三つ組の図式を当てはめるだけのやり方を、学の名に値しないと退けています。
+
+ローゼンバーグ（1971）は、ヤヌス的思考と弁証法を分けています。弁証法は相反するものを順にたどり、ヤヌス的思考は同時に思い描く、という違いです。
+
+原典：Hegel（1807）『精神現象学』序文（[1907 年の版](https://archive.org/details/phnomenologied00hege) p.4・p.33、[Baillie の英訳](https://archive.org/details/cu31924097557171) pp.2–3・pp.46–47）・Hegel（1812）『論理学』第 1 巻（[初版](https://archive.org/details/wissenschaftderl01hege) p.46）
+
+</details>
+
+### <span class="toc-sec"></span><a id="cf-qft"></a>6　場の量子論 — 場から電子が生まれる
 
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/FBeALt3rxEA" title="動画「Quantum Field Theory」（Fermilab・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=FBeALt3rxEA">Quantum Field Theory</a>」（Fermilab・YouTube）。フェルミ国立加速器研究所の物理学者 Don Lincoln が、粒子を場の波として見る見方を 5 分半で話しています</figcaption></figure>
 
@@ -253,9 +303,7 @@
 
 </details>
 
-<a id="cf-julia"></a>
-
-### <span class="toc-sec"></span>5　ジュリア集合 — 一つの式をくり返す、複素数の平面
+### <span class="toc-sec"></span><a id="cf-julia"></a>7　ジュリア集合 — 一つの式をくり返す、複素数の平面
 
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/-V8HnG9XB2g" title="動画「Folding a Circle into a Julia Set #2」（Karl Sims・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=-V8HnG9XB2g">Folding a Circle into a Julia Set #2</a>」（Karl Sims・YouTube）。円を、逆の式 <code>z = ±√(z − c)</code> で何度も折りたたむと、ジュリア集合の形になります。平方根の <code>+</code> と <code>−</code> の二つの答えが、形を二つ重ねて折りたたみます（<a href="https://www.karlsims.com/julia.html">作者の解説</a>）</figcaption></figure>
 
@@ -274,7 +322,7 @@
 
 </details>
 
-### <span class="toc-sec"></span>6　散逸構造 — 下から温められた液体の層（ベナール対流）
+### <span class="toc-sec"></span><a id="cf-dissipative"></a>8　散逸構造 — 下から温められた液体の層（ベナール対流）
 
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/9Ru_bjW3eL8" title="動画「Rayleigh Bénard Konvektion unterschiedliche Schichtdicken」（waldschrat・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=9Ru_bjW3eL8">Rayleigh Bénard Konvektion unterschiedliche Schichtdicken</a>」（waldschrat・YouTube）。熱い皿に、流れが見えるように銅の粉を混ぜたシリコーン油を入れ、層を少しずつ厚くしていきます。六角形に近い細胞が並びます</figcaption></figure>
 
@@ -295,7 +343,7 @@
 
 </details>
 
-### <span class="toc-sec"></span>7　チームの中間点 — 締切のある仕事の、半ばの転換
+### <span class="toc-sec"></span><a id="cf-midpoint"></a>9　チームの中間点 — 締切のある仕事の、半ばの転換
 
 - 枠：締切のある仕事をする一つのチームの、初回の会合から締切まで。Gersick は、八つのチームの全期間を観察しました。
 - 至らない形：中間点でも意見が割れていた一チームでは、リーダーが集団を解散し、案を一人で選び、仕事を別の人の手に移しました。
@@ -308,7 +356,7 @@
 - 渦：課題を仕上げたチームは、中間点の会合で、新しい計画に合意しました。
 - 束：チームは、その計画で第二の慣性の局面に入り、締切まで進みます。
 
-原典は、チームが決まった段階を順に通る、という型を退けています。転換が起きたのは、仕事の中身の熟し方によらず、暦の中間点のころでした。Gersick は、そのきっかけを、成員が時間と締切を意識したことに見ています。初めに揉め事の無かったチームもあります。原典の記述を五つの段に当てたのは Claude で、仮です。
+原典は、チームが決まった段階を順に通る、という型を退けています。転換が起きたのは、仕事の中身の熟し方によらず、暦の中間点のころでした。Gersick は、そのきっかけを、成員が時間と締切を意識したことに見ています。初めに揉め事の無かったチームもあります。原典の記述を五つの段に当てたのは Claude です。
 
 原典：[Gersick（1988）](https://doi.org/10.2307/256496)（[写し](https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Dynamics/Gersick_1988_Time_and_transition.pdf)。p.9・p.10・p.16・p.18・pp.27–28）
 
@@ -445,6 +493,8 @@
 - 場の量子論：Tong, D. (2006–2007). *Quantum Field Theory*（University of Cambridge の講義ノート）。2 章 2.4 節・5 章 5.1〜5.3 節・6 章 式 (6.66)。[講義ノート](https://davidtong.org/teaching/quantum-field-theory/)
 - 般若心経：『般若波羅蜜多心經』玄奘訳。大正蔵 8 巻 No.251、848 頁。[SAT 大蔵経テキストデータベース](https://21dzk.l.u-tokyo.ac.jp/SAT2018/T0251.html)
 - 国生み：『古事記』上巻。[Wikisource の本文](https://zh.wikisource.org/wiki/古事記/上卷)
+- ☯︎（太極図）：周敦頤『太極図説』。[Wikisource の本文](https://zh.wikisource.org/wiki/太極圖說)・Rothenberg, A. (1971). The process of Janusian thinking in creativity. *Archives of General Psychiatry*, 24(3), 195–205. [doi:10.1001/archpsyc.1971.01750090001001](https://doi.org/10.1001/archpsyc.1971.01750090001001)
+- ヘーゲルのアウフヘーベン：Hegel, G. W. F. (1807). *Phänomenologie des Geistes*, Vorrede. [Lasson 編・1907 年の版](https://archive.org/details/phnomenologied00hege)・[Baillie 訳・1910 年](https://archive.org/details/cu31924097557171)・Hegel, G. W. F. (1812). *Wissenschaft der Logik*, Bd. 1. [初版の走査](https://archive.org/details/wissenschaftderl01hege)
 - 受精：Inoue, N., Ikawa, M., Isotani, A., & Okabe, M. (2005). *Nature*, 434, 234–238. [doi:10.1038/nature03362](https://doi.org/10.1038/nature03362)・Bianchi, E., Doe, B., Goulding, D., & Wright, G. J. (2014). *Nature*, 508, 483–487. [doi:10.1038/nature13203](https://doi.org/10.1038/nature13203)
 - ベナール対流：[Prigogine (1977)](https://www.nobelprize.org/uploads/2018/06/prigogine-lecture.pdf)・[Rayleigh (1916)](https://doi.org/10.1080/14786441608635602)・[Bénard (1901)](https://archive.org/details/lestourbillonsce00bena)
 - チームの中間点：Gersick, C. J. G. (1988). Time and transition in work teams. *Academy of Management Journal*, 31(1), 9–41. [doi:10.2307/256496](https://doi.org/10.2307/256496)
