@@ -169,7 +169,7 @@ Block（1995）は、自分の状態を内から見張ることとしての意�
 
 <!--CP:how-made-->
 
-前に置いていた定義は、「[意識とは](../as/)」の公開の文から取りました。研究の言われ方は、Claude が原典の本文を読んで確かめた範囲で書いています。全頁を読んでいない論があり、読んだ頁は出典に書きました。語の来歴と、切り出されたわけの章は、哲学史の事典の項目と日本の論文に拠っています。そこに引かれているデカルト・西周・西村茂樹・辞書の原本は、Claude もじかには読んでいません。ここで引いた原典を、pjdhiro は読んでいません。
+前に置いていた定義は、「[意識とは](../as/)」の公開の文から取りました。研究の言われ方は、Claude が原典の本文を読んで確かめた範囲で書いています。全頁を読んでいない論があり、読んだ頁は出典に書きました。語の来歴と、切り出されたわけの章は、哲学史の事典の項目と日本の論文に拠っています。『哲学字彙』の訳語は、国立国会図書館が公開している原本の画像で確かめました。ほかに引かれているデカルト・西周・西村茂樹・『英和対訳袖珍辞書』の原本は、Claude もじかには読んでいません。ここで引いた原典を、pjdhiro は読んでいません。
 
 ## 出典
 
@@ -188,6 +188,7 @@ Block（1995）は、自分の状態を内から見張ることとしての意�
 - Seth, A. K. (2025). Conscious artificial intelligence and biological naturalism. *Behavioral and Brain Sciences*, 49, e315. [DOI 10.1017/S0140525X25000032](https://doi.org/10.1017/S0140525X25000032)。引いた所：採録稿の pp.2–3・17–18
 - Jorgensen, L. M. (2025). Seventeenth-century theories of consciousness. *Stanford Encyclopedia of Philosophy*（2010 年に公開、2025 年に改訂）. [plato.stanford.edu](https://plato.stanford.edu/entries/consciousness-17th/)。引いた所：導入・1・2.1
 - 小路口 聡（2019）.「「自識（意識）」の発見 ―西村茂樹『心學講義』を読む―」『国際哲学研究』8, 143–158. [東洋大学の機関リポジトリ](https://toyo.repo.nii.ac.jp/record/11066/files/kokusaitetsugakukenkyu8_143-158.pdf)。引いた所：pp.143–147。訳語の移り変わりは、p.146 に引かれた一ノ瀬正樹の「意識」の項（『哲学・思想翻訳語事典』2003 年）に拠る
+- 和田垣謙三ほか編（1881）.『哲学字彙 附・清国音符』東京大学三学部. [国立国会図書館デジタルコレクション](https://dl.ndl.go.jp/pid/752942)。確かめた所：p.18
 - Mitchell, K. J., & Jennings, C. D. (2026). Consciousness needs a subject. *Behavioral and Brain Sciences*, 49, e349. [DOI 10.1017/s0140525x25103452](https://doi.org/10.1017/s0140525x25103452)。引いた所：著者稿の p.2
 
 </details>
