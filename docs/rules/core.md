@@ -4,7 +4,7 @@
 
 ## 0. この芯の決まり
 
-- 12,000 字まで。足すときは、先に同じ数だけ削る。足す行は、決めた見方や決まりを一般にした一行だけにする。
+- 9,500 字まで。足すときは、先に同じ数だけ削る。足す行は、決めた見方や決まりを一般にした一行だけにする。
 - 自動の要約から再開したら、この芯をもう一度全部読む。
 - 新しい指摘は `docs/rules-rework/INBOX.md` に一行で書く。週のまとめのレビューのときに型ごとにまとめ、4 の型の問いを置き換える（足さない）。問いは一つの型に二つまで、各 80 字まで。再発が 3 回を超えた型は、文を直すのでなく、仕組み（hook・check）か作業の順番の案を一つ出す。回数は記録の表の行で数え、手で書かない。
 
@@ -133,11 +133,12 @@
 
 - 始め：セッションを始めると、hook（`session-start.sh`）が `session-digest.sh` の要点を出し、worktree なら `sync-develop.sh` で develop に揃える。その出力を読んでから始める。出力が無いか揃わなかったら、それぞれを単独の呼び出しで回す（パイプ・`&&` と組まない）。
 - 作業は worktree ごとに進め、確かめた一件だけを、pjdhiro の許可を得てから develop へ一度で取り込む（途中の commit は入れず、一件は小さく）。PR は使わない。手順は `git.md`「取り込みの手順」。
-- 確かめは、その worktree の確かめ用サーバーで見る。worktree で作業している間は、締めだけでなく途中の報告にも、その URL を毎回対話に出す（画面の無い作業は判断のページ・Issue・枝の名）。3001 は取り込み済みの全体を見る。手順は skill `verify`。
-- main へは develop をそのまま送る。手順は skill `publish`（`check.sh`・`publish-main.sh develop`・点検の表・送る）。`publish-main.sh` の印が無い main への push は pre-push が止める。公開ページを触ったら、commit の前にも点検の表（`.claude/skills/public-page-review/SKILL.md`）を通し、`bash scripts/public-page-review.sh --done`（無ければ pre-commit が止める）。
+- 確かめは、その worktree の確かめ用サーバーで見る。worktree で作業している間は、締めだけでなく途中の報告にも、その URL を毎回対話に出す（画面の無い作業は判断のページ・Issue・枝の名）。途中の報告は、始める前・大きな区切り・計画を変えたとき・時間のかかるものを始めるときに、短く出す。3001 は取り込み済みの全体を見る。手順は skill `verify`。
+- main へは develop をそのまま送る。手順は skill `publish`。公開ページを触ったら、commit の前にも点検の表（`.claude/skills/public-page-review/SKILL.md`）を通し、`bash scripts/public-page-review.sh --done`（無ければ pre-commit が止める）。
 - commit の文は、何を直したかと、決めた見方を一般にした一行だけ。pjdhiro の発言の原文と場面は書かない。末尾の trailer は書いたモデルの名を入れ、形は `git.md`。どちらも commit-msg が止める。
+- 確かめの量は、直しの大きさで決める。誤字・一語は、触ったものの検査を一度。ページは、点検の表と画面を一度。組み直し・仕組み・移し替えは、要るだけ。通った検査は、中身が変わらないうちは回し直さない。
 - 終わる前に、Stop の hook（`stop-quick-check.sh`）が触ったファイルの速い検査を回す。落ちたら直してから終わる。
-- 区切るのは、pjdhiro が区切ると言ったときか、話題が変わったとき。終わりは skill `session-close`（`session.md` の六つの手順：指摘は INBOX へ・`## ずれ`・記録・ページの台帳・役目を終えたアーティファクトを消す・伝える）。
+- 区切るのは、pjdhiro が区切ると言ったときか、話題が変わったとき。終わりは skill `session-close`（`session.md` の六つの手順）。
 
 ## 8. 台帳の索引（その作業・題材のときに、当たる節だけを引く）
 

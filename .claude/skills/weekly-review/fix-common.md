@@ -8,7 +8,7 @@ repo `project-design-theory`（公開。編集者は pjdhiro 一人）。{日付
 
 ## 始めに読む
 
-- `CLAUDE.md` の表のとおりの規約。公開文を直すなら `writing.md`・`sources.md`・`review.md`・`stance-theories.md`・`decisions.md` の該当の行も。
+- `docs/rules/core.md`（芯）の全文と、芯の 8 の索引から当たる節。公開文を直すなら `writing.md`・`sources.md`・`review.md`・`stance-theories.md`・`decisions.md` の該当の行も。
 - レビュー役の報告：本体の checkout の `.cache/session/review-YYYYMMDD/<持ち場>.md`（全件の表は `<持ち場>-work/`）。司令塔の記録。Issue の本文とコメント。
 - 報告は証明ではない。直す前に、一件ずつ今の develop で鍵の文を引き直す（もう直っているものがある）。
 
@@ -33,7 +33,7 @@ repo `project-design-theory`（公開。編集者は pjdhiro 一人）。{日付
 - 始めに `bash scripts/sync-develop.sh` を単独で回す。
 - 正本 → 生成 → 確かめ用サーバーで目視 → commit → `docs/rules/git.md` の「取り込みの手順」（揃える → 生成物を develop の上で作り直す → `bash scripts/check.sh`〔終了コードはパイプに通さず見る〕→ 早送り）→ push。commit のたびに develop へ入れない。生成で、頼んだ以外の差分が出ていないかを見る。
 - サイトのファイルを直したら、その worktree の確かめ用サーバー（skill `verify`）で開いて確かめ、確かめ済みの一件を develop へ取り込む（`docs/rules/git.md` の「取り込みの手順」）。報告には確かめ用サーバーの URL を付ける。
-- main へは送らない。送りは、司令塔が一つのセッションにまとめて頼む（同時に走るセッションの記録に「main には送っていない」があると、送る前の確かめで止まる。2026-11-10）。{送りを受け持つセッションにだけ、ここを「`CLAUDE.md` の Git の節のとおりに送る。check.sh が落ちている状態・途中の状態では送らない」に替える}
+- main へは送らない。送りは、司令塔が一つのセッションにまとめて頼む（同時に走るセッションの記録に「main には送っていない」があると、送る前の確かめで止まる。2026-11-10）。{送りを受け持つセッションにだけ、ここを「skill `publish` のとおりに送る。check.sh が落ちている状態・途中の状態では送らない」に替える}
 - 作業・報告・途中の一行まで日本語。
 
 ## 終わりの形

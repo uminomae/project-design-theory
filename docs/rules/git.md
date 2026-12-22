@@ -12,7 +12,7 @@
 - 公開は GitHub Actions（`.github/workflows/pages.yml`）。出すのはサイトのファイルだけ。
 - サイトのファイルを直したら、commit の前に `bash scripts/check.sh` を走らせる（旧 repo へのリンク・読み物の内部アンカー・wiki・as と ks のテスト・文字化け）。同じものを `.github/workflows/check.yml` が develop と main で走らせる。何を機械で見て、何を画面で見て、何がまだ無いかは `docs/TESTING.md`。
 - commit の文には、何を直したかと、なぜか（決めた見方や決まりを一般にした一行）だけを書く。pjdhiro の発言の原文（pjdhiro「…」）と、それが出た場面は書かない。チャットは Claude との作業で、公開の repo の履歴に残すものとは別（2026-11-28）。`.githooks/commit-msg` が、commit の文に `pjdhiro「` があると止める。
-- commit の末尾（trailer の決まりの正本はこの行。CLAUDE.md と `core.md` はここを指す）：`Co-Authored-By: Claude <モデル名> <noreply@anthropic.com>`（例：`Claude Opus 5.5`。書いたモデルの名を入れる。帯の文責のモデル名はこの trailer から数える。名の無い形は `.githooks/commit-msg` が止める・2026-12-18）。`git cherry-pick`・`git rebase`（reword を除く）では commit-msg が動かないので、`.githooks/pre-push` が送る commit の文を同じ決まりで照らして止める（2026-12-18）。`--no-verify` では両方とも動かないので、そこでは自分で確かめる。hook はその checkout の `.githooks` の版で動くので、決まりより前の枝の worktree では古い hook が動く（2026-12-18 に名の無い trailer が一件、develop に入った）。
+- commit の末尾（trailer の決まりの正本はこの行。CLAUDE.md と `core.md` はここを指す）：`Co-Authored-By: Claude <モデル名> <noreply@anthropic.com>`（例：`Claude Opus 5.6`。書いたモデルの名を入れる。途中でモデルが替わったら、その commit を書いたモデルの名にする。帯の文責のモデル名はこの trailer から数える。名の無い形は `.githooks/commit-msg` が止める・2026-12-18）。`git cherry-pick`・`git rebase`（reword を除く）では commit-msg が動かないので、`.githooks/pre-push` が送る commit の文を同じ決まりで照らして止める（2026-12-18）。`--no-verify` では両方とも動かないので、そこでは自分で確かめる。hook はその checkout の `.githooks` の版で動くので、決まりより前の枝の worktree では古い hook が動く（2026-12-18 に名の無い trailer が一件、develop に入った）。
 - 初回だけ `git config core.hooksPath .githooks` を実行して、公開前の点検を有効にする。
 
 ## 取り込みの手順（確かめ済みの一件を develop へ・2026-12-19）
@@ -21,7 +21,7 @@
    - 済んだら止めて、取り込む commit の番号と中身と確かめ用の URL を示し、pjdhiro の許可を得る（2026-12-20）。許可が出るまで 5 の早送りをしない。許可のあとに 2・3 で commit が変わったら、番号を言い直す。
 2. `bash scripts/sync-develop.sh` を単独の呼び出しで回す。枝の commit を、今の `develop` の先へ載せ直す（`git rebase develop`）。ぶつかったら戻して止まり、ぶつかったファイルを出す。
 3. 生成物を `develop` の上で作り直す。commit の数や、ほかのページの中身で決まるものは、枝で組んだままだと `develop` でずれる（読み物の版番号は、正本とテンプレートに触れた commit の数）。触ったものに合わせて回す：読み物は `cd pd && python3 scripts/build-reader-lp.py`（版番号・帯・サイト内検索の索引）、ページの部品表は `python3 scripts/build-pages-json.py`。wiki の作り直しは週に一度で、ここでは回さない。出来上がりに差分が出たら、生成物だけの commit にする。2 でぶつかったのが生成物だけなら、枝からその生成の commit を外して載せ直し、ここで作り直す。
-4. `bash scripts/check.sh` をログに落として回し、終了コードを見る（`corrections-k.md` の K1）。落ちたら直してから 2 へ戻る。
+4. `bash scripts/check.sh` をログに落として回し、終了コードを見る（`corrections-k.md` の K1）。2・3 のあとも中身が前に通ったときと同じなら省いてよい（見分け方は skill `publish` の 2）。落ちたら直してから 2 へ戻る。
 5. 本体の `develop` を枝へ早送りする：`git -C ~/dev/pd/project-design-theory merge --ff-only <枝>` を単独の呼び出しで回す（`.claude/` を含むならサンドボックスの外で）。早送りにならないのは、2 のあとにほかのセッションが入れたため。2 から回し直す。
 6. `git push origin develop` を単独の呼び出しで回す。
 7. 取り込んだ commit の番号と、確かめた URL を伝える。main へ送るのは skill `publish`（手順は変わらない）。

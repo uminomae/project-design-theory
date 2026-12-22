@@ -45,7 +45,7 @@ R の as/ は「意識とは」というサイトで、持ち主の pjdhiro は�
 ## やること
 単位は「論」（一本の論文か、一つの理論）。この領域で 10〜15 ほど。
 
-1. 探し方を記録する：どこで（Crossref・OpenAlex・PubMed・Europe PMC・PhilPapers・Semantic Scholar・Google Scholar）、何の語で、いつ探し、何件から何を選んだか。選んだ理由と外した理由。`bash scripts/find-source.sh discover` を使ってよい。
+1. 探し方を記録する：どこで（Crossref・OpenAlex・PubMed・Europe PMC・PhilPapers・Semantic Scholar・Google Scholar）、何の語で、いつ探し、何件から何を選んだか。選んだ理由と外した理由。`bash scripts/find-source.sh discover` を使ってよい。狭い語で引いて要る所だけを出し、足りなければ広げる。見つけて使わなかったものも、題と DOI を報告に書く。記録に書く原典は、本文を読む。
 2. 総説とメタ分析から入る：この領域の今の到達点を先に読み、個々の研究はそこから辿る。
 3. 論ごとに、一次情報（URL があるかダウンロードできるもの）を `bash scripts/find-source.sh find` で探して読む。台帳（ledger）は R の本体の .cache/raw/find-ledger.md。取ったものは `fetch`・`check` で書誌と突き合わせる。確認画面を返したものは、別の名乗りで取りに行かず「ブラウザでの保存が要る」と書く。読んだ頁を控え、鍵の文は原文のまま短く（40 語ほどまで）頁つきで書く。
 4. 照合の状態を書く（sources.md §3 の四つ：本文照合済・要旨照合済・二次資料のみ・未照合）。写しの性格（出版社・機関リポジトリ・著者稿・授業の写し・個人が上げた写し）を添える。個人が上げた写しだけでは本文照合済にしない。書籍だけの論は「未照合（書籍）」と書いて残す。

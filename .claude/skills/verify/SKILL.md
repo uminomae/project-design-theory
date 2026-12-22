@@ -9,6 +9,8 @@ description: 直したページを、その worktree の確かめ用サーバー
 
 ## 手順
 
+誤字・一語の直しは、5 か 6 のどちらか片方の幅で一度見るだけにし、7 は省く。部品・図・表（表の中の一語も）・段の足し引きは、全部を通す（2026-12-22）。
+
 1. アプリの preview_start で `.claude/launch.json` の `site` を立てる（Bash でサーバーを立てない）。番号は 3010 から空いているものを取る。答えの `port` と、ログ（preview_logs）の「確かめ用 URL：」の行が、この worktree の URL。
 2. ログの `repo:` の行が、この worktree のパスかを見る（別の worktree のサーバーを見て読み違えない。芯 4 の K3）。
 3. アプリのブラウザ（built-in browser）で、触ったページをその URL の下のパスで開く。
