@@ -22,6 +22,7 @@
   関連として読むのは、章の案内のカード（reader-linkcard）の行き先。本文の途中のリンクは、語の出どころなども混ざるので読まない。
 - 三つ目の欄「このページ」（試し 9）：<!--UML:operations クラスの名 | 行う人 | このページ-->。クラスを形にする概念ページが無く、
   このページ自身が形にする、と言う。
+- 四つ目の欄「順なし」（試し 10・2026-12-23）：章を操作として読む形で、章の並びが行う順でないページに書く。番号を付けない。
 - 表の列と線の種類の対応は、ここで一度だけ決める（COLUMNS）。ページごとには書かない。
   やり方を書いたページ → «use»（その操作をするとき頼るやり方）
   考え方を書いたページ → 関連（Association）
@@ -67,7 +68,9 @@ def parse(md):
         found.append((mm.start(), mm.group(3) == "#", mm.group(2), mm.group(1)))
     for mm in re.finditer(r'<a href="(?:\.\./(?:[a-z0-9-]+/)+)?([a-z0-9-]+)\.html(#?)[^"]*"[^>]*>([^<]+)</a>', md):
         found.append((mm.start(), mm.group(2) == "#", mm.group(1), mm.group(3)))
-    owner, who, own = ([x.strip() for x in m[0].split("|")] + ["", ""])[:3]
+    owner, who, own, free = ([x.strip() for x in m[0].split("|")] + ["", "", ""])[:4]
+    if free not in ("", "順なし"):
+        raise ValueError(f"operations の印の四つ目の欄が「{free}」（書けるのは「順なし」だけ）")
     if own not in ("", "このページ"):
         raise ValueError(f"operations の印の三つ目の欄が「{own}」（書けるのは「このページ」だけ）")
     by_head = not UML_OPS.search(md)  # 問いの表が一つも無いページ：on のある章を操作として読む（試し 9）
@@ -101,7 +104,7 @@ def parse(md):
         if len(o) > 1:
             raise ValueError(f"章「{head}」に on の印が {len(o)} 個（章に一つ）")
         if not lines:
-            name = f"{len(ops) + 1}. " + re.sub(r"^pjdhiro は、", "", head.split(" — ")[0].strip())
+            name = ("" if free else f"{len(ops) + 1}. ") + re.sub(r"^pjdhiro は、", "", head.split(" — ")[0].strip())
             ops.append((name, 0, {"use": set(), "assoc": {p for p, _ in CARD.findall(sec)}}))
             titles.update((p, re.split(r" — |：", t)[0].strip()) for p, t in CARD.findall(sec))
             a, _, b = (x.strip() for x in o[0].partition("|"))
@@ -129,8 +132,10 @@ def parse(md):
     if not ops:
         raise ValueError("表を持つ章も、章「手順」の番号の節も無い")
     by_head = by_head and bool(on)
+    if free and not by_head:
+        raise ValueError("「順なし」は、章を操作として読む形だけに書く")
     flow, outs = flow_marks(md, ops)
-    return {"class": owner, "own": bool(own), "by_head": by_head, "ops": ops, "titles": titles, "who": who, "on": on, "flow": flow, "out": outs}
+    return {"class": owner, "own": bool(own), "by_head": by_head, "free": bool(free), "ops": ops, "titles": titles, "who": who, "on": on, "flow": flow, "out": outs}
 
 
 def flow_marks(md, ops):

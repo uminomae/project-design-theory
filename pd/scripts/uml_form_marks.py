@@ -490,6 +490,8 @@ def props(md, ktype=None):
                f"クラス：「{p['class']}」", "操作：" + _q(o[0] for o in p["ops"])]
         if p["own"]:
             out.append("クラスを形にするページ：このページ（概念ページは無い）")
+        if p["free"]:
+            out.append("操作の並び：章の並び。行う順番ではない")
         if p["who"]:
             out.append(f"行う人：「{p['who']}」" + ("。向ける相手：" if p["on"] else "") + "・".join(f"「{a}」" + (f"（{b}）" if b else "") for a, b in p["on"].values()))
         if p["flow"]:

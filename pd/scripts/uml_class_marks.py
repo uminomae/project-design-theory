@@ -50,7 +50,7 @@ STRICT_HEAD = re.compile(r"<!--UML:[a-z]+ ")
 FIELDS = {"class": (1, 1), "general": (1, 2), "individual": (1, 2), "attr": (2, 3), "assoc": (1, 2), "distinct": (1, 2),
           "part": (1, 2),  # 全体と部分（試し 8・§8.5）
           "constraint": (1, 1), "genset": (2, 3), "instance": (2, 3),
-          "operations": (1, 3), "on": (1, 2),  # やり方のページの印（§8.6。二つ目の欄と on は試し 6・三つ目の欄は試し 9）
+          "operations": (1, 4), "on": (1, 2),  # やり方のページの印（§8.6。二つ目の欄と on は試し 6・三つ目の欄は試し 9・四つ目の欄は試し 10）
           "flow": (1, 1), "out": (1, 3),  # やり方のページの動き（試し 7）
           "interface": (1, 1), "tests": (1, 2), "instances": (1, 4), "slot": (1, 1)}  # アダプタ・テストコード・記録（§8.7）
 INTERFACES = [("five-stages", "創造の5段階"), ("stage-reception", "段階の受け取られ方")]
@@ -200,7 +200,7 @@ def page_index():
                 pages.append((sp, BASE + sp, _title(t)))
         m = src.exists() and re.search(r"<!--UML:class (.*?)-->", src.read_text(encoding="utf-8"))
         # 概念ページが無く、やり方のページ自身がクラスを形にするもの（operations の三つ目の欄「このページ」）も引く
-        m = m or (src.exists() and re.search(r"<!--UML:operations ([^|>]*?) *\|[^|>]*\| *このページ *-->", src.read_text(encoding="utf-8")))
+        m = m or (src.exists() and re.search(r"<!--UML:operations ([^|>]*?) *\|[^|>]*\| *このページ *(?:\|[^>]*)?-->", src.read_text(encoding="utf-8")))
         if m:
             marks[sp] = m.group(1).strip()
     url_of = {}

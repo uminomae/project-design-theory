@@ -51,7 +51,7 @@ def page_meta():
     d = json.loads((PD / "pages.json").read_text(encoding="utf-8"))
     out = {}
     for p in d["pages"]:
-        m = re.fullmatch(r"pd/reader/([a-z0-9-]+)\.html", p.get("path", ""))
+        m = re.fullmatch(r"pd/(?:reader|ai-collab)/([a-z0-9-]+)\.html", p.get("path", ""))
         if m:
             out[m.group(1)] = p
     return out
@@ -108,7 +108,7 @@ def collect():
             if "<!--UML:operations " in md:
                 o = uml_practice_marks.parse(md)
                 rec["form"].append("operations")
-                rec["operations"] = {"owner": o["class"], "performer": o["who"] or None, "selfClass": o["own"],
+                rec["operations"] = {"owner": o["class"], "performer": o["who"] or None, "selfClass": o["own"], "unordered": o["free"],
                                      "targets": [{"op": n, "to": a, "same": b or None} for n, (a, b) in o["on"].items()],
                                      "flow": {"cycle": o["flow"], "steps": [{"op": n, "out": a, "aside": b or None, "how": c or None}
                                                                             for n, (a, b, c) in o["out"].items()]} if o["flow"] else None, "titles": o["titles"],

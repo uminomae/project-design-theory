@@ -3301,6 +3301,27 @@
       "zoom_title": "理解負債の持ち方の図"
     },
     {
+      "id": "ai-kabeuchi-self-uml",
+      "page": "ai-kabeuchi-self",
+      "anchor": "READER-ai-kabeuchi-self.md の概要の注意のすぐ後（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-ai-kabeuchi-self.md の UML の印と章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-ai-kabeuchi-self.svg",
+      "alt": "AI 壁打ちでの自己分析を、一つのクラスとして描いた図。行う人は pjdhiro。操作は六つで、並びは行う順番ではない。AI を人の平均的な読みとして使う（向ける先は、AI の読み）、判断の仕方を文書にして AI に毎回全文を読ませる（本人の判断の仕方）、聞く前に予想を書き外れた所を残す（AI の予想）、AI の言葉が本人の言葉に混ざらないようにする（AI の言葉と、本人の言葉）、直すためでなく読めるようにする（自分）、同じ読み違いは二回目から仕組みで止める（AI の読み違い）。左に、章が案内するページが並ぶ。",
+      "caption": "六つのやり方と、向ける先（印と章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_practice_marks.py（正本 md の印と章から作る）",
+      "updated": "2026-12-23",
+      "stale_when": "印・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "AI 壁打ちでの自己分析を、一つのクラスとして描いた図"
+    },
+    {
       "id": "stage-descriptions-definition",
       "page": "stage-descriptions",
       "anchor": "READER-stage-descriptions.md の冒頭の UML の印のすぐ後",
