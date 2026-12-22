@@ -70,7 +70,7 @@
 | アメリカ心理学会『心理学辞典』の項「アブダクション」 | 出来事や現象を調べて、ありうる説明の仮説を生み出す過程。どの仮説を正しいと採るかでなく、どれを試すべきかを決めるためのもの |
 | 同じ辞典の項「仮説演繹法」 | 反証できる仮説から予測を立て、予測が観察と合うかで、その仮説を試す科学の方法 |
 | 日本の事典の項「仮説」（『デジタル大辞泉』・『日本大百科全書』の牧二郎・『世界大百科事典』の黒崎宏） | 現象を説明するために仮に立てる説。検証を通じて事実と合えば定説になる。牧は、仮説の提起を、科学の研究で最も創造的な営みの一つと書く |
-| 『世界大百科事典』の項「発見法」（伊東俊太郎） | 発見に関わる推論は、仮説を提起する〈発想〉。パースは、これをアブダクションと呼んだ |
+| 『世界大百科事典』の項「発見法」（伊東俊太郎） | 発見に関わる推論は、仮説を提起する〈発想〉。アリストテレスが取り上げた〈還元 apagōgē〉を、パースはアブダクションと訳した |
 | 内田和成、ダイヤモンド・オンラインの対談（2021 年） | 仮説は、情報収集の途中や分析の前にもつ「仮の答え」。仮説思考は、情報が少ない段階から、常に問題の全体像や結論を考えること |
 | 内田和成の講演の報告、慶應丸の内シティキャンパス（2006 年） | 結果から先に考えること。情報を網羅して集めてから結論を考える「網羅思考」と対にする |
 | 『人材マネジメント用語集』の項「仮説思考」 | 情報収集の途中や分析の前に仮の結論を出し、それを検証して真の結論を導く手法 |
@@ -151,7 +151,7 @@ Peirce (1877) "The Fixation of Belief", *Popular Science Monthly* 12:1–15（[C
 
 <details><summary>出典</summary>
 
-出典：パースの二つの文献の書誌・頁・原文は、「[パースの創造的な愛と、アブダクション](peirce-love-abduction.html)」の「[三つの推論](peirce-love-abduction.html#pa-three)」「[遊びの中で、仮説が生まれる](peirce-love-abduction.html#pa-musement)」の出典の畳みにあります。Peirce (1878) "Deduction, Induction, and Hypothesis"（[『Chance, Love, and Logic』の再録](https://archive.org/details/chanceloveandlog00peiruoft)で本文照合済。pp.131–136）。Peirce (1908) "A Neglected Argument for the Reality of God"（[The Hibbert Journal 第 7 巻第 1 号の原誌（Internet Archive）](https://archive.org/details/sim_the-hibbert-journal-a-quarterly-review-of-religion_1908-1909_7_1)で本文照合済。pp.100–104）。
+出典：パースの二つの文献の書誌・頁・原文は、「[パースの創造的な愛と、アブダクション](peirce-love-abduction.html)」の「[三つの推論](peirce-love-abduction.html#pa-three)」「[遊びの中で、仮説が生まれる](peirce-love-abduction.html#pa-musement)」の出典の畳みにあります。Peirce (1878) "Deduction, Induction, and Hypothesis"（[『Chance, Love, and Logic』の再録](https://archive.org/details/chanceloveandlog00peiruoft)で本文照合済。pp.131–136）。Peirce (1908) "A Neglected Argument for the Reality of God"（[The Hibbert Journal 第 7 巻第 1 号の原誌（Internet Archive）](https://archive.org/details/sim_the-hibbert-journal-a-quarterly-review-of-religion_1908-1909_7_1)で本文照合済。ミュージングは pp.92–93、探究の三つの段階は pp.100–104）。
 
 </details>
 
@@ -259,7 +259,7 @@ Peirce (1877) "The Fixation of Belief", *Popular Science Monthly* 12:1–15（[C
 
 <details><summary>出典</summary>
 
-出典：Winnicott (1965) "Communicating and Not Communicating Leading to a Study of Certain Opposites", in *The Maturational Processes and the Facilitating Environment*, pp.179–192（[International Universities Press 版の Internet Archive の走査](https://archive.org/details/maturationalproc0000dwwi)。貸出の形の本で、本の中の検索で段ごとに読みました。論文を頭から通しては読んでいません）。二つの傾きの文は p.185。訳は Claude。
+出典：Winnicott (1965) "Communicating and Not Communicating Leading to a Study of Certain Opposites"（論文は 1963 年。本の文献表の記載による）, in *The Maturational Processes and the Facilitating Environment*, pp.179–192（[International Universities Press 版の Internet Archive の走査](https://archive.org/details/maturationalproc0000dwwi)。貸出の形の本で、本の中の検索で段ごとに読みました。論文を頭から通しては読んでいません）。二つの傾きの文は p.185。訳は Claude。
 
 Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin（第 6 章 Type Four。電子書籍で本文照合済。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso)で読める。頁は、電子書籍に埋められた印刷版の頁の印で書いた。p.135）。
 

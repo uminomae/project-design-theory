@@ -71,7 +71,7 @@
 
 目撃者に休んでも、何か特別なものが見えるわけではない、とウィルバーは続けます。見えたものは、また一つの対象だからです。休んでいると、雲が自分の気づきの中に浮かんでいるように感じられ、見る者と見られるものが「One Taste」（一つの味）になる、と結びます。
 
-『The Eye of Spirit』（1997）の最後の章の抜粋も、同じ順で書かれています。初めは「体に気づいている。だから、ただの体ではない」と外していきます。目撃者は対象でなく、経験でもない、と言います。目撃者を始めることはできず、もう起きていると気づけるだけだ、とも書きます。そして、目撃者に休んでいると、目撃者そのものも、見るものと別のものでなく、すべての中に消える、と書きます。
+『The Eye of Spirit』（1997）の抜粋も、同じ順で書かれています。初めは「体に気づいている。だから、ただの体ではない」と外していきます。目撃者は対象でなく、経験でもない、と言います。目撃者を始めることはできず、もう起きていると気づけるだけだ、とも書きます。そして、目撃者に休んでいると、目撃者そのものも、見るものと別のものでなく、すべての中に消える、と書きます。
 
 ウィルバーの目撃者は、東洋の原典の文を引きながら組み立てられています。1979 年の『No Boundary』は、目撃者を「Inner Witness」「Absolute Subjectivity」などと呼び、まずシャンカラの言葉として、三つの状態（目覚め・夢・眠り）の目撃者である実在の文を引きます（1981 年版 p.54）。この文は、『ヴィヴェーカ・チューダーマニ』125–126 の内容に当たります。この本は、Madhavananda の対訳本ではシャンカラの作として出ています。サンスクリットの本文では、目撃者は「三つの状態の目撃者（avasthātrayasākṣī）」で、「私」という思いの土台（ahaṃpratyayalambana）とされます。
 
@@ -88,9 +88,9 @@
 <details><summary>出典</summary>
 
 - ブリハッド・アーラニヤカ 3.4.2・シュヴェーターシュヴァタラ 6.11・シャンカラ『ウパデーシャ・サーハスリー』15.16・18.26：GRETIL のサンスクリットの本文（[ブリハッド・アーラニヤカ](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bRhadAraNyakopaniSadkANva-recension-comm.txt)・[シュヴェーターシュヴァタラ](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_zvetAzvataropaniSad.txt)・[ウパデーシャ・サーハスリー](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_zaMkara-upadezasAhasrI.txt)）。訳は Claude。
-- サーンキヤ・カーリカー 19：[GRETIL の本文](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_IzvarakRSNa-sAMkhyakArikA.txt)と、Colebrooke の英訳（1837、[Internet Archive の文字](https://archive.org/download/sankhyakrikorme00cgoog/sankhyakrikorme00cgoog_djvu.txt)、p.72 付近）。
+- サーンキヤ・カーリカー 19：[GRETIL の本文](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_IzvarakRSNa-sAMkhyakArikA.txt)と、Colebrooke の英訳（1837。Gauḍapāda の注の H. H. Wilson による訳と合わせた一冊。[Internet Archive の文字](https://archive.org/download/sankhyakrikorme00cgoog/sankhyakrikorme00cgoog_djvu.txt)、p.72 付近）。
 - ラマナ・マハルシ『Who am I?（Nan Yar?）』T. M. P. Mahadevan 訳、Sri Ramanasramam、第 8 版 2010（[PDF](https://www.gururamana.org/Resources/Books/Who_Am_I_English.pdf)、pp.12–14）。
-- デイクマン 1996「'I' = Awareness」（著者のサイトの本文、[Wayback の記録](https://web.archive.org/web/20010408025042/http://www.deikman.com:80/awareness.html)）。
+- デイクマン 1996「'I' = Awareness」、*Journal of Consciousness Studies* 3(4), pp.350–356（誌の書誌は、2007 年に出た[トルコ語訳](https://dergipark.org.tr/en/download/article-file/10234)の注による。読んだのは著者のサイトの本文で、誌の版の頁は照らしていない。[Wayback の記録](https://web.archive.org/web/20010408025042/http://www.deikman.com:80/awareness.html)）。
 - Gamma, A., & Metzinger, T. (2021). [The Minimal Phenomenal Experience questionnaire (MPE-92M)](https://doi.org/10.1371/journal.pone.0253694). *PLOS ONE* 16(7), e0253694（p.1）。
 - ウィルバー 1998：Ken Wilber, "[So Who Are You?](https://www.lionsroar.com/so-who-are-you/)", *Lion's Roar*, 1998-09-01（頁の末に『One Taste』の材料とある）。
 - ウィルバー『The Eye of Spirit』の抜粋：Ken Wilber, "[Always Already: The Brilliant Clarity of Ever-Present Awareness](https://integrallife.com/always-already-the-brilliant-clarity-of-ever-present-awareness/)", Integral Life, 2016-12-10（節「Ever-Present Awareness」「The Eye of Spirit」「And It Is All Undone」）。
