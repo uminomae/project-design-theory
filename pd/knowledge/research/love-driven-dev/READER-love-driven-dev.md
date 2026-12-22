@@ -392,7 +392,7 @@ Love と呼びたいものは、目では見えません。第二部では、見
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="https://uminomae.github.io/project-design-theory/as/">
 <img class="reader-linkcard__thumb" src="../assets/thumbs/awareness-space.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">意識とは</span><span class="reader-linkcard__sub">人は何で世界を切り取っているか。生存と信頼の信号から、意識という名前を当てた渦を見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/as</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">意識とは</span><span class="reader-linkcard__sub">人は何で世界を切り取っているか。生存と信頼の信号から、意識を見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/as</span></span>
 </a>
 </div>
 
