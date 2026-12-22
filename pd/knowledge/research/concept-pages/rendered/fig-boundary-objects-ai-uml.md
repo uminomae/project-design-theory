@@ -44,5 +44,5 @@
 <path d="M590.0,316 L600.0,300 L610.0,316 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
 <text x="600.0" y="630" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、それぞれの見方の章</text>
 </svg>
-<figcaption>境界物の論の約束と、それを満たす五つの場。博物館は工事中、続く三つは論文、このサイトの行は読みで埋めた（表と章から描いた図）</figcaption>
+<figcaption>境界物の論の約束と、それを満たす五つの場。博物館は原典、続く三つは論文、このサイトの行は読みで埋めた（表と章から描いた図）</figcaption>
 </figure>

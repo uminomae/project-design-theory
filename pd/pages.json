@@ -1403,7 +1403,7 @@
    "authorship": "claude-request",
    "ditaType": "reference",
    "status": "draft",
-   "version": "1.007",
+   "version": "1.008",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -1419,6 +1419,7 @@
     "hub": "境界物の論を、AI と働く場に当てる",
     "members": [
      "https://uminomae.github.io/project-design-theory/reader/boundary-objects.html",
+     "博物館（スターとグリーズマー 1989）",
      "研究機関と企業の協働（ハンメルたち 2024）",
      "Wikipedia の記事づくり（ゴーティエとソーチャック）",
      "人と AI エージェントのチーム（リウ 2026）",
@@ -1436,7 +1437,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.009",
+   "version": "1.010",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
