@@ -83,6 +83,7 @@
     "https://uminomae.github.io/project-design-theory/reader/emotion-history.html",
     "https://uminomae.github.io/project-design-theory/reader/emotion.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-contagion.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-processing-mine.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy-interpersonal.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
@@ -2485,6 +2486,34 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/emotional-processing-mine.html",
+   "path": "pd/reader/emotional-processing-mine.html",
+   "title": "感情処理のプロセス（私の場合） | プロジェクトデザイン",
+   "lang": "ja",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/acceptance.html",
+    "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-contagion.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-unconscious.html",
+    "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-other-boundary.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/value.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
    "path": "pd/reader/emotional-processing.html",
    "title": "感情処理とは | Project Design",
@@ -2494,7 +2523,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.060",
+   "version": "1.061",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -2515,13 +2544,13 @@
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-contagion.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-processing-mine.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/information-processing.html",
     "https://uminomae.github.io/project-design-theory/reader/inseparable-abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/interpretation.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html",
-    "https://uminomae.github.io/project-design-theory/reader/ldd-practice.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/love-trajectory.html",
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
@@ -5690,7 +5719,7 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.071",
+   "version": "1.072",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -5702,6 +5731,7 @@
     "https://uminomae.github.io/project-design-theory/reader/decision-making.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/effectuation.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-processing-mine.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/enneagram.html",
@@ -5967,7 +5997,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.033",
+   "version": "1.034",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -5978,6 +6008,7 @@
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/emotional-contagion.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-processing-mine.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
@@ -6598,6 +6629,7 @@
     "https://uminomae.github.io/project-design-theory/reader/emotion-history.html",
     "https://uminomae.github.io/project-design-theory/reader/emotion.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-contagion.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-processing-mine.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy-interpersonal.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
@@ -6845,7 +6877,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.031",
+   "version": "1.032",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"

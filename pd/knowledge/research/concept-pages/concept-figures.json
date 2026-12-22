@@ -3238,6 +3238,27 @@
       "zoom_title": "鍛え方と修行の仕方の図"
     },
     {
+      "id": "emotional-processing-mine-uml",
+      "page": "emotional-processing-mine",
+      "anchor": "READER-emotional-processing-mine.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-emotional-processing-mine.md の UML の印と、章「手順」の番号の節"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-emotional-processing-mine.svg",
+      "alt": "感情処理の六つの操作（心をそろえる・湧いたものに気づく・指さして、分ける・価値を感じ取る・受け容れて、消化する・渡す）と、考え方を書いたページの図。",
+      "caption": "六つの段と、考え方のページ（章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_practice_marks.py（正本 md の印と、章「手順」の番号の節から作る）",
+      "updated": "2026-12-23",
+      "stale_when": "印・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "感情処理のプロセス（私の場合）の図"
+    },
+    {
       "id": "ai-comprehension-debt-uml",
       "page": "ai-comprehension-debt",
       "anchor": "READER-ai-comprehension-debt.md の UML の印の近く（ページに開いて置く）",

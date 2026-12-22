@@ -322,13 +322,9 @@ pjdhiro は、プロジェクトの実務を、物の条件に合わせる環境
 
 </details>
 
-<details class="ps-sub" id="ep-practice" open><summary>pjdhiro の実践：在る、分ける</summary>
+<details class="ps-sub" id="ep-practice" open><summary>一事例：感情処理のプロセス（私の場合）</summary>
 
-pjdhiro は、感情処理の実践として、二つのことを意識している、と書いています。
-
-<strong>pjdhiro の見方：</strong>シンプルに二つのことを意識しています。たとえるならば、「光をあて、風で包む」ように。「在る」：心や思考に在るものに気づく。そのまま、ただ在る。「分ける」：曖昧なものを分ける（差異を明確にする）。分け合う（共有し、包み込む）。
-
-この実践は、「Love駆動開発：鍛える・修行する」の「[どう鍛えるのか、どう修行するのか](ldd-practice.html#ldd-practice)」にも置いています。
+このページは、感情処理という概念の説明です。pjdhiro が、湧いた感情を実際にどう受け止め、消化しているかは、事例のページ「[感情処理のプロセス（私の場合）](emotional-processing-mine.html)」（🚧 工事中）に分けて置いています。意識している二つのこと「在る」「分ける」も、そちらの「[意識しているのは「在る」と「分ける」](emotional-processing-mine.html#epm-two)」にあります。
 
 </details>
 

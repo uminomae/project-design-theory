@@ -354,7 +354,7 @@ def draw(m):
     for n, k, _ in m["ops"]:
         ls, fs = op_l[n], op_fs[n]
         for j, line in enumerate(ls):
-            tail = f'  <tspan fill="#94a3b8" font-size="15">問い {k}</tspan>' if j == len(ls) - 1 else ""
+            tail = f'  <tspan fill="#94a3b8" font-size="15">問い {k}</tspan>' if k and j == len(ls) - 1 else ""
             o.append(f'<text x="{cx + 16}" y="{oy[n] + 6 + 22 * j}" font-size="{fs}" fill="#0f172a">{e(line)}{tail}</text>')
     if m["who"]:
         o += people(m, cx, cw, cy, oy, not under)

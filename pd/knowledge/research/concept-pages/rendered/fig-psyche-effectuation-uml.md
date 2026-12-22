@@ -15,7 +15,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1240" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="エフェクチュエーションのクラス図。操作は6つ：なぜ、それをやるのか・手中の鳥・許容できる損失・クレイジーキルト・レモネード・飛行機のパイロット。右に、操作が頼るやり方のページ 13 枚を «use» の点線で、左に、考え方のページ 27 枚を関連の線で結ぶ。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="180" y="40" font-size="17" text-anchor="middle" fill="#64748b">関連（考え方を書いたページ）28 枚</text>
-<text x="1320" y="40" font-size="17" text-anchor="middle" fill="#64748b">«use»（やり方を書いたページ）13 枚</text>
+<text x="1320" y="40" font-size="17" text-anchor="middle" fill="#64748b">«use»（やり方を書いたページ）14 枚</text>
 <rect x="30" y="80" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="40" y="103" font-size="15" fill="#0f172a">心理的防衛機制とは</text>
 <rect x="30" y="120" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
@@ -81,7 +81,7 @@
 <rect x="1170" y="200" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="1180" y="215" font-size="13" fill="#0f172a">メンバーの自我の発達段階から、</text><text x="1180" y="230" font-size="13" fill="#0f172a">進め方をデザインする</text>
 <rect x="1170" y="240" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="1180" y="263" font-size="15" fill="#0f172a">感情処理とは</text>
+<text x="1180" y="263" font-size="15" fill="#0f172a">感情処理のプロセス（私の場合）</text>
 <rect x="1170" y="280" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="1180" y="295" font-size="13" fill="#0f172a">経営学の分析の枠組みを、いつ・どう使うか</text><text x="1180" y="310" font-size="13" fill="#0f172a"></text>
 <rect x="1170" y="320" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
@@ -93,11 +93,13 @@
 <rect x="1170" y="440" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="1180" y="463" font-size="15" fill="#0f172a">AI 壁打ちを調査に使う</text>
 <rect x="1170" y="480" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="1180" y="503" font-size="15" fill="#0f172a">良いの自滅</text>
+<text x="1180" y="503" font-size="15" fill="#0f172a">感情処理とは</text>
 <rect x="1170" y="520" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="1180" y="543" font-size="15" fill="#0f172a">仮説思考とは</text>
+<text x="1180" y="543" font-size="15" fill="#0f172a">良いの自滅</text>
 <rect x="1170" y="560" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="1180" y="583" font-size="15" fill="#0f172a">ものの見方の広さスクリーナー</text>
+<text x="1180" y="583" font-size="15" fill="#0f172a">仮説思考とは</text>
+<rect x="1170" y="600" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="1180" y="623" font-size="15" fill="#0f172a">ものの見方の広さスクリーナー</text>
 <path d="M570,554.0 C430,554.0 470,537.0 330,537.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <path d="M570,554.0 C430,554.0 470,577.0 330,577.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <path d="M570,554.0 C430,554.0 470,657.0 330,657.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
@@ -114,16 +116,17 @@
 <path d="M570,598.0 C430,598.0 470,1137.0 330,1137.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <path d="M930,598.0 C1070,598.0 1030,457.0 1160,457.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,452.0 L1170,457.0 L1156,462.0" fill="none" stroke="#475569" stroke-width="1.3"/>
 <path d="M930,598.0 C1070,598.0 1030,137.0 1160,137.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,132.0 L1170,137.0 L1156,142.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,598.0 C1070,598.0 1030,577.0 1160,577.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,572.0 L1170,577.0 L1156,582.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M930,598.0 C1070,598.0 1030,617.0 1160,617.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,612.0 L1170,617.0 L1156,622.0" fill="none" stroke="#475569" stroke-width="1.3"/>
 <path d="M570,642.0 C430,642.0 470,137.0 330,137.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <path d="M570,642.0 C430,642.0 470,97.0 330,97.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <path d="M570,642.0 C430,642.0 470,177.0 330,177.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <path d="M570,642.0 C430,642.0 470,217.0 330,217.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <path d="M570,642.0 C430,642.0 470,257.0 330,257.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <path d="M570,642.0 C430,642.0 470,297.0 330,297.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M930,642.0 C1070,642.0 1030,497.0 1160,497.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,492.0 L1170,497.0 L1156,502.0" fill="none" stroke="#475569" stroke-width="1.3"/>
 <path d="M930,642.0 C1070,642.0 1030,257.0 1160,257.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,252.0 L1170,257.0 L1156,262.0" fill="none" stroke="#475569" stroke-width="1.3"/>
 <path d="M930,642.0 C1070,642.0 1030,137.0 1160,137.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,132.0 L1170,137.0 L1156,142.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,642.0 C1070,642.0 1030,497.0 1160,497.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,492.0 L1170,497.0 L1156,502.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M930,642.0 C1070,642.0 1030,537.0 1160,537.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,532.0 L1170,537.0 L1156,542.0" fill="none" stroke="#475569" stroke-width="1.3"/>
 <path d="M930,642.0 C1070,642.0 1030,217.0 1160,217.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,212.0 L1170,217.0 L1156,222.0" fill="none" stroke="#475569" stroke-width="1.3"/>
 <path d="M930,642.0 C1070,642.0 1030,97.0 1160,97.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,92.0 L1170,97.0 L1156,102.0" fill="none" stroke="#475569" stroke-width="1.3"/>
 <path d="M570,686.0 C430,686.0 470,417.0 330,417.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
@@ -143,7 +146,7 @@
 <path d="M570,730.0 C430,730.0 470,257.0 330,257.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <path d="M930,730.0 C1070,730.0 1030,257.0 1160,257.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,252.0 L1170,257.0 L1156,262.0" fill="none" stroke="#475569" stroke-width="1.3"/>
 <path d="M930,730.0 C1070,730.0 1030,137.0 1160,137.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,132.0 L1170,137.0 L1156,142.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,730.0 C1070,730.0 1030,537.0 1160,537.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,532.0 L1170,537.0 L1156,542.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M930,730.0 C1070,730.0 1030,577.0 1160,577.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,572.0 L1170,577.0 L1156,582.0" fill="none" stroke="#475569" stroke-width="1.3"/>
 <path d="M930,730.0 C1070,730.0 1030,177.0 1160,177.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,172.0 L1170,177.0 L1156,182.0" fill="none" stroke="#475569" stroke-width="1.3"/>
 <path d="M930,730.0 C1070,730.0 1030,297.0 1160,297.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,292.0 L1170,297.0 L1156,302.0" fill="none" stroke="#475569" stroke-width="1.3"/>
 <path d="M930,730.0 C1070,730.0 1030,97.0 1160,97.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,92.0 L1170,97.0 L1156,102.0" fill="none" stroke="#475569" stroke-width="1.3"/>
