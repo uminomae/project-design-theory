@@ -351,7 +351,26 @@ McGinnis と Ostrom（2014）は、社会と生態のつながりを見る枠組
 <!--CP:stage-reception-->
 <!--OPEN-->
 
-🚧 工事中
+<a id="cf-stages"></a>同じ枠を渡されても、それが守る決まりに見える人もいれば、先を予測する道具に見える人も、いくつもある見方の一つに見える人もいそうです。このサイトは、同じ言葉が、受け取る人の発達の段階によって違って受け取られる、という仮説を基本に置いています（「[自我の発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)」）。ここでは、その仮説をこの枠に当てます。
+
+次の表は、段階ごとに、発達の研究者クック＝グロイターの記述と、そこから Claude が推測した受け取られ方を、一行に一対で並べたものです。
+
+<div id="cf-stages-table" data-peek-title="「創造の現状分析フレームワーク」の受け取られ方">
+
+<!--WORD-TABLE:creation-framework-->
+
+</div>
+
+「[陰に隠れる細かな事柄](#cf-details)」の章に挙げた取り違えのうち二つは、この表の受け取られ方と重なります。物事を五つの箱に振り分けるものと見る取り違えは順応の行に、この先に何が起きるかを当てる道具と見る取り違えは達成者の行に近いものです。どちらも、その段階の人だけに起きるとは言えません。
+
+ここで見たのは、枠そのものが何に見えるかです。手順に沿って使うときにどう読まれるかと、その読みのまま使える所は、やり方のページの「[段階によって、このやり方はどう読まれるか](creation-framework-use.html#cfu-stages)」にあります。
+<!--UML:assoc 自我の発達段階 | 段階で受け取られ方が違う-->
+
+<details><summary>出典</summary>
+
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認）。表は pp.25, 32, 34, 37–38, 48, 50, 53, 56, 64, 66, 77–78, 83, 88。頁はこの稿の刷りの頁。日本語は Claude の訳。
+
+</details>
 
 ## 保持論点
 
@@ -377,6 +396,7 @@ McGinnis と Ostrom（2014）は「WHY A FRAMEWORK?」の節を、Gale ほか（
 
 - McGinnis, M. D., & Ostrom, E. (2014). Social-ecological system framework: initial changes and continuing challenges. *Ecology and Society*, 19(2), 30. [doi:10.5751/ES-06387-190230](https://doi.org/10.5751/ES-06387-190230)
 - Gale, N. K., Heath, G., Cameron, E., Rashid, S., & Redwood, S. (2013). Using the framework method for the analysis of qualitative data in multi-disciplinary health research. *BMC Medical Research Methodology*, 13, 117. [doi:10.1186/1471-2288-13-117](https://doi.org/10.1186/1471-2288-13-117)
+- Cook-Greuter, S. R. (2013). *Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making*. 刊行前の稿。[著者が公開した PDF の写し（Internet Archive）](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)
 - Wallas, G. (1926). *The Art of Thought*. Jonathan Cape. [Internet Archive](https://archive.org/details/theartofthought)
 
 さまざまな分野の事例の原典（各事例の終わりにも置いています）：
