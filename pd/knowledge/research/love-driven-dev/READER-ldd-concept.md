@@ -329,6 +329,6 @@ Love駆動開発の見方も、年輪に近い形をしています。今ここ�
 
 <!--REF:心理学-->
 
-出典：Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin（第 6 章 Type Four。電子書籍で本文照合済。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso)で読める。頁は、電子書籍に埋められた印刷版の頁の印で書いた。pp.144–145・167）。訳は Claude。
+出典：Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin（第 6 章 Type Four。電子書籍で本文照合済。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso)で読める。頁は、電子書籍に埋められた印刷版の頁の印で書き、Internet Archive の印刷版の走査で照らし直した。pp.144–145・167）。訳は Claude。
 
 <!--REFS-PAGE:ldd-concept.html-->

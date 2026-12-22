@@ -1013,9 +1013,9 @@ C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200。進�
 
 <a id="ldd-kesson-drift"></a>欠けの感じは、いつも創ることへ向かうとはかぎりません。性格の型の記述に、その一つの例があります。リソとハドソンは、エニアグラムという性格の分類を書いた 1996 年の本で、芸術や美に向かって生きる型（タイプ 4）が、自分に何かが欠けているのに、それが何かは指させない、と感じていると書きます（p.139）。
 
-平均の段では、この欠けの感じが、創ることから別の埋め方へ逸れ始めます。創ることは続けていても、仕事は散発的になり、創造のより多くが、想像の中だけで起こるようになります（pp.149–150）。美しいものが感情に与える力を強めて、内の失われたものを埋めようともします（pp.149–150）。追い詰められると、愛してくれる人を見つけて、自分と人からの隔たりを越えようと、人に寄りかかるようにもなります（pp.163–164）。
+平均の段では、この欠けの感じが、創ることから別の埋め方へ逸れ始めます。創ることは続けていても、仕事は散発的になり、創造のより多くが、想像の中だけで起こるようになります（pp.149–150）。美しいものが感情に与える力を強めて、内の失われたものを埋めようともします（pp.149–150）。追い詰められると、愛してくれる人を見つけて、自分と人からの隔たりを越えようと、人に寄りかかるようにもなります（p.164）。
 
-健全な向きでは、感情と想像を越えた客観の何かに向かうことで自分を実現し、作ったものが客観になる、と書かれています（pp.165–167）。霊感に満ちた創造は、創る行いの中でしか保てない、とも書きます（pp.144–145）。
+健全な向きでは、感情と想像を越えた客観の何かに向かうことで自分を実現し、作ったものが客観になる、と書かれています（pp.166–167）。霊感に満ちた創造は、創る行いの中でしか保てない、とも書きます（pp.144–145）。
 
 同じ欠けが、創ることを動かすこともあれば、想像や寄りかかりへ逸れることもある、と読めます。分かれ目は、欠けを外の行いへ向けるか、内で埋めようとするかにあるように見えます。この読みは Claude の類推で、リソとハドソンが欠けを駆動源として書いているわけではありません。エニアグラムがどんな分類かは「[エニアグラムとは](enneagram.html)」にまとめています。
 
@@ -1025,7 +1025,7 @@ C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200。進�
 
 <!--REF:心理学-->
 
-出典：Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin（第 6 章 Type Four。電子書籍で本文照合済。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso)で読める。頁は、電子書籍に埋められた印刷版の頁の印で書いた。pp.139・144–145・149–150・163–167）。訳は Claude。
+出典：Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin（第 6 章 Type Four。電子書籍で本文照合済。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso)で読める。頁は、電子書籍に埋められた印刷版の頁の印で書き、Internet Archive の印刷版の走査で照らし直した。pp.139・144–145・149–150・164・166–167）。訳は Claude。
 
 </details>
 
@@ -1037,7 +1037,7 @@ C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200。進�
 
 | 読むもの | どこから | 無料で読める写し |
 |---|---|---|
-| リソとハドソン『Personality Types』改訂版（1996）第 6 章 Type Four | 章の頭（pp.134–139）・レベル 1 の節（pp.142–146）・統合の向き（pp.165–167） | [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso)（英語。貸し出し） |
+| リソとハドソン『Personality Types』改訂版（1996）第 6 章 Type Four | 章の頭（pp.134–139）・レベル 1 の節（pp.142–146）・統合の向き（pp.166–167） | [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso)（英語。貸し出し） |
 
 </div>
 
