@@ -1,6 +1,6 @@
 # 会議とは
 
-<!-- 工事中の枠（2026-12-20）。reader/meeting.html に組み立てる（noindex）。種類は標準ライブラリ（std-lib）。目次「人間関係のスキルのガイド」の括り「集まりの中で、感情を処理するしくみ」から呼ばれる。中身は原典を調べてから書く。 -->
+<!-- 工事中の枠（2026-12-20）。reader/meeting.html に組み立てる（noindex）。種類は標準ライブラリ（std-lib）。目次「人間関係のスキルのガイド」から呼ばれる。中身は原典を調べてから書く。 -->
 
 <div class="reader-lead glow-card" id="meeting-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いを受けて Claude が置いた、会議という概念を解説するページです。</p>

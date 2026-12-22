@@ -28,7 +28,7 @@
 <!--UML:attr 要る共通の知識 | 共通の言葉・意味・利害と重くなる-->
 <!--UML:attr 当たり方 | 知識を移す・訳す・作り変える-->
 <!--UML:attr 境目にある違い | 意味だけでなく利害も違う-->
-<!--UML:attr 合わない当たり方 | 利害が違う境目に移すと、食い違いと硬直が起きる-->
+<!--UML:attr 合わない当たり方 | 利害の境目に移すと、食い違いと硬直が起きる-->
 
 出典：Carlile, P. R. (2004). [The Dynamics of Firm Knowledge and Competitive Advantage: A Framework and Case Example](https://warwick.ac.uk/fac/soc/wbs/conf/olkc/archive/oklc6/papers/carlile.pdf)（学会の発表原稿。原稿の日付は 2004 年 12 月 16 日で、2005 年 3 月 17〜19 日の第 6 回 OKLC〔[会議の記録](https://warwick.ac.uk/fac/soc/wbs/conf/olkc/archive/oklc6/)〕で発表。本文で確認。pp.5–7）。
 

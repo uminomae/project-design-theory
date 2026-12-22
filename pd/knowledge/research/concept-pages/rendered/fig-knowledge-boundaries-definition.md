@@ -36,7 +36,7 @@
 </a>
 <a class="uml-link" href="#カーライルは知識の境目をどう分けたか" aria-label="性質「合わない当たり方」の章へ"><title>性質「合わない当たり方」の章へ</title>
 <rect class="uml-link__hit" x="306.0" y="353" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="318.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">合わない当たり方：利害が違う境目に移すと、食い違いと硬直が起きる</text>
+<text class="uml-link__name" x="318.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">合わない当たり方：利害の境目に移すと、食い違いと硬直が起きる</text>
 </a>
 <polyline points="600,448 600.0,428.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,412 L608.0,428.0 L592.0,428.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="612" y="440" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 込み入り方</text>
