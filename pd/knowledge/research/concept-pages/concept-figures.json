@@ -2324,7 +2324,7 @@
       ],
       "status": "live",
       "image": "../assets/img/concept-ldd-love-definition.svg",
-      "alt": "「Love と呼びたいもの」をクラスとして描き、指すもの・言葉の当て方・入りうるもの・中心と場と渦・つながり・物差し・たとえの七つの属性と、Love との区別、Love駆動開発への線、四つの制約を添えた図。",
+      "alt": "「Love と呼びたいもの」をクラスとして描き、指すもの・言葉の当て方・入りうるもの・中心と場と渦・つながり・物差し・たとえ・働きの八つの属性と、Love との区別、Love駆動開発への線、四つの制約を添えた図。",
       "caption": "Love と呼びたいものを一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
