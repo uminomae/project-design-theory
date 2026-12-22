@@ -2314,6 +2314,27 @@
       "zoom_title": "Love駆動開発のクラス図"
     },
     {
+      "id": "ldd-love-definition",
+      "page": "ldd-love",
+      "anchor": "READER-ldd-love.md の今の答えのすぐ後",
+      "purpose": "Love と呼びたいものを一つのクラスとして、指すもの・言葉の当て方と、Love・Love駆動開発とのつながりで見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-ldd-love.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-ldd-love-definition.svg",
+      "alt": "「Love と呼びたいもの」をクラスとして描き、指すもの・言葉の当て方の二つの属性と、Love との区別、Love駆動開発への線、一つの制約を添えた図。",
+      "caption": "Love と呼びたいものを一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-23",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "Love と呼びたいもののクラス図"
+    },
+    {
       "id": "life-drivers-definition",
       "page": "life-drivers",
       "anchor": "READER-life-drivers.md の冒頭の「今の答え」のすぐ後（「はじめに」の PART の前）",

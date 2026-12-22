@@ -1994,6 +1994,21 @@
    ],
    "from": "description"
   },
+  "reader/ldd-love.html": {
+   "title": "Love駆動開発：Love と呼びたいもの",
+   "image": "assets/ogp/love-driven-dev-dark.jpg",
+   "alt": "Love駆動開発：Love と呼びたいもの",
+   "overview": [
+    {
+     "label": "問い",
+     "text": "温かい気持ちが湧いていない晩にも、体が動いて、あとから愛と呼ばれることがあります。そのとき人を動かしていたものは、何でしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "Love のいちばん狭い切り取り方は、恋や好意のような感情です。pjdhiro は、その感情も含めて、それらを動かしているものを、Love と呼びたいと考えています。"
+    }
+   ]
+  },
   "reader/ldd-physics.html": {
    "title": "Love駆動開発：物理と、構造はどこまで似ているか",
    "image": "assets/ogp/love-driven-dev-dark.jpg",
@@ -3117,7 +3132,7 @@
     },
     {
      "label": "今の答え",
-     "text": "語を説明するページ・原典の訳・問いを立てて探るページが多く、このサイト向けに足した型のどれにも当たらない残り（その他）は少ないです（各ページの印で数えた 255 枚のうち、語の説明の pdTerm 79 枚・原典の訳の pdTranslation 29 枚・問いの pdInquiry 24 枚、その他は concept 16 枚・task 1 枚・reference 4 枚）。 多い型は、どれも DITA の元の型から特殊化して、このサイト向けに足した十一の型の一つです（章「読み替え：DITA の型を、このサイトに当てる」）。"
+     "text": "語を説明するページ・原典の訳・問いを立てて探るページが多く、このサイト向けに足した型のどれにも当たらない残り（その他）は少ないです（各ページの印で数えた 256 枚のうち、語の説明の pdTerm 80 枚・原典の訳の pdTranslation 29 枚・問いの pdInquiry 24 枚、その他は concept 16 枚・task 1 枚・reference 4 枚）。 多い型は、どれも DITA の元の型から特殊化して、このサイト向けに足した十一の型の一つです（章「読み替え：DITA の型を、このサイトに当てる」）。"
     }
    ]
   },

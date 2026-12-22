@@ -883,19 +883,20 @@ Love駆動開発を、入力と出力を持つ仕組みの図として描けな�
 
 <!--OPEN-->
 
-この読み物が Love と呼びたいものとは、何でしょうか。
+<a id="ldd-love"></a>この読み物が Love と呼びたいものとは、何でしょうか。
 
-愛を、胸の中に湧く温かい気持ちの一つと見ると、次のような晩は愛に入らなくなります。生まれたばかりの子を育てている親が、夜中に何度も泣き声で起こされ、眠くて苛立ち、温かい気持ちなどどこにも無いまま、それでも起きて抱き上げていることがあります。その晩、気持ちは湧いていなかったのに、体は動き続けていました。あとで振り返って、人はそれも愛と呼びます。
+Love のいちばん狭い切り取り方は、恋や好意のような感情です。pjdhiro が Love と呼びたいのは、その感情も含めて、それらを動かしているものです。<!--出どころ:decisions 2026-11-09-->
 
-第一部の終わりの章「[Love という言葉は、何を指してきたか](#ldd-love-history)」で見たとおり、Love と呼ばれてきたものを並べると、とても広くなります。この広さをどう扱うかについて、pjdhiro はこう話しています。
+この章の本文は、別のページに分けました。
 
-<a id="ldd-love"></a><strong>pjdhiro の見方：</strong>Loveとは何か？で、Loveと呼ばれるものを列挙していったら広くなるよね。そこを出発点にしていくといいよね。それの駆動源を。場なのか渦なのか。ヒントは受容と信頼という感情。もしくは価値とは？で当てたいろんな側面に同じ言葉を当ててる可能性。Loveという場でLoveの揺らぎと衝突、そこでLoveが生まれて、Loveの束になる。そんな感じの。
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ldd-love.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：Love と呼びたいもの</span><span class="reader-linkcard__sub">この言い方が切り出されたわけと、一旦の定義。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-love.html</span></span>
+</a>
+</div>
 
-同じ一つの言葉が、いろいろな面に当てられているのかもしれません。人は、認知しやすい大きさの渦に名前を当てます（「[言葉は、波間に見えた渦の名前](ldd-creation.html#ldd-vortex)」の畳み）。Love のいちばん狭い切り取り方は、恋や好意のような感情です。pjdhiro が Love と呼びたいのは、その感情も含めて、それらを動かしているものです。pjdhiro には、これを Love と言い切るほどの自信はなく、この読み物が「Love と呼びたいもの」と書くのは、そのためです。
-
-Love という言葉そのものも、読む人の心の状態によって、違うものとして受け取られうるのかもしれません。段階の記述を根拠にして推測した受け取られ方は、<!--WORD-PEEK:love-->の表で見られます。
-
-🚧 第一部の終わりの章に並べたものの一つ一つについて、その駆動源を問うところは、工事中です。
+<!--MOVED-ANCHORS:ldd-love.html-->
 
 ## Love と呼びたいものは、何でないか
 
