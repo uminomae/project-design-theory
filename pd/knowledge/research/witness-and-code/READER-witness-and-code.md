@@ -1,6 +1,6 @@
 # 自己は計算機科学で記述するとどうなるのか
 
-<!-- 下書き（2026-12-18）。組み立て（HTML の生成）にも穴の表にも入れていない。読者に出すかは pjdhiro が決める。種類はアダプタ（adapter）。親は概念ページ「目撃者とは」（../witness/READER-witness.md・まだ下書き）。材料と照合の状態は同じディレクトリの README.md と SURVEY-A〜F。このページに載せたのは、本文照合済の出典だけ。 -->
+<!-- 工事中（2026-12-18 に書き始めた）。reader/witness-and-code.html に組み立てる（noindex）。読者に出すかは pjdhiro が決める。種類はアダプタ（adapter）。親は概念ページ「目撃者とは」（../witness/READER-witness.md）。このページに載せたのは、本文照合済の出典だけ。 -->
 
 <div class="reader-lead glow-card" id="wc-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いに、Claude が原典を調べて答え、目撃者（見ていて見られない自己）を、計算機科学の自分を扱うプログラムと自己の模型の論につないでいます。</p>

@@ -153,7 +153,7 @@ David Tong の講義ノート「Quantum Field Theory」の 0 章・2.1 節・2.3
 
 <details><summary>出典</summary>
 
-- Tong, D. *Quantum Field Theory*（University of Cambridge Part III Mathematical Tripos の講義ノート）. [講義ノートのページ](https://davidtong.org/teaching/quantum-field-theory/)。引いた所：0 章 Introduction（1 章の PDF の冒頭）・2.1 節・2.3 節・2.3.1 節・2.3.2 節・2.4 節・5.1〜5.3 節
+- Tong, D. (2006–2007). *Quantum Field Theory*（University of Cambridge Part III Mathematical Tripos の講義ノート）. [講義ノートのページ](https://davidtong.org/teaching/quantum-field-theory/)。引いた所：0 章 Introduction（1 章の PDF の冒頭）・2.1 節・2.3 節・2.3.1 節・2.3.2 節・2.4 節・5.1〜5.3 節
 - The Royal Institution.「[Quantum Fields: The Real Building Blocks of the Universe - with David Tong](https://www.youtube.com/watch?v=zNVQfWC_evg)」（YouTube）
 
 </details>

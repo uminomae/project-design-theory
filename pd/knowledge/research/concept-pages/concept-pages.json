@@ -757,7 +757,7 @@
       "type": "concept",
       "src": "pd/knowledge/research/consciousness-hypothesis/READER-consciousness-hypothesis.md",
       "html": "pd/reader/consciousness-hypothesis.html",
-      "words": [],
+      "words": ["mind-body-between"],
       "figure_now": "yes",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "yes", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {}

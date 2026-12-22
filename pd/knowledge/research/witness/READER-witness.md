@@ -6,7 +6,7 @@
 <p>このページは、pjdhiro の問いに Claude が原典を調べて答え、目撃者という概念を解説しています。</p>
 <p>問い：目撃者とは、何を指す語で、どう言われてきたのでしょうか。</p>
 <p>今のところの答え：目撃者は、「じかに見る者」を指すサンスクリットの sākṣin の訳語で、行為せずに見る自己の呼び名として使われてきました。</p>
-<p>骨格：一旦の定義を先に置き、ウパニシャッドからウィルバーまでの言われ方と語の来歴、語が切り出された訳と陰の事柄を見て、このサイトでの使い方へと進みます。</p>
+<p>骨格：一旦の定義を先に置き、ウパニシャッドからウィルバーまでの言われ方と語の来歴、語が切り出されたわけと陰の事柄を見て、このサイトでの使い方へと進みます。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -158,7 +158,7 @@
 - アヌルッダ『アビダンマッタ・サンガハ』4.8・4.10 と注『ヴィバーヴィニー』（第 1 章の前の、勝義の法の注）：Vipassana Research Institute のチャッタ・サンガーヤナ版の XML（[`romn/abh07t.nrf.xml`](https://github.com/VipassanaTech/tipitaka-xml/blob/master/romn/abh07t.nrf.xml)）。訳は Claude。
 - ヒューム『人間本性論』1.4.6 と付録：L. A. Selby-Bigge 編 *A Treatise of Human Nature*, Oxford: Clarendon Press, 1888, pp.252–253・633–636（[Internet Archive の走査](https://archive.org/details/atreatiseofhuman00humeuoft)）。
 - ACT：Zhang, C.-Q., Leeming, E., Smith, P., Chung, P.-K., Hagger, M. S., & Hayes, S. C. (2018). [Acceptance and Commitment Therapy for Health Behavior Change: A Contextually-Driven Approach](https://doi.org/10.3389/fpsyg.2017.02350). *Frontiers in Psychology* 8, 2350（節「Self-as-Context」）。
-- オファロンの STAGES：🚧 出典は工事中（照合の記録はこのサイトのスクリーナーの調べにある。公開の文に引けるかを確かめる）。
+- オファロンの STAGES：O'Fallon, T. (2020). [States and STAGES: Waking up Developmentally](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf). *Integral Review* 16(1)（6.5 の取り違えは p.30）。
 - ほかは前の章の出典と同じ。
 
 </details>
@@ -189,7 +189,7 @@ pjdhiro のこの書き方が、目撃者の言い方のどれに近いかは、
 
 このページから派生するページ：
 
-- 🚧 工事中：自己は計算機科学で記述するとどうなるのか（目撃者を自己として、計算機科学の語で書くアダプタ。目撃者と自己を同じとする原典・分ける原典は、<a href="#wt-details">目撃者の陰に隠れる細かな事柄</a>の並びを参照する）
+- [自己は計算機科学で記述するとどうなるのか](witness-and-code.html)（目撃者を自己として、計算機科学の語で書くアダプタ。目撃者と自己を同じとする原典・分ける原典は、<a href="#wt-details">目撃者の陰に隠れる細かな事柄</a>の並びを参照する）
 
 ## 発達の段階によって、どう受け取られうるか
 
