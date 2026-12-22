@@ -8,7 +8,6 @@ let _credit;
 let _controlGuide;
 let _surfaceBtn;
 let _articlesSection;
-let _graphicSwitcher;
 let _devVersionInline;
 
 let _cleanup = null;
@@ -21,7 +20,6 @@ export function initScrollUI() {
     _controlGuide = document.getElementById('control-guide');
     _surfaceBtn = document.getElementById('surface-btn');
     _articlesSection = document.getElementById('articles-section');
-    _graphicSwitcher = document.getElementById('graphic-switcher');
     _devVersionInline = document.getElementById('dev-version-inline');
 
     if (_surfaceBtn) {
@@ -54,7 +52,7 @@ export function getScrollProgress() {
 export function updateScrollUI(scrollProg, breathVal) {
     const topFade = Math.max(0, 1 - scrollProg * 4);
 
-    updateOverlayFade(scrollProg, breathVal);
+    updateOverlayBreath(breathVal);
 
     if (_credit) {
         _credit.style.opacity = topFade;
@@ -62,11 +60,6 @@ export function updateScrollUI(scrollProg, breathVal) {
 
     if (_controlGuide) {
         _controlGuide.style.opacity = topFade;
-    }
-
-    if (_graphicSwitcher) {
-        _graphicSwitcher.style.opacity = topFade;
-        _graphicSwitcher.style.pointerEvents = topFade < 0.1 ? 'none' : '';
     }
 
     if (_devVersionInline) {
@@ -116,27 +109,21 @@ function updateArticlesFocusability(scrollProg) {
     });
 }
 
-function updateOverlayFade(scrollProg, breathVal) {
+// 左下の題の呼吸だけを描く。読み始めたら消すのは CSS（body.is-scrolled・shell-content.css）が HOME と同じ境で行う
+function updateOverlayBreath(breathVal) {
     if (!_overlay) return;
 
-    const scrollFade = Math.max(0, 1 - scrollProg * 3.3);
-
-    if (toggles.htmlBreath && scrollFade > 0) {
+    if (toggles.htmlBreath) {
         const opacity = breathConfig.htmlMinOpacity
             + breathVal * (breathConfig.htmlMaxOpacity - breathConfig.htmlMinOpacity);
         const blur = breathConfig.htmlMaxBlur * (1 - breathVal);
         const scale = breathConfig.htmlMinScale + breathVal * (1 - breathConfig.htmlMinScale);
-        _overlay.style.opacity = opacity * scrollFade;
+        _overlay.style.opacity = opacity;
         _overlay.style.filter = `blur(${blur}px)`;
         _overlay.style.transform = `scale(${scale})`;
-        _overlay.style.pointerEvents = '';
-    } else if (scrollFade > 0) {
-        _overlay.style.opacity = breathConfig.htmlMaxOpacity * scrollFade;
+    } else {
+        _overlay.style.opacity = breathConfig.htmlMaxOpacity;
         _overlay.style.filter = 'none';
         _overlay.style.transform = 'scale(1)';
-        _overlay.style.pointerEvents = '';
-    } else {
-        _overlay.style.opacity = '0';
-        _overlay.style.pointerEvents = 'none';
     }
 }

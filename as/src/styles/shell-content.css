@@ -8,7 +8,6 @@
   display: flex;
   align-items: center;
   gap: 0.1rem;
-  transition: opacity 0.6s ease;
 }
 
 .graphic-switcher-label {
@@ -147,6 +146,24 @@
   transform: scale(0.95);
   transform-origin: left bottom;
   will-change: opacity, filter, transform;
+}
+
+/* 左下の題と、左上の背景の切り替えは、HOME の左下の文（home-gallery.css の .hero-notice）と同じ境（body.is-scrolled）と速さで消す。
+   #overlay 自身の濃さは呼吸の動き（scroll-ui.js）が毎フレーム書くので、中の部品の方を消す（2026-12-22） */
+#overlay > *,
+#graphic-switcher {
+  transition: opacity 0.6s ease, visibility 0.6s ease, color 0.4s ease;
+}
+
+body.is-scrolled #overlay > *,
+body.is-scrolled #graphic-switcher {
+  opacity: 0;
+  visibility: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #overlay > *,
+  #graphic-switcher { transition: none; }
 }
 
 #overlay a {
