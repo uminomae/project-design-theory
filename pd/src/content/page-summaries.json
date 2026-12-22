@@ -731,10 +731,17 @@
     "title": "Love-Driven Development: Where are the words of business misunderstood?",
     "overview": [
      {
-      "text": "How to check the words one has received, looked at with three words often used in business settings: vision, the words of the mind (psychological safety, GRIT, resilience, intrinsic motivation, negative capability, conflict, entrepreneurship), and value creation. A chapter of Part 7 of \"What I Want to Call Love-Driven…"
+      "label": "Question",
+      "text": "Where are words often used in business settings, such as vision, the words of the mind and value creation, misunderstood?"
+     },
+     {
+      "text": "The use of checking the words one has received is looked at with three words often used in business settings: vision, the words of the mind, and value creation."
+     },
+     {
+      "label": "Current answer",
+      "text": "Words of the mind such as psychological safety and GRIT are often written about, on the side of theory, as matters of groups and relations, yet in the field they tend to be taken as abilities, qualities or states inside a person. Each word works as it is in the settings it fits, and misunderstanding arises where the viewpoints differ. With vision, deciding on a single source makes you feel you have understood, and the search stops. The phrase value creation tends to be taken to mean that value is embedded in a product and that creation is done by creators; in pjdhiro's view, creation is not only an ability of the individual."
      }
-    ],
-    "from": "description"
+    ]
    }
   },
   "reader/c4-model.html": {
@@ -2679,6 +2686,15 @@
     "overview": [
      {
       "text": "This page goes through pjdhiro's five views, one chapter each. It starts with initializing (shikan), and goes on to merging, matching, splitting into factors and modeling. After that come pjdhiro's aim and the cautions for use. At the end, it lists pages that help with responding after the analysis."
+     },
+     {
+      "text": "It deals not with a lofty ability, but with a plain ability that all people share and use in everyday life."
+     },
+     {
+      "text": "Because it cannot be fully described in words, the page lights it from three viewpoints, like the blind men describing an elephant: Eastern books of the ninja arts, Western research in psychiatry and clinical psychology, and an anime song that wishes for the growth of young children."
+     },
+     {
+      "text": "pjdhiro chose three sources that are as uncorrelated and far apart as possible. The space between them is left to the reader's analogy; views that fill it can be found through the guide (Interpersonal Skills, in Japanese)."
      }
     ]
    }
