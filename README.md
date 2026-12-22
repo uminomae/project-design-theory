@@ -93,7 +93,7 @@ repo を取得できない LLM には、上の節の raw の URL か、[llms.txt
 読む量は、窓の大きさに合わせて三段にします。
 
 1. 必ず（約 10 万トークン）：`stance.md` と `corrections.md` の全文（上の節の raw）、読み物の公開ページの冒頭の概要と各部の頭。
-2. 余裕があれば（約 20 万トークン）：正本 `READER-love-driven-dev.md` の全文（[raw](https://raw.githubusercontent.com/uminomae/project-design-theory/main/pd/knowledge/research/love-driven-dev/READER-love-driven-dev.md)）。窓に入りきらなければ、部（`<!--PART:` の印）ごとに読みます。
+2. 余裕があれば（約 7 万字）：正本 `READER-love-driven-dev.md` の全文（[raw](https://raw.githubusercontent.com/uminomae/project-design-theory/main/pd/knowledge/research/love-driven-dev/READER-love-driven-dev.md)）。窓に入りきらなければ、部（`<!--PART:` の印）ごとに読みます。
 3. あとは題材に合わせて開きます。
    - 題材が repo の中で扱われているか：DOI・題・著者名で repo を検索します。読み物がすでに扱っていれば、それをなぞらず、足せる所を書きます。
    - 心の守り：[心理的防衛機制とは](https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html)
