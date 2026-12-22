@@ -3322,6 +3322,27 @@
       "zoom_title": "AI 壁打ちでの自己分析を、一つのクラスとして描いた図"
     },
     {
+      "id": "ai-kabeuchi-uml",
+      "page": "ai-kabeuchi",
+      "anchor": "READER-ai-kabeuchi.md の概要の注意のすぐ後（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-ai-kabeuchi.md の UML の印と章・小見出し"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-ai-kabeuchi.svg",
+      "alt": "AI 壁打ちでの調べものを、一つのクラスとして描いた図。行う人は pjdhiro。操作は順に五つ。1 どの論も、象の一面として並べる（向ける先は、論と、AI の答え）、2 重ねて、言葉にし得ない所を指し示す（並べた面）、3 原典に当たって削る（AI の書いたもの）、4 ずれを書き留め、毎回読む指示に入れる（判断のずれ）、5 くり返す誤りは、自動の検査に移す（くり返した誤り）。左に、章が案内するページが並ぶ。",
+      "caption": "五つのやり方と、向ける先（印と章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_practice_marks.py（正本 md の印と章から作る）",
+      "updated": "2026-12-23",
+      "stale_when": "印・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "AI 壁打ちでの調べものを、一つのクラスとして描いた図"
+    },
+    {
       "id": "stage-descriptions-definition",
       "page": "stage-descriptions",
       "anchor": "READER-stage-descriptions.md の冒頭の UML の印のすぐ後",

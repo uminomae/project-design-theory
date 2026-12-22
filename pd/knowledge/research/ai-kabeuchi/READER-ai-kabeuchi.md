@@ -36,6 +36,12 @@ AI は間違えることがあるのに、なぜ AI 壁打ちを、調べるこ�
 
 <p class="reader-lead"><span class="reader-lead__label">注意</span>pjdhiro の実践の一事例です。</p>
 
+ここから見ていくやり方を、プログラミングのクラスにたとえて、一つのクラスが持つ操作として描くと、次の図になります。
+
+<!--UML:operations AI 壁打ちでの調べもの | pjdhiro | このページ-->
+
+<!--FIGURE:ai-kabeuchi-uml-->
+
 ## AI は、どんなふうに間違えるのか
 
 <!--OPEN-->
@@ -73,6 +79,8 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <!--OPEN-->
 
+<!--UML:on 論と、AI の答え-->
+
 <a id="kb-face"></a>AI と壁打ちすると、一つの問いに、いくつもの分野の論が返ってきます。このサイトは、そのどれか一つを選ばず、どれも象の一面として並べます。
 
 ### 一つの論から、結論を導かない
@@ -96,6 +104,8 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 ## 重ねて、言葉にし得ない所を指し示す
 
 <!--OPEN-->
+
+<!--UML:on 並べた面-->
 
 <a id="kb-insight"></a>一面を重ねて全体の形を見る、というのは、何をしていることなのか。重ねると、形の芯はここではないか、と指せる所が出てくることがあります。言葉にし得ない所を指し示す洞察を、AI に促せないかと試行錯誤している、今のやり方です。洞察の語がこれまでどう言われてきたかと、このサイトの仮の定義は、「[洞察とは](../reader/insight.html)」にまとめています。
 
@@ -121,6 +131,8 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 ### 原典に当たって削る
 
+<!--UML:on AI の書いたもの-->
+
 <a id="kb-cut"></a>AI の書いたものは、原典にあるか、自分が理解できるかで確かめ、根拠の無いものは外します（今の決まり：「[調べ方と原典の照合](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/sources.md)」）。
 
 ほかの言葉で言い直すと、次の二つに当たります。
@@ -138,6 +150,8 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 ### ずれを書き留め、毎回読む指示に入れる
 
+<!--UML:on 判断のずれ-->
+
 <a id="kb-eval"></a>pjdhiro は、Claude の書いたものをレビューし、pjdhiro の判断と Claude の判断がずれたところを、その理由と一緒に書き留めています。書き留めた判断は、Claude が書き始める前に毎回読む指示に入れています（「[AI協働の進め方](ai-collab.html)」）。
 
 LLM の言葉で言うと、人の判断を正解とした評価セット（eval）を集め、読ませた文脈から振る舞いを変えていることになります（くわしくは「[AI協働の進め方](ai-collab.html#ac-eval)」の評価セット）。
@@ -151,6 +165,8 @@ LLM の言葉で言うと、人の判断を正解とした評価セット（eval
 指示に入れても、同じずれがくり返されることはあります。誤りの型の文書には、くり返した回数も型ごとに書き留めています。
 
 ### くり返す誤りは、自動の検査に移す
+
+<!--UML:on くり返した誤り-->
 
 <a id="kb-check"></a>くり返した誤りのうち、機械で見分けられるものは、自動の検査に移しています（「[AI協働の進め方](ai-collab.html)」）。たとえば、読み物の出典に、原典へのリンクが付いているかを見る検査があります（[check-source-links.mjs](https://github.com/uminomae/project-design-theory/blob/main/scripts/check-source-links.mjs)）。人が毎回目で見る所を減らし、判断の要る所にだけ目を向けるためです。
 

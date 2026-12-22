@@ -23,6 +23,8 @@
 - 三つ目の欄「このページ」（試し 9）：<!--UML:operations クラスの名 | 行う人 | このページ-->。クラスを形にする概念ページが無く、
   このページ自身が形にする、と言う。
 - 四つ目の欄「順なし」（試し 10・2026-12-23）：章を操作として読む形で、章の並びが行う順でないページに書く。番号を付けない。
+- 小見出しの操作（試し 11・2026-12-23）：章を操作として読む形で、on を小見出し（###）の中に置くと、その小見出しが操作になる。
+  章の見出しが操作の名でなく、中の小見出しが一つずつ操作を書いている章に使う。同じ章で、章と小見出しの両方には置けない。
 - 表の列と線の種類の対応は、ここで一度だけ決める（COLUMNS）。ページごとには書かない。
   やり方を書いたページ → «use»（その操作をするとき頼るやり方）
   考え方を書いたページ → 関連（Association）
@@ -86,7 +88,16 @@ def parse(md):
                 if tt:
                     titles[p] = tt.group(1).strip()
     ops, on = [], {}
+    secs = []
     for sec in re.split(r"\n## ", md)[1:]:
+        subs = re.split(r"\n### ", sec)
+        if by_head and any(ON.search(s) for s in subs[1:]):  # on が小見出しの中にある章は、小見出しを操作として読む（試し 11）
+            if ON.search(subs[0]):
+                raise ValueError(f"章「{subs[0].split(chr(10), 1)[0]}」の頭と小見出しの両方に on の印がある（どちらか）")
+            secs += subs[1:]
+        else:
+            secs.append(sec)
+    for sec in secs:
         head = sec.split("\n", 1)[0]
         o = ON.findall(sec)
         # 読むのは、目印の class「uml-ops」を持つ div の中の表だけ（2026-12-21）
