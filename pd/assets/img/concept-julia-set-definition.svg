@@ -57,7 +57,7 @@
 <text x="1172.0" y="196" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
 <text x="923.0" y="212" font-size="14" text-anchor="start" fill="#334155">実現</text>
 <rect x="20" y="492" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="526" font-size="17" text-anchor="start" fill="#0f172a">{写しを、合同な形と読まない（少しゆがんだ写し）}</text>
+<text x="36" y="526" font-size="17" text-anchor="start" fill="#0f172a">{写しを、合同な形と読まない（ゆがんだ写し）}</text>
 <text x="36" y="558" font-size="17" text-anchor="start" fill="#0f172a">{どんな式の地図にも現れる、と読まない（族と円板の条件がある）}</text>
 <text x="36" y="590" font-size="17" text-anchor="start" fill="#0f172a">{数学の外の話に重ねるたとえを、数学の主張と読まない}</text>
 <polyline points="900.0,392 1192,392 1192,552.0 1180,552.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
