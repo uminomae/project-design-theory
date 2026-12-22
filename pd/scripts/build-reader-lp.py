@@ -2516,7 +2516,7 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     # front matter を剥がす
     m = re.match(r"^---\n.*?\n---\n", md, re.S)
     body_md = md[m.end():] if m else md
-    # 公開の HTML のソースに出すコメントは、ひな形の頭の二つ（生成物の案内・LLM READER ORIENTATION）だけ（2026-12-23）。
+    # 公開の HTML のソースに出すコメントは、ひな形に書いたもの（生成物の案内・LLM READER ORIENTATION・メニューの注など）だけ（2026-12-23）。
     # 正本 md の題のすぐ下のコメント（工事中・組み立てる先・種類・移した経緯など）は作業の記録なので、出さない。
     # ページ全体の状態を読者に伝えるのは、ひな形の帯の「注記：」（芯 6 の置き場の表）で、このコメントではない。
     body_md = re.sub(r"\A(# [^\n]*\n\s*)<!--.*?-->[ \t]*\n", r"\1", body_md, count=1, flags=re.S)
