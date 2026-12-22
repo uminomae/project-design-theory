@@ -17,7 +17,7 @@ commit のたびに 0.001 上がる版を、題の隣に出す（Love駆動開�
 
 使い方：
   python3 pd/scripts/reader_version.py           ページごとの今の版を出す
-  python3 pd/scripts/reader_version.py --check   生成物の版と最終レビューの行が今の数と台帳に合うかを見る（合わなければ 1）
+  python3 pd/scripts/reader_version.py --check   生成物の版と最終レビューの行が今の数と台帳に合うか、台帳の commit が今の枝の履歴にあるかを見る（合わなければ 1）
 """
 from __future__ import annotations
 
@@ -141,7 +141,9 @@ def notice(name: str) -> str | None:
 def check() -> int:
     import review_log
 
-    bad = review_log.check_ledger()
+    if review_log.check_ledger():
+        return 1  # 台帳の commit が無いと、最終レビューの行を組めない。先に台帳を直す
+    bad = 0
     for name in pages():
         out = output_path(name)
         text = out.read_text(encoding="utf-8")

@@ -141,8 +141,18 @@ def render_en(name: str, data: dict | None = None) -> str:
     return line
 
 
+def _on_branch(commit: str) -> bool:
+    """commit が今の枝（HEAD）の履歴にあるか。
+
+    手元の git に在るだけでは足りない。載せ直し（rebase）で番号が変わる前の commit は手元にだけ残り、
+    新しい clone（GitHub の Check）には無く、公開ページの正本へのリンクも開けない（2026-12-22）。
+    """
+    r = subprocess.run(["git", "merge-base", "--is-ancestor", commit, "HEAD"], cwd=ROOT, capture_output=True)
+    return r.returncode == 0
+
+
 def check_ledger() -> int:
-    """台帳の行が、ページ・commit・版の数え方と合うかを見る。合わなければ 1。"""
+    """台帳の行が、ページ・commit・版の数え方と合い、commit が今の枝の履歴にあるかを見る。合わなければ 1。"""
     bad = 0
     data = load()
     known = reader_version.pages()
@@ -152,6 +162,13 @@ def check_ledger() -> int:
             print(f"   台帳：en_parts の {name} は英語版のページに無い（pd/content/reviews.json）")
             bad = 1
     for name, entries in data["pages"].items():
+        off = [(key, e[key]) for e in entries for key in ("commit", "base") if e.get(key) and not _on_branch(e[key])]
+        if off:
+            for key, sha in off:
+                print(f"   台帳：{name} の {key} {sha[:9]} が今の枝（HEAD）の履歴に無い。載せ直しで番号が変わったなら、"
+                      "同じ題の今の commit の番号に替えて生成し直す（pd/content/reviews.json）")
+            bad = 1
+            continue
         if name in en:
             rel = en[name][0].relative_to(ROOT.parent).as_posix()
             for e in entries:
