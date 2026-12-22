@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 512" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 568" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
-<rect width="1200" height="512" fill="#ffffff"/>
-<rect x="306.5" y="110" width="587" height="246" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect width="1200" height="568" fill="#ffffff"/>
+<rect x="306.5" y="110" width="587" height="302" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">生存と信頼の信号</text>
 <rect x="306.5" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="381.5" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
@@ -19,6 +19,11 @@
 <a class="uml-link" href="#生存と信頼の信号を一旦どう定義するか" aria-label="性質「働き」の章へ"><title>性質「働き」の章へ</title>
 <rect class="uml-link__hit" x="312.5" y="297" width="575" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="324.5" y="331" font-size="19" text-anchor="start" fill="#0f172a">働き：受け取ったものから、何を大事なものとして拾うかを選ぶ</text>
+</a>
+<a class="uml-link" href="#信号は体の内側から湧く" aria-label="性質「湧く所」の章へ"><title>性質「湧く所」の章へ</title>
+<rect class="uml-link__hit" x="312.5" y="353" width="575" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="324.5" y="387" font-size="19" text-anchor="start" fill="#0f172a">湧く所：体の内側の状態を受け取る感覚に置く</text>
+<text x="879.5" y="387" font-size="14" text-anchor="end" fill="#334155">«視点の論理»</text>
 </a>
 <a class="uml-link" href="signal.html" aria-label="信号のページへ"><title>信号のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -56,7 +61,7 @@
 <polyline points="893.5,134 908.5,134 908.5,168 932.5,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M948.5,168 L932.5,176.0 L932.5,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1172.0" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
 <text x="916.5" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>
-<rect x="20" y="436" width="1160" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="470" font-size="17" text-anchor="start" fill="#0f172a">{二つに分けて書くが、二つを切り離されたものと読まない}</text>
-<polyline points="893.5,336 1192,336 1192,464.0 1180,464.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<rect x="20" y="492" width="1160" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="526" font-size="17" text-anchor="start" fill="#0f172a">{二つに分けて書くが、二つを切り離されたものと読まない}</text>
+<polyline points="893.5,392 1192,392 1192,520.0 1180,520.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>

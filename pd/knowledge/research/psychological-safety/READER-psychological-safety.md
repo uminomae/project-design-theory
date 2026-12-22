@@ -350,7 +350,7 @@ pjdhiro は、心理的安全性が高い状態を、次のように見ていま
 
 ### 同じ漢字の語が、出典ごとに別の側を指す
 
-ポージェスの「安全」は合図の側に重みがあり、マズローの「安全」は脅威が無い側にあります。山岸の「安心」は仕組みの側を指し、日常語の「安心」は気持ちの落ち着きを指します。心理的安全性が何を指すのかが揺れる理由の一つは、ここにあるのかもしれません。生存の信号と信頼の信号の見方は、[Love駆動開発と呼びたいもの](love-driven-dev.html#ldd-signals)の章に書いています。
+ポージェスの「安全」は合図の側に重みがあり、マズローの「安全」は脅威が無い側にあります。山岸の「安心」は仕組みの側を指し、日常語の「安心」は気持ちの落ち着きを指します。心理的安全性が何を指すのかが揺れる理由の一つは、ここにあるのかもしれません。生存の信号と信頼の信号の見方は、「[生存と信頼の信号とは](survival-trust-signals.html#ldd-signals)」に書いています。
 
 出典：[Porges (2022)](https://doi.org/10.3389/fnint.2022.871227) *Frontiers in Integrative Neuroscience* 16:871227（本文で確認。p.2・pp.8–9）／[Porges (2021)](https://doi.org/10.1016/j.cpnec.2021.100069) *Comprehensive Psychoneuroendocrinology* 7:100069（本文で確認。§5）／[寺井・森田・山岸 (2003)](https://doi.org/10.14966/jssp.KJ00004224827)「信頼と継続的関係における安心」『社会心理学研究』18(3):172–179（本文で確認。定義 p.173・区別 p.177）／[Maslow (1943)](https://doi.org/10.1037/h0054346) *Psychological Review* 50(4):370–396（本文で確認。pp.377, 379, 386, 388–389）／[Schein (1995)](https://hdl.handle.net/1721.1/2581) pp.5–7／[Cook-Greuter (2013)](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) p.9
 

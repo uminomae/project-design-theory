@@ -374,8 +374,7 @@ Love と呼びたいものは、目では見えません。第二部では、見
 
 <!--OPEN-->
 
-人は、世界から何を大事なものとして受け取っているのでしょうか。生き延びるための条件だけでしょうか。
-
+<a id="ldd-signals-why"></a>人は、世界から何を大事なものとして受け取っているのでしょうか。生き延びるための条件だけでしょうか。
 
 生き延びるための条件の代表は、お金や安全です。pjdhiro は、自分の例をこう話しています。
 
@@ -383,100 +382,39 @@ Love と呼びたいものは、目では見えません。第二部では、見
 
 お金は、生き延びるための条件に見えます。けれど、本人が追っていると思っていたものと、本当に気にしていたものが、違っていました。人が受け取っている信号は、一つではなさそうです。
 
-<a id="ldd-signals"></a><strong>pjdhiro の見方：</strong>多分、人間には信頼の信号を処理するような系があって重視されてる。物質的な生存とは別の。自殺もできるくらい。
-
-[「意識とは」](https://uminomae.github.io/project-design-theory/as/)は、人が世界から何を大事なものとして拾うかに、二つの方向があると置いています。生き延びられるかどうか（生存）と、つながっていられるかどうか（信頼）です。二つは同時に働き、入り込み合っています。pjdhiro の見方の、物質的な生存とは別の系は、この信頼の方向にあたります。この信頼の方向は、第四部で、[Love と呼ばれる感情に似ているもの](#ldd-part4-premise)として見ていきます。
+[「意識とは」](https://uminomae.github.io/project-design-theory/as/)は、人が世界から何を大事なものとして拾うかに、二つの方向があると置いています。生き延びられるかどうか（生存）と、つながっていられるかどうか（信頼）です。この信頼の方向は、第四部で、[Love と呼ばれる感情に似ているもの](#ldd-part4-premise)として見ていきます。
 
 言葉や数値のような記号は一列に並んでいるので、記号で受け取ると、生存の値は分かっても、信頼の値は未知のまま残ることがあります。そのとき湧く違和感の出どころは、記号の上には見当たりません。
 
+この章の本文は、別のページに分けました。
+
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="https://uminomae.github.io/project-design-theory/as/">
+<a class="reader-linkcard glow-link" href="survival-trust-signals.html#ldd-signals">
 <img class="reader-linkcard__thumb" src="../assets/thumbs/awareness-space.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">意識とは</span><span class="reader-linkcard__sub">人は何で世界を切り取っているか。生存と信頼の信号から、意識を見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/as</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">生存と信頼の信号とは：切り取り方は、受け取る側で決まる</span><span class="reader-linkcard__sub">なぜ、生存とは別に信頼を置くのか。二つの入り込み合いと、記号に乗りきらない値。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/survival-trust-signals.html#ldd-signals</span></span>
 </a>
 </div>
 
-<details><summary>詳しく — なぜ、生存とは別に、信頼を置くのか</summary>
-
-「意識とは」は、生存の方向では脅威・安全・地位・資源を、信頼の方向では愛着・所属・信頼・間主観性（人と人のあいだで、経験や意味が分かち合われること）を見ています。なぜ、生存とは別に、信頼を置くのでしょうか。pjdhiro は、精神分析や発達心理学、神経伝達物質、神経経済学の本などから、頭では知識を持っていました（[影響を受けた心理学](influences-psychology.html)）。その中で、次の体験をしています。
-
-<strong>pjdhiro の体験：</strong>メタ認知の最終でウロボロスのように見る私と見られる私が生まれる時、そこにしっくり感はなくて、どちらかというと見る私とは別の、頭頂の先の臍の緒のようなケーブルの先に宇宙のような安定感をあたえる何か、存在があるかのような感覚がある。
-
-この安定感は、生き延びるための条件をそろえて得られるものとは、別のものに見えます。pjdhiro は、この安心感を生む存在への想いを、人は信頼と読んで切り取っているのかもしれない、と見ています（本人の言葉は、「Love と呼びたいものは、どういう面を持つか」の章の「[ずれを知らせる物差し](ldd-love.html#ldd-love-scale)」に）。
-
-「生存と信頼の信号」は、便宜上の呼び名です。pjdhiro は、厳密には、闘争と逃避の生存の信号と、信頼と嫌悪のような快・不快の精神的な信号ではないか、と見ています。研究の側には、この二つとちょうど同じ線で分けたものは見当たらず、信号の数も一つには決まっていません。人と人のあいだで働く信号（間主観性）の手がかりとして、二人の脳や体の活動の同期を測る研究は増えていますが、それを間主観性の指標と読めるかには議論があり、読み方は決着していません。調べたことは、[「意識とは」](https://uminomae.github.io/project-design-theory/as/)の畳み「なぜ、生存とは別に信頼を置くのか」と、調べの記録にあります。
-
-</details>
-
-<details><summary>詳しく — 一列の記号では、信頼の値が見えない</summary>
-
-言葉や数値のような記号は、一列に並んでいます。pjdhiro の見立てでは、人は生存と信頼の二つの値を見込んで（予測して）います。受け取るのが一列の記号だと、「生存についての値は同意、しかし、信頼側の値は未知、など」ということが起こります。
-
-<strong>pjdhiro の見方：</strong>…過剰に生存に関する欲求を追い求めると信頼を損なうのではないかという違和感が湧く
-
-その違和感の出どころは、記号の上には見当たりません。それでも、その違和感を閉じずに、開いたまま抱えておくことはできます。
-
-</details>
-
-<details><summary>詳しく — 二つは、取り違えられ、入り込み合っている</summary>
-
-章の頭の、お金を追っていたつもりが人との間での自分の位置を気にしていた、という例のように、生存と信頼の二つは、本人の中でいつも見分けられているとは限りません。信頼の側の問題を、生存の側の達成で解こうとして苦しくなるのも、二つが取り違えられている場面の一つです。事業でいえば、「事業の言葉は、どこで誤解されるか」の章の価値創造の段の[利益と長期の問い](business-words.html#ldd-profit)がその例です。
-
-</details>
-
-<details class="pd-column"><summary>認知の届かないところは、いつもある</summary>
-
-目に見える光の幅にも、ものの見方の広さにも限りがあり、認知の届かないところはいつもあります。光では見えない質量は、銀河の外側で光るガスの回り方から推し量られました。記号の上では 0 と出るところは、この、光では見えない質量のようなもの、とたとえられるかもしれません。見えなくても、体は何かを受け取っているのかもしれません。
-
-</details>
+<!--MOVED-ANCHORS:survival-trust-signals.html-->
 
 ## 信号は、体の内側から湧く
 
 <!--OPEN-->
 
-前の章で、記号の上に出どころの見えない違和感が湧く、と見ました。その違和感は、どこから来るのでしょうか。
+<a id="ldd-body-why"></a>前の章で、記号の上に出どころの見えない違和感が湧く、と見ました。その違和感は、どこから来るのでしょうか。
 
-苛立ちや不安が湧くと、人は、それを起こした相手や出来事を探します。2019 年の論文に、こんな実験があります。大学生の半分は五時間以上食べずに、残りの半分は一時間以内に食事をしてから、研究室に来ました。単調な課題の途中で、画面がパソコンの故障を装って止まります。入ってきた実験者は「何をしたの？　どのキーを押したの？」と尋ね、課題は初めからやり直しだと告げます。実験者の振る舞いは、誰に対しても同じです。それでも、空腹で来た学生は、先に自分の気持ちに目を向ける課題をしていなければ、憎しみのような強い不快をより多く感じ、実験者をより「決めつける人」と評しました（この評し方の結果は、著者たち自身が予備的なものとしています）。先に気持ちに目を向けていた学生では、空腹による差は出ませんでした。
+苛立ちや不安が湧くと、人は、それを起こした相手や出来事を探します。けれど、その出どころの一部は、空腹のような、体の内側の信号かもしれません。
 
-家庭の中でも、同じ向きのことが測られています。107 組の夫婦が三週間、毎晩寝る前に血糖を測り、配偶者に見立てた人形に、その日の腹立ちに応じて針を刺すと、血糖の低い夜ほど、刺す針が多くなりました。違っていたのは相手でなく体の状態で、苛立ちの出どころの一部は、空腹という体の内側の信号だったようです。体の内側の信号が、誰への何の感じなのかは、その場で読まれ、読み違えられることもあります。
+[「意識とは」](https://uminomae.github.io/project-design-theory/as/)は、信号の出どころを、体が自分の内側の状態を受け取る感覚に置いています。体の内側の感覚は、言葉になる前に、快いか不快か、落ち着いているか高ぶっているか、くらいのぼんやりした感じとして届きます。違和感の出どころが記号の上に見当たらないのは、このためかもしれません。Love と呼びたいものを、言葉や数値の上に探しても見つけにくいのも、同じわけなのかもしれません。
 
-その信号が、体と意識のあいだでどう結ばれているのかを、pjdhiro は神経現象学で確かめたいところとして、次の問いを置いています。問いの中の「メタ認知の対象」と「包容」は、前提知識のページ「[自我の発達段階とは](developmental-stages.html#どこまでを包容しているか)」で、段階を分ける軸として使っている語です。何を対象として観られるかと、どこまでを分けずに抱えていられるか、です。
+この章の本文は、別のページに分けました。
 
-<a id="ldd-body"></a><strong>pjdhiro の問い：</strong>メタ認知の対象と包容に対して、身体と意識を結ぶ信号がどのようなものか？これは心と体の接続点の謎と絡むとても重要なこと。
-
-[「意識とは」](https://uminomae.github.io/project-design-theory/as/)は、作業の枠組み（意識を四つの層に分けて書く見立て）で、信号の出どころを、体が自分の内側の状態を受け取る感覚に置いています。心拍や呼吸、内臓の具合を受け取るこの感覚は、内受容感覚と呼ばれます。脳は、瞬間ごとに体の状態を先に予測し、届いた信号でその予測を直していく、と考える研究があり、この見方では、信号として目立つのは予測とのずれです。体の内側の感覚は、言葉になる前に、快いか不快か、落ち着いているか高ぶっているか、くらいのぼんやりした感じとして届きます。違和感の出どころが記号の上に見当たらないのは、このためかもしれません。Love と呼びたいものを、言葉や数値の上に探しても見つけにくいのも、同じわけなのかもしれません。
-
-<details><summary>詳しく — 信号は、予測とのずれとして目立つ</summary>
-
-この問いは、[「意識とは」](https://uminomae.github.io/project-design-theory/as/)で、神経現象学の研究と照らし合わせて調べ始めたところです。
-
-体は、心拍や呼吸、内臓の具合のような内側の状態を、いつも受け取っています。この感覚は内受容感覚と呼ばれ、体の生理的な状態の感覚と定義されています（Seth 2013 年。Seth は、Craig 2002 年の定義として引いています）。「意識とは」の作業の枠組みは、信号の出どころをここに置いています。意識は、抽象的な考えから始まるのでなく、体の状態の上に立ち上がる、という見方です。
-
-体の内側の感覚の多くは、予測でできている、と考える研究があります（Barrett と Simmons 2015 年、Seth 2013 年）。脳は、瞬間ごとに体の状態を先に予測し、体から届いた信号で、その予測を直していきます。この見方では、信号として目立つのは、予測と、受け取ったものとのずれです。
-
-ずれの全部が、意識に上るわけではありません。研究は、予測とのずれが見過ごされることもあると書いています（Barrett と Simmons 2015 年）。「意識とは」の作業の枠組みも、ずれの多くは気づかれないまま吸収され、一部だけが先へ送られる、と置いています。
-
-体の内側の感覚は、ふつう、快いか不快か、落ち着いているか高ぶっているか、くらいの大まかな感じとして経験される、とも書かれています（Barrett 2017 年）。言葉になる前に、ぼんやりした感じとして届く、ということです。同じ研究は、体の内側の同じ感覚にもいくつもの原因がありえ、脳がそれまでに覚えた概念でその場ごとに感覚を読み分けて情動をつくっている、と考えています（Barrett 2017 年）。章の頭の、空腹の不快さが家族への苛立ちとして感じられる例は、この見方に近いものです。
-
-予測とのずれと、人が感じる欠けは、書き方の水準も、時間の尺度も違います。予測とのずれは、瞬間ごとの脳の働きを外から説明するために、モデルが置く量です。欠けは、本人が何かが足りないと内側から感じる経験で、本人が気づける長さの時間の話です。前の章の pjdhiro の見立て（人は生存と信頼の二つの値を見込んでいる）も、気づける長さの時間の話です。同じように「先に見込む」形をしていますが、二つがどうつながるのかは、まだ分かっていません。
-
-<details><summary>詳しく — 測られたものと、感じたものは、食い違うことがある</summary>
-
-体の内側に注意を向ける訓練を長く積んだ瞑想者でも、自分の心拍を感じ取る課題の成績は、訓練していない人より良くありませんでした。それでも瞑想者は、訓練していない人より、自分の成績を良いと評価し、課題を易しいと感じていました（Khalsa ら 2008 年）。体の内側の感覚については、感じ取りの正確さと、自分の感じ取りへの評価と、その評価が当たっているかの気づきを、別々のものとして分ける研究もあります（Garfinkel ら 2015 年）。
-
-一人称で感じていることと、外から測られることは、いつも重なるとは限りません。二つを照らし合わせる研究（体験の記述と神経の測定を突き合わせる神経現象学など）を、[「意識とは」](https://uminomae.github.io/project-design-theory/as/)で調べ始めたところです。
-
-</details>
-
-</details>
-
-<details><summary>出典</summary>
-
-<!--REF:神経と情動-->
-
-出典：[Seth (2013)](https://doi.org/10.1016/j.tics.2013.09.007) "Interoceptive inference, emotion, and the embodied self", *Trends in Cognitive Sciences* 17:565（[サセックス大学の機関リポジトリにある誌面の PDF](http://sro.sussex.ac.uk/id/eprint/49586/1/SethInteroceptive.pdf) で本文照合済。内受容感覚の定義（Craig 2002 を引く）と内受容の推論 p.565、予測とのずれで直す箇所 p.566 の Box 1、図 2 p.568）／[MacCormack & Lindquist (2019)](https://doi.org/10.1037/emo0000422) "Feeling hangry? When hunger is conceptualized as emotion", *Emotion* 19(2):301（[著者のサイトに置かれた Online First 版の PDF](https://static1.squarespace.com/static/5b46330c5417fc0e0e8ede63/t/5c9bb953652dea139b99a537/1553709396008/MacCormack%26Lindquist_Emotion_2018.pdf) で本文照合済。Study 3 の方法〔五時間以上の絶食・パソコンの故障を装う場面・実験者の言葉〕と結果〔空腹の操作を確かめられた参加者の主分析で、気持ちに目を向けなかった空腹の組の、強い不快の自己評定の平均が高い。実験者の評し方の結果は予備的とする断り〕。頁は Online First 版のもの）／[Bushman, DeWall, Pond & Hanus (2014)](https://doi.org/10.1073/pnas.1400619111) "Low glucose relates to greater aggression in married couples", *PNAS* 111(17):6254（米国国立医学図書館の PMC にある [PMC4035998](https://pmc.ncbi.nlm.nih.gov/articles/PMC4035998/) で本文照合済。107 組・21 日・夜の血糖と針の数。相関の研究で、著者の結びは低い血糖が一つの要因かもしれない、という控えめなもの）／[Barrett & Simmons (2015)](https://doi.org/10.1038/nrn3950) "Interoceptive predictions in the brain", *Nature Reviews Neuroscience* 16:419（米国国立医学図書館の PMC にある著者稿 [PMC4731102](https://pmc.ncbi.nlm.nih.gov/articles/PMC4731102/) で本文照合済。誌面の頁番号が無い稿）／[Barrett (2017)](https://doi.org/10.1093/scan/nsw154) "The theory of constructed emotion: an active inference account of interoception and categorization", *Social Cognitive and Affective Neuroscience* 12(1):1–23（[PMC5390700](https://pmc.ncbi.nlm.nih.gov/articles/PMC5390700/) の全文で本文照合済。概念で感覚を分類して情動をつくる箇所は「The computational architecture of the brain is a conceptual system plus pattern generators」の節、同じ感覚にいくつもの原因がありうる箇所は脚注 14）／[Khalsa ら (2008)](https://doi.org/10.1111/j.1469-8986.2008.00666.x) "Interoceptive awareness in experienced meditators", *Psychophysiology* 45(4):671（米国国立医学図書館の PMC にある著者稿 [PMC2637372](https://pmc.ncbi.nlm.nih.gov/articles/PMC2637372/) で本文照合済。心拍の検出に群の差が無かったことは要旨と結果の節、成績と難しさの自己評価は結果の節）／[Garfinkel ら (2015)](https://doi.org/10.1016/j.biopsycho.2014.11.004) "Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness", *Biological Psychology* 104:65（[サセックス大学の機関リポジトリにある誌面の PDF](http://sro.sussex.ac.uk/id/eprint/52974/1/Garfinkel_-_KnowingYourOwnHeart.pdf)（CC BY-NC-ND 3.0 の公開）で本文照合済。三つの次元の区別 p.65 の要旨）。
-
-</details>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="survival-trust-signals.html#ldd-body">
+<img class="reader-linkcard__thumb" src="../assets/thumbs/awareness-space.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">生存と信頼の信号とは：信号は、体の内側から湧く</span><span class="reader-linkcard__sub">空腹と苛立ちを測った研究と、体の内側の感覚。予測とのずれと、人が感じる欠けは、どう違うのか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/survival-trust-signals.html#ldd-body</span></span>
+</a>
+</div>
 
 ## 信号と考えがずれると、欠けを感じる
 
@@ -585,7 +523,7 @@ pjdhiro は、この探究で、少なくとも「価値創造とは何か」に
 
 波は、分かれることです。同じ場の中に差が生まれることで、顧客と製品が、求める側と差し出す側として向かい合います。
 
-縁で湧く信号は、[人は、生存と信頼の信号で世界を切り取る](#ldd-signals)の章で見た、[「意識とは」](https://uminomae.github.io/project-design-theory/as/)が置く二つの方向の信号です。体の層で湧き、意識がそれを受け取ります。
+縁で湧く信号は、[人は、生存と信頼の信号で世界を切り取る](#ldd-signals-why)の章で見た、[「意識とは」](https://uminomae.github.io/project-design-theory/as/)が置く二つの方向の信号です。体の層で湧き、意識がそれを受け取ります。
 
 渦について言えば、価値は、「信号と考えがずれると、欠けを感じる」の章の畳みで見た虚軸の値も含めて、たくさんの軸があり、形容詞と同じくらいの数の軸の総合なのかもしれません。
 
@@ -1396,6 +1334,7 @@ Love駆動開発は、手順の形をとりません。pjdhiro は、Love駆動�
 | Love駆動開発という語の来歴・切り出されたわけ・やり方の名前なのか・一旦の定義・確かめて直す行程と自己刷新（第一部・第七部・第八部の章を分けて、概念ページに組み直したもの） | [Love駆動開発の定義](ldd-concept.html) |
 | Love駆動開発の見る開発と、その広さ（第七部の章を分けたもの） | [開発をどう見るか](ldd-development.html) |
 | 開発という語が、辞書や研究でどう言われてきたか（第七部の章を分けて、概念ページに組み直したもの） | [開発とは](development.html) |
+| 人は何で世界を切り取っているのか、生存と信頼の二つの信号（第三部の二つの章を分けたもの） | [生存と信頼の信号とは](survival-trust-signals.html) |
 | 人の心の、いまの状態 | [心の現状分析手法](psyche-asis.html) |
 | 壊れやすい所から、自己や組織の全体を知る | [脆弱性から、全体を知る](via-vulnerability.html) |
 | 見る側の心を整える技 | [止観とは](shikan.html) |
@@ -1420,7 +1359,7 @@ Love駆動開発は、手順の形をとりません。pjdhiro は、Love駆動�
 - <span id="term-five">**場 → 波 → 縁 → 渦 → 束**</span>：「創造とは」が置く、創造の五つの段階。場が現れ、波が立ち、異なるものが縁で出会い、渦として結びつき、束として新しい形になります（[初出](ldd-creation.html#ldd-vortex)）。
 - <span id="term-field">**場**</span>：渦が巻く、その下に広がっているもの。創造の五段階の場も、物理の場も、同じ言葉で呼びます。同じものだと言うためではなく、物理の場から似た形を借りて見るためです（[初出](ldd-creation.html#ldd-field)）。
 - <span id="term-vortex">**波間の渦**</span>：言葉や記号で切り取れるのは、人が認知できた大きさの世界、海の波間に見えた渦のほう、というたとえ。渦は波と、波は海とひと続きです（[初出](ldd-creation.html#ldd-field)）。
-- <span id="term-signals">**生存と信頼の信号**</span>：「意識とは」が置く、人が世界を切り取る二つの方向。生き延びられるかどうか（生存）と、つながっていられるかどうか（信頼）です（[初出](#ldd-signals)）。
+- <span id="term-signals">**生存と信頼の信号**</span>：「意識とは」が置く、人が世界を切り取る二つの方向。生き延びられるかどうか（生存）と、つながっていられるかどうか（信頼）です（[初出](#ldd-signals-why)）。
 - <span id="term-kesson">**欠損**</span>：「欠損駆動思考」の言葉。一つの文で定めず、pjdhiro の言い方（虚軸に値があって、認知上は 0 の直観・実軸でゼロと定義されたものが、虚軸で意味があった・違和感や欠けを感じること ほか）を、欠損の面として並べる。予測との誤差で気づかれるものでもある（[初出](#ldd-kesson)）。
 - <span id="term-imaginary">**虚軸**</span>：回転の掛け算で見ると分かりやすい軸。もとの数直線と直角に立つ軸で、その上の値は、もとの軸の上で測ると 0 になります。pjdhiro は、欠損の体感を「虚軸に値があって、しかも、認知上は 0 の直観」とたとえます（[初出](#ldd-kesson)）。
 - <span id="term-hold">**抱持**</span>：「欠損駆動思考」の言葉で、欠損に気づいたとき、すぐに答えを出さず、問いのまま持ち続けること（[抱持とは](holding.html)）。

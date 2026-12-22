@@ -125,6 +125,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 生存と信頼の信号とは（工事中）。意識とは（as/）の章を移した自作ライブラリの概念ページ（2026-12-22）。Love駆動開発の章も受けるので、その前に作る
+        ROOT / "knowledge/research/survival-trust-signals/READER-survival-trust-signals.md",
+        ROOT / "scripts/reader-survival-trust-signals-template.html",
+        ROOT / "reader/survival-trust-signals.html",
+        "flow",
+    ),
+    (
         # 開発とは（標準ライブラリの概念ページ・2026-12-23）。Love駆動開発での見方は次の ldd-development
         ROOT / "knowledge/research/development/READER-development.md",
         ROOT / "scripts/reader-development-template.html",
@@ -1669,13 +1676,6 @@ PAGES = [
         ROOT / "knowledge/research/consciousness-hypothesis/READER-consciousness-hypothesis.md",
         ROOT / "scripts/reader-consciousness-hypothesis-template.html",
         ROOT / "reader/consciousness-hypothesis.html",
-        "flow",
-    ),
-    (
-        # 生存と信頼の信号とは（工事中）。意識とは（as/）の章を移した自作ライブラリの概念ページ（2026-12-22）
-        ROOT / "knowledge/research/survival-trust-signals/READER-survival-trust-signals.md",
-        ROOT / "scripts/reader-survival-trust-signals-template.html",
-        ROOT / "reader/survival-trust-signals.html",
         "flow",
     ),
     (
