@@ -2170,6 +2170,76 @@
       "heading": null,
       "ja": "公の場で働くことを選ぶとき、磨かれた人間関係のスキル（fine-tuned interpersonal skills）と、ほかの人の複雑で動いていく人柄への洞察を頼りにすることが多い",
       "label": "磨かれたスキルと洞察"
+    },
+    {
+      "id": "ex-self-1",
+      "stage": "expert",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "35",
+      "heading": null,
+      "ja": "自分を、少し離れた所から対象として見ることが初めてでき、自分と人のふるまいを振り返り始める。ただし、この力はまだ芽生えたばかりで、関心の多くは外に向いている",
+      "label": "自分を対象として見始める"
+    },
+    {
+      "id": "ach-self-1",
+      "stage": "achiever",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "45",
+      "heading": null,
+      "ja": "自分を対象として見る見方と、人生を時とともに変わるものとして見る見方が十分に育ち、ほんとうに自分の内を省みるようになる",
+      "label": "自分の内を省みる"
+    },
+    {
+      "id": "pl-self-1",
+      "stage": "pluralist",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "55",
+      "heading": null,
+      "ja": "文化に気づかずに埋め込まれていた所から、それを見る側へ移る。この移り方は、解き放たれることでも、戸惑うことでもありうる",
+      "label": "文化を見る側へ移る"
+    },
+    {
+      "id": "pl-self-2",
+      "stage": "pluralist",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "55",
+      "heading": null,
+      "ja": "（個人主義の形）自分の信じていることを意識して吟味し、前提を試せるようになりうる",
+      "label": "自分の信じることを吟味する"
+    },
+    {
+      "id": "st-self-1",
+      "stage": "strategist",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "64",
+      "heading": null,
+      "ja": "気づきが広がり、動くときに使う情報の道がさらに増える。力の動き（物理的なものも、そうでないものも）をしばしば意識し、長い時間の中でしか現れない型に気づく",
+      "label": "広がった気づき"
+    },
+    {
+      "id": "ca-self-1",
+      "stage": "construct-aware",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "82",
+      "heading": null,
+      "ja": "（自我への気づきの形）考えや気持ちが来ては去るのを、向きを変えようとせずに見届けている、と前の段階の人より多く報告する。ただし長くは続かず、評価し裁いたとたんに途切れる",
+      "label": "考えや気持ちの行き来を見届ける"
+    },
+    {
+      "id": "un-self-1",
+      "stage": "unitive",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "86–87",
+      "heading": null,
+      "ja": "意識して向ける注意や、ほかの段階の気がかりなしに、経験を見届けられる。気づきに入ってくるものに、とらわれずに波長を合わせる",
+      "label": "とらわれずに見届ける"
     }
   ],
   "readings": [
@@ -5421,6 +5491,105 @@
           "un-names"
         ]
       }
+    },
+    {
+      "id": "consciousness-self-protective",
+      "word": "consciousness",
+      "stage": "self-protective",
+      "text": "意識は、相手に気を配り、すきを見せないこととして受け取られるのかもしれない。自分の内を見ようという誘いは、弱みを知られることに感じられるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-emo-1",
+          "sp-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-conformist",
+      "word": "consciousness",
+      "stage": "conformist",
+      "text": "意識は、「意識が高い」のように、周りが良しとする心がけのこととして受け取られるのかもしれない。自分の内に合わない気持ちがあることは、まだ意識の話に入ってこないのかもしれない",
+      "basis": {
+        "items": [
+          "conf-uncert",
+          "conf-emo-1",
+          "conf-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-expert",
+      "word": "consciousness",
+      "stage": "expert",
+      "text": "意識は、正しい説明が一つある、専門の問題として受け取られるのかもしれない。自分の内を見ることより、どの説が正しいかに目が向くのかもしれない",
+      "basis": {
+        "items": [
+          "ex-self-1",
+          "ex-rules",
+          "exp-emo-3"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-achiever",
+      "word": "consciousness",
+      "stage": "achiever",
+      "text": "意識は、自分を振り返り、良くしていくための力として受け取られるのかもしれない。何が分かっていないかより、どう使えるかが問われるのかもしれない",
+      "basis": {
+        "items": [
+          "ach-self-1",
+          "ach-society"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-pluralist",
+      "word": "consciousness",
+      "stage": "pluralist",
+      "text": "意識は、人と文化によって違って現れる、その人の体験として受け取られるのかもしれない。一つの定義に決めることは、ほかの体験を落とすことに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-self-1",
+          "pl-self-2",
+          "plu-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-strategist",
+      "word": "consciousness",
+      "stage": "strategist",
+      "text": "意識は、自分と人と場の動きに、いくつもの道で気づいていくこととして受け取られるのかもしれない。論ごとの違いは、選んで一つにするより、比べてまとめる材料に見えるのかもしれない",
+      "basis": {
+        "items": [
+          "st-self-1",
+          "st-rules"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-construct-aware",
+      "word": "consciousness",
+      "stage": "construct-aware",
+      "text": "意識という語も、見ている自分も、人が作った区切りとして見えるのかもしれない。語で言い当てようとするほど、見届けていた経験から離れると感じるのかもしれない",
+      "basis": {
+        "items": [
+          "ca-self-1",
+          "ca-rules"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-unitive",
+      "word": "consciousness",
+      "stage": "unitive",
+      "text": "意識は、誰かが持っているものというより、来るものを見届けている、その開かれた場のこととして受け取られるのかもしれない。名を付ける要りようは認めたまま、名の無い所も含めて見るのかもしれない",
+      "basis": {
+        "items": [
+          "un-self-1",
+          "un-names"
+        ]
+      }
     }
   ],
   "tables": {
@@ -8075,6 +8244,59 @@
         {
           "stage": "unitive",
           "reading": "mind-body-between-unitive"
+        }
+      ],
+      "kind": "adapter"
+    },
+    {
+      "id": "consciousness",
+      "page": "consciousness",
+      "lang": "ja",
+      "term": "意識",
+      "yomi": "いしき",
+      "title": "「意識」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「意識」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、自分の内をどこまで見るか、見ている自分をどう見るかに触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠を「意識」の語に当てた Claude の推測です。",
+        "原典は、段階ごとに「意識」という語がどう受け取られるかを書いたものではありません。原典では、consciousness の語が、発達そのものを指すことも、気づきに入ってくるものの場を指すこともあります。",
+        "著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "consciousness-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "consciousness-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "consciousness-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "consciousness-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "consciousness-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "consciousness-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "consciousness-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "consciousness-unitive"
         }
       ],
       "kind": "adapter"
