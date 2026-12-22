@@ -18,9 +18,9 @@
 <text class="uml-link__name" x="318.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">z² + c のとき：くり返しても遠くへ行かない点の集まりの縁</text>
 <text x="886.0" y="275" font-size="14" text-anchor="end" fill="#334155">«教科書の事実»</text>
 </a>
-<a class="uml-link" href="#ジュリア集合を一旦どう定義するか" aria-label="性質「一歩の形」の章へ"><title>性質「一歩の形」の章へ</title>
+<a class="uml-link" href="#ジュリア集合を一旦どう定義するか" aria-label="性質「一歩の形（z² + c）」の章へ"><title>性質「一歩の形（z² + c）」の章へ</title>
 <rect class="uml-link__hit" x="306.0" y="297" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="318.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">一歩の形：二つの点を一つへ送る、二対一の折り返し</text>
+<text class="uml-link__name" x="318.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">一歩の形（z² + c）：二つの点を一つへ送る、二対一の折り返し</text>
 <text x="886.0" y="331" font-size="14" text-anchor="end" fill="#334155">«教科書の事実»</text>
 </a>
 <a class="uml-link" href="#ジュリア集合の陰に隠れる細かな事柄" aria-label="性質「ひとつながりか粉かを決めるもの」の章へ"><title>性質「ひとつながりか粉かを決めるもの」の章へ</title>

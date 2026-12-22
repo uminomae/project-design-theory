@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：外部ライブラリ（ext-lib）
 - クラス：「ジュリア集合」
-- 性質（属性）：「何の集まりか」「z² + c のとき」「一歩の形」「ひとつながりか粉かを決めるもの」
+- 性質（属性）：「何の集まりか」「z² + c のとき」「一歩の形（z² + c）」「ひとつながりか粉かを決めるもの」
 - つながり（関連）：「創造の現状分析フレームワーク」「起業家の漸化式」
 - 制約：「写しを、合同な形と読まない（少しゆがんだ写し）」「どんな式の地図にも現れる、と読まない（族と円板の条件がある）」「数学の外の話に重ねるたとえを、数学の主張と読まない」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
@@ -34,9 +34,9 @@
 <text class="uml-link__name" x="318.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">z² + c のとき：くり返しても遠くへ行かない点の集まりの縁</text>
 <text x="886.0" y="275" font-size="14" text-anchor="end" fill="#334155">«教科書の事実»</text>
 </a>
-<a class="uml-link" href="#ジュリア集合を一旦どう定義するか" aria-label="性質「一歩の形」の章へ"><title>性質「一歩の形」の章へ</title>
+<a class="uml-link" href="#ジュリア集合を一旦どう定義するか" aria-label="性質「一歩の形（z² + c）」の章へ"><title>性質「一歩の形（z² + c）」の章へ</title>
 <rect class="uml-link__hit" x="306.0" y="297" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="318.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">一歩の形：二つの点を一つへ送る、二対一の折り返し</text>
+<text class="uml-link__name" x="318.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">一歩の形（z² + c）：二つの点を一つへ送る、二対一の折り返し</text>
 <text x="886.0" y="331" font-size="14" text-anchor="end" fill="#334155">«教科書の事実»</text>
 </a>
 <a class="uml-link" href="#ジュリア集合の陰に隠れる細かな事柄" aria-label="性質「ひとつながりか粉かを決めるもの」の章へ"><title>性質「ひとつながりか粉かを決めるもの」の章へ</title>
