@@ -12,12 +12,13 @@
 <text x="40" y="223" font-size="15" fill="#0f172a">パースの創造的な愛と、アブダクション</text>
 <rect x="30" y="240" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="40" y="263" font-size="15" fill="#0f172a">期待は裏切られてからがキックオフ</text>
-<path d="M570,204.0 C430,204.0 470,97.0 330,97.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,204.0 C430,204.0 470,137.0 330,137.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,204.0 C430,204.0 470,177.0 330,177.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,204.0 C430,204.0 470,217.0 330,217.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,204.0 C430,204.0 470,257.0 330,257.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<rect x="570" y="128.0" width="360" height="104" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="750.0" y="164.0" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">Love駆動開発</text><line x1="570" y1="180.0" x2="930" y2="180.0" stroke="#334155" stroke-width="2"/>
-<text x="586" y="210.0" font-size="16" fill="#0f172a">開発の言葉を、場から切り離さずに、どう確かめるか()  <tspan fill="#94a3b8" font-size="15">問い 3</tspan></text>
+<path d="M570,193.0 C430,193.0 470,97.0 330,97.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,193.0 C430,193.0 470,137.0 330,137.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,193.0 C430,193.0 470,177.0 330,177.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,193.0 C430,193.0 470,217.0 330,217.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,193.0 C430,193.0 470,257.0 330,257.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<rect x="570" y="117.0" width="360" height="126" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750.0" y="153.0" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">Love駆動開発</text><line x1="570" y1="169.0" x2="930" y2="169.0" stroke="#334155" stroke-width="2"/>
+<text x="586" y="199.0" font-size="15" fill="#0f172a">開発の言葉を、場から切り離さずに、</text>
+<text x="586" y="221.0" font-size="15" fill="#0f172a">どう確かめるか()  <tspan fill="#94a3b8" font-size="15">問い 3</tspan></text>
 </svg>

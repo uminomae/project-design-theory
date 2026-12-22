@@ -144,7 +144,28 @@ def draw(m):
     W, top, ph, gap, rh = 1500, 80, 34, 6, 44
     H = max(len(up), len(ap), 4) * (ph + gap) + top + 40
     cx, cw = 570, 360
-    bh = 60 + len(m["ops"]) * rh
+    # 操作の行：名と「()」が箱に収まらなければ、二行に折る。終わりの行の後ろに「問い k」を置くので、
+    # 一行目も終わりの行も、その分を空けて折る。行の高さは行の数で決める（2026-12-22。前は一行のまま箱を越えた）
+    room, tag = cw - 32, 15 * 4.4
+    op_l, op_fs = {}, {}
+    for n, _, _ in m["ops"]:
+        fs = 19 if len(n) <= 13 else 16  # 長い名は小さくする（2026-12-20）
+        t = n + "()"
+        while fs > 14 and _em(t) * fs + tag > room:
+            fs -= 1  # 14 の字までは、一行のまま小さくする
+        if _em(t) * fs + tag <= room:
+            op_l[n] = [t]
+        else:
+            fs = 16
+            op_l[n] = _two_lines(t, fs, room - tag)
+            while fs > 12 and max(_em(x) for x in op_l[n]) * fs + tag > room:
+                fs -= 1
+                op_l[n] = _two_lines(t, fs, room - tag)
+            op_l[n] = [x for x in op_l[n] if x]
+        op_fs[n] = fs
+    op_h = {n: rh + 22 * (len(op_l[n]) - 1) for n, _, _ in m["ops"]}
+    bh = 60 + sum(op_h.values())
+    H = max(H, top + bh + 40)  # 操作が多いと、箱が図の下の端を越えていた（2026-12-22）
     cy = top + max(0, (H - top - 40 - bh) / 2)
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="{FONT}" role="img">', '<rect width="100%" height="100%" fill="#ffffff"/>',
          f'<text x="180" y="40" font-size="17" text-anchor="middle" fill="#64748b">関連（考え方を書いたページ）{len(ap)} 枚</text>',
@@ -172,7 +193,10 @@ def draw(m):
                          f'<text x="{x + 10}" y="{y + 30}" font-size="{fs}" fill="#0f172a">{e(lines[1])}</text>')
         return pos
     lp, rp = col(ap, 30, 300), col(up, 1170, 300)
-    oy = {n: cy + 52 + rh * (i + 1) - 20 for i, (n, _, _) in enumerate(m["ops"])}
+    oy, acc = {}, cy + 52
+    for n, _, _ in m["ops"]:
+        oy[n] = acc + op_h[n] - 20 - 22 * (len(op_l[n]) - 1)  # 一行目の高さ（線の出どころ）
+        acc += op_h[n]
     for n, _, ln in m["ops"]:
         for p in sorted(ln["assoc"]):
             x1, y1, x2, y2 = cx, oy[n], 330, lp[p]
@@ -185,8 +209,10 @@ def draw(m):
     o.append(f'<text x="{cx + cw / 2}" y="{cy + 36}" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">{e(m["class"])}</text>'
              f'<line x1="{cx}" y1="{cy + 52}" x2="{cx + cw}" y2="{cy + 52}" stroke="#334155" stroke-width="2"/>')
     for n, k, _ in m["ops"]:
-        fs = 19 if len(n) <= 13 else 16  # 長い名は箱からはみ出さないよう小さくする（2026-12-20）
-        o.append(f'<text x="{cx + 16}" y="{oy[n] + 6}" font-size="{fs}" fill="#0f172a">{e(n)}()  <tspan fill="#94a3b8" font-size="15">問い {k}</tspan></text>')
+        ls, fs = op_l[n], op_fs[n]
+        for j, line in enumerate(ls):
+            tail = f'  <tspan fill="#94a3b8" font-size="15">問い {k}</tspan>' if j == len(ls) - 1 else ""
+            o.append(f'<text x="{cx + 16}" y="{oy[n] + 6 + 22 * j}" font-size="{fs}" fill="#0f172a">{e(line)}{tail}</text>')
     o.append("</svg>")
     return "\n".join(o) + "\n"
 
