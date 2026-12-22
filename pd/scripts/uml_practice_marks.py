@@ -3,10 +3,11 @@
 形のある所は形から読み、手の印は形から読めない意味だけに使う。
 - ページに置く印は一行：<!--UML:operations クラスの名-->。このページの章は、そのクラスの操作（Operation）の中身を書く。
   クラスの定義は、別の概念ページが <!--UML:class クラスの名--> で形にする。
-- 行う人と、向ける相手（🚧 試し 6・2026-12-23。印のあるページだけに効く）：<!--UML:operations クラスの名 | 行う人-->。
+- 行う人と、向ける相手（試し 6・2026-12-23。印のあるページだけに効く）：<!--UML:operations クラスの名 | 行う人-->。
   操作になる章の中に <!--UML:on 向ける相手--> を置く。行う人と相手が同じ章は <!--UML:on 相手 | 見る人と同じ--> のように
   二つ目の欄に書き、図では行う人へ破線で結ぶ。どちらの語も、ページの本文にある言葉を使う。
-- 動き（🚧 試し 7・2026-12-23。印のあるページだけに効く）：章「## 手順」に <!--UML:flow 一巡の言い方-->、番号の節ごとに
+  頼るやり方のページがある図は、右がふさがるので、相手を操作の名の下の行に書く。
+- 動き（試し 7・2026-12-23。印のあるページだけに効く）：章「## 手順」に <!--UML:flow 一巡の言い方-->、番号の節ごとに
   <!--UML:out 次へ渡すもの--> か <!--UML:out 次へ渡すもの | 脇に置くもの | その扱い--> を置く。クラスの箱の中に、
   操作を順に行う流れ（Activity）を描く。流れは操作の中身なので、別の図にしない。語は本文にあるものを使う。
 - 章（## の見出し）のうち、目印の表を持つものが一つの操作。名は見出しの「 — 」の前。表の行（問い）が操作の中身。
@@ -103,9 +104,7 @@ def parse(md):
             a, _, b = (x.strip() for x in o[0].partition("|"))
             on[ops[-1][0]] = (a, b)
     if bool(who) != bool(on) or (on and len(on) != len(ops)):
-        raise ValueError("行う人を書くなら、操作になる章のすべてに on の印が要る（on だけも置けない）")
-    if who and any(ln["use"] for _, _, ln in ops):
-        raise ValueError("行う人と、やり方のページの両方がある図は、まだ描けない（試し）")
+        raise ValueError("行う人を書くなら、操作になる表の章のすべてに on の印が要る（on だけも置けない。番号の節の手順には、まだ使えない）")
     if not ops:
         ops = steps(md)
     if not ops:
@@ -247,7 +246,7 @@ def draw_flow(m):
     return "\n".join(o) + "\n"
 
 
-def people(m, cx, cw, cy, oy):
+def people(m, cx, cw, cy, oy, targets=True):
     """行う人（箱の上の人の形）と、操作ごとの向ける相手（右の箱）。相手が行う人と同じ章は、破線で結ぶ（試し 6）"""
     e, c = html.escape, "#0f766e"
     ax, x, w, h = cx + cw / 2, 1050, 260, 34
@@ -259,7 +258,7 @@ def people(m, cx, cw, cy, oy):
          f'<text x="{ax}" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">{e(m["who"])}</text>',
          arrow(f"M{ax},120 V{cy - 2} M{ax - 6},{cy - 13} L{ax},{cy - 2} L{ax + 6},{cy - 13}"),
          f'<text x="{ax + 14}" y="{(120 + cy) / 2 + 6}" font-size="15" fill="{c}">行う</text>']
-    for n, _, _ in m["ops"]:
+    for n, _, _ in m["ops"] if targets else ():
         (t, same), y = m["on"][n], oy[n]
         fs = next((f for f in range(17, 9, -1) if _em(t) * f <= w - 20), 10)
         o.append(arrow(f"M{cx + cw},{y} H{x - 2} M{x - 13},{y - 6} L{x - 2},{y} L{x - 13},{y + 6}"))
@@ -305,13 +304,14 @@ def draw(m):
                 op_l[n] = _two_lines(t, fs, room - tag)
             op_l[n] = [x for x in op_l[n] if x]
         op_fs[n] = fs
-    op_h = {n: rh + 22 * (len(op_l[n]) - 1) for n, _, _ in m["ops"]}
+    under = bool(m["who"] and up)  # 右に頼るやり方のページが並ぶ図は、向ける相手を操作の名の下の行に書く
+    op_h = {n: rh + 22 * (len(op_l[n]) - 1 + under) for n, _, _ in m["ops"]}
     bh = 60 + sum(op_h.values())
     H = max(H, top + bh + 40)  # 操作が多いと、箱が図の下の端を越えていた（2026-12-22）
     cy = top + max(0, (H - top - 40 - bh) / 2)
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="{FONT}" role="img">', '<rect width="100%" height="100%" fill="#ffffff"/>',
          f'<text x="180" y="{top - 40}" font-size="17" text-anchor="middle" fill="#64748b">関連（考え方を書いたページ）{len(ap)} 枚</text>',
-         f'<text x="1320" y="{top - 40}" font-size="17" text-anchor="middle" fill="#64748b">«use»（やり方を書いたページ）{len(up)} 枚</text>' if not m["who"] else
+         f'<text x="1320" y="{top - 40}" font-size="17" text-anchor="middle" fill="#64748b">«use»（やり方を書いたページ）{len(up)} 枚</text>' if not m["who"] or under else
          f'<text x="1180" y="{top - 40}" font-size="17" text-anchor="middle" fill="#64748b">誰に・何に向けるか</text>']
 
     def col(pages, x, w):
@@ -338,7 +338,7 @@ def draw(m):
     lp, rp = col(ap, 30, 300), col(up, 1170, 300)
     oy, acc = {}, cy + 52
     for n, _, _ in m["ops"]:
-        oy[n] = acc + op_h[n] - 20 - 22 * (len(op_l[n]) - 1)  # 一行目の高さ（線の出どころ）
+        oy[n] = acc + op_h[n] - 20 - 22 * (len(op_l[n]) - 1 + under)  # 一行目の高さ（線の出どころ）
         acc += op_h[n]
     for n, _, ln in m["ops"]:
         for p in sorted(ln["assoc"]):
@@ -357,7 +357,11 @@ def draw(m):
             tail = f'  <tspan fill="#94a3b8" font-size="15">問い {k}</tspan>' if j == len(ls) - 1 else ""
             o.append(f'<text x="{cx + 16}" y="{oy[n] + 6 + 22 * j}" font-size="{fs}" fill="#0f172a">{e(line)}{tail}</text>')
     if m["who"]:
-        o += people(m, cx, cw, cy, oy)
+        o += people(m, cx, cw, cy, oy, not under)
+        for n, _, _ in m["ops"] if under else ():
+            t = "→ " + m["on"][n][0] + (f"（{m['on'][n][1]}）" if m["on"][n][1] else "")
+            fs = next((f for f in range(15, 9, -1) if _em(t) * f <= cw - 48), 10)
+            o.append(f'<text x="{cx + 32}" y="{oy[n] + 6 + 22 * len(op_l[n])}" font-size="{fs}" fill="#0f766e">{e(t)}</text>')
     o.append("</svg>")
     return "\n".join(o) + "\n"
 

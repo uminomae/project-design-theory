@@ -13,7 +13,7 @@
    逆に、from_uml の件のページに印が無ければ止める。
 4. 図が今の印と合うか：置いてある SVG が、今の印から描いたものと同じか（違えば、組み立てを回し直す）。
 5. やり方のページ（<!--UML:operations クラス-->・§8.6）：印がその一行だけか、目印（div の class「uml-ops」）の表に決まりの列があるか、決まりの列を持つ表に目印があるか、
-   クラスを形にする概念ページがあるか。
+   クラスを形にする概念ページがあるか。行う人・向ける相手（on）と、手順の動き（flow・out）は、章や節と一つずつそろうか（2026-12-23）。
 6. アダプタ・テストコード・記録（§8.7）：印が一行か、表と章から読めるか。テストコードの確かめる場合が、
    アダプタの表の 1 列目と同じ並びか（二枚をまたぐ点検）。
 7. 段 6：やり方・アダプタ・テストコード・記録のページは、図「（ページ）-uml」を開いて置き、置いた図が今の印と形から描いたものと同じか。
@@ -213,6 +213,19 @@ def main():
             errs.append(f"concept-figures.json：{fid} は from_uml だが、ページ {f.get('page')} に UML の印が無い")
 
     classes = {uml_class_marks.parse(md)["class"] for _, md, bad in marked.values() if not bad}
+    # 全体と部分（part・§8.5・2026-12-23）：同じ相手を部分と関連の両方に置かない。部分の向きは一方だけ
+    parts = {}
+    for _, (rel, md, bad) in marked.items():
+        if not bad:
+            c = uml_class_marks.parse(md)
+            parts[c["class"]] = (rel, {n for n, _ in c["part"]})
+            both = parts[c["class"]][1] & {n for k in ("general", "assoc", "distinct") for n, _ in c[k]}
+            if both:
+                errs.append(f"{rel}：部分（part）の相手を、一般化・関連・区別にも置いている（{'・'.join(sorted(both))}）")
+    for whole, (rel, ps) in parts.items():
+        for p in sorted(ps):
+            if p == whole or whole in parts.get(p, ("", ()))[1]:
+                errs.append(f"{rel}：「{whole}」と「{p}」が、互いの部分になっている（部分の向きは一方だけ。互いに形を作り合う対には part を使わない）")
     for page, (rel, cls) in practice.items():
         if cls not in classes:
             errs.append(f"{rel}：操作の持ち主のクラス「{cls}」を、どの概念ページも <!--UML:class …--> で形にしていない")
