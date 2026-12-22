@@ -1,6 +1,6 @@
 ---
 name: public-page-review
-description: 公開ページ（読み物・四つの入口・wiki・cs/as/ks の記録の窓・公開する PDF）を作る・直すたびに、commit の前と main に送る前に必ず通す点検の表。これまでに公開ページで起きた誤りと直し（commit 履歴・Issue #111 ほか）から項目を溜めてある。公開ページを作った・直した、「公開前に見て」「レビューして」と言われた、fix の commit を書いた、pjdhiro に公開ページの誤りを指摘されたときに使う。直しや指摘は、規約の見直しのあいだ docs/rules-rework/INBOX.md に一行で書く。
+description: 公開ページ（読み物・四つの入口・wiki・cs/as/ks の記録の窓・公開する PDF）を作る・直すたびに、commit の前と main に送る前に必ず通す点検の表。これまでに公開ページで起きた誤りと直し（commit 履歴・Issue の記録）から項目を溜めてある。公開ページを作った・直した、「公開前に見て」「レビューして」と言われた、fix の commit を書いた、pjdhiro に公開ページの誤りを指摘されたときに使う。直しや指摘は、規約の見直しのあいだ docs/rules-rework/INBOX.md に一行で書く。
 ---
 
 # 公開ページの点検
