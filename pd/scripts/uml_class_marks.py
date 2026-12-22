@@ -544,7 +544,7 @@ def draw(m, L=None):
 
     # 下：下位の分け方（GeneralizationSet）
     y = max(cls_bot + 70, ly + 50, bottom + 60)
-    for name, subs, strong in m["genset"]:
+    for g, (name, subs, strong) in enumerate(m["genset"]):
         per = 4  # 一段に四つまで。多ければ折り返し、左の背骨でつなぐ
         rows = [subs[i:i + per] for i in range(0, len(subs), per)]
         bw = 240 if len(subs) <= 4 else 260
@@ -554,8 +554,15 @@ def draw(m, L=None):
             # 網の層：実例は下位クラスを持てないので、読みの並びとして三角の無い点線でつなぐ
             out.append(f'<line x1="{cx}" y1="{hub0}" x2="{cx}" y2="{cls_bot + (34 if ind[1] else 0)}" stroke="{MID}" stroke-width="2" stroke-dasharray="6 5"/>')
             out.append(text(cx + 12, hub0 - 8, "網の層：" + name + "（読みの並び。下位クラスではない）", 16, anchor="start", fill=MID))
-        else:
+        elif g == 0:
             out.append(line([(cx, hub0), (cx, cls_bot)], marker="tri"))
+            out.append(text(cx + 12, hub0 - 8, "{incomplete, overlapping} " + name, 16, anchor="start", fill=MID))
+        else:
+            # 二つ目からの組は、真ん中を上がると一つ目の組の箱を貫く。図の右の端の背骨で上げ、
+            # 上位の箱の右の辺に入れる（2026-12-22。前は「心理学」の箱を線が貫き、題が箱に重なった）。
+            # 右の端 1192 と箱の辺の cls_bot - 20 は、注（制約）への点線が使うので、内側の 1176 を通し、入る高さもずらす
+            rx, ey = 1176, cls_bot - 52 - 26 * (g - 1)
+            out.append(line([(max(cx, 600), hub0), (rx, hub0), (rx, ey), (cx + cw / 2, ey)], marker="tri"))
             out.append(text(cx + 12, hub0 - 8, "{incomplete, overlapping} " + name, 16, anchor="start", fill=MID))
         spine = 12
         for r, row in enumerate(rows):
@@ -578,7 +585,8 @@ def draw(m, L=None):
                             [box(bx, y, bw, 56, fill="#eef0f7" if hi else "#ffffff", stroke=NAVY if hi else MID, sw=3 if hi else 2),
                              text(bx + bw / 2, y + 35, sub, fit_size(sub, 17, bw - 20), weight="700" if hi else None)])
             y += 100
-        y -= 20
+        # 次の組があれば、この組の最後の段の箱の下に、次の組の題の一行ぶんを空ける
+        y += 26 if g < len(m["genset"]) - 1 else -20
     # 下：実例（InstanceSpecification）
     if m["instance"]:
         n = len(m["instance"])
