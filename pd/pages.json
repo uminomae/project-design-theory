@@ -4438,7 +4438,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdInquiry",
    "status": "beta",
-   "version": "1.414",
+   "version": "1.415",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/as/",
@@ -5312,7 +5312,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.058",
+   "version": "1.059",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -5770,7 +5770,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.001",
+   "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html"
@@ -5799,7 +5799,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "beta",
-   "version": "1.066",
+   "version": "1.067",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
