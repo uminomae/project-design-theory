@@ -485,6 +485,12 @@ def props(md, ktype=None):
                f"クラス：「{p['class']}」", "操作：" + _q(o[0] for o in p["ops"])]
         if p["who"]:
             out.append(f"行う人：「{p['who']}」。向ける相手：" + "・".join(f"「{a}」" + (f"（{b}）" if b else "") for a, b in p["on"].values()))
+        if p["flow"]:
+            out[0] = "図の種類：UML のクラスの箱の中に、操作を順に行う流れ（アクティビティ図）を描いたもの"
+            out.append("順に渡すもの：" + "→".join(f"「{a}」" for a, _, _ in p["out"].values()) + f"。一巡：{p['flow']}")
+            aside = [f"「{b}」（{c}）" for _, b, c in p["out"].values() if b]
+            if aside:
+                out.append("脇に置くもの：" + "・".join(aside))
         src = "operations の印と、章・表"
     elif "<!--UML:interface " in md:
         a = interface(md)
