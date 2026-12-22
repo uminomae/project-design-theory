@@ -13,9 +13,19 @@
      （window.scrollTo / scrollIntoView の behavior:'smooth'）が
      シェーダー背景（reader-app.js の rAF ループ）と干渉して途中停止する。
      自前の短いイージングで確実にスクロールする。 */
+  /* 着地の上の余白。画面の幅によっては、右上に固定の Menu（.top-bar）が見出しの右端に重なるので、
+     Menu の下に着地させる。重ならない幅では 12px */
+  function headGap(el) {
+    var bar = document.querySelector('.top-bar');
+    if (!bar || getComputedStyle(bar).position !== 'fixed') return 12;
+    var b = bar.getBoundingClientRect();
+    if (!b.width || !b.height) return 12;
+    var box = (el.closest && el.closest('h1,h2,h3,h4,h5,summary,p,li')) || el;
+    return box.getBoundingClientRect().right > b.left ? Math.round(b.bottom) + 8 : 12;
+  }
   function smoothTo(el, animate) {
     var root = document.scrollingElement || document.documentElement;
-    function landing() { return el.getBoundingClientRect().top + root.scrollTop - 12; }
+    function landing() { return el.getBoundingClientRect().top + root.scrollTop - headGap(el); }
     /* 畳み展開・図版ロード等のリフローで着地がズレるため、最後に必ず位置を取り直す
        （garage と同じ遅延補正。アニメーション自体が失敗しても最終補正で着地する） */
     function settle() { root.scrollTop = Math.max(0, landing()); }
