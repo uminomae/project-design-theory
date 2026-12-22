@@ -228,18 +228,42 @@
    "h": 630,
    "overview": [
     {
-     "text": "プロジェクトデザイン論のサイトを作る一つのプロジェクトで、pjdhiro と AI（Claude）がどう協働してきたかを書いたノートの一覧です。やりとりは日本語の文章で、論文を読んで論を書く作業が中心です。カテゴリで絞り込み、言葉で探し、並べ替えられます。"
+     "label": "問い",
+     "text": "一つのプロジェクトを進めるとき、AI とどう協働すればよいのでしょうか。"
+    },
+    {
+     "text": "ここに並ぶノートの多くは、一つのプロジェクトでの AI協働の記録です。プロジェクトは、プロジェクトデザイン論という論と、それを載せるこのサイトを作ることです。"
+    },
+    {
+     "text": "やりとりは日本語の文章で進みます。作るものの中心は論の文章と図で、Claude が書くコードは、ページを組み、書いたものを確かめる側にあります。"
+    },
+    {
+     "text": "論は、経営学・心理学・社会学などの論文を読み、視点の足場として引いて書いています。ノートが主に書いているのは、問いの立て方・論文の置き方・判断のずれの扱いと、作る速さに理解が追いつかない差（理解負債）の持ち方です。AI 壁打ちの二本は、同じやり方を、調べもの一般と自己分析に当てた一例です。"
+    },
+    {
+     "text": "ノートは、そのつど最新の状態に書き直していきます。全体の進め方は、「AI協働の進め方」にまとめています。"
     }
    ],
-   "from": "description",
    "en": {
     "title": "Ways of Collaborating with AI: A Collection of Notes",
     "overview": [
      {
-      "text": "A list of notes on how pjdhiro and an AI (Claude) have worked together in one project: building the site for the theory of project design. The exchanges are in written Japanese, and the work centers on reading papers and writing the theory. Filter by category, search, and sort."
+      "label": "Question",
+      "text": "When we carry out a project, how should we work together with AI?"
+     },
+     {
+      "text": "Most of the notes gathered here are records of collaborating with AI in one project. The project is to build a theory, the theory of project design, and this site that carries it."
+     },
+     {
+      "text": "The exchanges go on in written Japanese. What is made is mainly the text and figures of the theory; the code Claude writes sits on the side that assembles the pages and checks what has been written."
+     },
+     {
+      "text": "The theory is written by reading papers from management, psychology, sociology and other fields, and citing them as scaffolding for viewpoints. What the notes mainly describe is how questions are put, where papers are placed, how gaps in judgment are handled, and how to carry the gap that opens when understanding cannot keep up with the speed of making (comprehension debt). The two notes on AI as a sounding board are examples of the same practice applied to research in general and to self-analysis."
+     },
+     {
+      "text": "Each note is kept up to date. The overall approach is in \"How the collaboration with AI proceeds\"."
      }
-    ],
-    "from": "description"
+    ]
    }
   },
   "ai-collab/site-history-2.html": {

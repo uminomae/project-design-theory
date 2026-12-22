@@ -66,9 +66,15 @@ def description_of(src: str) -> str:
 
 def overview_blocks(src: str) -> list[dict]:
     m = re.search(r'<p class="reader-summary__title"[^>]*>\s*(?:概要|Overview)\s*</p>', src)
-    if not m:
-        return []
-    rest = src[m.end():]
+    if m:
+        rest = src[m.end():]
+    else:
+        # 概要を畳み（<details><summary>概要</summary>）に入れたページ（AI協働のノート集）は、その畳みの中を概要とする（2026-12-22・#253）
+        m = re.search(r'<details\b[^>]*>\s*<summary[^>]*>\s*(?:概要|Overview)\s*</summary>', src)
+        if not m:
+            return []
+        end = src.find("</details>", m.end())
+        rest = src[m.end(): end if end >= 0 else None]
     # 部の見出し（reader-part）と、概要と本文の区切り（reader-overview-end・2026-12-12）も概要の終わり。表と図は平らな字に崩れるので取らない（2026-12-09）
     # 図の題の i の小窓（data-peek の隠れた details）と図の題の段（fig-title）は、概要の終わりにも中身にもしない（2026-12-17）
     rest = re.sub(r'<details\b[^>]*\bdata-peek\b[^>]*>.*?</details>', "", rest, flags=re.S)
