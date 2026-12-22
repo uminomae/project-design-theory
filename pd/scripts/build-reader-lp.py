@@ -125,6 +125,39 @@ PAGES = [
         "flow",
     ),
     (
+        # 生存と信頼の信号とは（工事中）。意識とは（as/）の章を移した自作ライブラリの概念ページ（2026-12-22）。Love駆動開発の章も受けるので、その前に作る
+        ROOT / "knowledge/research/survival-trust-signals/READER-survival-trust-signals.md",
+        ROOT / "scripts/reader-survival-trust-signals-template.html",
+        ROOT / "reader/survival-trust-signals.html",
+        "flow",
+    ),
+    (
+        # 欠けとは（自作ライブラリの概念ページ・2026-12-23）。Love駆動開発の第三部の章と第六部の畳みを受けるので、その前に作る
+        ROOT / "knowledge/research/lack/READER-lack.md",
+        ROOT / "scripts/reader-lack-template.html",
+        ROOT / "reader/lack.html",
+        "flow",
+    ),
+    (
+        # 価値とは（工事中）。感情処理とはの処理の段の語を定義する概念ページ（2026-12-21）
+        ROOT / "knowledge/research/value/READER-value.md",
+        ROOT / "scripts/reader-value-template.html",
+        ROOT / "reader/value.html",
+        "flow",
+    ),
+    (
+        ROOT / "knowledge/research/defense-mechanisms/READER-defense-mechanisms.md",
+        ROOT / "scripts/reader-defense-mechanisms-template.html",
+        ROOT / "reader/defense-mechanisms.html",
+        "flow",
+    ),
+    (
+        ROOT / "knowledge/research/developmental-stages/READER-developmental-stages.md",
+        ROOT / "scripts/reader-developmental-stages-template.html",
+        ROOT / "reader/developmental-stages.html",
+        "flow",
+    ),
+    (
         # 開発とは（標準ライブラリの概念ページ・2026-12-23）。Love駆動開発での見方は次の ldd-development
         ROOT / "knowledge/research/development/READER-development.md",
         ROOT / "scripts/reader-development-template.html",
@@ -304,12 +337,6 @@ PAGES = [
         ROOT / "knowledge/research/witness-and-code/READER-witness-and-code.md",
         ROOT / "scripts/reader-witness-and-code-template.html",
         ROOT / "reader/witness-and-code.html",
-        "flow",
-    ),
-    (
-        ROOT / "knowledge/research/developmental-stages/READER-developmental-stages.md",
-        ROOT / "scripts/reader-developmental-stages-template.html",
-        ROOT / "reader/developmental-stages.html",
         "flow",
     ),
     (
@@ -1212,12 +1239,6 @@ PAGES = [
         "flow",
     ),
     (
-        ROOT / "knowledge/research/defense-mechanisms/READER-defense-mechanisms.md",
-        ROOT / "scripts/reader-defense-mechanisms-template.html",
-        ROOT / "reader/defense-mechanisms.html",
-        "flow",
-    ),
-    (
         ROOT / "knowledge/research/personality/READER-personality.md",
         ROOT / "scripts/reader-personality-template.html",
         ROOT / "reader/personality.html",
@@ -1672,13 +1693,6 @@ PAGES = [
         "flow",
     ),
     (
-        # 生存と信頼の信号とは（工事中）。意識とは（as/）の章を移した自作ライブラリの概念ページ（2026-12-22）
-        ROOT / "knowledge/research/survival-trust-signals/READER-survival-trust-signals.md",
-        ROOT / "scripts/reader-survival-trust-signals-template.html",
-        ROOT / "reader/survival-trust-signals.html",
-        "flow",
-    ),
-    (
         # ジュリア集合とは（工事中）。式のくり返しでふるまいが荒れる点の集まりを、Milnor の講義録と Douady–Hubbard・McMullen を原典に
         # 定義する外部ライブラリの概念ページ。切り口は、二対一の折り返しが同じなら同じ形が現れること（#280・2026-12-22）
         ROOT / "knowledge/research/julia-set/READER-julia-set.md",
@@ -1730,13 +1744,6 @@ PAGES = [
         ROOT / "knowledge/research/emotional-contagion/READER-emotional-contagion.md",
         ROOT / "scripts/reader-emotional-contagion-template.html",
         ROOT / "reader/emotional-contagion.html",
-        "flow",
-    ),
-    (
-        # 価値とは（工事中）。感情処理とはの処理の段の語を定義する概念ページ（2026-12-21）
-        ROOT / "knowledge/research/value/READER-value.md",
-        ROOT / "scripts/reader-value-template.html",
-        ROOT / "reader/value.html",
         "flow",
     ),
     (

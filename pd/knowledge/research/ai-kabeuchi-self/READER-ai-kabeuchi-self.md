@@ -109,7 +109,7 @@ Claude が驚いたのは、当たることより、外れることのほうに�
 
 <strong>pjdhiro の振り返り：</strong>私は引き算をしていた。でもしっくりこなかった。一次元の数直線じゃないのに、Claude はそう解釈してしまって話が進まなくなった。<!--出どころ:decisions 2026-12-14-->
 
-（「[Love駆動開発と呼びたいもの β](../reader/love-driven-dev.html#ldd-subtraction)」。もとは欠損駆動思考の章）
+（「[欠けとは](../reader/lack.html#ldd-subtraction)」。もとは欠損駆動思考の章）
 
 Claude の読みは、数を一本の数直線の上に置く見方でした。欠損駆動思考には、この外れを題にした章「[「私は引き算をしていた。数直線の外で。」](https://uminomae.github.io/project-design-theory/ks/#ks-subtraction)」があります。
 

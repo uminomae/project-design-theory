@@ -49,7 +49,7 @@ HOME の「pjdhiro の素朴体験」に置く図の正本です。骨格は、�
 | 起業家自身を回転させる↗ | Rotating the entrepreneur themself↗ | reader/julia-potential.html#jp-square | 200 | 494 |  | 10 |  |  | end |  |  | 見方 | 起業家自身を回転させる、とは、周囲から見ると、「人に会って決める」を繰り返す、のようなシンプルな繰り返しに見える。でもそれは、認知できるものとしてそうで、実際は認知し得ないものも含まれるし、その存在は言語化できずに、認知されるものだけが切り取られる。 |
 | 瞑想は bzero()↗ | Meditation is bzero()↗ | reader/shikan.html#sk-pjdhiro | 340 | 228 |  | 10 |  |  |  |  |  | たとえ | 瞑想は C 言語の bzero() 関数、memset(0) のようなものです。変化があるかないかを識別しやすくする。雑念のようなものが立てる 1 をポーリングするような。止観はそんな感じです。 |
 | 観る私と観られる私が同じになる↗ | Watcher and watched become one↗ | reader/metacognition.html#mc-self-object | 340 | 242 |  | 10 |  |  |  |  |  | 見方 | メタ認知とは、自分を分けていく作業でもあるはずです。止観して、自分の中を対象として指さすように観ていくと、最後に観察する私が残る。それすらも観ようとするところから、観る私と観られる私が同じになる。分けられなくなる。 |
-| 生存とは別の、信頼の信号↗ | A trust signal, apart from survival↗ | reader/love-driven-dev.html#人は生存と信頼の信号で世界を切り取る | 340 | 256 |  | 10 |  |  |  |  |  | 見方 | 多分、人間には信頼の信号を処理するような系があって重視されてる。物質的な生存とは別の。自殺もできるくらい。 |
+| 生存とは別の、信頼の信号↗ | A trust signal, apart from survival↗ | reader/survival-trust-signals.html#ldd-signals | 340 | 256 |  | 10 |  |  |  |  |  | 見方 | 多分、人間には信頼の信号を処理するような系があって重視されてる。物質的な生存とは別の。自殺もできるくらい。 |
 | おそれから逆算する↗ | Working back from fear↗ | reader/fear-stages-personality.html | 208 | 291 |  | 10 |  |  | end |  |  |  |  |
 | 群盲象を評す：どこをどうスライスしたか↗ | Blind men and an elephant↗ | reader/mintzberg-schools.html#overview | 208 | 304 |  | 9 |  |  | end |  |  | 見方 | 群盲象を評す それはどこをどうスライスしてるかなんですよね。 |
 | 分離したものを、非二元に包摂する↗ | Embrace what was split, non-dually↗ | reader/ldd-input.html#ldd-scenes | 208 | 317 |  | 10 |  |  | end |  |  | 見方 | ある概念を道具として利用するだけなら、理解のために“分解して明確にする”ことだけで足りるかもしれない。しかし、その概念が解決の道具としてふさわしいかは、分離したものを包摂するように抽象的、包摂的、非二元的に扱える方が多軸の視点で立体的に捉えることができる。 |
