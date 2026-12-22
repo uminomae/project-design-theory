@@ -433,7 +433,7 @@ Bryan Van Norden, "Wang Yangming", *Stanford Encyclopedia of Philosophy*, 2014�
 
 <!--REF:東洋の思想-->
 
-『礼記』中庸篇・大学篇。[中文 Wikisource の「禮記/中庸」](https://zh.wikisource.org/wiki/禮記/中庸)と[「禮記/大學」](https://zh.wikisource.org/wiki/禮記/大學)で照らしました。章の番号は朱熹の分け方です。未発の中と已発の和（「喜怒哀樂之未發，謂之中；發而皆中節，謂之和」）は中庸の第 1 章、夫婦より始まる君子の道と、聖人にも知らないところ（「君子之道，造端乎夫婦」）は第 12 章、学の五つ（「博學之，審問之，慎思之，明辨之，篤行之」）と困って知る（「或困而知之…及其知之，一也」）は第 20 章です。大学は、誠意の段（「毋自欺也，如惡惡臭，如好好色」）・湯王の盤の銘（「苟日新，日日新，又日新」）・八つの条目の段です。朱熹の注は、[中文 Wikisource の『中庸章句』](https://zh.wikisource.org/wiki/四書章句集註/中庸章句)の第 1 章の注（「其實亦非有兩事也」）で照らしました。英訳は J. Legge, *The Chinese Classics*, vol. 1（Clarendon Press, 1893。[Internet Archive](https://archive.org/details/chineseclassics01legg)）でも照らしました。朱熹が四書をまとめて注したことは、[スタンフォード哲学百科事典の「Zhu Xi」の項](https://plato.stanford.edu/entries/zhu-xi/)（Thompson）の冒頭によります。
+『礼記』中庸篇・大学篇。[中文 Wikisource の「禮記/中庸」](https://zh.wikisource.org/wiki/禮記/中庸)と[「禮記/大學」](https://zh.wikisource.org/wiki/禮記/大學)で照らしました。章の番号は朱熹の分け方です。未発の中と已発の和（「喜怒哀樂之未發，謂之中；發而皆中節，謂之和」）は中庸の第 1 章、夫婦より始まる君子の道と、聖人にも知らないところ（「君子之道，造端乎夫婦」）は第 12 章、学の五つ（「博學之，審問之，慎思之，明辨之，篤行之」）と困って知る（「或困而知之…及其知之，一也」）は第 20 章です。大学は、誠意の段（「毋自欺也，如惡惡臭，如好好色」）・湯王の盤の銘（「苟日新，日日新，又日新」）・八つの条目の段です。朱熹の注は、[中文 Wikisource の『中庸章句』](https://zh.wikisource.org/wiki/四書章句集註_%28維基文庫點校本%29/中庸章句)の第 1 章の注（「其實亦非有兩事也」）で照らしました。英訳は J. Legge, *The Chinese Classics*, vol. 1（Clarendon Press, 1893。[Internet Archive](https://archive.org/details/chineseclassics01legg)）でも照らしました。朱熹が四書をまとめて注したことは、[スタンフォード哲学百科事典の「Zhu Xi」の項](https://plato.stanford.edu/entries/zhu-xi/)（Thompson）の冒頭によります。
 
 <!--REF:東洋の思想-->
 
