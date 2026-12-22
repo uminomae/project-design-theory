@@ -558,36 +558,19 @@ Love と呼びたいものは、目では見えません。第二部では、見
 
 <!--OPEN-->
 
-期待が裏切られたあと、人は絶望したり、他責したり、受容したりします（「信頼とは」の「[期待と信頼は、どう違うのか](trust.html#ldd-expect)」の章で、pjdhiro の言葉として見ます）。どの動きが出るかは、何で決まるのでしょうか。
+<a id="ldd-defense-why"></a>期待が裏切られたあと、人は絶望したり、他責したり、受容したりします（「信頼とは」の「[期待と信頼は、どう違うのか](trust.html#ldd-expect)」の章で、pjdhiro の言葉として見ます）。どの動きが出るかは、何で決まるのでしょうか。
 
+イソップの寓話「狐と葡萄」で、届かない葡萄を見上げた狐は、去りぎわに自分に向かって「あれはまだ熟れていない」と言います。誰かに聞かせるための言い訳ではありません。心が不安や苦痛から自分を守る、こうした動きを、精神分析は防衛機制と呼んできました。どの動きが出るかは選べず、使っている本人には見えません。
 
-言い訳は、本人が分かっていて口にするもの、と思われています。一方、イソップの寓話「狐と葡萄」の狐の言い訳は、誰かに聞かせるためのものではありません。腹をすかせた狐が、棚から下がる葡萄の房を取ろうとして、どうしても届きません。去りぎわに、狐は自分に向かって「あれはまだ熟れていない」と言います。英語の古い訳は、この場面を、自分の失望を自分でごまかした、と訳しています。寓話の結びは、人の中にも、自分の力が足りずに事を果たせないとき、巡り合わせのせいにする者がいる、と言います。日本語でも「すっぱい葡萄」と言うように、誰もが覚えのある動きです。
+この章の本文は、別のページに分けました。
 
-pjdhiro は、こうした動きの出方と性格の関係を、自分の用語のページの「性格」の項で、こう書いています。
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="defense-mechanisms.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心理的防衛機制とは</span><span class="reader-linkcard__sub">心は、何から、どうやって自分を守っているのか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/defense-mechanisms.html</span></span>
+</a>
+</div>
 
-<a id="ldd-defense"></a><strong>pjdhiro の見方：</strong>性格は、心理防衛の強弱・傾向とも言えます。人には、ある瞬間の心理パターン（感情処理ライブラリのメソッド・関数のような）があって、それを不断に用いている。同じような状況で同じパターンの処理がされているように見えるので性格と呼ばれる偏りになる。
-
-心が不安や苦痛から自分を守る動きを、精神分析は防衛機制と呼んできました（防衛機制の一つ一つは、独立ページ「[心理的防衛機制とは](defense-mechanisms.html)」にまとめています。工事中）。ヴァイラントは、この動きを不随意の対処の仕組みと呼び直し、熱と同じで、病気の印ではなく、対処の反応だと書いています。どの動きが出るかは選べず、使っている本人には見えません。ヴァイラントは防衛を水準に分けて並べ、その並びを、性格の成熟の連続の上にも置いています。期待が裏切られたあとに、絶望するか、他責するか、受容するかの違いも、防衛の出方の違いとして読めます。葡萄を酸っぱいと言った狐も、言い訳を選んだのではなく、届かなかった失望から、こうした動きに守られていた、と読めます。
-
-性格を心理学がどう言ってきたか（型で分ける見方と特性で測る見方、パーソナリティ障害の分け方）は、独立ページ「[性格とは](personality.html)」に、エニアグラムの型とパーソナリティ障害の似かたは「[エニアグラムとは](enneagram.html)」にまとめています（どちらも工事中）。
-
-<details><summary>出典</summary>
-
-<!--REF:心理学-->
-
-出典：章の頭の、性格についての pjdhiro の見方＝pjdhiro「用語: その他」の「性格」の項（[uminomae.github.io/pjdhiro/word-other/](https://uminomae.github.io/pjdhiro/word-other/)）。
-
-<!--REF:心理学-->
-
-出典：章の頭の寓話＝イソップ「狐と葡萄（Ἀλώπηξ καὶ βότρυς）」、Chambry 校訂 *Ésope, Fables*, Paris: Les Belles Lettres, 1927, 第 32 話（本文照合済。腹をすかせた狐・届かない・去りぎわに自分に向かって「熟れていない（ὄμφακές εἰσιν）」と言う・結びの、力が足りずに果たせない人が巡り合わせ（καιρούς）のせいにする、は pp.17–18。写しは [Wikisource のギリシア語版](https://el.wikisource.org/wiki/Αισώπου_Μύθοι/Αλώπηξ_και_βότρυς)）／英訳 Townsend, *Three Hundred Æsop's Fables*, London: George Routledge and Sons, 1887, p.128（本文照合済（訳）。「beguiling herself of her disappointment」。写しは [Wikisource の英語版](https://en.wikisource.org/wiki/Three_Hundred_Æsop%27s_Fables/The_Fox_and_the_Grapes)）。
-
-<!--REF:心理学-->
-
-出典：[Vaillant (2011)](https://doi.org/10.31887/DCNS.2011.13.2/gvaillant) "Involuntary coping mechanisms: a psychodynamic perspective", *Dialogues in Clinical Neuroscience* 13(3):366（本文照合済。[PMC3182012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3182012/) の全文。不随意の対処・熱のたとえ・孫の例・フロイト 1894 年は冒頭の節「What are involuntary coping mechanisms?」、六つの性質・四つの水準・三つの道・成人発達研究は「Classification of defenses」の節。pp.366–370）。
-
-原典を読むなら：ヴァイラントの論文は、PMC で全文を読めます。防衛の分け方は「Classification of defenses」の節です。
-
-</details>
+<!--MOVED-ANCHORS:defense-mechanisms.html-->
 
 ## 心の防衛は、どんな状況でゆるむのか
 
@@ -867,7 +850,7 @@ C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200。進�
 
 <a id="ldd-drift"></a><strong>pjdhiro の見方：</strong>ここに加えたいと思う視点がある。起業家と呼ばれる性格や身体的特徴は、「同等のものの現れ」でないか？ということ。例えばLoveに駆動されて成果と呼ばれる方向に向かうのは人類共通として、でも、お金や名誉や権力の方向にドリフトする人もいれば、知識や子孫のようなお金にならないものに引き寄せられる人もいる。この「性格」と呼ばれそうな現象を等価に扱いたい。善悪ではなく、それぞれの現れであること。それの理解は「受容」につながる。もちろん多様性という分離の認識にも。
 
-性格を心理防衛の強弱・傾向と見る pjdhiro の見方は、「[心は、自分を守るしくみを持っている](#ldd-defense)」の章にあります。
+性格を心理防衛の強弱・傾向と見る pjdhiro の見方は、「[心理的防衛機制とは](defense-mechanisms.html#ldd-defense)」にあります。
 
 </details>
 
@@ -1235,6 +1218,7 @@ Love駆動開発は、手順の形をとりません。pjdhiro は、Love駆動�
 | 創造の五段階と、30 の学問領域で似た形が報告されている事例（第二部の章を分けたもの） | [創造は、どんな形をしているのか](ldd-creation.html) |
 | 心で感じていることと物理が描く形の、構造の似かた（第二部の章を分けたもの） | [物理と、構造はどこまで似ているか](ldd-physics.html) |
 | 人の心は、本人が思っているとおりにできているのか（第四部の章を分けたもの） | [無意識とは](ldd-unconscious.html) |
+| 心は、何から、どうやって自分を守っているのか（第四部の章を分けたもの） | [心理的防衛機制とは](defense-mechanisms.html) |
 | 各章に置いた出典（論文と本）を、分野ごとに一覧で | [出典と参照](love-driven-dev-refs.html) |
 
 ## このページの言葉

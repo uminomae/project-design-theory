@@ -146,6 +146,12 @@ PAGES = [
         "flow",
     ),
     (
+        ROOT / "knowledge/research/defense-mechanisms/READER-defense-mechanisms.md",
+        ROOT / "scripts/reader-defense-mechanisms-template.html",
+        ROOT / "reader/defense-mechanisms.html",
+        "flow",
+    ),
+    (
         # 開発とは（標準ライブラリの概念ページ・2026-12-23）。Love駆動開発での見方は次の ldd-development
         ROOT / "knowledge/research/development/READER-development.md",
         ROOT / "scripts/reader-development-template.html",
@@ -1230,12 +1236,6 @@ PAGES = [
         ROOT / "knowledge/research/defense-mechanisms/READER-stages-defense.md",
         ROOT / "scripts/reader-stages-defense-template.html",
         ROOT / "reader/stages-defense.html",
-        "flow",
-    ),
-    (
-        ROOT / "knowledge/research/defense-mechanisms/READER-defense-mechanisms.md",
-        ROOT / "scripts/reader-defense-mechanisms-template.html",
-        ROOT / "reader/defense-mechanisms.html",
         "flow",
     ),
     (
