@@ -150,15 +150,15 @@
 
 | 物事 | 何と何が出会うか（縁） | 何がまとまるか（渦） |
 |---|---|---|
-| 1　受精 | 精子と、卵 | 膜が融け合い、一つの細胞になる |
-| 2　般若心経 | 色と、空 | 二つが見分けられるのに、一つであるかのように言われる |
-| 3　国生み | 伊耶那岐と、伊耶那美 | 二柱が交わり、島を生む |
-| 4　☯︎（太極図） | 陰と、陽 | 互いが互いの根となり、二つが見分けられるのに、一つであるかのよう |
-| 5　ヘーゲルのアウフヘーベン | ある考えと、それと相容れない考え | どちらも終わらせつつ保つ、一つの考え |
-| 6　場の量子論 | 電子の場と、光の場 | 電子が一つある状態 |
-| 7　ジュリア集合 | 値が遠くへ飛ばない出発点と、飛んでいく出発点 | `c` によっては、回りながら一点へ寄っていく値 |
-| 8　散逸構造 | 浮力と、それを抑える粘性・熱伝導（Rayleigh の模型） | 層が細胞に分かれた秩序 |
-| 9　チームの中間点 | 古い型と、新しい見方 | 課題を仕上げたチームの、新しい計画への合意 |
+| [1　受精](#cf-fertilization) | 精子と、卵 | 膜が融け合い、一つの細胞になる |
+| [2　般若心経](#cf-heart-sutra) | 色と、空 | 二つが見分けられるのに、一つであるかのように言われる |
+| [3　国生み](#cf-kuniumi) | 伊耶那岐と、伊耶那美 | 二柱が交わり、島を生む |
+| [4　☯︎（太極図）](#cf-taiji) | 陰と、陽 | 互いが互いの根となり、二つが見分けられるのに、一つであるかのよう |
+| [5　ヘーゲルのアウフヘーベン](#cf-hegel) | ある考えと、それと相容れない考え | どちらも終わらせつつ保つ、一つの考え |
+| [6　場の量子論](#cf-qft) | 電子の場と、光の場 | 電子が一つある状態 |
+| [7　ジュリア集合](#cf-julia) | 値が遠くへ飛ばない出発点と、飛んでいく出発点 | `c` によっては、回りながら一点へ寄っていく値 |
+| [8　散逸構造](#cf-dissipative) | 浮力と、それを抑える粘性・熱伝導（Rayleigh の模型） | 層が細胞に分かれた秩序 |
+| [9　チームの中間点](#cf-midpoint) | 古い型と、新しい見方 | 課題を仕上げたチームの、新しい計画への合意 |
 
 </div>
 
@@ -170,7 +170,7 @@
 
 手順をたどる一例は、やり方のページ「[創造の現状分析フレームワーク（やり方）](creation-framework-use.html#cfu-walk)」にあります。
 
-### <span class="toc-sec"></span>1　受精 — 精子と卵が出会い、融け合う
+### <span class="toc-sec"></span><a id="cf-fertilization"></a>1　受精 — 精子と卵が出会い、融け合う
 
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/_5OvgQW6FG4" title="動画「Fertilization」（Nucleus Medical Media・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=_5OvgQW6FG4">Fertilization</a>」（Nucleus Medical Media・YouTube）。ヒトの受精を、細胞の大きさで描いたアニメーションです。5 分 42 秒で、日本語の字幕があります</figcaption></figure>
 
@@ -191,7 +191,7 @@
 
 </details>
 
-### <span class="toc-sec"></span>2　般若心経 — 観自在菩薩が、深く行じるとき
+### <span class="toc-sec"></span><a id="cf-heart-sutra"></a>2　般若心経 — 観自在菩薩が、深く行じるとき
 
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/InkJE2PMX3Y?start=5" title="動画「般若心経【全国曹洞宗青年会】」（全国曹洞宗青年会・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=InkJE2PMX3Y&amp;t=5s">般若心経【全国曹洞宗青年会】</a>」（全国曹洞宗青年会の公式チャンネル・YouTube）</figcaption></figure>
 
@@ -211,7 +211,7 @@
 
 </details>
 
-### <span class="toc-sec"></span>3　国生み — 『古事記』上巻の、天地のはじめ
+### <span class="toc-sec"></span><a id="cf-kuniumi"></a>3　国生み — 『古事記』上巻の、天地のはじめ
 
 <figure class="glow-card reader-figure" data-zoom data-zoom-title="小林永濯「伊弉諾尊と伊弉冉尊」（1885 年ごろ）"><img src="../assets/img/kobayashi-izanagi-izanami.jpg" alt="雲の上に立つ二柱の神。男神が長い矛を下の海へ差し下ろし、女神がそばで見ている。下には波立つ海" width="592" height="1307" loading="lazy" style="max-width:min(100%,280px);height:auto;display:block;margin:0 auto"><figcaption>小林永濯「伊弉諾尊と伊弉冉尊」（1885 年ごろ）。天の浮橋から矛を差し下ろし、潮をかき回す場面です（<a href="https://commons.wikimedia.org/wiki/File:Kobayashi_Izanami_and_Izanagi.jpg">Wikimedia Commons</a>・パブリックドメイン）。</figcaption></figure>
 
@@ -232,9 +232,7 @@
 
 </details>
 
-<a id="cf-qft"></a>
-
-### <span class="toc-sec"></span>4　☯︎（太極図） — 相反する二つが、一つであるかのよう
+### <span class="toc-sec"></span><a id="cf-taiji"></a>4　☯︎（太極図） — 相反する二つが、一つであるかのよう
 
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/ezmR9Attpyc" title="動画「The hidden meanings of yin and yang」（TED-Ed・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=ezmR9Attpyc">The hidden meanings of yin and yang</a>」（John Bellaimey・TED-Ed・YouTube）。☯︎ の図が何を表すかを説くアニメーションです。4 分 10 秒で、日本語の字幕があります</figcaption></figure>
 
@@ -259,7 +257,7 @@
 
 </details>
 
-### <span class="toc-sec"></span>5　ヘーゲルのアウフヘーベン — つぼみと、花と、実
+### <span class="toc-sec"></span><a id="cf-hegel"></a>5　ヘーゲルのアウフヘーベン — つぼみと、花と、実
 
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/H5JGE3lhuNo?start=190" title="動画「PHILOSOPHY - Hegel」（The School of Life・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=H5JGE3lhuNo&amp;t=190s">PHILOSOPHY - Hegel</a>」（The School of Life・YouTube）。ヘーゲルの考えを紹介するアニメーションで、3 分 10 秒から 4 分 22 秒までが弁証法の章です。英語の動画で、日本語は自動翻訳の字幕で読めます。つぼみのたとえは出てきません</figcaption></figure>
 
@@ -284,7 +282,7 @@
 
 </details>
 
-### <span class="toc-sec"></span>6　場の量子論 — 場から電子が生まれる
+### <span class="toc-sec"></span><a id="cf-qft"></a>6　場の量子論 — 場から電子が生まれる
 
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/FBeALt3rxEA" title="動画「Quantum Field Theory」（Fermilab・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=FBeALt3rxEA">Quantum Field Theory</a>」（Fermilab・YouTube）。フェルミ国立加速器研究所の物理学者 Don Lincoln が、粒子を場の波として見る見方を 5 分半で話しています</figcaption></figure>
 
@@ -305,9 +303,7 @@
 
 </details>
 
-<a id="cf-julia"></a>
-
-### <span class="toc-sec"></span>7　ジュリア集合 — 一つの式をくり返す、複素数の平面
+### <span class="toc-sec"></span><a id="cf-julia"></a>7　ジュリア集合 — 一つの式をくり返す、複素数の平面
 
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/-V8HnG9XB2g" title="動画「Folding a Circle into a Julia Set #2」（Karl Sims・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=-V8HnG9XB2g">Folding a Circle into a Julia Set #2</a>」（Karl Sims・YouTube）。円を、逆の式 <code>z = ±√(z − c)</code> で何度も折りたたむと、ジュリア集合の形になります。平方根の <code>+</code> と <code>−</code> の二つの答えが、形を二つ重ねて折りたたみます（<a href="https://www.karlsims.com/julia.html">作者の解説</a>）</figcaption></figure>
 
@@ -326,7 +322,7 @@
 
 </details>
 
-### <span class="toc-sec"></span>8　散逸構造 — 下から温められた液体の層（ベナール対流）
+### <span class="toc-sec"></span><a id="cf-dissipative"></a>8　散逸構造 — 下から温められた液体の層（ベナール対流）
 
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/9Ru_bjW3eL8" title="動画「Rayleigh Bénard Konvektion unterschiedliche Schichtdicken」（waldschrat・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=9Ru_bjW3eL8">Rayleigh Bénard Konvektion unterschiedliche Schichtdicken</a>」（waldschrat・YouTube）。熱い皿に、流れが見えるように銅の粉を混ぜたシリコーン油を入れ、層を少しずつ厚くしていきます。六角形に近い細胞が並びます</figcaption></figure>
 
@@ -347,7 +343,7 @@
 
 </details>
 
-### <span class="toc-sec"></span>9　チームの中間点 — 締切のある仕事の、半ばの転換
+### <span class="toc-sec"></span><a id="cf-midpoint"></a>9　チームの中間点 — 締切のある仕事の、半ばの転換
 
 - 枠：締切のある仕事をする一つのチームの、初回の会合から締切まで。Gersick は、八つのチームの全期間を観察しました。
 - 至らない形：中間点でも意見が割れていた一チームでは、リーダーが集団を解散し、案を一人で選び、仕事を別の人の手に移しました。
