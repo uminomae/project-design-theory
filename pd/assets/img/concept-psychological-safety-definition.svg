@@ -8,12 +8,15 @@
 <polyline points="438.5,70 438.5,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M430.5,94.0 L438.5,110 L446.5,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="448.5" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="363.5" y1="178" x2="836.5" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#エドモンドソン1999-年のチームの定義" aria-label="性質「定義」の章へ"><title>性質「定義」の章へ</title>
+<a class="uml-link" href="#シャイン1995-年の二つの不安" aria-label="性質「定義」の章へ"><title>性質「定義」の章へ</title>
 <rect class="uml-link__hit" x="369.5" y="185" width="461" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="381.5" y="219" font-size="19" text-anchor="start" fill="#0f172a">定義：学んでも自分を失わずに済むという感じ</text>
 </a>
-<text x="381.5" y="275" font-size="19" text-anchor="start" fill="#0f172a">守られるもの：自分らしさ・できるという感覚</text>
-<a class="uml-link" href="#防衛の種類と水準" aria-label="性質「水準」の章へ"><title>性質「水準」の章へ</title>
+<a class="uml-link" href="#シャイン1995-年の二つの不安" aria-label="性質「守られるもの」の章へ"><title>性質「守られるもの」の章へ</title>
+<rect class="uml-link__hit" x="369.5" y="241" width="461" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="381.5" y="275" font-size="19" text-anchor="start" fill="#0f172a">守られるもの：自分らしさ・できるという感覚</text>
+</a>
+<a class="uml-link" href="#エドモンドソン1999-年のチームの定義" aria-label="性質「水準」の章へ"><title>性質「水準」の章へ</title>
 <rect class="uml-link__hit" x="369.5" y="297" width="461" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="381.5" y="331" font-size="19" text-anchor="start" fill="#0f172a">水準：一人の感じとも、チームの信念とも書かれる</text>
 </a>

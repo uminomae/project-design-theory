@@ -1,5 +1,5 @@
 ---
-note: "English version of READER-psychological-safety.md (translated by Claude, 2026-11-14, from the Japanese version 1.000; the sections rewritten around Schein's 1995 papers were carried over on 2026-12-23). This English page is not kept in step with every change to the Japanese page: the Japanese page may be newer, and the English page is updated from time to time (pjdhiro 2026-11-14, the same rule as Love-Driven Development). When it is updated, change the version and date in scripts/reader-psychological-safety-en-template.html. Quotations from sources are given in the original English where the source is in English; everything else in the research descriptions is Claude's summary, as in the Japanese page. pjdhiro's words are translated by Claude and marked as such. Links to pages that do not yet have an English version point to the Japanese page and say '(in Japanese)'."
+note: "English version of READER-psychological-safety.md (translated by Claude, 2026-11-14, from the Japanese version 1.000; brought in line with the Japanese version 1.071 on 2026-12-23, except for the class diagram, which exists only in Japanese). This English page is not kept in step with every change to the Japanese page: the Japanese page may be newer, and the English page is updated from time to time (pjdhiro 2026-11-14, the same rule as Love-Driven Development). When it is updated, change the version and date in scripts/reader-psychological-safety-en-template.html. Quotations from sources are given in the original English where the source is in English; everything else in the research descriptions is Claude's summary, as in the Japanese page. pjdhiro's words are translated by Claude and marked as such. Links to pages that do not yet have an English version point to the Japanese page and say '(in Japanese)'."
 ---
 # What Is Psychological Safety
 
@@ -7,20 +7,22 @@ note: "English version of READER-psychological-safety.md (translated by Claude, 
 <p>This page is Claude's answer to pjdhiro's first impression, researched in the original sources; it explains the term psychological safety.</p>
 <p>Question: Are the words "psychological safety" connected with shame and anxiety?</p>
 <p>Answer for now: Yes, with anxiety. Schein (1995) wrote of psychological safety as what lowers the anxiety that admitting errors may cost us our effectiveness and self-esteem. Cook-Greuter writes that what becomes the main anxiety differs by stage of ego development.</p>
-<p>Outline: The page starts from how what looks threatening changes with the stage of development, looks at the history of the term, the ways the mind protects itself and how the literature has written about them, and goes on to the difference from trust, common misunderstandings, and what to do.</p>
+<p>Outline: The page starts from how what looks threatening changes with the stage of development, looks at the history of the term, the ways the mind protects itself and how the literature has written about them, and goes on to the difference from trust, shifts in how it is received, and what to do.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
 
 <p class="reader-lead"><span class="reader-lead__label">Question</span>When people first come across the words "psychological safety," they take them to be about different things. Are these words connected with shame and anxiety?</p>
 
+<strong>pjdhiro's impression (translated by Claude):</strong> When I first heard the words, I thought they were connected with the word "shame anxiety."
+
 <a id="ps-stage-table"></a>The stages in the table below (Self-protective, Conformist, Expert…) are [stages of adult ego development](developmental-stages.html) (in Japanese). The same call to "raise psychological safety" may reach people as a request for different kinds of protection, depending on the stage of development of the person who hears it.
 
 <!--WORD-TABLE:psychological-safety-en-->
 
-Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) (checked in the text. pp.9–10, 27, 34, 39–40, 49–50, 53, 58, 71–72, 84–85)
-
 <details><summary>More — what a stage is</summary>
+
+Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) (checked in the text. pp.9–10, 27, 34, 39–40, 49–50, 53, 58, 71–72, 84–85)
 
 Some theories hold that ego development continues after we become adults. Cook-Greuter writes that on the path of adulthood, too, people may expand their awareness, stay where they are, or contract (p.2). She also writes that what changes from stage to stage is not the challenges people meet, but how they relate to them (p.7). What looks most threatening also differs by stage (pp.9–10).
 
@@ -30,42 +32,17 @@ Cook-Greuter writes that, so that the stage names are not read as a ranking in w
 
 People are not fixed at one stage either. Nobody is 100% at one stage, and in the sentence-completion test she uses, a person's responses are said to span at least three stages (p.5). People may also fall back to earlier stages under stress, or because of life circumstances and environment (pp.5, 7).
 
-Stages are written about in more detail in [What Are Stages of Mental Development](developmental-stages.html) (in Japanese).
+Stages are written about in more detail in [What Are Stages of Ego Development](developmental-stages.html) (in Japanese).
 
 Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) (checked in the text. pp.2, 4, 5, 6, 7, 9–10. Page numbers are those printed in the paper)
 
 </details>
 
-When pjdhiro first heard the words, they connected them with a fear different from every row of the table.
-
-<strong>pjdhiro's impression (translated by Claude):</strong> When I first heard the words, I thought they were connected with the word "shame anxiety."
-
-If we trace the history of the words, "psychological safety" has been used in different places with different contents: in a theory of the conditions for creativity, in organizational change, and in research on teams. It is a term that spread with different contents in each place, with nothing showing that a single definition was inherited (the chapter <a href="#history-of-the-term">History of the term</a>).
-
-pjdhiro places this shame anxiety inside a wider view.
-
-<strong>pjdhiro's view (translated by Claude):</strong> The aspect of defense against anxiety is important. I put forward one viewpoint within it, the anxiety called shame anxiety, but to put it comprehensively, it's defense against anxiety. That's what a state without psychological safety is.
-
-On that basis, pjdhiro sees a state of high psychological safety as follows.
-
-<strong>pjdhiro's view (translated by Claude):</strong> I think a mature state of defense is what we call high psychological safety.
-
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-They are connected with anxiety. The link to shame comes from pjdhiro's first impression on hearing the words. Schein (1995) wrote of psychological safety as what lowers <a href="#how-has-the-literature-on-psychological-safety-written-about-anxiety-and-embarrassment">learning anxiety</a>: the feeling that if we admit errors, we may lose our effectiveness, our self-esteem and maybe even our identity. Cook-Greuter writes that what becomes the main fear, and how people protect themselves, differ by <a href="#what-looks-threatening-changes-with-the-stage-of-development">stage of development</a>. pjdhiro sees a state without psychological safety as a state of <a href="#the-mind-has-ways-of-protecting-itself">defense against anxiety</a>, and places shame anxiety as one of the anxieties within it. On that basis, pjdhiro sees a state of <a href="#defenses-differ-in-maturity">mature defense</a> as what we call high psychological safety. pjdhiro also sees that the reassurance and safety sought in a spirit of self-protection or opportunism can include a state like dependence produced by psychological defense mechanisms. Perhaps workplace measures so often miss the mark because of these differences in how the term is received: for example, taking it to mean that you are safe as long as you are not punished, that it can be created by declaring "Please say anything," or that it is about one's own reassurance and safety. We look at these one by one in the chapter <a href="#shifts-in-how-it-is-received">Shifts in how it is received</a>. The shape of measures and rules also tends to change with the stage of the people who push them; at the Conformist and Expert stages they can be read as tending to take the shape of a single "right answer" (<a href="#the-stage-of-those-who-push-the-measures">The stage of those who push the measures</a>).
+They are connected with anxiety. The link to shame comes from pjdhiro's first impression on hearing the words. Schein (1995) wrote of psychological safety as what lowers <a href="#how-has-the-literature-on-psychological-safety-written-about-anxiety-and-embarrassment">learning anxiety</a>: the feeling that if we admit errors, we may lose our effectiveness, our self-esteem and maybe even our identity. What becomes the main anxiety, and how people protect themselves, differ by <a href="#what-looks-threatening-changes-with-the-stage-of-development">stage of ego development</a> (Cook-Greuter). pjdhiro sees a state without psychological safety as a state of <a href="#the-mind-has-ways-of-protecting-itself">defense against anxiety</a>, places shame anxiety as one of the anxieties within it, and sees a state of <a href="#defenses-differ-in-maturity">mature defense</a> as what we call high psychological safety. Workplace measures may tend to <a href="#shifts-in-how-it-is-received">miss the mark</a> because the same words reach people as requests for different kinds of protection, depending on the stage of the person who receives them and of <a href="#the-stage-of-those-who-push-the-measures">those who push the measures</a>. This page answers the question from two viewpoints, and then applies those viewpoints to workplace measures.
 </div>
 
-<div class="reader-lead"><span class="reader-lead__label">Structure</span>
-<ul class="reader-lead__list">
-<li><b>Part 1 Seeing it through stages of development</b>: We widen the opening table and look at how the main fears and defenses differ by stage.</li>
-<li><b>Part 2 Seeing it as defense against anxiety</b>: We trace the history of the term in order of years, and look at a state without psychological safety as the movement of protecting the mind from anxiety. Shame anxiety, which pjdhiro placed from their first impression of the words, is one of the anxieties within it, and we set it beside Schein's learning anxiety. We also see that defenses differ in maturity.</li>
-<li><b>Part 3 To understand the two viewpoints</b>: We look at the difference between the absence of threat and the presence of cues of safety, and at the difference from trust.</li>
-<li><b>Part 4 Why measures miss the mark</b>: We look at why workplace measures tend to miss the mark, one shift in how the term is received at a time.</li>
-<li><b>So what should we do?</b>: At the end of Part 4, we place a view of where to head.</li>
-<li><b>Open questions</b>: We list the questions that have not yet been answered.</li>
-</ul>
-</div>
-
-<p class="reader-lead"><span class="reader-lead__label">Key points</span></p>
+<details><summary>Key points — definition, viewpoints, conditions where it matters</summary>
 
 <div class="tablefit cols-2">
 
@@ -77,6 +54,8 @@ They are connected with anxiety. The link to shame comes from pjdhiro's first im
 
 </div>
 
+</details>
+
 <!--PART:Part 1|Seeing it through stages of development-->
 
 ## What looks threatening changes with the stage of development
@@ -85,11 +64,11 @@ They are connected with anxiety. The link to shame comes from pjdhiro's first im
 
 How people protect themselves at each stage (defense; we look at it in Part 2) and what kinds of organization they are drawn to also differ. We add these two to the opening table.
 
-This chapter also looks at stages of psychological safety: the four stages set out by Timothy R. Clark, and research that followed teams over time. Clark is the founder of LeaderFactor, a leadership assessment and training company. These are stages of psychological safety itself, and are separate from the stage of mental development of the person who receives the term. In a conversation about what kinds of organization psychological safety works in, pjdhiro also raised the following view about such stages.
+This chapter also looks at stages of psychological safety: the four stages set out by Timothy R. Clark, and research that followed teams over time. Clark is the founder of LeaderFactor, a leadership assessment and training company. These are stages of psychological safety itself, and are separate from the stage of ego development of the person who receives the term. In a conversation about what kinds of organization psychological safety works in, pjdhiro also raised the following view about such stages.
 
 <strong>pjdhiro's view (translated by Claude):</strong> Or else psychological safety has stages. For each stage there are organizations that fit it.
 
-### The stage of mental development of the person who receives it
+### The stage of ego development of the person who receives it
 
 For the side of the person who receives the term, there are descriptions of stages of ego development. Cook-Greuter described, stage by stage, what looks most threatening (the main fear) and how people protect themselves against it (defense). For some stages she also wrote about the kinds of organization people are drawn to.
 
@@ -211,7 +190,11 @@ Sources: [Lewin (1947)](https://doi.org/10.1177/001872674700100103) *Human Relat
 
 <!--OPEN-->
 
-In Part 2, following the view of pjdhiro quoted in the overview, we look at a state without psychological safety as a state of the movement of protecting the mind from anxiety (defense). Anxiety itself is looked at on the page [What Is Anxiety](anxiety.html) (in Japanese), starting from Shinya Nitta's definition, as a back-and-forth between anxiety and defense.
+pjdhiro places the shame anxiety of the first impression inside a wider view.
+
+<strong>pjdhiro's view (translated by Claude):</strong> The aspect of defense against anxiety is important. I put forward one viewpoint within it, the anxiety called shame anxiety, but to put it comprehensively, it's defense against anxiety. That's what a state without psychological safety is.
+
+In Part 2, following this view, we look at a state without psychological safety as a state of the movement of protecting the mind from anxiety (defense). Anxiety itself is looked at on the page [What Is Anxiety](anxiety.html) (in Japanese), starting from Shinya Nitta's definition, as a back-and-forth between anxiety and defense.
 
 🚧 This chapter is under construction.
 
@@ -267,7 +250,9 @@ Sources: [Brown (2010)](https://www.ted.com/talks/brene_brown_the_power_of_vulne
 
 <!--OPEN-->
 
-The view of pjdhiro quoted in the overview sees a state of mature defense as what we call high psychological safety.
+pjdhiro sees a state of high psychological safety as follows.
+
+<strong>pjdhiro's view (translated by Claude):</strong> I think a mature state of defense is what we call high psychological safety.
 
 As we saw in the chapter <a href="#the-mind-has-ways-of-protecting-itself">The mind has ways of protecting itself</a>, Vaillant distinguished "mature" defenses such as sublimation and humor from "immature" defenses such as projection, and held that which one uses makes a great difference to mental health. He also writes that when anxiety and loneliness are eased by empathy, "immature" defenses can come undone.
 
@@ -384,11 +369,11 @@ The two can be written of separately, but they are not apart. The 1999 definitio
 
 Trust itself is looked at in Parts 4 and 5 of [What I Want to Call Love-Driven Development](love-driven-dev-en.html#ldd-discern), side by side with expectation, faith, idealization, assurance and dependence, and attachment.
 
+A page that sets the chapters of this page against the four steps in a working definition of interpersonal skills, and finds trust placed on the side of the foundation, is [Reading psychological safety through the four steps of interpersonal skills](psychological-safety-interpersonal.html) (in Japanese, under construction).
+
 Sources: [Edmondson (2002)](https://www.hbs.edu/ris/Publication%20Files/02-062_0b5726a8-443d-4629-9e75-736679b870fc.pdf) *Managing the risk of learning: Psychological safety in work teams*. HBS Working Paper 02-062 (checked in the text. pp.8–10) / [Terai, Morita & Yamagishi (2003)](https://doi.org/10.14966/jssp.KJ00004224827) p.173 (in Japanese) / [Schein (1995)](https://hdl.handle.net/1721.1/2581) pp.6–7
 
 <!--TURN-->
-
-In Part 3 we looked at the views needed to understand the two viewpoints.
 
 In Part 4 we look at why workplace measures tend to miss the mark, one shift in how the term is received at a time.
 
