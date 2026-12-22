@@ -200,7 +200,7 @@ The views written out are also trained by first applying them to oneself. pjdhir
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/psyche-asis-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Method for Analyzing the Current State of the Mind (in My Case)</span><span class="reader-linkcard__sub">Initializing, merging, matching, splitting into factors, modeling. pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">People Side of Current State Analysis: Five Views of the Mind</span><span class="reader-linkcard__sub">Initializing, merging, matching, splitting into factors, modeling. pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
 </a>
 </div>
 
@@ -218,7 +218,7 @@ What surprised Claude was that the analysis had changed even how the one analyzi
 
 <a id="ks-limits"></a>From here on is what Claude read from this site's material.
 
-- **It takes time**: pjdhiro writes that it took about five years before practicing the method for analyzing the current state of the mind helped in making decisions ("[A Method for Analyzing the Current State of the Mind](../reader/psyche-asis-en.html#pa-train)"). The document of ways of judging, too, is grown a little in each round of work.
+- **It takes time**: pjdhiro writes that it took about five years before practicing the method for analyzing the current state of the mind helped in making decisions ("[People Side of Current State Analysis](../reader/psyche-asis-en.html#pa-train)"). The document of ways of judging, too, is grown a little in each round of work.
 - **Keep predictions and misses where they can be read later**: unless the prediction is written first and the misses are written down, there is nothing to compare. In pjdhiro's case, changes to the documents remain in the git history, and the course of the year can also be traced through blog posts.
 - **It relies on the baseline being close to the average**: the use rests on the AI's first reading being close to most people's reading. With another AI, or a model from another time, the way it misses may change.
 - **Keep the deciding on the person's side**: the AI's answers and outside measures are clues for reading yourself. What to keep or drop and how to read yourself are decided by the person.
@@ -301,7 +301,7 @@ For example, when you pass this page's URL or manuscript to Claude or ChatGPT an
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Knowing the Whole from Vulnerability (in Japanese)</span><span class="reader-linkcard__sub">A way of looking at weak points to know the shape of the whole, rather than making up for them.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/via-vulnerability.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="../reader/psyche-asis-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Method for Analyzing the Current State of the Mind (in My Case)</span><span class="reader-linkcard__sub">Five ways of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">People Side of Current State Analysis: Five Views of the Mind</span><span class="reader-linkcard__sub">Five ways of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-collab-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site</span><span class="reader-linkcard__sub">The whole of the approach in which pjdhiro asks and Claude researches and answers, including turning gaps in judgment into an evaluation set.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html</span></span>

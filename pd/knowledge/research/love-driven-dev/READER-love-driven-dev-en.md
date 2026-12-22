@@ -816,12 +816,12 @@ Of the examples on the enfolding side, pjdhiro says this about what not-knowing 
 
 🚧 Under construction: the theories of Hayao Kawai and the Jungians will be written after reading and checking the full text of the sources.
 
-A case of pjdhiro's way of seeing the present state of one's own mind or of the person in front of you, by layering the side that observes one's own mind as an object with the side that merges with the other person, is gathered in "A Method for Analyzing the Current State of the Mind".
+A case of pjdhiro's way of seeing the present state of one's own mind or of the person in front of you, by layering the side that observes one's own mind as an object with the side that merges with the other person, is gathered in "People Side of Current State Analysis".
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="psyche-asis-en.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Method for Analyzing the Current State of the Mind (in My Case)</span><span class="reader-linkcard__sub">Initializing, merging, matching, splitting into factors, modeling. A case of pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">People Side of Current State Analysis: Five Views of the Mind</span><span class="reader-linkcard__sub">Initializing, merging, matching, splitting into factors, modeling. A case of pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
 </a>
 </div>
 
@@ -2156,12 +2156,12 @@ Sources: Whitehead (1925) *[Science and the Modern World](https://www.gutenberg.
 
 </details>
 
-A case of pjdhiro's way of layering several ways of seeing when analyzing the present state of a person's mind is gathered in "A Method for Analyzing the Current State of the Mind".
+A case of pjdhiro's way of layering several ways of seeing when analyzing the present state of a person's mind is gathered in "People Side of Current State Analysis".
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="psyche-asis-en.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Method for Analyzing the Current State of the Mind (in My Case)</span><span class="reader-linkcard__sub">Initializing, merging, matching, splitting into factors, modeling. A case of pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">People Side of Current State Analysis: Five Views of the Mind</span><span class="reader-linkcard__sub">Initializing, merging, matching, splitting into factors, modeling. A case of pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
 </a>
 </div>
 
@@ -2554,12 +2554,12 @@ Finance and accounting are tools that measure value with the yardstick of money.
 
 ### In communication
 
-<a id="ldd-communication"></a>As for communication, pjdhiro sees the way of seeing the present state of one's own mind or of the person in front of you as Love-driven communication. A case of it is gathered in "A Method for Analyzing the Current State of the Mind".<!--出どころ:付箋 i20261212040447hpy-->
+<a id="ldd-communication"></a>As for communication, pjdhiro sees the way of seeing the present state of one's own mind or of the person in front of you as Love-driven communication. A case of it is gathered in "People Side of Current State Analysis".<!--出どころ:付箋 i20261212040447hpy-->
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="psyche-asis-en.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Method for Analyzing the Current State of the Mind (in My Case)</span><span class="reader-linkcard__sub">Initializing, merging, matching, splitting into factors, modeling. A case of pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">People Side of Current State Analysis: Five Views of the Mind</span><span class="reader-linkcard__sub">Initializing, merging, matching, splitting into factors, modeling. A case of pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
 </a>
 </div>
 
@@ -2723,7 +2723,7 @@ Do not use it as a standard for judging, and do not recommend it. First write wh
 | What you want to see | Page |
 |---|---|
 | The drive that moves projects and people, and a way of seeing it | This page |
-| The present state of a person's mind | [A Method for Analyzing the Current State of the Mind](psyche-asis-en.html) |
+| The present state of a person's mind | [People Side of Current State Analysis](psyche-asis-en.html) |
 | Knowing the whole of oneself or an organization from where it breaks | [Knowing the whole through vulnerability](via-vulnerability.html) (in Japanese) |
 | The technique of calming the observer's mind | [What is shikan](shikan.html) (in Japanese) |
 | Receiving, sorting and digesting emotions that arise | [What is emotional processing](emotional-processing.html) (in Japanese) |

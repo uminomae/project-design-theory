@@ -1,7 +1,7 @@
 ---
-note: "Short English edition of READER-psyche-asis.md (condensed and translated by Claude on 2026-12-12 from the Japanese version 1.161; brought in line with the Japanese version 1.208 on 2026-12-13; on 2026-12-14 only the 81-cell table and the paragraph on the simpler version in #pa-81 were brought in line with the Japanese version 1.226, without changing the version shown on the page). It is not a full translation: it keeps the gist, the overview with its figures, the aim, the notice, the key points, the five steps with pjdhiro's comparisons, and the essentials of the closing chapter, and leaves out the listening asides, most link cards, most of the folds on ninja books and clinical research, the open questions and the notes on how the page was made (pjdhiro 2026-12-11). This English page is not kept in step with every change to the Japanese page. When it is updated, change the version and date in scripts/reader-psyche-asis-en-template.html. pjdhiro's words are only those already published on the Japanese page; each keeps the same source mark (出どころ) and is translated by Claude. Sources and links are the same as on the Japanese page. Links to pages that do not have an English version point to the Japanese page and say '(in Japanese)'."
+note: "Short English edition of READER-psyche-asis.md (condensed and translated by Claude on 2026-12-12 from the Japanese version 1.161; brought in line with the Japanese version 1.208 on 2026-12-13; on 2026-12-14 only the 81-cell table and the paragraph on the simpler version in #pa-81 were brought in line with the Japanese version 1.226, without changing the version shown on the page). It is not a full translation: it keeps the gist, the overview with its figures, the aim, the notice, the key points, the five steps with pjdhiro's comparisons, and the essentials of the closing chapter, and leaves out the listening asides, most link cards, most of the folds on ninja books and clinical research, the open questions and the notes on how the page was made (pjdhiro 2026-12-11). On 2026-12-22 the title was changed for English searchers, and the part \"Where to use it\" with an example made up by Claude was added to the overview of this English edition only. This English page is not kept in step with every change to the Japanese page. When it is updated, change the version and date in scripts/reader-psyche-asis-en-template.html. pjdhiro's words are only those already published on the Japanese page; each keeps the same source mark (出どころ) and is translated by Claude. Sources and links are the same as on the Japanese page. Links to pages that do not have an English version point to the Japanese page and say '(in Japanese)'."
 ---
-# A Method for Analyzing the Current State of the Mind (in My Case)
+# People Side of Current State Analysis: Five Views of the Mind
 
 <!--文章の決まり：入れ物（id・クラス・印）ごとの文体と組み立ては writing-rules.json（日本語版の決まり。この英語の短い版も、訳す入れ物の行に従う）-->
 
@@ -15,6 +15,21 @@ note: "Short English edition of READER-psyche-asis.md (condensed and translated 
 <p class="reader-summary__title">Overview</p>
 
 This page goes through pjdhiro's five views, one chapter each. It starts with initializing (shikan), and goes on to merging, matching, splitting into factors and modeling. After that come pjdhiro's aim and the cautions for use. At the end, it lists pages that help with responding after the analysis.
+
+<a id="pa-where"></a>**Where to use it.** In an As-Is/To-Be analysis, this page works on the As-Is side, beside the frameworks that look at the business and the market. It may help at times such as these.<!--出どころ:decisions 2026-12-22-->
+
+- Someone opposes a plan, and the reasons given do not seem to be the whole story
+- You want to notice how your own hopes and fears color your picture of the current state
+
+**For example** (a case made up by Claude, not pjdhiro's experience), a company is bringing in a new system, and the head of one department opposes it. The As-Is chart already shows the workflow and the costs. The five views add the following.<!--出どころ:decisions 2026-12-22-->
+
+- **Initialize**: settle your own mind first. If you feel irritated, notice it as a change from your calm state
+- **Merge**: feel the situation from the department head's side for a while. Then come back, and look at the two separately
+- **Match**: hold the words "this will not work here" up against views of personality and development. What this gives is a clue
+- **Split into factors**: outside, there is the pressure of the deadline. Inside, there may be a fear of no longer being needed
+- **Model**: the fear may be the hole to protect, the opposition the defense, and the project team where that defense is directed
+
+What goes on the As-Is side is a guess, written as a guess. It does not settle what kind of person the department head is.
 
 <p>It deals not with a lofty ability, but with a plain ability that all people share and use in everyday life.</p>
 <p>Because it cannot be fully described in words, the page lights it from three viewpoints, like the blind men describing an elephant: Eastern books of the ninja arts, Western research in psychiatry and clinical psychology, and an anime song that wishes for the growth of young children.<!--出どころ:decisions 2026-12-11--></p>
