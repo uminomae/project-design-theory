@@ -1,4 +1,8 @@
 body.awareness-page {
+  /* 右下の top と下の scroll の色。--awareness-ui-text-rgb を決める所と同じ要素に置く（:root に置くと、まだ決まっていない値で固まる） */
+  --page-top-color: rgba(var(--awareness-ui-text-rgb), 0.9);
+  --page-top-hover: rgba(var(--awareness-ui-text-strong-rgb), 1);
+  --page-top-bg: rgba(240, 245, 252, 0.85);
   --awareness-hero-title-rgb: 31, 51, 87;
   --awareness-hero-title-hover-rgb: 38, 60, 100;
   --awareness-hero-tagline-rgb: 31, 51, 87;
@@ -225,37 +229,38 @@ html.as-bg-static #canvas-container canvas {
   }
 }
 
-/* 背景「観られる者」は暗いので、背景に直接のる字だけを明るくする（カードの中の字はそのまま） */
-html[data-as-graphic="mirareru"] {
-  --as-mirareru-ink: rgba(215, 239, 255, 0.94);
-  --as-mirareru-ink-soft: rgba(190, 220, 245, 0.78);
+/* 背景「観られる者」は暗いので、色の変数だけを暗い地の値に替える（2026-12-22）。形と、色を使う側の CSS は明るい背景と同じ。
+   動かない背景（as-bg-static）は明るいので、明るい背景の色のままにする。
+   右上の頭の部品の暗い色は、background-mode.js が付ける data-site-bar-theme="dark" で替わる */
+html[data-as-graphic="mirareru"]:not(.as-bg-static) {
   --as-mirareru-glow: 0 0 12px rgba(4, 7, 17, 0.85);
+  --reading-surface: rgba(8, 11, 24, 0.78);
+  --reading-border: rgba(150, 170, 255, 0.2);
+  --reading-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+  --reading-card: rgba(22, 28, 50, 0.6);
+  --reading-card-hover: rgba(36, 44, 76, 0.8);
+  --reading-heading: #aebcff;
+  --reading-rule: rgba(150, 170, 255, 0.28);
+  --reading-text: #e6ebf5;
+  --reading-sub: rgba(195, 203, 220, 0.85);
+  --reading-quote-rule: rgba(174, 188, 255, 0.5);
+  --reading-details-rule: rgba(150, 170, 255, 0.2);
+  --reading-summary: #c3cbdc;
+  --reading-link: #9db8ff;
+  --reading-fold-text: #e6ebf5;
 }
 
-html[data-as-graphic="mirareru"] .tagline,
-html[data-as-graphic="mirareru"] .tagline-en,
-html[data-as-graphic="mirareru"] #title-h1,
-html[data-as-graphic="mirareru"] .room-narration-text,
-html[data-as-graphic="mirareru"] .footer-signature,
-html[data-as-graphic="mirareru"] #graphic-switcher button.active {
-  color: var(--as-mirareru-ink);
+html[data-as-graphic="mirareru"]:not(.as-bg-static) body.awareness-page {
+  --awareness-hero-title-rgb: 215, 239, 255;
+  --awareness-hero-title-hover-rgb: 235, 247, 255;
+  --awareness-hero-tagline-rgb: 215, 239, 255;
+  --awareness-hero-tagline-sub-rgb: 215, 239, 255;
+  --awareness-ui-text-rgb: 190, 220, 245;
+  --awareness-ui-text-strong-rgb: 215, 239, 255;
+  --page-top-bg: rgba(8, 12, 28, 0.85);
+}
+
+/* 背景に直にのる字は、後ろに地の色のにじみを敷く */
+html[data-as-graphic="mirareru"]:not(.as-bg-static) :is(.tagline, .tagline-en, #title-h1, .topbar-main-title, .topbar-collab-note, .room-narration-text, .footer-signature, #graphic-switcher, .reports-ai-notice, .tech-footer-line, .scroll-hint, #control-guide, .page-top) {
   text-shadow: var(--as-mirareru-glow);
-}
-
-html[data-as-graphic="mirareru"] .graphic-switcher-label,
-html[data-as-graphic="mirareru"] #graphic-switcher button,
-html[data-as-graphic="mirareru"] .reports-ai-notice,
-html[data-as-graphic="mirareru"] .tech-footer-line,
-html[data-as-graphic="mirareru"] .scroll-hint span,
-html[data-as-graphic="mirareru"] .scroll-hint__arrow,
-html[data-as-graphic="mirareru"] .guide-key,
-html[data-as-graphic="mirareru"] .guide-action,
-html[data-as-graphic="mirareru"] .page-top__arrow,
-html[data-as-graphic="mirareru"] .page-top__label {
-  color: var(--as-mirareru-ink-soft);
-  text-shadow: var(--as-mirareru-glow);
-}
-
-html[data-as-graphic="mirareru"] #graphic-switcher button.active {
-  border-bottom-color: var(--as-mirareru-ink-soft);
 }

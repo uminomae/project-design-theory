@@ -388,7 +388,7 @@ html[lang="en"] #taglines {
   font-family: 'Noto Serif JP', Georgia, serif;
   font-size: clamp(0.95rem, 2.8vmin, 1.35rem);
   font-weight: 400;
-  color: rgba(31, 51, 87, 1);
+  color: rgba(var(--awareness-hero-title-rgb), 1);
   letter-spacing: 0.08em;
   line-height: 2.2;
   max-width: 580px;
@@ -547,10 +547,18 @@ html[lang="en"] #taglines {
 }
 
 /* ── 読み物の本文（2026-11-07・Love駆動開発の筋に合わせて組み直した）
-   明るい背景の上に置くので、文字は濃紺にし、背景は少しだけ白く透かす。
-   形は ks と共通の ../../../src/styles/spaces-reading.css（shell.css が読み込む）。ここでは色・地・重なりの順だけを決める ── */
+   形は pd の読み物と同じ（../../../src/styles/spaces-reading.css の .reading-article--pd。shell.css が読み込む）。
+   ここでは色と重なりの順だけを決める。既定は明るい背景「風神雷神」の色で、値は pd の tokens.css に合わせる。
+   暗い背景「観られる者」の色は awareness.css が同じ変数で替える（2026-12-22） ── */
 :root {
   --reading-z: var(--as-z-raised);
+  --reading-surface: rgba(255, 255, 255, 0.75);
+  --reading-border: rgba(31, 51, 87, 0.12);
+  --reading-shadow: 0 8px 32px rgba(0, 0, 0, 0.06);
+  --reading-card: rgba(255, 255, 255, 0.7);
+  --reading-card-hover: rgba(255, 255, 255, 0.95);
+  --reading-heading: #2e3a6e;
+  --reading-rule: rgba(31, 51, 87, 0.2);
   --reading-text: rgba(31, 51, 87, 1);
   --reading-sub: rgba(31, 51, 87, 0.7);
   --reading-quote-rule: rgba(31, 51, 87, 0.35);
@@ -560,12 +568,7 @@ html[lang="en"] #taglines {
   --reading-focus-outline: 2px solid var(--ds-focus-ring);
   --reading-fold-text: rgba(31, 51, 87, 1);
 }
-.reading-article {
-  background: rgba(255, 255, 255, 0.72);
-  border: 1px solid rgba(31, 51, 87, 0.12);
-  border-radius: .5rem;
-}
-.reading-source { font-size: .85rem !important; color: rgba(31, 51, 87, 0.75); }
+.reading-source { font-size: .85rem !important; color: var(--reading-sub); }
 
 /* ── 原典から照合し直した記録の一覧（2026-11-10・#95。中身は src/reports/reviewed-records.js が描く）
    一行に、記録の名前（押すと記録を窓で開く）と、何を調べたかの一行・照合した日を並べる ── */
@@ -579,9 +582,10 @@ html[lang="en"] #taglines {
 .reviewed-records-item {
   display: grid;
   gap: .1rem;
-  padding: .55rem .8rem;
-  border: 1px solid var(--reading-details-rule);
-  border-radius: .4rem;
+  padding: 12px 20px;
+  background: var(--reading-card);
+  border: 1px solid var(--reading-border);
+  border-radius: 12px;
   min-width: 0;
 }
 .reviewed-records-link {
