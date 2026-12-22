@@ -7,6 +7,7 @@
   一か所だけで、ほかからは小窓（stage-descriptions.html#stage-features。2026-12-19 に心の状態の言葉から一枚に分けた）で呼ぶ。段階へは #stage-features-<段階の id> で跳べる。
 - <!--MIND-STATE-SUMMARY-->：まとめのページ。日本語の言葉の表を、言葉ごとに畳んで並べる（表と特記事項）。
 - <!--STAGE-TABLE:名前-->：推測の無い段階の表（tables[名前]）。表を包む div は正本 MD の側に書く。
+  やり方のページの「どう読まれるか」の表（tables[method-…]・列は推測）も同じ印で置く（2026-12-23）。
 - <!--WORD-PEEK:id-->・<!--WORD-PEEKS:id,id-->（2026-12-07・Love駆動開発）：まとめのページの言葉の表を小窓で開くリンク。
   PEEKS は箇条にして、まとめのページへのリンクを添える。題は JSON の title から取る。
 - 段階の受け取られ方の章（日本語の言葉の表、または <!--CP:stage-reception-->）には、章ごとに一度、一覧（まとめのページ）へ
@@ -109,6 +110,8 @@ def table_md(name, data):
             where = f"{name} の {row['stage']} の {col.get('key', col['type'])}"
             if col["type"] == "stage":
                 label = row.get("label", st["ja"])
+                if col.get("form") == "no":  # 番号を添えた短い名（「専門家（3/4）」）。やり方のページの表
+                    label = f'{st.get("short", st["ja"])}（{st["no"]}）'
                 if check == "label":
                     # 段階の欄に頁を書く表（不安とは）：結んだ記述の頁が、欄の頁の中に入っているか
                     _check_within(label, [items[i]["page"] for c in spec["columns"] if c["type"] == "items"
