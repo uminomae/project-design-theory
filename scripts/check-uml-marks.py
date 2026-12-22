@@ -119,7 +119,8 @@ def main():
                 continue
             others[page] = (rel, md)
             try:
-                practice[page] = (rel, uml_practice_marks.parse(md)["class"])
+                pm = uml_practice_marks.parse(md)
+                practice[page] = (rel, pm["class"], pm["own"])
             except ValueError as e:
                 errs.append(f"{rel}：章と表から操作を読めない：{e}")
             continue
@@ -233,8 +234,10 @@ def main():
         for p in sorted(ps):
             if p == whole or whole in parts.get(p, ("", ()))[1]:
                 errs.append(f"{rel}：「{whole}」と「{p}」が、互いの部分になっている（部分の向きは一方だけ。互いに形を作り合う対には part を使わない）")
-    for page, (rel, cls) in practice.items():
-        if cls not in classes:
+    for page, (rel, cls, own) in practice.items():
+        if own and (cls in classes or sum(c == cls and o for _, c, o in practice.values()) > 1):
+            errs.append(f"{rel}：クラス「{cls}」を形にするページが、ほかにもある（「このページ」の欄は、概念ページが無いときだけ）")
+        if cls not in classes and not own:
             errs.append(f"{rel}：操作の持ち主のクラス「{cls}」を、どの概念ページも <!--UML:class …--> で形にしていない")
 
     faces = {v["name"]: (rel, v) for rel, v in form["interface"].values()}

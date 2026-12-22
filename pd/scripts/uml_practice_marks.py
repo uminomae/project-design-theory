@@ -17,6 +17,11 @@
 - 表は、表から描けるときに使う一つの形でしかない（pjdhiro・2026-12-21）。表を持つ章が無いページは、
   章「## 手順」（「三つの手順」のように「手順」で終わる章題も）の中の「### N　名 — …」の節を、順のある操作として読む。問いは、節の中の「確かめる問い」に
   続く箇条。節の中のリンクは、どの列かが無いので関連として読む。
+- 章を操作として読む形（試し 9・2026-12-23）：問いの表が一つも無いページで、章に on の印を置くと、その章の一つずつが操作になる。
+  手順でなく、重ねて使う見方が並ぶページに使う。順番も問いの数も描かない。名は見出しの「 — 」の前（頭の「pjdhiro は、」は除く）。
+  関連として読むのは、章の案内のカード（reader-linkcard）の行き先。本文の途中のリンクは、語の出どころなども混ざるので読まない。
+- 三つ目の欄「このページ」（試し 9）：<!--UML:operations クラスの名 | 行う人 | このページ-->。クラスを形にする概念ページが無く、
+  このページ自身が形にする、と言う。
 - 表の列と線の種類の対応は、ここで一度だけ決める（COLUMNS）。ページごとには書かない。
   やり方を書いたページ → «use»（その操作をするとき頼るやり方）
   考え方を書いたページ → 関連（Association）
@@ -40,6 +45,8 @@ LINK = re.compile(r"\]\((?:\.\./[a-z0-9-]+/)?([a-z0-9-]+)\.html")
 DEEP = re.compile(r"\]\((?:\.\./(?:[a-z0-9-]+/)+)?([a-z0-9-]+)\.html")
 # 小窓で呼ぶリンク（<a href="名.html#…" data-import=…>）も、手順の節の関連として読む（2026-12-21）
 HREF = re.compile(r'<a href="(?:\.\./(?:[a-z0-9-]+/)+)?([a-z0-9-]+)\.html')
+# 案内のカード（行き先のページと題）。章を操作として読む形の関連（2026-12-23）
+CARD = re.compile(r'<a class="reader-linkcard[^"]*" href="(?:\.\./(?:[a-z0-9-]+/)+)?([a-z0-9-]+)\.html[^>]*>.*?__title">([^<]+)<', re.S)
 ROOT = Path(__file__).resolve().parents[2]
 FONT = "Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif"
 
@@ -60,7 +67,10 @@ def parse(md):
         found.append((mm.start(), mm.group(3) == "#", mm.group(2), mm.group(1)))
     for mm in re.finditer(r'<a href="(?:\.\./(?:[a-z0-9-]+/)+)?([a-z0-9-]+)\.html(#?)[^"]*"[^>]*>([^<]+)</a>', md):
         found.append((mm.start(), mm.group(2) == "#", mm.group(1), mm.group(3)))
-    owner, _, who = (x.strip() for x in m[0].partition("|"))
+    owner, who, own = ([x.strip() for x in m[0].split("|")] + ["", ""])[:3]
+    if own not in ("", "このページ"):
+        raise ValueError(f"operations の印の三つ目の欄が「{own}」（書けるのは「このページ」だけ）")
+    by_head = not UML_OPS.search(md)  # 問いの表が一つも無いページ：on のある章を操作として読む（試し 9）
     titles = {}
     for _, sect, p, t in sorted(found, key=lambda x: (x[1], x[0])):
         titles.setdefault(p, t.split("：")[0])
@@ -84,11 +94,19 @@ def parse(md):
         if stray:
             raise ValueError(f"章「{head}」に、決まりの列を持つのに目印（div の class「uml-ops」）の無い表がある")
         if not lines:
-            if o:
+            if o and not by_head:
                 raise ValueError(f"章「{head}」に on の印があるのに、操作になる表が無い")
-            continue
+            if not o:
+                continue
         if len(o) > 1:
             raise ValueError(f"章「{head}」に on の印が {len(o)} 個（章に一つ）")
+        if not lines:
+            name = re.sub(r"^pjdhiro は、", "", head.split(" — ")[0].strip())
+            ops.append((name, 0, {"use": set(), "assoc": {p for p, _ in CARD.findall(sec)}}))
+            titles.update((p, re.split(r" — |：", t)[0].strip()) for p, t in CARD.findall(sec))
+            a, _, b = (x.strip() for x in o[0].partition("|"))
+            on[name] = (a, b)
+            continue
         cols = cells(lines[0])
         where = {kind: cols.index(name) for name, kind in COLUMNS.items() if name in cols}
         if len(where) != len(COLUMNS):
@@ -107,11 +125,12 @@ def parse(md):
     if ops and (bool(who) != bool(on) or (on and len(on) != len(ops))):
         raise ValueError("行う人を書くなら、操作になる表の章のすべてに on の印が要る（on だけも置けない）")
     if not ops:
-        ops = steps(md)  # 番号の節の手順：行う人だけを書ける（on は、上で表の無い章として止まる）
+        ops = steps(md)  # 番号の節の手順：行う人だけを書ける（on のある章は、上で操作として読まれている）
     if not ops:
         raise ValueError("表を持つ章も、章「手順」の番号の節も無い")
+    by_head = by_head and bool(on)
     flow, outs = flow_marks(md, ops)
-    return {"class": owner, "ops": ops, "titles": titles, "who": who, "on": on, "flow": flow, "out": outs}
+    return {"class": owner, "own": bool(own), "by_head": by_head, "ops": ops, "titles": titles, "who": who, "on": on, "flow": flow, "out": outs}
 
 
 def flow_marks(md, ops):
@@ -290,12 +309,17 @@ def draw(m):
         top = 190  # 行う人を、箱の上に置く分
     H = max(len(up), len(ap), 4) * (ph + gap) + top + 40
     cx, cw = 570, 360
+    plain = m["by_head"]  # 章を操作として読む形（試し 9）： 問いの数を書かない図は、箱を広げて名を一行に収める
+    if plain:
+        cx, cw = 530, 440
+        idx = {p: [i for i, (_, _, ln) in enumerate(m["ops"]) if p in ln["assoc"]] for p in ap}
+        ap.sort(key=lambda p: (sum(idx[p]) / len(idx[p]), p))  # 線が交わりにくいように、操作の順に並べる
     # 操作の行：名と「()」が箱に収まらなければ、二行に折る。終わりの行の後ろに「問い k」を置くので、
     # 一行目も終わりの行も、その分を空けて折る。行の高さは行の数で決める（2026-12-22。前は一行のまま箱を越えた）
-    room, tag = cw - 32, 15 * 4.4
+    room, tag = cw - 32, 0 if plain else 15 * 4.4
     op_l, op_fs = {}, {}
     for n, _, _ in m["ops"]:
-        fs = 19 if len(n) <= 13 else 16  # 長い名は小さくする（2026-12-20）
+        fs = 19 if len(n) <= 13 or plain else 16  # 長い名は小さくする（2026-12-20）
         t = n + "()"
         while fs > 14 and _em(t) * fs + tag > room:
             fs -= 1  # 14 の字までは、一行のまま小さくする
@@ -315,7 +339,7 @@ def draw(m):
     H = max(H, top + bh + 40)  # 操作が多いと、箱が図の下の端を越えていた（2026-12-22）
     cy = top + max(0, (H - top - 40 - bh) / 2)
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="{FONT}" role="img">', '<rect width="100%" height="100%" fill="#ffffff"/>',
-         f'<text x="180" y="{top - 40}" font-size="17" text-anchor="middle" fill="#64748b">関連（考え方を書いたページ）{len(ap)} 枚</text>',
+         f'<text x="180" y="{top - 40}" font-size="17" text-anchor="middle" fill="#64748b">関連（{"各章が案内する" if plain else "考え方を書いた"}ページ）{len(ap)} 枚</text>',
          f'<text x="1320" y="{top - 40}" font-size="17" text-anchor="middle" fill="#64748b">«use»（やり方を書いたページ）{len(up)} 枚</text>' if not m["on"] or under else
          f'<text x="1180" y="{top - 40}" font-size="17" text-anchor="middle" fill="#64748b">誰に・何に向けるか</text>']
 
@@ -334,6 +358,9 @@ def draw(m):
             else:
                 fs = 13
                 lines = _two_lines(t, fs, room)
+                if not lines[1]:  # 13 の字なら一行に収まる題は、箱の真ん中に置く
+                    o.append(f'<text x="{x + 10}" y="{y + 22}" font-size="{fs}" fill="#0f172a">{e(t)}</text>')
+                    continue
                 while fs > 10 and max(_em(s) for s in lines) * fs > room:
                     fs -= 1
                     lines = _two_lines(t, fs, room)

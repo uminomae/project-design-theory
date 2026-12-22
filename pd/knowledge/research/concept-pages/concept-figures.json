@@ -447,6 +447,27 @@
       "stale_when": "五つの見方の使う所と見る先か、デザインフローの円の骨組みか、自他と認知の円を直したとき"
     },
     {
+      "id": "psyche-asis-uml",
+      "page": "psyche-asis",
+      "anchor": "READER-psyche-asis.md の概要、円の図の畳みのすぐ後（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-psyche-asis.md の UML の印と、五つの見方の章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-psyche-asis.svg",
+      "alt": "心の現状分析手法を一つのクラスとして描いた図。行う人は、分析する人。操作は五つで、順番は無い。見る側の心を初期化する（見る先は、自分の心と頭）、相手に溶け込む（相手と、自分の心と頭）、出来事を性格と発達に照らし合わせる、現象を内部要因と外部要因に分ける、三つの軸でモデル化する（この三つの見る先は、心と相手）。左に、それぞれの章が案内するページが並ぶ。",
+      "caption": "五つの見方と、見る先（印と章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_practice_marks.py（正本 md の印と章から作る）",
+      "updated": "2026-12-23",
+      "stale_when": "印・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "心の現状分析手法を、一つのクラスとして描いた図"
+    },
+    {
       "id": "time-definition",
       "page": "time",
       "anchor": "READER-time.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",

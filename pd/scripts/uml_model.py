@@ -108,7 +108,7 @@ def collect():
             if "<!--UML:operations " in md:
                 o = uml_practice_marks.parse(md)
                 rec["form"].append("operations")
-                rec["operations"] = {"owner": o["class"], "performer": o["who"] or None,
+                rec["operations"] = {"owner": o["class"], "performer": o["who"] or None, "selfClass": o["own"],
                                      "targets": [{"op": n, "to": a, "same": b or None} for n, (a, b) in o["on"].items()],
                                      "flow": {"cycle": o["flow"], "steps": [{"op": n, "out": a, "aside": b or None, "how": c or None}
                                                                             for n, (a, b, c) in o["out"].items()]} if o["flow"] else None, "titles": o["titles"],
@@ -142,6 +142,8 @@ def collect():
         if "class" in r:
             classes[r["class"]["name"]] = {"slug": r["slug"], "knowledgeType": r["knowledgeType"],
                                            "live": r["live"]}
+        elif r.get("operations", {}).get("selfClass"):  # やり方のページ自身がクラスを形にする（§8.6）
+            classes[r["operations"]["owner"]] = {"slug": r["slug"], "knowledgeType": r["knowledgeType"], "live": r["live"]}
     edges = []
 
     def add(kind, frm, to, label, page):
