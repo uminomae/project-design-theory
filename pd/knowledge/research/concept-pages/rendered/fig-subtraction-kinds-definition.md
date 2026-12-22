@@ -28,7 +28,7 @@
 <text x="886.0" y="219" font-size="14" text-anchor="end" fill="#334155">«教科書の事実»</text>
 <a class="uml-link" href="#引き算はどう定義されてきたか" aria-label="性質「引き算の定め方」の章へ"><title>性質「引き算の定め方」の章へ</title>
 <rect class="uml-link__hit" x="306.0" y="241" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="318.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">引き算の定め方：取り去って残る（ユークリッド）・加法の逆（算数）・足すと 0 になるものを足す（線形代数）・一方にあり他方に無いもの（集合）</text>
+<text class="uml-link__name" x="318.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">引き算の定め方：取り去った残りの等しさ（ユークリッドの共通概念）・加法の逆（算数）・足すと 0 になるものを足す（線形代数）・一方にあり他方に無いもの（集合）</text>
 </a>
 <a class="uml-link" href="rotation-multiplication.html" aria-label="回転の掛け算のページへ"><title>回転の掛け算のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
