@@ -75,7 +75,7 @@
 
 二人の新しい記事のいくつかは、端の話として外されました。二人は、これを、仕組みに脇へ置かれた「残りもの」と呼んでいます（p.144）。削除を問われた新しい記事の話し合いは七日間開かれ、そのあと管理者が合意の結果を決めます（p.155）。二人が作った記事の一つは、一週間の話し合いのあと、管理者に削除されました（p.146）。二人は、張り合いが争いに変わったところでは、解釈の柔らかさより、解釈のぶつかり合いと呼ぶほうがよいと提案しています（p.152）。
 
-出典：Gauthier, M., & Sawchuk, K. (2018). [Le partage de quels savoirs ? Les articles Wikipédia comme objets-frontières](https://doi.org/10.4000/ticetsociete.2408). *tic&société*, 12(1), 131–165（フランス語。本文で確認。pp.138–155。読んだ版は[OpenEdition の出版社の版](https://journals.openedition.org/ticetsociete/2408)）。
+出典：Gauthier, M., & Sawchuk, K. (2018). [Le partage de quels savoirs ? Les articles Wikipédia comme objets-frontières](https://doi.org/10.4000/ticetsociete.2408). *tic&société*, 12(1), 131–165（フランス語。本文で確認。pp.138–155。読んだ版は[OpenEdition の出版社の版](https://journals.openedition.org/ticetsociete/2408)で、頁は出版社の [PDF](https://journals.openedition.org/ticetsociete/pdf/2408) の頁）。
 
 ## 人と AI エージェントのチームでは
 
