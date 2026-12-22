@@ -32,7 +32,7 @@
 <polyline points="438.5,239.0 438.5,279.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M430.5,263.0 L438.5,279.0 L446.5,263.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="448.5" y="263.0" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="363.5" y1="347.0" x2="836.5" y2="347.0" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#感情処理を一旦どう定義するか入力から出力まで" aria-label="性質「入力」の章へ"><title>性質「入力」の章へ</title>
+<a class="uml-link" href="#入力から出力までに起きること" aria-label="性質「入力」の章へ"><title>性質「入力」の章へ</title>
 <rect class="uml-link__hit" x="369.5" y="354.0" width="461" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="381.5" y="388.0" font-size="19" text-anchor="start" fill="#0f172a">入力：出来事に触れる</text>
 </a>
