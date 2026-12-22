@@ -60,4 +60,4 @@ Barrett & Simmons 2015、Brown ら 2019、Clark 2013、Friston 2010、Hohwy 2013
 2. CN-005 の ISS-43 の行に、Di Paolo ら 2022（枠への批判）と Seth 2026（長い目での最小化）の両方を足す。
 3. CN-005 の H08 の備考に、行き先が二つとは限らないこと（Solms 2019 は質の違う必要を並べる）を保持論点として足す。
 4. 公開ページの「なぜ、生存とは別に信頼を置くのか」の畳みに、つながりを体の調整の中に置く論（Seth & Tsakiris 2018）を一文足す。
-5. README は直す所が見当たらない。
+5. `as/README.md` の Key Concepts の英語「two evaluative dimensions」を「at least two」にし、日本語の「少なくとも二方向」とそろえる。根の README は、仮説の中身を書いていないので直す所は無い。
