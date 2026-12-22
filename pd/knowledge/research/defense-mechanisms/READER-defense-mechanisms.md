@@ -208,11 +208,56 @@
 
 <!--UML:attr ゆるみ | 未熟な防衛は、支えや休息でほどけうる-->
 
+### 聞き返す聞き方は、抵抗を呼びにくい
+
+頑なな人を前にすると、守りはその人の性格で、筋の通った理屈で突き崩すしかない、と考えがちです。一言で言えば、北風より太陽、を確かめた研究があります。心理学者のミラーらは 1993 年に、飲酒に問題を抱える人に飲み方の調べの結果を返すとき、くじで三つの組に分けました。二つの組にはすぐ結果を返し、一方は変わる必要を説いて抵抗に立ち向かう型、もう一方は本人の見方を聞き返す型で面接しました。残りの一つの組は、待ってから結果を返す比べ役の組です。聞く型の組では、面談の中で本人が見せた抵抗の言葉が、およそ半分でした。抵抗は、カウンセラーの型によく応じて変わる、とミラーは書いています。ただ、調べた結果を返して現実を示すことは、どちらの組にもありました。違ったのは返し方です。
+
+聞く型の芯にあるのは、来談者中心療法のカール・ロジャーズが共感と呼んだ聞き方で、相手の言うことを注意深く聞き、少し言い換えて返します（積極的傾聴）。ミラーは、ロジャーズの共感を、この聞き返しとして説明し、この返し方は抵抗を呼びにくい、と書いています。ロジャーズが挙げた六つの条件は、独立ページ「[不安とは](anxiety.html#守りに戻るか向き合い続けるか)」にあります。
+
+### 心を指差す側と、包み込む側
+
+pjdhiro は、守りをゆるめる、包み込むようなことの例として、共感、ホールディング、もの思い、わからなさを挙げています。そのうえで、精神の成長に大切なことを、こう見ています。
+
+<a id="ldd-holding"></a><strong>pjdhiro の見方：</strong>認知行動療法や止観やメタ認知のような心に指差しするような能動的なことと、共感や信頼関係のような防衛を解くような状況にあることの 2 点が精神成長に大切だと思っています。その二つだけで良いと思うほどに。分離と包摂。つまり、防衛を突いて現実に引き戻すこと、防衛が不要な安全な状況にすること。子育てや教育に関するバランスは、このことを言っていると感じることが多いと思っています。
+
+一つめは、自分で自分の心を対象として観る、指差す側です。感情を対象として観ることは、「信頼とは」の「[信頼と似た感じは、なぜ見分けにくいのか](trust.html#ldd-discern)」の章で、感情メタ認知として出てきます。認知行動療法と止観（独立ページ「[止観とは](shikan.html)」）は、この側の例です。
+
+二つめは、守りをほどく状況の、包み込む側です。ウィニコットが「抱えること（ホールディング）」と呼んだ、乳児を取り巻く世話の全体は、この側の例です。何を抱えることと呼んだかは、「信頼とは」の「[安心・依存と信頼は、どう違うのか](trust.html#ldd-safety)」の章で見ます。ウィニコットの論の紹介は、独立ページ「[影響を受けた心理学](influences-psychology.html#ドナルドウィニコット--ホールディング)」にあります。共感的理解と、もの思い（ビオンのコンテイニング）も、この側の例です。上のミラーの面接では、結果を返す一つめの側と、聞き返す二つめの側が、同じ場にありました。
+
+🚧 工事中：認知行動療法・共感的理解・もの思いは、原典の本文を読んで確かめてから書きます。
+
+わからなさが何を指すかについての pjdhiro の言葉は、「[共感とは](empathy.html#em-not-knowing)」にあります。
+
+自分の心を対象として観る側と、相手に溶け込む側を重ねて、自分や目の前の人の心のいまを見る pjdhiro のやり方の事例は、「心の現状分析手法」にまとめています。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="psyche-asis.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（私の場合）</span><span class="reader-linkcard__sub">初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する。自分や目の前の人の心のいまを見る、pjdhiro のやり方の事例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
+</a>
+</div>
+
+### ゆるんだあとに、向き合い続ける
+
 防衛がゆるんだあと、守りに戻らずに向き合い続けるには、何が支えになるのか。その問いは、[不安とは](anxiety.html#守りに戻るか向き合い続けるか)のページの「守りに戻るか、向き合い続けるか」の章で、新田信也の制御、シャインの心理的安全、ロジャーズの関係の条件、脱中心化や止観（「[止観とは](shikan.html)」）のような内省の訓練を並べて見ています。弱さや悪さや不安を受け容れたあとに守りがほどけ、守りを外した自己が現れる、という見方は、「[自己実現とは](self-realization.html)」で見ています。
 
 AI で確かめる手間が下がると、自分が信じてきたものの誤りも照らされやすくなります。そのとき防衛がゆるむかどうかが、人の差として目立ってくるのかもしれません。この見立ては、[AI の時代に、差になるスキルは何か](capacity-after-ai.html#ca-acceptance)の章「鍵は受容か」で見ています。
 
 <details><summary>出典</summary>
+
+<!--REF:心理学-->
+
+出典：「北風より太陽」の寓話＝イソップ「北風と太陽」、英訳 Townsend, *Three Hundred Æsop's Fables*, London: George Routledge and Sons, 1887, pp.154–155（本文照合済（訳）。北風が強く吹くほど旅人はマントを固く巻きつけ、太陽が照らすと自分から脱いだ。写しは [Wikisource の英語版](https://en.wikisource.org/wiki/Three_Hundred_Æsop%27s_Fables/The_North_Wind_and_the_Sun)）。
+
+<!--REF:心理学-->
+
+出典：聞き返す聞き方の研究＝ミラーらの 1993 年の研究を、著者のミラー自身が書いた次の二つの本文で読んだ。Miller & Rose (2009) "Toward a theory of motivational interviewing", *American Psychologist* 64(6):527–537, [doi:10.1037/a0016830](https://doi.org/10.1037/a0016830)（本文照合済。[PMC2759607](https://pmc.ncbi.nlm.nih.gov/articles/PMC2759607/) の著者原稿。調べた結果を返す面接の二つの型・聞く型で抵抗がおよそ半分、は節「MI Plus Assessment Feedback: The Drinker's Check-Up」のあとの節）／Miller (1995) *Motivational Enhancement Therapy with Drug Abusers*, Albuquerque: CASAA, University of New Mexico（本文照合済。米国立薬物乱用研究所の助成で作られたパブリックドメインの手引き。1993 年の研究で、突きつける型の組で抵抗が多かったこと、抵抗を性格の印と見る通念との対比は p.16、ロジャーズが共感の語に聞き返しの聞き方の意味を与えたこと・積極的傾聴とも呼ばれること・抵抗を呼びにくいことは p.10。写しは [CASAA の PDF](https://casaa.unm.edu/assets/docs/metmanual.pdf)）。
+
+<!--REF:心理学-->
+
+出典：Winnicott (1960) "The theory of the parent-infant relationship", *International Journal of Psycho-Analysis* 41:585–595（本文照合済。分析者のあてにできる感じは p.585、「赤ん坊というものはいない」・乳児と世話のまとまり・依存の語の意味は p.586、絶対的な依存から相対的な依存を経て独立へ、は p.588、抱えることの定義は p.588、依存の三つは pp.589–590、抱える環境の働きは p.590、あてにできるが機械のようにではない・愛を示す形・ほどよい世話をする力が備わっていない母親は指導だけではほどよくならない、は p.591、乳児の自我の強さは p.594 の要約。写しは、西ベンガル州政府の教育研究訓練評議会が走査した[同じ巻](https://archive.org/details/dli.scoerat.1853theinternationaljournalofpsychoanalysisvolxll1960)を、公開資料の団体 Servants of Knowledge が Internet Archive に上げたもの。権利は確かめていない）。
+
+原典を読むなら：ウィニコットの論文は、日本語訳が『情緒発達の精神分析理論』（牛島定信訳、岩崎学術出版社、1977）に「親と幼児の関係に関する理論」の題で入っています（[CiNii Books](https://ci.nii.ac.jp/ncid/BN01366138)）。
 
 出典：[Vaillant (2011)](https://doi.org/10.31887/DCNS.2011.13.2/gvaillant)（本文で確認。p.368）／[Di Giuseppe & Perry (2021)](https://doi.org/10.3389/fpsyg.2021.718440)（本文で確認。p.5）
 
