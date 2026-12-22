@@ -2115,7 +2115,7 @@
       "status": "live",
       "image": "../assets/img/uml-boundary-objects-ai.svg",
       "alt": "«interface» 境界物の論を、AI と働く場に当てる、の図。操作は六つ：集まる立場・境界物にあたる物・形をそろえるもの・権威の置き所・気持ちと信頼・残る理解の差。博物館・研究機関と企業・Wikipedia・人と AI エージェントのチーム・このサイトの五つの場が、点線と白い三角で、この約束を満たす。",
-      "caption": "境界物の論の約束と、それを満たす五つの場（表と章から描いた図）",
+      "caption": "境界物の論の約束と、それを満たす五つの場。博物館は原典、続く三つは論文、このサイトの行は読みで埋めた（表と章から描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
       "updated": "2026-12-20",
