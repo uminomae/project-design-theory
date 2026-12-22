@@ -63,7 +63,7 @@
 
 <details><summary>出典</summary>
 
-出典：Riso, D. R., & Hudson, R. (1996)（本文で確認。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso) で読める。基本の型は変わらない：第 3 章 pp.30–31／レベルを日ごと刻々と上下する：第 13 章 pp.419–420）／The Enneagram Institute「[How the Enneagram System Works](https://www.enneagraminstitute.com/how-the-enneagram-system-works)」の「The Levels of Development」の節（本文で確認。上がると囚われがゆるむ）
+出典：Riso, D. R., & Hudson, R. (1996)（本文で確認。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso) で読める。基本の型は変わらない：第 3 章 pp.30–31／レベルを日ごと刻々と上下する：第 13 章 p.421）／The Enneagram Institute「[How the Enneagram System Works](https://www.enneagraminstitute.com/how-the-enneagram-system-works)」の「The Levels of Development」の節（本文で確認。上がると囚われがゆるむ）
 
 </details>
 

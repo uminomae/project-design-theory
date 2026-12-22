@@ -178,7 +178,7 @@ page:
 
 出典：Winnicott (1965) "Communicating and Not Communicating Leading to a Study of Certain Opposites", in *The Maturational Processes and the Facilitating Environment*, pp.179–192（[International Universities Press 版の Internet Archive の走査](https://archive.org/details/maturationalproc0000dwwi)。貸出の形の本で、本の中の検索で段ごとに読みました。引いた段は原文と頁で照らしています。論文を頭から通しては読んでいません）。講演の年は p.179 の注、交流しない権利は p.179、芸術家の二つの傾きは p.185、交流しない芯と「自己に対する罪」は p.187、中間の領域と両端の居場所は pp.184・188・192、沈黙から生まれる交流は pp.188・191、防衛としての隠すことは p.187。訳は Claude。
 
-出典：Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin（第 6 章 Type Four。電子書籍で本文照合済。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso)で読める。頁は、電子書籍に埋められた印刷版の頁の印で書いた）。二つの動機と自分を見つけたい思いは p.135、気づきと気づきを越えることの張り合い・霊感の瞬間・感情に呑まれないこと・探さないことで見つけることは pp.135–136、表すことと没入の張り合いは p.139、内にこもると想像の中だけになるは p.149。訳は Claude。
+出典：Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin（第 6 章 Type Four。電子書籍で本文照合済。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso)で読める。頁は、電子書籍に埋められた印刷版の頁の印で書き、Internet Archive の印刷版の走査で照らし直した）。二つの動機と自分を見つけたい思いは p.136、気づきと気づきを越えることの張り合い・霊感の瞬間・感情に呑まれないこと・探さないことで見つけることは pp.136–137、表すことと没入の張り合いは p.139、内にこもると想像の中だけになるは pp.149–150。訳は Claude。
 
 出典：Heimann, P. (1950) "On counter-transference", *International Journal of Psycho-Analysis* 31:81–84（[Internet Archive の誌面の走査](https://archive.org/details/international-journal-of-psychoanalysis_1950_31_part-1-2)。図書館の誌面を走査した巻。OCR の文字で本文照合済。逆転移を道具とする文と、冷たい観察者と表すことのどちらでもないことは p.81、感情を保つこと・自由にかき立てられる感じやすさ・広く動ける感じやすさは p.82、意識の理解が遅れる例・患者が創ったもの・分析家が自分の分析を続けること・感じたことを患者に伝えないことは p.83、患者の自我の変わり方は pp.83–84）。訳は Claude。
 
