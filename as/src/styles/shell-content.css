@@ -217,27 +217,6 @@ html[lang="en"] #taglines {
   pointer-events: none;
 }
 
-#scroll-hint {
-  position: fixed;
-  bottom: 16px;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: var(--as-z-ui-mid);
-  text-align: center;
-  pointer-events: none;
-  opacity: 0;
-  visibility: hidden;
-  transition: opacity 0.6s ease, visibility 0.6s ease;
-}
-
-#scroll-hint.visible {
-  opacity: 1;
-  visibility: visible;
-  animation: scrollHintPulse 3s ease-in-out infinite;
-}
-
-#scroll-hint span,
-#scroll-hint-top span,
 #left-kesson-link span {
   display: block;
   font-size: var(--ds-font-size-ui-xs, 0.80rem);
@@ -246,13 +225,10 @@ html[lang="en"] #taglines {
   letter-spacing: var(--ds-letter-ui-wide);
 }
 
-#scroll-hint span,
 #left-kesson-link span {
   margin-bottom: 4px;
 }
 
-#scroll-hint .arrow,
-#scroll-hint-top .arrow,
 #left-kesson-link .arrow {
   font-size: var(--ds-font-size-ui-arrow, clamp(0.7rem, 3.5vmin, 1.2rem));
   color: rgba(var(--awareness-ui-text-rgb, var(--color-sub-text)), 0.62);
@@ -283,36 +259,6 @@ html[lang="en"] #taglines {
 #left-kesson-link:focus-visible {
   outline: 2px solid var(--ds-focus-ring-soft);
   outline-offset: 3px;
-}
-
-#scroll-hint-top {
-  position: fixed;
-  top: calc(var(--as-topbar-actual-height, var(--as-topbar-height)) + 6px);
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: var(--as-z-ui-mid-2);
-  text-align: center;
-  cursor: pointer;
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-  transition: opacity 0.6s ease, visibility 0.6s ease;
-}
-
-#scroll-hint-top.visible {
-  opacity: 1;
-  visibility: visible;
-  pointer-events: auto;
-  animation: scrollHintTopPulse 3s ease-in-out infinite;
-}
-
-#scroll-hint-top span {
-  margin-top: 4px;
-}
-
-#scroll-hint-top:hover span,
-#scroll-hint-top:hover .arrow {
-  color: rgba(var(--awareness-ui-text-strong-rgb, var(--color-sub-text)), 0.95);
 }
 
 #control-guide {
@@ -562,16 +508,6 @@ html[lang="en"] #taglines {
 
 .footer-dev-link:hover {
   color: rgba(150, 175, 210, 0.45);
-}
-
-@keyframes scrollHintPulse {
-  0%, 100% { transform: translateX(-50%) translateY(0); }
-  50% { transform: translateX(-50%) translateY(4px); }
-}
-
-@keyframes scrollHintTopPulse {
-  0%, 100% { transform: translateX(-50%) translateY(0); }
-  50% { transform: translateX(-50%) translateY(-4px); }
 }
 
 @media (max-height: 500px) and (orientation: landscape) {

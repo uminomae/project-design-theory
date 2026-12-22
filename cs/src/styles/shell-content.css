@@ -215,26 +215,6 @@ html[lang="en"] #taglines {
   margin-bottom: 0.8rem;
 }
 
-#scroll-hint {
-  position: fixed;
-  bottom: 16px;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: var(--cs-z-ui-mid);
-  text-align: center;
-  pointer-events: none;
-  opacity: 0;
-  visibility: hidden;
-  transition: opacity 0.6s ease, visibility 0.6s ease;
-}
-
-#scroll-hint.visible {
-  opacity: 1;
-  visibility: visible;
-  animation: scrollHintPulse 3s ease-in-out infinite;
-}
-
-#scroll-hint span,
 #left-kesson-link span {
   display: block;
   font-size: var(--ds-font-size-ui-xs, 0.80rem);
@@ -243,12 +223,10 @@ html[lang="en"] #taglines {
   letter-spacing: var(--ds-letter-ui-wide);
 }
 
-#scroll-hint span,
 #left-kesson-link span {
   margin-bottom: 4px;
 }
 
-#scroll-hint .arrow,
 #left-kesson-link .arrow {
   font-size: var(--ds-font-size-ui-arrow, clamp(0.7rem, 3.5vmin, 1.2rem));
   color: var(--ds-ui-arrow-color);
@@ -579,11 +557,6 @@ html[lang="en"] #taglines {
 }
 .footer-dev-link:hover {
   color: rgba(150, 175, 210, 0.45);
-}
-
-@keyframes scrollHintPulse {
-  0%, 100% { transform: translateX(-50%) translateY(0); }
-  50% { transform: translateX(-50%) translateY(4px); }
 }
 
 @media (max-height: 500px) and (orientation: landscape) {

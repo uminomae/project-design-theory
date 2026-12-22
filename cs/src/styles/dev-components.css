@@ -416,7 +416,7 @@
       border: 1px solid rgba(var(--color-accent), 0.08);
     }
 
-    .ds-runtime-row #scroll-hint,
+    .ds-runtime-row .scroll-hint,
     .ds-runtime-row #graphic-switcher,
     .ds-runtime-row #control-guide,
     .ds-runtime-row #dev-panel-toggle,

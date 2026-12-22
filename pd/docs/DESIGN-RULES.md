@@ -383,6 +383,13 @@ HOME で試した控えめな書式（2026-11-29〜30）を、サイト全体の
 - cs・as・ks：トップと ks の読み物はページの html に、cs の読み物は雛形（`cs/scripts/*-template.html`）に、`page-top.css` の `<link>` と `page-top.js` の `<script type="module">` を置く。前に cs・ks のトップにあった「↑ surface」は、役と置き場が同じなので外した。
 - wiki：Quartz の部品 `quartz/quartz/components/PageTop.tsx`。書式と出す位置は上と同じで、片方を直したらもう片方もそろえる。
 
+下の真ん中の「scroll ▾」（`.scroll-hint`・2026-12-22）は、右下の top と対の部品で、HOME・cs・as・ks が `src/styles/scroll-hint.css` を共用する。
+
+- 出し消しは `body.is-scrolled` の一つだけで決める。top が出るのと入れ替わりに scroll が消える。ページごとの JS で位置を計算して出し消ししない（as では、頭の帯の置き方が変わって計算が成り立たなくなり、印が消えなくなった）。
+- 先頭へ戻る印は右下の top だけ。上に「▴ scroll」を置かない（役が重なり、本文に被る）。
+- 色は top と同じ `--page-top-color` から取る。片方だけ替えるときは `--scroll-hint-color`。形は替えない。
+- ページには `scroll-hint.css` の `<link>` と `page-top.js` を一緒に置く。`page-top.js` が無いと消えない。
+
 右下に別の固定の部品を足すときは、この部品と重ならないかを 375px・1280px・目次が常設になる幅で見る。横にはみ出すページでは、スマートフォンで固定の部品が画面の外に出る（2026-12-01・wiki の Menu と cs の台帳）。
 
 ## 16. 読み物の部品（デザインシステム・2026-12-04）

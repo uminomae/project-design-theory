@@ -1,22 +1,19 @@
 // scroll-ui.js — スクロール連動のHTML UI制御
-// overlay, control-guide, scroll hints の表示/非表示を一元管理
+// overlay, control-guide の表示/非表示を一元管理
 //
 // Scroll fade targets (must be checked when layout/classes are changed):
 // - IDs: #overlay, #control-guide
-// - Hint visibility by class toggle: #scroll-hint.visible（上の #scroll-hint-top は 2026-11-17 に外した。右下の先頭へ戻る印と役が重なり、五段階の欄のボタンに被っていた）
+// 下の scroll の印は ../src/styles/scroll-hint.css が body.is-scrolled で出し消しする（2026-12-22）
 //
 // Update-time manual test checklist:
-// 1) At page top, bottom hint is visible and fade targets are visible.
-// 2) After downward scroll, fade targets lose opacity and bottom hint hides.
-// 3) Top hint appears only after leaving top and fade behavior remains stable.
+// 1) At page top, fade targets are visible.
+// 2) After downward scroll, fade targets lose opacity.
 
 import { toggles, breathConfig } from './config.js';
-import { pxFromViewportHeight } from './nav/responsive.js';
 
 // --- DOM要素キャッシュ ---
 let _overlay;
 let _controlGuide;
-let _scrollHintBottom;
 let _graphicSwitcher;
 
 /**
@@ -25,7 +22,6 @@ let _graphicSwitcher;
 export function initScrollUI() {
     _overlay = document.getElementById('overlay');
     _controlGuide = document.getElementById('control-guide');
-    _scrollHintBottom = document.getElementById('scroll-hint');
     _graphicSwitcher = document.getElementById('graphic-switcher');
 }
 
@@ -33,18 +29,7 @@ export function initScrollUI() {
  * 取得した要素を手放す。
  */
 export function destroyScrollUI() {
-    _overlay = _controlGuide = _scrollHintBottom = _graphicSwitcher = null;
-}
-
-/**
- * ページ最下部判定
- */
-function isNearBottom() {
-    const scrollBottom = window.scrollY + window.innerHeight;
-    const docHeight = document.documentElement.scrollHeight;
-    // Phase C: px固定をビューポート基準へ置換（UI近接判定のみ対象）
-    const nearBottomThresholdPx = pxFromViewportHeight(60, { minScale: 0.7, maxScale: 1.4 });
-    return (docHeight - scrollBottom) < nearBottomThresholdPx;
+    _overlay = _controlGuide = _graphicSwitcher = null;
 }
 
 /**
@@ -53,10 +38,6 @@ function isNearBottom() {
  * @param {number} breathVal  - 呼吸値 (0~1)
  */
 export function updateScrollUI(scrollProg, breathVal) {
-    const atTopThresholdPx = pxFromViewportHeight(20, { minScale: 0.7, maxScale: 1.4 });
-    const atTop = window.scrollY < atTopThresholdPx;
-    const atBottom = isNearBottom();
-
     // --- 共通フェード係数 ---
     const topFade = Math.max(0, 1 - scrollProg * 4);
 
@@ -75,12 +56,6 @@ export function updateScrollUI(scrollProg, breathVal) {
     }
 
     // Language toggle is part of the fixed top navbar and must not follow scroll fade.
-
-    // --- 下部 scroll hint: ページ上部のみ表示（下方向スクロール後は非表示） ---
-    if (_scrollHintBottom) {
-        const showBottomHint = atTop && !atBottom;
-        _scrollHintBottom.classList.toggle('visible', showBottomHint);
-    }
 
 }
 

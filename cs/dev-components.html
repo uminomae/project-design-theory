@@ -8,6 +8,7 @@
 <meta name="pd-knowledge-type" content="outside">
   <title>Design System — pjdhiro</title>
   <link rel="stylesheet" href="src/styles/shell.css">
+  <link rel="stylesheet" href="../src/styles/scroll-hint.css">
   <link rel="stylesheet" href="src/styles/topbar.css">
   <link rel="stylesheet" href="src/styles/dev-panel.css">
   <link rel="stylesheet" href="src/styles/viewer.css">
@@ -283,9 +284,9 @@
         <p>scroll hint、left link、control guide、開発トグルの色と存在感をまとめて見ます。</p>
         <div class="ds-demo-shell ds-runtime-surface">
           <div class="ds-runtime-row">
-            <div id="scroll-hint" class="visible" aria-hidden="true">
+            <div class="scroll-hint" aria-hidden="true">
               <span>scroll</span>
-              <div class="arrow">▾</div>
+              <div class="scroll-hint__arrow">▾</div>
             </div>
             <a id="left-kesson-link" href="./">
               <span>kesson</span>
