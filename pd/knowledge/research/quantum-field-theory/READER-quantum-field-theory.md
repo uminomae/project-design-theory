@@ -110,8 +110,8 @@
 <!--CP:five-stages-->
 <!--OPEN-->
 
-<a id="qft-five-stages"></a>やり方のページ「[創造の現状分析フレームワークで物事を見る](creation-framework-use.html)」の事例 1 で、場から電子が生まれる教科書の説明を、場・波・縁・渦・束の五つの語に当てています。原典は五つの段で書いていません。当てたのは Claude で、仮です。
-<!--UML:assoc 創造の現状分析フレームワーク | やり方のページの事例 1 で、五つの語に当てる-->
+<a id="qft-five-stages"></a>概念ページ「[創造の現状分析フレームワークとは](creation-framework.html#1-場の量子論--場から電子が生まれる試し)」の事例 1 で、場から電子が生まれる教科書の説明を、場・波・縁・渦・束の五つの語に当てています。原典は五つの段で書いていません。当てたのは Claude で、仮です。
+<!--UML:assoc 創造の現状分析フレームワーク | 概念ページの事例 1 で、五つの語に当てる-->
 
 ## このサイトの中で、場の量子論は何を指すか
 
@@ -120,7 +120,7 @@
 
 <a id="qft-in-site"></a>このサイトでは、場の量子論を、次の所で引いています。どれも、構造が似ていると見ているだけで、同じ法則だとは言っていません。
 
-- [創造の現状分析フレームワークで物事を見る](creation-framework-use.html)：事例 1 で、場から電子が生まれる説明を、五つの語に当てています
+- [創造の現状分析フレームワークとは](creation-framework.html#1-場の量子論--場から電子が生まれる試し)：事例 1 で、場から電子が生まれる説明を、五つの語に当てています
 - [創造は、どんな形をしているのか — Love駆動開発](ldd-creation.html)：電子という名前が、場のある揺れ方に人が当てた言葉である所を、名前の付き方の話に添えています
 - [重力の井戸とは：細かく見ていくと、何が起きるか](looking-closer.html)：電荷のまわりの電子と陽電子の対が、電荷を遮る話を引いています
 <!--UML:assoc 創造の形 | 名前の付き方の話に、場の励起を添える-->
@@ -153,7 +153,7 @@ David Tong の講義ノート「Quantum Field Theory」の 0 章・2.1 節・2.3
 
 <details><summary>出典</summary>
 
-- Tong, D. *Quantum Field Theory*（University of Cambridge Part III Mathematical Tripos の講義ノート）. [講義ノートのページ](https://davidtong.org/teaching/quantum-field-theory/)。引いた所：0 章 Introduction（1 章の PDF の冒頭）・2.1 節・2.3 節・2.3.1 節・2.3.2 節・2.4 節・5.1〜5.3 節
+- Tong, D. (2006–2007). *Quantum Field Theory*（University of Cambridge Part III Mathematical Tripos の講義ノート）. [講義ノートのページ](https://davidtong.org/teaching/quantum-field-theory/)。引いた所：0 章 Introduction（1 章の PDF の冒頭）・2.1 節・2.3 節・2.3.1 節・2.3.2 節・2.4 節・5.1〜5.3 節
 - The Royal Institution.「[Quantum Fields: The Real Building Blocks of the Universe - with David Tong](https://www.youtube.com/watch?v=zNVQfWC_evg)」（YouTube）
 
 </details>

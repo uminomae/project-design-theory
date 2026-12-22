@@ -54,7 +54,7 @@
     <meta name="twitter:description" content="Love駆動開発とは何でしょうか。目標や意欲の背後で、それらを動かしているものを駆動源と見て、それを Love と呼びたいものと置く名前です。手順の形はとらず、pjdhiro は「現象の分析と対処の両方」だと答えています。このページは、語の来歴と切り出されたわけ、テスト駆動開発のような手法の名前との違い、一旦の定義、確かめて直す行程と年輪の二つの側面を見ます。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-20">
-    <meta property="article:modified_time" content="2026-12-21">
+    <meta property="article:modified_time" content="2026-12-22">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -83,7 +83,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "Love駆動開発", "alternateName": "Love-Driven Development", "description": "Love駆動開発は、目標や意欲の背後で、それらを動かしているもの（Love と呼びたいもの）を駆動源と見て、この駆動源と、それが生む構造やプロセスのように、プロジェクトという現象の裏側で見落とされているものを、pjdhiro がまとめてそう呼びたい名前です。", "url": "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-20",
-          "dateModified": "2026-12-21",
+          "dateModified": "2026-12-22",
           "creativeWorkStatus": "Published",
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "Love駆動開発の名を付けた本人。今のところの定義の見方"},
@@ -109,14 +109,14 @@
         <div class="reader-wrap">
             <div class="draft-banner">
                 <!-- 頭の注意書き：四行の決まりは docs/rules/writing.md §6-8（2026-12-04） -->
-                <b>この記事は AI（Claude Opus 5.5）が調査し、執筆しています。</b>最終更新：2026-12-21<br>
+                <b>この記事は AI（Claude Opus 5.5）が調査し、執筆しています。</b>最終更新：2026-12-22<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/love-driven-dev/READER-ldd-concept.md">GitHub の原稿</a><br>
                 注記：読み物「Love駆動開発と呼びたいもの β」から、Love駆動開発という語の定義に関わる章を移して作ったページです。束ねた定義・創造の5段階・段階の受け取られ方は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>Love駆動開発とは <span class="reader-version" data-reader-version="1.002" title="版。直すたびに 0.001 上がります">ver. 1.002</span></h1>
+                <h1>Love駆動開発とは <span class="reader-version" data-reader-version="1.003" title="版。直すたびに 0.001 上がります">ver. 1.003</span></h1>
                 <p class="reader-subtitle">何を駆動源と見て、何を指す名前か</p>
             </header>
             <article class="reader-article prose-block">
@@ -258,7 +258,7 @@
 
 
 <p>Love駆動開発という名前は、何度も遭遇した出来事に、あとから付けたものです。名前のほうが先にあり、その名前で呼びたいものが何かを、そのあとで探ってきました。</p>
-<p><a id="ldd-name"></a>pjdhiro の記憶では、友人に「Love駆動開発」と言っていたのは 2022〜2023 年頃です。ブログや投稿に書いたのはその後で、2025 年 5 月の投稿のタグに「LOVE駆動開発」として現れ、2026 年 2 月に「Love駆動開発」の表記になりました。</p>
+<p><a id="ldd-name"></a>pjdhiro の記憶では、友人に「Love駆動開発」と言っていたのは 2022〜2023 年頃です。ブログや投稿に書いたのはその後で、2025 年 5 月の<a href="https://uminomae.github.io/pjdhiro/20250517AsistobeEuler/">投稿</a>のタグに「LOVE駆動開発」として現れ、2026 年 2 月に「Love駆動開発」の表記になりました。</p>
 <p>語の形は、ソフトウェアの開発の手法の名前「〇〇駆動開発」と同じ言い方をしています。手法の名前とどこが違うかは、「<a href="#ldd-development-name">Love駆動開発は、やり方の名前なのか</a>」の章で見ます。</p>
 </div></details><details class="sec" id="なぜlove駆動開発という語が切り出されたのか" open><summary><h2 class="sec-h2">なぜ、Love駆動開発という語が切り出されたのか</h2></summary><div class="secbody">
 
@@ -383,7 +383,7 @@
 <p><strong>pjdhiro の見方：</strong>創造的なことをする、とは、創造的な雰囲気でAIに何か作らせることだけじゃないかも。キラキラしてないかも。テストして品質管理してデバッグする地味な行程で生まれるかも。逆元でクルクル回る歯車のように。</p>
 </blockquote>
 <blockquote class="reader-callout reader-request">
-<p><strong>pjdhiro の見方：</strong>野心的で創造的なことをするために、ずっとデバッグしてる。自分を。リファクタリングのような、「”私”というアプリ」の挙動一致を目指すコードのような。テスト駆動開発とも。それは、セキュリティを高めてるとも言える。侵入してこないように。ハックされないよう。リアルが。</p>
+<p><strong>pjdhiro の見方：</strong>野心的で創造的なことをするために、ずっとデバッグしてる。自分を。リファクタリングのような、「“私”というアプリ」の挙動一致を目指すコードのような。テスト駆動開発とも。それは、セキュリティを高めてるとも言える。侵入してこないように。ハックされないよう。リアルが。</p>
 </blockquote>
 <p>二つ目の言葉の守りは、入口を閉じる守りとは向きが違います。確かめて直す行程を回し続けることで、自分の挙動が崩れない、という守りです。pjdhiro は、一人の内側で揺らぎが対立し、葛藤が何かを生み出しているのかもしれない、と見ています（「<a href="business-words.html#ldd-creation">事業の言葉は、どこで誤解されるか</a>」の「価値創造」の項）。確かめて直す行程は、その対立を受け取っては捌くことを、繰り返し回している作業とも読めます。</p>
 </details>
@@ -399,7 +399,7 @@
 </div></details><details class="sec" id="今ここを見ることで全体を見る" open><summary><h2 class="sec-h2">今ここを見ることで、全体を見る</h2></summary><div class="secbody">
 
 
-<p><a id="ldd-tree-rings"></a>では、この見方は、どこから全体を見ているのでしょうか。pjdhiro は、この見方と創造の五段階（<a href="ldd-creation.html#ldd-vortex">場 → 波 → 縁 → 渦 → 束</a>）を一つの視点で言うと、次のようになると見ています。</p>
+<p><a id="ldd-tree-rings"></a>では、この見方は、どこから全体を見ているのでしょうか。pjdhiro は、この見方と創造の5段階（<a href="ldd-creation.html#ldd-vortex">場 → 波 → 縁 → 渦 → 束</a>）を一つの視点で言うと、次のようになると見ています。</p>
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の見方：</strong>Love駆動開発や創造の5段階を視点で表現すると、今ここを見ることで全体を見る、という逆説的なものになってしまいそうです。</p>
 </blockquote>
