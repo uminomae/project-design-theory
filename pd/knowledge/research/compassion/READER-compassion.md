@@ -26,7 +26,7 @@
 </div>
 
 <!--UML:class 慈悲-->
-<!--UML:attr 置き所 | 感情処理の出力の段-->
+<!--UML:attr 渡すもの | 🚧 工事中-->
 
 <!--FIGURE:compassion-definition-->
 

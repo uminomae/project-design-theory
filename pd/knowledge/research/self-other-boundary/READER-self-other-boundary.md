@@ -19,7 +19,6 @@
 <!--UML:class 自他境界-->
 <!--UML:attr 中身 | 自分と人の感情を区別する-->
 <!--UML:attr 分けられない状態 | 自他未分離-->
-<!--UML:attr 置かれる段 | 感情処理の「処理」の段-->
 
 <!--FIGURE:self-other-boundary-definition-->
 

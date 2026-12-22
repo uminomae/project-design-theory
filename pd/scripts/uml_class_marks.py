@@ -516,6 +516,8 @@ def draw(m, L=None):
     left = [(n, v, "part") for n, v in m["part"]] + [(n, f"{v}として持つ" if v else "部分として持つ", "whole") for n, v in whole] + [(n, v, "assoc") for n, v in m["assoc"]] + [(n, v, "distinct") for n, v in m["distinct"]]
     tight = len(left) > 5  # 多いときは箱を詰める
     bh, step = (50, 60) if tight else (66, 92)
+    if whole and not m["part"]:  # 全体の箱（列の頭）からのひし形の線が、折れずにクラスの箱へ入る高さまで、列を下げる（2026-12-23）
+        ly = max(ly, cls_top + 14 - bh / 2)
     if m["part"]:
         # 全体と部分（集約）：部分の線を一本の背骨にまとめ、全体の側に白抜きのひし形を一つ置く（試し 8・2026-12-23）
         mids = [ly + bh / 2 + step * i for i in range(len(m["part"]))]

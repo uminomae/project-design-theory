@@ -35,19 +35,19 @@
 <text x="886.0" y="299" font-size="14" text-anchor="end" fill="#334155">«たとえ»</text>
 </a>
 <a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
-<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
-<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">処理の段として持つ</text>
-<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="91.0" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="145" y="119.0" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
+<text x="145" y="143.0" font-size="15" text-anchor="middle" fill="#334155">処理の段として持つ</text>
+<path transform="translate(250 95.0) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="294,73.0 300.0,124" fill="none" stroke="#2e3a6e" stroke-width="2"/><path d="M270,73.0 L282,65.0 L294,73.0 L282,81.0 Z" fill="#ffffff" stroke="#2e3a6e" stroke-width="2"/>
+<polyline points="294,124.0 300.0,124.0" fill="none" stroke="#2e3a6e" stroke-width="2"/><path d="M270,124.0 L282,116.0 L294,124.0 L282,132.0 Z" fill="#ffffff" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="emotional-contagion.html" aria-label="情動伝染のページへ"><title>情動伝染のページへ</title>
-<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">情動伝染</text>
-<text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">価値の判断に効く</text>
-<path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="183.0" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="145" y="211.0" font-size="20" text-anchor="middle" fill="#0f172a">情動伝染</text>
+<text x="145" y="235.0" font-size="15" text-anchor="middle" fill="#334155">価値の判断に効く</text>
+<path transform="translate(250 187.0) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,165.0 300.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,216.0 300.0,216.0" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="955.0" y="40" width="225.0" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1067.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>

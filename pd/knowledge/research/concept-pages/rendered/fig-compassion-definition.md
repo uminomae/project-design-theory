@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
 - クラス：「慈悲」
-- 性質（属性）：「置き所」
+- 性質（属性）：「渡すもの」
 - この概念を部分に持つもの（集約の全体）：「感情処理」（出力の段）
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
@@ -23,17 +23,17 @@
 <polyline points="485.0,70 485.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M477.0,94.0 L485.0,110 L493.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="495.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="410.0" y1="178" x2="790.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#慈悲を一旦どう定義するか" aria-label="性質「置き所」の章へ"><title>性質「置き所」の章へ</title>
+<a class="uml-link" href="#慈悲を一旦どう定義するか" aria-label="性質「渡すもの」の章へ"><title>性質「渡すもの」の章へ</title>
 <rect class="uml-link__hit" x="416.0" y="185" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="428.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">置き所：感情処理の出力の段</text>
+<text class="uml-link__name" x="428.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">渡すもの：🚧 工事中</text>
 </a>
 <a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
-<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
-<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">出力の段として持つ</text>
-<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="91.0" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="145" y="119.0" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
+<text x="145" y="143.0" font-size="15" text-anchor="middle" fill="#334155">出力の段として持つ</text>
+<path transform="translate(250 95.0) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="294,73.0 410.0,124" fill="none" stroke="#2e3a6e" stroke-width="2"/><path d="M270,73.0 L282,65.0 L294,73.0 L282,81.0 Z" fill="#ffffff" stroke="#2e3a6e" stroke-width="2"/>
+<polyline points="294,124.0 410.0,124.0" fill="none" stroke="#2e3a6e" stroke-width="2"/><path d="M270,124.0 L282,116.0 L294,124.0 L282,132.0 Z" fill="#ffffff" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
