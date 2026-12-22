@@ -6,7 +6,7 @@
 <p>このページは、pjdhiro の意識の仮説を描いた図八枚を、Claude が並べ、図が描いていることを解説しています。</p>
 <p>問い：意識に上るまでと、上ったあとに、何が起きているのでしょうか。</p>
 <p>今のところの答え：体や外からの信号のうち、門を通ったものが意識に上り、決めたことがまた次の観測に戻る、と図は描いています。どれも仮説です。</p>
-<p>骨格：意識に上るまでの流れ、意と価値の働き、私と相手のあいだ、夢の体験の順に図を見て、図をまたいで出てくる形を並べます。</p>
+<p>骨格：意識に上るまでの流れ、意と価値の働き、私と相手のあいだ、夢の体験の順に図を見て、近い研究と、図をまたいで出てくる形を並べます。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -34,7 +34,7 @@
 |---|---|
 | このページの定義 | 意識の仮説は、意識がどう働いているかについての pjdhiro の見立てを、八枚の図に描いたものです |
 | このページの視点 | 一枚に決めず、別々の所を描いた図を並べて見ます |
-| 固さ | どれも仮説です。文献との照合はまだ済んでいません |
+| 固さ | どれも仮説です。近い研究と並べた章も、図を確かめたものではありません |
 
 </div>
 
@@ -114,6 +114,35 @@
 
 夢に戻る体験を、観測したことと仮説に分けて書いた図です。目覚めと夢を、意識度と、筋弛緩・身体拘束の二つの軸で見ます。我は、存在感・主体感・意見・推論・監視・身体図式の束として分けています。
 
+## 近い研究では、どう言われてきたか
+
+<!--CP:sayings-->
+<!--OPEN-->
+
+<a id="ch-research"></a>図を、意識・注意・情動の研究と並べます。一枚の図がそのまま一つの研究に重なることは無く、部品ごとに似た書き方が見つかりました。似ているのは書き方の形で、図が確かめられたことにはなりません。
+
+<div class="tablefit ks-stack">
+
+| 図 | 似ている所 | 言っていない所・違う所 |
+|---|---|---|
+| 図 1　脳内企業 | 予測の誤差は確かさで重みづけられ、確かな誤差ほど見立てを大きく直す（Seth & Tsakiris 2018）。確かになった予測は、自動の働きに移っていく（Solms 2019） | 図では、大きい差が意識に上がる。Hohwy（2012）は、上るのは誤差を最もよく減らす見立てで、閾値で選ぶ特別な仕組みは要らないかもしれないとする |
+| 図 2　意識のループ | 図は、差分がゼロのときを暗闇と書く。Hohwy（2012）は、打ち消す誤差が無ければ、気づくものも無いとする | Hohwy が書くのは対象の知覚で、見る側まで無くなるとは書いていない。図は視床を自己の位置とするが、Solms（2019）は意識の源を上部脳幹に置く |
+| 図 4　価値・意味・意 | 注意を、信号の確かさを見積もることとする論がある（Feldman & Friston 2010）。この論では、注意は入口の重みづけに当たる | 図は、入口の重みづけも、意味づけの途中のものも「価値」と呼ぶ。Feldman らの重みづけは確かさの見積もりで、良い・悪いの判断とは別のもの |
+| 図 5　円卓 | 選ばなかった写真を渡されても、多くの場合は気づかれず、選んだ理由が語られた、という実験がある（Petitmengin ら 2013 の紹介） | 同じ論文の実験では、選んだときのことを思い出す手助けを受けた回では、80% で入れ替えに気づいた。説明がいつも後から作られるとは言えない |
+| 図 3・図 8　情動伝染 | 情動は、概念で分類されて、そのつど一つの事例として作られる、とする論がある（Barrett 2017）。脅威への脳の応答は、親しい相手の手を握ると弱まり、見知らぬ人の手では弱まらなかった（Coan ら 2017） | Barrett が書くのは情動の事例で、自己の束ではない。Coan らの実験は、親しい相手といて落ち着く場面を見ている。図 8 の、重要な相手が読めずに困惑する場面とは違う |
+| 図 7　自己インスタンス | 体をもつ自分である感じは、体を調え続けるための推論から生まれる、とする論がある（Seth & Tsakiris 2018） | いくつもの私から一つが採用される、とは書いていない。Metzinger（2020）が挙げる目撃者の意識は、自我にかかわらない気づきで、図の「モニターする私」と同じものかは分からない |
+| 図 6　夢再入 | 意識の底に、ただ生きているという形の無い感じがあり、ほかの中身の足場になるかもしれない、とする論がある（Seth 2025）。図の「存在場」に近い | Seth の言う感じは、それ自体がもう意識の体験。図の疑似コードでは、存在場は意識ループを呼ぶ前にできる |
+
+</div>
+
+いちばん大きく分かれるのは、何が意識に上るかです。図 1 の矢印では、差が上がります。Hohwy や Seth は、意識の中身を、誤差でなく見立ての側に置きます。ただし、図 1 の会議室にあるのも「会議で確定した見立て」です。差を上がるきっかけ、見立てを中身と読むなら、二つは食い違いません。この読みは Claude のもので、図には書かれていません。
+
+<details><summary>注 — 並べた範囲</summary>
+
+並べたのは、出典に挙げた論文の、読んだ頁の範囲です。図 3・図 7・図 8 の量子の言葉は、図の中で比喩とされているので、物理の研究とは並べていません。図 6 の観測は体験の記録なので、研究に合うかどうかで測っていません。
+
+</details>
+
 ## なぜ、意識の仮説を図にしたのか
 
 <!--CP:why-cut-out-->
@@ -187,15 +216,30 @@
 
 - 八枚の図は、一つの仮説の別々の面なのか、別々の仮説なのか。
 - 生存と信頼の信号は、図のどこに入るのか。
+- 差は、意識に上がるきっかけなのか、上がる中身なのか。
+- 図 7 の「モニターする私」は、見る側なのか、見られる側なのか。
 
 ## このページの作り方
 
 <!--CP:how-made-->
 
-図は、pjdhiro が保存した八枚です。並べる順と章の分け方、図の説明、図をまたいだ表は Claude が作りました。
+図は、pjdhiro が保存した八枚です。並べる順と章の分け方、図の説明、近い研究と並べた表、図をまたいだ表は Claude が作りました。
 
 ## 出典
 
 <!--CP:sources-->
 
+<details><summary>出典</summary>
+
 - 図の置き場：[意識の仮説の図](https://github.com/uminomae/project-design-theory/tree/main/as/knowledge/hypothesis-figures)
+- Feldman, H., & Friston, K. J. (2010). Attention, uncertainty, and free-energy. *Frontiers in Human Neuroscience*, 4, 215. [DOI 10.3389/fnhum.2010.00215](https://doi.org/10.3389/fnhum.2010.00215)。引いた所：pp.1・17
+- Hohwy, J. (2012). Attention and conscious perception in the hypothesis testing brain. *Frontiers in Psychology*, 3, 96. [DOI 10.3389/fpsyg.2012.00096](https://doi.org/10.3389/fpsyg.2012.00096)。引いた所：p.6
+- Petitmengin, C., Remillieux, A., Cahour, B., & Carter-Thomas, S. (2013). A gap in Nisbett and Wilson's findings? A first-person access to our cognitive processes. *Consciousness and Cognition*, 22(2), 654–669. [DOI 10.1016/j.concog.2013.02.004](https://doi.org/10.1016/j.concog.2013.02.004)。引いた所：著者稿の要旨と pp.4・15
+- Barrett, L. F. (2017). The theory of constructed emotion: an active inference account of interoception and categorization. *Social Cognitive and Affective Neuroscience*, 12(1), 1–23. [DOI 10.1093/scan/nsw154](https://doi.org/10.1093/scan/nsw154)。引いた所：「The theory of constructed emotion」の節
+- Coan, J. A., Beckes, L., Gonzalez, M. Z., Maresh, E. L., et al. (2017). Relationship status and perceived support in the social regulation of neural responses to threat. *Social Cognitive and Affective Neuroscience*, 12(10), 1574–1583. [DOI 10.1093/scan/nsx091](https://doi.org/10.1093/scan/nsx091)。引いた所：要旨
+- Seth, A. K., & Tsakiris, M. (2018). Being a beast machine: The somatic basis of selfhood. *Trends in Cognitive Sciences*, 22(11), 969–981. [DOI 10.1016/j.tics.2018.08.008](https://doi.org/10.1016/j.tics.2018.08.008)。引いた所：採録稿の pp.5・11
+- Solms, M. (2019). The hard problem of consciousness and the free energy principle. *Frontiers in Psychology*, 9, 2714. [DOI 10.3389/fpsyg.2018.02714](https://doi.org/10.3389/fpsyg.2018.02714)。引いた所：pp.6・13
+- Metzinger, T. (2020). Minimal phenomenal experience: Meditation, tonic alertness, and the phenomenology of "pure" consciousness. *Philosophy and the Mind Sciences*, 1(I), 7. [DOI 10.33735/phimisci.2020.i.46](https://doi.org/10.33735/phimisci.2020.i.46)。引いた所：p.16
+- Seth, A. K. (2025). Conscious artificial intelligence and biological naturalism. *Behavioral and Brain Sciences*, 49, e315. [DOI 10.1017/S0140525X25000032](https://doi.org/10.1017/S0140525X25000032)。引いた所：採録稿の pp.18–19
+
+</details>
