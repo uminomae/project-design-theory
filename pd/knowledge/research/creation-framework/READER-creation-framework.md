@@ -261,7 +261,7 @@
 
 ### <span class="toc-sec"></span>5　ヘーゲルのアウフヘーベン — つぼみと、花と、実
 
-<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/eE8H4XKQsMY" title="動画「つぼみ・花・実でわかる「弁証法」｜ヘーゲルの止揚（アウフヘーベン）」（ブロックで哲学・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=eE8H4XKQsMY">つぼみ・花・実でわかる「弁証法」｜ヘーゲルの止揚（アウフヘーベン）</a>」（ブロックで哲学・YouTube）。ヘーゲルのたとえを、図とブロックで描いています。59 秒の、日本語の動画です</figcaption></figure>
+<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/H5JGE3lhuNo?start=190" title="動画「PHILOSOPHY - Hegel」（The School of Life・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=H5JGE3lhuNo&amp;t=190s">PHILOSOPHY - Hegel</a>」（The School of Life・YouTube）。ヘーゲルの考えを紹介するアニメーションで、3 分 10 秒から 4 分 22 秒までが弁証法の章です。英語の動画で、日本語は自動翻訳の字幕で読めます。つぼみのたとえは出てきません</figcaption></figure>
 
 - 枠：哲学の一つの考えが、それと相容れない考えに出会い、次の考えになるまで。ヘーゲルは『精神現象学』の序文で、これを植物の育ちにたとえています。
 - 至らない形：真と偽の対立を固まったものと見ると、考えの違いに矛盾だけを見てしまい、真理が進んでいく展開とは見られません（同じ序文）。
