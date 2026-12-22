@@ -1078,11 +1078,11 @@
       }
     },
     {
-      "id": "ldd-development",
-      "title": "Love駆動開発：開発とは",
+      "id": "development",
+      "title": "開発とは",
       "type": "concept",
-      "src": "pd/knowledge/research/love-driven-dev/READER-ldd-development.md",
-      "html": "pd/reader/ldd-development.html",
+      "src": "pd/knowledge/research/development/READER-development.md",
+      "html": "pd/reader/development.html",
       "words": [],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "no", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "yes", "neighbors": "yes", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},

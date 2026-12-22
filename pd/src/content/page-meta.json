@@ -132,6 +132,9 @@
   "reader/design.html": [
    "class"
   ],
+  "reader/development.html": [
+   "class"
+  ],
   "reader/developmental-stages.html": [
    "class"
   ],
@@ -280,7 +283,7 @@
    "class"
   ],
   "reader/ldd-development.html": [
-   "class"
+   "interface"
   ],
   "reader/ldd-input.html": [
    "operations"

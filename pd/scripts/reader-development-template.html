@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/development.html を直接編集しないでください。
+  正本:   knowledge/research/development/READER-development.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 開発という一般の語の概念ページ（標準ライブラリ）として立てた（2026-12-23）。Love駆動開発での見方は reader/ldd-development.html（アダプタ）
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  この文書は「開発とは」のページです（工事中）。
+  開発という一般の語の概念ページ（標準ライブラリ）。辞書の語義の多くは、人が主語に立ち、土地や資源や製品を意図して変えていく行為で、物事が開き始まる語義もある。古くは「かいほつ」とも読まれ、『正法眼蔵』には人が開き導かれる側に立つ用例がある。ミンツバーグとウォーターズ（1983）は、意図して実現した戦略・実現しなかった戦略・意図されないまま実現した戦略（創発的戦略）を分けた。プロジェクト・計画・創造は隣の語。このサイトの一旦の定義は、意図して進めるものも、意図しないまま育つものも、変わっていくものも開発に入れる読みで、いくつもある言い方の一つ。Love駆動開発での見方（事業開発は本当に意図し、コントロールされ、意識的に可能かという問い・広さの表・対処）は https://uminomae.github.io/project-design-theory/reader/ldd-development.html にある。分野ごとの言われ方・語が切り出されたわけ・創造の5段階・段階の受け取られ方は工事中。
+  章は初めから開いていますが、「詳しく」の畳みは閉じた details 要素の中にあります。出典はページの終わりの章にあります。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="std-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
+    <meta name="robots" content="noindex">
+    <title>開発とは | プロジェクトデザイン</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/development.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="開発という語を定義する概念ページ（工事中）。国語辞典の語義、古い読み「かいほつ」の用例、意図した戦略と創発的戦略を分けた研究から、開発がこれまで何として言われてきたかを並べ、プロジェクト・計画・創造との関係と、このサイトの一旦の定義を置く。">
+    <meta property="og:title" content="開発とは">
+    <meta property="og:description" content="開発という語を定義する概念ページ（工事中）。国語辞典の語義、古い読み「かいほつ」の用例、意図した戦略と創発的戦略を分けた研究から、開発がこれまで何として言われてきたかを並べ、プロジェクト・計画・創造との関係と、このサイトの一旦の定義を置く。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/development.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="開発とは">
+    <meta name="twitter:description" content="開発という語を定義する概念ページ（工事中）。国語辞典の語義、古い読み「かいほつ」の用例、意図した戦略と創発的戦略を分けた研究から、開発がこれまで何として言われてきたかを並べ、プロジェクト・計画・創造との関係と、このサイトの一旦の定義を置く。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-23">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "開発とは",
+          "description": "開発という語を定義する概念ページ（工事中）。国語辞典の語義、古い読み「かいほつ」の用例、意図した戦略と創発的戦略を分けた研究から、開発がこれまで何として言われてきたかを並べ、プロジェクト・計画・創造との関係と、このサイトの一旦の定義を置く。",
+          "keywords": "開発, 開発とは, かいほつ, 創発的戦略, 意図, プロジェクト, 計画, 創造, 概念ページ, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/development.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/development.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "開発", "description": "意図して進めるものも、意図しないまま育つものも、変わっていくものも含めた、起きていることの全体。", "url": "https://uminomae.github.io/project-design-theory/reader/development.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "ja",
+          "datePublished": "2026-12-23",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Draft",
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「開発とは」のページです。開発という一般の語の概念ページ（標準ライブラリ）。辞書の語義の多くは、人が主語に立ち、土地や資源や製品を意図して変えていく行為で、物事が開き始まる語義もある。古くは「かいほつ」とも読まれ、『正法眼蔵』には人が開き導かれる側に立つ用例がある。ミンツバーグとウォーターズ（1983）は、意図して実現した戦略・実現しなかった戦略・意図されないまま実現した戦略（創発的戦略）を分けた。プロジェクト・計画・創造は隣の語。このサイトの一旦の定義は、意図して進めるものも、意図しないまま育つものも、変わっていくものも開発に入れる読みで、いくつもある言い方の一つ。Love駆動開発での見方（事業開発は本当に意図し、コントロールされ、意識的に可能かという問い・広さの表・対処）は https://uminomae.github.io/project-design-theory/reader/ldd-development.html にある。分野ごとの言われ方・語が切り出されたわけ・創造の5段階・段階の受け取られ方は工事中。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <!-- 頭の注意書き：四行の決まりは docs/rules/writing.md §6-8（2026-12-04） -->
+                <b>この記事は AI（<!--MODEL-->）が調査し、執筆しています。</b>最終更新：<!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                <!--STATUS--><br>
+                <!--SOURCE--><br>
+                注記：分野ごとの言われ方・語が切り出されたわけ・創造の5段階・段階の受け取られ方は工事中です。
+            </div>
+            <header class="reader-hero">
+                <h1>開発とは</h1>
+                <p class="reader-subtitle">開発という語は、どう言われてきたか</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="ldd-development.html">Love駆動開発：開発をどう見るか</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

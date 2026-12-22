@@ -5,14 +5,14 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §13（flow レイアウト）＋ §14（トップと同じ Menu）
-  - Love駆動開発と呼びたいもの β を目次と部品に分ける設計（knowledge/research/love-driven-dev/PLAN-split-into-parts.md）で、開発という語の概念ページとして立てた（2026-12-23）。読み物の第七部の章を、概念ページの部品の順に組み直して移した。元のページの古いアンカーは src/reader-flow.js がここへ送る
+  - Love駆動開発と呼びたいもの β を目次と部品に分ける設計（knowledge/research/love-driven-dev/PLAN-split-into-parts.md）で、開発という一般の語を Love駆動開発の見方につなぐページ（アダプタ）として立てた（2026-12-23）。語の説明は reader/development.html。元のページの古いアンカーは src/reader-flow.js がここへ送る
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
   この文書は「Love駆動開発と呼びたいもの β」（https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html）から、章「開発とは、何を指すか」を、別のページに分けたものです。
-  開発という語の概念ページ。辞書の「開発」の語義の多くは、人が主語に立ち、土地や資源や製品を意図して変えていく行為。古くは「かいほつ」とも読まれ、人が開き導かれる側に立つ用例もある。pjdhiro の問いは、事業開発という作業は、本当に意図し、コントロールされ、意識的に可能か。研究に照らすと、意図（ミンツバーグとウォーターズの創発的戦略）・コントロール（ナイトのリスクと不確実性）・意識（ワイク、ウェグナー）の三つとも、言葉が思わせるほど確かではなさそう。構想・計画・実行の並びは、人が意識して関われるところを取り出して書いたもので、同じ時間に、並びに書かれていない過程も進む。そこでこのページは、意図して進めるものも、意図しないまま育つもの、変わっていくものも、開発に入れる（一旦の定義）。pjdhiro は、気づいていない私と私の周りの環境によって開発されていく現象と見て、主体は私だと添える。広さは、何を＝事業や製品に限らず、組織も人生や家族も自分そのものも／誰が＝一人でも集まりでも社会でも／いつ＝始まりも終わりも一つには決まらない／どこで＝職場にも家庭にも社会にも、自分の中でも／なぜ＝駆動源への問い／どのように＝意図した手順でも、無意識・暗黙・感情・不可抗力・不確実性への対処でも。開発・プロジェクト・創造は、一つの出来事に別々の側から触れた名前として読み、関係を一つに定めない。語が切り出された文脈・創造の5段階・段階の受け取られ方は工事中。
+  「開発」という一般の語を、Love駆動開発の見方につなぐページ（アダプタ）。語そのものの説明は概念ページ https://uminomae.github.io/project-design-theory/reader/development.html にある。何が開発に入るか・意図をどう見るか・人はどこに立つか、の三つの所で、辞書の「開発」と Love駆動開発を並べる。辞書の「開発」の語義の多くは、人が主語に立ち、土地や資源や製品を意図して変えていく行為。pjdhiro の問いは、事業開発という作業は、本当に意図し、コントロールされ、意識的に可能か。研究に照らすと、意図（ミンツバーグとウォーターズの創発的戦略）・コントロール（ナイトのリスクと不確実性）・意識（ワイク、ウェグナー）の三つとも、言葉が思わせるほど確かではなさそう。構想・計画・実行の並びは、人が意識して関われるところを取り出して書いたもので、同じ時間に、並びに書かれていない過程も進む。そこでこのページは、意図して進めるものも、意図しないまま育つもの、変わっていくものも、開発に入れる（一旦の定義）。pjdhiro は、気づいていない私と私の周りの環境によって開発されていく現象と見て、主体は私だと添える。広さは、何を＝事業や製品に限らず、組織も人生や家族も自分そのものも／誰が＝一人でも集まりでも社会でも／いつ＝始まりも終わりも一つには決まらない／どこで＝職場にも家庭にも社会にも、自分の中でも／なぜ＝駆動源への問い／どのように＝意図した手順でも、無意識・暗黙・感情・不可抗力・不確実性への対処でも。開発・プロジェクト・創造は、一つの出来事に別々の側から触れた名前として読み、関係を一つに定めない。
   章は初めから開いていますが、「詳しく」の畳みは閉じた details 要素の中にあります。出典はページの終わりの章にあります。前後の文脈は元のページで読むこと。
   pjdhiro 本人の言葉は「pjdhiro の見方／問い：」などで引用。
   ============================================================================
@@ -36,23 +36,25 @@
     <meta name="pd-knowledge-place" content="src">
     <meta name="pd-knowledge-authorship" content="pjdhiro-view">
     <meta name="pd-page-status" content="draft">
-    <meta name="pd-knowledge-type" content="std-lib">
-    <meta name="pd-dita-type" content="pdTerm">
-    <meta name="pd-dita-note" content="pjdhiro：Love駆動開発の読み物を目次と部品に分けるときに、開発という語を、辞書と研究での言われ方と、このサイトでの意味を並べて説明する概念ページとして立てた（四つのメタデータは pjdhiro が決めた。2026-12-20）">
+    <meta name="pd-knowledge-type" content="adapter">
+    <meta name="pd-dita-type" content="concept">
+    <meta name="pd-dita-note" content="読む：開発という語を、三つの所で並べた表と pjdhiro の見方で、Love駆動開発の切り口から読み替える説明。読み手が何かを行う形ではない">
+    <meta name="pd-adapts-hub" content="開発の見方">
+    <meta name="pd-adapts-members" content="reader/development.html | reader/ldd-concept.html">
     <meta name="robots" content="noindex">
-    <title>Love駆動開発：開発とは | プロジェクトデザイン</title>
+    <title>Love駆動開発：開発をどう見るか | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/ldd-development.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="description" content="開発とは、何を指すのでしょうか。意図して進めるものも、意図しないまま育つものも、変わっていくものも入ります。このページは、辞書と研究での言われ方、プロジェクトや創造との関係、一旦の定義と、誰が・何を・いつ・どこで・なぜ・どのようにの広さを見ます。「Love駆動開発と呼びたいもの β」から、開発の章を分けた概念ページ（工事中）。">
-    <meta property="og:title" content="Love駆動開発：開発とは">
-    <meta property="og:description" content="開発とは、何を指すのでしょうか。意図して進めるものも、意図しないまま育つものも、変わっていくものも入ります。このページは、辞書と研究での言われ方、プロジェクトや創造との関係、一旦の定義と、誰が・何を・いつ・どこで・なぜ・どのようにの広さを見ます。「Love駆動開発と呼びたいもの β」から、開発の章を分けた概念ページ（工事中）。">
+    <meta name="description" content="「開発」という一般の語を、Love駆動開発の見方につなぐページ（工事中）。事業開発という作業は、本当に意図し、コントロールされ、意識的に可能なのか。辞書の「開発」と並べ、意図・コントロール・意識を研究に照らし、pjdhiro の見方と、誰が・何を・いつ・どこで・なぜ・どのようにの広さの表を置く。">
+    <meta property="og:title" content="Love駆動開発：開発をどう見るか">
+    <meta property="og:description" content="「開発」という一般の語を、Love駆動開発の見方につなぐページ（工事中）。事業開発という作業は、本当に意図し、コントロールされ、意識的に可能なのか。辞書の「開発」と並べ、意図・コントロール・意識を研究に照らし、pjdhiro の見方と、誰が・何を・いつ・どこで・なぜ・どのようにの広さの表を置く。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/ldd-development.html">
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/love-driven-dev-dark.jpg">
     <meta property="og:site_name" content="Project Design - pjdhiro">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Love駆動開発：開発とは">
-    <meta name="twitter:description" content="開発とは、何を指すのでしょうか。意図して進めるものも、意図しないまま育つものも、変わっていくものも入ります。このページは、辞書と研究での言われ方、プロジェクトや創造との関係、一旦の定義と、誰が・何を・いつ・どこで・なぜ・どのようにの広さを見ます。「Love駆動開発と呼びたいもの β」から、開発の章を分けた概念ページ（工事中）。">
+    <meta name="twitter:title" content="Love駆動開発：開発をどう見るか">
+    <meta name="twitter:description" content="「開発」という一般の語を、Love駆動開発の見方につなぐページ（工事中）。事業開発という作業は、本当に意図し、コントロールされ、意識的に可能なのか。辞書の「開発」と並べ、意図・コントロール・意識を研究に照らし、pjdhiro の見方と、誰が・何を・いつ・どこで・なぜ・どのようにの広さの表を置く。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-23">
     <meta property="article:modified_time" content="<!--UPDATED-->">
@@ -71,21 +73,21 @@
           "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "プロジェクトデザイン", "item": "https://uminomae.github.io/project-design-theory/"},
             {"@type": "ListItem", "position": 2, "name": "Love駆動開発と呼びたいもの β", "item": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"},
-            {"@type": "ListItem", "position": 3, "name": "Love駆動開発：開発とは", "item": "https://uminomae.github.io/project-design-theory/reader/ldd-development.html"}
+            {"@type": "ListItem", "position": 3, "name": "Love駆動開発：開発をどう見るか", "item": "https://uminomae.github.io/project-design-theory/reader/ldd-development.html"}
           ]
         },
         {
           "@type": "Article",
-          "headline": "Love駆動開発：開発とは",
-          "description": "開発とは、何を指すのでしょうか。意図して進めるものも、意図しないまま育つものも、変わっていくものも入ります。このページは、辞書と研究での言われ方、プロジェクトや創造との関係、一旦の定義と、誰が・何を・いつ・どこで・なぜ・どのようにの広さを見ます。「Love駆動開発と呼びたいもの β」から、開発の章を分けた概念ページ（工事中）。",
-          "keywords": "開発, 開発とは, 事業開発, 意図, コントロール, 創発的戦略, 不確実性, 計画, Love駆動開発, プロジェクトデザイン論",
+          "headline": "Love駆動開発：開発をどう見るか",
+          "description": "「開発」という一般の語を、Love駆動開発の見方につなぐページ（工事中）。事業開発という作業は、本当に意図し、コントロールされ、意識的に可能なのか。辞書の「開発」と並べ、意図・コントロール・意識を研究に照らし、pjdhiro の見方と、誰が・何を・いつ・どこで・なぜ・どのようにの広さの表を置く。",
+          "keywords": "開発, 事業開発, 意図, コントロール, 創発的戦略, 不確実性, 計画, Love駆動開発, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/ldd-development.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/ldd-development.html",
-          "mainEntity": {"@type": "DefinedTerm", "name": "開発", "description": "意図して進めるものも、意図しないまま育つものも、変わっていくものも含めた、起きていることの全体。", "url": "https://uminomae.github.io/project-design-theory/reader/ldd-development.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-23",
           "dateModified": "<!--UPDATED-->",
           "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "開発"}, {"@type": "Thing", "name": "Love駆動開発"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "引用した見方の言葉"},
           "isPartOf": {"@type": "Article", "headline": "Love駆動開発と呼びたいもの β", "url": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"},
@@ -103,7 +105,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「Love駆動開発と呼びたいもの β」（https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html）から、章「開発とは、何を指すか」を、別のページに分けたものです。開発という語の概念ページ。辞書の「開発」の語義の多くは、人が主語に立ち、土地や資源や製品を意図して変えていく行為。古くは「かいほつ」とも読まれ、人が開き導かれる側に立つ用例もある。pjdhiro の問いは、事業開発という作業は、本当に意図し、コントロールされ、意識的に可能か。研究に照らすと、意図（ミンツバーグとウォーターズの創発的戦略）・コントロール（ナイトのリスクと不確実性）・意識（ワイク、ウェグナー）の三つとも、言葉が思わせるほど確かではなさそう。構想・計画・実行の並びは、人が意識して関われるところを取り出して書いたもので、同じ時間に、並びに書かれていない過程も進む。そこでこのページは、意図して進めるものも、意図しないまま育つもの、変わっていくものも、開発に入れる（一旦の定義）。pjdhiro は、気づいていない私と私の周りの環境によって開発されていく現象と見て、主体は私だと添える。広さは、何を＝事業や製品に限らず、組織も人生や家族も自分そのものも／誰が＝一人でも集まりでも社会でも／いつ＝始まりも終わりも一つには決まらない／どこで＝職場にも家庭にも社会にも、自分の中でも／なぜ＝駆動源への問い／どのように＝意図した手順でも、無意識・暗黙・感情・不可抗力・不確実性への対処でも。開発・プロジェクト・創造は、一つの出来事に別々の側から触れた名前として読み、関係を一つに定めない。語が切り出された文脈・創造の5段階・段階の受け取られ方は工事中。</p>
+        <p>これは「Love駆動開発と呼びたいもの β」（https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html）から、章「開発とは、何を指すか」を、別のページに分けたものです。「開発」という一般の語を、Love駆動開発の見方につなぐページ（アダプタ）。語そのものの説明は概念ページ https://uminomae.github.io/project-design-theory/reader/development.html にある。何が開発に入るか・意図をどう見るか・人はどこに立つか、の三つの所で、辞書の「開発」と Love駆動開発を並べる。辞書の「開発」の語義の多くは、人が主語に立ち、土地や資源や製品を意図して変えていく行為。pjdhiro の問いは、事業開発という作業は、本当に意図し、コントロールされ、意識的に可能か。研究に照らすと、意図（ミンツバーグとウォーターズの創発的戦略）・コントロール（ナイトのリスクと不確実性）・意識（ワイク、ウェグナー）の三つとも、言葉が思わせるほど確かではなさそう。構想・計画・実行の並びは、人が意識して関われるところを取り出して書いたもので、同じ時間に、並びに書かれていない過程も進む。そこでこのページは、意図して進めるものも、意図しないまま育つもの、変わっていくものも、開発に入れる（一旦の定義）。pjdhiro は、気づいていない私と私の周りの環境によって開発されていく現象と見て、主体は私だと添える。広さは、何を＝事業や製品に限らず、組織も人生や家族も自分そのものも／誰が＝一人でも集まりでも社会でも／いつ＝始まりも終わりも一つには決まらない／どこで＝職場にも家庭にも社会にも、自分の中でも／なぜ＝駆動源への問い／どのように＝意図した手順でも、無意識・暗黙・感情・不可抗力・不確実性への対処でも。開発・プロジェクト・創造は、一つの出来事に別々の側から触れた名前として読み、関係を一つに定めない。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -114,10 +116,10 @@
                 <!--LAST-REVIEW--><br>
                 <!--STATUS--><br>
                 <!--SOURCE--><br>
-                注記：読み物「Love駆動開発と呼びたいもの β」から、開発の章を移して組み直したページです。語が切り出された文脈・創造の5段階・段階の受け取られ方は工事中です。
+                注記：読み物「Love駆動開発と呼びたいもの β」から、開発の章を移して組み直したページです。
             </div>
             <header class="reader-hero">
-                <h1>Love駆動開発：開発とは</h1>
+                <h1>Love駆動開発：開発をどう見るか</h1>
                 <p class="reader-subtitle">意図して進めるものも、意図しないまま育つものも</p>
             </header>
             <article class="reader-article prose-block">

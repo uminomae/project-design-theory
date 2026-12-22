@@ -1064,12 +1064,12 @@ C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200。進�
 
 この読み物でいう開発には、意図して進めるものも、意図しないまま育つものも、変わっていくものも入ります。一人でも、人の集まりでも、社会でも起き、始まりも終わりも、一つには決まりません。
 
-この章の本文は、別のページに分けました。
+この章の本文は、別のページに分けました。開発という語が、辞書や研究でどう言われてきたかは、概念ページ「[開発とは](development.html)」にあります。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ldd-development.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：開発とは</span><span class="reader-linkcard__sub">辞書と研究での言われ方、プロジェクトや創造との関係、一旦の定義と、その広さの表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-development.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：開発をどう見るか</span><span class="reader-linkcard__sub">事業開発は、本当に意図し、コントロールされ、意識的に可能なのか。pjdhiro の見方と、開発の広さの表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-development.html</span></span>
 </a>
 </div>
 
@@ -1394,7 +1394,8 @@ Love駆動開発は、手順の形をとりません。pjdhiro は、Love駆動�
 |---|---|
 | プロジェクトや人を動かしている駆動源と、その見方 | このページ |
 | Love駆動開発という語の来歴・切り出されたわけ・やり方の名前なのか・一旦の定義・確かめて直す行程と自己刷新（第一部・第七部・第八部の章を分けて、概念ページに組み直したもの） | [Love駆動開発の定義](ldd-concept.html) |
-| 開発という語の言われ方・一旦の定義・広さ（第七部の章を分けて、概念ページに組み直したもの） | [開発とは](ldd-development.html) |
+| Love駆動開発の見る開発と、その広さ（第七部の章を分けたもの） | [開発をどう見るか](ldd-development.html) |
+| 開発という語が、辞書や研究でどう言われてきたか（第七部の章を分けて、概念ページに組み直したもの） | [開発とは](development.html) |
 | 人の心の、いまの状態 | [心の現状分析手法](psyche-asis.html) |
 | 壊れやすい所から、自己や組織の全体を知る | [脆弱性から、全体を知る](via-vulnerability.html) |
 | 見る側の心を整える技 | [止観とは](shikan.html) |

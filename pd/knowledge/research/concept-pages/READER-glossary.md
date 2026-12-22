@@ -86,5 +86,5 @@
 - **[価値](value.html)**：一旦の定義は、章「[価値を、一旦どう定義するか](value.html#価値を一旦どう定義するか)」にあります。
 - **[受容](acceptance.html)**：一旦の定義は、章「[受容を、一旦どう定義するか](acceptance.html#受容を一旦どう定義するか)」にあります。
 - **[解釈](interpretation.html)**：一旦の定義は、章「[解釈を、一旦どう定義するか](interpretation.html#解釈を一旦どう定義するか)」にあります。
-- **[開発](ldd-development.html)**：一旦の定義は、章「[開発を、一旦どう定義するか](ldd-development.html#開発を一旦どう定義するか)」にあります。
+- **[開発](development.html)**：一旦の定義は、章「[開発を、一旦どう定義するか](development.html#開発を一旦どう定義するか)」にあります。
 - **[慈悲](compassion.html)**：一旦の定義は、章「[慈悲を、一旦どう定義するか](compassion.html#慈悲を一旦どう定義するか)」にあります。
