@@ -278,4 +278,4 @@
 | 4 DITA | 882fa2e5c | 印 `individual`（一般の語「文書の仕組み」を、DITA が属す種類として描く）・設計書 §8.5 の一行の数・DITA の正本・図・図の説明（図に無い制約の注の句も外した） | しっくりくる（pjdhiro・2026-12-20） |
 | 5 C4 モデル | d02506d1c | 印 `individual`（一般の語「設計の図の描き方」を、C4 モデルが属す種類として描く）・設計書 §8.5 の一行の数・C4 モデルの正本・図・図の説明（図に無い制約の注の句も外した） | しっくりくる（pjdhiro・2026-12-20） |
 | 6 脆弱性を見つめる問い | 660e37576 | 行う人の欄と印 `on`（P8・T8。uml_practice_marks.py・uml_class_marks.py の欄の数・uml_form_marks.py・uml_model.py・check-uml-marks.py）・設計書 §8.6 の一行・やり方の正本・図・図の説明 | しっくりくる（pjdhiro・2026-12-23） |
-| 7 創造の現状分析フレームワーク（やり方） | この行を足した commit | 動きの印 `flow`・`out`（R14。uml_practice_marks.py・uml_class_marks.py の欄の数・uml_form_marks.py・uml_model.py・check-uml-marks.py）・設計書 §8.6 の一行・やり方の正本・図・図の説明 | 判定待ち |
+| 7 創造の現状分析フレームワーク（やり方） | 0e7530dc4 | 動きの印 `flow`・`out`（R14。uml_practice_marks.py・uml_class_marks.py の欄の数・uml_form_marks.py・uml_model.py・check-uml-marks.py）・設計書 §8.6 の一行・やり方の正本・図・図の説明 | 一旦この形で進む。直す所はあとで出る見込み（pjdhiro・2026-12-23） |
