@@ -315,7 +315,7 @@ def scope_notes(classes, marked):
     if noface:
         out.append(f"§8.5：サイトの二つの «interface» を実現する部品の印が無い class のページ {len(noface)} 枚：{short(noface)}")
     # 理由の分け方は、全ページの印を集めたモデル（pd/scripts/uml_model.py）と同じものを引く（2026-12-23）
-    for k, ja in (("assoc", "関連"), ("distinct", "«区別»")):
+    for k, ja in (("part", "部分"), ("assoc", "関連"), ("distinct", "«区別»")):
         off = [e for e in uml_model.collect()["edges"] if e["kind"] == k and e.get("why")]
         if off:
             why = "・".join(f"{w} {n}" for w in uml_model.WHY if (n := sum(e["why"] == w for e in off)))

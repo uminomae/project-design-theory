@@ -46,6 +46,7 @@ NEAR = re.compile(r"<!--\s*uml\s*[:：]\s*[^\s>]*", re.I)
 STRICT_HEAD = re.compile(r"<!--UML:[a-z]+ ")
 # 種類ごとの、| で区切る欄の数の最小と最大（設計書 §8.5 の印の一覧。scripts/check-uml-marks.py もここを引く）
 FIELDS = {"class": (1, 1), "general": (1, 2), "individual": (1, 2), "attr": (2, 3), "assoc": (1, 2), "distinct": (1, 2),
+          "part": (1, 2),  # 全体と部分（試し 8・§8.5）
           "constraint": (1, 1), "genset": (2, 3), "instance": (2, 3),
           "operations": (1, 2), "on": (1, 2),  # やり方のページの印（§8.6。二つ目の欄と on は試し 6）
           "flow": (1, 1), "out": (1, 3),  # やり方のページの動き（試し 7）
@@ -79,7 +80,7 @@ def check_near(md):
 
 def parse(md):
     check_near(md)
-    m = {"class": None, "general": [], "individual": [], "attr": [], "assoc": [], "distinct": [], "constraint": [], "genset": [], "instance": []}
+    m = {"class": None, "general": [], "individual": [], "attr": [], "part": [], "assoc": [], "distinct": [], "constraint": [], "genset": [], "instance": []}
     for kind, body in MARK.findall(md):
         if kind not in m:
             raise ValueError(f"<!--UML:{kind} …--> は知らない印")
@@ -282,7 +283,7 @@ def links(md, page):
     for i, ln in enumerate(lines):
         for kind, body in MARK.findall(ln):
             parts = [x.strip() for x in body.split("|")]
-            if kind in ("general", "assoc", "distinct"):
+            if kind in ("general", "part", "assoc", "distinct"):
                 u = idx.get(parts[0])
                 if u and here and u != here:
                     out["page"][parts[0]] = rel_url(here, u)
@@ -432,7 +433,7 @@ def draw(m, L=None):
         rows_txt.append(wrap_text(f"{a} = {v}" if ind else f"{a}：{v}", 19, cw - 32 - kw, cw - 32))
     row_h = [ap + LH * (len(t) - 1) for t in rows_txt]
     ch = 78 + (sum(row_h) if attrs else ap)
-    nleft = len(m["assoc"]) + len(m["distinct"])
+    nleft = len(m["part"]) + len(m["assoc"]) + len(m["distinct"])
     if nleft > 5:  # 左の列が長いときは、クラスの箱を列の中ほどへ下げて、線を広げる
         top = max(top, 40 + nleft * 60 / 2 - ch / 2)
     out.append(box(cx - cw / 2, top, cw, ch, fill="#eef0f7", stroke=NAVY, sw=3))
@@ -484,9 +485,20 @@ def draw(m, L=None):
     ly = 40
     if ind and (m["assoc"] or m["distinct"]):
         out.append(text(20, 26, "網の層：語と概念のつながり", 15, anchor="start", fill=MID))
-    left = [(n, v, "assoc") for n, v in m["assoc"]] + [(n, v, "distinct") for n, v in m["distinct"]]
+    if m["part"] and not ind:
+        out.append(text(20, 26, f"{m['class']}の部分", 15, anchor="start", fill=MID))
+    left = [(n, v, "part") for n, v in m["part"]] + [(n, v, "assoc") for n, v in m["assoc"]] + [(n, v, "distinct") for n, v in m["distinct"]]
     tight = len(left) > 5  # 多いときは箱を詰める
     bh, step = (50, 60) if tight else (66, 92)
+    if m["part"]:
+        # 全体と部分（集約）：部分の線を一本の背骨にまとめ、全体の側に白抜きのひし形を一つ置く（試し 8・2026-12-23）
+        mids = [ly + bh / 2 + step * i for i in range(len(m["part"]))]
+        edge = cx - cw / 2
+        sx, py = 270 + max(6, (edge - 24 - 270) / 2), min(max(sum(mids) / len(mids), cls_top + 14), cls_bot - 14)
+        out += [f'<polyline points="270,{my} {sx},{my}" fill="none" stroke="{NAVY}" stroke-width="2"/>' for my in mids]
+        out.append(f'<polyline points="{sx},{min(mids + [py])} {sx},{max(mids + [py])}" fill="none" stroke="{NAVY}" stroke-width="2"/>'
+                   f'<polyline points="{sx},{py} {edge - 24},{py}" fill="none" stroke="{NAVY}" stroke-width="2"/>'
+                   f'<path d="M{edge},{py} L{edge - 12},{py - 8} L{edge - 24},{py} L{edge - 12},{py + 8} Z" fill="#ffffff" stroke="{NAVY}" stroke-width="2"/>')
     for n, v, k in left:
         sub = ("«区別» " if k == "distinct" else "") + v
         nh = L["page"].get(n)
@@ -509,7 +521,7 @@ def draw(m, L=None):
         ey = min(max(ly + bh / 2, cls_top + 14), cls_bot - 14)
         if k == "assoc":
             out.append(line([(270, ly + bh / 2), (cx - cw / 2, ey)]))
-        else:
+        elif k == "distinct":
             out.append(line([(cx - cw / 2, ey), (270, ly + bh / 2)], marker="open", dash="8 6"))
         ly += step
 

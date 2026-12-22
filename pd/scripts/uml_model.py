@@ -5,7 +5,7 @@
 そのまま使い回し、ページをまたいで重ねるだけで、印の読み方を新しく決めない。
 
 集めるもの：
-- 概念ページ（§8.5）：class・general・attr・assoc・distinct・constraint・genset・instance と、二つの «interface» の実現（CP の印）
+- 概念ページ（§8.5）：class・general・attr・part・assoc・distinct・constraint・genset・instance と、二つの «interface» の実現（CP の印）
 - やり方のページ（§8.6）：operations の持ち主のクラス・操作・«use» と関連の行き先のページ
 - アダプタ・テストコード・記録（§8.7）：interface（約束・操作・満たす見方）・tests（約束・制約・条件・場合）・instances（型・姿）
 - 公開の HTML の head（pd/pages.json）：ナレッジタイプ・アダプタの束ねる約束とつなぐもの
@@ -97,6 +97,7 @@ def collect():
                     "general": [{"to": a, "label": b} for a, b in c["general"]],
                     "individual": [{"to": a, "label": b} for a, b in c["individual"]],
                     "attr": [{"name": a, "body": b, "stereo": t} for a, b, t in c["attr"]],
+                    "part": [{"to": a, "label": b} for a, b in c["part"]],
                     "assoc": [{"to": a, "label": b} for a, b in c["assoc"]],
                     "distinct": [{"to": a, "label": b} for a, b in c["distinct"]],
                     "constraint": c["constraint"],
@@ -152,6 +153,8 @@ def collect():
         if c:
             for g in c["general"]:
                 add("general", c["name"], g["to"], g["label"], r["slug"])
+            for a in c["part"]:
+                add("part", c["name"], a["to"], a["label"], r["slug"])
             for a in c["assoc"]:
                 add("assoc", c["name"], a["to"], a["label"], r["slug"])
             for d in c["distinct"]:
@@ -197,12 +200,12 @@ def collect():
         if tt:
             titles.setdefault(tt, sp.get("path"))
     for e in edges:
-        if e["kind"] in ("general", "assoc", "distinct") and not e["resolved"] and e["to"] in titles:
+        if e["kind"] in ("general", "part", "assoc", "distinct") and not e["resolved"] and e["to"] in titles:
             e["toPagePath"] = titles[e["to"]]
     class_at = {f"pd/reader/{v['slug']}.html": k for k, v in classes.items()}
     kinds = {sp["path"]: sp.get("knowledgeType") for sp in site}
     mds = {r["slug"]: (REPO / r["md"]).read_text(encoding="utf-8") for r in pages}
-    off = [e for e in edges if e["kind"] in ("assoc", "distinct") and not e["resolved"]]
+    off = [e for e in edges if e["kind"] in ("part", "assoc", "distinct") and not e["resolved"]]
     found = {}  # 同じ名は、どれか一枚でページが分かれば、ほかの枚でもそのページと読む
     for e in off:
         path = e.get("toPagePath") or linked_page(mds[e["page"]], e["to"])
@@ -220,7 +223,7 @@ def collect():
             e["why"], e["toKind"] = WHY[1], kinds[path]
     unresolved = {}
     for e in edges:
-        if e["kind"] in ("general", "assoc", "distinct") and not e["resolved"]:
+        if e["kind"] in ("general", "part", "assoc", "distinct") and not e["resolved"]:
             unresolved.setdefault(e["to"], []).append(f'{e["kind"]}:{e["from"]}')
     model = {
         "_about": "全ページの UML の印を一つに集めたモデル。pd/scripts/uml_model.py が正本 md の印から作る。手で直さない。"
@@ -229,7 +232,7 @@ def collect():
                   "why は、関連と区別の行き先がクラスに合わない理由（WHY の三つ）。",
         "counts": {"pages": len(pages), "classes": len(classes),
                    "byForm": {f: sum(f in r["form"] for r in pages) for f in ("class", "operations", "interface", "tests", "instances")},
-                   "why": {k: {w: sum(e["kind"] == k and e.get("why") == w for e in edges) for w in WHY} for k in ("assoc", "distinct")},
+                   "why": {k: {w: sum(e["kind"] == k and e.get("why") == w for e in edges) for w in WHY} for k in ("part", "assoc", "distinct")},
                    "byEdge": {k: sum(e["kind"] == k for e in edges) for k in sorted({e["kind"] for e in edges})}},
         "classes": classes,
         "pages": pages,

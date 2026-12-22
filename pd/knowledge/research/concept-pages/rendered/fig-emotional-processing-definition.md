@@ -5,7 +5,8 @@
 - クラス：「感情処理」
 - 何の一種か（汎化）：「情報処理」
 - 性質（属性）：「入力の前」「入力」「処理」「出力」「処理しきれないもの」
-- つながり（関連）：「止観」「情動伝染」「メタ認知」「自他境界」「価値」「受容」「解釈」「慈悲」「心の現状分析手法」「Love駆動開発」「心理的安全性」
+- 部分（集約。部分は、それだけでも成り立つ）：「止観」「情動伝染」「メタ認知」「自他境界」「価値」「受容」「解釈」「慈悲」
+- つながり（関連）：「心の現状分析手法」「Love駆動開発」「心理的安全性」
 - 区別するもの：「研究での感情処理」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
@@ -16,7 +17,7 @@
 <p class="fig-title"><b>感情処理のクラス図</b> <a class="info-i" href="#fig-emotional-processing-definition-props" aria-label="感情処理のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-emotional-processing-definition" data-zoom data-zoom-title="感情処理のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 810" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="感情処理のクラス図。感情処理は、信号を処理する広い意味での情報処理の一部。性質は五つ：入力の前は瞑想で心を 0 にそろえる、入力は情動伝染、処理は感情メタ認知・心理的境界・価値・受容、出力は解釈・慈悲、処理しきれないものは溜まり、漏れる。心の現状分析手法（処理の実装例）・Love駆動開発・心理的安全性につながり、研究での感情処理（流れの一部を指す）とは区別する。創造の5段階と段階の受け取られ方の二つの切り口を実現し、どちらも工事中。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 810" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="感情処理のクラス図。感情処理は、信号を処理する広い意味での情報処理の一種。左に、感情処理の部分として八つの段を置き、一本にまとめて白抜きのひし形で感情処理に結ぶ。止観（瞑想の段）・情動伝染（入力の段）・メタ認知（感情メタ認知の段）・自他境界（心理的境界の段）・価値と受容（処理の段）・解釈と慈悲（出力の段）。性質は五つ：入力の前は瞑想で心を 0 にそろえる、入力は情動伝染、処理は感情メタ認知・心理的境界・価値・受容、出力は解釈・慈悲、処理しきれないものは溜まり、漏れる。心の現状分析手法（処理の実装例）・Love駆動開発・心理的安全性につながり、研究での感情処理（流れの一部を指す）とは区別する。創造の5段階と段階の受け取られ方の二つの切り口を実現し、どちらも工事中。">
 <rect width="1200" height="810" fill="#ffffff"/>
 <a class="uml-link" href="information-processing.html" aria-label="情報処理のページへ"><title>情報処理のページへ</title>
 <rect x="470" y="30" width="260" height="60" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -53,62 +54,64 @@
 </a>
 <polyline points="600,221.0 600.0,106.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="616" y="148" font-size="16" text-anchor="start" fill="#334155">信号を処理する広い意味での</text>
+<text x="20" y="26" font-size="15" text-anchor="start" fill="#334155">感情処理の部分</text>
+<polyline points="270,65.0 314.25,65.0" fill="none" stroke="#2e3a6e" stroke-width="2"/>
+<polyline points="270,125.0 314.25,125.0" fill="none" stroke="#2e3a6e" stroke-width="2"/>
+<polyline points="270,185.0 314.25,185.0" fill="none" stroke="#2e3a6e" stroke-width="2"/>
+<polyline points="270,245.0 314.25,245.0" fill="none" stroke="#2e3a6e" stroke-width="2"/>
+<polyline points="270,305.0 314.25,305.0" fill="none" stroke="#2e3a6e" stroke-width="2"/>
+<polyline points="270,365.0 314.25,365.0" fill="none" stroke="#2e3a6e" stroke-width="2"/>
+<polyline points="270,425.0 314.25,425.0" fill="none" stroke="#2e3a6e" stroke-width="2"/>
+<polyline points="270,485.0 314.25,485.0" fill="none" stroke="#2e3a6e" stroke-width="2"/>
+<polyline points="314.25,65.0 314.25,485.0" fill="none" stroke="#2e3a6e" stroke-width="2"/><polyline points="314.25,275.0 358.5,275.0" fill="none" stroke="#2e3a6e" stroke-width="2"/><path d="M382.5,275.0 L370.5,267.0 L358.5,275.0 L370.5,283.0 Z" fill="#ffffff" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="shikan.html" aria-label="止観のページへ"><title>止観のページへ</title>
 <rect x="20" y="40" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="62" font-size="18" text-anchor="middle" fill="#0f172a">止観</text>
 <text x="145" y="82" font-size="14" text-anchor="middle" fill="#334155">瞑想の段</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,65.0 382.5,235.0" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="emotional-contagion.html" aria-label="情動伝染のページへ"><title>情動伝染のページへ</title>
 <rect x="20" y="100" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="122" font-size="18" text-anchor="middle" fill="#0f172a">情動伝染</text>
 <text x="145" y="142" font-size="14" text-anchor="middle" fill="#334155">入力の段</text>
 <path transform="translate(250 104) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,125.0 382.5,235.0" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="metacognition.html" aria-label="メタ認知のページへ"><title>メタ認知のページへ</title>
 <rect x="20" y="160" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="182" font-size="18" text-anchor="middle" fill="#0f172a">メタ認知</text>
 <text x="145" y="202" font-size="14" text-anchor="middle" fill="#334155">感情メタ認知の段</text>
 <path transform="translate(250 164) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,185.0 382.5,235.0" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="self-other-boundary.html" aria-label="自他境界のページへ"><title>自他境界のページへ</title>
 <rect x="20" y="220" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="242" font-size="18" text-anchor="middle" fill="#0f172a">自他境界</text>
 <text x="145" y="262" font-size="14" text-anchor="middle" fill="#334155">心理的境界の段</text>
 <path transform="translate(250 224) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,245.0 382.5,245.0" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="value.html" aria-label="価値のページへ"><title>価値のページへ</title>
 <rect x="20" y="280" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="302" font-size="18" text-anchor="middle" fill="#0f172a">価値</text>
 <text x="145" y="322" font-size="14" text-anchor="middle" fill="#334155">処理の段</text>
 <path transform="translate(250 284) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,305.0 382.5,305.0" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="acceptance.html" aria-label="受容のページへ"><title>受容のページへ</title>
 <rect x="20" y="340" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="362" font-size="18" text-anchor="middle" fill="#0f172a">受容</text>
 <text x="145" y="382" font-size="14" text-anchor="middle" fill="#334155">処理の段</text>
 <path transform="translate(250 344) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,365.0 382.5,365.0" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="interpretation.html" aria-label="解釈のページへ"><title>解釈のページへ</title>
 <rect x="20" y="400" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="422" font-size="18" text-anchor="middle" fill="#0f172a">解釈</text>
 <text x="145" y="442" font-size="14" text-anchor="middle" fill="#334155">出力の段</text>
 <path transform="translate(250 404) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,425.0 382.5,425.0" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="compassion.html" aria-label="慈悲のページへ"><title>慈悲のページへ</title>
 <rect x="20" y="460" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="482" font-size="18" text-anchor="middle" fill="#0f172a">慈悲</text>
 <text x="145" y="502" font-size="14" text-anchor="middle" fill="#334155">出力の段</text>
 <path transform="translate(250 464) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,485.0 382.5,485.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="520" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="542" font-size="18" text-anchor="middle" fill="#0f172a">心の現状分析手法</text>
 <text x="145" y="562" font-size="14" text-anchor="middle" fill="#334155">処理の実装例</text>

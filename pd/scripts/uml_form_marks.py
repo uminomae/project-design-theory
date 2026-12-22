@@ -464,6 +464,8 @@ def props(md, ktype=None):
             out.append("二つの層（試し）：真ん中の箱は一つの物（実例）。つながり・区別・読みの並びは、語と概念の網の層で、下位クラスではない")
         if c["attr"]:
             out.append("性質（属性）：" + _q(a[0] for a in c["attr"]))
+        if c["part"]:
+            out.append("部分（集約。部分は、それだけでも成り立つ）：" + _q(a[0] for a in c["part"]))
         if c["assoc"]:
             out.append("つながり（関連）：" + _q(a[0] for a in c["assoc"]))
         if c["distinct"]:
