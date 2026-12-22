@@ -780,6 +780,27 @@
       "zoom_title": "エフェクチュエーションのクラス図"
     },
     {
+      "id": "julia-set-definition",
+      "page": "julia-set",
+      "anchor": "READER-julia-set.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "ジュリア集合を一つのクラスとして、何の集まりか・z² + c のとき・一歩の形・ひとつながりか粉かを決めるもの・つながり・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-julia-set.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-julia-set-definition.svg",
+      "alt": "中央に「ジュリア集合」の Class（何の集まりか・z² + c のとき・一歩の形・ひとつながりか粉かを決めるもの）があります。創造の現状分析フレームワーク・起業家の漸化式とのつながりの線と、読み違えを止める制約の注があります。",
+      "caption": "ジュリア集合を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-22",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "ジュリア集合のクラス図"
+    },
+    {
       "id": "quantum-field-theory-definition",
       "page": "quantum-field-theory",
       "anchor": "READER-quantum-field-theory.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",

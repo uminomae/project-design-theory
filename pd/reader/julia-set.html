@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/julia-set.html を直接編集しないでください。
+  正本:   knowledge/research/julia-set/READER-julia-set.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「ジュリア集合とは」のページです（工事中）。ジュリア集合（Julia set）を定義する概念ページ。式をくり返したとき、まわりのふるまいが荒れる点の集まりで、z² + c では、くり返しても遠くへ行かない点の集まりの縁になる。一歩は二つの点を一つへ送る二対一の折り返しで、同じ折り返しを持つ別の式（ニュートン法など）にも、少しゆがんだ同じ形が現れることを、Milnor の講義録と Douady–Hubbard（1985）・McMullen（2000）を原典に解説する。
+  引いた外の出典は Milnor の講義録（arXiv math/9201272）・Douady と Hubbard（1985）・McMullen（2000）で、Claude が本文を確かめた。3Blue1Brown の動画へリンクするが、動画の中身は本文の出所にしていない。定義の文は Claude の案。創造の5段階への当てはめは Claude の仮。起業家や Love への当てはめはこのページでは書かず、読み物「起業家の漸化式と、ジュリア集合」に置く。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="ext-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
+    <title>ジュリア集合とは | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/julia-set.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="ジュリア集合（Julia set）を定義する概念ページ。式をくり返したとき、まわりのふるまいが荒れる点の集まりで、z² + c では、くり返しても遠くへ行かない点の集まりの縁になる。一歩は二つの点を一つへ送る二対一の折り返しで、同じ折り返しを持つ別の式（ニュートン法など）にも、少しゆがんだ同じ形が現れることを、Milnor の講義録と Douady–Hubbard（1985）・McMullen（2000）を原典に解説する。">
+    <meta property="og:title" content="ジュリア集合とは">
+    <meta property="og:description" content="ジュリア集合（Julia set）を定義する概念ページ。式をくり返したとき、まわりのふるまいが荒れる点の集まりで、z² + c では、くり返しても遠くへ行かない点の集まりの縁になる。一歩は二つの点を一つへ送る二対一の折り返しで、同じ折り返しを持つ別の式（ニュートン法など）にも、少しゆがんだ同じ形が現れることを、Milnor の講義録と Douady–Hubbard（1985）・McMullen（2000）を原典に解説する。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/julia-set.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="ジュリア集合とは">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-22">
+    <meta property="article:modified_time" content="2026-12-22">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "ジュリア集合とは",
+          "description": "ジュリア集合（Julia set）を定義する概念ページ。式をくり返したとき、まわりのふるまいが荒れる点の集まりで、z² + c では、くり返しても遠くへ行かない点の集まりの縁になる。一歩は二つの点を一つへ送る二対一の折り返しで、同じ折り返しを持つ別の式（ニュートン法など）にも、少しゆがんだ同じ形が現れることを、Milnor の講義録と Douady–Hubbard（1985）・McMullen（2000）を原典に解説する。",
+          "keywords": "ジュリア集合, Julia set, マンデルブロ集合, 充填ジュリア集合, 臨界点, 二対一, ニュートン法, polynomial-like, 概念ページ, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/julia-set.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/julia-set.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "ジュリア集合", "url": "https://uminomae.github.io/project-design-theory/reader/julia-set.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "ja",
+          "datePublished": "2026-12-22",
+          "dateModified": "2026-12-22",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "ジュリア集合"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「ジュリア集合とは」のページです（工事中）。ジュリア集合（Julia set）を定義する概念ページ。式をくり返したとき、まわりのふるまいが荒れる点の集まりで、z² + c では、くり返しても遠くへ行かない点の集まりの縁になる。一歩は二つの点を一つへ送る二対一の折り返しで、同じ折り返しを持つ別の式（ニュートン法など）にも、少しゆがんだ同じ形が現れることを、Milnor の講義録と Douady–Hubbard（1985）・McMullen（2000）を原典に解説する。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2026-12-22<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/julia-set/READER-julia-set.md">GitHub の原稿</a><br>
+                注記：まだ中途半端なページです。定義の文は仮です。段階の受け取られ方は工事中です。
+            </div>
+            <header class="reader-hero">
+                <h1>ジュリア集合とは <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">同じ二対一の折り返しから、似た形が現れる</p>
+            </header>
+            <article class="reader-article prose-block">
+<!-- 工事中（2026-12-22）。reader/julia-set.html に組み立てる（noindex）。種類は外部ライブラリの概念ページ（pdTerm）。原典は Milnor の講義録（arXiv math/9201272 v1）・Douady と Hubbard（1985）・McMullen（2000）。本文の一文ごとに、原典の頁・定理の番号で出所を確かめた。切り口は「二対一の折り返しが同じなら、同じ形が現れる」。起業家や Love への当てはめは、このページでは書かない（読み物 julia-potential に置く）。 -->
+
+<div class="reader-lead glow-card" id="js-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、Claude が Milnor の講義録と、Douady と Hubbard・McMullen の論文を原典で読み、ジュリア集合とは何かと、その形がなぜ別の式にも現れるのかを解説しています。</p>
+<p>問い：ジュリア集合の形は、何が決めているのでしょうか。</p>
+<p>今のところの答え：式 <code>z → z² + c</code> の一歩は、二つの点を一つの点へ送る、二対一の折り返しです。くり返した計算がどこかで同じように二対一に折り返すと、別の式でも、少しゆがんだ同じ形が現れます。</p>
+<p>骨格：一旦の定義を先に置き、これまでの言われ方と名前、この語が要ったわけを見て、二対一の折り返しと別の式に現れる形を細かな事柄で確かめ、創造の5段階とこのサイトの中での使われ方へと進みます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">注意</span>このページは、数学の教科書と論文の説明を、式を少なくして短く紹介するものです。原典の英文の訳は Claude の訳です。</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>ジュリア集合の形は、何が決めているのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>ジュリア集合は、式をくり返したときに、まわりのふるまいが荒れる点の集まりです（Milnor の講義録、p.3-1）。式が <code>z → z² + c</code> のときは、くり返しても遠くへ行かない点の集まりの縁です（p.17-1）。</p>
+<p>この式の一歩は、ほとんどの点で、二つの点を一つの点へ送ります。二つが一つに重なる点（臨界点）の行方で、形がひとつながりになるか、粉に分かれるかが決まります（p.17-2）。式を何回かくり返した計算が、どこかで同じように二対一に折り返すと、その所の動き方は <code>z² + c</code> と同じになります。そこには、少しゆがんだ同じ形が現れます（Douady と Hubbard、1985）。</p>
+</div>
+
+<details id="fig-julia-set-definition-props" data-peek hidden><summary>ジュリア集合のクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：外部ライブラリ（ext-lib）</li>
+<li>クラス：「ジュリア集合」</li>
+<li>性質（属性）：「何の集まりか」「z² + c のとき」「一歩の形」「ひとつながりか粉かを決めるもの」</li>
+<li>つながり（関連）：「創造の現状分析フレームワーク」「起業家の漸化式」</li>
+<li>制約：「同じ形を、合同な写しと読まない（少しゆがんだ写し）」「どんな式にも現れる、と読まない（分数の式の族で、ふるまいが急に変わる所がある場合）」「別の式に現れる理由を、大きさを変えた自己相似と読まない」「数学の外の話に重ねるたとえを、数学の主張と読まない」</li>
+<li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>ジュリア集合のクラス図</b> <a class="info-i" href="#fig-julia-set-definition-props" aria-label="ジュリア集合のクラス図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-julia-set-definition" data-zoom data-zoom-title="ジュリア集合のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 664" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「ジュリア集合」の Class（何の集まりか・z² + c のとき・一歩の形・ひとつながりか粉かを決めるもの）があります。創造の現状分析フレームワーク・起業家の漸化式とのつながりの線と、読み違えを止める制約の注があります。">
+<rect width="1200" height="664" fill="#ffffff"/>
+<rect x="300.0" y="110" width="600" height="302" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">ジュリア集合</text>
+<rect x="300.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="375.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="375.0,70 375.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M367.0,94.0 L375.0,110 L383.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="385.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="300.0" y1="178" x2="900.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#ジュリア集合を一旦どう定義するか" aria-label="性質「何の集まりか」の章へ"><title>性質「何の集まりか」の章へ</title>
+<rect class="uml-link__hit" x="306.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="318.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">何の集まりか：くり返したとき、まわりのふるまいが荒れる点</text>
+<text x="886.0" y="219" font-size="14" text-anchor="end" fill="#334155">«教科書の事実»</text>
+</a>
+<a class="uml-link" href="#ジュリア集合を一旦どう定義するか" aria-label="性質「z² + c のとき」の章へ"><title>性質「z² + c のとき」の章へ</title>
+<rect class="uml-link__hit" x="306.0" y="241" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="318.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">z² + c のとき：くり返しても遠くへ行かない点の集まりの縁</text>
+<text x="886.0" y="275" font-size="14" text-anchor="end" fill="#334155">«教科書の事実»</text>
+</a>
+<a class="uml-link" href="#ジュリア集合を一旦どう定義するか" aria-label="性質「一歩の形」の章へ"><title>性質「一歩の形」の章へ</title>
+<rect class="uml-link__hit" x="306.0" y="297" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="318.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">一歩の形：二つの点を一つへ送る、二対一の折り返し</text>
+<text x="886.0" y="331" font-size="14" text-anchor="end" fill="#334155">«教科書の事実»</text>
+</a>
+<a class="uml-link" href="#ジュリア集合の陰に隠れる細かな事柄" aria-label="性質「ひとつながりか粉かを決めるもの」の章へ"><title>性質「ひとつながりか粉かを決めるもの」の章へ</title>
+<rect class="uml-link__hit" x="306.0" y="353" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="318.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">ひとつながりか粉かを決めるもの：臨界点（二つが一つに重なる点）の行方</text>
+<text x="886.0" y="387" font-size="14" text-anchor="end" fill="#334155">«教科書の事実»</text>
+</a>
+<a class="uml-link" href="creation-framework.html" aria-label="創造の現状分析フレームワークのページへ"><title>創造の現状分析フレームワークのページへ</title>
+<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="145" y="68" font-size="14" text-anchor="middle" fill="#0f172a">創造の現状分析フレームワーク</text>
+<text x="145" y="92" font-size="12" text-anchor="middle" fill="#334155">概念ページの事例 5 で、五つの語に当てる</text>
+<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<polyline points="270,73.0 300.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="julia-potential.html" aria-label="起業家の漸化式のページへ"><title>起業家の漸化式のページへ</title>
+<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">起業家の漸化式</text>
+<text x="145" y="184" font-size="12" text-anchor="middle" fill="#334155">起業家の歩みを、式のくり返しに当てて読む</text>
+<path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<polyline points="270,165.0 300.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
+<rect x="955.0" y="40" width="225.0" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1067.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1067.0" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+</a>
+<polyline points="900.0,134 915.0,134 915.0,68 939.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M955.0,68 L939.0,76.0 L939.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<rect x="955.0" y="120" width="225.0" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1067.0" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1067.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+</a>
+<polyline points="900.0,134 915.0,134 915.0,148 939.0,148.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M955.0,148 L939.0,156.0 L939.0,140.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1172.0" y="196" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
+<text x="923.0" y="212" font-size="14" text-anchor="start" fill="#334155">実現</text>
+<rect x="20" y="492" width="1160" height="152" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="526" font-size="17" text-anchor="start" fill="#0f172a">{同じ形を、合同な写しと読まない（少しゆがんだ写し）}</text>
+<text x="36" y="558" font-size="17" text-anchor="start" fill="#0f172a">{どんな式にも現れる、と読まない（分数の式の族で、ふるまいが急に変わる所がある場合）}</text>
+<text x="36" y="590" font-size="17" text-anchor="start" fill="#0f172a">{別の式に現れる理由を、大きさを変えた自己相似と読まない}</text>
+<text x="36" y="622" font-size="17" text-anchor="start" fill="#0f172a">{数学の外の話に重ねるたとえを、数学の主張と読まない}</text>
+<polyline points="900.0,392 1192,392 1192,568.0 1180,568.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>ジュリア集合を一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
+
+<details class="acc"><summary>要点 — 定義・このページの視点・固さ</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>中身</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="項目">このページの定義</td>
+<td data-label="中身">式をくり返したとき、まわりのふるまいが荒れる点の集まり。<code>z² + c</code> では、くり返しても遠くへ行かない点の集まりの縁</td>
+</tr>
+<tr>
+<td data-label="項目">このページの視点</td>
+<td data-label="中身">二対一の折り返しが同じなら同じ形が現れる、という一点から、形が何で決まるかを見る</td>
+</tr>
+<tr>
+<td data-label="項目">固さ</td>
+<td data-label="中身">本文の数学の記述は、教科書と論文の定理です。創造の5段階への当てはめは、Claude の仮です</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="ジュリア集合を一旦どう定義するか" open><summary><h2 class="sec-h2">ジュリア集合を、一旦どう定義するか</h2></summary><div class="secbody">
+
+
+<p><a id="js-definition"></a>このページは、ジュリア集合を、次のように一旦置きます。定義の文は、Milnor の講義録の 3 章と 17 章から Claude がまとめた案です。</p>
+<p><strong>ジュリア集合とは、式をくり返したときに、どれほど近くを見ても、まわりのふるまいが荒れている点の集まりです。式が <code>z → z² + c</code> のような多項式なら、くり返しても遠くへ行かない点の集まり（充填ジュリア集合）の縁になります。</strong></p>
+<p>ふるまいが荒れる、の言い方は、講義録の言い方を Claude が訳したものです。講義録は、まわりのふるまいがおとなしい点の集まりをファトゥ集合と呼び、そうでない点の集まりをジュリア集合と呼びます（p.3-1）。</p>
+</div></details><details class="sec" id="ジュリア集合はこれまでどう言われてきたか" open><summary><h2 class="sec-h2">ジュリア集合は、これまでどう言われてきたか</h2></summary><div class="secbody">
+
+
+<p><a id="js-sayings"></a>いちばん簡単な例は、<code>c</code> が 0 のとき、つまり二乗するだけの式です。半径 1 の円の内側の点は、くり返すと 0 へ寄ります。外側の点は、遠くへ行きます。そのあいだの半径 1 の円が、ジュリア集合です（Milnor の講義録、p.3-1）。</p>
+<p>式の定数を変えると、形が変わります。講義録の図には、閉じた一本の曲線、ばらばらの粉、枝分かれした木のような形が並びます（p.3-2）。</p>
+<p><code>c</code> を選ぶ地図が、マンデルブロ集合です。マンデルブロ集合は、充填ジュリア集合が 0 を含む <code>c</code> の集まりで、それは、充填ジュリア集合がひとつながりになる <code>c</code> の集まりと同じです（付録 F、p.F-1）。</p>
+<p>マンデルブロ集合の形が、ほかの式の地図にも現れることは、一般向けの動画でも紹介されています。3Blue1Brown の動画「<a href="https://www.youtube.com/watch?v=LqbZpur38nw&amp;t=985s">Beyond the Mandelbrot set, an intro to holomorphic dynamics</a>」の章「Hidden Mandelbrot」は、三次式の答えをニュートン法で探す計算の地図に、その形を見せます。このページの本文は、動画でなく論文で確かめました。</p>
+</div></details><details class="sec" id="ジュリア集合という名前はどこから来たか" open><summary><h2 class="sec-h2">ジュリア集合という名前は、どこから来たか</h2></summary><div class="secbody">
+
+
+<p><a id="js-origin"></a>名前は、フランスの数学者ガストン・ジュリアにちなみます。式のくり返しの、平面全体でのふるまいは、1906 年にピエール・ファトゥが驚くべき例を示すまで、ほとんど知られていませんでした。第一次世界大戦のあと、ファトゥとジュリアが深く調べました。ジュリアは、この仕事で 1918 年にパリの科学アカデミーの大賞を受けました（Milnor の講義録、p.3-1）。</p>
+<p>講義録は、二つの集まりのどちらをジュリアの名で、どちらをファトゥの名で呼ぶかは、かなり恣意的だと書いています。ジュリア集合の名はしっかり定着しましたが、ファトゥ集合は、安定集合などの別の名でも呼ばれます（p.3-1）。</p>
+<p>マンデルブロ集合の名は、Douady と Hubbard が 1982 年の仕事で付けました（付録 F、p.F-1）。</p>
+</div></details><details class="sec" id="なぜジュリア集合という語が切り出されたのか" open><summary><h2 class="sec-h2">なぜ、ジュリア集合という語が切り出されたのか</h2></summary><div class="secbody">
+
+
+<p><a id="js-why"></a>式をくり返したときの、動かない点（不動点）の近くのふるまいは、19 世紀の終わりには、よく調べられていました。けれども、平面全体でのふるまいは、ほとんど分かっていませんでした（Milnor の講義録、p.3-1）。</p>
+<p>ファトゥとジュリアは、平面の点を二つに分けました。まわりのふるまいがおとなしい点と、どれほど近くを見ても荒れている点です（p.3-1）。荒れている点の集まりに名前を付けたことで、くり返しの全体を、その縁の形として調べられるようになりました。この最後の一文は、Claude のまとめです。</p>
+</div></details><details class="sec" id="ジュリア集合の陰に隠れる細かな事柄" open><summary><h2 class="sec-h2">ジュリア集合の陰に隠れる細かな事柄</h2></summary><div class="secbody">
+
+
+<p><a id="js-details"></a>二対一の折り返し、の一言の下には、細かな事柄があります。原典で確かめた所を、五つ挙げます。</p>
+<ul>
+<li><strong>一歩は、ほとんどの点で二対一です</strong>。二次の式では、ほとんどの値 <code>w</code> に、そこへ送られる点が二つあります（Milnor の講義録、p.3-1。次数 d の式なら d 個）。<code>z² + c</code> では、<code>w</code> に送られる二つの点は、<code>+√(w − c)</code> と <code>−√(w − c)</code> です。<code>w</code> が <code>c</code> のときだけ、二つが 0 に重なります。この 0 を、臨界点と呼びます（Douady と Hubbard、p.289）。</li>
+<li><strong>ジュリア集合は、前へ打っても遡っても、ジュリア集合から出ません</strong>。ジュリア集合の点から前へ打った点も、遡った点も、ジュリア集合に入ります（Milnor の講義録、補題 3.1、p.3-1）。</li>
+<li><strong>臨界点の行方が、ひとつながりか粉かを決めます</strong>。臨界点 0 から前へ打って遠くへ行かなければ、充填ジュリア集合もジュリア集合もひとつながりになります。遠くへ行けば、どちらも数え切れないかけらに分かれます（Milnor の講義録、定理 17.3、p.17-2）。マンデルブロ集合は、ひとつながりになる側の <code>c</code> の地図です（付録 F、p.F-1）。</li>
+<li><strong>同じ二対一の折り返しがあれば、別の式にも同じ形が現れます</strong>。三次式 <code>(z − 1)(z + 1/2 + λ)(z + 1/2 − λ)</code> の答えを、0 から始めてニュートン法で探します。λ を、どの答えに着くかで塗り分けると、どの答えにも着かない白い所が、マンデルブロ集合によく似た形になります。似ているのは細部まで続きます（Douady と Hubbard、p.289・p.292）。その白い所の中心では、0 がニュートン法の臨界点で、計算を三回くり返したものが、0 の近くで二乗の式のようにふるまいます。λ を少し動かすと、その所での動き方は <code>z² + c</code> のようになります（p.292）。Douady と Hubbard は、この「ようにふるまう」を正確にしました。円板を、次数 2 で、つまり二対一で円板に写す計算は、二次の多項式と同じ動き方をします（多項式のような写像の定義 p.294、まっすぐにする定理〔Straightening Theorem〕p.296）。</li>
+<li><strong>小さな写しは、ふるまいが急に変わる所に、いつも散らばっています</strong>。分数の式（有理関数）をくり返す式の族では、ふるまいが急に変わる所の集まりは、空でなければ、マンデルブロ集合の縁の、少しゆがんだ写しを含みます。小さなマンデルブロ集合は、その集まりのどこにでも見つかります（McMullen、定理 1.1・系 1.2）。マンデルブロ集合そのものの中にも、本体に似た小さな粒が散らばっています（Douady と Hubbard、p.289）。</li>
+</ul>
+<p>この五つのうち、限りが三つあります。一つめに、写しは合同でなく、少しゆがんでいます。写しが <code>z² + c</code> でなく、<code>z<sup>d</sup> + c</code> の地図のこともあります（McMullen、定理 4.3）。二つめに、McMullen の定理は分数の式の族についてのもので、ふるまいが急に変わる所の無い族や、ごく限られた例外の族には当てはまりません（系 1.10）。三つめに、Douady と Hubbard は、自分たちの言い方を「しばしば写しが現れる」にとどめています（p.292）。どの文献も、自然や心に同じ形が現れるとは言っていません。</p>
+<p>別の式に同じ形が現れる理由は、大きさを変えても同じ形が見える自己相似とは別です。理由は、くり返しの中の二対一の折り返しが同じことです。この言い分けは、Claude のまとめです。</p>
+<details class="acc"><summary>詳しく — 二対一の折り返しを、数で見る</summary>
+
+<p><code>c</code> を 0 にした <code>z → z²</code> で見ます。2 と −2 は、どちらも 4 に送られます。i と −i は、どちらも −1 に送られます。どの点も、向かい合う点と二つで一つの点に送られます。0 だけは、向かい合う点が自分自身なので、一つで 0 に送られます。これが臨界点です。</p>
+<p><code>c</code> を足しても、二つが一つに送られることは変わりません。<code>c</code> を足すのは、送られた先をずらすだけだからです。二つが重なる点は、いつも 0 です。</p>
+</details>
+
+<p>🚧 ほかの細かな事柄は、工事中です。</p>
+</div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
+
+
+<div class="cp-stage-tools">
+<a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
+</div>
+
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の五段階：構造とプロセス（Five Stages of Creation）。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+
+<p><a id="js-five-stages"></a>概念ページ「<a href="creation-framework.html#5-ジュリア集合--一つの式をくり返す複素数の平面試し">創造の現状分析フレームワークとは</a>」の事例 5 で、ジュリア集合を、場・波・縁・渦・束の五つの語に当てています。二つの答えが 0 に重なる所は、その事例の波の段に書かれています。原典は五つの段で書いていません。当てたのは Claude で、仮です。</p>
+</div></details><details class="sec" id="このサイトの中でジュリア集合は何を指すか" open><summary><h2 class="sec-h2">このサイトの中で、ジュリア集合は何を指すか</h2></summary><div class="secbody">
+
+
+<p><a id="js-in-site"></a>このサイトでは、ジュリア集合を、次の所で引いています。どれも、構造が似ていると見ているだけで、同じ法則だとは言っていません。</p>
+<ul>
+<li><a href="julia-potential.html">起業家の漸化式と、ジュリア集合</a>：起業家の歩みを、式 <code>z → z² + c</code> のくり返しに当てて読む読み物です</li>
+<li><a href="julia-potential-hs.html">起業家の進み方と、ジュリア集合の式</a>：同じ読みを、高校の数学で読む形にしたものです</li>
+<li><a href="complex-plane.html">複素平面で考える</a>：複素数が関わる十七の数学の三つめに、ジュリア集合を置いています</li>
+<li><a href="creation-framework.html">創造の現状分析フレームワークとは</a>：事例 5 で、五つの語に当てています</li>
+</ul>
+</div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中</p>
+<p>他の単語は、<a href="mind-state-words.html">心の状態で言葉はどう誤解されるのか</a>で見られます。</p>
+</div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+
+
+<ul>
+<li>二対一の折り返しが同じなら同じ形が現れる、という数学の事実は、数学の外の物事を見るのに借りるとき、どこまで似ていると言えるのか。</li>
+<li>二つが一つに重なる臨界点は、数学の外では何に当たるのか、当たるものがあるのか。</li>
+</ul>
+</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+<p>J. Milnor の講義録「Dynamics in One Complex Variable」（arXiv の v1）の 3 章・17 章・付録 F、A. Douady と J. H. Hubbard の論文（1985）の序と 1 章、C. T. McMullen の論文（2000）の 1 章と 4 章を、Claude が本文で読んで確かめました。McMullen の頁は、著者のサイトの前刷りの頁です。Curry・Garnett・Sullivan の論文（1983）は、抄録しか読めていないので、本文の出所にしていません。動画の題と章は、YouTube の動画の情報で確かめました。動画の中身は、このページの本文の出所にしていません。このサイトの中での使われ方は、Claude が公開のページから並べました。定義の文は Claude の案で、pjdhiro の判定を待っています。</p>
+</div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>Milnor, J. (1990). <em>Dynamics in One Complex Variable: Introductory Lectures</em>（Partially revised version of 9-5-91）. <a href="https://arxiv.org/abs/math/9201272">arXiv math/9201272</a>。引いた所：3 章の定義と補題 3.1（p.3-1）・図 1（p.3-2）・17 章の定義と補題 17.1（p.17-1）・定理 17.3（p.17-2）・付録 F（p.F-1）</li>
+<li>Douady, A., &amp; Hubbard, J. H. (1985). On the dynamics of polynomial-like mappings. <em>Annales scientifiques de l'École Normale Supérieure</em>, 4e série, 18(2), 287–343. <a href="http://www.numdam.org/item/10.24033/asens.1491/">Numdam</a>。引いた所：序（p.289・p.292）・1 章の定義（p.294）・定理 1（p.296）</li>
+<li>McMullen, C. T. (2000). The Mandelbrot set is universal. In <em>The Mandelbrot Set, Theme and Variations</em> (pp. 1–18). Cambridge University Press. <a href="https://doi.org/10.1017/cbo9780511569159.003">DOI 10.1017/cbo9780511569159.003</a>・<a href="https://people.math.harvard.edu/~ctm/papers/home/text/papers/muniv/muniv.pdf">著者のサイトの前刷り</a>。引いた所（前刷りの頁）：定理 1.1・系 1.2（p.2）・系 1.10（p.3）・定理 4.3（p.13）</li>
+<li>3Blue1Brown.「<a href="https://www.youtube.com/watch?v=LqbZpur38nw">Beyond the Mandelbrot set, an intro to holomorphic dynamics</a>」（YouTube）</li>
+</ul>
+</details>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="site-architecture.html">このサイトのページの種類</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

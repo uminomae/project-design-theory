@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/julia-set.html を直接編集しないでください。
+  正本:   knowledge/research/julia-set/READER-julia-set.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「ジュリア集合とは」のページです（工事中）。ジュリア集合（Julia set）を定義する概念ページ。式をくり返したとき、まわりのふるまいが荒れる点の集まりで、z² + c では、くり返しても遠くへ行かない点の集まりの縁になる。一歩は二つの点を一つへ送る二対一の折り返しで、同じ折り返しを持つ別の式（ニュートン法など）にも、少しゆがんだ同じ形が現れることを、Milnor の講義録と Douady–Hubbard（1985）・McMullen（2000）を原典に解説する。
+  引いた外の出典は Milnor の講義録（arXiv math/9201272）・Douady と Hubbard（1985）・McMullen（2000）で、Claude が本文を確かめた。3Blue1Brown の動画へリンクするが、動画の中身は本文の出所にしていない。定義の文は Claude の案。創造の5段階への当てはめは Claude の仮。起業家や Love への当てはめはこのページでは書かず、読み物「起業家の漸化式と、ジュリア集合」に置く。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="ext-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
+    <title>ジュリア集合とは | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/julia-set.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="ジュリア集合（Julia set）を定義する概念ページ。式をくり返したとき、まわりのふるまいが荒れる点の集まりで、z² + c では、くり返しても遠くへ行かない点の集まりの縁になる。一歩は二つの点を一つへ送る二対一の折り返しで、同じ折り返しを持つ別の式（ニュートン法など）にも、少しゆがんだ同じ形が現れることを、Milnor の講義録と Douady–Hubbard（1985）・McMullen（2000）を原典に解説する。">
+    <meta property="og:title" content="ジュリア集合とは">
+    <meta property="og:description" content="ジュリア集合（Julia set）を定義する概念ページ。式をくり返したとき、まわりのふるまいが荒れる点の集まりで、z² + c では、くり返しても遠くへ行かない点の集まりの縁になる。一歩は二つの点を一つへ送る二対一の折り返しで、同じ折り返しを持つ別の式（ニュートン法など）にも、少しゆがんだ同じ形が現れることを、Milnor の講義録と Douady–Hubbard（1985）・McMullen（2000）を原典に解説する。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/julia-set.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="ジュリア集合とは">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-22">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "ジュリア集合とは",
+          "description": "ジュリア集合（Julia set）を定義する概念ページ。式をくり返したとき、まわりのふるまいが荒れる点の集まりで、z² + c では、くり返しても遠くへ行かない点の集まりの縁になる。一歩は二つの点を一つへ送る二対一の折り返しで、同じ折り返しを持つ別の式（ニュートン法など）にも、少しゆがんだ同じ形が現れることを、Milnor の講義録と Douady–Hubbard（1985）・McMullen（2000）を原典に解説する。",
+          "keywords": "ジュリア集合, Julia set, マンデルブロ集合, 充填ジュリア集合, 臨界点, 二対一, ニュートン法, polynomial-like, 概念ページ, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/julia-set.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/julia-set.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "ジュリア集合", "url": "https://uminomae.github.io/project-design-theory/reader/julia-set.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "ja",
+          "datePublished": "2026-12-22",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "ジュリア集合"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「ジュリア集合とは」のページです（工事中）。ジュリア集合（Julia set）を定義する概念ページ。式をくり返したとき、まわりのふるまいが荒れる点の集まりで、z² + c では、くり返しても遠くへ行かない点の集まりの縁になる。一歩は二つの点を一つへ送る二対一の折り返しで、同じ折り返しを持つ別の式（ニュートン法など）にも、少しゆがんだ同じ形が現れることを、Milnor の講義録と Douady–Hubbard（1985）・McMullen（2000）を原典に解説する。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（<!--MODEL-->）が調査し、判断し、執筆しています。</b>最終更新：<!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                <!--STATUS--><br>
+                <!--SOURCE--><br>
+                注記：まだ中途半端なページです。定義の文は仮です。段階の受け取られ方は工事中です。
+            </div>
+            <header class="reader-hero">
+                <h1>ジュリア集合とは</h1>
+                <p class="reader-subtitle">同じ二対一の折り返しから、似た形が現れる</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="site-architecture.html">このサイトのページの種類</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
