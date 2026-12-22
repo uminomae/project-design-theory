@@ -3196,6 +3196,27 @@
       "zoom_title": "何が失われないかを先に伝えるときの図"
     },
     {
+      "id": "ldd-input-uml",
+      "page": "ldd-input",
+      "anchor": "READER-ldd-input.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-ldd-input.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-ldd-input.svg",
+      "alt": "Love駆動開発の操作「開発の言葉を、場から切り離さずに、どう確かめるか」の図。確かめる場面は三つ：受け取った言葉を確かめる・何かを形にする・確かめると何が変わり、どこまで効くか。",
+      "caption": "操作と、頼るやり方・考え方のページ（表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_practice_marks.py（正本 md の印と表から作る）",
+      "updated": "2026-12-22",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "開発の言葉を確かめるときの図"
+    },
+    {
       "id": "ai-comprehension-debt-uml",
       "page": "ai-comprehension-debt",
       "anchor": "READER-ai-comprehension-debt.md の UML の印の近く（ページに開いて置く）",
