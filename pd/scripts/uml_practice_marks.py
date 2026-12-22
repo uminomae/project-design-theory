@@ -18,7 +18,7 @@
   章「## 手順」（「三つの手順」のように「手順」で終わる章題も）の中の「### N　名 — …」の節を、順のある操作として読む。問いは、節の中の「確かめる問い」に
   続く箇条。節の中のリンクは、どの列かが無いので関連として読む。
 - 章を操作として読む形（試し 9・2026-12-23）：問いの表が一つも無いページで、章に on の印を置くと、その章の一つずつが操作になる。
-  手順でなく、重ねて使う見方が並ぶページに使う。順番も問いの数も描かない。名は見出しの「 — 」の前（頭の「pjdhiro は、」は除く）。
+  重ねて使う見方が並ぶページに使う。便宜上、章の順に進むものとして番号を付ける。問いの数は描かない。名は見出しの「 — 」の前（頭の「pjdhiro は、」は除く）。
   関連として読むのは、章の案内のカード（reader-linkcard）の行き先。本文の途中のリンクは、語の出どころなども混ざるので読まない。
 - 三つ目の欄「このページ」（試し 9）：<!--UML:operations クラスの名 | 行う人 | このページ-->。クラスを形にする概念ページが無く、
   このページ自身が形にする、と言う。
@@ -101,7 +101,7 @@ def parse(md):
         if len(o) > 1:
             raise ValueError(f"章「{head}」に on の印が {len(o)} 個（章に一つ）")
         if not lines:
-            name = re.sub(r"^pjdhiro は、", "", head.split(" — ")[0].strip())
+            name = f"{len(ops) + 1}. " + re.sub(r"^pjdhiro は、", "", head.split(" — ")[0].strip())
             ops.append((name, 0, {"use": set(), "assoc": {p for p, _ in CARD.findall(sec)}}))
             titles.update((p, re.split(r" — |：", t)[0].strip()) for p, t in CARD.findall(sec))
             a, _, b = (x.strip() for x in o[0].partition("|"))
