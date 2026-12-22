@@ -489,7 +489,7 @@ def props(md, ktype=None):
                check_kind or "ページの種類（ナレッジタイプ）：やり方（operations の印）",
                f"クラス：「{p['class']}」", "操作：" + _q(o[0] for o in p["ops"])]
         if p["who"]:
-            out.append(f"行う人：「{p['who']}」。向ける相手：" + "・".join(f"「{a}」" + (f"（{b}）" if b else "") for a, b in p["on"].values()))
+            out.append(f"行う人：「{p['who']}」" + ("。向ける相手：" if p["on"] else "") + "・".join(f"「{a}」" + (f"（{b}）" if b else "") for a, b in p["on"].values()))
         if p["flow"]:
             out[0] = "図の種類：UML のクラスの箱の中に、操作を順に行う流れ（アクティビティ図）を描いたもの"
             out.append("順に渡すもの：" + "→".join(f"「{a}」" for a, _, _ in p["out"].values()) + f"。一巡：{p['flow']}")

@@ -21,7 +21,7 @@ date: 2026-12-23
 <p>感情処理という語が何を指すかは「<a href="emotional-processing.html">感情処理とは</a>」にあります。自分や相手の心のいまをどう見るかは「<a href="psyche-asis.html">心の現状分析手法（私の場合）</a>」にあり、このページは、見たあとの消化と、渡すことまでを通して書きます。</p>
 </div>
 
-<!--UML:operations 感情処理-->
+<!--UML:operations 感情処理 | pjdhiro-->
 
 <!--FIGURE:emotional-processing-mine-uml-->
 
