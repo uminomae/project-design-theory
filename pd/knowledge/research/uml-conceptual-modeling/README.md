@@ -281,3 +281,4 @@
 | 7 創造の現状分析フレームワーク（やり方） | 0e7530dc4 | 動きの印 `flow`・`out`（R14。uml_practice_marks.py・uml_class_marks.py の欄の数・uml_form_marks.py・uml_model.py・check-uml-marks.py）・設計書 §8.6 の一行・やり方の正本・図・図の説明 | 一旦この形で進む。直す所はあとで出る見込み（pjdhiro・2026-12-23） |
 | 8 感情処理 | 5d19c66aa | 全体と部分の印 `part`（uml_class_marks.py・uml_form_marks.py・uml_model.py・check-uml-marks.py）・設計書 §8.4 と §8.5・感情処理の正本（「〜の段」の関連 8 本を部分に移す）・図・図の説明 | 一旦この形で進む（pjdhiro・2026-12-23） |
 | 8 の続き 部分の側の 8 枚 | f20fb7a22・6971e6940 | 部分の側の図に、全体の箱とひし形を描く（印は全体の側にだけ置き、道具が逆から引く）。関連の印 6 本と、置き所を二度言う性質を外した | しっくりくる（pjdhiro・2026-12-23） |
+| 9 心の現状分析手法 | 4667d841c・d9a1253dd | 章を操作として読む形と、やり方のページ自身がクラスを形にする三つ目の欄「このページ」（uml_practice_marks.py・uml_class_marks.py・uml_form_marks.py・uml_model.py・check-uml-marks.py）・設計書 §8.6 の二行・やり方の正本・図・図の説明。重ねて使う見方も、便宜上、章の順に番号を付ける | しっくりくる（pjdhiro・2026-12-23） |
