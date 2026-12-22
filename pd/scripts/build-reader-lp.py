@@ -125,6 +125,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 同じ設計の §5 の順 6、開発とは（2026-12-23）。元のページの前に作る（<!--MOVED-ANCHORS--> の表）
+        ROOT / "knowledge/research/love-driven-dev/READER-ldd-development.md",
+        ROOT / "scripts/reader-ldd-development-template.html",
+        ROOT / "reader/ldd-development.html",
+        "flow",
+    ),
+    (
         # Love駆動開発の読み物を目次と部品に分ける設計（PLAN-split-into-parts.md・2026-12-20）の、Love駆動開発の定義。
         # 章を 1 章ずつ移す。元のページの前に作る（<!--MOVED-ANCHORS--> の表）
         ROOT / "knowledge/research/love-driven-dev/READER-ldd-concept.md",
