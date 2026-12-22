@@ -14,7 +14,7 @@
 <rect class="uml-link__hit" x="312.5" y="297" width="575" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="324.5" y="331" font-size="19" text-anchor="start" fill="#0f172a">当てる範囲：コードの外の同じ形の差にも</text>
 </a>
-<a class="uml-link" href="#理解されないまま使われた技術の差はどう埋まったのか" aria-label="性質「過去の埋まり方」の章へ"><title>性質「過去の埋まり方」の章へ</title>
+<a class="uml-link" href="#理解されないまま受け継がれた技術や常識の差はどう埋まったのか" aria-label="性質「過去の埋まり方」の章へ"><title>性質「過去の埋まり方」の章へ</title>
 <rect class="uml-link__hit" x="312.5" y="353" width="575" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="324.5" y="387" font-size="19" text-anchor="start" fill="#0f172a">過去の埋まり方：害が出てからの規制や作り直し</text>
 </a>

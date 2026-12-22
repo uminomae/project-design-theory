@@ -33,9 +33,9 @@
 | 理解負債は、AI が生んだ新しい差なのか | 語は、いま、AI が書いたものを理解しないまま進む危うさを指して使われている（語そのものは 2017 年の論文にも出てくる）。けれども似た差は昔からあった。AI で変わったのは規模と速さ | 清算されうる負債が、時代ごとに積もっている在りか | [第一章](#cd-term) |
 | 負債の形で見ると、何が見えるのか | 先に受け取り、あとで渡すと約束した形。まだ無い先の価値を今使い、元手より大きく動ける面と、あとで返す約束が残り、その負担が進んだあとで一気に見える面がある。技術・経営・心にも、後に回した差が積もり、圧のかかる場面で表に出る形が見える。負債の形は、見方の一つで、全部ではない | どこで借り、どこで返すかを全体で見る視点（pjdhiro） | [第二章](#cd-shape) |
 | 社会が変わるたびに、同じ形の差は書かれてきたか | 似た差は、文字の時代から書かれてきた。どれも、得と一緒に語られている | 昔の対処の手がかりと、これからの見通しの元 | [第三章](#cd-eras) |
-| 理解されないまま使われた技術の差は、どう埋まったのか | 埋まり方は六つに分けられる（このページの分け方）。理解が追いついた例より、害が出てからの規制や禁止、期限、埋まらないまま使い続ける例が多い | 清算の形の、過去の見本 | [第四章](#cd-past) |
-| その不利益は、誰が払ったのか | 害が出るまでが長いものほど、作った人から遠い人が払っていた。理解負債の負担も、未来の自分・後任・利用者・社会などに行きうる | 清算のときに、誰が払うか | [第五章](#cd-who-paid) |
-| 差が分かっていても、なぜ止まらなかったのか | 記録に残る理由は、目先の得・作り手による研究の抱え込み・代わりが儲からないこと・害の証拠が無いことを害が無いことと取り違えること・短い時間軸 | 清算されないまま残る仕組み | [第六章](#cd-why-not-stop) |
+| 理解されないまま受け継がれた技術や常識の差は、どう埋まったのか | 埋まり方は六つに分けられる（このページの分け方）。常識や制度に残った誤解は、材料が出てからも、改まるまでに十年から数十年かかっていた | 清算の形の、過去の見本 | [第四章](#cd-past) |
+| その不利益は、誰が払ったのか | 払ったのは、やり方を決める場から遠い人が多い。理解負債の負担も、後任・利用者・社会などに行きうる | 清算のときに、誰が払うか | [第五章](#cd-who-paid) |
+| 差が分かっていても、なぜ止まらなかったのか | 差が分かるだけでは止まらなかった。目先の得と短い時間軸に加えて、誤解の上に暮らしや仕組みが載り、認めれば責めを負うことになる | 清算されないまま残る仕組み | [第六章](#cd-why-not-stop) |
 | 人は、なぜ負債を負ってまで進むのか | 先へ進みたいから負う。進んだあとに、返す約束が残る（pjdhiro） | 清算しにくさの源 | [第七章](#cd-why) |
 | 負った差は、心に何を起こすのか | 負ったから恐れる。欲と恐れは、同じ負債の両面（pjdhiro）。延びていた満期が一度に来ると、知られるおそれや恥も来るのかもしれない | 清算しにくさの源 | [第八章](#cd-fear) |
 | 一人の人生にも、同じ形の差は残るのか | 暮らしに合わせて早く居場所を得た分、身につけたやり方を組み直す手間が残る。返し方は人それぞれにありうる | 一人の人生の中にも、清算されうる負債が残る | [第九章](#cd-part4) |
@@ -225,11 +225,11 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 
 <p class="reader-lead"><span class="reader-lead__label">この章の答え</span>使うものが速く、多くなり、受け止める力が追いつかない差は、社会が変わるたびに書かれてきました。どれも、得と一緒に語られています。昔からあったのなら、今の対処の手がかりと、これからの見通しになります。</p>
 
-## 理解されないまま使われた技術の差は、どう埋まったのか
+## 理解されないまま受け継がれた技術や常識の差は、どう埋まったのか
 
 <!--OPEN-->
 
-<a id="cd-past"></a>前の章では、似た差が時代ごとに書かれてきたことを見ました。では、理解されないまま使われた技術の差は、そのあと、どう埋まったのでしょうか。仕組みが分からないまま世の中で使われた技術の例を、医療・環境・計算機から並べます。どの例を選び、どう分けたかは、このページがしたことです。
+<a id="cd-past"></a>前の章では、似た差が時代ごとに書かれてきたことを見ました。では、理解されないまま受け継がれた技術や常識の差は、そのあと、どう埋まったのでしょうか。仕組みが分からないまま世の中で使われた技術の例を、医療・環境・計算機から並べます。どの例を選び、どう分けたかは、このページがしたことです。
 
 <div class="tablefit ks-stack">
 
@@ -253,6 +253,23 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 
 使っていたころに仕組みが分からなくても、差が損を生まなかった例もあります。ローマのコンクリートは何千年も残ってきましたが、長持ちする仕組みはまだ謎とされ、作り方の順も曖昧なままです（シーモアほか 2023）。
 
+### 何世代も残った誤解は、どう改まったのか
+
+<a id="cd-inherited"></a>理解の差は、技術だけでなく、常識や制度の中にも残ります。次の四つは、誤りが分かる材料が出たあとも、しばらく続いた例です。例の選び方と、何が働いたかの整理は、このページのものです。
+
+<div class="tablefit ks-stack">
+
+| 例 | 誤りが分かる材料 | 改まった時 | 改まるときに働いたもの |
+|---|---|---|---|
+| ハンセン病の強制隔離 | 遅くとも 1960 年には、隔離の必要が失われていた（熊本地裁の判決） | 1996 年に、法が廃止された | 患者の運動と、法の廃止（検証会議 2005） |
+| 陸軍の脚気と白米 | 海軍が 1884 年に食事を替えると、患者が大きく減った（スギヤマとセイタ 2013） | 陸軍は、日露戦争のさなかに麦を送った | 医務局を通さない、陸軍大臣の命令（ベイ 2008） |
+| 乳児のうつぶせ寝 | 1970 年には、二つの研究を合わせれば害が見えた | 英国では 1991 年に、公の呼びかけが始まった | 1986 年からの研究と、公の呼びかけ（ギルバートほか 2005） |
+| 胃潰瘍の原因はストレスと酸 | 1982 年に、患者の胃から菌を培養できた | 1994 年の合意会議で、まず菌を除くことになった | 試験の積み重ねと、専門家の合意の場（マーシャル 2005） |
+
+</div>
+
+海軍の高木兼寛は、脚気の原因を、たんぱく質の不足と考えていました。ビタミン B1 の不足だとは、まだ知りませんでした（スギヤマとセイタ 2013）。全部を理解する前でも、比べて確かめることで、害を減らせた例です。
+
 ### 清算には、どんな形があるのか
 
 六つの埋まり方は、清算の形としても読めます。清算には、次の三つの形が考えられます。
@@ -265,11 +282,11 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 
 <details><summary>出典</summary>
 
-出典：Sneader「The discovery of aspirin: a reappraisal」*BMJ* 321, 2000, pp.1591–1594（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC1119266/)で本文を確認。「This was marketed in 1899 under the registered trademark of Aspirin.」）／Wood「From plant extract to molecular panacea: a commentary on Stone (1763)」*Philosophical Transactions of the Royal Society B* 370, 2015, 20140317（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4360122/)で本文を確認。「the mechanism of action of aspirin and related drugs remained uncertain until 1971」）／Hemmings ほか「Towards a Comprehensive Understanding of Anesthetic Mechanisms of Action: A Decade of Discovery」*Trends in Pharmacological Sciences* 40, 2019, pp.464–481（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6830308/)で本文を確認。「Since the discovery of anesthesia over 170 years ago」「rather than closing in on a unitary target, multiple approaches consistently reveal multiple targets」）／Gazdag & Ungvari「Electroconvulsive therapy: 80 years old and still going strong」*World Journal of Psychiatry* 9, 2019, pp.1–6（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6323557/)で本文を確認。「April 11, 1938」「the mechanism of action of ECT remains to be elucidated」「muscle relaxation and anaesthesia were introduced by the early 1950s」）／McFarland, Hauer & Reuben「Half of US population exposed to adverse lead levels in early childhood」*PNAS* 119(11), 2022, e2118631119（[出版社の全文](https://doi.org/10.1073/pnas.2118631119)で本文を確認。「Leaded gasoline was first sold in 1923」）／EEA『Late lessons from early warnings: the precautionary principle 1896–2000』Environmental issue report No 22, 2001（[EEA の PDF](https://www.eea.europa.eu/en/analysis/publications/environmental_issue_report_2001_22/environmental_issue_report_2001_22/@@download/file) で本文を確認。アスベストは p.55 の「The average latent period between first exposure and the mesothelioma cancer appearing was about 40 years」、フロンは pp.82–83 の「it was not known what happens to CFCs when they are released to the atmosphere」と p.82 の「Serious negotiations did not begin until severe depletion had occurred」）／米国の有鉛ガソリンの禁止は、EPA の 1996 年 1 月 29 日の発表（[EPA の記録](https://www.epa.gov/archive/epa/aboutepa/epa-takes-final-step-phaseout-leaded-gasoline.html)で本文を確認）「Effective January 1, 1996, the Clean Air Act banned the sale of the small amount of leaded fuel」（マクファーランドほか 2022 も 1996 年の禁止に触れる）／U.S. Senate Special Committee on the Year 2000 Technology Problem『Investigating the Impact of the Year 2000 Problem』S. Prt. 106-10, 1999（[govinfo の PDF](https://www.govinfo.gov/content/pkg/GPO-CPRT-106sprt10/pdf/GPO-CPRT-106sprt10.pdf) で本文を確認。pp.7–8 の「started as an innocuous short-term solution to the oppressively high cost of computer memory in the 1950s and 1960s」）と『Y2K Aftermath – Crisis Averted, Final Committee Report』2000（[govinfo の PDF](https://www.govinfo.gov/content/pkg/GOVPUB-Y1_3-PURL-LPS90964/pdf/GOVPUB-Y1_3-PURL-LPS90964.pdf) で本文を確認。pp.17–18 の「IT inventory was inaccurate or absent」「created system documentation for the first time」）／GAO「Information Technology: Agencies Need to Develop Modernization Plans for Critical Legacy Systems」GAO-19-471, 2019（[GAO の PDF](https://www.gao.gov/assets/gao-19-471.pdf) で本文を確認。「Agencies have had difficulty finding employees with such knowledge」「The Departments of Education, Health and Human Services, and Transportation did not have documented modernization plans」）／Zhang ほか「Understanding deep learning requires rethinking generalization」ICLR 2017（[arXiv:1611.03530](https://arxiv.org/abs/1611.03530) で本文を確認。「we have yet to discover a precise formal measure under which these enormous models are simple」）／Tröhler「James Lind and scurvy: 1747 to 1795」*JLL Bulletin*, 2003（[James Lind Library の本文](https://www.jameslindlibrary.org/articles/james-lind-and-scurvy-1747-to-1795/)で確認。「Lind's experiment had not been based on pathophysiological theory, but rather "controlled empiricism"」「heat destroys much of the ascorbic acid in fresh juice」）／Seymour ほか「Hot mixing: Mechanistic insights into the durability of ancient Roman concrete」*Science Advances* 9, 2023, eadd1602（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9821858/)で本文を確認。「Ancient Roman concretes have survived millennia, but mechanistic insights into their durability remain an enigma」「the exact order of operations for Roman mortar production … remains ambiguous」）。日本語は Claude の訳
+出典：Sneader「The discovery of aspirin: a reappraisal」*BMJ* 321, 2000, pp.1591–1594（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC1119266/)で本文を確認。「This was marketed in 1899 under the registered trademark of Aspirin.」）／Wood「From plant extract to molecular panacea: a commentary on Stone (1763)」*Philosophical Transactions of the Royal Society B* 370, 2015, 20140317（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4360122/)で本文を確認。「the mechanism of action of aspirin and related drugs remained uncertain until 1971」）／Hemmings ほか「Towards a Comprehensive Understanding of Anesthetic Mechanisms of Action: A Decade of Discovery」*Trends in Pharmacological Sciences* 40, 2019, pp.464–481（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6830308/)で本文を確認。「Since the discovery of anesthesia over 170 years ago」「rather than closing in on a unitary target, multiple approaches consistently reveal multiple targets」）／Gazdag & Ungvari「Electroconvulsive therapy: 80 years old and still going strong」*World Journal of Psychiatry* 9, 2019, pp.1–6（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6323557/)で本文を確認。「April 11, 1938」「the mechanism of action of ECT remains to be elucidated」「muscle relaxation and anaesthesia were introduced by the early 1950s」）／McFarland, Hauer & Reuben「Half of US population exposed to adverse lead levels in early childhood」*PNAS* 119(11), 2022, e2118631119（[出版社の全文](https://doi.org/10.1073/pnas.2118631119)で本文を確認。「Leaded gasoline was first sold in 1923」）／EEA『Late lessons from early warnings: the precautionary principle 1896–2000』Environmental issue report No 22, 2001（[EEA の PDF](https://www.eea.europa.eu/en/analysis/publications/environmental_issue_report_2001_22/environmental_issue_report_2001_22/@@download/file) で本文を確認。アスベストは p.55 の「The average latent period between first exposure and the mesothelioma cancer appearing was about 40 years」、フロンは pp.82–83 の「it was not known what happens to CFCs when they are released to the atmosphere」と p.82 の「Serious negotiations did not begin until severe depletion had occurred」）／米国の有鉛ガソリンの禁止は、EPA の 1996 年 1 月 29 日の発表（[EPA の記録](https://www.epa.gov/archive/epa/aboutepa/epa-takes-final-step-phaseout-leaded-gasoline.html)で本文を確認）「Effective January 1, 1996, the Clean Air Act banned the sale of the small amount of leaded fuel」（マクファーランドほか 2022 も 1996 年の禁止に触れる）／U.S. Senate Special Committee on the Year 2000 Technology Problem『Investigating the Impact of the Year 2000 Problem』S. Prt. 106-10, 1999（[govinfo の PDF](https://www.govinfo.gov/content/pkg/GPO-CPRT-106sprt10/pdf/GPO-CPRT-106sprt10.pdf) で本文を確認。pp.7–8 の「started as an innocuous short-term solution to the oppressively high cost of computer memory in the 1950s and 1960s」）と『Y2K Aftermath – Crisis Averted, Final Committee Report』2000（[govinfo の PDF](https://www.govinfo.gov/content/pkg/GOVPUB-Y1_3-PURL-LPS90964/pdf/GOVPUB-Y1_3-PURL-LPS90964.pdf) で本文を確認。pp.17–18 の「IT inventory was inaccurate or absent」「created system documentation for the first time」）／GAO「Information Technology: Agencies Need to Develop Modernization Plans for Critical Legacy Systems」GAO-19-471, 2019（[GAO の PDF](https://www.gao.gov/assets/gao-19-471.pdf) で本文を確認。「Agencies have had difficulty finding employees with such knowledge」「The Departments of Education, Health and Human Services, and Transportation did not have documented modernization plans」）／Zhang ほか「Understanding deep learning requires rethinking generalization」ICLR 2017（[arXiv:1611.03530](https://arxiv.org/abs/1611.03530) で本文を確認。「we have yet to discover a precise formal measure under which these enormous models are simple」）／Tröhler「James Lind and scurvy: 1747 to 1795」*JLL Bulletin*, 2003（[James Lind Library の本文](https://www.jameslindlibrary.org/articles/james-lind-and-scurvy-1747-to-1795/)で確認。「Lind's experiment had not been based on pathophysiological theory, but rather "controlled empiricism"」「heat destroys much of the ascorbic acid in fresh juice」）／Seymour ほか「Hot mixing: Mechanistic insights into the durability of ancient Roman concrete」*Science Advances* 9, 2023, eadd1602（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9821858/)で本文を確認。「Ancient Roman concretes have survived millennia, but mechanistic insights into their durability remain an enigma」「the exact order of operations for Roman mortar production … remains ambiguous」）／厚生労働省『ハンセン病問題に関する検証会議 最終報告書』2005 の「第一 熊本地裁判決と真相究明」（[厚生労働省の PDF](https://www.mhlw.go.jp/topics/bukyoku/kenkou/hansen/kanren/dl/4a2.pdf) で本文を確認。判決の「遅くとも昭和 35 年以降においては、すべての入所者及びハンセン病患者について隔離の必要性が失われた」）と「第五 らい予防法の改廃が遅れた理由」pp.155–167（[厚生労働省の PDF](https://www.mhlw.go.jp/topics/bukyoku/kenkou/hansen/kanren/dl/4a17.pdf) で本文を確認）／Bay「Beriberi, Military Medicine, and Medical Authority in Prewar Japan」*Japan Review* 20, 2008, pp.111–156（[国際日本文化研究センターの PDF](https://nichibun.repo.nii.ac.jp/record/227/files/JN2004.pdf) で本文を確認。p.124 の「sidestepped the Bureau and ordered barley sent to the front」）／Sugiyama & Seita「Kanehiro Takaki and the control of beriberi in the Japanese Navy」2013（[James Lind Library の頁](https://www.jameslindlibrary.org/articles/kanehiro-takaki-and-the-control-of-beriberi-in-the-japanese-navy/)で本文を確認）／Gilbert, Salanti, Harden & See「[Infant sleeping position and the sudden infant death syndrome](https://doi.org/10.1093/ije/dyi088)」*International Journal of Epidemiology* 34, 2005, pp.874–887（[インスブルック医科大学に置かれた写し](https://epidownload.i-med.ac.at/download/public/LV%20Ulmer/uebungen/uebung%20metaanalyse%20sids%20lesen/gilbert_2005_sidsmeta.pdf)で本文を確認。要点の「contrary to evidence available from 1970 that this was likely to be harmful」）／Marshall「Helicobacter Connections」ノーベル講演 2005（[ノーベル財団の PDF](https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf) で本文を確認。p.276 の 1994 年の合意会議）。日本語は Claude の訳
 
 </details>
 
-<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>理解されないまま使われた技術の差の埋まり方は、六つに分けられます。科学が遅れて追いつく、試した結果を根拠に使い続ける、害が出てから止める、期限が来てまとめて払う、埋まらないまま作り直しの途中にある、作り方を変えて効き目を失う、です。理解が追いついた例より、害の後の規制や期限で止めた例や、埋まらないまま使い続けている例が多く見えます。</p>
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>理解が追いついて埋まった差は、一部でした。多くは、害が出たあとの規制や、期限や、作り直しで扱われ、埋まらないまま使い続けているものもあります。常識や制度に残った誤解は、誤りが分かる材料が出てからも、改まるまでに十年から数十年かかっていました。</p>
 
 ## その不利益は、誰が払ったのか
 
@@ -285,17 +302,21 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 - アスベスト：作り手の利益は、病の害の費用でほとんど減らなかった。費用は、病を負った労働者・その家族・医療・保険・建物の持ち主へ「外に出された」（欧州環境庁 2001）
 - COBOL の基幹系：米国の政府の IT の支出の約 8 割は、今ある仕組みの運用と保守に使われている（米国会計検査院 2019）
 - 機械学習：中身の見えないモデルで利益を得る会社は、一つ一つの予測の質に責任を負うとは限らない。長すぎる刑を受けた人は何年も苦しみうるが、作った会社は影響を受けない（ルディン 2019）
+- 脚気：日露戦争で、約 25 万件の脚気が出て、2 万 7 千人を超える人が亡くなった（ベイ 2008）
+- ハンセン病：隔離された人は、社会の中で平穏に生活する権利を侵害された（熊本地裁の判決）
+- うつぶせ寝：1974 年から 1991 年に、イングランドとウェールズで、約 1 万 1 千人の乳児が余分に亡くなった、と著者は粗く見積もっている（ギルバートほか 2005）
 - 逆向きの例：リチウムは、仕組みがはっきりしないことが、使うのをためらわせてきた、と書かれている（チャタジーほか 2022）
 
 並べると、次のように見えます。この読みは、このページのものです。
 
 - 害が出るまでが長いものほど、払う人は、作った人から遠い人（使った人・その子・先の世代）になっている
+- 害が早く出た例でも、払ったのは、やり方を決める場にいなかった人だった（兵士・患者・乳児）
 - 作った人がいなくなったあとは、使い続ける組織や納税者が払っている
 - 仕組みが分からないことが、効く治療をためらわせ、受けられなかった人が払う向きもある
 
 <details><summary>出典</summary>
 
-出典：McFarland ほか 2022 の書誌は、章「[理解されないまま使われた技術の差は、どう埋まったのか](#cd-past)」の出典（「lead is responsible for the loss of 824,097,690 IQ points as of 2015」）／EEA Report No 1/2013『Late lessons from early warnings: science, precaution, innovation』の第 3 章、Needleman & Gee「Lead in petrol 'makes the mind give way'」pp.46–65（[EEA の第 3 章の PDF](https://www.eea.europa.eu/en/analysis/publications/late-lessons-2/late-lessons-chapters/late-lessons-ii-chapter-3/@@download/file) で本文を確認。p.62 の「The health and other costs … to the taxpayer, the Health service and to the economy have been huge」）／EEA 2001 の書誌は同じ出典（[EEA の PDF](https://www.eea.europa.eu/en/analysis/publications/environmental_issue_report_2001_22/environmental_issue_report_2001_22/@@download/file)）。p.58 の「These profits suffered little from the ill health and contamination costs of asbestos, which were 'externalised' onto workers with disease, their families, the health service, insurance carriers and building owners」／GAO-19-471 の書誌は同じ出典（[GAO の PDF](https://www.gao.gov/assets/gao-19-471.pdf)）。「About 80 percent of this amount is used to operate and maintain existing IT investments」／Rudin「Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead」*Nature Machine Intelligence* 1, 2019（[arXiv:1811.10154](https://arxiv.org/abs/1811.10154) の版で本文を確認。§3 の「the companies that profit from these models are not necessarily responsible for the quality of individual predictions」「whereas the company that constructed this complicated model is unaffected」）／Chatterjee, Beaulieu & Ahmad, *Frontiers in Molecular Neuroscience* 15, 2022, 1028963（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9731798/)で本文を確認。「Lithium is the most mysterious drug used in psychiatry」「Hesitancy toward lithium may be explained by」「a lack of clear mechanisms」）。日本語は Claude の訳
+出典：McFarland ほか 2022 の書誌は、章「[理解されないまま受け継がれた技術や常識の差は、どう埋まったのか](#cd-past)」の出典（「lead is responsible for the loss of 824,097,690 IQ points as of 2015」）／EEA Report No 1/2013『Late lessons from early warnings: science, precaution, innovation』の第 3 章、Needleman & Gee「Lead in petrol 'makes the mind give way'」pp.46–65（[EEA の第 3 章の PDF](https://www.eea.europa.eu/en/analysis/publications/late-lessons-2/late-lessons-chapters/late-lessons-ii-chapter-3/@@download/file) で本文を確認。p.62 の「The health and other costs … to the taxpayer, the Health service and to the economy have been huge」）／EEA 2001 の書誌は同じ出典（[EEA の PDF](https://www.eea.europa.eu/en/analysis/publications/environmental_issue_report_2001_22/environmental_issue_report_2001_22/@@download/file)）。p.58 の「These profits suffered little from the ill health and contamination costs of asbestos, which were 'externalised' onto workers with disease, their families, the health service, insurance carriers and building owners」／GAO-19-471 の書誌は同じ出典（[GAO の PDF](https://www.gao.gov/assets/gao-19-471.pdf)）。「About 80 percent of this amount is used to operate and maintain existing IT investments」／Rudin「Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead」*Nature Machine Intelligence* 1, 2019（[arXiv:1811.10154](https://arxiv.org/abs/1811.10154) の版で本文を確認。§3 の「the companies that profit from these models are not necessarily responsible for the quality of individual predictions」「whereas the company that constructed this complicated model is unaffected」）／Chatterjee, Beaulieu & Ahmad, *Frontiers in Molecular Neuroscience* 15, 2022, 1028963（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9731798/)で本文を確認。「Lithium is the most mysterious drug used in psychiatry」「Hesitancy toward lithium may be explained by」「a lack of clear mechanisms」）／検証会議 2005・ベイ 2008・ギルバートほか 2005 の書誌は、章「[理解されないまま受け継がれた技術や常識の差は、どう埋まったのか](#cd-past)」の出典（Bay p.123 の「approximately 250,000 cases of beriberi with over 27,000 deaths」、Gilbert ほかの「11 000 excess deaths」）。日本語は Claude の訳
 
 </details>
 
@@ -360,7 +381,7 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 
 参考：「[理解負債とは](comprehension-debt-term.html)」の「[理解負債の語は、何を指すのか](comprehension-debt-term.html#理解負債の語は何を指すのか)」・章「[負債の形で見ると、何が見えるのか](#cd-three)」
 
-<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>過去の例では、害が出るまでが長いものほど、作った人から遠い人（使った人・その子・先の世代）が払っていました。負担する人が別になると、責任が帰属すべき人に行かず、先に取った人が得をする、やったもん勝ちになる、と pjdhiro は見ています。負担が移る形は、先に去る・守りの制度に寄りかかる・得ていない人に付ける・薄く広げる・分けて溶かす・見えなくする・力の差で押す・未来の自分へ回す、の八つに分けられます。お金の負債は借りた本人が返しますが、理解負債の負担は、作った本人とは限らず、未来の自分・後任・承認した人・確かめる人・利用者・委託先・社会などに行きうる、とこのページは読みます。</p>
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>過去の例で不利益を払ったのは、使った人・その子・患者・兵士など、やり方を決める場から遠い人が多く見えます。理解負債の負担も、作った本人だけでなく、後任・利用者・社会などに行きうる、とこのページは読みます。</p>
 
 <!--TURN-->
 
@@ -398,9 +419,19 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 - 害の証拠が無いことを、害が無いことと取り違えた例がある。有鉛ガソリンでは、実験のデータを取らないまま安全と言い、体の中の鉛の量を「自然」と見た（欧州環境庁 2013）
 - このページが並べた例には、負わないで、と言うだけで止まった例は見当たらない
 
+### 誤りが分かれば、改まるのか
+
+<a id="cd-know-not-enough"></a>前の章までの例では、誤りが分かる材料が出ても、すぐには改まりませんでした。記録からは、次の理由が読み取れます。並べ方は、このページのものです。
+
+- 暮らしや仕組みが、誤解の上に載っていた。ハンセン病の隔離の法は、入所者の暮らしを良くする予算を得る理由に使われていた（検証会議 2005）
+- 認めると、責めを負うことになった。食事が原因だと認めれば、軍の医務局の上の人たちは、脚気の流行を招いた責めを暗に負うことになった、と研究者は読む（ベイ 2008）
+- 自分たちの決まりに合う証拠でなかった。陸軍と東京帝国大学の医師は、統計を正しい科学の証拠と認めず、実験室の結果だけを認めた（ベイ 2008）
+- 材料が、別々に置かれていた。うつぶせ寝の害を示す二つの研究は、合わせて見られなかった（ギルバートほか 2005）
+- もう分かっている、と思われていた。胃潰瘍の原因は、1982 年には「すでに知られて」いた、とマーシャルは振り返る（マーシャル 2005）
+
 <details><summary>出典</summary>
 
-出典：U.S. Public Health Service『Proceedings of a Conference to Determine Whether or Not There Is a Public Health Question in the Manufacture, Distribution, or Use of Tetraethyl Lead Gasoline』Public Health Bulletin No. 158, 1925（toxicdocs に置かれた [走査の写し](https://cdn.toxicdocs.org/LK/LK5LYGeBwEdb3RdJ43onX0Bvq/LK5LYGeBwEdb3RdJ43onX0Bvq.pdf) で本文を確認。pp.105–106 の Frank Howard の「we have this apparent gift of God—of 3 cubic centimeters of tetraethyl lead」）／EEA 2013 の第 3 章の書誌は、章「[その不利益は、誰が払ったのか](#cd-who-paid)」の出典。p.50 の「although no actual experimental data has been taken」と、代わりの段の「Alternatives … such as ethanol, were available. They were likely to be much less profitable」、p.56 の「For the next 40 years all studies of TEL were conducted and funded by the Ethyl Corporation and GM」、pp.57–58 の、体の中の鉛の量を「自然」と見た段／EEA 2001 の書誌は、章「[理解されないまま使われた技術の差は、どう埋まったのか](#cd-past)」の出典。p.80 の「It was to deny the existence of reputable evidence until 1986」、p.53 の「not refuted but simply ignored」、p.59 の「It is very difficult for governments to overcome powerful economic interests that usually operate on the same short timescales as most politicians」／S. Prt. 106-10 の書誌は同じ出典（[govinfo の PDF](https://www.govinfo.gov/content/pkg/GPO-CPRT-106sprt10/pdf/GPO-CPRT-106sprt10.pdf)）。p.7 の「Two common human failings contributed to the crisis—the tendency to follow a path of least resistance and the reluctance to champion difficult and complex issues」「Y2K remediation costs are difficult to justify to taxpayers or shareholders」／Rudin 2019 の書誌は、章「[その不利益は、誰が払ったのか](#cd-who-paid)」の出典。§3 の「Corporations can make profits from the intellectual property afforded to a black box」。日本語は Claude の訳
+出典：U.S. Public Health Service『Proceedings of a Conference to Determine Whether or Not There Is a Public Health Question in the Manufacture, Distribution, or Use of Tetraethyl Lead Gasoline』Public Health Bulletin No. 158, 1925（toxicdocs に置かれた [走査の写し](https://cdn.toxicdocs.org/LK/LK5LYGeBwEdb3RdJ43onX0Bvq/LK5LYGeBwEdb3RdJ43onX0Bvq.pdf) で本文を確認。pp.105–106 の Frank Howard の「we have this apparent gift of God—of 3 cubic centimeters of tetraethyl lead」）／EEA 2013 の第 3 章の書誌は、章「[その不利益は、誰が払ったのか](#cd-who-paid)」の出典。p.50 の「although no actual experimental data has been taken」と、代わりの段の「Alternatives … such as ethanol, were available. They were likely to be much less profitable」、p.56 の「For the next 40 years all studies of TEL were conducted and funded by the Ethyl Corporation and GM」、pp.57–58 の、体の中の鉛の量を「自然」と見た段／EEA 2001 の書誌は、章「[理解されないまま受け継がれた技術や常識の差は、どう埋まったのか](#cd-past)」の出典。p.80 の「It was to deny the existence of reputable evidence until 1986」、p.53 の「not refuted but simply ignored」、p.59 の「It is very difficult for governments to overcome powerful economic interests that usually operate on the same short timescales as most politicians」／S. Prt. 106-10 の書誌は同じ出典（[govinfo の PDF](https://www.govinfo.gov/content/pkg/GPO-CPRT-106sprt10/pdf/GPO-CPRT-106sprt10.pdf)）。p.7 の「Two common human failings contributed to the crisis—the tendency to follow a path of least resistance and the reluctance to champion difficult and complex issues」「Y2K remediation costs are difficult to justify to taxpayers or shareholders」／Rudin 2019 の書誌は、章「[その不利益は、誰が払ったのか](#cd-who-paid)」の出典。§3 の「Corporations can make profits from the intellectual property afforded to a black box」／検証会議 2005・ベイ 2008・ギルバートほか 2005・マーシャル 2005 の書誌は、章「[理解されないまま受け継がれた技術や常識の差は、どう埋まったのか](#cd-past)」の出典（検証会議 p.156 の「処遇改善に必要な予算を獲得するために、大蔵省に対し、新法の隔離条項の存在を強調し」、Bay p.111 の「only laboratory-based data, not statistics, could be regarded as legitimate scientific evidence」と p.126 の「implicitly at least, guilty of “engineering” the beriberi epidemics」、Gilbert ほか p.882 の「the results of Frogatt and Carpenter were not combined」、Marshall p.251 の「already known」）。日本語は Claude の訳
 
 </details>
 
@@ -414,7 +445,7 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 
 </details>
 
-<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>記録に残る理由は、目先の得・作り手による研究の抱え込み・代わりが儲からないこと・害の証拠が無いことを害が無いことと取り違えること・短い時間軸でした。分かっていても繰り返されてきました。このページが並べた例には、負わないで、と言うだけで止まった例は見当たりません。</p>
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>差が分かっても、それだけでは止まりませんでした。目先の得や短い時間軸に加えて、誤解の上に暮らしや仕組みが載り、認めれば責めを負うことになるからです。このページが並べた例には、負わないで、と言うだけで止まった例は見当たりません。</p>
 
 ## 人は、なぜ負債を負ってまで進むのか
 
