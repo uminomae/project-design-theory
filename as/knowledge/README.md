@@ -25,6 +25,7 @@
 - `concepts/`: 概念ノート群（CN-001〜）と運用ノートの保持場所。
 - `topics/`: 調査トピックごとの読者向け report を置く場所。
 - `survival-trust-axis-starting-memo.md`: 起点仮説のメモ。
+- `hypothesis-figures/`: pjdhiro の仮説の図。一覧は中の `README.md`。
 
 ## summary と論拠
 
