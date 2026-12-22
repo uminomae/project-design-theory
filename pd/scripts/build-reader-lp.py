@@ -152,6 +152,12 @@ PAGES = [
         "flow",
     ),
     (
+        ROOT / "knowledge/research/developmental-stages/READER-developmental-stages.md",
+        ROOT / "scripts/reader-developmental-stages-template.html",
+        ROOT / "reader/developmental-stages.html",
+        "flow",
+    ),
+    (
         # 開発とは（標準ライブラリの概念ページ・2026-12-23）。Love駆動開発での見方は次の ldd-development
         ROOT / "knowledge/research/development/READER-development.md",
         ROOT / "scripts/reader-development-template.html",
@@ -331,12 +337,6 @@ PAGES = [
         ROOT / "knowledge/research/witness-and-code/READER-witness-and-code.md",
         ROOT / "scripts/reader-witness-and-code-template.html",
         ROOT / "reader/witness-and-code.html",
-        "flow",
-    ),
-    (
-        ROOT / "knowledge/research/developmental-stages/READER-developmental-stages.md",
-        ROOT / "scripts/reader-developmental-stages-template.html",
-        ROOT / "reader/developmental-stages.html",
         "flow",
     ),
     (

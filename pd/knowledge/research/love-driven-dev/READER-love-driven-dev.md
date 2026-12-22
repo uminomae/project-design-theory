@@ -594,50 +594,31 @@ Love と呼びたいものは、目では見えません。第二部では、見
 
 <!--OPEN-->
 
-前の章までで、心は自分を守る動きを持ち、その守りは状況によってゆるむことを見ました。では、同じ出来事が、ある人には脅威に見え、別の人にはそう見えないのは、なぜでしょうか。
+<a id="ldd-stages-why"></a>前の章までで、心は自分を守る動きを持ち、その守りは状況によってゆるむことを見ました。では、同じ出来事が、ある人には脅威に見え、別の人にはそう見えないのは、なぜでしょうか。
 
+生まれて六週ほどたった赤ちゃんは、人の顔を見るとよく笑います。六か月を過ぎるころから、見知らぬ人を怖がって避けるようになります。近づいてくる人は同じでも、見る側の育ちで、怖いものに変わる、と読めます。成人の発達の研究も、段階ごとに、主な不安と、よく使われる防衛が変わると書いています。
 
-怖さが相手の側にあるのなら、怖いものは誰にとっても怖いはずです。ボウルビィは 1958 年に、スピッツらの観察をもとに、乳児の育ちをこう描いています。生まれて六週ほどたった赤ちゃんは、人の顔を見るとよく笑います。目を二つ描いた程度のお面にも笑いかけます。六か月を過ぎるころから、赤ちゃんは見知らぬ人を怖がって避け、母親のほうへはっきり向くようになります。近づいてくる人は同じでも、赤ちゃんが母親とほかの人を見分けて応じる様子がはっきり表れるようになると、その人は怖いものに変わる、と読めます。何が脅威に見えるかは、見る側がどこまで育ったかで変わります。
+クック＝グロイターは、愛のような概念との関係も段階ごとに違って見えると書いていて、この読み物が Love と呼びたいものも、読む人の段階によって、別のものとして受け取られうる、と読めます。
 
-Love駆動開発を、入力と出力を持つ仕組みの図として描けないかと考えたとき、pjdhiro は、その仕組みが人によってどう違うかにも触れています。
+この章の本文は、別のページに分けました。
 
-<a id="ldd-stages"></a><strong>pjdhiro の見方：</strong>この仕組みは、自我の発達段階によって、扱える細部や複雑さが違う。でも、ゼロの位置や大まかな動きは同じ。そんな感じのものになりそう。
-
-成人の発達の研究は、人が自分と世界に意味をつける仕組みが、生涯のあいだに何度か組み替わると書き、その一つ一つを段階と呼んできました（参考：[自我の発達段階とは](developmental-stages.html)。段階で自己の範囲がどう動くかを円に置いた試しの図は「[能動・受動と Falling を、自他と認知の円に置く（試し）](self-stage-circle.html)」）。クック＝グロイターは、段階ごとに、主な不安と、よく使われる防衛が変わると書いています。
-
-クック＝グロイターは、総論として、防衛には体の脅威に対する逃げる・闘う・固まるの反射から来るものと、否認や投影や合理化のような心のものがあり、どちらも生き延びることとストレスへの対処に欠かせない、と書いています。意味づけの仕組みが乱されると、人は知っていることの中に安全にとどまるために、否認したり注意を向けなかったりし、脅威が大きく感じられるほど、今の見方を固めることがあります。一般には、段階が後になるほど防衛的な動きの必要は減る、とも書かれていますが、不適応や病理はどの時期にも起きうるとも書かれています。
-
-次の表は、その記述を段階ごとにまとめたものです。段階の呼び名はクック＝グロイターのものです。防衛の水準の呼び名（「未熟な」「成熟した」）は、前の章で見たヴァイラントの水準の分け方のものです。
-
-<div class="tablefit cols-3">
-
-<!--STAGE-TABLE:love-driven-dev-->
-
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="developmental-stages.html#何が脅威に見えどう守るかが段階で変わる">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">自我の発達段階とは：何が脅威に見え、どう守るかが、段階で変わる</span><span class="reader-linkcard__sub">段階ごとの主な不安と、よく使われる防衛を、一枚の表で見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/developmental-stages.html#何が脅威に見えどう守るかが段階で変わる</span></span>
+</a>
 </div>
 
-表を上から下へ並べて読むと、順応から多元までの主な不安は、いま立っているところを失うことに向き、専門家・達成者・多元では、手前の段階へ引き戻されることにも向いています。自己保護では消されること、戦略家では自分の可能性や大切な原理に沿って生きられないこと、構築を自覚する段階ではほとんど誰にも理解されないことが、主な不安として書かれています。何が脅威に見え、どう守るかの違いは、この見方では、扱える細部と複雑さの側、つまり何を対象にでき、何の中から見ているかの側にあります。クック＝グロイターは、愛のような概念との関係も段階ごとに違って見えると書いていて、この読み物が Love と呼びたいものも、読む人の段階によって、別のものとして受け取られうる、と読めます。
+<!--MOVED-ANCHORS:developmental-stages.html-->
 
 このサイトは、同じ見方を一つずつの言葉に当て、段階の記述を根拠に、その言葉の受け取られ方を推測した表を作っています。この読み物に出てくる言葉では、次の表があります。
 
 <!--WORD-PEEKS:love,trust,kousou,psychological-safety,empathy,emotion,susumekata-project,susumekata-plan,susumekata-design,susumekata,susumekata-pm,falling-->
 
-各段階の記述と、ものの見方の広さスクリーナーの帯との対応は、[独立ページ「自我の発達段階とは」の第二部](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる)にあります。
-
 <details><summary>出典</summary>
 
 <!--REF:心理学-->
 
-出典：Deborah Layton Blakey (1978) "Affidavit of Deborah Layton Blakey Re the Threat and Possibility of Mass Suicide by Members of the People's Temple"（サンディエゴ州立大学の Jonestown Institute が公開している[書き起こし](https://jonestown.sdsu.edu/?p=18599)で本文照合済。第 1〜3 項と第 8 項）
-
-<!--REF:心理学-->
-
-出典：Cook-Greuter (2013) "[Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf)", prepublication version, revised Dec. 2013（本文照合済。頁は刷りの頁。防衛の総論（逃げる・闘う・固まる反射と心の防衛、意味づけが乱されたときの否認、脅威が大きいほど今の見方を固めること、一般には段階が後になるほど防衛的な動きの必要が減ることは p.9。不適応や病理がどの時期にも起きうることは p.10）、自己保護 p.27、順応 p.34、専門家 pp.39–40、達成者 pp.49–50、多元 pp.53・58–59、戦略家 pp.71–72、構成への気づき pp.84–85、概念との関係が段階で違う p.10、文章完成法 p.10。読んだ写しは、著者のサイト cook-greuter.com が公開していた PDF の、[Wayback Machine による 2021 年 10 月 28 日の保存](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf)）／O'Fallon (2020) "[States and STAGES: Waking up Developmentally](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf)", *Integral Review* 16(1)（本文照合済。段階を視点として定義する三つの問い p.18、一時的な状態と段階の区別 p.22、各段階で、次の段階へ移るのに要るがそれだけでは足りない状態 pp.28–29）。
-
-<!--REF:心理学-->
-
-出典：章の頭の乳児の育ち＝Bowlby (1958) "The nature of the child's tie to his mother", *International Journal of Psycho-Analysis* 39:350–373（本文照合済。[Stony Brook 大学の愛着研究のサイトにある組み直しの写し](https://psychology.psy.sunysb.edu/attachment/online/Bowlby_1958_childs%20tie.pdf)で読んだ。写しには誌面の頁が無いので、写しの枚数で示す。六か月ころからの中間の時期に、見知らぬ人を怖がって避け、母親へはっきり向くこと〔スピッツ 1946 ほかの研究〕は 11 枚目、六週ころから顔を見るとよく笑い、目を二つ描いた程度のお面にも笑うこと〔スピッツとウルフ 1946・アーレンス〕は 12 枚目）。
-
-原典を読むなら：クック＝グロイターの論文は、Wayback Machine の保存で全文を読めます。段階と防衛の総論は、刷りの p.9 から p.10 です。
+出典：Cook-Greuter (2013) "[Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf)", prepublication version, revised Dec. 2013（本文照合済。頁は刷りの頁。概念との関係が段階で違うことは p.10。段階ごとの不安と防衛の頁は、分けた先のページの出典にあります）。
 
 </details>
 
@@ -1180,6 +1161,7 @@ Love駆動開発は、手順の形をとりません。pjdhiro は、Love駆動�
 | 心で感じていることと物理が描く形の、構造の似かた（第二部の章を分けたもの） | [物理と、構造はどこまで似ているか](ldd-physics.html) |
 | 人の心は、本人が思っているとおりにできているのか（第四部の章を分けたもの） | [無意識とは](ldd-unconscious.html) |
 | 心は、何から、どうやって自分を守っているのか、その守りはどんなときにゆるむのか（第四部の二つの章を分けたもの） | [心理的防衛機制とは](defense-mechanisms.html) |
+| 段階ごとに、何が脅威に見え、どう守るか（第四部の章を分けたもの） | [自我の発達段階とは](developmental-stages.html) |
 | 各章に置いた出典（論文と本）を、分野ごとに一覧で | [出典と参照](love-driven-dev-refs.html) |
 
 ## このページの言葉

@@ -246,6 +246,10 @@ pjdhiro は、信頼という語が混乱する理由を、こう見ています
 
 <!--REF:心理学-->
 
+出典：Deborah Layton Blakey (1978) "Affidavit of Deborah Layton Blakey Re the Threat and Possibility of Mass Suicide by Members of the People's Temple"（サンディエゴ州立大学の Jonestown Institute が公開している[書き起こし](https://jonestown.sdsu.edu/?p=18599)で本文照合済。第 1〜3 項と第 8 項）
+
+<!--REF:心理学-->
+
 出典：Cook-Greuter (2013) "[Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf)", prepublication version, revised Dec. 2013（本文照合済。頁は刷りの頁。自己保護の信頼の低さ p.25、単純な感情 p.27、規則志向（Δ/3。LMF では順応に含む）の信頼 p.28、順応の感情 pp.33–35、専門家 pp.39–40、達成者 pp.44・49、多元 pp.56–57、戦略家 pp.67・69、構成への気づき pp.80・83。読んだ写しは、著者のサイト cook-greuter.com が公開していた PDF の、[Wayback Machine による 2021 年 10 月 28 日の保存](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf)）。
 
 <!--REF:心理学-->
@@ -680,7 +684,7 @@ pjdhiro は、創造の五段階を図にしたページで、この動きを、
 
 何を信頼と呼ぶかが段階で違って書かれていることは、信頼という語が主体の状態でどんな場合にも起きる、という pjdhiro の見方と同じ向きに読めます。
 
-安心の側は、「[発達の段階で、何が脅威に見えるかが変わる](love-driven-dev.html#ldd-stages)」の章の表につながります。何を失うことが脅威かが違えば、何があれば安心かも違って見えるはずです。表から読むと、順応の段階では仲間に入れてもらえていることが、専門家の段階では自分の専門を認められていることが、達成者の段階では前へ進めていることが、安心に近く見えるかもしれません。
+安心の側は、「自我の発達段階とは」の「[何が脅威に見え、どう守るかが、段階で変わる](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる)」の章の表につながります。何を失うことが脅威かが違えば、何があれば安心かも違って見えるはずです。表から読むと、順応の段階では仲間に入れてもらえていることが、専門家の段階では自分の専門を認められていることが、達成者の段階では前へ進めていることが、安心に近く見えるかもしれません。
 
 似た感じを分けられるかも、段階につながります。「[信頼と似た感じは、なぜ見分けにくいのか](#ldd-discern)」の章の表では、似た感情の細かな違いを見分けるのは、後の段階でした。信頼と、期待や信仰を分けて感じられるかも、段階で違うのかもしれません。
 
