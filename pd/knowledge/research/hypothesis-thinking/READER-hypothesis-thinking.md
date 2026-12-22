@@ -1,6 +1,6 @@
 # 仮説思考とは
 
-<!-- 工事中（2026-12-18）。reader/hypothesis-thinking.html に組み立てる（noindex）。読者に出すかは pjdhiro が決める。種類は標準ライブラリ（std-lib）。デューイ・パース・駆動源の章と、Love駆動開発の段の三つは「創造的思考とは」から言葉を変えずに移した（#270）。調べの控えは README.md。 -->
+<!-- 工事中（2026-12-18）。reader/hypothesis-thinking.html に組み立てる（noindex）。読者に出すかは pjdhiro が決める。種類は標準ライブラリ（std-lib）。デューイ・パース・駆動源の章と、Love駆動開発の段の三つは「創造的思考とは」から言葉を変えずに移した。調べの控えは README.md。 -->
 
 <div class="reader-lead glow-card" id="ht-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いに Claude が原典を調べて答え、仮説思考という語と、その思考を動かすものを解説しています。</p>

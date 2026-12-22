@@ -14,7 +14,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>根回しとは、何をすることなのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-<p>まだ答えていません。目次「<a href="interpersonal-skills.html">人間関係のスキルのガイド</a>」は、会議・根回し・交渉・対立を、組織が感情を処理するしくみとして読めないか、という見立てで並べています。この読みは、原典で確かめていません。</p>
+<p>まだ答えていません。目次「<a href="interpersonal-skills.html">人間関係のスキルのガイド</a>」は、会議・根回し・交渉・葛藤を、組織が感情を処理するしくみとして読めないか、という見立てで並べています。この読みは、原典で確かめていません。</p>
 </div>
 
 <!--UML:class 根回し-->

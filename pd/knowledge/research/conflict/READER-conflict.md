@@ -14,14 +14,14 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>葛藤とは何で、心の中の葛藤と、人と人の対立は、どうつながるのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-<p>まだ答えていません。目次「<a href="interpersonal-skills.html">人間関係のスキルのガイド</a>」は、会議・根回し・交渉・対立を、組織が感情を処理するしくみとして読めないか、という見立てで並べています。この読みは、原典で確かめていません。</p>
+<p>まだ答えていません。目次「<a href="interpersonal-skills.html">人間関係のスキルのガイド</a>」は、会議・根回し・交渉・葛藤を、組織が感情を処理するしくみとして読めないか、という見立てで並べています。この読みは、原典で確かめていません。</p>
 </div>
 
 <!--UML:class 葛藤-->
 
 <!--FIGURE:conflict-definition-->
 
-今は、「Love駆動開発と呼びたいもの β」の用語の「[葛藤](business-words.html#葛藤)」で、心の中の葛藤と、人と人の対立に触れているだけです。
+今は、「事業の言葉は、どこで誤解されるか」の「[葛藤](business-words.html#葛藤)」で、心の中の葛藤と、人と人の対立に触れているだけです。
 
 ## 🚧 工事中
 
