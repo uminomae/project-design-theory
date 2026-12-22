@@ -100,6 +100,9 @@
 <path d="M610.0,1454.0 L670.0,1454.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
 <rect x="20.0" y="1426" width="590" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="315.0" y="1461" font-size="18" text-anchor="middle" fill="#0f172a">「人間関係のスキル」</text>
+<path d="M730.0,1454.0 L670.0,1454.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="730.0" y="1426" width="590" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1025.0" y="1461" font-size="18" text-anchor="middle" fill="#0f172a">「心と身体の間」</text>
 <path d="M660.0,172 L670.0,156 L680.0,172 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
 <text x="670.0" y="1526" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、JSON の一項目ずつのアダプタ（目次のページが畳んで並べる）</text>
 </svg>

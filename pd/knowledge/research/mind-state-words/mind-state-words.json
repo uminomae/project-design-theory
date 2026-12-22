@@ -1534,6 +1534,16 @@
       "label": "気持ちと考えと体の感覚"
     },
     {
+      "id": "plu-body-1",
+      "stage": "pluralist",
+      "aspect": "emotion",
+      "source": "cg2013",
+      "page": "57",
+      "heading": "感情の扱い",
+      "ja": "（個人主義の形）体と心がつながっているという新しい感じがあり、経験が織り合わさった仕組みのようなものだと分かり始める",
+      "label": "体と心のつながり"
+    },
+    {
       "id": "str-emo-1",
       "stage": "strategist",
       "aspect": "emotion",
@@ -1552,6 +1562,16 @@
       "heading": "感情の扱い",
       "ja": "似た気持ちの細かな違いを見分ける。強い気持ちは、自分と人の中で見るべき大事なものの手がかりとして、関心の対象になる",
       "label": "強い気持ちは手がかり"
+    },
+    {
+      "id": "str-body-1",
+      "stage": "strategist",
+      "aspect": "emotion",
+      "source": "cg2013",
+      "page": "69",
+      "heading": "感情の扱い",
+      "ja": "さまざまな感覚と感情に感じ入ることが、どんな経験にも近づく道の一つになる。筋道立てた考えと、対象から離れた分析は、問題を見定めて解く全体の進め方の中に、まとめて入っている",
+      "label": "感覚と感情に感じ入る"
     },
     {
       "id": "str-trust-emo",
@@ -1582,6 +1602,16 @@
       "heading": "感情の扱い",
       "ja": "（自我への気づきの形）どんな感情も感じうるが、感じたり表したりしたそばから、その感情の確かさと適切さを問い直すことがある",
       "label": "感情の確かさを問い直す"
+    },
+    {
+      "id": "ca-body-1",
+      "stage": "construct-aware",
+      "aspect": "emotion",
+      "source": "cg2013",
+      "page": "81",
+      "heading": "感情の扱い",
+      "ja": "直観、体の状態、気持ち、夢などに触れることが増える。それらが、筋道立てた考えと同じくらい、経験の意味をつかむのに大切になりうる",
+      "label": "体の状態も知の源"
     },
     {
       "id": "uni-emo-2",
@@ -5295,6 +5325,102 @@
           "un-oth-2"
         ]
       }
+    },
+    {
+      "id": "mind-body-between-self-protective",
+      "word": "mind-body-between",
+      "stage": "self-protective",
+      "text": "間として見えるより、気分が悪い、腹が立つ、のような、ひとまとまりの具合として受け取られるのかもしれない。図の門や輪より、いまの具合が誰のせいで、どうすれば楽になるかに、目が向くのかもしれない",
+      "basis": {
+        "items": [
+          "sp-emo-2",
+          "sp-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-conformist",
+      "word": "mind-body-between",
+      "stage": "conformist",
+      "text": "体の調子がよければ気持ちも明るい、のような、周りでよく言われる言い方で受け取られるのかもしれない。受け入れられにくい気持ちが体に出ていても、自分のこととしては言われにくいのかもしれない",
+      "basis": {
+        "items": [
+          "conf-emo-2",
+          "conf-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-expert",
+      "word": "mind-body-between",
+      "stage": "expert",
+      "text": "体は体、気持ちは気持ちと分けて、どの仕組みの説明が正しいかの話として受け取られるのかもしれない。図は、自分の専門の基準で正しいかを確かめる相手に見えるのかもしれない",
+      "basis": {
+        "items": [
+          "exp-emo-3",
+          "ex-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-achiever",
+      "word": "mind-body-between",
+      "stage": "achiever",
+      "text": "測って確かめられる、原因と結果のつながりとして受け取られるのかもしれない。仕組みが分かれば、体調や気持ちを整えて目標に生かせるもの、に見えるのかもしれない",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-pluralist",
+      "word": "mind-body-between",
+      "stage": "pluralist",
+      "text": "説明される仕組みより、今ここで感じられるつながりとして受け取られるのかもしれない。気持ちと考えと体の感覚が影響し合う、という自分の体験に近く、部品に分けた図は、分けすぎに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "plu-emo-2",
+          "plu-body-1"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-strategist",
+      "word": "mind-body-between",
+      "stage": "strategist",
+      "text": "感じることと、筋道立てて考えることの、両方から近づくものとして受け取られるのかもしれない。図は、強い気持ちが何を知らせているのかを見る、手がかりの一つになるのかもしれない",
+      "basis": {
+        "items": [
+          "str-body-1",
+          "str-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-construct-aware",
+      "word": "mind-body-between",
+      "stage": "construct-aware",
+      "text": "体の状態は、考えと同じくらい頼りになる知らせとして受け取られるのかもしれない。一方で、心と身体に分ける言葉も、間を描いた図も、人が組み立てたものに見え、描いたそばから崩したくなるのかもしれない",
+      "basis": {
+        "items": [
+          "ca-body-1",
+          "ca-dismantle"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-unitive",
+      "word": "mind-body-between",
+      "stage": "unitive",
+      "text": "「心」も「身体」も「間」も、境の無い所に人が引いた区切りとして受け取られるのかもしれない。区切りは、通じ合うために要るものとして、そのまま使われるのかもしれない",
+      "basis": {
+        "items": [
+          "uni-emo-2",
+          "un-names"
+        ]
+      }
     }
   ],
   "tables": {
@@ -7896,6 +8022,59 @@
         {
           "stage": "unitive",
           "reading": "interpersonal-skills-unitive"
+        }
+      ],
+      "kind": "adapter"
+    },
+    {
+      "id": "mind-body-between",
+      "page": "consciousness-hypothesis",
+      "lang": "ja",
+      "term": "心と身体の間",
+      "yomi": "こころとからだのあいだ",
+      "title": "「心と身体の間」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「心と身体の間」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、体の感覚と、気持ちと、考えの扱いに触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠を「心と身体の間」の語に当てた Claude の推測です。",
+        "原典が、体と心のつながりを名指して書いているのは、多元の段階（個人主義の形・p.57）です。順応・専門家・達成者の説明には、体と心のつながりを名指した所が見つからなかったので、気持ちの扱い方や、確かめ方の記述を根拠にしました。",
+        "著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "mind-body-between-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "mind-body-between-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "mind-body-between-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "mind-body-between-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "mind-body-between-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "mind-body-between-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "mind-body-between-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "mind-body-between-unitive"
         }
       ],
       "kind": "adapter"
