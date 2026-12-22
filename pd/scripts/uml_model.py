@@ -13,10 +13,17 @@
 線の行き先は、印に書いた名のまま持つ。クラスの名に一字ずつ合うものだけを「resolved」にし、近い名を寄せない
 （「発達の段階」と「自我の発達段階」を同じとしない）。合わない名は、外の名（このサイトにクラスの無い語）として残す。
 
+クラスに合わない行き先には、理由（why）を添える（2026-12-23・pd/knowledge/research/uml-map/GAPS.md）：
+- 別の名のクラス：その名で始まるリンクか題のページが、別の名のクラスを形にしている
+- クラスでないページ：そのページはサイトにあるが、class の印を持たない（やり方・アダプタ・目次など）
+- 当たるページ無し：題にも、書いたページのリンクの字にも合わない（外の語か、字の違う名）
+
 使い方：python3 -I pd/scripts/uml_model.py [出力の json]
-  既定の出力は pd/knowledge/research/uml-map/uml-model.json
+  既定の出力は pd/knowledge/research/uml-map/uml-model.json。生成物で、git には入れない（2026-12-23）。
+  build-reader-lp.py が組み立ての終わりに作り直す。無ければ、このコマンドで作る。
 """
 import json
+import posixpath
 import re
 import subprocess
 import sys
@@ -54,7 +61,22 @@ def slug(p):
     return p.name.removeprefix("READER-").removesuffix(".md")
 
 
-def main(out=OUT):
+WHY = ("別の名のクラス", "クラスでないページ", "当たるページ無し")
+LINK = re.compile(r'\[([^\]]+)\]\(([^)#\s]+\.html)[^)]*\)|<a\b[^>]*?href="([^"#]+\.html)[^"]*"[^>]*>([^<]+)<')
+
+
+def linked_page(md, name):
+    """書いたページの本文で、その名で始まる字のリンクが指すページ（pages.json の path）。無ければ None"""
+    for m in LINK.finditer(md):
+        text, href = (m.group(1), m.group(2)) if m.group(2) else (m.group(4), m.group(3))
+        if text.strip().startswith(name) and "://" not in href:
+            path = posixpath.normpath(posixpath.join("reader", href))
+            return path if path.startswith(("cs/", "as/", "ks/", "blog/")) else "pd/" + path
+    return None
+
+
+def collect():
+    """今の印から組んだモデル（dict）。ファイルは書かない"""
     meta = page_meta()
     pages, errs = [], []
     for p in md_files():
@@ -174,6 +196,25 @@ def main(out=OUT):
     for e in edges:
         if e["kind"] in ("general", "assoc", "distinct") and not e["resolved"] and e["to"] in titles:
             e["toPagePath"] = titles[e["to"]]
+    class_at = {f"pd/reader/{v['slug']}.html": k for k, v in classes.items()}
+    kinds = {sp["path"]: sp.get("knowledgeType") for sp in site}
+    mds = {r["slug"]: (REPO / r["md"]).read_text(encoding="utf-8") for r in pages}
+    off = [e for e in edges if e["kind"] in ("assoc", "distinct") and not e["resolved"]]
+    found = {}  # 同じ名は、どれか一枚でページが分かれば、ほかの枚でもそのページと読む
+    for e in off:
+        path = e.get("toPagePath") or linked_page(mds[e["page"]], e["to"])
+        if path in kinds:
+            found.setdefault(e["to"], path)
+    for e in off:
+        path = found.get(e["to"])
+        if path not in kinds:
+            e["why"] = WHY[2]
+            continue
+        e["toPagePath"] = path
+        if path in class_at:
+            e["why"], e["toClass"] = WHY[0], class_at[path]
+        else:
+            e["why"], e["toKind"] = WHY[1], kinds[path]
     unresolved = {}
     for e in edges:
         if e["kind"] in ("general", "assoc", "distinct") and not e["resolved"]:
@@ -181,9 +222,11 @@ def main(out=OUT):
     model = {
         "_about": "全ページの UML の印を一つに集めたモデル。pd/scripts/uml_model.py が正本 md の印から作る。手で直さない。"
                   "線の行き先は印に書いた名のまま。resolved はクラスの名に一字ずつ合うときだけ真。"
-                  "toPagePath は、クラスに合わない名がサイトのページの題（「とは」と副題を除く）に一字ずつ合うときの、そのページ。",
+                  "toPagePath は、クラスに合わない名が、サイトのページの題（「とは」と副題を除く）に一字ずつ合うか、書いたページのリンクの字の頭に合うときの、そのページ。"
+                  "why は、関連と区別の行き先がクラスに合わない理由（WHY の三つ）。",
         "counts": {"pages": len(pages), "classes": len(classes),
                    "byForm": {f: sum(f in r["form"] for r in pages) for f in ("class", "operations", "interface", "tests", "instances")},
+                   "why": {k: {w: sum(e["kind"] == k and e.get("why") == w for e in edges) for w in WHY} for k in ("assoc", "distinct")},
                    "byEdge": {k: sum(e["kind"] == k for e in edges) for k in sorted({e["kind"] for e in edges})}},
         "classes": classes,
         "pages": pages,
@@ -191,6 +234,12 @@ def main(out=OUT):
         "unresolvedNames": dict(sorted(unresolved.items())),
         "errors": errs,
     }
+    return model
+
+
+def main(out=OUT):
+    model = collect()
+    errs = model["errors"]
     Path(out).parent.mkdir(parents=True, exist_ok=True)
     Path(out).write_text(json.dumps(model, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(json.dumps(model["counts"], ensure_ascii=False))

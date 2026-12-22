@@ -40,3 +40,6 @@ cs/resources/
 # Python のキャッシュ
 __pycache__/
 *.pyc
+
+# 全ページの UML の印を集めたモデル。pd/scripts/uml_model.py が作る生成物で、組み立てのたびに作り直す（2026-12-23）
+pd/knowledge/research/uml-map/uml-model.json

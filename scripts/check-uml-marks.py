@@ -50,6 +50,7 @@ sys.path.insert(0, str(PD / "scripts"))
 import uml_class_marks  # noqa: E402
 import uml_practice_marks  # noqa: E402
 import uml_form_marks  # noqa: E402
+import uml_model  # noqa: E402
 
 FIGURES = PD / "knowledge/research/concept-pages/concept-figures.json"
 PAGES = PD / "knowledge/research/concept-pages/concept-pages.json"
@@ -313,13 +314,13 @@ def scope_notes(classes, marked):
               if "<!--CP:five-stages-->" not in md or "<!--CP:stage-reception-->" not in md]
     if noface:
         out.append(f"§8.5：サイトの二つの «interface» を実現する部品の印が無い class のページ {len(noface)} 枚：{short(noface)}")
-    stray = set()
-    for p, (rel, md, bad) in marked.items():
-        for k, who in re.findall(r"<!--UML:(assoc|distinct) ([^|]+?)\s*\|", md):
-            if who.strip() not in classes:
-                stray.add(f"{p}→{who.strip()}")
-    if stray:
-        out.append(f"§8.5：assoc・distinct の相手が、どのページの class の名でもない {len(stray)} 本：{short(stray)}")
+    # 理由の分け方は、全ページの印を集めたモデル（pd/scripts/uml_model.py）と同じものを引く（2026-12-23）
+    for k, ja in (("assoc", "関連"), ("distinct", "«区別»")):
+        off = [e for e in uml_model.collect()["edges"] if e["kind"] == k and e.get("why")]
+        if off:
+            why = "・".join(f"{w} {n}" for w in uml_model.WHY if (n := sum(e["why"] == w for e in off)))
+            out.append(f"§8.5：{ja}（{k}）の相手が、どのページの class の名でもない {len(off)} 本（{why}）："
+                       + short({f"{e['page']}→{e['to']}" for e in off}))
     return out
 
 
