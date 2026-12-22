@@ -54,7 +54,7 @@
 <polyline points="270,165.0 392.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">脱中心化</text>
-<text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">«区別» 観る側へ一歩移る形が近い</text>
+<text x="145" y="276" font-size="14" text-anchor="middle" fill="#334155">«区別» 観る側へ一歩移る形が近い</text>
 <polyline points="392.0,257.0 270,257.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,249.0 L270,257.0 L286.0,265.0" fill="none" stroke="#334155" stroke-width="2"/>
 <polyline points="600,448 600.0,428.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,412 L608.0,428.0 L592.0,428.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="612" y="440" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 言い方</text>

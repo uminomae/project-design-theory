@@ -44,14 +44,16 @@
 <a class="uml-link" href="capacity-after-ai.html" aria-label="AI の時代に差になるスキルのページへ"><title>AI の時代に差になるスキルのページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="68" font-size="16" text-anchor="middle" fill="#0f172a">AI の時代に差になるスキル</text>
-<text x="145" y="92" font-size="11" text-anchor="middle" fill="#334155">新しい名前が、いま人の差になるかを仮説で考える</text>
+<text x="145" y="86" font-size="12" text-anchor="middle" fill="#334155">新しい名前が、いま人の差になるかを仮説</text>
+<text x="145" y="100" font-size="12" text-anchor="middle" fill="#334155">で考える</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,73.0 373.0,124" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="thinking-dispositions.html" aria-label="思考を動かす構えと体力のページへ"><title>思考を動かす構えと体力のページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="160" font-size="18" text-anchor="middle" fill="#0f172a">思考を動かす構えと体力</text>
-<text x="145" y="184" font-size="11" text-anchor="middle" fill="#334155">やり抜く力や成長の構えのような、構えや気質の名前の中身</text>
+<text x="145" y="178" font-size="12" text-anchor="middle" fill="#334155">やり抜く力や成長の構えのような、</text>
+<text x="145" y="192" font-size="12" text-anchor="middle" fill="#334155">構えや気質の名前の中身</text>
 <path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,165.0 373.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
@@ -73,7 +75,7 @@
 <text x="600.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">教育の側で付いた名前</text>
 <line x1="870.0" y1="504" x2="870.0" y2="538" stroke="#334155" stroke-width="2"/>
 <rect x="750.0" y="538" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="870.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">計算機と AI の側で付いた名前</text>
+<text x="870.0" y="573" font-size="15" text-anchor="middle" fill="#0f172a">計算機と AI の側で付いた名前</text>
 <rect x="20" y="628" width="1160" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="662" font-size="17" text-anchor="start" fill="#0f172a">{一覧の年と出典を、その名前を初めて使った年と人と読まない}</text>
 <text x="36" y="694" font-size="17" text-anchor="start" fill="#0f172a">{なぜ今かの四つの分け方を、原典のどれかが言っていることと読まない}</text>

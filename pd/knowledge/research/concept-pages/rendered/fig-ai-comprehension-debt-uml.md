@@ -17,7 +17,7 @@
 <text x="180" y="40" font-size="17" text-anchor="middle" fill="#64748b">関連（考え方を書いたページ）4 枚</text>
 <text x="1320" y="40" font-size="17" text-anchor="middle" fill="#64748b">«use»（やり方を書いたページ）2 枚</text>
 <rect x="30" y="80" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="103" font-size="15" fill="#0f172a">昔から積もった理解負債は、AI で</text>
+<text x="40" y="95" font-size="13" fill="#0f172a">昔から積もった理解負債は、AI</text><text x="40" y="110" font-size="13" fill="#0f172a">で清算されるのか</text>
 <rect x="30" y="120" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="40" y="143" font-size="15" fill="#0f172a">負債とは</text>
 <rect x="30" y="160" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
@@ -25,7 +25,7 @@
 <rect x="30" y="200" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="40" y="223" font-size="15" fill="#0f172a">Love駆動開発と呼びたいもの</text>
 <rect x="1170" y="80" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="1180" y="103" font-size="15" fill="#0f172a">AI の弱点を使い、コアは自分で書</text>
+<text x="1180" y="103" font-size="15" fill="#0f172a">AI の弱点を使い、コアは自分で書く</text>
 <rect x="1170" y="120" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="1180" y="143" font-size="15" fill="#0f172a">AI 協働状況のテスト</text>
 <path d="M570,156 C430,156 470,97.0 330,97.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>

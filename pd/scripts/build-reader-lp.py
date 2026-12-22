@@ -2462,6 +2462,18 @@ def link_assumption_phrases(html: str, src_name: str) -> str:
     return html
 
 
+# 雛形の LLM 向けの案内と機械可読要約は「これは「題」のページです。」に説明文を続ける。説明文がもう「（工事中）」を持つのに、
+# 頭にも「のページです（工事中）。」と書くと、同じ行に工事中が二度出る（2026-12-22・読み物のレビュー）。状態は説明文の側の一度にする
+DOUBLE_DRAFT = re.compile(r"のページです（工事中[^）]*）。[^\n]*?（工事中(?:・[^）]*)?）")
+
+
+def check_double_draft(page: str, tpl_name: str) -> None:
+    hits = [m.group(0)[:40] + "…" for m in DOUBLE_DRAFT.finditer(page)]
+    if hits:
+        sys.exit(f"ERROR: 案内か要約に「（工事中）」が二度ある（{tpl_name}）。説明文が工事中を言うなら、頭の「のページです」の後の（工事中）を外す：\n  "
+                 + "\n  ".join(hits))
+
+
 def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     md = SRC.read_text(encoding="utf-8")
 
@@ -2648,6 +2660,7 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
         )
 
     page = TPL.read_text(encoding="utf-8")
+    check_double_draft(page, TPL.name)
     page = page.replace("<!--BODY-->", html).replace("<!--UPDATED-->", UPDATED_MARK)
     page = mark_overview(page, STYLE)
     page = mark_overview_end(page)

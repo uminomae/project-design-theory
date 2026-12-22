@@ -28,21 +28,24 @@
 <a class="uml-link" href="soft-skills.html" aria-label="ソフトスキル・非認知能力のページへ"><title>ソフトスキル・非認知能力のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="68" font-size="17" text-anchor="middle" fill="#0f172a">ソフトスキル・非認知能力</text>
-<text x="145" y="92" font-size="11" text-anchor="middle" fill="#334155">構えや気質に付けた名前と、測ろうとしてきたこと</text>
+<text x="145" y="86" font-size="12" text-anchor="middle" fill="#334155">構えや気質に付けた名前と、</text>
+<text x="145" y="100" font-size="12" text-anchor="middle" fill="#334155">測ろうとしてきたこと</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,73.0 316.0,124" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="defense-mechanisms.html" aria-label="心理的防衛機制のページへ"><title>心理的防衛機制のページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
-<text x="145" y="184" font-size="11" text-anchor="middle" fill="#334155">心が自分を守る仕方が、考えの受け取り方に入り込む</text>
+<text x="145" y="178" font-size="12" text-anchor="middle" fill="#334155">心が自分を守る仕方が、考えの受け取り方</text>
+<text x="145" y="192" font-size="12" text-anchor="middle" fill="#334155">に入り込む</text>
 <path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,165.0 316.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
-<text x="145" y="276" font-size="11" text-anchor="middle" fill="#334155">心の育ちの段階が、考えの受け取り方に入り込む</text>
+<text x="145" y="270" font-size="12" text-anchor="middle" fill="#334155">心の育ちの段階が、考えの受け取り方に入</text>
+<text x="145" y="284" font-size="12" text-anchor="middle" fill="#334155">り込む</text>
 <path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,257.0 316.0,208" fill="none" stroke="#334155" stroke-width="2"/>
@@ -66,7 +69,7 @@
 <line x1="195.0" y1="516" x2="195.0" y2="550" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#並べて見えること" aria-label="「考えるべき場面に気づくこと」の章へ"><title>「考えるべき場面に気づくこと」の章へ</title>
 <rect x="75.0" y="550" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="195.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">考えるべき場面に気づくこと</text>
+<text class="uml-link__name" x="195.0" y="585" font-size="16" text-anchor="middle" fill="#0f172a">考えるべき場面に気づくこと</text>
 </a>
 <line x1="465.0" y1="516" x2="465.0" y2="550" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#並べて見えること" aria-label="「考えに向かい楽しむこと」の章へ"><title>「考えに向かい楽しむこと」の章へ</title>

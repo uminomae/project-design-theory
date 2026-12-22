@@ -43,7 +43,7 @@
 <a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
-<text x="145" y="184" font-size="14" text-anchor="middle" fill="#334155">木がどう見えるかと、心の育ちの段階</text>
+<text x="145" y="184" font-size="13" text-anchor="middle" fill="#334155">木がどう見えるかと、心の育ちの段階</text>
 <path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,165.0 306.5,165.0" fill="none" stroke="#334155" stroke-width="2"/>

@@ -117,6 +117,23 @@ def steps(md):
     return ops
 
 
+def _em(s):
+    """字の幅の見積もり（全角を 1、半角を 0.6 字）"""
+    return sum(0.6 if ord(c) < 0x2E80 else 1.0 for c in s)
+
+
+def _two_lines(t, fs, room):
+    """t を二行に折る。一行目は room に収まる所までの、読点・中黒・ダッシュの後で切り、無ければ字の境で切る。
+    二行目の頭に句読点を置かない"""
+    fit = max((i for i in range(1, len(t) + 1) if _em(t[:i]) * fs <= room), default=1)
+    cut = next((i + 1 for i in range(fit - 1, max(0, fit - 12), -1) if t[i] in "、・—） "), None) if fit < len(t) else fit
+    if not cut:
+        cut = fit
+        while 1 < cut < len(t) and t[cut] in "、。・）」":
+            cut -= 1
+    return [t[:cut].rstrip(), t[cut:].strip()]
+
+
 def draw(m):
     """中にクラスと操作、左に関連のページ、右に «use» のページを並べる（試し）"""
     e = html.escape
@@ -139,7 +156,20 @@ def draw(m):
             y = top + j * (ph + gap)
             pos[p] = y + ph / 2
             o.append(f'<rect x="{x}" y="{y}" width="{w}" height="{ph}" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>')
-            o.append(f'<text x="{x + 10}" y="{y + 23}" font-size="15" fill="#0f172a">{e(m["titles"].get(p, p)[:17])}</text>')
+            # 題は切らない（2026-12-22。前は 17 字で切り、末尾が欠けた）。一行に収まらなければ 13 の字で二行に折り、
+            # それでも収まらなければ二行のまま字を小さくする
+            t = m["titles"].get(p, p)
+            room = w - 20
+            if _em(t) * 15 <= room:
+                o.append(f'<text x="{x + 10}" y="{y + 23}" font-size="15" fill="#0f172a">{e(t)}</text>')
+            else:
+                fs = 13
+                lines = _two_lines(t, fs, room)
+                while fs > 10 and max(_em(s) for s in lines) * fs > room:
+                    fs -= 1
+                    lines = _two_lines(t, fs, room)
+                o.append(f'<text x="{x + 10}" y="{y + 15}" font-size="{fs}" fill="#0f172a">{e(lines[0])}</text>'
+                         f'<text x="{x + 10}" y="{y + 30}" font-size="{fs}" fill="#0f172a">{e(lines[1])}</text>')
         return pos
     lp, rp = col(ap, 30, 300), col(up, 1170, 300)
     oy = {n: cy + 52 + rh * (i + 1) - 20 for i, (n, _, _) in enumerate(m["ops"])}

@@ -78,6 +78,6 @@
 <line x1="870.0" y1="416" x2="870.0" y2="450" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#恐れの種類の陰に隠れる細かな事柄" aria-label="「恐れから数え直した穴の種類」の章へ"><title>「恐れから数え直した穴の種類」の章へ</title>
 <rect x="750.0" y="450" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="870.0" y="485" font-size="17" text-anchor="middle" fill="#0f172a">恐れから数え直した穴の種類</text>
+<text class="uml-link__name" x="870.0" y="485" font-size="16" text-anchor="middle" fill="#0f172a">恐れから数え直した穴の種類</text>
 </a>
 </svg>

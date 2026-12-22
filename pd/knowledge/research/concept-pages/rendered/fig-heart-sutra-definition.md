@@ -18,13 +18,13 @@
 <p class="fig-title"><b>般若心経のクラス図</b> <a class="info-i" href="#fig-heart-sutra-definition-props" aria-label="般若心経のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-heart-sutra-definition" data-zoom data-zoom-title="般若心経のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 812" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="般若心経のクラス図。真ん中の箱は、般若心経という一つの経典を、般若経の一つ（実例）として描く（モデルの層。教えを短い本文にまとめた経の一つ）。性質は四つ：五蘊はみな空と説く。空の中では対が立たない。咒で結ぶ。短い小本と、序と結びの付いた大本の形がある。空の読みの並びは、中観・唯識・華厳・禅・真言（網の層。下位クラスではない）。網の層で、不二（非二元）・大品般若・止観・Love駆動開発につながる。創造の5段階と段階の受け取られ方の二つの切り口を実現する。制約は五つ：仏教の教えを勧めるものと読まない、学派の読みのどれかを正しいと読まない、空を何も無いことと読まない、恐怖が無いを不安が無いと読まない、成り立ちの論争のどちらかに立って読まない。">
-<rect width="1200" height="812" fill="#ffffff"/>
-<rect x="410.0" y="110" width="380" height="302" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 836" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="般若心経のクラス図。真ん中の箱は、般若心経という一つの経典を、般若経の一つ（実例）として描く（モデルの層。教えを短い本文にまとめた経の一つ）。性質は四つ：五蘊はみな空と説く。空の中では対が立たない。咒で結ぶ。短い小本と、序と結びの付いた大本の形がある。空の読みの並びは、中観・唯識・華厳・禅・真言（網の層。下位クラスではない）。網の層で、不二（非二元）・大品般若・止観・Love駆動開発につながる。創造の5段階と段階の受け取られ方の二つの切り口を実現する。制約は五つ：仏教の教えを勧めるものと読まない、学派の読みのどれかを正しいと読まない、空を何も無いことと読まない、恐怖が無いを不安が無いと読まない、成り立ちの論争のどちらかに立って読まない。">
+<rect width="1200" height="836" fill="#ffffff"/>
+<rect x="410.0" y="110" width="380" height="326" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">般若心経 : 般若経</text>
 <line x1="488" y1="162" x2="712" y2="162" stroke="#0f172a" stroke-width="2"/>
 <text x="790.0" y="100" font-size="15" text-anchor="end" fill="#2e3a6e">モデルの層：一つの物（実例）</text>
-<text x="612" y="436" font-size="15" text-anchor="start" fill="#334155">教えを短い本文にまとめた経の一つ</text>
+<text x="612" y="460" font-size="15" text-anchor="start" fill="#334155">教えを短い本文にまとめた経の一つ</text>
 <rect x="410.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="485.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
 <polyline points="485.0,70 485.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M477.0,94.0 L485.0,110 L493.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
@@ -43,8 +43,9 @@
 <text class="uml-link__name" x="428.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">結び = 咒で結ぶ</text>
 </a>
 <a class="uml-link" href="#般若心経という名はどこから来たか" aria-label="性質「形」の章へ"><title>性質「形」の章へ</title>
-<rect class="uml-link__hit" x="416.0" y="353" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="428.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">形 = 短い小本と、序と結びの付いた大本</text>
+<rect class="uml-link__hit" x="416.0" y="353" width="368" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="428.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">形 = 短い小本と、序と結びの付いた大</text>
+<text class="uml-link__name" x="428.0" y="411" font-size="19" text-anchor="start" fill="#0f172a">本</text>
 </a>
 <text x="20" y="26" font-size="15" text-anchor="start" fill="#334155">網の層：語と概念のつながり</text>
 <a class="uml-link" href="nondual.html" aria-label="不二（非二元）のページへ"><title>不二（非二元）のページへ</title>
@@ -85,41 +86,41 @@
 </a>
 <polyline points="790.0,134 890,134 890,148 914.0,148.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,148 L914.0,156.0 L914.0,140.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="898" y="192" font-size="14" text-anchor="start" fill="#334155">実現</text>
-<line x1="600" y1="448" x2="600" y2="446" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/>
-<text x="612" y="440" font-size="16" text-anchor="start" fill="#334155">網の層：空の読み（読みの並び。下位クラスではない）</text>
-<line x1="12" y1="448" x2="1035.0" y2="448" stroke="#334155" stroke-width="2"/>
-<line x1="165.0" y1="448" x2="165.0" y2="482" stroke="#334155" stroke-width="2"/>
+<line x1="600" y1="472" x2="600" y2="470" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="612" y="464" font-size="16" text-anchor="start" fill="#334155">網の層：空の読み（読みの並び。下位クラスではない）</text>
+<line x1="12" y1="472" x2="1035.0" y2="472" stroke="#334155" stroke-width="2"/>
+<line x1="165.0" y1="472" x2="165.0" y2="506" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#般若心経はこれまでどう言われてきたか" aria-label="「中観」の章へ"><title>「中観」の章へ</title>
-<rect x="35.0" y="482" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="165.0" y="517" font-size="17" text-anchor="middle" fill="#0f172a">中観</text>
+<rect x="35.0" y="506" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="165.0" y="541" font-size="17" text-anchor="middle" fill="#0f172a">中観</text>
 </a>
-<line x1="455.0" y1="448" x2="455.0" y2="482" stroke="#334155" stroke-width="2"/>
+<line x1="455.0" y1="472" x2="455.0" y2="506" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#般若心経はこれまでどう言われてきたか" aria-label="「唯識」の章へ"><title>「唯識」の章へ</title>
-<rect x="325.0" y="482" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="455.0" y="517" font-size="17" text-anchor="middle" fill="#0f172a">唯識</text>
+<rect x="325.0" y="506" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="455.0" y="541" font-size="17" text-anchor="middle" fill="#0f172a">唯識</text>
 </a>
-<line x1="745.0" y1="448" x2="745.0" y2="482" stroke="#334155" stroke-width="2"/>
+<line x1="745.0" y1="472" x2="745.0" y2="506" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#般若心経はこれまでどう言われてきたか" aria-label="「華厳」の章へ"><title>「華厳」の章へ</title>
-<rect x="615.0" y="482" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="745.0" y="517" font-size="17" text-anchor="middle" fill="#0f172a">華厳</text>
+<rect x="615.0" y="506" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="745.0" y="541" font-size="17" text-anchor="middle" fill="#0f172a">華厳</text>
 </a>
-<line x1="1035.0" y1="448" x2="1035.0" y2="482" stroke="#334155" stroke-width="2"/>
+<line x1="1035.0" y1="472" x2="1035.0" y2="506" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#般若心経はこれまでどう言われてきたか" aria-label="「禅」の章へ"><title>「禅」の章へ</title>
-<rect x="905.0" y="482" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1035.0" y="517" font-size="17" text-anchor="middle" fill="#0f172a">禅</text>
+<rect x="905.0" y="506" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1035.0" y="541" font-size="17" text-anchor="middle" fill="#0f172a">禅</text>
 </a>
-<line x1="12" y1="548" x2="600.0" y2="548" stroke="#334155" stroke-width="2"/>
-<line x1="12" y1="448" x2="12" y2="548" stroke="#334155" stroke-width="2"/>
-<line x1="600.0" y1="548" x2="600.0" y2="582" stroke="#334155" stroke-width="2"/>
+<line x1="12" y1="572" x2="600.0" y2="572" stroke="#334155" stroke-width="2"/>
+<line x1="12" y1="472" x2="12" y2="572" stroke="#334155" stroke-width="2"/>
+<line x1="600.0" y1="572" x2="600.0" y2="606" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#般若心経はこれまでどう言われてきたか" aria-label="「真言」の章へ"><title>「真言」の章へ</title>
-<rect x="470.0" y="582" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="600.0" y="617" font-size="17" text-anchor="middle" fill="#0f172a">真言</text>
+<rect x="470.0" y="606" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="600.0" y="641" font-size="17" text-anchor="middle" fill="#0f172a">真言</text>
 </a>
-<rect x="20" y="672" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="706" font-size="17" text-anchor="start" fill="#0f172a">{学派の読みのどれかを、正しいと読まない}</text>
-<text x="36" y="738" font-size="17" text-anchor="start" fill="#0f172a">{空を、何も無いことと読まない}</text>
-<text x="36" y="770" font-size="17" text-anchor="start" fill="#0f172a">{恐怖が無いを、不安が無いと読まない}</text>
-<polyline points="790.0,392 1192,392 1192,732.0 1180,732.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<rect x="20" y="696" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="730" font-size="17" text-anchor="start" fill="#0f172a">{学派の読みのどれかを、正しいと読まない}</text>
+<text x="36" y="762" font-size="17" text-anchor="start" fill="#0f172a">{空を、何も無いことと読まない}</text>
+<text x="36" y="794" font-size="17" text-anchor="start" fill="#0f172a">{恐怖が無いを、不安が無いと読まない}</text>
+<polyline points="790.0,416 1192,416 1192,756.0 1180,756.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>般若心経を、般若経の一つの経典（実例）として見て、語と概念の網を添える（ページの印から描いた図）</figcaption>
 </figure>

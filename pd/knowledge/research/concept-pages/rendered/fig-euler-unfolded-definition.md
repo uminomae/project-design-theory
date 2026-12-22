@@ -50,7 +50,8 @@
 <a class="uml-link" href="euler-formula.html" aria-label="オイラーの式のページへ"><title>オイラーの式のページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">オイラーの式</text>
-<text x="145" y="184" font-size="11" text-anchor="middle" fill="#334155">円の上を回る点と、等式の五つの数を説明する独立ページ</text>
+<text x="145" y="178" font-size="12" text-anchor="middle" fill="#334155">円の上を回る点と、等式の五つの数を説明</text>
+<text x="145" y="192" font-size="12" text-anchor="middle" fill="#334155">する独立ページ</text>
 <path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,165.0 354.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
@@ -64,7 +65,8 @@
 <a class="uml-link" href="julia-potential.html" aria-label="起業家の漸化式のページへ"><title>起業家の漸化式のページへ</title>
 <rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">起業家の漸化式</text>
-<text x="145" y="368" font-size="11" text-anchor="middle" fill="#334155">円が真理のように扱われる話（円の雲）につながる</text>
+<text x="145" y="362" font-size="12" text-anchor="middle" fill="#334155">円が真理のように扱われる話（円の雲）</text>
+<text x="145" y="376" font-size="12" text-anchor="middle" fill="#334155">につながる</text>
 <path transform="translate(250 320) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,349.0 354.0,349.0" fill="none" stroke="#334155" stroke-width="2"/>

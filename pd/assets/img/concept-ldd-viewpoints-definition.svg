@@ -54,7 +54,8 @@
 <a class="uml-link" href="decision-making.html" aria-label="意思決定のページへ"><title>意思決定のページへ</title>
 <rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">意思決定</text>
-<text x="145" y="368" font-size="11" text-anchor="middle" fill="#334155">円の半径 1 を、人はどこで知るのか、という問い</text>
+<text x="145" y="362" font-size="12" text-anchor="middle" fill="#334155">円の半径 1 を、人はどこで知るのか、</text>
+<text x="145" y="376" font-size="12" text-anchor="middle" fill="#334155">という問い</text>
 <path transform="translate(250 320) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,349.0 354.5,349.0" fill="none" stroke="#334155" stroke-width="2"/>

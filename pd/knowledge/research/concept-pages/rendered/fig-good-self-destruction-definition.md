@@ -33,7 +33,8 @@
 <a class="uml-link" href="trust.html" aria-label="信頼のページへ"><title>信頼のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">信頼</text>
-<text x="145" y="92" font-size="11" text-anchor="middle" fill="#334155">理想化と信頼は、どう違うのか（本人の見方を置いた章）</text>
+<text x="145" y="86" font-size="12" text-anchor="middle" fill="#334155">理想化と信頼は、どう違うのか（本人の見</text>
+<text x="145" y="100" font-size="12" text-anchor="middle" fill="#334155">方を置いた章）</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,73.0 335.0,124" fill="none" stroke="#334155" stroke-width="2"/>
@@ -65,7 +66,7 @@
 <line x1="455.0" y1="492" x2="455.0" y2="526" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#良いの自滅という言葉" aria-label="「一人ひとりの良さが全体では逆に出る」の章へ"><title>「一人ひとりの良さが全体では逆に出る」の章へ</title>
 <rect x="325.0" y="526" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="455.0" y="561" font-size="17" text-anchor="middle" fill="#0f172a">一人ひとりの良さが全体では逆に出る</text>
+<text class="uml-link__name" x="455.0" y="561" font-size="14" text-anchor="middle" fill="#0f172a">一人ひとりの良さが全体では逆に出る</text>
 </a>
 <line x1="745.0" y1="492" x2="745.0" y2="526" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#良いの自滅という言葉" aria-label="「規範として見張るほど逆が働く」の章へ"><title>「規範として見張るほど逆が働く」の章へ</title>

@@ -38,7 +38,7 @@
 <a class="uml-link" href="self-stage-circle.html" aria-label="自他と認知の円のページへ"><title>自他と認知の円のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">自他と認知の円</text>
-<text x="145" y="92" font-size="12" text-anchor="middle" fill="#334155">同じ記述から四つを取り、試しの図で動かす</text>
+<text x="145" y="92" font-size="11" text-anchor="middle" fill="#334155">同じ記述から四つを取り、試しの図で動かす</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,73.0 344.5,124" fill="none" stroke="#334155" stroke-width="2"/>

@@ -56,28 +56,29 @@
 <a class="uml-link" href="defense-mechanisms.html" aria-label="心理的防衛機制のページへ"><title>心理的防衛機制のページへ</title>
 <rect x="20" y="40" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="62" font-size="18" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
-<text x="145" y="82" font-size="11" text-anchor="middle" fill="#334155">守りが固いほど、照らされた穴を受け容れにくい</text>
+<text x="145" y="82" font-size="10" text-anchor="middle" fill="#334155">守りが固いほど、照らされた穴を受け容れにくい</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,65.0 306.5,124" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="100" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="122" font-size="18" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
-<text x="145" y="142" font-size="11" text-anchor="middle" fill="#334155">プロジェクトを駆動するものを、pjdhiro が自分を観察して書いた中心の読み物</text>
+<text x="145" y="136" font-size="10" text-anchor="middle" fill="#334155">プロジェクトを駆動するものを、pjdhiro</text>
+<text x="145" y="146" font-size="10" text-anchor="middle" fill="#334155">が自分を観察して書いた中心の読み物</text>
 <path transform="translate(250 104) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,125.0 306.5,125.0" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="via-vulnerability.html" aria-label="脆弱性から全体を知る手法のページへ"><title>脆弱性から全体を知る手法のページへ</title>
 <rect x="20" y="160" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="182" font-size="17" text-anchor="middle" fill="#0f172a">脆弱性から全体を知る手法</text>
-<text x="145" y="202" font-size="14" text-anchor="middle" fill="#334155">穴を見つける（問う量・確かめる量）</text>
+<text x="145" y="202" font-size="13" text-anchor="middle" fill="#334155">穴を見つける（問う量・確かめる量）</text>
 <path transform="translate(250 164) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,185.0 306.5,185.0" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
 <rect x="20" y="220" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="242" font-size="18" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
-<text x="145" y="262" font-size="11" text-anchor="middle" fill="#334155">同じ言葉が、人によって違う意味で受け取られる</text>
+<text x="145" y="262" font-size="10" text-anchor="middle" fill="#334155">同じ言葉が、人によって違う意味で受け取られる</text>
 <path transform="translate(250 224) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,245.0 306.5,245.0" fill="none" stroke="#334155" stroke-width="2"/>

@@ -6,7 +6,8 @@
   status が live の図だけを、ここで figure に組んで差し込み、none・draft・stale の印は消す（古い図を隠すのは JSON の
   status を stale にするだけ）。JSON に無い id は止める。
 - <!--CP:five-stages-->：創造の5段階の章（題は「創造の5段階にあてはめると」）の印。消す代わりに、見出しのすぐ下に、
-  創造の五段階の図を小窓で開くボタン「創造の5段階の図」を置き、図そのものは hidden の figure（data-peek）として章に置く。
+  創造の五段階の図を小窓で開くボタン「創造の5段階の図」を置き（図の alt も、本文とボタンにそろえて「創造の5段階の図」で始め、
+  図の中の題「創造の五段階：構造とプロセス」は、図の字のまま引く・2026-12-22）、図そのものは hidden の figure（data-peek）として章に置く。
   創造とは（cs）へのリンクは、ボタンでなく、小窓の中の図のキャプションに置く。小窓は reader-peek.js の図の小窓
   （新しく作らない）。図は Love駆動開発と同じ Ver.1.3。どの概念ページも、印さえあれば同じ形になる（2026-12-09）。
   章の id は、題を変える前の「創造の5段階」を保つ（keep_ids。ほかから張ったリンクを切らない）。
@@ -36,7 +37,7 @@ FIVE_TOOLS = (
     f'<a class="cp-stage-tools__btn" href="#{FIVE_FIG_ID}">創造の5段階の図</a>\n'
     '</div>\n\n'
     f'<figure class="glow-card reader-figure" id="{FIVE_FIG_ID}" data-peek data-peek-title="創造の5段階" hidden>'
-    '<img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の五段階：構造とプロセス（Five Stages of Creation）。'
+    '<img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。'
     '場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。'
     '状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、'
     '渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、'

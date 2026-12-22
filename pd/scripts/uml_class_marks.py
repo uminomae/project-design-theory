@@ -336,9 +336,38 @@ def text(x, y, s, size=22, anchor="middle", weight=None, fill=INK):
 
 
 def fit_size(s, size, room):
-    """箱の幅 room に収まるよう、字の大きさを下げる（全角を 1、半角を 0.55 字と見積もる）"""
-    em = sum(0.55 if ord(c) < 0x2E80 else 1.0 for c in s)
+    """箱の幅 room に収まるよう、字の大きさを下げる（全角を 1、半角を 0.6 字と見積もる。0.55 では、半角の混じる行が箱を 2 ほど越えた・2026-12-22）"""
+    em = sum(0.6 if ord(c) < 0x2E80 else 1.0 for c in s)
     return size if em * size <= room else max(11, int(room / em))
+
+
+def em_width(s, size):
+    """字の幅の見積もり（全角を 1、半角を 0.6 字。折り返しははみ出さない側に見積もる）"""
+    return sum(0.6 if ord(c) < 0x2E80 else 1.0 for c in s) * size
+
+
+# 行の頭に置かない字と、そこで切ってよい字（後ろで切る）
+NO_HEAD = set("、。，．・）」』】〕：！？ー")
+BREAK_AFTER = set("、。，・）」』 ")
+
+
+def wrap_text(s, size, room, room_rest=None):
+    """s を、一行目は room、二行目からは room_rest（無ければ room）に収まる行に折る。
+    箱の幅は左右の列に挟まれて広げられないので、長い性質の行は箱の中で折り返す（2026-12-22。前は箱を 600 で止め、行が右にはみ出した）。
+    切る所は、はみ出す手前の 8 字のうちの読点・中黒・閉じ括弧の後を選び、無ければ字の境で切る。行の頭に句読点を置かない"""
+    room_rest = room if room_rest is None else room_rest
+    lines, cur = [], ""
+    for ch in s:
+        r = room if not lines else room_rest
+        if cur and em_width(cur + ch, size) > r:
+            cut = next((i + 1 for i in range(len(cur) - 1, max(0, len(cur) - 8) - 1, -1) if cur[i] in BREAK_AFTER), None)
+            if not (cut and cut < len(cur)):
+                cut = len(cur) - 1 if ch in NO_HEAD and len(cur) > 1 else len(cur)  # 句読点を頭に置かないよう、一字前で切る
+            lines.append(cur[:cut].rstrip())
+            cur = cur[cut:]
+        cur += ch
+    lines.append(cur)
+    return [ln for ln in lines if ln] or [""]
 
 
 def box(x, y, w, h, fill="#ffffff", stroke=MID, sw=2, dash=None):
@@ -391,15 +420,22 @@ def draw(m, L=None):
     # 性質の行の間。行が章へのリンクなら 56 に広げ、押せる帯を行の間いっぱいに敷く。スマホの拡大は 1 単位 0.9px 以上で
     # 出す（reader-flow.css）ので、帯は 44px を超える（DESIGN-RULES のタッチターゲット・2026-12-19）
     ap = 56 if any(L["attr"].get(a) for a, _, _ in attrs) else 34
-    ch = 78 + ap * max(1, len(attrs))
     longest = max([len(m["class"]) * 26 + 36] + [(len(a) + len(v) + 1) * 19 + 36 + ((len(k) + 2) * 14 + 24 if k else 0) for a, v, k in attrs])
     cw = min(max(380, longest), 600)
+    # 性質の行は、箱（幅 600 まで）に収まらなければ折り返す。行が増えた分（一行 24）だけ、その性質の段を高くする
+    ind = m["individual"][0] if m["individual"] else None
+    LH = 24
+    rows_txt = []
+    for a, v, k in attrs:
+        kw = em_width(f"«{k}»", 14) + 12 if k else 0
+        rows_txt.append(wrap_text(f"{a} = {v}" if ind else f"{a}：{v}", 19, cw - 32 - kw, cw - 32))
+    row_h = [ap + LH * (len(t) - 1) for t in rows_txt]
+    ch = 78 + (sum(row_h) if attrs else ap)
     nleft = len(m["assoc"]) + len(m["distinct"])
     if nleft > 5:  # 左の列が長いときは、クラスの箱を列の中ほどへ下げて、線を広げる
         top = max(top, 40 + nleft * 60 / 2 - ch / 2)
     out.append(box(cx - cw / 2, top, cw, ch, fill="#eef0f7", stroke=NAVY, sw=3))
     # «manifest» は箱の頭に書かず、「このページ」から Class への点線の矢に付ける（判断 j6・2026-12-18。下の右の列で描く）
-    ind = m["individual"][0] if m["individual"] else None
     if ind:
         # モデルの層：このページの物は、型の一つ（実例）。名に下線を引く（UML §9.8.4 の記法）
         lab = f"{m['class']} : {ind[0]}"
@@ -419,15 +455,19 @@ def draw(m, L=None):
     out.append(line([(px + 75, top - 40), (px + 75, top)], marker="open", dash="6 5"))
     out.append(text(px + 85, top - 16, "«manifest»", 14, anchor="start", fill=MID))
     out.append(f'<line x1="{cx - cw / 2}" y1="{top + 68}" x2="{cx + cw / 2}" y2="{top + 68}" stroke="{NAVY}" stroke-width="2"/>')
+    y0 = top + 81
     for i, (a, v, k) in enumerate(attrs):
-        ay = top + 81 + ap // 2 + ap * i
+        ay = y0 + ap // 2
         ah = L["attr"].get(a)
-        row = [text(cx - cw / 2 + 18, ay, f"{a} = {v}" if ind else f"{a}：{v}", 19, anchor="start")]
+        row = [text(cx - cw / 2 + 18, ay + LH * j, t, 19, anchor="start") for j, t in enumerate(rows_txt[i])]
+        if ah:  # 折り返した二行目からも、一行目（wrap が印を付ける）と同じ下線にする
+            row[1:len(rows_txt[i])] = [r.replace("<text ", '<text class="uml-link__name" ', 1) for r in row[1:len(rows_txt[i])]]
         if k:
             row.append(text(cx + cw / 2 - 14, ay, f"«{k}»", 14, anchor="end", fill=MID))
         if ah:  # 性質は箱でなく行なので、押せる広さの透明な帯を敷く
-            row.insert(0, f'<rect class="uml-link__hit" x="{cx - cw / 2 + 6}" y="{ay - ap // 2 - 6}" width="{cw - 12}" height="{ap - 2}" rx="4" fill="#ffffff" fill-opacity="0"/>')
+            row.insert(0, f'<rect class="uml-link__hit" x="{cx - cw / 2 + 6}" y="{y0 - 6}" width="{cw - 12}" height="{row_h[i] - 2}" rx="4" fill="#ffffff" fill-opacity="0"/>')
         out += wrap(ah, f"性質「{a}」の章へ", row, name=1 if ah else 0)
+        y0 += row_h[i]
     if m["general"]:
         out.append(line([(cx, top), (cx, gy)], marker="tri"))
         # 読みの文は矢印の右に置く。右の実現の線に届くなら、その手前で折り返す
@@ -449,10 +489,22 @@ def draw(m, L=None):
     for n, v, k in left:
         sub = ("«区別» " if k == "distinct" else "") + v
         nh = L["page"].get(n)
+        ss = fit_size(sub, 14 if tight else 15, 236)
+        if em_width(sub, ss) <= 236:
+            subs_t = [text(145, ly + (42 if tight else 52), sub, ss, fill=MID)]
+        else:  # いちばん小さい字でも収まらない読みは、二行に折る（2026-12-22。前は箱の左右にはみ出した）
+            fs2 = 10 if tight else 12
+            two = wrap_text(sub, fs2, 236)
+            while len(two) > 2 and fs2 > 8:  # 二行に収まるまで字を小さくする
+                fs2 -= 1
+                two = wrap_text(sub, fs2, 236)
+            if len(two) == 1:
+                subs_t = [text(145, ly + (42 if tight else 52), sub, fs2, fill=MID)]
+            else:
+                subs_t = [text(145, ly + (36 if tight else 46) + (10 if tight else 14) * j, t, fs2, fill=MID) for j, t in enumerate([two[0], "".join(two[1:])])]  # 字を落とさない
         out += wrap(nh, f"{n}のページへ", [box(20, ly, 250, bh),
-                                        text(145, ly + (22 if tight else 28), n, fit_size(n, 18 if tight else 20, 236 - (28 if nh else 0))),
-                                        text(145, ly + (42 if tight else 52), sub, fit_size(sub, 14 if tight else 15, 240), fill=MID)]
-                    + ([page_mark(250, ly + 4)] if nh else []))
+                                        text(145, ly + (22 if tight else 28), n, fit_size(n, 18 if tight else 20, 236 - (28 if nh else 0)))]
+                    + subs_t + ([page_mark(250, ly + 4)] if nh else []))
         ey = min(max(ly + bh / 2, cls_top + 14), cls_bot - 14)
         if k == "assoc":
             out.append(line([(270, ly + bh / 2), (cx - cw / 2, ey)]))
@@ -524,7 +576,7 @@ def draw(m, L=None):
                 hi = sub == strong
                 out += wrap(L["sub"].get(sub), f"「{sub}」の章へ",
                             [box(bx, y, bw, 56, fill="#eef0f7" if hi else "#ffffff", stroke=NAVY if hi else MID, sw=3 if hi else 2),
-                             text(bx + bw / 2, y + 35, sub, 17, weight="700" if hi else None)])
+                             text(bx + bw / 2, y + 35, sub, fit_size(sub, 17, bw - 20), weight="700" if hi else None)])
             y += 100
         y -= 20
     # 下：実例（InstanceSpecification）
@@ -540,15 +592,22 @@ def draw(m, L=None):
         maxh = 0
         for i, (name, slots, k) in enumerate(m["instance"]):
             bx = x0 + i * (bw + gap)
-            bh = 52 + 30 * len(slots) + (22 if k else 0)
+            # 枠と値の行は、箱（幅 330）に収まらなければ折り返す（2026-12-22。前は箱の右にはみ出した）
+            slot_lines = [wrap_text(sl.replace("=", " = "), 17, bw - 36) for sl in slots]
+            bh = 52 + 30 * len(slots) + 24 * sum(len(t) - 1 for t in slot_lines) + (22 if k else 0)
             maxh = max(maxh, bh)
             out.append(box(bx, y, bw, bh))
             label = f"{name} : {m['class']}"
-            out.append(text(bx + bw / 2, y + 32, label, 19))
-            tw = len(label) * 17
+            ls = fit_size(label, 19, bw - 24)
+            out.append(text(bx + bw / 2, y + 32, label, ls))
+            tw = min(len(label) * 17 * ls / 19, bw - 24)
             out.append(f'<line x1="{bx + bw / 2 - tw / 2:.0f}" y1="{y + 38}" x2="{bx + bw / 2 + tw / 2:.0f}" y2="{y + 38}" stroke="{INK}" stroke-width="1.5"/>')
-            for j, sl in enumerate(slots):
-                out.append(text(bx + 18, y + 70 + 30 * j, sl.replace("=", " = "), 17, anchor="start"))
+            sy = y + 70
+            for t in slot_lines:
+                for ln in t:
+                    out.append(text(bx + 18, sy, ln, 17, anchor="start"))
+                    sy += 24
+                sy += 6
             if k:
                 out.append(text(bx + bw - 14, y + bh - 12, f"«{k}»", 14, anchor="end", fill=MID))
         y += maxh + 30

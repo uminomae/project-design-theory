@@ -41,11 +41,11 @@
 <polyline points="270,257.0 410.0,257.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">収束的妥当性</text>
-<text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">«区別» 測りの一致か、遠い三つか</text>
+<text x="145" y="368" font-size="14" text-anchor="middle" fill="#334155">«区別» 測りの一致か、遠い三つか</text>
 <polyline points="410.0,349.0 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,341.0 L270,349.0 L286.0,357.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="408" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="436" font-size="20" text-anchor="middle" fill="#0f172a">平均を取ること</text>
-<text x="145" y="460" font-size="15" text-anchor="middle" fill="#334155">«区別» 足し合わせず、並べたまま</text>
+<text x="145" y="460" font-size="14" text-anchor="middle" fill="#334155">«区別» 足し合わせず、並べたまま</text>
 <polyline points="410.0,398 270,441.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M282.9,428.7 L270,441.0 L287.6,443.9" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>

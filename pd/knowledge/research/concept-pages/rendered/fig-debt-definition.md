@@ -58,7 +58,7 @@
 <polyline points="270,165.0 382.5,165.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">証拠金の借り入れ</text>
-<text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">«区別» 足りない分を負う人が違う</text>
+<text x="145" y="276" font-size="14" text-anchor="middle" fill="#334155">«区別» 足りない分を負う人が違う</text>
 <polyline points="382.5,257.0 270,257.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,249.0 L270,257.0 L286.0,265.0" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>

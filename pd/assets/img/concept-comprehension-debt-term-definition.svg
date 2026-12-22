@@ -57,7 +57,7 @@
 <polyline points="270,257.0 392.0,257.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">認知の負債</text>
-<text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">«区別» チームの共有の理解の削れ</text>
+<text x="145" y="368" font-size="14" text-anchor="middle" fill="#334155">«区別» チームの共有の理解の削れ</text>
 <polyline points="392.0,349.0 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,341.0 L270,349.0 L286.0,357.0" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>

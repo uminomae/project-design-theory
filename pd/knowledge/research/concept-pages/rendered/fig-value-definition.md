@@ -14,9 +14,9 @@
 <p class="fig-title"><b>価値のクラス図</b> <a class="info-i" href="#fig-value-definition-props" aria-label="価値のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-value-definition" data-zoom data-zoom-title="価値のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="価値のクラス図（ページの印から描いた図）。感情処理（処理の段）につながる。">
-<rect width="1200" height="370" fill="#ffffff"/>
-<rect x="300.0" y="110" width="600" height="190" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 394" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="価値のクラス図（ページの印から描いた図）。感情処理（処理の段）につながる。">
+<rect width="1200" height="394" fill="#ffffff"/>
+<rect x="300.0" y="110" width="600" height="214" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">価値</text>
 <rect x="300.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="375.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
@@ -24,13 +24,14 @@
 <text x="385.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="300.0" y1="178" x2="900.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#価値を一旦どう定義するか" aria-label="性質「感じ取る元」の章へ"><title>性質「感じ取る元」の章へ</title>
-<rect class="uml-link__hit" x="306.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="318.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">感じ取る元：自分と人の感情や、善悪・好き嫌いのような込み入った心の動き</text>
+<rect class="uml-link__hit" x="306.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="318.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">感じ取る元：自分と人の感情や、善悪・好き嫌いのような込み入</text>
+<text class="uml-link__name" x="318.0" y="243" font-size="19" text-anchor="start" fill="#0f172a">った心の動き</text>
 </a>
 <a class="uml-link" href="#価値を一旦どう定義するか" aria-label="性質「形」の章へ"><title>性質「形」の章へ</title>
-<rect class="uml-link__hit" x="306.0" y="241" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="318.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">形：多くの次元の釣り合い（レーダーチャートのように）</text>
-<text x="886.0" y="275" font-size="14" text-anchor="end" fill="#334155">«たとえ»</text>
+<rect class="uml-link__hit" x="306.0" y="265" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="318.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">形：多くの次元の釣り合い（レーダーチャートのように）</text>
+<text x="886.0" y="299" font-size="14" text-anchor="end" fill="#334155">«たとえ»</text>
 </a>
 <a class="uml-link" href="emotional-contagion.html" aria-label="情動伝染のページへ"><title>情動伝染のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
