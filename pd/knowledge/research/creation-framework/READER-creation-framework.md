@@ -52,7 +52,7 @@
 <!--CP:definition-->
 <!--OPEN-->
 
-<a id="cf-definition"></a>このページは、創造の現状分析フレームワークを、次のように一旦置きます。定義の文は、Claude の案です。
+<a id="cf-definition"></a>このページは、創造の現状分析フレームワークを、次のように一旦置きます。
 
 **創造の現状分析フレームワークとは、分析を目的として、場・波・縁・渦・束という五つの語を、物事が生まれる動きを見る枠として持ち、目の前の物事に当てて、いまどこで何が起きているかを捉える、pjdhiro の思考の枠組みです。五つの語の中身は、「創造とは」の創造の五段階と同じです。創造には段階がある、という仮説とその検証は「創造とは」が持ち、このページは、語を枠として使うことを持ちます。**
 <!--UML:attr 持たないもの | 段階の仮説の検証（「創造とは」が持つ）-->
@@ -176,7 +176,7 @@ McGinnis と Ostrom（2014）は、社会と生態のつながりを見る枠組
 
 <a id="cf-range"></a>同じ五つの語が、さまざまな分野でどう当たるかを並べます。「[創造とは](../cs/?modal=domains)」は、30 の分野の論ごとに、何と何が向かい合い（対立）、どうぶつかり（衝突）、どうまとまったか（統合・新たな安定。または至らなかった形）を記録しています。論ごとに、どのスケールの話か（論の微細さ）も書いてあります。その記録と、このサイトのほかのページから、五つの段がすべて読めるものを Claude が候補に挙げ、pjdhiro が選びました。 原典が五つの段で書いているわけではありません。論の記述を五つの段に当てたのは Claude です。 手順をたどる一例は、やり方のページ「[創造の現状分析フレームワーク（やり方）](creation-framework-use.html#cfu-walk)」にあります。
 
-### 1　場の量子論 — 場から電子が生まれる（試し）
+### 1　場の量子論 — 場から電子が生まれる
 
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/FBeALt3rxEA" title="動画「Quantum Field Theory」（Fermilab・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=FBeALt3rxEA">Quantum Field Theory</a>」（Fermilab・YouTube）。フェルミ国立加速器研究所の物理学者 Don Lincoln が、粒子を場の波として見る見方を 5 分半で話しています</figcaption></figure>
 
@@ -188,7 +188,7 @@ McGinnis と Ostrom（2014）は、社会と生態のつながりを見る枠組
 - 束：同じ種類のスピン 1/2 の粒子は、二つが同じ状態に入れません（パウリの排他原理）。電子が多くあると、一つずつ別の状態に入ります。
 - 至らない形：スピン 1/2 の場を、スピン 0 の場と同じやり方で量子化すると、エネルギーに底がなくなり、理論が成り立ちません。
 
-一つの論文ではなく、教科書の標準の説明です。粒子が現れる、という言い方は、講義ノートに引かれた Schwinger の言葉によります。波・渦・束は、光とつながる前の自由な電子の場の記述で、縁の項は、電子の場と光の場の結びつきの記述です。縁の結びつきから渦の電子が生まれる、という順の過程を、式が示しているわけではありません。別々の記述を一つの並びに置き、五つの段に当てたのは Claude で、仮です。
+一つの論文ではなく、教科書の標準の説明です。粒子が現れる、という言い方は、講義ノートに引かれた Schwinger の言葉によります。波・渦・束は、光とつながる前の自由な電子の場の記述で、縁の項は、電子の場と光の場の結びつきの記述です。縁の結びつきから渦の電子が生まれる、という順の過程を、式が示しているわけではありません。別々の記述を一つの並びに置き、五つの段に当てたのは Claude です。
 
 原典：[David Tong の講義ノート「Quantum Field Theory」（ケンブリッジ大学）](https://davidtong.org/teaching/quantum-field-theory/)（2 章 2.4 節・5 章 5.1〜5.3 節・6 章 式 (6.66)）
 
@@ -241,7 +241,9 @@ McGinnis と Ostrom（2014）は、社会と生態のつながりを見る枠組
 原典：[Inoue ら（2005）](https://doi.org/10.1038/nature03362)・[Bianchi ら（2014）](https://doi.org/10.1038/nature13203)
 
 
-### 5　ジュリア集合 — 一つの式をくり返す、複素数の平面（試し）
+<a id="cf-julia"></a>
+
+### 5　ジュリア集合 — 一つの式をくり返す、複素数の平面
 
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/-V8HnG9XB2g" title="動画「Folding a Circle into a Julia Set #2」（Karl Sims・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=-V8HnG9XB2g">Folding a Circle into a Julia Set #2</a>」（Karl Sims・YouTube）。円を、逆の式 <code>z = ±√(z − c)</code> で何度も折りたたむと、ジュリア集合の形になります。平方根の <code>+</code> と <code>−</code> の二つの答えが、形を二つ重ねて折りたたみます（<a href="https://www.karlsims.com/julia.html">作者の解説</a>）</figcaption></figure>
 
@@ -253,7 +255,7 @@ McGinnis と Ostrom（2014）は、社会と生態のつながりを見る枠組
 - 束：遡りを深くするほど、分かれた点は境目に寄り、境目の形を描きます。ただし、`c = 0` のときの `0` のように、遡っても同じ点に戻る特別な出発点からは、境目は描けません。
 - 至らない形：その集合の外から出発した値は、遠くへ飛んでいき、形に残りません。
 
-波と束は、値を遡る向きのくり返しで、渦は、値を前へ打つ向きのくり返しです。向きの違う二つの操作を一つの並びに置き、五つの段に当てたのは Claude で、仮です。式と図は、「[起業家の漸化式と、ジュリア集合](julia-potential.html#jp-vortex)」で動かせます。
+波と束は、値を遡る向きのくり返しで、渦は、値を前へ打つ向きのくり返しです。向きの違う二つの操作を一つの並びに置き、五つの段に当てたのは Claude です。式と図は、「[起業家の漸化式と、ジュリア集合](julia-potential.html#jp-vortex)」で動かせます。
 
 ### 6　散逸構造 — 下から温められた液体の層（ベナール対流）
 
@@ -289,7 +291,7 @@ McGinnis と Ostrom（2014）は、社会と生態のつながりを見る枠組
 
 『萬川集海』から、五つの段がすべて読める条を二つ置きます。
 
-**刄心 — 一人の胸の中（試し）**
+**刄心 — 一人の胸の中**
 
 - 枠：一人の胸の中の、ふだんの務め。
 - 場：胸の中には、私欲の心（人心）と、道の心（道心）が交じっています。
@@ -300,7 +302,7 @@ McGinnis と Ostrom（2014）は、社会と生態のつながりを見る枠組
 
 原典：『萬川集海』冊 2 [コマ 18](https://www.digital.archives.go.jp/img/4465135#18)。翻字と大意は「[忍術の伝書に書かれた、心の持ち方](ninja-mind.html#nm-bansen-2-18r)」にあります。
 
-**二字之事 — 天地の中の、一つの理の巡り（試し）**
+**二字之事 — 天地の中の、一つの理の巡り**
 
 - 枠：天地の全体。一つの理から人と物が生まれ、元に帰るまでの巡りです。原典は同じ形を一人の身と心にも当てて書いていますが、それは別の枠で見ます。
 - 場：「敢テ不生敢テ不滅ニシテ天地ノ間ニ充満シテ」。生まれも滅びもしない一つの理が、天地に満ちています。
@@ -386,7 +388,7 @@ McGinnis と Ostrom（2014）は、社会と生態のつながりを見る枠組
 
 <!--CP:how-made-->
 
-McGinnis と Ostrom（2014）は「WHY A FRAMEWORK?」の節を、Gale ほか（2013）は本文を、Wallas（1926）は第四章を、Claude が本文で読んで確かめました。「創造とは」との分け方と、このサイトの中での使われ方は、Claude が repo の記録と公開のページから並べました。呼び名・フレームワークの語を添える意味・心の現状分析手法との揃え方は、pjdhiro が選びました。定義の文は Claude の案で、pjdhiro の判定を待っています。
+McGinnis と Ostrom（2014）は「WHY A FRAMEWORK?」の節を、Gale ほか（2013）は本文を、Wallas（1926）は第四章を、Claude が本文で読んで確かめました。「創造とは」との分け方と、このサイトの中での使われ方は、Claude が repo の記録と公開のページから並べました。呼び名・フレームワークの語を添える意味・心の現状分析手法との揃え方は、pjdhiro が選びました。定義の文は Claude が書き、pjdhiro がこの文でよいと判定しました。
 
 ## 出典
 
