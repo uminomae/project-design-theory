@@ -14,7 +14,7 @@ This page is one of the explorations behind the reading "Love駆動開発と呼�
 
 ## Core Concepts
 
-The Japanese top page is a guide: it lists the working definition, the hypotheses, how both changed over time, and the records. The definition and the hypotheses live on three concept pages (in Japanese, under construction): "意識の定義" (../reader/consciousness.html), "意識の仮説" (../reader/consciousness-hypothesis.html, eight figures) and "生存と信頼の信号とは" (../reader/survival-trust-signals.html). The English top page is still one continuous reading; explanations and sources are folded under "More". All claims are held as tentative views (〜かもしれない), not conclusions.
+The Japanese top page is a guide: it lists the working definition, the hypotheses, how both changed over time, and the records. The definition and the hypotheses live on three concept pages (in Japanese, under construction): "意識の定義" (../reader/consciousness.html), "心と身体の間の仮説" (../reader/consciousness-hypothesis.html, eight figures) and "生存と信頼の信号とは" (../reader/survival-trust-signals.html). The English top page is still one continuous reading; explanations and sources are folded under "More". All claims are held as tentative views (〜かもしれない), not conclusions.
 
 ### Consciousness as a named vortex (意識も、波間に見えた渦の一つ)
 

@@ -2,17 +2,17 @@
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
 <rect width="1200" height="544" fill="#ffffff"/>
 <rect x="401.5" y="110" width="397" height="246" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">意識の仮説</text>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">心と身体の間の仮説</text>
 <rect x="401.5" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="476.5" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
 <polyline points="476.5,70 476.5,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M468.5,94.0 L476.5,110 L484.5,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="486.5" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="401.5" y1="178" x2="798.5" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#意識の仮説を一旦どう定義するか" aria-label="性質「上るもの」の章へ"><title>性質「上るもの」の章へ</title>
+<a class="uml-link" href="#心と身体の間の仮説を一旦どう定義するか" aria-label="性質「上るもの」の章へ"><title>性質「上るもの」の章へ</title>
 <rect class="uml-link__hit" x="407.5" y="185" width="385" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="419.5" y="219" font-size="19" text-anchor="start" fill="#0f172a">上るもの：門や閾値を通った信号</text>
 </a>
-<a class="uml-link" href="#意識の仮説を一旦どう定義するか" aria-label="性質「形」の章へ"><title>性質「形」の章へ</title>
+<a class="uml-link" href="#心と身体の間の仮説を一旦どう定義するか" aria-label="性質「形」の章へ"><title>性質「形」の章へ</title>
 <rect class="uml-link__hit" x="407.5" y="241" width="385" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="419.5" y="275" font-size="19" text-anchor="start" fill="#0f172a">形：出力が次の観測に戻る輪</text>
 </a>

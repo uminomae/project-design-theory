@@ -1,9 +1,9 @@
-# 意識の仮説
+# 心と身体の間の仮説
 
 <!-- 工事中（2026-12-22）。reader/consciousness-hypothesis.html に組み立てる（noindex）。種類は自作ライブラリ。題は仮。中身は as/knowledge/hypothesis-figures/ の八枚の図のとおりにし、図の文字に無いことを仮説として書かない。図をまたいだ表は Claude の整理。図の正本はその置き場にあり、ここへ写しを作らない -->
 
 <div class="reader-lead glow-card" id="ch-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>このページは、pjdhiro の意識の仮説を描いた図八枚を、Claude が並べ、図が描いていることを解説しています。</p>
+<p>このページは、心と身体の間についての pjdhiro の仮説を描いた図八枚を、Claude が並べ、図が描いていることを解説しています。</p>
 <p>問い：心と身体の間では、何が起きているのでしょうか。</p>
 <p>今のところの答え：体や外からの信号のうち、門を通ったものが意識に上り、決めたことがまた次の観測に戻る、と図は描いています。どれも仮説です。</p>
 <p>骨格：意識に上るまでの流れ、意と価値の働き、私と相手のあいだ、夢の体験の順に図を見て、近い研究と、図をまたいで出てくる形を並べます。</p>
@@ -19,7 +19,7 @@
 <p>これは pjdhiro の仮説で、確かめた事実ではありません。これからも変わります。</p>
 </div>
 
-<!--UML:class 意識の仮説-->
+<!--UML:class 心と身体の間の仮説-->
 <!--UML:attr 上るもの | 門や閾値を通った信号-->
 <!--UML:attr 形 | 出力が次の観測に戻る輪-->
 <!--UML:attr 私 | いくつもの候補から、一つが表に出る-->
@@ -32,7 +32,7 @@
 
 | 項目 | 中身 |
 |---|---|
-| このページの定義 | 意識の仮説は、意識がどう働いているかについての pjdhiro の見立てを、八枚の図に描いたものです |
+| このページの定義 | 心と身体の間の仮説は、心と身体の間で何が起きているかについての pjdhiro の見立てを、八枚の図に描いたものです |
 | このページの視点 | 一枚に決めず、別々の所を描いた図を並べて見ます |
 | 固さ | どれも仮説です。近い研究と並べた章も、図を確かめたものではありません |
 
@@ -40,14 +40,14 @@
 
 </details>
 
-## 意識の仮説を、一旦どう定義するか
+## 心と身体の間の仮説を、一旦どう定義するか
 
 <!--CP:definition-->
 <!--OPEN-->
 
-<a id="ch-definition"></a>**意識の仮説は、意識がどう働いているかについての pjdhiro の見立てを、八枚の図に描いたものです。**
+<a id="ch-definition"></a>**心と身体の間の仮説は、心と身体の間で何が起きているかについての pjdhiro の見立てを、八枚の図に描いたものです。**
 
-意識という語そのものの定義は、「[意識の定義](consciousness.html)」にあります。このページは、その意識がどう働いているかの見立てを置きます。
+意識という語そのものの定義は、「[意識の定義](consciousness.html)」にあります。このページは、信号が意識に上るまでと、上ったあとを含めて、心と身体の間の見立てを置きます。
 
 <!--UML:assoc 意識 | 語の定義を置くページ-->
 
@@ -148,7 +148,11 @@
 <!--CP:why-cut-out-->
 <!--OPEN-->
 
-<a id="ch-why"></a>このページの題は「意識の仮説」ですが、図が扱おうとしたのは、意識そのものではありません。
+<a id="ch-why"></a>八枚の図にも、このページの入口「[意識とは](../as/)」にも、意識という語が出てきます。この語を使ったわけを、pjdhiro はこう言っています。
+
+<strong>pjdhiro の言葉：</strong>意識としたかったわけではないんだ。もっとも近い言葉を選んだ。<!--出どころ:発言 2026-12-23-->
+
+入口の URL の as は、英語の awareness（気づいていること）から取った名です。では、何を扱おうとしたのでしょうか。
 
 <strong>pjdhiro の言葉：</strong>意識を扱いたかったのではなく、心と身体の間を扱いたかったのです。物質と非物質の間を。<!--出どころ:発言 2026-12-23-->
 
@@ -158,7 +162,7 @@
 
 八枚の図の多くは、この間にある道筋を描いています。図 2 は、心臓・肺・内臓の信号が、意識ループ関数に渡るまでを描きます。図 5 は、身体から始まり、決定のあとに説明する「思」で終わります。
 
-## 意識の仮説は、どこから来たか
+## 心と身体の間の仮説は、どこから来たか
 
 <!--CP:origin-->
 <!--OPEN-->
@@ -193,7 +197,7 @@
 
 取り込んで更新する、という形は、図の戻る輪と似ています。
 
-## 意識の仮説の陰に隠れる細かな事柄
+## 心と身体の間の仮説の陰に隠れる細かな事柄
 
 <!--CP:shadow-details-->
 <!--OPEN-->
@@ -223,7 +227,7 @@
 
 🚧 工事中です。
 
-## このサイトの中で、意識の仮説は何を指すか
+## このサイトの中で、心と身体の間の仮説は何を指すか
 
 <!--CP:in-this-site-->
 <!--OPEN-->
@@ -268,7 +272,7 @@
 
 <details><summary>出典</summary>
 
-- 図の置き場：[意識の仮説の図](https://github.com/uminomae/project-design-theory/tree/main/as/knowledge/hypothesis-figures)
+- 図の置き場：[心と身体の間の仮説の図](https://github.com/uminomae/project-design-theory/tree/main/as/knowledge/hypothesis-figures)
 - Feldman, H., & Friston, K. J. (2010). Attention, uncertainty, and free-energy. *Frontiers in Human Neuroscience*, 4, 215. [DOI 10.3389/fnhum.2010.00215](https://doi.org/10.3389/fnhum.2010.00215)。引いた所：pp.1・17
 - Hohwy, J. (2012). Attention and conscious perception in the hypothesis testing brain. *Frontiers in Psychology*, 3, 96. [DOI 10.3389/fpsyg.2012.00096](https://doi.org/10.3389/fpsyg.2012.00096)。引いた所：p.6
 - Petitmengin, C., Remillieux, A., Cahour, B., & Carter-Thomas, S. (2013). A gap in Nisbett and Wilson's findings? A first-person access to our cognitive processes. *Consciousness and Cognition*, 22(2), 654–669. [DOI 10.1016/j.concog.2013.02.004](https://doi.org/10.1016/j.concog.2013.02.004)。引いた所：著者稿の要旨と pp.4・15

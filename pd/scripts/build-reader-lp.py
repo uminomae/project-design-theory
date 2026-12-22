@@ -1644,7 +1644,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 意識の仮説（工事中）。as/knowledge/hypothesis-figures/ の八枚の図を並べる自作ライブラリの概念ページ（2026-12-22）
+        # 心と身体の間の仮説（工事中）。as/knowledge/hypothesis-figures/ の八枚の図を並べる自作ライブラリの概念ページ（2026-12-22）
         ROOT / "knowledge/research/consciousness-hypothesis/READER-consciousness-hypothesis.md",
         ROOT / "scripts/reader-consciousness-hypothesis-template.html",
         ROOT / "reader/consciousness-hypothesis.html",

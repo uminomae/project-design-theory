@@ -1,4 +1,4 @@
-# 意識の仮説
+# 心と身体の間の仮説
 
 正本は `READER-consciousness-hypothesis.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-consciousness-hypothesis-template.html`）→ `pd/reader/consciousness-hypothesis.html`。工事中（noindex・`creativeWorkStatus: Draft`）。意識とは（`as/`）の入口から呼ぶ三枚の一つ。
 

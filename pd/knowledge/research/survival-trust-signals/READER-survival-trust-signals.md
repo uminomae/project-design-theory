@@ -158,10 +158,10 @@
 <!--CP:in-this-site-->
 <!--OPEN-->
 
-<a id="st-site"></a>「[意識とは](../as/)」が追っている仮説の一つです。意識という語の定義は「[意識の定義](consciousness.html)」に、意識がどう働いているかの見立ては「[意識の仮説](consciousness-hypothesis.html)」にあります。
+<a id="st-site"></a>「[意識とは](../as/)」が追っている仮説の一つです。意識という語の定義は「[意識の定義](consciousness.html)」に、心と身体の間で何が起きているかの見立ては「[心と身体の間の仮説](consciousness-hypothesis.html)」にあります。
 
 <!--UML:assoc 意識 | 語の定義を置くページ-->
-<!--UML:assoc 意識の仮説 | 意識がどう働いているかの見立て-->
+<!--UML:assoc 心と身体の間の仮説 | 心と身体の間で起きること-->
 
 ## 発達の段階によって、どう受け取られうるか
 

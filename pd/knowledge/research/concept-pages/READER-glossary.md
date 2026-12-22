@@ -66,7 +66,7 @@
 - **[エフェクチュエーション](effectuation.html)**：一旦の定義は、章「[エフェクチュエーションを、一旦どう定義するか](effectuation.html#エフェクチュエーションを一旦どう定義するか)」にあります。
 - **[般若心経](heart-sutra.html)**：一旦の定義は、章「[般若心経を、一旦どう定義するか](heart-sutra.html#般若心経を一旦どう定義するか)」にあります。
 - **[意識](consciousness.html)**：意識は、人が認知しやすい大きさで切り取って名前を当てた渦の一つかもしれません。
-- **[意識の仮説](consciousness-hypothesis.html)**：一旦の定義は、章「[意識の仮説を、一旦どう定義するか](consciousness-hypothesis.html#意識の仮説を一旦どう定義するか)」にあります。
+- **[心と身体の間の仮説](consciousness-hypothesis.html)**：一旦の定義は、章「[心と身体の間の仮説を、一旦どう定義するか](consciousness-hypothesis.html#心と身体の間の仮説を一旦どう定義するか)」にあります。
 - **[生存と信頼の信号](survival-trust-signals.html)**：一旦の定義は、章「[生存と信頼の信号を、一旦どう定義するか](survival-trust-signals.html#生存と信頼の信号を一旦どう定義するか)」にあります。
 - **[ジュリア集合](julia-set.html)**：一旦の定義は、章「[ジュリア集合を、一旦どう定義するか](julia-set.html#ジュリア集合を一旦どう定義するか)」にあります。
 - **[場の量子論](quantum-field-theory.html)**：一旦の定義は、章「[場の量子論を、一旦どう定義するか](quantum-field-theory.html#場の量子論を一旦どう定義するか)」にあります。

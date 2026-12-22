@@ -804,22 +804,22 @@
       "id": "consciousness-hypothesis-definition",
       "page": "consciousness-hypothesis",
       "anchor": "READER-consciousness-hypothesis.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
-      "purpose": "意識の仮説を一つのクラスとして、性質・つながり・制約で見せる",
+      "purpose": "心と身体の間の仮説を一つのクラスとして、性質・つながり・制約で見せる",
       "prompt": null,
       "inputs": [
         "READER-consciousness-hypothesis.md の UML の印（<!--UML:…-->）"
       ],
       "status": "live",
       "image": "../assets/img/concept-consciousness-hypothesis-definition.svg",
-      "alt": "中央に「意識の仮説」の Class と性質があり、ほかの概念とのつながりの線と、読み違えを止める制約の注があります。",
-      "caption": "意識の仮説を一つのクラスとして見る（ページの印から描いた図）",
+      "alt": "中央に「心と身体の間の仮説」の Class と性質があり、ほかの概念とのつながりの線と、読み違えを止める制約の注があります。",
+      "caption": "心と身体の間の仮説を一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
       "updated": "2026-12-22",
       "stale_when": "印を直したとき（組み立てのたびに描き直す）",
       "inline": true,
       "from_uml": true,
-      "zoom_title": "意識の仮説のクラス図"
+      "zoom_title": "心と身体の間の仮説のクラス図"
     },
     {
       "id": "survival-trust-signals-definition",

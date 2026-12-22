@@ -4,7 +4,7 @@
 - ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
 - クラス：「生存と信頼の信号」
 - 性質（属性）：「生存」「信頼」「働き」
-- つながり（関連）：「信号」「意識」「意識の仮説」
+- つながり（関連）：「信号」「意識」「心と身体の間の仮説」
 - 制約：「二つに分けて書くが、二つを切り離されたものと読まない」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
@@ -50,10 +50,10 @@
 <path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,165.0 306.5,165.0" fill="none" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="consciousness-hypothesis.html" aria-label="意識の仮説のページへ"><title>意識の仮説のページへ</title>
+<a class="uml-link" href="consciousness-hypothesis.html" aria-label="心と身体の間の仮説のページへ"><title>心と身体の間の仮説のページへ</title>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">意識の仮説</text>
-<text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">意識がどう働いているかの見立て</text>
+<text class="uml-link__name" x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">心と身体の間の仮説</text>
+<text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">心と身体の間で起きること</text>
 <path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,257.0 306.5,257.0" fill="none" stroke="#334155" stroke-width="2"/>

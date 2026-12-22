@@ -1,8 +1,8 @@
-<details id="fig-consciousness-hypothesis-definition-props" data-peek hidden><summary>意識の仮説のクラス図のプロパティ</summary>
+<details id="fig-consciousness-hypothesis-definition-props" data-peek hidden><summary>心と身体の間の仮説のクラス図のプロパティ</summary>
 
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
-- クラス：「意識の仮説」
+- クラス：「心と身体の間の仮説」
 - 性質（属性）：「上るもの」「形」「私」
 - つながり（関連）：「意識」「情動伝染」「生存と信頼の信号」
 - 制約：「量子の比喩を、脳内で量子効果が起きているという断定と読まない」「図をまたいで似た形を、同じものと読まない」
@@ -12,23 +12,23 @@
 
 </details>
 
-<p class="fig-title"><b>意識の仮説のクラス図</b> <a class="info-i" href="#fig-consciousness-hypothesis-definition-props" aria-label="意識の仮説のクラス図のプロパティ"></a></p>
+<p class="fig-title"><b>心と身体の間の仮説のクラス図</b> <a class="info-i" href="#fig-consciousness-hypothesis-definition-props" aria-label="心と身体の間の仮説のクラス図のプロパティ"></a></p>
 
-<figure class="glow-card reader-figure concept-figure" id="fig-consciousness-hypothesis-definition" data-zoom data-zoom-title="意識の仮説のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 544" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「意識の仮説」の Class と性質があり、ほかの概念とのつながりの線と、読み違えを止める制約の注があります。">
+<figure class="glow-card reader-figure concept-figure" id="fig-consciousness-hypothesis-definition" data-zoom data-zoom-title="心と身体の間の仮説のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 544" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「心と身体の間の仮説」の Class と性質があり、ほかの概念とのつながりの線と、読み違えを止める制約の注があります。">
 <rect width="1200" height="544" fill="#ffffff"/>
 <rect x="401.5" y="110" width="397" height="246" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">意識の仮説</text>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">心と身体の間の仮説</text>
 <rect x="401.5" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="476.5" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
 <polyline points="476.5,70 476.5,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M468.5,94.0 L476.5,110 L484.5,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="486.5" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="401.5" y1="178" x2="798.5" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#意識の仮説を一旦どう定義するか" aria-label="性質「上るもの」の章へ"><title>性質「上るもの」の章へ</title>
+<a class="uml-link" href="#心と身体の間の仮説を一旦どう定義するか" aria-label="性質「上るもの」の章へ"><title>性質「上るもの」の章へ</title>
 <rect class="uml-link__hit" x="407.5" y="185" width="385" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="419.5" y="219" font-size="19" text-anchor="start" fill="#0f172a">上るもの：門や閾値を通った信号</text>
 </a>
-<a class="uml-link" href="#意識の仮説を一旦どう定義するか" aria-label="性質「形」の章へ"><title>性質「形」の章へ</title>
+<a class="uml-link" href="#心と身体の間の仮説を一旦どう定義するか" aria-label="性質「形」の章へ"><title>性質「形」の章へ</title>
 <rect class="uml-link__hit" x="407.5" y="241" width="385" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="419.5" y="275" font-size="19" text-anchor="start" fill="#0f172a">形：出力が次の観測に戻る輪</text>
 </a>
@@ -77,5 +77,5 @@
 <text x="36" y="502" font-size="17" text-anchor="start" fill="#0f172a">{図をまたいで似た形を、同じものと読まない}</text>
 <polyline points="798.5,336 1192,336 1192,480.0 1180,480.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
-<figcaption>意識の仮説を一つのクラスとして見る（ページの印から描いた図）</figcaption>
+<figcaption>心と身体の間の仮説を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
