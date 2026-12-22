@@ -104,19 +104,17 @@
 <!--CP:shadow-details-->
 <!--OPEN-->
 
-<a id="cf-details"></a>取り違えやすい所を、三つ挙げます。
+<a id="cf-details"></a>取り違えやすい所を、二つ挙げます。
 
 <div class="tablefit cols-2 ks-stack">
 
 | こう読まれやすい | 実際は |
 |---|---|
 | この先に何が起きるかを当てる道具 | いまどこで何が起きているかを見るための語です |
-| 物事を五つの箱に振り分けるもの | 五つの段は同時に走り、入り込み合う、と「創造とは」は書いています。どの段にも収まらない所が出ることもあります |
 | 何にでも当てはまるので、正しい枠 | 当てはまることは、枠が正しい証ではありません。当てはまらない所を探すために、30 の分野の調べがあります |
 
 </div>
 <!--UML:constraint 枠を、先を当てる道具と読まない-->
-<!--UML:constraint 枠を、物事を五つに振り分ける箱と読まない-->
 <!--UML:constraint 何にでも当てはまることを、正しさの証と読まない-->
 
 ### スケールと入れ子
@@ -129,8 +127,6 @@
 <!--UML:constraint 違うスケールの五つの段を、一つの枠で混ぜて読まない-->
 
 </div>
-
-🚧 ほかの細かな事柄は、工事中です。
 
 <!--TURN-->
 
@@ -153,7 +149,7 @@
 | [1　受精](#cf-fertilization) | 精子と、卵 | 膜が融け合い、一つの細胞になる |
 | [2　般若心経](#cf-heart-sutra) | 色と、空 | 二つが見分けられるのに、一つであるかのように言われる |
 | [3　国生み](#cf-kuniumi) | 伊耶那岐と、伊耶那美 | 二柱が交わり、島を生む |
-| [4　☯︎（太極図）](#cf-taiji) | 陰と、陽 | 互いが互いの根となり、二つが見分けられるのに、一つであるかのよう |
+| [4　☯︎（太極図）](#cf-taiji) | 陰と、陽 | 動と静が互いの根となり、二つが見分けられるのに、一つであるかのよう |
 | [5　ヘーゲルのアウフヘーベン](#cf-hegel) | ある考えと、それと相容れない考え | どちらも終わらせつつ保つ、一つの考え |
 | [6　場の量子論](#cf-qft) | 電子の場と、光の場 | 電子が一つある状態 |
 | [7　ジュリア集合](#cf-julia) | 値が遠くへ飛ばない出発点と、飛んでいく出発点 | `c` によっては、回りながら一点へ寄っていく値 |
@@ -174,7 +170,7 @@
 
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/_5OvgQW6FG4" title="動画「Fertilization」（Nucleus Medical Media・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=_5OvgQW6FG4">Fertilization</a>」（Nucleus Medical Media・YouTube）。ヒトの受精を、細胞の大きさで描いたアニメーションです。5 分 42 秒で、日本語の字幕があります</figcaption></figure>
 
-- 枠：ヒトの一つの精子と一つの卵が出会い、一つの細胞（接合体）になるまで。
+- 枠：ヒトの精子が卵へ向かい、一つの精子と一つの卵が融け合って、卵の膜が変わるまで。
 - 至らない形：マウスでは、Izumo を欠く精子は、透明帯を抜けて卵に届いても、卵と融け合えません。Juno を欠く卵も、ふつうの精子と融け合いません。
 
 <details><summary>五つの語に当てると — 場・波・縁・渦・束</summary>
@@ -183,7 +179,7 @@
 - 波：約 3 億の精子が、膣から子宮頸部・子宮・卵管へと泳ぎます。多くは途中で死に、卵に着くのは数十ほどです。
 - 縁：精子は放射冠を抜け、透明帯の受容体に付きます。先体から酵素が出て、精子は透明帯に潜り込み、卵の膜に付きます。マウスでは、精子の表面のたんぱく質 Izumo1 と、卵の表面のたんぱく質 Juno が、互いを認め合うことが分かっています。
 - 渦：精子と卵の膜が融け合い、卵が精子を中へ引き込みます。ここで二つの細胞が、一つの細胞（接合体）になります。その中で、精子と卵の遺伝物質は、それぞれ 23 本の染色体を持つ二つの前核になり、互いに近づきます。
-- 束：膜が融け合ったあと、卵の膜が変わり、ほかの精子が付けなくなります。透明帯も固まります。マウスでは、融け合ったあと、卵の膜から Juno が速やかに消えます。著者らは、これがふつう一つの精子とだけ融け合う仕組みだろうと見ています。
+- 束：膜が融け合ったあと、卵の膜が変わり、ほかの精子が付けなくなります。透明帯も固まります。マウスでは、融け合ったあと、卵の膜から Juno が速やかに消えます。著者らは、これを、ほかの精子と融け合うのを膜が防ぐ仕組みの候補と見ています。
 
 流れは動画のナレーションに沿い、Izumo1 と Juno の所は、マウスの論文によります。動画と論文の記述を五つの段に当てたのは Claude です。
 
@@ -236,22 +232,22 @@
 
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/ezmR9Attpyc" title="動画「The hidden meanings of yin and yang」（TED-Ed・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=ezmR9Attpyc">The hidden meanings of yin and yang</a>」（John Bellaimey・TED-Ed・YouTube）。☯︎ の図が何を表すかを説くアニメーションです。4 分 10 秒で、日本語の字幕があります</figcaption></figure>
 
-- 枠：一つの太極から、陰と陽が分かれ、万物が生まれるまで。『太極図説』（周敦頤・北宋）の、初めの段です。
+- 枠：一つの太極から、陰と陽が分かれ、万物が生まれるまで。『太極図説』（周敦頤・北宋）の、初めの段です。動画の ☯︎ は今の形の図で、周敦頤の図とは形が違います。五つの語は、周敦頤の文章のほうに当てます。
 - 至らない形：この段には書かれていません。
 
 <details><summary>五つの語に当てると — 場・波・縁・渦・束</summary>
 
 - 場：「自無極而為太極」。陰と陽に分かれる前の、太極です。
-- 波：「太極動而生陽，動極而靜，靜而生陰」。太極が動いて陽を生み、動きが極まって静まり、静まって陰を生みます。
-- 縁：「分陰分陽，兩儀立焉」。陰と陽に分かれ、二つが向かい合って立ちます。
-- 渦：「一動一靜，互為其根」。動と静は、互いに相手の根となります。陰と陽は見分けられるのに、どちらも相手なしには立ちません。原典は「陰陽，一太極也」とも書いています。
+- 波：「太極動而生陽，動極而靜，靜而生陰，靜極復動」。太極が動いて陽を生み、動きが極まって静まり、静まって陰を生み、静けさが極まるとまた動きます。
+- 縁：「分陰分陽，兩儀立焉」。陰と陽に分かれ、二つが立ちます。
+- 渦：「一動一靜，互為其根」。動と静は、互いに相手の根となります。原典は「陰陽，一太極也」（陰陽は、一つの太極である）とも書いています。見分けられる二つが一つであるかのよう、という渦の形を、Claude はこの二つの句に見ています。
 - 束：「二氣交感，化生萬物。萬物生生，而變化無窮焉」。二つの気が感じ合って万物を生み、変化は窮まりません。
 
-原典では、「互為其根」は「分陰分陽」のすぐ前にあります。五つの段に合わせて順を入れ替え、当てたのは Claude です。原典は、陰と陽がぶつかるとは書いていません。周敦頤の図は、円などを縦に重ねた図で、渦を巻く今の ☯︎ とは形が違います。
+原典では、「互為其根」は「分陰分陽」のすぐ前にあります。渦と束のあいだには、陰と陽から水・火・木・金・土の五行が生まれる段があります。五つの段に合わせて順を入れ替え、当てたのは Claude です。原典は、陰と陽がぶつかるとは書いていません。周敦頤の図は、円などを縦に重ねた図です。
 
 **思考の論では — ヤヌス的思考**
 
-精神科医のローゼンバーグは、相反する二つ以上の考えを同時に思い描く働きを「ヤヌス的思考」（Janusian thinking）と呼び、創造の過程に見いだしました。東洋の例には、陰と陽を挙げています。ただし、できあがった概念があることは、それがこの働きから生まれた証拠にはならない、とも断っています。
+精神科医のローゼンバーグは、相反する二つ以上の考えや概念やイメージを、同時に思い描いて用いる力を「ヤヌス的思考」（Janusian thinking）と呼び、創造の過程でのその働きを論じました。東洋の例には、陰と陽を挙げています。ただし、できあがった概念があることは、それがこの思考から生まれた証拠にはならない、とも断っています。
 
 原典：周敦頤『太極図説』（[Wikisource の本文](https://zh.wikisource.org/wiki/太極圖說)で読んだ）・[Rothenberg（1971）](https://doi.org/10.1001/archpsyc.1971.01750090001001)（[写し](http://nrs.harvard.edu/urn-3:HUL.InstRepos:30203400)）
 
@@ -261,7 +257,7 @@
 
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/H5JGE3lhuNo?start=190" title="動画「PHILOSOPHY - Hegel」（The School of Life・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=H5JGE3lhuNo&amp;t=190s">PHILOSOPHY - Hegel</a>」（The School of Life・YouTube）。ヘーゲルの考えを紹介するアニメーションで、3 分 10 秒から 4 分 22 秒までが弁証法の章です。英語の動画で、日本語は自動翻訳の字幕で読めます。つぼみのたとえは出てきません</figcaption></figure>
 
-- 枠：哲学の一つの考えが、それと相容れない考えに出会い、次の考えになるまで。ヘーゲルは『精神現象学』の序文で、これを植物の育ちにたとえています。
+- 枠：哲学の一つの考えが、それと相容れない考えに出会い、次の考えになるまで。ヘーゲルは『精神現象学』の序文で、哲学の体系どうしの違いを真理が進んでいく展開と見て、つぼみ・花・実が互いに取って代わりながら一つの生をなすことにたとえています。
 - 至らない形：真と偽の対立を固まったものと見ると、考えの違いに矛盾だけを見てしまい、真理が進んでいく展開とは見られません（同じ序文）。
 
 <details><summary>五つの語に当てると — 場・波・縁・渦・束</summary>
@@ -270,11 +266,11 @@
 - 波：それと食い違う考えが現れます。花が開くと、つぼみは消えます。
 - 縁：二つは、互いに相容れないものとして押しのけ合います（「verdrängen sich auch als unverträglich miteinander」）。つぼみは花に論駁された、とも言えます。
 - 渦：アウフヘーベン（止揚）です。ドイツ語の aufheben には、「保つ」と「終わらせる」の二つの意味があります。止揚されたものは、対立するものとの統一に入り、直接さを失っても、消えてはいません（『論理学』）。
-- 束：つぼみも花も実も、一つの生きた統一の契機になります。どれも同じように欠かせず、そのことが全体の命をなします。前の考えも、こうして次の考えの中に残ります。
+- 束：つぼみも花も実も、一つの生きた統一の契機（全体を成り立たせる要素）になります。どれも同じように欠かせず、そのことが全体の命をなします。
 
-序文のたとえと、『論理学』の「aufheben」の注は、別々の本の記述です。二つを一つの並びに置き、五つの段に当てたのは Claude です。
+序文のたとえと、『論理学』の「aufheben」の注は、別々の本の記述です。二つを重ねて、前の考えが次の考えの中に残る、と読み、五つの段に当てたのは Claude です。
 
-この動きは「正・反・合」と呼ばれることが多いのですが、ここで読んだ範囲に、その呼び名はありません。序文は、三つ組の図式を当てはめるだけのやり方を、学の名に値しないと退けています。
+「正・反・合」という呼び名は、ここで読んだ範囲にはありません。序文が退けているのは、三つ組の形そのものではなく、それを命の無い図式にして当てはめるだけの使い方です。
 
 ローゼンバーグ（1971）は、ヤヌス的思考と弁証法を分けています。弁証法は相反するものを順にたどり、ヤヌス的思考は同時に思い描く、という違いです。
 
@@ -308,7 +304,7 @@
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/-V8HnG9XB2g" title="動画「Folding a Circle into a Julia Set #2」（Karl Sims・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=-V8HnG9XB2g">Folding a Circle into a Julia Set #2</a>」（Karl Sims・YouTube）。円を、逆の式 <code>z = ±√(z − c)</code> で何度も折りたたむと、ジュリア集合の形になります。平方根の <code>+</code> と <code>−</code> の二つの答えが、形を二つ重ねて折りたたみます（<a href="https://www.karlsims.com/julia.html">作者の解説</a>）</figcaption></figure>
 
 - 枠：複素数の平面の上で、一つの `c` を決め、値を二乗して `c` を足す、をくり返します。
-- 至らない形：その集合の外から出発した値は、遠くへ飛んでいき、形に残りません。
+- 至らない形：値が遠くへ飛ばない出発点の集まり（充填ジュリア集合）の外から出発した値は、遠くへ飛んでいき、形に残りません。
 
 <details><summary>五つの語に当てると — 場・波・縁・渦・束</summary>
 
@@ -324,7 +320,7 @@
 
 ### <span class="toc-sec"></span><a id="cf-dissipative"></a>8　散逸構造 — 下から温められた液体の層（ベナール対流）
 
-<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/9Ru_bjW3eL8" title="動画「Rayleigh Bénard Konvektion unterschiedliche Schichtdicken」（waldschrat・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=9Ru_bjW3eL8">Rayleigh Bénard Konvektion unterschiedliche Schichtdicken</a>」（waldschrat・YouTube）。熱い皿に、流れが見えるように銅の粉を混ぜたシリコーン油を入れ、層を少しずつ厚くしていきます。六角形に近い細胞が並びます</figcaption></figure>
+<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/9Ru_bjW3eL8" title="動画「Rayleigh Bénard Konvektion unterschiedliche Schichtdicken」（waldschrat・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=9Ru_bjW3eL8">Rayleigh Bénard Konvektion unterschiedliche Schichtdicken</a>」（waldschrat・YouTube）。熱い皿に、流れが見えるように銅の粉を混ぜたシリコーン油を入れ、層を少しずつ厚くしていきます。六角形に近い細胞（対流の一区画）が並びます</figcaption></figure>
 
 - 枠：下から温められた、薄い液体の層。
 - 至らない形：温度の勾配が分かれ目の値より小さいと、ゆらぎが消えて元に戻ります。
@@ -438,7 +434,7 @@
 
 </div>
 
-「[陰に隠れる細かな事柄](#cf-details)」の章に挙げた取り違えのうち二つは、この表の受け取られ方と重なります。物事を五つの箱に振り分けるものと見る取り違えは順応の行に、この先に何が起きるかを当てる道具と見る取り違えは達成者の行に近いものです。どちらも、その段階の人だけに起きるとは言えません。
+「[陰に隠れる細かな事柄](#cf-details)」の章に挙げた取り違えのうち、この先に何が起きるかを当てる道具と見る取り違えは、この表の達成者の行に近いものです。その段階の人だけに起きるとは言えません。
 
 ここで見たのは、枠そのものが何に見えるかです。手順に沿って使うときにどう読まれるかと、その読みのまま使える所は、やり方のページの「[段階によって、このやり方はどう読まれるか](creation-framework-use.html#cfu-stages)」にあります。
 <!--UML:assoc 自我の発達段階 | 段階で受け取られ方が違う-->
