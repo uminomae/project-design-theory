@@ -9,7 +9,7 @@ description: pd/wiki/ のページを、今の正本（pd・cs・ks・as の kno
 
 ## いつ使うか
 
-1. **週に一度、まとめて作り直すとき。** 下の「週の作り直し」。古い wiki のページは、週のあいだ残ってよい（pjdhiro の決め・2026-11-24）。正本を直すと `.claude/hooks/content-compile.sh` が `pd/scripts/wiki-stale-check.mjs` を呼び、そのファイルを出典にする wiki のページを知らせるが、それは「週の作り直しで拾う」という知らせで、その作業では作り直さない。2026-11-10 から 11-24 までは、知らせを受けた同じ作業で作り直し、区切るたびに残りを別のセッションに出していた。
+1. **週に一度、まとめて作り直すとき。** 下の「週の作り直し」。古い wiki のページは、週のあいだ残ってよい（pjdhiro の決め・2026-11-24）。正本を直すと `.claude/hooks/content-compile.sh` が `pd/scripts/wiki-stale-check.mjs` を呼び、そのファイルを出典にする wiki のページを知らせるが、それは「週の作り直しで拾う」という知らせで、その作業では作り直さない。
 2. **古いページを片付けるとき。** `node pd/scripts/wiki-stale-check.mjs --list`（または `pd/wiki/health/freshness-report.md` の WL-3）が、出典が `compiled` 日より後に変わったページを並べる。`compiled` と同じ日に出典が変わったときは、ページの最後の commit の時刻と出典の commit の時刻で比べ、ページを作り直したあとに出典が直ったものも並べる（「（ページを作り直したあと）」と出る。2026-11-11・#111 の wiki の直しのセッションの指摘）。
 3. **新しいページを作るとき。** 概念・人物・出典・横断のページ。
 
@@ -60,8 +60,10 @@ related_concepts: [...]                        # 任意
 4. `pd/wiki/log.md` の末尾に一行の記録を足す（形は下）。
 5. `cd pd && node scripts/wiki-lint.mjs` で `pd/wiki/health/` の報告を書き直す。`index.md` に載せる新しいページがあれば `node scripts/generate-wiki-index.mjs`。
 6. `bash scripts/check.sh` を通す（孤立ページ・不在の出典・旧用語・読めない原典・文字化けを止める。古いページの数は知らせるだけ）。
-7. commit し、取り込む commit と確かめ用の URL を示して pjdhiro の許可を得てから、芯（`docs/rules/core.md`）の 7 のとおり develop に取り込む。
-8. 確かめ用サーバー（skill `verify`）の `/wiki/` で、直したページが組み直されて出ていることを見る（`scripts/serve.sh` が `pd/wiki/` の変化で Quartz を組み直す）。worktree に `pd/quartz/node_modules` が無ければ /wiki/ は組まれないので、取り込んだあとに 3001（本体の develop）で見る。公開（main）のあとは、Pages の `/project-design-theory/wiki/` でも見る。
+7. 確かめ用サーバー（skill `verify`）の `/wiki/` で、直したページが組み直されて出ていることを見る（`scripts/serve.sh` が `pd/wiki/` の変化で Quartz を組み直す）。
+8. commit し、取り込む commit と確かめ用の URL を示して pjdhiro の許可を得てから、芯（`docs/rules/core.md`）の 7 のとおり develop に取り込む。公開（main）のあとは、Pages の `/project-design-theory/wiki/` でも見る。
+
+worktree に `pd/quartz/node_modules` が無ければ /wiki/ は組まれず、7 ができない。そのときだけ、画面をまだ見ていないことを許可を聞くときに伝え、取り込んだあとに 3001（本体の develop）で見る。
 
 ## log.md の形
 
@@ -82,8 +84,6 @@ related_concepts: [...]                        # 任意
 - いつ・誰が：週のまとめのレビュー（スキル `weekly-review`）の司令塔が、指摘を Issue にまとめたあと、区切る前に回す。自分では直さない。司令塔として別のセッションを始め（`start_session`・`context: "fresh"`・自分の worktree）、下の雛形に一覧を入れて渡す。数が多いときは、分野ごとに分けて出す。pjdhiro が「wiki を作り直して」と言ったときも、同じ形で出す。
 - 重ならないための印：`--weekly` は、並べた分を、このセッションが出すものとして本体の checkout の `.cache/wiki-order.json` に書く。24 時間のうちにほかのセッションが回しても、もう出ている分は並ばない。全部出ていれば「出さない」と出るので、何も出さない。二度回すと、自分の印で「もう出ている」と出る（#130・pjdhiro の決め・2026-11-11）。作り直しのセッションが途中で止まったら、その分は 24 時間たつまで出ない。急ぐときは、その行を印から消す。
 - 週のあいだの知らせ：正本を直すと、`.claude/hooks/content-compile.sh` がその正本を出典にする wiki のページを一度だけ知らせ、セッションの始めには SessionStart の hook（`.claude/hooks/wiki-session-start.sh`・`.claude/settings.json` に登録）と `bash scripts/session-digest.sh` の終わりが古いページの数を一行で出す。どちらも「週の作り直しで拾う」という知らせで、その場では作り直さない。hook は本体の checkout の版が動くので、hook を直したときは develop に入ってから効く。
-- 経緯：2026-11-10 から 11-24 までは、知らせを受けた同じ作業で作り直し、取りこぼしは区切るたびに `--session-end` で並べて別のセッションに出していた（pjdhiro の依頼・2026-11-10。今までの #77 の inbox と `wiki-gen-check` に当たる）。`--session-end` は、今は何もせずに、週の作り直しに移ったことだけを出す。
-
 ### 指令の雛形
 
 ```

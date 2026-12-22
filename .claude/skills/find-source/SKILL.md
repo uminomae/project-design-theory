@@ -155,8 +155,4 @@ Issue #73 の保存待ち 77 行・台帳の読めない 42 行・手元の写�
 
 ## 更新の記録
 
-- 2026-11-10（Issue #111 のレビュー）：「書いてよい場所」の節を足した。意識とはの PDF の置き場（`as/knowledge/raw/`）を保存先に足し、止まるホストの一覧を本体の `.cache/raw/find-hosts.tsv` の一つにした。
-
-足した行には日付を付ける。
-
-- 2026-11-09：スキルを書いた。道具に `fetch`・`batch`・`discover`、Europe PMC・Internet Archive・URL の Wayback の写し、判定の一行、確認画面のホストの一覧、`check` の頁・掲載誌・再録・前付けの確かめを足した（Issue #73 の保存待ちと台帳の読めない行で試した。数字は Issue #73 のコメント）。
+記録は `docs/rules/records/skills-updates.md`。足した行には日付を付ける。
