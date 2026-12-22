@@ -3,8 +3,10 @@
 <!--English edition of READER-ai-kabeuchi.md, translated by Claude (2026-12-13; rebuilt around the blind men and the elephant on 2026-12-14). The quoted cards reuse the English already published on love-driven-dev-en.html where it exists; the others are translated by Claude and marked so. The factor-analysis figure and how distant sides are chosen are left to the Japanese page three-axes.html; this page keeps only the plain parts and links there (2026-12-18).-->
 
 <div class="reader-lead glow-card" id="kb-gist"><span class="reader-lead__label">In short</span>
-<p>An AI can answer plausibly even when it does not know. So why do some people seem to make good use of it for research? This page cuts out, from how pjdhiro has been building this site, one example of using an AI sounding board to research. In Japanese this is called AI kabeuchi, hitting a ball against a wall.</p>
-<p>At its core is the stance of the blind men and the elephant. In the parable, blind men touch different parts of an elephant and each says it is a different thing. Each AI answer and each theory is only one side, but layered together they can show a shape that no single side states directly.</p>
+<p>This page is Claude's summary of pjdhiro's view, and introduces pjdhiro's way of using an AI sounding board to research, with at its core the stance of the blind men and the elephant, which layers theories that each show one side.</p>
+<p>Question: Why can an AI, which can make mistakes, be used to research and to come to know things?</p>
+<p>Answer for now: In pjdhiro's view, if AI answers and theories are layered as sides of the elephant and what misses is cut back against the originals, even about 60 percent of hits can serve as scaffolding.</p>
+<p>Outline: The page starts from how an AI gets things wrong, lines up theories as sides of the elephant and layers them, goes through what to do with what misses and when you want a 100 percent correct answer, and goes on to using a gap to look again at your own words.</p>
 </div>
 
 If you were looking for how to use an AI sounding board for self-analysis, there is another note.

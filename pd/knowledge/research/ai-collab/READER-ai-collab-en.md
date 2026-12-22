@@ -3,8 +3,10 @@
 <!--English version of READER-ai-collab.md (Claude's translation, 2026-12-14). When the Japanese version changes, update this in the same task-->
 
 <div class="reader-lead glow-card" id="ac-gist"><span class="reader-lead__label">In short</span>
-<p>The readers on this site are written in collaboration between pjdhiro and an AI (Claude). pjdhiro puts questions and requests, and Claude researches and answers. The exchange is repeated, like a dialogue, to move forward.</p>
-<p>This page gathers how that collaboration proceeds. Other pages point here.</p>
+<p>This page is Claude's summary of pjdhiro's view; it introduces how pjdhiro and Claude go about writing this site, and at the end points to the other notes on AI collaboration.</p>
+<p>Question: How do pjdhiro and Claude divide the work of writing the readers on this site?</p>
+<p>Answer for now: pjdhiro puts the questions and writes down the judgments that diverged, and Claude researches and writes the answers and the body text.</p>
+<p>Outline: The page starts from the exchange of questions and answers, and goes on to placing papers as scaffolding for viewpoints, and to collecting the gaps in judgment as an evaluation set and moving them into instructions read every time and into automatic checks.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>

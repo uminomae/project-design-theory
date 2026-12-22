@@ -3,8 +3,10 @@
 <!--English edition of READER-ai-kabeuchi-self.md, translated by Claude (2026-12-14). The quoted cards are re-quoted from love-trajectory.html, via-vulnerability.html (Japanese only) and love-driven-dev-en.html, translated by Claude, and marked so.-->
 
 <div class="reader-lead glow-card" id="ks-gist"><span class="reader-lead__label">In short</span>
-<p>When you use an AI sounding board for self-analysis, what should you leave to the AI? In Japanese this is called AI kabeuchi, hitting a ball against a wall. This page is one case of pjdhiro using it to come to know oneself, written by Claude (an AI).</p>
-<p>Claude reread the repository that holds this site's manuscripts and rules, and picked out what surprised it. The biggest surprise was that the AI is used less as a clever advisor than as a reading of the average person.</p>
+<p>This page is Claude's summary of pjdhiro's view, made by rereading the repository, and introduces pjdhiro's way of using an AI sounding board to come to know oneself, centred on what surprised Claude.</p>
+<p>Question: In self-analysis with an AI sounding board, what should you have the AI do, and how should you treat its answers?</p>
+<p>Answer for now: Have the AI predict your judgment first, and write down where it misses as marks of where you depart from most people's reading.</p>
+<p>Outline: The page starts from the form Claude first pictured, goes through using the AI as a reading of the average person, writing the prediction and keeping the misses, keeping the words apart and stopping errors with a mechanism, and goes on to how the person changed.</p>
 </div>
 
 If you were looking for how to use an AI sounding board to research and to come to know things, there is another note.

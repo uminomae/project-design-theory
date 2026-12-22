@@ -5,9 +5,24 @@ status: A chapter of Part 7 of the English Love-Driven Development page, split o
 date: 2026-12-13
 ---
 
+<div class="reader-lead glow-card" id="bw-gist"><span class="reader-lead__label">In short</span>
+<p>This page is Claude's summary of pjdhiro's view; it links the business words vision, the words of the mind and value creation to the view of What I Want to Call Love-Driven Development, and reads them anew.</p>
+<p>Question: Where are the words often used in business settings misunderstood?</p>
+<p>Answer for now: Many words of the mind that theories write about as matters of groups and relations are taken in the field as qualities inside a person, and misunderstanding arises from that difference of viewpoint.</p>
+<p>Outline: The page asks where vision comes from, looks at seven words of the mind one by one, and goes on to where value is born and who creates.</p>
+</div>
+
+<p class="reader-summary__title">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>Where are words often used in business settings, such as vision, the words of the mind and value creation, misunderstood?</p>
+
 This page is the chapter "[Where are the words of business misunderstood?](love-driven-dev-en.html#where-are-the-words-of-business-misunderstood)" of Part 7 of "[What I Want to Call Love-Driven Development β](love-driven-dev-en.html)", moved to a separate page.
 
 The use of checking the words one has received is looked at with three words often used in business settings: vision, the words of the mind, and value creation.
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+Words of the mind such as psychological safety and GRIT are often written about, on the side of theory, as matters of groups and relations, yet in the field they tend to be taken as abilities, qualities or states inside a person. Each word works as it is in the settings it fits, and misunderstanding arises where the viewpoints differ. With vision, deciding on a single source makes you feel you have understood, and the search stops. The phrase value creation tends to be taken to mean that value is embedded in a product and that creation is done by creators; in pjdhiro's view, creation is not only an ability of the individual.
+</div>
 
 ## Vision
 
@@ -19,7 +34,7 @@ The order often shown as the way to run a business is to first research the mark
 
 The view this study rests on is called effectuation (it is also placed in the table of "[What has management studies seen as the driving source?](love-driven-dev-en.html#ldd-management)"). It is the view of starting from the means at hand and producing new ends. Dew and colleagues compare it to the difference between a cook who makes a dish by following a recipe and a cook who imagines what dishes can be made from the ingredients at hand, and see the thinking of experienced entrepreneurs as the latter form.
 
-pjdhiro says something close to this form when introducing himself.
+pjdhiro says something close to this form in self-introductions.
 
 <div id="ldd-kousou-faces">
 

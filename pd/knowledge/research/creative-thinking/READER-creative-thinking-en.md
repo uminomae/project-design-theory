@@ -2,8 +2,10 @@
 <!--English edition of READER-creative-thinking.md, translated by Claude (2026-12-14; the chapter on how creative thinking has been defined added 2026-12-18). pjdhiro's words are those already published on the Japanese page, translated by Claude. Links to pages without an English edition point to the Japanese page and say (in Japanese).-->
 
 <div class="reader-lead glow-card" id="ct-gist"><span class="reader-lead__label">In short</span>
-<p>The World Economic Forum names "creative thinking" as one of the skills that will be core in 2032. pjdhiro said they wanted to set the general definition and the research on it side by side with what Love-Driven Development may relate to.</p>
-<p>This page sets out, from the original sources Claude looked into, how creative thinking has been defined and the research on the process by which ideas are born. It gives a footing for thinking about the process by which the "creative thinking" that is so often recommended works.</p>
+<p>This page is Claude's answer to pjdhiro's question, researched in the sources; it explains the concept of creative thinking, and at the end sets out what Love-Driven Development may relate to.</p>
+<p>Question: What does creative thinking point to, and by what process are new ideas born?</p>
+<p>Answer for now: Creative thinking has been defined as the ability to generate, evaluate and improve new, useful ideas, and it has been written that ideas are born also while you are not working on them.</p>
+<p>Outline: The page starts from the history of the definitions, goes on to creative thinking as a work skill, the ability to generate, evaluate and improve ideas, and ideas born while you are not working on them, and closes with how it relates to Love-Driven Development.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
