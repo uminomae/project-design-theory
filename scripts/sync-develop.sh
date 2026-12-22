@@ -93,6 +93,12 @@ else
   else
     if git rebase -q develop >/dev/null 2>&1; then
       say "枝の commit ${ahead} 本を develop の先へ載せ直した（${old:0:7} → $(git rev-parse --short HEAD)）"
+      # レビューの台帳は枝の commit の番号を持つ。載せ直しで番号が変わるので、ずれを知らせる（ここでは書き換えない）
+      if ! relinks="$(python3 -I pd/scripts/review_log.py relink --dry-run 2>&1)"; then
+        say "注意：レビューの台帳（pd/content/reviews.json）の commit の番号が、載せ直しでずれた："
+        say "$relinks"
+        say "  python3 -I pd/scripts/review_log.py relink で付け替えてから、読み物を生成し直す（docs/rules/git.md「取り込みの手順」の 3）"
+      fi
     else
       conflicts="$(git diff --name-only --diff-filter=U)"
       git rebase --abort >/dev/null 2>&1
