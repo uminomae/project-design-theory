@@ -3,3 +3,7 @@
 import './site-bar.js';
 // 出所の小窓（data-source-note のリンクがあるページだけで働く・DESIGN-RULES §16・2026-12-21）
 import './source-note.js';
+// リンクカードの隅の「概要」のボタン（カードのあるページだけ読み込む・DESIGN-RULES §16・2026-12-22・#253）
+if (document.querySelector('a.reader-linkcard')) {
+    import('./ui/page-summary.js').then((m) => m.mountLinkcardSummaries()).catch((error) => console.error(error));
+}

@@ -6,7 +6,8 @@
   その中の段（問い・今の答え・短い段落）を、札（問い など）と本文の字に分けて取る。リンクの一覧の段（ほかの並びは〜）は取らない。
   部の見出し（reader-part）で止め、表と図は取らない（平らな字に崩れて、今の答えを押し出すため）。
 - 概要の無いページ（兄弟の探究の頭など）は、meta description を一段だけ出す。
-- 字だけを取り、HTML は持ち込まない。長すぎる段は切って「…」を付ける。
+- 字だけを取り、HTML は持ち込まない。概要の段は切らずに全部取る（2026-12-22・#253。小窓の中でスクロールして読む）。description は 320 字で切る。
+- 英語版（同じ場所の -en.html）があれば、その題と概要（Overview）を en に持つ（2026-12-22・#253）。
 - 画像（2026-12-10）：小窓を目で見て分かるように、行き先のページの画像を一枚だけ image（サイトの根からの道）と alt（分かれば縦横の画素 w・h）で持つ。
   1. そのページが自分の og:image を持っていれば、それ（サイト共通の既定の og 画像 home.jpg は使わない）。alt は og:image:alt、無ければ題。
   2. 持っていなければ、頭（本文の始めから最初の章の手前まで）にある主な解説の図（hidden でない figure の中の静止画の img）。alt はその img の alt。
@@ -28,8 +29,7 @@ from pathlib import Path
 PD = Path(__file__).resolve().parent.parent
 REPO = PD.parent
 OUT = PD / "src/content/page-summaries.json"
-MAX_BLOCK = 320
-MAX_BLOCKS = 3
+MAX_BLOCK = 320  # description で代えるときだけの上限
 SITE_URL = "https://uminomae.github.io/project-design-theory/"
 DEFAULT_OG = {"assets/ogp/home.jpg"}  # サイト共通の既定の og 画像（HOME のもの）は、ほかのページの小窓に出さない
 STILL = re.compile(r"\.(?:png|jpe?g|webp|avif|svg)$", re.I)
@@ -46,6 +46,7 @@ def text_of(fragment: str) -> str:
 
 
 def clip(text: str) -> str:
+    """概要の段は切らない（2026-12-22・#253：小窓の中でスクロールして全部読む）。description だけは長すぎれば切る。"""
     return text if len(text) <= MAX_BLOCK else text[: MAX_BLOCK - 1].rstrip() + "…"
 
 
@@ -64,7 +65,7 @@ def description_of(src: str) -> str:
 
 
 def overview_blocks(src: str) -> list[dict]:
-    m = re.search(r'<p class="reader-summary__title"[^>]*>\s*概要\s*</p>', src)
+    m = re.search(r'<p class="reader-summary__title"[^>]*>\s*(?:概要|Overview)\s*</p>', src)
     if not m:
         return []
     rest = src[m.end():]
@@ -90,9 +91,7 @@ def overview_blocks(src: str) -> list[dict]:
         text = text_of(inner)
         if not text:
             continue
-        blocks.append({"label": label, "text": clip(text)} if label else {"text": clip(text)})
-        if len(blocks) >= MAX_BLOCKS:
-            break
+        blocks.append({"label": label, "text": text} if label else {"text": text})
     return blocks
 
 
@@ -155,17 +154,28 @@ def image_of(path: Path, src: str, title: str) -> dict:
     return {}
 
 
-def entry(path: Path) -> dict:
-    src = path.read_text(encoding="utf-8")
+def texts(src: str) -> dict:
+    """題と概要。概要が無ければ description の一段（from: description）。"""
     blocks = overview_blocks(src)
     item = {"title": title_of(src)}
-    item.update(image_of(path, src, item["title"]))
     if blocks:
         item["overview"] = blocks
     else:
         item["overview"] = [{"text": clip(description_of(src))}]
         item["from"] = "description"
     return item
+
+
+def entry(path: Path) -> dict:
+    src = path.read_text(encoding="utf-8")
+    item = texts(src)
+    image = image_of(path, src, item["title"])
+    out = {"title": item["title"], **image, **{k: v for k, v in item.items() if k != "title"}}
+    # 英語版（同じ場所の -en.html）があれば、その題と概要を en に持つ（2026-12-22・#253）。英語の画面の小窓はこちらを出す
+    en = path.with_name(path.stem + "-en.html")
+    if en.exists() and 'http-equiv="refresh"' not in en.read_text(encoding="utf-8")[:4000]:
+        out["en"] = texts(en.read_text(encoding="utf-8"))
+    return out
 
 
 def public_pages() -> list[Path]:

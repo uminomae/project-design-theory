@@ -5,7 +5,7 @@
 // リンク先（JSON の href）はサイトの根からの道で、このファイルの置き場から根を求めて解く。
 // 言語は <html lang> に従い、lang が変わったら描き直す。en の無い所は ja を使う。
 // 色は CSS 変数で上書きできる：--df-be（Being・箱と円）・--df-do（Doing・矢印）・--df-ln（リンク）。
-// 図のリンクは、押すとまずモーダルで受け、行き先のページの概要（../content/page-summaries.json）を見せてから開く。 図そのものを見せるページ（FIGURE_PAGES）は、概要の代わりに図を出す。
+// 図のリンクは、押すとまずモーダルで受け、行き先のページの概要（../content/page-summaries.json）を見せてから開く。小窓は共通の部品 ./page-summary.js（リンクカードの隅の「概要」と同じもの・2026-12-22・#253）。図そのものを見せるページ（FIGURE_PAGES）は、概要の代わりに図を出す。
 // どのページも、モーダルから呼ばれたときに出すのは概要（作り方と決まりは pd/scripts/build-page-summaries.py）。
 // 概要に画像（image・alt）があれば、題のすぐ下に小窓の幅で出す（行き先の og:image か頭の図。2026-12-10）。図を見せるページには出さない。
 // 修飾キー付きのクリック（新しいタブなど）は、そのままページへ行く。
@@ -20,11 +20,14 @@
 // モーダルの図の大きさ：広い画面は全体が一画面に入る大きさ、狭い縦向きは高さいっぱいで横に送る。
 // 低い横向き（スマートフォンを横にしたとき）は幅いっぱいで縦に送る。高さに合わせると字が 4px ほどになり読めないため（2026-12-22）。
 
+import { openPageSummary, loadPageSummaries } from './page-summary.js';
+
+export { loadPageSummaries };
+
 const DATA_URLS = {
     '': new URL('../content/design-flow.json', import.meta.url),
     naive: new URL('../content/design-flow-naive.json', import.meta.url),
 };
-const SUMMARY_URL = new URL('../content/page-summaries.json', import.meta.url);
 const SITE_ROOT = new URL('../../', import.meta.url);
 const BE = 'var(--df-be, #2563b8)';
 const DO = 'var(--df-do, #c8402a)';
@@ -35,7 +38,6 @@ const FG = 'var(--df-fg, var(--gold, #8a7040))';
 const HALO = 'var(--df-halo, #fff)';
 
 const dataPromises = {};
-let summaryPromise = null;
 let instance = 0;
 const bound = new WeakSet();
 
@@ -138,16 +140,6 @@ export function renderDesignFlow(container, data, lang = document.documentElemen
     container.dataset.designFlowRendered = lang;
 }
 
-export function loadPageSummaries() {
-    if (!summaryPromise) {
-        summaryPromise = fetch(SUMMARY_URL).then((response) => {
-            if (!response.ok) throw new Error(`page-summaries.json: ${response.status}`);
-            return response.json();
-        });
-    }
-    return summaryPromise;
-}
-
 // 小窓に概要でなく図そのものを出すページ（pjdhiro 2026-12-09）。図のスクリプトと CSS をその場で読み込み、下の「ページを開く」から本体へ行く。
 const FIGURE_PAGES = {
     'reader/self-stage-circle.html': {
@@ -178,23 +170,11 @@ function loadFigureAssets(fig) {
 }
 
 const UI = {
-    ja: { open: 'ページを開く', close: '閉じる', none: '概要はまだありません。', note: '', zoom: '拡大する', who: 'pjdhiro の' },
-    en: { open: 'Open the page', close: 'Close', none: 'No summary yet.', note: 'The words and the summary are in Japanese.', zoom: 'Enlarge', who: "pjdhiro's " },
+    ja: { close: '閉じる', zoom: '拡大する', who: 'pjdhiro の' },
+    en: { close: 'Close', zoom: 'Enlarge', who: "pjdhiro's " },
 };
 
 const MODAL_CSS = `
-.df-modal{position:fixed;inset:0;margin:auto;height:fit-content;max-height:86vh;overflow:auto;max-width:min(36rem,92vw);border:1px solid #cbd5e1;border-radius:12px;padding:1.4rem 1.5rem 1.2rem;color:#0f172a;background:#fff;font:inherit;line-height:1.8}
-.df-modal--figure{max-width:min(60rem,96vw)}
-.df-modal::backdrop{background:rgba(15,23,42,.45)}
-.df-modal__title{font-size:1.15rem;font-weight:700;margin:0 2.2rem .6rem 0;line-height:1.5;color:#0f172a;text-shadow:none}
-.df-modal__block{margin:0 0 .7rem;font-size:.95rem}
-.df-modal__img{display:block;width:100%;height:auto;max-height:40vh;object-fit:contain;margin:0 0 .9rem;border:1px solid #e2e8f0;border-radius:8px;background:#f8fafc}
-.df-modal__label{display:block;font-size:.75rem;font-weight:700;color:#475569;letter-spacing:.06em}
-.df-modal__quote{margin:0 0 1rem;padding:.7rem .9rem;border-left:4px solid #1f7a4d;background:#f1f7f3;font-size:.95rem}
-.df-modal__note{font-size:.8rem;color:#475569;margin:0 0 .6rem}
-.df-modal__actions{display:flex;justify-content:flex-end;margin-top:.8rem}
-.df-modal__go{display:inline-block;padding:.5rem 1rem;border-radius:999px;background:#1f7a4d;color:#fff;text-decoration:none;font-weight:600}
-.df-modal__go:focus-visible{outline:3px solid #2563b8;outline-offset:2px}
 .df-modal__x{position:absolute;top:.6rem;right:.6rem;width:2.4rem;height:2.4rem;border:0;border-radius:50%;background:transparent;font-size:1.4rem;line-height:1;cursor:pointer;color:#334155}
 .df-modal__x:hover,.df-modal__x:focus-visible{background:#f1f5f9}
 .df-zoom{display:block;margin:0 0 .5rem auto;min-height:44px;padding:0 1.1rem;border:1px solid #cbd5e1;border-radius:999px;background:#fff;color:#1e293b;font:inherit;font-size:.9rem;cursor:pointer}
@@ -212,8 +192,6 @@ const MODAL_CSS = `
 @media (orientation:landscape) and (max-height:500px){.df-zoom-modal__body .df-svg{width:100%!important}}
 `;
 
-let modal = null;
-
 let styled = false;
 
 function ensureStyle() {
@@ -224,109 +202,31 @@ function ensureStyle() {
     document.head.append(style);
 }
 
-function ensureModal() {
-    if (modal) return modal;
-    ensureStyle();
-    modal = document.createElement('dialog');
-    modal.className = 'df-modal';
-    modal.setAttribute('aria-labelledby', 'df-modal-title');
-    modal.innerHTML = '<button type="button" class="df-modal__x" data-df-close>×</button>'
-        + '<h2 class="df-modal__title" id="df-modal-title"></h2><div class="df-modal__body"></div>'
-        + '<div class="df-modal__actions"><a class="df-modal__go"></a></div>';
-    modal.addEventListener('click', (event) => {
-        if (event.target === modal || event.target.closest('[data-df-close]')) modal.close();
-    });
-    document.body.append(modal);
-    return modal;
-}
-
-async function openSummary(link) {
+// 図のリンクの小窓は、共通の部品（page-summary.js）で開く。図の側が渡すのは、図を見せるページ・pjdhiro の言葉の札・素朴体験の短い形だけ
+function openSummary(link) {
     const lang = currentLang();
-    const ui = UI[lang];
-    const dialog = ensureModal();
     const key = link.dataset.dfKey;
-    let page = null;
-    try {
-        page = (await loadPageSummaries()).pages[key] || null;
-    } catch (error) {
-        console.error(error);
-    }
-    const title = page?.title || link.textContent.replace(/↗$/, '');
-    dialog.querySelector('.df-modal__title').textContent = title;
-    const body = dialog.querySelector('.df-modal__body');
-    body.replaceChildren();
-    if (lang === 'en' && ui.note) {
-        const note = document.createElement('p');
-        note.className = 'df-modal__note';
-        note.textContent = ui.note;
-        body.append(note);
-    }
-    const figure = FIGURE_PAGES[key];
-    dialog.classList.toggle('df-modal--figure', Boolean(figure));
-    let blocks = figure ? [] : page?.overview?.length ? page.overview : [{ text: ui.none }];
-    if (!figure && page?.image) {
-        const img = document.createElement('img');
-        img.className = 'df-modal__img';
-        img.src = new URL(page.image, SITE_ROOT).href;
-        img.alt = page.alt || title;
-        if (page.w && page.h) {
-            img.width = page.w;
-            img.height = page.h;
-        }
-        img.loading = 'lazy';
-        img.decoding = 'async';
-        body.prepend(img);
-    }
-    if (link.closest('[data-design-flow="naive"]')) {
+    const fig = FIGURE_PAGES[key];
+    const naive = Boolean(link.closest('[data-design-flow="naive"]'));
+    openPageSummary({
+        href: link.getAttribute('href'),
+        key,
+        opener: link,
+        title: link.textContent.replace(/↗$/, ''),
+        quote: link.dataset.dfQ ? { label: UI[lang].who + (link.dataset.dfQl || ''), text: link.dataset.dfQ } : null,
         // 素朴体験の図：言葉と、問い・今の答えの最初の一文だけにして、小窓を短く保つ（2026-12-10）
-        blocks = blocks
-            .filter((block) => ['問い', '今の答え'].includes(block.label))
-            .map((block) => ({ ...block, text: firstSentence(block.text) }));
-    }
-    if (link.dataset.dfQ) {
-        const quote = document.createElement('blockquote');
-        quote.className = 'df-modal__quote';
-        const label = document.createElement('span');
-        label.className = 'df-modal__label';
-        label.textContent = ui.who + (link.dataset.dfQl || '');
-        quote.append(label, document.createTextNode(link.dataset.dfQ));
-        body.append(quote);
-    }
-    if (figure) {
-        const holder = document.createElement('div');
-        holder.innerHTML = figure.html;
-        body.append(holder);
-    }
-    for (const block of blocks) {
-        const p = document.createElement('p');
-        p.className = 'df-modal__block';
-        if (block.label) {
-            const label = document.createElement('span');
-            label.className = 'df-modal__label';
-            label.textContent = block.label;
-            p.append(label);
-        }
-        p.append(document.createTextNode(block.text));
-        body.append(p);
-    }
-    const go = dialog.querySelector('.df-modal__go');
-    go.href = link.getAttribute('href');
-    go.textContent = `${ui.open} →`;
-    const close = dialog.querySelector('.df-modal__x');
-    close.setAttribute('aria-label', ui.close);
-    dialog.addEventListener('close', () => link.focus(), { once: true });
-    dialog.showModal();
-    if (figure) loadFigureAssets(figure);
-    /* 「ページを開く」へフォーカスを移しても、小窓は頭（題と画像）から見せる（2026-12-10） */
-    go.focus({ preventScroll: true });
-    dialog.scrollTop = 0;
+        filter: naive ? (blocks) => blocks
+            .filter((block) => ['問い', '今の答え', 'Question', 'Current answer'].includes(block.label))
+            .map((block) => ({ ...block, text: firstSentence(block.text) })) : null,
+        figure: fig ? { html: fig.html, onShow: () => loadFigureAssets(fig) } : null,
+    }).catch((error) => console.error(error));
 }
 
 let zoomModal = null;
 
 function ensureZoomModal() {
     if (zoomModal) return zoomModal;
-    ensureModal();
+    ensureStyle();
     zoomModal = document.createElement('dialog');
     zoomModal.className = 'df-zoom-modal';
     zoomModal.setAttribute('aria-labelledby', 'df-zoom-title');
