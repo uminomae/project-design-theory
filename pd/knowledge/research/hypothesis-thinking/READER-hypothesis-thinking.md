@@ -259,7 +259,7 @@ Peirce (1877) "The Fixation of Belief", *Popular Science Monthly* 12:1–15（[C
 
 <details><summary>出典</summary>
 
-出典：Winnicott (1965) "Communicating and Not Communicating Leading to a Study of Certain Opposites"（論文は 1963 年。本の文献表の記載による）, in *The Maturational Processes and the Facilitating Environment*, pp.179–192（[International Universities Press 版の Internet Archive の走査](https://archive.org/details/maturationalproc0000dwwi)。貸出の形の本で、本の中の検索で段ごとに読みました。論文を頭から通しては読んでいません）。二つの傾きの文は p.185。訳は Claude。
+出典：Winnicott (1965) "Communicating and Not Communicating Leading to a Study of Certain Opposites"（論文は 1963 年。本の文献表の記載による）, in *The Maturational Processes and the Facilitating Environment*, pp.179–192（[International Universities Press 版の Internet Archive の走査](https://archive.org/details/maturationalproc0000dwwi)。誰でも全文を読める形の走査で、本の中の検索で段ごとに読みました。論文を頭から通しては読んでいません）。二つの傾きの文は p.185。訳は Claude。
 
 Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin（第 6 章 Type Four。電子書籍で本文照合済。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso)で読める。頁は、電子書籍に埋められた印刷版の頁の印で書き、Internet Archive の印刷版の走査で照らし直した。p.136）。
 
@@ -333,7 +333,7 @@ Love駆動開発は、プロジェクトを動かしているものを「Love �
 
 <!--CP:how-made-->
 
-文責は Claude です。原典の本文を読んで確かめた所だけを書きました。デューイは、パブリックドメインの本の走査の文字で読み、頁はその版の頁です。パースの文献は、ほかの読み物で本文照合したものを、読み直さずに使っています。ウィニコットの論文は、貸出の形の本を、本の中の検索で段ごとに読みました。言われ方の章の原典は、事典と辞書の公開の頁、公有の本の走査、出版社の記事で本文を読みました。英文の訳は、どれも Claude です。
+文責は Claude です。原典の本文を読んで確かめた所だけを書きました。デューイは、パブリックドメインの本の走査の文字で読み、頁はその版の頁です。パースの文献は、ほかの読み物で本文照合したものを、読み直さずに使っています。ウィニコットの論文は、誰でも全文を読める形の本の走査を、本の中の検索で段ごとに読みました。言われ方の章の原典は、事典と辞書の公開の頁、公有の本の走査、出版社の記事で本文を読みました。英文の訳は、どれも Claude です。
 
 ## 出典
 

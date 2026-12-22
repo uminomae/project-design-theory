@@ -17,7 +17,7 @@ build_recipe:
   page_notes:
     - 載せるのは本文照合済の出典だけ。思考の面の出典は、読み物「創造的思考とは」で本文照合したものを引き継いで使う（読み直していない）
     - 心理の面は、ストー 1972 を出版社の版で読み直すまで、ストーを出さない（個人が上げた写しでしか読んでいない）。ストーの名前も本文に出さない
-    - 心理の面のウィニコット 1965 は、Internet Archive の貸出の版を本の中の検索で段ごとに読んだもの（引いた段は原文と頁で照合。通読はしていない）。載せるかは pjdhiro が判断のページで B を選んだ（2026-11-18・記録は SURVEY-winnicott-communicating-20261118.md）
+    - 心理の面のウィニコット 1965 は、Internet Archive の走査（誰でも全文を読める形。2026-12-23 に確かめ、貸出の版と書いていたのを直した）を本の中の検索で段ごとに読んだもの（引いた段は原文と頁で照合。通読はしていない）。載せるかは pjdhiro が判断のページで B を選んだ（2026-11-18・記録は SURVEY-winnicott-communicating-20261118.md）
     - 心理の面のリソとハドソン 1996 は、pjdhiro の手元の電子書籍で第 6 章を全部読んだ（本文照合済・SURVEY-riso-hudson-type-four-20261118.md）。読者は Internet Archive の貸し出しで読める（sources.md §10-4 の例外・pjdhiro 2026-11-18「貸し出しに張って載せる」）
     - 感覚の面は、欠損駆動思考を指す。中身は写さない
     - pjdhiro の言葉は、#168 と decisions・stance に写した原文から引いた。作っていない
@@ -176,7 +176,7 @@ page:
 
 <details><summary>出典</summary>
 
-出典：Winnicott (1965) "Communicating and Not Communicating Leading to a Study of Certain Opposites", in *The Maturational Processes and the Facilitating Environment*, pp.179–192（[International Universities Press 版の Internet Archive の走査](https://archive.org/details/maturationalproc0000dwwi)。貸出の形の本で、本の中の検索で段ごとに読みました。引いた段は原文と頁で照らしています。論文を頭から通しては読んでいません）。講演の年は p.179 の注、交流しない権利は p.179、芸術家の二つの傾きは p.185、交流しない芯と「自己に対する罪」は p.187、中間の領域と両端の居場所は pp.184・188・192、沈黙から生まれる交流は pp.188・191、防衛としての隠すことは p.187。訳は Claude。
+出典：Winnicott (1965) "Communicating and Not Communicating Leading to a Study of Certain Opposites", in *The Maturational Processes and the Facilitating Environment*, pp.179–192（[International Universities Press 版の Internet Archive の走査](https://archive.org/details/maturationalproc0000dwwi)。誰でも全文を読める形の走査で、本の中の検索で段ごとに読みました。引いた段は原文と頁で照らしています。論文を頭から通しては読んでいません）。講演の年は p.179 の注、交流しない権利は p.179、芸術家の二つの傾きは p.185、交流しない芯と「自己に対する罪」は p.187、中間の領域と両端の居場所は pp.184・188・192、沈黙から生まれる交流は pp.188・191、防衛としての隠すことは p.187。訳は Claude。
 
 出典：Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin（第 6 章 Type Four。電子書籍で本文照合済。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso)で読める。頁は、電子書籍に埋められた印刷版の頁の印で書き、Internet Archive の印刷版の走査で照らし直した）。二つの動機と自分を見つけたい思いは p.136、気づきと気づきを越えることの張り合い・霊感の瞬間・感情に呑まれないこと・探さないことで見つけることは pp.136–137、表すことと没入の張り合いは p.139、内にこもると想像の中だけになるは pp.149–150。訳は Claude。
 
@@ -242,6 +242,6 @@ page:
 
 <details><summary>出典の確かめ方</summary>
 
-このページは、Claude が書いた要約です。思考の面の出典は、ほかの読み物で原典の本文と照合したものを、読み直さずに引き継いでいます。どの読み物から引き継いだかは、章ごとの出典の畳みに書いています。心理の面のウィニコットの論文は、貸出の形の本を、本の中の検索で段ごとに読みました。引いた段は原文と頁で照らしましたが、論文を頭から通しては読んでいません。英文の訳は、どれも Claude です。pjdhiro の言葉は、対話の中の発言から引きました。
+このページは、Claude が書いた要約です。思考の面の出典は、ほかの読み物で原典の本文と照合したものを、読み直さずに引き継いでいます。どの読み物から引き継いだかは、章ごとの出典の畳みに書いています。心理の面のウィニコットの論文は、誰でも全文を読める形の本の走査を、本の中の検索で段ごとに読みました。引いた段は原文と頁で照らしましたが、論文を頭から通しては読んでいません。英文の訳は、どれも Claude です。pjdhiro の言葉は、対話の中の発言から引きました。
 
 </details>
