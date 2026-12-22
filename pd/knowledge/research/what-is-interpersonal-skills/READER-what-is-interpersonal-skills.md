@@ -50,13 +50,15 @@
 <!--CP:origin-->
 <!--OPEN-->
 
-<a id="iw-origin"></a>人と関わることを技能（スキル）として言う例は、少なくとも 1945 年の産業の研究にあります。工場で働く人の研究で知られるメイヨーは、この年の本で、技能を二つに分けました。物を扱う技術的技能（technical skill）と、社会的技能（social skill）です。社会的技能は、人から伝えられることを受け取り、その態度や考えに応じて、共通の仕事に気持ちよく加われるようにする力、とされました。
+<a id="iw-origin"></a>interpersonal skills という英語の言い回しは、少なくとも 1943 年 8 月には使われていました。集団の研究者のリピットが、リーダーを育てる訓練について書いた論文です。リピットは、ふつうの人も、人間関係のスキルを身につければ、いろいろな場面でリーダーの役を担えることが、それまでの研究で分かってきた、と書きました。ただし、実生活はスキルの新しいやり方を練習しにくい場だとも書いています。どのやりとりも、やり直しのきかない本番だからです。そこで勧めたのが、訓練の仲間と役を演じて試す方法でした。翌年にザンダーと書いた論文でも、この語を、教室で教えるものの一つとして使っています。
+
+これより前の例があるかは、まだ分かりません。リピットの論文が載った雑誌では、1937 年の創刊からこの号までを文字で検索しましたが、前の例は見つかりませんでした。ほかの雑誌や本は、調べきれていません。
+
+同じころ、産業の研究でも、人と関わることが技能として語られました。工場で働く人の研究で知られるメイヨーは、1945 年の本で、技能を二つに分けました。物を扱う技術的技能（technical skill）と、社会的技能（social skill）です。社会的技能は、人から伝えられることを受け取り、その態度や考えに応じて、共通の仕事に気持ちよく加われるようにする力、とされました。
 
 日本へは、メイヨーたちの人間関係論が、第二次世界大戦後の 1940 年代の後半から紹介され、従業員を管理する手法として使われた、と経営学の高橋哲也はまとめています。
 
 1960 年代の北米では、治療・教育・研修の場で、人の成長と、人間関係のスキル（interpersonal skills）を伸ばすことが勧められました。コミュニケーションの研究者のフィアルコフとピンチェフスキーは、今のコミュニケーションのスキルという考えの元を、この時代の流れにたどっています。今の一旦の定義の段 1 に引いたワツラウィックらの論も、二人の論文が取り上げる、同じ時代のパロアルトのグループの仕事です。二人によれば、このグループは、コミュニケーションを一人が持つ技能でなく、関わり合う人たちの作る仕組みとして見ていました。
-
-interpersonal skills という英語の言い回しを、誰が初めて使ったかは、まだ確かめられていません。
 
 ## なぜ、この語が切り出されたのか
 
@@ -176,6 +178,8 @@ interpersonal skills という英語の言い回しを、誰が初めて使っ�
 
 出典：段 1 の内容と関係の二つの側面は Watzlawick, Beavin & Jackson (1967) *Pragmatics of Human Communication*（Norton。書籍で DOI は無い。[Internet Archive の図書館の写し](https://archive.org/details/pragmaticsofhum000watz)・貸出の限られた写しを全文検索で読んだ）の §2.34、p.54「Every communication has a content and a relationship aspect such that the latter classifies the former」。段 3 と段 4 は Spitzberg ([2013](https://doi.org/10.4081/jphr.2013.e23))（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4147740/)。頁は無く e23）の要旨「Communication competence is defined as an impression of appropriateness and effectiveness」と、本文の「positive relational outcomes such as trust … are mediated by the impression of competence」。二つの領域は Riggio ([2024](https://doi.org/10.52499/2024007))（[発行元 NACA の PDF](https://naca.org/asset/B3814F0F%2D1870%2D48CD%2DBF628E50D03EA8C1)）の p.68「These same communication skills operate in two domains: the emotional/nonverbal domain, and the verbal/social domain」。英文の訳は Claude。
 
-出典：語の来歴と切り出されたわけは Mayo, E. (1945) *The Social Problems of an Industrial Civilization*（Harvard Business School。書籍で DOI は無い。[Internet Archive の全文](https://archive.org/details/socialproblemsof00mayo)で本文照合済）。社会的技能の定義「a capacity to receive communications from others, and to respond to the attitudes and ideas of others in such fashion as to promote congenial participation in a common task」と、社会的技能が「the art of provoking, and receiving, communications from others」から始まることは p.13、徒弟が仲間と「get on with」することも覚えたことと、大学がそれを補っていないことは p.14。日本への紹介は[高橋哲也（2023）「日本における人間関係論の展開─1950 年代を中心に─」](https://www.eco.nihon-u.ac.jp/research/business/publication/annals45/45_3.pdf)『産業経営研究』45（日本大学の PDF で本文照合済）の p.15。1960 年代の北米とパロアルトのグループは [Fialkoff & Pinchevski (2023)](https://ijoc.org/index.php/ijoc/article/download/19608/4010) From system to skill: Palo Alto Group’s contested legacy of communication. *International Journal of Communication* 17, 541–559（発行元の PDF で本文照合済）の pp.541–543。六つの群は [Baird (1983)](https://files.eric.ed.gov/fulltext/ED237519.pdf) *Attempts at defining interpersonal competencies*（ETS RR-83-15。ERIC の PDF で本文照合済）の pp.24–26。
+出典：interpersonal skills の早い例は [Lippitt, R. (1943)](https://doi.org/10.2307/2785182) "The Psychodrama in Leadership Training" *Sociometry* 6(3), 286–292（[Internet Archive の号の全文](https://archive.org/details/sim_social-psychology-quarterly_1943-08_6_3)で本文照合済）。「interpersonal relationship skills」「to practice new styles in interpersonal skills」と、実生活では「playing the game of life "for keeps"」になることは p.286、役を演じて試す方法を勧めるのは p.287。翌年の例は [Zander, A., & Lippitt, R. (1944)](https://doi.org/10.2307/2785406) "Reality-Practice as Educational Method" *Sociometry* 7(2), 129（[Internet Archive の号の全文](https://archive.org/details/sim_social-psychology-quarterly_1944-05_7_2)で本文照合済）の「the teaching of attitudes and interpersonal skills」は p.131。
+
+出典：語の来歴のメイヨーの段と、切り出されたわけは Mayo, E. (1945) *The Social Problems of an Industrial Civilization*（Harvard Business School。書籍で DOI は無い。[Internet Archive の全文](https://archive.org/details/socialproblemsof00mayo)で本文照合済）。社会的技能の定義「a capacity to receive communications from others, and to respond to the attitudes and ideas of others in such fashion as to promote congenial participation in a common task」と、社会的技能が「the art of provoking, and receiving, communications from others」から始まることは p.13、徒弟が仲間と「get on with」することも覚えたことと、大学がそれを補っていないことは p.14。日本への紹介は[高橋哲也（2023）「日本における人間関係論の展開─1950 年代を中心に─」](https://www.eco.nihon-u.ac.jp/research/business/publication/annals45/45_3.pdf)『産業経営研究』45（日本大学の PDF で本文照合済）の p.15。1960 年代の北米とパロアルトのグループは [Fialkoff & Pinchevski (2023)](https://ijoc.org/index.php/ijoc/article/download/19608/4010) From system to skill: Palo Alto Group’s contested legacy of communication. *International Journal of Communication* 17, 541–559（発行元の PDF で本文照合済）の pp.541–543。六つの群は [Baird (1983)](https://files.eric.ed.gov/fulltext/ED237519.pdf) *Attempts at defining interpersonal competencies*（ETS RR-83-15。ERIC の PDF で本文照合済）の pp.24–26。
 
 </details>
