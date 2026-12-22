@@ -1,6 +1,6 @@
 {
   "note": "意識とはの文献レビュー（#95）で、原典から照合し直した領域の記録。as のトップに一覧で出し、押すと記録を開く。済んだ領域を一行ずつ足す。一覧の先頭には、lead に書いた論点と回答の文書（answers.md）を置く（書きかけで、工事中の所もそのまま見せる。2026-11-12・docs/as-review/loop2.md の判断 3）。足したら、as/llms.txt の記録の一覧と、as/index.html の noscript の一覧にも一行足す。name と summary は画面に出す文で、領域の記号を入れない。点検は scripts/check-as-evidence.mjs。",
-  "updated": "2026-11-12",
+  "updated": "2026-12-22",
   "lead": {
     "file": "answers.md",
     "updated": "2026-11-11",
@@ -153,6 +153,15 @@
       "name_en": "Divisions of the nervous system and the two signals",
       "summary_ja": "身を守る信号とつながりの信号を、神経系のどこかで分けた研究はあるか。脳を古い層と新しい層に分ける見方とその批判、小脳と情動、脊髄と心臓の神経系、つながりとストレスの物質の系",
       "summary_en": "Whether any research divides self-protective signals from signals of connection somewhere in the nervous system: the view of the brain as old and new layers and its critics, the cerebellum and emotion, the spinal cord and the heart's nervous system, and the chemical systems of bonding and stress"
+    },
+    {
+      "id": "A17",
+      "file": "evidence-A17-biological-naturalism.md",
+      "reviewed": "2026-12-22",
+      "name_ja": "意識は生きものに根ざすか",
+      "name_en": "Is consciousness rooted in living things?",
+      "summary_ja": "意識は計算だけで生まれるか、生きた体が要るか。セスの 2025 年の論文と参照文献を読み、論ごとに何を「意識」と呼んでいるか、中身は予測で与えられるのか誤差で与えられるのか、誤差が無くなると何が残ると書かれているかを並べる",
+      "summary_en": "Whether consciousness can arise from computation alone or needs a living body: Seth (2025) and the works it cites, set out by what each calls \"consciousness\", whether its contents are given by prediction or by prediction error, and what is said to remain when error disappears"
     }
   ]
 }
