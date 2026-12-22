@@ -132,6 +132,20 @@ PAGES = [
         "flow",
     ),
     (
+        # 欠けとは（自作ライブラリの概念ページ・2026-12-23）。Love駆動開発の第三部の章と第六部の畳みを受けるので、その前に作る
+        ROOT / "knowledge/research/lack/READER-lack.md",
+        ROOT / "scripts/reader-lack-template.html",
+        ROOT / "reader/lack.html",
+        "flow",
+    ),
+    (
+        # 価値とは（工事中）。感情処理とはの処理の段の語を定義する概念ページ（2026-12-21）
+        ROOT / "knowledge/research/value/READER-value.md",
+        ROOT / "scripts/reader-value-template.html",
+        ROOT / "reader/value.html",
+        "flow",
+    ),
+    (
         # 開発とは（標準ライブラリの概念ページ・2026-12-23）。Love駆動開発での見方は次の ldd-development
         ROOT / "knowledge/research/development/READER-development.md",
         ROOT / "scripts/reader-development-template.html",
@@ -1730,13 +1744,6 @@ PAGES = [
         ROOT / "knowledge/research/emotional-contagion/READER-emotional-contagion.md",
         ROOT / "scripts/reader-emotional-contagion-template.html",
         ROOT / "reader/emotional-contagion.html",
-        "flow",
-    ),
-    (
-        # 価値とは（工事中）。感情処理とはの処理の段の語を定義する概念ページ（2026-12-21）
-        ROOT / "knowledge/research/value/READER-value.md",
-        ROOT / "scripts/reader-value-template.html",
-        ROOT / "reader/value.html",
         "flow",
     ),
     (

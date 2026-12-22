@@ -5,7 +5,7 @@
 - クラス：「抱持」
 - 何の一種か（汎化）：「欠損駆動思考の働き」
 - 性質（属性）：「違和感」「支え」
-- つながり（関連）：「Love駆動開発」「不二（非二元）」「自我の発達段階」
+- つながり（関連）：「欠け」「不二（非二元）」「自我の発達段階」
 - 区別するもの：「気づくこと」
 - 制約：「区別が消えると読まない」
 - 下位の組（場合）：「二軸のまま同時に見る」「識別できないまま包む」
@@ -40,9 +40,9 @@
 </a>
 <polyline points="600,190 600.0,106.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="616" y="148" font-size="16" text-anchor="start" fill="#334155">その働きの一つ</text>
-<a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
+<a class="uml-link" href="lack.html" aria-label="欠けのページへ"><title>欠けのページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
+<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">欠け</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">欠けから構想が始まる所</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
