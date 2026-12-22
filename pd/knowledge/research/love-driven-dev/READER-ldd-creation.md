@@ -180,7 +180,7 @@ pjdhiro は、この創造の形を、大海と波の像にいちばん近いと
 
 <!--REF:物理と科学史-->
 
-出典：[Dirac (1927)](https://doi.org/10.1098/rspa.1927.0039) "The Quantum Theory of the Emission and Absorption of Radiation", *Proc. R. Soc. A* 114:243（[出版社 Royal Society の PDF の Wayback の記録](https://web.archive.org/web/20210921014432/https://royalsocietypublishing.org/doi/pdf/10.1098/rspa.1927.0039)（2021 年 9 月 21 日）で本文照合済。pp.243–245）。
+出典：[Dirac (1927)](https://doi.org/10.1098/rspa.1927.0039) "The Quantum Theory of the Emission and Absorption of Radiation", *Proc. R. Soc. A* 114:243（[出版社 Royal Society の PDF の Wayback の記録](https://web.archive.org/web/20210704205510/https://royalsocietypublishing.org/doi/pdf/10.1098/rspa.1927.0039)（2021 年 7 月 4 日）で本文照合済。pp.243–245）。
 
 </details>
 

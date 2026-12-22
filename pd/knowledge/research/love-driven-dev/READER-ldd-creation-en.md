@@ -166,7 +166,7 @@ Picture a single electron as a small, independent ball on its own, and you stumb
 
 <!--REF:Physics and the history of science-->
 
-Sources: [Dirac (1927)](https://doi.org/10.1098/rspa.1927.0039) "The Quantum Theory of the Emission and Absorption of Radiation", *Proc. R. Soc. A* 114:243 (full text checked against [the Wayback Machine record of the publisher Royal Society's PDF](https://web.archive.org/web/20210921014432/https://royalsocietypublishing.org/doi/pdf/10.1098/rspa.1927.0039) (21 September 2021); pp.243–245).
+Sources: [Dirac (1927)](https://doi.org/10.1098/rspa.1927.0039) "The Quantum Theory of the Emission and Absorption of Radiation", *Proc. R. Soc. A* 114:243 (full text checked against [the Wayback Machine record of the publisher Royal Society's PDF](https://web.archive.org/web/20210704205510/https://royalsocietypublishing.org/doi/pdf/10.1098/rspa.1927.0039) (4 July 2021); pp.243–245).
 
 </details>
 
