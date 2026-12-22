@@ -7,7 +7,7 @@
   操作になる章の中に <!--UML:on 向ける相手--> を置く。行う人と相手が同じ章は <!--UML:on 相手 | 見る人と同じ--> のように
   二つ目の欄に書き、図では行う人へ破線で結ぶ。どちらの語も、ページの本文にある言葉を使う。
   頼るやり方のページがある図は、右がふさがるので、相手を操作の名の下の行に書く。
-  番号の節の手順では、行う人だけを書く（on は置かない。箱の上に人の形を描く・2026-12-23）。動き（flow）とは、まだ一緒に使えない。
+  番号の節の手順では、行う人だけを書く（on は置かない。箱の上に人の形を描く・2026-12-23）。
 - 動き（試し 7・2026-12-23。印のあるページだけに効く）：章「## 手順」に <!--UML:flow 一巡の言い方-->、番号の節ごとに
   <!--UML:out 次へ渡すもの--> か <!--UML:out 次へ渡すもの | 脇に置くもの | その扱い--> を置く。クラスの箱の中に、
   操作を順に行う流れ（Activity）を描く。流れは操作の中身なので、別の図にしない。語は本文にあるものを使う。
@@ -111,8 +111,6 @@ def parse(md):
     if not ops:
         raise ValueError("表を持つ章も、章「手順」の番号の節も無い")
     flow, outs = flow_marks(md, ops)
-    if who and flow:
-        raise ValueError("行う人と動き（flow）の印は、まだ一緒に使えない（動きの図に、行う人を描く形が無い）")
     return {"class": owner, "ops": ops, "titles": titles, "who": who, "on": on, "flow": flow, "out": outs}
 
 
@@ -245,6 +243,10 @@ def draw_flow(m):
     lx, up = x - ow / 2, 122
     o.append(f'<path d="M{lx:.1f},{y - oh / 2} V{up} H{first:.1f} V{y - ah / 2 - 2} M{first - 6:.1f},{y - ah / 2 - 13} L{first:.1f},{y - ah / 2 - 2} L{first + 6:.1f},{y - ah / 2 - 13}" fill="none" stroke="{red}" stroke-width="1.8" stroke-dasharray="7 5"/>'
              f'<text x="{(lx + first) / 2:.1f}" y="{up - 12}" font-size="18" text-anchor="middle" fill="{red}">{e(m["flow"])}</text>')
+    if m["who"]:  # 行う人を箱の上に置き、その分だけ図を下げる（2026-12-23）
+        up = 130
+        o[0] = o[0].replace(f'viewBox="0 0 {W} {H}"', f'viewBox="0 0 {W} {H + up}"')
+        o[2:] = [f'<g transform="translate(0 {up})">'] + o[2:] + ["</g>"] + people(m, 20, W - 40, 16 + up, {}, False)
     o.append("</svg>")
     return "\n".join(o) + "\n"
 

@@ -4,6 +4,7 @@
 - ページの種類（ナレッジタイプ）：やり方（proc）
 - クラス：「創造の現状分析フレームワーク」
 - 操作：「1. スケールを決める」「2. 五つの語に当てる」「3. 気づきを置く」
+- 行う人：「分析する人」
 - 順に渡すもの：「決めた枠」→「当てて生まれた気づき」→「次の揺らぎ」。一巡：一つの物事を見るたびに、一巡する
 - 脇に置くもの：「別のスケールで見えたもの」（別の枠として並べておく）・「どの段にも収まらない所」（収まらないまま残す）
 - 読み取り元：operations の印と、章・表
@@ -14,8 +15,9 @@
 <p class="fig-title"><b>創造の現状分析フレームワークを使うときの図</b> <a class="info-i" href="#fig-creation-framework-use-uml-props" aria-label="創造の現状分析フレームワークを使うときの図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-creation-framework-use-uml" data-zoom data-zoom-title="創造の現状分析フレームワークを使うときの図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 480" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="創造の現状分析フレームワークのクラスの箱の中に、三つの操作を順に行う流れを描いた図。スケールを決めると、決めた枠が次へ渡る。別のスケールで見えたものは、別の枠として並べておく。五つの語に当てると、当てて生まれた気づきが次へ渡る。どの段にも収まらない所は、収まらないまま残す。気づきを置くと、次の揺らぎになる。一つの物事を見るたびに、一巡する。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 610" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="行う人は、分析する人。創造の現状分析フレームワークのクラスの箱の中に、三つの操作を順に行う流れを描いた図。スケールを決めると、決めた枠が次へ渡る。別のスケールで見えたものは、別の枠として並べておく。五つの語に当てると、当てて生まれた気づきが次へ渡る。どの段にも収まらない所は、収まらないまま残す。気づきを置くと、次の揺らぎになる。一つの物事を見るたびに、一巡する。">
 <rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(0 130)">
 <rect x="20" y="16" width="1460" height="448" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="750.0" y="50" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">創造の現状分析フレームワーク</text>
 <line x1="20" y1="68" x2="1480" y2="68" stroke="#334155" stroke-width="2"/>
@@ -51,6 +53,11 @@
 <path d="M1375.0,236 H1399.0 M1390.0,230 L1399.0,236 L1390.0,242" fill="none" stroke="#334155" stroke-width="2"/>
 <circle cx="1416.0" cy="236" r="15" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="1416.0" cy="236" r="9" fill="#0f172a"/>
 <path d="M1300.3,204.0 V122 H221.9 V188.0 M215.9,177.0 L221.9,188.0 L227.9,177.0" fill="none" stroke="#c2410c" stroke-width="1.8" stroke-dasharray="7 5"/><text x="761.1" y="110" font-size="18" text-anchor="middle" fill="#c2410c">一つの物事を見るたびに、一巡する</text>
+</g>
+<g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="750.0" cy="24" r="11"/><path d="M750.0,35 V64 M730.0,46 H770.0 M750.0,64 L735.0,86 M750.0,64 L765.0,86"/></g>
+<text x="750.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">分析する人</text>
+<path d="M750.0,120 V144 M744.0,133 L750.0,144 L756.0,133" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<text x="764.0" y="139.0" font-size="15" fill="#0f766e">行う</text>
 </svg>
 <figcaption>三つの手順で、何が次へ渡り、何を脇に残すか（印と章から描いた図）</figcaption>
 </figure>
