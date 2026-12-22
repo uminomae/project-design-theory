@@ -21,7 +21,7 @@
 | HOME `pd/index.html` | - | ○ | = | 12-20 |
 | 創造とは `cs/index.html` | - | ○ | = | 12-03 |
 | 欠損駆動思考 `ks/index.html` | - | ○ | = | 12-16 |
-| 意識とは `as/index.html` | - | ○ | = | 12-16 |
+| 意識とは `as/index.html` | - | ○ | ≠ | 12-16 |
 
 ## 読み物（検索に出す）
 
@@ -86,7 +86,7 @@
 | `comprehension-debt-term.html` | 理解負債とは | 1.054 | = | 工事中 | × | 1.004・12-03（+50） | - | - | - |
 | `comprehension-debt.html` | 昔から積もった理解負債は、AI で清算されるのか | 1.251 | = | 工事中 | × | 1.014・12-02（+237） | - | - | - |
 | `conflict.html` | 葛藤とは | 1.003 | = | 工事中 | × | - | - | - | - |
-| `consciousness-hypothesis.html` | 意識の仮説 | 1.003 | = | 工事中 | × | - | - | - | - |
+| `consciousness-hypothesis.html` | 意識の仮説 | 1.004 | 1.003 | 工事中 | × | - | - | - | - |
 | `consciousness.html` | 意識の定義 | 1.003 | = | 工事中 | × | - | - | - | - |
 | `creative-thinking.html` | 創造的思考とは | 1.062 | = | 工事中 | × | 1.028・12-12（+34） | - | - | 12-14・1.037（+25） |
 | `debt-shapes.html` | 負債の形を、技術・経営・心・理解に当てる | 1.005 | = | 工事中 | × | - | - | - | - |
