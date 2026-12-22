@@ -148,7 +148,7 @@
   will-change: opacity, filter, transform;
 }
 
-/* 左下の題と、左上の背景の切り替えは、HOME の左下の文（home-gallery.css の .hero-notice）と同じ境（body.is-scrolled）と速さで消す。
+/* 左下の題と背景の切り替えは、左上の題（共通の site-bar.css）と、HOME の左下の文（home-gallery.css の .hero-notice）と同じ境（body.is-scrolled）と速さで消す。
    #overlay 自身の濃さは呼吸の動き（scroll-ui.js）が毎フレーム書くので、中の部品の方を消す（2026-12-22） */
 #overlay > *,
 #graphic-switcher {

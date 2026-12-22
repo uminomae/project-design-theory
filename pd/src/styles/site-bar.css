@@ -196,7 +196,7 @@
 /* cs・as・ks のトップの題の欄（2026-12-18。DESIGN-RULES §17a）。
    今までの上の帯（#kesson-topbar）のリンク・三本線・字の大きさの部品を外し、題と一言だけを HOME の題の欄の形で左上に置く。
    帯の高さを測って下の部品を置く JS（topbar-nav.js の --cs/--as-topbar-actual-height）は残るので、欄の高さを頭の部品の下まで取り、
-   右上の部品と下の部品が重ならないようにする。色は各サイトの帯の変数のまま。HOME と同じく、題はページと一緒に流れる */
+   右上の部品と下の部品が重ならないようにする。色は各サイトの帯の変数のまま。題の消え方は HOME と同じ（下の body.is-scrolled） */
 #kesson-topbar.site-masthead {
     position: absolute;
     min-height: calc(1.5rem + 3.5rem);
@@ -244,6 +244,27 @@
     letter-spacing: 0.07em;
     line-height: 1.4;
     white-space: normal;
+}
+
+/* 題は左上に留め、読み始めたら（下の scroll が消えるのと同じ body.is-scrolled）0.6 秒で消す。HOME の .hero-masthead と同じ（2026-12-22）。
+   JavaScript の無い画面では is-scrolled が付かず消せないので、留めずに今までどおり流す */
+@media screen and (scripting: enabled) {
+    #kesson-topbar.site-masthead {
+        position: fixed;
+    }
+
+    #kesson-topbar.site-masthead .topbar-brand-wrap {
+        transition: opacity 0.6s ease, visibility 0.6s ease;
+    }
+
+    body.is-scrolled #kesson-topbar.site-masthead .topbar-brand-wrap {
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #kesson-topbar.site-masthead .topbar-brand-wrap { transition: none; }
 }
 
 @media (max-width: 1100px) {
