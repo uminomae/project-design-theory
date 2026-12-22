@@ -93,6 +93,12 @@ page:
 
 この論文のもとには、ウィニコット自身の体験があります。稿を準備するうちに、思いがけず「交流しない権利」を言い張るところに来た、と書いています。それは、限りなく搾取されるという空想への、自分の芯からの抗議だった、と。
 
+<details><summary>注 — この論の確かさ</summary>
+
+ウィニコットのこの論文は、臨床の観察と自身の体験から書かれたもので、調査や実験で確かめたものではありません。伝えたい要求と見つけられたくない要求の同居を直に確かめた実証の研究は、このページのために探した範囲では見つかりませんでした。近い所では、自律の傾向がある人ほど、一人の時間を自分で選んで楽しむ動機が強い、という日誌法の研究があります（ングエンら、2022 年）。この研究は、ウィニコットの別の論文「一人でいる力」（1958 年）を引いたもので、交流しない芯を確かめたものではありません。
+
+</details>
+
 この同居を読んで、pjdhiro は、創造とはの五段階の縁にあたるのではないか、と問いました。
 
 > <strong>pjdhiro の問い：</strong>「コミュニケーション」と「自己隠蔽」が縁じゃないか？
@@ -177,6 +183,8 @@ page:
 <details><summary>出典</summary>
 
 出典：Winnicott (1965) "Communicating and Not Communicating Leading to a Study of Certain Opposites", in *The Maturational Processes and the Facilitating Environment*, pp.179–192（[International Universities Press 版の Internet Archive の走査](https://archive.org/details/maturationalproc0000dwwi)。誰でも全文を読める形の走査で、本の中の検索で段ごとに読みました。引いた段は原文と頁で照らしています。論文を頭から通しては読んでいません）。講演の年は p.179 の注、交流しない権利は p.179、芸術家の二つの傾きは p.185、交流しない芯と「自己に対する罪」は p.187、中間の領域と両端の居場所は pp.184・188・192、沈黙から生まれる交流は pp.188・191、防衛としての隠すことは p.187。訳は Claude。
+
+出典：[Nguyen, Weinstein & Ryan (2022)](https://doi.org/10.1371/journal.pone.0267185) "Who enjoys solitude? autonomous functioning (but not introversion) predicts self-determined motivation (but not preference) for solitude", *PLOS ONE* 17(5):e0267185（本文照合済。[Europe PMC の全文](https://europepmc.org/article/PMC/PMC9132342)で読んだ。要旨に、自律の傾向が一人の時間を楽しむ動機を一貫して予測し、内向性は予測しなかったこと。序論に、ウィニコットの「一人でいる力」〔Winnicott 1958〕を引く段）。
 
 出典：Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin（第 6 章 Type Four。電子書籍で本文照合済。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso)で読める。頁は、電子書籍に埋められた印刷版の頁の印で書き、Internet Archive の印刷版の走査で照らし直した）。二つの動機と自分を見つけたい思いは p.136、気づきと気づきを越えることの張り合い・霊感の瞬間・感情に呑まれないこと・探さないことで見つけることは pp.136–137、表すことと没入の張り合いは p.139、内にこもると想像の中だけになるは pp.149–150。訳は Claude。
 

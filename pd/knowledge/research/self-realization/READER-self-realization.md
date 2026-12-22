@@ -222,6 +222,8 @@ pjdhiro は、前に、自己受容について次のように話しています
 
 精神分析家のウィニコットは、守りと、その奥の自己を、偽りの自己と本当の自己という言葉で書きました（1960 年）。偽りの自己は、周りに合わせることからできあがり、本当の自己を隠して守る働きをする、とウィニコットは書きます。偽りの自己の五つの配置のうち、健康の側に寄った三つめでは、偽りの自己は、本当の自己が自分のものとして生き始められる条件を探すことを、いちばんの関心にしている、とも書いています。そして、自発的な身振りこそが本当の自己の働きで、創造的でありうるのも、本物だと感じられるのも、本当の自己だけだ、と続けます。ウィニコットが本当の自己の現れる条件に置いたのは、応えてくれる環境でした。ほどよい母親が、乳児の万能の表現に応えることをくり返すと、そのくり返しが乳児の弱い自我に力を与え、本当の自己が生き始める、と書いています。自分で自分を受け容れることより、受け容れてくれる他者の側に重みがあります。
 
+ウィニコットの論は、臨床の観察から立てたものです。後の心理学は、近い見方を尺度で確かめてきました。ウッドらは、本物らしさ（自分らしくいられていること）を測る尺度を作りました（2008 年）。本物らしさを幸福の芯と見る論の一つにウィニコットを挙げ、そうした論の多くは実証で確かめられていなかった、と書いています。この研究では、尺度の三つの面のどれもが、自尊感情と幸福の両方と強く関わっていました。自分から離れている感じが強い人ほど、生活の満足は低くなっていました。青年の研究 39 本をまとめた総説では、本物らしさはおおむね年とともに増え、その過程には周りの支えがとても大事でした（アルチンら、2024 年）。ウッドらの研究は一時点の相関で、どちらが原因かは確かめていません。総説が集めた研究も、多くは一時点の自己報告の調べでした。
+
 ### <span class="toc-sec"></span>守りがほどける段は、このページの見方
 
 受け容れる → 守りがほどける → 自己が現れる、という順番には、臨床と実験の両方に、同じ向きの論があります。ただ、ロジャーズとベイサーが書いているのは、受け容れると変わる、というところまでです。そのあいだに守りがほどける段を置くのは、このページの見方です。また、シャーマンとコーエンが確かめさせたのは、弱さそのものでなく、弱さとは別の所にある自分の値打ちでした。弱さそのものを受け容れることが、同じように守りをほどくのかは、まだ確かめていないところです。守りの働きそのものは、「[心理的防衛機制とは](defense-mechanisms.html)」で見ています。
@@ -239,6 +241,10 @@ pjdhiro は、前に、自己受容について次のように話しています
 出典：[Jung (1928)](https://archive.org/details/dli.ministry.24254)（本文照合済。上の章と同じ写し。p.185 に「the aim of individuation is to free the self from the false wrappings of the persona on the one hand, and from the suggestive power of the unconscious images on the other.」）。
 
 出典：Winnicott (1960) "Ego distortion in terms of true and false self"、再録 *The Maturational Processes and the Facilitating Environment*, International Universities Press, 1965, pp.140–152（本文照合済。ただし読んだのは、[Internet Archive 自身が走査した 1965 年の本](https://archive.org/details/maturationalproc0000dwwi)で、誰でも全文を読める扱いだが、権利の欄は空で、書誌の年が 1845 と誤っている。同じ三か所を、民間の精神分析の訓練機関が置いた 1994 年の刷の PDF でも照らした。出版社・大学の写しは見つからず、写しの性格を添えて載せている。p.142 に「Its defensive function is to hide and protect the True Self, whatever that may be.」、p.143 に「More towards health: The False Self has as its main concern a search for conditions which will make it possible for the True Self to come into its own.」、p.145 に「The good-enough mother meets the omnipotence of the infant」と「A True Self begins to have life」、p.148 に「The spontaneous gesture is the True Self in action. Only the True Self can be creative and only the True Self can feel real.」）。
+
+出典：[Wood, Linley, Maltby, Baliousis & Joseph (2008)](https://doi.org/10.1037/0022-0167.55.3.385) "The authentic personality: A theoretical and empirical conceptualization and the development of the Authenticity Scale", *Journal of Counseling Psychology* 55(3):385–399（本文照合済。読んだのは [マンチェスター大学の機関リポジトリの写し](https://pure.manchester.ac.uk/ws/files/23462925/PRE-PEER-REVIEW.PDF)で、ファイル名は査読前の稿とあるが、中身は誌の頁つきの版。p.386 に、ウィニコットとホーナイが、子どものころに外の影響を取り込むことが自己からの疎外を生むと見たことと、そうした論の多くが「have not been subjected to empirical verification」であること。p.396 に、自己からの疎外と生活の満足の相関が r = −.34〜−.50 であることと、原因の順は長期の研究で確かめる問いとして残すこと）。
+
+出典：[Alchin, Machin, Martin & Burton (2024)](https://doi.org/10.1007/s40894-023-00218-8) "Authenticity and Inauthenticity in Adolescents: A Scoping Review", *Adolescent Research Review* 9:279–315（本文照合済。出版社の OA の版。p.279 に「Adolescents’ authenticity generally increases over time and social support is very important for that process.」。p.301 に、研究の多くが量の・実験でない・一時点の・自己報告の調べだったこと）。
 
 出典：[Goldstein (1939)](https://archive.org/details/organismholistic00gold)（本文照合済。上の章と同じ写し。pp.196–197 に、今ある状態を保とうとすることは「characteristic for sick people」という段）。
 
