@@ -5,7 +5,7 @@
 - クラス：「ジュリア集合」
 - 性質（属性）：「何の集まりか」「z² + c のとき」「一歩の形」「ひとつながりか粉かを決めるもの」
 - つながり（関連）：「創造の現状分析フレームワーク」「起業家の漸化式」
-- 制約：「同じ形を、合同な写しと読まない（少しゆがんだ写し）」「どんな式にも現れる、と読まない（分数の式の族で、ふるまいが急に変わる所がある場合）」「別の式に現れる理由を、大きさを変えた自己相似と読まない」「数学の外の話に重ねるたとえを、数学の主張と読まない」
+- 制約：「写しを、合同な形と読まない（少しゆがんだ写し）」「どんな式の地図にも現れる、と読まない（族と円板の条件がある）」「数学の外の話に重ねるたとえを、数学の主張と読まない」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -15,8 +15,8 @@
 <p class="fig-title"><b>ジュリア集合のクラス図</b> <a class="info-i" href="#fig-julia-set-definition-props" aria-label="ジュリア集合のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-julia-set-definition" data-zoom data-zoom-title="ジュリア集合のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 664" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「ジュリア集合」の Class（何の集まりか・z² + c のとき・一歩の形・ひとつながりか粉かを決めるもの）があります。創造の現状分析フレームワーク・起業家の漸化式とのつながりの線と、読み違えを止める制約の注があります。">
-<rect width="1200" height="664" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 632" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「ジュリア集合」の Class（何の集まりか・z² + c のとき・一歩の形・ひとつながりか粉かを決めるもの）があります。創造の現状分析フレームワーク・起業家の漸化式とのつながりの線と、読み違えを止める制約の注があります。">
+<rect width="1200" height="632" fill="#ffffff"/>
 <rect x="300.0" y="110" width="600" height="302" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">ジュリア集合</text>
 <rect x="300.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -72,12 +72,11 @@
 <polyline points="900.0,134 915.0,134 915.0,148 939.0,148.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M955.0,148 L939.0,156.0 L939.0,140.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1172.0" y="196" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
 <text x="923.0" y="212" font-size="14" text-anchor="start" fill="#334155">実現</text>
-<rect x="20" y="492" width="1160" height="152" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="526" font-size="17" text-anchor="start" fill="#0f172a">{同じ形を、合同な写しと読まない（少しゆがんだ写し）}</text>
-<text x="36" y="558" font-size="17" text-anchor="start" fill="#0f172a">{どんな式にも現れる、と読まない（分数の式の族で、ふるまいが急に変わる所がある場合）}</text>
-<text x="36" y="590" font-size="17" text-anchor="start" fill="#0f172a">{別の式に現れる理由を、大きさを変えた自己相似と読まない}</text>
-<text x="36" y="622" font-size="17" text-anchor="start" fill="#0f172a">{数学の外の話に重ねるたとえを、数学の主張と読まない}</text>
-<polyline points="900.0,392 1192,392 1192,568.0 1180,568.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<rect x="20" y="492" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="526" font-size="17" text-anchor="start" fill="#0f172a">{写しを、合同な形と読まない（少しゆがんだ写し）}</text>
+<text x="36" y="558" font-size="17" text-anchor="start" fill="#0f172a">{どんな式の地図にも現れる、と読まない（族と円板の条件がある）}</text>
+<text x="36" y="590" font-size="17" text-anchor="start" fill="#0f172a">{数学の外の話に重ねるたとえを、数学の主張と読まない}</text>
+<polyline points="900.0,392 1192,392 1192,552.0 1180,552.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>ジュリア集合を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
