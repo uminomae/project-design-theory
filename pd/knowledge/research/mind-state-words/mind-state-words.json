@@ -5050,6 +5050,100 @@
           "ca-seeds"
         ]
       }
+    },
+    {
+      "id": "creation-framework-self-protective",
+      "word": "creation-framework",
+      "stage": "self-protective",
+      "text": "この枠は、使えば得をするときや、使わないと困ったことになるときにだけ手に取る、決まりごとの一つとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-rules"
+        ]
+      }
+    },
+    {
+      "id": "creation-framework-conformist",
+      "word": "creation-framework",
+      "stage": "conformist",
+      "text": "この枠は、物事を五つのどれかに正しく当てはめるための決まりとして受け取られるのかもしれない。どの段に当たるかを、はっきり教えてほしいと感じるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-instr"
+        ]
+      }
+    },
+    {
+      "id": "creation-framework-expert",
+      "word": "creation-framework",
+      "stage": "expert",
+      "text": "この枠は、当て方をきちんと定めて磨いていく分析の手順として受け取られるのかもしれない。自分の分析のやり方が既にあれば、それと合わない枠は、正しくないやり方に見えるのかもしれない",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-eff"
+        ]
+      }
+    },
+    {
+      "id": "creation-framework-achiever",
+      "word": "creation-framework",
+      "stage": "achiever",
+      "text": "この枠は、いまの段を測って次の段を予測し、結果を思う向きへ動かすための道具として受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-control"
+        ]
+      }
+    },
+    {
+      "id": "creation-framework-pluralist",
+      "word": "creation-framework",
+      "stage": "pluralist",
+      "text": "この枠は、いくつもある見方の一つで、ほかの枠より確かだとは言えないものとして受け取られるのかもしれない。当てる前に、そもそも何を問題と見るのかを問い直すのかもしれない",
+      "basis": {
+        "items": [
+          "pl-rules",
+          "pl-problem"
+        ]
+      }
+    },
+    {
+      "id": "creation-framework-strategist",
+      "word": "creation-framework",
+      "stage": "strategist",
+      "text": "この枠は、ほかの枠と比べて、合う所と合わない所を見極めながら使う見方として受け取られるのかもしれない。いまが見えても、先まで思いどおりにはできないことも、初めから見込まれているのかもしれない",
+      "basis": {
+        "items": [
+          "st-rules",
+          "st-limits"
+        ]
+      }
+    },
+    {
+      "id": "creation-framework-construct-aware",
+      "word": "creation-framework",
+      "stage": "construct-aware",
+      "text": "構成に気づく形の人には、人が作ったものと知りながら、物事の全体を見るために使う地図の一つとして受け取られるのかもしれない。自我に気づく形の人には、当てたそばから崩していくものとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "ca-maps",
+          "ca-dismantle"
+        ]
+      }
+    },
+    {
+      "id": "creation-framework-unitive",
+      "word": "creation-framework",
+      "stage": "unitive",
+      "text": "この枠の五つの語は、人と通じ合うために要る名として受け取られるのかもしれない。名を付ける前の所には、分けるものが無いとも見ているのかもしれない",
+      "basis": {
+        "items": [
+          "un-names"
+        ]
+      }
     }
   ],
   "tables": {
@@ -7117,6 +7211,58 @@
           "stage": "construct-aware",
           "reading": "leadership-construct-aware",
           "label": "構成への気づき（Construct-aware／Ego-aware）"
+        }
+      ],
+      "kind": "adapter"
+    },
+    {
+      "id": "creation-framework",
+      "page": "creation-framework",
+      "lang": "ja",
+      "term": "創造の現状分析フレームワーク",
+      "yomi": "そうぞうのげんじょうぶんせきふれーむわーく",
+      "title": "「創造の現状分析フレームワーク」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "この枠の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの記述のうち、規則や正しさと、統制と不確かさの記述から選んだものです。推測の列は、物事を見る枠を人から渡されたときに、それが何として受け取られそうかを、同じ行の根拠から Claude が推測したものです。著者が、枠組みの受け取られ方について書いたものではありません。一つの段階の中にも、いくつもの受け取り方がありえます。衝動の段階は、枠を受け取ることに結びつけられる記述を選べなかったので、行を置いていません。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "creation-framework-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "creation-framework-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "creation-framework-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "creation-framework-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "creation-framework-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "creation-framework-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "creation-framework-construct-aware",
+          "label": "構成への気づき（Construct-aware／Ego-aware）"
+        },
+        {
+          "stage": "unitive",
+          "reading": "creation-framework-unitive"
         }
       ],
       "kind": "adapter"
