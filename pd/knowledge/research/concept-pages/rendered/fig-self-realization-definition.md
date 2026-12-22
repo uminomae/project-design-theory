@@ -64,7 +64,7 @@
 <text x="612" y="508" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 言い方</text>
 <line x1="195.0" y1="516" x2="1005.0" y2="516" stroke="#334155" stroke-width="2"/>
 <line x1="195.0" y1="516" x2="195.0" y2="550" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="#語は倫理学から心理学へ渡ってきた" aria-label="「倫理学」の章へ"><title>「倫理学」の章へ</title>
+<a class="uml-link" href="#英国の倫理学と20-世紀の心理学での使われ方" aria-label="「倫理学」の章へ"><title>「倫理学」の章へ</title>
 <rect x="75.0" y="550" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="195.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">倫理学</text>
 </a>
@@ -74,12 +74,12 @@
 <text class="uml-link__name" x="465.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">ゴールドスタイン</text>
 </a>
 <line x1="735.0" y1="516" x2="735.0" y2="550" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="#語は倫理学から心理学へ渡ってきた" aria-label="「ユング」の章へ"><title>「ユング」の章へ</title>
+<a class="uml-link" href="#英国の倫理学と20-世紀の心理学での使われ方" aria-label="「ユング」の章へ"><title>「ユング」の章へ</title>
 <rect x="615.0" y="550" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="735.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">ユング</text>
 </a>
 <line x1="1005.0" y1="516" x2="1005.0" y2="550" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="#語は倫理学から心理学へ渡ってきた" aria-label="「マズロー」の章へ"><title>「マズロー」の章へ</title>
+<a class="uml-link" href="#英国の倫理学と20-世紀の心理学での使われ方" aria-label="「マズロー」の章へ"><title>「マズロー」の章へ</title>
 <rect x="885.0" y="550" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="1005.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">マズロー</text>
 </a>
