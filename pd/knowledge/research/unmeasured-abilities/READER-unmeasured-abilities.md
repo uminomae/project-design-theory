@@ -51,7 +51,7 @@
 
 <details><summary>出典</summary>
 
-出典：語の有無は、三つのページで読んだ文献の本文を検索して確かめました。CHC の定義と空きは、McGrew (2009)（触覚・運動感覚・嗅覚の空きは p.3、§3 の本文、Gf の定義の「generating and testing hypothesis」は p.5 の表 1）、McGrew の定義の稿（RG の「hypothetico-deductive reasoning」は p.1）、McGrew (2023)（まだ見つかっていない狭い能力は §5）。人による差の方法が外しうる働きは、Carpenter, Just & Shell (1990) の報告 p.32。Zabelina, D. L., Friedman, N. P., & Andrews-Hanna, J. ([2019](https://doi.org/10.1016/j.concog.2018.12.005)) Unity and diversity of executive functions in creativity. *Consciousness and Cognition* 68, 47–56（[PMC の著者稿](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6594373/)で本文照合済。結果と結びは Abstract、独自性がどの実行機能とも結びつかなかったことは Discussion、ふつうの相関と、三つを一緒に入れた回帰の結果は Results、標本の小ささは「Limitations and future directions」の節）。ほかの文献の書誌と写しは、各章の出典にあります。
+出典：語の有無は、三つのページで読んだ文献の本文を検索して確かめました。CHC の定義と空きは、McGrew (2009)（触覚・運動感覚・嗅覚の空きは p.3、§3 の本文、Gf の定義の「generating and testing hypothesis」は p.5 の表 1）、McGrew の定義の稿（RG の「hypothetico-deductive reasoning」は p.1）、McGrew (2023)（まだ見つかっていない狭い能力は §5）。人による差の方法が外しうる働きは、Carpenter, Just & Shell (1990) の報告 p.32。Zabelina, D. L., Friedman, N. P., & Andrews-Hanna, J. ([2019](https://doi.org/10.1016/j.concog.2018.12.005)) Unity and diversity of executive functions in creativity. *Consciousness and Cognition* 68, 47–56（[PMC の著者稿](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6594373/)で本文照合済。結果と結びは Abstract、独自性がどの実行機能とも結びつかなかったことは Discussion、ふつうの相関と、三つを一緒に入れた回帰の結果は Results、標本の小ささは「Limitations and future directions」の節）。ほかの文献の書誌と写しは、三つのページのそれぞれの出典にあります。
 
 </details>
 
