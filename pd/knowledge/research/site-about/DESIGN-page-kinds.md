@@ -19,6 +19,7 @@
 | UML の分類と、当てる基準 | この文書の §8（組み立ての分類 §8.3 は印が無い。論の概念と型をまたぐ形は、正本 md の UML の印 §8.5〜§8.7） |
 | C4 の段と、当てる基準 | この文書の §3・§4・§9（印は足さない。component はナレッジタイプの印、container は置き場とファイルから読む） |
 | 印の値を確かめる | `scripts/check-page-kinds.py`（ナレッジタイプの値の一覧は、この文書の §4 の表と同じかを検査が見る）・`scripts/check-uml-marks.py`（UML の印） |
+| 公開ページの数・図・一覧を作る | `pd/scripts/kind_count_markup.py`（ナレッジタイプ）・`pd/scripts/site_shape_markup.py`（C4・UML）・`pd/scripts/dita_table_markup.py`（DITA）。原稿に数を手で書かない（2026-12-23） |
 | 数 | `scripts/count-page-kinds.py` の出力（この文書には書かない） |
 | 公開ページ（このサイトのページの種類と、その子の四枚）・見本帳 | 写し |
 

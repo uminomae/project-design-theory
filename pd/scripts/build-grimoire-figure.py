@@ -111,7 +111,9 @@ def source_svg(key: str, src_title: str) -> str:
     m = re.findall(rf'<figure data-zoom data-zoom-title="{re.escape(src_title)}">(<svg.*?</svg>)', md, re.S)
     if len(m) != 1:
         sys.exit(f"ERROR: {SOURCES[key].name} に{src_title}が一枚でない（{len(m)}）")
-    return m[0]
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import site_shape_markup
+    return site_shape_markup.expand(m[0])
 
 
 def expand(md: str) -> str:

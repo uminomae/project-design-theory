@@ -395,6 +395,8 @@ def main():
     # 読み物が言葉で言っている多い・少ないが、今の印でも成り立つか（数は生成するが、言葉は原稿にあるので。2026-12-23）
     for x in _load(os.path.join(REPO, "pd", "scripts", "kind_count_markup.py"), "kind_count_markup").claims():
         print(f"知らせ：今の印では成り立たない言い方 {x}。site-knowledge-type・site-multiview の文を見直す（止めない）")
+    for x in _load(os.path.join(REPO, "pd", "scripts", "site_shape_markup.py"), "site_shape_markup").claims():
+        print(f"知らせ：今の中身では成り立たない言い方 {x}。site-c4・site-uml を見直す（止めない）")
     print(f"OK：{len(files())} ファイル")
 
 

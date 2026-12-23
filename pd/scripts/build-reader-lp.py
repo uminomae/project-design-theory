@@ -2560,6 +2560,9 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     # ナレッジタイプの数・図・表（site-knowledge-type）は、各ページの head の印から組む（2026-12-23）
     import kind_count_markup
     body_md = kind_count_markup.expand(body_md)
+    # C4 と UML の数・図・一覧（site-c4・site-uml）は、公開の HTML から組む（2026-12-23）
+    import site_shape_markup
+    body_md = site_shape_markup.expand(body_md)
     # 魔導書・ゲームワールドモデルの名前に読み替えた図は、元の図と原稿の辞書から組む（2026-12-23）
     if "<!-- grimoire-figure" in body_md:
         import importlib
