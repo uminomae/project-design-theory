@@ -1029,6 +1029,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 感情処理のプロセス（私の場合）。やり方のページ（proc・工事中・#282・2026-12-23）
+        ROOT / "knowledge/research/emotional-processing-mine/READER-emotional-processing-mine.md",
+        ROOT / "scripts/reader-emotional-processing-mine-template.html",
+        ROOT / "reader/emotional-processing-mine.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/self-other-boundary/READER-self-other-boundary.md",
         ROOT / "scripts/reader-self-other-boundary-template.html",
         ROOT / "reader/self-other-boundary.html",
@@ -3068,6 +3075,8 @@ def main() -> None:
         subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / script)], check=True)
     # ページの部品表（pd/pages.json）と印の値の schema も作り直す（2026-12-18）
     subprocess.run([sys.executable, "-I", str(ROOT.parent / "scripts" / "build-pages-json.py")], check=True)
+    # 全ページの UML の印を集めたモデル（git に入れない生成物）も、部品表のあとに作り直す（2026-12-23）
+    subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "uml_model.py")], check=True)
     update_sitemaps()
 
 

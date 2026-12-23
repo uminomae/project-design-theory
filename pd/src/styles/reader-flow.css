@@ -908,6 +908,8 @@ ul.cell-list li { margin: 0 0 .2em; }
 @media (max-width: 700px) { .fig-zoom-modal__body > img, .fig-zoom-modal__body > svg { width: max(600px, calc((100dvh - 5rem) * var(--fz-ar, 1.24))); } }
 /* クラス図の箱と性質の行は押せるリンク。スマホの拡大では 1 単位 0.9px 以上（幅 1200 の 1080px）で出し、いちばん低い箱（高さ 50）も 44px を超える（DESIGN-RULES のタッチターゲット・2026-12-19） */
 @media (max-width: 700px) { .fig-zoom-modal__body > svg:has(a.uml-link) { width: max(1080px, calc((100dvh - 5rem) * var(--fz-ar, 1.24))); } }
+/* つながりの全部をたどるフル版の図（uml_system_map.py）：縦に長いので、画面の高さに縮めず、字の読める幅で開いて送る（2026-12-23） */
+.fig-zoom-modal__body > svg.uml-system { width: max(100%, 1700px); margin: 0; }
 /* 低い横向き（スマートフォンを横にしたとき）は、幅いっぱいに出して縦に送る。高さに合わせると字が 3 分の 1 ほどに縮み読めないため。
    クラス図は上と同じく 1080px を下回らない（HOME の流れの図の拡大と同じ決まり・2026-12-22） */
 @media (orientation: landscape) and (max-height: 500px) {

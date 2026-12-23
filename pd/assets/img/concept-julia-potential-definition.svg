@@ -24,7 +24,7 @@
 <text x="145" y="100" font-size="12" text-anchor="middle" fill="#334155">なって見える</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 354.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 354.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
@@ -32,14 +32,14 @@
 <text x="145" y="192" font-size="12" text-anchor="middle" fill="#334155">c に置いた</text>
 <path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,165.0 354.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,165.0 354.0,165.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="decision-making.html" aria-label="意思決定のページへ"><title>意思決定のページへ</title>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">意思決定</text>
 <text x="145" y="276" font-size="13" text-anchor="middle" fill="#334155">この置き方を意思決定に当てた仮の案</text>
 <path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,257.0 354.0,257.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,257.0 354.0,257.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <rect x="20" y="436" width="1160" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="470" font-size="17" text-anchor="start" fill="#0f172a">{c の値に、良い値と悪い値があると読まない}</text>
 <polyline points="846.0,336 1192,336 1192,464.0 1180,464.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>

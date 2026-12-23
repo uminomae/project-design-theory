@@ -464,6 +464,11 @@ def props(md, ktype=None):
             out.append("二つの層（試し）：真ん中の箱は一つの物（実例）。つながり・区別・読みの並びは、語と概念の網の層で、下位クラスではない")
         if c["attr"]:
             out.append("性質（属性）：" + _q(a[0] for a in c["attr"]))
+        if c["part"]:
+            out.append("部分（集約。部分は、それだけでも成り立つ）：" + _q(a[0] for a in c["part"]))
+        whole = uml_class_marks.wholes(c["class"])
+        if whole:
+            out.append("この概念を部分に持つもの（集約の全体）：" + "・".join(f"「{a}」（{b}）" for a, b in whole))
         if c["assoc"]:
             out.append("つながり（関連）：" + _q(a[0] for a in c["assoc"]))
         if c["distinct"]:
@@ -483,6 +488,18 @@ def props(md, ktype=None):
         out = ["図の種類：UML のクラス図（クラスの操作と、操作が頼るページ）",
                check_kind or "ページの種類（ナレッジタイプ）：やり方（operations の印）",
                f"クラス：「{p['class']}」", "操作：" + _q(o[0] for o in p["ops"])]
+        if p["own"]:
+            out.append("クラスを形にするページ：このページ（概念ページは無い）")
+        if p["free"]:
+            out.append("操作の並び：章の並び。行う順番ではない")
+        if p["who"]:
+            out.append(f"行う人：「{p['who']}」" + ("。向ける相手：" if p["on"] else "") + "・".join("・".join(f"「{x}」" for x in a.split(" / ")) + (f"（{b}）" if b else "") for a, b in p["on"].values()))
+        if p["flow"]:
+            out[0] = "図の種類：UML のクラスの箱の中に、操作を順に行う流れ（アクティビティ図）を描いたもの"
+            out.append("順に渡すもの：" + "→".join(f"「{a}」" for a, _, _ in p["out"].values()) + f"。一巡：{p['flow']}")
+            aside = [f"「{b}」（{c}）" for _, b, c in p["out"].values() if b]
+            if aside:
+                out.append("脇に置くもの：" + "・".join(aside))
         src = "operations の印と、章・表"
     elif "<!--UML:interface " in md:
         a = interface(md)

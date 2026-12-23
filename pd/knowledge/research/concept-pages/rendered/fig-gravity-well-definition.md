@@ -49,42 +49,42 @@
 <text class="uml-link__name" x="320.5" y="467" font-size="19" text-anchor="start" fill="#0f172a">中心は自分から見えない：見ている点は視野に無い</text>
 <text x="883.5" y="467" font-size="14" text-anchor="end" fill="#334155">«視点の論理»</text>
 </a>
-<polyline points="600,190 600.0,106.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="616" y="138" font-size="16" text-anchor="start" fill="#334155">重力のはたらきを、すり鉢のようなく</text>
-<text x="616" y="158" font-size="16" text-anchor="start" fill="#334155">ぼみとして描いた絵</text>
+<polyline points="600,190 600.0,106.0" fill="none" stroke="#1d4ed8" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="616" y="138" font-size="16" text-anchor="start" fill="#1d4ed8">重力のはたらきを、すり鉢のようなく</text>
+<text x="616" y="158" font-size="16" text-anchor="start" fill="#1d4ed8">ぼみとして描いた絵</text>
 <a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <text x="145" y="92" font-size="14" text-anchor="middle" fill="#334155">見えない駆動源を考えるのに借りる</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 302.5,204" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 302.5,204" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="gravity-love.html" aria-label="愛は、重力に似ていないかのページへ"><title>愛は、重力に似ていないかのページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="160" font-size="17" text-anchor="middle" fill="#0f172a">愛は、重力に似ていないか</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">中心の三つの性質を愛に当てる</text>
 <path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,165.0 302.5,204" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,165.0 302.5,204" fill="none" stroke="#c2410c" stroke-width="2"/>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">ブラックホール</text>
 <text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">«区別» ほかの中心</text>
-<polyline points="302.5,257.0 270,257.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,249.0 L270,257.0 L286.0,265.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="302.5,257.0 270,257.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,249.0 L270,257.0 L286.0,265.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="952.5" y="40" width="227.5" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1065.5" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text class="uml-link__name" x="1065.5" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="897.5,214 912.5,214 912.5,68 936.5,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M952.5,68 L936.5,76.0 L936.5,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="897.5,214 912.5,214 912.5,68 936.5,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M952.5,68 L936.5,76.0 L936.5,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <text x="1172.0" y="116" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
 <rect x="952.5" y="140" width="227.5" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1065.5" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text class="uml-link__name" x="1065.5" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="897.5,214 912.5,214 912.5,168 936.5,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M952.5,168 L936.5,176.0 L936.5,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="897.5,214 912.5,214 912.5,168 936.5,168.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M952.5,168 L936.5,176.0 L936.5,160.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <text x="1172.0" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
-<text x="920.5" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>
+<text x="920.5" y="232" font-size="14" text-anchor="start" fill="#0e7490">実現</text>
 <text x="250.0" y="548" font-size="16" text-anchor="start" fill="#334155">実例</text>
 <rect x="250.0" y="562" width="330" height="112" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="415.0" y="594" font-size="19" text-anchor="middle" fill="#0f172a">図A 重力 : 重力の井戸</text>

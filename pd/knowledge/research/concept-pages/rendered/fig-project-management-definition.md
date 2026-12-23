@@ -46,41 +46,41 @@
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">語の受け取られ方が違う</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 373.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 373.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="160" font-size="19" text-anchor="middle" fill="#0f172a">プロジェクトデザイン概論</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">全体の中の語の置き場</text>
-<polyline points="270,165.0 373.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,165.0 373.0,165.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">日々のマネジメント</text>
 <text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">«区別» 成果物と期間が限られる</text>
-<polyline points="373.0,257.0 270,257.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,249.0 L270,257.0 L286.0,265.0" fill="none" stroke="#334155" stroke-width="2"/>
-<polyline points="600,560 600.0,540.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,524 L608.0,540.0 L592.0,540.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="612" y="552" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 言い方</text>
-<line x1="12" y1="560" x2="1035.0" y2="560" stroke="#334155" stroke-width="2"/>
-<line x1="165.0" y1="560" x2="165.0" y2="594" stroke="#334155" stroke-width="2"/>
+<polyline points="373.0,257.0 270,257.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,249.0 L270,257.0 L286.0,265.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="600,560 600.0,540.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M600,524 L608.0,540.0 L592.0,540.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="612" y="552" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="560" x2="1035.0" y2="560" stroke="#6d28d9" stroke-width="2"/>
+<line x1="165.0" y1="560" x2="165.0" y2="594" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#何に届くことを目指すのか" aria-label="「PMI」の章へ"><title>「PMI」の章へ</title>
 <rect x="35.0" y="594" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="165.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">PMI</text>
 </a>
-<line x1="455.0" y1="560" x2="455.0" y2="594" stroke="#334155" stroke-width="2"/>
+<line x1="455.0" y1="560" x2="455.0" y2="594" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#何に届くことを目指すのか" aria-label="「APM」の章へ"><title>「APM」の章へ</title>
 <rect x="325.0" y="594" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="455.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">APM</text>
 </a>
-<line x1="745.0" y1="560" x2="745.0" y2="594" stroke="#334155" stroke-width="2"/>
+<line x1="745.0" y1="560" x2="745.0" y2="594" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#何に届くことを目指すのか" aria-label="「AXELOS」の章へ"><title>「AXELOS」の章へ</title>
 <rect x="615.0" y="594" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="745.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">AXELOS</text>
 </a>
-<line x1="1035.0" y1="560" x2="1035.0" y2="594" stroke="#334155" stroke-width="2"/>
+<line x1="1035.0" y1="560" x2="1035.0" y2="594" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#何に届くことを目指すのか" aria-label="「P2M」の章へ"><title>「P2M」の章へ</title>
 <rect x="905.0" y="594" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="1035.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">P2M</text>
 </a>
-<line x1="12" y1="660" x2="600.0" y2="660" stroke="#334155" stroke-width="2"/>
-<line x1="12" y1="560" x2="12" y2="660" stroke="#334155" stroke-width="2"/>
-<line x1="600.0" y1="660" x2="600.0" y2="694" stroke="#334155" stroke-width="2"/>
+<line x1="12" y1="660" x2="600.0" y2="660" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="560" x2="12" y2="660" stroke="#6d28d9" stroke-width="2"/>
+<line x1="600.0" y1="660" x2="600.0" y2="694" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#何に届くことを目指すのか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
 <rect x="470.0" y="694" width="260" height="56" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text class="uml-link__name" x="600.0" y="729" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>

@@ -39,7 +39,25 @@
   }
  },
  "uml": {
+  "ai-collab/ai-collab-en.html": [
+   "operations"
+  ],
+  "ai-collab/ai-collab.html": [
+   "operations"
+  ],
   "ai-collab/ai-comprehension-debt.html": [
+   "operations"
+  ],
+  "ai-collab/ai-kabeuchi-en.html": [
+   "operations"
+  ],
+  "ai-collab/ai-kabeuchi-self-en.html": [
+   "operations"
+  ],
+  "ai-collab/ai-kabeuchi-self.html": [
+   "operations"
+  ],
+  "ai-collab/ai-kabeuchi.html": [
    "operations"
   ],
   "reader/acceptance.html": [
@@ -158,6 +176,9 @@
   ],
   "reader/emotional-contagion.html": [
    "class"
+  ],
+  "reader/emotional-processing-mine.html": [
+   "operations"
   ],
   "reader/emotional-processing.html": [
    "class"
@@ -354,8 +375,14 @@
   "reader/method-conditions.html": [
    "tests"
   ],
+  "reader/method-design.html": [
+   "operations"
+  ],
   "reader/method-frameworks.html": [
    "tests"
+  ],
+  "reader/method-stages.html": [
+   "operations"
   ],
   "reader/middle-voice.html": [
    "class"
@@ -413,6 +440,15 @@
   ],
   "reader/protected-holes.html": [
    "class"
+  ],
+  "reader/psyche-asis-en.html": [
+   "operations"
+  ],
+  "reader/psyche-asis-summary.html": [
+   "operations"
+  ],
+  "reader/psyche-asis.html": [
+   "operations"
   ],
   "reader/psyche-effectuation.html": [
    "operations"

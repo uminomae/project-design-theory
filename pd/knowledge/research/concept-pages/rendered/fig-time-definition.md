@@ -47,80 +47,80 @@
 <text x="145" y="92" font-size="14" text-anchor="middle" fill="#334155">時間の向きの上に決め方の木を置く</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 410.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 410.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text class="uml-link__name" x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="790.0,134 890,134 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="790.0,134 890,134 890,68 914.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <text x="1172" y="116" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
 <rect x="930" y="140" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text class="uml-link__name" x="1055" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="790.0,134 890,134 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="790.0,134 890,134 890,168 914.0,168.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <text x="1172" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
-<text x="898" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>
-<polyline points="600,448 600.0,428.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,412 L608.0,428.0 L592.0,428.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="612" y="440" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 言い方</text>
-<line x1="12" y1="448" x2="1035.0" y2="448" stroke="#334155" stroke-width="2"/>
-<line x1="165.0" y1="448" x2="165.0" y2="482" stroke="#334155" stroke-width="2"/>
+<text x="898" y="232" font-size="14" text-anchor="start" fill="#0e7490">実現</text>
+<polyline points="600,448 600.0,428.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M600,412 L608.0,428.0 L592.0,428.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="612" y="440" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="448" x2="1035.0" y2="448" stroke="#6d28d9" stroke-width="2"/>
+<line x1="165.0" y1="448" x2="165.0" y2="482" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#時間はどう定義されてきたか" aria-label="「アリストテレス」の章へ"><title>「アリストテレス」の章へ</title>
 <rect x="35.0" y="482" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="165.0" y="517" font-size="17" text-anchor="middle" fill="#0f172a">アリストテレス</text>
 </a>
-<line x1="455.0" y1="448" x2="455.0" y2="482" stroke="#334155" stroke-width="2"/>
+<line x1="455.0" y1="448" x2="455.0" y2="482" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#時間はどう定義されてきたか" aria-label="「アウグスティヌス」の章へ"><title>「アウグスティヌス」の章へ</title>
 <rect x="325.0" y="482" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="455.0" y="517" font-size="17" text-anchor="middle" fill="#0f172a">アウグスティヌス</text>
 </a>
-<line x1="745.0" y1="448" x2="745.0" y2="482" stroke="#334155" stroke-width="2"/>
+<line x1="745.0" y1="448" x2="745.0" y2="482" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#時間はどう定義されてきたか" aria-label="「道元」の章へ"><title>「道元」の章へ</title>
 <rect x="615.0" y="482" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="745.0" y="517" font-size="17" text-anchor="middle" fill="#0f172a">道元</text>
 </a>
-<line x1="1035.0" y1="448" x2="1035.0" y2="482" stroke="#334155" stroke-width="2"/>
+<line x1="1035.0" y1="448" x2="1035.0" y2="482" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#時間はどう定義されてきたか" aria-label="「ニュートン」の章へ"><title>「ニュートン」の章へ</title>
 <rect x="905.0" y="482" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="1035.0" y="517" font-size="17" text-anchor="middle" fill="#0f172a">ニュートン</text>
 </a>
-<line x1="12" y1="548" x2="1035.0" y2="548" stroke="#334155" stroke-width="2"/>
-<line x1="12" y1="448" x2="12" y2="548" stroke="#334155" stroke-width="2"/>
-<line x1="165.0" y1="548" x2="165.0" y2="582" stroke="#334155" stroke-width="2"/>
+<line x1="12" y1="548" x2="1035.0" y2="548" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="448" x2="12" y2="548" stroke="#6d28d9" stroke-width="2"/>
+<line x1="165.0" y1="548" x2="165.0" y2="582" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#時間はどう定義されてきたか" aria-label="「ライプニッツ」の章へ"><title>「ライプニッツ」の章へ</title>
 <rect x="35.0" y="582" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="165.0" y="617" font-size="17" text-anchor="middle" fill="#0f172a">ライプニッツ</text>
 </a>
-<line x1="455.0" y1="548" x2="455.0" y2="582" stroke="#334155" stroke-width="2"/>
+<line x1="455.0" y1="548" x2="455.0" y2="582" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#時間はどう定義されてきたか" aria-label="「カント」の章へ"><title>「カント」の章へ</title>
 <rect x="325.0" y="582" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="455.0" y="617" font-size="17" text-anchor="middle" fill="#0f172a">カント</text>
 </a>
-<line x1="745.0" y1="548" x2="745.0" y2="582" stroke="#334155" stroke-width="2"/>
+<line x1="745.0" y1="548" x2="745.0" y2="582" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#時間はどう定義されてきたか" aria-label="「ベルクソン」の章へ"><title>「ベルクソン」の章へ</title>
 <rect x="615.0" y="582" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="745.0" y="617" font-size="17" text-anchor="middle" fill="#0f172a">ベルクソン</text>
 </a>
-<line x1="1035.0" y1="548" x2="1035.0" y2="582" stroke="#334155" stroke-width="2"/>
+<line x1="1035.0" y1="548" x2="1035.0" y2="582" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#時間はどう定義されてきたか" aria-label="「ジェームズ」の章へ"><title>「ジェームズ」の章へ</title>
 <rect x="905.0" y="582" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="1035.0" y="617" font-size="17" text-anchor="middle" fill="#0f172a">ジェームズ</text>
 </a>
-<line x1="12" y1="648" x2="890.0" y2="648" stroke="#334155" stroke-width="2"/>
-<line x1="12" y1="448" x2="12" y2="648" stroke="#334155" stroke-width="2"/>
-<line x1="310.0" y1="648" x2="310.0" y2="682" stroke="#334155" stroke-width="2"/>
+<line x1="12" y1="648" x2="890.0" y2="648" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="448" x2="12" y2="648" stroke="#6d28d9" stroke-width="2"/>
+<line x1="310.0" y1="648" x2="310.0" y2="682" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#時間はどう定義されてきたか" aria-label="「アインシュタイン」の章へ"><title>「アインシュタイン」の章へ</title>
 <rect x="180.0" y="682" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="310.0" y="717" font-size="17" text-anchor="middle" fill="#0f172a">アインシュタイン</text>
 </a>
-<line x1="600.0" y1="648" x2="600.0" y2="682" stroke="#334155" stroke-width="2"/>
+<line x1="600.0" y1="648" x2="600.0" y2="682" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#時間はどう定義されてきたか" aria-label="「マクタガート」の章へ"><title>「マクタガート」の章へ</title>
 <rect x="470.0" y="682" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="600.0" y="717" font-size="17" text-anchor="middle" fill="#0f172a">マクタガート</text>
 </a>
-<line x1="890.0" y1="648" x2="890.0" y2="682" stroke="#334155" stroke-width="2"/>
+<line x1="890.0" y1="648" x2="890.0" y2="682" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#時間はどう定義されてきたか" aria-label="「エディントン」の章へ"><title>「エディントン」の章へ</title>
 <rect x="760.0" y="682" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="890.0" y="717" font-size="17" text-anchor="middle" fill="#0f172a">エディントン</text>

@@ -14,7 +14,7 @@
 4. 図が今の印と合うか：置いてある SVG が、今の印から描いたものと同じか（違えば、組み立てを回し直す）。
    図の代替テキスト（alt）に「〜つの制約」と書いてあれば、制約の印の数と合うか。つながり・区別の相手の名が出ているか（2026-12-23。作り直すのは pd/scripts/uml_alt.py）。
 5. やり方のページ（<!--UML:operations クラス-->・§8.6）：印がその一行だけか、目印（div の class「uml-ops」）の表に決まりの列があるか、決まりの列を持つ表に目印があるか、
-   クラスを形にする概念ページがあるか。
+   クラスを形にする概念ページがあるか。行う人・向ける相手（on）と、手順の動き（flow・out）は、章や節と一つずつそろうか（2026-12-23）。
 6. アダプタ・テストコード・記録（§8.7）：印が一行か、表と章から読めるか。テストコードの確かめる場合が、
    アダプタの表の 1 列目と同じ並びか（二枚をまたぐ点検）。
 7. 段 6：やり方・アダプタ・テストコード・記録のページは、図「（ページ）-uml」を開いて置き、置いた図が今の印と形から描いたものと同じか。
@@ -35,6 +35,11 @@
 12. 目次（§8.3「目次の読み方」・2026-12-19）：ナレッジタイプが目次（map）のページを Package と読み、本文（main。nav・header・
    footer・aside を除く）からサイトのページへのリンクを中身とする（仮の読み方）。どの目次にも出ないページを知らせる。
    リンクの無い項目は欠けでないので、中身が 0 の目次は知らせない（2026-12-19）。
+13. つながりの落ち（§8.6・2026-12-23）：章を操作として読むページは、関連をどこから読むか（本文のリンク・案内だけ）を必ず書く。
+   「本文のリンク」のページで、概念ページのある語が本文に出るのに、どのリンクも無ければ止める
+   （別の意味で使う語は <!--UML:nolink 語・語 | わけ--> に書く）。UML の図の中に空の行があれば止める（ページの中で図が切れる）。
+14. フル版（<!--UML:system …-->・§8.6・2026-12-23）：図「（ページ）-uml-full」と対になっているか、描けるか。
+   サイトのほかのページの直しで古くなるので、今の描き方と違うときは止めずに知らせる（組み立てのたびに描き直す）。
 
 見るのは pd/knowledge/ の下の正本 md（READER-*.md）のうち、git が追うものと、まだ add していない新しいもの。
 """
@@ -51,6 +56,8 @@ sys.path.insert(0, str(PD / "scripts"))
 import uml_class_marks  # noqa: E402
 import uml_practice_marks  # noqa: E402
 import uml_form_marks  # noqa: E402
+import uml_model  # noqa: E402
+import uml_system_map  # noqa: E402
 
 FIGURES = PD / "knowledge/research/concept-pages/concept-figures.json"
 PAGES = PD / "knowledge/research/concept-pages/concept-pages.json"
@@ -114,12 +121,13 @@ def main():
             # やり方のページ：印は operations の一行だけ。章と表から操作と線を読む
             if bad:
                 continue
-            if re.search(r"<!--UML:(?!operations )", md):
+            if re.search(r"<!--UML:(?!operations |on |flow |out |system |nolink )", md):
                 errs.append(f"{rel}：operations の印のあるページに、ほかの印がある（やり方のページは表から読む）")
                 continue
             others[page] = (rel, md)
             try:
-                practice[page] = (rel, uml_practice_marks.parse(md)["class"])
+                pm = uml_practice_marks.parse(md)
+                practice[page] = (rel, pm["class"], pm["own"])
             except ValueError as e:
                 errs.append(f"{rel}：章と表から操作を読めない：{e}")
             continue
@@ -214,6 +222,40 @@ def main():
         if not img.exists() or img.read_text(encoding="utf-8") != svg:
             errs.append(f"{rel}：{img.relative_to(REPO)} が今の印と表・章から描いた図と違う。直し方：python3 pd/scripts/build-reader-lp.py")
 
+    # つながりの落ち（13）とフル版（14）
+    concepts = {}
+    for s, x in uml_model.page_meta().items():
+        m = re.match(r"([^：—|（]+?)(?:（[^）]*）)?とは", x.get("title") or "")
+        if m and not re.search(r"-(en|hs|summary)$", s):
+            concepts.setdefault(m.group(1).strip(), set()).add(s)
+    for page, (rel, md) in others.items():
+        full, mark = f"{page}-uml-full", uml_system_map.MARK.search(md)
+        f = figs.get(full)
+        if bool(mark) != bool(f) or (f and (f"<!--FIGURE:{full}-->" not in md or not f.get("from_uml"))):
+            errs.append(f"{rel}：system の印と、図 {full}（concept-figures.json の from_uml の件・ページの FIGURE の印）がそろっていない")
+        elif mark:
+            try:
+                img = PD / f["image"].removeprefix("../")
+                if not img.exists():
+                    errs.append(f"{rel}：{img.relative_to(REPO)} が無い。直し方：python3 pd/scripts/build-reader-lp.py")
+                elif img.read_text(encoding="utf-8") != uml_system_map.draw(md, page):
+                    notes.append(f"{rel}：フル版の図が、今のサイトのつながりより古い（組み立てを回すと描き直す）")
+                if mark.group(1).strip() != practice[page][1]:
+                    errs.append(f"{rel}：system の印の名が、operations のクラスの名と違う")
+            except (ValueError, KeyError) as e:
+                errs.append(f"{rel}：フル版の図を描けない：{e}")
+        if "| 本文のリンク-->" in md:
+            linked = set(uml_system_map.LINK.findall(md))
+            skip = {w.strip() for x in re.findall(r"<!--UML:nolink ([^|]+)\|", md) for w in x.split("・")}
+            text = re.sub(r"<details><summary>出典.*?</details>|<!--.*?-->|<a\b[^>]*>.*?</a>|\[[^\]]*\]\([^)]*\)", "", re.sub(r"\A---\n.*?\n---\n", "", md, flags=re.S), flags=re.S)
+            text = re.sub(r"<[^>]+>", "", text)
+            gone = sorted(w for w, ss in concepts.items() if w in text and w not in skip and not ss & linked and page not in ss)
+            if gone:
+                errs.append(f"{rel}：概念ページのある語が本文に出るのに、リンクが無い：{'・'.join(gone)}（リンクするか、別の意味なら nolink の印に書く）")
+    for img in sorted((PD / "assets/img").glob("uml-*.svg")):
+        if "\n\n" in img.read_text(encoding="utf-8"):
+            errs.append(f"{img.relative_to(REPO)}：図の中に空の行がある（ページの中で図が切れ、文字だけになる）")
+
     for pg in json.loads(PAGES.read_text(encoding="utf-8"))["pages"]:
         stem = Path(pg["src"]).stem.removeprefix("READER-")
         # 台帳に載る「〜とは」のページでも、種類がアダプタなどで §8.7 の印を置いたものは、class の印を求めない（2026-12-18）
@@ -225,8 +267,30 @@ def main():
             errs.append(f"concept-figures.json：{fid} は from_uml だが、ページ {f.get('page')} に UML の印が無い")
 
     classes = {uml_class_marks.parse(md)["class"] for _, md, bad in marked.values() if not bad}
-    for page, (rel, cls) in practice.items():
-        if cls not in classes:
+    # 全体と部分（part・§8.5・2026-12-23）：同じ相手を部分と関連の両方に置かない。部分の向きは一方だけ
+    parts = {}
+    for _, (rel, md, bad) in marked.items():
+        if not bad:
+            c = uml_class_marks.parse(md)
+            parts[c["class"]] = (rel, {n for n, _ in c["part"]})
+            both = parts[c["class"]][1] & {n for k in ("general", "assoc", "distinct") for n, _ in c[k]}
+            if both:
+                errs.append(f"{rel}：部分（part）の相手を、一般化・関連・区別にも置いている（{'・'.join(sorted(both))}）")
+    # 部分の側から全体へ、関連などを重ねて置かない（部分の側の図の線は、全体の側の part の印から道具が引く）
+    for _, (rel, md, bad) in marked.items():
+        if not bad:
+            c = uml_class_marks.parse(md)
+            again = {n for n, _ in uml_class_marks.wholes(c["class"])} & {n for k in ("general", "assoc", "distinct") for n, _ in c[k]}
+            if again:
+                errs.append(f"{rel}：全体の側に部分（part）の印があるのに、全体（{'・'.join(sorted(again))}）への一般化・関連・区別の印も置いている（部分の側の印を外す）")
+    for whole, (rel, ps) in parts.items():
+        for p in sorted(ps):
+            if p == whole or whole in parts.get(p, ("", ()))[1]:
+                errs.append(f"{rel}：「{whole}」と「{p}」が、互いの部分になっている（部分の向きは一方だけ。互いに形を作り合う対には part を使わない）")
+    for page, (rel, cls, own) in practice.items():
+        if own and (cls in classes or sum(c == cls and o for _, c, o in practice.values()) > 1):
+            errs.append(f"{rel}：クラス「{cls}」を形にするページが、ほかにもある（「このページ」の欄は、概念ページが無いときだけ）")
+        if cls not in classes and not own:
             errs.append(f"{rel}：操作の持ち主のクラス「{cls}」を、どの概念ページも <!--UML:class …--> で形にしていない")
 
     faces = {v["name"]: (rel, v) for rel, v in form["interface"].values()}
@@ -326,13 +390,13 @@ def scope_notes(classes, marked):
               if "<!--CP:five-stages-->" not in md or "<!--CP:stage-reception-->" not in md]
     if noface:
         out.append(f"§8.5：サイトの二つの «interface» を実現する部品の印が無い class のページ {len(noface)} 枚：{short(noface)}")
-    stray = set()
-    for p, (rel, md, bad) in marked.items():
-        for k, who in re.findall(r"<!--UML:(assoc|distinct) ([^|]+?)\s*\|", md):
-            if who.strip() not in classes:
-                stray.add(f"{p}→{who.strip()}")
-    if stray:
-        out.append(f"§8.5：assoc・distinct の相手が、どのページの class の名でもない {len(stray)} 本：{short(stray)}")
+    # 理由の分け方は、全ページの印を集めたモデル（pd/scripts/uml_model.py）と同じものを引く（2026-12-23）
+    for k, ja in (("part", "部分"), ("assoc", "関連"), ("distinct", "«区別»")):
+        off = [e for e in uml_model.collect()["edges"] if e["kind"] == k and e.get("why")]
+        if off:
+            why = "・".join(f"{w} {n}" for w in uml_model.WHY if (n := sum(e["why"] == w for e in off)))
+            out.append(f"§8.5：{ja}（{k}）の相手が、どのページの class の名でもない {len(off)} 本（{why}）："
+                       + short({f"{e['page']}→{e['to']}" for e in off}))
     return out
 
 
