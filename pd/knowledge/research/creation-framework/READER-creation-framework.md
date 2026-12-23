@@ -136,7 +136,7 @@
 
 <!--PART:第二部|さまざまな物事に当ててみる-->
 
-## さまざまな分野での当てはまり方 — Claude が探した事例
+## さまざまな分野での当てはまり方 — Claude によるたとえ
 
 <!--OPEN-->
 
@@ -158,7 +158,7 @@
 
 </div>
 
-<details><summary>詳しく — 事例の集め方</summary>
+<details><summary>詳しく — たとえの集め方</summary>
 
 「[創造とは](../cs/?modal=domains)」は、30 の分野の論ごとに、何と何が向かい合い（対立）、どうぶつかり（衝突）、どうまとまったか（統合・新たな安定。または至らなかった形）を記録しています。論ごとに、どのスケールの話か（論の微細さ）も書いてあります。その記録と、このサイトのほかのページから、五つの段がすべて読めるものを Claude が候補に挙げ、pjdhiro が選びました。
 
@@ -262,7 +262,7 @@
 
 <details><summary>五つの語に当てると — 場・波・縁・渦・束</summary>
 
-- 場：ある考えが、当たり前として通っています。たとえでは、つぼみです。
+- 場：ある考えが、当たり前として通っています。ヘーゲルの序文では、つぼみです。
 - 波：それと食い違う考えが現れます。花が開くと、つぼみは消えます。
 - 縁：二つは、互いに相容れないものとして押しのけ合います（「verdrängen sich auch als unverträglich miteinander」）。つぼみは花に論駁された、とも言えます。
 - 渦：アウフヘーベン（止揚）です。ドイツ語の aufheben には、「保つ」と「終わらせる」の二つの意味があります。止揚されたものは、対立するものとの統一に入り、直接さを失っても、消えてはいません（『論理学』）。
@@ -494,7 +494,7 @@
 - Cook-Greuter, S. R. (2013). *Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making*. 刊行前の稿。[著者が公開した PDF の写し（Internet Archive）](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)
 - Wallas, G. (1926). *The Art of Thought*. Jonathan Cape. [Internet Archive](https://archive.org/details/theartofthought)
 
-さまざまな分野の事例の原典（各事例の終わりにも置いています）：
+さまざまな分野のたとえの原典（それぞれのたとえの終わりにも置いています）：
 
 - 場の量子論：Tong, D. (2006–2007). *Quantum Field Theory*（University of Cambridge の講義ノート）。2 章 2.4 節・5 章 5.1〜5.3 節・6 章 式 (6.66)。[講義ノート](https://davidtong.org/teaching/quantum-field-theory/)
 - 般若心経：『般若波羅蜜多心經』玄奘訳。大正蔵 8 巻 No.251、848 頁。[SAT 大蔵経テキストデータベース](https://21dzk.l.u-tokyo.ac.jp/SAT2018/T0251.html)
