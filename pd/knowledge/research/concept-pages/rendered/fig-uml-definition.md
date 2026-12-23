@@ -6,7 +6,7 @@
 - 何の一つか（実例・モデルの層）：「モデルの言語」
 - 二つの層（試し）：真ん中の箱は一つの物（実例）。つながり・区別・読みの並びは、語と概念の網の層で、下位クラスではない
 - 性質（属性）：「描くもの」「三つの部分」「目的」「出どころ」「借りる版」「狙い」「広げ方」
-- つながり（関連）：「UML で見る」
+- つながり（関連）：「このサイトを、UML で読む」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -16,7 +16,7 @@
 <p class="fig-title"><b>UMLのクラス図</b> <a class="info-i" href="#fig-uml-definition-props" aria-label="UMLのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-uml-definition" data-zoom data-zoom-title="UMLのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に、UML という一つの言語を、モデルの言語の一つ（実例）として描きます（性質：描くもの・三つの部分・目的・出どころ・借りる版・狙い・広げ方）。このサイトの「UML で見る」とのつながりの線があります。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に、UML という一つの言語を、モデルの言語の一つ（実例）として描きます（性質：描くもの・三つの部分・目的・出どころ・借りる版・狙い・広げ方）。このサイトの「このサイトを、UML で読む」とのつながりの線があります。">
 <rect width="1200" height="650" fill="#ffffff"/>
 <rect x="401.5" y="110" width="397" height="470" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">UML : モデルの言語</text>
@@ -57,9 +57,12 @@
 <text class="uml-link__name" x="419.5" y="555" font-size="19" text-anchor="start" fill="#0f172a">広げ方 = プロファイルと標準の印</text>
 </a>
 <text x="20" y="26" font-size="15" text-anchor="start" fill="#334155">網の層：語と概念のつながり</text>
+<a class="uml-link" href="site-uml.html" aria-label="このサイトを、UML で読むのページへ"><title>このサイトを、UML で読むのページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">UML で見る</text>
+<text class="uml-link__name" x="145" y="68" font-size="16" text-anchor="middle" fill="#0f172a">このサイトを、UML で読む</text>
 <text x="145" y="92" font-size="13" text-anchor="middle" fill="#334155">論の概念と、ファイルと使われ方を描く</text>
+<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,73.0 401.5,124" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>

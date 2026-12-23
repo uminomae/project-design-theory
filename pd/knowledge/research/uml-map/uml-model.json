@@ -11,7 +11,7 @@
    "instances": 5
   },
   "byEdge": {
-   "adapts": 68,
+   "adapts": 71,
    "assoc": 276,
    "distinct": 74,
    "general": 15,
@@ -1481,7 +1481,7 @@
     ],
     "assoc": [
      {
-      "to": "C4 で見る",
+      "to": "このサイトを、C4 モデルで読む",
       "label": "LLM に入れる repo を描く"
      }
     ],
@@ -2255,7 +2255,7 @@
      },
      {
       "to": "Love駆動開発",
-      "label": "駆動源を Love と見る見立て"
+      "label": "意図だけで進まない開発と、創造の五段階に並べる見立て"
      }
     ],
     "distinct": [],
@@ -2910,7 +2910,7 @@
     ],
     "assoc": [
      {
-      "to": "DITA で見る",
+      "to": "このサイトを、DITA で読む",
       "label": "一枚の中身の型を当てる"
      }
     ],
@@ -5501,7 +5501,7 @@
     "assoc": [
      {
       "to": "創造の現状分析フレームワーク",
-      "label": "概念ページの事例 5 で、五つの語に当てる"
+      "label": "概念ページの事例「ジュリア集合」で、五つの語に当てる"
      },
      {
       "to": "起業家の漸化式",
@@ -7266,7 +7266,7 @@
      "hub": "段階での受け取られ方",
      "members": [
       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
-      "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
+      "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html"
      ]
     },
     {
@@ -9503,7 +9503,7 @@
     "hub": "ゲームワールドモデルの名前で読む",
     "members": [
      "ゲームワールドモデル",
-     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
+     "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type.html"
     ]
    }
   },
@@ -9542,7 +9542,10 @@
     "hub": "魔導書の名前で読む",
     "members": [
      "魔導書のたとえ",
-     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
+     "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type.html",
+     "https://uminomae.github.io/project-design-theory/reader/site-c4.html",
+     "https://uminomae.github.io/project-design-theory/reader/site-uml.html",
+     "https://uminomae.github.io/project-design-theory/reader/site-dita.html"
     ]
    }
   },
@@ -9571,7 +9574,7 @@
    "adapts": {
     "hub": "このサイトを、四つの設計の描き方で読む",
     "members": [
-     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html",
+     "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type.html",
      "https://uminomae.github.io/project-design-theory/reader/site-c4.html",
      "https://uminomae.github.io/project-design-theory/reader/site-uml.html",
      "https://uminomae.github.io/project-design-theory/reader/site-dita.html"
@@ -10191,7 +10194,7 @@
       "label": "遠い面を選ぶ"
      },
      {
-      "to": "このサイトのページの種類",
+      "to": "このサイトを、四つの設計の描き方で読む",
       "label": "三つの側を見方として並べる"
      }
     ],
@@ -10563,7 +10566,7 @@
     ],
     "assoc": [
      {
-      "to": "UML で見る",
+      "to": "このサイトを、UML で読む",
       "label": "論の概念と、ファイルと使われ方を描く"
      }
     ],
@@ -11515,7 +11518,7 @@
   {
    "kind": "assoc",
    "from": "C4 モデル",
-   "to": "C4 で見る",
+   "to": "このサイトを、C4 モデルで読む",
    "label": "LLM に入れる repo を描く",
    "page": "c4-model",
    "resolved": false
@@ -11988,7 +11991,7 @@
    "kind": "assoc",
    "from": "創造的思考",
    "to": "Love駆動開発",
-   "label": "駆動源を Love と見る見立て",
+   "label": "意図だけで進まない開発と、創造の五段階に並べる見立て",
    "page": "creative-thinking",
    "resolved": true
   },
@@ -12444,7 +12447,7 @@
   {
    "kind": "assoc",
    "from": "DITA",
-   "to": "DITA で見る",
+   "to": "このサイトを、DITA で読む",
    "label": "一枚の中身の型を当てる",
    "page": "dita",
    "resolved": false
@@ -13928,7 +13931,7 @@
    "kind": "assoc",
    "from": "ジュリア集合",
    "to": "創造の現状分析フレームワーク",
-   "label": "概念ページの事例 5 で、五つの語に当てる",
+   "label": "概念ページの事例「ジュリア集合」で、五つの語に当てる",
    "page": "julia-set",
    "resolved": true
   },
@@ -16610,7 +16613,7 @@
   {
    "kind": "adapts",
    "from": "site-game-world",
-   "to": "page:site-architecture",
+   "to": "page:site-knowledge-type",
    "label": "ゲームワールドモデルの名前で読む",
    "page": "site-game-world",
    "resolved": false
@@ -16722,7 +16725,31 @@
   {
    "kind": "adapts",
    "from": "site-grimoire",
-   "to": "page:site-architecture",
+   "to": "page:site-knowledge-type",
+   "label": "魔導書の名前で読む",
+   "page": "site-grimoire",
+   "resolved": false
+  },
+  {
+   "kind": "adapts",
+   "from": "site-grimoire",
+   "to": "page:site-c4",
+   "label": "魔導書の名前で読む",
+   "page": "site-grimoire",
+   "resolved": false
+  },
+  {
+   "kind": "adapts",
+   "from": "site-grimoire",
+   "to": "page:site-uml",
+   "label": "魔導書の名前で読む",
+   "page": "site-grimoire",
+   "resolved": false
+  },
+  {
+   "kind": "adapts",
+   "from": "site-grimoire",
+   "to": "page:site-dita",
    "label": "魔導書の名前で読む",
    "page": "site-grimoire",
    "resolved": false
@@ -16762,7 +16789,7 @@
   {
    "kind": "adapts",
    "from": "site-multiview",
-   "to": "page:site-architecture",
+   "to": "page:site-knowledge-type",
    "label": "このサイトを、四つの設計の描き方で読む",
    "page": "site-multiview",
    "resolved": false
@@ -17122,11 +17149,11 @@
   {
    "kind": "assoc",
    "from": "三つの軸で照らす",
-   "to": "このサイトのページの種類",
+   "to": "このサイトを、四つの設計の描き方で読む",
    "label": "三つの側を見方として並べる",
    "page": "three-axes",
    "resolved": false,
-   "toPagePath": "pd/reader/site-architecture.html"
+   "toPagePath": "pd/reader/site-multiview.html"
   },
   {
    "kind": "distinct",
@@ -17305,7 +17332,7 @@
   {
    "kind": "assoc",
    "from": "UML",
-   "to": "UML で見る",
+   "to": "このサイトを、UML で読む",
    "label": "論の概念と、ファイルと使われ方を描く",
    "page": "uml",
    "resolved": false
@@ -17718,25 +17745,25 @@
   "Being": [
    "distinct:Falling"
   ],
-  "C4 で見る": [
-   "assoc:C4 モデル"
-  ],
-  "DITA で見る": [
-   "assoc:DITA"
-  ],
   "Doing": [
    "distinct:Falling"
   ],
   "One Taste": [
    "assoc:目撃者"
   ],
-  "UML で見る": [
-   "assoc:UML"
-  ],
   "personal boundaries": [
    "distinct:自他境界"
   ],
-  "このサイトのページの種類": [
+  "このサイトを、C4 モデルで読む": [
+   "assoc:C4 モデル"
+  ],
+  "このサイトを、DITA で読む": [
+   "assoc:DITA"
+  ],
+  "このサイトを、UML で読む": [
+   "assoc:UML"
+  ],
+  "このサイトを、四つの設計の描き方で読む": [
    "assoc:三つの軸で照らす"
   ],
   "やるときの細かな知識": [
