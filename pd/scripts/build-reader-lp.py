@@ -165,6 +165,20 @@ PAGES = [
         "flow",
     ),
     (
+        # 元のページの前に作る（<!--MOVED-ANCHORS--> の表・2026-12-23）
+        ROOT / "knowledge/research/love-trajectory/READER-love-trajectory.md",
+        ROOT / "scripts/reader-love-trajectory-template.html",
+        ROOT / "reader/love-trajectory.html",
+        "flow",
+    ),
+    (
+        # 同じ設計の §5 の順 9、ほかの人の論との差分（テストコード・2026-12-23）
+        ROOT / "knowledge/research/love-driven-dev/READER-ldd-compare.md",
+        ROOT / "scripts/reader-ldd-compare-template.html",
+        ROOT / "reader/ldd-compare.html",
+        "flow",
+    ),
+    (
         # 同じ設計の §5 の順 8、経営学の駆動源の見方（アダプタ・2026-12-23）。元のページの前に作る（<!--MOVED-ANCHORS--> の表）
         ROOT / "knowledge/research/love-driven-dev/READER-ldd-drivers.md",
         ROOT / "scripts/reader-ldd-drivers-template.html",
@@ -1262,12 +1276,6 @@ PAGES = [
         ROOT / "knowledge/research/love-history/READER-love-history.md",
         ROOT / "scripts/reader-love-history-template.html",
         ROOT / "reader/love-history.html",
-        "flow",
-    ),
-    (
-        ROOT / "knowledge/research/love-trajectory/READER-love-trajectory.md",
-        ROOT / "scripts/reader-love-trajectory-template.html",
-        ROOT / "reader/love-trajectory.html",
         "flow",
     ),
     (

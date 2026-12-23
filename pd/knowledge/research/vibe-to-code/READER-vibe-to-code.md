@@ -97,7 +97,7 @@ pjdhiro が、物理や心理学や経営学など、いろいろな分野に言
 
 <strong>pjdhiro の見方：</strong>様々な分野に探しに行ったのは、知的好奇心や、重力のように引き寄せられていったことなどもあるでしょうが、対話時に話が噛み合わなくて困ったことが大きい。支障があるので共通の語彙を探したのが背景にあります。
 
-（「[なぜこの問いに来たか](love-driven-dev.html#ldd-background)」）
+（「[いくつもの分野に探しに行ったのは、なぜか](love-trajectory.html#lt-fields)」）
 
 ### 対話の中で、言葉にならないものを言葉にする
 
@@ -107,7 +107,7 @@ pjdhiro は、この一年の作業を、自分というアプリにたとえて
 
 <strong>pjdhiro の言葉：</strong>私というアプリがブラックボックスで、振る舞いと機能を品質テストとして新たな言語でコーディングした、とも言える作業でした。
 
-（「[私というアプリ](love-driven-dev.html#ldd-my-app)」）。中身の見えない自分を、振る舞いから言葉にしていく作業です。pjdhiro のブログの記事（pjdhiro が観測したことを Claude が記事に整えたもの）にも、AI と組むようになって「私は『意図を伝える人』になった」とあります（[ナレッジ管理に SaaS を使っている方へ](https://uminomae.github.io/pjdhiro/20260210-llm-knowledge-management/)）。
+（「[私というアプリを、読めるようにした一年](love-trajectory.html#lt-line)」）。中身の見えない自分を、振る舞いから言葉にしていく作業です。pjdhiro のブログの記事（pjdhiro が観測したことを Claude が記事に整えたもの）にも、AI と組むようになって「私は『意図を伝える人』になった」とあります（[ナレッジ管理に SaaS を使っている方へ](https://uminomae.github.io/pjdhiro/20260210-llm-knowledge-management/)）。
 
 ### 成り立つ条件と、合わない一例を先に書く
 

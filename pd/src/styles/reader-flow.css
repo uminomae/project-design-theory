@@ -793,7 +793,9 @@ body.reader-flow .rmap-list li { margin: 0.2rem 0; }
     body.reader-flow .reader-article .tablefit.ks-stack tbody tr:last-child { border-bottom: none; }
     body.reader-flow .reader-article .tablefit.ks-stack td { border-bottom: none; padding: 2px 0; }
     body.reader-flow .reader-article .tablefit.ks-stack td:first-child { width: auto; font-weight: 500; }
-    body.reader-flow .reader-article .tablefit.ks-stack.cols-3 td:nth-child(2) { width: auto; } /* 積んだときは PC の列の幅（30%）を外す */
+    body.reader-flow .reader-article .tablefit.ks-stack.cols-3 td:nth-child(2),
+    body.reader-flow .reader-article .tablefit.ks-stack.cols-4 td:nth-child(2),
+    body.reader-flow .reader-article .tablefit.ks-stack.cols-4 td:nth-child(3) { width: auto; } /* 積んだときは PC の列の幅を外す */
     body.reader-flow .reader-article .tablefit.ks-stack td:nth-child(n+2)::before {
         content: attr(data-label);
         display: block; font-size: 0.72rem; color: var(--navy); opacity: 0.7; margin-top: 6px;

@@ -271,7 +271,7 @@ container は、アプリケーションかデータの置き場（data store）
 - 対話の中で pjdhiro の判断が入るたびに、その場で値を書き換える（たとえば、ページを読んで見方を足した・答えを確かめた、なら `pjdhiro-question` か `pjdhiro-view` へ）。
 - 目次は、中身の論の持ち主で付ける（HOME・進め方などは `pjdhiro-view`、並べただけの棚は `claude-request`）。
 - 迷うまとまりの仕分け（2026-12-17・pjdhiro が決めた）：道具・実験・開発の記録は `claude-request`。依頼で作ったと書くが注記の無いページは `claude-request`。答えに pjdhiro の定義が入る概念ページは `pjdhiro-question`（pjdhiro の問いが無い概念ページは `claude-request`）。pjdhiro の像や物差しを足場にした仮説と、Love駆動開発などを物差しに外を読むページは `pjdhiro-view`。サイトの説明・設計の文書・評価は `claude-own`。
-- 英語版は元の日本語のページと同じ値。工事中で本文が無いページは仮に付け、本文が入ったら見直す。
+- 英語版は元の日本語のページと同じ値。工事中で本文が無いページは仮に付け、本文が入ったら見直す。日本語版を目次と部品に分けたあと、英語版が分ける前の形のままのときは、訳した版の値のまま置く（love-driven-dev-en・2026-12-23。訳し直したら、今の日本語版の値にそろえる。検査は `EN_BEFORE_SPLIT`）。
 - 雛形があれば雛形に書く。値の一覧は検査（`scripts/check-page-kinds.py` の AUTHORSHIPS）と同じにする。
 
 2026-12-17 に全部のページに入れた（Claude が仮に仕分け、迷った九つのまとまりを pjdhiro が決めた）。
@@ -579,7 +579,7 @@ DITA の見方では、サイトの公開ページを技術文書の集まりと
 | 自作ライブラリ | 19 | zen-circle-hs・euler-unfolded・comprehension-debt・capacity-after-ai・production-apparatus・good-self-destruction・gravity-love・julia-potential・julia-potential-hs・fundamental-theorem-of-algebra-analogy・three-and-seven・via-vulnerability・no-road-ahead・information-processing-patterns・ldd-creation・ldd-physics・ldd-viewpoints・looking-closer・self-stage-circle（2026-12-17 にアダプタから移した） |
 | テストコード | 7 | method-conditions・management-drivers・nonaka-complement・nonaka-complement-hs・method-frameworks・vibe-to-code・fear-stages-use（2026-12-17 に fear-stages-personality の第三部を分けた） |
 | アダプタ | 6 | mintzberg-schools・business-words（2026-12-17 にテストコードから移した）・fear-stages-personality・stages-defense・emotion-sphere・man（2026-12-18 に intrinsic-motivation-misreadings を分けて足し、witness-and-code を足した。peirce-love-abduction を外部ライブラリから移した） |
-| 目次（ファサード・map） | 8 | susumekata・knowledge-map・interpersonal-skills・abilities・design-flow・cognitive-abilities・situation-analysis・mind-state-words（2026-12-18 にテストコードから移した） |
+| 目次（ファサード・map） | 8 | susumekata・knowledge-map・interpersonal-skills・abilities・design-flow・cognitive-abilities・situation-analysis・mind-state-words（2026-12-18 にテストコードから移した）。love-driven-dev を、部品に分け終えたので、やり方から移した（2026-12-23） |
 | 記録（ログ） | 5 | breath-filter・to-james・love-trajectory・influences-management・influences-psychology |
 
 - ナレッジタイプを見直した（2026-12-16・決めた）：頭脳の能力とされてきたもの・プロジェクトの現状を、どう分析するか を目次へ、忍術の伝書に書かれた、心の持ち方 を外部ライブラリへ移した。パースの創造的な愛とアブダクションを、Love と呼びたいもので読む も外部ライブラリへ移した（2026-12-18 にアダプタへ移した）。無意識とは、何か は標準ライブラリのまま。人生の駆動源は、何として見られてきたか は、まだ無い「駆動源とは」の下に入れる（一旦）。分析は `ANALYSIS-std-readings.md`。

@@ -49,6 +49,9 @@ AUTHORSHIPS = {"pjdhiro-view", "pjdhiro-question", "claude-request", "claude-own
 ROLE_PENDING = set()
 # DITA の型（§6）をまだ当てていないページ。決まるまで知らせだけ（blog の 5 枚は 2026-12-18 に当てた）
 DITA_PENDING = set()
+# 日本語版を目次と部品に分けたあとも、分ける前の形（全部の章の本文）を持つ英語版。訳した版の日本語のページと同じ型のまま置き、
+# 今の日本語版の型とは照らさず、知らせる。訳し直して目次の形にしたら外す（2026-12-23）
+EN_BEFORE_SPLIT = {"pd/reader/love-driven-dev-en.html"}
 REPO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 
 
@@ -270,7 +273,7 @@ def dita_errs(paths):
     """DITA の型の印（§6・§11。2026-12-18）。paths は REPO からの相対パス。
     - 種類の外（outside）のページは、型の印を持たない。
     - ほかのページは、型の印 pd-dita-type（§6 の型のどれか）と根拠の印 pd-dita-note（文の頭に決め手：機械・読む・pjdhiro）を一つずつ持つ（DITA_PENDING は知らせだけ）。
-    - 英語版（-en.html）は、日本語版と同じ型。
+    - 英語版（-en.html）は、日本語版と同じ型（EN_BEFORE_SPLIT は、訳した版の型のまま。知らせだけ）。
     - 概念ページの台帳（concept-pages.json）で type が concept のページは pdTerm。"""
     sys.path.insert(0, os.path.join(REPO, "pd", "scripts"))
     from dita_table_markup import TYPE_NAMES
@@ -323,7 +326,9 @@ def dita_errs(paths):
     for rel, v in val.items():
         if rel.endswith("-en.html"):
             ja = rel[: -len("-en.html")] + ".html"
-            if ja in val and val[ja] != v:
+            if ja in val and val[ja] != v and rel in EN_BEFORE_SPLIT:
+                print(f"知らせ：{rel}：分ける前の日本語版の訳なので、DITA の型（{v}）が今の日本語版（{val[ja]}）と違う（EN_BEFORE_SPLIT。止めない）")
+            elif ja in val and val[ja] != v:
                 errs.append(f"{rel}：英語版の DITA の型（{v}）が、日本語版（{val[ja]}）と違う")
     try:
         cp = json.load(open(os.path.join(REPO, "pd", "knowledge", "research", "concept-pages", "concept-pages.json"), encoding="utf-8"))

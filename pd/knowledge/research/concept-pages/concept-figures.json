@@ -2398,6 +2398,27 @@
       "zoom_title": "開発のクラス図"
     },
     {
+      "id": "ldd-compare-uml",
+      "page": "ldd-compare",
+      "anchor": "READER-ldd-compare.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-ldd-compare.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-ldd-compare.svg",
+      "alt": "ほかの人の論と並べるときの図。使う前の制約は「どちらが正しいかを選ばず、近く見えるところと違って見えるところを並べる」。並べた論ごとに見るものは三つ：近く見えるところ・違って見えるところ・並べたページ。並べた論は六つ：経営学の考え方・フロイトの、アインシュタインへの返事・パースの「進化的な愛」・ウィルバーの統合理論・哲学の四つの流れ・ティール組織の議論。",
+      "caption": "使う前の制約・論ごとに見るもの・並べた論（表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-23",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "ほかの人の論と並べる図"
+    },
+    {
       "id": "ldd-drivers-uml",
       "page": "ldd-drivers",
       "anchor": "READER-ldd-drivers.md の UML の印の近く（段 6・ページに開いて置く）",

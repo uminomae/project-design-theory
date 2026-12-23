@@ -297,6 +297,9 @@
   "reader/lack.html": [
    "class"
   ],
+  "reader/ldd-compare.html": [
+   "tests"
+  ],
   "reader/ldd-concept.html": [
    "class"
   ],

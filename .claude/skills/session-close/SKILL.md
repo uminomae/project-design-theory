@@ -12,7 +12,7 @@ description: セッションを区切る・閉じる前の七つの手順（指�
 1. **指摘を INBOX へ。** このセッションで pjdhiro が示した判断・見方と、Claude が指摘された誤りを、`docs/rules-rework/INBOX.md` に一行ずつ（日付・型・一般にした一行）。発言の原文と場面は写さない。よくある誤解が見つかったら、心の脆弱性スキャンの物差しにも足す（出し直しは一日に一度。`session.md` の 1）。
 2. **繰り返しの表。** 前に同じ型の誤りをしていたら、`docs/rules/records/corrections-repeats.md`（型 K は `records/corrections-k-repeats.md`）に行を足す。回数は行で数え、手で書かない。
 3. **ずれ。** Claude の推奨と pjdhiro の判断がずれた所を、記録の `## ずれ` に書く。判断を仰いだ問いは、聞く前の予想と実際の答えを並べる。無ければ「無し」。
-4. **記録と台帳。** worktree の `.cache/session/log-YYYYMMDD-<話題>.md` に書き、`bash scripts/session-log.sh <記録の名前>` で本体の `.cache/session/` へ写す（書き足したら `--force`）。見出しの直下に `## 要点`（直したこと・残したこと・commit を 5 行ほど）、次に `## ずれ`。読み物の版・レビュー・しっくり感・SEO・公開の状態が動いたら、`python3 scripts/page-ledger.py` で `docs/page-ledger.md` を作り直して commit する。
+4. **記録と台帳。** worktree の `.cache/session/log-YYYYMMDD-<話題>.md` に書き、`bash scripts/session-log.sh <記録の名前>` で本体の `.cache/session/` へ写す（書き足したら `--force`）。見出しの直下に `## 要点`（直したこと・残したこと・commit を 5 行ほど）、次に `## ずれ`。読み物の版・レビュー・しっくり感・SEO・公開の状態が動いたら、`python3 scripts/page-ledger.py` で `docs/page-ledger.md` を作り直して commit する。ここまで済んだら、枝の確かめ済みの分を、commit の番号と中身と URL を示して許可を得てから、`git.md` の「取り込みの手順」で develop へ一度で取り込む（2026-12-23）。
 5. **アーティファクトを消す。** このセッションが作った案・判断・報告のページで、答えを受けて、その判断を `stance.md`・`decisions.md`・Issue・INBOX のどれかに写し終えたものを消す。消す前に写っているかを見る。答えを待っているものは残し、記録の引き継ぎに URL を書く。付箋帳と違和感帳の帳面そのものは消さない。
 6. **サーバーを落とす。** このセッションが立てた確かめ用サーバーを、`preview_list` で自分のものと確かめてから `preview_stop` で止める。3001 と、ほかのセッションのサーバーには触らない。どちらのものか分からないものは止めずに、番号を伝える。
 7. **伝える。** 足したもの・直したもの・消したもの・落としたサーバーの番号を、短く伝える。添える URL は、落としたあとも開くもの（取り込み済みなら 3001、公開済みなら公開サイト）にする。取り込み待ちが残るときは、枝の名を書く。何も無ければ、無いと伝える。

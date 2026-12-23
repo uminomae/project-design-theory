@@ -4,7 +4,7 @@
 
 この repo は、複数の人がプログラムを開発するための git の使い方をしない。自然言語の文章を、LLM のために管理している個人のプロジェクトで、git は履歴のため。編集者は pjdhiro 一人（pjdhiro 2026-11-07・2026-11-08）。
 
-- **作業は worktree ごとに進め、確かめ済みになった一件だけを、pjdhiro の許可を得てから `develop` へ一度で取り込む**（2026-12-19。許可は 2026-12-20）。プルリクエストは使わない。行っては戻る途中の commit は worktree の枝に置き、`develop` に入れない。多くのセッションが同時に書くので、途中の commit を次々に入れると、取り込みのぶつかりと読み物の版番号のずれが増えるため。溜めた分だけぶつかりは大きくなるので、一件は小さく保つ（ページ一枚・決まり一つ・仕組み一つ）。許可を聞くときは、取り込む commit の番号と中身と確かめ用の URL だけを示し、段取りの説明で pjdhiro の手を止めない。手順は下の「取り込みの手順」。
+- **作業は worktree ごとに進め、一件ずつ確かめて枝に commit する。`develop` へは、セッションを区切るときに、確かめ済みの分を、pjdhiro の許可を得てから一度で取り込む**（2026-12-19。許可は 2026-12-20。区切るときは 2026-12-23）。作業の途中では取り込まず、取り込みの許可も聞かずに、次の一件へ続ける。区切るのがいつかは `session.md`。プルリクエストは使わない。行っては戻る途中の commit は worktree の枝に置き、`develop` に入れない。多くのセッションが同時に書くので、途中の commit を次々に入れると、取り込みのぶつかりと読み物の版番号のずれが増えるため。溜めた分だけぶつかりは大きくなるので、一件の commit は小さく保ち（ページ一枚・決まり一つ・仕組み一つ）、途中でも `bash scripts/sync-develop.sh` で枝を develop の先へ載せ直しておく（これは聞かずにしてよい）。許可を聞くときは、取り込む commit の番号と中身と確かめ用の URL だけを示し、段取りの説明で pjdhiro の手を止めない。手順は下の「取り込みの手順」。
 - **確かめは、その worktree の確かめ用サーバーで見る**（2026-12-19）。アプリの preview_start で `.claude/launch.json` の `site` を立てる。番号は 3010 から空いているものを取る（アプリが空き番号を `PORT` に入れ、`scripts/serve.sh` はそれが無ければ自分で空きを探す）。ログの「確かめ用 URL：」の行が、その worktree の URL。worktree で作業している間は、締めだけでなく途中の報告にも、その URL を毎回対話に出す（画面の無い作業は判断のページ・Issue・枝の名。2026-12-20）。手で立てるときは `bash scripts/serve.sh`（worktree では空き番号、本体では 3001）。立てたサーバーは途中で止めず、セッションを区切るときに落とす（`session.md` の手順 6・2026-12-23）。
 - **3001 は、取り込み済みの全体を見る所。** 本体の checkout（develop）を launchd（`com.uminomae.project-design-theory`）が `scripts/serve.sh` で http://localhost:3001/ に常駐させている。取り込んだあとに全体を見るとき・週のまとめのレビューのときに使う。止まっていたら `launchctl kickstart -k gui/$(id -u)/com.uminomae.project-design-theory` で起こす。
 - **公開は、確かめが済んだら `develop` をそのまま `main` へ送る**（`git push origin develop:main`）。別のセッションの途中の commit が develop に入っていても、分けずに全部送る（pjdhiro の承認・2026-11-10・Issue #111 の問い 2）。話の流れで確かめが済んでいれば、いちいち聞かずに送る。判断待ちのページが混ざっているときだけ、送る前にそのページを名指しで聞く（2026-12-16・分かれ道 3）。`bash scripts/check.sh` が落ちている状態では送らない。送る前に `bash scripts/publish-main.sh develop` を走らせ、一緒に出る commit を見る（`.githooks/pre-push` が、これを走らせていない main への push を止める）。その commit が触った公開ページは、`.claude/skills/public-page-review/SKILL.md` の表を通してから送る。
@@ -15,10 +15,10 @@
 - commit の末尾（trailer の決まりの正本はこの行。CLAUDE.md と `core.md` はここを指す）：`Co-Authored-By: Claude <モデル名> <noreply@anthropic.com>`（例：`Claude Opus 5.6`。書いたモデルの名を入れる。途中でモデルが替わったら、その commit を書いたモデルの名にする。帯の文責のモデル名はこの trailer から数える。名の無い形は `.githooks/commit-msg` が止める・2026-12-18）。`git cherry-pick`・`git rebase`（reword を除く）では commit-msg が動かないので、`.githooks/pre-push` が送る commit の文を同じ決まりで照らして止める（2026-12-18）。`--no-verify` では両方とも動かないので、そこでは自分で確かめる。hook はその checkout の `.githooks` の版で動くので、決まりより前の枝の worktree では古い hook が動く（2026-12-18 に名の無い trailer が一件、develop に入った）。
 - 初回だけ `git config core.hooksPath .githooks` を実行して、公開前の点検を有効にする。
 
-## 取り込みの手順（確かめ済みの一件を develop へ・2026-12-19）
+## 取り込みの手順（セッションを区切るときに、確かめ済みの分を develop へ・2026-12-19・2026-12-23）
 
 1. その worktree の確かめ用サーバーで、pjdhiro か Claude が確かめを済ませる。済むまでは枝に commit してよい。
-   - 済んだら止めて、取り込む commit の番号と中身と確かめ用の URL を示し、pjdhiro の許可を得る（2026-12-20）。許可が出るまで 5 の早送りをしない。許可のあとに 2・3 で commit が変わったら、番号を言い直す。
+   - セッションを区切るときに、取り込む commit の番号と中身と確かめ用の URL を示し、pjdhiro の許可を得る（2026-12-20）。許可が出るまで 5 の早送りをしない。許可のあとに 2・3 で commit が変わったら、番号を言い直す。
 2. `bash scripts/sync-develop.sh` を単独の呼び出しで回す。枝の commit を、今の `develop` の先へ載せ直す（`git rebase develop`）。ぶつかったら戻して止まり、ぶつかったファイルを出す。
 3. 2 で載せ直してレビューの台帳の番号がずれたと知らせが出たら、先に `python3 -I pd/scripts/review_log.py relink` で付け替える（替えられない行が残ったら、差分を見て手で直す。2026-12-22）。続けて、生成物を `develop` の上で作り直す。commit の数や、ほかのページの中身で決まるものは、枝で組んだままだと `develop` でずれる（読み物の版番号は、正本とテンプレートに触れた commit の数）。触ったものに合わせて回す：読み物は `cd pd && python3 scripts/build-reader-lp.py`（版番号・帯・サイト内検索の索引）、ページの部品表は `python3 scripts/build-pages-json.py`。wiki の作り直しは週に一度で、ここでは回さない。出来上がりに差分が出たら、生成物だけの commit にする。2 でぶつかったのが生成物だけなら、枝からその生成の commit を外して載せ直し、ここで作り直す。
 4. `bash scripts/check.sh` をログに落として回し、終了コードを見る（`corrections-k.md` の K1）。2・3 のあとも中身が前に通ったときと同じなら省いてよい（見分け方は skill `publish` の 2）。落ちたら直してから 2 へ戻る。
