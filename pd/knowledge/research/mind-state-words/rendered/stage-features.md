@@ -79,7 +79,7 @@
 <div class="sf-aspect" id="sf-self-protective-rules" data-peek-title="自己保護 › 規則や正しさ">
 
 - **規則や正しさ**
-    - <span class="sf-item" id="sf-sp-rules"><span class="sf-no">11</span><b>目先の得か罰を避けるために守る</b>　規則は知っているが、目先の得のためか、罰を避けるために守る（p.25）</span>
+    - <span class="sf-item" id="sf-sp-rules"><span class="sf-no">11</span><b>目先の得か罰を避けるために守る</b>　規則は知っているが、おもに目先の得のためか、罰を避けるために守る（p.25）</span>
 
 </div>
 

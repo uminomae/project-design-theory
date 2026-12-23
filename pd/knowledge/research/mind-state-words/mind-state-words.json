@@ -1149,8 +1149,8 @@
       "source": "cg2013",
       "page": "25",
       "heading": null,
-      "ja": "規則は知っているが、目先の得のためか、罰を避けるために守る",
-      "en": "Knows the rules, but keeps them for immediate gain or to avoid punishment",
+      "ja": "規則は知っているが、おもに目先の得のためか、罰を避けるために守る",
+      "en": "Knows the rules, but mostly keeps them for immediate gain or to avoid punishment",
       "label": "目先の得か罰を避けるために守る"
     },
     {
@@ -5215,7 +5215,7 @@
       "id": "creation-framework-self-protective",
       "word": "creation-framework",
       "stage": "self-protective",
-      "text": "この枠は、使えば得をするときや、使わないと困ったことになるときにだけ手に取る、決まりごとの一つとして受け取られるのかもしれない",
+      "text": "この枠は、使えば得をするときや、使わないと困ったことになるときに手に取る、決まりごとの一つとして受け取られるのかもしれない",
       "basis": {
         "items": [
           "sp-rules"
@@ -6532,7 +6532,7 @@
         {
           "stage": "unitive",
           "reading": "当てはめて分けることより、気づきが次の揺らぎになる流れを、そのまま見届けることとして読む",
-          "use": "手順 3（気づきを置く）だけで足りる"
+          "use": "三つの手順の中で、とくに手順 3（気づきを置く）"
         }
       ]
     },
