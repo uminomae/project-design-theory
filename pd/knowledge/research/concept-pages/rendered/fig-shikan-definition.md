@@ -16,7 +16,7 @@
 <p class="fig-title"><b>止観のクラス図</b> <a class="info-i" href="#fig-shikan-definition-props" aria-label="止観のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-shikan-definition" data-zoom data-zoom-title="止観のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 648" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に止観の箱（止・観・修め方）があり、下に言い方の下位（経典・天台・禅・pjdhiro の止観を強める）と天台の三つの止観、横に脱中心化との区別、Love駆動開発・般若心経への関連、三つの制約の注が付きます。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 648" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に止観の箱（止・観・修め方・天台の三つ）があり、下に言い方の下位（経典・天台・禅・pjdhiro の止観）、横に脱中心化との区別、Love駆動開発・般若心経への関連、一つの制約の注が付きます。">
 <rect width="1200" height="648" fill="#ffffff"/>
 <rect x="392.0" y="110" width="416" height="302" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">止観</text>

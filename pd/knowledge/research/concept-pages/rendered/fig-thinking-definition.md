@@ -17,7 +17,7 @@
 <p class="fig-title"><b>思考のクラス図</b> <a class="info-i" href="#fig-thinking-definition-props" aria-label="思考のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-thinking-definition" data-zoom data-zoom-title="思考のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 804" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に Class「思考」（定義の群・多く出る働き・場所の言い方・芯の候補・幅）があり、下位の分け方として七つの群とこのサイトの一旦の定義（強めて描く）が並びます。「思う」との区別の線、創造的思考・推論・感情処理とのつながりの線、三つの制約の注があります。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 804" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に Class「思考」（定義の群・多く出る働き・場所の言い方・芯の候補・幅）があり、下位の分け方として七つの群とこのサイトの一旦の定義（強めて描く）が並びます。「思う」との区別の線、創造的思考・推論・感情処理とのつながりの線、満たす約束の二つの interface（創造の5段階・段階の受け取られ方）への実現の線、一つの制約の注があります。">
 <rect width="1200" height="804" fill="#ffffff"/>
 <rect x="382.5" y="110" width="435" height="358" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">思考</text>
