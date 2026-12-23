@@ -87,8 +87,8 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 | 問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a> | 本や専門家に聞くこと <a class="info-i" href="#pe-i-gen" aria-label="本や専門家に聞くことの列について"></a> | やり方を書いたページ <a class="info-i" href="#pe-i-how" aria-label="やり方を書いたページの列について"></a> | 考え方を書いたページ <a class="info-i" href="#pe-i-exp" aria-label="考え方を書いたページの列について"></a> |
 |---|---|---|---|
-| 何に動かされて、それをやろうとしているか | 起業の動機の分け方（機会を見て始めるか、必要に迫られて始めるか）。ミッションやビジョンの書き方<br>頼める人：キャリアコンサルタント・コーチ | 🚧 工事中 | [Love駆動開発と呼びたいもの β：経営学は、何を駆動源と見てきたか](love-driven-dev.html#ldd-management)<br>[Love駆動開発：Love と呼びたいもの：それが、プロジェクトの駆動源である](ldd-love.html#ldd-conclusion)<br>[内発的動機とは：内発的動機を、一旦どう定義するか](intrinsic-motivation.html#im-definition)<br>[駆動源とは：人生の駆動源は、何として見られてきたか](life-drivers.html) |
-| 追っているつもりのものと、本当に追っているものが、ずれていないか | — | 🚧 工事中 | [Love駆動開発と呼びたいもの β](love-driven-dev.html#ldd-drift)の、お金・名誉・知識へのドリフト<br>[起業家の漸化式と、ジュリア集合](julia-potential.html#jp-drift) |
+| 何に動かされて、それをやろうとしているか | 起業の動機の分け方（機会を見て始めるか、必要に迫られて始めるか）。ミッションやビジョンの書き方<br>頼める人：キャリアコンサルタント・コーチ | 🚧 工事中 | [Love駆動開発：経営学は、何を駆動源と見てきたか](ldd-drivers.html)<br>[Love駆動開発：Love と呼びたいもの：それが、プロジェクトの駆動源である](ldd-love.html#ldd-conclusion)<br>[内発的動機とは：内発的動機を、一旦どう定義するか](intrinsic-motivation.html#im-definition)<br>[駆動源とは：人生の駆動源は、何として見られてきたか](life-drivers.html) |
+| 追っているつもりのものと、本当に追っているものが、ずれていないか | — | 🚧 工事中 | [Love駆動開発：経営学は、何を駆動源と見てきたか](ldd-drivers.html#ldd-drift)の、お金・名誉・知識へのドリフト<br>[起業家の漸化式と、ジュリア集合](julia-potential.html#jp-drift) |
 | 駆動源を、どう確かめるか | — | 一部だけ：[止観とは：立った 1 を、心で指さす](shikan.html#立った-1-を心で指さす)（湧いた思いを、一つずつ対象として捉える）<br>駆動源を確かめる手順としては🚧 工事中 | [鍛える・修行する：どう鍛えるのか、どう修行するのか](ldd-practice.html#ldd-practice) |
 
 </div>
@@ -263,8 +263,8 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 <a class="reader-linkcard glow-link" href="decision-making.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">意思決定とは</span><span class="reader-linkcard__sub">決めることが、研究でどう言われてきたかを見る概念ページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/decision-making.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="love-driven-dev.html#ldd-management">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β：経営学は、何を駆動源と見てきたか</span><span class="reader-linkcard__sub">エフェクチュエーションを、ほかの経営学の考え方と並べた表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html#ldd-management</span></span>
+<a class="reader-linkcard glow-link" href="ldd-drivers.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：経営学は、何を駆動源と見てきたか</span><span class="reader-linkcard__sub">エフェクチュエーションを、ほかの経営学の考え方と並べた表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-drivers.html</span></span>
 </a>
 </div>
 

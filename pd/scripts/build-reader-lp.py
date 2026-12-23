@@ -165,6 +165,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 同じ設計の §5 の順 8、経営学の駆動源の見方（アダプタ・2026-12-23）。元のページの前に作る（<!--MOVED-ANCHORS--> の表）
+        ROOT / "knowledge/research/love-driven-dev/READER-ldd-drivers.md",
+        ROOT / "scripts/reader-ldd-drivers-template.html",
+        ROOT / "reader/ldd-drivers.html",
+        "flow",
+    ),
+    (
         # 同じ設計の §5 の順 6、開発の見方（アダプタ・2026-12-23）。元のページの前に作る（<!--MOVED-ANCHORS--> の表）
         ROOT / "knowledge/research/love-driven-dev/READER-ldd-development.md",
         ROOT / "scripts/reader-ldd-development-template.html",

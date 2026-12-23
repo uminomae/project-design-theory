@@ -47,13 +47,13 @@
 <rect x="30" y="640" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="40" y="663" font-size="15" fill="#0f172a">Love駆動開発</text>
 <rect x="30" y="680" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="703" font-size="15" fill="#0f172a">鍛える・修行する</text>
+<text x="40" y="703" font-size="15" fill="#0f172a">Love駆動開発</text>
 <rect x="30" y="720" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="743" font-size="15" fill="#0f172a">リーダーシップとは</text>
+<text x="40" y="743" font-size="15" fill="#0f172a">鍛える・修行する</text>
 <rect x="30" y="760" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="783" font-size="15" fill="#0f172a">駆動源とは</text>
+<text x="40" y="783" font-size="15" fill="#0f172a">リーダーシップとは</text>
 <rect x="30" y="800" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="823" font-size="15" fill="#0f172a">Love駆動開発と呼びたいもの β</text>
+<text x="40" y="823" font-size="15" fill="#0f172a">駆動源とは</text>
 <rect x="30" y="840" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="40" y="863" font-size="15" fill="#0f172a">メタ認知とは</text>
 <rect x="30" y="880" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
@@ -104,7 +104,7 @@
 <path d="M570,574.0 C430,574.0 470,577.0 330,577.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <path d="M570,574.0 C430,574.0 470,657.0 330,657.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <path d="M570,574.0 C430,574.0 470,697.0 330,697.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,574.0 C430,574.0 470,777.0 330,777.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,574.0 C430,574.0 470,737.0 330,737.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <path d="M570,574.0 C430,574.0 470,817.0 330,817.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <path d="M930,574.0 C1070,574.0 1030,337.0 1160,337.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,332.0 L1170,337.0 L1156,342.0" fill="none" stroke="#475569" stroke-width="1.3"/>
 <path d="M570,618.0 C430,618.0 470,337.0 330,337.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
@@ -131,7 +131,7 @@
 <path d="M930,662.0 C1070,662.0 1030,97.0 1160,97.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,92.0 L1170,97.0 L1156,102.0" fill="none" stroke="#475569" stroke-width="1.3"/>
 <path d="M570,706.0 C430,706.0 470,417.0 330,417.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <path d="M570,706.0 C430,706.0 470,497.0 330,497.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,706.0 C430,706.0 470,737.0 330,737.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,706.0 C430,706.0 470,777.0 330,777.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <path d="M570,706.0 C430,706.0 470,977.0 330,977.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <path d="M570,706.0 C430,706.0 470,1017.0 330,1017.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <path d="M570,706.0 C430,706.0 470,1217.0 330,1217.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
