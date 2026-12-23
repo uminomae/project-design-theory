@@ -121,7 +121,7 @@
 
 <!--CP:how-made-->
 
-<div><p>仕様の本文は、OMG が出している 2.5.1 版の PDF（OMG Document Number: formal/2017-12-05）を手元に置いて照らしました。頁は、仕様に刷られた番号です。標準の印の組は、機械で読める版（StandardProfile.xmi）でも照らしました。要素ごとの定義・拡張の考え・標準の印は、アダプタ「<a href="site-uml.html">UML で見る</a>」から移し、2026-12-18 に PDF の本文で一文ずつ照らし直しました。文責は Claude です。</p></div>
+<div><p>仕様の本文は、OMG が出している 2.5.1 版の PDF（OMG Document Number: formal/2017-12-05）を手元に置いて照らしました。頁は、仕様に刷られた番号です。標準の印の組は、機械で読める版（StandardProfile.xmi）でも照らしました。要素ごとの定義・拡張の考え・標準の印は、アダプタ「<a href="site-uml.html">このサイトを、UML で読む</a>」から移し、2026-12-18 に PDF の本文で一文ずつ照らし直しました。文責は Claude です。</p></div>
 
 ## 出典
 
