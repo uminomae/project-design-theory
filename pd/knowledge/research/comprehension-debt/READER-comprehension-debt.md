@@ -1140,9 +1140,30 @@ pjdhiro は、AI が広がることで、数百年かけて積もった知識の
 AI は、古い記録を探し、いまの説明と照らし合わせる助けになります。一方で、AI が作ったもっともらしい誤りも、広まりやすくなります。
 <!--UML:attr AI の働き | 古い記録と今の説明を照らす助け-->
 
+<a id="cd-crosscheck"></a>次の例を並べて、どちらの向きもありうることを見ます。例の選び方は、このページのものです。
+
+- **照らし合わせて、誤りが分かった例。** コンスタンティヌスの寄進状は、8 世紀の半ばを過ぎたころに書かれたとされる文書で、15 世紀に、ロレンツォ・ヴァッラが偽りだと示した。ヴァッラは、言葉の使われ方が時代とともに変わることを手がかりにした（コールマン 1922）
+- **誤りを正す話が、誤りだった例。** ホウレンソウに鉄が多いと信じられたのは小数点の打ち間違いのせいだ、という話は、学術の文献でくり返し引かれてきた。引用を一つずつたどると、打ち間違いがあったという証拠は無かった（レクダル 2014）
+- **文献が、誤りを裏書きしている例。** 学び方の型（学習スタイル）に合わせて教えると成果が上がる、という考えは、くり返し試され、うまくいかないと示されてきた。それでも、医療の教育の論文 112 本の 91% は、学習スタイルが役に立つという前提で書かれていた（ニュートンほか 2021）
+
+初めの二つは、人が手間をかけて照らし合わせた例です。AI がその手間を小さくすれば、同じことをしやすくなるかもしれません。けれども、三つめのように、頼る文献の多くが誤りを裏書きしていれば、AI も、その誤りを引き継ぐのかもしれません。
+
+### <span class="toc-sec"></span>AI と話すと、思い込みは弱まるのか
+
+<a id="cd-ai-dialogue"></a>陰謀論を信じる 2,190 人を、信じる根拠について AI（GPT-4 Turbo）と話す人と、別の話題で AI と話す人に分けて比べた研究があります。根拠について話した人では、信じる度合いが約 20% 下がり、2 か月後も戻っていませんでした（コステロほか 2024）。
+
+- この AI は、陰謀論を信じないように説得せよ、と指示されていた。著者は、歯止めが無ければ、AI が疑わしい考えを信じ込ませることも十分にありうる、と書いている
+- 測ったのは、一人ひとりの信じる度合い。常識や制度が改まるかは、測っていない
+
+<details><summary>出典</summary>
+
+出典：Coleman 訳『The Treatise of Lorenzo Valla on the Donation of Constantine』Yale University Press, 1922 の訳者の序（[Project Gutenberg #70092](https://www.gutenberg.org/ebooks/70092)。本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/7/0/0/9/70092/70092-0.txt) の写しで確認。「written probably not long after the middle of the eighth century」「he used effectively the method of studying the usage of words in the variations of their meaning and application」。序は、クザーヌスが約 7 年先に同じ論点の一部を書いていた、とも述べる）／Rekdal「Academic urban legends」*Social Studies of Science* 44(4), 2014, pp.638–654（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4232290/)で本文を確認。「there is no evidence indicating that the decimal point error ever occurred」）／Newton ほか「The Learning Styles Neuromyth Is Still Thriving in Medical Education」*Frontiers in Human Neuroscience* 15, 2021, 708540（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8385406/)で本文を確認。「91% of 112 recent research papers published on Learning Styles are based upon the premise that Learning Styles are a useful approach to education」「This has been tested repeatedly and been shown not to work」）／Costello ほか「Durably reducing conspiracy beliefs through dialogues with AI」*Science* 385(6714), 2024, [eadq1814](https://doi.org/10.1126/science.adq1814)（ペンシルベニア大学ウォートン校が置いた[著者稿](https://marketing.wharton.upenn.edu/wp-content/uploads/2024/08/David-Rand-Paper_Durably-reducing-conspiracy-beliefs-through-dialogues-with-AI-Full-manuscript-RR-Science-Preprint-1.pdf)で本文を確認。「engaged 2,190 conspiracy believers in personalized evidence-based dialogues with GPT-4 Turbo. The intervention reduced conspiracy belief by ~20%. The effect remained 2 months later」「Absent appropriate guardrails, however, it is entirely possible that such models could also convince people to adopt epistemically suspect beliefs」）。日本語は Claude の訳
+
+</details>
+
 ### <span class="toc-sec"></span>清算は、どこまで進むのか
 
-このページの材料で示せるのは、AI が古い記録と今の説明を照らし合わせる助けになる、というところまでです。清算が、常識の土台まで進むかは、pjdhiro の見方として置いています。
+このページの材料で示せるのは、AI が古い記録と今の説明を照らし合わせる助けになることと、AI との対話で一人の思い込みが弱まった研究があることまでです。清算が、常識の土台まで進むかは、pjdhiro の見方として置いています。
 <!--UML:constraint 清算が常識の土台まで進むことを、このページの材料で示せたと読まない-->
 
 ### <span class="toc-sec"></span>常識を壊すほどのことも、起きるのか
@@ -1256,7 +1277,7 @@ pjdhiro は、その清算は、神は死んだ、のようなことが起きる
 
 </details>
 
-<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>清算には、返す・畳む・土台ごと替わる、の三つの形がありえます。このページの材料で言えるのは、AI が古い記録と今の説明を照らし合わせる助けになる所までです。常識の土台ごと替わるかもしれない、というのは pjdhiro の見方です。</p>
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>清算には、返す・畳む・土台ごと替わる、の三つの形がありえます。このページの材料で言えるのは、AI が古い記録と今の説明を照らし合わせる助けになり、AI との対話で一人の思い込みが弱まった研究もある、という所までです。AI が誤りを引き継ぐこともありえます。常識の土台ごと替わるかもしれない、というのは pjdhiro の見方です。</p>
 
 ## 今回も、同じことが起きるのか
 
