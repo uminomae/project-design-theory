@@ -304,6 +304,21 @@
         }
       ]
     },
+    "ldd-practice-en.html": {
+      "lang": "en",
+      "items": [
+        "Read it as a single case: this page introduces, from pjdhiro's naive personal experience (N=1), a way of training the mind and practicing. Do not read it as a general law or as a procedure that promises success.",
+        "Keep pjdhiro's words apart from Claude's explanation: the cards such as \"pjdhiro's view:\" are pjdhiro's own words, and most of the other text is Claude's explanation. Do not write an AI's reading as pjdhiro's judgment.",
+        {
+          "text": "Do not fold the readings of the stages into one: the section \"[[How this way of doing it may be read, stage by stage]]\" is under construction. Until it is written, do not supply one reading as the right one.",
+          "href": "#ldp-reading-stages"
+        },
+        {
+          "text": "When to use it and what to return are in the closing section \"[[When an AI uses this page]]\" of the original reader.",
+          "href": "love-driven-dev-en.html#ldd-ai"
+        }
+      ]
+    },
     "ldd-practice.html": {
       "lang": "ja",
       "items": [

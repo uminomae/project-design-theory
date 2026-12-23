@@ -540,47 +540,20 @@ The body of this chapter has been moved to a separate page.
 
 <!--OPEN-->
 
-People come to trust someone, or to like someone. Is that feeling born each time from looking at the person in front of them?
+<a id="ldd-source-why"></a>People come to trust someone, or to like someone. Is that feeling born each time from looking at the person in front of them?
 
-The composer Berlioz saw Harriet Smithson play Ophelia in *Hamlet*, performed by an English company that had come to Paris. The heading of that chapter of his memoirs speaks of a deadly love. Berlioz writes that what her acting did to his imagination and heart could be compared only to the shock he received from Shakespeare. The next day a performance of *Romeo and Juliet* was announced, and at the third act of that performance he says he thought that he was lost. Berlioz also writes that at the time he did not know a single word of English, and saw Shakespeare only through the fog of French translation. While he could not understand the words on the stage, the love had begun. The memoirs write that Smithson became his wife five years later.
+The composer Berlioz writes in his memoirs that, without knowing a single word of English, he fell in love with an actress who played Ophelia in *Hamlet* with an English company. While he could not understand the words on the stage, the love had begun. Freud, Klein and Jung wrote that some of the feelings of trust and love come not only from the person in front of one, but from patterns one is not conscious of.
 
-pjdhiro's words in the previous chapter named, as sources bearing on the definitions of trust and love, Freud's transference, Klein's object relations and Jung's archetypes. Of the psychology that influenced pjdhiro, pjdhiro names Freud's transference first.
+The body of this chapter has been moved to a separate page.
 
-<a id="ldd-source"></a><strong>pjdhiro's impression (translated by Claude):</strong> The phenomenon of transference became a starting point for me to think, from experience, about emotional contagion in general.
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ldd-unconscious-en.html#where-do-the-feelings-of-trust-and-love-come-from">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What is the unconscious?: Where do the feelings of trust and love come from?</span><span class="reader-linkcard__sub">Transference, object relations and archetypes: lining up the patterns, outside one's awareness, that three people described.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-unconscious-en.html#where-do-the-feelings-of-trust-and-love-come-from</span></span>
+</a>
+</div>
 
-Psychoanalysis has written that some of the feelings of trust and love come not only from the person in front of one, but also from patterns already within oneself. In 1912 Freud wrote that, from what they are born with and the influences of childhood, people acquire a pattern of under what conditions and how they love, and repeat it throughout life. Part of the pattern remains unknown to the person. When the need for love is not fully satisfied in reality, that pattern is turned toward new people one meets. Freud called its being turned toward the doctor in the setting of treatment transference. In the same paper Freud writes that emotional ties such as sympathy (Sympathie), friendship and trust, however pure they feel to the person, lead back, when traced, to sexual drives.
-
-In 1946 Klein wrote that the infant receives its first object split into a good one that satisfies and a bad one that does not, and that this becomes the dividing line between love and hate. In 1917 Jung wrote that within transference, primordial images common to people, which cannot be explained by the person's memories, are also projected (the chapter "[What is the unconscious?](ldd-unconscious-en.html#ldd-unconscious)"). In the same paper Jung writes that when such images are projected onto people around one, they become excessive exaltation or contempt, producing infatuation and conflict. In a 1919 paper Jung calls inherited patterns of the mind by the word archetypes.
-
-What the three have in common is the view that some of the feelings of trust and love come not only from the person in front of one, but from patterns one is not conscious of. The patterns the three describe differ: a version of childhood relationships (Freud), images split into good and bad (Klein), images common to people (Jung). Rather than deciding which is right, one can also see them, like the blind men and the elephant, as touching different aspects of the same thing.
-
-<aside id="ldd-source-listening" class="reader-listening glow-card" aria-labelledby="ldd-source-listening-title">
-  <h3 id="ldd-source-listening-title" class="reader-listening__title">Listen along</h3>
-  <p>The "you" that is built up before one knows it</p>
-  <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/6Ge4wRpa0FBe8kExyYGa5G" title="Listen on Spotify: Mr.Children, &quot;Namonaki Uta&quot;" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
-</aside>
-
-<details><summary>Sources</summary>
-
-<!--REF:Psychology-->
-
-Sources: Freud (1912) "Zur Dynamik der Übertragung", *Zentralblatt für Psychoanalyse* [2(4):167–173](https://archive.org/details/zb219124) (full text checked; pattern and reprints p.167, expectant ideas and the father imago p.168, ties of sympathy (Sympathie), friendship and trust p.171, positive and negative, ambivalence pp.171–172) / Freud (1915) "Weitere Ratschläge zur Technik der Psychoanalyse. III. Bemerkungen über die Übertragungsliebe", *Internationale Zeitschrift für ärztliche Psychoanalyse* [3(1):1–11](https://archive.org/details/z319151) (full text checked; there is no love that does not repeat childhood prototypes p.8, it cannot be said not to be genuine love p.9). Both read from the text of copies in the International Psychoanalytic University Berlin collection on the Internet Archive (marked public domain).
-
-<!--REF:Psychology-->
-
-Sources: Klein (1946) "Notes on some schizoid mechanisms", *International Journal of Psycho-Analysis* [27:99–110](https://pep-web.org/browse/document/IJP.027.0099A) (PEP-Web record, paywalled; full text checked; the good breast and the bad breast, the dividing line between love and hate p.99, the note that these are hypotheses inferred from analysis p.99, gratification and frustration, splitting in phantasy, enlarging the good aspect to guard against persecutory fear p.101, flight to the idealized object p.103; the copy we read could not be checked for who uploaded it or its rights, so it is not linked (a scan on the Internet Archive)).
-
-<!--REF:Psychology-->
-
-Sources: Jung (1917) "The Psychology of the Unconscious Processes" (tr. Dora Hecht), *Collected Papers on Analytical Psychology*, 2nd ed., London: Baillière, Tindall and Cox, 1920, pp.354–444 (full text checked, in translation; substitute for parental authority p.408, the father imago p.409, primordial images p.410, exaltation and contempt toward people around one pp.432–433; the copy is [the Universal Library edition on the Internet Archive](https://archive.org/details/CollectedPapersOnAnalyticalPsychology); the translator's name was also checked in a copy of the 1922 printing) / Jung (1919) "Instinct and the Unconscious", *British Journal of Psychology* 10(1):15–23, [doi:10.1111/j.2044-8295.1919.tb00003.x](https://doi.org/10.1111/j.2044-8295.1919.tb00003.x) (full text checked; archetypes and the collective unconscious p.19, the word taken from Augustine p.21; the copy is a public-domain version on Zenodo; the link is being re-checked, so for now only the publisher's DOI link is given).
-
-<!--REF:Psychology-->
-
-Sources: for Berlioz at the head of the chapter: Berlioz, *Mémoires de Hector Berlioz*, Paris: Michel Lévy frères, 1870, chapter 18 (full text checked; read in the first published French edition; the chapter heading, "The appearance of Shakespeare. Miss Smithson. Deadly love" (translated by Claude), seeing Smithson as Ophelia in *Hamlet* at the Odéon, her becoming his wife five years later, and the effect of her acting being comparable only to the shock of Shakespeare, p.65; the announcement the next day of a performance of *Romeo and Juliet*, and thinking at its third act that he was lost, and knowing not a word of English and seeing only through the fog of French translation, p.67; the copy is [the edition from the University of Ottawa library on the Internet Archive](https://archive.org/details/mmoiresdehecto00berl); public domain).
-
-To read the originals: Japanese translations of Freud's two papers are in *Furoito gihōron shū* (Iwasaki Gakujutsu Shuppansha, 2014) under the titles "Ten'i no rikidō" and "Ten'isei ren'ai ni tsuite no kansatsu" ([CiNii Books](https://ci.nii.ac.jp/ncid/BB17491280)). Klein's paper is in *Merani Kurain chosakushū 4: Mōsōteki/bunretsuteki sekai* (Seishin Shobō, 1985) under the title "Bunretsuteki kisei ni tsuite no oboegaki" ([CiNii Books](https://ci.nii.ac.jp/ncid/BN00630900)).
-
-</details>
+<!--MOVED-ANCHORS:ldd-unconscious-en.html-->
 
 ## The mind has mechanisms to protect itself
 
@@ -1113,7 +1086,7 @@ In Shinya Nitta's original text, apology is at the core of the ring of forgivene
 
 Forgiveness and salvation are words that religion has taken as its theme from the start. In the Christian tradition there is a way of writing that treats sin as an illness in need of a physician; Augustine, for example, writes in two layers of releasing someone without charging them with the sin (forgiveness) and of healing, over time, the weakness that remains even after being forgiven (salvation). Kierkegaard calls despair a sickness of the spirit, and, leaving aside the case of not being aware of having a self, divides despair in the strict sense into two forms: the weakness of not willing to be oneself, and the defiance of willing to be oneself by one's own power. There are also traditions that write apology and forgiveness as a pair (the Pali Canon, Maimonides), and a tradition that places the response of the one saved in gratitude (the *Tannishō*). In more detail, these are read side by side with Nitta's theory in the separate reader "[What are forgiveness and salvation?](forgiveness-salvation.html)" (in Japanese).
 
-The movement by which the mind protects itself from anxiety and pain (defense) was seen in the chapter "[The mind has mechanisms to protect itself](#ldd-defense)". The side of loosening the guard, accepting one's own weakness and badness, and processing emotions is seen in the chapter "[How does one train it, how does one practice?](#ldd-practice)".
+The movement by which the mind protects itself from anxiety and pain (defense) was seen in the chapter "[The mind has mechanisms to protect itself](#ldd-defense)". The side of loosening the guard, accepting one's own weakness and badness, and processing emotions is seen in the chapter "[How does one train it, how does one practice?](ldd-practice-en.html#ldd-practice)".
 
 </details>
 
@@ -1153,7 +1126,7 @@ The chapters so far looked at trust and reassurance from the four viewpoints of 
 
 Aspects of trust touched:
 
-- The side of its sources: some of the feeling of trust comes not only from the person in front of one, but from patterns one is not conscious of (Freud, Klein, Jung; the chapter "[Where do the feelings of trust and love come from?](#ldd-source)").
+- The side of its sources: some of the feeling of trust comes not only from the person in front of one, but from patterns one is not conscious of (Freud, Klein, Jung; the chapter "[Where do the feelings of trust and love come from?](ldd-unconscious-en.html#ldd-source)").
 - Difference from expectation: expectation is the movement in which a self trying to be perfect counts on the other as omnipotent; trust, Shinya Nitta writes, wells up when the other supports one's fragility, and is born from relationships of mutual help.
 - The side of acceptance: pjdhiro also calls self-acceptance trust in oneself, and sees it as the attitude of being convinced of oneself including what one cannot do and one's bad parts (the chapter "[How do acceptance and trust differ?](#how-do-acceptance-and-trust-differ)").
 - Difference from faith: a way of believing in which the fulfilment of a wish comes to the fore (illusion) does not seek confirmation of what it believes, Freud writes.
@@ -1775,50 +1748,18 @@ The body of this chapter has been moved to a separate page.
 
 <a id="ldd-practice"></a>Are ways of seeing and feeling things, and emotions and thoughts, things one can achieve through effort and endurance?
 
-### Holding a thought down makes one more caught by it
+Trying to hold a thought down can make one more caught by it. pjdhiro sees practice as removing bugs from the system of the mind. There are two sides: the side of knowing the mechanisms of one's own mind and what happens within it, and the side of loosening the mind's protection, accepting weakness and badness, and processing emotions.
 
-The words "training the mind" are sometimes used to mean holding down unpleasant thoughts and weakness and becoming able to stay unshaken. On what happens when one holds down a thought, there is an old observation and there are experiments in psychology. The writer Dostoevsky, in his 1863 travel essay *Winter Notes on Summer Impressions*, wrote that one should try setting oneself the task of not remembering the white bear, and one will see that the cursed thing comes to mind every minute. The psychologist Wegner and colleagues tested this by experiment in 1987. University students who were asked to speak aloud whatever came to mind for five minutes, not to think of a white bear, and to ring a bell if one came to mind, thought of the white bear on average more than once a minute, counting bells and speech. When they were then asked to try to think of the white bear, they thought of it more than people who had been asked from the start to try to think of it. Wegner and colleagues wrote that trying to hold down a thought may itself produce preoccupation with that thought.
+The body of this chapter has been moved to a separate page.
 
-### The side of knowing and the side of accepting
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ldd-practice-en.html#ldd-practice">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Training and Practice: How does one train it, how does one practice?</span><span class="reader-linkcard__sub">What happens when one holds a thought down, the side of knowing and the side of accepting, and the flow and practice of emotion processing.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-practice-en.html#ldd-practice</span></span>
+</a>
+</div>
 
-pjdhiro sees practice as removing bugs from the system of the mind.
-
-<strong>pjdhiro's view (translated by Claude):</strong> Removing bugs from the system of the mind. There are two. The first is knowing how the system works. Concretely, dividing objects finely through *shikan*, and gaining psychological knowledge. Through that, knowing what is happening. The second is loosening defense, accepting weakness and badness, and processing emotions.
-
-The first is the side of knowing the mechanisms of one's own mind and what happens within it. With *shikan*, one watches the inside of oneself finely, as if pointing at it with the mind. What kind of work *shikan* is, together with pjdhiro's analogy, is gathered on the standalone page "[What is *shikan*?](shikan.html#sk-pjdhiro)" (in Japanese). Psychological knowledge is what was seen in Part 4, "[How does the mind feel trust and reassurance?](#ldd-part4-premise)", as the unconscious and the mechanisms of defense.
-
-Of the mind's mechanisms, pjdhiro has summed up the mechanism for processing emotions as a flow of input, processing and output, on the page "[Emotion processing](https://uminomae.github.io/pjdhiro/emotional-processing/)" (in Japanese) on pjdhiro's own site.
-
-<strong>pjdhiro's summary (translated by Claude):</strong> The flow of emotion processing.<br>
-Input (meditation, emotional contagion): receiving emotional stimuli from the external environment and from relationships. Inwardly, making full use of one's own bodily reactions, sense of something being off, and so on, to recognize feelings and thoughts below consciousness.<br>
-Processing (emotional metacognition, psychological boundaries, values, acceptance): using metacognition to observe feelings and see one's own reactions objectively. By being aware of psychological boundaries, distinguishing others' feelings from one's own.<br>
-Output (interpretation, compassion): discharging the feelings after processing. What cannot be fully processed accumulates and leaks (projection, acting out, and so on).
-
-What each of the six words in the brackets of input and processing (meditation, emotional contagion, emotional metacognition, psychological boundaries, values, acceptance) does is explained in "Key points of emotion processing" on the same page.
-
-The second is the side of loosening the mind's protection, accepting one's weakness and badness, and processing emotions. The situations in which protection loosens were seen in the chapter "[In what situations does the mind's defense loosen?](#ldd-holding)", and acceptance in the chapter "[How do acceptance and trust differ?](#how-do-acceptance-and-trust-differ)". pjdhiro sums up what they keep in mind when processing emotions as two things, in "My practice" on the same page.
-
-<strong>pjdhiro's practice (translated by Claude):</strong> Simply, I am aware of the following two things. To put it in an image, like "shining light on it and wrapping it in wind".<br>
-"Being": noticing what is in the mind and in thoughts. Just being, as it is.<br>
-"Dividing": dividing what is vague (making differences clear). Sharing (sharing, and wrapping up).
-
-The two things that pjdhiro named, in the chapter "In what situations does the mind's defense loosen?", as important for the growth of the spirit (doing something active like pointing at the mind, and being in a situation that undoes defense) can be read as close in arrangement to the two sides of practice.
-
-The chapter "[Checking and fixing, and self-renewal](ldd-concept-en.html#ldd-debug)" of "Definition of Love-Driven Development" looked at pjdhiro's view of continuing to debug oneself. This chapter is the place to look at how to do that debugging.
-
-🚧 Under construction: how to do *shikan* will be written on the standalone page "[What is *shikan*?](shikan.html#sk-pjdhiro)" (in Japanese).
-
-<details><summary>Sources</summary>
-
-<!--REF:Psychology-->
-
-Sources: The task of not remembering the white bear: Ф. М. Достоевский (1863) "Зимние заметки о летних впечатлениях" (*Winter Notes on Summer Impressions*), chapter 6. First published in the magazine *Время*. Public domain. Full text checked against [the text on Russian Wikisource](https://ru.wikisource.org/wiki/%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B5_%D0%B7%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B8_%D0%BE_%D0%BB%D0%B5%D1%82%D0%BD%D0%B8%D1%85_%D0%B2%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%D1%85_%28%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29), based on vol. 5 (1973) of the 30-volume *Complete Works* ("Попробуйте задать себе задачу: не вспоминать о белом медведе, и увидите, что он, проклятый, будет поминутно припоминаться."). Translation by Claude.
-
-<!--REF:Psychology-->
-
-Sources: D. M. Wegner, D. J. Schneider, S. R. Carter III, T. L. White (1987) "Paradoxical Effects of Thought Suppression", *Journal of Personality and Social Psychology* 53(1):5–13. Full text checked against [a scanned PDF](https://dtg.sites.fas.harvard.edu/DANWEGNER/pub/Wegner,Schneider,Carter,%26White%201987.pdf) placed on a Harvard University lab page. The procedure of asking people, while speaking aloud for five minutes, not to think of it and to ring a bell if it came to mind; that people asked after suppression to try to think of it ("try to think of a white bear") thought of it more than people asked to do so from the start; and that suppression may itself produce preoccupation ("perhaps even producing the very obsession or preoccupation that it is directed against") are in the abstract on p.5; that people thought of it more than once a minute even when instructed not to is in the results on p.7 (the counts of bells and speech separately are in Table 1; the mean in the suppression period was 6.78 times in 5 minutes).
-
-</details>
+<!--MOVED-ANCHORS:ldd-practice-en.html-->
 
 <!--PART:Back matter-->
 
@@ -1863,11 +1804,12 @@ Do not use it as a standard for judging, and do not recommend it. First write wh
 | A way of checking the words and numbers one has received, its effects, and the situations where it is useful (chapters of Parts 7 and 8, moved out) | [Arranging the Input](ldd-input-en.html) |
 | What the ideas of management studies have seen as the driving source of projects, and how Love-Driven Development reads it (a chapter of Part 1 and a fold of Part 6, moved out) | [What Has Management Studies Seen as the Driving Source?](ldd-drivers-en.html) |
 | Development as Love-Driven Development sees it, and its breadth (a chapter of Part 7, moved out) | [How It Sees Development](ldd-development-en.html) |
+| How to train the mind, and how to practice (a chapter of Part 8, moved out) | [Training and Practice](ldd-practice-en.html) |
 | Checking the words one has received, with vision, the words of the mind and value creation (a chapter of Part 7, moved out) | [Where are the words of business misunderstood?](business-words-en.html) |
 | Seen from education, computer science, philosophy, Zen and mathematics (five chapters of Part 8, moved out) | [Love-Driven Development seen from five viewpoints](ldd-viewpoints-en.html) |
 | The five stages of creation, and cases with a similar shape across 30 fields (a chapter of Part 2, moved out) | [What shape does creation take?](ldd-creation-en.html) |
 | How far what the mind feels and the shapes of physics share a structure (a chapter of Part 2, moved out) | [How far does it resemble physics in structure?](ldd-physics-en.html) |
-| Is the human mind made the way its owner thinks? (a chapter of Part 4, moved out) | [What is the unconscious?](ldd-unconscious-en.html) |
+| Is the human mind made the way its owner thinks, and where do the feelings of trust and love come from? (two chapters of Part 4, moved out) | [What is the unconscious?](ldd-unconscious-en.html) |
 | The sources (papers and books) placed in each chapter, listed by field | [Sources and references](love-driven-dev-refs-en.html) |
 
 ## Words on this page
@@ -1941,7 +1883,7 @@ From this request were born the picture of the [gravity well](gravity-well.html)
 
 <details><summary>From emotion processing to what is not two</summary>
 
-While looking for the driving source, pjdhiro was seeing phenomena in which people's minds seem to act on one another unconsciously, and movements of emotion that proceed neither logically nor rationally. To deal with these, pjdhiro worked on something like a mechanism for processing emotions: the emotion processing of Project Design Theory. Its flow and pjdhiro's practice are looked at in the Part 8 chapter "[How does one train it, how does one practice?](#ldd-practice)".
+While looking for the driving source, pjdhiro was seeing phenomena in which people's minds seem to act on one another unconsciously, and movements of emotion that proceed neither logically nor rationally. To deal with these, pjdhiro worked on something like a mechanism for processing emotions: the emotion processing of Project Design Theory. Its flow and pjdhiro's practice are looked at in the Part 8 chapter "[How does one train it, how does one practice?](ldd-practice-en.html#ldd-practice)".
 
 In that work, pjdhiro met what is not two (non-duality), and the yardsticks of good and bad gradually came off. <a id="ldd-shingyo"></a>The clue was the Heart Sutra. With "不生不滅 不垢不浄 不増不減" (neither arising nor ceasing, neither defiled nor pure, neither increasing nor decreasing), the Heart Sutra negates one by one the pairs of arising and ceasing, defiled and pure, increasing and decreasing. How the sutra has been read is gathered on the separate page "[What Is the Heart Sutra?](heart-sutra.html#hs-pairs)" (in Japanese; under construction).
 

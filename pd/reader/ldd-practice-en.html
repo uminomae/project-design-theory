@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/ldd-practice-en.html directly.
+  Source: knowledge/research/love-driven-dev/READER-ldd-practice-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of ldd-practice.html (translated by Claude, 2026-12-23). Under construction, noindex. When the Japanese page changes, change this page in the same piece of work.
+    When it is opened to search, change noindex, pd-page-status, creativeWorkStatus, the shelf label and llms together (docs/rules/writing.md §6-7). src/reader-flow.js sends the old anchors of love-driven-dev-en.html here
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: ldd-practice.html, "Love駆動開発：鍛える・修行する") of the page on training and practice. Its chapter was moved out of "What I Want to Call Love-Driven Development β" (https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html).
+  Trying to hold a thought down may make one more caught by it (the white bear experiment, Wegner and colleagues, 1987). pjdhiro sees practice as removing bugs from the system of the mind. The first side is knowing the mechanisms of one's own mind and what happens within it, through shikan and knowledge of psychology. The second is loosening defense, accepting weakness and badness, and processing emotions. The flow of emotion processing (input, processing, output) and "My practice" (being, dividing) are quoted from pjdhiro's own page on emotion processing. How shikan is used as preparation before looking, and how pjdhiro digests what was felt, are in "People Side of Current State Analysis" (https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html). Read it as one case of pjdhiro's practice. When, where and how shikan is done as practice, and how it may be read at each stage, are under construction.
+  The chapters are open from the start. Read the surrounding context on the original page.
+  pjdhiro's words are quoted as "pjdhiro's view / question / image (translated by Claude)" and so on.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-view">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-dita-type" content="pdPractice">
+    <meta name="pd-dita-note" content="pjdhiro：Love駆動開発の読み物を目次と部品に分けるときに、鍛え方と修行の仕方のページとして立てた（四つのメタデータは pjdhiro が決めた。2026-12-20）。場面は「押さえ込むと、かえってとらわれる」、やり方は「知る」「受け容れて、処理する」の二つの節（順は決めない）、次へは「自分をデバッグし続ける」の節">
+    <title>Love-Driven Development: Training and Practice | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/ldd-practice-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/ldd-practice.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/ldd-practice-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="Are ways of seeing and feeling things, and emotions and thoughts, things one can achieve through effort and endurance? Holding something down can make one more caught by it. Watching the mind with shikan as if pointing at it, one knows what is happening; loosening protection and accepting weakness and badness, one processes emotions. pjdhiro's way of practice, introduced in two sides. English edition, translated by Claude (under construction).">
+    <meta property="og:title" content="Love-Driven Development: Training and Practice">
+    <meta property="og:description" content="Are ways of seeing and feeling things, and emotions and thoughts, things one can achieve through effort and endurance? Holding something down can make one more caught by it. Watching the mind with shikan as if pointing at it, one knows what is happening; loosening protection and accepting weakness and badness, one processes emotions. pjdhiro's way of practice, introduced in two sides. English edition, translated by Claude (under construction).">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/ldd-practice-en.html">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/love-driven-dev-dark.jpg">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Love-Driven Development: Training and Practice">
+    <meta name="twitter:description" content="Are ways of seeing and feeling things, and emotions and thoughts, things one can achieve through effort and endurance? Holding something down can make one more caught by it. Watching the mind with shikan as if pointing at it, one knows what is happening; loosening protection and accepting weakness and badness, one processes emotions. pjdhiro's way of practice, introduced in two sides. English edition, translated by Claude (under construction).">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2026-12-23">
+    <meta property="article:modified_time" content="2026-12-23">
+    <meta name="pd-page-subject" content="pjdhiro-method">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Project Design", "item": "https://uminomae.github.io/project-design-theory/"},
+            {"@type": "ListItem", "position": 2, "name": "What I Want to Call Love-Driven Development β", "item": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html"},
+            {"@type": "ListItem", "position": 3, "name": "Love-Driven Development: Training and Practice", "item": "https://uminomae.github.io/project-design-theory/reader/ldd-practice-en.html"}
+          ]
+        },
+        {
+          "@type": "Article",
+          "headline": "Love-Driven Development: Training and Practice",
+          "description": "Are ways of seeing and feeling things, and emotions and thoughts, things one can achieve through effort and endurance? Holding something down can make one more caught by it. Watching the mind with shikan as if pointing at it, one knows what is happening; loosening protection and accepting weakness and badness, one processes emotions. pjdhiro's way of practice, introduced in two sides. English edition, translated by Claude (under construction).",
+          "keywords": "training the mind, practice, Love-Driven Development, emotional processing, shikan, acceptance, People Side of Current State Analysis, project design",
+          "url": "https://uminomae.github.io/project-design-theory/reader/ldd-practice-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/ldd-practice-en.html",
+          "inLanguage": "en",
+          "datePublished": "2026-12-23",
+          "dateModified": "2026-12-23",
+          "creativeWorkStatus": "Draft",
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "The person whose views are quoted"},
+          "isPartOf": {"@type": "Article", "headline": "What I Want to Call Love-Driven Development β", "url": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/ldd-practice.html"
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow" data-page-subject="pjdhiro-method">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="ldd-practice.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="ldd-practice-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: ldd-practice.html, "Love駆動開発：鍛える・修行する") of the page on training and practice. Its chapter was moved out of "What I Want to Call Love-Driven Development β" (https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html). Trying to hold a thought down may make one more caught by it (the white bear experiment, Wegner and colleagues, 1987). pjdhiro sees practice as removing bugs from the system of the mind. The first side is knowing the mechanisms of one's own mind and what happens within it, through shikan and knowledge of psychology. The second is loosening defense, accepting weakness and badness, and processing emotions. The flow of emotion processing (input, processing, output) and "My practice" (being, dividing) are quoted from pjdhiro's own page on emotion processing. How shikan is used as preparation before looking, and how pjdhiro digests what was felt, are in "People Side of Current State Analysis" (https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html). Read it as one case of pjdhiro's practice. When, where and how shikan is done as practice, and how it may be read at each stage, are under construction. Read the surrounding context on the original page. Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched and written by an AI (Claude; no record of the model), and translated from the Japanese original by Claude.</b> Last updated: 2026-12-23<br>
+                Last review: none yet for this English edition.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/love-driven-dev/READER-ldd-practice-en.md">the English manuscript on GitHub</a><br>
+                Note: <b>translated by Claude on 2026-12-23 from the Japanese version 1.005.</b> The original is <a href="ldd-practice.html" hreflang="ja" lang="ja">in Japanese</a>. When, where and how shikan is done as practice, and the section on how it may be read at each stage, are still under construction.
+            </div>
+            <header class="reader-hero" id="overview">
+                <h1>Love-Driven Development: Training and Practice</h1>
+                <p class="reader-subtitle">Knowing what is happening in the mind, and accepting weakness and badness</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="ldp-gist"><span class="reader-lead__label">In short</span>
+<p>Claude has put together pjdhiro's way of doing it on this page, which introduces how to train the mind and how to practice, from the view of Love-Driven Development.</p>
+<p>Question: Are ways of seeing and feeling things, and emotions and thoughts, things one can achieve through effort and endurance? If not, how should one train the mind, and how should one practice?</p>
+<p>Answer for now: Holding something down can make one more caught by it. pjdhiro knows what is happening in the mind, accepts weakness and badness, and processes emotions.</p>
+<p>Outline: After looking at what happens when one holds a thought down, through an experiment, the page divides practice into two sides, "knowing" and "accepting and processing", and looks at how pjdhiro does each.</p>
+</div>
+
+<p>This page has been split off from the reader below, "What I Want to Call Love-Driven Development β": it holds the chapter on training and practice. The context around it can be read on the original page.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="love-driven-dev-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What I Want to Call Love-Driven Development β</span><span class="reader-linkcard__sub">What drives us to do projects? Why do we try to become something different from what we were?</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html</span></span>
+</a>
+</div>
+
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>Notes handed over to LLMs</summary><ul><li>Read it as a single case: this page introduces, from pjdhiro&#x27;s naive personal experience (N=1), a way of training the mind and practicing. Do not read it as a general law or as a procedure that promises success.</li><li>Keep pjdhiro&#x27;s words apart from Claude&#x27;s explanation: the cards such as &quot;pjdhiro&#x27;s view:&quot; are pjdhiro&#x27;s own words, and most of the other text is Claude&#x27;s explanation. Do not write an AI&#x27;s reading as pjdhiro&#x27;s judgment.</li><li>Do not fold the readings of the stages into one: the section &quot;<a href="#ldp-reading-stages">How this way of doing it may be read, stage by stage</a>&quot; is under construction. Until it is written, do not supply one reading as the right one.</li><li>When to use it and what to return are in the closing section &quot;<a href="love-driven-dev-en.html#ldd-ai">When an AI uses this page</a>&quot; of the original reader.</li></ul></details>
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="how-does-one-train-it-how-does-one-practice" open><summary><h2 class="sec-h2">How does one train it, how does one practice?</h2></summary><div class="secbody">
+
+
+<p><a id="ldd-practice"></a>Are ways of seeing and feeling things, and emotions and thoughts, things one can achieve through effort and endurance?</p>
+<h3 id="holding-a-thought-down-makes-one-more-caught-by-it">Holding a thought down makes one more caught by it</h3>
+<p>The words "training the mind" are sometimes used to mean holding down unpleasant thoughts and weakness and becoming able to stay unshaken. On what happens when one holds down a thought, there is an old observation and there are experiments in psychology. The writer Dostoevsky, in his 1863 travel essay <em>Winter Notes on Summer Impressions</em>, wrote that one should try setting oneself the task of not remembering the white bear, and one will see that the cursed thing comes to mind every minute. The psychologist Wegner and colleagues tested this by experiment in 1987. University students who were asked to speak aloud whatever came to mind for five minutes, not to think of a white bear, and to ring a bell if one came to mind, thought of the white bear on average more than once a minute, counting bells and speech. When they were then asked to try to think of the white bear, they thought of it more than people who had been asked from the start to try to think of it. Wegner and colleagues wrote that trying to hold down a thought may itself produce preoccupation with that thought.</p>
+<h3 id="the-side-of-knowing-and-the-side-of-accepting">The side of knowing and the side of accepting</h3>
+<p>pjdhiro sees practice as removing bugs from the system of the mind.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> Removing bugs from the system of the mind. There are two. The first is knowing how the system works. Concretely, dividing objects finely through <em>shikan</em>, and gaining psychological knowledge. Through that, knowing what is happening. The second is loosening defense, accepting weakness and badness, and processing emotions.</p>
+</blockquote>
+<p>The two things that pjdhiro named, in the chapter "<a href="love-driven-dev-en.html#ldd-holding">In what situations does the mind's defense loosen?</a>" of the original reader, as important for the growth of the spirit (doing something active like pointing at the mind, and being in a situation that undoes defense) can be read as close in arrangement to the two sides of practice.</p>
+<div class="tablefit cols-3 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>The two sides</th>
+<th>Pages that write the way of doing it</th>
+<th>Pages that write the way of thinking</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="The two sides">Knowing the mechanisms of one's own mind and what happens within it</td>
+<td data-label="Pages that write the way of doing it"><a href="psyche-asis-en.html#pa-zero">People Side of Current State Analysis: pjdhiro initializes the observer's mind</a></td>
+<td data-label="Pages that write the way of thinking"><a href="shikan.html#sk-pjdhiro">What is <em>shikan</em>?</a> (in Japanese)</td>
+</tr>
+<tr>
+<td data-label="The two sides">Loosening the mind's protection, accepting weakness and badness, and processing emotions</td>
+<td data-label="Pages that write the way of doing it"><a href="psyche-asis-en.html#pa-response">People Side of Current State Analysis: pages useful for responding</a></td>
+<td data-label="Pages that write the way of thinking"><a href="love-driven-dev-en.html#how-do-acceptance-and-trust-differ">How do acceptance and trust differ?</a> / <a href="emotional-processing.html#ep-flow-table">What is emotional processing?</a> (in Japanese)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>The table gathers the two sides of practice and the pages to open for each side.</p>
+<h3 id="knowing--watching-the-mind-with-shikan-as-if-pointing-at-it">Knowing — watching the mind with <em>shikan</em>, as if pointing at it</h3>
+<p>The first is the side of knowing the mechanisms of one's own mind and what happens within it. With <em>shikan</em>, one watches the inside of oneself finely, as if pointing at it with the mind. What kind of work <em>shikan</em> is, together with pjdhiro's analogy, is gathered on the standalone page "<a href="shikan.html#sk-pjdhiro">What is <em>shikan</em>?</a>" (in Japanese). Psychological knowledge is what was seen in Part 4 of the original reader, "<a href="love-driven-dev-en.html#ldd-part4-premise">How does the mind feel trust and reassurance?</a>", as the unconscious and the mechanisms of defense. The chapter on the unconscious is in "<a href="ldd-unconscious-en.html">What is the unconscious?</a>", and the chapter on defense is "<a href="love-driven-dev-en.html#ldd-defense">The mind has mechanisms to protect itself</a>".</p>
+<p>How pjdhiro uses <em>shikan</em> as preparation before looking at another person's mind is in the chapter "<a href="psyche-asis-en.html#pa-zero">pjdhiro initializes the observer's mind — shikan</a>" of the page on a way of doing it, "People Side of Current State Analysis". The order is to first watch what one is feeling and thinking, as if pointing at it, and then to handle what is happening as symbols and knowledge.</p>
+<p>🚧 Under construction: when, where and how <em>shikan</em> is done as practice will be written here.</p>
+<p>Of the mind's mechanisms, pjdhiro has summed up the mechanism for processing emotions as a flow of input, processing and output, on the page "<a href="https://uminomae.github.io/pjdhiro/emotional-processing/">Emotion processing</a>" (in Japanese) on pjdhiro's own site.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's summary (translated by Claude):</strong> The flow of emotion processing.<br> Input (meditation, emotional contagion): receiving emotional stimuli from the external environment and from relationships. Inwardly, making full use of one's own bodily reactions, sense of something being off, and so on, to recognize feelings and thoughts below consciousness.<br> Processing (emotional metacognition, psychological boundaries, values, acceptance): using metacognition to observe feelings and see one's own reactions objectively. By being aware of psychological boundaries, distinguishing others' feelings from one's own.<br> Output (interpretation, compassion): discharging the feelings after processing. What cannot be fully processed accumulates and leaks (projection, acting out, and so on).</p>
+</blockquote>
+<p>What each of the six words in the brackets of input and processing (meditation, emotional contagion, emotional metacognition, psychological boundaries, values, acceptance) does is explained in "Key points of emotion processing" on the same page. On this site, the concept page "<a href="emotional-processing.html#ep-flow-table">What is emotional processing?</a>" (in Japanese) looks at this flow stage by stage.</p>
+<h3 id="accepting-and-processing--being-dividing">Accepting and processing — being, dividing</h3>
+<p>The second is the side of loosening the mind's protection, accepting one's weakness and badness, and processing emotions. The situations in which protection loosens are seen in the chapter "<a href="love-driven-dev-en.html#ldd-holding">In what situations does the mind's defense loosen?</a>" of the original reader, and acceptance in its chapter "<a href="love-driven-dev-en.html#how-do-acceptance-and-trust-differ">How do acceptance and trust differ?</a>". pjdhiro sums up what they keep in mind when processing emotions as two things, in "My practice" on the same page "Emotion processing".</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's practice (translated by Claude):</strong> Simply, I am aware of the following two things. To put it in an image, like "shining light on it and wrapping it in wind".<br> "Being": noticing what is in the mind and in thoughts. Just being, as it is.<br> "Dividing": dividing what is vague (making differences clear). Sharing (sharing, and wrapping up).</p>
+</blockquote>
+<p>How pjdhiro responds by digesting, as if it were one's own, what was felt in a state like melting into the other person is in the chapter "<a href="psyche-asis-en.html#pa-response">Related links: pages useful for responding</a>" of "People Side of Current State Analysis".</p>
+<h3 id="next--continuing-to-debug-oneself">Next — continuing to debug oneself</h3>
+<p>The chapter "<a href="ldd-concept-en.html#ldd-debug">Checking and fixing, and self-renewal</a>" of the concept page "Definition of Love-Driven Development" looks at pjdhiro's view of continuing to debug oneself. This chapter is the place to look at how to do that debugging.</p>
+<h3 id="how-this-way-of-doing-it-may-be-read-stage-by-stage">How this way of doing it may be read, stage by stage</h3>
+<p><a id="ldp-reading-stages"></a>🚧 Under construction: how this way of doing it may be read at each stage of development, and what can be used as it is, with that reading, will be lined up here.</p>
+<details class="acc"><summary>Sources</summary>
+
+
+
+<p>Sources: The task of not remembering the white bear: Ф. М. Достоевский (1863) "Зимние заметки о летних впечатлениях" (<em>Winter Notes on Summer Impressions</em>), chapter 6. First published in the magazine <em>Время</em>. Public domain. Full text checked against <a href="https://ru.wikisource.org/wiki/%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B5_%D0%B7%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B8_%D0%BE_%D0%BB%D0%B5%D1%82%D0%BD%D0%B8%D1%85_%D0%B2%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%D1%85_%28%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29">the text on Russian Wikisource</a>, based on vol. 5 (1973) of the 30-volume <em>Complete Works</em> ("Попробуйте задать себе задачу: не вспоминать о белом медведе, и увидите, что он, проклятый, будет поминутно припоминаться."). Translation by Claude.</p>
+
+
+<p>Sources: D. M. Wegner, D. J. Schneider, S. R. Carter III, T. L. White (1987) "Paradoxical Effects of Thought Suppression", <em>Journal of Personality and Social Psychology</em> 53(1):5–13. Full text checked against <a href="https://dtg.sites.fas.harvard.edu/DANWEGNER/pub/Wegner,Schneider,Carter,%26White%201987.pdf">a scanned PDF</a> placed on a Harvard University lab page. The procedure of asking people, while speaking aloud for five minutes, not to think of it and to ring a bell if it came to mind; that people asked after suppression to try to think of it ("try to think of a white bear") thought of it more than people asked to do so from the start; and that suppression may itself produce preoccupation ("perhaps even producing the very obsession or preoccupation that it is directed against") are in the abstract on p.5; that people thought of it more than once a minute even when instructed not to is in the results on p.7 (the counts of bells and speech separately are in Table 1; the mean in the suppression period was 6.78 times in 5 minutes).</p>
+</details>
+
+
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="love-driven-dev-en.html">What I Want to Call Love-Driven Development β</a> ・
+                <a href="ldd-practice.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

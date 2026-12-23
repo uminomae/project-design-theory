@@ -873,7 +873,7 @@ export const TRANSLATIONS = {
     "shelfItem.lddLove": "<a href=\"./reader/ldd-love-en.html\" hreflang=\"en\">Love-Driven Development: What I Want to Call Love (🚧 under construction)</a>",
     "shelfItem.lddDevelopment": "<a href=\"./reader/ldd-development-en.html\" hreflang=\"en\">Love-Driven Development: How It Sees Development (🚧 under construction)</a>",
     "shelfItem.lddInput": "<a href=\"./reader/ldd-input-en.html\" hreflang=\"en\">Love-Driven Development: Arranging the Input (🚧 under construction)</a>",
-    "shelfItem.lddPractice": "<a href=\"./reader/ldd-practice.html\">Love-Driven Development: Training and Practice (in Japanese)</a>",
+    "shelfItem.lddPractice": "<a href=\"./reader/ldd-practice-en.html\" hreflang=\"en\">Love-Driven Development: Training and Practice (🚧 under construction)</a>",
     "shelfItem.lddViewpoints": "<a href=\"./reader/ldd-viewpoints-en.html\" hreflang=\"en\">Love-Driven Development: Seen from five viewpoints</a>",
     "shelfItem.lddCreation": "<a href=\"./reader/ldd-creation-en.html\" hreflang=\"en\">Love-Driven Development: What shape does creation take?</a>",
     "shelfItem.lddPhysics": "<a href=\"./reader/ldd-physics-en.html\" hreflang=\"en\">Love-Driven Development: How far does it resemble physics in structure?</a>",

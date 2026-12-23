@@ -2190,7 +2190,16 @@
      "text": "物事の見方や感じ方、感情や思考は、努力や我慢で達成できるものなのでしょうか。押さえ込むと、かえってとらわれることがあります。止観で心を指さすように観て、起きていることを知る。守りをゆるめ、弱さや悪さを受け容れて、感情を処理する。pjdhiro の修行の仕方を、二つの側に分けて紹介します。「Love駆動開発と呼びたいもの β」から、鍛え方と修行の仕方の章を分けたページ（工事中）。"
     }
    ],
-   "from": "description"
+   "from": "description",
+   "en": {
+    "title": "Love-Driven Development: Training and Practice",
+    "overview": [
+     {
+      "text": "Are ways of seeing and feeling things, and emotions and thoughts, things one can achieve through effort and endurance? Holding something down can make one more caught by it. Watching the mind with shikan as if pointing at it, one knows what is happening; loosening protection and accepting weakness and badness, one pro…"
+     }
+    ],
+    "from": "description"
+   }
   },
   "reader/ldd-unconscious.html": {
    "title": "Love駆動開発：無意識とは",
@@ -2206,7 +2215,7 @@
     "title": "Love-Driven Development: What is the unconscious?",
     "overview": [
      {
-      "text": "Is the human mind made the way its owner thinks? Starting from Dr Jekyll and Mr Hyde, it looks at pjdhiro's view that the human mind is not made the way one thinks, and at the words of psychology about the unconscious. A chapter of Part 4 of \"What I Want to Call Love-Driven Development β\", moved to its own page."
+      "text": "Is the human mind made the way its owner thinks? pjdhiro's view, the words of psychology about the unconscious, and where the feelings of trust and love come from (transference, object relations, archetypes). Two chapters of Part 4 of \"What I Want to Call Love-Driven Development β\", moved to their own page."
      }
     ],
     "from": "description"
@@ -3276,7 +3285,7 @@
     },
     {
      "label": "今の答え",
-     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 266 枚のうち 264 枚）。そのページだけの部品を持つのは 30 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
+     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 267 枚のうち 265 枚）。そのページだけの部品を持つのは 30 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
     }
    ]
   },
@@ -3370,7 +3379,7 @@
     },
     {
      "label": "今の答え",
-     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 266 枚のうち 262 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、概念ページの図に使う «区別» と記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
+     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 267 枚のうち 263 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、概念ページの図に使う «区別» と記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
     }
    ]
   },
