@@ -20,6 +20,7 @@
 <li><b><a href="#cd-why">人は、先へ進みたいから負債を負い、負ったから恐れる</a></b>：欲と恐れは同じ負債の両面だ、と pjdhiro は見ています。</li>
 <li><b><a href="#cd-ai-evidence">AI がどちらに働くかは、使い方と道具の作りで分かれる</a></b>：作業を AI に任せると、あとで AI なしで試したときに理解が下がる、という研究がいくつも出ています。</li>
 <li><b><a href="#cd-settle">清算は、常識を壊すほどのことかもしれない</a></b>：神は死んだ、のようなことが起きるかもしれないほど、と pjdhiro は見ています。</li>
+<li><b><a href="#cd-coping">差が見つかっても、人が動くまで変わらなかった</a></b>：AI で差は見つかりやすくなるかもしれません。ただ、過去の例では、人が動いてやり方や決まりを変えるまで、そのまま続いていました。</li>
 </ul>
 </div>
 <!--UML:class 理解負債の清算-->
@@ -259,29 +260,51 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 表が示すのは、似た差を嘆いた文が、時代ごとに書かれてきたことまでです。次のことは分かりません。
 
 - 差が実際にどれほど積もり、後の世代に何が残ったか
-- 嘆きのうち、どれが当たり、どれが外れたか（確かめた例は、次の一つだけ。🚧 工事中）
+- 嘆きのうち、どれが当たり、どれが外れたか（次の節で、六つを後の研究と並べる）
 - 言葉が生まれた時代（当時の人の文が残りえないので、表に入れていない）
 
 
-### <span class="toc-sec"></span>嘆いたとおりとは限らない例もある
+### <span class="toc-sec"></span>嘆きは、どこまで当たっていたのか
 
-<a id="cd-lament-check"></a>カーは、ネットが、集中し、じっくり考える力を削っているようだ、と自分のこととして書きました。集中の試験の点を、1990 年から 2021 年まで、32 か国の 21,291 人分で比べた研究では、大人の点は下がらず、ほどほどに上がっていました。子どもの点には、はっきりした変化がありませんでした（アンジェイェフスキほか 2024）。
+<a id="cd-lament-check"></a>嘆きのうち六つに、関わりのある後の研究を並べます。どの研究を並べるかは、このページが選びました。
 
-<details><summary>注 — この研究から、言えないこと</summary>
+<div class="tablefit ks-stack">
 
-- 測ったのは、似た印を見分けて消していく 8〜10 分ほどの試験（d2）で、本や長い記事に浸る力ではない。カーの嘆きが外れた、とまでは言えない
+| 嘆き | 後の研究で分かったこと | その研究からは、言えないこと |
+|---|---|---|
+| 文字は、学ぶ人に忘れることをもたらす（プラトン） | 札合わせの前に札を書き留め、その紙を不意に取り上げられた人は、書き留めずに覚えた人より、札の場所を覚えていなかった。札の絵柄は、同じくらい覚えていた（エスクリットとマー 2014） | 一回の遊びでの記憶の話で、文字を使う社会の記憶や知恵のことではない |
+| 文明のせいで、神経質が急に増えた（ビアード） | ビアードが広めた神経衰弱という診断は、ロンドンのある病院で、1890 年代の終わりから 1930 年まで退院した人の 6〜11% を占め、そのあとほとんど消えた。病が無くなったのでなく、心の病の診断に分け直された、と著者は結論する（テイラー 2001） | 一つの病院の記録。文明が原因だったかは、確かめていない |
+| 株の値付けの中の、本当の知識が減った（ケインズ） | 1962〜2016 年のアメリカで、株の値段から先の利益を読み取れる度合いは、大きな会社の組（S&P 500）では上がり、上場する会社の全体では下がった（ファルブーディほか 2019） | ケインズが書いた 1936 年より前と比べたものではない。測ったのは値段で、株を持つ人の知識ではない |
+| 研究の記録が、使う力を越えて増えた（ブッシュ） | 論文が多く出る分野ほど、引用が、すでによく引かれている論文に集まり、新しい論文がよく引かれるようになることは少ない（チューとエヴァンズ 2021） | 測ったのは引用のされ方で、調べる人の理解ではない |
+| 情報の豊かさは、注意の貧しさを生む（サイモン） | 一つの話題に多くの人の注意が集まる期間は、短くなっていた。Twitter で上位 50 に入った話題の印（ハッシュタグ）は、2013 年には平均 17.5 時間、2016 年には 11.9 時間とどまった。論文の引用と Wikipedia では、この変化はほとんど見られなかった（ロレンツ＝シュプレーンほか 2019） | 測ったのは大勢の注意の移り方で、一人の集中する力ではない |
+| ネットは、集中し、じっくり考える力を削っているようだ（カー） | 集中の試験の点は、1990 年から 2021 年まで、32 か国の 21,291 人分で比べると、大人では下がらず、ほどほどに上がっていた。子どもでは、はっきりした変化が無かった（アンジェイェフスキほか 2024）。一方、同じような文章を紙と画面で読み比べた研究を集めると、紙のほうがよく理解できていた（デルガドほか 2018） | どちらも、本や長い記事に浸る力が、ネットのせいで減ったかは測っていない |
+
+</div>
+
+表から読めるのは、嘆きは丸ごと当たったのでも、丸ごと外れたのでもなさそうだ、ということです。次の三つは、このページの読みです。
+
+- **嘆きに近いことが、測れる形で見えた例がある。** 書き留めた札の場所、論文の引用、話題に注意が集まる期間
+- **一つの嘆きの中でも、分かれる。** 株の値付けは、大きな会社と全体で逆に動いた。ネットの嘆きは、集中の試験では見えず、画面での読み取りでは見えた
+- **名前が替わって、見えにくくなった例がある。** 神経衰弱は、別の診断の名に分かれた
+
+印刷と機械の嘆きは、並べられる研究をまだ見つけていません。「頭と心まで機械のようになった」のように、何を測れば確かめたことになるのかが、決めにくい嘆きもあります。
+
+<details><summary>注 — 集中の試験と、読み比べの研究について</summary>
+
+- 集中の試験は、似た印を見分けて消していく 8〜10 分ほどのもの（d2）。カーの嘆きが外れた、とまでは言えない
 - ドイツ語圏だけで見ると、大人の点の伸びは、統計でははっきりしなかった
 - 子どもでは、誤りの数が増えていた。著者は、急いで答える受け方が増えたのかもしれない、と読んでいる
+- 読み比べで紙がまさったのは、説明の文章を使った研究で、物語だけを使った研究では差が見えなかった。差の大きさは、小さめ（g = −0.21）
 
 </details>
 
 <details><summary>出典</summary>
 
-出典：Carlyle「Signs of the Times」*Edinburgh Review*, 1829（『Critical and Miscellaneous Essays』Vol. I〔Chapman & Hall の Shilling Edition〕の [Internet Archive の写し](https://archive.org/details/criticalmiscella0001carl)で本文を確認。機械の時代と暮らしが良くなったことは pp.100–101 の「It is the Age of Machinery, in every outward and inward sense of that word」「the living artisan is driven from his workshop, to make room for a speedier, inanimate one」、内の働きも機械では同じ頁の「Not the external and physical alone is now managed by machinery, but the internal and spiritual also」、頭と心は p.103 の「Men are grown mechanical in head and in heart, as well as in hand」）／Beard『American Nervousness: Its Causes and Consequences』Putnam, 1881（[Internet Archive の写し](https://archive.org/details/cu31924031269248)〔コーネル大学図書館〕で本文を確認。五つの特徴は序文 p.vi の「The chief and primary cause of this development and very rapid increase of nervousness is modern civilization, which is distinguished from the ancient by these five characteristics: steam-power, the periodical press, the telegraph, the sciences, and the mental activity of women」、卸の値下げが知られる速さは p.105 の「every cut in prices in wholesale lines in the smallest of any of the Western cities, becomes known in less than an hour all over the Union」、求めと耐える力の差は p.138 の「The capacity of the nervous system for sustained work and worry has not increased in proportion to the demands for work and worry that are made upon it」「under the press and stimulus of the telegraph and railway, the methods and incitements of brain-work have multiplied far in excess of average cerebral development」）／Erasmus『Adagiorum chiliades quatuor cum sesquicenturia』（Oliva Roberti Stephani, 1558。ナポリ国立図書館の本を走査した [Internet Archive の写し](https://archive.org/details/bub_gb_q9o5RQWC6M8C)で本文を確認）の「Festina lente」（ゆっくり急げ。Chil. II, Cent. I, 1）の項。「Iam typographorum innumerabilis turba contundit omnia, praesertim apud Germanos」「Vbi terrarum non volitant nouorum libellorum examina? quorum si singuli adferrent aliquid scitu dignum, tamen ipsa turba studiis vehementer officeret」「horum turba facit vt frugiferis etiam libellis suus pereat fructus」。horum が指すのは、直前に並ぶ「ineptis, indoctis, maledicis, famosis, rabiosis, impiis ac seditiosis」の小冊子。この段が何年の版で足されたかは確かめていない／Keynes『The General Theory of Employment, Interest and Money』（Macmillan, 1936。インドのデジタル図書館の [Internet Archive の写し](https://archive.org/details/in.ernet.dli.2015.50092)で本文を確認）の第 12 章。所有と経営の分かれは p.150 の「With the separation between ownership and management which prevails to-day and with the development of organised investment markets」、知識が減ったことは p.153 の「the element of real knowledge in the valuation of investments by those who own them or contemplate purchasing them has seriously declined」／Bush「As We May Think」*The Atlantic Monthly*, 1945 年 7 月号（The Atlantic の許しを得て載せた、と頭に書かれた写しを、W3C が [自分のサイト](https://www.w3.org/History/1945/vbush/vbush.txt) に置いたもので本文を確認。頁は無い）の第 1 節。「There is a growing mountain of research」「The investigator is staggered by the findings and conclusions of thousands of other workers - conclusions which he cannot find time to grasp」「publication has been extended far beyond our present ability to make real use of the record. The summation of human experience is being expanded at a prodigious rate」「the same as was used in the days of square-rigged ships」／Carr「Is Google Making Us Stupid? What the Internet is doing to our brains」*The Atlantic*, 2008 年 7・8 月号（出版社のページは今は購読の案内が出て途中から読めないので、[Wayback に残る出版社のページ（2012-08-17 の記録）](https://web.archive.org/web/20120817064752/http://www.theatlantic.com:80/magazine/archive/2008/07/is-google-making-us-stupid/306868/)で本文を確認。頁は無い）の、冒頭の HAL の段のあとの三段。「searching and surfing and sometimes adding to the great databases of the Internet」「The Web has been a godsend to me as a writer」「Research that once required days in the stacks or periodical rooms of libraries can now be done in minutes」「Now my concentration often starts to drift after two or three pages」「But that boon comes at a price」「what the Net seems to be doing is chipping away my capacity for concentration and contemplation」／Andrzejewski, Zeilinger & Pietschnig (2024)「[Is there a Flynn effect for attention? Cross-temporal meta-analytical evidence for better test performance (1990–2021)](https://doi.org/10.1016/j.paid.2023.112417)」*Personality and Individual Differences* 216, 112417（CC BY 4.0。ウィスコンシン大学の授業の頁に置かれた[出版社の版の写し](https://internet.psych.wisc.edu/wp-content/uploads/532-Master/532-UnitPages/Unit-09/Andrzejewski_PID_2024.pdf)で本文を確認。大人の伸びと子どもは要旨の「moderate generational test score gains in concentration performance in adults, but not children」、ドイツ語圏は p.7 の「The time trends for CP in adults found in the main analysis were not observed in the DACH region」、子どもの誤りは p.8 の「a moderate-to-large significant increase in overall errors」）／Gandhi『Indian Home Rule』Fifth Edition, Ganesh & Co., Madras, 1922（1909 年にグジャラート語で書かれた『ヒンド・スワラージ』の英訳。[Project Gutenberg の写し](https://www.gutenberg.org/ebooks/40461)で本文を確認。鉄道は Chapter IX「The Condition of India (Continued): Railways」の「It must be manifest to you that, but for the railways, the English could not have such a hold on India as they have.」、体の限りと途方に暮れることは Chapter X「The Condition of India (Continued): The Hindus and the Mahomedans」の「man is so made by nature as to require him to restrict his movements as far as his hands and feet will take him」「God set a limit to a man's locomotive ambition in the construction of his body.」「In thus attempting the impossible, man comes in contact with different natures, different religions and is utterly confounded.」）／マートンで、株主が足りない分まで払わないのは、有限責任を置く p.453 と、満期の取り分 Max[0, V − B] の p.454（書誌は「[負債の形を、技術・経営・心・理解に当てる](debt-shapes.html)」の出典）／ゴーマン 2025 の書誌と引いた文は、[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)の出典。日本語は Claude の訳
+出典：Carlyle「Signs of the Times」*Edinburgh Review*, 1829（『Critical and Miscellaneous Essays』Vol. I〔Chapman & Hall の Shilling Edition〕の [Internet Archive の写し](https://archive.org/details/criticalmiscella0001carl)で本文を確認。機械の時代と暮らしが良くなったことは pp.100–101 の「It is the Age of Machinery, in every outward and inward sense of that word」「the living artisan is driven from his workshop, to make room for a speedier, inanimate one」、内の働きも機械では同じ頁の「Not the external and physical alone is now managed by machinery, but the internal and spiritual also」、頭と心は p.103 の「Men are grown mechanical in head and in heart, as well as in hand」）／Beard『American Nervousness: Its Causes and Consequences』Putnam, 1881（[Internet Archive の写し](https://archive.org/details/cu31924031269248)〔コーネル大学図書館〕で本文を確認。五つの特徴は序文 p.vi の「The chief and primary cause of this development and very rapid increase of nervousness is modern civilization, which is distinguished from the ancient by these five characteristics: steam-power, the periodical press, the telegraph, the sciences, and the mental activity of women」、卸の値下げが知られる速さは p.105 の「every cut in prices in wholesale lines in the smallest of any of the Western cities, becomes known in less than an hour all over the Union」、求めと耐える力の差は p.138 の「The capacity of the nervous system for sustained work and worry has not increased in proportion to the demands for work and worry that are made upon it」「under the press and stimulus of the telegraph and railway, the methods and incitements of brain-work have multiplied far in excess of average cerebral development」）／Erasmus『Adagiorum chiliades quatuor cum sesquicenturia』（Oliva Roberti Stephani, 1558。ナポリ国立図書館の本を走査した [Internet Archive の写し](https://archive.org/details/bub_gb_q9o5RQWC6M8C)で本文を確認）の「Festina lente」（ゆっくり急げ。Chil. II, Cent. I, 1）の項。「Iam typographorum innumerabilis turba contundit omnia, praesertim apud Germanos」「Vbi terrarum non volitant nouorum libellorum examina? quorum si singuli adferrent aliquid scitu dignum, tamen ipsa turba studiis vehementer officeret」「horum turba facit vt frugiferis etiam libellis suus pereat fructus」。horum が指すのは、直前に並ぶ「ineptis, indoctis, maledicis, famosis, rabiosis, impiis ac seditiosis」の小冊子。この段が何年の版で足されたかは確かめていない／Keynes『The General Theory of Employment, Interest and Money』（Macmillan, 1936。インドのデジタル図書館の [Internet Archive の写し](https://archive.org/details/in.ernet.dli.2015.50092)で本文を確認）の第 12 章。所有と経営の分かれは p.150 の「With the separation between ownership and management which prevails to-day and with the development of organised investment markets」、知識が減ったことは p.153 の「the element of real knowledge in the valuation of investments by those who own them or contemplate purchasing them has seriously declined」／Bush「As We May Think」*The Atlantic Monthly*, 1945 年 7 月号（The Atlantic の許しを得て載せた、と頭に書かれた写しを、W3C が [自分のサイト](https://www.w3.org/History/1945/vbush/vbush.txt) に置いたもので本文を確認。頁は無い）の第 1 節。「There is a growing mountain of research」「The investigator is staggered by the findings and conclusions of thousands of other workers - conclusions which he cannot find time to grasp」「publication has been extended far beyond our present ability to make real use of the record. The summation of human experience is being expanded at a prodigious rate」「the same as was used in the days of square-rigged ships」／Carr「Is Google Making Us Stupid? What the Internet is doing to our brains」*The Atlantic*, 2008 年 7・8 月号（出版社のページは今は購読の案内が出て途中から読めないので、[Wayback に残る出版社のページ（2012-08-17 の記録）](https://web.archive.org/web/20120817064752/http://www.theatlantic.com:80/magazine/archive/2008/07/is-google-making-us-stupid/306868/)で本文を確認。頁は無い）の、冒頭の HAL の段のあとの三段。「searching and surfing and sometimes adding to the great databases of the Internet」「The Web has been a godsend to me as a writer」「Research that once required days in the stacks or periodical rooms of libraries can now be done in minutes」「Now my concentration often starts to drift after two or three pages」「But that boon comes at a price」「what the Net seems to be doing is chipping away my capacity for concentration and contemplation」／Andrzejewski, Zeilinger & Pietschnig (2024)「[Is there a Flynn effect for attention? Cross-temporal meta-analytical evidence for better test performance (1990–2021)](https://doi.org/10.1016/j.paid.2023.112417)」*Personality and Individual Differences* 216, 112417（CC BY 4.0。ウィスコンシン大学の授業の頁に置かれた[出版社の版の写し](https://internet.psych.wisc.edu/wp-content/uploads/532-Master/532-UnitPages/Unit-09/Andrzejewski_PID_2024.pdf)で本文を確認。大人の伸びと子どもは要旨の「moderate generational test score gains in concentration performance in adults, but not children」、ドイツ語圏は p.7 の「The time trends for CP in adults found in the main analysis were not observed in the DACH region」、子どもの誤りは p.8 の「a moderate-to-large significant increase in overall errors」）／Eskritt & Ma (2014)「[Intentional forgetting: Note-taking as a naturalistic example](https://doi.org/10.3758/s13421-013-0362-1)」*Memory & Cognition* 42(2), pp.237–246（著者の大学が置いた写しの [Wayback の記録](https://web.archive.org/web/20220709002417/https://www.msvu.ca/wp-content/uploads/2020/05/eskritt2020ma202014.pdf)で本文を確認。要旨の「the study group remembered significantly more location information than did the note-taking group」。学生 94 人の実験 1）／Taylor (2001)「[Death of neurasthenia and its psychological reincarnation](https://doi.org/10.1192/bjp.179.6.550)」*British Journal of Psychiatry* 179(6), pp.550–557（出版社のページで本文を確認。クイーンスクエア病院の年報。要旨の「Neurasthenia accounted for 6–11% of total discharges from the late 1890s to 1930, when it virtually disappeared」「Neurasthenia did not disappear, but was reclassified into psychological diagnoses」）／Farboodi, Matray, Veldkamp & Venkateswaran「Where Has All the Data Gone?」2019 年 10 月の稿（ペンシルベニア大学ウォートン校が置いた[写し](https://fnce.wharton.upenn.edu/wp-content/uploads/2019/10/VeldkampFMVV_DataGone_Oct2019.pdf)で本文を確認。「For small firms, and for the entire sample, price informativeness declines」。のちに *Review of Financial Studies* 35(7), 2022, pp.3101–3138 に載った。S&P 500 の組で上がったことは、先に Bai, Philippon & Savov の [2014 年 4 月の稿](https://www.stern.nyu.edu/sites/default/files/assets/documents/NYU-%20Philippon%20Savov.pdf)〔ニューヨーク大学が置いた写し〕が示した。この稿は、全体で下がったのは会社の顔ぶれが変わったためだろう、と読む）／Chu & Evans (2021)「[Slowed canonical progress in large fields of science](https://doi.org/10.1073/pnas.2021636118)」*PNAS* 118(41), e2021636118（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8522281/)で本文を確認。「citations flow disproportionately to already well-cited papers」「new papers are unlikely to ever become highly cited」）／Lorenz-Spreen, Mønsted, Hövel & Lehmann (2019)「[Accelerating dynamics of collective attention](https://doi.org/10.1038/s41467-019-09311-w)」*Nature Communications* 10, 1759（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6465266/)で本文を確認。「in 2013 a hashtag stayed within the top 50 for 17.5 hours on average, a number which gradually decreases to 11.9 hours in 2016」「For scientific citations and traffic on Wikipedia pages, there is negligible growth of relative gains and losses」）／Delgado, Vargas, Ackerman & Salmerón (2018)「[Don't throw away your printed books](https://doi.org/10.1016/j.edurev.2018.09.003)」*Educational Research Review* 25, pp.23–38（著者がバレンシア大学のサイトに置いた[著者稿](https://www.uv.es/lasalgon/papers/Delgado%202018%20dont%20throw%20away%20your%20printed%20books.pdf)で本文を確認。2000〜2017 年の 54 の研究）／Gandhi『Indian Home Rule』Fifth Edition, Ganesh & Co., Madras, 1922（1909 年にグジャラート語で書かれた『ヒンド・スワラージ』の英訳。[Project Gutenberg の写し](https://www.gutenberg.org/ebooks/40461)で本文を確認。鉄道は Chapter IX「The Condition of India (Continued): Railways」の「It must be manifest to you that, but for the railways, the English could not have such a hold on India as they have.」、体の限りと途方に暮れることは Chapter X「The Condition of India (Continued): The Hindus and the Mahomedans」の「man is so made by nature as to require him to restrict his movements as far as his hands and feet will take him」「God set a limit to a man's locomotive ambition in the construction of his body.」「In thus attempting the impossible, man comes in contact with different natures, different religions and is utterly confounded.」）／マートンで、株主が足りない分まで払わないのは、有限責任を置く p.453 と、満期の取り分 Max[0, V − B] の p.454（書誌は「[負債の形を、技術・経営・心・理解に当てる](debt-shapes.html)」の出典）／ゴーマン 2025 の書誌と引いた文は、[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)の出典。日本語は Claude の訳
 
 </details>
 
-<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>使うものが速く、多くなり、受け止める力が追いつかない差は、社会が変わるたびに書かれてきました。どれも、得と一緒に語られています。昔からあったのなら、今の対処の手がかりと、これからの見通しになります。</p>
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>使うものが速く、多くなり、受け止める力が追いつかない差は、社会が変わるたびに書かれてきました。どれも、得と一緒に語られています。後の研究と並べると、嘆きに近いことが見えた面と、見えなかった面とがありました。昔からあったのなら、今の対処の手がかりと、これからの見通しになります。</p>
 
 ## 理解されないまま受け継がれた技術や常識の差は、どう埋まったのか
 
@@ -1139,9 +1162,30 @@ pjdhiro は、AI が広がることで、数百年かけて積もった知識の
 AI は、古い記録を探し、いまの説明と照らし合わせる助けになります。一方で、AI が作ったもっともらしい誤りも、広まりやすくなります。
 <!--UML:attr AI の働き | 古い記録と今の説明を照らす助け-->
 
+<a id="cd-crosscheck"></a>次の例を並べて、どちらの向きもありうることを見ます。例の選び方は、このページのものです。
+
+- **照らし合わせて、誤りが分かった例。** コンスタンティヌスの寄進状は、8 世紀の半ばを過ぎたころに書かれたとされる文書で、15 世紀に、ロレンツォ・ヴァッラが偽りだと示した。ヴァッラは、言葉の使われ方が時代とともに変わることを手がかりにした（コールマン 1922）
+- **誤りを正す話が、誤りだった例。** ホウレンソウに鉄が多いと信じられたのは小数点の打ち間違いのせいだ、という話は、学術の文献でくり返し引かれてきた。引用を一つずつたどると、打ち間違いがあったという証拠は無かった（レクダル 2014）
+- **文献が、誤りを裏書きしている例。** 学び方の型（学習スタイル）に合わせて教えると成果が上がる、という考えは、くり返し試され、うまくいかないと示されてきた。それでも、医療の教育の論文 112 本の 91% は、学習スタイルが役に立つという前提で書かれていた（ニュートンほか 2021）
+
+初めの二つは、人が手間をかけて照らし合わせた例です。AI がその手間を小さくすれば、同じことをしやすくなるかもしれません。けれども、三つめのように、頼る文献の多くが誤りを裏書きしていれば、AI も、その誤りを引き継ぐのかもしれません。
+
+### <span class="toc-sec"></span>AI と話すと、思い込みは弱まるのか
+
+<a id="cd-ai-dialogue"></a>陰謀論を信じる 2,190 人を、信じる根拠について AI（GPT-4 Turbo）と話す人と、別の話題で AI と話す人に分けて比べた研究があります。根拠について話した人では、信じる度合いが約 20% 下がり、2 か月後も戻っていませんでした（コステロほか 2024）。
+
+- この AI は、陰謀論を信じないように説得せよ、と指示されていた。著者は、歯止めが無ければ、AI が疑わしい考えを信じ込ませることも十分にありうる、と書いている
+- 測ったのは、一人ひとりの信じる度合い。常識や制度が改まるかは、測っていない
+
+<details><summary>出典</summary>
+
+出典：Coleman 訳『The Treatise of Lorenzo Valla on the Donation of Constantine』Yale University Press, 1922 の訳者の序（[Project Gutenberg #70092](https://www.gutenberg.org/ebooks/70092)。本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/7/0/0/9/70092/70092-0.txt) の写しで確認。「written probably not long after the middle of the eighth century」「he used effectively the method of studying the usage of words in the variations of their meaning and application」。序は、クザーヌスが約 7 年先に同じ論点の一部を書いていた、とも述べる）／Rekdal「Academic urban legends」*Social Studies of Science* 44(4), 2014, pp.638–654（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4232290/)で本文を確認。「there is no evidence indicating that the decimal point error ever occurred」）／Newton ほか「The Learning Styles Neuromyth Is Still Thriving in Medical Education」*Frontiers in Human Neuroscience* 15, 2021, 708540（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8385406/)で本文を確認。「91% of 112 recent research papers published on Learning Styles are based upon the premise that Learning Styles are a useful approach to education」「This has been tested repeatedly and been shown not to work」）／Costello ほか「Durably reducing conspiracy beliefs through dialogues with AI」*Science* 385(6714), 2024, [eadq1814](https://doi.org/10.1126/science.adq1814)（ペンシルベニア大学ウォートン校が置いた[著者稿](https://marketing.wharton.upenn.edu/wp-content/uploads/2024/08/David-Rand-Paper_Durably-reducing-conspiracy-beliefs-through-dialogues-with-AI-Full-manuscript-RR-Science-Preprint-1.pdf)で本文を確認。「engaged 2,190 conspiracy believers in personalized evidence-based dialogues with GPT-4 Turbo. The intervention reduced conspiracy belief by ~20%. The effect remained 2 months later」「Absent appropriate guardrails, however, it is entirely possible that such models could also convince people to adopt epistemically suspect beliefs」）。日本語は Claude の訳
+
+</details>
+
 ### <span class="toc-sec"></span>清算は、どこまで進むのか
 
-このページの材料で示せるのは、AI が古い記録と今の説明を照らし合わせる助けになる、というところまでです。清算が、常識の土台まで進むかは、pjdhiro の見方として置いています。
+このページの材料で示せるのは、AI が古い記録と今の説明を照らし合わせる助けになることと、AI との対話で一人の思い込みが弱まった研究があることまでです。清算が、常識の土台まで進むかは、pjdhiro の見方として置いています。
 <!--UML:constraint 清算が常識の土台まで進むことを、このページの材料で示せたと読まない-->
 
 ### <span class="toc-sec"></span>常識を壊すほどのことも、起きるのか
@@ -1255,7 +1299,7 @@ pjdhiro は、その清算は、神は死んだ、のようなことが起きる
 
 </details>
 
-<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>清算には、返す・畳む・土台ごと替わる、の三つの形がありえます。このページの材料で言えるのは、AI が古い記録と今の説明を照らし合わせる助けになる所までです。常識の土台ごと替わるかもしれない、というのは pjdhiro の見方です。</p>
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>清算には、返す・畳む・土台ごと替わる、の三つの形がありえます。このページの材料で言えるのは、AI が古い記録と今の説明を照らし合わせる助けになり、AI との対話で一人の思い込みが弱まった研究もある、という所までです。AI が誤りを引き継ぐこともありえます。常識の土台ごと替わるかもしれない、というのは pjdhiro の見方です。</p>
 
 ## 今回も、同じことが起きるのか
 
@@ -1296,6 +1340,20 @@ pjdhiro は、その清算は、神は死んだ、のようなことが起きる
 - ハンセン病の強制隔離：厚生省で担当だった大谷藤郎が、廃止に大きな役割を果たした
 
 海軍の脚気のように、全部を理解する前に、比べて確かめて害を減らせた例もあります。何世代も前から積もった差も、見つける、比べて確かめる、決める立場の人がやり方や決まりを変える、という順で扱えるのかもしれません。この順は、このページの読みです。
+
+### 見つかった差を、認められるのか
+
+<a id="cd-admit"></a>差が見つかっても、それを認める人には、知られるおそれや恥が来るのかもしれません（[第八章](#cd-mind)）。陸軍の脚気では、食事が原因だと認めれば、軍の医務局の上の人たちは責めを負うことになった、と研究者は読んでいます（[第六章](#cd-know-not-enough)）。
+
+人が動くには、誤りを認めても、力や自尊、自分らしさを失わずに済む、と感じられることも要るのかもしれません。組織の研究者シャインは、それらを失うのではないかという不安を下げるものとして、心理的安全を書きました（1995 年）。このつなぎ方は、このページの読みです。
+
+参考：「[心理的安全性とは](psychological-safety.html)」の「[心理的安全の論は、不安と気まずさをどう書いてきたか](psychological-safety.html#心理的安全の論は不安と気まずさをどう書いてきたか)」
+
+<details><summary>出典</summary>
+
+出典：[Schein (1995)](https://hdl.handle.net/1721.1/2576) *Kurt Lewin's change theory in the field and in the classroom: Notes toward a model of managed learning*. MIT Sloan Working Paper 3821（学ぶ不安の中身と面目 p.4・心理的安全 pp.3–5）／[Schein (1995)](https://hdl.handle.net/1721.1/2581) *Organizational and managerial culture as a facilitator or inhibitor of organizational transformation*. MIT Sloan Working Paper 3831（心理的安全 pp.6–7）。どちらも本文で確認
+
+</details>
 
 ### これから、何が起きるのか
 
