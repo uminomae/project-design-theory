@@ -116,7 +116,7 @@
 
 <!--CP:how-made-->
 
-<div><p>名・作られた目的・部品は、OASIS の DITA 1.3（errata02・part3 all-inclusive）の仕様の、表の出典の欄に挙げた節の本文を開いて照らしました（2026-12-17）。型ごとの定義と型を足す決まりは、アダプタ「<a href="site-dita.html">DITA で見る</a>」から移し、2026-12-18 に各節の本文で照らし直しました。日本語は Claude の訳です。文責は Claude です。</p></div>
+<div><p>名・作られた目的・部品は、OASIS の DITA 1.3（errata02・part3 all-inclusive）の仕様の、表の出典の欄に挙げた節の本文を開いて照らしました（2026-12-17）。型ごとの定義と型を足す決まりは、アダプタ「<a href="site-dita.html">このサイトを、DITA で読む</a>」から移し、2026-12-18 に各節の本文で照らし直しました。日本語は Claude の訳です。文責は Claude です。</p></div>
 
 ## 出典
 
