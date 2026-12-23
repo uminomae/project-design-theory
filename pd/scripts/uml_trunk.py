@@ -156,8 +156,8 @@ def check(t):
 
 # ---- 図 ----
 
-W, X0, X1, C0, C1 = 480, 62, 418, 72, 372
-LEFT, RIGHT = 34, 450
+W, X0, X1, C0, C1 = 520, 62, 458, 72, 412
+LEFT, RIGHT = 34, 490
 NAME = 36  # 区画の名の箱の幅（右の端に置く）
 
 
@@ -187,7 +187,8 @@ def draw(t):
     way_of = lambda e: route.get(str(e.get("番号")))
     lane_of = {i: p.get("中", i) for i, p in parts.items()}
     under = {lane_of[e["から"]] for e in t["線"] if way_of(e) == "下"}
-    named = [{e["から"], e["へ"]} for e in t["線"] if label(e) and way_of(e) != "下"]
+    named = [{e["から"], e["へ"]} for e in t["線"] if label(e) and not way_of(e)]
+    chain = [{e["から"], e["へ"]} for e in t["線"] if not way_of(e)]  # まっすぐ結ぶ線
     # 段を区画ごとに束ねる。見方の段は、かかる部品の区画に入る
     groups = []
     for row in t["置き方"]["段"]:
@@ -213,10 +214,10 @@ def draw(t):
             gap = 100 if any(n <= set(row) for n in named) else 20  # 横の線に番号や名があれば、あいだを空ける
             w = (C1 - C0 - gap * (len(row) - 1)) / len(row)
             for k, i in enumerate(row):
-                box[i] = (C0 + k * (w + gap), y, w, h)
+                box[i] = (C0 + k * (w + gap), y, t["置き方"].get("幅", {}).get(i, w), h)
             y += h + 16
-            if any(len(n & set(row)) == 1 and n <= set(row) | set(below) for n in named for below in rows[rows.index(row) + 1:][:1]):
-                y += 40  # 次の段とのあいだに、番号や名のある線が通る
+            if any(len(n & set(row)) == 1 and n <= set(row) | set(below) for n in chain for below in rows[rows.index(row) + 1:][:1]):
+                y += 14  # 次の段へ矢印が通る
         if lane in under:
             y += 48
         if extra:
@@ -307,7 +308,7 @@ def draw(t):
             above = a[1] < b[1]  # 注釈が、相手の上の段にある
             ay, by = (a[1] + a[3], b[1]) if above else (a[1], b[1] + b[3])
             if ax != bx:  # 隣の列：角と角を斜めに結ぶ
-                ay, bx = ay + (-10 if above else 10), b[0] + b[2] - (10 if ax > bx else -10)
+                ay, bx = ay + (0 if above else 10), b[0] + b[2] - (10 if ax > bx else -10)
             o.append(anchor_line(f"M{ax:g} {ay:g}L{bx:g} {by:g}", v["固さ"]))
 
     mid = lambda b: (b[0] + b[2] / 2, b[1] + b[3] / 2)
@@ -322,6 +323,15 @@ def draw(t):
             d = f"M{edge(a):g} {y0:g}H{x}V{y1:g}H{edge(b):g}"
             up = band[min(la, lb, key=lambda i: band[i][1])]  # 上の区画のすぐ下のすき間に語を置く
             o.append(two(x + 8 if way == "左" else x - 8, up[1] + up[3] + 36, e, "start" if way == "左" else "end"))
+        elif way in ("内", "内の外"):  # 区画の中で、部品の右を回って上へ戻る
+            out = way == "内の外"
+            x = C1 - 8 if out else a[0] + a[2] + 20
+            y0, y1 = a[1] + a[3] * (.75 if out else .3), mid(b)[1]
+            d = f"M{a[0] + a[2]:g} {y0:g}H{x:g}V{y1:g}H{b[0] + b[2]:g}"
+            head, _, tail = label(e).partition("・")  # 狭いので、・で二行に分ける
+            rows = [(edge_tag(e), 13), (head, 16)] + ([("・" + tail, 16)] if tail else [])
+            top = (y0 + y1) / 2 - 9 * len(rows) + 14
+            o += [text(x + (-8 if out else 8), top + 18 * k, s, size, "end" if out else "start", firm=f) for k, (s, size) in enumerate(rows)]
         elif way == "下":
             low = max(a[1] + a[3], b[1] + b[3])
             d = f"M{mid(a)[0]:g} {a[1] + a[3]:g}V{low + 18:g}H{mid(b)[0]:g}V{b[1] + b[3]:g}"
