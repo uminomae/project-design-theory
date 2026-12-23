@@ -31,7 +31,7 @@
 
 <!--OPEN-->
 
-<!--UML:interface 段階での受け取られ方-->
+<!--UML:tests 段階での受け取られ方 | 受け取られ方は推測で、人の段階を決めるためのものではない-->
 
 <!--FIGURE:mind-state-words-uml-->
 

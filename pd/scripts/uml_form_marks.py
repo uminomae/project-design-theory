@@ -63,15 +63,15 @@ def html_table(text):
 SITE_COLS = ("このサイトで", "元の型", "魔導書での名前", "ゲームワールドモデルでの名前")
 
 
-# 項目のアダプタ（2026-12-18）：アダプタを md のページでなく JSON の一項目に持ち、目次のページが畳んで並べるもの。
-# 印の後にその目次の入れ物があれば、約束を満たすもの（Realization）を JSON の項目から読む。表をページに足さない。
+# 項目のテストコード（2026-12-24。12-18 からはアダプタ）：md のページでなく JSON の一項目に持ち、目次のページが畳んで並べるもの。
+# 印の後にその目次の入れ物があれば、確かめる場合を JSON の項目から読む。表をページに足さない。
 def _msw_items():
     import json
     from pathlib import Path
     p = Path(__file__).resolve().parent.parent / "knowledge/research/mind-state-words/mind-state-words.json"
-    ws = [w for w in json.loads(p.read_text(encoding="utf-8"))["words"] if w["lang"] == "ja" and w.get("kind") == "adapter"]
-    return {"ops": ["根拠にした原典の記述", "受け取られ方（推測）"],
-            "realizations": [re.sub(r"（[^（）]*）」$", "」", w["title"].removesuffix("の受け取られ方")) for w in ws]}
+    ws = [w for w in json.loads(p.read_text(encoding="utf-8"))["words"] if w["lang"] == "ja" and w.get("kind") == "test"]
+    return {"conditions": ["根拠にした原典の記述", "受け取られ方（推測）"],
+            "cases": [re.sub(r"（[^（）]*）」$", "」", w["title"].removesuffix("の受け取られ方")) for w in ws]}
 
 
 JSON_ITEMS = {'id="msw-body"': _msw_items}
@@ -84,10 +84,6 @@ def unlink(cell):
 def interface(md):
     name = one(md, "interface")
     rest = after(md, "interface")
-    src = next((f for k, f in JSON_ITEMS.items() if k in rest), None)
-    if src:
-        it = src()
-        return {"name": name, "ops": it["ops"], "realizations": it["realizations"], "tables": [], "from_json": True}
     t = tables(rest)
     # 印のすぐ後が HTML の表なら、それを読む（設計の文書のページは HTML の表で書いてある）
     hm = re.search(r"<table>(.*?)</table>", rest, re.S)
@@ -195,6 +191,9 @@ def tests(md):
     rest = re.split(r"<!--UML:until .+?-->", after(md, kind), maxsplit=1)[0]  # 確かめる場合を読む終わり（2026-12-24）
     name, _, said = (x.strip() for x in raw.partition("|"))
     if said:
+        src = next((f for k, f in JSON_ITEMS.items() if k in rest), None)
+        if src:  # 項目の形（2026-12-24）：目次のページが畳んで並べる JSON の項目の一つずつが、確かめる場合
+            return {"name": name, "constraint": said, **src(), "from_json": False, "from_table": True, "from_words": True}
         # 章の形（2026-12-18）：制約は印に書いた一文（頭の文にあり、形からは読めない）。確かめる場合は印のあとの ### の見出し、
         # 使うときの条件は ### ごとの表の 1 列目に、どれにも出る行。道具のために、ページへ章や一覧の表を足さない
         src = next((f for k, f in SAID_CASES.items() if k in md), None)
@@ -387,7 +386,7 @@ def _draw_interface_tall(a, W, ix, iw, top, b):
               _box(x, y, rw, rh), _t(x + rw / 2, y + 35, r, 18)]
     b.append(f'<path d="M{c - 10},{top + 16} L{c},{top} L{c + 10},{top + 16} Z" fill="#ffffff" stroke="{MID}" stroke-width="1.5"/>')
     ry = y0 + (rows - 1) * step + rh
-    note = "左右の箱は、JSON の一項目ずつのアダプタ（目次のページが畳んで並べる）" if a.get("from_json") else "左右の箱は、それぞれの見方の章"
+    note = "左右の箱は、それぞれの見方の章"
     b.append(_t(W / 2, ry + 44, "点線と白い三角：約束を満たす（Realization）。" + note, 15, fill=MUTE))
     return _svg(W, ry + 64, b)
 
@@ -425,7 +424,7 @@ def draw_tests(t):
         b.append(link(f"M{x0 + w0},146 H600 V78 H{x1}"))
         end = 126 + h
     y, rows = 154, []
-    note = "手法の一覧（正本の JSON）から" if t.get("from_json") else ("ページの ### の章から" if t.get("from_heads") else "ページの箇条の後の表から" if t.get("from_items")
+    note = "正本の JSON の項目から" if t.get("from_words") else "手法の一覧（正本の JSON）から" if t.get("from_json") else ("ページの ### の章から" if t.get("from_heads") else "ページの箇条の後の表から" if t.get("from_items")
                                                                  else "ページの番号の箇条から（長いものは切った）" if t.get("from_list")
                                                                  else "ページの章ごとの ### から" if t.get("from_groups")
                                                                  else "数や地図の正本から" if t.get("from_source") else "ページの表から")
@@ -588,12 +587,10 @@ def props(md, ktype=None):
     elif "<!--UML:interface " in md:
         a = interface(md)
         out = ["図の種類：UML のクラス図（«interface» と、それを満たす Realization）",
-               check_kind or ("ページの種類（ナレッジタイプ）：目次（項目の一つずつが、JSON に持つアダプタ）" if a.get("from_json")
-                              else "ページの種類（ナレッジタイプ）：アダプタ（interface の印）"),
+               check_kind or "ページの種類（ナレッジタイプ）：アダプタ（interface の印）",
                f"約束（«interface»）の名：「{a['name']}」", "操作：" + _q(a["ops"]),
                "約束を満たすもの：" + _q(a["realizations"])]
-        src = ("interface の印と、JSON の項目（種類がアダプタのもの）" if a.get("from_json")
-               else "interface の印のあとの ### の章と、章ごとの表に共通の行" if a.get("from_heads")
+        src = ("interface の印のあとの ### の章と、章ごとの表に共通の行" if a.get("from_heads")
                else "interface の印のすぐ後の形の約束の表（1 列目）と、説明書（help-doc）の名" if a.get("from_docs")
                else "interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し")
     elif "<!--UML:tests " in md or "<!--UML:results " in md:
@@ -603,7 +600,8 @@ def props(md, ktype=None):
                check_kind or ("ページの種類（ナレッジタイプ）：記録（results の印）" if ran else "ページの種類（ナレッジタイプ）：テストコード（tests の印）"),
                f"確かめ{'た' if ran else 'る'}約束：「{t['name']}」", f"{'読むとき' if ran else '使う前'}の制約：「{t['constraint']}」",
                f"{'見たもの' if ran else '使うときの条件'}：{len(t['conditions'])} 件", ("確かめた場合：" if ran else "確かめる場合：") + _q(t["cases"])]
-        src = ("tests の印の一文（制約）・数や地図の正本（場合）" if t.get("from_source")
+        src = ("tests の印の一文（制約）・正本の JSON の項目（場合。一つずつが、目次のページが畳んで並べるテストコード）" if t.get("from_words")
+               else "tests の印の一文（制約）・数や地図の正本（場合）" if t.get("from_source")
                else "tests の印の一文（制約）・章ごとの同じ形の表（1 列目が場合、2 列目からの見出しが条件。章の名で組に分ける）" if t.get("from_table") and t.get("groups")
                else "tests の印の一文（制約）・印のあとの表の 2 列目からの見出し（条件）・表の 1 列目（場合）" if t.get("from_table")
                else "tests の印の一文（制約）・印のあとの番号付きの箇条（場合）" if t.get("from_list")

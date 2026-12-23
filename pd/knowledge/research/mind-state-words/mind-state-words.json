@@ -10,16 +10,8 @@
     "tables は、推測の無い段階の表（不安とは・内発的動機とは・Love駆動開発〔日英〕・感情の言い表し方）と、やり方のページが段階ごとにどう読まれそうかの表（名の頭が method-。こちらの二つの列は推測）。正本 md の <!--STAGE-TABLE:名前--> に流し込む。セルは {items, text} か、文だけ。段階の番号（stages の no）と短い名（short）は、列に form: no を書いた表に出る。",
     "段階 × 面の升を埋めない。原典に記述の無い所は空きのまま。性格の恐れの種類（#235）は、まだ調べていないので入れない。",
     "まとめのページの並べ替え（2026-12-07）：日本語の言葉（summary が false でないもの）は yomi（ひらがなの読み）を持ち、五十音順に使う。言葉ごとの最終更新の日付は JSON に持たず、組んだ写し rendered/word-<id>.md の git の履歴から取る（未コミットの直しがあれば今日）。載っているページは、正本 md の <!--WORD-TABLE:id--> と、小窓で呼ぶ印 <!--WORD-PEEK:id-->・<!--WORD-PEEKS:id,id-->（Love駆動開発ほか）から拾う。概念ページは concept-pages.json の words から引く。",
-    "words の一項目ずつは、アダプタ（kind: adapter・2026-12-18）。一般の語（標準ライブラリ。たとえば「計画」）に、外の論の自我の発達段階（外部ライブラリ）を当てて、このサイト用に訳す。アダプタを md のページでなく JSON の項目に持ち、まとめのページ（目次）が畳んで並べる。図は pd/scripts/uml_form_marks.py が、正本 md の interface の印とこの項目から描く。"
+    "words の一項目ずつは、テストコード（kind: test・2026-12-24。それまではアダプタ）。同じ言葉を、自我の発達段階ごとに、伝えたいとおりに届くかを確かめる場合の並び。中身は推測で、確かめた結果ではない。項目は md のページでなく JSON に持ち、まとめのページ（目次）が畳んで並べる。図は pd/scripts/uml_form_marks.py が、正本 md の tests の印とこの項目から描く。"
   ],
-  "adapts": {
-    "_about": "words の種類がアダプタの項目ごとの、束ねる約束と、つなぐもの（2026-12-18）。約束とつなぐものの一つ目は全部の項目で同じ。項目ごとに、その page の概念ページ（無ければ term）を足す。ページの一覧 pd/pages.json が拾う",
-    "hub": "段階での受け取られ方",
-    "members": [
-      "reader/developmental-stages.html"
-    ],
-    "item_member": "page"
-  },
   "sources": {
     "cg2013": {
       "cite": "Cook-Greuter (2013)",
@@ -6751,7 +6743,7 @@
           "label": "構成への気づき（Construct-aware／Ego-aware）"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "susumekata",
@@ -6803,7 +6795,7 @@
           "reading": "susumekata-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "susumekata-minaoshi",
@@ -6854,7 +6846,7 @@
         }
       ],
       "basis_ref": "susumekata",
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "susumekata-project",
@@ -6905,7 +6897,7 @@
           "reading": "susumekata-project-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "susumekata-outcome",
@@ -6956,7 +6948,7 @@
           "reading": "susumekata-outcome-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "susumekata-pm",
@@ -7007,7 +6999,7 @@
           "reading": "susumekata-pm-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "susumekata-plan",
@@ -7058,7 +7050,7 @@
           "reading": "susumekata-plan-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "susumekata-design",
@@ -7109,7 +7101,7 @@
           "reading": "susumekata-design-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "comprehension-debt",
@@ -7157,7 +7149,7 @@
           "label": "構成への気づき（Construct-aware／Ego-aware）"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "comprehension-debt-gap",
@@ -7205,7 +7197,7 @@
           "label": "構成への気づき（Construct-aware／Ego-aware）"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "comprehension-debt-term",
@@ -7253,7 +7245,7 @@
           "label": "構成への気づき（Construct-aware／Ego-aware）"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "empathy",
@@ -7306,7 +7298,7 @@
           "reading": "empathy-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "psychological-safety",
@@ -7355,7 +7347,7 @@
           "label": "構成への気づき（Construct-aware／Ego-aware）"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "psychological-safety-policy",
@@ -7403,7 +7395,7 @@
           "label": "構成への気づき（Construct-aware／Ego-aware）"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "psychological-safety-en",
@@ -7450,7 +7442,7 @@
           "reading": "psychological-safety-en-construct-aware"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "psychological-safety-en-policy",
@@ -7496,7 +7488,7 @@
           "reading": "psychological-safety-en-policy-construct-aware"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "emotion",
@@ -7549,7 +7541,7 @@
           "reading": "emotion-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "ms-kugiri",
@@ -7596,7 +7588,7 @@
           "reading": "ms-kugiri-construct-aware"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "ms-keikaku",
@@ -7643,7 +7635,7 @@
           "reading": "ms-keikaku-construct-aware"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "ms-kimari",
@@ -7690,7 +7682,7 @@
           "reading": "ms-kimari-construct-aware"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "ms-kimekata",
@@ -7737,7 +7729,7 @@
           "reading": "ms-kimekata-construct-aware"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "ms-fuan",
@@ -7784,7 +7776,7 @@
           "reading": "ms-fuan-construct-aware"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "ms-furikaeri",
@@ -7831,7 +7823,7 @@
           "reading": "ms-furikaeri-construct-aware"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "falling",
@@ -7882,7 +7874,7 @@
           "reading": "falling-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "protected-holes",
@@ -7933,7 +7925,7 @@
           "reading": "protected-holes-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "trust",
@@ -7992,7 +7984,7 @@
           "reading": "trust-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "love",
@@ -8051,7 +8043,7 @@
           "reading": "love-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "knowledge-trust",
@@ -8099,7 +8091,7 @@
           "reading": "knowledge-trust-construct-aware"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "thinking",
@@ -8147,7 +8139,7 @@
           "reading": "thinking-construct-aware"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "ku",
@@ -8199,7 +8191,7 @@
           "reading": "ku-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "leadership",
@@ -8247,7 +8239,7 @@
           "label": "構成への気づき（Construct-aware／Ego-aware）"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "creation-framework",
@@ -8299,7 +8291,7 @@
           "reading": "creation-framework-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "interpersonal-skills",
@@ -8352,7 +8344,7 @@
           "reading": "interpersonal-skills-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "mind-body-between",
@@ -8405,7 +8397,7 @@
           "reading": "mind-body-between-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "consciousness",
@@ -8458,7 +8450,7 @@
           "reading": "consciousness-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "intrinsic-motivation",
@@ -8502,7 +8494,7 @@
           "reading": "intrinsic-motivation-strategist"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     }
   ]
 }

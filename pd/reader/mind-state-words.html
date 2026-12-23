@@ -39,7 +39,6 @@
     <meta name="pd-knowledge-type" content="map">
     <meta name="pd-dita-type" content="pdCatalog">
     <meta name="pd-dita-note" content="読む：「言葉ごとの受け取られ方」が、言葉ごとの畳みに段階ごとの根拠と推測を同じ欄の表で並べ、引くための一覧。目次（ナレッジタイプ）だが、中身が同じ欄の表なので map の系にしない。段階の特徴の定義の並びは stage-descriptions へ分けた">
-    <meta name="pd-adapts-items" content="pd/knowledge/research/mind-state-words/mind-state-words.json">
     <meta name="robots" content="noindex">
     <title>心の状態で言葉はどう誤解されるのか | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/mind-state-words.html">
@@ -54,7 +53,7 @@
     <meta name="twitter:title" content="心の状態で言葉はどう誤解されるのか">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-02">
-    <meta property="article:modified_time" content="2026-12-23">
+    <meta property="article:modified_time" content="2026-12-24">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -74,7 +73,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-02",
-          "dateModified": "2026-12-23",
+          "dateModified": "2026-12-24",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "言葉の誤解"}, {"@type": "Thing", "name": "心の状態"}, {"@type": "Thing", "name": "自我の発達段階"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -99,13 +98,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-23<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
                 最終レビュー：全体：ChatGPT（GPT-6.2 Astra）・2026-12-10・<a href="https://github.com/uminomae/project-design-theory/blob/88aeca2a8c71ae944f18a1226d2d08724aa1ab99/pd/knowledge/research/mind-state-words/READER-mind-state-words.md">ver. 1.016</a>／差分だけ：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/compare/88aeca2a8c71...13860dd2c62a">ver. 1.016→1.028 の変わった所</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/mind-state-words/READER-mind-state-words.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>心の状態で言葉はどう誤解されるのか <span class="reader-version" data-reader-version="1.054" title="版。直すたびに 0.001 上がります">ver. 1.054</span></h1>
+                <h1>心の状態で言葉はどう誤解されるのか <span class="reader-version" data-reader-version="1.055" title="版。直すたびに 0.001 上がります">ver. 1.055</span></h1>
                 <p class="reader-subtitle">発達の段階ごとの記述を根拠に、言葉の受け取られ方を並べた表</p>
             </header>
             <article class="reader-article prose-block">
@@ -139,12 +138,13 @@
 <details id="fig-mind-state-words-uml-props" data-peek hidden><summary>段階での受け取られ方の図のプロパティ</summary>
 
 <ul>
-<li>図の種類：UML のクラス図（«interface» と、それを満たす Realization）</li>
+<li>図の種類：UML のクラス図（約束に当てる、使う前の制約・使うときの条件・確かめる場合）</li>
 <li>ページの種類（ナレッジタイプ）：目次（map）</li>
-<li>約束（«interface»）の名：「段階での受け取られ方」</li>
-<li>操作：「根拠にした原典の記述」「受け取られ方（推測）」</li>
-<li>約束を満たすもの：「「構想」」「「プロジェクトデザイン」」「「進め方から見直そう」」「「プロジェクト」」「「成果」」「「プロジェクトマネジメント」」「「計画」」「「デザイン」」「「負債」」「理解が追いつかない差の扱われ方」「「理解負債」の語」「「共感」」「「心理的安全性を高めよう」の聞こえ方」「「心理的安全性を高めよう」が、施策やルールになりやすい形」「「感情」」「区切りの長さの組み方」「計画の置き方の組み方」「決まりの示し方の組み方」「決め方の組み方」「不安への手当ての組み方」「振り返りの組み方」「「Falling」」「「恐れの種類」」「「信頼」」「「Love」」「「知への信頼」」「「思考」」「「空」」「「リーダーシップ」」「「創造の現状分析フレームワーク」」「「人間関係のスキル」」「「心と身体の間」」「「意識」」「「内発的動機」」</li>
-<li>読み取り元：interface の印と、JSON の項目（種類がアダプタのもの）</li>
+<li>確かめる約束：「段階での受け取られ方」</li>
+<li>使う前の制約：「受け取られ方は推測で、人の段階を決めるためのものではない」</li>
+<li>使うときの条件：2 件</li>
+<li>確かめる場合：「「構想」」「「プロジェクトデザイン」」「「進め方から見直そう」」「「プロジェクト」」「「成果」」「「プロジェクトマネジメント」」「「計画」」「「デザイン」」「「負債」」「理解が追いつかない差の扱われ方」「「理解負債」の語」「「共感」」「「心理的安全性を高めよう」の聞こえ方」「「心理的安全性を高めよう」が、施策やルールになりやすい形」「「感情」」「区切りの長さの組み方」「計画の置き方の組み方」「決まりの示し方の組み方」「決め方の組み方」「不安への手当ての組み方」「振り返りの組み方」「「Falling」」「「恐れの種類」」「「信頼」」「「Love」」「「知への信頼」」「「思考」」「「空」」「「リーダーシップ」」「「創造の現状分析フレームワーク」」「「人間関係のスキル」」「「心と身体の間」」「「意識」」「「内発的動機」」</li>
+<li>読み取り元：tests の印の一文（制約）・正本の JSON の項目（場合。一つずつが、目次のページが畳んで並べるテストコード）</li>
 <li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
 </ul>
 </details>
@@ -152,121 +152,60 @@
 <p class="fig-title"><b>段階での受け取られ方の図</b> <a class="info-i" href="#fig-mind-state-words-uml-props" aria-label="段階での受け取られ方の図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-mind-state-words-uml" data-zoom data-zoom-title="段階での受け取られ方の図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340.0 1638" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» 段階での受け取られ方の図。操作は二つ：根拠にした原典の記述・受け取られ方（推測）。言葉ごとの表の 29 項目が、点線と白い三角で、この約束を満たす。項目の一つずつが、JSON に持つアダプタ。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1154" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="段階での受け取られ方を、言葉ごとに確かめる図。使う前の制約は、受け取られ方は推測で、人の段階を決めるためのものではないこと。見るものは二つ：根拠にした原典の記述・受け取られ方（推測）。確かめる場合は、言葉ごとの表の一つずつ。">
 <rect width="100%" height="100%" fill="#ffffff"/>
-<rect x="450.0" y="20" width="440" height="148" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="670.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
-<text x="670.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">段階での受け取られ方</text>
-<line x1="450.0" y1="86" x2="890.0" y2="86" stroke="#334155" stroke-width="2"/>
-<text x="468.0" y="116" font-size="18" text-anchor="start" fill="#0f172a">根拠にした原典の記述()</text>
-<text x="468.0" y="152" font-size="18" text-anchor="start" fill="#0f172a">受け取られ方（推測）()</text>
-<path d="M670.0,184 L670.0,1546.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<path d="M610.0,266.0 L670.0,266.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="20.0" y="238" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="315.0" y="273" font-size="18" text-anchor="middle" fill="#0f172a">「構想」</text>
-<path d="M730.0,266.0 L670.0,266.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="730.0" y="238" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1025.0" y="273" font-size="18" text-anchor="middle" fill="#0f172a">「プロジェクトデザイン」</text>
-<path d="M610.0,346.0 L670.0,346.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="20.0" y="318" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="315.0" y="353" font-size="18" text-anchor="middle" fill="#0f172a">「進め方から見直そう」</text>
-<path d="M730.0,346.0 L670.0,346.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="730.0" y="318" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1025.0" y="353" font-size="18" text-anchor="middle" fill="#0f172a">「プロジェクト」</text>
-<path d="M610.0,426.0 L670.0,426.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="20.0" y="398" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="315.0" y="433" font-size="18" text-anchor="middle" fill="#0f172a">「成果」</text>
-<path d="M730.0,426.0 L670.0,426.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="730.0" y="398" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1025.0" y="433" font-size="18" text-anchor="middle" fill="#0f172a">「プロジェクトマネジメント」</text>
-<path d="M610.0,506.0 L670.0,506.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="20.0" y="478" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="315.0" y="513" font-size="18" text-anchor="middle" fill="#0f172a">「計画」</text>
-<path d="M730.0,506.0 L670.0,506.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="730.0" y="478" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1025.0" y="513" font-size="18" text-anchor="middle" fill="#0f172a">「デザイン」</text>
-<path d="M610.0,586.0 L670.0,586.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="20.0" y="558" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="315.0" y="593" font-size="18" text-anchor="middle" fill="#0f172a">「負債」</text>
-<path d="M730.0,586.0 L670.0,586.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="730.0" y="558" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1025.0" y="593" font-size="18" text-anchor="middle" fill="#0f172a">理解が追いつかない差の扱われ方</text>
-<path d="M610.0,666.0 L670.0,666.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="20.0" y="638" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="315.0" y="673" font-size="18" text-anchor="middle" fill="#0f172a">「理解負債」の語</text>
-<path d="M730.0,666.0 L670.0,666.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="730.0" y="638" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1025.0" y="673" font-size="18" text-anchor="middle" fill="#0f172a">「共感」</text>
-<path d="M610.0,746.0 L670.0,746.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="20.0" y="718" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="315.0" y="753" font-size="18" text-anchor="middle" fill="#0f172a">「心理的安全性を高めよう」の聞こえ方</text>
-<path d="M730.0,746.0 L670.0,746.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="730.0" y="718" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1025.0" y="753" font-size="18" text-anchor="middle" fill="#0f172a">「心理的安全性を高めよう」が、施策やルールになりやすい形</text>
-<path d="M610.0,826.0 L670.0,826.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="20.0" y="798" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="315.0" y="833" font-size="18" text-anchor="middle" fill="#0f172a">「感情」</text>
-<path d="M730.0,826.0 L670.0,826.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="730.0" y="798" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1025.0" y="833" font-size="18" text-anchor="middle" fill="#0f172a">区切りの長さの組み方</text>
-<path d="M610.0,906.0 L670.0,906.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="20.0" y="878" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="315.0" y="913" font-size="18" text-anchor="middle" fill="#0f172a">計画の置き方の組み方</text>
-<path d="M730.0,906.0 L670.0,906.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="730.0" y="878" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1025.0" y="913" font-size="18" text-anchor="middle" fill="#0f172a">決まりの示し方の組み方</text>
-<path d="M610.0,986.0 L670.0,986.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="20.0" y="958" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="315.0" y="993" font-size="18" text-anchor="middle" fill="#0f172a">決め方の組み方</text>
-<path d="M730.0,986.0 L670.0,986.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="730.0" y="958" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1025.0" y="993" font-size="18" text-anchor="middle" fill="#0f172a">不安への手当ての組み方</text>
-<path d="M610.0,1066.0 L670.0,1066.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="20.0" y="1038" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="315.0" y="1073" font-size="18" text-anchor="middle" fill="#0f172a">振り返りの組み方</text>
-<path d="M730.0,1066.0 L670.0,1066.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="730.0" y="1038" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1025.0" y="1073" font-size="18" text-anchor="middle" fill="#0f172a">「Falling」</text>
-<path d="M610.0,1146.0 L670.0,1146.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="20.0" y="1118" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="315.0" y="1153" font-size="18" text-anchor="middle" fill="#0f172a">「恐れの種類」</text>
-<path d="M730.0,1146.0 L670.0,1146.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="730.0" y="1118" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1025.0" y="1153" font-size="18" text-anchor="middle" fill="#0f172a">「信頼」</text>
-<path d="M610.0,1226.0 L670.0,1226.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="20.0" y="1198" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="315.0" y="1233" font-size="18" text-anchor="middle" fill="#0f172a">「Love」</text>
-<path d="M730.0,1226.0 L670.0,1226.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="730.0" y="1198" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1025.0" y="1233" font-size="18" text-anchor="middle" fill="#0f172a">「知への信頼」</text>
-<path d="M610.0,1306.0 L670.0,1306.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="20.0" y="1278" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="315.0" y="1313" font-size="18" text-anchor="middle" fill="#0f172a">「思考」</text>
-<path d="M730.0,1306.0 L670.0,1306.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="730.0" y="1278" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1025.0" y="1313" font-size="18" text-anchor="middle" fill="#0f172a">「空」</text>
-<path d="M610.0,1386.0 L670.0,1386.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="20.0" y="1358" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="315.0" y="1393" font-size="18" text-anchor="middle" fill="#0f172a">「リーダーシップ」</text>
-<path d="M730.0,1386.0 L670.0,1386.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="730.0" y="1358" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1025.0" y="1393" font-size="18" text-anchor="middle" fill="#0f172a">「創造の現状分析フレームワーク」</text>
-<path d="M610.0,1466.0 L670.0,1466.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="20.0" y="1438" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="315.0" y="1473" font-size="18" text-anchor="middle" fill="#0f172a">「人間関係のスキル」</text>
-<path d="M730.0,1466.0 L670.0,1466.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="730.0" y="1438" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1025.0" y="1473" font-size="18" text-anchor="middle" fill="#0f172a">「心と身体の間」</text>
-<path d="M610.0,1546.0 L670.0,1546.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="20.0" y="1518" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="315.0" y="1553" font-size="18" text-anchor="middle" fill="#0f172a">「意識」</text>
-<path d="M730.0,1546.0 L670.0,1546.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="730.0" y="1518" width="590.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1025.0" y="1553" font-size="18" text-anchor="middle" fill="#0f172a">「内発的動機」</text>
-<path d="M660.0,184 L670.0,168 L680.0,184 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
-<text x="670.0" y="1618" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、JSON の一項目ずつのアダプタ（目次のページが畳んで並べる）</text>
+<path d="M20,20 H546 L560,34 V96 H20 Z M546,20 V34 H560" fill="#fffbea" stroke="#334155" stroke-width="1.6"/>
+<text x="290.0" y="52" font-size="15" text-anchor="middle" fill="#0f172a">{受け取られ方は推測で、人の段階を決めるためのものではない}</text>
+<text x="290.0" y="82" font-size="14" text-anchor="middle" fill="#64748b">使う前の制約</text>
+<path d="M560,58 H640" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="640" y="20" width="540" height="76" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="910.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
+<text x="910.0" y="76" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">段階での受け取られ方</text>
+<path d="M20,126 H546 L560,140 V236 H20 Z M546,126 V140 H560" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<text x="38" y="154" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">問いごとに見るもの（表の列）</text>
+<text x="38" y="184" font-size="15" text-anchor="start" fill="#0f172a">・根拠にした原典の記述</text>
+<text x="38" y="214" font-size="15" text-anchor="start" fill="#0f172a">・受け取られ方（推測）</text>
+<path d="M560,146 H600 V78 H640" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M640,126 H1166 L1180,140 V1130 H640 Z M1166,126 V140 H1180" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<path d="M910.0,96 V126" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="658" y="154" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">確かめる場合 34</text>
+<text x="1156" y="154" font-size="13" text-anchor="end" fill="#64748b">正本の JSON の項目から</text>
+<text x="658.0" y="184" font-size="15" text-anchor="start" fill="#0f172a">・「構想」</text>
+<text x="658.0" y="212" font-size="15" text-anchor="start" fill="#0f172a">・「プロジェクトデザイン」</text>
+<text x="658.0" y="240" font-size="15" text-anchor="start" fill="#0f172a">・「進め方から見直そう」</text>
+<text x="658.0" y="268" font-size="15" text-anchor="start" fill="#0f172a">・「プロジェクト」</text>
+<text x="658.0" y="296" font-size="15" text-anchor="start" fill="#0f172a">・「成果」</text>
+<text x="658.0" y="324" font-size="15" text-anchor="start" fill="#0f172a">・「プロジェクトマネジメント」</text>
+<text x="658.0" y="352" font-size="15" text-anchor="start" fill="#0f172a">・「計画」</text>
+<text x="658.0" y="380" font-size="15" text-anchor="start" fill="#0f172a">・「デザイン」</text>
+<text x="658.0" y="408" font-size="15" text-anchor="start" fill="#0f172a">・「負債」</text>
+<text x="658.0" y="436" font-size="15" text-anchor="start" fill="#0f172a">・理解が追いつかない差の扱われ方</text>
+<text x="658.0" y="464" font-size="15" text-anchor="start" fill="#0f172a">・「理解負債」の語</text>
+<text x="658.0" y="492" font-size="15" text-anchor="start" fill="#0f172a">・「共感」</text>
+<text x="658.0" y="520" font-size="15" text-anchor="start" fill="#0f172a">・「心理的安全性を高めよう」の聞こえ方</text>
+<text x="658.0" y="548" font-size="15" text-anchor="start" fill="#0f172a">・「心理的安全性を高めよう」が、施策やルールになりやすい形</text>
+<text x="658.0" y="576" font-size="15" text-anchor="start" fill="#0f172a">・「感情」</text>
+<text x="658.0" y="604" font-size="15" text-anchor="start" fill="#0f172a">・区切りの長さの組み方</text>
+<text x="658.0" y="632" font-size="15" text-anchor="start" fill="#0f172a">・計画の置き方の組み方</text>
+<text x="658.0" y="660" font-size="15" text-anchor="start" fill="#0f172a">・決まりの示し方の組み方</text>
+<text x="658.0" y="688" font-size="15" text-anchor="start" fill="#0f172a">・決め方の組み方</text>
+<text x="658.0" y="716" font-size="15" text-anchor="start" fill="#0f172a">・不安への手当ての組み方</text>
+<text x="658.0" y="744" font-size="15" text-anchor="start" fill="#0f172a">・振り返りの組み方</text>
+<text x="658.0" y="772" font-size="15" text-anchor="start" fill="#0f172a">・「Falling」</text>
+<text x="658.0" y="800" font-size="15" text-anchor="start" fill="#0f172a">・「恐れの種類」</text>
+<text x="658.0" y="828" font-size="15" text-anchor="start" fill="#0f172a">・「信頼」</text>
+<text x="658.0" y="856" font-size="15" text-anchor="start" fill="#0f172a">・「Love」</text>
+<text x="658.0" y="884" font-size="15" text-anchor="start" fill="#0f172a">・「知への信頼」</text>
+<text x="658.0" y="912" font-size="15" text-anchor="start" fill="#0f172a">・「思考」</text>
+<text x="658.0" y="940" font-size="15" text-anchor="start" fill="#0f172a">・「空」</text>
+<text x="658.0" y="968" font-size="15" text-anchor="start" fill="#0f172a">・「リーダーシップ」</text>
+<text x="658.0" y="996" font-size="15" text-anchor="start" fill="#0f172a">・「創造の現状分析フレームワーク」</text>
+<text x="658.0" y="1024" font-size="15" text-anchor="start" fill="#0f172a">・「人間関係のスキル」</text>
+<text x="658.0" y="1052" font-size="15" text-anchor="start" fill="#0f172a">・「心と身体の間」</text>
+<text x="658.0" y="1080" font-size="15" text-anchor="start" fill="#0f172a">・「意識」</text>
+<text x="658.0" y="1108" font-size="15" text-anchor="start" fill="#0f172a">・「内発的動機」</text>
 </svg>
-<figcaption>段階での受け取られ方の約束と、それを満たす言葉ごとの表（印と JSON の項目から描いた図）</figcaption>
+<figcaption>使う前の制約・見るもの・確かめる場合（印と JSON の項目から描いた図）</figcaption>
 </figure>
 
 <div id="msw-body" data-peek-title="心の状態で言葉はどう誤解されるのか">
