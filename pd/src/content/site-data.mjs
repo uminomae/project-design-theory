@@ -871,7 +871,7 @@ export const TRANSLATIONS = {
     "shelfItem.lddCompare": "<a href=\"./reader/ldd-compare.html\">Love-Driven Development: Where It Looks Different from Other People's Theories (in Japanese)</a>",
     "shelfItem.lddDrivers": "<a href=\"./reader/ldd-drivers-en.html\" hreflang=\"en\">Love-Driven Development: What Has Management Studies Seen as the Driving Source? (🚧 under construction)</a>",
     "shelfItem.lddLove": "<a href=\"./reader/ldd-love-en.html\" hreflang=\"en\">Love-Driven Development: What I Want to Call Love (🚧 under construction)</a>",
-    "shelfItem.lddDevelopment": "<a href=\"./reader/ldd-development.html\">Love-Driven Development: How It Sees Development (in Japanese)</a>",
+    "shelfItem.lddDevelopment": "<a href=\"./reader/ldd-development-en.html\" hreflang=\"en\">Love-Driven Development: How It Sees Development (🚧 under construction)</a>",
     "shelfItem.lddInput": "<a href=\"./reader/ldd-input-en.html\" hreflang=\"en\">Love-Driven Development: Arranging the Input (🚧 under construction)</a>",
     "shelfItem.lddPractice": "<a href=\"./reader/ldd-practice.html\">Love-Driven Development: Training and Practice (in Japanese)</a>",
     "shelfItem.lddViewpoints": "<a href=\"./reader/ldd-viewpoints-en.html\" hreflang=\"en\">Love-Driven Development: Seen from five viewpoints</a>",

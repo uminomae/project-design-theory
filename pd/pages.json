@@ -2072,6 +2072,7 @@
     "https://uminomae.github.io/project-design-theory/reader/enneagram.html",
     "https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html",
     "https://uminomae.github.io/project-design-theory/reader/insight-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-development-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/wef-2027-skills-en.html"
@@ -4134,6 +4135,7 @@
     "https://uminomae.github.io/project-design-theory/reader/gravity-well.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-creation-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-development-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-love-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html",
@@ -4225,6 +4227,35 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/ldd-development-en.html",
+   "path": "pd/reader/ldd-development-en.html",
+   "title": "Love-Driven Development: How It Sees Development | Project Design",
+   "lang": "en",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "concept",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/reader/development.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-development.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-love-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html"
+   ],
+   "adapts": {
+    "hub": "Views of development",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/development.html",
+     "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html"
+    ]
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/ldd-development.html",
    "path": "pd/reader/ldd-development.html",
    "title": "Love駆動開発：開発をどう見るか | プロジェクトデザイン",
@@ -4234,7 +4265,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.005",
+   "version": "1.006",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
@@ -4817,6 +4848,7 @@
     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-creation-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-development-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-love-en.html",
@@ -4862,6 +4894,7 @@
     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-creation-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-development-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-love-en.html",

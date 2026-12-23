@@ -99,6 +99,7 @@ page	ldd-compare	-	reader/ldd-compare.html	Love駆動開発の章を分けたも
 page	ldd-drivers	-	reader/ldd-drivers.html	Love駆動開発の章を分けたもの。区分は元のページの行に入れたまま
 page	ldd-drivers-en	-	reader/ldd-drivers-en.html	英語版
 page	ldd-development	-	reader/ldd-development.html	Love駆動開発の章を分けたもの。区分は元のページの行に入れたまま
+page	ldd-development-en	-	reader/ldd-development-en.html	英語版
 page	development	-	reader/development.html	開発という語を定義する標準ライブラリの概念（工事中のため、区分は中身が入ってから当てる）
 page	ldd-input	-	reader/ldd-input.html	Love駆動開発の章を分けたもの。区分は元のページの行に入れたまま
 page	ldd-input-en	-	reader/ldd-input-en.html	英語版
