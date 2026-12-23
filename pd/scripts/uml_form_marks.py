@@ -275,7 +275,8 @@ def _t(x, y, s, size=18, anchor="middle", fill=INK, weight=None, deco=None):
 
 def _w(s, size=18):
     """名の見た目の幅の目安（全角は字の大きさ、半角はその半分強）"""
-    return sum(size + 2 if ord(ch) > 255 else size * 0.6 for ch in s)
+    k = sum(1 for ch in s if ord(ch) <= 255)  # 小数を一字ずつ足さない（uml_class_marks.ems と同じわけ）
+    return (len(s) - k) * (size + 2) + k * size * 0.6
 
 
 def draw_interface(a):

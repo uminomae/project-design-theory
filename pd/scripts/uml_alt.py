@@ -49,8 +49,12 @@ def alt(m):
         out.append(f"区別の線が、{noted(m['distinct'])}へ伸びます")
     if m["instance"]:
         out.append(f"実例は{names(x[0] for x in m['instance'])}です")
-    if m["interfaces"]:
-        out.append(f"満たす約束の interface は、{noted(m['interfaces'])}です")
+    done = [x for x in m["interfaces"] if not x[1]]  # 中身のある章だけに実現の線がある（設計書 §8.5・2026-12-23）
+    wait = [x for x in m["interfaces"] if x[1]]
+    if done:
+        out.append(f"満たす約束の interface は、{noted(done)}です")
+    if wait:
+        out.append(f"{'と'.join(f'{n}（{s}）' for n, s in wait)}は、注釈に状態を書いています")
     if m["constraint"]:
         out.append(f"読み違えを止める{count(len(m['constraint']))}の制約の注があります：{names(m['constraint'])}")
     return "。".join(out) + "。"

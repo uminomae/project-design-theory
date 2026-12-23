@@ -66,7 +66,7 @@
 <rect x="964" y="421.0" width="6" height="22" fill="#15803d"/>
 <text x="546" y="438.0" font-size="19" fill="#0f172a">聞く前に予想を書き、外れた所を残す()</text>
 <rect x="964" y="465.0" width="6" height="22" fill="#a21caf"/>
-<text x="546" y="482.0" font-size="16" fill="#0f172a">AI の言葉が、本人の言葉に混ざらないようにする()</text>
+<text x="546" y="482.0" font-size="17" fill="#0f172a">AI の言葉が、本人の言葉に混ざらないようにする()</text>
 <rect x="530" y="509.0" width="6" height="22" fill="#0e7490"/>
 <rect x="964" y="509.0" width="6" height="22" fill="#0e7490"/>
 <text x="546" y="526.0" font-size="19" fill="#0f172a">直すためでなく、読めるようにする()</text>

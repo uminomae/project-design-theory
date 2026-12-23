@@ -15,164 +15,165 @@
 <p class="fig-title"><b>人生の駆動源は、何として見られてきたかのクラス図</b> <a class="info-i" href="#fig-life-drivers-definition-props" aria-label="人生の駆動源は、何として見られてきたかのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-life-drivers-definition" data-zoom data-zoom-title="人生の駆動源は、何として見られてきたかのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1148" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="クラス「人生の駆動源は、何として見られてきたか」。性質は、北極星の所（多くの視点が、届かない一点を置く）・駆動源の名（善いものの側にだけでなく、散って残らない側にも付く）・愛の名（一人の論者の中でも一つの所に収まらない）・二つの見方（五つの所と、場・揺らぎ・渦）。下位の組「視点」に、愛として・意志として・承認として・死として、から自由として・遊びとしてまでの十八を並べ、起業家の漸化式・Love・愛は、重力に似ていないか・Love駆動開発・自己実現と線で結び、制約は「どれか一つの視点を、正しいと読まない」「五つの所への当てはめを、論者たちがこの五つで書いたと読まない」。">
-<rect width="1200" height="1148" fill="#ffffff"/>
-<rect x="335.0" y="110" width="530" height="302" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">人生の駆動源は、何として見られてきたか</text>
-<rect x="335.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="410.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="410.0,70 410.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M402.0,94.0 L410.0,110 L418.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="420.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="335.0" y1="178" x2="865.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="353.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">北極星の所：多くの視点が届かない一点を置く</text>
-<text x="353.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">駆動源の名：散って残らない側にも付く</text>
-<text x="353.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">愛の名：一人の論者の中でも一つの所に収まらない</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1108" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="クラス「人生の駆動源は、何として見られてきたか」。性質は、北極星の所（多くの視点が、届かない一点を置く）・駆動源の名（善いものの側にだけでなく、散って残らない側にも付く）・愛の名（一人の論者の中でも一つの所に収まらない）・二つの見方（五つの所と、場・揺らぎ・渦）。下位の組「視点」に、愛として・意志として・承認として・死として、から自由として・遊びとしてまでの十八を並べ、起業家の漸化式・Love・愛は、重力に似ていないか・Love駆動開発・自己実現と線で結び、制約は「どれか一つの視点を、正しいと読まない」「五つの所への当てはめを、論者たちがこの五つで書いたと読まない」。">
+<rect width="1440" height="1108" fill="#ffffff"/>
+<rect x="575.0" y="110" width="530" height="302" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">人生の駆動源は、何として見られてきたか</text>
+<rect x="575.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="650.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="650.0" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="650.0,70 650.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M642.0,94.0 L650.0,110 L658.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="660.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="575.0" y1="178" x2="1105.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<text x="593.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">北極星の所 = 多くの視点が届かない一点を置く</text>
+<text x="593.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">駆動源の名 = 散って残らない側にも付く</text>
+<text x="593.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">愛の名 = 一人の論者の中でも一つの所に収まらない</text>
 <a class="uml-link" href="#並べた論を二つの見方で見る五つの所と場揺らぎ渦" aria-label="性質「二つの見方」の章へ"><title>性質「二つの見方」の章へ</title>
-<rect class="uml-link__hit" x="341.0" y="353" width="518" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="353.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">二つの見方：五つの所と、場・揺らぎ・渦</text>
+<rect class="uml-link__hit" x="581.0" y="353" width="518" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="593.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">二つの見方 = 五つの所と、場・揺らぎ・渦</text>
 </a>
 <a class="uml-link" href="julia-potential.html" aria-label="起業家の漸化式のページへ"><title>起業家の漸化式のページへ</title>
-<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">起業家の漸化式</text>
-<text x="145" y="92" font-size="13" text-anchor="middle" fill="#334155">五つの所は、第五部の像から来ている</text>
-<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">起業家の漸化式</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 335.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="238" y="59.0" font-size="13" text-anchor="start" fill="#334155">五つの所は、第五部の像から来ている</text>
+<polyline points="230,66.0 476,66.0 575.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="love-history.html" aria-label="Loveのページへ"><title>Loveのページへ</title>
-<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">Love</text>
-<text x="145" y="184" font-size="12" text-anchor="middle" fill="#334155">話す人ごとの愛の書き方（『饗宴』の段）</text>
-<path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">Love</text>
+<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,165.0 335.0,165.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="238" y="143.0" font-size="12" text-anchor="start" fill="#334155">話す人ごとの愛の書き方（『饗宴』の段）</text>
+<polyline points="230,150.0 476,150.0 575.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="gravity-love.html" aria-label="愛は、重力に似ていないかのページへ"><title>愛は、重力に似ていないかのページへ</title>
-<rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="252" font-size="17" text-anchor="middle" fill="#0f172a">愛は、重力に似ていないか</text>
-<text x="145" y="276" font-size="13" text-anchor="middle" fill="#334155">Love と呼びたいものを重力にたとえた</text>
-<path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="241.0" font-size="13" text-anchor="middle" fill="#0f172a">愛は、重力に似ていないか</text>
+<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,257.0 335.0,257.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="238" y="227.0" font-size="12" text-anchor="start" fill="#334155">Love と呼びたいものを重力にたとえた</text>
+<polyline points="230,234.0 476,234.0 575.0,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
-<rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
-<text x="145" y="362" font-size="12" text-anchor="middle" fill="#334155">全てをコントロールできないところで、</text>
-<text x="145" y="376" font-size="12" text-anchor="middle" fill="#334155">何もしないのでなく対処する</text>
-<path transform="translate(250 320) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
+<path transform="translate(210 296) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,349.0 335.0,349.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="238" y="296.0" font-size="13" text-anchor="start" fill="#334155">全てをコントロールできないところ</text>
+<text x="238" y="311.0" font-size="13" text-anchor="start" fill="#334155">で、何もしないのでなく対処する</text>
+<polyline points="230,318.0 476,318.0 575.0,318.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="self-realization.html" aria-label="自己実現のページへ"><title>自己実現のページへ</title>
-<rect x="20" y="408" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="436" font-size="20" text-anchor="middle" fill="#0f172a">自己実現</text>
-<text x="145" y="454" font-size="12" text-anchor="middle" fill="#334155">並べる予定の視点（自己実現・</text>
-<text x="145" y="468" font-size="12" text-anchor="middle" fill="#334155">成ることとして）</text>
-<path transform="translate(250 412) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="376" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">自己実現</text>
+<path transform="translate(210 380) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,441.0 335.0,398" fill="none" stroke="#c2410c" stroke-width="2"/>
-<polyline points="600,516 600.0,428.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M600,412 L608.0,428.0 L592.0,428.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="612" y="508" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 視点</text>
-<line x1="12" y1="516" x2="1035.0" y2="516" stroke="#6d28d9" stroke-width="2"/>
-<line x1="165.0" y1="516" x2="165.0" y2="550" stroke="#6d28d9" stroke-width="2"/>
+<text x="238" y="380.0" font-size="13" text-anchor="start" fill="#334155">並べる予定の視点（自己実現・</text>
+<text x="238" y="395.0" font-size="13" text-anchor="start" fill="#334155">成ることとして）</text>
+<polyline points="230,402.0 476,402.0 575.0,398" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="840,476 840.0,428.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,412 L848.0,428.0 L832.0,428.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="468" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 視点</text>
+<line x1="12" y1="476" x2="1275.0" y2="476" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="476" x2="405.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#愛として欠けているものへ惹かれ美の中で産むプラトン饗宴" aria-label="「愛として」の章へ"><title>「愛として」の章へ</title>
-<rect x="35.0" y="550" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="165.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">愛として</text>
+<rect x="275.0" y="510" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">愛として</text>
 </a>
-<line x1="455.0" y1="516" x2="455.0" y2="550" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="476" x2="695.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#意志として欠けから生まれ苦痛と退屈のあいだを揺れるショーペンハウアー" aria-label="「意志として」の章へ"><title>「意志として」の章へ</title>
-<rect x="325.0" y="550" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="455.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">意志として</text>
+<rect x="565.0" y="510" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">意志として</text>
 </a>
-<line x1="745.0" y1="516" x2="745.0" y2="550" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="476" x2="985.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#承認として生死を賭けて他者に認められようとするヘーゲル" aria-label="「承認として」の章へ"><title>「承認として」の章へ</title>
-<rect x="615.0" y="550" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="745.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">承認として</text>
+<rect x="855.0" y="510" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">承認として</text>
 </a>
-<line x1="1035.0" y1="516" x2="1035.0" y2="550" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="476" x2="1275.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#死として死の恐れに駆られ自分から逃げ続けるルクレティウス事物の本性について第三巻" aria-label="「死として」の章へ"><title>「死として」の章へ</title>
-<rect x="905.0" y="550" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1035.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">死として</text>
+<rect x="1145.0" y="510" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">死として</text>
 </a>
-<line x1="12" y1="616" x2="1035.0" y2="616" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="516" x2="12" y2="616" stroke="#6d28d9" stroke-width="2"/>
-<line x1="165.0" y1="616" x2="165.0" y2="650" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="576" x2="1275.0" y2="576" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="476" x2="12" y2="576" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="576" x2="405.0" y2="610" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#退屈として部屋にじっとしていられず獲物でなく狩りを求めるパスカルパンセ" aria-label="「退屈として」の章へ"><title>「退屈として」の章へ</title>
-<rect x="35.0" y="650" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="165.0" y="685" font-size="17" text-anchor="middle" fill="#0f172a">退屈として</text>
+<rect x="275.0" y="610" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="645" font-size="17" text-anchor="middle" fill="#0f172a">退屈として</text>
 </a>
-<line x1="455.0" y1="616" x2="455.0" y2="650" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="576" x2="695.0" y2="610" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#好奇心として見ることを欲し外を探して内にあったものに遅れて気づくアウグスティヌス告白第十巻" aria-label="「好奇心として」の章へ"><title>「好奇心として」の章へ</title>
-<rect x="325.0" y="650" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="455.0" y="685" font-size="17" text-anchor="middle" fill="#0f172a">好奇心として</text>
+<rect x="565.0" y="610" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="645" font-size="17" text-anchor="middle" fill="#0f172a">好奇心として</text>
 </a>
-<line x1="745.0" y1="616" x2="745.0" y2="650" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="576" x2="985.0" y2="610" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#帰ることとして不死を断り煙の立つ家へ帰ろうとするホメロスオデュッセイア" aria-label="「帰ることとして」の章へ"><title>「帰ることとして」の章へ</title>
-<rect x="615.0" y="650" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="745.0" y="685" font-size="17" text-anchor="middle" fill="#0f172a">帰ることとして</text>
+<rect x="855.0" y="610" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="645" font-size="17" text-anchor="middle" fill="#0f172a">帰ることとして</text>
 </a>
-<line x1="1035.0" y1="616" x2="1035.0" y2="650" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="576" x2="1275.0" y2="610" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#力として力のあとに力を求め死でしか止まないホッブズリヴァイアサン" aria-label="「力として」の章へ"><title>「力として」の章へ</title>
-<rect x="905.0" y="650" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1035.0" y="685" font-size="17" text-anchor="middle" fill="#0f172a">力として</text>
+<rect x="1145.0" y="610" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="645" font-size="17" text-anchor="middle" fill="#0f172a">力として</text>
 </a>
-<line x1="12" y1="716" x2="1035.0" y2="716" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="516" x2="12" y2="716" stroke="#6d28d9" stroke-width="2"/>
-<line x1="165.0" y1="716" x2="165.0" y2="750" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="676" x2="1275.0" y2="676" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="476" x2="12" y2="676" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="676" x2="405.0" y2="710" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#在り続けようとすることとして自分の在り方に留まろうと努めその努力が本質になるスピノザエチカ" aria-label="「在り続けようとすることとして」の章へ"><title>「在り続けようとすることとして」の章へ</title>
-<rect x="35.0" y="750" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="165.0" y="785" font-size="17" text-anchor="middle" fill="#0f172a">在り続けようとすることとして</text>
+<rect x="275.0" y="710" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="745" font-size="17" text-anchor="middle" fill="#0f172a">在り続けようとすることとして</text>
 </a>
-<line x1="455.0" y1="716" x2="455.0" y2="750" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="676" x2="695.0" y2="710" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#友愛としてもう一人の自分と共に生き在ることを共に感じるアリストテレスニコマコス倫理学第八九巻" aria-label="「友愛として」の章へ"><title>「友愛として」の章へ</title>
-<rect x="325.0" y="750" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="455.0" y="785" font-size="17" text-anchor="middle" fill="#0f172a">友愛として</text>
+<rect x="565.0" y="710" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="745" font-size="17" text-anchor="middle" fill="#0f172a">友愛として</text>
 </a>
-<line x1="745.0" y1="716" x2="745.0" y2="750" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="676" x2="985.0" y2="710" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#駆動源を何として見たかで並べる" aria-label="「対立や揺らぎそのものとして」の章へ"><title>「対立や揺らぎそのものとして」の章へ</title>
-<rect x="615.0" y="750" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="745.0" y="785" font-size="17" text-anchor="middle" fill="#0f172a">対立や揺らぎそのものとして</text>
+<rect x="855.0" y="710" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="745" font-size="17" text-anchor="middle" fill="#0f172a">対立や揺らぎそのものとして</text>
 </a>
-<line x1="1035.0" y1="716" x2="1035.0" y2="750" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="676" x2="1275.0" y2="710" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#駆動源を何として見たかで並べる" aria-label="「欲求と快として」の章へ"><title>「欲求と快として」の章へ</title>
-<rect x="905.0" y="750" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1035.0" y="785" font-size="17" text-anchor="middle" fill="#0f172a">欲求と快として</text>
+<rect x="1145.0" y="710" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="745" font-size="17" text-anchor="middle" fill="#0f172a">欲求と快として</text>
 </a>
-<line x1="12" y1="816" x2="1035.0" y2="816" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="516" x2="12" y2="816" stroke="#6d28d9" stroke-width="2"/>
-<line x1="165.0" y1="816" x2="165.0" y2="850" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="776" x2="1275.0" y2="776" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="476" x2="12" y2="776" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="776" x2="405.0" y2="810" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#結ぶことと分けることとして愛が多を一つに結び争いが一つを多に分けめぐりの中で代わる代わる勝つエンペドクレスの断片" aria-label="「結ぶことと分けることとして」の章へ"><title>「結ぶことと分けることとして」の章へ</title>
-<rect x="35.0" y="850" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="165.0" y="885" font-size="17" text-anchor="middle" fill="#0f172a">結ぶことと分けることとして</text>
+<rect x="275.0" y="810" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="845" font-size="17" text-anchor="middle" fill="#0f172a">結ぶことと分けることとして</text>
 </a>
-<line x1="455.0" y1="816" x2="455.0" y2="850" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="776" x2="695.0" y2="810" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#生み続けることとして一つの陰と一つの陽が代わる代わるはたらき感じ合って万物が生まれ終わらずに次へ受け渡される易" aria-label="「生み続けることとして」の章へ"><title>「生み続けることとして」の章へ</title>
-<rect x="325.0" y="850" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="455.0" y="885" font-size="17" text-anchor="middle" fill="#0f172a">生み続けることとして</text>
+<rect x="565.0" y="810" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="845" font-size="17" text-anchor="middle" fill="#0f172a">生み続けることとして</text>
 </a>
-<line x1="745.0" y1="816" x2="745.0" y2="850" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="776" x2="985.0" y2="810" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#怒りとして害を受けた思いが仕返しへ人を駆り立て理はその拍車を要らないと答えるセネカ怒りについて" aria-label="「怒りとして」の章へ"><title>「怒りとして」の章へ</title>
-<rect x="615.0" y="850" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="745.0" y="885" font-size="17" text-anchor="middle" fill="#0f172a">怒りとして</text>
+<rect x="855.0" y="810" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="845" font-size="17" text-anchor="middle" fill="#0f172a">怒りとして</text>
 </a>
-<line x1="1035.0" y1="816" x2="1035.0" y2="850" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="776" x2="1275.0" y2="810" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#気概として魂の中の獅子が理の側に立ち三つの部分が一つの音階のように張り合わされるプラトン国家" aria-label="「気概として」の章へ"><title>「気概として」の章へ</title>
-<rect x="905.0" y="850" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1035.0" y="885" font-size="17" text-anchor="middle" fill="#0f172a">気概として</text>
+<rect x="1145.0" y="810" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="845" font-size="17" text-anchor="middle" fill="#0f172a">気概として</text>
 </a>
-<line x1="12" y1="916" x2="745.0" y2="916" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="516" x2="12" y2="916" stroke="#6d28d9" stroke-width="2"/>
-<line x1="455.0" y1="916" x2="455.0" y2="950" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="876" x2="985.0" y2="876" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="476" x2="12" y2="876" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="876" x2="695.0" y2="910" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#自由として傾きに引かれる人が自分で立てた法に従うとき自分を自由と見るカント道徳形而上学の基礎づけ" aria-label="「自由として」の章へ"><title>「自由として」の章へ</title>
-<rect x="325.0" y="950" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="455.0" y="985" font-size="17" text-anchor="middle" fill="#0f172a">自由として</text>
+<rect x="565.0" y="910" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="945" font-size="17" text-anchor="middle" fill="#0f172a">自由として</text>
 </a>
-<line x1="745.0" y1="916" x2="745.0" y2="950" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="876" x2="985.0" y2="910" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#遊びとして二つの衝動が共にはたらくところに遊びが立ち人は遊ぶときにだけまったく人であるシラー人間の美的教育についての書簡" aria-label="「遊びとして」の章へ"><title>「遊びとして」の章へ</title>
-<rect x="615.0" y="950" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="745.0" y="985" font-size="17" text-anchor="middle" fill="#0f172a">遊びとして</text>
+<rect x="855.0" y="910" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="945" font-size="17" text-anchor="middle" fill="#0f172a">遊びとして</text>
 </a>
-<rect x="20" y="1040" width="1160" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="1074" font-size="17" text-anchor="start" fill="#0f172a">{どれか一つの視点を、正しいと読まない}</text>
-<text x="36" y="1106" font-size="17" text-anchor="start" fill="#0f172a">{五つの所への当てはめを、論者たちがこの五つで書いたと読まない}</text>
-<polyline points="865.0,392 1192,392 1192,1084.0 1180,1084.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 1000H1408L1420 1012V1088H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 1000V1012H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="1034" font-size="17" text-anchor="start" fill="#0f172a">{どれか一つの視点を、正しいと読まない}</text>
+<text x="36" y="1066" font-size="17" text-anchor="start" fill="#0f172a">{五つの所への当てはめを、論者たちがこの五つで書いたと読まない}</text>
+<polyline points="1105.0,392 1432,392 1432,1044.0 1420,1044.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>人生の駆動源は、何として見られてきたかを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

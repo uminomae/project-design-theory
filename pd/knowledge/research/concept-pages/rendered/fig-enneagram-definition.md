@@ -17,112 +17,108 @@
 <p class="fig-title"><b>エニアグラムのクラス図</b> <a class="info-i" href="#fig-enneagram-definition-props" aria-label="エニアグラムのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-enneagram-definition" data-zoom data-zoom-title="エニアグラムのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 980" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央にエニアグラムの箱（描くもの・型ごとの中身・囚われ・型の中のレベル・型ごとの根）があり、上に一般の語の性格の類型、横に自我の発達段階とパーソナリティ障害への関連と、四つの制約の注が付きます。下には、グルジエフ・イチャーソ・ナランホ・パーマー・エニアグラム研究所・研究のレビューの言い方と、このサイトの一旦の定義（強めて描く）が並ぶ下位の組があります。">
-<rect width="1200" height="980" fill="#ffffff"/>
-<rect x="470" y="30" width="260" height="60" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="600" y="55" font-size="16" text-anchor="middle" fill="#334155">（一般の語）</text>
-<text x="600" y="78" font-size="22" text-anchor="middle" fill="#0f172a">性格の類型</text>
-<rect x="410.0" y="190" width="380" height="358" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="234" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">エニアグラム</text>
-<rect x="410.0" y="112" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="485.0" y="137" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="485.0,150 485.0,190" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M477.0,174.0 L485.0,190 L493.0,174.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="495.0" y="174" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="410.0" y1="258" x2="790.0" y2="258" stroke="#2e3a6e" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 980" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央にエニアグラムの箱（描くもの・型ごとの中身・囚われ・型の中のレベル・型ごとの根）があり、上に一般の語の性格の類型、横に自我の発達段階とパーソナリティ障害への関連と、四つの制約の注が付きます。下には、グルジエフ・イチャーソ・ナランホ・パーマー・エニアグラム研究所・研究のレビューの言い方と、このサイトの一旦の定義（強めて描く）が並ぶ下位の組があります。">
+<rect width="1440" height="980" fill="#ffffff"/>
+<rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="840" y="68" font-size="22" text-anchor="middle" fill="#0f172a">性格の類型</text>
+<text x="982" y="52" font-size="15" text-anchor="start" fill="#334155">一般の語</text>
+<rect x="650.0" y="190" width="380" height="358" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="234" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">エニアグラム</text>
+<rect x="650.0" y="104" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="725.0" y="121" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="725.0" y="141" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="725.0,150 725.0,190" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M717.0,174.0 L725.0,190 L733.0,174.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="735.0" y="174" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="650.0" y1="258" x2="1030.0" y2="258" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#エニアグラムを一旦どう定義するか" aria-label="性質「描くもの」の章へ"><title>性質「描くもの」の章へ</title>
-<rect class="uml-link__hit" x="416.0" y="265" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="428.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">描くもの：性格を九つの型で</text>
+<rect class="uml-link__hit" x="656.0" y="265" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">描くもの = 性格を九つの型で</text>
 </a>
 <a class="uml-link" href="#エニアグラムを一旦どう定義するか" aria-label="性質「型ごとの中身」の章へ"><title>性質「型ごとの中身」の章へ</title>
-<rect class="uml-link__hit" x="416.0" y="321" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="428.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">型ごとの中身：強みと囚われ</text>
+<rect class="uml-link__hit" x="656.0" y="321" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">型ごとの中身 = 強みと囚われ</text>
 </a>
 <a class="uml-link" href="#強みと囚われ" aria-label="性質「囚われ」の章へ"><title>性質「囚われ」の章へ</title>
-<rect class="uml-link__hit" x="416.0" y="377" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="428.0" y="411" font-size="19" text-anchor="start" fill="#0f172a">囚われ：痛みから自分を守る防衛</text>
+<rect class="uml-link__hit" x="656.0" y="377" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="411" font-size="19" text-anchor="start" fill="#0f172a">囚われ = 痛みから自分を守る防衛</text>
 </a>
 <a class="uml-link" href="#型の中の健全さの九つのレベル" aria-label="性質「型の中」の章へ"><title>性質「型の中」の章へ</title>
-<rect class="uml-link__hit" x="416.0" y="433" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="428.0" y="467" font-size="19" text-anchor="start" fill="#0f172a">型の中：健全さの九つのレベル</text>
+<rect class="uml-link__hit" x="656.0" y="433" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="467" font-size="19" text-anchor="start" fill="#0f172a">型の中 = 健全さの九つのレベル</text>
 </a>
 <a class="uml-link" href="#根の恐れと根の願い" aria-label="性質「型ごとの根」の章へ"><title>性質「型ごとの根」の章へ</title>
-<rect class="uml-link__hit" x="416.0" y="489" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="428.0" y="523" font-size="19" text-anchor="start" fill="#0f172a">型ごとの根：根の恐れと根の願い</text>
+<rect class="uml-link__hit" x="656.0" y="489" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="523" font-size="19" text-anchor="start" fill="#0f172a">型ごとの根 = 根の恐れと根の願い</text>
 </a>
-<polyline points="600,190 600.0,106.0" fill="none" stroke="#1d4ed8" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
-<text x="616" y="148" font-size="16" text-anchor="start" fill="#1d4ed8">九つの型で描く</text>
+<polyline points="840,190 840.0,106.0" fill="none" stroke="#1d4ed8" stroke-width="2"/><path d="M840,90 L848.0,106.0 L832.0,106.0 Z" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="856" y="148" font-size="16" text-anchor="start" fill="#1d4ed8">九つの型で描く</text>
 <a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
-<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
-<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">自我を意味の枠組みと見る</text>
-<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 410.0,204" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">パーソナリティ障害</text>
-<text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">不健全なときの型が似る</text>
-<polyline points="270,165.0 410.0,204" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">自我を意味の枠組みと見る</text>
+<polyline points="230,66.0 476,66.0 650.0,204" fill="none" stroke="#c2410c" stroke-width="2"/>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">パーソナリティ障害</text>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">不健全なときの型が似る</text>
+<polyline points="230,150.0 476,150.0 650.0,204" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text class="uml-link__name" x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+<path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>
 </a>
-<polyline points="790.0,214 890,214 890,68 914.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<text x="1172" y="116" font-size="14" text-anchor="end" fill="#334155">保留</text>
+<polyline points="1030.0,234 1144,234 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <a class="uml-link" href="#段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<rect x="930" y="140" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1055" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text class="uml-link__name" x="1055" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
 </a>
-<polyline points="790.0,214 890,214 890,168 914.0,168.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<text x="1172" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
-<text x="898" y="232" font-size="14" text-anchor="start" fill="#0e7490">実現</text>
-<polyline points="600,584 600.0,564.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M600,548 L608.0,564.0 L592.0,564.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="612" y="576" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="12" y1="584" x2="1035.0" y2="584" stroke="#6d28d9" stroke-width="2"/>
-<line x1="165.0" y1="584" x2="165.0" y2="618" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="1030.0,234 1144,234 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="840,584 840.0,564.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,548 L848.0,564.0 L832.0,564.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="576" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="584" x2="1275.0" y2="584" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="584" x2="405.0" y2="618" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#過程の記号から心の型へ" aria-label="「グルジエフ」の章へ"><title>「グルジエフ」の章へ</title>
-<rect x="35.0" y="618" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="165.0" y="653" font-size="17" text-anchor="middle" fill="#0f172a">グルジエフ</text>
+<rect x="275.0" y="618" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="653" font-size="17" text-anchor="middle" fill="#0f172a">グルジエフ</text>
 </a>
-<line x1="455.0" y1="584" x2="455.0" y2="618" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="584" x2="695.0" y2="618" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#過程の記号から心の型へ" aria-label="「イチャーソ」の章へ"><title>「イチャーソ」の章へ</title>
-<rect x="325.0" y="618" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="455.0" y="653" font-size="17" text-anchor="middle" fill="#0f172a">イチャーソ</text>
+<rect x="565.0" y="618" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="653" font-size="17" text-anchor="middle" fill="#0f172a">イチャーソ</text>
 </a>
-<line x1="745.0" y1="584" x2="745.0" y2="618" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="584" x2="985.0" y2="618" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#過程の記号から心の型へ" aria-label="「ナランホ」の章へ"><title>「ナランホ」の章へ</title>
-<rect x="615.0" y="618" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="745.0" y="653" font-size="17" text-anchor="middle" fill="#0f172a">ナランホ</text>
+<rect x="855.0" y="618" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="653" font-size="17" text-anchor="middle" fill="#0f172a">ナランホ</text>
 </a>
-<line x1="1035.0" y1="584" x2="1035.0" y2="618" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="584" x2="1275.0" y2="618" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#過程の記号から心の型へ" aria-label="「パーマー」の章へ"><title>「パーマー」の章へ</title>
-<rect x="905.0" y="618" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1035.0" y="653" font-size="17" text-anchor="middle" fill="#0f172a">パーマー</text>
+<rect x="1145.0" y="618" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="653" font-size="17" text-anchor="middle" fill="#0f172a">パーマー</text>
 </a>
-<line x1="12" y1="684" x2="890.0" y2="684" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="684" x2="1130.0" y2="684" stroke="#6d28d9" stroke-width="2"/>
 <line x1="12" y1="584" x2="12" y2="684" stroke="#6d28d9" stroke-width="2"/>
-<line x1="310.0" y1="684" x2="310.0" y2="718" stroke="#6d28d9" stroke-width="2"/>
+<line x1="550.0" y1="684" x2="550.0" y2="718" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#過程の記号から心の型へ" aria-label="「エニアグラム研究所」の章へ"><title>「エニアグラム研究所」の章へ</title>
-<rect x="180.0" y="718" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="310.0" y="753" font-size="17" text-anchor="middle" fill="#0f172a">エニアグラム研究所</text>
+<rect x="420.0" y="718" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="550.0" y="753" font-size="17" text-anchor="middle" fill="#0f172a">エニアグラム研究所</text>
 </a>
-<line x1="600.0" y1="684" x2="600.0" y2="718" stroke="#6d28d9" stroke-width="2"/>
+<line x1="840.0" y1="684" x2="840.0" y2="718" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#過程の記号から心の型へ" aria-label="「研究のレビュー」の章へ"><title>「研究のレビュー」の章へ</title>
-<rect x="470.0" y="718" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="600.0" y="753" font-size="17" text-anchor="middle" fill="#0f172a">研究のレビュー</text>
+<rect x="710.0" y="718" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="840.0" y="753" font-size="17" text-anchor="middle" fill="#0f172a">研究のレビュー</text>
 </a>
-<line x1="890.0" y1="684" x2="890.0" y2="718" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1130.0" y1="684" x2="1130.0" y2="718" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#過程の記号から心の型へ" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="760.0" y="718" width="260" height="56" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="890.0" y="753" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="1000.0" y="718" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="1130.0" y="753" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<rect x="20" y="808" width="1160" height="152" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<path class="uml-link__edge" d="M20 808H1408L1420 820V960H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 808V820H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="842" font-size="17" text-anchor="start" fill="#0f172a">{過程の記号と人格の型の体系を、同じものと読まない}</text>
 <text x="36" y="874" font-size="17" text-anchor="start" fill="#0f172a">{型の証拠を、確かめ済みと読まない}</text>
 <text x="36" y="906" font-size="17" text-anchor="start" fill="#0f172a">{障害の型と一対一に対応すると読まない}</text>
 <text x="36" y="938" font-size="17" text-anchor="start" fill="#0f172a">{健全さのレベルを、発達段階と読まない}</text>
-<polyline points="790.0,528 1192,528 1192,884.0 1180,884.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1030.0,528 1432,528 1432,884.0 1420,884.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>エニアグラムを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

@@ -15,74 +15,75 @@
 <p class="fig-title"><b>オイラーの式のクラス図</b> <a class="info-i" href="#fig-euler-formula-definition-props" aria-label="オイラーの式のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-euler-formula-definition" data-zoom data-zoom-title="オイラーの式のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 796" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="クラス「オイラーの式」。性質は、式（e^iθ = cos θ + i sin θ）・指すもの（半径 1 の円の上を、道のり θ だけ回った点を、指数の形で書いたもの、«教科書の事実»）・大きさ 1 の数を掛け続ける・回る点の影・e のときだけ。実例「オイラーの等式」（θ = π・着く点 = −1・1 を足すと = 0）を置き、回転の掛け算・代数学の基本定理・オイラーの等式がたたんだもの・美と線で結び、制約は「e の iθ 乗を「e を iθ 回掛ける」と読まない」。">
-<rect width="1200" height="796" fill="#ffffff"/>
-<rect x="335.0" y="110" width="530" height="358" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">オイラーの式</text>
-<rect x="335.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="410.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="410.0,70 410.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M402.0,94.0 L410.0,110 L418.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="420.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="335.0" y1="178" x2="865.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 796" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="クラス「オイラーの式」。性質は、式（e^iθ = cos θ + i sin θ）・指すもの（半径 1 の円の上を、道のり θ だけ回った点を、指数の形で書いたもの、«教科書の事実»）・大きさ 1 の数を掛け続ける・回る点の影・e のときだけ。実例「オイラーの等式」（θ = π・着く点 = −1・1 を足すと = 0）を置き、回転の掛け算・代数学の基本定理・オイラーの等式がたたんだもの・美と線で結び、制約は「e の iθ 乗を「e を iθ 回掛ける」と読まない」。">
+<rect width="1440" height="796" fill="#ffffff"/>
+<rect x="584.4" y="110" width="511.2" height="358" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">オイラーの式</text>
+<rect x="584.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="659.4" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="659.4" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="659.4,70 659.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M651.4,94.0 L659.4,110 L667.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="669.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="584.4" y1="178" x2="1095.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#角度を指数に置くオイラーの式" aria-label="性質「式」の章へ"><title>性質「式」の章へ</title>
-<rect class="uml-link__hit" x="341.0" y="185" width="518" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="353.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">式：e^iθ = cos θ + i sin θ</text>
+<rect class="uml-link__hit" x="590.4" y="185" width="499.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="602.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">式 = e^iθ = cos θ + i sin θ</text>
 </a>
-<text x="353.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">指すもの：円の上を θ 回った点</text>
-<text x="851.0" y="275" font-size="14" text-anchor="end" fill="#334155">«教科書の事実»</text>
+<text x="602.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 指すもの = 円の上を θ 回った点</text>
 <a class="uml-link" href="#同じ数を掛け続けると回り続けることがある" aria-label="性質「大きさ 1 の数を掛け続ける」の章へ"><title>性質「大きさ 1 の数を掛け続ける」の章へ</title>
-<rect class="uml-link__hit" x="341.0" y="297" width="518" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="353.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">大きさ 1 の数を掛け続ける：回り続ける</text>
+<rect class="uml-link__hit" x="590.4" y="297" width="499.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="602.4" y="331" font-size="19" text-anchor="start" fill="#0f172a">大きさ 1 の数を掛け続ける = 回り続ける</text>
 </a>
 <a class="uml-link" href="#回る点の影は波になる" aria-label="性質「回る点の影」の章へ"><title>性質「回る点の影」の章へ</title>
-<rect class="uml-link__hit" x="341.0" y="353" width="518" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="353.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">回る点の影：横が cos θ、縦が sin θ の波</text>
+<rect class="uml-link__hit" x="590.4" y="353" width="499.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="602.4" y="387" font-size="19" text-anchor="start" fill="#0f172a">回る点の影 = 横が cos θ、縦が sin θ の波</text>
 </a>
 <a class="uml-link" href="#角度を指数に置くオイラーの式" aria-label="性質「e のときだけ」の章へ"><title>性質「e のときだけ」の章へ</title>
-<rect class="uml-link__hit" x="341.0" y="409" width="518" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="353.0" y="443" font-size="19" text-anchor="start" fill="#0f172a">e のときだけ：回る角度が道のり θ とちょうど合う</text>
+<rect class="uml-link__hit" x="590.4" y="409" width="499.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="602.4" y="443" font-size="19" text-anchor="start" fill="#0f172a">e のときだけ = 回る角度が道のり θ とちょうど合う</text>
 </a>
 <a class="uml-link" href="rotation-multiplication.html" aria-label="回転の掛け算のページへ"><title>回転の掛け算のページへ</title>
-<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">回転の掛け算</text>
-<text x="145" y="86" font-size="12" text-anchor="middle" fill="#334155">i を掛けると 90 度回ることを、</text>
-<text x="145" y="100" font-size="12" text-anchor="middle" fill="#334155">数直線から一歩ずつ説明する</text>
-<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">回転の掛け算</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 335.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="238" y="44.0" font-size="13" text-anchor="start" fill="#334155">i を掛けると 90 度回ることを、</text>
+<text x="238" y="59.0" font-size="13" text-anchor="start" fill="#334155">数直線から一歩ずつ説明する</text>
+<polyline points="230,66.0 476,66.0 584.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="fundamental-theorem-of-algebra.html" aria-label="代数学の基本定理のページへ"><title>代数学の基本定理のページへ</title>
-<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">代数学の基本定理</text>
-<text x="145" y="184" font-size="12" text-anchor="middle" fill="#334155">zⁿ = 1 の答えを、オイラーの式で書ける</text>
-<path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">代数学の基本定理</text>
+<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,165.0 335.0,165.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="238" y="143.0" font-size="12" text-anchor="start" fill="#334155">zⁿ = 1 の答えを、オイラーの式で書ける</text>
+<polyline points="230,150.0 476,150.0 584.4,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="euler-unfolded.html" aria-label="オイラーの等式がたたんだもののページへ"><title>オイラーの等式がたたんだもののページへ</title>
-<rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="252" font-size="14" text-anchor="middle" fill="#0f172a">オイラーの等式がたたんだもの</text>
-<text x="145" y="270" font-size="12" text-anchor="middle" fill="#334155">四元数の側を基本に置いて並べ直し、</text>
-<text x="145" y="284" font-size="12" text-anchor="middle" fill="#334155">等式がたたんでいたものを開く</text>
-<path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="231.0" font-size="14" text-anchor="middle" fill="#0f172a">オイラーの等式がたたん</text>
+<text class="uml-link__name" x="125.0" y="248.0" font-size="14" text-anchor="middle" fill="#0f172a">だもの</text>
+<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,257.0 335.0,257.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="238" y="212.0" font-size="13" text-anchor="start" fill="#334155">四元数の側を基本に置いて並べ直し、</text>
+<text x="238" y="227.0" font-size="13" text-anchor="start" fill="#334155">等式がたたんでいたものを開く</text>
+<polyline points="230,234.0 476,234.0 584.4,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="beauty.html" aria-label="美のページへ"><title>美のページへ</title>
-<rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">美</text>
-<text x="145" y="362" font-size="12" text-anchor="middle" fill="#334155">数学者たちが、オイラーの等式を美しいと</text>
-<text x="145" y="376" font-size="12" text-anchor="middle" fill="#334155">呼んできた</text>
-<path transform="translate(250 320) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">美</text>
+<path transform="translate(210 296) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,349.0 335.0,349.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<text x="435.0" y="524" font-size="16" text-anchor="start" fill="#334155">実例</text>
-<rect x="435.0" y="538" width="330" height="142" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="600.0" y="570" font-size="19" text-anchor="middle" fill="#0f172a">オイラーの等式 : オイラーの式</text>
-<line x1="464" y1="576" x2="736" y2="576" stroke="#0f172a" stroke-width="1.5"/>
-<text x="453.0" y="608" font-size="17" text-anchor="start" fill="#0f172a">θ = π（半周）</text>
-<text x="453.0" y="638" font-size="17" text-anchor="start" fill="#0f172a">着く点 = −1</text>
-<text x="453.0" y="668" font-size="17" text-anchor="start" fill="#0f172a">1 を足すと = 0</text>
-<rect x="20" y="720" width="1160" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="238" y="296.0" font-size="13" text-anchor="start" fill="#334155">数学者たちが、オイラーの等式を美し</text>
+<text x="238" y="311.0" font-size="13" text-anchor="start" fill="#334155">いと呼んできた</text>
+<polyline points="230,318.0 476,318.0 584.4,318.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="675.0" y="524" font-size="16" text-anchor="start" fill="#334155">実例</text>
+<rect x="675.0" y="538" width="330" height="142" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="840.0" y="570" font-size="19" text-anchor="middle" fill="#0f172a">オイラーの等式 : オイラーの式</text>
+<line x1="704" y1="576" x2="976" y2="576" stroke="#0f172a" stroke-width="1.5"/>
+<text x="693.0" y="608" font-size="17" text-anchor="start" fill="#0f172a">θ = π（半周）</text>
+<text x="693.0" y="638" font-size="17" text-anchor="start" fill="#0f172a">着く点 = −1</text>
+<text x="693.0" y="668" font-size="17" text-anchor="start" fill="#0f172a">1 を足すと = 0</text>
+<path class="uml-link__edge" d="M20 720H1408L1420 732V776H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 720V732H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="754" font-size="17" text-anchor="start" fill="#0f172a">{e の iθ 乗を「e を iθ 回掛ける」と読まない}</text>
-<polyline points="865.0,448 1192,448 1192,748.0 1180,748.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1095.6,448 1432,448 1432,748.0 1420,748.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>オイラーの式を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

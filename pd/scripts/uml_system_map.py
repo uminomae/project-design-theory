@@ -132,7 +132,8 @@ def draw(md, start):
     o, y = [], [top]
 
     def em(s):
-        return sum(0.6 if ord(c) < 0x2E80 else 1.0 for c in s)
+        k = sum(1 for c in s if ord(c) < 0x2E80)  # 小数を一字ずつ足さない（uml_class_marks.ems と同じわけ）
+        return (len(s) - k) + k * 0.6
 
     def text(x, yy, s, size=fs, **k):
         at = "".join(f' {a.replace("_", "-")}="{v}"' for a, v in k.items())

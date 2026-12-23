@@ -43,7 +43,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from uml_class_marks import LINES  # noqa: E402  線の色は、どの図も一か所から取る
+from uml_class_marks import LINES, ems  # noqa: E402  線の色は、どの図も一か所から取る
 
 MARK = re.compile(r"<!--UML:operations (.+?)-->")
 ON = re.compile(r"<!--UML:on (.+?)-->")
@@ -244,7 +244,7 @@ def steps(md):
 
 def _em(s):
     """字の幅の見積もり（全角を 1、半角を 0.6 字）"""
-    return sum(0.6 if ord(c) < 0x2E80 else 1.0 for c in s)
+    return ems(s)
 
 
 def _two_lines(t, fs, room):

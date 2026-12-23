@@ -162,7 +162,8 @@ NAME = 36  # 区画の名の箱の幅（右の端に置く）
 
 
 def width(s, size):
-    return sum(size if ord(c) > 0x2000 else size * .58 for c in s)
+    k = sum(1 for c in s if ord(c) <= 0x2000)  # 小数を一字ずつ足さない（uml_class_marks.ems と同じわけ）
+    return (len(s) - k) * size + k * size * .58
 
 
 def wrap(s, size, w):
