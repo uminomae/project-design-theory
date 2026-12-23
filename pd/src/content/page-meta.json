@@ -300,6 +300,9 @@
   "reader/ldd-compare.html": [
    "tests"
   ],
+  "reader/ldd-concept-en.html": [
+   "class"
+  ],
   "reader/ldd-concept.html": [
    "class"
   ],

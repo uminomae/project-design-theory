@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - Love駆動開発と呼びたいもの β を目次と部品に分ける設計（knowledge/research/love-driven-dev/PLAN-split-into-parts.md）で、Love駆動開発という語の概念ページとして立てた（2026-12-20）。読み物から章を 1 章ずつ、中身を変えずに移す。元のページの古いアンカーは src/reader-flow.js がここへ送る
+  - 英語版 ldd-concept-en.html（Claude の訳・2026-12-23・工事中）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -41,6 +42,8 @@
     <meta name="pd-dita-note" content="pjdhiro：Love駆動開発の読み物を目次と部品に分けるときに、Love駆動開発という語をこのサイトでの意味で説明する概念ページとして立てた（四つのメタデータは pjdhiro が決めた。2026-12-20）">
     <title>Love駆動開発の定義 — 何を駆動源と見て、何を指す名前か | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/ldd-concept.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/ldd-concept.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="Love駆動開発とは何でしょうか。目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論です。動かしているものを、仮に Love と呼びたいものと置いています。このページは、語の来歴と切り出されたわけ、テスト駆動開発のような手法の名前との違い、一旦の定義、確かめて直す行程と年輪の二つの側面を見ます。">
     <meta property="og:title" content="Love駆動開発の定義 — 何を駆動源と見て、何を指す名前か">
@@ -98,6 +101,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="ldd-concept.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="ldd-concept-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -116,7 +123,7 @@
                 注記：読み物「Love駆動開発と呼びたいもの β」から、Love駆動開発という語の定義に関わる章を移して作ったページです。束ねた定義・創造の5段階・段階の受け取られ方は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>Love駆動開発の定義 <span class="reader-version" data-reader-version="1.024" title="版。直すたびに 0.001 上がります">ver. 1.024</span></h1>
+                <h1>Love駆動開発の定義 <span class="reader-version" data-reader-version="1.025" title="版。直すたびに 0.001 上がります">ver. 1.025</span></h1>
                 <p class="reader-subtitle">何を駆動源と見て、何を指す名前か</p>
             </header>
             <article class="reader-article prose-block">

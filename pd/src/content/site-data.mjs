@@ -867,7 +867,7 @@ export const TRANSLATIONS = {
     "shelfItem.aiComprehensionDebt": "<a href=\"./ai-collab/ai-comprehension-debt.html\">AI and comprehension debt: see as a whole where to borrow and where to repay (in Japanese)</a>",
     "shelfItem.loveTrajectory": "A Year of Making the App Called Me Readable",
     "shelfItem.businessWords": "<a href=\"./reader/business-words-en.html\" hreflang=\"en\">Love-Driven Development: Where Are the Words of Business Misunderstood?</a>",
-    "shelfItem.lddConcept": "<a href=\"./reader/ldd-concept.html\">Definition of Love-Driven Development (in Japanese)</a>",
+    "shelfItem.lddConcept": "<a href=\"./reader/ldd-concept-en.html\" hreflang=\"en\">Definition of Love-Driven Development (🚧 under construction)</a>",
     "shelfItem.lddCompare": "<a href=\"./reader/ldd-compare.html\">Love-Driven Development: Where It Looks Different from Other People's Theories (in Japanese)</a>",
     "shelfItem.lddDrivers": "<a href=\"./reader/ldd-drivers.html\">Love-Driven Development: What Has Management Studies Seen as the Driving Source? (in Japanese)</a>",
     "shelfItem.lddLove": "<a href=\"./reader/ldd-love.html\">Love-Driven Development: What I Want to Call Love (in Japanese)</a>",
