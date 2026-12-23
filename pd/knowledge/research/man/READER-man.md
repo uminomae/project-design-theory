@@ -1,4 +1,4 @@
-# 数学の関数の man
+# 数学の関数を、man の書き方で読む
 
 <div class="reader-lead glow-card" id="man-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で、Claude が数学の関数を、man（コンピュータの命令の説明書）の書き方につないで、関数ごとの説明書を作っています。</p>

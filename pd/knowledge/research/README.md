@@ -27,7 +27,7 @@
 | `anxiety/` | 「不安とは」（#135）。正本 `READER-anxiety.md`、新田信也の不安の定義の照合の記録は `README.md` |
 | `forgiveness-salvation/` | 「赦しと救いとは」（付箋帳 i20261118234114cox）。正本 `READER-forgiveness-salvation.md`、照合の状態と張り先の決めは `README.md`。調べの記録は `love-driven-dev/SURVEY-forgiveness-salvation-20261119.md` |
 | `anshin/` | 「安心とは」。正本 `READER-anshin.md`、安心の語が指してきたものの照合の記録は `SURVEY-01-what-anshin-points-to.md` |
-| `peirce-love-abduction/` | 「パースの創造的な愛と、アブダクション」。正本 `READER-peirce-love-abduction.md`、読んだ原典と照合の状態・残したことは `README.md` |
+| `peirce-love-abduction/` | 「パースの創造的な愛とアブダクションを、Love と呼びたいもので読む」。正本 `READER-peirce-love-abduction.md`、読んだ原典と照合の状態・残したことは `README.md` |
 | `creative-thinking/` | 「創造的思考とは」。正本 `READER-creative-thinking.md`、読んだ原典と照合の状態・残したことは `README.md` |
 | `hypothesis-thinking/` | 「仮説思考とは」（工事中・#270）。創造的思考とはの第二部・第三部を移して立てた概念ページ。正本 `READER-hypothesis-thinking.md`、移した経緯と照合の状態は `README.md` |
 | `beauty/` | 「美とは」。探索して追記していくページ。正本 `READER-beauty.md`、読んだ原典と照合の状態・追記の決まり・残したことは `README.md` |

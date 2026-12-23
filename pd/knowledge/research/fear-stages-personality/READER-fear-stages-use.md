@@ -11,7 +11,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="fear-stages-personality.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れから、自我の発達段階と性格をつないでみる</span><span class="reader-linkcard__sub">発達の段階・性格の型・パーソナリティ障害・心理的防衛機制を、恐れでつなぐ暫定の見取りを組んでいます</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">自我の発達段階と性格を、恐れから読む</span><span class="reader-linkcard__sub">発達の段階・性格の型・パーソナリティ障害・心理的防衛機制を、恐れでつなぐ暫定の見取りを組んでいます</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html</span></span>
 </a>
 </div>
 
@@ -61,7 +61,7 @@ pjdhiro がリソのエニアグラムで見てきたのは、どのくらい不
 
 手がかりの四つめでは、言葉がすれ違うとき、段階の違いも候補に入れました。段階ごとの受け取られ方は、「[心の状態で言葉はどう誤解されるのか](mind-state-words.html)」に、言葉ごとの表があります。ここでは、同じ形の表を、段階でなく恐れの種類で、試しに一枚だけ組んでみます。
 
-行には、「[恐れから、自我の発達段階と性格をつないでみる](fear-stages-personality.html)」の第二部の結び「[四つの見方を恐れでつなぐと、守りたい穴はこの種類にまとまる](fear-stages-personality.html#四つの見方を恐れでつなぐと守りたい穴はこの種類にまとまる)」で数え直した、守りたい穴の種類を置きます。数を先に決めた分け方ではなく、四つの見方が書く恐れを数え直して行き着いた種類で、恐れを守りたい穴と呼ぶこのページの言い方に、そのまま乗るからです。いまは 16 で、仮の結論です。言葉は、段階の表にもある三つ、「[計画](mind-state-words.html#msw-word-susumekata-plan)」「[進め方から見直そう](mind-state-words.html#msw-word-susumekata-minaoshi)」「[心理的安全性を高めよう](mind-state-words.html#msw-word-psychological-safety)」です。
+行には、「[自我の発達段階と性格を、恐れから読む](fear-stages-personality.html)」の第二部の結び「[四つの見方を恐れでつなぐと、守りたい穴はこの種類にまとまる](fear-stages-personality.html#四つの見方を恐れでつなぐと守りたい穴はこの種類にまとまる)」で数え直した、守りたい穴の種類を置きます。数を先に決めた分け方ではなく、四つの見方が書く恐れを数え直して行き着いた種類で、恐れを守りたい穴と呼ぶこのページの言い方に、そのまま乗るからです。いまは 16 で、仮の結論です。言葉は、段階の表にもある三つ、「[計画](mind-state-words.html#msw-word-susumekata-plan)」「[進め方から見直そう](mind-state-words.html#msw-word-susumekata-minaoshi)」「[心理的安全性を高めよう](mind-state-words.html#msw-word-psychological-safety)」です。
 
 <div class="tablefit ks-stack">
 
@@ -102,4 +102,4 @@ pjdhiro がリソのエニアグラムで見てきたのは、どのくらい不
 
 ## このページについて
 
-このページの四つの章は、「[恐れから、自我の発達段階と性格をつないでみる](fear-stages-personality.html)」の第三部「現場で、どう使うか」だったものです。見取りを組む部分と、使うときに確かめる部分を分けて置くため、2026-12-17 に一枚にしました。仮定と仮説は元のページに置き、このページからはリンクで呼びます。使うときの手がかりの並べ方と、守りたい穴ごとに三つの言葉の聞こえ方を推測した表は、Claude の案と試しです。
+このページの四つの章は、「[自我の発達段階と性格を、恐れから読む](fear-stages-personality.html)」の第三部「現場で、どう使うか」だったものです。見取りを組む部分と、使うときに確かめる部分を分けて置くため、2026-12-17 に一枚にしました。仮定と仮説は元のページに置き、このページからはリンクで呼びます。使うときの手がかりの並べ方と、守りたい穴ごとに三つの言葉の聞こえ方を推測した表は、Claude の案と試しです。

@@ -26,29 +26,29 @@
 
 <div><ul><li>このサイトへの当てはめ（テストコード）：<a href="site-knowledge-type.html">ナレッジタイプ：ページをコードの部品にたとえる</a></li><li>ナレッジタイプとは（自作ライブラリ）：<a href="knowledge-type.html">ナレッジタイプとは</a></li></ul></div>
 
-## C4 で見る：何が何に入り、どこで動くか
+## このサイトを、C4 モデルで読む：何が何に入り、どこで動くか
 
 <!--OPEN-->
 
 このサイトを、LLM エージェントに入れて使うソフトウェアと読みます。
 
-<div><ul><li>このサイトへの当てはめ（アダプタ）：<a href="site-c4.html">C4 で見る：何が何に入り、どこで動くか</a></li><li>C4 モデルとは（外部ライブラリ）：<a href="c4-model.html">C4 モデルとは</a></li></ul></div>
+<div><ul><li>このサイトへの当てはめ（アダプタ）：<a href="site-c4.html">このサイトを、C4 モデルで読む：何が何に入り、どこで動くか</a></li><li>C4 モデルとは（外部ライブラリ）：<a href="c4-model.html">C4 モデルとは</a></li></ul></div>
 
-## UML で見る：論の概念と、ファイルと使われ方
+## このサイトを、UML で読む：論の概念と、ファイルと使われ方
 
 <!--OPEN-->
 
 このサイトを、論の概念のモデルと読みます。
 
-<div><ul><li>このサイトへの当てはめ（アダプタ）：<a href="site-uml.html">UML で見る：論の概念と、ファイルと使われ方</a></li><li>UML とは（外部ライブラリ）：<a href="uml.html">UML とは</a></li></ul></div>
+<div><ul><li>このサイトへの当てはめ（アダプタ）：<a href="site-uml.html">このサイトを、UML で読む：論の概念と、ファイルと使われ方</a></li><li>UML とは（外部ライブラリ）：<a href="uml.html">UML とは</a></li></ul></div>
 
-## DITA で見る：一枚の中身の型
+## このサイトを、DITA で読む：一枚の中身の型
 
 <!--OPEN-->
 
 このサイトの公開ページを、読み手に伝える技術文書の集まりと読み、一枚に一つ、主の型を当てます。
 
-<div><ul><li>このサイトへの当てはめ（アダプタ）：<a href="site-dita.html">DITA で見る：一枚の中身の型</a></li><li>DITA とは（外部ライブラリ）：<a href="dita.html">DITA とは</a></li></ul></div>
+<div><ul><li>このサイトへの当てはめ（アダプタ）：<a href="site-dita.html">このサイトを、DITA で読む：一枚の中身の型</a></li><li>DITA とは（外部ライブラリ）：<a href="dita.html">DITA とは</a></li></ul></div>
 
 ## おまけ：魔導書で読む
 

@@ -602,9 +602,9 @@ e<sup>iπ</sup> = −1 は、赤道の上を 1 から半周回った所です。
 
 <span class="step-mark step-mark--math">数学では</span>数学のライブラリにも、e<sup>z</sup> を計算する関数 exp があり、説明書（help）が付いています。中身の厚さはライブラリでまちまちです。Python の cmath.exp は一行だけです。NumPy の exp には、複素数を大きさと位相に分ける説明と、図の例があります。Wolfram Language の Exp には、周期・応用・よくある落とし穴まで並んでいます。
 
-そうした厚めの説明書によく書かれている中身に、このページで見えるようにしたものを書き足した exp の説明書は、「[数学の関数の man](man.html#man-exp)」に置いています。<span class="help-add">色の付いた行</span>が、このページで見えるようにしたもの（回す軸・掛ける順番・二周で戻る回し手・球の上で・地図で読むと ほか）を書き足した所です。
+そうした厚めの説明書によく書かれている中身に、このページで見えるようにしたものを書き足した exp の説明書は、「[数学の関数を、man の書き方で読む](man.html#man-exp)」に置いています。<span class="help-add">色の付いた行</span>が、このページで見えるようにしたもの（回す軸・掛ける順番・二周で戻る回し手・球の上で・地図で読むと ほか）を書き足した所です。
 
-<p class="man-import-wrap"><a class="man-import" href="man.html#man-exp" data-import="man.html#man-exp-doc" data-import-title="exp(z) の説明書（数学の関数の man）">exp の説明書を開く</a></p>
+<p class="man-import-wrap"><a class="man-import" href="man.html#man-exp" data-import="man.html#man-exp-doc" data-import-title="exp(z) の説明書（数学の関数を、man の書き方で読む）">exp の説明書を開く</a></p>
 
 <span class="step-mark">見方</span>書き足した行の多くは、平面の上だけで使う限り、書かなくても困らないものです。オイラーの等式の一行でも、省かれています。立体へ持っていくと、省かれていたものが、四元数の式の中に出てきます。軸は引数として、順番と二周は式の形として出てきます。色の無い行だけでも exp は使えますが、なぜそうなるか、平面の外でどう使うかは、色の付いた行に書かれています。
 
@@ -613,7 +613,7 @@ e<sup>iπ</sup> = −1 は、赤道の上を 1 から半周回った所です。
 - Python 3 の `cmath.exp` の説明（docstring）は「Return the exponential value e\*\*z.」の一行（手元の Python で確かめた）。
 - NumPy の `exp` の説明は、ソースの [ufunc_docstrings.py](https://github.com/numpy/numpy/blob/main/numpy/_core/code_generators/ufunc_docstrings.py) にある。Notes の欄で、複素数の入力を e^a と e^{ib} に分け、e^{ib} = cos b + i sin b を大きさ 1 で周期的な位相と書き、複素平面の上の大きさと位相を描く例を載せている。
 - Wolfram Language の [Exp](https://reference.wolfram.com/language/ref/Exp.html) は、オイラーの公式への書き換え、2πi の周期、応用（微分方程式・確率と統計 ほか）、よくある落とし穴の欄を持つ。
-- 「数学の関数の man」の exp の説明書は、これらを書き写したものではなく、よく書かれる中身をまとめ直したもの。
+- 「数学の関数を、man の書き方で読む」の exp の説明書は、これらを書き写したものではなく、よく書かれる中身をまとめ直したもの。
 
 </details>
 

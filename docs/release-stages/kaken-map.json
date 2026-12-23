@@ -1,6 +1,6 @@
 {
  "counts": {
-  "pages": 257,
+  "pages": 258,
   "mapped_pages": 139,
   "sho": 296,
   "touched": 44,
@@ -8,7 +8,7 @@
   "chu_touched": 19,
   "dai": 13,
   "dai_touched": 8,
-  "unmapped_n": 118
+  "unmapped_n": 119
  },
  "dai": [
   {
@@ -2552,7 +2552,7 @@
   "love-driven-dev": "Love駆動開発と呼びたいもの β",
   "love-driven-dev-en": "What I Want to Call Love-Driven Development β",
   "love-history": "Love とは",
-  "man": "数学の関数の man",
+  "man": "数学の関数を、man の書き方で読む",
   "management-drivers": "経営学の考え方は、どこまで効くか",
   "mandeville-grumbling-hive-ja": "マンデヴィル『蜂の寓話』（1714）の詩「ぶつぶつ言う蜂の巣」を、日本語で読む",
   "mansel-limits-of-religious-thought-ja": "マンセル『宗教的思考の限界』（1858）の序文を、日本語で読む",
@@ -2569,7 +2569,7 @@
   "peirce-evolutionary-love-ja": "パース「進化的な愛」を、日本語で読む",
   "peirce-glassy-essence-ja": "パース「人間のガラスのような本質」を、日本語で読む",
   "peirce-law-of-mind-ja": "パース「心の法則」を、日本語で読む",
-  "peirce-love-abduction": "パースの創造的な愛と、アブダクション",
+  "peirce-love-abduction": "パースの創造的な愛とアブダクションを、Love と呼びたいもので読む",
   "personality": "性格とは",
   "psychological-safety": "心理的安全性とは",
   "psychological-safety-en": "What Is Psychological Safety",
@@ -2583,7 +2583,7 @@
   "witness": "目撃者とは",
   "witness-and-code": "自己は計算機科学で記述するとどうなるのか",
   "soft-skills": "ソフトスキル・非認知能力とは",
-  "stages-defense": "自我の発達段階と心理的防衛機制",
+  "stages-defense": "自我の発達段階と心理的防衛機制を、海の像で読む",
   "method-design": "プロジェクトの進め方をデザインする — どの管理手法を採るか",
   "method-frameworks": "経営学の分析の枠組みを、いつ・どう使うか — 進め方を組むときの点検の道具として",
   "situation-analysis": "プロジェクトの現状を、どう分析するか — 現状分析の手法の案内",

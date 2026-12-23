@@ -39,7 +39,7 @@ pjdhiro は、この「なろうとする」で、なってしまうという受
 
 <details><summary>詳しく — 経営学が書いてきた道筋と、まだ分かっていないこと</summary>
 
-経営学やプロジェクトマネジメントは、構想が言葉になってからの道筋を、細かく書いてきました。目的を定め、計画を立て、人や資源を集め、進み具合を確かめて直していく。こうした記述は、多くの場面でそのまま効きます。どの考え方が何を駆動源にしてきたかは、次の章「[経営学は、何を駆動源と見てきたか](#ldd-management)」に一覧にしました。
+経営学やプロジェクトマネジメントは、構想が言葉になってからの道筋を、細かく書いてきました。目的を定め、計画を立て、人や資源を集め、進み具合を確かめて直していく。こうした記述は、多くの場面でそのまま効きます。どの考え方が何を駆動源にしてきたかは、「[経営学は、何を駆動源と見てきたか](ldd-drivers.html#ldr-seven)」に一覧にしました。
 
 このページは、構想そのものについて、なぜ湧くのか、どこで、誰に、いつ、何から、どのように湧くのか、という 5W1H を問います。事業の機会が発見されるのかつくられるのかは、起業研究でも議論が続いています（Shane と Venkataraman は 2000 年に機会の発見・評価・活用を軸に分野を枠づけ、Alvarez と Barney は 2007 年に発見と創造の二つの見方を並べました）。
 
@@ -81,86 +81,20 @@ pjdhiro は、この「なろうとする」で、なってしまうという受
 
 <!--OPEN-->
 
-Love駆動開発を説明するとき、pjdhiro は、次の問いに答えることを、説明の芯に置いてきました。
+<a id="ldd-management"></a>プロジェクトの駆動源は、何でしょうか。経営学は、市場と競争、会社の資源、目標と計画、行動からの学び、組織の文化、人の意欲、起業家の心と、いろいろなところを駆動源と見てきました。
 
-<a id="ldd-management"></a><strong>pjdhiro の問い：</strong>プロジェクトの駆動源は何？
+どの考え方も、合う場面ではよく効きます。けれど重ねてみると、群盲象のたとえのように、まだ何かが欠けているように感じます。Love駆動開発が追っているのは、起業家の心のさらに背後で、心を動かしているものです。
 
-イングランドのプレミアリーグで、レスター・シティは 2016 年、クラウディオ・ラニエリ監督のもとでリーグを制しました。その九か月後、チームは残り 13 試合で降格圏まで勝ち点 1 の位置にいて、クラブはラニエリを解任しました。クラブは声明で、ラニエリがクラブの歴史で最も成功した監督であることは疑いない、と書いています。
+この章の本文は、別のページに分けました。
 
-優勝の年と次の年は、何が違ったのでしょうか。主力の選手が抜けたのか、相手に研究されたのか、目標や練習の計画が変わったのか、監督の熱意が空回りしたのか、優勝の年は運が良かったのか。説明はいくつも出てきて、どれも少しずつ当たっていそうです。それでも、どれか一つでは足りず、並べて足しても、同じ監督と同じクラブの伝統のもとでここまで変わったことには、説明しきれない何かが残ります。
-
-経営学も、市場と競争、会社の資源、目標と計画、行動からの学び、組織の文化、人の意欲など、いろいろなところを駆動源と見てきました。レスターについて並べた説明は、それぞれ次の駆動源に当たります。
-
-<div class="tablefit cols-2">
-
-| 並べた説明 | 経営学で見る駆動源 |
-|---|---|
-| 主力の選手が抜けた | 会社の資源 |
-| 相手に研究された | 市場と競争 |
-| 目標や練習の計画が変わった | 目標と計画 |
-| 監督の熱意が空回りした | 人の意欲 |
-
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ldd-drivers.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：経営学は、何を駆動源と見てきたか</span><span class="reader-linkcard__sub">優勝の翌年に崩れたチームの例と、七つの駆動源の表。Love駆動開発は、その表をどう読むのか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-drivers.html</span></span>
+</a>
 </div>
 
-どの考え方も、合う場面ではよく効きます。けれど重ねてみると、群盲象のたとえのように、どれも象の一部に確かに触れているのに、まだ何かが欠けているように感じます。外から内へ下りていくと、最後は起業家の心に行き着きます。Love駆動開発が追っているのは、その心のさらに背後で、心を動かしているものです。
-
-### 七つの駆動源と、よく効く状況
-
-下の表は、代表的な考え方を、何を駆動源と見ているかで七つに分けたものです。外の環境から人の内側への順に並べ、右端の列に、それぞれがよく効く状況を書きました。
-
-<div class="tablefit cols-3">
-
-| 駆動源 | 代表する考え方 | 効果的な状況 |
-|---|---|---|
-| 外部環境（市場、競争、顧客、利害関係者、より広い環境） | 株主価値の最大化、競争戦略、破壊的イノベーション、マーケティング（コトラー）、ステークホルダー理論、環境学派 | 外から来る力が、人の引き寄せられていく向きと揃っている限りでの正解 |
-| 内部の資源 | 資源ベース理論（VRIO） | 資源を生かす人が引き寄せられている限りでの正解 |
-| 先に決めた到達点（目標、計画、効率） | 目標管理（MBO）、OKR、経営計画、科学的管理法、リーン生産 | 到達点がどこから湧いたかを問わない限りでの正解 |
-| 行為と学習 | リーン・スタートアップ、リアル・オプション、創発戦略 | 何を確かめ、どこへ動くかが湧き続けている限りでの正解 |
-| 集団の共有（規範、文化、存在意義） | 企業倫理、コンプライアンス、CSR、組織文化、知識創造理論（野中）、パーパス経営 | 集まりが開いていて、共有が湧き続けている限りでの正解 |
-| 人の内側（共感、意欲、判断） | デザイン思考、動機づけ理論、合理的選択 | 共感や意欲がどこから湧くかを問わない限りでの正解 |
-| 起業家の心（ビジョン、欲、本能） | アントレプレナー学派、エフェクチュエーション | その心が何に動かされているかを問わない限りでの正解 |
-
-</div>
-
-<details><summary>詳しく — 七つの表の読み方と出典</summary>
-
-一人が触れたところだけを見て、そこに象の全体があると思うと、言葉は中身の抜けたバズワードになっていきます。Love駆動開発がしようとしているのは、まだ触れられていないところに触れてみることです。
-
-起業家の心では、ビジョンも、欲も、本能も、駆動源として確かに働いています。理論を何十年も更新してきたコトラーや野中郁次郎の歩みも、重心が、人の思いや価値観の側へ寄ってきたように見えます。pjdhiro が読んできた経営学の本は、独立ページ「[影響を受けた経営学](influences-management.html)」に、読んだ版と pjdhiro の印象で並べています（工事中）。
-
-表の考え方を一つずつ、よく効く場面と、正解として広げたときに起きやすい取り違えで見た表は、[経営学の考え方は、どこまで効くか](management-drivers.html)に書いています。
-
-<details><summary>出典</summary>
-
-<!--REF:経営学・起業研究-->
-
-出典：Mintzberg, Ahlstrand & Lampel (1998) *Strategy Safari*（独訳 *Strategy Safari. Der Wegweiser durch den Dschungel des strategischen Managements*, 訳 J. T. A. Wegberg, FinanzBuch Verlag, 2012 の、[出版社の試し読みの Wayback の記録](https://web.archive.org/web/20191020102857/https://www.m-vg.de/mediafiles/Leseprobe/9783898796750.pdf)（2019 年 10 月 20 日）で本文照合済（訳）。冒頭のサックスの詩 pp.15–17）／Saxe "The Blind Men and the Elephant"（[Wikisource にあるパブリックドメインの](https://en.wikisource.org/wiki/The_Poems_of_John_Godfrey_Saxe/The_Blind_Men_and_the_Elephant) *The Poems of John Godfrey Saxe*（1872 年）の版で本文照合済。スキャンの 279–281 枚目）／Kotler, Kartajaya & Setiawan (2010) *Marketing 3.0*（[出版社 Wiley の試し読みで本文照合済。第 1 章 p.4](https://media.wiley.com/product_data/excerpt/24/04705988/0470598824.pdf)）・(2021) *Marketing 5.0*（[出版社 Wiley の試し読みで本文照合済。第 1 章 pp.3・5](https://catalogimages.wiley.com/images/db/pdf/9781119668510.excerpt.pdf)）／野中・勝見 (2020)『共感経営』（版元の日経BP が[日経BOOKプラスで 2023 年 1 月 20 日に公開した「はじめに」](https://bookplus.nikkei.com/atcl/column/032900009/011300261/)で本文照合済）。表の分け方と「効果的な状況」の列は、Claude による整理です。／レスター・シティの例：UEFA「[Premier League champions Leicester sack Ranieri](https://www.uefa.com/uefachampionsleague/news/0236-0e96579ac381-9a18124c9a02-1000--premier-league-champions-leicester-sack-ranieri)」（2017 年 2 月 23 日。優勝から九か月後の解任・残り 13 試合で降格圏まで勝ち点 1・クラブの声明）で本文照合済。
-
-</details>
-
-</details>
-
-<details class="pd-column" id="ldd-blind-elephant"><summary>群盲象を評す</summary>
-
-戦略の見方は一つではありません。ミンツバーグたちは『戦略サファリ』（1998 年）の冒頭に、サックスの詩「群盲象を評す」を置きました。目の見えない人たちが象に触れ、鼻に触れた人は蛇、膝に触れた人は木のようだと言う詩です。物語は、みな一部は正しく、みな全体を取り違えていた、と結ばれます。（参考：[ミンツバーグの学派を、駆動源と創造の流れで見る](mintzberg-schools.html)）
-
-このたとえ話そのものの起こりと広がりは、日本語版 Wikipedia の項「[群盲象を評す](https://ja.wikipedia.org/wiki/%E7%BE%A4%E7%9B%B2%E8%B1%A1%E3%82%92%E8%A9%95%E3%81%99)」が説明しています。この話は、一つの面だけで全体を言い切ってしまうことを示すために、宗教や科学の場でも引かれてきました。
-
-インドの宗教家ラーマクリシュナは、1883 年 3 月 11 日の自分の誕生日の集まりで、その場にいたヴィシュヌ派の宗教者に、自分の宗派だけが正しいと言い争う人たちのことを語るときに、この話をしました。神の一つの面だけを見た人は、神をその面に限ってしまう、と言います。
-
-物理学者のボームは、教科書『量子論』（1951 年）で、光の粒子と波のふるまいを説明するところで、この話を引きました（[物理と、構造はどこまで似ているか](#ldd-physics)）。
-
-イドリース・シャーは、この話を、科学者たちが拡大された皮のような表面の映像を前に議論を続け、カメラが引いていくと、それが象だったと分かる話に書き直しました。シャーの書き直した話を、リチャード・ウィリアムスが 1965 年に短いアニメの映画にしました（台本は、シャーの財団の説明ではシャーによるもの）。話は、1970 年の本『The Dermis Probe』の題の話に収められています。
-
-<details><summary>出典</summary>
-
-<!--REF:経営学・起業研究-->
-
-出典：ラーマクリシュナの話：M（Mahendranath Gupta）の記録を Swami Nikhilananda が英訳した *The Gospel of Sri Ramakrishna*（英訳は 1942 年。マドラスの Sri Ramakrishna Math の版を、[Digital Library of India の写し](https://archive.org/details/in.ernet.dli.2015.462256)で本文照合済。1883 年 3 月 11 日の段 p.191）／Bohm (1951) *Quantum Theory*, Prentice-Hall（Dover の復刻〔1951 年版をそのまま再刊したもの〕を、[Google ブックスの出版社の試し読み](https://books.google.co.jp/books?id=GKVGDwAAQBAJ&pg=PA26)で本文照合済。p.26）／Shah (1970) *The Dermis Probe*（[イドリース・シャー財団が無料で公開している 2016 年の版](https://idriesshahfoundation.org/pdfviewer/the-dermis-probe/)で本文照合済。映画の注 p.xi、題の話 pp.1–3）。
-
-</details>
-
-</details>
+<!--MOVED-ANCHORS:ldd-drivers.html-->
 
 ## Love駆動開発は、何を駆動源と見るのか
 
@@ -213,7 +147,7 @@ Love と呼びたいもの、と言っても、Love という言葉が指すも�
 | 育てる心や行い | すべての生きものへ限りなく広げる心（慈経）。楽を与え、苦を抜く心（『大智度論』）。言葉として外に出る行い（道元の愛語）。命じられる掟（新約聖書） |
 | 欠けているものを求める欲求 | プラトン『饗宴』の、ソクラテスの問答 |
 | 関係 | 互いに善を願い、それを互いに知っている友愛（アリストテレス）。母親役の人への子の結びつき（ボウルビィが、そのでき方を問うたもの） |
-| 世界を動かす原理や力 | 四つの根を一つに集める働き（エンペドクレス）。太陽とほかの星を動かす愛（ダンテ）。進化の様式（パース。独立ページ「[パースの創造的な愛と、アブダクション](peirce-love-abduction.html)」） |
+| 世界を動かす原理や力 | 四つの根を一つに集める働き（エンペドクレス）。太陽とほかの星を動かす愛（ダンテ）。進化の様式（パース。独立ページ「[パースの創造的な愛とアブダクションを、Love と呼びたいもので読む](peirce-love-abduction.html)」） |
 | 重さ | 自分を運ぶ重さ（アウグスティヌス） |
 | 神そのもの | 「神は愛である」（ヨハネの手紙一） |
 | 成分の組み合わせ | 親密・情熱・決定／コミットメントの三つ（スタンバーグ） |
@@ -722,7 +656,7 @@ pjdhiro は、重力、海と波と渦、粒でできた場、臍の緒、ワー
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="peirce-love-abduction.html#pa-similar">
 <img class="reader-linkcard__thumb" src="../assets/ogp/peirce-love-abduction.png" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">パースの創造的な愛と、アブダクション：パースと、似ているのではないか</span><span class="reader-linkcard__sub">近いところと違うところの表、原文の鍵の文、原典を読む順。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html#pa-similar</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">パースの創造的な愛とアブダクションを、Love と呼びたいもので読む：パースと、似ているのではないか</span><span class="reader-linkcard__sub">近いところと違うところの表、原文の鍵の文、原典を読む順。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html#pa-similar</span></span>
 </a>
 </div>
 
@@ -730,7 +664,7 @@ pjdhiro は、重力、海と波と渦、粒でできた場、臍の緒、ワー
 
 <!--REF:哲学-->
 
-C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200。進化の三つの様式（tychasm・anancasm・agapasm）と、前の二つを agapasm の退化した形とする文、愛の運動は円いという文を、[The Monist 第 3 巻第 2 号の原誌（Internet Archive）](https://archive.org/details/sim_monist_1893-01_3_2)と、再録の [Cohen 編『Chance, Love, and Logic』（1923・パブリックドメイン）](https://archive.org/details/chanceloveandlog00peiruoft)で本文と照らしました。直接の努力・持つ前の引き寄せ・憎しみを反対物に持たない愛の箇所と頁は、独立ページ「[パースの創造的な愛と、アブダクション](peirce-love-abduction.html#pa-love)」に置いています。全文の日本語訳を原文と並べたページは「[パース「進化的な愛」を、日本語で読む](../translations/peirce-evolutionary-love-ja.html)」です（訳は Claude によるもので、人の校閲はまだです）。
+C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200。進化の三つの様式（tychasm・anancasm・agapasm）と、前の二つを agapasm の退化した形とする文、愛の運動は円いという文を、[The Monist 第 3 巻第 2 号の原誌（Internet Archive）](https://archive.org/details/sim_monist_1893-01_3_2)と、再録の [Cohen 編『Chance, Love, and Logic』（1923・パブリックドメイン）](https://archive.org/details/chanceloveandlog00peiruoft)で本文と照らしました。直接の努力・持つ前の引き寄せ・憎しみを反対物に持たない愛の箇所と頁は、独立ページ「[パースの創造的な愛とアブダクションを、Love と呼びたいもので読む](peirce-love-abduction.html#pa-love)」に置いています。全文の日本語訳を原文と並べたページは「[パース「進化的な愛」を、日本語で読む](../translations/peirce-evolutionary-love-ja.html)」です（訳は Claude によるもので、人の校閲はまだです）。
 
 </details>
 
@@ -751,23 +685,7 @@ C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200。進�
 </a>
 </div>
 
-<details><summary>詳しく — 経営学の駆動源も、同じ歪みの中の渦</summary>
-
-「[経営学は、何を駆動源と見てきたか](#ldd-management)」の表には、市場や目標や意欲や起業家の心が、駆動源として並んでいます。pjdhiro は、千年続く家業の創業者を分析する仕組みは無く、せいぜい三代くらいだ、という話に続けて、こう言っています。
-
-<strong>pjdhiro の見方：</strong>なので経営学とか経営という概念も渦なんですよ
-
-どのプロジェクトでも、人は場の歪みの中で、意図しきれず、コントロールしきれないまま動いています。
-
-表の「人の内側」の行は、共感や意欲がどこから湧くかを問わない限りでの正解、としていました。この見方では、意欲も、内発的動機と呼ばれるものも、同じ歪みの中の渦で、湧くもとは、上の欠けです（「事業の言葉は、どこで誤解されるか」の「[内発的動機](business-words.html#ldd-intrinsic)」）。
-
-この段を読んで、pjdhiro は、起業家の心について視点を一つ足しました。
-
-<a id="ldd-drift"></a><strong>pjdhiro の見方：</strong>ここに加えたいと思う視点がある。起業家と呼ばれる性格や身体的特徴は、「同等のものの現れ」でないか？ということ。例えばLoveに駆動されて成果と呼ばれる方向に向かうのは人類共通として、でも、お金や名誉や権力の方向にドリフトする人もいれば、知識や子孫のようなお金にならないものに引き寄せられる人もいる。この「性格」と呼ばれそうな現象を等価に扱いたい。善悪ではなく、それぞれの現れであること。それの理解は「受容」につながる。もちろん多様性という分離の認識にも。
-
-性格を心理防衛の強弱・傾向と見る pjdhiro の見方は、「[心理的防衛機制とは](defense-mechanisms.html#ldd-defense)」にあります。
-
-</details>
+経営学が駆動源と見てきたものも、同じ場の歪みの中で見られます。その話は、「[Love駆動開発では、七つの背後で動かしているものを見る](ldd-drivers.html#love駆動開発では七つの背後で動かしているものを見る)」にあります。
 
 欠けの感じは、いつも創ることへ向かうとはかぎりません。逸れていくときのことは、「[欠けが、創ることから逸れるとき](lack.html#ldd-kesson-drift)」にあります。
 
@@ -1125,6 +1043,7 @@ Love駆動開発は、手順の形をとりません。pjdhiro は、Love駆動�
 | Love駆動開発の見る開発と、その広さ（第七部の章を分けたもの） | [開発をどう見るか](ldd-development.html) |
 | 開発という語が、辞書や研究でどう言われてきたか（第七部の章を分けて、概念ページに組み直したもの） | [開発とは](development.html) |
 | 人は何で世界を切り取っているのか、生存と信頼の二つの信号（第三部の二つの章を分けたもの） | [生存と信頼の信号とは](survival-trust-signals.html) |
+| 経営学の考え方は、何をプロジェクトの駆動源と見てきたか、Love駆動開発はそれをどう読むか（第一部の章と、第六部の畳みを分けたもの） | [経営学は、何を駆動源と見てきたか](ldd-drivers.html) |
 | 何かが足りないと感じるのは、何なのか（第三部の章と、第六部の畳みを分けたもの） | [欠けとは](lack.html) |
 | 価値は、どこで生まれるのか（第三部の章を分けたもの） | [価値とは](value.html) |
 | 人の心の、いまの状態 | [心の現状分析手法](psyche-asis.html) |
@@ -1134,7 +1053,7 @@ Love駆動開発は、手順の形をとりません。pjdhiro は、Love駆動�
 | 構想・心の言葉・価値創造の三つの言葉で、受け取った言葉を確かめる（第七部の章を分けたもの） | [事業の言葉は、どこで誤解されるか](business-words.html) |
 | 教育・計算機科学・哲学・禅・数学の五つの視点から見る（第八部の五つの章を分けたもの） | [Love駆動開発：五つの視点で見る](ldd-viewpoints.html) |
 | Love と呼びたいものとは何か・何でないか・どういう面を持つか・プロジェクトの駆動源とのつながり（第六部の章を分けて、概念ページに組み直したもの） | [Love と呼びたいもの](ldd-love.html) |
-| 同じものを、パースはどう書いていたか（第六部の章を分けたもの） | [パースの創造的な愛と、アブダクション](peirce-love-abduction.html) |
+| 同じものを、パースはどう書いていたか（第六部の章を分けたもの） | [パースの創造的な愛とアブダクションを、Love と呼びたいもので読む](peirce-love-abduction.html) |
 | 受け取った言葉や数字を確かめるやり方と、その効き目・役立つ場面（第七部・第八部の章を分けたもの） | [入力を整える](ldd-input.html) |
 | 心の鍛え方と、修行の仕方（第八部の章を分けたもの） | [鍛える・修行する](ldd-practice.html) |
 | 信頼と安心は、似たものと、どう違うのか（第五部の章を移したもの） | [信頼とは](trust.html) |
@@ -1175,9 +1094,9 @@ Love駆動開発は、手順の形をとりません。pjdhiro は、Love駆動�
 
 | 並べた論<span class="nw">（本文の章・分けたページ）</span> | <span class="nw">近く見える</span><span class="nw">ところ</span> | <span class="nw">違って見える</span><span class="nw">ところ</span> |
 |---|---|---|
-| 経営学の考え方（[経営学は、何を駆動源と見てきたか](#ldd-management)・[Love駆動開発の定義：なぜ、Love駆動開発という語が切り出されたのか](ldd-concept.html#ldd-what)） | どの考え方も、効く状況では正解と見ている | 目標や意欲や構想が、なぜ発生するのかを、もう一段探している |
+| 経営学の考え方（[経営学は、何を駆動源と見てきたか](ldd-drivers.html)・[Love駆動開発の定義：なぜ、Love駆動開発という語が切り出されたのか](ldd-concept.html#ldd-what)） | どの考え方も、効く状況では正解と見ている | 目標や意欲や構想が、なぜ発生するのかを、もう一段探している |
 | フロイトの、アインシュタインへの返事（[Love と呼びたいものは、何でないか](ldd-love.html#ldd-love-not)） | 特定の相手を自分のものにしようとする愛の欲動は、支配しようとする欲動を混ぜて借りる、と書いている | フロイトは、二つを別の欲動として書いている。pjdhiro は、権力欲や支配欲のようなものも Love の一面だと予想している |
-| パースの「進化的な愛」（[パースの創造的な愛と、アブダクション：パースと、似ているのではないか](peirce-love-abduction.html#pa-similar)） | 意図や努力だけでは育たない。形になる前から引き寄せられる。対立するものも、一面として抱く | パースの愛は、善い行き先を持つ。pjdhiro は「善悪、合理性は無いのではないか？」と問うている。パースは宇宙論として論じ、この読み物は pjdhiro の体験から出発する |
+| パースの「進化的な愛」（[パースの創造的な愛とアブダクションを、Love と呼びたいもので読む：パースと、似ているのではないか](peirce-love-abduction.html#pa-similar)） | 意図や努力だけでは育たない。形になる前から引き寄せられる。対立するものも、一面として抱く | パースの愛は、善い行き先を持つ。pjdhiro は「善悪、合理性は無いのではないか？」と問うている。パースは宇宙論として論じ、この読み物は pjdhiro の体験から出発する |
 | ウィルバーの統合理論（[Love駆動開発の定義：Love駆動開発は、やり方の名前なのか](ldd-concept.html#ldd-wilber)の畳み） | 気づく前に、前の瞬間が与えられている。一人と集まりの内と外が、同時に展開する | ウィルバーは、Eros と Agape を二つの名で分け、Eros に向きを持たせる。pjdhiro は、その両方を、曖昧なまま Love と呼びたいものとして扱っている |
 | 哲学の四つの流れ（[哲学の視点で見る](ldd-viewpoints.html#ldd-philosophy)） | 章の中で、流れごとに、近く見えるところと違って見えるところを並べている | （章の中） |
 | ティール組織の議論（[この見方は、何の役に立ち、どんな場面で役立つか](ldd-input.html#ldd-use)） | どの段階にも、よく合う状況がある、と見る | まだ並べていない |
@@ -1286,7 +1205,7 @@ Love駆動開発という名前は、何度も遭遇した出来事に、あと�
 - [性格とは](personality.html)：性格を心理学がどう言ってきたか（型で分ける見方と特性で測る見方、パーソナリティ障害の分け方）。
 - [自我の発達段階とは](developmental-stages.html)：成人の発達の段階と、段階ごとに何が脅威に見え、どう守るか。
 - [安心とは](anshin.html)：安心という言葉の来歴をたどり、後半では安心にあたる心理学の概念と比べる。
-- [パースの創造的な愛と、アブダクション](peirce-love-abduction.html)：パースの「進化的な愛」とアブダクションの要点を見て、Loveと呼びたいものはパースのアガパズムと似ているという pjdhiro の見方を置く。
+- [パースの創造的な愛とアブダクションを、Love と呼びたいもので読む](peirce-love-abduction.html)：パースの「進化的な愛」とアブダクションの要点を見て、Loveと呼びたいものはパースのアガパズムと似ているという pjdhiro の見方を置く。
 - [Love とは](love-history.html)：誰が、いつ、何を Love と呼んだかを、原典の本文に当たって並べる。
 - [内発的動機とは](intrinsic-motivation.html)：内発的動機（自己決定理論）を、理論が描く人の像から見直す。
 - [私というアプリを、読めるようにした一年](love-trajectory.html)：Love駆動開発と呼びたいものが生まれるまでの、pjdhiro の一年をたどる。
