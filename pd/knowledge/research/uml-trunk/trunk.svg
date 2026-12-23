@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 778" role="img" aria-label="欠けに動かされた自分が、作業を通って環境へ応え、環境の変化と、確かめて直すことが、自分へ戻る" fill="none" stroke="currentColor" stroke-width="1.6" font-family="sans-serif">
+<defs><marker id="tk-0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" stroke="none" style="fill:currentColor"/></marker><marker id="tk-1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" stroke="none" style="fill:var(--read,#b3420e)"/></marker><marker id="tk-2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" stroke="none" style="fill:var(--tent,#6b3fa0)"/></marker></defs>
+<rect x="6" y="6" width="468" height="766" rx="10"/>
+<a href="https://uminomae.github.io/project-design-theory/reader/ldd-concept.html" target="_blank" rel="noopener"><text x="18" y="30" font-size="15" text-anchor="start" stroke="none" style="fill:currentColor">⑧ Love駆動開発（駆動源が Love のときの全体）</text></a>
+<rect x="62" y="162" width="356" height="110" stroke="none" style="fill:var(--band,#f1f4f3)"/>
+<text x="72" y="183" font-size="16" text-anchor="start" font-weight="700" stroke="none" style="fill:currentColor">自分</text>
+<text x="72" y="260" font-size="14" text-anchor="start" stroke="none" style="fill:currentColor">どの段にも、頭・心・身体が重なる</text>
+<rect x="62" y="338" width="356" height="218" stroke="none" style="fill:var(--band,#f1f4f3)"/>
+<text x="72" y="359" font-size="16" text-anchor="start" font-weight="700" stroke="none" style="fill:currentColor">作業</text>
+<rect x="62" y="622" width="356" height="86" stroke="none" style="fill:var(--band,#f1f4f3)"/>
+<text x="72" y="643" font-size="16" text-anchor="start" font-weight="700" stroke="none" style="fill:currentColor">環境</text>
+<path d="M155 424L155 410" style="stroke:currentColor"/>
+<path d="M250 434L220 410" stroke-dasharray="2 4" style="stroke:var(--tent,#6b3fa0)"/>
+<text x="20" y="443" font-size="16" text-anchor="middle" stroke="none" style="fill:currentColor">①</text>
+<path d="M80 673H34V213H80" style="stroke:currentColor" marker-end="url(#tk-0)"/>
+<text x="155" y="595" font-size="16" text-anchor="start" stroke="none" style="fill:currentColor">② 要求</text>
+<path d="M147 652V556" style="stroke:currentColor" marker-end="url(#tk-0)"/>
+<text x="345.333" y="311" font-size="16" text-anchor="end" stroke="none" style="fill:currentColor">③ 作業へ進む</text>
+<path d="M353.333 234V338" style="stroke:currentColor" marker-end="url(#tk-0)"/>
+<text x="341" y="595" font-size="16" text-anchor="start" stroke="none" style="fill:currentColor">④ 応答</text>
+<path d="M333 556V652" style="stroke:currentColor" marker-end="url(#tk-0)"/>
+<text x="240" y="548" font-size="14" text-anchor="middle" stroke="none" style="fill:currentColor">⑤ フィードバック・改善</text>
+<path d="M325 510V530H155V510" style="stroke:currentColor" marker-end="url(#tk-0)"/>
+<text x="118.667" y="141" font-size="16" text-anchor="end" stroke="none" style="fill:currentColor">⑥ 動かす</text>
+<path d="M126.667 108V192" style="stroke:currentColor" marker-end="url(#tk-0)"/>
+<text x="248" y="141" font-size="16" text-anchor="start" stroke="none" style="fill:var(--read,#b3420e)">⑨ ずれを欠けと感じる</text>
+<path d="M240 192V108" stroke-dasharray="6 4" style="stroke:var(--read,#b3420e)" marker-end="url(#tk-1)"/>
+<text x="240" y="663" font-size="16" text-anchor="middle" stroke="none" style="fill:var(--read,#b3420e)">⑩</text>
+<path d="M266 673H214" stroke-dasharray="6 4" style="stroke:var(--read,#b3420e)" marker-end="url(#tk-1)"/>
+<text x="444" y="310" font-size="15" text-anchor="end" stroke="none" style="fill:var(--read,#b3420e)">⑪ 自己刷新</text>
+<path d="M418 447H450V217H418" stroke-dasharray="6 4" style="stroke:var(--read,#b3420e)" marker-end="url(#tk-1)"/>
+<path d="M173.333 213H193.333" style="stroke:currentColor" marker-end="url(#tk-0)"/>
+<path d="M286.667 213H306.667" style="stroke:currentColor" marker-end="url(#tk-0)"/>
+<a href="https://uminomae.github.io/project-design-theory/reader/lack.html" target="_blank" rel="noopener"><rect x="70" y="48" width="340" height="60" rx="0" style="fill:var(--box,#fff);stroke:currentColor"/><text x="240" y="72" font-size="16" text-anchor="middle" font-weight="700" stroke="none" style="fill:currentColor">駆動源：欠け</text><text x="240" y="96" font-size="15" text-anchor="middle" stroke="none" style="fill:currentColor">Love と呼びたいものと自分とのギャップ</text></a>
+<rect x="80" y="192" width="93.3333" height="42" rx="14" style="fill:var(--box,#fff);stroke:currentColor"/><text x="126.667" y="218.76" font-size="16" text-anchor="middle" stroke="none" style="fill:currentColor">入力</text>
+<rect x="193.333" y="192" width="93.3333" height="42" rx="14" style="fill:var(--box,#fff);stroke:currentColor"/><text x="240" y="218.76" font-size="16" text-anchor="middle" stroke="none" style="fill:currentColor">処理</text>
+<rect x="306.667" y="192" width="93.3333" height="42" rx="14" style="fill:var(--box,#fff);stroke:currentColor"/><text x="353.333" y="218.76" font-size="16" text-anchor="middle" stroke="none" style="fill:currentColor">出力</text>
+<a href="https://uminomae.github.io/project-design-theory/reader/situation-analysis.html" target="_blank" rel="noopener"><rect x="80" y="368" width="150" height="42" rx="14" style="fill:var(--box,#fff);stroke:currentColor"/><text x="155" y="394.76" font-size="16" text-anchor="middle" stroke="none" style="fill:currentColor">現状を分析する</text></a>
+<a href="https://uminomae.github.io/project-design-theory/reader/kousou.html" target="_blank" rel="noopener"><rect x="250" y="368" width="150" height="42" rx="14" style="fill:var(--box,#fff);stroke:currentColor"/><text x="325" y="394.76" font-size="16" text-anchor="middle" stroke="none" style="fill:currentColor">構想する</text></a>
+<a href="https://uminomae.github.io/project-design-theory/reader/psyche-asis.html" target="_blank" rel="noopener"><rect x="80" y="424" width="150" height="30" rx="0" style="fill:var(--box,#fff);stroke:currentColor"/><text x="155" y="444.04" font-size="14" text-anchor="middle" stroke="none" style="fill:currentColor">⑦ 心の現状分析</text></a>
+<a href="https://uminomae.github.io/project-design-theory/reader/creation-framework.html" target="_blank" rel="noopener"><rect x="250" y="424" width="150" height="30" rx="0" stroke-dasharray="2 4" style="fill:var(--box,#fff);stroke:var(--tent,#6b3fa0)"/><text x="325" y="444.04" font-size="14" text-anchor="middle" stroke="none" style="fill:var(--tent,#6b3fa0)">⑫ 創造の現状分析</text></a>
+<a href="https://uminomae.github.io/project-design-theory/reader/design.html" target="_blank" rel="noopener"><rect x="80" y="468" width="150" height="42" rx="14" style="fill:var(--box,#fff);stroke:currentColor"/><text x="155" y="494.76" font-size="16" text-anchor="middle" stroke="none" style="fill:currentColor">設計する</text></a>
+<rect x="250" y="468" width="150" height="42" rx="14" style="fill:var(--box,#fff);stroke:currentColor"/><text x="325" y="494.76" font-size="16" text-anchor="middle" stroke="none" style="fill:currentColor">実行する</text>
+<rect x="80" y="652" width="134" height="42" rx="0" style="fill:var(--box,#fff);stroke:currentColor"/><text x="147" y="678.76" font-size="16" text-anchor="middle" stroke="none" style="fill:currentColor">変化・イベント</text>
+<rect x="266" y="652" width="134" height="42" rx="0" style="fill:var(--box,#fff);stroke:currentColor"/><text x="333" y="678.76" font-size="16" text-anchor="middle" stroke="none" style="fill:currentColor">アウトプット</text>
+<a href="https://uminomae.github.io/project-design-theory/reader/creation-framework.html" target="_blank" rel="noopener"><rect x="62" y="726" width="356" height="34" rx="0" stroke-dasharray="2 4" style="fill:none;stroke:var(--tent,#6b3fa0)"/><text x="240" y="748" font-size="14" text-anchor="middle" stroke="none" style="fill:var(--tent,#6b3fa0)">⑫ 創造の現状分析（全体を横断する見方）</text></a>
+</svg>
