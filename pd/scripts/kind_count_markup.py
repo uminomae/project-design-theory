@@ -2,12 +2,14 @@
 
 - 正本はページの head の印 pd-knowledge-type（層 2 の働き）と pd-knowledge-place（層 1 の置き場）。原稿に数を手で書くと、ページが増えたり分かれたりするたびに古くなる。
 - <!--KIND-LEAD-->：今の答えの数。<!--KIND-FIGURE-->：図。<!--KIND-PLACES-->・<!--KIND-ROLES-->：層ごとの表。<!--KIND-TOTAL-->・<!--KIND-OUTSIDE-->・<!--KIND-OTHER-->：枚数だけ。
-- 数えるのは pd の日本語の公開ページ。対象のファイルは scripts/check-page-kinds.py と同じ。種類の外（転送・404 など）は分けて数え、英語版は日本語版と同じ種類なので数えない。
+- <!--KIND-CROSS-->：ナレッジタイプと DITA を重ねた数の一行（site-multiview）。範囲は dita_table_markup と同じ、pd・cs・as・ks・blog の日本語の公開ページ。
+- ほかの印が数えるのは pd の日本語の公開ページ。対象のファイルは scripts/check-page-kinds.py と同じ。種類の外（転送・404 など）は分けて数え、英語版は日本語版と同じ種類なので数えない。
 - 読み替えた図（site-grimoire・site-game-world）も、build-grimoire-figure.py がここの figure() から作る。
 - claims()：原稿の地の文が数の言葉（いちばん多い・一割より少ない）で言っていることが、今の印でも成り立つか。scripts/check-page-kinds.py が知らせる。
 """
 import importlib.util
 import os
+import sys
 from collections import Counter
 from pathlib import Path
 
@@ -19,6 +21,7 @@ ROLES = (("目次", "map"), ("やり方", "proc"), ("標準ライブラリ", "st
          ("その他", "other"), ("種類の外", "outside"))
 LIBS = ("std-lib", "own-lib", "ext-lib")
 _N = None
+_X = None
 
 
 def counts():
@@ -54,6 +57,33 @@ def lead():
             f"それをつなぐアダプタは {k['adapter']} 枚、やり方は {k['proc']} 枚")
 
 
+def cross():
+    """[(ナレッジタイプ, DITA の型, 中に別の型の節があるか)]。範囲は site-dita と同じ。"""
+    global _X
+    if _X is None:
+        if str(REPO / "pd/scripts") not in sys.path:
+            sys.path.insert(0, str(REPO / "pd/scripts"))
+        import dita_table_markup
+        from page_marks import meta
+        _X = [(meta((REPO / rel).read_text(encoding="utf-8"), "pd-knowledge-type"), t, "内側の topic：" in note)
+              for rel, t, note in dita_table_markup.pages()]
+    return _X
+
+
+def cross_line():
+    x = cross()
+    libs = sum(r in LIBS for r, _, _ in x)
+    ad = [t for r, t, _ in x if r == "adapter"]
+
+    def part(name, t):
+        rs = [r for r, tt, _ in x if tt == t]
+        n = sum(r in LIBS for r in rs)
+        return f"{name}の {len(rs)} 枚は、{'全部が' if n == len(rs) else f'{n} 枚が'}ライブラリに入ります。"
+    return (f"<p>枚数：このサイトの日本語の公開ページ {len(x)} 枚（転送などの種類の外を除く）の印から数えました。ライブラリは {libs} 枚です。"
+            f"{part('語の説明', 'pdTerm')}{part('原典の訳', 'pdTranslation')}"
+            f"アダプタ {len(ad)} 枚は、DITA では {len(set(ad))} 種類の型に分かれます。中に別の型の節を持つページは {sum(i for *_, i in x)} 枚です。</p>")
+
+
 def table(head, rows, n):
     return ('<div class="tablefit ks-stack"><table><tr><th>' + head + "</th><th>印の値</th><th>数</th></tr>"
             + "".join(f"<tr><td>{name}</td><td><code>{v}</code></td><td>{n[v]}</td></tr>" for name, v in rows) + "</table></div>")
@@ -80,6 +110,16 @@ def claims():
         out.append(f"「ライブラリがいちばん多い」：ライブラリが半分を超えない（{libraries()}／{total} 枚）")
     if k["proc"] * 10 >= total:
         out.append(f"「やり方は一割より少ない」：やり方が一割に届いた（{k['proc']}／{total} 枚）")
+    x = cross()
+    for name, t in (("語の説明", "pdTerm"), ("原典の訳", "pdTranslation")):
+        n = sum(tt == t and r not in LIBS for r, tt, _ in x)
+        if n:
+            out.append(f"「{name}に当たるページは、ライブラリに入る」：ライブラリでないものが {n} 枚")
+    top = {t for t, _ in Counter(t for _, t, _ in x).most_common(3)}
+    if top != {"pdTerm", "pdTranslation", "pdInquiry"}:
+        out.append("「語の説明・原典の訳・問いを立てて探る型が多い」：多い三つの型が " + "・".join(sorted(top)))
+    if len({t for r, t, _ in x if r == "adapter"}) < 3:
+        out.append("「アダプタは DITA ではいくつもの型に分かれる」：二つ以下になった")
     return out
 
 
@@ -90,7 +130,7 @@ def expand(body_md):
     k, p, total = counts()
     for name, value in (("LEAD", lead), ("FIGURE", figure), ("PLACES", lambda: table("置き場", PLACES, p)),
                         ("ROLES", lambda: table("ナレッジタイプ", ROLES, k)), ("TOTAL", lambda: str(total)),
-                        ("OUTSIDE", lambda: str(k["outside"])), ("OTHER", lambda: str(k["other"]))):
+                        ("OUTSIDE", lambda: str(k["outside"])), ("OTHER", lambda: str(k["other"])), ("CROSS", cross_line)):
         if f"<!--KIND-{name}-->" in body_md:
             body_md = body_md.replace(f"<!--KIND-{name}-->", value())
     if "<!--KIND-" in body_md:

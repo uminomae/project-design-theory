@@ -6698,7 +6698,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.102",
+   "version": "1.103",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html"
@@ -7044,7 +7044,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.009",
+   "version": "1.010",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -7072,7 +7072,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.041",
+   "version": "1.042",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -7121,16 +7121,23 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.014",
+   "version": "1.016",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
    ],
    "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-c4.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-dita.html",
     "https://uminomae.github.io/project-design-theory/reader/site-game-world.html",
     "https://uminomae.github.io/project-design-theory/reader/site-grimoire.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-uml.html",
     "https://uminomae.github.io/project-design-theory/reader/three-axes.html"
    ],
    "adapts": {
@@ -7641,7 +7648,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.018",
+   "version": "1.019",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",

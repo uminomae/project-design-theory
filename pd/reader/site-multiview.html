@@ -5,13 +5,13 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
-  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 工事中のあいだは noindex
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-  このサイトを四つの見方（ナレッジタイプ・C4・UML・DITA）で描いた答えを並べると分かること（種類の偏りの重なりと、一枚に一つの種類を当てる分け方の限り）と、pjdhiro の三つの読み（設計図書・プロジェクトマネージャーへの武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方と使える所をまとめるページ。
+  このサイトを四つの見方（ナレッジタイプ・C4・UML・DITA）で描いた答えを並べると分かること（ライブラリの多さが DITA でも語の説明と訳の多さとして重なること、アダプタが DITA ではいくつもの型に分かれること）、四つの見方に収まらない所、pjdhiro の三つの読み（設計図書・プロジェクトマネージャーへの武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方と使える所をまとめるページ。
   文責は Claude。
   ============================================================================
 -->
@@ -36,21 +36,21 @@
     <meta name="pd-page-status" content="draft">
     <meta name="pd-knowledge-type" content="adapter">
     <meta name="pd-dita-type" content="pdSiteGuide">
-    <meta name="pd-dita-note" content="読む：pdSiteGuide：四つの見方（ナレッジタイプ・C4・UML・DITA）の答えと、並べて分かること二つ、pjdhiro の三つの読み（設計図書・PM への武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方の表">
-    <meta name="pd-adapts-hub" content="このサイトを複眼で読む">
+    <meta name="pd-dita-note" content="読む：pdSiteGuide：四つの見方（ナレッジタイプ・C4・UML・DITA）の答えと、並べて分かること二つ（偏りの重なりと食い違い）、四つの見方に収まらない所、pjdhiro の三つの読み（設計図書・PM への武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方の表">
+    <meta name="pd-adapts-hub" content="このサイトを、四つの設計の描き方で読む">
     <meta name="pd-adapts-members" content="reader/site-knowledge-type.html | reader/site-c4.html | reader/site-uml.html | reader/site-dita.html">
-    <title>このサイトを複眼で読む | Project Design</title>
+    <title>このサイトを、四つの設計の描き方で読む | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/site-multiview.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
-    <meta name="description" content="このサイトを四つの見方（ナレッジタイプ・C4・UML・DITA）で描いた答えを並べると分かること（種類の偏りの重なりと、一枚に一つの種類を当てる分け方の限り）と、pjdhiro の三つの読み（設計図書・プロジェクトマネージャーへの武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方と使える所をまとめるページ。">
-    <meta property="og:title" content="このサイトを複眼で読む">
-    <meta property="og:description" content="このサイトを四つの見方（ナレッジタイプ・C4・UML・DITA）で描いた答えを並べると分かること（種類の偏りの重なりと、一枚に一つの種類を当てる分け方の限り）と、pjdhiro の三つの読み（設計図書・プロジェクトマネージャーへの武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方と使える所をまとめるページ。">
+    <meta name="description" content="このサイトを四つの見方（ナレッジタイプ・C4・UML・DITA）で描いた答えを並べると分かること（ライブラリの多さが DITA でも語の説明と訳の多さとして重なること、アダプタが DITA ではいくつもの型に分かれること）、四つの見方に収まらない所、pjdhiro の三つの読み（設計図書・プロジェクトマネージャーへの武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方と使える所をまとめるページ。">
+    <meta property="og:title" content="このサイトを、四つの設計の描き方で読む">
+    <meta property="og:description" content="このサイトを四つの見方（ナレッジタイプ・C4・UML・DITA）で描いた答えを並べると分かること（ライブラリの多さが DITA でも語の説明と訳の多さとして重なること、アダプタが DITA ではいくつもの型に分かれること）、四つの見方に収まらない所、pjdhiro の三つの読み（設計図書・プロジェクトマネージャーへの武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方と使える所をまとめるページ。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/site-multiview.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="このサイトを複眼で読む">
+    <meta name="twitter:title" content="このサイトを、四つの設計の描き方で読む">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-19">
     <meta property="article:modified_time" content="2026-12-23">
@@ -66,9 +66,9 @@
       "@graph": [
         {
           "@type": "Article",
-          "headline": "このサイトを複眼で読む",
-          "description": "このサイトを四つの見方（ナレッジタイプ・C4・UML・DITA）で描いた答えを並べると分かること（種類の偏りの重なりと、一枚に一つの種類を当てる分け方の限り）と、pjdhiro の三つの読み（設計図書・プロジェクトマネージャーへの武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方と使える所をまとめるページ。",
-          "keywords": "複眼, 四つの見方, ナレッジタイプ, C4, UML, DITA, 設計図書, ゲームワールドモデル, 自我の発達段階, プロジェクトデザイン論",
+          "headline": "このサイトを、四つの設計の描き方で読む",
+          "description": "このサイトを四つの見方（ナレッジタイプ・C4・UML・DITA）で描いた答えを並べると分かること（ライブラリの多さが DITA でも語の説明と訳の多さとして重なること、アダプタが DITA ではいくつもの型に分かれること）、四つの見方に収まらない所、pjdhiro の三つの読み（設計図書・プロジェクトマネージャーへの武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方と使える所をまとめるページ。",
+          "keywords": "四つの設計の描き方, 四つの見方, ナレッジタイプ, C4, UML, DITA, 設計図書, ゲームワールドモデル, 自我の発達段階, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/site-multiview.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/site-multiview.html",
           "inLanguage": "ja",
@@ -91,7 +91,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「このサイトを複眼で読む」のページです（工事中）。このサイトを四つの見方（ナレッジタイプ・C4・UML・DITA）で描いた答えを並べると分かること（種類の偏りの重なりと、一枚に一つの種類を当てる分け方の限り）と、pjdhiro の三つの読み（設計図書・プロジェクトマネージャーへの武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方と使える所をまとめるページ。</p>
+        <p>これは「このサイトを、四つの設計の描き方で読む」のページです（工事中）。このサイトを四つの見方（ナレッジタイプ・C4・UML・DITA）で描いた答えを並べると分かること（ライブラリの多さが DITA でも語の説明と訳の多さとして重なること、アダプタが DITA ではいくつもの型に分かれること）、四つの見方に収まらない所、pjdhiro の三つの読み（設計図書・プロジェクトマネージャーへの武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方と使える所をまとめるページ。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -104,15 +104,15 @@
                 注記：まだ途中のページです。
             </div>
             <header class="reader-hero">
-                <h1>このサイトを複眼で読む <span class="reader-version" data-reader-version="1.014" title="版。直すたびに 0.001 上がります">ver. 1.014</span></h1>
+                <h1>このサイトを、四つの設計の描き方で読む <span class="reader-version" data-reader-version="1.016" title="版。直すたびに 0.001 上がります">ver. 1.016</span></h1>
                 <p class="reader-subtitle">四つの見方と三つの読みを並べて分かること</p>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="site-multiview-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>このページは、Claude が自分で、ページの種類の分け方・C4・UML・DITA の四つの見方と pjdhiro の三つの読みをつなぎ、並べて読んでいます。</p>
+<p>このページは、Claude が自分で、ナレッジタイプ・C4・UML・DITA の四つの見方と pjdhiro の三つの読みをつなぎ、並べて読んでいます。</p>
 <p>問い：四つの見方を並べると、一つの見方では見えない何が分かるのでしょうか。</p>
-<p>今のところの答え：偏りの重なりと分け方の限りの二つが分かり、半分を超えるページは二つ以上の面で働いています。</p>
-<p>骨格：四つの見方の答えを並べ、分かる二つのことを置き、pjdhiro の三つの読みと発達の段階ごとの読まれ方へ進みます。</p>
+<p>今のところの答え：ライブラリの多さは DITA でも語の説明と訳の多さとして重なり、アダプタは DITA で見ると多くの型に分かれます。</p>
+<p>骨格：四つの見方の答えを並べ、分かる二つのことと収まらない所を置き、pjdhiro の三つの読みと段階ごとの読まれ方へ進みます。</p>
 </div>
 
 <p class="reader-summary__title" id="overview">概要</p>
@@ -120,13 +120,13 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>このサイトを、四つの見方（ナレッジタイプ・C4・UML・DITA）で並べて読むと、一つの見方だけでは見えない何が分かるのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-<p>並べると、二つのことが分かります。一つは偏りの重なりで、DITA で語の説明と原典の訳が多いことは、ナレッジタイプでライブラリが多いことを、中身の形の側から見たものかもしれません。もう一つは分け方の限りで、ナレッジタイプと DITA は一枚に一つの種類や型を当てますが、UML で見ると半分を超えるページが二つ以上の面で働いており、そのほかの働きは数に出てきません。</p>
+<p>並べると、二つのことが分かります。一つは偏りの重なりで、DITA で語の説明と原典の訳が多いことは、ナレッジタイプでライブラリが多いことを、中身の形の側から見たものかもしれません。もう一つは、見方どうしの食い違いです。ナレッジタイプで同じアダプタに入るページが、DITA ではいくつもの型に分かれます。働きが同じでも、中身の形は同じとは限りません。</p>
 </div>
 
-<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>一つに丸めない：章「複眼で読むと分かること」の三つの側（作る側・使う側・住む側）と、段階ごとの持ち帰りは、偏りの違う別々の見方として置いています。<a href="three-axes.html">三つの軸で照らす</a>（互いに遠い三つの見方から照らし、三つが引き合う所として指すこと）ための並べ方です。どれか一つに寄せて、設計の文書、PM の道具集、ゲームのたとえ、とだけ読まないでください。一つの平均に押し込まず、あいだの緊張を保ったまま、推論に使ってください。</li></ul></details>
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>一つに丸めない：章「pjdhiro の三つの読み」の三つの側（作る側・使う側・住む側）と、段階ごとの持ち帰りは、偏りの違う別々の見方として置いています。<a href="three-axes.html">三つの軸で照らす</a>（互いに遠い三つの見方から照らし、三つが引き合う所として指すこと）ための並べ方です。どれか一つに寄せて、設計の文書、PM の道具集、ゲームのたとえ、とだけ読まないでください。一つの平均に押し込まず、あいだの緊張を保ったまま、推論に使ってください。</li></ul></details>
 
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
-<details class="sec" id="複眼で読むと分かること" open><summary><h2 class="sec-h2">複眼で読むと分かること</h2></summary><div class="secbody">
+<details class="sec" id="四つの見方はそれぞれ何と答えるか" open><summary><h2 class="sec-h2">四つの見方は、それぞれ何と答えるか</h2></summary><div class="secbody">
 
 
 <p>四つの見方は、それぞれ次のように答えました。</p>
@@ -150,7 +150,7 @@
 </tr>
 <tr>
 <td data-label="見方">UML</td>
-<td data-label="このサイトで">原稿から作るページの半分を超えるページが、二つ以上の面（概念・やり方・アダプタなど）にまたがって働く。</td>
+<td data-label="このサイトで">論の概念は、一つの概念を一つのクラスとして描ける。組み立ては、ファイル・使われ方・ページどうしの三つの面に分かれる。</td>
 </tr>
 <tr>
 <td data-label="見方">DITA</td>
@@ -165,7 +165,7 @@
 <ul>
 <li>図の種類：UML のクラス図（«interface» と、それを満たす Realization）</li>
 <li>ページの種類（ナレッジタイプ）：アダプタ（adapter）</li>
-<li>約束（«interface»）の名：「このサイトを複眼で読む」</li>
+<li>約束（«interface»）の名：「このサイトを、四つの設計の描き方で読む」</li>
 <li>操作：「このサイトで」</li>
 <li>約束を満たすもの：「ナレッジタイプ」「C4」「UML」「DITA」</li>
 <li>読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し</li>
@@ -176,11 +176,11 @@
 <p class="fig-title"><b>四つの見方の約束の図</b> <a class="info-i" href="#fig-site-multiview-uml-props" aria-label="四つの見方の約束の図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-site-multiview-uml" data-zoom data-zoom-title="四つの見方の約束の図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="このサイトを複眼で読む約束と、それを満たす四つの見方の図。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「このサイトを、四つの設計の描き方で読む」約束と、それを満たす四つの見方の図。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <rect x="380" y="20" width="440" height="100" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
-<text x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">このサイトを複眼で読む</text>
+<text x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">このサイトを、四つの設計の描き方で読む</text>
 <line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
 <text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">このサイトで()</text>
 <path d="M165.0,250 L600.0,136" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
@@ -198,23 +198,54 @@
 <path d="M590.0,136 L600.0,120 L610.0,136 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
 <text x="600.0" y="350" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。下の箱は、それぞれの見方の章</text>
 </svg>
-<figcaption>このサイトを複眼で読む約束と、それを満たす四つの見方（表から描いた図）</figcaption>
+<figcaption>「このサイトを、四つの設計の描き方で読む」約束と、それを満たす四つの見方（表から描いた図）</figcaption>
 </figure>
 
-<p>並べると、一つの見方だけでは見えないことが二つ分かります。</p>
-<p>一つは、偏りの重なりです。DITA の語の説明と原典の訳が多いことは、ナレッジタイプのライブラリが多いことを、中身の形の側から見たものかもしれません。</p>
-<p>もう一つは、分け方の限りです。ナレッジタイプと DITA は、一枚に一つの種類や型を当てます。UML で見ると、半分を超えるページが二つ以上の面で働いています。一枚に当てた一つの種類は、そのページの主な働きです。ほかの働きは、その数には出てきません。</p>
-<p>一枚のページには、四つの見方の印が同時に付いています。このサイトでは、それらをまとめて、ページのメタデータ（知識管理の道具でいうプロパティ）と呼びます。入るのは、ナレッジタイプの種類と置き場、DITA の型、UML の印、C4 の部品、書き手と状態の印です。どれも同じ一枚に付いていて、一つを選ぶと残りが消える、というものではありません。UML の語の Property（クラスの属性と関連の端）とは別のものです。ページが形にする概念の性質も、メタデータとは別の層にあります。</p>
-<p>読み方：どの読みで持ち帰っても、かまいません。pjdhiro は、どれも正解だと見ています。</p>
+<h3 id="ナレッジタイプ">ナレッジタイプ</h3>
+<p>ページを、プログラムの部品にたとえて分けます。見るのは、一枚がサイトの中でどんな働きをするかです。当てはめは「<a href="site-knowledge-type.html">ナレッジタイプ：ページをコードの部品にたとえる</a>」にあります。</p>
+<h3 id="c4">C4</h3>
+<p>システムを、大きな箱から小さな箱へ段を下りながら描きます。見るのは、何が何に入り、どこで動くかです。当てはめは「<a href="site-c4.html">C4 で見る：何が何に入り、どこで動くか</a>」にあります。</p>
+<h3 id="uml">UML</h3>
+<p>ものどうしの関係を、線の種類で描き分けます。見るのは、概念とページが互いにどうつながるかです。当てはめは「<a href="site-uml.html">UML で見る：論の概念と、ファイルと使われ方</a>」にあります。</p>
+<h3 id="dita">DITA</h3>
+<p>文書を、書き方の型で分けます。見るのは、一枚の中身がどんな形で書かれているかです。当てはめは「<a href="site-dita.html">DITA で見る：一枚の中身の型</a>」にあります。</p>
+<h3 id="一枚に付く印">一枚に付く印</h3>
+<p>一枚のページは、四つの見方のどれでも読めます。印の付き方は、見方ごとに違います。ナレッジタイプと DITA は、一枚ごとに印が付いています。UML の印は、図を描くページの原稿にだけあります。C4 には専用の印が無く、ナレッジタイプの種類を部品（component）に当てています。</p>
+<p>このサイトでは、これらに書き手と状態の印を合わせて、ページのメタデータ（知識管理の道具でいうプロパティ）と呼びます。UML の語の Property（クラスの属性と関連の端）とは別のものです。ページが形にする概念の性質も、メタデータとは別の層にあります。</p>
+<details class="acc"><summary>出典</summary>
+
+<p>出典：OMG「<a href="https://www.omg.org/spec/UML/2.5.1/PDF">Unified Modeling Language 2.5.1</a>」（formal/17-12-05、2017）。Property が属性と関連の端を表すことは §9.5.3（111 頁。「A Property may represent an attribute of a Classifier, a memberEnd of an Association, or in some cases both simultaneously.」）で本文照合済。</p>
+</details>
+
+</div></details><details class="sec" id="並べると分かる二つのこと" open><summary><h2 class="sec-h2">並べると分かる二つのこと</h2></summary><div class="secbody">
+
+
+<p>一つは、偏りの重なりです。DITA で語の説明と原典の訳に当たるページは、ナレッジタイプではライブラリに入ります。DITA でこの二つが多いことは、ライブラリが多いことを、中身の形の側から見たものかもしれません。ただし、どちらの見方も、概念を説明するページか、原典の訳かを手がかりに分けています。別々に確かめた二つの証拠が、そろったわけではありません。</p>
+<p>もう一つは、見方どうしの食い違いです。アダプタは、外の論や一般の語をこのサイトの切り口へつなぐ働きで、一つの種類にまとまります。同じページを DITA で見ると、概念の説明・このサイトの案内・一覧などの、いくつもの型に分かれます。つなぐ働きは同じでも、つなぎ方を書く形はページごとに違います。</p>
+<p>一枚の中でも、同じことが起きます。DITA では主の型を一つ選びますが、中に別の型の節を持つページもあります。一枚に当てた一つの種類や型は、そのページの主な働きや形です。ほかの働きや形は、種類や型ごとの枚数には出てきません。</p>
+<p>枚数：このサイトの日本語の公開ページ 259 枚（転送などの種類の外を除く）の印から数えました。ライブラリは 158 枚です。語の説明の 82 枚は、全部がライブラリに入ります。原典の訳の 29 枚は、全部がライブラリに入ります。アダプタ 23 枚は、DITA では 7 種類の型に分かれます。中に別の型の節を持つページは 76 枚です。</p>
+
+</div></details><details class="sec" id="四つの見方に収まらない所" open><summary><h2 class="sec-h2">四つの見方に収まらない所</h2></summary><div class="secbody">
+
+
+<p>人がどこから入り、どこで詳しいページへ進むかという体験の流れは、四つの見方のどれにも収まりません。案内する働きはナレッジタイプの目次で、入口は UML で、画面で動く部品は C4 で描けます。流れそのものは、空いたままです。</p>
+<p>四つの見方は、どれも設計の描き方を借りて、サイトを作る側から描いています。次の章の三つの読みには、使う側と住む側から見たものも入ります。</p>
+</div></details><details class="sec" id="pjdhiro-の三つの読み" open><summary><h2 class="sec-h2">pjdhiro の三つの読み</h2></summary><div class="secbody">
+
+
 <p>pjdhiro は、このリポジトリを、三つの向きから読みます。三つの名前は pjdhiro の言葉で、説明は Claude の読みです。</p>
 <ul>
 <li>設計図書：作る側（設計者）から見た読みです。このサイトというシステムが、どんな部品でできて、どうつながるかを描きます。「<a href="site-architecture.html">このサイトのページの種類</a>」から案内する四つの見方の図が、これに当たります。</li>
-<li>プロジェクトマネージャーへの武器供給：使う側（プロジェクトマネージャー）から見た読みです。読んだ人が、自分のプロジェクトで手に取れる道具の棚です。</li>
-<li>ゲームワールドモデル：住む側（全員）から見た読みです。「<a href="site-game-world.html">このサイトをゲームワールドモデルで読む</a>」の図が、これに当たります。</li>
+<li>プロジェクトマネージャーへの武器供給：使う側（プロジェクトマネージャー）から見た読みです。読んだ人が、自分のプロジェクトで手に取れる道具の棚です。たとえば「<a href="psyche-asis.html">心の現状分析手法</a>」「<a href="creation-framework-use.html">創造の現状分析フレームワーク</a>」「<a href="../ai-collab/ai-kabeuchi.html">AI 壁打ちを調査に使う</a>」のような、やり方のページが並びます。</li>
+<li>ゲームワールドモデル：住む側（全員）から見た読みです。「<a href="site-game-world.html">このサイトをゲームワールドモデルで読む</a>」の図が、これに当たります。pjdhiro には、もう一つのたとえもあります。「<a href="site-grimoire.html">このサイトを魔導書で読む</a>」は、同じ箱を魔導書の名で呼びます。</li>
 </ul>
 <p>見方によって、このリポジトリは三つのシステムの働きを同時に包んでいます。</p>
+<p>読み方：どの読みで持ち帰っても、かまいません。pjdhiro は、どれも正解だと見ています。</p>
 <p>このサイトは、pjdhiro の個人のナレッジマネジメントでもあります。今も動いていて、不確かな探索の途中のものも入っています。工事中のページや、まだ確かめていない見立ても、同じ棚に並んでいます。</p>
-<p>発達の段階ごとに、四つの見方とたとえがどう読まれそうかと、その読みのまま使える所を並べます。段階の呼び名は、読み物「<a href="developmental-stages.html#発達の段階は一般にどう分けられているか" data-source-note="stage-names">自我の発達段階とは</a>」の表によります。中の二列は Claude の推測です。どの段階の読みも、そのまま使えます。</p>
+</div></details><details class="sec" id="発達の段階ごとの読まれ方" open><summary><h2 class="sec-h2">発達の段階ごとの読まれ方</h2></summary><div class="secbody">
+
+
+<p>発達の段階ごとに、四つの見方とたとえがどう読まれそうかと、その読みのまま使える所を並べます。段階の呼び名は、読み物「<a href="developmental-stages.html#発達の段階は一般にどう分けられているか" data-source-note="stage-names">自我の発達段階とは</a>」の表によります。右の二列は Claude の推測です。どの段階の読みも、そのまま使えます。</p>
 <div class="tablefit cols-3">
 
 <div class="tablewrap"><table>
@@ -275,15 +306,10 @@
 </table></div>
 </div>
 
-<details class="acc"><summary>出典</summary>
-
-<p>出典：OMG「<a href="https://www.omg.org/spec/UML/2.5.1/PDF">Unified Modeling Language 2.5.1</a>」（formal/17-12-05、2017）。Property が属性と関連の端を表すことは §9.5.3（111 頁。「A Property may represent an attribute of a Classifier, a memberEnd of an Association, or in some cases both simultaneously.」）で本文照合済。</p>
-</details>
-
 </div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
 
 
-<p>このページは、「<a href="site-architecture.html">このサイトのページの種類</a>」から、章「まとめ：複眼で読むと分かること」を言葉を変えずに移したものです（2026-12-19）。文責は Claude です。</p>
+<p>このページは、「<a href="site-architecture.html">このサイトのページの種類</a>」の章「まとめ：四つの描き方を並べると分かること」を移し（2026-12-19）、章を分けて書き足しています。枚数は、各ページの印から道具で数えています。文責は Claude です。</p>
 </div></details>
             </article>
             <footer class="reader-footer">

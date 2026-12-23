@@ -5,13 +5,13 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
-  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 工事中のあいだは noindex
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-  このサイトを四つの見方（ナレッジタイプ・C4・UML・DITA）で描いた答えを並べると分かること（種類の偏りの重なりと、一枚に一つの種類を当てる分け方の限り）と、pjdhiro の三つの読み（設計図書・プロジェクトマネージャーへの武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方と使える所をまとめるページ。
+  このサイトを四つの見方（ナレッジタイプ・C4・UML・DITA）で描いた答えを並べると分かること（ライブラリの多さが DITA でも語の説明と訳の多さとして重なること、アダプタが DITA ではいくつもの型に分かれること）、四つの見方に収まらない所、pjdhiro の三つの読み（設計図書・プロジェクトマネージャーへの武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方と使える所をまとめるページ。
   文責は Claude。
   ============================================================================
 -->
@@ -36,16 +36,16 @@
     <meta name="pd-page-status" content="draft">
     <meta name="pd-knowledge-type" content="adapter">
     <meta name="pd-dita-type" content="pdSiteGuide">
-    <meta name="pd-dita-note" content="読む：pdSiteGuide：四つの見方（ナレッジタイプ・C4・UML・DITA）の答えと、並べて分かること二つ、pjdhiro の三つの読み（設計図書・PM への武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方の表">
+    <meta name="pd-dita-note" content="読む：pdSiteGuide：四つの見方（ナレッジタイプ・C4・UML・DITA）の答えと、並べて分かること二つ（偏りの重なりと食い違い）、四つの見方に収まらない所、pjdhiro の三つの読み（設計図書・PM への武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方の表">
     <meta name="pd-adapts-hub" content="このサイトを、四つの設計の描き方で読む">
     <meta name="pd-adapts-members" content="reader/site-knowledge-type.html | reader/site-c4.html | reader/site-uml.html | reader/site-dita.html">
     <title>このサイトを、四つの設計の描き方で読む | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/site-multiview.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
-    <meta name="description" content="このサイトを四つの見方（ナレッジタイプ・C4・UML・DITA）で描いた答えを並べると分かること（種類の偏りの重なりと、一枚に一つの種類を当てる分け方の限り）と、pjdhiro の三つの読み（設計図書・プロジェクトマネージャーへの武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方と使える所をまとめるページ。">
+    <meta name="description" content="このサイトを四つの見方（ナレッジタイプ・C4・UML・DITA）で描いた答えを並べると分かること（ライブラリの多さが DITA でも語の説明と訳の多さとして重なること、アダプタが DITA ではいくつもの型に分かれること）、四つの見方に収まらない所、pjdhiro の三つの読み（設計図書・プロジェクトマネージャーへの武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方と使える所をまとめるページ。">
     <meta property="og:title" content="このサイトを、四つの設計の描き方で読む">
-    <meta property="og:description" content="このサイトを四つの見方（ナレッジタイプ・C4・UML・DITA）で描いた答えを並べると分かること（種類の偏りの重なりと、一枚に一つの種類を当てる分け方の限り）と、pjdhiro の三つの読み（設計図書・プロジェクトマネージャーへの武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方と使える所をまとめるページ。">
+    <meta property="og:description" content="このサイトを四つの見方（ナレッジタイプ・C4・UML・DITA）で描いた答えを並べると分かること（ライブラリの多さが DITA でも語の説明と訳の多さとして重なること、アダプタが DITA ではいくつもの型に分かれること）、四つの見方に収まらない所、pjdhiro の三つの読み（設計図書・プロジェクトマネージャーへの武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方と使える所をまとめるページ。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/site-multiview.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
@@ -67,7 +67,7 @@
         {
           "@type": "Article",
           "headline": "このサイトを、四つの設計の描き方で読む",
-          "description": "このサイトを四つの見方（ナレッジタイプ・C4・UML・DITA）で描いた答えを並べると分かること（種類の偏りの重なりと、一枚に一つの種類を当てる分け方の限り）と、pjdhiro の三つの読み（設計図書・プロジェクトマネージャーへの武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方と使える所をまとめるページ。",
+          "description": "このサイトを四つの見方（ナレッジタイプ・C4・UML・DITA）で描いた答えを並べると分かること（ライブラリの多さが DITA でも語の説明と訳の多さとして重なること、アダプタが DITA ではいくつもの型に分かれること）、四つの見方に収まらない所、pjdhiro の三つの読み（設計図書・プロジェクトマネージャーへの武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方と使える所をまとめるページ。",
           "keywords": "四つの設計の描き方, 四つの見方, ナレッジタイプ, C4, UML, DITA, 設計図書, ゲームワールドモデル, 自我の発達段階, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/site-multiview.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/site-multiview.html",
@@ -91,7 +91,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「このサイトを、四つの設計の描き方で読む」のページです（工事中）。このサイトを四つの見方（ナレッジタイプ・C4・UML・DITA）で描いた答えを並べると分かること（種類の偏りの重なりと、一枚に一つの種類を当てる分け方の限り）と、pjdhiro の三つの読み（設計図書・プロジェクトマネージャーへの武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方と使える所をまとめるページ。</p>
+        <p>これは「このサイトを、四つの設計の描き方で読む」のページです（工事中）。このサイトを四つの見方（ナレッジタイプ・C4・UML・DITA）で描いた答えを並べると分かること（ライブラリの多さが DITA でも語の説明と訳の多さとして重なること、アダプタが DITA ではいくつもの型に分かれること）、四つの見方に収まらない所、pjdhiro の三つの読み（設計図書・プロジェクトマネージャーへの武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方と使える所をまとめるページ。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
