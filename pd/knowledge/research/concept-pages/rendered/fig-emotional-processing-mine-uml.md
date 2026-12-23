@@ -17,37 +17,42 @@
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="180" y="150" font-size="17" text-anchor="middle" fill="#64748b">関連（考え方を書いたページ）8 枚</text>
 <text x="1320" y="150" font-size="17" text-anchor="middle" fill="#64748b">«use»（やり方を書いたページ）0 枚</text>
-<rect x="30" y="190" width="300" height="34" rx="6" fill="#f8fafc" stroke="#1d4ed8" stroke-width="1.6"/>
+<rect x="30" y="190" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="40" y="213" font-size="15" fill="#0f172a">止観とは</text>
-<rect x="30" y="230" width="300" height="34" rx="6" fill="#f8fafc" stroke="#c2410c" stroke-width="1.6"/>
+<rect x="30" y="230" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="40" y="253" font-size="15" fill="#0f172a">受容とは</text>
-<rect x="30" y="270" width="300" height="34" rx="6" fill="#f8fafc" stroke="#15803d" stroke-width="1.6"/>
+<rect x="30" y="270" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="40" y="293" font-size="15" fill="#0f172a">情動伝染とは</text>
-<rect x="30" y="310" width="300" height="34" rx="6" fill="#f8fafc" stroke="#a21caf" stroke-width="1.6"/>
+<rect x="30" y="310" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="40" y="333" font-size="15" fill="#0f172a">共感とは</text>
-<rect x="30" y="350" width="300" height="34" rx="6" fill="#f8fafc" stroke="#0e7490" stroke-width="1.6"/>
+<rect x="30" y="350" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="40" y="373" font-size="15" fill="#0f172a">夢で、思いどおりにならない側に触れる</text>
-<rect x="30" y="390" width="300" height="34" rx="6" fill="#f8fafc" stroke="#b91c1c" stroke-width="1.6"/>
+<rect x="30" y="390" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="40" y="413" font-size="15" fill="#0f172a">メタ認知とは</text>
-<rect x="30" y="430" width="300" height="34" rx="6" fill="#f8fafc" stroke="#6d28d9" stroke-width="1.6"/>
+<rect x="30" y="430" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="40" y="453" font-size="15" fill="#0f172a">自他境界とは</text>
-<rect x="30" y="470" width="300" height="34" rx="6" fill="#f8fafc" stroke="#a16207" stroke-width="1.6"/>
+<rect x="30" y="470" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="40" y="493" font-size="15" fill="#0f172a">価値とは</text>
 <path d="M570,266 C430,266 470,207.0 330,207.0" fill="none" stroke="#1d4ed8" stroke-opacity=".8" stroke-width="1.4"/>
-<path d="M570,310 C430,310 470,287.0 330,287.0" fill="none" stroke="#15803d" stroke-opacity=".8" stroke-width="1.4"/>
-<path d="M570,310 C430,310 470,327.0 330,327.0" fill="none" stroke="#a21caf" stroke-opacity=".8" stroke-width="1.4"/>
-<path d="M570,354 C430,354 470,407.0 330,407.0" fill="none" stroke="#b91c1c" stroke-opacity=".8" stroke-width="1.4"/>
-<path d="M570,354 C430,354 470,447.0 330,447.0" fill="none" stroke="#6d28d9" stroke-opacity=".8" stroke-width="1.4"/>
-<path d="M570,354 C430,354 470,207.0 330,207.0" fill="none" stroke="#1d4ed8" stroke-opacity=".8" stroke-width="1.4"/>
-<path d="M570,398 C430,398 470,487.0 330,487.0" fill="none" stroke="#a16207" stroke-opacity=".8" stroke-width="1.4"/>
-<path d="M570,442 C430,442 470,247.0 330,247.0" fill="none" stroke="#c2410c" stroke-opacity=".8" stroke-width="1.4"/>
+<path d="M570,310 C430,310 470,287.0 330,287.0" fill="none" stroke="#c2410c" stroke-opacity=".8" stroke-width="1.4"/>
+<path d="M570,310 C430,310 470,327.0 330,327.0" fill="none" stroke="#c2410c" stroke-opacity=".8" stroke-width="1.4"/>
+<path d="M570,354 C430,354 470,407.0 330,407.0" fill="none" stroke="#15803d" stroke-opacity=".8" stroke-width="1.4"/>
+<path d="M570,354 C430,354 470,447.0 330,447.0" fill="none" stroke="#15803d" stroke-opacity=".8" stroke-width="1.4"/>
+<path d="M570,354 C430,354 470,207.0 330,207.0" fill="none" stroke="#15803d" stroke-opacity=".8" stroke-width="1.4"/>
+<path d="M570,398 C430,398 470,487.0 330,487.0" fill="none" stroke="#a21caf" stroke-opacity=".8" stroke-width="1.4"/>
+<path d="M570,442 C430,442 470,247.0 330,247.0" fill="none" stroke="#0e7490" stroke-opacity=".8" stroke-width="1.4"/>
 <path d="M570,442 C430,442 470,367.0 330,367.0" fill="none" stroke="#0e7490" stroke-opacity=".8" stroke-width="1.4"/>
 <rect x="570" y="190" width="360" height="324" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="750.0" y="226" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">感情処理</text><line x1="570" y1="242" x2="930" y2="242" stroke="#334155" stroke-width="2"/>
+<rect x="570" y="255" width="6" height="22" fill="#1d4ed8"/>
 <text x="586" y="272" font-size="19" fill="#0f172a">1. 心をそろえる()</text>
+<rect x="570" y="299" width="6" height="22" fill="#c2410c"/>
 <text x="586" y="316" font-size="19" fill="#0f172a">2. 湧いたものに気づく()</text>
+<rect x="570" y="343" width="6" height="22" fill="#15803d"/>
 <text x="586" y="360" font-size="19" fill="#0f172a">3. 指さして、分ける()</text>
+<rect x="570" y="387" width="6" height="22" fill="#a21caf"/>
 <text x="586" y="404" font-size="19" fill="#0f172a">4. 価値を感じ取る()</text>
+<rect x="570" y="431" width="6" height="22" fill="#0e7490"/>
 <text x="586" y="448" font-size="19" fill="#0f172a">5. 受け容れて、消化する()</text>
 <text x="586" y="492" font-size="19" fill="#0f172a">6. 渡す()</text>
 <g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="750.0" cy="24" r="11"/><path d="M750.0,35 V64 M730.0,46 H770.0 M750.0,64 L735.0,86 M750.0,64 L765.0,86"/></g>
