@@ -68,6 +68,11 @@ def convert(svg: str, d: dict, key: str, src_title: str) -> str:
         # 名前だけの行、名前の後に全角の空きと数が続く行、名前の後に [印] が続く行を拾う
         head = next((k for k in d if s == k or s.startswith(k + SEP) or s.startswith(k + " [")), None)
         if head is None:
+            # UML の書き方で名前に付くもの：制約の { }、性質の {abstract}、実例の「名 : 型」
+            m = re.fullmatch(r"(\{?)([^{}:]+?)( \{abstract\}|\}| : )([^:]*)", s)
+            if m and m.group(2) in d:
+                repl[i] = m.group(1) + d[m.group(2)] + m.group(3) + d.get(m.group(4), m.group(4))
+                used.add(m.group(2))
             continue
         repl[i] = d[head] + s[len(head):]
         used.add(head)

@@ -1,6 +1,6 @@
 <details id="fig-method-design-uml-full-props" data-peek hidden><summary>進め方のデザインから、サイト全体へのつながりをたどった図のプロパティ</summary>
 
-- 図の種類：UML のクラス図のつながりを、一つのページから階層にたどったもの（フル版）
+- 図の種類：つながりの地図（UML の図ではない。ページの UML の印と本文のリンクを、一つのページから階層にたどったもの・フル版）
 - 始まり：「進め方のデザイン」
 - 読み物：208 枚（うち UML の印を持つもの 165 枚）。届くもの：207 枚（始まりのページを除く）
 - たどる回数ごとの枚数：1 回 17 枚・2 回 124 枚・3 回 65 枚・4 回 1 枚
@@ -13,10 +13,10 @@
 <p class="fig-title"><b>進め方のデザインから、サイト全体へのつながりをたどった図</b> <a class="info-i" href="#fig-method-design-uml-full-props" aria-label="進め方のデザインから、サイト全体へのつながりをたどった図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-method-design-uml-full" data-zoom data-zoom-title="進め方のデザインから、サイト全体へのつながりをたどった図">
-<svg xmlns="http://www.w3.org/2000/svg" class="uml-system" viewBox="0 0 1952 4033" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="進め方のデザインから、サイト全体へのつながりを階層にたどった図。左の端に進め方のデザインがあり、二つの操作・操作でない章が指すページ・このページを指すページの四つに分かれる。そこから右へ、リンクをたどる回数ごとに、サイトの読み物が木の形に並ぶ。箱の色はページの種類を表す。どこからも辿れないページは、いちばん下に名が並ぶ。">
+<svg xmlns="http://www.w3.org/2000/svg" class="uml-system" viewBox="0 0 1952 4033" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="進め方のデザインから、サイト全体へのつながりを階層にたどった地図。UML の図ではない。左の端に進め方のデザインがあり、二つの操作・操作でない章が指すページ・このページを指すページの四つに分かれる。そこから右へ、リンクをたどる回数ごとに、サイトの読み物が木の形に並ぶ。箱の色はページの種類を表す。どこからも辿れないページは、いちばん下に名が並ぶ。">
 <rect width="100%" height="100%" fill="#ffffff"/>
-<text x="20" y="40.0" font-size="28" font-weight="bold" fill="#0f172a">「進め方のデザイン」から、サイト全体へのつながり</text>
-<text x="20" y="74.0" font-size="17" fill="#334155">このサイトの読み物 208 枚のうち、このページからリンクをたどって、ほかの 207 枚の全部に届く。つながりは全部で 1516 組あり、線はいちばん近い道だけを描いている。</text>
+<text x="20" y="40.0" font-size="28" font-weight="bold" fill="#0f172a">「進め方のデザイン」から、サイト全体へのつながりの地図</text>
+<text x="20" y="74.0" font-size="17" fill="#334155">このサイトの読み物 208 枚のうち、このページからリンクをたどって、ほかの 207 枚の全部に届く。つながりは全部で 1516 組あり、線はいちばん近い道だけを描いている。UML の図ではない。</text>
 <rect x="20" y="96" width="18" height="14" rx="3" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
 <text x="44" y="108.0" font-size="14" fill="#334155">標準ライブラリ</text>
 <rect x="166.0" y="96" width="18" height="14" rx="3" fill="#ffffff" stroke="#b45309" stroke-width="2"/>

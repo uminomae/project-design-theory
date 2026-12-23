@@ -18,41 +18,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 610" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="行う人は、分析する人。創造の現状分析フレームワークのクラスの箱の中に、三つの操作を順に行う流れを描いた図。スケールを決めると、決めた枠が次へ渡る。別のスケールで見えたものは、別の枠として並べておく。五つの語に当てると、当てて生まれた気づきが次へ渡る。どの段にも収まらない所は、収まらないまま残す。気づきを置くと、次の揺らぎになる。一つの物事を見るたびに、一巡する。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <g transform="translate(0 130)">
-<rect x="20" y="16" width="1460" height="448" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="16" width="1460" height="448" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="750.0" y="50" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">創造の現状分析フレームワーク</text>
 <line x1="20" y1="68" x2="1480" y2="68" stroke="#334155" stroke-width="2"/>
 <circle cx="68" cy="236" r="13" fill="#0f172a"/>
-<path d="M81.0,236 H105.0 M96.0,230 L105.0,236 L96.0,242" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="107.0" y="190.0" width="229.9" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
-<text x="221.9" y="230.8" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">1. スケールを決める()</text>
-<text x="221.9" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 3</text>
-<path d="M221.9,282.0 V328.0 M215.9,318.0 L221.9,328.0 L227.9,318.0" fill="none" stroke="#64748b" stroke-width="1.8" stroke-dasharray="6 4"/><rect x="97.0" y="330.0" width="249.9" height="72" fill="#ffffff" stroke="#64748b" stroke-width="1.6" stroke-dasharray="7 5"/>
-<text x="221.9" y="358.5" font-size="18" text-anchor="middle" fill="#0f172a">別のスケールで見えたもの</text>
-<text x="221.9" y="386.8" font-size="16" text-anchor="middle" fill="#64748b">別の枠として並べておく</text>
-<path d="M336.9,236 H360.9 M351.9,230 L360.9,236 L351.9,242" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="362.9" y="204.0" width="149.4" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
-<text x="437.6" y="242.5" font-size="18" text-anchor="middle" fill="#0f172a">決めた枠</text>
-<path d="M512.3,236 H536.3 M527.3,230 L536.3,236 L527.3,242" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="538.3" y="190.0" width="229.9" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
-<text x="653.3" y="230.8" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">2. 五つの語に当てる()</text>
-<text x="653.3" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 5</text>
-<path d="M653.3,282.0 V328.0 M647.3,318.0 L653.3,328.0 L659.3,318.0" fill="none" stroke="#64748b" stroke-width="1.8" stroke-dasharray="6 4"/><rect x="528.3" y="330.0" width="249.9" height="72" fill="#ffffff" stroke="#64748b" stroke-width="1.6" stroke-dasharray="7 5"/>
-<text x="653.3" y="358.5" font-size="18" text-anchor="middle" fill="#0f172a">どの段にも収まらない所</text>
-<text x="653.3" y="386.8" font-size="16" text-anchor="middle" fill="#64748b">収まらないまま残す</text>
-<path d="M768.2,236 H792.2 M783.2,230 L792.2,236 L783.2,242" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="794.2" y="204.0" width="149.4" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
-<text x="868.9" y="230.8" font-size="18" text-anchor="middle" fill="#0f172a">当てて生まれた</text>
-<text x="868.9" y="254.2" font-size="18" text-anchor="middle" fill="#0f172a">気づき</text>
-<path d="M943.7,236 H967.7 M958.7,230 L967.7,236 L958.7,242" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="969.7" y="190.0" width="229.9" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
-<text x="1084.6" y="231.6" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">3. 気づきを置く()</text>
-<text x="1084.6" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
-<path d="M1199.6,236 H1223.6 M1214.6,230 L1223.6,236 L1214.6,242" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="1225.6" y="204.0" width="149.4" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
-<text x="1300.3" y="242.5" font-size="18" text-anchor="middle" fill="#0f172a">次の揺らぎ</text>
-<path d="M1375.0,236 H1399.0 M1390.0,230 L1399.0,236 L1390.0,242" fill="none" stroke="#334155" stroke-width="2"/>
-<circle cx="1416.0" cy="236" r="15" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="1416.0" cy="236" r="9" fill="#0f172a"/>
-<path d="M1300.3,204.0 V122 H221.9 V188.0 M215.9,177.0 L221.9,188.0 L227.9,177.0" fill="none" stroke="#c2410c" stroke-width="1.8" stroke-dasharray="7 5"/><text x="761.1" y="110" font-size="18" text-anchor="middle" fill="#c2410c">一つの物事を見るたびに、一巡する</text>
+<path d="M81.0,236 H113.0 M104.0,230 L113.0,236 L104.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M115.0,236 L132.0,219 L149.0,236 L132.0,253 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<path d="M149.0,236 H173.0 M164.0,230 L173.0,236 L164.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="175.0" y="190.0" width="201.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text x="275.5" y="229.8" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">1. スケールを決める()</text>
+<text x="275.5" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 3</text>
+<path d="M275.5,282.0 V328.0 M269.5,318.0 L275.5,328.0 L281.5,318.0" fill="none" stroke="#334155" stroke-width="2"/><rect x="165.0" y="330.0" width="221.0" height="72" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="275.5" y="358.1" font-size="17" text-anchor="middle" fill="#0f172a">別のスケールで見えたもの</text>
+<text x="275.5" y="386.8" font-size="16" text-anchor="middle" fill="#64748b">別の枠として並べておく</text>
+<path d="M376.0,236 H400.0 M391.0,230 L400.0,236 L391.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="402.0" y="204.0" width="130.7" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="467.3" y="242.5" font-size="18" text-anchor="middle" fill="#0f172a">決めた枠</text>
+<path d="M532.7,236 H556.7 M547.7,230 L556.7,236 L547.7,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="558.7" y="190.0" width="201.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text x="659.2" y="229.8" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">2. 五つの語に当てる()</text>
+<text x="659.2" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 5</text>
+<path d="M659.2,282.0 V328.0 M653.2,318.0 L659.2,328.0 L665.2,318.0" fill="none" stroke="#334155" stroke-width="2"/><rect x="548.7" y="330.0" width="221.0" height="72" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="659.2" y="358.5" font-size="18" text-anchor="middle" fill="#0f172a">どの段にも収まらない所</text>
+<text x="659.2" y="386.8" font-size="16" text-anchor="middle" fill="#64748b">収まらないまま残す</text>
+<path d="M759.7,236 H783.7 M774.7,230 L783.7,236 L774.7,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="785.7" y="204.0" width="130.7" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="851.0" y="230.8" font-size="18" text-anchor="middle" fill="#0f172a">当てて生まれ</text>
+<text x="851.0" y="254.2" font-size="18" text-anchor="middle" fill="#0f172a">た気づき</text>
+<path d="M916.3,236 H940.3 M931.3,230 L940.3,236 L931.3,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="942.3" y="190.0" width="201.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text x="1042.8" y="231.2" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">3. 気づきを置く()</text>
+<text x="1042.8" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
+<path d="M1143.3,236 H1167.3 M1158.3,230 L1167.3,236 L1158.3,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="1169.3" y="204.0" width="130.7" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="1234.7" y="242.5" font-size="18" text-anchor="middle" fill="#0f172a">次の揺らぎ</text>
+<path d="M1300.0,236 H1324.0 M1315.0,230 L1324.0,236 L1315.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M1326.0,236 L1343.0,219 L1360.0,236 L1343.0,253 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><text x="1362.0" y="224" font-size="16" fill="#334155">[else]</text>
+<path d="M1360.0,236 H1411.0 M1402.0,230 L1411.0,236 L1402.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<circle cx="1428.0" cy="236" r="15" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="1428.0" cy="236" r="9" fill="#0f172a"/>
+<path d="M1343.0,219 V122 H132.0 V217 M126.0,206 L132.0,217 L138.0,206" fill="none" stroke="#c2410c" stroke-width="2"/><text x="737.5" y="110" font-size="18" text-anchor="middle" fill="#c2410c">[一つの物事を見るたびに、一巡する]</text>
 </g>
 <g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="750.0" cy="24" r="11"/><path d="M750.0,35 V64 M730.0,46 H770.0 M750.0,64 L735.0,86 M750.0,64 L765.0,86"/></g>
 <text x="750.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">分析する人</text>
