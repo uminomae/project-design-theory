@@ -424,7 +424,9 @@
 <!--CP:stage-reception-->
 <!--OPEN-->
 
-<a id="cf-stages"></a>同じ枠を渡されても、それが守る決まりに見える人もいれば、先を予測する道具に見える人も、いくつもある見方の一つに見える人もいそうです。このサイトは、同じ言葉が、受け取る人の発達の段階によって違って受け取られる、という仮説を基本に置いています（「[自我の発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)」）。ここでは、その仮説をこの枠に当てます。
+<a id="cf-stages"></a>創造の現状分析フレームワークは、受け取る人の発達の段階によって、違うものに見えるのかもしれません。たとえば、正しく当てはめるための決まりに見える人がいます。次に起きることを予測する道具に見える人もいます。いくつもある見方の一つに見える人もいます。
+
+同じ言葉が段階によって違って受け取られるという見方は、このサイトの仮説です。段階ごとの特徴の全体は「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」にあります。
 
 次の表は、段階ごとに、発達の研究者クック＝グロイターの記述と、そこから Claude が推測した受け取られ方を、一行に一対で並べたものです。
 
@@ -434,9 +436,17 @@
 
 </div>
 
-「[陰に隠れる細かな事柄](#cf-details)」の章に挙げた取り違えのうち、この先に何が起きるかを当てる道具と見る取り違えは、この表の達成者の行に近いものです。その段階の人だけに起きるとは言えません。
+この先に何が起きるかを当てる道具と見る取り違えは、この表の達成者の行に近いものです。その段階の人だけに起きるとは言えません。
 
-ここで見たのは、枠そのものが何に見えるかです。手順に沿って使うときにどう読まれるかと、その読みのまま使える所は、やり方のページの「[段階によって、このやり方はどう読まれるか](creation-framework-use.html#cfu-stages)」にあります。
+手順に沿って使うときの読まれ方は、やり方のページで見ています。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="creation-framework-use.html#cfu-stages">
+<img class="reader-linkcard__thumb" src="../assets/ogp/creation-framework-use.jpg" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">創造の現状分析フレームワーク（やり方）：段階によって、このやり方はどう読まれるか</span><span class="reader-linkcard__sub">手順がどう読まれるかと、その読みのまま使える所</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/creation-framework-use.html#cfu-stages</span></span>
+</a>
+</div>
+
 <!--UML:assoc 自我の発達段階 | 段階で受け取られ方が違う-->
 
 <details><summary>出典</summary>

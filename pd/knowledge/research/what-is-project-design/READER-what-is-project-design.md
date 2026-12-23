@@ -219,7 +219,7 @@ pjdhiro の今のところの定義です（[一旦の定義](#pjd-definition)�
 
 <details class="ps-stage-table" id="段階ごとにこの営みはどう捉えられうるか" data-peek data-peek-dock="段階の表" open><summary>発達の段階によって、進め方はどう見えるか</summary>
 
-<a id="ps-stages"></a>同じ「進め方を選び直す」でも、発達の段階によって受け取り方は違うのかもしれません。同じ言葉が段階によって違うものとして受け取られる、という仮説を、このサイトは基本に置いています（「[自我の発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)」）。
+<a id="ps-stages"></a>同じ「進め方を選び直す」でも、発達の段階によって受け取り方は違うのかもしれません。同じ言葉が段階によって違うものとして受け取られる、という仮説を、このサイトは基本に置いています。段階ごとの特徴の全体は「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」にあります。
 
 <!--WORD-TABLE:susumekata-->
 

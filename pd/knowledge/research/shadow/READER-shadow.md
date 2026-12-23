@@ -142,7 +142,7 @@
 <!--CP:stage-reception-->
 <!--OPEN-->
 
-<a id="sh-stages"></a>クック＝グロイター（2013 年）は、自我の発達の段階ごとの記述の中で、影の語を次のように使っています。段階の名は、このサイトの「[自我の発達段階とは](developmental-stages.html)」の呼び方にそろえています。
+<a id="sh-stages"></a>クック＝グロイター（2013 年）は、自我の発達の段階ごとの記述の中で、影の語を次のように使っています。段階の名は、このサイトの「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の呼び方にそろえています。
 
 <div class="tablefit cols-2">
 
