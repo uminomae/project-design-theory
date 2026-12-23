@@ -16,7 +16,7 @@
 <p class="fig-title"><b>欠けのクラス図</b> <a class="info-i" href="#fig-lack-definition-props" aria-label="欠けのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-lack-definition" data-zoom data-zoom-title="欠けのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 544" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「欠け」の Class と性質があり、ほかの概念とのつながりの線と、読み違えを止める制約の注があります。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 544" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「欠け」のクラスがあります。性質は、「体感」（虚軸に値があって、認知上は 0 の直観）、「感じやすくなるとき」（考えや心と、体で湧く信号とが別々になるとき）です。つながりの線が、「生存と信頼の信号」（見込みと経験がずれたときに感じられるのかもしれない）、「Love と呼びたいもの」（駆動しているから、受け身で感じてしまうのかもしれない）、「抱持」（すぐに答えを出さず、問いのまま持ち続ける）へ伸びます。区別の線が、「予測とのずれ」（瞬間ごとの脳の働きを説明するために、モデルが置く量）へ伸びます。満たす約束の interface は、「創造の5段階」（工事中）、「段階の受け取られ方」（工事中）です。読み違えを止める一つの制約の注があります：「一つの文で定めず、面として並べる」。">
 <rect width="1200" height="544" fill="#ffffff"/>
 <rect x="300.0" y="110" width="600" height="214" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">欠け</text>

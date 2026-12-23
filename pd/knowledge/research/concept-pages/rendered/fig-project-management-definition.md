@@ -16,7 +16,7 @@
 <p class="fig-title"><b>プロジェクトマネジメントのクラス図</b> <a class="info-i" href="#fig-project-management-definition-props" aria-label="プロジェクトマネジメントのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-project-management-definition" data-zoom data-zoom-title="プロジェクトマネジメントのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 892" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に Class「プロジェクトマネジメント」（対象・当てるもの・届く先・見ていく面・進め方・進め方の型）があり、下位の分け方として PMI・APM・AXELOS・P2M とこのサイトの一旦の定義（強めて描く）が並びます。日々のマネジメントとの区別の線、発達の段階とプロジェクトデザイン概論とのつながりの線、二つの制約の注があります。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 892" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「プロジェクトマネジメント」のクラスがあります。性質は、「対象」（期限のある取り組み）、「当てるもの」（知識と技法と人の力）、「届く先」（合意した目的と条件のもとの成果）、「見ていく面」（時間・費用・範囲・品質など）、「進め方」（プロジェクトに合わせて選び、仕立てる）、「進め方の型」（予測型・適応型・組み合わせ）です。下位の組「言い方」に、「PMI」「APM」「AXELOS」「P2M」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「自我の発達段階」（語の受け取られ方が違う）、「プロジェクトデザイン概論」（全体の中の語の置き場）へ伸びます。区別の線が、「日々のマネジメント」（成果物と期間が限られる）へ伸びます。読み違えを止める二つの制約の注があります：「どこにでも通じる最善の型と読まない」「仕立てを、好きな所だけ選ぶと読まない」。">
 <rect width="1200" height="892" fill="#ffffff"/>
 <rect x="373.0" y="110" width="454" height="414" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">プロジェクトマネジメント</text>

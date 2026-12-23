@@ -12,7 +12,7 @@
    status が live で、ページに <!--FIGURE:（ページ）-definition--> の印があるか。
    逆に、from_uml の件のページに印が無ければ止める。
 4. 図が今の印と合うか：置いてある SVG が、今の印から描いたものと同じか（違えば、組み立てを回し直す）。
-   図の代替テキスト（alt）に「〜つの制約」と書いてあれば、制約の印の数と合うか（2026-12-23）。
+   図の代替テキスト（alt）に「〜つの制約」と書いてあれば、制約の印の数と合うか。つながり・区別の相手の名が出ているか（2026-12-23。作り直すのは pd/scripts/uml_alt.py）。
 5. やり方のページ（<!--UML:operations クラス-->・§8.6）：印がその一行だけか、目印（div の class「uml-ops」）の表に決まりの列があるか、決まりの列を持つ表に目印があるか、
    クラスを形にする概念ページがあるか。
 6. アダプタ・テストコード・記録（§8.7）：印が一行か、表と章から読めるか。テストコードの確かめる場合が、
@@ -182,10 +182,17 @@ def main():
             continue
         img = PD / f["image"].removeprefix("../")
         # 代替テキストの制約の数（2026-12-23）：印を足し引きしても alt は手書きなので古いまま残る。数を書いた alt だけを見る
-        cm = re.search(r"([一二三四五六七八九十])つの制約", f.get("alt") or "")
-        n = len(uml_class_marks.parse(md)["constraint"])
+        cm = re.search(r"(?:制約は)?([一二三四五六七八九十])つ(?:の制約|(?<=制約は.つ))", f.get("alt") or "")
+        mk = uml_class_marks.parse(md)
+        n = len(mk["constraint"])
         if cm and "一二三四五六七八九十".index(cm.group(1)) + 1 != n:
-            errs.append(f"concept-figures.json：{fid} の alt は「{cm.group(0)}」だが、制約の印は {n} つ（alt の性質・つながりも、今の印と照らして直す）")
+            errs.append(f"concept-figures.json：{fid} の alt は「{cm.group(0)}」だが、制約の印は {n} つ（直し方：python3 -I pd/scripts/uml_alt.py --write {page}）")
+        if not n and "制約の注" in (f.get("alt") or ""):
+            errs.append(f"concept-figures.json：{fid} の alt は制約の注があると書いているが、制約の印が無い（直し方：python3 -I pd/scripts/uml_alt.py --write {page}）")
+        # つながり・区別の相手の名（2026-12-23）。性質は中身を文で言い表す alt があるので見ない
+        gone = [x[0] for k in ("assoc", "distinct") for x in mk[k] if any(w not in (f.get("alt") or "") for w in x[0].split("・"))]
+        if gone:
+            errs.append(f"concept-figures.json：{fid} の alt に、つながり・区別の相手の名が無い：{'・'.join(gone)}（直し方：python3 -I pd/scripts/uml_alt.py --write {page}）")
         if not img.exists() or img.read_text(encoding="utf-8") != svg:
             errs.append(f"{rel}：{img.relative_to(REPO)} が今の印から描いた図と違う。直し方：python3 pd/scripts/build-reader-lp.py")
 

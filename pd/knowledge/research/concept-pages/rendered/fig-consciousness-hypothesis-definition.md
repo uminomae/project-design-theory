@@ -15,7 +15,7 @@
 <p class="fig-title"><b>心と身体の間の仮説のクラス図</b> <a class="info-i" href="#fig-consciousness-hypothesis-definition-props" aria-label="心と身体の間の仮説のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-consciousness-hypothesis-definition" data-zoom data-zoom-title="心と身体の間の仮説のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 544" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「心と身体の間の仮説」の Class と性質があり、ほかの概念とのつながりの線と、読み違えを止める制約の注があります。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 544" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「心と身体の間の仮説」のクラスがあります。性質は、「上るもの」（門や閾値を通った信号）、「形」（出力が次の観測に戻る輪）、「私」（いくつもの候補から、一つが表に出る）です。つながりの線が、「意識」（語の定義を置くページ）、「情動伝染」（図 3・図 8 が、起き方の仮説を描く）、「生存と信頼の信号」（何で世界を切り取るかの見立て）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「量子の比喩を、脳内で量子効果が起きているという断定と読まない」「図をまたいで似た形を、同じものと読まない」。">
 <rect width="1200" height="544" fill="#ffffff"/>
 <rect x="401.5" y="110" width="397" height="246" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">心と身体の間の仮説</text>

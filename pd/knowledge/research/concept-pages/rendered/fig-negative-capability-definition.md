@@ -14,7 +14,7 @@
 <p class="fig-title"><b>ネガティブ・ケイパビリティのクラス図</b> <a class="info-i" href="#fig-negative-capability-definition-props" aria-label="ネガティブ・ケイパビリティのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-negative-capability-definition" data-zoom data-zoom-title="ネガティブ・ケイパビリティのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 656" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央にネガティブ・ケイパビリティの箱（名づけ・中身・手を伸ばさない・つくるもの）があり、実例のシェイクスピア、内発的動機・変化に適応する力への関連の線と、二つの制約の注が付きます。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 656" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「ネガティブ・ケイパビリティ」のクラスがあります。性質は、「名づけ」（キーツの 1817 年の手紙）、「中身」（不確かさの中にいられる）、「手を伸ばさない」（事実や理由へ苛立って）、「つくるもの」（何かを成し遂げる人の質（とりわけ文学で））、「持つ人の例」（シェイクスピア）です。つながりの線が、「内発的動機」（並べて見る心の言葉）、「変化に適応する力」（P21 の枠組みで探した語）へ伸びます。読み違えを止める二つの制約の注があります：「定義文に我慢や努力の語はない」「満ち足りか抑えるかを決めて読まない」。">
 <rect width="1200" height="656" fill="#ffffff"/>
 <rect x="335.0" y="110" width="530" height="358" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">ネガティブ・ケイパビリティ</text>

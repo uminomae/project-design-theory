@@ -17,7 +17,7 @@
 <p class="fig-title"><b>意識のクラス図</b> <a class="info-i" href="#fig-consciousness-definition-props" aria-label="意識のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-consciousness-definition" data-zoom data-zoom-title="意識のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 632" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「意識」の Class と性質があり、ほかの概念とのつながりの線と、読み違えを止める制約の注があります。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 632" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「意識」のクラスがあります。性質は、「指すもの」（論ごとに違う）です。下位の組「言い方」に、「感じがあること」「いま上っている中身」「推論や行為に使える状態」「目覚めの度合い」「感情」「自分であるという感じ」「主体が持つ関係」が並びます。つながりの線が、「心と身体の間の仮説」（心と身体の間で起きること）、「生存と信頼の信号」（何で世界を切り取るかの見立て）へ伸びます。区別の線が、「メタ認知」（自分の状態を見張ること）へ伸びます。満たす約束の interface は、「創造の5段階」（工事中）、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「論ごとの「意識」を、同じものと読まない」。">
 <rect width="1200" height="632" fill="#ffffff"/>
 <rect x="410.0" y="110" width="380" height="134" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">意識</text>

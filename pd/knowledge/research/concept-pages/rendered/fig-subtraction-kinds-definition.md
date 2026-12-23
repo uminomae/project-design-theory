@@ -15,7 +15,7 @@
 <p class="fig-title"><b>引き算のクラス図</b> <a class="info-i" href="#fig-subtraction-kinds-definition-props" aria-label="引き算のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-subtraction-kinds-definition" data-zoom data-zoom-title="引き算のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 816" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="引き算のクラス。性質は ふつうの引き算：一本の数直線の上で、二つの数の差をとる。答えは一つの数 «教科書の事実»。下位の組 {incomplete, overlapping}「ほかの形」に、二乗した姿の差と根・角度と 720 度・微分・大きさの差と差の大きさ・符号付きの面積・位相のずれ・道・交換子・集合の差。回転の掛け算への関連の線と、制約 {数の差が 0 なら、何も違わないと読まない}。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 816" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「引き算」のクラスがあります。性質は、「ふつうの引き算」（差は一つの数）、「引き算の定め方」（取り去った残りの等しさ（ユークリッドの共通概念）・加法の逆（算数）・足すと 0 になるものを足す（線形代数）・一方にあり他方に無いもの（集合））です。下位の組「ほかの形」に、「二乗した姿の差と根」「角度と 720 度」「微分」「大きさの差と差の大きさ」「符号付きの面積」「位相のずれ」「道」「交換子」「集合の差」が並びます。つながりの線が、「回転の掛け算」（虚軸と i を先に読む）へ伸びます。読み違えを止める二つの制約の注があります：「数の差が 0 なら、何も違わないと読まない」「同じ記号「−」を、同じ決め方の引き算と読まない」。">
 <rect width="1200" height="816" fill="#ffffff"/>
 <rect x="300.0" y="110" width="600" height="238" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">引き算</text>

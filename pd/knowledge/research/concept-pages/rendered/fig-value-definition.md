@@ -14,7 +14,7 @@
 <p class="fig-title"><b>価値のクラス図</b> <a class="info-i" href="#fig-value-definition-props" aria-label="価値のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-value-definition" data-zoom data-zoom-title="価値のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="価値のクラス図（ページの印から描いた図）。感情処理（処理の段）につながる。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「価値」のクラスがあります。性質は、「感じ取る元」（自分と人の感情や、善悪・好き嫌いのような込み入った心の動き）、「形」（多くの次元の釣り合い（レーダーチャートのように））、「生まれる所」（受け取る人の意識）です。つながりの線が、「Love と呼びたいもの」（構造が似ているのかもしれない）、「情動伝染」（価値の判断に効く）、「感情処理」（処理の段）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」（工事中）です。">
 <rect width="1200" height="450" fill="#ffffff"/>
 <rect x="300.0" y="110" width="600" height="270" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">価値</text>

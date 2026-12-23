@@ -15,7 +15,7 @@
 <p class="fig-title"><b>中動のクラス図</b> <a class="info-i" href="#fig-middle-voice-definition-props" aria-label="中動のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-middle-voice-definition" data-zoom data-zoom-title="中動のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「中動」を一つのクラスとして描き、態であること・一つに定まらないこと・論ごとに目を向ける所が違うことの三つの属性と、古い文法・主語の位置・作用を受ける主語・見分けにくさの四つの定め方の下位、再帰と自発との区別、三つの制約を添えた図。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「中動」のクラスがあります。性質は、「種類」（動詞の形（態））、「定まり方」（一つの定義に定まらない）、「目を向ける所」（論ごとに異なる）です。下位の組「定め方」に、「古い文法」「主語の位置」「作用を受ける主語」「見分けにくさ」が並びます。区別の線が、「再帰」（中動より意味が狭い）、「自発」（動作主の側から述べる）へ伸びます。読み違えを止める三つの制約の注があります：「能動と受動を混ぜたものと読まない」「主語が消える態と読まない」「意図しないことの印とだけ読まない」。">
 <rect width="1200" height="440" fill="#ffffff"/>
 <rect x="410.0" y="110" width="380" height="180" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">中動</text>
