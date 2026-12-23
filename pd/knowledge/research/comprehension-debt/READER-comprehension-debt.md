@@ -1319,6 +1319,20 @@ pjdhiro は、その清算は、神は死んだ、のようなことが起きる
 
 海軍の脚気のように、全部を理解する前に、比べて確かめて害を減らせた例もあります。何世代も前から積もった差も、見つける、比べて確かめる、決める立場の人がやり方や決まりを変える、という順で扱えるのかもしれません。この順は、このページの読みです。
 
+### 見つかった差を、認められるのか
+
+<a id="cd-admit"></a>差が見つかっても、それを認める人には、知られるおそれや恥が来るのかもしれません（[第八章](#cd-mind)）。陸軍の脚気では、食事が原因だと認めれば、軍の医務局の上の人たちは責めを負うことになった、と研究者は読んでいます（[第六章](#cd-know-not-enough)）。
+
+人が動くには、誤りを認めても、力や自尊、自分らしさを失わずに済む、と感じられることも要るのかもしれません。組織の研究者シャインは、それらを失うのではないかという不安を下げるものとして、心理的安全を書きました（1995 年）。このつなぎ方は、このページの読みです。
+
+参考：「[心理的安全性とは](psychological-safety.html)」の「[心理的安全の論は、不安と気まずさをどう書いてきたか](psychological-safety.html#心理的安全の論は不安と気まずさをどう書いてきたか)」
+
+<details><summary>出典</summary>
+
+出典：[Schein (1995)](https://hdl.handle.net/1721.1/2576) *Kurt Lewin's change theory in the field and in the classroom: Notes toward a model of managed learning*. MIT Sloan Working Paper 3821（学ぶ不安の中身と面目 p.4・心理的安全 pp.3–5）／[Schein (1995)](https://hdl.handle.net/1721.1/2581) *Organizational and managerial culture as a facilitator or inhibitor of organizational transformation*. MIT Sloan Working Paper 3831（心理的安全 pp.6–7）。どちらも本文で確認
+
+</details>
+
 ### これから、何が起きるのか
 
 差が開く場面と、差が埋まる場面が、同時に起きるのかもしれません。分からないまま使うなら、どこが自分の理解の外に積もっているかを、要るときに確かめ直せる力を残しておけるかが、問われるのかもしれません。
