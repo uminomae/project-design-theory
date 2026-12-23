@@ -253,7 +253,8 @@ body.is-scrolled #hero::before {
 .hero-gallery__art--julia > img,
 .hero-gallery__art--debt > img,
 .hero-gallery__art--stage-words > img,
-.hero-gallery__art--psyche > img {
+.hero-gallery__art--psyche > img,
+.hero-gallery__art--creation > img {
     position: absolute;
     inset: 12% 0 0;
     width: 100%;
@@ -391,6 +392,11 @@ body.is-scrolled #hero::before {
     max-width: 20em;
     font-size: clamp(1.36rem, 3.1vw, 2.75rem);
     /* 日本語の題は <wbr> の所でだけ折る */
+    word-break: keep-all;
+}
+
+/* 狭い幅で「どんな」の途中で折れないように、読点の所でだけ折る */
+.hero-gallery__slide--creation .hero-gallery__title {
     word-break: keep-all;
 }
 
