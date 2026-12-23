@@ -19,6 +19,7 @@
     "https://uminomae.github.io/project-design-theory/ks/",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-love.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-number.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html"
@@ -696,6 +697,7 @@
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ks/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
    ],
    "calls": [
@@ -860,6 +862,7 @@
     "https://uminomae.github.io/project-design-theory/cs/sources.html",
     "https://uminomae.github.io/project-design-theory/ks/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-love.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
    ],
@@ -943,7 +946,8 @@
    "status": "beta",
    "version": null,
    "parents": [
-    "https://uminomae.github.io/project-design-theory/cs/"
+    "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
@@ -983,7 +987,8 @@
    "status": "draft",
    "version": null,
    "parents": [
-    "https://uminomae.github.io/project-design-theory/"
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/"
@@ -1023,6 +1028,7 @@
     "https://uminomae.github.io/project-design-theory/as/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-number.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
    ],
@@ -1332,6 +1338,7 @@
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
    ],
@@ -1563,7 +1570,8 @@
    "version": "1.038",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html"
+    "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
@@ -2197,6 +2205,7 @@
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
    ],
@@ -2318,7 +2327,8 @@
    "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/glossary.html"
+    "https://uminomae.github.io/project-design-theory/reader/glossary.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
@@ -2349,6 +2359,7 @@
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-love.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html",
@@ -2567,6 +2578,7 @@
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
    ],
@@ -3055,7 +3067,8 @@
    "version": null,
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/ks/"
+    "https://uminomae.github.io/project-design-theory/ks/",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/",
@@ -3093,6 +3106,7 @@
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-number.html"
    ],
    "calls": [
@@ -3152,6 +3166,7 @@
     "https://uminomae.github.io/project-design-theory/ks/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html"
    ],
@@ -3247,6 +3262,7 @@
    "version": "1.032",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html"
    ],
    "calls": [
@@ -3265,7 +3281,8 @@
    "status": "draft",
    "version": "1.038",
    "parents": [
-    "https://uminomae.github.io/project-design-theory/"
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
@@ -3584,6 +3601,7 @@
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html"
    ],
    "calls": [
@@ -3976,7 +3994,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.072",
+   "version": "1.073",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -4013,7 +4031,8 @@
    "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/glossary.html"
+    "https://uminomae.github.io/project-design-theory/reader/glossary.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
@@ -4041,7 +4060,8 @@
    "status": "draft",
    "version": "1.001",
    "parents": [
-    "https://uminomae.github.io/project-design-theory/"
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html",
@@ -4063,9 +4083,10 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "beta",
-   "version": "1.022",
+   "version": "1.023",
    "parents": [
-    "https://uminomae.github.io/project-design-theory/"
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/as/",
@@ -4080,6 +4101,7 @@
     "https://uminomae.github.io/project-design-theory/reader/ldd-drivers.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-love.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html",
@@ -4118,7 +4140,8 @@
    "status": "beta",
    "version": "1.026",
    "parents": [
-    "https://uminomae.github.io/project-design-theory/"
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
@@ -4141,9 +4164,10 @@
    "authorship": "pjdhiro-view",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.004",
+   "version": "1.005",
    "parents": [
-    "https://uminomae.github.io/project-design-theory/"
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
@@ -4174,7 +4198,8 @@
    "status": "draft",
    "version": "1.001",
    "parents": [
-    "https://uminomae.github.io/project-design-theory/"
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/business-words.html",
@@ -4205,11 +4230,12 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.018",
+   "version": "1.019",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/as/",
     "https://uminomae.github.io/project-design-theory/ks/",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
    ],
    "calls": [
@@ -4249,9 +4275,10 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.012",
+   "version": "1.013",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html"
    ],
    "calls": [
@@ -4305,7 +4332,8 @@
    "status": "beta",
    "version": "1.026",
    "parents": [
-    "https://uminomae.github.io/project-design-theory/"
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/emotion.html",
@@ -4328,7 +4356,8 @@
    "status": "draft",
    "version": "1.004",
    "parents": [
-    "https://uminomae.github.io/project-design-theory/"
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
@@ -4373,7 +4402,8 @@
    "version": "1.027",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html"
+    "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/ks/",
@@ -4415,7 +4445,8 @@
    "status": "beta",
    "version": "1.038",
    "parents": [
-    "https://uminomae.github.io/project-design-theory/"
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/decision-making.html",
@@ -4661,7 +4692,8 @@
    "status": "beta",
    "version": "1.029",
    "parents": [
-    "https://uminomae.github.io/project-design-theory/"
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/as/",
@@ -4691,12 +4723,12 @@
    "path": "pd/reader/love-driven-dev.html",
    "title": "Love駆動開発と呼びたいもの β | プロジェクトデザイン",
    "lang": "ja",
-   "knowledgeType": "proc",
+   "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
-   "ditaType": "pdInquiry",
+   "ditaType": "pdGuideMap",
    "status": "beta",
-   "version": "1.446",
+   "version": "1.447",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/as/",
@@ -4771,9 +4803,10 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdSurvey",
    "status": "draft",
-   "version": "1.055",
+   "version": "1.056",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-love.html"
    ],
    "calls": [
@@ -4795,7 +4828,8 @@
    "status": "beta",
    "version": "1.040",
    "parents": [
-    "https://uminomae.github.io/project-design-theory/"
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/",
@@ -4860,6 +4894,7 @@
    "version": "1.038",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html"
    ],
    "calls": [
@@ -5058,6 +5093,7 @@
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
    ],
    "calls": [
@@ -5420,6 +5456,7 @@
    "version": "1.040",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html"
    ],
    "calls": [
@@ -5660,7 +5697,8 @@
    "status": "draft",
    "version": "1.066",
    "parents": [
-    "https://uminomae.github.io/project-design-theory/reader/abilities.html"
+    "https://uminomae.github.io/project-design-theory/reader/abilities.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/gravity-love.html",
@@ -5698,6 +5736,7 @@
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html"
    ],
    "calls": [
@@ -5937,6 +5976,7 @@
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary.html",
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html"
    ],
@@ -6103,6 +6143,7 @@
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
@@ -6253,6 +6294,7 @@
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ks/",
     "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-number.html"
    ],
    "calls": [
@@ -6330,6 +6372,7 @@
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-love.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html",
@@ -6735,6 +6778,7 @@
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
    ],
@@ -7458,6 +7502,7 @@
    "version": "1.039",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html"
    ],
    "calls": [
@@ -7500,7 +7545,8 @@
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/as/",
-    "https://uminomae.github.io/project-design-theory/reader/glossary.html"
+    "https://uminomae.github.io/project-design-theory/reader/glossary.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/as/",
@@ -7858,6 +7904,7 @@
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
@@ -7983,7 +8030,8 @@
    "version": "1.010",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/glossary.html"
+    "https://uminomae.github.io/project-design-theory/reader/glossary.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/as/",
@@ -8013,6 +8061,7 @@
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html"
    ],
    "calls": [
@@ -8749,6 +8798,7 @@
    "version": "1.059",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
    ],
    "calls": [
