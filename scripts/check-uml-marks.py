@@ -29,7 +29,8 @@
 10. 範囲（§8.1・§8.2・2026-12-19）：pd・cs・as・ks・blog の公開の HTML のうち、置き場が本体・設計の文書・説明（src・docs・readme）のページは、
    種類ごとの印（ライブラリ→class・やり方→operations・アダプタ→interface・テストコード→tests・記録→instances か results）を持つ。
    版のページ（-en・-hs・-summary・translations/）は元のページから受け、自分では持たない。
-   0 になった種類（STOP）は止め、ほかは知らせる。正本が HTML だけのページは、印の置き方がまだ決まっていないので別に数える。
+   0 になった種類（STOP）は止め、ほかは知らせる。原稿の一覧は pd/scripts/uml_pages.py（cs の原稿と、正本が HTML のページも入る）。
+   blog の記事（一件だけの記録）は、印を持たない（2026-12-24）。
 11. 知らせ（§8.2・2026-12-19）：class の印のページに、サイトの二つの «interface» の部品の印
    （<!--CP:five-stages-->・<!--CP:stage-reception-->）が無い。assoc・distinct の相手が、どのページの class の名でもない。
 12. 目次（§8.3「目次の読み方」・2026-12-19）：ナレッジタイプが目次（map）のページを Package と読み、本文（main。nav・header・
@@ -44,7 +45,7 @@
    あるか、番号と部品が欠けていないか、図と表が今のモデルから作ったものと同じか。« » の語が UML のキーワードか、
    宣言したステレオタイプ（site-about/uml-profile.json・§8.11）で、宣言した相手にだけ付いているか。
 
-見るのは pd/knowledge/ の下の正本 md（READER-*.md）のうち、git が追うものと、まだ add していない新しいもの。
+見るのは uml_pages.files() の原稿（pd/knowledge/ の下の READER-*.md は、まだ add していない新しいものも）。
 """
 import json
 import posixpath
@@ -60,6 +61,7 @@ import uml_class_marks  # noqa: E402
 import uml_practice_marks  # noqa: E402
 import uml_form_marks  # noqa: E402
 import uml_model  # noqa: E402
+import uml_pages  # noqa: E402
 import uml_system_map  # noqa: E402
 import uml_trunk  # noqa: E402
 
@@ -73,9 +75,7 @@ FORM = ("interface", "tests", "results", "instances")
 
 
 def md_files():
-    out = subprocess.run(["git", "ls-files", "--cached", "--others", "--exclude-standard", "pd/knowledge"],
-                         cwd=REPO, capture_output=True, text=True, check=True).stdout.split()
-    return [REPO / p for p in out if Path(p).name.startswith("READER-") and p.endswith(".md")]
+    return uml_pages.files()
 
 
 def main():
@@ -87,7 +87,7 @@ def main():
     others = {}  # やり方・アダプタ・テストコード・記録のページの md（図を照らす）
     form = {k: {} for k in FORM}
     for p in md_files():
-        md = p.read_text(encoding="utf-8")
+        md = uml_pages.text_of(p)
         rel = p.relative_to(REPO)
         # 近い形（空白・小文字・全角のコロン・全角の ｜）は、組み立てが黙って捨てるか欄をまとめるので止める（2026-12-18）
         near = uml_class_marks.near_marks(md)
@@ -120,7 +120,7 @@ def main():
             if any(not x.strip() for x in rest.split("|")[:lo]):
                 errs.append(f"{rel}：{kind} の印に空の欄がある：<!--UML:{body[:40]}-->")
                 bad = True
-        page = p.stem.removeprefix("READER-")
+        page = uml_pages.slug_of(p)
         if "<!--UML:operations " in md:
             # やり方のページ：印は operations の一行だけ。章と表から操作と線を読む
             if bad:
@@ -218,7 +218,7 @@ def main():
         if f"<!--FIGURE:{fid}-->" not in md:
             errs.append(f"{rel}：<!--FIGURE:{fid}--> の印が無い")
         try:
-            svg = uml_form_marks.draw_page(md)
+            svg = uml_form_marks.draw_page(md, page if page in uml_pages.SPECIAL else None)
         except ValueError as e:
             errs.append(f"{rel}：印から図を描けない：{e}")
             continue
@@ -366,9 +366,9 @@ def scope_notes(classes, marked):
     out, lack = [], []
     ls = subprocess.run(["git", "ls-files", "--cached", "--others", "--exclude-standard"],
                         cwd=REPO, capture_output=True, text=True, check=True).stdout.split()
-    reader = {Path(x).stem.removeprefix("READER-"): REPO / x for x in ls
-              if Path(x).name.startswith("READER-") and x.endswith(".md")}
-    missing, htmlonly, copies, other = {}, {}, [], []
+    reader = {uml_pages.slug_of(p): p for p in uml_pages.files()}
+    at = {out: k for k, (_, out) in uml_pages.SPECIAL.items()}
+    missing, nosrc, copies = {}, [], []
     for x in ls:
         if not x.endswith(".html") or x.split("/")[0] not in ("pd", "cs", "as", "ks", "blog"):
             continue
@@ -381,29 +381,24 @@ def scope_notes(classes, marked):
         km, pm = KTYPE.search(h), KPLACE.search(h)
         if not km or not pm or pm.group(1) not in ("src", "docs", "readme") or km.group(1) not in NEED:
             continue
-        slug, kind = Path(x).stem, NEED[km.group(1)]
+        slug, kind = at.get(x, Path(x).stem), NEED[km.group(1)]
+        if x.startswith("blog/posts/"):  # 一件だけの記録は、印も図も持たない（§8.1・2026-12-24）
+            continue
         src = reader.get(slug)
         if "/translations/" in x or COPY.search(slug):
             if src and "<!--UML:" in src.read_text(encoding="utf-8"):
                 copies.append(slug)
             continue
         if not src:
-            htmlonly.setdefault(km.group(1), []).append(slug)
+            nosrc.append(x)
             continue
         if not any(f"<!--UML:{k} " in src.read_text(encoding="utf-8") for k in kind.split(" か ")):
-            if (REPO / "pd") in src.parents:
-                missing.setdefault(km.group(1), []).append(slug)
-            else:  # cs の組み立て器には、印から図を描く部分がまだ無い（2026-12-24）
-                other.append(slug)
+            missing.setdefault(km.group(1), []).append(slug)
     for kt in NEED:
         if missing.get(kt):
             (lack if kt in STOP else out).append(f"§8.1：{kt} のページに {NEED[kt]} の印が無い {len(missing[kt])} 枚：{short(missing[kt])}")
-    if htmlonly:
-        n = sum(len(v) for v in htmlonly.values())
-        out.append(f"§8.1：正本が HTML だけで、印の置き方がまだ決まっていないページ {n} 枚：" +
-                   "・".join(f"{k} {len(v)}" for k, v in htmlonly.items()))
-    if other:
-        out.append(f"§8.1：cs の組み立て器で作るので、印と図をまだ置けないページ {len(other)} 枚：{short(other)}")
+    if nosrc:
+        lack.append(f"§8.1：印を読む原稿が分からないページ {len(nosrc)} 枚：{short(nosrc)}（pd/scripts/uml_pages.py の SPECIAL に原稿を足す）")
     if copies:
         out.append(f"§8.1：版のページが自分で印を持つ（元から受ける決まり）：{short(copies)}")
     noface = [p for p, (rel, md, bad) in marked.items()

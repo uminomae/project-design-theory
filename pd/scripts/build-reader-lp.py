@@ -3119,6 +3119,8 @@ def main() -> None:
     for src, tpl, out, style in PAGES:
         if out == GLOSSARY_OUT:
             build(src, tpl, out, style)
+    # 正本が HTML のページの UML の図を、今の印から描き直す（2026-12-24）
+    subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "uml_pages.py")], check=True)
     # 読み物を作り直したら、ページの概要（モーダル）とサイト内検索の索引も作り直す。新しいページはここで自動で入る（2026-12-10）
     for script in ("build-page-summaries.py", "build-search-index.py"):
         subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / script)], check=True)

@@ -108,6 +108,10 @@ def interface(md):
         real = [h.strip() for h in chs[0::2]]
         firsts = [[r[0] for r in tables(c)[0][1] if r] for c in chs[1::2] if tables(c)]
         ops = [c for c in firsts[0] if all(c in f for f in firsts)] if firsts and len(firsts) == len(real) else []
+        if not firsts:  # 章に表が無ければ、どの章にも出る、段の頭の太字の札＝操作（感情は何に駆られて動くのか・2026-12-24）
+            tags = [re.findall(r"<p[^>]*><strong>([^<]+)</strong>", c) for c in chs[1::2]]
+            ops = [t for t in tags[0] if all(t in x for x in tags)] if tags else []
+        real = [re.sub(r"\s*\{#[^{}]+\}$", "", r) for r in real]
         if not ops:
             raise ValueError("interface の印（章の形）のあとの ### の章に、どれにも出る行を持つ表が無い")
         return {"name": name, "ops": ops, "realizations": real, "tables": [[r[0] for r in b if r] for _, b in tables(md)],

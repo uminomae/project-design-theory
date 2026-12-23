@@ -13,10 +13,12 @@
 import collections
 import html
 import json
+import posixpath
 import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+BASE = "https://uminomae.github.io/project-design-theory/"
 LINK = re.compile(r'(?:href="|\]\()(?:\.\./)*(?:[a-z0-9-]+/)*([a-z0-9-]+)\.html')
 MARK = re.compile(r"<!--UML:system (.+?)-->")
 FONT = "Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif"
@@ -157,7 +159,9 @@ def draw(md, start):
             name = name.rstrip("…")[:-1] + "…"
         size = min(16 if big else fs, (bw - 14) / max(em(name), 1))
         if s:
-            href = f"../ai-collab/{s}.html" if "/ai-collab/" in (pages[s]["url"] or "") else f"{s}.html"
+            url = pages[s]["url"] or ""  # cs・ks などのページへも、置いてある所からの道で飛ばす（2026-12-24）
+            at = url.removeprefix(BASE) if url.startswith(BASE) else f"reader/{s}.html"
+            href = posixpath.relpath(at, "reader")
             o.append(f'<a href="{href}">')
         o.append(f'<rect x="{x}" y="{yy - h / 2:.1f}" width="{bw}" height="{h}" rx="{0 if kind == "手法" else 4}" fill="{"#f0fdfa" if kind == "先" else "#ffffff"}" stroke="{color}" stroke-width="{1.8 if big else 1.1}"/>')
         text(x + 7, yy + size * 0.36, name, round(size, 1), fill="#0f172a", **({"font_weight": "bold"} if big else {}))

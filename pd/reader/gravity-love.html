@@ -83,6 +83,7 @@
       ]
     }
     </script>
+<link rel="stylesheet" href="../src/styles/uml-figure.css">
 </head>
 <body class="reader-flow">
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
@@ -103,7 +104,7 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-23<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-04・版 <a href="https://github.com/uminomae/project-design-theory/blob/0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0/pd/reader/gravity-love.html">0c8cc06c</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/reader/gravity-love.html">GitHub の原稿</a><br>
@@ -213,6 +214,14 @@
 <p id="gl-detour">物理には、太陽のほかにも「中心」があります。ブラックホールの画像（2019 年に公表された M87 の画像など）では、中心そのものは写らず、まわりの光の輪と影が写っています。電子は、どれだけ細かく調べても大きさが見つかりません。それぞれ、似ているところと似ていないところがあります。ブラックホールは「<a href="gravity-well.html#gw-blackhole">重力の井戸とは</a>」の章に、電子のような素粒子は「<a href="looking-closer.html">細かく見ていくと、何が起きるか</a>」にまとめています。</p>
 
 </div></details><details class="sec" id="gl-love" open><summary>3. その中心は、愛に似ていないか</summary><div class="secbody">
+<!--UML:class 愛と重力の類似-->
+<!--UML:attr 動き | 中心は動かないのに、まわりを動かす-->
+<!--UML:attr 中身 | 指さして取り出せる物ではない-->
+<!--UML:attr 見え方 | 自分からは見えない-->
+<!--UML:assoc 重力の井戸 | 中心の三つの性質を、愛と照らす-->
+<!--UML:assoc Love と呼びたいもの | 引き寄せる力と、場の性質の二つの面を、重力と時空にたとえる-->
+<!--UML:constraint 重力の法則で愛を説明するのではなく、構造が似ているかを問う-->
+<!--UML:constraint 人が引き寄せられる先は、人によって違い、時とともに変わる-->
 
 <p>ここで右の図に戻ります。動かず、何もなく、自分からは見えないのに、周りのすべてを回している場所。それは愛に似ていないでしょうか。</p>
 <ul>
@@ -220,6 +229,56 @@
 <li><strong>何もない。</strong>愛は、指さして「これ」と取り出せる物ではありません。それでも、人や行為はそこへ引き寄せられます。</li>
 <li><strong>自分からは見えない。</strong>愛は、見る対象であるより先に、そこから人や世界を見ている場所なのかもしれません。もしそうなら、自分の中の愛は、自分の目にはいちばん映りにくいことになります。</li>
 </ul>
+<!--FIGURE:gravity-love-definition-->
+<figure class="uml-figure" id="fig-gravity-love-definition" data-zoom data-zoom-title="愛と重力の類似のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 544" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="愛と重力の類似のクラス。性質は、動き（中心は動かないのに、まわりを動かす）・中身（指さして取り出せる物ではない）・見え方（自分からは見えない）。つながりは、重力の井戸と、Love と呼びたいもの。二つの制約がある。">
+<!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
+<rect width="1440" height="544" fill="#ffffff"/>
+<rect x="622.4" y="110" width="435.2" height="246" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">愛と重力の類似</text>
+<rect x="622.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="697.4" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="697.4" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="697.4,70 697.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M689.4,94.0 L697.4,110 L705.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="707.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="622.4" y1="178" x2="1057.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#gl-love" aria-label="性質「動き」の章へ"><title>性質「動き」の章へ</title>
+<rect class="uml-link__hit" x="628.4" y="185" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="640.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">動き = 中心は動かないのに、まわりを動かす</text>
+</a>
+<a class="uml-link" href="#gl-love" aria-label="性質「中身」の章へ"><title>性質「中身」の章へ</title>
+<rect class="uml-link__hit" x="628.4" y="241" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="640.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">中身 = 指さして取り出せる物ではない</text>
+</a>
+<a class="uml-link" href="#gl-love" aria-label="性質「見え方」の章へ"><title>性質「見え方」の章へ</title>
+<rect class="uml-link__hit" x="628.4" y="297" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="640.4" y="331" font-size="19" text-anchor="start" fill="#0f172a">見え方 = 自分からは見えない</text>
+</a>
+<a class="uml-link" href="gravity-well.html" aria-label="重力の井戸のページへ"><title>重力の井戸のページへ</title>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">重力の井戸</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">中心の三つの性質を、愛と照らす</text>
+<polyline points="230,66.0 476,66.0 622.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="ldd-love.html" aria-label="Love と呼びたいもののページへ"><title>Love と呼びたいもののページへ</title>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="16" text-anchor="middle" fill="#0f172a">Love と呼びたいもの</text>
+<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="128.0" font-size="13" text-anchor="start" fill="#334155">引き寄せる力と、場の性質の二つの面</text>
+<text x="238" y="143.0" font-size="13" text-anchor="start" fill="#334155">を、重力と時空にたとえる</text>
+<polyline points="230,150.0 476,150.0 622.4,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path class="uml-link__edge" d="M20 436H1408L1420 448V524H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 436V448H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="470" font-size="17" text-anchor="start" fill="#0f172a">{重力の法則で愛を説明するのではなく、構造が似ているかを問う}</text>
+<text x="36" y="502" font-size="17" text-anchor="start" fill="#0f172a">{人が引き寄せられる先は、人によって違い、時とともに変わる}</text>
+<polyline points="1057.6,336 1432,336 1432,480.0 1420,480.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>愛と重力の類似を一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
+<details class="uml-figure-props"><summary>愛と重力の類似のクラス図のプロパティ</summary><ul><li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li><li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li><li>クラス：「愛と重力の類似」</li><li>性質（属性）：「動き」「中身」「見え方」</li><li>つながり（関連）：「重力の井戸」「Love と呼びたいもの」</li><li>制約：「重力の法則で愛を説明するのではなく、構造が似ているかを問う」「人が引き寄せられる先は、人によって違い、時とともに変わる」</li><li>読み取り元：ページに置いた class の印</li><li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li></ul></details>
+<!--/FIGURE-->
+
 <h3 id="gl-field">中心だけでなく、場の歪みとしても見る</h3>
 <p>ここまでは、井戸の中心を見ました。次に、中心のまわりのくぼみ、つまり場のほうを見ます。創造の五段階では、場が揺らいで波が立ち、波間に渦が巻きます。その場と、渦を巻かせる駆動源は、何に似ているのでしょうか。pjdhiro には、重力が近いように感じられました。Love も重力場のようなものと関係していそうだと見て、pjdhiro は次の仮説を置きました。</p>
 <blockquote class="reader-callout reader-request">
@@ -495,5 +554,6 @@
     <script src="../src/reader-flow.js" defer></script>
     <script type="module" src="../src/reader-menu.js"></script>
     <script type="module" src="../src/reader-gravity-love.js"></script>
+<script src="../src/reader-peek.js" data-peek-mode="remote" defer></script>
 </body>
 </html>

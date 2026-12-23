@@ -4139,6 +4139,195 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "慈悲のクラス図"
+    },
+    {
+      "id": "connection-stability-definition",
+      "page": "connection-stability",
+      "anchor": "connection-stability.html の図の印の所",
+      "purpose": "ページの印から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "connection-stability.html の UML の印"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-connection-stability-definition.svg",
+      "alt": "つながりの安定のクラス。性質は、時間の尺度（脳と体の微細な瞬間と、認知できる大きな時間）とつながりの先。下位の組「つながりの先」は、触れている体から名の無い先まで九つ。制約は、二つの時間の尺度を、一つの器に混ぜない。",
+      "caption": "つながりの安定を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_pages.py（印から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "つながりの安定のクラス図"
+    },
+    {
+      "id": "gravity-love-definition",
+      "page": "gravity-love",
+      "anchor": "gravity-love.html の図の印の所",
+      "purpose": "ページの印から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "gravity-love.html の UML の印"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-gravity-love-definition.svg",
+      "alt": "愛と重力の類似のクラス。性質は、動き（中心は動かないのに、まわりを動かす）・中身（指さして取り出せる物ではない）・見え方（自分からは見えない）。つながりは、重力の井戸と、Love と呼びたいもの。二つの制約がある。",
+      "caption": "愛と重力の類似を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_pages.py（印から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "愛と重力の類似のクラス図"
+    },
+    {
+      "id": "three-and-seven-definition",
+      "page": "three-and-seven",
+      "anchor": "READER-division-algebra-consciousness-organization.md の図の印の所",
+      "purpose": "ページの印から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-division-algebra-consciousness-organization.md の UML の印"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-three-and-seven-definition.svg",
+      "alt": "回転の掛け算で見たチームの人数のクラス。性質は、3人（二人の掛け算の結果が、三人の中に収まる最小の人数）・7人（割り算までできる最大の人数）・場（実軸。人数に数えない）。つながりは、回転の掛け算。二つの制約がある。",
+      "caption": "回転の掛け算で見たチームの人数を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "回転の掛け算で見たチームの人数のクラス図"
+    },
+    {
+      "id": "five-stages-definition",
+      "page": "five-stages",
+      "anchor": "five-stages.md の図の印の所",
+      "purpose": "ページの印から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "five-stages.md の UML の印"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-five-stages-definition.svg",
+      "alt": "創造の5段階のクラス。性質は、場・波・縁・渦・束の五つで、それぞれに一文の定義が付く。二つの制約があり、順に進むとは限らず、同時に走り、入り込み合うことと、定義は暫定であること。",
+      "caption": "創造の5段階を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_pages.py（印から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "創造の5段階のクラス図"
+    },
+    {
+      "id": "wave-vortex-definition",
+      "page": "wave-vortex",
+      "anchor": "READER-wave-vortex.md の図の印の所",
+      "purpose": "ページの印から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-wave-vortex.md の UML の印"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-wave-vortex-definition.svg",
+      "alt": "流れが作る形のクラス。性質は、成り立ち（材料は入れ替わり、形が続く）。実例は、散逸構造・場の量子論の粒子・オートポイエーシス。二つの制約がある。",
+      "caption": "流れが作る形を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_pages.py（印から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "流れが作る形のクラス図"
+    },
+    {
+      "id": "creative-drivers-definition",
+      "page": "creative-drivers",
+      "anchor": "READER-creative-drivers.md の図の印の所",
+      "purpose": "ページの印から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-creative-drivers.md の UML の印"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-creative-drivers-definition.svg",
+      "alt": "創造の駆動源のクラス。性質は、心理の面・思考の面・感覚の面。つながりは、創造の5段階と、Love と呼びたいもの。二つの制約がある。",
+      "caption": "創造の駆動源を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_pages.py（印から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "創造の駆動源のクラス図"
+    },
+    {
+      "id": "signal-layers-uml",
+      "page": "signal-layers",
+      "anchor": "signal-layers.html の図の印の所",
+      "purpose": "ページの印から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "signal-layers.html の UML の印"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-signal-layers.svg",
+      "alt": "五つの系に当てた八つの見方の図。読むときの制約は、どれかを選ぶためでなく、何でないかを切り取る視点として使うこと。確かめた場合は八つの見方で、それぞれ、当たる系とこぼれるものを見る。",
+      "caption": "読むときの制約と、確かめた八つの見方（見方ごとの表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_pages.py（印から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "五つの系に当てた八つの見方の図"
+    },
+    {
+      "id": "research-history-uml",
+      "page": "research-history",
+      "anchor": "READER-research-history.md の図の印の所",
+      "purpose": "ページの印から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-research-history.md の UML の印"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-research-history.svg",
+      "alt": "創造の五段階の調べの歩みを、2026 年 2 月から 11 月まで、時の順に並べた図。",
+      "caption": "調べの歩みの時期ごとの姿（章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_pages.py（印から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "創造の五段階の調べの歩みの図"
+    },
+    {
+      "id": "emotion-sphere-uml",
+      "page": "emotion-sphere",
+      "anchor": "emotion-sphere.html の図の印の所",
+      "purpose": "ページの印から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "emotion-sphere.html の UML の印"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-emotion-sphere.svg",
+      "alt": "«interface» 感情を動かすものの図。操作は「この場面では」。新田信也｜防衛と制御・評価理論（シェラーら）｜出来事をどう評価するか・リサ・フェルドマン・バレット｜感情を作る予測の三つが、点線と白い三角で、この約束を満たす。",
+      "caption": "感情を動かすものという約束と、それを満たす三つの論（章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_pages.py（印から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "感情を動かすものと、三つの論の図"
     }
   ]
 }

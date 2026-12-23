@@ -159,6 +159,10 @@ def sections(md):
         m = None if fence else HEAD.match(ln)
         if not m:
             continue
+        own = re.search(r"\s*\{#([^{}]+)\}$", m.group(2))
+        if own:  # 正本が HTML のページは、その HTML の id をそのまま使う（uml_pages.as_md・2026-12-24）
+            out.append((i, m.group(2)[:own.start()], own.group(1)))
+            continue
         base = gfm_id(m.group(2))
         if base == gfm_id("創造の5段階にあてはめると"):
             base = FIVE_SEC_ID  # 章の id は前の題のまま保たれる（concept_pages_markup.keep_ids・2026-12-21）
@@ -174,7 +178,9 @@ BASE = "https://uminomae.github.io/project-design-theory/"
 def site_path(page):
     """ページの指し方を、サイトの根からのパス（reader/falling.html・cs/index.html）にそろえる。
     / を含まない名（concept-figures.json の page）は、概念ページの置き場 reader/ の名と読む"""
+    import uml_pages
     page = str(page).removeprefix("pd/")
+    page = uml_pages.SITE.get(page, page)
     return page if "/" in page else f"reader/{page}.html"
 
 
@@ -209,6 +215,11 @@ def page_index():
         m = m or (src.exists() and re.search(r"<!--UML:operations ([^|>]*?) *\|[^|>]*\| *このページ *(?:\|[^>]*)?-->", src.read_text(encoding="utf-8")))
         if m:
             marks[sp] = m.group(1).strip()
+    import uml_pages
+    for k, (src, _) in uml_pages.SPECIAL.items():  # cs・ks と、正本が HTML のページ（2026-12-24）
+        m = re.search(r"<!--UML:class (.*?)-->", uml_pages.text_of(ROOT / src))
+        if m:
+            marks[uml_pages.SITE[k]] = m.group(1).strip()
     url_of = {}
     full, head = {}, {}  # 題の全体（副題の無い題）と、題の頭（「：」「 — 」の前）
     for sp, url, title in pages:

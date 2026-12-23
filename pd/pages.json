@@ -854,7 +854,16 @@
    "status": "draft",
    "version": null,
    "parents": [],
-   "calls": []
+   "calls": [],
+   "adapts": {
+    "hub": "感情を動かすもの",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/emotion.html",
+     "精神分析統合理論（新田信也）",
+     "評価理論（シェラーら）",
+     "感情を作る予測（リサ・フェルドマン・バレット）"
+    ]
+   }
   },
   {
    "url": "https://uminomae.github.io/project-design-theory/cs/",
@@ -922,6 +931,7 @@
     "https://uminomae.github.io/project-design-theory/reader/creative-thinking.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-love.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html",
     "https://uminomae.github.io/project-design-theory/translations/peirce-evolutionary-love-ja.html"
@@ -960,11 +970,7 @@
     "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
    ],
-   "calls": [
-    "https://uminomae.github.io/project-design-theory/cs/",
-    "https://uminomae.github.io/project-design-theory/cs/reader/five-stages-en.html",
-    "https://uminomae.github.io/project-design-theory/cs/sources.html"
-   ]
+   "calls": []
   },
   {
    "url": "https://uminomae.github.io/project-design-theory/cs/reader/research-history.html",
@@ -1080,27 +1086,11 @@
    ]
   },
   {
-   "url": "https://uminomae.github.io/project-design-theory/ks/devlog.html",
-   "path": "ks/devlog.html",
-   "title": "devlog — pjdhiro",
-   "lang": "ja",
-   "knowledgeType": "log",
-   "knowledgePlace": "src",
-   "authorship": "claude-request",
-   "ditaType": "pdRecord",
-   "status": null,
-   "version": null,
-   "parents": [],
-   "calls": [
-    "https://uminomae.github.io/project-design-theory/ks/"
-   ]
-  },
-  {
    "url": "https://uminomae.github.io/project-design-theory/ks/signal-layers.html",
    "path": "ks/signal-layers.html",
    "title": "違和感は、どこで立ち、どこで気づかれるのか — 欠損駆動思考 — pjdhiro",
    "lang": "ja",
-   "knowledgeType": "own-lib",
+   "knowledgeType": "log",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "ditaType": "pdSurvey",
@@ -3138,6 +3128,7 @@
     "https://uminomae.github.io/project-design-theory/reader/einstein-rosen-bridge.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-well.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-love.html",
     "https://uminomae.github.io/project-design-theory/reader/looking-closer.html",
     "https://uminomae.github.io/project-design-theory/reader/love-history.html",
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
@@ -5357,6 +5348,13 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/site-history-2.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/site-history.html",
+    "https://uminomae.github.io/project-design-theory/content/experiments/emotion-sphere.html",
+    "https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html",
+    "https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html",
+    "https://uminomae.github.io/project-design-theory/cs/reader/research-history.html",
+    "https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html",
+    "https://uminomae.github.io/project-design-theory/ks/connection-stability.html",
+    "https://uminomae.github.io/project-design-theory/ks/signal-layers.html",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
     "https://uminomae.github.io/project-design-theory/reader/acceptance.html",
@@ -5418,6 +5416,7 @@
     "https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra.html",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/good-self-destruction.html",
+    "https://uminomae.github.io/project-design-theory/reader/gravity-love.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-well.html",
     "https://uminomae.github.io/project-design-theory/reader/heart-sutra.html",
     "https://uminomae.github.io/project-design-theory/reader/holding.html",
@@ -5535,6 +5534,7 @@
     "https://uminomae.github.io/project-design-theory/reader/theory-frame.html",
     "https://uminomae.github.io/project-design-theory/reader/thinking-dispositions.html",
     "https://uminomae.github.io/project-design-theory/reader/thinking.html",
+    "https://uminomae.github.io/project-design-theory/reader/three-and-seven.html",
     "https://uminomae.github.io/project-design-theory/reader/three-axes.html",
     "https://uminomae.github.io/project-design-theory/reader/time.html",
     "https://uminomae.github.io/project-design-theory/reader/to-james.html",
@@ -8041,7 +8041,7 @@
    "authorship": "claude-request",
    "ditaType": "pdInquiry",
    "status": "draft",
-   "version": "1.053",
+   "version": "1.054",
    "parents": [],
    "calls": [
     "https://uminomae.github.io/project-design-theory/",

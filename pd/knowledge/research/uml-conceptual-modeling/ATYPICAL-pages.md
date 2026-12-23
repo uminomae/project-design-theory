@@ -89,7 +89,7 @@
 - **R04 は今の形のまま**（pjdhiro）：言い方の並びに、性格の型でないグルジエフの記号も残す。`genset 言い方` は、その名で言われてきたことの並びで、厳密な下位の種類とは限らない。R15（言い方を並べる標準ライブラリ）も、この読みで今の形のままにする（Claude の当てはめ）。`general 性格の類型` も変えない。同じ名で記号と型の体系の両方が呼ばれ、一つの個体を指さないため。
 - **R07 を直した**：下位の組は一枚に一つ（設計書 §8.5）なので、二つめの組を性質「見られるものとの関係」に移した。
 - **R01・R06・R08・R09 は今の形のまま**（Claude の判断。決まりに反する所は無い）：R01 は層 2 の働きを並べた組、R06 は自作の語としての円、R08 は組が一つで実例は三つ、R09 は本文が手順でなく定義を書いている。
-- **印の無かったライブラリに置いた**：`theory-frame`（概念の名は、題の「枠」でなく「プロジェクトデザイン論」・pjdhiro）・`rotation-multiplication`・`unsupported-ability-models`・`unmeasured-abilities`。class の印が無いライブラリで残るのは、cs の二枚（下の「残り」）。
+- **印の無かったライブラリに置いた**：`theory-frame`（概念の名は、題の「枠」でなく「プロジェクトデザイン論」・pjdhiro）・`rotation-multiplication`・`unsupported-ability-models`・`unmeasured-abilities`。この時点で残った cs の二枚にも、同じ日のあとに置いた（下）。
 - **R10 は二枚を直した**：文のままのクラスの名を、名詞にした（`emotion-history` は「感情の言われ方」、`life-drivers` は「人生の駆動源」）。ほかの二枚は名詞なので変えない。
 - **R11 は今の形のまま**：クラスの名はどれも名詞で、仮説の意味を書くページは自作ライブラリに当たる（設計書 §5 の問い 9）。
 - **R12 は今の形のまま**：段階の記述は、並べ方と出所を性質に持つ。情報処理のデザインパターンは中身が工事中なので、入ってから見直す。
@@ -104,7 +104,11 @@
 - **テストコードの定義を決めて、仕分け直した（同じ日のあと）**：テストコードは確かめるための物に限り、一度当ててみた結果は記録に入れる。アダプタとの境目は、当てたときに「こう読む」が返るか「合う・合わない」が返るか（設計書 §7.2・§5）。上でテストコードにした `ai-42days-3`・`ai-10x-2027` と、`competency-frameworks`・`wef-2027-skills`・`talent-management`・`kaken-map`・`site-knowledge-type`・`ldd-compare`・`vibe-to-code` を記録（`results` の印）へ、`site-evaluation` を目次へ移した。`nonaka-complement`・`method-frameworks`・`reading-directions` は、冒頭の問いが使う前と使うときに確かめることへ向くので、テストコードのまま。
 - **言葉ごとの表をテストコードにした**：`mind-state-words` の「段階でどう受け取られるか」の項目 36 は、伝えたいとおりに届くかを確かめる場合の並びなので、アダプタからテストコードに替えた。
 - **事業構想の授業の案をアダプタにした**：`business-design-syllabus` は、合う・合わないを返さず、Love駆動開発を授業の形に読み替えている（pjdhiro・2026-12-24）。
-- **残り**：cs の `creative-drivers`・`wave-vortex`・`research-history` は、組み立て器が別で、図を描く部分が無い（前の二枚は検索に出さない下書き）。正本が HTML だけの 12 枚と blog は、印の置き方が決まっていない。
+- **残っていた cs の三枚と、正本が HTML だけのページにも置いた**（Claude の判断・版 1）：置き方は設計書 §8.1。`creative-drivers`・`wave-vortex`・`five-stages`・`connection-stability`・`gravity-love`・`three-and-seven` は `class`、`emotion-sphere` は `interface`、`research-history` は `instances`。
+- **`signal-layers` を記録にした**（Claude の判断）：八つの見方を五つの系に当て、当たる系とこぼれるものを返しているので、一度当ててみた結果に当たる。自作ライブラリから記録（`results`）へ移した。
+- **`ks/devlog.html` を外（outside）へ移した**（Claude の判断）：中身を出す仕組みを止めた殻で、記録そのものは読めないため。
+- **blog の記事 5 枚は、印も図も持たない**（Claude の判断・版 1）：一枚が一件だけの記録で、並べる姿が無いため（設計書 §8.1）。
+- **残り**：`information-processing-patterns` は、クラスの印はあり、中身が工事中。種類と型は今の枠と合っているので変えず、中身が入ってから見直す。
 
 ## 判断のページ
 

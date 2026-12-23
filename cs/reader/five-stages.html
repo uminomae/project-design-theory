@@ -196,6 +196,7 @@
 <link rel="stylesheet" href="../../src/styles/site-bar-shell.css" data-site-bar-style="site-bar-shell">
 <link rel="stylesheet" href="../../src/styles/site-bar.css" data-site-bar-style="site-bar">
 <script type="module" src="../../src/site-bar.js"></script>
+<link rel="stylesheet" href="../../src/styles/uml-figure.css">
 </head>
 <body>
 <div class="wrap">
@@ -219,6 +220,46 @@
   <article class="reader-article">
 <h2 class="reader-heading" id="五つの段の一覧">五つの段の一覧</h2>
 <div class="reader-card reader-table tablefit table-wide"><table><thead><tr><th>段階</th><th>日本語</th><th>英語</th><th>一文の定義（第 1 層）</th><th>状況の言葉</th><th>海のたとえ</th><th>構造</th><th>プロセス</th></tr></thead><tbody><tr><td data-label="段階">1</td><td data-label="日本語">場</td><td data-label="英語">Field</td><td data-label="一文の定義（第 1 層）">波が立つ前の、安定した海のような状態。理屈の上での出発点。</td><td data-label="状況の言葉">安定</td><td data-label="海のたとえ">海</td><td data-label="構造">無（認知しづらい）</td><td data-label="プロセス">漂う</td></tr><tr><td data-label="段階">2</td><td data-label="日本語">波</td><td data-label="英語">Wave</td><td data-label="一文の定義（第 1 層）">場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う。</td><td data-label="状況の言葉">変化</td><td data-label="海のたとえ">波</td><td data-label="構造">ゆれ・対立</td><td data-label="プロセス">分離</td></tr><tr><td data-label="段階">3</td><td data-label="日本語">縁</td><td data-label="英語">Edge</td><td data-label="一文の定義（第 1 層）">異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる。</td><td data-label="状況の言葉">衝突</td><td data-label="海のたとえ">波間</td><td data-label="構造">境界・関係</td><td data-label="プロセス">出会い・衝突</td></tr><tr><td data-label="段階">4</td><td data-label="日本語">渦</td><td data-label="英語">Vortex</td><td data-label="一文の定義（第 1 層）">ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう。</td><td data-label="状況の言葉">統合</td><td data-label="海のたとえ">渦</td><td data-label="構造">個・立ち上がり</td><td data-label="プロセス">包摂</td></tr><tr><td data-label="段階">5</td><td data-label="日本語">束</td><td data-label="英語">Bundle</td><td data-label="一文の定義（第 1 層）">渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる。</td><td data-label="状況の言葉">新たな安定</td><td data-label="海のたとえ">海流</td><td data-label="構造">方向</td><td data-label="プロセス">集合</td></tr></tbody></table></div>
+<figure class="uml-figure" id="fig-five-stages-definition" data-zoom data-zoom-title="創造の5段階のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 656" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="創造の5段階のクラス。性質は、場・波・縁・渦・束の五つで、それぞれに一文の定義が付く。二つの制約があり、順に進むとは限らず、同時に走り、入り込み合うことと、定義は暫定であること。">
+<!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
+<rect width="1200" height="656" fill="#ffffff"/>
+<rect x="334.9" y="110" width="530.2" height="358" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">創造の5段階</text>
+<rect x="334.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="409.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="409.9" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="409.9,70 409.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M401.9,94.0 L409.9,110 L417.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="419.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="334.9" y1="178" x2="865.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#場" aria-label="性質「場」の章へ"><title>性質「場」の章へ</title>
+<rect class="uml-link__hit" x="340.9" y="185" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="352.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">場 = 波が立つ前の、安定した海のような状態</text>
+</a>
+<a class="uml-link" href="#波" aria-label="性質「波」の章へ"><title>性質「波」の章へ</title>
+<rect class="uml-link__hit" x="340.9" y="241" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="352.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">波 = 場の中に差が生まれ、揺れとして立ち上がる</text>
+</a>
+<a class="uml-link" href="#縁" aria-label="性質「縁」の章へ"><title>性質「縁」の章へ</title>
+<rect class="uml-link__hit" x="340.9" y="297" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="352.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">縁 = 異質なものが出会い、ぶつかる境目</text>
+</a>
+<a class="uml-link" href="#渦" aria-label="性質「渦」の章へ"><title>性質「渦」の章へ</title>
+<rect class="uml-link__hit" x="340.9" y="353" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="352.9" y="387" font-size="19" text-anchor="start" fill="#0f172a">渦 = ひとつのまとまりとして立ち上がる</text>
+</a>
+<a class="uml-link" href="#束" aria-label="性質「束」の章へ"><title>性質「束」の章へ</title>
+<rect class="uml-link__hit" x="340.9" y="409" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="352.9" y="443" font-size="19" text-anchor="start" fill="#0f172a">束 = 渦どうしが影響し合い、新しい形として残る集まり</text>
+</a>
+<path class="uml-link__edge" d="M20 548H1168L1180 560V636H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1168 548V560H1180" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="582" font-size="17" text-anchor="start" fill="#0f172a">{順に進むとは限らず、同時に走り、入り込み合う}</text>
+<text x="36" y="614" font-size="17" text-anchor="start" fill="#0f172a">{定義は暫定}</text>
+<polyline points="865.1,448 1192,448 1192,592.0 1180,592.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>創造の5段階を一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
+<details class="uml-figure-props"><summary>創造の5段階のクラス図のプロパティ</summary><ul><li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li><li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li><li>クラス：「創造の5段階」</li><li>性質（属性）：「場」「波」「縁」「渦」「束」</li><li>制約：「順に進むとは限らず、同時に走り、入り込み合う」「定義は暫定」</li><li>読み取り元：ページに置いた class の印</li><li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li></ul></details>
 <p>「状況の言葉」と「海のたとえ」は、pjdhiro が五段階を言い換えた二つの並び（安定－変化－衝突－統合－新たな安定／海－波－波間－渦－海流）。状況の言葉の「統合」は、混ざって区別が消えることではなく、二つが見分けられるまま切り離せなくなること（渦の補いを見る）。</p>
 <h2 class="reader-heading" id="第-1-層-pjdhiro-の体感-暫定の定義">第 1 層：pjdhiro の体感（暫定の定義）</h2>
 <p class="layer-intro">この層は、pjdhiro の体感から書いた暫定の定義です。段ごとに、太字の一文が定義で、その下が補いです。</p>
@@ -266,5 +307,6 @@
   </footer>
 </div>
 <script type="module" src="../../src/page-top.js"></script>
+<script src="../../src/reader-peek.js" data-peek-mode="remote" defer></script>
 </body>
 </html>

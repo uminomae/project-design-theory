@@ -25,7 +25,6 @@
 import json
 import posixpath
 import re
-import subprocess
 import sys
 from pathlib import Path
 
@@ -34,6 +33,7 @@ PD = REPO / "pd"
 sys.path.insert(0, str(PD / "scripts"))
 import uml_class_marks  # noqa: E402
 import uml_form_marks  # noqa: E402
+import uml_pages  # noqa: E402
 import uml_practice_marks  # noqa: E402
 
 OUT = PD / "knowledge/research/uml-map/uml-model.json"
@@ -41,9 +41,7 @@ BASE = "https://uminomae.github.io/project-design-theory/"
 
 
 def md_files():
-    out = subprocess.run(["git", "ls-files", "--cached", "--others", "--exclude-standard", "pd/knowledge"],
-                         cwd=REPO, capture_output=True, text=True, check=True).stdout.split()
-    return sorted(REPO / p for p in out if Path(p).name.startswith("READER-") and p.endswith(".md"))
+    return uml_pages.files()
 
 
 def page_meta():
@@ -54,11 +52,13 @@ def page_meta():
         m = re.fullmatch(r"pd/(?:reader|ai-collab)/([a-z0-9-]+)\.html", p.get("path", ""))
         if m:
             out[m.group(1)] = p
+    at = {html: k for k, (_, html) in uml_pages.SPECIAL.items()}
+    out.update({at[p["path"]]: p for p in d["pages"] if p.get("path") in at})
     return out
 
 
 def slug(p):
-    return p.name.removeprefix("READER-").removesuffix(".md")
+    return uml_pages.slug_of(p)
 
 
 WHY = ("別の名のクラス", "クラスでないページ", "当たるページ無し")
@@ -80,7 +80,7 @@ def collect():
     meta = page_meta()
     pages, errs = [], []
     for p in md_files():
-        md = p.read_text(encoding="utf-8")
+        md = uml_pages.text_of(p)
         if "<!--UML:" not in md:
             continue
         s = slug(p)
@@ -212,9 +212,9 @@ def collect():
     for e in edges:
         if e["kind"] in ("general", "part", "assoc", "distinct") and not e["resolved"] and e["to"] in titles:
             e["toPagePath"] = titles[e["to"]]
-    class_at = {f"pd/reader/{v['slug']}.html": k for k, v in classes.items()}
+    class_at = {uml_pages.SPECIAL.get(v["slug"], ("", f"pd/reader/{v['slug']}.html"))[1]: k for k, v in classes.items()}
     kinds = {sp["path"]: sp.get("knowledgeType") for sp in site}
-    mds = {r["slug"]: (REPO / r["md"]).read_text(encoding="utf-8") for r in pages}
+    mds = {r["slug"]: uml_pages.text_of(REPO / r["md"]) for r in pages}
     off = [e for e in edges if e["kind"] in ("part", "assoc", "distinct") and not e["resolved"]]
     found = {}  # 同じ名は、どれか一枚でページが分かれば、ほかの枚でもそのページと読む
     for e in off:

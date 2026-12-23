@@ -305,9 +305,19 @@ def json_ld(lang: str, updated: str, published: str) -> str:
     return json.dumps(data, ensure_ascii=False, indent=2).replace("<", "\\u003c")
 
 
+def uml_pages():
+    """UML の印から図を描く道具（pd/scripts/uml_pages.py・2026-12-24）"""
+    import sys as _s
+    _s.path.insert(0, str(ROOT.parent / "pd/scripts"))
+    import uml_pages as m
+    return m
+
+
 def build_page(lang: str, body_md: str, updated: str, published: str) -> str:
     c = CHROME[lang]
     body, toc = render(body_md, c)
+    if lang == "ja":  # 一覧の表のすぐ後に、正本の UML の印から描いた図を置く。英語版は元のページの印を受ける（2026-12-24）
+        body = body.replace("</table></div>", "</table></div>\n" + uml_pages().figure("five-stages-definition"), 1)
     lead = "".join(f'<p class="reader-lead">{html.escape(p, quote=False)}</p>' for p in c["lead"])
     page = TPL.read_text(encoding="utf-8")
     for key, val in {
