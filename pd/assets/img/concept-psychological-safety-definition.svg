@@ -21,29 +21,27 @@
 <rect class="uml-link__hit" x="590.4" y="297" width="499.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="602.4" y="331" font-size="19" text-anchor="start" fill="#0f172a">水準 = 一人の感じとも、チームの信念とも書かれる</text>
 </a>
-<a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
+<a class="uml-link" href="defense-mechanisms.html" aria-label="心理的防衛機制のページへ"><title>心理的防衛機制のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="44.0" font-size="13" text-anchor="start" fill="#334155">段階で聞こえ方が変わりうる（この</text>
-<text x="238" y="59.0" font-size="13" text-anchor="start" fill="#334155">ページの推測）</text>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">防衛の成熟の度合い</text>
 <polyline points="230,66.0 476,66.0 584.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="defense-mechanisms.html" aria-label="心理的防衛機制のページへ"><title>心理的防衛機制のページへ</title>
+<a class="uml-link" href="trust.html" aria-label="信頼のページへ"><title>信頼のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">信頼</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">防衛の成熟の度合い</text>
-<polyline points="230,150.0 476,150.0 584.4,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="trust.html" aria-label="信頼のページへ"><title>信頼のページへ</title>
-<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">信頼</text>
-<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="256" y="128.0" font-size="13" text-anchor="start" fill="#334155">«区別» 相手への期待と、</text>
+<text x="256" y="143.0" font-size="13" text-anchor="start" fill="#334155">自分が保てる感じ</text>
+<polyline points="584.4,150.0 476,150.0 230,150.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<a class="uml-link" href="#受け取る人の自我の発達段階" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="85" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<text x="256" y="212.0" font-size="13" text-anchor="start" fill="#334155">«区別» 相手への期待と、</text>
-<text x="256" y="227.0" font-size="13" text-anchor="start" fill="#334155">自分が保てる感じ</text>
-<polyline points="584.4,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="1095.6,134 1130,134 1130,68 1154.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,68 L1154.0,76.0 L1154.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <polyline points="840,392 840.0,372.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,356 L848.0,372.0 L832.0,372.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="384" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 使われた場</text>
 <line x1="570.0" y1="392" x2="1110.0" y2="392" stroke="#6d28d9" stroke-width="2"/>

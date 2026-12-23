@@ -5,7 +5,7 @@
 - クラス：「理解負債」
 - 何の一種か（汎化）：「負債」
 - 性質（属性）：「差」「早い使い方」「AI への当て方」「時間で言う」「新しいもの」「量で言う」
-- つながり（関連）：「システムの理論」「昔から積もった理解負債」「自我の発達段階」
+- つながり（関連）：「システムの理論」「昔から積もった理解負債」
 - 区別するもの：「認知の負債」
 - 制約：「AI が生んだ新しい差と読まない」「コーと 2025 年の使い方を、つながると読まない」
 - 下位の組（言い方）：「コー（2017）」「ゴーマン（2025）」「オスマニ（2026）」
@@ -18,7 +18,7 @@
 <p class="fig-title"><b>理解負債のクラス図</b> <a class="info-i" href="#fig-comprehension-debt-term-definition-props" aria-label="理解負債のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-comprehension-debt-term-definition" data-zoom data-zoom-title="理解負債のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 872" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「理解負債」のクラスがあります。一般の語「負債」の下位に立ちます。性質は、「差」（作る速さと理解する速さ）、「早い使い方」（コー（2017））、「AI への当て方」（ゴーマン（2025））、「時間で言う」（変える前に理解する余分な時間）、「新しいもの」（規模と、差が積もる速さ）、「量で言う」（コードの量と理解の量の差）です。下位の組「言い方」に、「コー（2017）」「ゴーマン（2025）」「オスマニ（2026）」が並びます。つながりの線が、「システムの理論」（ナウア 1985 の一つの面）、「昔から積もった理解負債」（ソフトウェアの外の同じ差）、「自我の発達段階」（段階で受け取られ方が違う）へ伸びます。区別の線が、「認知の負債」（チームの共有の理解の削れ）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（工事中）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「AI が生んだ新しい差と読まない」「コーと 2025 年の使い方を、つながると読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 872" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「理解負債」のクラスがあります。一般の語「負債」の下位に立ちます。性質は、「差」（作る速さと理解する速さ）、「早い使い方」（コー（2017））、「AI への当て方」（ゴーマン（2025））、「時間で言う」（変える前に理解する余分な時間）、「新しいもの」（規模と、差が積もる速さ）、「量で言う」（コードの量と理解の量の差）です。下位の組「言い方」に、「コー（2017）」「ゴーマン（2025）」「オスマニ（2026）」が並びます。つながりの線が、「システムの理論」（ナウア 1985 の一つの面）、「昔から積もった理解負債」（ソフトウェアの外の同じ差）へ伸びます。区別の線が、「認知の負債」（チームの共有の理解の削れ）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（工事中）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「AI が生んだ新しい差と読まない」「コーと 2025 年の使い方を、つながると読まない」。">
 <rect width="1440" height="872" fill="#ffffff"/>
 <a class="uml-link" href="debt.html" aria-label="負債のページへ"><title>負債のページへ</title>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -68,17 +68,10 @@
 <text x="125.0" y="157.0" font-size="17" text-anchor="middle" fill="#0f172a">昔から積もった理解負債</text>
 <text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">ソフトウェアの外の同じ差</text>
 <polyline points="230,150.0 476,150.0 622.4,204" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
 <rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
-<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">段階で受け取られ方が違う</text>
-<polyline points="230,234.0 476,234.0 622.4,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">認知の負債</text>
-<text x="256" y="311.0" font-size="13" text-anchor="start" fill="#334155">«区別» チームの共有の理解の削れ</text>
-<polyline points="622.4,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">認知の負債</text>
+<text x="256" y="227.0" font-size="13" text-anchor="start" fill="#334155">«区別» チームの共有の理解の削れ</text>
+<polyline points="622.4,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>

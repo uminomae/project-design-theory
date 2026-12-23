@@ -4,10 +4,11 @@
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「計画」
 - 性質（属性）：「時」「考えるもの」「二つの面」「外れるわけ」「あてにするもの」
-- つながり（関連）：「デザイン」「設計」「変化への対応」「自我の発達段階」
+- つながり（関連）：「デザイン」「設計」「変化への対応」
 - 区別するもの：「創発的戦略」
 - 制約：「形式化した手続きだけを計画と読まない」「従来の方法を捨てよと読まない」
 - 下位の組（言い方）：「辞書」「事典」「ミンツバーグの狭い定義」「このサイトの一旦の定義」
+- 満たす約束（«interface»）：「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -16,7 +17,7 @@
 <p class="fig-title"><b>計画のクラス図</b> <a class="info-i" href="#fig-plan-definition-props" aria-label="計画のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-plan-definition" data-zoom data-zoom-title="計画のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 736" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「計画」の箱に、時・考えるもの・二つの面・外れるわけ・あてにするものの属性があり、言い方の下位（辞書・事典・ミンツバーグの狭い定義・このサイトの一旦の定義）に分かれます。創発的戦略との区別の線、デザイン・設計・変化への対応・自我の発達段階へのつながり、形式化した手続きだけ・従来の方法を捨てる、と読まない二つの制約の注が付きます。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 736" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「計画」の箱に、時・考えるもの・二つの面・外れるわけ・あてにするものの属性があり、言い方の下位（辞書・事典・ミンツバーグの狭い定義・このサイトの一旦の定義）に分かれます。創発的戦略との区別の線、デザイン・設計・変化への対応へのつながり、約束「段階の受け取られ方」への実現の線、形式化した手続きだけ・従来の方法を捨てる、と読まない二つの制約の注が付きます。">
 <rect width="1440" height="736" fill="#ffffff"/>
 <rect x="612.9" y="110" width="454.2" height="358" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">計画</text>
@@ -52,17 +53,16 @@
 <text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">変化への対応</text>
 <text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">計画に従うより価値を置く</text>
 <polyline points="230,234.0 476,234.0 612.9,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
 <rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
-<path transform="translate(210 296) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">創発的戦略</text>
+<text x="256" y="311.0" font-size="15" text-anchor="start" fill="#334155">«区別» 行いの型で形になる</text>
+<polyline points="612.9,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<a class="uml-link" href="#段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="85" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<text x="238" y="311.0" font-size="15" text-anchor="start" fill="#334155">段階で違って聞こえる</text>
-<polyline points="230,318.0 476,318.0 612.9,318.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="376" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">創発的戦略</text>
-<text x="256" y="395.0" font-size="15" text-anchor="start" fill="#334155">«区別» 行いの型で形になる</text>
-<polyline points="612.9,402.0 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="1067.1,134 1130,134 1130,68 1154.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,68 L1154.0,76.0 L1154.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <polyline points="840,504 840.0,484.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,468 L848.0,484.0 L832.0,484.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="496" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="435.0" y1="504" x2="1245.0" y2="504" stroke="#6d28d9" stroke-width="2"/>

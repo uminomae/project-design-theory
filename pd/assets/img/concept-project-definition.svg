@@ -24,17 +24,16 @@
 <rect class="uml-link__hit" x="561.9" y="465" width="556.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="573.9" y="499" font-size="19" text-anchor="start" fill="#0f172a">見方 = 行う取り組み・一時的に集まる組織・先に立てる計画</text>
 </a>
-<a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
-<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">日々の業務</text>
+<text x="256" y="59.0" font-size="15" text-anchor="start" fill="#334155">«区別» 同じことを繰り返す</text>
+<polyline points="555.9,124 476,66.0 230,66.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,58.0 L230,66.0 L246.0,74.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<a class="uml-link" href="#段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<rect x="1179.1" y="40" width="240.9000000000001" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1299.1" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1299.1" y="85" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">語が段階で違って受け取られる</text>
-<polyline points="230,66.0 476,66.0 555.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">日々の業務</text>
-<text x="256" y="143.0" font-size="15" text-anchor="start" fill="#334155">«区別» 同じことを繰り返す</text>
-<polyline points="555.9,150.0 476,150.0 230,150.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="1124.1,134 1139.1,134 1139.1,68 1163.1,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1179.1,68 L1163.1,76.0 L1163.1,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <polyline points="840,560 840.0,540.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,524 L848.0,540.0 L832.0,540.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="552" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="560" x2="1275.0" y2="560" stroke="#6d28d9" stroke-width="2"/>

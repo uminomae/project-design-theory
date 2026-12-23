@@ -454,8 +454,6 @@
 </a>
 </div>
 
-<!--UML:assoc 自我の発達段階 | 段階で受け取られ方が違う-->
-
 <details><summary>出典</summary>
 
 出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認）。表は pp.25, 32, 34, 37–38, 48, 50, 53, 56, 64, 66, 77–78, 83, 88。頁はこの稿の刷りの頁。日本語は Claude の訳。

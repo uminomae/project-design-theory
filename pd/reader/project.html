@@ -104,7 +104,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/project/READER-project.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>プロジェクトとは <span class="reader-version" data-reader-version="1.027" title="版。直すたびに 0.001 上がります">ver. 1.027</span></h1>
+                <h1>プロジェクトとは <span class="reader-version" data-reader-version="1.028" title="版。直すたびに 0.001 上がります">ver. 1.028</span></h1>
                 <p class="reader-subtitle">取り組みか、組織か、計画か</p>
             </header>
             <article class="reader-article prose-block">
@@ -139,10 +139,10 @@
 <li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
 <li>クラス：「プロジェクト」</li>
 <li>性質（属性）：「独自」「一時的」「向かう先」「不確かさ」「成果の幅」「見方」</li>
-<li>つながり（関連）：「自我の発達段階」</li>
 <li>区別するもの：「日々の業務」</li>
 <li>制約：「一時的を、短いと読まない」</li>
 <li>下位の組（言い方）：「PMI」「APM」「AXELOS」「英国政府」「日本語の辞書」「このサイトの一旦の定義」</li>
+<li>満たす約束（«interface»）：「段階の受け取られ方」</li>
 <li>読み取り元：ページに置いた class の印</li>
 <li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
 </ul>
@@ -151,7 +151,7 @@
 <p class="fig-title"><b>プロジェクトのクラス図</b> <a class="info-i" href="#fig-project-definition-props" aria-label="プロジェクトのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-project-definition" data-zoom data-zoom-title="プロジェクトのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 860" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「プロジェクト」を一つのクラスとして描き、独自・一時的・向かう先・不確かさ・成果の幅の属性と、PMI・APM・AXELOS・英国政府・辞書と一旦の定義を並べた言い方の下位、取り組み・組織・計画の見方の下位、日々の業務との区別、自我の発達段階への線、一つの制約を添えた図。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 860" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「プロジェクト」を一つのクラスとして描き、独自・一時的・向かう先・不確かさ・成果の幅の属性と、PMI・APM・AXELOS・英国政府・辞書と一旦の定義を並べた言い方の下位、取り組み・組織・計画の見方の下位、日々の業務との区別、約束「段階の受け取られ方」への実現の線、一つの制約を添えた図。">
 <rect width="1440" height="860" fill="#ffffff"/>
 <rect x="555.9" y="110" width="568.2" height="414" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">プロジェクト</text>
@@ -176,17 +176,16 @@
 <rect class="uml-link__hit" x="561.9" y="465" width="556.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="573.9" y="499" font-size="19" text-anchor="start" fill="#0f172a">見方 = 行う取り組み・一時的に集まる組織・先に立てる計画</text>
 </a>
-<a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
-<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">日々の業務</text>
+<text x="256" y="59.0" font-size="15" text-anchor="start" fill="#334155">«区別» 同じことを繰り返す</text>
+<polyline points="555.9,124 476,66.0 230,66.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,58.0 L230,66.0 L246.0,74.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<a class="uml-link" href="#段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<rect x="1179.1" y="40" width="240.9000000000001" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1299.1" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1299.1" y="85" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">語が段階で違って受け取られる</text>
-<polyline points="230,66.0 476,66.0 555.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">日々の業務</text>
-<text x="256" y="143.0" font-size="15" text-anchor="start" fill="#334155">«区別» 同じことを繰り返す</text>
-<polyline points="555.9,150.0 476,150.0 230,150.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="1124.1,134 1139.1,134 1139.1,68 1163.1,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1179.1,68 L1163.1,76.0 L1163.1,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <polyline points="840,560 840.0,540.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,524 L848.0,540.0 L832.0,540.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="552" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="560" x2="1275.0" y2="560" stroke="#6d28d9" stroke-width="2"/>

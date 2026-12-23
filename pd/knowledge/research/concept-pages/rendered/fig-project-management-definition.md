@@ -4,10 +4,11 @@
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「プロジェクトマネジメント」
 - 性質（属性）：「対象」「当てるもの」「届く先」「見ていく面」「進め方」「進め方の型」
-- つながり（関連）：「自我の発達段階」「プロジェクトデザイン概論」
+- つながり（関連）：「プロジェクトデザイン概論」
 - 区別するもの：「日々のマネジメント」
 - 制約：「どこにでも通じる最善の型と読まない」「仕立てを、好きな所だけ選ぶと読まない」
 - 下位の組（言い方）：「PMI」「APM」「AXELOS」「P2M」「このサイトの一旦の定義」
+- 満たす約束（«interface»）：「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -16,7 +17,7 @@
 <p class="fig-title"><b>プロジェクトマネジメントのクラス図</b> <a class="info-i" href="#fig-project-management-definition-props" aria-label="プロジェクトマネジメントのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-project-management-definition" data-zoom data-zoom-title="プロジェクトマネジメントのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 892" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「プロジェクトマネジメント」のクラスがあります。性質は、「対象」（期限のある取り組み）、「当てるもの」（知識と技法と人の力）、「届く先」（合意した目的と条件のもとの成果）、「見ていく面」（時間・費用・範囲・品質など）、「進め方」（プロジェクトに合わせて選び、仕立てる）、「進め方の型」（予測型・適応型・組み合わせ）です。下位の組「言い方」に、「PMI」「APM」「AXELOS」「P2M」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「自我の発達段階」（語の受け取られ方が違う）、「プロジェクトデザイン概論」（全体の中の語の置き場）へ伸びます。区別の線が、「日々のマネジメント」（成果物と期間が限られる）へ伸びます。読み違えを止める二つの制約の注があります：「どこにでも通じる最善の型と読まない」「仕立てを、好きな所だけ選ぶと読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 892" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「プロジェクトマネジメント」のクラスがあります。性質は、「対象」（期限のある取り組み）、「当てるもの」（知識と技法と人の力）、「届く先」（合意した目的と条件のもとの成果）、「見ていく面」（時間・費用・範囲・品質など）、「進め方」（プロジェクトに合わせて選び、仕立てる）、「進め方の型」（予測型・適応型・組み合わせ）です。下位の組「言い方」に、「PMI」「APM」「AXELOS」「P2M」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「プロジェクトデザイン概論」（全体の中の語の置き場）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。区別の線が、「日々のマネジメント」（成果物と期間が限られる）へ伸びます。読み違えを止める二つの制約の注があります：「どこにでも通じる最善の型と読まない」「仕立てを、好きな所だけ選ぶと読まない」。">
 <rect width="1440" height="892" fill="#ffffff"/>
 <rect x="603.4" y="110" width="473.2" height="414" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">プロジェクトマネジメント</text>
@@ -41,21 +42,20 @@
 <rect class="uml-link__hit" x="609.4" y="465" width="461.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="621.4" y="499" font-size="19" text-anchor="start" fill="#0f172a">進め方の型 = 予測型・適応型・組み合わせ</text>
 </a>
-<a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
-<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">語の受け取られ方が違う</text>
+<text x="125.0" y="73.0" font-size="16" text-anchor="middle" fill="#0f172a">プロジェクトデザイン概論</text>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">全体の中の語の置き場</text>
 <polyline points="230,66.0 476,66.0 603.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="157.0" font-size="16" text-anchor="middle" fill="#0f172a">プロジェクトデザイン概論</text>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">全体の中の語の置き場</text>
-<polyline points="230,150.0 476,150.0 603.4,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">日々のマネジメント</text>
-<text x="256" y="227.0" font-size="14" text-anchor="start" fill="#334155">«区別» 成果物と期間が限られる</text>
-<polyline points="603.4,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<text x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">日々のマネジメント</text>
+<text x="256" y="143.0" font-size="14" text-anchor="start" fill="#334155">«区別» 成果物と期間が限られる</text>
+<polyline points="603.4,150.0 476,150.0 230,150.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<a class="uml-link" href="#段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="85" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+</a>
+<polyline points="1076.6,134 1130,134 1130,68 1154.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,68 L1154.0,76.0 L1154.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <polyline points="840,560 840.0,540.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,524 L848.0,540.0 L832.0,540.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="552" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="560" x2="1275.0" y2="560" stroke="#6d28d9" stroke-width="2"/>
