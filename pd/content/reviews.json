@@ -268,6 +268,13 @@
         "date": "2026-12-02",
         "commit": "82173fdc03968c7b923c91710cbdb60ff3807475",
         "version": "1.014"
+      },
+      {
+        "kind": "shikkuri",
+        "date": "2026-12-23",
+        "commit": "49a22f2bfabdd14f3ecf50f2e3e36fbddfd99ce7",
+        "version": "1.263",
+        "who": "pjdhiro"
       }
     ],
     "creation-framework-use.html": [
