@@ -14,11 +14,7 @@ import collections
 import html
 import json
 import re
-import sys
 from pathlib import Path
-
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-from uml_class_marks import LINES  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 LINK = re.compile(r'(?:href="|\]\()(?:\.\./)*(?:[a-z0-9-]+/)*([a-z0-9-]+)\.html')
@@ -142,18 +138,18 @@ def draw(md, start):
         at = "".join(f' {a.replace("_", "-")}="{v}"' for a, v in k.items())
         o.append(f'<text x="{x}" y="{yy:.1f}" font-size="{size:g}"{at}>{e(s)}</text>')
 
-    def place(nd, depth, up=None, ink=None):
+    def place(nd, depth, up=None):
         kind, name, s, ch = nd
-        mid = [place(c, depth + 1, s, ink) for c in ch]
+        mid = [place(c, depth + 1, s) for c in ch]
         if mid:
             yy = (mid[0][0] + mid[-1][0]) / 2
         else:
             yy, y[0] = y[0], y[0] + rh
         x = x0 + depth * colw
-        for cy, strong in mid:
-            o.append(f'<path d="M{x + bw},{yy:.1f} C{x + bw + 34},{yy:.1f} {x + colw - 34},{cy:.1f} {x + colw},{cy:.1f}" fill="none" stroke="{ink}"'
+        for cy, strong, c in mid:
+            o.append(f'<path d="M{x + bw},{yy:.1f} C{x + bw + 34},{yy:.1f} {x + colw - 34},{cy:.1f} {x + colw},{cy:.1f}" fill="none" stroke="{c}"'
                      + (' stroke-width="1.5"/>' if strong else ' stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>'))
-        color = KINDS.get(pages[s]["knowledgeType"], ("", "#475569"))[1] if s else ink
+        color = KINDS.get(pages[s]["knowledgeType"], ("", "#475569"))[1] if s else "#0f766e" if kind == "先" else "#334155"
         big = kind in ("操作", "組")
         h = 30 if big else 17
         while em(name) * 9 > bw - 14:  # 9 の字でも収まらない題は、終わりを「…」にする
@@ -166,15 +162,15 @@ def draw(md, start):
         text(x + 7, yy + size * 0.36, name, round(size, 1), fill="#0f172a", **({"font_weight": "bold"} if big else {}))
         if s:
             o.append("</a>")
-        return yy, kind in ("操作", "先") or bool(s and (up is None or frozenset((up, s)) in uml))
+        return yy, kind in ("操作", "先") or bool(s and (up is None or frozenset((up, s)) in uml)), color
     mids = []
-    for i, g in enumerate(groups):  # 始まりから分かれる枝ごとに一色（§8.6）。箱の枠の色は、ページの種類
-        mids.append((place(g, 1, ink=LINES[i % len(LINES)])[0], LINES[i % len(LINES)]))
+    for g in groups:
+        mids.append(place(g, 1))
         y[0] += 16
     H0 = y[0]
     cy = (mids[0][0] + mids[-1][0]) / 2
-    for m, c in mids:
-        o.append(f'<path d="M{x0 + bw},{cy:.1f} C{x0 + bw + 40},{cy:.1f} {x0 + colw - 40},{m:.1f} {x0 + colw},{m:.1f}" fill="none" stroke="{c}" stroke-width="2.4"/>')
+    for m, _, _ in mids:
+        o.append(f'<path d="M{x0 + bw},{cy:.1f} C{x0 + bw + 40},{cy:.1f} {x0 + colw - 40},{m:.1f} {x0 + colw},{m:.1f}" fill="none" stroke="#334155" stroke-width="2"/>')
     o.append(f'<rect x="{x0}" y="{cy - 44:.1f}" width="{bw}" height="88" rx="6" fill="#fff7ed" stroke="#334155" stroke-width="3"/>')
     text(x0 + bw / 2, cy - 4, p["class"], 24, text_anchor="middle", font_weight="bold", fill="#0f172a")
     text(x0 + bw / 2, cy + 24, f"行う人：{p['who']}", 13, text_anchor="middle", fill="#475569")
@@ -195,7 +191,6 @@ def draw(md, start):
     text(x + 40, 108, "UML の印で結ぶ線", 14, fill="#334155")
     o.append(f'<path d="M{x + 180},103 h34" stroke="#334155" stroke-width="1.2" stroke-dasharray="4 3"/>')
     text(x + 220, 108, "本文のリンク", 14, fill="#334155")
-    text(x + 330, 108, "線の色は、始まりから分かれる枝ごと（箱の枠の色は、ページの種類）", 14, fill="#334155")
     for i, layer in enumerate(layers):
         if i:
             text(x0 + (i + 1) * colw + bw / 2, 156, f"{i} 回たどる：{len(layer)} 枚", 16, text_anchor="middle", font_weight="bold", fill="#64748b")
