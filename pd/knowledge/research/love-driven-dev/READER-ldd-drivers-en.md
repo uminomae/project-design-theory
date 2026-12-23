@@ -6,9 +6,9 @@ date: 2026-12-23
 ---
 
 <div class="reader-lead glow-card" id="ldr-gist"><span class="reader-lead__label">In short</span>
-<p>This page sorts representative ways of thinking in management studies into seven by what they see as the driving source, and connects them to the view of Love-Driven Development.</p>
+<p>This page is Claude's summary of pjdhiro's view; it sorts representative ways of thinking in management studies into seven by what they see as the driving source, and connects them to the view of Love-Driven Development.</p>
 <p>Question: What is the driving source of a project?</p>
-<p>Answer for now: Each of the seven that management studies has seen works well in situations that suit it. Love-Driven Development follows what moves the mind behind them.</p>
+<p>Answer for now: Each of the seven that management studies has seen works well in situations that suit it, and Love-Driven Development follows what moves the mind behind them.</p>
 <p>Outline: The page starts from the example of a team that fell apart the year after its title, looks at the table of seven driving sources, and goes on to how Love-Driven Development reads that table.</p>
 </div>
 

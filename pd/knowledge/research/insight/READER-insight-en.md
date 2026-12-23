@@ -4,7 +4,7 @@
 <div class="reader-lead glow-card" id="is-gist"><span class="reader-lead__label">In short</span>
 <p>This page is Claude's answer to pjdhiro's question, researched in the original sources; it explains the word insight, and places this site's use of the word as a provisional definition.</p>
 <p>Question: What does insight point to, as this site uses the word?</p>
-<p>Answer for now: Roughly, a way of pointing to a place that cannot be put into words, placed provisionally without being stated as final.</p>
+<p>Answer for now: Provisionally, a way of pointing to a place that cannot be put into words.</p>
 <p>Outline: The page first places a provisional definition, looks at how insight has been described, where the word came from, why it was cut out and the fine points in its shadow, and goes on to what it points to within this site.</p>
 </div>
 

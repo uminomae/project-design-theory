@@ -1919,7 +1919,8 @@
      "text": "知識の境目とは、何でしょうか。"
     },
     {
-     "text": "経営学者のカーライルは、組織の中で知識が受け渡される境目を、込み入り方の違う三つに分けました。このページは、その分け方と、境目ごとの当たり方を、原典から短く並べます。"
+     "label": "今の答え",
+     "text": "経営学者のカーライルは、組織の中で知識が受け渡される境目を、込み入り方の違う三つに分けました。統語の境目・意味の境目・実用の境目です。込み入るにつれて、要る共通の知識は、共通の言葉、共通の意味、共通の利害と重くなり、当たり方も、知識を移す・訳す・作り変える、と変わります。"
     }
    ]
   },
@@ -2132,18 +2133,32 @@
    "alt": "Love駆動開発：入力を整える",
    "overview": [
     {
-     "text": "開発の中で使われている言葉は、どう確かめればよいのでしょうか。理論や指示を当てる前に、価値・信頼・構想・創造といった言葉を、場や波から切り離された一つの物として扱っていないかを、最初に確かめます。「Love駆動開発と呼びたいもの β」から、受け取った言葉や数字を確かめるやり方の章を分けたページ（工事中）。"
+     "label": "問い",
+     "text": "理論や指示を受け取ったとき、その中で使われている言葉は、どう確かめればよいのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "pjdhiro の見方では、構想も、心の言葉も、価値も、場から生まれた渦に当てた名前で、渦は、場から切り離せません。理論や指示を当てる前に、それを、人や商品の中にある部品のように切り離して扱っていないかを確かめます。 確かめると何が変わるかと、その効き方は、使う人と立場で変わります。"
+    },
+    {
+     "text": "このページは、次の読み物「Love駆動開発と呼びたいもの β」から、受け取った言葉や数字を確かめるやり方の章を、別のページに分けたものです。前後の文脈は、元のページで読めます。"
     }
    ],
-   "from": "description",
    "en": {
     "title": "Love-Driven Development: Arranging the Input",
     "overview": [
      {
-      "text": "How should the words used within development be checked? Before applying theories or instructions, one first checks whether words such as value, trust, vision and creation are being treated as single things cut off from the field and the waves. This page looks at where design comes in, what changes when the input is a…"
+      "label": "Question",
+      "text": "When one receives theories or instructions, how should the words used in them be checked?"
+     },
+     {
+      "label": "Current answer",
+      "text": "In pjdhiro's view, vision, the words of the mind and value are all names given to vortices born from the field, and a vortex cannot be cut off from the field. Before applying theories or instructions, one checks whether these are being treated as if cut off, like parts inside a person or a product. What changes through checking, and how well it works, depend on the user and their position."
+     },
+     {
+      "text": "This page has been split off from the reader below, \"What I Want to Call Love-Driven Development β\": it holds the chapters on a way of checking the words and numbers one has received. The context around them can be read on the original page."
      }
-    ],
-    "from": "description"
+    ]
    }
   },
   "reader/ldd-love.html": {
@@ -2200,18 +2215,32 @@
    "alt": "Love駆動開発：鍛える・修行する",
    "overview": [
     {
-     "text": "物事の見方や感じ方、感情や思考は、努力や我慢で達成できるものなのでしょうか。押さえ込むと、かえってとらわれることがあります。止観で心を指さすように観て、起きていることを知る。守りをゆるめ、弱さや悪さを受け容れて、感情を処理する。pjdhiro の修行の仕方を、二つの側に分けて紹介します。「Love駆動開発と呼びたいもの β」から、鍛え方と修行の仕方の章を分けたページ（工事中）。"
+     "label": "問い",
+     "text": "物事の見方や感じ方、感情や思考は、努力や我慢で達成できるものなのでしょうか。そうでないなら、心をどう鍛え、どう修行すればよいのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "考えを押さえ込むと、かえってとらわれることがあります。pjdhiro は、修行を、心のシステムからバグを取ることとして見て、二つの側に分けています。 一つは、止観と心理学の知識で、自分の心のしくみと、その中で起きていることを知る側です。もう一つは、心の守りをゆるめ、弱さや悪さを受け容れて、感情を処理する側です。"
+    },
+    {
+     "text": "このページは、次の読み物「Love駆動開発と呼びたいもの β」から、鍛え方と修行の仕方の章を、別のページに分けたものです。前後の文脈は、元のページで読めます。"
     }
    ],
-   "from": "description",
    "en": {
     "title": "Love-Driven Development: Training and Practice",
     "overview": [
      {
-      "text": "Are ways of seeing and feeling things, and emotions and thoughts, things one can achieve through effort and endurance? Holding something down can make one more caught by it. Watching the mind with shikan as if pointing at it, one knows what is happening; loosening protection and accepting weakness and badness, one pro…"
+      "label": "Question",
+      "text": "Are ways of seeing and feeling things, and emotions and thoughts, things one can achieve through effort and endurance? If not, how should one train the mind, and how should one practice?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Holding a thought down can make one more caught by it. pjdhiro sees practice as removing bugs from the system of the mind, and divides it into two sides. One is the side of knowing how one's own mind works and what is happening in it, through shikan and psychological knowledge. The other is the side of loosening the mind's defenses, accepting weakness and badness, and processing emotions."
+     },
+     {
+      "text": "This page has been split off from the reader below, \"What I Want to Call Love-Driven Development β\": it holds the chapter on training and practice. The context around it can be read on the original page."
      }
-    ],
-    "from": "description"
+    ]
    }
   },
   "reader/ldd-unconscious.html": {
@@ -3566,6 +3595,10 @@
     {
      "label": "問い",
      "text": "プロジェクトデザイン論は、何を対象にし、どこまでを射程にし、どの領域を見るのでしょうか。やることは、どんな枠で見るのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "対象は、プロジェクトの構想・設計・実行と、実行・管理方法の構想・設計です。主な射程は営利・非営利の事業で、研究や人生のような営み一般へは、構造の類似を手がかりに広げて考えます。領域は、コミュニケーションと環境適応です。 やることは、行動原理・環境適応・コミュニケーションの三つで見ます。"
     }
    ]
   },

@@ -7,9 +7,18 @@ date: 2026-12-23
 
 <div class="reader-lead glow-card" id="ldp-gist"><span class="reader-lead__label">In short</span>
 <p>Claude has put together pjdhiro's way of doing it on this page, which introduces how to train the mind and how to practice, from the view of Love-Driven Development.</p>
-<p>Question: Are ways of seeing and feeling things, and emotions and thoughts, things one can achieve through effort and endurance? If not, how should one train the mind, and how should one practice?</p>
-<p>Answer for now: Holding something down can make one more caught by it. pjdhiro knows what is happening in the mind, accepts weakness and badness, and processes emotions.</p>
+<p>Question: Are ways of seeing and feeling things, and emotions and thoughts, things one can achieve through effort and endurance, and if not, how should one train the mind, and how should one practice?</p>
+<p>Answer for now: Holding something down can make one more caught by it, and pjdhiro knows what is happening in the mind, accepts weakness and badness, and processes emotions.</p>
 <p>Outline: After looking at what happens when one holds a thought down, through an experiment, the page divides practice into two sides, "knowing" and "accepting and processing", and looks at how pjdhiro does each.</p>
+</div>
+
+<p class="reader-summary__title">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>Are ways of seeing and feeling things, and emotions and thoughts, things one can achieve through effort and endurance? If not, how should one train the mind, and how should one practice?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>Holding a thought down can make one more caught by it. pjdhiro sees practice as removing bugs from the system of the mind, and divides it into two sides.</p>
+<p>One is the side of knowing how one's own mind works and what is happening in it, through <em>shikan</em> and psychological knowledge. The other is the side of loosening the mind's defenses, accepting weakness and badness, and processing emotions.</p>
 </div>
 
 This page has been split off from the reader below, "What I Want to Call Love-Driven Development β": it holds the chapter on training and practice. The context around it can be read on the original page.

@@ -12,6 +12,15 @@ date: 2026-12-23
 <p>Outline: The page starts from what it is to check words without cutting them off from the field, looks at where design comes in when giving something form, looks at what changes when the input is arranged and how that depends on the user and their position, and then at what this view is good for, in what situations it is useful, and how it may be read at each stage of development.</p>
 </div>
 
+<p class="reader-summary__title">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>When one receives theories or instructions, how should the words used in them be checked?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>In pjdhiro's view, vision, the words of the mind and value are all names given to vortices born from the field, and a vortex cannot be cut off from the field. Before applying theories or instructions, one checks whether these are being treated as if cut off, like parts inside a person or a product.</p>
+<p>What changes through checking, and how well it works, depend on the user and their position.</p>
+</div>
+
 This page has been split off from the reader below, "What I Want to Call Love-Driven Development β": it holds the chapters on a way of checking the words and numbers one has received. The context around them can be read on the original page.
 
 <div class="reader-linkcards">

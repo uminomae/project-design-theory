@@ -6,9 +6,10 @@ date: 2026-12-23
 ---
 
 <div class="reader-lead glow-card" id="ldp-gist"><span class="reader-lead__label">In short</span>
-<p>This page sets the view of Love-Driven Development beside other people's theories, and places where they look close and where they look different in one table.</p>
+<p>This page is Claude's work of setting Love-Driven Development, pjdhiro's view, beside other people's theories, and it places where they look close and where they look different in one table.</p>
 <p>Question: Where does the view of Love-Driven Development look close to other people's theories, and where does it look different?</p>
-<p>Answer for now: Each theory has places that look close. The places that look different gather, for now, into two.</p>
+<p>Answer for now: Each theory has places that look close, and the places that look different gather into two: the measure of good and bad, and the form of a procedure.</p>
+<p>Outline: The page starts from a table that sets out, theory by theory, where they are close and where they differ, and goes on to the two points into which the differences gather.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
