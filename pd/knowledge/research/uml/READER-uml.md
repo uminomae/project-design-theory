@@ -11,7 +11,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="site-uml.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">UML で見る：論の概念と、ファイルと使われ方</span><span class="reader-linkcard__sub">このサイトを論の概念のモデルと読み、UML 2.5.1 の要素と標準の印を公開ページに当てた結果。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-uml.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトを、UML で読む：論の概念と、ファイルと使われ方</span><span class="reader-linkcard__sub">このサイトを論の概念のモデルと読み、UML 2.5.1 の要素と標準の印を公開ページに当てた結果。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-uml.html</span></span>
 </a>
 </div>
 
@@ -100,7 +100,7 @@
 <!--CP:in-this-site-->
 <!--OPEN-->
 
-<div><p>このサイトは、論の概念を UML のクラスで描いています。一つの概念が一つのクラスで、概念ページがそれを形にします。あわせて、サイトと repo を、文書を作って公開するシステムと見て、ファイルの関係・使われ方・ページどうしの関係の三つの面も描いています。repo はシステムを作る場所、公開サイトは動いているシステムです。使う人（Actor）は、読み手・LLM・pjdhiro・Claude です。使う要素と印、一枚ずつのページへの当てはめは「<a href="site-uml.html">UML で見る：論の概念と、ファイルと使われ方</a>」にあります。</p></div>
+<div><p>このサイトは、論の概念を UML のクラスで描いています。一つの概念が一つのクラスで、概念ページがそれを形にします。あわせて、サイトと repo を、文書を作って公開するシステムと見て、ファイルの関係・使われ方・ページどうしの関係の三つの面も描いています。repo はシステムを作る場所、公開サイトは動いているシステムです。使う人（Actor）は、読み手・LLM・pjdhiro・Claude です。使う要素と印、一枚ずつのページへの当てはめは「<a href="site-uml.html">このサイトを、UML で読む：論の概念と、ファイルと使われ方</a>」にあります。</p></div>
 <!--UML:assoc UML で見る | 論の概念と、ファイルと使われ方を描く-->
 
 ## 発達の段階によって、どう受け取られうるか

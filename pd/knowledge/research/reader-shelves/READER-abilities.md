@@ -49,7 +49,7 @@
 - [メタ認知とは](metacognition.html)（随時更新中）：自分を見ることと、相手の目で見ることは、同じ働きなのでしょうか。
 - [AI の時代に、差になるスキルは何か](capacity-after-ai.html)（工事中）：道具の変化と、人の差になるスキルには、どんな関係が見えるでしょうか。AI の時代には、何が差になりそうでしょうか。
 
-能力の受け取り方や働き方に関わるページには、ほかに、[心理的防衛機制とは](defense-mechanisms.html)・[自我の発達段階とは](developmental-stages.html)・[脆弱性から、全体を知る](via-vulnerability.html)・[パースの創造的な愛と、アブダクション](peirce-love-abduction.html)・[欠損駆動思考](../ks/)があります。
+能力の受け取り方や働き方に関わるページには、ほかに、[心理的防衛機制とは](defense-mechanisms.html)・[自我の発達段階とは](developmental-stages.html)・[脆弱性から、全体を知る](via-vulnerability.html)・[パースの創造的な愛とアブダクションを、Love と呼びたいもので読む](peirce-love-abduction.html)・[欠損駆動思考](../ks/)があります。
 
 2026-11-26 の時点のこのサイトの公開ページが、どの能力の項目を扱っているかを、公的な能力の枠組みを物差しにして測った結果は、「[公的な能力の枠組みで測った、このサイトの範囲](competency-frameworks.html)」にあります。
 

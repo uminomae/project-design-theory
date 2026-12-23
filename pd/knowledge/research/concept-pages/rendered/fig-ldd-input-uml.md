@@ -23,7 +23,7 @@
 <rect x="30" y="160" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="40" y="183" font-size="15" fill="#0f172a">創造は、どんな形をしているのか</text>
 <rect x="30" y="200" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="223" font-size="15" fill="#0f172a">パースの創造的な愛と、アブダクション</text>
+<text x="40" y="215" font-size="13" fill="#0f172a">パースの創造的な愛とアブダクションを、</text><text x="40" y="230" font-size="13" fill="#0f172a">Love と呼びたいもので読む</text>
 <rect x="30" y="240" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="40" y="263" font-size="15" fill="#0f172a">期待は裏切られてからがキックオフ</text>
 <path d="M570,193.0 C430,193.0 470,97.0 330,97.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>

@@ -41,7 +41,7 @@
 
 </details>
 
-新しい考えを生み、確かめ、よくしていく力の全体は「[創造的思考とは](creative-thinking.html)」に、推論の形の分け方は「[推論とは](reasoning.html)」に、パースの論は「[パースの創造的な愛と、アブダクション](peirce-love-abduction.html)」にあります。
+新しい考えを生み、確かめ、よくしていく力の全体は「[創造的思考とは](creative-thinking.html)」に、推論の形の分け方は「[推論とは](reasoning.html)」に、パースの論は「[パースの創造的な愛とアブダクションを、Love と呼びたいもので読む](peirce-love-abduction.html)」にあります。
 
 ## 仮説思考を、一旦どう定義するか
 
@@ -141,7 +141,7 @@ Peirce (1877) "The Fixation of Belief", *Popular Science Monthly* 12:1–15（[C
 
 ## パースは、仮説を、探究の第一段階に置いた
 
-<a id="ht-abduction"></a>パースの論は、独立したページ「[パースの創造的な愛と、アブダクション](peirce-love-abduction.html)」で詳しく読んでいるので、ここでは創造的思考とつながるところだけを置きます。
+<a id="ht-abduction"></a>パースの論は、独立したページ「[パースの創造的な愛とアブダクションを、Love と呼びたいもので読む](peirce-love-abduction.html)」で詳しく読んでいるので、ここでは創造的思考とつながるところだけを置きます。
 
 アメリカの哲学者チャールズ・サンダース・パースは、1878 年の論文で、推論を、演繹・帰納・仮説の三つに分けました。演繹は、決まりと事例から結果を引き出します。帰納は、事例とその結果から決まりを見つけます。仮説は、決まりと目の前の結果から、それを説明する事例を推し量ります。たとえば、机の上に白い豆がひと握りあり、部屋の中に白い豆だけが入った袋が一つあるのを見て、このひと握りはあの袋から出したのだろう、と考えるのが仮説です。
 
@@ -151,7 +151,7 @@ Peirce (1877) "The Fixation of Belief", *Popular Science Monthly* 12:1–15（[C
 
 <details><summary>出典</summary>
 
-出典：パースの二つの文献の書誌・頁・原文は、「[パースの創造的な愛と、アブダクション](peirce-love-abduction.html)」の「[三つの推論](peirce-love-abduction.html#pa-three)」「[遊びの中で、仮説が生まれる](peirce-love-abduction.html#pa-musement)」の出典の畳みにあります。Peirce (1878) "Deduction, Induction, and Hypothesis"（[『Chance, Love, and Logic』の再録](https://archive.org/details/chanceloveandlog00peiruoft)で本文照合済。pp.131–136）。Peirce (1908) "A Neglected Argument for the Reality of God"（[The Hibbert Journal 第 7 巻第 1 号の原誌（Internet Archive）](https://archive.org/details/sim_the-hibbert-journal-a-quarterly-review-of-religion_1908-1909_7_1)で本文照合済。ミュージングは pp.92–93、探究の三つの段階は pp.100–104）。
+出典：パースの二つの文献の書誌・頁・原文は、「[パースの創造的な愛とアブダクションを、Love と呼びたいもので読む](peirce-love-abduction.html)」の「[三つの推論](peirce-love-abduction.html#pa-three)」「[遊びの中で、仮説が生まれる](peirce-love-abduction.html#pa-musement)」の出典の畳みにあります。Peirce (1878) "Deduction, Induction, and Hypothesis"（[『Chance, Love, and Logic』の再録](https://archive.org/details/chanceloveandlog00peiruoft)で本文照合済。pp.131–136）。Peirce (1908) "A Neglected Argument for the Reality of God"（[The Hibbert Journal 第 7 巻第 1 号の原誌（Internet Archive）](https://archive.org/details/sim_the-hibbert-journal-a-quarterly-review-of-religion_1908-1909_7_1)で本文照合済。ミュージングは pp.92–93、探究の三つの段階は pp.100–104）。
 
 </details>
 
@@ -221,7 +221,7 @@ Peirce (1877) "The Fixation of Belief", *Popular Science Monthly* 12:1–15（[C
 
 <details><summary>出典</summary>
 
-出典：Peirce (1893) "Evolutionary Love", *The Monist* 3(2):176–200（[The Monist の原誌（Internet Archive）](https://archive.org/details/sim_monist_1893-01_3_2)）。頁は再録の [Cohen 編『Chance, Love, and Logic』（1923）](https://archive.org/details/chanceloveandlog00peiruoft)の頁で、pp.282–288 を本文照合済。照合と訳は「[パースの創造的な愛と、アブダクション](peirce-love-abduction.html#pa-attraction)」のときのもの。年は、それぞれの原誌と再録の書誌で確かめました。全文の日本語訳を原文と並べたページは「[パース「進化的な愛」を、日本語で読む](../translations/peirce-evolutionary-love-ja.html)」です（訳は Claude によるもので、人の校閲はまだです）。
+出典：Peirce (1893) "Evolutionary Love", *The Monist* 3(2):176–200（[The Monist の原誌（Internet Archive）](https://archive.org/details/sim_monist_1893-01_3_2)）。頁は再録の [Cohen 編『Chance, Love, and Logic』（1923）](https://archive.org/details/chanceloveandlog00peiruoft)の頁で、pp.282–288 を本文照合済。照合と訳は「[パースの創造的な愛とアブダクションを、Love と呼びたいもので読む](peirce-love-abduction.html#pa-attraction)」のときのもの。年は、それぞれの原誌と再録の書誌で確かめました。全文の日本語訳を原文と並べたページは「[パース「進化的な愛」を、日本語で読む](../translations/peirce-evolutionary-love-ja.html)」です（訳は Claude によるもので、人の校閲はまだです）。
 
 </details>
 
@@ -314,7 +314,7 @@ Love駆動開発は、プロジェクトを動かしているものを「Love �
 | 項目 | 中身 |
 |---|---|
 | 1. 仮説の置き場を読む | デューイ『思考の方法』（1910、[Internet Archive](https://archive.org/details/howwethink00deweiala)）の第六章「思考の完全な一続きの分析」。五つの段は p.72 です |
-| 2. パースを読む | 「[パースの創造的な愛と、アブダクション](peirce-love-abduction.html)」の「[原典と、日本語で読むには](peirce-love-abduction.html#pa-reading)」に、日本語の論文から入る順と、原文と訳の置き場があります |
+| 2. パースを読む | 「[パースの創造的な愛とアブダクションを、Love と呼びたいもので読む](peirce-love-abduction.html)」の「[原典と、日本語で読むには](peirce-love-abduction.html#pa-reading)」に、日本語の論文から入る順と、原文と訳の置き場があります |
 
 </div>
 

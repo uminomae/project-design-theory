@@ -1,4 +1,4 @@
-# DITA で見る：一枚の中身の型
+# このサイトを、DITA で読む：一枚の中身の型
 
 <div class="reader-lead glow-card" id="sdita-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、Claude が自分で、DITA とこのサイトをつなぎ、DITA の型の言葉で、このサイトの一枚ごとの中身の形を読み替えています。</p>

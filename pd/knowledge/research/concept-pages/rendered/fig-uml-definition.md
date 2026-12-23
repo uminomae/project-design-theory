@@ -57,12 +57,9 @@
 <text class="uml-link__name" x="419.5" y="555" font-size="19" text-anchor="start" fill="#0f172a">広げ方 = プロファイルと標準の印</text>
 </a>
 <text x="20" y="26" font-size="15" text-anchor="start" fill="#334155">網の層：語と概念のつながり</text>
-<a class="uml-link" href="site-uml.html" aria-label="UML で見るのページへ"><title>UML で見るのページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">UML で見る</text>
+<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">UML で見る</text>
 <text x="145" y="92" font-size="13" text-anchor="middle" fill="#334155">論の概念と、ファイルと使われ方を描く</text>
-<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
 <polyline points="270,73.0 401.5,124" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>

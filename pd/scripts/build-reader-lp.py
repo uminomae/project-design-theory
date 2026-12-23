@@ -1522,7 +1522,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 恐れから、自我の発達段階と性格をつないでみる（工事中・探索中のノート）。仮定と仮説を番号つきで先に置き、その上で暫定の見取りを組む（2026-12-09）。
+        # 自我の発達段階と性格を、恐れから読む（工事中・探索中のノート）。仮定と仮説を番号つきで先に置き、その上で暫定の見取りを組む（2026-12-09）。
         # HOME・棚・サイトマップに載せず、ほかのページからもまだ指さない
         ROOT / "knowledge/research/fear-stages-personality/READER-fear-stages-personality.md",
         ROOT / "scripts/reader-fear-stages-personality-template.html",
@@ -1775,7 +1775,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 人の情報処理とは（アダプタ・工事中）。外の語（認知・情動と感情・神経の信号・内受容感覚）を、信号と情報処理の概念に読み替える概念ページ（2026-12-20・#278）。
+        # 人の情報処理の語を、意識とはの地図で読む（アダプタ・工事中）。外の語（認知・情動と感情・神経の信号・内受容感覚）を、信号と情報処理の概念に読み替える概念ページ（2026-12-20・#278）。
         # 名と、情報処理とはと別のページに立てることは pjdhiro が決めた（2026-12-21）。HOME の棚は情報処理とはの子
         ROOT / "knowledge/research/human-information-processing/READER-human-information-processing.md",
         ROOT / "scripts/reader-human-information-processing-template.html",

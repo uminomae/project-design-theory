@@ -11,7 +11,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="site-c4.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">C4 で見る：何が何に入り、どこで動くか</span><span class="reader-linkcard__sub">このサイトを、LLM エージェントに入れて使うソフトウェアと読み、C4 モデルの図を当てたもの。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-c4.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトを、C4 モデルで読む：何が何に入り、どこで動くか</span><span class="reader-linkcard__sub">このサイトを、LLM エージェントに入れて使うソフトウェアと読み、C4 モデルの図を当てたもの。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-c4.html</span></span>
 </a>
 </div>
 
@@ -98,7 +98,7 @@
 <!--CP:in-this-site-->
 <!--OPEN-->
 
-<div><p>このサイトは、repo 全体を、LLM エージェントという機械にインストールして使うソフトウェアと見て、C4 モデルの図で描いています。コードはすでに自然言語で書かれていて、読み手が自分の LLM に入れることがインストールに当たる、という読みです。描くのは、ファイルがどこにあり、何に入り、どこで動くかで、論の中身は描きません。読み替えの全体と五枚の図、一枚ずつのページへの当てはめは「<a href="site-c4.html">C4 で見る：何が何に入り、どこで動くか</a>」にあります。</p></div>
+<div><p>このサイトは、repo 全体を、LLM エージェントという機械にインストールして使うソフトウェアと見て、C4 モデルの図で描いています。コードはすでに自然言語で書かれていて、読み手が自分の LLM に入れることがインストールに当たる、という読みです。描くのは、ファイルがどこにあり、何に入り、どこで動くかで、論の中身は描きません。読み替えの全体と五枚の図、一枚ずつのページへの当てはめは「<a href="site-c4.html">このサイトを、C4 モデルで読む：何が何に入り、どこで動くか</a>」にあります。</p></div>
 <!--UML:assoc C4 で見る | LLM に入れる repo を描く-->
 
 ## 発達の段階によって、どう受け取られうるか

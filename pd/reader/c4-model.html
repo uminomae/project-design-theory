@@ -11,7 +11,7 @@
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「C4 モデルとは」のページです。C4 モデルを定義する概念ページ（工事中）。Simon Brown が作った、ソフトウェアの設計を software system・container・component・code の段に分けて図にする方法を、公式サイト c4model.com の本文で照らして置く。このサイトへの当てはめは「C4 で見る：何が何に入り、どこで動くか」が受け持つ。
+この文書は「C4 モデルとは」のページです。C4 モデルを定義する概念ページ（工事中）。Simon Brown が作った、ソフトウェアの設計を software system・container・component・code の段に分けて図にする方法を、公式サイト c4model.com の本文で照らして置く。このサイトへの当てはめは「このサイトを、C4 モデルで読む：何が何に入り、どこで動くか」が受け持つ。
   文責は Claude。
   ============================================================================
 -->
@@ -41,9 +41,9 @@
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/c4-model.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
-    <meta name="description" content="C4 モデルを定義する概念ページ（工事中）。Simon Brown が作った、ソフトウェアの設計を software system・container・component・code の段に分けて図にする方法を、公式サイト c4model.com の本文で照らして置く。このサイトへの当てはめは「C4 で見る：何が何に入り、どこで動くか」が受け持つ。">
+    <meta name="description" content="C4 モデルを定義する概念ページ（工事中）。Simon Brown が作った、ソフトウェアの設計を software system・container・component・code の段に分けて図にする方法を、公式サイト c4model.com の本文で照らして置く。このサイトへの当てはめは「このサイトを、C4 モデルで読む：何が何に入り、どこで動くか」が受け持つ。">
     <meta property="og:title" content="C4 モデルとは">
-    <meta property="og:description" content="C4 モデルを定義する概念ページ（工事中）。Simon Brown が作った、ソフトウェアの設計を software system・container・component・code の段に分けて図にする方法を、公式サイト c4model.com の本文で照らして置く。このサイトへの当てはめは「C4 で見る：何が何に入り、どこで動くか」が受け持つ。">
+    <meta property="og:description" content="C4 モデルを定義する概念ページ（工事中）。Simon Brown が作った、ソフトウェアの設計を software system・container・component・code の段に分けて図にする方法を、公式サイト c4model.com の本文で照らして置く。このサイトへの当てはめは「このサイトを、C4 モデルで読む：何が何に入り、どこで動くか」が受け持つ。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/c4-model.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
@@ -51,7 +51,7 @@
     <meta name="twitter:title" content="C4 モデルとは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-17">
-    <meta property="article:modified_time" content="2026-12-22">
+    <meta property="article:modified_time" content="2026-12-23">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -65,14 +65,14 @@
         {
           "@type": "Article",
           "headline": "C4 モデルとは",
-          "description": "C4 モデルを定義する概念ページ（工事中）。Simon Brown が作った、ソフトウェアの設計を software system・container・component・code の段に分けて図にする方法を、公式サイト c4model.com の本文で照らして置く。このサイトへの当てはめは「C4 で見る：何が何に入り、どこで動くか」が受け持つ。",
+          "description": "C4 モデルを定義する概念ページ（工事中）。Simon Brown が作った、ソフトウェアの設計を software system・container・component・code の段に分けて図にする方法を、公式サイト c4model.com の本文で照らして置く。このサイトへの当てはめは「このサイトを、C4 モデルで読む：何が何に入り、どこで動くか」が受け持つ。",
           "keywords": "C4 モデル, C4 model, ソフトウェアアーキテクチャ, 設計の図, Simon Brown, 概念ページ, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/c4-model.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/c4-model.html",
           "mainEntity": {"@type": "DefinedTerm", "name": "C4 モデル", "url": "https://uminomae.github.io/project-design-theory/reader/c4-model.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-17",
-          "dateModified": "2026-12-22",
+          "dateModified": "2026-12-23",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "C4 モデル"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -90,20 +90,20 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「C4 モデルとは」のページです。C4 モデルを定義する概念ページ（工事中）。Simon Brown が作った、ソフトウェアの設計を software system・container・component・code の段に分けて図にする方法を、公式サイト c4model.com の本文で照らして置く。このサイトへの当てはめは「C4 で見る：何が何に入り、どこで動くか」が受け持つ。</p>
+        <p>これは「C4 モデルとは」のページです。C4 モデルを定義する概念ページ（工事中）。Simon Brown が作った、ソフトウェアの設計を software system・container・component・code の段に分けて図にする方法を、公式サイト c4model.com の本文で照らして置く。このサイトへの当てはめは「このサイトを、C4 モデルで読む：何が何に入り、どこで動くか」が受け持つ。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-22<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-23<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/c4-model/READER-c4-model.md">GitHub の原稿</a><br>
                 注記：まだ部品の多くが工事中のページです。
             </div>
             <header class="reader-hero">
-                <h1>C4 モデルとは <span class="reader-version" data-reader-version="1.022" title="版。直すたびに 0.001 上がります">ver. 1.022</span></h1>
+                <h1>C4 モデルとは <span class="reader-version" data-reader-version="1.023" title="版。直すたびに 0.001 上がります">ver. 1.023</span></h1>
                 <p class="reader-subtitle">ソフトウェアの作りを、段に分けて図にする方法</p>
             </header>
             <article class="reader-article prose-block">
@@ -117,7 +117,7 @@
 <p>このサイトに当てはめた図は、次のページにあります。</p>
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="site-c4.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">C4 で見る：何が何に入り、どこで動くか</span><span class="reader-linkcard__sub">このサイトを、LLM エージェントに入れて使うソフトウェアと読み、C4 モデルの図を当てたもの。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-c4.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトを、C4 モデルで読む：何が何に入り、どこで動くか</span><span class="reader-linkcard__sub">このサイトを、LLM エージェントに入れて使うソフトウェアと読み、C4 モデルの図を当てたもの。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-c4.html</span></span>
 </a>
 </div>
 
@@ -185,12 +185,9 @@
 <text class="uml-link__name" x="318.0" y="499" font-size="19" text-anchor="start" fill="#0f172a">勧めること = 題と凡例・要素の型・技術を書く</text>
 </a>
 <text x="20" y="26" font-size="15" text-anchor="start" fill="#334155">網の層：語と概念のつながり</text>
-<a class="uml-link" href="site-c4.html" aria-label="C4 で見るのページへ"><title>C4 で見るのページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">C4 で見る</text>
+<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">C4 で見る</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">LLM に入れる repo を描く</text>
-<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
 <polyline points="270,73.0 300.0,124" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="955.0" y="40" width="225.0" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -264,7 +261,7 @@
 </div></details><details class="sec" id="このサイトの中でc4-モデルは何を描くか" open><summary><h2 class="sec-h2">このサイトの中で、C4 モデルは何を描くか</h2></summary><div class="secbody">
 
 
-<div><p>このサイトは、repo 全体を、LLM エージェントという機械にインストールして使うソフトウェアと見て、C4 モデルの図で描いています。コードはすでに自然言語で書かれていて、読み手が自分の LLM に入れることがインストールに当たる、という読みです。描くのは、ファイルがどこにあり、何に入り、どこで動くかで、論の中身は描きません。読み替えの全体と五枚の図、一枚ずつのページへの当てはめは「<a href="site-c4.html">C4 で見る：何が何に入り、どこで動くか</a>」にあります。</p></div>
+<div><p>このサイトは、repo 全体を、LLM エージェントという機械にインストールして使うソフトウェアと見て、C4 モデルの図で描いています。コードはすでに自然言語で書かれていて、読み手が自分の LLM に入れることがインストールに当たる、という読みです。描くのは、ファイルがどこにあり、何に入り、どこで動くかで、論の中身は描きません。読み替えの全体と五枚の図、一枚ずつのページへの当てはめは「<a href="site-c4.html">このサイトを、C4 モデルで読む：何が何に入り、どこで動くか</a>」にあります。</p></div>
 
 </div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
 
@@ -285,7 +282,7 @@
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
                 <a href="site-architecture.html">このサイトのページの種類</a> ・
-                <a href="site-c4.html">C4 で見る：何が何に入り、どこで動くか</a> ・
+                <a href="site-c4.html">このサイトを、C4 モデルで読む：何が何に入り、どこで動くか</a> ・
                 <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
             </footer>
         </div>

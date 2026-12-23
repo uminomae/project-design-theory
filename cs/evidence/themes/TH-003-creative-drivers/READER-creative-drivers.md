@@ -219,7 +219,7 @@ page:
 
 <details><summary>出典</summary>
 
-どれも、読み物「[創造的思考とは](https://uminomae.github.io/project-design-theory/reader/creative-thinking.html)」「[仮説思考とは](https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html)」と「[パースの創造的な愛と、アブダクション](https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html)」で本文照合したものを引き継いで使っています。訳は Claude。
+どれも、読み物「[創造的思考とは](https://uminomae.github.io/project-design-theory/reader/creative-thinking.html)」「[仮説思考とは](https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html)」と「[パースの創造的な愛とアブダクションを、Love と呼びたいもので読む](https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html)」で本文照合したものを引き継いで使っています。訳は Claude。
 
 - Peirce (1877) "The Fixation of Belief"（[『Chance, Love, and Logic』の再録（Internet Archive）](https://archive.org/details/chanceloveandlog00peiruoft)。pp.15–16）
 - Dewey (1910) *How We Think*（[カリフォルニア大学図書館の本の走査（Internet Archive）](https://archive.org/details/howwethink00deweiala)。p.12）
