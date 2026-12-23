@@ -35,7 +35,7 @@
 | `business-words.html` | Love駆動開発：事業の言葉は、どこで誤解されるか | 1.037 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.010（+27） |
 | `creation-framework-use.html` | 創造の現状分析フレームワーク（やり方） — 物事のいまどこで何が起きているかを、三つの手順で見る | 1.017 | = | 随時更新中（ベータ版） | ○ | 1.015・12-23（+2） | - | - | 12-22・1.010（+8） |
 | `creation-framework.html` | 創造の現状分析フレームワークとは — 物事が生まれる動きを、五つの語で見る枠 | 1.022 | = | 随時更新中（ベータ版） | ○ | 1.020・12-23（+2） | - | - | 12-22・1.006（+17） |
-| `ldd-concept.html` | Love駆動開発の定義 — 何を駆動源と見て、何を指す名前か | 1.017 | 1.015 | 随時更新中（ベータ版） | ○ | - | - | - | 12-21・1.002（+16） |
+| `ldd-concept.html` | Love駆動開発の定義 — 何を駆動源と見て、何を指す名前か | 1.018 | 1.015 | 随時更新中（ベータ版） | ○ | - | - | - | 12-21・1.002（+17） |
 | `ldd-creation.html` | Love駆動開発：創造は、どんな形をしているのか | 1.025 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.008（+17） |
 | `ldd-physics.html` | Love駆動開発：物理と、構造はどこまで似ているか | 1.025 | = | 随時更新中（ベータ版） | ○ | 1.002・12-14（+23） | - | - | 12-16・1.010（+15） |
 | `ldd-unconscious.html` | Love駆動開発：無意識とは | 1.026 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.008（+18） |
@@ -211,7 +211,7 @@
 | `site-history-2.html` | このサイトの歩み：12 月 7 日から | 1.014 | 1.013 | 工事中 | × | - | - | - | - |
 | `site-history.html` | このサイトの歩み：一つにまとめてからの一か月 | 1.015 | 1.014 | 工事中 | × | - | - | - | - |
 | `site-knowledge-type.html` | ナレッジタイプ：ページをコードの部品にたとえる | 1.023 | = | 工事中 | × | - | - | - | - |
-| `site-multiview.html` | このサイトを複眼で読む | 1.012 | 1.011 | 工事中 | × | - | - | - | - |
+| `site-multiview.html` | このサイトを複眼で読む | 1.013 | 1.011 | 工事中 | × | - | - | - | - |
 | `site-uml.html` | UML で見る：論の概念と、ファイルと使われ方 | 1.048 | = | 工事中 | × | - | - | - | - |
 | `situation-analysis.html` | プロジェクトの現状を、どう分析するか — 現状分析の手法の案内 | 1.028 | = | 工事中 | × | 1.008・12-13（+20） | - | - | - |
 | `society-stages.html` | 自我の発達段階とは：人類や社会に、発達段階はあるのか | 1.035 | = | 工事中 | × | 1.006・12-05（+29） | 1.006→1.033・12-21（+2） | - | - |
@@ -292,7 +292,7 @@
 | `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | ≠ | Updated over time (beta) | ○ | 12-14 |
 | `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | = | Updated over time (beta) | ○ | 12-16 |
 | `psyche-asis-en.html` | People Side of Current State Analysis: Five Views of the Mind | ≠ | Updated over time (beta) | ○ | 12-22 |
-| `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 |
+| `psychological-safety-en.html` | What Is Psychological Safety | ≠ | Updated over time (beta) | × | 11-14 |
 | `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site | ≠ | Updated over time (beta) | ○ | 12-14 |
 | `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | ≠ | Updated over time (beta) | ○ | 12-16 |
 | `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | ≠ | Updated over time (beta) | ○ | 12-14 |
