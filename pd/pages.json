@@ -2009,7 +2009,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -2030,7 +2030,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "beta",
-   "version": "1.027",
+   "version": "1.028",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",

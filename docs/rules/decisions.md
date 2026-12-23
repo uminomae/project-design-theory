@@ -611,6 +611,7 @@ pjdhiro が公開ページに出すと決めた本人の言葉（カード・本
 | `pd/knowledge/research/emotional-processing/READER-emotional-processing.md`（#ep-layers） | 身体の微細な信号の処理（カード） | 発言 2026-06-26 | 2026-12-11 |
 | `pd/knowledge/research/emotional-processing/READER-emotional-processing.md`（#ep-layers） | 心の働きを、縦に積み上がった層としても見ています | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/emotional-processing/READER-emotional-processing.md`（#ep-layers） | 言葉の層を整えるだけでは、その乱れは収まらない | 発言 2026-12-11 | 2026-12-11 |
+| `pd/knowledge/research/creation-framework/READER-creation-framework.md`（#cf-gist・#cf-feel） | 25 年使ってきた「波間の渦のような」という感覚を言葉にしてみたのが、このフレームワーク（本文の帰属） | 発言 2026-12-23 | 2026-12-23 |
 | `pd/knowledge/research/holding/READER-holding.md`（#ho-gist の今の答え） | 抱持には支えになる環境や関係が要り、精神性も支えになる（本文の帰属） | 発言 2026-11-08 | 2026-12-11 |
 | `pd/knowledge/research/holding/READER-holding.md`（#ho-two） | 同時に見ることでしょうね（カード・抱16） | 発言 2026-11-02 | 2026-12-11 |
 | `pd/knowledge/research/holding/READER-holding.md`（#ho-two） | 非二元的なものを、曖昧なまま（カード・抱17） | 発言 2026-11-02 | 2026-12-11 |
