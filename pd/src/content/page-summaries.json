@@ -2865,10 +2865,11 @@
     "overview": [
      {
       "label": "Question",
-      "text": "When people first come across the words \"psychological safety,\" they take them to be about different things. Are these words connected with shame and anxiety?"
+      "text": "What is psychological safety? Where did the term come from, and how has it been written about?"
      },
      {
-      "text": "pjdhiro's impression (translated by Claude): When I first heard the words, I thought they were connected with the word \"shame anxiety.\""
+      "label": "Current answer",
+      "text": "The original sources give two main definitions. Schein (1995) wrote of it as one person's feeling: that one can learn something new without losing one's identity or sense of competence. Edmondson (1999) defined it as a belief shared by the team that the team is safe for interpersonal risk taking. The term has been used in different places with different contents: in a theory of the conditions for creativity, in organizational change, and in research on teams (History of the term). It overlaps with trust, but the two face different ways: trust is an expectation about the other, and Schein's psychological safety is a feeling about oneself. It is sometimes taken to mean physical safety, or being kind. This page also looks at the term from two viewpoints. One is pjdhiro's view, which sees a state without psychological safety as a state of defense against anxiety, and what is called high psychological safety as a state of mature defense. The other is that what looks threatening changes with the stage of ego development of the person who receives the term."
      }
     ]
    }
