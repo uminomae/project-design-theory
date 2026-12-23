@@ -14,7 +14,7 @@
 <p class="fig-title"><b>慈悲のクラス図</b> <a class="info-i" href="#fig-compassion-definition-props" aria-label="慈悲のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-compassion-definition" data-zoom data-zoom-title="慈悲のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 314" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="慈悲のクラス図（ページの印から描いた図）。感情処理（出力の段）につながる。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 314" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「慈悲」のクラスがあります。性質は、「置き所」（感情処理の出力の段）です。つながりの線が、「感情処理」（出力の段）へ伸びます。満たす約束の interface は、「創造の5段階」（工事中）、「段階の受け取られ方」（工事中）です。">
 <rect width="1200" height="314" fill="#ffffff"/>
 <rect x="410.0" y="110" width="380" height="134" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">慈悲</text>

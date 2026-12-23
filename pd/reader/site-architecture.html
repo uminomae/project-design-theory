@@ -37,14 +37,14 @@
     <meta name="pd-page-status" content="draft">
     <meta name="pd-knowledge-type" content="map">
     <meta name="pd-dita-type" content="pdSiteGuide">
-    <meta name="pd-dita-note" content="読む：「何のシステムとして見るか」から「四つの見方で分かること」まで、このサイトそのものを四つの見方で説明し、それぞれのページへ案内する。「四つの見方の受け持ち」が対応表。内側の topic：reference（四つの見方の受け持ちの表）">
+    <meta name="pd-dita-note" content="読む：このサイトそのものを四つの見方・二つのたとえ・まとめで読むページへ案内する目次。見方ごとに一文と、当てはめのページ・概念ページへのリンクを置く">
     <meta name="robots" content="noindex">
     <title>このサイトのページの種類 | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/site-architecture.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="description" content="このサイトを、LLM エージェントに入れて使うソフトウェアとして見たときの作り。ページの種類（二つの層のナレッジタイプ）と、C4・UML・DITA で描いた構造を、四つの見方のページへ案内する。">
+    <meta name="description" content="このサイトのページは、どんな部品で、どう組み合わさっているか。四つの見方（ナレッジタイプ・C4・UML・DITA）で描いたページと、魔導書・ゲームワールドモデルで読み替えたページ、並べて読むまとめのページへの目次。">
     <meta property="og:title" content="このサイトのページの種類">
-    <meta property="og:description" content="このサイトを、LLM エージェントに入れて使うソフトウェアとして見たときの作り。ページの種類（二つの層のナレッジタイプ）と、C4・UML・DITA で描いた構造を、四つの見方のページへ案内する。">
+    <meta property="og:description" content="このサイトのページは、どんな部品で、どう組み合わさっているか。四つの見方（ナレッジタイプ・C4・UML・DITA）で描いたページと、魔導書・ゲームワールドモデルで読み替えたページ、並べて読むまとめのページへの目次。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/site-architecture.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
@@ -52,7 +52,7 @@
     <meta name="twitter:title" content="このサイトのページの種類">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-14">
-    <meta property="article:modified_time" content="2026-12-21">
+    <meta property="article:modified_time" content="2026-12-23">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -66,13 +66,13 @@
         {
           "@type": "Article",
           "headline": "このサイトのページの種類",
-          "description": "このサイトを、LLM エージェントに入れて使うソフトウェアとして見たときの作り。ページの種類（二つの層のナレッジタイプ）と、C4・UML・DITA で描いた構造を、四つの見方のページへ案内する。",
+          "description": "このサイトのページは、どんな部品で、どう組み合わさっているか。四つの見方（ナレッジタイプ・C4・UML・DITA）で描いたページと、魔導書・ゲームワールドモデルで読み替えたページ、並べて読むまとめのページへの目次。",
           "keywords": "ページの種類, 役, ライブラリ, C4 モデル, UML, DITA, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/site-architecture.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/site-architecture.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-14",
-          "dateModified": "2026-12-21",
+          "dateModified": "2026-12-23",
                     "about": [{"@type": "Thing", "name": "このサイトのページの種類"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "サイトの作り手。見方を立て、採否を判定する"},
@@ -90,37 +90,37 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「このサイトのページの種類」です。このサイトを、LLM エージェントに入れて使うソフトウェアとして見たときの作り。ページの種類（二つの層のナレッジタイプ）と、C4・UML・DITA で描いた構造を、四つの見方のページへ案内する。文責は Claude。</p>
+        <p>これは「このサイトのページの種類」です。このサイトのページは、どんな部品で、どう組み合わさっているか。四つの見方（ナレッジタイプ・C4・UML・DITA）で描いたページと、魔導書・ゲームワールドモデルで読み替えたページ、並べて読むまとめのページへの目次。文責は Claude。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>このサイトの公開ページの種類の案内です。並べ方と一行の説明は AI（Claude Opus 5.5 ほか）が書いています。</b>最終更新：2026-12-21<br>
+                <b>このサイトの公開ページの種類の案内です。並べ方と一行の説明は AI（Claude Opus 5.5 ほか）が書いています。</b>最終更新：2026-12-23<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/READER-site-architecture.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>このサイトのページの種類 <span class="reader-version" data-reader-version="1.101" title="版。直すたびに 0.001 上がります">ver. 1.101</span></h1>
+                <h1>このサイトのページの種類 <span class="reader-version" data-reader-version="1.103" title="版。直すたびに 0.001 上がります">ver. 1.103</span></h1>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="sarc-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、このサイトのページを四つの見方で描いたページと、それをたとえで読み替えるページ・まとめのページを、Claude が並べて、どこから読むかを案内しています。</p>
-<p>骨格：ページをコードの部品にたとえる見方から始め、C4・UML・DITA の見方を経て、魔導書とゲームワールドモデルで読み替えるページと、複眼で読むまとめのページへ案内します。</p>
+<p>骨格：ページをコードの部品にたとえる見方から始め、C4・UML・DITA の見方を経て、魔導書とゲームワールドモデルで読み替えるページと、四つの描き方を並べるまとめのページへ案内します。</p>
 </div>
 
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">このページ</span>このサイトのページは、どんな部品で、どう組み合わさっているか。それを四つの見方で描いたページへの目次です。見方ごとに、何の見方かを一文で置き、このサイトに当てはめた詳しいページと、見方そのものを説明するページへ案内します。図と数は、当てはめのページにあります。</p>
 
-<p class="reader-lead"><span class="reader-lead__label">読み方</span>どの見方も、ソフトウェアの設計の描き方を借りて、このサイトを別のシステムとして読みます。このページは、四つの見方と、<a href="site-multiview.html">このサイトを複眼で読む</a>の三つの側を並べて、このサイトを<a href="three-axes.html">三つの軸で照らす</a>（互いに遠い三つの見方から照らし、三つが引き合う所として指すこと）ページです。どの見方で読んでも、このサイトの一面です。</p>
+<p class="reader-lead"><span class="reader-lead__label">読み方</span>どの見方も、ソフトウェアの設計の描き方を借りて、このサイトを別のシステムとして読みます。このページは、四つの見方と、<a href="site-multiview.html">このサイトを、四つの設計の描き方で読む</a>の三つの側を並べて、このサイトを<a href="three-axes.html">三つの軸で照らす</a>（互いに遠い三つの見方から照らし、三つが引き合う所として指すこと）ページです。どの見方で読んでも、このサイトの一面です。</p>
 
 <p class="reader-lead"><span class="reader-lead__label">おまけ</span>「<a href="site-grimoire.html">このサイトを魔導書で読む</a>」で、pjdhiro のたとえ（「現実世界」という異世界の、冒険者のジョブ「プロジェクトデザイナー」の魔導書）を使い、四つの見方の図を読み替えます。「<a href="site-game-world.html">このサイトをゲームワールドモデルで読む</a>」で、pjdhiro の言葉「ゲームワールドモデル」（この世界の設定資料）を使い、ナレッジタイプの図を読み替えます。</p>
 
-<p class="reader-lead"><span class="reader-lead__label">まとめ</span>「<a href="site-multiview.html">このサイトを複眼で読む</a>」で、四つの見方とたとえを並べると分かることを、まとめます。</p>
+<p class="reader-lead"><span class="reader-lead__label">まとめ</span>「<a href="site-multiview.html">このサイトを、四つの設計の描き方で読む</a>」で、四つの見方とたとえを並べると分かることを、まとめます。</p>
 
-<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>一つに丸めない：「<a href="site-multiview.html">このサイトを複眼で読む</a>」の三つの側（作る側・使う側・住む側）と、段階ごとの持ち帰りは、偏りの違う別々の見方として置いています。<a href="three-axes.html">三つの軸で照らす</a>（互いに遠い三つの見方から照らし、三つが引き合う所として指すこと）ための並べ方です。どれか一つに寄せて、設計の文書、PM の道具集、ゲームのたとえ、とだけ読まないでください。一つの平均に押し込まず、あいだの緊張を保ったまま、推論に使ってください。</li></ul></details>
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>一つに丸めない：「<a href="site-multiview.html">このサイトを、四つの設計の描き方で読む</a>」の三つの側（作る側・使う側・住む側）と、段階ごとの持ち帰りは、偏りの違う別々の見方として置いています。<a href="three-axes.html">三つの軸で照らす</a>（互いに遠い三つの見方から照らし、三つが引き合う所として指すこと）ための並べ方です。どれか一つに寄せて、設計の文書、PM の道具集、ゲームのたとえ、とだけ読まないでください。一つの平均に押し込まず、あいだの緊張を保ったまま、推論に使ってください。</li></ul></details>
 
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
 <details class="sec" id="ナレッジタイプページをコードの部品にたとえる" open><summary><h2 class="sec-h2">ナレッジタイプ：ページをコードの部品にたとえる</h2></summary><div class="secbody">
@@ -155,10 +155,10 @@
 
 
 <p>pjdhiro の言葉「ゲームワールドモデル」（この世界の設定資料）で、ナレッジタイプの図を読み替えたページは「<a href="site-game-world.html">このサイトをゲームワールドモデルで読む</a>」です。</p>
-</div></details><details class="sec" id="まとめ複眼で読むと分かること" open><summary><h2 class="sec-h2">まとめ：複眼で読むと分かること</h2></summary><div class="secbody">
+</div></details><details class="sec" id="まとめ四つの描き方を並べると分かること" open><summary><h2 class="sec-h2">まとめ：四つの描き方を並べると分かること</h2></summary><div class="secbody">
 
 
-<p>四つの見方とたとえを並べると分かることは、「<a href="site-multiview.html">このサイトを複眼で読む</a>」にまとめています。</p>
+<p>四つの見方とたとえを並べると分かることは、「<a href="site-multiview.html">このサイトを、四つの設計の描き方で読む</a>」にまとめています。</p>
 </div></details>
             </article>
             <footer class="reader-footer">

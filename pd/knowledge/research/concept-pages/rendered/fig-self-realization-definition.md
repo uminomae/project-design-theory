@@ -16,7 +16,7 @@
 <p class="fig-title"><b>自己実現のクラス図</b> <a class="info-i" href="#fig-self-realization-definition-props" aria-label="自己実現のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-self-realization-definition" data-zoom data-zoom-title="自己実現のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「自己実現」を一つのクラスとして描き、いまある自己・受け容れる始まり・守りを外した現れの三つの属性と、倫理学・ゴールドスタイン・ユング・マズローを並べた言い方の下位、自尊感情との区別、信頼・自我の発達段階・心理的防衛機制・不安への線、三つの制約を添えた図。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「自己実現」のクラスがあります。性質は、「実現するもの」（いまある自己）、「始まり」（弱さも悪さも不安も受け容れる）、「現れ方」（守りを外した自己が現れる）です。下位の組「言い方」に、「倫理学」「ゴールドスタイン」「ユング」「マズロー」が並びます。つながりの線が、「信頼」（自己受容を最初の位置に置く）、「自我の発達段階」（段階で語の読みが違って見える）、「心理的防衛機制」（ほどけていく守りの働き）、「不安」（不安と共にいられる）へ伸びます。区別の線が、「自尊感情」（自分を高く評価すること）へ伸びます。読み違えを止める三つの制約の注があります：「辞書の二つの意味の一方を、誤りと読まない」「良い面だけを受け容れることと読まない」「守りを責めて外すことと読まない」。">
 <rect width="1200" height="780" fill="#ffffff"/>
 <rect x="410.0" y="110" width="380" height="180" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">自己実現</text>

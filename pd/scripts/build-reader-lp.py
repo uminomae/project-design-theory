@@ -823,7 +823,7 @@ PAGES = [
         "flow",
     ),
     (
-        # このサイトを複眼で読む（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
+        # このサイトを、四つの設計の描き方で読む（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/site-about/READER-site-multiview.md",
         ROOT / "scripts/reader-site-multiview-template.html",
         ROOT / "reader/site-multiview.html",
@@ -2550,6 +2550,13 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     # DITA の型の表（site-dita）は、各ページの head の印 pd-dita-type・pd-dita-note から組む（2026-12-18）
     import dita_table_markup
     body_md, _ = dita_table_markup.expand(body_md)
+    # ナレッジタイプの数・図・表（site-knowledge-type）は、各ページの head の印から組む（2026-12-23）
+    import kind_count_markup
+    body_md = kind_count_markup.expand(body_md)
+    # 魔導書・ゲームワールドモデルの名前に読み替えた図は、元の図と原稿の辞書から組む（2026-12-23）
+    if "<!-- grimoire-figure" in body_md:
+        import importlib
+        body_md = importlib.import_module("build-grimoire-figure").expand(body_md)
     # pjdhiro の言葉の出どころの印 <!--出どころ:…--> は、公開の HTML に出さない（scripts/check-voice-source.py・2026-12-10）
     body_md = re.sub(r"<!--出どころ:.*?-->", "", body_md)
     # 入れ物ごとの文章の決まり（writing-rules.json）を指す印 <!--文章の決まり：…--> も、公開の HTML に出さない（2026-12-10）

@@ -18,7 +18,7 @@
 <p class="fig-title"><b>理解負債のクラス図</b> <a class="info-i" href="#fig-comprehension-debt-term-definition-props" aria-label="理解負債のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-comprehension-debt-term-definition" data-zoom data-zoom-title="理解負債のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 872" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に理解負債の箱（差・早い使い方・AI への当て方・時間で言う・量で言う・新しいもの）があり、上に一般の語「負債」、横に認知の負債との区別と、システムの理論・読み物・自我の発達段階への関連、二つの制約の注が付きます。下には、コー（2017）・ゴーマン（2025）・オスマニ（2026）の言い方が並ぶ下位の組があります。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 872" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「理解負債」のクラスがあります。一般の語「負債」の下位に立ちます。性質は、「差」（作る速さと理解する速さ）、「早い使い方」（コー（2017））、「AI への当て方」（ゴーマン（2025））、「時間で言う」（変える前に理解する余分な時間）、「新しいもの」（規模と、差が積もる速さ）、「量で言う」（コードの量と理解の量の差）です。下位の組「言い方」に、「コー（2017）」「ゴーマン（2025）」「オスマニ（2026）」が並びます。つながりの線が、「システムの理論」（ナウア 1985 の一つの面）、「昔から積もった理解負債」（ソフトウェアの外の同じ差）、「自我の発達段階」（段階で受け取られ方が違う）へ伸びます。区別の線が、「認知の負債」（チームの共有の理解の削れ）へ伸びます。満たす約束の interface は、「創造の5段階」（工事中）、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「AI が生んだ新しい差と読まない」「コーと 2025 年の使い方を、つながると読まない」。">
 <rect width="1200" height="872" fill="#ffffff"/>
 <a class="uml-link" href="debt.html" aria-label="負債のページへ"><title>負債のページへ</title>
 <rect x="470" y="30" width="260" height="60" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>

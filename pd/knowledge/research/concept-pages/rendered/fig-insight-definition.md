@@ -17,7 +17,7 @@
 <p class="fig-title"><b>洞察のクラス図</b> <a class="info-i" href="#fig-insight-definition-props" aria-label="洞察のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-insight-definition" data-zoom data-zoom-title="洞察のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 912" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「洞察」の Class（指すもの・置き方・前提）があります。言い方の下位の組（ケーラー・国語辞典・百科事典・APA の心理学辞典・パーリ語の vipassanā・このサイトの一旦の定義）、試行錯誤との区別の線、AI 壁打ち・三つの軸で照らすとのつながりの線、読み違えを止める制約の注があります。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 912" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「洞察」のクラスがあります。性質は、「指すもの」（言葉にし得ない所）、「置き方」（言い切らず、仮に置く）、「前提」（試行錯誤の記憶）です。下位の組「言い方」に、「ケーラー」「国語辞典」「百科事典」「APA の心理学辞典」「パーリ語の vipassanā」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「創造的思考」（行き詰まりが、見方の変わり目で破られる）、「自我の発達段階」（洞察を重ねても、言葉の中に残る）、「AI 壁打ち」（重ねた面から一点を指す）、「三つの軸で照らす」（遠い三つの面を選んで指す）へ伸びます。区別の線が、「試行錯誤」（全体の構造から解決が現れる）へ伸びます。満たす約束の interface は、「創造の5段階」（保留）、「段階の受け取られ方」（工事中）です。読み違えを止める四つの制約の注があります：「言い方が一つにまとまっていると読まない」「試行錯誤の無い所から、洞察だけが現れると読まない」「どうして指せたかまで言えると読まない」「洞察を重ねれば、言葉の外まで届くと読まない」。">
 <rect width="1200" height="912" fill="#ffffff"/>
 <rect x="410.0" y="110" width="380" height="246" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">洞察</text>

@@ -15,7 +15,7 @@
 <p class="fig-title"><b>感情のクラス図</b> <a class="info-i" href="#fig-emotion-definition-props" aria-label="感情のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-emotion-definition" data-zoom data-zoom-title="感情のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1036" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に Class「感情」（関わるもの・種類の起こり・研究の語・意識の外・力動）があり、下位の分け方として、表に並ぶ十五の言い方が並びます。発達の段階・感情処理・メタ認知とのつながりの線と、語の意味の取り違えを止める二つの制約の注があります。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1036" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「感情」のクラスがあります。性質は、「関わるもの」（体の変化・受け取り方・気持ち）、「種類の起こり」（生まれつきか、組み立てか）、「研究の語」（武藤と白井は A・E・F 感情と呼び分ける）、「意識の外」（過程の一部は意識されずに進む）、「力動」（何に押されて次の動きに移るか）です。下位の組「言い方」に、「デカルト」「ダーウィン」「ジェームズとランゲ」「ヴント」「キャノン」「シャクターとシンガー」「基本の感情」「評価理論」「文化と感情」「ラッセル」「バレット」「ダマシオ」「セス」「アドルフスとルドゥー」「武藤と白井」が並びます。つながりの線が、「自我の発達段階」（感情を対象として見られるか）、「感情処理」（感情を扱うこと）、「メタ認知」（感情を一つずつ見分ける）へ伸びます。読み違えを止める二つの制約の注があります：「日常の語と研究の語を同じと読まない」「見方どうしが同じ意味を説くと読まない」。">
 <rect width="1200" height="1036" fill="#ffffff"/>
 <rect x="335.0" y="110" width="530" height="358" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">感情</text>

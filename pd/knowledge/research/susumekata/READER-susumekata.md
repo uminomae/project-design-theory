@@ -34,10 +34,10 @@
 
 | 起承転結 | このページで | もっと知るなら |
 |---|---|---|
-| 起：これまで、こう言われてきた | [プロジェクトデザインとは](#ps-intro)・[プロジェクトとは](#ps-project)・[プロジェクトマネジメントとは](#ps-pm)・[計画とは](#ps-plan)・[デザインとは](#ps-design) | [プロジェクトとは](project.html)・[プロジェクトマネジメントとは](project-management.html)・[計画とは](plan.html)・[デザインとは](design.html)・[構想とは](kousou.html) |
-| 承：教科書は、充実している | [教科書は、充実している](#教科書は充実している) | [意思決定とは](decision-making.html)・[思考とは](thinking.html)・[経営学と金融を見るページ](shelf-org.html) |
-| 転：一方で、コミュニケーションという、よく分からない概念がある | [一方で、コミュニケーションという、よく分からない概念がある](#コミュニケーションという分からない概念)・[教科書どおりに「進め方から見直そう」と言うと](#教科書どおりに進め方から見直そうと言うと) | [自我の発達段階とは](developmental-stages.html)・[心理的防衛機制とは](defense-mechanisms.html)・[不安とは](anxiety.html) |
-| 結：このサイトでは、それも扱っている | [このサイトの、どこに何があるか](#ps-matome) | [感情処理とは](emotional-processing.html)・[心理的安全性とは](psychological-safety.html)・[安心とは](anshin.html)・[共感とは](empathy.html)・[止観とは](shikan.html)・[人と関わる力は、どう研究されてきたか](interpersonal-abilities.html)・[Love駆動開発と呼びたいもの β](love-driven-dev.html) |
+| 起：これまで、こう言われてきた | [プロジェクトデザインとは](#ps-intro)・[プロジェクトとは](#ps-project)・[プロジェクトマネジメントとは](#ps-pm)・[計画とは](#ps-plan)・[デザインとは](#ps-design) | [プロジェクトデザインとは](what-is-project-design.html)・[プロジェクトとは](project.html)・[プロジェクトマネジメントとは](project-management.html)・[計画とは](plan.html)・[デザインとは](design.html)・[構想とは](kousou.html) |
+| 承：教科書は、充実している | [教科書は、充実している](#教科書は充実している) | [プロジェクトの語は、どこで取り違えられるか](project-word-misreadings.html)・[意思決定とは](decision-making.html)・[思考とは](thinking.html)・[経営学と金融を見るページ](shelf-org.html) |
+| 転：一方で、コミュニケーションという、よく分からない概念がある | [一方で、コミュニケーションという、よく分からない概念がある](#コミュニケーションという分からない概念)・[教科書どおりに「進め方から見直そう」と言うと](#教科書どおりに進め方から見直そうと言うと) | [自我の発達段階とは](developmental-stages.html)・[心理的防衛機制とは](defense-mechanisms.html)・[不安とは](anxiety.html)・[知識の境目とは](knowledge-boundaries.html)・[境界物とは](boundary-objects.html) |
+| 結：このサイトでは、それも扱っている | [このサイトの、どこに何があるか](#ps-matome) | [何が失われないかを先に伝える](loss-first.html)・[感情処理とは](emotional-processing.html)・[心理的安全性とは](psychological-safety.html)・[安心とは](anshin.html)・[共感とは](empathy.html)・[止観とは](shikan.html)・[人と関わる力は、どう研究されてきたか](interpersonal-abilities.html)・[Love駆動開発と呼びたいもの β](love-driven-dev.html) |
 
 </div>
 
@@ -145,7 +145,7 @@
 
 **このページで扱う範囲**<br>ここでいう感情処理は、人を情報処理の装置のように見立て、感情を処理する系として見たものです。感情を受け取り（入力）、それに気づき、自分の感情と人の感情を分け、受け入れ（処理）、外へ出す（出力）までを、一つの流れとして扱います。この流れの見方は pjdhiro のものです。処理しきれないものは、投影や行動化のような形で漏れる、とも見ています。話しても通じない所は、この処理系の中にある、というのが pjdhiro の見方です。感情処理の流れと六つの要素は、「[感情処理とは](emotional-processing.html)」にあります。この概論では、前の章までで情報処理を、この章から感情処理を扱います。
 
-感情処理を見る手がかりは、心理学の視点、なかでも発達の研究です。発達の研究者クック＝グロイターが書いていることを先に並べ、それをもとにした、このページの推測をあとに並べます。
+感情処理を見る手がかりは、心理学の視点、なかでも発達の研究です。発達の研究者クック＝グロイターが書いていることは「[自我の発達段階とは](developmental-stages.html)」に、それをもとにした推測は「[心の状態で言葉はどう誤解されるのか](mind-state-words.html)」にあり、次の節から案内します。
 
 </details>
 

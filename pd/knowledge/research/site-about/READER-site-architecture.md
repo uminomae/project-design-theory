@@ -2,21 +2,21 @@
 
 <div class="reader-lead glow-card" id="sarc-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、このサイトのページを四つの見方で描いたページと、それをたとえで読み替えるページ・まとめのページを、Claude が並べて、どこから読むかを案内しています。</p>
-<p>骨格：ページをコードの部品にたとえる見方から始め、C4・UML・DITA の見方を経て、魔導書とゲームワールドモデルで読み替えるページと、複眼で読むまとめのページへ案内します。</p>
+<p>骨格：ページをコードの部品にたとえる見方から始め、C4・UML・DITA の見方を経て、魔導書とゲームワールドモデルで読み替えるページと、四つの描き方を並べるまとめのページへ案内します。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">このページ</span>このサイトのページは、どんな部品で、どう組み合わさっているか。それを四つの見方で描いたページへの目次です。見方ごとに、何の見方かを一文で置き、このサイトに当てはめた詳しいページと、見方そのものを説明するページへ案内します。図と数は、当てはめのページにあります。</p>
 
-<p class="reader-lead"><span class="reader-lead__label">読み方</span>どの見方も、ソフトウェアの設計の描き方を借りて、このサイトを別のシステムとして読みます。このページは、四つの見方と、<a href="site-multiview.html">このサイトを複眼で読む</a>の三つの側を並べて、このサイトを<a href="three-axes.html">三つの軸で照らす</a>（互いに遠い三つの見方から照らし、三つが引き合う所として指すこと）ページです。どの見方で読んでも、このサイトの一面です。</p>
+<p class="reader-lead"><span class="reader-lead__label">読み方</span>どの見方も、ソフトウェアの設計の描き方を借りて、このサイトを別のシステムとして読みます。このページは、四つの見方と、<a href="site-multiview.html">このサイトを、四つの設計の描き方で読む</a>の三つの側を並べて、このサイトを<a href="three-axes.html">三つの軸で照らす</a>（互いに遠い三つの見方から照らし、三つが引き合う所として指すこと）ページです。どの見方で読んでも、このサイトの一面です。</p>
 
 
 <p class="reader-lead"><span class="reader-lead__label">おまけ</span>「<a href="site-grimoire.html">このサイトを魔導書で読む</a>」で、pjdhiro のたとえ（「現実世界」という異世界の、冒険者のジョブ「プロジェクトデザイナー」の魔導書）を使い、四つの見方の図を読み替えます。「<a href="site-game-world.html">このサイトをゲームワールドモデルで読む</a>」で、pjdhiro の言葉「ゲームワールドモデル」（この世界の設定資料）を使い、ナレッジタイプの図を読み替えます。</p>
 
-<p class="reader-lead"><span class="reader-lead__label">まとめ</span>「<a href="site-multiview.html">このサイトを複眼で読む</a>」で、四つの見方とたとえを並べると分かることを、まとめます。</p>
+<p class="reader-lead"><span class="reader-lead__label">まとめ</span>「<a href="site-multiview.html">このサイトを、四つの設計の描き方で読む</a>」で、四つの見方とたとえを並べると分かることを、まとめます。</p>
 
-<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>一つに丸めない：「<a href="site-multiview.html">このサイトを複眼で読む</a>」の三つの側（作る側・使う側・住む側）と、段階ごとの持ち帰りは、偏りの違う別々の見方として置いています。<a href="three-axes.html">三つの軸で照らす</a>（互いに遠い三つの見方から照らし、三つが引き合う所として指すこと）ための並べ方です。どれか一つに寄せて、設計の文書、PM の道具集、ゲームのたとえ、とだけ読まないでください。一つの平均に押し込まず、あいだの緊張を保ったまま、推論に使ってください。</li></ul></details>
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>一つに丸めない：「<a href="site-multiview.html">このサイトを、四つの設計の描き方で読む</a>」の三つの側（作る側・使う側・住む側）と、段階ごとの持ち帰りは、偏りの違う別々の見方として置いています。<a href="three-axes.html">三つの軸で照らす</a>（互いに遠い三つの見方から照らし、三つが引き合う所として指すこと）ための並べ方です。どれか一つに寄せて、設計の文書、PM の道具集、ゲームのたとえ、とだけ読まないでください。一つの平均に押し込まず、あいだの緊張を保ったまま、推論に使ってください。</li></ul></details>
 
 ## ナレッジタイプ：ページをコードの部品にたとえる
 
@@ -62,8 +62,8 @@ pjdhiro のたとえ（「現実世界」という異世界の、冒険者のジ
 
 pjdhiro の言葉「ゲームワールドモデル」（この世界の設定資料）で、ナレッジタイプの図を読み替えたページは「[このサイトをゲームワールドモデルで読む](site-game-world.html)」です。
 
-## まとめ：複眼で読むと分かること
+## まとめ：四つの描き方を並べると分かること
 
 <!--OPEN-->
 
-四つの見方とたとえを並べると分かることは、「[このサイトを複眼で読む](site-multiview.html)」にまとめています。
+四つの見方とたとえを並べると分かることは、「[このサイトを、四つの設計の描き方で読む](site-multiview.html)」にまとめています。

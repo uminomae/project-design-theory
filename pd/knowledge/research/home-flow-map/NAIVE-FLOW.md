@@ -32,7 +32,7 @@ HOME の「pjdhiro の素朴体験」に置く図の正本です。骨格は、�
 | 人生という<br>プロジェクトの駆動源は？↗ | What drives<br>the project called life?↗ | reader/life-drivers.html#overview | 650 | 42 |  | 10 |  |  | middle |  |  | 問い | 人生というプロジェクトの駆動源は？ |
 | 場が渦を巻くように<br>生まれてくる↗ | Born as the field swirls<br>into a vortex↗ | reader/falling.html#なぜfalling-という語が切り出されたのか | 650 | 112 |  | 9 |  |  | middle |  |  | 体験 | …私が作ろうとしているようで、場が渦を巻くように生まれてくる。私なのか環境なのかがわからないほど駆動源を複数感じる。因果なのか。相関なのか。 |
 | そもそも、<br>私たちは成長を<br>意図的に<br>できてきたの<br>でしょうか？↗ | Have we ever<br>grown on<br>purpose?↗ | reader/ldd-development.html#ldd-grow-age | 723 | 50 |  | 9 | 8 |  |  |  |  | 見方 | そもそも、私たちは成長を意図的にできてきたのでしょうか？生まれた時からずっと。成人しても、子育てに学び、顧客のクレームに学び、ずっと、意図せず成長し、そして望まないのに老化していく。 |
-| 私が気づいて<br>いない私と<br>私の周りの環境<br>によって開発<br>されていく…↗ | Developed by<br>a me I don't<br>notice, and my<br>surroundings…↗ | reader/love-driven-dev.html#開発には意図しないまま育つものも入る | 723 | 112 |  | 9 | 8 |  |  |  |  | 見方 | 私が気づいていない私と私の周りの環境によって開発されていく　という現象なんです。主体は私ですが。 |
+| 私が気づいて<br>いない私と<br>私の周りの環境<br>によって開発<br>されていく…↗ | Developed by<br>a me I don't<br>notice, and my<br>surroundings…↗ | reader/ldd-development.html#love駆動開発では開発されていく側にも立つ | 723 | 112 |  | 9 | 8 |  |  |  |  | 見方 | 私が気づいていない私と私の周りの環境によって開発されていく　という現象なんです。主体は私ですが。 |
 
 ### 自分
 
