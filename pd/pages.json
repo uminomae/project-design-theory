@@ -7114,7 +7114,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/site-multiview.html",
    "path": "pd/reader/site-multiview.html",
-   "title": "このサイトを複眼で読む | Project Design",
+   "title": "このサイトを、四つの設計の描き方で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "docs",
@@ -7134,7 +7134,7 @@
     "https://uminomae.github.io/project-design-theory/reader/three-axes.html"
    ],
    "adapts": {
-    "hub": "このサイトを複眼で読む",
+    "hub": "このサイトを、四つの設計の描き方で読む",
     "members": [
      "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type.html",
      "https://uminomae.github.io/project-design-theory/reader/site-c4.html",
