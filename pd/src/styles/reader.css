@@ -532,6 +532,11 @@ svg.fig-pair-main { flex: 2 1 20rem; max-width: 26rem; }
 
 .mw-slider-label { white-space: nowrap; }
 
+/* スマートフォンの幅で、名が長くてつまみと並びきらないときは、つまみを名の下の行へ送る（2026-12-23・引き算とは） */
+@media (max-width: 600px) {
+    .mw-slider { flex-wrap: wrap; }
+}
+
 .mw-status {
     font-family: var(--sans);
     font-size: 0.85rem;
