@@ -108,7 +108,7 @@ def collect():
             if "<!--UML:operations " in md:
                 o = uml_practice_marks.parse(md)
                 rec["form"].append("operations")
-                rec["operations"] = {"owner": o["class"], "performer": o["who"] or None, "selfClass": o["own"], "unordered": o["free"],
+                rec["operations"] = {"owner": o["class"], "performer": o["who"] or None, "selfClass": o["own"], "unordered": o["free"], "assoc": o["whole"],
                                      "targets": [{"op": n, "to": a.split(" / ") if " / " in a else a, "same": b or None} for n, (a, b) in o["on"].items()],
                                      "flow": {"cycle": o["flow"], "steps": [{"op": n, "out": a, "aside": b or None, "how": c or None}
                                                                             for n, (a, b, c) in o["out"].items()]} if o["flow"] else None, "titles": o["titles"],
@@ -166,6 +166,8 @@ def collect():
                               "resolved": False, "siteInterface": True})
         o = r.get("operations")
         if o:
+            for q in o["assoc"]:  # 操作でない章が指すページ（試し 13 の続き）
+                edges.append({"kind": "op-assoc", "from": o["owner"], "to": q, "label": "", "page": r["slug"], "resolved": q in by_slug, "toPage": True})
             for op in o["ops"]:
                 for q in op["use"]:
                     edges.append({"kind": "use", "from": f'{o["owner"]}.{op["name"]}()', "to": q, "label": "", "page": r["slug"],

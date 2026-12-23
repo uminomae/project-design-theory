@@ -25,6 +25,8 @@
 - 四つ目の欄「順なし」（試し 10・2026-12-23）：章を操作として読む形で、章の並びが行う順でないページに書く。番号を付けない。
 - 行う人が二人（試し 12・2026-12-23）：行う人の欄に「、」で区切って書く。箱の上に人の形を並べ、それぞれから箱へ線を引く。
 - 向ける先がいくつもある操作（試し 13・2026-12-23）：<!--UML:on 先 / 先 / 先--> と「 / 」で区切る。右の箱を縦に並べ、一つずつへ線を引く。
+- 五つ目の欄「本文のリンク」（試し 13 の続き・2026-12-23）：章を操作として読む形で、章の案内だけでなく、本文の中のリンクも関連として読む。
+  操作でない章のリンクは、クラスの名の行から結ぶ（操作がすでに結んでいるページは除く）。
 - 小見出しの操作（試し 11・2026-12-23）：章を操作として読む形で、on を小見出し（###）の中に置くと、その小見出しが操作になる。
   章の見出しが操作の名でなく、中の小見出しが一つずつ操作を書いている章に使う。同じ章で、章と小見出しの両方には置けない。
 - 表の列と線の種類の対応は、ここで一度だけ決める（COLUMNS）。ページごとには書かない。
@@ -74,7 +76,9 @@ def parse(md):
         found.append((mm.start(), mm.group(3) == "#", mm.group(2), mm.group(1)))
     for mm in re.finditer(r'<a href="(?:\.\./(?:[a-z0-9-]+/)+)?([a-z0-9-]+)\.html(#?)[^"]*"[^>]*>([^<]+)</a>', md):
         found.append((mm.start(), mm.group(2) == "#", mm.group(1), mm.group(3)))
-    owner, who, own, free = ([x.strip() for x in m[0].split("|")] + ["", "", ""])[:4]
+    owner, who, own, free, wide = ([x.strip() for x in m[0].split("|")] + ["", "", "", ""])[:5]
+    if wide not in ("", "本文のリンク"):
+        raise ValueError(f"operations の印の五つ目の欄が「{wide}」（書けるのは「本文のリンク」だけ）")
     if free not in ("", "順なし"):
         raise ValueError(f"operations の印の四つ目の欄が「{free}」（書けるのは「順なし」だけ）")
     if own not in ("", "このページ"):
@@ -92,6 +96,7 @@ def parse(md):
                 if tt:
                     titles[p] = tt.group(1).strip()
     ops, on = [], {}
+    whole = set()
     secs = []
     for sec in re.split(r"\n## ", md)[1:]:
         subs = re.split(r"\n### ", sec)
@@ -115,13 +120,15 @@ def parse(md):
             if o and not by_head:
                 raise ValueError(f"章「{head}」に on の印があるのに、操作になる表が無い")
             if not o:
+                if wide:
+                    whole |= set(LINK.findall(sec)) | set(HREF.findall(sec))
                 continue
         if len(o) > 1:
             raise ValueError(f"章「{head}」に on の印が {len(o)} 個（章に一つ）")
         if not lines:
             name = ("" if free else f"{len(ops) + 1}. ") + re.sub(r"^pjdhiro は、", "", head.split(" — ")[0].strip())
             guide = CARD.findall(sec) + SEE.findall(sec)
-            ops.append((name, 0, {"use": set(), "assoc": {p for p, _ in guide}}))
+            ops.append((name, 0, {"use": set(), "assoc": {p for p, _ in guide} | (set(LINK.findall(sec)) | set(HREF.findall(sec)) if wide else set())}))
             titles.update((p, re.split(r" — |：", t)[0].strip()) for p, t in guide)
             a, _, b = (x.strip() for x in o[0].partition("|"))
             on[name] = (a, b)
@@ -150,12 +157,15 @@ def parse(md):
     by_head = by_head and bool(on)
     if free and not by_head:
         raise ValueError("「順なし」は、章を操作として読む形だけに書く")
+    if wide and not by_head:
+        raise ValueError("「本文のリンク」は、章を操作として読む形だけに書く")
+    whole -= {p for _, _, ln in ops for p in ln["assoc"]}
     if len(actors(who)) > 2:
         raise ValueError(f"行う人が {len(actors(who))} 人（二人まで）")
     if len(actors(who)) > 1 and any(b for _, b in on.values()):
         raise ValueError("行う人が二人のページでは、on の二つ目の欄（見る人と同じ）を書けない")
     flow, outs = flow_marks(md, ops)
-    return {"class": owner, "own": bool(own), "by_head": by_head, "free": bool(free), "ops": ops, "titles": titles, "who": who, "on": on, "flow": flow, "out": outs}
+    return {"class": owner, "own": bool(own), "by_head": by_head, "free": bool(free), "wide": bool(wide), "whole": sorted(whole), "ops": ops, "titles": titles, "who": who, "on": on, "flow": flow, "out": outs}
 
 
 def actors(who):
@@ -340,6 +350,7 @@ def draw(m):
         pages = {p for _, _, ln in m["ops"] for p in ln[kind]}
         return sorted(pages, key=lambda p: (-sum(p in ln[kind] for _, _, ln in m["ops"]), p))
     up, ap = order("use"), order("assoc")
+    ap += m["whole"]  # 操作でない章が指すページ（クラスの名の行から結ぶ）
     W, top, ph, gap, rh = 1500, 80, 34, 6, 44
     if m["who"]:
         top = 190  # 行う人を、箱の上に置く分
@@ -349,7 +360,7 @@ def draw(m):
     if plain:
         cx, cw = 530, 440
         idx = {p: [i for i, (_, _, ln) in enumerate(m["ops"]) if p in ln["assoc"]] for p in ap}
-        ap.sort(key=lambda p: (sum(idx[p]) / len(idx[p]), p))  # 線が交わりにくいように、操作の順に並べる
+        ap.sort(key=lambda p: (sum(idx[p]) / len(idx[p]) if idx[p] else -1, p))  # 線が交わりにくいように、操作の順に並べる
     # 操作の行：名と「()」が箱に収まらなければ、二行に折る。終わりの行の後ろに「問い k」を置くので、
     # 一行目も終わりの行も、その分を空けて折る。行の高さは行の数で決める（2026-12-22。前は一行のまま箱を越えた）
     room, tag = cw - 32, 0 if plain else 15 * 4.4
@@ -378,7 +389,7 @@ def draw(m):
     cy = top + max(0, (H - top - 40 - bh) / 2)
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="{FONT}" role="img">', '<rect width="100%" height="100%" fill="#ffffff"/>',
          "" if plain and not ap else  # 章が案内するページが無ければ、左の見出しも書かない（試し 12）
-         f'<text x="180" y="{top - 40}" font-size="17" text-anchor="middle" fill="#64748b">関連（{"各章が案内する" if plain else "考え方を書いた"}ページ）{len(ap)} 枚</text>',
+         f'<text x="180" y="{top - 40}" font-size="17" text-anchor="middle" fill="#64748b">関連（{"本文が指す" if m["wide"] else "各章が案内する" if plain else "考え方を書いた"}ページ）{len(ap)} 枚</text>',
          f'<text x="1320" y="{top - 40}" font-size="17" text-anchor="middle" fill="#64748b">«use»（やり方を書いたページ）{len(up)} 枚</text>' if not m["on"] or under else
          f'<text x="1180" y="{top - 40}" font-size="17" text-anchor="middle" fill="#64748b">誰に・何に向けるか</text>']
 
@@ -419,6 +430,8 @@ def draw(m):
             x1, y1, x2, y2 = cx + cw, oy[n], 1170, rp[p]
             o.append(f'<path d="M{x1},{y1} C{x1 + 140},{y1} {x2 - 140},{y2} {x2 - 10},{y2}" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/>'
                      f'<path d="M{x2 - 14},{y2 - 5} L{x2},{y2} L{x2 - 14},{y2 + 5}" fill="none" stroke="#475569" stroke-width="1.3"/>')
+    for p in m["whole"]:
+        o.append(f'<path d="M{cx},{cy + 28} C{cx - 100},{cy + 28} 430,{lp[p]} 330,{lp[p]}" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>')
     o.append(f'<rect x="{cx}" y="{cy}" width="{cw}" height="{bh}" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>')
     o.append(f'<text x="{cx + cw / 2}" y="{cy + 36}" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">{e(m["class"])}</text>'
              f'<line x1="{cx}" y1="{cy + 52}" x2="{cx + cw}" y2="{cy + 52}" stroke="#334155" stroke-width="2"/>')
