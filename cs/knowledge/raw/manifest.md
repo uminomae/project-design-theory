@@ -1,6 +1,6 @@
 # knowledge/raw manifest
 
-**更新日**: 2026-11-10
+**更新日**: 2026-12-23
 **起点**: cs#205, cs#207, cs#214, cs#215, cs#220
 
 原典は source 単位で追跡する。**完了条件は D01-D30 の全領域で source 行が実データに置き換わること**。
@@ -11,17 +11,17 @@
 
 ## 集計
 
-2026-11-10（#111）に、下の表の行から数え直した。それまでの集計は 2026-04-12 のままで、行の数と合っていなかった。
+2026-12-23（#233）に、下の表の行から数え直した。その前に数えたのは 2026-11-10（#111）。
 
-- 台帳の行: 864本（30 分野。類似論文 `[similar-papers]` 143本を含む。類似論文を除くと 721本で、どの分野も 13本以上）
-- `raw-confirmed`（原典の本文の写しを手元に保存した）: 331本
-- `url-verified`（OA の URL で本文を開けることを確かめた）: 229本
-- **原典の本文に届いたもの**: 560本（raw-confirmed 331 + url-verified 229）
-- `citation-only`（書誌だけ）: 187本
-- `blocked-access`（取得を試して、取れなかった）: 117本
+- 台帳の行: 879本（30 分野。類似論文 `[similar-papers]` 143本を含む。類似論文を除くと 736本で、どの分野も 15本以上）
+- `raw-confirmed`（原典の本文の写しを手元に保存した）: 335本
+- `url-verified`（OA の URL で本文を開けることを確かめた）: 244本
+- **原典の本文に届いたもの**: 579本（raw-confirmed 335 + url-verified 244）
+- `citation-only`（書誌だけ）: 184本
+- `blocked-access`（取得を試して、取れなかった）: 116本
   - うち `[no-oa]`（書籍・規格書ほか、OA の版が無い）: 53本
-  - うち `[phase-1-exhausted]`（論文。有料の壁で取れなかった）: 21本
-- 手元の PDF の列（`local_file`）が埋まっている行: 357本。指すファイルが手元にあるのは 356本（残る 1 本は D16-S03 トインビー第 1 巻で、「ローカル保持」と書いてファイル名が無い）
+  - うち `[phase-1-exhausted]`（論文。有料の壁で取れなかった）: 20本
+- 手元の PDF の列（`local_file`）が埋まっている行: 362本。指すファイルが手元にあるのは 361本（残る 1 本は D16-S03 トインビー第 1 巻で、「ローカル保持」と書いてファイル名が無い）
 
 状態の列は、照合の記録（`evidence/evidence-Dxx-*.md`）が本文照合済に上げたら、同じく上げる（`docs/rules/sources.md` §8-2。pjdhiro 2026-11-10「やって。」「論拠にするものは読めたものだけ」）。記録との食い違いは `node scripts/check-cs-ledger.mjs` が知らせる。
 
@@ -96,7 +96,7 @@
 | D10-S22 | D10 | `citation-only` | Victora, G.D. & Nussenzweig, M.C. (2012). Germinal centers. *Annu Rev Immunol* 30, 429-457. | — | `evidence/evidence-D10-clinical-medicine.md` | DOI: 10.1146/annurev-immunol-020711-075032。要旨照合済（#73） |
 | D10-S23 | D10 | `url-verified` | Mesin, L., Ersching, J. & Victora, G.D. (2016). Germinal center B cell dynamics. *Immunity* 45(3), 471-482. | — | `evidence/evidence-D10-clinical-medicine.md` | DOI: 10.1016/j.immuni.2016.09.001。PMC5123673。#73 で本文を読んだ |
 | D10-S24 | D10 | `citation-only` | Tonegawa, S. (1983). Somatic generation of antibody diversity. *Nature* 302, 575-581. | — | `evidence/evidence-D10-clinical-medicine.md` | DOI: 10.1038/302575a0。要旨照合済（#73） |
-| D14-S01 | D14 | `raw-confirmed` | Varela, F.J., Thompson, E. & Rosch, E. (1991). The Embodied Mind. | `knowledge/raw/D14_varela_1991_embodied-mind.pdf` | `evidence/evidence-D14-psychology.md` | Monoskop 公開 PDF（利用者が上げる置き場。上げた人と権利は未確認。evidence では未照合。#73 2026-11-09）。D14 pilot raw-confirmed #233（2026-12-23）写しの頁は https://monoskop.org/File:Varela_Thompson_Rosch_The_Embodied_Mind_Cognitive_Science_and_Human_Experience_1991.pdf 。上げた人と権利は確かめられず、evidence では未照合のまま |
+| D14-S01 | D14 | `raw-confirmed` | Varela, F.J., Thompson, E. & Rosch, E. (1991). The Embodied Mind. | `knowledge/raw/D14_varela_1991_embodied-mind.pdf` | `evidence/evidence-D14-psychology.md` | Monoskop 公開 PDF（利用者が上げる置き場。上げた人と権利は未確認。evidence では未照合。#73 2026-11-09）。D14 pilot raw-confirmed #233（2026-12-23）写しの頁は https://monoskop.org/File:Varela_Thompson_Rosch_The_Embodied_Mind_Cognitive_Science_and_Human_Experience_1991.pdf 。上げた利用者の名は頁に出るが、その人が誰か、権利があるかは確かめられず、evidence では未照合のまま。版は 1993 年のペーパーバック（© 1991） |
 | D14-S02 | D14 | `url-verified` | Clark, A. & Chalmers, D. (1998). The Extended Mind. *Analysis* 58(1), 7-19. | — | `evidence/evidence-D14-psychology.md` | DOI: 10.1093/analys/58.1.7。OA: https://www.alice.id.tue.nl/references/clark-chalmers-1998.pdf |
 | D14-S03 | D14 | `url-verified` | Dewey, J. (1910). *How We Think*. D.C. Heath. | — | `evidence/evidence-D14-psychology.md` | [similar-papers] new. Stage 2-4: 反省的思考5段階モデル。OA: https://archive.org/download/howwethink03dewegoog/howwethink03dewegoog.pdf |
 | D14-S04 | D14 | `url-verified` | James, W. (1890). *The Principles of Psychology*. Henry Holt. | — | `evidence/evidence-D14-psychology.md` | [similar-papers] new. Stage 1-3: 意識の流れの原典。OA: https://archive.org/download/principlesofpsyc010394mbp/principlesofpsyc010394mbp.pdf |
@@ -106,7 +106,7 @@
 | D14-S08 | D14 | `url-verified` | Maslow, A.H. (1943). A Theory of Human Motivation. *Psychological Review* 50(4), 370-396. | — | `evidence/evidence-D14-psychology.md` | Stage 1-5: 生理的欲求→安全→所属→承認→自己実現。欲求階層5段階モデルそのもの。OA: https://psychclassics.yorku.ca/Maslow/motivation.htm (York Classics in the History of Psychology) |
 | D14-S09 | D14 | `url-verified` | Bargh, J.A. & Chartrand, T.L. (1999). The Unbearable Automaticity of Being. *American Psychologist* 54(7), 462-479. | — | `evidence/evidence-D14-psychology.md` | Stage 1-4: 自動処理の基底→環境刺激による知覚-行動連結→意識/無意識の境界→自動化された自己制御の自律系。OA: https://acmelab.yale.edu/sites/default/files/1999_the_unbearable_automaticity_of_being.pdf |
 | D14-S10 | D14 | `url-verified` | Ericsson, K.A., Krampe, R.T. & Tesch-Römer, C. (1993). The Role of Deliberate Practice in the Acquisition of Expert Performance. *Psychological Review* 100(3), 363-406. | — | `evidence/evidence-D14-psychology.md` | Stage 1-5: 初期技能→反復練習のゆらぎ→フィードバックによる境界調整→専門スキルの自律化→多次元エキスパート表現の統合。OA: https://gwern.net/doc/psychology/writing/1993-ericsson.pdf |
-| D14-S11 | D14 | `raw-confirmed` | Knoblich, G., Ohlsson, S., Haider, H. & Rhenius, D. (1999). Constraint relaxation and chunk decomposition in insight problem solving. *JEP: LMC* 25(6), 1534-1555. | — | `evidence/evidence-D14-psychology.md` | DOI: 10.1037/0278-7393.25.6.1534。OA: https://www.kognition.uni-koeln.de/literature/Knoblich_etal_1999.pdf 。#73 で本文を読んだ（2026-11-08）。PDF は手元に置いていない |
+| D14-S11 | D14 | `url-verified` | Knoblich, G., Ohlsson, S., Haider, H. & Rhenius, D. (1999). Constraint relaxation and chunk decomposition in insight problem solving. *JEP: LMC* 25(6), 1534-1555. | — | `evidence/evidence-D14-psychology.md` | DOI: 10.1037/0278-7393.25.6.1534。OA: https://www.kognition.uni-koeln.de/literature/Knoblich_etal_1999.pdf 。#73 で本文を読んだ（2026-11-08）。PDF は手元に置いていない |
 | D14-S12 | D14 | `url-verified` | Festinger, L. & Carlsmith, J.M. (1959). Cognitive consequences of forced compliance. *J Abnorm Soc Psychol* 58(2), 203-210. | — | `evidence/evidence-D14-psychology.md` | DOI: 10.1037/h0041593。OA: http://psychclassics.yorku.ca/Festinger/ （York の打ち直し。誌面の頁の標記つき）。#73 で本文を読んだ |
 | D14-S13 | D14 | `url-verified` | Desimone, R. & Duncan, J. (1995). Neural mechanisms of selective visual attention. *Annu Rev Neurosci* 18, 193-222. | — | `evidence/evidence-D14-psychology.md` | DOI: 10.1146/annurev.ne.18.030195.001205。OA: https://pages.ucsd.edu/~msereno/201/readings/04.09-VisAttnRev.pdf （授業の読み物の写し）。#73 で本文を読んだ |
 | D14-S14 | D14 | `url-verified` | Diamond, A. (2013). Executive functions. *Annu Rev Psychol* 64, 135-168. | — | `evidence/evidence-D14-psychology.md` | DOI: 10.1146/annurev-psych-113011-143750。PMC4084861（著者稿）。#73 で本文を読んだ |
@@ -118,7 +118,7 @@
 | D14-S20 | D14 | `citation-only` | Rogers, C.R. (1958). A process conception of psychotherapy. *Am Psychol* 13(4), 142-149. | — | `evidence/evidence-D14-psychology.md` | DOI: 10.1037/h0042129。有料。*On Becoming a Person*（1961）の章は Internet Archive の貸し出しだけ。未照合。#171 2026-11-17 |
 | D14-S21 | D14 | `raw-confirmed` | Hattori, M., Sloman, S.A. & Orita, R. (2013). Effects of subliminal hints on insight problem solving. *Psychon Bull Rev* 20(4), 790-797. | `knowledge/raw/D14_Hattori_2013_subliminal_hints.pdf` | `evidence/evidence-D14-psychology.md` | DOI: 10.3758/s13423-013-0389-0。#233（2026-12-23）。出版社の版の PDF（https://link.springer.com/content/pdf/10.3758%2Fs13423-013-0389-0.pdf ）を無料で開いて全文を読んだ。本文照合済 |
 | D14-S22 | D14 | `url-verified` | Lewin, K. (1947). Frontiers in group dynamics: Concept, method and reality in social science; social equilibria and social change. *Human Relations* 1(1), 5-41. | — | `evidence/evidence-D14-psychology.md` | DOI: 10.1177/001872674700100103。#233（2026-12-23）。出版社の頁からは有料。SAGE の版の PDF が、カリフォルニア大学サンディエゴ校の研究室のメーリングリストに添付されて残っている：https://lchc.ucsd.edu/MCA/Mail/xmcamail.2013_07.dir/pdfeF83xvxgaM.pdf （大学が公式に載せた頁ではない。権利は未確認）。本文照合済 |
-| D14-S23 | D14 | `url-verified` | Lewin, K. (1947). Frontiers in group dynamics: II. Channels of group life; social planning and action research. *Human Relations* 1(2), 143-153. | — | `evidence/evidence-D14-psychology.md` | DOI: 10.1177/001872674700100201。#233（2026-12-23）。SAGE の版の PDF の Wayback の記録（写しの日 2021-06-25）：https://web.archive.org/web/20210625205401/https://journals.sagepub.com/doi/pdf/10.1177/001872674700100201 。本文照合済 |
+| D14-S23 | D14 | `url-verified` | Lewin, K. (1947). Frontiers in group dynamics: II. Channels of group life; social planning and action research. *Human Relations* 1(2), 143-153. | — | `evidence/evidence-D14-psychology.md` | 没後に、書きかけの原稿を編者がまとめたもの。DOI: 10.1177/001872674700100201。#233（2026-12-23）。SAGE の版の PDF の Wayback の記録（写しの日 2021-06-25）：https://web.archive.org/web/20210625205401/https://journals.sagepub.com/doi/pdf/10.1177/001872674700100201 。本文照合済 |
 | D18-S01 | D18 | `raw-confirmed` | Durkheim, É. (1893). De la division du travail social. | `knowledge/raw/D18_durkheim_1893_division-labor.pdf` | `evidence/evidence-D18-sociology.md` | Open Library / IA 実 PDF を取得。D18 pilot raw-confirmed。2026-11-08（#73）：手元の PDF は 1922 年の第 4 版（Félix Alcan、472 頁）。書誌の 1893 は初版の年 |
 | D18-S02 | D18 | `blocked-access` | The Social Construction of Reality | — | `evidence/evidence-D18-sociology.md` | [no-oa] Open Library では Download Options 表示あり。ただし実 PDF URL は 2026-04-07 時点で item unavailable / 401 |
 | D18-S03 | D18 | `blocked-access` | The Constitution of Society | — | `evidence/evidence-D18-sociology.md` | [no-oa] Open Library / IA item から有効 PDF を取得できず |
