@@ -14,7 +14,7 @@
 
 <details><summary>More — about the table of The shapes that "Let's raise psychological safety" tends to take as measures and rules</summary>
 
-The basis column gives what Cook-Greuter (2013) wrote for each stage about anxiety and fear, defenses, and the relation to rules and rightness. The inference column is not written in the research. Claude arranged it from the basis column.
+The basis column gives what Cook-Greuter (2013) wrote for each stage about anxiety and fear, defenses, and the relation to rules and rightness. The inference column is not written in the research. Claude arranged it from the basis column. She writes that the descriptions of the last two stages (Construct-aware and Unitive) are more tentative than those up to Strategist, because few people score there and the descriptions rest on sentence completion tests (p.74).
 
 The order of the stages is not a ranking of better and worse, and the table is not for judging people.
 

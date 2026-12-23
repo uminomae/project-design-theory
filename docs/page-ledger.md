@@ -92,11 +92,11 @@
 | `debt-shapes.html` | 負債の形を、技術・経営・心・理解に当てる | 1.011 | = | 工事中 | × | - | - | - | - |
 | `debt.html` | 負債とは | 1.049 | = | 工事中 | × | 1.021・12-13（+28） | - | - | 12-09・1.012（+37） |
 | `decision-making.html` | 意思決定とは | 1.049 | = | 工事中 | × | 1.009・12-02（+40） | 1.009→1.020・12-14（+29） | - | - |
-| `defense-mechanisms.html` | 心理的防衛機制とは | 1.055 | = | 工事中 | × | 1.010・12-02（+45） | 1.010→1.028・12-14（+27） | - | - |
+| `defense-mechanisms.html` | 心理的防衛機制とは | 1.056 | 1.055 | 工事中 | × | 1.010・12-02（+46） | 1.010→1.028・12-14（+28） | - | - |
 | `design-flow.html` | プロジェクトデザインのフロー — 自分から、作業を通って環境へ出る流れ | 1.042 | = | 工事中 | × | 1.026・12-14（+16） | - | - | 12-09・1.007（+35） |
 | `design.html` | デザインとは | 1.046 | = | 工事中 | × | 1.019・12-14（+27） | - | - | - |
 | `development.html` | 開発とは | 1.002 | = | 工事中 | × | - | - | - | - |
-| `developmental-stages.html` | 自我の発達段階とは | 1.100 | = | 工事中 | × | 1.033・12-04（+67） | - | - | - |
+| `developmental-stages.html` | 自我の発達段階とは | 1.101 | 1.100 | 工事中 | × | 1.033・12-04（+68） | - | - | - |
 | `dita.html` | DITA とは | 1.024 | = | 工事中 | × | - | - | - | - |
 | `effectuation.html` | エフェクチュエーションとは | 1.030 | = | 工事中 | × | - | - | - | - |
 | `einstein-rosen-bridge.html` | アインシュタイン＝ローゼン橋とは | 1.032 | = | 工事中 | × | 1.002・12-02（+30） | 1.002→1.010・12-14（+22） | - | - |
@@ -139,7 +139,7 @@
 | `intrinsic-motivation.html` | 内発的動機とは | 1.064 | = | 工事中 | × | 1.016・12-04（+48） | 1.016→1.053・12-21（+11） | - | - |
 | `julia-potential-hs.html` | 起業家の進み方と、ジュリア集合の式 | 1.028 | = | 工事中 | × | 1.004・12-02（+24） | 1.004→1.027・12-21（+1） | - | - |
 | `julia-potential.html` | 起業家の漸化式と、ジュリア集合 | 1.211 | = | 工事中 | × | 1.177・12-14（+34） | - | - | - |
-| `julia-set.html` | ジュリア集合とは | 1.009 | = | 工事中 | × | 1.002・12-22（+7） | - | - | - |
+| `julia-set.html` | ジュリア集合とは | 1.010 | 1.009 | 工事中 | × | 1.002・12-22（+8） | - | - | - |
 | `kaken-map.html` | 科研費の審査区分で測った、このサイトの範囲 | 1.025 | = | 工事中 | × | 1.005・12-02（+20） | - | - | - |
 | `knowledge-boundaries.html` | 知識の境目とは | 1.006 | = | 工事中 | × | - | - | - | - |
 | `knowledge-map.html` | 間にある概念 | 1.038 | = | 工事中 | × | 1.022・12-14（+16） | - | - | - |
@@ -182,12 +182,12 @@
 | `peirce-love-abduction.html` | パースの創造的な愛とアブダクションを、Love と呼びたいもので読む | 1.066 | 1.065 | 工事中 | × | 1.023・12-03（+43） | 1.023→1.036・12-14（+30） | - | 11-14・1.003（+63） |
 | `personality.html` | 性格とは | 1.048 | = | 工事中 | × | 1.027・12-14（+21） | - | - | - |
 | `plan.html` | 計画とは | 1.027 | = | 工事中 | × | 1.001・12-10（+26） | - | - | - |
-| `production-apparatus.html` | 生産装置の変化 | 1.039 | = | 工事中 | × | 1.008・12-04（+31） | 1.008→1.019・12-14（+20） | - | - |
+| `production-apparatus.html` | 生産装置の変化 | 1.040 | 1.039 | 工事中 | × | 1.008・12-04（+32） | 1.008→1.019・12-14（+21） | - | - |
 | `project-management.html` | プロジェクトマネジメントとは | 1.028 | = | 工事中 | × | 1.003・12-12（+25） | - | - | - |
 | `project.html` | プロジェクトとは | 1.027 | = | 工事中 | × | 1.005・12-12（+22） | - | - | - |
 | `protected-holes.html` | 恐れの種類とは | 1.050 | = | 工事中 | × | 1.021・12-13（+29） | - | - | - |
-| `psychological-safety-interpersonal.html` | 心理的安全性を、人間関係のスキルの四つの段で読む | 1.003 | = | 工事中 | × | - | - | - | - |
-| `psychological-safety.html` | 心理的安全性とは | 1.077 | = | 随時更新中（ベータ版） | × | 1.028・12-12（+49） | 1.028→1.060・12-21（+17） | - | 11-14 |
+| `psychological-safety-interpersonal.html` | 心理的安全性を、人間関係のスキルの四つの段で読む | 1.004 | 1.003 | 工事中 | × | - | - | - | - |
+| `psychological-safety.html` | 心理的安全性とは | 1.078 | 1.077 | 随時更新中（ベータ版） | × | 1.077・12-23（+1） | 1.028→1.060・12-21（+18） | - | 11-14 |
 | `psychological-well-being.html` | 心理的ウェルビーイングとは | 1.036 | = | 工事中 | × | 1.004・12-03（+32） | - | - | - |
 | `quantum-field-theory.html` | 場の量子論とは | 1.008 | = | 工事中 | × | - | - | - | - |
 | `reasoning.html` | 推論とは | 1.054 | = | 工事中 | × | 1.020・12-02（+34） | 1.020→1.050・12-21（+4） | - | - |
@@ -295,7 +295,7 @@
 | `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | = | Updated over time (beta) | ○ | 12-14 |
 | `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | = | Updated over time (beta) | ○ | 12-16 |
 | `psyche-asis-en.html` | People Side of Current State Analysis: Five Views of the Mind | = | Updated over time (beta) | ○ | 12-22 |
-| `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 |
+| `psychological-safety-en.html` | What Is Psychological Safety | ≠ | Updated over time (beta) | × | 11-14 |
 | `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site | = | Updated over time (beta) | ○ | 12-14 |
 | `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | = | Updated over time (beta) | ○ | 12-16 |
 | `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | = | Updated over time (beta) | ○ | 12-14 |

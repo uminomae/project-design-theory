@@ -2,18 +2,18 @@
 <!--
   ⚠️ このファイルは生成物のテンプレートです（英語版）。生成物 reader/psychological-safety-en.html を直接編集しないでください。
   正本:   knowledge/research/psychological-safety/READER-psychological-safety-en.md（日本語の正本 READER-psychological-safety.md の英訳。日本語版に毎回は追いつかない）
-  英訳し直したら、このテンプレートの「1.077」と「2026-12-23」（全部。最初に訳した 1.000・2026-11-14 はそのまま残す）と、正本の note の版を直す。版は scripts/reader_version.py が日本語版に出す番号（英訳を入れた commit のあとの番号）。
+  英訳し直したら、このテンプレートの「1.079」と「2026-12-23」（全部。最初に訳した 1.000・2026-11-14 はそのまま残す）と、正本の note の版を直す。版は scripts/reader_version.py が日本語版に出す番号（英訳を入れた commit のあとの番号）。
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
-  - index する（日本語版と同じ。pjdhiro 2026-11-14 に noindex を外した）。sitemap.xml・llms.txt に入れてある
+  - noindex（日本語版と同じ。2026-12-10 に、検索の対象を入口のページに絞った）。sitemap.xml・llms.txt に入れてある
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
   ============================================================================
   This is the English version of the page "What Is Psychological Safety" (Japanese original: psychological-safety.html).
-  It was translated by Claude on 2026-11-14 and brought in line with Japanese version 1.077 on 2026-12-23. The Japanese version may be newer.
-  This page explains what psychological safety is from Schein's (1995) definition as one person's feeling and Edmondson's (1999) definition as a belief shared by a team, and then looks at the term from two viewpoints. It sets pjdhiro's view, which sees a state without psychological safety as defense against anxiety (psychological defense mechanisms) and a state of mature defense as what we call high psychological safety, against the maturity levels of defense (Vaillant's four levels, Perry's seven levels) and the defenses of each stage (Cook-Greuter). Part 1 has a table of how "Let's raise psychological safety" tends to sound at each stage of development (the right-hand column is Claude's arrangement), looks at how main fears and defenses differ by stage (Part 1), traces the history of the term (Lewin 1947, Rogers 1954, Schein 1995 and others) and sets shame anxiety, which pjdhiro placed from a first impression, as one anxiety among them beside Schein's learning anxiety (the feeling that admitting errors may cost us our effectiveness, self-esteem and face) (Part 2), sets out the two axes of absence of threat and cues of safety and the difference from trust (Part 3), and looks at why workplace measures miss the mark, one shift in how it is received at a time (Part 4).
+  It was translated by Claude on 2026-11-14 and brought in line with Japanese version 1.079 on 2026-12-23. The Japanese version may be newer.
+  This page explains what psychological safety is from Rogers's (1954) account as a condition for creativity, Schein's (1995) definition as one person's feeling and Edmondson's (1999) definition as a belief shared by a team, and then looks at the term from two viewpoints. It sets pjdhiro's view, which sees a state without psychological safety as defense against anxiety (psychological defense mechanisms) and a state of mature defense as what we call high psychological safety, against the maturity levels of defense (Vaillant's four levels, Perry's seven levels) and the defenses of each stage (Cook-Greuter). Part 1 has a table of how "Let's raise psychological safety" tends to sound at each stage of development (the right-hand column is Claude's arrangement), looks at how main fears and defenses differ by stage, and has a second table of the shapes that measures and rules tend to take, by the stage of the people who promote them (Part 1), traces the history of the term (Lewin 1947, Rogers 1954, Schein 1995 and others) and sets shame anxiety, which pjdhiro placed from a first impression, as one anxiety among them beside Schein's learning anxiety (the feeling that admitting errors may cost us our effectiveness, self-esteem and face) (Part 2), sets out the two axes of absence of threat and cues of safety and the difference from trust (Part 3), and looks at why workplace measures miss the mark, one gap in how it is received at a time, and then at what to do: pjdhiro's view about metacognition, dialogue, building development into an organization's daily workings, and the balance between safety and discipline or accountability (Part 4).
   The research descriptions are Claude's summaries of the sources; quotations are in the sources' original English. Sentences with "can be read as" are Claude's reading. The column on how the call tends to sound is Claude's arrangement, not research.
   pjdhiro's own words are quoted as "pjdhiro's view / pjdhiro's question" and were translated from Japanese by Claude. Stages and maturity are not ranked as better or worse.
   Written by Claude.
@@ -48,15 +48,15 @@
     <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html">
     <link rel="alternate" hreflang="x-default" href="https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="description" content="What psychological safety is, explained from the definitions of Schein (1995) and Edmondson (1999) and the history of the term. Also covers the difference from trust, shifts in how it is received, and views from defense against anxiety and stages of ego development.">
+    <meta name="description" content="What psychological safety is, explained from how Rogers (1954), Schein (1995) and Edmondson (1999) wrote of it and from the history of the term. Also covers the difference from trust, gaps in how it is received, and views from defense against anxiety and stages of ego development.">
     <meta property="og:title" content="What Is Psychological Safety">
-    <meta property="og:description" content="What psychological safety is, explained from the definitions of Schein (1995) and Edmondson (1999) and the history of the term. Also covers the difference from trust, shifts in how it is received, and views from defense against anxiety and stages of ego development.">
+    <meta property="og:description" content="What psychological safety is, explained from how Rogers (1954), Schein (1995) and Edmondson (1999) wrote of it and from the history of the term. Also covers the difference from trust, gaps in how it is received, and views from defense against anxiety and stages of ego development.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="What Is Psychological Safety">
-    <meta name="twitter:description" content="What psychological safety is, explained from the definitions of Schein (1995) and Edmondson (1999) and the history of the term. Also covers the difference from trust, shifts in how it is received, and views from defense against anxiety and stages of ego development.">
+    <meta name="twitter:description" content="What psychological safety is, explained from how Rogers (1954), Schein (1995) and Edmondson (1999) wrote of it and from the history of the term. Also covers the difference from trust, gaps in how it is received, and views from defense against anxiety and stages of ego development.">
     <meta property="og:locale" content="en_US">
     <meta property="og:locale:alternate" content="ja_JP">
     <meta property="article:published_time" content="2026-11-14">
@@ -75,15 +75,15 @@
         {
           "@type": "Article",
           "headline": "What Is Psychological Safety",
-          "description": "What psychological safety is, explained from the definitions of Schein (1995) and Edmondson (1999) and the history of the term. Also covers the difference from trust, shifts in how it is received, and views from defense against anxiety and stages of ego development.",
-          "keywords": "psychological safety, Schein, learning anxiety, shifts in how it is received, defense mechanisms, levels of defense, shame and guilt, ego development, stages of development, polyvagal theory, assurance and trust, Yamagishi, Love-Driven Development",
+          "description": "What psychological safety is, explained from how Rogers (1954), Schein (1995) and Edmondson (1999) wrote of it and from the history of the term. Also covers the difference from trust, gaps in how it is received, and views from defense against anxiety and stages of ego development.",
+          "keywords": "psychological safety, Schein, learning anxiety, gaps in how it is received, defense mechanisms, levels of defense, shame and guilt, ego development, stages of development, polyvagal theory, assurance and trust, Yamagishi, Love-Driven Development",
           "url": "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html",
           "mainEntity": {"@type": "DefinedTerm", "name": "Psychological Safety", "url": "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "en",
-          "version": "1.077 (Japanese version translated)",
+          "version": "1.079 (Japanese version translated)",
           "translationOfWork": {"@type": "Article", "headline": "心理的安全性とは", "inLanguage": "ja", "url": "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html"},
-          "translator": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Translated the Japanese page on 2026-11-14; brought in line with version 1.077 on 2026-12-23"},
+          "translator": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Translated the Japanese page on 2026-11-14; brought in line with version 1.079 on 2026-12-23"},
           "datePublished": "2026-11-14",
           "dateModified": "<!--UPDATED-->",
           "creativeWorkStatus": "Published",
@@ -108,7 +108,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
-        <p>This is the English version of the page "What Is Psychological Safety" (updated over time, beta), translated by Claude and in line with Japanese version 1.077 as of 2026-12-23 (the Japanese version, psychological-safety.html, may be newer). This page explains what psychological safety is from Schein's (1995) definition as one person's feeling and Edmondson's (1999) definition as a belief shared by a team, and then looks at the term from two viewpoints. It sets pjdhiro's view, which sees a state without psychological safety as defense against anxiety (psychological defense mechanisms) and a state of mature defense as what we call high psychological safety, against the maturity levels of defense (Vaillant's four levels, Perry's seven levels) and the defenses of each stage (Cook-Greuter). Part 1 has a table of how "Let's raise psychological safety" tends to sound at each stage of development (the right-hand column is Claude's arrangement), looks at how main fears and defenses differ by stage (Part 1), traces the history of the term (Lewin 1947, Rogers 1954, Schein 1995 and others) and sets shame anxiety, which pjdhiro placed from a first impression, as one anxiety among them beside Schein's learning anxiety (the feeling that admitting errors may cost us our effectiveness, self-esteem and face) (Part 2), sets out the two axes of absence of threat and cues of safety and the difference from trust (Part 3), and looks at why workplace measures miss the mark, one shift in how it is received at a time (Part 4).</p>
+        <p>This is the English version of the page "What Is Psychological Safety" (updated over time, beta), translated by Claude and in line with Japanese version 1.079 as of 2026-12-23 (the Japanese version, psychological-safety.html, may be newer). This page explains what psychological safety is from Rogers's (1954) account as a condition for creativity, Schein's (1995) definition as one person's feeling and Edmondson's (1999) definition as a belief shared by a team, and then looks at the term from two viewpoints. It sets pjdhiro's view, which sees a state without psychological safety as defense against anxiety (psychological defense mechanisms) and a state of mature defense as what we call high psychological safety, against the maturity levels of defense (Vaillant's four levels, Perry's seven levels) and the defenses of each stage (Cook-Greuter). Part 1 has a table of how "Let's raise psychological safety" tends to sound at each stage of development (the right-hand column is Claude's arrangement), looks at how main fears and defenses differ by stage, and has a second table of the shapes that measures and rules tend to take, by the stage of the people who promote them (Part 1), traces the history of the term (Lewin 1947, Rogers 1954, Schein 1995 and others) and sets shame anxiety, which pjdhiro placed from a first impression, as one anxiety among them beside Schein's learning anxiety (the feeling that admitting errors may cost us our effectiveness, self-esteem and face) (Part 2), sets out the two axes of absence of threat and cues of safety and the difference from trust (Part 3), and looks at why workplace measures miss the mark, one gap in how it is received at a time, and then at what to do: pjdhiro's view about metacognition, dialogue, building development into an organization's daily workings, and the balance between safety and discipline or accountability (Part 4).</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -118,17 +118,17 @@
                 <!--LAST-REVIEW--><br>
                 <!--STATUS--><br>
                 <!--SOURCE--><br>
-                Note: <b>English translation of the Japanese version 1.077, by Claude, as of 2026-12-23</b> (first translated on 2026-11-14). The class diagram in the Japanese page is not translated.
+                Note: <b>English translation of the Japanese version 1.079, by Claude, as of 2026-12-23</b> (first translated on 2026-11-14). The class diagram in the Japanese page is not translated.
             </div>
             <header class="reader-hero">
-                <h1>What Is Psychological Safety <span class="ldd-version" title="In line with Japanese version 1.077">ver. 1.077 (ja)</span></h1>
-                <p class="reader-subtitle">Definitions and history, the difference from trust, shifts in how it is received</p>
+                <h1>What Is Psychological Safety <span class="ldd-version" title="In line with Japanese version 1.079">ver. 1.079 (ja)</span></h1>
+                <p class="reader-subtitle">Definitions and history, the difference from trust, gaps in how it is received</p>
             </header>
             <article class="reader-article prose-block">
 <!--BODY-->
             </article>
             <footer class="reader-footer">
-                This English page was first translated on 2026-11-14, and is in line with the Japanese version 1.077 as of 2026-12-23.<br>
+                This English page was first translated on 2026-11-14, and is in line with the Japanese version 1.079 as of 2026-12-23.<br>
                 <a href="../index.html?lang=en">Project Design Theory</a> ・
                 <a href="love-driven-dev-en.html">What I Want to Call Love-Driven Development β</a> ・
                 <a href="https://github.com/uminomae/project-design-theory">GitHub</a>

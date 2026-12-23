@@ -14,7 +14,7 @@
 
 <details><summary>More — about the table of How "Let's raise psychological safety" sounds</summary>
 
-The basis column gives what Cook-Greuter (2013) wrote for each stage about anxiety and fear and about defenses, with her descriptions, for some stages, of the kinds of organization people are drawn to. The inference column is not written in the research. Claude arranged it from the basis column and from the chapter Shifts in how it is received in Part 4 of this page. Only one point, that at the Conformist stage people seek to be accepted and protected by something larger, is something Cook-Greuter wrote (p.34).
+The basis column gives what Cook-Greuter (2013) wrote for each stage about anxiety and fear and about defenses, with her descriptions, for some stages, of the kinds of organization people are drawn to. The inference column is not written in the research. Claude arranged it from the basis column and from the chapter Gaps in how it is received in Part 4 of this page. Only one point, that at the Conformist stage people seek to be accepted and protected by something larger, is something Cook-Greuter wrote (p.34). She writes that the descriptions of the last two stages (Construct-aware and Unitive) are more tentative than those up to Strategist, because few people score there and the descriptions rest on sentence completion tests (p.74).
 
 There are descriptions of the organizations people at each stage are drawn to, but within the range we searched we found no research confirming that organizations function well with those combinations.
 

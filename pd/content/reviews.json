@@ -1706,6 +1706,13 @@
         "commit": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
         "version": "1.000 / 1.013 (ja)",
         "model": "ChatGPT (GPT-6.2 Astra)"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-23",
+        "commit": "79c115bcb21082e48f9cba21be3da4d8f6239313",
+        "version": "1.077 (ja)",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "psychological-safety.html": [
@@ -1731,6 +1738,13 @@
         "model": "ChatGPT（GPT-6.2 Sol）",
         "base": "43ad83d8ea0eb3c371c361b7c9a29fb2802d677a",
         "base_version": "1.028"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-23",
+        "commit": "79c115bcb21082e48f9cba21be3da4d8f6239313",
+        "version": "1.077",
+        "model": "ChatGPT（GPT-6.2 Sol）"
       }
     ],
     "psychological-well-being.html": [
