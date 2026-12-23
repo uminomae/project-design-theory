@@ -2516,6 +2516,10 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     # front matter を剥がす
     m = re.match(r"^---\n.*?\n---\n", md, re.S)
     body_md = md[m.end():] if m else md
+    # 公開の HTML のソースに出すコメントは、ひな形に書いたもの（生成物の案内・LLM READER ORIENTATION・メニューの注など）だけ（2026-12-23）。
+    # 正本 md の題のすぐ下のコメント（工事中・組み立てる先・種類・移した経緯など）は作業の記録なので、出さない。
+    # ページ全体の状態を読者に伝えるのは、ひな形の帯の「注記：」（芯 6 の置き場の表）で、このコメントではない。
+    body_md = re.sub(r"\A(# [^\n]*\n\s*)<!--.*?-->[ \t]*\n", r"\1", body_md, count=1, flags=re.S)
     body_md, ja_paths = expand_ja_text(body_md, SRC)
     date_paths = [str(SRC)] + [str(p) for p in ja_paths]
     CURRENT_OUT[0] = OUT.name
@@ -2786,6 +2790,8 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
         return ('<script type="application/json" class="moved-anchors">'
                 + json.dumps(table, ensure_ascii=False) + "</script>")
     page = re.sub(r"(?:<p>)?<!--MOVED-ANCHORS:([^>]+?)-->(?:</p>)?", _moved, page)
+    # 出どころの印は、ひな形に置いたものも出さない（上の body_md と同じ決まり・2026-12-23）
+    page = re.sub(r"<!--出どころ:.*?-->", "", page)
     PAGE_IDS[OUT.name] = set(re.findall(r'\bid="([^"]+)"', page))
     # 書き出す前に、埋まらなかった帯の印と、リンクにならなかった Markdown のリンクを止める（scripts/page_marks.py・2026-12-18。
     # check.sh の scripts/check-html-residue.py も、公開の HTML の全部で同じものを見る）

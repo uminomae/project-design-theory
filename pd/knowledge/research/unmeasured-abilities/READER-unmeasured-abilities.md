@@ -5,7 +5,7 @@
 <div class="reader-lead glow-card" id="um-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いに Claude が原典を読んで答え、頭の能力の測り方が拾ってこなかった所を見ています。</p>
 <p>問い：頭の能力とされてきたものの分け方の中で、まだ測られていない所はどこでしょうか。</p>
-<p>今のところの答え：仮説を思いつく力はどの文献にも能力の名として出てこず、測る方法が限られた時間に採点できる働きを拾ってきたためかもしれません。</p>
+<p>今のところの答え：仮説を思いつく力は、三つのページで読んだ文献のどれにも能力の名として出てこず、測る方法が限られた時間に採点できる働きを拾ってきたためかもしれません。</p>
 <p>骨格：思考と知能が同じものではないことから始め、測られていない所を文献で確かめ、仮説として並べます。</p>
 </div>
 
@@ -14,7 +14,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>頭の能力とされてきたものの分け方の中で、まだ測られていない所はどこでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-<p>知能検査の点の相関から分ける整理（一般因子・CHC）と、実行機能と作業記憶の筋の文献のどれにも、仮説を思いつく力という名の能力はありません。研究者たち自身も、分類に空きがあると書いています。三つのページの文献を並べて立てた仮説では、測る方法が、人によって差が出て、限られた時間に正誤か数で採点できる働きを拾ってきたので、仮説を一つ思いつく働きは、その形に乗りにくいのかもしれません。</p>
+<p>三つのページで読んだ、知能検査の点の相関から分ける整理（一般因子・CHC）と、実行機能と作業記憶の筋の文献のどれにも、仮説を思いつく力という名の能力はありません。研究者たち自身も、分類に空きがあると書いています。三つのページの文献を並べて立てた仮説では、測る方法が、人によって差が出て、限られた時間に正誤か数で採点できる働きを拾ってきたので、仮説を一つ思いつく働きは、その形に乗りにくいのかもしれません。</p>
 </div>
 
 頭の能力とされてきたものを見るページの並びは、目次「[頭脳の能力とされてきたもの](cognitive-abilities.html)」にあります。
@@ -51,7 +51,7 @@
 
 <details><summary>出典</summary>
 
-出典：語の有無は、三つのページで読んだ文献の本文を検索して確かめました。CHC の定義と空きは、McGrew (2009)（触覚・運動感覚・嗅覚の空きは p.3、§3 の本文、Gf の定義の「generating and testing hypothesis」は p.5 の表 1）、McGrew の定義の稿（RG の「hypothetico-deductive reasoning」は p.1）、McGrew (2023)（まだ見つかっていない狭い能力は §5）。人による差の方法が外しうる働きは、Carpenter, Just & Shell (1990) の報告 p.32。Zabelina, D. L., Friedman, N. P., & Andrews-Hanna, J. ([2019](https://doi.org/10.1016/j.concog.2018.12.005)) Unity and diversity of executive functions in creativity. *Consciousness and Cognition* 68, 47–56（[PMC の著者稿](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6594373/)で本文照合済。結果と結びは Abstract、独自性がどの実行機能とも結びつかなかったことは Discussion、ふつうの相関と、三つを一緒に入れた回帰の結果は Results、標本の小ささは「Limitations and future directions」の節）。ほかの文献の書誌と写しは、各章の出典にあります。
+出典：語の有無は、三つのページで読んだ文献の本文を検索して確かめました。CHC の定義と空きは、McGrew (2009)（触覚・運動感覚・嗅覚の空きは p.3、§3 の本文、Gf の定義の「generating and testing hypothesis」は p.5 の表 1）、McGrew の定義の稿（RG の「hypothetico-deductive reasoning」は p.1）、McGrew (2023)（まだ見つかっていない狭い能力は §5）。人による差の方法が外しうる働きは、Carpenter, Just & Shell (1990) の報告 p.32。Zabelina, D. L., Friedman, N. P., & Andrews-Hanna, J. ([2019](https://doi.org/10.1016/j.concog.2018.12.005)) Unity and diversity of executive functions in creativity. *Consciousness and Cognition* 68, 47–56（[PMC の著者稿](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6594373/)で本文照合済。結果と結びは Abstract、独自性がどの実行機能とも結びつかなかったことは Discussion、ふつうの相関と、三つを一緒に入れた回帰の結果は Results、標本の小ささは「Limitations and future directions」の節）。ほかの文献の書誌と写しは、三つのページのそれぞれの出典にあります。
 
 </details>
 

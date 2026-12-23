@@ -11,7 +11,7 @@
 
 <p class="reader-summary__title">概要</p>
 
-<p class="reader-lead"><span class="reader-lead__label">注意</span>このページは、物理の教科書の標準の説明を、式を使わずに短く紹介するものです。講義ノートの英文の訳は Claude の訳です。</p>
+<p class="reader-lead"><span class="reader-lead__label">注意</span>このページは、物理の教科書の標準の説明を、式を使わずに短く紹介するものです。</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>電子や光のような粒子は、どこから来るのでしょうか。</p>
 
@@ -145,7 +145,7 @@
 
 <!--CP:how-made-->
 
-David Tong の講義ノート「Quantum Field Theory」の 0 章・2.1 節・2.3〜2.4 節・5.1〜5.3 節を、Claude が本文で読んで確かめました。動画の題とチャンネルは、YouTube の動画の情報で確かめました。動画の中身は、このページの本文の出所にしていません。このサイトの中での使われ方は、Claude が公開のページから並べました。定義の文は Claude の案で、pjdhiro の判定を待っています。
+David Tong の講義ノート「Quantum Field Theory」の 0 章・2.1 節・2.3〜2.4 節・5.1〜5.3 節を、Claude が本文で読んで確かめました。講義ノートの英文の訳は Claude の訳です。動画の題とチャンネルは、YouTube の動画の情報で確かめました。動画の中身は、このページの本文の出所にしていません。このサイトの中での使われ方は、Claude が公開のページから並べました。定義の文は Claude の案で、pjdhiro の判定を待っています。
 
 ## 出典
 
