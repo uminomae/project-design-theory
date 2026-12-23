@@ -6,7 +6,7 @@
 - 性質（属性）：「見る語」「使う所」「持たないもの」「生むもの」
 - つながり（関連）：「創造の五段階」「心の現状分析手法」「Love駆動開発」「自我の発達段階」
 - 区別するもの：「創造的思考」
-- 制約：「枠を、先を当てる道具と読まない」「何にでも当てはまることを、正しさの証と読まない」「違うスケールの五つの段を、一つの枠で混ぜて読まない」
+- 制約：「枠を、先を当てる道具と読まない」「何にでも当てはまることを、正しさの証と読まない」「違うスケールの五つの段を、一つの範囲で混ぜて読まない」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -33,7 +33,7 @@
 <a class="uml-link" href="#創造の現状分析フレームワークを一旦どう定義するか" aria-label="性質「使う所」の章へ"><title>性質「使う所」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="241" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">使う所 = 目の前の物事を見る・論を並べて比べる・</text>
-<text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">概念を段に当てる</text>
+<text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">概念を段に当てはめる</text>
 </a>
 <a class="uml-link" href="#創造の現状分析フレームワークを一旦どう定義するか" aria-label="性質「持たないもの」の章へ"><title>性質「持たないもの」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="321" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
@@ -52,14 +52,14 @@
 <text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">心の現状分析手法</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">関係を縁の段に当てる</text>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">関係を縁の段に当てはめる</text>
 <polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">開発の形を五つの語に当てる</text>
+<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">開発の形を五つの語で書く</text>
 <polyline points="230,234.0 476,234.0 540.0,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
 <rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -91,7 +91,7 @@
 <path class="uml-link__edge" d="M20 520H1408L1420 532V640H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 520V532H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="554" font-size="17" text-anchor="start" fill="#0f172a">{枠を、先を当てる道具と読まない}</text>
 <text x="36" y="586" font-size="17" text-anchor="start" fill="#0f172a">{何にでも当てはまることを、正しさの証と読まない}</text>
-<text x="36" y="618" font-size="17" text-anchor="start" fill="#0f172a">{違うスケールの五つの段を、一つの枠で混ぜて読まない}</text>
+<text x="36" y="618" font-size="17" text-anchor="start" fill="#0f172a">{違うスケールの五つの段を、一つの範囲で混ぜて読まない}</text>
 <polyline points="1140.0,416 1432,416 1432,580.0 1420,580.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>創造の現状分析フレームワークを一つのクラスとして見る（ページの印から描いた図）</figcaption>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img" aria-label="創造の現状分析フレームワーク（やり方）三つの手順の図。一、時間と空間のスケールを決めて枠を置く。二、その枠の中で、場・波・縁・渦・束の五つの語に当てる。三、当てて生まれた気づきを、次の揺らぎとして置く。別のスケールで見えたものは、別の枠に分ける。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img" aria-label="創造の現状分析フレームワーク（やり方）三つの手順の図。一、時間と空間のスケールを決め、見る範囲を決める。二、その範囲の中で、場・波・縁・渦・束の五つの語に当てはめる。三、生まれた気づきを、次の揺らぎとして置く。別のスケールで見えたものは、別の範囲に分ける。">
   <rect width="1200" height="520" fill="#ffffff"/>
   <defs>
     <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
@@ -8,10 +8,10 @@
 
   <!-- 1 枠：スケール -->
   <rect x="40" y="70" width="820" height="250" rx="14" fill="#f8fafc" stroke="#2e3a6e" stroke-width="3" stroke-dasharray="12 8"/>
-  <text x="60" y="50" font-size="22" fill="#2e3a6e" font-weight="700">1　スケールを決める（時間と空間の枠）</text>
+  <text x="60" y="50" font-size="22" fill="#2e3a6e" font-weight="700">1　スケールを決める（時間と空間の範囲）</text>
 
   <!-- 2 五つの語 -->
-  <text x="450" y="118" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="700">2　枠の中で、五つの語に当てる</text>
+  <text x="450" y="118" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="700">2　範囲の中で、五つの語に当てはめる</text>
   <g font-size="34" text-anchor="middle" fill="#0f172a">
     <circle cx="130" cy="210" r="54" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/><text x="130" y="222">場</text>
     <circle cx="290" cy="210" r="54" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/><text x="290" y="222">波</text>
@@ -36,7 +36,7 @@
 
   <!-- 別の枠 -->
   <rect x="40" y="370" width="520" height="120" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="10 8"/>
-  <text x="60" y="400" font-size="17" fill="#475569">別のスケールで見えたものは、別の枠で当てる</text>
+  <text x="60" y="400" font-size="17" fill="#475569">別のスケールで見えたものは、別の範囲で見る</text>
   <g font-size="20" text-anchor="middle" fill="#475569">
     <circle cx="110" cy="450" r="24" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><text x="110" y="457">場</text>
     <circle cx="200" cy="450" r="24" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><text x="200" y="457">波</text>
