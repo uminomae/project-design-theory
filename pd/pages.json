@@ -2183,7 +2183,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.054",
+   "version": "1.055",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -5969,6 +5969,7 @@
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-interpersonal.html",
     "https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html"
    ]
@@ -6012,7 +6013,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "beta",
-   "version": "1.077",
+   "version": "1.078",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",

@@ -18,7 +18,7 @@
 
 | ページ | 状態 | 検索 | main | SEO |
 |---|---|---|---|---|
-| HOME `pd/index.html` | - | ○ | ≠ | 12-20 |
+| HOME `pd/index.html` | - | ○ | = | 12-20 |
 | 創造とは `cs/index.html` | - | ○ | = | 12-03 |
 | 欠損駆動思考 `ks/index.html` | - | ○ | = | 12-16 |
 | 意識とは `as/index.html` | - | ○ | = | 12-16 |
@@ -92,7 +92,7 @@
 | `debt-shapes.html` | 負債の形を、技術・経営・心・理解に当てる | 1.011 | = | 工事中 | × | - | - | - | - |
 | `debt.html` | 負債とは | 1.049 | = | 工事中 | × | 1.021・12-13（+28） | - | - | 12-09・1.012（+37） |
 | `decision-making.html` | 意思決定とは | 1.049 | = | 工事中 | × | 1.009・12-02（+40） | 1.009→1.020・12-14（+29） | - | - |
-| `defense-mechanisms.html` | 心理的防衛機制とは | 1.054 | = | 工事中 | × | 1.010・12-02（+44） | 1.010→1.028・12-14（+26） | - | - |
+| `defense-mechanisms.html` | 心理的防衛機制とは | 1.055 | 1.054 | 工事中 | × | 1.010・12-02（+45） | 1.010→1.028・12-14（+27） | - | - |
 | `design-flow.html` | プロジェクトデザインのフロー — 自分から、作業を通って環境へ出る流れ | 1.042 | = | 工事中 | × | 1.026・12-14（+16） | - | - | 12-09・1.007（+35） |
 | `design.html` | デザインとは | 1.046 | = | 工事中 | × | 1.019・12-14（+27） | - | - | - |
 | `development.html` | 開発とは | 1.002 | = | 工事中 | × | - | - | - | - |
@@ -184,7 +184,7 @@
 | `project.html` | プロジェクトとは | 1.027 | = | 工事中 | × | 1.005・12-12（+22） | - | - | - |
 | `protected-holes.html` | 恐れの種類とは | 1.049 | = | 工事中 | × | 1.021・12-13（+28） | - | - | - |
 | `psychological-safety-interpersonal.html` | 心理的安全性を、人間関係のスキルの四つの段で読む | 1.003 | = | 工事中 | × | - | - | - | - |
-| `psychological-safety.html` | 心理的安全性とは | 1.077 | = | 随時更新中（ベータ版） | × | 1.028・12-12（+49） | 1.028→1.060・12-21（+17） | - | 11-14 |
+| `psychological-safety.html` | 心理的安全性とは | 1.078 | 1.077 | 随時更新中（ベータ版） | × | 1.077・12-23（+1） | 1.028→1.060・12-21（+18） | - | 11-14 |
 | `psychological-well-being.html` | 心理的ウェルビーイングとは | 1.036 | = | 工事中 | × | 1.004・12-03（+32） | - | - | - |
 | `quantum-field-theory.html` | 場の量子論とは | 1.008 | = | 工事中 | × | - | - | - | - |
 | `reasoning.html` | 推論とは | 1.053 | = | 工事中 | × | 1.020・12-02（+33） | 1.020→1.050・12-21（+3） | - | - |
@@ -202,16 +202,16 @@
 | `shelf-translations.html` | 原典を日本語で読む | 1.051 | = | 工事中 | × | 1.033・12-14（+18） | - | - | - |
 | `shikan.html` | 止観とは | 1.036 | = | 工事中 | × | 1.003・12-02（+33） | 1.003→1.014・12-14（+22） | - | - |
 | `signal.html` | 信号とは | 1.010 | = | 工事中 | × | - | - | - | - |
-| `site-architecture.html` | このサイトのページの種類 | 1.103 | 1.102 | 工事中 | × | - | - | - | - |
+| `site-architecture.html` | このサイトのページの種類 | 1.103 | = | 工事中 | × | - | - | - | - |
 | `site-c4.html` | C4 で見る：何が何に入り、どこで動くか | 1.039 | = | 工事中 | × | - | - | - | - |
 | `site-dita.html` | DITA で見る：一枚の中身の型 | 1.036 | = | 工事中 | × | - | - | - | - |
 | `site-evaluation.html` | このサイトの評価 | 1.036 | = | 工事中 | × | 1.016・12-13（+20） | - | - | - |
-| `site-game-world.html` | このサイトをゲームワールドモデルで読む | 1.010 | 1.008 | 工事中 | × | - | - | - | - |
-| `site-grimoire.html` | このサイトを魔導書で読む | 1.042 | 1.040 | 工事中 | × | - | - | - | - |
+| `site-game-world.html` | このサイトをゲームワールドモデルで読む | 1.010 | = | 工事中 | × | - | - | - | - |
+| `site-grimoire.html` | このサイトを魔導書で読む | 1.042 | = | 工事中 | × | - | - | - | - |
 | `site-history-2.html` | このサイトの歩み：12 月 7 日から | 1.014 | = | 工事中 | × | - | - | - | - |
 | `site-history.html` | このサイトの歩み：一つにまとめてからの一か月 | 1.015 | = | 工事中 | × | - | - | - | - |
-| `site-knowledge-type.html` | ナレッジタイプ：ページをコードの部品にたとえる | 1.024 | 1.023 | 工事中 | × | - | - | - | - |
-| `site-multiview.html` | このサイトを、四つの設計の描き方で読む | 1.016 | 1.014 | 工事中 | × | - | - | - | - |
+| `site-knowledge-type.html` | ナレッジタイプ：ページをコードの部品にたとえる | 1.024 | = | 工事中 | × | - | - | - | - |
+| `site-multiview.html` | このサイトを、四つの設計の描き方で読む | 1.016 | = | 工事中 | × | - | - | - | - |
 | `site-uml.html` | UML で見る：論の概念と、ファイルと使われ方 | 1.049 | = | 工事中 | × | - | - | - | - |
 | `situation-analysis.html` | プロジェクトの現状を、どう分析するか — 現状分析の手法の案内 | 1.028 | = | 工事中 | × | 1.008・12-13（+20） | - | - | - |
 | `society-stages.html` | 自我の発達段階とは：人類や社会に、発達段階はあるのか | 1.035 | = | 工事中 | × | 1.006・12-05（+29） | 1.006→1.033・12-21（+2） | - | - |
@@ -219,14 +219,14 @@
 | `stages-defense.html` | 自我の発達段階と心理的防衛機制 | 1.054 | = | 工事中 | × | 1.030・12-14（+24） | - | - | - |
 | `stages-screener.html` | ものの見方の広さスクリーナー — 視座・メタ認知・インクルーシブを16問で確かめる | 1.039 | = | 工事中 | × | 1.011・12-04（+28） | 1.011→1.037・12-21（+2） | - | - |
 | `subtraction-kinds.html` | 引き算とは | 1.039 | = | 工事中 | × | 1.008・12-02（+31） | 1.036→1.037・12-22（+2） | - | - |
-| `survival-trust-signals.html` | 生存と信頼の信号とは | 1.007 | 1.006 | 工事中 | × | - | - | - | - |
+| `survival-trust-signals.html` | 生存と信頼の信号とは | 1.007 | = | 工事中 | × | - | - | - | - |
 | `symbolic-processing.html` | 記号情報処理とは | 1.009 | = | 工事中 | × | - | - | - | - |
 | `talent-management.html` | 人材管理と、このサイトの読み物 | 1.024 | = | 工事中 | × | - | - | - | - |
 | `theory-frame.html` | プロジェクトデザイン論の枠 | 1.005 | = | 工事中 | × | - | - | - | - |
 | `thinking-dispositions.html` | 能力とは：思考を動かす構えと体力 | 1.035 | = | 工事中 | × | 1.004・12-02（+31） | 1.004→1.034・12-21（+1） | - | - |
 | `thinking.html` | 思考とは | 1.076 | = | 工事中 | × | 1.072・12-21（+4） | - | - | - |
 | `three-and-seven.html` | なぜ 3 と 7 だけが特別なのか — 可除代数‑意識/組織仮説（読み物） | 1.053 | = | 工事中 | × | 1.019・12-01（+34） | 1.019→1.033・12-14（+20） | - | - |
-| `three-axes.html` | 三つの軸で照らすとは | 1.019 | 1.018 | 工事中 | × | - | - | - | - |
+| `three-axes.html` | 三つの軸で照らすとは | 1.019 | = | 工事中 | × | - | - | - | - |
 | `time.html` | 時間とは | 1.021 | = | 工事中 | × | - | - | - | - |
 | `to-james.html` | ジェームズに辿り着くまで | 1.044 | = | 随時更新中（ベータ版） | × | 1.015・12-02（+29） | 1.015→1.026・12-14（+18） | - | - |
 | `trust-interpersonal.html` | 信頼を、人間関係のスキルの四つの段で読む | 1.003 | = | 工事中 | × | - | - | - | - |
@@ -292,7 +292,7 @@
 | `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | = | Updated over time (beta) | ○ | 12-14 |
 | `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | = | Updated over time (beta) | ○ | 12-16 |
 | `psyche-asis-en.html` | People Side of Current State Analysis: Five Views of the Mind | = | Updated over time (beta) | ○ | 12-22 |
-| `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 |
+| `psychological-safety-en.html` | What Is Psychological Safety | ≠ | Updated over time (beta) | × | 11-14 |
 | `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site | = | Updated over time (beta) | ○ | 12-14 |
 | `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | = | Updated over time (beta) | ○ | 12-16 |
 | `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | = | Updated over time (beta) | ○ | 12-14 |

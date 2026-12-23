@@ -119,7 +119,7 @@ Public explainer pages, written to be uniquely readable by LLMs without external
 - URL: https://uminomae.github.io/project-design-theory/reader/psychological-safety.html
 - One-line: What is psychological safety, and how has the term been used? The page starts from the two definitions in the original texts — Schein (1995), one person's sense of being able to learn something new without losing one's identity or sense of competence, and Edmondson (1999), a shared belief in a team that it is safe to take interpersonal risks — and traces the term from Lewin (1947) to Edmondson (1999). It then sets out absence of threat and cues of safety, the difference from trust, and the common misunderstandings that make workplace measures miss the mark. Two further viewpoints are kept apart: pjdhiro's view (a state without psychological safety is defense against anxiety, and what we call high psychological safety is a state of mature defense) and the stage of ego development of the person who hears the term.
 - Status: updated over time (beta). Written by Claude; pjdhiro's views are quoted and marked.
-- English version: https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html — "What Is Psychological Safety", translated by Claude (2026-11-14) and in line with the Japanese version 1.077 (2026-12-23). The Japanese page may be newer.
+- English version: https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html — "What Is Psychological Safety", translated by Claude (2026-11-14) and in line with the Japanese version 1.078 (2026-12-23). The Japanese page may be newer.
 
 ### 自己実現とは
 - URL: https://uminomae.github.io/project-design-theory/reader/self-realization.html
