@@ -58,26 +58,26 @@
 <text x="145" y="92" font-size="13" text-anchor="middle" fill="#334155">境目の扱い方の一つとして挙げられる</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 344.5,124" fill="none" stroke="#334155" stroke-width="2"/>
-<polyline points="600,616 600.0,596.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,580 L608.0,596.0 L592.0,596.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="612" y="608" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 型</text>
-<line x1="195.0" y1="616" x2="1005.0" y2="616" stroke="#334155" stroke-width="2"/>
-<line x1="195.0" y1="616" x2="195.0" y2="650" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 344.5,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="600,616 600.0,596.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M600,580 L608.0,596.0 L592.0,596.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="612" y="608" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 型</text>
+<line x1="195.0" y1="616" x2="1005.0" y2="616" stroke="#6d28d9" stroke-width="2"/>
+<line x1="195.0" y1="616" x2="195.0" y2="650" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#境界物にはどんな型があるか" aria-label="「保管庫」の章へ"><title>「保管庫」の章へ</title>
 <rect x="75.0" y="650" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="195.0" y="685" font-size="17" text-anchor="middle" fill="#0f172a">保管庫</text>
 </a>
-<line x1="465.0" y1="616" x2="465.0" y2="650" stroke="#334155" stroke-width="2"/>
+<line x1="465.0" y1="616" x2="465.0" y2="650" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#境界物にはどんな型があるか" aria-label="「理想型」の章へ"><title>「理想型」の章へ</title>
 <rect x="345.0" y="650" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="465.0" y="685" font-size="17" text-anchor="middle" fill="#0f172a">理想型</text>
 </a>
-<line x1="735.0" y1="616" x2="735.0" y2="650" stroke="#334155" stroke-width="2"/>
+<line x1="735.0" y1="616" x2="735.0" y2="650" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#境界物にはどんな型があるか" aria-label="「境界の一致」の章へ"><title>「境界の一致」の章へ</title>
 <rect x="615.0" y="650" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="735.0" y="685" font-size="17" text-anchor="middle" fill="#0f172a">境界の一致</text>
 </a>
-<line x1="1005.0" y1="616" x2="1005.0" y2="650" stroke="#334155" stroke-width="2"/>
+<line x1="1005.0" y1="616" x2="1005.0" y2="650" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#境界物にはどんな型があるか" aria-label="「標準の様式」の章へ"><title>「標準の様式」の章へ</title>
 <rect x="885.0" y="650" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="1005.0" y="685" font-size="17" text-anchor="middle" fill="#0f172a">標準の様式</text>

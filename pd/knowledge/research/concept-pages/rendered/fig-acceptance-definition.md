@@ -41,22 +41,22 @@
 <text x="145" y="143.0" font-size="15" text-anchor="middle" fill="#334155">処理の段として持つ</text>
 <path transform="translate(250 95.0) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="294,124.0 335.0,124.0" fill="none" stroke="#2e3a6e" stroke-width="2"/><path d="M270,124.0 L282,116.0 L294,124.0 L282,132.0 Z" fill="#ffffff" stroke="#2e3a6e" stroke-width="2"/>
+<polyline points="294,124.0 335.0,124.0" fill="none" stroke="#15803d" stroke-width="2"/><path d="M270,124.0 L282,116.0 L294,124.0 L282,132.0 Z" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text class="uml-link__name" x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="865.0,134 890,134 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="865.0,134 890,134 890,68 914.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <text x="1172" y="116" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
 <rect x="930" y="140" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text class="uml-link__name" x="1055" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="865.0,134 890,134 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="865.0,134 890,134 890,168 914.0,168.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <text x="1172" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
-<text x="898" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>
+<text x="898" y="232" font-size="14" text-anchor="start" fill="#0e7490">実現</text>
 </svg>
 <figcaption>受容を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

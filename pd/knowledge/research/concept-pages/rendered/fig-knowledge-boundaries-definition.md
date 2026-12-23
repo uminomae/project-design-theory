@@ -39,20 +39,20 @@
 <text class="uml-link__name" x="318.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">合わない当たり方：利害が違う境目に移すと、食い違いと硬直が</text>
 <text class="uml-link__name" x="318.0" y="411" font-size="19" text-anchor="start" fill="#0f172a">起きる</text>
 </a>
-<polyline points="600,472 600.0,452.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,436 L608.0,452.0 L592.0,452.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="612" y="464" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 込み入り方</text>
-<line x1="330.0" y1="472" x2="870.0" y2="472" stroke="#334155" stroke-width="2"/>
-<line x1="330.0" y1="472" x2="330.0" y2="506" stroke="#334155" stroke-width="2"/>
+<polyline points="600,472 600.0,452.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M600,436 L608.0,452.0 L592.0,452.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="612" y="464" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 込み入り方</text>
+<line x1="330.0" y1="472" x2="870.0" y2="472" stroke="#6d28d9" stroke-width="2"/>
+<line x1="330.0" y1="472" x2="330.0" y2="506" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#カーライルは知識の境目をどう分けたか" aria-label="「統語の境目」の章へ"><title>「統語の境目」の章へ</title>
 <rect x="210.0" y="506" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="330.0" y="541" font-size="17" text-anchor="middle" fill="#0f172a">統語の境目</text>
 </a>
-<line x1="600.0" y1="472" x2="600.0" y2="506" stroke="#334155" stroke-width="2"/>
+<line x1="600.0" y1="472" x2="600.0" y2="506" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#カーライルは知識の境目をどう分けたか" aria-label="「意味の境目」の章へ"><title>「意味の境目」の章へ</title>
 <rect x="480.0" y="506" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="600.0" y="541" font-size="17" text-anchor="middle" fill="#0f172a">意味の境目</text>
 </a>
-<line x1="870.0" y1="472" x2="870.0" y2="506" stroke="#334155" stroke-width="2"/>
+<line x1="870.0" y1="472" x2="870.0" y2="506" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#カーライルは知識の境目をどう分けたか" aria-label="「実用の境目」の章へ"><title>「実用の境目」の章へ</title>
 <rect x="750.0" y="506" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="870.0" y="541" font-size="17" text-anchor="middle" fill="#0f172a">実用の境目</text>

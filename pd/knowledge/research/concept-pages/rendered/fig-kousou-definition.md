@@ -56,59 +56,59 @@
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">計画と意匠の結合と重なる</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 344.5,124" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 344.5,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">駆動源が分かるまで分からない</text>
 <path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,165.0 344.5,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,165.0 344.5,165.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
 <text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">時間の見え方で届き方が変わる</text>
 <path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,257.0 344.5,257.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,257.0 344.5,257.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="plan.html" aria-label="計画のページへ"><title>計画のページへ</title>
 <rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">計画</text>
 <text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">«区別» 類語に並ぶ</text>
 <path transform="translate(250 320) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="344.5,349.0 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,341.0 L270,349.0 L286.0,357.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="344.5,349.0 270,349.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,341.0 L270,349.0 L286.0,357.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <rect x="20" y="408" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="436" font-size="20" text-anchor="middle" fill="#0f172a">構想力</text>
 <text x="145" y="460" font-size="15" text-anchor="middle" fill="#334155">«区別» 構想する力・想像力</text>
-<polyline points="344.5,441.0 270,441.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,433.0 L270,441.0 L286.0,449.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="344.5,441.0 270,441.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,433.0 L270,441.0 L286.0,449.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text class="uml-link__name" x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="855.5,134 890,134 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="855.5,134 890,134 890,68 914.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <text x="1172" y="116" font-size="14" text-anchor="end" fill="#334155">保留</text>
-<text x="898" y="132" font-size="14" text-anchor="start" fill="#334155">実現</text>
-<polyline points="600,560 600.0,540.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,524 L608.0,540.0 L592.0,540.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="612" y="552" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 言い方</text>
-<line x1="195.0" y1="560" x2="1005.0" y2="560" stroke="#334155" stroke-width="2"/>
-<line x1="195.0" y1="560" x2="195.0" y2="594" stroke="#334155" stroke-width="2"/>
+<text x="898" y="132" font-size="14" text-anchor="start" fill="#0e7490">実現</text>
+<polyline points="600,560 600.0,540.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M600,524 L608.0,540.0 L592.0,540.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="612" y="552" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="195.0" y1="560" x2="1005.0" y2="560" stroke="#6d28d9" stroke-width="2"/>
+<line x1="195.0" y1="560" x2="195.0" y2="594" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#辞書は構想をどう書いているか" aria-label="「辞書」の章へ"><title>「辞書」の章へ</title>
 <rect x="75.0" y="594" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="195.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">辞書</text>
 </a>
-<line x1="465.0" y1="560" x2="465.0" y2="594" stroke="#334155" stroke-width="2"/>
+<line x1="465.0" y1="560" x2="465.0" y2="594" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#事業の研究は構想の順番と確かさを問い直した" aria-label="「事業の研究」の章へ"><title>「事業の研究」の章へ</title>
 <rect x="345.0" y="594" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="465.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">事業の研究</text>
 </a>
-<line x1="735.0" y1="560" x2="735.0" y2="594" stroke="#334155" stroke-width="2"/>
+<line x1="735.0" y1="560" x2="735.0" y2="594" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#構想を一旦どう定義するか" aria-label="「哲学」の章へ"><title>「哲学」の章へ</title>
 <rect x="615.0" y="594" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="735.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">哲学</text>
 </a>
-<line x1="1005.0" y1="560" x2="1005.0" y2="594" stroke="#334155" stroke-width="2"/>
+<line x1="1005.0" y1="560" x2="1005.0" y2="594" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#構想を一旦どう定義するか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
 <rect x="885.0" y="594" width="240" height="56" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text class="uml-link__name" x="1005.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>

@@ -26,14 +26,14 @@
 <text x="145" y="100" font-size="12" text-anchor="middle" fill="#334155">社会の段階の区切りとして並べた論</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 344.5,124" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 344.5,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
 <text x="145" y="184" font-size="13" text-anchor="middle" fill="#334155">同じ言葉が、段階で違って受け取られる</text>
 <path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,165.0 344.5,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,165.0 344.5,165.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="capacity-after-ai.html" aria-label="AI の時代に差になるスキルのページへ"><title>AI の時代に差になるスキルのページへ</title>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="252" font-size="16" text-anchor="middle" fill="#0f172a">AI の時代に差になるスキル</text>
@@ -41,7 +41,7 @@
 <text x="145" y="284" font-size="11" text-anchor="middle" fill="#334155">ことを、人の側から見る</text>
 <path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,257.0 344.5,257.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,257.0 344.5,257.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <rect x="20" y="548" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="582" font-size="17" text-anchor="start" fill="#0f172a">{三つの目のどれか一つを、正しい見方と読まない}</text>
 <text x="36" y="614" font-size="17" text-anchor="start" fill="#0f172a">{解説のサービスが、誰かを騙していると読まない}</text>

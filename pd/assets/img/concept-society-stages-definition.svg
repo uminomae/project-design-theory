@@ -22,16 +22,16 @@
 <text x="145" y="100" font-size="12" text-anchor="middle" fill="#334155">見てきた</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 306.0,124" fill="none" stroke="#334155" stroke-width="2"/>
-<polyline points="600,336 600.0,316.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,300 L608.0,316.0 L592.0,316.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="612" y="328" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 段階を置いた所</text>
-<line x1="465.0" y1="336" x2="735.0" y2="336" stroke="#334155" stroke-width="2"/>
-<line x1="465.0" y1="336" x2="465.0" y2="370" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 306.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="600,336 600.0,316.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M600,300 L608.0,316.0 L592.0,316.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="612" y="328" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 段階を置いた所</text>
+<line x1="465.0" y1="336" x2="735.0" y2="336" stroke="#6d28d9" stroke-width="2"/>
+<line x1="465.0" y1="336" x2="465.0" y2="370" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#社会の段階は何に置かれてきたか" aria-label="「ベラーの宗教の象徴の体系」の章へ"><title>「ベラーの宗教の象徴の体系」の章へ</title>
 <rect x="345.0" y="370" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="465.0" y="405" font-size="17" text-anchor="middle" fill="#0f172a">ベラーの宗教の象徴の体系</text>
 </a>
-<line x1="735.0" y1="336" x2="735.0" y2="370" stroke="#334155" stroke-width="2"/>
+<line x1="735.0" y1="336" x2="735.0" y2="370" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#社会の段階は何に置かれてきたか" aria-label="「ウィルバーの四つの象限」の章へ"><title>「ウィルバーの四つの象限」の章へ</title>
 <rect x="615.0" y="370" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="735.0" y="405" font-size="17" text-anchor="middle" fill="#0f172a">ウィルバーの四つの象限</text>

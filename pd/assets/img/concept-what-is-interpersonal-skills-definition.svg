@@ -13,45 +13,45 @@
 <text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text class="uml-link__name" x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="790.0,134 890,134 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="790.0,134 890,134 890,68 914.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
 <rect x="930" y="120" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text class="uml-link__name" x="1055" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="790.0,134 890,134 890,148 914.0,148.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,148 L914.0,156.0 L914.0,140.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="898" y="192" font-size="14" text-anchor="start" fill="#334155">実現</text>
-<polyline points="600,258 600.0,238.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,222 L608.0,238.0 L592.0,238.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="612" y="250" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 言い方</text>
-<line x1="12" y1="258" x2="1035.0" y2="258" stroke="#334155" stroke-width="2"/>
-<line x1="165.0" y1="258" x2="165.0" y2="292" stroke="#334155" stroke-width="2"/>
+<polyline points="790.0,134 890,134 890,148 914.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,148 L914.0,156.0 L914.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<text x="898" y="192" font-size="14" text-anchor="start" fill="#0e7490">実現</text>
+<polyline points="600,258 600.0,238.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M600,222 L608.0,238.0 L592.0,238.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="612" y="250" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="258" x2="1035.0" y2="258" stroke="#6d28d9" stroke-width="2"/>
+<line x1="165.0" y1="258" x2="165.0" y2="292" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#人間関係のスキルはどう呼ばれてきたか" aria-label="「社会的知能」の章へ"><title>「社会的知能」の章へ</title>
 <rect x="35.0" y="292" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="165.0" y="327" font-size="17" text-anchor="middle" fill="#0f172a">社会的知能</text>
 </a>
-<line x1="455.0" y1="258" x2="455.0" y2="292" stroke="#334155" stroke-width="2"/>
+<line x1="455.0" y1="258" x2="455.0" y2="292" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#人間関係のスキルはどう呼ばれてきたか" aria-label="「対人的知能」の章へ"><title>「対人的知能」の章へ</title>
 <rect x="325.0" y="292" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="455.0" y="327" font-size="17" text-anchor="middle" fill="#0f172a">対人的知能</text>
 </a>
-<line x1="745.0" y1="258" x2="745.0" y2="292" stroke="#334155" stroke-width="2"/>
+<line x1="745.0" y1="258" x2="745.0" y2="292" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#人間関係のスキルはどう呼ばれてきたか" aria-label="「情動知能」の章へ"><title>「情動知能」の章へ</title>
 <rect x="615.0" y="292" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="745.0" y="327" font-size="17" text-anchor="middle" fill="#0f172a">情動知能</text>
 </a>
-<line x1="1035.0" y1="258" x2="1035.0" y2="292" stroke="#334155" stroke-width="2"/>
+<line x1="1035.0" y1="258" x2="1035.0" y2="292" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#人間関係のスキルはどう呼ばれてきたか" aria-label="「関係のスキル」の章へ"><title>「関係のスキル」の章へ</title>
 <rect x="905.0" y="292" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="1035.0" y="327" font-size="17" text-anchor="middle" fill="#0f172a">関係のスキル</text>
 </a>
-<line x1="12" y1="358" x2="745.0" y2="358" stroke="#334155" stroke-width="2"/>
-<line x1="12" y1="258" x2="12" y2="358" stroke="#334155" stroke-width="2"/>
-<line x1="455.0" y1="358" x2="455.0" y2="392" stroke="#334155" stroke-width="2"/>
+<line x1="12" y1="358" x2="745.0" y2="358" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="258" x2="12" y2="358" stroke="#6d28d9" stroke-width="2"/>
+<line x1="455.0" y1="358" x2="455.0" y2="392" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#人間関係のスキルはどう呼ばれてきたか" aria-label="「協働」の章へ"><title>「協働」の章へ</title>
 <rect x="325.0" y="392" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="455.0" y="427" font-size="17" text-anchor="middle" fill="#0f172a">協働</text>
 </a>
-<line x1="745.0" y1="358" x2="745.0" y2="392" stroke="#334155" stroke-width="2"/>
+<line x1="745.0" y1="358" x2="745.0" y2="392" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#人間関係のスキルはどう呼ばれてきたか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
 <rect x="615.0" y="392" width="260" height="56" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text class="uml-link__name" x="745.0" y="427" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>

@@ -42,6 +42,9 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from uml_class_marks import LINES  # noqa: E402  線の色は、どの図も一か所から取る
+
 MARK = re.compile(r"<!--UML:operations (.+?)-->")
 ON = re.compile(r"<!--UML:on (.+?)-->")
 FLOW = re.compile(r"<!--UML:flow (.+?)-->")
@@ -322,11 +325,6 @@ def draw_flow(m):
     o.append("</svg>")
     # 空の行を入れない。ページの中に置いた図が、空の行の所で切れて文字だけになる（試し 12）
     return "\n".join(x for x in o if x) + "\n"
-
-
-# 線の色（試し 19・20）。線の両端のうち、数の少ない側（ふつうは操作、行き先のほうが少なければ行き先）の一つずつに色を当て、
-# その側の要素にも同じ色の印を付ける。多い側に当てると、色が足りずに繰り返し、見分けられなかった。どれも白い地で読める濃さ
-LINES = ("#1d4ed8", "#c2410c", "#15803d", "#a21caf", "#0e7490", "#b91c1c", "#6d28d9", "#a16207", "#475569", "#be185d")
 
 
 def paint(pages, ink):

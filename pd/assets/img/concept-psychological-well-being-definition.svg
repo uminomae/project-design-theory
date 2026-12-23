@@ -24,19 +24,19 @@
 <rect class="uml-link__hit" x="398.0" y="433" width="404" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="410.0" y="467" font-size="19" text-anchor="start" fill="#0f172a">調査での形：六つの面の上に一つの因子</text>
 </a>
-<polyline points="600,190 600.0,106.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="616" y="148" font-size="16" text-anchor="start" fill="#334155">六つの面で描く</text>
+<polyline points="600,190 600.0,106.0" fill="none" stroke="#1d4ed8" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="616" y="148" font-size="16" text-anchor="start" fill="#1d4ed8">六つの面で描く</text>
 <a class="uml-link" href="self-realization.html" aria-label="自己実現のページへ"><title>自己実現のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">自己実現</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">自己受容を手がかりにした</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 392.0,204" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 392.0,204" fill="none" stroke="#c2410c" stroke-width="2"/>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">ヘドニックな幸福</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">«区別» 幸せと満足を見る</text>
-<polyline points="392.0,204 270,165.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M287.7,162.3 L270,165.0 L282.8,177.5" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="392.0,204 270,165.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M287.7,162.3 L270,165.0 L282.8,177.5" fill="none" stroke="#a21caf" stroke-width="2"/>
 <rect x="20" y="572" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="606" font-size="17" text-anchor="start" fill="#0f172a">{理論の名を一つずつ写したと読まない}</text>
 <text x="36" y="638" font-size="17" text-anchor="start" fill="#0f172a">{自己受容を、ほかの五つの前提と読まない}</text>

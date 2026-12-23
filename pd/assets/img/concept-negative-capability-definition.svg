@@ -25,11 +25,11 @@
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">並べて見る心の言葉</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 335.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 335.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">変化に適応する力</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">P21 の枠組みで探した語</text>
-<polyline points="270,165.0 335.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,165.0 335.0,165.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <rect x="20" y="548" width="1160" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="582" font-size="17" text-anchor="start" fill="#0f172a">{定義文に我慢や努力の語はない}</text>
 <text x="36" y="614" font-size="17" text-anchor="start" fill="#0f172a">{満ち足りか抑えるかを決めて読まない}</text>

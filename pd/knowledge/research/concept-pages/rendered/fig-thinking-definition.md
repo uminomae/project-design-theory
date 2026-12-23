@@ -52,80 +52,80 @@
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">考えが新しいものを生む</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 382.5,124" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 382.5,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="reasoning.html" aria-label="推論のページへ"><title>推論のページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">推論</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">思考の一つの形</text>
 <path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,165.0 382.5,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,165.0 382.5,165.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
 <text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">同じ処理の段の、心の側</text>
 <path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,257.0 382.5,257.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,257.0 382.5,257.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">思う</text>
 <text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">«区別» 情や感覚・瞬間の判断</text>
-<polyline points="382.5,349.0 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,341.0 L270,349.0 L286.0,357.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="382.5,349.0 270,349.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,341.0 L270,349.0 L286.0,357.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text class="uml-link__name" x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="817.5,134 890,134 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="817.5,134 890,134 890,68 914.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <text x="1172" y="116" font-size="14" text-anchor="end" fill="#334155">保留</text>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
 <rect x="930" y="140" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text class="uml-link__name" x="1055" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="817.5,134 890,134 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="898" y="212" font-size="14" text-anchor="start" fill="#334155">実現</text>
-<polyline points="600,504 600.0,484.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,468 L608.0,484.0 L592.0,484.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="612" y="496" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 言い方</text>
-<line x1="12" y1="504" x2="1035.0" y2="504" stroke="#334155" stroke-width="2"/>
-<line x1="165.0" y1="504" x2="165.0" y2="538" stroke="#334155" stroke-width="2"/>
+<polyline points="817.5,134 890,134 890,168 914.0,168.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<text x="898" y="212" font-size="14" text-anchor="start" fill="#0e7490">実現</text>
+<polyline points="600,504 600.0,484.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M600,468 L608.0,484.0 L592.0,484.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="612" y="496" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="504" x2="1035.0" y2="504" stroke="#6d28d9" stroke-width="2"/>
+<line x1="165.0" y1="504" x2="165.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#二十の定義を七つの群に分けてみる" aria-label="「魂の中の対話と知」の章へ"><title>「魂の中の対話と知」の章へ</title>
 <rect x="35.0" y="538" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="165.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">魂の中の対話と知</text>
 </a>
-<line x1="455.0" y1="504" x2="455.0" y2="538" stroke="#334155" stroke-width="2"/>
+<line x1="455.0" y1="504" x2="455.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#二十の定義を七つの群に分けてみる" aria-label="「意識のすべて」の章へ"><title>「意識のすべて」の章へ</title>
 <rect x="325.0" y="538" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="455.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">意識のすべて</text>
 </a>
-<line x1="745.0" y1="504" x2="745.0" y2="538" stroke="#334155" stroke-width="2"/>
+<line x1="745.0" y1="504" x2="745.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#二十の定義を七つの群に分けてみる" aria-label="「比べて結び、判断する」の章へ"><title>「比べて結び、判断する」の章へ</title>
 <rect x="615.0" y="538" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="745.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">比べて結び、判断する</text>
 </a>
-<line x1="1035.0" y1="504" x2="1035.0" y2="538" stroke="#334155" stroke-width="2"/>
+<line x1="1035.0" y1="504" x2="1035.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#二十の定義を七つの群に分けてみる" aria-label="「頭の中の表象と問題解決」の章へ"><title>「頭の中の表象と問題解決」の章へ</title>
 <rect x="905.0" y="538" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="1035.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">頭の中の表象と問題解決</text>
 </a>
-<line x1="12" y1="604" x2="1035.0" y2="604" stroke="#334155" stroke-width="2"/>
-<line x1="12" y1="504" x2="12" y2="604" stroke="#334155" stroke-width="2"/>
-<line x1="165.0" y1="604" x2="165.0" y2="638" stroke="#334155" stroke-width="2"/>
+<line x1="12" y1="604" x2="1035.0" y2="604" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="504" x2="12" y2="604" stroke="#6d28d9" stroke-width="2"/>
+<line x1="165.0" y1="604" x2="165.0" y2="638" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#二十の定義を七つの群に分けてみる" aria-label="「根拠に照らす」の章へ"><title>「根拠に照らす」の章へ</title>
 <rect x="35.0" y="638" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="165.0" y="673" font-size="17" text-anchor="middle" fill="#0f172a">根拠に照らす</text>
 </a>
-<line x1="455.0" y1="604" x2="455.0" y2="638" stroke="#334155" stroke-width="2"/>
+<line x1="455.0" y1="604" x2="455.0" y2="638" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#二十の定義を七つの群に分けてみる" aria-label="「体と頭の外」の章へ"><title>「体と頭の外」の章へ</title>
 <rect x="325.0" y="638" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="455.0" y="673" font-size="17" text-anchor="middle" fill="#0f172a">体と頭の外</text>
 </a>
-<line x1="745.0" y1="604" x2="745.0" y2="638" stroke="#334155" stroke-width="2"/>
+<line x1="745.0" y1="604" x2="745.0" y2="638" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#二十の定義を七つの群に分けてみる" aria-label="「一つずつ意図して進める」の章へ"><title>「一つずつ意図して進める」の章へ</title>
 <rect x="615.0" y="638" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="745.0" y="673" font-size="17" text-anchor="middle" fill="#0f172a">一つずつ意図して進める</text>
 </a>
-<line x1="1035.0" y1="604" x2="1035.0" y2="638" stroke="#334155" stroke-width="2"/>
+<line x1="1035.0" y1="604" x2="1035.0" y2="638" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#二十の定義を七つの群に分けてみる" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
 <rect x="905.0" y="638" width="260" height="56" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text class="uml-link__name" x="1035.0" y="673" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
