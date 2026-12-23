@@ -11,7 +11,7 @@
 | KN | 柿澤寿信・中嶋哲夫「早期退職制度による離職行動」OSIPP DP-2004-J-001 | [大阪大学](https://www.osipp.osaka-u.ac.jp/archives/DP/2004/DP2004J001.pdf) | 本文照合済（要約・§1・§4–5） |
 | KW | Kato, T., & Owan, H. (2014). Lessons from the Personnel Data Repository Project. *Social Science Japan* 50, 6– | [東京大学社会科学研究所](https://newslet.iss.u-tokyo.ac.jp/ssj50/ssj50.pdf) | 本文照合済（pp.8–10）。元の論文（Takahashi, Owan, Tsuru & Uehara 2013）は読んでいない |
 | HH | Hietaniemi & Hsu (2026-03-15 の稿)。従業員の持ち分と人の動き | [ウォートン校](https://faculty.wharton.upenn.edu/wp-content/uploads/2026/03/Employee-Equity-Workforce.pdf) | 本文照合済（要旨・結果の節）。査読前の稿 |
-| AO | Aldatmaz, S., Ouimet, P., & Van Wesep, E. D. (2018). The option to quit. *J. Financial Economics* 127(1), 136–151. [10.1016/j.jfineco.2017.10.007](https://doi.org/10.1016/j.jfineco.2017.10.007) | 著者らの解説（ハーバード法科大学院のフォーラム、2018-01-22） | 著者の解説の本文。論文そのものは未読（[作業論文](https://www2.census.gov/ces/wp/2014/CES-WP-14-06.pdf)は手元にある） |
+| AO | Aldatmaz, S., Ouimet, P., & Van Wesep, E. D. (2018). The option to quit. *J. Financial Economics* 127(1), 136–151. [10.1016/j.jfineco.2017.10.007](https://doi.org/10.1016/j.jfineco.2017.10.007) | 著者らの解説（ハーバード法科大学院のフォーラム、2018-01-22） | 本文照合済（[2014 年の作業論文](https://www2.census.gov/ces/wp/2014/CES-WP-14-06.pdf)の要旨と結論、著者の解説）。誌面の版は未読 |
 
 ## 1. 確かめたこと：日本の会社で、成績と離職
 
