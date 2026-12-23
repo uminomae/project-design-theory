@@ -324,14 +324,31 @@ def draw_flow(m):
     return "\n".join(x for x in o if x) + "\n"
 
 
-def people(m, cx, cw, cy, oy, targets=True):
+# 行き先ごとの線の色（試し 19）。箱の並びの順に当て、隣り合う箱の色が似ないように並べてある。
+# どれも白い地で読める濃さ。十を超えたら、はじめの色に戻る。箱の枠も同じ色にして、色だけに頼らず辿れるようにする
+LINES = ("#1d4ed8", "#c2410c", "#15803d", "#a21caf", "#0e7490", "#b91c1c", "#6d28d9", "#a16207", "#475569", "#be185d")
+
+
+def paint(pages, ink):
+    """行き先のページに色を当てる。左右の両方にあるページは同じ色のまま、ほかは続きの色を、上下の箱と重ならないように取る"""
+    k = len(ink)
+    for j, p in enumerate(pages):
+        if p in ink:
+            continue
+        near = {ink.get(q) for q in pages[max(0, j - 1):j + 2]}
+        while LINES[k % len(LINES)] in near:
+            k += 1
+        ink[p], k = LINES[k % len(LINES)], k + 1
+
+
+def people(m, cx, cw, cy, oy, targets=True, used=0):
     """行う人（箱の上の人の形）と、操作ごとの向ける相手（右の箱）。相手が行う人と同じ章は、破線で結ぶ（試し 6）"""
     e, c = html.escape, "#0f766e"
     ax, x, w, h = cx + cw / 2, 1050, 260, 34
 
-    def arrow(d):
+    def arrow(d, c=c):
         return f'<path d="{d}" fill="none" stroke="{c}" stroke-width="1.6"/>'
-    o, names, mid = [], actors(m["who"]), cx + cw / 2
+    o, names, mid, k = [], actors(m["who"]), cx + cw / 2, used  # used：左の箱に使った色の数。続きの色から当てる
     for i, name in enumerate(names):
         ax = mid + (i - (len(names) - 1) / 2) * 200  # 二人なら、箱の上に左右に並べる（試し 12）
         o += [f'<g fill="none" stroke="{c}" stroke-width="2.2"><circle cx="{ax}" cy="24" r="11"/>'
@@ -344,13 +361,14 @@ def people(m, cx, cw, cy, oy, targets=True):
         for j, one in enumerate(t.split(" / ")):
             fs, ty = next((f for f in range(17, 9, -1) if _em(one) * f <= w - 20), 10), y + 40 * j
             way = f"H{x - 2}" if not j else f"C{cx + cw + 40},{y} {x - 50},{ty} {x - 2},{ty}"
-            o.append(arrow(f"M{cx + cw},{y} {way} M{x - 13},{ty - 6} L{x - 2},{ty} L{x - 13},{ty + 6}"))
-            o.append(f'<rect x="{x}" y="{ty - h / 2}" width="{w}" height="{h}" rx="6" fill="#f0fdfa" stroke="{c}" stroke-width="1.5"/>'
+            tc, k = LINES[k % len(LINES)], k + 1
+            o.append(arrow(f"M{cx + cw},{y} {way} M{x - 13},{ty - 6} L{x - 2},{ty} L{x - 13},{ty + 6}", tc))
+            o.append(f'<rect x="{x}" y="{ty - h / 2}" width="{w}" height="{h}" rx="6" fill="#f0fdfa" stroke="{tc}" stroke-width="1.5"/>'
                      f'<text x="{x + w / 2}" y="{ty + 6}" font-size="{fs}" text-anchor="middle" fill="#0f172a">{e(one)}</text>')
         if same:
             rx = x + w + 60
-            o.append(f'<path d="M{x + w},{y} H{rx} V52 H{ax + 34}" fill="none" stroke="#c2410c" stroke-width="1.8" stroke-dasharray="7 5"/>'
-                     f'<text x="{(ax + rx) / 2}" y="42" font-size="17" text-anchor="middle" fill="#c2410c">{e(same)}</text>')
+            o.append(f'<path d="M{x + w},{y} H{rx} V52 H{ax + 34}" fill="none" stroke="{tc}" stroke-width="1.8" stroke-dasharray="7 5"/>'
+                     f'<text x="{(ax + rx) / 2}" y="42" font-size="17" text-anchor="middle" fill="{tc}">{e(same)}</text>')
     return o
 
 
@@ -406,12 +424,16 @@ def draw(m):
          f'<text x="1320" y="{top - 40}" font-size="17" text-anchor="middle" fill="#64748b">«use»（やり方を書いたページ）{len(up)} 枚</text>' if not m["on"] or under else
          f'<text x="1180" y="{top - 40}" font-size="17" text-anchor="middle" fill="#64748b">誰に・何に向けるか</text>']
 
+    ink = {}  # 行き先のページ → 線の色
+    paint(ap, ink)
+    paint(up, ink)
+
     def col(pages, x, w):
         pos = {}
         for j, p in enumerate(pages):
             y = top + j * (ph + gap)
             pos[p] = y + ph / 2
-            o.append(f'<rect x="{x}" y="{y}" width="{w}" height="{ph}" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>')
+            o.append(f'<rect x="{x}" y="{y}" width="{w}" height="{ph}" rx="6" fill="#f8fafc" stroke="{ink[p]}" stroke-width="1.6"/>')
             # 題は切らない（2026-12-22。前は 17 字で切り、末尾が欠けた）。一行に収まらなければ 13 の字で二行に折り、
             # それでも収まらなければ二行のまま字を小さくする
             t = m["titles"].get(p, p)
@@ -438,13 +460,13 @@ def draw(m):
     for n, _, ln in m["ops"]:
         for p in sorted(ln["assoc"]):
             x1, y1, x2, y2 = cx, oy[n], 330, lp[p]
-            o.append(f'<path d="M{x1},{y1} C{x1 - 140},{y1} {x2 + 140},{y2} {x2},{y2}" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>')
+            o.append(f'<path d="M{x1},{y1} C{x1 - 140},{y1} {x2 + 140},{y2} {x2},{y2}" fill="none" stroke="{ink[p]}" stroke-opacity=".8" stroke-width="1.4"/>')
         for p in sorted(ln["use"]):
             x1, y1, x2, y2 = cx + cw, oy[n], 1170, rp[p]
-            o.append(f'<path d="M{x1},{y1} C{x1 + 140},{y1} {x2 - 140},{y2} {x2 - 10},{y2}" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/>'
-                     f'<path d="M{x2 - 14},{y2 - 5} L{x2},{y2} L{x2 - 14},{y2 + 5}" fill="none" stroke="#475569" stroke-width="1.3"/>')
+            o.append(f'<path d="M{x1},{y1} C{x1 + 140},{y1} {x2 - 140},{y2} {x2 - 10},{y2}" fill="none" stroke="{ink[p]}" stroke-width="1.5" stroke-dasharray="6 4"/>'
+                     f'<path d="M{x2 - 14},{y2 - 5} L{x2},{y2} L{x2 - 14},{y2 + 5}" fill="none" stroke="{ink[p]}" stroke-width="1.5"/>')
     for p in m["whole"]:
-        o.append(f'<path d="M{cx},{cy + 28} C{cx - 100},{cy + 28} 430,{lp[p]} 330,{lp[p]}" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>')
+        o.append(f'<path d="M{cx},{cy + 28} C{cx - 100},{cy + 28} 430,{lp[p]} 330,{lp[p]}" fill="none" stroke="{ink[p]}" stroke-opacity=".8" stroke-width="1.4"/>')
     o.append(f'<rect x="{cx}" y="{cy}" width="{cw}" height="{bh}" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>')
     o.append(f'<text x="{cx + cw / 2}" y="{cy + 36}" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">{e(m["class"])}</text>'
              f'<line x1="{cx}" y1="{cy + 52}" x2="{cx + cw}" y2="{cy + 52}" stroke="#334155" stroke-width="2"/>')
@@ -454,7 +476,7 @@ def draw(m):
             tail = f'  <tspan fill="#94a3b8" font-size="15">問い {k}</tspan>' if k and j == len(ls) - 1 else ""
             o.append(f'<text x="{cx + 16}" y="{oy[n] + 6 + 22 * j}" font-size="{fs}" fill="#0f172a">{e(line)}{tail}</text>')
     if m["who"]:
-        o += people(m, cx, cw, cy, oy, bool(m["on"]) and not under)
+        o += people(m, cx, cw, cy, oy, bool(m["on"]) and not under, len(ink))
         for n, _, _ in m["ops"] if under else ():
             t = "→ " + m["on"][n][0] + (f"（{m['on'][n][1]}）" if m["on"][n][1] else "")
             fs = next((f for f in range(15, 9, -1) if _em(t) * f <= cw - 48), 10)

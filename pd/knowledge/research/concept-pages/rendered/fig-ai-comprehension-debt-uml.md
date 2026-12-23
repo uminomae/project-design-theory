@@ -17,27 +17,27 @@
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="180" y="150" font-size="17" text-anchor="middle" fill="#64748b">関連（考え方を書いたページ）4 枚</text>
 <text x="1320" y="150" font-size="17" text-anchor="middle" fill="#64748b">«use»（やり方を書いたページ）2 枚</text>
-<rect x="30" y="190" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<rect x="30" y="190" width="300" height="34" rx="6" fill="#f8fafc" stroke="#1d4ed8" stroke-width="1.6"/>
 <text x="40" y="205" font-size="13" fill="#0f172a">昔から積もった理解負債は、AI</text><text x="40" y="220" font-size="13" fill="#0f172a">で清算されるのか</text>
-<rect x="30" y="230" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<rect x="30" y="230" width="300" height="34" rx="6" fill="#f8fafc" stroke="#c2410c" stroke-width="1.6"/>
 <text x="40" y="253" font-size="15" fill="#0f172a">負債とは</text>
-<rect x="30" y="270" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<rect x="30" y="270" width="300" height="34" rx="6" fill="#f8fafc" stroke="#15803d" stroke-width="1.6"/>
 <text x="40" y="293" font-size="15" fill="#0f172a">理解負債とは</text>
-<rect x="30" y="310" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<rect x="30" y="310" width="300" height="34" rx="6" fill="#f8fafc" stroke="#a21caf" stroke-width="1.6"/>
 <text x="40" y="333" font-size="15" fill="#0f172a">Love駆動開発と呼びたいもの</text>
-<rect x="1170" y="190" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<rect x="1170" y="190" width="300" height="34" rx="6" fill="#f8fafc" stroke="#0e7490" stroke-width="1.6"/>
 <text x="1180" y="213" font-size="15" fill="#0f172a">AI の弱点を使い、コアは自分で書く</text>
-<rect x="1170" y="230" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<rect x="1170" y="230" width="300" height="34" rx="6" fill="#f8fafc" stroke="#b91c1c" stroke-width="1.6"/>
 <text x="1180" y="253" font-size="15" fill="#0f172a">AI 協働状況のテスト</text>
-<path d="M570,266 C430,266 470,207.0 330,207.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,266 C430,266 470,287.0 330,287.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,266 C430,266 470,247.0 330,247.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,332 C430,332 470,207.0 330,207.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,332 C430,332 470,327.0 330,327.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M930,332 C1070,332 1030,207.0 1160,207.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,202.0 L1170,207.0 L1156,212.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M570,398 C430,398 470,247.0 330,247.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M930,398 C1070,398 1030,247.0 1160,247.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,242.0 L1170,247.0 L1156,252.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,464 C1070,464 1030,207.0 1160,207.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,202.0 L1170,207.0 L1156,212.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M570,266 C430,266 470,207.0 330,207.0" fill="none" stroke="#1d4ed8" stroke-opacity=".8" stroke-width="1.4"/>
+<path d="M570,266 C430,266 470,287.0 330,287.0" fill="none" stroke="#15803d" stroke-opacity=".8" stroke-width="1.4"/>
+<path d="M570,266 C430,266 470,247.0 330,247.0" fill="none" stroke="#c2410c" stroke-opacity=".8" stroke-width="1.4"/>
+<path d="M570,332 C430,332 470,207.0 330,207.0" fill="none" stroke="#1d4ed8" stroke-opacity=".8" stroke-width="1.4"/>
+<path d="M570,332 C430,332 470,327.0 330,327.0" fill="none" stroke="#a21caf" stroke-opacity=".8" stroke-width="1.4"/>
+<path d="M930,332 C1070,332 1030,207.0 1160,207.0" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M1156,202.0 L1170,207.0 L1156,212.0" fill="none" stroke="#0e7490" stroke-width="1.5"/>
+<path d="M570,398 C430,398 470,247.0 330,247.0" fill="none" stroke="#c2410c" stroke-opacity=".8" stroke-width="1.4"/>
+<path d="M930,398 C1070,398 1030,247.0 1160,247.0" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M1156,242.0 L1170,247.0 L1156,252.0" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+<path d="M930,464 C1070,464 1030,207.0 1160,207.0" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M1156,202.0 L1170,207.0 L1156,212.0" fill="none" stroke="#0e7490" stroke-width="1.5"/>
 <rect x="570" y="190" width="360" height="324" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="750.0" y="226" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">理解負債</text><line x1="570" y1="242" x2="930" y2="242" stroke="#334155" stroke-width="2"/>
 <text x="586" y="272" font-size="18" fill="#0f172a">理解負債を、借りとして見る()  <tspan fill="#94a3b8" font-size="15">問い 2</tspan></text>
