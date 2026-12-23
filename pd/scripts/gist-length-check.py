@@ -112,7 +112,8 @@ def four_elements(paras, kind, text=""):
     else:
         m = re.search(r"<h1[^>]*>(.*?)</h1>", text, re.S)
         title = m.group(1) if m else ""
-        bad = [j for j in JARGON if j in "".join(paras) and j not in title]  # 題そのものの語は種類の名と見ない
+        body = "".join(paras).replace("ナレッジタイプ・", "")  # ほかの見方と並べて題材にしている所（ナレッジタイプ・C4・…）は数えない
+        bad = [j for j in JARGON if j in body and j not in title]  # 題そのものの語は種類の名と見ない
         if bad:
             missing.append(f"種類の名だけの言い方「{'・'.join(bad)}」")
     if kind != "map":
