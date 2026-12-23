@@ -35,13 +35,13 @@
 | `business-words.html` | Love駆動開発：事業の言葉は、どこで誤解されるか | 1.037 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.010（+27） |
 | `creation-framework-use.html` | 創造の現状分析フレームワーク（やり方） — 物事のいまどこで何が起きているかを、三つの手順で見る | 1.017 | = | 随時更新中（ベータ版） | ○ | 1.015・12-23（+2） | - | - | 12-22・1.010（+8） |
 | `creation-framework.html` | 創造の現状分析フレームワークとは — 物事が生まれる動きを、五つの語で見る枠 | 1.022 | = | 随時更新中（ベータ版） | ○ | 1.020・12-23（+2） | - | - | 12-22・1.006（+17） |
-| `ldd-concept.html` | Love駆動開発の定義 — 何を駆動源と見て、何を指す名前か | 1.019 | 1.018 | 随時更新中（ベータ版） | ○ | - | - | - | 12-21・1.002（+18） |
+| `ldd-concept.html` | Love駆動開発の定義 — 何を駆動源と見て、何を指す名前か | 1.020 | 1.018 | 随時更新中（ベータ版） | ○ | - | - | - | 12-21・1.002（+19） |
 | `ldd-creation.html` | Love駆動開発：創造は、どんな形をしているのか | 1.025 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.008（+17） |
 | `ldd-physics.html` | Love駆動開発：物理と、構造はどこまで似ているか | 1.025 | = | 随時更新中（ベータ版） | ○ | 1.002・12-14（+23） | - | - | 12-16・1.010（+15） |
 | `ldd-unconscious.html` | Love駆動開発：無意識とは | 1.026 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.008（+18） |
 | `ldd-viewpoints.html` | Love駆動開発：五つの視点で見る | 1.036 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.014（+22） |
 | `love-driven-dev-refs.html` | Love駆動開発と呼びたいもの：出典と参照 | 1.027 | = | 随時更新中（ベータ版） | ○ | 1.019・12-21（+8） | - | - | 12-16・1.008（+19） |
-| `love-driven-dev.html` | Love駆動開発と呼びたいもの β | 1.438 | = | 随時更新中（ベータ版） | ○ | 1.289・12-04（+149） | - | - | 12-14・1.378（+60） |
+| `love-driven-dev.html` | Love駆動開発と呼びたいもの β | 1.439 | 1.438 | 随時更新中（ベータ版） | ○ | 1.289・12-04（+150） | - | - | 12-14・1.378（+61） |
 | `love-trajectory.html` | 私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする | 1.039 | = | 随時更新中（ベータ版） | ○ | 1.006・12-03（+33） | 1.006→1.015・12-14（+24） | - | 12-13・1.015（+24） |
 | `project-word-misreadings.html` | プロジェクトの語は、どこで取り違えられるか | 1.004 | = | 随時更新中（ベータ版） | ○ | - | - | - | - |
 | `psyche-asis-summary.html` | 心の現状分析手法（まとめ） | 1.037 | = | 随時更新中（ベータ版） | ○ | 1.013・12-14（+24） | - | 1.009・12-13（+28） | 12-22・1.037（+1） |
@@ -75,7 +75,7 @@
 | `boundary-objects-ai.html` | 境界物の論を、AI と働く場に当てる | 1.014 | = | 工事中 | × | - | - | - | - |
 | `boundary-objects.html` | 境界物とは | 1.016 | 1.015 | 工事中 | × | - | - | - | - |
 | `breath-filter.html` | 聞こえていなかった呼吸の音 | 1.036 | = | 随時更新中（ベータ版） | × | 1.011・12-02（+25） | 1.011→1.035・12-21（+1） | - | - |
-| `business-design-syllabus.html` | Love駆動開発は、事業構想の授業になるか | 1.064 | = | 工事中 | × | 1.027・12-04（+37） | 1.027→1.041・12-14（+23） | - | - |
+| `business-design-syllabus.html` | Love駆動開発は、事業構想の授業になるか | 1.065 | 1.064 | 工事中 | × | 1.027・12-04（+38） | 1.027→1.041・12-14（+24） | - | - |
 | `c4-model.html` | C4 モデルとは | 1.022 | = | 工事中 | × | - | - | - | - |
 | `capacity-after-ai.html` | AI の時代に、差になるスキルは何か | 1.037 | = | 工事中 | × | 1.009・12-02（+28） | - | - | - |
 | `cognitive-abilities.html` | 頭脳の能力とされてきたもの | 1.045 | 1.044 | 工事中 | × | 1.013・12-02（+32） | - | - | - |
@@ -173,7 +173,7 @@
 | `ninja-mind.html` | 忍術の伝書に書かれた、心の持ち方 | 1.024 | = | 工事中 | × | 1.007・12-14（+17） | - | - | - |
 | `no-road-ahead.html` | 時間とは：時間の向き - 僕の前に道はない | 1.058 | 1.057 | 工事中 | × | 1.021・12-04（+37） | 1.021→1.031・12-14（+27） | - | - |
 | `nonaka-complement-hs.html` | やさしく読む 野中の知識創造 | 1.035 | = | 工事中 | × | 1.005・12-03（+30） | 1.005→1.033・12-21（+2） | - | - |
-| `nonaka-complement.html` | 野中郁次郎の理想を目指すとき、どこに気をつけるか | 1.070 | = | 工事中 | × | 1.023・12-03（+47） | 1.023→1.039・12-14（+31） | - | - |
+| `nonaka-complement.html` | 野中郁次郎の理想を目指すとき、どこに気をつけるか | 1.071 | 1.070 | 工事中 | × | 1.023・12-03（+48） | 1.023→1.039・12-14（+32） | - | - |
 | `nondual.html` | 不二（非二元）とは | 1.061 | = | 工事中 | × | 1.022・12-03（+39） | - | - | - |
 | `orthogonal-axis-tools.html` | 直交する軸とは | 1.038 | = | 工事中 | × | 1.005・12-01（+33） | 1.035→1.036・12-22（+2） | - | - |
 | `peirce-love-abduction.html` | パースの創造的な愛と、アブダクション | 1.064 | = | 工事中 | × | 1.023・12-03（+41） | 1.023→1.036・12-14（+28） | - | 11-14・1.003（+61） |
@@ -289,7 +289,7 @@
 | `ldd-physics-en.html` | Love-Driven Development: How far does it resemble physics in structure? | = | Updated over time (beta) | ○ | 12-16 |
 | `ldd-unconscious-en.html` | Love-Driven Development: What is the unconscious? | = | Updated over time (beta) | ○ | 12-16 |
 | `ldd-viewpoints-en.html` | Love-Driven Development: Seen from five viewpoints | = | Updated over time (beta) | ○ | 12-16 |
-| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | = | Updated over time (beta) | ○ | 12-14 |
+| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | ≠ | Updated over time (beta) | ○ | 12-14 |
 | `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | = | Updated over time (beta) | ○ | 12-16 |
 | `psyche-asis-en.html` | People Side of Current State Analysis: Five Views of the Mind | = | Updated over time (beta) | ○ | 12-22 |
 | `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 |
