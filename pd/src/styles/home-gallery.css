@@ -253,8 +253,7 @@ body.is-scrolled #hero::before {
 .hero-gallery__art--julia > img,
 .hero-gallery__art--debt > img,
 .hero-gallery__art--stage-words > img,
-.hero-gallery__art--psyche > img,
-.hero-gallery__art--creation > img {
+.hero-gallery__art--psyche > img {
     position: absolute;
     inset: 12% 0 0;
     width: 100%;
@@ -311,7 +310,8 @@ body.is-scrolled #hero::before {
     opacity: 0;
 }
 
-.hero-gallery__art--ldd {
+.hero-gallery__art--ldd,
+.hero-gallery__art--creation {
     mask-image: linear-gradient(to bottom, transparent, black 24%, black 71%, transparent);
 }
 
@@ -323,12 +323,21 @@ body.is-scrolled #hero::before {
     object-position: center;
 }
 
-.hero-gallery__art--ldd .hero-gallery__canvas {
+/* 静止画は、描画の最初の場面を写したもの。高さを描画に合わせ、左右は切る */
+.hero-gallery__art--creation > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+:is(.hero-gallery__art--ldd, .hero-gallery__art--creation) .hero-gallery__canvas {
     inset: 0;
     height: 100%;
 }
 
-.hero-gallery__art--ldd[data-preview-ready] > img {
+:is(.hero-gallery__art--ldd, .hero-gallery__art--creation)[data-preview-ready] > img {
     opacity: 0;
 }
 
@@ -582,6 +591,11 @@ html[lang="en"] #hero .hero-notice p {
 
     #hero .about-trigger {
         width: 38px;
+    }
+
+    /* 狭い幅では、線の粒が問いと行き先の題のすぐ後ろに来るので、薄くする */
+    .hero-gallery__art--creation {
+        opacity: 0.62;
     }
 
     /* 狭い幅では、虫眼鏡と吹き出しのボタンを細くして、題の i に重ねない（2026-12-10・サイト内を探すを足した） */
