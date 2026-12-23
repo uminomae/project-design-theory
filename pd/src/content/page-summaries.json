@@ -2007,7 +2007,20 @@
      "label": "今の答え",
      "text": "違って見えるところは、いまのところ二つに集まっています。Love と呼びたいものに善い・悪いの物差しが当たらないのかもしれない、と見ているところと、プロジェクトの見方なのに手順の形をとらないところです。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Love-Driven Development: Where It Looks Different from Other People's Theories",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Freud, Peirce and Wilber have all written about love, or about what moves people. Where does the view of Love-Driven Development look close to them, and where does it look different?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The places that look different gather, for now, into two: it sees the yardsticks of good and bad as perhaps not applying to what I want to call Love, and, although it is a way of seeing projects, it does not take the form of a procedure."
+     }
+    ]
+   }
   },
   "reader/ldd-concept.html": {
    "title": "Love駆動開発の定義",
@@ -3285,7 +3298,7 @@
     },
     {
      "label": "今の答え",
-     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 267 枚のうち 265 枚）。そのページだけの部品を持つのは 30 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
+     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 268 枚のうち 266 枚）。そのページだけの部品を持つのは 30 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
     }
    ]
   },
@@ -3379,7 +3392,7 @@
     },
     {
      "label": "今の答え",
-     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 267 枚のうち 263 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、概念ページの図に使う «区別» と記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
+     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 268 枚のうち 264 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、概念ページの図に使う «区別» と記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
     }
    ]
   },

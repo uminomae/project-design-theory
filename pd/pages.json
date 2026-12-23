@@ -4090,6 +4090,28 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/ldd-compare-en.html",
+   "path": "pd/reader/ldd-compare-en.html",
+   "title": "Love-Driven Development: Where It Looks Different from Other People's Theories | Project Design",
+   "lang": "en",
+   "knowledgeType": "test",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "reference",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/ldd-compare.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-love-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/ldd-compare.html",
    "path": "pd/reader/ldd-compare.html",
    "title": "Love駆動開発：ほかの人の論と、どこが違って見えるか | プロジェクトデザイン",
@@ -4099,7 +4121,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "reference",
    "status": "draft",
-   "version": "1.001",
+   "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
@@ -4869,6 +4891,7 @@
     "https://uminomae.github.io/project-design-theory/reader/influences-management.html",
     "https://uminomae.github.io/project-design-theory/reader/influences-psychology.html",
     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-compare-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-creation-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-development-en.html",

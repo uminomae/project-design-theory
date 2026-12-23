@@ -1569,7 +1569,16 @@ The body of this chapter has been moved to a separate page.
 
 <a id="ldd-development-answer"></a>At the head of the second half, we asked again what the word development points to. Here, for now, is what can be said from the chapters so far in answer to the question in this part's title.
 
-Following the answer of the first half, what moves the whole of what is called development may be the gap, the lack, between what I want to call Love and oneself (the chapter "[That is the driving source of projects](#ldd-conclusion)"). What people can do within it is to check the words and numbers they have received before applying theories or instructions (arranging the input). How to use this is in the chapter "[How can the words of development be checked without cutting them off from the field?](#ldd-screen)", and its effects are in the chapter "[What changes when the input is arranged?](#ldd-effects)".
+Following the answer of the first half, what moves the whole of what is called development may be the gap, the lack, between what I want to call Love and oneself (the chapter "[That is the driving source of projects](#ldd-conclusion)"). What people can do within it is to check the words and numbers they have received before applying theories or instructions (arranging the input).
+
+How to check, its effects, and the situations for using it are gathered on the page of the way of doing it.
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ldd-input-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love-Driven Development: Arranging the Input</span><span class="reader-linkcard__sub">A way of checking the words and numbers one has received, without cutting them off from the field, before applying theories or instructions.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-input-en.html</span></span>
+</a>
+</div>
 
 ### Checking and fixing, and self-renewal
 
@@ -1588,7 +1597,7 @@ The body of this section has been moved to a separate page.
 
 <!--MOVED-ANCHORS:ldd-concept-en.html-->
 
-🚧 The answer of the second half is under construction. That is the second half, whose theme was development.
+That is the second half, whose theme was development.
 
 ## What is still not known
 
@@ -1805,6 +1814,7 @@ Do not use it as a standard for judging, and do not recommend it. First write wh
 | What the ideas of management studies have seen as the driving source of projects, and how Love-Driven Development reads it (a chapter of Part 1 and a fold of Part 6, moved out) | [What Has Management Studies Seen as the Driving Source?](ldd-drivers-en.html) |
 | Development as Love-Driven Development sees it, and its breadth (a chapter of Part 7, moved out) | [How It Sees Development](ldd-development-en.html) |
 | How to train the mind, and how to practice (a chapter of Part 8, moved out) | [Training and Practice](ldd-practice-en.html) |
+| Where it looks close to other people's theories, and where it looks different (a closing chapter, moved out) | [Where It Looks Different from Other People's Theories](ldd-compare-en.html) |
 | Checking the words one has received, with vision, the words of the mind and value creation (a chapter of Part 7, moved out) | [Where are the words of business misunderstood?](business-words-en.html) |
 | Seen from education, computer science, philosophy, Zen and mathematics (five chapters of Part 8, moved out) | [Love-Driven Development seen from five viewpoints](ldd-viewpoints-en.html) |
 | The five stages of creation, and cases with a similar shape across 30 fields (a chapter of Part 2, moved out) | [What shape does creation take?](ldd-creation-en.html) |
@@ -1834,28 +1844,16 @@ Do not use it as a standard for judging, and do not recommend it. First write wh
 
 <a id="ldd-compare"></a>Where does this reader's way of seeing look close to other people's theories, and where does it look different?
 
-🚧 Under construction: this chapter is still trying out how to line this reader up with other people's theories. The table, and the two summaries below it, will change. Other theories will be added to the table after their original sources are checked.
+The places that look different gather, for now, into two: it sees the yardsticks of good and bad as perhaps not applying to what I want to call Love, and, although it is a way of seeing projects, it does not take the form of a procedure.
 
-In the main text, several chapters have set it beside other people's theories. Here they are gathered into one table. The content is in each chapter.
+The body of this chapter has been moved to a separate page.
 
-<div class="tablefit cols-3">
-
-| Theory set beside it <span class="nw">(chapter in the main text)</span> | <span class="nw">Where it</span> <span class="nw">looks close</span> | <span class="nw">Where it looks</span> <span class="nw">different</span> |
-|---|---|---|
-| The ideas of management studies ([What has management studies seen as the driving source?](ldd-drivers-en.html#ldd-management), [Definition of Love-Driven Development](ldd-concept-en.html#ldd-what)) | Every idea is seen as the right answer in the situations where it works | It looks one step further for why goals, motivation and visions arise |
-| Freud's reply to Einstein ([What is what I want to call Love not?](ldd-love-en.html#ldd-love-not)) | He writes that the love drive that seeks to make a particular other one's own borrows, mixed in, the drive that seeks to dominate | Freud writes of the two as separate drives. pjdhiro guesses that things like the desire for power and the desire to dominate are also one aspect of Love |
-| Peirce's "evolutionary love" ([How did others write about the same thing?](#ldd-agapasm)) | It does not grow through intention or effort alone. Things are drawn before they take form. It embraces even what is opposed, as one aspect | Peirce's love has a good destination. pjdhiro asks, "Might there be no good and bad, no rationality?" Peirce argued it as a cosmology; this reader starts from pjdhiro's experience |
-| Wilber's integral theory (the fold in [Is Love-Driven Development the name of a method?](ldd-concept-en.html#ldd-wilber)) | Before one notices, the previous moment is already given. The inside and outside of one person and of a group unfold at the same time | Wilber divides Eros and Agape under two names and gives Eros a direction. pjdhiro treats both, left vague, as what I want to call Love |
-| Four streams of philosophy ([Seen from philosophy](#ldd-philosophy)) | Within the chapter, for each stream, where it looks close and where it looks different are lined up | (within the chapter) |
-| The discussion of Teal organizations ([What is this view good for, and in what situations is it useful?](#ldd-use)) | It sees that every stage has situations it fits well | Not yet lined up |
-
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ldd-compare-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love-Driven Development: Where It Looks Different from Other People's Theories</span><span class="reader-linkcard__sub">Set beside management studies, Freud, Peirce, Wilber and philosophy, one table lines up where it looks close and where it looks different.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-compare-en.html</span></span>
+</a>
 </div>
-
-### The places where it looks different gather, for now, into two
-
-One is that it sees the yardsticks of good and bad as perhaps not applying to what I want to call Love. Freud divides drives into two (while warning against applying them too hastily to good and evil, and writing that both are indispensable), Wilber divides it under two names, and Peirce gives love a good destination. This reader does not divide it there, and leaves it under one name. This view is placed, as a question, in "[Open questions](ldd-love-en.html#ldd-love-good-evil)" of "What I Want to Call Love".
-
-The other is that, although it is a way of seeing projects, it does not take the form of a procedure. What this reader writes about is the structure and process of phenomena, and pjdhiro says that Love-Driven Development is "both the analysis of phenomena and dealing with them" ([How It Sees Development](ldd-development-en.html#ldd-development)).
 
 ## How I came to this question — background and history
 

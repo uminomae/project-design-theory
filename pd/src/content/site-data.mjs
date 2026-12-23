@@ -868,7 +868,7 @@ export const TRANSLATIONS = {
     "shelfItem.loveTrajectory": "A Year of Making the App Called Me Readable",
     "shelfItem.businessWords": "<a href=\"./reader/business-words-en.html\" hreflang=\"en\">Love-Driven Development: Where Are the Words of Business Misunderstood?</a>",
     "shelfItem.lddConcept": "<a href=\"./reader/ldd-concept-en.html\" hreflang=\"en\">Definition of Love-Driven Development (🚧 under construction)</a>",
-    "shelfItem.lddCompare": "<a href=\"./reader/ldd-compare.html\">Love-Driven Development: Where It Looks Different from Other People's Theories (in Japanese)</a>",
+    "shelfItem.lddCompare": "<a href=\"./reader/ldd-compare-en.html\" hreflang=\"en\">Love-Driven Development: Where It Looks Different from Other People's Theories (🚧 under construction)</a>",
     "shelfItem.lddDrivers": "<a href=\"./reader/ldd-drivers-en.html\" hreflang=\"en\">Love-Driven Development: What Has Management Studies Seen as the Driving Source? (🚧 under construction)</a>",
     "shelfItem.lddLove": "<a href=\"./reader/ldd-love-en.html\" hreflang=\"en\">Love-Driven Development: What I Want to Call Love (🚧 under construction)</a>",
     "shelfItem.lddDevelopment": "<a href=\"./reader/ldd-development-en.html\" hreflang=\"en\">Love-Driven Development: How It Sees Development (🚧 under construction)</a>",
