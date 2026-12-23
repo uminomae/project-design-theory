@@ -2,9 +2,9 @@
 
 - 図の種類：UML のクラス図のつながりを、一つのページから階層にたどったもの（フル版）
 - 始まり：「進め方のデザイン」
-- 読み物：202 枚（うち UML の印を持つもの 158 枚）。届くもの：201 枚（始まりのページを除く）
-- たどる回数ごとの枚数：1 回 16 枚・2 回 117 枚・3 回 67 枚・4 回 1 枚
-- ページどうしのつながり：1371 組。図に描く線は、いちばん近い道だけ
+- 読み物：202 枚（うち UML の印を持つもの 159 枚）。届くもの：201 枚（始まりのページを除く）
+- たどる回数ごとの枚数：1 回 16 枚・2 回 119 枚・3 回 65 枚・4 回 1 枚
+- ページどうしのつながり：1378 組。図に描く線は、いちばん近い道だけ
 - どこからも辿れないページ：無し
 - 読み取りの出どころ：system の印と、読み物の正本の印・本文のリンク（pd/scripts/uml_system_map.py が組み立てのたびに描き直す）
 
@@ -16,7 +16,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="uml-system" viewBox="0 0 1952 4012" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="進め方のデザインから、サイト全体へのつながりを階層にたどった図。左の端に進め方のデザインがあり、二つの操作・操作でない章が指すページ・このページを指すページの四つに分かれる。そこから右へ、リンクをたどる回数ごとに、サイトの読み物が木の形に並ぶ。箱の色はページの種類を表す。どこからも辿れないページは、いちばん下に名が並ぶ。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="20" y="40.0" font-size="28" font-weight="bold" fill="#0f172a">「進め方のデザイン」から、サイト全体へのつながり</text>
-<text x="20" y="74.0" font-size="17" fill="#334155">このサイトの読み物 202 枚のうち、このページからリンクをたどって、ほかの 201 枚の全部に届く。つながりは全部で 1371 組あり、線はいちばん近い道だけを描いている。</text>
+<text x="20" y="74.0" font-size="17" fill="#334155">このサイトの読み物 202 枚のうち、このページからリンクをたどって、ほかの 201 枚の全部に届く。つながりは全部で 1378 組あり、線はいちばん近い道だけを描いている。</text>
 <rect x="20" y="96" width="18" height="14" rx="3" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
 <text x="44" y="108.0" font-size="14" fill="#334155">標準ライブラリ</text>
 <rect x="166.0" y="96" width="18" height="14" rx="3" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
@@ -38,8 +38,8 @@
 <path d="M1116.0,103 h34" stroke="#334155" stroke-width="1.2" stroke-dasharray="4 3"/>
 <text x="1156.0" y="108.0" font-size="14" fill="#334155">本文のリンク</text>
 <text x="811.0" y="156.0" font-size="16" text-anchor="middle" font-weight="bold" fill="#64748b">1 回たどる：16 枚</text>
-<text x="1141.0" y="156.0" font-size="16" text-anchor="middle" font-weight="bold" fill="#64748b">2 回たどる：117 枚</text>
-<text x="1471.0" y="156.0" font-size="16" text-anchor="middle" font-weight="bold" fill="#64748b">3 回たどる：67 枚</text>
+<text x="1141.0" y="156.0" font-size="16" text-anchor="middle" font-weight="bold" fill="#64748b">2 回たどる：119 枚</text>
+<text x="1471.0" y="156.0" font-size="16" text-anchor="middle" font-weight="bold" fill="#64748b">3 回たどる：65 枚</text>
 <text x="1801.0" y="156.0" font-size="16" text-anchor="middle" font-weight="bold" fill="#64748b">4 回たどる：1 枚</text>
 <rect x="680" y="181.5" width="262" height="17" rx="4" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.1"/>
 <text x="687" y="194.7" font-size="13" fill="#0f172a">区切りの長さ</text>
@@ -57,152 +57,157 @@
 <rect x="1340" y="307.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
 <text x="1347" y="320.7" font-size="13" fill="#0f172a">葛藤とは</text>
 </a>
-<a href="meeting.html">
-<rect x="1340" y="328.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
-<text x="1347" y="341.7" font-size="13" fill="#0f172a">会議とは</text>
-</a>
 <a href="negotiation.html">
-<rect x="1340" y="349.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
-<text x="1347" y="362.7" font-size="13" fill="#0f172a">交渉とは</text>
+<rect x="1340" y="328.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
+<text x="1347" y="341.7" font-size="13" fill="#0f172a">交渉とは</text>
 </a>
 <a href="nemawashi.html">
-<rect x="1340" y="370.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
-<text x="1347" y="383.7" font-size="13" fill="#0f172a">根回しとは</text>
+<rect x="1340" y="349.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
+<text x="1347" y="362.7" font-size="13" fill="#0f172a">根回しとは</text>
 </a>
-<path d="M1272,347.5 C1306,347.5 1306,316.0 1340,316.0" fill="none" stroke="#1d4ed8" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M1272,347.5 C1306,347.5 1306,337.0 1340,337.0" fill="none" stroke="#1d4ed8" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M1272,347.5 C1306,347.5 1306,358.0 1340,358.0" fill="none" stroke="#1d4ed8" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M1272,347.5 C1306,347.5 1306,379.0 1340,379.0" fill="none" stroke="#1d4ed8" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M1272,337.0 C1306,337.0 1306,316.0 1340,316.0" fill="none" stroke="#1d4ed8" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M1272,337.0 C1306,337.0 1306,337.0 1340,337.0" fill="none" stroke="#1d4ed8" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M1272,337.0 C1306,337.0 1306,358.0 1340,358.0" fill="none" stroke="#1d4ed8" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
 <a href="interpersonal-skills.html">
-<rect x="1010" y="339.0" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
-<text x="1017" y="352.2" font-size="13" fill="#0f172a">人間関係のスキルのガイド</text>
+<rect x="1010" y="328.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<text x="1017" y="341.7" font-size="13" fill="#0f172a">人間関係のスキルのガイド</text>
 </a>
 <a href="ai-society.html">
-<rect x="1340" y="391.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
-<text x="1347" y="404.7" font-size="13" fill="#0f172a">AI 社会への変わり目</text>
+<rect x="1340" y="370.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<text x="1347" y="383.7" font-size="13" fill="#0f172a">AI 社会への変わり目</text>
 </a>
-<path d="M1272,400.0 C1306,400.0 1306,400.0 1340,400.0" fill="none" stroke="#475569" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M1272,379.0 C1306,379.0 1306,379.0 1340,379.0" fill="none" stroke="#475569" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
 <a href="capacity-after-ai.html">
-<rect x="1010" y="391.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.1"/>
-<text x="1017" y="404.7" font-size="13" fill="#0f172a">AI の時代に、差になるスキルは何か</text>
+<rect x="1010" y="370.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.1"/>
+<text x="1017" y="383.7" font-size="13" fill="#0f172a">AI の時代に、差になるスキルは何か</text>
 </a>
 <a href="personality.html">
-<rect x="1340" y="412.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
-<text x="1347" y="425.7" font-size="13" fill="#0f172a">性格とは</text>
+<rect x="1340" y="391.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
+<text x="1347" y="404.7" font-size="13" fill="#0f172a">性格とは</text>
 </a>
-<path d="M1272,421.0 C1306,421.0 1306,421.0 1340,421.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+<path d="M1272,400.0 C1306,400.0 1306,400.0 1340,400.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
 <a href="defense-mechanisms.html">
-<rect x="1010" y="412.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
-<text x="1017" y="425.7" font-size="13" fill="#0f172a">心理的防衛機制とは</text>
+<rect x="1010" y="391.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
+<text x="1017" y="404.7" font-size="13" fill="#0f172a">心理的防衛機制とは</text>
 </a>
 <a href="subtraction-kinds.html">
-<rect x="1340" y="433.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
-<text x="1347" y="446.7" font-size="13" fill="#0f172a">引き算とは</text>
+<rect x="1340" y="412.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
+<text x="1347" y="425.7" font-size="13" fill="#0f172a">引き算とは</text>
 </a>
-<path d="M1272,442.0 C1306,442.0 1306,442.0 1340,442.0" fill="none" stroke="#1d4ed8" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M1272,421.0 C1306,421.0 1306,421.0 1340,421.0" fill="none" stroke="#1d4ed8" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
 <a href="reading-directions.html">
-<rect x="1010" y="433.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#be123c" stroke-width="1.1"/>
-<text x="1017" y="446.7" font-size="13" fill="#0f172a">Claude から LLM への申し送り</text>
+<rect x="1010" y="412.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#be123c" stroke-width="1.1"/>
+<text x="1017" y="425.7" font-size="13" fill="#0f172a">Claude から LLM への申し送り</text>
 </a>
 <a href="psychological-well-being.html">
-<rect x="1340" y="454.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#0891b2" stroke-width="1.1"/>
-<text x="1347" y="467.7" font-size="13" fill="#0f172a">心理的ウェルビーイングとは</text>
+<rect x="1340" y="433.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#0891b2" stroke-width="1.1"/>
+<text x="1347" y="446.7" font-size="13" fill="#0f172a">心理的ウェルビーイングとは</text>
 </a>
-<path d="M1272,463.0 C1306,463.0 1306,463.0 1340,463.0" fill="none" stroke="#0891b2" stroke-width="1.5"/>
+<path d="M1272,442.0 C1306,442.0 1306,442.0 1340,442.0" fill="none" stroke="#0891b2" stroke-width="1.5"/>
 <a href="self-realization.html">
-<rect x="1010" y="454.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
-<text x="1017" y="467.7" font-size="13" fill="#0f172a">自己実現とは</text>
+<rect x="1010" y="433.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
+<text x="1017" y="446.7" font-size="13" fill="#0f172a">自己実現とは</text>
 </a>
 <a href="anshin.html">
-<rect x="1010" y="475.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
-<text x="1017" y="488.7" font-size="13" fill="#0f172a">安心とは</text>
+<rect x="1010" y="454.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
+<text x="1017" y="467.7" font-size="13" fill="#0f172a">安心とは</text>
 </a>
 <a href="design-flow.html">
-<rect x="1010" y="496.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
-<text x="1017" y="509.7" font-size="13" fill="#0f172a">プロジェクトデザインのフロー</text>
+<rect x="1010" y="475.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<text x="1017" y="488.7" font-size="13" fill="#0f172a">プロジェクトデザインのフロー</text>
 </a>
 <a href="heart-sutra.html">
-<rect x="1010" y="517.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#0891b2" stroke-width="1.1"/>
-<text x="1017" y="530.7" font-size="13" fill="#0f172a">般若心経とは</text>
+<rect x="1010" y="496.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#0891b2" stroke-width="1.1"/>
+<text x="1017" y="509.7" font-size="13" fill="#0f172a">般若心経とは</text>
 </a>
 <a href="influences-psychology.html">
-<rect x="1010" y="538.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#4d7c0f" stroke-width="1.1"/>
-<text x="1017" y="551.7" font-size="13" fill="#0f172a">影響を受けた心理学</text>
+<rect x="1010" y="517.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#4d7c0f" stroke-width="1.1"/>
+<text x="1017" y="530.7" font-size="13" fill="#0f172a">影響を受けた心理学</text>
 </a>
 <a href="knowledge-map.html">
-<rect x="1010" y="559.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
-<text x="1017" y="572.7" font-size="13" fill="#0f172a">間にある概念</text>
+<rect x="1010" y="538.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<text x="1017" y="551.7" font-size="13" fill="#0f172a">間にある概念</text>
 </a>
 <a href="nondual.html">
-<rect x="1010" y="580.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
-<text x="1017" y="593.7" font-size="13" fill="#0f172a">不二（非二元）とは</text>
+<rect x="1010" y="559.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
+<text x="1017" y="572.7" font-size="13" fill="#0f172a">不二（非二元）とは</text>
 </a>
 <a href="shelf-mind.html">
-<rect x="1010" y="601.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
-<text x="1017" y="614.7" font-size="13" fill="#0f172a">心の動きを見るページ</text>
+<rect x="1010" y="580.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<text x="1017" y="593.7" font-size="13" fill="#0f172a">心の動きを見るページ</text>
 </a>
-<path d="M942,478.8 C976,478.8 976,347.5 1010,347.5" fill="none" stroke="#475569" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M942,478.8 C976,478.8 976,400.0 1010,400.0" fill="none" stroke="#b45309" stroke-width="1.5"/>
-<path d="M942,478.8 C976,478.8 976,421.0 1010,421.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
-<path d="M942,478.8 C976,478.8 976,442.0 1010,442.0" fill="none" stroke="#be123c" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M942,478.8 C976,478.8 976,463.0 1010,463.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
-<path d="M942,478.8 C976,478.8 976,484.0 1010,484.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
-<path d="M942,478.8 C976,478.8 976,505.0 1010,505.0" fill="none" stroke="#475569" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M942,478.8 C976,478.8 976,526.0 1010,526.0" fill="none" stroke="#0891b2" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M942,478.8 C976,478.8 976,547.0 1010,547.0" fill="none" stroke="#4d7c0f" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M942,478.8 C976,478.8 976,568.0 1010,568.0" fill="none" stroke="#475569" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M942,478.8 C976,478.8 976,589.0 1010,589.0" fill="none" stroke="#1d4ed8" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M942,478.8 C976,478.8 976,610.0 1010,610.0" fill="none" stroke="#475569" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,463.0 C976,463.0 976,337.0 1010,337.0" fill="none" stroke="#475569" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,463.0 C976,463.0 976,379.0 1010,379.0" fill="none" stroke="#b45309" stroke-width="1.5"/>
+<path d="M942,463.0 C976,463.0 976,400.0 1010,400.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+<path d="M942,463.0 C976,463.0 976,421.0 1010,421.0" fill="none" stroke="#be123c" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,463.0 C976,463.0 976,442.0 1010,442.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+<path d="M942,463.0 C976,463.0 976,463.0 1010,463.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+<path d="M942,463.0 C976,463.0 976,484.0 1010,484.0" fill="none" stroke="#475569" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,463.0 C976,463.0 976,505.0 1010,505.0" fill="none" stroke="#0891b2" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,463.0 C976,463.0 976,526.0 1010,526.0" fill="none" stroke="#4d7c0f" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,463.0 C976,463.0 976,547.0 1010,547.0" fill="none" stroke="#475569" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,463.0 C976,463.0 976,568.0 1010,568.0" fill="none" stroke="#1d4ed8" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,463.0 C976,463.0 976,589.0 1010,589.0" fill="none" stroke="#475569" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
 <a href="anxiety.html">
-<rect x="680" y="470.2" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
-<text x="687" y="483.4" font-size="13" fill="#0f172a">不安とは</text>
+<rect x="680" y="454.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
+<text x="687" y="467.7" font-size="13" fill="#0f172a">不安とは</text>
 </a>
+<rect x="1010" y="601.5" width="262" height="17" rx="0" fill="#ffffff" stroke="#334155" stroke-width="1.1"/>
+<text x="1017" y="614.7" font-size="13" fill="#0f172a">CPM（クリティカルパス法）</text>
 <rect x="1010" y="622.5" width="262" height="17" rx="0" fill="#ffffff" stroke="#334155" stroke-width="1.1"/>
-<text x="1017" y="635.7" font-size="13" fill="#0f172a">CPM（クリティカルパス法）</text>
+<text x="1017" y="635.5" font-size="12.4" fill="#0f172a">大きなソフトウェアの開発の管理（ロイス）</text>
 <rect x="1010" y="643.5" width="262" height="17" rx="0" fill="#ffffff" stroke="#334155" stroke-width="1.1"/>
-<text x="1017" y="656.5" font-size="12.4" fill="#0f172a">大きなソフトウェアの開発の管理（ロイス）</text>
+<text x="1017" y="656.7" font-size="13" fill="#0f172a">クリティカルチェーン（CCPM）</text>
 <rect x="1010" y="664.5" width="262" height="17" rx="0" fill="#ffffff" stroke="#334155" stroke-width="1.1"/>
-<text x="1017" y="677.7" font-size="13" fill="#0f172a">クリティカルチェーン（CCPM）</text>
+<text x="1017" y="677.7" font-size="13" fill="#0f172a">反復と増分の開発</text>
 <rect x="1010" y="685.5" width="262" height="17" rx="0" fill="#ffffff" stroke="#334155" stroke-width="1.1"/>
-<text x="1017" y="698.7" font-size="13" fill="#0f172a">反復と増分の開発</text>
+<text x="1017" y="698.7" font-size="13" fill="#0f172a">アジャイルの手法（総称）</text>
 <rect x="1010" y="706.5" width="262" height="17" rx="0" fill="#ffffff" stroke="#334155" stroke-width="1.1"/>
-<text x="1017" y="719.7" font-size="13" fill="#0f172a">アジャイルの手法（総称）</text>
+<text x="1017" y="719.7" font-size="13" fill="#0f172a">XP（エクストリーム・プログラミング）</text>
 <rect x="1010" y="727.5" width="262" height="17" rx="0" fill="#ffffff" stroke="#334155" stroke-width="1.1"/>
-<text x="1017" y="740.7" font-size="13" fill="#0f172a">XP（エクストリーム・プログラミング）</text>
+<text x="1017" y="740.7" font-size="13" fill="#0f172a">スクラム</text>
 <rect x="1010" y="748.5" width="262" height="17" rx="0" fill="#ffffff" stroke="#334155" stroke-width="1.1"/>
-<text x="1017" y="761.7" font-size="13" fill="#0f172a">スクラム</text>
+<text x="1017" y="761.7" font-size="13" fill="#0f172a">カンバン（ソフトウェア開発）</text>
 <rect x="1010" y="769.5" width="262" height="17" rx="0" fill="#ffffff" stroke="#334155" stroke-width="1.1"/>
-<text x="1017" y="782.7" font-size="13" fill="#0f172a">カンバン（ソフトウェア開発）</text>
+<text x="1017" y="781.6" font-size="9.9" fill="#0f172a">リーンのソフトウェア開発（アジャイルに足す・移る）</text>
 <rect x="1010" y="790.5" width="262" height="17" rx="0" fill="#ffffff" stroke="#334155" stroke-width="1.1"/>
-<text x="1017" y="802.6" font-size="9.9" fill="#0f172a">リーンのソフトウェア開発（アジャイルに足す・移る）</text>
+<text x="1017" y="803.7" font-size="13" fill="#0f172a">合う場（ホームグラウンド）で選ぶ</text>
 <rect x="1010" y="811.5" width="262" height="17" rx="0" fill="#ffffff" stroke="#334155" stroke-width="1.1"/>
-<text x="1017" y="824.7" font-size="13" fill="#0f172a">合う場（ホームグラウンド）で選ぶ</text>
+<text x="1017" y="824.7" font-size="13" fill="#0f172a">カネヴィン（状況の領域で見立てる）</text>
 <rect x="1010" y="832.5" width="262" height="17" rx="0" fill="#ffffff" stroke="#334155" stroke-width="1.1"/>
-<text x="1017" y="845.7" font-size="13" fill="#0f172a">カネヴィン（状況の領域で見立てる）</text>
+<text x="1017" y="845.7" font-size="13" fill="#0f172a">厄介な問題（wicked problems）</text>
 <rect x="1010" y="853.5" width="262" height="17" rx="0" fill="#ffffff" stroke="#334155" stroke-width="1.1"/>
-<text x="1017" y="866.7" font-size="13" fill="#0f172a">厄介な問題（wicked problems）</text>
-<rect x="1010" y="874.5" width="262" height="17" rx="0" fill="#ffffff" stroke="#334155" stroke-width="1.1"/>
-<text x="1017" y="886.9" font-size="10.8" fill="#0f172a">ハイブリッド（従来型とアジャイルの組み合わせ）</text>
-<path d="M942,757.0 C976,757.0 976,631.0 1010,631.0" fill="none" stroke="#334155" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M942,757.0 C976,757.0 976,652.0 1010,652.0" fill="none" stroke="#334155" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M942,757.0 C976,757.0 976,673.0 1010,673.0" fill="none" stroke="#334155" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M942,757.0 C976,757.0 976,694.0 1010,694.0" fill="none" stroke="#334155" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M942,757.0 C976,757.0 976,715.0 1010,715.0" fill="none" stroke="#334155" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M942,757.0 C976,757.0 976,736.0 1010,736.0" fill="none" stroke="#334155" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M942,757.0 C976,757.0 976,757.0 1010,757.0" fill="none" stroke="#334155" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M942,757.0 C976,757.0 976,778.0 1010,778.0" fill="none" stroke="#334155" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M942,757.0 C976,757.0 976,799.0 1010,799.0" fill="none" stroke="#334155" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M942,757.0 C976,757.0 976,820.0 1010,820.0" fill="none" stroke="#334155" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M942,757.0 C976,757.0 976,841.0 1010,841.0" fill="none" stroke="#334155" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M942,757.0 C976,757.0 976,862.0 1010,862.0" fill="none" stroke="#334155" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M942,757.0 C976,757.0 976,883.0 1010,883.0" fill="none" stroke="#334155" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<text x="1017" y="865.9" font-size="10.8" fill="#0f172a">ハイブリッド（従来型とアジャイルの組み合わせ）</text>
+<path d="M942,736.0 C976,736.0 976,610.0 1010,610.0" fill="none" stroke="#334155" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,736.0 C976,736.0 976,631.0 1010,631.0" fill="none" stroke="#334155" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,736.0 C976,736.0 976,652.0 1010,652.0" fill="none" stroke="#334155" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,736.0 C976,736.0 976,673.0 1010,673.0" fill="none" stroke="#334155" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,736.0 C976,736.0 976,694.0 1010,694.0" fill="none" stroke="#334155" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,736.0 C976,736.0 976,715.0 1010,715.0" fill="none" stroke="#334155" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,736.0 C976,736.0 976,736.0 1010,736.0" fill="none" stroke="#334155" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,736.0 C976,736.0 976,757.0 1010,757.0" fill="none" stroke="#334155" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,736.0 C976,736.0 976,778.0 1010,778.0" fill="none" stroke="#334155" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,736.0 C976,736.0 976,799.0 1010,799.0" fill="none" stroke="#334155" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,736.0 C976,736.0 976,820.0 1010,820.0" fill="none" stroke="#334155" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,736.0 C976,736.0 976,841.0 1010,841.0" fill="none" stroke="#334155" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,736.0 C976,736.0 976,862.0 1010,862.0" fill="none" stroke="#334155" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
 <a href="method-conditions.html">
-<rect x="680" y="748.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#be123c" stroke-width="1.1"/>
-<text x="687" y="761.7" font-size="13" fill="#0f172a">プロジェクト手法の適用条件</text>
+<rect x="680" y="727.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#be123c" stroke-width="1.1"/>
+<text x="687" y="740.7" font-size="13" fill="#0f172a">プロジェクト手法の適用条件</text>
 </a>
+<a href="meeting.html">
+<rect x="1010" y="874.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
+<text x="1017" y="887.7" font-size="13" fill="#0f172a">会議とは</text>
+</a>
+<a href="time.html">
+<rect x="1010" y="895.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
+<text x="1017" y="908.7" font-size="13" fill="#0f172a">時間とは</text>
+</a>
+<path d="M942,893.5 C976,893.5 976,883.0 1010,883.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+<path d="M942,893.5 C976,893.5 976,904.0 1010,904.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
 <a href="method-stages.html">
-<rect x="680" y="895.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#0f766e" stroke-width="1.1"/>
-<text x="687" y="907.6" font-size="9.9" fill="#0f172a">メンバーの自我の発達段階から、進め方をデザインする</text>
+<rect x="680" y="885.0" width="262" height="17" rx="4" fill="#ffffff" stroke="#0f766e" stroke-width="1.1"/>
+<text x="687" y="897.1" font-size="9.9" fill="#0f172a">メンバーの自我の発達段階から、進め方をデザインする</text>
 </a>
 <a href="plan.html">
 <rect x="680" y="916.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
@@ -214,9 +219,9 @@
 <path d="M612,557.5 C646,557.5 646,253.0 680,253.0" fill="none" stroke="#0f766e" stroke-width="1.5"/>
 <path d="M612,557.5 C646,557.5 646,274.0 680,274.0" fill="none" stroke="#0f766e" stroke-width="1.5"/>
 <path d="M612,557.5 C646,557.5 646,295.0 680,295.0" fill="none" stroke="#0f766e" stroke-width="1.5"/>
-<path d="M612,557.5 C646,557.5 646,478.8 680,478.8" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
-<path d="M612,557.5 C646,557.5 646,757.0 680,757.0" fill="none" stroke="#be123c" stroke-width="1.5"/>
-<path d="M612,557.5 C646,557.5 646,904.0 680,904.0" fill="none" stroke="#0f766e" stroke-width="1.5"/>
+<path d="M612,557.5 C646,557.5 646,463.0 680,463.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+<path d="M612,557.5 C646,557.5 646,736.0 680,736.0" fill="none" stroke="#be123c" stroke-width="1.5"/>
+<path d="M612,557.5 C646,557.5 646,893.5 680,893.5" fill="none" stroke="#0f766e" stroke-width="1.5"/>
 <path d="M612,557.5 C646,557.5 646,925.0 680,925.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
 <rect x="350" y="542.5" width="262" height="30" rx="4" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
 <text x="357" y="563.0" font-size="15.3" fill="#0f172a" font-weight="bold">一つの型で選ばず、組み合わせる()</text>
@@ -280,101 +285,96 @@
 <rect x="1010" y="1163.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
 <text x="1017" y="1176.7" font-size="13" fill="#0f172a">メタ認知とは</text>
 </a>
-<a href="time.html">
-<rect x="1340" y="1184.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
-<text x="1347" y="1197.7" font-size="13" fill="#0f172a">時間とは</text>
-</a>
-<path d="M1272,1193.0 C1306,1193.0 1306,1193.0 1340,1193.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
-<a href="no-road-ahead.html">
-<rect x="1010" y="1184.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.1"/>
-<text x="1017" y="1197.5" font-size="12.5" fill="#0f172a">時間とは：時間の向き - 僕の前に道はない</text>
-</a>
 <a href="psychological-safety-interpersonal.html">
-<rect x="1340" y="1205.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1.1"/>
-<text x="1347" y="1217.7" font-size="10.3" fill="#0f172a">心理的安全性を、人間関係のスキルの四つの段で読む</text>
+<rect x="1340" y="1184.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1.1"/>
+<text x="1347" y="1196.7" font-size="10.3" fill="#0f172a">心理的安全性を、人間関係のスキルの四つの段で読む</text>
 </a>
-<path d="M1272,1214.0 C1306,1214.0 1306,1214.0 1340,1214.0" fill="none" stroke="#7c3aed" stroke-width="1.5"/>
+<path d="M1272,1193.0 C1306,1193.0 1306,1193.0 1340,1193.0" fill="none" stroke="#7c3aed" stroke-width="1.5"/>
 <a href="psychological-safety.html">
-<rect x="1010" y="1205.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
-<text x="1017" y="1218.7" font-size="13" fill="#0f172a">心理的安全性とは</text>
+<rect x="1010" y="1184.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
+<text x="1017" y="1197.7" font-size="13" fill="#0f172a">心理的安全性とは</text>
 </a>
 <a href="shelf-number.html">
-<rect x="1340" y="1226.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
-<text x="1347" y="1239.7" font-size="13" fill="#0f172a">数と回転を見るページ</text>
+<rect x="1340" y="1205.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<text x="1347" y="1218.7" font-size="13" fill="#0f172a">数と回転を見るページ</text>
 </a>
-<path d="M1272,1235.0 C1306,1235.0 1306,1235.0 1340,1235.0" fill="none" stroke="#475569" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M1272,1214.0 C1306,1214.0 1306,1214.0 1340,1214.0" fill="none" stroke="#475569" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
 <a href="shelf-love.html">
-<rect x="1010" y="1226.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
-<text x="1017" y="1239.7" font-size="13" fill="#0f172a">Love と駆動源を見るページ</text>
+<rect x="1010" y="1205.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<text x="1017" y="1218.7" font-size="13" fill="#0f172a">Love と駆動源を見るページ</text>
 </a>
 <a href="breath-filter.html">
-<rect x="1340" y="1247.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#4d7c0f" stroke-width="1.1"/>
-<text x="1347" y="1260.7" font-size="13" fill="#0f172a">聞こえていなかった呼吸の音</text>
+<rect x="1340" y="1226.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#4d7c0f" stroke-width="1.1"/>
+<text x="1347" y="1239.7" font-size="13" fill="#0f172a">聞こえていなかった呼吸の音</text>
 </a>
-<path d="M1272,1256.0 C1306,1256.0 1306,1256.0 1340,1256.0" fill="none" stroke="#4d7c0f" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M1272,1235.0 C1306,1235.0 1306,1235.0 1340,1235.0" fill="none" stroke="#4d7c0f" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
 <a href="shelf-self.html">
-<rect x="1010" y="1247.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
-<text x="1017" y="1260.7" font-size="13" fill="#0f172a">自我を見るページ</text>
+<rect x="1010" y="1226.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<text x="1017" y="1239.7" font-size="13" fill="#0f172a">自我を見るページ</text>
 </a>
 <a href="../ai-collab/ai-comprehension-debt.html">
-<rect x="1010" y="1268.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#0f766e" stroke-width="1.1"/>
-<text x="1017" y="1281.7" font-size="13" fill="#0f172a">AI と理解負債</text>
+<rect x="1010" y="1247.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#0f766e" stroke-width="1.1"/>
+<text x="1017" y="1260.7" font-size="13" fill="#0f172a">AI と理解負債</text>
 </a>
 <a href="business-design-syllabus.html">
-<rect x="1010" y="1289.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#be123c" stroke-width="1.1"/>
-<text x="1017" y="1302.6" font-size="12.8" fill="#0f172a">Love駆動開発は、事業構想の授業になるか</text>
+<rect x="1010" y="1268.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#be123c" stroke-width="1.1"/>
+<text x="1017" y="1281.6" font-size="12.8" fill="#0f172a">Love駆動開発は、事業構想の授業になるか</text>
 </a>
 <a href="comprehension-debt.html">
-<rect x="1010" y="1310.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.1"/>
-<text x="1017" y="1322.9" font-size="10.9" fill="#0f172a">昔から積もった理解負債は、AI で清算されるのか</text>
+<rect x="1010" y="1289.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.1"/>
+<text x="1017" y="1301.9" font-size="10.9" fill="#0f172a">昔から積もった理解負債は、AI で清算されるのか</text>
 </a>
 <a href="creation-framework-use.html">
-<rect x="1010" y="1331.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#0f766e" stroke-width="1.1"/>
-<text x="1017" y="1344.7" font-size="13" fill="#0f172a">創造の現状分析フレームワーク（やり方）</text>
+<rect x="1010" y="1310.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#0f766e" stroke-width="1.1"/>
+<text x="1017" y="1323.7" font-size="13" fill="#0f172a">創造の現状分析フレームワーク（やり方）</text>
 </a>
 <a href="debt.html">
-<rect x="1010" y="1352.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
-<text x="1017" y="1365.7" font-size="13" fill="#0f172a">負債とは</text>
+<rect x="1010" y="1331.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
+<text x="1017" y="1344.7" font-size="13" fill="#0f172a">負債とは</text>
 </a>
 <a href="debt-shapes.html">
-<rect x="1010" y="1373.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1.1"/>
-<text x="1017" y="1386.5" font-size="12.4" fill="#0f172a">負債の形を、技術・経営・心・理解に当てる</text>
+<rect x="1010" y="1352.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1.1"/>
+<text x="1017" y="1365.5" font-size="12.4" fill="#0f172a">負債の形を、技術・経営・心・理解に当てる</text>
 </a>
 <a href="enneagram.html">
-<rect x="1010" y="1394.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
-<text x="1017" y="1407.7" font-size="13" fill="#0f172a">エニアグラムとは</text>
+<rect x="1010" y="1373.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
+<text x="1017" y="1386.7" font-size="13" fill="#0f172a">エニアグラムとは</text>
 </a>
 <a href="fear-stages-personality.html">
-<rect x="1010" y="1415.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1.1"/>
-<text x="1017" y="1428.1" font-size="11.3" fill="#0f172a">恐れから、自我の発達段階と性格をつないでみる</text>
+<rect x="1010" y="1394.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1.1"/>
+<text x="1017" y="1407.1" font-size="11.3" fill="#0f172a">恐れから、自我の発達段階と性格をつないでみる</text>
 </a>
 <a href="holding.html">
-<rect x="1010" y="1436.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.1"/>
-<text x="1017" y="1449.7" font-size="13" fill="#0f172a">抱持とは</text>
+<rect x="1010" y="1415.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.1"/>
+<text x="1017" y="1428.7" font-size="13" fill="#0f172a">抱持とは</text>
 </a>
 <a href="insight.html">
-<rect x="1010" y="1457.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
-<text x="1017" y="1470.7" font-size="13" fill="#0f172a">洞察とは</text>
+<rect x="1010" y="1436.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
+<text x="1017" y="1449.7" font-size="13" fill="#0f172a">洞察とは</text>
 </a>
 <a href="ldd-creation.html">
-<rect x="1010" y="1478.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.1"/>
-<text x="1017" y="1491.0" font-size="11.1" fill="#0f172a">Love駆動開発：創造は、どんな形をしているのか</text>
+<rect x="1010" y="1457.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.1"/>
+<text x="1017" y="1470.0" font-size="11.1" fill="#0f172a">Love駆動開発：創造は、どんな形をしているのか</text>
 </a>
 <a href="ldd-input.html">
-<rect x="1010" y="1499.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#0f766e" stroke-width="1.1"/>
-<text x="1017" y="1512.7" font-size="13" fill="#0f172a">Love駆動開発：入力を整える</text>
+<rect x="1010" y="1478.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#0f766e" stroke-width="1.1"/>
+<text x="1017" y="1491.7" font-size="13" fill="#0f172a">Love駆動開発：入力を整える</text>
 </a>
 <a href="leadership.html">
-<rect x="1010" y="1520.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
-<text x="1017" y="1533.7" font-size="13" fill="#0f172a">リーダーシップとは</text>
+<rect x="1010" y="1499.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
+<text x="1017" y="1512.7" font-size="13" fill="#0f172a">リーダーシップとは</text>
 </a>
 <a href="loss-first.html">
-<rect x="1010" y="1541.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#0f766e" stroke-width="1.1"/>
-<text x="1017" y="1554.7" font-size="13" fill="#0f172a">何が失われないかを先に伝える</text>
+<rect x="1010" y="1520.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#0f766e" stroke-width="1.1"/>
+<text x="1017" y="1533.7" font-size="13" fill="#0f172a">何が失われないかを先に伝える</text>
 </a>
 <a href="mind-state-words.html">
-<rect x="1010" y="1562.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
-<text x="1017" y="1575.7" font-size="13" fill="#0f172a">心の状態で言葉はどう誤解されるのか</text>
+<rect x="1010" y="1541.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<text x="1017" y="1554.7" font-size="13" fill="#0f172a">心の状態で言葉はどう誤解されるのか</text>
+</a>
+<a href="no-road-ahead.html">
+<rect x="1010" y="1562.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.1"/>
+<text x="1017" y="1575.5" font-size="12.5" fill="#0f172a">時間とは：時間の向き - 僕の前に道はない</text>
 </a>
 <a href="nonaka-complement.html">
 <rect x="1010" y="1583.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#be123c" stroke-width="1.1"/>
@@ -421,25 +421,25 @@
 <path d="M942,1429.2 C976,1429.2 976,1130.0 1010,1130.0" fill="none" stroke="#b45309" stroke-width="1.5"/>
 <path d="M942,1429.2 C976,1429.2 976,1151.0 1010,1151.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
 <path d="M942,1429.2 C976,1429.2 976,1172.0 1010,1172.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
-<path d="M942,1429.2 C976,1429.2 976,1193.0 1010,1193.0" fill="none" stroke="#b45309" stroke-width="1.5"/>
-<path d="M942,1429.2 C976,1429.2 976,1214.0 1010,1214.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+<path d="M942,1429.2 C976,1429.2 976,1193.0 1010,1193.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+<path d="M942,1429.2 C976,1429.2 976,1214.0 1010,1214.0" fill="none" stroke="#475569" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
 <path d="M942,1429.2 C976,1429.2 976,1235.0 1010,1235.0" fill="none" stroke="#475569" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M942,1429.2 C976,1429.2 976,1256.0 1010,1256.0" fill="none" stroke="#475569" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M942,1429.2 C976,1429.2 976,1277.0 1010,1277.0" fill="none" stroke="#0f766e" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M942,1429.2 C976,1429.2 976,1298.0 1010,1298.0" fill="none" stroke="#be123c" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M942,1429.2 C976,1429.2 976,1319.0 1010,1319.0" fill="none" stroke="#b45309" stroke-width="1.5"/>
-<path d="M942,1429.2 C976,1429.2 976,1340.0 1010,1340.0" fill="none" stroke="#0f766e" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M942,1429.2 C976,1429.2 976,1361.0 1010,1361.0" fill="none" stroke="#1d4ed8" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M942,1429.2 C976,1429.2 976,1382.0 1010,1382.0" fill="none" stroke="#7c3aed" stroke-width="1.5"/>
-<path d="M942,1429.2 C976,1429.2 976,1403.0 1010,1403.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
-<path d="M942,1429.2 C976,1429.2 976,1424.0 1010,1424.0" fill="none" stroke="#7c3aed" stroke-width="1.5"/>
-<path d="M942,1429.2 C976,1429.2 976,1445.0 1010,1445.0" fill="none" stroke="#b45309" stroke-width="1.5"/>
-<path d="M942,1429.2 C976,1429.2 976,1466.0 1010,1466.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
-<path d="M942,1429.2 C976,1429.2 976,1487.0 1010,1487.0" fill="none" stroke="#b45309" stroke-width="1.5"/>
-<path d="M942,1429.2 C976,1429.2 976,1508.0 1010,1508.0" fill="none" stroke="#0f766e" stroke-width="1.5"/>
-<path d="M942,1429.2 C976,1429.2 976,1529.0 1010,1529.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
-<path d="M942,1429.2 C976,1429.2 976,1550.0 1010,1550.0" fill="none" stroke="#0f766e" stroke-width="1.5"/>
-<path d="M942,1429.2 C976,1429.2 976,1571.0 1010,1571.0" fill="none" stroke="#475569" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,1429.2 C976,1429.2 976,1256.0 1010,1256.0" fill="none" stroke="#0f766e" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,1429.2 C976,1429.2 976,1277.0 1010,1277.0" fill="none" stroke="#be123c" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,1429.2 C976,1429.2 976,1298.0 1010,1298.0" fill="none" stroke="#b45309" stroke-width="1.5"/>
+<path d="M942,1429.2 C976,1429.2 976,1319.0 1010,1319.0" fill="none" stroke="#0f766e" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,1429.2 C976,1429.2 976,1340.0 1010,1340.0" fill="none" stroke="#1d4ed8" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,1429.2 C976,1429.2 976,1361.0 1010,1361.0" fill="none" stroke="#7c3aed" stroke-width="1.5"/>
+<path d="M942,1429.2 C976,1429.2 976,1382.0 1010,1382.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+<path d="M942,1429.2 C976,1429.2 976,1403.0 1010,1403.0" fill="none" stroke="#7c3aed" stroke-width="1.5"/>
+<path d="M942,1429.2 C976,1429.2 976,1424.0 1010,1424.0" fill="none" stroke="#b45309" stroke-width="1.5"/>
+<path d="M942,1429.2 C976,1429.2 976,1445.0 1010,1445.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+<path d="M942,1429.2 C976,1429.2 976,1466.0 1010,1466.0" fill="none" stroke="#b45309" stroke-width="1.5"/>
+<path d="M942,1429.2 C976,1429.2 976,1487.0 1010,1487.0" fill="none" stroke="#0f766e" stroke-width="1.5"/>
+<path d="M942,1429.2 C976,1429.2 976,1508.0 1010,1508.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+<path d="M942,1429.2 C976,1429.2 976,1529.0 1010,1529.0" fill="none" stroke="#0f766e" stroke-width="1.5"/>
+<path d="M942,1429.2 C976,1429.2 976,1550.0 1010,1550.0" fill="none" stroke="#475569" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,1429.2 C976,1429.2 976,1571.0 1010,1571.0" fill="none" stroke="#b45309" stroke-width="1.5"/>
 <path d="M942,1429.2 C976,1429.2 976,1592.0 1010,1592.0" fill="none" stroke="#be123c" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
 <path d="M942,1429.2 C976,1429.2 976,1613.0 1010,1613.0" fill="none" stroke="#b45309" stroke-width="1.5"/>
 <path d="M942,1429.2 C976,1429.2 976,1634.0 1010,1634.0" fill="none" stroke="#b45309" stroke-width="1.5"/>

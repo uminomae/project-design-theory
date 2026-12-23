@@ -3406,6 +3406,27 @@
       "zoom_title": "進め方のデザインから、サイト全体へのつながりをたどった図"
     },
     {
+      "id": "method-stages-uml",
+      "page": "method-stages",
+      "anchor": "READER-method-stages.md の要点のすぐ後（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-method-stages.md の UML の印と章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-method-stages.svg",
+      "alt": "メンバーに合わせた進め方のデザインを、一つのクラスとして描いた図。行う人は、プロジェクトをデザインする人。操作は三つで、章の順に番号が付く。1. 進め方の部品を、段階の記述から組む（区切りの長さ・計画の置き方・決まりの示し方・決め方・不安への手当て・振り返りの六つに向ける）、2. 面ごとに混ぜて組む（先の時間の見え方・決まりとの付き合い方・不安の出方）、3. 環境の見立てと合わせる（環境の見立て）。左に、本文が指すページが並ぶ。",
+      "caption": "三つのやり方と、向ける先（印と章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_practice_marks.py（正本 md の印と章から作る）",
+      "updated": "2026-12-23",
+      "stale_when": "印・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "メンバーに合わせた進め方のデザインを、一つのクラスとして描いた図"
+    },
+    {
       "id": "stage-descriptions-definition",
       "page": "stage-descriptions",
       "anchor": "READER-stage-descriptions.md の冒頭の UML の印のすぐ後",

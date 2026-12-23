@@ -52,7 +52,7 @@
     <meta name="twitter:title" content="メンバーの自我の発達段階から、進め方をデザインする">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-06">
-    <meta property="article:modified_time" content="2026-12-22">
+    <meta property="article:modified_time" content="2026-12-23">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -72,7 +72,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/method-stages.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-06",
-          "dateModified": "2026-12-22",
+          "dateModified": "2026-12-23",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "プロジェクトマネジメントの手法"}, {"@type": "Thing", "name": "自我の発達段階"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -97,19 +97,19 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-22<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-23<br>
                 最終レビュー：全体：ChatGPT（GPT-6.2 Astra）・2026-12-12・<a href="https://github.com/uminomae/project-design-theory/blob/43ad83d8ea0eb3c371c361b7c9a29fb2802d677a/pd/knowledge/research/flow-patterns/READER-method-stages.md">ver. 1.023</a>／差分だけ：ChatGPT（GPT-6.2 Sol）・2026-12-21・<a href="https://github.com/uminomae/project-design-theory/compare/43ad83d8ea0e...85816ef78684">ver. 1.023→1.047 の変わった所</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/flow-patterns/READER-method-stages.md">GitHub の原稿</a><br>
                 注記：<b>まだ途中のページです。</b>
             </div>
             <header class="reader-hero">
-                <h1>メンバーの自我の発達段階から、進め方をデザインする <span class="reader-version" data-reader-version="1.048" title="版。直すたびに 0.001 上がります">ver. 1.048</span></h1>
+                <h1>メンバーの自我の発達段階から、進め方をデザインする <span class="reader-version" data-reader-version="1.049" title="版。直すたびに 0.001 上がります">ver. 1.049</span></h1>
                 <p class="reader-subtitle">どの管理手法を採るか、を人の側から考える</p>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="ms-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>このページは、pjdhiro の依頼で Claude が手法の論文と自我の発達段階の研究を調べ、メンバーの様子に合わせて、進め方を部品ごとに組むやり方を書いています。</p>
+<p>このページは、pjdhiro の依頼で Claude が手法の論文と自我の発達段階の研究を調べ、プロジェクトをデザインする人が、メンバーの様子に合わせて、進め方を部品ごとに組むやり方を書いています。</p>
 <p>問い：プロジェクトの進め方は、何に合わせて選び、どう組めばよいのでしょうか。</p>
 <p>今のところの答え：進め方を六つの部品に分け、段階の記述を手がかりに、メンバーの様子に合わせて部品ごとに組みます。</p>
 <p>骨格：手法の論文から人の条件を取り出して段階の記述に重ね、段階の目安を置いてから、部品を組み、面ごとに混ぜ、環境の見立てと合わせます。</p>
@@ -160,11 +160,98 @@
 
 </details>
 
+<p>ここから、メンバーに合わせた進め方の<a href="design.html">デザイン</a>を見ていきます。このやり方を、プログラミングのクラスにたとえて、一つのクラスが持つ操作として描くと、次の図になります。番号は、章の順です。</p>
+<details id="fig-method-stages-uml-props" data-peek hidden><summary>メンバーに合わせた進め方のデザインを、一つのクラスとして描いた図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（クラスの操作と、操作が頼るページ）</li>
+<li>ページの種類（ナレッジタイプ）：やり方（proc）</li>
+<li>クラス：「メンバーに合わせた進め方のデザイン」</li>
+<li>操作：「1. 進め方の部品を、段階の記述から組む」「2. 面ごとに混ぜて組む」「3. 環境の見立てと合わせる」</li>
+<li>クラスを形にするページ：このページ（概念ページは無い）</li>
+<li>行う人：「プロジェクトをデザインする人」。向ける相手：「区切りの長さ」・「計画の置き方」・「決まりの示し方」・「決め方」・「不安への手当て」・「振り返り」・「先の時間の見え方」・「決まりとの付き合い方」・「不安の出方」・「環境の見立て」</li>
+<li>読み取り元：operations の印と、章・表</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>メンバーに合わせた進め方のデザインを、一つのクラスとして描いた図</b> <a class="info-i" href="#fig-method-stages-uml-props" aria-label="メンバーに合わせた進め方のデザインを、一つのクラスとして描いた図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-method-stages-uml" data-zoom data-zoom-title="メンバーに合わせた進め方のデザインを、一つのクラスとして描いた図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 702" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="メンバーに合わせた進め方のデザインを、一つのクラスとして描いた図。行う人は、プロジェクトをデザインする人。操作は三つで、章の順に番号が付く。1. 進め方の部品を、段階の記述から組む（区切りの長さ・計画の置き方・決まりの示し方・決め方・不安への手当て・振り返りの六つに向ける）、2. 面ごとに混ぜて組む（先の時間の見え方・決まりとの付き合い方・不安の出方）、3. 環境の見立てと合わせる（環境の見立て）。左に、本文が指すページが並ぶ。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="180" y="150" font-size="17" text-anchor="middle" fill="#64748b">関連（本文が指すページ）10 枚</text>
+<text x="1180" y="150" font-size="17" text-anchor="middle" fill="#64748b">誰に・何に向けるか</text>
+<rect x="30" y="190" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="213" font-size="15" fill="#0f172a">自我の発達段階とは</text>
+<rect x="30" y="230" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="253" font-size="15" fill="#0f172a">プロジェクトとは</text>
+<rect x="30" y="270" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="293" font-size="15" fill="#0f172a">アジャイルとは</text>
+<rect x="30" y="310" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="333" font-size="15" fill="#0f172a">不安とは</text>
+<rect x="30" y="350" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="373" font-size="15" fill="#0f172a">会議とは</text>
+<rect x="30" y="390" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="413" font-size="15" fill="#0f172a">計画とは</text>
+<rect x="30" y="430" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="453" font-size="15" fill="#0f172a">クック＝グロイターの段階の記述</text>
+<rect x="30" y="470" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="493" font-size="15" fill="#0f172a">時間とは</text>
+<rect x="30" y="510" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="533" font-size="15" fill="#0f172a">プロジェクト手法の適用条件</text>
+<rect x="30" y="550" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="573" font-size="15" fill="#0f172a">プロジェクトの進め方をデザインする</text>
+<path d="M530,266 C390,266 470,287.0 330,287.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M530,266 C390,266 470,327.0 330,327.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M530,266 C390,266 470,367.0 330,367.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M530,266 C390,266 470,527.0 330,527.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M530,266 C390,266 470,567.0 330,567.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M530,266 C390,266 470,407.0 330,407.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M530,266 C390,266 470,447.0 330,447.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M530,266 C390,266 470,487.0 330,487.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M530,510 C390,510 470,527.0 330,527.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M530,634 C390,634 470,567.0 330,567.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M530,218 C430,218 430,207.0 330,207.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M530,218 C430,218 430,247.0 330,247.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<rect x="530" y="190" width="440" height="472" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750.0" y="226" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">メンバーに合わせた進め方のデザイン</text><line x1="530" y1="242" x2="970" y2="242" stroke="#334155" stroke-width="2"/>
+<text x="546" y="272" font-size="19" fill="#0f172a">1. 進め方の部品を、段階の記述から組む()</text>
+<text x="546" y="516" font-size="19" fill="#0f172a">2. 面ごとに混ぜて組む()</text>
+<text x="546" y="640" font-size="19" fill="#0f172a">3. 環境の見立てと合わせる()</text>
+<g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="750.0" cy="24" r="11"/><path d="M750.0,35 V64 M730.0,46 H770.0 M750.0,64 L735.0,86 M750.0,64 L765.0,86"/></g>
+<text x="750.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">プロジェクトをデザインする人</text>
+<path d="M750.0,120 V188 M744.0,177 L750.0,188 L756.0,177" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<text x="764.0" y="161.0" font-size="15" fill="#0f766e">行う</text>
+<path d="M970,266 H1048 M1037,260 L1048,266 L1037,272" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<rect x="1050" y="249.0" width="260" height="34" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/><text x="1180.0" y="272" font-size="17" text-anchor="middle" fill="#0f172a">区切りの長さ</text>
+<path d="M970,266 C1010,266 1000,306 1048,306 M1037,300 L1048,306 L1037,312" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<rect x="1050" y="289.0" width="260" height="34" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/><text x="1180.0" y="312" font-size="17" text-anchor="middle" fill="#0f172a">計画の置き方</text>
+<path d="M970,266 C1010,266 1000,346 1048,346 M1037,340 L1048,346 L1037,352" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<rect x="1050" y="329.0" width="260" height="34" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/><text x="1180.0" y="352" font-size="17" text-anchor="middle" fill="#0f172a">決まりの示し方</text>
+<path d="M970,266 C1010,266 1000,386 1048,386 M1037,380 L1048,386 L1037,392" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<rect x="1050" y="369.0" width="260" height="34" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/><text x="1180.0" y="392" font-size="17" text-anchor="middle" fill="#0f172a">決め方</text>
+<path d="M970,266 C1010,266 1000,426 1048,426 M1037,420 L1048,426 L1037,432" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<rect x="1050" y="409.0" width="260" height="34" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/><text x="1180.0" y="432" font-size="17" text-anchor="middle" fill="#0f172a">不安への手当て</text>
+<path d="M970,266 C1010,266 1000,466 1048,466 M1037,460 L1048,466 L1037,472" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<rect x="1050" y="449.0" width="260" height="34" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/><text x="1180.0" y="472" font-size="17" text-anchor="middle" fill="#0f172a">振り返り</text>
+<path d="M970,510 H1048 M1037,504 L1048,510 L1037,516" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<rect x="1050" y="493.0" width="260" height="34" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/><text x="1180.0" y="516" font-size="17" text-anchor="middle" fill="#0f172a">先の時間の見え方</text>
+<path d="M970,510 C1010,510 1000,550 1048,550 M1037,544 L1048,550 L1037,556" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<rect x="1050" y="533.0" width="260" height="34" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/><text x="1180.0" y="556" font-size="17" text-anchor="middle" fill="#0f172a">決まりとの付き合い方</text>
+<path d="M970,510 C1010,510 1000,590 1048,590 M1037,584 L1048,590 L1037,596" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<rect x="1050" y="573.0" width="260" height="34" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/><text x="1180.0" y="596" font-size="17" text-anchor="middle" fill="#0f172a">不安の出方</text>
+<path d="M970,634 H1048 M1037,628 L1048,634 L1037,640" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<rect x="1050" y="617.0" width="260" height="34" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/><text x="1180.0" y="640" font-size="17" text-anchor="middle" fill="#0f172a">環境の見立て</text>
+</svg>
+<figcaption>三つのやり方と、向ける先（印と章から描いた図）</figcaption>
+</figure>
+
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
 <details class="sec" id="手法の論文はそれぞれ何を書いてきたか" open><summary><h2 class="sec-h2">手法の論文は、それぞれ何を書いてきたか</h2></summary><div class="secbody">
 
 
-<p>プロジェクトの進め方を説明する手法は、たくさんあります。ここでは段階をまだ持ち込まず、手法の論文が、どんな場に向けて何を利点と限界としたかを、手法ごとに一行で見ます。一行は、独立ページ「<a href="method-conditions.html">プロジェクト手法の適用条件</a>」の一件の頭の要約です。論文が書いた合う場と条件・利点・限界と、その頁と出典は、その一件にあります。手法の名と、このあとの章で下線の付いた語をクリックすると、独立ページの一件か一行が小窓で開きます。括りは、独立ページが探しやすくするために置いたもので、論文の分け方ではありません。</p>
+<p><a href="project.html">プロジェクト</a>の進め方を説明する手法は、たくさんあります。ここでは段階をまだ持ち込まず、手法の論文が、どんな場に向けて何を利点と限界としたかを、手法ごとに一行で見ます。一行は、独立ページ「<a href="method-conditions.html">プロジェクト手法の適用条件</a>」の一件の頭の要約です。論文が書いた合う場と条件・利点・限界と、その頁と出典は、その一件にあります。手法の名と、このあとの章で下線の付いた語をクリックすると、独立ページの一件か一行が小窓で開きます。括りは、独立ページが探しやすくするために置いたもので、論文の分け方ではありません。</p>
 <h3 id="計画を先に立てる">計画を先に立てる</h3>
 <ul>
 <li><strong><a href="method-conditions.html#md-cpm" data-peek-remote>CPM（クリティカルパス法）</a></strong>：ケリーとウォーカー（1959 年）は、作業をはっきり決まった順で行うものと見て、計画と日程を分け、計画から外れたときだけ経営が動けばよい、とします。</li>
@@ -310,9 +397,9 @@
 </div></details><details class="sec" id="進め方の部品を段階の記述から組む" open><summary><h2 class="sec-h2">進め方の部品を、段階の記述から組む</h2></summary><div class="secbody">
 
 
-<p>進め方を、六つの部品に分けます。区切りの長さ・計画の置き方・決まりの示し方・決め方・不安への手当て・振り返りで、このページでは進め方の部品と呼びます。部品ごとに、まず手法の論文のどこが関わるかを小窓のリンクで示し、次に、段階ごとの組み方を表にします。表の根拠の列は、クック＝グロイター（2013 年）の段階ごとの記述で、達成者の行の一部にはテリー・オファロン（2020 年）の記述も入れています。組み方の列は、同じ行の根拠から推測した、このページの読みです。表では、構成への気づきの段階の二つの現れ方（構成への気づき・自我への気づき）をまとめています。多元の行も、内に向かう現れ方と、多様な声に向かう現れ方をまとめています。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。</p>
+<p>進め方を、六つの部品に分けます。区切りの長さ・計画の置き方・決まりの示し方・決め方・不安への手当て・振り返りで、このページでは進め方の部品と呼びます。部品ごとに、まず手法の論文のどこが関わるかを小窓のリンクで示し、次に、段階ごとの組み方を表にします。表の根拠の列は、クック＝グロイター（2013 年）の<a href="stage-descriptions.html">段階ごとの記述</a>で、達成者の行の一部にはテリー・オファロン（2020 年）の記述も入れています。組み方の列は、同じ行の根拠から推測した、このページの読みです。表では、構成への気づきの段階の二つの現れ方（構成への気づき・自我への気づき）をまとめています。多元の行も、内に向かう現れ方と、多様な声に向かう現れ方をまとめています。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。</p>
 <h3 id="区切りの長さ">区切りの長さ</h3>
-<p>手法の論文は、区切りを違う物差しで決めてきました。くり返しの手法には、<a href="method-conditions.html#md-iid-root" data-peek-remote>半日ほどの時間枠で反復した例</a>があり、<a href="method-conditions.html#md-iid-varied" data-peek-remote>反復の長さや時間枠の使い方</a>は手法ごとに違いました。CPM は、区切りの点を、日数でなく<a href="method-conditions.html#md-cpm-terms" data-peek-remote>作業の前後関係</a>から決めます。表の根拠の列にある時間の幅は、人が自分の過去と先をどの幅で思い描くかの記述です。作業の区切りの日数を書いた研究ではありません。</p>
+<p>手法の論文は、区切りを違う物差しで決めてきました。くり返しの手法には、<a href="method-conditions.html#md-iid-root" data-peek-remote>半日ほどの時間枠で反復した例</a>があり、<a href="method-conditions.html#md-iid-varied" data-peek-remote>反復の長さや時間枠の使い方</a>は手法ごとに違いました。CPM は、区切りの点を、日数でなく<a href="method-conditions.html#md-cpm-terms" data-peek-remote>作業の前後関係</a>から決めます。表の根拠の列にある<a href="time.html">時間</a>の幅は、人が自分の過去と先をどの幅で思い描くかの記述です。作業の区切りの日数を書いた研究ではありません。</p>
 <div class="tablefit ks-stack">
 
 <div class="tablewrap"><table>
@@ -374,7 +461,7 @@
 </details>
 
 <h3 id="計画の置き方">計画の置き方</h3>
-<p>計画の量を何で決めるかは、ベームの<a href="method-conditions.html#md-homeground-amount" data-peek-remote>二つの危険の比べ方</a>にあります。カネヴィンは、<a href="method-conditions.html#md-cynefin-complex" data-peek-remote>複雑な領域</a>では、動く前に小さく試すとします。計画の置き方には、起きるかもしれないことへの備えも入ります。</p>
+<p><a href="plan.html">計画</a>の量を何で決めるかは、ベームの<a href="method-conditions.html#md-homeground-amount" data-peek-remote>二つの危険の比べ方</a>にあります。カネヴィンは、<a href="method-conditions.html#md-cynefin-complex" data-peek-remote>複雑な領域</a>では、動く前に小さく試すとします。計画の置き方には、起きるかもしれないことへの備えも入ります。</p>
 <div class="tablefit ks-stack">
 
 <div class="tablewrap"><table>
@@ -560,7 +647,7 @@
 </details>
 
 <h3 id="不安への手当て">不安への手当て</h3>
-<p>「合う場には、人の条件が入っている」の章の終わりで、手法を、作った人が防ぎたいものの形として読みました。この部品は、手法が防ごうとしているおそれと、メンバーの多くが持つおそれを合わせる所です。不安を消すものとしてでなく、不安が出たときに進みが止まらない形として置きます。</p>
+<p>「合う場には、人の条件が入っている」の章の終わりで、手法を、作った人が防ぎたいものの形として読みました。この部品は、手法が防ごうとしているおそれと、メンバーの多くが持つおそれを合わせる所です。<a href="anxiety.html">不安</a>を消すものとしてでなく、不安が出たときに進みが止まらない形として置きます。</p>
 <div class="tablefit ks-stack">
 
 <div class="tablewrap"><table>
@@ -683,7 +770,7 @@
 <p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>
 </details>
 
-<p>ユニティブ（統合）の段階は、メンバーの多くを占めることが考えにくいので、表に入れていません。クック＝グロイターは、この段階の人が、目標に届くことに過剰な緊張を作らず、それが要る所での直接で力のある行為を許す一方、とくに専門家・達成者の段階の人からは、超然として、人々が重んじる目標や営みに十分に関わっていないように見えることがある、と書きます（2013 年、p.88）。この記述から、このページは次のように読みます。メンバーの関わりを、目標への執着の量や会議での発言の量だけで測らないほうがよいかもしれません。</p>
+<p>ユニティブ（統合）の段階は、メンバーの多くを占めることが考えにくいので、表に入れていません。クック＝グロイターは、この段階の人が、目標に届くことに過剰な緊張を作らず、それが要る所での直接で力のある行為を許す一方、とくに専門家・達成者の段階の人からは、超然として、人々が重んじる目標や営みに十分に関わっていないように見えることがある、と書きます（2013 年、p.88）。この記述から、このページは次のように読みます。メンバーの関わりを、目標への執着の量や<a href="meeting.html">会議</a>での発言の量だけで測らないほうがよいかもしれません。</p>
 <details class="acc"><summary>出典</summary>
 
 <p>出典：<a href="https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf">Cook-Greuter (2013)</a>（表の根拠の列の頁と、p.88）／O'Fallon, T. (2020). <a href="https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf">States and STAGES: Waking up developmentally</a>. <em>Integral Review</em> 16(1)（出版社の公開版の本文で確認。pp.29–30）</p>

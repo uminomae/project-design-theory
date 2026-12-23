@@ -363,6 +363,9 @@
   "reader/method-frameworks.html": [
    "tests"
   ],
+  "reader/method-stages.html": [
+   "operations"
+  ],
   "reader/middle-voice.html": [
    "class"
   ],
