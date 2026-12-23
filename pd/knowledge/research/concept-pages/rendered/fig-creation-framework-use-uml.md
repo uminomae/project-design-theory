@@ -15,7 +15,7 @@
 <p class="fig-title"><b>創造の現状分析フレームワークを使うときの図</b> <a class="info-i" href="#fig-creation-framework-use-uml-props" aria-label="創造の現状分析フレームワークを使うときの図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-creation-framework-use-uml" data-zoom data-zoom-title="創造の現状分析フレームワークを使うときの図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 610" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="行う人は、分析する人。創造の現状分析フレームワークのクラスの箱の中に、三つの操作を順に行う流れを描いた図。スケールを決めると、決めた枠が次へ渡る。別のスケールで見えたものは、別の枠として並べておく。五つの語に当てると、当てて生まれた気づきが次へ渡る。どの段にも収まらない所は、収まらないまま残す。気づきを置くと、次の揺らぎになる。一つの物事を見るたびに、一巡する。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 610" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="行う人は、分析する人。創造の現状分析フレームワークのクラスの箱の中に、三つの操作を順に行う流れを描いた図。スケールを決めると、決めた範囲が次へ渡る。別のスケールで見えたものは、別の範囲として並べておく。五つの語に当てはめると、生まれた気づきが次へ渡る。どの段にも収まらない所は、収まらないまま残す。気づきを置くと、次の揺らぎになる。一つの物事を見るたびに、一巡する。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <g transform="translate(0 130)">
 <rect x="20" y="16" width="1460" height="448" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -27,7 +27,7 @@
 <path d="M149.0,236 H173.0 M164.0,230 L173.0,236 L164.0,242" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="175.0" y="190.0" width="201.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
 <text x="275.5" y="229.8" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">1. スケールを決める()</text>
-<text x="275.5" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 3</text>
+<text x="275.5" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
 <path d="M275.5,282.0 V328.0 M269.5,318.0 L275.5,328.0 L281.5,318.0" fill="none" stroke="#334155" stroke-width="2"/><rect x="165.0" y="330.0" width="221.0" height="72" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
 <text x="275.5" y="358.1" font-size="17" text-anchor="middle" fill="#0f172a">別のスケールで見えたもの</text>
 <text x="275.5" y="386.8" font-size="16" text-anchor="middle" fill="#64748b">別の範囲として並べておく</text>
@@ -38,7 +38,7 @@
 <rect x="558.7" y="190.0" width="201.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
 <text x="659.2" y="219.4" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">2.</text>
 <text x="659.2" y="240.2" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">五つの語に当てはめる()</text>
-<text x="659.2" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 5</text>
+<text x="659.2" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 6</text>
 <path d="M659.2,282.0 V328.0 M653.2,318.0 L659.2,328.0 L665.2,318.0" fill="none" stroke="#334155" stroke-width="2"/><rect x="548.7" y="330.0" width="221.0" height="72" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
 <text x="659.2" y="358.5" font-size="18" text-anchor="middle" fill="#0f172a">どの段にも収まらない所</text>
 <text x="659.2" y="386.8" font-size="16" text-anchor="middle" fill="#64748b">収まらないまま残す</text>

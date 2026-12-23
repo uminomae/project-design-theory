@@ -1,4 +1,4 @@
-<!-- ja-source-sha: 33ab09ccb539b282 -->
+<!-- ja-source-sha: ad8348b2b2fd424b -->
 # Five Stages of Creation — English copy of the current definition
 
 This file is the English translation of the part of `five-stages.md` that appears on the "Current Definition" page. The Japanese file is the source. `python3 cs/scripts/build-five-stages.py` builds `cs/reader/five-stages-en.html` from the text below the line. When the Japanese source changes, the build stops and prints a new hash: translate the changed part again and put that hash on the first line.
@@ -37,7 +37,7 @@ A wave is a change in the situation. There is no sea without any waves at all, s
 
 **The border where different things meet and collide. New relations and rules arise there.**
 
-What collides is not only what is good. Unpleasant things, bad things, and unwanted things are also included and carried along, not set outside. Forms in which something new arises without passing through opposition or collision do not resemble these five stages. The English word Edge is a different term from the "edge of chaos" of complex systems.
+"Collide" covers not only pushing against each other but also two opposites facing each other. What collides is not only what is good. Unpleasant things, bad things, and unwanted things are also included and carried along, not set outside. Forms in which something new arises without passing through opposition or collision do not resemble these five stages. The English word Edge is a different term from the "edge of chaos" of complex systems.
 
 ### Vortex (渦)
 
@@ -121,3 +121,4 @@ Features reported in the survey of 30 fields, to be discussed alongside Layer 1.
 | 2026-11-10 | First version. Layer 1 written as five one-sentence definitions with notes, the situation words, the sea image, structure and process, and three sentences for all five stages. The English word for 縁 set to Edge. Layer 2 given candidates to discuss, taken from the aggregate made before re-checking against original sources. |
 | 2026-11-29 | Three easy misreadings placed in Layer 1 (integration, Bundle to Field, rotation). |
 | 2026-11-30 | Seven more easy misreadings brought in from the earlier guide's "common misreadings", making ten. |
+| 2026-12-23 | A note added to Edge: "collide" also covers two opposites facing each other. The one-sentence definition is unchanged. |

@@ -6,7 +6,7 @@
 - 性質（属性）：「見る語」「使う所」「持たないもの」「生むもの」
 - つながり（関連）：「創造の五段階」「心の現状分析手法」「Love駆動開発」「自我の発達段階」
 - 区別するもの：「創造的思考」
-- 制約：「枠を、先を当てる道具と読まない」「何にでも当てはまることを、正しさの証と読まない」「違うスケールの五つの段を、一つの範囲で混ぜて読まない」
+- 制約：「枠を、先を予測する道具と読まない」「何にでも当てはまることを、正しさの証と読まない」「違うスケールの五つの段を、一つの範囲で混ぜて読まない」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -89,7 +89,7 @@
 </a>
 <polyline points="1140.0,134 1155.0,134 1155.0,148 1179.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,148 L1179.0,156.0 L1179.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <path class="uml-link__edge" d="M20 520H1408L1420 532V640H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 520V532H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="554" font-size="17" text-anchor="start" fill="#0f172a">{枠を、先を当てる道具と読まない}</text>
+<text x="36" y="554" font-size="17" text-anchor="start" fill="#0f172a">{枠を、先を予測する道具と読まない}</text>
 <text x="36" y="586" font-size="17" text-anchor="start" fill="#0f172a">{何にでも当てはまることを、正しさの証と読まない}</text>
 <text x="36" y="618" font-size="17" text-anchor="start" fill="#0f172a">{違うスケールの五つの段を、一つの範囲で混ぜて読まない}</text>
 <polyline points="1140.0,416 1432,416 1432,580.0 1420,580.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
