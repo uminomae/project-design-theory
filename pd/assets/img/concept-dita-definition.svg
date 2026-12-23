@@ -40,9 +40,9 @@
 <text class="uml-link__name" x="400.5" y="555" font-size="19" text-anchor="start" fill="#0f172a">部品 = topic・情報の型・map・特殊化</text>
 </a>
 <text x="20" y="26" font-size="15" text-anchor="start" fill="#334155">網の層：語と概念のつながり</text>
-<a class="uml-link" href="site-dita.html" aria-label="DITA で見るのページへ"><title>DITA で見るのページへ</title>
+<a class="uml-link" href="site-dita.html" aria-label="このサイトを、DITA で読むのページへ"><title>このサイトを、DITA で読むのページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">DITA で見る</text>
+<text class="uml-link__name" x="145" y="68" font-size="16" text-anchor="middle" fill="#0f172a">このサイトを、DITA で読む</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">一枚の中身の型を当てる</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>

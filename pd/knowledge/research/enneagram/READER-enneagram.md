@@ -374,7 +374,7 @@ pjdhiro は、リソのエニアグラムを実践でどう使ってきたので
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れの種類とは：「自我の発達段階」と「発達のレベル（リソ）」は、どこが違うか</span><span class="reader-linkcard__sub">型とレベルを掛けて、いまの心の状態を見直します。「自我の発達段階」と「発達のレベル（リソ）」の違いの表もあります</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/protected-holes.html#自我の発達段階と発達のレベルリソはどこが違うか</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="fear-stages-personality.html#掛け合わせて見る三つのページ">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れから、自我の発達段階と性格をつないでみる：掛け合わせて見る三つのページ</span><span class="reader-linkcard__sub">型と障害の似かたと、レベルの見方を、恐れでつなぐ足場にしています</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html#掛け合わせて見る三つのページ</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">自我の発達段階と性格を、恐れから読む：掛け合わせて見る三つのページ</span><span class="reader-linkcard__sub">型と障害の似かたと、レベルの見方を、恐れでつなぐ足場にしています</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html#掛け合わせて見る三つのページ</span></span>
 </a>
 </div>
 

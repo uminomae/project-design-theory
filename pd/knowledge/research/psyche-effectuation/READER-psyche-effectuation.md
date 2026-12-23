@@ -89,8 +89,8 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 | 問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a> | 本や専門家に聞くこと <a class="info-i" href="#pe-i-gen" aria-label="本や専門家に聞くことの列について"></a> | やり方を書いたページ <a class="info-i" href="#pe-i-how" aria-label="やり方を書いたページの列について"></a> | 考え方を書いたページ <a class="info-i" href="#pe-i-exp" aria-label="考え方を書いたページの列について"></a> |
 |---|---|---|---|
-| 何に動かされて、それをやろうとしているか | 起業の動機の分け方（機会を見て始めるか、必要に迫られて始めるか）。ミッションやビジョンの書き方<br>頼める人：キャリアコンサルタント・コーチ | 🚧 工事中 | [Love駆動開発と呼びたいもの β：経営学は、何を駆動源と見てきたか](love-driven-dev.html#ldd-management)<br>[Love駆動開発：Love と呼びたいもの：それが、プロジェクトの駆動源である](ldd-love.html#ldd-conclusion)<br>[内発的動機とは：内発的動機を、一旦どう定義するか](intrinsic-motivation.html#im-definition)<br>[駆動源とは：人生の駆動源は、何として見られてきたか](life-drivers.html) |
-| 追っているつもりのものと、本当に追っているものが、ずれていないか | — | 🚧 工事中 | [Love駆動開発と呼びたいもの β](love-driven-dev.html#ldd-drift)の、お金・名誉・知識へのドリフト<br>[起業家の漸化式と、ジュリア集合](julia-potential.html#jp-drift) |
+| 何に動かされて、それをやろうとしているか | 起業の動機の分け方（機会を見て始めるか、必要に迫られて始めるか）。ミッションやビジョンの書き方<br>頼める人：キャリアコンサルタント・コーチ | 🚧 工事中 | [Love駆動開発：経営学は、何を駆動源と見てきたか](ldd-drivers.html)<br>[Love駆動開発：Love と呼びたいもの：それが、プロジェクトの駆動源である](ldd-love.html#ldd-conclusion)<br>[内発的動機とは：内発的動機を、一旦どう定義するか](intrinsic-motivation.html#im-definition)<br>[駆動源とは：人生の駆動源は、何として見られてきたか](life-drivers.html) |
+| 追っているつもりのものと、本当に追っているものが、ずれていないか | — | 🚧 工事中 | [Love駆動開発：経営学は、何を駆動源と見てきたか](ldd-drivers.html#ldd-drift)の、お金・名誉・知識へのドリフト<br>[起業家の漸化式と、ジュリア集合](julia-potential.html#jp-drift) |
 | 駆動源を、どう確かめるか | — | 一部だけ：[止観とは：立った 1 を、心で指さす](shikan.html#立った-1-を心で指さす)（湧いた思いを、一つずつ対象として捉える）<br>駆動源を確かめる手順としては🚧 工事中 | [鍛える・修行する：どう鍛えるのか、どう修行するのか](ldd-practice.html#ldd-practice) |
 
 </div>
@@ -107,7 +107,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 | 問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a> | 本や専門家に聞くこと <a class="info-i" href="#pe-i-gen" aria-label="本や専門家に聞くことの列について"></a> | やり方を書いたページ <a class="info-i" href="#pe-i-how" aria-label="やり方を書いたページの列について"></a> | 考え方を書いたページ <a class="info-i" href="#pe-i-exp" aria-label="考え方を書いたページの列について"></a> |
 |---|---|---|---|
-| 自分はどんな人か（何を大事にし、何を怖れるか） | 価値観の書き出し。強みの診断の道具<br>頼める人：キャリアコンサルタント | [恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり](fear-stages-use.html#使うときの手がかり)（強い反応が湧いた場面で、触れた穴を仮に置く） | [心の現状分析手法](psyche-asis.html#pa-axes)の三つの軸<br>[エニアグラムとは](enneagram.html) |
+| 自分はどんな人か（何を大事にし、何を怖れるか） | 価値観の書き出し。強みの診断の道具<br>頼める人：キャリアコンサルタント | [自我の発達段階と性格を、恐れから読む：使うときの手がかり](fear-stages-use.html#使うときの手がかり)（強い反応が湧いた場面で、触れた穴を仮に置く） | [心の現状分析手法](psyche-asis.html#pa-axes)の三つの軸<br>[エニアグラムとは](enneagram.html) |
 | 自分の見方に、どんな偏りがあるか | 認知バイアスの一覧 | [AI 壁打ちを調査に使う：どの論も、象の一面として並べる](../ai-collab/ai-kabeuchi.html#kb-face)<br>[ものの見方の広さスクリーナー](stages-screener.html#答える)（16 問に答え、見方の広さの見当をつける） | [メタ認知とは](metacognition.html)<br>[心理的防衛機制とは](defense-mechanisms.html) |
 | 何を知っていて、何ができるか | 経験・技能・資格の書き出し（スキルの棚卸し）<br>頼める人：キャリアコンサルタント | 🚧 工事中 | [考える構えとは：気づくこと・向かうこと・できること](thinking-dispositions.html#気づくこと向かうことできること)<br>[ソフトスキル・非認知能力とは](soft-skills.html)<br>[AI の時代に、差になるスキルは何か](capacity-after-ai.html) |
 | 誰を知っているか | 人脈の書き出し。弱い紐帯 | 🚧 工事中 | [知への信頼とは](knowledge-trust.html) |
@@ -129,8 +129,8 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 |---|---|---|---|
 | お金を、いくらまで失ってよいか | 生活費の何か月分を残すか。自己資金と借入の分け方。資金繰りの表<br>頼める人：FP・税理士・金融機関 | 🚧 工事中 | — |
 | 時間・評判・関係を、どこまで失ってよいか | 機会費用（エフェクチュエーションの原典は、始めのうちは機会費用を考えない、と書きます。Sarasvathy & Dew 2005, pp.552–555） | 🚧 工事中 | — |
-| 心の負荷を、どこまで負えるか | ストレスとその対処<br>頼める人：医師・カウンセラー | [心の現状分析手法：推測する](psyche-asis.html#推測する)（圧が耐性を超えていないかを見る）<br>[恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり](fear-stages-use.html#使うときの手がかり)（大きな変化の前に、どの穴に触れそうかを思い描く）<br>[感情処理とは：感情処理の流れ](emotional-processing.html#ep-flow-table)（段ごとに、受けるもの・すること・渡すものを見る） | [心の現状分析手法：耐性に重なるもの](psyche-asis.html#耐性に重なるもの)<br>[不安とは](anxiety.html) |
-| 失いはじめたとき、心が守りに寄っていないか | — | [恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり](fear-stages-use.html#使うときの手がかり)（同じ場面の反応が、前より防衛的・自動的になっていないかを見る）<br>[感情処理のプロセス（私の場合）](emotional-processing-mine.html#epm-two)（心に在るものに気づき、曖昧なものを分ける） | [心理的防衛機制とは](defense-mechanisms.html)<br>[抱持とは](holding.html#ho-definition)<br>[ネガティブ・ケイパビリティとは](negative-capability.html) |
+| 心の負荷を、どこまで負えるか | ストレスとその対処<br>頼める人：医師・カウンセラー | [心の現状分析手法：推測する](psyche-asis.html#推測する)（圧が耐性を超えていないかを見る）<br>[自我の発達段階と性格を、恐れから読む：使うときの手がかり](fear-stages-use.html#使うときの手がかり)（大きな変化の前に、どの穴に触れそうかを思い描く）<br>[感情処理とは：感情処理の流れ](emotional-processing.html#ep-flow-table)（段ごとに、受けるもの・すること・渡すものを見る） | [心の現状分析手法：耐性に重なるもの](psyche-asis.html#耐性に重なるもの)<br>[不安とは](anxiety.html) |
+| 失いはじめたとき、心が守りに寄っていないか | — | [自我の発達段階と性格を、恐れから読む：使うときの手がかり](fear-stages-use.html#使うときの手がかり)（同じ場面の反応が、前より防衛的・自動的になっていないかを見る）<br>[感情処理のプロセス（私の場合）](emotional-processing-mine.html#epm-two)（心に在るものに気づき、曖昧なものを分ける） | [心理的防衛機制とは](defense-mechanisms.html)<br>[抱持とは](holding.html#ho-definition)<br>[ネガティブ・ケイパビリティとは](negative-capability.html) |
 | どこで引くか（撤退の線） | 撤退の基準を先に決める。法人と個人の責任の分け方・個人保証<br>頼める人：弁護士・税理士 | 一部だけ：[良いの自滅：悪い側を切り離す](good-self-destruction.html#gs-cut)の、望む未来と障害を並べて思い描くやり方（心理的対比）<br>一部だけ：[メンバーの自我の発達段階から、進め方をデザインする：不安への手当て](method-stages.html#不安への手当て)の、止まる・戻る・やめる判断も成果として数える物差しを置く所<br>撤退の線を決める手順は🚧 工事中 | [時間とは：時間の向き - 僕の前に道はない：失敗は、している最中と振り返ったときで別の木になる](no-road-ahead.html#失敗はしている最中と振り返ったときで別の木になる) |
 
 </div>
@@ -168,7 +168,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 | 問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a> | 本や専門家に聞くこと <a class="info-i" href="#pe-i-gen" aria-label="本や専門家に聞くことの列について"></a> | やり方を書いたページ <a class="info-i" href="#pe-i-how" aria-label="やり方を書いたページの列について"></a> | 考え方を書いたページ <a class="info-i" href="#pe-i-exp" aria-label="考え方を書いたページの列について"></a> |
 |---|---|---|---|
 | 外で、何が変わったか | 環境の変化を見る型（PESTEL） | [プロジェクトの進め方をデザインする：状況を見立てる](method-design.html#状況を見立てる)<br>[経営学の分析の枠組みを、いつ・どう使うか](method-frameworks.html#進め方を組むときの使い方)<br>[プロジェクトの現状を、どう分析するか：使うときに気をつけること](situation-analysis.html#使うときに気をつけること)（工事中） | — |
-| 驚いたとき、自分の心はどう動いたか | — | 一部だけ：[止観とは：立った 1 を、心で指さす](shikan.html#立った-1-を心で指さす)（湧いた思いを、一つずつ対象として捉える）<br>[恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり](fear-stages-use.html#使うときの手がかり)<br>[心の現状分析手法：推測する](psyche-asis.html#推測する) | [不安とは](anxiety.html)<br>[心理的防衛機制とは](defense-mechanisms.html) |
+| 驚いたとき、自分の心はどう動いたか | — | 一部だけ：[止観とは：立った 1 を、心で指さす](shikan.html#立った-1-を心で指さす)（湧いた思いを、一つずつ対象として捉える）<br>[自我の発達段階と性格を、恐れから読む：使うときの手がかり](fear-stages-use.html#使うときの手がかり)<br>[心の現状分析手法：推測する](psyche-asis.html#推測する) | [不安とは](anxiety.html)<br>[心理的防衛機制とは](defense-mechanisms.html) |
 | 見通しの効かなさを、どう抱えるか | — | 一部だけ：[感情処理のプロセス（私の場合）](emotional-processing-mine.html#epm-two)（心に在るものに気づき、そのまま在る）<br>見通しの効かなさを抱える手順としては🚧 工事中 | [抱持とは](holding.html#ho-definition)<br>[ネガティブ・ケイパビリティとは](negative-capability.html)<br>[時間とは：時間の向き - 僕の前に道はない](no-road-ahead.html) |
 | 驚きを、どう機会に変えるか | 方向転換（ピボット）。顧客への聞き取り。小さく作って試す（MVP） | 一部だけ：[脆弱性を見つめる問いと、使う先：見つめるときの問い](vulnerability-questions.html#vk-questions)（違和感や驚きから、全体の形の見当を立てる）<br>一部だけ：[仮説思考とは：仮説は、困ったところから出てくる](hypothesis-thinking.html#仮説は困ったところから出てくる)の、デューイの五つの段（困りごとを感じ、見定め、思いつき、推し進め、確かめる）<br>事業の機会に変える手順は🚧 工事中 | — |
 
@@ -275,8 +275,8 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 <a class="reader-linkcard glow-link" href="decision-making.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">意思決定とは</span><span class="reader-linkcard__sub">決めることが、研究でどう言われてきたかを見る概念ページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/decision-making.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="love-driven-dev.html#ldd-management">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β：経営学は、何を駆動源と見てきたか</span><span class="reader-linkcard__sub">エフェクチュエーションを、ほかの経営学の考え方と並べた表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html#ldd-management</span></span>
+<a class="reader-linkcard glow-link" href="ldd-drivers.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：経営学は、何を駆動源と見てきたか</span><span class="reader-linkcard__sub">エフェクチュエーションを、ほかの経営学の考え方と並べた表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-drivers.html</span></span>
 </a>
 </div>
 

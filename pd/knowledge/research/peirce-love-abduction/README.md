@@ -1,4 +1,4 @@
-# パースの創造的な愛と、アブダクション — 記録
+# パースの創造的な愛とアブダクションを、Love と呼びたいもので読む — 記録
 
 読み物 `READER-peirce-love-abduction.md`（公開は `reader/peirce-love-abduction.html`）の、発言の記録・読んだ原典・照合の状態・残したことを置く。
 

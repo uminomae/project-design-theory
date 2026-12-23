@@ -140,7 +140,7 @@ Love駆動開発の読み物で何を書いたかを、pjdhiro は、こう振�
 
 <details><summary>表：誤解を解く説明のページが生まれた日</summary>
 
-<table><tr><th>日</th><th>ページ・節</th></tr><tr><td>11-07</td><td><a href="../reader/developmental-stages.html">自我の発達段階とは</a>（前の repo から）</td></tr><tr><td>11-09</td><td>Love駆動開発の節「発達の段階で、何が脅威に見えるかが変わる」</td></tr><tr><td>11-22</td><td><a href="../reader/stages-defense.html">自我の発達段階と心理的防衛機制</a>・<a href="../reader/metacognition.html">メタ認知とは</a></td></tr><tr><td>12-02</td><td><a href="../reader/mind-state-words.html">心の状態で言葉はどう誤解されるのか</a></td></tr><tr><td>12-08</td><td><a href="../reader/knowledge-trust.html">知への信頼とは</a>・<a href="../reader/cognitive-surrender.html">認知の降伏とは</a></td></tr><tr><td>12-11</td><td><a href="../reader/trust.html">信頼とは</a></td></tr><tr><td>12-13</td><td><a href="../reader/business-words.html">事業の言葉は、どこで誤解されるか</a></td></tr><tr><td>12-17</td><td>Love駆動開発の節「段階によって、このやり方はどう読まれるか」</td></tr><tr><td>12-18</td><td><a href="../reader/intrinsic-motivation-misreadings.html">内発的動機の誤解を、欠けの駆動で解く</a></td></tr></table>
+<table><tr><th>日</th><th>ページ・節</th></tr><tr><td>11-07</td><td><a href="../reader/developmental-stages.html">自我の発達段階とは</a>（前の repo から）</td></tr><tr><td>11-09</td><td>Love駆動開発の節「発達の段階で、何が脅威に見えるかが変わる」</td></tr><tr><td>11-22</td><td><a href="../reader/stages-defense.html">自我の発達段階と心理的防衛機制を、海の像で読む</a>・<a href="../reader/metacognition.html">メタ認知とは</a></td></tr><tr><td>12-02</td><td><a href="../reader/mind-state-words.html">心の状態で言葉はどう誤解されるのか</a></td></tr><tr><td>12-08</td><td><a href="../reader/knowledge-trust.html">知への信頼とは</a>・<a href="../reader/cognitive-surrender.html">認知の降伏とは</a></td></tr><tr><td>12-11</td><td><a href="../reader/trust.html">信頼とは</a></td></tr><tr><td>12-13</td><td><a href="../reader/business-words.html">事業の言葉は、どこで誤解されるか</a></td></tr><tr><td>12-17</td><td>Love駆動開発の節「段階によって、このやり方はどう読まれるか」</td></tr><tr><td>12-18</td><td><a href="../reader/intrinsic-motivation-misreadings.html">内発的動機の誤解を、欠けの駆動で解く</a></td></tr></table>
 
 </details>
 
@@ -353,12 +353,12 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 - [プロジェクトデザインのフロー — 自分から、作業を通って環境へ出る流れ](../reader/design-flow.html)
 - [Love駆動開発と呼びたいもの β](../reader/love-driven-dev.html)
 - [ナレッジタイプとは](../reader/knowledge-type.html)
-- [UML で見る：論の概念と、ファイルと使われ方](../reader/site-uml.html)
-- [C4 で見る：何が何に入り、どこで動くか](../reader/site-c4.html)
+- [このサイトを、UML で読む：論の概念と、ファイルと使われ方](../reader/site-uml.html)
+- [このサイトを、C4 モデルで読む：何が何に入り、どこで動くか](../reader/site-c4.html)
 - [このサイトの歩み：一つにまとめてからの一か月](site-history.html)
 - [このサイトの歩み：12 月 7 日から](site-history-2.html)
 - [自我の発達段階とは](../reader/developmental-stages.html)
-- [自我の発達段階と心理的防衛機制](../reader/stages-defense.html)
+- [自我の発達段階と心理的防衛機制を、海の像で読む](../reader/stages-defense.html)
 - [メタ認知とは](../reader/metacognition.html)
 - [心の状態で言葉はどう誤解されるのか](../reader/mind-state-words.html)
 - [知への信頼とは](../reader/knowledge-trust.html)

@@ -84,10 +84,6 @@ pjdhiro は、人の心について、こう見ています。
 
 出典：章の頭のスティーヴンソンの随筆＝Stevenson (1888) "A Chapter on Dreams", *Scribner's Magazine* 3(1):122–128（本文照合済。初出の誌面を読んだ。写しは [Internet Archive にある 1888 年 1 月号](https://archive.org/details/sim_scribners-magazine_1888-01_3_1)。のちに *Across the Plains*（1892）に収められた。頁は、同じ文を照らした [Biographical Edition（Scribner、1905 年の版権）](https://archive.org/details/acrossplainswith00stevuoft) のもので、連載のように語り、行き先を知らせないことと、彼らは誰か・夢を見ているのは誰かの問いは pp.224–225、夢を見ているのは自分で、起きているときにも手を貸していることは p.225、残りは起きたまま意識して作ったが、その多くに小さな人たちのやり方が見えることは p.228、二日頭を絞って二晩めに窓の場面と姿を変える場面を夢に見たことは pp.227–228。パブリックドメイン）。
 
-<!--REF:心理学-->
-
-出典：第四部の頭の、Love と信頼・安心を重ねて書いてきた研究の段＝[Plutchik (2001)](https://kli.ac.at/webroot/files/file/Evolution%20%26%20Cognition/2001%207-2.pdf) "Integration, differentiation, and derivatives of emotion", *Evolution and Cognition* 7(2):114–125（本文照合済。喜びと受容の混ざりは愛 p.118 の図 2、混ざりの表 p.119 の表 3、受容から派生した「信頼する」は p.123 の表 5。くわしくは「信頼とは」の「[信頼は、感情の中で、どこにあるのか](trust.html#ldd-emotion)」の章）／Bowlby (1958) "The nature of the child's tie to his mother", *International Journal of Psycho-Analysis* 39:350–373（本文照合済。[Stony Brook 大学の愛着研究のサイトにある組み直しの写し](https://psychology.psy.sunysb.edu/attachment/online/Bowlby_1958_childs%20tie.pdf)）／[Fisher (1998)](https://doi.org/10.1007/s12110-998-1010-5) "Lust, attraction, and attachment in mammalian reproduction", *Human Nature* 9(1):23–52（本文照合済。pp.23–24。[著者のサイトの PDF](https://helenfisher.com/downloads/articles/10lustattraction.pdf)。三つの系は本文で仮説として出されている）／[Acevedo, Aron, Fisher & Brown (2012)](https://doi.org/10.1093/scan/nsq092) "Neural correlates of long-term intense romantic love", *Social Cognitive and Affective Neuroscience* 7(2):145–159（本文照合済。[PMC の本文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3277362/)。強い恋を自己申告した人だけを選んだ研究）／Fredrickson (2016) "Love: Positivity resonance as a fresh, evidence-based perspective on an age-old topic"（本文照合済。[著者の研究室のサイトにある、刊行前の原稿](https://peplab.web.unc.edu/wp-content/uploads/sites/18901/2019/06/Fredrickson2016ChapteronLoveforHandbookofEmotions.pdf)。「愛している」が指すものと、積み重ねでできる思い・絆・親しさ・約束は p.3）。ボウルビィ・フィッシャー・アセベドらの三つは、独立ページ「[Love とは](love-history.html#愛着--ボウルビィ1958-年)」の表にも並べています。
-
 </details>
 
 ## 信頼や愛の感じは、どこから来るのか

@@ -202,7 +202,7 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 - [プロジェクトデザインのフロー — 自分から、作業を通って環境へ出る流れ](../reader/design-flow.html)
 - [Love駆動開発と呼びたいもの β](../reader/love-driven-dev.html)
-- [UML で見る：論の概念と、ファイルと使われ方](../reader/site-uml.html)
+- [このサイトを、UML で読む：論の概念と、ファイルと使われ方](../reader/site-uml.html)
 - [エフェクチュエーションを実際にやるときの、細かな知識](../reader/psyche-effectuation.html)
 - [共感とは](../reader/empathy.html)
 - [止観とは](../reader/shikan.html)

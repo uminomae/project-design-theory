@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/ldd-drivers.html を直接編集しないでください。
+  正本:   knowledge/research/love-driven-dev/READER-ldd-drivers.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - Love駆動開発と呼びたいもの β を目次と部品に分ける設計（knowledge/research/love-driven-dev/PLAN-split-into-parts.md）で、経営学の駆動源の見方を Love駆動開発の見方につなぐページ（アダプタ）として立てた（2026-12-23）。元のページの古いアンカーは src/reader-flow.js がここへ送る
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  この文書は「Love駆動開発と呼びたいもの β」（https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html）から、第一部の章「経営学は、何を駆動源と見てきたか」と、第六部の経営学の段を、別のページに分けたものです。
+  経営学の代表的な考え方を、何を駆動源と見ているかで七つに分け（外部環境／内部の資源／先に決めた到達点／行為と学習／集団の共有／人の内側／起業家の心）、それぞれがよく効く状況を並べた表を中心に置く。表の分け方と「効果的な状況」の列は Claude による整理で、経営学の定説ではない。どれも合う場面ではよく効く、という見方で、どれが正しいかを選ぶ表ではない。『戦略サファリ』が冒頭に置いたサックスの詩「群盲象を評す」を寄り道に置く。Love駆動開発は、七つの背後で心を動かしているもの（仮に Love と呼びたいもの）を見る。pjdhiro の見方では、経営という概念も渦で、起業家と呼ばれる性格や身体的特徴は同等のものの現れの一つ。考え方を一つずつ、よく効く場面と取り違えで見る表は https://uminomae.github.io/project-design-theory/reader/management-drivers.html にある。
+  章は初めから開いていますが、「詳しく」の畳みは閉じた details 要素の中にあります。出典はページの終わりの章にあります。前後の文脈は元のページで読むこと。
+  pjdhiro 本人の言葉は「pjdhiro の見方／問い：」などで引用。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-view">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="adapter">
+    <meta name="pd-dita-type" content="pdCatalog">
+    <meta name="pd-dita-note" content="読む：経営学の考え方を七つの駆動源の行に並べ、同じ欄（代表する考え方・効果的な状況）で見る一覧が主。前後の章は、その行を Love駆動開発の見方で読む説明">
+    <meta name="pd-adapts-hub" content="駆動源の見方">
+    <meta name="pd-adapts-members" content="reader/management-drivers.html | reader/ldd-concept.html">
+    <meta name="robots" content="noindex">
+    <title>Love駆動開発：経営学は、何を駆動源と見てきたか | プロジェクトデザイン</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/ldd-drivers.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="経営学の代表的な考え方を、何を駆動源と見ているかで七つに分け、Love駆動開発の見方につなぐページ（工事中）。市場と競争から起業家の心まで、それぞれがよく効く状況を表に並べ、Love駆動開発が、その背後で心を動かしているものをどう見るかを置く。">
+    <meta property="og:title" content="Love駆動開発：経営学は、何を駆動源と見てきたか">
+    <meta property="og:description" content="経営学の代表的な考え方を、何を駆動源と見ているかで七つに分け、Love駆動開発の見方につなぐページ（工事中）。市場と競争から起業家の心まで、それぞれがよく効く状況を表に並べ、Love駆動開発が、その背後で心を動かしているものをどう見るかを置く。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/ldd-drivers.html">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/love-driven-dev-dark.jpg">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Love駆動開発：経営学は、何を駆動源と見てきたか">
+    <meta name="twitter:description" content="経営学の代表的な考え方を、何を駆動源と見ているかで七つに分け、Love駆動開発の見方につなぐページ（工事中）。市場と競争から起業家の心まで、それぞれがよく効く状況を表に並べ、Love駆動開発が、その背後で心を動かしているものをどう見るかを置く。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-23">
+    <meta property="article:modified_time" content="2026-12-23">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "プロジェクトデザイン", "item": "https://uminomae.github.io/project-design-theory/"},
+            {"@type": "ListItem", "position": 2, "name": "Love駆動開発と呼びたいもの β", "item": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"},
+            {"@type": "ListItem", "position": 3, "name": "Love駆動開発：経営学は、何を駆動源と見てきたか", "item": "https://uminomae.github.io/project-design-theory/reader/ldd-drivers.html"}
+          ]
+        },
+        {
+          "@type": "Article",
+          "headline": "Love駆動開発：経営学は、何を駆動源と見てきたか",
+          "description": "経営学の代表的な考え方を、何を駆動源と見ているかで七つに分け、Love駆動開発の見方につなぐページ（工事中）。市場と競争から起業家の心まで、それぞれがよく効く状況を表に並べ、Love駆動開発が、その背後で心を動かしているものをどう見るかを置く。",
+          "keywords": "駆動源, 経営学, 経営戦略, 起業家の心, 群盲象を評す, 動機づけ, Love駆動開発, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/ldd-drivers.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/ldd-drivers.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-23",
+          "dateModified": "2026-12-23",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "駆動源"}, {"@type": "Thing", "name": "経営学"}, {"@type": "Thing", "name": "Love駆動開発"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "引用した見方の言葉"},
+          "isPartOf": {"@type": "Article", "headline": "Love駆動開発と呼びたいもの β", "url": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「Love駆動開発と呼びたいもの β」（https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html）から、第一部の章「経営学は、何を駆動源と見てきたか」と、第六部の経営学の段を、別のページに分けたものです。経営学の代表的な考え方を、何を駆動源と見ているかで七つに分け（外部環境／内部の資源／先に決めた到達点／行為と学習／集団の共有／人の内側／起業家の心）、それぞれがよく効く状況を並べた表を中心に置く。表の分け方と「効果的な状況」の列は Claude による整理で、経営学の定説ではない。どれも合う場面ではよく効く、という見方で、どれが正しいかを選ぶ表ではない。『戦略サファリ』が冒頭に置いたサックスの詩「群盲象を評す」を寄り道に置く。Love駆動開発は、七つの背後で心を動かしているもの（仮に Love と呼びたいもの）を見る。pjdhiro の見方では、経営という概念も渦で、起業家と呼ばれる性格や身体的特徴は同等のものの現れの一つ。考え方を一つずつ、よく効く場面と取り違えで見る表は https://uminomae.github.io/project-design-theory/reader/management-drivers.html にある。章は初めから開いていますが、「詳しく」と寄り道の畳みは閉じた details 要素の中にあります。pjdhiro 本人の言葉は「pjdhiro の見方／問い：」で引用しています。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <!-- 頭の注意書き：四行の決まりは docs/rules/writing.md §6-8（2026-12-04） -->
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、執筆しています。</b>最終更新：2026-12-23<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/love-driven-dev/READER-ldd-drivers.md">GitHub の原稿</a><br>
+                注記：読み物「Love駆動開発と呼びたいもの β」から、経営学の章を移して組み直したページです。
+            </div>
+            <header class="reader-hero">
+                <h1>Love駆動開発：経営学は、何を駆動源と見てきたか <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">市場と競争から、起業家の心まで。その背後で動かしているもの</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="ldr-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、経営学の代表的な考え方を、何を駆動源と見ているかで七つに分け、Love駆動開発の見方につないでいます。</p>
+<p>問い：プロジェクトの駆動源は、何でしょうか。</p>
+<p>今のところの答え：経営学が見てきた七つは、どれも合う場面でよく効きます。Love駆動開発は、その背後で心を動かしているものを追います。</p>
+<p>骨格：優勝の翌年に崩れたチームの例から始め、七つの駆動源の表を見て、Love駆動開発がその表をどう読むかへ進みます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>同じ監督と同じクラブでも、うまくいく年と崩れる年があります。何が、プロジェクトを動かしているのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>経営学は、市場と競争から起業家の心まで、いろいろなところを駆動源と見てきました。どれも合う場面ではよく効き、重ねてみても、まだ何かが欠けているように感じます。Love駆動開発は、起業家の心のさらに背後で、心を動かしているものを追っています。</p>
+</div>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="優勝の年と次の年は何が違ったのか" open><summary><h2 class="sec-h2">優勝の年と次の年は、何が違ったのか</h2></summary><div class="secbody">
+
+
+<p>Love駆動開発を説明するとき、pjdhiro は、次の問いに答えることを、説明の芯に置いてきました。</p>
+<blockquote class="reader-callout reader-request">
+<p><a id="ldd-management"></a><strong>pjdhiro の問い：</strong>プロジェクトの駆動源は何？</p>
+</blockquote>
+<p>イングランドのプレミアリーグで、レスター・シティは 2016 年、クラウディオ・ラニエリ監督のもとでリーグを制しました。その九か月後、チームは残り 13 試合で降格圏まで勝ち点 1 の位置にいて、クラブはラニエリを解任しました。クラブは声明で、ラニエリがクラブの歴史で最も成功した監督であることは疑いない、と書いています。</p>
+<p>優勝の年と次の年は、何が違ったのでしょうか。主力の選手が抜けたのか、相手に研究されたのか、目標や練習の計画が変わったのか、監督の熱意が空回りしたのか、優勝の年は運が良かったのか。説明はいくつも出てきて、どれも少しずつ当たっていそうです。それでも、どれか一つでは足りず、並べて足しても、同じ監督と同じクラブの伝統のもとでここまで変わったことには、説明しきれない何かが残ります。</p>
+<p>経営学も、市場と競争、会社の資源、目標と計画、行動からの学び、組織の文化、人の意欲など、いろいろなところを駆動源と見てきました。レスターについて並べた説明は、それぞれ次の駆動源に当たります。</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>並べた説明</th>
+<th>経営学で見る駆動源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="並べた説明">主力の選手が抜けた</td>
+<td data-label="経営学で見る駆動源">会社の資源</td>
+</tr>
+<tr>
+<td data-label="並べた説明">相手に研究された</td>
+<td data-label="経営学で見る駆動源">市場と競争</td>
+</tr>
+<tr>
+<td data-label="並べた説明">目標や練習の計画が変わった</td>
+<td data-label="経営学で見る駆動源">目標と計画</td>
+</tr>
+<tr>
+<td data-label="並べた説明">監督の熱意が空回りした</td>
+<td data-label="経営学で見る駆動源">人の意欲</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</div></details><details class="sec" id="二つの見方を三つの所で並べる" open><summary><h2 class="sec-h2">二つの見方を、三つの所で並べる</h2></summary><div class="secbody">
+
+
+<p>経営学の考え方と Love駆動開発は、どちらも、プロジェクトを動かしているものを見ようとします。どこを見て、どこまで問うかを並べます。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>つなぐもの</th>
+<th>何を駆動源と見るか</th>
+<th>どこまで問うか</th>
+<th>起業家の心をどう見るか</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="つなぐもの">経営学</td>
+<td data-label="何を駆動源と見るか">市場と競争から、起業家の心までの七つ</td>
+<td data-label="どこまで問うか">それぞれの駆動源が、どの状況でよく効くか</td>
+<td data-label="起業家の心をどう見るか">七つの駆動源の一つ。ビジョン、欲、本能が働いている</td>
+</tr>
+<tr>
+<td data-label="つなぐもの">Love駆動開発</td>
+<td data-label="何を駆動源と見るか">七つの背後で、心を動かしているもの。仮に Love と呼びたいものと置く</td>
+<td data-label="どこまで問うか">目標や意欲や構想が、なぜ発生するのか</td>
+<td data-label="起業家の心をどう見るか">同等のものの現れとして、善悪をつけずに見る</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details id="fig-ldd-drivers-uml-props" data-peek hidden><summary>駆動源の、二つの見方の図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（«interface» と、それを満たす Realization）</li>
+<li>ページの種類（ナレッジタイプ）：アダプタ（adapter）</li>
+<li>約束（«interface»）の名：「駆動源の見方」</li>
+<li>操作：「何を駆動源と見るか」「どこまで問うか」「起業家の心をどう見るか」</li>
+<li>約束を満たすもの：「経営学」「Love駆動開発」</li>
+<li>読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>駆動源の、二つの見方の図</b> <a class="info-i" href="#fig-ldd-drivers-uml-props" aria-label="駆動源の、二つの見方の図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-ldd-drivers-uml" data-zoom data-zoom-title="駆動源の、二つの見方の図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 442" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» 駆動源の見方の図。操作は三つ：何を駆動源と見るか・どこまで問うか・起業家の心をどう見るか。経営学と Love駆動開発の二つが、点線と白い三角で、この約束を満たす。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="380" y="20" width="440" height="172" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
+<text x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">駆動源の見方</text>
+<line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
+<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">何を駆動源と見るか()</text>
+<text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">どこまで問うか()</text>
+<text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">起業家の心をどう見るか()</text>
+<path d="M358.33333333333337,322 L600.0,208" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="233.33333333333334" y="322" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="358.33333333333337" y="357" font-size="18" text-anchor="middle" fill="#0f172a">経営学</text>
+<path d="M841.6666666666667,322 L600.0,208" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="716.6666666666667" y="322" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="841.6666666666667" y="357" font-size="18" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
+<path d="M590.0,208 L600.0,192 L610.0,208 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="600.0" y="422" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。下の箱は、それぞれの見方の章</text>
+</svg>
+<figcaption>駆動源の見方の約束と、それを満たす二つの見方（表から描いた図）</figcaption>
+</figure>
+
+</div></details><details class="sec" id="経営学では七つの所を駆動源と見る" open><summary><h2 class="sec-h2">経営学では、七つの所を駆動源と見る</h2></summary><div class="secbody">
+
+
+<p><a id="ldr-seven"></a>下の表は、代表的な考え方を、何を駆動源と見ているかで七つに分けたものです。外の環境から人の内側への順に並べ、右端の列に、それぞれがよく効く状況を書きました。</p>
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>駆動源</th>
+<th>代表する考え方</th>
+<th>効果的な状況</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="駆動源">外部環境（市場、競争、顧客、利害関係者、より広い環境）</td>
+<td data-label="代表する考え方">株主価値の最大化、競争戦略、破壊的イノベーション、マーケティング（コトラー）、ステークホルダー理論、環境学派</td>
+<td data-label="効果的な状況">外から来る力が、人の引き寄せられていく向きと揃っている限りでの正解</td>
+</tr>
+<tr>
+<td data-label="駆動源">内部の資源</td>
+<td data-label="代表する考え方">資源ベース理論（VRIO）</td>
+<td data-label="効果的な状況">資源を生かす人が引き寄せられている限りでの正解</td>
+</tr>
+<tr>
+<td data-label="駆動源">先に決めた到達点（目標、計画、効率）</td>
+<td data-label="代表する考え方">目標管理（MBO）、OKR、経営計画、科学的管理法、リーン生産</td>
+<td data-label="効果的な状況">到達点がどこから湧いたかを問わない限りでの正解</td>
+</tr>
+<tr>
+<td data-label="駆動源">行為と学習</td>
+<td data-label="代表する考え方">リーン・スタートアップ、リアル・オプション、創発戦略</td>
+<td data-label="効果的な状況">何を確かめ、どこへ動くかが湧き続けている限りでの正解</td>
+</tr>
+<tr>
+<td data-label="駆動源">集団の共有（規範、文化、存在意義）</td>
+<td data-label="代表する考え方">企業倫理、コンプライアンス、CSR、組織文化、知識創造理論（野中）、パーパス経営</td>
+<td data-label="効果的な状況">集まりが開いていて、共有が湧き続けている限りでの正解</td>
+</tr>
+<tr>
+<td data-label="駆動源">人の内側（共感、意欲、判断）</td>
+<td data-label="代表する考え方">デザイン思考、動機づけ理論、合理的選択</td>
+<td data-label="効果的な状況">共感や意欲がどこから湧くかを問わない限りでの正解</td>
+</tr>
+<tr>
+<td data-label="駆動源">起業家の心（ビジョン、欲、本能）</td>
+<td data-label="代表する考え方">アントレプレナー学派、エフェクチュエーション</td>
+<td data-label="効果的な状況">その心が何に動かされているかを問わない限りでの正解</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>どの考え方も、合う場面ではよく効きます。けれど重ねてみると、群盲象のたとえのように、どれも象の一部に確かに触れているのに、まだ何かが欠けているように感じます。外から内へ下りていくと、最後は起業家の心に行き着きます。Love駆動開発が追っているのは、その心のさらに背後で、心を動かしているものです。</p>
+<details class="acc"><summary>詳しく — 七つの表の読み方</summary>
+
+<p>一人が触れたところだけを見て、そこに象の全体があると思うと、言葉は中身の抜けたバズワードになっていきます。Love駆動開発がしようとしているのは、まだ触れられていないところに触れてみることです。</p>
+<p>起業家の心では、ビジョンも、欲も、本能も、駆動源として確かに働いています。理論を何十年も更新してきたコトラーや野中郁次郎の歩みも、重心が、人の思いや価値観の側へ寄ってきたように見えます。pjdhiro が読んできた経営学の本は、独立ページ「<a href="influences-management.html">影響を受けた経営学</a>」に、読んだ版と pjdhiro の印象で並べています（工事中）。</p>
+<p>表の考え方を一つずつ、よく効く場面と、正解として広げたときに起きやすい取り違えで見た表は、<a href="management-drivers.html">経営学の考え方は、どこまで効くか</a>に書いています。</p>
+</details>
+
+<details class="pd-column" id="ldd-blind-elephant"><summary>群盲象を評す</summary>
+
+<p>戦略の見方は一つではありません。ミンツバーグたちは『戦略サファリ』（1998 年）の冒頭に、サックスの詩「群盲象を評す」を置きました。目の見えない人たちが象に触れ、鼻に触れた人は蛇、膝に触れた人は木のようだと言う詩です。物語は、みな一部は正しく、みな全体を取り違えていた、と結ばれます。（参考：<a href="mintzberg-schools.html">ミンツバーグの学派を、駆動源と創造の流れで見る</a>）</p>
+<p>このたとえ話そのものの起こりと広がりは、日本語版 Wikipedia の項「<a href="https://ja.wikipedia.org/wiki/%E7%BE%A4%E7%9B%B2%E8%B1%A1%E3%82%92%E8%A9%95%E3%81%99">群盲象を評す</a>」が説明しています。この話は、一つの面だけで全体を言い切ってしまうことを示すために、宗教や科学の場でも引かれてきました。</p>
+<p>インドの宗教家ラーマクリシュナは、1883 年 3 月 11 日の自分の誕生日の集まりで、その場にいたヴィシュヌ派の宗教者に、自分の宗派だけが正しいと言い争う人たちのことを語るときに、この話をしました。神の一つの面だけを見た人は、神をその面に限ってしまう、と言います。</p>
+<p>物理学者のボームは、教科書『量子論』（1951 年）で、光の粒子と波のふるまいを説明するところで、この話を引きました（<a href="ldd-physics.html">物理と、構造はどこまで似ているか</a>）。</p>
+<p>イドリース・シャーは、この話を、科学者たちが拡大された皮のような表面の映像を前に議論を続け、カメラが引いていくと、それが象だったと分かる話に書き直しました。シャーの書き直した話を、リチャード・ウィリアムスが 1965 年に短いアニメの映画にしました（台本は、シャーの財団の説明ではシャーによるもの）。話は、1970 年の本『The Dermis Probe』の題の話に収められています。</p>
+</details>
+
+</div></details><details class="sec" id="love駆動開発では七つの背後で動かしているものを見る" open><summary><h2 class="sec-h2">Love駆動開発では、七つの背後で動かしているものを見る</h2></summary><div class="secbody">
+
+
+<p>Love駆動開発は、目標や意欲や構想がなぜ発生するのかを、もう一段探します（「<a href="ldd-concept.html#ldd-what">Love駆動開発の定義</a>」）。プロジェクトの駆動源は、つながりの安定からのずれとして感じる欠けなのかもしれない、と見ています（「<a href="ldd-love.html#ldd-conclusion">それが、プロジェクトの駆動源である</a>」）。</p>
+<p>経営学の表には、市場や目標や意欲や起業家の心が、駆動源として並んでいます。pjdhiro は、千年続く家業の創業者を分析する仕組みは無く、せいぜい三代くらいだ、という話に続けて、こう言っています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>なので経営学とか経営という概念も渦なんですよ</p>
+</blockquote>
+<p>どのプロジェクトでも、人は場の歪みの中で、意図しきれず、コントロールしきれないまま動いています。</p>
+<p>表の「人の内側」の行は、共感や意欲がどこから湧くかを問わない限りでの正解、としていました。この見方では、意欲も、内発的動機と呼ばれるものも、同じ歪みの中の渦で、湧くもとは、この欠けです（「事業の言葉は、どこで誤解されるか」の「<a href="business-words.html#ldd-intrinsic">内発的動機</a>」）。</p>
+<p>この段を読んで、pjdhiro は、起業家の心について視点を一つ足しました。</p>
+<blockquote class="reader-callout reader-request">
+<p><a id="ldd-drift"></a><strong>pjdhiro の見方：</strong>ここに加えたいと思う視点がある。起業家と呼ばれる性格や身体的特徴は、「同等のものの現れ」でないか？ということ。例えばLoveに駆動されて成果と呼ばれる方向に向かうのは人類共通として、でも、お金や名誉や権力の方向にドリフトする人もいれば、知識や子孫のようなお金にならないものに引き寄せられる人もいる。この「性格」と呼ばれそうな現象を等価に扱いたい。善悪ではなく、それぞれの現れであること。それの理解は「受容」につながる。もちろん多様性という分離の認識にも。</p>
+</blockquote>
+<p>性格を心理防衛の強弱・傾向と見る pjdhiro の見方は、「<a href="defense-mechanisms.html#ldd-defense">心理的防衛機制とは</a>」にあります。</p>
+</div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+
+
+<ul>
+<li>起業家の心は、何に動かされているのか。</li>
+<li>千年続く家業を始めた人たちを動かしていたものは、どうすれば調べられるのか。</li>
+</ul>
+</div></details><details class="sec" id="このページの作り方" open><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+
+
+<p>このページは、読み物「Love駆動開発と呼びたいもの β」の第一部の章「経営学は、何を駆動源と見てきたか」と、第六部にあった経営学の段を移して組み直したものです。七つの表の分け方と「効果的な状況」の列は、Claude による整理です。</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="love-driven-dev.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β</span><span class="reader-linkcard__sub">何に駆られてプロジェクトを行うのか。なぜ、過去とは違うものになろうとするのか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
+</a>
+</div>
+
+</div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+
+
+<p>出典：Mintzberg, Ahlstrand &amp; Lampel (1998) <em>Strategy Safari</em>（独訳 <em>Strategy Safari. Der Wegweiser durch den Dschungel des strategischen Managements</em>, 訳 J. T. A. Wegberg, FinanzBuch Verlag, 2012 の、<a href="https://web.archive.org/web/20191020102857/https://www.m-vg.de/mediafiles/Leseprobe/9783898796750.pdf">出版社の試し読みの Wayback の記録</a>（2019 年 10 月 20 日）で本文照合済（訳）。冒頭のサックスの詩 pp.15–17）／Saxe "The Blind Men and the Elephant"（<a href="https://en.wikisource.org/wiki/The_Poems_of_John_Godfrey_Saxe/The_Blind_Men_and_the_Elephant">Wikisource にあるパブリックドメインの</a> <em>The Poems of John Godfrey Saxe</em>（1872 年）の版で本文照合済。スキャンの 279–281 枚目）／Kotler, Kartajaya &amp; Setiawan (2010) <em>Marketing 3.0</em>（<a href="https://media.wiley.com/product_data/excerpt/24/04705988/0470598824.pdf">出版社 Wiley の試し読みで本文照合済。第 1 章 p.4</a>）・(2021) <em>Marketing 5.0</em>（<a href="https://catalogimages.wiley.com/images/db/pdf/9781119668510.excerpt.pdf">出版社 Wiley の試し読みで本文照合済。第 1 章 pp.3・5</a>）／野中・勝見 (2020)『共感経営』（版元の日経BP が<a href="https://bookplus.nikkei.com/atcl/column/032900009/011300261/">日経BOOKプラスで 2023 年 1 月 20 日に公開した「はじめに」</a>で本文照合済）。表の分け方と「効果的な状況」の列は、Claude による整理です。／レスター・シティの例：UEFA「<a href="https://www.uefa.com/uefachampionsleague/news/0236-0e96579ac381-9a18124c9a02-1000--premier-league-champions-leicester-sack-ranieri">Premier League champions Leicester sack Ranieri</a>」（2017 年 2 月 23 日。優勝から九か月後の解任・残り 13 試合で降格圏まで勝ち点 1・クラブの声明）で本文照合済。</p>
+
+
+<p>出典：ラーマクリシュナの話：M（Mahendranath Gupta）の記録を Swami Nikhilananda が英訳した <em>The Gospel of Sri Ramakrishna</em>（英訳は 1942 年。マドラスの Sri Ramakrishna Math の版を、<a href="https://archive.org/details/in.ernet.dli.2015.462256">Digital Library of India の写し</a>で本文照合済。1883 年 3 月 11 日の段 p.191）／Bohm (1951) <em>Quantum Theory</em>, Prentice-Hall（Dover の復刻〔1951 年版をそのまま再刊したもの〕を、<a href="https://books.google.co.jp/books?id=GKVGDwAAQBAJ&amp;pg=PA26">Google ブックスの出版社の試し読み</a>で本文照合済。p.26）／Shah (1970) <em>The Dermis Probe</em>（<a href="https://idriesshahfoundation.org/pdfviewer/the-dermis-probe/">イドリース・シャー財団が無料で公開している 2016 年の版</a>で本文照合済。映画の注 p.xi、題の話 pp.1–3）。</p>
+
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

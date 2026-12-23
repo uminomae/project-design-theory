@@ -7,7 +7,7 @@
 
 <p class="reader-summary__title">概要</p>
 
-<p class="reader-lead"><span class="reader-lead__label">これは何か</span>アメリカの哲学者チャールズ・サンダース・パース（Charles Sanders Peirce・1839–1914）の論文「Evolutionary Love（進化的な愛）」（1893）の全文を、段ごとに日本語に訳したページです。進化を、偶然（tychasm）・必然（anancasm）・愛（agapasm）の三つの様式に分け、前の二つを愛による進化の退化した形と見た論文です。解説は、読み物「<a href="../reader/peirce-love-abduction.html">パースの創造的な愛と、アブダクション</a>」の第一部にあります。</p>
+<p class="reader-lead"><span class="reader-lead__label">これは何か</span>アメリカの哲学者チャールズ・サンダース・パース（Charles Sanders Peirce・1839–1914）の論文「Evolutionary Love（進化的な愛）」（1893）の全文を、段ごとに日本語に訳したページです。進化を、偶然（tychasm）・必然（anancasm）・愛（agapasm）の三つの様式に分け、前の二つを愛による進化の退化した形と見た論文です。解説は、読み物「<a href="../reader/peirce-love-abduction.html">パースの創造的な愛とアブダクションを、Love と呼びたいもので読む</a>」の第一部にあります。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">原典と訳</span>
 原典は Charles S. Peirce, "Evolutionary Love", <i>The Monist</i> 3(2), January 1893, pp.176–200 です。原文は、初出の誌面の走査（<a href="https://www.jstor.org/stable/27897058">JSTOR</a>）と照らしたものです。<b>訳は Claude（AI）によるもので、人の校閲はまだです。</b>引用や論拠には原文を使ってください。
@@ -68,7 +68,7 @@
 
 <details><summary>訳語のそろえ方</summary>
 
-訳語は、読み物「パースの創造的な愛と、アブダクション」にそろえました。
+訳語は、読み物「パースの創造的な愛とアブダクションを、Love と呼びたいもので読む」にそろえました。
 
 <div class="tablefit cols-2">
 
@@ -88,7 +88,7 @@
 
 ## pjdhiro の解釈・感想
 
-<a id="pjdhiro-reading"></a>🚧 この章は工事中です。訳の本文とは分けて、この論文を読んだ pjdhiro の解釈と感想を、段ごとに置いていきます。論の中身を原文で確かめる読み方は、上の訳と原文の欄と、読み物「[パースの創造的な愛と、アブダクション](../reader/peirce-love-abduction.html)」にあります。この章に置くのは、pjdhiro の言う「共感的に対話するような」読み方の側です。
+<a id="pjdhiro-reading"></a>🚧 この章は工事中です。訳の本文とは分けて、この論文を読んだ pjdhiro の解釈と感想を、段ごとに置いていきます。論の中身を原文で確かめる読み方は、上の訳と原文の欄と、読み物「[パースの創造的な愛とアブダクションを、Love と呼びたいもので読む](../reader/peirce-love-abduction.html)」にあります。この章に置くのは、pjdhiro の言う「共感的に対話するような」読み方の側です。
 
 ### 参照されている論文も、読みたい（¶5）
 

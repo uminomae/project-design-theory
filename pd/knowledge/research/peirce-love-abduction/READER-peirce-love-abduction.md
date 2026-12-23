@@ -1,4 +1,4 @@
-# パースの創造的な愛と、アブダクション
+# パースの創造的な愛とアブダクションを、Love と呼びたいもので読む
 
 <div class="reader-lead glow-card" id="pa-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いに Claude が原典を調べて答え、パースの創造的な愛とアブダクションの二つを、Love駆動開発の「Love と呼びたいもの」につないで読み替えています。</p>

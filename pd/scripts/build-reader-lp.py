@@ -165,6 +165,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 同じ設計の §5 の順 8、経営学の駆動源の見方（アダプタ・2026-12-23）。元のページの前に作る（<!--MOVED-ANCHORS--> の表）
+        ROOT / "knowledge/research/love-driven-dev/READER-ldd-drivers.md",
+        ROOT / "scripts/reader-ldd-drivers-template.html",
+        ROOT / "reader/ldd-drivers.html",
+        "flow",
+    ),
+    (
         # 同じ設計の §5 の順 6、開発の見方（アダプタ・2026-12-23）。元のページの前に作る（<!--MOVED-ANCHORS--> の表）
         ROOT / "knowledge/research/love-driven-dev/READER-ldd-development.md",
         ROOT / "scripts/reader-ldd-development-template.html",
@@ -823,7 +830,7 @@ PAGES = [
         "flow",
     ),
     (
-        # このサイトを複眼で読む（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
+        # このサイトを、四つの設計の描き方で読む（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/site-about/READER-site-multiview.md",
         ROOT / "scripts/reader-site-multiview-template.html",
         ROOT / "reader/site-multiview.html",
@@ -1522,7 +1529,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 恐れから、自我の発達段階と性格をつないでみる（工事中・探索中のノート）。仮定と仮説を番号つきで先に置き、その上で暫定の見取りを組む（2026-12-09）。
+        # 自我の発達段階と性格を、恐れから読む（工事中・探索中のノート）。仮定と仮説を番号つきで先に置き、その上で暫定の見取りを組む（2026-12-09）。
         # HOME・棚・サイトマップに載せず、ほかのページからもまだ指さない
         ROOT / "knowledge/research/fear-stages-personality/READER-fear-stages-personality.md",
         ROOT / "scripts/reader-fear-stages-personality-template.html",
@@ -1775,7 +1782,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 人の情報処理とは（アダプタ・工事中）。外の語（認知・情動と感情・神経の信号・内受容感覚）を、信号と情報処理の概念に読み替える概念ページ（2026-12-20・#278）。
+        # 人の情報処理の語を、意識とはの地図で読む（アダプタ・工事中）。外の語（認知・情動と感情・神経の信号・内受容感覚）を、信号と情報処理の概念に読み替える概念ページ（2026-12-20・#278）。
         # 名と、情報処理とはと別のページに立てることは pjdhiro が決めた（2026-12-21）。HOME の棚は情報処理とはの子
         ROOT / "knowledge/research/human-information-processing/READER-human-information-processing.md",
         ROOT / "scripts/reader-human-information-processing-template.html",
@@ -2557,6 +2564,16 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     # DITA の型の表（site-dita）は、各ページの head の印 pd-dita-type・pd-dita-note から組む（2026-12-18）
     import dita_table_markup
     body_md, _ = dita_table_markup.expand(body_md)
+    # ナレッジタイプの数・図・表（site-knowledge-type）は、各ページの head の印から組む（2026-12-23）
+    import kind_count_markup
+    body_md = kind_count_markup.expand(body_md)
+    # C4 と UML の数・図・一覧（site-c4・site-uml）は、公開の HTML から組む（2026-12-23）
+    import site_shape_markup
+    body_md = site_shape_markup.expand(body_md)
+    # 魔導書・ゲームワールドモデルの名前に読み替えた図は、元の図と原稿の辞書から組む（2026-12-23）
+    if "<!-- grimoire-figure" in body_md:
+        import importlib
+        body_md = importlib.import_module("build-grimoire-figure").expand(body_md)
     # pjdhiro の言葉の出どころの印 <!--出どころ:…--> は、公開の HTML に出さない（scripts/check-voice-source.py・2026-12-10）
     body_md = re.sub(r"<!--出どころ:.*?-->", "", body_md)
     # 入れ物ごとの文章の決まり（writing-rules.json）を指す印 <!--文章の決まり：…--> も、公開の HTML に出さない（2026-12-10）

@@ -155,7 +155,7 @@ pjdhiro が 2026-11-17 に、案のページのボタンで選んだ形（`docs/
 
 ### パース：そろえ方
 
-訳語は、この repo の読み物「パースの創造的な愛と、アブダクション」（`pd/reader/peirce-love-abduction.html`）と、調べの記録（`../research/peirce-love-abduction/SURVEY-reception-nuance-20261117.md`）の書き方にそろえる（2026-11-17・#164）。
+訳語は、この repo の読み物「パースの創造的な愛とアブダクションを、Love と呼びたいもので読む」（`pd/reader/peirce-love-abduction.html`）と、調べの記録（`../research/peirce-love-abduction/SURVEY-reception-nuance-20261117.md`）の書き方にそろえる（2026-11-17・#164）。
 
 - パースの造語（tychasm・anancasm・agapasm、tychasticism・anancasticism・agapasticism、tychism・anancism・agapism、synechism）は、原語の綴りのまま書く。読み物も記録も、そう書いている。カタカナ（アガパズム など）にすると、日本語の研究の訳語（伊藤 2006 の「アガペー主義」など）とも違う語がもう一つ増える。三つの様式は、パースが定義した段（1893 の ¶24）でだけ、定義の語句を添える（偶然の変異による進化＝tychasm、機械的な必然による進化＝anancasm、創造的な愛による進化＝agapasm）。読み物の要点と同じ。
 - 形容詞（tychastic・anancastic・agapastic）は「偶然による」「必然による」「愛による」と訳し、段の初出に原語を括弧で残す。読み物の「偶然による発展」「必然による発展」「愛による発展」と同じ。
