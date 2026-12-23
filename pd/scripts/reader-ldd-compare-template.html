@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/ldd-compare.html を直接編集しないでください。
+  正本:   knowledge/research/love-driven-dev/READER-ldd-compare.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - Love駆動開発と呼びたいもの β を目次と部品に分ける設計（knowledge/research/love-driven-dev/PLAN-split-into-parts.md）で、ほかの人の論との差分を見るページ（テストコード）として立てた（2026-12-23）。元のページの古いアンカーは src/reader-flow.js がここへ送る
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  この文書は「Love駆動開発と呼びたいもの β」（https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html）の巻末の章「ほかの人の論と、どこが違って見えるか」を、別のページに分けたものです。
+  Love駆動開発の見方を、ほかの人の論（経営学の考え方・フロイトのアインシュタインへの返事・パースの「進化的な愛」・ウィルバーの統合理論・哲学の四つの流れ・ティール組織の議論）と並べ、近く見えるところと違って見えるところを一つの表に置く。どちらが正しいかを選ぶ表ではない。並べ方は試しているところで、ティール組織の議論との違いはまだ並べていない。違って見えるところは、いまのところ二つに集まる：Love と呼びたいものに善い・悪いの物差しが当たらないのかもしれない、と問いのまま見ているところと、プロジェクトの見方なのに手順の形をとらないところ。論の中身と出典は、表の「並べたページ」の先にある。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-view">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="test">
+    <meta name="pd-dita-type" content="reference">
+    <meta name="pd-dita-note" content="読む：並べた論ごとに、近く見えるところ・違って見えるところ・並べたページを同じ欄で引く表が主。後の章は、表の違いの欄をまとめた文">
+    <meta name="robots" content="noindex">
+    <title>Love駆動開発：ほかの人の論と、どこが違って見えるか | プロジェクトデザイン</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/ldd-compare.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="Love駆動開発の見方を、ほかの人の論と並べて見るページ（工事中）。経営学の考え方・フロイト・パース・ウィルバー・哲学の四つの流れ・ティール組織の議論について、近く見えるところと違って見えるところを一つの表に置き、違いがいまのところ二つに集まることを書く。">
+    <meta property="og:title" content="Love駆動開発：ほかの人の論と、どこが違って見えるか">
+    <meta property="og:description" content="Love駆動開発の見方を、ほかの人の論と並べて見るページ（工事中）。経営学の考え方・フロイト・パース・ウィルバー・哲学の四つの流れ・ティール組織の議論について、近く見えるところと違って見えるところを一つの表に置き、違いがいまのところ二つに集まることを書く。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/ldd-compare.html">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/love-driven-dev-dark.jpg">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Love駆動開発：ほかの人の論と、どこが違って見えるか">
+    <meta name="twitter:description" content="Love駆動開発の見方を、ほかの人の論と並べて見るページ（工事中）。経営学の考え方・フロイト・パース・ウィルバー・哲学の四つの流れ・ティール組織の議論について、近く見えるところと違って見えるところを一つの表に置き、違いがいまのところ二つに集まることを書く。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-23">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "プロジェクトデザイン", "item": "https://uminomae.github.io/project-design-theory/"},
+            {"@type": "ListItem", "position": 2, "name": "Love駆動開発と呼びたいもの β", "item": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"},
+            {"@type": "ListItem", "position": 3, "name": "Love駆動開発：ほかの人の論と、どこが違って見えるか", "item": "https://uminomae.github.io/project-design-theory/reader/ldd-compare.html"}
+          ]
+        },
+        {
+          "@type": "Article",
+          "headline": "Love駆動開発：ほかの人の論と、どこが違って見えるか",
+          "description": "Love駆動開発の見方を、ほかの人の論と並べて見るページ（工事中）。経営学の考え方・フロイト・パース・ウィルバー・哲学の四つの流れ・ティール組織の議論について、近く見えるところと違って見えるところを一つの表に置き、違いがいまのところ二つに集まることを書く。",
+          "keywords": "Love駆動開発, フロイト, パース, ウィルバー, ティール組織, 善悪, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/ldd-compare.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/ldd-compare.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-23",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "Love駆動開発"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "引用した見方の言葉"},
+          "isPartOf": {"@type": "Article", "headline": "Love駆動開発と呼びたいもの β", "url": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「Love駆動開発と呼びたいもの β」（https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html）の巻末の章「ほかの人の論と、どこが違って見えるか」を、別のページに分けたものです。Love駆動開発の見方を、ほかの人の論（経営学の考え方・フロイトのアインシュタインへの返事・パースの「進化的な愛」・ウィルバーの統合理論・哲学の四つの流れ・ティール組織の議論）と並べ、近く見えるところと違って見えるところを一つの表に置く。どちらが正しいかを選ぶ表ではない。並べ方は試しているところで、ティール組織の議論との違いはまだ並べていない。違って見えるところは、いまのところ二つに集まる：Love と呼びたいものに善い・悪いの物差しが当たらないのかもしれない、と問いのまま見ているところと、プロジェクトの見方なのに手順の形をとらないところ。論の中身と出典は、表の「並べたページ」の先にある。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <!-- 頭の注意書き：四行の決まりは docs/rules/writing.md §6-8（2026-12-04） -->
+                <b>この記事は AI（<!--MODEL-->）が調査し、執筆しています。</b>最終更新：<!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                <!--STATUS--><br>
+                <!--SOURCE--><br>
+                注記：読み物「Love駆動開発と呼びたいもの β」から、巻末の章を移して組み直したページです。
+            </div>
+            <header class="reader-hero">
+                <h1>Love駆動開発：ほかの人の論と、どこが違って見えるか</h1>
+                <p class="reader-subtitle">近く見えるところと、違って見えるところ</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

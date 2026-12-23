@@ -300,7 +300,7 @@ Love という言葉そのものも、読む人の心の状態によって、違
 
 <details><summary>詳しく — 分けられる前の場所を、分けずに見る</summary>
 
-<a id="ldd-love-good-evil"></a>感情を処理するしくみに取り組む中で、善い・悪いという物差しは、だんだん外れていきました（元の読み物の[背景と経緯](love-driven-dev.html#ldd-background)の「感情処理から、二つでないものへ」）。そこから、pjdhiro は次の問いを持っています。
+<a id="ldd-love-good-evil"></a>感情を処理するしくみに取り組む中で、善い・悪いという物差しは、だんだん外れていきました（一年の軌跡の「[感情処理から、二つでないものへ](love-trajectory.html#ldd-shingyo)」）。そこから、pjdhiro は次の問いを持っています。
 
 <strong>pjdhiro の問い：</strong>善悪、合理性は無いのではないか？
 
