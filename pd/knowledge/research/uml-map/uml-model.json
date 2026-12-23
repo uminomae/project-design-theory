@@ -1,22 +1,22 @@
 {
  "_about": "全ページの UML の印を一つに集めたモデル。pd/scripts/uml_model.py が正本 md の印から作る。手で直さない。線の行き先は印に書いた名のまま。resolved はクラスの名に一字ずつ合うときだけ真。toPagePath は、クラスに合わない名がサイトのページの題（「とは」と副題を除く）に一字ずつ合うときの、そのページ。",
  "counts": {
-  "pages": 157,
+  "pages": 158,
   "classes": 114,
   "byForm": {
    "class": 114,
    "operations": 7,
-   "interface": 23,
+   "interface": 24,
    "tests": 8,
    "instances": 5
   },
   "byEdge": {
-   "adapts": 71,
+   "adapts": 73,
    "assoc": 276,
    "distinct": 74,
    "general": 15,
    "op-assoc": 67,
-   "realize": 263,
+   "realize": 265,
    "tests": 8,
    "use": 32
   }
@@ -6412,6 +6412,36 @@
    }
   },
   {
+   "slug": "ldd-drivers",
+   "md": "pd/knowledge/research/love-driven-dev/READER-ldd-drivers.md",
+   "live": true,
+   "url": "https://uminomae.github.io/project-design-theory/reader/ldd-drivers.html",
+   "title": "Love駆動開発：経営学は、何を駆動源と見てきたか",
+   "knowledgeType": "adapter",
+   "form": [
+    "interface"
+   ],
+   "interface": {
+    "name": "駆動源の見方",
+    "ops": [
+     "何を駆動源と見るか",
+     "どこまで問うか",
+     "起業家の心をどう見るか"
+    ],
+    "realizations": [
+     "経営学",
+     "Love駆動開発"
+    ]
+   },
+   "adapts": {
+    "hub": "駆動源の見方",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/management-drivers.html",
+     "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html"
+    ]
+   }
+  },
+  {
    "slug": "ldd-input",
    "md": "pd/knowledge/research/love-driven-dev/READER-ldd-input.md",
    "live": true,
@@ -6440,6 +6470,7 @@
      "love-driven-dev": "何がプロジェクトを動かしているのか",
      "management-drivers": "経営学の考え方は、どこまで効くか",
      "lack": "虚軸",
+     "ldd-drivers": "経営学の表",
      "ldd-practice": "どう鍛えるのか、どう修行するのか",
      "ldd-concept": "Love駆動開発の定義",
      "wef-2027-skills": "報告は、どんなスキルを挙げたか"
@@ -8510,6 +8541,7 @@
     "owner": "エフェクチュエーション",
     "titles": {
      "ai-collab": "AI協働の進め方",
+     "ldd-drivers": "Love駆動開発",
      "life-drivers": "駆動源とは",
      "enneagram": "エニアグラムとは",
      "metacognition": "メタ認知とは",
@@ -8532,7 +8564,6 @@
      "method-frameworks": "経営学の分析の枠組みを、いつ・どう使うか",
      "method-stages": "メンバーの自我の発達段階から、進め方をデザインする",
      "julia-potential": "起業家の漸化式と、ジュリア集合",
-     "love-driven-dev": "Love駆動開発と呼びたいもの β",
      "ldd-love": "Love駆動開発",
      "intrinsic-motivation": "内発的動機とは",
      "shikan": "止観とは",
@@ -8562,10 +8593,10 @@
       "assoc": [
        "intrinsic-motivation",
        "julia-potential",
+       "ldd-drivers",
        "ldd-love",
        "ldd-practice",
-       "life-drivers",
-       "love-driven-dev"
+       "life-drivers"
       ]
      },
      {
@@ -14528,6 +14559,38 @@
    "resolved": true
   },
   {
+   "kind": "realize",
+   "from": "経営学",
+   "to": "駆動源の見方",
+   "label": "",
+   "page": "ldd-drivers",
+   "resolved": false
+  },
+  {
+   "kind": "realize",
+   "from": "Love駆動開発",
+   "to": "駆動源の見方",
+   "label": "",
+   "page": "ldd-drivers",
+   "resolved": false
+  },
+  {
+   "kind": "adapts",
+   "from": "ldd-drivers",
+   "to": "page:management-drivers",
+   "label": "駆動源の見方",
+   "page": "ldd-drivers",
+   "resolved": false
+  },
+  {
+   "kind": "adapts",
+   "from": "ldd-drivers",
+   "to": "Love駆動開発",
+   "label": "駆動源の見方",
+   "page": "ldd-drivers",
+   "resolved": true
+  },
+  {
    "kind": "op-assoc",
    "from": "Love駆動開発.開発の言葉を、場から切り離さずに、どう確かめるか()",
    "to": "business-words",
@@ -15491,6 +15554,15 @@
   {
    "kind": "op-assoc",
    "from": "エフェクチュエーション.なぜ、それをやるのか()",
+   "to": "ldd-drivers",
+   "label": "",
+   "page": "psyche-effectuation",
+   "resolved": true,
+   "toPage": true
+  },
+  {
+   "kind": "op-assoc",
+   "from": "エフェクチュエーション.なぜ、それをやるのか()",
    "to": "ldd-love",
    "label": "",
    "page": "psyche-effectuation",
@@ -15513,15 +15585,6 @@
    "label": "",
    "page": "psyche-effectuation",
    "resolved": true,
-   "toPage": true
-  },
-  {
-   "kind": "op-assoc",
-   "from": "エフェクチュエーション.なぜ、それをやるのか()",
-   "to": "love-driven-dev",
-   "label": "",
-   "page": "psyche-effectuation",
-   "resolved": false,
    "toPage": true
   },
   {
