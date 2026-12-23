@@ -139,6 +139,9 @@ SUMMARY = "<!--MIND-STATE-SUMMARY-->"
 def _page_title(page):
     """読み物の題は、正本 md の頭の「# 題」から取る（ここに題を写さない）"""
     p = DATA.parents[1] / page / f"READER-{page}.md"
+    if not p.exists():
+        # 正本の名がフォルダの名と違うページ（内発的動機の誤解など）
+        p = next(DATA.parents[1].glob(f"*/READER-{page}.md"), p)
     text = p.read_text(encoding="utf-8")
     m = re.search(r"^# (.+)$", text, re.M) if not text.startswith("---") else re.search(r"^title: (.+?)(?: — 読み物)?$", text, re.M)
     return m.group(1).strip() if m else page

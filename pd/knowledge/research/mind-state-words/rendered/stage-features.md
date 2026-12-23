@@ -268,72 +268,73 @@
 - **自分と他人**
     - <span class="sf-item" id="sf-ach-trust"><span class="sf-no">1</span><b>フィードバックを聞ける</b>　努力と学びとフィードバックで、自分を良くしていけると信頼する。フィードバックを、同意するとは限らないまま、自分の全体が損なわれたと感じずに聞ける（p.43）</span>
     - <span class="sf-item" id="sf-ach-oth-3"><span class="sf-no">2</span><b>怒りを変えるための動きに</b>　言われたことと言われなかったことを見分けられる。不正への怒りのような気持ちを、変えるための動きに使う（p.44）</span>
-    - <span class="sf-item" id="sf-ach-self-1"><span class="sf-no">3</span><b>自分の内を省みる</b>　自分を対象として見る見方と、人生を時とともに変わるものとして見る見方が十分に育ち、ほんとうに自分の内を省みるようになる（p.45）</span>
-    - <span class="sf-item" id="sf-ach-oth-4"><span class="sf-no">4</span><b>忠誠は信念や理想に向く</b>　志と理想を同じくする人と集まり、加わる。忠誠は、人よりも、選んだ信念や理想に向く。人を、自分の求めとは別に、その人として尊べる（p.46）</span>
-    - <span class="sf-item" id="sf-ach-oth-6"><span class="sf-no">5</span><b>本当に人に任せられる</b>　仕事を、本当に人に任せられる。任せた相手が自分と違うやり方で進めても、よい仕事ができると信じられる（p.48）</span>
-    - <span class="sf-item" id="sf-ach-oth-2"><span class="sf-no">6</span><b>気持ちや動機を目標に生かす</b>　分かれた気持ちと考えを互いに表し合うことを大切にする。人の気持ちや動機に関心を持ち、それを知って目標に生かせないかと問う（p.49）</span>
-    - <span class="sf-item" id="sf-ach-oth-5"><span class="sf-no">7</span><b>「どんな感じですか」</b>　「どんな感じですか」と聞き、相手の経験を、自分の解釈を足さずに言い返せる。人の枠に知らずに呑み込まれることをおそれる（p.50）</span>
+    - <span class="sf-item" id="sf-ach-like-me"><span class="sf-no">3</span><b>人にも自分のようであってほしい</b>　人にも高い基準を持ち、自分と同じように自分で決めて責任を負うことを期待する。自分より前の、見方の限られた段階の人がいることを、まだ本当には分かれない。ほかの人がもっと自分のようなら、世の中はもっと良い所になる、と信じる（p.45）</span>
+    - <span class="sf-item" id="sf-ach-self-1"><span class="sf-no">4</span><b>自分の内を省みる</b>　自分を対象として見る見方と、人生を時とともに変わるものとして見る見方が十分に育ち、ほんとうに自分の内を省みるようになる（p.45）</span>
+    - <span class="sf-item" id="sf-ach-oth-4"><span class="sf-no">5</span><b>忠誠は信念や理想に向く</b>　志と理想を同じくする人と集まり、加わる。忠誠は、人よりも、選んだ信念や理想に向く。人を、自分の求めとは別に、その人として尊べる（p.46）</span>
+    - <span class="sf-item" id="sf-ach-oth-6"><span class="sf-no">6</span><b>本当に人に任せられる</b>　仕事を、本当に人に任せられる。任せた相手が自分と違うやり方で進めても、よい仕事ができると信じられる（p.48）</span>
+    - <span class="sf-item" id="sf-ach-oth-2"><span class="sf-no">7</span><b>気持ちや動機を目標に生かす</b>　分かれた気持ちと考えを互いに表し合うことを大切にする。人の気持ちや動機に関心を持ち、それを知って目標に生かせないかと問う（p.49）</span>
+    - <span class="sf-item" id="sf-ach-oth-5"><span class="sf-no">8</span><b>「どんな感じですか」</b>　「どんな感じですか」と聞き、相手の経験を、自分の解釈を足さずに言い返せる。人の枠に知らずに呑み込まれることをおそれる（p.50）</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-achiever-emotion" data-peek-title="達成者 › 感情">
 
 - **感情**
-    - <span class="sf-item" id="sf-ach-emo-1"><span class="sf-no">8</span><b>合わない気持ちを探る</b>　見かけと気持ちを分ける。今の自分の理解に合わない気持ちを、否認したり人に投げたりするより、探ろうとする（p.44）</span>
-    - <span class="sf-item" id="sf-ach-result"><span class="sf-no">9</span><b>良い結果で報われる</b>　良い結果を見て、それで報われることが、自分を確かめる大事な道になる。芽が出るか分からない種をまいた、という長い目の見方では、まだ足りない（p.45）</span>
-    - <span class="sf-item" id="sf-ach-emo-2"><span class="sf-no">10</span><b>細かく分けた気持ち</b>　気持ち・気分・性格・動機に関心を持ち、より細かく分けた気持ちを言い表す（p.49）</span>
+    - <span class="sf-item" id="sf-ach-emo-1"><span class="sf-no">9</span><b>合わない気持ちを探る</b>　見かけと気持ちを分ける。今の自分の理解に合わない気持ちを、否認したり人に投げたりするより、探ろうとする（p.44）</span>
+    - <span class="sf-item" id="sf-ach-result"><span class="sf-no">10</span><b>良い結果で報われる</b>　良い結果を見て、それで報われることが、自分を確かめる大事な道になる。芽が出るか分からない種をまいた、という長い目の見方では、まだ足りない（p.45）</span>
+    - <span class="sf-item" id="sf-ach-emo-2"><span class="sf-no">11</span><b>細かく分けた気持ち</b>　気持ち・気分・性格・動機に関心を持ち、より細かく分けた気持ちを言い表す（p.49）</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-achiever-time" data-peek-title="達成者 › 先の時間">
 
 - **先の時間**
-    - <span class="sf-item" id="sf-tm-ach-3"><span class="sf-no">11</span><b>思い描いた目標と着いた現実</b>　この段階に入ったころ、思い描いた先の目標が、着いたときの現実をそのまま表すと思うことがある。着いてみて違うと知り、この段階の終わりまでに解ける（オファロン pp.29–30）</span>
-    - <span class="sf-item" id="sf-tm-ach"><span class="sf-no">12</span><b>5〜10 年の幅で思い描く</b>　自分の過去と先を、5 年から 10 年ほどの幅で、ふだん思い描くようになる（p.41）</span>
-    - <span class="sf-item" id="sf-tm-ach-2"><span class="sf-no">13</span><b>計画的に進め、見直す</b>　行動を計画的に進め、見直し、新しい目標へ向き直れる（p.42）</span>
-    - <span class="sf-item" id="sf-ach-ideal"><span class="sf-no">14</span><b>自分の立場が皆に最善</b>　自分の考える理想の未来に沿って、人類をより良くするために働くことに身を投じる。社会をどう良くするかについて、自分が支持する立場が皆にとって最善だと確信している（p.42）</span>
-    - <span class="sf-item" id="sf-ach-urgent"><span class="sf-no">15</span><b>時間が過ぎていく切迫</b>　時間が過ぎていく、という切迫を感じることが多い。遺すもの、長く残る貢献が、自分の像にとって大事（p.47）</span>
+    - <span class="sf-item" id="sf-tm-ach-3"><span class="sf-no">12</span><b>思い描いた目標と着いた現実</b>　この段階に入ったころ、思い描いた先の目標が、着いたときの現実をそのまま表すと思うことがある。着いてみて違うと知り、この段階の終わりまでに解ける（オファロン pp.29–30）</span>
+    - <span class="sf-item" id="sf-tm-ach"><span class="sf-no">13</span><b>5〜10 年の幅で思い描く</b>　自分の過去と先を、5 年から 10 年ほどの幅で、ふだん思い描くようになる（p.41）</span>
+    - <span class="sf-item" id="sf-tm-ach-2"><span class="sf-no">14</span><b>計画的に進め、見直す</b>　行動を計画的に進め、見直し、新しい目標へ向き直れる（p.42）</span>
+    - <span class="sf-item" id="sf-ach-ideal"><span class="sf-no">15</span><b>自分の立場が皆に最善</b>　自分の考える理想の未来に沿って、人類をより良くするために働くことに身を投じる。社会をどう良くするかについて、自分が支持する立場が皆にとって最善だと確信している（p.42）</span>
+    - <span class="sf-item" id="sf-ach-urgent"><span class="sf-no">16</span><b>時間が過ぎていく切迫</b>　時間が過ぎていく、という切迫を感じることが多い。遺すもの、長く残る貢献が、自分の像にとって大事（p.47）</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-achiever-rules" data-peek-title="達成者 › 規則や正しさ">
 
 - **規則や正しさ**
-    - <span class="sf-item" id="sf-ach-rules"><span class="sf-no">16</span><b>理由を添えて規則を曲げる</b>　社会の仕組みを変えるため、公共の利益のため、あるいは自分の自由のためなら、規則を曲げ、破ることがある。そのとき、筋の通った理由を添えることが多い（pp.48–49）</span>
+    - <span class="sf-item" id="sf-ach-rules"><span class="sf-no">17</span><b>理由を添えて規則を曲げる</b>　社会の仕組みを変えるため、公共の利益のため、あるいは自分の自由のためなら、規則を曲げ、破ることがある。そのとき、筋の通った理由を添えることが多い（pp.48–49）</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-achiever-control" data-peek-title="達成者 › 統制と不確かさ">
 
 - **統制と不確かさ**
-    - <span class="sf-item" id="sf-ach-frame"><span class="sf-no">17</span><b>問題の立て方そのもの</b>　問題の立て方そのものが問題だ、と見ることがある。追うに値する目標はどれも同じではない、と考え、二重ループの探索ができることに気づき始めることがある（p.42）</span>
-    - <span class="sf-item" id="sf-ach-society"><span class="sf-no">18</span><b>社会は統制でき、良くできる</b>　社会は統制でき、良くできる、と確信している。分からないままでいること、答えを探り当てようとしないことは、選択肢にない（p.47）</span>
-    - <span class="sf-item" id="sf-ach-control"><span class="sf-no">19</span><b>統制できる度合いを高く見る</b>　人が統制できる度合いを、高く見積もりやすい（p.48）</span>
-    - <span class="sf-item" id="sf-ach-control-2"><span class="sf-no">20</span><b>皆のために一方的に決める</b>　皆のために決めることを自分の役と見る。責任を持つ立場では、皆のためと見て一方的に決めてよいと感じる。ほかの人には、一方的で押しつけがましい統制の求めと映ることがある（pp.48–49）</span>
-    - <span class="sf-item" id="sf-ach-measure"><span class="sf-no">21</span><b>知識と測定と予測で統制する</b>　とくにこの段階では、知識と測定と予測が、自然と自分と社会を統制する手段として当然と受け取られる（p.50）</span>
+    - <span class="sf-item" id="sf-ach-frame"><span class="sf-no">18</span><b>問題の立て方そのもの</b>　問題の立て方そのものが問題だ、と見ることがある。追うに値する目標はどれも同じではない、と考え、二重ループの探索ができることに気づき始めることがある（p.42）</span>
+    - <span class="sf-item" id="sf-ach-society"><span class="sf-no">19</span><b>社会は統制でき、良くできる</b>　社会は統制でき、良くできる、と確信している。分からないままでいること、答えを探り当てようとしないことは、選択肢にない（p.47）</span>
+    - <span class="sf-item" id="sf-ach-control"><span class="sf-no">20</span><b>統制できる度合いを高く見る</b>　人が統制できる度合いを、高く見積もりやすい（p.48）</span>
+    - <span class="sf-item" id="sf-ach-control-2"><span class="sf-no">21</span><b>皆のために一方的に決める</b>　皆のために決めることを自分の役と見る。責任を持つ立場では、皆のためと見て一方的に決めてよいと感じる。ほかの人には、一方的で押しつけがましい統制の求めと映ることがある（pp.48–49）</span>
+    - <span class="sf-item" id="sf-ach-measure"><span class="sf-no">22</span><b>知識と測定と予測で統制する</b>　とくにこの段階では、知識と測定と予測が、自然と自分と社会を統制する手段として当然と受け取られる（p.50）</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-achiever-fear" data-peek-title="達成者 › 不安・おそれ">
 
 - **不安・おそれ**
-    - <span class="sf-item" id="sf-ach-dep"><span class="sf-no">22</span><b>理想を果たせなかった罪悪感</b>　（抑うつ）目標や理想を果たせなかったこと、果たせる感じを失ったことへの罪悪感。統制と自律を失うことへの、深く続くおそれ（p.50）</span>
-    - <span class="sf-item" id="sf-ach-fear"><span class="sf-no">23</span><b>依存と服従へ引き戻される</b>　順応の段階の依存と服従へ引き戻されること（p.50）</span>
-    - <span class="sf-item" id="sf-ach-fear-2"><span class="sf-no">24</span><b>前進と統制を失う</b>　（おそれ）前進と統制とはっきりした境目を失うこと。そのおそれを、行動と前へ進み続けることで乗り越えようとする（p.50）</span>
+    - <span class="sf-item" id="sf-ach-dep"><span class="sf-no">23</span><b>理想を果たせなかった罪悪感</b>　（抑うつ）目標や理想を果たせなかったこと、果たせる感じを失ったことへの罪悪感。統制と自律を失うことへの、深く続くおそれ（p.50）</span>
+    - <span class="sf-item" id="sf-ach-fear"><span class="sf-no">24</span><b>依存と服従へ引き戻される</b>　順応の段階の依存と服従へ引き戻されること（p.50）</span>
+    - <span class="sf-item" id="sf-ach-fear-2"><span class="sf-no">25</span><b>前進と統制を失う</b>　（おそれ）前進と統制とはっきりした境目を失うこと。そのおそれを、行動と前へ進み続けることで乗り越えようとする（p.50）</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-achiever-defense" data-peek-title="達成者 › 防衛">
 
 - **防衛**
-    - <span class="sf-item" id="sf-ach-def"><span class="sf-no">25</span><b>知性化・合理化・影の抑え込み</b>　知性化、合理化、影の抑え込み（p.49）</span>
+    - <span class="sf-item" id="sf-ach-def"><span class="sf-no">26</span><b>知性化・合理化・影の抑え込み</b>　知性化、合理化、影の抑え込み（p.49）</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-achiever-org" data-peek-title="達成者 › 組織">
 
 - **組織**
-    - <span class="sf-item" id="sf-ach-lead"><span class="sf-no">26</span><b>要るなら率いる立場に就く</b>　要るなら、周りに合わせてふるまいを変えることも、率いる立場に就くこともできる（p.46）</span>
+    - <span class="sf-item" id="sf-ach-lead"><span class="sf-no">27</span><b>要るなら率いる立場に就く</b>　要るなら、周りに合わせてふるまいを変えることも、率いる立場に就くこともできる（p.46）</span>
 
 </div>
 

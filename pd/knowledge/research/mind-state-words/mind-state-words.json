@@ -713,6 +713,16 @@
       "label": "忠誠は信念や理想に向く"
     },
     {
+      "id": "ach-like-me",
+      "stage": "achiever",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "45",
+      "heading": null,
+      "ja": "人にも高い基準を持ち、自分と同じように自分で決めて責任を負うことを期待する。自分より前の、見方の限られた段階の人がいることを、まだ本当には分かれない。ほかの人がもっと自分のようなら、世の中はもっと良い所になる、と信じる",
+      "label": "人にも自分のようであってほしい"
+    },
+    {
       "id": "ach-oth-2",
       "stage": "achiever",
       "aspect": "other",
@@ -5590,6 +5600,78 @@
           "un-names"
         ]
       }
+    },
+    {
+      "id": "intrinsic-motivation-self-protective",
+      "word": "intrinsic-motivation",
+      "stage": "self-protective",
+      "text": "仕事を愛せという求めは、報酬を増やさずに働かせるための手に聞こえるのかもしれない。本当の動機を聞かれることは、弱みを握られることに感じられるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "intrinsic-motivation-conformist",
+      "word": "intrinsic-motivation",
+      "stage": "conformist",
+      "text": "良い働き手が持つはずの、正しいほうの動機として受け取られるのかもしれない。お金や家族のために働くとは、言いにくくなるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "intrinsic-motivation-expert",
+      "word": "intrinsic-motivation",
+      "stage": "expert",
+      "text": "動機の正しいあり方として受け取られるのかもしれない。自分の基準に届かない人は、動機の足りない人に見えるのかもしれない",
+      "basis": {
+        "items": [
+          "ex-oth-3",
+          "ex-right"
+        ]
+      }
+    },
+    {
+      "id": "intrinsic-motivation-achiever",
+      "word": "intrinsic-motivation",
+      "stage": "achiever",
+      "text": "自分から伸び、成果を出す人の動き方として受け取られるのかもしれない。みなが自分のように動けばよい、という話になりやすいのかもしれない",
+      "basis": {
+        "items": [
+          "ach-like-me",
+          "ach-self-1"
+        ]
+      }
+    },
+    {
+      "id": "intrinsic-motivation-pluralist",
+      "word": "intrinsic-motivation",
+      "stage": "pluralist",
+      "text": "人の数だけある動機の、一つの名前として受け取られるのかもしれない。どの動機が良いかを決めることに、ためらいが出るのかもしれない",
+      "basis": {
+        "items": [
+          "pl-oth-3",
+          "pl-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "intrinsic-motivation-strategist",
+      "word": "intrinsic-motivation",
+      "stage": "strategist",
+      "text": "自分の中にも、成長の向きと保身の向きの両方があるものとして受け取られるのかもしれない。いま動いている動機から始めて、それをどう生かすかに目が向くのかもしれない",
+      "basis": {
+        "items": [
+          "st-oth-2",
+          "st-oth-7"
+        ]
+      }
     }
   ],
   "tables": {
@@ -8297,6 +8379,50 @@
         {
           "stage": "unitive",
           "reading": "consciousness-unitive"
+        }
+      ],
+      "kind": "adapter"
+    },
+    {
+      "id": "intrinsic-motivation",
+      "page": "intrinsic-motivation-misreadings",
+      "lang": "ja",
+      "term": "内発的動機",
+      "yomi": "ないはつてきどうき",
+      "title": "「内発的動機」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「内発的動機」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、人をどう見るか、正しさをどう分けるかに触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠を「内発的動機」の語に当てた Claude の推測です。",
+        "原典は、段階ごとに「内発的動機」という語がどう受け取られるかを書いたものではありません。内発的動機に良し悪しが付くことを調べた研究（クォンら、2023 年）も、発達の段階は調べていません（要旨で見た範囲）。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人や、論を書いた人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "intrinsic-motivation-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "intrinsic-motivation-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "intrinsic-motivation-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "intrinsic-motivation-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "intrinsic-motivation-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "intrinsic-motivation-strategist"
         }
       ],
       "kind": "adapter"

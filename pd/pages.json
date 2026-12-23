@@ -3606,14 +3606,19 @@
    "authorship": "pjdhiro-question",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.012",
+   "version": "1.013",
    "parents": [
-    "https://uminomae.github.io/project-design-theory/"
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/business-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/influences-psychology.html",
-    "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation.html"
+    "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation.html",
+    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html",
+    "https://uminomae.github.io/project-design-theory/reader/trust.html"
    ],
    "adapts": {
     "hub": "誤解を、欠けの駆動で解く",
@@ -5379,6 +5384,7 @@
     "https://uminomae.github.io/project-design-theory/reader/emotion.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/falling.html",
+    "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings.html",
     "https://uminomae.github.io/project-design-theory/reader/kousou.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-love.html",
     "https://uminomae.github.io/project-design-theory/reader/leadership.html",
@@ -5709,6 +5715,15 @@
       "members": [
        "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/consciousness.html"
+      ]
+     },
+     {
+      "id": "intrinsic-motivation",
+      "title": "「内発的動機」の受け取られ方",
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+       "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings.html"
       ]
      }
     ]
