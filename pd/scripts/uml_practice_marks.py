@@ -23,6 +23,7 @@
 - 三つ目の欄「このページ」（試し 9）：<!--UML:operations クラスの名 | 行う人 | このページ-->。クラスを形にする概念ページが無く、
   このページ自身が形にする、と言う。
 - 四つ目の欄「順なし」（試し 10・2026-12-23）：章を操作として読む形で、章の並びが行う順でないページに書く。番号を付けない。
+- 行う人が二人（試し 12・2026-12-23）：行う人の欄に「、」で区切って書く。箱の上に人の形を並べ、それぞれから箱へ線を引く。
 - 小見出しの操作（試し 11・2026-12-23）：章を操作として読む形で、on を小見出し（###）の中に置くと、その小見出しが操作になる。
   章の見出しが操作の名でなく、中の小見出しが一つずつ操作を書いている章に使う。同じ章で、章と小見出しの両方には置けない。
 - 表の列と線の種類の対応は、ここで一度だけ決める（COLUMNS）。ページごとには書かない。
@@ -145,8 +146,17 @@ def parse(md):
     by_head = by_head and bool(on)
     if free and not by_head:
         raise ValueError("「順なし」は、章を操作として読む形だけに書く")
+    if len(actors(who)) > 2:
+        raise ValueError(f"行う人が {len(actors(who))} 人（二人まで）")
+    if len(actors(who)) > 1 and any(b for _, b in on.values()):
+        raise ValueError("行う人が二人のページでは、on の二つ目の欄（見る人と同じ）を書けない")
     flow, outs = flow_marks(md, ops)
     return {"class": owner, "own": bool(own), "by_head": by_head, "free": bool(free), "ops": ops, "titles": titles, "who": who, "on": on, "flow": flow, "out": outs}
+
+
+def actors(who):
+    """行う人の欄を、一人ずつに分ける"""
+    return [x.strip() for x in who.split("、") if x.strip()]
 
 
 def flow_marks(md, ops):
@@ -283,7 +293,8 @@ def draw_flow(m):
         o[0] = o[0].replace(f'viewBox="0 0 {W} {H}"', f'viewBox="0 0 {W} {H + up}"')
         o[2:] = [f'<g transform="translate(0 {up})">'] + o[2:] + ["</g>"] + people(m, 20, W - 40, 16 + up, {}, False)
     o.append("</svg>")
-    return "\n".join(o) + "\n"
+    # 空の行を入れない。ページの中に置いた図が、空の行の所で切れて文字だけになる（試し 12）
+    return "\n".join(x for x in o if x) + "\n"
 
 
 def people(m, cx, cw, cy, oy, targets=True):
@@ -293,11 +304,14 @@ def people(m, cx, cw, cy, oy, targets=True):
 
     def arrow(d):
         return f'<path d="{d}" fill="none" stroke="{c}" stroke-width="1.6"/>'
-    o = [f'<g fill="none" stroke="{c}" stroke-width="2.2"><circle cx="{ax}" cy="24" r="11"/>'
-         f'<path d="M{ax},35 V64 M{ax - 20},46 H{ax + 20} M{ax},64 L{ax - 15},86 M{ax},64 L{ax + 15},86"/></g>',
-         f'<text x="{ax}" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">{e(m["who"])}</text>',
-         arrow(f"M{ax},120 V{cy - 2} M{ax - 6},{cy - 13} L{ax},{cy - 2} L{ax + 6},{cy - 13}"),
-         f'<text x="{ax + 14}" y="{(120 + cy) / 2 + 6}" font-size="15" fill="{c}">行う</text>']
+    o, names, mid = [], actors(m["who"]), cx + cw / 2
+    for i, name in enumerate(names):
+        ax = mid + (i - (len(names) - 1) / 2) * 200  # 二人なら、箱の上に左右に並べる（試し 12）
+        o += [f'<g fill="none" stroke="{c}" stroke-width="2.2"><circle cx="{ax}" cy="24" r="11"/>'
+              f'<path d="M{ax},35 V64 M{ax - 20},46 H{ax + 20} M{ax},64 L{ax - 15},86 M{ax},64 L{ax + 15},86"/></g>',
+              f'<text x="{ax}" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">{e(name)}</text>',
+              arrow(f"M{ax},120 V{cy - 2} M{ax - 6},{cy - 13} L{ax},{cy - 2} L{ax + 6},{cy - 13}"),
+              f'<text x="{ax + 14}" y="{(120 + cy) / 2 + 6}" font-size="15" fill="{c}">行う</text>']
     for n, _, _ in m["ops"] if targets else ():
         (t, same), y = m["on"][n], oy[n]
         fs = next((f for f in range(17, 9, -1) if _em(t) * f <= w - 20), 10)
@@ -355,6 +369,7 @@ def draw(m):
     H = max(H, top + bh + 40)  # 操作が多いと、箱が図の下の端を越えていた（2026-12-22）
     cy = top + max(0, (H - top - 40 - bh) / 2)
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="{FONT}" role="img">', '<rect width="100%" height="100%" fill="#ffffff"/>',
+         "" if plain and not ap else  # 章が案内するページが無ければ、左の見出しも書かない（試し 12）
          f'<text x="180" y="{top - 40}" font-size="17" text-anchor="middle" fill="#64748b">関連（{"各章が案内する" if plain else "考え方を書いた"}ページ）{len(ap)} 枚</text>',
          f'<text x="1320" y="{top - 40}" font-size="17" text-anchor="middle" fill="#64748b">«use»（やり方を書いたページ）{len(up)} 枚</text>' if not m["on"] or under else
          f'<text x="1180" y="{top - 40}" font-size="17" text-anchor="middle" fill="#64748b">誰に・何に向けるか</text>']
@@ -411,7 +426,8 @@ def draw(m):
             fs = next((f for f in range(15, 9, -1) if _em(t) * f <= cw - 48), 10)
             o.append(f'<text x="{cx + 32}" y="{oy[n] + 6 + 22 * len(op_l[n])}" font-size="{fs}" fill="#0f766e">{e(t)}</text>')
     o.append("</svg>")
-    return "\n".join(o) + "\n"
+    # 空の行を入れない。ページの中に置いた図が、空の行の所で切れて文字だけになる（試し 12）
+    return "\n".join(x for x in o if x) + "\n"
 
 
 if __name__ == "__main__":

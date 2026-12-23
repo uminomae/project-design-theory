@@ -39,6 +39,12 @@
   }
  },
  "uml": {
+  "ai-collab/ai-collab-en.html": [
+   "operations"
+  ],
+  "ai-collab/ai-collab.html": [
+   "operations"
+  ],
   "ai-collab/ai-comprehension-debt.html": [
    "operations"
   ],

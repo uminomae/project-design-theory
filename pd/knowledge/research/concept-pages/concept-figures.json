@@ -3343,6 +3343,27 @@
       "zoom_title": "AI 壁打ちでの調べものを、一つのクラスとして描いた図"
     },
     {
+      "id": "ai-collab-uml",
+      "page": "ai-collab",
+      "anchor": "READER-ai-collab.md の概要の注意のすぐ後（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-ai-collab.md の UML の印と章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-ai-collab.svg",
+      "alt": "AI協働の進め方を、一つのクラスとして描いた図。行う人は pjdhiro と Claude の二人。操作は三つで、並びは行う順番ではない。pjdhiro が問い、Claude が調べて答える（向ける先は、問いや依頼）、論文は、視点の足場として置く（論文や研究）、判断のずれを、評価セットとして集める（判断の差）。",
+      "caption": "二人で行う三つのことと、向ける先（印と章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_practice_marks.py（正本 md の印と章から作る）",
+      "updated": "2026-12-23",
+      "stale_when": "印・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "AI協働の進め方を、一つのクラスとして描いた図"
+    },
+    {
       "id": "stage-descriptions-definition",
       "page": "stage-descriptions",
       "anchor": "READER-stage-descriptions.md の冒頭の UML の印のすぐ後",
