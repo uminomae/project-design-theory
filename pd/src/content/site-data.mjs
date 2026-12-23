@@ -204,7 +204,7 @@ export const TRANSLATIONS = {
     "overview.naive.title": "pjdhiro の素朴体験",
     "repo.gairon": "プロジェクトデザイン概論",
     "repo.gaironDesc":
-      "プロジェクト・プロジェクトマネジメント・計画・デザインの語を一旦定義し、言葉がすれ違うわけを考えたあと、進め方そのものをデザインする見方を詳しく見る概論",
+      "プロジェクト・プロジェクトマネジメント・計画・デザインの語を一旦定義し、言葉がすれ違うわけを考えたあと、このサイトのどこに何があるかを案内する概論",
     "repo.frame": "プロジェクトデザイン論の枠",
     "repo.frameDesc": "対象・射程・領域と、やることを見る行動原理・環境適応・コミュニケーション。この論がどこまでを扱うかの枠",
     "section.doing.title": "やること - Doing",
@@ -667,7 +667,7 @@ export const TRANSLATIONS = {
     "overview.naive.title": "pjdhiro's naive experience",
     "repo.gairon": "Introduction to Project Design",
     "repo.gaironDesc":
-      "Gives working definitions of the terms project, project management, plan and design, considers why these words are taken differently, then looks closely at designing the way of proceeding itself (in Japanese)",
+      "Gives working definitions of the terms project, project management, plan and design, considers why these words are taken differently, then points to what is where on this site (in Japanese)",
     "repo.frame": "The frame of the project design theory (in Japanese)",
     "repo.frameDesc": "Objects, scope and domain, and the principles of action, environmental adaptation and communication for looking at what we do: the frame of what this theory covers",
     "section.doing.title": "What We Do - Doing",

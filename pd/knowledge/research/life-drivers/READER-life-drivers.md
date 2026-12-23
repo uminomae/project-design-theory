@@ -440,7 +440,7 @@
 
 ヘーゲルは、その現れが本質から切り離されると、中身の無い名誉や空しい名声になる、とも書きます（§436）。第五部の、円を超えて散って残らないものと、形が似ています。宇宙の場に当たる所は、この節では書かれていません。
 
-[意識とは](https://uminomae.github.io/project-design-theory/as/#as-signals)では、人は、生き延びられるか（生存）と、つながっていられるか（信頼）の二つの信号で世界を切り取っているのかもしれない、と置いています。承認をめぐる生死の闘いを、二つの信号のどちらで読むか。pjdhiro は、こう見ています。
+[生存と信頼の信号とは](survival-trust-signals.html#as-signals)では、人は、生き延びられるか（生存）と、つながっていられるか（信頼）の二つの信号で世界を切り取っているのかもしれない、と置いています。承認をめぐる生死の闘いを、二つの信号のどちらで読むか。pjdhiro は、こう見ています。
 
 <strong>pjdhiro の見方：</strong>信頼の問題も生存に関わる。非二元な一つのものという意味だと思うな。推測だけど。
 
@@ -1500,7 +1500,7 @@ MIT の Internet Classics Archive が、カーター（Elizabeth Carter）の英
 
 <!--OPEN-->
 
-<a id="ld-pending"></a><p class="reader-lead"><span class="reader-lead__label">工事中</span>ここに挙げた視点は、原典の本文で照らしてから、五つの所への当てはめとともに書き足します。視点が増えたら、創造の五つの段（場・波・縁・渦・束）と、<a href="https://uminomae.github.io/project-design-theory/as/#as-signals">意識とは</a>の二つの信号でも、仮にくくってみます。</p>
+<a id="ld-pending"></a><p class="reader-lead"><span class="reader-lead__label">工事中</span>ここに挙げた視点は、原典の本文で照らしてから、五つの所への当てはめとともに書き足します。視点が増えたら、創造の五つの段（場・波・縁・渦・束）と、<a href="survival-trust-signals.html#as-signals">生存と信頼の信号とは</a>の二つの信号でも、仮にくくってみます。</p>
 
 駆動源を何として見たか、の視点を、次のように仮に置いています。視点の名は、このページが置いたものです。
 

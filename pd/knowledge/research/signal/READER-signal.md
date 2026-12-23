@@ -13,7 +13,10 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="information-processing.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">情報処理とは</span><span class="reader-linkcard__sub">信号を受けて、解き、ほかの形に変えて渡す処理を、入力から出力まで通して見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/information-processing.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">情報処理とは</span><span class="reader-linkcard__sub">信号を受けて、解き、ほかの形に変えて渡す処理を、二つの側面を包んで見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/information-processing.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="symbolic-processing.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">記号情報処理とは</span><span class="reader-linkcard__sub">記号の面を主に見た側面を、入力から出力まで通して見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/symbolic-processing.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="emotional-processing.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理とは</span><span class="reader-linkcard__sub">感情処理が、何を受けて、何をして、何を渡すかを、入力から出力まで通して見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing.html</span></span>

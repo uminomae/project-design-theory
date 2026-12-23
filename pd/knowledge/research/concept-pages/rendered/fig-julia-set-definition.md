@@ -51,7 +51,8 @@
 <a class="uml-link" href="creation-framework.html" aria-label="創造の現状分析フレームワークのページへ"><title>創造の現状分析フレームワークのページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="68" font-size="14" text-anchor="middle" fill="#0f172a">創造の現状分析フレームワーク</text>
-<text x="145" y="92" font-size="11" text-anchor="middle" fill="#334155">概念ページの事例 5 で、五つの語に当てる</text>
+<text x="145" y="86" font-size="12" text-anchor="middle" fill="#334155">概念ページの事例「ジュリア集合」で、</text>
+<text x="145" y="100" font-size="12" text-anchor="middle" fill="#334155">五つの語に当てる</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,73.0 300.0,124" fill="none" stroke="#334155" stroke-width="2"/>
