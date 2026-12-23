@@ -16,7 +16,7 @@
 <circle cx="246" cy="431" r="34" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
 <circle cx="294" cy="431" r="34" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
 <circle cx="270" cy="465" r="34" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
-<rect x="595" y="309" width="110" height="230" rx="8" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
+<rect x="595" y="309" width="127" height="230" rx="8" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
 <rect x="602" y="323" width="96" height="32" rx="6" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
 <rect x="602" y="377" width="96" height="32" rx="6" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
 <rect x="602" y="431" width="96" height="32" rx="6" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
@@ -52,11 +52,12 @@
 <path d="M650 411 V428" fill="none" stroke="#c9692c" stroke-width="1.5" marker-end="url(#ah)"/>
 <path d="M650 465 V482" fill="none" stroke="#c9692c" stroke-width="1.5" marker-end="url(#ah)"/>
 <path d="M626 483 V466" fill="none" stroke="#c9692c" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M700 501 H714 V339 H701" fill="none" stroke="#c9692c" stroke-width="1.5" marker-end="url(#ah)"/>
 <path d="M796 186 H332" fill="none" stroke="#c9692c" stroke-width="2" marker-end="url(#ah)"/>
 <path d="M650 186 V305" fill="none" stroke="#c9692c" stroke-width="2" marker-end="url(#ah)"/>
 <path d="M690 128 V183" fill="none" stroke="#c9692c" stroke-width="2" marker-end="url(#ah)"/>
 <path d="M330 448 H591" fill="none" stroke="#c9692c" stroke-width="2" marker-end="url(#ah)"/>
-<path d="M709 448 H796" fill="none" stroke="#c9692c" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M726 448 H796" fill="none" stroke="#c9692c" stroke-width="2" marker-end="url(#ah)"/>
 <path d="M330 673 H366" fill="none" stroke="#c9692c" stroke-width="2" marker-end="url(#ah)"/>
 <text x="650" y="82" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="700">駆動源</text>
 <text x="26" y="60" font-size="14" fill="#1f2937" font-weight="700">自分</text>
@@ -89,10 +90,10 @@
 <text x="591" y="485" font-size="9" fill="#1f2937" text-anchor="end">改善</text>
 <text x="745" y="176" font-size="11" fill="#1f2937" text-anchor="middle" font-weight="600">入力</text>
 <text x="656" y="215" font-size="11" fill="#1f2937">要求</text>
-<text x="750" y="438" font-size="11" fill="#1f2937" text-anchor="middle" font-weight="600">出力</text>
-<text x="750" y="464" font-size="11" fill="#1f2937" text-anchor="middle">応答</text>
-<text x="750" y="478" font-size="9" fill="#1f2937" text-anchor="middle" opacity="0.85">アウトプット</text>
-<text x="750" y="490" font-size="9" fill="#1f2937" text-anchor="middle" opacity="0.85">アウトカム</text>
+<text x="761" y="438" font-size="11" fill="#1f2937" text-anchor="middle" font-weight="600">出力</text>
+<text x="761" y="464" font-size="11" fill="#1f2937" text-anchor="middle">応答</text>
+<text x="761" y="478" font-size="9" fill="#1f2937" text-anchor="middle" opacity="0.85">アウトプット</text>
+<text x="761" y="490" font-size="9" fill="#1f2937" text-anchor="middle" opacity="0.85">アウトカム</text>
 <text x="650" y="580" font-size="9" fill="#1f2937" text-anchor="middle">環境適応（経営学・PMBOK など）</text>
 <text x="828" y="64" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="700">外部・</text>
 <text x="828" y="79" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="700">環境</text>
@@ -105,9 +106,9 @@
 <rect x="599" y="320" width="102" height="38" rx="8" fill="none" stroke="#b0367a" stroke-width="2.5"/>
 <path d="M444 339 H590" fill="none" stroke="#b0367a" stroke-width="5" marker-end="url(#ahp)"/>
 <text x="517" y="330" font-size="11" fill="#b0367a" text-anchor="middle" font-weight="700">このページ</text>
-<path d="M703 396 H716" stroke="#1f8a5b" stroke-width="1.6" stroke-dasharray="3 2"/>
-<text x="720" y="394" font-size="10" fill="#1f8a5b" font-weight="700">対処</text>
-<text x="720" y="406" font-size="10" fill="#1f8a5b" font-weight="700">（対処の章）</text>
+<path d="M703 396 H724" stroke="#1f8a5b" stroke-width="1.6" stroke-dasharray="3 2"/>
+<text x="728" y="394" font-size="10" fill="#1f8a5b" font-weight="700">対処</text>
+<text x="728" y="406" font-size="10" fill="#1f8a5b" font-weight="700">（対処の章）</text>
 <circle cx="36" cy="524" r="8" fill="#1f8a5b"/>
 <text x="36" y="528" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
 <text x="50" y="528" font-size="11" fill="#1f2937">初期化する — 止観。見る側の心を基準の状態に整える</text>
