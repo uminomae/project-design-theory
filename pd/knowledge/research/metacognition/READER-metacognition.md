@@ -54,7 +54,7 @@
 
 <details><summary>詳しく — pjdhiro が止観で説明するメタ認知</summary>
 
-pjdhiro は、メタ認知を、止観（自分の中を観ていく修行。「[止観とは](shikan.html)」）を例に、次のように説明しています（[Love駆動開発と呼びたいもの](love-driven-dev.html#ldd-shikan)）。
+pjdhiro は、メタ認知を、止観（自分の中を観ていく修行。「[止観とは](shikan.html)」）を例に、次のように説明しています（[愛は、重力に似ていないか](gravity-love.html#gl-shikan)）。
 
 <strong>pjdhiro の見方：</strong>メタ認知とは、自分を分けていく作業でもあるはずです。止観して、自分の中を対象として指さすように観ていくと、最後に観察する私が残る。それすらも観ようとするところから、観る私と観られる私が同じになる。分けられなくなる。
 

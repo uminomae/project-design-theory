@@ -199,12 +199,11 @@ date: 2026-11-10
 
 <a id="gw-uses"></a>Love駆動開発の読み物では、重力の井戸を次の箇所で使っています。
 
-- [Love を重力に重ねると、何が見えてくるのか](love-driven-dev.html#ldd-well)：Love を重力にたとえる箇所。この絵の初出です。
-- [見えない中心を、自分を分けて見る](love-driven-dev.html#ldd-center)：中心が自分から見えないことと、メタ認知。
+- [Love を重力に重ねると、何が見えてくるのか](love-driven-dev.html#ldd-well)：Love を重力にたとえる章。本文は「[愛は、重力に似ていないか](gravity-love.html)」にあります。
 - [Love駆動開発：Love と呼びたいもの — 重力の井戸の絵の上に](ldd-love.html#ldd-summary)：四つの探究を、この絵の上に並べた表。
 - [人間・空間・時間の「間」という問い](ldd-love.html#ldd-between)：くぼみの中に立つ自分は、人と人との間にいるのか。
 - [物理と、構造はどこまで似ているか](ldd-physics.html)：四つの探究と、物理の形（Love駆動開発の第二部から分けたページ）。
 
 この絵から始まった読み物もあります。
 
-- [愛は、重力に似ていないか](gravity-love.html)：中心の三つの性質を愛に当て（[3 章](gravity-love.html#gl-love)）、経営者の役割の問いに持ち込む読み物。
+- [愛は、重力に似ていないか](gravity-love.html)：中心の三つの性質を愛に当て（[3 章](gravity-love.html#gl-love)）、場の歪みとしても見て、中心が自分から見えないことをメタ認知に重ね（[4 章](gravity-love.html#gl-manager)）、経営者の役割の問いに持ち込む読み物。
