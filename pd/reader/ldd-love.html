@@ -5,7 +5,7 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §13（flow レイアウト）＋ §14（トップと同じ Menu）
-  - Love駆動開発と呼びたいもの β を目次と部品に分ける設計（knowledge/research/love-driven-dev/PLAN-split-into-parts.md）で、Love と呼びたいものという語の概念ページとして立てた（2026-12-23）。読み物から章を 1 章ずつ、中身を変えずに移す。元のページの古いアンカーは src/reader-flow.js がここへ送る
+  - Love駆動開発と呼びたいもの β を目次と部品に分ける設計（knowledge/research/love-driven-dev/PLAN-split-into-parts.md）で、Love と呼びたいものという語の概念ページとして立てた（2026-12-23）。読み物の章を移し、概念ページに組み直した。元のページの古いアンカーは src/reader-flow.js がここへ送る
 -->
 <!--
   ============================================================================
@@ -43,16 +43,16 @@
     <title>Love駆動開発：Love と呼びたいもの | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/ldd-love.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="description" content="Love と呼びたいものとは何でしょうか。恋や好意のような感情も含めて、それらを動かしているものです。このページは、この言い方が切り出されたわけと、権力欲や支配欲も含めて何でないか、一旦の定義、どういう面を持つか、たとえると何か、プロジェクトの駆動源とのつながりを見ます。「Love駆動開発と呼びたいもの β」から、Love と呼びたいものの章を分けている概念ページ（工事中）。">
+    <meta name="description" content="Love と呼びたいものとは何でしょうか。恋や好意のような感情も含めて、それらを動かしているものです。このページは、この言い方が切り出されたわけと、権力欲や支配欲も含めて何でないか、一旦の定義、どういう面を持つか、たとえると何か、プロジェクトの駆動源とのつながりを見ます。「Love駆動開発と呼びたいもの β」から、Love と呼びたいものの章を分けた概念ページ（一部は工事中）。">
     <meta property="og:title" content="Love駆動開発：Love と呼びたいもの">
-    <meta property="og:description" content="Love と呼びたいものとは何でしょうか。恋や好意のような感情も含めて、それらを動かしているものです。このページは、この言い方が切り出されたわけと、権力欲や支配欲も含めて何でないか、一旦の定義、どういう面を持つか、たとえると何か、プロジェクトの駆動源とのつながりを見ます。「Love駆動開発と呼びたいもの β」から、Love と呼びたいものの章を分けている概念ページ（工事中）。">
+    <meta property="og:description" content="Love と呼びたいものとは何でしょうか。恋や好意のような感情も含めて、それらを動かしているものです。このページは、この言い方が切り出されたわけと、権力欲や支配欲も含めて何でないか、一旦の定義、どういう面を持つか、たとえると何か、プロジェクトの駆動源とのつながりを見ます。「Love駆動開発と呼びたいもの β」から、Love と呼びたいものの章を分けた概念ページ（一部は工事中）。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/ldd-love.html">
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/love-driven-dev-dark.jpg">
     <meta property="og:site_name" content="Project Design - pjdhiro">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Love駆動開発：Love と呼びたいもの">
-    <meta name="twitter:description" content="Love と呼びたいものとは何でしょうか。恋や好意のような感情も含めて、それらを動かしているものです。このページは、この言い方が切り出されたわけと、権力欲や支配欲も含めて何でないか、一旦の定義、どういう面を持つか、たとえると何か、プロジェクトの駆動源とのつながりを見ます。「Love駆動開発と呼びたいもの β」から、Love と呼びたいものの章を分けている概念ページ（工事中）。">
+    <meta name="twitter:description" content="Love と呼びたいものとは何でしょうか。恋や好意のような感情も含めて、それらを動かしているものです。このページは、この言い方が切り出されたわけと、権力欲や支配欲も含めて何でないか、一旦の定義、どういう面を持つか、たとえると何か、プロジェクトの駆動源とのつながりを見ます。「Love駆動開発と呼びたいもの β」から、Love と呼びたいものの章を分けた概念ページ（一部は工事中）。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-23">
     <meta property="article:modified_time" content="2026-12-23">
@@ -77,7 +77,7 @@
         {
           "@type": "Article",
           "headline": "Love駆動開発：Love と呼びたいもの",
-          "description": "Love と呼びたいものとは何でしょうか。恋や好意のような感情も含めて、それらを動かしているものです。このページは、この言い方が切り出されたわけと、権力欲や支配欲も含めて何でないか、一旦の定義、どういう面を持つか、たとえると何か、プロジェクトの駆動源とのつながりを見ます。「Love駆動開発と呼びたいもの β」から、Love と呼びたいものの章を分けている概念ページ（工事中）。",
+          "description": "Love と呼びたいものとは何でしょうか。恋や好意のような感情も含めて、それらを動かしているものです。このページは、この言い方が切り出されたわけと、権力欲や支配欲も含めて何でないか、一旦の定義、どういう面を持つか、たとえると何か、プロジェクトの駆動源とのつながりを見ます。「Love駆動開発と呼びたいもの β」から、Love と呼びたいものの章を分けた概念ページ（一部は工事中）。",
           "keywords": "Love と呼びたいもの, Love, 愛, 駆動源, 恋, 好意, Love駆動開発, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/ldd-love.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/ldd-love.html",
@@ -103,7 +103,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「Love駆動開発と呼びたいもの β」（https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html）から、Love と呼びたいものの章を、別のページに分けているものです。Love と呼びたいものという語の概念ページ。Love のいちばん狭い切り取り方は、恋や好意のような感情で、pjdhiro が Love と呼びたいのは、その感情も含めて、それらを動かしているもの。pjdhiro には Love と言い切るほどの自信はなく、そのために「Love と呼びたいもの」と書く。良いと感じられるものだけが入るのでもなく、pjdhiro は、権力欲や支配欲のようなものも Love の一面だと予想している（フロイトがアインシュタインへの返事で、二つの欲動は一方だけで働くことがほとんど無いようだと書いた箇所を並べて見る）。面は、動かず何もないかのように見える中心／人がその中にいる場とその歪み／対立するものが出会って渦を生む姿／メタ認知の先で感じられる、確かめずにつながっている安定（一人の内省の報告で、証拠としてでなく一つの面として置く。名指せる相手の像が一時の安心をもたらしうることは実験があるが、名指せない相手とつながっている安定は、ここで見た研究では測られていない）／ずれを知らせる物差し。どれも一面。たとえは、重力・海と波と渦・粒でできた場・臍の緒・ワームホールで、どれか一つに決めていない。四つの探究（創造とは・意識とは・欠損駆動思考・愛は、重力に似ていないか）を、重力の井戸の一枚の絵の上に置いた表もある。プロジェクトの駆動源は、Love と呼びたいものと自分とのギャップが、欠けとして感じられるものなのかもしれない（Love駆動開発の一つめの問い「何に駆られてプロジェクトを行うのか」への答え）。今あるのは、切り出されたわけ・何でないか・一旦の定義・どういう面を持つか・たとえると何か・このサイトの中での置き所・段階の受け取られ方の表への入口・保持論点（場なのか渦なのか／存在そのものが、源なのか／善悪や合理性は、無いのではないか／人間・空間・時間の「間」。どれも答えを出さずに問いのまま置く）で、語の来歴・創造の5段階は工事中。前後の文脈は元のページで読むこと。</p>
+        <p>これは「Love駆動開発と呼びたいもの β」（https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html）から、Love と呼びたいものの章を、別のページに分けたものです。Love と呼びたいものという語の概念ページ。Love のいちばん狭い切り取り方は、恋や好意のような感情で、pjdhiro が Love と呼びたいのは、その感情も含めて、それらを動かしているもの。pjdhiro には Love と言い切るほどの自信はなく、そのために「Love と呼びたいもの」と書く。良いと感じられるものだけが入るのでもなく、pjdhiro は、権力欲や支配欲のようなものも Love の一面だと予想している（フロイトがアインシュタインへの返事で、二つの欲動は一方だけで働くことがほとんど無いようだと書いた箇所を並べて見る）。面は、動かず何もないかのように見える中心／人がその中にいる場とその歪み／対立するものが出会って渦を生む姿／メタ認知の先で感じられる、確かめずにつながっている安定（一人の内省の報告で、証拠としてでなく一つの面として置く。名指せる相手の像が一時の安心をもたらしうることは実験があるが、名指せない相手とつながっている安定は、ここで見た研究では測られていない）／ずれを知らせる物差し。どれも一面。たとえは、重力・海と波と渦・粒でできた場・臍の緒・ワームホールで、どれか一つに決めていない。四つの探究（創造とは・意識とは・欠損駆動思考・愛は、重力に似ていないか）を、重力の井戸の一枚の絵の上に置いた表もある。プロジェクトの駆動源は、Love と呼びたいものと自分とのギャップが、欠けとして感じられるものなのかもしれない（Love駆動開発の一つめの問い「何に駆られてプロジェクトを行うのか」への答え）。今あるのは、切り出されたわけ・何でないか・一旦の定義・どういう面を持つか・たとえると何か・このサイトの中での置き所・段階の受け取られ方の表への入口・保持論点（場なのか渦なのか／存在そのものが、源なのか／善悪や合理性は、無いのではないか／人間・空間・時間の「間」。どれも答えを出さずに問いのまま置く）で、語の来歴・創造の5段階は工事中。前後の文脈は元のページで読むこと。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -114,10 +114,10 @@
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/love-driven-dev/READER-ldd-love.md">GitHub の原稿</a><br>
-                注記：読み物「Love駆動開発と呼びたいもの β」から、Love と呼びたいものの章を移して作っているページです。語の来歴・創造の5段階は工事中です。
+                注記：読み物「Love駆動開発と呼びたいもの β」から、Love と呼びたいものの章を移して、概念ページに組み直したものです。語の来歴・創造の5段階は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>Love駆動開発：Love と呼びたいもの <span class="reader-version" data-reader-version="1.007" title="版。直すたびに 0.001 上がります">ver. 1.007</span></h1>
+                <h1>Love駆動開発：Love と呼びたいもの <span class="reader-version" data-reader-version="1.008" title="版。直すたびに 0.001 上がります">ver. 1.008</span></h1>
                 <p class="reader-subtitle">感情も含めて、それらを動かしているもの</p>
             </header>
             <article class="reader-article prose-block">
@@ -289,7 +289,7 @@
 <blockquote class="reader-callout reader-request">
 <p><a id="ldd-love-faces"></a><strong>pjdhiro の見方：</strong>場がLoveかもしれないし、場のゆらぎや波がLoveかもしれません。真逆の方向から対立するように渦を生み出す姿がLoveに近いかもしれません。まさにそこの現象が認知しやすいから恋や愛と括ったのだと思います</p>
 </blockquote>
-<p>Love と呼びたいものには、重力の井戸の中心のように、動かず、何もないかのように見える中心の面があります（元の読み物の「<a href="love-driven-dev.html#ldd-well">Love を重力に重ねると、何が見えてくるのか</a>」の章）。人がその中にいる場とその歪みの面、場の揺らぎや対立するものが出会って渦を生む姿の面もあります。中にいるので、場そのものは直接には観えません。観えるのは、歪みに動かされているものと、体に湧く信号です。pjdhiro は、物質を構成する波動と広い意味での愛が、同じ法則に従っているのではないかとも見立てていて、心という解釈の装置が、それを愛や感情として認知している、と見ています（参考：元の読み物の<a href="love-driven-dev.html#ldd-physics">補足資料 — 物理との、構造の類似</a>）。</p>
+<p>Love と呼びたいものには、重力の井戸の中心のように、動かず、何もないかのように見える中心の面があります（元の読み物の「<a href="love-driven-dev.html#ldd-well">Love を重力に重ねると、何が見えてくるのか</a>」の章）。人がその中にいる場とその歪みの面、場の揺らぎや対立するものが出会って渦を生む姿の面もあります。中にいるので、場そのものは直接には観えません。観えるのは、歪みに動かされているものと、体に湧く信号です。pjdhiro は、物質を構成する波動と広い意味での愛が、同じ法則に従っているのではないかとも見立てていて、心という解釈の装置が、それを愛や感情として認知している、と見ています（参考：「<a href="ldd-physics.html">物理と、構造はどこまで似ているか</a>」）。</p>
 <details class="acc"><summary>詳しく — 中心・場・渦の面</summary>
 
 <p><strong>動かず、何もないかのように見える中心。</strong> 重力の井戸の図の中で、中心は一度も動きません。それでも、周りのすべては、その中心がつくるくぼみに沿って回ります。中に立つ自分からは、その中心は見えません。pjdhiro が探してきたのは、この中心のような駆動源です（元の読み物の「<a href="love-driven-dev.html#ldd-well">Love を重力に重ねると、何が見えてくるのか</a>」の章）。</p>

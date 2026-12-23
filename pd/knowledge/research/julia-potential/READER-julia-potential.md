@@ -435,7 +435,7 @@ Love駆動開発で、pjdhiro は、同じ駆動が、成果と呼ばれる向�
 
 </details>
 
-式の数学そのものは、Love駆動開発の章「[数学の視点で見る](love-driven-dev.html#ldd-math)」で見ています。この置き方を意思決定に当てた仮の案は、「[意思決定とは](decision-making.html#dm-circle)」の巻末にあります。
+式の数学そのものは、「Love駆動開発：五つの視点で見る」の章「[数学の視点で見る](ldd-viewpoints.html#ldd-math)」で見ています。この置き方を意思決定に当てた仮の案は、「[意思決定とは](decision-making.html#dm-circle)」の巻末にあります。
 <!--UML:assoc 意思決定 | この置き方を意思決定に当てた仮の案-->
 
 ## 平面の数で、式を一歩ずつ見る

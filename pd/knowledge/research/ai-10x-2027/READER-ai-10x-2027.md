@@ -221,8 +221,8 @@ pjdhiro は、元記事の中で、この二つの節をいちばん重要と見
 システム思考の定義は、Love駆動開発の読み物の、思考の類型の欄にあります。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/love-driven-dev.html#デザインはどこに関わるか">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β：デザインは、どこに関わるか</span><span class="reader-linkcard__sub">思考の類型の欄で、システム思考を、部分どうしの関係と全体を見る考え方として置いた節。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html#デザインはどこに関わるか</span></span>
+<a class="reader-linkcard glow-link" href="../reader/ldd-input.html#ldd-thinking">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：入力を整える：デザインは、どこに関わるか</span><span class="reader-linkcard__sub">思考の類型の欄で、システム思考を、部分どうしの関係と全体を見る考え方として置いた節。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-input.html#ldd-thinking</span></span>
 </a>
 </div>
 
