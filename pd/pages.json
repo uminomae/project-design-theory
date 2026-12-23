@@ -1554,6 +1554,8 @@
     "https://uminomae.github.io/project-design-theory/reader/holding.html",
     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation.html",
     "https://uminomae.github.io/project-design-theory/reader/kousou.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-love-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/negative-capability.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html"
@@ -2070,6 +2072,8 @@
     "https://uminomae.github.io/project-design-theory/reader/enneagram.html",
     "https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html",
     "https://uminomae.github.io/project-design-theory/reader/insight-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-development-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/wef-2027-skills-en.html"
    ]
@@ -4091,6 +4095,28 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/ldd-compare-en.html",
+   "path": "pd/reader/ldd-compare-en.html",
+   "title": "Love-Driven Development: Where It Looks Different from Other People's Theories | Project Design",
+   "lang": "en",
+   "knowledgeType": "test",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "reference",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/ldd-compare.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-love-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/ldd-compare.html",
    "path": "pd/reader/ldd-compare.html",
    "title": "Love駆動開発：ほかの人の論と、どこが違って見えるか | プロジェクトデザイン",
@@ -4100,7 +4126,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "reference",
    "status": "draft",
-   "version": "1.001",
+   "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
@@ -4116,6 +4142,37 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html",
+   "path": "pd/reader/ldd-concept-en.html",
+   "title": "Definition of Love-Driven Development — What it sees as the driving source, and what the name points to | Project Design",
+   "lang": "en",
+   "knowledgeType": "own-lib",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/as/",
+    "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/ks/",
+    "https://uminomae.github.io/project-design-theory/reader/business-words-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/gravity-love.html",
+    "https://uminomae.github.io/project-design-theory/reader/gravity-well.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-creation-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-development-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-love-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html",
    "path": "pd/reader/ldd-concept.html",
    "title": "Love駆動開発の定義 — 何を駆動源と見て、何を指す名前か | プロジェクトデザイン",
@@ -4125,7 +4182,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "beta",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
@@ -4197,6 +4254,35 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/ldd-development-en.html",
+   "path": "pd/reader/ldd-development-en.html",
+   "title": "Love-Driven Development: How It Sees Development | Project Design",
+   "lang": "en",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "concept",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/reader/development.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-development.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-love-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html"
+   ],
+   "adapts": {
+    "hub": "Views of development",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/development.html",
+     "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html"
+    ]
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/ldd-development.html",
    "path": "pd/reader/ldd-development.html",
    "title": "Love駆動開発：開発をどう見るか | プロジェクトデザイン",
@@ -4206,7 +4292,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.005",
+   "version": "1.006",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
@@ -4229,6 +4315,37 @@
    }
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html",
+   "path": "pd/reader/ldd-drivers-en.html",
+   "title": "Love-Driven Development: What Has Management Studies Seen as the Driving Source? | Project Design",
+   "lang": "en",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdCatalog",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/business-words-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/influences-management.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-drivers.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-love-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-physics-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/management-drivers.html",
+    "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools.html"
+   ],
+   "adapts": {
+    "hub": "Views of the driving source",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/management-drivers.html",
+     "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html"
+    ]
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/ldd-drivers.html",
    "path": "pd/reader/ldd-drivers.html",
    "title": "Love駆動開発：経営学は、何を駆動源と見てきたか | プロジェクトデザイン",
@@ -4238,7 +4355,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.001",
+   "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
@@ -4263,6 +4380,39 @@
    }
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
+   "path": "pd/reader/ldd-input-en.html",
+   "title": "Love-Driven Development: Arranging the Input | Project Design",
+   "lang": "en",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/as/",
+    "https://uminomae.github.io/project-design-theory/reader/business-words-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/creative-thinking-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-creation-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-practice-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/leadership.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/management-drivers.html",
+    "https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/wef-2027-skills-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/ldd-input.html",
    "path": "pd/reader/ldd-input.html",
    "title": "Love駆動開発：入力を整える | プロジェクトデザイン",
@@ -4272,7 +4422,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.022",
+   "version": "1.023",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/as/",
@@ -4326,6 +4476,36 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/ldd-love-en.html",
+   "path": "pd/reader/ldd-love-en.html",
+   "title": "Love-Driven Development: What I Want to Call Love | Project Design",
+   "lang": "en",
+   "knowledgeType": "own-lib",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/as/",
+    "https://uminomae.github.io/project-design-theory/reader/business-words-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/einstein-rosen-bridge.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy.html",
+    "https://uminomae.github.io/project-design-theory/reader/gravity-love.html",
+    "https://uminomae.github.io/project-design-theory/reader/gravity-well.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-creation-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-love.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-physics-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-history.html",
+    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/ldd-love.html",
    "path": "pd/reader/ldd-love.html",
    "title": "Love駆動開発：Love と呼びたいもの | プロジェクトデザイン",
@@ -4335,7 +4515,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.013",
+   "version": "1.014",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
@@ -4377,6 +4557,7 @@
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/emotion.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-well.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html"
    ]
   },
@@ -4405,6 +4586,27 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/ldd-practice-en.html",
+   "path": "pd/reader/ldd-practice-en.html",
+   "title": "Love-Driven Development: Training and Practice | Project Design",
+   "lang": "en",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-unconscious-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/ldd-practice.html",
    "path": "pd/reader/ldd-practice.html",
    "title": "Love駆動開発：鍛える・修行する | プロジェクトデザイン",
@@ -4414,7 +4616,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.005",
+   "version": "1.006",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
@@ -4494,7 +4696,10 @@
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/decision-making.html",
     "https://uminomae.github.io/project-design-theory/reader/heart-sutra.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-creation-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-practice-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html",
     "https://uminomae.github.io/project-design-theory/reader/rotation-multiplication.html",
@@ -4677,13 +4882,10 @@
     "https://uminomae.github.io/project-design-theory/reader/anshin.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/business-words-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/creative-thinking-en.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
-    "https://uminomae.github.io/project-design-theory/reader/einstein-rosen-bridge.html",
     "https://uminomae.github.io/project-design-theory/reader/emotion.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
-    "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/enneagram.html",
     "https://uminomae.github.io/project-design-theory/reader/forgiveness-salvation.html",
     "https://uminomae.github.io/project-design-theory/reader/good-self-destruction.html",
@@ -4691,12 +4893,18 @@
     "https://uminomae.github.io/project-design-theory/reader/gravity-well.html",
     "https://uminomae.github.io/project-design-theory/reader/heart-sutra.html",
     "https://uminomae.github.io/project-design-theory/reader/holding.html",
-    "https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html",
     "https://uminomae.github.io/project-design-theory/reader/influences-management.html",
     "https://uminomae.github.io/project-design-theory/reader/influences-psychology.html",
     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-compare-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-creation-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-development-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-love-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-physics-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-practice-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-unconscious-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs-en.html",
@@ -4715,7 +4923,6 @@
     "https://uminomae.github.io/project-design-theory/reader/stages-screener.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html",
     "https://uminomae.github.io/project-design-theory/reader/via-vulnerability.html",
-    "https://uminomae.github.io/project-design-theory/reader/wef-2027-skills-en.html",
     "https://uminomae.github.io/project-design-theory/translations/peirce-evolutionary-love-ja.html",
     "https://uminomae.github.io/project-design-theory/translations/peirce-law-of-mind-ja.html"
    ]
@@ -4737,8 +4944,14 @@
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/business-words-en.html",
     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-creation-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-development-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-love-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-physics-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-practice-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-unconscious-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
@@ -6217,6 +6430,8 @@
     "https://uminomae.github.io/project-design-theory/reader/holding.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-trust.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
@@ -6379,6 +6594,8 @@
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-love-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-interpersonal.html",
@@ -8468,7 +8685,7 @@
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation.html",
-    "https://uminomae.github.io/project-design-theory/reader/ldd-input.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html",
     "https://uminomae.github.io/project-design-theory/reader/leadership.html",
     "https://uminomae.github.io/project-design-theory/reader/life-drivers.html",

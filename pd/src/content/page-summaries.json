@@ -2007,7 +2007,20 @@
      "label": "今の答え",
      "text": "違って見えるところは、いまのところ二つに集まっています。Love と呼びたいものに善い・悪いの物差しが当たらないのかもしれない、と見ているところと、プロジェクトの見方なのに手順の形をとらないところです。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Love-Driven Development: Where It Looks Different from Other People's Theories",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Freud, Peirce and Wilber have all written about love, or about what moves people. Where does the view of Love-Driven Development look close to them, and where does it look different?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The places that look different gather, for now, into two: it sees the yardsticks of good and bad as perhaps not applying to what I want to call Love, and, although it is a way of seeing projects, it does not take the form of a procedure."
+     }
+    ]
+   }
   },
   "reader/ldd-concept.html": {
    "title": "Love駆動開発の定義",
@@ -2022,7 +2035,20 @@
      "label": "今の答え",
      "text": "Love駆動開発は、目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論です。動かしているものを、仮に Love と呼びたいものと置いています。 手順の形はとりません。名前が何を指すのかを含む三つの問いは、まだ決まっていません（「保持論点」の章）。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Definition of Love-Driven Development",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "It happens that a person decides their own purpose, is full of motivation, and still ends up somewhere entirely different. How does Love-Driven Development try to approach what was moving that person?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Love-Driven Development is pjdhiro's naive first-hand theory: it looks one step further back for why goals, motivation and visions arise, and tries to analyze the phenomena happening there and to cope with them. What moves them is placed, provisionally, as what pjdhiro wants to call Love. It does not take the form of a procedure. Three questions, including what the name points to, are not yet settled (the chapter \"Open questions\")."
+     }
+    ]
+   }
   },
   "reader/ldd-creation.html": {
    "title": "Love駆動開発：創造は、どんな形をしているのか",
@@ -2057,7 +2083,20 @@
      "label": "今の答え",
      "text": "構想し、計画し、実行する、という並びは、起きていることの中から、人が意識して関われるところを取り出して書いたものです。このページでは、その並びに書かれていない過程も含めた全体を、開発と呼びます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Love-Driven Development: How It Sees Development",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "The words \"business development\" suggest the act of intentionally starting a business and moving it along as one wishes. Does development really proceed that way?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The sequence of envisioning, planning and executing is a description that takes out, from what is happening, the parts people can consciously engage with. This page calls development the whole, including the processes not written in that sequence."
+     }
+    ]
+   }
   },
   "reader/ldd-drivers.html": {
    "title": "Love駆動開発：経営学は、何を駆動源と見てきたか",
@@ -2072,7 +2111,20 @@
      "label": "今の答え",
      "text": "経営学は、市場と競争から起業家の心まで、いろいろなところを駆動源と見てきました。どれも合う場面ではよく効き、重ねてみても、まだ何かが欠けているように感じます。Love駆動開発は、起業家の心のさらに背後で、心を動かしているものを追っています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Love-Driven Development: What Has Management Studies Seen as the Driving Source?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Even with the same manager and the same club, there are years that go well and years that fall apart. What is moving a project?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Management studies has seen the driving source in many places, from markets and competition to the entrepreneur's mind. Each works well in situations that suit it, and even laid on top of one another, something still seems missing. Love-Driven Development follows what lies further behind the entrepreneur's mind and moves it."
+     }
+    ]
+   }
   },
   "reader/ldd-input.html": {
    "title": "Love駆動開発：入力を整える",
@@ -2083,7 +2135,16 @@
      "text": "開発の中で使われている言葉は、どう確かめればよいのでしょうか。理論や指示を当てる前に、価値・信頼・構想・創造といった言葉を、場や波から切り離された一つの物として扱っていないかを、最初に確かめます。「Love駆動開発と呼びたいもの β」から、受け取った言葉や数字を確かめるやり方の章を分けたページ（工事中）。"
     }
    ],
-   "from": "description"
+   "from": "description",
+   "en": {
+    "title": "Love-Driven Development: Arranging the Input",
+    "overview": [
+     {
+      "text": "How should the words used within development be checked? Before applying theories or instructions, one first checks whether words such as value, trust, vision and creation are being treated as single things cut off from the field and the waves. This page looks at where design comes in, what changes when the input is a…"
+     }
+    ],
+    "from": "description"
+   }
   },
   "reader/ldd-love.html": {
    "title": "Love駆動開発：Love と呼びたいもの",
@@ -2098,7 +2159,20 @@
      "label": "今の答え",
      "text": "Love のいちばん狭い切り取り方は、恋や好意のような感情です。pjdhiro は、その感情も含めて、それらを動かしているものを、Love と呼びたいと考えています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Love-Driven Development: What I Want to Call Love",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Even on a night when no warm feeling wells up, the body may move, and that may later be called love. What was moving the person then?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The narrowest way of cutting out Love is as a feeling, such as falling in love or fondness. What pjdhiro wants to call Love includes those feelings, and is what moves them."
+     }
+    ]
+   }
   },
   "reader/ldd-physics.html": {
    "title": "Love駆動開発：物理と、構造はどこまで似ているか",
@@ -2129,7 +2203,16 @@
      "text": "物事の見方や感じ方、感情や思考は、努力や我慢で達成できるものなのでしょうか。押さえ込むと、かえってとらわれることがあります。止観で心を指さすように観て、起きていることを知る。守りをゆるめ、弱さや悪さを受け容れて、感情を処理する。pjdhiro の修行の仕方を、二つの側に分けて紹介します。「Love駆動開発と呼びたいもの β」から、鍛え方と修行の仕方の章を分けたページ（工事中）。"
     }
    ],
-   "from": "description"
+   "from": "description",
+   "en": {
+    "title": "Love-Driven Development: Training and Practice",
+    "overview": [
+     {
+      "text": "Are ways of seeing and feeling things, and emotions and thoughts, things one can achieve through effort and endurance? Holding something down can make one more caught by it. Watching the mind with shikan as if pointing at it, one knows what is happening; loosening protection and accepting weakness and badness, one pro…"
+     }
+    ],
+    "from": "description"
+   }
   },
   "reader/ldd-unconscious.html": {
    "title": "Love駆動開発：無意識とは",
@@ -2145,7 +2228,7 @@
     "title": "Love-Driven Development: What is the unconscious?",
     "overview": [
      {
-      "text": "Is the human mind made the way its owner thinks? Starting from Dr Jekyll and Mr Hyde, it looks at pjdhiro's view that the human mind is not made the way one thinks, and at the words of psychology about the unconscious. A chapter of Part 4 of \"What I Want to Call Love-Driven Development β\", moved to its own page."
+      "text": "Is the human mind made the way its owner thinks? pjdhiro's view, the words of psychology about the unconscious, and where the feelings of trust and love come from (transference, object relations, archetypes). Two chapters of Part 4 of \"What I Want to Call Love-Driven Development β\", moved to their own page."
      }
     ],
     "from": "description"
@@ -3215,7 +3298,7 @@
     },
     {
      "label": "今の答え",
-     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 261 枚のうち 259 枚）。そのページだけの部品を持つのは 30 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
+     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 268 枚のうち 266 枚）。そのページだけの部品を持つのは 30 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
     }
    ]
   },
@@ -3309,7 +3392,7 @@
     },
     {
      "label": "今の答え",
-     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 261 枚のうち 257 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、概念ページの図に使う «区別» と記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
+     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 268 枚のうち 264 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、概念ページの図に使う «区別» と記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
     }
    ]
   },

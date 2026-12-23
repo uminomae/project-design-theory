@@ -297,8 +297,14 @@
   "reader/lack.html": [
    "class"
   ],
+  "reader/ldd-compare-en.html": [
+   "tests"
+  ],
   "reader/ldd-compare.html": [
    "tests"
+  ],
+  "reader/ldd-concept-en.html": [
+   "class"
   ],
   "reader/ldd-concept.html": [
    "class"
@@ -309,14 +315,26 @@
   "reader/ldd-creation.html": [
    "class"
   ],
+  "reader/ldd-development-en.html": [
+   "interface"
+  ],
   "reader/ldd-development.html": [
+   "interface"
+  ],
+  "reader/ldd-drivers-en.html": [
    "interface"
   ],
   "reader/ldd-drivers.html": [
    "interface"
   ],
+  "reader/ldd-input-en.html": [
+   "operations"
+  ],
   "reader/ldd-input.html": [
    "operations"
+  ],
+  "reader/ldd-love-en.html": [
+   "class"
   ],
   "reader/ldd-love.html": [
    "class"
@@ -326,6 +344,9 @@
   ],
   "reader/ldd-physics.html": [
    "class"
+  ],
+  "reader/ldd-practice-en.html": [
+   "operations"
   ],
   "reader/ldd-practice.html": [
    "operations"

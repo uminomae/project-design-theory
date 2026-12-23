@@ -35,7 +35,7 @@
 | `business-words.html` | Love駆動開発：事業の言葉は、どこで誤解されるか | 1.038 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.010（+28） |
 | `creation-framework-use.html` | 創造の現状分析フレームワーク（やり方） — 物事のいまどこで何が起きているかを、三つの手順で見る | 1.020 | = | 随時更新中（ベータ版） | ○ | 1.015・12-23（+5） | - | - | 12-22・1.010（+11） |
 | `creation-framework.html` | 創造の現状分析フレームワークとは — 物事が生まれる動きを、五つの語で見る枠 | 1.022 | = | 随時更新中（ベータ版） | ○ | 1.020・12-23（+2） | - | - | 12-22・1.006（+17） |
-| `ldd-concept.html` | Love駆動開発の定義 — 何を駆動源と見て、何を指す名前か | 1.024 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-21・1.002（+23） |
+| `ldd-concept.html` | Love駆動開発の定義 — 何を駆動源と見て、何を指す名前か | 1.025 | 1.024 | 随時更新中（ベータ版） | ○ | - | - | - | 12-21・1.002（+24） |
 | `ldd-creation.html` | Love駆動開発：創造は、どんな形をしているのか | 1.026 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.008（+18） |
 | `ldd-physics.html` | Love駆動開発：物理と、構造はどこまで似ているか | 1.026 | = | 随時更新中（ベータ版） | ○ | 1.002・12-14（+24） | - | - | 12-16・1.010（+16） |
 | `ldd-unconscious.html` | Love駆動開発：無意識とは | 1.027 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.008（+19） |
@@ -147,12 +147,12 @@
 | `knowledge-type.html` | ナレッジタイプとは | 1.021 | = | 工事中 | × | - | - | - | - |
 | `kousou.html` | 構想とは | 1.073 | = | 工事中 | × | 1.042・12-14（+31） | - | - | - |
 | `lack.html` | 欠けとは | 1.002 | = | 工事中 | × | - | - | - | - |
-| `ldd-compare.html` | Love駆動開発：ほかの人の論と、どこが違って見えるか | 1.001 | = | 工事中 | × | - | - | - | - |
-| `ldd-development.html` | Love駆動開発：開発をどう見るか | 1.005 | = | 工事中 | × | - | - | - | - |
-| `ldd-drivers.html` | Love駆動開発：経営学は、何を駆動源と見てきたか | 1.001 | = | 工事中 | × | - | - | - | - |
-| `ldd-input.html` | Love駆動開発：入力を整える | 1.022 | = | 工事中 | × | - | - | - | - |
-| `ldd-love.html` | Love駆動開発：Love と呼びたいもの | 1.013 | = | 工事中 | × | - | - | - | - |
-| `ldd-practice.html` | Love駆動開発：鍛える・修行する | 1.005 | = | 工事中 | × | - | - | - | - |
+| `ldd-compare.html` | Love駆動開発：ほかの人の論と、どこが違って見えるか | 1.002 | 1.001 | 工事中 | × | - | - | - | - |
+| `ldd-development.html` | Love駆動開発：開発をどう見るか | 1.006 | 1.005 | 工事中 | × | - | - | - | - |
+| `ldd-drivers.html` | Love駆動開発：経営学は、何を駆動源と見てきたか | 1.002 | 1.001 | 工事中 | × | - | - | - | - |
+| `ldd-input.html` | Love駆動開発：入力を整える | 1.023 | 1.022 | 工事中 | × | - | - | - | - |
+| `ldd-love.html` | Love駆動開発：Love と呼びたいもの | 1.014 | 1.013 | 工事中 | × | - | - | - | - |
+| `ldd-practice.html` | Love駆動開発：鍛える・修行する | 1.006 | 1.005 | 工事中 | × | - | - | - | - |
 | `leadership.html` | リーダーシップとは | 1.028 | = | 工事中 | × | - | - | - | - |
 | `life-drivers.html` | 駆動源とは：人生の駆動源は、何として見られてきたか | 1.080 | = | 工事中 | × | 1.077・12-21（+3） | - | - | - |
 | `looking-closer.html` | 重力の井戸とは：細かく見ていくと、何が起きるか | 1.028 | = | 工事中 | × | 1.003・12-03（+25） | 1.003→1.027・12-21（+1） | - | - |
@@ -285,18 +285,25 @@
 
 | ページ | 題 | main | 状態 | 検索 | SEO |
 |---|---|---|---|---|---|
-| `business-words-en.html` | Love-Driven Development: Where are the words of business misunderstood? | = | Updated over time (beta) | ○ | 12-16 |
-| `creative-thinking-en.html` | What Is Creative Thinking? | = | Updated over time (beta) | ○ | 12-14 |
+| `business-words-en.html` | Love-Driven Development: Where are the words of business misunderstood? | ≠ | Updated over time (beta) | ○ | 12-16 |
+| `creative-thinking-en.html` | What Is Creative Thinking? | ≠ | Updated over time (beta) | ○ | 12-14 |
 | `insight-en.html` | What Is Insight? | = | Under construction | × | - |
+| `ldd-compare-en.html` | Love-Driven Development: Where It Looks Different from Other People's Theories | - | Under construction | × | - |
+| `ldd-concept-en.html` | Definition of Love-Driven Development — What it sees as the driving source, and what the name points to | - | Under construction | × | - |
 | `ldd-creation-en.html` | Love-Driven Development: What shape does creation take? | = | Updated over time (beta) | ○ | 12-16 |
-| `ldd-physics-en.html` | Love-Driven Development: How far does it resemble physics in structure? | = | Updated over time (beta) | ○ | 12-16 |
-| `ldd-unconscious-en.html` | Love-Driven Development: What is the unconscious? | = | Updated over time (beta) | ○ | 12-16 |
-| `ldd-viewpoints-en.html` | Love-Driven Development: Seen from five viewpoints | = | Updated over time (beta) | ○ | 12-16 |
-| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | = | Updated over time (beta) | ○ | 12-14 |
-| `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | = | Updated over time (beta) | ○ | 12-16 |
-| `psyche-asis-en.html` | People Side of Current State Analysis: Five Views of the Mind | = | Updated over time (beta) | ○ | 12-22 |
-| `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 |
-| `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site | = | Updated over time (beta) | ○ | 12-14 |
+| `ldd-development-en.html` | Love-Driven Development: How It Sees Development | - | Under construction | × | - |
+| `ldd-drivers-en.html` | Love-Driven Development: What Has Management Studies Seen as the Driving Source? | - | Under construction | × | - |
+| `ldd-input-en.html` | Love-Driven Development: Arranging the Input | - | Under construction | × | - |
+| `ldd-love-en.html` | Love-Driven Development: What I Want to Call Love | - | Under construction | × | - |
+| `ldd-physics-en.html` | Love-Driven Development: How far does it resemble physics in structure? | ≠ | Updated over time (beta) | ○ | 12-16 |
+| `ldd-practice-en.html` | Love-Driven Development: Training and Practice | - | Under construction | × | - |
+| `ldd-unconscious-en.html` | Love-Driven Development: What is the unconscious? | ≠ | Updated over time (beta) | ○ | 12-16 |
+| `ldd-viewpoints-en.html` | Love-Driven Development: Seen from five viewpoints | ≠ | Updated over time (beta) | ○ | 12-16 |
+| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | ≠ | Updated over time (beta) | ○ | 12-14 |
+| `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | ≠ | Updated over time (beta) | ○ | 12-16 |
+| `psyche-asis-en.html` | People Side of Current State Analysis: Five Views of the Mind | ≠ | Updated over time (beta) | ○ | 12-22 |
+| `psychological-safety-en.html` | What Is Psychological Safety | ≠ | Updated over time (beta) | × | 11-14 |
+| `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site | ≠ | Updated over time (beta) | ○ | 12-14 |
 | `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | = | Updated over time (beta) | ○ | 12-16 |
 | `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | = | Updated over time (beta) | ○ | 12-14 |
 | `ai-kabeuchi-self-en.html` | An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | = | Updated over time (beta) | ○ | 12-14 |

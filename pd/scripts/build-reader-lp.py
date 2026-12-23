@@ -322,6 +322,55 @@ PAGES = [
         "flow",
     ),
     (
+        # Love駆動開発の定義の英語版（2026-12-23）。英語の読み物の前に作る（<!--MOVED-ANCHORS--> の表）
+        ROOT / "knowledge/research/love-driven-dev/READER-ldd-concept-en.md",
+        ROOT / "scripts/reader-ldd-concept-en-template.html",
+        ROOT / "reader/ldd-concept-en.html",
+        "flow",
+    ),
+    (
+        # Love と呼びたいものの英語版（2026-12-23）。英語の読み物の前に作る（<!--MOVED-ANCHORS--> の表）
+        ROOT / "knowledge/research/love-driven-dev/READER-ldd-love-en.md",
+        ROOT / "scripts/reader-ldd-love-en-template.html",
+        ROOT / "reader/ldd-love-en.html",
+        "flow",
+    ),
+    (
+        # 入力を整えるの英語版（2026-12-23）。英語の読み物の前に作る（<!--MOVED-ANCHORS--> の表）
+        ROOT / "knowledge/research/love-driven-dev/READER-ldd-input-en.md",
+        ROOT / "scripts/reader-ldd-input-en-template.html",
+        ROOT / "reader/ldd-input-en.html",
+        "flow",
+    ),
+    (
+        # 「経営学は、何を駆動源と見てきたか」の英語版（2026-12-23）。英語の読み物の前に作る（<!--MOVED-ANCHORS--> の表）
+        ROOT / "knowledge/research/love-driven-dev/READER-ldd-drivers-en.md",
+        ROOT / "scripts/reader-ldd-drivers-en-template.html",
+        ROOT / "reader/ldd-drivers-en.html",
+        "flow",
+    ),
+    (
+        # 「開発をどう見るか」の英語版（2026-12-23）。英語の読み物の前に作る（<!--MOVED-ANCHORS--> の表）
+        ROOT / "knowledge/research/love-driven-dev/READER-ldd-development-en.md",
+        ROOT / "scripts/reader-ldd-development-en-template.html",
+        ROOT / "reader/ldd-development-en.html",
+        "flow",
+    ),
+    (
+        # 「鍛える・修行する」の英語版（2026-12-23）。英語の読み物の前に作る（<!--MOVED-ANCHORS--> の表）
+        ROOT / "knowledge/research/love-driven-dev/READER-ldd-practice-en.md",
+        ROOT / "scripts/reader-ldd-practice-en-template.html",
+        ROOT / "reader/ldd-practice-en.html",
+        "flow",
+    ),
+    (
+        # 「ほかの人の論と、どこが違って見えるか」の英語版（2026-12-23）。英語の読み物の前に作る（<!--MOVED-ANCHORS--> の表）
+        ROOT / "knowledge/research/love-driven-dev/READER-ldd-compare-en.md",
+        ROOT / "scripts/reader-ldd-compare-en-template.html",
+        ROOT / "reader/ldd-compare-en.html",
+        "flow",
+    ),
+    (
         # 英語版（違和感帳 i20261113220707n4w・2026-11-14）。日本語版に毎回は追いつかない。英訳した日本語版の版はテンプレートに書く
         ROOT / "knowledge/research/love-driven-dev/READER-love-driven-dev-en.md",
         ROOT / "scripts/reader-love-driven-dev-en-template.html",

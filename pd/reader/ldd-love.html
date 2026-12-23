@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - Love駆動開発と呼びたいもの β を目次と部品に分ける設計（knowledge/research/love-driven-dev/PLAN-split-into-parts.md）で、Love と呼びたいものという語の概念ページとして立てた（2026-12-23）。読み物の章を移し、概念ページに組み直した。元のページの古いアンカーは src/reader-flow.js がここへ送る
+  - 英語版 ldd-love-en.html（Claude の訳・2026-12-23・工事中）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <meta name="robots" content="noindex">
     <title>Love駆動開発：Love と呼びたいもの | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/ldd-love.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/ldd-love.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/ldd-love-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="Love と呼びたいものとは何でしょうか。恋や好意のような感情も含めて、それらを動かしているものです。このページは、この言い方が切り出されたわけと、権力欲や支配欲も含めて何でないか、一旦の定義、どういう面を持つか、たとえると何か、プロジェクトの駆動源とのつながりを見ます。「Love駆動開発と呼びたいもの β」から、Love と呼びたいものの章を分けた概念ページ（一部は工事中）。">
     <meta property="og:title" content="Love駆動開発：Love と呼びたいもの">
@@ -99,6 +102,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="ldd-love.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="ldd-love-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -117,7 +124,7 @@
                 注記：読み物「Love駆動開発と呼びたいもの β」から、Love と呼びたいものの章を移して、概念ページに組み直したものです。語の来歴・創造の5段階は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>Love駆動開発：Love と呼びたいもの <span class="reader-version" data-reader-version="1.013" title="版。直すたびに 0.001 上がります">ver. 1.013</span></h1>
+                <h1>Love駆動開発：Love と呼びたいもの <span class="reader-version" data-reader-version="1.014" title="版。直すたびに 0.001 上がります">ver. 1.014</span></h1>
                 <p class="reader-subtitle">感情も含めて、それらを動かしているもの</p>
             </header>
             <article class="reader-article prose-block">

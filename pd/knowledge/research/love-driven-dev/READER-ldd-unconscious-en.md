@@ -1,11 +1,11 @@
 ---
 title: Love-Driven Development: What is the unconscious?
 issue: 付箋帳 i20261212192438z2i
-status: chapter of Part 4 of the English Love-Driven Development page, moved without changing its content because the page was too long to load (2026-12-13)
+status: chapter of Part 4 of the English Love-Driven Development page, moved without changing its content because the page was too long to load (2026-12-13). The next chapter, "Where do the feelings of trust and love come from?", was moved here too, matching the Japanese page (2026-12-23)
 date: 2026-12-13
 ---
 
-This page is the chapter "What is the unconscious?" of Part 4 of the reader below, "What I Want to Call Love-Driven Development β", moved to a separate page. The surrounding context can be read on the original page.
+This page holds two chapters of Part 4 of the reader below, "What I Want to Call Love-Driven Development β", moved to a separate page: "What is the unconscious?" and "Where do the feelings of trust and love come from?". The surrounding context can be read on the original page.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="love-driven-dev-en.html">
@@ -79,6 +79,52 @@ Sources: for Stevenson's essay at the head of the chapter: Stevenson (1888) "A C
 <!--REF:Psychology-->
 
 Sources: for the paragraph at the head of Part 4 on research that has written about Love overlapping with trust and reassurance: [Plutchik (2001)](https://kli.ac.at/webroot/files/file/Evolution%20%26%20Cognition/2001%207-2.pdf) "Integration, differentiation, and derivatives of emotion", *Evolution and Cognition* 7(2):114–125 (full text checked; love as the mixture of joy and acceptance in Figure 2 on p.118, the table of mixtures in Table 3 on p.119, and "trusting" derived from acceptance in Table 5 on p.123; more in the chapter "[Where is trust among the emotions?](love-driven-dev-en.html#ldd-emotion)") / Bowlby (1958) "The nature of the child's tie to his mother", *International Journal of Psycho-Analysis* 39:350–373 (full text checked against [a reset copy on the attachment research site of Stony Brook University](https://psychology.psy.sunysb.edu/attachment/online/Bowlby_1958_childs%20tie.pdf)) / [Fisher (1998)](https://doi.org/10.1007/s12110-998-1010-5) "Lust, attraction, and attachment in mammalian reproduction", *Human Nature* 9(1):23–52 (full text checked; pp.23–24; [PDF on the author's site](https://helenfisher.com/downloads/articles/10lustattraction.pdf); the three systems are put forward in the text as a hypothesis) / [Acevedo, Aron, Fisher & Brown (2012)](https://doi.org/10.1093/scan/nsq092) "Neural correlates of long-term intense romantic love", *Social Cognitive and Affective Neuroscience* 7(2):145–159 (full text checked against [the text on PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3277362/); a study that selected only people who self-reported intense love) / Fredrickson (2016) "Love: Positivity resonance as a fresh, evidence-based perspective on an age-old topic" (full text checked against [the pre-publication manuscript on the author's lab site](https://peplab.web.unc.edu/wp-content/uploads/sites/18901/2019/06/Fredrickson2016ChapteronLoveforHandbookofEmotions.pdf); what "I love you" points to, and the feelings, bonds, closeness and commitment built up over time, p.3). The three of Bowlby, Fisher and Acevedo et al. are also lined up in the table of the separate page "[What is Love?](love-history.html#愛着--ボウルビィ1958-年)" (in Japanese).
+
+</details>
+
+## Where do the feelings of trust and love come from?
+
+<!--OPEN-->
+
+People come to trust someone, or to like someone. Is that feeling born each time from looking at the person in front of them?
+
+The composer Berlioz saw Harriet Smithson play Ophelia in *Hamlet*, performed by an English company that had come to Paris. The heading of that chapter of his memoirs speaks of a deadly love. Berlioz writes that what her acting did to his imagination and heart could be compared only to the shock he received from Shakespeare. The next day a performance of *Romeo and Juliet* was announced, and at the third act of that performance he says he thought that he was lost. Berlioz also writes that at the time he did not know a single word of English, and saw Shakespeare only through the fog of French translation. While he could not understand the words on the stage, the love had begun. The memoirs write that Smithson became his wife five years later.
+
+pjdhiro's words in the previous chapter named, as sources bearing on the definitions of trust and love, Freud's transference, Klein's object relations and Jung's archetypes. Of the psychology that influenced pjdhiro, pjdhiro names Freud's transference first.
+
+<a id="ldd-source"></a><strong>pjdhiro's impression (translated by Claude):</strong> The phenomenon of transference became a starting point for me to think, from experience, about emotional contagion in general.
+
+Psychoanalysis has written that some of the feelings of trust and love come not only from the person in front of one, but also from patterns already within oneself. In 1912 Freud wrote that, from what they are born with and the influences of childhood, people acquire a pattern of under what conditions and how they love, and repeat it throughout life. Part of the pattern remains unknown to the person. When the need for love is not fully satisfied in reality, that pattern is turned toward new people one meets. Freud called its being turned toward the doctor in the setting of treatment transference. In the same paper Freud writes that emotional ties such as sympathy (Sympathie), friendship and trust, however pure they feel to the person, lead back, when traced, to sexual drives.
+
+In 1946 Klein wrote that the infant receives its first object split into a good one that satisfies and a bad one that does not, and that this becomes the dividing line between love and hate. In 1917 Jung wrote that within transference, primordial images common to people, which cannot be explained by the person's memories, are also projected (the chapter "[What is the unconscious?](#ldd-unconscious)"). In the same paper Jung writes that when such images are projected onto people around one, they become excessive exaltation or contempt, producing infatuation and conflict. In a 1919 paper Jung calls inherited patterns of the mind by the word archetypes.
+
+What the three have in common is the view that some of the feelings of trust and love come not only from the person in front of one, but from patterns one is not conscious of. The patterns the three describe differ: a version of childhood relationships (Freud), images split into good and bad (Klein), images common to people (Jung). Rather than deciding which is right, one can also see them, like the blind men and the elephant, as touching different aspects of the same thing.
+
+<aside id="ldd-source-listening" class="reader-listening glow-card" aria-labelledby="ldd-source-listening-title">
+  <h3 id="ldd-source-listening-title" class="reader-listening__title">Listen along</h3>
+  <p>The "you" that is built up before one knows it</p>
+  <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/6Ge4wRpa0FBe8kExyYGa5G" title="Listen on Spotify: Mr.Children, &quot;Namonaki Uta&quot;" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+</aside>
+
+<details><summary>Sources</summary>
+
+<!--REF:Psychology-->
+
+Sources: Freud (1912) "Zur Dynamik der Übertragung", *Zentralblatt für Psychoanalyse* [2(4):167–173](https://archive.org/details/zb219124) (full text checked; pattern and reprints p.167, expectant ideas and the father imago p.168, ties of sympathy (Sympathie), friendship and trust p.171, positive and negative, ambivalence pp.171–172) / Freud (1915) "Weitere Ratschläge zur Technik der Psychoanalyse. III. Bemerkungen über die Übertragungsliebe", *Internationale Zeitschrift für ärztliche Psychoanalyse* [3(1):1–11](https://archive.org/details/z319151) (full text checked; there is no love that does not repeat childhood prototypes p.8, it cannot be said not to be genuine love p.9). Both read from the text of copies in the International Psychoanalytic University Berlin collection on the Internet Archive (marked public domain).
+
+<!--REF:Psychology-->
+
+Sources: Klein (1946) "Notes on some schizoid mechanisms", *International Journal of Psycho-Analysis* [27:99–110](https://pep-web.org/browse/document/IJP.027.0099A) (PEP-Web record, paywalled; full text checked; the good breast and the bad breast, the dividing line between love and hate p.99, the note that these are hypotheses inferred from analysis p.99, gratification and frustration, splitting in phantasy, enlarging the good aspect to guard against persecutory fear p.101, flight to the idealized object p.103; the copy we read could not be checked for who uploaded it or its rights, so it is not linked (a scan on the Internet Archive)).
+
+<!--REF:Psychology-->
+
+Sources: Jung (1917) "The Psychology of the Unconscious Processes" (tr. Dora Hecht), *Collected Papers on Analytical Psychology*, 2nd ed., London: Baillière, Tindall and Cox, 1920, pp.354–444 (full text checked, in translation; substitute for parental authority p.408, the father imago p.409, primordial images p.410, exaltation and contempt toward people around one pp.432–433; the copy is [the Universal Library edition on the Internet Archive](https://archive.org/details/CollectedPapersOnAnalyticalPsychology); the translator's name was also checked in a copy of the 1922 printing) / Jung (1919) "Instinct and the Unconscious", *British Journal of Psychology* 10(1):15–23, [doi:10.1111/j.2044-8295.1919.tb00003.x](https://doi.org/10.1111/j.2044-8295.1919.tb00003.x) (full text checked; archetypes and the collective unconscious p.19, the word taken from Augustine p.21; the copy is a public-domain version on Zenodo; the link is being re-checked, so for now only the publisher's DOI link is given).
+
+<!--REF:Psychology-->
+
+Sources: for Berlioz at the head of the chapter: Berlioz, *Mémoires de Hector Berlioz*, Paris: Michel Lévy frères, 1870, chapter 18 (full text checked; read in the first published French edition; the chapter heading, "The appearance of Shakespeare. Miss Smithson. Deadly love" (translated by Claude), seeing Smithson as Ophelia in *Hamlet* at the Odéon, her becoming his wife five years later, and the effect of her acting being comparable only to the shock of Shakespeare, p.65; the announcement the next day of a performance of *Romeo and Juliet*, and thinking at its third act that he was lost, and knowing not a word of English and seeing only through the fog of French translation, p.67; the copy is [the edition from the University of Ottawa library on the Internet Archive](https://archive.org/details/mmoiresdehecto00berl); public domain).
+
+To read the originals: Japanese translations of Freud's two papers are in *Furoito gihōron shū* (Iwasaki Gakujutsu Shuppansha, 2014) under the titles "Ten'i no rikidō" and "Ten'isei ren'ai ni tsuite no kansatsu" ([CiNii Books](https://ci.nii.ac.jp/ncid/BB17491280)). Klein's paper is in *Merani Kurain chosakushū 4: Mōsōteki/bunretsuteki sekai* (Seishin Shobō, 1985) under the title "Bunretsuteki kisei ni tsuite no oboegaki" ([CiNii Books](https://ci.nii.ac.jp/ncid/BN00630900)).
 
 </details>
 

@@ -503,7 +503,7 @@ So far we have looked at why measures tend to miss the mark, one gap in how it i
 
 <strong>pjdhiro's view (translated by Claude):</strong> One solution is to have the higher-order perspective of the stages of development through metacognition, and I thought that's why mindfulness and meditation have become popular. My aim is less relaxation or concentration than something like growth or purification at a more basic level.
 
-pjdhiro's view of metacognition and stages of development also appears in the section of [What I Want to Call Love-Driven Development](love-driven-dev-en.html#ldd-use-3) on how far theories and common sense work. The stability felt beyond metacognition is also written about [on the same page](love-driven-dev-en.html#ldd-love-umbilical). How metacognition and meditation relate to stages of development has not yet been checked against sources on this page.
+pjdhiro's view of metacognition and stages of development also appears in the section of [Love-Driven Development: Arranging the Input](ldd-input-en.html#ldd-use-3) on how far theories and common sense work. The stability felt beyond metacognition is also written about in "[What I Want to Call Love](ldd-love-en.html#ldd-love-umbilical)". How metacognition and meditation relate to stages of development has not yet been checked against sources on this page.
 
 ### Attending to one's own reactions in a group's conversation
 
