@@ -16,7 +16,7 @@
 <p class="fig-title"><b>共感のクラス図</b> <a class="info-i" href="#fig-empathy-definition-props" aria-label="共感のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-empathy-definition" data-zoom data-zoom-title="共感のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「共感」の箱に、広さ・狭く取ると・広く取ると・隣に置くものの属性があり、言い方の下位（sympathy・Einfühlung・広い共感・狭い共感・このサイトの一旦の定義）に分かれます。情動伝染・視点取得・思いやり・投影や転移との区別の線、自我の発達段階・自他境界・心の現状分析手法へのつながり、二つの制約の注が付きます。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「共感」の箱に、広さ・狭く取ると・広く取ると・隣に置くものの属性があり、言い方の下位（sympathy・Einfühlung・広い共感・狭い共感・このサイトの一旦の定義）に分かれます。情動伝染・視点取得・思いやり・投影や転移、逆転移との区別の線、自我の発達段階・自他境界・心の現状分析手法へのつながり、満たす約束の二つの interface（創造の5段階・段階の受け取られ方）への実現の線が付きます。">
 <rect width="1200" height="690" fill="#ffffff"/>
 <rect x="363.5" y="110" width="473" height="302" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">共感</text>
