@@ -357,6 +357,9 @@
   "reader/method-conditions.html": [
    "tests"
   ],
+  "reader/method-design.html": [
+   "operations"
+  ],
   "reader/method-frameworks.html": [
    "tests"
   ],

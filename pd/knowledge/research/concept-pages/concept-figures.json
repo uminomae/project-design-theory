@@ -3364,6 +3364,27 @@
       "zoom_title": "AI協働の進め方を、一つのクラスとして描いた図"
     },
     {
+      "id": "method-design-uml",
+      "page": "method-design",
+      "anchor": "READER-method-design.md の概要の要点のすぐ後（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-method-design.md の UML の印と章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-method-design.svg",
+      "alt": "進め方のデザインを、一つのクラスとして描いた図。行う人は、プロジェクトを設計する人。操作は二つで、並びは章の順。一つの型で選ばず、組み合わせる（向ける先は、進め方の部品）、状況を見立てる（環境の側・生産の形と人数・人の側・関わる人との合意・進み具合の測り方の五つ）。左に、章が案内するページが並ぶ。",
+      "caption": "二つのやり方と、向ける先（印と章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_practice_marks.py（正本 md の印と章から作る）",
+      "updated": "2026-12-23",
+      "stale_when": "印・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "進め方のデザインを、一つのクラスとして描いた図"
+    },
+    {
       "id": "stage-descriptions-definition",
       "page": "stage-descriptions",
       "anchor": "READER-stage-descriptions.md の冒頭の UML の印のすぐ後",

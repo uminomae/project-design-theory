@@ -24,6 +24,7 @@
   このページ自身が形にする、と言う。
 - 四つ目の欄「順なし」（試し 10・2026-12-23）：章を操作として読む形で、章の並びが行う順でないページに書く。番号を付けない。
 - 行う人が二人（試し 12・2026-12-23）：行う人の欄に「、」で区切って書く。箱の上に人の形を並べ、それぞれから箱へ線を引く。
+- 向ける先がいくつもある操作（試し 13・2026-12-23）：<!--UML:on 先 / 先 / 先--> と「 / 」で区切る。右の箱を縦に並べ、一つずつへ線を引く。
 - 小見出しの操作（試し 11・2026-12-23）：章を操作として読む形で、on を小見出し（###）の中に置くと、その小見出しが操作になる。
   章の見出しが操作の名でなく、中の小見出しが一つずつ操作を書いている章に使う。同じ章で、章と小見出しの両方には置けない。
 - 表の列と線の種類の対応は、ここで一度だけ決める（COLUMNS）。ページごとには書かない。
@@ -51,6 +52,8 @@ DEEP = re.compile(r"\]\((?:\.\./(?:[a-z0-9-]+/)+)?([a-z0-9-]+)\.html")
 HREF = re.compile(r'<a href="(?:\.\./(?:[a-z0-9-]+/)+)?([a-z0-9-]+)\.html')
 # 案内のカード（行き先のページと題）。章を操作として読む形の関連（2026-12-23）
 CARD = re.compile(r'<a class="reader-linkcard[^"]*" href="(?:\.\./(?:[a-z0-9-]+/)+)?([a-z0-9-]+)\.html[^>]*>.*?__title">([^<]+)<', re.S)
+# 「詳しく見るページ：「題」」の行も、章の案内として読む（試し 13）
+SEE = re.compile(r'詳しく見るページ：「<a href="(?:\.\./(?:[a-z0-9-]+/)+)?([a-z0-9-]+)\.html[^>]*>([^<]+)<')
 ROOT = Path(__file__).resolve().parents[2]
 FONT = "Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif"
 
@@ -117,8 +120,9 @@ def parse(md):
             raise ValueError(f"章「{head}」に on の印が {len(o)} 個（章に一つ）")
         if not lines:
             name = ("" if free else f"{len(ops) + 1}. ") + re.sub(r"^pjdhiro は、", "", head.split(" — ")[0].strip())
-            ops.append((name, 0, {"use": set(), "assoc": {p for p, _ in CARD.findall(sec)}}))
-            titles.update((p, re.split(r" — |：", t)[0].strip()) for p, t in CARD.findall(sec))
+            guide = CARD.findall(sec) + SEE.findall(sec)
+            ops.append((name, 0, {"use": set(), "assoc": {p for p, _ in guide}}))
+            titles.update((p, re.split(r" — |：", t)[0].strip()) for p, t in guide)
             a, _, b = (x.strip() for x in o[0].partition("|"))
             on[name] = (a, b)
             continue
@@ -314,10 +318,12 @@ def people(m, cx, cw, cy, oy, targets=True):
               f'<text x="{ax + 14}" y="{(120 + cy) / 2 + 6}" font-size="15" fill="{c}">行う</text>']
     for n, _, _ in m["ops"] if targets else ():
         (t, same), y = m["on"][n], oy[n]
-        fs = next((f for f in range(17, 9, -1) if _em(t) * f <= w - 20), 10)
-        o.append(arrow(f"M{cx + cw},{y} H{x - 2} M{x - 13},{y - 6} L{x - 2},{y} L{x - 13},{y + 6}"))
-        o.append(f'<rect x="{x}" y="{y - h / 2}" width="{w}" height="{h}" rx="6" fill="#f0fdfa" stroke="{c}" stroke-width="1.5"/>'
-                 f'<text x="{x + w / 2}" y="{y + 6}" font-size="{fs}" text-anchor="middle" fill="#0f172a">{e(t)}</text>')
+        for j, one in enumerate(t.split(" / ")):
+            fs, ty = next((f for f in range(17, 9, -1) if _em(one) * f <= w - 20), 10), y + 40 * j
+            way = f"H{x - 2}" if not j else f"C{cx + cw + 40},{y} {x - 50},{ty} {x - 2},{ty}"
+            o.append(arrow(f"M{cx + cw},{y} {way} M{x - 13},{ty - 6} L{x - 2},{ty} L{x - 13},{ty + 6}"))
+            o.append(f'<rect x="{x}" y="{ty - h / 2}" width="{w}" height="{h}" rx="6" fill="#f0fdfa" stroke="{c}" stroke-width="1.5"/>'
+                     f'<text x="{x + w / 2}" y="{ty + 6}" font-size="{fs}" text-anchor="middle" fill="#0f172a">{e(one)}</text>')
         if same:
             rx = x + w + 60
             o.append(f'<path d="M{x + w},{y} H{rx} V52 H{ax + 34}" fill="none" stroke="#c2410c" stroke-width="1.8" stroke-dasharray="7 5"/>'
@@ -365,6 +371,8 @@ def draw(m):
         op_fs[n] = fs
     under = bool(m["on"] and up)  # 右に頼るやり方のページが並ぶ図は、向ける相手を操作の名の下の行に書く
     op_h = {n: rh + 22 * (len(op_l[n]) - 1 + under) for n, _, _ in m["ops"]}
+    many = {n: 0 if under or n not in m["on"] else (len(m["on"][n][0].split(" / ")) - 1) * 40 for n in op_h}
+    op_h = {n: h + many[n] for n, h in op_h.items()}  # 向ける先がいくつもある操作は、その分だけ行を高くする（試し 13）
     bh = 60 + sum(op_h.values())
     H = max(H, top + bh + 40)  # 操作が多いと、箱が図の下の端を越えていた（2026-12-22）
     cy = top + max(0, (H - top - 40 - bh) / 2)
@@ -401,7 +409,7 @@ def draw(m):
     lp, rp = col(ap, 30, 300), col(up, 1170, 300)
     oy, acc = {}, cy + 52
     for n, _, _ in m["ops"]:
-        oy[n] = acc + op_h[n] - 20 - 22 * (len(op_l[n]) - 1 + under)  # 一行目の高さ（線の出どころ）
+        oy[n] = acc + op_h[n] - many[n] - 20 - 22 * (len(op_l[n]) - 1 + under)  # 一行目の高さ（線の出どころ）
         acc += op_h[n]
     for n, _, ln in m["ops"]:
         for p in sorted(ln["assoc"]):

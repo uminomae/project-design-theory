@@ -109,7 +109,7 @@ def collect():
                 o = uml_practice_marks.parse(md)
                 rec["form"].append("operations")
                 rec["operations"] = {"owner": o["class"], "performer": o["who"] or None, "selfClass": o["own"], "unordered": o["free"],
-                                     "targets": [{"op": n, "to": a, "same": b or None} for n, (a, b) in o["on"].items()],
+                                     "targets": [{"op": n, "to": a.split(" / ") if " / " in a else a, "same": b or None} for n, (a, b) in o["on"].items()],
                                      "flow": {"cycle": o["flow"], "steps": [{"op": n, "out": a, "aside": b or None, "how": c or None}
                                                                             for n, (a, b, c) in o["out"].items()]} if o["flow"] else None, "titles": o["titles"],
                                      "ops": [{"name": n, "questions": k, "use": sorted(ln["use"]), "assoc": sorted(ln["assoc"])}

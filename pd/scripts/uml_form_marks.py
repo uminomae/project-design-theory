@@ -493,7 +493,7 @@ def props(md, ktype=None):
         if p["free"]:
             out.append("操作の並び：章の並び。行う順番ではない")
         if p["who"]:
-            out.append(f"行う人：「{p['who']}」" + ("。向ける相手：" if p["on"] else "") + "・".join(f"「{a}」" + (f"（{b}）" if b else "") for a, b in p["on"].values()))
+            out.append(f"行う人：「{p['who']}」" + ("。向ける相手：" if p["on"] else "") + "・".join("・".join(f"「{x}」" for x in a.split(" / ")) + (f"（{b}）" if b else "") for a, b in p["on"].values()))
         if p["flow"]:
             out[0] = "図の種類：UML のクラスの箱の中に、操作を順に行う流れ（アクティビティ図）を描いたもの"
             out.append("順に渡すもの：" + "→".join(f"「{a}」" for a, _, _ in p["out"].values()) + f"。一巡：{p['flow']}")
