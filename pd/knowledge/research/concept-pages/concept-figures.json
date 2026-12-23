@@ -958,7 +958,7 @@
       ],
       "status": "live",
       "image": "../assets/img/concept-witness-definition.svg",
-      "alt": "目撃者のクラス図。性質は二つ：思い・感じ・体・世界を見る。目撃者そのものは対象にならない。言い方の下位は、ウパニシャッド・サーンキヤ・シャンカラ・ウィルバー・心理学。見る者と見られるものの関係は、分けておく形と二つでない形。One Taste・止観につながる。制約：特別な体験や、到達する状態と読まない。",
+      "alt": "目撃者のクラス図。性質は三つ：思い・感じ・体・世界を見る。目撃者そのものは対象にならない。見られるものとの関係は、分けておく形も、二つでない形もある。言い方の下位は、ウパニシャッド・サーンキヤ・シャンカラ・ウィルバー・心理学。One Taste・止観につながる。制約：特別な体験や、到達する状態と読まない。",
       "caption": "目撃者を一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
@@ -3068,6 +3068,69 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "プロジェクトデザイン論のクラス図"
+    },
+    {
+      "id": "rotation-multiplication-definition",
+      "page": "rotation-multiplication",
+      "anchor": "READER-rotation-multiplication.md の冒頭の「今の答え」のすぐ後",
+      "purpose": "掛ける数ごとに、何度回り、何が変わるかを一枚で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-rotation-multiplication.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-rotation-multiplication-definition.svg",
+      "alt": "回転の掛け算のクラス図。掛ける数の下位は、−1・i・四元数。性質は、−1 を掛けると 180 度回り向きが反対・i を掛けると 90 度回る・虚軸の上の点は実軸の上で測ると 0・四元数の掛け算は順序で答えが変わる。角度への関連の線。制約：立体で i を一回掛けることを、平面のように 90 度回ることと読まない。",
+      "caption": "回転の掛け算を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "回転の掛け算のクラス図"
+    },
+    {
+      "id": "unsupported-ability-models-definition",
+      "page": "unsupported-ability-models",
+      "anchor": "READER-unsupported-ability-models.md の冒頭の「今の答え」のすぐ後",
+      "purpose": "広く知られた三つの分け方が、測る研究で残らなかったことを一枚で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-unsupported-ability-models.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-unsupported-ability-models-definition.svg",
+      "alt": "測定で残らなかった能力の分け方のクラス図。下位の分け方は、多重知能・右脳と左脳・学習スタイル。性質は、教室や本でよく聞くこと・測る研究でほとんど裏づけが得られないこと。制約：誰かの能力を測ったり比べたりするものと読まない。",
+      "caption": "測定で残らなかった能力の分け方を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "測定で残らなかった能力の分け方のクラス図"
+    },
+    {
+      "id": "unmeasured-abilities-definition",
+      "page": "unmeasured-abilities",
+      "anchor": "READER-unmeasured-abilities.md の冒頭の「今の答え」のすぐ後",
+      "purpose": "測る方法が拾うものと、名が出てこない力を一枚で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-unmeasured-abilities.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-unmeasured-abilities-definition.svg",
+      "alt": "まだ測られていない頭の能力のクラス図。性質は、名が出てこないもの（仮説を思いつく力）・測る方法が拾うもの（差が出て、短い時間に採点できる働き）。推論・創造的思考・メタ認知への関連の線。制約：測る方法についての仮説を、文献が言っていることと読まない。",
+      "caption": "まだ測られていない頭の能力を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "まだ測られていない頭の能力のクラス図"
     },
     {
       "id": "ldd-creation-definition",

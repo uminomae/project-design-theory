@@ -492,6 +492,9 @@
   "reader/reasoning.html": [
    "class"
   ],
+  "reader/rotation-multiplication.html": [
+   "class"
+  ],
   "reader/self-other-boundary.html": [
    "class"
   ],
@@ -574,6 +577,12 @@
    "class"
   ],
   "reader/uml.html": [
+   "class"
+  ],
+  "reader/unmeasured-abilities.html": [
+   "class"
+  ],
+  "reader/unsupported-ability-models.html": [
    "class"
   ],
   "reader/value.html": [

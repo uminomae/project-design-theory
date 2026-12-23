@@ -19,8 +19,15 @@
 <li><b><a href="#ca-myth">能力とは：広く知られたが、測定で残らなかった分け方</a></b>：多重知能・右脳と左脳・学習スタイルです。</li>
 </ul>
 </div>
+<!--UML:class 測定で残らなかった能力の分け方-->
+<!--UML:attr 広まり方 | 教室や本でよく聞く-->
+<!--UML:attr 残らなかった所 | 測る研究で、ほとんど裏づけが得られない-->
+<!--UML:genset 分け方 | 多重知能・右脳と左脳・学習スタイル-->
+
+<!--FIGURE:unsupported-ability-models-definition-->
 
 <p class="reader-lead"><span class="reader-lead__label">注意</span>このページは、能力の分け方を並べるもので、誰かの能力を測ったり比べたりするものではありません。英文の訳は Claude です。</p>
+<!--UML:constraint 誰かの能力を測ったり比べたりするものと読まない-->
 
 ## 広く知られたが、測定で残らなかった分け方
 
