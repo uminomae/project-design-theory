@@ -80,14 +80,15 @@ html.ldd-dark .glow-card span {
 /* ===== 最初の画面：読書欄を下へずらし、まず背景（膜の渦）を全画面で見せる（docs/DESIGN-RULES-LDD.md §1） =====
    形は html の data-intro（blank・title・cue・peek）と --ldd-intro-h（svh の数）。js は src/ldd-intro.js。
    data-intro が無ければ、最初の画面は出さない（今までどおり読書欄が上から始まる）。 */
-html.ldd-dark { --ldd-intro-h: 100; }
+/* --ldd-intro-gap：背景の画面の下に空けてから読書欄を始める。HOME の最初の節の上の詰め（home-gallery.css の #hero + .content-section）と同じ式（2026-12-23） */
+html.ldd-dark { --ldd-intro-h: 100; --ldd-intro-gap: clamp(2.75rem, 6vw, 4.75rem); }
 html.ldd-dark[data-intro~="peek"] { --ldd-intro-h: 80; }
 .ldd-intro { display: none; }
 html.ldd-dark[data-intro] .ldd-intro {
     display: block;
     position: relative;
-    height: calc(var(--ldd-intro-h) * 1vh);
-    height: calc(var(--ldd-intro-h) * 1svh);
+    height: calc(var(--ldd-intro-h) * 1vh + var(--ldd-intro-gap));
+    height: calc(var(--ldd-intro-h) * 1svh + var(--ldd-intro-gap));
     pointer-events: none;
 }
 /* 最初の画面のあとでは、Menu の下に潜らないための草稿バナーの余白は要らない */

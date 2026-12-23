@@ -5,7 +5,7 @@
  * - 最初の画面の形は html の data-intro（空白区切り：blank・title・cue・peek）と、--ldd-intro-h（高さ・svh）で決める。
  *   どの形にするかは見本（src/backgrounds/intro-samples.html）を見て pjdhiro が選ぶ。
  * - 見本のために ?intro=title+cue&ih=80 で上書きできる（決まった値は テンプレートの html に書く）。
- * - 最初の画面にいるあいだは、目次（常設・右下のボタン）を出さない（背景を全画面で見せるため）。
+ * - 最初の画面にいるあいだは、目次（常設・右下のボタン）を出さない（背景を全画面で見せるため）。読書欄の上端が画面に入ったら出す（2026-12-23）。
  * - 題と印は、スクロールを始めた直後（24px）に消す（ldd-at-top）。
  * - head で同期に読む（描く前に data-intro を決めて、読書欄の位置が跳ねないように）。
  */
@@ -57,9 +57,8 @@
         var ticking = false;
         function at() {
             ticking = false;
-            // 読書欄の上端が画面の半分より上に来たら、最初の画面を抜けたとみなす
-            var h = intro.offsetHeight;
-            html.classList.toggle('ldd-at-intro', window.scrollY < h * 0.5);
+            // 読書欄の上端（最初の画面の下端）が画面の下から見え始めたら、最初の画面を抜けたとみなす（2026-12-23）
+            html.classList.toggle('ldd-at-intro', intro.getBoundingClientRect().bottom >= window.innerHeight);
             // 題と印は、スクロールを始めた直後に消す（pjdhiro 2026-11-10「スクロール開始した直後くらいのところで消して良いです」）
             html.classList.toggle('ldd-at-top', window.scrollY < 24);
         }
