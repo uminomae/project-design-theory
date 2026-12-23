@@ -4,9 +4,13 @@
 （自分・環境）は書けないので、別の一つのファイルに書く。ページの印は読みも変えもしない。
 
 - 部品と線ごとに、固さ（本文・読み・仮）と、根拠（ページ・章の id・その章にある言い回し）を持つ。
+- 描き方は UML 2.5.1 にあるものだけを使う（§8.11）：区画＝ActivityPartition、動き＝Action、もの＝CentralBufferNode、
+  線＝InformationFlow（«flow» の破線。順や条件は言わない）か ControlFlow（区画の中の段の並び。実線）、見方と添え＝Comment。
+  固さは線の形で分けず、宣言したステレオタイプ（site-about/uml-profile.json）の名で示す。色は補いで、色だけで意味を分けない。
 - 図の位置は、段の並び（置き方）から計算する。座標は手で書かない。
 - 検査：根拠の章と言い回しが公開の HTML にあるか・線の端の部品があるか・読みと仮に「読みの分」があるか・
-  図と表が古くないか・番号が抜けていないか・図の語が、語・箱・線に重ならないか。
+  図と表が古くないか・番号が抜けていないか・図の語が、語・箱・線に重ならないか・
+  « » の語が UML のキーワードか宣言したステレオタイプで、宣言した相手にだけ付いているか・線の両端が UML の決まりに合うか。
 
 使い方：python3 -I pd/scripts/uml_trunk.py          図（trunk.svg）と表（TRUNK.md）を書く
         python3 -I pd/scripts/uml_trunk.py --check  確かめるだけ（合わなければ 1 で終わる）
@@ -25,7 +29,11 @@ READER = REPO / "pd/reader"
 SITE = "https://uminomae.github.io/project-design-theory/reader/"
 FIRM = ("本文", "読み", "仮")
 COLOR = {"本文": "currentColor", "読み": "var(--read,#b3420e)", "仮": "var(--tent,#6b3fa0)"}
-DASH = {"本文": "", "読み": ' stroke-dasharray="6 4"', "仮": ' stroke-dasharray="2 4"'}
+DASH = ' stroke-dasharray="6 4"'  # UML が破線と決めている線（InformationFlow・注釈のつなぎ）にだけ使う
+PROFILE = REPO / "pd/knowledge/research/site-about/uml-profile.json"
+KEYWORDS = {"flow", "external"}  # この図で使う UML 2.5.1 のキーワード（附属書 C）
+METACLASS = {"区画": "ActivityPartition", "動き": "Action", "もの": "CentralBufferNode"}
+EDGE = {"情報の流れ": "InformationFlow", "制御の流れ": "ControlFlow"}
 WHOLE = "全体"
 CIRCLED = "①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳"
 
@@ -37,6 +45,16 @@ def num(e):
 
 def label(e):
     return " ".join(x for x in (num(e), e.get("名", "")) if x)
+
+
+def tag(e, *words):
+    """« » の中身。UML のキーワードと、見せるステレオタイプ（本文は見せない）を並べる"""
+    words = [*words, *([e["固さ"]] if e.get("固さ", "本文") != "本文" else [])]
+    return "«" + ", ".join(words) + "»" if words else ""
+
+
+def edge_tag(e):
+    return tag(e, *(["flow"] if e["種"] == "情報の流れ" else []))
 
 
 # ---- 検査 ----
@@ -94,6 +112,22 @@ def check(t):
         for k in ("から", "へ"):
             if e[k] not in ids:
                 errs.append(f"線 {label(e)} の{k}「{e[k]}」という部品が無い")
+    kinds = {p["id"]: p["種類"] for p in t["部品"]}
+    for p in t["部品"]:
+        if p["種類"] not in METACLASS:
+            errs.append(f"部品「{p['名']}」の種類は {'・'.join(METACLASS)} のどれか")
+    for e in t["線"]:
+        name = f"線 {label(e)}（{e['から']} → {e['へ']}）"
+        if e.get("種") not in EDGE:
+            errs.append(f"{name}：種は {'・'.join(EDGE)} のどれか")
+        elif e["種"] == "制御の流れ" and any(kinds.get(e[k]) != "動き" for k in ("から", "へ")):
+            errs.append(f"{name}：制御の流れは、動きと動きのあいだだけ（UML 2.5.1 §15.2.4・§15.7.9）")
+        elif e["種"] == "情報の流れ" and not e.get("運ぶもの"):
+            errs.append(f"{name}：情報の流れに「運ぶもの」が無い（UML 2.5.1 §20.2.1 の conveyed [1..*]）")
+    declared = {x["名"]: x["拡張するもの"] for x in json.loads(PROFILE.read_text(encoding="utf-8"))["ステレオタイプ"]}
+    for x, meta in [(t["全体"], "Activity"), *((v, "Comment") for v in t["見方"]), *((e, EDGE.get(e.get("種"))) for e in t["線"])]:
+        if meta and meta not in declared.get(x.get("固さ"), []):
+            errs.append(f"{label(x)}：«{x.get('固さ')}» を {meta} に付けることが、uml-profile.json に宣言されていない")
     for v in t["見方"]:
         for i in v["かかる所"]:
             if i != WHOLE and i not in ids:
@@ -122,12 +156,22 @@ def check(t):
 
 # ---- 図 ----
 
-W, X0, X1, C0, C1 = 480, 62, 418, 80, 400
+W, X0, X1, C0, C1 = 480, 62, 418, 72, 372
 LEFT, RIGHT = 34, 450
+NAME = 36  # 区画の名の箱の幅（右の端に置く）
 
 
 def width(s, size):
     return sum(size if ord(c) > 0x2000 else size * .58 for c in s)
+
+
+def wrap(s, size, w):
+    out = [""]
+    for c in s:
+        if width(out[-1] + c, size) > w:
+            out.append("")
+        out[-1] += c
+    return out
 
 
 def esc(s):
@@ -139,10 +183,10 @@ def draw(t):
     parts = {p["id"]: p for p in t["部品"]}
     views = {v["id"]: v for v in t["見方"]}
     route, side = t["置き方"].get("通り道", {}), t["置き方"].get("語の側", {})
+    way_of = lambda e: route.get(str(e.get("番号")))
     lane_of = {i: p.get("中", i) for i, p in parts.items()}
-    under = {lane_of[e["から"]] for e in t["線"] if route.get(str(e.get("番号"))) == "下"}
-
-    named = [{e["から"], e["へ"]} for e in t["線"] if label(e) and route.get(str(e.get("番号"))) != "下"]
+    under = {lane_of[e["から"]] for e in t["線"] if way_of(e) == "下"}
+    named = [{e["から"], e["へ"]} for e in t["線"] if label(e) and way_of(e) != "下"]
     # 段を区画ごとに束ねる。見方の段は、かかる部品の区画に入る
     groups = []
     for row in t["置き方"]["段"]:
@@ -153,43 +197,49 @@ def draw(t):
         else:
             groups.append((lane, [row]))
 
-    box, band, y = {}, {}, 48
+    box, band, note, y = {}, {}, {}, 48
     for lane, rows in groups:
+        extra = parts[lane].get("添え")
         if parts[lane]["種類"] != "区画":
-            box[lane] = (70, y, 340, 60)
-            band[lane] = box[lane]
-            y += 60 + 54
+            box[lane] = band[lane] = (C0, y, 180, 46)
+            if extra:
+                note[lane] = (C0 + 204, y, 180, 46)
+            y += 46 + 72
             continue
-        top, y = y, y + 30
+        top, y = y, y + 16
         for row in rows:
-            h = 30 if row[0] in views else 42
-            gap = 52 if any(n <= set(row) for n in named) else 20  # 横の線に番号や名があれば、あいだを空ける
+            h = 42 if row[0] not in views else 46 if any(tag(views[i]) for i in row) else 32
+            gap = 100 if any(n <= set(row) for n in named) else 20  # 横の線に番号や名があれば、あいだを空ける
             w = (C1 - C0 - gap * (len(row) - 1)) / len(row)
             for k, i in enumerate(row):
                 box[i] = (C0 + k * (w + gap), y, w, h)
-            y += h + 14
+            y += h + 16
         if lane in under:
-            y += 32
-        if parts[lane].get("添え"):
-            y += 24
-        band[lane] = (X0, top, X1 - X0, y - top)
-        box[lane] = band[lane]
-        y += 66
+            y += 48
+        if extra:
+            note[lane] = (C0, y, min(width(extra, 13) + 28, C1 - C0), 30)
+            y += 42
+        y = max(y, top + 92)
+        box[lane] = band[lane] = (X0, top, X1 - X0, y - top)
+        y += 72
     y -= 48
     bar = {}
     for v in t["見方"]:
         if WHOLE in v["かかる所"]:
             bar[v["id"]] = (X0, y, X1 - X0, 34)
             y += 46
-    H = y + 6
+    H = y + 12
 
     o, texts, lines, boxes = [], [], [], [(i, b) for i, b in box.items() if parts.get(i, {}).get("種類") != "区画"]
-    boxes += [(i + "（全体）", b) for i, b in bar.items()]
+    boxes += [(i + "（全体）", b) for i, b in bar.items()] + [(i + "（添え）", b) for i, b in note.items()]
+    boxes += [(i + "（区画の名）", (b[0] + b[2] - NAME, b[1], NAME, b[3])) for i, b in band.items() if parts[i]["種類"] == "区画"]
 
     def text(x, y, s, size=16, anchor="start", bold=False, firm="本文", free=True):
+        if not s:
+            return ""
         w = width(s, size)
         x0 = x - {"start": 0, "middle": w / 2, "end": w}[anchor]
-        if free and s:
+        if free:
             texts.append((s, (x0, y - size * .85, w, size)))
         if x0 < 0 or x0 + w > W:
             texts.append((s + "（図の外へ出る）", None))
@@ -197,28 +247,56 @@ def draw(t):
         return (f'<text x="{x:g}" y="{y:g}" font-size="{size}" text-anchor="{anchor}"'
                 f'{weight} stroke="none" style="fill:{COLOR[firm]}">{esc(s)}</text>')
 
+    def two(x, y, e, anchor):  # 線の語：上の行に « »、下の行に番号と名
+        return text(x, y - 7, edge_tag(e), 13, anchor, firm=e["固さ"]) + text(x, y + 11, label(e), 16, anchor, firm=e["固さ"])
+
     def link(x, body):
         return f'<a href="{SITE}{x["page"]}.html" target="_blank" rel="noopener">{body}</a>' if x.get("page") else body
 
-    def rect(b, r=0, firm="本文", fill="var(--box,#fff)"):
-        return (f'<rect x="{b[0]:g}" y="{b[1]:g}" width="{b[2]:g}" height="{b[3]:g}" rx="{r}"{DASH[firm]}'
-                f' style="fill:{fill};stroke:{COLOR[firm]}"/>')
+    def rect(b, r=0):
+        return f'<rect x="{b[0]:g}" y="{b[1]:g}" width="{b[2]:g}" height="{b[3]:g}" rx="{r}" style="fill:var(--box,#fff)"/>'
+
+    def comment(b, rows, firm="本文"):  # 注釈（Comment）：右上の角を折った四角
+        x, y, w, h = b
+        x1, y1 = x + w, y + h
+        size = 14
+        for s in rows:
+            while width(s, size) > w - 16 and size > 13:
+                size -= 1
+            if width(s, size) > w - 6:
+                texts.append((s + "（注釈に入らない）", None))
+        step = size + 4
+        y0 = y + h / 2 - step * (len(rows) - 1) / 2 + size * .36
+        return (f'<path d="M{x:g} {y:g}H{x1 - 10:g}L{x1:g} {y + 10:g}V{y1:g}H{x:g}Z" style="fill:var(--box,#fff);stroke:{COLOR[firm]}"/>'
+                f'<path d="M{x1 - 10:g} {y:g}V{y + 10:g}H{x1:g}" style="stroke:{COLOR[firm]}"/>'
+                + "".join(text(x + w / 2, y0 + k * step, s, size, "middle", firm=firm, free=False) for k, s in enumerate(rows)))
+
+    def anchor_line(d, firm="本文"):  # 注釈と、付いている相手のつなぎ（矢じりは無い）
+        return f'<path d="{d}"{DASH} style="stroke:{COLOR[firm]}"/>'
 
     o.append(f'<rect x="6" y="6" width="{W - 12}" height="{H - 12:g}" rx="10"/>')
     whole = t["全体"]
-    o.append(link(whole, text(18, 30, label(whole), 15)))
+    o.append(link(whole, text(18, 30, " ".join(x for x in (tag(whole), label(whole)) if x), 15, firm=whole["固さ"])))
     for lane, _ in groups:
         p, b = parts[lane], band[lane]
-        if p["種類"] == "区画":
-            o.append(f'<rect x="{b[0]}" y="{b[1]:g}" width="{b[2]}" height="{b[3]:g}" stroke="none" style="fill:var(--band,#f1f4f3)"/>')
-            o.append(text(b[0] + 10, b[1] + 21, p["名"], bold=True))
-            if p.get("添え"):
-                o.append(text(b[0] + 10, b[1] + b[3] - 12, p["添え"], 14))
+        if p["種類"] != "区画":
+            continue
+        x1, y1 = b[0] + b[2], b[1] + b[3]
+        o.append(f'<path d="M{b[0]} {b[1]:g}H{x1}M{b[0]} {y1:g}H{x1}"/>')  # 区画：平行な二本の線と、端の名の箱
+        o.append(f'<rect x="{x1 - NAME}" y="{b[1]:g}" width="{NAME}" height="{b[3]:g}"/>')
+        rows, cy = ([(13, "«external»", 12)] if p.get("外") else []) + [(29 if p.get("外") else 24, p["名"], 16)], b[1] + b[3] / 2
+        for dx, s, size in rows:
+            x = x1 - NAME + dx
+            if width(s, size) > b[3] - 4:
+                texts.append((s + "（区画の名の箱に入らない）", None))
+            o.append(f'<text x="{x:g}" y="{cy:g}" font-size="{size}" text-anchor="middle" transform="rotate(-90 {x:g} {cy:g})"'
+                     f' stroke="none" style="fill:currentColor">{esc(s)}</text>')
 
-    # 見方の、かかる所への線
     for v in t["見方"]:
         for i in v["かかる所"]:
             if i == WHOLE:
+                q = bar[v["id"]]
+                o.append(anchor_line(f"M{W / 2:g} {q[1] + q[3]:g}V{H - 6:g}", v["固さ"]))
                 continue
             a, b = box[v["id"]], box[i]
             ax = min(max(b[0] + b[2] / 2, a[0]), a[0] + a[2])
@@ -226,42 +304,38 @@ def draw(t):
             ay, by = (a[1], b[1] + b[3])
             if ax != bx:  # 隣の列：角と角を斜めに結ぶ
                 ay, bx = a[1] + 10, b[0] + b[2] - (10 if ax > bx else -10)
-            o.append(f'<path d="M{ax:g} {ay:g}L{bx:g} {by:g}"{DASH[v["固さ"]]} style="stroke:{COLOR[v["固さ"]]}"/>')
+            o.append(anchor_line(f"M{ax:g} {ay:g}L{bx:g} {by:g}", v["固さ"]))
 
     mid = lambda b: (b[0] + b[2] / 2, b[1] + b[3] / 2)
     for e in t["線"]:
         a, b, f = box[e["から"]], box[e["へ"]], e["固さ"]
-        way, s = route.get(str(e.get("番号"))), label(e)
+        way = way_of(e)
         la, lb = lane_of[e["から"]], lane_of[e["へ"]]
         if way in ("左", "右"):
             x = LEFT if way == "左" else RIGHT
             edge = (lambda q: q[0]) if way == "左" else (lambda q: q[0] + q[2])
             y0, y1 = mid(a)[1], mid(b)[1]
             d = f"M{edge(a):g} {y0:g}H{x}V{y1:g}H{edge(b):g}"
-            gap = (band[lb][1] + band[lb][3] + band[la][1]) / 2 if band[lb][1] < band[la][1] else (y0 + y1) / 2
-            if e.get("名"):
-                o.append(text(x - 6, gap + 5, s, 15, "end", firm=f))
-            else:
-                o.append(text(x - 14 if way == "左" else x + 14, (y0 + y1) / 2, s, 16, "middle", firm=f))
+            up = band[min(la, lb, key=lambda i: band[i][1])]  # 上の区画のすぐ下のすき間に語を置く
+            o.append(two(x + 8 if way == "左" else x - 8, up[1] + up[3] + 36, e, "start" if way == "左" else "end"))
         elif way == "下":
             low = max(a[1] + a[3], b[1] + b[3])
-            d = f"M{mid(a)[0]:g} {a[1] + a[3]:g}V{low + 20:g}H{mid(b)[0]:g}V{b[1] + b[3]:g}"
-            o.append(text((mid(a)[0] + mid(b)[0]) / 2, low + 38, s, 14, "middle", firm=f))
+            d = f"M{mid(a)[0]:g} {a[1] + a[3]:g}V{low + 18:g}H{mid(b)[0]:g}V{b[1] + b[3]:g}"
+            o.append(two((mid(a)[0] + mid(b)[0]) / 2, low + 42, e, "middle"))
         elif la == lb:
             yy = mid(a)[1]
             x0, x1 = (a[0] + a[2], b[0]) if a[0] < b[0] else (a[0], b[0] + b[2])
             d = f"M{x0:g} {yy:g}H{x1:g}"
-            if s:
-                o.append(text((x0 + x1) / 2, yy - 10, s, 16, "middle", firm=f))
+            o.append(text((x0 + x1) / 2, yy - 7, edge_tag(e), 13, "middle", firm=f))
+            o.append(text((x0 + x1) / 2, yy + 20, label(e), 16, "middle", firm=f))
         else:  # 上下に隣り合う区画：狭いほうの部品の真ん中を通す
             x = mid(min(a, b, key=lambda q: q[2]))[0]
             down = a[1] < b[1]
             y0, y1 = (a[1] + a[3], b[1]) if down else (a[1], b[1] + b[3])
             d = f"M{x:g} {y0:g}V{y1:g}"
             p, q = (band[la], band[lb]) if down else (band[lb], band[la])
-            ty = (p[1] + p[3] + q[1]) / 2 + 6
             left = side.get(str(e.get("番号"))) == "左"
-            o.append(text(x - 8 if left else x + 8, ty, s, 16, "end" if left else "start", firm=f))
+            o.append(two(x - 8 if left else x + 8, (p[1] + p[3] + q[1]) / 2, e, "end" if left else "start"))
         px = py = None  # 線の一区切りずつを、語との重なりを見るために持つ
         for c, v in re.findall(r"([MHV])([-\d. ]+)", d):
             v = [float(n) for n in v.split()]
@@ -269,28 +343,28 @@ def draw(t):
             if c != "M":
                 lines.append((label(e) or f"{e['から']} → {e['へ']}", (min(px, nx), min(py, ny), abs(nx - px), abs(ny - py))))
             px, py = nx, ny
-        o.append(f'<path d="{d}"{DASH[f]} style="stroke:{COLOR[f]}" marker-end="url(#tk-{FIRM.index(f)})"/>')
+        dash = DASH if e["種"] == "情報の流れ" else ""
+        o.append(f'<path d="{d}"{dash} style="stroke:{COLOR[f]}" marker-end="url(#tk-{FIRM.index(f)})"/>')
 
     for i, b in box.items():
-        x = parts.get(i) or views[i]
-        if x.get("種類") == "区画":
-            continue
-        cx, cy = mid(b)
-        firm = x.get("固さ", "本文")
-        body = rect(b, 14 if x.get("種類") == "動き" else 0, firm)
-        if x.get("添え") and "中" not in x:
-            body += text(cx, cy - 6, x["名"], 16, "middle", True, free=False) + text(cx, cy + 18, x["添え"], 15, "middle", free=False)
-        else:
-            s, size = label(x), 14 if i in views else 16
-            while width(s, size) > b[2] - 8 and size > 13:
+        if i in views:
+            v = views[i]
+            o.append(link(v, comment(b, [x for x in (tag(v), label(v)) if x], v["固さ"])))
+        elif parts[i]["種類"] != "区画":
+            x, size = parts[i], 16
+            while width(x["名"], size) > b[2] - 8 and size > 13:
                 size -= 1
-            if width(s, size) > b[2] - 4:
-                texts.append((s + "（箱に入らない）", None))
-            body += text(cx, cy + size * .36, s, size, "middle", firm=firm, free=False)
-        o.append(link(x, body))
+            if width(x["名"], size) > b[2] - 4:
+                texts.append((x["名"] + "（箱に入らない）", None))
+            cx, cy = mid(b)
+            o.append(link(x, rect(b, 14 if x["種類"] == "動き" else 0) + text(cx, cy + size * .36, x["名"], size, "middle", free=False)))
+    for i, b in note.items():
+        o.append(comment(b, wrap(parts[i]["添え"], 13, b[2] - 20)))
+        if parts[i]["種類"] != "区画":
+            o.append(anchor_line(f"M{box[i][0] + box[i][2]:g} {mid(b)[1]:g}H{b[0]:g}"))
     for i, b in bar.items():
         v = views[i]
-        o.append(link(v, rect(b, 0, v["固さ"], "none") + text(W / 2, b[1] + 22, label(v) + "（全体を横断する見方）", 14, "middle", firm=v["固さ"], free=False)))
+        o.append(link(v, comment(b, [" ".join(x for x in (tag(v), label(v)) if x) + "（全体を横断する見方）"], v["固さ"])))
 
     def hit(p, q):
         return p[0] < q[0] + q[2] and q[0] < p[0] + p[2] and p[1] < q[1] + q[3] and q[1] < p[1] + p[3]
@@ -301,11 +375,18 @@ def draw(t):
         bad += [f"「{s}」と箱 {i} が重なる" for i, b2 in boxes if hit(b, b2)]
         bad += [f"「{s}」と線「{i}」が重なる" for i, b2 in lines if hit(b, b2)]
 
-    heads = "".join(f'<marker id="tk-{k}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">'
-                    f'<path d="M0 0L10 5L0 10z" stroke="none" style="fill:{COLOR[f]}"/></marker>' for k, f in enumerate(FIRM))
+    for i, b in note.items():
+        bad += [f"線「{n}」が注釈 {i}（添え）の裏を通る" for n, b2 in lines if hit(b2, b)]
+
+    # 矢じりは開いた形（ActivityEdge は §15.2.4、InformationFlow は Dependency と同じ §7.7.4）
+    heads = "".join(f'<marker id="tk-{k}" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">'
+                    f'<path d="M1 1L10 6L1 11" fill="none" stroke-width="1.6" style="stroke:{COLOR[f]}"/></marker>' for k, f in enumerate(FIRM))
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H:g}" role="img" aria-label="{esc(t["見せる一点"])}" '
            f'fill="none" stroke="currentColor" stroke-width="1.6" font-family="sans-serif">\n<defs>{heads}</defs>\n'
-           + "\n".join(o) + "\n</svg>\n")
+           + "\n".join(x for x in o if x) + "\n</svg>\n")
+    known = KEYWORDS | {x["名"] for x in json.loads(PROFILE.read_text(encoding="utf-8"))["ステレオタイプ"]}
+    words = {w.strip() for g in re.findall("«([^»]*)»", svg) for w in g.split(",")}
+    bad += [f"«{w}» は、UML のキーワードでも、宣言したステレオタイプでもない" for w in sorted(words - known)]
     return svg, bad
 
 
@@ -317,17 +398,18 @@ def table(t):
     for x in [t["全体"], *t["見方"], *t["線"]]:
         if "から" in x:
             what = f"{name[x['から']]} → {name[x['へ']]}" + (f"：{x['名']}" if x.get("名") else "")
+            what += f"<br>{EDGE[x['種']]}" + (f"（運ぶもの：{x['運ぶもの']}）" if x.get("運ぶもの") else "")
         elif "かかる所" in x:
-            what = f"{x['名']} ― {'／'.join(name[i] for i in x['かかる所'])}"
+            what = f"{x['名']} ― {'／'.join(name[i] for i in x['かかる所'])}<br>Comment"
         else:
-            what = x["名"]
+            what = x["名"] + "<br>Activity"
         src = "<br>".join(f"[{g['page']}#{g['章']}]({SITE}{g['page']}.html#{quote(g['章'])})「{g['語']}」" for g in x["根拠"])
         rows.append((x.get("番号") or 99, f"| {num(x)} | {what} | {x['固さ']} | {src} | {x.get('読みの分', '')} |"))
     rows.sort(key=lambda r: r[0])
     return ("# 論の幹：線と根拠の表\n\n"
             "`trunk.json` から `pd/scripts/uml_trunk.py` が作る。手で直さない。\n\n"
             f"状態：{t['状態']}\n\n見せる一点：{t['見せる一点']}\n\n![論の幹の活動図](trunk.svg)\n\n"
-            "| 番号 | 線・見方 | 固さ | 根拠（本文の章と言い回し） | Claude の読みの分 |\n|---|---|---|---|---|\n"
+            "| 番号 | 線・見方（UML の要素） | 固さ（ステレオタイプ） | 根拠（本文の章と言い回し） | Claude の読みの分 |\n|---|---|---|---|---|\n"
             + "\n".join(r for _, r in rows) + "\n")
 
 
