@@ -199,7 +199,7 @@ Sources: (in Japanese) *Seisenban Nihon kokugo daijiten*, ["わび【侘・詫�
 
 </div>
 
-Then where does intrinsic motivation well up from? The theory does not ask that; it treats it as a tendency acquired in evolution, and studies the conditions that draw it out and sustain it and the conditions that weaken it. This reader has looked one step further there. The view is that people, within the distortion of the field we want to call Love, feel in the body the gap between Love and me as a lack, and are moved by that lack (the chapter "[That is the driving source of projects](love-driven-dev-en.html#ldd-conclusion)"). In this view, being moved by the interest of the activity itself is also a name given to one of the vortices that this driving produces. pjdhiro sees the same driving as drifting toward results, toward money, fame or power, or toward things that do not turn into money, such as knowledge ([the viewpoint added on the entrepreneur's mind](love-driven-dev-en.html#ldd-drift)). The misunderstanding of intrinsic motivation can be read as lying in taking out from all of this only the ideal direction of growing and learning.
+Then where does intrinsic motivation well up from? The theory does not ask that; it treats it as a tendency acquired in evolution, and studies the conditions that draw it out and sustain it and the conditions that weaken it. This reader has looked one step further there. The view is that people, within the distortion of the field we want to call Love, feel in the body the gap between Love and me as a lack, and are moved by that lack (the chapter "[That is the driving source of projects](ldd-love-en.html#ldd-conclusion)"). In this view, being moved by the interest of the activity itself is also a name given to one of the vortices that this driving produces. pjdhiro sees the same driving as drifting toward results, toward money, fame or power, or toward things that do not turn into money, such as knowledge ([the viewpoint added on the entrepreneur's mind](love-driven-dev-en.html#ldd-drift)). The misunderstanding of intrinsic motivation can be read as lying in taking out from all of this only the ideal direction of growing and learning.
 
 <details><summary>More — one aspect of an ideal state, and a psychological state</summary>
 
@@ -282,7 +282,7 @@ All three look like two things in opposition. What differs is where, and what co
 |---|---|
 | Definition | The "entrepreneur's mind" row of the management studies table (vision, desire, instinct). Entrepreneurship research has two views: that opportunities are found, or that they are created (Alvarez and Barney, 2007) |
 | Common misunderstandings | Something to be given to people through education |
-| Interpretation from the viewpoint of Love-Driven Development | What moves that mind lies beyond the reach of the table. It connects to the hypothesis in "[Is being itself the source?](love-driven-dev-en.html#ldd-conclusion-being)" in the chapter "What is still not known", that managers too may be one point orbiting a center |
+| Interpretation from the viewpoint of Love-Driven Development | What moves that mind lies beyond the reach of the table. It connects to the hypothesis in "[Is being itself the source?](ldd-love-en.html#ldd-love-being)" in the open questions of "What I Want to Call Love", that managers too may be one point orbiting a center |
 | Conditions under which it works | As a description of situations in which a vision brings people together |
 
 </div>

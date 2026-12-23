@@ -205,7 +205,7 @@ Love-Driven Development does not limit Love to romantic love, and for now places
 
 Something begins to be born while there is not yet a vision put into words or a shared intention. Within one person, in a group of people, and in the flow of society, such movements happen before a vision is put into words.
 
-The chapter "[What aspects does what I want to call Love have?](love-driven-dev-en.html#ldd-love-faces)" of the original reader looks at these two aspects alongside other aspects.
+The chapter "[What aspects does what I want to call Love have?](ldd-love-en.html#ldd-love-faces)" of "What I Want to Call Love" looks at these two aspects alongside other aspects.
 
 </details>
 
@@ -305,7 +305,7 @@ From the viewpoints of education, computer science, philosophy, Zen and mathemat
 
 - Does the name Love-Driven Development point to what is happening (the phenomenon of being developed without noticing it oneself, or the whole of the exchanges among the environment, the work and oneself), or to analyzing it and coping with it?
 - Is the driving source what I want to call Love, or the gap between it and oneself (the lack)? How can the two be bundled into one definition?
-- Are there cases where the driving source is not Love? If [the desire for power or domination is also seen as one aspect of Love](love-driven-dev-en.html#ldd-love-not), does every project become Love-Driven Development?
+- Are there cases where the driving source is not Love? If [the desire for power or domination is also seen as one aspect of Love](ldd-love-en.html#ldd-love-not), does every project become Love-Driven Development?
 
 A question left over from another chapter:
 
