@@ -10,7 +10,7 @@
 <text x="546" y="272" font-size="19" fill="#0f172a">一つの型で選ばず、組み合わせる()</text>
 <text x="546" y="316" font-size="19" fill="#0f172a">状況を見立てる()</text>
 <g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="750.0" cy="24" r="11"/><path d="M750.0,35 V64 M730.0,46 H770.0 M750.0,64 L735.0,86 M750.0,64 L765.0,86"/></g>
-<text x="750.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">プロジェクトを設計する人</text>
+<text x="750.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">プロジェクトをデザインする人</text>
 <path d="M750.0,120 V188 M744.0,177 L750.0,188 L756.0,177" fill="none" stroke="#0f766e" stroke-width="1.6"/>
 <text x="764.0" y="161.0" font-size="15" fill="#0f766e">行う</text>
 <path d="M970,266 H1048 M1037,260 L1048,266 L1037,272" fill="none" stroke="#0f766e" stroke-width="1.6"/>
