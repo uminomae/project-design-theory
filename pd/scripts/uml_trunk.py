@@ -1,4 +1,4 @@
-"""論の幹のモデル（trunk.json）から、活動図と根拠の表を作り、根拠が本文に残っているかを確かめる（試し・2026-12-23）。
+"""論の幹のモデル（trunk.json）から、活動図と根拠の表を作り、根拠が本文に残っているかを確かめる（設計書 DESIGN-page-kinds.md §8.10・2026-12-23）。
 
 ページごとの印（uml_class_marks ほか）は「このページは何か」を書く。ページをまたぐ流れと、専用のページが無い部品
 （自分・環境）は書けないので、別の一つのファイルに書く。ページの印は読みも変えもしない。
@@ -10,6 +10,7 @@
 
 使い方：python3 -I pd/scripts/uml_trunk.py          図（trunk.svg）と表（TRUNK.md）を書く
         python3 -I pd/scripts/uml_trunk.py --check  確かめるだけ（合わなければ 1 で終わる）
+自動の検査（scripts/check-uml-marks.py。check.sh から回る）は、problems() を呼ぶ。
 """
 import html
 import json
@@ -330,22 +331,28 @@ def table(t):
             + "\n".join(r for _, r in rows) + "\n")
 
 
-def main(argv):
-    t = json.loads((DIR / "trunk.json").read_text(encoding="utf-8"))
+def load():
+    return json.loads((DIR / "trunk.json").read_text(encoding="utf-8"))
+
+
+def problems(t, write=False):
+    """合わないものの一覧。write なら、図と表を書いてから、残った合わないものを返す"""
     errs = check(t)
     if errs:  # 部品の欠けたモデルから図は描けない
-        print("ERROR: 論の幹\n- " + "\n- ".join(errs))
-        return 1
+        return errs
     svg, bad = draw(t)
     errs = [f"図：{b}" for b in bad]
-    out = {"trunk.svg": svg, "TRUNK.md": table(t)}
-    if "--check" in argv:
-        for f, s in out.items():
-            if not (DIR / f).exists() or (DIR / f).read_text(encoding="utf-8") != s:
-                errs.append(f"{f} が古い（python3 -I pd/scripts/uml_trunk.py で作り直す）")
-    else:
-        for f, s in out.items():
+    for f, s in {"trunk.svg": svg, "TRUNK.md": table(t)}.items():
+        if write:
             (DIR / f).write_text(s, encoding="utf-8")
+        elif not (DIR / f).exists() or (DIR / f).read_text(encoding="utf-8") != s:
+            errs.append(f"{f} が古い（python3 -I pd/scripts/uml_trunk.py で作り直す）")
+    return errs
+
+
+def main(argv):
+    t = load()
+    errs = problems(t, write="--check" not in argv)
     if errs:
         print("ERROR: 論の幹\n- " + "\n- ".join(errs))
         return 1

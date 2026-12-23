@@ -2,7 +2,7 @@
 
 `trunk.json` から `pd/scripts/uml_trunk.py` が作る。手で直さない。
 
-状態：試し（2026-12-23）。設計書 §8 の決まりには入れていない
+状態：決まりは設計書 DESIGN-page-kinds.md §8.10（2026-12-23）。図は概ねしっくりくる、と判定済み
 
 見せる一点：欠けに動かされた自分が、作業を通って環境へ応え、環境の変化と、確かめて直すことが、自分へ戻る
 
@@ -20,7 +20,7 @@
 | ⑧ | Love駆動開発（駆動源が Love のときの全体） | 本文 | [design-flow#図の読み方](https://uminomae.github.io/project-design-theory/reader/design-flow.html#%E5%9B%B3%E3%81%AE%E8%AA%AD%E3%81%BF%E6%96%B9)「駆動源が Love の場合の全体が、Love駆動開発です」 |  |
 | ⑨ | 処理 → 駆動源：欠け：ずれを欠けと感じる | 読み | [ldd-love#それがプロジェクトの駆動源である](https://uminomae.github.io/project-design-theory/reader/ldd-love.html#%E3%81%9D%E3%82%8C%E3%81%8C%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E9%A7%86%E5%8B%95%E6%BA%90%E3%81%A7%E3%81%82%E3%82%8B)「ずれは欠けとして感じられ」 | ずれを感じる所を、自分の「処理」から駆動源への線にした |
 | ⑩ | アウトプット → 変化・イベント | 読み | [design-flow#図の読み方](https://uminomae.github.io/project-design-theory/reader/design-flow.html#%E5%9B%B3%E3%81%AE%E8%AA%AD%E3%81%BF%E6%96%B9)「それを受けて起きる変化がアウトカムです」 | 受けて起きる変化が、次に自分と作業へ入る変化になり、一つの輪になる |
-| ⑪ | 作業 → 自分：自己刷新 | 読み | [love-driven-dev#確かめて直す行程と自己刷新](https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html#%E7%A2%BA%E3%81%8B%E3%82%81%E3%81%A6%E7%9B%B4%E3%81%99%E8%A1%8C%E7%A8%8B%E3%81%A8%E8%87%AA%E5%B7%B1%E5%88%B7%E6%96%B0)「作る人自身にも向いていて」 | 確かめて直す行程が作る人に向くことを、作業から自分へ戻る線にした |
+| ⑪ | 作業 → 自分：自己刷新 | 読み | [ldd-concept#ldd-debug](https://uminomae.github.io/project-design-theory/reader/ldd-concept.html#ldd-debug)「作ったものだけでなく、作る人自身にも向いています」 | 確かめて直す行程が作る人に向くことを、作業から自分へ戻る線にした |
 | ⑫ | 創造の現状分析 ― 現状を分析する／全体 | 仮 | [creation-framework#overview](https://uminomae.github.io/project-design-theory/reader/creation-framework.html#overview)「現場で物事を見る枠として使うことです」 | フローのどこに置くかは、本文に書かれていない。「現状を分析する」の中と、全体を横断する見方の、二つの候補を並べる |
 |  | 入力 → 処理 | 本文 | [design-flow#図の読み方](https://uminomae.github.io/project-design-theory/reader/design-flow.html#%E5%9B%B3%E3%81%AE%E8%AA%AD%E3%81%BF%E6%96%B9)「段から次の段へ、三本の矢印が進みます」 |  |
 |  | 処理 → 出力 | 本文 | [design-flow#図の読み方](https://uminomae.github.io/project-design-theory/reader/design-flow.html#%E5%9B%B3%E3%81%AE%E8%AA%AD%E3%81%BF%E6%96%B9)「段から次の段へ、三本の矢印が進みます」 |  |
