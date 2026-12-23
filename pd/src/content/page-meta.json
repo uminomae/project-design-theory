@@ -318,6 +318,9 @@
   "reader/ldd-drivers.html": [
    "interface"
   ],
+  "reader/ldd-input-en.html": [
+   "operations"
+  ],
   "reader/ldd-input.html": [
    "operations"
   ],

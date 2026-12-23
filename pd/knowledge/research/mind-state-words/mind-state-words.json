@@ -6239,6 +6239,83 @@
         }
       ]
     },
+    "method-ldd-input-en": {
+      "about": "method-ldd-input の英語版（Claude の訳・2026-12-23）。日本語の表を直したら、同じ作業で合わせる",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "Stage",
+          "type": "stage"
+        },
+        {
+          "head": "How it may be read",
+          "type": "text",
+          "key": "reading"
+        },
+        {
+          "head": "What can be used with that reading",
+          "type": "text",
+          "key": "use"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "label": "Impulsive",
+          "reading": "The word Love catches the eye, and it is read as a story about making things one likes",
+          "use": "Even naming one thing one feels one likes becomes an entrance to seeing what is moving oneself"
+        },
+        {
+          "stage": "self-protective",
+          "label": "Self-protective",
+          "reading": "Love is read as a weakness that can be taken advantage of, or as a means of moving people",
+          "use": "It becomes a clue for checking by oneself what is moving oneself, without revealing it to others"
+        },
+        {
+          "stage": "conformist",
+          "label": "Conformist",
+          "reading": "Read as a call to make one's work out of what one likes, or as a story about a team getting along well",
+          "use": "The part that looks at trust and reassurance can be used as a clue for looking again at how one relates to others in a team"
+        },
+        {
+          "stage": "expert",
+          "label": "Expert",
+          "reading": "The use of words from physics and psychology is read for its rigor, and the analogies are seen as inaccurate",
+          "use": "The originals can be reached from the folds of sources in each chapter, so the grounds can be rechecked in the words of one's own field"
+        },
+        {
+          "stage": "achiever",
+          "label": "Achiever",
+          "reading": "Read as a method of motivation for producing results",
+          "use": "The sieve that arranges the input (is one treating vortices as vortices?) can be used as a check before a judgment"
+        },
+        {
+          "stage": "pluralist",
+          "label": "Pluralist",
+          "reading": "The breadth of the word Love is enjoyed as an example of there being various ways of seeing",
+          "use": "The line-up of what has been called Love, in Part 1 of the original reader, can be used as an example of looking at things side by side without settling on one"
+        },
+        {
+          "stage": "strategist",
+          "label": "Strategist",
+          "reading": "The driving source, the field and the vortex are read as a frame that joins the development of oneself and the development of a team into one",
+          "use": "It can be used as a map for seeing what was made and the self-renewal of the person making it as the same stages of checking and fixing"
+        },
+        {
+          "stage": "construct-aware",
+          "label": "Construct-aware",
+          "reading": "Love and the vortex too are read as cuts made with words",
+          "use": "It becomes material for lining up analogies from distant fields as directions with little correlation, and pointing at what cannot be fully described in words"
+        },
+        {
+          "stage": "unitive",
+          "label": "Unitive",
+          "reading": "The word Love itself is received as something that needs no explanation",
+          "use": "The one word in the title is enough, without reading the explanation"
+        }
+      ]
+    },
     "method-site-multiview": {
       "about": "やり方のページが段階ごとにどう読まれそうか。二つの列は Claude の推測で、言葉の受け取られ方（words）とは別の組。まとめのページには出さない",
       "page_check": "none",

@@ -86,7 +86,7 @@ The report divides skills into five domains, and creative thinking falls in the 
 
 The report also, for the first time, builds into its main body the paths for moving from shrinking jobs to growing ones. Applying the expected change in skills up to 2032, it estimates that, of the 138 paths for which there is data, creative thinking narrows the skill gap between the job before the move and the job after it on 29 paths. Together with analytical and systems thinking (32) and curiosity and lifelong learning (31), it is one of the three big skills that narrow the gap. This is an estimate combining employers' expectations with the skill ratings of a US occupational database (O*NET). What it counts is pairs of jobs, not numbers of people.
 
-How the core skills of 2032 overlap with the chapters of Love-Driven Development is set out in Love-Driven Development's "[What is this view good for, and in what situations is it useful?](love-driven-dev-en.html#ldd-skills2030)". There, creative thinking is read as overlapping with the chapter on the five stages of creation.
+How the core skills of 2032 overlap with the chapters of Love-Driven Development is set out in the page "Love-Driven Development: Arranging the Input", in "[Overlap with the skills needed from now on (World Economic Forum)](ldd-input-en.html#ldd-skills2030)". There, creative thinking is read as overlapping with the chapter on the five stages of creation.
 
 For readers who want to know which pages on this site match the other skills the report names besides creative thinking, there is the following guide page.
 

@@ -249,7 +249,7 @@ This stance is close to the current of philosophy called pragmatism. In an 1878 
 
 In a paper of the year before, 1877, Peirce wrote that the irritation of doubt causes inquiry, and that the object of inquiry is to settle opinion. This reader has valued holding questions that are not yet solved without hurrying to settle them. pjdhiro sees these two as compatible, because after a question of inquiry has arisen, one may hold it for a long time.
 
-Dewey's view, that perplexity guides thinking, was seen in the column "[Types of thinking, and design rules](love-driven-dev-en.html#ldd-thinking)". Peirce's creative love and abduction can be read on the separate page "[Peirce's creative love, and abduction](peirce-love-abduction.html)" (in Japanese).
+Dewey's view, that perplexity guides thinking, was seen in the column "[Types of thinking, and design rules](ldd-input-en.html#ldd-thinking)". Peirce's creative love and abduction can be read on the separate page "[Peirce's creative love, and abduction](peirce-love-abduction.html)" (in Japanese).
 
 The closeness to the Eastern classics is looked at in the fourth section of this chapter, "[In the Eastern classics](#ldd-east-classics)".
 
