@@ -33,6 +33,41 @@
 
 </details>
 
+<details class="msw-word" data-yomi="かんじょう" data-updated="2026-12-23" data-page="11" data-page-title="感情とは" data-rows="8" data-basis="17"><summary><span class="msw-head">「感情」の受け取られ方<span class="msw-meta">感情とは・8 段階・最終更新 2026-12-23</span></span></summary>
+
+<div id="msw-word-emotion" data-peek-title="「感情」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="emotion.html">感情とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 「感情」の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#sf-self-protective-emotion" data-peek-remote data-peek-mark="sf-sp-emo-1">6 気持ちを外へ投影する</a>・<a href="stage-descriptions.html#sf-self-protective-emotion" data-peek-remote data-peek-mark="sf-sp-emo-2">7 ごく単純な気持ちだけを分ける</a></li></ul> | <ul class="cell-list"><li>「感情」は、自分の中で見つめるものというより、相手や状況のせいで起きるもの、外にあるものとして受け取られるのかもしれない</li><li>自分の感情を言い表すことは弱みを見せることに近く、感情の話は避けたいものに見えるのかもしれない</li><li>感情の語は、気分が悪い・腹が立つ、のような大まかな名でしか掴まれないのかもしれない</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#sf-conformist-emotion" data-peek-remote data-peek-mark="sf-conf-emo-1">10 否定的な気持ちを打ち消す</a>・<a href="stage-descriptions.html#sf-conformist-emotion" data-peek-remote data-peek-mark="sf-conf-emo-2">11 「受け入れられる」気持ちを言う</a></li></ul> | <ul class="cell-list"><li>「感情」は、その場にふさわしい気持ち、表してよい気持ちの名として受け取られるのかもしれない</li><li>良い感情と悪い感情があり、悪い感情は出さないもの、前向きな気持ちで覆うものとして受け取られるのかもしれない</li><li>怒りのような気持ちは、自分の感情として気づかれず、相手の側の気持ちとして受け取られることもあるのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#sf-expert-emotion" data-peek-remote data-peek-mark="sf-exp-emo-2">10 抑えた気持ちに気づく課題</a>・<a href="stage-descriptions.html#sf-expert-emotion" data-peek-remote data-peek-mark="sf-exp-emo-3">11 極端に理屈に寄る</a>・<a href="stage-descriptions.html#sf-expert-emotion" data-peek-remote data-peek-mark="sf-exp-emo-1">12 「〜すべき」と恥や罪悪感</a></li></ul> | <ul class="cell-list"><li>「感情」は、理屈と並べると扱いにくいもの、理屈で片づけるものとして受け取られるのかもしれない</li><li>決まりに背いたときの恥や罪悪感も、気持ちとしてより、正しいか間違っているかの話に置き換えられやすいのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#sf-achiever-emotion" data-peek-remote data-peek-mark="sf-ach-emo-1">9 合わない気持ちを探る</a>・<a href="stage-descriptions.html#sf-achiever-emotion" data-peek-remote data-peek-mark="sf-ach-emo-2">11 細かく分けた気持ち</a></li></ul> | <ul class="cell-list"><li>「感情」は、自分を知り、自分や人の動機を理解するための手がかりとして受け取られるのかもしれない</li><li>見かけの下にある気持ちを探り、細かく名づけて扱える対象になり、合わない気持ちも、すぐ打ち消すより、探ってみるものになるのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#sf-pluralist-emotion" data-peek-remote data-peek-mark="sf-plu-emo-1">10 今ここの体験・感覚を頼る</a>・<a href="stage-descriptions.html#sf-pluralist-emotion" data-peek-remote data-peek-mark="sf-plu-emo-2">11 気持ちと考えと体の感覚</a></li></ul> | <ul class="cell-list"><li>「感情」は、考えより確かな、今ここの体験として受け取られるのかもしれない</li><li>体の感覚や考えと分けられず、体じゅうに広がるものとして受け取られ、「感じること」そのものに値打ちがあるように見えるのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#sf-strategist-emotion" data-peek-remote data-peek-mark="sf-str-emo-1">14 両価的な気持ちは自然</a>・<a href="stage-descriptions.html#sf-strategist-emotion" data-peek-remote data-peek-mark="sf-str-emo-2">15 強い気持ちは手がかり</a></li></ul> | <ul class="cell-list"><li>「感情」は、両価的なものも含めて自然なもの、自分と人の中で起きていることを知らせる信号として受け取られるのかもしれない</li><li>強い感情も追い払うものでなく、見るべきものの手がかりとして扱われ、似た感情の細かな違いが意味を持つのかもしれない</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#sf-construct-aware-emotion" data-peek-remote data-peek-mark="sf-ca-emo-1">10 考えや気持ちの移ろい</a>・<a href="stage-descriptions.html#sf-construct-aware-emotion" data-peek-remote data-peek-mark="sf-ca-emo-2">12 感情の確かさを問い直す</a></li></ul> | <ul class="cell-list"><li>「感情」は、感じたそばから、その確かさを問い直すものとして受け取られるのかもしれない</li><li>移ろいやすく、同じ型をくり返す心の働きの一つとして、少し離れた所から見られるものになるのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-unitive-other" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a></li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#sf-unitive-emotion" data-peek-remote data-peek-mark="sf-uni-emo-2">8 境の無い所に境を作る</a></li></ul> | <ul class="cell-list"><li>「感情」という語も、ほかの言葉と同じく、境の無い所に人が引いた区切りとして受け取られるのかもしれない</li><li>属する感じと別である感じのような、ぶつかり合いそうな気持ちも、一緒に在るものとして受け取られるのかもしれない</li></ul> |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「<a href="developmental-stages.html#同じ言葉が段階で違って受け取られる" data-peek-remote>発達段階とは</a>」の章「同じ言葉が、段階で違って受け取られる」）。クック＝グロイターも、ほとんどどんな概念との関わり方も発達の道のりに沿って違って見え、ある概念が何を意味するかは、それを使う人とその概念との関わり方による、と書いています（2013 年、pp.10–11）。この表は、その仮説を「感情」の語に当てたものです。
+
+根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、自分の感情の扱い（どこまで気づき、言い表し、対象として見られるか）に触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠を「感情」の語に当てた Claude の推測です。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
+
+クック＝グロイターが段階ごとに書いているのは、感情の扱われ方の違いです。「感情」という語について、段階ごとにどう受け取られるかを書いたわけではありません。
+
+</details>
+
+</div>
+
+</details>
+
 <details class="msw-word" data-yomi="きょうかん" data-updated="2026-12-23" data-page="9" data-page-title="共感とは" data-rows="8" data-basis="37"><summary><span class="msw-head">「共感」の受け取られ方<span class="msw-meta">共感とは・8 段階・最終更新 2026-12-23</span></span></summary>
 
 <div id="msw-word-empathy" data-peek-title="「共感」の受け取られ方">
@@ -56,11 +91,43 @@
 
 <details class="msw-notes"><summary>この表について</summary>
 
-同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「[発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)」の章「同じ言葉が、段階で違って受け取られる」）。この表は、その仮説を「共感」の語に当てたものです。
+同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「<a href="developmental-stages.html#同じ言葉が段階で違って受け取られる" data-peek-remote>発達段階とは</a>」の章「同じ言葉が、段階で違って受け取られる」）。この表は、その仮説を「共感」の語に当てたものです。
 
 根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、自分と他人の境に触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠を「共感」の語に当てた Claude の推測です。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
 
 「共感とは」で見た発達の原典のどれも、同じ「共感」の語が、段階ごとに違うものを指す、とは書いていません。原典が書いているのは、段階ごとに自分と他人の境の持ち方が違うことと、共感する力が増すのは多元の段階だ、のように、段階の説明の中で共感の語を使うところまでです。
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="こうそう" data-updated="2026-12-23" data-page="0" data-page-title="構想とは" data-rows="7" data-basis="25"><summary><span class="msw-head">「構想」の受け取られ方<span class="msw-meta">構想とは・7 段階・最終更新 2026-12-23</span></span></summary>
+
+<div id="msw-word-kousou" data-peek-title="「構想」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="kousou.html">構想とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 構想の受け取られ方（推測） |
+|---|---|---|
+| 自己保護（日和見の型） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#sf-self-protective-time" data-peek-remote data-peek-mark="sf-tm-sp-2">10 いましていることで自分を捉える</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-self-protective-fear" data-peek-remote data-peek-mark="sf-sp-main">13 滅ぼされる・隷属させられる</a></li></ul> | 先の枠を組むものとしてより、目の前で相手に呑まれないための手立てとして掴まれるのかもしれない |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#sf-conformist-time" data-peek-remote data-peek-mark="sf-tm-conf">12 日々のことをこなす</a>・<a href="stage-descriptions.html#sf-conformist-time" data-peek-remote data-peek-mark="sf-tm-conf-2">13 具体的で目に見えるもの</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-conformist-fear" data-peek-remote data-peek-mark="sf-conf-main">21 属せない・追い出される</a>・<a href="stage-descriptions.html#sf-conformist-fear" data-peek-remote data-peek-mark="sf-conf-main-2">22 大事な人に認められない</a></li></ul> | <ul class="cell-list"><li>構想は、自分が属する集団で示された筋書きとして、そのまま受け取られるのかもしれない</li><li>それに沿わないことは、仲間から外れることに感じられるのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#sf-expert-time" data-peek-remote data-peek-mark="sf-tm-ex">13 直線の時間で捉え始める</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-expert-fear" data-peek-remote data-peek-mark="sf-ex-main">18 自分の特別さを失う</a>・<a href="stage-descriptions.html#sf-expert-fear" data-peek-remote data-peek-mark="sf-ex-main-2">19 群れへ引き戻される</a>・<a href="stage-descriptions.html#sf-expert-fear" data-peek-remote data-peek-mark="sf-ex-main-3">20 確かさを失う</a></li></ul> | <ul class="cell-list"><li>構想は、自分の腕と正しさで描く筋として掴まれるのかもしれない</li><li>ほかの人の構想と並べられると、その確かさをおびやかすものに見えるのかもしれない</li></ul> |
+| 達成者（オファロンの STAGES の段階の番号で 3.5 のあたり） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#sf-achiever-time" data-peek-remote data-peek-mark="sf-tm-ach-3">12 思い描いた目標と着いた現実</a>・<a href="stage-descriptions.html#sf-achiever-time" data-peek-remote data-peek-mark="sf-tm-ach">13 5〜10 年の幅で思い描く</a>・<a href="stage-descriptions.html#sf-achiever-time" data-peek-remote data-peek-mark="sf-tm-ach-2">14 計画的に進め、見直す</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-achiever-fear" data-peek-remote data-peek-mark="sf-ach-dep">23 理想を果たせなかった罪悪感</a>・<a href="stage-descriptions.html#sf-achiever-fear" data-peek-remote data-peek-mark="sf-ach-fear">24 依存と服従へ引き戻される</a></li></ul> | <ul class="cell-list"><li>辞書の意味の構想（内容と実現の方法の骨組み）が、いちばん自然に使える語になるのかもしれない</li><li>自分の手で進めている、という統制の感じを守る像として掴まれ、像を現実と取り違えているあいだは、そのおそれに触れずに済むのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#sf-pluralist-time" data-peek-remote data-peek-mark="sf-tm-pl">14 未来は本当には知りえない</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-pluralist-fear" data-peek-remote data-peek-mark="sf-pl-dep-a">22 達成者の競争へ吸い戻される</a>・<a href="stage-descriptions.html#sf-pluralist-fear" data-peek-remote data-peek-mark="sf-pl-text">26 誰も先に立って決めなくなる</a></li></ul> | <ul class="cell-list"><li>像は、知りえない先についての仮のものになる</li><li>構想を立てることそのものが、競争へ戻る動きとして避けられることもあるのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#sf-strategist-time" data-peek-remote data-peek-mark="sf-tm-st">19 大きな目的に動かされる</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-strategist-fear" data-peek-remote data-peek-mark="sf-st-main">28 可能性を果たせない</a>・<a href="stage-descriptions.html#sf-strategist-fear" data-peek-remote data-peek-mark="sf-st-main-3">30 普遍的な原理に沿って生きられない</a>・<a href="stage-descriptions.html#sf-strategist-fear" data-peek-remote data-peek-mark="sf-st-main-4">31 勇気を失う</a></li></ul> | <ul class="cell-list"><li>未来は知りえないと見たうえで、像をもう一度持つ形と読める</li><li>大きな構想は、原理に沿って生きていることを確かめる像として掴まれるのかもしれない</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#sf-construct-aware-time" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-construct-aware-fear" data-peek-remote data-peek-mark="sf-ca-main">21 理解してくれる人はいない</a>・<a href="stage-descriptions.html#sf-construct-aware-fear" data-peek-remote data-peek-mark="sf-ca-main-2">22 そのおそれ自体が傲慢か</a></li></ul> | <ul class="cell-list"><li>構想を、人が作った物語として見る</li><li>そう見ていることが、人と通じ合えないおそれに結びつくのかもしれない</li></ul> |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「<a href="developmental-stages.html#同じ言葉が段階で違って受け取られる" data-peek-remote>発達段階とは</a>」の章「同じ言葉が、段階で違って受け取られる」）。クック＝グロイターも、ほとんどどんな概念との関わり方も、発達の道のりに沿って違って見える、と書き、その例に時間を挙げています（2013 年、p.10）。この表は、その仮説を構想という語に当て、成人の発達の研究から推測したものです。研究者が「構想」という語について書いたものではありません。
+
+根拠の列は、クック＝グロイター（2013 年）の段階ごとの記述のうち、先の時間に関わるものと、不安・おそれを、面の名を添えて並べたものです。達成者の行だけ、オファロン（2020 年）の記述も入れています。推測の列は、同じ行の根拠を構想に当てた Claude の推測です。クック＝グロイターは、不安やおそれを、段階によって「主な不安」「抑うつ」「おそれ」と違う見出しで書いています。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
 
 </details>
 
@@ -203,6 +270,39 @@
 
 </details>
 
+<details class="msw-word" data-yomi="ぷろじぇくとでざいん" data-updated="2026-12-23" data-page="1" data-page-title="プロジェクトデザインとは" data-rows="8" data-basis="15"><summary><span class="msw-head">「プロジェクトデザイン」の受け取られ方<span class="msw-meta">プロジェクトデザインとは・8 段階・最終更新 2026-12-23</span></span></summary>
+
+<div id="msw-word-susumekata" data-peek-title="「プロジェクトデザイン」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="what-is-project-design.html">プロジェクトデザインとは</a>」｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 進め方の見え方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-self-protective-fear" data-peek-remote data-peek-mark="sf-sp-main">13 滅ぼされる・隷属させられる</a>・<a href="stage-descriptions.html#sf-self-protective-fear" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a></li></ul> | <ul class="cell-list"><li>駆け引き</li><li>見直しは、つけこまれる隙</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-conformist-fear" data-peek-remote data-peek-mark="sf-conf-main">21 属せない・追い出される</a></li></ul> | 「ここでのやり方」から外れること。 |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-expert-fear" data-peek-remote data-peek-mark="sf-ex-main">18 自分の特別さを失う</a>・<a href="stage-descriptions.html#sf-expert-fear" data-peek-remote data-peek-mark="sf-ex-main-3">20 確かさを失う</a></li></ul> | <ul class="cell-list"><li>手順を磨く技術</li><li>別案は、自分のやり方を崩すもの</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-achiever-fear" data-peek-remote data-peek-mark="sf-ach-fear-2">25 前進と統制を失う</a></li></ul> | 目標に効率よく届き、進行を管理するための戦略。 |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-pluralist-fear" data-peek-remote data-peek-mark="sf-pl-dep-a">22 達成者の競争へ吸い戻される</a>・<a href="stage-descriptions.html#sf-pluralist-fear" data-peek-remote data-peek-mark="sf-pl-text">26 誰も先に立って決めなくなる</a></li></ul> | 進め方を問い直すことには共感できるが、決めることが押しつけに見える。 |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-strategist-fear" data-peek-remote data-peek-mark="sf-st-main">28 可能性を果たせない</a>・<a href="stage-descriptions.html#sf-strategist-fear" data-peek-remote data-peek-mark="sf-st-main-3">30 普遍的な原理に沿って生きられない</a>・<a href="stage-descriptions.html#sf-strategist-fear" data-peek-remote data-peek-mark="sf-st-main-4">31 勇気を失う</a></li></ul> | <ul class="cell-list"><li>場に応じて見直し続ける構え</li><li>ただし、他の人を自分の枠に入れることも</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#sf-construct-aware-time" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-construct-aware-fear" data-peek-remote data-peek-mark="sf-ca-main">21 理解してくれる人はいない</a>・<a href="stage-descriptions.html#sf-construct-aware-fear" data-peek-remote data-peek-mark="sf-ca-main-2">22 そのおそれ自体が傲慢か</a></li></ul> | <ul class="cell-list"><li>人がつくる物語</li><li>種をまくように案を置くことも、決めることから距離を置くことも</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-unitive-other" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a></li></ul> | <ul class="cell-list"><li>起きていることを見守りながら見直す</li><li>急ぐ人には、何もしていないように見える</li></ul> |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「<a href="developmental-stages.html#同じ言葉が段階で違って受け取られる" data-peek-remote>発達段階とは</a>」の章「同じ言葉が、段階で違って受け取られる」）。この表は、その仮説を、進め方を選び直すことに当てたものです。
+
+根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた不安・おそれです。原典は、段階によって「主な不安」「抑うつ」「おそれ」と違う見出しで書いていますが、このページでは、不安・おそれを分けずに、一つの列で扱います。構成への気づきの行には、目的や時間まで人が作ったものだと気づく、という記述も入れています。ユニティブは、原典が主な不安を挙げていないので、ほかの面の記述を入れています（このページのほかの表も同じです）。推測の列は、同じ行の根拠からこのページが推測したものです。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
+
+</details>
+
+</div>
+
+</details>
+
 <details class="msw-word" data-yomi="しさくやるーる" data-updated="2026-12-22" data-page="10" data-page-title="心理的安全性とは" data-rows="7" data-basis="27"><summary><span class="msw-head">「心理的安全性を高めよう」が、施策やルールになりやすい形<span class="msw-meta">心理的安全性とは・7 段階・最終更新 2026-12-22</span></span></summary>
 
 <div id="msw-word-psychological-safety-policy" data-peek-title="「心理的安全性を高めよう」が、施策やルールになりやすい形">
@@ -337,41 +437,6 @@
 
 </details>
 
-<details class="msw-word" data-yomi="かんじょう" data-updated="2026-12-19" data-page="11" data-page-title="感情とは" data-rows="8" data-basis="17"><summary><span class="msw-head">「感情」の受け取られ方<span class="msw-meta">感情とは・8 段階・最終更新 2026-12-19</span></span></summary>
-
-<div id="msw-word-emotion" data-peek-title="「感情」の受け取られ方">
-
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="emotion.html">感情とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
-
-<div class="tablefit ks-stack">
-
-| 段階 | 根拠にした原典の記述（番号と見出し） | 「感情」の受け取られ方（推測） |
-|---|---|---|
-| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#sf-self-protective-emotion" data-peek-remote data-peek-mark="sf-sp-emo-1">6 気持ちを外へ投影する</a>・<a href="stage-descriptions.html#sf-self-protective-emotion" data-peek-remote data-peek-mark="sf-sp-emo-2">7 ごく単純な気持ちだけを分ける</a></li></ul> | <ul class="cell-list"><li>「感情」は、自分の中で見つめるものというより、相手や状況のせいで起きるもの、外にあるものとして受け取られるのかもしれない</li><li>自分の感情を言い表すことは弱みを見せることに近く、感情の話は避けたいものに見えるのかもしれない</li><li>感情の語は、気分が悪い・腹が立つ、のような大まかな名でしか掴まれないのかもしれない</li></ul> |
-| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#sf-conformist-emotion" data-peek-remote data-peek-mark="sf-conf-emo-1">10 否定的な気持ちを打ち消す</a>・<a href="stage-descriptions.html#sf-conformist-emotion" data-peek-remote data-peek-mark="sf-conf-emo-2">11 「受け入れられる」気持ちを言う</a></li></ul> | <ul class="cell-list"><li>「感情」は、その場にふさわしい気持ち、表してよい気持ちの名として受け取られるのかもしれない</li><li>良い感情と悪い感情があり、悪い感情は出さないもの、前向きな気持ちで覆うものとして受け取られるのかもしれない</li><li>怒りのような気持ちは、自分の感情として気づかれず、相手の側の気持ちとして受け取られることもあるのかもしれない</li></ul> |
-| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#sf-expert-emotion" data-peek-remote data-peek-mark="sf-exp-emo-2">10 抑えた気持ちに気づく課題</a>・<a href="stage-descriptions.html#sf-expert-emotion" data-peek-remote data-peek-mark="sf-exp-emo-3">11 極端に理屈に寄る</a>・<a href="stage-descriptions.html#sf-expert-emotion" data-peek-remote data-peek-mark="sf-exp-emo-1">12 「〜すべき」と恥や罪悪感</a></li></ul> | <ul class="cell-list"><li>「感情」は、理屈と並べると扱いにくいもの、理屈で片づけるものとして受け取られるのかもしれない</li><li>決まりに背いたときの恥や罪悪感も、気持ちとしてより、正しいか間違っているかの話に置き換えられやすいのかもしれない</li></ul> |
-| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#sf-achiever-emotion" data-peek-remote data-peek-mark="sf-ach-emo-1">9 合わない気持ちを探る</a>・<a href="stage-descriptions.html#sf-achiever-emotion" data-peek-remote data-peek-mark="sf-ach-emo-2">11 細かく分けた気持ち</a></li></ul> | <ul class="cell-list"><li>「感情」は、自分を知り、自分や人の動機を理解するための手がかりとして受け取られるのかもしれない</li><li>見かけの下にある気持ちを探り、細かく名づけて扱える対象になり、合わない気持ちも、すぐ打ち消すより、探ってみるものになるのかもしれない</li></ul> |
-| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#sf-pluralist-emotion" data-peek-remote data-peek-mark="sf-plu-emo-1">10 今ここの体験・感覚を頼る</a>・<a href="stage-descriptions.html#sf-pluralist-emotion" data-peek-remote data-peek-mark="sf-plu-emo-2">11 気持ちと考えと体の感覚</a></li></ul> | <ul class="cell-list"><li>「感情」は、考えより確かな、今ここの体験として受け取られるのかもしれない</li><li>体の感覚や考えと分けられず、体じゅうに広がるものとして受け取られ、「感じること」そのものに値打ちがあるように見えるのかもしれない</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#sf-strategist-emotion" data-peek-remote data-peek-mark="sf-str-emo-1">14 両価的な気持ちは自然</a>・<a href="stage-descriptions.html#sf-strategist-emotion" data-peek-remote data-peek-mark="sf-str-emo-2">15 強い気持ちは手がかり</a></li></ul> | <ul class="cell-list"><li>「感情」は、両価的なものも含めて自然なもの、自分と人の中で起きていることを知らせる信号として受け取られるのかもしれない</li><li>強い感情も追い払うものでなく、見るべきものの手がかりとして扱われ、似た感情の細かな違いが意味を持つのかもしれない</li></ul> |
-| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#sf-construct-aware-emotion" data-peek-remote data-peek-mark="sf-ca-emo-1">10 考えや気持ちの移ろい</a>・<a href="stage-descriptions.html#sf-construct-aware-emotion" data-peek-remote data-peek-mark="sf-ca-emo-2">12 感情の確かさを問い直す</a></li></ul> | <ul class="cell-list"><li>「感情」は、感じたそばから、その確かさを問い直すものとして受け取られるのかもしれない</li><li>移ろいやすく、同じ型をくり返す心の働きの一つとして、少し離れた所から見られるものになるのかもしれない</li></ul> |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-unitive-other" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a></li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#sf-unitive-emotion" data-peek-remote data-peek-mark="sf-uni-emo-2">8 境の無い所に境を作る</a></li></ul> | <ul class="cell-list"><li>「感情」という語も、ほかの言葉と同じく、境の無い所に人が引いた区切りとして受け取られるのかもしれない</li><li>属する感じと別である感じのような、ぶつかり合いそうな気持ちも、一緒に在るものとして受け取られるのかもしれない</li></ul> |
-
-</div>
-
-<details class="msw-notes"><summary>この表について</summary>
-
-同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「[発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)」の章「同じ言葉が、段階で違って受け取られる」）。クック＝グロイターも、ほとんどどんな概念との関わり方も発達の道のりに沿って違って見え、ある概念が何を意味するかは、それを使う人とその概念との関わり方による、と書いています（2013 年、pp.10–11）。この表は、その仮説を「感情」の語に当てたものです。
-
-根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、自分の感情の扱い（どこまで気づき、言い表し、対象として見られるか）に触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠を「感情」の語に当てた Claude の推測です。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
-
-クック＝グロイターが段階ごとに書いているのは、感情の扱われ方の違いです。「感情」という語について、段階ごとにどう受け取られるかを書いたわけではありません。
-
-</details>
-
-</div>
-
-</details>
-
 <details class="msw-word" data-yomi="けいかく" data-updated="2026-12-19" data-page="5" data-page-title="計画とは" data-rows="8" data-basis="13"><summary><span class="msw-head">「計画」の受け取られ方<span class="msw-meta">計画とは・8 段階・最終更新 2026-12-19</span></span></summary>
 
 <div id="msw-word-susumekata-plan" data-peek-title="「計画」の受け取られ方">
@@ -396,38 +461,6 @@
 <details class="msw-notes"><summary>この表について</summary>
 
 根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた記述（不安・おそれ・先の時間・規則や正しさ・統制と不確かさ・自分と他人・防衛）のうち、同じ行の推測の元にしたものです。括弧の中の面の分け方は、このサイトが付けました。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。推測の列は、同じ行の根拠からこのページが推測したものです。一つの段階の中にも、いくつもの受け取り方がありえます。ユニティブは、原典が主な不安を挙げていないので、ほかの面の記述を入れています。ユニティブについては、著者自身が、資料が少なく、いくつかの高い水準を一つの段階にまとめている可能性が高い、と断っています（p.86）。
-
-</details>
-
-</div>
-
-</details>
-
-<details class="msw-word" data-yomi="こうそう" data-updated="2026-12-19" data-page="0" data-page-title="構想とは" data-rows="7" data-basis="25"><summary><span class="msw-head">「構想」の受け取られ方<span class="msw-meta">構想とは・7 段階・最終更新 2026-12-19</span></span></summary>
-
-<div id="msw-word-kousou" data-peek-title="「構想」の受け取られ方">
-
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="kousou.html">構想とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
-
-<div class="tablefit ks-stack">
-
-| 段階 | 根拠にした原典の記述（番号と見出し） | 構想の受け取られ方（推測） |
-|---|---|---|
-| 自己保護（日和見の型） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#sf-self-protective-time" data-peek-remote data-peek-mark="sf-tm-sp-2">10 いましていることで自分を捉える</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-self-protective-fear" data-peek-remote data-peek-mark="sf-sp-main">13 滅ぼされる・隷属させられる</a></li></ul> | 先の枠を組むものとしてより、目の前で相手に呑まれないための手立てとして掴まれるのかもしれない |
-| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#sf-conformist-time" data-peek-remote data-peek-mark="sf-tm-conf">12 日々のことをこなす</a>・<a href="stage-descriptions.html#sf-conformist-time" data-peek-remote data-peek-mark="sf-tm-conf-2">13 具体的で目に見えるもの</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-conformist-fear" data-peek-remote data-peek-mark="sf-conf-main">21 属せない・追い出される</a>・<a href="stage-descriptions.html#sf-conformist-fear" data-peek-remote data-peek-mark="sf-conf-main-2">22 大事な人に認められない</a></li></ul> | <ul class="cell-list"><li>構想は、自分が属する集団で示された筋書きとして、そのまま受け取られるのかもしれない</li><li>それに沿わないことは、仲間から外れることに感じられるのかもしれない</li></ul> |
-| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#sf-expert-time" data-peek-remote data-peek-mark="sf-tm-ex">13 直線の時間で捉え始める</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-expert-fear" data-peek-remote data-peek-mark="sf-ex-main">18 自分の特別さを失う</a>・<a href="stage-descriptions.html#sf-expert-fear" data-peek-remote data-peek-mark="sf-ex-main-2">19 群れへ引き戻される</a>・<a href="stage-descriptions.html#sf-expert-fear" data-peek-remote data-peek-mark="sf-ex-main-3">20 確かさを失う</a></li></ul> | <ul class="cell-list"><li>構想は、自分の腕と正しさで描く筋として掴まれるのかもしれない</li><li>ほかの人の構想と並べられると、その確かさをおびやかすものに見えるのかもしれない</li></ul> |
-| 達成者（オファロンの STAGES の段階の番号で 3.5 のあたり） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#sf-achiever-time" data-peek-remote data-peek-mark="sf-tm-ach-3">12 思い描いた目標と着いた現実</a>・<a href="stage-descriptions.html#sf-achiever-time" data-peek-remote data-peek-mark="sf-tm-ach">13 5〜10 年の幅で思い描く</a>・<a href="stage-descriptions.html#sf-achiever-time" data-peek-remote data-peek-mark="sf-tm-ach-2">14 計画的に進め、見直す</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-achiever-fear" data-peek-remote data-peek-mark="sf-ach-dep">23 理想を果たせなかった罪悪感</a>・<a href="stage-descriptions.html#sf-achiever-fear" data-peek-remote data-peek-mark="sf-ach-fear">24 依存と服従へ引き戻される</a></li></ul> | <ul class="cell-list"><li>辞書の意味の構想（内容と実現の方法の骨組み）が、いちばん自然に使える語になるのかもしれない</li><li>自分の手で進めている、という統制の感じを守る像として掴まれ、像を現実と取り違えているあいだは、そのおそれに触れずに済むのかもしれない</li></ul> |
-| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#sf-pluralist-time" data-peek-remote data-peek-mark="sf-tm-pl">14 未来は本当には知りえない</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-pluralist-fear" data-peek-remote data-peek-mark="sf-pl-dep-a">22 達成者の競争へ吸い戻される</a>・<a href="stage-descriptions.html#sf-pluralist-fear" data-peek-remote data-peek-mark="sf-pl-text">26 誰も先に立って決めなくなる</a></li></ul> | <ul class="cell-list"><li>像は、知りえない先についての仮のものになる</li><li>構想を立てることそのものが、競争へ戻る動きとして避けられることもあるのかもしれない</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#sf-strategist-time" data-peek-remote data-peek-mark="sf-tm-st">19 大きな目的に動かされる</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-strategist-fear" data-peek-remote data-peek-mark="sf-st-main">28 可能性を果たせない</a>・<a href="stage-descriptions.html#sf-strategist-fear" data-peek-remote data-peek-mark="sf-st-main-3">30 普遍的な原理に沿って生きられない</a>・<a href="stage-descriptions.html#sf-strategist-fear" data-peek-remote data-peek-mark="sf-st-main-4">31 勇気を失う</a></li></ul> | <ul class="cell-list"><li>未来は知りえないと見たうえで、像をもう一度持つ形と読める</li><li>大きな構想は、原理に沿って生きていることを確かめる像として掴まれるのかもしれない</li></ul> |
-| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#sf-construct-aware-time" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-construct-aware-fear" data-peek-remote data-peek-mark="sf-ca-main">21 理解してくれる人はいない</a>・<a href="stage-descriptions.html#sf-construct-aware-fear" data-peek-remote data-peek-mark="sf-ca-main-2">22 そのおそれ自体が傲慢か</a></li></ul> | <ul class="cell-list"><li>構想を、人が作った物語として見る</li><li>そう見ていることが、人と通じ合えないおそれに結びつくのかもしれない</li></ul> |
-
-</div>
-
-<details class="msw-notes"><summary>この表について</summary>
-
-同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「[発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)」の章「同じ言葉が、段階で違って受け取られる」）。クック＝グロイターも、ほとんどどんな概念との関わり方も、発達の道のりに沿って違って見える、と書き、その例に時間を挙げています（2013 年、p.10）。この表は、その仮説を構想という語に当て、成人の発達の研究から推測したものです。研究者が「構想」という語について書いたものではありません。
-
-根拠の列は、クック＝グロイター（2013 年）の段階ごとの記述のうち、先の時間に関わるものと、不安・おそれを、面の名を添えて並べたものです。達成者の行だけ、オファロン（2020 年）の記述も入れています。推測の列は、同じ行の根拠を構想に当てた Claude の推測です。クック＝グロイターは、不安やおそれを、段階によって「主な不安」「抑うつ」「おそれ」と違う見出しで書いています。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
 
 </details>
 
@@ -620,39 +653,6 @@
 <details class="msw-notes"><summary>この表について</summary>
 
 根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた記述（不安・おそれ・先の時間・規則や正しさ・統制と不確かさ・自分と他人・防衛）のうち、同じ行の推測の元にしたものです。括弧の中の面の分け方は、このサイトが付けました。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。推測の列は、同じ行の根拠からこのページが推測したものです。一つの段階の中にも、いくつもの受け取り方がありえます。ユニティブは、原典が主な不安を挙げていないので、ほかの面の記述を入れています。
-
-</details>
-
-</div>
-
-</details>
-
-<details class="msw-word" data-yomi="ぷろじぇくとでざいん" data-updated="2026-12-19" data-page="1" data-page-title="プロジェクトデザインとは" data-rows="8" data-basis="15"><summary><span class="msw-head">「プロジェクトデザイン」の受け取られ方<span class="msw-meta">プロジェクトデザインとは・8 段階・最終更新 2026-12-19</span></span></summary>
-
-<div id="msw-word-susumekata" data-peek-title="「プロジェクトデザイン」の受け取られ方">
-
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="what-is-project-design.html">プロジェクトデザインとは</a>」｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
-
-<div class="tablefit ks-stack">
-
-| 段階 | 根拠にした原典の記述（番号と見出し） | 進め方の見え方（推測） |
-|---|---|---|
-| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-self-protective-fear" data-peek-remote data-peek-mark="sf-sp-main">13 滅ぼされる・隷属させられる</a>・<a href="stage-descriptions.html#sf-self-protective-fear" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a></li></ul> | <ul class="cell-list"><li>駆け引き</li><li>見直しは、つけこまれる隙</li></ul> |
-| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-conformist-fear" data-peek-remote data-peek-mark="sf-conf-main">21 属せない・追い出される</a></li></ul> | 「ここでのやり方」から外れること。 |
-| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-expert-fear" data-peek-remote data-peek-mark="sf-ex-main">18 自分の特別さを失う</a>・<a href="stage-descriptions.html#sf-expert-fear" data-peek-remote data-peek-mark="sf-ex-main-3">20 確かさを失う</a></li></ul> | <ul class="cell-list"><li>手順を磨く技術</li><li>別案は、自分のやり方を崩すもの</li></ul> |
-| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-achiever-fear" data-peek-remote data-peek-mark="sf-ach-fear-2">25 前進と統制を失う</a></li></ul> | 目標に効率よく届き、進行を管理するための戦略。 |
-| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-pluralist-fear" data-peek-remote data-peek-mark="sf-pl-dep-a">22 達成者の競争へ吸い戻される</a>・<a href="stage-descriptions.html#sf-pluralist-fear" data-peek-remote data-peek-mark="sf-pl-text">26 誰も先に立って決めなくなる</a></li></ul> | 進め方を問い直すことには共感できるが、決めることが押しつけに見える。 |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-strategist-fear" data-peek-remote data-peek-mark="sf-st-main">28 可能性を果たせない</a>・<a href="stage-descriptions.html#sf-strategist-fear" data-peek-remote data-peek-mark="sf-st-main-3">30 普遍的な原理に沿って生きられない</a>・<a href="stage-descriptions.html#sf-strategist-fear" data-peek-remote data-peek-mark="sf-st-main-4">31 勇気を失う</a></li></ul> | <ul class="cell-list"><li>場に応じて見直し続ける構え</li><li>ただし、他の人を自分の枠に入れることも</li></ul> |
-| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#sf-construct-aware-time" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-construct-aware-fear" data-peek-remote data-peek-mark="sf-ca-main">21 理解してくれる人はいない</a>・<a href="stage-descriptions.html#sf-construct-aware-fear" data-peek-remote data-peek-mark="sf-ca-main-2">22 そのおそれ自体が傲慢か</a></li></ul> | <ul class="cell-list"><li>人がつくる物語</li><li>種をまくように案を置くことも、決めることから距離を置くことも</li></ul> |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-unitive-other" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a></li></ul> | <ul class="cell-list"><li>起きていることを見守りながら見直す</li><li>急ぐ人には、何もしていないように見える</li></ul> |
-
-</div>
-
-<details class="msw-notes"><summary>この表について</summary>
-
-同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「[発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)」の章「同じ言葉が、段階で違って受け取られる」）。この表は、その仮説を、進め方を選び直すことに当てたものです。
-
-根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた不安・おそれです。原典は、段階によって「主な不安」「抑うつ」「おそれ」と違う見出しで書いていますが、このページでは、不安・おそれを分けずに、一つの列で扱います。構成への気づきの行には、目的や時間まで人が作ったものだと気づく、という記述も入れています。ユニティブは、原典が主な不安を挙げていないので、ほかの面の記述を入れています（このページのほかの表も同じです）。推測の列は、同じ行の根拠からこのページが推測したものです。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
 
 </details>
 
