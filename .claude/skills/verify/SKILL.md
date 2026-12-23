@@ -5,7 +5,7 @@ description: 直したページを、その worktree の確かめ用サーバー
 
 # 画面で確かめる
 
-作業は worktree ごとに進め、その worktree の確かめ用サーバーで確かめる。確かめが済んだ一件だけを、pjdhiro の許可を得てから develop へ一度で取り込む（`docs/rules/git.md`・2026-12-19。許可は 2026-12-20）。worktree で作業している間は、途中の報告にも、この worktree の URL を毎回対話に出す。3001（本体の develop を launchd が常駐させたもの）は、取り込み済みの全体を見る所で、worktree の直しは取り込むまで出ない。
+作業は worktree ごとに進め、その worktree の確かめ用サーバーで確かめる。確かめが済んだ一件は、枝に commit して次へ続ける。develop へは、セッションを区切るときに、pjdhiro の許可を得てから一度で取り込む（`docs/rules/git.md`・2026-12-23）。worktree で作業している間は、途中の報告にも、この worktree の URL を毎回対話に出す。3001（本体の develop を launchd が常駐させたもの）は、取り込み済みの全体を見る所で、worktree の直しは取り込むまで出ない。
 
 ## 手順
 
