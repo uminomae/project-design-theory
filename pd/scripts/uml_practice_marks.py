@@ -27,6 +27,7 @@
 - 向ける先がいくつもある操作（試し 13・2026-12-23）：<!--UML:on 先 / 先 / 先--> と「 / 」で区切る。右の箱を縦に並べ、一つずつへ線を引く。
 - 五つ目の欄「本文のリンク」（試し 13 の続き・2026-12-23）：章を操作として読む形で、章の案内だけでなく、本文の中のリンクも関連として読む。
   操作でない章のリンクは、クラスの名の行から結ぶ（操作がすでに結んでいるページは除く）。
+  表の形のページにも書ける（表の章では、表の外のリンクも関連に足す・試し 17）。
   章の案内だけを読むページは「案内だけ」と書く。どちらかを必ず書く（黙って落とさないため・試し 14）。
 - 小見出しの操作（試し 11・2026-12-23）：章を操作として読む形で、on を小見出し（###）の中に置くと、その小見出しが操作になる。
   章の見出しが操作の名でなく、中の小見出しが一つずつ操作を書いている章に使う。同じ章で、章と小見出しの両方には置けない。
@@ -145,6 +146,8 @@ def parse(md):
             for kind, i in where.items():
                 if i < len(r):
                     links[kind] |= set(LINK.findall(r[i]))
+        if wide:  # 表の形でも、章の本文のリンクを関連として読む（試し 17）。頼るやり方のページは重ねない
+            links["assoc"] |= (set(LINK.findall(sec)) | set(HREF.findall(sec))) - links["use"]
         # 章の番号（「1　」）は操作の名に入れない（2026-12-20）
         ops.append((re.sub(r"^\d+[　 ]+", "", head.split(" — ")[0].strip()), len(rows), links))
         if o:
@@ -159,8 +162,8 @@ def parse(md):
     by_head = by_head and bool(on)
     if free and not by_head:
         raise ValueError("「順なし」は、章を操作として読む形だけに書く")
-    if wide and not by_head:
-        raise ValueError("「本文のリンク」は、章を操作として読む形だけに書く")
+    if wide and not (by_head or UML_OPS.search(md)):
+        raise ValueError("「本文のリンク」は、章を操作として読む形か、表の形だけに書く")
     if by_head and not told:  # 図に出さないリンクを、黙って落とさない（試し 14）
         raise ValueError("章を操作として読む形は、五つ目の欄に、関連をどこから読むかを書く（「本文のリンク」か「案内だけ」）")
     if wide:  # 本文のリンクは語に付くので（「計画」など）、箱にはページの題を書く
@@ -169,7 +172,7 @@ def parse(md):
             tt = page.exists() and re.search(r"<title>([^<|]+)", page.read_text(encoding="utf-8"))
             if tt:
                 titles[p] = tt.group(1).split(" — ")[0].strip()
-    whole -= {p for _, _, ln in ops for p in ln["assoc"]}
+    whole -= {p for _, _, ln in ops for p in ln["assoc"] | ln["use"]}
     if len(actors(who)) > 2:
         raise ValueError(f"行う人が {len(actors(who))} 人（二人まで）")
     if len(actors(who)) > 1 and any(b for _, b in on.values()):

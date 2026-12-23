@@ -247,7 +247,7 @@ def main():
         if "| 本文のリンク-->" in md:
             linked = set(uml_system_map.LINK.findall(md))
             skip = {w.strip() for x in re.findall(r"<!--UML:nolink ([^|]+)\|", md) for w in x.split("・")}
-            text = re.sub(r"<details><summary>出典.*?</details>|<!--.*?-->|<a\b[^>]*>.*?</a>|\[[^\]]*\]\([^)]*\)", "", md, flags=re.S)
+            text = re.sub(r"<details><summary>出典.*?</details>|<!--.*?-->|<a\b[^>]*>.*?</a>|\[[^\]]*\]\([^)]*\)", "", re.sub(r"\A---\n.*?\n---\n", "", md, flags=re.S), flags=re.S)
             text = re.sub(r"<[^>]+>", "", text)
             gone = sorted(w for w, ss in concepts.items() if w in text and w not in skip and not ss & linked and page not in ss)
             if gone:
