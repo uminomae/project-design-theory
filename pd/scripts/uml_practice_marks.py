@@ -159,6 +159,12 @@ def parse(md):
         raise ValueError("「順なし」は、章を操作として読む形だけに書く")
     if wide and not by_head:
         raise ValueError("「本文のリンク」は、章を操作として読む形だけに書く")
+    if wide:  # 本文のリンクは語に付くので（「計画」など）、箱にはページの題を書く
+        for p in whole | {p for _, _, ln in ops for p in ln["assoc"]}:
+            page = ROOT / "pd" / "reader" / f"{p}.html"
+            tt = page.exists() and re.search(r"<title>([^<|]+)", page.read_text(encoding="utf-8"))
+            if tt:
+                titles[p] = tt.group(1).split(" — ")[0].strip()
     whole -= {p for _, _, ln in ops for p in ln["assoc"]}
     if len(actors(who)) > 2:
         raise ValueError(f"行う人が {len(actors(who))} 人（二人まで）")
