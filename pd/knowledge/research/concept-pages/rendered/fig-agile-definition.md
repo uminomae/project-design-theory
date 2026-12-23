@@ -4,7 +4,7 @@
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「アジャイル」
 - 性質（属性）：「何の名か」「価値の置き方」「根」
-- つながり（関連）：「竹内と野中の 1986 年の論文」「プロジェクトの進め方をデザインする」「プロジェクト手法の適用条件」「計画」「プロジェクトマネジメント」
+- つながり（関連）：「竹内と野中の 1986 年の論文」「進め方のデザイン」「プロジェクト手法の適用条件」「計画」「プロジェクトマネジメント」
 - 区別するもの：「一つの手法」
 - 制約：「言い方が一つにまとまっていると読まない」「計画を捨てる進め方と読まない」「竹内と野中の論文がソフトウェアの手法を書いたと読まない」「どの案件にも合うと読まない」
 - 下位の組（言い方）：「辞典の一般の語」「百科事典の手法の総称」「宣言の価値」「反復と増分の開発の一つ」「協働の文化」「このサイトの一旦の定義」
@@ -17,7 +17,7 @@
 <p class="fig-title"><b>アジャイルのクラス図</b> <a class="info-i" href="#fig-agile-definition-props" aria-label="アジャイルのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-agile-definition" data-zoom data-zoom-title="アジャイルのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 812" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「アジャイル」の Class（何の名か・価値の置き方・根）があります。言い方の下位の組（辞典の一般の語・百科事典の手法の総称・宣言の価値・反復と増分の開発の一つ・協働の文化・このサイトの一旦の定義）、一つの手法との区別の線、竹内と野中の 1986 年の論文・プロジェクトの進め方をデザインする・プロジェクト手法の適用条件・計画・プロジェクトマネジメントとのつながりの線、読み違えを止める制約の注があります。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 812" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「アジャイル」の Class（何の名か・価値の置き方・根）があります。言い方の下位の組（辞典の一般の語・百科事典の手法の総称・宣言の価値・反復と増分の開発の一つ・協働の文化・このサイトの一旦の定義）、一つの手法との区別の線、竹内と野中の 1986 年の論文・進め方のデザイン・プロジェクト手法の適用条件・計画・プロジェクトマネジメントとのつながりの線、読み違えを止める制約の注があります。">
 <rect width="1440" height="812" fill="#ffffff"/>
 <rect x="546.4" y="110" width="587.2" height="246" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">アジャイル</text>
@@ -43,10 +43,9 @@
 <text x="125.0" y="69.0" font-size="14" text-anchor="middle" fill="#0f172a">竹内と野中の 1986 年の論文</text>
 <text x="238" y="55.0" font-size="14" text-anchor="start" fill="#334155">スクラムの名と組み方の着想のもと</text>
 <polyline points="230,62.0 476,62.0 546.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="method-design.html" aria-label="プロジェクトの進め方をデザインするのページへ"><title>プロジェクトの進め方をデザインするのページへ</title>
+<a class="uml-link" href="method-design.html" aria-label="進め方のデザインのページへ"><title>進め方のデザインのページへ</title>
 <rect x="20" y="100" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="119.0" font-size="14" text-anchor="middle" fill="#0f172a">プロジェクトの進め方を</text>
-<text class="uml-link__name" x="125.0" y="136.0" font-size="14" text-anchor="middle" fill="#0f172a">デザインする</text>
+<text class="uml-link__name" x="125.0" y="129.0" font-size="18" text-anchor="middle" fill="#0f172a">進め方のデザイン</text>
 <path transform="translate(210 104) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="115.0" font-size="15" text-anchor="start" fill="#334155">くり返して少しずつ作る側に置く</text>

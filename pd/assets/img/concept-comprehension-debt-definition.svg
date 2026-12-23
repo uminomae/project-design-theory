@@ -32,7 +32,7 @@
 <text class="uml-link__name" x="125.0" y="69.0" font-size="18" text-anchor="middle" fill="#0f172a">理解負債</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="55.0" font-size="12" text-anchor="start" fill="#334155">語と、新しい差なのかを見る概念ページ</text>
+<text x="238" y="55.0" font-size="15" text-anchor="start" fill="#334155">新しい差なのか</text>
 <polyline points="230,62.0 476,62.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="debt.html" aria-label="負債のページへ"><title>負債のページへ</title>
 <rect x="20" y="100" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>

@@ -15,7 +15,7 @@ date: 2026-12-13
 </div>
 <!--UML:class Love駆動開発を見る五つの視点-->
 <!--UML:attr 視点 | 教育・計算機科学・哲学・禅・数学-->
-<!--UML:assoc Love駆動開発 | 元の読み物。第八部の章を分けたページ-->
+<!--UML:assoc Love駆動開発 | 五つの視点から見る相手-->
 
 <!--FIGURE:ldd-viewpoints-definition-->
 

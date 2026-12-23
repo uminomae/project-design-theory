@@ -25,10 +25,9 @@
 <text x="125.0" y="69.0" font-size="14" text-anchor="middle" fill="#0f172a">竹内と野中の 1986 年の論文</text>
 <text x="238" y="55.0" font-size="14" text-anchor="start" fill="#334155">スクラムの名と組み方の着想のもと</text>
 <polyline points="230,62.0 476,62.0 546.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="method-design.html" aria-label="プロジェクトの進め方をデザインするのページへ"><title>プロジェクトの進め方をデザインするのページへ</title>
+<a class="uml-link" href="method-design.html" aria-label="進め方のデザインのページへ"><title>進め方のデザインのページへ</title>
 <rect x="20" y="100" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="119.0" font-size="14" text-anchor="middle" fill="#0f172a">プロジェクトの進め方を</text>
-<text class="uml-link__name" x="125.0" y="136.0" font-size="14" text-anchor="middle" fill="#0f172a">デザインする</text>
+<text class="uml-link__name" x="125.0" y="129.0" font-size="18" text-anchor="middle" fill="#0f172a">進め方のデザイン</text>
 <path transform="translate(210 104) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="115.0" font-size="15" text-anchor="start" fill="#334155">くり返して少しずつ作る側に置く</text>

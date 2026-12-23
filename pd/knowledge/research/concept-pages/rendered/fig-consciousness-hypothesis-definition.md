@@ -15,7 +15,7 @@
 <p class="fig-title"><b>心と身体の間の仮説のクラス図</b> <a class="info-i" href="#fig-consciousness-hypothesis-definition-props" aria-label="心と身体の間の仮説のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-consciousness-hypothesis-definition" data-zoom data-zoom-title="心と身体の間の仮説のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 544" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「心と身体の間の仮説」のクラスがあります。性質は、「上るもの」（門や閾値を通った信号）、「形」（出力が次の観測に戻る輪）、「私」（いくつもの候補から、一つが表に出る）です。つながりの線が、「意識」（語の定義を置くページ）、「情動伝染」（図 3・図 8 が、起き方の仮説を描く）、「生存と信頼の信号」（何で世界を切り取るかの見立て）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「量子の比喩を、脳内で量子効果が起きているという断定と読まない」「図をまたいで似た形を、同じものと読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 544" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「心と身体の間の仮説」のクラスがあります。性質は、「上るもの」（門や閾値を通った信号）、「形」（出力が次の観測に戻る輪）、「私」（いくつもの候補から、一つが表に出る）です。つながりの線が、「意識」（信号が意識に上るまでと、上ったあと）、「情動伝染」（図 3・図 8 が、起き方の仮説を描く）、「生存と信頼の信号」（何で世界を切り取るかの見立て）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「量子の比喩を、脳内で量子効果が起きているという断定と読まない」「図をまたいで似た形を、同じものと読まない」。">
 <rect width="1440" height="544" fill="#ffffff"/>
 <rect x="631.9" y="110" width="416.2" height="246" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">心と身体の間の仮説</text>
@@ -42,7 +42,7 @@
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">意識</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">語の定義を置くページ</text>
+<text x="238" y="59.0" font-size="13" text-anchor="start" fill="#334155">信号が意識に上るまでと、上ったあと</text>
 <polyline points="230,66.0 476,66.0 631.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="emotional-contagion.html" aria-label="情動伝染のページへ"><title>情動伝染のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>

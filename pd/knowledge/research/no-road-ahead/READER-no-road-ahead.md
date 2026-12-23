@@ -16,7 +16,7 @@
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">時間とは</span><span class="reader-linkcard__sub">このサイトでいう時間とは、何を指すのでしょうか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/time.html</span></span>
 </a>
 </div>
-<!--UML:assoc 時間 | 時間の向きを見る読み物-->
+<!--UML:assoc 時間 | 未来へ進むのか、未来がやってくるのか-->
 
 始まりは、このサイトを作っている pjdhiro が、[起業家の漸化式と、ジュリア集合](julia-potential.html)の木の図を見ていたときの問いでした。
 

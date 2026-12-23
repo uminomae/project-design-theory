@@ -13,7 +13,7 @@ date: 2026-12-13
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β</span><span class="reader-linkcard__sub">何に駆られてプロジェクトを行うのか。なぜ、過去とは違うものになろうとするのか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
 </a>
 </div>
-<!--UML:assoc Love駆動開発 | 元の読み物。第二部の章を分けたページ-->
+<!--UML:assoc Love駆動開発 | 四つの探究を、物理の形と重ねる-->
 
 ## 物理と、構造はどこまで似ているか
 

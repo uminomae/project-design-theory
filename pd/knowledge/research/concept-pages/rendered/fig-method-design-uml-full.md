@@ -4,7 +4,7 @@
 - 始まり：「進め方のデザイン」
 - 読み物：208 枚（うち UML の印を持つもの 165 枚）。届くもの：207 枚（始まりのページを除く）
 - たどる回数ごとの枚数：1 回 17 枚・2 回 122 枚・3 回 67 枚・4 回 1 枚
-- ページどうしのつながり：1518 組。図に描く線は、いちばん近い道だけ
+- ページどうしのつながり：1520 組。図に描く線は、いちばん近い道だけ
 - どこからも辿れないページ：無し
 - 読み取りの出どころ：system の印と、読み物の正本の印・本文のリンク（pd/scripts/uml_system_map.py が組み立てのたびに描き直す）
 
@@ -16,7 +16,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="uml-system" viewBox="0 0 1952 3991" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="進め方のデザインから、サイト全体へのつながりを階層にたどった地図。UML の図ではない。左の端に進め方のデザインがあり、二つの操作・操作でない章が指すページ・このページを指すページの四つに分かれる。そこから右へ、リンクをたどる回数ごとに、サイトの読み物が木の形に並ぶ。箱の色はページの種類を表す。どこからも辿れないページは、いちばん下に名が並ぶ。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="20" y="40.0" font-size="28" font-weight="bold" fill="#0f172a">「進め方のデザイン」から、サイト全体へのつながりの地図</text>
-<text x="20" y="74.0" font-size="17" fill="#334155">このサイトの読み物 208 枚のうち、このページからリンクをたどって、ほかの 207 枚の全部に届く。つながりは全部で 1518 組あり、線はいちばん近い道だけを描いている。UML の図ではない。</text>
+<text x="20" y="74.0" font-size="17" fill="#334155">このサイトの読み物 208 枚のうち、このページからリンクをたどって、ほかの 207 枚の全部に届く。つながりは全部で 1520 組あり、線はいちばん近い道だけを描いている。UML の図ではない。</text>
 <rect x="20" y="96" width="18" height="14" rx="3" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
 <text x="44" y="108.0" font-size="14" fill="#334155">標準ライブラリ</text>
 <rect x="166.0" y="96" width="18" height="14" rx="3" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
@@ -587,7 +587,7 @@
 <rect x="1010" y="2082.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.1"/>
 <text x="1017" y="2095.7" font-size="13" fill="#0f172a">Falling とは</text>
 </a>
-<path d="M942,2091.0 C976,2091.0 976,2091.0 1010,2091.0" fill="none" stroke="#b45309" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,2091.0 C976,2091.0 976,2091.0 1010,2091.0" fill="none" stroke="#b45309" stroke-width="1.5"/>
 <a href="what-is-project-design.html">
 <rect x="680" y="2082.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.1"/>
 <text x="687" y="2095.7" font-size="13" fill="#0f172a">プロジェクトデザインとは</text>

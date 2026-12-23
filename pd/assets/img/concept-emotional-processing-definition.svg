@@ -103,7 +103,7 @@
 <text class="uml-link__name" x="125.0" y="609.0" font-size="18" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <path transform="translate(210 584) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="595.0" font-size="15" text-anchor="start" fill="#334155">中心の読み物</text>
+<text x="238" y="595.0" font-size="15" text-anchor="start" fill="#334155">感情処理の考えが流れ込む</text>
 <polyline points="230,602.0 476,602.0 593.9,567.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="psychological-safety.html" aria-label="心理的安全性のページへ"><title>心理的安全性のページへ</title>
 <rect x="20" y="640" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>

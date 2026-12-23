@@ -280,6 +280,12 @@ def main():
             both = parts[c["class"]][1] & {n for k in ("general", "assoc", "distinct") for n, _ in c[k]}
             if both:
                 errs.append(f"{rel}：部分（part）の相手を、一般化・関連・区別にも置いている（{'・'.join(sorted(both))}）")
+    # 関連の読みは、概念どうしの関わり。ページの案内を書かない（2026-12-24・§8.5）
+    for _, (rel, md, bad) in marked.items():
+        if not bad:
+            for n, v in uml_class_marks.parse(md)["assoc"]:
+                if v.endswith(("ページ", "読み物")) or "元の読み物" in v:
+                    errs.append(f"{rel}：関連（assoc）「{n}」の読み「{v}」が、ページの案内になっている（概念どうしがどう関わるかを書く）")
     # 部分の側から全体へ、関連などを重ねて置かない（部分の側の図の線は、全体の側の part の印から道具が引く）
     for _, (rel, md, bad) in marked.items():
         if not bad:
@@ -396,8 +402,9 @@ def scope_notes(classes, marked):
               if "<!--CP:five-stages-->" not in md or "<!--CP:stage-reception-->" not in md]
     if noface:
         out.append(f"§8.5：サイトの二つの «interface» を実現する部品の印が無い class のページ {len(noface)} 枚：{short(noface)}")
+    # «区別» の相手は、ページの無い外の語でもよい（2026-12-24・§8.5）ので数えない
     # 理由の分け方は、全ページの印を集めたモデル（pd/scripts/uml_model.py）と同じものを引く（2026-12-23）
-    for k, ja in (("part", "部分"), ("assoc", "関連"), ("distinct", "«区別»")):
+    for k, ja in (("part", "部分"), ("assoc", "関連")):
         off = [e for e in uml_model.collect()["edges"] if e["kind"] == k and e.get("why")]
         if off:
             why = "・".join(f"{w} {n}" for w in uml_model.WHY if (n := sum(e["why"] == w for e in off)))

@@ -67,8 +67,7 @@
 <text class="uml-link__name" x="125.0" y="129.0" font-size="18" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <path transform="translate(210 104) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="102.0" font-size="11" text-anchor="start" fill="#334155">プロジェクトを駆動するものを、pjdhiro</text>
-<text x="238" y="115.0" font-size="11" text-anchor="start" fill="#334155">が自分を観察して書いた中心の読み物</text>
+<text x="238" y="115.0" font-size="15" text-anchor="start" fill="#334155">プロジェクトを駆動するもの</text>
 <polyline points="230,122.0 476,122.0 546.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="via-vulnerability.html" aria-label="脆弱性から全体を知る手法のページへ"><title>脆弱性から全体を知る手法のページへ</title>
 <rect x="20" y="160" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>

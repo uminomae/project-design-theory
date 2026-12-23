@@ -14,7 +14,7 @@
 <p class="fig-title"><b>心と物理の構造の重なりのクラス図</b> <a class="info-i" href="#fig-ldd-physics-definition-props" aria-label="心と物理の構造の重なりのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-ldd-physics-definition" data-zoom data-zoom-title="心と物理の構造の重なりのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 920" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="心と物理の構造の重なりのクラス。性質は、問い・見えない層・駆動源（重力の井戸の中心）・欠損（波の向き（位相））・意識（測ること）・創造（場の揺らぎ）・共通の形（見えないものが、見える動きを決めている）・見立て。Love駆動開発（元の読み物）・重力の井戸（駆動源と重なる形として借りる）・感情（感じられる気持ちの意味で使う）への関連があり、制約は、心は分子の動きにすぎないと読まない・どれか一つの物理の形が Love の答えと読まない・測定の模型が観る側と観られる側が分けられなくなると書いていると読まない・同じ法則に従うと確かめたと読まない・量子の効果が神経の信号の処理に効いていると確かめられたと読まない。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 920" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="心と物理の構造の重なりのクラス。性質は、問い・見えない層・駆動源（重力の井戸の中心）・欠損（波の向き（位相））・意識（測ること）・創造（場の揺らぎ）・共通の形（見えないものが、見える動きを決めている）・見立て。Love駆動開発（四つの探究を、物理の形と重ねる）・重力の井戸（駆動源と重なる形として借りる）・感情（感じられる気持ちの意味で使う）への関連があり、制約は、心は分子の動きにすぎないと読まない・どれか一つの物理の形が Love の答えと読まない・測定の模型が観る側と観られる側が分けられなくなると書いていると読まない・同じ法則に従うと確かめたと読まない・量子の効果が神経の信号の処理に効いていると確かめられたと読まない。">
 <rect width="1440" height="920" fill="#ffffff"/>
 <rect x="584.4" y="110" width="511.2" height="526" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">心と物理の構造の重なり</text>
@@ -61,7 +61,7 @@
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="59.0" font-size="12" text-anchor="start" fill="#334155">元の読み物。第二部の章を分けたページ</text>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">四つの探究を、物理の形と重ねる</text>
 <polyline points="230,66.0 476,66.0 584.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="gravity-well.html" aria-label="重力の井戸のページへ"><title>重力の井戸のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>

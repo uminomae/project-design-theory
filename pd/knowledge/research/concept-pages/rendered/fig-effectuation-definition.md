@@ -5,7 +5,7 @@
 - クラス：「エフェクチュエーション」
 - 何の一種か（汎化）：「決め方の過程」
 - 性質（属性）：「出発点」「選ぶもの」「拠る論理」「目標」
-- つながり（関連）：「やるときの細かな知識」「Love駆動開発」「起業家の漸化式」
+- つながり（関連）：「Love駆動開発」「起業家の漸化式」
 - 区別するもの：「コーゼーション」
 - 制約：「コーゼーションと、二つに一つと読まない」「熟練の起業家にも、いつも正しいと読まない」「成功の確率を上げる手順と読まない」「作られる結果を、よいものと読まない」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
@@ -17,7 +17,7 @@
 <p class="fig-title"><b>エフェクチュエーションのクラス図</b> <a class="info-i" href="#fig-effectuation-definition-props" aria-label="エフェクチュエーションのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-effectuation-definition" data-zoom data-zoom-title="エフェクチュエーションのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 744" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="エフェクチュエーションのクラス図。エフェクチュエーションは決め方の過程の一つで、何を与えられたものとし、何の中から選ぶかで見る。性質は四つ：出発点は手元の手段の組、選ぶものはその手段で作れる結果、拠る論理は予測より制御、目標は願いから時間とともに生まれる。やるときの細かな知識・Love駆動開発・起業家の漸化式につながり、コーゼーション（結果を与え、手段から選ぶ）とは区別する。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いてある。制約は四つ：コーゼーションと二つに一つと読まない、熟練の起業家にもいつも正しいと読まない、成功の確率を上げる手順と読まない、作られる結果をよいものと読まない。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 744" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="エフェクチュエーションのクラス図。エフェクチュエーションは決め方の過程の一つで、何を与えられたものとし、何の中から選ぶかで見る。性質は四つ：出発点は手元の手段の組、選ぶものはその手段で作れる結果、拠る論理は予測より制御、目標は願いから時間とともに生まれる。Love駆動開発・起業家の漸化式につながり、コーゼーション（結果を与え、手段から選ぶ）とは区別する。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いてある。制約は四つ：コーゼーションと二つに一つと読まない、熟練の起業家にもいつも正しいと読まない、成功の確率を上げる手順と読まない、作られる結果をよいものと読まない。">
 <rect width="1440" height="744" fill="#ffffff"/>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="840" y="68" font-size="22" text-anchor="middle" fill="#0f172a">決め方の過程</text>
@@ -49,28 +49,24 @@
 <polyline points="840,190 840.0,106.0" fill="none" stroke="#1d4ed8" stroke-width="2"/><path d="M840,90 L848.0,106.0 L832.0,106.0 Z" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
 <text x="856" y="138" font-size="16" text-anchor="start" fill="#1d4ed8">何を与えられたものとし、何の中か</text>
 <text x="856" y="158" font-size="16" text-anchor="start" fill="#1d4ed8">ら選ぶか</text>
-<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="73.0" font-size="19" text-anchor="middle" fill="#0f172a">やるときの細かな知識</text>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">足りなくなる知識の置き場</text>
-<polyline points="230,66.0 476,66.0 641.4,204" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">駆動源を起業家の心に置く行</text>
+<polyline points="230,66.0 476,66.0 641.4,204" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="julia-potential.html" aria-label="起業家の漸化式のページへ"><title>起業家の漸化式のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">起業家の漸化式</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">駆動源を起業家の心に置く行</text>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">入れ子の深さ優先探索</text>
 <polyline points="230,150.0 476,150.0 641.4,204" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="julia-potential.html" aria-label="起業家の漸化式のページへ"><title>起業家の漸化式のページへ</title>
 <rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">起業家の漸化式</text>
-<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">入れ子の深さ優先探索</text>
-<polyline points="230,234.0 476,234.0 641.4,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">コーゼーション</text>
-<text x="256" y="311.0" font-size="13" text-anchor="start" fill="#334155">«区別» 結果を与え、手段から選ぶ</text>
-<polyline points="641.4,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">コーゼーション</text>
+<text x="256" y="227.0" font-size="13" text-anchor="start" fill="#334155">«区別» 結果を与え、手段から選ぶ</text>
+<polyline points="641.4,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>

@@ -15,7 +15,7 @@
 <p class="fig-title"><b>生存と信頼の信号のクラス図</b> <a class="info-i" href="#fig-survival-trust-signals-definition-props" aria-label="生存と信頼の信号のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-survival-trust-signals-definition" data-zoom data-zoom-title="生存と信頼の信号のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 568" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「生存と信頼の信号」のクラスがあります。性質は、「生存」（生き延びられるかどうか）、「信頼」（つながっていられるかどうか）、「働き」（受け取ったものから、何を大事なものとして拾うかを選ぶ）、「湧く所」（体の内側の状態を受け取る感覚に置く）です。つながりの線が、「信号」（広い意味の語）、「意識」（語の定義を置くページ）、「心と身体の間の仮説」（心と身体の間で起きること）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「二つに分けて書くが、二つを切り離されたものと読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 568" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「生存と信頼の信号」のクラスがあります。性質は、「生存」（生き延びられるかどうか）、「信頼」（つながっていられるかどうか）、「働き」（受け取ったものから、何を大事なものとして拾うかを選ぶ）、「湧く所」（体の内側の状態を受け取る感覚に置く）です。つながりの線が、「信号」（広い意味の語）、「意識」（「意識とは」が追う仮説の一つ）、「心と身体の間の仮説」（心と身体の間で起きること）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「二つに分けて書くが、二つを切り離されたものと読まない」。">
 <rect width="1440" height="568" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="302" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">生存と信頼の信号</text>
@@ -53,7 +53,7 @@
 <text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">意識</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">語の定義を置くページ</text>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">「意識とは」が追う仮説の一つ</text>
 <polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="consciousness-hypothesis.html" aria-label="心と身体の間の仮説のページへ"><title>心と身体の間の仮説のページへ</title>
 <rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
