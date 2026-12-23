@@ -110,9 +110,7 @@ Love駆動開発は、構想そのものについて、なぜ湧くのか、ど�
 
 振り返ってつながる点と点に、pjdhiro は次のたとえを添えています。
 
-<blockquote class="reader-callout reader-request">
-<p><strong>pjdhiro のたとえ：</strong>北極星に向かって、取り巻くように、それは Love と呼びたいものの一つの喩えです。</p>
-</blockquote>
+<strong>pjdhiro のたとえ：</strong>北極星に向かって、取り巻くように、それは Love と呼びたいものの一つの喩えです。
 
 </details>
 
