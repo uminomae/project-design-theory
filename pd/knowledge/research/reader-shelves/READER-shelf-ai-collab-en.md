@@ -3,8 +3,8 @@
 <!--English edition of READER-shelf-ai-collab.md, translated by Claude (2026-12-13; the opening revised 2026-12-20). The cards are built from the English notes themselves.-->
 
 <div class="reader-lead glow-card" id="sac-gist"><span class="reader-lead__label">In short</span>
-<p>Notes recording how pjdhiro and an AI (Claude) worked together in the project of building the site for the theory of project design, arranged by Claude.</p>
-<p>Outline: start from the overall approach, then go on to practices, case studies and logs.</p>
+<p>This page gathers notes recording how pjdhiro and an AI (Claude) worked together in the project of building the site for the theory of project design, arranged by Claude at pjdhiro's request.</p>
+<p>Outline: The page starts from the overall approach, and goes on to practices, case studies and logs.</p>
 </div>
 
 <details><summary>Overview</summary>

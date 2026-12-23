@@ -1,7 +1,7 @@
 # AI協働のやり方 ノート集
 
 <div class="reader-lead glow-card" id="sac-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>pjdhiro と AI（Claude）が、プロジェクトデザイン論のサイトを作るプロジェクトで協働した記録のノートを、Claude が並べています。</p>
+<p>このページは、pjdhiro と AI（Claude）が、プロジェクトデザイン論のサイトを作るプロジェクトで協働した記録のノートを、pjdhiro の依頼で Claude が並べています。</p>
 <p>骨格：全体の進め方から読み始め、やり方・事例・ログへ進めます。</p>
 </div>
 
