@@ -37,7 +37,7 @@ META_OUT = os.path.join(REPO, "pd", "src", "content", "page-meta.json")
 # ナレッジタイプの英語の名。日本語の名は設計図書 §4 の表から引く
 TYPE_EN = {"map": "Map", "proc": "Procedure", "std-lib": "Standard library", "own-lib": "Own library",
            "ext-lib": "External library", "adapter": "Adapter", "test": "Test code", "log": "Log", "other": "Other"}
-UML_FORMS = ("class", "operations", "interface", "tests", "instances")
+UML_FORMS = ("class", "operations", "interface", "tests", "results", "instances")
 COPY = re.compile(r"-(en|hs|summary)$")
 DESIGN = os.path.join(REPO, "pd", "knowledge", "research", "site-about", "DESIGN-page-kinds.md")
 DESIGN_GH = "https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/DESIGN-page-kinds.md"

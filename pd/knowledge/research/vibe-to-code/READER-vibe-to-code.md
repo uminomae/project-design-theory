@@ -61,7 +61,7 @@ Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowle
 
 </details>
 
-<!--UML:tests pjdhiro のやり方 | どちらが良いかでなく、同じことを違う位置から見た面として並べる-->
+<!--UML:results pjdhiro のやり方 | どちらが良いかでなく、同じことを違う位置から見た面として並べる-->
 
 ## どこが重なって見えるか
 

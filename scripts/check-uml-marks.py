@@ -27,7 +27,7 @@
    要るときだけなので見ない（2026-12-19・設計書に合わせた）。
    種類はページの雛形（pd/scripts/reader-（ページ）-template.html）の head の pd-knowledge-type から読む。
 10. 範囲（§8.1・§8.2・2026-12-19）：pd・cs・as・ks・blog の公開の HTML のうち、置き場が本体・設計の文書・説明（src・docs・readme）のページは、
-   種類ごとの印（ライブラリ→class・やり方→operations・アダプタ→interface・テストコード→tests・記録→instances）を持つ。
+   種類ごとの印（ライブラリ→class・やり方→operations・アダプタ→interface・テストコード→tests・記録→instances か results）を持つ。
    版のページ（-en・-hs・-summary・translations/）は元のページから受け、自分では持たない。
    0 になった種類（STOP）は止め、ほかは知らせる。正本が HTML だけのページは、印の置き方がまだ決まっていないので別に数える。
 11. 知らせ（§8.2・2026-12-19）：class の印のページに、サイトの二つの «interface» の部品の印
@@ -69,7 +69,7 @@ ANY = re.compile(r"<!--UML:(.*?)-->", re.S)
 KTYPE = re.compile(r'<meta name="pd-knowledge-type" content="([^"]+)"')
 # 種類ごとの、| で区切る欄の数の最小と最大（設計書 §8.5 の印の一覧）。描く道具と同じ表を引く
 FIELDS = uml_class_marks.FIELDS
-FORM = ("interface", "tests", "instances")
+FORM = ("interface", "tests", "results", "instances")
 
 
 def md_files():
@@ -140,7 +140,7 @@ def main():
             # アダプタ・テストコード・記録：印は一行（記録は slot も）。表と章から読む
             if bad:
                 continue
-            allowed = set(kinds) | ({"slot"} if "instances" in kinds else set()) | ({"until"} if {"instances", "tests"} & set(kinds) else set())
+            allowed = set(kinds) | ({"slot"} if "instances" in kinds else set()) | ({"until"} if {"instances", "tests", "results"} & set(kinds) else set())
             other = {k for k in re.findall(r"<!--UML:([a-z]+) ", md)} - allowed
             if len(kinds) != 1 or other:
                 errs.append(f"{rel}：アダプタ・テストコード・記録の印と、ほかの印が混ざっている（{'・'.join(sorted(set(kinds) | other))}）")
@@ -343,15 +343,15 @@ def main():
         print("\n".join("NG：" + e for e in errs))
         return 1
     print(f"OK：UML の印のあるページ 概念 {len(marked)} 枚・やり方 {len(practice)} 枚・"
-          f"アダプタ {len(form['interface'])} 枚・テストコード {len(form['tests'])} 枚・記録 {len(form['instances'])} 枚")
+          f"アダプタ {len(form['interface'])} 枚・テストコード {len(form['tests'])} 枚・記録 {len(form['instances']) + len(form['results'])} 枚")
     for n in notes:
         print("知らせ：" + n)
     return 0
 
 
 NEED = {"std-lib": "class", "own-lib": "class", "ext-lib": "class", "proc": "operations",
-        "adapter": "interface", "test": "tests", "log": "instances"}
-STOP = ("std-lib", "own-lib", "ext-lib", "proc", "adapter", "log")  # pd の正本 md で、印の無いページが 0 になった種類（2026-12-24）。戻ったら止める
+        "adapter": "interface", "test": "tests", "log": "instances か results"}
+STOP = ("std-lib", "own-lib", "ext-lib", "proc", "adapter", "test", "log")  # pd の正本 md で、印の無いページが 0 になった種類（2026-12-24）。戻ったら止める
 KPLACE = re.compile(r'<meta name="pd-knowledge-place" content="([^"]+)"')
 COPY = re.compile(r"-(en|hs|summary)$")
 
@@ -390,7 +390,7 @@ def scope_notes(classes, marked):
         if not src:
             htmlonly.setdefault(km.group(1), []).append(slug)
             continue
-        if f"<!--UML:{kind} " not in src.read_text(encoding="utf-8"):
+        if not any(f"<!--UML:{k} " in src.read_text(encoding="utf-8") for k in kind.split(" か ")):
             if (REPO / "pd") in src.parents:
                 missing.setdefault(km.group(1), []).append(slug)
             else:  # cs の組み立て器には、印から図を描く部分がまだ無い（2026-12-24）

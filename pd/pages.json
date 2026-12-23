@@ -275,12 +275,12 @@
    "path": "pd/ai-collab/ai-10x-2027.html",
    "title": "AI 協働状況のテスト：Claude Code と一人の repo を、Gil の 2027 年の見立てに照らす | プロジェクトデザイン",
    "lang": "ja",
-   "knowledgeType": "test",
+   "knowledgeType": "log",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "ditaType": "concept",
    "status": "beta",
-   "version": "1.040",
+   "version": "1.041",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
@@ -388,12 +388,12 @@
    "path": "pd/ai-collab/ai-42days-3.html",
    "title": "AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直す | プロジェクトデザイン",
    "lang": "ja",
-   "knowledgeType": "test",
+   "knowledgeType": "log",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.016",
+   "version": "1.017",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
@@ -1750,17 +1750,18 @@
    "path": "pd/reader/competency-frameworks.html",
    "title": "公的な能力の枠組みで測った、このサイトの範囲 | Project Design",
    "lang": "ja",
-   "knowledgeType": "test",
+   "knowledgeType": "log",
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "ditaType": "pdFrameworkMap",
    "status": "draft",
-   "version": "1.084",
+   "version": "1.085",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
-    "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html"
+    "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-evaluation.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
@@ -3759,15 +3760,16 @@
    "path": "pd/reader/kaken-map.html",
    "title": "科研費の審査区分で測った、このサイトの範囲 | Project Design",
    "lang": "ja",
-   "knowledgeType": "test",
+   "knowledgeType": "log",
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "ditaType": "pdFrameworkMap",
    "status": "draft",
-   "version": "1.026",
+   "version": "1.027",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/about.html"
+    "https://uminomae.github.io/project-design-theory/reader/about.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-evaluation.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
@@ -4024,7 +4026,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.021",
+   "version": "1.022",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -4110,7 +4112,7 @@
    "path": "pd/reader/ldd-compare-en.html",
    "title": "Love-Driven Development: Where It Looks Different from Other People's Theories | Project Design",
    "lang": "en",
-   "knowledgeType": "test",
+   "knowledgeType": "log",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "ditaType": "reference",
@@ -4132,12 +4134,12 @@
    "path": "pd/reader/ldd-compare.html",
    "title": "Love駆動開発：ほかの人の論と、どこが違って見えるか | プロジェクトデザイン",
    "lang": "ja",
-   "knowledgeType": "test",
+   "knowledgeType": "log",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "ditaType": "reference",
    "status": "draft",
-   "version": "1.003",
+   "version": "1.004",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
@@ -5242,7 +5244,8 @@
    "version": "1.028",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/about.html"
+    "https://uminomae.github.io/project-design-theory/reader/about.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-evaluation.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/competency-frameworks.html"
@@ -7383,7 +7386,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.105",
+   "version": "1.106",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html"
@@ -7704,12 +7707,12 @@
    "path": "pd/reader/site-evaluation.html",
    "title": "このサイトの評価 | Project Design",
    "lang": "ja",
-   "knowledgeType": "test",
+   "knowledgeType": "map",
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.036",
+   "version": "1.037",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html"
@@ -7784,12 +7787,12 @@
    "path": "pd/reader/site-knowledge-type.html",
    "title": "ナレッジタイプ：ページをコードの部品にたとえる | Project Design",
    "lang": "ja",
-   "knowledgeType": "test",
+   "knowledgeType": "log",
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.025",
+   "version": "1.026",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -7848,7 +7851,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.053",
+   "version": "1.054",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
@@ -8235,15 +8238,16 @@
    "path": "pd/reader/talent-management.html",
    "title": "人材管理と、このサイトの読み物 | Project Design",
    "lang": "ja",
-   "knowledgeType": "test",
+   "knowledgeType": "log",
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "ditaType": "pdFrameworkMap",
    "status": "draft",
-   "version": "1.025",
+   "version": "1.026",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/abilities.html"
+    "https://uminomae.github.io/project-design-theory/reader/abilities.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-evaluation.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/competency-frameworks.html",
@@ -8657,12 +8661,12 @@
    "path": "pd/reader/vibe-to-code.html",
    "title": "Vibe to Code と並べて見る、pjdhiro のやり方 | プロジェクトデザイン",
    "lang": "ja",
-   "knowledgeType": "test",
+   "knowledgeType": "log",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "ditaType": "concept",
    "status": "beta",
-   "version": "1.038",
+   "version": "1.039",
    "parents": [],
    "calls": [
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
@@ -8724,7 +8728,7 @@
    "path": "pd/reader/wef-2027-skills-en.html",
    "title": "Skills Required in 2032, and the Readers of This Site | Project Design",
    "lang": "en",
-   "knowledgeType": "test",
+   "knowledgeType": "log",
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "ditaType": "pdFrameworkMap",
@@ -8775,15 +8779,16 @@
    "path": "pd/reader/wef-2027-skills.html",
    "title": "2032 年に求められるスキルと、このサイトの読み物 | Project Design",
    "lang": "ja",
-   "knowledgeType": "test",
+   "knowledgeType": "log",
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "ditaType": "pdFrameworkMap",
    "status": "draft",
-   "version": "1.043",
+   "version": "1.044",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/abilities.html"
+    "https://uminomae.github.io/project-design-theory/reader/abilities.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-evaluation.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",

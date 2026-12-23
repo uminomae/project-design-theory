@@ -24,7 +24,7 @@
 
 ページを、プログラムの部品にたとえて分けます。
 
-<div><ul><li>このサイトへの当てはめ（テストコード）：<a href="site-knowledge-type.html">ナレッジタイプ：ページをコードの部品にたとえる</a></li><li>ナレッジタイプとは（自作ライブラリ）：<a href="knowledge-type.html">ナレッジタイプとは</a></li></ul></div>
+<div><ul><li>このサイトへの当てはめ（記録）：<a href="site-knowledge-type.html">ナレッジタイプ：ページをコードの部品にたとえる</a></li><li>ナレッジタイプとは（自作ライブラリ）：<a href="knowledge-type.html">ナレッジタイプとは</a></li></ul></div>
 
 ## このサイトを、C4 モデルで読む：何が何に入り、どこで動くか
 

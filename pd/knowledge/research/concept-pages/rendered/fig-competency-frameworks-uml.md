@@ -1,12 +1,12 @@
 <details id="fig-competency-frameworks-uml-props" data-peek hidden><summary>公的な能力の枠組みに当てる図のプロパティ</summary>
 
-- 図の種類：UML のクラス図（約束に当てる、使う前の制約・使うときの条件・確かめる場合）
-- ページの種類（ナレッジタイプ）：テストコード（test）
-- 確かめる約束：「公的な能力の枠組み」
-- 使う前の制約：「測ったのは範囲だけで、読むとその力が育つかではない」
-- 使うときの条件：4 件
-- 確かめる場合：「1 主体性」「2 働きかけ力」「3 実行力」「4 課題発見力」「5 計画力」「6 創造力」「7 発信力」「8 傾聴力」「9 柔軟性」「10 情況把握力」「11 規律性」「12 ストレスコントロール力」「1 Curiosity」「2 Tolerance」「3 Creativity」「4 Responsibility」「5 Self-control」「6 Persistence」「7 Sociability」「8 Assertiveness」「9 Energy」「10 Empathy」「11 Trust」「12 Co-operation」「13 Stress resistance」「14 Optimism」「15 Emotional control」「16 Achievement motivation」「17 Self-efficacy」
-- 読み取り元：tests の印の一文（制約）・章ごとの同じ形の表（1 列目が場合、2 列目からの見出しが条件。章の名で組に分ける）
+- 図の種類：UML のクラス図（約束に当てた結果。読むときの制約・見たもの・確かめた場合）
+- ページの種類（ナレッジタイプ）：記録（log）
+- 確かめた約束：「公的な能力の枠組み」
+- 読むときの制約：「測ったのは範囲だけで、読むとその力が育つかではない」
+- 見たもの：4 件
+- 確かめた場合：「1 主体性」「2 働きかけ力」「3 実行力」「4 課題発見力」「5 計画力」「6 創造力」「7 発信力」「8 傾聴力」「9 柔軟性」「10 情況把握力」「11 規律性」「12 ストレスコントロール力」「1 Curiosity」「2 Tolerance」「3 Creativity」「4 Responsibility」「5 Self-control」「6 Persistence」「7 Sociability」「8 Assertiveness」「9 Energy」「10 Empathy」「11 Trust」「12 Co-operation」「13 Stress resistance」「14 Optimism」「15 Emotional control」「16 Achievement motivation」「17 Self-efficacy」
+- 読み取り元：results の印の一文（制約）・章ごとの同じ形の表（1 列目が場合、2 列目からの見出しが条件。章の名で組に分ける）
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
 </details>
@@ -14,11 +14,11 @@
 <p class="fig-title"><b>公的な能力の枠組みに当てる図</b> <a class="info-i" href="#fig-competency-frameworks-uml-props" aria-label="公的な能力の枠組みに当てる図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-competency-frameworks-uml" data-zoom data-zoom-title="公的な能力の枠組みに当てる図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1047" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="公的な能力の枠組みに、このサイトのページを当てる図。使う前の制約は、測ったのが範囲だけであること。確かめる場合は、社会人基礎力の 12 と、社会情動的スキルの調査の 17。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1047" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="公的な能力の枠組みに、このサイトのページを当てる図。読むときの制約は、測ったのが範囲だけであること。確かめた場合は、社会人基礎力の 12 と、社会情動的スキルの調査の 17。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <path d="M20,20 H546 L560,34 V96 H20 Z M546,20 V34 H560" fill="#fffbea" stroke="#334155" stroke-width="1.6"/>
 <text x="290.0" y="52" font-size="17" text-anchor="middle" fill="#0f172a">{測ったのは範囲だけで、読むとその力が育つかではない}</text>
-<text x="290.0" y="82" font-size="14" text-anchor="middle" fill="#64748b">使う前の制約</text>
+<text x="290.0" y="82" font-size="14" text-anchor="middle" fill="#64748b">読むときの制約</text>
 <path d="M560,58 H640" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
 <rect x="640" y="20" width="540" height="76" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="910.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
@@ -32,7 +32,7 @@
 <path d="M560,146 H600 V78 H640" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
 <path d="M640,126 H1166 L1180,140 V1023 H640 Z M1166,126 V140 H1180" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
 <path d="M910.0,96 V126" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
-<text x="658" y="154" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">確かめる場合 29</text>
+<text x="658" y="154" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">確かめた場合 29</text>
 <text x="1156" y="154" font-size="13" text-anchor="end" fill="#64748b">ページの表から</text>
 <text x="658" y="186" font-size="14" text-anchor="start" fill="#64748b" font-weight="bold">社会人基礎力（12）</text>
 <text x="670" y="213" font-size="15" text-anchor="start" fill="#0f172a">・1 主体性</text>
@@ -66,5 +66,5 @@
 <text x="670" y="974" font-size="15" text-anchor="start" fill="#0f172a">・16 Achievement motivation</text>
 <text x="670" y="1001" font-size="15" text-anchor="start" fill="#0f172a">・17 Self-efficacy</text>
 </svg>
-<figcaption>使う前の制約・見るもの・確かめる場合（主に照らす二つの枠組みの表から描いた図）</figcaption>
+<figcaption>読むときの制約・見るもの・確かめた場合（主に照らす二つの枠組みの表から描いた図）</figcaption>
 </figure>

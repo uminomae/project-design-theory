@@ -122,6 +122,10 @@ def collect():
                 t = uml_form_marks.tests(md)
                 rec["form"].append("tests")
                 rec["tests"] = {"name": t["name"], "constraint": t["constraint"], "conditions": t["conditions"], "cases": t["cases"]}
+            if "<!--UML:results " in md:
+                t = uml_form_marks.results(md)
+                rec["form"].append("results")
+                rec["results"] = {"name": t["name"], "constraint": t["constraint"], "conditions": t["conditions"], "cases": t["cases"]}
             if "<!--UML:instances " in md:
                 r = uml_form_marks.instances(md)
                 rec["form"].append("instances")
@@ -190,9 +194,11 @@ def collect():
                     to = "page:" + ms.group(1)
                 edges.append({"kind": "adapts", "from": r["slug"], "to": to, "label": ad["hub"], "page": r["slug"],
                               "resolved": to in classes})
-        t = r.get("tests")
-        if t:
-            edges.append({"kind": "tests", "from": r["slug"], "to": t["name"], "label": t["constraint"], "page": r["slug"],
+        for kind in ("tests", "results"):
+            t = r.get(kind)
+            if not t:
+                continue
+            edges.append({"kind": kind, "from": r["slug"], "to": t["name"], "label": t["constraint"], "page": r["slug"],
                           "resolved": any(x.get("interface", {}).get("name") == t["name"] for x in pages)})
 
     # クラスに合わない名のうち、サイトのページの題（「とは」と副題を除く）に一字ずつ合うものは、そのページを添える
@@ -235,7 +241,7 @@ def collect():
                   "toPagePath は、クラスに合わない名が、サイトのページの題（「とは」と副題を除く）に一字ずつ合うか、書いたページのリンクの字の頭に合うときの、そのページ。"
                   "why は、関連と区別の行き先がクラスに合わない理由（WHY の三つ）。",
         "counts": {"pages": len(pages), "classes": len(classes),
-                   "byForm": {f: sum(f in r["form"] for r in pages) for f in ("class", "operations", "interface", "tests", "instances")},
+                   "byForm": {f: sum(f in r["form"] for r in pages) for f in ("class", "operations", "interface", "tests", "results", "instances")},
                    "why": {k: {w: sum(e["kind"] == k and e.get("why") == w for e in edges) for w in WHY} for k in ("part", "assoc", "distinct")},
                    "byEdge": {k: sum(e["kind"] == k for e in edges) for k in sorted({e["kind"] for e in edges})}},
         "classes": classes,

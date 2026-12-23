@@ -173,11 +173,11 @@ container は、アプリケーションかデータの置き場（data store）
 
 決めた（pjdhiro・2026-12-17・二度目の判断）：
 - 層 2 の値から `readme` と `app` を外し、層 2 は働きだけにする。サイトの説明と道具は、層 1 の説明（`readme`）と道具（`bin`）で表す。§4 の表の README とアプリの行、§5 の問い 1・2 は層 1 へ移す。
-- 設計の文書の 13 枚の層 2：目次は site-architecture。アダプタは site-c4・site-uml・site-dita。テストコードは site-evaluation・material-checklist・competency-frameworks・kaken-map・wef-2027-skills（英語版も）・business-design-syllabus・site-knowledge-type・talent-management（この二枚は 2026-12-17 にアダプタから移した。外の論を引く目的で見直した）。
+- 設計の文書の 13 枚の層 2：目次は site-architecture。アダプタは site-c4・site-uml・site-dita。テストコードは site-evaluation・material-checklist・competency-frameworks・kaken-map・wef-2027-skills（英語版も）・business-design-syllabus・site-knowledge-type・talent-management（この二枚は 2026-12-17 にアダプタから移した。外の論を引く目的で見直した）。2026-12-24 に、結果のページ 5 枚を記録へ、site-evaluation を目次へ移した。
 
 決めた（pjdhiro・2026-12-17・三度目の判断）：
 - 層 2 は、層 1 と独立には決めない。層 1 を先に決め、層 2 は、その置き場の中での働きとして決める。層 2 の値の名は置き場をまたいで共通にし、意味は「層 1 × 層 2」の組で読む。組ごとの意味は、置き場の 5W1H の側に書く。出てこない組は、埋めずに空きのまま置く。
-  - 理由：同じ値でも置き場で意味が変わる。設計の文書 × テストコードは「外の物差しでサイトを点検する」、説明 × テストコードは「読む前に当てる、取り違えの注意」。ソフトウェアでも、ファイルの役割はフォルダで決まる。
+  - 理由：同じ値でも置き場で意味が変わる。設計の文書 × テストコードは「サイトのページを点検するための物差し」、説明 × テストコードは「読む前に当てる、取り違えの注意」。ソフトウェアでも、ファイルの役割はフォルダで決まる。
 - 層 2 が readme と app だった 3 枚：about は説明 × 目次（サイト全体の道案内）。reading-directions は説明 × テストコード（読む前の取り違えの注意）。stages-screener は道具 × その他。
 
 組ごとの意味の表（Claude の下書きを、pjdhiro が 2026-12-17 にこれでよいと決めた）。出てくる組だけを書き、ほかの組は空きのまま置く。例のページは、今の印から引いた。
@@ -186,10 +186,10 @@ container は、アプリケーションかデータの置き場（data store）
 |---|---|---|
 | 説明 × 目次 | サイト全体の道案内。初めて来た人が、どこから読むかを選ぶ | about |
 | 説明 × テストコード | 読む前に当てる、取り違えの注意 | reading-directions |
-| 設計の文書 × 目次 | 設計の見方の入口。図を並べ、詳しいページへ案内する | site-architecture |
+| 設計の文書 × 目次 | 設計の見方の入口。図を並べ、詳しいページへ案内する。測った結果のページへの案内（2026-12-24） | site-architecture・site-evaluation |
 | 設計の文書 × アダプタ | 外の設計の標準や枠組み（C4・UML・DITA）を、このサイトに当てはめて読めるようにする | site-c4・site-uml・site-dita |
-| 設計の文書 × テストコード | 外の物差しでサイトを点検する。当たる所・足りない所を並べる | site-evaluation・kaken-map・competency-frameworks・wef-2027-skills・business-design-syllabus・material-checklist・site-knowledge-type・talent-management |
-| 設計の文書 × 記録 | サイトの成り立ちを、作ってきた順に日付を持って書く（pjdhiro・2026-12-18。12-17 の表に無かった組） | site-history・site-history-2 |
+| 設計の文書 × テストコード | サイトのページを点検するための物差し | material-checklist・business-design-syllabus（仕分けは迷う） |
+| 設計の文書 × 記録 | サイトの成り立ちを、作ってきた順に日付を持って書く（pjdhiro・2026-12-18。12-17 の表に無かった組）。外の物差しをサイトに当ててみた結果（2026-12-24） | site-history・site-history-2・kaken-map・competency-frameworks・wef-2027-skills・talent-management・site-knowledge-type |
 | 本体 × 目次 | 論のまとまりの入口。下のページを並べて案内する | abilities・design-flow |
 | 本体 × やり方 | 手順を書く | method-stages |
 | 本体 × 標準ライブラリ | 一般の語の意味。このサイトの読みを、いくつもある実装の一つとして置く | empathy |
@@ -197,7 +197,7 @@ container は、アプリケーションかデータの置き場（data store）
 | 本体 × 外部ライブラリ | 一つの外の論（著者・仕様・方法）の語の意味を、標準ライブラリと同じ概念ページの様式で書く。一般の語があれば、その下位として立つ（pjdhiro・2026-12-18。訳・写しを原典の置き場へ移して、一つの意味になった） | effectuation・uml |
 | 原典 × 外部ライブラリ | 外の著者の文そのものを、書き換えずに訳す・写す。訳と注を分け、このサイトの読みを入れない（pjdhiro・2026-12-18） | 翻訳のページ・ninja-mind |
 | 本体 × アダプタ | 外の論や一般の語を、論の切り口で使えるようにつなぐ | mintzberg-schools・man |
-| 本体 × テストコード | 論ややり方を使う前の条件・使いながら当てる問い・取り違え・差分テスト | fear-stages-use・vibe-to-code |
+| 本体 × テストコード | 論ややり方を使う前の条件・使いながら当てる問い・取り違え | fear-stages-use・method-conditions |
 | 本体 × 記録 | 体験・作業・読書の記録 | breath-filter |
 | 道具 × その他 | 道具そのもの。入力を受けて結果を返す。道具が一枚のうちは層 2 の働きの名を立てず、その他のままにする（pjdhiro・2026-12-17・決めた）。増えたら考える | stages-screener |
 | 外 × 種類の外 | 転送・404・しまったもの・開発用の見本 | 転送ページ |
@@ -216,7 +216,7 @@ container は、アプリケーションかデータの置き場（data store）
 | 自作ライブラリ | `own-lib` | 同じく名前だけで、実装は無い。このサイトが立てた独自の語・見立て・仮説（一般の辞書に無い） | 決めた |
 | 外部ライブラリ | `ext-lib` | 外の著者が立てた語と論を持ち込んだもの。原典の訳と、外の論の概念ページの二つがあり、置き場で分ける（訳・写しは原典 × 外部ライブラリ、概念ページは本体 × 外部ライブラリ。2026-12-18） | 決めた（訳は 2026-12-16、外の論の概念ページは 2026-12-17、置き場で分けたのは 2026-12-18） |
 | アダプタ | `adapter` | アダプタ。外部ライブラリや標準ライブラリ（一般の語）を、このシステムの切り口（駆動源・創造の五段階など）で使えるようにつなぐ。一般の語の誤解を解く・足す・補うのも含む | 決めた（2026-12-16） |
-| テストコード | `test` | 型チェック・テスト・例外。使う前の条件、使いながら当てる問い、取り違え（§7.3）。ほかの実装と並べて輪郭を見る差分テストも含む | 仮（Claude の仕分け） |
+| テストコード | `test` | 確かめるための物。型チェック・テスト・例外。使う前の条件、使いながら当てる問い、取り違え、物差し（§7.3）。読み手が自分の対象に当てると「合う・合わない」が返る。当ててみた結果は記録、進め方はやり方 | 決めた（pjdhiro・2026-12-24） |
 | 記録 | `log` | ログ。体験・作業・読書の記録 | 仮（Claude の仕分け） |
 | その他 | `other` | ― | 仮 |
 | 種類の外 | `outside` | 転送・404・しまったもの・開発用の見本・生成の記録。層 1 の外（`outside`）と必ず組になる | 決めた（2026-12-16・`PLAN-knowledge-type-rollout.md` Q1） |
@@ -297,8 +297,8 @@ container は、アプリケーションかデータの置き場（data store）
 |---|---|---|
 | 3 | 行う動作の並び（手順）が、主な中身か | やり方 |
 | 4 | 自分では論じず、ほかのページへの案内と並びだけか（用語集・親として子を並べる目次を含む） | 目次 |
-| 5 | 起きたこと（体験・作業・読書）を、日付を持って書くか | 記録 |
-| 6 | 使う前の条件・使いながら当てる問い・取り違え・差分テストが、主な中身か | テストコード |
+| 5 | 起きたこと（体験・作業・読書）を、日付を持って書くか。または、一度当ててみた結果（判定が済んでいる）が、主な中身か | 記録 |
+| 6 | 読み手が自分の対象に当てて「合う・合わない」を見る物（使う前の条件・使いながら当てる問い・取り違え・物差し）が、主な中身か | テストコード |
 | 7 | 外の著者の語と論を持ち込むか。書き換えずに訳すか、一つの著者や論に出所がある語を、その論の語として概念ページに書くか | 外部ライブラリ |
 | 8 | 他者の論や一般の語を、このサイトの切り口で使えるようにつなぐか（誤解を解く・足す・補うを含む） | アダプタ |
 | 9 | 語・見立て・仮説の意味を書くか | 人類の辞書にある一般の語なら標準ライブラリ。このサイトが立てたものなら自作ライブラリ |
@@ -462,7 +462,8 @@ container は、アプリケーションかデータの置き場（data store）
 
 ### アダプタとテストコードの境界（pjdhiro・2026-12-17・決めた）
 
-- 境界線は「読み終えたとき、読み手の手に何が残るか」。外のものをこのサイトの切り口で使える解釈や見取り図が残ればアダプタ、判定・重なりと違い・足りない所・取り違えが残ればテストコード。誤解を解いた先に使える定義が残ればアダプタ、気をつける所の一覧で終わればテストコード。両方あれば量で決める。
+- **境界線は「当てたときに、何が返るか」（pjdhiro・2026-12-24・決めた）**：「こちらの言葉では、こう読む」が返ればアダプタ、「合う・合わない」が返ればテストコード。一度当ててみた結果のページは記録。両方を持つページは、冒頭の問いと答えが向く主な中身で決めるか、二枚に分ける。似た組の例：business-words（読み替えがある・アダプタ）と management-drivers（効く場面と取り違えだけ・テストコード）、site-c4（読み方を渡す・アダプタ）と kaken-map（当てた結果を渡す・記録）。
+- 2026-12-24 までの境界線は「読み終えたとき、読み手の手に何が残るか」だった（判定が残ればテストコード、としたので、確かめる物と確かめた結果がまじった）。外のものをこのサイトの切り口で使える解釈や見取り図が残ればアダプタ、判定・重なりと違い・足りない所・取り違えが残ればテストコード。誤解を解いた先に使える定義が残ればアダプタ、気をつける所の一覧で終わればテストコード。両方あれば量で決める。
 - ビジネスの言葉（business-words・英語版も）は、アダプタにそろえる。行の形（定義・よくある誤解・解釈・効く条件）がミンツバーグの学派と同じで、解釈が手に残る。
 - アダプタのページの中のテストコードに当たる所：
   - 章として固まっているものは、独立のページ（サブモジュール）に分け、元のページからリンクする。今は恐れと段階と人格の「これは診断ではなく」「使うときの手がかり」「仮説を確かめる研究」が当たる。
@@ -479,7 +480,7 @@ container は、アプリケーションかデータの置き場（data store）
 | 型チェック（使う前の条件）・テスト（使いながら当てる問い）・例外（取り違え・限界）の三層を、見分けられる形で並べる | 案 | 決めた |
 | 研究の限界（自己申告・一事例など）は、例外と分けて「確かさの注」に置く | 案 | 決めた |
 | 当てる先（概念ページ・やり方）から、リンクで呼ばれる | 案 | 決めた |
-| 差分テスト：自作ライブラリと他者の実装に同じ場面を通し、重なる所と違う所を並べて、自作の輪郭を見る。どちらが良いかは決めない。例は Vibe to Code（Love駆動開発の差分テスト） | pjdhiro・2026-12-16 | 決めた |
+| 差分テスト（並べてみた結果のページは、記録に入れる。2026-12-24）：自作ライブラリと他者の実装に同じ場面を通し、重なる所と違う所を並べて、自作の輪郭を見る。どちらが良いかは決めない。例は Vibe to Code（Love駆動開発の差分テスト） | pjdhiro・2026-12-16 | 決めた |
 
 ### 道具（層 1 の `bin`。2026-12-17 まで層 2 のアプリ。決まりは Claude の案・仮）
 
@@ -497,6 +498,7 @@ container は、アプリケーションかデータの置き場（data store）
 |---|---|---|
 | 起きたことを飾らずに書き、日付を持つ | 案 | 決めた |
 | あとから書き換えず、書き足す | 案 | 決めた |
+| 当ててみた結果のページ（数や地図）は、測った日を添えれば、測り直した今の結果に直してよい | 案（Claude・2026-12-24） | 仮 |
 | 一般の決まりや手順に丸めない | 案 | 決めた |
 ### DITA の型（一枚の中身の型。決めた・2026-12-16〜17）
 
@@ -577,7 +579,7 @@ DITA の見方では、サイトの公開ページを技術文書の集まりと
 | 手順書（実装） | 2 | method-stages・method-design |
 | 標準ライブラリ | 21 | analogy・angle-rotation・complex-plane・einstein-rosen-bridge・emerging-abilities・emotion-history・euler-formula・executive-functions・fundamental-theorem-of-algebra・inseparable-abilities・intelligence-structure・interpersonal-abilities・love-history・orthogonal-axis-tools・rotation-multiplication・society-stages・subtraction-kinds・thinking-dispositions・unsupported-ability-models・life-drivers・ldd-unconscious |
 | 自作ライブラリ | 19 | zen-circle-hs・euler-unfolded・comprehension-debt・capacity-after-ai・production-apparatus・good-self-destruction・gravity-love・julia-potential・julia-potential-hs・fundamental-theorem-of-algebra-analogy・three-and-seven・via-vulnerability・no-road-ahead・information-processing-patterns・ldd-creation・ldd-physics・ldd-viewpoints・looking-closer・self-stage-circle（2026-12-17 にアダプタから移した） |
-| テストコード | 7 | method-conditions・management-drivers・nonaka-complement・nonaka-complement-hs・method-frameworks・vibe-to-code・fear-stages-use（2026-12-17 に fear-stages-personality の第三部を分けた） |
+| テストコード | 7 | method-conditions・management-drivers・nonaka-complement・nonaka-complement-hs・method-frameworks・vibe-to-code・fear-stages-use（2026-12-17 に fear-stages-personality の第三部を分けた。2026-12-24 に vibe-to-code・ldd-compare を、並べてみた結果なので記録へ移した） |
 | アダプタ | 6 | mintzberg-schools・business-words（2026-12-17 にテストコードから移した）・fear-stages-personality・stages-defense・emotion-sphere・man（2026-12-18 に intrinsic-motivation-misreadings を分けて足し、witness-and-code を足した。peirce-love-abduction を外部ライブラリから移した） |
 | 目次（ファサード・map） | 8 | susumekata・knowledge-map・interpersonal-skills・abilities・design-flow・cognitive-abilities・situation-analysis・mind-state-words（2026-12-18 にテストコードから移した）。love-driven-dev を、部品に分け終えたので、やり方から移した（2026-12-23） |
 | 記録（ログ） | 5 | breath-filter・to-james・love-trajectory・influences-management・influences-psychology |
@@ -639,7 +641,7 @@ UML では、このサイトを、論の概念のモデルと読む（2026-12-17
 | やり方 | `operations`（と、要るときの on・flow・out） | §8.6 |
 | アダプタ | `interface` | §8.7 |
 | テストコード | `tests` | §8.7 |
-| 記録 | `instances`（要る章に slot） | §8.7 |
+| 記録 | `instances`（要る章に slot）。一度当ててみた結果のページは `results` | §8.7 |
 | 目次 | 印は置かない。目次は Package で、本文のリンクから中身を機械で読む | §8.3「目次の読み方」 |
 | その他（道具のスクリーナー） | まだ決めていない | — |
 | 置き場が原典（vendor）・外（outside）のページ | 置かない（原典の訳・写しは概念ページでない） | — |
@@ -660,7 +662,7 @@ UML では、このサイトを、論の概念のモデルと読む（2026-12-17
 | 印の書き方・種類・欄の数・class の印が一枚に一つ・近い形 | §8.5〜§8.7 | 止める |
 | 印のあるページに図の件（from_uml・live・図の印）があり、置いた図が今の印から描いたものと同じ | §8.5〜§8.7 | 止める |
 | 台帳の type が concept の公開ページは印を持つ | §8.5 | 止める（§8.1 の表に移し終えたら、表のほうで見る） |
-| §8.1 の表で印が要るページが、印を持つ（版のページは元が持つ） | §8.1 | 正本が pd の md のページは、三つのライブラリ・やり方・アダプタ・記録を止める（2026-12-24 に 0 になった）。テストコード（残り 1 枚）と、cs の組み立て器で作るページ（図を描く部分がまだ無い）は知らせる |
+| §8.1 の表で印が要るページが、印を持つ（版のページは元が持つ） | §8.1 | 正本が pd の md のページは、三つのライブラリ・やり方・アダプタ・テストコード・記録を止める（2026-12-24 に 0 になった）。cs の組み立て器で作るページ（図を描く部分がまだ無い）は知らせる |
 | 版のページが自分で印を持たない | §8.1 | 知らせる |
 | class に抽象を付けない | §8.5 | 止める |
 | 標準ライブラリは下位の組を必ず置く | §8.5 | 知らせる（該当無しの書き方を決めてから止める） |
@@ -857,6 +859,7 @@ UML 2.5.1（OMG formal/2017-12-05）では、要素はみな、ちょうど一�
 |---|---|---|
 | アダプタ | `<!--UML:interface 約束の名-->`（表のすぐ前） | 表の 2 列目からの見出し＝約束の操作。1 列目の行＝満たすもの（Realization。行の末尾の括弧書きは除いて読む）。「（満たすもの）では…」の章か、満たすものの名だけの章・小見出し（## か ###）＝その実現の中身 |
 | テストコード | `<!--UML:tests 約束の名-->`（制約が頭の文にだけあるときは `<!--UML:tests 約束の名 \| 制約の一文-->`） | 印のあとの最初の章の見出し＝使う前の制約。太字で始まる箇条＝使うときの条件。表の 1 列目の行＝確かめる場合 |
+| 記録（当ててみた結果） | `<!--UML:results 約束の名 \| 制約の一文-->`（版 1・Claude・2026-12-24） | 形はテストコードと同じに読む（§8.8 のテストコードの行の、印に一文があるもの）。図では「確かめた場合」「読むときの制約」と書く |
 | 記録 | `<!--UML:instances 型の名-->`（章が時の順でないときは `<!--UML:instances 型の名 \| 並び-->`） | 印のあとの章（「このページ」で始まる章の手前まで）＝同じ型の、時ごとの姿（InstanceSpecification）。並び＝時の順（二つ目の欄があればその並び）。🚧 試し（2026-12-19）：三つ目・四つ目の欄 `\| 種類 \| 関わり` は、型がその種類の役（role）で、役が関わりで決まることを言う。図には描かず（題から明らかなので。pjdhiro・2026-12-19）、図のプロパティと uml-model.json にだけ出す。今は influences-management の一枚だけ（調べの記録 `uml-conceptual-modeling/README.md` §9） |
 
 - アダプタは二種類（pjdhiro・2026-12-18）。ページのアダプタは、正本が md で HTML 一枚になり、種類は HTML の印。項目のアダプタは、正本が JSON の一項目で目次のページが畳んで並べ、種類は項目の `kind: adapter`。項目のアダプタの道具は、目次のページの `<!--UML:interface 約束の名-->` と JSON の項目から読み、ページに表を足さない（`uml_form_marks.py` の `JSON_ITEMS`）。

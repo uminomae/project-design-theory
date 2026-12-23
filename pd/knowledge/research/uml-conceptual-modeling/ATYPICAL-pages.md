@@ -101,7 +101,8 @@
 - **種類を直した三枚**：`ai-42days-1` は日付のある時期を順にたどるので記録、`ai-42days-3`・`ai-10x-2027` は主張や見立てを跡に照らすのでテストコード。どれも「やり方」になっていた。ノート集の分類（ログ・テスト）とも合う。DITA の型も、記録は `pdRecord`、二枚のテストコードは `concept` にした。
 - **印と図を置いた**：`ai-42days-1`〜`3`・`ai-10x-2027`・`site-history`・`site-history-2`・`business-design-syllabus`・`talent-management`・`wef-2027-skills`・`material-checklist`・`kaken-map`・`competency-frameworks`・`reading-directions`・`site-knowledge-type`。今の表と章から読めるように、道具の読み方を足した（設計書 §8.8）。
 - **版のページの印を外した**：`nonaka-complement-hs` は元のページの印を受けるので、自分の印と図を持たない（設計書 §8.1）。
-- **残り**：`site-evaluation` は、案内と並びが主な中身なので目次に当たりそうだが、テストコードと決まっている一枚なので、pjdhiro に聞く。cs の `creative-drivers`・`wave-vortex`・`research-history` は、組み立て器が別で、図を描く部分が無い（前の二枚は検索に出さない下書き）。正本が HTML だけの 12 枚と blog は、印の置き方が決まっていない。
+- **テストコードの定義を決めて、仕分け直した（同じ日のあと）**：テストコードは確かめるための物に限り、一度当ててみた結果は記録に入れる。アダプタとの境目は、当てたときに「こう読む」が返るか「合う・合わない」が返るか（設計書 §7.2・§5）。上でテストコードにした `ai-42days-3`・`ai-10x-2027` と、`competency-frameworks`・`wef-2027-skills`・`talent-management`・`kaken-map`・`site-knowledge-type`・`ldd-compare`・`vibe-to-code` を記録（`results` の印）へ、`site-evaluation` を目次へ移した。`nonaka-complement`・`method-frameworks`・`reading-directions` は、冒頭の問いが使う前と使うときに確かめることへ向くので、テストコードのまま。
+- **残り**：`business-design-syllabus` は、合う・合わないを返さず、Love駆動開発を授業の形に読み替えているので、アダプタに寄りそう。pjdhiro に聞く。言葉ごとの「段階でどう受け取られるか」の表は、伝えたいとおりに届くかを確かめる場合の並びとも読める。今は `mind-state-words` の項目のアダプタで、種類を替えるかは決めていない。cs の `creative-drivers`・`wave-vortex`・`research-history` は、組み立て器が別で、図を描く部分が無い（前の二枚は検索に出さない下書き）。正本が HTML だけの 12 枚と blog は、印の置き方が決まっていない。
 
 ## 判断のページ
 

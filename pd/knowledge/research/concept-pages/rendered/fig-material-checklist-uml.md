@@ -42,5 +42,5 @@
 <text x="658.0" y="296" font-size="15" text-anchor="start" fill="#0f172a">・I 分かりやすさ</text>
 <text x="913.0" y="296" font-size="15" text-anchor="start" fill="#0f172a">・J ほかのページとの整合</text>
 </svg>
-<figcaption>使う前の制約・見るもの・確かめる場合（ページの表から描いた図）</figcaption>
+<figcaption>読むときの制約・見るもの・確かめた場合（ページの表から描いた図）</figcaption>
 </figure>

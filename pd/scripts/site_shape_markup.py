@@ -41,7 +41,7 @@ HOW = {
     "entry": "HOME・このサイトについて・用語集・概論・心の現状分析手法のまとめ（＋llms.txt）", "measure": "スクリーナー",
     "pick": "カードや升目を絞り込む", "import": "小窓で呼ぶ側", "depend": "概念ページの台帳", "en": "<code>-en</code>",
     "tr": "<code>translations/</code>", "refine": "<code>-hs</code>・<code>-summary</code>"}
-MARKS = ("class", "operations", "interface", "tests", "instances")  # 論の概念の UML の印（設計書 §8.1）
+MARKS = ("class", "operations", "interface", "tests", "results", "instances")  # 論の概念の UML の印（設計書 §8.1）
 # component の図の矢：(から, へ): (線, 数の字の x, y, 寄せ)。箱の位置は READER-site-c4.md の SVG にある
 ARROWS = {
     ("map", "std-lib"): ("465,128 465,240", 455, 190, "end"), ("std-lib", "map"): ("515,240 515,128", 525, 190, "start"),

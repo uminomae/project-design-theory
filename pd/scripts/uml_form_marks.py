@@ -9,6 +9,7 @@
   確かめる場合を JSON の正本から組むページは、その一覧の印（JSON_CASES）から JSON の名を読む。
   約束を置いたアダプタがあれば、確かめる場合は、そのページのどれかの表の 1 列目と同じ並びでなければならない（片方だけ増えたら止める）。
   まだ無ければ止めず、対の約束が無いと知らせる。
+- 記録（当ててみた結果） <!--UML:results 約束の名 | 制約の一文-->：形はテストコードと同じに読む。場合は、もう確かめたもの（2026-12-24）
 - 記録 <!--UML:instances 型の名-->：印のあとの章（「このページ」で始まる章の手前まで）＝同じ型の、時ごとの姿
   （InstanceSpecification）。並び＝時の順。枠の値は見出しから読めないので、要る章にだけ <!--UML:slot 枠 = 値--> を手で置く。
 """
@@ -189,8 +190,9 @@ def table_groups(body):
 
 
 def tests(md):
-    raw = one(md, "tests")
-    rest = re.split(r"<!--UML:until .+?-->", after(md, "tests"), maxsplit=1)[0]  # 確かめる場合を読む終わり（2026-12-24）
+    kind = "results" if "<!--UML:results " in md else "tests"  # 当ててみた結果（記録・2026-12-24）も、同じ形で読む
+    raw = one(md, kind)
+    rest = re.split(r"<!--UML:until .+?-->", after(md, kind), maxsplit=1)[0]  # 確かめる場合を読む終わり（2026-12-24）
     name, _, said = (x.strip() for x in raw.partition("|"))
     if said:
         # 章の形（2026-12-18）：制約は印に書いた一文（頭の文にあり、形からは読めない）。確かめる場合は印のあとの ### の見出し、
@@ -396,6 +398,11 @@ def _note(x, y, w, h, fill="#ffffff"):
             f'fill="{fill}" stroke="{MID}" stroke-width="1.6"/>')
 
 
+def results(md):
+    """当ててみた結果（記録）。読む形はテストコードと同じで、場合は、もう確かめたもの（2026-12-24）"""
+    return {**tests(md), "ran": True}
+
+
 def draw_tests(t):
     """使う前の制約・使うときの条件・確かめる場合。三つとも、約束（«interface»）に付く注釈に書く（UML 2.5.1 §7.2.4・§7.6.4・2026-12-23）"""
     W, x0, w0, x1, w1 = 1200, 20, 540, 640, 540
@@ -407,7 +414,7 @@ def draw_tests(t):
         con_t = [_t(x0 + w0 / 2, 42 + 19 * i, c, fit(c, 15, w0 - 40)) for i, c in enumerate((con[:k], con[k:]))]
     else:
         con_t = [_t(x0 + w0 / 2, 52, con, fit(con, 17, w0 - 40))]
-    b = [_note(x0, 20, w0, 76, "#fffbea"), *con_t, _t(x0 + w0 / 2, 82, "使う前の制約", 14, fill=MUTE),
+    b = [_note(x0, 20, w0, 76, "#fffbea"), *con_t, _t(x0 + w0 / 2, 82, "読むときの制約" if t.get("ran") else "使う前の制約", 14, fill=MUTE),
          link(f"M{x0 + w0},58 H{x1}"),
          _box(x1, 20, w1, 76), _t(x1 + w1 / 2, 46, "«interface»", 15, fill=MUTE), _t(x1 + w1 / 2, 76, t["name"], fit(t["name"], 20, w1 - 30), weight="bold")]
     end = 96
@@ -422,7 +429,7 @@ def draw_tests(t):
                                                                  else "ページの番号の箇条から（長いものは切った）" if t.get("from_list")
                                                                  else "ページの章ごとの ### から" if t.get("from_groups")
                                                                  else "数や地図の正本から" if t.get("from_source") else "ページの表から")
-    rows.append(_t(x1 + 18, y, f"確かめる場合 {len(t['cases'])}", 16, "start", weight="bold"))
+    rows.append(_t(x1 + 18, y, f"確かめ{'た' if t.get('ran') else 'る'}場合 {len(t['cases'])}", 16, "start", weight="bold"))
     rows.append(_t(x1 + w1 - 24, y, note, 13, "end", fill=MUTE))
     if t.get("groups"):  # 差分テスト：章ごとの組。組の名の下に ### を並べる
         for g, hs in t["groups"]:
@@ -506,6 +513,8 @@ def draw_page(md, page=None):
         return draw_interface(interface(md))
     if "<!--UML:tests " in md:
         return draw_tests(tests(md))
+    if "<!--UML:results " in md:
+        return draw_tests(results(md))
     if "<!--UML:instances " in md:
         r = instances(md)
         return draw_instance_groups(r) if r.get("groups") else draw_instances(r)
@@ -587,12 +596,13 @@ def props(md, ktype=None):
                else "interface の印のあとの ### の章と、章ごとの表に共通の行" if a.get("from_heads")
                else "interface の印のすぐ後の形の約束の表（1 列目）と、説明書（help-doc）の名" if a.get("from_docs")
                else "interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し")
-    elif "<!--UML:tests " in md:
-        t = tests(md)
-        out = ["図の種類：UML のクラス図（約束に当てる、使う前の制約・使うときの条件・確かめる場合）",
-               check_kind or "ページの種類（ナレッジタイプ）：テストコード（tests の印）",
-               f"確かめる約束：「{t['name']}」", f"使う前の制約：「{t['constraint']}」",
-               f"使うときの条件：{len(t['conditions'])} 件", "確かめる場合：" + _q(t["cases"])]
+    elif "<!--UML:tests " in md or "<!--UML:results " in md:
+        ran = "<!--UML:results " in md
+        t = results(md) if ran else tests(md)
+        out = ["図の種類：UML のクラス図（約束に当て" + ("た結果。読むときの制約・見たもの・確かめた場合）" if ran else "る、使う前の制約・使うときの条件・確かめる場合）"),
+               check_kind or ("ページの種類（ナレッジタイプ）：記録（results の印）" if ran else "ページの種類（ナレッジタイプ）：テストコード（tests の印）"),
+               f"確かめ{'た' if ran else 'る'}約束：「{t['name']}」", f"{'読むとき' if ran else '使う前'}の制約：「{t['constraint']}」",
+               f"{'見たもの' if ran else '使うときの条件'}：{len(t['conditions'])} 件", ("確かめた場合：" if ran else "確かめる場合：") + _q(t["cases"])]
         src = ("tests の印の一文（制約）・数や地図の正本（場合）" if t.get("from_source")
                else "tests の印の一文（制約）・章ごとの同じ形の表（1 列目が場合、2 列目からの見出しが条件。章の名で組に分ける）" if t.get("from_table") and t.get("groups")
                else "tests の印の一文（制約）・印のあとの表の 2 列目からの見出し（条件）・表の 1 列目（場合）" if t.get("from_table")
@@ -600,6 +610,8 @@ def props(md, ktype=None):
                else "tests の印の一文（制約）・印のあとの章ごとの ### の見出し（場合。章の名で組に分ける）" if t.get("from_groups")
                else "tests の印のあとの「気をつけること」の箇条（制約）・ほかの太字の箇条（条件）・そのあとの表の 1 列目（場合）"
                if t.get("from_items") else "tests の印のあとの最初の章の見出し・太字で始まる箇条・表の 1 列目")
+        if ran:
+            src = src.replace("tests の印", "results の印")
     elif "<!--UML:instances " in md:
         r = instances(md)
         o = r.get("order") or ("読む順" if r.get("groups") else "時の順")

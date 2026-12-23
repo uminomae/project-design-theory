@@ -40,7 +40,7 @@
  },
  "uml": {
   "ai-collab/ai-10x-2027.html": [
-   "tests"
+   "results"
   ],
   "ai-collab/ai-42days-1.html": [
    "instances"
@@ -49,7 +49,7 @@
    "operations"
   ],
   "ai-collab/ai-42days-3.html": [
-   "tests"
+   "results"
   ],
   "ai-collab/ai-collab-en.html": [
    "operations"
@@ -130,7 +130,7 @@
    "class"
   ],
   "reader/competency-frameworks.html": [
-   "tests"
+   "results"
   ],
   "reader/comprehension-debt-term.html": [
    "class"
@@ -307,7 +307,7 @@
    "class"
   ],
   "reader/kaken-map.html": [
-   "tests"
+   "results"
   ],
   "reader/knowledge-boundaries.html": [
    "class"
@@ -325,10 +325,10 @@
    "class"
   ],
   "reader/ldd-compare-en.html": [
-   "tests"
+   "results"
   ],
   "reader/ldd-compare.html": [
-   "tests"
+   "results"
   ],
   "reader/ldd-concept-en.html": [
    "class"
@@ -559,7 +559,7 @@
    "interface"
   ],
   "reader/site-knowledge-type.html": [
-   "tests"
+   "results"
   ],
   "reader/site-multiview.html": [
    "interface"
@@ -589,7 +589,7 @@
    "class"
   ],
   "reader/talent-management.html": [
-   "tests"
+   "results"
   ],
   "reader/theory-frame.html": [
    "class"
@@ -631,7 +631,7 @@
    "class"
   ],
   "reader/vibe-to-code.html": [
-   "tests"
+   "results"
   ],
   "reader/vulnerability-questions.html": [
    "operations"
@@ -640,10 +640,10 @@
    "class"
   ],
   "reader/wef-2027-skills-en.html": [
-   "tests"
+   "results"
   ],
   "reader/wef-2027-skills.html": [
-   "tests"
+   "results"
   ],
   "reader/what-is-interpersonal-skills.html": [
    "class"
