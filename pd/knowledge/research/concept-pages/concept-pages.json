@@ -643,7 +643,7 @@
       "html": "pd/reader/creation-framework.html",
       "words": ["creation-framework"],
       "figure_now": "no",
-      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "yes", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"}
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"}
     },
     {
       "id": "insight",
@@ -746,7 +746,7 @@
       "type": "concept",
       "src": "pd/knowledge/research/consciousness/READER-consciousness.md",
       "html": "pd/reader/consciousness.html",
-      "words": [],
+      "words": ["consciousness"],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {}
@@ -757,7 +757,7 @@
       "type": "concept",
       "src": "pd/knowledge/research/consciousness-hypothesis/READER-consciousness-hypothesis.md",
       "html": "pd/reader/consciousness-hypothesis.html",
-      "words": [],
+      "words": ["mind-body-between"],
       "figure_now": "yes",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "yes", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {}
@@ -771,6 +771,17 @@
       "words": [],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "no", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "yes", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {}
+    },
+    {
+      "id": "lack",
+      "title": "欠けとは",
+      "type": "concept",
+      "src": "pd/knowledge/research/lack/READER-lack.md",
+      "html": "pd/reader/lack.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "no", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {}
     },
     {
@@ -1076,6 +1087,17 @@
         "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
         "definition": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"}
       }
+    },
+    {
+      "id": "development",
+      "title": "開発とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/development/READER-development.md",
+      "html": "pd/reader/development.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "no", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "yes", "neighbors": "yes", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {}
     },
     {
       "id": "compassion",

@@ -15,7 +15,7 @@
 <p class="fig-title"><b>角度のクラス図</b> <a class="info-i" href="#fig-angle-rotation-definition-props" aria-label="角度のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-angle-rotation-definition" data-zoom data-zoom-title="角度のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1084" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="クラス「角度」。性質は、読み方（どれだけ回ったかの量）・外角の和・cos と sin・一般角・弧度法・加法定理（回して、また回すと、回った量が足される）。下位の組「角度の顔」に回転の大きさ・図形の角・三角比・三角関数・弧度法・複素数の掛け算・e^iθ を並べ、オイラーの式・回転の掛け算・オイラーの等式がたたんだもの・代数学の基本定理と線で結び、制約は「顔ごとに別のものと読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1084" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「角度」のクラスがあります。性質は、「読み方」（どれだけ回ったかの量）、「凸多角形の外角の和」（一周すると一回転（360 度））、「cos と sin」（長さ 1 の棒を回した先の、横と縦の位置）、「一般角」（360 度を超える角も回った量）、「弧度法」（回った量を、半径 1 の円の上を進んだ道のりで測る）、「加法定理」（回して、また回すと、回った量が足される）、「古代の言い方」（二本の線の傾き・面の縮まり・線のあいだの隔たり）、「近代の定義の三つの群」（向きの違い・回転の量・平面の部分）、「ベクトルの角」（内積から arccos で決める（0 から π まで））です。下位の組「角度の顔」に、「回転の大きさ」「図形の角」「三角比」「三角関数」「弧度法」「複素数の掛け算」「e^iθ」が並びます。つながりの線が、「オイラーの式」（回る点の横と縦が波を描く様子と、e のときに回る角度が道のり θ になるわけ）、「回転の掛け算」（i を掛けると 90 度回ることを、一歩ずつ見る説明）、「オイラーの等式がたたんだもの」（単位円を基本に並べ直して、全体に通る見方を見渡す）、「代数学の基本定理」（このページの言い方で読める独立ページ）へ伸びます。読み違えを止める二つの制約の注があります：「顔ごとに別のものと読まない」「一つの定義だけを角度の全体と読まない」。">
 <rect width="1200" height="1084" fill="#ffffff"/>
 <rect x="300.0" y="110" width="600" height="606" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">角度</text>

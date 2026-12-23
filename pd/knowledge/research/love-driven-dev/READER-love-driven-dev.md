@@ -374,8 +374,7 @@ Love と呼びたいものは、目では見えません。第二部では、見
 
 <!--OPEN-->
 
-人は、世界から何を大事なものとして受け取っているのでしょうか。生き延びるための条件だけでしょうか。
-
+<a id="ldd-signals-why"></a>人は、世界から何を大事なものとして受け取っているのでしょうか。生き延びるための条件だけでしょうか。
 
 生き延びるための条件の代表は、お金や安全です。pjdhiro は、自分の例をこう話しています。
 
@@ -383,223 +382,86 @@ Love と呼びたいものは、目では見えません。第二部では、見
 
 お金は、生き延びるための条件に見えます。けれど、本人が追っていると思っていたものと、本当に気にしていたものが、違っていました。人が受け取っている信号は、一つではなさそうです。
 
-<a id="ldd-signals"></a><strong>pjdhiro の見方：</strong>多分、人間には信頼の信号を処理するような系があって重視されてる。物質的な生存とは別の。自殺もできるくらい。
-
-[「意識とは」](https://uminomae.github.io/project-design-theory/as/)は、人が世界から何を大事なものとして拾うかに、二つの方向があると置いています。生き延びられるかどうか（生存）と、つながっていられるかどうか（信頼）です。二つは同時に働き、入り込み合っています。pjdhiro の見方の、物質的な生存とは別の系は、この信頼の方向にあたります。この信頼の方向は、第四部で、[Love と呼ばれる感情に似ているもの](#ldd-part4-premise)として見ていきます。
+[「意識とは」](https://uminomae.github.io/project-design-theory/as/)は、人が世界から何を大事なものとして拾うかに、二つの方向があると置いています。生き延びられるかどうか（生存）と、つながっていられるかどうか（信頼）です。この信頼の方向は、第四部で、[Love と呼ばれる感情に似ているもの](#ldd-part4-premise)として見ていきます。
 
 言葉や数値のような記号は一列に並んでいるので、記号で受け取ると、生存の値は分かっても、信頼の値は未知のまま残ることがあります。そのとき湧く違和感の出どころは、記号の上には見当たりません。
 
+この章の本文は、別のページに分けました。
+
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="https://uminomae.github.io/project-design-theory/as/">
+<a class="reader-linkcard glow-link" href="survival-trust-signals.html#ldd-signals">
 <img class="reader-linkcard__thumb" src="../assets/thumbs/awareness-space.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">意識とは</span><span class="reader-linkcard__sub">人は何で世界を切り取っているか。生存と信頼の信号から、意識という名前を当てた渦を見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/as</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">生存と信頼の信号とは：切り取り方は、受け取る側で決まる</span><span class="reader-linkcard__sub">なぜ、生存とは別に信頼を置くのか。二つの入り込み合いと、記号に乗りきらない値。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/survival-trust-signals.html#ldd-signals</span></span>
 </a>
 </div>
 
-<details><summary>詳しく — なぜ、生存とは別に、信頼を置くのか</summary>
-
-「意識とは」は、生存の方向では脅威・安全・地位・資源を、信頼の方向では愛着・所属・信頼・間主観性（人と人のあいだで、経験や意味が分かち合われること）を見ています。なぜ、生存とは別に、信頼を置くのでしょうか。pjdhiro は、精神分析や発達心理学、神経伝達物質、神経経済学の本などから、頭では知識を持っていました（[影響を受けた心理学](influences-psychology.html)）。その中で、次の体験をしています。
-
-<strong>pjdhiro の体験：</strong>メタ認知の最終でウロボロスのように見る私と見られる私が生まれる時、そこにしっくり感はなくて、どちらかというと見る私とは別の、頭頂の先の臍の緒のようなケーブルの先に宇宙のような安定感をあたえる何か、存在があるかのような感覚がある。
-
-この安定感は、生き延びるための条件をそろえて得られるものとは、別のものに見えます。pjdhiro は、この安心感を生む存在への想いを、人は信頼と読んで切り取っているのかもしれない、と見ています（本人の言葉は、「Love と呼びたいものは、どういう面を持つか」の章の「[ずれを知らせる物差し](#ldd-love-scale)」に）。
-
-「生存と信頼の信号」は、便宜上の呼び名です。pjdhiro は、厳密には、闘争と逃避の生存の信号と、信頼と嫌悪のような快・不快の精神的な信号ではないか、と見ています。研究の側には、この二つとちょうど同じ線で分けたものは見当たらず、信号の数も一つには決まっていません。人と人のあいだで働く信号（間主観性）の手がかりとして、二人の脳や体の活動の同期を測る研究は増えていますが、それを間主観性の指標と読めるかには議論があり、読み方は決着していません。調べたことは、[「意識とは」](https://uminomae.github.io/project-design-theory/as/)の畳み「なぜ、生存とは別に信頼を置くのか」と、調べの記録にあります。
-
-</details>
-
-<details><summary>詳しく — 一列の記号では、信頼の値が見えない</summary>
-
-言葉や数値のような記号は、一列に並んでいます。pjdhiro の見立てでは、人は生存と信頼の二つの値を見込んで（予測して）います。受け取るのが一列の記号だと、「生存についての値は同意、しかし、信頼側の値は未知、など」ということが起こります。
-
-<strong>pjdhiro の見方：</strong>…過剰に生存に関する欲求を追い求めると信頼を損なうのではないかという違和感が湧く
-
-その違和感の出どころは、記号の上には見当たりません。それでも、その違和感を閉じずに、開いたまま抱えておくことはできます。
-
-</details>
-
-<details><summary>詳しく — 二つは、取り違えられ、入り込み合っている</summary>
-
-章の頭の、お金を追っていたつもりが人との間での自分の位置を気にしていた、という例のように、生存と信頼の二つは、本人の中でいつも見分けられているとは限りません。信頼の側の問題を、生存の側の達成で解こうとして苦しくなるのも、二つが取り違えられている場面の一つです。事業でいえば、「事業の言葉は、どこで誤解されるか」の章の価値創造の段の[利益と長期の問い](business-words.html#ldd-profit)がその例です。
-
-</details>
-
-<details class="pd-column"><summary>認知の届かないところは、いつもある</summary>
-
-目に見える光の幅にも、ものの見方の広さにも限りがあり、認知の届かないところはいつもあります。光では見えない質量は、銀河の外側で光るガスの回り方から推し量られました。記号の上では 0 と出るところは、この、光では見えない質量のようなもの、とたとえられるかもしれません。見えなくても、体は何かを受け取っているのかもしれません。
-
-</details>
+<!--MOVED-ANCHORS:survival-trust-signals.html-->
 
 ## 信号は、体の内側から湧く
 
 <!--OPEN-->
 
-前の章で、記号の上に出どころの見えない違和感が湧く、と見ました。その違和感は、どこから来るのでしょうか。
+<a id="ldd-body-why"></a>前の章で、記号の上に出どころの見えない違和感が湧く、と見ました。その違和感は、どこから来るのでしょうか。
 
-苛立ちや不安が湧くと、人は、それを起こした相手や出来事を探します。2019 年の論文に、こんな実験があります。大学生の半分は五時間以上食べずに、残りの半分は一時間以内に食事をしてから、研究室に来ました。単調な課題の途中で、画面がパソコンの故障を装って止まります。入ってきた実験者は「何をしたの？　どのキーを押したの？」と尋ね、課題は初めからやり直しだと告げます。実験者の振る舞いは、誰に対しても同じです。それでも、空腹で来た学生は、先に自分の気持ちに目を向ける課題をしていなければ、憎しみのような強い不快をより多く感じ、実験者をより「決めつける人」と評しました（この評し方の結果は、著者たち自身が予備的なものとしています）。先に気持ちに目を向けていた学生では、空腹による差は出ませんでした。
+苛立ちや不安が湧くと、人は、それを起こした相手や出来事を探します。けれど、その出どころの一部は、空腹のような、体の内側の信号かもしれません。
 
-家庭の中でも、同じ向きのことが測られています。107 組の夫婦が三週間、毎晩寝る前に血糖を測り、配偶者に見立てた人形に、その日の腹立ちに応じて針を刺すと、血糖の低い夜ほど、刺す針が多くなりました。違っていたのは相手でなく体の状態で、苛立ちの出どころの一部は、空腹という体の内側の信号だったようです。体の内側の信号が、誰への何の感じなのかは、その場で読まれ、読み違えられることもあります。
+[「意識とは」](https://uminomae.github.io/project-design-theory/as/)は、信号の出どころを、体が自分の内側の状態を受け取る感覚に置いています。体の内側の感覚は、言葉になる前に、快いか不快か、落ち着いているか高ぶっているか、くらいのぼんやりした感じとして届きます。違和感の出どころが記号の上に見当たらないのは、このためかもしれません。Love と呼びたいものを、言葉や数値の上に探しても見つけにくいのも、同じわけなのかもしれません。
 
-その信号が、体と意識のあいだでどう結ばれているのかを、pjdhiro は神経現象学で確かめたいところとして、次の問いを置いています。問いの中の「メタ認知の対象」と「包容」は、前提知識のページ「[自我の発達段階とは](developmental-stages.html#どこまでを包容しているか)」で、段階を分ける軸として使っている語です。何を対象として観られるかと、どこまでを分けずに抱えていられるか、です。
+この章の本文は、別のページに分けました。
 
-<a id="ldd-body"></a><strong>pjdhiro の問い：</strong>メタ認知の対象と包容に対して、身体と意識を結ぶ信号がどのようなものか？これは心と体の接続点の謎と絡むとても重要なこと。
-
-[「意識とは」](https://uminomae.github.io/project-design-theory/as/)は、作業の枠組み（意識を四つの層に分けて書く見立て）で、信号の出どころを、体が自分の内側の状態を受け取る感覚に置いています。心拍や呼吸、内臓の具合を受け取るこの感覚は、内受容感覚と呼ばれます。脳は、瞬間ごとに体の状態を先に予測し、届いた信号でその予測を直していく、と考える研究があり、この見方では、信号として目立つのは予測とのずれです。体の内側の感覚は、言葉になる前に、快いか不快か、落ち着いているか高ぶっているか、くらいのぼんやりした感じとして届きます。違和感の出どころが記号の上に見当たらないのは、このためかもしれません。Love と呼びたいものを、言葉や数値の上に探しても見つけにくいのも、同じわけなのかもしれません。
-
-<details><summary>詳しく — 信号は、予測とのずれとして目立つ</summary>
-
-この問いは、[「意識とは」](https://uminomae.github.io/project-design-theory/as/)で、神経現象学の研究と照らし合わせて調べ始めたところです。
-
-体は、心拍や呼吸、内臓の具合のような内側の状態を、いつも受け取っています。この感覚は内受容感覚と呼ばれ、体の生理的な状態の感覚と定義されています（Seth 2013 年。Seth は、Craig 2002 年の定義として引いています）。「意識とは」の作業の枠組みは、信号の出どころをここに置いています。意識は、抽象的な考えから始まるのでなく、体の状態の上に立ち上がる、という見方です。
-
-体の内側の感覚の多くは、予測でできている、と考える研究があります（Barrett と Simmons 2015 年、Seth 2013 年）。脳は、瞬間ごとに体の状態を先に予測し、体から届いた信号で、その予測を直していきます。この見方では、信号として目立つのは、予測と、受け取ったものとのずれです。
-
-ずれの全部が、意識に上るわけではありません。研究は、予測とのずれが見過ごされることもあると書いています（Barrett と Simmons 2015 年）。「意識とは」の作業の枠組みも、ずれの多くは気づかれないまま吸収され、一部だけが先へ送られる、と置いています。
-
-体の内側の感覚は、ふつう、快いか不快か、落ち着いているか高ぶっているか、くらいの大まかな感じとして経験される、とも書かれています（Barrett 2017 年）。言葉になる前に、ぼんやりした感じとして届く、ということです。同じ研究は、体の内側の同じ感覚にもいくつもの原因がありえ、脳がそれまでに覚えた概念でその場ごとに感覚を読み分けて情動をつくっている、と考えています（Barrett 2017 年）。章の頭の、空腹の不快さが家族への苛立ちとして感じられる例は、この見方に近いものです。
-
-予測とのずれと、人が感じる欠けは、書き方の水準も、時間の尺度も違います。予測とのずれは、瞬間ごとの脳の働きを外から説明するために、モデルが置く量です。欠けは、本人が何かが足りないと内側から感じる経験で、本人が気づける長さの時間の話です。前の章の pjdhiro の見立て（人は生存と信頼の二つの値を見込んでいる）も、気づける長さの時間の話です。同じように「先に見込む」形をしていますが、二つがどうつながるのかは、まだ分かっていません。
-
-<details><summary>詳しく — 測られたものと、感じたものは、食い違うことがある</summary>
-
-体の内側に注意を向ける訓練を長く積んだ瞑想者でも、自分の心拍を感じ取る課題の成績は、訓練していない人より良くありませんでした。それでも瞑想者は、訓練していない人より、自分の成績を良いと評価し、課題を易しいと感じていました（Khalsa ら 2008 年）。体の内側の感覚については、感じ取りの正確さと、自分の感じ取りへの評価と、その評価が当たっているかの気づきを、別々のものとして分ける研究もあります（Garfinkel ら 2015 年）。
-
-一人称で感じていることと、外から測られることは、いつも重なるとは限りません。二つを照らし合わせる研究（体験の記述と神経の測定を突き合わせる神経現象学など）を、[「意識とは」](https://uminomae.github.io/project-design-theory/as/)で調べ始めたところです。
-
-</details>
-
-</details>
-
-<details><summary>出典</summary>
-
-<!--REF:神経と情動-->
-
-出典：[Seth (2013)](https://doi.org/10.1016/j.tics.2013.09.007) "Interoceptive inference, emotion, and the embodied self", *Trends in Cognitive Sciences* 17:565（[サセックス大学の機関リポジトリにある誌面の PDF](http://sro.sussex.ac.uk/id/eprint/49586/1/SethInteroceptive.pdf) で本文照合済。内受容感覚の定義（Craig 2002 を引く）と内受容の推論 p.565、予測とのずれで直す箇所 p.566 の Box 1、図 2 p.568）／[MacCormack & Lindquist (2019)](https://doi.org/10.1037/emo0000422) "Feeling hangry? When hunger is conceptualized as emotion", *Emotion* 19(2):301（[著者のサイトに置かれた Online First 版の PDF](https://static1.squarespace.com/static/5b46330c5417fc0e0e8ede63/t/5c9bb953652dea139b99a537/1553709396008/MacCormack%26Lindquist_Emotion_2018.pdf) で本文照合済。Study 3 の方法〔五時間以上の絶食・パソコンの故障を装う場面・実験者の言葉〕と結果〔空腹の操作を確かめられた参加者の主分析で、気持ちに目を向けなかった空腹の組の、強い不快の自己評定の平均が高い。実験者の評し方の結果は予備的とする断り〕。頁は Online First 版のもの）／[Bushman, DeWall, Pond & Hanus (2014)](https://doi.org/10.1073/pnas.1400619111) "Low glucose relates to greater aggression in married couples", *PNAS* 111(17):6254（米国国立医学図書館の PMC にある [PMC4035998](https://pmc.ncbi.nlm.nih.gov/articles/PMC4035998/) で本文照合済。107 組・21 日・夜の血糖と針の数。相関の研究で、著者の結びは低い血糖が一つの要因かもしれない、という控えめなもの）／[Barrett & Simmons (2015)](https://doi.org/10.1038/nrn3950) "Interoceptive predictions in the brain", *Nature Reviews Neuroscience* 16:419（米国国立医学図書館の PMC にある著者稿 [PMC4731102](https://pmc.ncbi.nlm.nih.gov/articles/PMC4731102/) で本文照合済。誌面の頁番号が無い稿）／[Barrett (2017)](https://doi.org/10.1093/scan/nsw154) "The theory of constructed emotion: an active inference account of interoception and categorization", *Social Cognitive and Affective Neuroscience* 12(1):1–23（[PMC5390700](https://pmc.ncbi.nlm.nih.gov/articles/PMC5390700/) の全文で本文照合済。概念で感覚を分類して情動をつくる箇所は「The computational architecture of the brain is a conceptual system plus pattern generators」の節、同じ感覚にいくつもの原因がありうる箇所は脚注 14）／[Khalsa ら (2008)](https://doi.org/10.1111/j.1469-8986.2008.00666.x) "Interoceptive awareness in experienced meditators", *Psychophysiology* 45(4):671（米国国立医学図書館の PMC にある著者稿 [PMC2637372](https://pmc.ncbi.nlm.nih.gov/articles/PMC2637372/) で本文照合済。心拍の検出に群の差が無かったことは要旨と結果の節、成績と難しさの自己評価は結果の節）／[Garfinkel ら (2015)](https://doi.org/10.1016/j.biopsycho.2014.11.004) "Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness", *Biological Psychology* 104:65（[サセックス大学の機関リポジトリにある誌面の PDF](http://sro.sussex.ac.uk/id/eprint/52974/1/Garfinkel_-_KnowingYourOwnHeart.pdf)（CC BY-NC-ND 3.0 の公開）で本文照合済。三つの次元の区別 p.65 の要旨）。
-
-</details>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="survival-trust-signals.html#ldd-body">
+<img class="reader-linkcard__thumb" src="../assets/thumbs/awareness-space.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">生存と信頼の信号とは：信号は、体の内側から湧く</span><span class="reader-linkcard__sub">空腹と苛立ちを測った研究と、体の内側の感覚。予測とのずれと、人が感じる欠けは、どう違うのか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/survival-trust-signals.html#ldd-body</span></span>
+</a>
+</div>
 
 ## 信号と考えがずれると、欠けを感じる
 
 <!--OPEN-->
 
-人は、何かが足りない、合わない、と内側から感じることがあります。何が合わないのかを言葉にできないまま、退避を決めた例があります。
+<a id="ldd-kesson-why"></a>人は、何かが足りない、合わない、と内側から感じることがあります。その欠けは、どんなときに感じられるのでしょうか。
 
-1980 年代に、クラインたちは、火事の現場で指揮をとる消防士に、どう判断したのかを聞き取りました。ある隊長は、家の一階で、見えている炎に水をかけても思ったように効かず、部屋が異様に熱く、異様に静かなことに気づきました。何が起きているのかは分からないまま、隊に家から出るよう命じました。出て一分もしないうちに、床が抜けました。火元は、隊長が思ってもいなかった地下にありました。隊長は、この判断を「第六感」によるものだと話しています。隊長の考えの中には、地下の火はありませんでした。それでも、何かが合わないことは受け取られていた、とこの読み物は読みます。
-
-その欠けを、pjdhiro は体でどう感じているのでしょうか。
-
-<a id="ldd-kesson"></a><strong>pjdhiro のたとえ：</strong>欠損駆動思考と呼んでいる私の体感をたとえるなら、虚軸に値があって、しかも、認知上は 0 の直観です。
-
-虚軸は、もとの数直線と直角に立つ軸で、その値は、もとの軸の上で測ると 0 になります。地図の上から高さを測ると、どれほど高い山でも 0 と出るのと似ています。言葉や数値で測ると 0 なのに、体は何かを受け取っている、というのが、このたとえの形です。
-
-隊長の頭の中の家の地図には、地下からの火がありませんでした。その地図の上で、炎と水と熱を見比べても、地下の火はどこにも出てきません。地図の上では 0 です。それでも、熱さと静けさは、地図に無い向きから届いていました。体の感じがいつも当たる、という話ではありません。ここで見ているのは、受け取ったものに、考えの地図の上で置き場が無かった、という形です。
-
-考えや心と、体で湧く信号とが別々になるとき、人は何かが欠けていると感じやすくなる、と pjdhiro は見ています。[「欠損駆動思考」](https://uminomae.github.io/project-design-theory/ks/)は、この欠けを欠損と呼んでいます。欠損は一つの文で定めず、pjdhiro の言い方を、欠損の面として並べています。上のたとえもその一つで、ほかに「実軸で認知したものの中に、ゼロだからゼロと定義されて、無意味・無価値のように扱われたものが、実は虚軸で意味があった。そんなことが　欠損だと思います」「違和感や欠けを感じること。その一つとして誤差がある。」などがあります。欠損は、予測との誤差で気づかれるものでもあります。
-
-誤差は、予想していた値と起きた値の差をとる、引き算です。欠損駆動思考をどう言えばよいかを Claude と探していた途中で、話が進まなくなったことがあります。どこで詰まっていたのかを、pjdhiro はあとからこう振り返っています。
-
-<a id="ldd-subtraction"></a><strong>pjdhiro の振り返り：</strong>私は引き算をしていた。でもしっくりこなかった。一次元の数直線じゃないのに、Claude はそう解釈してしまって話が進まなくなった。
-
-一次元の数直線の上で引き算をすると、直角に立つ軸の値は、差に出てきません。数直線の外の引き算は、欠損駆動思考の章「[「私は引き算をしていた。数直線の外で。」](https://uminomae.github.io/project-design-theory/ks/#ks-subtraction)」に並べています。
+考えや心と、体で湧く信号とが別々になるときに、感じやすくなるのかもしれません。
 
 欠けは、生存と信頼の信号の見込みと経験がずれたときに感じられるのかもしれません。Love と呼びたいものが駆動しているから、人は受け身でこの欠けを感じてしまう、のかもしれません。
 
+この章の本文は、別のページに分けました。
+
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="https://uminomae.github.io/project-design-theory/ks/">
+<a class="reader-linkcard glow-link" href="lack.html#ldd-kesson">
 <img class="reader-linkcard__thumb" src="../assets/thumbs/kesson-space.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">欠損駆動思考</span><span class="reader-linkcard__sub">違和感・未定義要件・弱いシグナルを、問いとして扱う思考。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ks</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">欠けとは：何が合わないのかを、言えないまま感じる</span><span class="reader-linkcard__sub">言葉にできないまま退避を決めた隊長の例と、虚軸のたとえ。欠けから構想が始まるときと、逸れるとき。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/lack.html#ldd-kesson</span></span>
 </a>
 </div>
 
-<details><summary>詳しく — 欠けから、構想や計画が始まる</summary>
-
-欠けは、やがて解くべき問題になります。pjdhiro は、構想や設計、計画はここから始まり、その先の問題解決は経営学がこれまで扱ってきた範囲だと見ています。
-
-欠損駆動思考は、欠けている感じや違和感などを駆動源にする思考や精神の構えです。その範囲や構造、プロセスは、いまも探索中です。
-
-欠損駆動思考は、誤差を問いとして拾う態度とも、見えている面とは別の向きに何かがあると感じていることとも言えます。これは、Love駆動開発に要る考え方の一つなのかもしれません。人が認知できないものに触れる手段は、ほかにもあるかもしれません。
-
-<a id="ldd-hold"></a>「欠損駆動思考」は、欠損に気づいたとき、すぐに答えを出さず、問いのまま持ち続けることを、抱持と呼んでいます。抱持の定義と、それを支えるものは、独立ページ「[抱持とは](holding.html)」にまとめています。
-
-</details>
-
-<details><summary>詳しく — 虚軸と、存在の軸</summary>
-
-虚軸がなぜもとの数直線と直角に立つのかは、前提知識のページ「[回転の掛け算とは](rotation-multiplication.html)」にあります。直角に立つ軸の値は、もとの軸の上で測ると 0 になります。
-
-pjdhiro は、「考えて決める」行動の軸と直角に、存在の軸が立っているかもしれない、と見ています。言葉や数値の記号は、「考えて決める」軸の上に並ぶものです。この部の最初の章「[人は、生存と信頼の信号で世界を切り取る](#人は生存と信頼の信号で世界を切り取る)」のコラムで、記号の上では 0 と出るところでも体は何かを受け取っている、と書いたのは、この 0 のことです。
-
-数には出ないこの大きさを、人は大事なものとして感じることがあります。pjdhiro は、この虚軸の値が、人類にとっての価値でもあると見ています。経営学が「価値創造」と呼んできたものと、ここでつながります。
-
-</details>
-
-<details><summary>詳しく — なぜ、0 のところに何かを感じるのか</summary>
-
-「Love を重力に重ねると、何が見えてくるのか」の章の[見えない中心を、自分を分けて見る](#ldd-center)で触れた「先が見えないのに、安定する」の安定感も、この 0 のところで受け取っている大きさなのかもしれません。
-
-<strong>pjdhiro の見方：</strong>なぜゼロに虚軸を観れるのか？は、臍の緒の安定感は感じているから、というのは一つだし、全てかもしれない。だから「意識とは」で生存と信頼の信号について追っていた。その信号がゼロの場所で湧いてしまうとしたら何？と思うことが、欠損への気づきだと思う。
-
-</details>
-
-<details><summary>出典</summary>
-
-章の頭の隊長の例について、報告書は、熱と音と水がふだん連れ立って動く形からのずれが手がかりだった、と読んでいます。
-
-<!--REF:意思決定とバイアス-->
-
-出典：[Klein, Calderwood & Clinton-Cirocco (1988)](https://apps.dtic.mil/sti/pdfs/ADA199492.pdf) *Rapid Decision Making on the Fire Ground*, Technical Report 796, U.S. Army Research Institute（[Internet Archive の Wayback にある DTIC の PDF の記録](https://web.archive.org/web/20240216151226/https://apps.dtic.mil/sti/pdfs/ADA199492.pdf)（2024 年 2 月 16 日）で本文照合済。隊長が家から出るよう命じ、床が抜け、火元が地下だったこと、「第六感」、熱と音と水の形からのずれが手がかりだったという読みは p.13、聞き取りの要約は付録 B の Incident Summary #4 p.B-8）。
-
-</details>
+<!--MOVED-ANCHORS:lack.html-->
 
 ## 価値は、受け取る人の意識で生まれる
 
 <!--OPEN-->
 
-pjdhiro は、この探究で、少なくとも「価値創造とは何か」には答えられると考えていました。では、価値は、どこで生まれるのでしょうか。
+<a id="ldd-value-why"></a>pjdhiro は、この探究で、少なくとも「価値創造とは何か」には答えられると考えていました。では、価値は、どこで生まれるのでしょうか。
 
-まず浮かぶ答えは、商品の中です。作り手が商品に価値を込める、と考えるのがふつうです。その考えでは説明しにくいことが、曲を聞くときに起こります。何度も聞いてきた曲が、失恋したあとに聞くと、急に胸に刺さることがあります。曲の音は一音も変わっていません。変わったのは、聞く人の中で湧くものです。
-
-<a id="ldd-value"></a><strong>pjdhiro の見方：</strong>価値は顧客の意識で生まれる。その前段の信号によって。
-
-価値は曖昧な言葉で、性質の違うものが一つの語に混ざっています。[「創造とは」](https://uminomae.github.io/project-design-theory/cs/)が置く創造の過程、場 → 波 → 縁 → 渦 → 束 を、受け取る側に当てはめて、章の頭の曲でたどってみます。曲は、聞く人と出会う縁の段で、信号が湧くきっかけになります。胸に刺さっているのは、湧いたいくつもの信号を、意識がひとまとまりの大事なものとして受け取っている渦の段で、価値を感じている状態です。「名曲だ」という評判や売れた数は、言葉や数になった束です。曲は変わらず、聞く人の場が、失恋で変わりました。同じ曲との出会いから、前とは違う渦が巻いたことになります。こう見ると、作り手が込めることと、聞く人の意識で感じることは、一続きの動きと読めます。ふだん「価値」と言うときは、縁のきっかけ、渦の状態、言葉や評価や価格になった束が一つの語に重なっていて、どこで何が起きているのかが見えにくくなっています。
+何度も聞いてきた曲が、失恋したあとに聞くと、急に胸に刺さることがあります。曲の音は一音も変わっていません。変わったのは、聞く人の中で湧くものです。
 
 価値も、Love と呼びたいものと構造が似ていて、言葉にしづらい信号のまとまりなのかもしれません。
 
-<details><summary>詳しく — 受け取る側の、五つの段</summary>
+この章の本文は、別のページに分けました。
 
-作り手が商品に価値を込めることも、実際に起きています。込めることと、顧客の意識で感じることがどうつながるかを見るために、「価値」という言葉を分けておきます。「創造は、どんな形をしているのか」の章の畳み「[言葉は、波間に見えた渦の名前](ldd-creation.html#ldd-vortex)」で見た、[「創造とは」](https://uminomae.github.io/project-design-theory/cs/)が置く創造の過程、場 → 波 → 縁 → 渦 → 束 を、受け取る側に当てはめてみると、たとえば次のように分けられます。
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="value.html#ldd-value">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">価値とは：価値は、受け取る人の意識で生まれる</span><span class="reader-linkcard__sub">作り手が込めることと、受け取る人が感じることは、どうつながるのか。創造の五段階を、受け取る側に当てはめる。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/value.html#ldd-value</span></span>
+</a>
+</div>
 
-- 場：顧客が生きている状況、関係、知っていること、価値観。世界や時代、文化のような広いものも含みます。
-- 波：場の中に差が生まれ、顧客と製品に分かれます。需要と供給のように、求める側と差し出す側が向かい合います。
-- 縁：顧客と製品が出会うところです。出会うと、顧客の中に前段の信号が湧きます。商品やサービス、作り手が込めたものは、ここで価値を感じるきっかけになります。
-- 渦：湧いたいくつもの信号を、意識がひとまとまりの大事なものとして受け取っているところです。価値を感じている状態です。
-- 束：言葉や評価や価格になり、人のあいだで共有されたものです。価値を言い表したものです。
-
-どう感じるかは、顧客が生きている場によって変わります。
-
-</details>
-
-<details><summary>詳しく — 五つの段を、ここまでの章から</summary>
-
-顧客が何を知り、何を当たり前と感じているかは、場の中で育ちます。社会の側が何を認識しているかで、同じ製品に感じられる価値も変わります（[儲けることと、価値を認識できること](ldd-input.html#ldd-profit-aware)）。
-
-波は、分かれることです。同じ場の中に差が生まれることで、顧客と製品が、求める側と差し出す側として向かい合います。
-
-縁で湧く信号は、[人は、生存と信頼の信号で世界を切り取る](#ldd-signals)の章で見た、[「意識とは」](https://uminomae.github.io/project-design-theory/as/)が置く二つの方向の信号です。体の層で湧き、意識がそれを受け取ります。
-
-渦について言えば、価値は、「信号と考えがずれると、欠けを感じる」の章の畳みで見た虚軸の値も含めて、たくさんの軸があり、形容詞と同じくらいの数の軸の総合なのかもしれません。
-
-束になった言葉や価格は、また場の一部になり、次の出会いや、作り手の込め方にも入り込みます。
-
-五つの段は、一度で順に進むとは限りません。同時に走り、互いに入り込み合っています。作り手の側にも同じ五つの段があるとすると、二つの渦が縁で出会う、と見ることもできるかもしれません。
-
-</details>
+<!--MOVED-ANCHORS:value.html-->
 
 <!--TURN-->
 
 第三部では、人が世界をどう解釈しているかを見ました。ここまでで、問いを立て、駆動源を Love と呼びたいものと見て、その手がかりを、似た形と、人の受け取り方に探してきました。
 
-第四部と第五部では、Love と呼びたいものに進む前に、信頼とは何か、安心とは何かの二つに答えていきます。pjdhiro は、信頼と安心が Love の定義にも関わると見ています。第四部で心の前提を置き、第五部で、似たものとの違いを心理学の論のいくつかの視点から見て、輪郭を並べ、段階や性格の見方で見直します。
+第四部と第五部では、Love と呼びたいものに進む前に、信頼とは何か、安心とは何かの二つに答えていきます。pjdhiro は、信頼と安心が Love の定義にも関わると見ています。第四部で心の前提を置きます。似たものとの違い、信頼と安心の輪郭、段階や性格の見方での見直しは、第五部から案内する「[信頼とは](trust.html)」の章で見ます。
 
 <!--/TURN-->
 
@@ -625,7 +487,7 @@ pjdhiro は、この探究で、少なくとも「価値創造とは何か」に
 
 比べる前に、心の前提を五つ置きます。どれも、このあとの比べで使います。はじめの二つの章（無意識、信頼や愛の感じの発生源）では、信頼や愛の感じのいくらかが、本人の意識していない型から来ることを見ます。自分の感じを自分で見分けにくい理由の一つです。三つめの章（防衛）では、心が不安や苦痛から自分を守る動きを持ち、その動きが本人には見えないことを見ます。受容・不安・信仰・理想化を信頼と比べるときに使います。四つめの章（防衛がゆるむ状況）では、共感や抱えられることのように、守りをほどく側を見ます。安心・依存・愛着と比べるときに使います。五つめの章（発達の段階）では、何が脅威に見えるかが育ちとともに変わることを見ます。何があれば安心か、似た感じをどこまで分けられるかも、段階で違って見えます。
 
-前提の五つの章は、論の概説を、一つずつ例から入って置いたものです。心理学の論を知っている人は、「信頼とは」の「[信頼と似た感じは、なぜ見分けにくいのか](trust.html#ldd-discern)」の章へ進んでください。論を知らない人は、章の終わりの「出典」から、原典と、日本語訳のあるものはその訳へ辿れます。
+前提の五つの章は、論の概説を、一つずつ例から入って置いたものです。心理学の論を知っている人は、「信頼とは」の「[信頼と似た感じは、なぜ見分けにくいのか](trust.html#ldd-discern)」の章へ進んでください。論を知らない人は、分けた先のページの「出典」から、原典と、日本語訳のあるものはその訳へ辿れます。
 
 <!--/PARTLEAD-->
 
@@ -650,188 +512,86 @@ pjdhiro は、この探究で、少なくとも「価値創造とは何か」に
 
 <!--OPEN-->
 
-人は、ある人を信頼したり、好きになったりします。その感じは、目の前の相手を見て、そのつど生まれているのでしょうか。
+<a id="ldd-source-why"></a>人は、ある人を信頼したり、好きになったりします。その感じは、目の前の相手を見て、そのつど生まれているのでしょうか。
 
-作曲家のベルリオーズは、パリに来たイギリスの劇団の『ハムレット』で、オフィーリアを演じたハリエット・スミスソンを見ました。回想録のその章の見出しには「死ぬほどの恋」とあります。彼女の演技が自分の想像と心に与えたものは、シェイクスピアから受けた衝撃にしか比べられない、とベルリオーズは書いています。翌日には『ロミオとジュリエット』の上演が告げられ、その舞台の第三幕で「ああ、私はもうだめだ」と思ったそうです。そのころのベルリオーズは、英語をひと言も知らず、シェイクスピアも仏訳の霧ごしにしか見えていなかった、とも書いています。舞台の言葉も分からないうちに、恋は始まっていました。回想録は、スミスソンが五年後に妻になった、と書いています。
+作曲家のベルリオーズは、英語をひと言も知らないまま、イギリスの劇団の『ハムレット』でオフィーリアを演じた俳優に恋をした、と回想録に書いています。舞台の言葉も分からないうちに、恋は始まっていました。フロイト、クライン、ユングは、信頼や愛の感じのいくらかが、目の前の相手からだけでなく、本人が意識していない型から来る、と書いています。
 
-前の章の pjdhiro の言葉は、信頼や愛の定義に関わる発生源として、フロイトの転移、クラインの対象関係、ユングの元型を挙げていました。pjdhiro は、影響を受けた心理学として、まずフロイトの転移を挙げています。
+この章の本文は、別のページに分けました。
 
-<a id="ldd-source"></a><strong>pjdhiro の印象：</strong>転移という現象が、情動伝染全般について、経験から考えるきっかけになった。
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ldd-unconscious.html#信頼や愛の感じはどこから来るのか">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">無意識とは：信頼や愛の感じは、どこから来るのか</span><span class="reader-linkcard__sub">転移・対象関係・元型。三人が描いた、本人の意識していない型を並べる。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-unconscious.html#信頼や愛の感じはどこから来るのか</span></span>
+</a>
+</div>
 
-精神分析は、信頼や愛の感じのいくらかが、目の前の相手からだけでなく、本人の中にすでにある型からも来る、と書いてきました。フロイトは 1912 年に、人は生まれ持ったものと子どもの頃の影響から、どんな条件で、どのように人を愛するかの型を身につけ、それを生涯くり返す、と書いています。型の一部は、本人に知られないまま残ります。愛を求める気持ちが現実で満たされきっていないと、その型は、新しく出会う人に向けられます。治療の場でそれが医師に向くことを、フロイトは転移と呼びました。同じ論文でフロイトは、好意（Sympathie）や友情や信頼のような感情の結びつきも、本人にはどれほど純粋に感じられていても、たどると性の欲動につながっている、と書いています。
-
-クラインは 1946 年に、乳児は最初の対象を、満たしてくれる良いものと、満たしてくれない悪いものに分けて受け取り、それが愛と憎しみの分かれ目になる、と書きました。ユングは 1917 年に、転移の中には、本人の記憶では説明のつかない、人に共通する原初の像も映し出される、と書きました（「[無意識とは、何か](ldd-unconscious.html#ldd-unconscious)」の章）。同じ論文でユングは、そうした像が周りの人に映し出されると、度を越えた持ち上げや見下しになり、のぼせ上がりや衝突を生む、と書いています。1919 年の論文では、受け継がれた心の型を、元型の語で呼んでいます。
-
-三人に共通するのは、信頼や愛の感じのいくらかが、目の前の相手からだけでなく、本人が意識していない型から来る、と見ているところです。三人が描く型は、子どもの頃の関係の版（フロイト）、良いものと悪いものに分けられた像（クライン）、人に共通する像（ユング）と、それぞれ違います。どれが正しいかを決めるより、群盲象を評すように、同じものの違う面に触れていると見ることもできます。
-
-<aside id="ldd-source-listening" class="reader-listening glow-card" aria-labelledby="ldd-source-listening-title">
-  <h3 id="ldd-source-listening-title" class="reader-listening__title">あわせて聴きたい</h3>
-  <p>いつのまにか築かれる「君」</p>
-  <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/6Ge4wRpa0FBe8kExyYGa5G" title="Spotifyで聴く Mr.Children「名もなき詩」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
-</aside>
-
-<details><summary>出典</summary>
-
-<!--REF:心理学-->
-
-出典：Freud (1912) "Zur Dynamik der Übertragung", *Zentralblatt für Psychoanalyse* [2(4):167–173](https://archive.org/details/zb219124)（本文照合済。型と刷り直し p.167、期待を帯びた思い描きと父の像 p.168、好意（Sympathie）・友情・信頼の結びつき p.171、陽性と陰性・両価性 pp.171–172）／Freud (1915) "Weitere Ratschläge zur Technik der Psychoanalyse. III. Bemerkungen über die Übertragungsliebe", *Internationale Zeitschrift für ärztliche Psychoanalyse* [3(1):1–11](https://archive.org/details/z319151)（本文照合済。子どもの頃の手本をくり返さない恋は無い p.8、本物の恋ではないとは言えない p.9）。どちらも、Internet Archive にある国際精神分析大学ベルリンのコレクションの写し（パブリックドメインの表示）の文字で読んだ。
-
-<!--REF:心理学-->
-
-出典：Klein (1946) "Notes on some schizoid mechanisms", *International Journal of Psycho-Analysis* [27:99–110](https://pep-web.org/browse/document/IJP.027.0099A)（PEP-Web の記録・本文は有料。本文照合済。良い乳房と悪い乳房、愛と憎しみの分かれ目 p.99、分析から推し量った仮説だという断り p.99、満たされているときと満たされないとき・空想の中で分ける・良い面を大きくして迫害の恐れから守る p.101、理想化された対象へ逃げ込む p.103。読んだ写しは、上げた人と権利が確かめられないので、リンクを張りません（Internet Archive の走査））。
-
-<!--REF:心理学-->
-
-出典：Jung (1917) "The Psychology of the Unconscious Processes"（Dora Hecht 訳）, *Collected Papers on Analytical Psychology*, 2nd ed., London: Baillière, Tindall and Cox, 1920, pp.354–444（本文照合済（訳）。親の権威の代わり p.408、父の像 p.409、原初の像 p.410、周りの人への持ち上げと見下し pp.432–433。写しは [Internet Archive の Universal Library の版](https://archive.org/details/CollectedPapersOnAnalyticalPsychology)。訳者名は 1922 年刷の写しでも確かめた）／Jung (1919) "Instinct and the Unconscious", *British Journal of Psychology* 10(1):15–23, [doi:10.1111/j.2044-8295.1919.tb00003.x](https://doi.org/10.1111/j.2044-8295.1919.tb00003.x)（本文照合済。元型と集合的無意識 p.19、アウグスティヌスから取った語 p.21。写しは Zenodo にあるパブリックドメインの版。リンク先は確かめ直している途中で、いまは出版社の DOI のリンクだけを張っています）。
-
-<!--REF:心理学-->
-
-出典：章の頭のベルリオーズ＝Berlioz, *Mémoires de Hector Berlioz*, Paris: Michel Lévy frères, 1870, 第 18 章（本文照合済。仏語の最初の公刊の版を読んだ。章の見出し「シェイクスピアの出現。スミスソン嬢。死ぬほどの恋」と、オデオン座の『ハムレット』でオフィーリア役のスミスソンを見たこと・五年後に妻になったこと・彼女の演技の効果はシェイクスピアの衝撃にしか比べられないことは p.65、翌日に『ロミオとジュリエット』の上演が告げられ、その第三幕で「ああ、私はもうだめだ」と思ったこと・英語をひと言も知らず仏訳の霧ごしにしか見えていなかったことは p.67。写しは、[Internet Archive にあるオタワ大学の蔵書の版](https://archive.org/details/mmoiresdehecto00berl)。パブリックドメイン）。
-
-原典を読むなら：フロイトの二つの論文は、日本語訳が『フロイト技法論集』（岩崎学術出版社、2014）に「転移の力動」「転移性恋愛についての観察」の題で入っています（[CiNii Books](https://ci.nii.ac.jp/ncid/BB17491280)）。クラインの論文は、『メラニー・クライン著作集 4　妄想的・分裂的世界』（誠信書房、1985）に「分裂的機制についての覚書」の題で入っています（[CiNii Books](https://ci.nii.ac.jp/ncid/BN00630900)）。
-
-</details>
+<!--MOVED-ANCHORS:ldd-unconscious.html-->
 
 ## 心は、自分を守るしくみを持っている
 
 <!--OPEN-->
 
-期待が裏切られたあと、人は絶望したり、他責したり、受容したりします（「信頼とは」の「[期待と信頼は、どう違うのか](trust.html#ldd-expect)」の章で、pjdhiro の言葉として見ます）。どの動きが出るかは、何で決まるのでしょうか。
+<a id="ldd-defense-why"></a>期待が裏切られたあと、人は絶望したり、他責したり、受容したりします（「信頼とは」の「[期待と信頼は、どう違うのか](trust.html#ldd-expect)」の章で、pjdhiro の言葉として見ます）。どの動きが出るかは、何で決まるのでしょうか。
 
+イソップの寓話「狐と葡萄」で、届かない葡萄を見上げた狐は、去りぎわに自分に向かって「あれはまだ熟れていない」と言います。誰かに聞かせるための言い訳ではありません。心が不安や苦痛から自分を守る、こうした動きを、精神分析は防衛機制と呼んできました。どの動きが出るかは選べず、使っている本人には見えません。
 
-言い訳は、本人が分かっていて口にするもの、と思われています。一方、イソップの寓話「狐と葡萄」の狐の言い訳は、誰かに聞かせるためのものではありません。腹をすかせた狐が、棚から下がる葡萄の房を取ろうとして、どうしても届きません。去りぎわに、狐は自分に向かって「あれはまだ熟れていない」と言います。英語の古い訳は、この場面を、自分の失望を自分でごまかした、と訳しています。寓話の結びは、人の中にも、自分の力が足りずに事を果たせないとき、巡り合わせのせいにする者がいる、と言います。日本語でも「すっぱい葡萄」と言うように、誰もが覚えのある動きです。
+この章の本文は、別のページに分けました。
 
-pjdhiro は、こうした動きの出方と性格の関係を、自分の用語のページの「性格」の項で、こう書いています。
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="defense-mechanisms.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心理的防衛機制とは</span><span class="reader-linkcard__sub">心は、何から、どうやって自分を守っているのか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/defense-mechanisms.html</span></span>
+</a>
+</div>
 
-<a id="ldd-defense"></a><strong>pjdhiro の見方：</strong>性格は、心理防衛の強弱・傾向とも言えます。人には、ある瞬間の心理パターン（感情処理ライブラリのメソッド・関数のような）があって、それを不断に用いている。同じような状況で同じパターンの処理がされているように見えるので性格と呼ばれる偏りになる。
-
-心が不安や苦痛から自分を守る動きを、精神分析は防衛機制と呼んできました（防衛機制の一つ一つは、独立ページ「[心理的防衛機制とは](defense-mechanisms.html)」にまとめています。工事中）。ヴァイラントは、この動きを不随意の対処の仕組みと呼び直し、熱と同じで、病気の印ではなく、対処の反応だと書いています。どの動きが出るかは選べず、使っている本人には見えません。ヴァイラントは防衛を水準に分けて並べ、その並びを、性格の成熟の連続の上にも置いています。期待が裏切られたあとに、絶望するか、他責するか、受容するかの違いも、防衛の出方の違いとして読めます。葡萄を酸っぱいと言った狐も、言い訳を選んだのではなく、届かなかった失望から、こうした動きに守られていた、と読めます。
-
-性格を心理学がどう言ってきたか（型で分ける見方と特性で測る見方、パーソナリティ障害の分け方）は、独立ページ「[性格とは](personality.html)」に、エニアグラムの型とパーソナリティ障害の似かたは「[エニアグラムとは](enneagram.html)」にまとめています（どちらも工事中）。
-
-<details><summary>出典</summary>
-
-<!--REF:心理学-->
-
-出典：章の頭の、性格についての pjdhiro の見方＝pjdhiro「用語: その他」の「性格」の項（[uminomae.github.io/pjdhiro/word-other/](https://uminomae.github.io/pjdhiro/word-other/)）。
-
-<!--REF:心理学-->
-
-出典：章の頭の寓話＝イソップ「狐と葡萄（Ἀλώπηξ καὶ βότρυς）」、Chambry 校訂 *Ésope, Fables*, Paris: Les Belles Lettres, 1927, 第 32 話（本文照合済。腹をすかせた狐・届かない・去りぎわに自分に向かって「熟れていない（ὄμφακές εἰσιν）」と言う・結びの、力が足りずに果たせない人が巡り合わせ（καιρούς）のせいにする、は pp.17–18。写しは [Wikisource のギリシア語版](https://el.wikisource.org/wiki/Αισώπου_Μύθοι/Αλώπηξ_και_βότρυς)）／英訳 Townsend, *Three Hundred Æsop's Fables*, London: George Routledge and Sons, 1887, p.128（本文照合済（訳）。「beguiling herself of her disappointment」。写しは [Wikisource の英語版](https://en.wikisource.org/wiki/Three_Hundred_Æsop%27s_Fables/The_Fox_and_the_Grapes)）。
-
-<!--REF:心理学-->
-
-出典：[Vaillant (2011)](https://doi.org/10.31887/DCNS.2011.13.2/gvaillant) "Involuntary coping mechanisms: a psychodynamic perspective", *Dialogues in Clinical Neuroscience* 13(3):366（本文照合済。[PMC3182012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3182012/) の全文。不随意の対処・熱のたとえ・孫の例・フロイト 1894 年は冒頭の節「What are involuntary coping mechanisms?」、六つの性質・四つの水準・三つの道・成人発達研究は「Classification of defenses」の節。pp.366–370）。
-
-原典を読むなら：ヴァイラントの論文は、PMC で全文を読めます。防衛の分け方は「Classification of defenses」の節です。
-
-</details>
+<!--MOVED-ANCHORS:defense-mechanisms.html-->
 
 ## 心の防衛は、どんな状況でゆるむのか
 
 <!--OPEN-->
 
-前の章で、心は不安や苦痛から自分を守る動きを持ち、その動きは使っている本人には見えないことを見ました。では、その守りは、どんなときにゆるむのでしょうか。
+<a id="ldd-holding-why"></a>前の章で、心は不安や苦痛から自分を守る動きを持ち、その動きは使っている本人には見えないことを見ました。では、その守りは、どんなときにゆるむのでしょうか。
 
-### 聞き返す聞き方は、抵抗を呼びにくい
+飲酒に問題を抱える人の面接を比べた研究では、変わる必要を説いて抵抗に立ち向かうより、本人の見方を聞き返すほうが、抵抗の言葉がおよそ半分でした。pjdhiro は、心を指差すような能動的なことと、共感や信頼関係のように防衛を解く状況にあることの二つを、精神の成長に大切なこととして挙げています。
 
-頑なな人を前にすると、守りはその人の性格で、筋の通った理屈で突き崩すしかない、と考えがちです。一言で言えば、北風より太陽、を確かめた研究があります。心理学者のミラーらは 1993 年に、飲酒に問題を抱える人に飲み方の調べの結果を返すとき、くじで三つの組に分けました。二つの組にはすぐ結果を返し、一方は変わる必要を説いて抵抗に立ち向かう型、もう一方は本人の見方を聞き返す型で面接しました。残りの一つの組は、待ってから結果を返す比べ役の組です。聞く型の組では、面談の中で本人が見せた抵抗の言葉が、およそ半分でした。抵抗は、カウンセラーの型によく応じて変わる、とミラーは書いています。ただ、調べた結果を返して現実を示すことは、どちらの組にもありました。違ったのは返し方です。
-
-聞く型の芯にあるのは、来談者中心療法のカール・ロジャーズが共感と呼んだ聞き方で、相手の言うことを注意深く聞き、少し言い換えて返します（積極的傾聴）。ミラーは、ロジャーズの共感を、この聞き返しとして説明し、この返し方は抵抗を呼びにくい、と書いています。ロジャーズが挙げた六つの条件は、独立ページ「[不安とは](anxiety.html#守りに戻るか向き合い続けるか)」にあります。
-
-### 心を指差す側と、包み込む側
-
-pjdhiro は、守りをゆるめる、包み込むようなことの例として、共感、ホールディング、もの思い、わからなさを挙げています。そのうえで、精神の成長に大切なことを、こう見ています。
-
-<a id="ldd-holding"></a><strong>pjdhiro の見方：</strong>認知行動療法や止観やメタ認知のような心に指差しするような能動的なことと、共感や信頼関係のような防衛を解くような状況にあることの 2 点が精神成長に大切だと思っています。その二つだけで良いと思うほどに。分離と包摂。つまり、防衛を突いて現実に引き戻すこと、防衛が不要な安全な状況にすること。子育てや教育に関するバランスは、このことを言っていると感じることが多いと思っています。
-
-一つめは、自分で自分の心を対象として観る、指差す側です。感情を対象として観ることは、「信頼とは」の「[信頼と似た感じは、なぜ見分けにくいのか](trust.html#ldd-discern)」の章で、感情メタ認知として出てきます。認知行動療法と止観（独立ページ「[止観とは](shikan.html)」）は、この側の例です。
-
-二つめは、守りをほどく状況の、包み込む側です。ウィニコットが「抱えること（ホールディング）」と呼んだ、乳児を取り巻く世話の全体は、この側の例です。何を抱えることと呼んだかは、「信頼とは」の「[安心・依存と信頼は、どう違うのか](trust.html#ldd-safety)」の章で見ます。ウィニコットの論の紹介は、独立ページ「[影響を受けた心理学](influences-psychology.html#ドナルドウィニコット--ホールディング)」にあります。共感的理解と、もの思い（ビオンのコンテイニング）も、この側の例です。章の頭のミラーの面接では、結果を返す一つめの側と、聞き返す二つめの側が、同じ場にありました。
-
-🚧 工事中：認知行動療法・共感的理解・もの思いは、原典の本文を読んで確かめてから書きます。
-
-包み込む側の例のうち、わからなさが何を指すかを、pjdhiro はこう言っています。
-
-<strong>pjdhiro の見方：</strong>河合隼雄などのユング派だと思いますが、共感や逆転移のようなクライアントと同じ体験をするようになると、その時の主観的な状態はクライアントが抱える葛藤や問題が「わからない」という感覚をそのまま追体験する。とあったように思います。悩み迷い困る、その状態のことです。どうしていいかわからない。何が悪いのかも分からない。問題も解決法もわからない。そんなわからなさ。
-
-🚧 工事中：河合隼雄・ユング派の論は、原典の本文を読んで確かめてから書きます。
-
-自分の心を対象として観る側と、相手に溶け込む側を重ねて、自分や目の前の人の心のいまを見る pjdhiro のやり方の事例は、「心の現状分析手法」にまとめています。
+この章の本文は、別のページに分けました。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="psyche-asis.html">
-<img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（私の場合）</span><span class="reader-linkcard__sub">初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する。自分や目の前の人の心のいまを見る、pjdhiro のやり方の事例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
+<a class="reader-linkcard glow-link" href="defense-mechanisms.html#防衛はゆるむことがある">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心理的防衛機制とは：防衛は、ゆるむことがある</span><span class="reader-linkcard__sub">聞き返す聞き方、心を指差す側と包み込む側。守りがゆるむ状況を見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/defense-mechanisms.html#防衛はゆるむことがある</span></span>
 </a>
 </div>
 
-<details><summary>出典</summary>
-
-<!--REF:心理学-->
-
-出典：章の頭の寓話＝イソップ「北風と太陽」、英訳 Townsend, *Three Hundred Æsop's Fables*, London: George Routledge and Sons, 1887, pp.154–155（本文照合済（訳）。北風が強く吹くほど旅人はマントを固く巻きつけ、太陽が照らすと自分から脱いだ。写しは [Wikisource の英語版](https://en.wikisource.org/wiki/Three_Hundred_Æsop%27s_Fables/The_North_Wind_and_the_Sun)）。
-
-<!--REF:心理学-->
-
-出典：章の頭の研究＝ミラーらの 1993 年の研究を、著者のミラー自身が書いた次の二つの本文で読んだ。Miller & Rose (2009) "Toward a theory of motivational interviewing", *American Psychologist* 64(6):527–537, [doi:10.1037/a0016830](https://doi.org/10.1037/a0016830)（本文照合済。[PMC2759607](https://pmc.ncbi.nlm.nih.gov/articles/PMC2759607/) の著者原稿。調べた結果を返す面接の二つの型・聞く型で抵抗がおよそ半分、は節「MI Plus Assessment Feedback: The Drinker's Check-Up」のあとの節）／Miller (1995) *Motivational Enhancement Therapy with Drug Abusers*, Albuquerque: CASAA, University of New Mexico（本文照合済。米国立薬物乱用研究所の助成で作られたパブリックドメインの手引き。1993 年の研究で、突きつける型の組で抵抗が多かったこと、抵抗を性格の印と見る通念との対比は p.16、ロジャーズが共感の語に聞き返しの聞き方の意味を与えたこと・積極的傾聴とも呼ばれること・抵抗を呼びにくいことは p.10。写しは [CASAA の PDF](https://casaa.unm.edu/assets/docs/metmanual.pdf)）。
-
-<!--REF:心理学-->
-
-出典：Winnicott (1960) "The theory of the parent-infant relationship", *International Journal of Psycho-Analysis* 41:585–595（本文照合済。分析者のあてにできる感じは p.585、「赤ん坊というものはいない」・乳児と世話のまとまり・依存の語の意味は p.586、絶対的な依存から相対的な依存を経て独立へ、は p.588、抱えることの定義は p.588、依存の三つは pp.589–590、抱える環境の働きは p.590、あてにできるが機械のようにではない・愛を示す形・ほどよい世話をする力が備わっていない母親は指導だけではほどよくならない、は p.591、乳児の自我の強さは p.594 の要約。写しは、西ベンガル州政府の教育研究訓練評議会が走査した[同じ巻](https://archive.org/details/dli.scoerat.1853theinternationaljournalofpsychoanalysisvolxll1960)を、公開資料の団体 Servants of Knowledge が Internet Archive に上げたもの。権利は確かめていない）。
-
-原典を読むなら：ウィニコットの論文は、日本語訳が『情緒発達の精神分析理論』（牛島定信訳、岩崎学術出版社、1977）に「親と幼児の関係に関する理論」の題で入っています（[CiNii Books](https://ci.nii.ac.jp/ncid/BN01366138)）。
-
-</details>
+<!--MOVED-ANCHORS:defense-mechanisms.html-->
 
 ## 発達の段階で、何が脅威に見えるかが変わる
 
 <!--OPEN-->
 
-前の章までで、心は自分を守る動きを持ち、その守りは状況によってゆるむことを見ました。では、同じ出来事が、ある人には脅威に見え、別の人にはそう見えないのは、なぜでしょうか。
+<a id="ldd-stages-why"></a>前の章までで、心は自分を守る動きを持ち、その守りは状況によってゆるむことを見ました。では、同じ出来事が、ある人には脅威に見え、別の人にはそう見えないのは、なぜでしょうか。
 
+生まれて六週ほどたった赤ちゃんは、人の顔を見るとよく笑います。六か月を過ぎるころから、見知らぬ人を怖がって避けるようになります。近づいてくる人は同じでも、見る側の育ちで、怖いものに変わる、と読めます。成人の発達の研究も、段階ごとに、主な不安と、よく使われる防衛が変わると書いています。
 
-怖さが相手の側にあるのなら、怖いものは誰にとっても怖いはずです。ボウルビィは 1958 年に、スピッツらの観察をもとに、乳児の育ちをこう描いています。生まれて六週ほどたった赤ちゃんは、人の顔を見るとよく笑います。目を二つ描いた程度のお面にも笑いかけます。六か月を過ぎるころから、赤ちゃんは見知らぬ人を怖がって避け、母親のほうへはっきり向くようになります。近づいてくる人は同じでも、赤ちゃんが母親とほかの人を見分けて応じる様子がはっきり表れるようになると、その人は怖いものに変わる、と読めます。何が脅威に見えるかは、見る側がどこまで育ったかで変わります。
+クック＝グロイターは、愛のような概念との関係も段階ごとに違って見えると書いていて、この読み物が Love と呼びたいものも、読む人の段階によって、別のものとして受け取られうる、と読めます。
 
-Love駆動開発を、入力と出力を持つ仕組みの図として描けないかと考えたとき、pjdhiro は、その仕組みが人によってどう違うかにも触れています。
+この章の本文は、別のページに分けました。
 
-<a id="ldd-stages"></a><strong>pjdhiro の見方：</strong>この仕組みは、自我の発達段階によって、扱える細部や複雑さが違う。でも、ゼロの位置や大まかな動きは同じ。そんな感じのものになりそう。
-
-成人の発達の研究は、人が自分と世界に意味をつける仕組みが、生涯のあいだに何度か組み替わると書き、その一つ一つを段階と呼んできました（参考：[自我の発達段階とは](developmental-stages.html)。段階で自己の範囲がどう動くかを円に置いた試しの図は「[能動・受動と Falling を、自他と認知の円に置く（試し）](self-stage-circle.html)」）。クック＝グロイターは、段階ごとに、主な不安と、よく使われる防衛が変わると書いています。
-
-クック＝グロイターは、総論として、防衛には体の脅威に対する逃げる・闘う・固まるの反射から来るものと、否認や投影や合理化のような心のものがあり、どちらも生き延びることとストレスへの対処に欠かせない、と書いています。意味づけの仕組みが乱されると、人は知っていることの中に安全にとどまるために、否認したり注意を向けなかったりし、脅威が大きく感じられるほど、今の見方を固めることがあります。一般には、段階が後になるほど防衛的な動きの必要は減る、とも書かれていますが、不適応や病理はどの時期にも起きうるとも書かれています。
-
-次の表は、その記述を段階ごとにまとめたものです。段階の呼び名はクック＝グロイターのものです。防衛の水準の呼び名（「未熟な」「成熟した」）は、前の章で見たヴァイラントの水準の分け方のものです。
-
-<div class="tablefit cols-3">
-
-<!--STAGE-TABLE:love-driven-dev-->
-
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="developmental-stages.html#何が脅威に見えどう守るかが段階で変わる">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">自我の発達段階とは：何が脅威に見え、どう守るかが、段階で変わる</span><span class="reader-linkcard__sub">段階ごとの主な不安と、よく使われる防衛を、一枚の表で見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/developmental-stages.html#何が脅威に見えどう守るかが段階で変わる</span></span>
+</a>
 </div>
 
-表を上から下へ並べて読むと、順応から多元までの主な不安は、いま立っているところを失うことに向き、専門家・達成者・多元では、手前の段階へ引き戻されることにも向いています。自己保護では消されること、戦略家では自分の可能性や大切な原理に沿って生きられないこと、構築を自覚する段階ではほとんど誰にも理解されないことが、主な不安として書かれています。何が脅威に見え、どう守るかの違いは、この見方では、扱える細部と複雑さの側、つまり何を対象にでき、何の中から見ているかの側にあります。クック＝グロイターは、愛のような概念との関係も段階ごとに違って見えると書いていて、この読み物が Love と呼びたいものも、読む人の段階によって、別のものとして受け取られうる、と読めます。
+<!--MOVED-ANCHORS:developmental-stages.html-->
 
-このサイトは、同じ見方を一つずつの言葉に当て、段階の記述を根拠に、その言葉の受け取られ方を推測した表を作っています。この読み物に出てくる言葉では、次の表があります。
+このサイトは、同じ見方を一つずつの言葉に当て、段階の記述を根拠に、その言葉の受け取られ方を推測した表を作っています。この読み物と、分けたページに出てくる言葉では、次の表があります。
 
 <!--WORD-PEEKS:love,trust,kousou,psychological-safety,empathy,emotion,susumekata-project,susumekata-plan,susumekata-design,susumekata,susumekata-pm,falling-->
-
-各段階の記述と、ものの見方の広さスクリーナーの帯との対応は、[独立ページ「自我の発達段階とは」の第二部](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる)にあります。
 
 <details><summary>出典</summary>
 
 <!--REF:心理学-->
 
-出典：Deborah Layton Blakey (1978) "Affidavit of Deborah Layton Blakey Re the Threat and Possibility of Mass Suicide by Members of the People's Temple"（サンディエゴ州立大学の Jonestown Institute が公開している[書き起こし](https://jonestown.sdsu.edu/?p=18599)で本文照合済。第 1〜3 項と第 8 項）
-
-<!--REF:心理学-->
-
-出典：Cook-Greuter (2013) "[Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf)", prepublication version, revised Dec. 2013（本文照合済。頁は刷りの頁。防衛の総論（逃げる・闘う・固まる反射と心の防衛、意味づけが乱されたときの否認、脅威が大きいほど今の見方を固めること、一般には段階が後になるほど防衛的な動きの必要が減ることは p.9。不適応や病理がどの時期にも起きうることは p.10）、自己保護 p.27、順応 p.34、専門家 pp.39–40、達成者 pp.49–50、多元 pp.53・58–59、戦略家 pp.71–72、構成への気づき pp.84–85、概念との関係が段階で違う p.10、文章完成法 p.10。読んだ写しは、著者のサイト cook-greuter.com が公開していた PDF の、[Wayback Machine による 2021 年 10 月 28 日の保存](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf)）／O'Fallon (2020) "[States and STAGES: Waking up Developmentally](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf)", *Integral Review* 16(1)（本文照合済。段階を視点として定義する三つの問い p.18、一時的な状態と段階の区別 p.22、各段階で、次の段階へ移るのに要るがそれだけでは足りない状態 pp.28–29）。
-
-<!--REF:心理学-->
-
-出典：章の頭の乳児の育ち＝Bowlby (1958) "The nature of the child's tie to his mother", *International Journal of Psycho-Analysis* 39:350–373（本文照合済。[Stony Brook 大学の愛着研究のサイトにある組み直しの写し](https://psychology.psy.sunysb.edu/attachment/online/Bowlby_1958_childs%20tie.pdf)で読んだ。写しには誌面の頁が無いので、写しの枚数で示す。六か月ころからの中間の時期に、見知らぬ人を怖がって避け、母親へはっきり向くこと〔スピッツ 1946 ほかの研究〕は 11 枚目、六週ころから顔を見るとよく笑い、目を二つ描いた程度のお面にも笑うこと〔スピッツとウルフ 1946・アーレンス〕は 12 枚目）。
-
-原典を読むなら：クック＝グロイターの論文は、Wayback Machine の保存で全文を読めます。段階と防衛の総論は、刷りの p.9 から p.10 です。
+出典：Cook-Greuter (2013) "[Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf)", prepublication version, revised Dec. 2013（本文照合済。頁は刷りの頁。概念との関係が段階で違うことは p.10。段階ごとの不安と防衛の頁は、分けた先のページの出典にあります）。
 
 </details>
 
@@ -871,7 +631,7 @@ Love駆動開発を、入力と出力を持つ仕組みの図として描けな�
 
 <!--TURN-->
 
-第四部と第五部では、信頼とは何か、安心とは何かを、心の前提と、似たものとの違いから見ました。ここまでの五つの部は、最初の問いに答えるための準備でした。
+第四部では心の前提を見て、第五部では、信頼と安心を似たものとの違いから見る「信頼とは」の章へ案内しました。ここまでの五つの部は、最初の問いに答えるための準備でした。
 
 第六部では、この読み物が Love と呼びたいものとは何かを見て、一つめの問い「何に駆られてプロジェクトを行うのか」に答えます。
 
@@ -883,247 +643,88 @@ Love駆動開発を、入力と出力を持つ仕組みの図として描けな�
 
 <!--OPEN-->
 
-この読み物が Love と呼びたいものとは、何でしょうか。
+<a id="ldd-love"></a>この読み物が Love と呼びたいものとは、何でしょうか。
 
-愛を、胸の中に湧く温かい気持ちの一つと見ると、次のような晩は愛に入らなくなります。生まれたばかりの子を育てている親が、夜中に何度も泣き声で起こされ、眠くて苛立ち、温かい気持ちなどどこにも無いまま、それでも起きて抱き上げていることがあります。その晩、気持ちは湧いていなかったのに、体は動き続けていました。あとで振り返って、人はそれも愛と呼びます。
+Love のいちばん狭い切り取り方は、恋や好意のような感情です。pjdhiro が Love と呼びたいのは、その感情も含めて、それらを動かしているものです。<!--出どころ:decisions 2026-11-09-->
 
-第一部の終わりの章「[Love という言葉は、何を指してきたか](#ldd-love-history)」で見たとおり、Love と呼ばれてきたものを並べると、とても広くなります。この広さをどう扱うかについて、pjdhiro はこう話しています。
+この章の本文は、別のページに分けました。
 
-<a id="ldd-love"></a><strong>pjdhiro の見方：</strong>Loveとは何か？で、Loveと呼ばれるものを列挙していったら広くなるよね。そこを出発点にしていくといいよね。それの駆動源を。場なのか渦なのか。ヒントは受容と信頼という感情。もしくは価値とは？で当てたいろんな側面に同じ言葉を当ててる可能性。Loveという場でLoveの揺らぎと衝突、そこでLoveが生まれて、Loveの束になる。そんな感じの。
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ldd-love.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：Love と呼びたいもの</span><span class="reader-linkcard__sub">この言い方が切り出されたわけと、一旦の定義。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-love.html</span></span>
+</a>
+</div>
 
-同じ一つの言葉が、いろいろな面に当てられているのかもしれません。人は、認知しやすい大きさの渦に名前を当てます（「[言葉は、波間に見えた渦の名前](ldd-creation.html#ldd-vortex)」の畳み）。Love のいちばん狭い切り取り方は、恋や好意のような感情です。pjdhiro が Love と呼びたいのは、その感情も含めて、それらを動かしているものです。pjdhiro には、これを Love と言い切るほどの自信はなく、この読み物が「Love と呼びたいもの」と書くのは、そのためです。
-
-Love という言葉そのものも、読む人の心の状態によって、違うものとして受け取られうるのかもしれません。段階の記述を根拠にして推測した受け取られ方は、<!--WORD-PEEK:love-->の表で見られます。
-
-🚧 第一部の終わりの章に並べたものの一つ一つについて、その駆動源を問うところは、工事中です。
+<!--MOVED-ANCHORS:ldd-love.html-->
 
 ## Love と呼びたいものは、何でないか
 
 <!--OPEN-->
 
-経営学の戦略の学派を、何を駆動源と見ているかで一つずつ見ていたとき、力と駆け引きから戦略が生まれると見る学派（[ミンツバーグがポリティカル学派と呼んだもの](mintzberg-schools.html)。のちの共著『戦略サファリ』では、パワー学派と呼んでいます）で、問いが立ちました。権力欲や支配欲でプロジェクトを動かしている人は、Love と呼びたいものに動かされているのでしょうか。
+<a id="ldd-love-not"></a>権力欲や支配欲でプロジェクトを動かしている人は、Love と呼びたいものに動かされているのでしょうか。
 
-1932 年の夏、物理学者のアインシュタインは、国際連盟の研究所の企画で、精神分析を始めたフロイトに手紙で問いました。人間を戦争の災いから解き放つ道はあるのか、という問いです。その年の九月、フロイトはウィーンから返事を書きました。人の欲動を、結びつけようとするものと、壊そうとするものの二つに分けたうえで、どちらか一方だけが働くことは、ほとんど無いようだ、と書いています。相手に向かう愛の欲動も、その相手を手に入れるには、支配しようとする欲動を借りなければならない、とも書いています。フロイトは、この手紙で、二つを別の欲動として書いています。
+pjdhiro は、それも Love の一面だと予想しています。Love と呼びたいものは、恋愛や好意の感情に限らず、良いと感じられるものだけが入るのでもありません。<!--出どころ:decisions 2026-11-17-->
 
-<a id="ldd-love-not"></a><strong>pjdhiro の見方：</strong>おそらく権力欲や支配欲のようなものが駆動源にある。それはLoveなのか？というのはかなり重要な問いで、私の予想ではそれはLoveの一面です。戦争のような悲しいことが起きるのはLoveと呼びたい何かのせいなんだと思います。
+この章の本文は、別のページに分けました。
 
-Love と呼びたいものは、恋愛や好意の感情に限らず、感情は、そのうちのいちばん認知しやすい一面です。良いと感じられるものだけが入るのでもありません。善い・悪い、合理的かどうか、という物差しが当たるものでもないのかもしれません（この仮説は「[まだ分からないこと](#ldd-open)」の章に、問いのまま置いています）。人はその中にいて、自分もその一部なので、外から指さして、取り出して眺められるものでもなさそうです。
-
-
-<details><summary>出典</summary>
-
-<!--REF:心理学-->
-
-アインシュタインとフロイトの手紙：Albert Einstein & Sigmund Freud, *Warum Krieg?*, Internationales Institut für geistige Zusammenarbeit, Völkerbund, 1933（[Internet Archive にある刊本の写し](https://archive.org/details/freud_1933_warum)で本文照合済）。アインシュタインの手紙（Caputh, 30. Juli 1932）の問い「Gibt es einen Weg, die Menschen von dem Verhängnis des Krieges zu befreien?」と、フロイトの返事（Wien, im September 1932）の、二つの欲動は一方だけで働くことはほとんど無いようで（Nun scheint es, daß kaum jemals）、互いに混ざっている（legiert）という箇所、対象に向かう愛の欲動（Liebestrieb）は、対象を手に入れるのに支配の欲動（Bemächtigungstrieb）を加えなければならない、という箇所を照らしました。日本語は Claude の訳です。
-
-</details>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ldd-love.html#ldd-love-not">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love と呼びたいもの：Love と呼びたいものは、何でないか</span><span class="reader-linkcard__sub">アインシュタインとフロイトの手紙と、愛と支配の混ざり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-love.html#ldd-love-not</span></span>
+</a>
+</div>
 
 ## Love と呼びたいものは、どういう面を持つか
 
 <!--OPEN-->
 
-渦は波の、波は場の一つの状態で、人は渦の形に名前を当ててきました（「[言葉は、波間に見えた渦の名前](ldd-creation.html#ldd-vortex)」の畳み）。では、Love と呼びたいものは、場・波・渦のどこにあるのでしょうか。
+<a id="ldd-love-faces"></a>Love と呼びたいものは、場・波・渦のどこにあるのでしょうか。
 
-### 中心と場と、渦を生む姿
+動かず、何もないかのように見える中心の面、人がその中にいる場とその歪みの面、対立するものが出会って渦を生む姿の面があります。メタ認知の先で感じられる、確かめずにつながっている安定の面もあります。どれも一面です。
 
-シェイクスピアの『から騒ぎ』で、若い貴族のクローディオは、婚礼の場で花嫁のヒーローを不貞だと責めて立ち去ります。その場にいた修道士は、ヒーローは死んだと知らせるよう勧め、わけをこう話します。持っているものを、人は持っているあいだ、その値打ちどおりには大事にしない。欠けて失われてはじめて、持っていたあいだには見えなかった良さを見つける。
+この章の本文は、別のページに分けました。
 
-<a id="ldd-love-faces"></a><strong>pjdhiro の見方：</strong>場がLoveかもしれないし、場のゆらぎや波がLoveかもしれません。真逆の方向から対立するように渦を生み出す姿がLoveに近いかもしれません。まさにそこの現象が認知しやすいから恋や愛と括ったのだと思います
-
-Love と呼びたいものには、重力の井戸の中心のように、動かず、何もないかのように見える中心の面があります（「[Love を重力に重ねると、何が見えてくるのか](#ldd-well)」の章）。人がその中にいる場とその歪みの面、場の揺らぎや対立するものが出会って渦を生む姿の面もあります。中にいるので、場そのものは直接には観えません。観えるのは、歪みに動かされているものと、体に湧く信号です。pjdhiro は、物質を構成する波動と広い意味での愛が、同じ法則に従っているのではないかとも見立てていて、心という解釈の装置が、それを愛や感情として認知している、と見ています（参考：[補足資料 — 物理との、構造の類似](#ldd-physics)）。
-
-<details><summary>詳しく — 中心・場・渦の面</summary>
-
-**動かず、何もないかのように見える中心。** 重力の井戸の図の中で、中心は一度も動きません。それでも、周りのすべては、その中心がつくるくぼみに沿って回ります。中に立つ自分からは、その中心は見えません。pjdhiro が探してきたのは、この中心のような駆動源です（「[Love を重力に重ねると、何が見えてくるのか](#ldd-well)」の章）。
-
-**人がその中にいる場と、その歪み。** pjdhiro は、宇宙や私たちを、Love の場の歪みに引き寄せられるように漂っているもの、と見る仮説を置いています（同じ章の [pjdhiro の仮説](#ldd-well)）。
-
-**場の揺らぎや波、対立するものが出会って渦を生む姿。** 場が揺らいで波が立ち、異なるものが縁で出会い、渦として結びつく、という創造の過程です（「[言葉は、波間に見えた渦の名前](ldd-creation.html#ldd-vortex)」の畳み）。pjdhiro は、この姿がいちばん認知しやすいから、人はそこを恋や愛と括ったのだろう、と見ています（この章の頭の pjdhiro の見方）。
-
-</details>
-
-### 確かめずにつながっている安定
-
-<a id="ldd-love-umbilical"></a>もう一つの面は、メタ認知の先で感じられる、確かめずにつながっている安定です。この面は、pjdhiro が自分の内側を観ていった先で感じた感覚の話です。
-
-メタ認知は、自分の感情や考えを、対象として観ることです。pjdhiro は、これを、自分を分けていく作業だと見ています。感情を観ます。考えを観ます。そうして分けていくと、最後に、観ている私だけが残ります。その私も観ようとすると、観る私と観られる私が、分けられなくなります（「Love を重力に重ねると、何が見えてくるのか」の章の畳み「[見えない中心を、自分を分けて見る](#ldd-center)」）。
-
-pjdhiro は、そこで感じるものを、頭頂の先にへその緒でつながった母の存在が安定をもたらすような、落ち着きの感覚にたとえています（「Love を重力に重ねると、何が見えてくるのか」の章の [pjdhiro の像](#ldd-center)）。その先は見えません。pjdhiro は、たとえの先にあるものが何かは分からない、とも言い添えています（「[Love と呼びたいものを、たとえると何か](#ldd-love-like)」の章）。
-
-その先が見えないことを、pjdhiro は、不安でなく安定として書いています。
-
-<a id="ldd-love-unseen"></a><strong>pjdhiro の体験：</strong>限りのなさは、その先が見えない。なのに、不安定ではなく安定感。
-
-先が見えないと、人は不安を感じることがあります。不安とは何かは、概念ページ「信頼とは」の「[不安とは、何か](trust.html#ldd-uncertain)」の章で見ています。
-
-このページでは、この感覚を「確かめずにつながっている安定」と呼びます。これは一人の内省の報告で、証拠としてでなく、Love と呼びたいものの一つの面として置きます。
-
-<details><summary>詳しく — 先が見えないのに、安定が湧くとき</summary>
-
-先が見えないのに、なぜ不安でなく安定が湧くのでしょうか。姉妹読み物「愛は、重力に似ていないか」は、なぜ不安でなく安定なのかの筋を三つ並べています（[4 章](gravity-love.html#gl-manager)）。見えないのは、欠けているからでなく、そこに乗っているから。安定は、知ることからでなく、つながっていることから来る。先が見えないことが不安になるのは、その先を他として見ているときで、切り離されていなければ、見えない先は自分が属している側になる。この三つは、一人称の報告を資料にした整理で、証明ではありません。この像では、つながっている相手は見えず、確かめられてもいません。
-
-分かれ目は、人によって、また同じ人でも時によって変わり、一人の中で両方が湧いていることもあります。先が見えない不安を埋めずに耐えている段では、生存の信号がまだ鳴っていて、信頼の信号がそれを抑えている、と読めます。pjdhiro は、信号がゼロの場所で湧いてしまうとしたら何か、と思うことが、欠損への気づきだと見ています（「信号と考えがずれると、欠けを感じる」の章の[畳み](#ldd-kesson)）。どちらが湧いているかを外から測って分ける指標は、ここで見た研究には、まだありません。
-
-</details>
-
-<details><summary>詳しく — つながりが、先の見えない脅威への反応を下げることを測った実験</summary>
-
-<a id="ldd-love-handhold"></a>先が見えない不確かさの下では、ストレスの反応は、何かが起きてから生まれるのでなく、はじめから働いているものだ、と置く研究があります。安全だと感じているあいだだけ、その反応は抑えられています（Brosschot、Verkuil、Thayer 2018 年）。合図が出ると、電気ショックの来る見込みが 20% あると示される条件で、来るかどうか分からないまま待つあいだ、夫の手を握っていると、脅威にかかわる脳の反応が弱まりました。結婚への満足が高い夫婦を選んだこの実験の中では、関係の質が高いほど、いくつかの領域の反応がより弱まりました（Coan、Schaefer、Davidson 2006 年）。手を握ると、先の見えない脅威への脳の反応が弱まることが、既婚の女性 16 人の実験で示されています。
-
-ただし、これらの実験で手を握る相手は、その場にいて、実際に手に触れています。相手が見えないときの安定については、次の畳みで見ます（参考：[「意識とは」](https://uminomae.github.io/project-design-theory/as/)）。
-
-<details><summary>出典</summary>
-
-<!--REF:神経と情動-->
-
-出典：[Brosschot, Verkuil & Thayer (2018)](https://doi.org/10.3390/ijerph15030464) "Generalized Unsafety Theory of Stress", *International Journal of Environmental Research and Public Health* 15(3):464（[PMC の公開版](https://pmc.ncbi.nlm.nih.gov/articles/PMC5877009/)で本文照合済。要旨・1.2 節・3 節）／[Coan, Schaefer & Davidson (2006)](https://doi.org/10.1111/j.1467-9280.2006.01832.x) "Lending a hand", *Psychological Science* 17(12):1032（共著者 Davidson のウィスコンシン大学 [Center for Healthy Minds のサイトにある誌面の PDF](https://centerhealthyminds.org/assets/files-publications/CoanLendingPsychSci.pdf) で本文照合済。要旨 p.1032、手がかりの数と手を握る条件 p.1033、ショックの見込みと実際の回数 p.1034 の図 1 と本文）。
-
-</details>
-
-</details>
-
-<details><summary>詳しく — 確かめずにつながる安定は、測れるか</summary>
-
-<a id="ldd-love-measure"></a>手を握る実験では、手を握る相手は、その場にいて、実際に手に触れていました。では、見えない相手とつながっている安定は、測られているのでしょうか。一部は、測られています。
-
-愛着の研究は、人が心の中に、頼れる相手の像を持っていると見てきました。脅威を表す語を意識の手前で見せると、目の前にいない愛着の相手の像が、呼び起こされやすくなります。その像を思い浮かべさせると、気分や思いやりがよくなる、という実験もあります。こうした結果から、著者たちは、見えない相手でも、心の中の像が少なくとも一時の安心をもたらしうる、と見ています。
-
-ただし、測られているのは、名指せる相手の像の効果です。名を当てない相手に近いところまで測った実験もあります。雄大な自然の映像を見ているあいだ、見えない存在を感じた強さを刻々と記録させると、その感覚は始まりから終わりまで続き、見たあとには、神や仏のような働き手より、自然を包む空気のようなもの、として感じられていました。
-
-<a id="ldd-fujin"></a><strong>pjdhiro の見方：</strong>私はこれを風神という言葉を当てて表現しています。
-
-もう一つは、聖なるものを思わせる語に、それが仕掛けだと本人が気づかないまま触れさせた実験です。文を並べ替える課題の中に、spirit（霊）・divine（神の）・sacred（聖なる）のような語を混ぜました。語は読めるものでしたが、それがあとの課題に関わる仕掛けだとは気づかれていませんでした。そのあとの課題で誤りをしたときの、脳波の反応を測りました。この反応は、自分の誤りに身構える反応と結びついているとされるものです。神を信じる人では、この反応が小さくなりました。信じない人では、逆に大きくなりました。著者は、信じる人にとって、宗教が、自分の誤りへの不安な反応を和らげうる、と結んでいます。
-
-二つの実験では、どちらも相手は見えず、名も当てていません。ただ、自然の映像の実験は、大きな景色を見せて感覚を起こしたもので、安定そのものは測っていません。聖なる語の実験で反応が和らいだのは、すでに神を信じている人でだけでした。頭頂の先が臍の緒のようなもので何かにつながっている、という pjdhiro の像（「[Love を重力に重ねると、何が見えてくるのか](#ldd-center)」の章の畳み）は、景色も教えも無いところで湧く、名指せない相手とのつながりの安定です。これは、二つの実験の外にあります。
-
-Mikulincer、Gillath、Shaver（2002 年）は、意識に上らない速さで脅威を表す語を見せると、愛着の相手の心の中の像（表象）が呼び起こされやすくなることを示しました。この効果は愛着の相手に限って起き、課題と実験を変えても再現しました。Shaver と Mikulincer（2008 年）は、支えてくれる愛着の相手を思い浮かべさせると、気分や思いやり、外の集団への寛容がよくなり、不安定な愛着の人にも起きる、とまとめています。意識の手前で、愛着の相手が居てくれるという像を呼び起こすだけでも、少なくとも一時、安心をもたらしうる、ということです。
-
-<aside id="ldd-fujin-listening" class="reader-listening glow-card" aria-labelledby="ldd-fujin-listening-title">
-  <h3 id="ldd-fujin-listening-title" class="reader-listening__title">あわせて聴きたい</h3>
-  <p>受容の。信頼のベースの。侘び寂びな。<br>
-  風のように包む力。包摂の。</p>
-  <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/3XFnHLbUR90qPavJ0xuvsR" title="Spotifyで聴く BLOID「風神雷神」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
-</aside>
-
-<details><summary>出典</summary>
-
-<!--REF:心理学-->
-
-出典：[Mikulincer, Gillath & Shaver (2002)](https://doi.org/10.1037/0022-3514.83.4.881) "Activation of the attachment system in adulthood: Threat-related primes increase the accessibility of mental representations of attachment figures", *Journal of Personality and Social Psychology* 83(4):881／Shaver & Mikulincer (2008) "Augmenting the sense of security in romantic, leader–follower, therapeutic, and group relationships: A relational model of psychological change", in J. P. Forgas & J. Fitness (Eds.), *Social Relationships: Cognitive, Affective, and Motivational Processes*, Psychology Press, 第 4 章 pp.55–（[DOI 10.4324/9780203888124-10](https://doi.org/10.4324/9780203888124-10)。頁は著者の PDF の刷りの頁）（どちらも著者のサイトの PDF で本文を照合した：[2002](https://adultattachment.faculty.ucdavis.edu/wp-content/uploads/sites/66/2015/09/Mikulincer_2002_Activation-of-the-attachment-system-in-adulthood.pdf)・[2008](https://adultattachment.faculty.ucdavis.edu/wp-content/uploads/sites/66/2015/09/Shaver_2008_Augmenting-the-sense-of-security.pdf)）。
-
-</details>
-
-</details>
-
-<details><summary>詳しく — 名を当てない相手に近いところまで測った実験</summary>
-
-Takano と Nomura（2023 年）は、大学生 80 人（解析したのは 77 人）に、雄大な自然の映像、おもしろい動物の映像、公園を歩く映像を、2 分のものを二本ずつ見せ、見ているあいだに「見えない存在」を感じたらジョイスティックを倒させ、同時に皮膚の電気反応と瞳孔の大きさを測りました。見えない存在は、自分より大きく、広大で、超自然のもので、その場に行けば感じる風や匂いとは別のもの、と前もって説明しています。雄大な映像では、この感覚は始まって 10 秒ほどで上がり、終わりまで保たれました。見たあとの評定では、その存在は「神や仏のような、人を超えた働き手」より、「実体ではなく、自然を包む空気のようなもの」として感じられていました。皮膚の電気反応は、雄大な映像で多く急に起きる一方、ピークの半分まで下がるまでの時間は最も短く、著者はこれを静かな心の表れかもしれないと読んでいます。ただし、安定（恒常性）そのものは測っていない、と著者自身が書いています。感覚の枠を実験者が言葉で与えていることも、名を当てずに湧く臍の緒の像との違いです。
-
-pjdhiro は、この感覚と、それが「実体ではなく、自然を包む空気のようなもの」として感じられていたことを、風神という言葉で表しています（[本文](#ldd-fujin)）。風神という言葉で何を指してきたかは、pjdhiro のほかの文に出ています。風神雷神図に救いと赦しを重ねたときには、風神の側を「風のように包む受容の器、赦しの癒し。重ね合わせるような曖昧さで。平方根みたいに。」と書いています。知能と叡智の違いを書いたときには、雷神の「分ける力」と直交するものとして、「生存もお金も、精神も信頼も包含する。丸さ。風神の。あいまいな。分けられない、分からなくする。」と書き、それを「瞑想で最も手に入れたい力。風神の。」とも書いています。体の微細な信号について書いたときには、「受容の。信頼のベースの。侘び寂びな。風のように包む力。包摂の。」と書いています。
-
-Inzlicht と Tullett（2010 年）は、文を並べ替える課題の中に spirit・divine・sacred などの語を混ぜ（それが仕掛けだとは気づかれていなかったことを、あとの聞き取りで確かめています）、そのあとの課題で誤りをしたときの脳波の成分（誤り関連陰性電位）を測りました。神を信じる人ではこの反応が小さくなり、信じない人では逆に大きくなりました。相手を見せず、名も当てず、本人も仕掛けに気づいていないのに、脳の側の反応が変わった実験です。ただし、反応が和らいだのは神を信じる人の側で、信じない人の側では逆向きでした。
-
-Zilcha-Mano、Mikulincer、Shaver（2012 年）は、犬か猫の飼い主に難しい課題をさせ、ペットが部屋にいる、部屋にいないがペットについて書いて思い浮かべる、部屋にいないで親しくない知人について書く、の三つの条件で血圧を比べました。課題の前の血圧をそろえて比べると、課題のあいだの血圧は、ペットがいる組も、思い浮かべた組も、知人について書いた組より低く、二つの組のあいだに差は見られませんでした。ただし、ペットに距離を置く傾向（回避）の強い人では、この差は見られませんでした。見えない相手でも体の反応が変わることを示していますが、相手は自分のペットで、名指せる、日々の応答で確かめてきた相手です。Mikulincer と Shaver（2020 年）の総説は、神・仏陀・聖母のような象徴的な人物も、安全な避難所と安全基地になりうる、と書いています。ただし、不安定な人にとって、その人物は本人の関係の型の映しにすぎず、応答で型を覆してくれる相手ではない、とも書いています。
-
-瞑想の研究では、自分を中心に置かずに今を経験するよう熟練者に求め、脳の活動と一人称の報告を突き合わせたものがあります（Dor-Ziderman ら 2013 年）。報告には、別々の人の言葉として、「経験はあったが、宛先が無く、中心や主体に結びついていなかった」「経験と存在の中で休んでいる。楽で心地よい」がありました。ただし、求められ、報告されたのは、中心や主体の感じが抜けていく方向で、区別が残ったまま見えない先へつながる、という像の側ではありません。
-
-<details><summary>出典</summary>
-
-<!--REF:心理学-->
-
-出典：[Takano & Nomura (2023)](https://doi.org/10.1038/s41598-023-49681-2) "A closer look at the time course of bodily responses to awe experiences", *Scientific Reports* 13:22506（オープンアクセスの本文を照合。方法と評定の項目 p.3、結果 pp.4–5、考察 p.7）／[Inzlicht & Tullett (2010)](https://doi.org/10.1177/0956797610375451) "Reflecting on God: Religious primes can reduce neurophysiological response to errors", *Psychological Science* 21(8):1184（著者のサイトの PDF で本文を照合。今の著者のサイトの[論文の一覧](https://michaelinzlicht.com/publications/articles-chapters/?category=2010)から誌面の PDF が開ける。前の置き場の PDF は[Wayback の記録（2014 年 11 月 7 日）](https://web.archive.org/web/20141107121436/http://michaelinzlicht.com:80/research/publications/Inzlicht%20&%20Tullett,%202010.pdf)。要旨 p.1184、実験 2 pp.1186–1187）／[Zilcha-Mano, Mikulincer & Shaver (2012)](https://doi.org/10.1016/j.jrp.2012.06.005) "Pets as safe havens and secure bases: The moderating role of pet attachment orientations", *Journal of Research in Personality* 46(5):571（[著者の大学の研究室のサイトの PDF](https://psychotherapy.haifa.ac.il/wp-content/uploads/2022/01/3.pdf) で本文を照合。条件 p.573、研究 2 が同じ三つの条件を使う p.575、課題の前の血圧をそろえた結果 p.577）／[Mikulincer & Shaver (2020)](https://doi.org/10.3390/ijerph17062054) "Enhancing the 'Broaden and Build' cycle of attachment security in adulthood: From the laboratory to relational contexts and societal systems", *International Journal of Environmental Research and Public Health* 17(6):2054（[PMC の本文](https://pmc.ncbi.nlm.nih.gov/articles/PMC7143531/)を照合。第 11 節）／[Dor-Ziderman, Berkovich-Ohana, Glicksohn & Goldstein (2013)](https://doi.org/10.3389/fnhum.2013.00582) "Mindfulness-induced selflessness: A MEG neurophenomenological study", *Frontiers in Human Neuroscience* 7:582（オープンアクセスの本文を照合。教示 p.4、参加者の記述 p.6）。
-
-出典（風神についての pjdhiro の言葉）：救いと赦し＝pjdhiro「[対話：「森の木」 Wood Wide Webと陰陽なフラクタルの青山常運歩](https://uminomae.github.io/pjdhiro/20250612WoodWideWeb/)」／知能と叡智＝pjdhiro の投稿の控え「[正規分布の丸さと回転](https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/notes/2026-06-26-gaussian-rotation-fujin-raijin.md)」の原文／体の微細な信号＝pjdhiro の投稿の控え「[止揚 — 分離と包摂的統合](https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/notes/2026-06-26-aufheben-body-signal.md)」の原文。
-
-</details>
-
-</details>
-
-### 安定を、物差しにする
-
-<a id="ldd-love-scale"></a>体は、この安定と、そこからのずれを、信号として受け取っています。ずれは、違和感や欠けとして感じられます（「[信号と考えがずれると、欠けを感じる](#ldd-kesson)」の章）。pjdhiro は、この安定の感覚を、物事を評価する物差しにしているのかもしれない、と見ています。
-
-<details><summary>詳しく — ずれを知らせる物差し</summary>
-
-信頼の信号が、どういう理屈で湧くのかは、まだ分かっていません。人が何と比べて違和感や善し悪しを感じているのかについて、pjdhiro はこう見立てています。
-
-<strong>pjdhiro の見立て：</strong>安心の経験との類似度で評価してる面もあるかも。胎児の頃の。メタ認知するとそのような安定感を感じる。観るものだけになった時に、どこかに他者との接続のようなものを感じる。ワームホールのよう。その感覚とのズレを違和感や善悪の物差しにしてるのかもしれない。美や善など。
-
-ワームホールは、物理で、離れた二つの場所をつなぐ橋として考えられているものです（物理の説明は「[アインシュタイン＝ローゼン橋とは](einstein-rosen-bridge.html)」。pjdhiro の像と並べたのは、姉妹読み物「愛は、重力に似ていないか」の [4 章](gravity-love.html#gl-manager)）。
-
-</details>
-
-<details><summary>出典</summary>
-
-<!--REF:心理学-->
-
-『から騒ぎ』：William Shakespeare, *Much Ado About Nothing*, 第 4 幕第 1 場の修道士フランシスの台詞（"for it so falls out / That what we have we prize not to the worth / Whiles we enjoy it, but being lack'd and lost, / Why, then we rack the value, then we find / The virtue that possession would not show us / Whiles it was ours."）。[MIT の The Complete Works of William Shakespeare の本文](http://shakespeare.mit.edu/much_ado/much_ado.4.1.html)で照らしました。日本語は Claude の訳です。
-
-</details>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ldd-love.html#ldd-love-faces">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love と呼びたいもの：Love と呼びたいものは、どういう面を持つか</span><span class="reader-linkcard__sub">中心と場と渦、確かめずにつながっている安定、ずれを知らせる物差し。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-love.html#ldd-love-faces</span></span>
+</a>
+</div>
 
 ## Love と呼びたいものを、たとえると何か
 
 <!--OPEN-->
 
-中にいて見えないものは、どうたとえれば分かるのでしょうか。
+<a id="ldd-love-like"></a>中にいて見えないものは、どうたとえれば分かるのでしょうか。
 
-pjdhiro は、メタ認知の先で感じた安定を、臍の緒と母にたとえてきました（[確かめずにつながっている安定](#ldd-love-umbilical)）。そのたとえについて、こう言い添えています。
+pjdhiro は、重力、海と波と渦、粒でできた場、臍の緒、ワームホールと、いくつものたとえを使ってきました。どのたとえも、指しているものの一面です。<!--出どころ:decisions 2026-11-09-->
 
-<a id="ldd-love-like"></a><strong>pjdhiro のたとえ：</strong>表現として臍の緒と母のたとえにしたが、そもそも母がいることを胎児は認識していないでしょう。そのように、場や大海は何かわからない。
+この章の本文は、別のページに分けました。
 
-pjdhiro は、重力、海と波と渦、粒でできた場、臍の緒、ワームホールと、いくつものたとえを使ってきました。それぞれのたとえで見せたいことは、次のとおりです。
-
-<div class="tablefit cols-3">
-
-| たとえ | 見せたいこと | 読む |
-|---|---|---|
-| 重力（重力の井戸、重力場） | 動かない中心が、周りのすべてを動かしている。中にいると、歪みは見えない | [Love を重力に重ねると、何が見えてくるのか](#ldd-well) |
-| 海と波と渦 | 渦は波と、波は海とひと続きで、名前が付くのは渦のほう。Love と呼びたいものは、海かもしれないし、波かもしれないし、渦を生む姿かもしれない | [言葉は、波間に見えた渦の名前](ldd-creation.html#ldd-vortex) |
-| 粒でできた場 | Love の粒でできているかのような、波の現れる場 | [pjdhiro の仮説](#ldd-well) |
-| 臍の緒 | 確かめずにつながっている。その先は見えないのに、安定する | [確かめずにつながっている安定](#ldd-love-umbilical) |
-| ワームホール | 観るものだけになったときに感じる、他者との接続のようなもの | [ずれを知らせる物差し](#ldd-love-scale) |
-
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ldd-love.html#ldd-love-like">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love と呼びたいもの：Love と呼びたいものを、たとえると何か</span><span class="reader-linkcard__sub">五つのたとえと、それぞれで見せたいこと。四つの探究を、重力の井戸の絵に置いた表も。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-love.html#ldd-love-like</span></span>
+</a>
 </div>
-
-どのたとえも、指しているものの一面で、たとえの先にある場や大海が何かは、分からないままです。pjdhiro は、どれか一つに決めず、ここに並べた面の全体を、Love と呼びたいと考えています。物理が光を、粒とも波ともたとえて、どちらか一つに決めずに使ってきたのと似ています。
-
-<a id="ldd-summary"></a>ここまでの探究を、[重力の井戸](gravity-well.html)の一枚の絵の上に置いてみます。「Love を重力に重ねると、何が見えてくるのか」の章の[図の井戸](#ldd-well)です。質量がつくるくぼみの形とその中心、絵の全体のどこが Love と呼びたいものにあたるかは、まだ分かりません。pjdhiro がこの一年続けてきた[四つの探究](ldd-concept.html#ldd-four)（「創造とは」「意識とは」「欠損駆動思考」と、読み物「愛は、重力に似ていないか」）は、その同じ絵を別々の側から見ています。くぼみの中に立っている自分も絵の中にいて、その自分は、人と人との間にいる、と pjdhiro は見ています。
-
-<div class="tablefit cols-3">
-
-| 探究 | 見ている側 | 井戸の絵では |
-|---|---|---|
-| 愛は、重力に似ていないか | ゼロの場所の構造 | 中心には質量がある。その質量が、周りをくぼませている。引力と呼んできたものを、このくぼみの形として見る。中心そのものは何もないかのように見えて認知しづらく、くぼみに立つ自分からは見えない |
-| 欠損駆動思考 | 0 と値が両立する論理 | 中心は認知では 0 に読まれるのに、体はくぼみの大きさを受け取っている |
-| 意識とは | くぼみを評価する二軸 | 人がくぼみを評価できるのは、生存と信頼の二つの軸までかもしれない。その信頼の信号が、くぼみを Love と名付けたがる。信号を無視して生存だけを追うことは難しく、くぼみに吸われるように進んでしまう |
-| 創造とは | くぼみから渦が起きるまで | くぼみが駆動源となって周回（渦）が生まれ、形（束）になる。駆動源と、その結果 |
-| 経営学の考え方（表に並べたもの） | 回っているものの記述 | 周りを回る人、意図、計画、決定、行為 |
-| 構想 | | この絵のどこに置かれるのかは、まだ分かりません（「[事業の言葉は、どこで誤解されるか](business-words.html#ldd-vision)」の章の構想の段） |
-
-</div>
-
 
 ## 同じものを、ほかの人はどう書いていたのか
 
 <!--OPEN-->
 
-Love と呼びたいものと同じものを、ほかの人がすでに論じていたとしたら、それはどう書かれているのでしょうか。
+<a id="ldd-agapasm"></a>Love と呼びたいものと同じものを、ほかの人がすでに論じていたとしたら、それはどう書かれているのでしょうか。
 
-<a id="ldd-agapasm"></a>パースは、1893 年の論文「進化的な愛（Evolutionary Love）」で、進化の様式を三つに分けました。偶然の変異による進化、機械的な必然による進化、そして、創造的な愛による進化（agapasm・アガパズム）です。パースは前の二つを、アガパズムの退化した形と位置づけ、愛の運動は円く、同じ一つの衝動で、作ったものを独立へ押し出し、調和へ引き寄せる、と書いています。
+パースは、1893 年の論文「進化的な愛（Evolutionary Love）」で、進化を進めるはたらきの一つを、創造的な愛（agapasm・アガパズム）と呼びました。力んでも育たないこと、形になる前から引き寄せられること、対立するものも一面として抱くことは、Love と呼びたいものに近く見えます。善い行き先を持つか、宇宙論として論じるかは違います。この並べ方は Claude の読みです。
 
-その論の紹介を検索で見て、pjdhiro は次のように見ています。
+この章の本文は、別のページに分けました。
 
-<strong>pjdhiro の見方：</strong>やはり、ネットで検索して出てくるアガパズムの紹介を見ると、駆動源と開発を表していますよね。私が車輪の再発明をしているかのようです。
-
-論の上で似ているところと違うところを並べると、次のようになります。
-
-- 近い：意図や努力だけでは育たない。パースは、直接の努力ではほとんど何もできず、考えは来る用意ができる前に力んでも出てこない、と書きます。そのうえで、心の深いはたらきが合図をしたら努力する、と努力の側も捨てていません。pjdhiro は、開発を、気づいていない私と周りの環境によって開発されていく現象と見て、主体は私だ、と添えています（[開発とは、何を指すか](#ldd-development)）。
-- 近い：形になる前から引き寄せられる。パースは、考えに、持つ前から引き寄せられる、と書きます。pjdhiro は、Love の場の歪みに引き寄せられるように漂っているのが宇宙や私たちだ、という仮説を置いています（[Love を重力に重ねると、何が見えてくるのか](#ldd-well)）。
-- 近い：対立するものも、一面として抱く。パースの愛は、憎しみを反対物に持ちません。pjdhiro は、権力欲や支配欲のようなものも Love の一面だと予想しています（[Love と呼びたいものは、何でないか](#ldd-love-not)）。
-- 違う：善い行き先を持つか。パースの愛は、憎むべきものを愛らしいものにする向きを持ちます。pjdhiro は「善悪、合理性は無いのではないか？」と問うています（[まだ分からないこと](#ldd-open)）。
-- 違う：宇宙論として論じるか。パースは、愛を宇宙で働く進化の様式として論じます。この読み物は、pjdhiro の体験から出発し、物理や理論とは、構造が似ているかどうかを見ています。
-
-パースの原文の鍵の文と、この並べ方の詳しいところは、独立ページ「[パースの創造的な愛と、アブダクション](peirce-love-abduction.html#pa-similar)」に置いています。
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="peirce-love-abduction.html#pa-similar">
+<img class="reader-linkcard__thumb" src="../assets/ogp/peirce-love-abduction.png" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">パースの創造的な愛と、アブダクション：パースと、似ているのではないか</span><span class="reader-linkcard__sub">近いところと違うところの表、原文の鍵の文、原典を読む順。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html#pa-similar</span></span>
+</a>
+</div>
 
 <details><summary>出典</summary>
 
@@ -1133,38 +734,22 @@ C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200。進�
 
 </details>
 
-<details><summary>読書ガイド：パースの「進化的な愛」を、原典で読むなら</summary>
-
-この章で触れたパースの論文を、自分で読むときの置き場を並べました。どこから読むかは Claude の案です。
-
-<div class="tablefit">
-
-| 読むもの | どこから | 無料で読める写し | 日本語で読む |
-|---|---|---|---|
-| パース「進化的な愛」（1893） | 第 1 節（愛の運動は円い・憎むべきものを愛らしくする）と、三つの様式を定める段 | [The Monist 第 3 巻第 2 号の原誌（Internet Archive）](https://archive.org/details/sim_monist_1893-01_3_2)・[Wikisource](https://en.wikisource.org/wiki/Evolutionary_Love)・[Cohen 編『Chance, Love, and Logic』（Internet Archive）](https://archive.org/details/chanceloveandlog00peiruoft)（英語） | [パース「進化的な愛」を、日本語で読む](../translations/peirce-evolutionary-love-ja.html)（全文の対訳。訳は Claude で、人の校閲はまだ） |
-| パース「心の法則」（1892） | 「進化的な愛」が、考えを小さな人格と呼ぶ根拠として指す前の論文 | 対訳ページから原誌の走査へ | [パース「心の法則」を、日本語で読む](../translations/peirce-law-of-mind-ja.html)（全文の対訳。訳は Claude で、人の校閲はまだ） |
-
-</div>
-
-日本語の論文と訳書、ほかの論文を読む順は、独立ページ「[パースの創造的な愛と、アブダクション](peirce-love-abduction.html#pa-reading)」の巻末に並べています。
-
-</details>
-
 ## それが、プロジェクトの駆動源である
 
 <!--OPEN-->
 
-ここで、第一部の最初に立てた問いに戻ります。
+<a id="ldd-conclusion"></a>ここで、第一部の最初に立てた問いに戻ります。人は、何に駆られてプロジェクトを行うのでしょうか。
 
-<a id="ldd-conclusion"></a><strong>pjdhiro の問い：</strong>何に駆られてプロジェクトを行うのか？　何に駆られて生きるのか？
+体は、つながりの安定からのずれを、欠けとして感じます。プロジェクトの駆動源は、この欠けなのかもしれません。pjdhiro は、この欠けを「Loveと私とのギャップという意味です」と言っています。<!--出どころ:decisions 2026-11-10-->
 
+この答えの本文は、別のページに分けました。
 
-第一部の頭では、まず目的と計画があり、人はそれに沿って動く、という像から始めました。ここまでの部を通ると、答えは別の形になります。
-
-人は、何かが足りないと感じると動きます。その足りなさは、ふだん欠乏やニーズと呼ばれています。ここまでの部で見てきたように、体は、つながりの安定と、そこからのずれを、信号として受け取っています。ずれは欠けとして感じられ、人はその欠けに動かされます。pjdhiro は、「欠乏・ニーズという言葉もこれだと思います。」と見ています。プロジェクトの駆動源は、この欠けなのかもしれません。pjdhiro は、この欠けを「Loveと私とのギャップという意味です」と言っています。そうだとすると、人は、Love と呼びたい場の一部で、その歪みの中にいるのかもしれません。事業に限らず、人生も、家族も、一つのプロジェクトです。
-
-
-（参考：[信号と考えがずれると、欠けを感じる](#ldd-kesson)・[存在そのものが、源なのか](#ldd-conclusion-being)）
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ldd-love.html#ldd-conclusion">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love と呼びたいもの：それが、プロジェクトの駆動源である</span><span class="reader-linkcard__sub">目的と計画から始まる像が、欠けに動かされる像へ変わる。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-love.html#ldd-conclusion</span></span>
+</a>
+</div>
 
 <details><summary>詳しく — 経営学の駆動源も、同じ歪みの中の渦</summary>
 
@@ -1174,52 +759,17 @@ C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200。進�
 
 どのプロジェクトでも、人は場の歪みの中で、意図しきれず、コントロールしきれないまま動いています。
 
-表の「人の内側」の行は、共感や意欲がどこから湧くかを問わない限りでの正解、としていました。この見方では、意欲も、内発的動機と呼ばれるものも、同じ歪みの中の渦で、湧くもとは、上の欠けです（心の言葉の段の「[内発的動機](business-words.html#ldd-intrinsic)」）。
+表の「人の内側」の行は、共感や意欲がどこから湧くかを問わない限りでの正解、としていました。この見方では、意欲も、内発的動機と呼ばれるものも、同じ歪みの中の渦で、湧くもとは、上の欠けです（「事業の言葉は、どこで誤解されるか」の「[内発的動機](business-words.html#ldd-intrinsic)」）。
 
 この段を読んで、pjdhiro は、起業家の心について視点を一つ足しました。
 
 <a id="ldd-drift"></a><strong>pjdhiro の見方：</strong>ここに加えたいと思う視点がある。起業家と呼ばれる性格や身体的特徴は、「同等のものの現れ」でないか？ということ。例えばLoveに駆動されて成果と呼ばれる方向に向かうのは人類共通として、でも、お金や名誉や権力の方向にドリフトする人もいれば、知識や子孫のようなお金にならないものに引き寄せられる人もいる。この「性格」と呼ばれそうな現象を等価に扱いたい。善悪ではなく、それぞれの現れであること。それの理解は「受容」につながる。もちろん多様性という分離の認識にも。
 
-性格を心理防衛の強弱・傾向と見る pjdhiro の見方は、「[心は、自分を守るしくみを持っている](#ldd-defense)」の章にあります。
+性格を心理防衛の強弱・傾向と見る pjdhiro の見方は、「[心理的防衛機制とは](defense-mechanisms.html#ldd-defense)」にあります。
 
 </details>
 
-<details><summary>詳しく — 欠けが、創ることから逸れるとき</summary>
-
-<a id="ldd-kesson-drift"></a>欠けの感じは、いつも創ることへ向かうとはかぎりません。性格の型の記述に、その一つの例があります。リソとハドソンは、エニアグラムという性格の分類を書いた 1996 年の本で、芸術や美に向かって生きる型（タイプ 4）が、自分に何かが欠けているのに、それが何かは指させない、と感じていると書きます（p.139）。
-
-平均の段では、この欠けの感じが、創ることから別の埋め方へ逸れ始めます。創ることは続けていても、仕事は散発的になり、創造のより多くが、想像の中だけで起こるようになります（p.149）。美しいものが感情に与える力を強めて、内の失われたものを埋めようともします（pp.149–150）。追い詰められると、愛してくれる人を見つけて、自分と人からの隔たりを越えようと、人に寄りかかるようにもなります（pp.163–164）。
-
-健全な向きでは、感情と想像を越えた客観の何かに向かうことで自分を実現し、作ったものが客観になる、と書かれています（pp.165–167）。霊感に満ちた創造は、創る行いの中でしか保てない、とも書きます（pp.144–145）。
-
-同じ欠けが、創ることを動かすこともあれば、想像や寄りかかりへ逸れることもある、と読めます。分かれ目は、欠けを外の行いへ向けるか、内で埋めようとするかにあるように見えます。この読みは Claude の類推で、リソとハドソンが欠けを駆動源として書いているわけではありません。エニアグラムがどんな分類かは「[エニアグラムとは](enneagram.html)」にまとめています。
-
-</details>
-
-<details><summary>出典</summary>
-
-<!--REF:心理学-->
-
-出典：Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin（第 6 章 Type Four。電子書籍で本文照合済。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso)で読める。頁は、電子書籍に埋められた印刷版の頁の印で書いた。pp.139・144–145・149–150・163–167）。訳は Claude。
-
-</details>
-
-<details><summary>読書ガイド：リソとハドソンのタイプ 4 を、原典で読むなら</summary>
-
-この読み物で触れたリソとハドソンの本を、自分で読むときの置き場です。どこから読むかは Claude の案です。
-
-<div class="tablefit">
-
-| 読むもの | どこから | 無料で読める写し |
-|---|---|---|
-| リソとハドソン『Personality Types』改訂版（1996）第 6 章 Type Four | 章の頭（pp.134–139）・レベル 1 の節（pp.142–146）・統合の向き（pp.165–167） | [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso)（英語。貸し出し） |
-
-</div>
-
-同じ章を、創造を何が動かすかの面から読んだところは、創造とはの読み物「[創造の駆動源は何？](https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html#cd-self-search)」にあります。エニアグラムがどんな分類かは「エニアグラムとは」にまとめています。
-
-</details>
-
+欠けの感じは、いつも創ることへ向かうとはかぎりません。逸れていくときのことは、「[欠けが、創ることから逸れるとき](lack.html#ldd-kesson-drift)」にあります。
 
 <!--TURN-->
 
@@ -1235,175 +785,20 @@ C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200。進�
 
 <!--OPEN-->
 
-<a id="ldd-development-why"></a>冒頭に立てた二つめの問いは、「なぜ、過去とは違うものになろうとするのか？」でした。この問いに向かう前に、開発という言葉が何を指すかを見ます。pjdhiro は、計画どおりに進める、という当たり前を、こう問い直しています。
+<a id="ldd-development-why"></a>冒頭に立てた二つめの問いは、「なぜ、過去とは違うものになろうとするのか？」でした。この問いに向かう前に、開発という言葉が何を指すかを見ます。
 
-<a id="ldd-development"></a><strong>pjdhiro の問い：</strong>たとえば、事業開発という作業は、本当に意図し、コントロールされ、意識的に可能でしょうか？
+この読み物でいう開発には、意図して進めるものも、意図しないまま育つものも、変わっていくものも入ります。一人でも、人の集まりでも、社会でも起き、始まりも終わりも、一つには決まりません。
 
-### <span class="toc-sec"></span>開発には、意図しないまま育つものも入る
+この章の本文は、別のページに分けました。開発という語が、辞書や研究でどう言われてきたかは、概念ページ「[開発とは](development.html)」にあります。
 
-研究の側から見ると、意図・コントロール・意識の三つとも、言葉が思わせるほど確かではなさそうです。題の「Love駆動開発」では、駆動源は Love と呼びたいもので、開発は、それに駆動されて進むものです。前半で見たとおり、人はその場の中にいて、意図しきれず、コントロールしきれないまま動いています。そこでこのページは、意図して進めるものも、意図しないまま育つもの、変わっていくものも、開発に入れます。
-
-構想し、計画し、実行する、という並びは、起きていることの中から、人が意識して関われるところを取り出して書いたものです。その並びが進んでいる同じ時間に、並びに書かれていない過程も進んでいます。その中には、まだ起きていない、起きるであろうことや、起きるかもしれないことも入っています。題の「開発」は、その両方を含めた全体を指しています。動かしているつもりの人も、その全体の中にいます。pjdhiro は、そのことを次のように言います。
-
-<strong>pjdhiro の見方：</strong>私が気づいていない私と私の周りの環境によって開発されていく　という現象なんです。主体は私ですが。
-
-<a id="ldd-asis-tobe"></a>この見方を、今の姿（as-is）と目指す姿（to-be）を比べる分析の形を借りて、図にしてみます。そのときどきの私が思う私は、どの点でも、目的地へ向かっています。振り返って点と点をつなぐと、Love と呼びたいものに引き寄せられていた道が見えてきます。ギャップは、今と目的地の距離としてはじめからあるのでなく、そのときどきの向きと、あとから見える道とのあいだに生まれます。
-
-<figure class="glow-card reader-figure" data-zoom data-zoom-title="その時は目的地へ、振り返ると引き寄せられていた（図は Claude が描いたもの）"><svg class="fig-wide" viewBox="0 0 680 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="四つの時点の点が左から並ぶ。どの点でも、短い点線の矢印は右上の目的地を指している。点どうしは、あとから一本の点の線でつながり、右下の、Love と呼びたいもののくぼみへ下りていく。三つめの点で、矢印と点の線のあいだの角にギャップの印がある。"><defs><marker id="ldd-asis-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--navy)" stroke-width="1.6"/></marker></defs><g fill="none" stroke="var(--coral)" stroke-width="1"><circle cx="572" cy="312" r="62" fill="var(--coral)" fill-opacity=".1" stroke-opacity=".35"/><circle cx="572" cy="312" r="38" stroke-opacity=".55"/><circle cx="572" cy="312" r="14" fill="var(--coral)" fill-opacity=".35"/></g><text x="676" y="244" text-anchor="end" font-size="15" fill="var(--coral)">Love と呼びたいもの</text><path d="M640,120 V82 l22,8 -22,8" fill="var(--navy)" stroke="var(--navy)" stroke-width="1.5"/><text x="676" y="142" text-anchor="end" font-size="16" fill="var(--navy)">目的地（to-be）</text><polyline points="80,140 220,160 350,205 470,260 556,302" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-dasharray="1 6" stroke-linecap="round"/><g stroke="var(--navy)" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#ldd-asis-arrow)"><line x1="80" y1="140" x2="140" y2="138"/><line x1="220" y1="160" x2="280" y2="154"/><line x1="350" y1="205" x2="408" y2="188"/><line x1="470" y1="260" x2="516" y2="222"/></g><path d="M350,205 L398,191 A50,50 0 0 1 394,225 Z" fill="var(--gold)" fill-opacity=".25"/><path d="M398,191 A50,50 0 0 1 394,225" fill="none" stroke="var(--gold)" stroke-width="2.4"/><text x="416" y="240" font-size="16" font-weight="700" fill="var(--gold)">ギャップ</text><g fill="var(--ink)"><circle cx="80" cy="140" r="5"/><circle cx="220" cy="160" r="5"/><circle cx="350" cy="205" r="5"/><circle cx="470" cy="260" r="5"/></g><text x="80" y="120" text-anchor="middle" font-size="15" fill="var(--mute)">そのとき 1</text><text x="220" y="140" text-anchor="middle" font-size="15" fill="var(--mute)">2</text><text x="350" y="185" text-anchor="middle" font-size="15" fill="var(--mute)">3</text><text x="470" y="290" text-anchor="middle" font-size="15" fill="var(--mute)">4</text><text x="40" y="40" font-size="16" fill="var(--navy)">そのときの私が思う私（as-is）：どの点でも、目的地へ向かっている</text><text x="40" y="340" font-size="16" fill="var(--ink)">振り返ると：点と点がつながり、引き寄せられていた</text><text x="40" y="362" font-size="15" fill="var(--mute)">ギャップは、そのときどきの向きと、あとから見える道のあいだに生まれる</text></svg><svg class="fig-narrow" viewBox="0 0 360 720" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="四つの時点の点が上から下へ並ぶ。どの点でも、短い点線の矢印は左下の目的地を指している。点どうしは、あとから一本の点の線でつながり、右下の、Love と呼びたいもののくぼみへ下りていく。三つめの点で、矢印と点の線のあいだの角にギャップの印がある。"><defs><marker id="ldd-asis-arrow-n" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--navy)" stroke-width="1.6"/></marker></defs><text x="16" y="30" font-size="15" fill="var(--navy)">そのときの私が思う私（as-is）：</text><text x="16" y="52" font-size="15" fill="var(--navy)">どの点でも、目的地へ向かっている</text><g fill="none" stroke="var(--coral)" stroke-width="1"><circle cx="290" cy="520" r="56" fill="var(--coral)" fill-opacity=".1" stroke-opacity=".35"/><circle cx="290" cy="520" r="34" stroke-opacity=".55"/><circle cx="290" cy="520" r="13" fill="var(--coral)" fill-opacity=".35"/></g><text x="350" y="600" text-anchor="end" font-size="15" fill="var(--coral)">Love と呼びたいもの</text><path d="M40,560 V522 l22,8 -22,8" fill="var(--navy)" stroke="var(--navy)" stroke-width="1.5"/><text x="16" y="584" font-size="15" fill="var(--navy)">目的地（to-be）</text><polyline points="70,120 100,230 160,330 230,420 282,502" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-dasharray="1 6" stroke-linecap="round"/><g stroke="var(--navy)" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#ldd-asis-arrow-n)"><line x1="70" y1="120" x2="69" y2="175"/><line x1="100" y1="230" x2="93" y2="285"/><line x1="160" y1="330" x2="138" y2="380"/><line x1="230" y1="420" x2="188" y2="455"/></g><path d="M160,330 L140,375.9 A50,50 0 0 0 190.7,369.5 Z" fill="var(--gold)" fill-opacity=".25"/><path d="M140,375.9 A50,50 0 0 0 190.7,369.5" fill="none" stroke="var(--gold)" stroke-width="2.4"/><text x="196" y="352" font-size="16" font-weight="700" fill="var(--gold)">ギャップ</text><g fill="var(--ink)"><circle cx="70" cy="120" r="5"/><circle cx="100" cy="230" r="5"/><circle cx="160" cy="330" r="5"/><circle cx="230" cy="420" r="5"/></g><text x="84" y="114" font-size="15" fill="var(--mute)">そのとき 1</text><text x="114" y="226" font-size="15" fill="var(--mute)">2</text><text x="172" y="322" font-size="15" fill="var(--mute)">3</text><text x="244" y="414" font-size="15" fill="var(--mute)">4</text><text x="16" y="636" font-size="15" fill="var(--ink)">振り返ると：点と点がつながり、</text><text x="16" y="658" font-size="15" fill="var(--ink)">引き寄せられていた</text><text x="16" y="684" font-size="15" fill="var(--mute)">ギャップは、そのときどきの向きと、</text><text x="16" y="706" font-size="15" fill="var(--mute)">あとから見える道のあいだに生まれる</text></svg><figcaption>その時は目的地へ、振り返ると引き寄せられていた（図は Claude が描いたもの）</figcaption></figure>
-
-<details><summary>詳しく — 意図・コントロール・意識は、どこまで確かか</summary>
-
-「事業開発」という言葉は、事業を意図して起こし、思うように進めていく行為を思わせます。三つを、研究の側から順に見ます。
-
-- **意図**：ミンツバーグとウォーターズ（1983 年）は、意図して実現した戦略、意図したが実現しなかった戦略、意図していなかったのに形をとった戦略（創発的戦略）を分けました。ミンツバーグは 1994 年に、戦略はどれも創発の性質をいくらか帯びる、とも書いています。
-- **コントロール**：ナイト（1921 年）は、確率で見積もれる「リスク」と、確率さえ分からない「不確実性」を分けました。そして、事業の利潤はこの不確実性を引き受けるところから生まれる、と考えました。
-- **意識**：ワイクら（1999 年）は、人は動き出してから、その結果を手がかりに、何が起きているのかを振り返って見いだす、と書きました。pjdhiro は、ここがジョブズのスピーチの「[点と点は、振り返ってつながる](#ldd-dots)」に似ていると見ています。ワイクらの論文は、ワイクがくり返し引いてきた話も紹介しています。アルプスの吹雪で道を失ったハンガリーの小さな部隊が、一人の見つけた地図で落ち着き、地図を頼りに帰り着きます。送り出した中尉がその地図を見ると、ピレネー山脈の地図でした。ワイクは、道に迷ったときは、動き出させてくれるなら、どんな地図でもよい、と読んでいます。ただし、この話は、ノーベル賞学者のセント＝ジェルジが語ったものを、詩人ホルブが 1977 年に詩にしたもので、実際にあった出来事かどうかは確かめられていません（バスベルとグラハム、2006 年）。ウェグナー（1999 年・2003 年）は、「自分がやった」という感じそのものが、考えと行為の関係から心が推し量って組み立てる解釈かもしれない、と論じています。
-
-こうして並べると、「事業開発」は、起きたことをあとから一本の物語に整えた呼び名、という面を持っているのかもしれません。同時に、ナイトの区別で見ると、事業は、確率さえ分からない先を引き受けながら進められてもいます。その物語に入らなかったもの、物語の手前で動いていたものを、このページは問います。同じ形は、一人の中でも、人の集まりでも、社会でも現れます。
-
-<details><summary>出典</summary>
-
-<!--REF:経営学・起業研究-->
-
-出典：Mintzberg & Waters (1983) "The Mind of the Strategist(s)", in S. Srivastva and Associates, *The Executive Mind*, Jossey-Bass, pp.58–83（[著者のサイトにある本のスキャン](https://mintzberg.org/sites/default/files/article/download/hm_the_mind_of_the_strategist.pdf)で本文照合済。三つの戦略の定義 p.60）／[Mintzberg (1994)](https://doi.org/10.1016/0024-6301(94)90185-6) "Rethinking Strategic Planning Part I", *Long Range Planning* 27(3):12–21（[著者のサイトにある誌面の PDF](https://mintzberg.org/sites/default/files/article/download/rethinking_strategic_planning_1.pdf) で本文照合済。戦略が創発の性質を帯びる箇所 p.19）／Knight (1921) *Risk, Uncertainty and Profit*（Liberty Fund の [Library of Economics and Liberty にあるパブリックドメインの全文](https://www.econlib.org/library/Knight/knRUP.html)で本文照合済。リスクと不確実性の区別は第 III 部第 8 章の段落 III.VIII.1、利潤と不確実性は第 III 部第 10 章の段落 III.X.33）／[Colville, Waterman & Weick (1999)](https://doi.org/10.1177/135050849961006) "Organizing and the Search for Excellence: Making Sense of the Times in Theory and Practice", *Organization* 6(1):129–148（[ミシガン大学の機関リポジトリにあった誌面の PDF の Wayback の記録](https://web.archive.org/web/20170820222352/https://deepblue.lib.umich.edu/bitstream/handle/2027.42/68948/10.1177_135050849961006.pdf?sequence=2)（2017 年 8 月 20 日）で本文照合済。Weick 1995 の p.55 を引く箇所 p.141、部隊と地図の話は pp.141–142 で Weick 1995 の p.54 を引く、どんな地図でもよいという読みは p.142）／[Basbøll & Graham (2006)](https://ephemerajournal.org/sites/default/files/6-2basboell-graham.pdf) "Substitutes for Strategy Research: Notes on the source of Karl Weick's anecdote of the young lieutenant and the map of the Pyrenees", *ephemera* 6(2):194–204（雑誌が公開している PDF で本文照合済。話の出どころがセント＝ジェルジの語りとホルブの 1977 年の詩であること、著者らの知る限り史実として確かめられていないことは p.196）／[Wegner & Wheatley (1999)](https://doi.org/10.1037/0003-066X.54.7.480) "Apparent mental causation", *American Psychologist* 54(7):480（[著者のハーバード大学の頁にあった誌面の PDF の Wayback の記録](https://web.archive.org/web/20051215153037/http://www.wjh.harvard.edu:80/%7Ewegner/pdfs/Wegner&Wheatley1999.pdf)（2005 年 12 月 15 日）で本文照合済。要旨 p.480）／[Wegner (2003)](https://doi.org/10.1016/S1364-6613(03)00002-0) "The mind's best trick", *Trends in Cognitive Sciences* 7(2):65（[同じ頁にあった誌面の PDF の Wayback の記録](https://web.archive.org/web/20051109055505/http://www.wjh.harvard.edu:80/~wegner/pdfs/Mind%27s_Best_Trick.pdf)（2005 年 11 月 9 日）で本文照合済。p.65）。
-
-</details>
-
-</details>
-
-<details><summary>詳しく — 辞書の「開発」と、このページの「開発」</summary>
-
-国語辞典の「開発」は、森林や荒れ地を切り開いて田畑にすること、天然資源を生かして産業を興すこと、新しい技術や製品を考え出して実用化すること、知恵や能力を引き出すこと、を指します。ここに挙げた語義では、人が主語に立ち、土地や資源や製品を意図して変えていく行為として書かれています。同じ辞書には、物事が開き始まる、という語義も並んでいます。
-
-古い使い方には、別の向きも残っています。古くは「かいほつ」とも読まれ（同じ辞書は、明治十年前後から「かいはつ」が普通になったと見ています）、『正法眼蔵』には、修行者が典座に「開発せられて大悟せり」という用例があります。人が開き導かれる側に立つ使い方です。英語の develop も、他動詞では開発、自動詞では発展を意味する、と百科事典は書いています。
-
-このページの「開発」は、駆動源を Love と呼びたいものに置き、人をその場の中に置きます。意図して進めることは、辞書の「開発」にも、このページの「開発」にも入っています。違うのは、意図して進める部分を開発の全体と見るか、全体の中から人が取り出せた一部と見るかです。
-
-<details><summary>出典</summary>
-
-<!--REF:言葉と辞書-->
-
-出典：[精選版 日本国語大辞典「開発（かいはつ）」](https://kotobank.jp/word/%E9%96%8B%E7%99%BA)①〜⑥と補注・「開発（かいほつ）」の用例（正法眼蔵）。物事が開き始まる語義は②、明治十年前後からの読みは補注／[デジタル大辞泉「開発」](https://kotobank.jp/word/%E9%96%8B%E7%99%BA)①〜③と補説／[日本大百科全書（ニッポニカ）「開発」](https://kotobank.jp/word/%E9%96%8B%E7%99%BA)の develop の段（どれもコトバンクの本文で照合済・2026-11-10）。
-
-</details>
-
-</details>
-
-### <span class="toc-sec"></span>このページでいう開発は、どこまで広いか
-
-<a id="ldd-development-scope"></a>このページでいう開発の広さを、誰が、何を、いつ、どこで、なぜ、どのように、の六つで並べます。
-
-<div class="tablefit cols-2">
-
-| 問い | このページでいう開発 |
-|---|---|
-| 何を | 事業や製品に限らない。組織も、人生や家族というプロジェクトも、自分そのものも |
-| 誰が | 一人でも、人の集まりでも、社会でも。作っている本人にも、自分が作っているのか、周りから生まれてきたのか、分からないことがある |
-| いつ | 始まりも終わりも、一つには決まらない。構想が言葉になる前から。構想し、計画し、実行しているあいだも、その下で。起きるであろうことや、起きるかもしれないことに向けても |
-| どこで | 職場にも、家庭にも、地域や社会にも。人と人のあいだでも、自分の中でも |
-| なぜ | 問いは駆動源。前半では、Love と呼びたいものかもしれない、と答えた（[それが、プロジェクトの駆動源である](#ldd-conclusion)） |
-| どのように | 意図して進めることも、意図しないまま育ち、変わっていくこともある。言葉や数で書ける手順でも進む。無意識にやってしまうこと、暗黙のこと、非合理的なこと、感情や意欲、心の準備でも進む。不可抗力や、よく分からない出来事も積み重なる。先の分からないことへの対処（不確実性への対処）でも進む |
-
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ldd-development.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：開発をどう見るか</span><span class="reader-linkcard__sub">事業開発は、本当に意図し、コントロールされ、意識的に可能なのか。pjdhiro の見方と、開発の広さの表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-development.html</span></span>
+</a>
 </div>
 
-<details><summary>詳しく — 意図しないまま育つものも、開発に入れる</summary>
-
-開発という言葉は、事業開発や製品開発のように、人が意図して何かをつくり、思うように進めていく行為として受け取れる言葉です。意図して進めることは、確かに開発に入ります。けれど、この章の頭で見たとおり、意図も、コントロールも、意識も、言葉が思わせるほど確かではなさそうです。pjdhiro は、意図がなくても無意識のうちに開発されていくもの、成長していくもの、変化していくものも、開発に入れています。
-
-この段を読んで、pjdhiro は、こう問いかけました。
-
-<a id="ldd-grow-age"></a><strong>pjdhiro の見方：</strong>そもそも、私たちは成長を意図的にできてきたのでしょうか？生まれた時からずっと。成人しても、子育てに学び、顧客のクレームに学び、ずっと、意図せず成長し、そして望まないのに老化していく。
-
-体は信号を受け取り、感情が動き、人と人との関係が変わり、場が揺らぎます。pjdhiro は、そこに不可抗力やよく分からない出来事も積み重なっている、と見ています。概念ページ「Love駆動開発の定義」の畳み「[構造か、視点か、原理か、プロセスか](ldd-concept.html#ldd-four-sides)」では、見えないものが、構想が言葉になったあとも、その下で動き続けている、と見ています。
-
-</details>
-
-<details><summary>詳しく — 開発は、いつ始まり、いつ終わるのか</summary>
-
-構想し、計画し、実行する、という並びには、始まりと終わりを置くことができます。期日を決め、区切りを付けると、進み具合を確かめられます。けれど、その区切りは、起きていることの中から人が切り取って付けたものです。並びに書かれていない過程は、区切りの前から始まり、区切りのあとも続いています。
-
-始まりは、多くの場合、あとから見えます。「[何がプロジェクトを動かしているのか](#ldd-question)」の章で見たとおり、一人の中で準備がもう始まっていたかのように、振り返って点と点がつながることがあります。場が先に揺らいでいて、それに乗って動き出すこともあります。
-
-終わりも、一つには決まりません。「創造とは」は、束を、渦どうしが影響し合い、新しい形として残る集まりと置き、それがまた次の場になる、と書いています。pjdhiro も、束には、完成や成果物の面と、方向や集まりとして次の場を支える面の、両方があると見ています。衝突が結びつきに至らず、片方が勝つことや、場に戻って次の対立を待つ状態になることもある、とも見ています。
-
-ほどけたり、離れたり、戻ったりすることも、このページでは開発に入れます。
-
-<strong>pjdhiro の見方：</strong>深さ優先探索アルゴリズムのようなイメージです。ハズレを前提に全探索していくようなことがあると思います。完璧ではありません。しかし、後の意思決定に反映されます。言語でくくるなら「経験」や「失敗」と呼ばれたりします。開発に必要な資源という意味です。
-
-深さ優先探索は、一つの道を行き止まりまで進み、行き止まりなら手前に戻って次の道を探す、という探し方です。
-
-</details>
-
-<details><summary>詳しく — 手順と、構想や計画への構え</summary>
-
-手順という言葉も同じです。pjdhiro は、手順の定義に、無意識にやってしまうことも含めています。暗黙のこと、非合理的なこと、感情や意欲も過程に入れ、心の準備のように定量化できないものも、手順に含めたいと考えています。
-
-構想や計画について、pjdhiro は、構想も計画も意味がない、むしろ逆効果の場合もある、不要な場合もある、必要な場合もある、という構えでいます。構想や計画は人間の感情が欲するだけ、というくらいの視点も持っています。
-
-この構えについて、pjdhiro は、当てる語を一つ挙げました。
-
-<a id="ldd-taisho"></a><strong>pjdhiro の見方：</strong>これに関しては、対処という語が良いのではないかと思ってます。今のところ。
-
-対処は、すでに起きたことだけに向くのではありません。pjdhiro は、構想を、起きていることだけでなく、起きるであろうことや、起きるかもしれないことまで含めて行うものと見ていて、まだ起きていないことへの対処を、不確実性への対処と言い表しています。
-
-</details>
-
-<details class="pd-column"><summary>人生や家族というプロジェクトでも</summary>
-
-これは事業に限りません。人生や家族というプロジェクトでも、一人の中でも、人の集まりでも、社会でも、構想・計画・実行の並びに書かれていない過程は進んでいます。pjdhiro のこの一年の作業も、その一例と読めます。分析のつもりで始めた作業の中で、書いていた本人のほうが変わっていきました（参考：[なぜこの問いに来たか — 背景と経緯](#ldd-background)の「私というアプリ」）。
-
-</details>
-
-<details><summary>詳しく — 意図した戦略と、意図されないまま実現した戦略</summary>
-
-意図して進めるものと、意図しないまま形をとるものの両方を見る見方は、戦略の研究にもあります。ミンツバーグとウォーターズは、1983 年の章で、戦略の定義を四つ挙げました。そのうちの二つが、先に立てる計画としての戦略と、組織の決定や行動の流れに見られるパターンとしての戦略です。パターンとしての戦略は、意図に関わる定義ではなく、実現したこと、つまり組織で実際に起きたことに関わる定義だ、と二人は書いています。
-
-二人は、この二つの定義を組み合わせて、三つの戦略を一枚の図に描きました。意図して、そのとおりに実現した戦略。意図したけれど、実現しなかった戦略。とくに意図されないまま、パターンとして実現した戦略（創発的戦略）です。
-
-二人が追ったのは、会社、新聞社、大学、政府の機関のような組織の戦略です。pjdhiro が開発という言葉で指す範囲は、組織に限らず、一人の中の変化にも、家族にも、社会の動きにも及びます。
-
-<details><summary>出典</summary>
-
-<!--REF:経営学・起業研究-->
-
-出典：Mintzberg & Waters (1983) "The Mind of the Strategist(s)", in S. Srivastva and Associates, *The Executive Mind*, Jossey-Bass, pp.58–83（[著者のサイトにある本のスキャン](https://mintzberg.org/sites/default/files/article/download/hm_the_mind_of_the_strategist.pdf)で本文を照合。四つの定義 p.59、三つの戦略の図と定義 p.60、調べた組織 p.61）。
-
-</details>
-
-</details>
-
-### <span class="toc-sec"></span>開発は、プロジェクトや創造と、どういう関係か
-
-<a id="ldd-development-relation"></a>では、開発は、プロジェクトや創造と、どういう関係にあるのでしょうか。
-
-このページでは、三つは、一つの出来事に別々の側から触れた名前として読めます。最初の問いで、プロジェクトは生きることと並べて問われていて、事業に限らず、人生も家族も入ります。創造は、場 → 波 → 縁 → 渦 → 束 と進む、物事が生まれる形です。開発は、その形が駆動源に駆動されて進んでいくことです。どの名前も当たっていて、どれも全体ではないので、このページは三つの関係を一つに定めません。
-
-<details><summary>詳しく — 一般に言う三つの関係と、このページの読み方</summary>
-
-プロジェクトと計画の、今の所の定義は次のとおりです。詳しくは「[プロジェクトデザイン概論](susumekata.html#ps-definitions)」にあります。
-
-- [プロジェクト](susumekata.html#ps-project)：独自の成果とその先の価値に向けて、始まりと終わりを区切って行う取り組みです。そのために人が一時的に集まる組み方として見ることも、先に立てる計画として見ることもあります。
-- [計画](susumekata.html#ps-plan)：行う前に、目指すものと、そこへ向かう手段や順序を考えておくこと、またその考えの中身です。段階に分けて形式化した手続きは、計画の一つの形と見ます。
-
-創造は、辞書では「新しいものを自分の考えや技術などで初めてつくりだすこと」と、「神が宇宙、万物をつくること」です。
-
-三つは、入れ子のように置かれることがあります。たとえば製品開発のプロジェクトなら、プロジェクトは、始まりと終わりと目標のある計画の枠です。開発は、その中で新しいものを実用化していく行為で、創造は、新しいものを初めて生み出すことです。この置き方では、どれも、意図する主体（人、または神）の行為として語られます。
-
-この段を読んで、pjdhiro は、計画という言葉のイメージが共有できないことを挙げました。
-
-<a id="ldd-plan-word"></a><strong>pjdhiro の見方：</strong>「始まりと終わりと目標のある計画」というのが、初めて取り組む時の理想を指すのか、何年もやってきたルーチンなのか、計画という用語は心理的なものがあると思う。環境を支配したい、どこかに責任を置きたい、合意したいとか。誰しもがうっすら気づいていたことを、PMBOK7は、予測型と適応型として、現実に即した。都合の悪い人たちもいただろうに。例えるなら、人生というプロジェクトで、計画を立てることの意義を、それぞれがどう思っているんだろうか。当てにならないと思う自分もいれば、そうあってほしいと願うことでエネルギーになる人もいるだろう。
-
-このページでは、人は行為の主語であるとともに、出来事の中で巻く一つの渦でもあります。区切りも違います。一般のプロジェクトは、始まりと終わりを区切ります。このページの表では、開発の始まりも終わりも一つには決まりません。「[創造とは](https://uminomae.github.io/project-design-theory/cs/)」の五段階では、束はまた次の場になり、統合に至らずに場へ戻ることもあります。創造とはは、五段階を、人の考えや技術に限らず、物質も現象も心も含めて、存在が生まれてくる過程として書いています。
-
-<details><summary>出典</summary>
-
-<!--REF:言葉と辞書-->
-
-出典：デジタル大辞泉・精選版 日本国語大辞典[「創造」](https://kotobank.jp/word/%E5%89%B5%E9%80%A0)（コトバンクの本文で照合済・2026-11-10）。プロジェクトと計画の定義の原典は、[プロジェクトデザイン概論](susumekata.html#ps-definitions)の各章の畳み。
-
-</details>
-
-</details>
+<!--MOVED-ANCHORS:ldd-development.html-->
 
 ### <span class="toc-sec"></span>Love駆動開発は、やり方の名前なのか
 
@@ -1496,7 +891,7 @@ Love駆動開発は、手順の形をとりません。pjdhiro は、Love駆動�
 
 <a id="ldd-development-answer"></a>後半の頭で、開発という言葉が何を指すかを問い直しました。この部の題の問いに、ここまでの章から言えることを、ひとまず置きます。
 
-前半の答えに沿うと、開発と呼ばれるものの全体を動かしているのは、Love と呼びたいものと自分とのギャップ、欠けなのかもしれません（「[それが、プロジェクトの駆動源である](#ldd-conclusion)」の章）。その中で人ができることは、受け取った言葉や数字を、理論や指示を当てる前に確かめること（入力を整えること）です。
+前半の答えに沿うと、開発と呼ばれるものの全体を動かしているのは、Love と呼びたいものと自分とのギャップ、欠けなのかもしれません（「[それが、プロジェクトの駆動源である](ldd-love.html#ldd-conclusion)」の節）。その中で人ができることは、受け取った言葉や数字を、理論や指示を当てる前に確かめること（入力を整えること）です。
 
 確かめ方・効き目・使う場面は、やり方のページにまとめました。
 
@@ -1532,70 +927,25 @@ Love駆動開発は、手順の形をとりません。pjdhiro は、Love駆動�
 
 <a id="ldd-open"></a><strong>pjdhiro の問い：</strong>経営者の役割は意思決定である。しかし、存在についての役割が未解明。存在そのものが源ということもあるだろうか。
 
-<a id="ldd-conclusion-being"></a>この読み物は、駆動源を、人がその中にいる場の歪みとして見てきましたが、決めて動かす人、たとえば経営者が、この絵のどこにいるのかは、まだ分かりません。決める人がそこに在ること自体が井戸のくぼみの形をつくっている、という見方と、その人もまた中心に引き寄せられて回る一つの点だ、という見方は、同時に成り立ちうるものです。惑星が太陽を回りながら、自分の周りに衛星を回しているように、人は場の歪みの中を動かされながら、自分の周りにも小さなくぼみを持つ、と描けます。存在そのものが源なのか、という一つ目の見方は、採るとも落とすとも決めずに、問いのまま置きます。善悪や合理性は無いのではないか、という仮説（下の畳み）のほかに、残しておく問いは、次のとおりです。
+<a id="ldd-conclusion-being"></a>この読み物は、駆動源を、人がその中にいる場の歪みとして見てきましたが、決めて動かす人、たとえば経営者が、この絵のどこにいるのかは、まだ分かりません。決める人がそこに在ること自体が井戸のくぼみの形をつくっている、という見方と、その人もまた中心に引き寄せられて回る一つの点だ、という見方は、同時に成り立ちうるものです。惑星が太陽を回りながら、自分の周りに衛星を回しているように、人は場の歪みの中を動かされながら、自分の周りにも小さなくぼみを持つ、と描けます。存在そのものが源なのか、という一つ目の見方は、採るとも落とすとも決めずに、問いのまま置きます。善悪や合理性は無いのではないか、という仮説（「[Love と呼びたいもの：保持論点](ldd-love.html#ldd-love-good-evil)」）のほかに、残しておく問いは、次のとおりです。
 
-- 人と人との間、場所と場所の間、出来事と出来事の間は、同じ分け方から現れるのか、別の線が要るのか。
-- 信頼の信号そのものが、[臍の緒の安定感](#ldd-love-umbilical)なのか。
-- 四つのほかに、象のどこに触れる探究があるのか。
+- 信頼の信号そのものが、[臍の緒の安定感](ldd-love.html#ldd-love-umbilical)なのか。
+- [四つの探究](ldd-concept.html#ldd-four)のほかに、象のどこに触れる探究があるのか。
 
-<details><summary>詳しく — 存在そのものが、源なのか</summary>
+三つの問いの詳しい話は、別のページに分けました。存在そのものが源なのか、善悪や合理性は無いのではないか、人間・空間・時間の「間」の三つです。
 
-姉妹読み物「愛は、重力に似ていないか」は、ここに二つの見方を並べています（[4 章](gravity-love.html#gl-manager)・[5 章](gravity-love.html#gl-hypothesis)）。一つは、決める人がそこに在ること自体が、井戸のくぼみの形をつくっている、という見方です。意思決定という言葉の中には、決めて動かすことと、決める人がそこに在ることが、まだ分かれずに入っています。動きの側を分けていくと、動かずに周りの形を決めている層が現れる、と読みます。もう一つは、その人もまた、中心に引き寄せられて回る一つの点だ、という見方です。
-
-<strong>pjdhiro の見方：</strong>経営者すらも、愛のような中心の駆動源によって引き寄せられているのかもしれない。
-
-二つは、同時に成り立ちうるものです（上の惑星と衛星の絵）。「[それが、プロジェクトの駆動源である](#ldd-conclusion)」の「人は、Love と呼びたい場の一部で、その歪みの中にいるのかもしれません」は、二つ目の見方に立っています。
-
-</details>
-
-<details><summary>詳しく — 分けられる前の場所を、分けずに見る</summary>
-
-感情を処理するしくみに取り組む中で、善い・悪いという物差しは、だんだん外れていきました（[背景と経緯](#ldd-background)の「感情処理から、二つでないものへ」）。そこから、pjdhiro は次の問いを持っています。
-
-<strong>pjdhiro の問い：</strong>善悪、合理性は無いのではないか？
-
-善い構想だから人が集まる。合理的な計画だから進む。構想から先では、そういう説明がよく効きます。善悪や合理性は、考えて決める軸の上で下される判断です。けれど、駆動源がその軸と直角のところにあって、考えて決める軸の上では 0 に読まれるものだとしたら、そこで湧く引き寄せには、善いか悪いか、合理的かどうか、という物差しが、そもそも当たっていないのかもしれません。
-
-善と悪、合理と非合理と分けた瞬間に、それ自体が一つの二元になります。分けられる前の場所を、分けずに見ようとすると、何が見えるのか。この問いは、まだ問いのままです。
-</details>
-
-<details><summary>詳しく — 人間・空間・時間の「間」という問い</summary>
-
-自分を分けていく、という見方の根に、pjdhiro は次の問いを置いています（姉妹読み物「愛は、重力に似ていないか」の[6 章](gravity-love.html#gl-roots)）。
-
-<strong>pjdhiro の問い：</strong>人間とは人と人との間に存在し、自分とは自らを分けたところに存在するとしたら。そんな問いが根元にあると思う。自分という言葉が、まさに表している。
-
-この問いは、重力の井戸の絵の中にあります。「Love と呼びたいものを、たとえると何か」の章の終わりの表「[ここまでの探究を、重力の井戸の一枚の絵の上に置く](#ldd-summary)」で見たとおり、pjdhiro は、くぼみの中に立っている自分が、人と人との間にいる、と見ています。この読み物で並べた四つの探究は、一人の中で自分を分けていく線の上にある、と読めます。複数の中心が互いの井戸を回るところを、同じ線で書けるかは、まだ分かりません。
-
-人間・空間・時間の三つの語は、どれも「間」の字を持っています。人と人との間に何を感じているかを聞くと、pjdhiro は次の体験を挙げました。
-
-<a id="ldd-between"></a><strong>pjdhiro の体験：</strong>人の気持ちや視点が、伝染するように、コピーするように、私の中に現れることがあるんですね。そう思うよりも先に、そうなってしまっている。たとえば、相手を見て「悲しそうに見える」というようなことではなく、気づかぬうちに「私が悲しい」になっていて、後から気づくことがある。錯覚かもしれませんが、そう感じるのです。雰囲気というか、察するというか、共感というか、人と人との間に何かあるような。
-
-心理学や神経科学では、これに近い現れ方を情動伝染と呼んできました。de Vignemont と Singer（2006 年）は、共感を狭く定義しました。相手の感情を見たり想像したりして、自分にも相手と同じ形の感情が生じ、しかも相手がその源だと分かっている状態です。そのうえで、情動伝染を、感情は分かち合われているが、自分と相手の区別がついていない状態として分けています。例に挙げたのは、ほかの乳児が泣くと泣き出す乳児です。pjdhiro の体験は、区別のつかないまま現れた感情に、あとから区別がつく流れとして読めます。この論の照合の記録は、「[意識とは](https://uminomae.github.io/project-design-theory/as/)」の間主観性の記録にあります。共感・情動伝染など、近い言葉の使い分けは、独立ページ「[共感とは](empathy.html#em-usage)」の表にあります。
-
-<details><summary>出典</summary>
-
-<!--REF:神経と情動-->
-
-出典：de Vignemont & Singer (2006) "[The empathic brain: how, when and why?](https://doi.org/10.1016/j.tics.2006.08.008)", *Trends in Cognitive Sciences* 10(10):435–441（機関リポジトリ HAL の著者稿で本文照合済。共感の四つの条件と、情動伝染は自分と相手の区別の条件を満たさないこと p.435）。
-
-</details>
-
-空間と時間についても、pjdhiro は、分けていたものが揺らぐ体験を持っています。
-
-<strong>pjdhiro の体験：</strong>時間と空間も相対性理論を読むと、私の常識が崩れます。素朴に空間だと思っていたことが時間のようなものであったり、時間だと思っていたことが空間のようなものであったり。
-
-特殊相対性理論では、二つの出来事の隔たりのうち、どれだけを時間とし、どれだけを空間とするかが、見る人の動きによって変わります。ある人にとって離れた場所で同時に起きた二つの出来事は、その二つの場所を結ぶ向きに動いている人には、時間をおいて起きたことになります。そのため、この理論は、空間と時間を一つにまとめた時空として書きます。
-
-Claude は、二つの体験を次のように読んでいます。どちらも、分けて見ていたものの分け目が、思っていたほど固くないところで起きています。人と人は別々の体ですが、感情は、区別がつく前にその間に現れることがあります。空間と時間も、日常では別々に数えますが、その分け方は見る人の動きで変わります。このページは、Love と呼びたいものを、分けられる前の場として見てきました。人間・空間・時間は、人がその場を分けたときに見える三つの「間」なのかもしれません。
-
-</details>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ldd-love.html#ldd-love-being">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love と呼びたいもの：保持論点</span><span class="reader-linkcard__sub">答えを出さずに、問いのまま持っているもの。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-love.html#ldd-love-being</span></span>
+</a>
+</div>
 
 <!--TURN-->
 
 第七部では、開発と呼ばれるものの中で、何が起きているかを見ました。ここまでが読み物の後半です。
 
-第八部では、前半と後半を束ねて、Love駆動開発と呼びたいものとは何かを見ます。まず、まとめと整理による定義と、教育・計算機科学・哲学・禅・数学の視点へ、別のページに分けた章から案内します。最後に、理屈は分かったとして、さて、どうするか、を実践として見ます。この見方をどんな場面で使うかと、スキルの鍛え方、修行の仕方です。実践は、冒頭の二つめの問い「なぜ、過去とは違うものになろうとするのか？」に、自分を開発する側から向かうところでもあります。
+第八部では、前半と後半を束ねて、Love駆動開発と呼びたいものとは何かを見ます。まず、まとめと整理による定義と、教育・計算機科学・哲学・禅・数学の視点へ、別のページに分けた章から案内します。最後に、理屈は分かったとして、さて、どうするか、という実践の章へ案内します。この見方をどんな場面で使うかは「入力を整える」に、スキルの鍛え方と修行の仕方は「鍛える・修行する」にあります。実践は、冒頭の二つめの問い「なぜ、過去とは違うものになろうとするのか？」に、自分を開発する側から向かうところでもあります。
 
 <!--/TURN-->
 
@@ -1606,6 +956,8 @@ Claude は、二つの体験を次のように読んでいます。どちらも�
 <!--OPEN-->
 
 <a id="ldd-definition"></a>では、Love駆動開発と呼びたいものとは、何でしょうか。
+
+一旦の定義では、Love駆動開発は、目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論です。動かしているものを、仮に Love と呼びたいものと置いています。
 
 🚧 前半の答えと後半の答えを束ねた定義は、まだ書いていません。
 
@@ -1747,9 +1099,9 @@ Claude は、二つの体験を次のように読んでいます。どちらも�
 
 ### 一つに丸めない
 
-- Love は、引き寄せられるように感じる力の面と、人がその中にいる場の性質の面で、ひとまず置いた言葉です。どちらも一面で、ほかの面とも並べています（「[Love と呼びたいものは、どういう面を持つか](#ldd-love-faces)」）。一つの面に寄せて読まないでください
+- Love は、引き寄せられるように感じる力の面と、人がその中にいる場の性質の面で、ひとまず置いた言葉です。どちらも一面で、ほかの面とも並べています（「[Love と呼びたいものは、どういう面を持つか](ldd-love.html#ldd-love-faces)」）。一つの面に寄せて読まないでください
 - Love駆動開発は、明快に表現するほど一面的に誤解される、という配慮から、言葉や仮説を、Love と呼びたいものそのものではなく、それを指す指として置いています（概念ページ「Love駆動開発の定義」の[指月のたとえ](ldd-concept.html#ldd-finger)）
-- Love駆動開発は手順の形をとらず、pjdhiro はそれを現象の分析と対処の両方だと言っています（「[Love駆動開発は、やり方の名前なのか](#ldd-development-name)」）。片方だけを取り出さないでください
+- Love駆動開発は手順の形をとらず、pjdhiro はそれを現象の分析と対処の両方だと言っています（「[Love駆動開発は、やり方の名前なのか](ldd-concept.html#ldd-development-name)」）。片方だけを取り出さないでください
 - pjdhiro の素朴体験論として書いた仮説です（「[なぜこの問いに来たか](#ldd-background)」）。一般の法則や、平均した答えとして読まないでください
 - pjdhiro は、このページが指し示しているのは、覚える格言や正解の手引きではなく、離れたものを同時に置いた、その交点に湧く、言葉にしきれないものだ、と見ています。異なる文脈を一つの平均に押し込まず、あいだの緊張を保ったまま、推論に使ってください<!--出どころ:発言 2026-12-13-->
 
@@ -1762,21 +1114,33 @@ Claude は、二つの体験を次のように読んでいます。どちらも�
 - 「pjdhiro の見方：」「pjdhiro の問い：」などのカードは、本人の言葉です。ほかの文の多くは、Claude が本人の言葉と原典から組んだ説明です
 - AI が返すときも、AI の読みとして書き、pjdhiro の判断としては書かないでください。分からない所は「[まだ分からないこと](#ldd-open)」に、問いのまま置いています
 
-### ほかのページとの受け持ち
+### <a id="ldd-page-roles"></a>ほかのページとの受け持ち
 
 | 見たいこと | ページ |
 |---|---|
 | プロジェクトや人を動かしている駆動源と、その見方 | このページ |
 | Love駆動開発という語の来歴・切り出されたわけ・やり方の名前なのか・一旦の定義・確かめて直す行程と自己刷新（第一部・第七部・第八部の章を分けて、概念ページに組み直したもの） | [Love駆動開発の定義](ldd-concept.html) |
+| Love駆動開発の見る開発と、その広さ（第七部の章を分けたもの） | [開発をどう見るか](ldd-development.html) |
+| 開発という語が、辞書や研究でどう言われてきたか（第七部の章を分けて、概念ページに組み直したもの） | [開発とは](development.html) |
+| 人は何で世界を切り取っているのか、生存と信頼の二つの信号（第三部の二つの章を分けたもの） | [生存と信頼の信号とは](survival-trust-signals.html) |
+| 何かが足りないと感じるのは、何なのか（第三部の章と、第六部の畳みを分けたもの） | [欠けとは](lack.html) |
+| 価値は、どこで生まれるのか（第三部の章を分けたもの） | [価値とは](value.html) |
 | 人の心の、いまの状態 | [心の現状分析手法](psyche-asis.html) |
 | 壊れやすい所から、自己や組織の全体を知る | [脆弱性から、全体を知る](via-vulnerability.html) |
 | 見る側の心を整える技 | [止観とは](shikan.html) |
 | 湧いた感情を受け止め、整理し、消化すること | [感情処理とは](emotional-processing.html) |
 | 構想・心の言葉・価値創造の三つの言葉で、受け取った言葉を確かめる（第七部の章を分けたもの） | [事業の言葉は、どこで誤解されるか](business-words.html) |
-| 教育・計算機科学・哲学・禅・数学の五つの視点から見る（第八部の五つの章を分けたもの） | [Love駆動開発を、五つの視点で見る](ldd-viewpoints.html) |
+| 教育・計算機科学・哲学・禅・数学の五つの視点から見る（第八部の五つの章を分けたもの） | [Love駆動開発：五つの視点で見る](ldd-viewpoints.html) |
+| Love と呼びたいものとは何か・何でないか・どういう面を持つか・プロジェクトの駆動源とのつながり（第六部の章を分けて、概念ページに組み直したもの） | [Love と呼びたいもの](ldd-love.html) |
+| 同じものを、パースはどう書いていたか（第六部の章を分けたもの） | [パースの創造的な愛と、アブダクション](peirce-love-abduction.html) |
+| 受け取った言葉や数字を確かめるやり方と、その効き目・役立つ場面（第七部・第八部の章を分けたもの） | [入力を整える](ldd-input.html) |
+| 心の鍛え方と、修行の仕方（第八部の章を分けたもの） | [鍛える・修行する](ldd-practice.html) |
+| 信頼と安心は、似たものと、どう違うのか（第五部の章を移したもの） | [信頼とは](trust.html) |
 | 創造の五段階と、30 の学問領域で似た形が報告されている事例（第二部の章を分けたもの） | [創造は、どんな形をしているのか](ldd-creation.html) |
 | 心で感じていることと物理が描く形の、構造の似かた（第二部の章を分けたもの） | [物理と、構造はどこまで似ているか](ldd-physics.html) |
-| 人の心は、本人が思っているとおりにできているのか（第四部の章を分けたもの） | [無意識とは](ldd-unconscious.html) |
+| 人の心は、本人が思っているとおりにできているのか、信頼や愛の感じはどこから来るのか（第四部の二つの章を分けたもの） | [無意識とは](ldd-unconscious.html) |
+| 心は、何から、どうやって自分を守っているのか、その守りはどんなときにゆるむのか（第四部の二つの章を分けたもの） | [心理的防衛機制とは](defense-mechanisms.html) |
+| 段階ごとに、何が脅威に見え、どう守るか（第四部の章を分けたもの） | [自我の発達段階とは](developmental-stages.html) |
 | 各章に置いた出典（論文と本）を、分野ごとに一覧で | [出典と参照](love-driven-dev-refs.html) |
 
 ## このページの言葉
@@ -1784,7 +1148,7 @@ Claude は、二つの体験を次のように読んでいます。どちらも�
 <a id="ldd-terms"></a>このページで、ふつうと少し違う意味で使う言葉です。それぞれ、初めて出たところへのリンクを付けました。別のページに分けた章で初めて出る言葉は、そのページへのリンクにしました。
 
 - <span id="term-drive">**駆動源**</span>：人やプロジェクトを動かしているもの。このページは、人やプロジェクトを動かしている駆動源を問います（[初出](#ldd-drive)）。
-- <span id="term-love">**Love**</span>：恋愛に限らず、人や物事が引き寄せられるように感じる力の面と、人がその中にいる場の性質の面の、二つの面で、ひとまず置いた言葉。どちらも一面で、第六部の「[Love と呼びたいものは、どういう面を持つか](#ldd-love-faces)」の章で、ほかの面と並べます。Love駆動開発は、プロジェクトの裏側で見落とされている駆動源や構造、プロセスを、pjdhiro がまとめてそう呼びたい名前です（[初出](ldd-concept.html#ldd-answer)）。
+- <span id="term-love">**Love**</span>：恋愛に限らず、人や物事が引き寄せられるように感じる力の面と、人がその中にいる場の性質の面の、二つの面で、ひとまず置いた言葉。どちらも一面で、概念ページ「Love駆動開発：Love と呼びたいもの」の章「[どういう面を持つか](ldd-love.html#ldd-love-faces)」で、ほかの面と並べます。Love駆動開発は、目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論です（[初出](ldd-concept.html#ldd-answer)）。
 - <span id="term-overlap">**円の重なり**</span>：言葉にできないものを、まわりの現象と言葉の積み重ねで示す書き方。一つ一つの探究や言葉を円と見ると、すべての円に共通する重なり（ベン図の AND）が、Love と呼びたいもののある場所を示します。ブラックホールの画像で、光の輪が中心の場所を示すのと同じ形です（[初出](ldd-concept.html#ldd-overlap)）。
 - <span id="term-finger">**指月**</span>：月を指し示す指は、月そのものではない、という仏教のたとえ。明快に表現するほど一面的に誤解される、という配慮から、このページの言葉や仮説は Love と呼びたいものそのものではなく、それを指す指として置いています（[初出](ldd-concept.html#ldd-finger)）。
 - <span id="term-four">**四つの探究**</span>：「創造とは」「意識とは」「欠損駆動思考」と、読み物「愛は、重力に似ていないか」。このページが部品として呼び出す、pjdhiro のこの一年の探究です（[初出](ldd-concept.html#ldd-four)）。
@@ -1792,9 +1156,9 @@ Claude は、二つの体験を次のように読んでいます。どちらも�
 - <span id="term-five">**場 → 波 → 縁 → 渦 → 束**</span>：「創造とは」が置く、創造の五つの段階。場が現れ、波が立ち、異なるものが縁で出会い、渦として結びつき、束として新しい形になります（[初出](ldd-creation.html#ldd-vortex)）。
 - <span id="term-field">**場**</span>：渦が巻く、その下に広がっているもの。創造の五段階の場も、物理の場も、同じ言葉で呼びます。同じものだと言うためではなく、物理の場から似た形を借りて見るためです（[初出](ldd-creation.html#ldd-field)）。
 - <span id="term-vortex">**波間の渦**</span>：言葉や記号で切り取れるのは、人が認知できた大きさの世界、海の波間に見えた渦のほう、というたとえ。渦は波と、波は海とひと続きです（[初出](ldd-creation.html#ldd-field)）。
-- <span id="term-signals">**生存と信頼の信号**</span>：「意識とは」が置く、人が世界を切り取る二つの方向。生き延びられるかどうか（生存）と、つながっていられるかどうか（信頼）です（[初出](#ldd-signals)）。
-- <span id="term-kesson">**欠損**</span>：「欠損駆動思考」の言葉。一つの文で定めず、pjdhiro の言い方（虚軸に値があって、認知上は 0 の直観・実軸でゼロと定義されたものが、虚軸で意味があった・違和感や欠けを感じること ほか）を、欠損の面として並べる。予測との誤差で気づかれるものでもある（[初出](#ldd-kesson)）。
-- <span id="term-imaginary">**虚軸**</span>：回転の掛け算で見ると分かりやすい軸。もとの数直線と直角に立つ軸で、その上の値は、もとの軸の上で測ると 0 になります。pjdhiro は、欠損の体感を「虚軸に値があって、しかも、認知上は 0 の直観」とたとえます（[初出](#ldd-kesson)）。
+- <span id="term-signals">**生存と信頼の信号**</span>：人が世界を切り取る二つの方向。概念ページ「[生存と信頼の信号とは](survival-trust-signals.html)」で説明しています。生き延びられるかどうか（生存）と、つながっていられるかどうか（信頼）です（[初出](#ldd-signals-why)）。
+- <span id="term-kesson">**欠損**</span>：「欠損駆動思考」の言葉。一つの文で定めず、pjdhiro の言い方（虚軸に値があって、認知上は 0 の直観・実軸でゼロと定義されたものが、虚軸で意味があった・違和感や欠けを感じること ほか）を、欠損の面として並べる。予測との誤差で気づかれるものでもある（[初出](lack.html#ldd-kesson)）。
+- <span id="term-imaginary">**虚軸**</span>：回転の掛け算で見ると分かりやすい軸。もとの数直線と直角に立つ軸で、その上の値は、もとの軸の上で測ると 0 になります。pjdhiro は、欠損の体感を「虚軸に値があって、しかも、認知上は 0 の直観」とたとえます（[初出](lack.html#ldd-kesson)）。
 - <span id="term-hold">**抱持**</span>：「欠損駆動思考」の言葉で、欠損に気づいたとき、すぐに答えを出さず、問いのまま持ち続けること（[抱持とは](holding.html)）。
 
 ## ほかの人の論と、どこが違って見えるか
@@ -1810,19 +1174,19 @@ Claude は、二つの体験を次のように読んでいます。どちらも�
 | 並べた論<span class="nw">（本文の章・分けたページ）</span> | <span class="nw">近く見える</span><span class="nw">ところ</span> | <span class="nw">違って見える</span><span class="nw">ところ</span> |
 |---|---|---|
 | 経営学の考え方（[経営学は、何を駆動源と見てきたか](#ldd-management)・[Love駆動開発の定義：なぜ、Love駆動開発という語が切り出されたのか](ldd-concept.html#ldd-what)） | どの考え方も、効く状況では正解と見ている | 目標や意欲や構想が、なぜ発生するのかを、もう一段探している |
-| フロイトの、アインシュタインへの返事（[Love と呼びたいものは、何でないか](#ldd-love-not)） | 特定の相手を自分のものにしようとする愛の欲動は、支配しようとする欲動を混ぜて借りる、と書いている | フロイトは、二つを別の欲動として書いている。pjdhiro は、権力欲や支配欲のようなものも Love の一面だと予想している |
-| パースの「進化的な愛」（[同じものを、ほかの人はどう書いていたのか](#ldd-agapasm)） | 意図や努力だけでは育たない。形になる前から引き寄せられる。対立するものも、一面として抱く | パースの愛は、善い行き先を持つ。pjdhiro は「善悪、合理性は無いのではないか？」と問うている。パースは宇宙論として論じ、この読み物は pjdhiro の体験から出発する |
+| フロイトの、アインシュタインへの返事（[Love と呼びたいものは、何でないか](ldd-love.html#ldd-love-not)） | 特定の相手を自分のものにしようとする愛の欲動は、支配しようとする欲動を混ぜて借りる、と書いている | フロイトは、二つを別の欲動として書いている。pjdhiro は、権力欲や支配欲のようなものも Love の一面だと予想している |
+| パースの「進化的な愛」（[パースの創造的な愛と、アブダクション：パースと、似ているのではないか](peirce-love-abduction.html#pa-similar)） | 意図や努力だけでは育たない。形になる前から引き寄せられる。対立するものも、一面として抱く | パースの愛は、善い行き先を持つ。pjdhiro は「善悪、合理性は無いのではないか？」と問うている。パースは宇宙論として論じ、この読み物は pjdhiro の体験から出発する |
 | ウィルバーの統合理論（[Love駆動開発の定義：Love駆動開発は、やり方の名前なのか](ldd-concept.html#ldd-wilber)の畳み） | 気づく前に、前の瞬間が与えられている。一人と集まりの内と外が、同時に展開する | ウィルバーは、Eros と Agape を二つの名で分け、Eros に向きを持たせる。pjdhiro は、その両方を、曖昧なまま Love と呼びたいものとして扱っている |
-| 哲学の四つの流れ（[哲学の視点で見る](#ldd-philosophy)） | 章の中で、流れごとに、近く見えるところと違って見えるところを並べている | （章の中） |
+| 哲学の四つの流れ（[哲学の視点で見る](ldd-viewpoints.html#ldd-philosophy)） | 章の中で、流れごとに、近く見えるところと違って見えるところを並べている | （章の中） |
 | ティール組織の議論（[この見方は、何の役に立ち、どんな場面で役立つか](ldd-input.html#ldd-use)） | どの段階にも、よく合う状況がある、と見る | まだ並べていない |
 
 </div>
 
 ### 違って見えるところは、いまのところ二つに集まる
 
-一つは、Love と呼びたいものに、善い・悪いの物差しが当たらないのかもしれない、と見ているところです。フロイトは欲動を二つに分け（ただし、それをすぐ善と悪に当てることは戒め、どちらも欠かせないと書いています）、ウィルバーは二つの名に分け、パースは愛に善い行き先を持たせています。この読み物は、そこを分けずに、一つの呼び名のまま置いています。この見方は、問いのまま「[まだ分からないこと](#ldd-open)」の章に置いています。
+一つは、Love と呼びたいものに、善い・悪いの物差しが当たらないのかもしれない、と見ているところです。フロイトは欲動を二つに分け（ただし、それをすぐ善と悪に当てることは戒め、どちらも欠かせないと書いています）、ウィルバーは二つの名に分け、パースは愛に善い行き先を持たせています。この読み物は、そこを分けずに、一つの呼び名のまま置いています。この見方は、問いのまま「[Love と呼びたいもの：保持論点](ldd-love.html#ldd-love-good-evil)」に置いています。
 
-もう一つは、プロジェクトの見方なのに、手順の形をとらないところです。この読み物が書いているのは、現象の構造とプロセスで、pjdhiro は、Love駆動開発を「現象の分析と対処の両方」だと言っています（[Love駆動開発は、やり方の名前なのか](#ldd-development-name)）。
+もう一つは、プロジェクトの見方なのに、手順の形をとらないところです。この読み物が書いているのは、現象の構造とプロセスで、pjdhiro は、Love駆動開発を「現象の分析と対処の両方」だと言っています（[Love駆動開発は、やり方の名前なのか](ldd-concept.html#ldd-development-name)）。
 
 ## なぜこの問いに来たか — 背景と経緯
 
@@ -1856,11 +1220,11 @@ Love駆動開発という名前は、何度も遭遇した出来事に、あと�
 
 <!--REF:東洋の思想-->
 
-出典：『般若波羅蜜多心経』玄奘訳（大正蔵 8 巻 No.251、848 頁下段 9〜10 行「不生不滅。不垢不淨不増不減。」。[SAT 大正新脩大藏經テキストデータベース](https://21dzk.l.u-tokyo.ac.jp/SAT2018/T0251.html)の本文で本文照合済。句点は大正蔵の印刷のとおり）。
+出典：『般若波羅蜜多心経』玄奘訳（大正蔵 8 巻 No.251、848 頁下段 9〜10 行「不生不滅。不垢不淨不増不減。」。[SAT 大正新脩大藏經テキストデータベース](https://21dzk.l.u-tokyo.ac.jp/SAT2018/T0251.html)の本文で本文照合済。句点は SAT の本文のとおり）。
 
 </details>
 
-「[まだ分からないこと](#ldd-open)」の章の仮説「善悪や合理性は、無いのではないか」は、この経緯から出てきました。
+「[Love と呼びたいもの：保持論点](ldd-love.html#ldd-love-good-evil)」の仮説「善悪や合理性は、無いのではないか」は、この経緯から出てきました。
 
 </details>
 
@@ -1884,7 +1248,7 @@ Love駆動開発という名前は、何度も遭遇した出来事に、あと�
 
 ## 出典と参照
 
-<a id="ldd-refs"></a>各章に置いた出典を、分野ごとに集めた一覧は、別のページに分けました。一覧の各行の頭の章の名から、このページのその章へ戻れます。関連するページは、次の「[リンク集](#ldd-links)」にあります。
+<a id="ldd-refs"></a>各章に置いた出典を、分野ごとに集めた一覧は、別のページに分けました。一覧の各行の頭の章の名から、その出典を置いた章（分けたページの章も含みます）へ戻れます。関連するページは、次の「[リンク集](#ldd-links)」にあります。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="love-driven-dev-refs.html">
@@ -1897,7 +1261,7 @@ Love駆動開発という名前は、何度も遭遇した出来事に、あと�
 
 ## リンク集 — pjdhiro のページ
 
-<a id="ldd-links"></a>pjdhiro が書き、管理しているページです。この読み物から開くものを、ここに集めました。
+<a id="ldd-links"></a>pjdhiro が書き、管理しているページです。この読み物と、そこから分けたページから開くものを、ここに集めました。分けたページの一覧は、上の表「[ほかのページとの受け持ち](#ldd-page-roles)」にあります。
 
 ### 部品にしている四つの探究
 
@@ -1906,7 +1270,7 @@ Love駆動開発という名前は、何度も遭遇した出来事に、あと�
 - [欠損駆動思考](https://uminomae.github.io/project-design-theory/ks/)：欠損と抱持の調査。
 - [愛は、重力に似ていないか](gravity-love.html)：駆動源の仮説の一次情報。経営者の役割とは、に仮説的に答える。
 
-### この読み物から開く読み物
+### この読み物と、分けたページから開く読み物
 
 - [影響を受けた心理学](influences-psychology.html)：pjdhiro が影響を受けてきた心理学の論（精神分析と発達心理）を、学者の名前と pjdhiro の印象で並べる。
 - [影響を受けた経営学](influences-management.html)：pjdhiro が影響を受けてきた経営学の本（戦略・ファイナンス・マーケティング・プロジェクトマネジメント・イノベーション・組織）を、読んだ版と pjdhiro の印象で並べる（工事中）。

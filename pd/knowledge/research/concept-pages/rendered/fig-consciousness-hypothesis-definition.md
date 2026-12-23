@@ -15,7 +15,7 @@
 <p class="fig-title"><b>心と身体の間の仮説のクラス図</b> <a class="info-i" href="#fig-consciousness-hypothesis-definition-props" aria-label="心と身体の間の仮説のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-consciousness-hypothesis-definition" data-zoom data-zoom-title="心と身体の間の仮説のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 544" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「心と身体の間の仮説」の Class と性質があり、ほかの概念とのつながりの線と、読み違えを止める制約の注があります。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 544" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「心と身体の間の仮説」のクラスがあります。性質は、「上るもの」（門や閾値を通った信号）、「形」（出力が次の観測に戻る輪）、「私」（いくつもの候補から、一つが表に出る）です。つながりの線が、「意識」（語の定義を置くページ）、「情動伝染」（図 3・図 8 が、起き方の仮説を描く）、「生存と信頼の信号」（何で世界を切り取るかの見立て）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「量子の比喩を、脳内で量子効果が起きているという断定と読まない」「図をまたいで似た形を、同じものと読まない」。">
 <rect width="1200" height="544" fill="#ffffff"/>
 <rect x="401.5" y="110" width="397" height="246" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">心と身体の間の仮説</text>
@@ -63,15 +63,13 @@
 <text class="uml-link__name" x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
 <polyline points="798.5,134 890,134 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1172" y="116" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<rect x="930" y="140" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1055" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text class="uml-link__name" x="1055" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+<rect x="930" y="120" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1055" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1055" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="798.5,134 890,134 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1172" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
-<text x="898" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>
+<polyline points="798.5,134 890,134 890,148 914.0,148.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,148 L914.0,156.0 L914.0,140.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="898" y="192" font-size="14" text-anchor="start" fill="#334155">実現</text>
 <rect x="20" y="436" width="1160" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="470" font-size="17" text-anchor="start" fill="#0f172a">{量子の比喩を、脳内で量子効果が起きているという断定と読まない}</text>
 <text x="36" y="502" font-size="17" text-anchor="start" fill="#0f172a">{図をまたいで似た形を、同じものと読まない}</text>

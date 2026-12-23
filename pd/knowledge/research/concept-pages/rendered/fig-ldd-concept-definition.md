@@ -15,7 +15,7 @@
 <p class="fig-title"><b>Love駆動開発のクラス図</b> <a class="info-i" href="#fig-ldd-concept-definition-props" aria-label="Love駆動開発のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-ldd-concept-definition" data-zoom data-zoom-title="Love駆動開発のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 816" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「Love駆動開発」をクラスとして描き、駆動源（欠け。Love と呼びたいものと自分とのギャップ）・問い・入力を整えることの三つの属性と、信頼・心理的防衛機制・自我の発達段階・心理的安全性への線、一つの制約を添えた図。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 816" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「Love駆動開発」をクラスとして描き、問い・四つの探究・駆動源（Love と呼びたいもの。目標や意欲の背後で、それらを動かしているもの）・二つの面・自己刷新・視点の六つの属性と、心理的安全性への線、満たす約束の二つの interface（創造の5段階・段階の受け取られ方）への実現の線、三つの制約を添えた図。">
 <rect width="1200" height="816" fill="#ffffff"/>
 <rect x="300.0" y="110" width="600" height="486" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">Love駆動開発</text>

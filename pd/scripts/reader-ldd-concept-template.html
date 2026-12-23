@@ -13,7 +13,7 @@
   ============================================================================
   この文書は「Love駆動開発と呼びたいもの β」（https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html）から、Love駆動開発という語の定義に関わる章を、別のページに分けたものです。
   Love駆動開発という語の概念ページ。Love駆動開発とは何でしょうか。目標や意欲の背後で、それらを動かしているものを駆動源と見て、それを Love と呼びたいものと置く名前です。手順の形はとらず、pjdhiro は「現象の分析と対処の両方」だと答えています。このページは、語の来歴と切り出されたわけ、テスト駆動開発のような手法の名前との違い、一旦の定義、確かめて直す行程と年輪の二つの側面を見ます。束ねた定義・創造の5段階・段階の受け取られ方は工事中。
-  章は初めから開いていますが、出典は閉じた details 要素の中にあります。前後の文脈は元のページで読むこと。
+  章は初めから開いていますが、「詳しく」の畳みは閉じた details 要素の中にあります。出典はページの終わりの章にあります。前後の文脈は元のページで読むこと。
   pjdhiro 本人の言葉は「pjdhiro の見方／問い：」などで引用。
   ============================================================================
 -->
@@ -42,16 +42,16 @@
     <title>Love駆動開発の定義 — 何を駆動源と見て、何を指す名前か | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/ldd-concept.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="description" content="Love駆動開発とは何でしょうか。目標や意欲の背後で、それらを動かしているものを駆動源と見て、それを Love と呼びたいものと置く名前です。手順の形はとらず、pjdhiro は「現象の分析と対処の両方」だと答えています。このページは、語の来歴と切り出されたわけ、テスト駆動開発のような手法の名前との違い、一旦の定義、確かめて直す行程と年輪の二つの側面を見ます。">
+    <meta name="description" content="Love駆動開発とは何でしょうか。目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論です。動かしているものを、仮に Love と呼びたいものと置いています。このページは、語の来歴と切り出されたわけ、テスト駆動開発のような手法の名前との違い、一旦の定義、確かめて直す行程と年輪の二つの側面を見ます。">
     <meta property="og:title" content="Love駆動開発の定義 — 何を駆動源と見て、何を指す名前か">
-    <meta property="og:description" content="Love駆動開発とは何でしょうか。目標や意欲の背後で、それらを動かしているものを駆動源と見て、それを Love と呼びたいものと置く名前です。手順の形はとらず、pjdhiro は「現象の分析と対処の両方」だと答えています。このページは、語の来歴と切り出されたわけ、テスト駆動開発のような手法の名前との違い、一旦の定義、確かめて直す行程と年輪の二つの側面を見ます。">
+    <meta property="og:description" content="Love駆動開発とは何でしょうか。目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論です。動かしているものを、仮に Love と呼びたいものと置いています。このページは、語の来歴と切り出されたわけ、テスト駆動開発のような手法の名前との違い、一旦の定義、確かめて直す行程と年輪の二つの側面を見ます。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/ldd-concept.html">
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/love-driven-dev-dark.jpg">
     <meta property="og:site_name" content="Project Design - pjdhiro">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Love駆動開発の定義 — 何を駆動源と見て、何を指す名前か">
-    <meta name="twitter:description" content="Love駆動開発とは何でしょうか。目標や意欲の背後で、それらを動かしているものを駆動源と見て、それを Love と呼びたいものと置く名前です。手順の形はとらず、pjdhiro は「現象の分析と対処の両方」だと答えています。このページは、語の来歴と切り出されたわけ、テスト駆動開発のような手法の名前との違い、一旦の定義、確かめて直す行程と年輪の二つの側面を見ます。">
+    <meta name="twitter:description" content="Love駆動開発とは何でしょうか。目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論です。動かしているものを、仮に Love と呼びたいものと置いています。このページは、語の来歴と切り出されたわけ、テスト駆動開発のような手法の名前との違い、一旦の定義、確かめて直す行程と年輪の二つの側面を見ます。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-20">
     <meta property="article:modified_time" content="<!--UPDATED-->">
@@ -76,11 +76,11 @@
         {
           "@type": "Article",
           "headline": "Love駆動開発の定義 — 何を駆動源と見て、何を指す名前か",
-          "description": "Love駆動開発とは何でしょうか。目標や意欲の背後で、それらを動かしているものを駆動源と見て、それを Love と呼びたいものと置く名前です。手順の形はとらず、pjdhiro は「現象の分析と対処の両方」だと答えています。このページは、語の来歴と切り出されたわけ、テスト駆動開発のような手法の名前との違い、一旦の定義、確かめて直す行程と年輪の二つの側面を見ます。",
+          "description": "Love駆動開発とは何でしょうか。目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論です。動かしているものを、仮に Love と呼びたいものと置いています。このページは、語の来歴と切り出されたわけ、テスト駆動開発のような手法の名前との違い、一旦の定義、確かめて直す行程と年輪の二つの側面を見ます。",
           "keywords": "Love駆動開発, Love駆動開発とは, Love-Driven Development, 駆動源, 〇〇駆動開発, テスト駆動開発, 自己刷新, 心理的安全性, プロジェクトデザイン",
           "url": "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html",
-          "mainEntity": {"@type": "DefinedTerm", "name": "Love駆動開発", "alternateName": "Love-Driven Development", "description": "Love駆動開発は、目標や意欲の背後で、それらを動かしているもの（Love と呼びたいもの）を駆動源と見て、この駆動源と、それが生む構造やプロセスのように、プロジェクトという現象の裏側で見落とされているものを、pjdhiro がまとめてそう呼びたい名前です。", "url": "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "mainEntity": {"@type": "DefinedTerm", "name": "Love駆動開発", "alternateName": "Love-Driven Development", "description": "Love駆動開発は、目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論です。動かしているものを、仮に Love と呼びたいものと置いています。", "url": "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-20",
           "dateModified": "<!--UPDATED-->",
@@ -102,7 +102,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「Love駆動開発と呼びたいもの β」（https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html）から、Love駆動開発という語の定義に関わる章を、別のページに分けたものです。Love駆動開発は、目標や意欲の背後でそれらを動かしているものを駆動源と見て、Love と呼びたいものと置く。手順の形をとらず、pjdhiro は「現象の分析と対処の両方」と答える。概念ページの部品の順に、語の来歴・切り出されたわけ・やり方の名前なのか（手法の名前との違い）・陰に隠れる細かな事柄（構造・視点・原理・プロセス、四つの探究）・一旦の定義・確かめて直す行程と自己刷新・今ここを見ることで全体を見る（年輪）・保持論点・作り方・出典を持つ。創造の5段階と段階の受け取られ方は工事中。Love と呼びたいものと欠けを束ねた定義は工事中。章の前後の文脈は元の読み物で読むこと。</p>
+        <p>これは「Love駆動開発と呼びたいもの β」（https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html）から、Love駆動開発という語の定義に関わる章を、別のページに分けたものです。Love駆動開発は、目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論です。動かしているものを、仮に Love と呼びたいものと置いています。手順の形はとらない。名前が何を指すか・駆動源は Love と呼びたいものかギャップか・駆動源が Love でないときがあるかの三つは、まだ決まっていない（保持論点）。概念ページの部品の順に、語の来歴・切り出されたわけ・やり方の名前なのか（手法の名前との違い）・陰に隠れる細かな事柄（構造・視点・原理・プロセス、四つの探究）・一旦の定義・確かめて直す行程と自己刷新・今ここを見ることで全体を見る（年輪）・保持論点・作り方・出典を持つ。創造の5段階と段階の受け取られ方は工事中。Love と呼びたいものと欠けを束ねた定義は工事中。章の前後の文脈は元の読み物で読むこと。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">

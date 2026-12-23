@@ -4,9 +4,9 @@
 - ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
 - クラス：「創造の現状分析フレームワーク」
 - 性質（属性）：「見る語」「使う所」「持たないもの」「生むもの」
-- つながり（関連）：「心の現状分析手法」「Love駆動開発」「創造の五段階」「自我の発達段階」
+- つながり（関連）：「創造の五段階」「心の現状分析手法」「Love駆動開発」「自我の発達段階」
 - 区別するもの：「創造的思考」
-- 制約：「枠を、先を当てる道具と読まない」「枠を、物事を五つに振り分ける箱と読まない」「何にでも当てはまることを、正しさの証と読まない」「違うスケールの五つの段を、一つの枠で混ぜて読まない」
+- 制約：「枠を、先を当てる道具と読まない」「何にでも当てはまることを、正しさの証と読まない」「違うスケールの五つの段を、一つの枠で混ぜて読まない」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -16,8 +16,8 @@
 <p class="fig-title"><b>創造の現状分析フレームワークのクラス図</b> <a class="info-i" href="#fig-creation-framework-definition-props" aria-label="創造の現状分析フレームワークのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-creation-framework-definition" data-zoom data-zoom-title="創造の現状分析フレームワークのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 732" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「創造の現状分析フレームワーク」の Class（見る語・使う所・持たないもの）があります。創造の五段階・心の現状分析手法・Love駆動開発とのつながりの線、創造的思考との区別の線、読み違えを止める三つの制約の注があります。">
-<rect width="1200" height="732" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「創造の現状分析フレームワーク」の Class（見る語・使う所・持たないもの・生むもの）があります。創造の五段階・心の現状分析手法・Love駆動開発・自我の発達段階とのつながりの線、創造的思考との区別の線、満たす約束の二つの interface（創造の5段階・段階の受け取られ方）への実現の線、読み違えを止める三つの制約の注があります。">
+<rect width="1200" height="700" fill="#ffffff"/>
 <rect x="300.0" y="110" width="600" height="326" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">創造の現状分析フレームワーク</text>
 <rect x="300.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -42,23 +42,23 @@
 <rect class="uml-link__hit" x="306.0" y="377" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="318.0" y="411" font-size="19" text-anchor="start" fill="#0f172a">生むもの：気づきという渦（揺らぎとなり、次の渦を生む）</text>
 </a>
-<a class="uml-link" href="psyche-asis.html" aria-label="心の現状分析手法のページへ"><title>心の現状分析手法のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">心の現状分析手法</text>
-<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">関係を縁の段に当てる</text>
-<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
+<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">創造の五段階</text>
+<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">同じ語の、仮説としての使い方</text>
 <polyline points="270,73.0 300.0,124" fill="none" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
+<a class="uml-link" href="psyche-asis.html" aria-label="心の現状分析手法のページへ"><title>心の現状分析手法のページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
-<text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">開発の形を五つの語に当てる</text>
+<text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">心の現状分析手法</text>
+<text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">関係を縁の段に当てる</text>
 <path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,165.0 300.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">創造の五段階</text>
-<text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">同じ語の、仮説としての使い方</text>
+<text class="uml-link__name" x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
+<text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">開発の形を五つの語に当てる</text>
+<path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,257.0 300.0,257.0" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
 <rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -88,12 +88,11 @@
 </a>
 <polyline points="900.0,134 915.0,134 915.0,148 939.0,148.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M955.0,148 L939.0,156.0 L939.0,140.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="923.0" y="192" font-size="14" text-anchor="start" fill="#334155">実現</text>
-<rect x="20" y="560" width="1160" height="152" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<rect x="20" y="560" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="594" font-size="17" text-anchor="start" fill="#0f172a">{枠を、先を当てる道具と読まない}</text>
-<text x="36" y="626" font-size="17" text-anchor="start" fill="#0f172a">{枠を、物事を五つに振り分ける箱と読まない}</text>
-<text x="36" y="658" font-size="17" text-anchor="start" fill="#0f172a">{何にでも当てはまることを、正しさの証と読まない}</text>
-<text x="36" y="690" font-size="17" text-anchor="start" fill="#0f172a">{違うスケールの五つの段を、一つの枠で混ぜて読まない}</text>
-<polyline points="900.0,416 1192,416 1192,636.0 1180,636.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<text x="36" y="626" font-size="17" text-anchor="start" fill="#0f172a">{何にでも当てはまることを、正しさの証と読まない}</text>
+<text x="36" y="658" font-size="17" text-anchor="start" fill="#0f172a">{違うスケールの五つの段を、一つの枠で混ぜて読まない}</text>
+<polyline points="900.0,416 1192,416 1192,620.0 1180,620.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>創造の現状分析フレームワークを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

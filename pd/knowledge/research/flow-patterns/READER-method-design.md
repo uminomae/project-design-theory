@@ -100,7 +100,7 @@
 ### 環境の側
 
 - **要求の変わりやすさ・規模・高い確かさが要るか**：ベームの合う場の表は、<a href="method-conditions.html#md-homeground-req" data-peek-remote>要求の行</a>（途中で現れ、すばやく変わるか、早くに分かり、ほとんど安定しているか）と、<a href="method-conditions.html#md-homeground-size" data-peek-remote>規模の行</a>・<a href="method-conditions.html#md-homeground-goal" data-peek-remote>主な目的の行</a>を並べます。計画駆動の手法が最も要るのは、<a href="method-conditions.html#md-homeground-assure" data-peek-remote>高い確かさが要るソフトウェア</a>だ、とも書きます。
-- **安全が要るか**：安全が要るソフトウェアの開発でアジャイルを使った研究をまとめた総説（ヒーガーとニールセン、2018 年）は、<a href="method-conditions.html#md-agile-safety" data-peek-remote>くり返して作り直す反復型より、少しずつ足していく増分型のほうが合うようだ</a>、と書きます。同じ総説は、<a href="method-conditions.html#md-agile-safety-iter" data-peek-remote>安全が要る開発でもくり返しの進め方は行えた、という研究</a>も挙げています。
+- **安全が要るか**：安全が要るソフトウェアの<a href="development.html">開発</a>でアジャイルを使った研究をまとめた総説（ヒーガーとニールセン、2018 年）は、<a href="method-conditions.html#md-agile-safety" data-peek-remote>くり返して作り直す反復型より、少しずつ足していく増分型のほうが合うようだ</a>、と書きます。同じ総説は、<a href="method-conditions.html#md-agile-safety-iter" data-peek-remote>安全が要る開発でもくり返しの進め方は行えた、という研究</a>も挙げています。
 - **因果がどこまで分かっているか**：カネヴィンは、<a href="method-conditions.html#md-cynefin-known" data-peek-remote>因果が分かっている領域</a>では決まった手順が欠かせず、<a href="method-conditions.html#md-cynefin-complex" data-peek-remote>複雑な領域</a>では、動く前に小さく試すとします。問題の定め方そのものが揺れる場には、<a href="method-conditions.html#md-wicked" data-peek-remote>厄介な問題</a>の見方があります。
 - **これから起きるかもしれないこと**：<a href="plan.html">計画</a>の量は、<a href="method-conditions.html#md-homeground-amount" data-peek-remote>計画が足りずにやり直す危険と、計画に時間をかけて市場を逃す危険を比べて決める</a>、という見方があります。見立ては、いま見えていることだけでなく、起きるかもしれないことへの備えも含みます。
 

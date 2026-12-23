@@ -163,7 +163,7 @@ Both the purpose and the motivation were real. Even so, what moved Van Gogh seem
 
 <a id="ldd-answer"></a>The driving source of Love-Driven Development is what I want to call Love.
 
-On this page, Love is not limited to romantic love, and for now it is placed in two aspects: the aspect of a force by which people and things feel drawn, and the aspect of a property of the field that people are in. pjdhiro sees both as right, and each as one aspect, like what each of the men who touched the elephant said in the parable of the blind men and the elephant in the previous chapter. The driving sources in [the management studies table](#ldd-management) were things of a size people can see with their eyes and talk about in words, like markets, goals, motivation and the entrepreneur's mind. What I want to call Love is what moves those from behind them. Love-Driven Development is the name pjdhiro wants to give, all together, to what is overlooked on the back side of the phenomenon called a project: this driving source, and the structures and processes it gives rise to.
+On this page, Love is not limited to romantic love, and for now it is placed in two aspects: the aspect of a force by which people and things feel drawn, and the aspect of a property of the field that people are in. pjdhiro sees both as right, and each as one aspect, like what each of the men who touched the elephant said in the parable of the blind men and the elephant in the previous chapter. The driving sources in [the management studies table](#ldd-management) were things of a size people can see with their eyes and talk about in words, like markets, goals, motivation and the entrepreneur's mind. What I want to call Love is what moves those from behind them. Love-Driven Development is pjdhiro's naive first-hand theory: it looks one step further back for why goals, motivation and visions arise, and tries to analyze the phenomena happening there and to cope with them.
 
 <details><summary>More — what moves behind, before a vision is put into words</summary>
 
@@ -1707,9 +1707,9 @@ pjdhiro's view of personality as the strength and tendencies of psychological de
 
 <a id="ldd-kesson-drift"></a>The sense of lack does not always head toward creating. Descriptions of personality types offer one example. Riso and Hudson, in their 1996 book on the personality classification called the Enneagram, write that the type that lives toward art and beauty (Type Four) feels that something is missing in itself, yet cannot point to what it is (p.139).
 
-At the average levels, this sense of lack begins to turn from creating toward other ways of filling it. The type keeps creating, but the work becomes sporadic, and more of the creating comes to happen only in the imagination (p.149). The type also tries to fill what is lost inside by intensifying the power that beautiful things have over the feelings (pp.149–150). When cornered, the type also comes to lean on others, trying to find someone who will love it and so cross the distance between itself and others (pp.163–164).
+At the average levels, this sense of lack begins to turn from creating toward other ways of filling it. The type keeps creating, but the work becomes sporadic, and more of the creating comes to happen only in the imagination (pp.149–150). The type also tries to fill what is lost inside by intensifying the power that beautiful things have over the feelings (pp.149–150). When cornered, the type also comes to lean on others, trying to find someone who will love it and so cross the distance between itself and others (p.164).
 
-In the healthy direction, the book writes, the type realizes itself by turning toward something objective beyond feeling and imagination, and what it makes becomes objective (pp.165–167). It also writes that inspired creativity can be sustained only within the act of creating (pp.144–145).
+In the healthy direction, the book writes, the type realizes itself by turning toward something objective beyond feeling and imagination, and what it makes becomes objective (pp.166–167). It also writes that inspired creativity can be sustained only within the act of creating (pp.144–145).
 
 It can be read that the same lack may drive creating, and may also turn aside into imagination or leaning on others. The dividing line seems to lie in whether the lack is turned toward outward action or filled inside. This reading is Claude's analogy; Riso and Hudson do not write of the lack as a driving source. What kind of classification the Enneagram is is summarized in "[What is the Enneagram?](enneagram.html)" (in Japanese).
 
@@ -1719,7 +1719,7 @@ It can be read that the same lack may drive creating, and may also turn aside in
 
 <!--REF:Psychology-->
 
-Sources: Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin (chapter 6, Type Four; full text checked in the e-book; free to read through [Internet Archive's lending](https://archive.org/details/personalitytypes0000riso); pages are given by the print-page markers embedded in the e-book; pp.139, 144–145, 149–150, 163–167). Translation by Claude.
+Sources: Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin (chapter 6, Type Four; full text checked in the e-book; free to read through [Internet Archive's lending](https://archive.org/details/personalitytypes0000riso); pages are given by the print-page markers embedded in the e-book and rechecked against the Internet Archive scan of the print edition; pp.139, 144–145, 149–150, 164, 166–167). Translation by Claude.
 
 </details>
 
@@ -1731,7 +1731,7 @@ This is the place to read the book by Riso and Hudson touched on in this reader 
 
 | What to read | Where to start | Free copy |
 |---|---|---|
-| Riso and Hudson, *Personality Types*, revised edition (1996), chapter 6, Type Four | The opening of the chapter (pp.134–139), the section on Level 1 (pp.142–146), the direction of integration (pp.165–167) | [Internet Archive's lending](https://archive.org/details/personalitytypes0000riso) (English; lending) |
+| Riso and Hudson, *Personality Types*, revised edition (1996), chapter 6, Type Four | The opening of the chapter (pp.134–139), the section on Level 1 (pp.142–146), the direction of integration (pp.166–167) | [Internet Archive's lending](https://archive.org/details/personalitytypes0000riso) (English; lending) |
 
 </div>
 
@@ -2326,7 +2326,7 @@ This seems to point in the same direction as this chapter's reading that the sta
 
 <!--REF:Psychology-->
 
-Sources: Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin (chapter 6, Type Four; full text checked in the e-book; can be read free through [lending on the Internet Archive](https://archive.org/details/personalitytypes0000riso); page numbers follow the printed-edition page markers embedded in the e-book; pp.144–145, 167).
+Sources: Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin (chapter 6, Type Four; full text checked in the e-book; can be read free through [lending on the Internet Archive](https://archive.org/details/personalitytypes0000riso); page numbers follow the printed-edition page markers embedded in the e-book and were rechecked against the Internet Archive scan of the print edition; pp.144–145, 167).
 
 </details>
 
@@ -2739,7 +2739,7 @@ Do not use it as a standard for judging, and do not recommend it. First write wh
 <a id="ldd-terms"></a>These are words used on this page in a sense a little different from the usual. Each has a link to where it first appears.
 
 - <span id="term-drive">**Driving source**</span>: whatever moves people and projects. This page asks about the driving source that moves people and projects ([first appearance](#ldd-drive)).
-- <span id="term-love">**Love**</span>: a word placed for now, not limited to romantic love, in two aspects: the aspect of a force by which people and things feel drawn, and the aspect of a property of the field people are in. Each is one aspect, and in Part 6 the chapter "[What aspects does what I want to call Love have?](#ldd-love-faces)" lines them up with other aspects. Love-Driven Development is the name pjdhiro wants to give, all together, to the driving sources, structures and processes overlooked on the back side of projects ([first appearance](#ldd-what)).
+- <span id="term-love">**Love**</span>: a word placed for now, not limited to romantic love, in two aspects: the aspect of a force by which people and things feel drawn, and the aspect of a property of the field people are in. Each is one aspect, and in Part 6 the chapter "[What aspects does what I want to call Love have?](#ldd-love-faces)" lines them up with other aspects. Love-Driven Development is pjdhiro's naive first-hand theory: it looks one step further back for why goals, motivation and visions arise, and tries to analyze the phenomena happening there and to cope with them ([first appearance](#ldd-what)).
 - <span id="term-overlap">**Overlap of circles**</span>: a way of writing that shows what cannot be put into words by piling up the phenomena and words around it. If each exploration or word is seen as a circle, the overlap common to all the circles (the AND of a Venn diagram) shows where what I want to call Love is. It is the same shape as the ring of light in the image of a black hole showing where the center is ([first appearance](#ldd-overlap)).
 - <span id="term-finger">**The finger pointing at the moon**</span>: the Buddhist parable that the finger pointing at the moon is not the moon itself. Out of the concern that the more clearly something is expressed the more it is misunderstood one-sidedly, the words and hypotheses on this page are placed not as what I want to call Love itself but as fingers pointing at it ([first appearance](#ldd-finger)).
 - <span id="term-four">**The four explorations**</span>: "What Is Creation", "What Is Consciousness", "Kesson-Driven Thinking", and the reader "Isn't Love like gravity?". pjdhiro's explorations of this year that this page calls on as parts ([first appearance](#ldd-four)).

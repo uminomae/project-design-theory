@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/ldd-development.html を直接編集しないでください。
+  正本:   knowledge/research/love-driven-dev/READER-ldd-development.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - Love駆動開発と呼びたいもの β を目次と部品に分ける設計（knowledge/research/love-driven-dev/PLAN-split-into-parts.md）で、開発という一般の語を Love駆動開発の見方につなぐページ（アダプタ）として立てた（2026-12-23）。語の説明は reader/development.html。元のページの古いアンカーは src/reader-flow.js がここへ送る
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  この文書は「Love駆動開発と呼びたいもの β」（https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html）から、章「開発とは、何を指すか」のうち、Love駆動開発での見方の段を、別のページに分けたものです。
+  「開発」という一般の語を、Love駆動開発の見方につなぐページ（アダプタ）。語そのものの説明は概念ページ https://uminomae.github.io/project-design-theory/reader/development.html にある。何が開発に入るか・意図をどう見るか・人はどこに立つか、の三つの所で、辞書の「開発」と Love駆動開発を並べる。辞書の「開発」の語義の多くは、人が主語に立ち、土地や資源や製品を意図して変えていく行為。pjdhiro の問いは、事業開発という作業は、本当に意図し、コントロールされ、意識的に可能か。研究に照らすと、意図（ミンツバーグとウォーターズの創発的戦略）・コントロール（ナイトのリスクと不確実性）・意識（ワイク、ウェグナー）の三つとも、言葉が思わせるほど確かではなさそう。構想・計画・実行の並びは、人が意識して関われるところを取り出して書いたもので、同じ時間に、並びに書かれていない過程も進む。そこでこのページは、意図して進めるものも、意図しないまま育つもの、変わっていくものも、開発に入れる。pjdhiro は、気づいていない私と私の周りの環境によって開発されていく現象と見て、主体は私だと添える。広さは、何を＝事業や製品に限らず、組織も人生や家族も自分そのものも／誰が＝一人でも集まりでも社会でも／いつ＝始まりも終わりも一つには決まらない／どこで＝職場にも家庭にも社会にも、自分の中でも／なぜ＝駆動源への問い／どのように＝意図した手順でも、無意識・暗黙・感情・不可抗力・不確実性への対処でも。開発・プロジェクト・創造は、一つの出来事に別々の側から触れた名前として読み、関係を一つに定めない。
+  章は初めから開いていますが、「詳しく」の畳みは閉じた details 要素の中にあります。出典はページの終わりの章にあります。前後の文脈は元のページで読むこと。
+  pjdhiro 本人の言葉は「pjdhiro の見方／問い：」などで引用。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-view">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="adapter">
+    <meta name="pd-dita-type" content="concept">
+    <meta name="pd-dita-note" content="読む：開発という語を、三つの所で並べた表と pjdhiro の見方で、Love駆動開発の切り口から読み替える説明。読み手が何かを行う形ではない">
+    <meta name="pd-adapts-hub" content="開発の見方">
+    <meta name="pd-adapts-members" content="reader/development.html | reader/ldd-concept.html">
+    <meta name="robots" content="noindex">
+    <title>Love駆動開発：開発をどう見るか | プロジェクトデザイン</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/ldd-development.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="「開発」という一般の語を、Love駆動開発の見方につなぐページ（工事中）。事業開発という作業は、本当に意図し、コントロールされ、意識的に可能なのか。辞書の「開発」と並べ、意図・コントロール・意識を研究に照らし、pjdhiro の見方と、誰が・何を・いつ・どこで・なぜ・どのようにの広さの表を置く。">
+    <meta property="og:title" content="Love駆動開発：開発をどう見るか">
+    <meta property="og:description" content="「開発」という一般の語を、Love駆動開発の見方につなぐページ（工事中）。事業開発という作業は、本当に意図し、コントロールされ、意識的に可能なのか。辞書の「開発」と並べ、意図・コントロール・意識を研究に照らし、pjdhiro の見方と、誰が・何を・いつ・どこで・なぜ・どのようにの広さの表を置く。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/ldd-development.html">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/love-driven-dev-dark.jpg">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Love駆動開発：開発をどう見るか">
+    <meta name="twitter:description" content="「開発」という一般の語を、Love駆動開発の見方につなぐページ（工事中）。事業開発という作業は、本当に意図し、コントロールされ、意識的に可能なのか。辞書の「開発」と並べ、意図・コントロール・意識を研究に照らし、pjdhiro の見方と、誰が・何を・いつ・どこで・なぜ・どのようにの広さの表を置く。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-23">
+    <meta property="article:modified_time" content="2026-12-23">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "プロジェクトデザイン", "item": "https://uminomae.github.io/project-design-theory/"},
+            {"@type": "ListItem", "position": 2, "name": "Love駆動開発と呼びたいもの β", "item": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"},
+            {"@type": "ListItem", "position": 3, "name": "Love駆動開発：開発をどう見るか", "item": "https://uminomae.github.io/project-design-theory/reader/ldd-development.html"}
+          ]
+        },
+        {
+          "@type": "Article",
+          "headline": "Love駆動開発：開発をどう見るか",
+          "description": "「開発」という一般の語を、Love駆動開発の見方につなぐページ（工事中）。事業開発という作業は、本当に意図し、コントロールされ、意識的に可能なのか。辞書の「開発」と並べ、意図・コントロール・意識を研究に照らし、pjdhiro の見方と、誰が・何を・いつ・どこで・なぜ・どのようにの広さの表を置く。",
+          "keywords": "開発, 事業開発, 意図, コントロール, 創発的戦略, 不確実性, 計画, Love駆動開発, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/ldd-development.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/ldd-development.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-23",
+          "dateModified": "2026-12-23",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "開発"}, {"@type": "Thing", "name": "Love駆動開発"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "引用した見方の言葉"},
+          "isPartOf": {"@type": "Article", "headline": "Love駆動開発と呼びたいもの β", "url": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「Love駆動開発と呼びたいもの β」（https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html）から、章「開発とは、何を指すか」のうち、Love駆動開発での見方の段を、別のページに分けたものです。「開発」という一般の語を、Love駆動開発の見方につなぐページ（アダプタ）。語そのものの説明は概念ページ https://uminomae.github.io/project-design-theory/reader/development.html にある。何が開発に入るか・意図をどう見るか・人はどこに立つか、の三つの所で、辞書の「開発」と Love駆動開発を並べる。辞書の「開発」の語義の多くは、人が主語に立ち、土地や資源や製品を意図して変えていく行為。pjdhiro の問いは、事業開発という作業は、本当に意図し、コントロールされ、意識的に可能か。研究に照らすと、意図（ミンツバーグとウォーターズの創発的戦略）・コントロール（ナイトのリスクと不確実性）・意識（ワイク、ウェグナー）の三つとも、言葉が思わせるほど確かではなさそう。構想・計画・実行の並びは、人が意識して関われるところを取り出して書いたもので、同じ時間に、並びに書かれていない過程も進む。そこでこのページは、意図して進めるものも、意図しないまま育つもの、変わっていくものも、開発に入れる。pjdhiro は、気づいていない私と私の周りの環境によって開発されていく現象と見て、主体は私だと添える。広さは、何を＝事業や製品に限らず、組織も人生や家族も自分そのものも／誰が＝一人でも集まりでも社会でも／いつ＝始まりも終わりも一つには決まらない／どこで＝職場にも家庭にも社会にも、自分の中でも／なぜ＝駆動源への問い／どのように＝意図した手順でも、無意識・暗黙・感情・不可抗力・不確実性への対処でも。開発・プロジェクト・創造は、一つの出来事に別々の側から触れた名前として読み、関係を一つに定めない。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <!-- 頭の注意書き：四行の決まりは docs/rules/writing.md §6-8（2026-12-04） -->
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、執筆しています。</b>最終更新：2026-12-23<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/love-driven-dev/READER-ldd-development.md">GitHub の原稿</a><br>
+                注記：読み物「Love駆動開発と呼びたいもの β」から、開発の章を移して組み直したページです。
+            </div>
+            <header class="reader-hero">
+                <h1>Love駆動開発：開発をどう見るか <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">意図して進めるものも、意図しないまま育つものも</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="ldv-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の問いと見方を Claude がまとめ、「開発」という一般の語を、Love駆動開発の見方につないでいます。</p>
+<p>問い：Love駆動開発でいう開発は、何を指すのでしょうか。</p>
+<p>今のところの答え：意図して進めるものも、意図しないまま育つものも、変わっていくものも、開発に入れます。</p>
+<p>骨格：辞書の「開発」と並べた表から始め、意図・コントロール・意識を研究に照らし、pjdhiro の見方と、開発の広さ、並びからこぼれやすい所へと進みます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>「事業開発」という言葉は、事業を意図して起こし、思うように進めていく行為を思わせます。開発は、本当にそのように進んでいるのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>構想し、計画し、実行する、という並びは、起きていることの中から、人が意識して関われるところを取り出して書いたものです。このページでは、その並びに書かれていない過程も含めた全体を、開発と呼びます。</p>
+</div>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="二つの開発を三つの所で並べる" open><summary><h2 class="sec-h2">二つの「開発」を、三つの所で並べる</h2></summary><div class="secbody">
+
+
+<p>語の意味そのものは、概念ページ「<a href="development.html">開発とは</a>」で見ています。ここでは、辞書の「開発」と Love駆動開発でいう開発を、同じ三つの所で並べます。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>つなぐもの</th>
+<th>何が開発に入るか</th>
+<th>意図をどう見るか</th>
+<th>人はどこに立つか</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="つなぐもの">辞書の「開発」</td>
+<td data-label="何が開発に入るか">田畑や産業、新しい技術や製品、知恵や能力</td>
+<td data-label="意図をどう見るか">意図して変えていく行為として書かれる語義が多い</td>
+<td data-label="人はどこに立つか">主語に立ち、対象を変えていく</td>
+</tr>
+<tr>
+<td data-label="つなぐもの">Love駆動開発</td>
+<td data-label="何が開発に入るか">事業や製品に限らない。組織も、人生や家族も、自分そのものも</td>
+<td data-label="意図をどう見るか">意図して進める部分は、全体の中から人が取り出せた一部</td>
+<td data-label="人はどこに立つか">その場の中にいる。主体でありながら、気づいていない自分と周りの環境によって開発されていく</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details id="fig-ldd-development-uml-props" data-peek hidden><summary>二つの「開発」の図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（«interface» と、それを満たす Realization）</li>
+<li>ページの種類（ナレッジタイプ）：アダプタ（adapter）</li>
+<li>約束（«interface»）の名：「開発の見方」</li>
+<li>操作：「何が開発に入るか」「意図をどう見るか」「人はどこに立つか」</li>
+<li>約束を満たすもの：「辞書の「開発」」「Love駆動開発」</li>
+<li>読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>二つの「開発」の図</b> <a class="info-i" href="#fig-ldd-development-uml-props" aria-label="二つの「開発」の図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-ldd-development-uml" data-zoom data-zoom-title="二つの「開発」の図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 442" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» 開発の見方の図。操作は三つ：何が開発に入るか・意図をどう見るか・人はどこに立つか。辞書の「開発」と Love駆動開発の二つが、点線と白い三角で、この約束を満たす。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="380" y="20" width="440" height="172" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
+<text x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">開発の見方</text>
+<line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
+<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">何が開発に入るか()</text>
+<text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">意図をどう見るか()</text>
+<text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">人はどこに立つか()</text>
+<path d="M358.33333333333337,322 L600.0,208" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="233.33333333333334" y="322" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="358.33333333333337" y="357" font-size="18" text-anchor="middle" fill="#0f172a">辞書の「開発」</text>
+<path d="M841.6666666666667,322 L600.0,208" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="716.6666666666667" y="322" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="841.6666666666667" y="357" font-size="18" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
+<path d="M590.0,208 L600.0,192 L610.0,208 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="600.0" y="422" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。下の箱は、それぞれの見方の章</text>
+</svg>
+<figcaption>開発の見方の約束と、それを満たす二つの「開発」（表から描いた図）</figcaption>
+</figure>
+
+</div></details><details class="sec" id="辞書の開発では人が主語に立つ" open><summary><h2 class="sec-h2">辞書の「開発」では、人が主語に立つ</h2></summary><div class="secbody">
+
+
+<p>国語辞典が挙げる語義の多くでは、人が主語に立ち、土地や資源や製品を意図して変えていきます。物事が開き始まる、という語義や、人が開き導かれる側に立つ古い用例もあります（「<a href="development.html">開発とは</a>」の章「開発は、これまでどう言われてきたか」と「開発という語は、どこから来たか」）。</p>
+</div></details><details class="sec" id="開発は意図しコントロールされ意識的に進むのか" open><summary><h2 class="sec-h2">開発は、意図し、コントロールされ、意識的に進むのか</h2></summary><div class="secbody">
+
+
+<p>pjdhiro は、計画どおりに進める、という当たり前を、こう問い直しています。</p>
+<blockquote class="reader-callout reader-request">
+<p><a id="ldd-development"></a><strong>pjdhiro の問い：</strong>たとえば、事業開発という作業は、本当に意図し、コントロールされ、意識的に可能でしょうか？</p>
+</blockquote>
+<p><a id="ldd-development-research"></a>研究の側から見ると、意図・コントロール・意識の三つとも、言葉が思わせるほど確かではなさそうです。三つを、順に見ます。</p>
+<ul>
+<li><strong>意図</strong>：ミンツバーグとウォーターズ（1983 年）は、意図して実現した戦略、意図したが実現しなかった戦略、意図していなかったのに形をとった戦略（創発的戦略）を分けました。ミンツバーグは 1994 年に、戦略はどれも創発の性質をいくらか帯びる、とも書いています（詳しくは「<a href="development.html#dev-strategy">意図した戦略と、意図されないまま実現した戦略</a>」）。</li>
+<li><strong>コントロール</strong>：ナイト（1921 年）は、確率で見積もれる「リスク」と、確率さえ分からない「不確実性」を分けました。そして、事業の利潤はこの不確実性を引き受けるところから生まれる、と考えました。</li>
+<li><strong>意識</strong>：ワイクら（1999 年）は、人は動き出してから、その結果を手がかりに、何が起きているのかを振り返って見いだす、と書きました。pjdhiro は、ここがジョブズのスピーチの「<a href="love-driven-dev.html#ldd-dots">点と点は、振り返ってつながる</a>」に似ていると見ています。ワイクらの論文は、ワイクがくり返し引いてきた話も紹介しています。アルプスの吹雪で道を失ったハンガリーの小さな部隊が、一人の見つけた地図で落ち着き、地図を頼りに帰り着きます。送り出した中尉がその地図を見ると、ピレネー山脈の地図でした。ワイクは、道に迷ったときは、動き出させてくれるなら、どんな地図でもよい、と読んでいます。ただし、この話は、ノーベル賞学者のセント＝ジェルジが語ったものを、詩人ホルブが 1977 年に詩にしたもので、実際にあった出来事かどうかは確かめられていません（バスベルとグラハム、2006 年）。ウェグナー（1999 年・2003 年）は、「自分がやった」という感じそのものが、考えと行為の関係から心が推し量って組み立てる解釈かもしれない、と論じています。</li>
+</ul>
+<p>こうして並べると、「事業開発」は、起きたことをあとから一本の物語に整えた呼び名、という面を持っているのかもしれません。同時に、ナイトの区別で見ると、事業は、確率さえ分からない先を引き受けながら進められてもいます。その物語に入らなかったもの、物語の手前で動いていたものを、このページは問います。同じ形は、一人の中でも、人の集まりでも、社会でも現れます。</p>
+<p>ミンツバーグとウォーターズが追ったのは、組織の戦略です。pjdhiro が開発という言葉で指す範囲は、組織に限らず、一人の中の変化にも、家族にも、社会の動きにも及びます。</p>
+<p>構想し、計画し、実行する、という並びは、起きていることの中から、人が意識して関われるところを取り出して書いたものです。その並びが進んでいる同じ時間に、並びに書かれていない過程も進んでいます。その中には、まだ起きていない、起きるであろうことや、起きるかもしれないことも入っています。</p>
+</div></details><details class="sec" id="love駆動開発では開発されていく側にも立つ" open><summary><h2 class="sec-h2">Love駆動開発では、開発されていく側にも立つ</h2></summary><div class="secbody">
+
+
+<p>このページは、意図して進めるものも、意図しないまま育つもの、変わっていくものも、開発に入れます。まだ起きていない、起きるであろうことや、起きるかもしれないことも入ります。動かしているつもりの人も、その全体の中にいます。pjdhiro は、そのことを次のように言います。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>私が気づいていない私と私の周りの環境によって開発されていく　という現象なんです。主体は私ですが。</p>
+</blockquote>
+<p><a id="ldd-asis-tobe"></a>この見方を、今の姿（as-is）と目指す姿（to-be）を比べる分析の形を借りて、図にしてみます。そのときどきの私が思う私は、どの点でも、目的地へ向かっています。振り返って点と点をつなぐと、Love と呼びたいものに引き寄せられていた道が見えてきます。ギャップは、今と目的地の距離としてはじめからあるのでなく、そのときどきの向きと、あとから見える道とのあいだに生まれます。</p>
+<figure class="glow-card reader-figure" data-zoom data-zoom-title="その時は目的地へ、振り返ると引き寄せられていた（図は Claude が描いたもの）"><svg class="fig-wide" viewBox="0 0 680 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="四つの時点の点が左から並ぶ。どの点でも、短い点線の矢印は右上の目的地を指している。点どうしは、あとから一本の点の線でつながり、右下の、Love と呼びたいもののくぼみへ下りていく。三つめの点で、矢印と点の線のあいだの角にギャップの印がある。"><defs><marker id="ldd-asis-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--navy)" stroke-width="1.6"/></marker></defs><g fill="none" stroke="var(--coral)" stroke-width="1"><circle cx="572" cy="312" r="62" fill="var(--coral)" fill-opacity=".1" stroke-opacity=".35"/><circle cx="572" cy="312" r="38" stroke-opacity=".55"/><circle cx="572" cy="312" r="14" fill="var(--coral)" fill-opacity=".35"/></g><text x="676" y="244" text-anchor="end" font-size="15" fill="var(--coral)">Love と呼びたいもの</text><path d="M640,120 V82 l22,8 -22,8" fill="var(--navy)" stroke="var(--navy)" stroke-width="1.5"/><text x="676" y="142" text-anchor="end" font-size="16" fill="var(--navy)">目的地（to-be）</text><polyline points="80,140 220,160 350,205 470,260 556,302" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-dasharray="1 6" stroke-linecap="round"/><g stroke="var(--navy)" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#ldd-asis-arrow)"><line x1="80" y1="140" x2="140" y2="138"/><line x1="220" y1="160" x2="280" y2="154"/><line x1="350" y1="205" x2="408" y2="188"/><line x1="470" y1="260" x2="516" y2="222"/></g><path d="M350,205 L398,191 A50,50 0 0 1 394,225 Z" fill="var(--gold)" fill-opacity=".25"/><path d="M398,191 A50,50 0 0 1 394,225" fill="none" stroke="var(--gold)" stroke-width="2.4"/><text x="416" y="240" font-size="16" font-weight="700" fill="var(--gold)">ギャップ</text><g fill="var(--ink)"><circle cx="80" cy="140" r="5"/><circle cx="220" cy="160" r="5"/><circle cx="350" cy="205" r="5"/><circle cx="470" cy="260" r="5"/></g><text x="80" y="120" text-anchor="middle" font-size="15" fill="var(--mute)">そのとき 1</text><text x="220" y="140" text-anchor="middle" font-size="15" fill="var(--mute)">2</text><text x="350" y="185" text-anchor="middle" font-size="15" fill="var(--mute)">3</text><text x="470" y="290" text-anchor="middle" font-size="15" fill="var(--mute)">4</text><text x="40" y="40" font-size="16" fill="var(--navy)">そのときの私が思う私（as-is）：どの点でも、目的地へ向かっている</text><text x="40" y="340" font-size="16" fill="var(--ink)">振り返ると：点と点がつながり、引き寄せられていた</text><text x="40" y="362" font-size="15" fill="var(--mute)">ギャップは、そのときどきの向きと、あとから見える道のあいだに生まれる</text></svg><svg class="fig-narrow" viewBox="0 0 360 720" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="四つの時点の点が上から下へ並ぶ。どの点でも、短い点線の矢印は左下の目的地を指している。点どうしは、あとから一本の点の線でつながり、右下の、Love と呼びたいもののくぼみへ下りていく。三つめの点で、矢印と点の線のあいだの角にギャップの印がある。"><defs><marker id="ldd-asis-arrow-n" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--navy)" stroke-width="1.6"/></marker></defs><text x="16" y="30" font-size="15" fill="var(--navy)">そのときの私が思う私（as-is）：</text><text x="16" y="52" font-size="15" fill="var(--navy)">どの点でも、目的地へ向かっている</text><g fill="none" stroke="var(--coral)" stroke-width="1"><circle cx="290" cy="520" r="56" fill="var(--coral)" fill-opacity=".1" stroke-opacity=".35"/><circle cx="290" cy="520" r="34" stroke-opacity=".55"/><circle cx="290" cy="520" r="13" fill="var(--coral)" fill-opacity=".35"/></g><text x="350" y="600" text-anchor="end" font-size="15" fill="var(--coral)">Love と呼びたいもの</text><path d="M40,560 V522 l22,8 -22,8" fill="var(--navy)" stroke="var(--navy)" stroke-width="1.5"/><text x="16" y="584" font-size="15" fill="var(--navy)">目的地（to-be）</text><polyline points="70,120 100,230 160,330 230,420 282,502" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-dasharray="1 6" stroke-linecap="round"/><g stroke="var(--navy)" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#ldd-asis-arrow-n)"><line x1="70" y1="120" x2="69" y2="175"/><line x1="100" y1="230" x2="93" y2="285"/><line x1="160" y1="330" x2="138" y2="380"/><line x1="230" y1="420" x2="188" y2="455"/></g><path d="M160,330 L140,375.9 A50,50 0 0 0 190.7,369.5 Z" fill="var(--gold)" fill-opacity=".25"/><path d="M140,375.9 A50,50 0 0 0 190.7,369.5" fill="none" stroke="var(--gold)" stroke-width="2.4"/><text x="196" y="352" font-size="16" font-weight="700" fill="var(--gold)">ギャップ</text><g fill="var(--ink)"><circle cx="70" cy="120" r="5"/><circle cx="100" cy="230" r="5"/><circle cx="160" cy="330" r="5"/><circle cx="230" cy="420" r="5"/></g><text x="84" y="114" font-size="15" fill="var(--mute)">そのとき 1</text><text x="114" y="226" font-size="15" fill="var(--mute)">2</text><text x="172" y="322" font-size="15" fill="var(--mute)">3</text><text x="244" y="414" font-size="15" fill="var(--mute)">4</text><text x="16" y="636" font-size="15" fill="var(--ink)">振り返ると：点と点がつながり、</text><text x="16" y="658" font-size="15" fill="var(--ink)">引き寄せられていた</text><text x="16" y="684" font-size="15" fill="var(--mute)">ギャップは、そのときどきの向きと、</text><text x="16" y="706" font-size="15" fill="var(--mute)">あとから見える道のあいだに生まれる</text></svg><figcaption>その時は目的地へ、振り返ると引き寄せられていた（図は Claude が描いたもの）</figcaption></figure>
+
+<p>このページの「開発」は、駆動源を Love と呼びたいものに置き、人をその場の中に置きます。意図して進めることは、辞書の「開発」にも、このページの「開発」にも入っています。違うのは、意図して進める部分を開発の全体と見るか、全体の中から人が取り出せた一部と見るかです。</p>
+<h3 id="このページでいう開発はどこまで広いか">このページでいう開発は、どこまで広いか</h3>
+<p><a id="ldd-development-scope"></a>このページでいう開発の広さを、誰が、何を、いつ、どこで、なぜ、どのように、の六つで並べます。</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>問い</th>
+<th>このページでいう開発</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="問い">何を</td>
+<td data-label="このページでいう開発">事業や製品に限らない。組織も、人生や家族というプロジェクトも、自分そのものも</td>
+</tr>
+<tr>
+<td data-label="問い">誰が</td>
+<td data-label="このページでいう開発">一人でも、人の集まりでも、社会でも。作っている本人にも、自分が作っているのか、周りから生まれてきたのか、分からないことがある</td>
+</tr>
+<tr>
+<td data-label="問い">いつ</td>
+<td data-label="このページでいう開発">始まりも終わりも、一つには決まらない。構想が言葉になる前から。構想し、計画し、実行しているあいだも、その下で。起きるであろうことや、起きるかもしれないことに向けても</td>
+</tr>
+<tr>
+<td data-label="問い">どこで</td>
+<td data-label="このページでいう開発">職場にも、家庭にも、地域や社会にも。人と人のあいだでも、自分の中でも</td>
+</tr>
+<tr>
+<td data-label="問い">なぜ</td>
+<td data-label="このページでいう開発">問いは駆動源。「Love駆動開発：Love と呼びたいもの」では、Love と呼びたいものかもしれない、と答えた（<a href="ldd-love.html#ldd-conclusion">それが、プロジェクトの駆動源である</a>）</td>
+</tr>
+<tr>
+<td data-label="問い">どのように</td>
+<td data-label="このページでいう開発">意図して進めることも、意図しないまま育ち、変わっていくこともある。言葉や数で書ける手順でも進む。無意識にやってしまうこと、暗黙のこと、非合理的なこと、感情や意欲、心の準備でも進む。不可抗力や、よく分からない出来事も積み重なる。先の分からないことへの対処（不確実性への対処）でも進む</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 意図しないまま育つものも、開発に入れる</summary>
+
+<p>開発という言葉は、事業開発や製品開発のように、人が意図して何かをつくり、思うように進めていく行為として受け取れる言葉です。意図して進めることは、確かに開発に入ります。けれど、「<a href="#ldd-development-research">開発は、意図し、コントロールされ、意識的に進むのか</a>」の章で見たとおり、意図も、コントロールも、意識も、言葉が思わせるほど確かではなさそうです。pjdhiro は、意図がなくても無意識のうちに開発されていくもの、成長していくもの、変化していくものも、開発に入れています。</p>
+<p>この段を読んで、pjdhiro は、こう問いかけました。</p>
+<blockquote class="reader-callout reader-request">
+<p><a id="ldd-grow-age"></a><strong>pjdhiro の見方：</strong>そもそも、私たちは成長を意図的にできてきたのでしょうか？生まれた時からずっと。成人しても、子育てに学び、顧客のクレームに学び、ずっと、意図せず成長し、そして望まないのに老化していく。</p>
+</blockquote>
+<p>体は信号を受け取り、感情が動き、人と人との関係が変わり、場が揺らぎます。pjdhiro は、そこに不可抗力やよく分からない出来事も積み重なっている、と見ています。概念ページ「Love駆動開発の定義」の章「<a href="ldd-concept.html#ldd-four-sides">Love駆動開発の陰に隠れる細かな事柄</a>」では、見えないものが、構想が言葉になったあとも、その下で動き続けている、と見ています。</p>
+</details>
+
+</div></details><details class="sec" id="並びからこぼれやすい所" open><summary><h2 class="sec-h2">並びからこぼれやすい所</h2></summary><div class="secbody">
+
+
+<p><a id="ldd-development-shadow"></a>構想・計画・実行の並びからこぼれやすい所を、三つに分けて見ます。</p>
+<h3 id="開発はいつ始まりいつ終わるのか">開発は、いつ始まり、いつ終わるのか</h3>
+<p>構想し、計画し、実行する、という並びには、始まりと終わりを置くことができます。期日を決め、区切りを付けると、進み具合を確かめられます。けれど、その区切りは、起きていることの中から人が切り取って付けたものです。並びに書かれていない過程は、区切りの前から始まり、区切りのあとも続いています。</p>
+<p>始まりは、多くの場合、あとから見えます。元の読み物の「<a href="love-driven-dev.html#ldd-question">何がプロジェクトを動かしているのか</a>」の章で見たとおり、一人の中で準備がもう始まっていたかのように、振り返って点と点がつながることがあります。場が先に揺らいでいて、それに乗って動き出すこともあります。</p>
+<p>終わりも、一つには決まりません。「創造とは」は、束を、渦どうしが影響し合い、新しい形として残る集まりと置き、それがまた次の場になる、と書いています。pjdhiro も、束には、完成や成果物の面と、方向や集まりとして次の場を支える面の、両方があると見ています。衝突が結びつきに至らず、片方が勝つことや、場に戻って次の対立を待つ状態になることもある、とも見ています。</p>
+<p>ほどけたり、離れたり、戻ったりすることも、このページでは開発に入れます。</p>
+<blockquote class="reader-callout reader-request">
+<p><a id="ldd-development-when"></a><strong>pjdhiro の見方：</strong>深さ優先探索アルゴリズムのようなイメージです。ハズレを前提に全探索していくようなことがあると思います。完璧ではありません。しかし、後の意思決定に反映されます。言語でくくるなら「経験」や「失敗」と呼ばれたりします。開発に必要な資源という意味です。</p>
+</blockquote>
+<p>深さ優先探索は、一つの道を行き止まりまで進み、行き止まりなら手前に戻って次の道を探す、という探し方です。</p>
+<h3 id="手順と構想や計画への構え">手順と、構想や計画への構え</h3>
+<p>pjdhiro は、手順の定義に、無意識にやってしまうことも含めています。暗黙のこと、非合理的なこと、感情や意欲も過程に入れ、心の準備のように定量化できないものも、手順に含めたいと考えています。</p>
+<p>構想や計画について、pjdhiro は、構想も計画も意味がない、むしろ逆効果の場合もある、不要な場合もある、必要な場合もある、という構えでいます。構想や計画は人間の感情が欲するだけ、というくらいの視点も持っています。</p>
+<p>この構えについて、pjdhiro は、当てる語を一つ挙げました。</p>
+<blockquote class="reader-callout reader-request">
+<p><a id="ldd-taisho"></a><strong>pjdhiro の見方：</strong>これに関しては、対処という語が良いのではないかと思ってます。今のところ。</p>
+</blockquote>
+<p>対処は、すでに起きたことだけに向くのではありません。pjdhiro は、構想を、起きていることだけでなく、起きるであろうことや、起きるかもしれないことまで含めて行うものと見ていて、まだ起きていないことへの対処を、不確実性への対処と言い表しています。</p>
+<h3 id="人生や家族というプロジェクトでも">人生や家族というプロジェクトでも</h3>
+<p>開発は、事業に限りません。人生や家族というプロジェクトでも、一人の中でも、人の集まりでも、社会でも、構想・計画・実行の並びに書かれていない過程は進んでいます。pjdhiro のこの一年の作業も、その一例と読めます。分析のつもりで始めた作業の中で、書いていた本人のほうが変わっていきました（参考：<a href="love-driven-dev.html#ldd-background">なぜこの問いに来たか — 背景と経緯</a>の「私というアプリ」）。</p>
+</div></details><details class="sec" id="開発はプロジェクトや創造とどういう関係か" open><summary><h2 class="sec-h2">開発は、プロジェクトや創造と、どういう関係か</h2></summary><div class="secbody">
+
+
+<p><a id="ldd-development-relation"></a>では、開発は、プロジェクトや創造と、どういう関係にあるのでしょうか。</p>
+<p>このページでは、三つは、一つの出来事に別々の側から触れた名前として読めます。元の読み物の最初の問いで、プロジェクトは生きることと並べて問われていて、事業に限らず、人生も家族も入ります。創造は、場 → 波 → 縁 → 渦 → 束 と進む、物事が生まれる形です。開発は、その形が駆動源に駆動されて進んでいくことです。どの名前も当たっていて、どれも全体ではないので、このページは三つの関係を一つに定めません。</p>
+<details class="acc"><summary>詳しく — 計画という言葉のイメージと、区切りの違い</summary>
+
+<p>一般には、プロジェクトは、始まりと終わりと目標のある計画の枠で、開発は、その中で新しいものを実用化していく行為、という入れ子に置かれることがあります（「<a href="development.html#dev-relation">開発は、プロジェクトや創造と、どういう関係か</a>」）。</p>
+<p>この置き方について、pjdhiro は、計画という言葉のイメージが共有できないことを挙げました。</p>
+<blockquote class="reader-callout reader-request">
+<p><a id="ldd-plan-word"></a><strong>pjdhiro の見方：</strong>「始まりと終わりと目標のある計画」というのが、初めて取り組む時の理想を指すのか、何年もやってきたルーチンなのか、計画という用語は心理的なものがあると思う。環境を支配したい、どこかに責任を置きたい、合意したいとか。誰しもがうっすら気づいていたことを、PMBOK7は、予測型と適応型として、現実に即した。都合の悪い人たちもいただろうに。例えるなら、人生というプロジェクトで、計画を立てることの意義を、それぞれがどう思っているんだろうか。当てにならないと思う自分もいれば、そうあってほしいと願うことでエネルギーになる人もいるだろう。</p>
+</blockquote>
+<p>このページでは、人は行為の主語であるとともに、出来事の中で巻く一つの渦でもあります。区切りも違います。一般のプロジェクトは、始まりと終わりを区切ります。このページの表では、開発の始まりも終わりも一つには決まりません。「<a href="https://uminomae.github.io/project-design-theory/cs/">創造とは</a>」の五段階では、束はまた次の場になり、統合に至らずに場へ戻ることもあります。創造とはは、五段階を、人の考えや技術に限らず、物質も現象も心も含めて、存在が生まれてくる過程として書いています。</p>
+</details>
+
+</div></details><details class="sec" id="love駆動開発という名前の中で" open><summary><h2 class="sec-h2">Love駆動開発という名前の中で</h2></summary><div class="secbody">
+
+
+<p>「Love駆動開発」という名前の中では、駆動源は <a href="ldd-love.html">Love と呼びたいもの</a>で、開発は、それに駆動されて進むものです。元の読み物で見たとおり、人はその場の中にいて、意図しきれず、コントロールしきれないまま動いています。</p>
+<ul>
+<li>Love駆動開発という語と、「〇〇駆動開発」という手法の名前との違い：「<a href="ldd-concept.html#ldd-development-name">Love駆動開発は、やり方の名前なのか</a>」</li>
+<li>開発の中で使われている言葉を、どう確かめるか：「<a href="ldd-input.html#ldd-screen">入力を整える</a>」</li>
+</ul>
+</div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+
+
+<ul>
+<li>人は、なぜ、過去とは違うものになろうとするのか（元の読み物の二つめの問い）。</li>
+<li>作っているのは自分なのか、周りから生まれてきたのか。作っている本人にも分からないとき、どちらと見るのか。</li>
+</ul>
+</div></details><details class="sec" id="このページの作り方" open><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+
+
+<p>このページは、読み物「Love駆動開発と呼びたいもの β」の第七部の章「開発とは、何を指すか」のうち、Love駆動開発での見方の段を移して組み直したものです。辞書・来歴・戦略の研究の段は、概念ページ「<a href="development.html">開発とは</a>」に移しました。</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="love-driven-dev.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β</span><span class="reader-linkcard__sub">何に駆られてプロジェクトを行うのか。なぜ、過去とは違うものになろうとするのか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
+</a>
+</div>
+
+</div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+
+
+<p>出典：Mintzberg &amp; Waters (1983) "The Mind of the Strategist(s)", in S. Srivastva and Associates, <em>The Executive Mind</em>, Jossey-Bass, pp.58–83（<a href="https://mintzberg.org/sites/default/files/article/download/hm_the_mind_of_the_strategist.pdf">著者のサイトにある本のスキャン</a>で本文照合済。三つの戦略の定義 p.60）／<a href="https://doi.org/10.1016/0024-6301(94)90185-6">Mintzberg (1994)</a> "Rethinking Strategic Planning Part I", <em>Long Range Planning</em> 27(3):12–21（<a href="https://mintzberg.org/sites/default/files/article/download/rethinking_strategic_planning_1.pdf">著者のサイトにある誌面の PDF</a> で本文照合済。戦略が創発の性質を帯びる箇所 p.19）／Knight (1921) <em>Risk, Uncertainty and Profit</em>（Liberty Fund の <a href="https://www.econlib.org/library/Knight/knRUP.html">Library of Economics and Liberty にあるパブリックドメインの全文</a>で本文照合済。リスクと不確実性の区別は第 III 部第 8 章の段落 III.VIII.1、利潤と不確実性は第 III 部第 10 章の段落 III.X.33）／<a href="https://doi.org/10.1177/135050849961006">Colville, Waterman &amp; Weick (1999)</a> "Organizing and the Search for Excellence: Making Sense of the Times in Theory and Practice", <em>Organization</em> 6(1):129–148（<a href="https://web.archive.org/web/20170820222352/https://deepblue.lib.umich.edu/bitstream/handle/2027.42/68948/10.1177_135050849961006.pdf?sequence=2">ミシガン大学の機関リポジトリにあった誌面の PDF の Wayback の記録</a>（2017 年 8 月 20 日）で本文照合済。Weick 1995 の p.55 を引く箇所 p.141、部隊と地図の話は pp.141–142 で Weick 1995 の p.54 を引く、どんな地図でもよいという読みは p.142）／<a href="https://ephemerajournal.org/sites/default/files/6-2basboell-graham.pdf">Basbøll &amp; Graham (2006)</a> "Substitutes for Strategy Research: Notes on the source of Karl Weick's anecdote of the young lieutenant and the map of the Pyrenees", <em>ephemera</em> 6(2):194–204（雑誌が公開している PDF で本文照合済。話の出どころがセント＝ジェルジの語りとホルブの 1977 年の詩であること、著者らの知る限り史実として確かめられていないことは p.196）／<a href="https://doi.org/10.1037/0003-066X.54.7.480">Wegner &amp; Wheatley (1999)</a> "Apparent mental causation", <em>American Psychologist</em> 54(7):480（<a href="https://web.archive.org/web/20051215153037/http://www.wjh.harvard.edu:80/%7Ewegner/pdfs/Wegner&amp;Wheatley1999.pdf">著者のハーバード大学の頁にあった誌面の PDF の Wayback の記録</a>（2005 年 12 月 15 日）で本文照合済。要旨 p.480）／<a href="https://doi.org/10.1016/S1364-6613(03)00002-0">Wegner (2003)</a> "The mind's best trick", <em>Trends in Cognitive Sciences</em> 7(2):65（<a href="https://web.archive.org/web/20051109055505/http://www.wjh.harvard.edu:80/~wegner/pdfs/Mind%27s_Best_Trick.pdf">同じ頁にあった誌面の PDF の Wayback の記録</a>（2005 年 11 月 9 日）で本文照合済。p.65）。</p>
+
+
+<p>出典：<a href="https://kotobank.jp/word/%E9%96%8B%E7%99%BA">精選版 日本国語大辞典「開発（かいはつ）」</a>①〜⑥と補注・「開発（かいほつ）」の用例（正法眼蔵）。物事が開き始まる語義は②、明治十年前後からの読みは補注／<a href="https://kotobank.jp/word/%E9%96%8B%E7%99%BA">デジタル大辞泉「開発」</a>①〜③と補説／<a href="https://kotobank.jp/word/%E9%96%8B%E7%99%BA">日本大百科全書（ニッポニカ）「開発」</a>の develop の段（どれもコトバンクの本文で照合済・2026-11-10）。</p>
+
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

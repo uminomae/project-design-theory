@@ -17,7 +17,7 @@
 <figure class="glow-card reader-figure concept-figure" id="fig-method-design-uml" data-zoom data-zoom-title="進め方のデザインを、一つのクラスとして描いた図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 738" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="進め方のデザインを、一つのクラスとして描いた図。行う人は、プロジェクトをデザインする人。操作は二つで、並びは章の順。一つの型で選ばず、組み合わせる（向ける先は、進め方の部品の六つ。区切りの長さ・計画の置き方・決まりの示し方・決め方・不安への手当て・振り返り）、状況を見立てる（環境の側・生産の形と人数・人の側・関わる人との合意・進み具合の測り方の五つ）。左に、本文が指すページが並ぶ。">
 <rect width="100%" height="100%" fill="#ffffff"/>
-<text x="180" y="150" font-size="17" text-anchor="middle" fill="#64748b">関連（本文が指すページ）11 枚</text>
+<text x="180" y="150" font-size="17" text-anchor="middle" fill="#64748b">関連（本文が指すページ）12 枚</text>
 <text x="1180" y="150" font-size="17" text-anchor="middle" fill="#64748b">誰に・何に向けるか</text>
 <rect x="30" y="190" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="40" y="213" font-size="15" fill="#0f172a">アジャイルとは</text>
@@ -38,16 +38,19 @@
 <rect x="30" y="510" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="40" y="533" font-size="15" fill="#0f172a">計画とは</text>
 <rect x="30" y="550" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="573" font-size="15" fill="#0f172a">自我の発達段階とは</text>
+<text x="40" y="573" font-size="15" fill="#0f172a">開発とは</text>
 <rect x="30" y="590" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="612" font-size="13" fill="#0f172a">経営学の分析の枠組みを、いつ・どう使うか</text>
+<text x="40" y="613" font-size="15" fill="#0f172a">自我の発達段階とは</text>
+<rect x="30" y="630" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="652" font-size="13" fill="#0f172a">経営学の分析の枠組みを、いつ・どう使うか</text>
 <path d="M530,266 C390,266 470,407.0 330,407.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <path d="M530,266 C390,266 470,447.0 330,447.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <path d="M530,266 C390,266 470,487.0 330,487.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <path d="M530,266 C390,266 470,527.0 330,527.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <path d="M530,510 C390,510 470,567.0 330,567.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M530,510 C390,510 470,447.0 330,447.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <path d="M530,510 C390,510 470,607.0 330,607.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M530,510 C390,510 470,447.0 330,447.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M530,510 C390,510 470,647.0 330,647.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <path d="M530,510 C390,510 470,487.0 330,487.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <path d="M530,510 C390,510 470,527.0 330,527.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
 <path d="M530,218 C430,218 430,207.0 330,207.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>

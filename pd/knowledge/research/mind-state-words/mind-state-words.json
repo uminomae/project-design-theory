@@ -4,7 +4,7 @@
   "about": [
     "段階ごとの原典の記述（items）と、言葉ごとの受け取られ方の推測（readings・words）の元。サイトの組み立て（pd/scripts/build-reader-lp.py）の中で、pd/scripts/stage_table_markup.py が正本 md の印を表や箇条に置き換える（#236）。組んだ写しは mind-state-words/rendered/<名前>.md に置き、ページの最終更新の日付はその写しの履歴から取る。",
     "items は原典の記述。一つの記述を一つの項目にし、出典（source）・頁（page）・原典の見出し（heading。無いものは null）を持つ。aspect は記述の面で、名と並びは stage_table_markup.py の ASPECTS（other 自分と他人・emotion 感情・time 先の時間・rules 規則や正しさ・control 統制と不確かさ・fear 不安・おそれ・defense 防衛・org 組織）。ja は表に出す文で、段階の特徴にも根拠の列にも、この文がそのまま出る。en は英語の表が使う項目だけが持つ。同じ文を二つの面に重ねて置かない（2026-12-05）。",
-    "features は段階の特徴。items を段階ごとに、面ごとの箇条で全部並べる（文を持たない。表にしない）。本文に置くのは、まとめのページ（pd/reader/mind-state-words.html。正本 md の <!--STAGE-FEATURES-->・#stage-features）の一か所だけで、ほかのページからは小窓で呼ぶ。",
+    "features は段階の特徴。items を段階ごとに、面ごとの箇条で全部並べる（文を持たない。表にしない）。本文に置くのは、段階の記述のページ（pd/reader/stage-descriptions.html。正本 md の <!--STAGE-FEATURES-->・#stage-features）の一か所だけで、ほかのページからは小窓で呼ぶ。",
     "words は言葉ごとの表。「段階 | 根拠にした原典の記述 | 受け取られ方（推測）」の三列で、行ごとに根拠と推測を一対にする。正本 md の <!--WORD-TABLE:id--> に表を流し込み、特記事項（notes）はすぐ下の畳みに置く。出る先は page のページ（構想とは・概論・理解負債とは・共感とは・心理的安全性とは〔日英〕・感情とは）。日本語の表は、まとめのページ（<!--MIND-STATE-SUMMARY-->）にも言葉ごとの畳みで並ぶ。basis_ref のある表は、根拠を別の表の同じ行に任せて二列にする（2026-12-05・pjdhiro）。",
     "readings は推測（Claude）。text は推測の文だけを書く。basis は結んだ記述の id（items）だけを持ち、根拠の列の文は、その記述の ja・en から組む。根拠に選ぶ面は言葉ごとに自由で、面の名は ASPECTS から付く。",
     "tables は、推測の無い段階の表（不安とは・内発的動機とは・Love駆動開発〔日英〕・感情の言い表し方）と、やり方のページが段階ごとにどう読まれそうかの表（名の頭が method-。こちらの二つの列は推測）。正本 md の <!--STAGE-TABLE:名前--> に流し込む。セルは {items, text} か、文だけ。段階の番号（stages の no）と短い名（short）は、列に form: no を書いた表に出る。",
@@ -1534,6 +1534,16 @@
       "label": "気持ちと考えと体の感覚"
     },
     {
+      "id": "plu-body-1",
+      "stage": "pluralist",
+      "aspect": "emotion",
+      "source": "cg2013",
+      "page": "57",
+      "heading": "感情の扱い",
+      "ja": "（個人主義の形）体と心がつながっているという新しい感じがあり、経験が織り合わさった仕組みのようなものだと分かり始める",
+      "label": "体と心のつながり"
+    },
+    {
       "id": "str-emo-1",
       "stage": "strategist",
       "aspect": "emotion",
@@ -1552,6 +1562,16 @@
       "heading": "感情の扱い",
       "ja": "似た気持ちの細かな違いを見分ける。強い気持ちは、自分と人の中で見るべき大事なものの手がかりとして、関心の対象になる",
       "label": "強い気持ちは手がかり"
+    },
+    {
+      "id": "str-body-1",
+      "stage": "strategist",
+      "aspect": "emotion",
+      "source": "cg2013",
+      "page": "69",
+      "heading": "感情の扱い",
+      "ja": "さまざまな感覚と感情に感じ入ることが、どんな経験にも近づく道の一つになる。筋道立てた考えと、対象から離れた分析は、問題を見定めて解く全体の進め方の中に、まとめて入っている",
+      "label": "感覚と感情に感じ入る"
     },
     {
       "id": "str-trust-emo",
@@ -1582,6 +1602,16 @@
       "heading": "感情の扱い",
       "ja": "（自我への気づきの形）どんな感情も感じうるが、感じたり表したりしたそばから、その感情の確かさと適切さを問い直すことがある",
       "label": "感情の確かさを問い直す"
+    },
+    {
+      "id": "ca-body-1",
+      "stage": "construct-aware",
+      "aspect": "emotion",
+      "source": "cg2013",
+      "page": "81",
+      "heading": "感情の扱い",
+      "ja": "直観、体の状態、気持ち、夢などに触れることが増える。それらが、筋道立てた考えと同じくらい、経験の意味をつかむのに大切になりうる",
+      "label": "体の状態も知の源"
     },
     {
       "id": "uni-emo-2",
@@ -2140,6 +2170,76 @@
       "heading": null,
       "ja": "公の場で働くことを選ぶとき、磨かれた人間関係のスキル（fine-tuned interpersonal skills）と、ほかの人の複雑で動いていく人柄への洞察を頼りにすることが多い",
       "label": "磨かれたスキルと洞察"
+    },
+    {
+      "id": "ex-self-1",
+      "stage": "expert",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "35",
+      "heading": null,
+      "ja": "自分を、少し離れた所から対象として見ることが初めてでき、自分と人のふるまいを振り返り始める。ただし、この力はまだ芽生えたばかりで、関心の多くは外に向いている",
+      "label": "自分を対象として見始める"
+    },
+    {
+      "id": "ach-self-1",
+      "stage": "achiever",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "45",
+      "heading": null,
+      "ja": "自分を対象として見る見方と、人生を時とともに変わるものとして見る見方が十分に育ち、ほんとうに自分の内を省みるようになる",
+      "label": "自分の内を省みる"
+    },
+    {
+      "id": "pl-self-1",
+      "stage": "pluralist",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "55",
+      "heading": null,
+      "ja": "文化に気づかずに埋め込まれていた所から、それを見る側へ移る。この移り方は、解き放たれることでも、戸惑うことでもありうる",
+      "label": "文化を見る側へ移る"
+    },
+    {
+      "id": "pl-self-2",
+      "stage": "pluralist",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "55",
+      "heading": null,
+      "ja": "（個人主義の形）自分の信じていることを意識して吟味し、前提を試せるようになりうる",
+      "label": "自分の信じることを吟味する"
+    },
+    {
+      "id": "st-self-1",
+      "stage": "strategist",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "64",
+      "heading": null,
+      "ja": "気づきが広がり、動くときに使う情報の道がさらに増える。力の動き（物理的なものも、そうでないものも）をしばしば意識し、長い時間の中でしか現れない型に気づく",
+      "label": "広がった気づき"
+    },
+    {
+      "id": "ca-self-1",
+      "stage": "construct-aware",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "82",
+      "heading": null,
+      "ja": "（自我への気づきの形）考えや気持ちが来ては去るのを、向きを変えようとせずに見届けている、と前の段階の人より多く報告する。ただし長くは続かず、評価し裁いたとたんに途切れる",
+      "label": "考えや気持ちの行き来を見届ける"
+    },
+    {
+      "id": "un-self-1",
+      "stage": "unitive",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "86–87",
+      "heading": null,
+      "ja": "意識して向ける注意や、ほかの段階の気がかりなしに、経験を見届けられる。気づきに入ってくるものに、とらわれずに波長を合わせる",
+      "label": "とらわれずに見届ける"
     }
   ],
   "readings": [
@@ -5295,6 +5395,201 @@
           "un-oth-2"
         ]
       }
+    },
+    {
+      "id": "mind-body-between-self-protective",
+      "word": "mind-body-between",
+      "stage": "self-protective",
+      "text": "間として見えるより、気分が悪い、腹が立つ、のような、ひとまとまりの具合として受け取られるのかもしれない。図の門や輪より、いまの具合が誰のせいで、どうすれば楽になるかに、目が向くのかもしれない",
+      "basis": {
+        "items": [
+          "sp-emo-2",
+          "sp-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-conformist",
+      "word": "mind-body-between",
+      "stage": "conformist",
+      "text": "体の調子がよければ気持ちも明るい、のような、周りでよく言われる言い方で受け取られるのかもしれない。受け入れられにくい気持ちが体に出ていても、自分のこととしては言われにくいのかもしれない",
+      "basis": {
+        "items": [
+          "conf-emo-2",
+          "conf-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-expert",
+      "word": "mind-body-between",
+      "stage": "expert",
+      "text": "体は体、気持ちは気持ちと分けて、どの仕組みの説明が正しいかの話として受け取られるのかもしれない。図は、自分の専門の基準で正しいかを確かめる相手に見えるのかもしれない",
+      "basis": {
+        "items": [
+          "exp-emo-3",
+          "ex-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-achiever",
+      "word": "mind-body-between",
+      "stage": "achiever",
+      "text": "測って確かめられる、原因と結果のつながりとして受け取られるのかもしれない。仕組みが分かれば、体調や気持ちを整えて目標に生かせるもの、に見えるのかもしれない",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-pluralist",
+      "word": "mind-body-between",
+      "stage": "pluralist",
+      "text": "説明される仕組みより、今ここで感じられるつながりとして受け取られるのかもしれない。気持ちと考えと体の感覚が影響し合う、という自分の体験に近く、部品に分けた図は、分けすぎに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "plu-emo-2",
+          "plu-body-1"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-strategist",
+      "word": "mind-body-between",
+      "stage": "strategist",
+      "text": "感じることと、筋道立てて考えることの、両方から近づくものとして受け取られるのかもしれない。図は、強い気持ちが何を知らせているのかを見る、手がかりの一つになるのかもしれない",
+      "basis": {
+        "items": [
+          "str-body-1",
+          "str-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-construct-aware",
+      "word": "mind-body-between",
+      "stage": "construct-aware",
+      "text": "体の状態は、考えと同じくらい頼りになる知らせとして受け取られるのかもしれない。一方で、心と身体に分ける言葉も、間を描いた図も、人が組み立てたものに見え、描いたそばから崩したくなるのかもしれない",
+      "basis": {
+        "items": [
+          "ca-body-1",
+          "ca-dismantle"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-unitive",
+      "word": "mind-body-between",
+      "stage": "unitive",
+      "text": "「心」も「身体」も「間」も、境の無い所に人が引いた区切りとして受け取られるのかもしれない。区切りは、通じ合うために要るものとして、そのまま使われるのかもしれない",
+      "basis": {
+        "items": [
+          "uni-emo-2",
+          "un-names"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-self-protective",
+      "word": "consciousness",
+      "stage": "self-protective",
+      "text": "意識は、相手に気を配り、すきを見せないこととして受け取られるのかもしれない。自分の内を見ようという誘いは、弱みを知られることに感じられるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-emo-1",
+          "sp-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-conformist",
+      "word": "consciousness",
+      "stage": "conformist",
+      "text": "意識は、「意識が高い」のように、周りが良しとする心がけのこととして受け取られるのかもしれない。自分の内に合わない気持ちがあることは、まだ意識の話に入ってこないのかもしれない",
+      "basis": {
+        "items": [
+          "conf-uncert",
+          "conf-emo-1",
+          "conf-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-expert",
+      "word": "consciousness",
+      "stage": "expert",
+      "text": "意識は、正しい説明が一つある、専門の問題として受け取られるのかもしれない。自分の内を見ることより、どの説が正しいかに目が向くのかもしれない",
+      "basis": {
+        "items": [
+          "ex-self-1",
+          "ex-rules",
+          "exp-emo-3"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-achiever",
+      "word": "consciousness",
+      "stage": "achiever",
+      "text": "意識は、自分を振り返り、良くしていくための力として受け取られるのかもしれない。何が分かっていないかより、どう使えるかが問われるのかもしれない",
+      "basis": {
+        "items": [
+          "ach-self-1",
+          "ach-society"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-pluralist",
+      "word": "consciousness",
+      "stage": "pluralist",
+      "text": "意識は、人と文化によって違って現れる、その人の体験として受け取られるのかもしれない。一つの定義に決めることは、ほかの体験を落とすことに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-self-1",
+          "pl-self-2",
+          "plu-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-strategist",
+      "word": "consciousness",
+      "stage": "strategist",
+      "text": "意識は、自分と人と場の動きに、いくつもの道で気づいていくこととして受け取られるのかもしれない。論ごとの違いは、選んで一つにするより、比べてまとめる材料に見えるのかもしれない",
+      "basis": {
+        "items": [
+          "st-self-1",
+          "st-rules"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-construct-aware",
+      "word": "consciousness",
+      "stage": "construct-aware",
+      "text": "意識という語も、見ている自分も、人が作った区切りとして見えるのかもしれない。語で言い当てようとするほど、見届けていた経験から離れると感じるのかもしれない",
+      "basis": {
+        "items": [
+          "ca-self-1",
+          "ca-rules"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-unitive",
+      "word": "consciousness",
+      "stage": "unitive",
+      "text": "意識は、誰かが持っているものというより、来るものを見届けている、その開かれた場のこととして受け取られるのかもしれない。名を付ける要りようは認めたまま、名の無い所も含めて見るのかもしれない",
+      "basis": {
+        "items": [
+          "un-self-1",
+          "un-names"
+        ]
+      }
     }
   ],
   "tables": {
@@ -5978,7 +6273,7 @@
         },
         {
           "stage": "conformist",
-          "reading": "ページの種類の分け方を、決まった型として受け取る。設計の語や二つのたとえを、場にそぐわないと感じることもある",
+          "reading": "ページの種類の分け方を、決まった型として受け取る。設計の語や、[ゲームワールドモデル](site-game-world.html)と[魔導書](site-grimoire.html)の二つのたとえを、場にそぐわないと感じることもある",
           "use": "種類の表や辞書の表を、ページを探すときの対応表として、そのまま使える"
         },
         {
@@ -5994,7 +6289,7 @@
         {
           "stage": "pluralist",
           "reading": "四つの見方と二つのたとえを、どれも等しく成り立つ見方として並べて楽しむ",
-          "use": "同じ repo が、見る側によって別のシステムに見えることを確かめる例として使える"
+          "use": "同じリポジトリが、見る側によって別のシステムに見えることを確かめる例として使える"
         },
         {
           "stage": "strategist",
@@ -6009,7 +6304,7 @@
         {
           "stage": "unitive",
           "reading": "四つの見方も、たとえも、ほかの段階の読みも、一つの全体の中にあるものとして、見守るように読む。どれか一つを正しいと選ばない",
-          "use": "どの読みも、同じ一つの repo の別の顔として、そのまま受け取れる"
+          "use": "どの読みも、同じ一つのリポジトリの別の顔として、そのまま受け取れる"
         }
       ]
     },
@@ -6301,7 +6596,7 @@
     },
     {
       "id": "susumekata",
-      "page": "susumekata",
+      "page": "what-is-project-design",
       "lang": "ja",
       "term": "プロジェクトデザイン",
       "yomi": "ぷろじぇくとでざいん",
@@ -6362,7 +6657,7 @@
         "reading": "説明し直しても届かないわけと、聞けるようになるもの（推測）"
       },
       "notes": [
-        "根拠は、第一章の段階の表（「プロジェクトデザイン」の受け取られ方）と同じ、クック＝グロイター（2013 年）が段階ごとに書いた不安・おそれで、同じ記述を二度並べないよう、根拠の列を省いています。「進め方から見直そう」がどう聞こえうるかは、第一章の表の推測の列にあたります。この表の推測の列は、同じ段階の根拠からこのページが推測したもので、説明し直しても届かないわけと、何が失われないと分かれば聞けるか、の二つを一つの欄に並べています。ユニティブは、原典が主な不安を挙げていないので、ほかの面の記述を根拠にしています。",
+        "根拠は、「プロジェクトデザイン」の受け取られ方の表と同じ、クック＝グロイター（2013 年）が段階ごとに書いた不安・おそれで、同じ記述を二度並べないよう、根拠の列を省いています。「進め方から見直そう」がどう聞こえうるかは、その表の推測の列にあたります。この表の推測の列は、同じ段階の根拠からこのページが推測したもので、説明し直しても届かないわけと、何が失われないと分かれば聞けるか、の二つを一つの欄に並べています。ユニティブは、原典が主な不安を挙げていないので、ほかの面の記述を根拠にしています。",
         "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
       ],
       "rows": [
@@ -6815,7 +7110,7 @@
       "notes": [
         "同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「[発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)」の章「同じ言葉が、段階で違って受け取られる」）。この表は、その仮説を「共感」の語に当てたものです。",
         "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、自分と他人の境に触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠を「共感」の語に当てた Claude の推測です。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
-        "この章で見た発達の原典のどれも、同じ「共感」の語が、段階ごとに違うものを指す、とは書いていません。原典が書いているのは、段階ごとに自分と他人の境の持ち方が違うことと、共感する力が増すのは多元の段階だ、のように、段階の説明の中で共感の語を使うところまでです。",
+        "「共感とは」で見た発達の原典のどれも、同じ「共感」の語が、段階ごとに違うものを指す、とは書いていません。原典が書いているのは、段階ごとに自分と他人の境の持ち方が違うことと、共感する力が増すのは多元の段階だ、のように、段階の説明の中で共感の語を使うところまでです。",
         "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
       ],
       "rows": [
@@ -6866,7 +7161,7 @@
         "reading": "「心理的安全性を高めよう」がどう聞こえやすいか（推測）"
       },
       "notes": [
-        "根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた不安・おそれと防衛に、一部の段階について書いた、引き寄せられる組織の記述を足したものです。推測の列は、研究に書かれたものではありません。根拠の列と、このページの第四部の章「受け取り方のずれ」をもとに、Claude が整理したものです。順応の段階で、大きな存在に受け入れられ、守られることを求める、という点だけは、クック＝グロイターが書いています（p.34）。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
+        "根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた不安・おそれと防衛に、一部の段階について書いた、引き寄せられる組織の記述を足したものです。推測の列は、研究に書かれたものではありません。根拠の列と、「心理的安全性とは」の第四部の章「受け取り方のずれ」をもとに、Claude が整理したものです。順応の段階で、大きな存在に受け入れられ、守られることを求める、という点だけは、クック＝グロイターが書いています（p.34）。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
         "段階ごとに人が引き寄せられる組織の記述はありますが、その組み合わせで組織がよく機能することを確かめた研究は、調べた範囲では見当たりませんでした。",
         "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
       ],
@@ -7896,6 +8191,112 @@
         {
           "stage": "unitive",
           "reading": "interpersonal-skills-unitive"
+        }
+      ],
+      "kind": "adapter"
+    },
+    {
+      "id": "mind-body-between",
+      "page": "consciousness-hypothesis",
+      "lang": "ja",
+      "term": "心と身体の間",
+      "yomi": "こころとからだのあいだ",
+      "title": "「心と身体の間」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「心と身体の間」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、体の感覚と、気持ちと、考えの扱いに触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠を「心と身体の間」の語に当てた Claude の推測です。",
+        "原典が、体と心のつながりを名指して書いているのは、多元の段階（個人主義の形・p.57）です。順応・専門家・達成者の説明には、体と心のつながりを名指した所が見つからなかったので、気持ちの扱い方や、確かめ方の記述を根拠にしました。",
+        "著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "mind-body-between-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "mind-body-between-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "mind-body-between-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "mind-body-between-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "mind-body-between-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "mind-body-between-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "mind-body-between-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "mind-body-between-unitive"
+        }
+      ],
+      "kind": "adapter"
+    },
+    {
+      "id": "consciousness",
+      "page": "consciousness",
+      "lang": "ja",
+      "term": "意識",
+      "yomi": "いしき",
+      "title": "「意識」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「意識」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、自分の内をどこまで見るか、見ている自分をどう見るかに触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠を「意識」の語に当てた Claude の推測です。",
+        "原典は、段階ごとに「意識」という語がどう受け取られるかを書いたものではありません。原典では、consciousness の語が、発達そのものを指すことも、気づきに入ってくるものの場を指すこともあります。",
+        "著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "consciousness-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "consciousness-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "consciousness-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "consciousness-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "consciousness-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "consciousness-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "consciousness-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "consciousness-unitive"
         }
       ],
       "kind": "adapter"

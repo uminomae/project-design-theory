@@ -38,7 +38,7 @@
     <meta name="pd-dita-type" content="pdSiteGuide">
     <meta name="pd-dita-note" content="読む：pdSiteGuide：四つの見方（ナレッジタイプ・C4・UML・DITA）の答えと、並べて分かること二つ、pjdhiro の三つの読み（設計図書・PM への武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方の表">
     <meta name="pd-adapts-hub" content="このサイトを複眼で読む">
-    <meta name="pd-adapts-members" content="reader/site-architecture.html | reader/site-c4.html | reader/site-uml.html | reader/site-dita.html">
+    <meta name="pd-adapts-members" content="reader/site-knowledge-type.html | reader/site-c4.html | reader/site-uml.html | reader/site-dita.html">
     <title>このサイトを複眼で読む | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/site-multiview.html">
     <link rel="icon" href="../favicon.ico">
@@ -104,12 +104,10 @@
                 注記：まだ途中のページです。
             </div>
             <header class="reader-hero">
-                <h1>このサイトを複眼で読む <span class="reader-version" data-reader-version="1.008" title="版。直すたびに 0.001 上がります">ver. 1.008</span></h1>
+                <h1>このサイトを複眼で読む <span class="reader-version" data-reader-version="1.009" title="版。直すたびに 0.001 上がります">ver. 1.009</span></h1>
                 <p class="reader-subtitle">四つの見方と三つの読みを並べて分かること</p>
             </header>
             <article class="reader-article prose-block">
-<!-- 工事中（2026-12-19）。reader/site-multiview.html に組み立てる（noindex）。種類はアダプタ（adapter）。「このサイトのページの種類」の章を、言葉を変えずに移した（設計書 §8.3 の組み直しの手順・三枚目）。図の向きの語（「上の」）だけ、元のページの名に替えた。 -->
-
 <div class="reader-lead glow-card" id="site-multiview-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、Claude が自分で、ページの種類の分け方・C4・UML・DITA の四つの見方と pjdhiro の三つの読みをつなぎ、並べて読んでいます。</p>
 <p>問い：四つの見方を並べると、一つの見方では見えない何が分かるのでしょうか。</p>
@@ -125,7 +123,7 @@
 <p>並べると、二つのことが分かります。一つは偏りの重なりで、DITA で語の説明と原典の訳が多いことは、ナレッジタイプでライブラリが多いことを、中身の形の側から見たものかもしれません。もう一つは分け方の限りで、ナレッジタイプと DITA は一枚に一つの種類や型を当てますが、UML で見ると半分を超えるページが二つ以上の面で働いており、そのほかの働きは数に出てきません。</p>
 </div>
 
-<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>一つに丸めない：まとめの章の三つの側（作る側・使う側・住む側）と、段階ごとの持ち帰りは、偏りの違う別々の見方として置いています。<a href="three-axes.html">三つの軸で照らす</a>（互いに遠い三つの見方から照らし、三つが引き合う所として指すこと）ための並べ方です。どれか一つに寄せて、設計の文書、PM の道具集、ゲームのたとえ、とだけ読まないでください。一つの平均に押し込まず、あいだの緊張を保ったまま、推論に使ってください。</li></ul></details>
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>一つに丸めない：章「複眼で読むと分かること」の三つの側（作る側・使う側・住む側）と、段階ごとの持ち帰りは、偏りの違う別々の見方として置いています。<a href="three-axes.html">三つの軸で照らす</a>（互いに遠い三つの見方から照らし、三つが引き合う所として指すこと）ための並べ方です。どれか一つに寄せて、設計の文書、PM の道具集、ゲームのたとえ、とだけ読まないでください。一つの平均に押し込まず、あいだの緊張を保ったまま、推論に使ってください。</li></ul></details>
 
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
 <details class="sec" id="複眼で読むと分かること" open><summary><h2 class="sec-h2">複眼で読むと分かること</h2></summary><div class="secbody">
@@ -208,13 +206,13 @@
 <p>もう一つは、分け方の限りです。ナレッジタイプと DITA は、一枚に一つの種類や型を当てます。UML で見ると、半分を超えるページが二つ以上の面で働いています。一枚に当てた一つの種類は、そのページの主な働きです。ほかの働きは、その数には出てきません。</p>
 <p>一枚のページには、四つの見方の印が同時に付いています。このサイトでは、それらをまとめて、ページのメタデータ（知識管理の道具でいうプロパティ）と呼びます。入るのは、ナレッジタイプの種類と置き場、DITA の型、UML の印、C4 の部品、書き手と状態の印です。どれも同じ一枚に付いていて、一つを選ぶと残りが消える、というものではありません。UML の語の Property（クラスの属性と関連の端）とは別のものです。ページが形にする概念の性質も、メタデータとは別の層にあります。</p>
 <p>読み方：どの読みで持ち帰っても、かまいません。pjdhiro は、どれも正解だと見ています。</p>
-<p>pjdhiro は、この repo を、三つの向きから読みます。三つの名前は pjdhiro の言葉で、説明は Claude の読みです。</p>
+<p>pjdhiro は、このリポジトリを、三つの向きから読みます。三つの名前は pjdhiro の言葉で、説明は Claude の読みです。</p>
 <ul>
 <li>設計図書：作る側（設計者）から見た読みです。このサイトというシステムが、どんな部品でできて、どうつながるかを描きます。「<a href="site-architecture.html">このサイトのページの種類</a>」から案内する四つの見方の図が、これに当たります。</li>
 <li>プロジェクトマネージャーへの武器供給：使う側（プロジェクトマネージャー）から見た読みです。読んだ人が、自分のプロジェクトで手に取れる道具の棚です。</li>
 <li>ゲームワールドモデル：住む側（全員）から見た読みです。「<a href="site-game-world.html">このサイトをゲームワールドモデルで読む</a>」の図が、これに当たります。</li>
 </ul>
-<p>見方によって、この repo は三つのシステムの働きを同時に包んでいます。</p>
+<p>見方によって、このリポジトリは三つのシステムの働きを同時に包んでいます。</p>
 <p>このサイトは、pjdhiro の個人のナレッジマネジメントでもあります。今も動いていて、不確かな探索の途中のものも入っています。工事中のページや、まだ確かめていない見立ても、同じ棚に並んでいます。</p>
 <p>発達の段階ごとに、四つの見方とたとえがどう読まれそうかと、その読みのまま使える所を並べます。段階の呼び名は、読み物「<a href="developmental-stages.html#発達の段階は一般にどう分けられているか" data-source-note="stage-names">自我の発達段階とは</a>」の表によります。中の二列は Claude の推測です。どの段階の読みも、そのまま使えます。</p>
 <div class="tablefit cols-3">
@@ -240,7 +238,7 @@
 </tr>
 <tr>
 <td data-label="段階">順応（3）</td>
-<td data-label="どう読みそうか">ページの種類の分け方を、決まった型として受け取る。設計の語や二つのたとえを、場にそぐわないと感じることもある</td>
+<td data-label="どう読みそうか">ページの種類の分け方を、決まった型として受け取る。設計の語や、<a href="site-game-world.html">ゲームワールドモデル</a>と<a href="site-grimoire.html">魔導書</a>の二つのたとえを、場にそぐわないと感じることもある</td>
 <td data-label="その読みで使える所">種類の表や辞書の表を、ページを探すときの対応表として、そのまま使える</td>
 </tr>
 <tr>
@@ -256,7 +254,7 @@
 <tr>
 <td data-label="段階">多元（4/5）</td>
 <td data-label="どう読みそうか">四つの見方と二つのたとえを、どれも等しく成り立つ見方として並べて楽しむ</td>
-<td data-label="その読みで使える所">同じ repo が、見る側によって別のシステムに見えることを確かめる例として使える</td>
+<td data-label="その読みで使える所">同じリポジトリが、見る側によって別のシステムに見えることを確かめる例として使える</td>
 </tr>
 <tr>
 <td data-label="段階">戦略家（5）</td>
@@ -271,7 +269,7 @@
 <tr>
 <td data-label="段階">ユニティブ（6）</td>
 <td data-label="どう読みそうか">四つの見方も、たとえも、ほかの段階の読みも、一つの全体の中にあるものとして、見守るように読む。どれか一つを正しいと選ばない</td>
-<td data-label="その読みで使える所">どの読みも、同じ一つの repo の別の顔として、そのまま受け取れる</td>
+<td data-label="その読みで使える所">どの読みも、同じ一つのリポジトリの別の顔として、そのまま受け取れる</td>
 </tr>
 </tbody>
 </table></div>

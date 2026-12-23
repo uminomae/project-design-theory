@@ -150,6 +150,9 @@
   "reader/design.html": [
    "class"
   ],
+  "reader/development.html": [
+   "class"
+  ],
   "reader/developmental-stages.html": [
    "class"
   ],
@@ -291,6 +294,9 @@
   "reader/kousou.html": [
    "class"
   ],
+  "reader/lack.html": [
+   "class"
+  ],
   "reader/ldd-concept.html": [
    "class"
   ],
@@ -300,8 +306,14 @@
   "reader/ldd-creation.html": [
    "class"
   ],
+  "reader/ldd-development.html": [
+   "interface"
+  ],
   "reader/ldd-input.html": [
    "operations"
+  ],
+  "reader/ldd-love.html": [
+   "class"
   ],
   "reader/ldd-physics-en.html": [
    "class"

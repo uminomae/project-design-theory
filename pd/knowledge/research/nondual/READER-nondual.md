@@ -246,7 +246,7 @@ I は me を呼び出し、me に応えます。応える側の I は、me が�
 
 <details><summary>出典</summary>
 
-出典：Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin（第 6 章 Type Four。電子書籍で本文照合済。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso)で読める）。気づきと気づきを越えることの張り合いと霊感の瞬間は pp.135–136。訳は Claude。
+出典：Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin（第 6 章 Type Four。電子書籍で本文照合済。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso)で読める。頁は Internet Archive の印刷版の走査で照らした）。気づきと気づきを越えることの張り合いと霊感の瞬間は pp.136–137。訳は Claude。
 
 </details>
 
@@ -363,7 +363,7 @@ I は me を呼び出し、me に応えます。応える側の I は、me が�
 
 <details><summary>出典</summary>
 
-出典：『般若波羅蜜多心経』玄奘訳（大正蔵 8 巻 No.251、848 頁下段 7〜8 行「色不異空。空不異色。色即是空。空即是色。」。[SAT 大正新脩大藏經テキストデータベース](https://21dzk.l.u-tokyo.ac.jp/SAT2018/T0251.html)の本文で本文照合済。句点は大正蔵の印刷のとおり）。『維摩詰所説経』鳩摩羅什訳、入不二法門品第九（大正蔵 14 巻 No.475、551 頁上段 19〜22 行の喜見菩薩「色、色空為二。色即是空，非色滅空，色性自空」。[CBETA の電子テキスト](https://cbetaonline.dila.edu.tw/zh/T0475_002)で本文照合済）。
+出典：『般若波羅蜜多心経』玄奘訳（大正蔵 8 巻 No.251、848 頁下段 7〜8 行「色不異空。空不異色。色即是空。空即是色。」。[SAT 大正新脩大藏經テキストデータベース](https://21dzk.l.u-tokyo.ac.jp/SAT2018/T0251.html)の本文で本文照合済。句点は SAT の本文のとおり）。『維摩詰所説経』鳩摩羅什訳、入不二法門品第九（大正蔵 14 巻 No.475、551 頁上段 19〜22 行の喜見菩薩「色、色空為二。色即是空，非色滅空，色性自空」。[CBETA の電子テキスト](https://cbetaonline.dila.edu.tw/zh/T0475_002)で本文照合済）。
 
 </details>
 

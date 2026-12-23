@@ -3,7 +3,7 @@
 <div class="reader-lead glow-card" id="ag-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いに Claude が原典を調べて答え、アジャイルという語を解説しています。</p>
 <p>問い：アジャイルとは何を指し、どこから来た語なのでしょうか。</p>
-<p>今のところの答え：2001 年の宣言で、軽量の開発手法の提唱者たちがまとめて名乗った名で、代表のスクラムの名は竹内と野中の 1986 年の論文から来ています。</p>
+<p>今のところの答え：2001 年の宣言で、軽量の開発手法の提唱者たちがまとめて名乗った名で、代表のスクラムの名は、竹内と野中の 1986 年の論文を挙げて、ラグビーのスクラムから付けられました。</p>
 <p>骨格：一旦の定義を先に置き、これまでの言われ方と語の来歴、語が切り出されたわけと陰に隠れる事柄を見て、このサイトの中で指すものへと進みます。</p>
 </div>
 
@@ -51,7 +51,7 @@
 <!--CP:sayings-->
 <!--OPEN-->
 
-<a id="ag-sayings"></a>下の表は、読んだ原典から、アジャイルが何として言われてきたかを並べたものです。「何として言ったか」の列は、原典の言葉をこのページが短くしたものです。
+<a id="ag-sayings"></a>下の表は、読んだ原典から、アジャイルが何として言われてきたかを並べたものです。「アジャイルを何として言ったか」の列は、原典の言葉をこのページが短くしたものです。
 
 <div class="tablefit cols-2">
 
@@ -131,6 +131,7 @@
 - シュエイバー 1995（§2・写しの p. 2）：「We call the approach the SCRUM methodology (see Takeuchi and Nonaka, 1986), after the SCRUM in rugby」<br>訳：私たちは、この進め方をスクラムの方法論と呼ぶ（竹内と野中、1986 年を見よ）。ラグビーのスクラムにちなむ。
 - サザーランド 2004：「What intrigued us was Hirotaka Takeuchi and Ikujiro Nonaka's description of the team-building process for setting up and managing a SCRUM」<br>訳：私たちの気を引いたのは、竹内弘高と野中郁次郎が書いた、スクラムを組み、動かすための、チームづくりの進め方だった。
 - スクラムガイド 2020（歴史）：「Ken Schwaber and Jeff Sutherland first co-presented Scrum at the OOPSLA Conference in 1995.」
+- スクラムガイド 2020（目的）：「We wrote the first version of the Scrum Guide in 2010」<br>訳：私たちは、2010 年にスクラムガイドの最初の版を書いた。
 
 </details>
 

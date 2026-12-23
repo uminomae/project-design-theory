@@ -92,6 +92,9 @@ page	ldd-physics-en	-	reader/ldd-physics-en.html	英語版
 page	ldd-unconscious	-	reader/ldd-unconscious.html	Love駆動開発の章を分けたもの。区分は元のページの行に入れたまま
 page	ldd-unconscious-en	-	reader/ldd-unconscious-en.html	英語版
 page	ldd-concept	-	reader/ldd-concept.html	Love駆動開発の章を分けたもの。区分は元のページの行に入れたまま
+page	ldd-love	-	reader/ldd-love.html	Love駆動開発の章を分けたもの。区分は元のページの行に入れたまま
+page	ldd-development	-	reader/ldd-development.html	Love駆動開発の章を分けたもの。区分は元のページの行に入れたまま
+page	development	-	reader/development.html	開発という語を定義する標準ライブラリの概念（工事中のため、区分は中身が入ってから当てる）
 page	ldd-input	-	reader/ldd-input.html	Love駆動開発の章を分けたもの。区分は元のページの行に入れたまま
 page	ldd-practice	-	reader/ldd-practice.html	Love駆動開発の章を分けたもの。区分は元のページの行に入れたまま
 page	love-driven-dev-refs	-	reader/love-driven-dev-refs.html	Love駆動開発の出典の一覧。中身は元のページの側
@@ -181,6 +184,7 @@ page	looking-closer	13010 16010	reader/looking-closer.html	電子の大きさ・
 page	consciousness	01010	reader/consciousness.html	意識の概念の分け方（Block・Seth・Metzinger ほか。Claude の読み・2026-12-22）
 page	consciousness-hypothesis	-	reader/consciousness-hypothesis.html	意識の働きの仮説を図で並べる概念（工事中のため、区分は中身が入ってから当てる）
 page	survival-trust-signals	-	reader/survival-trust-signals.html	世界の切り取り方を生存と信頼の二つの値で見る概念（工事中のため、区分は中身が入ってから当てる）
+page	lack	-	reader/lack.html	何が足りないのかを言えないまま感じる欠けの概念（工事中のため、区分は中身が入ってから当てる）
 page	julia-set	12020	reader/julia-set.html	複素力学系：ジュリア集合の定義・臨界点・別の式に現れるマンデルブロ集合の写し（Claude の読み・2026-12-22）
 page	quantum-field-theory	16010	reader/quantum-field-theory.html	場をもとに置き粒子を場の励起として描く枠組み・粒子の数が保たれないこと・スピンと統計（Claude の読み・2026-12-21）
 page	negative-capability	02030	reader/negative-capability.html	キーツの書簡（Claude の読み・2026-11-28）

@@ -5,7 +5,7 @@
 <p>このページは、pjdhiro が物事を見るときに使っている思考の枠組みを、Claude が「創造とは」の記録と照らしてまとめ、創造の現状分析フレームワークとして解説しています。</p>
 <p>問い：物事が生まれる動きを、どんな語で見ればよいのでしょうか。</p>
 <p>今のところの答え：場・波・縁・渦・束という五つの語を見る枠として持ち、目の前の物事に当てて、いま起きていることを捉えます。</p>
-<p>骨格：定義と五つの語から始め、さまざまな分野の物事に当ててみて、最後に、この語の来歴と近い概念との違いを見ます。</p>
+<p>骨格：定義と五つの語から始め、さまざまな分野の物事に当ててみて、最後に、人にどう受け取られうるかと、使うときの注意を見ます。</p>
 </div>
 
 創造の現状分析フレームワークを、目の前の物事に当てるやり方を探していた方には、やり方のページがあります。
@@ -61,12 +61,13 @@
 <p>五つの語の中身は、「創造とは」の創造の五段階と同じです。創造には段階がある、という仮説とその検証は「創造とは」が持ち、このページは、語を枠として使うことを持ちます。</p>
 </div>
 <!--UML:attr 持たないもの | 段階の仮説の検証（「創造とは」が持つ）-->
+<!--UML:assoc 創造の五段階 | 同じ語の、仮説としての使い方-->
 
 ### 五つの語と、当てるときの見極め
 
 <div id="cf-words-doc">
 
-<a id="cf-words"></a>五つの語の定義は、「創造とは」の暫定の定義から写しました（「[創造の五段階](../cs/reader/five-stages.html)」）。
+<a id="cf-words"></a>五つの語は、pjdhiro の体感から来たもので、「創造とは」が 30 の分野を調べる前からありました。定義は、「創造とは」の暫定の定義から写しました（「[創造の五段階](../cs/reader/five-stages.html)」）。
 
 <figure class="glow-card reader-figure" data-zoom data-zoom-title="創造の五段階 — 構造とプロセス（Ver.1.3）"><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の五段階：構造とプロセス（Five Stages of Creation）。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3。「創造とは」の図）</figcaption></figure>
 
@@ -94,15 +95,6 @@
   <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/0AiRpK3u9OeM37Wsdkk8eJ" title="Spotifyで聴く AKINO「創聖のアクエリオン」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
 </aside>
 
-### フレームワークの、二つの意味
-
-ここでいうフレームワークは、二つの意味を持ちます。
-
-- 論どうしを並べて比べるための、共通の語の組です（McGinnis と Ostrom の意味）。
-- 物事を表に当てて見て、収まらない所を「その他」として残す、最後まで決まりきらない枠です（フレームワーク法の意味）。
-
-どちらの意味でも、枠は先を当てることも、因果を置くこともしません。
-
 ### 枠の語は、これから直されていく
 
 今の枠は、創造の構造の今の解釈で組んでいます。今の解釈は、五つの段です。創造の構造がどうなっているかは探索の途中で、五つの段なのかどうかも、これから直されていきます。構造の解釈が直されれば、枠の語も、それに合わせて直します。
@@ -112,19 +104,17 @@
 <!--CP:shadow-details-->
 <!--OPEN-->
 
-<a id="cf-details"></a>取り違えやすい所を、三つ挙げます。
+<a id="cf-details"></a>取り違えやすい所を、二つ挙げます。
 
 <div class="tablefit cols-2 ks-stack">
 
 | こう読まれやすい | 実際は |
 |---|---|
 | この先に何が起きるかを当てる道具 | いまどこで何が起きているかを見るための語です |
-| 物事を五つの箱に振り分けるもの | 五つの段は同時に走り、入り込み合う、と「創造とは」は書いています。どの段にも収まらない所が出ることもあります |
 | 何にでも当てはまるので、正しい枠 | 当てはまることは、枠が正しい証ではありません。当てはまらない所を探すために、30 の分野の調べがあります |
 
 </div>
 <!--UML:constraint 枠を、先を当てる道具と読まない-->
-<!--UML:constraint 枠を、物事を五つに振り分ける箱と読まない-->
 <!--UML:constraint 何にでも当てはまることを、正しさの証と読まない-->
 
 ### スケールと入れ子
@@ -138,8 +128,6 @@
 
 </div>
 
-🚧 ほかの細かな事柄は、工事中です。
-
 <!--TURN-->
 
 第一部では、五つの語と、取り違えやすい所を見ました。第二部では、五つの語を、さまざまな物事に当ててみます。
@@ -152,19 +140,21 @@
 
 <!--OPEN-->
 
-<a id="cf-range"></a>同じ五つの語を、細胞から組織まで、七つの物事に当てます。原典が五つの段で書いているわけではありません。論の記述を五つの段に当てたのは Claude です。
+<a id="cf-range"></a>同じ五つの語を、細胞から思考、組織まで、九つの物事に当てます。原典が五つの段で書いているわけではありません。論の記述を五つの段に当てたのは Claude です。
 
 <div class="tablefit cols-3 ks-stack">
 
 | 物事 | 何と何が出会うか（縁） | 何がまとまるか（渦） |
 |---|---|---|
-| 1　受精 | 精子と、卵 | 膜が融け合い、一つの細胞になる |
-| 2　般若心経 | 色と、空 | 二つが見分けられるのに、一つであるかのように言われる |
-| 3　国生み | 伊耶那岐と、伊耶那美 | 二柱が交わり、島を生む |
-| 4　場の量子論 | 電子の場と、光の場 | 電子が一つある状態 |
-| 5　ジュリア集合 | 値が遠くへ飛ばない出発点と、飛んでいく出発点 | `c` によっては、回りながら一点へ寄っていく値 |
-| 6　散逸構造 | 浮力と、それを抑える粘性・熱伝導（Rayleigh の模型） | 層が細胞に分かれた秩序 |
-| 7　チームの中間点 | 古い型と、新しい見方 | 課題を仕上げたチームの、新しい計画への合意 |
+| [1　受精](#cf-fertilization) | 精子と、卵 | 膜が融け合い、一つの細胞になる |
+| [2　般若心経](#cf-heart-sutra) | 色と、空 | 二つが見分けられるのに、一つであるかのように言われる |
+| [3　国生み](#cf-kuniumi) | 伊耶那岐と、伊耶那美 | 二柱が交わり、島を生む |
+| [4　☯︎（太極図）](#cf-taiji) | 陰と、陽 | 動と静が互いの根となり、二つが見分けられるのに、一つであるかのよう |
+| [5　ヘーゲルのアウフヘーベン](#cf-hegel) | ある考えと、それと相容れない考え | どちらも終わらせつつ保つ、一つの考え |
+| [6　場の量子論](#cf-qft) | 電子の場と、光の場 | 電子が一つある状態 |
+| [7　ジュリア集合](#cf-julia) | 値が遠くへ飛ばない出発点と、飛んでいく出発点 | `c` によっては、回りながら一点へ寄っていく値 |
+| [8　散逸構造](#cf-dissipative) | 浮力と、それを抑える粘性・熱伝導（Rayleigh の模型） | 層が細胞に分かれた秩序 |
+| [9　チームの中間点](#cf-midpoint) | 古い型と、新しい見方 | 課題を仕上げたチームの、新しい計画への合意 |
 
 </div>
 
@@ -176,11 +166,11 @@
 
 手順をたどる一例は、やり方のページ「[創造の現状分析フレームワーク（やり方）](creation-framework-use.html#cfu-walk)」にあります。
 
-### <span class="toc-sec"></span>1　受精 — 精子と卵が出会い、融け合う
+### <span class="toc-sec"></span><a id="cf-fertilization"></a>1　受精 — 精子と卵が出会い、融け合う
 
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/_5OvgQW6FG4" title="動画「Fertilization」（Nucleus Medical Media・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=_5OvgQW6FG4">Fertilization</a>」（Nucleus Medical Media・YouTube）。ヒトの受精を、細胞の大きさで描いたアニメーションです。5 分 42 秒で、日本語の字幕があります</figcaption></figure>
 
-- 枠：ヒトの一つの精子と一つの卵が出会い、一つの細胞（接合体）になるまで。
+- 枠：ヒトの精子が卵へ向かい、一つの精子と一つの卵が融け合って、卵の膜が変わるまで。
 - 至らない形：マウスでは、Izumo を欠く精子は、透明帯を抜けて卵に届いても、卵と融け合えません。Juno を欠く卵も、ふつうの精子と融け合いません。
 
 <details><summary>五つの語に当てると — 場・波・縁・渦・束</summary>
@@ -189,15 +179,15 @@
 - 波：約 3 億の精子が、膣から子宮頸部・子宮・卵管へと泳ぎます。多くは途中で死に、卵に着くのは数十ほどです。
 - 縁：精子は放射冠を抜け、透明帯の受容体に付きます。先体から酵素が出て、精子は透明帯に潜り込み、卵の膜に付きます。マウスでは、精子の表面のたんぱく質 Izumo1 と、卵の表面のたんぱく質 Juno が、互いを認め合うことが分かっています。
 - 渦：精子と卵の膜が融け合い、卵が精子を中へ引き込みます。ここで二つの細胞が、一つの細胞（接合体）になります。その中で、精子と卵の遺伝物質は、それぞれ 23 本の染色体を持つ二つの前核になり、互いに近づきます。
-- 束：膜が融け合ったあと、卵の膜が変わり、ほかの精子が付けなくなります。透明帯も固まります。マウスでは、融け合ったあと、卵の膜から Juno が速やかに消えます。著者らは、これがふつう一つの精子とだけ融け合う仕組みだろうと見ています。
+- 束：膜が融け合ったあと、卵の膜が変わり、ほかの精子が付けなくなります。透明帯も固まります。マウスでは、融け合ったあと、卵の膜から Juno が速やかに消えます。著者らは、これを、ほかの精子と融け合うのを膜が防ぐ仕組みの候補と見ています。
 
-流れは動画のナレーションに沿い、Izumo1 と Juno の所は、マウスの論文によります。動画と論文の記述を五つの段に当てたのは Claude で、仮です。
+流れは動画のナレーションに沿い、Izumo1 と Juno の所は、マウスの論文によります。動画と論文の記述を五つの段に当てたのは Claude です。
 
 原典：[Inoue ら（2005）](https://doi.org/10.1038/nature03362)・[Bianchi ら（2014）](https://doi.org/10.1038/nature13203)
 
 </details>
 
-### <span class="toc-sec"></span>2　般若心経 — 観自在菩薩が、深く行じるとき
+### <span class="toc-sec"></span><a id="cf-heart-sutra"></a>2　般若心経 — 観自在菩薩が、深く行じるとき
 
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/InkJE2PMX3Y?start=5" title="動画「般若心経【全国曹洞宗青年会】」（全国曹洞宗青年会・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=InkJE2PMX3Y&amp;t=5s">般若心経【全国曹洞宗青年会】</a>」（全国曹洞宗青年会の公式チャンネル・YouTube）</figcaption></figure>
 
@@ -217,7 +207,7 @@
 
 </details>
 
-### <span class="toc-sec"></span>3　国生み — 『古事記』上巻の、天地のはじめ
+### <span class="toc-sec"></span><a id="cf-kuniumi"></a>3　国生み — 『古事記』上巻の、天地のはじめ
 
 <figure class="glow-card reader-figure" data-zoom data-zoom-title="小林永濯「伊弉諾尊と伊弉冉尊」（1885 年ごろ）"><img src="../assets/img/kobayashi-izanagi-izanami.jpg" alt="雲の上に立つ二柱の神。男神が長い矛を下の海へ差し下ろし、女神がそばで見ている。下には波立つ海" width="592" height="1307" loading="lazy" style="max-width:min(100%,280px);height:auto;display:block;margin:0 auto"><figcaption>小林永濯「伊弉諾尊と伊弉冉尊」（1885 年ごろ）。天の浮橋から矛を差し下ろし、潮をかき回す場面です（<a href="https://commons.wikimedia.org/wiki/File:Kobayashi_Izanami_and_Izanagi.jpg">Wikimedia Commons</a>・パブリックドメイン）。</figcaption></figure>
 
@@ -238,9 +228,57 @@
 
 </details>
 
-<a id="cf-qft"></a>
+### <span class="toc-sec"></span><a id="cf-taiji"></a>4　☯︎（太極図） — 相反する二つが、一つであるかのよう
 
-### <span class="toc-sec"></span>4　場の量子論 — 場から電子が生まれる
+<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/ezmR9Attpyc" title="動画「The hidden meanings of yin and yang」（TED-Ed・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=ezmR9Attpyc">The hidden meanings of yin and yang</a>」（John Bellaimey・TED-Ed・YouTube）。☯︎ の図が何を表すかを説くアニメーションです。4 分 10 秒で、日本語の字幕があります</figcaption></figure>
+
+- 枠：一つの太極から、陰と陽が分かれ、万物が生まれるまで。『太極図説』（周敦頤・北宋）の、初めの段です。動画の ☯︎ は今の形の図で、周敦頤の図とは形が違います。五つの語は、周敦頤の文章のほうに当てます。
+- 至らない形：この段には書かれていません。
+
+<details><summary>五つの語に当てると — 場・波・縁・渦・束</summary>
+
+- 場：「自無極而為太極」。陰と陽に分かれる前の、太極です。
+- 波：「太極動而生陽，動極而靜，靜而生陰，靜極復動」。太極が動いて陽を生み、動きが極まって静まり、静まって陰を生み、静けさが極まるとまた動きます。
+- 縁：「分陰分陽，兩儀立焉」。陰と陽に分かれ、二つが立ちます。
+- 渦：「一動一靜，互為其根」。動と静は、互いに相手の根となります。原典は「陰陽，一太極也」（陰陽は、一つの太極である）とも書いています。見分けられる二つが一つであるかのよう、という渦の形を、Claude はこの二つの句に見ています。
+- 束：「二氣交感，化生萬物。萬物生生，而變化無窮焉」。二つの気が感じ合って万物を生み、変化は窮まりません。
+
+原典では、「互為其根」は「分陰分陽」のすぐ前にあります。渦と束のあいだには、陰と陽から水・火・木・金・土の五行が生まれる段があります。五つの段に合わせて順を入れ替え、当てたのは Claude です。原典は、陰と陽がぶつかるとは書いていません。周敦頤の図は、円などを縦に重ねた図です。
+
+**思考の論では — ヤヌス的思考**
+
+精神科医のローゼンバーグは、相反する二つ以上の考えや概念やイメージを、同時に思い描いて用いる力を「ヤヌス的思考」（Janusian thinking）と呼び、創造の過程でのその働きを論じました。東洋の例には、陰と陽を挙げています。ただし、できあがった概念があることは、それがこの思考から生まれた証拠にはならない、とも断っています。
+
+原典：周敦頤『太極図説』（[Wikisource の本文](https://zh.wikisource.org/wiki/太極圖說)で読んだ）・[Rothenberg（1971）](https://doi.org/10.1001/archpsyc.1971.01750090001001)（[写し](http://nrs.harvard.edu/urn-3:HUL.InstRepos:30203400)）
+
+</details>
+
+### <span class="toc-sec"></span><a id="cf-hegel"></a>5　ヘーゲルのアウフヘーベン — つぼみと、花と、実
+
+<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/H5JGE3lhuNo?start=190" title="動画「PHILOSOPHY - Hegel」（The School of Life・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=H5JGE3lhuNo&amp;t=190s">PHILOSOPHY - Hegel</a>」（The School of Life・YouTube）。ヘーゲルの考えを紹介するアニメーションで、3 分 10 秒から 4 分 22 秒までが弁証法の章です。英語の動画で、日本語は自動翻訳の字幕で読めます。つぼみのたとえは出てきません</figcaption></figure>
+
+- 枠：哲学の一つの考えが、それと相容れない考えに出会い、次の考えになるまで。ヘーゲルは『精神現象学』の序文で、哲学の体系どうしの違いを真理が進んでいく展開と見て、つぼみ・花・実が互いに取って代わりながら一つの生をなすことにたとえています。
+- 至らない形：真と偽の対立を固まったものと見ると、考えの違いに矛盾だけを見てしまい、真理が進んでいく展開とは見られません（同じ序文）。
+
+<details><summary>五つの語に当てると — 場・波・縁・渦・束</summary>
+
+- 場：ある考えが、当たり前として通っています。たとえでは、つぼみです。
+- 波：それと食い違う考えが現れます。花が開くと、つぼみは消えます。
+- 縁：二つは、互いに相容れないものとして押しのけ合います（「verdrängen sich auch als unverträglich miteinander」）。つぼみは花に論駁された、とも言えます。
+- 渦：アウフヘーベン（止揚）です。ドイツ語の aufheben には、「保つ」と「終わらせる」の二つの意味があります。止揚されたものは、対立するものとの統一に入り、直接さを失っても、消えてはいません（『論理学』）。
+- 束：つぼみも花も実も、一つの生きた統一の契機（全体を成り立たせる要素）になります。どれも同じように欠かせず、そのことが全体の命をなします。
+
+序文のたとえと、『論理学』の「aufheben」の注は、別々の本の記述です。二つを重ねて、前の考えが次の考えの中に残る、と読み、五つの段に当てたのは Claude です。
+
+「正・反・合」という呼び名は、ここで読んだ範囲にはありません。序文が退けているのは、三つ組の形そのものではなく、それを命の無い図式にして当てはめるだけの使い方です。
+
+ローゼンバーグ（1971）は、ヤヌス的思考と弁証法を分けています。弁証法は相反するものを順にたどり、ヤヌス的思考は同時に思い描く、という違いです。
+
+原典：Hegel（1807）『精神現象学』序文（[1907 年の版](https://archive.org/details/phnomenologied00hege) p.4・p.33、[Baillie の英訳](https://archive.org/details/cu31924097557171) pp.2–3・pp.46–47）・Hegel（1812）『論理学』第 1 巻（[初版](https://archive.org/details/wissenschaftderl01hege) p.46）
+
+</details>
+
+### <span class="toc-sec"></span><a id="cf-qft"></a>6　場の量子論 — 場から電子が生まれる
 
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/FBeALt3rxEA" title="動画「Quantum Field Theory」（Fermilab・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=FBeALt3rxEA">Quantum Field Theory</a>」（Fermilab・YouTube）。フェルミ国立加速器研究所の物理学者 Don Lincoln が、粒子を場の波として見る見方を 5 分半で話しています</figcaption></figure>
 
@@ -252,7 +290,7 @@
 - 場：粒子が一つもない、場のいちばん低いエネルギーの状態（真空）。
 - 波：場は、運動量ごとに違う振動数でゆれる、無数の振動の重ね合わせとして書けます。
 - 縁：電子の場は、光の場と一つの項で結びつきます。その項では、電子の場 `ψ̄` と `ψ` が両側から、光の場 `A` を挟んでいます（`ψ̄ γ A ψ`）。`γ` はディラックの行列です。
-- 渦：真空に、電子を一つ生む演算子を当てると、電子が一つある状態になります。止まっている電子は、固有の角運動量 1/2（スピン）をもちます。粒子は、はじめからあるのではなく、場の方程式を解いたときに現れます。
+- 渦：真空に、電子を一つ生む演算子を当てると、電子が一つある状態になります。止まっている電子は、固有の角運動量 1/2（スピン）をもちます。この 1/2 は、講義ノートが決めた ħ = c = 1 の単位での値です。粒子は、はじめからあるのではなく、場の方程式を解いたときに現れます。
 - 束：同じ種類のスピン 1/2 の粒子は、二つが同じ状態に入れません（パウリの排他原理）。電子が多くあると、一つずつ別の状態に入ります。
 
 一つの論文ではなく、教科書の標準の説明です。粒子が現れる、という言い方は、講義ノートに引かれた Schwinger の言葉によります。波・渦・束は、光とつながる前の自由な電子の場の記述で、縁の項は、電子の場と光の場の結びつきの記述です。縁の結びつきから渦の電子が生まれる、という順の過程を、式が示しているわけではありません。別々の記述を一つの並びに置き、五つの段に当てたのは Claude です。
@@ -261,14 +299,12 @@
 
 </details>
 
-<a id="cf-julia"></a>
-
-### <span class="toc-sec"></span>5　ジュリア集合 — 一つの式をくり返す、複素数の平面
+### <span class="toc-sec"></span><a id="cf-julia"></a>7　ジュリア集合 — 一つの式をくり返す、複素数の平面
 
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/-V8HnG9XB2g" title="動画「Folding a Circle into a Julia Set #2」（Karl Sims・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=-V8HnG9XB2g">Folding a Circle into a Julia Set #2</a>」（Karl Sims・YouTube）。円を、逆の式 <code>z = ±√(z − c)</code> で何度も折りたたむと、ジュリア集合の形になります。平方根の <code>+</code> と <code>−</code> の二つの答えが、形を二つ重ねて折りたたみます（<a href="https://www.karlsims.com/julia.html">作者の解説</a>）</figcaption></figure>
 
 - 枠：複素数の平面の上で、一つの `c` を決め、値を二乗して `c` を足す、をくり返します。
-- 至らない形：その集合の外から出発した値は、遠くへ飛んでいき、形に残りません。
+- 至らない形：値が遠くへ飛ばない出発点の集まり（充填ジュリア集合）の外から出発した値は、遠くへ飛んでいき、形に残りません。
 
 <details><summary>五つの語に当てると — 場・波・縁・渦・束</summary>
 
@@ -282,9 +318,9 @@
 
 </details>
 
-### <span class="toc-sec"></span>6　散逸構造 — 下から温められた液体の層（ベナール対流）
+### <span class="toc-sec"></span><a id="cf-dissipative"></a>8　散逸構造 — 下から温められた液体の層（ベナール対流）
 
-<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/9Ru_bjW3eL8" title="動画「Rayleigh Bénard Konvektion unterschiedliche Schichtdicken」（waldschrat・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=9Ru_bjW3eL8">Rayleigh Bénard Konvektion unterschiedliche Schichtdicken</a>」（waldschrat・YouTube）。熱い皿に、流れが見えるように銅の粉を混ぜたシリコーン油を入れ、層を少しずつ厚くしていきます。六角形に近い細胞が並びます</figcaption></figure>
+<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/9Ru_bjW3eL8" title="動画「Rayleigh Bénard Konvektion unterschiedliche Schichtdicken」（waldschrat・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=9Ru_bjW3eL8">Rayleigh Bénard Konvektion unterschiedliche Schichtdicken</a>」（waldschrat・YouTube）。熱い皿に、流れが見えるように銅の粉を混ぜたシリコーン油を入れ、層を少しずつ厚くしていきます。六角形に近い細胞（対流の一区画）が並びます</figcaption></figure>
 
 - 枠：下から温められた、薄い液体の層。
 - 至らない形：温度の勾配が分かれ目の値より小さいと、ゆらぎが消えて元に戻ります。
@@ -303,7 +339,7 @@
 
 </details>
 
-### <span class="toc-sec"></span>7　チームの中間点 — 締切のある仕事の、半ばの転換
+### <span class="toc-sec"></span><a id="cf-midpoint"></a>9　チームの中間点 — 締切のある仕事の、半ばの転換
 
 - 枠：締切のある仕事をする一つのチームの、初回の会合から締切まで。Gersick は、八つのチームの全期間を観察しました。
 - 至らない形：中間点でも意見が割れていた一チームでは、リーダーが集団を解散し、案を一人で選び、仕事を別の人の手に移しました。
@@ -316,7 +352,7 @@
 - 渦：課題を仕上げたチームは、中間点の会合で、新しい計画に合意しました。
 - 束：チームは、その計画で第二の慣性の局面に入り、締切まで進みます。
 
-原典は、チームが決まった段階を順に通る、という型を退けています。転換が起きたのは、仕事の中身の熟し方によらず、暦の中間点のころでした。Gersick は、そのきっかけを、成員が時間と締切を意識したことに見ています。初めに揉め事の無かったチームもあります。原典の記述を五つの段に当てたのは Claude で、仮です。
+原典は、チームが決まった段階を順に通る、という型を退けています。転換が起きたのは、仕事の中身の熟し方によらず、暦の中間点のころでした。Gersick は、そのきっかけを、成員が時間と締切を意識したことに見ています。初めに揉め事の無かったチームもあります。原典の記述を五つの段に当てたのは Claude です。
 
 原典：[Gersick（1988）](https://doi.org/10.2307/256496)（[写し](https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Dynamics/Gersick_1988_Time_and_transition.pdf)。p.9・p.10・p.16・p.18・pp.27–28）
 
@@ -383,111 +419,6 @@
 
 枠を使って実際にどう見るかは、やり方のページ「[創造の現状分析フレームワーク（やり方）](creation-framework-use.html)」にあります。
 
-<!--TURN-->
-
-第二部では、五つの語を物事に当ててみました。第三部では、この語がどこから来て、ほかの概念とどこが違い、人にどう受け取られうるかを見ます。
-
-<!--/TURN-->
-
-<!--PART:第三部|この語は、どこから来て、何と違うのか-->
-
-## フレームワークは、これまでどう言われてきたか
-
-<!--CP:sayings-->
-<!--OPEN-->
-
-<a id="cf-sayings"></a>フレームワークという語は、研究で、理論やモデルと分けて使われてきました。
-
-### 理論どうしを比べる、共通の語彙
-
-McGinnis と Ostrom（2014）は、社会と生態のつながりを見る枠組みの論文で、三つを分けています（[McGinnis & Ostrom, 2014](https://doi.org/10.5751/ES-06387-190230)、「WHY A FRAMEWORK?」の節）。
-
-<div class="tablefit cols-2">
-
-| 語 | 何をするものか |
-|---|---|
-| フレームワーク | 概念の基本の語彙を与え、診断・記述・処方の問いを整える |
-| 理論 | 特定の因果の関係を置く |
-| モデル | 特定の場面での関数の関係を置く |
-
-</div>
-
-二人は、フレームワークが、理論どうしを比べるのに使えるメタ理論の言語を与える、とも書いています。
-
-### 収まらないものを残す、表の枠
-
-質的研究の分析にも、フレームワークの語があります。Gale ほか（2013）は、フレームワーク法を、行に事例、列にコード（記録の一部に付ける短い札）を置いた表で、データをまとめるやり方として書いています（[Gale et al., 2013](https://doi.org/10.1186/1471-2288-13-117)）。分析の枠は、合意したコードとカテゴリの組です。
-
-- 合わないデータを見落とさないように、「その他」のコードを持ちます。
-- 最後の記録を読み終えるまで、枠は決まりません。
-
-### 二つに共通する所
-
-二つの言われ方は、フレームワークを、答えを出すものより先に、見るための語の組として置く所が共通しています。
-
-## 創造の現状分析フレームワークという語は、どこから来たか
-
-<!--CP:origin-->
-<!--OPEN-->
-
-<a id="cf-origin"></a>「創造の現状分析フレームワーク」は、このサイトで付けた呼び名です（2026-12-21）。中身の五つの語は、それより前からありました。
-
-### 呼び名は、使う目的で分ける
-
-呼び分けは、使う目的で決めます。分析を目的として五つの語を使うときは、創造の現状分析フレームワークと呼びます。そうでないとき、物事が生まれる形そのものを言うときは、創造の構造や創造の段階と呼びます。
-
-### 五つの語は、調べる前からあった
-
-五つの語は、「創造とは」のトップページが書くとおり、pjdhiro の体感から来たもので、30 の分野を調べる前からありました。このサイトは、これまで五つの語を「創造の五段階」と呼び、「創造とは」で、段階の仮説として調べてきました。
-
-一方で、pjdhiro は、同じ五つの語を、調べより先に、物事を見る枠として使っていました。このページは、その使い方のほうに名前を付けます。
-
-## なぜ、創造の現状分析フレームワークという語が切り出されたのか
-
-<!--CP:why-cut-out-->
-<!--OPEN-->
-
-<a id="cf-why"></a>切り出したわけは、二つあります。
-
-### 検証の途中の仮説と、使っている枠を分けるため
-
-創造には段階がある、という仮説は、検証の対象です。「創造とは」は、30 の分野の論を原典で読んで並べ、似た形が報告されているかを見ています。五つの語を現場で物事を見る枠として使うことは、検証の結果を待たずに、もう起きています。pjdhiro は、現場ではなんとなく使ってしまっている、と見ています。一つの名前のままでは、検証の途中の仮説と、使っている枠とが混ざって読まれます。 <!--出どころ:発言 2026-12-21-->
-
-### ほかのページから呼べるようにするため
-
-pjdhiro のやり方を紹介するページは、この枠を使って、実際にどう見るかを、例を交えて書いています。枠の定義が一か所にあると、やり方のページから呼べます。
-
-### 何にでも当てはまってしまうことを、どう見るか
-
-30 の分野の調べは、この枠が何にでも当てはまってしまうので、本当にそうかを試すものとして始まった、と pjdhiro は位置づけています。何にでも当てはまることは、枠の強さとも、枠のゆるさとも読めます。このページは、どちらとも決めずに置きます。
-
-## 近い概念と、どこが違うか
-
-<!--CP:neighbors-->
-<!--OPEN-->
-
-<a id="cf-neighbors"></a>同じ五つの語を使うもの、同じ呼び名で呼ぶもの、段を見るものを、一つずつ並べます。
-
-<div class="tablefit cols-3 ks-stack">
-
-| 近い概念 | 近い所 | 違う所 |
-|---|---|---|
-| [創造の五段階](../cs/reader/five-stages.html)（「創造とは」） | 同じ五つの語です | 五段階は、物事が生まれるときの構造と過程を書く、暫定の定義と仮説です。この枠は、その語を、物事を見るときに当てる使い方です |
-| [心の現状分析手法](psyche-asis.html) | どちらも、現状分析のフレームワークと呼んでいます | 心の現状分析手法は、既存の論をいくつか部品として使い、受け取り・処理・出力の流れでつないだものです。この枠は、pjdhiro の体感から来た五つの語を、そのまま使います |
-| 創造的思考の段階（[Wallas、1926](https://archive.org/details/theartofthought)） | 段を見ます。四つの段は、ふだんの思考の流れでは、いつも重なり合います | Wallas が見るのは、一つの思考の成し遂げです。五つの語が見る物事は、人の思考に限りません |
-
-</div>
-<!--UML:assoc 創造の五段階 | 同じ語の、仮説としての使い方-->
-<!--UML:distinct 創造的思考 | 人の思考の段か、物事が生まれる動きを見る語か-->
-
-「創造とは」の仮説が直されれば、この枠の語も直ります。
-
-<details><summary>詳しく — Wallas の四つの段</summary>
-
-Wallas は、一つの思考の成し遂げを、準備・あたため・ひらめき・確かめ、の四つの段に分けました。問いは、意識した努力をどこに向けられるかです（第四章）。詳しくは「[創造的思考とは](creative-thinking.html)」に置いています。
-
-</details>
-
 ## 発達の段階によって、どう受け取られうるか
 
 <!--CP:stage-reception-->
@@ -503,7 +434,7 @@ Wallas は、一つの思考の成し遂げを、準備・あたため・ひら�
 
 </div>
 
-「[陰に隠れる細かな事柄](#cf-details)」の章に挙げた取り違えのうち二つは、この表の受け取られ方と重なります。物事を五つの箱に振り分けるものと見る取り違えは順応の行に、この先に何が起きるかを当てる道具と見る取り違えは達成者の行に近いものです。どちらも、その段階の人だけに起きるとは言えません。
+「[陰に隠れる細かな事柄](#cf-details)」の章に挙げた取り違えのうち、この先に何が起きるかを当てる道具と見る取り違えは、この表の達成者の行に近いものです。その段階の人だけに起きるとは言えません。
 
 ここで見たのは、枠そのものが何に見えるかです。手順に沿って使うときにどう読まれるかと、その読みのまま使える所は、やり方のページの「[段階によって、このやり方はどう読まれるか](creation-framework-use.html#cfu-stages)」にあります。
 <!--UML:assoc 自我の発達段階 | 段階で受け取られ方が違う-->
@@ -514,6 +445,18 @@ Wallas は、一つの思考の成し遂げを、準備・あたため・ひら�
 
 </details>
 
+## 創造の現状分析フレームワークを使うときの注意
+
+<!--OPEN-->
+
+<a id="cf-caution"></a>使うときに気をつけることを、四つ挙げます。
+
+- **理論として読まない**：フレームワークという語は、研究でも、因果の関係を置く理論とは分けて使われています（[McGinnis & Ostrom, 2014](https://doi.org/10.5751/ES-06387-190230)）。質的研究のフレームワーク法は、合わないデータを見落とさないように「その他」の札を持ちます（[Gale et al., 2013](https://doi.org/10.1186/1471-2288-13-117)）。この枠でも、五つの語に収まらない所は、収まらないまま残します。
+- **呼び名を、目的で分ける**：分析を目的として五つの語を使うときは、創造の現状分析フレームワークと呼びます。物事が生まれる形そのものを言うときは、創造の構造や創造の段階と呼びます。
+- **仮説の検証と混ぜない**：創造には段階がある、という仮説は、「[創造とは](../cs/)」が検証している途中です。この枠は、検証の結果を待たずに、物事を見るのに使っているものです。枠として使えることを、仮説が確かめられた証としては読めません。 <!--出どころ:発言 2026-12-21-->
+- **近いものと取り違えない**：「[心の現状分析手法](psyche-asis.html)」も現状分析のフレームワークと呼びますが、既存の論をいくつか部品として使い、流れでつないだものです。[創造的思考](creative-thinking.html)の四つの段（[Wallas, 1926](https://archive.org/details/theartofthought)）が見るのは、一つの思考の成し遂げです。五つの語が見る物事は、人の思考に限りません。
+<!--UML:distinct 創造的思考 | 人の思考の段か、物事が生まれる動きを見る語か-->
+
 <!--PART:巻末-->
 
 ## 保持論点
@@ -521,16 +464,14 @@ Wallas は、一つの思考の成し遂げを、準備・あたため・ひら�
 <!--CP:open-questions-->
 <!--OPEN-->
 
-- 何にでも当てはまることは、枠の強さなのか、ゆるさなのか。
-- 当てはまらない物事は、どんな形で見つかるのか。
-- 五つの語のどれにも収まらない所を、枠はどう扱うのか。
+- 何にでも当てはまることは、枠の強さなのか、ゆるさなのか。当てはまらない物事は、どんな形で見つかるのか。
 - 創造の構造は、五つの段なのか。探索が進むと、枠の語はどう変わるのか。
 
 ## このページの作り方
 
 <!--CP:how-made-->
 
-McGinnis と Ostrom（2014）は「WHY A FRAMEWORK?」の節を、Gale ほか（2013）は本文を、Wallas（1926）は第四章を、Claude が本文で読んで確かめました。「創造とは」との分け方と、このサイトの中での使われ方は、Claude が repo の記録と公開のページから並べました。呼び名・フレームワークの語を添える意味・心の現状分析手法との揃え方は、pjdhiro が選びました。定義の文は Claude が書き、pjdhiro がこの文でよいと判定しました。
+定義の文は Claude が書き、pjdhiro がこの文でよいと判定しました。呼び名は pjdhiro が選びました。注意の章に引いた論は、McGinnis と Ostrom（2014）の「WHY A FRAMEWORK?」の節、Gale ほか（2013）の本文、Wallas（1926）の第四章を、Claude が読んで確かめました。
 
 ## 出典
 
@@ -545,9 +486,11 @@ McGinnis と Ostrom（2014）は「WHY A FRAMEWORK?」の節を、Gale ほか（
 
 さまざまな分野の事例の原典（各事例の終わりにも置いています）：
 
-- 場の量子論：Tong, D. *Quantum Field Theory*（University of Cambridge の講義ノート）。2 章 2.4 節・5 章 5.1〜5.3 節・6 章 式 (6.66)。[講義ノート](https://davidtong.org/teaching/quantum-field-theory/)
+- 場の量子論：Tong, D. (2006–2007). *Quantum Field Theory*（University of Cambridge の講義ノート）。2 章 2.4 節・5 章 5.1〜5.3 節・6 章 式 (6.66)。[講義ノート](https://davidtong.org/teaching/quantum-field-theory/)
 - 般若心経：『般若波羅蜜多心經』玄奘訳。大正蔵 8 巻 No.251、848 頁。[SAT 大蔵経テキストデータベース](https://21dzk.l.u-tokyo.ac.jp/SAT2018/T0251.html)
 - 国生み：『古事記』上巻。[Wikisource の本文](https://zh.wikisource.org/wiki/古事記/上卷)
+- ☯︎（太極図）：周敦頤『太極図説』。[Wikisource の本文](https://zh.wikisource.org/wiki/太極圖說)・Rothenberg, A. (1971). The process of Janusian thinking in creativity. *Archives of General Psychiatry*, 24(3), 195–205. [doi:10.1001/archpsyc.1971.01750090001001](https://doi.org/10.1001/archpsyc.1971.01750090001001)
+- ヘーゲルのアウフヘーベン：Hegel, G. W. F. (1807). *Phänomenologie des Geistes*, Vorrede. [Lasson 編・1907 年の版](https://archive.org/details/phnomenologied00hege)・[Baillie 訳・1910 年](https://archive.org/details/cu31924097557171)・Hegel, G. W. F. (1812). *Wissenschaft der Logik*, Bd. 1. [初版の走査](https://archive.org/details/wissenschaftderl01hege)
 - 受精：Inoue, N., Ikawa, M., Isotani, A., & Okabe, M. (2005). *Nature*, 434, 234–238. [doi:10.1038/nature03362](https://doi.org/10.1038/nature03362)・Bianchi, E., Doe, B., Goulding, D., & Wright, G. J. (2014). *Nature*, 508, 483–487. [doi:10.1038/nature13203](https://doi.org/10.1038/nature13203)
 - ベナール対流：[Prigogine (1977)](https://www.nobelprize.org/uploads/2018/06/prigogine-lecture.pdf)・[Rayleigh (1916)](https://doi.org/10.1080/14786441608635602)・[Bénard (1901)](https://archive.org/details/lestourbillonsce00bena)
 - チームの中間点：Gersick, C. J. G. (1988). Time and transition in work teams. *Academy of Management Journal*, 31(1), 9–41. [doi:10.2307/256496](https://doi.org/10.2307/256496)

@@ -104,14 +104,12 @@
                 注記：まだ中途半端なページです。定義の文は仮です。陰に隠れる細かな事柄の一部と、段階の受け取られ方は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>ジュリア集合とは <span class="reader-version" data-reader-version="1.007" title="版。直すたびに 0.001 上がります">ver. 1.007</span></h1>
+                <h1>ジュリア集合とは <span class="reader-version" data-reader-version="1.008" title="版。直すたびに 0.001 上がります">ver. 1.008</span></h1>
                 <p class="reader-subtitle">くり返しの一部が二対一なら、似た形が現れる</p>
             </header>
             <article class="reader-article prose-block">
-<!-- 工事中（2026-12-22）。reader/julia-set.html に組み立てる（noindex）。種類は外部ライブラリの概念ページ（pdTerm）。原典は Milnor の講義録（arXiv math/9201272 v1）・Douady と Hubbard（1985）・McMullen（2000）。本文の一文ごとに、原典の頁・定理の番号で出所を確かめた。切り口は「二対一の折り返しが同じなら、似た形が現れる」。起業家や Love への当てはめは、このページでは書かない（読み物 julia-potential に置く）。 -->
-
 <div class="reader-lead glow-card" id="js-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>このページは、Claude が Milnor の講義録と、Douady と Hubbard・McMullen の論文を原典で読み、ジュリア集合とは何かと、似た形がなぜ別の式の地図にも現れるのかを解説しています。</p>
+<p>このページは、Claude が Milnor の講義録と、Douady と Hubbard・McMullen・Peitgen と Richter の論文を原典で読み、ジュリア集合とは何かと、似た形がなぜ別の式の地図にも現れるのかを解説しています。</p>
 <p>問い：ジュリア集合の形は、何が決めているのでしょうか。</p>
 <p>今のところの答え：式 <code>z → z² + c</code> では、二つの点が一つに重なる点 0 の行き先が、形がひとつながりになるか粉に分かれるかを決めます。式をくり返した一部が、円板のような所で同じように二対一になる別の式を並べた地図にも、マンデルブロ集合の写しが現れる例があります。</p>
 <p>骨格：一旦の定義を先に置き、これまでの言われ方と名前、この語が要ったわけを見て、二対一の折り返しと別の式に現れる形を細かな事柄で確かめ、創造の5段階とこのサイトの中での使われ方へと進みます。</p>
@@ -183,7 +181,8 @@
 <a class="uml-link" href="creation-framework.html" aria-label="創造の現状分析フレームワークのページへ"><title>創造の現状分析フレームワークのページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="68" font-size="14" text-anchor="middle" fill="#0f172a">創造の現状分析フレームワーク</text>
-<text x="145" y="92" font-size="11" text-anchor="middle" fill="#334155">概念ページの事例 5 で、五つの語に当てる</text>
+<text x="145" y="86" font-size="12" text-anchor="middle" fill="#334155">概念ページの事例「ジュリア集合」で、</text>
+<text x="145" y="100" font-size="12" text-anchor="middle" fill="#334155">五つの語に当てる</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,73.0 300.0,124" fill="none" stroke="#334155" stroke-width="2"/>
@@ -283,13 +282,14 @@
 </div></details><details class="sec" id="ジュリア集合の陰に隠れる細かな事柄" open><summary><h2 class="sec-h2">ジュリア集合の陰に隠れる細かな事柄</h2></summary><div class="secbody">
 
 
-<p><a id="js-details"></a>二対一の折り返し、の一言の下には、細かな事柄があります。原典で確かめた所を、五つ挙げます。式を一回あてはめることを「前へ打つ」、一つ前の値に戻ることを「遡る」と呼びます。</p>
+<p><a id="js-details"></a>二対一の折り返し、の一言の下には、細かな事柄があります。原典で確かめた所を、六つ挙げます。式を一回あてはめることを「前へ打つ」、一つ前の値に戻ることを「遡る」と呼びます。</p>
 <ul>
 <li><strong>一歩は、ほとんどの点で二対一です</strong>。二次の式では、ほとんどの値 <code>w</code> に、そこへ送られる点が二つあります（Milnor の講義録、p.3-1。次数 d の式なら d 個）。<code>z² + c</code> では、<code>w</code> に送られる二つの点は、<code>+√(w − c)</code> と <code>−√(w − c)</code> です。<code>w</code> が <code>c</code> のときだけ、二つが 0 に重なります（計算で確かめられます）。Douady と Hubbard も、0 をこの式の臨界点と呼んでいます（p.289）。</li>
 <li><strong>ジュリア集合は、前へ打っても遡っても、ジュリア集合から出ません</strong>。ジュリア集合の点から前へ打った点も、遡った点も、ジュリア集合に入ります（Milnor の講義録、補題 3.1、p.3-1）。</li>
 <li><strong>臨界点の行方が、ひとつながりか粉かを決めます</strong>。臨界点 0 から前へ打って遠くへ行かなければ、充填ジュリア集合もジュリア集合もひとつながりになります。遠くへ行けば、どちらも数え切れないかけらに分かれます（Milnor の講義録、定理 17.3、p.17-2）。<code>z² + c</code> では、そのかけらの集まりはカントール集合です（Douady と Hubbard、p.289）。マンデルブロ集合は、ひとつながりになる側の <code>c</code> の地図です（付録 F、p.F-1）。</li>
 <li><strong>くり返した一部が同じように二対一になる別の式を並べた地図にも、マンデルブロ集合の写しが現れる例があります</strong>。たとえば Douady と Hubbard は、三次式の答えをニュートン法で探す計算の地図に、マンデルブロ集合の写しがあることを示しました。この地図の一部がマンデルブロ集合と一対一に連続で対応する（同相な）一枚の写しです（p.292）。同じ族は、Curry・Garnett・Sullivan も独立に調べ、似た図を得ています（p.289）。一つの写像の中で二乗の式と同じ動き方を取り出す条件は、円板のような領域を、それを閉じた縁ごと含む円板のような領域へ、次数 2 で写す所があることです（p.294）。地図に一枚の写しが現れるかは、その写像を並べた族の条件によります（p.328）。</li>
 <li><strong>小さな写しは、ふるまいが急に変わる所に散らばっています</strong>。分数の式（有理関数）を一つの数で並べた族で、どんなに近くを見ても、吸い寄せる周期の軌道の数が一定にならない所などを、分岐の集まり（bifurcation locus）と呼びます（McMullen、p.1）。分岐の集まりは、空でなければ、ある次数 d のマンデルブロ集合（<code>z</code> の d 乗に <code>c</code> を足す式の地図）の縁の、ゆがみをいくらでも小さくできる写しを含みます（定理 1.1・4.3）。分岐の集まりのどの点のどんな近くにも、小さな写しがあります（系 1.2）。分岐の集まりは、地図の中の開いた円板を一つも含みません。それでも、空でなければ、広がりの度合い（ハウスドルフ次元）は平面と同じ 2 です（p.1・系 1.6）。マンデルブロ集合そのものの中にも、本体に似た小さな粒が散らばっています（Douady と Hubbard、p.289）。</li>
+<li><strong>相転移の模型の境にも、ジュリア集合が現れます</strong>。階層格子のポッツ模型という、特別な格子に粒を並べた模型があります。粒はそれぞれ q とおりの状態をとります（Peitgen と Richter、p.112）。この格子を一段粗く見直すと、温度に当たる数 <code>x</code> が、分数の式で次の値に変わります（p.115）。<code>x</code> は、複素数まで広げて考えます（p.114）。格子を見直すこの一歩は、二対一の式 <code>((x + q − 1)/(x − 1))²</code> を二回くり返したものです（p.124。二対一であることは計算で確かめられます）。格子を見直す一歩をくり返すと、1 へ寄る値と、∞ へ寄る値があります。1 は熱い相、∞ は冷たい相に当たる点です（p.124）。二つの領域に共通の縁が、ジュリア集合です（p.116）。二つの領域がそのまま二つの相に当たることは、予想として書かれています（p.116）。q が 4 のとき、この縁は一本の閉じた曲線で、正の実数の軸とただ一点で交わり、そこが相転移の点になります（p.129）。q を複素数として動かす地図には、マンデルブロ集合の写しのような形も見えますが、写しであることは予想として書かれています（p.120・p.124）。格子の作り方は現実の物質と離れていて、Peitgen と Richter も、物理としての意味は疑わしいと断っています（p.111・p.112）。</li>
 </ul>
 <p>四つめと五つめの点には、限りが四つあります。一つめに、写しは合同でなく、ゆがんでいます。McMullen の写しの次数 d は 2 とは限らず、一般的な族で d が 2 になります（McMullen、系 4.4）。二つめに、McMullen の定理は、単位円板の上で正則に並べた分数の式の族についてのもので、分岐の集まりが空なら写しはありません。代数的な族では、自明な族とごく限られた例外の族を除けば、分岐が生じます（定理 1.1・1.9・系 1.10）。三つめに、二次の多項式のような写像を並べた族でも、地図の上の集まりが空になることや、マンデルブロ集合を何重にも覆う形になる場合があります。一枚の写し（同相）になるのは、パラメータについての次数が 1 のときです（Douady と Hubbard、p.328）。四つめに、Douady と Hubbard は、この現れ方がとても一般的だと書いたうえで、写しは「しばしば」現れる、と言っています（p.292）。</p>
 <details class="acc"><summary>詳しく — ニュートン法の地図で、なぜ写しが現れるか</summary>
@@ -315,7 +315,7 @@
 
 <figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
 
-<p><a id="js-five-stages"></a>場・波・縁・渦・束は、このサイトが創造の進み方を見るのに使う五つの語です。概念ページ「<a href="creation-framework.html#cf-julia">創造の現状分析フレームワークとは</a>」の事例 5 で、ジュリア集合をこの五つの語に当てています。原典は五つの段で書いていません。当てたのは Claude です。</p>
+<p><a id="js-five-stages"></a>場・波・縁・渦・束は、このサイトが創造の進み方を見るのに使う五つの語です。概念ページ「<a href="creation-framework.html#cf-julia">創造の現状分析フレームワークとは</a>」の事例「ジュリア集合」で、ジュリア集合をこの五つの語に当てています。原典は五つの段で書いていません。当てたのは Claude です。</p>
 </div></details><details class="sec" id="このサイトの中でジュリア集合は何を指すか" open><summary><h2 class="sec-h2">このサイトの中で、ジュリア集合は何を指すか</h2></summary><div class="secbody">
 
 
@@ -324,7 +324,7 @@
 <li><a href="julia-potential.html">起業家の漸化式と、ジュリア集合</a>：起業家の歩みを、式 <code>z → z² + c</code> のくり返しに当てて読む読み物です</li>
 <li><a href="julia-potential-hs.html">起業家の進み方と、ジュリア集合の式</a>：同じ読みを、高校の数学で読む形にしたものです</li>
 <li><a href="complex-plane.html">複素平面で考える</a>：複素数が関わる十七の数学の三つめに、ジュリア集合を置いています</li>
-<li><a href="creation-framework.html">創造の現状分析フレームワークとは</a>：事例 5 で、五つの語に当てています</li>
+<li><a href="creation-framework.html">創造の現状分析フレームワークとは</a>：事例の一つとして、五つの語に当てています</li>
 </ul>
 </div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
 
@@ -338,7 +338,7 @@
 <li>どんな族の地図なら、マンデルブロ集合の一枚の写しが現れるのか。原典は「しばしば」と書くが、それがどれほどの広さなのか。</li>
 </ul>
 </div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
-<p>J. Milnor の講義録「Dynamics in One Complex Variable」（arXiv の v1）の 3 章・17 章・付録 F、A. Douady と J. H. Hubbard の論文（1985）の序と 1 章と 4 章、C. T. McMullen の論文（2000）の 1 章と 4 章を、Claude が本文で読んで確かめました。McMullen の頁は、著者のサイトの前刷りの頁です。動画の題と章は、YouTube の動画の情報で確かめました。動画の中身は、このページの本文の出所にしていません。このサイトの中での使われ方は、Claude が公開のページから並べました。定義の文は Claude の案で、pjdhiro の判定を待っています。</p>
+<p>J. Milnor の講義録「Dynamics in One Complex Variable」（arXiv の v1）の 3 章・17 章・付録 F、A. Douady と J. H. Hubbard の論文（1985）の序と 1 章と 4 章、C. T. McMullen の論文（2000）の 1 章と 4 章、H.-O. Peitgen と P. H. Richter の総説（1985）の当たる頁を、Claude が本文で読んで確かめました。McMullen の頁は、著者のサイトの前刷りの頁です。動画の題と章は、YouTube の動画の情報で確かめました。動画の中身は、このページの本文の出所にしていません。このサイトの中での使われ方は、Claude が公開のページから並べました。定義の文は Claude の案で、pjdhiro の判定を待っています。</p>
 </div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
 <details class="acc"><summary>出典</summary>
 
@@ -346,6 +346,7 @@
 <li>Milnor, J. (1990). <em>Dynamics in One Complex Variable: Introductory Lectures</em>（Stony Brook IMS Preprint 1990/5。1991 年 9 月の一部改訂版）. <a href="https://arxiv.org/abs/math/9201272">arXiv math/9201272v1</a>。引いた所：3 章の定義と補題 3.1（p.3-1）・図 1（p.3-2〜3-3）・自己相似（p.3-4）・17 章の定義と補題 17.1（p.17-1）・定理 17.3（p.17-2）・付録 F（p.F-1）</li>
 <li>Douady, A., &amp; Hubbard, J. H. (1985). On the dynamics of polynomial-like mappings. <em>Annales scientifiques de l'École Normale Supérieure</em>, 4e série, 18(2), 287–343. <a href="http://www.numdam.org/item/10.24033/asens.1491/">Numdam</a>。引いた所：序（p.289・p.292）・1 章の定義（p.294）・定理 1（p.296）・4 章の 4 節（p.328）・図 4 の写しの確かめ（p.337）</li>
 <li>McMullen, C. T. (2000). The Mandelbrot set is universal. In Tan Lei (Ed.), <em>The Mandelbrot Set, Theme and Variations</em> (London Mathematical Society Lecture Note Series 274, pp. 1–18). Cambridge University Press. <a href="https://doi.org/10.1017/cbo9780511569159.003">DOI 10.1017/cbo9780511569159.003</a>・<a href="https://people.math.harvard.edu/~ctm/papers/home/text/papers/muniv/muniv.pdf">著者のサイトの前刷り</a>。引いた所（前刷りの頁）：分岐の集まりの定義（p.1）・定理 1.1・系 1.2（p.2）・系 1.6・定理 1.9・系 1.10（p.3）・定理 4.3・系 4.4（p.13〜14）</li>
+<li>Peitgen, H.-O., &amp; Richter, P. H. (1985). The Mandelbrot set in a model for phase transitions. In <em>Arbeitstagung Bonn 1984</em> (Lecture Notes in Mathematics 1111, pp. 111–135). Springer. <a href="https://doi.org/10.1007/BFb0084587">DOI 10.1007/BFb0084587</a>・<a href="https://people.mpim-bonn.mpg.de/zagier/files/doi/10.1007/BFb0084581/chapter06.pdf">マックス・プランク数学研究所の頁の写し</a>。引いた所：物理としての限り（p.111・p.112）・温度を複素数へ広げること（p.114）・格子を粗く見直す一歩（p.115）・二つの領域の縁（p.116）・地図の拡大（p.120）・式 21 と予想 1.7（p.124）・q が 4 の場合（p.129）</li>
 <li>3Blue1Brown.「<a href="https://www.youtube.com/watch?v=LqbZpur38nw">Beyond the Mandelbrot set, an intro to holomorphic dynamics</a>」（YouTube）</li>
 </ul>
 </details>

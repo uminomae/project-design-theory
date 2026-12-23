@@ -14,7 +14,7 @@
 <p class="fig-title"><b>直交する軸のクラス図</b> <a class="info-i" href="#fig-orthogonal-axis-tools-definition-props" aria-label="直交する軸のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-orthogonal-axis-tools-definition" data-zoom data-zoom-title="直交する軸のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 592" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="直交する軸のクラス。性質は 扱う道具：複素数の虚軸のほかに、四元数の三つの虚の軸、交流の回る矢印、位置と運動量の平面など。下位の組 {incomplete, overlapping}「直交の意味」に、ふつう（ユークリッド）の直交・時間と空間（ミンコフスキー）の直交・関数どうしの直交。制約 {位置と運動量の対を、直交と読まない（シンプレクティックの対）}。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 592" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「直交する軸」のクラスがあります。性質は、「扱う道具」（虚軸のほかにも、いくつもある）、「直交の定義」（隣り合う角が等しい（ユークリッド）・内積が 0（線形代数））です。下位の組「直交の意味」に、「ふつう（ユークリッド）の直交」「時間と空間（ミンコフスキー）の直交」「関数どうしの直交」が並びます。読み違えを止める二つの制約の注があります：「位置と運動量の対を、直交と読まない（シンプレクティックの対）」「ミンコフスキーの直交を、教科書の内積の直交と同じものと読まない（自分自身と直交する 0 でないベクトルがある）」。">
 <rect width="1200" height="592" fill="#ffffff"/>
 <rect x="300.0" y="110" width="600" height="214" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">直交する軸</text>

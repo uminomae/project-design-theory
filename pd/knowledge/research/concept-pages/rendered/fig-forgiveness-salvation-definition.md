@@ -16,7 +16,7 @@
 <p class="fig-title"><b>赦しと救いのクラス図</b> <a class="info-i" href="#fig-forgiveness-salvation-definition-props" aria-label="赦しと救いのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-forgiveness-salvation-definition" data-zoom data-zoom-title="赦しと救いのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 804" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に Class「赦しと救い」（赦し・救い・病の根・罪の置き方・癒しの時）があり、下位の分け方として、新約からアウグスティヌス・ルター・キェルケゴール・パーリ経典とマイモニデス・『歎異抄』・ホールとフィンチャム・新田信也までの言い方が並びます。和解との区別の線、Love駆動開発とのつながりの線、読み違えを止める四つの制約の注があります。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 804" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に Class「赦しと救い」（赦し・救い・病の根・罪の置き方・癒しの時）があり、下位の分け方として、新約からアウグスティヌス・ルター・キェルケゴール・パーリ経典とマイモニデス・『歎異抄』・ホールとフィンチャム・新田信也までの言い方が並びます。和解との区別の線、Love駆動開発とのつながりの線、読み違えを止める一つの制約の注があります。">
 <rect width="1200" height="804" fill="#ffffff"/>
 <rect x="392.0" y="110" width="416" height="358" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">赦しと救い</text>

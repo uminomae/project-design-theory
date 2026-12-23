@@ -13,7 +13,10 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="information-processing.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">情報処理とは</span><span class="reader-linkcard__sub">信号を受けて、解き、ほかの形に変えて渡す処理を、入力から出力まで通して見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/information-processing.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">情報処理とは</span><span class="reader-linkcard__sub">信号を受けて、解き、ほかの形に変えて渡す処理を、二つの側面を包んで見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/information-processing.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="symbolic-processing.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">記号情報処理とは</span><span class="reader-linkcard__sub">記号の面を主に見た側面を、入力から出力まで通して見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/symbolic-processing.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="emotional-processing.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理とは</span><span class="reader-linkcard__sub">感情処理が、何を受けて、何をして、何を渡すかを、入力から出力まで通して見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing.html</span></span>
@@ -55,11 +58,11 @@
 <!--CP:definition-->
 <!--OPEN-->
 
-<a id="sg-definition"></a>このページは、信号を、一旦次のように置きます。
+<a id="sg-definition"></a>このページは、信号を、pjdhiro の見方をもとに、一旦次のように置きます。
 
 **信号は、身体の中を流れ、信号のように扱えるもの全部です。神経伝達物質やホルモン、脳や神経の働きも、視覚や聴覚の情報を伝える信号も、全部を含みます。**<!--出どころ:発言 2026-12-20-->
 
-記号（言葉・数・図）は、信号そのものとは置きません。視覚や聴覚の情報を伝える信号を、脳が記号として解釈している、というイメージで見ます。<!--出どころ:発言 2026-12-20-->
+pjdhiro は、記号（言葉・数・図）を、信号そのものとは置きません。視覚や聴覚の情報を伝える信号を、脳が記号として解釈している、というイメージで見ています。<!--出どころ:発言 2026-12-20-->
 
 例は、ここに挙げたものに限りません。信号のように扱えるものが見つかれば、足していきます。
 

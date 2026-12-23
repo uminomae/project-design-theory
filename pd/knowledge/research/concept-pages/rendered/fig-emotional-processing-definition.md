@@ -17,7 +17,7 @@
 <p class="fig-title"><b>感情処理のクラス図</b> <a class="info-i" href="#fig-emotional-processing-definition-props" aria-label="感情処理のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-emotional-processing-definition" data-zoom data-zoom-title="感情処理のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 870" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="感情処理のクラス図。感情処理は、信号を処理する広い意味での情報処理の一種。性質は四つ：入力は出来事に触れること、処理は評価・体験・気づき・名づけ、出力は感情を表すこと、処理しきれないものは考えや行動の乱れとして残る。左に、このサイトでの八つの段を部分として置く。止観（瞑想の段）・情動伝染（入力の段）・メタ認知（感情メタ認知の段）・自他境界（心理的境界の段）・価値と受容（処理の段）・解釈と慈悲（出力の段）。心の現状分析手法・Love駆動開発・心理的安全性につながり、感情調整・感情表出とは区別する。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 870" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「感情処理」のクラスがあります。一般の語「情報処理」の下位に立ちます。性質は、「入力」（出来事に触れる）、「処理」（評価・体験・気づき・名づけ）、「出力」（感情を表す）、「処理しきれないもの」（考えや行動の乱れとして残る）です。つながりの線が、「心の現状分析手法」（処理の実装例）、「Love駆動開発」（中心の読み物）、「心理的安全性」（思ったことを言えるか）へ伸びます。区別の線が、「感情調整」（目的のために、感情に働きかける）、「感情表出」（含むかどうかが、論によって違う）へ伸びます。満たす約束の interface は、「創造の5段階」（工事中）、「段階の受け取られ方」（工事中）です。">
 <rect width="1200" height="870" fill="#ffffff"/>
 <a class="uml-link" href="information-processing.html" aria-label="情報処理のページへ"><title>情報処理のページへ</title>
 <rect x="470" y="30" width="260" height="60" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>

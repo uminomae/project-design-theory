@@ -160,8 +160,8 @@ The stage while you are not working on it does not always bear fruit. Riso and H
 | Discernment | "Discovery is discernment, selection." (tr. p.51) |
 | The sense of beauty | "it is this special aesthetic sensibility that plays the part of the delicate sieve" (tr. p.60) |
 | Four stages | Wallas names the three stages Helmholtz described "Preparation", "Incubation" and "Illumination", and adds a fourth stage that Helmholtz did not describe, "Verification" (pp.80–81). In the everyday stream of thought, the four "constantly overlap each other" (p.81) |
-| Creating moods | "Since more of their energy is being used to create moods from which they believe they will be inspired, their work becomes sporadic." (Riso and Hudson p.149) |
-| As long as it is not written down | "Brilliant poetry, heart-rending music, and portentous winter novels pour from their imaginations—as long as they never try to write them down." (Riso and Hudson pp.156–157) |
+| Creating moods | "Since more of their energy is being used to create moods from which they believe they will be inspired, their work becomes sporadic." (Riso and Hudson pp.149–150) |
+| As long as it is not written down | "Brilliant poetry, heart-rending music, and portentous winter novels pour from their imaginations—as long as they never try to write them down." (Riso and Hudson p.158) |
 
 </div>
 
@@ -177,7 +177,7 @@ Sources: Poincaré (1908) *Science et méthode*. English translation: Poincaré 
 
 Wallas (1926) *The Art of Thought*. Jonathan Cape (full text checked against [the copy uploaded by the library of Claremont School of Theology (Internet Archive)](https://archive.org/details/theartofthought). Chapter IV, pp.80–81).
 
-Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin (Chapter 6, Type Four. Full text checked against an e-book. It can be read free through [Internet Archive's lending](https://archive.org/details/personalitytypes0000riso). Page numbers follow the print-page markers embedded in the e-book. pp.144–145, 149, 156–157). Paraphrases in the text are Claude's.
+Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin (Chapter 6, Type Four. Full text checked against an e-book. It can be read free through [Internet Archive's lending](https://archive.org/details/personalitytypes0000riso). Page numbers follow the print-page markers embedded in the e-book, rechecked against the Internet Archive scan of the print edition. pp.144–145, 149–150, 158). Paraphrases in the text are Claude's.
 
 Knoblich, Ohlsson, Haider & Rhenius ([1999](https://doi.org/10.1037/0278-7393.25.6.1534)) "Constraint relaxation and chunk decomposition in insight problem solving", *Journal of Experimental Psychology: Learning, Memory, and Cognition* 25(6):1534–1555 (full text checked against [the public PDF at the University of Cologne](https://www.kognition.uni-koeln.de/literature/Knoblich_etal_1999.pdf). The check was made for the psychology record of "[What Is Creation](https://uminomae.github.io/project-design-theory/cs/)" (in Japanese)).
 
