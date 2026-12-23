@@ -215,6 +215,8 @@ def draw(t):
             for k, i in enumerate(row):
                 box[i] = (C0 + k * (w + gap), y, w, h)
             y += h + 16
+            if any(len(n & set(row)) == 1 and n <= set(row) | set(below) for n in named for below in rows[rows.index(row) + 1:][:1]):
+                y += 40  # 次の段とのあいだに、番号や名のある線が通る
         if lane in under:
             y += 48
         if extra:
@@ -302,9 +304,10 @@ def draw(t):
             a, b = box[v["id"]], box[i]
             ax = min(max(b[0] + b[2] / 2, a[0]), a[0] + a[2])
             bx = min(max(ax, b[0]), b[0] + b[2])
-            ay, by = (a[1], b[1] + b[3])
+            above = a[1] < b[1]  # 注釈が、相手の上の段にある
+            ay, by = (a[1] + a[3], b[1]) if above else (a[1], b[1] + b[3])
             if ax != bx:  # 隣の列：角と角を斜めに結ぶ
-                ay, bx = a[1] + 10, b[0] + b[2] - (10 if ax > bx else -10)
+                ay, bx = ay + (-10 if above else 10), b[0] + b[2] - (10 if ax > bx else -10)
             o.append(anchor_line(f"M{ax:g} {ay:g}L{bx:g} {by:g}", v["固さ"]))
 
     mid = lambda b: (b[0] + b[2] / 2, b[1] + b[3] / 2)
@@ -323,6 +326,11 @@ def draw(t):
             low = max(a[1] + a[3], b[1] + b[3])
             d = f"M{mid(a)[0]:g} {a[1] + a[3]:g}V{low + 18:g}H{mid(b)[0]:g}V{b[1] + b[3]:g}"
             o.append(two((mid(a)[0] + mid(b)[0]) / 2, low + 42, e, "middle"))
+        elif la == lb and a[0] == b[0]:  # 同じ区画の、上下に並ぶ部品
+            x = mid(a)[0]
+            y0, y1 = (a[1] + a[3], b[1]) if a[1] < b[1] else (a[1], b[1] + b[3])
+            d = f"M{x:g} {y0:g}V{y1:g}"
+            o.append(two(x + 8, (y0 + y1) / 2, e, "start"))
         elif la == lb:
             yy = mid(a)[1]
             x0, x1 = (a[0] + a[2], b[0]) if a[0] < b[0] else (a[0], b[0] + b[2])
