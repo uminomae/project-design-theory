@@ -58,7 +58,7 @@
 <rect x="220.0" y="710" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="380.0" y="745" font-size="18" text-anchor="middle" fill="#0f172a">pdFrameworkMap</text>
 <path d="M590.0,256 L600.0,240 L610.0,256 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
-<text x="600.0" y="810" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、それぞれの見方の章</text>
+<text x="600.0" y="810" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、表の一行ずつ</text>
 </svg>
 <figcaption>DITA の型を、このサイトに当てる約束と、それを満たす十一の型（表から描いた図）</figcaption>
 </figure>

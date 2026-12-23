@@ -44,5 +44,5 @@
 <rect x="660.0" y="638" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="820.0" y="673" font-size="18" text-anchor="middle" fill="#0f172a">記録</text>
 <path d="M590.0,184 L600.0,168 L610.0,184 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
-<text x="600.0" y="738" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、それぞれの見方の章</text>
+<text x="600.0" y="738" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、表の一行ずつ</text>
 </svg>

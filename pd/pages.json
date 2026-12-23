@@ -1502,12 +1502,12 @@
    "path": "pd/reader/business-design-syllabus.html",
    "title": "Love駆動開発は、事業構想の授業になるか | Project Design",
    "lang": "ja",
-   "knowledgeType": "test",
+   "knowledgeType": "adapter",
    "knowledgePlace": "docs",
    "authorship": "pjdhiro-view",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.069",
+   "version": "1.070",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html"
@@ -1536,7 +1536,14 @@
     "https://uminomae.github.io/project-design-theory/reader/stages-screener.html",
     "https://uminomae.github.io/project-design-theory/reader/survival-trust-signals.html",
     "https://uminomae.github.io/project-design-theory/reader/trust.html"
-   ]
+   ],
+   "adapts": {
+    "hub": "事業構想の授業",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
+     "事業構想（学部の授業）"
+    ]
+   }
   },
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/business-words-en.html",

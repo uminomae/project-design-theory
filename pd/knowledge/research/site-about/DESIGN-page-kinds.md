@@ -173,7 +173,7 @@ container は、アプリケーションかデータの置き場（data store）
 
 決めた（pjdhiro・2026-12-17・二度目の判断）：
 - 層 2 の値から `readme` と `app` を外し、層 2 は働きだけにする。サイトの説明と道具は、層 1 の説明（`readme`）と道具（`bin`）で表す。§4 の表の README とアプリの行、§5 の問い 1・2 は層 1 へ移す。
-- 設計の文書の 13 枚の層 2：目次は site-architecture。アダプタは site-c4・site-uml・site-dita。テストコードは site-evaluation・material-checklist・competency-frameworks・kaken-map・wef-2027-skills（英語版も）・business-design-syllabus・site-knowledge-type・talent-management（この二枚は 2026-12-17 にアダプタから移した。外の論を引く目的で見直した）。2026-12-24 に、結果のページ 5 枚を記録へ、site-evaluation を目次へ移した。
+- 設計の文書の 13 枚の層 2：目次は site-architecture。アダプタは site-c4・site-uml・site-dita。テストコードは site-evaluation・material-checklist・competency-frameworks・kaken-map・wef-2027-skills（英語版も）・business-design-syllabus・site-knowledge-type・talent-management（この二枚は 2026-12-17 にアダプタから移した。外の論を引く目的で見直した）。2026-12-24 に、結果のページ 5 枚を記録へ、site-evaluation を目次へ、business-design-syllabus をアダプタへ移した。
 
 決めた（pjdhiro・2026-12-17・三度目の判断）：
 - 層 2 は、層 1 と独立には決めない。層 1 を先に決め、層 2 は、その置き場の中での働きとして決める。層 2 の値の名は置き場をまたいで共通にし、意味は「層 1 × 層 2」の組で読む。組ごとの意味は、置き場の 5W1H の側に書く。出てこない組は、埋めずに空きのまま置く。
@@ -187,8 +187,8 @@ container は、アプリケーションかデータの置き場（data store）
 | 説明 × 目次 | サイト全体の道案内。初めて来た人が、どこから読むかを選ぶ | about |
 | 説明 × テストコード | 読む前に当てる、取り違えの注意 | reading-directions |
 | 設計の文書 × 目次 | 設計の見方の入口。図を並べ、詳しいページへ案内する。測った結果のページへの案内（2026-12-24） | site-architecture・site-evaluation |
-| 設計の文書 × アダプタ | 外の設計の標準や枠組み（C4・UML・DITA）を、このサイトに当てはめて読めるようにする | site-c4・site-uml・site-dita |
-| 設計の文書 × テストコード | サイトのページを点検するための物差し | material-checklist・business-design-syllabus（仕分けは迷う） |
+| 設計の文書 × アダプタ | 外の設計の標準や枠組み（C4・UML・DITA）を、このサイトに当てはめて読めるようにする。このサイトの論を、外の形（授業）で使えるように読み替えるのも含む（pjdhiro・2026-12-24） | site-c4・site-uml・site-dita・business-design-syllabus |
+| 設計の文書 × テストコード | サイトのページを点検するための物差し | material-checklist |
 | 設計の文書 × 記録 | サイトの成り立ちを、作ってきた順に日付を持って書く（pjdhiro・2026-12-18。12-17 の表に無かった組）。外の物差しをサイトに当ててみた結果（2026-12-24） | site-history・site-history-2・kaken-map・competency-frameworks・wef-2027-skills・talent-management・site-knowledge-type |
 | 本体 × 目次 | 論のまとまりの入口。下のページを並べて案内する | abilities・design-flow |
 | 本体 × やり方 | 手順を書く | method-stages |

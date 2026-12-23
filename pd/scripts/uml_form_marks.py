@@ -59,8 +59,9 @@ def html_table(text):
 
 # 行ごとに、このサイトの側の読みを書いた列。この列があれば、表の行そのものが実現の中身で、見方ごとの章は求めない
 # （外の枠をこのサイトに当てる向きのアダプタ。C4・UML・DITA の三枚・2026-12-17。
+#  授業の回に読み物を当てる表も同じ形。事業構想の授業の案・2026-12-24。
 #  元の箱を、たとえの名前に置き換える辞書の表も同じ形。魔導書・ゲームワールドモデルの二枚・2026-12-19）
-SITE_COLS = ("このサイトで", "元の型", "魔導書での名前", "ゲームワールドモデルでの名前")
+SITE_COLS = ("このサイトで", "元の型", "魔導書での名前", "ゲームワールドモデルでの名前", "読み物の対応")
 
 
 # 項目のテストコード（2026-12-24。12-18 からはアダプタ）：md のページでなく JSON の一項目に持ち、目次のページが畳んで並べるもの。
@@ -114,6 +115,8 @@ def interface(md):
     if not t:
         raise ValueError("interface の印のあとに表が無い")
     head, rows = t[0]
+    if rows and all(r and r[0].isdigit() for r in rows):  # 1 列目が番号だけの表は、2 列目を名として読む（2026-12-24）
+        head, rows = head[1:], [r[1:] for r in rows]
     # 見方の名は、行の末尾の括弧書き（「（のちの呼び名はパワー）」など）を除いて読む
     # 行の名を章へのリンクにしてあれば、その文字だけを読む（2026-12-23）
     real = [re.sub(r"（[^（）]*）$", "", unlink(r[0])).strip() for r in rows if r and r[0]]
@@ -125,7 +128,8 @@ def interface(md):
     missing = [r for r in real if not any(h.startswith(r + "では") for h in heads) and r not in subs]
     if missing:
         raise ValueError(f"見方 {'・'.join(missing)} の章（「## （見方）では…」か、名だけの「## （見方）」「### （見方）」）が無い")
-    return {"name": name, "ops": head[1:], "realizations": real, "tables": [[unlink(r[0]) for r in b if r] for _, b in tables(md)]}
+    return {"name": name, "ops": head[1:], "realizations": real, "tables": [[unlink(r[0]) for r in b if r] for _, b in tables(md)],
+            "from_rows": any(h in SITE_COLS for h in head[1:])}
 
 
 # 確かめる場合を md の表でなく JSON の正本から組むページの印 → その JSON から名を読む関数（2026-12-17）
@@ -386,7 +390,7 @@ def _draw_interface_tall(a, W, ix, iw, top, b):
               _box(x, y, rw, rh), _t(x + rw / 2, y + 35, r, 18)]
     b.append(f'<path d="M{c - 10},{top + 16} L{c},{top} L{c + 10},{top + 16} Z" fill="#ffffff" stroke="{MID}" stroke-width="1.5"/>')
     ry = y0 + (rows - 1) * step + rh
-    note = "左右の箱は、それぞれの見方の章"
+    note = "左右の箱は、表の一行ずつ" if a.get("from_rows") else "左右の箱は、それぞれの見方の章"
     b.append(_t(W / 2, ry + 44, "点線と白い三角：約束を満たす（Realization）。" + note, 15, fill=MUTE))
     return _svg(W, ry + 64, b)
 
