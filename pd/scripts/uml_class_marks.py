@@ -12,6 +12,8 @@
   下位の組（genset）は、実例の下位クラスにはできないので、網の層の「読みの並び」として、三角の無い点線でつなぐ。
 - <!--UML:attr 名 | 中身 | 種類-->：属性。種類（任意）は «» に入れて添える（たとえば、教科書の事実・模式図の約束・たとえ）。
 - <!--UML:assoc 相手 | 中身-->：Association。サイトの論の、ほかの Class とのつながり。
+- <!--UML:part 相手 | 読み-->：全体と部分（集約）。全体の側のページにだけ置く。部分の側の図には、道具がこの印を逆から引いて、
+  全体の箱とひし形を描く（wholes()・2026-12-23）。部分の側に関連の印を重ねて置かない。
 - <!--UML:distinct 相手 | 中身-->：取り違えやすい隣の語との区別（«区別» はこのサイトの印の案で、UML の標準の印ではない）。
 - <!--UML:constraint 文-->：Constraint。図では { } に入れて注の箱に並べる。
 - <!--UML:genset 集合の名 | 下位1・下位2・… | 強める下位-->：GeneralizationSet。下位の分け方。既定は {incomplete, overlapping}
@@ -46,8 +48,11 @@ NEAR = re.compile(r"<!--\s*uml\s*[:：]\s*[^\s>]*", re.I)
 STRICT_HEAD = re.compile(r"<!--UML:[a-z]+ ")
 # 種類ごとの、| で区切る欄の数の最小と最大（設計書 §8.5 の印の一覧。scripts/check-uml-marks.py もここを引く）
 FIELDS = {"class": (1, 1), "general": (1, 2), "individual": (1, 2), "attr": (2, 3), "assoc": (1, 2), "distinct": (1, 2),
+          "part": (1, 2),  # 全体と部分（試し 8・§8.5）
           "constraint": (1, 1), "genset": (2, 3), "instance": (2, 3),
-          "operations": (1, 1),  # やり方のページの印（§8.6）
+          "operations": (1, 5), "on": (1, 2),  # やり方のページの印（§8.6。二つ目の欄と on は試し 6・三つ目の欄は試し 9・四つ目の欄は試し 10・五つ目の欄は試し 13）
+          "system": (1, 1), "nolink": (2, 2),  # つながりの全部をたどるフル版の図と、リンクしない語（試し 14・§8.6）
+          "flow": (1, 1), "out": (1, 3),  # やり方のページの動き（試し 7）
           "interface": (1, 1), "tests": (1, 2), "instances": (1, 4), "slot": (1, 1)}  # アダプタ・テストコード・記録（§8.7）
 INTERFACES = [("five-stages", "創造の5段階"), ("stage-reception", "段階の受け取られ方")]
 
@@ -55,6 +60,11 @@ INK = "#0f172a"
 MID = "#334155"
 MUTE = "#94a3b8"
 NAVY = "#2e3a6e"
+# 線の色（決めた・2026-12-23・§8.6）。UML の図は（フル版を除いて）、線の両端のうち数の少ない側の一つずつに、この順で色を当てる。
+# 多い側に当てると、色が足りずに繰り返し、見分けられない。どれも白い地で読める濃さ
+LINES = ("#1d4ed8", "#c2410c", "#15803d", "#a21caf", "#0e7490", "#b91c1c", "#6d28d9", "#a16207", "#475569", "#be185d")
+# クラス図は線がどれも一つのクラスに集まるので、線のまとまりごとに一色。どのページでも同じ色にする
+HUE = {"general": LINES[0], "assoc": LINES[1], "part": LINES[2], "distinct": LINES[3], "iface": LINES[4], "sub": (LINES[6], LINES[7], LINES[9])}
 FONT = "Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif"
 
 
@@ -78,7 +88,7 @@ def check_near(md):
 
 def parse(md):
     check_near(md)
-    m = {"class": None, "general": [], "individual": [], "attr": [], "assoc": [], "distinct": [], "constraint": [], "genset": [], "instance": []}
+    m = {"class": None, "general": [], "individual": [], "attr": [], "part": [], "assoc": [], "distinct": [], "constraint": [], "genset": [], "instance": []}
     for kind, body in MARK.findall(md):
         if kind not in m:
             raise ValueError(f"<!--UML:{kind} …--> は知らない印")
@@ -195,6 +205,8 @@ def page_index():
             if re.search(r'<html lang="ja"', Path(t).read_text(encoding="utf-8")):
                 pages.append((sp, BASE + sp, _title(t)))
         m = src.exists() and re.search(r"<!--UML:class (.*?)-->", src.read_text(encoding="utf-8"))
+        # 概念ページが無く、やり方のページ自身がクラスを形にするもの（operations の三つ目の欄「このページ」）も引く
+        m = m or (src.exists() and re.search(r"<!--UML:operations ([^|>]*?) *\|[^|>]*\| *このページ *(?:\|[^>]*)?-->", src.read_text(encoding="utf-8")))
         if m:
             marks[sp] = m.group(1).strip()
     url_of = {}
@@ -209,6 +221,23 @@ def page_index():
     idx.update({k: next(iter(v)) for k, v in full.items() if len(v) == 1})
     idx.update({n: url_of[sp] for sp, n in marks.items() if sp in url_of})
     return idx, url_of
+
+
+@functools.lru_cache(maxsize=1)
+def _whole_index():
+    out = {}
+    for p in sorted((ROOT / "pd/knowledge/research").glob("*/READER-*.md")):
+        t = p.read_text(encoding="utf-8")
+        c = re.search(r"<!--UML:class (.*?)-->", t)
+        for body in re.findall(r"<!--UML:part (.*?)-->", t) if c else []:
+            a, _, b = (x.strip() for x in body.partition("|"))
+            out.setdefault(a, []).append((c.group(1).strip(), b))
+    return out
+
+
+def wholes(name):
+    """この概念を部分に持つ全体：[(全体の名, 読み)]。全体の側の part の印から引く"""
+    return _whole_index().get(name, [])
 
 
 def rel_url(frm, to):
@@ -281,7 +310,7 @@ def links(md, page):
     for i, ln in enumerate(lines):
         for kind, body in MARK.findall(ln):
             parts = [x.strip() for x in body.split("|")]
-            if kind in ("general", "assoc", "distinct"):
+            if kind in ("general", "part", "assoc", "distinct"):
                 u = idx.get(parts[0])
                 if u and here and u != here:
                     out["page"][parts[0]] = rel_url(here, u)
@@ -300,6 +329,12 @@ def links(md, page):
                         out["sub"][sub] = "#" + t
                     else:
                         out["miss"].append(sub)
+    c = re.search(r"<!--UML:class (.*?)-->", md)
+    for w, _ in wholes(c.group(1).strip()) if c else []:
+        if here and idx.get(w):
+            out["page"][w] = rel_url(here, idx[w])
+        else:
+            out["miss"].append(w)
     for cid, ja in INTERFACES:
         if f"<!--CP:{cid}-->" in md:
             if cid == "five-stages":
@@ -431,7 +466,8 @@ def draw(m, L=None):
         rows_txt.append(wrap_text(f"{a} = {v}" if ind else f"{a}：{v}", 19, cw - 32 - kw, cw - 32))
     row_h = [ap + LH * (len(t) - 1) for t in rows_txt]
     ch = 78 + (sum(row_h) if attrs else ap)
-    nleft = len(m["assoc"]) + len(m["distinct"])
+    whole = wholes(m["class"])
+    nleft = len(whole) + len(m["part"]) + len(m["assoc"]) + len(m["distinct"])
     if nleft > 5:  # 左の列が長いときは、クラスの箱を列の中ほどへ下げて、線を広げる
         top = max(top, 40 + nleft * 60 / 2 - ch / 2)
     out.append(box(cx - cw / 2, top, cw, ch, fill="#eef0f7", stroke=NAVY, sw=3))
@@ -469,13 +505,13 @@ def draw(m, L=None):
         out += wrap(ah, f"性質「{a}」の章へ", row, name=1 if ah else 0)
         y0 += row_h[i]
     if m["general"]:
-        out.append(line([(cx, top), (cx, gy)], marker="tri"))
+        out.append(line([(cx, top), (cx, gy)], marker="tri", stroke=HUE["general"]))
         # 読みの文は矢印の右に置く。右の実現の線に届くなら、その手前で折り返す
         room = (max(890, cx + cw / 2 + 15) - 12 - (cx + 16)) if m["interfaces"] else (W - 20 - (cx + 16))
         n = max(8, int(room // 16))
         rows = [gread[i:i + n] for i in range(0, len(gread), n)]
         for i, r in enumerate(rows):
-            out.append(text(cx + 16, gy + 58 - 10 * (len(rows) - 1) + 20 * i, r, 16, anchor="start", fill=MID))
+            out.append(text(cx + 16, gy + 58 - 10 * (len(rows) - 1) + 20 * i, r, 16, anchor="start", fill=HUE["general"]))
     cls_top, cls_bot = top, top + ch
     cls_mid = top + ch / 2
 
@@ -483,9 +519,22 @@ def draw(m, L=None):
     ly = 40
     if ind and (m["assoc"] or m["distinct"]):
         out.append(text(20, 26, "網の層：語と概念のつながり", 15, anchor="start", fill=MID))
-    left = [(n, v, "assoc") for n, v in m["assoc"]] + [(n, v, "distinct") for n, v in m["distinct"]]
+    if m["part"] and not ind:
+        out.append(text(20, 26, f"{m['class']}の部分", 15, anchor="start", fill=MID))
+    left = [(n, v, "part") for n, v in m["part"]] + [(n, f"{v}として持つ" if v else "部分として持つ", "whole") for n, v in whole] + [(n, v, "assoc") for n, v in m["assoc"]] + [(n, v, "distinct") for n, v in m["distinct"]]
     tight = len(left) > 5  # 多いときは箱を詰める
     bh, step = (50, 60) if tight else (66, 92)
+    if whole and not m["part"]:  # 全体の箱（列の頭）からのひし形の線が、折れずにクラスの箱へ入る高さまで、列を下げる（2026-12-23）
+        ly = max(ly, cls_top + 14 - bh / 2)
+    if m["part"]:
+        # 全体と部分（集約）：部分の線を一本の背骨にまとめ、全体の側に白抜きのひし形を一つ置く（試し 8・2026-12-23）
+        mids = [ly + bh / 2 + step * i for i in range(len(m["part"]))]
+        edge = cx - cw / 2
+        sx, py = 270 + max(6, (edge - 24 - 270) / 2), min(max(sum(mids) / len(mids), cls_top + 14), cls_bot - 14)
+        out += [f'<polyline points="270,{my} {sx},{my}" fill="none" stroke="{HUE["part"]}" stroke-width="2"/>' for my in mids]
+        out.append(f'<polyline points="{sx},{min(mids + [py])} {sx},{max(mids + [py])}" fill="none" stroke="{HUE["part"]}" stroke-width="2"/>'
+                   f'<polyline points="{sx},{py} {edge - 24},{py}" fill="none" stroke="{HUE["part"]}" stroke-width="2"/>'
+                   f'<path d="M{edge},{py} L{edge - 12},{py - 8} L{edge - 24},{py} L{edge - 12},{py + 8} Z" fill="#ffffff" stroke="{HUE["part"]}" stroke-width="2"/>')
     for n, v, k in left:
         sub = ("«区別» " if k == "distinct" else "") + v
         nh = L["page"].get(n)
@@ -506,10 +555,15 @@ def draw(m, L=None):
                                         text(145, ly + (22 if tight else 28), n, fit_size(n, 18 if tight else 20, 236 - (28 if nh else 0)))]
                     + subs_t + ([page_mark(250, ly + 4)] if nh else []))
         ey = min(max(ly + bh / 2, cls_top + 14), cls_bot - 14)
-        if k == "assoc":
-            out.append(line([(270, ly + bh / 2), (cx - cw / 2, ey)]))
-        else:
-            out.append(line([(cx - cw / 2, ey), (270, ly + bh / 2)], marker="open", dash="8 6"))
+        if k == "whole":
+            # この概念は、左の全体の部分（集約）：白抜きのひし形は、全体の箱の側に置く（2026-12-23）
+            my = ly + bh / 2
+            out.append(f'<polyline points="294,{my} {cx - cw / 2},{ey}" fill="none" stroke="{HUE["part"]}" stroke-width="2"/>'
+                       f'<path d="M270,{my} L282,{my - 8} L294,{my} L282,{my + 8} Z" fill="#ffffff" stroke="{HUE["part"]}" stroke-width="2"/>')
+        elif k == "assoc":
+            out.append(line([(270, ly + bh / 2), (cx - cw / 2, ey)], stroke=HUE["assoc"]))
+        elif k == "distinct":
+            out.append(line([(cx - cw / 2, ey), (270, ly + bh / 2)], marker="open", dash="8 6", stroke=HUE["distinct"]))
         ly += step
 
     # 右：二つの interface と、制約の注
@@ -522,13 +576,13 @@ def draw(m, L=None):
         out += wrap(L["iface"].get(ja), f"「{ja}」の章へ", [box(ix, ry, iw, 56, stroke=MUTE if st == "該当無し" else MID),
                                                           text(icx, ry + 22, "«interface»", 14, fill=MID),
                                                           text(icx, ry + 45, ja, 19, fill=MID if st == "該当無し" else INK)], name=2)
-        out.append(line([(cx + cw / 2, cls_top + 24), (elbow, cls_top + 24), (elbow, ry + 28), (ix, ry + 28)], marker="tri", dash="8 6"))
+        out.append(line([(cx + cw / 2, cls_top + 24), (elbow, cls_top + 24), (elbow, ry + 28), (ix, ry + 28)], marker="tri", dash="8 6", stroke=HUE["iface"]))
         if st:
             out.append(text(ix + iw - 8, ry + 76, ("🚧 " if st == "工事中" else "") + st, 14, anchor="end", fill=MID))
             ry += 20
         ry += 80
     if m["interfaces"]:
-        out.append(text(elbow + 8, ry - 8, "実現", 14, anchor="start", fill=MID))
+        out.append(text(elbow + 8, ry - 8, "実現", 14, anchor="start", fill=HUE["iface"]))
     # 中央の箱が広いか、制約の文が右の注の箱（幅 360）に収まらないときは、注を図の下の段に置く
     wide = cx + cw / 2 + 30 > 820 or any((len(c) + 2) * 17 + 32 > 360 for c in m["constraint"])
     if m["constraint"] and not wide:
@@ -545,6 +599,7 @@ def draw(m, L=None):
     # 下：下位の分け方（GeneralizationSet）
     y = max(cls_bot + 70, ly + 50, bottom + 60)
     for g, (name, subs, strong) in enumerate(m["genset"]):
+        ink = HUE["sub"][g % len(HUE["sub"])]  # 下位の組ごとに一色
         per = 4  # 一段に四つまで。多ければ折り返し、左の背骨でつなぐ
         rows = [subs[i:i + per] for i in range(0, len(subs), per)]
         bw = 240 if len(subs) <= 4 else 260
@@ -552,18 +607,18 @@ def draw(m, L=None):
         hub0 = y - 34
         if ind:
             # 網の層：実例は下位クラスを持てないので、読みの並びとして三角の無い点線でつなぐ
-            out.append(f'<line x1="{cx}" y1="{hub0}" x2="{cx}" y2="{cls_bot + (34 if ind[1] else 0)}" stroke="{MID}" stroke-width="2" stroke-dasharray="6 5"/>')
-            out.append(text(cx + 12, hub0 - 8, "網の層：" + name + "（読みの並び。下位クラスではない）", 16, anchor="start", fill=MID))
+            out.append(f'<line x1="{cx}" y1="{hub0}" x2="{cx}" y2="{cls_bot + (34 if ind[1] else 0)}" stroke="{ink}" stroke-width="2" stroke-dasharray="6 5"/>')
+            out.append(text(cx + 12, hub0 - 8, "網の層：" + name + "（読みの並び。下位クラスではない）", 16, anchor="start", fill=ink))
         elif g == 0:
-            out.append(line([(cx, hub0), (cx, cls_bot)], marker="tri"))
-            out.append(text(cx + 12, hub0 - 8, "{incomplete, overlapping} " + name, 16, anchor="start", fill=MID))
+            out.append(line([(cx, hub0), (cx, cls_bot)], marker="tri", stroke=ink))
+            out.append(text(cx + 12, hub0 - 8, "{incomplete, overlapping} " + name, 16, anchor="start", fill=ink))
         else:
             # 二つ目からの組は、真ん中を上がると一つ目の組の箱を貫く。図の右の端の背骨で上げ、
             # 上位の箱の右の辺に入れる（2026-12-22。前は「心理学」の箱を線が貫き、題が箱に重なった）。
             # 右の端 1192 と箱の辺の cls_bot - 20 は、注（制約）への点線が使うので、内側の 1176 を通し、入る高さもずらす
             rx, ey = 1176, cls_bot - 52 - 26 * (g - 1)
-            out.append(line([(max(cx, 600), hub0), (rx, hub0), (rx, ey), (cx + cw / 2, ey)], marker="tri"))
-            out.append(text(cx + 12, hub0 - 8, "{incomplete, overlapping} " + name, 16, anchor="start", fill=MID))
+            out.append(line([(max(cx, 600), hub0), (rx, hub0), (rx, ey), (cx + cw / 2, ey)], marker="tri", stroke=ink))
+            out.append(text(cx + 12, hub0 - 8, "{incomplete, overlapping} " + name, 16, anchor="start", fill=ink))
         spine = 12
         for r, row in enumerate(rows):
             n = len(row)
@@ -574,12 +629,12 @@ def draw(m, L=None):
             a = min(xs + [cx]) if r == 0 else spine
             if len(rows) > 1 and r == 0:
                 a = spine
-            out.append(f'<line x1="{a}" y1="{hub}" x2="{max(xs + [cx])}" y2="{hub}" stroke="{MID}" stroke-width="2"/>')
+            out.append(f'<line x1="{a}" y1="{hub}" x2="{max(xs + [cx])}" y2="{hub}" stroke="{ink}" stroke-width="2"/>')
             if r > 0:
-                out.append(f'<line x1="{spine}" y1="{hub0}" x2="{spine}" y2="{hub}" stroke="{MID}" stroke-width="2"/>')
+                out.append(f'<line x1="{spine}" y1="{hub0}" x2="{spine}" y2="{hub}" stroke="{ink}" stroke-width="2"/>')
             for i, sub in enumerate(row):
                 bx = x0 + i * (bw + gap)
-                out.append(f'<line x1="{bx + bw / 2}" y1="{hub}" x2="{bx + bw / 2}" y2="{y}" stroke="{MID}" stroke-width="2"/>')
+                out.append(f'<line x1="{bx + bw / 2}" y1="{hub}" x2="{bx + bw / 2}" y2="{y}" stroke="{ink}" stroke-width="2"/>')
                 hi = sub == strong
                 out += wrap(L["sub"].get(sub), f"「{sub}」の章へ",
                             [box(bx, y, bw, 56, fill="#eef0f7" if hi else "#ffffff", stroke=NAVY if hi else MID, sw=3 if hi else 2),

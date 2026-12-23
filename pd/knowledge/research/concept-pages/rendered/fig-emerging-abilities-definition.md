@@ -48,7 +48,7 @@
 <text x="145" y="100" font-size="12" text-anchor="middle" fill="#334155">で考える</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 373.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 373.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="thinking-dispositions.html" aria-label="思考を動かす構えと体力のページへ"><title>思考を動かす構えと体力のページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="160" font-size="18" text-anchor="middle" fill="#0f172a">思考を動かす構えと体力</text>
@@ -56,24 +56,24 @@
 <text x="145" y="192" font-size="12" text-anchor="middle" fill="#334155">構えや気質の名前の中身</text>
 <path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,165.0 373.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,165.0 373.0,165.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="creative-thinking.html" aria-label="創造的思考のページへ"><title>創造的思考のページへ</title>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">創造的思考</text>
 <text x="145" y="276" font-size="12" text-anchor="middle" fill="#334155">名前の一つである創造的思考が何を指すか</text>
 <path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,257.0 373.0,257.0" fill="none" stroke="#334155" stroke-width="2"/>
-<polyline points="600,504 600.0,484.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,468 L608.0,484.0 L592.0,484.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="612" y="496" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 名前を付けた側</text>
-<line x1="330.0" y1="504" x2="870.0" y2="504" stroke="#334155" stroke-width="2"/>
-<line x1="330.0" y1="504" x2="330.0" y2="538" stroke="#334155" stroke-width="2"/>
+<polyline points="270,257.0 373.0,257.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="600,504 600.0,484.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M600,468 L608.0,484.0 L592.0,484.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="612" y="496" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 名前を付けた側</text>
+<line x1="330.0" y1="504" x2="870.0" y2="504" stroke="#6d28d9" stroke-width="2"/>
+<line x1="330.0" y1="504" x2="330.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
 <rect x="210.0" y="538" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="330.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">仕事の側で付いた名前</text>
-<line x1="600.0" y1="504" x2="600.0" y2="538" stroke="#334155" stroke-width="2"/>
+<line x1="600.0" y1="504" x2="600.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
 <rect x="480.0" y="538" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">教育の側で付いた名前</text>
-<line x1="870.0" y1="504" x2="870.0" y2="538" stroke="#334155" stroke-width="2"/>
+<line x1="870.0" y1="504" x2="870.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
 <rect x="750.0" y="538" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="870.0" y="573" font-size="15" text-anchor="middle" fill="#0f172a">計算機と AI の側で付いた名前</text>
 <rect x="20" y="628" width="1160" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>

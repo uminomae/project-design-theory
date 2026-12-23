@@ -148,8 +148,11 @@ def _on_branch(commit: str) -> bool:
     手元の git に在るだけでは足りない。載せ直し（rebase）で番号が変わる前の commit は手元にだけ残り、
     新しい clone（GitHub の Check）には無く、公開ページの正本へのリンクも開けない（2026-12-22）。
     """
-    r = subprocess.run(["git", "merge-base", "--is-ancestor", commit, "HEAD"], cwd=ROOT, capture_output=True)
-    return r.returncode == 0
+    def within(tip):
+        return subprocess.run(["git", "merge-base", "--is-ancestor", commit, tip], cwd=ROOT, capture_output=True).returncode == 0
+    # 合流の途中（MERGE_HEAD がある間）は、合流する相手の履歴も、次の commit の履歴に入る（2026-12-23）
+    merging = subprocess.run(["git", "rev-parse", "-q", "--verify", "MERGE_HEAD"], cwd=ROOT, capture_output=True).returncode == 0
+    return within("HEAD") or (merging and within("MERGE_HEAD"))
 
 
 def check_ledger() -> int:

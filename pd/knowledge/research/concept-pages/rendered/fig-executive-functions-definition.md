@@ -36,15 +36,15 @@
 <rect class="uml-link__hit" x="322.0" y="353" width="556" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="334.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">作業記憶の量：若い大人で、まとまりが 3 から 5 ほど</text>
 </a>
-<polyline points="600,448 600.0,428.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,412 L608.0,428.0 L592.0,428.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="612" y="440" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 頭の働きの分け方</text>
-<line x1="465.0" y1="448" x2="735.0" y2="448" stroke="#334155" stroke-width="2"/>
-<line x1="465.0" y1="448" x2="465.0" y2="482" stroke="#334155" stroke-width="2"/>
+<polyline points="600,448 600.0,428.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M600,412 L608.0,428.0 L592.0,428.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="612" y="440" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 頭の働きの分け方</text>
+<line x1="465.0" y1="448" x2="735.0" y2="448" stroke="#6d28d9" stroke-width="2"/>
+<line x1="465.0" y1="448" x2="465.0" y2="482" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#知能検査の外で分けられてきた頭の働き" aria-label="「実行機能」の章へ"><title>「実行機能」の章へ</title>
 <rect x="345.0" y="482" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="465.0" y="517" font-size="17" text-anchor="middle" fill="#0f172a">実行機能</text>
 </a>
-<line x1="735.0" y1="448" x2="735.0" y2="482" stroke="#334155" stroke-width="2"/>
+<line x1="735.0" y1="448" x2="735.0" y2="482" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#知能検査の外で分けられてきた頭の働き" aria-label="「作業記憶」の章へ"><title>「作業記憶」の章へ</title>
 <rect x="615.0" y="482" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="735.0" y="517" font-size="17" text-anchor="middle" fill="#0f172a">作業記憶</text>

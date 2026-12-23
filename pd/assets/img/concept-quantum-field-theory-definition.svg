@@ -31,28 +31,28 @@
 <text x="145" y="100" font-size="12" text-anchor="middle" fill="#334155">五つの語に当てる</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 300.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 300.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="ldd-creation.html" aria-label="創造の形のページへ"><title>創造の形のページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">創造の形</text>
 <text x="145" y="184" font-size="13" text-anchor="middle" fill="#334155">名前の付き方の話に、場の励起を添える</text>
 <path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,165.0 300.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,165.0 300.0,165.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="955.0" y="40" width="225.0" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1067.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text class="uml-link__name" x="1067.0" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="900.0,134 915.0,134 915.0,68 939.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M955.0,68 L939.0,76.0 L939.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="900.0,134 915.0,134 915.0,68 939.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M955.0,68 L939.0,76.0 L939.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
 <rect x="955.0" y="120" width="225.0" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1067.0" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text class="uml-link__name" x="1067.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="900.0,134 915.0,134 915.0,148 939.0,148.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M955.0,148 L939.0,156.0 L939.0,140.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="900.0,134 915.0,134 915.0,148 939.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M955.0,148 L939.0,156.0 L939.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <text x="1172.0" y="196" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
-<text x="923.0" y="212" font-size="14" text-anchor="start" fill="#334155">実現</text>
+<text x="923.0" y="212" font-size="14" text-anchor="start" fill="#0e7490">実現</text>
 <rect x="20" y="460" width="1160" height="152" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="494" font-size="17" text-anchor="start" fill="#0f172a">{粒子を、はじめからある小さな玉と読まない}</text>
 <text x="36" y="526" font-size="17" text-anchor="start" fill="#0f172a">{真空を、何も無い所と読まない}</text>

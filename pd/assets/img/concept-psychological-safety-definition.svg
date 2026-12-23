@@ -27,35 +27,35 @@
 <text x="145" y="100" font-size="12" text-anchor="middle" fill="#334155">の推測）</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 354.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 354.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="defense-mechanisms.html" aria-label="心理的防衛機制のページへ"><title>心理的防衛機制のページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">防衛の成熟の度合い</text>
 <path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,165.0 354.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,165.0 354.0,165.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="trust.html" aria-label="信頼のページへ"><title>信頼のページへ</title>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">信頼</text>
 <text x="145" y="276" font-size="11" text-anchor="middle" fill="#334155">«区別» 相手への期待と、自分が保てる感じ</text>
 <path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="354.0,257.0 270,257.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,249.0 L270,257.0 L286.0,265.0" fill="none" stroke="#334155" stroke-width="2"/>
-<polyline points="600,392 600.0,372.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,356 L608.0,372.0 L592.0,372.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="612" y="384" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 使われた場</text>
-<line x1="330.0" y1="392" x2="870.0" y2="392" stroke="#334155" stroke-width="2"/>
-<line x1="330.0" y1="392" x2="330.0" y2="426" stroke="#334155" stroke-width="2"/>
+<polyline points="354.0,257.0 270,257.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,249.0 L270,257.0 L286.0,265.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="600,392 600.0,372.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M600,356 L608.0,372.0 L592.0,372.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="612" y="384" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 使われた場</text>
+<line x1="330.0" y1="392" x2="870.0" y2="392" stroke="#6d28d9" stroke-width="2"/>
+<line x1="330.0" y1="392" x2="330.0" y2="426" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#来歴から言えること" aria-label="「創造の条件の論」の章へ"><title>「創造の条件の論」の章へ</title>
 <rect x="210.0" y="426" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="330.0" y="461" font-size="17" text-anchor="middle" fill="#0f172a">創造の条件の論</text>
 </a>
-<line x1="600.0" y1="392" x2="600.0" y2="426" stroke="#334155" stroke-width="2"/>
+<line x1="600.0" y1="392" x2="600.0" y2="426" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#来歴から言えること" aria-label="「組織の変化」の章へ"><title>「組織の変化」の章へ</title>
 <rect x="480.0" y="426" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="600.0" y="461" font-size="17" text-anchor="middle" fill="#0f172a">組織の変化</text>
 </a>
-<line x1="870.0" y1="392" x2="870.0" y2="426" stroke="#334155" stroke-width="2"/>
+<line x1="870.0" y1="392" x2="870.0" y2="426" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#1999-年-チームの研究へ" aria-label="「チームの研究」の章へ"><title>「チームの研究」の章へ</title>
 <rect x="750.0" y="426" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="870.0" y="461" font-size="17" text-anchor="middle" fill="#0f172a">チームの研究</text>

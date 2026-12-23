@@ -49,14 +49,14 @@
 <text x="145" y="100" font-size="12" text-anchor="middle" fill="#334155">数直線から一歩ずつ説明する</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 335.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 335.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="fundamental-theorem-of-algebra.html" aria-label="代数学の基本定理のページへ"><title>代数学の基本定理のページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">代数学の基本定理</text>
 <text x="145" y="184" font-size="12" text-anchor="middle" fill="#334155">zⁿ = 1 の答えを、オイラーの式で書ける</text>
 <path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,165.0 335.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,165.0 335.0,165.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="euler-unfolded.html" aria-label="オイラーの等式がたたんだもののページへ"><title>オイラーの等式がたたんだもののページへ</title>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="252" font-size="14" text-anchor="middle" fill="#0f172a">オイラーの等式がたたんだもの</text>
@@ -64,7 +64,7 @@
 <text x="145" y="284" font-size="12" text-anchor="middle" fill="#334155">等式がたたんでいたものを開く</text>
 <path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,257.0 335.0,257.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,257.0 335.0,257.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="beauty.html" aria-label="美のページへ"><title>美のページへ</title>
 <rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">美</text>
@@ -72,7 +72,7 @@
 <text x="145" y="376" font-size="12" text-anchor="middle" fill="#334155">呼んできた</text>
 <path transform="translate(250 320) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,349.0 335.0,349.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,349.0 335.0,349.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <text x="435.0" y="524" font-size="16" text-anchor="start" fill="#334155">実例</text>
 <rect x="435.0" y="538" width="330" height="142" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600.0" y="570" font-size="19" text-anchor="middle" fill="#0f172a">オイラーの等式 : オイラーの式</text>

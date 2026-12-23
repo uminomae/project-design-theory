@@ -43,7 +43,7 @@
 <text x="145" y="100" font-size="12" text-anchor="middle" fill="#334155">数直線から一歩ずつ説明する</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 333.5,124" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 333.5,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="fundamental-theorem-of-algebra-analogy.html" aria-label="代数学の基本定理の当てはめのページへ"><title>代数学の基本定理の当てはめのページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="160" font-size="16" text-anchor="middle" fill="#0f172a">代数学の基本定理の当てはめ</text>
@@ -51,7 +51,7 @@
 <text x="145" y="192" font-size="12" text-anchor="middle" fill="#334155">動源に仮に当てて考える</text>
 <path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,165.0 333.5,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,165.0 333.5,165.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="euler-formula.html" aria-label="オイラーの式のページへ"><title>オイラーの式のページへ</title>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">オイラーの式</text>
@@ -59,7 +59,7 @@
 <text x="145" y="284" font-size="12" text-anchor="middle" fill="#334155">指数の形で書く式</text>
 <path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,257.0 333.5,257.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,257.0 333.5,257.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <text x="65.0" y="468" font-size="16" text-anchor="start" fill="#334155">実例</text>
 <rect x="65.0" y="482" width="330" height="112" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="230.0" y="514" font-size="19" text-anchor="middle" fill="#0f172a">x² + 1 = 0 : 代数学の基本定理</text>

@@ -69,11 +69,13 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <div class="reader-overview-end"></div>
 
-<!--UML:operations エフェクチュエーション-->
+<!--UML:operations エフェクチュエーション | 実際にやる人-->
 
 ## なぜ、それをやるのか
 
 <!--OPEN-->
+
+<!--UML:on 駆動源-->
 
 <a id="pe-why"></a>エフェクチュエーションの五つの原則は、どう決めて動くかの原則です。何に動かされて始めるのかは、原則に入っていません。
 
@@ -97,6 +99,8 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <!--OPEN-->
 
+<!--UML:on 手元にあるもの-->
+
 <a id="pe-bird"></a>手中の鳥（Bird in Hand）は、手元にあるもの、つまり自分は誰か・何を知っているか・誰を知っているか、から始める原則です（Read ほか 2009, p.3。原則の名と短い言い方は effectuation.org。ほかの原則の名も同じ）。三つとも、自分の棚卸しの問いです。
 
 <div class="tablefit ks-stack uml-ops">
@@ -115,6 +119,8 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <!--OPEN-->
 
+<!--UML:on 賭けられる量-->
+
 <a id="pe-loss"></a>許容できる損失（Affordable Loss）は、失ってよい以上を賭けない原則です。持っているお金や暮らしの、すでに分かっていることから決める、と書かれています（Sarasvathy & Dew 2005, pp.554–555）。賭けられる量は、お金・時間と並べて、感情でも見る、とも書かれています（Read ほか 2009, p.3）。感情の量をどう見積もるかは、読んだ箇所には書かれていません。
 
 <div class="tablefit ks-stack uml-ops">
@@ -124,7 +130,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 | お金を、いくらまで失ってよいか | 生活費の何か月分を残すか。自己資金と借入の分け方。資金繰りの表<br>頼める人：FP・税理士・金融機関 | 🚧 工事中 | — |
 | 時間・評判・関係を、どこまで失ってよいか | 機会費用（エフェクチュエーションの原典は、始めのうちは機会費用を考えない、と書きます。Sarasvathy & Dew 2005, pp.552–555） | 🚧 工事中 | — |
 | 心の負荷を、どこまで負えるか | ストレスとその対処<br>頼める人：医師・カウンセラー | [心の現状分析手法：推測する](psyche-asis.html#推測する)（圧が耐性を超えていないかを見る）<br>[自我の発達段階と性格を、恐れから読む：使うときの手がかり](fear-stages-use.html#使うときの手がかり)（大きな変化の前に、どの穴に触れそうかを思い描く）<br>[感情処理とは：感情処理の流れ](emotional-processing.html#ep-flow-table)（段ごとに、受けるもの・すること・渡すものを見る） | [心の現状分析手法：耐性に重なるもの](psyche-asis.html#耐性に重なるもの)<br>[不安とは](anxiety.html) |
-| 失いはじめたとき、心が守りに寄っていないか | — | [自我の発達段階と性格を、恐れから読む：使うときの手がかり](fear-stages-use.html#使うときの手がかり)（同じ場面の反応が、前より防衛的・自動的になっていないかを見る）<br>[感情処理とは：pjdhiro の実践](emotional-processing.html#ep-practice)（心に在るものに気づき、曖昧なものを分ける） | [心理的防衛機制とは](defense-mechanisms.html)<br>[抱持とは](holding.html#ho-definition)<br>[ネガティブ・ケイパビリティとは](negative-capability.html) |
+| 失いはじめたとき、心が守りに寄っていないか | — | [自我の発達段階と性格を、恐れから読む：使うときの手がかり](fear-stages-use.html#使うときの手がかり)（同じ場面の反応が、前より防衛的・自動的になっていないかを見る）<br>[感情処理のプロセス（私の場合）](emotional-processing-mine.html#epm-two)（心に在るものに気づき、曖昧なものを分ける） | [心理的防衛機制とは](defense-mechanisms.html)<br>[抱持とは](holding.html#ho-definition)<br>[ネガティブ・ケイパビリティとは](negative-capability.html) |
 | どこで引くか（撤退の線） | 撤退の基準を先に決める。法人と個人の責任の分け方・個人保証<br>頼める人：弁護士・税理士 | 一部だけ：[良いの自滅：悪い側を切り離す](good-self-destruction.html#gs-cut)の、望む未来と障害を並べて思い描くやり方（心理的対比）<br>一部だけ：[メンバーの自我の発達段階から、進め方をデザインする：不安への手当て](method-stages.html#不安への手当て)の、止まる・戻る・やめる判断も成果として数える物差しを置く所<br>撤退の線を決める手順は🚧 工事中 | [時間とは：時間の向き - 僕の前に道はない：失敗は、している最中と振り返ったときで別の木になる](no-road-ahead.html#失敗はしている最中と振り返ったときで別の木になる) |
 
 </div>
@@ -132,6 +138,8 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 ## クレイジーキルト — 早いうちに仲間と組む
 
 <!--OPEN-->
+
+<!--UML:on 仲間-->
 
 <a id="pe-quilt"></a>クレイジーキルト（Crazy Quilt）は、早いうちに仲間と組む原則です。仲間は、自分で選んで加わる人だ、と書かれています（Sarasvathy & Dew 2005, p.556）。相手を値打ちで選ぶのでなく、実際に約束したかで決めます。始めのうちは、相手の動機も、自分の動機も、予測できないことが多いからです（同, p.557）。加わる人には、目標を自分のものと感じること（emotional ownership）が要る、とも書かれています（Darden の論文, p.8）。約束の手前で相手の心をどう観るかは、読んだ箇所には書かれていません。
 
@@ -151,6 +159,8 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <!--OPEN-->
 
+<!--UML:on 驚き-->
+
 <a id="pe-lemonade"></a>レモネード（Lemonade）は、驚きを機会にする原則です。予測の側は驚きを避けるもの、効果の側は良いものと見る、と並べられています（Read ほか 2009, 表 1, p.3）。論理の違いとしては書かれていますが、驚いたときに心がどう動くかは、読んだ箇所には書かれていません。
 
 <div class="tablefit ks-stack uml-ops">
@@ -159,7 +169,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 |---|---|---|---|
 | 外で、何が変わったか | 環境の変化を見る型（PESTEL） | [プロジェクトの進め方をデザインする：状況を見立てる](method-design.html#状況を見立てる)<br>[経営学の分析の枠組みを、いつ・どう使うか](method-frameworks.html#進め方を組むときの使い方)<br>[プロジェクトの現状を、どう分析するか：使うときに気をつけること](situation-analysis.html#使うときに気をつけること)（工事中） | — |
 | 驚いたとき、自分の心はどう動いたか | — | 一部だけ：[止観とは：立った 1 を、心で指さす](shikan.html#立った-1-を心で指さす)（湧いた思いを、一つずつ対象として捉える）<br>[自我の発達段階と性格を、恐れから読む：使うときの手がかり](fear-stages-use.html#使うときの手がかり)<br>[心の現状分析手法：推測する](psyche-asis.html#推測する) | [不安とは](anxiety.html)<br>[心理的防衛機制とは](defense-mechanisms.html) |
-| 見通しの効かなさを、どう抱えるか | — | 一部だけ：[感情処理とは：pjdhiro の実践](emotional-processing.html#ep-practice)（心に在るものに気づき、そのまま在る）<br>見通しの効かなさを抱える手順としては🚧 工事中 | [抱持とは](holding.html#ho-definition)<br>[ネガティブ・ケイパビリティとは](negative-capability.html)<br>[時間とは：時間の向き - 僕の前に道はない](no-road-ahead.html) |
+| 見通しの効かなさを、どう抱えるか | — | 一部だけ：[感情処理のプロセス（私の場合）](emotional-processing-mine.html#epm-two)（心に在るものに気づき、そのまま在る）<br>見通しの効かなさを抱える手順としては🚧 工事中 | [抱持とは](holding.html#ho-definition)<br>[ネガティブ・ケイパビリティとは](negative-capability.html)<br>[時間とは：時間の向き - 僕の前に道はない](no-road-ahead.html) |
 | 驚きを、どう機会に変えるか | 方向転換（ピボット）。顧客への聞き取り。小さく作って試す（MVP） | 一部だけ：[脆弱性を見つめる問いと、使う先：見つめるときの問い](vulnerability-questions.html#vk-questions)（違和感や驚きから、全体の形の見当を立てる）<br>一部だけ：[仮説思考とは：仮説は、困ったところから出てくる](hypothesis-thinking.html#仮説は困ったところから出てくる)の、デューイの五つの段（困りごとを感じ、見定め、思いつき、推し進め、確かめる）<br>事業の機会に変える手順は🚧 工事中 | — |
 
 </div>
@@ -167,6 +177,8 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 ## 飛行機のパイロット — 制御できることに力を注ぐ
 
 <!--OPEN-->
+
+<!--UML:on 制御できること-->
 
 <a id="pe-pilot"></a>飛行機のパイロット（Pilot in the Plane）は、制御できることに力を注ぐ原則です。論の全体の土台として、未来を制御できる限り、予測しなくてよい、と書かれています（Read ほか 2009, p.2）。
 

@@ -46,14 +46,14 @@
 <text x="145" y="92" font-size="12" text-anchor="middle" fill="#334155">段階ごとの見え方を、ボタンで切り替える</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 354.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 354.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="falling.html" aria-label="Fallingのページへ"><title>Fallingのページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">Falling</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">円の上から自己へ向かう線</text>
 <path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,165.0 354.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,165.0 354.0,165.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <rect x="20" y="548" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="582" font-size="17" text-anchor="start" fill="#0f172a">{3D の点群を、実際の一人を測ったものと読まない}</text>
 <text x="36" y="614" font-size="17" text-anchor="start" fill="#0f172a">{「自分で眺められるもの」を、他者から見られる自分と読まない}</text>

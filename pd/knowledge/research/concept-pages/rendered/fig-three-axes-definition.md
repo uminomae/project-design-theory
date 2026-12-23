@@ -41,44 +41,47 @@
 <rect class="uml-link__hit" x="416.0" y="353" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="428.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">書かないもの：指す所そのもの</text>
 </a>
+<a class="uml-link" href="psyche-asis.html" aria-label="心の現状分析手法のページへ"><title>心の現状分析手法のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">心の現状分析手法</text>
+<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">心の現状分析手法</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">遠い三つで照らす</text>
-<polyline points="270,73.0 410.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<polyline points="270,73.0 410.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">AI 壁打ち</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">遠い面を選ぶ</text>
-<polyline points="270,165.0 410.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,165.0 410.0,165.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="site-multiview.html" aria-label="このサイトを、四つの設計の描き方で読むのページへ"><title>このサイトを、四つの設計の描き方で読むのページへ</title>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="252" font-size="11" text-anchor="middle" fill="#0f172a">このサイトを、四つの設計の描き方で読む</text>
 <text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">三つの側を見方として並べる</text>
 <path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,257.0 410.0,257.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,257.0 410.0,257.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">収束的妥当性</text>
 <text x="145" y="368" font-size="14" text-anchor="middle" fill="#334155">«区別» 測りの一致か、遠い三つか</text>
-<polyline points="410.0,349.0 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,341.0 L270,349.0 L286.0,357.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="410.0,349.0 270,349.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,341.0 L270,349.0 L286.0,357.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <rect x="20" y="408" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="436" font-size="20" text-anchor="middle" fill="#0f172a">平均を取ること</text>
 <text x="145" y="460" font-size="14" text-anchor="middle" fill="#334155">«区別» 足し合わせず、並べたまま</text>
-<polyline points="410.0,398 270,441.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M282.9,428.7 L270,441.0 L287.6,443.9" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="410.0,398 270,441.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M282.9,428.7 L270,441.0 L287.6,443.9" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text class="uml-link__name" x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="790.0,134 890,134 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="790.0,134 890,134 890,68 914.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <text x="1172" y="116" font-size="14" text-anchor="end" fill="#334155">保留</text>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
 <rect x="930" y="140" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text class="uml-link__name" x="1055" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="790.0,134 890,134 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="790.0,134 890,134 890,168 914.0,168.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <text x="1172" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
-<text x="898" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>
+<text x="898" y="232" font-size="14" text-anchor="start" fill="#0e7490">実現</text>
 <rect x="20" y="560" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="594" font-size="17" text-anchor="start" fill="#0f172a">{指す所を、中身の重なりや足し合わせと読まない}</text>
 <text x="36" y="626" font-size="17" text-anchor="start" fill="#0f172a">{三つが無相関だと確かめたと読まない}</text>

@@ -25,40 +25,40 @@
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">「考える」が指すもの</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 392.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 392.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="creative-thinking.html" aria-label="創造的思考のページへ"><title>創造的思考のページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">創造的思考</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">考えを生み、確かめる力</text>
 <path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,165.0 392.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
-<polyline points="600,504 600.0,484.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,468 L608.0,484.0 L592.0,484.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="612" y="496" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 数え方</text>
-<line x1="12" y1="504" x2="1035.0" y2="504" stroke="#334155" stroke-width="2"/>
-<line x1="165.0" y1="504" x2="165.0" y2="538" stroke="#334155" stroke-width="2"/>
+<polyline points="270,165.0 392.0,165.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="600,504 600.0,484.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M600,468 L608.0,484.0 L592.0,484.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="612" y="496" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 数え方</text>
+<line x1="12" y1="504" x2="1035.0" y2="504" stroke="#6d28d9" stroke-width="2"/>
+<line x1="165.0" y1="504" x2="165.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#推論はいくつに数えられてきたか" aria-label="「アリストテレス」の章へ"><title>「アリストテレス」の章へ</title>
 <rect x="35.0" y="538" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="165.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">アリストテレス</text>
 </a>
-<line x1="455.0" y1="504" x2="455.0" y2="538" stroke="#334155" stroke-width="2"/>
+<line x1="455.0" y1="504" x2="455.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#推論はいくつに数えられてきたか" aria-label="「カント」の章へ"><title>「カント」の章へ</title>
 <rect x="325.0" y="538" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="455.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">カント</text>
 </a>
-<line x1="745.0" y1="504" x2="745.0" y2="538" stroke="#334155" stroke-width="2"/>
+<line x1="745.0" y1="504" x2="745.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#推論はいくつに数えられてきたか" aria-label="「ミル」の章へ"><title>「ミル」の章へ</title>
 <rect x="615.0" y="538" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="745.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">ミル</text>
 </a>
-<line x1="1035.0" y1="504" x2="1035.0" y2="538" stroke="#334155" stroke-width="2"/>
+<line x1="1035.0" y1="504" x2="1035.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#推論はいくつに数えられてきたか" aria-label="「パース」の章へ"><title>「パース」の章へ</title>
 <rect x="905.0" y="538" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="1035.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">パース</text>
 </a>
-<line x1="12" y1="604" x2="600.0" y2="604" stroke="#334155" stroke-width="2"/>
-<line x1="12" y1="504" x2="12" y2="604" stroke="#334155" stroke-width="2"/>
-<line x1="600.0" y1="604" x2="600.0" y2="638" stroke="#334155" stroke-width="2"/>
+<line x1="12" y1="604" x2="600.0" y2="604" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="504" x2="12" y2="604" stroke="#6d28d9" stroke-width="2"/>
+<line x1="600.0" y1="604" x2="600.0" y2="638" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#推論はいくつに数えられてきたか" aria-label="「CHC」の章へ"><title>「CHC」の章へ</title>
 <rect x="470.0" y="638" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="600.0" y="673" font-size="17" text-anchor="middle" fill="#0f172a">CHC</text>
