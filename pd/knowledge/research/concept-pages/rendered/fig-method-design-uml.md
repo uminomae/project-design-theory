@@ -86,5 +86,5 @@
 <path d="M970,510 C1010,510 1000,670 1048,670 M1037,664 L1048,670 L1037,676" fill="none" stroke="#0f766e" stroke-width="1.6"/>
 <rect x="1050" y="653.0" width="260" height="34" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/><text x="1180.0" y="676" font-size="17" text-anchor="middle" fill="#0f172a">進み具合の測り方</text>
 </svg>
-<figcaption>二つのやり方と、向ける先（印と章から描いた図）</figcaption>
+<figcaption>概略版：二つのやり方と、向ける先（印と章から描いた図）</figcaption>
 </figure>

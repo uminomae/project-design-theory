@@ -34,6 +34,11 @@
 12. 目次（§8.3「目次の読み方」・2026-12-19）：ナレッジタイプが目次（map）のページを Package と読み、本文（main。nav・header・
    footer・aside を除く）からサイトのページへのリンクを中身とする（仮の読み方）。どの目次にも出ないページを知らせる。
    リンクの無い項目は欠けでないので、中身が 0 の目次は知らせない（2026-12-19）。
+13. つながりの落ち（§8.6・2026-12-23）：章を操作として読むページは、関連をどこから読むか（本文のリンク・案内だけ）を必ず書く。
+   「本文のリンク」のページで、概念ページのある語が本文に出るのに、どのリンクも無ければ止める
+   （別の意味で使う語は <!--UML:nolink 語・語 | わけ--> に書く）。UML の図の中に空の行があれば止める（ページの中で図が切れる）。
+14. フル版（<!--UML:system …-->・§8.6・2026-12-23）：図「（ページ）-uml-full」と対になっているか、描けるか。
+   サイトのほかのページの直しで古くなるので、今の描き方と違うときは止めずに知らせる（組み立てのたびに描き直す）。
 
 見るのは pd/knowledge/ の下の正本 md（READER-*.md）のうち、git が追うものと、まだ add していない新しいもの。
 """
@@ -51,6 +56,7 @@ import uml_class_marks  # noqa: E402
 import uml_practice_marks  # noqa: E402
 import uml_form_marks  # noqa: E402
 import uml_model  # noqa: E402
+import uml_system_map  # noqa: E402
 
 FIGURES = PD / "knowledge/research/concept-pages/concept-figures.json"
 PAGES = PD / "knowledge/research/concept-pages/concept-pages.json"
@@ -114,7 +120,7 @@ def main():
             # やり方のページ：印は operations の一行だけ。章と表から操作と線を読む
             if bad:
                 continue
-            if re.search(r"<!--UML:(?!operations |on |flow |out )", md):
+            if re.search(r"<!--UML:(?!operations |on |flow |out |system |nolink )", md):
                 errs.append(f"{rel}：operations の印のあるページに、ほかの印がある（やり方のページは表から読む）")
                 continue
             others[page] = (rel, md)
@@ -202,6 +208,40 @@ def main():
         img = PD / f["image"].removeprefix("../")
         if not img.exists() or img.read_text(encoding="utf-8") != svg:
             errs.append(f"{rel}：{img.relative_to(REPO)} が今の印と表・章から描いた図と違う。直し方：python3 pd/scripts/build-reader-lp.py")
+
+    # つながりの落ち（13）とフル版（14）
+    concepts = {}
+    for s, x in uml_model.page_meta().items():
+        m = re.match(r"([^：—|（]+?)(?:（[^）]*）)?とは", x.get("title") or "")
+        if m and not re.search(r"-(en|hs|summary)$", s):
+            concepts.setdefault(m.group(1).strip(), set()).add(s)
+    for page, (rel, md) in others.items():
+        full, mark = f"{page}-uml-full", uml_system_map.MARK.search(md)
+        f = figs.get(full)
+        if bool(mark) != bool(f) or (f and (f"<!--FIGURE:{full}-->" not in md or not f.get("from_uml"))):
+            errs.append(f"{rel}：system の印と、図 {full}（concept-figures.json の from_uml の件・ページの FIGURE の印）がそろっていない")
+        elif mark:
+            try:
+                img = PD / f["image"].removeprefix("../")
+                if not img.exists():
+                    errs.append(f"{rel}：{img.relative_to(REPO)} が無い。直し方：python3 pd/scripts/build-reader-lp.py")
+                elif img.read_text(encoding="utf-8") != uml_system_map.draw(md, page):
+                    notes.append(f"{rel}：フル版の図が、今のサイトのつながりより古い（組み立てを回すと描き直す）")
+                if mark.group(1).strip() != practice[page][1]:
+                    errs.append(f"{rel}：system の印の名が、operations のクラスの名と違う")
+            except (ValueError, KeyError) as e:
+                errs.append(f"{rel}：フル版の図を描けない：{e}")
+        if "| 本文のリンク-->" in md:
+            linked = set(uml_system_map.LINK.findall(md))
+            skip = {w.strip() for x in re.findall(r"<!--UML:nolink ([^|]+)\|", md) for w in x.split("・")}
+            text = re.sub(r"<details><summary>出典.*?</details>|<!--.*?-->|<a\b[^>]*>.*?</a>|\[[^\]]*\]\([^)]*\)", "", md, flags=re.S)
+            text = re.sub(r"<[^>]+>", "", text)
+            gone = sorted(w for w, ss in concepts.items() if w in text and w not in skip and not ss & linked and page not in ss)
+            if gone:
+                errs.append(f"{rel}：概念ページのある語が本文に出るのに、リンクが無い：{'・'.join(gone)}（リンクするか、別の意味なら nolink の印に書く）")
+    for img in sorted((PD / "assets/img").glob("uml-*.svg")):
+        if "\n\n" in img.read_text(encoding="utf-8"):
+            errs.append(f"{img.relative_to(REPO)}：図の中に空の行がある（ページの中で図が切れ、文字だけになる）")
 
     for pg in json.loads(PAGES.read_text(encoding="utf-8"))["pages"]:
         stem = Path(pg["src"]).stem.removeprefix("READER-")

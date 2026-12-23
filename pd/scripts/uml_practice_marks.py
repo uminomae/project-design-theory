@@ -27,6 +27,7 @@
 - 向ける先がいくつもある操作（試し 13・2026-12-23）：<!--UML:on 先 / 先 / 先--> と「 / 」で区切る。右の箱を縦に並べ、一つずつへ線を引く。
 - 五つ目の欄「本文のリンク」（試し 13 の続き・2026-12-23）：章を操作として読む形で、章の案内だけでなく、本文の中のリンクも関連として読む。
   操作でない章のリンクは、クラスの名の行から結ぶ（操作がすでに結んでいるページは除く）。
+  章の案内だけを読むページは「案内だけ」と書く。どちらかを必ず書く（黙って落とさないため・試し 14）。
 - 小見出しの操作（試し 11・2026-12-23）：章を操作として読む形で、on を小見出し（###）の中に置くと、その小見出しが操作になる。
   章の見出しが操作の名でなく、中の小見出しが一つずつ操作を書いている章に使う。同じ章で、章と小見出しの両方には置けない。
 - 表の列と線の種類の対応は、ここで一度だけ決める（COLUMNS）。ページごとには書かない。
@@ -77,8 +78,9 @@ def parse(md):
     for mm in re.finditer(r'<a href="(?:\.\./(?:[a-z0-9-]+/)+)?([a-z0-9-]+)\.html(#?)[^"]*"[^>]*>([^<]+)</a>', md):
         found.append((mm.start(), mm.group(2) == "#", mm.group(1), mm.group(3)))
     owner, who, own, free, wide = ([x.strip() for x in m[0].split("|")] + ["", "", "", ""])[:5]
-    if wide not in ("", "本文のリンク"):
-        raise ValueError(f"operations の印の五つ目の欄が「{wide}」（書けるのは「本文のリンク」だけ）")
+    if wide not in ("", "本文のリンク", "案内だけ"):
+        raise ValueError(f"operations の印の五つ目の欄が「{wide}」（書けるのは「本文のリンク」か「案内だけ」）")
+    told, wide = bool(wide), wide == "本文のリンク"
     if free not in ("", "順なし"):
         raise ValueError(f"operations の印の四つ目の欄が「{free}」（書けるのは「順なし」だけ）")
     if own not in ("", "このページ"):
@@ -159,6 +161,8 @@ def parse(md):
         raise ValueError("「順なし」は、章を操作として読む形だけに書く")
     if wide and not by_head:
         raise ValueError("「本文のリンク」は、章を操作として読む形だけに書く")
+    if by_head and not told:  # 図に出さないリンクを、黙って落とさない（試し 14）
+        raise ValueError("章を操作として読む形は、五つ目の欄に、関連をどこから読むかを書く（「本文のリンク」か「案内だけ」）")
     if wide:  # 本文のリンクは語に付くので（「計画」など）、箱にはページの題を書く
         for p in whole | {p for _, _, ln in ops for p in ln["assoc"]}:
             page = ROOT / "pd" / "reader" / f"{p}.html"
