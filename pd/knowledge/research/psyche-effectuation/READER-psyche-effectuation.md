@@ -69,11 +69,13 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <div class="reader-overview-end"></div>
 
-<!--UML:operations エフェクチュエーション-->
+<!--UML:operations エフェクチュエーション | 実際にやる人-->
 
 ## なぜ、それをやるのか
 
 <!--OPEN-->
+
+<!--UML:on 駆動源-->
 
 <a id="pe-why"></a>エフェクチュエーションの五つの原則は、どう決めて動くかの原則です。何に動かされて始めるのかは、原則に入っていません。
 
@@ -97,6 +99,8 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <!--OPEN-->
 
+<!--UML:on 手元にあるもの-->
+
 <a id="pe-bird"></a>手中の鳥（Bird in Hand）は、手元にあるもの、つまり自分は誰か・何を知っているか・誰を知っているか、から始める原則です（Read ほか 2009, p.3。原則の名と短い言い方は effectuation.org。ほかの原則の名も同じ）。三つとも、自分の棚卸しの問いです。
 
 <div class="tablefit ks-stack uml-ops">
@@ -114,6 +118,8 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 ## 許容できる損失 — 失ってよい以上を賭けない
 
 <!--OPEN-->
+
+<!--UML:on 賭けられる量-->
 
 <a id="pe-loss"></a>許容できる損失（Affordable Loss）は、失ってよい以上を賭けない原則です。持っているお金や暮らしの、すでに分かっていることから決める、と書かれています（Sarasvathy & Dew 2005, pp.554–555）。賭けられる量は、お金・時間と並べて、感情でも見る、とも書かれています（Read ほか 2009, p.3）。感情の量をどう見積もるかは、読んだ箇所には書かれていません。
 
@@ -133,6 +139,8 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <!--OPEN-->
 
+<!--UML:on 仲間-->
+
 <a id="pe-quilt"></a>クレイジーキルト（Crazy Quilt）は、早いうちに仲間と組む原則です。仲間は、自分で選んで加わる人だ、と書かれています（Sarasvathy & Dew 2005, p.556）。相手を値打ちで選ぶのでなく、実際に約束したかで決めます。始めのうちは、相手の動機も、自分の動機も、予測できないことが多いからです（同, p.557）。加わる人には、目標を自分のものと感じること（emotional ownership）が要る、とも書かれています（Darden の論文, p.8）。約束の手前で相手の心をどう観るかは、読んだ箇所には書かれていません。
 
 <div class="tablefit ks-stack uml-ops">
@@ -151,6 +159,8 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <!--OPEN-->
 
+<!--UML:on 驚き-->
+
 <a id="pe-lemonade"></a>レモネード（Lemonade）は、驚きを機会にする原則です。予測の側は驚きを避けるもの、効果の側は良いものと見る、と並べられています（Read ほか 2009, 表 1, p.3）。論理の違いとしては書かれていますが、驚いたときに心がどう動くかは、読んだ箇所には書かれていません。
 
 <div class="tablefit ks-stack uml-ops">
@@ -167,6 +177,8 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 ## 飛行機のパイロット — 制御できることに力を注ぐ
 
 <!--OPEN-->
+
+<!--UML:on 制御できること-->
 
 <a id="pe-pilot"></a>飛行機のパイロット（Pilot in the Plane）は、制御できることに力を注ぐ原則です。論の全体の土台として、未来を制御できる限り、予測しなくてよい、と書かれています（Read ほか 2009, p.2）。
 
