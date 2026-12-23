@@ -866,6 +866,15 @@
         "base_version": "1.012"
       }
     ],
+    "intrinsic-motivation-misreadings.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-23",
+        "commit": "d4ea0db3ca3dfd5bf26c3a773b2f2830bbef663b",
+        "version": "1.011",
+        "model": "ChatGPT（GPT-6.2 Sol）"
+      }
+    ],
     "intrinsic-motivation.html": [
       {
         "kind": "ai",
@@ -882,6 +891,13 @@
         "model": "ChatGPT（GPT-6.2 Sol）",
         "base": "2a673df73de6ff511de1b8416db57d1fa7ef7c65",
         "base_version": "1.016"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-23",
+        "commit": "d4ea0db3ca3dfd5bf26c3a773b2f2830bbef663b",
+        "version": "1.064",
+        "model": "ChatGPT（GPT-6.2 Sol）"
       }
     ],
     "james-substance-and-shadow-ja.html": [
