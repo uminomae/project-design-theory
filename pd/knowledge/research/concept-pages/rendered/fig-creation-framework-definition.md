@@ -16,7 +16,7 @@
 <p class="fig-title"><b>創造の現状分析フレームワークのクラス図</b> <a class="info-i" href="#fig-creation-framework-definition-props" aria-label="創造の現状分析フレームワークのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-creation-framework-definition" data-zoom data-zoom-title="創造の現状分析フレームワークのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「創造の現状分析フレームワーク」の Class（見る語・使う所・持たないもの）があります。創造の五段階・心の現状分析手法・Love駆動開発とのつながりの線、創造的思考との区別の線、読み違えを止める四つの制約の注があります。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「創造の現状分析フレームワーク」の Class（見る語・使う所・持たないもの・生むもの）があります。創造の五段階・心の現状分析手法・Love駆動開発・自我の発達段階とのつながりの線、創造的思考との区別の線、満たす約束の二つの interface（創造の5段階・段階の受け取られ方）への実現の線、読み違えを止める三つの制約の注があります。">
 <rect width="1200" height="700" fill="#ffffff"/>
 <rect x="300.0" y="110" width="600" height="326" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">創造の現状分析フレームワーク</text>
