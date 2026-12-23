@@ -40,6 +40,9 @@
    （別の意味で使う語は <!--UML:nolink 語・語 | わけ--> に書く）。UML の図の中に空の行があれば止める（ページの中で図が切れる）。
 14. フル版（<!--UML:system …-->・§8.6・2026-12-23）：図「（ページ）-uml-full」と対になっているか、描けるか。
    サイトのほかのページの直しで古くなるので、今の描き方と違うときは止めずに知らせる（組み立てのたびに描き直す）。
+15. 論の幹（§8.10・2026-12-23）：ページをまたぐ流れのモデル（uml-trunk/trunk.json）の、根拠の章と言い回しが公開のページに
+   あるか、番号と部品が欠けていないか、図と表が今のモデルから作ったものと同じか。« » の語が UML のキーワードか、
+   宣言したステレオタイプ（site-about/uml-profile.json・§8.11）で、宣言した相手にだけ付いているか。
 
 見るのは pd/knowledge/ の下の正本 md（READER-*.md）のうち、git が追うものと、まだ add していない新しいもの。
 """
@@ -58,6 +61,7 @@ import uml_practice_marks  # noqa: E402
 import uml_form_marks  # noqa: E402
 import uml_model  # noqa: E402
 import uml_system_map  # noqa: E402
+import uml_trunk  # noqa: E402
 
 FIGURES = PD / "knowledge/research/concept-pages/concept-figures.json"
 PAGES = PD / "knowledge/research/concept-pages/concept-pages.json"
@@ -321,6 +325,8 @@ def main():
         gone = [x for x in [a["name"], *a["ops"], *a["realizations"]] if x not in (f.get("alt") or "")]
         if gone:
             errs.append(f"concept-figures.json：{page}-uml の alt に、印と表の名が無い：{'・'.join(gone)}")
+
+    errs += ["論の幹：" + e for e in uml_trunk.problems(uml_trunk.load())]
 
     notes += scope_notes(classes, marked)
     notes += map_notes()

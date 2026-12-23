@@ -13,9 +13,9 @@
 <p class="fig-title"><b>共感とはをつなぐ図</b> <a class="info-i" href="#fig-empathy-interpersonal-uml-props" aria-label="共感とはをつなぐ図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-empathy-interpersonal-uml" data-zoom data-zoom-title="共感とはをつなぐ図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 478" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» 人間関係のスキルの図。操作は四つ：関係と感情の通り道をどう扱うか・相手の読み方をどう知るか・相手と場の判定をどう受け止めるか・信頼をどう育てるか。「共感とは」（概念ページ）が、点線と白い三角で、この約束を満たす。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 490" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» 人間関係のスキルの図。操作は四つ：関係と感情の通り道をどう扱うか・相手の読み方をどう知るか・相手と場の判定をどう受け止めるか・信頼をどう育てるか。「共感とは」（概念ページ）が、点線と白い三角で、この約束を満たす。">
 <rect width="100%" height="100%" fill="#ffffff"/>
-<rect x="380" y="20" width="440" height="208" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="380" y="20" width="440" height="220" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
 <text x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">人間関係のスキル</text>
 <line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
@@ -23,11 +23,11 @@
 <text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">相手の読み方をどう知るか()</text>
 <text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">相手と場の判定をどう受け止めるか()</text>
 <text x="398" y="224" font-size="18" text-anchor="start" fill="#0f172a">信頼をどう育てるか()</text>
-<path d="M600.0,358 L600.0,244" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="475.0" y="358" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="600.0" y="393" font-size="18" text-anchor="middle" fill="#0f172a">「共感とは」</text>
-<path d="M590.0,244 L600.0,228 L610.0,244 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
-<text x="600.0" y="458" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。下の箱は、それぞれの見方の章</text>
+<path d="M600.0,370 L600.0,256" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="475.0" y="370" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600.0" y="405" font-size="18" text-anchor="middle" fill="#0f172a">「共感とは」</text>
+<path d="M590.0,256 L600.0,240 L610.0,256 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="600.0" y="470" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。下の箱は、それぞれの見方の章</text>
 </svg>
 <figcaption>人間関係のスキルの約束と、それを満たす「共感とは」（表から描いた図）</figcaption>
 </figure>

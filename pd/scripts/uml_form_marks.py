@@ -264,7 +264,7 @@ def _svg(W, H, body):
 
 
 def _box(x, y, w, h, fill="#ffffff", sw=2):
-    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="6" fill="{fill}" stroke="{MID}" stroke-width="{sw}"/>'
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{fill}" stroke="{MID}" stroke-width="{sw}"/>'
 
 
 def _t(x, y, s, size=18, anchor="middle", fill=INK, weight=None, deco=None):
@@ -275,7 +275,8 @@ def _t(x, y, s, size=18, anchor="middle", fill=INK, weight=None, deco=None):
 
 def _w(s, size=18):
     """名の見た目の幅の目安（全角は字の大きさ、半角はその半分強）"""
-    return sum(size + 2 if ord(ch) > 255 else size * 0.6 for ch in s)
+    k = sum(1 for ch in s if ord(ch) <= 255)  # 小数を一字ずつ足さない（uml_class_marks.ems と同じわけ）
+    return (len(s) - k) * (size + 2) + k * size * 0.6
 
 
 def draw_interface(a):
@@ -285,7 +286,7 @@ def draw_interface(a):
     if tall:  # 二列のとき、いちばん長い名の箱が収まる幅にする
         W = max(W, 2 * (max(320, max(_w(r) for r in a["realizations"]) + 30) + 80))
         ix = W // 2 - iw // 2
-    top = 84 + 36 * len(a["ops"])
+    top = 96 + 36 * len(a["ops"])
     b = [_box(ix, 20, iw, top - 20), _t(ix + iw / 2, 46, "«interface»", 15, fill=MUTE),
          _t(ix + iw / 2, 72, a["name"], 21, weight="bold"),
          f'<line x1="{ix}" y1="86" x2="{ix + iw}" y2="86" stroke="{MID}" stroke-width="2"/>']
@@ -326,47 +327,61 @@ def _draw_interface_tall(a, W, ix, iw, top, b):
     return _svg(W, ry + 64, b)
 
 
+def _note(x, y, w, h, fill="#ffffff"):
+    """注釈：右上の角を折った四角（UML 2.5.1 §7.2.4）"""
+    return (f'<path d="M{x},{y} H{x + w - 14} L{x + w},{y + 14} V{y + h} H{x} Z M{x + w - 14},{y} V{y + 14} H{x + w}" '
+            f'fill="{fill}" stroke="{MID}" stroke-width="1.6"/>')
+
+
 def draw_tests(t):
-    """使う前の制約・使うときの条件・確かめる場合"""
-    W, cw, cols = 1200, 265, 2
-    if max((len(c) for c in t["cases"]), default=0) > 14:  # 長い名は一列に（はみ出さない）
-        cw, cols = 540, 1
-    b = [_box(20, 20, 560, 70, fill="#fffbea"), _t(300, 50, "{" + t["constraint"] + "}", 17),
-         _t(300, 76, "使う前の制約", 14, fill=MUTE)]  # 制約は { } だけで示す（判断 j2・2026-12-18）
-    if t["conditions"]:  # 番号の箇条の形には条件が無い。空の箱は描かない
-        b += [_box(20, 110, 560, 40 + 30 * len(t["conditions"])),
-              _t(300, 138, "問いごとに見るもの（表の列）" if t.get("from_table") else "使うときの条件", 16, weight="bold")]
-        b += [_t(36, 172 + 30 * i, "・" + c.rstrip("。"), 15, "start") for i, c in enumerate(t["conditions"])]
-    b += [f'<path d="M580,55 L640,45" fill="none" stroke="{MID}" stroke-width="1.5" stroke-dasharray="4 4"/>',
-          _box(640, 20, 540, 50), _t(910, 52, "«interface» " + t["name"], 18, weight="bold")]
-    if t.get("groups"):
-        # 差分テスト：章ごとの組。組の名を小さく置き、その下に ### を並べる
-        y = 90
-        for g, hs in t["groups"]:
-            b.append(_t(650, y + 18, g + f"（{len(hs)}）", 14, "start", fill=MUTE, weight="bold"))
-            y += 28
-            for c in hs:
-                b += [_box(640, y, 540, 36, fill="#f8fafc", sw=1.3), _t(910, y + 24, c, 15)]
-                y += 44
-            y += 6
-        H = y + 44
+    """使う前の制約・使うときの条件・確かめる場合。三つとも、約束（«interface»）に付く注釈に書く（UML 2.5.1 §7.2.4・§7.6.4・2026-12-23）"""
+    W, x0, w0, x1, w1 = 1200, 20, 540, 640, 540
+    link = lambda d: f'<path d="{d}" fill="none" stroke="{MID}" stroke-width="1.5" stroke-dasharray="4 4"/>'
+    fit = lambda s, size, room: next((f for f in range(size, 10, -1) if _w(s, f) <= room), 11)
+    con = "{" + t["constraint"] + "}"
+    k = con.find("、", len(con) // 3) + 1
+    if fit(con, 17, w0 - 40) < 14 and k:  # 小さくなりすぎる長い制約は、読点の後で二行に折る
+        con_t = [_t(x0 + w0 / 2, 42 + 19 * i, c, fit(c, 15, w0 - 40)) for i, c in enumerate((con[:k], con[k:]))]
     else:
-        for i, c in enumerate(t["cases"]):
-            x, y = 640 + (i % cols) * (cw + 10), 90 + (i // cols) * 44
-            b += [_box(x, y, cw, 36, fill="#f8fafc", sw=1.3), _t(x + cw / 2, y + 24, c, 15)]
-        H = 90 + ((len(t["cases"]) + cols - 1) // cols) * 44 + 50
+        con_t = [_t(x0 + w0 / 2, 52, con, fit(con, 17, w0 - 40))]
+    b = [_note(x0, 20, w0, 76, "#fffbea"), *con_t, _t(x0 + w0 / 2, 82, "使う前の制約", 14, fill=MUTE),
+         link(f"M{x0 + w0},58 H{x1}"),
+         _box(x1, 20, w1, 76), _t(x1 + w1 / 2, 46, "«interface»", 15, fill=MUTE), _t(x1 + w1 / 2, 76, t["name"], fit(t["name"], 20, w1 - 30), weight="bold")]
+    end = 96
+    if t["conditions"]:  # 番号の箇条の形には条件が無い。空の注釈は描かない
+        h = 50 + 30 * len(t["conditions"])
+        b += [_note(x0, 126, w0, h), _t(x0 + 18, 154, "問いごとに見るもの（表の列）" if t.get("from_table") else "使うときの条件", 16, "start", weight="bold")]
+        b += [_t(x0 + 18, 184 + 30 * i, "・" + c.rstrip("。"), fit("・" + c, 15, w0 - 30), "start") for i, c in enumerate(t["conditions"])]
+        b.append(link(f"M{x0 + w0},146 H600 V78 H{x1}"))
+        end = 126 + h
+    y, rows = 154, []
     note = "手法の一覧（正本の JSON）から" if t.get("from_json") else ("ページの ### の章から" if t.get("from_heads") else "ページの箇条の後の表から" if t.get("from_items")
                                                                  else "ページの番号の箇条から（長いものは切った）" if t.get("from_list")
                                                                  else "ページの章ごとの ### から" if t.get("from_groups") else "ページの表から")
-    b.append(_t(910, H - 20, f"確かめる場合 {len(t['cases'])}：{note}", 14, fill=MUTE))
-    return _svg(W, max(H, 190 + 30 * len(t["conditions"])), b)
+    rows.append(_t(x1 + 18, y, f"確かめる場合 {len(t['cases'])}", 16, "start", weight="bold"))
+    rows.append(_t(x1 + w1 - 24, y, note, 13, "end", fill=MUTE))
+    if t.get("groups"):  # 差分テスト：章ごとの組。組の名の下に ### を並べる
+        for g, hs in t["groups"]:
+            y += 32
+            rows.append(_t(x1 + 18, y, g + f"（{len(hs)}）", 14, "start", fill=MUTE, weight="bold"))
+            for c in hs:
+                y += 27
+                rows.append(_t(x1 + 30, y, "・" + c, fit("・" + c, 15, w1 - 44), "start"))
+    else:
+        cols = 1 if max((len(c) for c in t["cases"]), default=0) > 14 else 2  # 長い名は一列に（はみ出さない）
+        cw = (w1 - 30) / cols
+        for i, c in enumerate(t["cases"]):
+            rows.append(_t(x1 + 18 + (i % cols) * cw, y + 30 + (i // cols) * 28, "・" + c, fit("・" + c, 15, cw - 6), "start"))
+        y += 2 + 28 * ((len(t["cases"]) + cols - 1) // cols)
+    b += [_note(x1, 126, w1, y + 22 - 126), link(f"M{x1 + w1 / 2},96 V126")] + rows
+    return _svg(W, max(end, y + 22) + 24, b)
 
 
 def draw_instance_groups(r):
     """分野ごとの組：組を左から詰めて並べ（入らなければ次の段）、組の名をその上に置く。組の中は左から読む順"""
     W, cols, bw, bh, gap = 1200, 5, 220, 124, 15
     wrap = lambda x, w: [x[j:j + w] for j in range(0, len(x), w)]
-    b = [_t(W / 2, 34, f"名前に下線：実例（同じ型「{r['name']}」の姿）。分野ごとに組にし、左から{r.get('order') or '読む順'}", 15, fill=MUTE)]
+    b = [_t(W / 2, 34, f"名前に下線：実例（同じ型「{r['name']}」の姿）。分野ごとに組にし、番号は{r.get('order') or '読む順'}", 15, fill=MUTE)]
     y, col, k = 56, 0, 0
     for g, items in r["groups"]:
         n = len(items)
@@ -382,8 +397,6 @@ def draw_instance_groups(r):
             b += [_box(x, yy, bw, bh, fill="#ffffff" if sl else "#f8fafc", sw=2 if sl else 1.2),
                   _t(x + bw / 2, yy + 24, f"{k} : {r['name']}", 14, weight="bold", deco="underline")]
             b += [_t(x + bw / 2, yy + 48 + j * 19, ln, 13, fill="#475569") for j, ln in enumerate(wrap(h, 15)[:4])]
-            if i < n - 1 and c != cols - 1:
-                b.append(f'<path d="M{x + bw},{yy + bh / 2} L{x + bw + gap},{yy + bh / 2}" stroke="#94a3b8" stroke-width="2"/>')
         col = cols if n > cols else col + n  # 折り返した組のあとは、次の段から（組の名の場所を空ける）
     return _svg(W, y + 30 + bh + 20, b)
 
@@ -400,8 +413,8 @@ def draw_instances(r):
     o = r.get("order")
     new = bool(o) or any(len(f"{a} = {v}") > 14 for _, sl in r["instances"] for a, v in sl)
     bh = max(120, top + 20 * max((len(x) for x in slots), default=0) + 4) if new else 120
-    head = (f"名前に下線：実例（同じ型「{r['name']}」の姿）。左から{o}。橙の「=」は枠の値" if o
-            else f"名前に下線：実例（同じ型「{r['name']}」の時ごとの姿）。左から時の順。橙の「=」は枠の値")
+    head = (f"名前に下線：実例（同じ型「{r['name']}」の姿）。番号は{o}。橙の「=」は枠の値" if o
+            else f"名前に下線：実例（同じ型「{r['name']}」の時ごとの姿）。番号は時の順。橙の「=」は枠の値")
     b = [_t(W / 2, 34, head, 15, fill=MUTE)]
     for i, (h, sl) in enumerate(r["instances"]):
         x, y = 20 + (i % cols) * (bw + 15), 60 + (i // cols) * (bh + 60)
@@ -412,8 +425,6 @@ def draw_instances(r):
             b += [_t(x + 12, y + top + 12 + k * 20, ln, 14, "start", fill=WARM) for k, ln in enumerate(slots[i])]
         else:  # 今までの図（時の順・短い値）は、今までどおり下から置く
             b += [_t(x + 12, y + bh - 12 - k * 20, f"{a} = {v}", 14, "start", fill=WARM) for k, (a, v) in enumerate(sl)]
-        if i % cols != cols - 1 and i < n - 1:
-            b.append(f'<path d="M{x + bw},{y + bh / 2} L{x + bw + 15},{y + bh / 2}" stroke="#94a3b8" stroke-width="2"/>')
     return _svg(W, 60 + rows * (bh + 60), b)
 
 

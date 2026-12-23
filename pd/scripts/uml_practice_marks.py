@@ -5,8 +5,8 @@
   クラスの定義は、別の概念ページが <!--UML:class クラスの名--> で形にする。
 - 行う人と、向ける相手（試し 6・2026-12-23。印のあるページだけに効く）：<!--UML:operations クラスの名 | 行う人-->。
   操作になる章の中に <!--UML:on 向ける相手--> を置く。行う人と相手が同じ章は <!--UML:on 相手 | 見る人と同じ--> のように
-  二つ目の欄に書き、図では行う人へ破線で結ぶ。どちらの語も、ページの本文にある言葉を使う。
-  頼るやり方のページがある図は、右がふさがるので、相手を操作の名の下の行に書く。
+  二つ目の欄に書き、図ではクラスに付く注釈に書く。どちらの語も、ページの本文にある言葉を使う。
+  図では、相手を操作の引数として、名の後ろの括弧に書く（2026-12-23）。
   番号の節の手順では、行う人だけを書く（on は置かない。箱の上に人の形を描く・2026-12-23）。
 - 動き（試し 7・2026-12-23。印のあるページだけに効く）：章「## 手順」に <!--UML:flow 一巡の言い方-->、番号の節ごとに
   <!--UML:out 次へ渡すもの--> か <!--UML:out 次へ渡すもの | 脇に置くもの | その扱い--> を置く。クラスの箱の中に、
@@ -24,7 +24,7 @@
   このページ自身が形にする、と言う。
 - 四つ目の欄「順なし」（試し 10・2026-12-23）：章を操作として読む形で、章の並びが行う順でないページに書く。番号を付けない。
 - 行う人が二人（試し 12・2026-12-23）：行う人の欄に「、」で区切って書く。箱の上に人の形を並べ、それぞれから箱へ線を引く。
-- 向ける先がいくつもある操作（試し 13・2026-12-23）：<!--UML:on 先 / 先 / 先--> と「 / 」で区切る。右の箱を縦に並べ、一つずつへ線を引く。
+- 向ける先がいくつもある操作（試し 13・2026-12-23）：<!--UML:on 先 / 先 / 先--> と「 / 」で区切る。図では「, 」で並べた引数になる。
 - 五つ目の欄「本文のリンク」（試し 13 の続き・2026-12-23）：章を操作として読む形で、章の案内だけでなく、本文の中のリンクも関連として読む。
   操作でない章のリンクは、クラスの名の行から結ぶ（操作がすでに結んでいるページは除く）。
   表の形のページにも書ける（表の章では、表の外のリンクも関連に足す・試し 17）。
@@ -33,7 +33,7 @@
   章の見出しが操作の名でなく、中の小見出しが一つずつ操作を書いている章に使う。同じ章で、章と小見出しの両方には置けない。
 - 表の列と線の種類の対応は、ここで一度だけ決める（COLUMNS）。ページごとには書かない。
   やり方を書いたページ → «use»（その操作をするとき頼るやり方）
-  考え方を書いたページ → 関連（Association）
+  考え方を書いたページ → 依存 «つながり»（操作からは関連を引けない・設計書 §8.6）
 
 使い方：python3 -I pd/scripts/uml_practice_marks.py pd/knowledge/research/<page>/READER-<page>.md <出力の svg>
 """
@@ -43,7 +43,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from uml_class_marks import LINES  # noqa: E402  線の色は、どの図も一か所から取る
+from uml_class_marks import LINES, ems  # noqa: E402  線の色は、どの図も一か所から取る
 
 MARK = re.compile(r"<!--UML:operations (.+?)-->")
 ON = re.compile(r"<!--UML:on (.+?)-->")
@@ -244,7 +244,7 @@ def steps(md):
 
 def _em(s):
     """字の幅の見積もり（全角を 1、半角を 0.6 字）"""
-    return sum(0.6 if ord(c) < 0x2E80 else 1.0 for c in s)
+    return ems(s)
 
 
 def _two_lines(t, fs, room):
@@ -260,23 +260,23 @@ def _two_lines(t, fs, room):
 
 
 def draw_flow(m):
-    """クラスの箱の中に、操作を順に行う流れ（Activity）を描く（試し 7）。角の丸い箱が操作、角のある箱が渡すもの、
-    下の破線の箱が脇に置くもの、上へ戻る破線が一巡"""
+    """クラスの箱の中に、操作を順に行う流れ（Activity）を描く（試し 7）。角の丸い箱が操作、角のある箱が渡すもの・脇に置くもの。
+    矢はどれも実線（UML 2.5.1 §15.2.4）。一巡は、終わりの前の分岐から、始めの前の合流へ戻す（ひし形・§15.3.4）"""
     e, navy, teal, red = html.escape, "#2e3a6e", "#0f766e", "#c2410c"
     n = len(m["ops"])
-    W, y, ah, oh, gap, end = 1500, 236, 92, 64, 26, 60
-    unit = (W - 60 - 2 * end - (2 * n + 1) * gap) / (n * 1.65)
+    W, y, ah, oh, gap, end = 1500, 236, 92, 64, 26, 108
+    unit = (W - 60 - end - 155 - (2 * n + 1) * gap) / (n * 1.65)
     aw, ow = unit, unit * 0.65
     side = any(m["out"][k][1] for k, _, _ in m["ops"])
     H = 480 if side else 350
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="{FONT}" role="img">', '<rect width="100%" height="100%" fill="#ffffff"/>',
-         f'<rect x="20" y="16" width="{W - 40}" height="{H - 32}" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>',
+         f'<rect x="20" y="16" width="{W - 40}" height="{H - 32}" fill="#ffffff" stroke="#334155" stroke-width="2"/>',
          f'<text x="{W / 2}" y="50" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">{e(m["class"])}</text>',
          f'<line x1="20" y1="68" x2="{W - 20}" y2="68" stroke="#334155" stroke-width="2"/>']
 
     def words(t, x, w, cy, fs, **k):
         room = w - 16
-        while fs > 17 and _em(t) * fs > room and _em(t) * 17 <= room:
+        while fs > 15 and _em(t) * fs > room and _em(t) * 15 <= room:
             fs -= 1  # 少し小さくすれば一行に収まるなら、折らない
         ls = [t] if _em(t) * fs <= room else _two_lines(t, fs, room)
         while fs > 11 and max(_em(s) for s in ls) * fs > room:
@@ -289,21 +289,24 @@ def draw_flow(m):
     def arrow(x1, x2):
         o.append(f'<path d="M{x1:.1f},{y} H{x2 - 2:.1f} M{x2 - 11:.1f},{y - 6} L{x2 - 2:.1f},{y} L{x2 - 11:.1f},{y + 6}" fill="none" stroke="#334155" stroke-width="2"/>')
     x = 30 + end
-    o.append(f'<circle cx="{x - 22}" cy="{y}" r="13" fill="#0f172a"/>')
+    o.append(f'<circle cx="{x - 70}" cy="{y}" r="13" fill="#0f172a"/>')
     x -= 9
-    first = None
+    dia = lambda c: f'<path d="M{c - 17:.1f},{y} L{c:.1f},{y - 17} L{c + 17:.1f},{y} L{c:.1f},{y + 17} Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>'
+    arrow(x - 48, x - 14)
+    first = x + 3  # 合流：始まりか、一巡して戻ったものの、どちらかが来れば進む
+    o.append(dia(first))
+    x += 20
     for name, k, _ in m["ops"]:
         out, aside, how = m["out"][name]
         arrow(x, x + gap)
         x += gap
-        first = first or x + aw / 2
         o.append(f'<rect x="{x:.1f}" y="{y - ah / 2}" width="{aw:.1f}" height="{ah}" rx="22" fill="#f8fafc" stroke="{navy}" stroke-width="2.2"/>')
         words(name + "()", x, aw, y - 12, 21, fill="#0f172a", font_weight="bold")
         words(f"問い {k}", x, aw, y + 24, 16, fill="#64748b")
         if aside:
             ax, by = x + aw / 2, y + ah / 2
-            o.append(f'<path d="M{ax:.1f},{by} V{by + 46} M{ax - 6:.1f},{by + 36} L{ax:.1f},{by + 46} L{ax + 6:.1f},{by + 36}" fill="none" stroke="#64748b" stroke-width="1.8" stroke-dasharray="6 4"/>'
-                     f'<rect x="{x - 10:.1f}" y="{by + 48}" width="{aw + 20:.1f}" height="72" fill="#ffffff" stroke="#64748b" stroke-width="1.6" stroke-dasharray="7 5"/>')
+            o.append(f'<path d="M{ax:.1f},{by} V{by + 46} M{ax - 6:.1f},{by + 36} L{ax:.1f},{by + 46} L{ax + 6:.1f},{by + 36}" fill="none" stroke="#334155" stroke-width="2"/>'
+                     f'<rect x="{x - 10:.1f}" y="{by + 48}" width="{aw + 20:.1f}" height="72" fill="#f0fdfa" stroke="{teal}" stroke-width="1.8"/>')
             words(aside, x - 10, aw + 20, by + 70, 18, fill="#0f172a")
             words(how, x - 10, aw + 20, by + 99, 16, fill="#64748b")
         x += aw
@@ -313,15 +316,18 @@ def draw_flow(m):
         words(out, x, ow, y, 18, fill="#0f172a")
         x += ow
     arrow(x, x + gap)
-    cx = x + gap + 15
+    fork = x + gap + 17  # 分岐：一巡するか、終わるか
+    o.append(dia(fork) + f'<text x="{fork + 19:.1f}" y="{y - 12}" font-size="16" fill="#334155">[else]</text>')
+    arrow(fork + 17, fork + 70)
+    cx = fork + 85
     o.append(f'<circle cx="{cx:.1f}" cy="{y}" r="15" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="{cx:.1f}" cy="{y}" r="9" fill="#0f172a"/>')
-    lx, up = x - ow / 2, 122
-    o.append(f'<path d="M{lx:.1f},{y - oh / 2} V{up} H{first:.1f} V{y - ah / 2 - 2} M{first - 6:.1f},{y - ah / 2 - 13} L{first:.1f},{y - ah / 2 - 2} L{first + 6:.1f},{y - ah / 2 - 13}" fill="none" stroke="{red}" stroke-width="1.8" stroke-dasharray="7 5"/>'
-             f'<text x="{(lx + first) / 2:.1f}" y="{up - 12}" font-size="18" text-anchor="middle" fill="{red}">{e(m["flow"])}</text>')
+    lx, up = fork, 122
+    o.append(f'<path d="M{lx:.1f},{y - 17} V{up} H{first:.1f} V{y - 19} M{first - 6:.1f},{y - 30} L{first:.1f},{y - 19} L{first + 6:.1f},{y - 30}" fill="none" stroke="{red}" stroke-width="2"/>'
+             f'<text x="{(lx + first) / 2:.1f}" y="{up - 12}" font-size="18" text-anchor="middle" fill="{red}">[{e(m["flow"])}]</text>')
     if m["who"]:  # 行う人を箱の上に置き、その分だけ図を下げる（2026-12-23）
         up = 130
         o[0] = o[0].replace(f'viewBox="0 0 {W} {H}"', f'viewBox="0 0 {W} {H + up}"')
-        o[2:] = [f'<g transform="translate(0 {up})">'] + o[2:] + ["</g>"] + people(m, 20, W - 40, 16 + up, {}, False)
+        o[2:] = [f'<g transform="translate(0 {up})">'] + o[2:] + ["</g>"] + people(m, 20, W - 40, 16 + up)
     o.append("</svg>")
     # 空の行を入れない。ページの中に置いた図が、空の行の所で切れて文字だけになる（試し 12）
     return "\n".join(x for x in o if x) + "\n"
@@ -339,39 +345,34 @@ def paint(pages, ink):
         ink[p], k = LINES[k % len(LINES)], k + 1
 
 
-def people(m, cx, cw, cy, oy, targets=True, hue=None):
-    """行う人（箱の上の人の形）と、操作ごとの向ける相手（右の箱）。相手が行う人と同じ章は、破線で結ぶ（試し 6）"""
-    e, c = html.escape, "#0f766e"
-    ax, x, w, h = cx + cw / 2, 1050, 260, 34
-
-    def arrow(d, c=c):
-        return f'<path d="{d}" fill="none" stroke="{c}" stroke-width="1.6"/>'
-    o, names, mid = [], actors(m["who"]), cx + cw / 2
+def people(m, cx, cw, cy):
+    """行う人（箱の上の人の形）。二人なら左右に並べる（試し 12）"""
+    e, c, mid, names, o = html.escape, "#0f766e", cx + cw / 2, actors(m["who"]), []
     for i, name in enumerate(names):
-        ax = mid + (i - (len(names) - 1) / 2) * 200  # 二人なら、箱の上に左右に並べる（試し 12）
+        ax = mid + (i - (len(names) - 1) / 2) * 200
         o += [f'<g fill="none" stroke="{c}" stroke-width="2.2"><circle cx="{ax}" cy="24" r="11"/>'
               f'<path d="M{ax},35 V64 M{ax - 20},46 H{ax + 20} M{ax},64 L{ax - 15},86 M{ax},64 L{ax + 15},86"/></g>',
               f'<text x="{ax}" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">{e(name)}</text>',
-              arrow(f"M{ax},120 V{cy - 2} M{ax - 6},{cy - 13} L{ax},{cy - 2} L{ax + 6},{cy - 13}"),
+              f'<path d="M{ax},120 V{cy - 2} M{ax - 6},{cy - 13} L{ax},{cy - 2} L{ax + 6},{cy - 13}" fill="none" stroke="{c}" stroke-width="1.6"/>',
               f'<text x="{ax + 14}" y="{(120 + cy) / 2 + 6}" font-size="15" fill="{c}">行う</text>']
-    for n, _, _ in m["ops"] if targets else ():
-        (t, same), y = m["on"][n], oy[n]
-        for j, one in enumerate(t.split(" / ")):
-            fs, ty = next((f for f in range(17, 9, -1) if _em(one) * f <= w - 20), 10), y + 40 * j
-            way = f"H{x - 2}" if not j else f"C{cx + cw + 40},{y} {x - 50},{ty} {x - 2},{ty}"
-            tc = hue(n, (n, one))
-            o.append(arrow(f"M{cx + cw},{y} {way} M{x - 13},{ty - 6} L{x - 2},{ty} L{x - 13},{ty + 6}", tc))
-            o.append(f'<rect x="{x}" y="{ty - h / 2}" width="{w}" height="{h}" rx="6" fill="#f0fdfa" stroke="{tc}" stroke-width="1.5"/>'
-                     f'<text x="{x + w / 2}" y="{ty + 6}" font-size="{fs}" text-anchor="middle" fill="#0f172a">{e(one)}</text>')
-        if same:
-            rx = x + w + 60
-            o.append(f'<path d="M{x + w},{y} H{rx} V52 H{ax + 34}" fill="none" stroke="{tc}" stroke-width="1.8" stroke-dasharray="7 5"/>'
-                     f'<text x="{(ax + rx) / 2}" y="42" font-size="17" text-anchor="middle" fill="{tc}">{e(same)}</text>')
     return o
 
 
+def fold(s, fs, room):
+    """s を room に収まる行に折る（読点・中黒・閉じ括弧・空白の後を選ぶ）"""
+    out = []
+    while _em(s) * fs > room:
+        a, b = _two_lines(s, fs, room)
+        if not b:
+            break
+        out.append(a)
+        s = b
+    return out + [s]
+
+
 def draw(m):
-    """中にクラスと操作、左に関連のページ、右に «use» のページを並べる（試し）"""
+    """中にクラスと操作、左に考え方のページ、右に頼るやり方のページを並べる。
+    操作からは関連を引けない（UML 2.5.1 §11.5.4）ので、依存（破線の矢・§7.7.4）で書く。向ける相手は、操作の引数（§9.6.4）にする（2026-12-23）"""
     if m["flow"]:
         return draw_flow(m)
     e = html.escape
@@ -379,114 +380,104 @@ def draw(m):
         pages = {p for _, _, ln in m["ops"] for p in ln[kind]}
         return sorted(pages, key=lambda p: (-sum(p in ln[kind] for _, _, ln in m["ops"]), p))
     up, ap = order("use"), order("assoc")
-    ap += m["whole"]  # 操作でない章が指すページ（クラスの名の行から結ぶ）
-    W, top, ph, gap, rh = 1500, 80, 34, 6, 44
-    if m["who"]:
-        top = 190  # 行う人を、箱の上に置く分
-    H = max(len(up), len(ap), 4) * (ph + gap) + top + 40
-    cx, cw = 570, 360
-    plain = m["by_head"]  # 章を操作として読む形（試し 9）： 問いの数を書かない図は、箱を広げて名を一行に収める
-    if plain:
-        cx, cw = 530, 440
-        idx = {p: [i for i, (_, _, ln) in enumerate(m["ops"]) if p in ln["assoc"]] for p in ap}
+    idx = {p: [i for i, (_, _, ln) in enumerate(m["ops"]) if p in ln["assoc"]] for p in ap + m["whole"]}
+    ap += m["whole"]  # 操作でない章が指すページ（クラスの箱から結ぶ）
+    if m["by_head"]:
         ap.sort(key=lambda p: (sum(idx[p]) / len(idx[p]) if idx[p] else -1, p))  # 線が交わりにくいように、操作の順に並べる
-    # 操作の行：名と「()」が箱に収まらなければ、二行に折る。終わりの行の後ろに「問い k」を置くので、
-    # 一行目も終わりの行も、その分を空けて折る。行の高さは行の数で決める（2026-12-22。前は一行のまま箱を越えた）
-    room, tag = cw - 32, 0 if plain else 15 * 4.4
-    op_l, op_fs = {}, {}
-    for n, _, _ in m["ops"]:
-        fs = 19 if len(n) <= 13 or plain else 16  # 長い名は小さくする（2026-12-20）
-        t = n + "()"
-        while fs > 14 and _em(t) * fs + tag > room:
-            fs -= 1  # 14 の字までは、一行のまま小さくする
-        if _em(t) * fs + tag <= room:
-            op_l[n] = [t]
-        else:
-            fs = 16
-            op_l[n] = _two_lines(t, fs, room - tag)
-            while fs > 12 and max(_em(x) for x in op_l[n]) * fs + tag > room:
-                fs -= 1
-                op_l[n] = _two_lines(t, fs, room - tag)
-            op_l[n] = [x for x in op_l[n] if x]
-        op_fs[n] = fs
-    under = bool(m["on"] and up)  # 右に頼るやり方のページが並ぶ図は、向ける相手を操作の名の下の行に書く
-    op_h = {n: rh + 22 * (len(op_l[n]) - 1 + under) for n, _, _ in m["ops"]}
-    many = {n: 0 if under or n not in m["on"] else (len(m["on"][n][0].split(" / ")) - 1) * 40 for n in op_h}
-    op_h = {n: h + many[n] for n, h in op_h.items()}  # 向ける先がいくつもある操作は、その分だけ行を高くする（試し 13）
-    bh = 60 + sum(op_h.values())
-    H = max(H, top + bh + 40)  # 操作が多いと、箱が図の下の端を越えていた（2026-12-22）
-    cy = top + max(0, (H - top - 40 - bh) / 2)
-    o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="{FONT}" role="img">', '<rect width="100%" height="100%" fill="#ffffff"/>',
-         "" if plain and not ap else  # 章が案内するページが無ければ、左の見出しも書かない（試し 12）
-         f'<text x="180" y="{top - 40}" font-size="17" text-anchor="middle" fill="#64748b">関連（{"本文が指す" if m["wide"] else "各章が案内する" if plain else "考え方を書いた"}ページ）{len(ap)} 枚</text>',
-         f'<text x="1320" y="{top - 40}" font-size="17" text-anchor="middle" fill="#64748b">«use»（やり方を書いたページ）{len(up)} 枚</text>' if not m["on"] or under else
-         f'<text x="1180" y="{top - 40}" font-size="17" text-anchor="middle" fill="#64748b">誰に・何に向けるか</text>']
-
-    aims = [(n, one) for n in m["on"] for one in m["on"][n][0].split(" / ")] if not under else []
-    ink, by_op = {}, len(m["ops"]) <= len(set(ap) | set(up)) + len(aims)
-    for part in ([[n for n, _, _ in m["ops"]]] if by_op else [ap, up, aims]):
+    W, top, ph, gap = 1500, 190 if m["who"] else 80, 34, 6
+    lw, tag = 330, 112  # 左の箱の右の端と、«つながり» を書く横の線の長さ
+    cx = 600 if ap else 330
+    cw = (360 if up else 640) if ap else (640 if up else 840)
+    room = cw - 32
+    rows, oh = {}, {}
+    for n, k, _ in m["ops"]:
+        to = ", ".join(m["on"][n][0].split(" / ")) if n in m["on"] else ""
+        s, fs = f"{n}({to})", 18
+        while fs > 15 and _em(s) * fs + 70 * bool(k) > room:
+            fs -= 1
+        ls = fold(s, fs, room)
+        if k:
+            if len(ls) > 1 or _em(ls[-1]) * fs + 70 > room:
+                ls.append("")
+        rows[n] = (ls, fs, k)
+        oh[n] = 22 + 23 * len(ls)
+    same = [f"{m['on'][n][0]}：{m['on'][n][1]}" for n, _, _ in m["ops"] if n in m["on"] and m["on"][n][1]]
+    bh = 62 + sum(oh.values())
+    H = max(max(len(up), len(ap)) * (ph + gap) + top + 40, top + bh + 40 + 70 * len(same))
+    cy = top + max(0, (H - top - 40 - bh - 70 * len(same)) / 2)
+    by_op = len(m["ops"]) <= len(set(ap) | set(up))
+    ink = {}
+    for part in ([[n for n, _, _ in m["ops"]]] if by_op else [ap, up]):
         paint(part, ink)
 
     def hue(op, to):
         """操作 op から行き先 to への線の色"""
         return ink[op if by_op else to]
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H:.0f}" font-family="{FONT}" role="img">', '<rect width="100%" height="100%" fill="#ffffff"/>',
+         f'<text x="30" y="{top - 16}" font-size="17" fill="#64748b">{"本文が指す" if m["wide"] else "各章が案内する" if m["by_head"] else "考え方を書いた"}ページ {len(ap)} 枚</text>' if ap else "",
+         f'<text x="1470" y="{top - 16}" font-size="17" text-anchor="end" fill="#64748b">やり方を書いたページ {len(up)} 枚</text>' if up else ""]
 
     def col(pages, x, w):
         pos = {}
         for j, p in enumerate(pages):
             y = top + j * (ph + gap)
             pos[p] = y + ph / 2
-            o.append(f'<rect x="{x}" y="{y}" width="{w}" height="{ph}" rx="6" fill="#f8fafc" stroke="{"#2e3a6e" if by_op else ink[p]}" stroke-width="{1.3 if by_op else 1.6}"/>')
-            # 題は切らない（2026-12-22。前は 17 字で切り、末尾が欠けた）。一行に収まらなければ 13 の字で二行に折り、
-            # それでも収まらなければ二行のまま字を小さくする
-            t = m["titles"].get(p, p)
-            room = w - 20
-            if _em(t) * 15 <= room:
-                o.append(f'<text x="{x + 10}" y="{y + 23}" font-size="15" fill="#0f172a">{e(t)}</text>')
-            else:
+            o.append(f'<rect x="{x}" y="{y}" width="{w}" height="{ph}" fill="#f8fafc" stroke="{"#2e3a6e" if by_op else ink[p]}" stroke-width="{1.3 if by_op else 1.6}"/>')
+            t, rm, fs = m["titles"].get(p, p), w - 20, 15  # 題は切らない。一行に収まらなければ二行に折る（2026-12-22）
+            ls = [t]
+            if _em(t) * fs > rm:
                 fs = 13
-                lines = _two_lines(t, fs, room)
-                if not lines[1]:  # 13 の字なら一行に収まる題は、箱の真ん中に置く
-                    o.append(f'<text x="{x + 10}" y="{y + 22}" font-size="{fs}" fill="#0f172a">{e(t)}</text>')
-                    continue
-                while fs > 10 and max(_em(s) for s in lines) * fs > room:
+                ls = [s for s in _two_lines(t, fs, rm) if s]
+                while fs > 10 and max(_em(s) for s in ls) * fs > rm:
                     fs -= 1
-                    lines = _two_lines(t, fs, room)
-                o.append(f'<text x="{x + 10}" y="{y + 15}" font-size="{fs}" fill="#0f172a">{e(lines[0])}</text>'
-                         f'<text x="{x + 10}" y="{y + 30}" font-size="{fs}" fill="#0f172a">{e(lines[1])}</text>')
+                    ls = [s for s in _two_lines(t, fs, rm) if s]
+            for i, s in enumerate(ls):
+                o.append(f'<text x="{x + 10}" y="{y + (23 if len(ls) == 1 else 15 + 15 * i)}" font-size="{fs}" fill="#0f172a">{e(s)}</text>')
         return pos
-    lp, rp = col(ap, 30, 300), col(up, 1170, 300)
-    oy, acc = {}, cy + 52
+    lp, rp = col(ap, 30, lw - 30), col(up, 1170, 300)
+    oy, acc = {}, cy + 56
     for n, _, _ in m["ops"]:
-        oy[n] = acc + op_h[n] - many[n] - 20 - 22 * (len(op_l[n]) - 1 + under)  # 一行目の高さ（線の出どころ）
-        acc += op_h[n]
-    for n, _, ln in m["ops"]:
-        for p in sorted(ln["assoc"]):
-            x1, y1, x2, y2 = cx, oy[n], 330, lp[p]
-            o.append(f'<path d="M{x1},{y1} C{x1 - 140},{y1} {x2 + 140},{y2} {x2},{y2}" fill="none" stroke="{hue(n, p)}" stroke-opacity=".8" stroke-width="1.4"/>')
-        for p in sorted(ln["use"]):
-            x1, y1, x2, y2 = cx + cw, oy[n], 1170, rp[p]
-            o.append(f'<path d="M{x1},{y1} C{x1 + 140},{y1} {x2 - 140},{y2} {x2 - 10},{y2}" fill="none" stroke="{hue(n, p)}" stroke-width="1.5" stroke-dasharray="6 4"/>'
-                     f'<path d="M{x2 - 14},{y2 - 5} L{x2},{y2} L{x2 - 14},{y2 + 5}" fill="none" stroke="{hue(n, p)}" stroke-width="1.5"/>')
-    for p in m["whole"]:
-        o.append(f'<path d="M{cx},{cy + 28} C{cx - 100},{cy + 28} 430,{lp[p]} 330,{lp[p]}" fill="none" stroke="{"#64748b" if by_op else ink[p]}" stroke-opacity=".8" stroke-width="1.4"/>')
-    o.append(f'<rect x="{cx}" y="{cy}" width="{cw}" height="{bh}" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>')
-    o.append(f'<text x="{cx + cw / 2}" y="{cy + 36}" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">{e(m["class"])}</text>'
+        oy[n] = acc + 21
+        acc += oh[n]
+    # 同じ印の依存で行き先が同じものは、点で一つにまとめ、矢じりと印を一度だけ書く（§7.7.4 の、たくさんの元を持つ依存）
+    for kind, pos, word in (("assoc", lp, "«つながり»"), ("use", rp, "«use»")):
+        for p, y in pos.items():
+            src = [n for n, _, ln in m["ops"] if p in ln[kind]]
+            if not src:
+                continue
+            left = kind == "assoc"
+            end, jx, d = (lw, lw + tag, -1) if left else (1170, 1170 - 74, 1)
+            c = hue(src[0], p) if len(src) == 1 or not by_op else "#475569"
+            for n in src:
+                x1 = cx if left else cx + cw
+                bend = min(110, abs(jx - x1) * .6)
+                o.append(f'<path d="M{x1},{oy[n]} C{x1 + d * bend:.0f},{oy[n]} {jx - d * bend:.0f},{y} {jx},{y}" fill="none" stroke="{hue(n, p)}" stroke-width="1.5" stroke-dasharray="6 4"/>')
+            o.append(f'<path d="M{jx},{y} H{end}" fill="none" stroke="{c}" stroke-width="1.5" stroke-dasharray="6 4"/>'
+                     f'<path d="M{end - d * 12},{y - 5} L{end},{y} L{end - d * 12},{y + 5}" fill="none" stroke="{c}" stroke-width="1.5"/>'
+                     + (f'<circle cx="{jx}" cy="{y}" r="3.5" fill="{c}"/>' if len(src) > 1 else "")
+                     + f'<text x="{(end + jx) / 2 - d * 4}" y="{y - 5}" font-size="13" text-anchor="middle" fill="#334155">{word}</text>')
+    for p in m["whole"]:  # クラスからページへは、関連（実線）を引ける
+        o.append(f'<path d="M{cx},{cy + 28} C{cx - 110},{cy + 28} {lw + tag + 60},{lp[p]} {lw + tag},{lp[p]} H{lw}" fill="none" stroke="{"#64748b" if by_op else ink[p]}" stroke-width="1.4"/>')
+    o.append(f'<rect x="{cx}" y="{cy}" width="{cw}" height="{bh}" fill="#ffffff" stroke="#334155" stroke-width="2"/>')
+    fs = next((f for f in range(22, 13, -1) if _em(m["class"]) * f <= room), 14)
+    o.append(f'<text x="{cx + cw / 2}" y="{cy + 36}" font-size="{fs}" text-anchor="middle" font-weight="bold" fill="#0f172a">{e(m["class"])}</text>'
              f'<line x1="{cx}" y1="{cy + 52}" x2="{cx + cw}" y2="{cy + 52}" stroke="#334155" stroke-width="2"/>')
     for n, k, ln in m["ops"]:
-        ls, fs = op_l[n], op_fs[n]
-        for x, out in ((cx, ln["assoc"]), (cx + cw - 6, ln["use"] or (m["on"] and not under))):
+        ls, fs, _ = rows[n]
+        for x, out in ((cx, ln["assoc"]), (cx + cw - 6, ln["use"])):
             if by_op and out:  # 線の出どころに、操作の色の印を置く
                 o.append(f'<rect x="{x}" y="{oy[n] - 11}" width="6" height="22" fill="{ink[n]}"/>')
         for j, line in enumerate(ls):
-            tail = f'  <tspan fill="#94a3b8" font-size="15">問い {k}</tspan>' if k and j == len(ls) - 1 else ""
-            o.append(f'<text x="{cx + 16}" y="{oy[n] + 6 + 22 * j}" font-size="{fs}" fill="#0f172a">{e(line)}{tail}</text>')
+            tail = f'<tspan fill="#64748b" font-size="15"{" dx=" + chr(34) + "12" + chr(34) if line else ""}>問い {k}</tspan>' if k and j == len(ls) - 1 else ""
+            o.append(f'<text x="{cx + 16 + (18 if j else 0)}" y="{oy[n] + 6 + 23 * j}" font-size="{fs}" fill="#0f172a">{e(line)}{tail}</text>')
     if m["who"]:
-        o += people(m, cx, cw, cy, oy, bool(m["on"]) and not under, hue)
-        for n, _, _ in m["ops"] if under else ():
-            t = "→ " + m["on"][n][0] + (f"（{m['on'][n][1]}）" if m["on"][n][1] else "")
-            fs = next((f for f in range(15, 9, -1) if _em(t) * f <= cw - 48), 10)
-            o.append(f'<text x="{cx + 32}" y="{oy[n] + 6 + 22 * len(op_l[n])}" font-size="{fs}" fill="{ink[n] if by_op else "#0f766e"}">{e(t)}</text>')
+        o += people(m, cx, cw, cy)
+    for i, s in enumerate(same):  # 行う人と相手が同じことは、クラスに付く注釈で言う（§7.2.4）
+        nw, y = min(cw, _em(s) * 16 + 44), cy + bh + 26 + 70 * i
+        x = cx + (cw - nw) / 2
+        o.append(f'<path d="M{cx + cw / 2},{cy + bh} V{y}" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>'
+                 f'<path d="M{x},{y} H{x + nw - 12} L{x + nw},{y + 12} V{y + 42} H{x} Z M{x + nw - 12},{y} V{y + 12} H{x + nw}" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>'
+                 f'<text x="{x + nw / 2 - 4}" y="{y + 27}" font-size="16" text-anchor="middle" fill="#0f172a">{e(s)}</text>')
     o.append("</svg>")
     # 空の行を入れない。ページの中に置いた図が、空の行の所で切れて文字だけになる（試し 12）
     return "\n".join(x for x in o if x) + "\n"

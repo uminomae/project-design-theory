@@ -115,7 +115,7 @@ def _model(md, start):
 def props(md, start):
     pages, _, layers, _, pairs, out, p = _model(md, start)
     names = _names(pages)
-    return ["図の種類：UML のクラス図のつながりを、一つのページから階層にたどったもの（フル版）", f"始まり：「{p['class']}」",
+    return ["図の種類：つながりの地図（UML の図ではない。ページの UML の印と本文のリンクを、一つのページから階層にたどったもの・フル版）", f"始まり：「{p['class']}」",
             f"読み物：{len(pages)} 枚（うち UML の印を持つもの {sum(bool(x.get('form')) for x in pages.values())} 枚）。届くもの：{sum(map(len, layers)) - 1} 枚（始まりのページを除く）",
             "たどる回数ごとの枚数：" + "・".join(f"{i} 回 {len(x)} 枚" for i, x in enumerate(layers) if i),
             f"ページどうしのつながり：{pairs} 組。図に描く線は、いちばん近い道だけ",
@@ -132,7 +132,8 @@ def draw(md, start):
     o, y = [], [top]
 
     def em(s):
-        return sum(0.6 if ord(c) < 0x2E80 else 1.0 for c in s)
+        k = sum(1 for c in s if ord(c) < 0x2E80)  # 小数を一字ずつ足さない（uml_class_marks.ems と同じわけ）
+        return (len(s) - k) + k * 0.6
 
     def text(x, yy, s, size=fs, **k):
         at = "".join(f' {a.replace("_", "-")}="{v}"' for a, v in k.items())
@@ -180,8 +181,8 @@ def draw(md, start):
     where = f"{reach} 枚" if out else f"ほかの {reach} 枚の全部"
     head = []
     keep, o = o, head
-    text(x0, 40, f"「{p['class']}」から、サイト全体へのつながり", 28, font_weight="bold", fill="#0f172a")
-    text(x0, 74, f"このサイトの読み物 {len(pages)} 枚のうち、このページからリンクをたどって、{where}に届く。つながりは全部で {pairs} 組あり、線はいちばん近い道だけを描いている。", 17, fill="#334155")
+    text(x0, 40, f"「{p['class']}」から、サイト全体へのつながりの地図", 28, font_weight="bold", fill="#0f172a")
+    text(x0, 74, f"このサイトの読み物 {len(pages)} 枚のうち、このページからリンクをたどって、{where}に届く。つながりは全部で {pairs} 組あり、線はいちばん近い道だけを描いている。UML の図ではない。", 17, fill="#334155")
     x = x0
     for name, c in KINDS.values():
         o.append(f'<rect x="{x}" y="96" width="18" height="14" rx="3" fill="#ffffff" stroke="{c}" stroke-width="2"/>')
