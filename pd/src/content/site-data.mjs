@@ -212,7 +212,7 @@ export const TRANSLATIONS = {
     "section.doing.body": "私には、やることが、こう見えています。経営学は、解くべき問題が見えたあとの進め方に、多くの知見を積んできました。私が足せるのは、その手前かもしれません。生存と信頼の見込み（意識とはで見る二つの信号）と経験がずれたときに湧く欠けや違和感を、すぐに解かずに問いのまま持っておくと（欠損駆動思考）、そこから構想や計画が始まります。進め方そのものも、そうして進めながら構想し直せるのではないか、と思います。",
     "doing.communication.caseDesc":
       "初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する。自分や目の前の人の心のいまを見る、pjdhiro のやり方の事例",
-    "doing.creationFramework.desc": "場・波・縁・渦・束の五つの語を物事に当てて、いまどこで何が起きているかを捉える、pjdhiro の思考の枠組み",
+    "doing.creationFramework.desc": "場・波・縁・渦・束の五つの語で物事を見て、いまどこで何が起きているかを捉える、pjdhiro の思考の枠組み",
     "repo.kesson": "欠損駆動思考",
     "repo.kessonDesc":
       "記号の上では 0 と出るところで、人は何を感じているのか。欠けている感じや違和感を駆動源にする、思考や精神の構えを見る探究",
@@ -680,7 +680,7 @@ export const TRANSLATIONS = {
     "section.doing.body": "To me, doing looks like this. Management studies have built up much knowledge on how to proceed once the problem to solve is in view. What I can add may lie before that. When the outlook for survival and trust (the two signals explored in What Is Consciousness) drifts from what I actually experience, a sense of lack or unease arises. If I hold it as a question instead of resolving it at once (Kesson-Driven Thinking), envisioning and planning begin from there. I think the way of proceeding itself can also be re-envisioned in this way, while proceeding.",
     "doing.communication.caseDesc":
       "Initializing, merging, matching, splitting into factors, modeling. pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.",
-    "doing.creationFramework.desc": "A framework of pjdhiro's: five words (field, wave, edge, vortex, bundle) applied to things, to grasp what is happening where right now",
+    "doing.creationFramework.desc": "A framework of pjdhiro's: five words (field, wave, edge, vortex, bundle) for looking at things, to grasp what is happening where right now",
     "repo.kesson": "Kesson-Driven Thinking",
     "repo.kessonDesc":
       "What do people sense where symbols read zero? An exploration of a stance of mind driven by a sense of lack or unease",
