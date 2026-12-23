@@ -231,7 +231,7 @@ People move when they feel that something is missing. That missingness is usuall
 | Kesson-Driven Thinking | A logic in which 0 and a value coexist | The center is read as 0 in cognition, yet the body receives the size of the hollow |
 | What Is Consciousness | Two axes for evaluating the hollow | People may be able to evaluate the hollow only up to the two axes of survival and trust. The signal of trust wants to name the hollow Love. It is hard to ignore the signal and pursue survival alone; one ends up going on as if drawn into the hollow |
 | What Is Creation | From the hollow to a vortex arising | The hollow becomes the driving source, orbits (vortices) are born and become a form (a bundle). The driving source and its result |
-| The ideas of management studies (those lined up in "[What has management studies seen as the driving source?](love-driven-dev-en.html#ldd-management)") | Descriptions of what is orbiting | The people, intentions, plans, decisions and actions orbiting around |
+| The ideas of management studies (those lined up in "[What has management studies seen as the driving source?](ldd-drivers-en.html#ldd-management)") | Descriptions of what is orbiting | The people, intentions, plans, decisions and actions orbiting around |
 | Vision | | Where in this picture it is placed is not yet known (the section on vision in the chapter "[Where are the words of business misunderstood?](business-words-en.html#ldd-vision)") |
 
 </div>

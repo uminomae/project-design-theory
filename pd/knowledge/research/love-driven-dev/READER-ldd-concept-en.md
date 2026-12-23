@@ -49,7 +49,7 @@ The term has the same form as "X-driven development", the names of software deve
 
 <!--OPEN-->
 
-Management studies has seen markets, goals, motivation and the entrepreneur's mind as what moves a project (this page calls it the driving source; see "[What has management studies seen as the driving source?](love-driven-dev-en.html#ldd-management)"). What has been overlooked in that way of grouping?
+Management studies has seen markets, goals, motivation and the entrepreneur's mind as what moves a project (this page calls it the driving source; see "[What has management studies seen as the driving source?](ldd-drivers-en.html#ldd-management)"). What has been overlooked in that way of grouping?
 
 <a id="ldd-what"></a><strong>pjdhiro's view (translated by Claude):</strong> Until now, the concepts of a project have been grouped in ways like moving people by goals (management by objectives), by their motivation (motivation theory), or by a vision (vision-led management). I think I went one step further and looked for why those arise.
 
@@ -83,7 +83,7 @@ The movement before a vision is put into words takes several forms. Within one p
 
 <details><summary>More — the path management studies has written, and what is not yet known</summary>
 
-Management studies and project management have described in detail the path that follows once a vision has been put into words: set the purpose, make a plan, gather people and resources, check progress and correct course. Such descriptions work as they are in many situations. Which way of thinking has treated what as the driving source is listed in "[What has management studies seen as the driving source?](love-driven-dev-en.html#ldd-management)".
+Management studies and project management have described in detail the path that follows once a vision has been put into words: set the purpose, make a plan, gather people and resources, check progress and correct course. Such descriptions work as they are in many situations. Which way of thinking has treated what as the driving source is listed in "[What has management studies seen as the driving source?](ldd-drivers-en.html#ldd-management)".
 
 Love-Driven Development asks about the 5W1H of the vision itself: why it arises, and where, in whom, when, from what and how. Whether business opportunities are discovered or created is still debated in entrepreneurship research (in 2000 Shane and Venkataraman framed the field around the discovery, evaluation and exploitation of opportunities, and in 2007 Alvarez and Barney set side by side two views, discovery and creation).
 
@@ -199,7 +199,7 @@ Answering "It is Love" conveys almost nothing. What lies before a vision cannot 
 
 <a id="ldd-answer"></a>**Love-Driven Development is pjdhiro's naive first-hand theory: it looks one step further back for why goals, motivation and visions arise, and tries to analyze the phenomena happening there and to cope with them. What moves them is placed, provisionally, as what pjdhiro wants to call Love.**
 
-Love-Driven Development does not limit Love to romantic love, and for now places it in two aspects: the aspect of a force by which people and things feel drawn, and the aspect of a property of the field that people are in. pjdhiro sees both as right, and each as one aspect, like what each of the people who touched the elephant said in [the parable of the blind men and the elephant](love-driven-dev-en.html#ldd-blind-elephant) (people who cannot see touch different parts of an elephant, and each says it is a different creature). The driving sources management studies has looked at were things of a size people can see with their eyes and talk about in words, like markets, goals, motivation and the entrepreneur's mind. What I want to call Love is what moves those from behind them.
+Love-Driven Development does not limit Love to romantic love, and for now places it in two aspects: the aspect of a force by which people and things feel drawn, and the aspect of a property of the field that people are in. pjdhiro sees both as right, and each as one aspect, like what each of the people who touched the elephant said in [the parable of the blind men and the elephant](ldd-drivers-en.html#ldd-blind-elephant) (people who cannot see touch different parts of an elephant, and each says it is a different creature). The driving sources management studies has looked at were things of a size people can see with their eyes and talk about in words, like markets, goals, motivation and the entrepreneur's mind. What I want to call Love is what moves those from behind them.
 
 <details><summary>More — what moves behind, before a vision is put into words</summary>
 

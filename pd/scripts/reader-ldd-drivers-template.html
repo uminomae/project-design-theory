@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - Love駆動開発と呼びたいもの β を目次と部品に分ける設計（knowledge/research/love-driven-dev/PLAN-split-into-parts.md）で、経営学の駆動源の見方を Love駆動開発の見方につなぐページ（アダプタ）として立てた（2026-12-23）。元のページの古いアンカーは src/reader-flow.js がここへ送る
+  - 英語版 ldd-drivers-en.html（Claude の訳・2026-12-23・工事中）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -44,6 +45,8 @@
     <meta name="robots" content="noindex">
     <title>Love駆動開発：経営学は、何を駆動源と見てきたか | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/ldd-drivers.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/ldd-drivers.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="経営学の代表的な考え方を、何を駆動源と見ているかで七つに分け、Love駆動開発の見方につなぐページ（工事中）。市場と競争から起業家の心まで、それぞれがよく効く状況を表に並べ、Love駆動開発が、その背後で心を動かしているものをどう見るかを置く。">
     <meta property="og:title" content="Love駆動開発：経営学は、何を駆動源と見てきたか">
@@ -101,6 +104,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="ldd-drivers.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="ldd-drivers-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

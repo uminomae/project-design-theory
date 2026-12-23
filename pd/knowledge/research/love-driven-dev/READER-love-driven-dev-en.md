@@ -37,86 +37,20 @@ The movement before a vision, and pjdhiro's experience of it, have been moved to
 
 <!--OPEN-->
 
-When explaining Love-Driven Development, pjdhiro has put answering the following question at the core of the explanation.
+<a id="ldd-management"></a>What is the driving source of a project? Management studies has seen the driving source in many places: markets and competition, a company's resources, goals and plans, learning from action, organizational culture, people's motivation, and the entrepreneur's mind.
 
-<a id="ldd-management"></a><strong>pjdhiro's question (translated by Claude):</strong> What is the driving source of a project?
+Each way of thinking works well in situations that suit it. Yet laid on top of one another, as in the parable of the blind men and the elephant, something still seems missing. What Love-Driven Development follows is what lies further behind the entrepreneur's mind and moves it.
 
-In England's Premier League, Leicester City won the league in 2016 under manager Claudio Ranieri. Nine months later, with 13 games left, the team was one point above the relegation zone, and the club dismissed Ranieri. In its statement, the club wrote that there was no doubt Ranieri was the most successful manager in the club's history.
+The body of this chapter has been moved to a separate page.
 
-What was different between the year of the title and the next year? Did key players leave, did opponents study the team, did the goals or the training plans change, did the manager's enthusiasm spin its wheels, or was the title year just lucky? Many explanations come up, and each seems a little right. Still, no single one is enough, and even adding them together, something remains that cannot be fully explained about how much things changed under the same manager and the same club tradition.
-
-Management studies, too, has seen the driving source in many places: markets and competition, a company's resources, goals and plans, learning from action, organizational culture, people's motivation. The explanations listed for Leicester each correspond to one of these driving sources.
-
-<div class="tablefit cols-2">
-
-| Explanation listed | Driving source in management studies |
-|---|---|
-| Key players left | A company's resources |
-| Opponents studied the team | Markets and competition |
-| The goals or the training plans changed | Goals and plans |
-| The manager's enthusiasm spun its wheels | People's motivation |
-
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ldd-drivers-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love-Driven Development: What Has Management Studies Seen as the Driving Source?</span><span class="reader-linkcard__sub">The example of a team that fell apart the year after its title, and a table of seven driving sources. How does Love-Driven Development read that table?</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html</span></span>
+</a>
 </div>
 
-Each way of thinking works well in situations that suit it. Yet laid on top of one another, they feel like the parable of the blind men and the elephant: each surely touches part of the elephant, and still something seems missing. Going down from the outside inward, one finally arrives at the entrepreneur's mind. What Love-Driven Development follows is what lies further behind that mind and moves it.
-
-### The seven driving sources, and the situations where they work
-
-The table below sorts representative ways of thinking into seven groups by what they see as the driving source. They are ordered from the external environment toward the inside of the person, and the right-hand column gives the situations where each works well.
-
-<div class="tablefit cols-3">
-
-| Driving source | Representative ways of thinking | Situations where it works |
-|---|---|---|
-| External environment (markets, competition, customers, stakeholders, the wider environment) | Shareholder value maximization, competitive strategy, disruptive innovation, marketing (Kotler), stakeholder theory, the environmental school | Right as long as the forces coming from outside line up with the direction people are drawn in |
-| Internal resources | Resource-based view (VRIO) | Right as long as the people who make use of the resources are drawn to them |
-| An endpoint decided in advance (goals, plans, efficiency) | Management by objectives (MBO), OKR, business planning, scientific management, lean production | Right as long as one does not ask where the endpoint came from |
-| Action and learning | Lean startup, real options, emergent strategy | Right as long as what to test and where to move keep arising |
-| What a group shares (norms, culture, purpose) | Business ethics, compliance, CSR, organizational culture, knowledge creation theory (Nonaka), purpose-driven management | Right as long as the group is open and what is shared keeps arising |
-| The inside of the person (empathy, motivation, judgment) | Design thinking, motivation theories, rational choice | Right as long as one does not ask where empathy and motivation come from |
-| The entrepreneur's mind (vision, desire, instinct) | The entrepreneurial school, effectuation | Right as long as one does not ask what moves that mind |
-
-</div>
-
-<details><summary>More — how to read the table of seven, and sources</summary>
-
-When people look only at the part they touched and think the whole elephant is there, words turn into hollow buzzwords. What Love-Driven Development tries to do is touch the parts not yet touched.
-
-In the entrepreneur's mind, vision, desire and instinct all surely work as driving sources. The careers of Kotler and Ikujiro Nonaka, who kept updating their theories for decades, also seem to show their center of gravity shifting toward people's feelings and values. The management books pjdhiro has read are listed, with the editions read and pjdhiro's impressions, on the separate page "[Management studies that influenced me](influences-management.html)" (in Japanese; under construction).
-
-A table that looks at each way of thinking in the table, by the situations where it works well and the misreadings likely when it is spread as the right answer, is in [How far do the ideas of management studies work?](management-drivers.html) (in Japanese).
-
-<details><summary>Sources</summary>
-
-<!--REF:Management studies and entrepreneurship research-->
-
-Sources: Mintzberg, Ahlstrand & Lampel (1998) *Strategy Safari* (full text checked, in translation, against the [Wayback Machine record of the publisher's reading sample](https://web.archive.org/web/20191020102857/https://www.m-vg.de/mediafiles/Leseprobe/9783898796750.pdf) (20 October 2019) of the German translation *Strategy Safari. Der Wegweiser durch den Dschungel des strategischen Managements*, tr. J. T. A. Wegberg, FinanzBuch Verlag, 2012; Saxe's poem at the opening, pp.15–17) / Saxe "The Blind Men and the Elephant" (full text checked against the public-domain edition of *The Poems of John Godfrey Saxe* (1872) [on Wikisource](https://en.wikisource.org/wiki/The_Poems_of_John_Godfrey_Saxe/The_Blind_Men_and_the_Elephant); scans 279–281) / Kotler, Kartajaya & Setiawan (2010) *Marketing 3.0* ([full text checked against the publisher Wiley's excerpt; chapter 1 p.4](https://media.wiley.com/product_data/excerpt/24/04705988/0470598824.pdf)) and (2021) *Marketing 5.0* ([full text checked against the publisher Wiley's excerpt; chapter 1 pp.3, 5](https://catalogimages.wiley.com/images/db/pdf/9781119668510.excerpt.pdf)) / Nonaka & Katsumi (2020) *Kyōkan keiei* [Empathy management] (in Japanese; full text checked against the [introduction published on Nikkei BOOK Plus on 20 January 2023](https://bookplus.nikkei.com/atcl/column/032900009/011300261/) by Nikkei BP, the publisher of the book). The grouping of the table and the "Situations where it works" column are Claude's arrangement. / The Leicester City example: UEFA, "[Premier League champions Leicester sack Ranieri](https://www.uefa.com/uefachampionsleague/news/0236-0e96579ac381-9a18124c9a02-1000--premier-league-champions-leicester-sack-ranieri)" (23 February 2017; full text checked: the dismissal nine months after the title, one point above the relegation zone with 13 games left, the club's statement).
-
-</details>
-
-</details>
-
-<details class="pd-column" id="ldd-blind-elephant"><summary>The blind men and the elephant</summary>
-
-There is more than one way to see strategy. Mintzberg, Ahlstrand and Lampel put Saxe's poem "The Blind Men and the Elephant" at the opening of *Strategy Safari* (1998). In the poem, blind men touch an elephant; the one who touches the trunk says it is like a snake, the one who touches the knee says it is like a tree. The story ends by saying that each was partly in the right, and all were in the wrong. (See also: [Mintzberg's schools, seen through driving sources and the flow of creation](mintzberg-schools.html) (in Japanese))
-
-The origin and spread of the parable itself are explained in the Japanese Wikipedia article "[Gunmō zō o hyōsu](https://ja.wikipedia.org/wiki/%E7%BE%A4%E7%9B%B2%E8%B1%A1%E3%82%92%E8%A9%95%E3%81%99)" [The blind men and the elephant] (in Japanese). The story has been cited in religion and in science as well, to show how people declare the whole from one aspect alone.
-
-The Indian religious teacher Ramakrishna told this story at the gathering for his birthday on 11 March 1883, when telling a Vaishnava goswami who was present about people who quarrel, each saying that only their own religion is true. He says that someone who has seen only one aspect of God limits God to that aspect.
-
-The physicist Bohm cited the story in his textbook *Quantum Theory* (1951), where he explains the particle and wave behavior of light ([How far does it resemble physics in structure?](#ldd-physics)).
-
-Idries Shah rewrote the story as one in which scientists keep debating in front of a magnified image of a surface like skin, and as the camera pulls back, it turns out to be an elephant. Richard Williams made Shah's rewritten story into a short animated film in 1965 (the script, according to Shah's foundation, was by Shah). The story is included as the title story of the 1970 book *The Dermis Probe*.
-
-<details><summary>Sources</summary>
-
-<!--REF:Management studies and entrepreneurship research-->
-
-Sources: The Ramakrishna story: *The Gospel of Sri Ramakrishna*, M's (Mahendranath Gupta's) record translated into English by Swami Nikhilananda (English translation 1942; the edition of Sri Ramakrishna Math, Madras, full text checked against [the copy in the Digital Library of India](https://archive.org/details/in.ernet.dli.2015.462256); the entry for 11 March 1883, p.191) / Bohm (1951) *Quantum Theory*, Prentice-Hall (the Dover reprint [an unabridged republication of the 1951 edition], full text checked against [the publisher's preview on Google Books](https://books.google.co.jp/books?id=GKVGDwAAQBAJ&pg=PA26); p.26) / Shah (1970) *The Dermis Probe* (full text checked against [the 2016 edition that The Idries Shah Foundation publishes free of charge](https://idriesshahfoundation.org/pdfviewer/the-dermis-probe/); note on the film p.xi, the title story pp.1–3).
-
-</details>
-
-</details>
+<!--MOVED-ANCHORS:ldd-drivers-en.html-->
 
 ## What does Love-Driven Development see as the driving source?
 
@@ -819,7 +753,7 @@ When thinking about the flow of Part 4, pjdhiro said this about what is difficul
 
 <strong>pjdhiro's view (translated by Claude):</strong> The problem is a matter of the degree of emotional metacognition, like: can one tell trust, faith and expectation apart?
 
-Emotional metacognition is watching one's own emotions as objects. Even if they are hard to separate inside the person, what can be told apart from outside can be lined up. The chapters that follow take up the similar feelings grouped by viewpoint of psychological theory, and line up where they can be told apart from trust from outside. Each theory, like one of [the blind men feeling the elephant](#ldd-blind-elephant), touches one aspect of the elephant. Each time the viewpoint changes, another aspect of trust and reassurance comes into view.
+Emotional metacognition is watching one's own emotions as objects. Even if they are hard to separate inside the person, what can be told apart from outside can be lined up. The chapters that follow take up the similar feelings grouped by viewpoint of psychological theory, and line up where they can be told apart from trust from outside. Each theory, like one of [the blind men feeling the elephant](ldd-drivers-en.html#ldd-blind-elephant), touches one aspect of the elephant. Each time the viewpoint changes, another aspect of trust and reassurance comes into view.
 
 <details><summary>Sources</summary>
 
@@ -1157,7 +1091,7 @@ Among theories that depict emotions as a small number of basic emotions and thei
 
 But there is more than one way to divide emotions, and what is being divided also differs from study to study. Plutchik's circle lines up words for emotions and the types of adaptation that correspond to them. Panksepp's table lines up the emotional systems (neural circuits) in the mammalian brain; in that table, love is placed as one of the emotions arising from the CARE system, and there is no system named trust. Looking at a table listing each researcher's basic emotions, several counted love as basic, but only Plutchik counted acceptance, and no one counted trust. Depending on the way of dividing and the layer being divided, the closeness of trust and love looks different. Which layers the word "emotion" has pointed to is in "[What is emotion?](emotion.html#emo-meanings)" (in Japanese).
 
-The "love" of the research read here is a narrower word than what this reader wants to call Love. Even seen from the side of that narrow love, trust is not placed far away. On Plutchik's circle, love is a mixture that has acceptance, which is close to trust, as half of it. Fredrickson, who defined love as a brief moment in which three things overlap, sharing a pleasant emotion, caring for each other, and synchrony in bodily movements and responses, writes that as one experiences those moments repeatedly with the same person, trust is built. If each way of dividing is seen as touching part of the elephant ([the blind men and the elephant](#ldd-blind-elephant)), trust is not fixed in one place in the classification of emotions; it can be seen as pointed to from several places as something right beside love. The trust that pjdhiro saw as closest to Love in the narrow, positive sense is in such a place in the research's ways of dividing as well.
+The "love" of the research read here is a narrower word than what this reader wants to call Love. Even seen from the side of that narrow love, trust is not placed far away. On Plutchik's circle, love is a mixture that has acceptance, which is close to trust, as half of it. Fredrickson, who defined love as a brief moment in which three things overlap, sharing a pleasant emotion, caring for each other, and synchrony in bodily movements and responses, writes that as one experiences those moments repeatedly with the same person, trust is built. If each way of dividing is seen as touching part of the elephant ([the blind men and the elephant](ldd-drivers-en.html#ldd-blind-elephant)), trust is not fixed in one place in the classification of emotions; it can be seen as pointed to from several places as something right beside love. The trust that pjdhiro saw as closest to Love in the narrow, positive sense is in such a place in the research's ways of dividing as well.
 
 <details class="pd-column"><summary>Switches of fight and flight, trust and aversion</summary>
 
@@ -1215,7 +1149,7 @@ The aspects seen from the four viewpoints are overlaid to line up the outlines o
 
 <!--OPEN-->
 
-The chapters so far looked at trust and reassurance from the four viewpoints of self-actualization, psychological defense mechanisms, theories of the mother–child relationship and the classification of emotions, lining them up with expectation, acceptance, faith, idealization, dependence and attachment. Here, we answer what trust is and what reassurance is. The answer is not a single definition but an outline lining up the aspects touched so far, like [the blind men describing the elephant](#ldd-blind-elephant).
+The chapters so far looked at trust and reassurance from the four viewpoints of self-actualization, psychological defense mechanisms, theories of the mother–child relationship and the classification of emotions, lining them up with expectation, acceptance, faith, idealization, dependence and attachment. Here, we answer what trust is and what reassurance is. The answer is not a single definition but an outline lining up the aspects touched so far, like [the blind men describing the elephant](ldd-drivers-en.html#ldd-blind-elephant).
 
 Aspects of trust touched:
 
@@ -1441,23 +1375,7 @@ The body of this answer has been moved to a separate page.
 
 <!--MOVED-ANCHORS:ldd-love-en.html-->
 
-<details><summary>More — the driving sources of management studies are also vortices in the same distortion</summary>
-
-In the table in "[What has management studies seen as the driving source?](#ldd-management)", markets, goals, motivation and the entrepreneur's mind are lined up as driving sources. Following on from the point that there is no framework for analyzing the founders of family businesses that have lasted a thousand years, only about three generations at most, pjdhiro says this.
-
-<strong>pjdhiro's view (translated by Claude):</strong> So management studies and the concept of management are vortices too
-
-In every project, people move within the distortion of the field without being able to fully intend or fully control.
-
-The table's row for "the inside of the person" was set down as right as long as one does not ask where empathy and motivation well up from. In this view, motivation, and what is called intrinsic motivation too, are vortices in the same distortion, and what they well up from is the lack above ("[Intrinsic motivation](business-words-en.html#ldd-intrinsic)" in the section on the words of the mind).
-
-After reading this section, pjdhiro added one viewpoint about the entrepreneur's mind.
-
-<a id="ldd-drift"></a><strong>pjdhiro's view (translated by Claude):</strong> There is a viewpoint I want to add here. Aren't the personality and physical traits called entrepreneurial "manifestations of something equivalent"? For example, being driven by Love toward the direction called results is common to humankind, but some people drift in the direction of money, honor or power, and others are drawn to things that don't make money, like knowledge or descendants. I want to treat this phenomenon, which might be called "personality", as equivalent. Not good and bad, but each being a manifestation. Understanding that leads to "acceptance". And of course to the recognition of separation called diversity.
-
-pjdhiro's view of personality as the strength and tendencies of psychological defense is in the chapter "[The mind has mechanisms to protect itself](#ldd-defense)".
-
-</details>
+What management studies has seen as the driving source can also be seen within the same distortion of the field. That is in "[Love-Driven Development looks at what moves things behind the seven](ldd-drivers-en.html#love-driven-development-looks-at-what-moves-things-behind-the-seven)".
 
 <details><summary>More — when the lack turns away from creating</summary>
 
@@ -2041,6 +1959,7 @@ Do not use it as a standard for judging, and do not recommend it. First write wh
 | The definition of Love-Driven Development, how it differs from the names of methods, and where the name came from (chapters of Parts 1, 7 and 8, moved out) | [Definition of Love-Driven Development](ldd-concept-en.html) |
 | What what I want to call Love is and is not, what aspects it has, and how it connects to the driving source of projects (chapters of Part 6, moved out) | [What I Want to Call Love](ldd-love-en.html) |
 | A way of checking the words and numbers one has received, its effects, and the situations where it is useful (chapters of Parts 7 and 8, moved out) | [Arranging the Input](ldd-input-en.html) |
+| What the ideas of management studies have seen as the driving source of projects, and how Love-Driven Development reads it (a chapter of Part 1 and a fold of Part 6, moved out) | [What Has Management Studies Seen as the Driving Source?](ldd-drivers-en.html) |
 | Checking the words one has received, with vision, the words of the mind and value creation (a chapter of Part 7, moved out) | [Where are the words of business misunderstood?](business-words-en.html) |
 | Seen from education, computer science, philosophy, Zen and mathematics (five chapters of Part 8, moved out) | [Love-Driven Development seen from five viewpoints](ldd-viewpoints-en.html) |
 | The five stages of creation, and cases with a similar shape across 30 fields (a chapter of Part 2, moved out) | [What shape does creation take?](ldd-creation-en.html) |
@@ -2078,7 +1997,7 @@ In the main text, several chapters have set it beside other people's theories. H
 
 | Theory set beside it <span class="nw">(chapter in the main text)</span> | <span class="nw">Where it</span> <span class="nw">looks close</span> | <span class="nw">Where it looks</span> <span class="nw">different</span> |
 |---|---|---|
-| The ideas of management studies ([What has management studies seen as the driving source?](#ldd-management), [Definition of Love-Driven Development](ldd-concept-en.html#ldd-what)) | Every idea is seen as the right answer in the situations where it works | It looks one step further for why goals, motivation and visions arise |
+| The ideas of management studies ([What has management studies seen as the driving source?](ldd-drivers-en.html#ldd-management), [Definition of Love-Driven Development](ldd-concept-en.html#ldd-what)) | Every idea is seen as the right answer in the situations where it works | It looks one step further for why goals, motivation and visions arise |
 | Freud's reply to Einstein ([What is what I want to call Love not?](ldd-love-en.html#ldd-love-not)) | He writes that the love drive that seeks to make a particular other one's own borrows, mixed in, the drive that seeks to dominate | Freud writes of the two as separate drives. pjdhiro guesses that things like the desire for power and the desire to dominate are also one aspect of Love |
 | Peirce's "evolutionary love" ([How did others write about the same thing?](#ldd-agapasm)) | It does not grow through intention or effort alone. Things are drawn before they take form. It embraces even what is opposed, as one aspect | Peirce's love has a good destination. pjdhiro asks, "Might there be no good and bad, no rationality?" Peirce argued it as a cosmology; this reader starts from pjdhiro's experience |
 | Wilber's integral theory (the fold in [Is Love-Driven Development the name of a method?](ldd-concept-en.html#ldd-wilber)) | Before one notices, the previous moment is already given. The inside and outside of one person and of a group unfold at the same time | Wilber divides Eros and Agape under two names and gives Eros a direction. pjdhiro treats both, left vague, as what I want to call Love |

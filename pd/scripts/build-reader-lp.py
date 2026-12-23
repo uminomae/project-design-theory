@@ -343,6 +343,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 「経営学は、何を駆動源と見てきたか」の英語版（2026-12-23）。英語の読み物の前に作る（<!--MOVED-ANCHORS--> の表）
+        ROOT / "knowledge/research/love-driven-dev/READER-ldd-drivers-en.md",
+        ROOT / "scripts/reader-ldd-drivers-en-template.html",
+        ROOT / "reader/ldd-drivers-en.html",
+        "flow",
+    ),
+    (
         # 英語版（違和感帳 i20261113220707n4w・2026-11-14）。日本語版に毎回は追いつかない。英訳した日本語版の版はテンプレートに書く
         ROOT / "knowledge/research/love-driven-dev/READER-love-driven-dev-en.md",
         ROOT / "scripts/reader-love-driven-dev-en-template.html",
