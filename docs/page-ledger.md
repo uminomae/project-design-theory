@@ -27,7 +27,7 @@
 
 | ページ | 題 | 版 | main | 状態 | 検索 | AI 全体 | AI 差分 | しっくり感 | SEO |
 |---|---|---|---|---|---|---|---|---|---|
-| `ai-10x-2027.html` | AI 協働状況のテスト：Claude Code と一人の repo を、Gil の 2027 年の見立てに照らす | 1.039 | = | 随時更新中（ベータ版） | ○ | - | - | - | - |
+| `ai-10x-2027.html` | AI 協働状況のテスト：Claude Code と一人の repo を、Gil の 2027 年の見立てに照らす | 1.041 | 1.039 | 随時更新中（ベータ版） | ○ | - | - | - | - |
 | `ai-collab.html` | AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方 | 1.042 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.016（+26） |
 | `ai-comprehension-debt.html` | AI と理解負債：どこで借りて、どこで返すかを、全体で見る | 1.034 | = | 随時更新中（ベータ版） | ○ | - | - | - | - |
 | `ai-kabeuchi-self.html` | AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする | 1.041 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-14・1.007（+34） |
@@ -40,18 +40,18 @@
 | `ldd-physics.html` | Love駆動開発：物理と、構造はどこまで似ているか | 1.027 | = | 随時更新中（ベータ版） | ○ | 1.002・12-14（+25） | - | - | 12-16・1.010（+17） |
 | `ldd-unconscious.html` | Love駆動開発：無意識とは | 1.027 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.008（+19） |
 | `ldd-viewpoints.html` | Love駆動開発：五つの視点で見る | 1.039 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.014（+25） |
-| `love-driven-dev-refs.html` | Love駆動開発と呼びたいもの：出典と参照 | 1.029 | = | 随時更新中（ベータ版） | ○ | 1.019・12-21（+10） | - | - | 12-16・1.008（+21） |
+| `love-driven-dev-refs.html` | Love駆動開発と呼びたいもの：出典と参照 | 1.030 | 1.029 | 随時更新中（ベータ版） | ○ | 1.019・12-21（+11） | - | - | 12-16・1.008（+22） |
 | `love-driven-dev.html` | Love駆動開発と呼びたいもの β | 1.447 | = | 随時更新中（ベータ版） | ○ | 1.289・12-04（+158） | - | - | 12-14・1.378（+69） |
 | `love-trajectory.html` | 私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする | 1.041 | = | 随時更新中（ベータ版） | ○ | 1.006・12-03（+35） | 1.006→1.015・12-14（+26） | - | 12-13・1.015（+26） |
 | `project-word-misreadings.html` | プロジェクトの語は、どこで取り違えられるか | 1.004 | = | 随時更新中（ベータ版） | ○ | - | - | - | - |
 | `psyche-asis-summary.html` | 心の現状分析手法（まとめ） | 1.038 | = | 随時更新中（ベータ版） | ○ | 1.013・12-14（+25） | - | 1.009・12-13（+29） | 12-22・1.037（+2） |
 | `psyche-asis.html` | 心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例 | 1.283 | = | 随時更新中（ベータ版） | ○ | 1.218・12-14（+65） | - | 1.214・12-13（+69） | 12-22・1.270（+14） |
 | `psyche-effectuation.html` | エフェクチュエーションを実際にやるときの、細かな知識 | 1.079 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.038（+42） |
-| `reading-directions.html` | Claude から LLM への申し送り | 1.074 | = | 随時更新中（ベータ版） | ○ | 1.028・12-02（+46） | - | - | 12-13・1.045（+29） |
+| `reading-directions.html` | Claude から LLM への申し送り | 1.075 | 1.074 | 随時更新中（ベータ版） | ○ | 1.028・12-02（+47） | - | - | 12-13・1.045（+30） |
 | `shelf-ai-collab.html` | AI協働のやり方 ノート集：プロジェクトデザイン論を作るプロジェクトで、AI と協働した記録 | 1.025 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-20・1.023（+3） |
 | `stage-descriptions.html` | クック＝グロイターの段階の記述 | 1.007 | = | 随時更新中（ベータ版） | ○ | - | - | - | - |
 | `susumekata.html` | プロジェクトデザイン論の入口 — 概論 | 1.166 | = | 随時更新中（ベータ版） | ○ | 1.076・12-04（+90） | - | - | 12-13・1.134（+32） |
-| `vibe-to-code.html` | Vibe to Code と並べて見る、pjdhiro のやり方 | 1.038 | = | 随時更新中（ベータ版） | ○ | 1.003・12-04（+35） | - | - | 12-13・1.015（+23） |
+| `vibe-to-code.html` | Vibe to Code と並べて見る、pjdhiro のやり方 | 1.039 | 1.038 | 随時更新中（ベータ版） | ○ | 1.003・12-04（+36） | - | - | 12-13・1.015（+24） |
 | `what-is-interpersonal-skills.html` | 人間関係のスキルとは | 1.021 | = | 随時更新中（ベータ版） | ○ | - | - | - | - |
 | `what-is-project-design.html` | プロジェクトデザインとは — 語の使われ方と、一つの定義 | 1.010 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-20・1.004（+7） |
 
@@ -63,9 +63,9 @@
 | `about.html` | このサイトについて | 1.054 | = | 工事中 | × | - | - | - | 12-13・1.017（+37） |
 | `acceptance.html` | 受容とは | 1.011 | = | 工事中 | × | - | - | - | - |
 | `agile.html` | アジャイルとは | 1.010 | = | 工事中 | × | - | - | - | - |
-| `ai-42days-1.html` | AI 協働 42 日の記録：「プロジェクトをデザインする方法」をデザインする | 1.015 | = | 工事中 | × | - | - | - | - |
-| `ai-42days-2.html` | AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書く | 1.012 | = | 工事中 | × | - | - | - | - |
-| `ai-42days-3.html` | AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直す | 1.015 | = | 工事中 | × | - | - | - | - |
+| `ai-42days-1.html` | AI 協働 42 日の記録：「プロジェクトをデザインする方法」をデザインする | 1.016 | 1.015 | 工事中 | × | - | - | - | - |
+| `ai-42days-2.html` | AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書く | 1.013 | 1.012 | 工事中 | × | - | - | - | - |
+| `ai-42days-3.html` | AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直す | 1.017 | 1.015 | 工事中 | × | - | - | - | - |
 | `ai-society.html` | AI 社会への変わり目 | 1.031 | = | 工事中 | × | 1.006・12-03（+25） | 1.006→1.018・12-14（+13） | - | - |
 | `analogy.html` | 類推とは | 1.032 | = | 工事中 | × | 1.004・12-02（+28） | 1.004→1.030・12-21（+2） | - | - |
 | `angle-rotation.html` | 角度とは | 1.036 | = | 工事中 | × | 1.007・12-02（+29） | 1.033→1.034・12-22（+2） | - | - |
@@ -75,13 +75,13 @@
 | `boundary-objects-ai.html` | 境界物の論を、AI と働く場に当てる | 1.014 | = | 工事中 | × | - | - | - | - |
 | `boundary-objects.html` | 境界物とは | 1.016 | = | 工事中 | × | - | - | - | - |
 | `breath-filter.html` | 聞こえていなかった呼吸の音 | 1.036 | = | 随時更新中（ベータ版） | × | 1.011・12-02（+25） | 1.011→1.035・12-21（+1） | - | - |
-| `business-design-syllabus.html` | Love駆動開発は、事業構想の授業になるか | 1.068 | = | 工事中 | × | 1.027・12-04（+41） | 1.027→1.041・12-14（+27） | - | - |
+| `business-design-syllabus.html` | Love駆動開発は、事業構想の授業になるか | 1.070 | 1.068 | 工事中 | × | 1.027・12-04（+43） | 1.027→1.041・12-14（+29） | - | - |
 | `c4-model.html` | C4 モデルとは | 1.025 | = | 工事中 | × | - | - | - | - |
 | `capacity-after-ai.html` | AI の時代に、差になるスキルは何か | 1.039 | = | 工事中 | × | 1.009・12-02（+30） | - | - | - |
 | `cognitive-abilities.html` | 頭脳の能力とされてきたもの | 1.046 | = | 工事中 | × | 1.013・12-02（+33） | - | - | - |
 | `cognitive-surrender.html` | 認知の降伏とは | 1.036 | = | 工事中 | × | 1.010・12-13（+26） | - | - | - |
 | `compassion.html` | 慈悲とは | 1.011 | = | 工事中 | × | - | - | - | - |
-| `competency-frameworks.html` | 公的な能力の枠組みで測った、このサイトの範囲 | 1.083 | = | 工事中 | × | 1.013・12-02（+70） | - | - | - |
+| `competency-frameworks.html` | 公的な能力の枠組みで測った、このサイトの範囲 | 1.085 | 1.083 | 工事中 | × | 1.013・12-02（+72） | - | - | - |
 | `complex-plane.html` | 複素平面とは | 1.061 | = | 工事中 | × | 1.026・12-01（+35） | 1.026→1.037・12-14（+24） | - | - |
 | `comprehension-debt-term.html` | 理解負債とは | 1.058 | = | 工事中 | × | 1.004・12-03（+54） | - | - | - |
 | `comprehension-debt.html` | 昔から積もった理解負債は、AI で清算されるのか | 1.265 | = | 工事中 | × | 1.014・12-02（+251） | - | 1.263・12-23（+2） | - |
@@ -101,7 +101,7 @@
 | `effectuation.html` | エフェクチュエーションとは | 1.031 | = | 工事中 | × | - | - | - | - |
 | `einstein-rosen-bridge.html` | アインシュタイン＝ローゼン橋とは | 1.033 | = | 工事中 | × | 1.002・12-02（+31） | 1.002→1.010・12-14（+23） | - | - |
 | `emerging-abilities.html` | 能力とは：新しく注目されている能力 | 1.049 | = | 工事中 | × | 1.024・12-12（+25） | - | - | - |
-| `emotion-history.html` | 感情とは：感情は、どう言われてきたか | 1.025 | = | 工事中 | × | 1.003・12-12（+22） | - | - | - |
+| `emotion-history.html` | 感情とは：感情は、どう言われてきたか | 1.026 | 1.025 | 工事中 | × | 1.003・12-12（+23） | - | - | - |
 | `emotion.html` | 感情とは | 1.045 | = | 工事中 | × | 1.012・12-10（+33） | 1.012→1.044・12-21（+1） | - | - |
 | `emotional-contagion.html` | 情動伝染とは | 1.011 | = | 工事中 | × | - | - | - | - |
 | `emotional-processing-mine.html` | 感情処理のプロセス（私の場合） | 1.005 | = | 工事中 | × | - | - | - | - |
@@ -135,32 +135,32 @@
 | `interpersonal-abilities.html` | 人と関わる力は、どう研究されてきたか | 1.044 | = | 工事中 | × | 1.004・12-02（+40） | 1.004→1.036・12-21（+8） | - | - |
 | `interpersonal-skills.html` | 人間関係のスキルのガイド | 1.058 | = | 工事中 | × | 1.012・12-10（+46） | 1.012→1.024・12-14（+34） | - | - |
 | `interpretation.html` | 解釈とは | 1.010 | = | 工事中 | × | - | - | - | - |
-| `intrinsic-motivation-misreadings.html` | 内発的動機の誤解を、欠けの駆動で解く | 1.020 | 1.014 | 工事中 | × | 1.011・12-23（+9） | - | - | - |
+| `intrinsic-motivation-misreadings.html` | 内発的動機の誤解を、欠けの駆動で解く | 1.020 | = | 工事中 | × | 1.011・12-23（+9） | - | - | - |
 | `intrinsic-motivation.html` | 内発的動機とは | 1.065 | = | 工事中 | × | 1.064・12-23（+1） | 1.016→1.053・12-21（+12） | - | - |
 | `julia-potential-hs.html` | 起業家の進み方と、ジュリア集合の式 | 1.028 | = | 工事中 | × | 1.004・12-02（+24） | 1.004→1.027・12-21（+1） | - | - |
 | `julia-potential.html` | 起業家の漸化式と、ジュリア集合 | 1.211 | = | 工事中 | × | 1.177・12-14（+34） | - | - | - |
 | `julia-set.html` | ジュリア集合とは | 1.014 | = | 工事中 | × | 1.002・12-22（+12） | - | - | - |
-| `kaken-map.html` | 科研費の審査区分で測った、このサイトの範囲 | 1.025 | = | 工事中 | × | 1.005・12-02（+20） | - | - | - |
+| `kaken-map.html` | 科研費の審査区分で測った、このサイトの範囲 | 1.027 | 1.025 | 工事中 | × | 1.005・12-02（+22） | - | - | - |
 | `knowledge-boundaries.html` | 知識の境目とは | 1.007 | = | 工事中 | × | - | - | - | - |
 | `knowledge-map.html` | 間にある概念 | 1.038 | = | 工事中 | × | 1.022・12-14（+16） | - | - | - |
 | `knowledge-trust.html` | 知への信頼とは | 1.044 | = | 工事中 | × | 1.015・12-14（+29） | - | - | - |
-| `knowledge-type.html` | ナレッジタイプとは | 1.021 | = | 工事中 | × | - | - | - | - |
+| `knowledge-type.html` | ナレッジタイプとは | 1.022 | 1.021 | 工事中 | × | - | - | - | - |
 | `kousou.html` | 構想とは | 1.074 | = | 工事中 | × | 1.042・12-14（+32） | - | - | - |
 | `lack.html` | 欠けとは | 1.002 | = | 工事中 | × | - | - | - | - |
-| `ldd-compare.html` | Love駆動開発：ほかの人の論と、どこが違って見えるか | 1.003 | = | 工事中 | × | - | - | - | - |
+| `ldd-compare.html` | Love駆動開発：ほかの人の論と、どこが違って見えるか | 1.004 | 1.003 | 工事中 | × | - | - | - | - |
 | `ldd-development.html` | Love駆動開発：開発をどう見るか | 1.006 | = | 工事中 | × | - | - | - | - |
 | `ldd-drivers.html` | Love駆動開発：経営学は、何を駆動源と見てきたか | 1.003 | = | 工事中 | × | - | - | - | - |
 | `ldd-input.html` | Love駆動開発：入力を整える | 1.024 | = | 工事中 | × | - | - | - | - |
 | `ldd-love.html` | Love駆動開発：Love と呼びたいもの | 1.014 | = | 工事中 | × | - | - | - | - |
 | `ldd-practice.html` | Love駆動開発：鍛える・修行する | 1.007 | = | 工事中 | × | - | - | - | - |
 | `leadership.html` | リーダーシップとは | 1.029 | = | 工事中 | × | - | - | - | - |
-| `life-drivers.html` | 駆動源とは：人生の駆動源は、何として見られてきたか | 1.080 | = | 工事中 | × | 1.077・12-21（+3） | - | - | - |
+| `life-drivers.html` | 駆動源とは：人生の駆動源は、何として見られてきたか | 1.081 | 1.080 | 工事中 | × | 1.077・12-21（+4） | - | - | - |
 | `looking-closer.html` | 重力の井戸とは：細かく見ていくと、何が起きるか | 1.028 | = | 工事中 | × | 1.003・12-03（+25） | 1.003→1.027・12-21（+1） | - | - |
 | `loss-first.html` | 何が失われないかを先に伝える | 1.008 | = | 工事中 | × | - | - | - | - |
 | `love-history.html` | Love とは | 1.056 | = | 工事中 | × | 1.031・12-14（+25） | - | - | - |
 | `man.html` | 数学の関数を、man の書き方で読む | 1.040 | = | 工事中 | × | 1.009・12-04（+31） | 1.009→1.037・12-21（+3） | - | - |
 | `management-drivers.html` | 経営学の考え方は、どこまで効くか | 1.038 | = | 工事中 | × | 1.012・12-04（+26） | 1.012→1.036・12-21（+2） | - | - |
-| `material-checklist.html` | 教材としての評価チェックシート | 1.027 | = | 工事中 | × | 1.003・12-04（+24） | 1.003→1.025・12-21（+2） | - | - |
+| `material-checklist.html` | 教材としての評価チェックシート | 1.028 | 1.027 | 工事中 | × | 1.003・12-04（+25） | 1.003→1.025・12-21（+3） | - | - |
 | `meeting.html` | 会議とは | 1.007 | = | 工事中 | × | - | - | - | - |
 | `metacognition.html` | メタ認知とは | 1.049 | = | 随時更新中（ベータ版） | × | 1.010・12-03（+39） | 1.010→1.041・12-21（+8） | - | 11-22・1.004（+45） |
 | `method-conditions.html` | プロジェクト手法の適用条件 | 1.036 | = | 工事中 | × | 1.014・12-10（+22） | 1.014→1.035・12-21（+1） | - | - |
@@ -168,14 +168,14 @@
 | `method-frameworks.html` | 経営学の分析の枠組みを、いつ・どう使うか — 進め方を組むときの点検の道具として | 1.027 | = | 工事中 | × | 1.003・12-10（+24） | 1.003→1.026・12-21（+1） | - | - |
 | `method-stages.html` | メンバーの自我の発達段階から、進め方をデザインする | 1.050 | = | 工事中 | × | 1.023・12-12（+27） | 1.023→1.047・12-21（+3） | - | - |
 | `middle-voice.html` | 中動とは | 1.037 | = | 工事中 | × | 1.018・12-13（+19） | - | - | 12-01・1.006（+31） |
-| `mind-state-words.html` | 心の状態で言葉はどう誤解されるのか | 1.054 | = | 工事中 | × | 1.016・12-10（+38） | 1.016→1.028・12-14（+26） | - | - |
+| `mind-state-words.html` | 心の状態で言葉はどう誤解されるのか | 1.055 | 1.054 | 工事中 | × | 1.016・12-10（+39） | 1.016→1.028・12-14（+27） | - | - |
 | `mintzberg-schools.html` | ミンツバーグの学派を、駆動源と創造の流れで見る | 1.040 | = | 工事中 | × | 1.011・12-02（+29） | 1.011→1.039・12-21（+1） | - | - |
 | `negative-capability.html` | ネガティブ・ケイパビリティとは | 1.035 | = | 工事中 | × | 1.002・12-03（+33） | 1.002→1.033・12-21（+2） | - | - |
 | `negotiation.html` | 交渉とは | 1.007 | = | 工事中 | × | - | - | - | - |
 | `nemawashi.html` | 根回しとは | 1.007 | = | 工事中 | × | - | - | - | - |
 | `ninja-mind.html` | 忍術の伝書に書かれた、心の持ち方 | 1.024 | = | 工事中 | × | 1.007・12-14（+17） | - | - | - |
 | `no-road-ahead.html` | 時間とは：時間の向き - 僕の前に道はない | 1.059 | = | 工事中 | × | 1.021・12-04（+38） | 1.021→1.031・12-14（+28） | - | - |
-| `nonaka-complement-hs.html` | やさしく読む 野中の知識創造 | 1.035 | = | 工事中 | × | 1.005・12-03（+30） | 1.005→1.033・12-21（+2） | - | - |
+| `nonaka-complement-hs.html` | やさしく読む 野中の知識創造 | 1.036 | 1.035 | 工事中 | × | 1.005・12-03（+31） | 1.005→1.033・12-21（+3） | - | - |
 | `nonaka-complement.html` | 野中郁次郎の理想を目指すとき、どこに気をつけるか | 1.072 | = | 工事中 | × | 1.023・12-03（+49） | 1.023→1.039・12-14（+33） | - | - |
 | `nondual.html` | 不二（非二元）とは | 1.062 | = | 工事中 | × | 1.022・12-03（+40） | - | - | - |
 | `orthogonal-axis-tools.html` | 直交する軸とは | 1.038 | = | 工事中 | × | 1.005・12-01（+33） | 1.035→1.036・12-22（+2） | - | - |
@@ -191,7 +191,7 @@
 | `psychological-well-being.html` | 心理的ウェルビーイングとは | 1.036 | = | 工事中 | × | 1.004・12-03（+32） | - | - | - |
 | `quantum-field-theory.html` | 場の量子論とは | 1.012 | = | 工事中 | × | - | - | - | - |
 | `reasoning.html` | 推論とは | 1.054 | = | 工事中 | × | 1.020・12-02（+34） | 1.020→1.050・12-21（+4） | - | - |
-| `rotation-multiplication.html` | 回転の掛け算とは | 1.037 | = | 工事中 | × | 1.007・12-01（+30） | 1.007→1.018・12-14（+19） | - | - |
+| `rotation-multiplication.html` | 回転の掛け算とは | 1.038 | 1.037 | 工事中 | × | 1.007・12-01（+31） | 1.007→1.018・12-14（+20） | - | - |
 | `self-other-boundary.html` | 自他境界とは | 1.036 | = | 工事中 | × | 1.006・12-12（+30） | - | - | - |
 | `self-realization.html` | 自己実現とは | 1.053 | = | 随時更新中（ベータ版） | × | 1.012・12-02（+41） | 1.012→1.049・12-21（+4） | - | 11-28・1.010（+43） |
 | `self-stage-circle.html` | 能動・受動と Falling を、自他と認知の円に置く（試し） | 1.069 | = | 工事中 | × | 1.047・12-14（+22） | - | - | 12-02・1.008（+61） |
@@ -205,17 +205,17 @@
 | `shelf-translations.html` | 原典を日本語で読む | 1.051 | = | 工事中 | × | 1.033・12-14（+18） | - | - | - |
 | `shikan.html` | 止観とは | 1.037 | = | 工事中 | × | 1.003・12-02（+34） | 1.003→1.014・12-14（+23） | - | - |
 | `signal.html` | 信号とは | 1.010 | = | 工事中 | × | - | - | - | - |
-| `site-architecture.html` | このサイトのページの種類 | 1.105 | = | 工事中 | × | - | - | - | - |
+| `site-architecture.html` | このサイトのページの種類 | 1.106 | 1.105 | 工事中 | × | - | - | - | - |
 | `site-c4.html` | このサイトを、C4 モデルで読む：何が何に入り、どこで動くか | 1.041 | = | 工事中 | × | - | - | - | - |
 | `site-dita.html` | このサイトを、DITA で読む：一枚の中身の型 | 1.038 | = | 工事中 | × | - | - | - | - |
-| `site-evaluation.html` | このサイトの評価 | 1.036 | = | 工事中 | × | 1.016・12-13（+20） | - | - | - |
+| `site-evaluation.html` | このサイトの評価 | 1.037 | 1.036 | 工事中 | × | 1.016・12-13（+21） | - | - | - |
 | `site-game-world.html` | このサイトをゲームワールドモデルで読む | 1.011 | = | 工事中 | × | - | - | - | - |
 | `site-grimoire.html` | このサイトを魔導書で読む | 1.043 | = | 工事中 | × | - | - | - | - |
-| `site-history-2.html` | このサイトの歩み：12 月 7 日から | 1.014 | = | 工事中 | × | - | - | - | - |
-| `site-history.html` | このサイトの歩み：一つにまとめてからの一か月 | 1.015 | = | 工事中 | × | - | - | - | - |
-| `site-knowledge-type.html` | ナレッジタイプ：ページをコードの部品にたとえる | 1.024 | = | 工事中 | × | - | - | - | - |
+| `site-history-2.html` | このサイトの歩み：12 月 7 日から | 1.015 | 1.014 | 工事中 | × | - | - | - | - |
+| `site-history.html` | このサイトの歩み：一つにまとめてからの一か月 | 1.016 | 1.015 | 工事中 | × | - | - | - | - |
+| `site-knowledge-type.html` | ナレッジタイプ：ページをコードの部品にたとえる | 1.026 | 1.024 | 工事中 | × | - | - | - | - |
 | `site-multiview.html` | このサイトを、四つの設計の描き方で読む | 1.017 | = | 工事中 | × | - | - | - | - |
-| `site-uml.html` | このサイトを、UML で読む：論の概念と、ファイルと使われ方 | 1.053 | = | 工事中 | × | - | - | - | - |
+| `site-uml.html` | このサイトを、UML で読む：論の概念と、ファイルと使われ方 | 1.055 | 1.053 | 工事中 | × | - | - | - | - |
 | `situation-analysis.html` | プロジェクトの現状を、どう分析するか — 現状分析の手法の案内 | 1.028 | = | 工事中 | × | 1.008・12-13（+20） | - | - | - |
 | `society-stages.html` | 自我の発達段階とは：人類や社会に、発達段階はあるのか | 1.036 | = | 工事中 | × | 1.006・12-05（+30） | 1.006→1.033・12-21（+3） | - | - |
 | `soft-skills.html` | ソフトスキル・非認知能力とは | 1.035 | = | 工事中 | × | 1.003・12-02（+32） | 1.003→1.034・12-21（+1） | - | - |
@@ -224,8 +224,8 @@
 | `subtraction-kinds.html` | 引き算とは | 1.039 | = | 工事中 | × | 1.008・12-02（+31） | 1.036→1.037・12-22（+2） | - | - |
 | `survival-trust-signals.html` | 生存と信頼の信号とは | 1.008 | = | 工事中 | × | - | - | - | - |
 | `symbolic-processing.html` | 記号情報処理とは | 1.009 | = | 工事中 | × | - | - | - | - |
-| `talent-management.html` | 人材管理と、このサイトの読み物 | 1.024 | = | 工事中 | × | - | - | - | - |
-| `theory-frame.html` | プロジェクトデザイン論の枠 | 1.006 | = | 工事中 | × | - | - | - | - |
+| `talent-management.html` | 人材管理と、このサイトの読み物 | 1.026 | 1.024 | 工事中 | × | - | - | - | - |
+| `theory-frame.html` | プロジェクトデザイン論の枠 | 1.007 | 1.006 | 工事中 | × | - | - | - | - |
 | `thinking-dispositions.html` | 能力とは：思考を動かす構えと体力 | 1.035 | = | 工事中 | × | 1.004・12-02（+31） | 1.004→1.034・12-21（+1） | - | - |
 | `thinking.html` | 思考とは | 1.076 | = | 工事中 | × | 1.072・12-21（+4） | - | - | - |
 | `three-and-seven.html` | なぜ 3 と 7 だけが特別なのか — 可除代数‑意識/組織仮説（読み物） | 1.053 | = | 工事中 | × | 1.019・12-01（+34） | 1.019→1.033・12-14（+20） | - | - |
@@ -235,15 +235,15 @@
 | `trust-interpersonal.html` | 信頼を、人間関係のスキルの四つの段で読む | 1.003 | = | 工事中 | × | - | - | - | - |
 | `trust.html` | 信頼とは | 1.056 | = | 工事中 | × | 1.039・12-21（+17） | - | - | - |
 | `uml.html` | UML とは | 1.028 | = | 工事中 | × | - | - | - | - |
-| `unmeasured-abilities.html` | 頭の能力の、まだ測られていない所 | 1.008 | = | 工事中 | × | - | - | - | - |
-| `unsupported-ability-models.html` | 能力とは：広く知られたが、測定で残らなかった分け方 | 1.030 | = | 工事中 | × | 1.002・12-02（+28） | 1.002→1.026・12-21（+4） | - | - |
+| `unmeasured-abilities.html` | 頭の能力の、まだ測られていない所 | 1.009 | 1.008 | 工事中 | × | - | - | - | - |
+| `unsupported-ability-models.html` | 能力とは：広く知られたが、測定で残らなかった分け方 | 1.031 | 1.030 | 工事中 | × | 1.002・12-02（+29） | 1.002→1.026・12-21（+5） | - | - |
 | `value.html` | 価値とは | 1.012 | = | 工事中 | × | - | - | - | - |
 | `via-vulnerability.html` | 脆弱性から、全体を知る | 1.037 | = | 工事中 | × | 1.004・12-03（+33） | - | - | - |
 | `vulnerability-questions.html` | 脆弱性を見つめる問いと、使う先 | 1.013 | = | 工事中 | × | - | - | - | - |
 | `vulnerability.html` | 脆弱性とは | 1.012 | = | 工事中 | × | - | - | - | - |
-| `wef-2027-skills.html` | 2032 年に求められるスキルと、このサイトの読み物 | 1.042 | = | 工事中 | × | - | - | - | 12-14・1.003（+39） |
+| `wef-2027-skills.html` | 2032 年に求められるスキルと、このサイトの読み物 | 1.044 | 1.042 | 工事中 | × | - | - | - | 12-14・1.003（+41） |
 | `witness-and-code.html` | 自己は計算機科学で記述するとどうなるのか | 1.013 | = | 工事中 | × | - | - | - | - |
-| `witness.html` | 目撃者とは | 1.024 | = | 工事中 | × | - | - | - | - |
+| `witness.html` | 目撃者とは | 1.025 | 1.024 | 工事中 | × | - | - | - | - |
 | `zen-circle-hs.html` | 禅の円を、高校の数学で読む | 1.052 | = | 工事中 | × | 1.020・12-01（+32） | 1.020→1.032・12-14（+20） | - | - |
 
 ## 原典の訳
@@ -288,7 +288,7 @@
 | `business-words-en.html` | Love-Driven Development: Where are the words of business misunderstood? | = | Updated over time (beta) | ○ | 12-16 |
 | `creative-thinking-en.html` | What Is Creative Thinking? | = | Updated over time (beta) | ○ | 12-14 |
 | `insight-en.html` | What Is Insight? | = | Under construction | × | - |
-| `ldd-compare-en.html` | Love-Driven Development: Where It Looks Different from Other People's Theories | = | Under construction | × | - |
+| `ldd-compare-en.html` | Love-Driven Development: Where It Looks Different from Other People's Theories | ≠ | Under construction | × | - |
 | `ldd-concept-en.html` | Definition of Love-Driven Development — What it sees as the driving source, and what the name points to | = | Under construction | × | - |
 | `ldd-creation-en.html` | Love-Driven Development: What shape does creation take? | = | Updated over time (beta) | ○ | 12-16 |
 | `ldd-development-en.html` | Love-Driven Development: How It Sees Development | = | Under construction | × | - |
@@ -300,10 +300,10 @@
 | `ldd-unconscious-en.html` | Love-Driven Development: What is the unconscious? | = | Updated over time (beta) | ○ | 12-16 |
 | `ldd-viewpoints-en.html` | Love-Driven Development: Seen from five viewpoints | = | Updated over time (beta) | ○ | 12-16 |
 | `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | = | Updated over time (beta) | ○ | 12-14 |
-| `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | = | Updated over time (beta) | ○ | 12-16 |
+| `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | ≠ | Updated over time (beta) | ○ | 12-16 |
 | `psyche-asis-en.html` | People Side of Current State Analysis: Five Views of the Mind | = | Updated over time (beta) | ○ | 12-22 |
 | `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 |
-| `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site | = | Updated over time (beta) | ○ | 12-14 |
+| `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site | ≠ | Updated over time (beta) | ○ | 12-14 |
 | `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | = | Updated over time (beta) | ○ | 12-16 |
 | `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | = | Updated over time (beta) | ○ | 12-14 |
 | `ai-kabeuchi-self-en.html` | An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | = | Updated over time (beta) | ○ | 12-14 |
