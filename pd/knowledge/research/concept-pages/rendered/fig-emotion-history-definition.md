@@ -1,8 +1,8 @@
-<details id="fig-emotion-history-definition-props" data-peek hidden><summary>感情は、どう言われてきたかのクラス図のプロパティ</summary>
+<details id="fig-emotion-history-definition-props" data-peek hidden><summary>感情の言われ方のクラス図のプロパティ</summary>
 
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
-- クラス：「感情は、どう言われてきたか」
+- クラス：「感情の言われ方」
 - 性質（属性）：「範囲」「一語が指すもの」「日本語の呼び名」
 - つながり（関連）：「感情」「意思決定」
 - 制約：「デカルト以外の哲学者や東洋思想の見方まで並べたと読まない」「「基本」の感情を、三人が同じ所に置いていると読まない」「内受容の推論を、じかに確かめられた説と読まない」
@@ -12,13 +12,13 @@
 
 </details>
 
-<p class="fig-title"><b>感情は、どう言われてきたかのクラス図</b> <a class="info-i" href="#fig-emotion-history-definition-props" aria-label="感情は、どう言われてきたかのクラス図のプロパティ"></a></p>
+<p class="fig-title"><b>感情の言われ方のクラス図</b> <a class="info-i" href="#fig-emotion-history-definition-props" aria-label="感情の言われ方のクラス図のプロパティ"></a></p>
 
-<figure class="glow-card reader-figure concept-figure" id="fig-emotion-history-definition" data-zoom data-zoom-title="感情は、どう言われてきたかのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 956" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="クラス「感情は、どう言われてきたか」。性質は、範囲（心理学と神経科学を中心に、デカルトとダーウィンも含めた 15 の見方）・一語が指すもの（体と脳の状態・感じられる気持ち・言葉の概念）・日本語の呼び名（A 感情・E 感情・F 感情）。下位の組「言い方」にデカルトから武藤と白井までの十五を並べ、感情・意思決定と線で結び、制約は「デカルト以外の哲学者や東洋思想の見方まで並べたと読まない」「「基本」の感情を、三人が同じ所に置いていると読まない」「内受容の推論を、じかに確かめられた説と読まない」。">
+<figure class="glow-card reader-figure concept-figure" id="fig-emotion-history-definition" data-zoom data-zoom-title="感情の言われ方のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 956" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="クラス「感情の言われ方」。性質は、範囲（心理学と神経科学を中心に、デカルトとダーウィンも含めた 15 の見方）・一語が指すもの（体と脳の状態・感じられる気持ち・言葉の概念）・日本語の呼び名（A 感情・E 感情・F 感情）。下位の組「言い方」にデカルトから武藤と白井までの十五を並べ、感情・意思決定と線で結び、制約は「デカルト以外の哲学者や東洋思想の見方まで並べたと読まない」「「基本」の感情を、三人が同じ所に置いていると読まない」「内受容の推論を、じかに確かめられた説と読まない」。">
 <rect width="1440" height="956" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="246" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">感情は、どう言われてきたか</text>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">感情の言われ方</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
 <text x="615.0" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
@@ -133,5 +133,5 @@
 <text x="36" y="914" font-size="17" text-anchor="start" fill="#0f172a">{内受容の推論を、じかに確かめられた説と読まない}</text>
 <polyline points="1140.0,336 1432,336 1432,876.0 1420,876.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
-<figcaption>感情は、どう言われてきたかを一つのクラスとして見る（ページの印から描いた図）</figcaption>
+<figcaption>感情の言われ方を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

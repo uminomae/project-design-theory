@@ -144,14 +144,65 @@ def _method_names():
 JSON_CASES = {"<!--METHOD-INDEX-->": _method_names, 'id="mc-index"': _method_names}
 
 
+# 数や地図を正本から組むページの印 → 確かめる場合の名（2026-12-24）。制約は印の一文に書く
+def _kaken_names():
+    import json
+    from pathlib import Path
+    p = Path(__file__).resolve().parents[2] / "docs/release-stages/kaken-map.json"
+    return [f"大区分 {d['id']}（中区分 {len(d['chu'])}）" for d in json.loads(p.read_text(encoding="utf-8"))["dai"]]
+
+
+def _kind_names():
+    import kind_count_markup
+    return [n for n, v in kind_count_markup.ROLES if v != "outside"]
+
+
+SAID_CASES = {"<!--RELEASE-MAP-->": _kaken_names, "<!--KIND-ROLES-->": _kind_names,
+              "<th>ナレッジタイプ</th><th>印の値</th>": _kind_names}  # 二つ目は、表に置き換わったあとの形
+
+
+def plain(cell):
+    """表の 1 列目から、名だけを読む：改行（<br>）の後ろ・リンク・強調・頭の ● を除く（2026-12-24）"""
+    c = re.split(r"<br\s*/?>", unlink(cell))[0]
+    return re.sub(r"^●\s*", "", html.unescape(re.sub(r"<[^>]+>|\*\*", "", c)).strip())
+
+
+def next_table(rest):
+    """印のすぐ後（包みの div・コメント・図の印だけを挟む）の表を、md でも HTML でも (見出し, 行) で返す。無ければ None（2026-12-24）"""
+    gap = r"(?:\s|<!--.*?-->|<div[^>]*>|<figure.*?</figure>)*"
+    m = re.match(gap + r"<table[^>]*>(.*?)</table>", rest, re.S)
+    if m:
+        return html_table(m.group(1))
+    m = re.match(gap + r"(?=\|)", rest, re.S)
+    return tables(rest[m.end():])[0] if m else None
+
+
+def table_groups(body):
+    """見出しの列が同じ表を持つ章（## か ###）が二つ以上並ぶとき、章ごとの組 [(章の名, [1 列目])] を返す（2026-12-24）"""
+    out, first = [], None
+    for chap in re.split(r"^#{2,3} ", body, flags=re.M)[1:]:
+        for head, rows in tables(chap):
+            first = first or head
+            if head == first:
+                out.append((plain(chap.split("\n", 1)[0]), [plain(r[0]) for r in rows if r and r[0]]))
+    return (first, out) if len(out) > 1 else None
+
+
 def tests(md):
     raw = one(md, "tests")
-    rest = after(md, "tests")
+    rest = re.split(r"<!--UML:until .+?-->", after(md, "tests"), maxsplit=1)[0]  # 確かめる場合を読む終わり（2026-12-24）
     name, _, said = (x.strip() for x in raw.partition("|"))
     if said:
         # 章の形（2026-12-18）：制約は印に書いた一文（頭の文にあり、形からは読めない）。確かめる場合は印のあとの ### の見出し、
         # 使うときの条件は ### ごとの表の 1 列目に、どれにも出る行。道具のために、ページへ章や一覧の表を足さない
+        src = next((f for k, f in SAID_CASES.items() if k in md), None)
+        if src:  # 正本の形（2026-12-24）：数や地図を正本から組むページ
+            return {"name": name, "constraint": said, "conditions": [], "cases": src(), "from_json": False, "from_source": True}
         body = rest.split("\n## このページ", 1)[0]
+        near = next_table(rest)  # 1 列目が番号だけの表は、2 列目を名に足して読む
+        if near:  # 印のすぐ後の表（2026-12-24）：あとの章に ### があっても、この表を読む
+            return {"name": name, "constraint": said, "conditions": [plain(h) for h in near[0][2 if near[1] and plain(near[1][0][0]).isdigit() else 1:]],
+                    "cases": [f"{plain(r[0])}　{plain(r[1])}" if plain(r[0]).isdigit() else plain(r[0]) for r in near[1] if r and r[0]], "from_json": False, "from_table": True}
         cases = [h.strip() for h in re.findall(r"^### (.+)$", body, re.M)]
         ch = re.split(r"^## ", rest, maxsplit=1, flags=re.M)[0]
         if not cases and tables(ch):
@@ -178,6 +229,10 @@ def tests(md):
                     "from_json": False, "from_groups": True}
         firsts = [[r[0] for r in b if r] for _, b in tables(body)]
         conds = [c for c in firsts[0] if all(c in f for f in firsts)] if firsts else []
+        tg = None if conds and cases else table_groups(body)
+        if tg:  # 章ごとの表の形（2026-12-24）：同じ見出しの列の表が章ごとにある。1 列目＝確かめる場合、章の名＝組
+            return {"name": name, "constraint": said, "conditions": [plain(h) for h in tg[0][1:]],
+                    "cases": [c for _, g in tg[1] for c in g], "groups": tg[1], "from_json": False, "from_table": True}
         if not cases or not conds:
             raise ValueError("tests の印（章の形）のあとに、### の章か、どの章の表にも出る行が無い")
         return {"name": name, "constraint": said, "conditions": conds, "cases": cases, "from_json": False, "from_heads": True}
@@ -219,6 +274,14 @@ def instances(md):
     # （題から明らかなことを図に描くと、人が読むものにならない。pjdhiro・2026-12-19）。たとえば「影響を受けた本 | 上から読む順 | 本 | pjdhiro が影響を受けてきた」
     parts = [x.strip() for x in raw.split("|")] + ["", "", ""]
     name, order, kind, via = parts[:4]
+    # 時ごとの章の終わり（2026-12-24）：時の順でない章があとに続くとき、<!--UML:until 次の章--> までを読む
+    rest = re.split(r"<!--UML:until .+?-->", rest, maxsplit=1)[0]
+    # 日付の箇条の形（2026-12-24）：印のすぐ後に「- **いつ**：したこと」が並ぶ。一つの箇条が一つの姿
+    m = re.match(r"(?:\s|<!--.*?-->)*((?:- \*\*.+?\*\*：.+(?:\n|$))+)", rest)
+    if m:
+        items = re.findall(r"^- \*\*(.+?)\*\*：(.+)$", m.group(1), re.M)
+        return {"name": name, "instances": [(f"{a}：{plain(b).split('。')[0]}", []) for a, b in items], "order": order,
+                "kind": kind, "via": via, "from_items": True}
     out = []
     for sec in re.split(r"^## ", rest, flags=re.M)[1:]:
         head = sec.split("\n", 1)[0].strip()
@@ -230,7 +293,7 @@ def instances(md):
                 raise ValueError(f"slot の印に「=」が無い：{s}")
             k, v = (x.strip() for x in s.split("=", 1))
             slots.append((k, v))
-        out.append((head, slots))
+        out.append((re.sub(r"^[0-9]+　", "", head), slots))  # 章の番号は、図の番号（時の順）と二重になるので除く
     if not out:
         raise ValueError("instances の印のあとに章が無い")
     # 分野ごとの形（2026-12-18・influences）：章の下に ### が並ぶとき、### が実例、章はその組
@@ -357,7 +420,8 @@ def draw_tests(t):
     y, rows = 154, []
     note = "手法の一覧（正本の JSON）から" if t.get("from_json") else ("ページの ### の章から" if t.get("from_heads") else "ページの箇条の後の表から" if t.get("from_items")
                                                                  else "ページの番号の箇条から（長いものは切った）" if t.get("from_list")
-                                                                 else "ページの章ごとの ### から" if t.get("from_groups") else "ページの表から")
+                                                                 else "ページの章ごとの ### から" if t.get("from_groups")
+                                                                 else "数や地図の正本から" if t.get("from_source") else "ページの表から")
     rows.append(_t(x1 + 18, y, f"確かめる場合 {len(t['cases'])}", 16, "start", weight="bold"))
     rows.append(_t(x1 + w1 - 24, y, note, 13, "end", fill=MUTE))
     if t.get("groups"):  # 差分テスト：章ごとの組。組の名の下に ### を並べる
@@ -407,11 +471,11 @@ def draw_instances(r):
     n = len(r["instances"])
     rows = (n + cols - 1) // cols
     wrap = lambda x, w: [x[j:j + w] for j in range(0, len(x), w)]
-    body = [wrap(h, 13)[:3] for h, _ in r["instances"]]
+    body = [wrap(h, 13)[:8 if r.get("from_items") else 3] for h, _ in r["instances"]]
     slots = [[ln for a, v in sl for ln in wrap(f"{a} = {v}", 14)] for _, sl in r["instances"]]
     top = 50 + 20 * max(len(x) for x in body) + 8
     o = r.get("order")
-    new = bool(o) or any(len(f"{a} = {v}") > 14 for _, sl in r["instances"] for a, v in sl)
+    new = bool(o) or bool(r.get("from_items")) or any(len(f"{a} = {v}") > 14 for _, sl in r["instances"] for a, v in sl)
     bh = max(120, top + 20 * max((len(x) for x in slots), default=0) + 4) if new else 120
     head = (f"名前に下線：実例（同じ型「{r['name']}」の姿）。番号は{o}。橙の「=」は枠の値" if o
             else f"名前に下線：実例（同じ型「{r['name']}」の時ごとの姿）。番号は時の順。橙の「=」は枠の値")
@@ -529,7 +593,9 @@ def props(md, ktype=None):
                check_kind or "ページの種類（ナレッジタイプ）：テストコード（tests の印）",
                f"確かめる約束：「{t['name']}」", f"使う前の制約：「{t['constraint']}」",
                f"使うときの条件：{len(t['conditions'])} 件", "確かめる場合：" + _q(t["cases"])]
-        src = ("tests の印の一文（制約）・印のあとの表の 2 列目からの見出し（条件）・表の 1 列目（場合）" if t.get("from_table")
+        src = ("tests の印の一文（制約）・数や地図の正本（場合）" if t.get("from_source")
+               else "tests の印の一文（制約）・章ごとの同じ形の表（1 列目が場合、2 列目からの見出しが条件。章の名で組に分ける）" if t.get("from_table") and t.get("groups")
+               else "tests の印の一文（制約）・印のあとの表の 2 列目からの見出し（条件）・表の 1 列目（場合）" if t.get("from_table")
                else "tests の印の一文（制約）・印のあとの番号付きの箇条（場合）" if t.get("from_list")
                else "tests の印の一文（制約）・印のあとの章ごとの ### の見出し（場合。章の名で組に分ける）" if t.get("from_groups")
                else "tests の印のあとの「気をつけること」の箇条（制約）・ほかの太字の箇条（条件）・そのあとの表の 1 列目（場合）"
@@ -549,7 +615,7 @@ def props(md, ktype=None):
             out.append("枠の値：" + _q(slots))
         if r.get("groups"):
             out.append("組（分野）：" + _q(f"{g}（{len(i)}）" for g, i in r["groups"]))
-        src = "instances の印のあとの章の ### と、章の名（組）" if r.get("groups") else "instances の印のあとの章と、slot の印"
+        src = "instances の印のあとの、日付の箇条" if r.get("from_items") else "instances の印のあとの章の ### と、章の名（組）" if r.get("groups") else "instances の印のあとの章と、slot の印"
     else:
         raise ValueError("UML の印が無い")
     out += [f"読み取り元：{src}", "描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す"]

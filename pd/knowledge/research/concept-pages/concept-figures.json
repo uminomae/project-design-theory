@@ -2230,25 +2230,298 @@
       "zoom_title": "野中の言葉を使うときの問いの図"
     },
     {
-      "id": "nonaka-complement-hs-uml",
-      "page": "nonaka-complement-hs",
-      "anchor": "READER-nonaka-complement-hs.md の UML の印の近く（段 6・ページに開いて置く）",
+      "id": "business-design-syllabus-uml",
+      "page": "business-design-syllabus",
+      "anchor": "READER-business-design-syllabus.md の UML の印の近く（ページに開いて置く）",
       "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
       "prompt": null,
       "inputs": [
-        "READER-nonaka-complement-hs.md の UML の印と表・箇条"
+        "READER-business-design-syllabus.md の UML の印と表・章"
       ],
       "status": "live",
-      "image": "../assets/img/uml-nonaka-complement-hs.svg",
-      "alt": "野中の言葉を使うときの問いの図。使う前の制約は「悪い所を探すことではなく、言葉の足りない所を見つけて補う」。確かめる場合は、番号の箇条の 8 つの問い（長いものは途中で切った）。",
-      "caption": "使う前の制約・確かめる場合（番号の箇条から描いた図。長い問いは切った）",
+      "image": "../assets/img/uml-business-design-syllabus.svg",
+      "alt": "事業構想の授業に、Love駆動開発の読み物を当てる図。使う前の制約は、たたき台として読むこと。確かめる場合は特論の 15 回。回ごとに、読み物の対応・中身・演習を見る。",
+      "caption": "使う前の制約・見るもの・確かめる場合（特論の 15 回の表から描いた図）",
       "reading": null,
-      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と箇条から作る）",
-      "updated": "2026-12-18",
-      "stale_when": "印・箇条を直したとき（組み立てのたびに描き直す）",
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
       "inline": true,
       "from_uml": true,
-      "zoom_title": "野中の言葉を使うときの問いの図"
+      "zoom_title": "事業構想の授業に当てる図"
+    },
+    {
+      "id": "talent-management-uml",
+      "page": "talent-management",
+      "anchor": "READER-talent-management.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-talent-management.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-talent-management.svg",
+      "alt": "人材管理の四つの働きに、このサイトのページを当てる図。使う前の制約は、語が一文で出るだけのものを数えないこと。確かめる場合は、人を見極める・育てる・動機づける・仕事を指揮する。",
+      "caption": "使う前の制約・見るもの・確かめる場合（ページの表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "人材管理の四つの働きに当てる図"
+    },
+    {
+      "id": "wef-2027-skills-uml",
+      "page": "wef-2027-skills",
+      "anchor": "READER-wef-2027-skills.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-wef-2027-skills.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-wef-2027-skills.svg",
+      "alt": "2032 年に求められるスキルに、このサイトのページを当てる図。使う前の制約は、測ったのが範囲だけであること。確かめる場合は、報告が挙げるスキル 16。",
+      "caption": "使う前の制約・見るもの・確かめる場合（ページの表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "2032 年に求められるスキルに当てる図"
+    },
+    {
+      "id": "material-checklist-uml",
+      "page": "material-checklist",
+      "anchor": "READER-material-checklist.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-material-checklist.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-material-checklist.svg",
+      "alt": "社会人基礎力を鍛える教材としてふさわしいかを見る図。使う前の制約は、直した所が独自の基準であること。確かめる場合は、A 目標から J ほかのページとの整合までの十の観点。",
+      "caption": "使う前の制約・見るもの・確かめる場合（ページの表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "教材としての評価の図"
+    },
+    {
+      "id": "kaken-map-uml",
+      "page": "kaken-map",
+      "anchor": "READER-kaken-map.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-kaken-map.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-kaken-map.svg",
+      "alt": "科研費の審査区分に、このサイトの読み物を当てる図。使う前の制約は、測ったのが触れているかどうかだけであること。確かめる場合は、区分表の大区分。",
+      "caption": "使う前の制約と、確かめる場合（区分表の大区分から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "科研費の審査区分に当てる図"
+    },
+    {
+      "id": "competency-frameworks-uml",
+      "page": "competency-frameworks",
+      "anchor": "READER-competency-frameworks.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-competency-frameworks.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-competency-frameworks.svg",
+      "alt": "公的な能力の枠組みに、このサイトのページを当てる図。使う前の制約は、測ったのが範囲だけであること。確かめる場合は、社会人基礎力の 12 と、社会情動的スキルの調査の 17。",
+      "caption": "使う前の制約・見るもの・確かめる場合（主に照らす二つの枠組みの表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "公的な能力の枠組みに当てる図"
+    },
+    {
+      "id": "reading-directions-uml",
+      "page": "reading-directions",
+      "anchor": "READER-reading-directions.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-reading-directions.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-reading-directions.svg",
+      "alt": "Claude が最初に取りやすい読みを、このサイトの文章で確かめる図。使う前の制約は、どちらが正しいかの判定と読まないこと。確かめる場合は、章ごとの項目。",
+      "caption": "使う前の制約・見るもの・確かめる場合（章ごとの表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "Claude が最初に取りやすい読みを確かめる図"
+    },
+    {
+      "id": "site-knowledge-type-uml",
+      "page": "site-knowledge-type",
+      "anchor": "READER-site-knowledge-type.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-site-knowledge-type.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-site-knowledge-type.svg",
+      "alt": "ナレッジタイプを、このサイトの公開ページに当てる図。使う前の制約は、種類の境目の引き方が合っているかまでは確かめていないこと。確かめる場合は、目次・やり方・三つのライブラリ・アダプタ・テストコード・記録・その他。",
+      "caption": "使う前の制約と、確かめる場合（種類の一覧から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "ナレッジタイプを当てはめる図"
+    },
+    {
+      "id": "ai-10x-2027-uml",
+      "page": "ai-10x-2027",
+      "anchor": "READER-ai-10x-2027.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-ai-10x-2027.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-ai-10x-2027.svg",
+      "alt": "Gil の 2027 年の見立てを、このサイトの repo に照らす図。使う前の制約は、当てるためでなく構えを置くために読むこと。確かめる場合は、投稿の 26 の節。",
+      "caption": "使う前の制約・見るもの・確かめる場合（節の表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "Gil の見立てを repo に照らす図"
+    },
+    {
+      "id": "ai-42days-3-uml",
+      "page": "ai-42days-3",
+      "anchor": "READER-ai-42days-3.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-ai-42days-3.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-ai-42days-3.svg",
+      "alt": "論の主張を、42 日の跡に当てて確かめる図。使う前の制約は、落ちにくいテストであること。確かめる場合は、論の五つの主張。",
+      "caption": "使う前の制約・見るもの・確かめる場合（ページの表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "論の主張を 42 日の跡に当てる図"
+    },
+    {
+      "id": "ai-42days-1-uml",
+      "page": "ai-42days-1",
+      "anchor": "READER-ai-42days-1.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-ai-42days-1.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-ai-42days-1.svg",
+      "alt": "作るものと作り方の、時ごとの姿を並べた図。前史から始まり、六つの時期が時の順に続く。",
+      "caption": "前史と六つの時期（章の見出しから描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "42 日の、作るものと作り方の図"
+    },
+    {
+      "id": "site-history-uml",
+      "page": "site-history",
+      "anchor": "READER-site-history.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-site-history.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-site-history.svg",
+      "alt": "このサイトの作業を、2026 年 11 月前半から 12 月の初めまで、時の順に並べた図。",
+      "caption": "時期ごとの作業（日付の箇条から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "このサイトの一か月の作業の図"
+    },
+    {
+      "id": "site-history-2-uml",
+      "page": "site-history-2",
+      "anchor": "READER-site-history-2.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-site-history-2.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-site-history-2.svg",
+      "alt": "このサイトの作業を、2026 年 12 月 10 日ごろから、時の順に並べた図。",
+      "caption": "時期ごとの作業（日付の箇条から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "12 月 7 日からの、このサイトの作業の図"
+    },
+    {
+      "id": "ai-42days-2-uml",
+      "page": "ai-42days-2",
+      "anchor": "READER-ai-42days-2.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-ai-42days-2.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-ai-42days-2.svg",
+      "alt": "理解負債のクラスに、手当てを操作として描いた図。行う人は pjdhiro。向ける先は AI の弱点。",
+      "caption": "pjdhiro が行うことと、向ける先（印と章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_practice_marks.py（正本 md の印と章から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "理解負債への手当てを、操作として描いた図"
     },
     {
       "id": "vibe-to-code-uml",
@@ -2471,15 +2744,15 @@
       ],
       "status": "live",
       "image": "../assets/img/concept-life-drivers-definition.svg",
-      "alt": "クラス「人生の駆動源は、何として見られてきたか」。性質は、北極星の所（多くの視点が、届かない一点を置く）・駆動源の名（善いものの側にだけでなく、散って残らない側にも付く）・愛の名（一人の論者の中でも一つの所に収まらない）・二つの見方（五つの所と、場・揺らぎ・渦）。下位の組「視点」に、愛として・意志として・承認として・死として、から自由として・遊びとしてまでの十八を並べ、起業家の漸化式・Love・愛は、重力に似ていないか・Love駆動開発・自己実現と線で結び、制約は「どれか一つの視点を、正しいと読まない」「五つの所への当てはめを、論者たちがこの五つで書いたと読まない」。",
-      "caption": "人生の駆動源は、何として見られてきたかを一つのクラスとして見る（ページの印から描いた図）",
+      "alt": "クラス「人生の駆動源」。性質は、北極星の所（多くの視点が、届かない一点を置く）・駆動源の名（善いものの側にだけでなく、散って残らない側にも付く）・愛の名（一人の論者の中でも一つの所に収まらない）・二つの見方（五つの所と、場・揺らぎ・渦）。下位の組「視点」に、愛として・意志として・承認として・死として、から自由として・遊びとしてまでの十八を並べ、起業家の漸化式・Love・愛は、重力に似ていないか・Love駆動開発・自己実現と線で結び、制約は「どれか一つの視点を、正しいと読まない」「五つの所への当てはめを、論者たちがこの五つで書いたと読まない」。",
+      "caption": "人生の駆動源を一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
       "updated": "2026-12-19",
       "stale_when": "印を直したとき（組み立てのたびに描き直す）",
       "inline": true,
       "from_uml": true,
-      "zoom_title": "人生の駆動源は、何として見られてきたかのクラス図"
+      "zoom_title": "人生の駆動源のクラス図"
     },
     {
       "id": "analogy-definition",
@@ -2555,15 +2828,15 @@
       ],
       "status": "live",
       "image": "../assets/img/concept-emotion-history-definition.svg",
-      "alt": "クラス「感情は、どう言われてきたか」。性質は、範囲（心理学と神経科学を中心に、デカルトとダーウィンも含めた 15 の見方）・一語が指すもの（体と脳の状態・感じられる気持ち・言葉の概念）・日本語の呼び名（A 感情・E 感情・F 感情）。下位の組「言い方」にデカルトから武藤と白井までの十五を並べ、感情・意思決定と線で結び、制約は「デカルト以外の哲学者や東洋思想の見方まで並べたと読まない」「「基本」の感情を、三人が同じ所に置いていると読まない」「内受容の推論を、じかに確かめられた説と読まない」。",
-      "caption": "感情は、どう言われてきたかを一つのクラスとして見る（ページの印から描いた図）",
+      "alt": "クラス「感情の言われ方」。性質は、範囲（心理学と神経科学を中心に、デカルトとダーウィンも含めた 15 の見方）・一語が指すもの（体と脳の状態・感じられる気持ち・言葉の概念）・日本語の呼び名（A 感情・E 感情・F 感情）。下位の組「言い方」にデカルトから武藤と白井までの十五を並べ、感情・意思決定と線で結び、制約は「デカルト以外の哲学者や東洋思想の見方まで並べたと読まない」「「基本」の感情を、三人が同じ所に置いていると読まない」「内受容の推論を、じかに確かめられた説と読まない」。",
+      "caption": "感情の言われ方を一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
       "updated": "2026-12-19",
       "stale_when": "印を直したとき（組み立てのたびに描き直す）",
       "inline": true,
       "from_uml": true,
-      "zoom_title": "感情は、どう言われてきたかのクラス図"
+      "zoom_title": "感情の言われ方のクラス図"
     },
     {
       "id": "euler-formula-definition",

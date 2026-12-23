@@ -38,10 +38,10 @@
     <meta name="pd-knowledge-authorship" content="pjdhiro-view">
     <meta name="pd-page-status" content="draft">
     <meta name="robots" content="noindex">
-    <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-knowledge-type" content="test">
     <meta name="pd-ai-collab-categories" content="test">
-    <meta name="pd-dita-type" content="pdPractice">
-    <meta name="pd-dita-note" content="読む：pdPractice：本文の章が、42 日のやり方の事例。pdRecord：時期ごとの章。concept：「この使い方が働く条件」。pdGuideMap：「関連するページ」">
+    <meta name="pd-dita-type" content="concept">
+    <meta name="pd-dita-note" content="読む：concept（足した型のどれにも当たらない）：論の主張とほかの視点を、42 日の跡に当てて見直す章が本文の主。concept：「この使い方が働く条件」。pdGuideMap：「関連するページ」">
     <meta name="pd-page-subject" content="pjdhiro-method">
     <title>AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直す | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html">
@@ -64,7 +64,7 @@
     <meta name="twitter:description" content="pjdhiro が AI（Claude）と 42 日でサイトを作った跡を、論の主張のテスト・フローの図・ほかの視点（エフェクチュエーション・デザイン思考ほか）から見直す。落ちた主張は無かったが、落ちにくいテストだった。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-18">
-    <meta property="article:modified_time" content="2026-12-20">
+    <meta property="article:modified_time" content="2026-12-24">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -84,7 +84,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-18",
-          "dateModified": "2026-12-20",
+          "dateModified": "2026-12-24",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "AI 協働"}, {"@type": "Thing", "name": "プロジェクトデザイン"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -109,13 +109,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5）が調査し、執筆しています。</b>最終更新：2026-12-20<br>
+                <b>この記事は AI（Claude Opus 5.5）が調査し、執筆しています。</b>最終更新：2026-12-24<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-42days/READER-ai-42days-3.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直す <span class="reader-version" data-reader-version="1.015" title="版。直すたびに 0.001 上がります">ver. 1.015</span></h1>
+                <h1>AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直す <span class="reader-version" data-reader-version="1.016" title="版。直すたびに 0.001 上がります">ver. 1.016</span></h1>
                 <p class="reader-subtitle">AI 協働のやり方：42 日のノート 3／3</p>
             </header>
             <article class="reader-article prose-block">
@@ -172,6 +172,50 @@
 <tr><td data-label="論の主張（書いた日）">四つの作業を、決まった手順の骨格として読まない（12-10）</td><td data-label="その日より後の跡">計画を先に書いてから進めた所（順に進む読み）と、769 回直した見方の台帳から、あとで芯を切り出した所（戻る読み）の両方がある</td><td data-label="結果">決まらない（どちらの読みも立つ）</td></tr>
 <tr><td data-label="論の主張（書いた日）">駆動源が Love のとき、その全体が Love駆動開発（12-09）</td><td data-label="その日より後の跡">git の記録には残らない</td><td data-label="結果">確かめられない</td></tr>
 </tbody></table></div></div>
+
+<details id="fig-ai-42days-3-uml-props" data-peek hidden><summary>論の主張を 42 日の跡に当てる図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（約束に当てる、使う前の制約・使うときの条件・確かめる場合）</li>
+<li>ページの種類（ナレッジタイプ）：テストコード（test）</li>
+<li>確かめる約束：「論の主張」</li>
+<li>使う前の制約：「主張の多くはこの作業を見ながら書かれたので、落ちにくいテスト」</li>
+<li>使うときの条件：2 件</li>
+<li>確かめる場合：「プロジェクト自体と進め方を、実行の中の気づきで両方直す（11-29）」「やり方そのものにもフィードバックする（11-29）」「着地点は対話の中で決まるので、先に決めない（11-22）」「四つの作業を、決まった手順の骨格として読まない（12-10）」「駆動源が Love のとき、その全体が Love駆動開発（12-09）」</li>
+<li>読み取り元：tests の印の一文（制約）・印のあとの表の 2 列目からの見出し（条件）・表の 1 列目（場合）</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>論の主張を 42 日の跡に当てる図</b> <a class="info-i" href="#fig-ai-42days-3-uml-props" aria-label="論の主張を 42 日の跡に当てる図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-ai-42days-3-uml" data-zoom data-zoom-title="論の主張を 42 日の跡に当てる図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 342" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="論の主張を、42 日の跡に当てて確かめる図。使う前の制約は、落ちにくいテストであること。確かめる場合は、論の五つの主張。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<path d="M20,20 H546 L560,34 V96 H20 Z M546,20 V34 H560" fill="#fffbea" stroke="#334155" stroke-width="1.6"/>
+<text x="290.0" y="52" font-size="14" text-anchor="middle" fill="#0f172a">{主張の多くはこの作業を見ながら書かれたので、落ちにくいテスト}</text>
+<text x="290.0" y="82" font-size="14" text-anchor="middle" fill="#64748b">使う前の制約</text>
+<path d="M560,58 H640" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="640" y="20" width="540" height="76" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="910.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
+<text x="910.0" y="76" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">論の主張</text>
+<path d="M20,126 H546 L560,140 V236 H20 Z M546,126 V140 H560" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<text x="38" y="154" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">問いごとに見るもの（表の列）</text>
+<text x="38" y="184" font-size="15" text-anchor="start" fill="#0f172a">・その日より後の跡</text>
+<text x="38" y="214" font-size="15" text-anchor="start" fill="#0f172a">・結果</text>
+<path d="M560,146 H600 V78 H640" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M640,126 H1166 L1180,140 V318 H640 Z M1166,126 V140 H1180" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<path d="M910.0,96 V126" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="658" y="154" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">確かめる場合 5</text>
+<text x="1156" y="154" font-size="13" text-anchor="end" fill="#64748b">ページの表から</text>
+<text x="658.0" y="184" font-size="13" text-anchor="start" fill="#0f172a">・プロジェクト自体と進め方を、実行の中の気づきで両方直す（11-29）</text>
+<text x="658.0" y="212" font-size="15" text-anchor="start" fill="#0f172a">・やり方そのものにもフィードバックする（11-29）</text>
+<text x="658.0" y="240" font-size="15" text-anchor="start" fill="#0f172a">・着地点は対話の中で決まるので、先に決めない（11-22）</text>
+<text x="658.0" y="268" font-size="15" text-anchor="start" fill="#0f172a">・四つの作業を、決まった手順の骨格として読まない（12-10）</text>
+<text x="658.0" y="296" font-size="15" text-anchor="start" fill="#0f172a">・駆動源が Love のとき、その全体が Love駆動開発（12-09）</text>
+</svg>
+<figcaption>使う前の制約・見るもの・確かめる場合（ページの表から描いた図）</figcaption>
+</figure>
 
 <p>落ちた主張はありませんでした。ただ、主張の多くは、この 42 日の作業を見ながら書かれました。そのため、このテストは落ちにくいものです。ほかのプロジェクトに当てるテストは、まだありません。</p>
 </div></details><details class="sec" id="2-作ったものと考えた跡をフローに落とす" open><summary><h2 class="sec-h2">2　作ったものと、考えた跡を、フローに落とす</h2></summary><div class="secbody">

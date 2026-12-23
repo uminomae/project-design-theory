@@ -80,6 +80,10 @@ AI と 42 日、プロジェクトをデザインする方法そのものをデ�
 
 <figure class="glow-card reader-figure reader-figure--zoom" data-zoom data-zoom-title="下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した）"><img src="../assets/img/ai-42days-flow-main.svg" alt="プロジェクトデザインのフローの図を薄く敷き、この 42 日で当たるものを赤で書き込んだ図" loading="lazy"><figcaption>下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した）。赤の書き込みは Claude の読み。</figcaption></figure>
 
+<!--UML:instances 作るものと作り方-->
+
+<!--FIGURE:ai-42days-1-uml-->
+
 ## 0　前史：前提を定めた半年
 
 <!--OPEN-->
@@ -255,6 +259,8 @@ UML の語は、git の記録では 12 月 14 日に初めて出ます。けれ�
 <figure class="glow-card reader-figure reader-figure--zoom" data-zoom data-zoom-title="下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した）"><img src="../assets/img/ai-42days-flow-parts.svg" alt="プロジェクトデザインのフローの図を薄く敷き、作り方の部品を当たる作業の横に置いた図" loading="lazy"><figcaption>下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した）。部品の置き場は Claude の読み。Claude «AI» は、フローの図に無い部品なので、実行するの横に置いた。</figcaption></figure>
 
 42 日目に、作り方の部品は一枚の図に重なりました。
+
+<!--UML:until ふつうの設計との違い-->
 
 ## 7　ふつうの設計と、どこが違ったか
 

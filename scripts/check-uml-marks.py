@@ -29,7 +29,7 @@
 10. 範囲（§8.1・§8.2・2026-12-19）：pd・cs・as・ks・blog の公開の HTML のうち、置き場が本体・設計の文書・説明（src・docs・readme）のページは、
    種類ごとの印（ライブラリ→class・やり方→operations・アダプタ→interface・テストコード→tests・記録→instances）を持つ。
    版のページ（-en・-hs・-summary・translations/）は元のページから受け、自分では持たない。
-   今は知らせるだけ（種類ごとに 0 になったら止める）。正本が HTML だけのページは、印の置き方がまだ決まっていないので別に数える。
+   0 になった種類（STOP）は止め、ほかは知らせる。正本が HTML だけのページは、印の置き方がまだ決まっていないので別に数える。
 11. 知らせ（§8.2・2026-12-19）：class の印のページに、サイトの二つの «interface» の部品の印
    （<!--CP:five-stages-->・<!--CP:stage-reception-->）が無い。assoc・distinct の相手が、どのページの class の名でもない。
 12. 目次（§8.3「目次の読み方」・2026-12-19）：ナレッジタイプが目次（map）のページを Package と読み、本文（main。nav・header・
@@ -140,7 +140,7 @@ def main():
             # アダプタ・テストコード・記録：印は一行（記録は slot も）。表と章から読む
             if bad:
                 continue
-            allowed = set(kinds) | ({"slot"} if "instances" in kinds else set())
+            allowed = set(kinds) | ({"slot"} if "instances" in kinds else set()) | ({"until"} if {"instances", "tests"} & set(kinds) else set())
             other = {k for k in re.findall(r"<!--UML:([a-z]+) ", md)} - allowed
             if len(kinds) != 1 or other:
                 errs.append(f"{rel}：アダプタ・テストコード・記録の印と、ほかの印が混ざっている（{'・'.join(sorted(set(kinds) | other))}）")
@@ -334,7 +334,9 @@ def main():
 
     errs += ["論の幹：" + e for e in uml_trunk.problems(uml_trunk.load())]
 
-    notes += scope_notes(classes, marked)
+    scope, lack = scope_notes(classes, marked)
+    notes += scope
+    errs += lack
     notes += map_notes()
 
     if errs:
@@ -349,6 +351,7 @@ def main():
 
 NEED = {"std-lib": "class", "own-lib": "class", "ext-lib": "class", "proc": "operations",
         "adapter": "interface", "test": "tests", "log": "instances"}
+STOP = ("std-lib", "own-lib", "ext-lib", "proc", "adapter", "log")  # pd の正本 md で、印の無いページが 0 になった種類（2026-12-24）。戻ったら止める
 KPLACE = re.compile(r'<meta name="pd-knowledge-place" content="([^"]+)"')
 COPY = re.compile(r"-(en|hs|summary)$")
 
@@ -359,13 +362,13 @@ def short(names, n=8):
 
 
 def scope_notes(classes, marked):
-    """§8.1・§8.2 の知らせ。止めない（種類ごとに 0 になったら止める検査に上げる）。"""
-    out = []
+    """§8.1・§8.2 の（知らせ, 止める誤り）。印の無いページは、0 になった種類（STOP）だけ止め、ほかは知らせる。"""
+    out, lack = [], []
     ls = subprocess.run(["git", "ls-files", "--cached", "--others", "--exclude-standard"],
                         cwd=REPO, capture_output=True, text=True, check=True).stdout.split()
     reader = {Path(x).stem.removeprefix("READER-"): REPO / x for x in ls
               if Path(x).name.startswith("READER-") and x.endswith(".md")}
-    missing, htmlonly, copies = {}, {}, []
+    missing, htmlonly, copies, other = {}, {}, [], []
     for x in ls:
         if not x.endswith(".html") or x.split("/")[0] not in ("pd", "cs", "as", "ks", "blog"):
             continue
@@ -388,14 +391,19 @@ def scope_notes(classes, marked):
             htmlonly.setdefault(km.group(1), []).append(slug)
             continue
         if f"<!--UML:{kind} " not in src.read_text(encoding="utf-8"):
-            missing.setdefault(km.group(1), []).append(slug)
+            if (REPO / "pd") in src.parents:
+                missing.setdefault(km.group(1), []).append(slug)
+            else:  # cs の組み立て器には、印から図を描く部分がまだ無い（2026-12-24）
+                other.append(slug)
     for kt in NEED:
         if missing.get(kt):
-            out.append(f"§8.1：{kt} のページに {NEED[kt]} の印が無い {len(missing[kt])} 枚：{short(missing[kt])}")
+            (lack if kt in STOP else out).append(f"§8.1：{kt} のページに {NEED[kt]} の印が無い {len(missing[kt])} 枚：{short(missing[kt])}")
     if htmlonly:
         n = sum(len(v) for v in htmlonly.values())
         out.append(f"§8.1：正本が HTML だけで、印の置き方がまだ決まっていないページ {n} 枚：" +
                    "・".join(f"{k} {len(v)}" for k, v in htmlonly.items()))
+    if other:
+        out.append(f"§8.1：cs の組み立て器で作るので、印と図をまだ置けないページ {len(other)} 枚：{short(other)}")
     if copies:
         out.append(f"§8.1：版のページが自分で印を持つ（元から受ける決まり）：{short(copies)}")
     noface = [p for p, (rel, md, bad) in marked.items()
@@ -410,7 +418,7 @@ def scope_notes(classes, marked):
             why = "・".join(f"{w} {n}" for w in uml_model.WHY if (n := sum(e["why"] == w for e in off)))
             out.append(f"§8.5：{ja}（{k}）の相手が、どのページの class の名でもない {len(off)} 本（{why}）："
                        + short({f"{e['page']}→{e['to']}" for e in off}))
-    return out
+    return out, lack
 
 
 SITE = "https://uminomae.github.io/project-design-theory/"

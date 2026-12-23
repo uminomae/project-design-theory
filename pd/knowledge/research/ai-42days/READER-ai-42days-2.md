@@ -36,9 +36,15 @@ AI と組んで作るとき、AI の弱点と、作る速さに理解が追い�
 
 <p class="reader-lead"><span class="reader-lead__label">注意</span>pjdhiro の実践の一事例です。記録の数え方と、エフェクチュエーションの原則への当て方は、Claude の読みです。引用のカードが pjdhiro の言葉で、ほかの文は Claude が書いています。</p>
 
+<!--UML:operations 理解負債 | pjdhiro | | | 案内だけ-->
+
+<!--FIGURE:ai-42days-2-uml-->
+
 ## 1　理解負債への手当てと、六つのやり方
 
 <!--OPEN-->
+
+<!--UML:on AI の弱点-->
 
 論の「プロジェクトデザインのフロー」の図（2 章で見ます）には、AI の部品がありません。その AI とどう組んだかを、理解負債から見ます。「<a href="../reader/comprehension-debt.html">昔から積もった理解負債は、AI で清算されるのか</a>」のページは、AI の時代に新しいのは、差が積もる速さと見つけにくさだ、という見方を紹介しています。この差への手当てを、pjdhiro はこう振り返っています。
 

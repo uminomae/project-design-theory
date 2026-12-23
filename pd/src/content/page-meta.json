@@ -39,6 +39,18 @@
   }
  },
  "uml": {
+  "ai-collab/ai-10x-2027.html": [
+   "tests"
+  ],
+  "ai-collab/ai-42days-1.html": [
+   "instances"
+  ],
+  "ai-collab/ai-42days-2.html": [
+   "operations"
+  ],
+  "ai-collab/ai-42days-3.html": [
+   "tests"
+  ],
   "ai-collab/ai-collab-en.html": [
    "operations"
   ],
@@ -59,6 +71,12 @@
   ],
   "ai-collab/ai-kabeuchi.html": [
    "operations"
+  ],
+  "ai-collab/site-history-2.html": [
+   "instances"
+  ],
+  "ai-collab/site-history.html": [
+   "instances"
   ],
   "reader/acceptance.html": [
    "class"
@@ -90,6 +108,9 @@
   "reader/breath-filter.html": [
    "instances"
   ],
+  "reader/business-design-syllabus.html": [
+   "tests"
+  ],
   "reader/business-words-en.html": [
    "interface"
   ],
@@ -107,6 +128,9 @@
   ],
   "reader/compassion.html": [
    "class"
+  ],
+  "reader/competency-frameworks.html": [
+   "tests"
   ],
   "reader/comprehension-debt-term.html": [
    "class"
@@ -282,6 +306,9 @@
   "reader/julia-set.html": [
    "class"
   ],
+  "reader/kaken-map.html": [
+   "tests"
+  ],
   "reader/knowledge-boundaries.html": [
    "class"
   ],
@@ -387,6 +414,9 @@
   "reader/management-drivers.html": [
    "tests"
   ],
+  "reader/material-checklist.html": [
+   "tests"
+  ],
   "reader/meeting.html": [
    "class"
   ],
@@ -489,6 +519,9 @@
   "reader/quantum-field-theory.html": [
    "class"
   ],
+  "reader/reading-directions.html": [
+   "tests"
+  ],
   "reader/reasoning.html": [
    "class"
   ],
@@ -525,6 +558,9 @@
   "reader/site-grimoire.html": [
    "interface"
   ],
+  "reader/site-knowledge-type.html": [
+   "tests"
+  ],
   "reader/site-multiview.html": [
    "interface"
   ],
@@ -551,6 +587,9 @@
   ],
   "reader/symbolic-processing.html": [
    "class"
+  ],
+  "reader/talent-management.html": [
+   "tests"
   ],
   "reader/theory-frame.html": [
    "class"
@@ -599,6 +638,12 @@
   ],
   "reader/vulnerability.html": [
    "class"
+  ],
+  "reader/wef-2027-skills-en.html": [
+   "tests"
+  ],
+  "reader/wef-2027-skills.html": [
+   "tests"
   ],
   "reader/what-is-interpersonal-skills.html": [
    "class"

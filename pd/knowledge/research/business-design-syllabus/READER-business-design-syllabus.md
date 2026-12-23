@@ -162,6 +162,8 @@
 
 1 で問い、2 から 10 が前半（何がプロジェクトを動かしているのか）、11 から 14 が後半（開発とは何を指すのか）、15 が全体をまとめる第八部です。
 
+<!--UML:tests 事業構想の授業 | 本当に開かれている授業ではない、たたき台として読む-->
+
 <div class="tablefit num-first">
 
 | 回 | 題 | 読み物の対応 | 中身 | 演習 |
@@ -183,6 +185,8 @@
 | 15 | Love駆動開発と呼びたいものは、何の役に立つのか | [第八部](love-driven-dev.html#ldd-definition)・[定義](ldd-concept.html#ldd-definition)・[五つの視点](ldd-viewpoints.html)・[使い道](ldd-input.html#ldd-use) | Love駆動開発と呼びたいものの定義（前半と後半を束ねた定義は、これから書く）と、教育・計算機科学・哲学・禅・数学の視点からの見え方。言葉や数字を、流れから切り離して扱っていないかを問う。効き目と、効く範囲 | 最終課題の発表。1 回目の文をもう一度書き直す |
 
 </div>
+
+<!--FIGURE:business-design-syllabus-uml-->
 
 <details>
 <summary>回の分け方で迷うところ</summary>

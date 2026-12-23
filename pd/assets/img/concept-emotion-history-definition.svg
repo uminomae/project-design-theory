@@ -2,7 +2,7 @@
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
 <rect width="1440" height="956" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="246" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">感情は、どう言われてきたか</text>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">感情の言われ方</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
 <text x="615.0" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
