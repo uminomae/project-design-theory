@@ -16,7 +16,7 @@
 <p class="fig-title"><b>意思決定のクラス図</b> <a class="info-i" href="#fig-decision-making-definition-props" aria-label="意思決定のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-decision-making-definition" data-zoom data-zoom-title="意思決定のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 912" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に意思決定の箱（辞書の定義・見る範囲・前の論）があり、下に面の下位（選ぶ・探して止める・捉えて見積もる・見分けて試す・体と感情・組織・選ぶ前と外・仮案１を強める）、横に問題解決・意味づけとの区別と、エフェクチュエーション・抱持・Love駆動開発への関連、五つの制約の注が付きます。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 912" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に意思決定の箱（辞書の定義・見る範囲・前の論）があり、下に面の下位（選ぶ・探して止める・捉えて見積もる・見分けて試す・体と感情に支えられる・組織から出てくる・選ぶ前と外・仮案１）、横に問題解決・意味づけとの区別と、エフェクチュエーション・抱持・Love駆動開発への関連、四つの制約の注が付きます。">
 <rect width="1200" height="912" fill="#ffffff"/>
 <rect x="410.0" y="110" width="380" height="180" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">意思決定</text>

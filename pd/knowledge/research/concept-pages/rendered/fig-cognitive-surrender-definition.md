@@ -17,7 +17,7 @@
 <p class="fig-title"><b>認知の降伏のクラス図</b> <a class="info-i" href="#fig-cognitive-surrender-definition-props" aria-label="認知の降伏のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-cognitive-surrender-definition" data-zoom data-zoom-title="認知の降伏のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 506" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「認知の降伏」を具体のクラスとして描き、AI への任せ方の帯の下の位置として一般化し、委ねるもの・受け取り方・自信の三つの属性と、認知のオフロードとの区別、メタ認知・心理的防衛機制・理解負債への線、二つの制約を添えた図。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 506" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「認知の降伏」を具体のクラスとして描き、AI への任せ方の帯の下の位置として一般化し、委ねるもの・受け取り方・自信の三つの属性と、認知のオフロードとの区別、メタ認知・心理的防衛機制・理解負債への線、満たす約束の二つの interface（創造の5段階・段階の受け取られ方）への実現の線、一つの制約を添えた図。">
 <rect width="1200" height="506" fill="#ffffff"/>
 <rect x="470" y="30" width="260" height="60" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600" y="55" font-size="16" text-anchor="middle" fill="#334155">（一般の語）</text>

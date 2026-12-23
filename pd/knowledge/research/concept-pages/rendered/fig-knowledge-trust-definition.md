@@ -17,7 +17,7 @@
 <p class="fig-title"><b>知への信頼のクラス図</b> <a class="info-i" href="#fig-knowledge-trust-definition-props" aria-label="知への信頼のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-knowledge-trust-definition" data-zoom data-zoom-title="知への信頼のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「知への信頼」の Class（受け取る側・伝える側・つなぐもの・二つの面）があり、一般の語「信頼」の下位に立ちます。認識の信頼・頼ることとの区別の線、交換記憶・感情処理・人間関係のスキルとのつながりの線、三つの制約の注があります。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「知への信頼」の Class（受け取る側・伝える側・つなぐもの・二つの面）があり、一般の語「信頼」の下位に立ちます。認識の信頼・頼ることとの区別の線、交換記憶・感情処理・人間関係のスキルとのつながりの線、満たす約束の二つの interface（創造の5段階・段階の受け取られ方）への実現の線、二つの制約の注があります。">
 <rect width="1200" height="680" fill="#ffffff"/>
 <a class="uml-link" href="trust.html" aria-label="信頼のページへ"><title>信頼のページへ</title>
 <rect x="470" y="30" width="260" height="60" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
