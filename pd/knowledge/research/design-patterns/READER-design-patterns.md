@@ -124,7 +124,13 @@
 <!--CP:five-stages-->
 <!--OPEN-->
 
-🚧 工事中
+当てはめは、保留にしています。デザインパターンを、創造の五つの段（場・波・縁・渦・束）の一つの過程として見られるかは、まだ判断がついていません。
+
+手がかりになりそうな記述は、三つあります。
+
+- **困ってから、効く：** ガンマは、直した所の影響があちこちに広がる、といった設計の痛みを感じて初めて、パターンのありがたみが分かるのだろうと話しています（<a href="https://www.artima.com/articles/how-to-use-design-patterns">2005 年の記事</a>）。
+- **別々の所で、同じ形が見つかる：** 四人の一覧にあるパターンの多くは、少なくとも二度使われています。別々に見つけられたか、いろいろな分野で使われてきたものです（<a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">1993 年の論文</a> 2 頁）。
+- **集めても、まとまるとは限らない：** アレグザンダーは、作ったパターン・ランゲージの多くは、良い考えの集まりではあっても、まとまった設計を生まなかったと話しています（<a href="https://www.patternlanguage.com/archive/ieee.html">1996 年の講演</a>）。
 
 ## このサイトの中で、デザインパターンはどう使われているか
 
@@ -147,7 +153,19 @@
 <!--CP:stage-reception-->
 <!--OPEN-->
 
-🚧 工事中
+同じ「デザインパターン」の語も、受け取る人の発達の段階によって、違うものに聞こえるのかもしれません。ここでは、23 のパターンの一覧を人から勧められたときに、それが何として受け取られそうかを見ます。
+
+ここからは、このページの推測です。根拠にした、発達の研究者クック＝グロイターの記述と、行ごとに並べます。段階ごとの特徴の全体は「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」にあります。
+
+<div id="dp-stages-table" data-peek-title="「デザインパターン」の受け取られ方">
+
+<!--WORD-TABLE:design-patterns-->
+
+</div>
+
+パターンは、設計の考えを伝え合うための共通の言葉として作られました。同じ名前を使っていても、守る決まりとして聞く人と、選ぶ道具として聞く人がいれば、話はすれ違うのかもしれません。
+
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿）。頁はこの稿の刷りの頁。日本語は Claude の訳。
 
 ## 保持論点
 
@@ -166,7 +184,7 @@
 
 <!--CP:how-made-->
 
-四人の 1993 年の論文は、デューク大学の授業のページに置かれていた写しを、Wayback の記録で読みました。頁は、その写しの頁です。23 のねらいと組は、論文の表と一覧、カーネギーメロン大学の授業資料で確かめました。1990 年から 1994 年のできごとは、当事者たちが後から書いた記録によります。文責は Claude です。
+四人の 1993 年の論文は、デューク大学の授業のページに置かれていた写しを、Wayback の記録で読みました。頁は、その写しの頁です。23 のねらいと組は、論文の表と一覧、カーネギーメロン大学の授業資料で確かめました。1990 年から 1994 年のできごとは、当事者たちが後から書いた記録によります。段階ごとの受け取られ方は Claude の推測で、人に聞いて確かめたものではありません。文責は Claude です。
 
 ## 出典
 
@@ -181,4 +199,5 @@
 - O’Brien, L. (2009). [Design Patterns 15 Years Later](https://www.informit.com/articles/article.aspx?p=1404056).
 - [History Of Patterns](https://c2.com/ppr/wiki/WikiPagesAboutWhatArePatterns/HistoryOfPatterns.html). Portland Pattern Repository（当事者たちが書いた wiki のページ）。
 - [An Introduction to A Pattern Language, the Book](https://www.patternlanguage.com/labyrinth/apl-tour1.html). PatternLanguage.com。
+- Cook-Greuter, S. R. (2013). [Nine Levels of Increasing Embrace in Ego Development](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf). 著者が公開した刊行前の稿。
 - Le Goues, C. & Vasilescu, B. (2022). [A Quick Tour of all 23 GoF Design Patterns](https://cmu-17-214.github.io/s2022/slides/20220419-design-patterns-tour.pdf). 授業資料。

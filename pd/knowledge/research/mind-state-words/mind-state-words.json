@@ -5664,6 +5664,91 @@
           "st-oth-7"
         ]
       }
+    },
+    {
+      "id": "design-patterns-self-protective",
+      "word": "design-patterns",
+      "stage": "self-protective",
+      "text": "名前を知っている人が、その場で優位に立つための言葉に聞こえるのかもしれない。使うのは、目の前の得になるときか、使わないと責められるときになりそう",
+      "basis": {
+        "items": [
+          "sp-rules",
+          "sp-oth-1"
+        ]
+      }
+    },
+    {
+      "id": "design-patterns-conformist",
+      "word": "design-patterns",
+      "stage": "conformist",
+      "text": "「23 の正しい型があり、そのとおりに作る」という決まりとして受け取られ、どれを使うかの指示を待つのかもしれない。みんなが使っていることが、使う理由になりそう",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-instr"
+        ]
+      }
+    },
+    {
+      "id": "design-patterns-expert",
+      "word": "design-patterns",
+      "stage": "expert",
+      "text": "身に付けて完璧に使いこなす技として受け取られるのかもしれない。どれだけ知っているか、定義どおりに書けているかで、人の設計を測ることも起こりそう",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-oth-3",
+          "ex-auth"
+        ]
+      }
+    },
+    {
+      "id": "design-patterns-achiever",
+      "word": "design-patterns",
+      "stage": "achiever",
+      "text": "速く、直しやすく作るための道具として受け取られるのかもしれない。目標に合うものを選び、効き目を成果で確かめそう",
+      "basis": {
+        "items": [
+          "tm-ach-2",
+          "ach-result"
+        ]
+      }
+    },
+    {
+      "id": "design-patterns-pluralist",
+      "word": "design-patterns",
+      "stage": "pluralist",
+      "text": "数ある見方の一つとして受け取られるのかもしれない。誰が何を「問題」と呼んだのかを先に問い、23 の一覧が正しいかどうかは決めにくくなりそう",
+      "basis": {
+        "items": [
+          "pl-rules",
+          "pl-problem"
+        ]
+      }
+    },
+    {
+      "id": "design-patterns-strategist",
+      "word": "design-patterns",
+      "stage": "strategist",
+      "text": "良い所と困る所を比べ、場面に合うかを見極めるための言葉として受け取られるのかもしれない。使わないことも、選べるものの一つになりそう",
+      "basis": {
+        "items": [
+          "st-rules",
+          "st-design"
+        ]
+      }
+    },
+    {
+      "id": "design-patterns-construct-aware",
+      "word": "design-patterns",
+      "stage": "construct-aware",
+      "text": "名前を付けて区切ったこと自体が、人の作った枠として見えるのかもしれない。役に立つと知りながら、その区切りも問い直しそう",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-uncert"
+        ]
+      }
     }
   ],
   "tables": {
@@ -8492,6 +8577,54 @@
         {
           "stage": "strategist",
           "reading": "intrinsic-motivation-strategist"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "design-patterns",
+      "page": "design-patterns",
+      "lang": "ja",
+      "term": "デザインパターン",
+      "yomi": "でざいんぱたーん",
+      "title": "「デザインパターン」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「デザインパターン」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、規則や正しさ・人の見方・感情・先の見通し・統制の記述を拾い、Claude が訳して並べたものです。原典は、デザインパターンという語の受け取られ方を書いていません。著者は、構成への気づきの段階の記述は、当たる人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと断っています（p.74）。推測の列は、同じ行の根拠を「デザインパターン」の語に当てた Claude の推測です。一つの段階の中にも、いくつもの受け取り方がありえます。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "design-patterns-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "design-patterns-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "design-patterns-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "design-patterns-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "design-patterns-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "design-patterns-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "design-patterns-construct-aware",
+          "label": "構成への気づき（Construct-aware／Ego-aware）"
         }
       ],
       "kind": "test"

@@ -1,3 +1,33 @@
+<details class="msw-word" data-yomi="でざいんぱたーん" data-updated="2026-12-24" data-page="21" data-page-title="デザインパターンとは" data-rows="7" data-basis="15"><summary><span class="msw-head">「デザインパターン」の受け取られ方<span class="msw-meta">デザインパターンとは・7 段階・最終更新 2026-12-24</span></span></summary>
+
+<div id="msw-word-design-patterns" data-peek-title="「デザインパターン」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="design-patterns.html">デザインパターンとは</a>」（概念ページ）</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 「デザインパターン」の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-self-protective-other" data-peek-remote data-peek-mark="sf-sp-oth-1">1 分かれば思うように動かせる</a></li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-self-protective-rules" data-peek-remote data-peek-mark="sf-sp-rules">11 目先の得か罰を避けるために守る</a></li></ul> | <ul class="cell-list"><li>名前を知っている人が、その場で優位に立つための言葉に聞こえるのかもしれない</li><li>使うのは、目の前の得になるときか、使わないと責められるときになりそう</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-conformist-rules" data-peek-remote data-peek-mark="sf-conf-rules">15 規則を問わずに従う</a>・<a href="stage-descriptions.html#sf-conformist-rules" data-peek-remote data-peek-mark="sf-conf-instr">18 はっきりした指示を好む</a></li></ul> | <ul class="cell-list"><li>「23 の正しい型があり、そのとおりに作る」という決まりとして受け取られ、どれを使うかの指示を待つのかもしれない</li><li>みんなが使っていることが、使う理由になりそう</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-expert-other" data-peek-remote data-peek-mark="sf-ex-oth-3">7 意見を足して上に立つ</a></li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-expert-rules" data-peek-remote data-peek-mark="sf-ex-rules">14 唯一の正しいやり方</a>・<a href="stage-descriptions.html#sf-expert-rules" data-peek-remote data-peek-mark="sf-ex-auth">16 専門の知識で際立つ</a></li></ul> | <ul class="cell-list"><li>身に付けて完璧に使いこなす技として受け取られるのかもしれない</li><li>どれだけ知っているか、定義どおりに書けているかで、人の設計を測ることも起こりそう</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#sf-achiever-emotion" data-peek-remote data-peek-mark="sf-ach-result">10 良い結果で報われる</a></li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#sf-achiever-time" data-peek-remote data-peek-mark="sf-tm-ach-2">14 計画的に進め、見直す</a></li></ul> | <ul class="cell-list"><li>速く、直しやすく作るための道具として受け取られるのかもしれない</li><li>目標に合うものを選び、効き目を成果で確かめそう</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-pluralist-rules" data-peek-remote data-peek-mark="sf-pl-rules">15 どの見方も等しい</a></li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#sf-pluralist-control" data-peek-remote data-peek-mark="sf-pl-problem">19 何を問題とするかを見定める</a></li></ul> | <ul class="cell-list"><li>数ある見方の一つとして受け取られるのかもしれない</li><li>誰が何を「問題」と呼んだのかを先に問い、23 の一覧が正しいかどうかは決めにくくなりそう</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-strategist-rules" data-peek-remote data-peek-mark="sf-st-rules">21 いくつもの見方を比べてまとめる</a></li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#sf-strategist-control" data-peek-remote data-peek-mark="sf-st-design">24 頼り合う二つの価値</a></li></ul> | <ul class="cell-list"><li>良い所と困る所を比べ、場面に合うかを見極めるための言葉として受け取られるのかもしれない</li><li>使わないことも、選べるものの一つになりそう</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#sf-construct-aware-time" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a></li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#sf-construct-aware-control" data-peek-remote data-peek-mark="sf-ca-uncert">16 行き渡った分からなさ</a></li></ul> | <ul class="cell-list"><li>名前を付けて区切ったこと自体が、人の作った枠として見えるのかもしれない</li><li>役に立つと知りながら、その区切りも問い直しそう</li></ul> |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、規則や正しさ・人の見方・感情・先の見通し・統制の記述を拾い、Claude が訳して並べたものです。原典は、デザインパターンという語の受け取られ方を書いていません。著者は、構成への気づきの段階の記述は、当たる人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと断っています（p.74）。推測の列は、同じ行の根拠を「デザインパターン」の語に当てた Claude の推測です。一つの段階の中にも、いくつもの受け取り方がありえます。
+
+</details>
+
+</div>
+
+</details>
+
 <details class="msw-word" data-yomi="いしき" data-updated="2026-12-23" data-page="19" data-page-title="意識の定義" data-rows="8" data-basis="19"><summary><span class="msw-head">「意識」の受け取られ方<span class="msw-meta">意識の定義・8 段階・最終更新 2026-12-23</span></span></summary>
 
 <div id="msw-word-consciousness" data-peek-title="「意識」の受け取られ方">
