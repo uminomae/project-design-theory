@@ -1,7 +1,7 @@
 ---
 title: Love-Driven Development: What Has Management Studies Seen as the Driving Source?
 issue: #277
-status: English edition of READER-ldd-drivers.md, translated by Claude (2026-12-23) from the Japanese version 1.001. Where the chapters already had an English translation in READER-love-driven-dev-en.md, that wording is used. The UML marks and the figure that connects the two views stay on the Japanese page only. Links to pages without an English edition go to the same chapter of the English reader where there is one, and otherwise to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-ldd-drivers.md, translated by Claude (2026-12-23) from the Japanese version 1.001 and brought in line with version 1.004 (2026-12-24). In the column on the blind men and the elephant, the stories of Ramakrishna, Bohm and Shah and their sources stay here, because the page the Japanese edition moved them to (blind-men-elephant.html) has no English edition. Where the chapters already had an English translation in READER-love-driven-dev-en.md, that wording is used. The UML marks and the figure that connects the two views stay on the Japanese page only. Links to pages without an English edition go to the same chapter of the English reader where there is one, and otherwise to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-23
 ---
 
@@ -96,7 +96,9 @@ A table that looks at each way of thinking in the table, by the situations where
 
 There is more than one way to see strategy. Mintzberg, Ahlstrand and Lampel put Saxe's poem "The Blind Men and the Elephant" at the opening of *Strategy Safari* (1998). In the poem, blind men touch an elephant; the one who touches the trunk says it is like a snake, the one who touches the knee says it is like a tree. The story ends by saying that each was partly in the right, and all were in the wrong. (See also: [Mintzberg's schools, seen through driving sources and the flow of creation](mintzberg-schools.html) (in Japanese))
 
-The origin and spread of the parable itself are explained in the Japanese Wikipedia article "[Gunmō zō o hyōsu](https://ja.wikipedia.org/wiki/%E7%BE%A4%E7%9B%B2%E8%B1%A1%E3%82%92%E8%A9%95%E3%81%99)" [The blind men and the elephant] (in Japanese). The story has been cited in religion and in science as well, to show how people declare the whole from one aspect alone.
+The answers differ because each touches a different part of the same thing. Where this parable comes from, how it has been told, and how it differs from saying that "the structures are similar" are covered in "[What is 'the blind men and the elephant'?](blind-men-elephant.html)" (in Japanese; under construction).
+
+The story has been cited in religion and in science as well, to show how people declare the whole from one aspect alone.
 
 The Indian religious teacher Ramakrishna told this story at the gathering for his birthday on 11 March 1883, when telling a Vaishnava goswami who was present about people who quarrel, each saying that only their own religion is true. He says that someone who has seen only one aspect of God limits God to that aspect.
 
