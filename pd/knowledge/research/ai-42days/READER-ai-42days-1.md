@@ -62,7 +62,7 @@ AI と 42 日、プロジェクトをデザインする方法そのものをデ�
 
 ノートの章を、フローの図に乗せました。
 
-<figure class="glow-card reader-figure reader-figure--zoom" data-zoom data-zoom-title="下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した）"><img src="../assets/img/ai-42days-flow-chapters-1.svg" alt="プロジェクトデザインのフローの図を薄く敷き、ノートの 0〜8 章の短い題を当たる所に置いた図" loading="lazy"><figcaption>下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した）。丸の数字はノートの章。置き場は Claude の読み。</figcaption></figure>
+<figure class="glow-card reader-figure reader-figure--zoom" data-zoom data-zoom-title="下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した）"><img src="../assets/img/ai-42days-flow-chapters-1.svg" alt="プロジェクトデザインのフローの図を薄く敷き、ノートの 0〜8 章の短い題を当たる所に置いた図" loading="lazy"><figcaption>下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した。入れ子の札の語は、今の図に合わせた）。丸の数字はノートの章。置き場は Claude の読み。</figcaption></figure>
 
 サイトの入口のページ（HOME）は、節をフローの順に並べています。素朴体験・駆動源・起きていること（Being）・やること（Doing）・どう作っているか、の順です。git の記録で各ページが初めて入った日を見ると、書き始めた所も、ほぼこの順に、フローの左から右へ動いていました。次の表は、ページが多く入った四つの期間を抜き出したものです。章の六つの時期とは、別の分け方です。
 
@@ -78,7 +78,7 @@ AI と 42 日、プロジェクトをデザインする方法そのものをデ�
 
 フローの図に、この 42 日を赤で書き込みました。自分の枠の書き込みは、pjdhiro の言葉から取っています。論のコアは自分で書き、周辺を AI に任せる、という言葉です。言葉の全文は、続きのノート「AI の弱点を使い、コアは自分で書く」で引きます。論のフローの図そのものには、AI（Claude）の部品はありません。
 
-<figure class="glow-card reader-figure reader-figure--zoom" data-zoom data-zoom-title="下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した）"><img src="../assets/img/ai-42days-flow-main.svg" alt="プロジェクトデザインのフローの図を薄く敷き、この 42 日で当たるものを赤で書き込んだ図" loading="lazy"><figcaption>下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した）。赤の書き込みは Claude の読み。</figcaption></figure>
+<figure class="glow-card reader-figure reader-figure--zoom" data-zoom data-zoom-title="下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した）"><img src="../assets/img/ai-42days-flow-main.svg" alt="プロジェクトデザインのフローの図を薄く敷き、この 42 日で当たるものを赤で書き込んだ図" loading="lazy"><figcaption>下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した。入れ子の札の語は、今の図に合わせた）。赤の書き込みは Claude の読み。</figcaption></figure>
 
 <!--UML:instances 作るものと作り方-->
 
@@ -256,7 +256,7 @@ UML の語は、git の記録では 12 月 14 日に初めて出ます。けれ�
 
 42 日目にそろった部品を、フローの図に重ねました。
 
-<figure class="glow-card reader-figure reader-figure--zoom" data-zoom data-zoom-title="下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した）"><img src="../assets/img/ai-42days-flow-parts.svg" alt="プロジェクトデザインのフローの図を薄く敷き、作り方の部品を当たる作業の横に置いた図" loading="lazy"><figcaption>下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した）。部品の置き場は Claude の読み。Claude «AI» は、フローの図に無い部品なので、実行するの横に置いた。</figcaption></figure>
+<figure class="glow-card reader-figure reader-figure--zoom" data-zoom data-zoom-title="下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した）"><img src="../assets/img/ai-42days-flow-parts.svg" alt="プロジェクトデザインのフローの図を薄く敷き、作り方の部品を当たる作業の横に置いた図" loading="lazy"><figcaption>下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した。入れ子の札の語は、今の図に合わせた）。部品の置き場は Claude の読み。Claude «AI» は、フローの図に無い部品なので、実行するの横に置いた。</figcaption></figure>
 
 42 日目に、作り方の部品は一枚の図に重なりました。
 
