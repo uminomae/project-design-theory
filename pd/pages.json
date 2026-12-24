@@ -934,7 +934,11 @@
      "精神分析統合理論（新田信也）",
      "評価理論（シェラーら）",
      "感情を作る予測（リサ・フェルドマン・バレット）"
-    ]
+    ],
+    "ground": {
+     "kind": "same-object",
+     "note": "新田信也の理論・評価理論・感情を作る予測は、同じ場面で感情を動かすものを、別の所から語っている"
+    }
    }
   },
   {
@@ -1524,7 +1528,7 @@
    "authorship": "claude-request",
    "ditaType": "reference",
    "status": "draft",
-   "version": "1.014",
+   "version": "1.015",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -1545,7 +1549,11 @@
      "Wikipedia の記事づくり（ゴーティエとソーチャック）",
      "人と AI エージェントのチーム（リウ 2026）",
      "このサイト"
-    ]
+    ],
+    "ground": {
+     "kind": "same-form",
+     "note": "博物館・企業・Wikipedia・AI のチーム・このサイトという別々の場に、目的や解釈がそろわないまま同じ物を通して働く形が重なって見える"
+    }
    }
   },
   {
@@ -1601,7 +1609,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.070",
+   "version": "1.071",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html"
@@ -1636,7 +1644,11 @@
     "members": [
      "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
      "事業構想（学部の授業）"
-    ]
+    ],
+    "ground": {
+     "kind": "frame",
+     "note": "事業構想の学部の授業という形に、Love駆動開発の中身を当てて、総論と特論の 15 回に組む"
+    }
    }
   },
   {
@@ -1671,7 +1683,11 @@
     "members": [
      "Words about the mind used in business (psychological safety, GRIT, resilience, intrinsic motivation, negative capability, conflict, entrepreneurship)",
      "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html"
-    ]
+    ],
+    "ground": {
+     "kind": "same-object",
+     "note": "Reassurance, grit and motivation are read as names given to the same vortex, born of a field and its fluctuations, seen from different places by theory and by the field of practice"
+    }
    }
   },
   {
@@ -1684,7 +1700,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "glossgroup",
    "status": "beta",
-   "version": "1.038",
+   "version": "1.039",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs.html",
@@ -1711,7 +1727,11 @@
     "members": [
      "経営の現場の心の言葉（心理的安全性・GRIT・レジリエンス・内発的動機・ネガティブ・ケイパビリティ・葛藤・起業家精神）",
      "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
-    ]
+    ],
+    "ground": {
+     "kind": "same-object",
+     "note": "安心も粘りも意欲も、場と揺らぎが生む渦という同じものに当てた名前で、理論の側と現場の側で見ている所が違うと読む"
+    }
    }
   },
   {
@@ -2124,7 +2144,7 @@
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.004",
+   "version": "1.005",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/cs/"
@@ -2138,7 +2158,11 @@
     "members": [
      "https://uminomae.github.io/project-design-theory/reader/creation-definition.html",
      "https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html"
-    ]
+    ],
+    "ground": {
+     "kind": "same-word",
+     "note": "創造という一つの語が、論ごとに条件の違うものを指しているので、名前を付けて読み分ける"
+    }
    }
   },
   {
@@ -2293,7 +2317,7 @@
    "authorship": "claude-request",
    "ditaType": "reference",
    "status": "draft",
-   "version": "1.012",
+   "version": "1.013",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -2313,7 +2337,11 @@
      "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
      "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html",
      "イノベーションのジレンマ（クリステンセン）"
-    ]
+    ],
+    "ground": {
+     "kind": "same-form",
+     "note": "コード・組織・心・理解・企業の資源配分という別々の所に、後に回した差が積もり、圧のかかる場面で表に出る形が重なって見える"
+    }
    }
   },
   {
@@ -2872,7 +2900,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.004",
+   "version": "1.005",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html"
@@ -2889,7 +2917,11 @@
     "members": [
      "https://uminomae.github.io/project-design-theory/reader/empathy.html",
      "https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html"
-    ]
+    ],
+    "ground": {
+     "kind": "same-object",
+     "note": "共感と人間関係のスキルは、言葉と気持ちが相手に届く同じ通り道を語っていると読む。信頼の段は空いている"
+    }
    }
   },
   {
@@ -3074,7 +3106,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdInquiry",
    "status": "beta",
-   "version": "1.054",
+   "version": "1.055",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html"
@@ -3098,7 +3130,11 @@
      "パーソナリティ障害の名",
      "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
      "https://uminomae.github.io/project-design-theory/reader/protected-holes.html"
-    ]
+    ],
+    "ground": {
+     "kind": "same-object",
+     "note": "発達の段階・性格の型・パーソナリティ障害・防衛機制の四つの見方は、同じ心の海の別の所を見ている、と仮に置く"
+    }
    }
   },
   {
@@ -3454,7 +3490,7 @@
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.009",
+   "version": "1.010",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -3476,7 +3512,11 @@
      "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
      "https://uminomae.github.io/project-design-theory/reader/information-processing.html",
      "認知、情動と感情、情動調整、神経伝達・内分泌、免疫の働き、神経の符号化、内受容感覚の外の語"
-    ]
+    ],
+    "ground": {
+     "kind": "same-object",
+     "note": "認知・情動・免疫の働きなどの外の語は、人の側の情報処理を別々の所から語っていて、このサイトの概念の地図の何か所かに分かれて当たる"
+    }
    }
   },
   {
@@ -3703,7 +3743,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdSurvey",
    "status": "draft",
-   "version": "1.044",
+   "version": "1.045",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -3733,7 +3773,11 @@
      "CASEL・OECD の技能の枠組み",
      "集団の知能の研究",
      "https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html"
-    ]
+    ],
+    "ground": {
+     "kind": "same-object",
+     "note": "外の研究が別々の名で測ってきた人と関わる力と、人間関係のスキルは、同じ所を指す。ただし中身は全部は一致しない"
+    }
    }
   },
   {
@@ -3826,7 +3870,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.020",
+   "version": "1.021",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html"
@@ -3845,7 +3889,11 @@
     "members": [
      "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation.html",
      "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
-    ]
+    ],
+    "ground": {
+     "kind": "same-object",
+     "note": "内発的動機の理論も Love駆動開発も、人が動く動機を語っていて、内発的動機は欠けの駆動が生む渦の一つに当てた名前と読む"
+    }
    }
   },
   {
@@ -4511,7 +4559,11 @@
     "members": [
      "https://uminomae.github.io/project-design-theory/reader/development.html",
      "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html"
-    ]
+    ],
+    "ground": {
+     "kind": "same-object",
+     "note": "The dictionary's development and that of Love-Driven Development speak of the same development; what differs is whether the intended part is seen as the whole or as one part of it"
+    }
    }
   },
   {
@@ -4524,7 +4576,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.006",
+   "version": "1.007",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs.html",
@@ -4544,7 +4596,11 @@
     "members": [
      "https://uminomae.github.io/project-design-theory/reader/development.html",
      "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html"
-    ]
+    ],
+    "ground": {
+     "kind": "same-object",
+     "note": "辞書の開発も Love駆動開発でいう開発も同じ開発を語り、意図して進める所を全体と見るか、全体の中の一部と見るかが違う"
+    }
    }
   },
   {
@@ -4578,7 +4634,11 @@
     "members": [
      "https://uminomae.github.io/project-design-theory/reader/management-drivers.html",
      "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html"
-    ]
+    ],
+    "ground": {
+     "kind": "same-object",
+     "note": "The seven driving sources of management studies and Love-Driven Development look at different places of the same thing, what moves a project"
+    }
    }
   },
   {
@@ -4591,7 +4651,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.004",
+   "version": "1.005",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs.html",
@@ -4613,7 +4673,11 @@
     "members": [
      "https://uminomae.github.io/project-design-theory/reader/management-drivers.html",
      "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html"
-    ]
+    ],
+    "ground": {
+     "kind": "same-object",
+     "note": "経営学の七つの駆動源と Love駆動開発は、プロジェクトを動かしているものという同じ対象の、別々の所を見ている"
+    }
    }
   },
   {
@@ -5400,7 +5464,7 @@
    "authorship": "claude-request",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.040",
+   "version": "1.041",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
@@ -5419,7 +5483,11 @@
     "members": [
      "数学の関数",
      "man（コンピュータの命令の説明書）の書き方"
-    ]
+    ],
+    "ground": {
+     "kind": "frame",
+     "note": "コンピュータの命令の説明書の見出しの並びを、数学の関数に当てて、関数ごとの説明書を書く"
+    }
    }
   },
   {
@@ -5920,7 +5988,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.040",
+   "version": "1.041",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
@@ -5936,7 +6004,11 @@
      "ミンツバーグの十の学派",
      "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
      "https://uminomae.github.io/project-design-theory/cs/"
-    ]
+    ],
+    "ground": {
+     "kind": "same-object",
+     "note": "十の学派も、駆動源と創造の流れも、戦略の形づくられ方という同じ象を、どこでどう切るかのスライスとして重ねる"
+    }
    }
   },
   {
@@ -6182,7 +6254,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.066",
+   "version": "1.067",
    "parents": [
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs-en.html",
@@ -6206,7 +6278,11 @@
      "パースの創造的な愛",
      "パースのアブダクション",
      "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
-    ]
+    ],
+    "ground": {
+     "kind": "same-form",
+     "note": "パースの愛とアブダクションの論は、力んでも育たない、形になる前から引き寄せられるなどの所で、Love と呼びたいものと形が近いと読む"
+    }
    }
   },
   {
@@ -6656,7 +6732,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.004",
+   "version": "1.005",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html"
@@ -6672,7 +6748,11 @@
     "members": [
      "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html",
      "https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html"
-    ]
+    ],
+    "ground": {
+     "kind": "same-object",
+     "note": "心理的安全性と人間関係のスキルは、言葉が場に届く同じ通り道を語っていると読む。信頼を置く所は、土台と終わりで逆になる"
+    }
    }
   },
   {
@@ -7436,7 +7516,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.042",
+   "version": "1.043",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -7451,7 +7531,11 @@
     "members": [
      "https://uminomae.github.io/project-design-theory/",
      "https://uminomae.github.io/project-design-theory/reader/c4-model.html"
-    ]
+    ],
+    "ground": {
+     "kind": "frame",
+     "note": "C4 の四つの段と使う人を、このサイトに当て、何が何に入り、どこで動くかを読む"
+    }
    }
   },
   {
@@ -7464,7 +7548,7 @@
    "authorship": "claude-request",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.014",
+   "version": "1.015",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -7517,7 +7601,11 @@
     "members": [
      "https://uminomae.github.io/project-design-theory/",
      "https://uminomae.github.io/project-design-theory/reader/design-patterns.html"
-    ]
+    ],
+    "ground": {
+     "kind": "frame",
+     "note": "ガンマたち四人のデザインパターンの名前とねらいを、このサイトのページの整理・プログラム・論とやり方に当てて読む"
+    }
    }
   },
   {
@@ -7530,7 +7618,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.038",
+   "version": "1.039",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -7795,7 +7883,11 @@
     "members": [
      "https://uminomae.github.io/project-design-theory/",
      "https://uminomae.github.io/project-design-theory/reader/dita.html"
-    ]
+    ],
+    "ground": {
+     "kind": "frame",
+     "note": "DITA の元の型と、そこから足した型を、このサイトの公開ページ一枚ごとの中身の形に当てて読む"
+    }
    }
   },
   {
@@ -7831,7 +7923,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.011",
+   "version": "1.012",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -7846,7 +7938,11 @@
     "members": [
      "ゲームワールドモデル",
      "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type.html"
-    ]
+    ],
+    "ground": {
+     "kind": "frame",
+     "note": "ゲームワールドモデル（この世界の設定資料）という読みの名前を、このサイトのページの種類に当てて読む"
+    }
    }
   },
   {
@@ -7859,7 +7955,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.043",
+   "version": "1.044",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -7875,7 +7971,11 @@
      "https://uminomae.github.io/project-design-theory/reader/site-c4.html",
      "https://uminomae.github.io/project-design-theory/reader/site-uml.html",
      "https://uminomae.github.io/project-design-theory/reader/site-dita.html"
-    ]
+    ],
+    "ground": {
+     "kind": "frame",
+     "note": "pjdhiro の魔導書のたとえの名前を、このサイトのページの種類と、C4・UML・DITA の図の箱に当てて読む"
+    }
    }
   },
   {
@@ -7888,7 +7988,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.027",
+   "version": "1.028",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -7910,7 +8010,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.017",
+   "version": "1.018",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -7936,7 +8036,11 @@
      "https://uminomae.github.io/project-design-theory/reader/site-c4.html",
      "https://uminomae.github.io/project-design-theory/reader/site-uml.html",
      "https://uminomae.github.io/project-design-theory/reader/site-dita.html"
-    ]
+    ],
+    "ground": {
+     "kind": "same-object",
+     "note": "ナレッジタイプ・C4・UML・DITA の四つの見方が、同じこのサイトを、働き・置き場・つながり・中身の形から描いている"
+    }
    }
   },
   {
@@ -7949,7 +8053,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.057",
+   "version": "1.058",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
@@ -8054,7 +8158,11 @@
     "members": [
      "https://uminomae.github.io/project-design-theory/",
      "https://uminomae.github.io/project-design-theory/reader/uml.html"
-    ]
+    ],
+    "ground": {
+     "kind": "frame",
+     "note": "UML の要素と標準の印を、このサイトの論の概念と、ファイル・使われ方・ページどうしの三つの面に当てて読む"
+    }
    }
   },
   {
@@ -8156,7 +8264,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdInquiry",
    "status": "draft",
-   "version": "1.055",
+   "version": "1.056",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
@@ -8176,7 +8284,11 @@
      "カーンバーグたち・新田信也の人格の水準",
      "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
      "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-    ]
+    ],
+    "ground": {
+     "kind": "same-object",
+     "note": "障害の記述・エニアグラム・人格の重さの水準・防衛・発達の段階の論は、心という同じ海の違う所を触っているように見える"
+    }
    }
   },
   {
@@ -8589,7 +8701,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.003",
+   "version": "1.004",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html"
@@ -8605,7 +8717,11 @@
     "members": [
      "https://uminomae.github.io/project-design-theory/reader/trust.html",
      "https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html"
-    ]
+    ],
+    "ground": {
+     "kind": "same-object",
+     "note": "信頼と人間関係のスキルは、言葉が相手に届き信頼が生まれる同じ通り道を、受け取る側と届ける側から語っていると読む"
+    }
    }
   },
   {
@@ -9050,7 +9166,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdSurvey",
    "status": "draft",
-   "version": "1.013",
+   "version": "1.014",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html"
@@ -9063,7 +9179,11 @@
     "members": [
      "https://uminomae.github.io/project-design-theory/reader/witness.html",
      "計算機科学の、自分を扱うプログラムと自己の模型の論"
-    ]
+    ],
+    "ground": {
+     "kind": "same-form",
+     "note": "見ていて見られない自己と、自分を扱うプログラムに、見る者を見る者が要るという後退を止める形が似て見える"
+    }
    }
   },
   {

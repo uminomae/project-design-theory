@@ -15,6 +15,9 @@
   noindex・JSON-LD との照らしは check-public-notices.mjs の stage が、この印を基準にして行う。
 - ページのメタデータの照らし（§10.1 の決まりの表・移行の段 1 で数え始め、段 4 で止める検査に上げた。2026-12-17）。照らすのは、帯の注記「依頼して作りました」と文責の claude-request、
   レビューの台帳（pd/content/reviews.json）のしっくり感と文責の claude-*、帯の「正本」のリンク先が repo にあるか。
+- アダプタの印（§8.7。わけは 2026-12-24・#290）：種類がアダプタのページと雛形は、束ねる約束（pd-adapts-hub）・つなぐもの（pd-adapts-members）・
+  なぜつなげるのか（pd-adapts-ground。「値 | 一行」）を一つずつ持つ。わけの値の一覧（GROUNDS）は、設計図書 §6 の表と同じでなければ止める。
+  アダプタでないページは、わけを持たない。英語版（-en.html）のわけの値は、日本語版と同じ。
 - やり方の紹介の目印 <meta name="pd-page-subject" content="pjdhiro-method">（2026-12-13）を持つページは、
   <body> にも data-page-subject="pjdhiro-method" を持つ。
 
@@ -44,6 +47,8 @@ ROLE_OTHER_ROOTS = ("cs", "as", "ks", "blog")
 OTHER_HIDDEN = ("blog/_template/", "blog/_thumbs-src/")
 # 文責の値（DESIGN-page-kinds.md §4.1。2026-12-17。確かめられないものは Claude の側に置き、pjdhiro の判断が入るたびに書き換える）
 AUTHORSHIPS = {"pjdhiro-view", "pjdhiro-question", "claude-request", "claude-own", "external", "outside"}
+# アダプタの「なぜつなげるのか」の値（DESIGN-page-kinds.md §6。2026-12-24・#290）
+GROUNDS = {"same-object", "same-form", "frame", "same-word"}
 # 値を決めていないページ。決めたら外す（2026-12-16：意識の構造はしまい、転送ページと archive の写しを outside にした）。
 # blog の 5 枚は、検査の対象に入れた（2026-12-18・判断 j8）。値は設計書 §5 の問いで一つに決まらない記事があるので、決まるまで知らせだけ
 ROLE_PENDING = set()
@@ -116,6 +121,34 @@ def role_err(f, s):
     if (place(s) == "vendor") != (r[0] == "ext-lib" and a[0] == "external"):
         return f"{f}：原典の置き場（vendor）と、外部ライブラリ × 文責 external が組になっていない（置き場 {place(s)}・種類 {r[0]}・文責 {a[0]}）"
     return None
+
+
+def adapter_errs(paths):
+    """アダプタの約束・つなぐもの・わけ（§8.7・§6）。paths は REPO からの相対パス。項目のアダプタ（pd-adapts-items）は JSON が持つので、ここでは見ない。"""
+    errs, val = [], {}
+    for rel in paths:
+        s = open(os.path.join(REPO, rel), encoding="utf-8").read()
+        g = metas(s, "pd-adapts-ground")
+        if roles(s) != ["adapter"]:
+            if g:
+                errs.append(f"{rel}：アダプタでないのに、つなぐわけの印（pd-adapts-ground）がある")
+            continue
+        if metas(s, "pd-adapts-items"):
+            continue
+        for k, name in (("pd-adapts-hub", "束ねる約束"), ("pd-adapts-members", "つなぐもの")):
+            v = metas(s, k)
+            if len(v) != 1 or not v[0].strip():
+                errs.append(f"{rel}：アダプタの{name}の印（{k}）が一つでないか、空")
+        kind, _, note = (g[0] if len(g) == 1 else "").partition(" | ")
+        if kind not in GROUNDS or not note.strip():
+            errs.append(f"{rel}：なぜつなげるのかの印（pd-adapts-ground）が一つでないか、「値 | 一行」の形でないか、値が決まりの外（{g}）")
+            continue
+        val[rel] = kind
+    for rel, v in val.items():
+        ja = val.get(re.sub(r"-en(-template)?\.html$", r"\1.html", rel))
+        if ja and ja != v:
+            errs.append(f"{rel}：英語版のつなぐわけの値（{v}）が、日本語版（{ja}）と違う")
+    return errs
 
 
 def other_files():
@@ -349,6 +382,11 @@ def main():
     dp = design_roles("| 置き場 | 印の値 |")
     if dp != PLACES:
         errs.append(f"置き場の値の一覧が、設計図書 §4.0 の表と食い違う（設計図書だけ：{sorted(dp - PLACES)}・検査だけ：{sorted(PLACES - dp)}）")
+    dg = design_roles("| なぜつなげるのか | 印の値 |")
+    if dg != GROUNDS:
+        errs.append(f"つなぐわけの値の一覧が、設計図書 §6 の表と食い違う（設計図書だけ：{sorted(dg - GROUNDS)}・検査だけ：{sorted(GROUNDS - dg)}）")
+    tmpl = sorted(os.path.relpath(t, REPO) for t in glob.glob(os.path.join(REPO, "pd", "scripts", "reader-*-template.html")))
+    errs += adapter_errs([os.path.relpath(os.path.join(ROOT, f), REPO) for f in files()] + other_files() + tmpl)
     warns = []
     for f in other_files():
         e = role_err(f, open(os.path.join(REPO, f), encoding="utf-8").read())

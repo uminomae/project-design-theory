@@ -339,6 +339,27 @@
       "type": "string"
      },
      "description": "約束でつなぐもの。公開のページなら URL、ほかは名。並びに向きは無い"
+    },
+    "ground": {
+     "type": "object",
+     "required": [
+      "kind",
+      "note"
+     ],
+     "description": "<meta name=\"pd-adapts-ground\">。なぜつなげるのか。設計図書 §6",
+     "properties": {
+      "kind": {
+       "enum": [
+        "same-object",
+        "same-form",
+        "frame",
+        "same-word"
+       ]
+      },
+      "note": {
+       "type": "string"
+      }
+     }
     }
    }
   }
