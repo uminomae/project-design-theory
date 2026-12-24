@@ -5399,6 +5399,104 @@
       }
     },
     {
+      "id": "conflict-self-protective",
+      "word": "conflict",
+      "stage": "self-protective",
+      "text": "葛藤は、敵か味方かの力の争いとして受け取られるのかもしれない。心の中で迷うことも、誰かのせいで起きたことに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-oth-3",
+          "sp-def"
+        ]
+      }
+    },
+    {
+      "id": "conflict-conformist",
+      "word": "conflict",
+      "stage": "conformist",
+      "text": "葛藤は、仲間のあいだに起きてはいけないものとして受け取られるのかもしれない。違う意見が出ても、無かったことにするか、上の人に決めてもらおうとするのかもしれない",
+      "basis": {
+        "items": [
+          "conf-def",
+          "conf-boat",
+          "conf-diverse"
+        ]
+      }
+    },
+    {
+      "id": "conflict-expert",
+      "word": "conflict",
+      "stage": "expert",
+      "text": "葛藤は、どちらが正しいかを決める問題として受け取られるのかもしれない。自分の考えへの反対は、自分の全体を責められたように聞こえるのかもしれない",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-crit"
+        ]
+      }
+    },
+    {
+      "id": "conflict-achiever",
+      "word": "conflict",
+      "stage": "achiever",
+      "text": "葛藤は、目標に届くまでに解く問題の一つとして受け取られるのかもしれない。反対の意見も聞けるが、決まらないまま置いておくことは、選びにくいのかもしれない",
+      "basis": {
+        "items": [
+          "ach-trust",
+          "ach-society"
+        ]
+      }
+    },
+    {
+      "id": "conflict-pluralist",
+      "word": "conflict",
+      "stage": "pluralist",
+      "text": "葛藤は、違いが表に現れたものとして、それ自体に関心が向くのかもしれない。どの声にも場を作るうちに、誰も決められなくなることもあるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-diff",
+          "pl-oth-4",
+          "pl-text"
+        ]
+      }
+    },
+    {
+      "id": "conflict-strategist",
+      "word": "conflict",
+      "stage": "strategist",
+      "text": "葛藤は、頼り合う二つの価値の間にいつもある張りとして受け取られるのかもしれない。急いで片方に決めず、相手なりの解き方にも任せるのかもしれない",
+      "basis": {
+        "items": [
+          "st-design",
+          "st-paradox",
+          "st-oth-7"
+        ]
+      }
+    },
+    {
+      "id": "conflict-construct-aware",
+      "word": "conflict",
+      "stage": "construct-aware",
+      "text": "葛藤と名付けて、良い・悪いを決めたくなる自分の癖のほうに、先に気づくのかもしれない。相手の解き方を、限界も見ながら受け容れるのかもしれない",
+      "basis": {
+        "items": [
+          "ca-rules",
+          "ca-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "conflict-unitive",
+      "word": "conflict",
+      "stage": "unitive",
+      "text": "葛藤は、解いたり打ち消したりしなくてもよい、在ることの一部として見届けられるのかもしれない",
+      "basis": {
+        "items": [
+          "un-conflict"
+        ]
+      }
+    },
+    {
       "id": "mind-body-between-self-protective",
       "word": "mind-body-between",
       "stage": "self-protective",
@@ -8342,6 +8440,59 @@
         {
           "stage": "unitive",
           "reading": "interpersonal-skills-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "conflict",
+      "page": "conflict",
+      "lang": "ja",
+      "term": "葛藤",
+      "yomi": "かっとう",
+      "title": "「葛藤」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "葛藤の受け取られ方（推測）"
+      },
+      "notes": [
+        "この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「葛藤」という語の受け取られ方を推測したものです。",
+        "順応とユニティブの行は、ぶつかり合いへの向き合い方をじかに述べた記述を根拠にしています。ほかの行には、人との関わり方・守り方・決め方などの記述も使いました。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。",
+        "推測の列は、同じ行の根拠を葛藤に当てた Claude の推測です。原典にこの形の表はありません。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "conflict-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "conflict-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "conflict-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "conflict-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "conflict-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "conflict-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "conflict-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "conflict-unitive"
         }
       ],
       "kind": "test"
