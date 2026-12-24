@@ -531,6 +531,27 @@
       "zoom_title": "UMLのクラス図"
     },
     {
+      "id": "design-patterns-definition",
+      "page": "design-patterns",
+      "anchor": "READER-design-patterns.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "デザインパターンが何かを、一枚で見せる（今の答えと一旦の定義に合わせる）",
+      "prompt": null,
+      "inputs": [
+        "READER-design-patterns.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-design-patterns-definition.svg",
+      "alt": "中央に「デザインパターン」のクラスがあります。性質は、「中身」（場面・問題・解き方・結果）、「渡し方」（短い名前を付ける）、「出どころ」（建築のパターン・ランゲージ）です。下位の組「何を助けるか」に、「作る」「組み立てる」「振る舞う」が並びます。つながりの線が、「情報処理のデザインパターン」（同じ見方で、情報処理の側の型を探す）へ伸びます。区別の線が、「フレームワーク」（動く土台でなく、使うたびに書く考え方）、「イディオム」（一つの言語の書き方に限らない）、「パターン・ランゲージ」（設計の全部の段を導くまとまりではない）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「多く使うほど良い設計になる、と読まない」。",
+      "caption": "デザインパターンを、問題と解き方の組に付けた名前として見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "デザインパターンのクラス図"
+    },
+    {
       "id": "dita-definition",
       "page": "dita",
       "anchor": "READER-dita.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
@@ -2039,6 +2060,27 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "四つの段と使う人の図"
+    },
+    {
+      "id": "site-design-patterns-uml",
+      "page": "site-design-patterns",
+      "anchor": "READER-site-design-patterns.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-site-design-patterns.md の UML の印と表"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-site-design-patterns.svg",
+      "alt": "«interface» デザインパターンを、このサイトに当てるの図。操作は、ねらい・このサイトで・どのように使っているか・違う所の四つ。使っている 12 のパターンが、点線と白い三角で、この約束を満たす。",
+      "caption": "デザインパターンをこのサイトに当てる約束と、それを満たす 12 のパターン（表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "使っている 12 のパターンの図"
     },
     {
       "id": "site-uml-uml",

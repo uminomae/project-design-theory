@@ -1517,6 +1517,20 @@ PAGES = [
         "flow",
     ),
     (
+        # デザインパターンを、このサイトに当てる（工事中・2026-12-24。「このサイトのページの種類」の子）
+        ROOT / "knowledge/research/site-about/READER-site-design-patterns.md",
+        ROOT / "scripts/reader-site-design-patterns-template.html",
+        ROOT / "reader/site-design-patterns.html",
+        "flow",
+    ),
+    (
+        # デザインパターンとは（工事中・2026-12-24）。このサイトへの当てはめは site-design-patterns.html
+        ROOT / "knowledge/research/design-patterns/READER-design-patterns.md",
+        ROOT / "scripts/reader-design-patterns-template.html",
+        ROOT / "reader/design-patterns.html",
+        "flow",
+    ),
+    (
         # C4 モデルとは（工事中）。四つの見方の概念ページ（標準・自作ライブラリ）。このサイトへの当てはめは
         # site-c4.html、目次は site-architecture.html（2026-12-17）
         ROOT / "knowledge/research/c4-model/READER-c4-model.md",

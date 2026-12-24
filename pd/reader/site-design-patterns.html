@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/site-design-patterns.html を直接編集しないでください。
+  正本:   knowledge/research/site-about/READER-site-design-patterns.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - このサイトで、デザインパターンはどこでどのように使われているか（2026-12-24。「このサイトのページの種類」の子。四つの見方の一つ）
+  - 工事中は noindex（llms.txt・llms-full.txt では工事中の節に並ぶ）。外すときは、sitemap.xml に入れ、llms の検索に出す節へ移す
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  この文書は「このサイトで、デザインパターンはどこでどのように使われているか」です。デザインパターンとこのサイトの関わりを、書き手が知識を整理する・書き手がプログラムを書く・読み手が中身をパターンとして読む、の三つの視点に分け、23 のパターンをどこでどのように使っているかを示す。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="docs">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="adapter">
+    <meta name="pd-dita-type" content="pdSiteGuide">
+    <meta name="pd-dita-note" content="読む：このサイトの作りを、デザインパターンの名前で説明する。23 の一覧と判断の基準は内側の pdFrameworkMap">
+    <meta name="pd-adapts-hub" content="デザインパターンを、このサイトに当てる">
+    <meta name="pd-adapts-members" content="index.html | reader/design-patterns.html">
+    <meta name="robots" content="noindex">
+    <title>このサイトで、デザインパターンはどこでどのように使われているか | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/site-design-patterns.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="デザインパターンとこのサイトの関わりを、書き手が知識を整理する・書き手がプログラムを書く・読み手が中身をパターンとして読む、の三つの視点に分け、23 のパターンをどこでどのように使っているかを示す。">
+    <meta property="og:title" content="このサイトで、デザインパターンはどこでどのように使われているか">
+    <meta property="og:description" content="デザインパターンとこのサイトの関わりを、書き手が知識を整理する・書き手がプログラムを書く・読み手が中身をパターンとして読む、の三つの視点に分け、23 のパターンをどこでどのように使っているかを示す。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/site-design-patterns.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="このサイトで、デザインパターンはどこでどのように使われているか">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-24">
+    <meta property="article:modified_time" content="2026-12-24">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "このサイトで、デザインパターンはどこでどのように使われているか",
+          "description": "デザインパターンとこのサイトの関わりを、書き手が知識を整理する・書き手がプログラムを書く・読み手が中身をパターンとして読む、の三つの視点に分け、23 のパターンをどこでどのように使っているかを示す。",
+          "keywords": "デザインパターン, GoF, Facade, Adapter, ページの種類, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/site-design-patterns.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/site-design-patterns.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-24",
+          "dateModified": "2026-12-24",
+                    "about": [{"@type": "Thing", "name": "このサイトで、デザインパターンはどこでどのように使われているか"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "サイトの作り手。見方を立て、採否を判定する"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「このサイトで、デザインパターンはどこでどのように使われているか」です。デザインパターンとこのサイトの関わりを、書き手が知識を整理する・書き手がプログラムを書く・読み手が中身をパターンとして読む、の三つの視点に分け、23 のパターンをどこでどのように使っているかを示す。文責は Claude。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>図と表は AI（Claude。モデルの記録はありません）が書いています。</b>最終更新：2026-12-24<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/READER-site-design-patterns.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>このサイトで、デザインパターンはどこでどのように使われているか <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="sdp-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の問いに Claude がページとプログラムを調べて答え、デザインパターンとこのサイトをつなぎ、パターンの名前でこのサイトの作りを読み替えています。</p>
+<p>問い：このサイトで、デザインパターンはどこでどのように使われているのでしょうか。</p>
+<p>今のところの答え：書き手は、知識の整理とプログラムの二つで使っています。読者は、心や創造にくり返し出てくるものを、名前の付いた形で読めます。</p>
+<p>骨格：混ざりやすい三つの視点を分け、23 の一覧を置いてから、知識の整理・プログラム・読む中身の順に実物を見て、収まらない所へ進みます。</p>
+</div>
+
+<p>デザインパターンそのものの説明と来歴は、別のページにあります。</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="design-patterns.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">デザインパターンとは</span><span class="reader-linkcard__sub">くり返し出会う設計の問題と、その解き方の組に、名前を付けたもの。定義・言われ方・来歴</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-patterns.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="site-architecture.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトのページの種類</span><span class="reader-linkcard__sub">ページの種類と、このサイトをいくつかの見方で読むページへ案内します</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-architecture.html</span></span>
+</a>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>このサイトで、デザインパターンはどこでどのように使われているのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>デザインパターンは、くり返し出会う設計の問題と、その解き方の組に、名前を付けたものです。ここでは、ガンマたち四人がまとめた 23 のパターンを、このサイトに当てました。</p>
+<p>このサイトでは、デザインパターンの話が三つ重なっています。書き手が知識を整理するために使う話、書き手がサイトのプログラムを書くときの話、読者がこのサイトの中身をパターンとして読む話です。章も、この三つに分けています。</p>
+<p>設計で名を当てているのは、目次の Facade と、一般の概念や外の論をつなぐ Adapter の二つです。ほかの十は、困りごとを一つずつ解いたあとで見ると、パターンと同じ形になっていたものです。</p>
+<p>名前が分かると、このサイトの作りを、ソフトウェアで知られた形を手がかりに読めます。</p>
+</div>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="混ざりやすい三つの視点" open><summary><h2 class="sec-h2">混ざりやすい、三つの視点</h2></summary><div class="secbody">
+
+
+<p><a id="sdp-views"></a>このサイトは、設計の仕方を伝えるガイドです。そのガイドも、書き手が設計しています。このため、「設計」という言葉が、三つの層に出てきます。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>層</th><th>誰が</th><th>何を設計するか、伝えるか</th></tr></thead><tbody><tr><td data-label="層">使う</td><td data-label="誰が">読者</td><td data-label="何を設計するか、伝えるか">自分のプロジェクトを設計する</td></tr><tr><td data-label="層">伝える</td><td data-label="誰が">このサイトの中身</td><td data-label="何を設計するか、伝えるか">プロジェクトの設計の仕方を伝える</td></tr><tr><td data-label="層">作る</td><td data-label="誰が">書き手</td><td data-label="何を設計するか、伝えるか">伝えるためのガイド、つまりこのサイトを設計する</td></tr></tbody></table></div></div></div>
+
+<p>デザインパターンは、伝える層にも、作る層にも出てきます。作る層は、知識の整理とプログラムの二つに分かれるので、視点は三つになります。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>視点</th><th>層</th><th>誰が、何のために</th><th>パターンの形をしているもの</th><th>例</th></tr></thead><tbody><tr><td data-label="視点"><b>① 知識を整理する</b></td><td data-label="層">作る</td><td data-label="誰が、何のために">書き手が、情報と知識を、見つけやすく、使いやすく並べるため</td><td data-label="パターンの形をしているもの">ページの役割と、ページどうしのつながり</td><td data-label="例">目次は Facade、外の論をつなぐページは Adapter</td></tr><tr><td data-label="視点"><b>② プログラムを書く</b></td><td data-label="層">作る</td><td data-label="誰が、何のために">書き手が、ページを組み立て、画面を動かすため</td><td data-label="パターンの形をしているもの">プログラムの部品と、部品どうしのやりとり</td><td data-label="例">ほかのページの一節を開く小窓は Proxy</td></tr><tr><td data-label="視点"><b>③ パターンとして読む</b></td><td data-label="層">伝える</td><td data-label="誰が、何のために">読者が、くり返し出てくるものと、その名前を知って、自分の場面で使うため</td><td data-label="パターンの形をしているもの">ページに書いてある中身</td><td data-label="例">負債の形、創造の5段階</td></tr></tbody></table></div></div></div>
+
+<p>①と②は、このサイトの作り方の話です。③は、このサイトに書いてあることの話です。③で読んだものを、読者が自分のプロジェクトで使うと、使う層へ渡ります。</p>
+<p><a href="debt-shapes.html">負債の形を、技術・経営・心・理解に当てるページ</a>を例に、同じ一枚を三つの視点で見ると、次のようになります。</p>
+<ul>
+<li><strong>①で見ると、Adapter です。</strong> 技術・経営・心の別々の論を、「負債の形」という同じ欄で読めるようにつないでいます。</li>
+<li><strong>②で見ると、Builder と Decorator と Iterator が働いています。</strong> 原稿から組み立てられ、概要の枠が重なり、「前へ・次へ」が付いています。</li>
+<li><strong>③で見ると、パターンの名前は「負債の形」です。</strong> 後に回した差が積もり、圧のかかる場面で表に出るという、くり返し起きることを読みます。</li>
+</ul>
+<p>Adapter や Builder は、GoF の 23 にある名前です。「負債の形」は、23 には無い、このサイトの中身の側の名前です。</p>
+</div></details><details class="sec" id="23-のパターンの一覧" open><summary><h2 class="sec-h2">23 のパターンの一覧</h2></summary><div class="secbody">
+
+
+<div><p>①②③の番号は、前の章の三つの視点です。①は知識の整理、②はプログラム、③は読む中身を指します。</p><p>23 のうち、使っているものが 12、一部だけ重なるものが 10、使っていないものが 1 です。</p></div>
+
+<h3 id="視点を替えると合い方が変わる">視点を替えると、合い方が変わる</h3>
+<p>同じ名前でも、ある視点では合い、別の視点ではずれます。次の四つは、その例です。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>名前</th><th>① 知識の整理</th><th>② プログラム</th><th>③ 読む中身</th></tr></thead><tbody><tr><td data-label="名前">Facade</td><td data-label="① 知識の整理">合う。目次が、たくさんのページの入口になる</td><td data-label="② プログラム">ずれる。目次は、プログラムの部品をまとめる窓口ではない</td><td data-label="③ 読む中身">当てていない</td></tr><tr><td data-label="名前">Adapter</td><td data-label="① 知識の整理">合う。外の論を、このサイトの切り口につなぐ</td><td data-label="② プログラム">ずれる。このページも、ほかのページと同じ手順で組み立てている</td><td data-label="③ 読む中身">当てていない</td></tr><tr><td data-label="名前">Strategy</td><td data-label="① 知識の整理">合う。このサイトを読む見方が、いくつかある</td><td data-label="② プログラム">合う。図の名前で、描き方を取り替える</td><td data-label="③ 読む中身">代わりのやり方を読む所では合う。駆動源に当てると、選んで差し替えるものに見えて、ずれる</td></tr><tr><td data-label="名前">State</td><td data-label="① 知識の整理">当てていない</td><td data-label="② プログラム">一部だけ合う。「〜とは」のページの部品は、工事中かどうかで、図での見え方が変わる</td><td data-label="③ 読む中身">一部だけ合う。創造の5段階は、どの語で見えるかで問いが変わるが、五つは同時に走る</td></tr></tbody></table></div></div></div>
+
+<p>このため、下の一覧の「使っている」「一部だけ重なる」は、番号の視点から見たときの分け方です。別の視点から見ると、分け方も変わります。</p>
+<h3 id="使っている-12">使っている 12</h3>
+<div><p>初めの二つは、設計で名を当てると決めてあるものです。残りの十は、名は当てていませんが、同じ形で動いています。</p></div>
+
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>パターン</th><th>ねらい</th><th>このサイトで</th><th>どのように使っているか</th><th>違う所・限り</th></tr></thead><tbody><tr><td data-label="パターン">Facade</td><td data-label="ねらい">込み入った中身に、使いやすい一つの入口を付ける</td><td data-label="このサイトで">① 目次のページ。例：<a href="shelf-mind.html">心の動きを見るページ</a></td><td data-label="どのように使っているか">並べるページと、なぜそこへ行くかを書く</td><td data-label="違う所・限り">道を示すまでで、読み進めるのは読者</td></tr><tr><td data-label="パターン">Adapter</td><td data-label="ねらい">口の合わないものを、使う側が求める口に変える</td><td data-label="このサイトで">① 一般の概念や外の論をつなぐページ。例：<a href="mintzberg-schools.html">ミンツバーグの学派</a></td><td data-label="どのように使っているか">元の概念を書き換えずに、このサイトでの解釈と関連を結び付ける</td><td data-label="違う所・限り">見つからない。定義のとおり</td></tr><tr><td data-label="パターン">Proxy</td><td data-label="ねらい">本物の代わりに立ち、要るときに本物へつなぐ</td><td data-label="このサイトで">② ほかのページの一節を開く<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/src/reader-peek.js">小窓</a></td><td data-label="どのように使っているか">押されて初めて、相手のページを読みに行く</td><td data-label="違う所・限り">本物と同じ口は持たず、一節だけを見せる</td></tr><tr><td data-label="パターン">Mediator</td><td data-label="ねらい">物どうしのやりとりを、一つの仲立ちに集める</td><td data-label="このサイトで">② HOME の<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/src/app/modal-router.js">窓の開け閉め</a></td><td data-label="どのように使っているか">概要・検索・スライドなどの窓を、一つの係が預かる</td><td data-label="違う所・限り">HOME だけ</td></tr><tr><td data-label="パターン">Observer</td><td data-label="ねらい">一つが変わったら、見ているものへ知らせる</td><td data-label="このサイトで">② 欠損駆動思考のページの<a href="https://github.com/uminomae/project-design-theory/blob/main/ks/src/i18n.js">言語の切り替え</a></td><td data-label="どのように使っているか">合図が一つ出て、聞いている部品が自分の文字を替える</td><td data-label="違う所・限り">合図を聞くのは、同じページの部品だけ</td></tr><tr><td data-label="パターン">Strategy</td><td data-label="ねらい">やり方を、取り替えられる部品にする</td><td data-label="このサイトで">① <a href="site-architecture.html">このサイトを読む見方</a><br>② 動く図の<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/src/reader-microworlds.js">対応表</a><br>③ やり方のページの代替案</td><td data-label="どのように使っているか">同じ目的に、いくつかのやり方を並べ、場面に合うものを使う</td><td data-label="違う所・限り">②は書き手が、①と③は読者が選ぶ</td></tr><tr><td data-label="パターン">Decorator</td><td data-label="ねらい">元を変えずに、外から機能を足す</td><td data-label="このサイトで">② ページの<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/scripts/build-reader-lp.py">組み立て</a>の仕上げ</td><td data-label="どのように使っているか">概要の枠や前後の案内を、一つずつ重ねる</td><td data-label="違う所・限り">組み立てのときに付き、読者は外せない</td></tr><tr><td data-label="パターン">Builder</td><td data-label="ねらい">組み立ての手順と、出来上がりの姿を分ける</td><td data-label="このサイトで">② 原稿からページを作る<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/scripts/build-reader-lp.py">手順</a></td><td data-label="どのように使っているか">同じ手順に、ページごとの原稿とひな形を渡す</td><td data-label="違う所・限り">取り替えるのは材料で、組み立てる係は一つ</td></tr><tr><td data-label="パターン">Interpreter</td><td data-label="ねらい">小さな言語の文法を決め、文を読み解く</td><td data-label="このサイトで">② 定義の図を描く<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/scripts/uml_class_marks.py">プログラム</a></td><td data-label="どのように使っているか">原稿の決まった書き方の一行を、図にする</td><td data-label="違う所・限り">一行ずつ読み、文の中に文は入らない</td></tr><tr><td data-label="パターン">Prototype</td><td data-label="ねらい">見本を複製し、手を加えて作る</td><td data-label="このサイトで">② 別のページの一節を<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/src/reader-import.js">写す小窓</a></td><td data-label="どのように使っているか">写しの番号を外し、リンクを直して見せる</td><td data-label="違う所・限り">写す働きは、ブラウザのものを借りる</td></tr><tr><td data-label="パターン">Memento</td><td data-label="ねらい">ある時の状態を取っておき、後で戻す</td><td data-label="このサイトで">② HOME の窓と、ブラウザの「戻る」</td><td data-label="どのように使っているか">どの窓を開いているかを、ページの住所に書いておく</td><td data-label="違う所・限り">住所は誰でも読め、人に渡せる</td></tr><tr><td data-label="パターン">Iterator</td><td data-label="ねらい">中の作りを見せずに、順にたどらせる</td><td data-label="このサイトで">② ページの終わりの「前へ・次へ」</td><td data-label="どのように使っているか">棚の並びから、前後を取り出して置く</td><td data-label="違う所・限り">棚に載るページだけに出る</td></tr></tbody></table></div></div></div>
+
+<details id="fig-site-design-patterns-uml-props" data-peek hidden><summary>使っている 12 のパターンの図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（«interface» と、それを満たす Realization）</li>
+<li>ページの種類（ナレッジタイプ）：アダプタ（adapter）</li>
+<li>約束（«interface»）の名：「デザインパターンを、このサイトに当てる」</li>
+<li>操作：「ねらい」「このサイトで」「どのように使っているか」「違う所・限り」</li>
+<li>約束を満たすもの：「Facade」「Adapter」「Proxy」「Mediator」「Observer」「Strategy」「Decorator」「Builder」「Interpreter」「Prototype」「Memento」「Iterator」</li>
+<li>読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>使っている 12 のパターンの図</b> <a class="info-i" href="#fig-site-design-patterns-uml-props" aria-label="使っている 12 のパターンの図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-site-design-patterns-uml" data-zoom data-zoom-title="使っている 12 のパターンの図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 830" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» デザインパターンを、このサイトに当てるの図。操作は、ねらい・このサイトで・どのように使っているか・違う所の四つ。使っている 12 のパターンが、点線と白い三角で、この約束を満たす。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="380" y="20" width="440" height="220" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
+<text x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">デザインパターンを、このサイトに当てる</text>
+<line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
+<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">ねらい()</text>
+<text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">このサイトで()</text>
+<text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">どのように使っているか()</text>
+<text x="398" y="224" font-size="18" text-anchor="start" fill="#0f172a">違う所・限り()</text>
+<path d="M600.0,256 L600.0,738.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<path d="M540.0,338.0 L600.0,338.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="220.0" y="310" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="380.0" y="345" font-size="18" text-anchor="middle" fill="#0f172a">Facade</text>
+<path d="M660.0,338.0 L600.0,338.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="310" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="820.0" y="345" font-size="18" text-anchor="middle" fill="#0f172a">Adapter</text>
+<path d="M540.0,418.0 L600.0,418.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="220.0" y="390" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="380.0" y="425" font-size="18" text-anchor="middle" fill="#0f172a">Proxy</text>
+<path d="M660.0,418.0 L600.0,418.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="390" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="820.0" y="425" font-size="18" text-anchor="middle" fill="#0f172a">Mediator</text>
+<path d="M540.0,498.0 L600.0,498.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="220.0" y="470" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="380.0" y="505" font-size="18" text-anchor="middle" fill="#0f172a">Observer</text>
+<path d="M660.0,498.0 L600.0,498.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="470" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="820.0" y="505" font-size="18" text-anchor="middle" fill="#0f172a">Strategy</text>
+<path d="M540.0,578.0 L600.0,578.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="220.0" y="550" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="380.0" y="585" font-size="18" text-anchor="middle" fill="#0f172a">Decorator</text>
+<path d="M660.0,578.0 L600.0,578.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="550" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="820.0" y="585" font-size="18" text-anchor="middle" fill="#0f172a">Builder</text>
+<path d="M540.0,658.0 L600.0,658.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="220.0" y="630" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="380.0" y="665" font-size="18" text-anchor="middle" fill="#0f172a">Interpreter</text>
+<path d="M660.0,658.0 L600.0,658.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="630" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="820.0" y="665" font-size="18" text-anchor="middle" fill="#0f172a">Prototype</text>
+<path d="M540.0,738.0 L600.0,738.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="220.0" y="710" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="380.0" y="745" font-size="18" text-anchor="middle" fill="#0f172a">Memento</text>
+<path d="M660.0,738.0 L600.0,738.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="710" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="820.0" y="745" font-size="18" text-anchor="middle" fill="#0f172a">Iterator</text>
+<path d="M590.0,256 L600.0,240 L610.0,256 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="600.0" y="810" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、表の一行ずつ</text>
+</svg>
+<figcaption>デザインパターンをこのサイトに当てる約束と、それを満たす 12 のパターン（表から描いた図）</figcaption>
+</figure>
+
+<h3 id="一部だけ重なる-10">一部だけ重なる 10</h3>
+<div><p>同じ所はありますが、「使っている」と言うと、取り違えやすいものです。</p><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>パターン</th><th>ねらい</th><th>似ている所</th><th>違う所</th></tr></thead><tbody><tr><td data-label="パターン">Bridge</td><td data-label="ねらい">抽象と実装を離し、別々に変えられるようにする</td><td data-label="似ている所">① 「〜とは」のページ。語は名前だけで、中身はいくつもの論にあると見る</td><td data-label="違う所">一つをつなぐのでなく、いくつも並べて見せる</td></tr><tr><td data-label="パターン">State</td><td data-label="ねらい">中の状態が変わると、振る舞いも変わる</td><td data-label="似ている所">②③ <a href="creation-framework.html">創造の5段階</a>。どの語で見えるかで、立てる問いが変わる</td><td data-label="違う所">五つは同時に走り、境目がはっきりしない</td></tr><tr><td data-label="パターン">Composite</td><td data-label="ねらい">部分と全体を、同じように扱う</td><td data-label="似ている所">③ 5段階の入れ子。長い時間も短い時間も、同じ五つの語で見る</td><td data-label="違う所">一度に見る範囲は、一つに決める</td></tr><tr><td data-label="パターン">Template Method</td><td data-label="ねらい">手順の骨格を決め、一部の段を下位に任せる</td><td data-label="似ている所">① 「〜とは」のページの様式。骨格は同じで、中身をページごとに埋める</td><td data-label="違う所">決めるのは手順でなく、部品の有無と順</td></tr><tr><td data-label="パターン">Flyweight</td><td data-label="ねらい">共有して、たくさんの細かな物を支える</td><td data-label="似ている所">① 一か所に書いて、多くのページから呼ぶ説明。例：<a href="stage-descriptions.html#stage-features">段階の特徴</a></td><td data-label="違う所">ねらいは量の節約でなく、食い違いを防ぐこと</td></tr><tr><td data-label="パターン">Singleton</td><td data-label="ねらい">一つしか作らせない</td><td data-label="似ている所">② 頭のメニューの<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/src/site-bar.js">見た目の指定</a>。二度は足さない</td><td data-label="違う所">足す側が確かめているだけで、二つ目も作れる</td></tr><tr><td data-label="パターン">Command</td><td data-label="ねらい">頼みごとを物にして、溜めたり記録したりする</td><td data-label="似ている所">② HOME の<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/src/app/events.js">ボタンと働きの対応表</a></td><td data-label="違う所">溜めたり、取り消したりはしない</td></tr><tr><td data-label="パターン">Visitor</td><td data-label="ねらい">要素の作りを変えずに、新しい操作を足す</td><td data-label="似ている所">② 全ページを巡って、数える・確かめる道具</td><td data-label="違う所">見方ごとの印を、ページに書き足している</td></tr><tr><td data-label="パターン">Chain of Responsibility</td><td data-label="ねらい">受け持てる相手に当たるまで、順に渡す</td><td data-label="似ている所">② 印から、図の描き方を選ぶ<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/scripts/uml_form_marks.py">所</a></td><td data-label="違う所">一つの関数の中で確かめ、受け手はつながらない</td></tr><tr><td data-label="パターン">Abstract Factory</td><td data-label="ねらい">組になる部品を、そろえて作る</td><td data-label="似ている所">② 日本語と英語の、案内の言葉の組</td><td data-label="違う所">言葉の表を引くだけで、作る係は分かれていない</td></tr></tbody></table></div></div></div>
+
+<h3 id="使っていない-1">使っていない 1</h3>
+<div><p>Factory Method は、何を作るかの判断を下位に任せるパターンです。当たるものは見つかりませんでした。</p></div>
+
+</div></details><details class="sec" id="①-書き手が知識を整理するために使う" open><summary><h2 class="sec-h2">① 書き手が、知識を整理するために使う</h2></summary><div class="secbody">
+
+
+<p>ここでは、パターンの形をしているのは、プログラムではなくページの役割です。このサイトには二百を超える読み物があり、どのページに何を受け持たせるかを、書き手が決めています。</p>
+<h3 id="facadeたくさんのページに一つの入口を付ける">Facade：たくさんのページに、一つの入口を付ける</h3>
+<p>読みたいことは決まっていても、どのページにあるかは、初めての読者には分かりません。<a href="shelf-mind.html">心の動きを見るページ</a>のような目次は、並べるページと、なぜそこへ行くかを書き、中身は先のページに任せます。</p>
+<p>中のページをじかに開けることも、Facade と同じです。違うのは、目次が道を示すまでで、その先を読み進めるのが読者だという所です。</p>
+<h3 id="adapter一般の概念や外の論をこのサイトで扱えるようにつなぐ">Adapter：一般の概念や外の論を、このサイトで扱えるようにつなぐ</h3>
+<p>一般の概念や外の論は、このサイトの見方に合わせて作られたものではないので、そのままでは、このサイトの話の中で使えません。アダプタのページは、元の概念には手を入れず、このサイトでの解釈と、ほかの概念との関連を結び付けます。このページも、その一枚です。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>Adapter の役</th><th>このサイトでは</th><th>例</th></tr></thead><tbody><tr><td data-label="Adapter の役">使う側（Client）</td><td data-label="このサイトでは">このサイトの論とページ</td><td data-label="例">Love駆動開発と、創造の流れ</td></tr><tr><td data-label="Adapter の役">求める口（Target）</td><td data-label="このサイトでは">このサイトの切り口</td><td data-label="例">何に動かされ、創造の流れのどこを見ているか</td></tr><tr><td data-label="Adapter の役">元のもの（Adaptee）</td><td data-label="このサイトでは">一般の概念や、外の論。書き換えない</td><td data-label="例">ミンツバーグの十の学派</td></tr><tr><td data-label="Adapter の役">つなぐもの（Adapter）</td><td data-label="このサイトでは">解釈と関連を結び付けるページ</td><td data-label="例"><a href="mintzberg-schools.html">ミンツバーグの学派のページ</a></td></tr></tbody></table></div></div></div>
+
+<h3 id="strategy同じサイトを読む見方をいくつか用意する">Strategy：同じサイトを読む見方を、いくつか用意する</h3>
+<p>「このサイトは、どんな作りか」という同じ問いに、<a href="site-c4.html">C4 モデル</a>・<a href="site-uml.html">UML</a>・<a href="site-dita.html">DITA</a> などの見方で答えるページを、別々に用意しています。読者は、知りたいことに合う見方を選べます。</p>
+<h3 id="bridge-と一般の語のページ">Bridge と、一般の語のページ</h3>
+<p><a href="defense-mechanisms.html">心理的防衛機制とは</a>のような一般の語のページは、語は名前だけで、その中身はさまざまな論にある、という見方で書いています。名前と中身を別々に置く所が、抽象と実装を離す Bridge に似ています。</p>
+<p>Bridge は、動くときに実装を一つつなぎます。一般の語のページは、いくつもの論を並べて見せ、どれか一つを正解としてつなぐことはしません。</p>
+</div></details><details class="sec" id="②-書き手がサイトのプログラムを書くために使う" open><summary><h2 class="sec-h2">② 書き手が、サイトのプログラムを書くために使う</h2></summary><div class="secbody">
+
+
+<p>ここでは、パターンの形をしているのは、プログラムの部品です。ページに何が書いてあるかには関わりません。GoF の本が見ていたソフトウェアの設計に、いちばん近い使い方です。</p>
+<p>次の十は、初めからパターンを選んで書いたものではなく、名は後から当てています。</p>
+<h3 id="builder同じ手順で違うページを組み立てる">Builder：同じ手順で、違うページを組み立てる</h3>
+<p>一枚ごとに原稿とひな形を渡すと、同じ手順でページができます。頭の帯や目次の決まりを変えるときは、手順の側を直して作り直せば、どのページにもそろって入ります。</p>
+<h3 id="decorator出来たページに一つずつ重ねる">Decorator：出来たページに、一つずつ重ねる</h3>
+<p>組み立ての仕上げでは、出来たページを受け取り、何かを足して返す係が続けて働きます。概要の枠、LLM への申し送り、前後の案内が、順に重なります。どれも「ページを受けて、ページを返す」形なので、続けて重ねられます。</p>
+<h3 id="interpreter一行の印を読み解いて図にする">Interpreter：一行の印を読み解いて、図にする</h3>
+<p>「〜とは」のページにある定義の図は、手で描いていません。原稿に「この語には、こういう性質がある」という決まった書き方の一行を置くと、プログラムがそれを読み解いて図にします。文章を直すときに、図の材料も同じ場所で直せます。</p>
+<h3 id="proxy押したときに初めて取りに行く">Proxy：押したときに、初めて取りに行く</h3>
+<p><a href="mind-state-words.html">心の状態で言葉はどう誤解されるのか</a>には、ほかのページの一節を小窓で開くリンクがたくさんあります。全部を先に読み込むと、ページは重くなります。小窓は、押されたときに初めて相手のページを読みに行き、そのページを開いているあいだは、二度目から取り直しません。</p>
+<h3 id="prototype元の一節を写して手を加える">Prototype：元の一節を写して、手を加える</h3>
+<p><a href="creation-framework-use.html">創造の現状分析フレームワークのやり方</a>では、五つの語の説明を小窓で読めます。説明を書いてあるのは、別のページの一か所だけです。小窓は、その一節を写し、番号を外し、リンクの行き先を直してから見せます。元の一節は変わりません。</p>
+<h3 id="strategy図の名前で描き方を取り替える">Strategy：図の名前で、描き方を取り替える</h3>
+<p><a href="euler-formula.html">オイラーの式とは</a>のような数学のページには、触って動かせる図があります。原稿に書くのは図の名前だけで、対応表が、名前から描き方を引きます。描き方はどれも同じ呼び方で動くので、新しい図を足しても、ほかの図は直さずに済みます。</p>
+<h3 id="mediator窓の開け閉めを一つの係に集める">Mediator：窓の開け閉めを、一つの係に集める</h3>
+<p>HOME には、概要・検索・進め方・スライドなど、いくつもの窓があります。窓どうしがじかにやりとりすると、窓が増えるたびに、ほかの窓も直すことになります。そこで、一つの係が全部の窓を預かり、開け閉めと、言語を切り替えたときの読み直しを受け持ちます。</p>
+<h3 id="memento前に開いていた窓へ戻る">Memento：前に開いていた窓へ戻る</h3>
+<p>HOME で窓を開くと、どの窓かがページの住所（URL）に書かれます。ブラウザの「戻る」を押すと、係が住所を読み、その時の窓の姿に戻します。</p>
+<p>本来の Memento は、取っておいた中身をほかから見えなくします。住所は誰でも読めるので、その窓が開いた状態のまま、人に渡すこともできます。</p>
+<h3 id="observer言語が変わったことをみんなに知らせる">Observer：言語が変わったことを、みんなに知らせる</h3>
+<p><a href="../ks/">欠損駆動思考のページ</a>では、日本語と英語を、その場で切り替えられます。切り替えると合図が一つ出て、それを聞いている部品が、自分の受け持つ文字を替えます。合図を出す側は、誰が聞いているかを知りません。</p>
+<p>HOME では、同じ切り替えを Mediator の係がまとめて受けています。同じ困りごとに、二つの解き方が使われています。</p>
+<h3 id="iterator棚に戻らずに次へ進む">Iterator：棚に戻らずに、次へ進む</h3>
+<p>読み終えたページの下に、「前へ」と「次へ」があります。どの棚の何番目にいるかを読者が覚えていなくても、並びをたどれます。前後は、ページを組み立てるときに、棚の並びから取り出しています。</p>
+</div></details><details class="sec" id="③-読み手が中身をパターンとして読む" open><summary><h2 class="sec-h2">③ 読み手が、中身をパターンとして読む</h2></summary><div class="secbody">
+
+
+<p><a id="sdp-own"></a>ここでは、パターンは作り方ではなく、読む中身です。このサイトには、くり返し出てくるものを見つけ、名前を付けて書き出しているページがあります。</p>
+<p>GoF の 23 そのものの説明は「<a href="design-patterns.html">デザインパターンとは</a>」にあります。この章のページが書いているのは、ソフトウェアの設計ではなく、心や創造や組織に、くり返し出てくるものです。</p>
+<h3 id="名前を付けて書き出しているページ">名前を付けて、書き出しているページ</h3>
+<p>ガンマたち四人は、設計のうまい人は、たくさんの経験に頼っていると見ていました（<a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">1993 年の論文</a> 1 頁）。経験が名前の付いた形で置いてあれば、次の人は、同じことを一から見つけ直さずに済みます。次のページは、同じことをしようとしているように見えます。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>ページ</th><th>くり返し出てくるもの</th><th>付いている名前</th><th>パターンと比べると</th></tr></thead><tbody><tr><td data-label="ページ"><a href="creation-framework.html">創造の現状分析フレームワークとは</a></td><td data-label="くり返し出てくるもの">物事が生まれる動き。pjdhiro が 25 年使ってきた感覚を、言葉にしたもの</td><td data-label="付いている名前">場・波・縁・渦・束</td><td data-label="パターンと比べると">どこで何が起きているかを見る語で、解き方は、<a href="creation-framework-use.html">やり方のページ</a>が受け持つ</td></tr><tr><td data-label="ページ"><a href="debt-shapes.html">負債の形を、技術・経営・心・理解に当てる</a></td><td data-label="くり返し出てくるもの">後に回した差が積もり、圧のかかる場面で表に出る</td><td data-label="付いている名前">負債の形</td><td data-label="パターンと比べると">問題の形が中心で、返し方は表の一つの欄に短く書いてある</td></tr><tr><td data-label="ページ"><a href="defense-mechanisms.html">心理的防衛機制とは</a></td><td data-label="くり返し出てくるもの">心が、不安や苦痛から自分を守る動き</td><td data-label="付いている名前">投影・抑圧など。心理学の研究が付けた名前</td><td data-label="パターンと比べると">多くは無意識の動きで、選んで使う解き方ではない</td></tr><tr><td data-label="ページ"><a href="psyche-effectuation.html">エフェクチュエーションを実際にやるときの、細かな知識</a></td><td data-label="くり返し出てくるもの">先の読めない場面での、事業の始め方</td><td data-label="付いている名前">手中の鳥など五つの原則。外の論の名前</td><td data-label="パターンと比べると">このサイトが足しているのは、原則を使うときの問いと、知識の在りか</td></tr><tr><td data-label="ページ"><a href="information-processing-patterns.html">情報処理のデザインパターン</a></td><td data-label="くり返し出てくるもの">情報を受けて、変えて、渡すやり方</td><td data-label="付いている名前">受けて解く・変える・選ぶ、など</td><td data-label="パターンと比べると">名前だけを先に並べた、工事中のページ</td></tr></tbody></table></div></div></div>
+
+<p>名前には、このサイトで付けたものと、外の論から借りたものがあります。初めからデザインパターンとして書いているのは、最後の一枚だけです。</p>
+<p>四人の一覧に入ったのは、実際に使われて、うまくいったものでした（<a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">1993 年の論文</a> 2 頁）。上のページの名前が、ほかの人の場面でも役に立つかは、ページごとに確かめている途中です。</p>
+<h3 id="strategy同じ目的のいくつかのやり方を読む">Strategy：同じ目的の、いくつかのやり方を読む</h3>
+<p>やり方のページには、章の中で代わりのやり方を示している所があります。<a href="psyche-asis.html">心の現状分析手法</a>の、照らし合わせる章には、エニアグラムを使うやり方と、簡易版として発達の段階を見るやり方が並んでいます。読者は、手元の材料に合うほうを選べます。</p>
+<h3 id="論の中身が23-のパターンと似て見える所">論の中身が、23 のパターンと似て見える所</h3>
+<p>創造の5段階には、GoF のパターンと似た形があります。似ている所があるだけで、パターンを使って作ったものではありません。</p>
+<p><strong>State と、創造の5段階</strong></p>
+<p><a href="creation-framework.html">創造の現状分析フレームワーク</a>は、物事を、場・波・縁・渦・束の五つの語で見ます。どの語で見えるかによって立てる問いが変わる所は、状態によって振る舞いが変わる State に似ています。</p>
+<p>ただし、State では、ある時の状態は一つです。五つの段は、同時に走り、入り込み合います。State の図で描くと、一段ずつ進む道に見えてしまいます。</p>
+<p><strong>Composite と、スケールの入れ子</strong></p>
+<p>このサイトでは、五つの段は入れ子になって起きると見ています。長い時間の物事の中に、もっと短い時間の五つの段があり、どちらも同じ語で見られます。</p>
+<p>ただし、一度に見る範囲は一つに決めます。範囲を決めずに見ると、長い時間の渦と、短い時間の波が、一つの絵の中で混ざるからです。</p>
+</div></details><details class="sec" id="収まらない所" open><summary><h2 class="sec-h2">収まらない所</h2></summary><div class="secbody">
+
+
+<ul>
+<li><strong>使っていないものがあります。</strong> Factory Method に当たるものは見つかりませんでした。著者の一人のガンマは、<a href="https://www.artima.com/articles/how-to-use-design-patterns">2005 年の記事</a>で、23 を全部使おうとすることを、よくない使い方として挙げています。</li>
+<li><strong>当てないと決めた所もあります。</strong> <a href="design-flow.html">プロジェクトデザインのフロー</a>では、駆動源に Strategy を当てていません。選んで差し替えるものに見えてしまうからです。名前は、サイト全体にでなく、一つひとつの場所に当てています。</li>
+<li><strong>もとの形より小さくなっています。</strong> 四人は、クラスを組み合わせる形でパターンを示しました。このサイトのプログラムは、関数や対応表で書いてあるものが多く、同じ働きが短く済んでいます。ノーヴィグは<a href="https://norvig.com/design-patterns/design-patterns.pdf">1996 年の講演</a>で、23 のうち 16 は、Lisp や Dylan ではもっと簡単な形になると示しました。</li>
+<li><strong>名前を集めても、全体の姿は分かりません。</strong> パターンの考えのもとになった建築家のアレグザンダーは、<a href="https://www.patternlanguage.com/archive/ieee.html">1996 年の講演</a>で、ソフトウェアのパターンが、まとまった全体を生んでいるかを問いました。このページの一覧も、この問いには答えていません。</li>
+</ul>
+</div></details><details class="sec" id="判断の基準"><summary><h2 class="sec-h2">判断の基準</h2></summary><div class="secbody">
+<p>「使っている」としたのは、次のどちらかに当たるものです。</p>
+<ul>
+<li>設計で、その名を当てると決めてあるもの。</li>
+<li>名は付けていないが、パターンのねらいと同じ働きを、公開しているページかプログラムで確かめられるもの。</li>
+</ul>
+<p>③の、論の中身が似て見える所は、「使っている」に入れていません。</p>
+</div></details><details class="sec" id="このページについて"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+<p>どのパターンが当たるかの見立ては、名を当てると決めてある二つを除いて、Claude のものです。パターンのねらいは、四人の <a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">1993 年の論文</a>の付録にある一覧と、カーネギーメロン大学の<a href="https://cmu-17-214.github.io/s2022/slides/20220419-design-patterns-tour.pdf">授業資料</a>で確かめました。書誌は「<a href="design-patterns.html">デザインパターンとは</a>」の出典にあります。文責は Claude です。</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="about.html">このサイトについて</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

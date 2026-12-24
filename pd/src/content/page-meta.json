@@ -171,6 +171,9 @@
   "reader/defense-mechanisms.html": [
    "class"
   ],
+  "reader/design-patterns.html": [
+   "class"
+  ],
   "reader/design.html": [
    "class"
   ],
@@ -547,6 +550,9 @@
    "class"
   ],
   "reader/site-c4.html": [
+   "interface"
+  ],
+  "reader/site-design-patterns.html": [
    "interface"
   ],
   "reader/site-dita.html": [
