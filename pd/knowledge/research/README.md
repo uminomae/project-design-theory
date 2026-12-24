@@ -96,7 +96,5 @@
 | `shape-of-debt/` | 「負債の形とは」（2026-12-24・自作ライブラリ・工事中・noindex）。正本は `READER-shape-of-debt.md`（`pd/reader/shape-of-debt.html`）。五つの負債への当てはめは `debt-shapes/` |
 | `project-pattern-adapter/` | 「プロジェクトのデザインパターン：アダプター」（2026-12-24・やり方・工事中・noindex）。正本は `READER-project-pattern-adapter.md`（`pd/reader/project-pattern-adapter.html`）。デザインパターンの定義は `design-patterns/`、このサイトでの使われ方は `site-about/` |
 | `project-pattern-facade/` | 「プロジェクトのデザインパターン：ファサード」（2026-12-24・やり方・工事中・noindex）。正本は `READER-project-pattern-facade.md`（`pd/reader/project-pattern-facade.html`）。対になるやり方は `project-pattern-adapter/`、デザインパターンの定義は `design-patterns/` |
-| `similar-guides/` | 「プロジェクトを設計する人のためのガイド」（2026-12-24・目次・工事中・noindex・#285）。正本は `READER-project-guides.md`（`pd/reader/project-guides.html`）。調べの記録は `SURVEY-similar-guides-20261224.md` |
-| `similar-guides/` | 「プロジェクトを設計する人のためのガイド」（2026-12-24・目次・工事中・noindex・#285）。正本は `READER-project-guides.md`（`pd/reader/project-guides.html`）。ガイドごとの目次から当たるページへつなぐ「〜に接続する」は `READER-guide-*.md`（一枚目は Essence。`pd/reader/guide-essence.html`）。調べの記録は `SURVEY-similar-guides-20261224.md` |
 | `similar-guides/` | 「プロジェクトを設計する人のためのガイド」（2026-12-24・目次・工事中・noindex・#285）。正本は `READER-project-guides.md`（`pd/reader/project-guides.html`）。ガイドごとの目次から当たるページへつなぐ「〜に接続する」は `READER-guide-*.md`（Essence・Disciplined Agile・ICB4・Praxis・PM²・DS-120・プロジェクト憲章の作成の七枚。`pd/reader/guide-*.html`）。調べの記録は `SURVEY-similar-guides-20261224.md` |
 | `debt-shapes/` | 「負債の形を、技術・経営・心・理解に当てる」（2026-12-20・アダプタ・工事中・noindex）。正本は `READER-debt-shapes.md`（`pd/reader/debt-shapes.html`） |
