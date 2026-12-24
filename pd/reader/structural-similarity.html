@@ -96,14 +96,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/structural-similarity/READER-structural-similarity.md">GitHub の原稿</a><br>
                 注記：まだ途中のページです。
             </div>
             <header class="reader-hero">
-                <h1>構造類似とは <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <h1>構造類似とは <span class="reader-version" data-reader-version="1.002" title="版。直すたびに 0.001 上がります">ver. 1.002</span></h1>
                 <p class="reader-subtitle">何が似ていて、何までは言っていないのか</p>
             </header>
             <article class="reader-article prose-block">
@@ -151,7 +151,7 @@
 <polyline points="695.5,70 695.5,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M687.5,94.0 L695.5,110 L703.5,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="705.5" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="620.5" y1="178" x2="1059.5" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#構造類似を一旦どう定義するか" aria-label="性質「形」の章へ"><title>性質「形」の章へ</title>
+<a class="uml-link" href="#切り分けが難しい例--負債の形" aria-label="性質「形」の章へ"><title>性質「形」の章へ</title>
 <rect class="uml-link__hit" x="626.5" y="185" width="427.0" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="638.5" y="219" font-size="19" text-anchor="start" fill="#0f172a">形 = いくつもの対象に、一つの形（多対 1）</text>
 </a>
@@ -287,48 +287,34 @@
 <h3 id="類推は働き構造類似は関係"><span class="toc-sec"></span>類推は働き、構造類似は関係</h3>
 <p><a id="ss-vs-analogy"></a>類推は、することの名です。似た例を思い出し、対応づけ、まだ分かっていないことを推し量ります。構造類似は、その途中で見えてくる、重なりのほうの名です。重なりが見えても、何も推し量らずに置いておくことはできます。写して出てきたことは、確かめる前の推測です。</p>
 <p>この呼び分けは、このサイトのものです。外の論では、重なりの関係のほうも類推（analogy）と呼ばれることがあります。</p>
-<h3 id="たとえは二つの形を順に通る"><span class="toc-sec"></span>たとえは、二つの形を順に通る</h3>
-<p><a id="ss-both"></a>どちらか一方に決めにくい例もあります。このサイトには、サイト自身を読むページが何枚もあります。</p>
-<p>「<a href="site-c4.html">C4 モデルで読む</a>」「<a href="site-uml.html">UML で読む</a>」「<a href="site-dita.html">DITA で読む</a>」は、図や文書の描き方を、サイトに当てたものです。描かれているのは、どれもこのサイトです。並べると、一つの対象に三つの見方があり、群盲象を評す形になります。</p>
-<p>「<a href="site-grimoire.html">魔導書で読む</a>」と「<a href="site-game-world.html">ゲームワールドモデルで読む</a>」は、描き方ではなく、別のものを横に置いています。魔導書には、サイトと関わりなく、目次があり、スキルがあり、使い方があります。サイトの部品と魔導書の部品が、役目の並びで重なるので、この読みができます。ここまでは構造類似です。</p>
-<p>できあがった「魔導書として見たサイト」は、サイトの見方の一つです。C4 や UML の図と並べれば、群盲象を評す中の一人の答えになります。</p>
+<h3 id="切り分けが難しい例--負債の形"><span class="toc-sec"></span>切り分けが難しい例 — 負債の形</h3>
+<p><a id="ss-hard-case"></a>上で構造類似の例に挙げた「<a href="debt-shapes.html">負債の形を、技術・経営・心・理解に当てる</a>」は、群盲象を評す形でも読めます。どちらになるかは、対象をどう置くかで変わります。</p>
 <div class="tablefit cols-3">
 
 <div class="tablewrap"><table>
 <thead>
 <tr>
-<th>順</th>
-<th>していること</th>
+<th>対象の置き方</th>
 <th>形</th>
+<th>次に確かめること</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="順">1</td>
-<td data-label="していること">サイトと魔導書を並べ、重なる形を見る</td>
-<td data-label="形"><code>x₁, x₂ → f</code>（構造類似）</td>
+<td data-label="対象の置き方">コードの差、組織の差、心に残るものなど、五つの別々の差</td>
+<td data-label="形"><code>x₁, … , x₅ → f</code>（構造類似）</td>
+<td data-label="次に確かめること">形が重ならない所はどこか</td>
 </tr>
 <tr>
-<td data-label="順">2</td>
-<td data-label="していること">その形を通して、サイトを読む</td>
-<td data-label="形"><code>x₁ → y₁</code>（一つの見方ができる）</td>
-</tr>
-<tr>
-<td data-label="順">3</td>
-<td data-label="していること">ほかの見方と並べる</td>
-<td data-label="形"><code>x₁ → y₁, y₂, … , yₙ</code>（群盲象を評す）</td>
+<td data-label="対象の置き方">「差を後に回して、先へ進む人」という一つのもの</td>
+<td data-label="形"><code>x → y₁, … , y₅</code>（群盲象を評す）</td>
+<td data-label="次に確かめること">五つは、ほんとうに同じ一つのものの現れか</td>
 </tr>
 </tbody>
 </table></div>
 </div>
 
-<p><strong>構造類似は、一つの見方がどう作られたかを言い、群盲象を評すは、できた見方がどう並ぶかを言います。</strong> 二つは別の段の話なので、一枚のページに両方があってもかまいません。もとの話でも、象の頭に触れた人は、壺に似ていると答えています。一人ずつの答えが似かたでできていて、その答えが一頭の象のまわりに並んでいます。</p>
-<p>二つを見分けるには、もう一つ問いを足します。<strong>並べた相手は、対象の描き方でしょうか。それとも、それだけで成り立つ別のものでしょうか。</strong> 別のものなら、その読みは構造類似を通っています。</p>
-<details class="acc"><summary>注 — この分け方について</summary>
-
-<p>たとえが二つの形を順に通るという分け方は、Claude の整理で、まだ案です。C4・UML・DITA の側にも、サイトをソフトウェアに見立てる段があるので、似かたがまったく入っていないわけではありません。</p>
-</details>
-
+<p>五つの差を見比べるだけでは、どちらの形かは決まりません。先に、何を対象に置いたかを書いておくと、次に確かめることが決まります。負債の形のページは、五つを別々の差として並べているので、このページでは構造類似の例にしています。二つめの置き方は、Claude が比べるために立てたものです。</p>
 </div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
 
 

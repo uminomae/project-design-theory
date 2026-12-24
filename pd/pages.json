@@ -1490,7 +1490,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.001",
+   "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html"
@@ -8002,7 +8002,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.001",
+   "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html"
@@ -8015,11 +8015,6 @@
     "https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra-analogy.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-love.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
-    "https://uminomae.github.io/project-design-theory/reader/site-c4.html",
-    "https://uminomae.github.io/project-design-theory/reader/site-dita.html",
-    "https://uminomae.github.io/project-design-theory/reader/site-game-world.html",
-    "https://uminomae.github.io/project-design-theory/reader/site-grimoire.html",
-    "https://uminomae.github.io/project-design-theory/reader/site-uml.html",
     "https://uminomae.github.io/project-design-theory/reader/theory-frame.html"
    ]
   },

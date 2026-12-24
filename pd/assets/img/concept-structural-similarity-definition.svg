@@ -9,7 +9,7 @@
 <polyline points="695.5,70 695.5,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M687.5,94.0 L695.5,110 L703.5,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="705.5" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="620.5" y1="178" x2="1059.5" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#構造類似を一旦どう定義するか" aria-label="性質「形」の章へ"><title>性質「形」の章へ</title>
+<a class="uml-link" href="#切り分けが難しい例--負債の形" aria-label="性質「形」の章へ"><title>性質「形」の章へ</title>
 <rect class="uml-link__hit" x="626.5" y="185" width="427.0" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="638.5" y="219" font-size="19" text-anchor="start" fill="#0f172a">形 = いくつもの対象に、一つの形（多対 1）</text>
 </a>
