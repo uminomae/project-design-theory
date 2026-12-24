@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="一本の線が、いくつもの箱を一筆書きで通っていく">
+  <rect width="1200" height="630" fill="#f7f4ee"/>
+  <path d="M 90 400 C 170 160 260 130 320 190 S 380 440 500 410 S 560 150 690 170 S 760 420 880 390 S 960 180 1110 150" fill="none" stroke="#b5452b" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#e4e9f0" stroke="#2f4a6d" stroke-width="6">
+    <rect x="235" y="130" width="150" height="104"/><rect x="425" y="350" width="150" height="104"/>
+    <rect x="615" y="118" width="150" height="104"/><rect x="805" y="335" width="150" height="104"/>
+  </g>
+  <path d="M235 168H385M425 388H575M615 156H765M805 373H955" stroke="#2f4a6d" stroke-width="6"/>
+  <circle cx="90" cy="400" r="14" fill="#b5452b"/>
+  <text x="600" y="565" font-family="'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho',serif" font-size="48" fill="#23211d" text-anchor="middle">一筆書き的に、42日間</text>
+</svg>

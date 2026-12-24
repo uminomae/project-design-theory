@@ -58,8 +58,8 @@ SOURCE_LABEL = {
 
 # 頭の注意書きの状態の行の形（docs/rules/writing.md §6-7・§6-8 の 3。DESIGN-page-kinds.md §10.2 の 3）
 STATUS_LINE = {
-    "ja": {"draft": "状態：🚧 <b>工事中</b>です。", "beta": "状態：<b>随時更新中（ベータ版）</b>です。"},
-    "en": {"draft": "Status: 🚧 <b>Under construction</b>.", "beta": "Status: <b>Updated over time (beta)</b>."},
+    "ja": {"draft": "状態：🚧 <b>工事中</b>です。", "polish": "状態：<b>推敲中・内容確定</b>です。細かい表現を直すことがあります。", "beta": "状態：<b>随時更新中（ベータ版）</b>です。"},
+    "en": {"draft": "Status: 🚧 <b>Under construction</b>.", "polish": "Status: <b>Polishing, content settled</b>. The wording may still change.", "beta": "Status: <b>Updated over time (beta)</b>."},
 }
 
 # (正本 MD, テンプレート, 出力 HTML, style)。ページ追加時はここに1行足し、reader/README.md の表も更新する
@@ -779,6 +779,13 @@ PAGES = [
         "flow",
     ),
     (
+        # AI 協働状況のテスト：Boris Cherny の 12 項目（分類「AI 協働のやり方」のノート・カテゴリ テスト・推敲中・内容確定・2026-12-24）。日本語だけ
+        ROOT / "knowledge/research/ai-cherny-12/READER-ai-cherny-12.md",
+        ROOT / "scripts/reader-ai-cherny-12-template.html",
+        ROOT / "ai-collab/ai-cherny-12.html",
+        "flow",
+    ),
+    (
         # AI と理解負債（AI協働のやり方のノート・AI 10X のノートの 2・3 章から分けた・工事中・2026-12-19）
         ROOT / "knowledge/research/ai-comprehension-debt/READER-ai-comprehension-debt.md",
         ROOT / "scripts/reader-ai-comprehension-debt-template.html",
@@ -1264,6 +1271,20 @@ PAGES = [
         ROOT / "knowledge/research/unsupported-ability-models/READER-unsupported-ability-models.md",
         ROOT / "scripts/reader-unsupported-ability-models-template.html",
         ROOT / "reader/unsupported-ability-models.html",
+        "flow",
+    ),
+    (
+        # 構造類似とは（工事中・noindex・自作ライブラリ）。別々の対象に同じ形が重なって見えることを、群盲象を評す・類推と分ける（2026-12-24）
+        ROOT / "knowledge/research/structural-similarity/READER-structural-similarity.md",
+        ROOT / "scripts/reader-structural-similarity-template.html",
+        ROOT / "reader/structural-similarity.html",
+        "flow",
+    ),
+    (
+        # 群盲象を評すとは（工事中・noindex・標準ライブラリ）。一つの対象にいくつもの見方がある形として読み、構造類似と分ける。起こりの話は ldd-drivers のコラムから移した（2026-12-24）
+        ROOT / "knowledge/research/blind-men-elephant/READER-blind-men-elephant.md",
+        ROOT / "scripts/reader-blind-men-elephant-template.html",
+        ROOT / "reader/blind-men-elephant.html",
         "flow",
     ),
     (
@@ -1775,6 +1796,21 @@ PAGES = [
         ROOT / "knowledge/research/heart-sutra/READER-heart-sutra.md",
         ROOT / "scripts/reader-heart-sutra-template.html",
         ROOT / "reader/heart-sutra.html",
+        "flow",
+    ),
+    (
+        # 創造の定義（工事中）。創造の語の一般の言われ方を原典で並べる標準ライブラリの概念ページ。
+        # このサイトの五段階の定義は cs/reader/five-stages.html に分け、ここでは対応づけない（#288・2026-12-24）
+        ROOT / "knowledge/research/creation-definition/READER-creation-definition.md",
+        ROOT / "scripts/reader-creation-definition-template.html",
+        ROOT / "reader/creation-definition.html",
+        "flow",
+    ),
+    (
+        # 創造の定義と創造の5段階を、名前で読み分ける（アダプタ・工事中）。一般の創造の定義を行、五段階を列にして照らす（2026-12-24・#288）
+        ROOT / "knowledge/research/creation-definition-five-stages/READER-creation-definition-five-stages.md",
+        ROOT / "scripts/reader-creation-definition-five-stages-template.html",
+        ROOT / "reader/creation-definition-five-stages.html",
         "flow",
     ),
     (
@@ -2853,7 +2889,7 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     if "<!--STATUS" in page:
         st = re.findall(r'<meta name="pd-page-status" content="([^"]*)">', page)
         if len(st) != 1 or st[0] not in STATUS_LINE["ja"]:
-            sys.exit(f"ERROR: 状態の行を作る印 pd-page-status が一つでないか、値が draft・beta でない（{TPL.name}）")
+            sys.exit(f"ERROR: 状態の行を作る印 pd-page-status が一つでないか、値が draft・polish・beta でない（{TPL.name}）")
         if re.search(r"<!--STATUS:", page):
             sys.exit(f"ERROR: 状態の行に添え書きは置かない。事情は注記の行に書く（{TPL.name}）")
         lang = "en" if '<html lang="en"' in page else "ja"

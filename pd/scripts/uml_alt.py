@@ -43,6 +43,8 @@ def alt(m):
         out.append(f"性質は、{noted(m['attr'])}です")
     for name, subs, strong in m["genset"]:
         out.append(f"下位の組「{name}」に、{names(subs)}が並びます" + (f"（「{strong}」を強めて描きます）" if strong else ""))
+    if m["genset_none"]:
+        out.append(f"言い方の組は該当無しで、注釈にわけを書いています（{m['genset_none']}）")
     if m["assoc"]:
         out.append(f"つながりの線が、{noted(m['assoc'])}へ伸びます")
     if m["distinct"]:

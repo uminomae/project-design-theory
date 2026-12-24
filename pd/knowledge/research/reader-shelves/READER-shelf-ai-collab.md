@@ -28,3 +28,5 @@
 </details>
 
 <!--ARTICLE-CARDS-->
+
+このサイトの作り方を、生成 AI との対話を調べた論文と並べたページは、「[Vibe to Code と並べて見る、pjdhiro のやり方](../reader/vibe-to-code.html)」です。

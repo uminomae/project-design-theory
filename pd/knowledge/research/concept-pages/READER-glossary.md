@@ -11,7 +11,7 @@
 
 <p class="reader-lead"><span class="reader-lead__label">このページ</span>このサイトの概念ページで定義している語を、一つの並びにしたページです。語ごとに、概念ページの「一旦の定義」を置きます。定義がページの頭にある語は、その一文目を引きます。定義が章にある語は、その章へのリンクを置きます。くわしい定義と、その語がこれまでどう言われてきたかは、それぞれの概念ページにあります。</p>
 
-いまは 74 語のうち 46 語に、一旦の定義があります。まだ無い語は「🚧 工事中」としています。
+いまは 81 語のうち 53 語に、一旦の定義があります。まだ無い語は「🚧 工事中」としています。
 
 ## 語と、一旦の定義
 
@@ -65,6 +65,7 @@
 - **[脆弱性](vulnerability.html)**：一旦の定義は、章「[脆弱性を、一旦どう定義するか](vulnerability.html#脆弱性を一旦どう定義するか)」にあります。
 - **[エフェクチュエーション](effectuation.html)**：一旦の定義は、章「[エフェクチュエーションを、一旦どう定義するか](effectuation.html#エフェクチュエーションを一旦どう定義するか)」にあります。
 - **[般若心経](heart-sutra.html)**：一旦の定義は、章「[般若心経を、一旦どう定義するか](heart-sutra.html#般若心経を一旦どう定義するか)」にあります。
+- **[創造](creation-definition.html)**：一旦の定義は、章「[創造を、一旦どう定義するか](creation-definition.html#創造を一旦どう定義するか)」にあります。
 - **[意識](consciousness.html)**：🚧 一旦の定義は工事中
 - **[心と身体の間の仮説](consciousness-hypothesis.html)**：一旦の定義は、章「[心と身体の間の仮説を、一旦どう定義するか](consciousness-hypothesis.html#心と身体の間の仮説を一旦どう定義するか)」にあります。
 - **[生存と信頼の信号](survival-trust-signals.html)**：一旦の定義は、章「[生存と信頼の信号を、一旦どう定義するか](survival-trust-signals.html#生存と信頼の信号を一旦どう定義するか)」にあります。
@@ -83,6 +84,12 @@
 - **[信号](signal.html)**：一旦の定義は、章「[信号を、一旦どう定義するか](signal.html#信号を一旦どう定義するか)」にあります。
 - **[記号情報処理](symbolic-processing.html)**：一旦の定義は、章「[記号情報処理を、一旦どう定義するか：入力から出力まで](symbolic-processing.html#記号情報処理を一旦どう定義するか入力から出力まで)」にあります。
 - **[人間関係のスキル](what-is-interpersonal-skills.html)**：一旦の定義は、章「[人間関係のスキルを、一旦どう定義するか](what-is-interpersonal-skills.html#人間関係のスキルを一旦どう定義するか)」にあります。
+- **[葛藤](conflict.html)**：一旦の定義は、章「[葛藤を、一旦どう定義するか](conflict.html#葛藤を一旦どう定義するか)」にあります。
+- **[根回し](nemawashi.html)**：一旦の定義は、章「[根回しを、一旦どう定義するか](nemawashi.html#根回しを一旦どう定義するか)」にあります。
+- **[構造類似](structural-similarity.html)**：一旦の定義は、章「[構造類似を、一旦どう定義するか](structural-similarity.html#構造類似を一旦どう定義するか)」にあります。
+- **[群盲象を評す](blind-men-elephant.html)**：一旦の定義は、章「[「群盲象を評す」を、一旦どう定義するか](blind-men-elephant.html#群盲象を評すを一旦どう定義するか)」にあります。
+- **[交渉](negotiation.html)**：一旦の定義は、章「[交渉を、一旦どう定義するか](negotiation.html#交渉を一旦どう定義するか)」にあります。
+- **[会議](meeting.html)**：一旦の定義は、章「[会議を、一旦どう定義するか](meeting.html#会議を一旦どう定義するか)」にあります。
 - **[信頼](trust.html)**：一旦の定義は、章「[信頼を、一旦どう定義するか](trust.html#信頼を一旦どう定義するか)」にあります。
 - **[目撃者](witness.html)**：一旦の定義は、章「[目撃者を、一旦どう定義するか](witness.html#目撃者を一旦どう定義するか)」にあります。
 - **[情動伝染](emotional-contagion.html)**：一旦の定義は、章「[情動伝染を、一旦どう定義するか](emotional-contagion.html#情動伝染を一旦どう定義するか)」にあります。

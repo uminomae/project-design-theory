@@ -112,6 +112,7 @@ def schema():
     auth = [{"const": plain(r[0]), "description": plain(r[1])} for r in design_table("| 値 | 意味 |")]  # 文責の表には名の列が無い
     status = [
         {"const": "draft", "title": "工事中", "description": "帯の状態の行が「工事中」のページ"},
+        {"const": "polish", "title": "推敲中・内容確定", "description": "帯の状態の行が「推敲中・内容確定」のページ（内容は固まり、細かい表現の直しが残る）"},
         {"const": "beta", "title": "随時更新中（ベータ版）", "description": "帯の状態の行が「随時更新中（ベータ版）」のページ"},
     ]
     # DITA の型は、道具（pd/scripts/dita_table_markup.py の TYPES・検査が設計書 §6 の表と照らす）から。元の型を説明に書く

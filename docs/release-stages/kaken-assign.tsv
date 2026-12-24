@@ -116,6 +116,7 @@ page	ai-42days-1	-	ai-collab/ai-42days-1.html	AI 協働のやり方のノート�
 page	ai-42days-2	-	ai-collab/ai-42days-2.html	AI 協働のやり方のノート（カテゴリ 事例・42 日の事例 2／3）。区分に入らない
 page	ai-42days-3	-	ai-collab/ai-42days-3.html	AI 協働のやり方のノート（カテゴリ 事例・42 日の事例 3／3）。区分に入らない
 page	ai-10x-2027	-	ai-collab/ai-10x-2027.html	AI 協働のやり方のノート（カテゴリ 事例）。区分に入らない
+page	ai-cherny-12	-	ai-collab/ai-cherny-12.html	AI 協働のやり方のノート（カテゴリ テスト）。区分に入らない
 page	ai-comprehension-debt	-	ai-collab/ai-comprehension-debt.html	AI 協働のやり方のノート（カテゴリ 全体の進め方・事例）。区分に入らない
 page	man	12010	reader/man.html	目次（説明書を集めるガイド）。exp(z) の説明書を自分の中身として持つ
 page	management-drivers	07060	reader/management-drivers.html	経営学
@@ -190,6 +191,8 @@ page	nonaka-complement-hs	07060	reader/nonaka-complement-hs.html	知識創造の
 page	inseparable-abilities	01010 10040 80030	reader/inseparable-abilities.html	暗黙知・技能習得・身体化された認知・内受容・東洋の身体論（哲学・実験心理学・経営学の知識創造・体育学）
 page	einstein-rosen-bridge	16010	reader/einstein-rosen-bridge.html	アインシュタイン＝ローゼン橋・解の延長・ER＝EPR（Claude の読み・2026-11-28）
 page	looking-closer	13010 16010	reader/looking-closer.html	電子の大きさ・コンプトン波長と対生成・デコヒーレンス（Claude の読み・2026-11-28）
+page	creation-definition	10020 01010	reader/creation-definition.html	創造・創造性の定義の分け方と語の来歴（Corazza・Kaufman と Beghetto・Rogers ほか。Claude の読み・2026-12-24）
+page	creation-definition-five-stages	-	reader/creation-definition-five-stages.html	一般の創造の定義と、創造の5段階を、自作の用語で読み分けるアダプタ（工事中・読者に出すと決まってから区分を当てる）
 page	consciousness	01010	reader/consciousness.html	意識の概念の分け方（Block・Seth・Metzinger ほか。Claude の読み・2026-12-22）
 page	consciousness-hypothesis	-	reader/consciousness-hypothesis.html	意識の働きの仮説を図で並べる概念（工事中のため、区分は中身が入ってから当てる）
 page	survival-trust-signals	-	reader/survival-trust-signals.html	世界の切り取り方を生存と信頼の二つの値で見る概念（工事中のため、区分は中身が入ってから当てる）
@@ -274,3 +277,5 @@ page	project-pattern-adapter	-	reader/project-pattern-adapter.html	プロジェ�
 page	debt-shapes	60050 07060 10020	reader/debt-shapes.html	負債の形を、技術的負債・マネジメントと組織の負債・自我の発達・理解負債・イノベーションのジレンマに当てる
 page	boundary-objects-ai	07060 80010	reader/boundary-objects-ai.html	境界物の論を、研究機関・Wikipedia・AI エージェントのチームに当てる
 page	stage-descriptions	10020	reader/stage-descriptions.html	成人の自我発達（クック＝グロイターの段階ごとの記述の一覧）
+page	structural-similarity	01010 80030	reader/structural-similarity.html	同型・形式的な類比・類推との違い（Claude の読み・2026-12-24）
+page	blind-men-elephant	01020 01010	reader/blind-men-elephant.html	仏典のたとえの語られ方・見方の並べ方（Claude の読み・2026-12-24）

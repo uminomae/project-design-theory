@@ -22,6 +22,8 @@
 <!--UML:attr 言うこと | n 次方程式は n 個の答え | 教科書の事実-->
 <!--UML:attr 平面で足りる | 外の数は要らない | 教科書の事実-->
 
+<!--UML:genset 該当無し | 言うことが一つに決まった定理で、論者によって定義が分かれる語ではない-->
+
 <!--FIGURE:fundamental-theorem-of-algebra-definition-->
 
 ## x² + 1 = 0 は、数直線の上と下に答えを持つ

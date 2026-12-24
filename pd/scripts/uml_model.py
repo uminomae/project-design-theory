@@ -102,6 +102,7 @@ def collect():
                     "distinct": [{"to": a, "label": b} for a, b in c["distinct"]],
                     "constraint": c["constraint"],
                     "genset": [{"name": a, "subs": b, "strong": t} for a, b, t in c["genset"]],
+                    "gensetNone": c["genset_none"],
                     "instance": [{"name": a, "slots": b, "stereo": t} for a, b, t in c["instance"]],
                     "interfaces": [{"name": a, "state": b} for a, b in c["interfaces"]],
                 }

@@ -741,6 +741,17 @@
       "override": {}
     },
     {
+      "id": "creation-definition",
+      "title": "創造の定義",
+      "type": "concept",
+      "src": "pd/knowledge/research/creation-definition/READER-creation-definition.md",
+      "html": "pd/reader/creation-definition.html",
+      "words": ["creation-definition"],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "yes", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {}
+    },
+    {
       "id": "consciousness",
       "title": "意識の定義",
       "type": "concept",
@@ -972,14 +983,13 @@
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
-        "sayings": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
         "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
         "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
         "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
         "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
         "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
         "how-made": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
-        "sources": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"}
+        "sources": {"value": "partial", "note": "「これまでどう言われてきたか」の章の出典だけ。ほかは工事中（2026-12-24）"}
       }
     },
     {
@@ -992,14 +1002,13 @@
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
-        "sayings": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
         "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
         "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
         "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
         "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
         "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
         "how-made": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
-        "sources": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"}
+        "sources": {"value": "partial", "note": "「これまでどう言われてきたか」の章の出典だけ。ほかは工事中（2026-12-24）"}
       }
     },
     {
@@ -1011,6 +1020,72 @@
       "words": ["interpersonal-skills"],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {}
+    },
+    {
+      "id": "conflict",
+      "title": "葛藤とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/conflict/READER-conflict.md",
+      "html": "pd/reader/conflict.html",
+      "words": ["conflict"],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "yes", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {}
+    },
+    {
+      "id": "nemawashi",
+      "title": "根回しとは",
+      "type": "concept",
+      "src": "pd/knowledge/research/nemawashi/READER-nemawashi.md",
+      "html": "pd/reader/nemawashi.html",
+      "words": ["nemawashi"],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "yes", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {}
+    },
+    {
+      "id": "structural-similarity",
+      "title": "構造類似とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/structural-similarity/READER-structural-similarity.md",
+      "html": "pd/reader/structural-similarity.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "yes", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {}
+    },
+    {
+      "id": "blind-men-elephant",
+      "title": "群盲象を評すとは",
+      "type": "concept",
+      "src": "pd/knowledge/research/blind-men-elephant/READER-blind-men-elephant.md",
+      "html": "pd/reader/blind-men-elephant.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "yes", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "yes", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {}
+    },
+    {
+      "id": "negotiation",
+      "title": "交渉とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/negotiation/READER-negotiation.md",
+      "html": "pd/reader/negotiation.html",
+      "words": ["negotiation"],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "yes", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {}
+    },
+    {
+      "id": "meeting",
+      "title": "会議とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/meeting/READER-meeting.md",
+      "html": "pd/reader/meeting.html",
+      "words": ["meeting"],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "yes", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {}
     },
     {

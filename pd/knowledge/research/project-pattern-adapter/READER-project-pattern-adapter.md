@@ -16,7 +16,7 @@
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 <p>ソフトウェアの設計には、口の形が違うものの間に部品を一つ入れて、両方をそのまま使えるようにする方法があります。アダプターと呼ばれる<a href="design-patterns.html">デザインパターン</a>です。</p>
 <p>プロジェクトでは、この部品に当たるものとして、対応の表を置けます。片方の言葉が、もう片方の何に当たるかを書いた表です。</p>
-<p>表を支えているのは、二つの見方です。両側が、同じ一つのものを違う所から見ているなら、群盲象を評す、の形です。別々のものの間で、つながり方が重なって見えるなら、構造類似の形です。どちらでもなければ、表は作れません。</p>
+<p>表を支えているのは、二つの見方です。両側が、同じ一つのものを違う所から見ているなら、<a href="blind-men-elephant.html">群盲象を評す</a>、の形です。別々のものの間で、つながり方が重なって見えるなら、<a href="structural-similarity.html">構造類似</a>の形です。どちらでもなければ、表は作れません。</p>
 <p>つながっても、出てきた答えが正しいとは限りません。当たらない所を挙げ、小さく通して確かめるところまでが、このやり方です。</p>
 </div>
 <!--UML:operations アダプター | プロジェクトをデザインする人 | このページ-->
@@ -48,9 +48,9 @@
 
 <a id="ppa-core"></a>対応の表は、言葉を二つ並べただけでは働きません。左と右を同じ行に置いてよいわけが要ります。そのわけは、二つに分けて考えられます。
 
-**群盲象を評す：同じものを、違う所から見ている。** 一頭の象の、足に触れた人は柱のようだと言い、耳に触れた人は箕のようだと言う話です（「[群盲象を評す](ldd-drivers.html#ldd-blind-elephant)」）。答えが違っても、象は一頭です。店の人とプログラムを作る人が、同じ店の昼の話をしているなら、この形です。
+**群盲象を評す：同じものを、違う所から見ている。** 一頭の象の、足に触れた人は柱のようだと言い、耳に触れた人は箕のようだと言う話です（「[群盲象を評すとは](blind-men-elephant.html)」）。答えが違っても、象は一頭です。店の人とプログラムを作る人が、同じ店の昼の話をしているなら、この形です。
 
-**構造類似：別々のものに、同じ形がある。** コードに積もるものと、心に残るものは、別のものです。それでも、後に回した差が積もり、圧のかかる場面で表に出る、という成り行きは重なって見えます。片方の分野の知識を、もう片方で借りたいときは、この形です。
+**構造類似：別々のものに、同じ形がある。** コードに積もるものと、心に残るものは、別のものです。それでも、後に回した差が積もり、圧のかかる場面で表に出る、という成り行きは重なって見えます（「[構造類似とは](structural-similarity.html)」）。片方の分野の知識を、もう片方で借りたいときは、この形です。
 
 二つは、つなぎ方も、当たらない所の意味も違います。
 
@@ -61,7 +61,7 @@
 <tr><td>先に確かめること</td><td>ほんとうに、同じものの話をしているか</td><td>どこまで重なり、どこから違うか</td></tr>
 </tbody></table></div></div>
 
-二つは、一緒に働くこともあります。取り違えると、別々のものを同じものだと思い込んだり、同じものの話なのに別々に進めたりしかねません。
+二つは、一緒に働くこともあります。同じ例が、どちらの形にも読めることもあります（「[切り分けが難しい例](structural-similarity.html#ss-hard-case)」）。取り違えると、別々のものを同じものだと思い込んだり、同じものの話なのに別々に進めたりしかねません。
 
 アダプターが両側を書き換えずに済むのも、ここから説明できます。群盲象を評すの形なら、どちらの言葉も一つの面を言っています。構造類似の形なら、どちらも、それぞれのものについての言葉です。どちらの場合も、片方を正しい言葉に決めてもう片方を直す必要はありません。
 
@@ -217,6 +217,24 @@
 
 - 対応の表は、いつまで間に置いておくとよいのでしょうか。使い続けるうちに、両側の言葉のほうが変わることはないのでしょうか。
 - つなぐ相手が三つ、四つと増えたとき、表を一組ずつ作るのと、共通の言葉を一つ決めるのとでは、どこで向き不向きが分かれるのでしょうか。
+
+## 関連するページ
+
+<!--OPEN-->
+
+両側をつなぐ二つの見方と、その見方で重なりを写す働きを、それぞれ解説したページです。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="blind-men-elephant.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">群盲象を評すとは</span><span class="reader-linkcard__sub">一つの対象の別々の所に触れた人たちが、違う答えを持つこと。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/blind-men-elephant.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="structural-similarity.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">構造類似とは</span><span class="reader-linkcard__sub">別々のもののあいだで、部品どうしのつながり方が重なって見えること。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/structural-similarity.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="analogy.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">類推とは</span><span class="reader-linkcard__sub">離れたものの間で関係を重ねる働きを、研究がどう言ってきたか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/analogy.html</span></span>
+</a>
+</div>
 
 ## このページについて
 

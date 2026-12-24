@@ -11,7 +11,7 @@
   人間（pjdhiro）のチェックがどこまで入っているかの物差し。外（outside）のページは outside と組になる。
 - 帯の行（§10.2 の 3・4。2026-12-18）：帯のあるページは「状態」と「正本」の行を持つ。欠けたら止める。
 - 状態の印（§10.1 の段 2。2026-12-17）：帯に「状態」の行があるページと雛形には <meta name="pd-page-status"> が一つあり、
-  値は draft（工事中）か beta（随時更新中）で、帯の文と合う。「状態」の行が無いページには付けない。
+  値は draft（工事中）・polish（推敲中・内容確定）・beta（随時更新中）のどれかで、帯の文と合う。「状態」の行が無いページには付けない。
   noindex・JSON-LD との照らしは check-public-notices.mjs の stage が、この印を基準にして行う。
 - ページのメタデータの照らし（§10.1 の決まりの表・移行の段 1 で数え始め、段 4 で止める検査に上げた。2026-12-17）。照らすのは、帯の注記「依頼して作りました」と文責の claude-request、
   レビューの台帳（pd/content/reviews.json）のしっくり感と文責の claude-*、帯の「正本」のリンク先が repo にあるか。
@@ -153,7 +153,7 @@ def authorship(s):
     return a[0] if len(a) == 1 else "?"
 
 
-STATUSES = {"draft": r"工事中|[Uu]nder construction", "beta": r"随時更新中|[Uu]pdated over time"}
+STATUSES = {"draft": r"工事中|[Uu]nder construction", "polish": r"推敲中|[Pp]olishing", "beta": r"随時更新中|[Uu]pdated over time"}
 
 
 def status_err(f, s):
@@ -165,7 +165,7 @@ def status_err(f, s):
         # 雛形の状態の行は、生成が印から作る（段 D・2026-12-18）。印が一つで、値が決まりのどれかかだけを見る
         st = metas(s, "pd-page-status")
         if len(st) != 1 or st[0] not in STATUSES:
-            return f"{f}：状態の行を印から作る雛形なのに、状態の印（pd-page-status）が一つでないか、値が draft・beta でない（{st}）"
+            return f"{f}：状態の行を印から作る雛形なのに、状態の印（pd-page-status）が一つでないか、値が draft・polish・beta でない（{st}）"
         return None
     line = " ".join(re.sub(r"<[^>]+>", "", x) for x in re.findall(r"(?:状態|Status)\s*[:：].*?(?:<br>|</p>|\n)", h))
     band = [k for k, pat in STATUSES.items() if re.search(pat, line)]
@@ -173,7 +173,7 @@ def status_err(f, s):
     if not band and not st:
         return None
     if len(band) != 1:
-        return f"{f}：帯の「状態」の行から、工事中か随時更新中かが一つに決まらない（{line[:40]}）"
+        return f"{f}：帯の「状態」の行から、「工事中」「推敲中・内容確定」「随時更新中」のどれかが一つに決まらない（{line[:40]}）"
     if st != band:
         return f"{f}：状態の印（pd-page-status）が帯の「状態」と合わないか、一つでない（印 {st}・帯 {band[0]}）"
     return None
