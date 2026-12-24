@@ -194,6 +194,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `project-pattern-facade.html` | `knowledge/research/project-pattern-facade/READER-project-pattern-facade.md`（プロジェクトのデザインパターン：ファサード・やり方・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `shelf-project-patterns.html` | `knowledge/research/reader-shelves/READER-shelf-project-patterns.md`（プロジェクトのデザインパターンを見るページ。やり方のページの題と一行の説明を並べただけの棚・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下。載せたページの下に、前へ・次へが付く） | flow |
 | `shelf-situation-analysis.html` | `knowledge/research/reader-shelves/READER-shelf-situation-analysis.md`（現状分析のやり方を見るページ。やり方のページの題と一行の説明を並べただけの棚・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下。載せたページの下に、前へ・次へが付く） | flow |
+| `project-guides.html` | `knowledge/research/similar-guides/READER-project-guides.md`（プロジェクトを設計する人のためのガイド・目次・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `debt-shapes.html` | `knowledge/research/debt-shapes/READER-debt-shapes.md`（負債の形を、技術・経営・心・理解に当てる・アダプタ・2026-12-20・工事中・noindex。技術的負債・マネジメントと組織の負債・自我の発達・理解負債・イノベーションのジレンマを同じ七つの欄で並べる。清算のページの比べる表を移した） |
 
 `archive/` には、入口と機械向けの案内から外した古い版をしまってある（`archive/README.md`。2026-11-10・Issue #111 で `energy-flow.html`＝「エネルギーの流れ」と、その比較用の実験版 `energy-flow-rhythm.html` を移した。`energy-flow.html` は生成の対象から外してある）。

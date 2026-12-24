@@ -1055,6 +1055,13 @@ PAGES = [
         "flow",
     ),
     (
+        # プロジェクトを設計する人のためのガイド：ほかのガイドと並べる案内（目次・工事中・noindex・2026-12-24・#285）
+        ROOT / "knowledge/research/similar-guides/READER-project-guides.md",
+        ROOT / "scripts/reader-project-guides-template.html",
+        ROOT / "reader/project-guides.html",
+        "flow",
+    ),
+    (
         # 管理手法のデザインの一つめのモジュール。部品の表は mind-state-words.json の words（ms-*。summary: false）から差し込む
         ROOT / "knowledge/research/flow-patterns/READER-method-stages.md",
         ROOT / "scripts/reader-method-stages-template.html",

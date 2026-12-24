@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/project-guides.html を直接編集しないでください。
+  正本:   knowledge/research/similar-guides/READER-project-guides.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  この文書は「プロジェクトを設計する人のためのガイド — ほかのガイドと、このサイト」のページです（工事中）。プロジェクトを設計するときに使えるガイドは、ほかに何があるか。Disciplined Agile・Essence・ICB4・Praxis Framework・PM²・デジタル庁の DS-120・総務省の「プロジェクト憲章の作成」の七つを、本文を読んだ範囲で並べ、このサイトと重なる所、違う所、併せて使うときの引き方を書いています。進め方を状況に合わせることや、人の感情に目を向けることは、ほかのガイドにもあります。このサイトは、自我の発達段階の記述をよりどころに進め方の部品を組む案を置いています（効き目は確かめていません）。並べたのは本文を読めたものだけで、網羅でも、優劣の比べでもありません。「併せて使うなら」の欄は Claude の案で、試していません。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="map">
+    <meta name="pd-dita-type" content="pdCatalog">
+    <meta name="pd-dita-note" content="読む：「七つのガイドを並べる」「近い見方をしている論考」が、同じ欄でガイドと論考を並べる一覧。「このサイトと重なる所」「このサイトの側にあるもの、足りないもの」が並べ方の説明。「探しているものから選ぶ」が引き方。内側の topic：concept（重なる所の説明）">
+    <meta name="robots" content="noindex">
+    <title>プロジェクトを設計する人のためのガイド — ほかのガイドと、このサイト | プロジェクトデザイン</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/project-guides.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="プロジェクトを設計するときに使えるガイドは、ほかに何があるか。Disciplined Agile・Essence・ICB4・Praxis Framework・PM²・デジタル庁の DS-120・総務省の「プロジェクト憲章の作成」の七つを、本文を読んだ範囲で並べ、このサイトと重なる所、違う所、併せて使うときの引き方を書いています。進め方を状況に合わせることや、人の感情に目を向けることは、ほかのガイドにもあります。このサイトは、自我の発達段階の記述をよりどころに進め方の部品を組む案を置いています（効き目は確かめていません）。">
+    <meta property="og:title" content="プロジェクトを設計する人のためのガイド — ほかのガイドと、このサイト">
+    <meta property="og:description" content="プロジェクトを設計するときに使えるガイドは、ほかに何があるか。Disciplined Agile・Essence・ICB4・Praxis Framework・PM²・デジタル庁の DS-120・総務省の「プロジェクト憲章の作成」の七つを、本文を読んだ範囲で並べ、このサイトと重なる所、違う所、併せて使うときの引き方を書いています。進め方を状況に合わせることや、人の感情に目を向けることは、ほかのガイドにもあります。このサイトは、自我の発達段階の記述をよりどころに進め方の部品を組む案を置いています（効き目は確かめていません）。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/project-guides.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="プロジェクトを設計する人のためのガイド — ほかのガイドと、このサイト">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-24">
+    <meta property="article:modified_time" content="2026-12-24">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "プロジェクトを設計する人のためのガイド",
+          "description": "プロジェクトを設計するときに使えるガイドは、ほかに何があるか。Disciplined Agile・Essence・ICB4・Praxis Framework・PM²・デジタル庁の DS-120・総務省の「プロジェクト憲章の作成」の七つを、本文を読んだ範囲で並べ、このサイトと重なる所、違う所、併せて使うときの引き方を書いています。進め方を状況に合わせることや、人の感情に目を向けることは、ほかのガイドにもあります。このサイトは、自我の発達段階の記述をよりどころに進め方の部品を組む案を置いています（効き目は確かめていません）。",
+          "keywords": "プロジェクトマネジメント ガイド, プロジェクトの進め方, Disciplined Agile, Essence, ICB4, Praxis Framework, PM², DS-120, プロジェクト憲章, プロジェクトデザイン, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/project-guides.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/project-guides.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-24",
+          "dateModified": "2026-12-24",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "プロジェクトマネジメントのガイド"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。ページの向きと決め"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「プロジェクトを設計する人のためのガイド — ほかのガイドと、このサイト」のページです（工事中）。プロジェクトを設計するときに使えるガイドは、ほかに何があるか。Disciplined Agile・Essence・ICB4・Praxis Framework・PM²・デジタル庁の DS-120・総務省の「プロジェクト憲章の作成」の七つを、本文を読んだ範囲で並べ、このサイトと重なる所、違う所、併せて使うときの引き方を書いています。進め方を状況に合わせることや、人の感情に目を向けることは、ほかのガイドにもあります。このサイトは、自我の発達段階の記述をよりどころに進め方の部品を組む案を置いています（効き目は確かめていません）。使うとき：進め方を組む人に、このサイトのほかに開くガイドを案内するとき。しないこと：ガイドの優劣を付けること、「併せて使うなら」の欄を試した結果として伝えること、並べた七つがガイドの全部だと伝えること。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/similar-guides/READER-project-guides.md">GitHub の原稿</a><br>
+                注記：まだ途中のページです。
+            </div>
+            <header class="reader-hero">
+                <h1>プロジェクトを設計する人のためのガイド <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">ほかのガイドと、このサイト</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="pg-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の問いに Claude がほかのガイドの本文を読んで答え、プロジェクトの設計に使えるガイドを、このサイトと並べて紹介しています。</p>
+<p>問い：プロジェクトを設計するときに使えるガイドは、ほかに何があり、このサイトとどう併せて使えるのでしょうか。</p>
+<p>今のところの答え：重なる所は多く、手順や様式はほかのガイドから、人の心の側はこのサイトから引けます。</p>
+<p>骨格：重なる所を見て、七つのガイドを並べ、このサイトの側と近い論考を置き、探しているものごとの入口へ進みます。</p>
+</div>
+
+<p>進め方そのものの選び方と組み方は、別のページで見ています。</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="method-design.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトの進め方をデザインする — どの管理手法を採るか</span><span class="reader-linkcard__sub">進め方（管理手法）は、どう選び、どう組めばよいのかを、総論として見渡す</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/method-design.html</span></span>
+</a>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>プロジェクトの進め方を組み立てる人が使えるガイドは、このサイトのほかに何があるのでしょうか。それぞれは、このサイトと何が重なり、何が違うのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>本文を読めたガイドを七つ並べました。進め方をプロジェクトに合わせて選び、途中で直すことは、多くのガイドが書いています。人の感情や関係に目を向けることも、いくつかのガイドにあります。どちらも、このサイトと重なる所です。</p>
+<p>違いは、よりどころと、持っているものにあります。ほかのガイドには、選択肢の一覧・体制と様式・能力の指標・状態を確かめる項目などがあります。このサイトは、大人の心の発達の段階についての記述をよりどころに、進め方の部品を組む案を置き、感情や防衛のページへつなげています。この組み方の効き目は、確かめていません。</p>
+</div>
+
+<details class="acc"><summary>要点 — 語の定義・このページの視点・使いどき</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>中身</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="項目">このページの語の定義</td>
+<td data-label="中身">ガイドは、プロジェクトの進め方を決めるときに引ける、手引き・標準・規格の文書を指します</td>
+</tr>
+<tr>
+<td data-label="項目">このページの視点</td>
+<td data-label="中身">ガイドごとに、このサイトと重なる所を先に見て、違う所と、併せて使うときの引き方を並べます</td>
+</tr>
+<tr>
+<td data-label="項目">このページが想定する使いどき</td>
+<td data-label="中身">新しいプロジェクトの進め方を組むときに、このサイトのほかに何を開くかを決めるとき</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<p class="reader-lead"><span class="reader-lead__label">注意</span>並べたのは、Claude が本文を開いて読めたものだけです。ガイドの全部ではなく、良し悪しの順でもありません。</p>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="このサイトと重なる所" open><summary><h2 class="sec-h2">このサイトと重なる所</h2></summary><div class="secbody">
+
+
+<p><a id="pg-overlap"></a>七つのガイドを読むと、このサイトが大事にしていることの多くは、ほかのガイドにも書かれていました。</p>
+<ul>
+<li><strong>進め方を設計する</strong>：ICB4 は、進め方を設計することを「Projektdesign」という一つの能力に立てています。計画に入る前に進め方を選び、途中で見直す、と書いています。</li>
+<li><strong>状況に合わせて選び、直し続ける</strong>：Disciplined Agile・Essence・PM² は、チームや組織に合わせて進め方を仕立てる、と書いています。DS-120 も、始めに決めた仕立て方を途中で見直すことを求めています。</li>
+<li><strong>人の感情と関係を見る</strong>：Praxis は、対立の因の中に恐れやストレスを挙げています。PM² は、プロジェクトを、役割や思惑や自我や関係を持つ一時の社会のしくみと見ています。ICB4 は、自分の感情に気づくことを能力の一つに入れています。</li>
+<li><strong>始める前に、なぜを合わせる</strong>：総務省の「プロジェクト憲章の作成」は、なぜ取り組むか、なぜ自分が関わるかを、日程や数値目標の前にすり合わせます。</li>
+</ul>
+<p>このサイトの「<a href="method-design.html">プロジェクトの進め方をデザインする</a>」も、状況を環境と人の両方から見立てて進め方を組み、進めながら直す、という向きで書いています。</p>
+</div></details><details class="sec" id="七つのガイドを並べる" open><summary><h2 class="sec-h2">七つのガイドを並べる</h2></summary><div class="secbody">
+
+
+<p><a id="pg-table"></a>並びは、進め方の選び方に近いものから、日本語の手引きへ進む順です。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>ガイド</th>
+<th>このサイトと重なる所</th>
+<th>違う所</th>
+<th>併せて使うなら</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="ガイド">Disciplined Agile<br>（PMI）</td>
+<td data-label="このサイトと重なる所">どの状況にも効く最善の型は無いと見る。<br>チームが進め方を選び、変え続ける。<br>心理的安全性と多様性を、約束の一番目に置く。</td>
+<td data-label="違う所">21 の目標ごとに、決める点と選択肢を図で並べる。</td>
+<td data-label="併せて使うなら">選択肢の一覧として</td>
+</tr>
+<tr>
+<td data-label="ガイド">Essence 1.2<br>（OMG）</td>
+<td data-label="このサイトと重なる所">進め方を、チームが実践を組み合わせて作るものと見る。<br>小さく始めて、働きながら見直す。</td>
+<td data-label="違う所">ソフトウェア開発向け。<br>チームや進め方など七つのものの状態を、確かめる項目で見る。</td>
+<td data-label="併せて使うなら">いまの状態を確かめる項目として</td>
+</tr>
+<tr>
+<td data-label="ガイド">ICB4<br>（IPMA）</td>
+<td data-label="このサイトと重なる所">進め方の設計を、一つの能力に立てる。<br>自分と相手の感情に気づくことを、能力に入れる。</td>
+<td data-label="違う所">個人の能力を 29 の要素に分け、指標を並べる。<br>手順は書かない、と断っている。</td>
+<td data-label="併せて使うなら">自分とチームに要る力を見渡す物差しとして</td>
+</tr>
+<tr>
+<td data-label="ガイド">Praxis Framework</td>
+<td data-label="このサイトと重なる所">無料で公開し、知識をリンクでつなぐ。<br>対立の因に、恐れやストレスを挙げる。<br>率い方を、相手の準備の度合いに合わせる論を載せる。</td>
+<td data-label="違う所">知識・方法・能力・成熟度を通して持つ。<br>相手の見方は、仕事の力量と意欲。</td>
+<td data-label="併せて使うなら">リスク・予算・調達の項目を引く所として</td>
+</tr>
+<tr>
+<td data-label="ガイド">PM²<br>（欧州委員会）</td>
+<td data-label="このサイトと重なる所">プロジェクトを、人の関係を持つ一時の社会のしくみと見る。<br>組織の文化やチームの力量に合わせて仕立てる。<br>終わりに、気持ちの区切りを支える。</td>
+<td data-label="違う所">体制・ライフサイクル・活動・様式の四本の柱で、立ち上げから終結までを決める。</td>
+<td data-label="併せて使うなら">体制と様式の土台として</td>
+</tr>
+<tr>
+<td data-label="ガイド">標準ガイドライン実践ガイドブック DS-120<br>（デジタル庁）</td>
+<td data-label="このサイトと重なる所">計画書を段階的に詳しくし、仕立て方も見直す。<br>関係する組織が不安を伝える窓口が無いと、課題が残ると書く。</td>
+<td data-label="違う所">政府情報システムを運営する職員向け。<br>予算要求から運用までの手順・事例・ひな形を持つ。</td>
+<td data-label="併せて使うなら">費用・調達・品質の手順を、日本語で引く所として</td>
+</tr>
+<tr>
+<td data-label="ガイド">実践ガイド「プロジェクト憲章の作成」<br>（総務省）</td>
+<td data-label="このサイトと重なる所">なぜ取り組むかを、日程の前にすり合わせる。<br>互いへの期待と価値観を話し合う。</td>
+<td data-label="違う所">四つのワークの手順と時間配分を持ち、始めの一歩に絞っている。</td>
+<td data-label="併せて使うなら">まず何をするか、の入口として</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>注 — 読んだ範囲と、「併せて使うなら」の欄</summary>
+
+<ul>
+<li>全文を読んだのは、「プロジェクト憲章の作成」のユーザー向けガイドだけです。ほかは、当たる所を読みました。読んだ範囲は、巻末の「出典」に一件ずつ書いています。</li>
+<li>「併せて使うなら」の欄は、読んだ中身から Claude が考えた案です。実際に組み合わせて試したものではありません。</li>
+</ul>
+</details>
+
+</div></details><details class="sec" id="このサイトの側にあるもの足りないもの" open><summary><h2 class="sec-h2">このサイトの側にあるもの、足りないもの</h2></summary><div class="secbody">
+
+
+<p><a id="pg-this-site"></a>このサイトで読めるのは、おもに人の心の側です。</p>
+<p>「<a href="method-stages.html">メンバーの自我の発達段階から、進め方をデザインする</a>」は、大人の心の発達を段階ごとに書いた記述から、区切りの長さや決め方などの部品を組む案を置いています。そこから、「<a href="emotional-processing.html">感情処理とは</a>」「<a href="defense-mechanisms.html">心理的防衛機制とは</a>」「<a href="protected-holes.html">恐れの種類とは</a>」のようなページへ進めます。</p>
+<p>相手に合わせる、という向きは、Praxis や ICB4 と重なります。違うのは、相手を見る手がかりです。Praxis が載せる率い方の論は、仕事の力量と意欲を見ます。ICB4 は、任せる仕事の大きさを相手の成熟に合わせます。このサイトは、自我の発達段階の記述を手がかりにします。</p>
+<p>足りないものもあります。</p>
+<ul>
+<li>リスク・費用・品質・調達を題にしたページは、HOME の目次に見当たりません。</li>
+<li>様式やひな形、役割の決まりは置いていません。</li>
+<li>始めの一歩から順に進む道が、はっきりしていません。</li>
+<li>発達段階の記述から進め方を組む案は、効き目を確かめていません。</li>
+</ul>
+<p>これらが要るときは、ほかのガイドのほうが役に立ちます。</p>
+</div></details><details class="sec" id="近い見方をしている論考" open><summary><h2 class="sec-h2">近い見方をしている論考</h2></summary><div class="secbody">
+
+
+<p><a id="pg-essays"></a>手引きではありませんが、心の側からプロジェクトを見た論考があります。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>論考</th>
+<th>このサイトと重なる所</th>
+<th>違う所</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="論考">Stewart<br>「Integral Project Management」</td>
+<td data-label="このサイトと重なる所">内面と外側、個人と集団の四つの面から、プロジェクトを見る。<br>話し手も聞き手も、感情の状態に左右されると書く。</td>
+<td data-label="違う所">感情を、自分で扱う力（感情の知能）の側から当てる。</td>
+</tr>
+<tr>
+<td data-label="論考">McManus と Cacioppe（2011 年）<br>「An Integral Approach to Project Management」</td>
+<td data-label="このサイトと重なる所">個人の構え・文化・技能・仕組みの四つの面から見る。<br>要素が欠けたときに出る不安や苛立ちを並べる。</td>
+<td data-label="違う所">五つの水準は、プロジェクトの出来の水準。人の心の段階ではない。</td>
+</tr>
+<tr>
+<td data-label="論考">Sher（2026 年）<br>「The Systems Psychodynamics Within Complex Technological Projects」</td>
+<td data-label="このサイトと重なる所">不安・防衛・投影が、技術のプロジェクトの組織に働くと見る。<br>振り返りの場を、進め方に入れる。</td>
+<td data-label="違う所">組織の境界・権限・役割・課題を単位に見る。<br>一つのプロジェクトについての論考。</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>三つのうち、防衛を扱っているのは Sher の論考です。心の守りがプロジェクトの組織でどう働くかを知りたいときは、この論考が手がかりになります。</p>
+</div></details><details class="sec" id="探しているものから選ぶ" open><summary><h2 class="sec-h2">探しているものから選ぶ</h2></summary><div class="secbody">
+
+
+<p><a id="pg-choose"></a>いま要るものから、開く先を選べます。</p>
+<ul>
+<li><strong>何から始めるかを知りたい</strong>：「プロジェクト憲章の作成」のワークで、なぜ取り組むかを話し合います。</li>
+<li><strong>進め方の選択肢を見たい</strong>：Disciplined Agile の目標の図と、このサイトの「<a href="method-conditions.html">プロジェクト手法の適用条件</a>」を並べて見ます。</li>
+<li><strong>体制や様式を決めたい</strong>：PM² の役割と様式を土台にします。</li>
+<li><strong>費用・調達・品質の手順が要る</strong>：DS-120 か Praxis の、当たる項目を引きます。</li>
+<li><strong>自分やチームに要る力を見渡したい</strong>：ICB4 の能力の要素を物差しにします。</li>
+<li><strong>いまの進め方がうまく働いているかを確かめたい</strong>：Essence の、チームと進め方の項目で見ます。</li>
+<li><strong>話が通じない、不安が強い、決まりが守られない</strong>：このサイトの「<a href="method-stages.html">メンバーの自我の発達段階から、進め方をデザインする</a>」と「<a href="anxiety.html">不安とは</a>」から入ります。</li>
+</ul>
+<p>一つに決める必要はありません。たとえば、「プロジェクト憲章の作成」で始め、PM² の様式で体制を書き、人のことで行き詰まったときにこのサイトを開く、という使い方が考えられます。</p>
+</div></details><details class="sec" id="保持論点"><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+<ul>
+<li>発達段階の記述から組んだ進め方の案は、ほかのガイドの手順と組み合わせたとき、どこで助けになり、どこで妨げになるのか。</li>
+</ul>
+</div></details><details class="sec" id="出典" open><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+
+
+<p><a id="pg-sources"></a>ガイドと論考ごとに、読んだ範囲を添えます。どれも 2026-12-24 に読みました。</p>
+<ul>
+<li><strong>Disciplined Agile</strong>：PMI「<a href="https://web.archive.org/web/20210508141542/https://www.pmi.org/disciplined-agile/process-goals">Process Goals</a>」「<a href="https://web.archive.org/web/20260813040403/https://www.pmi.org/disciplined-agile/mindset/promises">Promises</a>」（Wayback の 2021-05-08 と 2026-08-13 の記録で、読んだのは、この二頁の全文）</li>
+<li><strong>Essence</strong>：Object Management Group (2018)「<a href="https://web.archive.org/web/20260501192535/https://www.omg.org/spec/Essence/1.2/PDF">Essence – Kernel and Language for Software Engineering Methods, Version 1.2</a>」（Wayback の 2026-05-01 の記録で確認。pp.9・11・12・15〜18・21・50・52・57〜59・63・64。読んだのは、おもに考え方と核の部）</li>
+<li><strong>ICB4</strong>：IPMA「<a href="https://web.archive.org/web/20240605234954/https://www.gpm-ipma.de/fileadmin/user_upload/ICB4_Projektmanagement.pdf">Individual Competence Baseline für Projektmanagement, Version 4.0</a>」（GPM が出したドイツ語版を、Wayback の 2024-06-05 の記録で確認。pp.13・30・66〜69・79・87・106〜110 ほか。日本語は Claude の訳）</li>
+<li><strong>Praxis Framework</strong>：「<a href="https://www.praxisframework.org/en/knowledge/interpersonal-skills">Interpersonal skills</a>」と、そこからつながる対立・伝え合い・チームワーク・率いることの頁、ハーシーとブランチャードの論の頁、「<a href="https://www.praxisframework.org/en/library/encyclopaedia">Encyclopaedia</a>」の項目の題（CC BY-SA 4.0）</li>
+<li><strong>PM²</strong>：European Commission「<a href="https://pm2.europa.eu/">PM² Overview</a>」（2026 年。PDF の 4〜20 頁・33〜35 頁ほか。読んだのは、この概要の版。CC BY 4.0）</li>
+<li><strong>DS-120</strong>：デジタル庁「<a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/0af5ce68/20260715_resources_standard_guidelines_guideline_05.pdf">デジタル・ガバメント推進標準ガイドライン実践ガイドブック</a>」（2026-06-12 改定。460 頁のうち、目次と、PDF の 1〜3・57・61・62・76 頁ほか）</li>
+<li><strong>プロジェクト憲章の作成</strong>：総務省「<a href="https://www.soumu.go.jp/main_content/001068280.pdf">実践ガイド「プロジェクト憲章の作成」ユーザー向けガイド</a>」（2026 年 3 月。全文。<a href="https://www.soumu.go.jp/main_sosiki/gyoukan/kanri/02gyokan01_04000510.html">掲載頁</a>）</li>
+<li><strong>Stewart</strong>：Stewart, A.「<a href="https://www.integralworld.net/stewart.html">Integral Project Management</a>」（全文）</li>
+<li><strong>McManus と Cacioppe</strong>：McManus, J. &amp; Cacioppe, R. (2011)「<a href="https://web.archive.org/web/20250317150138/https://integralleadershipreview.com/1556-an-integral-approach-to-project-management/">An Integral Approach to Project Management</a>」<em>Integral Leadership Review</em>, March 2011（Wayback の 2025-03-17 の記録で、図の中の細かい字を除いて確認）</li>
+<li><strong>Sher</strong>：Sher, M. (2026)「<a href="https://tavinstitute.org/news/the-systems-psychodynamics-within-complex-technological-projects">The Systems Psychodynamics Within Complex Technological Projects</a>」The Tavistock Institute of Human Relations（全文）</li>
+</ul>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="method-design.html">プロジェクトの進め方をデザインする</a> ・
+                                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
