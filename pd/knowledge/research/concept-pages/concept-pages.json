@@ -902,6 +902,16 @@
       }
     },
     {
+      "id": "shape-of-debt",
+      "title": "負債の形とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/shape-of-debt/READER-shape-of-debt.md",
+      "html": "pd/reader/shape-of-debt.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "no", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "yes", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "yes", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"}
+    },
+    {
       "id": "design-patterns",
       "title": "デザインパターンとは",
       "type": "concept",

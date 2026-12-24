@@ -858,6 +858,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 負債の形とは（自作ライブラリ・工事中・noindex・2026-12-24）。五つの負債への当てはめは debt-shapes.html
+        ROOT / "knowledge/research/shape-of-debt/READER-shape-of-debt.md",
+        ROOT / "scripts/reader-shape-of-debt-template.html",
+        ROOT / "reader/shape-of-debt.html",
+        "flow",
+    ),
+    (
         # 負債の形を、技術・経営・心・理解に当てる（アダプタ・工事中・noindex・2026-12-20）。清算のページの比べる表を移した
         ROOT / "knowledge/research/debt-shapes/READER-debt-shapes.md",
         ROOT / "scripts/reader-debt-shapes-template.html",
