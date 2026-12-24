@@ -6,7 +6,7 @@
 <line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
 <text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">① 知識の整理()</text>
 <text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">② プログラム()</text>
-<text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">③ 読む中身()</text>
+<text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">③ 論とやり方()</text>
 <path d="M600.0,220 L600.0,942.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
 <path d="M540.0,302.0 L600.0,302.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
 <rect x="220.0" y="274" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
