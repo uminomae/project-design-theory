@@ -347,6 +347,11 @@ body.reader-flow .reader-article .tablefit.cols-3 th:first-child,
 body.reader-flow .reader-article .tablefit.cols-3 td:first-child { width: 32%; }
 body.reader-flow .reader-article .tablefit.cols-3 th:nth-child(2),
 body.reader-flow .reader-article .tablefit.cols-3 td:nth-child(2) { width: 30%; }
+/* 事例を並べる表（名とねらい・事例・違う所）：真ん中の列を広く取り、行の高さを詰める（2026-12-24） */
+@media (min-width: 601px) {
+    body.reader-flow .reader-article .tablefit.cases th:first-child { width: 27%; }
+    body.reader-flow .reader-article .tablefit.cases th:nth-child(2) { width: 51%; }
+}
 body.reader-flow .reader-article .tablefit.cols-4 th:first-child,
 body.reader-flow .reader-article .tablefit.cols-4 td:first-child { width: 22%; }
 body.reader-flow .reader-article .tablefit.cols-4 th:nth-child(2),
