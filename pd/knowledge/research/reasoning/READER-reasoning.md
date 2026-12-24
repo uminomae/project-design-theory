@@ -22,7 +22,7 @@
 <ul class="reader-lead__list">
 <li><b><a href="#rs-count">推論は、いくつに数えられてきたか</a></b>：二つ・三つの数え方と三段の分け方を、誰が、何を単位に数えたかで並べます。</li>
 <li><b><a href="#rs-map">四つの形を、何から何へ推論するかで並べる</a></b>：このページが並べる四つの形を、何から何へ推論するかと、それだけでは何を確かにできないかで見ます。</li>
-<li><b><a href="#rs-deduction">演繹は、必ず出るが、前提の外へは出ない</a></b>：アリストテレスの定義と、ミルの「論点先取ではないか」という問いです。</li>
+<li><b><a href="#rs-deduction">演繹は、必ず出るが、前提の外へは出ない</a></b>：アリストテレスの定義、三段論法と順に導くこととを分けて見たデカルト、ミルの「論点先取ではないか」という問いです。</li>
 <li><b><a href="#rs-induction">帰納は、未来が過去に似ることを、事例では示せない</a></b>：ヒュームの問いと、パースの「引く数を増やせば直っていく」という見方です。</li>
 <li><b><a href="#rs-hypothesis">仮説は、性質を引くので、厳密には数えられない</a></b>：パースが仮説を帰納と見分けた所です。</li>
 <li><b><a href="#rs-analogy">類推の席は、数え方で変わる</a></b>：五人が類推をどこに置いたかを並べます。</li>
@@ -105,13 +105,20 @@
 
 <a id="rs-deduction"></a>演繹の強みは、前提が正しければ、結論が必ず正しいことです。アリストテレスの定義の「必ず出てくる」が、この強みを言っています。
 
-その強みが、そのまま限界にもなる、と問われてきました。ミルは『論理学体系』で、「人はみな死ぬ。ソクラテスは人である。だからソクラテスは死ぬ」という三段論法を例に、次の批判を紹介し、反論できないと認めています。人がみな死ぬと言えるのは、ソクラテスも死ぬとすでに分かっているからで、結論は前提に先に入っている。だから三段論法は、論点先取（証明すべきことを前提に置いてしまうこと）ではないか、という批判です。
+必ず出るという強みは、まだ知らないことを知る助けになるのでしょうか。デカルトは『方法序説』（1637）で、この問いに触れています。三段論法と、論理学のほかの教えの大部分は、物事を学ぶよりも、すでに知っていることを人に説明するのに役立つ、と第 2 部に書きました。一方で、幾何学者が難しい証明にたどり着くときに使う、単純でやさしい根拠の長い鎖は、手本にしています。デカルトは、人が知りうることは、みな同じようにつながっている、と思い描きました。偽を真と受け取らず、一つを別の一つから導く順番を守れば、どれほど遠いことにも最後にはたどり着く、と続けます。三段論法と、順に導いていくこととを、分けて見ている、と読めます（このページの読み）。
+
+同じ本の第 6 部には、導くだけでは決まらない所も書かれています。自然の個々の結果は、原理からいくつもの違った仕方で導けてしまい、そのどれによるのかを見分けるには、実験を探すしかない、というのです。
+
+結論が必ず出るという強みは、そのまま限界にもなる、と問われてきました。ミルは『論理学体系』で、「人はみな死ぬ。ソクラテスは人である。だからソクラテスは死ぬ」という三段論法を例に、次の批判を紹介し、反論できないと認めています。人がみな死ぬと言えるのは、ソクラテスも死ぬとすでに分かっているからで、結論は前提に先に入っている。だから三段論法は、論点先取（証明すべきことを前提に置いてしまうこと）ではないか、という批判です。
 
 ミルの答えは、三段論法を捨てることではありませんでした。ミルは、推論はどれも個別のことから個別のことへ進み、「人はみな死ぬ」のような一般の文は、すでにした推論の記録と、次の推論のための短い式だ、と置き直しました。演繹の芯に、事例から広げる推論を見つけた、と読めます。
 
 <details><summary>詳しく — 原文の鍵の文</summary>
 
 - アリストテレス『分析論前書』第 1 巻 第 1 章（Jenkinson 訳）：「A syllogism is discourse in which, certain things being stated, something other than what is stated follows of necessity from their being so.」
+- デカルト『方法序説』第 2 部（アダンとタヌリの全集 第 6 巻 p.17。1637 年の初版では pp.18–19）：論理学について「ses syllogismes & la pluspart de ses autres instructions seruent plutost a expliquer a autruy les choses qu'on sçait […] qu'a les apprendre」。続く四つの規則（pp.18–19）は、明らかに真と知ったことだけを受け取る、難しい問題を分ける、単純なものから順に進む、もれなく数え上げて見直す、という考えの進め方の決まりで、この本は推論の種類を数えていない。
+- 同 第 2 部（p.19。初版 pp.20–21）：幾何学者の「longues chaisnes de raisons, toutes simples & faciles」から思い描いたこととして、「pouruû seulement qu'on s'abstiene d'en receuoir aucune pour vraye qui ne le soit, & qu'on garde tousiours l'ordre qu'il faut, pour les déduire les vnes des autres」なら、たどり着けないほど遠いものは無い。
+- 同 第 6 部（pp.64–65。初版 p.65）：個々の結果は、原理から「il peut en estre déduit en plusieurs diuerses façons」。そのどれによるのかを見つけるには「chercher derechef quelques experiences」のほかに手だてを知らない。
 - ミル『論理学体系』第 2 巻 第 3 章 §2（第 8 版 p.140）：三段論法は論点先取だという批判について「This doctrine appears to me irrefragable」。
 - 同 §4（p.146）：「All inference is from particulars to particulars: General propositions are merely registers of such inferences already made, and short formulae for making more」。
 
@@ -207,6 +214,7 @@
 
 - アリストテレス『分析論前書』：Jenkinson の英訳を、[The Internet Classics Archive（MIT）](http://classics.mit.edu/Aristotle/prior.html)で読めます。シュロギスモスの定義は第 1 巻 第 1 章、帰納は第 2 巻 第 23 章、例は第 24 章、還元は第 25 章です。
 - アリストテレス『トピカ』と『弁論術』：同じ所で、Pickard-Cambridge の英訳の[『トピカ』](http://classics.mit.edu/Aristotle/topics.html)（二つの種類は第 1 巻 第 12 章）と、Rhys Roberts の英訳の[『弁論術』](http://classics.mit.edu/Aristotle/rhetoric.html)（例とエンテューメーマは第 1 巻 第 2 章）を読めます。
+- デカルト『方法序説』（1637）：初版を、スミソニアン図書館の走査で [Internet Archive](https://archive.org/details/discoursdelamet00desca) から読めます。頁の番号は、アダンとタヌリの全集 第 6 巻（1902、Toronto 大学の走査で [Internet Archive](https://archive.org/details/oeuvresdedesca06desc)）のものです。三段論法と四つの規則、根拠の鎖は第 2 部、実験で見分けることは第 6 部です。日本語では、[山形浩生の訳](https://www.genpaku.org/dcart01/dcart10j.pdf)（1999、訳者が未完成のベータ版と断っています）を無料で読めます。
 - ヒューム『人間知性研究』（1748）：Open Court 版（1907）の Cornell 大学図書館の走査を [Internet Archive](https://archive.org/details/cu31924014603967) で読めます。帰納の問いは第 4 節 第 2 部、類推は第 9 節「動物の理性について」です。
 - カント『論理学』（イェッシェ編、1800）：アカデミー版 第 9 巻を、Duisburg-Essen 大学の [Kant im Korpus](https://korpora.org/kant/aa09/114.html) で、頁ごとに読めます。推理の分け方は §41–43（p.114）、帰納と類推は §81–84（[pp.131–133](https://korpora.org/kant/aa09/132.html)）です。
 - ミル『論理学体系』（1843）：第 8 版（New York, 1874）の米国議会図書館の走査を [Internet Archive](https://archive.org/details/systemoflogicrat01mill) で読めます。三段論法の問いは第 2 巻 第 3 章、類推は第 3 巻 第 20 章「類推について」です。
@@ -216,10 +224,10 @@
 
 <details><summary>出典</summary>
 
-出典：Aristotle, *Prior Analytics*, trans. A. J. Jenkinson（[The Internet Classics Archive・全文](http://classics.mit.edu/Aristotle/prior.mb.txt)で本文照合済（訳）。I.1・II.23–27）。Aristotle, *Topics*, trans. W. A. Pickard-Cambridge（[全文](http://classics.mit.edu/Aristotle/topics.mb.txt)で本文照合済（訳）。I.12）。Aristotle, *Rhetoric*, trans. W. Rhys Roberts（[全文](http://classics.mit.edu/Aristotle/rhetoric.mb.txt)で本文照合済（訳）。I.2）。Kant, I. (1800) *Logik. Ein Handbuch zu Vorlesungen*, hrsg. G. B. Jäsche（Akademie-Ausgabe Bd. IX。[Kant im Korpus](https://korpora.org/kant/aa09/114.html) で本文照合済。§§41–44 pp.114–115・§§81–84 pp.131–133）。Hume, D. (1748) *An Enquiry Concerning Human Understanding*（Chicago: Open Court, 1907。[Internet Archive `cu31924014603967`](https://archive.org/details/cu31924014603967)・Cornell 大学図書館の走査で本文照合済。§IV Part II p.37・§IX p.108）。Mill, J. S. (1843) *A System of Logic, Ratiocinative and Inductive*（8th ed., New York: Harper & Brothers, 1874。[Internet Archive `systemoflogicrat01mill`](https://archive.org/details/systemoflogicrat01mill)・米国議会図書館の走査で本文照合済。Book II ch.III pp.140–146・Book III ch.XX §§1–3 pp.393–397）。Peirce, C. S. (1878) "Deduction, Induction, and Hypothesis", *Popular Science Monthly* 13, pp.470–482（[Wikisource](https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_13/August_1878/Illustrations_of_the_Logic_of_Science_VI) で本文照合済）。Peirce, C. S. (1883) "A Theory of Probable Inference", in *Studies in Logic by Members of the Johns Hopkins University*, Boston: Little, Brown, pp.126–181（[Internet Archive `studiesinlogic00peiruoft`](https://archive.org/details/studiesinlogic00peiruoft)・Toronto 大学の走査で本文照合済。pp.143・158–160）。Shanahan, T. "Deductive and Inductive Arguments", *Internet Encyclopedia of Philosophy*（[iep.utm.edu](https://iep.utm.edu/deductive-inductive-arguments/) で本文照合済）。Douven, I. (2011, substantive revision 2025) "Abduction", *Stanford Encyclopedia of Philosophy*（[plato.stanford.edu](https://plato.stanford.edu/entries/abduction/) で本文照合済。§1）。CHC の整理は「[知能とは](intelligence-structure.html)」の出典（McGrew 2009）による。
+出典：Aristotle, *Prior Analytics*, trans. A. J. Jenkinson（[The Internet Classics Archive・全文](http://classics.mit.edu/Aristotle/prior.mb.txt)で本文照合済（訳）。I.1・II.23–27）。Aristotle, *Topics*, trans. W. A. Pickard-Cambridge（[全文](http://classics.mit.edu/Aristotle/topics.mb.txt)で本文照合済（訳）。I.12）。Aristotle, *Rhetoric*, trans. W. Rhys Roberts（[全文](http://classics.mit.edu/Aristotle/rhetoric.mb.txt)で本文照合済（訳）。I.2）。Descartes, R. (1637) *Discours de la méthode*, Leyde: Ian Maire（[Internet Archive `discoursdelamet00desca`](https://archive.org/details/discoursdelamet00desca)・Smithsonian Libraries の走査で本文照合済。pp.18–21・64–65）。同じ本文を *Œuvres de Descartes*, publiées par C. Adam & P. Tannery, t. VI, Paris: Léopold Cerf, 1902（[Internet Archive `oeuvresdedesca06desc`](https://archive.org/details/oeuvresdedesca06desc)・Toronto 大学の走査で本文照合済。pp.17–19・64–65）。Kant, I. (1800) *Logik. Ein Handbuch zu Vorlesungen*, hrsg. G. B. Jäsche（Akademie-Ausgabe Bd. IX。[Kant im Korpus](https://korpora.org/kant/aa09/114.html) で本文照合済。§§41–44 pp.114–115・§§81–84 pp.131–133）。Hume, D. (1748) *An Enquiry Concerning Human Understanding*（Chicago: Open Court, 1907。[Internet Archive `cu31924014603967`](https://archive.org/details/cu31924014603967)・Cornell 大学図書館の走査で本文照合済。§IV Part II p.37・§IX p.108）。Mill, J. S. (1843) *A System of Logic, Ratiocinative and Inductive*（8th ed., New York: Harper & Brothers, 1874。[Internet Archive `systemoflogicrat01mill`](https://archive.org/details/systemoflogicrat01mill)・米国議会図書館の走査で本文照合済。Book II ch.III pp.140–146・Book III ch.XX §§1–3 pp.393–397）。Peirce, C. S. (1878) "Deduction, Induction, and Hypothesis", *Popular Science Monthly* 13, pp.470–482（[Wikisource](https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_13/August_1878/Illustrations_of_the_Logic_of_Science_VI) で本文照合済）。Peirce, C. S. (1883) "A Theory of Probable Inference", in *Studies in Logic by Members of the Johns Hopkins University*, Boston: Little, Brown, pp.126–181（[Internet Archive `studiesinlogic00peiruoft`](https://archive.org/details/studiesinlogic00peiruoft)・Toronto 大学の走査で本文照合済。pp.143・158–160）。Shanahan, T. "Deductive and Inductive Arguments", *Internet Encyclopedia of Philosophy*（[iep.utm.edu](https://iep.utm.edu/deductive-inductive-arguments/) で本文照合済）。Douven, I. (2011, substantive revision 2025) "Abduction", *Stanford Encyclopedia of Philosophy*（[plato.stanford.edu](https://plato.stanford.edu/entries/abduction/) で本文照合済。§1）。CHC の整理は「[知能とは](intelligence-structure.html)」の出典（McGrew 2009）による。
 
 </details>
 
 ## このページの作り方
 
-<a id="rs-method"></a>このページは、pjdhiro の問いに、Claude が原典を読んで書いたものです。原典は、事典の項目を除く八つ（アリストテレスの三つ・ヒューム・カント・ミル・パースの二つ）を、それぞれの走査や全文の写しで、引いた箇所の前後の節まで読みました。いまの数え方は、二つの哲学の事典の項目で見ました。英文とドイツ語の訳は、どれも Claude です。二つの表の列の立て方、数が分かれるのは数える単位が違うからという読み、四つの形が互いの中に見つかるという読みは、Claude がしたものです。pjdhiro の言葉は、考える力の整理について Claude と話したときのものです。
+<a id="rs-method"></a>このページは、pjdhiro の問いに、Claude が原典を読んで書いたものです。原典は、事典の項目を除く九つ（アリストテレスの三つ・デカルト・ヒューム・カント・ミル・パースの二つ）を、それぞれの走査や全文の写しで、引いた箇所の前後の節まで読みました。いまの数え方は、二つの哲学の事典の項目で見ました。英文・ドイツ語・フランス語の訳は、どれも Claude です。二つの表の列の立て方、デカルトが三段論法と順に導くこととを分けて見ているという読み、数が分かれるのは数える単位が違うからという読み、四つの形が互いの中に見つかるという読みは、Claude がしたものです。pjdhiro の言葉は、考える力の整理について Claude と話したときのものです。
