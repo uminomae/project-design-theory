@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/project-pattern-facade.html を直接編集しないでください。
+  正本:   knowledge/research/project-pattern-facade/READER-project-pattern-facade.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  込み入った営みを、中を全部知らない人にも始められるようにする入口（目次）の作り方。囲む、つなぐ、名付ける、くり返す、持ち上げる、の五つの手順と、引き継ぎの例、入口の一枚の書き方、WBS・ガントチャート・マインドマップ・コンセプトマップとの違いを書いています。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-dita-type" content="pdPractice">
+    <meta name="pd-dita-note" content="読む：pdPractice：込み入った営みに入口を付けるため、五つの手順（囲む・つなぐ・名付ける・くり返す・持ち上げる）を順に進む">
+    <title>プロジェクトのデザインパターン：ファサード | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="込み入った営みを、中を全部知らない人にも始められるようにする入口（目次）の作り方。囲む、つなぐ、名付ける、くり返す、持ち上げる、の五つの手順と、引き継ぎの例、入口の一枚の書き方、WBS・ガントチャート・マインドマップ・コンセプトマップとの違いを書いています。">
+    <meta property="og:title" content="プロジェクトのデザインパターン：ファサード">
+    <meta property="og:description" content="込み入った営みを、中を全部知らない人にも始められるようにする入口（目次）の作り方。囲む、つなぐ、名付ける、くり返す、持ち上げる、の五つの手順と、引き継ぎの例、入口の一枚の書き方、WBS・ガントチャート・マインドマップ・コンセプトマップとの違いを書いています。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="プロジェクトのデザインパターン：ファサード">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-24">
+    <meta property="article:modified_time" content="2026-12-24">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "プロジェクトのデザインパターン：ファサード",
+          "description": "込み入った営みを、中を全部知らない人にも始められるようにする入口（目次）の作り方。囲む、つなぐ、名付ける、くり返す、持ち上げる、の五つの手順と、引き継ぎの例、入口の一枚の書き方、WBS・ガントチャート・マインドマップ・コンセプトマップとの違いを書いています。",
+          "keywords": "デザインパターン, ファサード, 目次, 引き継ぎ, コンセプトマップ, マインドマップ, WBS, ガントチャート, 進め方の設計, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-24",
+          "dateModified": "2026-12-24",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "ファサード"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「プロジェクトのデザインパターン：ファサード」のページです（工事中）。込み入った営みを、中を全部知らない人にも始められるようにする入口（目次）の作り方。囲む、つなぐ、名付ける、くり返す、持ち上げる、の五つの手順と、引き継ぎの例、入口の一枚の書き方、WBS・ガントチャート・マインドマップ・コンセプトマップとの違いを書いています。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/project-pattern-facade/READER-project-pattern-facade.md">GitHub の原稿</a><br>
+                注記：まだ途中のページです。人の校閲はまだです。
+            </div>
+            <header class="reader-hero">
+                <h1>プロジェクトのデザインパターン：ファサード <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">線が集まる所を、入口にする</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="ppf-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が書き、ソフトウェアのデザインパターンの一つ、ファサードを、プロジェクトの進め方を設計する方法として使うやり方を書いています。</p>
+<p>問い：込み入った営みを、中を全部知らない人にも始められるようにするには、どんな入口を、どう作ればよいのでしょうか。</p>
+<p>今のところの答え：重要なことを丸で囲み、関係を線で結んで名前を付けます。線が集まった所を上に置くと、入口の言葉が見つかります。</p>
+<p>骨格：なぜ入口を付けるのかから始め、五つの手順、引き継ぎの例、入口の一枚の書き方、実際の入口を見て、ほかの図との違いと、足りない場面へ進みます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>プロジェクトの中では、たくさんのことが絡み合っています。新しく入った人や、別の部署の人は、どこから見ればよいか分かりません。中を全部知らない人にも始められるようにするには、どんな入口を作り、どう書き表し、どう中身とつなげばよいのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>ソフトウェアの設計には、込み入った中身の手前に、簡単な窓口を一つ置く方法があります。ファサードと呼ばれる<a href="design-patterns.html">デザインパターン</a>です。</p>
+<p>プロジェクトでは、この窓口に当たるものとして、いくつかの言葉を並べた目次を置けます。入口の言葉は、初めに決めるのではなく、中のことを線で結んでいくうちに、線が集まる所として見つかります。</p>
+<p>見つかった言葉を上に置き、残りをその下にぶら下げると、ツリーになります。ツリーに入りきらない横の線は、消さずにリンクとして残します。</p>
+<p>入口があっても、中へじかに行く道は閉じません。使った人が迷った所は、囲み直す所、結び直す所を教えてくれます。</p>
+</div>
+
+<details id="fig-project-pattern-facade-uml-props" data-peek hidden><summary>ファサードを使うときの図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラスの箱の中に、操作を順に行う流れ（アクティビティ図）を描いたもの</li>
+<li>ページの種類（ナレッジタイプ）：やり方（proc）</li>
+<li>クラス：「ファサード」</li>
+<li>操作：「1. 囲む」「2. つなぐ」「3. 名付ける」「4. くり返す」「5. 持ち上げる」</li>
+<li>クラスを形にするページ：このページ（概念ページは無い）</li>
+<li>行う人：「プロジェクトをデザインする人」</li>
+<li>順に渡すもの：「丸の集まり」→「線の図」→「名前の付いた線」→「描き直した図」→「入口のツリー」。一巡：使った人が迷うたびに、一巡する</li>
+<li>脇に置くもの：「横の線」（消さずにリンクで残す）</li>
+<li>読み取り元：operations の印と、章・表</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>ファサードを使うときの図</b> <a class="info-i" href="#fig-project-pattern-facade-uml-props" aria-label="ファサードを使うときの図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-project-pattern-facade-uml" data-zoom data-zoom-title="ファサードを使うときの図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 610" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="行う人は、プロジェクトをデザインする人。ファサードのクラスの箱の中に、五つの操作を順に行う流れを描いた図。囲むと、丸の集まりが次へ渡る。つなぐと、線の図が渡る。名付けると、名前の付いた線が渡る。くり返すと、描き直した図が渡る。持ち上げると、入口のツリーになり、横の線は消さずにリンクで残す。使った人が迷うたびに、一巡する。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(0 130)">
+<rect x="20" y="16" width="1460" height="448" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750.0" y="50" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">ファサード</text>
+<line x1="20" y1="68" x2="1480" y2="68" stroke="#334155" stroke-width="2"/>
+<circle cx="68" cy="236" r="13" fill="#0f172a"/>
+<path d="M81.0,236 H113.0 M104.0,230 L113.0,236 L104.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M115.0,236 L132.0,219 L149.0,236 L132.0,253 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<path d="M149.0,236 H173.0 M164.0,230 L173.0,236 L164.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="175.0" y="190.0" width="108.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text x="229.0" y="230.5" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. 囲む()</text>
+<text x="229.0" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 3</text>
+<path d="M283.0,236 H307.0 M298.0,230 L307.0,236 L298.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="309.0" y="204.0" width="70.2" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="344.1" y="230.8" font-size="18" text-anchor="middle" fill="#0f172a">丸の集</text>
+<text x="344.1" y="254.2" font-size="18" text-anchor="middle" fill="#0f172a">まり</text>
+<path d="M379.2,236 H403.2 M394.2,230 L403.2,236 L394.2,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="405.2" y="190.0" width="108.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text x="459.2" y="229.4" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">2. つなぐ()</text>
+<text x="459.2" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
+<path d="M513.2,236 H537.2 M528.2,230 L537.2,236 L528.2,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="539.2" y="204.0" width="70.2" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="574.3" y="242.5" font-size="18" text-anchor="middle" fill="#0f172a">線の図</text>
+<path d="M609.4,236 H633.4 M624.4,230 L633.4,236 L624.4,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="635.4" y="190.0" width="108.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text x="689.4" y="219.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3.</text>
+<text x="689.4" y="241.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">名付ける()</text>
+<text x="689.4" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
+<path d="M743.4,236 H767.4 M758.4,230 L767.4,236 L758.4,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="769.4" y="204.0" width="70.2" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="804.5" y="232.2" font-size="13" text-anchor="middle" fill="#0f172a">名前の付</text>
+<text x="804.5" y="249.1" font-size="13" text-anchor="middle" fill="#0f172a">いた線</text>
+<path d="M839.6,236 H863.6 M854.6,230 L863.6,236 L854.6,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="865.6" y="190.0" width="108.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text x="919.6" y="219.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">4.</text>
+<text x="919.6" y="241.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">くり返す()</text>
+<text x="919.6" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
+<path d="M973.6,236 H997.6 M988.6,230 L997.6,236 L988.6,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="999.6" y="204.0" width="70.2" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="1034.7" y="230.8" font-size="18" text-anchor="middle" fill="#0f172a">描き直</text>
+<text x="1034.7" y="254.2" font-size="18" text-anchor="middle" fill="#0f172a">した図</text>
+<path d="M1069.8,236 H1093.8 M1084.8,230 L1093.8,236 L1084.8,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="1095.8" y="190.0" width="108.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text x="1149.8" y="219.9" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">5.</text>
+<text x="1149.8" y="238.1" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">持ち上げる()</text>
+<text x="1149.8" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 3</text>
+<path d="M1149.8,282.0 V328.0 M1143.8,318.0 L1149.8,328.0 L1155.8,318.0" fill="none" stroke="#334155" stroke-width="2"/><rect x="1085.8" y="330.0" width="128.0" height="72" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="1149.8" y="358.5" font-size="18" text-anchor="middle" fill="#0f172a">横の線</text>
+<text x="1149.8" y="376.4" font-size="16" text-anchor="middle" fill="#64748b">消さずにリンク</text>
+<text x="1149.8" y="397.2" font-size="16" text-anchor="middle" fill="#64748b">で残す</text>
+<path d="M1203.8,236 H1227.8 M1218.8,230 L1227.8,236 L1218.8,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="1229.8" y="204.0" width="70.2" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="1264.9" y="230.8" font-size="18" text-anchor="middle" fill="#0f172a">入口の</text>
+<text x="1264.9" y="254.2" font-size="18" text-anchor="middle" fill="#0f172a">ツリー</text>
+<path d="M1300.0,236 H1324.0 M1315.0,230 L1324.0,236 L1315.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M1326.0,236 L1343.0,219 L1360.0,236 L1343.0,253 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><text x="1362.0" y="224" font-size="16" fill="#334155">[else]</text>
+<path d="M1360.0,236 H1411.0 M1402.0,230 L1411.0,236 L1402.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<circle cx="1428.0" cy="236" r="15" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="1428.0" cy="236" r="9" fill="#0f172a"/>
+<path d="M1343.0,219 V122 H132.0 V217 M126.0,206 L132.0,217 L138.0,206" fill="none" stroke="#c2410c" stroke-width="2"/><text x="737.5" y="110" font-size="18" text-anchor="middle" fill="#c2410c">[使った人が迷うたびに、一巡する]</text>
+</g>
+<g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="750.0" cy="24" r="11"/><path d="M750.0,35 V64 M730.0,46 H770.0 M750.0,64 L735.0,86 M750.0,64 L765.0,86"/></g>
+<text x="750.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">プロジェクトをデザインする人</text>
+<path d="M750.0,120 V144 M744.0,133 L750.0,144 L756.0,133" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<text x="764.0" y="139.0" font-size="15" fill="#0f766e">行う</text>
+</svg>
+<figcaption>五つの手順で、何が次へ渡り、何を脇に残すか（印と章から描いた図）</figcaption>
+</figure>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="なぜ入口を一つ付けるのか" open><summary><h2 class="sec-h2">なぜ、入口を一つ付けるのか</h2></summary><div class="secbody">
+
+
+<p>引き継ぎの資料を渡された人が、五十のファイルを前にして手を止めることがあります。足りないのは、情報ではなさそうです。どれから開けばよいか、どれとどれが関係しているかが、ファイルの並びからは読めないのです。</p>
+<p>全部を説明すれば済みそうですが、聞く側は、まだ何が大事かを知りません。説明が長いほど、始めるのは遅くなります。</p>
+<p>ファサードの考え方では、中身はそのままにして、手前に簡単な入口を一つ置きます。大学の授業の資料は、ねらいを「込み入った部分に、簡単な、まとまった窓口を用意する」と説明しています（<a href="https://cmu-17-214.github.io/s2022/slides/20220419-design-patterns-tour.pdf">カーネギーメロン大学の資料</a> 62 枚目）。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>ソフトウェアのファサード</th><th>プロジェクトでは</th></tr></thead><tbody>
+<tr><td data-label="ソフトウェアのファサード">中が込み入っていて、使う側が扱いきれない</td><td data-label="プロジェクトでは">関わることが多く、初めての人が、どこから見ればよいか分からない</td></tr>
+<tr><td data-label="ソフトウェアのファサード">手前に、簡単な窓口を一つ置く</td><td data-label="プロジェクトでは">手前に、いくつかの言葉を並べた目次を置く</td></tr>
+<tr><td data-label="ソフトウェアのファサード">中身は、そのまま残る</td><td data-label="プロジェクトでは">資料や決まりは、そのまま残る</td></tr>
+<tr><td data-label="ソフトウェアのファサード">窓口を呼べば、中の仕事が動く</td><td data-label="プロジェクトでは">入口が示すのは道まで。読むのも、動くのも、人</td></tr>
+</tbody></table></div></div></div>
+
+<p>同じ資料は、中を隠す形と、見せたままにする形の、両方があるとも書いています。プロジェクトの入口では、見せたままにするほうが使いやすそうです。慣れた人は、入口を通らずに、要る資料をじかに開けるからです。</p>
+<p>入口を付けることは、進め方の設計の一部です。プロジェクトデザイン論は、プロジェクトの中身と並べて、進め方そのものの設計も対象にしています（「<a href="theory-frame.html">プロジェクトデザイン論の枠</a>」）。</p>
+<p>残るのは、入口にどの言葉を置くかです。次の五つの手順は、それを見つけるためのものです。</p>
+</div></details><details class="sec" id="五つの手順" open><summary><h2 class="sec-h2">五つの手順</h2></summary><div class="secbody">
+
+
+<p><a id="ppf-steps"></a>手順を行うのは、プロジェクトをデザインする人です。中をよく知る人と、初めて見る人の両方がいると、進めやすくなります。大きな紙と付箋があれば始められます。前の手順でできたものを、次の手順で使います。</p>
+<h3 id="1-囲む--重要なことを丸で囲む">1　囲む — 重要なことを、丸で囲む</h3>
+<p>資料や話し合いの記録から、重要な言葉を抜き出し、一つずつ丸で囲みます。紙の上に、丸の集まりができます。順番も、大きい小さいも、まだ決めません。</p>
+<p>確かめる問いは、次の三つです。</p>
+<ul>
+<li>この入口は、誰が、何を始めるためのものか。</li>
+<li>その人が知らないと、つまずく言葉は何か。</li>
+<li>一つの丸に、二つ以上のことが入っていないか。</li>
+</ul>
+<h3 id="2-つなぐ--関係のあるものを線で結ぶ">2　つなぐ — 関係のあるものを、線で結ぶ</h3>
+<p>丸の集まりを見て、関係のあるものどうしを線で結びます。線の図になると、どこにもつながらない丸も見えてきます。</p>
+<p>確かめる問いは、次の二つです。</p>
+<ul>
+<li>片方が変わると、もう片方も変わるか。</li>
+<li>つながらない丸は、要らないものか、それとも、間にあるものをまだ囲んでいないのか。</li>
+</ul>
+<h3 id="3-名付ける--線に関係の名前を付ける">3　名付ける — 線に、関係の名前を付ける</h3>
+<p>線の一本ずつに、「決まると、予約できる」「先に払う」のような、関係の名前を書きます。名前の付いた線は、丸と丸を合わせて一つの文として読めます。名前が出てこない線は、関係をまだ分かっていない所かもしれません。</p>
+<p>確かめる問いは、次の二つです。</p>
+<ul>
+<li>丸・線・丸を続けて読むと、意味の通る文になるか。</li>
+<li>「関係がある」としか書けない線は、どれか。</li>
+</ul>
+<h3 id="4-くり返す--三つをもう一度回す">4　くり返す — 三つを、もう一度回す</h3>
+<p>名前の付いた線を見渡して、1 から 3 をもう一度回します。同じ名前の線が何本も続くときは、その名前の中に、まだ囲んでいない重要なことが隠れているかもしれません。それを丸で囲み、線を結び直します。</p>
+<p>確かめる問いは、次の二つです。</p>
+<ul>
+<li>似た名前の線が、いくつも出てきていないか。</li>
+<li>もう一巡しても、描き直した図はほとんど変わらないか。変わらなければ、次へ進む。</li>
+</ul>
+<h3 id="5-持ち上げる--線が集まる所を上に置く">5　持ち上げる — 線が集まる所を、上に置く</h3>
+<p>線が集まる丸を、上の層に持ち上げます。残りの丸は、いちばん関係の深いものの下にぶら下げます。これが入口のツリーで、上に並んだ言葉が入口になります。</p>
+<p>ツリーでは、一つのものは一か所にしか置けません。二つの枝にまたがる線は、ツリーから外れます。この横の線は消さずに、リンクとして残します。</p>
+<p>確かめる問いは、次の三つです。</p>
+<ul>
+<li>上に並んだ言葉だけを読んで、初めての人が、自分の用のある所を選べるか。</li>
+<li>線は少なくても、落とすと困るものは無いか。あれば、それも入口に置く。</li>
+<li>ツリーから外れた線は、どれか。</li>
+</ul>
+<p>できたツリーは、初めての人に使ってもらいます。迷った所が、言葉の足りない所なら 1 へ、つながりの見えない所なら 2 へ戻ります。</p>
+</div></details><details class="sec" id="例--夏祭りの引き継ぎ" open><summary><h2 class="sec-h2">例 — 夏祭りの引き継ぎ</h2></summary><div class="secbody">
+
+
+<p><a id="ppf-example"></a>五つの手順を、一つの例でたどります。町内の夏祭りを長く仕切ってきた人が、次の人に引き継ぐ場面です。これは Claude が作った例で、実際の出来事の記録ではありません。</p>
+<p>二人は、初めに七つの言葉を丸で囲みました。日程、会場、許可、近所、協力店、係の食事、係の表です。</p>
+<p>線を結んで名前を付けると、「先に払う」「ここから集まる」のように、お金の出入りを言う名前が続きました。けれども、「お金」という丸はありません。「雨なら」「苦情が来たら」で始まる名前も続きました。二周目に、「お金」と「当日の判断」を丸で囲んで、線を結び直しました。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>丸</th><th>線の名前</th><th>つながる丸</th></tr></thead><tbody>
+<tr><td data-label="丸">日程</td><td data-label="線の名前">決まると、予約できる</td><td data-label="つながる丸">会場</td></tr>
+<tr><td data-label="丸">日程</td><td data-label="線の名前">決まると、申し込める</td><td data-label="つながる丸">許可</td></tr>
+<tr><td data-label="丸">日程</td><td data-label="線の名前">決まると、知らせに回れる</td><td data-label="つながる丸">近所</td></tr>
+<tr><td data-label="丸">お金</td><td data-label="線の名前">ここから集まる</td><td data-label="つながる丸">協力店</td></tr>
+<tr><td data-label="丸">お金</td><td data-label="線の名前">先に払う</td><td data-label="つながる丸">会場</td></tr>
+<tr><td data-label="丸">お金</td><td data-label="線の名前">先に払う</td><td data-label="つながる丸">係の食事</td></tr>
+<tr><td data-label="丸">当日の判断</td><td data-label="線の名前">雨なら、組み替える</td><td data-label="つながる丸">係の表</td></tr>
+<tr><td data-label="丸">当日の判断</td><td data-label="線の名前">雨なら、朝に連絡する</td><td data-label="つながる丸">協力店</td></tr>
+<tr><td data-label="丸">当日の判断</td><td data-label="線の名前">苦情が来たら、応じる</td><td data-label="つながる丸">近所</td></tr>
+</tbody></table></div></div></div>
+
+<p>線は九本あり、日程・お金・当日の判断に三本ずつ集まっています。この三つを上に持ち上げると、次のツリーになります。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>入口の言葉</th><th>下にぶら下げるもの</th><th>横の線（リンクで残す）</th></tr></thead><tbody>
+<tr><td data-label="入口の言葉">日程を決める</td><td data-label="下にぶら下げるもの">会場・許可・近所</td><td data-label="横の線（リンクで残す）">会場は「お金を回す」へ。近所は「当日に判断する」へ</td></tr>
+<tr><td data-label="入口の言葉">お金を回す</td><td data-label="下にぶら下げるもの">協力店・係の食事</td><td data-label="横の線（リンクで残す）">協力店は「当日に判断する」へ</td></tr>
+<tr><td data-label="入口の言葉">当日に判断する</td><td data-label="下にぶら下げるもの">係の表</td><td data-label="横の線（リンクで残す）">無い</td></tr>
+</tbody></table></div></div></div>
+
+<p>次の人は、九本の線を覚えなくても、三つの言葉から始められます。日程を動かす話が出れば、「日程を決める」を開き、会場・許可・近所に響くと分かります。横の線を残してあるので、会場を変えると、払うお金も変わることに気づけます。</p>
+<p>三つの言葉は、初めの七つの丸には、一つしかありませんでした。初めに目次を決めていたら、お金と当日の判断は、資料のあちこちに散ったままだったかもしれません。</p>
+</div></details><details class="sec" id="入口の一枚を書く" open><summary><h2 class="sec-h2">入口の一枚を書く</h2></summary><div class="secbody">
+
+
+<p><a id="ppf-sheet"></a>ツリーができたら、初めての人に渡す一枚にします。言葉を並べるだけでは、どれを開けばよいかを選べません。一枚には、次の五つを書きます。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>書くこと</th><th>何のためか</th><th>夏祭りの例</th></tr></thead><tbody>
+<tr><td data-label="書くこと">入口の言葉</td><td data-label="何のためか">いまの用を、選べるようにする。「お金」より「お金を回す」のほうが、何をする所かが伝わる</td><td data-label="夏祭りの例">日程を決める・お金を回す・当日に判断する</td></tr>
+<tr><td data-label="書くこと">どんなときに開くか</td><td data-label="何のためか">中を知らない人が、自分の場面と照らせるようにする</td><td data-label="夏祭りの例">当日に判断する：雨が降りそうなとき、苦情が来たとき</td></tr>
+<tr><td data-label="書くこと">行き先</td><td data-label="何のためか">入口と中身を結び付ける。資料の置き場か、聞く相手を書く</td><td data-label="夏祭りの例">係の表のファイル。去年の当日の責任者</td></tr>
+<tr><td data-label="書くこと">横のリンク</td><td data-label="何のためか">ツリーから外れた関係を残す。行き先と、線の名前を一緒に書く</td><td data-label="夏祭りの例">会場 → お金を回す（先に払う）</td></tr>
+<tr><td data-label="書くこと">全部の一覧</td><td data-label="何のためか">慣れた人が、入口を通らずに、じかに行けるようにする</td><td data-label="夏祭りの例">資料の一覧</td></tr>
+</tbody></table></div></div></div>
+
+<p>中身の説明は、入口に写しません。写すと、中身が変わったときに、入口だけが古いまま残ります。</p>
+<p>場面が変わっても、書くことは同じです。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>場面</th><th>入口になるもの</th><th>結び付ける中身</th></tr></thead><tbody>
+<tr><td data-label="場面">会議</td><td data-label="入口になるもの">初めに見せる、今日決めることの二、三行</td><td data-label="結び付ける中身">それぞれの資料と、前に決めたことの記録</td></tr>
+<tr><td data-label="場面">長い資料</td><td data-label="入口になるもの">一頁目の、問いの一覧</td><td data-label="結び付ける中身">答えの書いてある章</td></tr>
+<tr><td data-label="場面">引き継ぎ</td><td data-label="入口になるもの">することを並べた一枚</td><td data-label="結び付ける中身">手順書・記録・聞く相手</td></tr>
+</tbody></table></div></div></div>
+
+<p>このサイトの目次も、同じ形をしています。「<a href="shelf-mind.html">心の動きを見るページ</a>」は、ページの題の横に、何が書いてあるかを一文で添え、本文は行き先のページに任せています。関係の近いほかの目次へのリンクも、冒頭に並べています。</p>
+</div></details><details class="sec" id="成果事例--プロジェクトデザインのフロー" open><summary><h2 class="sec-h2">成果事例 — プロジェクトデザインのフロー</h2></summary><div class="secbody">
+
+
+<p><a id="ppf-flow"></a>込み入った営みに入口を付けると、どんな一枚になるのでしょうか。「<a href="design-flow.html">プロジェクトデザインのフロー</a>」は、プロジェクトの中で同時に起きていることを、一枚の図にしたものです。作業の所には、四つの言葉が並んでいます。現状を分析する、構想する、設計する、実行する、の四つです。</p>
+<p>「構想する」は、図では一つの処理のように描いてあります。実際には、その中でたくさんのことが参照され、呼び出されています（「<a href="design-flow.html#図の読み方">図の読み方</a>」）。ほかの三つも同じです。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>ファサードの役</th><th>フローでは</th></tr></thead><tbody>
+<tr><td data-label="ファサードの役">入口の言葉</td><td data-label="フローでは">現状を分析する・構想する・設計する・実行する</td></tr>
+<tr><td data-label="ファサードの役">込み入った中身</td><td data-label="フローでは">四つの言葉の中で、参照され、呼び出されているもの</td></tr>
+<tr><td data-label="ファサードの役">横の線</td><td data-label="フローでは">実行から設計へ、また現状の分析へ戻る矢印</td></tr>
+<tr><td data-label="ファサードの役">中へじかに行く道</td><td data-label="フローでは">図の緑のラベル。押すと、そのページの概要が開く</td></tr>
+</tbody></table></div></div></div>
+
+<p>中を全部知らなくても、自分のプロジェクトがいまどこにあるかを、四つの言葉で見始められます。たとえば、作り方の話ばかりしている会議で、「構想する」に戻るかどうかを話し合えます。</p>
+<p>ファサードの役に当てはめたのは、このページの読みです。</p>
+</div></details><details class="sec" id="一枚で見渡す形を比べる" open><summary><h2 class="sec-h2">一枚で見渡す形を比べる</h2></summary><div class="secbody">
+
+
+<p><a id="ppf-compare"></a>込み入ったことを一枚で見渡す形は、ほかにもあります。形によって、何で並べるかが違い、並べ方が違うと、見えにくくなるものも違います。「見えにくくなるもの」は、このページの読みです。</p>
+<div><div class="tablefit ks-stack cases four"><div class="tablewrap"><table><thead><tr><th>形</th><th>何で並べるか</th><th>見えやすくなるもの</th><th>見えにくくなるもの</th></tr></thead><tbody>
+<tr><td data-label="形"><b>WBS</b>（作業分解構成図）</td><td data-label="何で並べるか">作るもの。全体から部分へ、ツリーで分ける</td><td data-label="見えやすくなるもの">仕事の範囲。もれと重なり</td><td data-label="見えにくくなるもの">順番と、枝をまたぐ関係</td></tr>
+<tr><td data-label="形"><b>ガントチャート</b></td><td data-label="何で並べるか">時間。左から右へ進む</td><td data-label="見えやすくなるもの">予定と、実際の進み</td><td data-label="見えにくくなるもの">仕事どうしの関係</td></tr>
+<tr><td data-label="形"><b>マインドマップ</b></td><td data-label="何で並べるか">中心の一語からの連想。外へ枝を広げる</td><td data-label="見えやすくなるもの">思いつきの広がり</td><td data-label="見えにくくなるもの">どういう関係でつながっているか</td></tr>
+<tr><td data-label="形"><b>コンセプトマップ</b></td><td data-label="何で並べるか">概念どうしの関係。線に言葉を付ける</td><td data-label="見えやすくなるもの">何と何が、どうつながるか</td><td data-label="見えにくくなるもの">時期と、進み具合</td></tr>
+</tbody></table></div></div></div>
+
+<p><strong>WBS：</strong> NASA の手引きは、WBS を、目的の達成に要る成果物をすべて挙げた、作るものを軸にしたツリーと定めています（2021 年、p.9）。うまく組めていれば、一つの仕事を二つ以上の要素に割り振らずに、費用や日程を下から上へ足し上げられます（p.10）。仕事の順番は、WBS を元に作る日程表の側で決めます（p.46）。</p>
+<p><strong>ガントチャート：</strong> 1922 年にこの図を解説したクラークは、時間との関係で事実を見せることを、いちばんの働きに挙げています。読みやすいわけの一つは、線が互いに交わらないことでした（pp.3, 5）。交わる線が無いので、この本の形では、仕事どうしの関係は図に出てきません。</p>
+<p><strong>マインドマップ：</strong> 比較の論文を書いたデイヴィスは、マインドマップを、主に連想の図だと見ています。形にとらわれず思いつきを広げられる一方で、つながりの種類が単純な連想に限られることを、弱みに挙げています（2011 年、写しの 3–4 頁目）。</p>
+<p><strong>コンセプトマップ：</strong> 五つの手順の 1 から 3 に、いちばん近い形です。ノヴァクとカニャスは、概念を丸や四角で囲み、線で結び、その線に関係を表す言葉を付ける図だと説明しています。図に完成は無く、よい図になるまでには、三回かそれ以上の描き直しが要ることが多いとも書いています（2008 年、「Introduction」と「Constructing Good Concept Maps」）。離れた所にある概念を結ぶ線は「クロスリンク」と呼ばれ、手順 5 の横の線に当たります。</p>
+<p>違う所もあります。二人の作り方では、図が答える問いを先に決め、概念を一般的なものから順に並べたあとで、線を結びます。五つの手順では、上に置くものを、線を結んだあとで選びます。中をよく知っていて、上に来るものの見当が付いているなら、二人の順のほうが早いかもしれません。</p>
+<p>コンセプトマップは、入口としても使われています。二人が挙げる例は、NASA の火星探査の資料です。「Home」と名付けた一枚から、下の図や、いろいろな資料へ行けるように作られていました（「Capturing and Archiving Expert Knowledge」）。</p>
+<p>四つの形は、どれか一つに決めなくてもかまいません。思いつきを出すときはマインドマップ、入口が見つかったあとで仕事の範囲を決めるときは WBS、日程を組むときはガントチャート、と渡していけます。</p>
+</div></details><details class="sec" id="ファサードでは足りない場面" open><summary><h2 class="sec-h2">ファサードでは足りない場面</h2></summary><div class="secbody">
+
+
+<p><a id="ppf-limits"></a>入口は、中身を減らしません。見えにくくするだけのこともあります。次のような場面では、入口だけでは足りないかもしれません。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>場面</th><th>起きそうなこと</th><th>手立て</th></tr></thead><tbody>
+<tr><td data-label="場面">入口だけを読んで、分かった気になる</td><td data-label="起きそうなこと">中の込み入った事情を知らないまま、決めてしまう</td><td data-label="手立て">決める前に開く行き先を、入口に書いておく</td></tr>
+<tr><td data-label="場面">中身が変わった</td><td data-label="起きそうなこと">入口の言葉と、中身が食い違う</td><td data-label="手立て">中身を直す人が、入口も見る。迷った人の声から、一巡する</td></tr>
+<tr><td data-label="場面">読む人によって、始めたいことが違う</td><td data-label="起きそうなこと">一つの入口では、誰にも合わない</td><td data-label="手立て">同じ中身に、入口を二つ付ける</td></tr>
+<tr><td data-label="場面">入口の言葉が、相手に通じない</td><td data-label="起きそうなこと">どれを選べばよいか分からない</td><td data-label="手立て">間に、対応の表を置く（「<a href="project-pattern-adapter.html">アダプター</a>」）</td></tr>
+<tr><td data-label="場面">中身どうしが、絡みすぎている</td><td data-label="起きそうなこと">どの入口から入っても、全部を読むことになる</td><td data-label="手立て">入口を付ける前に、中の分け方を見直す</td></tr>
+</tbody></table></div></div></div>
+
+<p>一つ目は、とくに気づきにくいものです。人が分かったつもりで先へ進むと、差は後に残ります（「<a href="comprehension-debt-term.html">理解負債とは</a>」）。</p>
+</div></details><details class="sec" id="段階によってこのやり方はどう読まれるか" open><summary><h2 class="sec-h2">段階によって、このやり方はどう読まれるか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
+</div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+
+
+<ul>
+<li>線が集まる所は、ほんとうに重要な所なのでしょうか。描いた人が、よく知っている所なのでしょうか。</li>
+<li>入口の言葉は、いくつまでなら、初めての人が選べるのでしょうか。</li>
+<li>入口を作った人と、使う人とで、線の結び方が違うとき、どちらの図から入口を作るとよいのでしょうか。</li>
+</ul>
+</div></details><details class="sec" id="関連するページ" open><summary><h2 class="sec-h2">関連するページ</h2></summary><div class="secbody">
+
+
+<p>もう一つの「プロジェクトのデザインパターン」と、パターンの定義、このサイトでの使われ方のページです。</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="project-pattern-adapter.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトのデザインパターン：アダプター</span><span class="reader-linkcard__sub">言葉や見方の違う人や知識を、どちらも書き換えずにつなぐやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="design-patterns.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">デザインパターンとは</span><span class="reader-linkcard__sub">くり返し出会う設計の問題と、その解き方の組に、名前を付けたもの。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-patterns.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="site-design-patterns.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトで、デザインパターンはどこでどのように使われているか</span><span class="reader-linkcard__sub">23 のパターンを、コンテンツの整理・プログラム・論とやり方の三つの視点で並べた一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-design-patterns.html</span></span>
+</a>
+</div>
+
+</div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+
+
+<p>このページは、pjdhiro の依頼で、Claude が書きました（2026-12-24）。囲む・つなぐ・名付ける・くり返す・持ち上げる、の五つの手順の芯は pjdhiro によるものです。確かめる問い、夏祭りの例、入口の一枚に書く五つのことは Claude が足したもので、実際のプロジェクトで試した記録はまだありません。デザインパターンの来歴と書誌は「<a href="design-patterns.html">デザインパターンとは</a>」にあります。文責は Claude です。</p>
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>Novak, J. D., &amp; Cañas, A. J. (2008). <a href="https://cmap.ihmc.us/docs/theory-of-concept-maps">The Theory Underlying Concept Maps and How to Construct and Use Them</a>. Technical Report IHMC CmapTools 2006-01 Rev 2008-01. Institute for Human and Machine Cognition.（著者の研究所のサイトの版で読みました。頁が無いので、節の名前で示しています）</li>
+<li>Davies, M. (2011). <a href="https://doi.org/10.1007/s10734-010-9387-6">Concept mapping, mind mapping and argument mapping: what are the differences and do they matter?</a> <em>Higher Education</em>, 62(3), 279–301.（<a href="https://web.archive.org/web/20240224195952/https://philarchive.org/archive/DAVCMM">PhilArchive に置かれた版の写し</a>で読みました）</li>
+<li>NASA (2021). <a href="https://www.nasa.gov/wp-content/uploads/2023/08/nasa-work-breakdown-structure-handbook.pdf">NASA Work Breakdown Structure (WBS) Handbook</a>. NASA/SP-20210023927.</li>
+<li>Clark, W. (1922). <a href="https://archive.org/details/cu31924004570853">The Gantt Chart: A Working Tool of Management</a>. New York: Ronald Press.</li>
+</ul>
+</details>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="method-design.html">プロジェクトの進め方をデザインする</a> ・
+                <a href="design-patterns.html">デザインパターンとは</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

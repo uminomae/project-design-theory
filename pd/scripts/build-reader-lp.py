@@ -886,6 +886,13 @@ PAGES = [
         "flow",
     ),
     (
+        # プロジェクトのデザインパターン：ファサード（やり方・工事中・noindex・2026-12-24）
+        ROOT / "knowledge/research/project-pattern-facade/READER-project-pattern-facade.md",
+        ROOT / "scripts/reader-project-pattern-facade-template.html",
+        ROOT / "reader/project-pattern-facade.html",
+        "flow",
+    ),
+    (
         # 何が失われないかを先に伝える（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/loss-first/READER-loss-first.md",
         ROOT / "scripts/reader-loss-first-template.html",

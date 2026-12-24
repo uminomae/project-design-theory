@@ -501,6 +501,9 @@
   "reader/project-pattern-adapter.html": [
    "operations"
   ],
+  "reader/project-pattern-facade.html": [
+   "operations"
+  ],
   "reader/project-word-misreadings.html": [
    "tests"
   ],
