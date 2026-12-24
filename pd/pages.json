@@ -50,6 +50,7 @@
     "https://uminomae.github.io/project-design-theory/reader/angle-rotation.html",
     "https://uminomae.github.io/project-design-theory/reader/anshin.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
+    "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
     "https://uminomae.github.io/project-design-theory/reader/beauty.html",
     "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects-ai.html",
@@ -1458,6 +1459,26 @@
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html",
     "https://uminomae.github.io/project-design-theory/reader/shikan.html",
     "https://uminomae.github.io/project-design-theory/reader/trust.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
+   "path": "pd/reader/asis-tobe-loops.html",
+   "title": "As-Is から To-Be への途中で、ずれに気づいたら | Project Design",
+   "lang": "ja",
+   "knowledgeType": "own-lib",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/method-design.html",
+    "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html"
    ]
   },
   {
@@ -5588,6 +5609,7 @@
     "https://uminomae.github.io/project-design-theory/reader/angle-rotation.html",
     "https://uminomae.github.io/project-design-theory/reader/anshin.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
+    "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
     "https://uminomae.github.io/project-design-theory/reader/beauty.html",
     "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects-ai.html",
@@ -7557,6 +7579,7 @@
     "https://uminomae.github.io/project-design-theory/reader/angle-rotation.html",
     "https://uminomae.github.io/project-design-theory/reader/anshin.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
+    "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
     "https://uminomae.github.io/project-design-theory/reader/beauty.html",
     "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects-ai.html",
@@ -8061,11 +8084,12 @@
    "authorship": "claude-request",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.028",
+   "version": "1.029",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
    "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
     "https://uminomae.github.io/project-design-theory/reader/method-design.html",
     "https://uminomae.github.io/project-design-theory/reader/method-frameworks.html",

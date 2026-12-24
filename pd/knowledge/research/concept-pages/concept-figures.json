@@ -3847,6 +3847,27 @@
       "zoom_title": "ファサードを使うときの図"
     },
     {
+      "id": "asis-tobe-loops-definition",
+      "page": "asis-tobe-loops",
+      "anchor": "READER-asis-tobe-loops.md の巻末「このページについて」の畳み",
+      "purpose": "一枚の図の要素（線・ずれ・輪・動いた To-Be）を、性質として並べる",
+      "prompt": null,
+      "inputs": [
+        "READER-asis-tobe-loops.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-asis-tobe-loops-definition.svg",
+      "alt": "「途中で気づくずれと三つの輪」のクラス。性質は、線（今の姿から、ありたい姿へ進む道）・ずれ（進む途中で気づく、デザインと実際の差）・輪（デザイン・デザイン方法・見直し方の、どれを直すか）・動いた To-Be（途中で描き直した、ありたい姿）。制約は、三つの輪が、いつも全部回るとは読まない。",
+      "caption": "図の要素を、一つのクラスの性質として見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "途中で気づくずれと三つの輪のクラス図"
+    },
+    {
       "id": "loss-first-uml",
       "page": "loss-first",
       "anchor": "READER-loss-first.md の UML の印の近く（ページに開いて置く）",

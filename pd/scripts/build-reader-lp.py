@@ -893,6 +893,13 @@ PAGES = [
         "flow",
     ),
     (
+        # As-Is から To-Be への途中で、ずれに気づいたら（一枚の図の説明・工事中・noindex・2026-12-24）
+        ROOT / "knowledge/research/asis-tobe-loops/READER-asis-tobe-loops.md",
+        ROOT / "scripts/reader-asis-tobe-loops-template.html",
+        ROOT / "reader/asis-tobe-loops.html",
+        "flow",
+    ),
+    (
         # 何が失われないかを先に伝える（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/loss-first/READER-loss-first.md",
         ROOT / "scripts/reader-loss-first-template.html",
