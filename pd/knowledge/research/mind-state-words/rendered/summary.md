@@ -68,7 +68,42 @@
 
 </details>
 
-<details class="msw-word" data-yomi="いしき" data-updated="2026-12-23" data-page="21" data-page-title="意識の定義" data-rows="8" data-basis="19"><summary><span class="msw-head">「意識」の受け取られ方<span class="msw-meta">意識の定義・8 段階・最終更新 2026-12-23</span></span></summary>
+<details class="msw-word" data-yomi="こうしょう" data-updated="2026-12-24" data-page="20" data-page-title="交渉とは" data-rows="8" data-basis="17"><summary><span class="msw-head">「交渉」の受け取られ方<span class="msw-meta">交渉とは・8 段階・最終更新 2026-12-24</span></span></summary>
+
+<div id="msw-word-negotiation" data-peek-title="「交渉」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="negotiation.html">交渉とは</a>」（概念ページ）</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 交渉の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-self-protective-other" data-peek-remote data-peek-mark="sf-sp-oth-1">1 分かれば思うように動かせる</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-self-protective-fear" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a></li></ul> | <ul class="cell-list"><li>交渉は、相手の欲しいものを先につかみ、思うように動かすこととして受け取られるのかもしれない</li><li>自分の望みを知られることは、力を握られることに感じられるのかもしれない</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-conf-oth-3">7 期待されるふるまいで見る</a></li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-conformist-rules" data-peek-remote data-peek-mark="sf-conf-boat">14 波風を立てない</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-conformist-fear" data-peek-remote data-peek-mark="sf-conf-main-2">22 大事な人に認められない</a></li></ul> | <ul class="cell-list"><li>交渉は、関係を壊しかねない、避けたいこととして受け取られるのかもしれない</li><li>自分の望みを言うより、相手が望んでいそうなことに合わせるのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-expert-rules" data-peek-remote data-peek-mark="sf-ex-rules">14 唯一の正しいやり方</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-expert-fear" data-peek-remote data-peek-mark="sf-ex-main-4">21 強い構えで打ち消す</a></li></ul> | <ul class="cell-list"><li>交渉は、自分の案の正しさを通すこととして受け取られるのかもしれない</li><li>譲ることは、知らないことや弱さを認めることに感じられるのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-achiever-other" data-peek-remote data-peek-mark="sf-ach-oth-2">7 気持ちや動機を目標に生かす</a></li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#sf-achiever-emotion" data-peek-remote data-peek-mark="sf-ach-result">10 良い結果で報われる</a></li></ul> | <ul class="cell-list"><li>交渉は、目標に届くための手段の一つとして受け取られるのかもしれない</li><li>相手の気持ちや動機に関心を持ち、それを目標に生かせないかと考えるのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-pluralist-other" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>・<a href="stage-descriptions.html#sf-pluralist-other" data-peek-remote data-peek-mark="sf-pl-diff">7 違いそのものが関心の中心</a></li></ul> | <ul class="cell-list"><li>交渉は、違う見方が出会うこととして受け取られるのかもしれない</li><li>違いをまとめて脇へ置くことや、自分の見方を押しつけることには、ためらいがあるのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-strategist-other" data-peek-remote data-peek-mark="sf-st-oth-7">12 相手の自律を認める</a></li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#sf-strategist-control" data-peek-remote data-peek-mark="sf-st-design">24 頼り合う二つの価値</a></li></ul> | <ul class="cell-list"><li>交渉は、対立しながら頼り合う二つの価値を、どちらも手放さずに扱うこととして受け取られるのかもしれない</li><li>相手なりの解き方も認めるのかもしれない</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-construct-aware-other" data-peek-remote data-peek-mark="sf-ca-oth-2">2 分かってくれる人はほとんどいない</a></li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-construct-aware-rules" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a></li></ul> | <ul class="cell-list"><li>どちらの言い分も、その人なりに作られた意味として見えるのかもしれない</li><li>相手の言い分を、限界も見ながら受け容れるのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-unitive-other" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a></li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#sf-unitive-control" data-peek-remote data-peek-mark="sf-un-goal">13 目標に執着しない</a></li></ul> | <ul class="cell-list"><li>交渉は、取り決めにとらわれずに、要る所では、まっすぐに言うこととして受け取られるのかもしれない</li><li>相手に、今と違う人であることは求めないのかもしれない</li></ul> |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「交渉」という語の受け取られ方を推測したものです。
+
+自己保護と達成者の行は、相手の望みや気持ちの扱い方をじかに述べた記述を根拠にしています。ほかの行には、人との関わり方・守り方・決め方などの記述を使いました。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。
+
+推測の列は、同じ行の根拠を交渉に当てた Claude の推測です。原典にこの形の表はありません。
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="いしき" data-updated="2026-12-23" data-page="22" data-page-title="意識の定義" data-rows="8" data-basis="19"><summary><span class="msw-head">「意識」の受け取られ方<span class="msw-meta">意識の定義・8 段階・最終更新 2026-12-23</span></span></summary>
 
 <div id="msw-word-consciousness" data-peek-title="「意識」の受け取られ方">
 
@@ -205,7 +240,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="こころとからだのあいだ" data-updated="2026-12-23" data-page="20" data-page-title="心と身体の間の仮説" data-rows="8" data-basis="16"><summary><span class="msw-head">「心と身体の間」の受け取られ方<span class="msw-meta">心と身体の間の仮説・8 段階・最終更新 2026-12-23</span></span></summary>
+<details class="msw-word" data-yomi="こころとからだのあいだ" data-updated="2026-12-23" data-page="21" data-page-title="心と身体の間の仮説" data-rows="8" data-basis="16"><summary><span class="msw-head">「心と身体の間」の受け取られ方<span class="msw-meta">心と身体の間の仮説・8 段階・最終更新 2026-12-23</span></span></summary>
 
 <div id="msw-word-mind-body-between" data-peek-title="「心と身体の間」の受け取られ方">
 
@@ -401,7 +436,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="ないはつてきどうき" data-updated="2026-12-23" data-page="22" data-page-title="内発的動機の誤解を、欠けの駆動で解く" data-rows="6" data-basis="12"><summary><span class="msw-head">「内発的動機」の受け取られ方<span class="msw-meta">内発的動機の誤解を、欠けの駆動で解く・6 段階・最終更新 2026-12-23</span></span></summary>
+<details class="msw-word" data-yomi="ないはつてきどうき" data-updated="2026-12-23" data-page="23" data-page-title="内発的動機の誤解を、欠けの駆動で解く" data-rows="6" data-basis="12"><summary><span class="msw-head">「内発的動機」の受け取られ方<span class="msw-meta">内発的動機の誤解を、欠けの駆動で解く・6 段階・最終更新 2026-12-23</span></span></summary>
 
 <div id="msw-word-intrinsic-motivation" data-peek-title="「内発的動機」の受け取られ方">
 
