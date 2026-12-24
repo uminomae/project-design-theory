@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/creation-definition-five-stages.html を直接編集しないでください。
+  正本:   knowledge/research/creation-definition-five-stages/READER-creation-definition-five-stages.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「創造の定義を、創造の5段階で読む」のページです（工事中）。一般の「創造」の定義（creation-definition.html）を行、このサイトの創造の5段階（../cs/reader/five-stages.html）を列にして、原典の中に段の面が見える所と空きを並べるアダプタ。論の語と五段階の語が同じ所を指すとは言っていない。何を創造と呼ぶかの範囲は、このページでは決めていない。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="adapter">
+    <meta name="pd-dita-type" content="concept">
+    <meta name="pd-dita-note" content="読む：一般の創造の定義ごとに、原典の書き方と、このサイトの創造の5段階からの読み替えを並べる説明。読み手が何かを行う形ではない">
+    <meta name="pd-adapts-hub" content="創造の5段階">
+    <meta name="pd-adapts-members" content="reader/creation-definition.html | cs/reader/five-stages.html">
+    <title>創造の定義を、創造の5段階で読む | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/creation-definition-five-stages.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="一般に言われてきた創造の定義（標準の定義・Stein 1953・Rogers 1954・Kaufman と Beghetto 2009・Abraham 2023・Corazza 2016・Corazza と Lubart 2020）を、このサイトの創造の5段階（場・波・縁・渦・束）に照らすページ（工事中）。どの定義も束の面に触れるが、ぶつかる所（縁）を創造の条件に置く定義は、読んだ範囲では見つかっていない。五段階の側には、役に立つか、誰にとって新しいかが書かれていない。定義は、創造の定義と、創造の5段階 — 現在の定義が持つ。">
+    <meta property="og:title" content="創造の定義を、創造の5段階で読む">
+    <meta property="og:description" content="一般に言われてきた創造の定義（標準の定義・Stein 1953・Rogers 1954・Kaufman と Beghetto 2009・Abraham 2023・Corazza 2016・Corazza と Lubart 2020）を、このサイトの創造の5段階（場・波・縁・渦・束）に照らすページ（工事中）。どの定義も束の面に触れるが、ぶつかる所（縁）を創造の条件に置く定義は、読んだ範囲では見つかっていない。五段階の側には、役に立つか、誰にとって新しいかが書かれていない。定義は、創造の定義と、創造の5段階 — 現在の定義が持つ。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/creation-definition-five-stages.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="創造の定義を、創造の5段階で読む">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-24">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "創造の定義を、創造の5段階で読む",
+          "description": "一般に言われてきた創造の定義（標準の定義・Stein 1953・Rogers 1954・Kaufman と Beghetto 2009・Abraham 2023・Corazza 2016・Corazza と Lubart 2020）を、このサイトの創造の5段階（場・波・縁・渦・束）に照らすページ（工事中）。どの定義も束の面に触れるが、ぶつかる所（縁）を創造の条件に置く定義は、読んだ範囲では見つかっていない。五段階の側には、役に立つか、誰にとって新しいかが書かれていない。定義は、創造の定義と、創造の5段階 — 現在の定義が持つ。",
+          "keywords": "創造, 創造の定義, 創造性, 創造の5段階, 場, 波, 縁, 渦, 束, アダプタ, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/creation-definition-five-stages.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/creation-definition-five-stages.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-24",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "創造"}, {"@type": "Thing", "name": "創造の5段階"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「創造の定義を、創造の5段階で読む」のページです。一般に言われてきた創造の定義（標準の定義・Stein 1953・Rogers 1954・Kaufman と Beghetto 2009・Abraham 2023・Corazza 2016・Corazza と Lubart 2020）を、このサイトの創造の5段階（場・波・縁・渦・束）に照らすページ（工事中）。どの定義も束の面に触れるが、ぶつかる所（縁）を創造の条件に置く定義は、読んだ範囲では見つかっていない。五段階の側には、役に立つか、誰にとって新しいかが書かれていない。定義は、創造の定義と、創造の5段階 — 現在の定義が持つ。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（<!--MODEL-->）が調査し、判断し、執筆しています。</b>最終更新：<!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                <!--STATUS--><br>
+                <!--SOURCE--><br>
+                注記：表に行の無い定義は、過程の書き方をまだ確かめていません。
+            </div>
+            <header class="reader-hero">
+                <h1>創造の定義を、創造の5段階で読む</h1>
+                <p class="reader-subtitle">一般に言われてきた創造の定義を、場・波・縁・渦・束の五つの段に照らす</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="creation-definition.html">創造の定義</a> ・
+                <a href="../cs/">創造とは</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

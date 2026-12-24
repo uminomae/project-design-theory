@@ -822,6 +822,27 @@
       "zoom_title": "創造のクラス図"
     },
     {
+      "id": "creation-definition-five-stages-uml",
+      "page": "creation-definition-five-stages",
+      "anchor": "READER-creation-definition-five-stages.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-creation-definition-five-stages.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-creation-definition-five-stages.svg",
+      "alt": "«interface» 創造の5段階の図。操作は五つ：場・波・縁・渦・束。一般の七つの定義（標準の定義、スタイン 1953、ロジャーズ 1954、カウフマンとベゲット 2009、エイブラハム 2023、コラッツァ 2016、コラッツァとルバート 2020）が、点線と白い三角で、この約束につながる。",
+      "caption": "創造の5段階の約束と、それに照らす七つの定義（表と章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "一般の定義を五段階に照らす約束の図"
+    },
+    {
       "id": "consciousness-definition",
       "page": "consciousness",
       "anchor": "READER-consciousness.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",

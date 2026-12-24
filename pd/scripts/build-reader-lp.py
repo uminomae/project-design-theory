@@ -1758,6 +1758,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 創造の定義を、創造の5段階で読む（アダプタ・工事中）。一般の創造の定義を行、五段階を列にして照らす（2026-12-24・#288）
+        ROOT / "knowledge/research/creation-definition-five-stages/READER-creation-definition-five-stages.md",
+        ROOT / "scripts/reader-creation-definition-five-stages-template.html",
+        ROOT / "reader/creation-definition-five-stages.html",
+        "flow",
+    ),
+    (
         # 意識とは（工事中）。意識の語が論ごとに違うものを指すことを原典で並べ、一旦の定義を置く標準ライブラリの概念ページ（2026-12-22）
         ROOT / "knowledge/research/consciousness/READER-consciousness.md",
         ROOT / "scripts/reader-consciousness-template.html",
