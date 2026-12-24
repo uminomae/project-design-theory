@@ -5,7 +5,7 @@
 - クラス：「思考への心理の影響」
 - 性質（属性）：「変わるもの」
 - つながり（関連）：「感情処理」「生存と信頼の信号」「意思決定」「心理的防衛機制」「性格」「自我の発達段階」「信頼」「メタ認知」「思考」「創造的思考」
-- 制約：「影響を受けることを、間違うことと読まない」「状態が、考えの答えを一つに決めると読まない」
+- 制約：「影響を受けることを、間違うことと読まない」「状態が、考えの答えを一つに決めると読まない」「読み替えの表を、人の心を言い当てるものと読まない」
 - 下位の組（入り込む所）：「体の状態」「感情」「心の守り」「性格」「発達の段階」「信頼」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
@@ -16,8 +16,8 @@
 <p class="fig-title"><b>思考への心理の影響のクラス図</b> <a class="info-i" href="#fig-mind-in-thinking-definition-props" aria-label="思考への心理の影響のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-mind-in-thinking-definition" data-zoom data-zoom-title="思考への心理の影響のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 988" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「思考への心理の影響」のクラスがあります。性質は、「変わるもの」（考えの広さ・向き・受け取り方）です。下位の組「入り込む所」に、「体の状態」「感情」「心の守り」「性格」「発達の段階」「信頼」が並びます。つながりの線が、「感情処理」（思考は、感情が処理された結果の上で動く）、「生存と信頼の信号」（体の内側の信号が、相手の見え方に入り込む）、「意思決定」（感情に結びついた信号が、選択肢を絞るという仮説）、「心理的防衛機制」（考えることが、守るために使われる）、「性格」（思い込みの枠が、出来事を読む濾し器になる）、「自我の発達段階」（何を考えの対象にできるかが変わる）、「信頼」（何を確かめずに受け取るかに関わる）、「メタ認知」（自分がどんな状態で考えているかを見る）、「思考」（考えが、どんな心の上で動くかを見る）、「創造的思考」（創造的思考も、同じ影響を受ける）へ伸びます。読み違えを止める二つの制約の注があります：「影響を受けることを、間違うことと読まない」「状態が、考えの答えを一つに決めると読まない」。">
-<rect width="1440" height="988" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1020" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「思考への心理の影響」のクラスがあります。性質は、「変わるもの」（考えの広さ・向き・受け取り方）です。下位の組「入り込む所」に、「体の状態」「感情」「心の守り」「性格」「発達の段階」「信頼」が並びます。つながりの線が、「感情処理」（思考は、感情が処理された結果の上で動く）、「生存と信頼の信号」（体の内側の信号が、相手の見え方に入り込む）、「意思決定」（感情に結びついた信号が、選択肢を絞るという仮説）、「心理的防衛機制」（考えることが、守るために使われる）、「性格」（思い込みの枠が、出来事を読む濾し器になる）、「自我の発達段階」（何を考えの対象にできるかが変わる）、「信頼」（何を確かめずに受け取るかに関わる）、「メタ認知」（自分がどんな状態で考えているかを見る）、「思考」（考えが、どんな心の上で動くかを見る）、「創造的思考」（創造的思考も、同じ影響を受ける）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める三つの制約の注があります：「影響を受けることを、間違うことと読まない」「状態が、考えの答えを一つに決めると読まない」「読み替えの表を、人の心を言い当てるものと読まない」。">
+<rect width="1440" height="1020" fill="#ffffff"/>
 <rect x="622.4" y="273.0" width="435.2" height="134" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="317.0" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">思考への心理の影響</text>
 <rect x="622.4" y="187.0" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -146,10 +146,11 @@
 <rect x="855.0" y="790" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="985.0" y="825" font-size="17" text-anchor="middle" fill="#0f172a">信頼</text>
 </a>
-<path class="uml-link__edge" d="M20 880H1408L1420 892V968H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 880V892H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<path class="uml-link__edge" d="M20 880H1408L1420 892V1000H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 880V892H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="914" font-size="17" text-anchor="start" fill="#0f172a">{影響を受けることを、間違うことと読まない}</text>
 <text x="36" y="946" font-size="17" text-anchor="start" fill="#0f172a">{状態が、考えの答えを一つに決めると読まない}</text>
-<polyline points="1057.6,387.0 1432,387.0 1432,924.0 1420,924.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<text x="36" y="978" font-size="17" text-anchor="start" fill="#0f172a">{読み替えの表を、人の心を言い当てるものと読まない}</text>
+<polyline points="1057.6,387.0 1432,387.0 1432,940.0 1420,940.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>思考への心理の影響を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

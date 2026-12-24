@@ -1779,7 +1779,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 思考は、心理の影響を受ける（工事中）。散らばっていた、心理が思考に入り込む所を一枚で見渡す自作ライブラリの概念ページ（2026-12-24）
+        # 思考は心理の影響を受けるのか（工事中）。散らばっていた、心理が思考に入り込む所を一枚で見渡す自作ライブラリの概念ページ（2026-12-24）
         ROOT / "knowledge/research/mind-in-thinking/READER-mind-in-thinking.md",
         ROOT / "scripts/reader-mind-in-thinking-template.html",
         ROOT / "reader/mind-in-thinking.html",

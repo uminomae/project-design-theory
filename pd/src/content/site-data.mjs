@@ -277,7 +277,7 @@ export const TRANSLATIONS = {
     "shelfItem.businessDesignSyllabus": "Love駆動開発は、事業構想の授業になるか",
     "shelfItem.cognitiveAbilities": "頭脳の能力とされてきたもの",
     "shelfItem.thinking": "思考とは",
-    "shelfItem.mindInThinking": "思考は、心理の影響を受ける（🚧 工事中）",
+    "shelfItem.mindInThinking": "思考は心理の影響を受けるのか（🚧 工事中）",
     "shelfItem.reasoning": "推論とは",
     "shelfItem.analogy": "類推とは",
     "shelfItem.intelligenceStructure": "知能とは",

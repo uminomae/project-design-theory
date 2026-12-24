@@ -1,4 +1,4 @@
-# 思考は、心理の影響を受ける
+# 思考は心理の影響を受けるのか
 
 正本は `READER-mind-in-thinking.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-mind-in-thinking-template.html`）→ `pd/reader/mind-in-thinking.html`。工事中（noindex・`creativeWorkStatus: Draft`）。種類は自作ライブラリの概念ページ。
 
@@ -6,3 +6,4 @@
 - 一つ一つの論の説明と出典は、元のページに残し、ここには要点の一、二文とリンクだけを置く（同じ中身を二つのページに書かない）。
 - 近いページとの分け方：暗黙知と身体の論は `inseparable-abilities`、信号が意識に上るまでの図は `consciousness-hypothesis`、層のたとえ（OSI 参照モデル）の中身は `emotional-processing`、同じ言葉の受け取られ方の表は `mind-state-words`。
 - 影響を受けることを、間違うことと書かない。助けになる面も同じ重さで置く。
+- 「創造的心理とは」と「心理と思考を、どうつなぐか」（アダプタ）は書き溜めの章。先に一枚に溜め、育ったら別のページに分ける。切り出せるように、出典は章の中に持つ。

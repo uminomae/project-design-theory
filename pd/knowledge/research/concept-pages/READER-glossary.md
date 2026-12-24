@@ -66,7 +66,7 @@
 - **[エフェクチュエーション](effectuation.html)**：一旦の定義は、章「[エフェクチュエーションを、一旦どう定義するか](effectuation.html#エフェクチュエーションを一旦どう定義するか)」にあります。
 - **[般若心経](heart-sutra.html)**：一旦の定義は、章「[般若心経を、一旦どう定義するか](heart-sutra.html#般若心経を一旦どう定義するか)」にあります。
 - **[創造](creation-definition.html)**：一旦の定義は、章「[創造を、一旦どう定義するか](creation-definition.html#創造を一旦どう定義するか)」にあります。
-- **[思考は、心理の影響を受ける](mind-in-thinking.html)**：一旦の定義は、章「[思考が心理の影響を受けることを、一旦どう定義するか](mind-in-thinking.html#思考が心理の影響を受けることを一旦どう定義するか)」にあります。
+- **[思考は心理の影響を受けるのか](mind-in-thinking.html)**：一旦の定義は、章「[思考が心理の影響を受けることを、一旦どう定義するか](mind-in-thinking.html#思考が心理の影響を受けることを一旦どう定義するか)」にあります。
 - **[意識](consciousness.html)**：🚧 一旦の定義は工事中
 - **[心と身体の間の仮説](consciousness-hypothesis.html)**：一旦の定義は、章「[心と身体の間の仮説を、一旦どう定義するか](consciousness-hypothesis.html#心と身体の間の仮説を一旦どう定義するか)」にあります。
 - **[生存と信頼の信号](survival-trust-signals.html)**：一旦の定義は、章「[生存と信頼の信号を、一旦どう定義するか](survival-trust-signals.html#生存と信頼の信号を一旦どう定義するか)」にあります。
