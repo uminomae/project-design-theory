@@ -3,7 +3,7 @@ file_id: EV-D08
 domain: neuroscience
 domain_id: D08
 title: "神経科学：論ごとの照合の記録"
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 status: reviewed
 source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D08-neuroscience.md"
 ---
@@ -86,7 +86,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D08-neuro
 
 **一次情報**：
 
-- Friston, K. (2010). The free-energy principle: a unified brain theory? *Nature Reviews Neuroscience* 11(2), 127–138. DOI: [10.1038/nrn2787](https://doi.org/10.1038/nrn2787)。著者の UCL のページの PDF（https://www.fil.ion.ucl.ac.uk/~karl/The%20free-energy%20principle%20A%20unified%20brain%20theory.pdf、早期公開版（AOP）の 12 頁。頁は誌面の頁で控え、PDF の頁は p.1＝p.127 から順に対応する）。台帳に「Friston 2010」の行がある。
+- Friston, K. (2010). The free-energy principle: a unified brain theory? *Nature Reviews Neuroscience* 11(2), 127–138. DOI: [10.1038/nrn2787](https://doi.org/10.1038/nrn2787)。著者の UCL のページの PDF（https://www.fil.ion.ucl.ac.uk/~karl/The%20free-energy%20principle%20A%20unified%20brain%20theory.pdf 、早期公開版（AOP）の 12 頁。頁は誌面の頁で控え、PDF の頁は p.1＝p.127 から順に対応する）。台帳に「Friston 2010」の行がある。
 - Clark, A. (2013). Whatever next? Predictive brains, situated agents, and the future of cognitive science. *Behavioral and Brain Sciences* 36(3), 181–204. DOI: [10.1017/S0140525X12000477](https://doi.org/10.1017/S0140525X12000477)。台帳の「Clark 2013」の行の OA の URL（Cambridge Core の PDF、73 頁。論評と応答を含む）。
 
 **読んだ頁**：Friston p.127（"resist a natural tendency to disorder"）、p.128（自由エネルギーは驚きの上限）、p.129（"they can change sensory input by acting on the world or they can change their recognition density"）、p.130（ラプラス近似のもとでは、自由エネルギーは予測と感覚の差になる）、p.132（精度が予測誤差と予測の相対的な影響を決める）、p.133（"spend most of their time in a small number of valuable states"）。Clark p.185（両眼視野闘争。"No single hypothesis accounts for all the data, so the system alternates between the two semi-stable states"）、p.193（暗い部屋の問題）、p.196（「一つの場所には一つの物」という超事前分布）、p.197（"false inferences spiral and feed back upon themselves. Delusion and hallucination then become entrenched"）。
