@@ -87,6 +87,10 @@
   },
   "ai-collab/ai-cherny-12.html": {
    "title": "AI 協働状況のテスト：一人の repo の作業を、Claude Code を作った Boris Cherny の 12 項目に照らす",
+   "image": "assets/ogp/ai-cherny-12.png",
+   "alt": "題「AI 協働状況のテスト」と、横に並ぶ 12 の箱のうち橙の三つから、下の「一人の repo」の箱へ矢印が集まる図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
