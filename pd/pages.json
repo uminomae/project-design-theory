@@ -203,7 +203,9 @@
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-number.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-project-patterns.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-situation-analysis.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html",
     "https://uminomae.github.io/project-design-theory/reader/shikan.html",
     "https://uminomae.github.io/project-design-theory/reader/signal.html",
@@ -477,7 +479,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.042",
+   "version": "1.044",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
@@ -586,7 +588,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.041",
+   "version": "1.043",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
@@ -618,7 +620,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.062",
+   "version": "1.064",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
@@ -2206,7 +2208,8 @@
    "status": "beta",
    "version": "1.025",
    "parents": [
-    "https://uminomae.github.io/project-design-theory/"
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-situation-analysis.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
@@ -2511,6 +2514,7 @@
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-project-patterns.html",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
    ],
    "calls": [
@@ -5808,7 +5812,9 @@
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-number.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-project-patterns.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-situation-analysis.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html",
     "https://uminomae.github.io/project-design-theory/reader/shikan.html",
     "https://uminomae.github.io/project-design-theory/reader/signal.html",
@@ -6402,7 +6408,8 @@
    "status": "draft",
    "version": "1.003",
    "parents": [
-    "https://uminomae.github.io/project-design-theory/"
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-project-patterns.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/analogy.html",
@@ -6430,9 +6437,10 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.002",
+   "version": "1.004",
    "parents": [
-    "https://uminomae.github.io/project-design-theory/"
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-project-patterns.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html",
@@ -6599,6 +6607,7 @@
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-situation-analysis.html",
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html"
    ],
    "calls": [
@@ -7303,6 +7312,27 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/shelf-project-patterns.html",
+   "path": "pd/reader/shelf-project-patterns.html",
+   "title": "プロジェクトのデザインパターンを見るページ | Project Design",
+   "lang": "ja",
+   "knowledgeType": "map",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdGuideMap",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/design-patterns.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-design-patterns.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/shelf-self.html",
    "path": "pd/reader/shelf-self.html",
    "title": "自我を見るページ | Project Design",
@@ -7355,6 +7385,26 @@
     "https://uminomae.github.io/project-design-theory/reader/witness-and-code.html",
     "https://uminomae.github.io/project-design-theory/reader/witness.html",
     "https://uminomae.github.io/project-design-theory/translations/william-james-self-ja.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/reader/shelf-situation-analysis.html",
+   "path": "pd/reader/shelf-situation-analysis.html",
+   "title": "現状分析のやり方を見るページ | Project Design",
+   "lang": "ja",
+   "knowledgeType": "map",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdGuideMap",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
+    "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html"
    ]
   },
   {
@@ -7551,6 +7601,7 @@
    "version": "1.015",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-project-patterns.html",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
    ],
    "calls": [
@@ -7801,7 +7852,9 @@
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-number.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-project-patterns.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-situation-analysis.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html",
     "https://uminomae.github.io/project-design-theory/reader/shikan.html",
     "https://uminomae.github.io/project-design-theory/reader/signal.html",
@@ -8177,7 +8230,8 @@
    "status": "draft",
    "version": "1.028",
    "parents": [
-    "https://uminomae.github.io/project-design-theory/"
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-situation-analysis.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",

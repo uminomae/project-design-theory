@@ -1432,6 +1432,20 @@ PAGES = [
         "flow",
     ),
     (
+        # プロジェクトのデザインパターンのやり方を並べた棚（2026-12-24）
+        ROOT / "knowledge/research/reader-shelves/READER-shelf-project-patterns.md",
+        ROOT / "scripts/reader-shelf-project-patterns-template.html",
+        ROOT / "reader/shelf-project-patterns.html",
+        "flow",
+    ),
+    (
+        # 現状分析のやり方を並べた棚（2026-12-24）
+        ROOT / "knowledge/research/reader-shelves/READER-shelf-situation-analysis.md",
+        ROOT / "scripts/reader-shelf-situation-analysis-template.html",
+        ROOT / "reader/shelf-situation-analysis.html",
+        "flow",
+    ),
+    (
         # 「AI 協働のやり方」の記事を束ねるガイド（カードの一覧・カテゴリで絞る・2026-12-13）。
         # カードは記事の HTML から組むので、記事（ai-kabeuchi ほか）より後に作る（scripts/article_cards_markup.py）
         ROOT / "knowledge/research/reader-shelves/READER-shelf-ai-collab.md",
@@ -3035,6 +3049,7 @@ HANDOVER_TEXT = {
 # 並びの案内（2026-12-16）。
 # 棚（READER-shelf-*.md）の箇条に載るページに、その棚へ戻るリンクと、同じ棚の前後のページへのリンクを置く。
 # DITA の map の入れ子から生まれる parent・previous・next のリンクに当たる。棚の箇条の順が並びの順。
+# ノート集の棚（<!--ARTICLE-CARDS--> の棚）は、箇条の代わりに ai-collab-articles.json の articles の順を読む（2026-12-24）。
 # 棚の箇条の行の頭のリンク（「- [題](x.html)」）だけを数え、文の中のリンクは数えない。置き場は本文（article）の後・footer の前
 SHELF_DIR = ROOT / "knowledge/research/reader-shelves"
 TRAIL_TEXT = {
@@ -3064,6 +3079,14 @@ def shelves() -> list:
                     continue
                 seen.add(path)
                 items.append((re.sub(r"[*_`]", "", m.group(1)), path))
+            if "<!--ARTICLE-CARDS-->" in text:
+                lang = "en" if md.stem.endswith("-en") else "ja"
+                for art in json.loads((SHELF_DIR / "ai-collab-articles.json").read_text(encoding="utf-8"))["articles"]:
+                    path = shelf_html.parent / art[lang] if lang in art else None
+                    if path and path.exists():
+                        # 題は og:title から取る（h1 には版の数が入る）。副題（「 — 」の後）は付けない
+                        og = re.search(r'<meta property="og:title" content="([^"]+)"', path.read_text(encoding="utf-8"))
+                        items.append((htmllib.unescape(og.group(1)).split(" — ")[0].strip(), path.resolve()))
             _SHELVES.append((head.group(1).strip(), shelf_html, items))
     return _SHELVES
 
