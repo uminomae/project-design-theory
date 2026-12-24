@@ -1,4 +1,4 @@
-<!-- ja-source-sha: 8e97f04661a9d58a -->
+<!-- ja-source-sha: 1d65147fe6c1cd2a -->
 # Five Stages of Creation — English copy of the current definition
 
 This file is the English translation of the part of `five-stages.md` that appears on the "Current Definition" page. The Japanese file is the source. `python3 cs/scripts/build-five-stages.py` builds `cs/reader/five-stages-en.html` from the text below the line. When the Japanese source changes, the build stops and prints a new hash: translate the changed part again and put that hash on the first line.
@@ -62,7 +62,7 @@ A bundle has two sides, and both hold. One is the side that remains as a product
 - It is not limited to the workings of the human mind or to what is done on purpose. It includes what happens anywhere in matter, life, and mind.
 - It includes self-renewal. The self that has noticed, arising from the self before noticing, is also seen as creation.
 - It is not divided into good and bad. A bad integration is also seen as an integration.
-- Forms in which something new arises without passing through opposition or collision do not resemble these five stages.
+- Forms in which something new arises without passing through opposition or collision do not resemble these five stages. However, not seeing a collision is not the same as there being no collision.
 - Whether it is useful, for whom it is new, and whether people accept it are not set as conditions.
 
 ### Easy misreadings
