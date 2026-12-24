@@ -13,10 +13,10 @@
 
 2026-12-24（#233）に、下の表の行から数え直した。その前に数えたのは 2026-11-10（#111）。
 
-- 台帳の行: 893本（30 分野。類似論文 `[similar-papers]` 143本を含む。類似論文を除くと 750本で、どの分野も 15本以上）
+- 台帳の行: 892本（30 分野。類似論文 `[similar-papers]` 143本を含む。類似論文を除くと 749本で、どの分野も 15本以上）
 - `raw-confirmed`（原典の本文の写しを手元に保存した）: 335本
-- `url-verified`（OA の URL で本文を開けることを確かめた）: 258本
-- **原典の本文に届いたもの**: 593本（raw-confirmed 335 + url-verified 258）
+- `url-verified`（OA の URL で本文を開けることを確かめた）: 257本
+- **原典の本文に届いたもの**: 592本（raw-confirmed 335 + url-verified 257）
 - `citation-only`（書誌だけ）: 184本
 - `blocked-access`（取得を試して、取れなかった）: 116本
   - うち `[no-oa]`（書籍・規格書ほか、OA の版が無い）: 53本
@@ -132,7 +132,6 @@
 | D14-S34 | D14 | `url-verified` | 森田正馬（1921）「神經質に對する余の特殊療法」『神經質及神經衰弱症の療法』精神醫學叢書、日本精神醫學會。 | — | `evidence/evidence-D14-psychology.md` | DOI は無い。#233（2026-12-24）。青空文庫の翻刻（https://www.aozora.gr.jp/cards/001864/files/57438_59497.html 、2016-06-23 作成。底本は国会図書館デジタルコレクションの画像）。照合の範囲は evidence の節 |
 | D14-S35 | D14 | `url-verified` | Engeström, Y. (2001). Expansive learning at work: Toward an activity theoretical reconceptualization. *Journal of Education and Work* 14(1), 133–156. | — | `evidence/evidence-D14-psychology.md` | DOI 10.1080/13639080020028747（Crossref で一致）。#233（2026-12-24）。出版社の PDF の Wayback の記録（写しの日 2023-11-14）：https://web.archive.org/web/20231114020235/https://www.tandfonline.com/doi/pdf/10.1080/13639080020028747?nee-dAccess=true& 。照合の範囲は evidence の節 |
 | D14-S36 | D14 | `url-verified` | Wallon, H. (1951). L'évolution dialectique de la personnalité. *Dialectica* 5(3–4), 402–412. | — | `evidence/evidence-D14-psychology.md` | DOI 10.1111/j.1746-8361.1951.tb01063.x（Crossref で頁が一致）。#233（2026-12-24）。philosophie.ch が置いている号全体の PDF の Wayback の記録（写しの日 2025-10-29、243 頁。誌面の頁から 228 を引くと PDF の頁）：https://web.archive.org/web/20251029205858/https://assets.philosophie.ch/dialectica/dial.v5.i19-20.pdf 。権利は確かめていない。照合の範囲は evidence の節 |
-| D14-S37 | D14 | `url-verified` | Elliott, R. & Greenberg, L. S. (2016). Humanistic-experiential psychotherapy in practice: Emotion-focused therapy. In A. J. Consoli, L. E. Beutler & B. Bongar (Eds.), *Comprehensive Textbook of Psychotherapy* (2nd ed.), 106–120. Oxford University Press. | — | `evidence/evidence-D14-psychology.md` | DOI は確かめられなかった。#233（2026-12-24）。ストラスクライド大学の機関リポジトリにある著者最終稿（https://strathprints.strath.ac.uk/57807/1/Elliott_Greenberg_OUP2016_Humanistic_experiential_psychotherapy_in_practice.pdf 、18 頁。本の頁とは違う）。Greenberg の 1980 年の論文（DOI 10.1037/h0085904）が開けず、この章で代替した。照合の範囲は evidence の節 |
 | D18-S01 | D18 | `raw-confirmed` | Durkheim, É. (1893). De la division du travail social. | `knowledge/raw/D18_durkheim_1893_division-labor.pdf` | `evidence/evidence-D18-sociology.md` | Open Library / IA 実 PDF を取得。D18 pilot raw-confirmed。2026-11-08（#73）：手元の PDF は 1922 年の第 4 版（Félix Alcan、472 頁）。書誌の 1893 は初版の年 |
 | D18-S02 | D18 | `blocked-access` | The Social Construction of Reality | — | `evidence/evidence-D18-sociology.md` | [no-oa] Open Library では Download Options 表示あり。ただし実 PDF URL は 2026-04-07 時点で item unavailable / 401 |
 | D18-S03 | D18 | `blocked-access` | The Constitution of Society | — | `evidence/evidence-D18-sociology.md` | [no-oa] Open Library / IA item から有効 PDF を取得できず |
