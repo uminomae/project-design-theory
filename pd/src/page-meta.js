@@ -88,9 +88,16 @@ function fit(panel, btn) {
     const b = btn.getBoundingClientRect();
     const vw = document.documentElement.clientWidth;
     const pad = 8;
-    panel.style.top = `${Math.round(b.bottom + 6)}px`;
     const w = panel.offsetWidth;
-    panel.style.left = `${Math.round(Math.max(pad, Math.min(b.left, vw - pad - w)))}px`;
+    const top = b.bottom + 6;
+    const left = Math.max(pad, Math.min(b.left, vw - pad - w));
+    // 本文の枠（.reader-wrap）のように backdrop-filter などを持つ親があると、固定の起点が画面でなくその親の左上になる。
+    // いちど 0 に置いて起点のずれを測り、そのぶんを引く
+    panel.style.top = '0px';
+    panel.style.left = '0px';
+    const o = panel.getBoundingClientRect();
+    panel.style.top = `${Math.round(top - o.top)}px`;
+    panel.style.left = `${Math.round(left - o.left)}px`;
 }
 
 function buildPop(list) {
