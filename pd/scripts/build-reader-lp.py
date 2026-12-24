@@ -1345,7 +1345,7 @@ PAGES = [
         "flow",
     ),
     (
-        # プロジェクトのガイドは、心の側をどこまで書いているか（工事中・アダプタ）。四つのガイドの言葉と「心理的安全性とは」をつなぐ（2026-12-24・#291）
+        # プロジェクトのガイドは、心の側をどこまで書いているか（工事中・アダプタ）。七つのガイドの言葉と「心理的安全性とは」をつなぐ（2026-12-24・#291）
         ROOT / "knowledge/research/guides-mind/READER-guides-mind.md",
         ROOT / "scripts/reader-guides-mind-template.html",
         ROOT / "reader/guides-mind.html",

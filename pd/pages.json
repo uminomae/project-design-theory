@@ -3434,7 +3434,7 @@
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.002",
+   "version": "1.003",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -3454,6 +3454,9 @@
      "ICB4（IPMA）",
      "Praxis Framework",
      "Essence（OMG）",
+     "PM²（欧州委員会）",
+     "DS-120（デジタル庁）",
+     "プロジェクト憲章の作成（総務省）",
      "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html"
     ],
     "ground": {
@@ -5672,7 +5675,7 @@
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.044",
+   "version": "1.045",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html"
