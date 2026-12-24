@@ -5695,6 +5695,104 @@
       }
     },
     {
+      "id": "nemawashi-self-protective",
+      "word": "nemawashi",
+      "stage": "self-protective",
+      "text": "根回しは、自分の知らない所で進む企みとして受け取られるのかもしれない。自分が行うときは、味方を増やして先に手を打つこととして掴まれるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-conformist",
+      "word": "nemawashi",
+      "stage": "conformist",
+      "text": "根回しは、皆の前で波風を立てないための心配りとして受け取られるのかもしれない。自分だけ聞いていなかったと分かると、仲間から外されたように感じるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-boat",
+          "conf-main",
+          "conf-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-expert",
+      "word": "nemawashi",
+      "stage": "expert",
+      "text": "根回しは、正しい案なら要らない、回り道の手間として受け取られるのかもしれない。行うときも、相手の話を聞くより、自分の案の正しさを説くことになりやすいのかもしれない",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-oth-3",
+          "ex-solo"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-achiever",
+      "word": "nemawashi",
+      "stage": "achiever",
+      "text": "根回しは、目標に早く届くための段取りとして受け取られるのかもしれない。皆のためと考えて進めたことが、ほかの人には、一方的に決めたように見えることもあるのかもしれない",
+      "basis": {
+        "items": [
+          "ach-control-2",
+          "tm-ach-2"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-pluralist",
+      "word": "nemawashi",
+      "stage": "pluralist",
+      "text": "根回しは、表に出ない所で力が働くこととして、疑いの目で受け取られるのかもしれない。一方で、一人ずつの声を先に聞くことには、値打ちを見るのかもしれない",
+      "basis": {
+        "items": [
+          "pl-rules-2",
+          "pl-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-strategist",
+      "word": "nemawashi",
+      "stage": "strategist",
+      "text": "根回しは、決める前に、誰の意見が要るかを選んで聞くこととして受け取られるのかもしれない。早くまとめることと、違う声を残すことの、両方に気を配るのかもしれない",
+      "basis": {
+        "items": [
+          "st-stake",
+          "st-design"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-construct-aware",
+      "word": "nemawashi",
+      "stage": "construct-aware",
+      "text": "相手のためと思って話して回る自分の中に、相手に変わってほしい望みがあることにも、気づくのかもしれない",
+      "basis": {
+        "items": [
+          "ca-shadow",
+          "ca-rules"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-unitive",
+      "word": "nemawashi",
+      "stage": "unitive",
+      "text": "根回しは、まとめようと力まずに、一人ひとりと会っておくこととして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-goal",
+          "un-oth-2"
+        ]
+      }
+    },
+    {
       "id": "mind-body-between-self-protective",
       "word": "mind-body-between",
       "stage": "self-protective",
@@ -8797,6 +8895,59 @@
         {
           "stage": "unitive",
           "reading": "negotiation-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "nemawashi",
+      "page": "nemawashi",
+      "lang": "ja",
+      "term": "根回し",
+      "yomi": "ねまわし",
+      "title": "「根回し」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "根回しの受け取られ方（推測）"
+      },
+      "notes": [
+        "この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「根回し」という語の受け取られ方を推測したものです。",
+        "戦略家の行は、決める前に誰の意見を聞くかをじかに述べた記述を根拠にしています。ほかの行には、人との関わり方・守り方・決め方などの記述を使いました。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。",
+        "推測の列は、同じ行の根拠を根回しに当てた Claude の推測です。原典にこの形の表はありません。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "nemawashi-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "nemawashi-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "nemawashi-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "nemawashi-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "nemawashi-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "nemawashi-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "nemawashi-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "nemawashi-unitive"
         }
       ],
       "kind": "test"

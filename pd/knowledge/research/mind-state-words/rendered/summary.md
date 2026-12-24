@@ -103,7 +103,42 @@
 
 </details>
 
-<details class="msw-word" data-yomi="いしき" data-updated="2026-12-23" data-page="22" data-page-title="意識の定義" data-rows="8" data-basis="19"><summary><span class="msw-head">「意識」の受け取られ方<span class="msw-meta">意識の定義・8 段階・最終更新 2026-12-23</span></span></summary>
+<details class="msw-word" data-yomi="ねまわし" data-updated="2026-12-24" data-page="21" data-page-title="根回しとは" data-rows="8" data-basis="18"><summary><span class="msw-head">「根回し」の受け取られ方<span class="msw-meta">根回しとは・8 段階・最終更新 2026-12-24</span></span></summary>
+
+<div id="msw-word-nemawashi" data-peek-title="「根回し」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="nemawashi.html">根回しとは</a>」（概念ページ）</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 根回しの受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-self-protective-other" data-peek-remote data-peek-mark="sf-sp-oth-3">5 味方か敵か</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-self-protective-fear" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a></li></ul> | <ul class="cell-list"><li>根回しは、自分の知らない所で進む企みとして受け取られるのかもしれない</li><li>自分が行うときは、味方を増やして先に手を打つこととして掴まれるのかもしれない</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-conf-oth-4">8 人に認められることにかかる値打ち</a></li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-conformist-rules" data-peek-remote data-peek-mark="sf-conf-boat">14 波風を立てない</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-conformist-fear" data-peek-remote data-peek-mark="sf-conf-main">21 属せない・追い出される</a></li></ul> | <ul class="cell-list"><li>根回しは、皆の前で波風を立てないための心配りとして受け取られるのかもしれない</li><li>自分だけ聞いていなかったと分かると、仲間から外されたように感じるのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-expert-other" data-peek-remote data-peek-mark="sf-ex-oth-3">7 意見を足して上に立つ</a>・<a href="stage-descriptions.html#sf-expert-other" data-peek-remote data-peek-mark="sf-ex-solo">8 一人で成果を出したい</a></li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-expert-rules" data-peek-remote data-peek-mark="sf-ex-rules">14 唯一の正しいやり方</a></li></ul> | <ul class="cell-list"><li>根回しは、正しい案なら要らない、回り道の手間として受け取られるのかもしれない</li><li>行うときも、相手の話を聞くより、自分の案の正しさを説くことになりやすいのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#sf-achiever-time" data-peek-remote data-peek-mark="sf-tm-ach-2">14 計画的に進め、見直す</a></li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#sf-achiever-control" data-peek-remote data-peek-mark="sf-ach-control-2">21 皆のために一方的に決める</a></li></ul> | <ul class="cell-list"><li>根回しは、目標に早く届くための段取りとして受け取られるのかもしれない</li><li>皆のためと考えて進めたことが、ほかの人には、一方的に決めたように見えることもあるのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-pluralist-other" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a></li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-pluralist-rules" data-peek-remote data-peek-mark="sf-pl-rules-2">17 序列を抑圧と見る</a></li></ul> | <ul class="cell-list"><li>根回しは、表に出ない所で力が働くこととして、疑いの目で受け取られるのかもしれない</li><li>一方で、一人ずつの声を先に聞くことには、値打ちを見るのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#sf-strategist-control" data-peek-remote data-peek-mark="sf-st-design">24 頼り合う二つの価値</a></li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#sf-strategist-org" data-peek-remote data-peek-mark="sf-st-stake">35 誰を関わらせるかを選ぶ</a></li></ul> | <ul class="cell-list"><li>根回しは、決める前に、誰の意見が要るかを選んで聞くこととして受け取られるのかもしれない</li><li>早くまとめることと、違う声を残すことの、両方に気を配るのかもしれない</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-construct-aware-other" data-peek-remote data-peek-mark="sf-ca-shadow">7 変革者の根の影</a></li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-construct-aware-rules" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a></li></ul> | 相手のためと思って話して回る自分の中に、相手に変わってほしい望みがあることにも、気づくのかもしれない |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-unitive-other" data-peek-remote data-peek-mark="sf-un-oth-2">3 求めない濃い関係</a></li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#sf-unitive-control" data-peek-remote data-peek-mark="sf-un-goal">13 目標に執着しない</a></li></ul> | 根回しは、まとめようと力まずに、一人ひとりと会っておくこととして受け取られるのかもしれない |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「根回し」という語の受け取られ方を推測したものです。
+
+戦略家の行は、決める前に誰の意見を聞くかをじかに述べた記述を根拠にしています。ほかの行には、人との関わり方・守り方・決め方などの記述を使いました。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。
+
+推測の列は、同じ行の根拠を根回しに当てた Claude の推測です。原典にこの形の表はありません。
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="いしき" data-updated="2026-12-23" data-page="23" data-page-title="意識の定義" data-rows="8" data-basis="19"><summary><span class="msw-head">「意識」の受け取られ方<span class="msw-meta">意識の定義・8 段階・最終更新 2026-12-23</span></span></summary>
 
 <div id="msw-word-consciousness" data-peek-title="「意識」の受け取られ方">
 
@@ -240,7 +275,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="こころとからだのあいだ" data-updated="2026-12-23" data-page="21" data-page-title="心と身体の間の仮説" data-rows="8" data-basis="16"><summary><span class="msw-head">「心と身体の間」の受け取られ方<span class="msw-meta">心と身体の間の仮説・8 段階・最終更新 2026-12-23</span></span></summary>
+<details class="msw-word" data-yomi="こころとからだのあいだ" data-updated="2026-12-23" data-page="22" data-page-title="心と身体の間の仮説" data-rows="8" data-basis="16"><summary><span class="msw-head">「心と身体の間」の受け取られ方<span class="msw-meta">心と身体の間の仮説・8 段階・最終更新 2026-12-23</span></span></summary>
 
 <div id="msw-word-mind-body-between" data-peek-title="「心と身体の間」の受け取られ方">
 
@@ -436,7 +471,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="ないはつてきどうき" data-updated="2026-12-23" data-page="23" data-page-title="内発的動機の誤解を、欠けの駆動で解く" data-rows="6" data-basis="12"><summary><span class="msw-head">「内発的動機」の受け取られ方<span class="msw-meta">内発的動機の誤解を、欠けの駆動で解く・6 段階・最終更新 2026-12-23</span></span></summary>
+<details class="msw-word" data-yomi="ないはつてきどうき" data-updated="2026-12-23" data-page="24" data-page-title="内発的動機の誤解を、欠けの駆動で解く" data-rows="6" data-basis="12"><summary><span class="msw-head">「内発的動機」の受け取られ方<span class="msw-meta">内発的動機の誤解を、欠けの駆動で解く・6 段階・最終更新 2026-12-23</span></span></summary>
 
 <div id="msw-word-intrinsic-motivation" data-peek-title="「内発的動機」の受け取られ方">
 

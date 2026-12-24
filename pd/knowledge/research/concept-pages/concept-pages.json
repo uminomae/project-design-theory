@@ -1003,6 +1003,17 @@
       "override": {}
     },
     {
+      "id": "nemawashi",
+      "title": "根回しとは",
+      "type": "concept",
+      "src": "pd/knowledge/research/nemawashi/READER-nemawashi.md",
+      "html": "pd/reader/nemawashi.html",
+      "words": ["nemawashi"],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "yes", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {}
+    },
+    {
       "id": "negotiation",
       "title": "交渉とは",
       "type": "concept",
