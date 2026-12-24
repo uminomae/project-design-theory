@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/saintification.html を直接編集しないでください。
+  正本:   knowledge/research/saintification/READER-saintification.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  聖人化とは、の概念ページ。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-question">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="own-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="読む：pdTerm：聖人化という語を、このサイトでの使い方で説明する概念ページ">
+    <title>聖人化とは | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/saintification.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="状態やしくみを指していた言葉が、人の良さを指すようになると、何が見えにくくなるのでしょうか。内発的動機・心理的安全性・司書の仕事などの例から、元の意味に戻す手がかりまでをまとめます">
+    <meta property="og:title" content="聖人化とは">
+    <meta property="og:description" content="状態やしくみを指していた言葉が、人の良さを指すようになると、何が見えにくくなるのでしょうか。内発的動機・心理的安全性・司書の仕事などの例から、元の意味に戻す手がかりまでをまとめます">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/saintification.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="聖人化とは">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-24">
+    <meta property="article:modified_time" content="2026-12-24">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "聖人化とは",
+          "description": "状態やしくみを指していた言葉が、人の良さを指すようになると、何が見えにくくなるのでしょうか。内発的動機・心理的安全性・司書の仕事などの例から、元の意味に戻す手がかりまでをまとめます",
+          "keywords": "聖人化, 道徳化, 理想化, 内発的動機, 心理的安全性, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/saintification.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/saintification.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "聖人化", "url": "https://uminomae.github.io/project-design-theory/reader/saintification.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "ja",
+          "datePublished": "2026-12-24",
+          "dateModified": "2026-12-24",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "聖人化"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「聖人化とは」のページです（工事中）。状態やしくみを指していた言葉が、人の良さを指すようになると、何が見えにくくなるのでしょうか。内発的動機・心理的安全性・司書の仕事などの例から、元の意味に戻す手がかりまでをまとめます。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/saintification/READER-saintification.md">GitHub の原稿</a><br>
+                注記：まだ途中のページです。題と定義は仮に置いています。
+            </div>
+            <header class="reader-hero">
+                <h1>聖人化とは <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">状態の言葉が、人の良さの言葉に変わるとき</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="sf-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の問いを受けて Claude が、このサイトが使う聖人化という語を、出典のある例から解説しています。</p>
+<p>問い：状態やしくみを指していた言葉が、人の良さを指すようになると、何が見えにくくなるのでしょうか。</p>
+<p>今のところの答え：いつ、どの場で起きるのかが見えにくくなり、うまくいかないわけを人柄に求めやすくなるのかもしれません。</p>
+<p>骨格：五つの言葉の例から始め、近い語と比べて一旦の定義を置き、元の意味に戻す手がかりへ進みます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>「内発的動機」や「心理的安全性」は、ある場での状態を指す言葉として研究されてきました。それが「立派な人」や「優しい人」の話として受け取られるとき、言葉に何が起きているのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>このページは、状態やしくみを指していた言葉が、いつの間にか、人の良さや、目指すべき人の姿を指す言葉に変わることを、一旦「聖人化」と呼びます。</p>
+<p>理想の姿には、目指す向きを示し、人を励ます働きがあります。一方で、言葉が人柄の話だけになると、場やしくみのほうを確かめる手がかりが減ります。誰の、どの場の、いつの話かを言い直すと、元の意味をもう一度使えるようになります。</p>
+</div>
+
+<details id="fig-saintification-definition-props" data-peek hidden><summary>聖人化のクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
+<li>クラス：「聖人化」</li>
+<li>性質（属性）：「変わる前に指すもの」「変わった後に指すもの」</li>
+<li>つながり（関連）：「内発的動機」「心理的安全性」「良いの自滅」</li>
+<li>区別するもの：「古典の「聖人」」「道徳化」「ハロー効果」「理想化」「概念の広がり」</li>
+<li>制約：「理想を持つことを、悪いことと読まない」「言葉を使う人の誤りや人柄の話と読まない」</li>
+<li>下位の組（移り方）：「指すものが移る」「良し悪しが付く」「目標になる」</li>
+<li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>聖人化のクラス図</b> <a class="info-i" href="#fig-saintification-definition-props" aria-label="聖人化のクラス図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-saintification-definition" data-zoom data-zoom-title="聖人化のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 768" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「聖人化」のクラスがあります。性質は、「変わる前に指すもの」（状態・しくみ・働き）、「変わった後に指すもの」（人の良さ・目指すべき人の姿）です。下位の組「移り方」に、「指すものが移る」「良し悪しが付く」「目標になる」が並びます。区別の線が、「古典の「聖人」」「道徳化」「ハロー効果」「理想化」「概念の広がり」へ伸びます。関連の線が、「内発的動機」「心理的安全性」「良いの自滅」へ伸びます。制約は、理想を持つことを悪いことと読まない、言葉を使う人の誤りや人柄の話と読まない、の二つです。">
+<rect width="1440" height="768" fill="#ffffff"/>
+<rect x="584.4" y="185.0" width="511.2" height="190" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="229.0" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">聖人化</text>
+<rect x="584.4" y="99.0" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="659.4" y="116.0" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="659.4" y="136.0" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="659.4,145.0 659.4,185.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M651.4,169.0 L659.4,185.0 L667.4,169.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="669.4" y="169.0" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="584.4" y1="253.0" x2="1095.6" y2="253.0" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#聖人化を一旦どう定義するか" aria-label="性質「変わる前に指すもの」の章へ"><title>性質「変わる前に指すもの」の章へ</title>
+<rect class="uml-link__hit" x="590.4" y="260.0" width="499.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="602.4" y="294.0" font-size="19" text-anchor="start" fill="#0f172a">変わる前に指すもの = 状態・しくみ・働き</text>
+</a>
+<a class="uml-link" href="#聖人化を一旦どう定義するか" aria-label="性質「変わった後に指すもの」の章へ"><title>性質「変わった後に指すもの」の章へ</title>
+<rect class="uml-link__hit" x="590.4" y="316.0" width="499.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="602.4" y="350.0" font-size="19" text-anchor="start" fill="#0f172a">変わった後に指すもの = 人の良さ・目指すべき人の姿</text>
+</a>
+<a class="uml-link" href="intrinsic-motivation.html" aria-label="内発的動機のページへ"><title>内発的動機のページへ</title>
+<rect x="20" y="40" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="69.0" font-size="18" text-anchor="middle" fill="#0f172a">内発的動機</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="55.0" font-size="11" text-anchor="start" fill="#334155">状態の語が、道徳的に高い人の話になった例</text>
+<polyline points="230,62.0 476,62.0 584.4,199.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="psychological-safety.html" aria-label="心理的安全性のページへ"><title>心理的安全性のページへ</title>
+<rect x="20" y="100" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="129.0" font-size="18" text-anchor="middle" fill="#0f172a">心理的安全性</text>
+<path transform="translate(210 104) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="115.0" font-size="11" text-anchor="start" fill="#334155">チームの信念が、人の優しさと受け取られる例</text>
+<polyline points="230,122.0 476,122.0 584.4,199.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="good-self-destruction.html" aria-label="良いの自滅のページへ"><title>良いの自滅のページへ</title>
+<rect x="20" y="160" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="189.0" font-size="18" text-anchor="middle" fill="#0f172a">良いの自滅</text>
+<path transform="translate(210 164) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="160.0" font-size="13" text-anchor="start" fill="#334155">良さだけが残ったあとに、</text>
+<text x="238" y="175.0" font-size="13" text-anchor="start" fill="#334155">続くかもしれない動き</text>
+<polyline points="230,182.0 476,182.0 584.4,199.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<rect x="20" y="220" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="249.0" font-size="18" text-anchor="middle" fill="#0f172a">古典の「聖人」</text>
+<text x="256" y="220.0" font-size="13" text-anchor="start" fill="#334155">«区別» 『中庸』などの聖人は、</text>
+<text x="256" y="235.0" font-size="13" text-anchor="start" fill="#334155">それぞれの教えの中の語</text>
+<polyline points="584.4,242.0 476,242.0 230,242.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,234.0 L230,242.0 L246.0,250.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<rect x="20" y="280" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="309.0" font-size="18" text-anchor="middle" fill="#0f172a">道徳化</text>
+<text x="256" y="280.0" font-size="13" text-anchor="start" fill="#334155">«区別» 好みが道徳的な価値に変わ</text>
+<text x="256" y="295.0" font-size="13" text-anchor="start" fill="#334155">る過程。悪い側にも起きる</text>
+<polyline points="584.4,302.0 476,302.0 230,302.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,294.0 L230,302.0 L246.0,310.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<rect x="20" y="340" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="369.0" font-size="18" text-anchor="middle" fill="#0f172a">ハロー効果</text>
+<text x="256" y="355.0" font-size="15" text-anchor="start" fill="#334155">«区別» 人の評定の偏り</text>
+<polyline points="584.4,361.0 476,362.0 230,362.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,354.0 L230,362.0 L246.0,370.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<rect x="20" y="400" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="429.0" font-size="18" text-anchor="middle" fill="#0f172a">理想化</text>
+<text x="256" y="415.0" font-size="15" text-anchor="start" fill="#334155">«区別» 相手に向く心の動き</text>
+<polyline points="584.4,361.0 476,422.0 230,422.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,414.0 L230,422.0 L246.0,430.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<rect x="20" y="460" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="489.0" font-size="18" text-anchor="middle" fill="#0f172a">概念の広がり</text>
+<text x="256" y="475.0" font-size="12" text-anchor="start" fill="#334155">«区別» 害の概念の範囲が広がること</text>
+<polyline points="584.4,361.0 476,482.0 230,482.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,474.0 L230,482.0 L246.0,490.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
+<rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+</a>
+<polyline points="1095.6,209.0 1130,209.0 1130,68 1154.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,68 L1154.0,76.0 L1154.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<path class="uml-link__edge" d="M1170 120H1408L1420 132V164H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 120V132H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1295" y="148" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+</a>
+<polyline points="1095.6,229.0 1144,229.0 1144,142 1170,142" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="840,536 840.0,391.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,375.0 L848.0,391.0 L832.0,391.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="528" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 移り方</text>
+<line x1="570.0" y1="536" x2="1110.0" y2="536" stroke="#6d28d9" stroke-width="2"/>
+<line x1="570.0" y1="536" x2="570.0" y2="570" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#聖人化の陰に隠れる細かな事柄" aria-label="「指すものが移る」の章へ"><title>「指すものが移る」の章へ</title>
+<rect x="450.0" y="570" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="570.0" y="605" font-size="17" text-anchor="middle" fill="#0f172a">指すものが移る</text>
+</a>
+<line x1="840.0" y1="536" x2="840.0" y2="570" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#聖人化の陰に隠れる細かな事柄" aria-label="「良し悪しが付く」の章へ"><title>「良し悪しが付く」の章へ</title>
+<rect x="720.0" y="570" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="840.0" y="605" font-size="17" text-anchor="middle" fill="#0f172a">良し悪しが付く</text>
+</a>
+<line x1="1110.0" y1="536" x2="1110.0" y2="570" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#聖人化の陰に隠れる細かな事柄" aria-label="「目標になる」の章へ"><title>「目標になる」の章へ</title>
+<rect x="990.0" y="570" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1110.0" y="605" font-size="17" text-anchor="middle" fill="#0f172a">目標になる</text>
+</a>
+<path class="uml-link__edge" d="M20 660H1408L1420 672V748H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 660V672H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="694" font-size="17" text-anchor="start" fill="#0f172a">{理想を持つことを、悪いことと読まない}</text>
+<text x="36" y="726" font-size="17" text-anchor="start" fill="#0f172a">{言葉を使う人の誤りや人柄の話と読まない}</text>
+<polyline points="1095.6,355.0 1432,355.0 1432,704.0 1420,704.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>聖人化を一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
+
+<details class="acc"><summary>要点 — 定義・このページの視点・効く条件</summary>
+
+<ul>
+<li><strong>定義</strong>：状態やしくみを指す言葉が、人の良さや、目指すべき人の姿を指す言葉に変わることです（<a href="#sf-definition">一旦の定義</a>）。</li>
+<li><strong>このページの視点</strong>：言葉を使う人の良し悪しでなく、言葉の指すものがどこへ移ったかを見ます。</li>
+<li><strong>効く条件</strong>：その言葉が、もとは何を指していたかを、原典で確かめられるときです。</li>
+</ul>
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="聖人化という語はどこから来たか" open><summary><h2 class="sec-h2">「聖人化」という語は、どこから来たか</h2></summary><div class="secbody">
+
+
+<p><a id="sf-origin"></a>「聖人化」は、このサイトで仮に使っている言い方です。日本語でいつから使われているかは、まだ調べていません。</p>
+<p>手がかりになったのは、「<a href="intrinsic-motivation-misreadings.html#問い夢中な状態がいつの間にか聖人になったのか">内発的動機の誤解を、欠けの駆動で解く</a>」に並べた年表です。内発的動機は、初めは、褒美が無くてもパズルを解く猿の動きを指していました。2023 年には、内発的動機の高い人が道徳的に高いと見られる、という研究が出ます。その論文の題に「聖人（saints）」の語がありました。</p>
+<p>東洋の古典の「聖人」は、別の語として扱います。たとえば『中庸』の第 12 章は、道の至りには聖人にも知らない所がある、と言います。完璧な人という意味だけで読むと、この一文が抜け落ちます。</p>
+</div></details><details class="sec" id="なぜ聖人化という語が切り出されたのか" open><summary><h2 class="sec-h2">なぜ、「聖人化」という語が切り出されたのか</h2></summary><div class="secbody">
+
+
+<p><a id="sf-why"></a>言葉が誤解されているとき、「意味が違う」と言うだけでは、どう違うのかが伝わりません。広く使われすぎたのか、別のものと混ざったのか、人をほめる言葉になったのかで、戻し方が変わります。このページは、そのうちの三つめに名前を付けて、別々の言葉を見比べられるようにします。</p>
+<p>次の五つの言葉を並べると、似た動きが見えます。並べたのは Claude で、五つの例の原典は、聖人化という語を使っていません。</p>
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>言葉</th>
+<th>状態やしくみとしての意味</th>
+<th>人の良さとしての意味</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="言葉">内発的動機</td>
+<td data-label="状態やしくみとしての意味">ある活動を、それ自体が面白くてしている状態</td>
+<td data-label="人の良さとしての意味">仕事を愛する、道徳的に高い人</td>
+</tr>
+<tr>
+<td data-label="言葉">合理的であること</td>
+<td data-label="状態やしくみとしての意味">論理と証拠で、考えを作り、確かめるやり方</td>
+<td data-label="人の良さとしての意味">守るべき徳。外れた人は、道徳的に劣る</td>
+</tr>
+<tr>
+<td data-label="言葉">司書の仕事</td>
+<td data-label="状態やしくみとしての意味">図書館で働く職業</td>
+<td data-label="人の良さとしての意味">聖なる務めに、身を捧げる人</td>
+</tr>
+<tr>
+<td data-label="言葉">リーダーシップ</td>
+<td data-label="状態やしくみとしての意味">集団が目標へ向かうのを助ける働き</td>
+<td data-label="人の良さとしての意味">徳を備えた人</td>
+</tr>
+<tr>
+<td data-label="言葉">心理的安全性</td>
+<td data-label="状態やしくみとしての意味">チームで共有された、対人関係のリスクを取っても安全だという信念</td>
+<td data-label="人の良さとしての意味">優しくて、支えになる人</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<h3 id="内発的動機--仕事を愛することが道徳の期待になる"><span class="toc-sec"></span>内発的動機 — 仕事を愛することが、道徳の期待になる</h3>
+<p><a id="sf-motivation"></a>組織行動の研究者ミジョン・クォンは、大学の誌の談話で、アメリカでは仕事を愛することが道徳的な期待になった、と話しています。クォンの実験では、仕事への愛を語る同僚のほうが助けられやすく、そのわけは、その同僚が「道徳的」と見なされたからでした。</p>
+<p>クォンは、内発的動機に、成績や粘り強さや創造性という利点があることも認めています。そのうえで、道徳の物差しとして押し付けるべきではない、と言います。家族への責任や、暮らしのためのお金で働く人が、能力も熱意もあるのに、機会から外されるかもしれないからです。</p>
+<h3 id="合理的であること--外れた人が道徳的に劣って見える"><span class="toc-sec"></span>合理的であること — 外れた人が、道徳的に劣って見える</h3>
+<p><a id="sf-rationality"></a>心理学者のストールらは、2016 年の論文で、論理と証拠に頼ることを道徳的な徳と見る度合いに、安定した個人差があることを示しました。度合いの高い人は、合理的でない決め方をした人を、道徳的に厳しく見て、責め、罰を望む傾向がありました。</p>
+<p>考え方の話が、人柄の話につながる例です。この研究は個人差を調べたもので、言葉の意味が時代とともに変わったことを示したものではありません。</p>
+<h3 id="司書の仕事--聖なる務めは休みを言い出しにくくする"><span class="toc-sec"></span>司書の仕事 — 聖なる務めは、休みを言い出しにくくする</h3>
+<p><a id="sf-librarian"></a>Fobazi Ettarh は、2018 年の論文で、司書が自分たちの職について持つ考えや価値の組を vocational awe（天職への畏れ）と名付けました。図書館は本来善く、聖なるもので、だから批判を超えている、という信念を生むものです。</p>
+<p>Ettarh は、これを燃え尽きや低い給料と結びつけて論じています。使命が大きいほど、昼休みをきちんと取りたいと言うことが、小さなことに感じられるといいます。Ettarh は、仕事への愛着はそれ自体悪いものではない、とも書いています。</p>
+<h3 id="リーダーシップ--定義の芯に徳が置かれる"><span class="toc-sec"></span>リーダーシップ — 定義の芯に、徳が置かれる</h3>
+<p><a id="sf-leadership"></a>社会心理学者の三隅二不二は、1965 年に、リーダーシップを、集団の目標の達成へ向かう働きとして書きました。ウィンストンとパターソンの 2006 年の定義は、160 の文献を集めたうえで、芯を、聖書のマタイの福音書 5 章の徳などに置いています。</p>
+<p>二つは立場の違う定義で、片方がもう片方に変わったとは言えません。働きとして見る言い方と、徳として見る言い方が、同じ語の下に並んでいます（「<a href="leadership.html#ld-sayings">リーダーシップとは</a>」）。</p>
+<h3 id="心理的安全性--チームの信念が人の優しさになる"><span class="toc-sec"></span>心理的安全性 — チームの信念が、人の優しさになる</h3>
+<p><a id="sf-safety"></a>エドモンドソンの 1999 年の定義は、チームが対人関係のリスクを取っても安全な場だ、という共有された信念です。優しい人であることの話と受け取ると、チームで何が共有されているかが見えなくなります。</p>
+<p>組織の研究者アージリスは、1987 年に、思いやりや支えが「相手の聞きたいことを言うこと」として受け取られる場合を書いています。そのとき、気まずいことは遠回しに扱われ、わけを見つけて減らすことが難しくなります。心理的安全性の語そのものを論じたものではありません（「<a href="psychological-safety.html#優しくすること厳しさが無いことという受け取り方">心理的安全性とは</a>」）。</p>
+</div></details><details class="sec" id="近い語とどこが違うか" open><summary><h2 class="sec-h2">近い語と、どこが違うか</h2></summary><div class="secbody">
+
+
+<p><a id="sf-neighbors"></a>研究には、よく似たことを指す語があります。どれも聖人化の一面に触れていて、見ている所が少しずつ違います。違いの列は、Claude の読みです。</p>
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>語</th>
+<th>何を指すか</th>
+<th>聖人化と比べると</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="語">道徳化（moralization）</td>
+<td data-label="何を指すか">好みが、道徳的な価値に変わる過程。ロジンの論で、喫煙などが例になる</td>
+<td data-label="聖人化と比べると">良し悪しが付く所が重なる。道徳化は、行いを悪いと見る側にも起きる</td>
+</tr>
+<tr>
+<td data-label="語">ハロー効果</td>
+<td data-label="何を指すか">人を全体として良い、または劣ると見る感じが、一つずつの性質の評定を染めること</td>
+<td data-label="聖人化と比べると">人の評価が広がる所が重なる。言葉の意味でなく、評定の偏りを指す</td>
+</tr>
+<tr>
+<td data-label="語">理想化</td>
+<td data-label="何を指すか">相手が、性質を変えないまま、心の中で大きく高められること</td>
+<td data-label="聖人化と比べると">良い面が大きくなる所が重なる。言葉でなく、相手に向く心の動きを指す</td>
+</tr>
+<tr>
+<td data-label="語">概念の広がり（concept creep）</td>
+<td data-label="何を指すか">いじめのような害の概念が、質の違うものや、より軽いものへ広がること</td>
+<td data-label="聖人化と比べると">言葉の意味が動く所が重なる。範囲が広がることを指し、人の良さへ移ることは指さない</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>クラエイフェルトとジャムロジクは、2022 年の論文で、道徳化には適切なものも不適切なものもありうる、と論じています。聖人化も、起きたら必ず困るとは決めずに、何が見えにくくなったかを一つずつ確かめるほうがよさそうです。</p>
+</div></details><details class="sec" id="聖人化の陰に隠れる細かな事柄" open><summary><h2 class="sec-h2">「聖人化」の陰に隠れる細かな事柄</h2></summary><div class="secbody">
+
+
+<p><a id="sf-details"></a>五つの例を見比べると、少なくとも三つの移り方が混ざっています。</p>
+<ul>
+<li><strong>指すものが移る</strong>：ある時の状態やチームの信念が、一人の人柄になります。</li>
+<li><strong>良し悪しが付く</strong>：ただの違いだったものに、上と下が付きます。</li>
+<li><strong>目標になる</strong>：起きるものだったことが、そうなるべき姿になります。</li>
+</ul>
+<p>三つは、いつも一緒に起きるとは限りません。人柄の話になっても、良し悪しが付かないことはあります。</p>
+<p>理想を持つことと、聖人化も、分けて見られます。理想は、これから向かう先として置けます。聖人化で見ているのは、今の状態を指していた言葉が、その先の姿を指す言葉に入れ替わり、今を言い表す言葉が無くなることです。</p>
+</div></details><details class="sec" id="聖人化を一旦どう定義するか" open><summary><h2 class="sec-h2">「聖人化」を、一旦どう定義するか</h2></summary><div class="secbody">
+
+
+<p><a id="sf-definition"></a>このページは、聖人化を一旦、次のように置きます。</p>
+<p><strong>聖人化とは、状態やしくみを指していた言葉が、いつの間にか、人の良さや、目指すべき人の姿を指す言葉に変わることです。</strong></p>
+<p>この定義は、Claude の仮置きです。</p>
+</div></details><details class="sec" id="元の意味に戻すには何を確かめるか" open><summary><h2 class="sec-h2">元の意味に戻すには、何を確かめるか</h2></summary><div class="secbody">
+
+
+<p><a id="sf-return"></a>聖人化した言葉も、捨てなくて済みます。会議や面談で言葉が人柄の話になったと気づいたとき、その場の人が次の三つを順に確かめると、元の意味を使えるようになります（Claude の案です）。</p>
+<ol type="1">
+<li><strong>いつ、どの場の話かを言い直す。</strong>「内発的動機の高い人」を「この人が、この作業を、面白くてしている時」と言い直します。</li>
+<li><strong>しくみの話を、人柄の話と分ける。</strong>「優しい人が足りない」と感じたら、困っていると言った人に、その場で何が起きたかを見ます。</li>
+<li><strong>理想は、理想として別に書く。</strong>「こうなれたらいい」を今の状態の説明と別の行に置くと、どちらも残せます。</li>
+</ol>
+<p>Ettarh の論でも、うまくいかないことが、理想に届かない個人のせいにされ、組織の側の欠けが見えなくなることが問題になっていました。二つめの確かめは、そこに当たります。</p>
+</div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
+
+
+<div class="cp-stage-tools">
+<a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
+</div>
+
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+
+<p><a id="sf-five"></a>Claude の見立て：聖人化は、束になった言葉が、もとの場から離れて使われるときに起きるのではないか。内発的動機の例で、仮に当ててみます。</p>
+<ul>
+<li><strong>場</strong>：猿や人が、褒美が無くても何かをしています。</li>
+<li><strong>波</strong>：褒美では説明しきれない、という引っかかりが立ちます。</li>
+<li><strong>縁</strong>：褒美で動くという見方と、目の前の動きが食い違います。</li>
+<li><strong>渦</strong>：実験を重ね、何が起きているのかを言葉にしていきます。</li>
+<li><strong>束</strong>：「内発的動機」という名が付き、ほかの場へ持ち運べるようになります。</li>
+</ul>
+<p>持ち運べるようになった言葉は、もとの場面を連れていくとは限りません。場面が落ちた所に、良い人の姿が入りやすいのかもしれません。</p>
+</div></details><details class="sec" id="このサイトの中で聖人化は何を指すか" open><summary><h2 class="sec-h2">このサイトの中で、「聖人化」は何を指すか</h2></summary><div class="secbody">
+
+
+<p><a id="sf-site"></a>このサイトでは、言葉の誤解をほどくときの、見方の一つとして使います。</p>
+<ul>
+<li><strong>動機の話で</strong>：「<a href="intrinsic-motivation-misreadings.html">内発的動機の誤解を、欠けの駆動で解く</a>」は、後から付いた良さを外し、ある人の、ある活動での、ある時の様子に戻しています。</li>
+<li><strong>チームの話で</strong>：「<a href="psychological-safety.html">心理的安全性とは</a>」は、優しさとの取り違えを、受け取り方のずれの一つとして見ています。</li>
+<li><strong>「良い」の話で</strong>：「<a href="good-self-destruction.html">良いの自滅</a>」は、良い面だけを選んで追う動きが、逆の結果を招く事例を集めています。聖人化は言葉の指すものの移り変わり、良いの自滅はそのあとの動きの話で、続けて起きることがあるかもしれません。</li>
+</ul>
+</div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
+<p>他の単語は、<a href="mind-state-words.html">心の状態で言葉はどう誤解されるのか</a>で見られます。</p>
+</div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+
+
+<ul>
+<li>Love・信頼・共感でも、同じことが起きているのか。</li>
+<li>状態の言葉が人の姿の言葉に変わるのは、広まるからなのか、広めたい人がいるからなのか。</li>
+<li>聖人化した言葉のほうが、人を助けるのは、どういう場面か。</li>
+</ul>
+</div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+
+
+<p>このページは、pjdhiro の問いを受けて、Claude が原典を読んで書きました。五つの例を一つの動きとして並べたこと、一旦の定義、三つの移り方、戻す手がかりは、Claude の整理です。英文の訳は Claude です。文責は Claude です。</p>
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>内発的動機：クォンの談話 "<a href="https://business.rice.edu/wisdom/love-for-work-virtue-motivation">Loving Your Work Is Good. But It's Not a Virtue.</a>", <em>Rice Business Wisdom</em>（本文照合済。「In the U.S., loving your work has become a moral expectation.」）。猿の実験と 2023 年の論文の書誌は、「<a href="intrinsic-motivation-misreadings.html">内発的動機の誤解を、欠けの駆動で解く</a>」の出典にあります。</li>
+<li>合理的であること：Ståhl, T., Zaal, M. P., &amp; Skitka, L. J. (2016). <a href="https://doi.org/10.1371/journal.pone.0166332">Moralized Rationality: Relying on Logic and Evidence in the Formation and Evaluation of Belief Can Be Seen as a Moral Issue</a>. <em>PLoS ONE</em> 11(11), e0166332（本文照合済。責めと罰は研究 6・7）</li>
+<li>司書の仕事：Ettarh, F. (2018). "<a href="https://www.inthelibrarywiththeleadpipe.org/2018/vocational-awe/">Vocational Awe and Librarianship: The Lies We Tell Ourselves</a>", <em>In the Library with the Lead Pipe</em>（本文照合済。「advocating for your full lunch break feels petty」）</li>
+<li>リーダーシップ：Winston, B. E., &amp; Patterson, K. (2006). "<a href="https://webdev.regent.edu/acad/global/publications/ijls/new/vol1iss2/IJLSVol1Iss2_2006.pdf">An Integrative Definition of Leadership</a>", <em>International Journal of Leadership Studies</em> 1(2), 6–66（本文照合済。芯の置き方は p.8）。三隅の書誌は、「<a href="leadership.html">リーダーシップとは</a>」の出典にあります。</li>
+<li>心理的安全性：Edmondson, A. (1999). <a href="https://doi.org/10.2307/2666999">Psychological Safety and Learning Behavior in Work Teams</a>. <em>Administrative Science Quarterly</em> 44(2), 350–383（本文照合済。定義は p.354）／Argyris, C. (1987). <a href="https://doi.org/10.21825/philosophica.82481">Seeking truth and actionable knowledge: How the scientific method inhibits both</a>. <em>Philosophica</em> 40（本文照合済。p.6・p.10）</li>
+<li>道徳化：Kraaijeveld, S. R., &amp; Jamrozik, E. (2022). <a href="https://doi.org/10.1007/s11019-022-10103-1">Moralization and Mismoralization in Public Health</a>. <em>Medicine, Health Care and Philosophy</em> 25, 655–669（本文照合済。ロジンの論は、この論文の紹介で読んだ）</li>
+<li>ハロー効果：Thorndike, E. L. (1920). <a href="https://doi.org/10.1037/h0071663">A constant error in psychological ratings</a>. <em>Journal of Applied Psychology</em> 4(1), 25–29（本文照合済）</li>
+<li>理想化：Freud, S. (1914). "<a href="https://archive.org/details/Freud_1924_Narzissmus_k">Zur Einführung des Narzißmus</a>"（1924 年の版で本文照合済。第 III 節）</li>
+<li>概念の広がり：Haslam, N., Tse, J. S. Y., &amp; De Deyne, S. (2021). <a href="https://doi.org/10.3389/fsoc.2021.806147">Concept Creep and Psychiatrization</a>. <em>Frontiers in Sociology</em> 6（本文照合済。2016 年の論は、この論文の紹介で読んだ）</li>
+<li>『中庸』第 12 章：<a href="https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8">ウィキソースの本文</a>で本文照合済。「及其至也，雖聖人亦有所不知焉」</li>
+</ul>
+</details>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="intrinsic-motivation-misreadings.html">内発的動機の誤解を、欠けの駆動で解く</a> ・
+                <a href="psychological-safety.html">心理的安全性とは</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

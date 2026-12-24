@@ -1295,6 +1295,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 聖人化とは（工事中・noindex・自作ライブラリ）。状態やしくみを指す言葉が、人の良さを指す言葉に変わることを、出典のある例から見る（2026-12-24）
+        ROOT / "knowledge/research/saintification/READER-saintification.md",
+        ROOT / "scripts/reader-saintification-template.html",
+        ROOT / "reader/saintification.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/analogy/READER-analogy.md",
         ROOT / "scripts/reader-analogy-template.html",
         ROOT / "reader/analogy.html",
