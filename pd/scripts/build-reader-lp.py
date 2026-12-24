@@ -1779,6 +1779,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 思考は、心理の影響を受ける（工事中）。散らばっていた、心理が思考に入り込む所を一枚で見渡す自作ライブラリの概念ページ（2026-12-24）
+        ROOT / "knowledge/research/mind-in-thinking/READER-mind-in-thinking.md",
+        ROOT / "scripts/reader-mind-in-thinking-template.html",
+        ROOT / "reader/mind-in-thinking.html",
+        "flow",
+    ),
+    (
         # 心と身体の間の仮説（工事中）。as/knowledge/hypothesis-figures/ の八枚の図を並べる自作ライブラリの概念ページ（2026-12-22）
         ROOT / "knowledge/research/consciousness-hypothesis/READER-consciousness-hypothesis.md",
         ROOT / "scripts/reader-consciousness-hypothesis-template.html",
