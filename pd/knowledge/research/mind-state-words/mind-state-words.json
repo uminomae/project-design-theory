@@ -5675,7 +5675,8 @@
           "sp-rules",
           "sp-oth-1"
         ]
-      }
+      },
+      "example": "会議でパターンの名を出され、知らないことを突かれたと感じる"
     },
     {
       "id": "design-patterns-conformist",
@@ -5687,7 +5688,8 @@
           "conf-rules",
           "conf-instr"
         ]
-      }
+      },
+      "example": "「この場面では、どれを使えばいいですか」と先に聞く"
     },
     {
       "id": "design-patterns-expert",
@@ -5700,7 +5702,8 @@
           "ex-oth-3",
           "ex-auth"
         ]
-      }
+      },
+      "example": "人の書いたものを見て、「それは Strategy ではない」と定義との違いを直す"
     },
     {
       "id": "design-patterns-achiever",
@@ -5712,7 +5715,8 @@
           "tm-ach-2",
           "ach-result"
         ]
-      }
+      },
+      "example": "直しの多い所に一つ入れ、直す手間が減ったかを見る"
     },
     {
       "id": "design-patterns-pluralist",
@@ -5724,7 +5728,8 @@
           "pl-rules",
           "pl-problem"
         ]
-      }
+      },
+      "example": "「それは誰にとっての問題か」と、一覧を開く前に話し合う"
     },
     {
       "id": "design-patterns-strategist",
@@ -5736,7 +5741,8 @@
           "st-rules",
           "st-design"
         ]
-      }
+      },
+      "example": "変わりやすい所にだけ使い、小さなプログラムでは使わない"
     },
     {
       "id": "design-patterns-construct-aware",
@@ -5748,7 +5754,8 @@
           "tm-ca",
           "ca-uncert"
         ]
-      }
+      },
+      "example": "23 に分けた線の引き方を、そのまま話題にする"
     }
   ],
   "tables": {
@@ -8627,7 +8634,25 @@
           "label": "構成への気づき（Construct-aware／Ego-aware）"
         }
       ],
-      "kind": "test"
+      "kind": "test",
+      "compact": true,
+      "brief": {
+        "sp-rules": "規則は、目先の得か、罰を避けるために守る",
+        "sp-oth-1": "望みを知られたら、相手に力を握られると感じる",
+        "conf-rules": "規則を問わずに従い、正しいか間違いかに分ける",
+        "conf-instr": "はっきりした指示や助言や導きを好む",
+        "ex-rules": "自分のやり方を唯一の正しいやり方と見る",
+        "ex-oth-3": "人を自分の力と基準で測る",
+        "ex-auth": "専門の知識は、自分を際立たせる手段",
+        "tm-ach-2": "計画的に進め、見直し、新しい目標へ向き直れる",
+        "ach-result": "良い結果を見ることが、自分を確かめる道になる",
+        "pl-rules": "どの見方も等しいと見る",
+        "pl-problem": "解くより先に、何を問題とするかを見定める",
+        "st-rules": "評価し選ぶことを欠かせないと見る",
+        "st-design": "対立しながら頼り合う二つの価値に気を配る",
+        "tm-ca": "目的や時間や自我まで、人が作ったものだと気づく",
+        "ca-uncert": "確かだと思えたことをすべて問い直す"
+      }
     }
   ]
 }

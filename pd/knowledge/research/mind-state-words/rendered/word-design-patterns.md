@@ -1,18 +1,20 @@
-<div class="tablefit ks-stack">
+<div class="tablefit ks-stack cases even">
 
-| 段階 | 根拠にした原典の記述 | 「デザインパターン」の受け取られ方（推測） |
+| 段階 | 「デザインパターン」の受け取られ方と例（推測） | 根拠にした原典の記述 |
 |---|---|---|
-| 自己保護 | 自分と他人：他人を、自分と別の人として気づき始める最初の段階で、他人が何を求めているかが分かれば、思うように動かせる、と考える。自分の望みを知られたら、相手に力を握られると感じる。孤立を感じても、ほかの関わり方を知らない（p.25）。規則や正しさ：規則は知っているが、おもに目先の得のためか、罰を避けるために守る（p.25） | <ul class="cell-list"><li>名前を知っている人が、その場で優位に立つための言葉に聞こえるのかもしれない</li><li>使うのは、目の前の得になるときか、使わないと責められるときになりそう</li></ul> |
-| 順応 | 規則や正しさ：規則を自分の内に取り込み始め、問わずに従う。正しいか間違いかの二つに分ける（p.32）。自分で始める自由より、はっきりした指示や助言や導きを好む（p.34） | <ul class="cell-list"><li>「23 の正しい型があり、そのとおりに作る」という決まりとして受け取られ、どれを使うかの指示を待つのかもしれない</li><li>みんなが使っていることが、使う理由になりそう</li></ul> |
-| 専門家 | 自分と他人：相手の話を聞いてから自分の意見を足して、上に立とうとすることが多い。人を自分の力と基準で測る（p.38）。規則や正しさ：自分のやり方を唯一の正しいやり方と見て、手順を完璧にしようとする（pp.37–38）。専門の知識は、自分を際立たせる手段。その分野の学位や権威や参考書も、自分のやり方を守るための支えになる（p.37） | <ul class="cell-list"><li>身に付けて完璧に使いこなす技として受け取られるのかもしれない</li><li>どれだけ知っているか、定義どおりに書けているかで、人の設計を測ることも起こりそう</li></ul> |
-| 達成者 | 感情：良い結果を見て、それで報われることが、自分を確かめる大事な道になる。芽が出るか分からない種をまいた、という長い目の見方では、まだ足りない（p.45）。先の時間：行動を計画的に進め、見直し、新しい目標へ向き直れる（p.42） | <ul class="cell-list"><li>速く、直しやすく作るための道具として受け取られるのかもしれない</li><li>目標に合うものを選び、効き目を成果で確かめそう</li></ul> |
-| 多元 | 規則や正しさ：どの見方も等しく、確かに評価できる場所は無いと見る（p.53）。統制と不確かさ：解くべき問題を解くより先に、何を「その」問題とするかを見定めなければならない（二重ループの動き）。この段階の前向きで解き放たれた形では、遊び心のある探索と想像が解き放たれる（p.56） | <ul class="cell-list"><li>数ある見方の一つとして受け取られるのかもしれない</li><li>誰が何を「問題」と呼んだのかを先に問い、23 の一覧が正しいかどうかは決めにくくなりそう</li></ul> |
-| 戦略家 | 規則や正しさ：偏った判断と賢い見極めを分け、評価し選ぶことを欠かせないと見る。いくつもの見方を比べてまとめる（p.66）。統制と不確かさ：対立しながら頼り合う二つの価値に気を配ることが、複雑で長く続く解き方に要ることが多い。いちばん効き目があり健やかなデザインは、両方の極の知恵の面を育て、悪い面を小さくする（pp.66–67） | <ul class="cell-list"><li>良い所と困る所を比べ、場面に合うかを見極めるための言葉として受け取られるのかもしれない</li><li>使わないことも、選べるものの一つになりそう</li></ul> |
-| 構成への気づき（Construct-aware／Ego-aware） | 先の時間：目的や直線の時間や自我まで、人が作った構成物だと気づく（p.73）。統制と不確かさ：確かだと思えたことをすべて問い直す、行き渡った分からなさ（p.76） | <ul class="cell-list"><li>名前を付けて区切ったこと自体が、人の作った枠として見えるのかもしれない</li><li>役に立つと知りながら、その区切りも問い直しそう</li></ul> |
+| <a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote>自己保護</a> | 名前を知っている人が、その場で優位に立つための言葉に聞こえるのかもしれない。使うのは、目の前の得になるときか、使わないと責められるときになりそう。<br>例：会議でパターンの名を出され、知らないことを突かれたと感じる | <a href="stage-descriptions.html#sf-self-protective-rules" data-peek-remote data-peek-mark="sf-sp-rules">規則は、目先の得か、罰を避けるために守る</a>（p.25）<br><a href="stage-descriptions.html#sf-self-protective-other" data-peek-remote data-peek-mark="sf-sp-oth-1">望みを知られたら、相手に力を握られると感じる</a>（p.25） |
+| <a href="stage-descriptions.html#stage-features-conformist" data-peek-remote>順応</a> | 「23 の正しい型があり、そのとおりに作る」という決まりとして受け取られ、どれを使うかの指示を待つのかもしれない。みんなが使っていることが、使う理由になりそう。<br>例：「この場面では、どれを使えばいいですか」と先に聞く | <a href="stage-descriptions.html#sf-conformist-rules" data-peek-remote data-peek-mark="sf-conf-rules">規則を問わずに従い、正しいか間違いかに分ける</a>（p.32）<br><a href="stage-descriptions.html#sf-conformist-rules" data-peek-remote data-peek-mark="sf-conf-instr">はっきりした指示や助言や導きを好む</a>（p.34） |
+| <a href="stage-descriptions.html#stage-features-expert" data-peek-remote>専門家</a> | 身に付けて完璧に使いこなす技として受け取られるのかもしれない。どれだけ知っているか、定義どおりに書けているかで、人の設計を測ることも起こりそう。<br>例：人の書いたものを見て、「それは Strategy ではない」と定義との違いを直す | <a href="stage-descriptions.html#sf-expert-rules" data-peek-remote data-peek-mark="sf-ex-rules">自分のやり方を唯一の正しいやり方と見る</a>（pp.37–38）<br><a href="stage-descriptions.html#sf-expert-other" data-peek-remote data-peek-mark="sf-ex-oth-3">人を自分の力と基準で測る</a>（p.38）<br><a href="stage-descriptions.html#sf-expert-rules" data-peek-remote data-peek-mark="sf-ex-auth">専門の知識は、自分を際立たせる手段</a>（p.37） |
+| <a href="stage-descriptions.html#stage-features-achiever" data-peek-remote>達成者</a> | 速く、直しやすく作るための道具として受け取られるのかもしれない。目標に合うものを選び、効き目を成果で確かめそう。<br>例：直しの多い所に一つ入れ、直す手間が減ったかを見る | <a href="stage-descriptions.html#sf-achiever-time" data-peek-remote data-peek-mark="sf-tm-ach-2">計画的に進め、見直し、新しい目標へ向き直れる</a>（p.42）<br><a href="stage-descriptions.html#sf-achiever-emotion" data-peek-remote data-peek-mark="sf-ach-result">良い結果を見ることが、自分を確かめる道になる</a>（p.45） |
+| <a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote>多元</a> | 数ある見方の一つとして受け取られるのかもしれない。誰が何を「問題」と呼んだのかを先に問い、23 の一覧が正しいかどうかは決めにくくなりそう。<br>例：「それは誰にとっての問題か」と、一覧を開く前に話し合う | <a href="stage-descriptions.html#sf-pluralist-rules" data-peek-remote data-peek-mark="sf-pl-rules">どの見方も等しいと見る</a>（p.53）<br><a href="stage-descriptions.html#sf-pluralist-control" data-peek-remote data-peek-mark="sf-pl-problem">解くより先に、何を問題とするかを見定める</a>（p.56） |
+| <a href="stage-descriptions.html#stage-features-strategist" data-peek-remote>戦略家</a> | 良い所と困る所を比べ、場面に合うかを見極めるための言葉として受け取られるのかもしれない。使わないことも、選べるものの一つになりそう。<br>例：変わりやすい所にだけ使い、小さなプログラムでは使わない | <a href="stage-descriptions.html#sf-strategist-rules" data-peek-remote data-peek-mark="sf-st-rules">評価し選ぶことを欠かせないと見る</a>（p.66）<br><a href="stage-descriptions.html#sf-strategist-control" data-peek-remote data-peek-mark="sf-st-design">対立しながら頼り合う二つの価値に気を配る</a>（pp.66–67） |
+| <a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote>構成への気づき（Construct-aware／Ego-aware）</a> | 名前を付けて区切ったこと自体が、人の作った枠として見えるのかもしれない。役に立つと知りながら、その区切りも問い直しそう。<br>例：23 に分けた線の引き方を、そのまま話題にする | <a href="stage-descriptions.html#sf-construct-aware-time" data-peek-remote data-peek-mark="sf-tm-ca">目的や時間や自我まで、人が作ったものだと気づく</a>（p.73）<br><a href="stage-descriptions.html#sf-construct-aware-control" data-peek-remote data-peek-mark="sf-ca-uncert">確かだと思えたことをすべて問い直す</a>（p.76） |
 
 </div>
 
 <details><summary>詳しく — 「デザインパターン」の受け取られ方の表について</summary>
+
+根拠の列は、記述を短くしたものです。押すと、訳した記述の全文が小窓で開きます。例は、場面を思い描くために Claude が作ったもので、これも推測です。
 
 根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、規則や正しさ・人の見方・感情・先の見通し・統制の記述を拾い、Claude が訳して並べたものです。原典は、デザインパターンという語の受け取られ方を書いていません。著者は、構成への気づきの段階の記述は、当たる人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと断っています（p.74）。推測の列は、同じ行の根拠を「デザインパターン」の語に当てた Claude の推測です。一つの段階の中にも、いくつもの受け取り方がありえます。
 

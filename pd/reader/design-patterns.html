@@ -103,7 +103,7 @@
                 注記：まだ途中のページです。人の校閲はまだです。
             </div>
             <header class="reader-hero">
-                <h1>デザインパターンとは <span class="reader-version" data-reader-version="1.002" title="版。直すたびに 0.001 上がります">ver. 1.002</span></h1>
+                <h1>デザインパターンとは <span class="reader-version" data-reader-version="1.003" title="版。直すたびに 0.001 上がります">ver. 1.003</span></h1>
                 <p class="reader-subtitle">設計の問題と、解き方の組に付けた名前</p>
             </header>
             <article class="reader-article prose-block">
@@ -267,19 +267,19 @@
 <p>このサイトでは、デザインパターンを、くり返し出会う設計の問題と、その解き方の組に、名前を付けて、人に渡せる形にしたものと一旦定義します。</p>
 <p>1993 年の論文で、ガンマたち四人は、<a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">パターンの大切な部分を三つ</a>挙げました（2〜3 頁）。物の組み合わせ方を抽象的に書いたもの、それが解く設計の問題、使ったときの結果です。名前は、設計の言葉の一部になるので、良い名前が欠かせないと書いています（4 頁）。</p>
 <p>このサイトにある例で見ると、次のようになります。</p>
-<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>部分</th><th>例：Proxy</th></tr></thead><tbody><tr><td data-label="部分">場面</td><td data-label="例：Proxy">ほかのページの一節を見せるリンクが、たくさんある</td></tr><tr><td data-label="部分">問題</td><td data-label="例：Proxy">全部を先に読み込むと、ページが重くなる</td></tr><tr><td data-label="部分">解き方</td><td data-label="例：Proxy">代わりのものを置き、押されたときに取りに行く</td></tr><tr><td data-label="部分">結果</td><td data-label="例：Proxy">最初は軽い。押したあとに、読み込みを待つ</td></tr></tbody></table></div></div></div>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>部分</th><th>例：<a href="site-design-patterns.html#proxy押したときに初めて取りに行く">Proxy</a></th></tr></thead><tbody><tr><td data-label="部分">場面</td><td data-label="例：Proxy"><a href="mind-state-words.html#言葉ごとの受け取られ方">心の状態で言葉はどう誤解されるのか</a>のように、ほかのページの一節を見せるリンクが、たくさんある</td></tr><tr><td data-label="部分">問題</td><td data-label="例：Proxy">全部を先に読み込むと、ページが重くなる</td></tr><tr><td data-label="部分">解き方</td><td data-label="例：Proxy">代わりのものを置き、押されたときに<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/src/reader-peek.js#L272-L281">取りに行く</a></td></tr><tr><td data-label="部分">結果</td><td data-label="例：Proxy">最初は軽い。押したあとに、読み込みを待つ</td></tr></tbody></table></div></div></div>
 
 </div></details><details class="sec" id="デザインパターンはどう言われてきたか" open><summary><h2 class="sec-h2">デザインパターンは、どう言われてきたか</h2></summary><div class="secbody">
 
 
-<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>誰が</th><th>どう言ったか</th><th>確かめ先</th></tr></thead><tbody><tr><td data-label="誰が">ベックとカニンガム</td><td data-label="どう言ったか">設計する人が、正しい問いを、ちょうどよい時に立てられるように導くもの。使う人が、自分で設計できるようにする</td><td data-label="確かめ先"><a href="https://c2.com/doc/oopsla87.html">1987 年の報告</a></td></tr><tr><td data-label="誰が">ガンマたち四人</td><td data-label="どう言ったか">設計の経験を書き表す仕組み。共通の言葉になり、より大きな設計を組み立てる部品にもなる</td><td data-label="確かめ先"><a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">1993 年の論文</a> 1〜2 頁</td></tr><tr><td data-label="誰が">ノーヴィグ</td><td data-label="どう言ったか">23 のうち 16 は、Lisp や Dylan ではもっと簡単になるか、見えなくなる。どの言語で書くかに左右される</td><td data-label="確かめ先"><a href="https://norvig.com/design-patterns/design-patterns.pdf">1996 年の講演</a> 9〜10 枚目</td></tr><tr><td data-label="誰が">アレグザンダー</td><td data-label="どう言ったか">考えを伝え合う道具としては役に立っている。まとまった全体を生む力は、ソフトウェアのパターンでは、まだあまり見ていない</td><td data-label="確かめ先"><a href="https://www.patternlanguage.com/archive/ieee.html">1996 年の講演</a></td></tr><tr><td data-label="誰が">ガンマ</td><td data-label="どう言ったか">はじめから設計に投げ込まない。困ってから、設計を直しながら入れる</td><td data-label="確かめ先"><a href="https://www.artima.com/articles/how-to-use-design-patterns">2005 年の記事</a></td></tr></tbody></table></div></div></div>
+<div><div class="tablefit ks-stack cases even"><div class="tablewrap"><table><thead><tr><th>誰が（確かめ先）</th><th>どう言ったか</th><th>挙げた例</th></tr></thead><tbody><tr><td data-label="誰が（確かめ先）">ベックとカニンガム（<a href="https://c2.com/doc/oopsla87.html">1987 年の報告</a>）</td><td data-label="どう言ったか">設計する人が、正しい問いを、ちょうどよい時に立てられるように導くもの。使う人が、自分で設計できるようにする</td><td data-label="挙げた例">「仕事ごとに一つの窓」「短いメニュー」など、画面を設計する五つ</td></tr><tr><td data-label="誰が（確かめ先）">ガンマたち四人（<a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">1993 年の論文</a> 1〜2 頁）</td><td data-label="どう言ったか">設計の経験を書き表す仕組み。共通の言葉になり、より大きな設計を組み立てる部品にもなる</td><td data-label="挙げた例">中身と見せ方を分ける MVC という作り。見せ方を、中身と別に選べる</td></tr><tr><td data-label="誰が（確かめ先）">ノーヴィグ（<a href="https://norvig.com/design-patterns/design-patterns.pdf">1996 年の講演</a> 9〜10 枚目）</td><td data-label="どう言ったか">23 のうち 16 は、Lisp や Dylan ではもっと簡単になるか、見えなくなる。どの言語で書くかに左右される</td><td data-label="挙げた例">関数を値として扱える言語での、<a href="site-design-patterns.html#ハーネスai-と作業するときの決まりと道具">Command</a>・<a href="site-design-patterns.html#strategy同じサイトを読む見方をいくつか用意する">Strategy</a>・<a href="site-design-patterns.html#ハーネスai-と作業するときの決まりと道具">Template Method</a>・<a href="site-design-patterns.html#ページの印visitor-で読み方を足していく">Visitor</a></td></tr><tr><td data-label="誰が（確かめ先）">アレグザンダー（<a href="https://www.patternlanguage.com/archive/ieee.html">1996 年の講演</a>）</td><td data-label="どう言ったか">考えを伝え合う道具としては役に立っている。まとまった全体を生む力は、ソフトウェアのパターンでは、まだあまり見ていない</td><td data-label="挙げた例">自分たちのパターンで建てた建物。日当たりや入口は良くなったが、目指した所には届かなかった</td></tr><tr><td data-label="誰が（確かめ先）">ガンマ（<a href="https://www.artima.com/articles/how-to-use-design-patterns">2005 年の記事</a>）</td><td data-label="どう言ったか">はじめから設計に投げ込まない。困ってから、設計を直しながら入れる</td><td data-label="挙げた例">一つのプログラムに 23 を全部使おうとして、20 しか使えなかったという人の話</td></tr></tbody></table></div></div></div>
 
 <p>同じ言葉でも、見ている所が違います。人に渡すこと、経験を書き残すこと、言語の足りない所、全体のまとまり、使う時機のどれも、デザインパターンの一面です。</p>
 </div></details><details class="sec" id="デザインパターンという語はどこから来たか" open><summary><h2 class="sec-h2">デザインパターンという語は、どこから来たか</h2></summary><div class="secbody">
 
 
 <p>建築で生まれた「パターン・ランゲージ」が、ソフトウェアに移りました。</p>
-<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>年</th><th>できごと</th><th>確かめ先</th></tr></thead><tbody><tr><td data-label="年">1977</td><td data-label="できごと">建築家のアレグザンダーたちが『A Pattern Language』を出す。町・建物・施工の 253 のパターンを並べ、住む人が自分で設計できるようにする</td><td data-label="確かめ先"><a href="https://www.patternlanguage.com/labyrinth/apl-tour1.html">著者側のサイトの紹介</a></td></tr><tr><td data-label="年">1987</td><td data-label="できごと">ベックとカニンガムが、画面を設計する五つのパターンを、業務の専門家に渡す。一日の練習で、筋の通った画面の仕様を書けた</td><td data-label="確かめ先"><a href="https://c2.com/doc/oopsla87.html">1987 年の報告</a></td></tr><tr><td data-label="年">1990</td><td data-label="できごと">オタワの学会で、アンダーソンが「設計の手引き書へ向けて」という集まりを開く。ガンマとヘルムが初めて会う</td><td data-label="確かめ先"><a href="https://c2.com/ppr/wiki/WikiPagesAboutWhatArePatterns/HistoryOfPatterns.html">当事者たちの記録</a></td></tr><tr><td data-label="年">1991</td><td data-label="できごと">ガンマとヘルムが、夏にパターンの一覧を書き始める。同じ年の学会の集まりに、のちの四人がそろう</td><td data-label="確かめ先"><a href="https://c2.com/ppr/wiki/WikiPagesAboutWhatArePatterns/HistoryOfPatterns.html">当事者たちの記録</a></td></tr><tr><td data-label="年">1992</td><td data-label="できごと">ガンマの博士論文が本になる。ET++ というアプリケーションの枠組みから取り出した設計のパターンが、四人の仕事の出発点になる</td><td data-label="確かめ先"><a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">1993 年の論文</a> 2 頁と参考文献 11</td></tr><tr><td data-label="年">1993</td><td data-label="できごと">四人が最初の論文を出す。このときに、もう 23 のパターンが並んでいる</td><td data-label="確かめ先"><a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">1993 年の論文</a> 3 頁の表 1 と 13 頁の一覧</td></tr><tr><td data-label="年">1994</td><td data-label="できごと">8 月に、パターンを持ち寄る最初の会議 PLoP。10 月の学会に、四人の本『Design Patterns』が間に合う</td><td data-label="確かめ先"><a href="https://c2.com/ppr/wiki/WikiPagesAboutWhatArePatterns/HistoryOfPatterns.html">当事者たちの記録</a></td></tr><tr><td data-label="年">2009</td><td data-label="できごと">著者のうち三人が本を振り返る。Interpreter と Flyweight を別の組に移し、Null Object などを足す案を話す。ガンマは、Singleton を外したいと話す</td><td data-label="確かめ先"><a href="https://www.informit.com/articles/article.aspx?p=1404056">三人への聞き取り</a></td></tr></tbody></table></div></div></div>
+<div><div class="tablefit ks-stack years"><div class="tablewrap"><table><thead><tr><th>年（確かめ先）</th><th>できごと</th></tr></thead><tbody><tr><td data-label="年（確かめ先）">1977（<a href="https://www.patternlanguage.com/labyrinth/apl-tour1.html">著者側のサイトの紹介</a>）</td><td data-label="できごと">建築家のアレグザンダーたちが『A Pattern Language』を出す。町・建物・施工の 253 のパターンを並べ、住む人が自分で設計できるようにする</td></tr><tr><td data-label="年（確かめ先）">1987（<a href="https://c2.com/doc/oopsla87.html">報告</a>）</td><td data-label="できごと">ベックとカニンガムが、画面を設計する五つのパターンを、業務の専門家に渡す。一日の練習で、筋の通った画面の仕様を書けた</td></tr><tr><td data-label="年（確かめ先）">1990（<a href="https://c2.com/ppr/wiki/WikiPagesAboutWhatArePatterns/HistoryOfPatterns.html">当事者たちの記録</a>）</td><td data-label="できごと">オタワの学会で、アンダーソンが「設計の手引き書へ向けて」という集まりを開く。ガンマとヘルムが初めて会う</td></tr><tr><td data-label="年（確かめ先）">1991（<a href="https://c2.com/ppr/wiki/WikiPagesAboutWhatArePatterns/HistoryOfPatterns.html">当事者たちの記録</a>）</td><td data-label="できごと">ガンマとヘルムが、夏にパターンの一覧を書き始める。同じ年の学会の集まりに、のちの四人がそろう</td></tr><tr><td data-label="年（確かめ先）">1992（<a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">1993 年の論文</a> 2 頁と参考文献 11）</td><td data-label="できごと">ガンマの博士論文が本になる。ET++ というアプリケーションの枠組みから取り出した設計のパターンが、四人の仕事の出発点になる</td></tr><tr><td data-label="年（確かめ先）">1993（<a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">論文</a> 3 頁の表 1 と 13 頁の一覧）</td><td data-label="できごと">四人が最初の論文を出す。このときに、もう 23 のパターンが並んでいる</td></tr><tr><td data-label="年（確かめ先）">1994（<a href="https://c2.com/ppr/wiki/WikiPagesAboutWhatArePatterns/HistoryOfPatterns.html">当事者たちの記録</a>）</td><td data-label="できごと">8 月に、パターンを持ち寄る最初の会議 PLoP。10 月の学会に、四人の本『Design Patterns』が間に合う</td></tr><tr><td data-label="年（確かめ先）">2009（<a href="https://www.informit.com/articles/article.aspx?p=1404056">三人への聞き取り</a>）</td><td data-label="できごと">著者のうち三人が本を振り返る。<a href="site-design-patterns.html#interpreter一行の印を読み解いて図にする">Interpreter</a> と <a href="site-design-patterns.html#一部だけ重なる-5">Flyweight</a> を別の組に移し、Null Object などを足す案を話す。ガンマは、<a href="site-design-patterns.html#singleton窓を一つだけ作りみんなで使う">Singleton</a> を外したいと話す</td></tr></tbody></table></div></div></div>
 
 <p>1993 年の論文には、いまと違う名前が四つあります。Glue・Wrapper・Solitaire・Walker です。説明を比べると、それぞれ Facade・Decorator・Singleton・Visitor に当たるようです。名前も、使いながら選び直されてきたのかもしれません。</p>
 <p>四人は Gang of Four と呼ばれ、GoF はその略です。</p>
@@ -294,11 +294,11 @@
 
 
 <h3 id="23-のパターンの三つの組">23 のパターンの、三つの組</h3>
-<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>組</th><th>パターン</th></tr></thead><tbody><tr><td data-label="組"><b>作る</b>（Creational）<br>物をどう作るか</td><td data-label="パターン">Abstract Factory・Builder・Factory Method・Prototype・Singleton</td></tr><tr><td data-label="組"><b>組み立てる</b>（Structural）<br>物をどう組み合わせるか</td><td data-label="パターン">Adapter・Bridge・Composite・Decorator・Facade・Flyweight・Proxy</td></tr><tr><td data-label="組"><b>振る舞う</b>（Behavioral）<br>物がどう働きかけ合い、受け持ちを分けるか</td><td data-label="パターン">Chain of Responsibility・Command・Interpreter・Iterator・Mediator・Memento・Observer・State・Strategy・Template Method・Visitor</td></tr></tbody></table></div></div></div>
+<div><div class="tablefit ks-stack cases even"><div class="tablewrap"><table><thead><tr><th>組（何を助けるか）</th><th>パターン</th><th>このサイトの例</th></tr></thead><tbody><tr><td data-label="組（何を助けるか）"><b>作る</b>（Creational）<br>物をどう作るか</td><td data-label="パターン"><a href="site-design-patterns.html#一部だけ重なる-5">Abstract Factory</a>・<a href="site-design-patterns.html#builder同じ手順で違うページを組み立てる">Builder</a>・<a href="site-design-patterns.html#一部だけ重なる-5">Factory Method</a>・<a href="site-design-patterns.html#prototype元の一節を写して手を加える">Prototype</a>・<a href="site-design-patterns.html#singleton窓を一つだけ作りみんなで使う">Singleton</a></td><td data-label="このサイトの例">Builder：同じ手順で、<a href="debt.html">負債とは</a>と<a href="euler-formula.html">オイラーの式とは</a>を組み立てる</td></tr><tr><td data-label="組（何を助けるか）"><b>組み立てる</b>（Structural）<br>物をどう組み合わせるか</td><td data-label="パターン"><a href="site-design-patterns.html#adapter一般の概念や外の論をこのサイトで扱えるようにつなぐ">Adapter</a>・<a href="site-design-patterns.html#bridge-と一般の語のページ">Bridge</a>・<a href="site-design-patterns.html#composite目次も一枚のページ">Composite</a>・<a href="site-design-patterns.html#decorator出来たページに一つずつ重ねる">Decorator</a>・<a href="site-design-patterns.html#facadeたくさんのページに一つの入口を付ける">Facade</a>・<a href="site-design-patterns.html#一部だけ重なる-5">Flyweight</a>・<a href="site-design-patterns.html#proxy押したときに初めて取りに行く">Proxy</a></td><td data-label="このサイトの例">Adapter：<a href="mintzberg-schools.html">ミンツバーグの学派</a>のページで、外の論をこのサイトの見方につなぐ</td></tr><tr><td data-label="組（何を助けるか）"><b>振る舞う</b>（Behavioral）<br>物がどう働きかけ合い、受け持ちを分けるか</td><td data-label="パターン"><a href="site-design-patterns.html#ハーネスai-と作業するときの決まりと道具">Chain of Responsibility</a>・<a href="site-design-patterns.html#ハーネスai-と作業するときの決まりと道具">Command</a>・<a href="site-design-patterns.html#interpreter一行の印を読み解いて図にする">Interpreter</a>・<a href="site-design-patterns.html#iterator棚に戻らずに次へ進む">Iterator</a>・<a href="site-design-patterns.html#mediator窓の開け閉めを一つの係に集める">Mediator</a>・<a href="site-design-patterns.html#memento前に開いていた窓へ戻る">Memento</a>・<a href="site-design-patterns.html#observer言語が変わったことをみんなに知らせる">Observer</a>・<a href="site-design-patterns.html#一部だけ重なる-5">State</a>・<a href="site-design-patterns.html#strategy同じサイトを読む見方をいくつか用意する">Strategy</a>・<a href="site-design-patterns.html#ハーネスai-と作業するときの決まりと道具">Template Method</a>・<a href="site-design-patterns.html#ページの印visitor-で読み方を足していく">Visitor</a></td><td data-label="このサイトの例">Iterator：<a href="abilities.html#能力を見る">能力とは</a>の下などにある、「前へ・次へ」</td></tr></tbody></table></div></div></div>
 
 <p>一つずつのねらいは、「<a href="site-design-patterns.html">このサイトで、デザインパターンはどこでどのように使われているか</a>」の一覧にあります。</p>
 <h3 id="取り違えやすいもの">取り違えやすいもの</h3>
-<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>似たもの</th><th>デザインパターンとの違い</th></tr></thead><tbody><tr><td data-label="似たもの">フレームワーク</td><td data-label="デザインパターンとの違い">プログラムとして書いてあり、そのまま動く土台になる。パターンは考え方で、使うたびに自分で書く</td></tr><tr><td data-label="似たもの">イディオム</td><td data-label="デザインパターンとの違い">ある一つの言語での、具体的な書き方。パターンは、ふつう言語に左右されない</td></tr><tr><td data-label="似たもの">パターン・ランゲージ</td><td data-label="デザインパターンとの違い">たくさんのパターンがつながり、設計の始めから終わりまでを導く。四人は、自分たちのパターンはまだそこまでのまとまりではない、と書いている</td></tr></tbody></table></div></div></div>
+<div><div class="tablefit ks-stack years"><div class="tablewrap"><table><thead><tr><th>似たもの（例）</th><th>デザインパターンとの違い</th></tr></thead><tbody><tr><td data-label="似たもの（例）">フレームワーク（ガンマがパターンを取り出した ET++）</td><td data-label="デザインパターンとの違い">プログラムとして書いてあり、そのまま動く土台になる。パターンは考え方で、使うたびに自分で書く</td></tr><tr><td data-label="似たもの（例）">イディオム（コプリエンが本に集めた、C++ の書き方）</td><td data-label="デザインパターンとの違い">ある一つの言語での、具体的な書き方。パターンは、ふつう言語に左右されない</td></tr><tr><td data-label="似たもの（例）">パターン・ランゲージ（アレグザンダーたちの<a href="https://www.patternlanguage.com/labyrinth/apl-tour1.html">町と建物の 253 のパターン</a>）</td><td data-label="デザインパターンとの違い">たくさんのパターンがつながり、設計の始めから終わりまでを導く。四人は、自分たちのパターンはまだそこまでのまとまりではない、と書いている</td></tr></tbody></table></div></div></div>
 
 <p>三つとも、<a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">1993 年の論文</a>の 5 章「Related Work」（9〜10 頁）によります。</p>
 <h3 id="言っていないこと">言っていないこと</h3>
@@ -340,51 +340,51 @@
 <p>ここからは、このページの推測です。根拠にした、発達の研究者クック＝グロイターの記述と、行ごとに並べます。段階ごとの特徴の全体は「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」にあります。</p>
 <div id="dp-stages-table" data-peek-title="「デザインパターン」の受け取られ方">
 
-<div class="tablefit ks-stack">
+<div class="tablefit ks-stack cases even">
 
 <div class="tablewrap"><table>
 <thead>
 <tr>
 <th>段階</th>
+<th>「デザインパターン」の受け取られ方と例（推測）</th>
 <th>根拠にした原典の記述</th>
-<th>「デザインパターン」の受け取られ方（推測）</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="段階">自己保護</td>
-<td data-label="根拠にした原典の記述">自分と他人：他人を、自分と別の人として気づき始める最初の段階で、他人が何を求めているかが分かれば、思うように動かせる、と考える。自分の望みを知られたら、相手に力を握られると感じる。孤立を感じても、ほかの関わり方を知らない（p.25）。規則や正しさ：規則は知っているが、おもに目先の得のためか、罰を避けるために守る（p.25）</td>
-<td data-label="「デザインパターン」の受け取られ方（推測）"><ul class="cell-list"><li>名前を知っている人が、その場で優位に立つための言葉に聞こえるのかもしれない</li><li>使うのは、目の前の得になるときか、使わないと責められるときになりそう</li></ul></td>
+<td data-label="段階"><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote>自己保護</a></td>
+<td data-label="「デザインパターン」の受け取られ方と例（推測）">名前を知っている人が、その場で優位に立つための言葉に聞こえるのかもしれない。使うのは、目の前の得になるときか、使わないと責められるときになりそう。<br>例：会議でパターンの名を出され、知らないことを突かれたと感じる</td>
+<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#sf-self-protective-rules" data-peek-remote data-peek-mark="sf-sp-rules">規則は、目先の得か、罰を避けるために守る</a>（p.25）<br><a href="stage-descriptions.html#sf-self-protective-other" data-peek-remote data-peek-mark="sf-sp-oth-1">望みを知られたら、相手に力を握られると感じる</a>（p.25）</td>
 </tr>
 <tr>
-<td data-label="段階">順応</td>
-<td data-label="根拠にした原典の記述">規則や正しさ：規則を自分の内に取り込み始め、問わずに従う。正しいか間違いかの二つに分ける（p.32）。自分で始める自由より、はっきりした指示や助言や導きを好む（p.34）</td>
-<td data-label="「デザインパターン」の受け取られ方（推測）"><ul class="cell-list"><li>「23 の正しい型があり、そのとおりに作る」という決まりとして受け取られ、どれを使うかの指示を待つのかもしれない</li><li>みんなが使っていることが、使う理由になりそう</li></ul></td>
+<td data-label="段階"><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote>順応</a></td>
+<td data-label="「デザインパターン」の受け取られ方と例（推測）">「23 の正しい型があり、そのとおりに作る」という決まりとして受け取られ、どれを使うかの指示を待つのかもしれない。みんなが使っていることが、使う理由になりそう。<br>例：「この場面では、どれを使えばいいですか」と先に聞く</td>
+<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#sf-conformist-rules" data-peek-remote data-peek-mark="sf-conf-rules">規則を問わずに従い、正しいか間違いかに分ける</a>（p.32）<br><a href="stage-descriptions.html#sf-conformist-rules" data-peek-remote data-peek-mark="sf-conf-instr">はっきりした指示や助言や導きを好む</a>（p.34）</td>
 </tr>
 <tr>
-<td data-label="段階">専門家</td>
-<td data-label="根拠にした原典の記述">自分と他人：相手の話を聞いてから自分の意見を足して、上に立とうとすることが多い。人を自分の力と基準で測る（p.38）。規則や正しさ：自分のやり方を唯一の正しいやり方と見て、手順を完璧にしようとする（pp.37–38）。専門の知識は、自分を際立たせる手段。その分野の学位や権威や参考書も、自分のやり方を守るための支えになる（p.37）</td>
-<td data-label="「デザインパターン」の受け取られ方（推測）"><ul class="cell-list"><li>身に付けて完璧に使いこなす技として受け取られるのかもしれない</li><li>どれだけ知っているか、定義どおりに書けているかで、人の設計を測ることも起こりそう</li></ul></td>
+<td data-label="段階"><a href="stage-descriptions.html#stage-features-expert" data-peek-remote>専門家</a></td>
+<td data-label="「デザインパターン」の受け取られ方と例（推測）">身に付けて完璧に使いこなす技として受け取られるのかもしれない。どれだけ知っているか、定義どおりに書けているかで、人の設計を測ることも起こりそう。<br>例：人の書いたものを見て、「それは Strategy ではない」と定義との違いを直す</td>
+<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#sf-expert-rules" data-peek-remote data-peek-mark="sf-ex-rules">自分のやり方を唯一の正しいやり方と見る</a>（pp.37–38）<br><a href="stage-descriptions.html#sf-expert-other" data-peek-remote data-peek-mark="sf-ex-oth-3">人を自分の力と基準で測る</a>（p.38）<br><a href="stage-descriptions.html#sf-expert-rules" data-peek-remote data-peek-mark="sf-ex-auth">専門の知識は、自分を際立たせる手段</a>（p.37）</td>
 </tr>
 <tr>
-<td data-label="段階">達成者</td>
-<td data-label="根拠にした原典の記述">感情：良い結果を見て、それで報われることが、自分を確かめる大事な道になる。芽が出るか分からない種をまいた、という長い目の見方では、まだ足りない（p.45）。先の時間：行動を計画的に進め、見直し、新しい目標へ向き直れる（p.42）</td>
-<td data-label="「デザインパターン」の受け取られ方（推測）"><ul class="cell-list"><li>速く、直しやすく作るための道具として受け取られるのかもしれない</li><li>目標に合うものを選び、効き目を成果で確かめそう</li></ul></td>
+<td data-label="段階"><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote>達成者</a></td>
+<td data-label="「デザインパターン」の受け取られ方と例（推測）">速く、直しやすく作るための道具として受け取られるのかもしれない。目標に合うものを選び、効き目を成果で確かめそう。<br>例：直しの多い所に一つ入れ、直す手間が減ったかを見る</td>
+<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#sf-achiever-time" data-peek-remote data-peek-mark="sf-tm-ach-2">計画的に進め、見直し、新しい目標へ向き直れる</a>（p.42）<br><a href="stage-descriptions.html#sf-achiever-emotion" data-peek-remote data-peek-mark="sf-ach-result">良い結果を見ることが、自分を確かめる道になる</a>（p.45）</td>
 </tr>
 <tr>
-<td data-label="段階">多元</td>
-<td data-label="根拠にした原典の記述">規則や正しさ：どの見方も等しく、確かに評価できる場所は無いと見る（p.53）。統制と不確かさ：解くべき問題を解くより先に、何を「その」問題とするかを見定めなければならない（二重ループの動き）。この段階の前向きで解き放たれた形では、遊び心のある探索と想像が解き放たれる（p.56）</td>
-<td data-label="「デザインパターン」の受け取られ方（推測）"><ul class="cell-list"><li>数ある見方の一つとして受け取られるのかもしれない</li><li>誰が何を「問題」と呼んだのかを先に問い、23 の一覧が正しいかどうかは決めにくくなりそう</li></ul></td>
+<td data-label="段階"><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote>多元</a></td>
+<td data-label="「デザインパターン」の受け取られ方と例（推測）">数ある見方の一つとして受け取られるのかもしれない。誰が何を「問題」と呼んだのかを先に問い、23 の一覧が正しいかどうかは決めにくくなりそう。<br>例：「それは誰にとっての問題か」と、一覧を開く前に話し合う</td>
+<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#sf-pluralist-rules" data-peek-remote data-peek-mark="sf-pl-rules">どの見方も等しいと見る</a>（p.53）<br><a href="stage-descriptions.html#sf-pluralist-control" data-peek-remote data-peek-mark="sf-pl-problem">解くより先に、何を問題とするかを見定める</a>（p.56）</td>
 </tr>
 <tr>
-<td data-label="段階">戦略家</td>
-<td data-label="根拠にした原典の記述">規則や正しさ：偏った判断と賢い見極めを分け、評価し選ぶことを欠かせないと見る。いくつもの見方を比べてまとめる（p.66）。統制と不確かさ：対立しながら頼り合う二つの価値に気を配ることが、複雑で長く続く解き方に要ることが多い。いちばん効き目があり健やかなデザインは、両方の極の知恵の面を育て、悪い面を小さくする（pp.66–67）</td>
-<td data-label="「デザインパターン」の受け取られ方（推測）"><ul class="cell-list"><li>良い所と困る所を比べ、場面に合うかを見極めるための言葉として受け取られるのかもしれない</li><li>使わないことも、選べるものの一つになりそう</li></ul></td>
+<td data-label="段階"><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote>戦略家</a></td>
+<td data-label="「デザインパターン」の受け取られ方と例（推測）">良い所と困る所を比べ、場面に合うかを見極めるための言葉として受け取られるのかもしれない。使わないことも、選べるものの一つになりそう。<br>例：変わりやすい所にだけ使い、小さなプログラムでは使わない</td>
+<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#sf-strategist-rules" data-peek-remote data-peek-mark="sf-st-rules">評価し選ぶことを欠かせないと見る</a>（p.66）<br><a href="stage-descriptions.html#sf-strategist-control" data-peek-remote data-peek-mark="sf-st-design">対立しながら頼り合う二つの価値に気を配る</a>（pp.66–67）</td>
 </tr>
 <tr>
-<td data-label="段階">構成への気づき（Construct-aware／Ego-aware）</td>
-<td data-label="根拠にした原典の記述">先の時間：目的や直線の時間や自我まで、人が作った構成物だと気づく（p.73）。統制と不確かさ：確かだと思えたことをすべて問い直す、行き渡った分からなさ（p.76）</td>
-<td data-label="「デザインパターン」の受け取られ方（推測）"><ul class="cell-list"><li>名前を付けて区切ったこと自体が、人の作った枠として見えるのかもしれない</li><li>役に立つと知りながら、その区切りも問い直しそう</li></ul></td>
+<td data-label="段階"><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote>構成への気づき（Construct-aware／Ego-aware）</a></td>
+<td data-label="「デザインパターン」の受け取られ方と例（推測）">名前を付けて区切ったこと自体が、人の作った枠として見えるのかもしれない。役に立つと知りながら、その区切りも問い直しそう。<br>例：23 に分けた線の引き方を、そのまま話題にする</td>
+<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#sf-construct-aware-time" data-peek-remote data-peek-mark="sf-tm-ca">目的や時間や自我まで、人が作ったものだと気づく</a>（p.73）<br><a href="stage-descriptions.html#sf-construct-aware-control" data-peek-remote data-peek-mark="sf-ca-uncert">確かだと思えたことをすべて問い直す</a>（p.76）</td>
 </tr>
 </tbody>
 </table></div>
@@ -392,6 +392,7 @@
 
 <details class="acc"><summary>詳しく — 「デザインパターン」の受け取られ方の表について</summary>
 
+<p>根拠の列は、記述を短くしたものです。押すと、訳した記述の全文が小窓で開きます。例は、場面を思い描くために Claude が作ったもので、これも推測です。</p>
 <p>根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、規則や正しさ・人の見方・感情・先の見通し・統制の記述を拾い、Claude が訳して並べたものです。原典は、デザインパターンという語の受け取られ方を書いていません。著者は、構成への気づきの段階の記述は、当たる人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと断っています（p.74）。推測の列は、同じ行の根拠を「デザインパターン」の語に当てた Claude の推測です。一つの段階の中にも、いくつもの受け取り方がありえます。</p>
 <p>段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。</p>
 <p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>

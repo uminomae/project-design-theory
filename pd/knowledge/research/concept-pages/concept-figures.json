@@ -2072,15 +2072,15 @@
       ],
       "status": "live",
       "image": "../assets/img/uml-site-design-patterns.svg",
-      "alt": "«interface» デザインパターンを、このサイトに当てるの図。操作は、このサイトで・違う所の二つ。使っている 17 のパターンが、点線と白い三角で、この約束を満たす。",
-      "caption": "デザインパターンをこのサイトに当てる約束と、それを満たす 17 のパターン（表から描いた図）",
+      "alt": "«interface» デザインパターンを、このサイトに当てるの図。操作は、このサイトで・違う所の二つ。使っている 18 のパターンが、点線と白い三角で、この約束を満たす。",
+      "caption": "デザインパターンをこのサイトに当てる約束と、それを満たす 18 のパターン（表から描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
       "updated": "2026-12-24",
       "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
       "inline": true,
       "from_uml": true,
-      "zoom_title": "使っている 17 のパターンの図"
+      "zoom_title": "使っている 18 のパターンの図"
     },
     {
       "id": "site-uml-uml",

@@ -48,16 +48,19 @@
 <text x="380.0" y="753" font-size="18" text-anchor="middle" fill="#0f172a">Builder</text>
 <path d="M660.0,746.0 L600.0,746.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
 <rect x="660.0" y="718" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="820.0" y="753" font-size="18" text-anchor="middle" fill="#0f172a">Interpreter</text>
+<text x="820.0" y="753" font-size="18" text-anchor="middle" fill="#0f172a">Singleton</text>
 <path d="M540.0,826.0 L600.0,826.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
 <rect x="220.0" y="798" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="380.0" y="833" font-size="18" text-anchor="middle" fill="#0f172a">Prototype</text>
+<text x="380.0" y="833" font-size="18" text-anchor="middle" fill="#0f172a">Interpreter</text>
 <path d="M660.0,826.0 L600.0,826.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
 <rect x="660.0" y="798" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="820.0" y="833" font-size="18" text-anchor="middle" fill="#0f172a">Memento</text>
+<text x="820.0" y="833" font-size="18" text-anchor="middle" fill="#0f172a">Prototype</text>
 <path d="M540.0,906.0 L600.0,906.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
 <rect x="220.0" y="878" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="380.0" y="913" font-size="18" text-anchor="middle" fill="#0f172a">Iterator</text>
+<text x="380.0" y="913" font-size="18" text-anchor="middle" fill="#0f172a">Memento</text>
+<path d="M660.0,906.0 L600.0,906.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="878" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="820.0" y="913" font-size="18" text-anchor="middle" fill="#0f172a">Iterator</text>
 <path d="M590.0,184 L600.0,168 L610.0,184 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
 <text x="600.0" y="978" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、表の一行ずつ</text>
 </svg>

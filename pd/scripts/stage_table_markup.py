@@ -230,6 +230,31 @@ def word_block(wid, data, short=False):
     return lead, "\n".join(lines), "\n".join(extra)
 
 
+def compact_table(w, data):
+    """事例の入った短い表（words[].compact。デザインパターンとは・2026-12-24）：段階 | 受け取られ方と例（推測） | 根拠。
+    根拠は words[].brief の短い文で出し、押すと、訳した記述の全文を小窓で開く。段階の名は、段階の特徴のその段階へ張る。
+    まとめのページ（一覧）は、ほかの言葉と同じ三列のまま"""
+    stages = {s["id"]: s for s in data["stages"]}
+    readings = {r["id"]: r for r in data["readings"]}
+    items = {it["id"]: it for it in data["items"]}
+    lines = [_row([TXT["ja"]["stage"], w["heads"]["reading"].replace("（推測）", "と例（推測）"), w["heads"]["basis"]]),
+             "|---|---|---|"]
+    for row in w["rows"]:
+        r, sid = readings[row["reading"]], row["stage"]
+        if r["word"] != w["id"] or r["stage"] != sid:
+            raise ValueError(f"reading {r['id']} は {w['id']} の {sid} の行のものではない")
+        basis = []
+        for i in r["basis"]["items"]:
+            page = items[i]["page"]
+            pp = "pp." if re.search(r"[–・,]", page) else "p."
+            basis.append(f'<a href="stage-descriptions.html#sf-{sid}-{_aspect(i, items)}" data-peek-remote '
+                         f'data-peek-mark="sf-{i}">{w["brief"][i]}</a>（{pp}{page}）')
+        label = _stage_label(row, stages[sid], "ja")
+        lines.append(_row([f'<a href="stage-descriptions.html#stage-features-{sid}" data-peek-remote>{label}</a>',
+                           f'{r["text"]}。<br>例：{html.escape(r["example"], quote=False)}', "<br>".join(basis)]))
+    return "\n".join(lines)
+
+
 def _notes(w):
     out = list(w.get("notes", []))
     f = TXT[w["lang"]]["features"]
@@ -242,10 +267,15 @@ def word_md(wid, data):
     """各ページ：表を開いて置き、特記事項はすぐ下の畳みに置く"""
     w = {x["id"]: x for x in data["words"]}[wid]
     lead, table, extra = word_block(wid, data)
-    out = ([lead, ""] if lead else []) + ['<div class="tablefit ks-stack">', "", table, "", "</div>", ""]
+    cls = "tablefit ks-stack"
+    if w.get("compact"):
+        table, cls = compact_table(w, data), cls + " cases even"
+    out = ([lead, ""] if lead else []) + [f'<div class="{cls}">', "", table, "", "</div>", ""]
     if extra:
         out += [extra, ""]
     notes = _notes(w)
+    if w.get("compact"):
+        notes.insert(0, "根拠の列は、記述を短くしたものです。押すと、訳した記述の全文が小窓で開きます。例は、場面を思い描くために Claude が作ったもので、これも推測です。")
     if notes:
         out += [f"<details><summary>{TXT[w['lang']]['notes'].format(title=w['title'])}</summary>", ""]
         for n in notes:
