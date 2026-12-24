@@ -354,6 +354,13 @@
     margin: 0;
 }
 
+/* 図の添え題（作り方の図・2026-12-25）：題のすぐ下に小さく置く。grid の gap の分だけ上へ詰める */
+.pd-flow > .pd-flow__sub {
+    margin: -0.9rem 0 0;
+    font-size: 0.9rem;
+    color: var(--mid);
+}
+
 /* デザインフローの図（2026-12-09）：中身は pd/src/ui/design-flow.js が pd/src/content/design-flow.json から描く SVG。
    ここには容器の幅と色だけを書く。狭い幅では図の中で横に送る（字が潰れないように） */
 .pd-flow > * {

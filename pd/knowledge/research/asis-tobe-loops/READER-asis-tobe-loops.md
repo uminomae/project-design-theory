@@ -66,9 +66,9 @@
 
 <!--OPEN-->
 
-3 は、「そのデザインフローは、どうやって作ったのか」という問いから立ちます。ここでは、今のところ書けている答えをまとめます。まだ途中です。
+3 は、「そのデザインフローは、どうやって作ったのか」という問いから立ちます。今のところの答えは、概念定義と関係記述の二つです。まだ途中です。
 
-<figure class="glow-card reader-figure" id="atl-make"><p class="fig-title"><b>デザインフローを、どう作るのか</b> <a class="info-i" href="#atl-make-reading" aria-label="この流れの図の読み方について"></a></p><div><!--design-flow:make--><div class="df-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><svg class="df-svg" viewBox="0 0 340 508" role="img" aria-labelledby="dfm-t dfm-d" style="display:block;width:100%;min-width:0px;max-width:26rem;margin:0 auto;height:auto"><title id="dfm-t">デザインフローの作り方</title><desc id="dfm-d">デザインフローの作り方の流れ。はじめに、それが何かを分かる。次に、重要なことを丸で囲み、関係を線でつなぎ、線に関係の名前を付ける。名付けたら囲む所へ戻り、くり返す。線が集まる所を上に置くと、デザインフローができる。くくれないときと、つなげないときは、それが何かを分かる所へ戻る。</desc><style>.df-link:hover text,.df-link:focus text{text-decoration:underline}.df-link:focus{outline:none}.df-link:focus-visible text{text-decoration:underline;text-decoration-thickness:2px}</style><defs><marker id="dfm-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--df-do, #c8402a)"/></marker><marker id="dfm-ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ink, #0f172a)"/></marker><marker id="dfm-ah-gold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--gold, #8a7040)"/></marker><marker id="dfm-ah-coral" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--coral, #b04050)"/></marker></defs><rect x="34" y="1" width="196" height="54" rx="8" fill="color-mix(in srgb, var(--ink, #0f172a) 8%, var(--white, #fff))" stroke="var(--ink, #0f172a)" stroke-width="1.6"/><rect x="34" y="91" width="196" height="54" rx="8" fill="color-mix(in srgb, var(--coral, #b04050) 8%, var(--white, #fff))" stroke="var(--coral, #b04050)" stroke-width="1.6"/><rect x="34" y="181" width="196" height="54" rx="8" fill="color-mix(in srgb, var(--coral, #b04050) 8%, var(--white, #fff))" stroke="var(--coral, #b04050)" stroke-width="1.6"/><rect x="34" y="271" width="196" height="54" rx="8" fill="color-mix(in srgb, var(--coral, #b04050) 8%, var(--white, #fff))" stroke="var(--coral, #b04050)" stroke-width="1.6"/><rect x="34" y="361" width="196" height="54" rx="8" fill="color-mix(in srgb, var(--coral, #b04050) 8%, var(--white, #fff))" stroke="var(--coral, #b04050)" stroke-width="1.6"/><rect x="34" y="451" width="196" height="54" rx="8" fill="color-mix(in srgb, color-mix(in srgb, var(--navy, #2e3a6e) 50%, var(--coral, #b04050)) 8%, var(--white, #fff))" stroke="color-mix(in srgb, var(--navy, #2e3a6e) 50%, var(--coral, #b04050))" stroke-width="1.6"/><path d="M132 58V88" fill="none" stroke="var(--ink, #0f172a)" stroke-width="2.2" marker-end="url(#dfm-ah-ink)"/><path d="M132 148V178" fill="none" stroke="var(--ink, #0f172a)" stroke-width="2.2" marker-end="url(#dfm-ah-ink)"/><path d="M132 238V268" fill="none" stroke="var(--ink, #0f172a)" stroke-width="2.2" marker-end="url(#dfm-ah-ink)"/><path d="M132 328V358" fill="none" stroke="var(--ink, #0f172a)" stroke-width="2.2" marker-end="url(#dfm-ah-ink)"/><path d="M132 418V448" fill="none" stroke="var(--ink, #0f172a)" stroke-width="2.2" marker-end="url(#dfm-ah-ink)"/><path d="M233 118H240Q248 118 248 110V44Q248 36 240 36H233" fill="none" stroke="var(--gold, #8a7040)" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#dfm-ah-gold)"/><path d="M233 208H322Q330 208 330 200V26Q330 18 322 18H233" fill="none" stroke="var(--gold, #8a7040)" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#dfm-ah-gold)"/><path d="M31 298H20Q12 298 12 290V126Q12 118 20 118H31" fill="none" stroke="var(--coral, #b04050)" stroke-width="2.2" marker-end="url(#dfm-ah-coral)"/><text x="46" y="24" font-size="16" font-weight="500" fill="var(--ink, #0f172a)">それが何かを分かる</text><text x="46" y="44" font-size="13" fill="currentColor">哲学・心理学などのページ</text><text x="46" y="114" font-size="16" font-weight="500" fill="var(--coral, #b04050)">囲む</text><text x="46" y="134" font-size="13" fill="currentColor">重要なことを、丸でくくる</text><text x="46" y="204" font-size="16" font-weight="500" fill="var(--coral, #b04050)">つなぐ</text><text x="46" y="224" font-size="13" fill="currentColor">関係を、線で結ぶ</text><text x="46" y="294" font-size="16" font-weight="500" fill="var(--coral, #b04050)">名付ける</text><text x="46" y="314" font-size="13" fill="currentColor">線に、関係の名前を付ける</text><text x="46" y="384" font-size="16" font-weight="500" fill="var(--coral, #b04050)">持ち上げる</text><text x="46" y="404" font-size="13" fill="currentColor">線が集まる所を、上に置く</text><text x="46" y="474" font-size="16" font-weight="500" fill="color-mix(in srgb, var(--navy, #2e3a6e) 50%, var(--coral, #b04050))">デザインフロー</text><text x="46" y="494" font-size="13" fill="currentColor">構想・設計などのやり方</text><text x="256" y="82" font-size="13" fill="currentColor">くくれない</text><text x="246" y="200" font-size="13" fill="currentColor">つなげない</text><text x="20" y="258" font-size="13" fill="currentColor">くり返す</text></svg></div><!--/design-flow:make--></div></figure>
+<figure class="glow-card reader-figure" id="atl-make"><p class="fig-title"><b>「プロジェクトデザインフロー」のデザインフロー</b> <a class="info-i" href="#atl-make-reading" aria-label="この流れの図の読み方について"></a></p><div><!--design-flow:make--><div class="df-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><svg class="df-svg" viewBox="0 0 340 508" role="img" aria-labelledby="dfm-t dfm-d" style="display:block;width:100%;min-width:0px;max-width:26rem;margin:0 auto;height:auto"><title id="dfm-t">「プロジェクトデザインフロー」のデザインフロー</title><desc id="dfm-d">デザインフローの作り方の流れ。はじめに、それが何かを分かる。次に、重要なことを丸で囲み、関係を線でつなぎ、線に関係の名前を付ける。名付けたら囲む所へ戻り、くり返す。線が集まる所を上に置くと、デザインフローができる。くくれないときと、つなげないときは、それが何かを分かる所へ戻る。</desc><style>.df-link:hover text,.df-link:focus text{text-decoration:underline}.df-link:focus{outline:none}.df-link:focus-visible text{text-decoration:underline;text-decoration-thickness:2px}</style><defs><marker id="dfm-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--df-do, #c8402a)"/></marker><marker id="dfm-ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ink, #0f172a)"/></marker><marker id="dfm-ah-gold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--gold, #8a7040)"/></marker><marker id="dfm-ah-coral" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--coral, #b04050)"/></marker></defs><rect x="34" y="1" width="196" height="54" rx="8" fill="color-mix(in srgb, var(--ink, #0f172a) 8%, var(--white, #fff))" stroke="var(--ink, #0f172a)" stroke-width="1.6"/><rect x="34" y="91" width="196" height="54" rx="8" fill="color-mix(in srgb, var(--coral, #b04050) 8%, var(--white, #fff))" stroke="var(--coral, #b04050)" stroke-width="1.6"/><rect x="34" y="181" width="196" height="54" rx="8" fill="color-mix(in srgb, var(--coral, #b04050) 8%, var(--white, #fff))" stroke="var(--coral, #b04050)" stroke-width="1.6"/><rect x="34" y="271" width="196" height="54" rx="8" fill="color-mix(in srgb, var(--coral, #b04050) 8%, var(--white, #fff))" stroke="var(--coral, #b04050)" stroke-width="1.6"/><rect x="34" y="361" width="196" height="54" rx="8" fill="color-mix(in srgb, var(--coral, #b04050) 8%, var(--white, #fff))" stroke="var(--coral, #b04050)" stroke-width="1.6"/><rect x="34" y="451" width="196" height="54" rx="8" fill="color-mix(in srgb, color-mix(in srgb, var(--navy, #2e3a6e) 50%, var(--coral, #b04050)) 8%, var(--white, #fff))" stroke="color-mix(in srgb, var(--navy, #2e3a6e) 50%, var(--coral, #b04050))" stroke-width="1.6"/><path d="M132 58V88" fill="none" stroke="var(--ink, #0f172a)" stroke-width="2.2" marker-end="url(#dfm-ah-ink)"/><path d="M132 148V178" fill="none" stroke="var(--ink, #0f172a)" stroke-width="2.2" marker-end="url(#dfm-ah-ink)"/><path d="M132 238V268" fill="none" stroke="var(--ink, #0f172a)" stroke-width="2.2" marker-end="url(#dfm-ah-ink)"/><path d="M132 328V358" fill="none" stroke="var(--ink, #0f172a)" stroke-width="2.2" marker-end="url(#dfm-ah-ink)"/><path d="M132 418V448" fill="none" stroke="var(--ink, #0f172a)" stroke-width="2.2" marker-end="url(#dfm-ah-ink)"/><path d="M233 118H240Q248 118 248 110V44Q248 36 240 36H233" fill="none" stroke="var(--gold, #8a7040)" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#dfm-ah-gold)"/><path d="M233 208H322Q330 208 330 200V26Q330 18 322 18H233" fill="none" stroke="var(--gold, #8a7040)" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#dfm-ah-gold)"/><path d="M31 298H20Q12 298 12 290V126Q12 118 20 118H31" fill="none" stroke="var(--coral, #b04050)" stroke-width="2.2" marker-end="url(#dfm-ah-coral)"/><text x="46" y="24" font-size="16" font-weight="500" fill="var(--ink, #0f172a)">それが何かを分かる</text><text x="46" y="44" font-size="13" fill="currentColor">哲学・心理学などのページ</text><text x="46" y="114" font-size="16" font-weight="500" fill="var(--coral, #b04050)">囲む</text><text x="46" y="134" font-size="13" fill="currentColor">重要なことを、丸でくくる</text><text x="46" y="204" font-size="16" font-weight="500" fill="var(--coral, #b04050)">つなぐ</text><text x="46" y="224" font-size="13" fill="currentColor">関係を、線で結ぶ</text><text x="46" y="294" font-size="16" font-weight="500" fill="var(--coral, #b04050)">名付ける</text><text x="46" y="314" font-size="13" fill="currentColor">線に、関係の名前を付ける</text><text x="46" y="384" font-size="16" font-weight="500" fill="var(--coral, #b04050)">持ち上げる</text><text x="46" y="404" font-size="13" fill="currentColor">線が集まる所を、上に置く</text><text x="46" y="474" font-size="16" font-weight="500" fill="color-mix(in srgb, var(--navy, #2e3a6e) 50%, var(--coral, #b04050))">デザインフロー</text><text x="46" y="494" font-size="13" fill="currentColor">構想・設計などのやり方</text><text x="256" y="82" font-size="13" fill="currentColor">くくれない</text><text x="246" y="200" font-size="13" fill="currentColor">つなげない</text><text x="20" y="258" font-size="13" fill="currentColor">くり返す</text></svg></div><!--/design-flow:make--></div></figure>
 
 <details id="atl-make-reading" data-peek hidden><summary>この流れの図の読み方</summary>
 
@@ -79,9 +79,38 @@
 
 </details>
 
-### やること
+### 概念定義と関係記述
 
-重要なことを丸で囲み、関係を線で結び、線に名前を付けます。それをくり返して、線が集まる所を上に置きます。このサイトではファサードと呼んでいて、手順は「[プロジェクトのデザインパターン：ファサード](project-pattern-facade.html)」にあります。
+することは、二つにまとまります。
+
+<div class="tablefit cols-3">
+
+| 二つの中身 | 書くこと | 図の箱 |
+|---|---|---|
+| 概念定義 | それは何か。何を持つか | 囲む |
+| 関係記述 | 二つが、どう関わるか | つなぐ・名付ける |
+
+</div>
+
+そのままではつながらない二つは、あいだに部品を一つ置いてつなぎます。これも、関係記述のうちです。
+
+二つをくり返して、線が集まる所を上に置きます。このサイトではファサードと呼んでいて、手順は「[プロジェクトのデザインパターン：ファサード](project-pattern-facade.html)」にあります。
+
+### 同様の手法
+
+ソフトウェアやコンピューターの設計には、同じ二つを書く手法があります。
+
+<div class="tablefit cols-3">
+
+| 手法 | 概念定義に当たる所 | 関係記述に当たる所 |
+|---|---|---|
+| [UML](uml.html) のクラス | クラスとプロパティ。それは何で、何を持つか | クラスを結ぶ線。どういう関係か |
+| [デザインルール](ldd-input.html#ldd-thinking)のモジュール化 | モジュール。別々に設計できる部分に分ける | デザインルール。つなげると一つに働くように、前もって決めておくこと |
+| デザインパターンの[アダプター](project-pattern-adapter.html) | つなぎたい両側。それぞれが、どんな言葉や形を持つか | 両側を書き換えずにつなぐ、あいだの部品 |
+
+</div>
+
+pjdhiro は、UML・オブジェクト指向・モジュール化・プロセス思考を、どれも群盲象を評すような一面だと見ています。<!--出どころ:発言 2026-12-25-->そのうえで、自分のやり方で作り、それらを確かめ方の一つとして使いました。どれもが指し示していたのは、概念定義と関係記述だった、というのが、やってみたあとの pjdhiro の結論です。<!--出どころ:発言 2026-12-25-->
 
 ### できるための条件
 
@@ -95,9 +124,9 @@
 
 ### 2 との違い
 
-2 の形は、一つに決まっていません。流れの図でも、手順書でも、部品どうしの決まりを書いたものでもかまいません。3 は、どの形の 2 を作るときにも要ります。
+2 の形は、一つに決まっていません。流れの図でも、手順書でも、部品どうしの決まりを書いたものでもかまいません。どの形で書いても、要るのは、それが何かと、どう関わるかだからです。その二つを書くのが 3 です。
 
-くくり方とつなぎ方が変わると、できるデザインフローが変わります。たとえば、心の働きを分かってくくると、デザインフローに「自分（頭・心・身体）」が入ります。分からないままくくると、作業の箱だけのデザインフローになるかもしれません。これは Claude が置いた例です。
+概念定義と関係記述が変わると、できるデザインフローが変わります。たとえば、心の働きを分かってくくると、デザインフローに「自分（頭・心・身体）」が入ります。分からないままくくると、作業の箱だけのデザインフローになるかもしれません。これは Claude が置いた例です。
 
 ### まだ書けていないこと
 
@@ -123,7 +152,7 @@
 
 ## このページについて
 
-このページは、pjdhiro の依頼で、Claude が書きました（2026-12-24）。線の途中でずれに気づくと見ること、三つの輪の順、To-Be が動く場合を入れること、例と、その輪への割り当ては、pjdhiro の見方です。ギャップとずれの分け方と、直したことを書き残す話は、Claude が足しました。As-Is/To-Be 分析に、もとから三つの輪があるわけではありません。「3 の記述」のうち、条件を手がかりとして読むこと、哲学や心理学のページの位置づけ、2 との違いのまとめ方は、Claude の読みです。文責は Claude です。
+このページは、pjdhiro の依頼で、Claude が書きました（2026-12-24）。線の途中でずれに気づくと見ること、三つの輪の順、To-Be が動く場合を入れること、例と、その輪への割り当ては、pjdhiro の見方です。ギャップとずれの分け方と、直したことを書き残す話は、Claude が足しました。As-Is/To-Be 分析に、もとから三つの輪があるわけではありません。「3 の記述」のうち、概念定義と関係記述を図の箱に当てること、アダプターを関係記述に入れること、「同様の手法」の表で手法ごとに二つへ分けたこと、条件を手がかりとして読むこと、哲学や心理学のページの位置づけ、2 との違いのまとめ方は、Claude の読みです。文責は Claude です。
 
 <details><summary>この図の要素を、クラス図で見る</summary>
 

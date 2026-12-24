@@ -4,7 +4,7 @@
   "minWidth": 0,
   "maxWidth": "26rem",
   "noZoom": true,
-  "title": {"ja": "デザインフローの作り方", "en": "How to make a design flow"},
+  "title": {"ja": "「プロジェクトデザインフロー」のデザインフロー", "en": "The design flow of the “project design flow”"},
   "desc": {"ja": "デザインフローの作り方の流れ。はじめに、それが何かを分かる。次に、重要なことを丸で囲み、関係を線でつなぎ、線に関係の名前を付ける。名付けたら囲む所へ戻り、くり返す。線が集まる所を上に置くと、デザインフローができる。くくれないときと、つなげないときは、それが何かを分かる所へ戻る。", "en": "How a design flow is made. First, understand what each thing is. Then enclose what matters in circles, connect the circles with lines, and name the relation on each line. After naming, go back to enclosing and repeat. Put the place where the lines meet on top, and a design flow takes shape. When something cannot be enclosed or connected, go back to understanding what it is."},
   "shapes": [
     {"t": "rect", "role": "step", "c": "ink", "x": 34, "y": 1, "w": 196, "h": 54, "rx": 8},
