@@ -11,6 +11,7 @@
 // 素朴体験の図（design-flow-naive.json・正本 NAIVE-FLOW.md）は、印 <!--design-flow:naive-->…<!--/design-flow:naive--> に同じく入れる（id は dfn-。2026-12-09）。
 // デザインフローの作り方の図（design-flow-make.json。正本はこの JSON）は、印 <!--design-flow:make-->…<!--/design-flow:make--> に同じく入れる（id は dfm-。2026-12-25）。
 // 作り方の図の題も JSON の title から入れる：読み物は印 <!--design-flow:make_title-->…<!--/design-flow:make_title-->、HOME は h3 と site-data.mjs の overview.make.title（日英）。
+// 三段のループ図（design-levels.svg。正本はこの SVG）は、印 <!--design-flow:levels-->…<!--/design-flow:levels--> に同じく入れる。何のページか・何の目次かを、冒頭で示す図（2026-12-25）。
 // 新しいページに図を置くとき：md に置き場（<div data-design-flow="make" data-design-flow-rendered="ja">）と印を書き、雛形で design-flow.js を読む。印のあるファイルは自動で拾う（一覧に足さなくてよい）。
 // ブログの記事（blog/）は、書いた時点の記録なので拾わない。図は画像で貼り、あとから図が変わっても直さない（2026-12-25）。
 // 独立ページ（reader/design-flow.html）のリンクの一覧も、印 design-flow:links で同じく作る。desc の印も使えるが、独立ページの「図の読み方」は正本の md に「です・ます」で書く（2026-12-09）。
@@ -66,6 +67,7 @@ const mod = await import(pathToFileURL(path.join(pd, 'src/ui/design-flow.js')).h
 const data = JSON.parse(readFileSync(path.join(pd, 'src/content/design-flow.json'), 'utf8'));
 const naive = JSON.parse(readFileSync(path.join(pd, 'src/content/design-flow-naive.json'), 'utf8'));
 const make = JSON.parse(readFileSync(path.join(pd, 'src/content/design-flow-make.json'), 'utf8'));
+const levels = readFileSync(path.join(pd, 'src/content/design-levels.svg'), 'utf8').trim();
 const siteRoot = pathToFileURL(pd + '/').href;
 
 function esc(value) {
@@ -92,6 +94,7 @@ const BLOCKS = {
     naive: (prefix) => drawStatic(prefix, naive, 'dfn-'),
     make: (prefix) => drawStatic(prefix, make, 'dfm-'),
     make_title: () => esc(make.title.ja),
+    levels: () => levels,
 };
 
 // HOME の題は言語の切り替え（data-i18n-key）で出すので、印でなく、鍵の所を JSON の title で置き換える

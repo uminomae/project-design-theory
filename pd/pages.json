@@ -1467,14 +1467,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
    "path": "pd/reader/asis-tobe-loops.html",
-   "title": "As-Is から To-Be への途中で、ずれに気づいたら | Project Design",
+   "title": "デザインフローの作り方 | Project Design",
    "lang": "ja",
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.015",
+   "version": "1.016",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -1483,8 +1483,10 @@
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/blog/posts/2026-12-24-one-stroke-42days.html",
     "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-input.html",
     "https://uminomae.github.io/project-design-theory/reader/method-design.html",
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html",
@@ -2462,7 +2464,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.050",
+   "version": "1.051",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
@@ -2547,7 +2549,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.001",
+   "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -8141,7 +8143,7 @@
    "authorship": "claude-request",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.029",
+   "version": "1.030",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],

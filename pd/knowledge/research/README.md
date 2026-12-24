@@ -95,6 +95,6 @@
 | `shape-of-debt/` | 「負債の形とは」（2026-12-24・自作ライブラリ・工事中・noindex）。正本は `READER-shape-of-debt.md`（`pd/reader/shape-of-debt.html`）。五つの負債への当てはめは `debt-shapes/` |
 | `project-pattern-adapter/` | 「プロジェクトのデザインパターン：アダプター」（2026-12-24・やり方・工事中・noindex）。正本は `READER-project-pattern-adapter.md`（`pd/reader/project-pattern-adapter.html`）。デザインパターンの定義は `design-patterns/`、このサイトでの使われ方は `site-about/` |
 | `project-pattern-facade/` | 「プロジェクトのデザインパターン：ファサード」（2026-12-24・やり方・工事中・noindex）。正本は `READER-project-pattern-facade.md`（`pd/reader/project-pattern-facade.html`）。対になるやり方は `project-pattern-adapter/`、デザインパターンの定義は `design-patterns/` |
-| `asis-tobe-loops/` | 「As-Is から To-Be への途中で、ずれに気づいたら」（2026-12-24・自作ライブラリ・工事中・noindex）。正本は `READER-asis-tobe-loops.md`（`pd/reader/asis-tobe-loops.html`）。As-Is/To-Be 分析そのものの説明と来歴は `flow-patterns/READER-situation-analysis.md` |
+| `asis-tobe-loops/` | 「デザインフローの作り方」（題は仮。はじめの題は「As-Is から To-Be への途中で、ずれに気づいたら」・2026-12-24・自作ライブラリ・工事中・noindex）。正本は `READER-asis-tobe-loops.md`（`pd/reader/asis-tobe-loops.html`）。As-Is/To-Be 分析そのものの説明と来歴は `flow-patterns/READER-situation-analysis.md` |
 | `design-rules/` | 「プロジェクトデザインの方法のデザイン」（題は仮・2026-12-25・目次・工事中・noindex）。正本は `READER-design-rules.md`（`pd/reader/design-rules.html`）。三段のループ図の 3 に当たるやり方を集める目次。図の正本は `asis-tobe-loops/` と `pd/src/content/design-flow-make.json` |
 | `debt-shapes/` | 「負債の形を、技術・経営・心・理解に当てる」（2026-12-20・アダプタ・工事中・noindex）。正本は `READER-debt-shapes.md`（`pd/reader/debt-shapes.html`） |

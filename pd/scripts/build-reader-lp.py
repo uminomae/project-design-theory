@@ -900,7 +900,7 @@ PAGES = [
         "flow",
     ),
     (
-        # As-Is から To-Be への途中で、ずれに気づいたら（一枚の図の説明・工事中・noindex・2026-12-24）
+        # デザインフローの作り方（題は仮。はじめの題は「As-Is から To-Be への途中で、ずれに気づいたら」・工事中・noindex・2026-12-24）
         ROOT / "knowledge/research/asis-tobe-loops/READER-asis-tobe-loops.md",
         ROOT / "scripts/reader-asis-tobe-loops-template.html",
         ROOT / "reader/asis-tobe-loops.html",

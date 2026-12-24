@@ -191,7 +191,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `shape-of-debt.html` | `knowledge/research/shape-of-debt/READER-shape-of-debt.md`（負債の形とは・自作ライブラリ・2026-12-24・工事中・noindex。五つの負債への当てはめは `debt-shapes.html`） | flow |
 | `project-pattern-adapter.html` | `knowledge/research/project-pattern-adapter/READER-project-pattern-adapter.md`（プロジェクトのデザインパターン：アダプター・やり方・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `project-pattern-facade.html` | `knowledge/research/project-pattern-facade/READER-project-pattern-facade.md`（プロジェクトのデザインパターン：ファサード・やり方・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
-| `asis-tobe-loops.html` | `knowledge/research/asis-tobe-loops/READER-asis-tobe-loops.md`（As-Is から To-Be への途中で、ずれに気づいたら・自作ライブラリ・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
+| `asis-tobe-loops.html` | `knowledge/research/asis-tobe-loops/READER-asis-tobe-loops.md`（デザインフローの作り方〔題は仮。2026-12-25 に組み直し。はじめの題は「As-Is から To-Be への途中で、ずれに気づいたら」〕・自作ライブラリ・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `design-rules.html` | `knowledge/research/design-rules/READER-design-rules.md`（プロジェクトデザインの方法のデザイン・題は仮・目次・2026-12-25・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `debt-shapes.html` | `knowledge/research/debt-shapes/READER-debt-shapes.md`（負債の形を、技術・経営・心・理解に当てる・アダプタ・2026-12-20・工事中・noindex。技術的負債・マネジメントと組織の負債・自我の発達・理解負債・イノベーションのジレンマを同じ七つの欄で並べる。清算のページの比べる表を移した） |
 

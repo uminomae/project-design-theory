@@ -719,7 +719,7 @@
 <path d="M942,2401.0 C976,2401.0 976,2422.0 1010,2422.0" fill="none" stroke="#0f766e" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
 <a href="asis-tobe-loops.html">
 <rect x="680" y="2392.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.1"/>
-<text x="687" y="2404.8" font-size="10.4" fill="#0f172a">As-Is から To-Be への途中で、ずれに気づいたら</text>
+<text x="687" y="2405.7" font-size="13" fill="#0f172a">デザインフローの作り方</text>
 </a>
 <a href="complex-plane.html">
 <rect x="1340" y="2434.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
