@@ -23,19 +23,19 @@
 <polyline points="400.4,70 400.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M392.4,94.0 L400.4,110 L408.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="410.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="325.4" y1="178" x2="874.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#線--今の姿からありたい姿へ" aria-label="性質「線」の章へ"><title>性質「線」の章へ</title>
+<a class="uml-link" href="#一枚の図" aria-label="性質「線」の章へ"><title>性質「線」の章へ</title>
 <rect class="uml-link__hit" x="331.4" y="185" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="343.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">線 = 今の姿から、ありたい姿へ進む道</text>
 </a>
-<a class="uml-link" href="#途中の一点--ずれに気づく" aria-label="性質「ずれ」の章へ"><title>性質「ずれ」の章へ</title>
+<a class="uml-link" href="#一枚の図" aria-label="性質「ずれ」の章へ"><title>性質「ずれ」の章へ</title>
 <rect class="uml-link__hit" x="331.4" y="241" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="343.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">ずれ = 進む途中で気づく、デザインと実際の差</text>
 </a>
-<a class="uml-link" href="#三つより上は無いのか" aria-label="性質「輪」の章へ"><title>性質「輪」の章へ</title>
+<a class="uml-link" href="#一枚の図" aria-label="性質「輪」の章へ"><title>性質「輪」の章へ</title>
 <rect class="uml-link__hit" x="331.4" y="297" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="343.4" y="331" font-size="19" text-anchor="start" fill="#0f172a">輪 = デザイン・デザイン方法・見直し方の、どれを直すか</text>
 </a>
-<a class="uml-link" href="#動いた-to-be--行き先を描き直す" aria-label="性質「動いた To-Be」の章へ"><title>性質「動いた To-Be」の章へ</title>
+<a class="uml-link" href="#一枚の図" aria-label="性質「動いた To-Be」の章へ"><title>性質「動いた To-Be」の章へ</title>
 <rect class="uml-link__hit" x="331.4" y="353" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="343.4" y="387" font-size="19" text-anchor="start" fill="#0f172a">動いた To-Be = 途中で描き直した、ありたい姿</text>
 </a>
