@@ -603,6 +603,33 @@ pjdhiro は、弱さを受け入れた状態について、こう話していま
 
 </details>
 
+### 支える側の人は、だれに支えられるのか
+
+<a id="mt-holder"></a>聴いてもらうことが支えになるなら、聴く側の人は、だれに聴いてもらうのでしょうか。
+
+精神分析家のフライバーグたちは、赤ん坊が泣いても、聞こえていないように見える若い母に会いました。母自身も、子どもの頃に見捨てられ、放っておかれた人でした。フライバーグたちは、この母の泣き声が、だれにも聞き届けられていないのだと考えます。そして、母の泣き声が聞き届けられれば、わが子の泣き声が聞こえるようになる、という仮説を立てました。治療者が家に通って話を聴くうちに、母は自分の悲しみを思い出して泣き、その途中で赤ん坊を抱き上げるようになりました。
+
+少ない事例から立てた仮説です。治療者は、育児の手助けもしていました。つらい子ども時代があれば必ず繰り返す、という話でもありません。同じ論文は、自分の苦しみを覚えていて、子には同じ思いをさせないと言う親が多くいる、とも書いています。
+
+聴く人にも聴く人が要るなら、問いはどこまでもさかのぼります。別の形の手がかりが、二つありました。
+
+一つは、かわるがわる聴くことです。会社で、輪になって座り、一人が話すあいだ、ほかの人は助言も評価もせずに聴く研修が試されました。受けた人たちは、同僚によく聴いてもらえていると感じ、燃え尽きの点も下がりました。51 人と 73 人の研究で、親しくなったことの働きとは分けきれていません。
+
+もう一つは、支えてくれた人を思い出すことです。学生 180 人の実験では、困った時に慰めてくれた人のことを書いた人は、ただの知り合いのことを書いた人より、苦しんでいる見知らぬ人のつらい役を、代わると答えることが多くなりました。見ている自分のつらさは、変わりませんでした。短い実験で、長く支え続ける力を見たものではありません。「[心の中の人](#mt-inner)」の節で見た支えは、人を支える側にも働くのかもしれません（つないだのは Claude）。
+
+支えは、だれかが一人で溜めておくものというより、人から人へ巡るものに見えます。創造的心理も、一人の心の中だけには閉じていないのかもしれません（Claude の見立て）。
+
+ただし、思い出があれば周りの支えは要らない、とは読めません。同じ悩みを持つ人を支える仕事をしている 11 人への聞き取りでは、相談できる人の少ない所で、つらさを持ち帰って疲れ切ることが語られています。
+
+<details><summary>出典</summary>
+
+- Fraiberg, S., Adelson, E., & Shapiro, V. (1975). [Ghosts in the Nursery: A Psychoanalytic Approach to the Problems of Impaired Infant-Mother Relationships](https://training.cope.org.au/wp-content/uploads/2025/07/Ghosts-in-the-Nursery.pdf). *Journal of the American Academy of Child Psychiatry*, 14(3), 387–421. [DOI 10.1016/S0002-7138(09)61442-4](https://doi.org/10.1016/S0002-7138%2809%2961442-4)。引いた所：pp.394–397、419–421
+- Itzchakov, G., Weinstein, N., & Cheshin, A. (2023). [Learning to listen: Downstream effects of listening training on employees' relatedness, burnout, and turnover intentions](https://centaur.reading.ac.uk/103063/). *Human Resource Management*, 62(4), 565–580. [DOI 10.1002/hrm.22103](https://doi.org/10.1002/hrm.22103)。引いた所：研修のやり方、研究 1 と 2 の結果、限界
+- Mikulincer, M., Shaver, P. R., Gillath, O., & Nitzberg, R. A. (2005). [Attachment, Caregiving, and Altruism: Boosting Attachment Security Increases Compassion and Helping](https://doi.org/10.1037/0022-3514.89.5.817). *Journal of Personality and Social Psychology*, 89(5), 817–839。引いた所：研究 2 の方法と結果、全体の考察
+- Kane, L., et al. (2023). [Peer supporters' mental health and emotional wellbeing needs: Key factors and opportunities for co‐produced training](https://pmc.ncbi.nlm.nih.gov/articles/PMC10632624/). *Health Expectations*, 26(6), 2387–2395。引いた所：要旨、支えの不足についての結果
+
+</details>
+
 <!--UML:constraint 読み替えの表を、人の心を言い当てるものと読まない-->
 
 ## 創造の5段階にあてはめると
@@ -642,7 +669,7 @@ pjdhiro は、弱さを受け入れた状態について、こう話していま
 - 心の中に残ったのが厳しい人だった時、創造的心理はどうなるのか。
 - 会ったことのない人の支えは、人と会うことの代わりになるのか。会えるまでの間をつなぐのか。
 - 支えてくれる人に「違う」と言っても、支えが無くならないと思えるのは、どんな時か。
-- 話を聴く側、支える側の人は、だれに支えられるのか。
+- 支え合う輪に入れない人や、支えを受け取れない人は、どこから支えを得られるのか。
 - 考えの側から、下の層にどこまで働きかけられるのか。
 
 ## このページの作り方
