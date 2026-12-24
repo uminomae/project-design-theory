@@ -6,7 +6,7 @@
 <p>このページは、pjdhiro の見方をもとに Claude が書き、ありたい姿へ進む途中の直し方を、図で解説しています。</p>
 <p>問い：途中でずれに気づいたら、どこから直せばよいのでしょうか。</p>
 <p>今のところの答え：下の段から直し、残れば一つ上の段を見直します。</p>
-<p>骨格：三段のループ図を、このサイトが扱う三種類のデザインで見てから、進む順の図で補います。</p>
+<p>骨格：三段のループ図を、このサイトが扱う三種類のデザインで見て、進む順の図で補ってから、三段目の作り方をまとめます。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -37,8 +37,6 @@
 
 2.1 と 3 は、作り方が変わるかどうかで見分けます。2.1 は、作り方はそのままで、デザインフローを使ってデザインフローを直します。3 は、何を丸でくくり、どうつなぐかという、作り方のほうです。作り方が変わると、できるデザインフローが変わります。
 
-くくるには、それが何かが分かっている必要があります。たとえば、心の働きを分かってくくると、デザインフローに「自分（頭・心・身体）」が入ります。分からないままくくると、作業の箱だけのデザインフローになるかもしれません。これは Claude が置いた例です。
-
 3 がいちばんよく見えるのは、デザインフローがまだ無かった初回です。使って直せるデザインフローがまだ無いので、作り方だけで[創造](https://uminomae.github.io/project-design-theory/cs/)します。
 
 上の段へ移るには、同じずれが前にもあったと気づく必要があります。前に何を直したかを、短く書き残しておくと気づきやすくなります。
@@ -64,6 +62,48 @@
 <!--UML:constraint 三つの輪が、いつも全部回るとは読まない-->
 <!--UML:attr 動いた To-Be | 途中で描き直した、ありたい姿-->
 
+## 3 の記述：デザインフローの作り方
+
+<!--OPEN-->
+
+3 は、「そのデザインフローは、どうやって作ったのか」という問いから立ちます。ここでは、今のところ書けている答えをまとめます。まだ途中です。
+
+<figure class="glow-card reader-figure" id="atl-make"><p class="fig-title"><b>デザインフローを、どう作るのか</b> <a class="info-i" href="#atl-make-reading" aria-label="この流れの図の読み方について"></a></p><svg class="fig-compact" viewBox="0 0 340 508" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="デザインフローの作り方の流れ。はじめに、それが何かを分かる。次に、重要なことを丸で囲み、関係を線でつなぎ、線に関係の名前を付ける。名付けたら囲む所へ戻り、くり返す。線が集まる所を上に置くと、デザインフローができる。くくれないときと、つなげないときは、それが何かを分かる所へ戻る。"><defs><marker id="atl-m-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker><marker id="atl-m-coral" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--coral)"/></marker><marker id="atl-m-gold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--gold)"/></marker><marker id="atl-m-plum" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="color-mix(in srgb, var(--navy) 50%, var(--coral))"/></marker></defs><rect x="34" y="1" width="196" height="54" rx="8" fill="color-mix(in srgb, var(--ink) 8%, var(--white))" stroke="var(--ink)" stroke-width="1.6"/><text x="46" y="24" font-size="16" font-weight="500" fill="var(--ink)">それが何かを分かる</text><text x="46" y="44" font-size="13" fill="var(--ink)">哲学・心理学などのページ</text><rect x="34" y="91" width="196" height="54" rx="8" fill="color-mix(in srgb, var(--coral) 8%, var(--white))" stroke="var(--coral)" stroke-width="1.6"/><text x="46" y="114" font-size="16" font-weight="500" fill="var(--coral)">囲む</text><text x="46" y="134" font-size="13" fill="var(--ink)">重要なことを、丸でくくる</text><rect x="34" y="181" width="196" height="54" rx="8" fill="color-mix(in srgb, var(--coral) 8%, var(--white))" stroke="var(--coral)" stroke-width="1.6"/><text x="46" y="204" font-size="16" font-weight="500" fill="var(--coral)">つなぐ</text><text x="46" y="224" font-size="13" fill="var(--ink)">関係を、線で結ぶ</text><rect x="34" y="271" width="196" height="54" rx="8" fill="color-mix(in srgb, var(--coral) 8%, var(--white))" stroke="var(--coral)" stroke-width="1.6"/><text x="46" y="294" font-size="16" font-weight="500" fill="var(--coral)">名付ける</text><text x="46" y="314" font-size="13" fill="var(--ink)">線に、関係の名前を付ける</text><rect x="34" y="361" width="196" height="54" rx="8" fill="color-mix(in srgb, var(--coral) 8%, var(--white))" stroke="var(--coral)" stroke-width="1.6"/><text x="46" y="384" font-size="16" font-weight="500" fill="var(--coral)">持ち上げる</text><text x="46" y="404" font-size="13" fill="var(--ink)">線が集まる所を、上に置く</text><rect x="34" y="451" width="196" height="54" rx="8" fill="color-mix(in srgb, color-mix(in srgb, var(--navy) 50%, var(--coral)) 8%, var(--white))" stroke="color-mix(in srgb, var(--navy) 50%, var(--coral))" stroke-width="1.6"/><text x="46" y="474" font-size="16" font-weight="500" fill="color-mix(in srgb, var(--navy) 50%, var(--coral))">デザインフロー</text><text x="46" y="494" font-size="13" fill="var(--ink)">上のループ図の 2</text><path d="M132 58V88" fill="none" stroke="var(--ink)" stroke-width="2.2" marker-end="url(#atl-m-ink)"/><path d="M132 148V178" fill="none" stroke="var(--ink)" stroke-width="2.2" marker-end="url(#atl-m-ink)"/><path d="M132 238V268" fill="none" stroke="var(--ink)" stroke-width="2.2" marker-end="url(#atl-m-ink)"/><path d="M132 328V358" fill="none" stroke="var(--ink)" stroke-width="2.2" marker-end="url(#atl-m-ink)"/><path d="M132 418V448" fill="none" stroke="var(--ink)" stroke-width="2.2" marker-end="url(#atl-m-ink)"/><path d="M233 118H240Q248 118 248 110V44Q248 36 240 36H233" fill="none" stroke="var(--gold)" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#atl-m-gold)"/><path d="M233 208H322Q330 208 330 200V26Q330 18 322 18H233" fill="none" stroke="var(--gold)" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#atl-m-gold)"/><path d="M31 298H20Q12 298 12 290V126Q12 118 20 118H31" fill="none" stroke="var(--coral)" stroke-width="2.2" marker-end="url(#atl-m-coral)"/><text x="256" y="82" font-size="13" fill="var(--ink)">くくれない</text><text x="246" y="200" font-size="13" fill="var(--ink)">つなげない</text><text x="20" y="258" font-size="13" fill="var(--ink)">くり返す</text></svg></figure>
+
+<details id="atl-make-reading" data-peek hidden><summary>この流れの図の読み方</summary>
+
+- 赤い四つの箱は、作る人がすることです。くり返すうちに、くくるものと線が変わります。
+- 点線は、くくれない・つなげないと気づいて、戻る道です。何かをすっかり分かってから始めるのではなく、作りながら、分かっていない所へ戻ります。
+- いちばん上の箱には、くくる相手・つなぐ相手が何かを知ることが入ります。哲学・心理学などのページは、その一例です。
+- 五つの手順の芯と、くくる・つなぐに要る理解は、pjdhiro の見方です。それを一枚の流れにし、戻る道を点線で描いたのは、Claude の案です。
+
+</details>
+
+### やること
+
+重要なことを丸で囲み、関係を線で結び、線に名前を付けます。それをくり返して、線が集まる所を上に置きます。このサイトではファサードと呼んでいて、手順は「[プロジェクトのデザインパターン：ファサード](project-pattern-facade.html)」にあります。
+
+### できるための条件
+
+手順を知っていても、くくれない、つなげないことがあります。何があればできるのかを、pjdhiro は記事「[一筆書き的に42日間書いたものを、オブジェクト指向っぽく繋いでみた](../../blog/posts/2026-12-24-one-stroke-42days.html)」で、こう書いています。
+
+<strong>pjdhiro の言葉：</strong>結局のところ、丸でくくれるか、接続できるか、じゃないかなと思います。丸でくくるには、それが何か（what）がわからないといけません。接続するには、二つの what の微細な理解が必要です。<!--出どころ:発言 2026-12-24-->
+
+この条件は、作っている途中で、どこが分かっていないかを知る手がかりにもなります。くくれない所は、それが何かがまだ分かっていないのかもしれません。つなげない所は、二つのどちらかの理解が、まだ粗いのかもしれません。
+
+このサイトには、哲学や心理学のページがあります。くくる相手とつなぐ相手が何かを知るためのもの、と読めます。
+
+### 2 との違い
+
+2 の形は、一つに決まっていません。流れの図でも、手順書でも、部品どうしの決まりを書いたものでもかまいません。3 は、どの形の 2 を作るときにも要ります。
+
+くくり方とつなぎ方が変わると、できるデザインフローが変わります。たとえば、心の働きを分かってくくると、デザインフローに「自分（頭・心・身体）」が入ります。分からないままくくると、作業の箱だけのデザインフローになるかもしれません。これは Claude が置いた例です。
+
+### まだ書けていないこと
+
+- 理解が変わったことで、くくり方が変わり、デザインフローが変わった、実際の出来事。
+- 上の条件のほかに、何があればできるのか。
+
 ## 保持論点
 
 - To-Be が動くのは、どの輪を回っているときなのでしょうか。
@@ -83,7 +123,7 @@
 
 ## このページについて
 
-このページは、pjdhiro の依頼で、Claude が書きました（2026-12-24）。線の途中でずれに気づくと見ること、三つの輪の順、To-Be が動く場合を入れること、例と、その輪への割り当ては、pjdhiro の見方です。ギャップとずれの分け方と、直したことを書き残す話は、Claude が足しました。As-Is/To-Be 分析に、もとから三つの輪があるわけではありません。文責は Claude です。
+このページは、pjdhiro の依頼で、Claude が書きました（2026-12-24）。線の途中でずれに気づくと見ること、三つの輪の順、To-Be が動く場合を入れること、例と、その輪への割り当ては、pjdhiro の見方です。ギャップとずれの分け方と、直したことを書き残す話は、Claude が足しました。As-Is/To-Be 分析に、もとから三つの輪があるわけではありません。「3 の記述」のうち、条件を手がかりとして読むこと、哲学や心理学のページの位置づけ、2 との違いのまとめ方は、Claude の読みです。文責は Claude です。
 
 <details><summary>この図の要素を、クラス図で見る</summary>
 
