@@ -1,6 +1,6 @@
 # プロジェクトのガイドは、心の側をどこまで書いているか
 
-<!-- 工事中（2026-12-24・#291）。reader/guides-mind.html に組み立てる（noindex）。種類はアダプタ：ガイドの語を、このサイトの読みへつなぐ。題・置き場・種類は Claude の案で、pjdhiro の判定を待つ。根拠は同じフォルダの SURVEY-guides-mind-20261224.md。表に入れるのは、本文を読んだガイドだけ。PMBOK ガイドが何を扱っていないかは書かない（decisions.md の #228 の行） -->
+<!-- 工事中（2026-12-24・#291）。reader/guides-mind.html に組み立てる（noindex）。種類はアダプタ：ガイドの語を、このサイトの読みへつなぐ。題と置き場は pjdhiro が決めた（2026-12-24）。種類は Claude の案。根拠は同じフォルダの SURVEY-guides-mind-20261224.md。表に入れるのは、本文を読んだガイドだけ。PMBOK ガイドが何を扱っていないかは書かない（decisions.md の #228 の行） -->
 
 <div class="reader-lead glow-card" id="gm-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いに Claude が四つのガイドの本文を読んで答え、ガイドが心の側に使う言葉と「心理的安全性とは」をつなぎ、書かれた深さを読み比べています。</p>
