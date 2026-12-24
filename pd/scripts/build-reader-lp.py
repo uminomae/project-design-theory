@@ -1260,6 +1260,20 @@ PAGES = [
         "flow",
     ),
     (
+        # 構造類似とは（工事中・noindex・自作ライブラリ）。別々の対象に同じ形が重なって見えることを、群盲象を評す・類推と分ける（2026-12-24）
+        ROOT / "knowledge/research/structural-similarity/READER-structural-similarity.md",
+        ROOT / "scripts/reader-structural-similarity-template.html",
+        ROOT / "reader/structural-similarity.html",
+        "flow",
+    ),
+    (
+        # 群盲象を評すとは（工事中・noindex・標準ライブラリ）。一つの対象にいくつもの見方がある形として読み、構造類似と分ける。起こりの話は ldd-drivers のコラムから移した（2026-12-24）
+        ROOT / "knowledge/research/blind-men-elephant/READER-blind-men-elephant.md",
+        ROOT / "scripts/reader-blind-men-elephant-template.html",
+        ROOT / "reader/blind-men-elephant.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/analogy/READER-analogy.md",
         ROOT / "scripts/reader-analogy-template.html",
         ROOT / "reader/analogy.html",

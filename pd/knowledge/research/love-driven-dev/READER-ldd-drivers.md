@@ -100,13 +100,7 @@ Love駆動開発を説明するとき、pjdhiro は、次の問いに答える�
 
 戦略の見方は一つではありません。ミンツバーグたちは『戦略サファリ』（1998 年）の冒頭に、サックスの詩「群盲象を評す」を置きました。目の見えない人たちが象に触れ、鼻に触れた人は蛇、膝に触れた人は木のようだと言う詩です。物語は、みな一部は正しく、みな全体を取り違えていた、と結ばれます。（参考：[ミンツバーグの学派を、駆動源と創造の流れで見る](mintzberg-schools.html)）
 
-このたとえ話そのものの起こりと広がりは、日本語版 Wikipedia の項「[群盲象を評す](https://ja.wikipedia.org/wiki/%E7%BE%A4%E7%9B%B2%E8%B1%A1%E3%82%92%E8%A9%95%E3%81%99)」が説明しています。この話は、一つの面だけで全体を言い切ってしまうことを示すために、宗教や科学の場でも引かれてきました。
-
-インドの宗教家ラーマクリシュナは、1883 年 3 月 11 日の自分の誕生日の集まりで、その場にいたヴィシュヌ派の宗教者に、自分の宗派だけが正しいと言い争う人たちのことを語るときに、この話をしました。神の一つの面だけを見た人は、神をその面に限ってしまう、と言います。
-
-物理学者のボームは、教科書『量子論』（1951 年）で、光の粒子と波のふるまいを説明するところで、この話を引きました（[物理と、構造はどこまで似ているか](ldd-physics.html)）。
-
-イドリース・シャーは、この話を、科学者たちが拡大された皮のような表面の映像を前に議論を続け、カメラが引いていくと、それが象だったと分かる話に書き直しました。シャーの書き直した話を、リチャード・ウィリアムスが 1965 年に短いアニメの映画にしました（台本は、シャーの財団の説明ではシャーによるもの）。話は、1970 年の本『The Dermis Probe』の題の話に収められています。
+同じ対象の別々の所に触れているので、答えが違います。このたとえの起こりと語られ方、「構造が似ている」こととの違いは、「[群盲象を評すとは](blind-men-elephant.html)」にあります。
 
 </details>
 
@@ -155,9 +149,5 @@ Love駆動開発は、目標や意欲や構想がなぜ発生するのかを、�
 <!--REF:経営学・起業研究-->
 
 出典：Mintzberg, Ahlstrand & Lampel (1998) *Strategy Safari*（独訳 *Strategy Safari. Der Wegweiser durch den Dschungel des strategischen Managements*, 訳 J. T. A. Wegberg, FinanzBuch Verlag, 2012 の、[出版社の試し読みの Wayback の記録](https://web.archive.org/web/20191020102857/https://www.m-vg.de/mediafiles/Leseprobe/9783898796750.pdf)（2019 年 10 月 20 日）で本文照合済（訳）。冒頭のサックスの詩 pp.15–17）／Saxe "The Blind Men and the Elephant"（[Wikisource にあるパブリックドメインの](https://en.wikisource.org/wiki/The_Poems_of_John_Godfrey_Saxe/The_Blind_Men_and_the_Elephant) *The Poems of John Godfrey Saxe*（1872 年）の版で本文照合済。スキャンの 279–281 枚目）／Kotler, Kartajaya & Setiawan (2010) *Marketing 3.0*（[出版社 Wiley の試し読みで本文照合済。第 1 章 p.4](https://media.wiley.com/product_data/excerpt/24/04705988/0470598824.pdf)）・(2021) *Marketing 5.0*（[出版社 Wiley の試し読みで本文照合済。第 1 章 pp.3・5](https://catalogimages.wiley.com/images/db/pdf/9781119668510.excerpt.pdf)）／野中・勝見 (2020)『共感経営』（版元の日経BP が[日経BOOKプラスで 2023 年 1 月 20 日に公開した「はじめに」](https://bookplus.nikkei.com/atcl/column/032900009/011300261/)で本文照合済）。表の分け方と「効果的な状況」の列は、Claude による整理です。／レスター・シティの例：UEFA「[Premier League champions Leicester sack Ranieri](https://www.uefa.com/uefachampionsleague/news/0236-0e96579ac381-9a18124c9a02-1000--premier-league-champions-leicester-sack-ranieri)」（2017 年 2 月 23 日。優勝から九か月後の解任・残り 13 試合で降格圏まで勝ち点 1・クラブの声明）で本文照合済。
-
-<!--REF:経営学・起業研究-->
-
-出典：ラーマクリシュナの話：M（Mahendranath Gupta）の記録を Swami Nikhilananda が英訳した *The Gospel of Sri Ramakrishna*（英訳は 1942 年。マドラスの Sri Ramakrishna Math の版を、[Digital Library of India の写し](https://archive.org/details/in.ernet.dli.2015.462256)で本文照合済。1883 年 3 月 11 日の段 p.191）／Bohm (1951) *Quantum Theory*, Prentice-Hall（Dover の復刻〔1951 年版をそのまま再刊したもの〕を、[Google ブックスの出版社の試し読み](https://books.google.co.jp/books?id=GKVGDwAAQBAJ&pg=PA26)で本文照合済。p.26）／Shah (1970) *The Dermis Probe*（[イドリース・シャー財団が無料で公開している 2016 年の版](https://idriesshahfoundation.org/pdfviewer/the-dermis-probe/)で本文照合済。映画の注 p.xi、題の話 pp.1–3）。
 
 <!--REFS-PAGE:ldd-drivers.html-->

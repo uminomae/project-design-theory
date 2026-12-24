@@ -102,6 +102,9 @@
   "reader/beauty.html": [
    "class"
   ],
+  "reader/blind-men-elephant.html": [
+   "class"
+  ],
   "reader/boundary-objects-ai.html": [
    "interface"
   ],
@@ -587,6 +590,9 @@
   ],
   "reader/stages-defense.html": [
    "interface"
+  ],
+  "reader/structural-similarity.html": [
+   "class"
   ],
   "reader/subtraction-kinds.html": [
    "class"
