@@ -1,7 +1,7 @@
 {
  "counts": {
-  "pages": 280,
-  "mapped_pages": 143,
+  "pages": 281,
+  "mapped_pages": 144,
   "sho": 296,
   "touched": 44,
   "chu": 66,
@@ -50,7 +50,8 @@
         "consciousness",
         "knowledge-trust",
         "structural-similarity",
-        "blind-men-elephant"
+        "blind-men-elephant",
+        "saintification"
        ]
       },
       {
@@ -581,7 +582,8 @@
         "emotion",
         "emotion-history",
         "what-is-interpersonal-skills",
-        "knowledge-trust"
+        "knowledge-trust",
+        "saintification"
        ]
       },
       {
@@ -2641,6 +2643,7 @@
   "boundary-objects-ai": "境界物の論を、AI と働く場に当てる",
   "stage-descriptions": "クック＝グロイターの段階の記述",
   "structural-similarity": "構造類似とは",
-  "blind-men-elephant": "群盲象を評すとは"
+  "blind-men-elephant": "群盲象を評すとは",
+  "saintification": "良い意味だけが残った言葉を集める"
  }
 }
