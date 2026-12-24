@@ -1,0 +1,44 @@
+{
+  "_about": "デザインフローの作り方の図の正本（この JSON を直に直す）。直したら node pd/scripts/build-design-flow-static.mjs で写しを書き直し、続けて読み物の HTML を作り直す。描くのは pd/src/ui/design-flow.js。呼び方は data-design-flow=\"make\"、写しの印は design-flow:make。置き場は HOME・フローのページ・「As-Is から To-Be への途中で、ずれに気づいたら」。c は色（TONE）、dash は点線。",
+  "viewBox": [0, 0, 340, 508],
+  "minWidth": 0,
+  "maxWidth": "26rem",
+  "noZoom": true,
+  "title": {"ja": "デザインフローの作り方", "en": "How to make a design flow"},
+  "desc": {"ja": "デザインフローの作り方の流れ。はじめに、それが何かを分かる。次に、重要なことを丸で囲み、関係を線でつなぎ、線に関係の名前を付ける。名付けたら囲む所へ戻り、くり返す。線が集まる所を上に置くと、デザインフローができる。くくれないときと、つなげないときは、それが何かを分かる所へ戻る。", "en": "How a design flow is made. First, understand what each thing is. Then enclose what matters in circles, connect the circles with lines, and name the relation on each line. After naming, go back to enclosing and repeat. Put the place where the lines meet on top, and a design flow takes shape. When something cannot be enclosed or connected, go back to understanding what it is."},
+  "shapes": [
+    {"t": "rect", "role": "step", "c": "ink", "x": 34, "y": 1, "w": 196, "h": 54, "rx": 8},
+    {"t": "rect", "role": "step", "c": "coral", "x": 34, "y": 91, "w": 196, "h": 54, "rx": 8},
+    {"t": "rect", "role": "step", "c": "coral", "x": 34, "y": 181, "w": 196, "h": 54, "rx": 8},
+    {"t": "rect", "role": "step", "c": "coral", "x": 34, "y": 271, "w": 196, "h": 54, "rx": 8},
+    {"t": "rect", "role": "step", "c": "coral", "x": 34, "y": 361, "w": 196, "h": 54, "rx": 8},
+    {"t": "rect", "role": "step", "c": "plum", "x": 34, "y": 451, "w": 196, "h": 54, "rx": 8}
+  ],
+  "arrows": [
+    {"d": "M132 58V88", "w": 2.2, "c": "ink"},
+    {"d": "M132 148V178", "w": 2.2, "c": "ink"},
+    {"d": "M132 238V268", "w": 2.2, "c": "ink"},
+    {"d": "M132 328V358", "w": 2.2, "c": "ink"},
+    {"d": "M132 418V448", "w": 2.2, "c": "ink"},
+    {"d": "M233 118H240Q248 118 248 110V44Q248 36 240 36H233", "w": 2.2, "c": "gold", "dash": "6 4"},
+    {"d": "M233 208H322Q330 208 330 200V26Q330 18 322 18H233", "w": 2.2, "c": "gold", "dash": "6 4"},
+    {"d": "M31 298H20Q12 298 12 290V126Q12 118 20 118H31", "w": 2.2, "c": "coral"}
+  ],
+  "texts": [
+    {"x": 46, "y": 24, "s": 16, "w": 500, "c": "ink", "ja": "それが何かを分かる", "en": "Understand what it is"},
+    {"x": 46, "y": 44, "s": 13, "ja": "哲学・心理学などのページ", "en": "e.g. philosophy, psychology"},
+    {"x": 46, "y": 114, "s": 16, "w": 500, "c": "coral", "ja": "囲む", "en": "Enclose"},
+    {"x": 46, "y": 134, "s": 13, "ja": "重要なことを、丸でくくる", "en": "Circle what matters"},
+    {"x": 46, "y": 204, "s": 16, "w": 500, "c": "coral", "ja": "つなぐ", "en": "Connect"},
+    {"x": 46, "y": 224, "s": 13, "ja": "関係を、線で結ぶ", "en": "Draw lines for relations"},
+    {"x": 46, "y": 294, "s": 16, "w": 500, "c": "coral", "ja": "名付ける", "en": "Name"},
+    {"x": 46, "y": 314, "s": 13, "ja": "線に、関係の名前を付ける", "en": "Name the relation on a line"},
+    {"x": 46, "y": 384, "s": 16, "w": 500, "c": "coral", "ja": "持ち上げる", "en": "Lift"},
+    {"x": 46, "y": 404, "s": 13, "ja": "線が集まる所を、上に置く", "en": "Put where lines meet on top"},
+    {"x": 46, "y": 474, "s": 16, "w": 500, "c": "plum", "ja": "デザインフロー", "en": "Design flow"},
+    {"x": 46, "y": 494, "s": 13, "ja": "構想・設計などのやり方", "en": "How to envision and design"},
+    {"x": 256, "y": 82, "s": 13, "ja": "くくれない", "en": "Can't enclose", "sEn": 11},
+    {"x": 246, "y": 200, "s": 13, "ja": "つなげない", "en": "Can't connect", "sEn": 12},
+    {"x": 20, "y": 258, "s": 13, "ja": "くり返す", "en": "Repeat"}
+  ]
+}

@@ -130,7 +130,7 @@ export function createHomeToc({ root = document } = {}) {
         }
     });
 
-    /* 流れの図（figure.pd-flow の二枚）の上に右下の「目次」ボタンが来ている間は、ボタンを隠す。
+    /* 流れの図（figure.pd-flow の三枚）の上に右下の「目次」ボタンが来ている間は、ボタンを隠す。
        スマートフォンでは、ボタンが図の右下（外部・環境の列とリンク）を隠すため。図を送り過ぎれば戻る。
        ボタンにフォーカスがあるときと、目次を開いているときは隠さない（toc.css の .toc-btn-yield・2026-12-22） */
     const flows = [...root.querySelectorAll('figure.pd-flow [data-design-flow]')];

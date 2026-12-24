@@ -9,6 +9,7 @@
 // <!--design-flow:static-->…<!--/design-flow:static--> のあいだに先に入れておく。JS は、言語が変わったときと、
 // 小窓に写されて id が外れたときだけ描き直す（容器の data-design-flow-rendered="ja" で見分ける）。
 // 素朴体験の図（design-flow-naive.json・正本 NAIVE-FLOW.md）は、印 <!--design-flow:naive-->…<!--/design-flow:naive--> に同じく入れる（id は dfn-。2026-12-09）。
+// デザインフローの作り方の図（design-flow-make.json。正本はこの JSON）は、印 <!--design-flow:make-->…<!--/design-flow:make--> に同じく入れる（id は dfm-。2026-12-25）。
 // 独立ページ（reader/design-flow.html）のリンクの一覧も、印 design-flow:links で同じく作る。desc の印も使えるが、独立ページの「図の読み方」は正本の md に「です・ます」で書く（2026-12-09）。
 // リンク先は、置き場のページからの相対の道にする（HOME は reader/…、読み物は ../reader/…）。
 // 読み物の md を直したら、続けて python3 pd/scripts/build-reader-lp.py で HTML を作り直す（この --check は両方を見る）。
@@ -28,6 +29,8 @@ const FILES = [
     { file: 'pd/reader/susumekata.html', prefix: '../' },
     { file: 'pd/knowledge/research/design-flow/READER-design-flow.md', prefix: '../' },
     { file: 'pd/reader/design-flow.html', prefix: '../' },
+    { file: 'pd/knowledge/research/asis-tobe-loops/READER-asis-tobe-loops.md', prefix: '../' },
+    { file: 'pd/reader/asis-tobe-loops.html', prefix: '../' },
 ];
 
 // design-flow.js は読み込むと図を据えに行くので、据える先の無い document を置いてから読む
@@ -39,6 +42,7 @@ globalThis.document = {
 const mod = await import(pathToFileURL(path.join(pd, 'src/ui/design-flow.js')).href);
 const data = JSON.parse(readFileSync(path.join(pd, 'src/content/design-flow.json'), 'utf8'));
 const naive = JSON.parse(readFileSync(path.join(pd, 'src/content/design-flow-naive.json'), 'utf8'));
+const make = JSON.parse(readFileSync(path.join(pd, 'src/content/design-flow-make.json'), 'utf8'));
 const siteRoot = pathToFileURL(pd + '/').href;
 
 function esc(value) {
@@ -63,6 +67,7 @@ const BLOCKS = {
     desc: () => `<p>${esc(data.desc.ja)}</p>`,
     links: (prefix) => linkList(prefix),
     naive: (prefix) => drawStatic(prefix, naive, 'dfn-'),
+    make: (prefix) => drawStatic(prefix, make, 'dfm-'),
 };
 
 function fill(text, prefix) {
@@ -82,11 +87,11 @@ for (const { file, prefix } of FILES) {
     const text = readFileSync(full, 'utf8');
     const { out, count } = fill(text, prefix);
     if (!count) {
-        stale.push(`${file}：印 <!--design-flow:static--> が見つからない`);
+        stale.push(`${file}：印 <!--design-flow:…--> が見つからない`);
         continue;
     }
     if (out === text) continue;
-    if (check) stale.push(`${file}：図の写しが design-flow.json と食い違う`);
+    if (check) stale.push(`${file}：図の写しが JSON と食い違う`);
     else {
         writeFileSync(full, out);
         console.log(`書いた：${file}`);

@@ -202,6 +202,8 @@ export const TRANSLATIONS = {
       'このサイトでは、対象・射程・領域で枠を決め（<a href="./reader/theory-frame.html">プロジェクトデザイン論の枠</a>）、その中の動きをプロジェクトデザインのフローの図にまとめています。',
     "overview.flow.title": "プロジェクトデザインのフロー",
     "overview.flow.cap": "自分（頭・心・身体）から、作業（現状を分析する・構想する・設計する・実行する）を通って、外部・環境へ出る流れです。上に駆動源があります。円と箱は Being・状態・資源、矢印は Doing・振る舞い・変化です。緑のラベルはサイトのページで、押すと開きます。",
+    "overview.make.title": "デザインフローの作り方",
+    "overview.make.cap": "上のフローそのものを、どう作るかの流れです。赤い四つの箱が作る人のすること、金の点線が、くくれない・つなげないときに戻る道です。",
     "overview.naive.title": "pjdhiro の素朴体験",
     "repo.gairon": "プロジェクトデザイン概論",
     "repo.gaironDesc":
@@ -681,6 +683,8 @@ export const TRANSLATIONS = {
       'On this site, we set the frame with the objects, scope, and domain (see <a href="./reader/theory-frame.html">the frame of the project design theory</a>, in Japanese), and draw the movement within it in the figure of the flow of project design.',
     "overview.flow.title": "The flow of project design",
     "overview.flow.cap": "The flow runs from the self (head, heart, and body) through the work (analyze, envision, design, execute) out to the external environment. The driving source sits above. Circles and boxes are Being / state / resource; arrows are Doing / behavior / change. Green labels are pages on this site; click to open them.",
+    "overview.make.title": "How to make a design flow",
+    "overview.make.cap": "This is how the flow above is itself made. The four red boxes are what the maker does; the dashed gold lines lead back when something cannot be enclosed or connected.",
     "overview.naive.title": "pjdhiro's naive experience",
     "repo.gairon": "Introduction to Project Design",
     "repo.gaironDesc":

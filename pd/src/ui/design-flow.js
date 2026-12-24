@@ -12,8 +12,10 @@
 // 静的な写し：検索エンジンと AI が読めるように、置き場には日本語の図を先に入れておく（容器に data-design-flow-rendered="ja"）。
 // 作るのは pd/scripts/build-design-flow-static.mjs で、JSON を直したら回す（食い違うと check.sh が止める）。
 // この JS は、言語が違うときと、小窓に写されて id が外れたとき（矢印の印が引けない）だけ描き直す。
-// 図は二枚（2026-12-09）：data-design-flow（値なし）はプロジェクトデザインのフロー（design-flow.json）、
+// 図は三枚：data-design-flow（値なし）はプロジェクトデザインのフロー（design-flow.json）、
 // data-design-flow="naive" は同じ骨格に pjdhiro の見方を置いた素朴体験の図（design-flow-naive.json）。
+// data-design-flow="make" は、デザインフローの作り方の図（design-flow-make.json・2026-12-25）。形と矢印ごとに色（c）と点線（dash）を持ち、
+// 縦長で小さいので、幅を maxWidth までにし、「拡大する」ボタンは置かない（noZoom）。
 // JSON の文字に q（pjdhiro の言葉）があれば、小窓では概要の前にその言葉を札（ql）付きで出す。行き先の # より前で概要を引く。
 // 「拡大する」ボタン：容器のすぐ前に一つだけ JS で置く（容器の中は描き直しで消えるため。JS の無い画面には出さない）。
 // 押すとウィンドウいっぱいのモーダルで図を開き、その中でも図のリンク（概要のモーダル）が効く（2026-12-09）。
@@ -27,6 +29,7 @@ export { loadPageSummaries };
 const DATA_URLS = {
     '': new URL('../content/design-flow.json', import.meta.url),
     naive: new URL('../content/design-flow-naive.json', import.meta.url),
+    make: new URL('../content/design-flow-make.json', import.meta.url),
 };
 const SITE_ROOT = new URL('../../', import.meta.url);
 const BE = 'var(--df-be, #2563b8)';
@@ -36,6 +39,14 @@ const LN = 'var(--df-ln, #1f7a4d)';
 // リンクの札を前景の色（--df-fg。既定はサイトの --gold）と太字で、地の色の縁取り（--df-halo）を付けて上に描く。focus の無い図は今までどおり。
 const FG = 'var(--df-fg, var(--gold, #8a7040))';
 const HALO = 'var(--df-halo, #fff)';
+
+// 形・矢印・文字に c（色の名）があるときの色。サイトの色の変数を使う（作り方の図）
+const TONE = {
+    ink: 'var(--ink, #0f172a)',
+    coral: 'var(--coral, #b04050)',
+    gold: 'var(--gold, #8a7040)',
+    plum: 'color-mix(in srgb, var(--navy, #2e3a6e) 50%, var(--coral, #b04050))',
+};
 
 const dataPromises = {};
 let instance = 0;
@@ -82,7 +93,9 @@ function shapeSvg(shape) {
     if (shape.t === 'circle') {
         return `<circle cx="${shape.cx}" cy="${shape.cy}" r="${shape.r}" ${SHAPE_STYLE.circle}${dash}/>`;
     }
-    const style = SHAPE_STYLE[shape.role] || SHAPE_STYLE.box;
+    const tone = TONE[shape.c];
+    const style = tone ? `fill="color-mix(in srgb, ${tone} 8%, var(--white, #fff))" stroke="${tone}" stroke-width="1.6"`
+        : SHAPE_STYLE[shape.role] || SHAPE_STYLE.box;
     return `<rect x="${shape.x}" y="${shape.y}" width="${shape.w}" height="${shape.h}" rx="${shape.rx || 0}" ${style}${dash}/>`;
 }
 
@@ -103,7 +116,8 @@ function textSvg(item, lang, focus) {
         item.a ? `text-anchor="${item.a}"` : '',
         opacity != null ? `opacity="${opacity}"` : '',
         fg ? `fill="${FG}" stroke="${HALO}" stroke-width="3" stroke-linejoin="round" paint-order="stroke"`
-            : item.href || item.role === 'sample' ? `fill="${LN}"` : 'fill="currentColor"',
+            : item.href || item.role === 'sample' ? `fill="${LN}"`
+                : TONE[item.c] ? `fill="${TONE[item.c]}"` : 'fill="currentColor"',
     ].filter(Boolean).join(' ');
     // 欄の <br> で行を分ける（長いラベルを骨格を変えずに収める。2026-12-10）
     const lines = pick(item, lang).split('<br>');
@@ -122,12 +136,14 @@ export function renderDesignFlow(container, data, lang = document.documentElemen
     const title = pick(data.title, lang);
     const desc = pick(data.desc, lang);
     const arrows = data.arrows.map((arrow) =>
-        `<path d="${esc(arrow.d)}" fill="none" stroke="${DO}" stroke-width="${arrow.w || 1.5}" marker-end="url(#${id}-ah)"/>`
+        `<path d="${esc(arrow.d)}" fill="none" stroke="${TONE[arrow.c] || DO}" stroke-width="${arrow.w || 1.5}"${arrow.dash ? ` stroke-dasharray="${esc(arrow.dash)}"` : ''} marker-end="url(#${id}-ah${TONE[arrow.c] ? `-${arrow.c}` : ''})"/>`
     ).join('');
-    const svg = `<svg class="df-svg" viewBox="${vx} ${vy} ${vw} ${vh}" role="img" aria-labelledby="${id}-t ${id}-d" style="display:block;width:100%;min-width:${data.minWidth || 600}px;height:auto">`
+    const tones = [...new Set(data.arrows.map((arrow) => arrow.c).filter((c) => TONE[c]))];
+    const markers = tones.map((c) => `<marker id="${id}-ah-${c}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0L10,5L0,10z" fill="${TONE[c]}"/></marker>`).join('');
+    const svg = `<svg class="df-svg" viewBox="${vx} ${vy} ${vw} ${vh}" role="img" aria-labelledby="${id}-t ${id}-d" style="display:block;width:100%;min-width:${data.minWidth ?? 600}px;${data.maxWidth ? `max-width:${data.maxWidth};margin:0 auto;` : ''}height:auto">`
         + `<title id="${id}-t">${esc(title)}</title><desc id="${id}-d">${esc(desc)}</desc>`
         + `<style>.df-link:hover text,.df-link:focus text{text-decoration:underline}.df-link:focus{outline:none}.df-link:focus-visible text{text-decoration:underline;text-decoration-thickness:2px}</style>`
-        + `<defs><marker id="${id}-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="${DO}"/></marker></defs>`
+        + `<defs><marker id="${id}-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="${DO}"/></marker>${markers}</defs>`
         + (data.focus
             ? `<g opacity="${data.focus.base}">${data.shapes.map(shapeSvg).join('')}${arrows}</g>`
                 + data.texts.filter((item) => !item.href).map((item) => textSvg(item, lang, data.focus)).join('')
@@ -330,7 +346,7 @@ export async function mountDesignFlows(root = document) {
                 bound.add(container);
                 container.addEventListener('click', onFlowClick);
             }
-            ensureZoomButton(container);
+            if (!sets[flowName(container)].noZoom) ensureZoomButton(container);
             if (container.dataset.designFlowRendered !== lang || !container.querySelector('marker[id]')) renderDesignFlow(container, sets[flowName(container)], lang);
         }
     };
