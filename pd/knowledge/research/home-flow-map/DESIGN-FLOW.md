@@ -9,7 +9,7 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 - 文字の前後の空白を残したい欄は、`` ` `` で囲む（囲みは JSON に入らない）。
 - 座標は図の中の点（左上が 0。幅 880・高さ 710）。空の欄は、描く JS の既定の値になる。
 - 文字とリンクの表の列：x・y は文字の位置、xEn は英語の画面だけの x。字は文字の大きさ、英字は英語の画面だけの大きさ。太さは文字の太さ（700 が太字）。寄せは start（既定）・middle・end。淡さは 0〜1。役の sample は凡例の見本。鍵は、ほかの図（自他と認知の円に重ねた図など）がこの語を引くための名で、この図の見た目には効かない（2026-12-12）。行き先（サイトの根から見たページ）を書いた行は緑のリンクになり、押すとまずモーダルで行き先の概要を見せる。
-- 図の語（2026-12-10・pjdhiro）：凡例は Being・状態・資源／Doing・振る舞い・変化、自分の段は入力・処理・出力（投入・活動・産出）、環境から自分へは変化・イベント、枠は作業（中にフィードバック・改善の矢印とメタ〔再帰・入れ子〕の注記）、作業へは要求・環境へは応答、外部・環境、全体（システム）。英語は対応する短い語。
+- 図の語（2026-12-10・pjdhiro）：凡例は Being・状態・資源／Doing・振る舞い・変化、自分の段は入力・処理・出力（投入・活動・産出）、環境から自分へは変化・イベント、枠は作業（中にフィードバック・改善の矢印と入れ子〔フローで、フローを直す〕の注記）、作業へは要求・環境へは応答、外部・環境、全体（システム）。英語は対応する短い語。
 - 置き方の決まり（どのページを図に置くか、どこに置くか）は、`pd/index.html` の `<head>` のコメント「HOME の組み立ての決まり」の流れの図の段にある。
 
 ## 図の設定
@@ -18,8 +18,8 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 - minWidth：600
 - 題（日本語）：プロジェクトデザインのフロー
 - 題（英語）：The flow of project design
-- 説明（日本語）：プロジェクトデザインのフローの図。自分の枠では、入力・処理・出力（投入・活動・産出）の段ごとに頭・心・身体の三つの円が重なり、段から次の段へ三本の矢印が進む。外部・環境からの変化・イベントは、自分にも作業にも入る（作業へは要求として）。自分の出力は作業（現状を分析する・構想する・設計する・実行する）へ進み、そこから応答として環境へ出る。作業の中では、実行から設計へ、また現状の分析へ、フィードバック・改善の矢印が戻る。作業の中には、同じ流れが入れ子に入る（メタ。再帰・入れ子）。上に駆動源があり、駆動源が Love の場合が Love駆動開発。環境と自分は同じ高さの枠で、あいだの下の端に、創造とはなどの全体（システム）を横断する見方を置く。円と箱は Being・状態・資源、矢印は Doing・振る舞い・変化。緑のラベルはサイトのページへのリンク。
-- 説明（英語）：The flow of project design. Inside the self, the three circles of head, heart, and body overlap at each stage of input, processing, and output (inputs, activities, outputs), and three arrows lead from one stage to the next. Changes and events from the external environment reach both the self and the work (the work receives them as requests). The self's output goes to the work (analyze, envision, design, execute), which sends a response to the environment. Inside the work, feedback / improvement arrows return from execute to design and to analyze. The same flow nests inside the work (meta: recursion, nesting). Above sits the driving source; when it is Love, the whole is Love-Driven Dev. The self and the environment are frames of the same height, and at the bottom edge between them sit views that cross the whole (system), such as creation. Circles and boxes are Being / state / resource; arrows are Doing / behavior / change. Green labels link to pages on this site.
+- 説明（日本語）：プロジェクトデザインのフローの図。自分の枠では、入力・処理・出力（投入・活動・産出）の段ごとに頭・心・身体の三つの円が重なり、段から次の段へ三本の矢印が進む。外部・環境からの変化・イベントは、自分にも作業にも入る（作業へは要求として）。自分の出力は作業（現状を分析する・構想する・設計する・実行する）へ進み、そこから応答として環境へ出る。作業の中では、実行から設計へ、また現状の分析へ、フィードバック・改善の矢印が戻る。作業の中には、同じ流れが入れ子に入る（フローで、フローを直す）。上に駆動源があり、駆動源が Love の場合が Love駆動開発。環境と自分は同じ高さの枠で、あいだの下の端に、創造とはなどの全体（システム）を横断する見方を置く。円と箱は Being・状態・資源、矢印は Doing・振る舞い・変化。緑のラベルはサイトのページへのリンク。
+- 説明（英語）：The flow of project design. Inside the self, the three circles of head, heart, and body overlap at each stage of input, processing, and output (inputs, activities, outputs), and three arrows lead from one stage to the next. Changes and events from the external environment reach both the self and the work (the work receives them as requests). The self's output goes to the work (analyze, envision, design, execute), which sends a response to the environment. Inside the work, feedback / improvement arrows return from execute to design and to analyze. The same flow nests inside the work (the flow improves the flow). Above sits the driving source; when it is Love, the whole is Love-Driven Dev. The self and the environment are frames of the same height, and at the bottom edge between them sit views that cross the whole (system), such as creation. Circles and boxes are Being / state / resource; arrows are Doing / behavior / change. Green labels link to pages on this site.
 
 ## 形
 
@@ -36,10 +36,10 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 | circle |  |  |  |  |  |  | 294 | 431 | 34 |
 | circle |  |  |  |  |  |  | 270 | 465 | 34 |
 | rect | box | 595 | 309 | 127 | 230 | 8 |  |  |  |
-| rect | box | 602 | 323 | 96 | 32 | 6 |  |  |  |
-| rect | box | 602 | 377 | 96 | 32 | 6 |  |  |  |
-| rect | box | 602 | 431 | 96 | 32 | 6 |  |  |  |
-| rect | box | 602 | 485 | 96 | 32 | 6 |  |  |  |
+| rect | box | 602 | 317 | 96 | 32 | 6 |  |  |  |
+| rect | box | 602 | 371 | 96 | 32 | 6 |  |  |  |
+| rect | box | 602 | 425 | 96 | 32 | 6 |  |  |  |
+| rect | box | 602 | 479 | 96 | 32 | 6 |  |  |  |
 | rect | frame | 800 | 40 | 56 | 616 | 12 |  |  |  |
 | rect | box | 582 | 62 | 136 | 64 | 8 |  |  |  |
 | rect | legend | 26 | 666 | 22 | 14 | 3 |  |  |  |
@@ -54,11 +54,11 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 | `M246 345 V393` |  |  |
 | `M294 345 V393` |  |  |
 | `M270 379 V427` |  |  |
-| `M650 357 V374` |  |  |
-| `M650 411 V428` |  |  |
-| `M650 465 V482` |  |  |
-| `M626 483 V466` |  | フィードバック・改善（作業の中で、実行から設計へ） |
-| `M700 501 H714 V339 H701` |  | フィードバック・改善（作業の中で、実行から現状の分析へ） |
+| `M650 351 V368` |  |  |
+| `M650 405 V422` |  |  |
+| `M650 459 V476` |  |  |
+| `M626 477 V460` |  | フィードバック・改善（作業の中で、実行から設計へ） |
+| `M700 495 H714 V333 H701` |  | フィードバック・改善（作業の中で、実行から現状の分析へ） |
 | `M796 186 H332` | 2 | 環境からの入力（自分へ） |
 | `M650 186 V305` | 2 | 環境からの入力（作業へ・要求） |
 | `M690 128 V183` | 2 | 駆動源から入力へ |
@@ -125,11 +125,11 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 | 日本語 | 英語 | 行き先 | x | y | xEn | 字 | 英字 | 太さ | 寄せ | 淡さ | 役 | 鍵 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 作業 | Work |  | 650 | 551 |  | 12 | 11 | 700 | middle |  |  | work |
-| 現状を分析する | Analyze |  | 650 | 344 |  | 12 | 11 | 700 | middle |  |  | analyze |
-| 構想する | Envision |  | 650 | 398 |  | 12 | 11 | 700 | middle |  |  | envision |
-| 設計する | Design |  | 650 | 452 |  | 12 | 11 | 700 | middle |  |  | design |
-| 実行する | Execute |  | 650 | 506 |  | 12 | 11 | 700 | middle |  |  | execute |
-| メタ（再帰・入れ子） | Meta (nesting) |  | 650 | 532 |  | 9 |  |  | middle | 0.85 |  |  |
+| 現状を分析する | Analyze |  | 650 | 338 |  | 12 | 11 | 700 | middle |  |  | analyze |
+| 構想する | Envision |  | 650 | 392 |  | 12 | 11 | 700 | middle |  |  | envision |
+| 設計する | Design |  | 650 | 446 |  | 12 | 11 | 700 | middle |  |  | design |
+| 実行する | Execute |  | 650 | 500 |  | 12 | 11 | 700 | middle |  |  | execute |
+| 入れ子<br>（フローで、フローを直す） | Nesting: the flow<br>improves the flow |  | 658 | 523 |  | 9 |  |  | middle | 0.85 |  |  |
 | フィードバック・<br>改善 | Feedback /<br>improvement |  | 591 | 474 |  | 9 |  |  | end |  |  |  |
 | 構想とは↗ | Envisioning↗ | reader/kousou.html | 590 | 414 |  | 10 |  |  | end |  |  |  |
 | デザインとは↗ | Design↗ | reader/design.html | 590 | 428 |  | 10 |  |  | end |  |  |  |

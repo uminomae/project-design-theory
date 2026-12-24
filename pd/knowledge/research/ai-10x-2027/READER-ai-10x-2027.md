@@ -233,8 +233,8 @@ pjdhiro は、元記事の中で、この二つの節をいちばん重要と見
 作り方を作る、という AI の当て方は、フローの図の入れ子に当たります。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/design-flow.html#作業の中の入れ子メタ">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインのフロー：作業の中の入れ子（メタ）</span><span class="reader-linkcard__sub">やり方そのものにもフィードバックする入れ子と、下の端の全体（システム）。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-flow.html#作業の中の入れ子メタ</span></span>
+<a class="reader-linkcard glow-link" href="../reader/design-flow.html#作業の中の入れ子">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインのフロー：作業の中の入れ子</span><span class="reader-linkcard__sub">やり方そのものにもフィードバックする入れ子と、下の端の全体（システム）。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-flow.html#作業の中の入れ子</span></span>
 </a>
 </div>
 

@@ -142,8 +142,11 @@ def build(lang):
     # 2 溶け込む：自分と環境の境の、入力の矢印の上
     o.append(f'<rect x="507" y="160" width="14" height="52" rx="7" fill="{VW}" fill-opacity="0.16" stroke="{VW}" stroke-width="1.2"/>')
     o += badge(514, 158, "2")
+    # 作業の箱の中の段の位置は骨格から取る（骨格を動かしても、重ねた枠がずれない。2026-12-25）
+    steps = [s["y"] for s in d["shapes"] if s["t"] == "rect" and s["x"] == 602]
+    ya, yb, ye4 = steps[0], steps[1], steps[-1] + 32
     # 対処がかかる作業の段（構想する〜実行する）
-    o.append(f'<rect x="598" y="371" width="104" height="150" rx="8" fill="none" stroke="{VW}" stroke-width="1.6" stroke-dasharray="5 3"/>')
+    o.append(f'<rect x="598" y="{yb - 6}" width="104" height="{ye4 - yb + 8}" rx="8" fill="none" stroke="{VW}" stroke-width="1.6" stroke-dasharray="5 3"/>')
     # 骨格の矢印と文字（背景として薄く）
     o.append(f'<g opacity="{BG_OP}">')
     for a in d["arrows"]:
@@ -161,12 +164,12 @@ def build(lang):
     o += text(26, 78, 10, t["self_note"], fill=AC, weight=600)
     o += text(828, 214, 12 if lang == "ja" else 10, t["other"], "middle", 700, fill=VW)
     # 現状を分析する：囲みと太い矢印
-    o.append(f'<rect x="599" y="320" width="102" height="38" rx="8" fill="none" stroke="{AC}" stroke-width="2.5"/>')
-    o.append(f'<path d="M444 339 H590" fill="none" stroke="{AC}" stroke-width="5" marker-end="url(#ahp)"/>')
-    o += text(517, 330, 11, t["page"], "middle", 700, fill=AC)
+    o.append(f'<rect x="599" y="{ya - 3}" width="102" height="38" rx="8" fill="none" stroke="{AC}" stroke-width="2.5"/>')
+    o.append(f'<path d="M444 {ya + 16} H590" fill="none" stroke="{AC}" stroke-width="5" marker-end="url(#ahp)"/>')
+    o += text(517, ya + 7, 11, t["page"], "middle", 700, fill=AC)
     # 対処：作業の段（点線の囲み）の右の、出力の手前に添える
-    o.append(f'<path d="M703 396 H724" stroke="{VW}" stroke-width="1.6" stroke-dasharray="3 2"/>')
-    o += text(728, 394, 10 if lang == "ja" else 9, "<br>".join(t["resp"]), weight=700, fill=VW)
+    o.append(f'<path d="M703 {yb + 19} H724" stroke="{VW}" stroke-width="1.6" stroke-dasharray="3 2"/>')
+    o += text(728, yb + 17, 10 if lang == "ja" else 9, "<br>".join(t["resp"]), weight=700, fill=VW)
     # 見方の凡例（自分の枠の下の空き）
     y = 528
     for n, body in t["legend"]:
