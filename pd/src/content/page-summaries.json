@@ -2962,6 +2962,10 @@
   },
   "reader/project-pattern-facade.html": {
    "title": "プロジェクトのデザインパターン：ファサード",
+   "image": "assets/img/project-pattern-facade-steps.svg",
+   "alt": "五つの手順の見取り図。一、重要なことを丸で囲む。二、関係を線で結ぶ。三、線に関係の名前を付ける。四、くり返して、隠れていた丸を足す。五、線の集まる所を上へ持ち上げ、横の線はリンクで残す。使った人が迷ったら、一か二へ戻る。",
+   "w": 640,
+   "h": 825,
    "overview": [
     {
      "label": "問い",
