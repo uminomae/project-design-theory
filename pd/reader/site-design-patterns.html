@@ -105,14 +105,14 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/READER-site-design-patterns.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>このサイトで、デザインパターンはどこでどのように使われているか <span class="reader-version" data-reader-version="1.016" title="版。直すたびに 0.001 上がります">ver. 1.016</span></h1>
+                <h1>このサイトで、デザインパターンはどこでどのように使われているか <span class="reader-version" data-reader-version="1.017" title="版。直すたびに 0.001 上がります">ver. 1.017</span></h1>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="sdp-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いに Claude がページとプログラムを調べて答え、デザインパターンとこのサイトをつなぎ、パターンの名前でこのサイトの作りを読み替えています。</p>
 <p>問い：このサイトで、デザインパターンはどこでどのように使われているのでしょうか。</p>
 <p>今のところの答え：書き手は、コンテンツの整理とプログラムの二つで使っています。読者は、心や創造にくり返し出てくるものと、プロジェクトの進め方を設計する手順を、名前の付いた形で読めます。</p>
-<p>骨格：混ざりやすい三つの視点を分け、23 の一覧を置いてから、コンテンツの整理・プログラム・論とやり方の順に実物を見て、収まらない所へ進みます。</p>
+<p>骨格：23 の一覧を先に置き、混ざりやすい三つの視点の見分け方を例でたどってから、コンテンツの整理・プログラム・論とやり方の順に実物を見て、収まらない所へ進みます。</p>
 </div>
 
 <p>デザインパターンそのものの説明と来歴は、別のページにあります。</p>
@@ -137,46 +137,13 @@
 </div>
 
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
-<details class="sec" id="混ざりやすい三つの視点" open><summary><h2 class="sec-h2">混ざりやすい、三つの視点</h2></summary><div class="secbody">
+<details class="sec" id="23-のパターンの一覧" open><summary><h2 class="sec-h2">23 のパターンの一覧</h2></summary><div class="secbody">
 
 
-<p><a id="sdp-views"></a>つながりのある二枚のページから見ていきます。「<a href="shape-of-debt.html">負債の形とは</a>」と、「<a href="debt-shapes.html">負債の形を、技術・経営・心・理解に当てる</a>」です。この二枚ができるまでを、順にたどります。</p>
-<h3 id="分けてつなぐ①">分けて、つなぐ（①）</h3>
-<p>はじめは、一枚のページに、二つの話が入っていました。「後に回した差が積もり、圧のかかる場面で表に出る」という形の話と、技術・経営・心などの五つの論が、それぞれ何と言っているかの話です。混ざっていると、形だけを知りたい人も、五つの論を全部読むことになります。</p>
-<p>そこで、形の話を「負債の形とは」に分けました。</p>
-<p>分けただけでは、形と五つの論のつながりが切れます。しかも、五つの論は、使う言葉が違います。技術の論は「利息」と言い、心の論は「固着」と言います。そのままでは並べられません。</p>
-<p>そこで、もう一枚の「当てる」ページが、間に入ります。「どこに積もるか」「いつ表に出るか」といった同じ欄を用意し、それぞれの論の言葉を、その欄に入れ直します。</p>
-<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>同じ欄</th><th>技術の論の言葉</th><th>心の論の言葉</th></tr></thead><tbody><tr><td data-label="同じ欄">どう積もるか</td><td data-label="技術の論の言葉">ずれたコードに使う時間が、利息になる</td><td data-label="心の論の言葉">満たされない欲求が、引き留める</td></tr><tr><td data-label="同じ欄">いつ表に出るか</td><td data-label="技術の論の言葉">量が過ぎて、手に負えなくなったとき</td><td data-label="心の論の言葉">ストレスの下で、前の段階へ戻るとき</td></tr></tbody></table></div></div></div>
+<p>23 のパターンを、三つの視点で並べます。誰が、何をするために使うかの違いです。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>視点</th><th>誰が、何をするか</th><th>例</th></tr></thead><tbody><tr><td data-label="視点"><b>① コンテンツの整理</b></td><td data-label="誰が、何をするか">書き手が、ページを分けて、つなぐ</td><td data-label="例"><a href="shelf-mind.html">心の動きの目次</a></td></tr><tr><td data-label="視点"><b>② プログラム</b></td><td data-label="誰が、何をするか">書き手が、原稿をページにして届ける仕組みを作る</td><td data-label="例">図を描く道具、検査の窓口</td></tr><tr><td data-label="視点"><b>③ 論とやり方</b></td><td data-label="誰が、何をするか">読者が、書いてあることを持って帰り、自分の場面で使う</td><td data-label="例"><a href="design-flow.html">プロジェクトデザインのフロー</a></td></tr></tbody></table></div></div></div>
 
-<p>口の形が違うものの間に入り、つながるようにする。これが、デザインパターンの Adapter の考え方です。形のページも、<a href="developmental-stages.html">自我の発達段階とは</a>のような論のページも、相手に合わせて書き換えずに済みます。</p>
-<p>ここで整理しているのは、コンテンツの置き場所とつなぎ方です。溜まった知識を、要る人が見つけて使えるように整える、ナレッジマネジメントの話です。これが①です。</p>
-<h3 id="切り取って持って帰ってもらう③">切り取って、持って帰ってもらう（③）</h3>
-<p>分けて残った「負債の形とは」には、読者に持って帰ってもらいたいものだけがあります。</p>
-<p>そのために、このページは、一つの職に二人を置いた会社の例から、会社の事情を外しています。残るのは、「何を先に得たか」「何を後に回したか」「いつ表に出るか」「どう返すか」といった問いと、「負債の形」という名前です。</p>
-<p>会社の話のままなら、ほかの場面では使いにくいままです。形だけになっていれば、たとえば、自分のプロジェクトで決めごとを先送りにしたときに、「これは負債の形かもしれない」と気づけます。</p>
-<p>くり返し起きることを切り取り、名前を付けて、人に渡す。デザインパターンの本がしていることと、よく似ています。パターンの形をしているのは、ページの置き方ではなく、書いてあることのほうです。これが③です。</p>
-<h3 id="原稿をページにして届ける②">原稿を、ページにして届ける（②）</h3>
-<p>ここまでで決まったのは、何をどこに書くかです。書いたものは、まだ文字だけの原稿（md）で、読者が開くページ（HTML）になっていません。</p>
-<p>原稿がページになるまでには、組み立てのプログラムと、AI と作業するときの決まりと道具（ハーネス）が働きます。「負債の形とは」では、次の順でした。</p>
-<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>順</th><th>「負債の形とは」で起きること</th><th>同じ形のパターン</th></tr></thead><tbody><tr><td data-label="順">1</td><td data-label="「負債の形とは」で起きること">原稿に置いた「始まり」「成り行き」「返し方」の三行の印を読み解き、冒頭の図を描く</td><td data-label="同じ形のパターン">Interpreter</td></tr><tr><td data-label="順">2</td><td data-label="「負債の形とは」で起きること">原稿とひな形を渡すと、ほかのページと同じ手順で、ページができる</td><td data-label="同じ形のパターン">Builder</td></tr><tr><td data-label="順">3</td><td data-label="「負債の形とは」で起きること">出来たページに、概要の枠などを重ねる</td><td data-label="同じ形のパターン">Decorator</td></tr><tr><td data-label="順">4</td><td data-label="「負債の形とは」で起きること">窓口を一つ呼ぶと、リンク切れなどの検査が、まとめて動く</td><td data-label="同じ形のパターン">Facade</td></tr><tr><td data-label="順">5</td><td data-label="「負債の形とは」で起きること">記録する前に、三つの門が順に確かめる</td><td data-label="同じ形のパターン">当たるものは無い</td></tr></tbody></table></div></div></div>
-
-<p>この手順は、ページに負債の話が書いてあっても、心の話が書いてあっても変わりません。中身ではなく、プログラムの部品とその働き方の話です。コーディングの話で、これが②です。</p>
-<h3 id="三つを並べる">三つを、並べる</h3>
-<p>章の順に並べると、次のようになります。</p>
-<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>視点</th><th>誰が、何をするか</th><th>この二枚では</th></tr></thead><tbody><tr><td data-label="視点"><b>① コンテンツの整理</b></td><td data-label="誰が、何をするか">書き手が、ページを分けて、つなぐ</td><td data-label="この二枚では">形の話を分け、<a href="debt-shapes.html">当てるページ</a>が五つの論とつなぐ</td></tr><tr><td data-label="視点"><b>② プログラム</b></td><td data-label="誰が、何をするか">書き手が、原稿をページにして届ける仕組みを作る</td><td data-label="この二枚では">印から図を描き、組み立て、確かめる</td></tr><tr><td data-label="視点"><b>③ 論とやり方</b></td><td data-label="誰が、何をするか">読者が、書いてあることを持って帰り、自分の場面で使う</td><td data-label="この二枚では"><a href="shape-of-debt.html">負債の形</a>という名前と、問いを持って帰る</td></tr></tbody></table></div></div></div>
-
-<p>このサイトは、プロジェクトの設計の仕方を伝えるガイドで、そのガイドも設計されています。設計の仕方のガイドを設計しているので、「設計」や「パターン」が、作る側の話にも、書いてあることの話にも出てきます。</p>
-<h3 id="①と③の境界線">①と③の境界線</h3>
-<p>いちばん混ざりやすいのは、①と③です。どちらも、プログラムではなく、ページの話だからです。</p>
-<p>境界線は、<strong>このサイトを離れても使えるか</strong>に引きます。</p>
-<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th></th><th>① コンテンツの整理</th><th>③ 論とやり方</th></tr></thead><tbody><tr><td data-label="">パターンの形をしているもの</td><td data-label="① コンテンツの整理">置き方と、つなぎ方</td><td data-label="③ 論とやり方">書いてあること</td></tr><tr><td data-label="">使う人</td><td data-label="① コンテンツの整理">書き手。このサイトを整理するのに使う</td><td data-label="③ 論とやり方">読者。自分のプロジェクトで使う</td></tr><tr><td data-label="">サイトを離れると</td><td data-label="① コンテンツの整理">残らない。並べるページが無ければ、目次は働かない</td><td data-label="③ 論とやり方">残る。覚えておけば、ほかの場面で使える</td></tr><tr><td data-label="">Facade の例</td><td data-label="① コンテンツの整理"><a href="shelf-mind.html">心の動きの目次</a>。たくさんのページへの入口</td><td data-label="③ 論とやり方"><a href="design-flow.html#図の読み方">プロジェクトデザインのフロー</a>。込み入った営みへの入口</td></tr></tbody></table></div></div></div>
-
-<p>同じ Facade でも、目次はこのサイトの中でだけ入口になり、フローは、読者が自分のプロジェクトを見るときにも入口になります。</p>
-<p>負債の形を別のページに分けたのも、この線に沿っています。分けていないページでは、一枚が①と③の両方に当たることもあります。</p>
-</div></details><details class="sec" id="23-のパターンの一覧" open><summary><h2 class="sec-h2">23 のパターンの一覧</h2></summary><div class="secbody">
-
-
-<div><p>①②③の番号は、前の章の三つの視点です。①はコンテンツの整理、②はプログラム、③は論とやり方を指します。</p><p>23 のうち、使っているものが 21、一部だけ重なるものが 2 です。パターンの名は下の説明へ、事例はその箇所へつながります。プログラムへのリンクは、2026 年 12 月 24 日の版の、その行を開きます。</p></div>
+<div><p>23 のうち、使っているものが 21、一部だけ重なるものが 2 です。パターンの名は下の説明へ、事例はその箇所へつながります。プログラムへのリンクは、2026 年 12 月 24 日の版の、その行を開きます。</p></div>
 
 <h3 id="使っている-21">使っている 21</h3>
 <div><p>一つのパターンを、さまざまな箇所で使っています。たとえば Facade と Strategy は、三つの視点のどれにもあります。欄の終わりの「違う所」は、パターンの定義と違う所です。</p><p>Facade と、①の Adapter は、設計で名を当てると決めてあるものです。ほかは、名は当てていませんが、同じ形で動いています。</p></div>
@@ -281,6 +248,42 @@
 <h3 id="一部だけ重なる-2">一部だけ重なる 2</h3>
 <div><p>同じ所はありますが、「使っている」と言うと、取り違えやすいものです。</p><div class="tablefit ks-stack cases four"><div class="tablewrap"><table><thead><tr><th>パターン（ねらい）</th><th>① コンテンツの整理</th><th>② プログラム</th><th>③ 論とやり方</th></tr></thead><tbody><tr><td data-label="パターン（ねらい）"><a href="#論の中身が23-のパターンと似て見える所">State</a>（中の状態が変わると、振る舞いも変わる）</td><td data-label="① コンテンツの整理">—</td><td data-label="② プログラム">点検の<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/.githooks/pre-commit#L27-L44">印の有無と古さ</a>で、門の答えが変わる<br>違う所：一つの門の中で確かめる</td><td data-label="③ 論とやり方"><a href="creation-framework.html#五つの語と当てはめるときの見極め">創造の5段階</a>。どの語で見えるかで、問いが変わる<br>違う所：五つが同時に走る</td></tr><tr><td data-label="パターン（ねらい）">Flyweight（共有して、たくさんの細かな物を支える）</td><td data-label="① コンテンツの整理">一か所に書いた<a href="stage-descriptions.html#stage-features">段階の特徴</a>を、<a href="debt.html#段階によってどう受け取られうるか">負債とは</a>などから呼ぶ<br>違う所：ねらいは、食い違いを防ぐこと</td><td data-label="② プログラム">一枚の図の中で、<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/uml_trunk.py#L401-L402">矢じりの形</a>を一度だけ書き、どの線からも<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/uml_trunk.py#L366">呼ぶ</a><br>違う所：数が少なく、軽くなるかは測っていない</td><td data-label="③ 論とやり方">—</td></tr></tbody></table></div></div></div>
 
+</div></details><details class="sec" id="混ざりやすい三つの視点" open><summary><h2 class="sec-h2">混ざりやすい、三つの視点</h2></summary><div class="secbody">
+
+
+<p><a id="sdp-views"></a>一覧の三つの欄は、混ざりやすいものです。見分け方を、つながりのある二枚のページでたどります。「<a href="shape-of-debt.html">負債の形とは</a>」と、「<a href="debt-shapes.html">負債の形を、技術・経営・心・理解に当てる</a>」です。この二枚ができるまでを、順にたどります。</p>
+<h3 id="分けてつなぐ①">分けて、つなぐ（①）</h3>
+<p>はじめは、一枚のページに、二つの話が入っていました。「後に回した差が積もり、圧のかかる場面で表に出る」という形の話と、技術・経営・心などの五つの論が、それぞれ何と言っているかの話です。混ざっていると、形だけを知りたい人も、五つの論を全部読むことになります。</p>
+<p>そこで、形の話を「負債の形とは」に分けました。</p>
+<p>分けただけでは、形と五つの論のつながりが切れます。しかも、五つの論は、使う言葉が違います。技術の論は「利息」と言い、心の論は「固着」と言います。そのままでは並べられません。</p>
+<p>そこで、もう一枚の「当てる」ページが、間に入ります。「どこに積もるか」「いつ表に出るか」といった同じ欄を用意し、それぞれの論の言葉を、その欄に入れ直します。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>同じ欄</th><th>技術の論の言葉</th><th>心の論の言葉</th></tr></thead><tbody><tr><td data-label="同じ欄">どう積もるか</td><td data-label="技術の論の言葉">ずれたコードに使う時間が、利息になる</td><td data-label="心の論の言葉">満たされない欲求が、引き留める</td></tr><tr><td data-label="同じ欄">いつ表に出るか</td><td data-label="技術の論の言葉">量が過ぎて、手に負えなくなったとき</td><td data-label="心の論の言葉">ストレスの下で、前の段階へ戻るとき</td></tr></tbody></table></div></div></div>
+
+<p>口の形が違うものの間に入り、つながるようにする。これが、デザインパターンの Adapter の考え方です。形のページも、<a href="developmental-stages.html">自我の発達段階とは</a>のような論のページも、相手に合わせて書き換えずに済みます。</p>
+<p>ここで整理しているのは、コンテンツの置き場所とつなぎ方です。溜まった知識を、要る人が見つけて使えるように整える、ナレッジマネジメントの話です。これが①です。</p>
+<h3 id="切り取って持って帰ってもらう③">切り取って、持って帰ってもらう（③）</h3>
+<p>分けて残った「負債の形とは」には、読者に持って帰ってもらいたいものだけがあります。</p>
+<p>そのために、このページは、一つの職に二人を置いた会社の例から、会社の事情を外しています。残るのは、「何を先に得たか」「何を後に回したか」「いつ表に出るか」「どう返すか」といった問いと、「負債の形」という名前です。</p>
+<p>会社の話のままなら、ほかの場面では使いにくいままです。形だけになっていれば、たとえば、自分のプロジェクトで決めごとを先送りにしたときに、「これは負債の形かもしれない」と気づけます。</p>
+<p>くり返し起きることを切り取り、名前を付けて、人に渡す。デザインパターンの本がしていることと、よく似ています。パターンの形をしているのは、ページの置き方ではなく、書いてあることのほうです。これが③です。</p>
+<h3 id="原稿をページにして届ける②">原稿を、ページにして届ける（②）</h3>
+<p>ここまでで決まったのは、何をどこに書くかです。書いたものは、まだ文字だけの原稿（md）で、読者が開くページ（HTML）になっていません。</p>
+<p>原稿がページになるまでには、組み立てのプログラムと、AI と作業するときの決まりと道具（ハーネス）が働きます。「負債の形とは」では、次の順でした。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>順</th><th>「負債の形とは」で起きること</th><th>同じ形のパターン</th></tr></thead><tbody><tr><td data-label="順">1</td><td data-label="「負債の形とは」で起きること">原稿に置いた「始まり」「成り行き」「返し方」の三行の印を読み解き、冒頭の図を描く</td><td data-label="同じ形のパターン">Interpreter</td></tr><tr><td data-label="順">2</td><td data-label="「負債の形とは」で起きること">原稿とひな形を渡すと、ほかのページと同じ手順で、ページができる</td><td data-label="同じ形のパターン">Builder</td></tr><tr><td data-label="順">3</td><td data-label="「負債の形とは」で起きること">出来たページに、概要の枠などを重ねる</td><td data-label="同じ形のパターン">Decorator</td></tr><tr><td data-label="順">4</td><td data-label="「負債の形とは」で起きること">窓口を一つ呼ぶと、リンク切れなどの検査が、まとめて動く</td><td data-label="同じ形のパターン">Facade</td></tr><tr><td data-label="順">5</td><td data-label="「負債の形とは」で起きること">記録する前に、三つの門が順に確かめる</td><td data-label="同じ形のパターン">当たるものは無い</td></tr></tbody></table></div></div></div>
+
+<p>この手順は、ページに負債の話が書いてあっても、心の話が書いてあっても変わりません。中身ではなく、プログラムの部品とその働き方の話です。コーディングの話で、これが②です。</p>
+<h3 id="三つを並べる">三つを、並べる</h3>
+<p>三つの視点を、この二枚に当てると、次のようになります。</p>
+<div><div class="tablefit cols-2 ks-stack"><div class="tablewrap"><table><thead><tr><th>視点</th><th>この二枚では</th></tr></thead><tbody><tr><td data-label="視点"><b>① コンテンツの整理</b></td><td data-label="この二枚では">形の話を分け、<a href="debt-shapes.html">当てるページ</a>が五つの論とつなぐ</td></tr><tr><td data-label="視点"><b>② プログラム</b></td><td data-label="この二枚では">印から図を描き、組み立て、確かめる</td></tr><tr><td data-label="視点"><b>③ 論とやり方</b></td><td data-label="この二枚では"><a href="shape-of-debt.html">負債の形</a>という名前と、問いを持って帰る</td></tr></tbody></table></div></div></div>
+
+<p>このサイトは、プロジェクトの設計の仕方を伝えるガイドで、そのガイドも設計されています。設計の仕方のガイドを設計しているので、「設計」や「パターン」が、作る側の話にも、書いてあることの話にも出てきます。</p>
+<h3 id="①と③の境界線">①と③の境界線</h3>
+<p>いちばん混ざりやすいのは、①と③です。どちらも、プログラムではなく、ページの話だからです。</p>
+<p>境界線は、<strong>このサイトを離れても使えるか</strong>に引きます。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th></th><th>① コンテンツの整理</th><th>③ 論とやり方</th></tr></thead><tbody><tr><td data-label="">パターンの形をしているもの</td><td data-label="① コンテンツの整理">置き方と、つなぎ方</td><td data-label="③ 論とやり方">書いてあること</td></tr><tr><td data-label="">使う人</td><td data-label="① コンテンツの整理">書き手。このサイトを整理するのに使う</td><td data-label="③ 論とやり方">読者。自分のプロジェクトで使う</td></tr><tr><td data-label="">サイトを離れると</td><td data-label="① コンテンツの整理">残らない。並べるページが無ければ、目次は働かない</td><td data-label="③ 論とやり方">残る。覚えておけば、ほかの場面で使える</td></tr><tr><td data-label="">Facade の例</td><td data-label="① コンテンツの整理"><a href="shelf-mind.html">心の動きの目次</a>。たくさんのページへの入口</td><td data-label="③ 論とやり方"><a href="design-flow.html#図の読み方">プロジェクトデザインのフロー</a>。込み入った営みへの入口</td></tr></tbody></table></div></div></div>
+
+<p>同じ Facade でも、目次はこのサイトの中でだけ入口になり、フローは、読者が自分のプロジェクトを見るときにも入口になります。</p>
+<p>負債の形を別のページに分けたのも、この線に沿っています。分けていないページでは、一枚が①と③の両方に当たることもあります。</p>
 </div></details><details class="sec" id="①-書き手がコンテンツを整理するために使う" open><summary><h2 class="sec-h2">① 書き手が、コンテンツを整理するために使う</h2></summary><div class="secbody">
 
 
