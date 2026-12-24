@@ -29,6 +29,7 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-1.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-cherny-12.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self.html",
@@ -415,6 +416,30 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-cherny-12.html",
+   "path": "pd/ai-collab/ai-cherny-12.html",
+   "title": "AI 協働状況のテスト：一人の repo の作業を、Claude Code を作った Boris Cherny の 12 項目に照らす | プロジェクトデザイン",
+   "lang": "ja",
+   "knowledgeType": "log",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "concept",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-uml.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html",
    "path": "pd/ai-collab/ai-collab-en.html",
    "title": "How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | Project Design",
@@ -645,6 +670,7 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-1.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-cherny-12.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self.html",
@@ -7242,6 +7268,7 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-1.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-cherny-12.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self.html",
@@ -7651,6 +7678,7 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-1.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-cherny-12.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self.html",

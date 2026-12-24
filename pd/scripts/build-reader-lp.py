@@ -779,6 +779,13 @@ PAGES = [
         "flow",
     ),
     (
+        # AI 協働状況のテスト：Boris Cherny の 12 項目（分類「AI 協働のやり方」のノート・カテゴリ テスト・工事中・2026-12-24）。日本語だけ
+        ROOT / "knowledge/research/ai-cherny-12/READER-ai-cherny-12.md",
+        ROOT / "scripts/reader-ai-cherny-12-template.html",
+        ROOT / "ai-collab/ai-cherny-12.html",
+        "flow",
+    ),
+    (
         # AI と理解負債（AI協働のやり方のノート・AI 10X のノートの 2・3 章から分けた・工事中・2026-12-19）
         ROOT / "knowledge/research/ai-comprehension-debt/READER-ai-comprehension-debt.md",
         ROOT / "scripts/reader-ai-comprehension-debt-template.html",
