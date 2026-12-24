@@ -14,7 +14,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>内発的動機は、面白くてしている状態を指す言葉でした。それが、立派な良い動機だけを指すように受け取られることがあります。同じように、もとの意味から、良い所だけが残った言葉は、ほかにもあるのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-<p>共感は、相手や物の中に自分の心を移し入れる働きの名前でした。カリスマは、英雄にも扇動家にも使う言葉でした。情熱は、憎しみや怒りも含む強い感情を指していました。いまは、どれも良いものとして語られることが多くなっています。創造性も、悪い目的に使われることが見過ごされがちです。</p>
+<p>共感は、相手や物の中に自分の心を移し入れる働きの名前でした。カリスマは、英雄にも扇動家にも使う言葉でした。情熱は、憎しみや怒りも含む強い感情を指していました。創造性は、良し悪しを条件にせずに定義されていました。いまは、どれも良いものとして語られることが多くなっています。</p>
 <p>このサイトは、この変わり方を「聖人化」と呼びます。良い意味だけで使うと、同じ力が困ったことにも働く場面が、言葉の外に出てしまいます。</p>
 </div>
 
@@ -41,7 +41,7 @@
 | [共感](#共感では) | 自分の心を、他人や物の中に移し入れる働き | 道徳的に良い人の性質になる | 相手の気持ちが分かることが、人を操るのにも使えること |
 | [カリスマ](#カリスマでは) | 並外れた力を持つと見なされ、人が従うこと。英雄にも扇動家にも使う | 自分を高め、うまくいくための魅力になる | 人が、危うい相手にも同じように従うこと |
 | [情熱](#情熱では) | 苦しみ。のちに、憎しみや怒りも含む強い感情 | 仕事に打ち込む、望ましい熱意になる | 強い感情が、人を苦しめ、縛ること |
-| [創造性](#創造性では) | 新しいものを生む力。悪い目的にも使われる | 良いことだと、ほぼ決まっている | 人を害する工夫にも、創造性が要ること |
+| [創造性](#創造性では) | 新しいものを生むこと。良し悪しは条件にしない | 良いことだと、ほぼ決まっている | 人を害する工夫にも、創造性が要ること |
 
 </div>
 
@@ -73,11 +73,15 @@
 
 ## 創造性では
 
-心理学者のクロプリーは、2010 年の本の章で、ふだんの使い方でも学問の議論でも、創造性が良いものであることは、ほぼ自明とされている、と書きました。そのうえで、創造の努力の多くが、悪い目的のために行われていることが見過ごされている、という指摘を引いています。
+心理学者のロジャーズは、1954 年の論文で、創造の定義に良し悪しを入れませんでした。痛みを和らげる方法を見つけることも、新しい拷問の方法を考えることも、どちらも創造だと書いています。
 
-もとが中立だったと定義した文献は、まだ確かめていません。ここで言えるのは、悪い目的の創造性が、言葉の外に置かれやすいことです。
+研究で標準とされる定義は、独創と有効の両方を条件にします。有効は、働くかどうかの条件です。このサイトで読んだ創造の定義の中に、人としての善悪を条件に書いたものはありませんでした。
 
-悪い目的も含めて見ると、「何のための工夫か」を、工夫の新しさと分けて問えます。
+心理学者のクロプリーは、2010 年の本の章で、ふだんの使い方でも学問の議論でも、創造性が良いものであることは、ほぼ自明とされている、と書きました。創造の努力の多くが、悪い目的のために行われていることが見過ごされている、という指摘も引いています。
+
+ほかの言葉と違う所もあります。創造は、長いあいだ神や自然の働きに結びつき、人には当てられない言葉でした。良いものに見えるのは、定義のあとから付いた見方だけでなく、この来歴の響きも残っているのかもしれません（Claude の見立てです）。
+
+定義に戻すと、「新しいか」「働くか」「誰のためになるか」を分けて問えます。創造の言われ方と来歴は、「[創造の定義](creation-definition.html#crd-sayings)」に並べています。
 
 ## 並べて見えること
 
@@ -85,9 +89,8 @@
 
 五つは、どれも人の内側や、人を引きつける力を指す言葉です。もとの意味では、その力は、良いことにも困ったことにも向かいました。良い意味だけになると、力の名前が、立派な人のしるしに変わります。
 
-- **良し悪しを含まない所から**：内発的動機・共感・カリスマ。もとの定義は、働きや関係だけを書いています。
+- **良し悪しを含まない所から**：内発的動機・共感・カリスマ・創造性。定義は、働きや関係だけを書いています。創造性には、神の働きを指した古い来歴もあります。
 - **良いものも悪いものも含む所から**：情熱。憎しみも熱意も、同じ言葉の中にありました。
-- **良い面だけが見られている**：創造性。もとの定義は、まだ確かめていません。
 
 ## 良い意味だけになっていると気づいたら、何を問うか
 
@@ -119,7 +122,8 @@
 - 内発的動機：クォンの談話 "[Loving Your Work Is Good. But It's Not a Virtue.](https://business.rice.edu/wisdom/love-for-work-virtue-motivation)", *Rice Business Wisdom*（本文照合済。「In the U.S., loving your work has become a moral expectation.」）。猿の実験と 2023 年の論文の書誌は、「[内発的動機の誤解を、欠けの駆動で解く](intrinsic-motivation-misreadings.html)」の出典にあります。
 - カリスマのもとの意味：Weber, M. (1922). *Wirtschaft und Gesellschaft*（英訳 Henderson & Parsons, 1947, pp.358–363 の[抜粋](https://germanhistory-intersections.org/en/knowledge-and-education/ghis:document-156)で本文照合済。「entirely indifferent for purposes of definition」）
 - カリスマの今の使われ方：Joosse, P., & Lu, Y. (2025). [The concept that went viral: Using machine learning to discover charisma in the wild](https://doi.org/10.1111/1468-4446.13146). *The British Journal of Sociology* 76(1)（本文照合済。6.1.2 節）
-- 創造性：Cropley, A. J. (2010). [The Dark Side of Creativity: What Is It?](https://www.cambridge.org/core/books/dark-side-of-creativity/dark-side-of-creativity-what-is-it/8DDAF93710E1135AB9DFC2D279FD8910) *The Dark Side of Creativity*, pp.1–14（出版社の頁の要約で確認）
+- 創造性のもとの定義：ロジャーズ (1954)、標準の定義、語の来歴の書誌は、「[創造の定義](creation-definition.html)」の出典にあります。
+- 創造性の今の使われ方：Cropley, A. J. (2010). [The Dark Side of Creativity: What Is It?](https://www.cambridge.org/core/books/dark-side-of-creativity/dark-side-of-creativity-what-is-it/8DDAF93710E1135AB9DFC2D279FD8910) *The Dark Side of Creativity*, pp.1–14（出版社の頁の要約で確認）
 - 共感のもとの意味：ティチェナー (1909)・リップス (1903) の書誌と原文は、「[共感とは](empathy.html)」の出典にあります。
 - 共感の今の使われ方：Konrath, S. (2017). [What's the Matter with Empathy?](https://greatergood.berkeley.edu/article/item/whats_the_matter_with_empathy) *Greater Good Magazine*（本文照合済。「we see empathy as morally good」）
 - 情熱：Trudgill, P. (2024). [The language suffering from excess passion](https://www.thenewworld.co.uk/peter-trudgill-the-language-suffering-from-excess-passion). *The New European*（本文照合済）

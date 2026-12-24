@@ -7008,11 +7008,12 @@
    "authorship": "pjdhiro-question",
    "ditaType": "reference",
    "status": "draft",
-   "version": "1.005",
+   "version": "1.006",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
    "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/creation-definition.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings.html"
    ],
@@ -7023,7 +7024,7 @@
      "https://uminomae.github.io/project-design-theory/reader/empathy.html",
      "カリスマ（ウェーバー 1922）",
      "情熱（トラッドギル 2024）",
-     "創造性（クロプリー 2010）"
+     "https://uminomae.github.io/project-design-theory/reader/creation-definition.html"
     ],
     "ground": {
      "kind": "same-form",
