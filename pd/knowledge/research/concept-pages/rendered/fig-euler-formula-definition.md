@@ -6,6 +6,7 @@
 - 性質（属性）：「式」「指すもの」「大きさ 1 の数を掛け続ける」「回る点の影」「e のときだけ」
 - つながり（関連）：「回転の掛け算」「代数学の基本定理」「オイラーの等式がたたんだもの」「美」
 - 制約：「e の iθ 乗を「e を iθ 回掛ける」と読まない」
+- 言い方の組：該当無し（中身が一つに決まった等式で、論者によって定義が分かれる語ではない）
 - 実例：「オイラーの等式」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -15,8 +16,8 @@
 <p class="fig-title"><b>オイラーの式のクラス図</b> <a class="info-i" href="#fig-euler-formula-definition-props" aria-label="オイラーの式のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-euler-formula-definition" data-zoom data-zoom-title="オイラーの式のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 796" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="クラス「オイラーの式」。性質は、式（e^iθ = cos θ + i sin θ）・指すもの（半径 1 の円の上を、道のり θ だけ回った点を、指数の形で書いたもの、«教科書の事実»）・大きさ 1 の数を掛け続ける・回る点の影・e のときだけ。実例「オイラーの等式」（θ = π・着く点 = −1・1 を足すと = 0）を置き、回転の掛け算・代数学の基本定理・オイラーの等式がたたんだもの・美と線で結び、制約は「e の iθ 乗を「e を iθ 回掛ける」と読まない」。">
-<rect width="1440" height="796" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 866" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="クラス「オイラーの式」。性質は、式（e^iθ = cos θ + i sin θ）・指すもの（半径 1 の円の上を、道のり θ だけ回った点を、指数の形で書いたもの、«教科書の事実»）・大きさ 1 の数を掛け続ける・回る点の影・e のときだけ。実例「オイラーの等式」（θ = π・着く点 = −1・1 を足すと = 0）を置き、回転の掛け算・代数学の基本定理・オイラーの等式がたたんだもの・美と線で結び、制約は「e の iθ 乗を「e を iθ 回掛ける」と読まない」。言い方の組は該当無しで、注釈にわけを書いています（中身が一つに決まった等式で、論者によって定義が分かれる語ではない）。">
+<rect width="1440" height="866" fill="#ffffff"/>
 <rect x="584.4" y="110" width="511.2" height="358" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">オイラーの式</text>
 <rect x="584.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -74,16 +75,19 @@
 <text x="238" y="296.0" font-size="13" text-anchor="start" fill="#334155">数学者たちが、オイラーの等式を美し</text>
 <text x="238" y="311.0" font-size="13" text-anchor="start" fill="#334155">いと呼んできた</text>
 <polyline points="230,318.0 476,318.0 584.4,318.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<text x="675.0" y="524" font-size="16" text-anchor="start" fill="#334155">実例</text>
-<rect x="675.0" y="538" width="330" height="142" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="840.0" y="570" font-size="19" text-anchor="middle" fill="#0f172a">オイラーの等式 : オイラーの式</text>
-<line x1="704" y1="576" x2="976" y2="576" stroke="#0f172a" stroke-width="1.5"/>
-<text x="693.0" y="608" font-size="17" text-anchor="start" fill="#0f172a">θ = π（半周）</text>
-<text x="693.0" y="638" font-size="17" text-anchor="start" fill="#0f172a">着く点 = −1</text>
-<text x="693.0" y="668" font-size="17" text-anchor="start" fill="#0f172a">1 を足すと = 0</text>
-<path class="uml-link__edge" d="M20 720H1408L1420 732V776H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 720V732H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="754" font-size="17" text-anchor="start" fill="#0f172a">{e の iθ 乗を「e を iθ 回掛ける」と読まない}</text>
-<polyline points="1095.6,448 1432,448 1432,748.0 1420,748.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="840,468 840,518" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M410 518H1258L1270 530V562H410Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1258 518V530H1270" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="426" y="544" font-size="16" text-anchor="start" fill="#334155">言い方の組：該当無し（中身が一つに決まった等式で、論者によって定義が分かれる語ではない）</text>
+<text x="675.0" y="594" font-size="16" text-anchor="start" fill="#334155">実例</text>
+<rect x="675.0" y="608" width="330" height="142" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="840.0" y="640" font-size="19" text-anchor="middle" fill="#0f172a">オイラーの等式 : オイラーの式</text>
+<line x1="704" y1="646" x2="976" y2="646" stroke="#0f172a" stroke-width="1.5"/>
+<text x="693.0" y="678" font-size="17" text-anchor="start" fill="#0f172a">θ = π（半周）</text>
+<text x="693.0" y="708" font-size="17" text-anchor="start" fill="#0f172a">着く点 = −1</text>
+<text x="693.0" y="738" font-size="17" text-anchor="start" fill="#0f172a">1 を足すと = 0</text>
+<path class="uml-link__edge" d="M20 790H1408L1420 802V846H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 790V802H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="824" font-size="17" text-anchor="start" fill="#0f172a">{e の iθ 乗を「e を iθ 回掛ける」と読まない}</text>
+<polyline points="1095.6,448 1432,448 1432,818.0 1420,818.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>オイラーの式を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

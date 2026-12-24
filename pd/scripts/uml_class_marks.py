@@ -18,6 +18,8 @@
 - <!--UML:constraint 文-->：Constraint。図では { } に入れて注の箱に並べる。
 - <!--UML:genset 集合の名 | 下位1・下位2・… | 強める下位-->：GeneralizationSet。下位の分け方。既定は {incomplete, overlapping}
   （分類には収まらない所が必ず出る・分けた数を前もって決めない）。
+- <!--UML:genset 該当無し | わけ-->：並べる言い方が無い標準ライブラリのページに、わけを添えて置く（2026-12-24）。
+  図では、下位の組の代わりに、クラスに付く注釈で「言い方の組：該当無し（わけ）」と描く。ほかの genset の印と並べない。
 - <!--UML:instance 名 | 枠=値・枠=値 | 種類-->：InstanceSpecification。この Class の実例。図では下の段に、名に下線を引いて並べる。
 - 部品の印 <!--CP:five-stages--> と <!--CP:stage-reception--> があれば、サイト共通の二つの «interface» を実現する、と描く。
   印のすぐ下が「🚧」なら工事中、「該当無し」なら該当無し、最初の文が保留を言うなら保留と、箱の下に添える（実現の線は、どれでも描く）。
@@ -54,6 +56,7 @@ FIELDS = {"class": (1, 1), "general": (1, 2), "individual": (1, 2), "attr": (2, 
           "system": (1, 1), "nolink": (2, 2),  # つながりの全部をたどるフル版の図と、リンクしない語（試し 14・§8.6）
           "flow": (1, 1), "out": (1, 3),  # やり方のページの動き（試し 7）
           "interface": (1, 1), "tests": (1, 2), "results": (2, 2), "instances": (1, 4), "slot": (1, 1), "until": (1, 1)}  # アダプタ・テストコード・記録（§8.7）
+NO_GENSET = "該当無し"  # genset の一つ目の欄がこの語なら、並べる言い方が無い。二つ目の欄は、そのわけ
 INTERFACES = [("five-stages", "創造の5段階"), ("stage-reception", "段階の受け取られ方")]
 
 INK = "#0f172a"
@@ -88,9 +91,9 @@ def check_near(md):
 
 def parse(md):
     check_near(md)
-    m = {"class": None, "general": [], "individual": [], "attr": [], "part": [], "assoc": [], "distinct": [], "constraint": [], "genset": [], "instance": []}
+    m = {"class": None, "general": [], "individual": [], "attr": [], "part": [], "assoc": [], "distinct": [], "constraint": [], "genset": [], "genset_none": None, "instance": []}
     for kind, body in MARK.findall(md):
-        if kind not in m:
+        if kind not in m or kind not in FIELDS:
             raise ValueError(f"<!--UML:{kind} …--> は知らない印")
         parts = [x.strip() for x in body.split("|")]
         lo = FIELDS[kind][0]
@@ -106,6 +109,10 @@ def parse(md):
             m["attr"].append((parts[0], parts[1] if len(parts) > 1 else "", parts[2] if len(parts) > 2 else ""))
         elif kind == "instance":
             m["instance"].append((parts[0], [x.strip() for x in parts[1].split("・")] if len(parts) > 1 else [], parts[2] if len(parts) > 2 else ""))
+        elif kind == "genset" and parts[0] == NO_GENSET:
+            if len(parts) > 2 or m["genset_none"]:
+                raise ValueError("<!--UML:genset 該当無し | わけ--> は、ページに一つ・欄は二つ")
+            m["genset_none"] = parts[1]
         elif kind == "genset":
             m["genset"].append((parts[0], [x.strip() for x in parts[1].split("・")], parts[2] if len(parts) > 2 else ""))
         else:
@@ -113,6 +120,8 @@ def parse(md):
     m["interfaces"] = [(ja, state(md, cid)) for cid, ja in INTERFACES if f"<!--CP:{cid}-->" in md]
     if not m["class"]:
         raise ValueError("<!--UML:class …--> が無い")
+    if m["genset_none"] and m["genset"]:
+        raise ValueError("genset の「該当無し」と、下位の組を、同じページに並べない")
     if len(m["individual"]) > 1:
         raise ValueError("<!--UML:individual …--> がページに二つある")
     if m["individual"] and m["general"]:
@@ -333,7 +342,7 @@ def links(md, page):
                     out["attr"][parts[0]] = "#" + t
                 else:
                     out["miss"].append(parts[0])
-            elif kind == "genset":
+            elif kind == "genset" and parts[0] != NO_GENSET:
                 for sub in (x.strip() for x in parts[1].split("・")):
                     t = sec_named(sub) or sec_at(i)
                     if t:
@@ -680,6 +689,14 @@ def draw(m, L=None):
             y += 100
         # 次の組があれば、この組の最後の段の箱の下に、次の組の題の一行ぶんを空ける
         y += 26 if g < len(m["genset"]) - 1 else (4 if m["instance"] else -20)  # 実例の見出しの一行ぶん
+    if m["genset_none"]:
+        # 並べる言い方が無いことと、そのわけを、クラスに付く注釈に書く（下位の組の代わり・2026-12-24）
+        rows = wrap_text(f"言い方の組：該当無し（{m['genset_none']}）", 16, 820)
+        nh, ny = 20 + 24 * len(rows), y - 20
+        out.append(line([(cx, cls_bot), (cx, ny)], dash="3 4", stroke=MUTE))
+        out.append(note(cx - 430, ny, 860, nh))
+        out += [text(cx - 414, ny + 26 + 24 * i, t, 16, anchor="start", fill=MID) for i, t in enumerate(rows)]
+        y = ny + nh + (46 if m["instance"] else 20)
     # 下：実例（InstanceSpecification）
     if m["instance"]:
         n = len(m["instance"])

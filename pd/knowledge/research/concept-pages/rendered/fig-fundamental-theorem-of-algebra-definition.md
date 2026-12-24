@@ -6,6 +6,7 @@
 - 性質（属性）：「言うこと」「平面で足りる」「数え方」「zⁿ = 1 の答え」
 - つながり（関連）：「回転の掛け算」「代数学の基本定理の当てはめ」「オイラーの式」
 - 制約：「答えの求め方を言うと読まない」
+- 言い方の組：該当無し（言うことが一つに決まった定理で、論者によって定義が分かれる語ではない）
 - 実例：「x² + 1 = 0」「x² − 2x + 1 = 0」「x³ − 1 = 0」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -15,8 +16,8 @@
 <p class="fig-title"><b>代数学の基本定理のクラス図</b> <a class="info-i" href="#fig-fundamental-theorem-of-algebra-definition-props" aria-label="代数学の基本定理のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-fundamental-theorem-of-algebra-definition" data-zoom data-zoom-title="代数学の基本定理のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 710" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="クラス「代数学の基本定理」。性質は、言うこと（n 次方程式は、複素数の平面まで広げると、重なりも数えて、ちょうど n 個の答えを持つ、«教科書の事実»）・平面で足りる（«教科書の事実»）・数え方（重なった答えも数える）・zⁿ = 1 の答え（円を n 等分する）。実例に x² + 1 = 0・x² − 2x + 1 = 0・x³ − 1 = 0 の三つ（数直線の上の答えと、平面まで広げた答え）を置き、回転の掛け算・代数学の基本定理の当てはめ・オイラーの式と線で結び、制約は「答えの求め方を言うと読まない」。">
-<rect width="1440" height="710" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 780" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="クラス「代数学の基本定理」。性質は、言うこと（n 次方程式は、複素数の平面まで広げると、重なりも数えて、ちょうど n 個の答えを持つ、«教科書の事実»）・平面で足りる（«教科書の事実»）・数え方（重なった答えも数える）・zⁿ = 1 の答え（円を n 等分する）。実例に x² + 1 = 0・x² − 2x + 1 = 0・x³ − 1 = 0 の三つ（数直線の上の答えと、平面まで広げた答え）を置き、回転の掛け算・代数学の基本定理の当てはめ・オイラーの式と線で結び、制約は「答えの求め方を言うと読まない」。言い方の組は該当無しで、注釈にわけを書いています（言うことが一つに決まった定理で、論者によって定義が分かれる語ではない）。">
+<rect width="1440" height="780" fill="#ffffff"/>
 <rect x="576.8" y="110" width="526.4000000000001" height="302" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">代数学の基本定理</text>
 <rect x="576.8" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -59,25 +60,28 @@
 <text x="238" y="212.0" font-size="13" text-anchor="start" fill="#334155">円の上を同じ角度ずつ回る点を、</text>
 <text x="238" y="227.0" font-size="13" text-anchor="start" fill="#334155">指数の形で書く式</text>
 <polyline points="230,234.0 476,234.0 576.8,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<text x="305.0" y="468" font-size="16" text-anchor="start" fill="#334155">実例</text>
-<rect x="305.0" y="482" width="330" height="112" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="470.0" y="514" font-size="19" text-anchor="middle" fill="#0f172a">x² + 1 = 0 : 代数学の基本定理</text>
-<line x1="317" y1="520" x2="623" y2="520" stroke="#0f172a" stroke-width="1.5"/>
-<text x="323.0" y="552" font-size="17" text-anchor="start" fill="#0f172a">数直線の上 = なし</text>
-<text x="323.0" y="582" font-size="17" text-anchor="start" fill="#0f172a">平面 = i と −i</text>
-<rect x="675.0" y="482" width="330" height="112" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="840.0" y="514" font-size="16" text-anchor="middle" fill="#0f172a">x² − 2x + 1 = 0 : 代数学の基本定理</text>
-<line x1="687" y1="520" x2="993" y2="520" stroke="#0f172a" stroke-width="1.5"/>
-<text x="693.0" y="552" font-size="17" text-anchor="start" fill="#0f172a">数直線の上 = 1</text>
-<text x="693.0" y="582" font-size="17" text-anchor="start" fill="#0f172a">平面 = 1 が二つ重なる</text>
-<rect x="1045.0" y="482" width="330" height="112" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1210.0" y="514" font-size="19" text-anchor="middle" fill="#0f172a">x³ − 1 = 0 : 代数学の基本定理</text>
-<line x1="1057" y1="520" x2="1363" y2="520" stroke="#0f172a" stroke-width="1.5"/>
-<text x="1063.0" y="552" font-size="17" text-anchor="start" fill="#0f172a">数直線の上 = 1</text>
-<text x="1063.0" y="582" font-size="17" text-anchor="start" fill="#0f172a">平面 = 三つの点</text>
-<path class="uml-link__edge" d="M20 634H1408L1420 646V690H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 634V646H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="668" font-size="17" text-anchor="start" fill="#0f172a">{答えの求め方を言うと読まない}</text>
-<polyline points="1103.2,392 1432,392 1432,662.0 1420,662.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="840,412 840,462" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M410 462H1258L1270 474V506H410Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1258 462V474H1270" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="426" y="488" font-size="16" text-anchor="start" fill="#334155">言い方の組：該当無し（言うことが一つに決まった定理で、論者によって定義が分かれる語ではない）</text>
+<text x="305.0" y="538" font-size="16" text-anchor="start" fill="#334155">実例</text>
+<rect x="305.0" y="552" width="330" height="112" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="470.0" y="584" font-size="19" text-anchor="middle" fill="#0f172a">x² + 1 = 0 : 代数学の基本定理</text>
+<line x1="317" y1="590" x2="623" y2="590" stroke="#0f172a" stroke-width="1.5"/>
+<text x="323.0" y="622" font-size="17" text-anchor="start" fill="#0f172a">数直線の上 = なし</text>
+<text x="323.0" y="652" font-size="17" text-anchor="start" fill="#0f172a">平面 = i と −i</text>
+<rect x="675.0" y="552" width="330" height="112" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="840.0" y="584" font-size="16" text-anchor="middle" fill="#0f172a">x² − 2x + 1 = 0 : 代数学の基本定理</text>
+<line x1="687" y1="590" x2="993" y2="590" stroke="#0f172a" stroke-width="1.5"/>
+<text x="693.0" y="622" font-size="17" text-anchor="start" fill="#0f172a">数直線の上 = 1</text>
+<text x="693.0" y="652" font-size="17" text-anchor="start" fill="#0f172a">平面 = 1 が二つ重なる</text>
+<rect x="1045.0" y="552" width="330" height="112" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1210.0" y="584" font-size="19" text-anchor="middle" fill="#0f172a">x³ − 1 = 0 : 代数学の基本定理</text>
+<line x1="1057" y1="590" x2="1363" y2="590" stroke="#0f172a" stroke-width="1.5"/>
+<text x="1063.0" y="622" font-size="17" text-anchor="start" fill="#0f172a">数直線の上 = 1</text>
+<text x="1063.0" y="652" font-size="17" text-anchor="start" fill="#0f172a">平面 = 三つの点</text>
+<path class="uml-link__edge" d="M20 704H1408L1420 716V760H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 704V716H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="738" font-size="17" text-anchor="start" fill="#0f172a">{答えの求め方を言うと読まない}</text>
+<polyline points="1103.2,392 1432,392 1432,732.0 1420,732.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>代数学の基本定理を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

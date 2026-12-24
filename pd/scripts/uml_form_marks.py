@@ -566,6 +566,8 @@ def props(md, ktype=None):
             out.append("区別するもの：" + _q(d[0] for d in c["distinct"]))
         if c["constraint"]:
             out.append("制約：" + _q(c["constraint"]))
+        if c["genset_none"]:
+            out.append(f"言い方の組：該当無し（{c['genset_none']}）")
         for g in c["genset"]:
             out.append(f"下位の組（{g[0]}）：" + _q(g[1]))
         if c["instance"]:
