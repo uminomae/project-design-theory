@@ -200,6 +200,8 @@ export const TRANSLATIONS = {
       "プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営みです。ここでいうデザインは、見た目の形でなく、構想し、先々まで配慮する働きです。",
     "overview.p2":
       'このサイトでは、対象・射程・領域で枠を決め（<a href="./reader/theory-frame.html">プロジェクトデザイン論の枠</a>）、その中の動きをプロジェクトデザインのフローの図にまとめています。',
+    "overview.p3":
+      "プロジェクトデザイナーやプロジェクトマネージャー、事業責任者、チームリーダー、方法論の研究者など、プロジェクトの進め方そのものをどう設計するかに関心がある人に向けたサイトです。",
     "overview.flow.title": "プロジェクトデザインのフロー",
     /* figure-notes:ja */
     "overview.flow.cap": "自分（頭・心・身体）から、作業（現状を分析する・構想する・設計する・実行する）を通って、外部・環境へ出る流れです。緑のラベルはサイトのページで、押すと開きます。",
@@ -719,6 +721,8 @@ export const TRANSLATIONS = {
       "The work of envisioning, designing and, while proceeding, remaking both the shape of a project and its way of proceeding itself. Design here means not visible form but the work of envisioning and caring for what lies ahead.",
     "overview.p2":
       'On this site, we set the frame with the objects, scope, and domain (see <a href="./reader/theory-frame.html">the frame of the project design theory</a>, in Japanese), and draw the movement within it in the figure of the flow of project design.',
+    "overview.p3":
+      "This site is for people interested in how to design the way a project is run: project designers, project managers, business owners, team leads, and researchers of methodology.",
     "overview.flow.title": "The flow of project design",
     /* figure-notes:en */
     "overview.flow.cap": "The flow runs from the self (head, heart, and body) through the work (analyze, envision, design, execute) out to the external environment. Green labels are pages on this site; click to open them.",

@@ -25,7 +25,7 @@ This is the hub site of pjdhiro presenting **Project Design Theory (プロジェ
 ## Who This Is For
 
 People who want to **design how a project is run and managed**, not just pick an existing method and apply it:
-project managers, business owners, team leads, and researchers of project-management methodology
+project designers (プロジェクトデザイナー), project managers, business owners, team leads, and researchers of project-management methodology
 (プロジェクト管理手法・進め方そのものをどう設計するかに関心がある人).
 
 ## Questions This Site Answers
