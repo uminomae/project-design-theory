@@ -486,6 +486,9 @@
   "reader/project-management.html": [
    "class"
   ],
+  "reader/project-pattern-adapter.html": [
+   "operations"
+  ],
   "reader/project-word-misreadings.html": [
    "tests"
   ],

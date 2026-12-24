@@ -3742,6 +3742,27 @@
       "zoom_title": "創造の現状分析フレームワークを使うときの図"
     },
     {
+      "id": "project-pattern-adapter-uml",
+      "page": "project-pattern-adapter",
+      "anchor": "READER-project-pattern-adapter.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-project-pattern-adapter.md の UML の印と、章「手順」の番号の節"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-project-pattern-adapter.svg",
+      "alt": "行う人は、プロジェクトをデザインする人。アダプターのクラスの箱の中に、五つの操作を順に行う流れを描いた図。両側を書くと、両側の言葉が次へ渡る。似た形を探すと、似た形が渡る。表を作ると、対応の表が渡る。残りを挙げると、確かめる表が渡り、当たらない所は消さずに並べておく。小さく通すと、直した表になる。合わない所が見つかるたびに、一巡する。",
+      "caption": "五つの手順で、何が次へ渡り、何を脇に残すか（印と章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_practice_marks.py（正本 md の印と章から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "アダプターを使うときの図"
+    },
+    {
       "id": "loss-first-uml",
       "page": "loss-first",
       "anchor": "READER-loss-first.md の UML の印の近く（ページに開いて置く）",

@@ -872,6 +872,13 @@ PAGES = [
         "flow",
     ),
     (
+        # プロジェクトのデザインパターン：アダプター（やり方・工事中・noindex・2026-12-24）
+        ROOT / "knowledge/research/project-pattern-adapter/READER-project-pattern-adapter.md",
+        ROOT / "scripts/reader-project-pattern-adapter-template.html",
+        ROOT / "reader/project-pattern-adapter.html",
+        "flow",
+    ),
+    (
         # 何が失われないかを先に伝える（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/loss-first/READER-loss-first.md",
         ROOT / "scripts/reader-loss-first-template.html",
