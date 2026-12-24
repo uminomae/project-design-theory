@@ -6,6 +6,7 @@
 - 何の一種か（汎化）：「情報処理」
 - 性質（属性）：「主に見る面」「入力」「処理」「出力」
 - つながり（関連）：「感情処理」「情報処理のデザインパターン」
+- 下位の組（分野ごとの言い方）：「計算機と人の知能の研究」「認知科学」「放送の研究」「このサイトの一旦の定義」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -15,8 +16,8 @@
 <p class="fig-title"><b>記号情報処理のクラス図</b> <a class="info-i" href="#fig-symbolic-processing-definition-props" aria-label="記号情報処理のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-symbolic-processing-definition" data-zoom data-zoom-title="記号情報処理のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 562" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="記号情報処理のクラス図。情報処理の一般化で、記号の面を主に見た側面。性質は四つ：主に見る面は記号（言葉・数・図）。入力はメッセージ。処理は解読・解釈・符号化。出力はメッセージ。感情処理（並んで動き、互いに頼り合う）と、情報処理のデザインパターン（型を並べる）につながる。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いてある。">
-<rect width="1440" height="562" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 642" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="記号情報処理のクラス図。情報処理の一般化で、記号の面を主に見た側面。性質は四つ：主に見る面は記号（言葉・数・図）。入力はメッセージ。処理は解読・解釈・符号化。出力はメッセージ。分野ごとの言い方の下位は、計算機と人の知能の研究・認知科学・放送の研究・このサイトの一旦の定義で、このサイトの一旦の定義を強めている。感情処理（並んで動き、互いに頼り合う）と、情報処理のデザインパターン（型を並べる）につながる。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いてある。">
+<rect width="1440" height="642" fill="#ffffff"/>
 <a class="uml-link" href="information-processing.html" aria-label="情報処理のページへ"><title>情報処理のページへ</title>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="840" y="68" font-size="22" text-anchor="middle" fill="#0f172a">情報処理</text>
@@ -74,6 +75,29 @@
 <text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
 </a>
 <polyline points="1030.0,234 1144,234 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="840,528 840.0,508.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,492 L848.0,508.0 L832.0,508.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="520" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 分野ごとの言い方</text>
+<line x1="435.0" y1="528" x2="1245.0" y2="528" stroke="#6d28d9" stroke-width="2"/>
+<line x1="435.0" y1="528" x2="435.0" y2="562" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#記号情報処理はこれまでどう言われてきたか" aria-label="「計算機と人の知能の研究」の章へ"><title>「計算機と人の知能の研究」の章へ</title>
+<rect x="315.0" y="562" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="435.0" y="597" font-size="17" text-anchor="middle" fill="#0f172a">計算機と人の知能の研究</text>
+</a>
+<line x1="705.0" y1="528" x2="705.0" y2="562" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#記号情報処理はこれまでどう言われてきたか" aria-label="「認知科学」の章へ"><title>「認知科学」の章へ</title>
+<rect x="585.0" y="562" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="705.0" y="597" font-size="17" text-anchor="middle" fill="#0f172a">認知科学</text>
+</a>
+<line x1="975.0" y1="528" x2="975.0" y2="562" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#記号情報処理はこれまでどう言われてきたか" aria-label="「放送の研究」の章へ"><title>「放送の研究」の章へ</title>
+<rect x="855.0" y="562" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="975.0" y="597" font-size="17" text-anchor="middle" fill="#0f172a">放送の研究</text>
+</a>
+<line x1="1245.0" y1="528" x2="1245.0" y2="562" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#記号情報処理はこれまでどう言われてきたか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
+<rect x="1125.0" y="562" width="240" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="1245.0" y="597" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+</a>
 </svg>
 <figcaption>記号情報処理を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
