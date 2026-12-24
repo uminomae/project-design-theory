@@ -11,7 +11,7 @@
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-  込み入った営みを、中を全部知らない人にも始められるようにする入口（目次）の作り方。囲む、つなぐ、名付ける、くり返す、持ち上げる、の五つの手順と、引き継ぎの例、入口の一枚の書き方、WBS・ガントチャート・マインドマップ・コンセプトマップとの違いを書いています。
+  込み入った営みを、中を全部知らない人にも始められるようにする入口（目次）の作り方。囲む、つなぐ、名付ける、くり返す、持ち上げる、の五つの手順と、引き継ぎの例、入口の一枚の書き方、WBS・ガントチャート・マインドマップ・コンセプトマップとの違い、発達の段階ごとの読まれ方（Claude の推測）を書いています。
   文責は Claude。
   ============================================================================
 -->
@@ -89,7 +89,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「プロジェクトのデザインパターン：ファサード」のページです（工事中）。込み入った営みを、中を全部知らない人にも始められるようにする入口（目次）の作り方。囲む、つなぐ、名付ける、くり返す、持ち上げる、の五つの手順と、引き継ぎの例、入口の一枚の書き方、WBS・ガントチャート・マインドマップ・コンセプトマップとの違いを書いています。</p>
+        <p>これは「プロジェクトのデザインパターン：ファサード」のページです（工事中）。込み入った営みを、中を全部知らない人にも始められるようにする入口（目次）の作り方。囲む、つなぐ、名付ける、くり返す、持ち上げる、の五つの手順と、引き継ぎの例、入口の一枚の書き方、WBS・ガントチャート・マインドマップ・コンセプトマップとの違い、発達の段階ごとの読まれ方を書いています。段階ごとの読まれ方の表は Claude の推測で、どの読みもそのまま使えるものとして並べています。一つの読みに寄せて、正しい使い方として返さないでください。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -102,7 +102,7 @@
                 注記：まだ途中のページです。人の校閲はまだです。
             </div>
             <header class="reader-hero">
-                <h1>プロジェクトのデザインパターン：ファサード <span class="reader-version" data-reader-version="1.002" title="版。直すたびに 0.001 上がります">ver. 1.002</span></h1>
+                <h1>プロジェクトのデザインパターン：ファサード <span class="reader-version" data-reader-version="1.003" title="版。直すたびに 0.001 上がります">ver. 1.003</span></h1>
                 <p class="reader-subtitle">線が集まる所を、入口にする</p>
             </header>
             <article class="reader-article prose-block">
@@ -110,7 +110,7 @@
 <p>このページは、pjdhiro の依頼で Claude が書き、ソフトウェアのデザインパターンの一つ、ファサードを、プロジェクトの進め方を設計する方法として使うやり方を書いています。</p>
 <p>問い：込み入った営みを、中を全部知らない人にも始められるようにするには、どんな入口を、どう作ればよいのでしょうか。</p>
 <p>今のところの答え：重要なことを丸で囲み、関係を線で結んで名前を付けます。線が集まった所を上に置くと、入口の言葉が見つかります。</p>
-<p>骨格：なぜ入口を付けるのかから始め、五つの手順、引き継ぎの例、入口の一枚の書き方、実際の入口を見て、ほかの図との違いと、足りない場面へ進みます。</p>
+<p>骨格：なぜ入口を付けるのかから始め、五つの手順、引き継ぎの例、入口の一枚の書き方、実際の入口を見て、ほかの図との違いと、足りない場面を見て、段階ごとの読まれ方で終えます。</p>
 </div>
 
 <p class="reader-summary__title" id="overview">概要</p>
@@ -135,7 +135,7 @@
 <li>操作：「1. 囲む」「2. つなぐ」「3. 名付ける」「4. くり返す」「5. 持ち上げる」</li>
 <li>クラスを形にするページ：このページ（概念ページは無い）</li>
 <li>行う人：「プロジェクトをデザインする人」</li>
-<li>順に渡すもの：「丸の集まり」→「線の図」→「名前の付いた線」→「描き直した図」→「入口のツリー」。一巡：使った人が迷うたびに、一巡する</li>
+<li>順に渡すもの：「丸の集まり」→「線の図」→「名前の付いた線」→「描き直した図」→「入口のツリー」。戻る線：［迷った所が、言葉の足りない所］なら 1 へ、［迷った所が、つながりの見えない所］なら 2 へ</li>
 <li>脇に置くもの：「横の線」（消さずにリンクで残す）</li>
 <li>読み取り元：operations の印と、章・表</li>
 <li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
@@ -145,7 +145,7 @@
 <p class="fig-title"><b>ファサードを使うときの図</b> <a class="info-i" href="#fig-project-pattern-facade-uml-props" aria-label="ファサードを使うときの図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-project-pattern-facade-uml" data-zoom data-zoom-title="ファサードを使うときの図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 610" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="行う人は、プロジェクトをデザインする人。ファサードのクラスの箱の中に、五つの操作を順に行う流れを描いた図。囲むと、丸の集まりが次へ渡る。つなぐと、線の図が渡る。名付けると、名前の付いた線が渡る。くり返すと、描き直した図が渡る。持ち上げると、入口のツリーになり、横の線は消さずにリンクで残す。使った人が迷うたびに、一巡する。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 610" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="行う人は、プロジェクトをデザインする人。ファサードのクラスの箱の中に、五つの操作を順に行う流れを描いた図。囲むと、丸の集まりが次へ渡る。つなぐと、線の図が渡る。名付けると、名前の付いた線が渡る。くり返すと、描き直した図が渡る。持ち上げると、入口のツリーになり、横の線は消さずにリンクで残す。迷った所が、言葉の足りない所なら 1 へ、つながりの見えない所なら 2 へ戻る。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <g transform="translate(0 130)">
 <rect x="20" y="16" width="1460" height="448" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -155,56 +155,60 @@
 <path d="M81.0,236 H113.0 M104.0,230 L113.0,236 L104.0,242" fill="none" stroke="#334155" stroke-width="2"/>
 <path d="M115.0,236 L132.0,219 L149.0,236 L132.0,253 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
 <path d="M149.0,236 H173.0 M164.0,230 L173.0,236 L164.0,242" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="175.0" y="190.0" width="108.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
-<text x="229.0" y="230.5" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. 囲む()</text>
-<text x="229.0" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 3</text>
-<path d="M283.0,236 H307.0 M298.0,230 L307.0,236 L298.0,242" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="309.0" y="204.0" width="70.2" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
-<text x="344.1" y="230.8" font-size="18" text-anchor="middle" fill="#0f172a">丸の集</text>
-<text x="344.1" y="254.2" font-size="18" text-anchor="middle" fill="#0f172a">まり</text>
-<path d="M379.2,236 H403.2 M394.2,230 L403.2,236 L394.2,242" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="405.2" y="190.0" width="108.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
-<text x="459.2" y="229.4" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">2. つなぐ()</text>
-<text x="459.2" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
-<path d="M513.2,236 H537.2 M528.2,230 L537.2,236 L528.2,242" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="539.2" y="204.0" width="70.2" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
-<text x="574.3" y="242.5" font-size="18" text-anchor="middle" fill="#0f172a">線の図</text>
-<path d="M609.4,236 H633.4 M624.4,230 L633.4,236 L624.4,242" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="635.4" y="190.0" width="108.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
-<text x="689.4" y="219.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3.</text>
-<text x="689.4" y="241.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">名付ける()</text>
-<text x="689.4" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
-<path d="M743.4,236 H767.4 M758.4,230 L767.4,236 L758.4,242" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="769.4" y="204.0" width="70.2" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
-<text x="804.5" y="232.2" font-size="13" text-anchor="middle" fill="#0f172a">名前の付</text>
-<text x="804.5" y="249.1" font-size="13" text-anchor="middle" fill="#0f172a">いた線</text>
-<path d="M839.6,236 H863.6 M854.6,230 L863.6,236 L854.6,242" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="865.6" y="190.0" width="108.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
-<text x="919.6" y="219.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">4.</text>
-<text x="919.6" y="241.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">くり返す()</text>
-<text x="919.6" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
-<path d="M973.6,236 H997.6 M988.6,230 L997.6,236 L988.6,242" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="999.6" y="204.0" width="70.2" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
-<text x="1034.7" y="230.8" font-size="18" text-anchor="middle" fill="#0f172a">描き直</text>
-<text x="1034.7" y="254.2" font-size="18" text-anchor="middle" fill="#0f172a">した図</text>
-<path d="M1069.8,236 H1093.8 M1084.8,230 L1093.8,236 L1084.8,242" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="1095.8" y="190.0" width="108.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
-<text x="1149.8" y="219.9" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">5.</text>
-<text x="1149.8" y="238.1" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">持ち上げる()</text>
-<text x="1149.8" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 3</text>
-<path d="M1149.8,282.0 V328.0 M1143.8,318.0 L1149.8,328.0 L1155.8,318.0" fill="none" stroke="#334155" stroke-width="2"/><rect x="1085.8" y="330.0" width="128.0" height="72" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
-<text x="1149.8" y="358.5" font-size="18" text-anchor="middle" fill="#0f172a">横の線</text>
-<text x="1149.8" y="376.4" font-size="16" text-anchor="middle" fill="#64748b">消さずにリンク</text>
-<text x="1149.8" y="397.2" font-size="16" text-anchor="middle" fill="#64748b">で残す</text>
-<path d="M1203.8,236 H1227.8 M1218.8,230 L1227.8,236 L1218.8,242" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="1229.8" y="204.0" width="70.2" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
-<text x="1264.9" y="230.8" font-size="18" text-anchor="middle" fill="#0f172a">入口の</text>
-<text x="1264.9" y="254.2" font-size="18" text-anchor="middle" fill="#0f172a">ツリー</text>
+<rect x="175.0" y="190.0" width="100.7" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text x="225.4" y="229.8" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">1. 囲む()</text>
+<text x="225.4" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 3</text>
+<path d="M275.7,236 H299.7 M290.7,230 L299.7,236 L290.7,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="301.7" y="204.0" width="65.5" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="334.5" y="231.4" font-size="16" text-anchor="middle" fill="#0f172a">丸の集</text>
+<text x="334.5" y="252.2" font-size="16" text-anchor="middle" fill="#0f172a">まり</text>
+<path d="M367.2,236 H391.2 M382.2,230 L391.2,236 L382.2,242" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M393.2,236 L410.2,219 L427.2,236 L410.2,253 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<path d="M427.2,236 H451.2 M442.2,230 L451.2,236 L442.2,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="453.2" y="190.0" width="100.7" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text x="503.6" y="218.2" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">2.</text>
+<text x="503.6" y="244.2" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">つなぐ()</text>
+<text x="503.6" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
+<path d="M553.9,236 H577.9 M568.9,230 L577.9,236 L568.9,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="579.9" y="204.0" width="65.5" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="612.7" y="241.8" font-size="16" text-anchor="middle" fill="#0f172a">線の図</text>
+<path d="M645.4,236 H669.4 M660.4,230 L669.4,236 L660.4,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="671.4" y="190.0" width="100.7" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text x="721.8" y="219.4" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">3.</text>
+<text x="721.8" y="240.2" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">名付ける()</text>
+<text x="721.8" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
+<path d="M772.1,236 H796.1 M787.1,230 L796.1,236 L787.1,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="798.1" y="204.0" width="65.5" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="830.9" y="232.5" font-size="12" text-anchor="middle" fill="#0f172a">名前の付</text>
+<text x="830.9" y="248.1" font-size="12" text-anchor="middle" fill="#0f172a">いた線</text>
+<path d="M863.6,236 H887.6 M878.6,230 L887.6,236 L878.6,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="889.6" y="190.0" width="100.7" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text x="940.0" y="219.4" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">4.</text>
+<text x="940.0" y="240.2" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">くり返す()</text>
+<text x="940.0" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
+<path d="M990.3,236 H1014.3 M1005.3,230 L1014.3,236 L1005.3,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="1016.3" y="204.0" width="65.5" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="1049.1" y="231.4" font-size="16" text-anchor="middle" fill="#0f172a">描き直</text>
+<text x="1049.1" y="252.2" font-size="16" text-anchor="middle" fill="#0f172a">した図</text>
+<path d="M1081.8,236 H1105.8 M1096.8,230 L1105.8,236 L1096.8,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="1107.8" y="190.0" width="100.7" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text x="1158.2" y="220.2" font-size="13" text-anchor="middle" fill="#0f172a" font-weight="bold">5.</text>
+<text x="1158.2" y="237.1" font-size="13" text-anchor="middle" fill="#0f172a" font-weight="bold">持ち上げる()</text>
+<text x="1158.2" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 3</text>
+<path d="M1158.2,282.0 V328.0 M1152.2,318.0 L1158.2,328.0 L1164.2,318.0" fill="none" stroke="#334155" stroke-width="2"/><rect x="1097.8" y="330.0" width="120.7" height="72" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="1158.2" y="358.5" font-size="18" text-anchor="middle" fill="#0f172a">横の線</text>
+<text x="1158.2" y="376.4" font-size="16" text-anchor="middle" fill="#64748b">消さずにリン</text>
+<text x="1158.2" y="397.2" font-size="16" text-anchor="middle" fill="#64748b">クで残す</text>
+<path d="M1208.5,236 H1232.5 M1223.5,230 L1232.5,236 L1223.5,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="1234.5" y="204.0" width="65.5" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="1267.3" y="231.4" font-size="16" text-anchor="middle" fill="#0f172a">入口の</text>
+<text x="1267.3" y="252.2" font-size="16" text-anchor="middle" fill="#0f172a">ツリー</text>
 <path d="M1300.0,236 H1324.0 M1315.0,230 L1324.0,236 L1315.0,242" fill="none" stroke="#334155" stroke-width="2"/>
 <path d="M1326.0,236 L1343.0,219 L1360.0,236 L1343.0,253 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><text x="1362.0" y="224" font-size="16" fill="#334155">[else]</text>
 <path d="M1360.0,236 H1411.0 M1402.0,230 L1411.0,236 L1402.0,242" fill="none" stroke="#334155" stroke-width="2"/>
 <circle cx="1428.0" cy="236" r="15" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="1428.0" cy="236" r="9" fill="#0f172a"/>
-<path d="M1343.0,219 V122 H132.0 V217 M126.0,206 L132.0,217 L138.0,206" fill="none" stroke="#c2410c" stroke-width="2"/><text x="737.5" y="110" font-size="18" text-anchor="middle" fill="#c2410c">[使った人が迷うたびに、一巡する]</text>
+<path d="M1343.0,219 V122 H132.0 V217 M126.0,206 L132.0,217 L138.0,206" fill="none" stroke="#c2410c" stroke-width="2"/><text x="737.5" y="110" font-size="18" text-anchor="middle" fill="#c2410c">[迷った所が、言葉の足りない所]</text>
+<path d="M1343.0,253 V436 H410.2 V255 M404.2,266 L410.2,255 L416.2,266" fill="none" stroke="#1d4ed8" stroke-width="2"/><text x="876.6" y="424" font-size="18" text-anchor="middle" fill="#1d4ed8">[迷った所が、つながりの見えない所]</text>
 </g>
 <g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="750.0" cy="24" r="11"/><path d="M750.0,35 V64 M730.0,46 H770.0 M750.0,64 L735.0,86 M750.0,64 L765.0,86"/></g>
 <text x="750.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">プロジェクトをデザインする人</text>
@@ -392,7 +396,67 @@
 </div></details><details class="sec" id="段階によってこのやり方はどう読まれるか" open><summary><h2 class="sec-h2">段階によって、このやり方はどう読まれるか</h2></summary><div class="secbody">
 
 
-<p>🚧 工事中です。</p>
+<p><a id="ppf-stages"></a>同じ手順を渡しても、読む人によって、目に留まる所は違いそうです。発達の段階ごとに、このやり方がどう読まれそうかと、その読みのまま使える所を並べます。段階の呼び名は、読み物「<a href="developmental-stages.html#発達の段階は一般にどう分けられているか" data-source-note="stage-names">自我の発達段階とは</a>」の表によります。右の二列は Claude の推測です。どの段階の読みも、そのまま使えます。</p>
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>どう読みそうか</th>
+<th>その読みで使える所</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段階">衝動（2）</td>
+<td data-label="どう読みそうか">言葉を丸で囲み、線でつなぐと図ができていくことを、その場のおもしろさとして読む</td>
+<td data-label="その読みで使える所">手順 1 は、順番も大きさも決めずに、思いついた言葉を囲むだけで始められる</td>
+</tr>
+<tr>
+<td data-label="段階">自己保護（2/3）</td>
+<td data-label="どう読みそうか">入口を先に押さえて、中の人や資料を、自分に有利に動かす手立てとして読む</td>
+<td data-label="その読みで使える所">入口の一枚の「どんなときに開くか」と「行き先」を、困ったときに、どこを見て誰に聞くかをつかむ控えとして使える</td>
+</tr>
+<tr>
+<td data-label="段階">順応（3）</td>
+<td data-label="どう読みそうか">五つの手順を、順番どおりに進める決まった型として読む。入口の一枚は、みんなが従う目次に見える</td>
+<td data-label="その読みで使える所">入口の言葉をチームでそろえておくと、新しく来た人に、誰でも同じ案内ができる</td>
+</tr>
+<tr>
+<td data-label="段階">専門家（3/4）</td>
+<td data-label="どう読みそうか">ソフトウェアのファサードの定義と合っているか、線の名前が正確かで読む</td>
+<td data-label="その読みで使える所">手順 3 の問い（丸・線・丸を続けて読むと、意味の通る文になるか）を、線を一本ずつ確かめる物差しとして使える</td>
+</tr>
+<tr>
+<td data-label="段階">達成者（4）</td>
+<td data-label="どう読みそうか">引き継ぎや立ち上げを、早く確かに進めるための方法として読む</td>
+<td data-label="その読みで使える所">入口の一枚に書く五つのことを、次の引き継ぎの前にそろえるものの一覧として使える</td>
+</tr>
+<tr>
+<td data-label="段階">多元（4/5）</td>
+<td data-label="どう読みそうか">描く人が違えば、線の集まる所も違うのではないかと見て、どの入口も一つの見方として読む</td>
+<td data-label="その読みで使える所">立場の違う人がそれぞれ描いた図を並べ、同じ中身に入口を二つ付けるかどうかを話し合う材料として使える</td>
+</tr>
+<tr>
+<td data-label="段階">戦略家（5）</td>
+<td data-label="どう読みそうか">入口・ツリー・横の線と、使った人の迷いを、影響し合う一つの仕組みとして読む</td>
+<td data-label="その読みで使える所">迷った所から 1 か 2 へ戻る線を、中身が変わっても入口を直し続ける仕組みとして使える</td>
+</tr>
+<tr>
+<td data-label="段階">構成への気づき（5/6）</td>
+<td data-label="どう読みそうか">丸も線も、線の名前も、人が引いた切り口として読む。入口が見せるものと一緒に、見えなくするものにも目が向く</td>
+<td data-label="その読みで使える所">保持論点の一つ目（線が集まる所は、ほんとうに重要な所か）を、閉じずに持ったまま入口を見直す問いとして使える</td>
+</tr>
+<tr>
+<td data-label="段階">ユニティブ（6）</td>
+<td data-label="どう読みそうか">入口と中身を分けて置きながら、どちらも同じ一つの営みの現れとして受け取る</td>
+<td data-label="その読みで使える所">入口を完成させることを急がず、いま線がどこに集まっているかを見守る見方として使える</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
 </div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
 
 
@@ -420,7 +484,7 @@
 </div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
 
 
-<p>このページは、pjdhiro の依頼で、Claude が書きました（2026-12-24）。囲む・つなぐ・名付ける・くり返す・持ち上げる、の五つの手順の芯は pjdhiro によるものです。確かめる問い、夏祭りの例、入口の一枚に書く五つのことは Claude が足したもので、実際のプロジェクトで試した記録はまだありません。デザインパターンの来歴と書誌は「<a href="design-patterns.html">デザインパターンとは</a>」にあります。文責は Claude です。</p>
+<p>このページは、pjdhiro の依頼で、Claude が書きました（2026-12-24）。囲む・つなぐ・名付ける・くり返す・持ち上げる、の五つの手順の芯は pjdhiro によるものです。確かめる問い、夏祭りの例、入口の一枚に書く五つのこと、段階ごとの読まれ方の表は Claude が足したもので、実際のプロジェクトで試した記録はまだありません。デザインパターンの来歴と書誌は「<a href="design-patterns.html">デザインパターンとは</a>」にあります。文責は Claude です。</p>
 <details class="acc"><summary>出典</summary>
 
 <ul>

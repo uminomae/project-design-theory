@@ -11,6 +11,7 @@
 - 動き（試し 7・2026-12-23。印のあるページだけに効く）：章「## 手順」に <!--UML:flow 一巡の言い方-->、番号の節ごとに
   <!--UML:out 次へ渡すもの--> か <!--UML:out 次へ渡すもの | 脇に置くもの | その扱い--> を置く。クラスの箱の中に、
   操作を順に行う流れ（Activity）を描く。流れは操作の中身なので、別の図にしない。語は本文にあるものを使う。
+  始めでなく途中の手順へも戻るページは、flow に二つの欄を足す：<!--UML:flow 1 へ戻る条件 | 途中へ戻る条件 | 戻る手順の番号-->（2026-12-24）。
 - 章（## の見出し）のうち、目印の表を持つものが一つの操作。名は見出しの「 — 」の前。表の行（問い）が操作の中身。
   目印は、表を包む div の class「uml-ops」（例：<div class="tablefit ks-stack uml-ops">）。目印の無い表
   （段階ごとの読まれ方の表など）は読まない。決まりの列を持つのに目印の無い表は、誤りとして止める（2026-12-21）。
@@ -180,8 +181,8 @@ def parse(md):
         raise ValueError(f"行う人が {len(actors(who))} 人（二人まで）")
     if len(actors(who)) > 1 and any(b for _, b in on.values()):
         raise ValueError("行う人が二人のページでは、on の二つ目の欄（見る人と同じ）を書けない")
-    flow, outs = flow_marks(md, ops)
-    return {"class": owner, "own": bool(own), "by_head": by_head, "free": bool(free), "wide": bool(wide), "whole": sorted(whole), "ops": ops, "titles": titles, "who": who, "on": on, "flow": flow, "out": outs}
+    flow, back, outs = flow_marks(md, ops)
+    return {"class": owner, "own": bool(own), "by_head": by_head, "free": bool(free), "wide": bool(wide), "whole": sorted(whole), "ops": ops, "titles": titles, "who": who, "on": on, "flow": flow, "back": back, "out": outs}
 
 
 def actors(who):
@@ -190,10 +191,10 @@ def actors(who):
 
 
 def flow_marks(md, ops):
-    """動きの印（flow・out）を読む。戻り値 (一巡の言い方, {操作の名: (渡すもの, 脇に置くもの, その扱い)})。無ければ ("", {})"""
+    """動きの印（flow・out）を読む。戻り値 (一巡の言い方, 途中へ戻る (条件, 番号) か None, {操作の名: (渡すもの, 脇に置くもの, その扱い)})。無ければ ("", None, {})"""
     f, total = FLOW.findall(md), len(OUT.findall(md))
     if not f and not total:
-        return "", {}
+        return "", None, {}
     if len(f) != 1:
         raise ValueError(f"flow の印が {len(f)} 個（out を置くなら、章「手順」に一つ）")
     sec = next((s for s in re.split(r"\n## ", md)[1:] if s.split("\n", 1)[0].strip().endswith("手順")), "")
@@ -213,7 +214,12 @@ def flow_marks(md, ops):
         outs[f"{h.group(1)}. " + h.group(2).split(" — ")[0].strip()] = tuple(c + ["", ""])[:3]
     if list(outs) != [n for n, _, _ in ops] or total != len(outs):
         raise ValueError("out の印が、番号の節の操作と一つずつ合わない")
-    return f[0].strip(), outs
+    c = [x.strip() for x in f[0].split("|")]
+    if len(c) not in (1, 3) or not all(c):
+        raise ValueError(f"flow の印の欄が {len(c)}（一巡の言い方、または 1 へ戻る条件 | 途中へ戻る条件 | 戻る手順の番号）")
+    if len(c) == 3 and not (c[2].isdecimal() and 2 <= int(c[2]) <= len(ops)):
+        raise ValueError(f"flow の印の戻る手順の番号が「{c[2]}」（2 から {len(ops)} まで）")
+    return c[0], (c[1], int(c[2])) if len(c) == 3 else None, outs
 
 
 def steps(md):
@@ -261,14 +267,16 @@ def _two_lines(t, fs, room):
 
 def draw_flow(m):
     """クラスの箱の中に、操作を順に行う流れ（Activity）を描く（試し 7）。角の丸い箱が操作、角のある箱が渡すもの・脇に置くもの。
-    矢はどれも実線（UML 2.5.1 §15.2.4）。一巡は、終わりの前の分岐から、始めの前の合流へ戻す（ひし形・§15.3.4）"""
+    矢はどれも実線（UML 2.5.1 §15.2.4）。一巡は、終わりの前の分岐から、始めの前の合流へ戻す（ひし形・§15.3.4）。
+    途中の手順へも戻るときは、その手順の前にも合流を置き、同じ分岐の下から箱の下を通して戻す"""
     e, navy, teal, red = html.escape, "#2e3a6e", "#0f766e", "#c2410c"
     n = len(m["ops"])
     W, y, ah, oh, gap, end = 1500, 236, 92, 64, 26, 108
-    unit = (W - 60 - end - 155 - (2 * n + 1) * gap) / (n * 1.65)
+    back = m["back"]
+    unit = (W - 60 - end - 155 - (2 * n + 1) * gap - (34 + gap if back else 0)) / (n * 1.65)
     aw, ow = unit, unit * 0.65
     side = any(m["out"][k][1] for k, _, _ in m["ops"])
-    H = 480 if side else 350
+    H = 480 if side else 380 if back else 350
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="{FONT}" role="img">', '<rect width="100%" height="100%" fill="#ffffff"/>',
          f'<rect x="20" y="16" width="{W - 40}" height="{H - 32}" fill="#ffffff" stroke="#334155" stroke-width="2"/>',
          f'<text x="{W / 2}" y="50" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">{e(m["class"])}</text>',
@@ -296,8 +304,13 @@ def draw_flow(m):
     first = x + 3  # 合流：始まりか、一巡して戻ったものの、どちらかが来れば進む
     o.append(dia(first))
     x += 20
-    for name, k, _ in m["ops"]:
+    for i, (name, k, _) in enumerate(m["ops"], 1):
         out, aside, how = m["out"][name]
+        if back and i == back[1]:
+            arrow(x, x + gap)
+            again = x + gap + 17  # 合流：前の手順から来たものか、途中へ戻ったものの、どちらかが来れば進む
+            o.append(dia(again))
+            x += gap + 34
         arrow(x, x + gap)
         x += gap
         o.append(f'<rect x="{x:.1f}" y="{y - ah / 2}" width="{aw:.1f}" height="{ah}" rx="22" fill="#f8fafc" stroke="{navy}" stroke-width="2.2"/>')
@@ -324,6 +337,10 @@ def draw_flow(m):
     lx, up = fork, 122
     o.append(f'<path d="M{lx:.1f},{y - 17} V{up} H{first:.1f} V{y - 19} M{first - 6:.1f},{y - 30} L{first:.1f},{y - 19} L{first + 6:.1f},{y - 30}" fill="none" stroke="{red}" stroke-width="2"/>'
              f'<text x="{(lx + first) / 2:.1f}" y="{up - 12}" font-size="18" text-anchor="middle" fill="{red}">[{e(m["flow"])}]</text>')
+    if back:
+        low = H - 44
+        o.append(f'<path d="M{lx:.1f},{y + 17} V{low} H{again:.1f} V{y + 19} M{again - 6:.1f},{y + 30} L{again:.1f},{y + 19} L{again + 6:.1f},{y + 30}" fill="none" stroke="{LINES[0]}" stroke-width="2"/>'
+                 f'<text x="{(lx + again) / 2:.1f}" y="{low - 12}" font-size="18" text-anchor="middle" fill="{LINES[0]}">[{e(back[0])}]</text>')
     if m["who"]:  # 行う人を箱の上に置き、その分だけ図を下げる（2026-12-23）
         up = 130
         o[0] = o[0].replace(f'viewBox="0 0 {W} {H}"', f'viewBox="0 0 {W} {H + up}"')

@@ -589,7 +589,7 @@ def props(md, ktype=None):
             out.append(f"行う人：「{p['who']}」" + ("。向ける相手：" if p["on"] else "") + "・".join("・".join(f"「{x}」" for x in a.split(" / ")) + (f"（{b}）" if b else "") for a, b in p["on"].values()))
         if p["flow"]:
             out[0] = "図の種類：UML のクラスの箱の中に、操作を順に行う流れ（アクティビティ図）を描いたもの"
-            out.append("順に渡すもの：" + "→".join(f"「{a}」" for a, _, _ in p["out"].values()) + f"。一巡：{p['flow']}")
+            out.append("順に渡すもの：" + "→".join(f"「{a}」" for a, _, _ in p["out"].values()) + (f"。戻る線：［{p['flow']}］なら 1 へ、［{p['back'][0]}］なら {p['back'][1]} へ" if p["back"] else f"。一巡：{p['flow']}"))
             aside = [f"「{b}」（{c}）" for _, b, c in p["out"].values() if b]
             if aside:
                 out.append("脇に置くもの：" + "・".join(aside))
