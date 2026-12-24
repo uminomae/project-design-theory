@@ -1,3 +1,38 @@
+<details class="msw-word" data-yomi="かいぎ" data-updated="2026-12-24" data-page="19" data-page-title="会議とは" data-rows="8" data-basis="21"><summary><span class="msw-head">「会議」の受け取られ方<span class="msw-meta">会議とは・8 段階・最終更新 2026-12-24</span></span></summary>
+
+<div id="msw-word-meeting" data-peek-title="「会議」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="meeting.html">会議とは</a>」（概念ページ）</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 会議の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-self-protective-other" data-peek-remote data-peek-mark="sf-sp-oth-1">1 分かれば思うように動かせる</a>・<a href="stage-descriptions.html#sf-self-protective-other" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a></li></ul> | <ul class="cell-list"><li>会議は、誰が力を握っているかを見る場として受け取られるのかもしれない</li><li>自分の望みや困りごとを口に出すと、つけこまれると感じるのかもしれない</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-conformist-rules" data-peek-remote data-peek-mark="sf-conf-boat">14 波風を立てない</a></li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#sf-conformist-control" data-peek-remote data-peek-mark="sf-conf-diverse">20 違いや多様さに戸惑う</a></li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#sf-conformist-org" data-peek-remote data-peek-mark="sf-conf-lead">25 上からの導きを期待する</a></li></ul> | <ul class="cell-list"><li>会議は、仲間の一人としてそこにいることを確かめる場として受け取られるのかもしれない</li><li>違う考えがあっても、波風を立てずに、上の人の話に合わせるのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-expert-other" data-peek-remote data-peek-mark="sf-ex-crit">6 批判は人の全体への叱責</a>・<a href="stage-descriptions.html#sf-expert-other" data-peek-remote data-peek-mark="sf-ex-oth-3">7 意見を足して上に立つ</a></li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-expert-rules" data-peek-remote data-peek-mark="sf-ex-rules">14 唯一の正しいやり方</a></li></ul> | <ul class="cell-list"><li>会議は、正しいやり方を示す場として受け取られるのかもしれない</li><li>相手の話を聞いてから自分の意見を足し、出した案への指摘は、自分の全体への叱責に聞こえるのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-achiever-other" data-peek-remote data-peek-mark="sf-ach-oth-2">7 気持ちや動機を目標に生かす</a></li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#sf-achiever-time" data-peek-remote data-peek-mark="sf-ach-urgent">16 時間が過ぎていく切迫</a></li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#sf-achiever-control" data-peek-remote data-peek-mark="sf-ach-society">19 社会は統制でき、良くできる</a></li></ul> | <ul class="cell-list"><li>会議は、目標に向けて決めるための場として受け取られるのかもしれない</li><li>人の気持ちにも関心を向けるが、決まらずに終わる会議は、時間が過ぎていくものに見えるのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-pluralist-other" data-peek-remote data-peek-mark="sf-pl-process">4 成果から過程と関係へ</a>・<a href="stage-descriptions.html#sf-pluralist-other" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-pluralist-fear" data-peek-remote data-peek-mark="sf-pl-text">26 誰も先に立って決めなくなる</a></li></ul> | <ul class="cell-list"><li>会議は、どの声にも場を作るためのものとして受け取られるのかもしれない</li><li>結論よりも進み方と関係に関心が向き、誰も先に立って決めなくなることもあるのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#sf-strategist-emotion" data-peek-remote data-peek-mark="sf-str-emo-2">15 強い気持ちは手がかり</a></li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-strategist-rules" data-peek-remote data-peek-mark="sf-st-rules">21 いくつもの見方を比べてまとめる</a></li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#sf-strategist-org" data-peek-remote data-peek-mark="sf-st-stake">35 誰を関わらせるかを選ぶ</a></li></ul> | <ul class="cell-list"><li>会議は、誰の声が要るかを選びながら、違う見方を比べてまとめる場として受け取られるのかもしれない</li><li>強い気持ちが出たときは、見るべきものの手がかりとして扱うのかもしれない</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#sf-construct-aware-time" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a></li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-construct-aware-rules" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a></li></ul> | <ul class="cell-list"><li>会議で決めた目的や区切りも、人が作ったものだと気づきながら、そこにいるのかもしれない</li><li>すぐに良い・悪いを決めたくなる自分の癖にも、気づくのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#sf-unitive-control" data-peek-remote data-peek-mark="sf-un-goal">13 目標に執着しない</a>・<a href="stage-descriptions.html#sf-unitive-control" data-peek-remote data-peek-mark="sf-un-conflict">14 ぶつかり合いを見届ける</a></li></ul> | 会議は、決まることも決まらないことも、過度に張りつめずに見届ける場として受け取られるのかもしれない |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「会議」という語の受け取られ方を推測したものです。
+
+多元と戦略家の行は、集まりの中での決め方をじかに述べた記述を根拠にしています。ほかの行には、人との関わり方・守り方・決め方などの記述を使いました。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。
+
+推測の列は、同じ行の根拠を会議に当てた Claude の推測です。原典にこの形の表はありません。
+
+</details>
+
+</div>
+
+</details>
+
 <details class="msw-word" data-yomi="かっとう" data-updated="2026-12-24" data-page="18" data-page-title="葛藤とは" data-rows="8" data-basis="18"><summary><span class="msw-head">「葛藤」の受け取られ方<span class="msw-meta">葛藤とは・8 段階・最終更新 2026-12-24</span></span></summary>
 
 <div id="msw-word-conflict" data-peek-title="「葛藤」の受け取られ方">
@@ -33,7 +68,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="いしき" data-updated="2026-12-23" data-page="20" data-page-title="意識の定義" data-rows="8" data-basis="19"><summary><span class="msw-head">「意識」の受け取られ方<span class="msw-meta">意識の定義・8 段階・最終更新 2026-12-23</span></span></summary>
+<details class="msw-word" data-yomi="いしき" data-updated="2026-12-23" data-page="21" data-page-title="意識の定義" data-rows="8" data-basis="19"><summary><span class="msw-head">「意識」の受け取られ方<span class="msw-meta">意識の定義・8 段階・最終更新 2026-12-23</span></span></summary>
 
 <div id="msw-word-consciousness" data-peek-title="「意識」の受け取られ方">
 
@@ -170,7 +205,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="こころとからだのあいだ" data-updated="2026-12-23" data-page="19" data-page-title="心と身体の間の仮説" data-rows="8" data-basis="16"><summary><span class="msw-head">「心と身体の間」の受け取られ方<span class="msw-meta">心と身体の間の仮説・8 段階・最終更新 2026-12-23</span></span></summary>
+<details class="msw-word" data-yomi="こころとからだのあいだ" data-updated="2026-12-23" data-page="20" data-page-title="心と身体の間の仮説" data-rows="8" data-basis="16"><summary><span class="msw-head">「心と身体の間」の受け取られ方<span class="msw-meta">心と身体の間の仮説・8 段階・最終更新 2026-12-23</span></span></summary>
 
 <div id="msw-word-mind-body-between" data-peek-title="「心と身体の間」の受け取られ方">
 
@@ -366,7 +401,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="ないはつてきどうき" data-updated="2026-12-23" data-page="21" data-page-title="内発的動機の誤解を、欠けの駆動で解く" data-rows="6" data-basis="12"><summary><span class="msw-head">「内発的動機」の受け取られ方<span class="msw-meta">内発的動機の誤解を、欠けの駆動で解く・6 段階・最終更新 2026-12-23</span></span></summary>
+<details class="msw-word" data-yomi="ないはつてきどうき" data-updated="2026-12-23" data-page="22" data-page-title="内発的動機の誤解を、欠けの駆動で解く" data-rows="6" data-basis="12"><summary><span class="msw-head">「内発的動機」の受け取られ方<span class="msw-meta">内発的動機の誤解を、欠けの駆動で解く・6 段階・最終更新 2026-12-23</span></span></summary>
 
 <div id="msw-word-intrinsic-motivation" data-peek-title="「内発的動機」の受け取られ方">
 
