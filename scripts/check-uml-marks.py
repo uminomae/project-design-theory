@@ -452,8 +452,12 @@ def map_notes():
     def members(x, h):
         m = re.search(r"<main\b.*?</main>", h, re.S)
         b = m.group(0) if m else h
+        # 画面のスクリプトが組む目次（cs）は、同じ一覧を static-nav に書き出している。HOME は上の帯の nav も目次と読む
+        nav = "".join(re.findall(r"<!-- static-nav:start.*?static-nav:end -->", h, re.S))
+        nav += "".join(re.findall(r"<nav\b.*?</nav>", h, re.S)) if x == "pd/index.html" else ""
         for t in ("nav", "footer", "header", "aside"):
             b = re.sub(rf"<{t}\b.*?</{t}>", "", b, flags=re.S)
+        b += nav
         base = posixpath.dirname(x[3:] if x.startswith("pd/") else x)
         out = set()
         for href in re.findall(r'href="([^"#?]*)', b):
@@ -473,7 +477,8 @@ def map_notes():
     for m in maps:
         listed |= members(m, pages[m][2])
     orphan = [x for x, (k, pl, h) in pages.items()
-              if pl not in ("outside", "vendor") and own(x) and x != "pd/index.html" and x not in listed]
+              if pl not in ("outside", "vendor") and own(x) and x != "pd/index.html" and x not in listed
+              and not re.search(r'<meta name="robots" content="[^"]*noindex', h)]  # 検索に出さないページは、わざと目次に載せていない
     out = []
     if orphan:
         out.append(f"§8.3：どの目次の中身にも出ないページ {len(orphan)} 枚：{short(orphan)}")

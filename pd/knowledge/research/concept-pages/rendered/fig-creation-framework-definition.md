@@ -4,7 +4,7 @@
 - ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
 - クラス：「創造の現状分析フレームワーク」
 - 性質（属性）：「見る語」「使う所」「持たないもの」「生むもの」
-- つながり（関連）：「創造の五段階」「心の現状分析手法」「Love駆動開発」
+- つながり（関連）：「創造の5段階」「心の現状分析手法」「Love駆動開発」
 - 区別するもの：「創造的思考」
 - 制約：「枠を、先を予測する道具と読まない」「何にでも当てはまることを、正しさの証と読まない」「違うスケールの五つの段を、一つの範囲で混ぜて読まない」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
@@ -16,7 +16,7 @@
 <p class="fig-title"><b>創造の現状分析フレームワークのクラス図</b> <a class="info-i" href="#fig-creation-framework-definition-props" aria-label="創造の現状分析フレームワークのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-creation-framework-definition" data-zoom data-zoom-title="創造の現状分析フレームワークのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 656" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「創造の現状分析フレームワーク」の Class（見る語・使う所・持たないもの・生むもの）があります。創造の五段階・心の現状分析手法・Love駆動開発とのつながりの線、創造的思考との区別の線、満たす約束の二つの interface（創造の5段階・段階の受け取られ方）への実現の線、読み違えを止める三つの制約の注があります。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 656" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「創造の現状分析フレームワーク」のクラスがあります。性質は、「見る語」（場・波・縁・渦・束）、「使う所」（目の前の物事を見る・論を並べて比べる・概念を段に当てはめる）、「持たないもの」（段階の仮説の検証（「創造とは」が持つ））、「生むもの」（気づきという渦（揺らぎとなり、次の渦を生む））です。つながりの線が、「創造の5段階」（同じ語の、仮説としての使い方）、「心の現状分析手法」（関係を縁の段に当てはめる）、「Love駆動開発」（開発の形を五つの語で書く）へ伸びます。区別の線が、「創造的思考」（人の思考の段か、物事が生まれる動きを見る語か）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める三つの制約の注があります：「枠を、先を予測する道具と読まない」「何にでも当てはまることを、正しさの証と読まない」「違うスケールの五つの段を、一つの範囲で混ぜて読まない」。">
 <rect width="1440" height="656" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="326" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">創造の現状分析フレームワーク</text>
@@ -43,8 +43,11 @@
 <rect class="uml-link__hit" x="546.0" y="377" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="411" font-size="19" text-anchor="start" fill="#0f172a">生むもの = 気づきという渦（揺らぎとなり、次の渦を生む）</text>
 </a>
+<a class="uml-link" href="../cs/reader/five-stages.html" aria-label="創造の5段階のページへ"><title>創造の5段階のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">創造の五段階</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">同じ語の、仮説としての使い方</text>
 <polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="psyche-asis.html" aria-label="心の現状分析手法のページへ"><title>心の現状分析手法のページへ</title>

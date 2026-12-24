@@ -5,7 +5,7 @@
 - クラス：「重力の井戸」
 - 何の一種か（汎化）：「模式図」
 - 性質（属性）：「くぼみの深さ」「中心は動かない」「中心は何もないかに見える」「中心は自分から見えない」
-- つながり（関連）：「Love駆動開発」「愛は、重力に似ていないか」
+- つながり（関連）：「Love駆動開発」「愛と重力の類似」
 - 区別するもの：「ブラックホール」
 - 制約：「空間が下へへこんでいると読まない」「太陽が宇宙で静止していると読まない」「太陽の中心が空っぽだと読まない」「Love と重力が同じ法則に従うとは言わない」
 - 実例：「図A 重力」「図B 愛」
@@ -18,7 +18,7 @@
 <p class="fig-title"><b>重力の井戸のクラス図</b> <a class="info-i" href="#fig-gravity-well-definition-props" aria-label="重力の井戸のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-gravity-well-definition" data-zoom data-zoom-title="重力の井戸のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 932" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="重力の井戸のクラス図。重力の井戸は、重力のはたらきをすり鉢のようなくぼみとして描いた模式図の一種。性質は、くぼみの深さ（重力ポテンシャル。教科書の事実）、中心は動かない（模式図の約束）、中心は何もないかに見える、中心は自分から見えない（視点の論理）。実例は二つで、図A 重力（中心は太陽、深さは重力ポテンシャル）と、図B 愛（中心は愛、深さは引き寄せの強さ。たとえ）。Love駆動開発と、「愛は、重力に似ていないか」につながり、ブラックホールとは、ほかの中心として区別する。空間が下へへこんでいると、太陽が宇宙で静止していると、太陽の中心が空っぽだと読まない。Love と重力が同じ法則に従うとは言わない。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 932" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「重力の井戸」のクラスがあります。一般の語「模式図」の下位に立ちます。性質は、「くぼみの深さ」（重力ポテンシャル）、「中心は動かない」（周りを回している）、「中心は何もないかに見える」（回すのは場の形）、「中心は自分から見えない」（見ている点は視野に無い）です。つながりの線が、「Love駆動開発」（見えない駆動源を考えるのに借りる）、「愛と重力の類似」（中心の三つの性質を愛に当てる）へ伸びます。区別の線が、「ブラックホール」（ほかの中心）へ伸びます。実例は「図A 重力」「図B 愛」です。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める四つの制約の注があります：「空間が下へへこんでいると読まない」「太陽が宇宙で静止していると読まない」「太陽の中心が空っぽだと読まない」「Love と重力が同じ法則に従うとは言わない」。">
 <rect width="1440" height="932" fill="#ffffff"/>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="840" y="68" font-size="22" text-anchor="middle" fill="#0f172a">模式図</text>
@@ -58,9 +58,9 @@
 </a>
 <text x="238" y="59.0" font-size="14" text-anchor="start" fill="#334155">見えない駆動源を考えるのに借りる</text>
 <polyline points="230,66.0 476,66.0 540.0,204" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="gravity-love.html" aria-label="愛は、重力に似ていないかのページへ"><title>愛は、重力に似ていないかのページへ</title>
+<a class="uml-link" href="gravity-love.html" aria-label="愛と重力の類似のページへ"><title>愛と重力の類似のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="13" text-anchor="middle" fill="#0f172a">愛は、重力に似ていないか</text>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">愛と重力の類似</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">中心の三つの性質を愛に当てる</text>

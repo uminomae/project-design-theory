@@ -304,6 +304,29 @@ def claims():
     return out
 
 
+def uml_trunk():
+    """論の幹の活動図（uml-trunk/trunk.svg）と、線ごとの根拠の表。正本は trunk.json（設計書 §8.10）"""
+    spec = importlib.util.spec_from_file_location("uml_trunk", REPO / "pd/scripts/uml_trunk.py")
+    ut = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(ut)
+    t = ut.load()
+    svg = (ut.DIR / "trunk.svg").read_text(encoding="utf-8").replace(ut.SITE, "").replace(' target="_blank" rel="noopener"', ' style="text-decoration:none"')  # 下線は実例と読まれる（§8.11）
+    svg = re.sub(r">\s*\n\s*<", "><", svg).strip()
+    names = {x["id"]: x["名"] for x in t["部品"]}
+    rows = []
+    for e in sorted((x for x in [t["全体"], *t["見方"], *t["線"]] if x.get("番号")), key=lambda x: x["番号"]):
+        if "から" in e:
+            what = f"{names[e['から']]} → {names[e['へ']]}" + (f"：{e['名']}" if e.get("名") else "")
+        else:
+            what = e["名"]
+        src = "<br>".join(f'<a href="{g["page"]}.html#{g["章"]}">{esc(pages()["reader/" + g["page"] + ".html"]["title"])}</a>「{esc(g["語"])}」' for g in e["根拠"])
+        if e.get("読みの分"):
+            src += f"<br>«{e['固さ']}»：{esc(e['読みの分'])}"
+        rows.append((f"{ut.num(e)} {esc(what)}", src))
+    return ('<figure id="fig-site-uml-trunk" data-zoom data-zoom-title="論の流れの UML の図" style="max-width:640px;margin-inline:auto">'
+            f"{svg}</figure>\n\n<details><summary>詳しく — 線の一本ずつの根拠</summary>{table(('線・見方', '本文の言い回し'), rows)}</details>")
+
+
 def expand(md):
     """印を数・図・一覧に置き換える。印が無ければそのまま返す。"""
     if not re.search(r"<!--(C4|UMLN)-", md):
@@ -320,7 +343,7 @@ def expand(md):
                  "C4-KINDS": lambda: table(("種類（ナレッジタイプ）", "印", "数"),
                                            [(n, f"<code>{v}</code>", sum(p["kind"] == v for p in P.values())) for n, v in KINDS]),
                  "UMLN-SCOPE": scope, "UMLN-N": lambda: len(P), "UMLN-COUNTS": uml_counts, "UMLN-OVERLAP": uml_overlap,
-                 "UMLN-LISTS": uml_lists, "UMLN-ALL": uml_all,
+                 "UMLN-TRUNK": uml_trunk, "UMLN-LISTS": uml_lists, "UMLN-ALL": uml_all,
                  "UMLN-PROC": lambda: sum(p["kind"] == "proc" and not f.endswith("-en.html") for f, p in P.items())}
         if name in fixed and not arg:
             return str(fixed[name]())
