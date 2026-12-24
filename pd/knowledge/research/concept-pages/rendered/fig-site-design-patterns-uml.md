@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（«interface» と、それを満たす Realization）
 - ページの種類（ナレッジタイプ）：アダプタ（adapter）
 - 約束（«interface»）の名：「デザインパターンを、このサイトに当てる」
-- 操作：「① 知識の整理」「② プログラム」「③ 論とやり方」
+- 操作：「① コンテンツの整理」「② プログラム」「③ 論とやり方」
 - 約束を満たすもの：「Facade」「Adapter」「Composite」「Strategy」「Observer」「Command」「Chain of Responsibility」「Mediator」「Template Method」「Visitor」「Proxy」「Decorator」「Builder」「Singleton」「Interpreter」「Prototype」「Memento」「Iterator」
 - 読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -13,13 +13,13 @@
 <p class="fig-title"><b>使っている 18 のパターンの図</b> <a class="info-i" href="#fig-site-design-patterns-uml-props" aria-label="使っている 18 のパターンの図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-site-design-patterns-uml" data-zoom data-zoom-title="使っている 18 のパターンの図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1034" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» デザインパターンを、このサイトに当てるの図。操作は、知識の整理・プログラム・論とやり方の三つ。使っている 18 のパターンが、点線と白い三角で、この約束を満たす。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1034" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» デザインパターンを、このサイトに当てるの図。操作は、コンテンツの整理・プログラム・論とやり方の三つ。使っている 18 のパターンが、点線と白い三角で、この約束を満たす。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <rect x="380" y="20" width="440" height="184" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
 <text x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">デザインパターンを、このサイトに当てる</text>
 <line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
-<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">① 知識の整理()</text>
+<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">① コンテンツの整理()</text>
 <text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">② プログラム()</text>
 <text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">③ 論とやり方()</text>
 <path d="M600.0,220 L600.0,942.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>

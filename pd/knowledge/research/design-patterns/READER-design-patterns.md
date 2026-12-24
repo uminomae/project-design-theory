@@ -11,7 +11,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="site-design-patterns.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトで、デザインパターンはどこでどのように使われているか</span><span class="reader-linkcard__sub">知識の整理・プログラム・論とやり方の三つの視点で、23 のパターンを当てた結果</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-design-patterns.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトで、デザインパターンはどこでどのように使われているか</span><span class="reader-linkcard__sub">コンテンツの整理・プログラム・論とやり方の三つの視点で、23 のパターンを当てた結果</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-design-patterns.html</span></span>
 </a>
 </div>
 
@@ -139,9 +139,9 @@
 
 このサイトでは、デザインパターンの話が三つ重なっています。
 
-- **知識を整理する：** ナレッジマネジメントの話です。書き手が、ページの役割を決めるために使います。目次は Facade、一般の概念や外の論をつなぐページは Adapter です。
-- **プログラムを書く：** コーディングの話です。書き手が、ページを組み立て、画面を動かします。小窓は Proxy と同じ形です。
-- **論とやり方を読む：** 読者が、このサイトをデザインパターンの本のように引く話です。くり返し出てくるものに付いた、「負債の形」などの名前を読みます。
+- **コンテンツの整理：** ナレッジマネジメントの話です。書き手が、ページの役割を決めるために使います。目次は Facade、一般の概念や外の論をつなぐページは Adapter です。
+- **プログラム：** コーディングの話です。書き手が、ページを組み立て、画面を動かします。小窓は Proxy と同じ形です。
+- **論とやり方：** 読者が、このサイトをデザインパターンの本のように引く話です。くり返し出てくるものに付いた、「負債の形」などの名前を読みます。
 
 三つの見分け方と実物は、「[混ざりやすい、三つの視点](site-design-patterns.html#sdp-views)」にあります。
 
