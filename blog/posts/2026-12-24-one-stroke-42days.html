@@ -41,8 +41,8 @@ if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
 <meta property="article:tag" content="Love駆動開発">
 <meta property="article:tag" content="UML">
 <!-- 状態（どこまで育ったか）：思いつき・推敲中・まとめ のどれか。日記など状態を持たない記事は、この行と本文の bl-status を消す -->
-<meta name="bl:status" content="まとめ">
-<!-- 直したら更新日を足す（本文の bl-post__updated と同じ日付に）：<meta property="article:modified_time" content="YYYY-MM-DD"> -->
+<meta name="bl:status" content="思いつき">
+<meta property="article:modified_time" content="2026-12-24">
 <link rel="icon" href="../../favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -84,9 +84,9 @@ if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
     <header class="bl-post__head">
       <h1 class="bl-post__title">一筆書き的に42日間書いたものを、オブジェクト指向っぽく繋いでみた</h1>
       <div class="bl-post__meta">
-        <span class="bl-status" data-status="まとめ">まとめ</span>
+        <span class="bl-status" data-status="思いつき">思いつき</span>
         <time datetime="2026-12-24">2026-12-24</time>
-        <!-- 直したら：<span class="bl-post__updated-wrap">更新 <time class="bl-post__updated" datetime="YYYY-MM-DD">YYYY-MM-DD</time></span> -->
+        <span class="bl-post__updated-wrap">更新 <time class="bl-post__updated" datetime="2026-12-24">2026-12-24</time></span>
         <ul class="bl-tags" aria-label="タグ">
           <li><a class="bl-tag" href="../?tag=プロジェクトデザイン">#プロジェクトデザイン</a></li>
           <li><a class="bl-tag" href="../?tag=Love駆動開発">#Love駆動開発</a></li>
@@ -107,6 +107,8 @@ if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
       <h2>42日間、一筆書き的に書いた</h2>
       <p>2026年初から、グラビトンの発見を期待していて、重力を純粋な知的好奇心で抱持していたのです。重力のくぼみのような動画が SNS で流れてきて、Love に近いとなんとなく思ったのですね。</p>
       <p>ターニングポイントは、Love は重力のようだと気づいたところです。駆動源という視点で Love駆動開発をまとめました。それに紐づく必要な概念の部品を、一筆書き的に辿るように上げて、それらを UML で接続してみました。</p>
+      <p>春はモデルが弱く、トークンも不足し、限界がありました。そして半年、量子論のイメージで創造の構造を描いたように、相対性理論のイメージで Love を定義しました。この駆動源を前提に、足場が揃ったので、演繹的に一気に進めたのだと思います。</p>
+      <p>特に計画したわけではありません。必要なものを配置していっただけです。私がやりたいようにやってきただけなので、私にとってわかりやすいやり方です。一本道なんでしょう。一筆書きのように、と言っているのですから。</p>
 
       <h2>設計書の書き方で繋いだ</h2>
       <p>一筆書き的に書いたものを、記述のルールに則って、<a href="#k-oo">オブジェクト指向っぽく</a>繋いでみました。</p>
@@ -117,7 +119,15 @@ if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
       <p>やってみたら、アダプトできました。対話はスムーズで、チャットで伝えられるレベルでした。私がきちんと細部まで理解していることは、簡単に進みました。発達段階と心理的防衛機制などの、恐れによる接続は簡単でした。長く探求していたことだったからです。</p>
       <figure class="bl-figure"><svg class="uml" viewBox="0 0 360 492" role="img" aria-label="四つの概念を箱で描いた図。自我の発達段階と心理的防衛機制は「守り方が段階で違う」、心理的防衛機制と感情処理は「処理しきれないものが漏れる」という関連の線で結ばれ、感情処理は情報処理の一種として白い三角の線で結ばれる。"><rect class="b" x="20" y="8" width="320" height="64"/><text class="n" x="180" y="30">自我の発達段階</text><path class="l" d="M20 40H340"/><text class="a" x="32" y="60">見分ける所 = 何を対象にでき、何の中から見るか</text><path class="l" d="M60 72V128"/><text class="r" x="72" y="105">関連：守り方が段階で違う</text><rect class="b" x="20" y="128" width="320" height="64"/><text class="n" x="180" y="150">心理的防衛機制</text><path class="l" d="M20 160H340"/><text class="a" x="32" y="180">守るもの = 不安や苦痛から心を守る</text><path class="l" d="M60 192V248"/><text class="r" x="72" y="225">関連：処理しきれないものが漏れる</text><rect class="b" x="20" y="248" width="320" height="104"/><text class="n" x="180" y="270">感情処理</text><path class="l" d="M20 280H340"/><text class="a" x="32" y="300">入力 = 出来事に触れる</text><text class="a" x="32" y="320">処理 = 評価・体験・気づき・名づけ</text><text class="a" x="32" y="340">出力 = 感情を表す</text><path class="l" d="M60 352V404"/><path class="tri" d="M60 420L51 404H69Z"/><text class="r" x="78" y="390">一般化：感情処理は、情報処理の一種</text><rect class="b" x="20" y="420" width="320" height="64"/><text class="n" x="180" y="442">情報処理</text><path class="l" d="M20 452H340"/><text class="a" x="32" y="472">すること = 解き、ほかの形に変えて渡す</text></svg><figcaption>発達段階と心理的防衛機制のまわりを、サイトの UML の書き方で描いた図（作図は Claude）。箱が概念で、線に、どう関わるかを書いています。性質と線は、一部だけです。読み方は、巻末の<a href="#k-boxes">解説</a>にあります。</figcaption></figure>
       <p>曖昧なところは、接続が難しいです。羨望と、欠損駆動の欠けの接続は、今やっているところです。概念や構造の微細な理解がないと進まないので、探索的に勉強して進めています。でも、UML などのルールに沿って記述してみると、曖昧さの分離がわかります。リファクタリングのようで、テストのような作業になっていると思います。</p>
-      <p>完璧に接続するのは、無理があると思っています。でも、私の期待以上に接続できました。創造、愛、プロジェクト、設計から枝が伸びて、感情や時間や負債とも繋がっています。</p>
+      <p>AI は、概念を定義するための探索に有効でした。定義が進んだのは、創造、愛、信頼など、曖昧な概念の言葉です。</p>
+      <p>完璧に接続するのは、無理があると思っています。でも、私の期待以上に接続できました。創造、愛、プロジェクト、設計から枝が伸びて、感情や時間や負債とも繋がっています。見どころは、心の概念まで含めて、プロジェクトマネジメント領域と繋いだことだと思います。</p>
+
+      <h2>この作業に、名前を付ける</h2>
+      <p>配置していったものを、言語化しながら進めています。このブログも、振り返りという行動の言語化です。</p>
+      <p>この作業をくくるとしたらどんな概念だろうか、どんな名前だろうか、と考えていました。デザインパターンの<a href="#k-facade">ファサード</a>、というのが最もいいように思いました。他のデザインパターンにも興味を持ってもらえるからです。</p>
+      <p>内容は、ただの図解の手順です。重要なことを丸で囲み、関係を線で結び、線に名前を付けます。それをくり返して、線が集まる所を上に置きます。でも、今回の私の AI 協働42日間＋αのように機能します。</p>
+      <p>プロセス思考だろうが、手順書だろうが、モジュールのインターフェースで I/O を記述する「デザインルール」だろうが、なんでもいいのです。結局のところ、丸でくくれるか、接続できるか、じゃないかなと思います。丸でくくるには、それが何か（what）がわからないといけません。接続するには、二つの what の微細な理解が必要です。</p>
+      <p>私の AI 協働のデザインから一般化・抽象化したものが、設計方法の設計にあたると思います。</p>
 
       <h2>いまの所と、使い方</h2>
       <p>このガイドは、プロジェクトをやる人全員に読んでほしいです。人生というプロジェクトに役立つと思うからです。</p>
@@ -179,8 +189,22 @@ general 情報処理 | 信号を処理する広い意味での</code></pre>
       <p>四つが同じ心の別の所を見ている、というのは、仮に置いた前提です。障害の名は、診断でなく、目立つ現れの呼び名として読んでいます。三つめの問いも含む全体は、<a href="../../reader/fear-stages-personality.html">自我の発達段階と性格を、恐れから読む</a>にあります。</p>
       <p>同じように、認知・感情・ホルモン・免疫・神経など、人の情報処理を語る別々の語も、一枚の地図につないでいます（<a href="../../reader/human-information-processing.html">人の情報処理の語を、意識とはの地図で読む</a>）。</p>
 
+      <h3 id="k-facade">ファサード：込み入った中身に、入口を一つ付ける</h3>
+      <p>デザインパターンは、設計でくり返し出会う問題と、その解き方の組に、名前を付けたものです（<a href="../../reader/design-patterns.html">デザインパターンとは</a>）。ファサードはその一つで、込み入った中身の手前に、簡単な窓口を置きます。</p>
+      <p>サイトでは、これを五つの手順にしています（<a href="../../reader/project-pattern-facade.html">プロジェクトのデザインパターン：ファサード</a>）。42日間の作業を、手順に並べると、次のようになります。はじめからこの手順で進めたのではなく、あとから並べた、Claude の読みです。</p>
+      <table>
+        <thead><tr><th>手順</th><th>42日間の作業</th></tr></thead>
+        <tbody>
+          <tr><td style="white-space:nowrap">1　囲む</td><td>必要な概念の部品を、一筆書き的に上げた</td></tr>
+          <tr><td style="white-space:nowrap">2　つなぐ</td><td>UML で接続した</td></tr>
+          <tr><td style="white-space:nowrap">3　名付ける</td><td>どう関わるかを、言葉にした。アダプタが要ったのは、ここ</td></tr>
+          <tr><td style="white-space:nowrap">4　くり返す</td><td>曖昧なところを分けて、描き直している</td></tr>
+          <tr><td style="white-space:nowrap">5　持ち上げる</td><td>線が多く集まったのは、順に、Love駆動開発、自我の発達段階、感情処理</td></tr>
+        </tbody>
+      </table>
+
       <h3>どのくらい繋がっているか</h3>
-      <p>2026年12月24日の時点で、箱は131あります。そのうち112が、一つの網に繋がっています。ほかの19は、まだこの網の外にあります。線がいちばん多く集まるのは、Love駆動開発です。</p>
+      <p>2026年12月24日の時点で、箱は137あります。そのうち116が、一つの網に繋がっています。ほかの21は、まだこの網の外にあります。線がいちばん多く集まるのは、Love駆動開発です。</p>
 
       <h3>全体の流れ</h3>
       <p>箱と線の図は、一つ一つの概念の関わりを描きます。全体の流れは、12月23日に、別の一枚に描きました。欠けに動かされた自分が、作業を通って環境へ応えます。環境の変化と、確かめて直すことが、自分へ戻ります。</p>
@@ -248,6 +272,15 @@ general 情報処理 | 信号を処理する広い意味での</code></pre>
       <p>この図の線の一本ずつの根拠は、<a href="../../reader/site-uml.html#論の流れを-uml-で見る">このサイトを、UML で読む</a>にあります。UML そのものの説明は、<a href="../../reader/uml.html">UML とは</a>にあります。</p>
     </section>
 
+    <details class="bl-details bl-revisions">
+      <summary>改稿の記録</summary>
+      <div class="bl-details__body">
+        <ul>
+          <li><time datetime="2026-12-24">2026-12-24</time>章「この作業に、名前を付ける」と、ファサードの解説を足した。42日より前の足場、AI との探索、設計方法の設計についての文を足し、箱の数を測り直した</li>
+        </ul>
+      </div>
+    </details>
+
     <!-- 関連するページ（要らなければ、この section を消す）。SNS の投稿の末尾のリンクは本文に残さず、ここへ移す。
          __note はどういう関わりのリンクか（投稿の末尾の添え書きがあれば、その言葉）、__desc は行き先のページの題・副題・冒頭の言葉から取る -->
     <section class="bl-related" aria-labelledby="related-title">
@@ -257,6 +290,11 @@ general 情報処理 | 信号を処理する広い意味での</code></pre>
           <p class="bl-related__note">42日間の作業の記録</p>
           <a class="bl-related__link" href="../../ai-collab/ai-42days-1.html">AI 協働 42 日の記録：「プロジェクトをデザインする方法」をデザインする</a>
           <p class="bl-related__desc">AI（Claude）と42日でこのサイトを作った一例の記録。三本のノートの一つ目</p>
+        </li>
+        <li class="bl-related__item">
+          <p class="bl-related__note">この作業に付けた名前</p>
+          <a class="bl-related__link" href="../../reader/project-pattern-facade.html">プロジェクトのデザインパターン：ファサード</a>
+          <p class="bl-related__desc">込み入った営みに、中を全部知らない人のための入口を付けるやり方</p>
         </li>
         <li class="bl-related__item">
           <p class="bl-related__note">全体の流れを、別の図で読む</p>
@@ -284,16 +322,19 @@ general 情報処理 | 信号を処理する広い意味での</code></pre>
     <button type="button" class="bl-dialog__close" data-bl-close>閉じる</button>
   </div>
   <div class="bl-dialog__body">
-    <p>この窓は Claude が書いた補足です。本文は pjdhiro の文です。ここには、本文に出てくる語の説明を並べます。UML とオブジェクト指向のことは、記事のいちばん後ろの「解説：どう繋いでいるか」にあります。</p>
+    <p>この窓は Claude が書いた補足です。本文は pjdhiro の文です。ここには、本文に出てくる語の説明を並べます。UML・オブジェクト指向・ファサードのことは、記事のいちばん後ろの「解説：どう繋いでいるか」にあります。</p>
     <ul>
       <li>「42日間」：2026年11月7日から12月18日まで。この間の作業は、「<a href="../../ai-collab/ai-42days-1.html">AI 協働 42 日の記録</a>」のノート三本に書いています。</li>
       <li>「一筆書き的に」：概念のページは、おおよそ次の順に上がりました。安心・不安・防衛（11月12日）、思考・推論・止観（25日）、構想・デザイン（28〜29日）、感情処理・感情（12月4〜5日）、プロジェクト・計画（7日）、負債・知への信頼（8日）、抱持・信頼（11日）。</li>
       <li>「グラビトン」：重力を伝えると考えられている粒子。まだ見つかっていません。</li>
+      <li>「春は」「半年」：42日間より前の、2026年の春からの作業のこと（<a href="../../ai-collab/ai-42days-1.html">AI 協働 42 日の記録</a>の「前史」）。</li>
       <li>「抱持」：違和感を、すぐに答えにせず、問いのまま抱え保つこと（<a href="../../reader/holding.html">抱持とは</a>）。</li>
       <li>「Love駆動開発」：目標や意欲の背後で、それらを動かしているものを駆動源と見て、「Love と呼びたいもの」と置く見方（<a href="../../reader/ldd-concept.html">Love駆動開発の定義</a>）。</li>
       <li>「プロパティ」：プログラムの部品（オブジェクト）が持つ性質。ここでは、概念の性質のこと。</li>
       <li>「暗黙知」：できていても、言葉にはしきれない知識。</li>
       <li>「アダプト」：調べれば出てくる一つ一つの概念を、自分の論のどこに、どう接続するかを決めること。</li>
+      <li>「デザインルール」：部品を別々に作っても、つなげると一つに働くように、前もって決めておく決まり。ボールドウィンとクラークの本の題でもあります（<a href="../../reader/ldd-input.html#ldd-thinking">思考の類型と、デザインルール</a>）。</li>
+      <li>「I/O」：入力と出力。部品が何を受け取り、何を渡すか。</li>
       <li>「欠損駆動」：何かが欠けている感じや違和感を、駆動源にする構え（<a href="../../ks/index.html">欠損駆動思考</a>）。</li>
     </ul>
   </div>
