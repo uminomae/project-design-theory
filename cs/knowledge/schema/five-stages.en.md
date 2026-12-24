@@ -1,4 +1,4 @@
-<!-- ja-source-sha: 1d65147fe6c1cd2a -->
+<!-- ja-source-sha: 7e885ec75b6921f4 -->
 # Five Stages of Creation — English copy of the current definition
 
 This file is the English translation of the part of `five-stages.md` that appears on the "Current Definition" page. The Japanese file is the source. `python3 cs/scripts/build-five-stages.py` builds `cs/reader/five-stages-en.html` from the text below the line. When the Japanese source changes, the build stops and prints a new hash: translate the changed part again and put that hash on the first line.
@@ -37,7 +37,7 @@ A wave is a change in the situation. There is no sea without any waves at all, s
 
 **The border where different things meet and collide. New relations and rules arise there.**
 
-"Collide" covers not only pushing against each other but also two opposites facing each other. What collides is not only what is good. Unpleasant things, bad things, and unwanted things are also included and carried along, not set outside. Forms in which something new arises without passing through opposition or collision do not resemble these five stages. The English word Edge is a different term from the "edge of chaos" of complex systems.
+"Collide" covers not only pushing against each other but also two opposites facing each other. "Collide" is itself a metaphor: it puts what happens at a fine scale into the words of a larger scale. At the fine scale, phenomena that have crossed a threshold lie next to each other at a boundary. What collides is not only what is good. Unpleasant things, bad things, and unwanted things are also included and carried along, not set outside. Forms in which something new arises without passing through opposition or collision do not resemble these five stages. The English word Edge is a different term from the "edge of chaos" of complex systems.
 
 ### Vortex (渦)
 
@@ -130,4 +130,4 @@ Features reported in the survey of 30 fields, to be discussed alongside Layer 1.
 | 2026-11-29 | Three easy misreadings placed in Layer 1 (integration, Bundle to Field, rotation). |
 | 2026-11-30 | Seven more easy misreadings brought in from the earlier guide's "common misreadings", making ten. |
 | 2026-12-23 | A note added to Edge: "collide" also covers two opposites facing each other. The one-sentence definition is unchanged. |
-| 2026-12-24 | "What is called creation" added to Layer 1. The one-sentence definitions are unchanged. |
+| 2026-12-24 | "What is called creation" added to Layer 1. A note added to Edge: "collide" is itself a metaphor. The one-sentence definitions are unchanged. |
