@@ -1295,7 +1295,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 良い意味だけが残った言葉を集める（工事中・noindex・アダプタ）。七つの言葉の、もとの意味と今の使われ方を並べる（2026-12-24）
+        # 良い意味だけが残った言葉を集める（工事中・noindex・アダプタ）。五つの言葉の、もとの意味と今の使われ方を並べる（2026-12-24）
         ROOT / "knowledge/research/saintification/READER-saintification.md",
         ROOT / "scripts/reader-saintification-template.html",
         ROOT / "reader/saintification.html",

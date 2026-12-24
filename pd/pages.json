@@ -7008,27 +7008,26 @@
    "authorship": "pjdhiro-question",
    "ditaType": "reference",
    "status": "draft",
-   "version": "1.004",
+   "version": "1.005",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
    "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings.html"
    ],
    "adapts": {
     "hub": "聖人化",
     "members": [
      "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation.html",
+     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
      "カリスマ（ウェーバー 1922）",
-     "レジリエンス（ホリング 1973）",
-     "創造性（クロプリー 2010）",
-     "社会関係資本（ポルテスとランドルト 1996）",
-     "メリトクラシー（ヤング 1958）",
-     "イノベーション（ゴダン 2014）"
+     "情熱（トラッドギル 2024）",
+     "創造性（クロプリー 2010）"
     ],
     "ground": {
      "kind": "same-form",
-     "note": "心理・政治・生態・社会・経済という別々の所の言葉に、もとの意味から良い所だけが残る変わり方が重なって見える"
+     "note": "動機・感情・人を引きつける力・工夫という別々のものを指す言葉に、もとの意味から良い所だけが残る変わり方が重なって見える"
     }
    }
   },
