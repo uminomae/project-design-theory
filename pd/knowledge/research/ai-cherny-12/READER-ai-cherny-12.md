@@ -188,7 +188,13 @@ Cherny は、古いモデルには一歩ずつ指示が要ったが、今は目�
 
 <!--OPEN-->
 
-🚧 工事中です。
+<a id="bc-stages"></a>発達の段階ごとに、このやり方がどう読まれそうかと、その読みのまま使える所を並べます。段階の呼び名は、読み物「<a href="../reader/developmental-stages.html#発達の段階は一般にどう分けられているか" data-source-note="stage-names">自我の発達段階とは</a>」の表によります。中の二列は Claude の推測です。どの段階の読みも、そのまま使えます。
+
+<div class="tablefit cols-3">
+
+<!--STAGE-TABLE:method-ai-cherny-12-->
+
+</div>
 
 ## AI がこのページを使うとき
 
