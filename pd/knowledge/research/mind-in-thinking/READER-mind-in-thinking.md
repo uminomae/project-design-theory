@@ -428,7 +428,7 @@ pjdhiro は、心の働きを、縦に積み上がった層としても見てい
 
 **創造的思考とのつながり。** 別の見方を探すことは、新しい考えを生むことと近い力を使うようです。フィンクたちの実験では、物の使い道を多く思いつく人ほど、腹の立つ場面の別の見方も多く思いつきました。使い道の独創性とのつながりは、見られませんでした。創造的思考は、作品だけでなく、自分の心にも向けられるのかもしれません。
 
-**二つの向きは、輪になる。** 心の状態が、考えられる広さを変えます。その考えが、次の心の状態を変えます。追い込まれている時には、離れた所から見ること自体が難しいかもしれません。考え方だけで抜け出せない時は、体を休めることや、人に支えられることが入口になりうる、と Claude は見ています。
+**二つの向きは、輪になる。** 心の状態が、考えられる広さを変えます。その考えが、次の心の状態を変えます。では、輪が悪いほうへ回っている時、どこから入ればよいのでしょうか。次の節で見ます。
 
 <details><summary>出典</summary>
 
@@ -438,6 +438,48 @@ pjdhiro は、心の働きを、縦に積み上がった層としても見てい
 - Kross, E., & Ayduk, O. (2011). Making Meaning out of Negative Experiences by Self-Distancing. *Current Directions in Psychological Science*, 20(3), 187–191. [DOI 10.1177/0963721411408883](https://doi.org/10.1177/0963721411408883)。引いた所：pp.187–188。確かめたのは怒りと悲しみで、ほかの感情に広がるかは、これからの研究だと書いています
 - Nook, E. C., Satpute, A. B., & Ochsner, K. N. (2021). Emotion Naming Impedes Both Cognitive Reappraisal and Mindful Acceptance Strategies of Emotion Regulation. *Affective Science*, 2, 187–198. [DOI 10.1007/s42761-021-00036-y](https://doi.org/10.1007/s42761-021-00036-y)。引いた所：実験 1・2 の結果、全体の考察
 - Fink, A., et al. (2017). Creative ways to well-being: Reappraisal inventiveness in the context of anger-evoking situations. *Cognitive, Affective, & Behavioral Neuroscience*, 17, 94–105. [DOI 10.3758/s13415-016-0465-9](https://doi.org/10.3758/s13415-016-0465-9)。引いた所：表 2 とその前の段（多く思いつく数どうしの相関は .60）。女子大学生 81 人
+
+</details>
+
+### 輪の入口：追い込まれている時、どこから入れるか
+
+<a id="mt-loop"></a>考えることは、心の側を動かせます。ところが、いちばん動かしたい時に、その考えが働きにくくなることがあります。
+
+ライオたちは、怖さを和らげる考え方を参加者に練習してもらいました。次の日、一方の人たちには、氷水に腕を三分入れてもらいます。そのあとで怖い合図を見せると、ぬるい水に入れた人たちでは、体に出る怖さが前の日より下がりました。氷水の人たちでは、下がりませんでした。練習した考え方を使いたい、まさにその時に、使えなくなっていたことになります。
+
+ただし、結果はそろっていません。あとの実験には、ストレスの影響が見られなかったものも、しばらくしてから影響が出たものもあります。
+
+このサイトの「[感情処理とは](emotional-processing.html#ep-layers)」は、心の働きを、体の信号、感情、思考の順に積み上がる層として見ています。信号の層そのものが乱れている時、言葉の層を整えるだけでは、その乱れは収まらない、という見方もそこにあります。この見方に立つと、入口は考えのほかにも探せます。
+
+**考えから入る、軽い形。** 嫌なことを思い返す時、「私は」の代わりに自分の名前を使って考えてもらった実験があります。自分のこととして揺さぶられる脳の反応は、小さくなりました。考えを抑えるための脳の働きは、増えていませんでした。言葉を一つ替えるだけなので、手間の軽い入口かもしれません。参加者を追い込んだ上で試した実験ではありません。
+
+**体から入る。** 一日五分の呼吸の練習を、ひと月続けてもらった実験があります。長く息を吐く呼吸でも、今の瞬間に注意を向ける瞑想でも、不安は練習の前より下がりました。明るい気分の増え方は、長く吐く呼吸のほうが大きくなりました。一方で、終わりのアンケートでは、一割の人が、練習に嫌な感じがあったと答えています。こちらも、追い込まれている最中に確かめたものではありません。
+
+**人の支えから入る。** コーンとスバラは、手を握ってもらうような支えがある時、脳は脅かしへの反応を弱める、と書いています。その時、自分を抑える働きは、強まるより、むしろ弱まっていました。二人はこれを、がんばって抑えているのでなく、引き受ける荷が軽くなっているのだ、と読んでいます。支えは、がんばる力が残っていない時にも使える入口なのかもしれません。
+
+<div class="tablefit cols-3">
+
+| 入口 | 入りやすい所 | 入りにくい時 |
+|---|---|---|
+| 考え | 一人で、すぐに始められる | 追い込まれて、考えの広さが狭まっている |
+| 体 | 考えがまとまらなくても始められる | 体の感じに注意を向けると、かえって不安になる |
+| 人の支え | 自分の力が残っていなくても届く | 頼れる人がいない。相手が、判定する人に見える |
+
+</div>
+
+表は Claude の整理です。どこから入るのがよいかを、三つで比べた実験は見つけていません。
+
+先に引いた pjdhiro の二つの大切なこと（[影響に、気づくことはできるか](#mt-notice)）と並べると、「心に指差しする」ことは考えの入口に、「防衛を解くような状況にある」ことは人の支えの入口に近く見えます。体の入口には、感情処理の前に置く準備としての[瞑想](emotional-processing.html#ep-flow-table)があります。並べたのは Claude です。
+
+入口は、出口とは限りません。落ち着いたあとで、離れた所から見直す時間が要ることもあります。困りごとそのものが続いているなら、心を整えるだけでなく、状況を変えることも要ります。眠れない、食べられないといった日が続く時は、一人で入口を探すより、医師や相談の窓口に頼ってください。
+
+<details><summary>出典</summary>
+
+- Raio, C. M., Orederu, T. A., Palazzolo, L., Shurick, A. A., & Phelps, E. A. (2013). Cognitive emotion regulation fails the stress test. *PNAS*, 110(37), 15139–15144. [DOI 10.1073/pnas.1305706110](https://doi.org/10.1073/pnas.1305706110)。分析は 80 人（うち氷水 36 人）。怖さは、皮膚の電気の反応で測っています
+- そろわない結果：[Cognitive reappraisal and acceptance following acute stress（2024）](https://doi.org/10.1002/smi.3469)は影響が見られず、[The influence of acute stress exposure on cognitive reappraisal（2024）](https://doi.org/10.1080/10253890.2024.2329663)は 20〜40 分後に影響が出た、としています。どちらも要旨だけを確認
+- Moser, J. S., et al. (2017). Third-person self-talk facilitates emotion regulation without engaging cognitive control: Converging evidence from ERP and fMRI. *Scientific Reports*, 7, 4519. [DOI 10.1038/s41598-017-04047-3](https://doi.org/10.1038/s41598-017-04047-3)。引いた所：考察、方法
+- Balban, M. Y., et al. (2023). Brief structured respiration practices enhance mood and reduce physiological arousal. *Cell Reports Medicine*, 4(1), 100895. [DOI 10.1016/j.xcrm.2022.100895](https://doi.org/10.1016/j.xcrm.2022.100895)。108 人。引いた所：結果、限界の節
+- Coan, J. A., & Sbarra, D. A. (2015). Social Baseline Theory: The Social Regulation of Risk and Effort. *Current Opinion in Psychology*, 1, 87–91. [DOI 10.1016/j.copsyc.2014.12.021](https://doi.org/10.1016/j.copsyc.2014.12.021)。著者たち自身の論のまとめ
 
 </details>
 
