@@ -1758,7 +1758,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 創造の定義を、創造の5段階で読む（アダプタ・工事中）。一般の創造の定義を行、五段階を列にして照らす（2026-12-24・#288）
+        # 創造の定義と創造の5段階を、名前で読み分ける（アダプタ・工事中）。一般の創造の定義を行、五段階を列にして照らす（2026-12-24・#288）
         ROOT / "knowledge/research/creation-definition-five-stages/READER-creation-definition-five-stages.md",
         ROOT / "scripts/reader-creation-definition-five-stages-template.html",
         ROOT / "reader/creation-definition-five-stages.html",

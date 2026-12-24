@@ -1,4 +1,4 @@
-<!-- ja-source-sha: ad8348b2b2fd424b -->
+<!-- ja-source-sha: 8e97f04661a9d58a -->
 # Five Stages of Creation — English copy of the current definition
 
 This file is the English translation of the part of `five-stages.md` that appears on the "Current Definition" page. The Japanese file is the source. `python3 cs/scripts/build-five-stages.py` builds `cs/reader/five-stages-en.html` from the text below the line. When the Japanese source changes, the build stops and prints a new hash: translate the changed part again and put that hash on the first line.
@@ -56,6 +56,14 @@ A bundle has two sides, and both hold. One is the side that remains as a product
 - The five stages do not always proceed in order. They run at the same time and enter into one another.
 - Edge and Vortex happen almost at the same time. Because of this the field sways, and afterwards it becomes a new stability. Even when it seems to happen in an instant, it began when the field started to sway.
 - It can also end without reaching integration. One side may win and it ends there, or it may return to the field while still swaying and wait for the next opposition.
+
+### What is called creation
+
+- It is not limited to the workings of the human mind or to what is done on purpose. It includes what happens anywhere in matter, life, and mind.
+- It includes self-renewal. The self that has noticed, arising from the self before noticing, is also seen as creation.
+- It is not divided into good and bad. A bad integration is also seen as an integration.
+- Forms in which something new arises without passing through opposition or collision do not resemble these five stages.
+- Whether it is useful, for whom it is new, and whether people accept it are not set as conditions.
 
 ### Easy misreadings
 
@@ -122,3 +130,4 @@ Features reported in the survey of 30 fields, to be discussed alongside Layer 1.
 | 2026-11-29 | Three easy misreadings placed in Layer 1 (integration, Bundle to Field, rotation). |
 | 2026-11-30 | Seven more easy misreadings brought in from the earlier guide's "common misreadings", making ten. |
 | 2026-12-23 | A note added to Edge: "collide" also covers two opposites facing each other. The one-sentence definition is unchanged. |
+| 2026-12-24 | "What is called creation" added to Layer 1. The one-sentence definitions are unchanged. |
