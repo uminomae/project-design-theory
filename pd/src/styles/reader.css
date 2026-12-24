@@ -377,6 +377,10 @@ svg.fig-pair-main { flex: 2 1 20rem; max-width: 26rem; }
     content: "閉じる";
 }
 
+/* 英語版（<html lang="en">）では、ラベルの言葉も英語にする */
+:where(html[lang="en"]) .reader-article summary::after { content: "More"; }
+:where(html[lang="en"]) .reader-article details[open] > summary::after { content: "Close"; }
+
 .reader-article details[open] {
     padding-bottom: 1rem;
 }
@@ -413,6 +417,9 @@ svg.fig-pair-main { flex: 2 1 20rem; max-width: 26rem; }
 .reader-article details.pd-column[open] > summary::after {
     content: "閉じる";
 }
+
+:where(html[lang="en"]) .reader-article details.pd-column > summary::after { content: "Aside"; }
+:where(html[lang="en"]) .reader-article details.pd-column[open] > summary::after { content: "Close"; }
 
 /* ⓘ 補足（論と無関係な操作説明・出典など）: 寄り道よりさらに一段控えめにしまう。
  * 背景・枠・影なし、小さな文字、▶ の代わりに丸囲みの i（2026-11-01 pjdhiro 指示・#15・DESIGN-RULES §9a）。 */

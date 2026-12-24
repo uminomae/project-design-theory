@@ -77,7 +77,7 @@ So why can an AI that makes mistakes be used for research?
 
 ### Do not derive a conclusion from one theory
 
-Each of the blind men in the parable is not wrong about the part he touched. Yet each is wrong somewhere, in saying that the whole elephant has that shape. Theories and AI answers are seen in the same way.
+Each of [the blind men in the parable](../reader/blind-men-elephant.html) (in Japanese; under construction) is not wrong about the part he touched. Yet each is wrong somewhere, in saying that the whole elephant has that shape. Theories and AI answers are seen in the same way.
 
 Seen this way, a miss in an AI's answer is not in itself a reason to throw the answer away. One does not decide on one answer; one lines it up with other sides and looks.
 
