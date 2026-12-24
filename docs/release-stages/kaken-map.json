@@ -48,7 +48,9 @@
         "inseparable-abilities",
         "creation-definition",
         "consciousness",
-        "knowledge-trust"
+        "knowledge-trust",
+        "structural-similarity",
+        "blind-men-elephant"
        ]
       },
       {
@@ -65,7 +67,8 @@
         "nondual",
         "shikan",
         "witness",
-        "zen-circle-hs"
+        "zen-circle-hs",
+        "blind-men-elephant"
        ]
       },
       {
@@ -668,7 +671,8 @@
         "love-driven-dev",
         "love-driven-dev-en",
         "thinking",
-        "inseparable-abilities"
+        "inseparable-abilities",
+        "structural-similarity"
        ]
       }
      ]
@@ -2327,7 +2331,8 @@
         "love-driven-dev",
         "love-driven-dev-en",
         "thinking",
-        "inseparable-abilities"
+        "inseparable-abilities",
+        "structural-similarity"
        ]
       },
       {
@@ -2630,6 +2635,8 @@
   "boundary-objects": "境界物とは",
   "debt-shapes": "負債の形を、技術・経営・心・理解に当てる",
   "boundary-objects-ai": "境界物の論を、AI と働く場に当てる",
-  "stage-descriptions": "クック＝グロイターの段階の記述"
+  "stage-descriptions": "クック＝グロイターの段階の記述",
+  "structural-similarity": "構造類似とは",
+  "blind-men-elephant": "群盲象を評すとは"
  }
 }

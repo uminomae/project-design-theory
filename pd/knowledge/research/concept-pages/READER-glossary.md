@@ -84,6 +84,8 @@
 - **[人間関係のスキル](what-is-interpersonal-skills.html)**：一旦の定義は、章「[人間関係のスキルを、一旦どう定義するか](what-is-interpersonal-skills.html#人間関係のスキルを一旦どう定義するか)」にあります。
 - **[葛藤](conflict.html)**：一旦の定義は、章「[葛藤を、一旦どう定義するか](conflict.html#葛藤を一旦どう定義するか)」にあります。
 - **[根回し](nemawashi.html)**：一旦の定義は、章「[根回しを、一旦どう定義するか](nemawashi.html#根回しを一旦どう定義するか)」にあります。
+- **[構造類似](structural-similarity.html)**：一旦の定義は、章「[構造類似を、一旦どう定義するか](structural-similarity.html#構造類似を一旦どう定義するか)」にあります。
+- **[群盲象を評す](blind-men-elephant.html)**：一旦の定義は、章「[「群盲象を評す」を、一旦どう定義するか](blind-men-elephant.html#群盲象を評すを一旦どう定義するか)」にあります。
 - **[交渉](negotiation.html)**：一旦の定義は、章「[交渉を、一旦どう定義するか](negotiation.html#交渉を一旦どう定義するか)」にあります。
 - **[会議](meeting.html)**：一旦の定義は、章「[会議を、一旦どう定義するか](meeting.html#会議を一旦どう定義するか)」にあります。
 - **[信頼](trust.html)**：一旦の定義は、章「[信頼を、一旦どう定義するか](trust.html#信頼を一旦どう定義するか)」にあります。

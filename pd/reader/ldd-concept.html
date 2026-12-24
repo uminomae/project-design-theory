@@ -57,7 +57,7 @@
     <meta name="twitter:description" content="Love駆動開発とは何でしょうか。目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論です。動かしているものを、仮に Love と呼びたいものと置いています。このページは、語の来歴と切り出されたわけ、テスト駆動開発のような手法の名前との違い、一旦の定義、確かめて直す行程と年輪の二つの側面を見ます。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-20">
-    <meta property="article:modified_time" content="2026-12-23">
+    <meta property="article:modified_time" content="2026-12-24">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -86,7 +86,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "Love駆動開発", "alternateName": "Love-Driven Development", "description": "Love駆動開発は、目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論です。動かしているものを、仮に Love と呼びたいものと置いています。", "url": "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-20",
-          "dateModified": "2026-12-23",
+          "dateModified": "2026-12-24",
           "creativeWorkStatus": "Published",
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "Love駆動開発の名を付けた本人。今のところの定義の見方"},
@@ -116,14 +116,14 @@
         <div class="reader-wrap">
             <div class="draft-banner">
                 <!-- 頭の注意書き：四行の決まりは docs/rules/writing.md §6-8（2026-12-04） -->
-                <b>この記事は AI（Claude Opus 5.6 ほか）が調査し、執筆しています。</b>最終更新：2026-12-23<br>
+                <b>この記事は AI（Claude Opus 5.6 ほか）が調査し、執筆しています。</b>最終更新：2026-12-24<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/love-driven-dev/READER-ldd-concept.md">GitHub の原稿</a><br>
                 注記：読み物「Love駆動開発と呼びたいもの β」から、Love駆動開発という語の定義に関わる章を移して作ったページです。束ねた定義・創造の5段階・段階の受け取られ方は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>Love駆動開発の定義 <span class="reader-version" data-reader-version="1.025" title="版。直すたびに 0.001 上がります">ver. 1.025</span></h1>
+                <h1>Love駆動開発の定義 <span class="reader-version" data-reader-version="1.026" title="版。直すたびに 0.001 上がります">ver. 1.026</span></h1>
                 <p class="reader-subtitle">何を駆動源と見て、何を指す名前か</p>
             </header>
             <article class="reader-article prose-block">
@@ -381,7 +381,7 @@
 
 <p><a id="ldd-definition"></a>では、Love駆動開発とは、何でしょうか。ここまでの章で、この語が、目的や意欲の背後にある「何か」を見るために切り出されたこと、手順の形をとらないこと、構造・視点・原理・プロセスのどれか一つには収まらないことを見ました。</p>
 <p><a id="ldd-answer"></a><strong>Love駆動開発は、目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論です。動かしているものを、仮に Love と呼びたいものと置いています。</strong></p>
-<p>Love駆動開発は、Love を、恋愛に限らず、ひとまず二つの面で置きます。人や物事が引き寄せられるように感じる力の面と、人がその中にいる場の性質の面です。pjdhiro は、両方とも合っていて、<a href="ldd-drivers.html#ldd-blind-elephant">群盲象のたとえ</a>（目の見えない人たちが象の別々の所に触れ、それぞれ違う生き物だと言う話）で、象に触れた人たちがそれぞれ言ったことのように、どちらも一面だと見ています。経営学が見てきた駆動源は、市場や目標や意欲や起業家の心のように、人が目で見て言葉で話せる大きさのものでした。Love と呼びたいものは、その背後で、それらを動かしているものです。</p>
+<p>Love駆動開発は、Love を、恋愛に限らず、ひとまず二つの面で置きます。人や物事が引き寄せられるように感じる力の面と、人がその中にいる場の性質の面です。pjdhiro は、両方とも合っていて、<a href="blind-men-elephant.html">群盲象のたとえ</a>（目の見えない人たちが象の別々の所に触れ、それぞれ違う生き物だと言う話）で、象に触れた人たちがそれぞれ言ったことのように、どちらも一面だと見ています。経営学が見てきた駆動源は、市場や目標や意欲や起業家の心のように、人が目で見て言葉で話せる大きさのものでした。Love と呼びたいものは、その背後で、それらを動かしているものです。</p>
 <details class="acc"><summary>詳しく — 構想が言葉になる前から、背後で動いているもの</summary>
 
 <p>言葉になった構想や共通の意図がまだ無いのに、何かが生まれ始める。一人の中でも、人の集まりでも、社会の流れの中でも、そうした動きは、構想が言葉になるより前から起きています。</p>

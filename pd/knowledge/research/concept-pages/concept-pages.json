@@ -1025,6 +1025,28 @@
       "override": {}
     },
     {
+      "id": "structural-similarity",
+      "title": "構造類似とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/structural-similarity/READER-structural-similarity.md",
+      "html": "pd/reader/structural-similarity.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "yes", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {}
+    },
+    {
+      "id": "blind-men-elephant",
+      "title": "群盲象を評すとは",
+      "type": "concept",
+      "src": "pd/knowledge/research/blind-men-elephant/READER-blind-men-elephant.md",
+      "html": "pd/reader/blind-men-elephant.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "yes", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "yes", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {}
+    },
+    {
       "id": "negotiation",
       "title": "交渉とは",
       "type": "concept",

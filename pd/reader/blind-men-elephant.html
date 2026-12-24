@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/blind-men-elephant.html を直接編集しないでください。
+  正本:   knowledge/research/blind-men-elephant/READER-blind-men-elephant.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  群盲象を評すとは、の概念ページ。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-question">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="std-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="読む：pdTerm：群盲象を評すという一般の語の概念ページ">
+    <title>群盲象を評すとは | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="触った人の答えがみな違うとき、その違いは何を教えてくれるのでしょうか。仏典から近代の詩までの語られ方を見て、一つの対象にいくつもの見方がある形として定義し、構造類似と分けます">
+    <meta property="og:title" content="群盲象を評すとは">
+    <meta property="og:description" content="触った人の答えがみな違うとき、その違いは何を教えてくれるのでしょうか。仏典から近代の詩までの語られ方を見て、一つの対象にいくつもの見方がある形として定義し、構造類似と分けます">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="群盲象を評すとは">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-24">
+    <meta property="article:modified_time" content="2026-12-24">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "群盲象を評すとは",
+          "description": "触った人の答えがみな違うとき、その違いは何を教えてくれるのでしょうか。仏典から近代の詩までの語られ方を見て、一つの対象にいくつもの見方がある形として定義し、構造類似と分けます",
+          "keywords": "構造類似, 群盲象を評す, 類推, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "群盲象を評す", "url": "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "ja",
+          "datePublished": "2026-12-24",
+          "dateModified": "2026-12-24",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "群盲象を評す"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「群盲象を評すとは」のページです（工事中）。触った人の答えがみな違うとき、その違いは何を教えてくれるのでしょうか。仏典から近代の詩までの語られ方を見て、一つの対象にいくつもの見方がある形として定義し、構造類似と分けます。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/blind-men-elephant/READER-blind-men-elephant.md">GitHub の原稿</a><br>
+                注記：まだ途中のページです。
+            </div>
+            <header class="reader-hero">
+                <h1>群盲象を評すとは <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">答えの違いは、触れた所の違いなのか</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="be-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の問いを受けて Claude が、群盲象を評すというたとえを原典から調べて解説しています。</p>
+<p>問い：触った人の答えがみな違うとき、その違いは何を教えてくれるのでしょうか。</p>
+<p>今のところの答え：同じ一つの対象の、別々の所に触れているのかもしれません。対象が同じかどうかを確かめると、違う答えを並べて使えます。</p>
+<p>骨格：仏典から近代の詩までの語られ方を見て、一旦の定義を短い式で置き、構造類似とどう違うかを例で分けます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>一つのものについて、人によって答えが違うことがあります。その違いは、誰かの誤りなのでしょうか。それとも、触れた所の違いなのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>群盲象を評すは、一頭の象の別々の所に触れた人たちが、違う答えを言い合う話です。このページは、これを「一つの対象に、いくつもの見方がある」形として読み、<code>x → y₁, y₂, … , yₙ</code> と書きます。x が象、y が一人ずつの答えです。</p>
+<p>この形で読めるのは、みなが同じ x に触れているときです。対象が別々なのに形だけが似ているときは、「<a href="structural-similarity.html">構造類似</a>」のほうの話になります。</p>
+</div>
+
+<details id="fig-blind-men-elephant-definition-props" data-peek hidden><summary>群盲象を評すのクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
+<li>クラス：「群盲象を評す」</li>
+<li>性質（属性）：「形」「成り立つ条件」</li>
+<li>区別するもの：「構造類似」</li>
+<li>制約：「目の見えないことを、知らないことと読まない」「答えを集めれば、全体になると読まない」「別々のものを、一つの対象だと決めてかからない」</li>
+<li>下位の組（言い方）：「『ウダーナ』」「『大般涅槃経』」「サックスの詩」「国語辞典」「このサイトの一旦の定義」</li>
+<li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>群盲象を評すのクラス図</b> <a class="info-i" href="#fig-blind-men-elephant-definition-props" aria-label="群盲象を評すのクラス図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-blind-men-elephant-definition" data-zoom data-zoom-title="群盲象を評すのクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 700" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「群盲象を評す」のクラスがあります。性質は、「形」（一つの対象に、いくつもの見方（1 対多））、「成り立つ条件」（どの見方も、同じ対象に触れている）です。下位の組「言い方」に、「『ウダーナ』」「『大般涅槃経』」「サックスの詩」「国語辞典」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。区別の線が、「構造類似」（対象が一つでなく、いくつもある）へ伸びます。満たす約束の interface は、「創造の5段階」です。段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める三つの制約の注があります：「目の見えないことを、知らないことと読まない」「答えを集めれば、全体になると読まない」「別々のものを、一つの対象だと決めてかからない」。">
+<rect width="1440" height="700" fill="#ffffff"/>
+<rect x="593.9" y="110" width="492.2" height="190" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">群盲象を評す</text>
+<rect x="593.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="668.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="668.9" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="668.9,70 668.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M660.9,94.0 L668.9,110 L676.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="678.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="593.9" y1="178" x2="1086.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#群盲象を評すを一旦どう定義するか" aria-label="性質「形」の章へ"><title>性質「形」の章へ</title>
+<rect class="uml-link__hit" x="599.9" y="185" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">形 = 一つの対象に、いくつもの見方（1 対多）</text>
+</a>
+<a class="uml-link" href="#群盲象を評すを一旦どう定義するか" aria-label="性質「成り立つ条件」の章へ"><title>性質「成り立つ条件」の章へ</title>
+<rect class="uml-link__hit" x="599.9" y="241" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">成り立つ条件 = どの見方も、同じ対象に触れている</text>
+</a>
+<a class="uml-link" href="structural-similarity.html" aria-label="構造類似のページへ"><title>構造類似のページへ</title>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">構造類似</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="256" y="59.0" font-size="11" text-anchor="start" fill="#334155">«区別» 対象が一つでなく、いくつもある</text>
+<polyline points="593.9,124 476,66.0 230,66.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,58.0 L230,66.0 L246.0,74.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
+<rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+</a>
+<polyline points="1086.1,134 1130,134 1130,68 1154.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,68 L1154.0,76.0 L1154.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<path class="uml-link__edge" d="M1170 120H1408L1420 132V164H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 120V132H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1295" y="148" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+</a>
+<polyline points="1086.1,154 1144,154 1144,142 1170,142" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="840,336 840.0,316.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,300 L848.0,316.0 L832.0,316.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="328" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="336" x2="1275.0" y2="336" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="336" x2="405.0" y2="370" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#群盲象を評すはこれまでどう言われてきたか" aria-label="「『ウダーナ』」の章へ"><title>「『ウダーナ』」の章へ</title>
+<rect x="275.0" y="370" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="405" font-size="17" text-anchor="middle" fill="#0f172a">『ウダーナ』</text>
+</a>
+<line x1="695.0" y1="336" x2="695.0" y2="370" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#群盲象を評すはこれまでどう言われてきたか" aria-label="「『大般涅槃経』」の章へ"><title>「『大般涅槃経』」の章へ</title>
+<rect x="565.0" y="370" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="405" font-size="17" text-anchor="middle" fill="#0f172a">『大般涅槃経』</text>
+</a>
+<line x1="985.0" y1="336" x2="985.0" y2="370" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#群盲象を評すはこれまでどう言われてきたか" aria-label="「サックスの詩」の章へ"><title>「サックスの詩」の章へ</title>
+<rect x="855.0" y="370" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="405" font-size="17" text-anchor="middle" fill="#0f172a">サックスの詩</text>
+</a>
+<line x1="1275.0" y1="336" x2="1275.0" y2="370" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#群盲象を評すはこれまでどう言われてきたか" aria-label="「国語辞典」の章へ"><title>「国語辞典」の章へ</title>
+<rect x="1145.0" y="370" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="405" font-size="17" text-anchor="middle" fill="#0f172a">国語辞典</text>
+</a>
+<line x1="12" y1="436" x2="840.0" y2="436" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="336" x2="12" y2="436" stroke="#6d28d9" stroke-width="2"/>
+<line x1="840.0" y1="436" x2="840.0" y2="470" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#群盲象を評すはこれまでどう言われてきたか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
+<rect x="710.0" y="470" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="840.0" y="505" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+</a>
+<path class="uml-link__edge" d="M20 560H1408L1420 572V680H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 560V572H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="594" font-size="17" text-anchor="start" fill="#0f172a">{目の見えないことを、知らないことと読まない}</text>
+<text x="36" y="626" font-size="17" text-anchor="start" fill="#0f172a">{答えを集めれば、全体になると読まない}</text>
+<text x="36" y="658" font-size="17" text-anchor="start" fill="#0f172a">{別々のものを、一つの対象だと決めてかからない}</text>
+<polyline points="1086.1,280 1432,280 1432,620.0 1420,620.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>群盲象を評すを一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
+
+<details class="acc"><summary>要点 — 定義・このページの視点・効く条件</summary>
+
+<ul>
+<li><strong>定義</strong>：一つの対象の別々の所に触れた人たちが、それぞれ違う答えを持つことです（<a href="#be-definition">一旦の定義</a>）。</li>
+<li><strong>このページの視点</strong>：答えの違いを、正しさの差より先に、触れた所の差として見ます。</li>
+<li><strong>効く条件</strong>：同じ対象の話をしていると確かめられるか、そう仮に置いているときです。</li>
+</ul>
+</details>
+
+<p class="reader-lead"><span class="reader-lead__label">注意</span>このたとえは、目の見えない人を、ものを知らない人の役に置いてきました。このページは、昔から伝わる題として語を引きます。見えないことと、知らないことを、同じとは見ていません。</p>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="群盲象を評すはこれまでどう言われてきたか" open><summary><h2 class="sec-h2">「群盲象を評す」は、これまでどう言われてきたか</h2></summary><div class="secbody">
+
+
+<p><a id="be-sayings"></a>同じ話が、違うことを言うために語られてきました。</p>
+<p><strong>『ウダーナ』：一面だけを見て、争う。</strong> パーリ語の仏典『ウダーナ』の 6.4 では、王の命で、生まれつき目の見えない人たちが集められ、象の一部ずつを教えられます。頭を教えられた人は壺、耳なら箕、足なら柱のようだと答えます。人々は、象はこうだ、そうではないと言い合い、拳で打ち合います。結びの詩は、一面を見る人たちが、執着して言い争うと述べています。</p>
+<p><strong>『大般涅槃経』：どの答えも、象を離れてはいない。</strong> 漢訳の『大般涅槃経』の巻第三十二では、王が大臣に命じて、象を盲人たちに触らせます。牙に触れた人は大根の根、腹に触れた人は甕のようだと答えます。経は続けて、この人たちは象の全体を説いてはいないが、説いていないのでもない、と言います。これらの姿がどれも象でないなら、それを離れて別の象は無い、とも言います。ここでの象は、仏性のたとえです。</p>
+<p><strong>サックスの詩：みな一部は正しく、みな誤っていた。</strong> 19 世紀の詩人サックスは、六人の男の話として書きました。脇腹に触れた人は壁、牙は槍、鼻は蛇、膝は木、耳は扇、尾は縄だと言います。詩は、それぞれ一部は正しく、みな誤っていた、と結ばれます。そのあとの教訓は、神学の論争をする人たちが、誰も見たことのない象について語っている、と皮肉っています。</p>
+<p><strong>国語辞典：凡人には、全体が分からない。</strong> 『デジタル大辞泉』は、凡人は大人物や大事業の一部しか理解できないというたとえ、と説明しています。『精選版 日本国語大辞典』も、大局からの見方はできないことのたとえとしています。</p>
+<p>辞書の意味は、触った人の側の足りなさに寄っています。『大般涅槃経』は、足りなさと一緒に、どの答えも象から離れていないことを書いています。このサイトは、後のほうを大事にしています。</p>
+</div></details><details class="sec" id="群盲象を評すという語はどこから来たか" open><summary><h2 class="sec-h2">「群盲象を評す」という語は、どこから来たか</h2></summary><div class="secbody">
+
+
+<p><a id="be-origin"></a>『精選版 日本国語大辞典』は、このたとえが『北本涅槃経』巻三十二や『菩薩処胎経』巻三などに見えるとしています。日本語の初めの用例として挙げているのは、坪内逍遙の『春迺屋漫筆』（1891 年）で、群盲が巨象を探るという言い方です。</p>
+<p>「評す」のほかに、「撫でる」「模す」「探る」とも言います。</p>
+<p>話は、仏典の外でも語られてきました。</p>
+<ul>
+<li><strong>ルーミーの『マスナヴィー』第三巻</strong>：触る人は、盲人ではありません。象が暗い部屋に置かれているので、手で触るしかない人たちです。鼻に触れた人は水の管、背に触れた人は大きな玉座だと言います。見えないわけが、人の側でなく、部屋の暗さにあります。</li>
+<li><strong>ラーマクリシュナ</strong>：インドの宗教家です。1883 年 3 月 11 日の誕生日の集まりで、自分の宗派だけが正しいと言い争う人たちのことを語るときに、この話をしました。神の一つの面だけを見た人は、神をその面に限ってしまう、と言います。</li>
+<li><strong>ボーム</strong>：物理学者です。教科書『量子論』（1951 年）で、光の粒子と波のふるまいを説明するところで、この話を引きました（「<a href="ldd-physics.html">物理と、構造はどこまで似ているか</a>」）。</li>
+<li><strong>イドリース・シャー</strong>：科学者たちが、拡大された皮のような映像を前に議論を続け、カメラが引いていくと、それが象だったと分かる話に書き直しました。リチャード・ウィリアムスが 1965 年に短いアニメの映画にし、話は 1970 年の本『The Dermis Probe』に収められています。</li>
+</ul>
+</div></details><details class="sec" id="なぜ群盲象を評すという語が切り出されたのか" open><summary><h2 class="sec-h2">なぜ、「群盲象を評す」という語が切り出されたのか</h2></summary><div class="secbody">
+
+
+<p><a id="be-why"></a>『ウダーナ』の話の前には、いろいろな教えの人たちが、自分の言うことだけが真理だと言い争う場面が置かれています。話は、その争いを言い表すために出てきます。</p>
+<p>争っている人から見えるのは、相手の答えと自分の答えが違うことだけです。触れた所が違うことは、そこからは見えません。このたとえは、答えの違いの手前に、触れた所の違いがあることを、一枚の場面で見せています（この読みは Claude のものです）。</p>
+</div></details><details class="sec" id="群盲象を評すの陰に隠れる細かな事柄" open><summary><h2 class="sec-h2">「群盲象を評す」の陰に隠れる細かな事柄</h2></summary><div class="secbody">
+
+
+<p><a id="be-details"></a>短いたとえなので、細かな事柄がいくつも隠れます。</p>
+<ul>
+<li><strong>話の中では、象が一頭だと分かっています</strong>。象を連れてきた王や大臣がいて、聞き手も、はじめから一頭だと知らされています。現実の問いでは、同じものに触れているかどうかから確かめることになります。</li>
+<li><strong>一人ずつの答えは、別のものへの似かたでできています</strong>。頭は壺に、足は柱に似ている、という答えです。一つの見方を作るときには、別のものとの似かたが働いています。</li>
+<li><strong>触れた所のほかに、触れる人も違います</strong>。同じ所に触れても、何を知りたいか、何を知っているかで、答えは変わりえます。</li>
+<li><strong>答えを集めても、象の全体になるとは限りません</strong>。まだ誰も触れていない所が残るからです。</li>
+</ul>
+<p>取り違えやすいのは、対象が別々のときです。別々のものを、一頭の象だと思い込むと、ありもしない全体を探してしまいます。</p>
+</div></details><details class="sec" id="群盲象を評すを一旦どう定義するか" open><summary><h2 class="sec-h2">「群盲象を評す」を、一旦どう定義するか</h2></summary><div class="secbody">
+
+
+<p><a id="be-definition"></a>このページは、群盲象を評すを一旦、次のように置きます。</p>
+<p><strong>群盲象を評すとは、一つの対象の別々の所に触れた人たちが、それぞれ違う答えを持つことです。</strong></p>
+<p>短く書くと、次の形です。</p>
+<p><code>x → y₁, y₂, … , yₙ</code>（一つの対象に、いくつもの見方。1 対多）</p>
+
+<p>x は対象、y は一人ずつの答えや論です。矢印は、どちらからどちらへ分かれているかを示す記号で、数学の関数ではありません。</p>
+<p>この定義と書き方は、Claude が上の原典から組んだ案です。x が一つであることは、式からは出てきません。使う人が確かめるか、仮に置くものです。</p>
+</div></details><details class="sec" id="構造類似とどう違うか" open><summary><h2 class="sec-h2">構造類似と、どう違うか</h2></summary><div class="secbody">
+
+
+<p><a id="be-vs-similarity"></a>似た働きに見えるものに、構造類似があります。違いは、対象が一つか、いくつもあるかです。</p>
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>群盲象を評す</th>
+<th><a href="structural-similarity.html">構造類似</a></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="">形</td>
+<td data-label="群盲象を評す"><code>x → y₁, y₂, … , yₙ</code></td>
+<td data-label="構造類似"><code>x₁, x₂, … , xₙ → f</code></td>
+</tr>
+<tr>
+<td data-label="">何が一つか</td>
+<td data-label="群盲象を評す">対象</td>
+<td data-label="構造類似">重なって見える形</td>
+</tr>
+<tr>
+<td data-label="">何がいくつもあるか</td>
+<td data-label="群盲象を評す">見方・論・答え</td>
+<td data-label="構造類似">対象</td>
+</tr>
+<tr>
+<td data-label="">分かること</td>
+<td data-label="群盲象を評す">対象の、まだ見ていなかった面</td>
+<td data-label="構造類似">別のものにも通う、部品のつながり方</td>
+</tr>
+<tr>
+<td data-label="">起きやすい取り違え</td>
+<td data-label="群盲象を評す">別々のものを、一つの対象だと思い込む</td>
+<td data-label="構造類似">形が似ているだけで、同じ仕組みだと思い込む</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>見分ける問いは、一つです。<strong>これらは、同じものの話をしているのでしょうか。</strong></p>
+<p>このサイトのページで見ると、次のようになります。</p>
+<ul>
+<li>「<a href="fear-stages-personality.html">自我の発達段階と性格を、恐れから読む</a>」は、発達の段階・性格の型・パーソナリティ障害・防衛機制の四つの見方を、同じ心の別の所を見ているもの、と仮に置いています。x が心、y が四つの見方で、群盲象を評す形です。</li>
+<li>「<a href="human-information-processing.html">人の情報処理の語を、意識とはの地図で読む</a>」は、人の情報処理を語ってきた外の語を並べています。x が人の情報処理、y がその語で、これも群盲象を評す形です。</li>
+<li>「<a href="debt-shapes.html">負債の形を、技術・経営・心・理解に当てる</a>」に並ぶ五つの負債は、コード・組織・心・チームの頭・企業の資源配分の、別々の所に積もるものです。似ているのは形のほうなので、構造類似の形です。</li>
+</ul>
+<p>分け方は、対象をどう置くかで変わります。五つの負債も、「後に回す人間」という一つの対象の現れと置けば、群盲象を評す形で読めるかもしれません。どちらで読むかを先に決めておくと、何を確かめればよいかが決まります。</p>
+</div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
+
+
+<div class="cp-stage-tools">
+<a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
+</div>
+
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+
+<p><a id="be-five"></a>Claude の見立て：違う答えが出会ったあとに、争いで終わるか、並べて確かめ始めるかで、渦へ進むかどうかが分かれるのではないか。仮に当ててみます。</p>
+<ul>
+<li><strong>場</strong>：一頭の象がいて、まだ誰も触れていません。</li>
+<li><strong>波</strong>：一人ずつが別の所に触れ、違う手ざわりを受け取ります。</li>
+<li><strong>縁</strong>：壺だ、柱だ、という違う答えが出会います。</li>
+<li><strong>渦</strong>：どこに触れたのかを聞き合い、相手の触れた所にも手を伸ばします。</li>
+<li><strong>束</strong>：触れた所の分かる見取りが残り、まだ触れていない所が次の問いになります。</li>
+</ul>
+<p>『ウダーナ』の人たちは、縁で打ち合いになり、そこで話が終わっています。</p>
+</div></details><details class="sec" id="このサイトの中で群盲象を評すは何を指すか" open><summary><h2 class="sec-h2">このサイトの中で、「群盲象を評す」は何を指すか</h2></summary><div class="secbody">
+
+
+<p><a id="be-site"></a>このサイトは、どの論も、象の一面に触れたものとして並べています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>群盲象を評す　それはどこをどうスライスしてるかなんですよね。</p>
+</blockquote>
+<p>この言葉は、「<a href="mintzberg-schools.html">ミンツバーグの学派を、駆動源と創造の流れで見る</a>」に置かれています。戦略の十の学派を、二つの切り口で並べ直したページです。</p>
+<ul>
+<li><strong>論を並べる構えとして</strong>：「<a href="ldd-drivers.html#ldd-blind-elephant">経営学は、何を駆動源と見てきたか</a>」は、経営学の考え方を七つに分けて並べ、どれもプロジェクトを動かすものの一面に触れていると見ています。</li>
+<li><strong>調べるときの構えとして</strong>：「<a href="../ai-collab/ai-kabeuchi.html">AI 壁打ちを調査に使う</a>」は、AI と集めた論を一面ずつ重ねて、全体の形を見ようとする一例です。</li>
+</ul>
+<p>並べた見方を、一つの問いで受けると、違いが比べやすくなります。式で書くと <code>x → y₁, … , yₙ → a</code> で、a が問いです。「恐れから読む」のページなら、四つの見方に、何を恐れるか、どう守るか、守りが重いと何が見えるか、という問いを当てています。</p>
+</div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
+<p>他の単語は、<a href="mind-state-words.html">心の状態で言葉はどう誤解されるのか</a>で見られます。</p>
+</div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+
+
+<ul>
+<li>同じ対象に触れているかどうかは、象の全体を誰も見ていないとき、何で確かめられるのか。</li>
+<li>触れた所の違いと、触れた人の違いは、どこまで分けられるのか。</li>
+<li>並べた答えがどうしてもつながらないとき、対象が二つあると見直すのは、いつなのか。</li>
+</ul>
+</div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+
+
+<p>このページは、pjdhiro の問いを受けて、Claude が原典を読んで書きました。『大般涅槃経』の日本語と、英文の訳は、Claude の訳です。『ウダーナ』は英訳で読んでいて、パーリ語の原文とは照らしていません。一旦の定義と式、構造類似との比べ方は、Claude の整理です。文責は Claude です。</p>
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>『ウダーナ』6.4：Thanissaro Bhikkhu の英訳 "<a href="https://www.accesstoinsight.org/tipitaka/kn/ud/ud.6.04.than.html">Tittha Sutta: Sectarians (1)</a>"（Access to Insight の公開の版で本文照合済。結びの詩は「They quarrel &amp; fight — people seeing one side.」）</li>
+<li>『大般涅槃経』（北本・四十巻・曇無讖訳）巻第三十二、師子吼菩薩品：<a href="https://zh.wikisource.org/wiki/%E5%A4%A7%E8%88%AC%E6%B6%85%E6%A7%83%E7%B6%93_(%E5%9B%9B%E5%8D%81%E5%8D%B7%E6%9C%AC)/32">ウィキソースの翻刻</a>で本文照合済。「如彼眾盲不說象體亦非不說。若是眾相悉非象者。離是之外更無別象」「象喻佛性」</li>
+<li>Saxe, J. G. (1872) "<a href="https://en.wikisource.org/wiki/The_Poems_of_John_Godfrey_Saxe/The_Blind_Men_and_the_Elephant">The Blind Men and the Elephant</a>", <em>The Poems of John Godfrey Saxe</em>（ウィキソースの版で本文照合済。「Though each was partly in the right, / And all were in the wrong!」）</li>
+<li>『デジタル大辞泉』（小学館）・『精選版 日本国語大辞典』「<a href="https://kotobank.jp/word/%E7%BE%A4%E7%9B%B2%E8%B1%A1%E3%82%92%E8%A9%95%E3%81%99">群盲象を評す</a>」（コトバンクの本文で照合済）</li>
+<li>ルーミー『マスナヴィー』第三巻「The Elephant in a Dark Room」（<a href="https://en.wikisource.org/wiki/Masnavi_I_Ma%27navi/Book_III">ウィキソースの英訳</a>で本文照合済）</li>
+<li>ラーマクリシュナの話：<em>The Gospel of Sri Ramakrishna</em>, Swami Nikhilananda 英訳（1942 年。<a href="https://archive.org/details/in.ernet.dli.2015.462256">Digital Library of India の写し</a>で本文照合済。p.191）</li>
+<li>Bohm, D. (1951) <em>Quantum Theory</em>, Prentice-Hall（Dover の復刻を、<a href="https://books.google.co.jp/books?id=GKVGDwAAQBAJ&amp;pg=PA26">Google ブックスの出版社の試し読み</a>で本文照合済。p.26）</li>
+<li>Shah, I. (1970) <em>The Dermis Probe</em>（<a href="https://idriesshahfoundation.org/pdfviewer/the-dermis-probe/">イドリース・シャー財団が公開している 2016 年の版</a>で本文照合済。映画の注 p.xi、題の話 pp.1–3）</li>
+</ul>
+</details>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="structural-similarity.html">構造類似とは</a> ・
+                <a href="ldd-drivers.html">経営学は、何を駆動源と見てきたか</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

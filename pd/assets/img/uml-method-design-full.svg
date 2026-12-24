@@ -990,6 +990,10 @@
 <rect x="1010" y="3379.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.1"/>
 <text x="1017" y="3392.7" font-size="13" fill="#0f172a">感情処理とは</text>
 </a>
+<a href="blind-men-elephant.html">
+<rect x="1340" y="3442.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
+<text x="1347" y="3455.7" font-size="13" fill="#0f172a">群盲象を評すとは</text>
+</a>
 <a href="../cs/reader/research-history.html">
 <rect x="1340" y="3484.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#4d7c0f" stroke-width="1.1"/>
 <text x="1347" y="3497.7" font-size="13" fill="#0f172a">調査の経緯</text>

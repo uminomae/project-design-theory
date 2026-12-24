@@ -47,28 +47,35 @@
 <text x="238" y="44.0" font-size="13" text-anchor="start" fill="#334155">知能検査の類推の問題と、</text>
 <text x="238" y="59.0" font-size="13" text-anchor="start" fill="#334155">流動性知能への結びつき</text>
 <polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="reasoning.html" aria-label="推論のページへ"><title>推論のページへ</title>
+<a class="uml-link" href="structural-similarity.html" aria-label="構造類似のページへ"><title>構造類似のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">推論</text>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">構造類似</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="143.0" font-size="11" text-anchor="start" fill="#334155">類推を、推論の形の一つとしてその下に置く</text>
+<text x="238" y="143.0" font-size="12" text-anchor="start" fill="#334155">類推が見つけて使う、重なっている関係</text>
 <polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="hypothesis-thinking.html" aria-label="仮説思考のページへ"><title>仮説思考のページへ</title>
+<a class="uml-link" href="reasoning.html" aria-label="推論のページへ"><title>推論のページへ</title>
 <rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">仮説思考</text>
+<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">推論</text>
 <path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">仮説を立てる思考</text>
+<text x="238" y="227.0" font-size="11" text-anchor="start" fill="#334155">類推を、推論の形の一つとしてその下に置く</text>
 <polyline points="230,234.0 476,234.0 540.0,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="creative-thinking.html" aria-label="創造的思考のページへ"><title>創造的思考のページへ</title>
+<a class="uml-link" href="hypothesis-thinking.html" aria-label="仮説思考のページへ"><title>仮説思考のページへ</title>
 <rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">創造的思考</text>
+<text class="uml-link__name" x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">仮説思考</text>
 <path transform="translate(210 296) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="296.0" font-size="13" text-anchor="start" fill="#334155">新しい考えを生み、確かめ、</text>
-<text x="238" y="311.0" font-size="13" text-anchor="start" fill="#334155">よくしていく力の全体</text>
+<text x="238" y="311.0" font-size="15" text-anchor="start" fill="#334155">仮説を立てる思考</text>
 <polyline points="230,318.0 476,318.0 540.0,318.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="creative-thinking.html" aria-label="創造的思考のページへ"><title>創造的思考のページへ</title>
+<rect x="20" y="376" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">創造的思考</text>
+<path transform="translate(210 380) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="380.0" font-size="13" text-anchor="start" fill="#334155">新しい考えを生み、確かめ、</text>
+<text x="238" y="395.0" font-size="13" text-anchor="start" fill="#334155">よくしていく力の全体</text>
+<polyline points="230,402.0 476,402.0 540.0,402.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <polyline points="840,696 840.0,676.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,660 L848.0,676.0 L832.0,676.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="688" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 見方</text>
 <line x1="570.0" y1="696" x2="1110.0" y2="696" stroke="#6d28d9" stroke-width="2"/>

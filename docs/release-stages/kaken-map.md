@@ -148,7 +148,7 @@
 | 中区分 | 触れている | 小区分 |
 |---|---|---|
 | 60 情報科学、情報工学およびその関連分野 | 3 / 10 | ● 60010 情報学基礎論（witness-and-code）<br>○ 60020 数理情報学<br>○ 60030 統計科学<br>○ 60040 計算機システム<br>● 60050 ソフトウェア（comprehension-debt-term・comprehension-debt・love-driven-dev・love-driven-dev-en・witness-and-code・method-design・method-frameworks・method-stages・method-conditions・debt-shapes）<br>○ 60060 情報ネットワーク<br>● 60070 情報セキュリティ（via-vulnerability・vulnerability・vulnerability-questions）<br>○ 60080 データベースおよびビッグデータ<br>○ 60090 高性能計算<br>○ 60100 計算科学 |
-| 61 人間情報学およびその関連分野 | 5 / 8 | ● 80010 デザイン学（design・vibe-to-code・what-is-project-design・boundary-objects・boundary-objects-ai）<br>● 80030 認知科学（analogy・breath-filter・empathy・love-driven-dev・love-driven-dev-en・thinking・inseparable-abilities）<br>○ 61010 知覚情報処理<br>● 61020 ヒューマンインタフェースおよびインタラクション（vibe-to-code）<br>● 61030 知能情報学（witness-and-code）<br>○ 61040 ソフトコンピューティング<br>● 61050 知能ロボティクス（witness-and-code）<br>○ 61060 感性情報学 |
+| 61 人間情報学およびその関連分野 | 5 / 8 | ● 80010 デザイン学（design・vibe-to-code・what-is-project-design・boundary-objects・boundary-objects-ai）<br>● 80030 認知科学（analogy・breath-filter・empathy・love-driven-dev・love-driven-dev-en・thinking・inseparable-abilities・structural-similarity）<br>○ 61010 知覚情報処理<br>● 61020 ヒューマンインタフェースおよびインタラクション（vibe-to-code）<br>● 61030 知能情報学（witness-and-code）<br>○ 61040 ソフトコンピューティング<br>● 61050 知能ロボティクス（witness-and-code）<br>○ 61060 感性情報学 |
 | 62 応用情報学およびその関連分野 | 0 / 5 | ○ 80020 人文社会情報学および図書館情報学<br>○ 62010 生命、健康および医療情報学<br>○ 62020 ウェブ情報学およびサービス情報学<br>○ 62030 学習支援システム<br>○ 62040 エンタテインメントおよびゲーム情報学 |
 | 91 量子情報およびその関連分野 | 0 / 3 | ○ 91010 量子情報ハードウェア<br>○ 91020 量子情報システム<br>○ 91030 量子情報基礎理論・応用 |
 
