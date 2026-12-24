@@ -7152,13 +7152,15 @@
    "authorship": "claude-request",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.001",
+   "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/ks/",
+    "https://uminomae.github.io/project-design-theory/reader/abilities.html",
+    "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-framework.html",
     "https://uminomae.github.io/project-design-theory/reader/debt-shapes.html",
@@ -7171,10 +7173,12 @@
     "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-society.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html",
     "https://uminomae.github.io/project-design-theory/reader/site-c4.html",
     "https://uminomae.github.io/project-design-theory/reader/site-dita.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type.html",
     "https://uminomae.github.io/project-design-theory/reader/site-uml.html",
     "https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html"
    ],
