@@ -88,8 +88,8 @@
 | `conflict.html` | 葛藤とは | 1.007 | = | 工事中 | × | - | - | - | - |
 | `consciousness-hypothesis.html` | 心と身体の間の仮説 | 1.013 | = | 工事中 | × | - | - | - | - |
 | `consciousness.html` | 意識の定義 | 1.010 | = | 工事中 | × | - | - | - | - |
-| `creation-definition-five-stages.html` | 創造の定義を、創造の5段階で読む | 1.001 | - | 工事中 | × | - | - | - | - |
-| `creation-definition.html` | 創造の定義 | 1.002 | - | 工事中 | × | - | - | - | - |
+| `creation-definition-five-stages.html` | 創造の定義と創造の5段階を、名前で読み分ける | 1.002 | - | 工事中 | × | - | - | - | - |
+| `creation-definition.html` | 創造の定義 | 1.003 | - | 工事中 | × | - | - | - | - |
 | `creative-thinking.html` | 創造的思考とは | 1.067 | = | 工事中 | × | 1.028・12-12（+39） | - | - | 12-14・1.037（+30） |
 | `debt-shapes.html` | 負債の形を、技術・経営・心・理解に当てる | 1.011 | = | 工事中 | × | - | - | - | - |
 | `debt.html` | 負債とは | 1.050 | = | 工事中 | × | 1.021・12-13（+29） | - | - | 12-09・1.012（+38） |
