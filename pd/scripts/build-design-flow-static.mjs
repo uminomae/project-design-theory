@@ -3,6 +3,7 @@
 //   node pd/scripts/build-design-flow-static.mjs          # 写しを書き直す（印のある置き場の全部）
 //   node pd/scripts/build-design-flow-static.mjs --check  # 写しが JSON と食い違えば 1 で終わる（scripts/check.sh）
 //   node pd/scripts/build-design-flow-static.mjs --ogp    # 共有画像 pd/assets/ogp/design-flow.png も作り直す（rsvg-convert が要る）
+//   node pd/scripts/build-design-flow-static.mjs --ogp-make  # 作り方の図の共有画像 pd/assets/ogp/design-flow-make.png を作り直す（図が縦長なので、三つの動作の字を左に大きく添える）
 //
 // 何のためか：図は pd/src/ui/design-flow.js が JS で描くので、そのままでは静的な HTML に図もリンクも無く、
 // 検索エンジンと AI が読めない。そこで、同じ関数（renderDesignFlow）で日本語の図を描き、置き場の中の印
@@ -147,25 +148,45 @@ for (const { file, prefix } of FILES) {
 }
 syncHomeTitle(check);
 
-if (process.argv.includes('--ogp')) {
-    // 共有画像（1200×630）。白い地の真ん中に図を置く。CSS 変数は rsvg-convert が読めないので既定の色に直す
-    const svg = drawStatic('').match(/<svg[\s\S]*<\/svg>/)[0]
-        .replace(/var\(--df-\w+, (#[0-9a-f]+)\)/g, '$1')
+// rsvg-convert は CSS 変数と color-mix を読めないので、既定の色に直し、混ぜた色を計算して入れる（読めないと箱が黒くなる）
+function plainColors(svg) {
+    const rgb = (hex) => (hex.length === 4 ? [...hex.slice(1)].map((c) => c + c) : hex.slice(1).match(/../g)).map((c) => parseInt(c, 16));
+    let out = svg.replace(/var\(--[\w-]+, (#[0-9a-f]{3,6})\)/g, '$1');
+    for (let before = ''; before !== out;) {
+        before = out;
+        out = out.replace(/color-mix\(in srgb, (#[0-9a-f]{3,6}) (\d+)%, (#[0-9a-f]{3,6})\)/g, (whole, a, n, b) => {
+            const [p, q] = [rgb(a), rgb(b)];
+            return '#' + p.map((v, i) => Math.round((v * n + q[i] * (100 - n)) / 100).toString(16).padStart(2, '0')).join('');
+        });
+    }
+    if (/color-mix|var\(/.test(out)) throw new Error('共有画像：直せない色の指定が残っている');
+    return out;
+}
+
+// 共有画像（1200×630）。白い地に図を置く
+function writeOgp(name, set, { center = 600, side = '' } = {}) {
+    const svg = plainColors(drawStatic('', set).match(/<svg[\s\S]*<\/svg>/)[0]
         .replace(/ style="[^"]*"/, '')
         .replace(/fill="currentColor"/g, 'fill="#1d1b17"')
-        .replace(/<style>[\s\S]*?<\/style>/, '');
-    const [, , vw, vh] = data.viewBox;
+        .replace(/<style>[\s\S]*?<\/style>/, ''));
+    const [, , vw, vh] = set.viewBox;
     const h = 600;
     const w = Math.round((vw / vh) * h);
     const page = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, sans-serif">`
         + `<rect width="1200" height="630" fill="#fbfaf7"/>`
-        + svg.replace('<svg ', `<svg x="${(1200 - w) / 2}" y="15" width="${w}" height="${h}" `)
+        + side
+        + svg.replace('<svg ', `<svg x="${center - w / 2}" y="15" width="${w}" height="${h}" `)
         + '</svg>';
-    const tmp = path.join(process.env.TMPDIR || '/tmp', 'design-flow-ogp.svg');
+    const tmp = path.join(process.env.TMPDIR || '/tmp', `${name}-ogp.svg`);
     writeFileSync(tmp, page);
-    const out = path.join(pd, 'assets/ogp/design-flow.png');
-    execFileSync('rsvg-convert', ['-w', '1200', '-h', '630', '-o', out, tmp]);
-    console.log('書いた：pd/assets/ogp/design-flow.png');
+    execFileSync('rsvg-convert', ['-w', '1200', '-h', '630', '-o', path.join(pd, `assets/ogp/${name}.png`), tmp]);
+    console.log(`書いた：pd/assets/ogp/${name}.png`);
+}
+if (process.argv.includes('--ogp')) writeOgp('design-flow', data);
+if (process.argv.includes('--ogp-make')) {
+    const words = ['囲む', 'つなぐ', '名付ける'];
+    const side = words.map((word, i) => `<text x="120" y="${195 + i * 155}" font-size="104" font-weight="600" fill="#b04050">${word}</text>`).join('');
+    writeOgp('design-flow-make', make, { center: 890, side });
 }
 
 if (stale.length) {
