@@ -393,6 +393,15 @@
    ],
    "from": "description"
   },
+  "blog/posts/2026-12-24-one-stroke-42days.html": {
+   "title": "一筆書き的に42日間書いたものを、オブジェクト指向っぽく繋いでみた",
+   "overview": [
+    {
+     "text": "42日間で書いた概念のページを、UML の書き方で繋いで、整理しはじめました。"
+    }
+   ],
+   "from": "description"
+  },
   "content/experiments/emotion-sphere.html": {
    "title": "感情は何に駆られて動くのか",
    "image": "assets/ogp/emotion-sphere.png",

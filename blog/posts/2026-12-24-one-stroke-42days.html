@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<script>
+if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-X5WQCB3JYT');
+}
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex" data-scope="search-out">
+<!-- ナレッジタイプの印（pd/knowledge/research/site-about/DESIGN-page-kinds.md §4）。記事は日記なので、中身がどうであっても記録（log）。文責は §4.2：本人の言葉なら pjdhiro-view、本人の問いに Claude が組んだなら pjdhiro-question -->
+<meta name="pd-knowledge-place" content="src">
+<meta name="pd-knowledge-authorship" content="pjdhiro-view">
+<meta name="pd-knowledge-type" content="log">
+<meta name="pd-dita-type" content="pdRecord">
+<meta name="pd-dita-note" content="pjdhiro：blog の記事は日記なので記録。この日は、42日間で書いた概念のページを、UML の書き方で繋いだことを書いた">
+<title>一筆書き的に42日間書いたものを、オブジェクト指向っぽく繋いでみた | pjdhiro blog | Project Design</title>
+<meta name="description" content="42日間で書いた概念のページを、UML の書き方で繋いで、整理しはじめました。">
+<link rel="canonical" href="https://uminomae.github.io/project-design-theory/blog/posts/2026-12-24-one-stroke-42days.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="一筆書き的に42日間書いたものを、オブジェクト指向っぽく繋いでみた">
+<meta property="og:description" content="42日間で書いた概念のページを、UML の書き方で繋いで、整理しはじめました。">
+<!-- サムネイル（カードと og:image の一枚・1200×630 の .png か .jpg）は、どちらかの道で作る。手順は blog/README.md の「サムネイル」
+     ① pjdhiro が画像を渡す：bash scripts/blog-thumb.sh <渡された画像> <記事の名前>
+     ② Claude が描く：blog/_thumbs-src/<記事の名前>.svg に描いて bash scripts/blog-thumb.sh blog/_thumbs-src/<記事の名前>.svg <記事の名前>
+     この記事は ② の道 -->
+<meta property="og:image" content="https://uminomae.github.io/project-design-theory/blog/assets/thumbs/2026-12-24-one-stroke-42days.png">
+<meta name="twitter:card" content="summary_large_image">
+<!-- 一覧のカードは、ここまでの題（og:title）・概要（description）・サムネイル（og:image）と、下の日付・タグから scripts/blog-index.py が作る -->
+<!-- 作った日時（記事のファイルを作った時刻）。一覧はこれで新しい順に並ぶ。本文の <time> は日付だけ -->
+<meta property="article:published_time" content="2026-12-24T01:24+09:00">
+<meta property="article:tag" content="プロジェクトデザイン">
+<meta property="article:tag" content="Love駆動開発">
+<meta property="article:tag" content="UML">
+<!-- 状態（どこまで育ったか）：思いつき・推敲中・まとめ のどれか。日記など状態を持たない記事は、この行と本文の bl-status を消す -->
+<meta name="bl:status" content="まとめ">
+<!-- 直したら更新日を足す（本文の bl-post__updated と同じ日付に）：<meta property="article:modified_time" content="YYYY-MM-DD"> -->
+<link rel="icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&family=Noto+Serif+JP:wght@400;500&display=swap">
+<link rel="stylesheet" href="../design-system/tokens.css">
+<link rel="stylesheet" href="../design-system/base.css">
+<link rel="stylesheet" href="../design-system/components.css">
+<script src="../design-system/theme.js"></script>
+<script src="../design-system/menu.js" defer></script>
+<script src="../design-system/dialog.js" defer></script>
+<style>
+.uml .b { fill: var(--bl-accent-soft); stroke: var(--bl-accent); }
+.uml .l { stroke: var(--bl-ink-sub); fill: none; }
+.uml .tri { fill: var(--bl-bg); stroke: var(--bl-ink-sub); }
+.uml text { fill: var(--bl-ink); font-family: var(--bl-font-ui); }
+.uml .n { text-anchor: middle; font-size: 15px; font-weight: 500; }
+.uml .a, .uml .r { font-size: 12.5px; }
+.uml { width: 100%; max-width: 26rem; height: auto; }
+.trunk { --box: var(--bl-surface); --read: var(--bl-mark); }
+.trunk svg { width: 100%; max-width: 30rem; height: auto; }
+.kaisetsu { margin-top: var(--bl-space-8); padding-top: var(--bl-space-5); border-top: 1px solid var(--bl-rule); }
+</style>
+</head>
+<body>
+<header class="bl-header">
+  <div class="bl-header__inner">
+    <a class="bl-header__name" href="../">pjdhiro blog</a>
+    <nav class="bl-header__nav" aria-label="サイト">
+      <button type="button" class="bl-menu-toggle" data-bl-menu-toggle aria-expanded="false" aria-controls="bl-menu">Menu</button>
+      <button type="button" class="bl-theme-toggle" data-bl-theme-toggle>暗く</button>
+    </nav>
+    <!-- 行き先はサイトの Menu と同じ（design-system/menu.js が描く）。JS が動かないときは HOME だけ -->
+    <nav class="bl-menu" id="bl-menu" aria-label="サイトの Menu" hidden><a href="../../">HOME</a></nav>
+  </div>
+</header>
+
+<main class="bl-main">
+  <article class="bl-post">
+    <header class="bl-post__head">
+      <h1 class="bl-post__title">一筆書き的に42日間書いたものを、オブジェクト指向っぽく繋いでみた</h1>
+      <div class="bl-post__meta">
+        <span class="bl-status" data-status="まとめ">まとめ</span>
+        <time datetime="2026-12-24">2026-12-24</time>
+        <!-- 直したら：<span class="bl-post__updated-wrap">更新 <time class="bl-post__updated" datetime="YYYY-MM-DD">YYYY-MM-DD</time></span> -->
+        <ul class="bl-tags" aria-label="タグ">
+          <li><a class="bl-tag" href="../?tag=プロジェクトデザイン">#プロジェクトデザイン</a></li>
+          <li><a class="bl-tag" href="../?tag=Love駆動開発">#Love駆動開発</a></li>
+          <li><a class="bl-tag" href="../?tag=UML">#UML</a></li>
+        </ul>
+      </div>
+      <!-- 解説を窓で出すとき（要らなければ、この div と下の dialog を消す）。SNS の投稿を元にした記事でも、ボタンと窓の帯は「この記事の解説」と書く -->
+      <div class="bl-post__actions">
+        <button type="button" class="bl-open-dialog" data-bl-open="kaisetsu">この記事の解説</button>
+      </div>
+    </header>
+
+    <div class="bl-post__body">
+      <h2>何を作っているか</h2>
+      <p>アジャイルに対応した、プロジェクトを設計するためのガイドのつもりです。</p>
+      <p>子孫に向けて遺すもの、というのが、Love駆動の動機です。</p>
+
+      <h2>42日間、一筆書き的に書いた</h2>
+      <p>2026年初から、グラビトンの発見を期待していて、重力を純粋な知的好奇心で抱持していたのです。重力のくぼみのような動画が SNS で流れてきて、Love に近いとなんとなく思ったのですね。</p>
+      <p>ターニングポイントは、Love は重力のようだと気づいたところです。駆動源という視点で Love駆動開発をまとめました。それに紐づく必要な概念の部品を、一筆書き的に辿るように上げて、それらを UML で接続してみました。</p>
+
+      <h2>設計書の書き方で繋いだ</h2>
+      <p>一筆書き的に書いたものを、記述のルールに則って、<a href="#k-oo">オブジェクト指向っぽく</a>繋いでみました。</p>
+      <p>計算機の上で動くことが前提の IT の概念だけなら、いいです。でも、これは元々接続していないような、哲学の話です。創造、愛、プロジェクト、設計など、抽象的なワードが多いです。</p>
+      <p>プロパティを持たせるのは、書き方としては簡単です。接続しないなら、辞書のコピペでいいし、Claude が出力した一発目のガチャでいいです。でも、他の概念と接続するためには、UML のクラスで記述するだけでも苦しいです。</p>
+      <p>プロパティを整理しても、アダプタをかませないと接続できないものが、たくさんあります。私がどう接続しているのかは、暗黙知的なことです。記号で表現するには、概念の接続（<a href="#k-adapter">アダプト</a>）や比喩などを通して、指し示すしかないかもしれないと思っていました。</p>
+      <p>一筆書きなので、繋がるだろうとは思っていました。でも、アダプトを言葉にできずに、つまずくだろうとも思っていました。LLM ができるレベルかも、わかりませんでした。やってみないことにはわからない、という感じです。</p>
+      <p>やってみたら、アダプトできました。対話はスムーズで、チャットで伝えられるレベルでした。私がきちんと細部まで理解していることは、簡単に進みました。発達段階と心理的防衛機制などの、恐れによる接続は簡単でした。長く探求していたことだったからです。</p>
+      <figure class="bl-figure"><svg class="uml" viewBox="0 0 360 492" role="img" aria-label="四つの概念を箱で描いた図。自我の発達段階と心理的防衛機制は「守り方が段階で違う」、心理的防衛機制と感情処理は「処理しきれないものが漏れる」という関連の線で結ばれ、感情処理は情報処理の一種として白い三角の線で結ばれる。"><rect class="b" x="20" y="8" width="320" height="64"/><text class="n" x="180" y="30">自我の発達段階</text><path class="l" d="M20 40H340"/><text class="a" x="32" y="60">見分ける所 = 何を対象にでき、何の中から見るか</text><path class="l" d="M60 72V128"/><text class="r" x="72" y="105">関連：守り方が段階で違う</text><rect class="b" x="20" y="128" width="320" height="64"/><text class="n" x="180" y="150">心理的防衛機制</text><path class="l" d="M20 160H340"/><text class="a" x="32" y="180">守るもの = 不安や苦痛から心を守る</text><path class="l" d="M60 192V248"/><text class="r" x="72" y="225">関連：処理しきれないものが漏れる</text><rect class="b" x="20" y="248" width="320" height="104"/><text class="n" x="180" y="270">感情処理</text><path class="l" d="M20 280H340"/><text class="a" x="32" y="300">入力 = 出来事に触れる</text><text class="a" x="32" y="320">処理 = 評価・体験・気づき・名づけ</text><text class="a" x="32" y="340">出力 = 感情を表す</text><path class="l" d="M60 352V404"/><path class="tri" d="M60 420L51 404H69Z"/><text class="r" x="78" y="390">一般化：感情処理は、情報処理の一種</text><rect class="b" x="20" y="420" width="320" height="64"/><text class="n" x="180" y="442">情報処理</text><path class="l" d="M20 452H340"/><text class="a" x="32" y="472">すること = 解き、ほかの形に変えて渡す</text></svg><figcaption>発達段階と心理的防衛機制のまわりを、サイトの UML の書き方で描いた図（作図は Claude）。箱が概念で、線に、どう関わるかを書いています。性質と線は、一部だけです。読み方は、巻末の<a href="#k-boxes">解説</a>にあります。</figcaption></figure>
+      <p>曖昧なところは、接続が難しいです。羨望と、欠損駆動の欠けの接続は、今やっているところです。概念や構造の微細な理解がないと進まないので、探索的に勉強して進めています。でも、UML などのルールに沿って記述してみると、曖昧さの分離がわかります。リファクタリングのようで、テストのような作業になっていると思います。</p>
+      <p>完璧に接続するのは、無理があると思っています。でも、私の期待以上に接続できました。創造、愛、プロジェクト、設計から枝が伸びて、感情や時間や負債とも繋がっています。</p>
+
+      <h2>いまの所と、使い方</h2>
+      <p>このガイドは、プロジェクトをやる人全員に読んでほしいです。人生というプロジェクトに役立つと思うからです。</p>
+      <p>とはいえ、そんなに細かいことを考えながら生きなくてもいいと思います。悩んだ時に、役立つと思います。</p>
+    </div>
+
+    <section class="bl-post__body kaisetsu" aria-labelledby="k-title">
+      <h2 id="k-title">解説：どう繋いでいるか</h2>
+      <p class="bl-note">ここからは Claude が書いた解説です。例は、このサイトで実際に使っているものです。</p>
+
+      <h3>UML は、組み立てを描くための決まった書き方</h3>
+      <p>UML は、ソフトウェアなどの組み立てを図で描くための、決まった書き方です。箱と線の形に、それぞれ意味が決まっています。このサイトでは、それを概念の関係を書くのに借りました。12月17〜18日にこの書き方で整理し、24日までに見直しました。</p>
+
+      <h3 id="k-boxes">一つの概念を、一つの箱にする</h3>
+      <p>本文の「設計書の書き方で繋いだ」に置いた図では、一つの概念を、一つの箱にしています。箱の上の段が名前、下の段がその概念の性質です。</p>
+      <p>線には種類があります。ただの線は「関連」で、二つがどう関わるかを言葉で添えます。白い三角の線は「一般化」で、何の一種かを表します。ほかに「区別」もあります。似ている二つがどこで違うかを書くための、このサイトが足した線です。</p>
+
+      <h3>図は、短い印から描く</h3>
+      <p>サイトのクラス図（箱と線の図）は、手で描いていません。それぞれのページの原稿に、次のような一行の印を置き、プログラムが図にします。</p>
+<pre><code>心理的防衛機制のページ
+class   心理的防衛機制
+attr    守るもの | 不安や苦痛から心を守る
+assoc   感情処理 | 処理しきれないものが漏れる
+
+感情処理のページ
+class   感情処理
+general 情報処理 | 信号を処理する広い意味での</code></pre>
+      <p>印の囲みの記号は省いています。実物は<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/defense-mechanisms/READER-defense-mechanisms.md">心理的防衛機制の原稿</a>にあります。</p>
+      <p>どの概念とどの概念を結び、縦棒の後ろに何と書くか。それが、本文の「どう接続しているのか」に当たります。印の書き方が崩れていないかは、プログラムが検査します。接続の中身が合っているかは、検査では分かりません。</p>
+
+      <h3 id="k-oo">どこが「オブジェクト指向っぽい」のか</h3>
+      <p>オブジェクト指向は、プログラムを、役割を持つ部品に分けて組み立てる考え方です。その言葉が、サイトの書き方に次のように当たります。</p>
+      <table>
+        <thead><tr><th>プログラムの言葉</th><th>サイトでは</th><th>例</th></tr></thead>
+        <tbody>
+          <tr><td>クラス（部品の型）</td><td>一つの概念</td><td>感情処理</td></tr>
+          <tr><td>属性・プロパティ（持っているもの）</td><td>概念の性質</td><td>入力・処理・出力</td></tr>
+          <tr><td>操作・メソッド（できること）</td><td>手順を書いた「やり方」のページ</td><td>心の現状分析手法</td></tr>
+          <tr><td>継承（何の一種か）</td><td>広い概念と、その一種</td><td>情報処理と、感情処理</td></tr>
+          <tr><td>インスタンス（型の実例）</td><td>その時の出来事を書いた「記録」のページ</td><td>AI 協働 42 日の記録</td></tr>
+          <tr><td>テストコード（確かめるもの）</td><td>使う前と、使うときの確かめを書いたページ</td><td>恐れの見取りを、使うときに確かめること</td></tr>
+          <tr><td>インタフェース（守る約束）</td><td>多くのページが同じように持つ章</td><td>段階によって、どう受け取られうるか</td></tr>
+        </tbody>
+      </table>
+      <p>「っぽい」のは、プログラムとしては動かないからです。部品どうしがやり取りをして働くことは、ありません。借りているのは、部品に分けて、関係の種類を決めて結ぶ、という書き方の面です。</p>
+
+      <h3 id="k-adapter">アダプトする：別々の論に、同じ問いを当てる</h3>
+      <p>アダプタは、形の合わない部品どうしをつなぐ部品です。サイトでは、ほかの人が立てた論を、このサイトの切り口で読めるようにするページを、そう呼んでいます。</p>
+      <p>たとえば、発達の段階・性格の型・パーソナリティ障害の名・心の防衛は、別々に論じられてきて、物差しも違います。そこで、恐れを結び目にして、四つに同じ問いを当てます。</p>
+      <table>
+        <thead><tr><th>論</th><th>何を恐れるか</th><th>どう守るか</th></tr></thead>
+        <tbody>
+          <tr><td>自我の発達段階</td><td>段階ごとに、脅威に見えるものが違う</td><td>段階ごとに、よく使う防衛が違う</td></tr>
+          <tr><td>エニアグラムの型</td><td>型ごとに、根の恐れがある</td><td>くり返す守り方の癖が、型として見える</td></tr>
+          <tr><td>パーソナリティ障害の名</td><td>何から守るかを、記述から読み取れる型が多い</td><td>型ごとに、よくある防衛がある</td></tr>
+          <tr><td>心理的防衛機制</td><td>水準ごとに、何から守るかが違う</td><td>防衛が、未熟から成熟まで並ぶ</td></tr>
+        </tbody>
+      </table>
+      <p>四つが同じ心の別の所を見ている、というのは、仮に置いた前提です。障害の名は、診断でなく、目立つ現れの呼び名として読んでいます。三つめの問いも含む全体は、<a href="../../reader/fear-stages-personality.html">自我の発達段階と性格を、恐れから読む</a>にあります。</p>
+      <p>同じように、認知・感情・ホルモン・免疫・神経など、人の情報処理を語る別々の語も、一枚の地図につないでいます（<a href="../../reader/human-information-processing.html">人の情報処理の語を、意識とはの地図で読む</a>）。</p>
+
+      <h3>どのくらい繋がっているか</h3>
+      <p>2026年12月24日の時点で、箱は130あります。そのうち107が、一つの網に繋がっています。ほかの23は、まだこの網の外にあります。線がいちばん多く集まるのは、Love駆動開発です。</p>
+
+      <h3>全体の流れ</h3>
+      <p>箱と線の図は、一つ一つの概念の関わりを描きます。全体の流れは、12月23日に、別の一枚に描きました。欠けに動かされた自分が、作業を通って環境へ応えます。環境の変化と、確かめて直すことが、自分へ戻ります。</p>
+      <figure class="bl-figure trunk"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 892" role="img" aria-label="欠けに動かされた自分が、作業を通って環境へ応え、環境の変化と、確かめて直すことが、自分へ戻る" fill="none" stroke="currentColor" stroke-width="1.6" font-family="sans-serif">
+<defs><marker id="tk-0" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1L10 6L1 11" fill="none" stroke-width="1.6" style="stroke:currentColor"/></marker><marker id="tk-1" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1L10 6L1 11" fill="none" stroke-width="1.6" style="stroke:var(--read,#b3420e)"/></marker><marker id="tk-2" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1L10 6L1 11" fill="none" stroke-width="1.6" style="stroke:var(--tent,#6b3fa0)"/></marker></defs>
+<rect x="6" y="6" width="508" height="880" rx="10"/>
+<a href="../../reader/ldd-concept.html" target="_blank" rel="noopener"><text x="18" y="30" font-size="15" text-anchor="start" stroke="none" style="fill:currentColor">⑧ Love駆動開発（駆動源が Love のときの全体）</text></a>
+<path d="M62 166H458M62 282H458"/>
+<rect x="422" y="166" width="36" height="116"/>
+<text x="446" y="224" font-size="16" text-anchor="middle" transform="rotate(-90 446 224)" stroke="none" style="fill:currentColor">自分</text>
+<path d="M62 354H458M62 692H458"/>
+<rect x="422" y="354" width="36" height="338"/>
+<text x="446" y="523" font-size="16" text-anchor="middle" transform="rotate(-90 446 523)" stroke="none" style="fill:currentColor">作業</text>
+<path d="M62 764H458M62 856H458"/>
+<rect x="422" y="764" width="36" height="92"/>
+<text x="435" y="810" font-size="12" text-anchor="middle" transform="rotate(-90 435 810)" stroke="none" style="fill:currentColor">«external»</text>
+<text x="451" y="810" font-size="16" text-anchor="middle" transform="rotate(-90 451 810)" stroke="none" style="fill:currentColor">環境</text>
+<path d="M142 402L142 418" stroke-dasharray="6 4" style="stroke:currentColor"/>
+<path d="M252 402L202 418" stroke-dasharray="6 4" style="stroke:currentColor"/>
+<text x="42" y="311" font-size="13" text-anchor="start" stroke="none" style="fill:currentColor">«flow»</text><text x="42" y="329" font-size="16" text-anchor="start" stroke="none" style="fill:currentColor">①</text>
+<path d="M72 801H34V203H72" stroke-dasharray="6 4" style="stroke:currentColor" marker-end="url(#tk-0)"/>
+<text x="140" y="721" font-size="13" text-anchor="start" stroke="none" style="fill:currentColor">«flow»</text><text x="140" y="739" font-size="16" text-anchor="start" stroke="none" style="fill:currentColor">② 要求</text>
+<path d="M132 780V692" stroke-dasharray="6 4" style="stroke:currentColor" marker-end="url(#tk-0)"/>
+<text x="354" y="311" font-size="13" text-anchor="end" stroke="none" style="fill:currentColor">«flow»</text><text x="354" y="329" font-size="16" text-anchor="end" stroke="none" style="fill:currentColor">③ 作業へ進む</text>
+<path d="M362 224V354" stroke-dasharray="6 4" style="stroke:currentColor" marker-end="url(#tk-0)"/>
+<text x="360" y="721" font-size="13" text-anchor="start" stroke="none" style="fill:currentColor">«flow»</text><text x="360" y="739" font-size="16" text-anchor="start" stroke="none" style="fill:currentColor">④ 応答</text>
+<path d="M352 692V780" stroke-dasharray="6 4" style="stroke:currentColor" marker-end="url(#tk-0)"/>
+<text x="240" y="601.8" font-size="13" text-anchor="start" stroke="none" style="fill:currentColor">«flow»</text>
+<text x="240" y="619.8" font-size="16" text-anchor="start" stroke="none" style="fill:currentColor">⑤ フィードバック</text>
+<text x="240" y="637.8" font-size="16" text-anchor="start" stroke="none" style="fill:currentColor">・改善</text>
+<path d="M212 646.6H232V583H212" stroke-dasharray="6 4" style="stroke:currentColor" marker-end="url(#tk-0)"/>
+<text x="396" y="548.25" font-size="13" text-anchor="end" stroke="none" style="fill:currentColor">«flow»</text>
+<text x="396" y="566.25" font-size="16" text-anchor="end" stroke="none" style="fill:currentColor">⑬ 分析をやり直す</text>
+<path d="M212 665.5H404V439H212" stroke-dasharray="6 4" style="stroke:currentColor" marker-end="url(#tk-0)"/>
+<text x="114" y="123" font-size="13" text-anchor="end" stroke="none" style="fill:currentColor">«flow»</text><text x="114" y="141" font-size="16" text-anchor="end" stroke="none" style="fill:currentColor">⑥ 動かす</text>
+<path d="M122 94V182" stroke-dasharray="6 4" style="stroke:currentColor" marker-end="url(#tk-0)"/>
+<text x="250" y="123" font-size="13" text-anchor="start" stroke="none" style="fill:var(--read,#b3420e)">«flow, 読み»</text><text x="250" y="141" font-size="16" text-anchor="start" stroke="none" style="fill:var(--read,#b3420e)">⑨ ずれを欠けと感じる</text>
+<path d="M242 182V94" stroke-dasharray="6 4" style="stroke:var(--read,#b3420e)" marker-end="url(#tk-1)"/>
+<text x="242" y="794" font-size="13" text-anchor="middle" stroke="none" style="fill:var(--read,#b3420e)">«flow, 読み»</text>
+<text x="242" y="821" font-size="16" text-anchor="middle" stroke="none" style="fill:var(--read,#b3420e)">⑩</text>
+<path d="M292 801H192" stroke-dasharray="6 4" style="stroke:var(--read,#b3420e)" marker-end="url(#tk-1)"/>
+<text x="482" y="311" font-size="13" text-anchor="end" stroke="none" style="fill:var(--read,#b3420e)">«flow, 読み»</text><text x="482" y="329" font-size="16" text-anchor="end" stroke="none" style="fill:var(--read,#b3420e)">⑪ 自己刷新</text>
+<path d="M458 523H490V224H458" stroke-dasharray="6 4" style="stroke:var(--read,#b3420e)" marker-end="url(#tk-1)"/>
+<path d="M142 460V490" style="stroke:currentColor" marker-end="url(#tk-0)"/>
+<path d="M142 532V562" style="stroke:currentColor" marker-end="url(#tk-0)"/>
+<path d="M142 604V634" style="stroke:currentColor" marker-end="url(#tk-0)"/>
+<path d="M172 203H192" style="stroke:currentColor" marker-end="url(#tk-0)"/>
+<path d="M292 203H312" style="stroke:currentColor" marker-end="url(#tk-0)"/>
+<a href="../../reader/lack.html" target="_blank" rel="noopener"><rect x="72" y="48" width="180" height="46" rx="0" style="fill:var(--box,#fff)"/><text x="162" y="76.76" font-size="16" text-anchor="middle" stroke="none" style="fill:currentColor">駆動源：欠け</text></a>
+<rect x="72" y="182" width="100" height="42" rx="14" style="fill:var(--box,#fff)"/><text x="122" y="208.76" font-size="16" text-anchor="middle" stroke="none" style="fill:currentColor">入力</text>
+<rect x="192" y="182" width="100" height="42" rx="14" style="fill:var(--box,#fff)"/><text x="242" y="208.76" font-size="16" text-anchor="middle" stroke="none" style="fill:currentColor">処理</text>
+<rect x="312" y="182" width="100" height="42" rx="14" style="fill:var(--box,#fff)"/><text x="362" y="208.76" font-size="16" text-anchor="middle" stroke="none" style="fill:currentColor">出力</text>
+<a href="../../reader/psyche-asis.html" target="_blank" rel="noopener"><path d="M72 370H222L232 380V402H72Z" style="fill:var(--box,#fff);stroke:currentColor"/><path d="M222 370V380H232" style="stroke:currentColor"/><text x="152" y="391.04" font-size="14" text-anchor="middle" stroke="none" style="fill:currentColor">⑦ 心の現状分析</text></a>
+<a href="../../reader/creation-framework.html" target="_blank" rel="noopener"><path d="M252 370H402L412 380V402H252Z" style="fill:var(--box,#fff);stroke:currentColor"/><path d="M402 370V380H412" style="stroke:currentColor"/><text x="332" y="391.04" font-size="14" text-anchor="middle" stroke="none" style="fill:currentColor">⑫ 創造の現状分析</text></a>
+<a href="../../reader/situation-analysis.html" target="_blank" rel="noopener"><rect x="72" y="418" width="140" height="42" rx="14" style="fill:var(--box,#fff)"/><text x="142" y="444.76" font-size="16" text-anchor="middle" stroke="none" style="fill:currentColor">現状を分析する</text></a>
+<a href="../../reader/kousou.html" target="_blank" rel="noopener"><rect x="72" y="490" width="140" height="42" rx="14" style="fill:var(--box,#fff)"/><text x="142" y="516.76" font-size="16" text-anchor="middle" stroke="none" style="fill:currentColor">構想する</text></a>
+<a href="../../reader/design.html" target="_blank" rel="noopener"><rect x="72" y="562" width="140" height="42" rx="14" style="fill:var(--box,#fff)"/><text x="142" y="588.76" font-size="16" text-anchor="middle" stroke="none" style="fill:currentColor">設計する</text></a>
+<rect x="72" y="634" width="140" height="42" rx="14" style="fill:var(--box,#fff)"/><text x="142" y="660.76" font-size="16" text-anchor="middle" stroke="none" style="fill:currentColor">実行する</text>
+<rect x="72" y="780" width="120" height="42" rx="0" style="fill:var(--box,#fff)"/><text x="132" y="806.76" font-size="16" text-anchor="middle" stroke="none" style="fill:currentColor">変化・イベント</text>
+<rect x="292" y="780" width="120" height="42" rx="0" style="fill:var(--box,#fff)"/><text x="352" y="806.76" font-size="16" text-anchor="middle" stroke="none" style="fill:currentColor">アウトプット</text>
+<path d="M276 48H446L456 58V94H276Z" style="fill:var(--box,#fff);stroke:currentColor"/><path d="M446 48V58H456" style="stroke:currentColor"/><text x="366" y="67.18" font-size="13" text-anchor="middle" stroke="none" style="fill:currentColor">Love と呼びたいものと自</text><text x="366" y="84.18" font-size="13" text-anchor="middle" stroke="none" style="fill:currentColor">分とのギャップ</text>
+<path d="M252 71H276" stroke-dasharray="6 4" style="stroke:currentColor"/>
+<path d="M72 240H298L308 250V270H72Z" style="fill:var(--box,#fff);stroke:currentColor"/><path d="M298 240V250H308" style="stroke:currentColor"/><text x="190" y="259.68" font-size="13" text-anchor="middle" stroke="none" style="fill:currentColor">どの段にも、頭・心・身体が重なる</text>
+</svg><figcaption>論の全体の流れ。UML の活動図（動きの流れを描く図）で描いています。朱の三本の線は、本文に書かれていることを Claude がつないだ読みです。</figcaption></figure>
+      <p>この図の線の一本ずつの根拠は、<a href="../../reader/site-uml.html#論の流れを-uml-で見る">このサイトを、UML で読む</a>にあります。UML そのものの説明は、<a href="../../reader/uml.html">UML とは</a>にあります。</p>
+    </section>
+
+    <!-- 関連するページ（要らなければ、この section を消す）。SNS の投稿の末尾のリンクは本文に残さず、ここへ移す。
+         __note はどういう関わりのリンクか（投稿の末尾の添え書きがあれば、その言葉）、__desc は行き先のページの題・副題・冒頭の言葉から取る -->
+    <section class="bl-related" aria-labelledby="related-title">
+      <h2 class="bl-related__title" id="related-title">関連するページ</h2>
+      <ul class="bl-related__list">
+        <li class="bl-related__item">
+          <p class="bl-related__note">42日間の作業の記録</p>
+          <a class="bl-related__link" href="../../ai-collab/ai-42days-1.html">AI 協働 42 日の記録：「プロジェクトをデザインする方法」をデザインする</a>
+          <p class="bl-related__desc">AI（Claude）と42日でこのサイトを作った一例の記録。三本のノートの一つ目</p>
+        </li>
+        <li class="bl-related__item">
+          <p class="bl-related__note">全体の流れを、別の図で読む</p>
+          <a class="bl-related__link" href="../../reader/design-flow.html">プロジェクトデザインのフロー</a>
+          <p class="bl-related__desc">自分から、作業を通って環境へ出る流れ</p>
+        </li>
+        <li class="bl-related__item">
+          <p class="bl-related__note">気づきのもとになった問い</p>
+          <a class="bl-related__link" href="../../reader/gravity-love.html">愛は、重力に似ていないか</a>
+          <p class="bl-related__desc">動かず、何もなく、自分からは見えないのに、すべてを回す中心</p>
+        </li>
+        <li class="bl-related__item">
+          <p class="bl-related__note">駆動源という視点</p>
+          <a class="bl-related__link" href="../../reader/ldd-concept.html">Love駆動開発の定義</a>
+          <p class="bl-related__desc">何を駆動源と見て、何を指す名前か</p>
+        </li>
+      </ul>
+    </section>
+  </article>
+</main>
+
+<dialog class="bl-dialog" id="kaisetsu" aria-labelledby="kaisetsu-title">
+  <div class="bl-dialog__bar">
+    <span id="kaisetsu-title">この記事の解説</span>
+    <button type="button" class="bl-dialog__close" data-bl-close>閉じる</button>
+  </div>
+  <div class="bl-dialog__body">
+    <p>この窓は Claude が書いた補足です。本文は pjdhiro の文です。ここには、本文に出てくる語の説明を並べます。UML とオブジェクト指向のことは、記事のいちばん後ろの「解説：どう繋いでいるか」にあります。</p>
+    <ul>
+      <li>「42日間」：2026年11月7日から12月18日まで。この間の作業は、「<a href="../../ai-collab/ai-42days-1.html">AI 協働 42 日の記録</a>」のノート三本に書いています。</li>
+      <li>「一筆書き的に」：概念のページは、おおよそ次の順に上がりました。安心・不安・防衛（11月12日）、思考・推論・止観（25日）、構想・デザイン（28〜29日）、感情処理・感情（12月4〜5日）、プロジェクト・計画（7日）、負債・知への信頼（8日）、抱持・信頼（11日）。</li>
+      <li>「グラビトン」：重力を伝えると考えられている粒子。まだ見つかっていません。</li>
+      <li>「抱持」：違和感を、すぐに答えにせず、問いのまま抱え保つこと（<a href="../../reader/holding.html">抱持とは</a>）。</li>
+      <li>「Love駆動開発」：目標や意欲の背後で、それらを動かしているものを駆動源と見て、「Love と呼びたいもの」と置く見方（<a href="../../reader/ldd-concept.html">Love駆動開発の定義</a>）。</li>
+      <li>「プロパティ」：プログラムの部品（オブジェクト）が持つ性質。ここでは、概念の性質のこと。</li>
+      <li>「暗黙知」：できていても、言葉にはしきれない知識。</li>
+      <li>「アダプト」：調べれば出てくる一つ一つの概念を、自分の論のどこに、どう接続するかを決めること。</li>
+      <li>「欠損駆動」：何かが欠けている感じや違和感を、駆動源にする構え（<a href="../../ks/index.html">欠損駆動思考</a>）。</li>
+    </ul>
+  </div>
+</dialog>
+
+<footer class="bl-footer">
+  <div class="bl-footer__inner">
+    <a href="../">記事の一覧</a>
+    <a href="../../">Project Design</a>
+  </div>
+</footer>
+</body>
+</html>

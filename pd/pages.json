@@ -769,7 +769,8 @@
     "https://uminomae.github.io/project-design-theory/blog/posts/2026-11-28-kousou-confusion.html",
     "https://uminomae.github.io/project-design-theory/blog/posts/2026-11-28-opinion-bending.html",
     "https://uminomae.github.io/project-design-theory/blog/posts/2026-12-13-psyche-asis.html",
-    "https://uminomae.github.io/project-design-theory/blog/posts/2026-12-22-note-gemini.html"
+    "https://uminomae.github.io/project-design-theory/blog/posts/2026-12-22-note-gemini.html",
+    "https://uminomae.github.io/project-design-theory/blog/posts/2026-12-24-one-stroke-42days.html"
    ]
   },
   {
@@ -870,6 +871,38 @@
     "https://uminomae.github.io/project-design-theory/blog/",
     "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/ks/"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/blog/posts/2026-12-24-one-stroke-42days.html",
+   "path": "blog/posts/2026-12-24-one-stroke-42days.html",
+   "title": "一筆書き的に42日間書いたものを、オブジェクト指向っぽく繋いでみた | pjdhiro blog | Project Design",
+   "lang": "ja",
+   "knowledgeType": "log",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdRecord",
+   "status": null,
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/blog/"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-1.html",
+    "https://uminomae.github.io/project-design-theory/blog/",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
+    "https://uminomae.github.io/project-design-theory/reader/design.html",
+    "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality.html",
+    "https://uminomae.github.io/project-design-theory/reader/gravity-love.html",
+    "https://uminomae.github.io/project-design-theory/reader/human-information-processing.html",
+    "https://uminomae.github.io/project-design-theory/reader/kousou.html",
+    "https://uminomae.github.io/project-design-theory/reader/lack.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-uml.html",
+    "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
+    "https://uminomae.github.io/project-design-theory/reader/uml.html"
    ]
   },
   {
