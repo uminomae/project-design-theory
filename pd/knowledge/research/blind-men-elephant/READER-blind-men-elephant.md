@@ -180,7 +180,19 @@ x は対象、y は一人ずつの答えや論です。矢印は、どちらか�
 <!--CP:stage-reception-->
 <!--OPEN-->
 
-🚧 工事中です。
+<a id="be-stages"></a>意見の割れた場で「群盲象を評すですね」と人から言われたとき、それが何として受け取られるかは、受け取る人の発達の段階によって違うのかもしれません。
+
+原典で確かめられるのは、同じ話が、違うことを言うために語られてきたことです。辞書の意味では、触った人の足りなさを言います。『大般涅槃経』では、どの答えも象を離れていないことも言います。
+
+ここからは、このページの推測です。自我の発達を研究したクック＝グロイターの記述と、そこからの推測を、一行ずつ並べます。
+
+<div id="be-stages-table" data-peek-title="「群盲象を評す」の受け取られ方">
+
+<!--WORD-TABLE:blind-men-elephant-->
+
+</div>
+
+推測を並べると、このたとえは、相手を責める言葉にも、答えを集める誘いにも聞こえそうです。言う人が、自分も触れている一人だと添えると、責める言葉には聞こえにくくなるのかもしれません。
 
 ## 保持論点
 
@@ -196,7 +208,7 @@ x は対象、y は一人ずつの答えや論です。矢印は、どちらか�
 <!--CP:how-made-->
 <!--OPEN-->
 
-このページは、pjdhiro の問いを受けて、Claude が原典を読んで書きました。『大般涅槃経』の日本語と、英文の訳は、Claude の訳です。『ウダーナ』は英訳で読んでいて、パーリ語の原文とは照らしていません。一旦の定義と式、構造類似との比べ方は、Claude の整理です。文責は Claude です。
+このページは、pjdhiro の問いを受けて、Claude が原典を読んで書きました。『大般涅槃経』の日本語と、英文の訳は、Claude の訳です。『ウダーナ』は英訳で読んでいて、パーリ語の原文とは照らしていません。一旦の定義と式、構造類似との比べ方は、Claude の整理です。段階の受け取られ方は、Claude の推測です。文責は Claude です。
 
 <!--CP:sources-->
 
@@ -210,5 +222,6 @@ x は対象、y は一人ずつの答えや論です。矢印は、どちらか�
 - ラーマクリシュナの話：*The Gospel of Sri Ramakrishna*, Swami Nikhilananda 英訳（1942 年。[Digital Library of India の写し](https://archive.org/details/in.ernet.dli.2015.462256)で本文照合済。p.191）
 - Bohm, D. (1951) *Quantum Theory*, Prentice-Hall（Dover の復刻を、[Google ブックスの出版社の試し読み](https://books.google.co.jp/books?id=GKVGDwAAQBAJ&pg=PA26)で本文照合済。p.26）
 - Shah, I. (1970) *The Dermis Probe*（[イドリース・シャー財団が公開している 2016 年の版](https://idriesshahfoundation.org/pdfviewer/the-dermis-probe/)で本文照合済。映画の注 p.xi、題の話 pp.1–3）
+- [Cook-Greuter, S. R. (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿で本文照合済。段階の表の頁は、この稿の刷りの頁）
 
 </details>
