@@ -192,6 +192,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `project-pattern-adapter.html` | `knowledge/research/project-pattern-adapter/READER-project-pattern-adapter.md`（プロジェクトのデザインパターン：アダプター・やり方・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `project-pattern-facade.html` | `knowledge/research/project-pattern-facade/READER-project-pattern-facade.md`（プロジェクトのデザインパターン：ファサード・やり方・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `asis-tobe-loops.html` | `knowledge/research/asis-tobe-loops/READER-asis-tobe-loops.md`（As-Is から To-Be への途中で、ずれに気づいたら・自作ライブラリ・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
+| `design-rules.html` | `knowledge/research/design-rules/READER-design-rules.md`（プロジェクトデザインの方法のデザイン・題は仮・目次・2026-12-25・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `debt-shapes.html` | `knowledge/research/debt-shapes/READER-debt-shapes.md`（負債の形を、技術・経営・心・理解に当てる・アダプタ・2026-12-20・工事中・noindex。技術的負債・マネジメントと組織の負債・自我の発達・理解負債・イノベーションのジレンマを同じ七つの欄で並べる。清算のページの比べる表を移した） |
 
 `archive/` には、入口と機械向けの案内から外した古い版をしまってある（`archive/README.md`。2026-11-10・Issue #111 で `energy-flow.html`＝「エネルギーの流れ」と、その比較用の実験版 `energy-flow-rhythm.html` を移した。`energy-flow.html` は生成の対象から外してある）。

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/design-rules.html を直接編集しないでください。
+  正本:   knowledge/research/design-rules/READER-design-rules.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 並べたページの多くが工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  この文書は「プロジェクトデザインの方法のデザイン」（題は仮）の目次です。並べたページへの案内だけで、本文の主張はありません。三段のループ図の 3（見直し方の見直し）に当たるものを集めています。範囲はプロジェクトデザインの方法のデザインで、デザイン全般は扱いません。一行の説明は Claude が書きました。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="map">
+    <meta name="pd-dita-type" content="pdGuideMap">
+    <meta name="pd-dita-note" content="読む：方法の作り方に関わるページを三つの節に並べ、一行の説明で案内する">
+    <meta name="robots" content="noindex">
+    <title>プロジェクトデザインの方法のデザイン | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/design-rules.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="プロジェクトデザインの方法を作るときと、作り直すときに使うものを集めた目次です。プロジェクトデザインのフロー、三段のループ図、デザインフローの作り方の図から、ファサード・アダプター・群盲象を評す・構造類似・三つの軸・デザインパターン・UML と、作った記録へ案内しています。">
+    <meta property="og:title" content="プロジェクトデザインの方法のデザイン">
+    <meta property="og:description" content="プロジェクトデザインの方法を作るときと、作り直すときに使うものを集めた目次です。プロジェクトデザインのフロー、三段のループ図、デザインフローの作り方の図から、ファサード・アダプター・群盲象を評す・構造類似・三つの軸・デザインパターン・UML と、作った記録へ案内しています。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/design-rules.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="プロジェクトデザインの方法のデザイン">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-25">
+    <meta property="article:modified_time" content="2026-12-25">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "headline": "プロジェクトデザインの方法のデザイン",
+          "description": "プロジェクトデザインの方法を作るときと、作り直すときに使うものを集めた目次です。プロジェクトデザインのフロー、三段のループ図、デザインフローの作り方の図から、ファサード・アダプター・群盲象を評す・構造類似・三つの軸・デザインパターン・UML と、作った記録へ案内しています。",
+          "keywords": "プロジェクトデザイン, 方法のデザイン, デザインルール, ファサード, アダプター, デザインパターン, 構造類似, UML, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-25",
+          "dateModified": "2026-12-25",
+                    "about": [{"@type": "Thing", "name": "プロジェクトデザインの方法のデザイン"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「プロジェクトデザインの方法のデザイン」です。プロジェクトデザインの方法を作るときと、作り直すときに使うものを集めた目次です。プロジェクトデザインのフロー、三段のループ図、デザインフローの作り方の図から、ファサード・アダプター・群盲象を評す・構造類似・三つの軸・デザインパターン・UML と、作った記録へ案内しています。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>モジュールを並べたページです。並べ方と一行の説明は AI（Claude。モデルの記録はありません）が書いています。</b>最終更新：2026-12-25<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/design-rules/READER-design-rules.md">GitHub の原稿</a><br>
+                注記：まだ途中のページです。題は仮です。項目は、これから足していきます。人の校閲はまだです。
+            </div>
+            <header class="reader-hero">
+                <h1>プロジェクトデザインの方法のデザイン <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="dru-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が、プロジェクトデザインの方法を作るときと、作り直すときに使うものを集めて並べ、どこから読むかを案内しています。</p>
+<p>骨格：三枚の図で、何の作り方の話かを見てから、作るときに使うやり方や見方へ進み、実際に作った記録を見ます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>プロジェクトを、どう構想し、どう設計するか。その方法そのものは、どうやって作り、どう作り直せばよいのでしょうか。</p>
+
+<p>ここに並ぶのは、プロジェクトをデザインする方法の、そのまた作り方に関わるページです。このページでは、まとめてデザインルールと呼びます。一つずつ、単独で読めます。</p>
+<p>どの管理手法を選び、どう組み合わせるかを探していた方には、「<a href="method-design.html">プロジェクトの進め方をデザインする</a>」があります。</p>
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="図で見る" open><summary><h2 class="sec-h2">図で見る</h2></summary><div class="secbody">
+
+
+<ul>
+<li><a href="design-flow.html">プロジェクトデザインのフロー</a>（目次・工事中）：構想・設計・実行の流れを描いた図です。このサイトでは、これが、作り方を問われている方法に当たります。</li>
+<li><a href="asis-tobe-loops.html#atl-loop">三段のループ図</a>（自作の概念・工事中）：ずれに気づいたとき、デザインを直すのか、デザインの方法を直すのか、見直し方を直すのかを見分ける図です。このページに集めているのは、いちばん上の 3 の段に当たるものです。</li>
+<li><a href="asis-tobe-loops.html#atl-make">デザインフローの作り方の図</a>（自作の概念・工事中）：いちばん上の図を、どうやって作ったかの図です。囲む、つなぐ、名付ける、をくり返します。くくれない所やつなげない所から、どこへ戻るかも描いています。</li>
+</ul>
+</div></details><details class="sec" id="デザインルール" open><summary><h2 class="sec-h2">デザインルール</h2></summary><div class="secbody">
+
+
+<ul>
+<li><a href="project-pattern-facade.html">プロジェクトのデザインパターン：ファサード</a>（やり方・工事中）：何が大事かがまだ見えていないとき、丸で囲み、線で結び、名前を付けて、入口になる言葉を見つけます。</li>
+<li><a href="project-pattern-adapter.html">プロジェクトのデザインパターン：アダプター</a>（やり方・工事中）：言葉や見方の違う二つを、どちらも書き換えずに、あいだに対応の表を置いてつなぎます。</li>
+<li><a href="blind-men-elephant.html">群盲象を評すとは</a>（一般の概念・工事中）：違う答えが並んだとき、同じ一つのものの、別々の所に触れているのかを確かめます。</li>
+<li><a href="structural-similarity.html">構造類似とは</a>（自作の概念・工事中）：別々のものが似て見えるとき、どこが重なっていて、どこまでは言っていないのかを分けます。</li>
+<li><a href="three-axes.html">三つの軸で照らすとは</a>（自作の概念・工事中）：一つの言葉では指しきれないものを、互いに遠い三つの見方から指します。</li>
+<li><a href="ldd-input.html#ldd-thinking">ボールドウィンとクラークのデザインルール</a>（やり方のページの中のコラム・工事中）：部分を別々に設計しても、つなげると一つに働くように、前もって決めておくことです。</li>
+<li><a href="design-patterns.html">デザインパターンとは</a>（外の論・工事中）：くり返し出会う設計の問題と、その解き方の組に、名前を付けたものです。ファサードとアダプターの、もとの説明があります。</li>
+<li><a href="uml.html">UML とは</a>（外の論・工事中）：何を一つの箱にし、線にどんな関係を書くかを、決まった記号で描く言語です。書いてみると、あいまいな所が見つかることがあります。</li>
+</ul>
+</div></details><details class="sec" id="作った記録" open><summary><h2 class="sec-h2">作った記録</h2></summary><div class="secbody">
+
+
+<ul>
+<li><a href="https://uminomae.github.io/project-design-theory/blog/posts/2026-12-24-one-stroke-42days.html">一筆書き的に42日間書いたものを、オブジェクト指向っぽく繋いでみた</a>（ブログの記事）：pjdhiro が、書きためた概念をつないでいったときの話です。つなげた所と、つまずいた所が書かれています。</li>
+<li><a href="../ai-collab/ai-42days-1.html">AI 協働 42 日の記録：「プロジェクトをデザインする方法」をデザインする</a>（記録）：作るものと作り方を並べて直していくうちに、何がどの順に形になったかを、時期を追って見ます。</li>
+<li><a href="site-design-patterns.html">このサイトで、デザインパターンはどこでどのように使われているか</a>（読み替え・工事中）：このサイトの作りを、デザインパターンの名前で読みます。</li>
+</ul>
+</div></details><details class="sec" id="このページについて"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+<p>このページは、pjdhiro の依頼で、Claude が書きました（2026-12-25）。範囲をプロジェクトデザインの方法のデザインとすること、デザインルールという呼び名、三段目に当たるものを集めることは、pjdhiro が決めました。どのページを載せるかと、並びと、一行の説明は、Claude の案です。ボールドウィンとクラークの言うデザインルールは、集めたものの一つで、このページの呼び名より狭い意味です。文責は Claude です。</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="design-flow.html">プロジェクトデザインのフロー</a> ・
+                <a href="method-design.html">プロジェクトの進め方をデザインする</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
