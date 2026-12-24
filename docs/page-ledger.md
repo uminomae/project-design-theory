@@ -18,7 +18,7 @@
 
 | ページ | 状態 | 検索 | main | SEO |
 |---|---|---|---|---|
-| HOME `pd/index.html` | - | ○ | ≠ | 12-20 |
+| HOME `pd/index.html` | - | ○ | = | 12-20 |
 | 創造とは `cs/index.html` | - | ○ | = | 12-03 |
 | 欠損駆動思考 `ks/index.html` | - | ○ | = | 12-16 |
 | 意識とは `as/index.html` | - | ○ | = | 12-16 |
@@ -68,12 +68,12 @@
 | `ai-42days-2.html` | AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書く | 1.013 | = | 工事中 | × | - | - | - | - |
 | `ai-42days-3.html` | AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直す | 1.017 | = | 工事中 | × | - | - | - | - |
 | `ai-society.html` | AI 社会への変わり目 | 1.031 | = | 工事中 | × | 1.006・12-03（+25） | 1.006→1.018・12-14（+13） | - | - |
-| `analogy.html` | 類推とは | 1.033 | = | 工事中 | × | 1.004・12-02（+29） | 1.004→1.030・12-21（+3） | - | - |
+| `analogy.html` | 類推とは | 1.034 | 1.033 | 工事中 | × | 1.004・12-02（+30） | 1.004→1.030・12-21（+4） | - | - |
 | `angle-rotation.html` | 角度とは | 1.036 | = | 工事中 | × | 1.007・12-02（+29） | 1.033→1.034・12-22（+2） | - | - |
 | `anshin.html` | 安心とは | 1.044 | = | 工事中 | × | 1.007・12-02（+37） | 1.007→1.017・12-14（+27） | - | - |
 | `anxiety.html` | 不安とは | 1.057 | = | 工事中 | × | 1.030・12-14（+27） | - | - | - |
 | `beauty.html` | 美とは | 1.044 | = | 工事中 | × | 1.006・12-02（+38） | 1.006→1.018・12-14（+26） | - | - |
-| `blind-men-elephant.html` | 群盲象を評すとは | 1.002 | = | 工事中 | × | - | - | - | - |
+| `blind-men-elephant.html` | 群盲象を評すとは | 1.003 | 1.002 | 工事中 | × | - | - | - | - |
 | `boundary-objects-ai.html` | 境界物の論を、AI と働く場に当てる | 1.015 | = | 工事中 | × | - | - | - | - |
 | `boundary-objects.html` | 境界物とは | 1.016 | = | 工事中 | × | - | - | - | - |
 | `breath-filter.html` | 聞こえていなかった呼吸の音 | 1.036 | = | 随時更新中（ベータ版） | × | 1.011・12-02（+25） | 1.011→1.035・12-21（+1） | - | - |
@@ -190,7 +190,7 @@
 | `production-apparatus.html` | 生産装置の変化 | 1.040 | = | 工事中 | × | 1.008・12-04（+32） | 1.008→1.019・12-14（+21） | - | - |
 | `project-management.html` | プロジェクトマネジメントとは | 1.029 | = | 工事中 | × | 1.003・12-12（+26） | - | - | - |
 | `project-pattern-adapter.html` | プロジェクトのデザインパターン：アダプター | 1.003 | = | 工事中 | × | - | - | - | - |
-| `project-pattern-facade.html` | プロジェクトのデザインパターン：ファサード | 1.002 | 1.001 | 工事中 | × | - | - | - | - |
+| `project-pattern-facade.html` | プロジェクトのデザインパターン：ファサード | 1.002 | = | 工事中 | × | - | - | - | - |
 | `project.html` | プロジェクトとは | 1.028 | = | 工事中 | × | 1.005・12-12（+23） | - | - | - |
 | `protected-holes.html` | 恐れの種類とは | 1.050 | = | 工事中 | × | 1.021・12-13（+29） | - | - | - |
 | `psychological-safety-interpersonal.html` | 心理的安全性を、人間関係のスキルの四つの段で読む | 1.005 | = | 工事中 | × | - | - | - | - |
@@ -209,9 +209,9 @@
 | `shelf-mind.html` | 心の動きを見るページ | 1.067 | = | 工事中 | × | 1.046・12-14（+21） | - | - | - |
 | `shelf-number.html` | 数と回転を見るページ | 1.035 | = | 工事中 | × | 1.013・12-13（+22） | - | - | - |
 | `shelf-org.html` | 経営学と金融を見るページ | 1.036 | = | 工事中 | × | 1.018・12-13（+18） | - | - | - |
-| `shelf-project-patterns.html` | プロジェクトのデザインパターンを見るページ | 1.001 | - | 工事中 | × | - | - | - | - |
+| `shelf-project-patterns.html` | プロジェクトのデザインパターンを見るページ | 1.001 | = | 工事中 | × | - | - | - | - |
 | `shelf-self.html` | 自我を見るページ | 1.042 | = | 工事中 | × | 1.020・12-13（+22） | - | - | 12-01・1.006（+36） |
-| `shelf-situation-analysis.html` | 現状分析のやり方を見るページ | 1.001 | - | 工事中 | × | - | - | - | - |
+| `shelf-situation-analysis.html` | 現状分析のやり方を見るページ | 1.001 | = | 工事中 | × | - | - | - | - |
 | `shelf-translations.html` | 原典を日本語で読む | 1.051 | = | 工事中 | × | 1.033・12-14（+18） | - | - | - |
 | `shikan.html` | 止観とは | 1.037 | = | 工事中 | × | 1.003・12-02（+34） | 1.003→1.014・12-14（+23） | - | - |
 | `signal.html` | 信号とは | 1.011 | = | 工事中 | × | - | - | - | - |
@@ -232,7 +232,7 @@
 | `soft-skills.html` | ソフトスキル・非認知能力とは | 1.035 | = | 工事中 | × | 1.003・12-02（+32） | 1.003→1.034・12-21（+1） | - | - |
 | `stages-defense.html` | 自我の発達段階と心理的防衛機制を、海の像で読む | 1.056 | = | 工事中 | × | 1.030・12-14（+26） | - | - | - |
 | `stages-screener.html` | ものの見方の広さスクリーナー — 視座・メタ認知・インクルーシブを16問で確かめる | 1.040 | = | 工事中 | × | 1.011・12-04（+29） | 1.011→1.037・12-21（+3） | - | - |
-| `structural-similarity.html` | 構造類似とは | 1.002 | = | 工事中 | × | - | - | - | - |
+| `structural-similarity.html` | 構造類似とは | 1.006 | 1.002 | 工事中 | × | - | - | - | - |
 | `subtraction-kinds.html` | 引き算とは | 1.039 | = | 工事中 | × | 1.008・12-02（+31） | 1.036→1.037・12-22（+2） | - | - |
 | `survival-trust-signals.html` | 生存と信頼の信号とは | 1.008 | = | 工事中 | × | - | - | - | - |
 | `symbolic-processing.html` | 記号情報処理とは | 1.010 | = | 工事中 | × | - | - | - | - |
@@ -316,7 +316,7 @@
 | `psyche-asis-en.html` | People Side of Current State Analysis: Five Views of the Mind | = | Updated over time (beta) | ○ | 12-22 |
 | `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 |
 | `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site | = | Updated over time (beta) | ○ | 12-14 |
-| `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | ≠ | Updated over time (beta) | ○ | 12-16 |
-| `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | ≠ | Updated over time (beta) | ○ | 12-14 |
-| `ai-kabeuchi-self-en.html` | An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | ≠ | Updated over time (beta) | ○ | 12-14 |
+| `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | = | Updated over time (beta) | ○ | 12-16 |
+| `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | = | Updated over time (beta) | ○ | 12-14 |
+| `ai-kabeuchi-self-en.html` | An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | = | Updated over time (beta) | ○ | 12-14 |
 | `shelf-ai-collab-en.html` | Ways of Collaborating with AI: A Collection of Notes from the project of building a theory of project design | = | Updated over time (beta) | ○ | 12-20 |
