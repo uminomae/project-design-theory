@@ -1750,6 +1750,14 @@ PAGES = [
         "flow",
     ),
     (
+        # 創造の定義（工事中）。創造の語の一般の言われ方を原典で並べる標準ライブラリの概念ページ。
+        # このサイトの五段階の定義は cs/reader/five-stages.html に分け、ここでは対応づけない（#288・2026-12-24）
+        ROOT / "knowledge/research/creation-definition/READER-creation-definition.md",
+        ROOT / "scripts/reader-creation-definition-template.html",
+        ROOT / "reader/creation-definition.html",
+        "flow",
+    ),
+    (
         # 意識とは（工事中）。意識の語が論ごとに違うものを指すことを原典で並べ、一旦の定義を置く標準ライブラリの概念ページ（2026-12-22）
         ROOT / "knowledge/research/consciousness/READER-consciousness.md",
         ROOT / "scripts/reader-consciousness-template.html",

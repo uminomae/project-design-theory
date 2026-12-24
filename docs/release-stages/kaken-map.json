@@ -1,7 +1,7 @@
 {
  "counts": {
-  "pages": 267,
-  "mapped_pages": 139,
+  "pages": 268,
+  "mapped_pages": 140,
   "sho": 296,
   "touched": 44,
   "chu": 66,
@@ -46,6 +46,7 @@
         "to-james",
         "william-james-self-ja",
         "inseparable-abilities",
+        "creation-definition",
         "consciousness",
         "knowledge-trust"
        ]
@@ -608,6 +609,7 @@
         "society-stages",
         "stages-screener",
         "thinking-dispositions",
+        "creation-definition",
         "what-is-interpersonal-skills",
         "debt-shapes",
         "stage-descriptions"
@@ -2612,6 +2614,7 @@
   "inseparable-abilities": "能力とは：思考・心理・身体知が分けられないところ",
   "einstein-rosen-bridge": "アインシュタイン＝ローゼン橋とは",
   "looking-closer": "重力の井戸とは：細かく見ていくと、何が起きるか",
+  "creation-definition": "創造の定義",
   "consciousness": "意識の定義",
   "julia-set": "ジュリア集合とは",
   "quantum-field-theory": "場の量子論とは",

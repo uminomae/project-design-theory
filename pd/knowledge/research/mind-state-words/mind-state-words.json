@@ -5889,6 +5889,101 @@
       }
     },
     {
+      "id": "creation-definition-self-protective",
+      "word": "creation-definition",
+      "stage": "self-protective",
+      "text": "創造は、自分の得になるかどうかで値打ちが決まるものとして受け取られるのかもしれない。得にならない新しさは、手を出す理由の無いものに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-rules"
+        ]
+      }
+    },
+    {
+      "id": "creation-definition-conformist",
+      "word": "creation-definition",
+      "stage": "conformist",
+      "text": "創造は、しきたりからはみ出して波風を立てることとして、用心して受け取られるのかもしれない。何をどう作ればよいかを、はっきり示してほしいと感じるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-boat",
+          "conf-instr"
+        ]
+      }
+    },
+    {
+      "id": "creation-definition-expert",
+      "word": "creation-definition",
+      "stage": "expert",
+      "text": "創造は、専門の腕を磨いて、人には作れないものを仕上げることとして受け取られるのかもしれない。自分のやり方と違う作り方は、出来の悪いものに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-auth"
+        ]
+      }
+    },
+    {
+      "id": "creation-definition-achiever",
+      "word": "creation-definition",
+      "stage": "achiever",
+      "text": "創造は、社会や仕事を良くする成果を生む力として受け取られるのかもしれない。どれだけ創造的かを測り、伸ばせるものと見るのかもしれない",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-society"
+        ]
+      }
+    },
+    {
+      "id": "creation-definition-pluralist",
+      "word": "creation-definition",
+      "stage": "pluralist",
+      "text": "個人主義の形の人には、自分でいられる余地の中で、自由に試し、遊ぶように探ることとして受け取られるのかもしれない。どの作品が優れているかを決めることには、ためらいがあるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-room",
+          "pl-problem",
+          "pl-rules"
+        ]
+      }
+    },
+    {
+      "id": "creation-definition-strategist",
+      "word": "creation-definition",
+      "stage": "strategist",
+      "text": "創造は、慣習のやり方も退けずに考えに入れながら、枠の外から、長い先の問題をまとまった形で解いていくこととして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "st-creative"
+        ]
+      }
+    },
+    {
+      "id": "creation-definition-construct-aware",
+      "word": "creation-definition",
+      "stage": "construct-aware",
+      "text": "構成に気づく形の人には、意味は作られたものと知りながら、全体を包むものを献身をもって作ることとして受け取られるのかもしれない。自我に気づく形の人には、作ったそばから崩れていく動きとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "ca-maps",
+          "ca-dismantle"
+        ]
+      }
+    },
+    {
+      "id": "creation-definition-unitive",
+      "word": "creation-definition",
+      "stage": "unitive",
+      "text": "創造は、来るものにとらわれずに波長を合わせ、現れてくるものを見届けることとして受け取られるのかもしれない。作ったものに名を付けることも、通じ合うために要ると見ているのかもしれない",
+      "basis": {
+        "items": [
+          "un-self-1",
+          "un-names"
+        ]
+      }
+    },
+    {
       "id": "consciousness-self-protective",
       "word": "consciousness",
       "stage": "self-protective",
@@ -9001,6 +9096,60 @@
         {
           "stage": "unitive",
           "reading": "mind-body-between-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "creation-definition",
+      "page": "creation-definition",
+      "lang": "ja",
+      "term": "創造",
+      "yomi": "そうぞう",
+      "title": "「創造」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「創造」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、決まりややり方との距離、値打ちの見方、新しいものの探し方に触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠を「創造」の語に当てた Claude の推測です。",
+        "原典は、段階ごとに「創造」という語がどう受け取られるかを書いたものではありません。衝動の段階は、「創造」に結びつけられる記述を選べなかったので、行を置いていません。",
+        "著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "creation-definition-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "creation-definition-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "creation-definition-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "creation-definition-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "creation-definition-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "creation-definition-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "creation-definition-construct-aware",
+          "label": "構成への気づき（Construct-aware／Ego-aware）"
+        },
+        {
+          "stage": "unitive",
+          "reading": "creation-definition-unitive"
         }
       ],
       "kind": "test"

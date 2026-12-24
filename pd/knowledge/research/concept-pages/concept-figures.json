@@ -801,6 +801,27 @@
       "zoom_title": "エフェクチュエーションのクラス図"
     },
     {
+      "id": "creation-definition-definition",
+      "page": "creation-definition",
+      "anchor": "READER-creation-definition.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "創造を一つのクラスとして、性質・つながり・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-creation-definition.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-creation-definition-definition.svg",
+      "alt": "中央に「創造」のクラスがあります。性質は、「新しさに組む条件」（論ごとに違う）、「辞書の意味」（新しいものを初めて作り出すこと・神が万物をつくること）です。下位の組「言い方」に、「独創と有効の両方」「集団が受け入れた新しい仕事」「意図した新しさ」「行為に現れる新しい産物」「本人に意味のある新しい解釈」「新しく満足をもたらす考え」「独創と有効の見込み」が並びます。つながりの線が、「Love駆動開発」（作る人自身を確かめて直すことも、創造に入れる）、「共感」（共感の中の成長を、創造性と見る）へ伸びます。区別の線が、「創造性」（作り出す力や性質）、「創造的思考」（考えの働き）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（工事中）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「論ごとの「創造」を、同じものと読まない」「一つの条件が、ほかの条件を否定していると読まない」。",
+      "caption": "創造を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "創造のクラス図"
+    },
+    {
       "id": "consciousness-definition",
       "page": "consciousness",
       "anchor": "READER-consciousness.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",

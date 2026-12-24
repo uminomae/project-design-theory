@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/creation-definition.html を直接編集しないでください。
+  正本:   knowledge/research/creation-definition/READER-creation-definition.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「創造の定義」のページです。創造という概念の一般の言われ方を並べる概念ページ（工事中）。新しさと組む条件や、誰にとって新しいかが論ごとに違うことを、Rogers（1954）や Corazza（2016）などの原典で並べる。このサイトの定義（創造の5段階）は別のページにある。
+  研究の言われ方と語の来歴は、Claude が原典・辞典・論文で確かめた範囲で書いた。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-question">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="std-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
+    <title>創造の定義 | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/creation-definition.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="創造という概念の一般の言われ方を並べる概念ページ（工事中）。新しさと組む条件や、誰にとって新しいかが論ごとに違うことを、Rogers（1954）や Corazza（2016）などの原典で並べる。このサイトの定義（創造の5段階）は別のページにある。">
+    <meta property="og:title" content="創造の定義">
+    <meta property="og:description" content="創造という概念の一般の言われ方を並べる概念ページ（工事中）。新しさと組む条件や、誰にとって新しいかが論ごとに違うことを、Rogers（1954）や Corazza（2016）などの原典で並べる。このサイトの定義（創造の5段階）は別のページにある。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/creation-definition.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="創造の定義">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-24">
+    <meta property="article:modified_time" content="2026-12-24">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "創造の定義",
+          "description": "創造という概念の一般の言われ方を並べる概念ページ（工事中）。新しさと組む条件や、誰にとって新しいかが論ごとに違うことを、Rogers（1954）や Corazza（2016）などの原典で並べる。このサイトの定義（創造の5段階）は別のページにある。",
+          "keywords": "創造, 創造性, 創造とは, creation, creativity, 創造の定義, 標準の定義, 自己刷新, 概念ページ, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/creation-definition.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/creation-definition.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "創造", "url": "https://uminomae.github.io/project-design-theory/reader/creation-definition.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "ja",
+          "datePublished": "2026-12-24",
+          "dateModified": "2026-12-24",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "創造"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「創造の定義」のページです。創造という概念の一般の言われ方を並べる概念ページ（工事中）。新しさと組む条件や、誰にとって新しいかが論ごとに違うことを、Rogers（1954）や Corazza（2016）などの原典で並べる。このサイトの定義（創造の5段階）は別のページにある。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/creation-definition/READER-creation-definition.md">GitHub の原稿</a><br>
+                注記：まだ中途半端なページです。創造の5段階の章と、一般の言われ方をこのサイトの創造と照らす所は、工事中です。
+            </div>
+            <header class="reader-hero">
+                <h1>創造の定義 <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">「創造」という言葉は、何を指しているのか</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="crd-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の問いに Claude が研究と辞書を調べて答え、創造という概念を解説しています。</p>
+<p>問い：「創造」という言葉は、何を指しているのでしょうか。</p>
+<p>今ある手がかり：研究では、新しさともう一つの条件の組で定義されることが多く、その条件は論ごとに違います。</p>
+<p>骨格：言われ方を並べ、語の来歴と切り出されたわけ、似た語との違い、語の下に隠れる区別を見て、成長は創造に入るのかという問いへ進みます。</p>
+</div>
+
+<p>考えを生む力や過程を探していた方と、このサイトの「創造の5段階」を探していた方には、別のページがあります。</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="creative-thinking.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">創造的思考とは</span><span class="reader-linkcard__sub">新しい考えを生み、確かめ、よくする力が、どう定義されてきたか</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/creative-thinking.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="../cs/reader/five-stages.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">創造の5段階 — 現在の定義</span><span class="reader-linkcard__sub">場・波・縁・渦・束の五つの段で書いた、このサイトの定義</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/cs/reader/five-stages.html</span></span>
+</a>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>「創造」という言葉は、何を指しているのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>辞書では、新しいものを初めて作り出すことと、神が万物をつくることの二つの意味が載っています。研究では、独創と有効の両方を条件にする定義が、標準の定義と呼ばれています。</p>
+<p>標準の定義にも、条件を足す論と減らす論があります。誰にとって新しければよいか、結果が出る前から創造と呼べるかも、論ごとに分かれます。自分が変わっていくことを創造に入れるかどうかも、そこで分かれます。</p>
+</div>
+
+<details id="fig-creation-definition-definition-props" data-peek hidden><summary>創造のクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
+<li>クラス：「創造」</li>
+<li>性質（属性）：「新しさに組む条件」「辞書の意味」</li>
+<li>つながり（関連）：「Love駆動開発」「共感」</li>
+<li>区別するもの：「創造性」「創造的思考」</li>
+<li>制約：「論ごとの「創造」を、同じものと読まない」「一つの条件が、ほかの条件を否定していると読まない」</li>
+<li>下位の組（言い方）：「独創と有効の両方」「集団が受け入れた新しい仕事」「意図した新しさ」「行為に現れる新しい産物」「本人に意味のある新しい解釈」「新しく満足をもたらす考え」「独創と有効の見込み」</li>
+<li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>創造のクラス図</b> <a class="info-i" href="#fig-creation-definition-definition-props" aria-label="創造のクラス図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-creation-definition-definition" data-zoom data-zoom-title="創造のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 724" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「創造」のクラスがあります。性質は、「新しさに組む条件」（論ごとに違う）、「辞書の意味」（新しいものを初めて作り出すこと・神が万物をつくること）です。下位の組「言い方」に、「独創と有効の両方」「集団が受け入れた新しい仕事」「意図した新しさ」「行為に現れる新しい産物」「本人に意味のある新しい解釈」「新しく満足をもたらす考え」「独創と有効の見込み」が並びます。つながりの線が、「Love駆動開発」（作る人自身を確かめて直すことも、創造に入れる）、「共感」（共感の中の成長を、創造性と見る）へ伸びます。区別の線が、「創造性」（作り出す力や性質）、「創造的思考」（考えの働き）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（工事中）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「論ごとの「創造」を、同じものと読まない」「一つの条件が、ほかの条件を否定していると読まない」。">
+<rect width="1440" height="724" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="214" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">創造</text>
+<rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="615.0" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#創造はこれまでどう言われてきたか" aria-label="性質「新しさに組む条件」の章へ"><title>性質「新しさに組む条件」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">新しさに組む条件 = 論ごとに違う</text>
+</a>
+<a class="uml-link" href="#創造という語はどこから来たか" aria-label="性質「辞書の意味」の章へ"><title>性質「辞書の意味」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="241" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">辞書の意味 = 新しいものを初めて作り出すこと・</text>
+<text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">神が万物をつくること</text>
+</a>
+<a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="44.0" font-size="13" text-anchor="start" fill="#334155">作る人自身を確かめて直すことも、</text>
+<text x="238" y="59.0" font-size="13" text-anchor="start" fill="#334155">創造に入れる</text>
+<polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="empathy.html" aria-label="共感のページへ"><title>共感のページへ</title>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">共感</text>
+<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">共感の中の成長を、創造性と見る</text>
+<polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">創造性</text>
+<text x="256" y="227.0" font-size="15" text-anchor="start" fill="#334155">«区別» 作り出す力や性質</text>
+<polyline points="540.0,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<a class="uml-link" href="creative-thinking.html" aria-label="創造的思考のページへ"><title>創造的思考のページへ</title>
+<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">創造的思考</text>
+<path transform="translate(210 296) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="256" y="311.0" font-size="15" text-anchor="start" fill="#334155">«区別» 考えの働き</text>
+<polyline points="540.0,310 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
+<path class="uml-link__edge" d="M1195.0 40H1408.0L1420.0 52V84H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1307.0" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
+</a>
+<polyline points="1140.0,154 1169.0,154 1169.0,62 1195.0,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<rect x="1195.0" y="100" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1307.0" y="122" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1307.0" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+</a>
+<polyline points="1140.0,134 1155.0,134 1155.0,128 1179.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,128 L1179.0,136.0 L1179.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<polyline points="840,392 840.0,340.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,324 L848.0,340.0 L832.0,340.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="384" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="392" x2="1275.0" y2="392" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="392" x2="405.0" y2="426" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#創造はこれまでどう言われてきたか" aria-label="「独創と有効の両方」の章へ"><title>「独創と有効の両方」の章へ</title>
+<rect x="275.0" y="426" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="461" font-size="17" text-anchor="middle" fill="#0f172a">独創と有効の両方</text>
+</a>
+<line x1="695.0" y1="392" x2="695.0" y2="426" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#創造はこれまでどう言われてきたか" aria-label="「集団が受け入れた新しい仕事」の章へ"><title>「集団が受け入れた新しい仕事」の章へ</title>
+<rect x="565.0" y="426" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="461" font-size="17" text-anchor="middle" fill="#0f172a">集団が受け入れた新しい仕事</text>
+</a>
+<line x1="985.0" y1="392" x2="985.0" y2="426" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#創造はこれまでどう言われてきたか" aria-label="「意図した新しさ」の章へ"><title>「意図した新しさ」の章へ</title>
+<rect x="855.0" y="426" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="461" font-size="17" text-anchor="middle" fill="#0f172a">意図した新しさ</text>
+</a>
+<line x1="1275.0" y1="392" x2="1275.0" y2="426" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#創造はこれまでどう言われてきたか" aria-label="「行為に現れる新しい産物」の章へ"><title>「行為に現れる新しい産物」の章へ</title>
+<rect x="1145.0" y="426" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="461" font-size="17" text-anchor="middle" fill="#0f172a">行為に現れる新しい産物</text>
+</a>
+<line x1="12" y1="492" x2="1130.0" y2="492" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="392" x2="12" y2="492" stroke="#6d28d9" stroke-width="2"/>
+<line x1="550.0" y1="492" x2="550.0" y2="526" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#創造はこれまでどう言われてきたか" aria-label="「本人に意味のある新しい解釈」の章へ"><title>「本人に意味のある新しい解釈」の章へ</title>
+<rect x="420.0" y="526" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="550.0" y="561" font-size="17" text-anchor="middle" fill="#0f172a">本人に意味のある新しい解釈</text>
+</a>
+<line x1="840.0" y1="492" x2="840.0" y2="526" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#創造はこれまでどう言われてきたか" aria-label="「新しく満足をもたらす考え」の章へ"><title>「新しく満足をもたらす考え」の章へ</title>
+<rect x="710.0" y="526" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="840.0" y="561" font-size="17" text-anchor="middle" fill="#0f172a">新しく満足をもたらす考え</text>
+</a>
+<line x1="1130.0" y1="492" x2="1130.0" y2="526" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#創造はこれまでどう言われてきたか" aria-label="「独創と有効の見込み」の章へ"><title>「独創と有効の見込み」の章へ</title>
+<rect x="1000.0" y="526" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1130.0" y="561" font-size="17" text-anchor="middle" fill="#0f172a">独創と有効の見込み</text>
+</a>
+<path class="uml-link__edge" d="M20 616H1408L1420 628V704H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 616V628H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="650" font-size="17" text-anchor="start" fill="#0f172a">{論ごとの「創造」を、同じものと読まない}</text>
+<text x="36" y="682" font-size="17" text-anchor="start" fill="#0f172a">{一つの条件が、ほかの条件を否定していると読まない}</text>
+<polyline points="1140.0,304 1432,304 1432,660.0 1420,660.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>創造を一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
+
+<details class="acc"><summary>要点 — 辞書の意味・研究の標準の定義・このページの視点</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>中身</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="項目">辞書の意味</td>
+<td data-label="中身">新しいものを、自分の考えや技術で初めて作り出すこと。神が宇宙や万物をつくること（『精選版 日本国語大辞典』）</td>
+</tr>
+<tr>
+<td data-label="項目">研究の標準の定義</td>
+<td data-label="中身">独創と有効の両方を要る</td>
+</tr>
+<tr>
+<td data-label="項目">このページの視点</td>
+<td data-label="中身">どの論が正しいかの前に、その論が、何が・誰にとって新しいことを「創造」と呼んでいるかを見ます</td>
+</tr>
+<tr>
+<td data-label="項目">このサイトの定義</td>
+<td data-label="中身">「<a href="../cs/reader/five-stages.html">創造の5段階 — 現在の定義</a>」にあります</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="創造はこれまでどう言われてきたか" open><summary><h2 class="sec-h2">創造は、これまでどう言われてきたか</h2></summary><div class="secbody">
+
+
+<p><a id="crd-sayings"></a>研究で定義されてきたのは、おもに英語の creativity です。日本語では、ふつう創造性と訳されます。この章では、creativity の定義を「創造」の言われ方として並べます。</p>
+<p>コラッツァは 2016 年の論文で、創造には独創と有効の両方が要る、という定義を「標準の定義」と呼びました。ルンコとイェーガーの 2012 年の論文から引いたもので、二人はこの定義を 1953 年のスタインの論文までさかのぼっています。</p>
+<p>コラッツァは、標準の定義への批判を三通りに分けています。誰がいつ判断するのかを書き足すもの、条件を増やすもの、条件を減らすものです。次の表は、読んだ原典から、創造と呼ぶための条件を並べたものです。年の順でなく、条件の違いが見える順に置きました。</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>論</th>
+<th>創造と呼ぶための条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="論">標準の定義（コラッツァ 2016 の引用）</td>
+<td data-label="創造と呼ぶための条件">独創と有効の両方</td>
+</tr>
+<tr>
+<td data-label="論">スタイン 1953（同）</td>
+<td data-label="創造と呼ぶための条件">新しい仕事を、ある時点の集団が、支持できる・役に立つ・満足できるものとして受け入れる</td>
+</tr>
+<tr>
+<td data-label="論">カルフーリン 2014（コラッツァ 2016 の紹介）</td>
+<td data-label="創造と呼ぶための条件">新しさ・有用・美・本物らしさの四つ</td>
+</tr>
+<tr>
+<td data-label="論">ワイスバーグ 2015（同）</td>
+<td data-label="創造と呼ぶための条件">意図した新しさだけ。価値の判断は、時代と文化で変わるので外す</td>
+</tr>
+<tr>
+<td data-label="論">ロジャーズ 1954</td>
+<td data-label="創造と呼ぶための条件">一人の人の独自さと、その人の出会う物・出来事・人・状況とから、新しい産物が行為の中に現れる。良し悪しも、集団の受け入れも条件にしない</td>
+</tr>
+<tr>
+<td data-label="論">カウフマンとベゲット 2009 の「mini-c」</td>
+<td data-label="創造と呼ぶための条件">経験・行為・出来事を、新しく、しかも本人にとって意味のある形で解釈する</td>
+</tr>
+<tr>
+<td data-label="論">エイブラハム 2023</td>
+<td data-label="創造と呼ぶための条件">新しく、しかも満足をもたらす考え</td>
+</tr>
+<tr>
+<td data-label="論">コラッツァ 2016</td>
+<td data-label="創造と呼ぶための条件">独創と有効の見込みがある。結果の出なかった探索も含む</td>
+</tr>
+<tr>
+<td data-label="論">コラッツァとルバート 2020</td>
+<td data-label="創造と呼ぶための条件">文脈の中に埋め込まれた現象で、独創と有効の見込みを要る。生き物や物質の層にも広げて見る</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>表の論は、どれも新しさか独創を置いています。その隣に何を組むかは、そろっていません。</p>
+<p>一つの論文の中で定義が書かれないことも多くあります。カウフマンとベゲットは、題に creativity を含む 90 本の論文を調べた 2004 年の研究を引き、創造性が何かをはっきり定義していたのは 38% だったと書いています。</p>
+<p>創造的思考の側の定義は、「<a href="creative-thinking.html#ct-sayings">創造的思考とは</a>」の表に並べてあります。</p>
+</div></details><details class="sec" id="創造という語はどこから来たか" open><summary><h2 class="sec-h2">創造という語は、どこから来たか</h2></summary><div class="secbody">
+
+
+<p><a id="crd-origin"></a>英語の create のもとは、ラテン語の creare です。何かを生み出す、作るという意味でした。グラヴェアヌとカウフマン（2021）によると、この考えは長いあいだ、人の創造には当てられませんでした。神と、自然の生み出す力に結びついていたからです。英語でいちばん古い 13 世紀の使われ方は、「創られた」という受け身の形です。「創る」という現在の形は、15 世紀に使われ始めました。</p>
+<p>creativity は、ずっと新しい語です。記録に残る初めは 1875 年で、イギリスの演劇史の本が、シェイクスピアの詩の創造性について使いました。広まった時期の書き方は、論によって少し違います。ネルソン（2010）は、半世紀ほどあとに普通に使われるようになったと書きます。コラン（2017）は、1940 年代より前には、英語でもドイツ語でもフランス語でも、ほとんど聞かれなかったと書いています。</p>
+<p>日本語の「創造」は、中国の古い書物に例のある語です。『精選版 日本国語大辞典』は、後漢書を挙げています。同じ辞典が挙げる日本語の例は、幕末から明治の初めのものです。</p>
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>年</th>
+<th>書いたもの</th>
+<th>「創造」の意味</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="年">1867 年</td>
+<td data-label="書いたもの">慶応再版『英和対訳辞書』</td>
+<td data-label="「創造」の意味">新しいものを初めて作り出すこと</td>
+</tr>
+<tr>
+<td data-label="年">1870〜71 年</td>
+<td data-label="書いたもの">中村正直訳『西国立志編』</td>
+<td data-label="「創造」の意味">同じ（蒸気船を作り出した人について使う）</td>
+</tr>
+<tr>
+<td data-label="年">1873 年</td>
+<td data-label="書いたもの">箕作麟祥訳『泰西勧善訓蒙』</td>
+<td data-label="「創造」の意味">神が宇宙や万物をつくること</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>辞典の例で見ると、人が作ることと、神がつくることは、どちらも同じ頃の対訳辞書や翻訳の中に出てきます。</p>
+<p>「創造性」がいつ creativity の訳語になったのかを、じかに書いた文献は見つかっていません。国立情報学研究所の報告（2002）は、穐山貞登の時期の分け方を引いて、1960 年代の半ばから 70 年代に、アメリカの創造性の研究が日本に紹介され、概論の文献が増えたとまとめています。</p>
+</div></details><details class="sec" id="なぜ創造という語が切り出されたのか" open><summary><h2 class="sec-h2">なぜ、創造という語が切り出されたのか</h2></summary><div class="secbody">
+
+
+<p><a id="crd-why-cut-out"></a>人が新しいものを作ることは、語より前からありました。グラヴェアヌとカウフマンは、中世の大聖堂や聖像を例に挙げています。今なら創造的と呼ばれるものですが、当時は、今と同じようには呼ばれず、理解もされていませんでした。語が要るようになった場面を、二つ見ます。</p>
+<p>一つ目は、18 世紀から 19 世紀のヨーロッパです。ネルソンは、古代ギリシャには「創造する」と同じ意味の語が無かったと書きます。芸術にあたる techne は、規則に従って物を作ることでした。カントやロマン派のあと、想像力は、外の像をためておく所から、自分から形を与える働きへと見直されます。天才は、規則に従うのでなく、規則を作る心の性質とされました。規則どおりに作ることと、規則の無い所から生み出すことを、分けて言う語が要ったのかもしれません。</p>
+<p>二つ目は、1950 年代のアメリカです。1950 年、心理学会の会長だったギルフォードは講演で、創造性の研究は心理学の研究全体の 0.2% ほどしかないと述べました。その数年後、ソ連が人工衛星スプートニクを打ち上げます。アメリカは、科学の才能や創造性のある人を探し始めました（カウフマンとベゲット・2009）。創造性を育てる財団や研究所が増え、子どもの創造性を測る検査も作られます（ネルソン・2010）。このとき要ったのは、多くの人が持ち、測ることのできる性質の名前だったのかもしれません。</p>
+<p>一つ目の場面では、神や規則から人の働きが切り出されています。二つ目の場面では、できあがった作品から、人の持つ性質が切り出されています。二つを並べてこう読んだのは Claude で、原典がこの形で比べているわけではありません。</p>
+<p>グラヴェアヌとカウフマンは、この歴史がおおもとで西洋のもので、多くはヨーロッパとアメリカの歴史だと断っています。東洋の創造の見方は孔子までさかのぼり、調和、社会の益、少しずつの改良に重きを置くことが多い、と紹介しています。</p>
+</div></details><details class="sec" id="創造創造性創造的思考はどこが違うか" open><summary><h2 class="sec-h2">創造・創造性・創造的思考は、どこが違うか</h2></summary><div class="secbody">
+
+
+<p><a id="crd-neighbors"></a>三つの語は、入れ替えて使われることがあります。辞典の書き方をもとに、おもに何を指すかで分けると、次のようになります。</p>
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>語</th>
+<th>おもに指すもの</th>
+<th>辞典や研究での書かれ方</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="語">創造</td>
+<td data-label="おもに指すもの">作り出すこと。人がすることにも、神がすることにも使う</td>
+<td data-label="辞典や研究での書かれ方">要素の組み合わせで新しいものを作ることから、無から世界を生み出すことまで、広く使われる（『日本大百科全書』「創造」）</td>
+</tr>
+<tr>
+<td data-label="語">創造性</td>
+<td data-label="おもに指すもの">作り出す力や性質</td>
+<td data-label="辞典や研究での書かれ方">新しく独自で、生産的な発想を考え出すこと、またはその能力（『日本大百科全書』「創造性」）</td>
+</tr>
+<tr>
+<td data-label="語">創造的思考</td>
+<td data-label="おもに指すもの">考えの働き</td>
+<td data-label="辞典や研究での書かれ方">「<a href="creative-thinking.html#ct-sayings">創造的思考とは</a>」に並べてある</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>境目は、はっきりしていません。『日本大百科全書』の「創造性」は、考え出すことと、その能力の両方を挙げています。ロジャーズの論文は、題に creativity を置きながら、本文では創造の過程を定義しています。</p>
+<p>「創造」には、ほかの二つの語に無い広がりがあります。『日本大百科全書』の「創造」は、西洋のキリスト教の伝統では、無からの創造がもとの型だったと書いています。いまある要素を組み合わせることと、何も無い所から生み出すことが、一つの語の中に入っています。</p>
+</div></details><details class="sec" id="創造の陰に隠れる細かな事柄" open><summary><h2 class="sec-h2">創造の陰に隠れる細かな事柄</h2></summary><div class="secbody">
+
+
+<p><a id="crd-shadow"></a>論が食い違って見えるとき、違う問いに答えていることがあります。ここでは、読んだ論から四つの問いを拾いました。Claude の整理で、問いはこのほかにもありえます。</p>
+<h3 id="何が新しくなるのか">何が新しくなるのか</h3>
+<p>新しくなるものは、作品や発明に限りません。ロジャーズは、絵を描くこと、交響曲を作ること、科学の理論を立てること、人との関わりの新しい手立てを見つけること、心理療法の中で自分の人格を新しく形づくることを、根本の違いの無い過程として並べました。カウフマンとベゲットは、学んでいる人の中に生まれる解釈も入れます。コラッツァとルバートは、起源を宇宙の始まりに置き、物質・生命・社会と文化の層へ広げました。二人は、意図と知性のある人間の創造を狭い意味とし、意図を必ずしも要らないものを広い意味としています。</p>
+<h3 id="誰にとって新しいのか">誰にとって新しいのか</h3>
+<p>コランは、カラスとゴッホを並べています。ベティという名のカラスは、餌を取るために、それまで作ったことのない道具を作りました。この道具は、ベティにとって新しいものです。ゴッホの絵の新しさは、美術の歴史や、今の専門家の物差しに照らして言われます。コランは、二つの違いは程度の差だけでなく、比べる相手と物差しが違うのだと書いています。</p>
+<p>本人にとっての新しさと、歴史の上での新しさを分けたボーデンの論は、「<a href="creative-thinking.html#ct-sayings">創造的思考とは</a>」で扱っています。カウフマンとベゲットは、間をさらに分け、四つの水準を置きました。本人に意味のある解釈（mini-c）、日々の暮らしの創造（little-c）、職業の水準の創造（Pro-c）、歴史に残る創造（Big-C）です。</p>
+<h3 id="新しさに何が組むのか">新しさに、何が組むのか</h3>
+<p>新しいだけなら、でたらめも入ってしまいます。そこで多くの論は、有効・有用・価値・適切・満足などを新しさに組みます。ワイスバーグは価値を外しました。価値の判断は、時代によって大きく変わるからです。エイブラハムは、芸術にも科学にも当てられる語として、満足を選びました。</p>
+<p>ロジャーズは、良し悪しを定義に入れません。痛みを和らげる方法を見つけることも、新しい拷問の方法を考えることも、どちらも創造だと書いています。</p>
+<h3 id="いつ創造と言えるのか">いつ、創造と言えるのか</h3>
+<p>チクセントミハイは、十分な数の専門家がゴッホの絵に大切なものを認めたときに、ゴッホの創造性が生まれたと書きました（コラン・2017 の引用）。この見方では、創造は、作り手と受け手のあいだで後から決まります。</p>
+<p>コラッツァは、結果が出る前の探索も創造に入れます。点の入らなかったサッカーのチームも、試合をしなかったことにはならない、というたとえを使っています。</p>
+<h3 id="四つの問いに収まらないもの">四つの問いに収まらないもの</h3>
+<p>スタインは、作る人の体験と、できたものを分けました。三輪車のベルを初めて直した子どもは、天才の仕事とよく似た段階を通るかもしれません。けれども、できたものは、元の状態に戻った三輪車です（エイブラハム・2023 の引用）。新しいかどうかを問う前に、体験を見ているのか、できたものを見ているのかが分かれています。</p>
+</div></details><details class="sec" id="成長や自己刷新は創造に入るのか" open><summary><h2 class="sec-h2">成長や自己刷新は、創造に入るのか</h2></summary><div class="secbody">
+
+
+<p><a id="crd-growth"></a>自分の考え方や人格が変わっていくことは、創造と呼べるのでしょうか。一般の定義の中でも、答えは分かれます。次の表は、読んだ論をこの問いに当てたものです。どの論も、この問いにそのまま答えたものではないので、右の列は Claude の読みです。</p>
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>論</th>
+<th>書かれていること</th>
+<th>成長に当てると</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="論">ロジャーズ 1954</td>
+<td data-label="書かれていること">心理療法で人格を新しく形づくることを、創造の例に挙げる。創造には、観察できる産物が要る</td>
+<td data-label="成長に当てると">入る。言葉や行いに表れることが要る</td>
+</tr>
+<tr>
+<td data-label="論">カウフマンとベゲット 2009</td>
+<td data-label="書かれていること">本人に意味のある新しい解釈を mini-c とし、まだ形に表していない心の中の組み立ても創造的と見なせるとする</td>
+<td data-label="成長に当てると">学びの中の変化は入る。表に出ていなくてもよい</td>
+</tr>
+<tr>
+<td data-label="論">エイブラハム 2023</td>
+<td data-label="書かれていること">自分だけに新しく、満足をもたらすものも、個人の創造性とする</td>
+<td data-label="成長に当てると">本人が新しさと満足を認めれば入りうる</td>
+</tr>
+<tr>
+<td data-label="論">プラッカーほか 2004（カウフマンとベゲット 2009 の引用）</td>
+<td data-label="書かれていること">社会の文脈の中で、新しく役に立つと認められる、知覚できる産物を求める</td>
+<td data-label="成長に当てると">内側の変化だけでは入りにくい</td>
+</tr>
+<tr>
+<td data-label="論">スタイン 1953（コラッツァ 2016 の引用）</td>
+<td data-label="書かれていること">新しい仕事を、ある時点の集団が受け入れることを求める</td>
+<td data-label="成長に当てると">集団に受け入れられる仕事になるまでは入りにくい</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>分かれ目は、三つほど見えます。形に表れることを求めるか、ほかの人が認めることを求めるか、本人にとっての新しさで足りるとするかです。成長が創造かどうかは、成長の側だけを見ても決まらず、「創造」の語にどの条件を置くかで変わります。</p>
+</div></details><details class="sec" id="創造を一旦どう定義するか" open><summary><h2 class="sec-h2">創造を、一旦どう定義するか</h2></summary><div class="secbody">
+
+
+<p><a id="crd-definition"></a>このサイトの定義は、「<a href="../cs/reader/five-stages.html">創造の5段階 — 現在の定義</a>」にあります。一般の言われ方を一つに束ねた定義は、ここには置いていません。</p>
+</div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
+
+
+<div class="cp-stage-tools">
+<a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
+</div>
+
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+
+<p>🚧 工事中です。</p>
+</div></details><details class="sec" id="このサイトの中で創造は何を指すか" open><summary><h2 class="sec-h2">このサイトの中で、創造は何を指すか</h2></summary><div class="secbody">
+
+
+<p><a id="crd-site"></a>このサイトの「創造」は、場・波・縁・渦・束の五つの段で書いた、物事が生まれる過程を指します。入口は「<a href="../cs/">創造とは</a>」です。</p>
+<p>このサイトは、自己刷新も創造に入れてきました。「<a href="ldd-concept.html#確かめて直す行程と自己刷新">Love駆動開発とは</a>」は、作ったものを確かめて直す行程が、作る人自身にも向くことを、自己の創造とも呼べそうだとしています。「<a href="empathy.html#境の揺らぎとわからなさの中で包むこと">共感とは</a>」には、共感の中の成長を、自己刷新という創造性と見る pjdhiro の言葉があります。</p>
+<p>一般の言われ方と、このサイトの創造がどう重なり、どこでずれるかは、🚧 工事中です。</p>
+</div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
+
+
+<p><a id="crd-stages"></a>「創造」という言葉も、受け取る人の発達の段階によって、違うものとして受け取られるのかもしれません。決まりとの距離の取り方や、何を値打ちと見るかが、段階ごとに違って書かれているからです。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>根拠にした原典の記述</th>
+<th>「創造」の受け取られ方（推測）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段階">自己保護</td>
+<td data-label="根拠にした原典の記述">規則や正しさ：規則は知っているが、おもに目先の得のためか、罰を避けるために守る（p.25）</td>
+<td data-label="「創造」の受け取られ方（推測）"><ul class="cell-list"><li>創造は、自分の得になるかどうかで値打ちが決まるものとして受け取られるのかもしれない</li><li>得にならない新しさは、手を出す理由の無いものに見えるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">順応</td>
+<td data-label="根拠にした原典の記述">規則や正しさ：この段階の人は、ふつう、しきたりを守り、波風を立てないようにする（p.31）。自分で始める自由より、はっきりした指示や助言や導きを好む（p.34）</td>
+<td data-label="「創造」の受け取られ方（推測）"><ul class="cell-list"><li>創造は、しきたりからはみ出して波風を立てることとして、用心して受け取られるのかもしれない</li><li>何をどう作ればよいかを、はっきり示してほしいと感じるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">専門家</td>
+<td data-label="根拠にした原典の記述">規則や正しさ：自分のやり方を唯一の正しいやり方と見て、手順を完璧にしようとする（pp.37–38）。専門の知識は、自分を際立たせる手段。その分野の学位や権威や参考書も、自分のやり方を守るための支えになる（p.37）</td>
+<td data-label="「創造」の受け取られ方（推測）"><ul class="cell-list"><li>創造は、専門の腕を磨いて、人には作れないものを仕上げることとして受け取られるのかもしれない</li><li>自分のやり方と違う作り方は、出来の悪いものに見えるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">達成者</td>
+<td data-label="根拠にした原典の記述">統制と不確かさ：とくにこの段階では、知識と測定と予測が、自然と自分と社会を統制する手段として当然と受け取られる（p.50）。社会は統制でき、良くできる、と確信している。分からないままでいること、答えを探り当てようとしないことは、選択肢にない（p.47）</td>
+<td data-label="「創造」の受け取られ方（推測）"><ul class="cell-list"><li>創造は、社会や仕事を良くする成果を生む力として受け取られるのかもしれない</li><li>どれだけ創造的かを測り、伸ばせるものと見るのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">多元</td>
+<td data-label="根拠にした原典の記述">規則や正しさ：どの見方も等しく、確かに評価できる場所は無いと見る（p.53）。統制と不確かさ：解くべき問題を解くより先に、何を「その」問題とするかを見定めなければならない（二重ループの動き）。この段階の前向きで解き放たれた形では、遊び心のある探索と想像が解き放たれる（p.56）。組織：個人主義の現れ方では、自分でいられる余地と、自由に試す時間が与えられれば、職場に価値のあるものを持ち込める。問題を見る新しい見方を見つける（p.57）</td>
+<td data-label="「創造」の受け取られ方（推測）"><ul class="cell-list"><li>個人主義の形の人には、自分でいられる余地の中で、自由に試し、遊ぶように探ることとして受け取られるのかもしれない</li><li>どの作品が優れているかを決めることには、ためらいがあるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">戦略家</td>
+<td data-label="根拠にした原典の記述">規則や正しさ：大きな規模の、長い先の問題に、創造的でまとまった解き方を探す。枠の外で考えられる。想像は慣習のやり方に縛られないが、そのやり方を、前の段階のように退けたり逆らったりせず、考えに入れる（p.69）</td>
+<td data-label="「創造」の受け取られ方（推測）">創造は、慣習のやり方も退けずに考えに入れながら、枠の外から、長い先の問題をまとまった形で解いていくこととして受け取られるのかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">構成への気づき（Construct-aware／Ego-aware）</td>
+<td data-label="根拠にした原典の記述">統制と不確かさ：この段階の二つの現れ方のうち、構成に気づく形の人は、意味が作られたものだと知りながら、創意と献身をもって、全体を包む理論や、いくつもの次元を持つ地図を作ろうとする（pp.77–78）。自我に気づく形の人は、すべての経験を移ろいとして見る最初の段階で、理論では、知の建物を建てたそばから崩す（p.83）</td>
+<td data-label="「創造」の受け取られ方（推測）"><ul class="cell-list"><li>構成に気づく形の人には、意味は作られたものと知りながら、全体を包むものを献身をもって作ることとして受け取られるのかもしれない</li><li>自我に気づく形の人には、作ったそばから崩れていく動きとして受け取られるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">ユニティブ</td>
+<td data-label="根拠にした原典の記述">自分と他人：意識して向ける注意や、ほかの段階の気がかりなしに、経験を見届けられる。気づきに入ってくるものに、とらわれずに波長を合わせる（pp.86–87）。規則や正しさ：経験に名を与え、区別をつけることは、人が育ち、学び、関わり、通じ合うのに要る。けれども、源には区別するものは何もない（p.88）</td>
+<td data-label="「創造」の受け取られ方（推測）"><ul class="cell-list"><li>創造は、来るものにとらわれずに波長を合わせ、現れてくるものを見届けることとして受け取られるのかもしれない</li><li>作ったものに名を付けることも、通じ合うために要ると見ているのかもしれない</li></ul></td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 「創造」の受け取られ方の表について</summary>
+
+<p>根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、決まりややり方との距離、値打ちの見方、新しいものの探し方に触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠を「創造」の語に当てた Claude の推測です。</p>
+<p>原典は、段階ごとに「創造」という語がどう受け取られるかを書いたものではありません。衝動の段階は、「創造」に結びつけられる記述を選べなかったので、行を置いていません。</p>
+<p>著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。</p>
+<p>段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。</p>
+<p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>
+</details>
+
+<p>他の単語は、<a href="mind-state-words.html#msw-word-creation-definition">心の状態で言葉はどう誤解されるのか</a>で見られます。</p>
+</div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+
+
+<ul>
+<li>無から生み出すことと、いまあるものを組み合わせることは、同じ「創造」なのか。</li>
+<li>まだ形に表れていない心の中の変化を、創造と呼べるのか。</li>
+<li>値打ちを認める人が一人もいないものを、創造と呼べるのか。</li>
+<li>日本語の「創造性」は、いつ、どのように creativity の訳語になったのか。</li>
+</ul>
+</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+<p>論の言われ方は、Claude が原典の本文を読んで確かめた範囲で書いています。全頁を読んでいない論があり、読んだ頁は出典に書きました。スタイン・ルンコとイェーガー・ワイスバーグ・カルフーリン・プラッカーほか・チクセントミハイの論は、もとの論文や本でなく、それを引いた論文を通して書いています。どの論文を通したかは、本文の括弧に書きました。英語の語の来歴は、Cambridge University Press の本の章とネルソンの論文に、日本語の語の来歴は辞典に拠っています。辞典が挙げる古い用例の原本は、見ていません。論の題や引用の訳は、Claude によるものです。ここで引いた原典を、pjdhiro は読んでいません。</p>
+</div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>Corazza, G. E. (2016). Potential originality and effectiveness: The dynamic definition of creativity. <em>Creativity Research Journal</em>, 28(3), 258–267. <a href="https://doi.org/10.1080/10400419.2016.1195627">DOI 10.1080/10400419.2016.1195627</a>。読んだ写し：<a href="https://web.archive.org/web/20230729125951/https://www.tandfonline.com/doi/pdf/10.1080/10400419.2016.1195627?needAccess=true">Internet Archive に残る出版社の PDF</a>。読んだ頁：pp.258–262</li>
+<li>Corazza, G. E., &amp; Lubart, T. (2020). The Big Bang of originality and effectiveness: A dynamic creativity framework and its application to scientific missions. <em>Frontiers in Psychology</em>, 11, 575067. <a href="https://doi.org/10.3389/fpsyg.2020.575067">DOI 10.3389/fpsyg.2020.575067</a>。読んだ頁：pp.1–5</li>
+<li>Rogers, C. R. (1954). Toward a theory of creativity. <em>ETC: A Review of General Semantics</em>, 11, 249–260. Vernon, P. E. 編『Creativity』（Penguin・1970）pp.137–151 の再録を、<a href="https://gwern.net/doc/psychology/writing/1970-vernon-creativity.pdf">第三者が置いた写し</a>で確かめた。引いた所：pp.138–140</li>
+<li>Kaufman, J. C., &amp; Beghetto, R. A. (2009). Beyond big and little: The Four C Model of creativity. <em>Review of General Psychology</em>, 13(1), 1–12. <a href="https://doi.org/10.1037/a0013688">DOI 10.1037/a0013688</a>。読んだ写し：<a href="https://web.archive.org/web/20130503041530/http://www.jamesckaufman.com:80/wp-content/uploads/2012/08/Kaufman-Beghetto-2009-Beyond-big-and-little-The-four-c-model-of-creativity.pdf">著者のサイトの PDF（Internet Archive）</a>。読んだ頁：pp.1–7</li>
+<li>Abraham, A. (2023). Why the standard definition of creativity fails to capture the creative act. Qeios（査読前の原稿・第 1 版）. <a href="https://doi.org/10.32388/LS88G9">DOI 10.32388/LS88G9</a>。読んだ頁：pp.1–9・12</li>
+<li>Colin, T. R. (2017). Analyzing ambiguity in the standard definition of creativity. <em>AVANT</em>, 8（特集号）, 25–34. <a href="https://doi.org/10.26913/80s02017.0111.0003">DOI 10.26913/80s02017.0111.0003</a>。読んだ写し：<a href="https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.ojs-issn-2082-6710-year-2017-volume-8-article-91/c/91-21.pdf">ポーランドの学術誌の文庫 CEJSH の PDF</a>。読んだ頁：pp.25–32</li>
+<li>Glăveanu, V. P., &amp; Kaufman, J. C. (2021). Creativity: A historical perspective. In J. C. Kaufman &amp; R. J. Sternberg (Eds.), <em>Creativity: An introduction</em> (pp. 1–16). Cambridge University Press. <a href="https://doi.org/10.1017/9781108776721.002">DOI 10.1017/9781108776721.002</a>。読んだ写し：<a href="https://assets.cambridge.org/97811084/89379/excerpt/9781108489379_excerpt.pdf">出版社の抜粋</a>。引いた所：pp.2・4・6</li>
+<li>Nelson, C. (2010). The invention of creativity: The emergence of a discourse. <em>Cultural Studies Review</em>, 16(2), 49–74. <a href="https://epress.lib.uts.edu.au/journals/index.php/csrj/article/view/1694/1826">シドニー工科大学の公開の PDF</a>。引いた所：pp.50・55・65–66・69</li>
+<li>矢野正晴・柴山盛生・孫媛・西澤正己・福田光宏（2002）.『創造性の概念と理論』NII Technical Report, NII-2002-001J. <a href="https://www.nii.ac.jp/TechReports/public_html/02-001J.pdf">国立情報学研究所の PDF</a>。引いた所：p.3</li>
+<li>「創造」『精選版 日本国語大辞典』小学館／「創造」『日本大百科全書（ニッポニカ）』小学館（坂部恵）. <a href="https://kotobank.jp/word/%E5%89%B5%E9%80%A0-90016">コトバンク</a></li>
+<li>「創造性」『日本大百科全書（ニッポニカ）』小学館（藤永保）. <a href="https://kotobank.jp/word/%E5%89%B5%E9%80%A0%E6%80%A7">コトバンク</a></li>
+</ul>
+</details>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="site-architecture.html">このサイトのページの種類</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
