@@ -352,6 +352,10 @@ body.reader-flow .reader-article .tablefit.cols-3 td:nth-child(2) { width: 30%; 
     body.reader-flow .reader-article .tablefit.cases th:first-child { width: 27%; }
     body.reader-flow .reader-article .tablefit.cases th:nth-child(2) { width: 51%; }
     body.reader-flow .reader-article .tablefit.years th:first-child { width: 32%; }
+    /* パターン × 三つの視点（四列） */
+    body.reader-flow .reader-article .tablefit.cases.four th:first-child { width: 23%; }
+    body.reader-flow .reader-article .tablefit.cases.four th:nth-child(2) { width: 25%; }
+    body.reader-flow .reader-article .tablefit.cases.four th:nth-child(3) { width: 30%; }
     /* 三列目に文が入る表（デザインパターンとは）：三列目も広く取る */
     body.reader-flow .reader-article .tablefit.cases.even th:first-child { width: 22%; }
     body.reader-flow .reader-article .tablefit.cases.even th:nth-child(2) { width: 43%; }
