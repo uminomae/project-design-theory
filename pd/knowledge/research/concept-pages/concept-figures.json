@@ -4561,25 +4561,25 @@
       "zoom_title": "群盲象を評すのクラス図"
     },
     {
-      "id": "saintification-definition",
+      "id": "saintification-uml",
       "page": "saintification",
-      "anchor": "READER-saintification.md の冒頭の UML の印のすぐ後",
-      "purpose": "聖人化で、言葉の指すものが何から何へ変わるかと、近い語とどう違うかを、一枚で見せる",
+      "anchor": "READER-saintification.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
       "prompt": null,
       "inputs": [
-        "READER-saintification.md の UML の印（<!--UML:…-->）"
+        "READER-saintification.md の UML の印と表・章"
       ],
       "status": "live",
-      "image": "../assets/img/concept-saintification-definition.svg",
-      "alt": "中央に「聖人化」のクラスがあります。性質は、「変わる前に指すもの」（状態・しくみ・働き）、「変わった後に指すもの」（人の良さ・目指すべき人の姿）です。下位の組「移り方」に、「指すものが移る」「良し悪しが付く」「目標になる」が並びます。区別の線が、「古典の「聖人」」「道徳化」「ハロー効果」「理想化」「概念の広がり」へ伸びます。関連の線が、「内発的動機」「心理的安全性」「良いの自滅」へ伸びます。制約は、理想を持つことを悪いことと読まない、言葉を使う人の誤りや人柄の話と読まない、の二つです。",
-      "caption": "聖人化を一つのクラスとして見る（ページの印から描いた図）",
+      "image": "../assets/img/uml-saintification.svg",
+      "alt": "«interface» 聖人化、の図。操作は三つ：元の論は、何を言っているか・聖人化の言葉では、こう読む・重ならない所。道徳化・道徳化された合理性・天職への畏れ・リーダーシップの定義・組織の防衛・ハロー効果・理想化・概念の広がりの八つが、点線と白い三角で、この約束を満たす。",
+      "caption": "聖人化の約束と、それを満たす八つの論（表と章から描いた図）",
       "reading": null,
-      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
       "updated": "2026-12-24",
-      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
       "inline": true,
       "from_uml": true,
-      "zoom_title": "聖人化のクラス図"
+      "zoom_title": "八つの論を、聖人化の言葉で読む図"
     }
   ]
 }

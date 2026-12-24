@@ -3248,7 +3248,7 @@
    "authorship": "claude-request",
    "ditaType": "glossgroup",
    "status": "draft",
-   "version": "1.055",
+   "version": "1.056",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -3315,7 +3315,6 @@
     "https://uminomae.github.io/project-design-theory/reader/psychological-well-being.html",
     "https://uminomae.github.io/project-design-theory/reader/quantum-field-theory.html",
     "https://uminomae.github.io/project-design-theory/reader/reasoning.html",
-    "https://uminomae.github.io/project-design-theory/reader/saintification.html",
     "https://uminomae.github.io/project-design-theory/reader/self-other-boundary.html",
     "https://uminomae.github.io/project-design-theory/reader/self-realization.html",
     "https://uminomae.github.io/project-design-theory/reader/shadow.html",
@@ -3923,7 +3922,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.022",
+   "version": "1.023",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html"
@@ -6832,7 +6831,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "beta",
-   "version": "1.082",
+   "version": "1.083",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -7003,27 +7002,43 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/saintification.html",
    "path": "pd/reader/saintification.html",
-   "title": "聖人化とは | Project Design",
+   "title": "「聖人」の論文をヒントに、似た動きを探す | Project Design",
    "lang": "ja",
-   "knowledgeType": "own-lib",
+   "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
-   "ditaType": "pdTerm",
+   "ditaType": "reference",
    "status": "draft",
-   "version": "1.002",
+   "version": "1.003",
    "parents": [
-    "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/glossary.html"
+    "https://uminomae.github.io/project-design-theory/"
    ],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/reader/good-self-destruction.html",
     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings.html",
-    "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation.html",
     "https://uminomae.github.io/project-design-theory/reader/leadership.html",
-    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
-    "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html"
-   ]
+    "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html",
+    "https://uminomae.github.io/project-design-theory/reader/trust.html"
+   ],
+   "adapts": {
+    "hub": "聖人化",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation.html",
+     "道徳化（ロジン）",
+     "道徳化された合理性（ストールら 2016）",
+     "天職への畏れ（Ettarh 2018）",
+     "https://uminomae.github.io/project-design-theory/reader/leadership.html",
+     "組織の防衛（アージリス 1987）",
+     "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html",
+     "ハロー効果（ソーンダイク 1920）",
+     "理想化（フロイト 1914）",
+     "概念の広がり（ハスラムら 2021）"
+    ],
+    "ground": {
+     "kind": "same-form",
+     "note": "動機・考え方・職業・人の評定・言葉の範囲という別々の所に、一つの良さや意味がもとの所を越えて広がる形が重なって見える"
+    }
+   }
   },
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/self-other-boundary.html",

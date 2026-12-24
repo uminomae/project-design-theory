@@ -455,7 +455,7 @@ pjdhiro は、心理的安全性が高い状態を、次のように見ていま
 例に挙げられているのは、人は思いやりがあり、支えになるべきだ、という前提です。この前提のもとでは、思いやりと支えは、相手が聞けること、聞きたいことを言うこととして受け取られる、とアージリスは書きます。その結果、遠回しな運びや、言うことと示すことが食い違う知らせが増えるといいます。
 <!--UML:constraint 優しくすることと同じだと読まない-->
 
-場の状態を指す言葉が、人の良さの話に変わることは、「[聖人化とは](saintification.html)」で見ます。
+場の状態を指す言葉が、人の良さの話に変わることは、「[「聖人」の論文をヒントに、似た動きを探す](saintification.html)」で見ます。
 
 出典：[Argyris (1987)](https://doi.org/10.21825/philosophica.82481) Seeking truth and actionable knowledge: How the scientific method inhibits both. *Philosophica* 40（[ゲント大学の誌の公開版](http://www.philosophica.ugent.be/article/82481/galley/202295/download/)の本文で確認。防衛的ルーティンの定義と社会的な美徳 p.6・思いやりと支えの前提 p.10）
 

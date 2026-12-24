@@ -1,10 +1,10 @@
-# 聖人化とは
+# 「聖人」の論文をヒントに、似た動きを探す
 
 正本は `READER-saintification.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-saintification-template.html`）→ `pd/reader/saintification.html`。工事中（noindex・`creativeWorkStatus: Draft`）。
 
 ## 起点
 
-2026-12-24 に、「内発的動機の誤解」と「心理的安全性とは」に共通する動きを、独立した概念ページにした（#292）。定義・題・置き場は Claude の仮置き。本人の使い方は、公開文と記録からは見つかっていない。
+2026-12-24 に、「内発的動機の誤解」と「心理的安全性とは」に共通する動きを、独立したページにした（#292）。はじめは概念ページとして書き、同じ日にアダプタへ組み直した。「聖人化」はこの repo の語彙で、ページは「聖人」の論文をヒントに似た論を探してつなぐもの。題は仮。
 
 ## 載せなかったもの
 
@@ -14,6 +14,4 @@
 
 ## 残り
 
-- 段階の受け取られ方の表（`mind-state-words.json`）は、まだ作っていない。
-- 日本語の「聖人化」の用例は、まだ調べていない。
 - noindex を外すときに、HOME・llms.txt の表記を合わせる。

@@ -1067,17 +1067,6 @@
       "override": {}
     },
     {
-      "id": "saintification",
-      "title": "聖人化とは",
-      "type": "concept",
-      "src": "pd/knowledge/research/saintification/READER-saintification.md",
-      "html": "pd/reader/saintification.html",
-      "words": [],
-      "figure_now": "no",
-      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "no", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "yes", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
-      "override": {}
-    },
-    {
       "id": "negotiation",
       "title": "交渉とは",
       "type": "concept",

@@ -11,7 +11,7 @@
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-  聖人化とは、の概念ページ。
+  「聖人」の論文をヒントに、似た論をつなぐアダプタ。
   文責は Claude。
   ============================================================================
 -->
@@ -34,21 +34,24 @@
     <meta name="pd-knowledge-place" content="src">
     <meta name="pd-knowledge-authorship" content="pjdhiro-question">
     <meta name="pd-page-status" content="draft">
-    <meta name="pd-knowledge-type" content="own-lib">
-    <meta name="pd-dita-type" content="pdTerm">
-    <meta name="pd-dita-note" content="読む：pdTerm：聖人化という語を、このサイトでの使い方で説明する概念ページ">
-    <title>聖人化とは | Project Design</title>
+    <meta name="pd-knowledge-type" content="adapter">
+    <meta name="pd-dita-type" content="reference">
+    <meta name="pd-dita-note" content="読む：「一覧」の八つの論の表と、論ごとの章が同じ問いの中身を持つ">
+    <meta name="pd-adapts-hub" content="聖人化">
+    <meta name="pd-adapts-members" content="reader/intrinsic-motivation.html | 道徳化（ロジン） | 道徳化された合理性（ストールら 2016） | 天職への畏れ（Ettarh 2018） | reader/leadership.html | 組織の防衛（アージリス 1987） | reader/psychological-safety.html | ハロー効果（ソーンダイク 1920） | 理想化（フロイト 1914） | 概念の広がり（ハスラムら 2021）">
+    <meta name="pd-adapts-ground" content="same-form | 動機・考え方・職業・人の評定・言葉の範囲という別々の所に、一つの良さや意味がもとの所を越えて広がる形が重なって見える">
+    <title>「聖人」の論文をヒントに、似た動きを探す | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/saintification.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
-    <meta name="description" content="状態やしくみを指していた言葉が、人の良さを指すようになると、何が見えにくくなるのでしょうか。内発的動機・心理的安全性・司書の仕事などの例から、元の意味に戻す手がかりまでをまとめます">
-    <meta property="og:title" content="聖人化とは">
-    <meta property="og:description" content="状態やしくみを指していた言葉が、人の良さを指すようになると、何が見えにくくなるのでしょうか。内発的動機・心理的安全性・司書の仕事などの例から、元の意味に戻す手がかりまでをまとめます">
+    <meta name="description" content="内発的動機の高い人が道徳的に高いと見られる、という「聖人」の論文をヒントに、似た動きを語る八つの論（道徳化・ハロー効果・理想化など）を探し、「聖人化」という言葉で読み替えて一つの表に並べます">
+    <meta property="og:title" content="「聖人」の論文をヒントに、似た動きを探す">
+    <meta property="og:description" content="内発的動機の高い人が道徳的に高いと見られる、という「聖人」の論文をヒントに、似た動きを語る八つの論（道徳化・ハロー効果・理想化など）を探し、「聖人化」という言葉で読み替えて一つの表に並べます">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/saintification.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="聖人化とは">
+    <meta name="twitter:title" content="「聖人」の論文をヒントに、似た動きを探す">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-24">
     <meta property="article:modified_time" content="<!--UPDATED-->">
@@ -64,12 +67,11 @@
       "@graph": [
         {
           "@type": "Article",
-          "headline": "聖人化とは",
-          "description": "状態やしくみを指していた言葉が、人の良さを指すようになると、何が見えにくくなるのでしょうか。内発的動機・心理的安全性・司書の仕事などの例から、元の意味に戻す手がかりまでをまとめます",
+          "headline": "「聖人」の論文をヒントに、似た動きを探す",
+          "description": "内発的動機の高い人が道徳的に高いと見られる、という「聖人」の論文をヒントに、似た動きを語る八つの論（道徳化・ハロー効果・理想化など）を探し、「聖人化」という言葉で読み替えて一つの表に並べます",
           "keywords": "聖人化, 道徳化, 理想化, 内発的動機, 心理的安全性, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/saintification.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/saintification.html",
-          "mainEntity": {"@type": "DefinedTerm", "name": "聖人化", "url": "https://uminomae.github.io/project-design-theory/reader/saintification.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-24",
           "dateModified": "<!--UPDATED-->",
@@ -90,7 +92,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「聖人化とは」のページです（工事中）。状態やしくみを指していた言葉が、人の良さを指すようになると、何が見えにくくなるのでしょうか。内発的動機・心理的安全性・司書の仕事などの例から、元の意味に戻す手がかりまでをまとめます。</p>
+        <p>これは「「聖人」の論文をヒントに、似た動きを探す」というページです（工事中）。内発的動機の高い人が道徳的に高いと見られる、という「聖人」の論文をヒントに、似た動きを語る八つの論（道徳化・ハロー効果・理想化など）を探し、「聖人化」という言葉で読み替えて一つの表に並べます。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -100,11 +102,11 @@
                 <!--LAST-REVIEW--><br>
                 <!--STATUS--><br>
                 <!--SOURCE--><br>
-                注記：まだ途中のページです。題と定義は仮に置いています。
+                注記：まだ途中のページです。題は仮に置いています。
             </div>
             <header class="reader-hero">
-                <h1>聖人化とは</h1>
-                <p class="reader-subtitle">状態の言葉が、人の良さの言葉に変わるとき</p>
+                <h1>「聖人」の論文をヒントに、似た動きを探す</h1>
+                <p class="reader-subtitle">道徳化・ハロー効果・理想化などを、「聖人化」の言葉で読む</p>
             </header>
             <article class="reader-article prose-block">
 <!--BODY-->
