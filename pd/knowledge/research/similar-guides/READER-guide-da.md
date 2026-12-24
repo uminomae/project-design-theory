@@ -4,7 +4,7 @@
 
 <div class="reader-lead glow-card" id="gd-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が、PMI の Disciplined Agile の約束と目標ごとに、続きを読めるこのサイトのページを案内しています。</p>
-<p>骨格：七つの約束から、二十一の目標へと進みます。</p>
+<p>骨格：約束の項目から、目標の項目へと進みます。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
