@@ -610,9 +610,9 @@ svg.fig-pair-main { flex: 2 1 20rem; max-width: 26rem; }
     font-size: 0.95rem;
     color: var(--mute);
 }
-/* ページの出発点になる依頼・問いの引用は本文と同じ濃さで読ませる（通常の引用は --mute・#15） */
-.reader-article blockquote.reader-request p,
-.reader-hero blockquote.reader-request p {
+/* 枠（.reader-callout）に載せた引用は、本文と同じ濃さで読ませる。--mute は白い枠の上で比 2.56 しかなく読みにくい（2026-12-24）。枠の無い引用（全訳の原文など）は --mute のまま */
+.reader-article blockquote.reader-callout p,
+.reader-hero blockquote.reader-callout p {
     color: var(--mid);
 }
 
