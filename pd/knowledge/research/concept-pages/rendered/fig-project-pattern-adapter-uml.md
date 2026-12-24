@@ -3,10 +3,10 @@
 - 図の種類：UML のクラスの箱の中に、操作を順に行う流れ（アクティビティ図）を描いたもの
 - ページの種類（ナレッジタイプ）：やり方（proc）
 - クラス：「アダプター」
-- 操作：「1. 両側を書く」「2. 似た形を探す」「3. 表を作る」「4. 残りを挙げる」「5. 小さく通す」
+- 操作：「1. 両側を書く」「2. つなぎ目を探す」「3. 表を作る」「4. 残りを挙げる」「5. 小さく通す」
 - クラスを形にするページ：このページ（概念ページは無い）
 - 行う人：「プロジェクトをデザインする人」
-- 順に渡すもの：「両側の言葉」→「似た形」→「対応の表」→「確かめる表」→「直した表」。一巡：合わない所が見つかるたびに、一巡する
+- 順に渡すもの：「両側の言葉」→「つなぎ目」→「対応の表」→「確かめる表」→「直した表」。一巡：合わない所が見つかるたびに、一巡する
 - 脇に置くもの：「当たらない所」（消さずに並べておく）
 - 読み取り元：operations の印と、章・表
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -16,7 +16,7 @@
 <p class="fig-title"><b>アダプターを使うときの図</b> <a class="info-i" href="#fig-project-pattern-adapter-uml-props" aria-label="アダプターを使うときの図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-project-pattern-adapter-uml" data-zoom data-zoom-title="アダプターを使うときの図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 610" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="行う人は、プロジェクトをデザインする人。アダプターのクラスの箱の中に、五つの操作を順に行う流れを描いた図。両側を書くと、両側の言葉が次へ渡る。似た形を探すと、似た形が渡る。表を作ると、対応の表が渡る。残りを挙げると、確かめる表が渡り、当たらない所は消さずに並べておく。小さく通すと、直した表になる。合わない所が見つかるたびに、一巡する。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 610" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="行う人は、プロジェクトをデザインする人。アダプターのクラスの箱の中に、五つの操作を順に行う流れを描いた図。両側を書くと、両側の言葉が次へ渡る。つなぎ目を探すと、つなぎ目が渡る。表を作ると、対応の表が渡る。残りを挙げると、確かめる表が渡り、当たらない所は消さずに並べておく。小さく通すと、直した表になる。合わない所が見つかるたびに、一巡する。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <g transform="translate(0 130)">
 <rect x="20" y="16" width="1460" height="448" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -36,12 +36,13 @@
 <text x="344.1" y="254.2" font-size="18" text-anchor="middle" fill="#0f172a">言葉</text>
 <path d="M379.2,236 H403.2 M394.2,230 L403.2,236 L394.2,242" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="405.2" y="190.0" width="108.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
-<text x="459.2" y="220.5" font-size="12" text-anchor="middle" fill="#0f172a" font-weight="bold">2.</text>
-<text x="459.2" y="236.1" font-size="12" text-anchor="middle" fill="#0f172a" font-weight="bold">似た形を探す()</text>
-<text x="459.2" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
+<text x="459.2" y="220.8" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">2.</text>
+<text x="459.2" y="235.1" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">つなぎ目を探す()</text>
+<text x="459.2" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 3</text>
 <path d="M513.2,236 H537.2 M528.2,230 L537.2,236 L528.2,242" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="539.2" y="204.0" width="70.2" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
-<text x="574.3" y="242.5" font-size="18" text-anchor="middle" fill="#0f172a">似た形</text>
+<text x="574.3" y="230.8" font-size="18" text-anchor="middle" fill="#0f172a">つなぎ</text>
+<text x="574.3" y="254.2" font-size="18" text-anchor="middle" fill="#0f172a">目</text>
 <path d="M609.4,236 H633.4 M624.4,230 L633.4,236 L624.4,242" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="635.4" y="190.0" width="108.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
 <text x="689.4" y="219.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3.</text>
