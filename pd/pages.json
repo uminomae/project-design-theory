@@ -1365,7 +1365,7 @@
    "authorship": "claude-request",
    "ditaType": "pdSurvey",
    "status": "draft",
-   "version": "1.033",
+   "version": "1.034",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -8383,7 +8383,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.004",
+   "version": "1.005",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",

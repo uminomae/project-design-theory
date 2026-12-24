@@ -1281,7 +1281,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 構造類似とは（工事中・noindex・自作ライブラリ）。別々の対象に同じ形が重なって見えることを、群盲象を評す・類推と分ける（2026-12-24）
+        # 構造類似とは（工事中・noindex・自作ライブラリ）。類推・アナロジーのうち、表面でなく構造が似ているものだけを指す語として分ける（2026-12-24）
         ROOT / "knowledge/research/structural-similarity/READER-structural-similarity.md",
         ROOT / "scripts/reader-structural-similarity-template.html",
         ROOT / "reader/structural-similarity.html",
