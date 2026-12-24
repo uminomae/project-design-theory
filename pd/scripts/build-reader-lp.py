@@ -1062,6 +1062,13 @@ PAGES = [
         "flow",
     ),
     (
+        # OMG の Essence に接続する：ガイドの目次から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        ROOT / "knowledge/research/similar-guides/READER-guide-essence.md",
+        ROOT / "scripts/reader-guide-essence-template.html",
+        ROOT / "reader/guide-essence.html",
+        "flow",
+    ),
+    (
         # 管理手法のデザインの一つめのモジュール。部品の表は mind-state-words.json の words（ms-*。summary: false）から差し込む
         ROOT / "knowledge/research/flow-patterns/READER-method-stages.md",
         ROOT / "scripts/reader-method-stages-template.html",
