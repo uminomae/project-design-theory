@@ -103,6 +103,41 @@
 
 </details>
 
+<details class="msw-word" data-yomi="そうぞう" data-updated="2026-12-24" data-page="23" data-page-title="創造の定義" data-rows="8" data-basis="15"><summary><span class="msw-head">「創造」の受け取られ方<span class="msw-meta">創造の定義・8 段階・最終更新 2026-12-24</span></span></summary>
+
+<div id="msw-word-creation-definition" data-peek-title="「創造」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="creation-definition.html">創造の定義</a>」（概念ページ）</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 「創造」の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-self-protective-rules" data-peek-remote data-peek-mark="sf-sp-rules">11 目先の得か罰を避けるために守る</a></li></ul> | <ul class="cell-list"><li>創造は、自分の得になるかどうかで値打ちが決まるものとして受け取られるのかもしれない</li><li>得にならない新しさは、手を出す理由の無いものに見えるのかもしれない</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-conformist-rules" data-peek-remote data-peek-mark="sf-conf-boat">14 波風を立てない</a>・<a href="stage-descriptions.html#sf-conformist-rules" data-peek-remote data-peek-mark="sf-conf-instr">18 はっきりした指示を好む</a></li></ul> | <ul class="cell-list"><li>創造は、しきたりからはみ出して波風を立てることとして、用心して受け取られるのかもしれない</li><li>何をどう作ればよいかを、はっきり示してほしいと感じるのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-expert-rules" data-peek-remote data-peek-mark="sf-ex-rules">14 唯一の正しいやり方</a>・<a href="stage-descriptions.html#sf-expert-rules" data-peek-remote data-peek-mark="sf-ex-auth">16 専門の知識で際立つ</a></li></ul> | <ul class="cell-list"><li>創造は、専門の腕を磨いて、人には作れないものを仕上げることとして受け取られるのかもしれない</li><li>自分のやり方と違う作り方は、出来の悪いものに見えるのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#sf-achiever-control" data-peek-remote data-peek-mark="sf-ach-society">19 社会は統制でき、良くできる</a>・<a href="stage-descriptions.html#sf-achiever-control" data-peek-remote data-peek-mark="sf-ach-measure">22 知識と測定と予測で統制する</a></li></ul> | <ul class="cell-list"><li>創造は、社会や仕事を良くする成果を生む力として受け取られるのかもしれない</li><li>どれだけ創造的かを測り、伸ばせるものと見るのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-pluralist-rules" data-peek-remote data-peek-mark="sf-pl-rules">15 どの見方も等しい</a></li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#sf-pluralist-control" data-peek-remote data-peek-mark="sf-pl-problem">19 何を問題とするかを見定める</a></li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#sf-pluralist-org" data-peek-remote data-peek-mark="sf-pl-room">28 余地と時間があれば価値を持ち込む</a></li></ul> | <ul class="cell-list"><li>個人主義の形の人には、自分でいられる余地の中で、自由に試し、遊ぶように探ることとして受け取られるのかもしれない</li><li>どの作品が優れているかを決めることには、ためらいがあるのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-strategist-rules" data-peek-remote data-peek-mark="sf-st-creative">22 枠の外で考える</a></li></ul> | 創造は、慣習のやり方も退けずに考えに入れながら、枠の外から、長い先の問題をまとまった形で解いていくこととして受け取られるのかもしれない |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#sf-construct-aware-control" data-peek-remote data-peek-mark="sf-ca-maps">17 全体を包む地図を作る</a>・<a href="stage-descriptions.html#sf-construct-aware-control" data-peek-remote data-peek-mark="sf-ca-dismantle">18 建てたそばから崩す</a></li></ul> | <ul class="cell-list"><li>構成に気づく形の人には、意味は作られたものと知りながら、全体を包むものを献身をもって作ることとして受け取られるのかもしれない</li><li>自我に気づく形の人には、作ったそばから崩れていく動きとして受け取られるのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-unitive-other" data-peek-remote data-peek-mark="sf-un-self-1">1 とらわれずに見届ける</a></li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-unitive-rules" data-peek-remote data-peek-mark="sf-un-names">12 源に区別は無い</a></li></ul> | <ul class="cell-list"><li>創造は、来るものにとらわれずに波長を合わせ、現れてくるものを見届けることとして受け取られるのかもしれない</li><li>作ったものに名を付けることも、通じ合うために要ると見ているのかもしれない</li></ul> |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、決まりややり方との距離、値打ちの見方、新しいものの探し方に触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠を「創造」の語に当てた Claude の推測です。
+
+原典は、段階ごとに「創造」という語がどう受け取られるかを書いたものではありません。衝動の段階は、「創造」に結びつけられる記述を選べなかったので、行を置いていません。
+
+著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
+
+</details>
+
+</div>
+
+</details>
+
 <details class="msw-word" data-yomi="ねまわし" data-updated="2026-12-24" data-page="21" data-page-title="根回しとは" data-rows="8" data-basis="18"><summary><span class="msw-head">「根回し」の受け取られ方<span class="msw-meta">根回しとは・8 段階・最終更新 2026-12-24</span></span></summary>
 
 <div id="msw-word-nemawashi" data-peek-title="「根回し」の受け取られ方">
@@ -138,7 +173,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="いしき" data-updated="2026-12-23" data-page="23" data-page-title="意識の定義" data-rows="8" data-basis="19"><summary><span class="msw-head">「意識」の受け取られ方<span class="msw-meta">意識の定義・8 段階・最終更新 2026-12-23</span></span></summary>
+<details class="msw-word" data-yomi="いしき" data-updated="2026-12-23" data-page="24" data-page-title="意識の定義" data-rows="8" data-basis="19"><summary><span class="msw-head">「意識」の受け取られ方<span class="msw-meta">意識の定義・8 段階・最終更新 2026-12-23</span></span></summary>
 
 <div id="msw-word-consciousness" data-peek-title="「意識」の受け取られ方">
 
@@ -471,7 +506,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="ないはつてきどうき" data-updated="2026-12-23" data-page="24" data-page-title="内発的動機の誤解を、欠けの駆動で解く" data-rows="6" data-basis="12"><summary><span class="msw-head">「内発的動機」の受け取られ方<span class="msw-meta">内発的動機の誤解を、欠けの駆動で解く・6 段階・最終更新 2026-12-23</span></span></summary>
+<details class="msw-word" data-yomi="ないはつてきどうき" data-updated="2026-12-23" data-page="25" data-page-title="内発的動機の誤解を、欠けの駆動で解く" data-rows="6" data-basis="12"><summary><span class="msw-head">「内発的動機」の受け取られ方<span class="msw-meta">内発的動機の誤解を、欠けの駆動で解く・6 段階・最終更新 2026-12-23</span></span></summary>
 
 <div id="msw-word-intrinsic-motivation" data-peek-title="「内発的動機」の受け取られ方">
 
