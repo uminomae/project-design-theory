@@ -58,8 +58,8 @@ SOURCE_LABEL = {
 
 # 頭の注意書きの状態の行の形（docs/rules/writing.md §6-7・§6-8 の 3。DESIGN-page-kinds.md §10.2 の 3）
 STATUS_LINE = {
-    "ja": {"draft": "状態：🚧 <b>工事中</b>です。", "beta": "状態：<b>随時更新中（ベータ版）</b>です。"},
-    "en": {"draft": "Status: 🚧 <b>Under construction</b>.", "beta": "Status: <b>Updated over time (beta)</b>."},
+    "ja": {"draft": "状態：🚧 <b>工事中</b>です。", "polish": "状態：<b>推敲中・内容確定</b>です。細かい表現を直すことがあります。", "beta": "状態：<b>随時更新中（ベータ版）</b>です。"},
+    "en": {"draft": "Status: 🚧 <b>Under construction</b>.", "polish": "Status: <b>Polishing, content settled</b>. The wording may still change.", "beta": "Status: <b>Updated over time (beta)</b>."},
 }
 
 # (正本 MD, テンプレート, 出力 HTML, style)。ページ追加時はここに1行足し、reader/README.md の表も更新する
@@ -779,7 +779,7 @@ PAGES = [
         "flow",
     ),
     (
-        # AI 協働状況のテスト：Boris Cherny の 12 項目（分類「AI 協働のやり方」のノート・カテゴリ テスト・工事中・2026-12-24）。日本語だけ
+        # AI 協働状況のテスト：Boris Cherny の 12 項目（分類「AI 協働のやり方」のノート・カテゴリ テスト・推敲中・内容確定・2026-12-24）。日本語だけ
         ROOT / "knowledge/research/ai-cherny-12/READER-ai-cherny-12.md",
         ROOT / "scripts/reader-ai-cherny-12-template.html",
         ROOT / "ai-collab/ai-cherny-12.html",
@@ -2847,7 +2847,7 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     if "<!--STATUS" in page:
         st = re.findall(r'<meta name="pd-page-status" content="([^"]*)">', page)
         if len(st) != 1 or st[0] not in STATUS_LINE["ja"]:
-            sys.exit(f"ERROR: 状態の行を作る印 pd-page-status が一つでないか、値が draft・beta でない（{TPL.name}）")
+            sys.exit(f"ERROR: 状態の行を作る印 pd-page-status が一つでないか、値が draft・polish・beta でない（{TPL.name}）")
         if re.search(r"<!--STATUS:", page):
             sys.exit(f"ERROR: 状態の行に添え書きは置かない。事情は注記の行に書く（{TPL.name}）")
         lang = "en" if '<html lang="en"' in page else "ja"

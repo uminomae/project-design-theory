@@ -5,14 +5,14 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
-  - 分類「AI 協働のやり方」のノート（カテゴリ テスト・2026-12-24）。工事中のあいだは noindex。英語版は無い。初めて読者に出すかは pjdhiro が決める
+  - 分類「AI 協働のやり方」のノート（カテゴリ テスト・2026-12-24）。2026-12-24 に工事中から推敲中・内容確定にして検索に出した。英語版は無い
   - やり方の紹介のページ（docs/rules/structure.md）。申し送りの正本は knowledge/research/method-pages/llm-handover.json
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「AI 協働状況のテスト：一人の repo の作業を、Claude Code を作った Boris Cherny の 12 項目に照らす」のページです（工事中）。Claude Code を作った Boris Cherny の今の使い方 12 項目のうち、一人と AI の repo が真似して役立つのはどれか。一項目ずつ照らしたテスト。確かめる手段・定期の見回り・細かく書きすぎない頼み方を取り入れ、クラウドへの全面の移行と承認の自動化は真似しなかった。
+この文書は「AI 協働状況のテスト：一人の repo の作業を、Claude Code を作った Boris Cherny の 12 項目に照らす」のページです（推敲中・内容確定）。Claude Code を作った Boris Cherny の今の使い方 12 項目のうち、一人と AI の repo が真似して役立つのはどれか。一項目ずつ照らしたテスト。確かめる手段・定期の見回り・細かく書きすぎない頼み方を取り入れ、クラウドへの全面の移行と承認の自動化は真似しなかった。
   pjdhiro の言葉の引用は無い。pjdhiro の依頼で Claude が書いた。
   文責は Claude。
   ============================================================================
@@ -36,8 +36,7 @@
     <!-- やり方の紹介のページの目印（docs/rules/structure.md の「やり方の紹介のページ」）。概要のすぐ後に「LLM への申し送り事項」の入れ物が組まれる。中身は knowledge/research/method-pages/llm-handover.json -->
     <meta name="pd-knowledge-place" content="src">
     <meta name="pd-knowledge-authorship" content="claude-request">
-    <meta name="pd-page-status" content="draft">
-    <meta name="robots" content="noindex">
+    <meta name="pd-page-status" content="polish">
     <meta name="pd-knowledge-type" content="log">
     <meta name="pd-ai-collab-categories" content="test">
     <meta name="pd-dita-type" content="concept">
@@ -85,7 +84,7 @@
           "inLanguage": "ja",
           "datePublished": "2026-12-24",
           "dateModified": "2026-12-24",
-          "creativeWorkStatus": "Draft",
+          "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "AI 協働"}, {"@type": "Thing", "name": "プロジェクトデザイン"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "依頼した人"},
@@ -103,19 +102,19 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「AI 協働状況のテスト：一人の repo の作業を、Claude Code を作った Boris Cherny の 12 項目に照らす」のページです（工事中）。Claude Code を作った Boris Cherny の今の使い方 12 項目のうち、一人と AI の repo が真似して役立つのはどれか。一項目ずつ照らしたテスト。確かめる手段・定期の見回り・細かく書きすぎない頼み方を取り入れ、クラウドへの全面の移行と承認の自動化は真似しなかった。</p>
+        <p>これは「AI 協働状況のテスト：一人の repo の作業を、Claude Code を作った Boris Cherny の 12 項目に照らす」のページです（推敲中・内容確定）。Claude Code を作った Boris Cherny の今の使い方 12 項目のうち、一人と AI の repo が真似して役立つのはどれか。一項目ずつ照らしたテスト。確かめる手段・定期の見回り・細かく書きすぎない頼み方を取り入れ、クラウドへの全面の移行と承認の自動化は真似しなかった。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6）が調査し、執筆しています。</b>最終更新：2026-12-24<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
                 最終レビュー：まだ受けていません。<br>
-                状態：🚧 <b>工事中</b>です。<br>
+                状態：<b>推敲中・内容確定</b>です。細かい表現を直すことがあります。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-cherny-12/READER-ai-cherny-12.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>AI 協働状況のテスト：一人の repo の作業を、Claude Code を作った Boris Cherny の 12 項目に照らす <span class="reader-version" data-reader-version="1.002" title="版。直すたびに 0.001 上がります">ver. 1.002</span></h1>
+                <h1>AI 協働状況のテスト：一人の repo の作業を、Claude Code を作った Boris Cherny の 12 項目に照らす <span class="reader-version" data-reader-version="1.003" title="版。直すたびに 0.001 上がります">ver. 1.003</span></h1>
                 <p class="reader-subtitle">AI 協働のやり方：Boris Cherny の Claude Code の使い方を物差しにしたテスト</p>
             </header>
             <article class="reader-article prose-block">

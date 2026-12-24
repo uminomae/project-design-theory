@@ -23,7 +23,7 @@
 //            「Issue #N」「（#N）」「（探索：#N）」「pd#N」のような番号、knowledge/research/ の記録（EXPLORE・SURVEY・RR・PLAN・
 //            ANALYSIS・REVIEW・DRAFT・LOG）の md へのリンク。HTML の注記（<!-- -->）・script・style は外して見る。
 //            決まり：stance.md 2-7「公開ページから、作業の途中の Issue と、探索・調べの記録を、読者に指さない」（2026-11-26）。
-//   stage    読み物（pd/reader・cs/reader）の状態の印 pd-page-status が、検索に出すかどうかと JSON-LD に合うか。draft（工事中）は noindex、beta（随時更新中）は検索に出す。
+//   stage    読み物（pd/reader・cs/reader）の状態の印 pd-page-status が、検索に出すかどうかと JSON-LD に合うか。draft（工事中）は noindex、polish（推敲中・内容確定）と beta（随時更新中）は検索に出す。
 //            見るのは帯（.draft-banner）・「状態:」「Status:」・.reader-status-badge だけで、章の「🚧 工事中」は見ない。
 //            決まり：docs/rules/writing.md §6-7（2026-12-01）。
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
@@ -44,11 +44,11 @@ const ls = (rel, re) => (existsSync(join(ROOT, rel)) ? readdirSync(join(ROOT, re
 const results = {};
 
 // ---- stage
-// 基準は head の状態の印 pd-page-status（draft＝工事中・beta＝随時更新中。pd/knowledge/research/site-about/DESIGN-page-kinds.md §10.1 の段 2・2026-12-17）。
+// 基準は head の状態の印 pd-page-status（draft＝工事中・polish＝推敲中・内容確定・beta＝随時更新中。pd/knowledge/research/site-about/DESIGN-page-kinds.md §10.1 の段 2・2026-12-17）。
 // 印と帯の文の照らしは scripts/check-page-kinds.py が行い、ここでは印と noindex・JSON-LD を照らす。
 {
   const hits = [];
-  for (const f of [...ls('pd/reader', /\.html$/), ...ls('cs/reader', /\.html$/)]) {
+  for (const f of [...ls('pd/reader', /\.html$/), ...ls('pd/ai-collab', /\.html$/), ...ls('cs/reader', /\.html$/)]) {
     const html = read(f).replace(/<!--[\s\S]*?-->/g, ' ');
     if (/http-equiv="refresh"/.test(html)) continue;
     const st = [...html.matchAll(/<meta name="pd-page-status" content="([^"]*)">/g)].map((m) => m[1]);
@@ -57,15 +57,16 @@ const results = {};
     if (st.length !== 1) continue;
     const noindex = /<meta\s+name="robots"\s+content="[^"]*noindex/.test(html);
     // 検索の対象の外に置いたページ（data-scope="search-out"・2026-12-10）は、随時更新中のまま noindex にしてよい
+    const open = st[0] === 'beta' || st[0] === 'polish';
     const searchOut = /<meta\s+name="robots"[^>]*data-scope="search-out"/.test(html);
-    if (st[0] === 'beta' && noindex && !searchOut) hits.push(`${f}: noindex なのに状態の印が beta（随時更新中）`);
+    if (open && noindex && !searchOut) hits.push(`${f}: noindex なのに状態の印が ${st[0]}（検索に出す段）`);
     if (st[0] === 'draft' && !noindex) hits.push(`${f}: 検索に出るのに状態の印が draft（工事中）`);
-    // JSON-LD：beta は Published、draft は Published にしない
+    // JSON-LD：polish と beta は Published、draft は Published にしない
     const raw = [...read(f).matchAll(/"creativeWorkStatus":\s*"(\w+)"/g)].map((m) => m[1]);
-    if (st[0] === 'beta' && (raw.length === 0 || raw.some((s) => s !== 'Published'))) hits.push(`${f}: 状態の印が beta なのに JSON-LD が Published でない`);
+    if (open && (raw.length === 0 || raw.some((s) => s !== 'Published'))) hits.push(`${f}: 状態の印が ${st[0]} なのに JSON-LD が Published でない`);
     if (st[0] === 'draft' && raw.includes('Published')) hits.push(`${f}: 状態の印が draft なのに JSON-LD が Published`);
   }
-  results.stage = { title: '読み物の状態の印（draft＝noindex・beta＝検索に出す）と、noindex・JSON-LD の食い違い', unit: 'か所', total: hits.length, files: hits.map((h) => ({ file: h.split(': ')[0], n: 1, lines: [h] })) };
+  results.stage = { title: '読み物の状態の印（draft＝noindex・polish と beta＝検索に出す）と、noindex・JSON-LD の食い違い', unit: 'か所', total: hits.length, files: hits.map((h) => ({ file: h.split(': ')[0], n: 1, lines: [h] })) };
 }
 
 // ---- names

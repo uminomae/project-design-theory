@@ -1,6 +1,6 @@
 # AI 協働状況のテスト：一人の repo の作業を、Claude Code を作った Boris Cherny の 12 項目に照らす
 
-<!--分類「AI 協働のやり方」のノート（カテゴリ テスト・2026-12-24）。見本は ai-10x-2027。pjdhiro の依頼で Claude が書いた。本人の言葉と見方は入れていない。初めて読者に出すかは pjdhiro が決める-->
+<!--分類「AI 協働のやり方」のノート（カテゴリ テスト・2026-12-24）。見本は ai-10x-2027。pjdhiro の依頼で Claude が書いた。本人の言葉と見方は入れていない-->
 
 <div class="reader-lead glow-card" id="bc-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が、Claude Code を作った Boris Cherny の使い方の 12 項目を、AI と作るこのサイトの repo（ファイルと履歴の置き場）に当てて、確かめた結果を示しています。</p>
