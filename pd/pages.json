@@ -3922,7 +3922,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.023",
+   "version": "1.024",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html"
@@ -6831,7 +6831,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "beta",
-   "version": "1.083",
+   "version": "1.084",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -6851,7 +6851,6 @@
     "https://uminomae.github.io/project-design-theory/reader/ldd-love.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-interpersonal.html",
-    "https://uminomae.github.io/project-design-theory/reader/saintification.html",
     "https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html",
     "https://uminomae.github.io/project-design-theory/reader/survival-trust-signals.html",
     "https://uminomae.github.io/project-design-theory/reader/trust.html"
@@ -7002,41 +7001,34 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/saintification.html",
    "path": "pd/reader/saintification.html",
-   "title": "「聖人」の論文をヒントに、似た動きを探す | Project Design",
+   "title": "良い意味だけが残った言葉を集める | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
    "ditaType": "reference",
    "status": "draft",
-   "version": "1.003",
+   "version": "1.004",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/good-self-destruction.html",
-    "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings.html",
-    "https://uminomae.github.io/project-design-theory/reader/leadership.html",
-    "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html",
-    "https://uminomae.github.io/project-design-theory/reader/trust.html"
+    "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings.html"
    ],
    "adapts": {
     "hub": "聖人化",
     "members": [
      "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation.html",
-     "道徳化（ロジン）",
-     "道徳化された合理性（ストールら 2016）",
-     "天職への畏れ（Ettarh 2018）",
-     "https://uminomae.github.io/project-design-theory/reader/leadership.html",
-     "組織の防衛（アージリス 1987）",
-     "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html",
-     "ハロー効果（ソーンダイク 1920）",
-     "理想化（フロイト 1914）",
-     "概念の広がり（ハスラムら 2021）"
+     "カリスマ（ウェーバー 1922）",
+     "レジリエンス（ホリング 1973）",
+     "創造性（クロプリー 2010）",
+     "社会関係資本（ポルテスとランドルト 1996）",
+     "メリトクラシー（ヤング 1958）",
+     "イノベーション（ゴダン 2014）"
     ],
     "ground": {
      "kind": "same-form",
-     "note": "動機・考え方・職業・人の評定・言葉の範囲という別々の所に、一つの良さや意味がもとの所を越えて広がる形が重なって見える"
+     "note": "心理・政治・生態・社会・経済という別々の所の言葉に、もとの意味から良い所だけが残る変わり方が重なって見える"
     }
    }
   },
@@ -8286,6 +8278,7 @@
     "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-interpersonal.html",
     "https://uminomae.github.io/project-design-theory/reader/reading-directions.html",
+    "https://uminomae.github.io/project-design-theory/reader/saintification.html",
     "https://uminomae.github.io/project-design-theory/reader/shadow.html",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html",
     "https://uminomae.github.io/project-design-theory/reader/site-c4.html",

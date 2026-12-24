@@ -4,34 +4,31 @@
 <text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
 <text x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">聖人化</text>
 <line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
-<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">元の論は、何を言っているか()</text>
-<text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">聖人化の言葉では、こう読む()</text>
-<text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">重ならない所()</text>
+<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">もとは、何を指していたか()</text>
+<text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">どう良い言葉になったか()</text>
+<text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">良い意味だけにすると、何が見えなくなるか()</text>
 <path d="M600.0,220 L600.0,542.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
 <path d="M540.0,302.0 L600.0,302.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
 <rect x="220.0" y="274" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="380.0" y="309" font-size="18" text-anchor="middle" fill="#0f172a">道徳化</text>
+<text x="380.0" y="309" font-size="18" text-anchor="middle" fill="#0f172a">内発的動機</text>
 <path d="M660.0,302.0 L600.0,302.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
 <rect x="660.0" y="274" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="820.0" y="309" font-size="18" text-anchor="middle" fill="#0f172a">道徳化された合理性</text>
+<text x="820.0" y="309" font-size="18" text-anchor="middle" fill="#0f172a">カリスマ</text>
 <path d="M540.0,382.0 L600.0,382.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
 <rect x="220.0" y="354" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="380.0" y="389" font-size="18" text-anchor="middle" fill="#0f172a">天職への畏れ</text>
+<text x="380.0" y="389" font-size="18" text-anchor="middle" fill="#0f172a">レジリエンス</text>
 <path d="M660.0,382.0 L600.0,382.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
 <rect x="660.0" y="354" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="820.0" y="389" font-size="18" text-anchor="middle" fill="#0f172a">リーダーシップの定義</text>
+<text x="820.0" y="389" font-size="18" text-anchor="middle" fill="#0f172a">創造性</text>
 <path d="M540.0,462.0 L600.0,462.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
 <rect x="220.0" y="434" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="380.0" y="469" font-size="18" text-anchor="middle" fill="#0f172a">組織の防衛</text>
+<text x="380.0" y="469" font-size="18" text-anchor="middle" fill="#0f172a">社会関係資本</text>
 <path d="M660.0,462.0 L600.0,462.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
 <rect x="660.0" y="434" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="820.0" y="469" font-size="18" text-anchor="middle" fill="#0f172a">ハロー効果</text>
+<text x="820.0" y="469" font-size="18" text-anchor="middle" fill="#0f172a">メリトクラシー</text>
 <path d="M540.0,542.0 L600.0,542.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
 <rect x="220.0" y="514" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="380.0" y="549" font-size="18" text-anchor="middle" fill="#0f172a">理想化</text>
-<path d="M660.0,542.0 L600.0,542.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="660.0" y="514" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="820.0" y="549" font-size="18" text-anchor="middle" fill="#0f172a">概念の広がり</text>
+<text x="380.0" y="549" font-size="18" text-anchor="middle" fill="#0f172a">イノベーション</text>
 <path d="M590.0,220 L600.0,204 L610.0,220 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
 <text x="600.0" y="614" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、それぞれの見方の章</text>
 </svg>
