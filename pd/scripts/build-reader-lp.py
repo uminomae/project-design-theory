@@ -1345,6 +1345,13 @@ PAGES = [
         "flow",
     ),
     (
+        # プロジェクトのガイドは、心の側をどこまで書いているか（工事中・アダプタ）。四つのガイドの言葉と「心理的安全性とは」をつなぐ（2026-12-24・#291）
+        ROOT / "knowledge/research/guides-mind/READER-guides-mind.md",
+        ROOT / "scripts/reader-guides-mind-template.html",
+        ROOT / "reader/guides-mind.html",
+        "flow",
+    ),
+    (
         # 共感を、人間関係のスキルの四つの段で読む（工事中・アダプタ）。概念ページ「共感とは」と人間関係のスキルの定義をつなぐ（2026-12-22）
         ROOT / "knowledge/research/empathy/READER-empathy-interpersonal.md",
         ROOT / "scripts/reader-empathy-interpersonal-template.html",

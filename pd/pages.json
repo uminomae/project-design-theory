@@ -108,6 +108,7 @@
     "https://uminomae.github.io/project-design-theory/reader/good-self-destruction.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-love.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-well.html",
+    "https://uminomae.github.io/project-design-theory/reader/guides-mind.html",
     "https://uminomae.github.io/project-design-theory/reader/heart-sutra.html",
     "https://uminomae.github.io/project-design-theory/reader/holding.html",
     "https://uminomae.github.io/project-design-theory/reader/human-information-processing.html",
@@ -3424,6 +3425,44 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/guides-mind.html",
+   "path": "pd/reader/guides-mind.html",
+   "title": "プロジェクトのガイドは、心の側をどこまで書いているか | Project Design",
+   "lang": "ja",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "concept",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
+    "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/protected-holes.html",
+    "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html",
+    "https://uminomae.github.io/project-design-theory/reader/trust.html"
+   ],
+   "adapts": {
+    "hub": "心の側をどこまで書いているか",
+    "members": [
+     "Disciplined Agile（PMI）",
+     "ICB4（IPMA）",
+     "Praxis Framework",
+     "Essence（OMG）",
+     "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html"
+    ],
+    "ground": {
+     "kind": "same-object",
+     "note": "ガイドと「心理的安全性とは」は、仕事の場で人が意見や誤りを言えるかどうかという同じことを語り、ガイドは場の条件と振る舞い方を、このサイトは恐れと守りのしくみを見ている、と読む"
+    }
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/heart-sutra.html",
    "path": "pd/reader/heart-sutra.html",
    "title": "般若心経とは | Project Design",
@@ -5633,7 +5672,7 @@
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.043",
+   "version": "1.044",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html"
@@ -5725,6 +5764,7 @@
     "https://uminomae.github.io/project-design-theory/reader/good-self-destruction.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-love.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-well.html",
+    "https://uminomae.github.io/project-design-theory/reader/guides-mind.html",
     "https://uminomae.github.io/project-design-theory/reader/heart-sutra.html",
     "https://uminomae.github.io/project-design-theory/reader/holding.html",
     "https://uminomae.github.io/project-design-theory/reader/human-information-processing.html",
@@ -7764,6 +7804,7 @@
     "https://uminomae.github.io/project-design-theory/reader/good-self-destruction.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-love.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-well.html",
+    "https://uminomae.github.io/project-design-theory/reader/guides-mind.html",
     "https://uminomae.github.io/project-design-theory/reader/heart-sutra.html",
     "https://uminomae.github.io/project-design-theory/reader/holding.html",
     "https://uminomae.github.io/project-design-theory/reader/human-information-processing.html",
@@ -8153,6 +8194,7 @@
     "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality.html",
     "https://uminomae.github.io/project-design-theory/reader/fear-stages-use.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-well.html",
+    "https://uminomae.github.io/project-design-theory/reader/guides-mind.html",
     "https://uminomae.github.io/project-design-theory/reader/heart-sutra.html",
     "https://uminomae.github.io/project-design-theory/reader/human-information-processing.html",
     "https://uminomae.github.io/project-design-theory/reader/influences-management.html",

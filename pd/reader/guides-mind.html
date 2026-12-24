@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/guides-mind.html を直接編集しないでください。
+  正本:   knowledge/research/guides-mind/READER-guides-mind.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「プロジェクトのガイドは、心の側をどこまで書いているか」のページです（工事中）。四つのガイド（Disciplined Agile・ICB4・Praxis Framework・Essence）の本文を読み、心の側の言葉がどの深さ（名前だけ・短い定義・場の条件や振る舞い方・心のしくみ）まで書かれているかを並べ、このサイトの「心理的安全性とは」（psychological-safety.html）の読みにつなぐ。Disciplined Agile は短い定義と四つの手立て、ICB4 は語を使わずに条件と行動の指標、Praxis は変革の頁に語の名前だけと、恐れや弱みを因として書く論の紹介、Essence は着いた状態の確かめ項目。「見当たらない」は、読んだ範囲のこと。深さの違いは良し悪しの順ではない。受け取り違いの章は推測。
+  使いどき：ガイドの中の「心理的安全性」「信頼」が、どの意味で、どこまで書かれているかを確かめるとき。ガイドの優劣を決める根拠には使わない。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="adapter">
+    <meta name="pd-dita-type" content="concept">
+    <meta name="pd-dita-note" content="読む：四つのガイドの心の側の言葉を、書かれた深さの表で並べ、「心理的安全性とは」の読みにつなぐ説明。読み手が何かを行う形ではない">
+    <meta name="pd-adapts-hub" content="心の側をどこまで書いているか">
+    <meta name="pd-adapts-members" content="Disciplined Agile（PMI） | ICB4（IPMA） | Praxis Framework | Essence（OMG） | reader/psychological-safety.html">
+    <meta name="pd-adapts-ground" content="same-object | ガイドと「心理的安全性とは」は、仕事の場で人が意見や誤りを言えるかどうかという同じことを語り、ガイドは場の条件と振る舞い方を、このサイトは恐れと守りのしくみを見ている、と読む">
+    <title>プロジェクトのガイドは、心の側をどこまで書いているか | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/guides-mind.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="プロジェクトの進め方のガイドが、心理的安全性・信頼・恐れのような心の側のことを、どの言葉で、どこまで書いているかを読み比べるページ。Disciplined Agile・ICB4・Praxis Framework・Essence の本文を読み、名前だけ・短い定義・場の条件や振る舞い方・心のしくみの四つの深さで並べる。「心理的安全性とは」の読みと合う所を先に見て、恐れや守りのしくみなど、書かれ方が違う所と、起きるかもしれない受け取り違いを置く。">
+    <meta property="og:title" content="プロジェクトのガイドは、心の側をどこまで書いているか">
+    <meta property="og:description" content="プロジェクトの進め方のガイドが、心理的安全性・信頼・恐れのような心の側のことを、どの言葉で、どこまで書いているかを読み比べるページ。Disciplined Agile・ICB4・Praxis Framework・Essence の本文を読み、名前だけ・短い定義・場の条件や振る舞い方・心のしくみの四つの深さで並べる。「心理的安全性とは」の読みと合う所を先に見て、恐れや守りのしくみなど、書かれ方が違う所と、起きるかもしれない受け取り違いを置く。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/guides-mind.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="プロジェクトのガイドは、心の側をどこまで書いているか">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-24">
+    <meta property="article:modified_time" content="2026-12-24">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "プロジェクトのガイドは、心の側をどこまで書いているか",
+          "description": "プロジェクトの進め方のガイドが、心理的安全性・信頼・恐れのような心の側のことを、どの言葉で、どこまで書いているかを読み比べるページ。Disciplined Agile・ICB4・Praxis Framework・Essence の本文を読み、名前だけ・短い定義・場の条件や振る舞い方・心のしくみの四つの深さで並べる。「心理的安全性とは」の読みと合う所を先に見て、恐れや守りのしくみなど、書かれ方が違う所と、起きるかもしれない受け取り違いを置く。",
+          "keywords": "心理的安全性, psychological safety, プロジェクトマネジメント, Disciplined Agile, ICB4, Praxis Framework, Essence, 信頼, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/guides-mind.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/guides-mind.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-24",
+          "dateModified": "2026-12-24",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "心理的安全性"}, {"@type": "Thing", "name": "プロジェクトマネジメントのガイド"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。問いを出した"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「プロジェクトのガイドは、心の側をどこまで書いているか」のページです（工事中）。プロジェクトの進め方のガイドが、心理的安全性・信頼・恐れのような心の側のことを、どの言葉で、どこまで書いているかを読み比べるページ。Disciplined Agile・ICB4・Praxis Framework・Essence の本文を読み、名前だけ・短い定義・場の条件や振る舞い方・心のしくみの四つの深さで並べる。「心理的安全性とは」の読みと合う所を先に見て、恐れや守りのしくみなど、書かれ方が違う所と、起きるかもしれない受け取り違いを置く。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/guides-mind/READER-guides-mind.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>プロジェクトのガイドは、心の側をどこまで書いているか <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">心理的安全性などの言葉を、四つのガイドで読む</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="gm-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の問いに Claude が四つのガイドの本文を読んで答え、ガイドが心の側に使う言葉と「心理的安全性とは」をつなぎ、書かれた深さを読み比べています。</p>
+<p>問い：プロジェクトのガイドは、心理的安全性のような心の側のことを、どこまで書いているのでしょうか。</p>
+<p>今のところの答え：読んだ範囲では、どんな場が要るかと、どう振る舞うかまでが書かれ、恐れや守りがなぜ起きるかは見当たりませんでした。</p>
+<p>骨格：四つのガイドの書き方を表と章で見て、「心理的安全性とは」と合う所、書かれ方が違う所、起きるかもしれない受け取り違いへ進みます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>プロジェクトの進め方のガイドには、「心理的安全性」や「信頼」「対立への恐れ」のような言葉が出てきます。その言葉は、名前だけ置かれているのでしょうか。意味や、振る舞い方や、なぜそうなるのかまで書かれているのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>読んだのは、Disciplined Agile・ICB4・Praxis Framework・Essence の四つです。書かれた深さは、ガイドごとに違いました。Disciplined Agile は、心理的安全性を短く定義し、育てる手立てを挙げています。ICB4 は、この語を使わずに、意見を言える場の条件と、行動の指標を書いています。Praxis は、変革の頁に語を一度置き、恐れや弱みを、対立やチームのつまずきの因として書いています。Essence は、チームが着いた状態を確かめる項目に、信頼と率直さを置いています。</p>
+<p>「心理的安全性とは」の読みとは、罰せられないことだけで終わらせない所や、信頼を土台に置く所が合います。恐れや守りがなぜ起きるか、途中でどう揺れるか、受け取る人によって何が違うかは、読んだ範囲では見当たりませんでした。</p>
+</div>
+
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>「心理的安全性」の語が出てきたら、どのガイドの語かを先に確かめてください。Disciplined Agile では、自分を出しても地位・経歴・自尊に悪い結果が及ぶ恐れが無いこと、という定義です。Praxis の変革の頁では、定義の無い名前です。ICB4 には、読んだ範囲でこの語は無く、近いことを、退けられず、罰せられず、笑われずに意見を言える信頼の雰囲気として書いています。</li><li>「見当たらない」は、このページで読んだ範囲のことです。ガイドの全体に無い、とは読まないでください。読んだ範囲は、終わりの「出典」にあります。</li><li>深さの違いは、良し悪しの順ではありません。ガイドを選ぶ点数に使わないでください。</li><li>場の条件や振る舞い方が要るときはガイドを、なぜ言えないのかを考えるときは「<a href="psychological-safety.html">心理的安全性とは</a>」「<a href="anxiety.html">不安とは</a>」「<a href="defense-mechanisms.html">心理的防衛機制とは</a>」を引いてください。</li><li>章「起きるかもしれない受け取り違い」は推測です。実際にそう受け取られているという根拠には使わないでください。</li></ul></details>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="四つのガイドはどの言葉でどこまで書いているか" open><summary><h2 class="sec-h2">四つのガイドは、どの言葉で、どこまで書いているか</h2></summary><div class="secbody">
+
+
+<p>たとえば、会議で「心理的安全性を高めましょう」と言われても、次に何をすればよいかは、その言葉だけでは分かりません。ガイドを開くと、同じ言葉でも、書かれている深さが違います。</p>
+<p><a id="gm-depth"></a>書かれた深さを、四つに分けて見ます。言葉の名前だけを置くもの。短い定義を書くもの。場の条件や、振る舞い方を書くもの。なぜそうなるのかという、心のしくみを書くもの。この分け方はこのページが置いたもので、深いほど良いという順ではありません。ガイドは、読む人が仕事で使えるように書かれています。</p>
+<p><a id="gm-across"></a>下の表は、四つのガイドを、同じ四つの問いで並べたものです。並べたのは、本文を読んだガイドだけです。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>ガイド</th>
+<th>どの言葉で書いているか</th>
+<th>どこまで書いているか</th>
+<th>読んだ範囲で見当たらないもの</th>
+<th>このサイトで続けて読む所</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="ガイド">Disciplined Agile（PMI）</td>
+<td data-label="どの言葉で書いているか">「心理的安全性」。<br>約束と権利の頁に置く。</td>
+<td data-label="どこまで書いているか">短い定義と、振る舞い方。</td>
+<td data-label="読んだ範囲で見当たらないもの">恐れがなぜ起きるか。<br>途中の揺れ。<br>受け取る人による違い。</td>
+<td data-label="このサイトで続けて読む所"><a href="psychological-safety.html#シャイン1995-年の二つの不安">シャインの二つの不安</a><br><a href="psychological-safety.html#心は自分を守るしくみを持っている">心は、自分を守るしくみを持っている</a></td>
+</tr>
+<tr>
+<td data-label="ガイド">ICB4（IPMA）</td>
+<td data-label="どの言葉で書いているか">「信頼の雰囲気」「率直な伝え合い」。<br>「心理的安全性」の語は、読んだ章には無い。</td>
+<td data-label="どこまで書いているか">場の条件と、行動の指標。</td>
+<td data-label="読んだ範囲で見当たらないもの">退けられることを、なぜ恐れるか。<br>守りがどう働くか。</td>
+<td data-label="このサイトで続けて読む所"><a href="psychological-safety.html#エドモンドソン1999-年のチームの定義">エドモンドソンのチームの定義</a><br><a href="emotional-processing.html">感情処理とは</a></td>
+</tr>
+<tr>
+<td data-label="ガイド">Praxis Framework</td>
+<td data-label="どの言葉で書いているか">「心理的安全性」は、変革の頁に一度。<br>ほかに「恐れ」「弱み」「責める文化」。</td>
+<td data-label="どこまで書いているか">「心理的安全性」は名前だけ。<br>恐れや弱みは、対立やつまずきの因として。</td>
+<td data-label="読んだ範囲で見当たらないもの">心理的安全性の定義。<br>心の守りのしくみ。</td>
+<td data-label="このサイトで続けて読む所"><a href="psychological-safety.html#ps-trust-levels">信頼と心理的安全性は、どう違うのか</a><br><a href="protected-holes.html">恐れの種類とは</a></td>
+</tr>
+<tr>
+<td data-label="ガイド">Essence（OMG）</td>
+<td data-label="どの言葉で書いているか">「信頼」「開かれて率直」。</td>
+<td data-label="どこまで書いているか">着いた状態を確かめる項目。</td>
+<td data-label="読んだ範囲で見当たらないもの">その状態への道。<br>それを妨げるもの。</td>
+<td data-label="このサイトで続けて読む所"><a href="trust.html">信頼とは</a><br><a href="psychological-safety.html#心理的安全性の段階">心理的安全性の段階</a></td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details id="fig-guides-mind-uml-props" data-peek hidden><summary>四つのガイドをつなぐ図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（«interface» と、それを満たす Realization）</li>
+<li>ページの種類（ナレッジタイプ）：アダプタ（adapter）</li>
+<li>約束（«interface»）の名：「心の側をどこまで書いているか」</li>
+<li>操作：「どの言葉で書いているか」「どこまで書いているか」「読んだ範囲で見当たらないもの」「このサイトで続けて読む所」</li>
+<li>約束を満たすもの：「Disciplined Agile」「ICB4」「Praxis Framework」「Essence」</li>
+<li>読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>四つのガイドをつなぐ図</b> <a class="info-i" href="#fig-guides-mind-uml-props" aria-label="四つのガイドをつなぐ図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-guides-mind-uml" data-zoom data-zoom-title="四つのガイドをつなぐ図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 490" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» 心の側をどこまで書いているかの図。操作は四つ：どの言葉で書いているか・どこまで書いているか・読んだ範囲で見当たらないもの・このサイトで続けて読む所。Disciplined Agile（PMI）・ICB4（IPMA）・Praxis Framework・Essence（OMG）の四つが、それぞれ点線と白い三角で、この約束を満たす。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="380" y="20" width="440" height="220" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
+<text x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">心の側をどこまで書いているか</text>
+<line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
+<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">どの言葉で書いているか()</text>
+<text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">どこまで書いているか()</text>
+<text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">読んだ範囲で見当たらないもの()</text>
+<text x="398" y="224" font-size="18" text-anchor="start" fill="#0f172a">このサイトで続けて読む所()</text>
+<path d="M165.0,370 L600.0,256" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="40.0" y="370" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="165.0" y="405" font-size="18" text-anchor="middle" fill="#0f172a">Disciplined Agile</text>
+<path d="M455.0,370 L600.0,256" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="330.0" y="370" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="455.0" y="405" font-size="18" text-anchor="middle" fill="#0f172a">ICB4</text>
+<path d="M745.0,370 L600.0,256" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="620.0" y="370" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745.0" y="405" font-size="18" text-anchor="middle" fill="#0f172a">Praxis Framework</text>
+<path d="M1035.0,370 L600.0,256" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="910.0" y="370" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1035.0" y="405" font-size="18" text-anchor="middle" fill="#0f172a">Essence</text>
+<path d="M590.0,256 L600.0,240 L610.0,256 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="600.0" y="470" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。下の箱は、それぞれの見方の章</text>
+</svg>
+<figcaption>四つのガイドに同じ問いを当てる約束と、それを満たすガイド（表から描いた図）</figcaption>
+</figure>
+
+<p>表を縦に読むと、四つのガイドは、どんな場が要るか、どう振る舞うか、どうなれば着いたと言えるかを、それぞれの形で書いています。</p>
+<details class="acc"><summary>注 — 「見当たらない」の範囲</summary>
+
+<p>ICB4 は、人の力を扱う章の十の要素を通して読みました。Disciplined Agile と Praxis は、人に関わる頁を選んで読みました。Essence は、チームの状態と、率いる力の項目を読みました。どのガイドも、全体を読んだわけではありません。</p>
+</details>
+
+</div></details><details class="sec" id="四つのガイドを一つずつ見る" open><summary><h2 class="sec-h2">四つのガイドを、一つずつ見る</h2></summary><div class="secbody">
+
+
+<p><a id="gm-each"></a>表の中身を、ガイドごとに、どの場面で書かれているかと一緒に見ます。</p>
+<h3 id="disciplined-agile">Disciplined Agile</h3>
+<p>PMI が出している、進め方をチームが選ぶためのガイドです。チームの約束の一番目に、心理的安全性を、多様性と一組で置いています。定義は、自分を出しても、地位や経歴や自尊に悪い結果が及ぶ恐れが無いこと、です。仕事の場で自分らしく居られること、とも言い添えています。</p>
+<p>育てる手立てには、敬う、謙虚である、倫理的で信頼に足る、失敗しても安全にする、の四つを挙げます。メンバーの権利の頁では、からかわれたり、あざけられたりせずに意見を出せると、誰もが感じられることを求めています。定義の出どころは、頁には書かれていません。</p>
+<h3 id="icb4">ICB4</h3>
+<p>IPMA が出している、プロジェクトに関わる人の力の一覧です。読んだ章に「心理的安全性」の語はありません。近いことは、率直な伝え合いを育てる力の所に出てきます。考えや意見を、退けられず、罰せられず、笑われずに言える、信頼の雰囲気が要る、という条件です。</p>
+<p>続けて、その場を作る人の行動が、指標として並びます。たとえば、感情や意見が、いつ、どこで、どう歓迎されるかをはっきりさせることです。自分の感情に気づくこと、相手の感情に気づいて応じることも、力に数えています。</p>
+<h3 id="praxis-framework">Praxis Framework</h3>
+<p>知識と方法を、無料で公開しているガイドです。「心理的安全性」は、変革の管理の頁に一度出てきます。変わることの痛みに向き合うために、影響を受ける人に要るものとして、支えや訓練と並んでいます。定義はありません。</p>
+<p>心の側のことは、ほかの頁にも分かれて出てきます。対立の頁は、食い違いの因の一つに、ストレスや恐れや不確かさを挙げます。任せることの頁は、誤りを許さない「責める文化」が、責任を引き受けたがらなくさせると書いています。チームのつまずきの論として、レンシオーニの五つの型も紹介しています。</p>
+<h3 id="essence">Essence</h3>
+<p>OMG が出している、ソフトウェア開発の進め方を書き表すための標準です。チームがいまどの状態にあるかを、項目で確かめます。協力している状態の項目に、伝え合いが開かれて率直であることと、互いを知り、信頼していることがあります。その状態へどう進むかは、使うチームが選ぶ進め方に任されているのかもしれません。</p>
+</div></details><details class="sec" id="心理的安全性とはの読みと合う所" open><summary><h2 class="sec-h2">「心理的安全性とは」の読みと、合う所</h2></summary><div class="secbody">
+
+
+<p><a id="gm-fit"></a>「<a href="psychological-safety.html">心理的安全性とは</a>」は、原典をたどって、この言葉を解説したページです。ガイドの書き方と重ねると、四つの所が合います。</p>
+<h3 id="罰せられないことだけで終わらせない">罰せられないことだけで、終わらせない</h3>
+<p>エドモンドソンの 1999 年の定義は、発言した人に、気まずい思いをさせない、拒まない、罰しない、という三つを並べています。ICB4 の、退けられず、罰せられず、笑われずに言える雰囲気は、この三つとよく似ています。Disciplined Agile の権利の頁も、からかわれたり、あざけられたりせずに意見を出せることを書いています。</p>
+<h3 id="自分が保てるという一人の感じから書く">自分が保てるという、一人の感じから書く</h3>
+<p>シャインは 1995 年、心理的安全を、新しいことを学んでも、自分らしさや、できるという感覚を失わずに済む感じとして書きました。Disciplined Agile の定義も、自分を出しても自尊が損なわれないこと、と一人の側から書いています。</p>
+<h3 id="信頼を土台に置く">信頼を土台に置く</h3>
+<p>1999 年の定義は、安全だという確信が、互いの尊重と信頼から生まれる、としています。Disciplined Agile は、信頼できる相手となら、安心して働き、関わり合える、と書いています。ICB4 は、言うことと行いのそろった人柄が、ほかの人が安全だと感じる信頼の場を生む、と書いています。</p>
+<h3 id="失敗や変わる痛みの場面に置く">失敗や、変わる痛みの場面に置く</h3>
+<p>シャインが挙げた手立ての例には、誤りが恐れられずに受け入れられる練習の場があります。Disciplined Agile の「失敗しても安全にする」と、ICB4 の、誤りとその人に建設的に向き合うという指標は、この手立てと重なります。Praxis が心理的安全性の語を置いたのは、変わることの痛みに向き合う所でした。シャインがこの語を使ったのも、人や組織が変わる場面です。</p>
+</div></details><details class="sec" id="書かれ方が違う所" open><summary><h2 class="sec-h2">書かれ方が違う所</h2></summary><div class="secbody">
+
+
+<p><a id="gm-gap"></a>ガイドは、場の条件と、振る舞い方と、着いた状態を書いています。「心理的安全性とは」は、その手前で心に何が起きているかを、おもに書いています。二つは、同じことの別の所を見ているのかもしれません。違いは、三つの所に出ています。</p>
+<h3 id="恐れはなぜ起きるのか">恐れは、なぜ起きるのか</h3>
+<p>Praxis は、恐れや弱みを、因の名前として挙げています。信頼が無いと、人は誤りや弱みを認めたがらない、という論も紹介しています。認めると何を失うと感じるのか、までは書かれていません。「心理的安全性とは」は、力や自尊、ときには自分らしさまで失うのではないか、という<a href="psychological-safety.html#シャイン1995-年の二つの不安">学ぶ不安</a>と、そこから<a href="psychological-safety.html#心は自分を守るしくみを持っている">心を守る動き</a>を書いています。</p>
+<h3 id="途中でどう揺れるのか">途中で、どう揺れるのか</h3>
+<p>Praxis は、成果を出しているチームが、ぶつかり合う段へ戻ることがある、というチームの段階の論を載せています。心理的安全性そのものが、時間の中でどう上がり下がりするかは、四つのガイドの読んだ範囲には見当たりませんでした。「心理的安全性とは」は、61 の学生チームで、始めから終わりにかけて下がった<a href="psychological-safety.html#心理的安全性の段階">研究</a>を引いています。</p>
+<h3 id="受け取る人によって何が違うのか">受け取る人によって、何が違うのか</h3>
+<p>ICB4 は、人の経験が見方を左右すると書き、任せる仕事の大きさを、相手の成熟に合わせるとしています。成熟の中身を段階に分けた記述は、読んだ章には見当たりませんでした。Praxis は、率い方を、相手の力量と、意欲や自信の無さに合わせる論を載せています。同じ呼びかけの聞こえ方が人によって違うことは、どちらの読んだ範囲にも見当たりませんでした。「心理的安全性とは」は、何が脅威に見えるかが、<a href="psychological-safety.html#ps-stage-table">自我の発達段階</a>によって違うという記述をもとに、同じ呼びかけがどう聞こえるかを推測しています。</p>
+</div></details><details class="sec" id="起きるかもしれない受け取り違い" open><summary><h2 class="sec-h2">起きるかもしれない受け取り違い</h2></summary><div class="secbody">
+
+
+<p><a id="gm-misread"></a>ここに書くのは推測です。ガイドを読んだ人が、実際にどう受け取っているかは確かめていません。書かれ方から見て、次の三つが起きるかもしれません。</p>
+<ul>
+<li><strong>優しくすることだと受け取る</strong>：Disciplined Agile の手立ては、敬う、謙虚である、と人柄の言葉から始まります。言いにくいことを言わないのが敬うことだ、と読まれると、アージリスが、学ぶことを妨げると書いた<a href="psychological-safety.html#優しくすること厳しさが無いことという受け取り方">優しさ</a>に近づきます。</li>
+<li><strong>自分が守られることだと受け取る</strong>：「自分らしく居られる」の所だけを読むと、<a href="psychological-safety.html#自分の安心安全のことという受け取り方">自分の安心のこと</a>になりえます。同じガイドは、権利の隣に責任を並べています。</li>
+<li><strong>項目を満たせば着いたと受け取る</strong>：指標や確かめ項目は、見える所を書いたものです。率直に話しているように見えても、言えずにいることは、項目からは分かりません。</li>
+</ul>
+<p>ガイドの側にも、行き過ぎを止める書き方があります。Disciplined Agile のふりかえりの頁は、責めない場にすることと、良くする気の無い不平を長く続けさせないことを、並べて書いています。ICB4 は、意見や感情を、いつ、どう言ってよいかをはっきりさせる、としています。</p>
+<p>ガイドの指標でうまくいかないときは、守りが働いているのかもしれません。そのときは「<a href="anxiety.html">不安とは</a>」と「<a href="defense-mechanisms.html">心理的防衛機制とは</a>」が、続きを考える手がかりになります。進め方の側から考えるなら「<a href="method-stages.html">メンバーの自我の発達段階から、進め方をデザインする</a>」があります。</p>
+</div></details><details class="sec" id="保持論点"><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+<ul>
+<li>恐れや守りのしくみを知ることは、ガイドの指標を使う人の振る舞いを、どう変えるのか。</li>
+</ul>
+</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+<p><a id="gm-method"></a>このページは、pjdhiro の問いに、Claude が四つのガイドの本文を読んで書いたものです。深さの四つの分け方、表の並べ方、「心理的安全性とは」との重ね方は、Claude の読みです。英語とドイツ語からの訳も、Claude のものです。</p>
+</div></details><details class="sec" id="出典" open><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+
+
+<p><a id="gm-sources"></a>ガイドごとに、読んだ範囲を添えます。どれも 2026-12-24 に読みました。</p>
+<ul>
+<li><strong>Disciplined Agile</strong>：PMI「<a href="https://web.archive.org/web/20261016001028/https://www.pmi.org/disciplined-agile/mindset/promises/safety">Promise: Create Psychological Safety and Embrace Diversity</a>」（定義と四つの手立て）・「<a href="https://web.archive.org/web/20260813040403/https://www.pmi.org/disciplined-agile/mindset/promises">Promises</a>」（約束の並び）・「<a href="https://web.archive.org/web/20240823010833/https://www.pmi.org/disciplined-agile/people/rights-and-responsibilities">Rights and Responsibilities</a>」（安全な環境の権利と、責任）・「<a href="https://web.archive.org/web/20250207025120/https://www.pmi.org/disciplined-agile/agile-coach/practice-iteration-retrospective-facilitation">Iteration Retrospective Facilitation</a>」（ふりかえり）（どれも Wayback の記録で、頁の全文。書籍ではなく、公式サイトの頁を読んだ）</li>
+<li><strong>ICB4</strong>：IPMA「<a href="https://web.archive.org/web/20240605234954/https://www.gpm-ipma.de/fileadmin/user_upload/ICB4_Projektmanagement.pdf">Individual Competence Baseline für Projektmanagement, Version 4.0</a>」（GPM が出したドイツ語版を、Wayback の 2024-06-05 の記録で確認。「人」の章の十の要素 pp.66〜104。感情に気づく p.66、経験と見方 p.67、人柄と安全の感じ p.70、率直な伝え合い pp.74〜75、共感 p.79、成熟に合わせて任せる p.87、誤り p.88）</li>
+<li><strong>Praxis Framework</strong>：「<a href="https://www.praxisframework.org/en/knowledge/change-management">Change management</a>」（変わる痛みと心理的安全性）・「<a href="https://www.praxisframework.org/en/knowledge/conflict-management">Conflict management</a>」（因としての恐れ）・「<a href="https://www.praxisframework.org/en/knowledge/delegation">Delegation</a>」（責める文化）・「<a href="https://www.praxisframework.org/en/library/lencioni">Lencioni</a>」（信頼と弱み）・「<a href="https://www.praxisframework.org/en/library/hersey-and-blanchard">Hersey and Blanchard</a>」（相手に合わせた率い方）・「<a href="https://www.praxisframework.org/en/library/tuckman">Tuckman</a>」（段の戻り）と、チームワーク・率いること・伝え合いなど、人に関わる頁（CC BY-SA 4.0）</li>
+<li><strong>Essence</strong>：Object Management Group (2018)「<a href="https://web.archive.org/web/20260501192535/https://www.omg.org/spec/Essence/1.2/PDF">Essence – Kernel and Language for Software Engineering Methods, Version 1.2</a>」（Wayback の 2026-05-01 の記録で確認。チームの状態の項目 pp.49〜53、率いる力 pp.63〜64）</li>
+<li><strong>エドモンドソン・シャイン・61 のチームの研究</strong>：「<a href="psychological-safety.html">心理的安全性とは</a>」の、それぞれの章の出典にあります。</li>
+</ul>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="psychological-safety.html">心理的安全性とは</a> ・
+                <a href="method-design.html">プロジェクトの進め方をデザインする</a> ・
+                <a href="method-stages.html">メンバーの自我の発達段階から、進め方をデザインする</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

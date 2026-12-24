@@ -18,7 +18,7 @@
 
 | ページ | 状態 | 検索 | main | SEO |
 |---|---|---|---|---|
-| HOME `pd/index.html` | - | ○ | = | 12-20 |
+| HOME `pd/index.html` | - | ○ | ≠ | 12-20 |
 | 創造とは `cs/index.html` | - | ○ | = | 12-03 |
 | 欠損駆動思考 `ks/index.html` | - | ○ | = | 12-16 |
 | 意識とは `as/index.html` | - | ○ | = | 12-16 |
@@ -126,6 +126,7 @@
 | `glossary.html` | 用語集 | 1.054 | = | 工事中 | × | - | - | - | - |
 | `good-self-destruction.html` | 良いの自滅 | 1.032 | = | 工事中 | × | 1.004・12-02（+28） | 1.004→1.013・12-14（+19） | - | - |
 | `gravity-well.html` | 重力の井戸とは | 1.053 | = | 工事中 | × | 1.016・12-04（+37） | 1.016→1.024・12-14（+29） | - | - |
+| `guides-mind.html` | プロジェクトのガイドは、心の側をどこまで書いているか | 1.001 | - | 工事中 | × | - | - | - | - |
 | `heart-sutra.html` | 般若心経とは | 1.036 | = | 工事中 | × | 1.006・12-14（+30） | - | - | - |
 | `holding.html` | 抱持とは | 1.030 | = | 工事中 | × | 1.006・12-13（+24） | - | - | - |
 | `human-information-processing.html` | 人の情報処理の語を、意識とはの地図で読む | 1.010 | = | 工事中 | × | - | - | - | - |
@@ -169,7 +170,7 @@
 | `meeting.html` | 会議とは | 1.008 | = | 工事中 | × | - | - | - | - |
 | `metacognition.html` | メタ認知とは | 1.049 | = | 随時更新中（ベータ版） | × | 1.010・12-03（+39） | 1.010→1.041・12-21（+8） | - | 11-22・1.004（+45） |
 | `method-conditions.html` | プロジェクト手法の適用条件 | 1.036 | = | 工事中 | × | 1.014・12-10（+22） | 1.014→1.035・12-21（+1） | - | - |
-| `method-design.html` | プロジェクトの進め方をデザインする — どの管理手法を採るか | 1.043 | = | 工事中 | × | 1.008・12-10（+35） | 1.008→1.035・12-21（+8） | - | - |
+| `method-design.html` | プロジェクトの進め方をデザインする — どの管理手法を採るか | 1.044 | 1.043 | 工事中 | × | 1.008・12-10（+36） | 1.008→1.035・12-21（+9） | - | - |
 | `method-frameworks.html` | 経営学の分析の枠組みを、いつ・どう使うか — 進め方を組むときの点検の道具として | 1.027 | = | 工事中 | × | 1.003・12-10（+24） | 1.003→1.026・12-21（+1） | - | - |
 | `method-stages.html` | メンバーの自我の発達段階から、進め方をデザインする | 1.050 | = | 工事中 | × | 1.023・12-12（+27） | 1.023→1.047・12-21（+3） | - | - |
 | `middle-voice.html` | 中動とは | 1.037 | = | 工事中 | × | 1.018・12-13（+19） | - | - | 12-01・1.006（+31） |
@@ -316,7 +317,7 @@
 | `psyche-asis-en.html` | People Side of Current State Analysis: Five Views of the Mind | = | Updated over time (beta) | ○ | 12-22 |
 | `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 |
 | `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site | = | Updated over time (beta) | ○ | 12-14 |
-| `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | = | Updated over time (beta) | ○ | 12-16 |
-| `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | = | Updated over time (beta) | ○ | 12-14 |
-| `ai-kabeuchi-self-en.html` | An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | = | Updated over time (beta) | ○ | 12-14 |
+| `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | ≠ | Updated over time (beta) | ○ | 12-16 |
+| `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | ≠ | Updated over time (beta) | ○ | 12-14 |
+| `ai-kabeuchi-self-en.html` | An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | ≠ | Updated over time (beta) | ○ | 12-14 |
 | `shelf-ai-collab-en.html` | Ways of Collaborating with AI: A Collection of Notes from the project of building a theory of project design | = | Updated over time (beta) | ○ | 12-20 |

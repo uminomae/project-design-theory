@@ -3112,6 +3112,27 @@
       "zoom_title": "心理的安全性とはをつなぐ図"
     },
     {
+      "id": "guides-mind-uml",
+      "page": "guides-mind",
+      "anchor": "READER-guides-mind.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-guides-mind.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-guides-mind.svg",
+      "alt": "«interface» 心の側をどこまで書いているかの図。操作は四つ：どの言葉で書いているか・どこまで書いているか・読んだ範囲で見当たらないもの・このサイトで続けて読む所。Disciplined Agile（PMI）・ICB4（IPMA）・Praxis Framework・Essence（OMG）の四つが、それぞれ点線と白い三角で、この約束を満たす。",
+      "caption": "四つのガイドに同じ問いを当てる約束と、それを満たすガイド（表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-24",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "四つのガイドをつなぐ図"
+    },
+    {
       "id": "empathy-interpersonal-uml",
       "page": "empathy-interpersonal",
       "anchor": "READER-empathy-interpersonal.md の UML の印の近く（段 6・ページに開いて置く）",

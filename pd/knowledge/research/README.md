@@ -24,6 +24,7 @@
 | `ninja/` | 個別テーマ外の作業メモ・補助資料 |
 | `stages-screener/` | 自我発達ステージ簡易スクリーナー（STAGES の定義を借りた 16問×5択・pd#131）。README が正本 |
 | `psychological-safety/` | 「心理的安全性とは」（pd#151）。調べの一巡目＝`SURVEY-00-first-pass.md`（原典照合の状態と主張の段の印つき） |
+| `guides-mind/` | 「プロジェクトのガイドは、心の側をどこまで書いているか」（2026-12-24・アダプタ・工事中・noindex・#291）。正本は `READER-guides-mind.md`（`pd/reader/guides-mind.html`）。調べの記録は `SURVEY-guides-mind-20261224.md` |
 | `anxiety/` | 「不安とは」（#135）。正本 `READER-anxiety.md`、新田信也の不安の定義の照合の記録は `README.md` |
 | `forgiveness-salvation/` | 「赦しと救いとは」（付箋帳 i20261118234114cox）。正本 `READER-forgiveness-salvation.md`、照合の状態と張り先の決めは `README.md`。調べの記録は `love-driven-dev/SURVEY-forgiveness-salvation-20261119.md` |
 | `anshin/` | 「安心とは」。正本 `READER-anshin.md`、安心の語が指してきたものの照合の記録は `SURVEY-01-what-anshin-points-to.md` |
