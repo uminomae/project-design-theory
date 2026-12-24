@@ -1,6 +1,6 @@
 // デザインフローの図の静的な写しを、JSON（pd/src/content/design-flow.json）から作る。JSON の正本は pd/knowledge/research/home-flow-map/DESIGN-FLOW.md（pd/scripts/build-design-flow-json.py が JSON を作る）。
 //
-//   node pd/scripts/build-design-flow-static.mjs          # 写しを書き直す（下の FILES の全部）
+//   node pd/scripts/build-design-flow-static.mjs          # 写しを書き直す（印のある置き場の全部）
 //   node pd/scripts/build-design-flow-static.mjs --check  # 写しが JSON と食い違えば 1 で終わる（scripts/check.sh）
 //   node pd/scripts/build-design-flow-static.mjs --ogp    # 共有画像 pd/assets/ogp/design-flow.png も作り直す（rsvg-convert が要る）
 //
@@ -10,10 +10,13 @@
 // 小窓に写されて id が外れたときだけ描き直す（容器の data-design-flow-rendered="ja" で見分ける）。
 // 素朴体験の図（design-flow-naive.json・正本 NAIVE-FLOW.md）は、印 <!--design-flow:naive-->…<!--/design-flow:naive--> に同じく入れる（id は dfn-。2026-12-09）。
 // デザインフローの作り方の図（design-flow-make.json。正本はこの JSON）は、印 <!--design-flow:make-->…<!--/design-flow:make--> に同じく入れる（id は dfm-。2026-12-25）。
+// 作り方の図の題も JSON の title から入れる：読み物は印 <!--design-flow:make_title-->…<!--/design-flow:make_title-->、HOME は h3 と site-data.mjs の overview.make.title（日英）。
+// 新しいページに図を置くとき：md に置き場（<div data-design-flow="make" data-design-flow-rendered="ja">）と印を書き、雛形で design-flow.js を読む。印のあるファイルは自動で拾う（一覧に足さなくてよい）。
+// ブログの記事（blog/）は、書いた時点の記録なので拾わない。図は画像で貼り、あとから図が変わっても直さない（2026-12-25）。
 // 独立ページ（reader/design-flow.html）のリンクの一覧も、印 design-flow:links で同じく作る。desc の印も使えるが、独立ページの「図の読み方」は正本の md に「です・ます」で書く（2026-12-09）。
 // リンク先は、置き場のページからの相対の道にする（HOME は reader/…、読み物は ../reader/…）。
 // 読み物の md を直したら、続けて python3 pd/scripts/build-reader-lp.py で HTML を作り直す（この --check は両方を見る）。
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import path from 'node:path';
@@ -22,8 +25,8 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const pd = path.resolve(here, '..');
 const repo = path.resolve(pd, '..');
 
-// 置き場。prefix は、そのページからサイトの根（pd/）への道
-const FILES = [
+// 必ず印がある置き場（印が消えたら止める）。prefix は、そのページからサイトの根（pd/）への道
+const REQUIRED = [
     { file: 'pd/index.html', prefix: '' },
     { file: 'pd/knowledge/research/susumekata/READER-susumekata.md', prefix: '../' },
     { file: 'pd/reader/susumekata.html', prefix: '../' },
@@ -32,6 +35,26 @@ const FILES = [
     { file: 'pd/knowledge/research/asis-tobe-loops/READER-asis-tobe-loops.md', prefix: '../' },
     { file: 'pd/reader/asis-tobe-loops.html', prefix: '../' },
 ];
+
+// ほかの置き場は、読み物の正本と、組んだ HTML から、印のあるものを拾う
+function findPlaces() {
+    const known = new Set(REQUIRED.map((p) => p.file));
+    const candidates = [];
+    const research = 'pd/knowledge/research';
+    for (const dir of readdirSync(path.join(repo, research), { withFileTypes: true })) {
+        if (!dir.isDirectory()) continue;
+        for (const name of readdirSync(path.join(repo, research, dir.name))) {
+            if (/^READER-.*\.md$/.test(name)) candidates.push(`${research}/${dir.name}/${name}`);
+        }
+    }
+    for (const dir of ['pd/reader', 'pd/ai-collab']) {
+        for (const name of readdirSync(path.join(repo, dir))) if (name.endsWith('.html')) candidates.push(`${dir}/${name}`);
+    }
+    return candidates
+        .filter((file) => !known.has(file) && /<!--design-flow:\w+-->/.test(readFileSync(path.join(repo, file), 'utf8')))
+        .map((file) => ({ file, prefix: '../' }));
+}
+const FILES = [...REQUIRED, ...findPlaces()];
 
 // design-flow.js は読み込むと図を据えに行くので、据える先の無い document を置いてから読む
 globalThis.document = {
@@ -68,7 +91,29 @@ const BLOCKS = {
     links: (prefix) => linkList(prefix),
     naive: (prefix) => drawStatic(prefix, naive, 'dfn-'),
     make: (prefix) => drawStatic(prefix, make, 'dfm-'),
+    make_title: () => esc(make.title.ja),
 };
+
+// HOME の題は言語の切り替え（data-i18n-key）で出すので、印でなく、鍵の所を JSON の title で置き換える
+const TITLE_KEY = 'overview.make.title';
+function syncHomeTitle(check) {
+    const jobs = [
+        ['pd/index.html', new RegExp(`(data-i18n-key="${TITLE_KEY}">)[^<]*(<)`, 'g'), [esc(make.title.ja)]],
+        ['pd/src/content/site-data.mjs', new RegExp(`("${TITLE_KEY}": ")[^"\\n]*(")`, 'g'), [make.title.ja, make.title.en]],
+    ];
+    for (const [file, pattern, values] of jobs) {
+        const full = path.join(repo, file);
+        const text = readFileSync(full, 'utf8');
+        let i = 0;
+        const out = text.replace(pattern, (whole, before, after) => `${before}${values[i++] ?? ''}${after}`);
+        if (i !== values.length) stale.push(`${file}：${TITLE_KEY} が ${values.length} か所でない（${i} か所）`);
+        else if (out !== text && check) stale.push(`${file}：作り方の図の題が JSON と食い違う`);
+        else if (out !== text) {
+            writeFileSync(full, out);
+            console.log(`書いた：${file}（題）`);
+        }
+    }
+}
 
 function fill(text, prefix) {
     let count = 0;
@@ -97,6 +142,7 @@ for (const { file, prefix } of FILES) {
         console.log(`書いた：${file}`);
     }
 }
+syncHomeTitle(check);
 
 if (process.argv.includes('--ogp')) {
     // 共有画像（1200×630）。白い地の真ん中に図を置く。CSS 変数は rsvg-convert が読めないので既定の色に直す
