@@ -35,7 +35,7 @@
 
 | 項目 | 中身 |
 |---|---|
-| 定義 | 成人の発達の研究は、人が自分と世界に意味をつける仕組みが、大人になってからも組み替わっていくと書き、その一つ一つを段階と呼んできた。このサイトでは、ラヴィンジャーとクック＝グロイターが書いた自我の発達の段階を「自我の発達段階」と呼ぶ。キーガンが書いた意味づけの段階は「意味の発達段階」と呼び分ける。クック＝グロイターは、キーガンの論を、ねらいは自我の発達の理論にいちばん近いが、主に心の育ちを扱うもの、と分けている（2013 年、p.12） |
+| 定義 | 成人の発達の研究は、人が自分と世界に意味をつける仕組みが、大人になってからも組み替わっていくと書き、その一つ一つを段階と呼んできた。このサイトでは、ラヴィンジャーとクック＝グロイターが書いた自我の発達の段階を「自我の発達段階」と呼ぶ。キーガンが書いた意味づけの段階は「意味の発達段階」と呼び分ける。クック＝グロイターは、キーガンの論を、ねらいは自我の発達の理論にいちばん近いが、主に知性（mind）の育ちを扱うもの、と分けている（2013 年、p.12） |
 | 四つの視点 | 自我の発達の視点では、感情をどこまで分けて言い表せるかが違う。<br>意味づけの構造の視点（オファロンの STAGES と、クック＝グロイターの段階の記述）では、何を対象として見られ、何の中から見ているかが違う。<br>防衛の視点では、何がいちばん脅威に見え、どう心を守るかが違う。<br>固着と退行の視点では、段階が進んだ人も、強い圧のもとで前のところへ戻ることがある。<br>四つを重ねると、力・フィードバック・時間・愛・誠実さ・真理のような概念との関わり方が段階ごとに違って見えること（クック＝グロイター）と、理論や常識の効く範囲が段階で変わることが見えてくる |
 | よくある誤解 | 段階は、上下の優劣である。段階を高い・低いと呼ぶと、高いほうが良いと受け取られるのは避けにくい、とクック＝グロイターは書いている（2013 年、p.7）。後の段階が、より幸せでも、より適応的でもない（同、pp.3, 17。ラヴィンジャーが前に指摘したこととして） |
 
@@ -333,9 +333,9 @@ Love駆動開発を、入力と出力を持つ仕組みの図として描けな�
 
 出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（本文で確認。防衛の水準 pp.9–10。段階ごとの記述の頁は、段階の特徴の表に添えています）
 
-<details class="ps-sub" id="脅かされると今の見方を守る" open><summary>脅かされると、今の見方を守る</summary>
+<details class="ps-sub" id="脅かされると今の見方を守る"><summary>脅かされると、今の見方を守る</summary>
 
-**防衛**<br>心には、不安や苦痛から自分を守る動きがあり、防衛と呼ばれます（「[心理的防衛機制とは](defense-mechanisms.html)」）。クック＝グロイターは、いまの意味づけの仕組みが乱されると、人は、知っていることの中に安全にとどまろうとして、乱すものを否認したり、見ないでいたりしやすい、脅威が大きく感じられるほど、今の見方を固めることがある、と書いています。心理的な防衛の例には、否認・投影・合理化を挙げています。一方で、防衛は、生きのびることとストレスへの対処に欠かせない、とも書いています（p.9）。
+**防衛**<br>心には、不安や苦痛から自分を守る動きがあり、防衛と呼ばれます（「[心理的防衛機制とは](defense-mechanisms.html)」）。クック＝グロイターは、いまの意味づけの仕組みが乱されると、人は、知っていることの中に安全にとどまろうとして、乱すものを否認したり、見ないでいたりしやすい、と書いています。心理的な防衛の例には、否認・投影・合理化を挙げています。一方で、防衛は、生きのびることとストレスへの対処に欠かせない、とも書いています（p.9）。
 
 **ラヴィンジャーの文**<br>クック＝グロイターが引くラヴィンジャー（ハイとの共著の本の p.4）は、自我は、いまの状態と合わない観察を選んで締め出すことで、自分の安定とまとまりを保つ、と書き、ある人にとって筋の通ったことが、別の人には意味をなさない言葉になる、とも認めています（クック＝グロイターの p.9）。
 
@@ -498,56 +498,19 @@ pjdhiro にとって、成人の発達の理論は、そのすれ違いを人と
 
 出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（本文で確認。pp.7, 10–13, 16, 26–27, 31–32, 34, 37–38, 41, 43, 53, 59–60, 62, 68, 76, 83, 86–87。頁は論文の刷りの頁）／[Cook-Greuter (2004)](https://doi.org/10.1108/00197850410563902)（本文で確認。p.279、Table II）／[Stein & Heikkinen (2009)](https://integral-review.org/issues/vol_5_no_1_stein_and_heikkinen_models_metrics_and_measurement_in_developmental_psychology.pdf)（雑誌 *Integral Review* の公開 PDF。本文で確認。pp.7, 12–13, 19）／[「社会人」](https://kotobank.jp/word/%E7%A4%BE%E4%BC%9A%E4%BA%BA-73189)（精選版 日本国語大辞典・コトバンク）／経済産業省「[社会人基礎力](https://www.meti.go.jp/policy/kisoryoku/)」／『[孟子](https://ctext.org/mengzi/teng-wen-gong-i/zh)』滕文公上（中國哲學書電子化計劃）／pjdhiro「[対話: 概念を共有するには？](https://uminomae.github.io/pjdhiro/dialogue-sharing-concepts/)」
 
-<details class="ps-sub" id="概念の意味は使う人による" open><summary>概念の意味は、使う人による</summary>
+<details class="ps-sub" id="概念の意味は使う人による"><summary>概念の意味は、使う人による</summary>
 
-**内容と構造**<br>クック＝グロイターは、ある概念が何を意味するかは、それを使う人と、その人とその概念との関わり方による、と書いています。発達を見るときは、内容と構造を分けます。内容は、どの話題や概念を口にするかです。構造は、何に気づいていて、それをどう枠づけるかです（2013 年、p.11）。
-
-**広まった語**<br>多様性や魂のような語は、かつては珍しく、使う人が発達の後の方の段階にいるしるしになりえた、とクック＝グロイターは書いています。今では言葉が広まって、多くの人のふつうの言葉になり、人それぞれの理解の深さで取り入れられている、とも書いています（p.11）。
+クック＝グロイターは、ある概念が何を意味するかは、それを使う人と、その人とその概念との関わり方による、と書いています（2013 年、p.11）。
 
 </details>
 
-<details class="ps-sub" id="段階によって概念との関わり方は違う" open><summary>段階によって、概念との関わり方は違う</summary>
+<details class="ps-sub" id="段階によって概念との関わり方は違う"><summary>段階によって、概念との関わり方は違う</summary>
 
-**発達の道のりに沿って**<br>クック＝グロイターは、ほとんどどんな概念との関わり方も、発達の道のりに沿って違って見える、と書いています（p.10）。段階によって、失いたくないものも違います。段階ごとの主な不安は、章「[何が脅威に見え、どう守るかが、段階で変わる](#何が脅威に見えどう守るかが段階で変わる)」の表に並べてあります。
-
-**知っていることと、生きること**<br>あることについて知っていることは、その理解を生き方に組み込めることと、ほとんど関わりがない、とも書いています（p.13）。
+段階によって、失いたくないものも違います。段階ごとの主な不安は、章「[何が脅威に見え、どう守るかが、段階で変わる](#何が脅威に見えどう守るかが段階で変わる)」の表に並べてあります。
 
 <details><summary>出典</summary>
 
 出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認。pp.9–11, 13, 25, 27, 29, 31, 34, 37–38, 40, 48, 50, 57–59, 61–64, 71–72, 76, 84–85, 87–89。頁は論文の刷りの頁）／Hy, L. X., & Loevinger, J. (1996). *Measuring Ego Development*, 2nd ed., Lawrence Erlbaum Associates（[出版社の試し読み](https://api.pageplace.de/preview/DT0400.9781317779247_A23925125/preview-9781317779247_A23925125.pdf)で本文を確認。ラヴィンジャーの文は p.4。クック＝グロイターは p.9 で、この頁を示して引いている）。段階の名と順は、最初の章「[発達の段階は、一般にどう分けられているか](#発達の段階は一般にどう分けられているか)」の表と同じです。
-
-</details>
-
-<details><summary>詳しく — 原文</summary>
-
-- Cook-Greuter (2013) p.25（自己保護）：「Rules are recognized, but mostly followed for immediate advantage or to avoid punishment.」
-- p.9：「When our current meaning making system is disturbed, we tend to deny or ignore the intrusion in order to remain safely with what we know. The greater the perceived threat, the more we may cement our current way of seeing things」「Defenses are vital for survival and for coping with stressors.」「Other defenses are more psychological such as, for example, denial, projection and rationalization」。ラヴィンジャーの文：「the ego maintains its stability, its identity, and its coherence by selectively gating out observations inconsistent with its current state – granting that one person’s coherence is another person’s gibberish」（Hy & Loevinger 1996, p.4 の文を引いたもの）
-- p.10：「the relationship to almost any concept can be shown to differ along the developmental path.」
-- p.11：「What a particular concept means depends on the user and his or her relationship or view of a given concept.」「Structure looks at the way a person responds to life, at what is in their awareness and how they frame that awareness. Content refers to the choice of topics and concepts a person mentions.」「These concepts have been adopted in all kinds of contexts at various levels of understanding.」
-- p.13：「knowing about something has little relationship to being able to integrate that understanding into one’s living and being.」
-- p.27（自己保護）：「Self defined as what one does or wants to do right now rather than in terms of psychological states or plans and longer-term goals.」「Main anxiety: Threat of annihilation or enslavement.」「Self-protective people are always fearful that someone else is trying to dominate, control or deceive them.」
-- p.29（順応）：「They now actively want to play by the rules.」
-- p.31（順応）：「Uncertainty and conflicting feelings cannot yet be registered as they threaten the very being of a Conformist.」
-- p.34（順応）：「Clear instructions, advice and guidance are preferred over freedom to show initiative.」「Main anxiety: not to belong and to be cast out.」
-- p.37（専門家）：「Experts tend to focus on doing things right or correctly, not yet on doing the right things.」
-- p.38（専門家）：「Creating efficiencies, perfecting processes and steps to run things more smoothly, is part of their many gifts.」「They cannot yet conceive of the possibility that things could be done well in more than one way or that others could also do them adequately.」
-- p.40（専門家）：「they might lose their current certainty and strong sense of self.」
-- p.48（達成者）：「Achievers tend to overestimate the level of control human beings have.」
-- p.50（達成者）：「Fear of loss of progress, control, and clear boundaries are overcome with action and relentless forward moving.」
-- p.57（多元）：「Their attention turns from outcomes and deliverables to an interest in the processes, the relationships and the complex, non-linear influences among variables.」
-- pp.58–59（多元）：「sucked back into the “rat race” of the Achiever mindset」「executive decision for fear to be seen as unilateral, uncooperative, or oppressive」
-- p.61（多元）：「The past is gone and the future cannot really be known.」
-- pp.62–63（戦略家）：「Time frame: “historical perspective, lifetime view”」「Autonomous persons can perceive systemic patterns or long-term trends」
-- p.64（戦略家）：「much more aware of the limits of one’s control.」
-- p.71（戦略家）：「Strategists develop a new capacity and strength to see and embrace paradox and insolvable issues as part of a realistic appraisal of situations.」
-- p.72（戦略家）：「Chief anxiety: a) not to fulfill one’s personal potential」「d) loss of courage.」
-- p.76（構成への気づき）：「Indeed, an all-pervasive uncertainty is one of the characteristics of this stage.」
-- p.84（構成への気づき）：「Sowing seeds that may take a long time to germinate if at all, is part of what one does」
-- p.85（構成への気づき）：「Chief anxiety: Fearing that almost nobody understands them in their complexity」「and that by fearing this, they are culpable of hubris」
-- p.88（ユニティブ）：「create no undue tension around goal achievement. Rather than being passive, the non-attached, impersonal stance allows for greater and more direct and powerful action where action is needed.」「may be perceived as “aloof,” as not enough engaged in the goals, pursuits, concerns of common humanity」
-- p.89（ユニティブ）：「They operate within an expanded time frame which includes all of earth’s history and its future as a part of this moment.」
-
-日本語の筋は、原文から Claude が訳したものです。
 
 </details>
 

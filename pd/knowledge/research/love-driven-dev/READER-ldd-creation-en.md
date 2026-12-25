@@ -26,9 +26,11 @@ pjdhiro says of the outcomes of design and envisioning, "It seems as if I am try
 
 pjdhiro also rephrases the five stages with an image of the sea. In the sequence sea → wave → trough between waves → vortex → ocean current, the field is the sea, the wave is the wave, the edge is the trough between waves, the vortex is the vortex, and the bundle is the ocean current (the "sea analogy" column of the [table of the five stages](https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html) in "What Is Creation", in Japanese).
 
-### <span class="toc-sec"></span>Similar shapes are reported in many domains
+### <span class="toc-sec"></span>Many domains have phenomena that can be read alongside this shape
 
-Shapes similar to this have been reported in [30 academic domains](https://uminomae.github.io/project-design-theory/cs/?modal=domains) (in Japanese).
+<a id="similar-shapes-are-reported-in-many-domains"></a>
+
+Phenomena that can be read alongside this shape are in the records of [30 academic domains](https://uminomae.github.io/project-design-theory/cs/?modal=domains) (in Japanese). It is Claude who read them side by side.
 
 <a id="ldd-field"></a>From here on, the word "field" is used for both the field of the five stages of creation and the field of physics: what spreads beneath, where a vortex swirls. The name is the same not to say that the two fields are the same thing, but to see things by borrowing similar shapes from the field of physics.
 
@@ -43,9 +45,9 @@ Shapes similar to this have been reported in [30 academic domains](https://umino
 
 pjdhiro sees this shape of creation as closest to the image of a great ocean and its waves. pjdhiro also sees the vortex as the fluctuation of the field itself taking shape, something that cannot be cut out of the field and taken out.
 
-<details><summary>More — examples where similar shapes have been reported, in five groups</summary>
+<details><summary>More — examples that can be read alongside this shape, in five groups</summary>
 
-Here are examples of similar shapes, chosen from the 30 domains looked into and divided into five groups. Other domains, too, have many examples of similar shapes. The sources do not write in five stages; Claude analyzed the descriptions of the theories and arranged them in the order of the five stages.
+Here are examples that can be read alongside this shape, chosen from the 30 domains looked into and divided into five groups. Other domains, too, have many examples that can be read this way. The sources do not write in five stages; Claude analyzed the descriptions of the theories and arranged them in the order of the five stages.
 
 - A plain example (romantic love): The field is two people who do not know each other, each in their own life. The wave is the two meeting and being attracted to each other. The edge is, the closer they get, differences in ways of thinking and living, and the difference between the partner one pictured and the partner in front of one, colliding. The vortex is the two becoming as if one while each remains a different person. The bundle is the life and promises the two built up together remaining and becoming the field of the days to come. Research on couples at the start of marriage is placed in the fold below.
 - Management studies (innovation, and the evolution of organizations):

@@ -67,7 +67,7 @@
 
 保身のための嘘まで含めて、人が動く動機の話をするときには、定義の外の動機も要ります。
 
-出典：[Ryan & Deci (2000a)](https://doi.org/10.1006/ceps.1999.1020) pp.56–58, 60／[Ryan & Deci (2000b)](https://doi.org/10.1037/0003-066X.55.1.68) p.70／Gerhart, B., & Fang, M. (2015). [Pay, intrinsic motivation, extrinsic motivation, performance, and creativity in the workplace: Revisiting long-held beliefs](https://doi.org/10.1146/annurev-orgpsych-032414-111418). *Annual Review of Organizational Psychology and Organizational Behavior* 2:489–521（出版社の版の [Wayback の記録](https://web.archive.org/web/20231209064037/https://www.annualreviews.org/doi/pdf/10.1146/annurev-orgpsych-032414-111418)で確認。p.495）／Reiss, S. (2005). [Extrinsic and intrinsic motivation at 30: Unresolved scientific issues](https://doi.org/10.1007/BF03392100). *The Behavior Analyst* 28(1):1–14（[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2755352/) の誌面で確認。pp.1–2）
+出典：Ryan, R. M., & Deci, E. L. (2000a). [Intrinsic and extrinsic motivations: Classic definitions and new directions](https://doi.org/10.1006/ceps.1999.1020). *Contemporary Educational Psychology* 25(1):54–67（pp.56–58, 60）／Ryan, R. M., & Deci, E. L. (2000b). [Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being](https://doi.org/10.1037/0003-066X.55.1.68). *American Psychologist* 55(1):68–78（p.70）／Gerhart, B., & Fang, M. (2015). [Pay, intrinsic motivation, extrinsic motivation, performance, and creativity in the workplace: Revisiting long-held beliefs](https://doi.org/10.1146/annurev-orgpsych-032414-111418). *Annual Review of Organizational Psychology and Organizational Behavior* 2:489–521（出版社の版の [Wayback の記録](https://web.archive.org/web/20231209064037/https://www.annualreviews.org/doi/pdf/10.1146/annurev-orgpsych-032414-111418)で確認。p.495）／Reiss, S. (2005). [Extrinsic and intrinsic motivation at 30: Unresolved scientific issues](https://doi.org/10.1007/BF03392100). *The Behavior Analyst* 28(1):1–14（[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2755352/) の誌面で確認。pp.1–2）
 
 ## 論者ごとに、定義と見分け方を並べる
 
@@ -111,7 +111,7 @@
 
 | 手がかり | 見えること | 見えないこと |
 |---|---|---|
-| 報酬も指示も無い時間に、続けるか | 外からの理由が無くても、その活動に向かうこと | 面白いからか、自分の値打ちが懸かっているからか。ライアンらの実験では、続けた長さと面白さの報告が見合わないことがあった |
+| 報酬も指示も無い時間に、続けるか | 外からの理由が無くても、その活動に向かうこと | 面白いからか、自分の値打ちが懸かっているからか。ライアンらの実験では、続けた長さと面白さの報告の結びつきが、弱いことがあった |
 | 面白いか、と本人に聞く | 本人が気づいていて、言えること | 気づいていないことと、言いにくいこと。クック＝グロイターは、人が自分の動機についてたやすく自分をだますことに、気づき始める段階がある、と書く |
 | 活動と目的が、一つに感じられるか | その人の、その時の、活動と目的の近さ | その動機が、良いか悪いか |
 | 面接や手紙の言葉から推し量る | その場で、何を口にしたか | 動機。給与への関心を口にしただけで、仕事への関心が低いと見られる |
@@ -217,7 +217,7 @@
 
 ### 問い：夢中な状態が、いつの間にか聖人になったのか
 
-#### 回答：初めは夢中な状態の話で、人の良さは後から付いた
+#### 回答：初めは、報酬が無くてもする動きの話で、人の値打ちとしての良さは、あとの文献で目立つ
 
 <div class="tablefit cols-3">
 
@@ -280,7 +280,7 @@
 #### 回答：いつも、どの仕事にもそうである人は、まれかもしれない
 
 - **残した一文のとおりなら**：誰にでも起こる。芝刈りを楽しむ少年でもよい
-- **認められることも給与も気にせず、いつも打ち込む人、という像なら**：自分の値打ちが何にも懸かっていないと見なせる学生は、4% だった
+- **認められることも給与も気にせず、いつも打ち込む人、という像なら**：自分の値打ちが何にも懸かっていないと見なせる学生は、4% だった（動機や働き方を測った数ではない）
 
 #### まだ言えないこと
 
@@ -332,7 +332,7 @@
 - 賢い人は、社会のための価値を口にする立派な顔を見せられる。けれど、自分の望みや力が脅かされたと感じると、すぐに行動化する。
 - 関心事は、支配と統制、だます駆け引きにある。同時に、誰かが自分を支配し、だまそうとしていると、いつも恐れている。
 
-出典：[Ryan & Deci (2000b)](https://doi.org/10.1037/0003-066X.55.1.68) pp.70, 72–73／[Deci & Ryan (2000)](https://doi.org/10.1207/S15327965PLI1104_01) p.229／Cook-Greuter, S. R. (2013). [*Nine Levels of Increasing Embrace in Ego Development*](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf)（prepublication version・本文で確認）pp.25–27
+出典：[Ryan & Deci (2000b)](https://doi.org/10.1037/0003-066X.55.1.68) pp.70, 72–73／Deci, E. L., & Ryan, R. M. (2000). [The "what" and "why" of goal pursuits: Human needs and the self-determination of behavior](https://doi.org/10.1207/S15327965PLI1104_01). *Psychological Inquiry* 11(4):227–268（p.229）／Cook-Greuter, S. R. (2013). [*Nine Levels of Increasing Embrace in Ego Development*](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf)（prepublication version・本文で確認）pp.25–27
 
 </details>
 
@@ -587,7 +587,7 @@
 
 ### 問い：どの段階の視点で、言われているのか
 
-#### 回答：専門家の段階以上の人がほしい、という求めに近い（推測）
+#### 回答：専門家の段階から後の人がほしい、という求めに近い（推測）
 
 - **自己保護**：規則を、おもに目先の得のためか、罰を避けるために守る
 - **順応**：自分の値打ちが人に認められることにかかっていて、はっきりした指示を好む
@@ -662,11 +662,11 @@
 
 ### 問い：「内発的動機のある人」という採用条件は、何を求めているのか
 
-#### 回答：20 代で専門家の段階以上、という程度のことかもしれない
+#### 回答：20 代で専門家の段階から後、という程度のことかもしれない
 
 - **求められてきたもの**：新卒の採用でとくに重視した点に「主体性」を挙げた会社は 64.3% で、10 年続けて 2 位だった（経団連、2018 年）
 - **段階で言えば**：自分の基準で動くことが前に出る、専門家の段階から後に近い
-- **当てはまる 20 代は、珍しくない**：専門家に当たる段階より後の人は、国立大学の学生で、女性の 9 割を超え、男性の 6 割ほど（1987 年）。医療系の短大の 3 年生で、男性の 57%、女性の 82%（1999 年の報告）
+- **当てはまる 20 代は、珍しくない**：専門家に当たる段階より後の人は、国立大学の学生で、女性の 9 割を超え、男性の 6 割ほど（1987 年）。医療系の短大の 3 年生で、男性の 57%、女性の 82%（1999 年の報告）。20〜30 代の成人では、男性の 8 割弱、女性の 4 割弱
 
 この程度のことなら、「自分の専門と自分の基準を持って、指示を待たずに動ける」と書けば足ります。
 

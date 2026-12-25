@@ -29,7 +29,7 @@
 
 <a id="cfu-why"></a>目の前の物事を五つの語で見ると、いまどこで何が起きているかに気づくことがあります。pjdhiro は、その気づきが次の渦を生むことを、この枠の狙いと見ています（<a href="creation-framework.html#cf-five-stages" data-import="creation-framework.html#cf-five-stages-doc" data-import-title="気づきという渦">気づきを渦と見る考え方</a>）。 <!--出どころ:発言 2026-12-21-->
 
-pjdhiro は、五つの段がさまざまなスケールで入れ子になって起きると見ています（<a href="creation-framework.html#cf-scale" data-import="creation-framework.html#cf-scale-doc" data-import-title="スケールと入れ子">スケールと入れ子</a>）。そのため、手順は、スケールを決めることから始めます。 <!--出どころ:発言 2026-12-21-->
+手順は、スケールを決めることから始めます（<a href="creation-framework.html#cf-scale" data-import="creation-framework.html#cf-scale-doc" data-import-title="スケールと入れ子">スケールと入れ子</a>）。 <!--出どころ:発言 2026-12-21-->
 
 ## 三つの手順
 

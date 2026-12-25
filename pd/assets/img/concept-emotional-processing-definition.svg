@@ -33,7 +33,8 @@
 </a>
 <polyline points="840,279.0 840.0,106.0" fill="none" stroke="#1d4ed8" stroke-width="2"/><path d="M840,90 L848.0,106.0 L832.0,106.0 Z" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
 <text x="856" y="148" font-size="16" text-anchor="start" fill="#1d4ed8">信号を処理する広い意味での</text>
-<text x="20" y="26" font-size="15" text-anchor="start" fill="#334155">感情処理の部分</text>
+<text x="1086.1" y="269.0" font-size="15" text-anchor="end" fill="#2e3a6e" font-weight="700">一旦の定義</text>
+<text x="20" y="26" font-size="15" text-anchor="start" fill="#2e3a6e" font-weight="700">このサイトでの使い方</text>
 <polyline points="230,62.0 522.95,62.0" fill="none" stroke="#15803d" stroke-width="2"/>
 <polyline points="230,122.0 522.95,122.0" fill="none" stroke="#15803d" stroke-width="2"/>
 <polyline points="230,182.0 522.95,182.0" fill="none" stroke="#15803d" stroke-width="2"/>
@@ -43,6 +44,7 @@
 <polyline points="230,422.0 522.95,422.0" fill="none" stroke="#15803d" stroke-width="2"/>
 <polyline points="230,482.0 522.95,482.0" fill="none" stroke="#15803d" stroke-width="2"/>
 <polyline points="522.95,62.0 522.95,482.0" fill="none" stroke="#15803d" stroke-width="2"/><polyline points="522.95,293.0 569.9,293.0" fill="none" stroke="#15803d" stroke-width="2"/><path d="M593.9,293.0 L581.9,285.0 L569.9,293.0 L581.9,301.0 Z" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<rect x="8" y="33" width="227" height="658" rx="8" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <a class="uml-link" href="shikan.html" aria-label="止観のページへ"><title>止観のページへ</title>
 <rect x="20" y="40" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="69.0" font-size="18" text-anchor="middle" fill="#0f172a">止観</text>

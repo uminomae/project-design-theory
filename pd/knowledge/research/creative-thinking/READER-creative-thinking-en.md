@@ -146,7 +146,7 @@ The English political scientist Graham Wallas, in his 1926 book *The Art of Thou
 
 Research using experiments with problems that require [insight](insight-en.html) looks at impasses and at how they are broken. An impasse arises when a problem keeps failing to be solved with the view that comes from past experience. The researchers set up the hypothesis that an impasse is broken by a change in how the problem is seen, and, in experiments with matchstick arithmetic problems, obtained results that fit it.
 
-The stage while you are not working on it does not always bear fruit. Riso and Hudson, in their 1996 book on the personality typology called the Enneagram, write about how the type that lives toward art and beauty (Type Four) comes to stop bearing fruit. When energy is spent on creating the moods in which inspiration is supposed to come, the work of making becomes sporadic, and the part of creating that happens only in the imagination begins to grow. Further along, they write, brilliant poetry, music and novels pour from the imagination, as long as no attempt is made to write them down. This looks like the reverse side of what Poincaré wrote, that unconscious work bears fruit only when conscious work comes before and after it. This way of setting them side by side is Claude's reading.
+The stage while you are not working on it does not always bear fruit. Poincaré, too, writes that a sudden illumination sometimes does not stand up to later verification. Riso and Hudson, in their 1996 book on the personality typology called the Enneagram, write about how the type that lives toward art and beauty (Type Four) comes to stop bearing fruit. When energy is spent on creating the moods in which inspiration is supposed to come, the work of making becomes sporadic, and the part of creating that happens only in the imagination begins to grow. Further along, they write, brilliant poetry, music and novels pour from the imagination, as long as no attempt is made to write them down. This looks like the reverse side of what Poincaré wrote, that unconscious work bears fruit only when conscious work comes before and after it. This way of setting them side by side is Claude's reading.
 
 <details><summary>More — key sentences of the original</summary>
 
@@ -173,7 +173,7 @@ Riso and Hudson write that, on the healthy side of the same type, inspiration ca
 
 <details><summary>Sources</summary>
 
-Sources: Poincaré (1908) *Science et méthode*. English translation: Poincaré (1914) *Science and Method*, translated by F. Maitland (public domain; full text checked against [a scan of a Cornell University Library copy (Internet Archive)](https://archive.org/details/cu31924012248179). Book I, Chapter III "Mathematical Discovery", pp.46–63). Paraphrases in the text are Claude's.
+Sources: Poincaré (1908) *Science et méthode*. English translation: Poincaré (1914) *Science and Method*, translated by F. Maitland (public domain; full text checked against [a scan of a Cornell University Library copy (Internet Archive)](https://archive.org/details/cu31924012248179). Book I, Chapter III "Mathematical Discovery", pp.46–63; an illumination that does not stand up to verification, p.60). Paraphrases in the text are Claude's.
 
 Wallas (1926) *The Art of Thought*. Jonathan Cape (full text checked against [the copy uploaded by the library of Claremont School of Theology (Internet Archive)](https://archive.org/details/theartofthought). Chapter IV, pp.80–81).
 
@@ -220,6 +220,6 @@ Whether reading Love-Driven Development builds the skill of creative thinking ha
 
 <details><summary>How the sources were checked</summary>
 
-This page is a summary that Claude wrote after reading the original sources. PISA 2022's definition was read in the PDF of the OECD's presentation slides. Poincaré and Wallas were read in the text of scans of public-domain books, and the page numbers are those of each edition. The World Economic Forum's report was read in its public PDF. Riso and Hudson's book was read as an e-book, and the page numbers follow the print-page markers embedded in the e-book. The paper on insight research is used as checked against the full text in other records, without being read again. Quotations are given in the original English; the paraphrases of the English texts are all Claude's.
+This page is a summary that Claude wrote after reading the original sources. PISA 2022's definition was read in the PDF of the OECD's presentation slides. Poincaré and Wallas were read in the text of scans of public-domain books, and the page numbers are those of each edition. The World Economic Forum's report was read in its public PDF. Riso and Hudson's book was read as an e-book, and the page numbers follow the print-page markers embedded in the e-book. The paper on insight research is used as checked against the full text in other records, without being read again. For the sources of the chapter that lines up definitions, the editions read are written in that chapter's own fold of sources. Quotations are given in the original English; the paraphrases of the English texts are all Claude's.
 
 </details>

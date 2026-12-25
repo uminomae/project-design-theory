@@ -30,7 +30,7 @@ Words of the mind such as psychological safety and GRIT are often written about,
 
 Where does vision come from?
 
-The order often shown as the way to run a business is to first research the market and draw up a vision, and then start moving. There is research that looked at how experienced entrepreneurs proceed. Dew, Sarasvathy and colleagues gave 27 entrepreneurs, who had founded several companies and had more than 15 years of experience, and 37 students at a business school (MBA), the same task of starting a business with a new product, and asked them to think aloud. Many of the entrepreneurs rejected methods of market research such as questionnaires. Those who said they did not believe the market forecast figures written in the task were 15 of the 27 entrepreneurs and 2 of the 37 students. One entrepreneur, answering the task, said that instead of research such as questionnaires, he would first go and sell, making the selling itself the market research, even before the machine existed.
+The order often shown as the way to run a business is to first research the market and draw up a vision, and then start moving. There is research that looked at how experienced entrepreneurs proceed. Dew, Sarasvathy and colleagues gave 27 entrepreneurs, who had founded a company, stayed with it for more than ten years and taken it to a public offering, and 37 students at a business school (MBA), the same task of starting a business with a new product, and asked them to think aloud. Many of the entrepreneurs rejected methods of market research such as questionnaires. Those who said they did not believe the market forecast figures written in the task were 15 of the 27 entrepreneurs and 2 of the 37 students. One entrepreneur, answering the task, said that instead of research such as questionnaires, he would first go and sell, making the selling itself the market research, even before the machine existed.
 
 The view this study rests on is called effectuation (it is also placed in the table of "[What has management studies seen as the driving source?](ldd-drivers-en.html#ldd-management)"). It is the view of starting from the means at hand and producing new ends. Dew and colleagues compare it to the difference between a cook who makes a dish by following a recipe and a cook who imagines what dishes can be made from the ingredients at hand, and see the thinking of experienced entrepreneurs as the latter form.
 
@@ -275,6 +275,8 @@ All three look like two things in opposition. What differs is where, and what co
 </details>
 
 ### Entrepreneurship
+
+🚧 Under construction
 
 <div class="tablefit cols-2">
 

@@ -111,6 +111,13 @@ PAGES = [
     ),
     (
         # Love駆動開発の章を別ページに分けた（2026-12-13）。元のページの前に作る（<!--MOVED-ANCHORS--> の表）
+        ROOT / "knowledge/research/unconscious/READER-unconscious.md",
+        ROOT / "scripts/reader-unconscious-template.html",
+        ROOT / "reader/unconscious.html",
+        "flow",
+    ),
+    (
+        # 上の章「無意識とは、何か」を概念ページに分けたあとの、残りの章のページ（2026-12-25）。unconscious.html のあとに作る
         ROOT / "knowledge/research/love-driven-dev/READER-ldd-unconscious.md",
         ROOT / "scripts/reader-ldd-unconscious-template.html",
         ROOT / "reader/ldd-unconscious.html",

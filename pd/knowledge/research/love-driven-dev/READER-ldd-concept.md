@@ -80,7 +80,7 @@ Love駆動開発は、目的や意欲の、さらに背後にあるこの「何�
 
 <strong>pjdhiro の体験：</strong>…私が作ろうとしているようで、場が渦を巻くように生まれてくる。私なのか環境なのかがわからないほど駆動源を複数感じる。因果なのか。相関なのか。
 
-振り返ると、構想が言葉になる前から、何かが動き始めていたように見えます。pjdhiro は、一人の中で点がつながっていくこの感じを、スティーブ・ジョブズが[スタンフォード大学の卒業式のスピーチ](https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says)（2005 年）で話したことに近いと見ています。大学をやめたあと、役に立つあてもなく面白くて潜り込んだカリグラフィーの授業が、十年後、最初の Macintosh の美しい書体になった、という話です。ジョブズは、点と点は先を見てつなぐことはできず、振り返ってつなぐしかない、と言いました。
+振り返ると、構想が言葉になる前から、何かが動き始めていたように見えます。pjdhiro は、一人の中で点がつながっていくこの感じを、スティーブ・ジョブズが[スタンフォード大学の卒業式のスピーチ](https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says)（2005 年）で話したことに近いと見ています。ジョブズは、点と点は先を見てつなぐことはできず、振り返ってつなぐしかない、と言いました。
 
 <details><summary>詳しく — 構想の手前の動きの、いくつかの形</summary>
 
@@ -100,7 +100,7 @@ Love駆動開発は、構想そのものについて、なぜ湧くのか、ど�
 
 <!--REF:経営学・起業研究-->
 
-出典：[Shane & Venkataraman (2000)](https://doi.org/10.5465/amr.2000.2791611) "The promise of entrepreneurship as a field of research", *Academy of Management Review* 25(1):217（[リヴァプール大学のサーバーに置かれた誌面の写し](https://indico.ph.liv.ac.uk/event/1424/sessions/1150/attachments/3345/4673/Shane%20and%20Venkataraman-PromiseEntrepreneurshipField-2000.pdf)で本文照合済。分野の定義 p.218）／[Alvarez & Barney (2007)](https://doi.org/10.1002/sej.4) "Discovery and creation: alternative theories of entrepreneurial action", *Strategic Entrepreneurship Journal* 1(1–2):11（[研究団体 effectuation.org のサイトに置かれた誌面の写し](https://effectuation.org/hubfs/Journal%20Articles/2017/05/Alvarez_et_al-2007-Strategic_Entrepreneurship_Journal.pdf)で本文照合済。発見の理論と創造の理論 p.11）。
+出典：[Shane & Venkataraman (2000)](https://doi.org/10.5465/amr.2000.2791611) "The promise of entrepreneurship as a field of research", *Academy of Management Review* 25(1):217（[リヴァプール大学のサーバーに置かれた誌面の写し](https://indico.ph.liv.ac.uk/event/1424/sessions/1150/attachments/3345/4673/Shane%20and%20Venkataraman-PromiseEntrepreneurshipField-2000.pdf)で本文照合済。分野の定義 p.218）／[Alvarez & Barney (2007)](https://doi.org/10.1002/sej.4) "Discovery and creation: alternative theories of entrepreneurial action", *Strategic Entrepreneurship Journal* 1(1–2):11–26（[研究団体 effectuation.org のサイトに置かれた誌面の写し](https://effectuation.org/hubfs/Journal%20Articles/2017/05/Alvarez_et_al-2007-Strategic_Entrepreneurship_Journal.pdf)で本文照合済。発見の理論と創造の理論 p.11）。
 
 </details>
 
@@ -108,9 +108,13 @@ Love駆動開発は、構想そのものについて、なぜ湧くのか、ど�
 
 <details class="pd-column" id="ldd-dots"><summary><span>点と点は、振り返ってつながる<span class="pd-column__sub">スティーブ・ジョブズのスピーチ</span></span></summary>
 
+ジョブズがスピーチで話したのは、大学をやめたあと、役に立つあてもなく面白くて潜り込んだカリグラフィーの授業が、十年後、最初の Macintosh の美しい書体になった、という話です。
+
 振り返ってつながる点と点に、pjdhiro は次のたとえを添えています。
 
 <strong>pjdhiro のたとえ：</strong>北極星に向かって、取り巻くように、それは Love と呼びたいものの一つの喩えです。
+
+出典：Jobs, S. (2005) スタンフォード大学の卒業式のスピーチ（[大学のサイトの全文](https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says)）。
 
 </details>
 
@@ -244,7 +248,7 @@ Love駆動開発は、Love を、恋愛に限らず、ひとまず二つの面�
 
 この見方では、確かめて直す行程は、作ったものだけでなく、作る人自身にも向いています。自分の知識や経験を確かめ直し、中を組み替えながら、自分であり続けることが、自己刷新にあたります。それは自己の創造とも呼べそうです。
 
-直していくものは、操作的な他者に入り込まれる心の隙、いわば個人のセキュリティホールのようなものです。
+pjdhiro は、直していくものを、操作的な他者に入り込まれる心の隙、いわば個人のセキュリティホールのようなものと見ています。<!--出どころ:発言 2026-11-12-->
 
 pjdhiro は、この精神力のようなものを、心理的安全性を場に提供する力と見ています。心理的安全性は場で共有されるもので、それを場に提供する力は一人ひとりの内にあります。pjdhiro は、この二つは両立すると見ています（[心理的安全性とは](psychological-safety.html)）。外の声を受け取っても崩れない人がいると、その場のほかの人も声を出しやすくなる、という向きで、個人の力が場の心理的安全性につながる、と読めます。
 <!--UML:assoc 心理的安全性 | 一人ひとりの内の力が場に提供する-->

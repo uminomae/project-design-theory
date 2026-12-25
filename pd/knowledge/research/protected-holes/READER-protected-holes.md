@@ -154,7 +154,7 @@
 | 見るところ | 自我の発達段階（クック＝グロイターほか） | 発達のレベル（リソ） |
 |---|---|---|
 | 何の並びか | 意味づけの複雑さ。何を対象として見られるか | 一つの型の中の健全さ。健全・通常・不健全が三つずつ |
-| 動き方 | 意味づけの重心として書かれる | 日ごと刻々と上下する |
+| 動き方 | ふだん安定して使える水準（重心）として書かれる。先の段階へ進むことも、前の段階へ戻ることもある（p.7） | 日ごと刻々と上下する |
 
 </div>
 
@@ -173,7 +173,7 @@
 
 <details><summary>出典</summary>
 
-出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認。成熟した防衛と、どの段階でも起こりうる病理 p.10）
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認。成熟した防衛と、どの段階でも起こりうる病理 p.10、重心と動く向き p.7）
 
 </details>
 
@@ -253,7 +253,7 @@
 
 <!--CP:how-made-->
 
-題「恐れの種類とは」（pjdhiro が選んだ）、守りたい穴という語と海の像、段階と型を恐れで結ぶ見方、型とレベルを状態として読むことは、pjdhiro の見方です。三つの分け方を並べる形と、段階の表の推測は、Claude の案です。原典は、本文を読めたものだけを使いました。リソとハドソン 1996 の型とレベルの記述は、本で確かめてから入れるため、まだ載せていません。
+題「恐れの種類とは」（pjdhiro が選んだ）、守りたい穴という語と海の像、段階と型を恐れで結ぶ見方、型とレベルを状態として読むことは、pjdhiro の見方です。原典は、レベルは動くが、基本の型は移らない、と書いています。三つの分け方を並べる形と、段階の表の推測は、Claude の案です。原典は、本文を読めたものだけを使いました。リソとハドソン 1996 の型とレベルの記述は、本で確かめてから入れるため、まだ載せていません。
 
 ## 出典
 

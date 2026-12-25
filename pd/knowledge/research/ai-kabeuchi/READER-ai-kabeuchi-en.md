@@ -103,7 +103,7 @@ The sides to layer are chosen to be as far from one another as possible. Layerin
 
 The same view is used to split checks. This site's reviews of its readers keep three checks apart as checks that do not face the same way: matching against facts, reading without context, and the conditions under which things break down ("[A careful review of the readers](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/review.md)", in Japanese).
 
-Because several sides are layered, the point indicated is taken not to move much even when one side misses.
+Because several sides are layered, this page expects the point indicated not to move much even when one side misses (this has not been checked).
 
 The way of choosing distant sides and pointing to one point between them, likened to factor analysis in statistics, is set out on another page: "[What is shedding light from three axes?](../reader/three-axes.html)" (in Japanese).
 
@@ -199,7 +199,7 @@ The tendency to accept an AI's answer without checking it is also looked at in t
 
 <strong>pjdhiro's view (translated by Claude):</strong> I have given up on AI not making mistakes, and I am thinking about how to make use of them. That is no different from how it is between people, or in the age of the internet and social media.<!--出どころ:decisions 2026-12-14-->
 
-One difference remains, though: an AI's misses tend to take a confident, specific form. The way on this page takes an AI's answers too, like answers from people or social media, as one side of the elephant.
+One thing to watch for, though: an AI tends to return a confident, specific answer even when it does not know. The way on this page takes an AI's answers too, like answers from people or social media, as one side of the elephant.
 
 People do not check all the knowledge they use by themselves; they take it in by trusting those who pass it on. This is looked at, together with how research has put it, in a concept page (under construction, in Japanese).
 

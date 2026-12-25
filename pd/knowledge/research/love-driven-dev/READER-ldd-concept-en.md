@@ -73,7 +73,7 @@ It is sometimes thought that if someone else decides the purpose, people will mo
 
 <strong>pjdhiro's experience (translated by Claude):</strong> …It seems as if I am trying to make it, but it is born as if the field were swirling into a vortex. I feel so many driving sources that I cannot tell whether it is me or the environment. Is it causation? Is it correlation?
 
-Looking back, it seems as though something had begun to move before the vision was put into words. pjdhiro sees this feeling of dots connecting within one person as close to what Steve Jobs talked about in a [Stanford commencement speech](https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says) (2005). After dropping out of college, he sat in on a calligraphy class because he found it interesting, with no prospect of it ever being useful, and ten years later it became the beautiful typography of the first Macintosh. Jobs said that you cannot connect the dots looking forward; you can only connect them looking backward.
+Looking back, it seems as though something had begun to move before the vision was put into words. pjdhiro sees this feeling of dots connecting within one person as close to what Steve Jobs talked about in a [Stanford commencement speech](https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says) (2005). Jobs said that you cannot connect the dots looking forward; you can only connect them looking backward.
 
 <details><summary>More — some forms of the movement before a vision</summary>
 
@@ -93,7 +93,7 @@ Looking back, many people have experienced dots connecting before a vision, as i
 
 <!--REF:Management studies and entrepreneurship research-->
 
-Sources: [Shane & Venkataraman (2000)](https://doi.org/10.5465/amr.2000.2791611) "The promise of entrepreneurship as a field of research", *Academy of Management Review* 25(1):217 (full text checked against [a copy of the journal pages on a University of Liverpool server](https://indico.ph.liv.ac.uk/event/1424/sessions/1150/attachments/3345/4673/Shane%20and%20Venkataraman-PromiseEntrepreneurshipField-2000.pdf); definition of the field p.218) / [Alvarez & Barney (2007)](https://doi.org/10.1002/sej.4) "Discovery and creation: alternative theories of entrepreneurial action", *Strategic Entrepreneurship Journal* 1(1–2):11 (full text checked against [a copy of the journal pages on the site of the research group effectuation.org](https://effectuation.org/hubfs/Journal%20Articles/2017/05/Alvarez_et_al-2007-Strategic_Entrepreneurship_Journal.pdf); discovery theory and creation theory p.11).
+Sources: [Shane & Venkataraman (2000)](https://doi.org/10.5465/amr.2000.2791611) "The promise of entrepreneurship as a field of research", *Academy of Management Review* 25(1):217 (full text checked against [a copy of the journal pages on a University of Liverpool server](https://indico.ph.liv.ac.uk/event/1424/sessions/1150/attachments/3345/4673/Shane%20and%20Venkataraman-PromiseEntrepreneurshipField-2000.pdf); definition of the field p.218) / [Alvarez & Barney (2007)](https://doi.org/10.1002/sej.4) "Discovery and creation: alternative theories of entrepreneurial action", *Strategic Entrepreneurship Journal* 1(1–2):11–26 (full text checked against [a copy of the journal pages on the site of the research group effectuation.org](https://effectuation.org/hubfs/Journal%20Articles/2017/05/Alvarez_et_al-2007-Strategic_Entrepreneurship_Journal.pdf); discovery theory and creation theory p.11).
 
 </details>
 
@@ -101,9 +101,13 @@ Sources: [Shane & Venkataraman (2000)](https://doi.org/10.5465/amr.2000.2791611)
 
 <details class="pd-column" id="ldd-dots"><summary><span>Dots connect looking backward<span class="pd-column__sub">Steve Jobs's speech</span></span></summary>
 
+This is the story Jobs told in the speech. After dropping out of college, he sat in on a calligraphy class because he found it interesting, with no prospect of it ever being useful, and ten years later it became the beautiful typography of the first Macintosh.
+
 To the dots that connect looking backward, pjdhiro adds the following image.
 
 <strong>pjdhiro's image (translated by Claude):</strong> Heading toward the North Star, circling around it — that is one image of what I want to call Love.
+
+Source: Jobs, S. (2005), Stanford commencement speech ([full text on the university's site](https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says)).
 
 </details>
 
@@ -227,7 +231,7 @@ This definition does not settle what the name Love-Driven Development points to.
 
 In this view, the stages of checking and fixing are directed not only at what was made but also at the person making it. Rechecking one's own knowledge and experience, and continuing to be oneself while rearranging what is inside, is self-renewal. It could also be called the creation of the self.
 
-What gets fixed is the gaps in the mind through which manipulative others get in, something like an individual's security holes.
+pjdhiro sees what gets fixed as the gaps in the mind through which manipulative others get in, something like an individual's security holes.
 
 pjdhiro sees this something like mental strength as the power to provide psychological safety to the field. Psychological safety is something shared in the field, and the power to provide it to the field lies within each person. pjdhiro sees these two as compatible ([What is psychological safety?](psychological-safety-en.html)). It can be read that an individual's power connects to the psychological safety of the field in this direction: when there is someone who does not break down on receiving outside voices, the other people in that field also find it easier to speak up.
 

@@ -92,7 +92,7 @@
 
 <aside id="cf-listen-1" class="reader-listening glow-card" aria-labelledby="cf-listen-1-title">
   <h3 id="cf-listen-1-title" class="reader-listening__title">あわせて聴きたい</h3>
-  <p>二つが合わさって、一つになる</p>
+  <p>二つが見分けられるのに、一つであるかのよう</p>
   <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/0AiRpK3u9OeM37Wsdkk8eJ" title="Spotifyで聴く AKINO「創聖のアクエリオン」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
 </aside>
 
@@ -504,12 +504,12 @@
 
 さまざまな分野のたとえの原典（それぞれのたとえの終わりにも置いています）：
 
-- 場の量子論：Tong, D. (2006–2007). *Quantum Field Theory*（University of Cambridge の講義ノート）。2 章 2.1・2.4 節・4 章 4.1 節・5 章 5.1〜5.3 節。[講義ノート](https://davidtong.org/teaching/quantum-field-theory/)。スピンが自転でない所は、同 *Topics in Quantum Mechanics* の 4 章 4.2.3 節（[講義ノート](https://davidtong.org/teaching/topics-in-quantum-mechanics/)）
+- 受精：Inoue, N., Ikawa, M., Isotani, A., & Okabe, M. (2005). *Nature*, 434, 234–238. [doi:10.1038/nature03362](https://doi.org/10.1038/nature03362)・Bianchi, E., Doe, B., Goulding, D., & Wright, G. J. (2014). *Nature*, 508, 483–487. [doi:10.1038/nature13203](https://doi.org/10.1038/nature13203)・Reichmann, J., et al. (2018). *Science*, 361(6398), 189–193. [doi:10.1126/science.aar7462](https://doi.org/10.1126/science.aar7462)
 - 般若心経：『般若波羅蜜多心經』玄奘訳。大正蔵 8 巻 No.251、848 頁。[SAT 大蔵経テキストデータベース](https://21dzk.l.u-tokyo.ac.jp/SAT2018/T0251.html)
 - 国生み：『古事記』上巻。[Wikisource の本文](https://zh.wikisource.org/wiki/古事記/上卷)
 - ☯︎（太極図）：周敦頤『太極図説』。[Wikisource の本文](https://zh.wikisource.org/wiki/太極圖說)・Rothenberg, A. (1971). The process of Janusian thinking in creativity. *Archives of General Psychiatry*, 24(3), 195–205. [doi:10.1001/archpsyc.1971.01750090001001](https://doi.org/10.1001/archpsyc.1971.01750090001001)
 - ヘーゲルのアウフヘーベン：Hegel, G. W. F. (1807). *Phänomenologie des Geistes*, Vorrede. [Lasson 編・1907 年の版](https://archive.org/details/phnomenologied00hege)・[Baillie 訳・1910 年](https://archive.org/details/cu31924097557171)・Hegel, G. W. F. (1812). *Wissenschaft der Logik*, Bd. 1. [初版の走査](https://archive.org/details/wissenschaftderl01hege)
-- 受精：Inoue, N., Ikawa, M., Isotani, A., & Okabe, M. (2005). *Nature*, 434, 234–238. [doi:10.1038/nature03362](https://doi.org/10.1038/nature03362)・Bianchi, E., Doe, B., Goulding, D., & Wright, G. J. (2014). *Nature*, 508, 483–487. [doi:10.1038/nature13203](https://doi.org/10.1038/nature13203)・Reichmann, J., et al. (2018). *Science*, 361(6398), 189–193. [doi:10.1126/science.aar7462](https://doi.org/10.1126/science.aar7462)
+- 場の量子論：Tong, D. (2006–2007). *Quantum Field Theory*（University of Cambridge の講義ノート）。2 章 2.1・2.4 節・4 章 4.1 節・5 章 5.1〜5.3 節。[講義ノート](https://davidtong.org/teaching/quantum-field-theory/)。スピンが自転でない所は、同 *Topics in Quantum Mechanics* の 4 章 4.2.3 節（[講義ノート](https://davidtong.org/teaching/topics-in-quantum-mechanics/)）
 - ジュリア集合：Milnor, J. (1990). *Dynamics in One Complex Variable: Introductory Lectures*. 定理 3.9。[arXiv:math/9201272](https://arxiv.org/abs/math/9201272)。動画の作り方は、[Karl Sims の解説](https://www.karlsims.com/julia.html)
 - ベナール対流：[Prigogine (1977)](https://www.nobelprize.org/uploads/2018/06/prigogine-lecture.pdf)・[Rayleigh (1916)](https://doi.org/10.1080/14786441608635602)・[Bénard (1901)](https://archive.org/details/lestourbillonsce00bena)
 - チームの中間点：Gersick, C. J. G. (1988). Time and transition in work teams. *Academy of Management Journal*, 31(1), 9–41. [doi:10.2307/256496](https://doi.org/10.2307/256496)

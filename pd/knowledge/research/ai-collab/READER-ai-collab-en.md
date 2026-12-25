@@ -69,7 +69,7 @@ Sources: [Brown et al. (2020)](https://arxiv.org/abs/2005.14165) "Language Model
 
 ### Close to test cases and regression tests
 
-pjdhiro's judgments are written into test cases as the expected output, and what Claude writes is checked against them at each review. Looking at whether an error corrected before is being repeated corresponds to a regression test. In pjdhiro's words, while making a long site, one is building something like a quality test for the time of review.
+In terms of software testing, pjdhiro's judgments are written into test cases as the expected output, and what Claude writes is checked against them at each review. Looking at whether an error corrected before is being repeated corresponds to a regression test. In pjdhiro's words, while making a long site, one is building something like a quality test for the time of review.
 
 ### Moved into automatic checks
 

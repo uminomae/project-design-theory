@@ -297,13 +297,13 @@ Love と呼びたいものは、目では見えません。第二部では、見
 この章の本文は、別のページに分けました。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="ldd-unconscious.html">
+<a class="reader-linkcard glow-link" href="unconscious.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">無意識とは</span><span class="reader-linkcard__sub">人の心は、本人が思っているとおりにできているのか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-unconscious.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">無意識とは</span><span class="reader-linkcard__sub">人の心は、本人が思っているとおりにできているのか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/unconscious.html</span></span>
 </a>
 </div>
 
-<!--MOVED-ANCHORS:ldd-unconscious.html-->
+<!--MOVED-ANCHORS:unconscious.html-->
 
 ## 信頼や愛の感じは、どこから来るのか
 
@@ -311,14 +311,14 @@ Love と呼びたいものは、目では見えません。第二部では、見
 
 <a id="ldd-source-why"></a>人は、ある人を信頼したり、好きになったりします。その感じは、目の前の相手を見て、そのつど生まれているのでしょうか。
 
-作曲家のベルリオーズは、英語をひと言も知らないまま、イギリスの劇団の『ハムレット』でオフィーリアを演じた俳優に恋をした、と回想録に書いています。舞台の言葉も分からないうちに、恋は始まっていました。フロイト、クライン、ユングは、信頼や愛の感じのいくらかが、目の前の相手からだけでなく、本人が意識していない型から来る、と書いています。
+作曲家のベルリオーズは、英語をひと言も知らないまま、イギリスの劇団の『ハムレット』でオフィーリアを演じた俳優に恋をした、と回想録に書いています。俳優の演技や声の調子が、訳の言葉よりずっと多くを伝えた、とも書いています。舞台の言葉も分からないうちに、恋は始まっていました。フロイト、クライン、ユングは、信頼や愛の感じのいくらかが、目の前の相手からだけでなく、本人が意識していない型から来る、と書いています。
 
 この章の本文は、別のページに分けました。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="ldd-unconscious.html#信頼や愛の感じはどこから来るのか">
+<a class="reader-linkcard glow-link" href="ldd-unconscious.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">無意識とは：信頼や愛の感じは、どこから来るのか</span><span class="reader-linkcard__sub">転移・対象関係・元型。三人が描いた、本人の意識していない型を並べる。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-unconscious.html#信頼や愛の感じはどこから来るのか</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">信頼や愛の感じは、どこから来るのか</span><span class="reader-linkcard__sub">転移・対象関係・元型。三人が描いた、本人の意識していない型を並べる。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-unconscious.html</span></span>
 </a>
 </div>
 
@@ -925,7 +925,8 @@ Love駆動開発は、手順の形をとりません。pjdhiro は、Love駆動�
 | 信頼と安心は、似たものと、どう違うのか（第五部の章を移したもの） | [信頼とは](trust.html) | 標準ライブラリ |
 | 創造の五段階と、30 の学問領域で似た形が報告されている事例（第二部の章を分けたもの） | [創造は、どんな形をしているのか](ldd-creation.html) | 自作ライブラリ |
 | 心で感じていることと物理が描く形の、構造の似かた（第二部の章を分けたもの） | [物理と、構造はどこまで似ているか](ldd-physics.html) | 自作ライブラリ |
-| 人の心は、本人が思っているとおりにできているのか、信頼や愛の感じはどこから来るのか（第四部の二つの章を分けたもの） | [無意識とは](ldd-unconscious.html) | 標準ライブラリ |
+| 人の心は、本人が思っているとおりにできているのか（第四部の章を分けたもの） | [無意識とは](unconscious.html) | 標準ライブラリ |
+| 信頼や愛の感じは、どこから来るのか（第四部の章を分けたもの） | [信頼や愛の感じは、どこから来るのか](ldd-unconscious.html) | 標準ライブラリ |
 | 心は、何から、どうやって自分を守っているのか、その守りはどんなときにゆるむのか（第四部の二つの章を分けたもの） | [心理的防衛機制とは](defense-mechanisms.html) | 標準ライブラリ |
 | 段階ごとに、何が脅威に見え、どう守るか（第四部の章を分けたもの） | [自我の発達段階とは](developmental-stages.html) | 標準ライブラリ |
 | いくつもの分野に探しに行ったわけと、Love駆動開発が生まれるまでの一年（巻末の背景と経緯の章を合わせたもの） | [私というアプリを、読めるようにした一年](love-trajectory.html) | 記録 |

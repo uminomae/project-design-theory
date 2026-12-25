@@ -542,7 +542,7 @@ The body of this chapter has been moved to a separate page.
 
 <a id="ldd-source-why"></a>People come to trust someone, or to like someone. Is that feeling born each time from looking at the person in front of them?
 
-The composer Berlioz writes in his memoirs that, without knowing a single word of English, he fell in love with an actress who played Ophelia in *Hamlet* with an English company. While he could not understand the words on the stage, the love had begun. Freud, Klein and Jung wrote that some of the feelings of trust and love come not only from the person in front of one, but from patterns one is not conscious of.
+The composer Berlioz writes in his memoirs that, without knowing a single word of English, he fell in love with an actress who played Ophelia in *Hamlet* with an English company. He also writes that the acting and the tones of the voices conveyed far more to him than the words of the translation. While he could not understand the words on the stage, the love had begun. Freud, Klein and Jung wrote that some of the feelings of trust and love come not only from the person in front of one, but from patterns one is not conscious of.
 
 The body of this chapter has been moved to a separate page.
 

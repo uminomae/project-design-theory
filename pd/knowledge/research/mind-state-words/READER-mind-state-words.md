@@ -15,6 +15,10 @@
 
 このサイトの読み物は、その源の一つを、受け取る人の心の状態に見ています。何をおそれ、何を失いたくないと感じているかで、同じ言葉の届き方が変わるのかもしれません。
 
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+言葉ごとの表を段階ごとに読み比べると、同じ段階では、多くの言葉が、その段階が失いたくないものに引き寄せて受け取られるのかもしれません。たとえば「[信頼](#msw-word-trust)」「[会議](#msw-word-meeting)」「[理解負債](#msw-word-comprehension-debt)」の三つの表では、順応の行は仲間でいることへ、専門家の行は腕や基準の確かさへ、達成者の行は目標や先の見込みへ寄っています。どの行も、原典の段階の記述からの推測です。
+</div>
+
 <div class="msw-flow" role="img" aria-label="原典の記述から、段階の特徴、言葉の表の根拠、受け取られ方の推測へ"><span>原典の記述</span><span>段階の特徴（面ごと）</span><span>言葉の表の根拠</span><span class="msw-flow__guess">受け取られ方（推測）</span></div>
 
 - **段階の特徴**：段階ごとの短い要約と、原典の記述のある頁の案内。一覧は「[クック＝グロイターの段階の記述](stage-descriptions.html#stage-features)」にあります
