@@ -123,6 +123,7 @@ def expand(md, ktype=None, here=None):
     props = {}
     if "<!--UML:" in md:
         # from_uml の図は、印からその場で描き直す（印が図の正本。手で頼む図の代わり）。印の種類ごとの描き方は uml_form_marks.draw_page
+        import svg_text_fit
         import uml_form_marks
         figs = {f["id"]: f for f in json.loads(FIGURES.read_text(encoding="utf-8"))["figures"]}
         for fid in FIGURE.findall(md):
@@ -130,10 +131,10 @@ def expand(md, ktype=None, here=None):
             if f.get("from_uml"):
                 if fid.endswith("-uml-full"):  # つながりの全部をたどるフル版（<!--UML:system …-->・試し 14）
                     import uml_system_map
-                    (ROOT / f["image"].removeprefix("../")).write_text(uml_system_map.draw(md, f["page"]), encoding="utf-8")
+                    (ROOT / f["image"].removeprefix("../")).write_text(svg_text_fit.must_fit(uml_system_map.draw(md, f["page"]), fid), encoding="utf-8")
                     props[fid] = uml_system_map.props(md, f["page"])
                     continue
-                (ROOT / f["image"].removeprefix("../")).write_text(uml_form_marks.draw_page(md, here or f.get("page")), encoding="utf-8")
+                (ROOT / f["image"].removeprefix("../")).write_text(svg_text_fit.must_fit(uml_form_marks.draw_page(md, here or f.get("page")), fid), encoding="utf-8")
                 # 図の題と、題の i の小窓に置くプロパティ（2026-12-17）。プロパティは印から作るので、手で書かない
                 props[fid] = uml_form_marks.props(md, ktype)
     md = UML.sub("", md)  # どの種類のページの印も、公開の html には出さない

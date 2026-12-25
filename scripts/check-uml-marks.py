@@ -45,6 +45,7 @@
 15. 論の幹（§8.10・2026-12-23）：ページをまたぐ流れのモデル（uml-trunk/trunk.json）の、根拠の章と言い回しが公開のページに
    あるか、番号と部品が欠けていないか、図と表が今のモデルから作ったものと同じか。« » の語が UML のキーワードか、
    宣言したステレオタイプ（site-about/uml-profile.json・§8.11）で、宣言した相手にだけ付いているか。
+16. 図の字（2026-12-25）：道具が描いた図の字が、箱からはみ出すか、ほかの字と重なっていないか（pd/scripts/svg_text_fit.py）。
 
 16. 図の箱のリンク（§8.11・2026-12-25）：やり方・アダプタ・テストコード・記録の図に、箱のリンクが一つも無ければ止める。
    公開のページに置いた図のリンク（a.uml-link）の行き先のページと、章の id が、実際にあるか。
@@ -62,6 +63,7 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 PD = REPO / "pd"
 sys.path.insert(0, str(PD / "scripts"))
+import svg_text_fit  # noqa: E402
 import uml_class_marks  # noqa: E402
 import uml_practice_marks  # noqa: E402
 import uml_form_marks  # noqa: E402
@@ -268,6 +270,8 @@ def main():
     for img in sorted((PD / "assets/img").glob("uml-*.svg")):
         if "\n\n" in img.read_text(encoding="utf-8"):
             errs.append(f"{img.relative_to(REPO)}：図の中に空の行がある（ページの中で図が切れ、文字だけになる）")
+    for img in sorted([*(PD / "assets/img").glob("uml-*.svg"), *(PD / "assets/img").glob("concept-*-definition.svg")]):
+        errs += [f"{img.relative_to(REPO)}：図の{x}（直し方は pd/scripts/svg_text_fit.py の頭）" for x in svg_text_fit.faults(img.read_text(encoding="utf-8"))]
 
     for pg in json.loads(PAGES.read_text(encoding="utf-8"))["pages"]:
         stem = Path(pg["src"]).stem.removeprefix("READER-")

@@ -332,9 +332,10 @@ def draw_flow(m, L):
         x += gap
         at = len(o)
         o.append(f'<rect x="{x:.1f}" y="{y - ah / 2}" width="{aw:.1f}" height="{ah}" rx="22" fill="#f8fafc" stroke="{navy}" stroke-width="2.2"/>')
-        words(name + "()", x, aw, y - 12, 21, fill="#0f172a", font_weight="bold")
+        words(name + "()", x, aw, y - 12 if k else y, 21, fill="#0f172a", font_weight="bold")
         last = len(o)
-        words(f"問い {k}", x, aw, y + 24, 16, fill="#64748b")
+        if k:  # 確かめる問いの無い動きには、数を出さない
+            words(f"問い {k}", x, aw, y + 24, 16, fill="#64748b")
         o[at:] = wrap(L["ops"].get(name), f"「{name}」の章へ", o[at:], name=range(1, last - at))
         if aside:
             ax, by = x + aw / 2, y + ah / 2
