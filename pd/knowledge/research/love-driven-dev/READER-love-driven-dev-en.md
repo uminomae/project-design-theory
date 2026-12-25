@@ -287,7 +287,7 @@ Symbols such as words and numbers are lined up in a single row, so when things a
 
 <details><summary>More — why trust is placed separately from survival</summary>
 
-"What Is Consciousness" looks, in the direction of survival, at threat, safety, status and resources, and in the direction of trust, at attachment, belonging, trust and intersubjectivity (experience and meaning being shared between people). Why is trust placed separately from survival? pjdhiro had knowledge in the head from books on psychoanalysis, developmental psychology, neurotransmitters and neuroeconomics ([Psychology that influenced pjdhiro](influences-psychology.html), in Japanese). Within that, pjdhiro had the following experience.
+"What Is Consciousness" looks, in the direction of survival, at threat, safety, status and resources, and in the direction of trust, at attachment, belonging, trust and intersubjectivity (experience and meaning being shared between people). Why is trust placed separately from survival? pjdhiro had knowledge in the head from books on psychoanalysis, developmental psychology, neurotransmitters and neuroeconomics ([Psychology that influenced pjdhiro](influences-psychology-en.html)). Within that, pjdhiro had the following experience.
 
 <strong>pjdhiro's experience (translated by Claude):</strong> At the last stage of metacognition, when, like an ouroboros, the seeing I and the seen I are born, there is no sense of fit there; rather, separate from the seeing I, there is a feeling as if there is something, a presence, at the end of a cable like an umbilical cord beyond the top of my head, that gives a stability like the universe.
 
@@ -609,7 +609,7 @@ As examples of things that loosen the protection, that enfold, pjdhiro names emp
 
 The first is the side of watching one's own mind as an object, the side that points. Watching emotions as objects appears as emotional metacognition in the chapter "[Why are feelings similar to trust hard to tell apart?](#ldd-discern)". Cognitive behavioral therapy and *shikan* (the separate page "[What is shikan?](shikan.html)", in Japanese) are examples of this side.
 
-The second is the enfolding side, of situations that undo protection. What Winnicott called "holding", the whole of the care surrounding the infant, is an example of this side. What he called holding is seen in the chapter "[How do reassurance and dependence differ from trust?](#ldd-safety)". An introduction to Winnicott's theory is on the separate page "[Psychology that influenced pjdhiro](influences-psychology.html#ドナルドウィニコット--ホールディング)" (in Japanese). Empathic understanding and reverie (Bion's containing) are also examples of this side. In Miller's interviews at the head of the chapter, the first side, giving back the results, and the second side, listening and reflecting back, were in the same setting.
+The second is the enfolding side, of situations that undo protection. What Winnicott called "holding", the whole of the care surrounding the infant, is an example of this side. What he called holding is seen in the chapter "[How do reassurance and dependence differ from trust?](#ldd-safety)". An introduction to Winnicott's theory is on the separate page "[Psychology that influenced pjdhiro](influences-psychology-en.html#donald-winnicott--holding)". Empathic understanding and reverie (Bion's containing) are also examples of this side. In Miller's interviews at the head of the chapter, the first side, giving back the results, and the second side, listening and reflecting back, were in the same setting.
 
 🚧 Under construction: cognitive behavioral therapy, empathic understanding and reverie will be written after reading and checking the full text of the sources.
 
@@ -1941,7 +1941,7 @@ How this year was traveled is laid out in another reader, "[A year of making the
 
 ### Readers opened from this reader
 
-- [Psychology that influenced pjdhiro](influences-psychology.html) (in Japanese): lines up the theories of psychology that have influenced pjdhiro (psychoanalysis and developmental psychology), with the scholars' names and pjdhiro's impressions.
+- [Psychology that influenced pjdhiro](influences-psychology-en.html): lines up the theories of psychology that have influenced pjdhiro (psychoanalysis and developmental psychology), with the scholars' names and pjdhiro's impressions.
 - [Management studies that influenced pjdhiro](influences-management.html) (in Japanese): lines up the books of management studies that have influenced pjdhiro (strategy, finance, marketing, project management, innovation, organization), with the editions read and pjdhiro's impressions (under construction).
 - [What is a gravity well?](gravity-well.html) (in Japanese): an explanation of the picture this page uses as an analogy.
 - [Breadth-of-perspective screener](stages-screener.html) (in Japanese): a tool for trying out the work of dividing oneself yourself.

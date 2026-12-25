@@ -4161,6 +4161,24 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/influences-psychology-en.html",
+   "path": "pd/reader/influences-psychology-en.html",
+   "title": "Psychology That Influenced pjdhiro | Project Design",
+   "lang": "en",
+   "knowledgeType": "log",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdCatalog",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/enneagram.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-realization.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/influences-psychology.html",
    "path": "pd/reader/influences-psychology.html",
    "title": "影響を受けた心理学 | Project Design",
@@ -4170,7 +4188,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.038",
+   "version": "1.039",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
@@ -5584,7 +5602,7 @@
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/ks/",
-    "https://uminomae.github.io/project-design-theory/reader/influences-psychology.html",
+    "https://uminomae.github.io/project-design-theory/reader/influences-psychology-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-history.html"
    ]
@@ -5839,7 +5857,7 @@
     "https://uminomae.github.io/project-design-theory/reader/heart-sutra.html",
     "https://uminomae.github.io/project-design-theory/reader/holding.html",
     "https://uminomae.github.io/project-design-theory/reader/influences-management.html",
-    "https://uminomae.github.io/project-design-theory/reader/influences-psychology.html",
+    "https://uminomae.github.io/project-design-theory/reader/influences-psychology-en.html",
     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-compare-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html",

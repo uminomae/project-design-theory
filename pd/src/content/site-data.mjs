@@ -555,6 +555,7 @@ export const TRANSLATIONS = {
     "section.references.body":
       "pjdhiro が影響を受けてきた論です。原典の一部は、日本語で読めます。",
     "repo.refPsychology": "影響を受けた心理学",
+    "repo.refPsychology.href": "./reader/influences-psychology.html",
     "repo.refPsychologyDesc":
       "精神分析・発達心理・幸せになるための心理学。学者の名前、主要な論の短い説明、pjdhiro の印象の順に紹介する（説明と印象は一部が工事中）",
     "repo.refManagement": "影響を受けた経営学",
@@ -1068,8 +1069,9 @@ export const TRANSLATIONS = {
     "section.references.body":
       "The theories that have influenced pjdhiro. Some of the source texts can be read in Japanese translation.",
     "repo.refPsychology": "Psychology That Influenced pjdhiro",
+    "repo.refPsychology.href": "./reader/influences-psychology-en.html",
     "repo.refPsychologyDesc":
-      "Psychoanalysis, developmental psychology, and psychology for becoming happy: the scholar, a short note on the main theory, and pjdhiro's impression; some notes are still under construction (Japanese)",
+      "Psychoanalysis, developmental psychology, and psychology for becoming happy: the scholar, a short note on the main theory, and pjdhiro's impression; some notes are still under construction",
     "repo.refManagement": "Management That Influenced pjdhiro",
     "repo.refManagementDesc":
       "Strategy, finance, marketing, project management, innovation, and organizations: the edition pjdhiro read, and pjdhiro's impression; some impressions are still under construction (Japanese)",

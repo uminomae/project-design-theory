@@ -1930,7 +1930,15 @@
     {
      "text": "pjdhiro が影響を受けてきた心理学の論を、一人ずつ紹介します。学者の名前と、pjdhiro の印象を並べます。同じ道をなぞるように学びたい人は、上から順に読んでいくことができます。🚧 論の短い説明は工事中です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Psychology That Influenced pjdhiro",
+    "overview": [
+     {
+      "text": "This page introduces, one person at a time, the theories of psychology that have influenced pjdhiro. The names of the scholars and pjdhiro's impressions are placed side by side. Those who want to learn by following the same path can read in order from the top. 🚧 The short explanations of the theories are under construction."
+     }
+    ]
+   }
   },
   "reader/information-processing-patterns.html": {
    "title": "情報処理のデザインパターン",

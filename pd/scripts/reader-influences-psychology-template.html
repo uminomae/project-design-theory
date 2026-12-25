@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。印象が揃ったら外し、sitemap.xml・llms.txt に入れる
+  - 英語版 influences-psychology-en.html（Claude の訳・2026-12-25・工事中）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -41,6 +42,8 @@
     <meta name="robots" content="noindex">
     <title>影響を受けた心理学 | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/influences-psychology.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/influences-psychology.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/influences-psychology-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="pjdhiro が影響を受けてきた心理学の論を、学者の名前と pjdhiro の印象を並べて紹介する（論の短い説明は工事中）。精神分析（フロイトの転移・ユングの無意識と夢・河合隼雄の神話と民話と元型・クラインの対象関係・ウィニコットのホールディング・ビオンのベータ要素・新田信也の悪さと弱さで分類する視点）と発達心理（クック＝グロイターの自我の発達段階・ウィルバーの四象限・リソのエニアグラム）。">
     <meta property="og:title" content="影響を受けた心理学">
@@ -87,6 +90,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="influences-psychology.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="influences-psychology-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

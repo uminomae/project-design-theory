@@ -249,6 +249,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 影響を受けた心理学の英語版（2026-12-25・Claude の訳・工事中）
+        ROOT / "knowledge/research/influences-psychology/READER-influences-psychology-en.md",
+        ROOT / "scripts/reader-influences-psychology-en-template.html",
+        ROOT / "reader/influences-psychology-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/influences-management/READER-influences-management.md",
         ROOT / "scripts/reader-influences-management-template.html",
         ROOT / "reader/influences-management.html",
