@@ -482,13 +482,19 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 
 <a id="cm-refuse"></a>**支えを受け取れない時は。** 三つの所から見られそうです（並べたのは Claude）。
 
-- **どう聞こえるか。** 発達心理学者のクック＝グロイターの記述では、批判は、ある段階では人そのものへの叱責に聞こえ、別の段階では役立つ情報になります（「[発達段階とは](developmental-stages.html#段階ごとに同じ言葉の意味はどう違うか)」）。
+- **どう聞こえるか。** 発達心理学者のクック＝グロイターの記述では、批判は、ある段階では人そのものへの叱責に聞こえ、別の段階では役立つ情報になります（「[発達段階とは](developmental-stages.html#段階ごとに同じ言葉の意味はどう違うか)」）。米国で学び直す大人の聞き取りでも、先生の支えに挙げたものは、はっきりした説明、気づかい、見落としの指摘と、段階ごとに違いました。少人数の調査で、段階のせいとは言い切れません。
 - **だれから、何を受け取るか。** 自分よりできる同僚に仕事を手伝ってもらう場面を読むと、立場が脅かされる感じが強まり、それが羨みとつながっていました。愚痴を聴いてもらう場面では、強まっていません。創造は測っていない実験です。
-- **要らないと感じるか。** ウィニコットは、世話が当てにならないと、考える働きが母に取って代わり、母を要らなくすることがある、と書きました。同じ読書が、人へ戻る支えにも、人を遠ざける守りにもなりそうです（見立て）。
+- **要らないと感じるか。** ウィニコットは、世話が当てにならないと、考える働きが母に取って代わり、母を要らなくすることがある、と書きました。
 
 手助けの量も関わりそうです。恋人や夫婦の四つの調査、合わせて 298 組のまとめでは、頼ることを避ける人のつらさは、手助けが中くらいの時に強く、もっと多いと和らぎました。ただし、調査ごとの結果はそろっていません。
 
 受け取らないことが、いつも守りとは限りません。相手が本当に見下している時は、断るほうが理にかなっています。
+
+<a id="cm-reading"></a>**本へ向かうのは、支えか、守りか。** どちらかに分けるのは、難しそうです（見立て）。ルソーは『告白』に、空想の友人たちに夢中で、訪ねてきた人を手荒に迎えたころのことを書きました。その空想が、小説『新エロイーズ』の始まりになっています。プルーストは、読書は、自分の心の働きを目覚めさせるうちは良く、その代わりになると危うい、と書きました。人から離れるかどうかとは、別の分け目です。
+
+<a id="cm-teach"></a>**教えるのと聴くのは、いつ届くか。** 売り方を話す実験では、聴き手の気が散らされた組の話し手は、あとで書いた標語が平均 5.8 本でした。散らされない組は 10.7 本です。ただし、聴かれる感じと創造性の自己評価に、直のつながりが出なかった調査もあります。教えるほうでは、7〜9歳の子どもが、求めていない手助けを受けると、答えでもヒントでも「得意だ」と感じにくくなりました。実験ごとにはそろわず、創造も測っていません。
+
+作家のジョージ・エリオットは、狙いが届かなかった所を指す異論は役に立つ、と書きました。同じ年、編集者の共感が足りないと腹を立て、連作を閉じています。教えるか聴くかに加えて、求めたか、受け入れられているかも、届き方を分けるのかもしれません（見立て）。
 
 「今の見立て」は Claude のものです。考えに詰まった時の問いは、「いま、心の中の誰の前で考えているのか」と置けそうです。責める声が止まらずつらい時は、一人で戦うより、聴いてくれる人のいる所へ行くほうが、軽い入口になりそうです。
 
@@ -518,6 +524,12 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 - Winnicott, D. W. (1951). [Transitional Objects and Transitional Phenomena](https://hegel1313.law.columbia.edu/files/2026/05/winnicott_transitional_objects_and_transitional_phenomena.pdf)（1958 年の論文集の章。大学の授業用の写し）。引いた所：p.237
 - Winnicott, D. W. (1949). [Mind and its Relation to the Psyche-Soma](https://doi.org/10.1111/j.2044-8341.1954.tb00864.x)（リンクは 1954 年の雑誌の版）。読んだのは 1958 年の論文集の章で、上げた人と権利の分からない写しです。引いた所：論文集の pp.246–247
 - Tai, K., Lin, K. J., Lam, C. K., & Liu, W. (2023). [Biting the Hand That Feeds](https://ira.lib.polyu.edu.hk/bitstream/10397/94878/1/Tai_Biting_Hand_Feeds.pdf)（著者の原稿。大学の公開リポジトリ）. *Journal of Applied Psychology*, 108(1), 27–52. [DOI 10.1037/apl0000580](https://doi.org/10.1037/apl0000580)。引いた所：研究 3A
+- Rousseau, J.-J. [*Les Confessions*, Livre IX](https://fr.wikisource.org/wiki/Les_Confessions_(Rousseau)/Livre_IX)（フランス語の原文・Wikisource）。要約は Claude
+- Proust, M. Journées de lecture. [*Pastiches et mélanges*](https://fr.wikisource.org/wiki/Pastiches_et_M%C3%A9langes/Texte_entier)（フランス語の原文・Wikisource。1921 年の版）。要約は Claude
+- Castro, D. R., et al. (2018). [Mere listening effect on creativity and the mediating role of psychological safety](https://kclpure.kcl.ac.uk/ws/files/94239382/Castro_Anseel_Kluger_et_al_Mere_listening.pdf)（著者の原稿。大学の公開リポジトリ）. *Psychology of Aesthetics, Creativity, and the Arts*, 12(4), 489–502. [DOI 10.1037/aca0000177](https://doi.org/10.1037/aca0000177)。引いた所：研究 2 と 5、限界
+- Sierksma, J., & Brummelman, E. (2025). ["Here, Let Me Do It for You": Psychological Consequences of Receiving Direct and Indirect Help in Childhood](https://pmc.ncbi.nlm.nih.gov/articles/PMC12379839/). *Child Development*, 96(5), 1660–1674. [DOI 10.1111/cdev.14259](https://doi.org/10.1111/cdev.14259)。引いた所：三つの実験をまとめた分析、研究 2 の考察、限界
+- Cross, J. W.（編）. [*George Eliot's Life, as Related in Her Letters and Journals*, vol. 1](https://archive.org/details/georgeeliotslife01elioiala)。引いた所：1857 年 2 月 4 日の手紙（p.309）と、同じ年の 10 月の日記（pp.336–337）。要約は Claude
+- Kegan, R., Broderick, M., Drago-Severson, E., Helsing, D., Popp, N., & Portnow, K. (2001). [*Toward a New Pluralism in ABE/ESOL Classrooms*](https://www.govinfo.gov/content/pkg/ERIC-ED465014/pdf/ERIC-ED465014.pdf). NCSALL Reports #19。引いた所：pp.306, 313, 318（頁の下に番号が二つあり、目次と合うほうの番号）
 
 </details>
 
@@ -591,6 +603,8 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 - 会ったことのない人の支えは、人と会うことの代わりになるのか。会えるまでの間をつなぐのか。
 - 支えてくれる人に「違う」と言っても、支えが無くならないと思えるのは、どんな時か。
 - 支え合う輪に入れない人が、本や道具や、顔の見えない読み手から得る支えは、創り続ける力になるのか。支えを受け取れない人に、無力だと見られていると感じさせずに届く支えは、創る時にも働くのか。
+- 本や道具との時間が守りになっているかどうかを、本人は見分けられるのか（「[本へ向かうのは](#cm-reading)」）。
+- 助言が届くのは、自分で求めたからか、受け入れられていると感じるからか（「[教えるのと聴くのは](#cm-teach)」）。
 
 ## このページの作り方
 
