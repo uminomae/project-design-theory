@@ -10,4 +10,5 @@
 
 - 一旦の定義（あれば）と、感情処理とはへの関連。ほかの章は「🚧 工事中」。
 - pjdhiro の言葉は、ブログに公開した文から取った。
-- sitemap.xml・llms.txt の本の節には、noindex を外すときに入れる。
+- `sitemap.xml` には、工事中のあいだも載せる。`llms.txt`・`llms-full.txt` では工事中の節に置き、検索に出すと決まったら、検索に出す節へ移す（`docs/rules/writing.md` §6-7）。
+- 種類は標準ライブラリ（2026-12-25 に替えた）。「〇〇な受容」の名付けはアダプタ（`acceptance-names.html`）、自分に向く受容は「自己受容とは」（`self-acceptance.html`）が持つ。

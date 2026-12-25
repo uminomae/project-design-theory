@@ -20,7 +20,7 @@
 |---|---|---|---|---|
 | HOME `pd/index.html` | - | ○ | ≠ | 12-25 |
 | 創造とは `cs/index.html` | - | ○ | = | 12-03 |
-| 欠損駆動思考 `ks/index.html` | - | ○ | = | 12-16 |
+| 欠損駆動思考 `ks/index.html` | - | ○ | ≠ | 12-16 |
 | 意識とは `as/index.html` | - | ○ | = | 12-16 |
 
 ## 読み物（検索に出す）
@@ -324,13 +324,13 @@
 | `insight-en.html` | What Is Insight? | = | Under construction | × | - |
 | `intrinsic-motivation-en.html` | What Is Intrinsic Motivation? | = | Under construction | × | - |
 | `ldd-compare-en.html` | Love-Driven Development: Where It Looks Different from Other People's Theories | = | Under construction | × | - |
-| `ldd-concept-en.html` | Definition of Love-Driven Development — What it sees as the driving source, and what the name points to | = | Under construction | × | - |
-| `ldd-creation-en.html` | Love-Driven Development: What shape does creation take? | = | Updated over time (beta) | ○ | 12-16 |
+| `ldd-concept-en.html` | Definition of Love-Driven Development — What it sees as the driving source, and what the name points to | ≠ | Under construction | × | - |
+| `ldd-creation-en.html` | Love-Driven Development: What shape does creation take? | ≠ | Updated over time (beta) | ○ | 12-16 |
 | `ldd-development-en.html` | Love-Driven Development: How It Sees Development | = | Under construction | × | - |
-| `ldd-drivers-en.html` | Love-Driven Development: What Has Management Studies Seen as the Driving Source? | = | Under construction | × | - |
-| `ldd-input-en.html` | Love-Driven Development: Arranging the Input | = | Under construction | × | - |
-| `ldd-love-en.html` | Love-Driven Development: What I Want to Call Love | = | Under construction | × | - |
-| `ldd-physics-en.html` | Love-Driven Development: How far does it resemble physics in structure? | = | Updated over time (beta) | ○ | 12-16 |
+| `ldd-drivers-en.html` | Love-Driven Development: What Has Management Studies Seen as the Driving Source? | ≠ | Under construction | × | - |
+| `ldd-input-en.html` | Love-Driven Development: Arranging the Input | ≠ | Under construction | × | - |
+| `ldd-love-en.html` | Love-Driven Development: What I Want to Call Love | ≠ | Under construction | × | - |
+| `ldd-physics-en.html` | Love-Driven Development: How far does it resemble physics in structure? | ≠ | Updated over time (beta) | ○ | 12-16 |
 | `ldd-practice-en.html` | Love-Driven Development: Training and Practice | = | Under construction | × | - |
 | `ldd-unconscious-en.html` | Love-Driven Development: What is the unconscious? | = | Updated over time (beta) | ○ | 12-16 |
 | `ldd-viewpoints-en.html` | Love-Driven Development: Seen from five viewpoints | = | Updated over time (beta) | ○ | 12-16 |
