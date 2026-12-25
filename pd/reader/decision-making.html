@@ -13,7 +13,8 @@
   ============================================================================
   この文書は「意思決定とは」のページです。意思決定とは何か。辞書は、選択肢から一つを選ぶことと定義する。研究は、人が実際にどう決めているか、組織で何が起きているかを調べるうちに、見る範囲を、選ぶ一瞬からその前後と、体・組織・状況へ広げてきた。後の論は前の論を、測る物差しや出発点として残している。原典で確かめた論：合理的な選び方の理論（ベルヌーイ 1738・ラムジー 1926・サヴェッジ 1961）とその反例（アレ 1953・エルズバーグ 1961）、ナイト 1921 のリスクと不確実性の区別。サイモンの限定合理性と満足化、ギゲレンツァーの生態学的合理性。カーネマンとトヴェルスキーの近道の判断・プロスペクト理論・決定の枠と、二つの思考への批判。クラインの消防の指揮官の研究と自然主義的意思決定。ダマシオの体の印の仮説とその反論、感情と意思決定の研究。アリソンの三つの模型、ゴミ箱モデル、ミンツバーグらの決定の過程、適切さの論理、ワイクの意味づけ。
   研究の説明は Claude が原典から書いた要約。載せた出典は、パブリックドメインの走査、出版元・大学・公的機関・著者の頁の版、大学の授業の頁に置かれた誌面の写しで本文を確かめ、各章の「出典」の畳みに頁と写しの性格を添えている。英文・仏文・ラテン文の訳は Claude。第四部の並べ方は Claude の整理。
-  pjdhiro 本人の言葉は、巻末の工事中の章「円と二つの軸で見る、仮案１」にだけ引いている。この章は研究の要約ではなく、pjdhiro と Claude の対話から出た仮の案で、円と三角関数のたとえ。定義として言い切っていない。
+  一旦の定義（取りうる行為のうちの一つに、人や組織が約束すること）は、Claude が論を組み合わせて置いた足場で、どの著者の定義でもない。
+  決めることを円と高校の数学でたとえた仮案１は、研究の要約と混ざらないように decision-circle.html に分けてある。どの順で決めるかは decision-guide.html（工事中）。
   文責は Claude。
   ============================================================================
 -->
@@ -38,7 +39,7 @@
     <meta name="pd-page-status" content="draft">
     <meta name="pd-knowledge-type" content="std-lib">
     <meta name="pd-dita-type" content="pdTerm">
-    <meta name="pd-dita-note" content="機械：pdTerm：台帳に載り、合理的選択・限定合理性・ヒューリスティクスなど意思決定の論を語の説明として並べる。reference：「意思決定の、いくつもの面」の表と「原典と、読む順」。pdInquiry：「円と二つの軸で見る、仮案１」。内側の topic：「意思決定の、いくつもの面」と「原典と、読む順」を内側の reference、「仮案１」を内側の pdInquiry">
+    <meta name="pd-dita-note" content="機械：pdTerm：台帳に載り、合理的選択・限定合理性・ヒューリスティクスなど意思決定の論を語の説明として並べる。reference：「意思決定の、いくつもの面」の表と「原典と、読む順」。内側の topic：「意思決定の、いくつもの面」と「原典と、読む順」を内側の reference">
     <meta name="robots" content="noindex">
     <title>意思決定とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/decision-making.html">
@@ -53,7 +54,7 @@
     <meta name="twitter:title" content="意思決定とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-18">
-    <meta property="article:modified_time" content="2026-12-23">
+    <meta property="article:modified_time" content="2026-12-25">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -74,7 +75,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "意思決定", "url": "https://uminomae.github.io/project-design-theory/reader/decision-making.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-11-18",
-          "dateModified": "2026-12-23",
+          "dateModified": "2026-12-25",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "意思決定"}, {"@type": "Thing", "name": "限定合理性"}, {"@type": "Thing", "name": "組織の意思決定"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -92,35 +93,27 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「意思決定とは」のページです（工事中）。意思決定とは何か。辞書は、選択肢から一つを選ぶことと定義する。研究は、人が実際にどう決めているか、組織で何が起きているかを調べるうちに、見る範囲を、選ぶ一瞬からその前後と、体・組織・状況へ広げてきた。後の論は前の論を、測る物差しや出発点として残している。原典で確かめた論：合理的な選び方の理論（ベルヌーイ 1738・ラムジー 1926・サヴェッジ 1961）とその反例（アレ 1953・エルズバーグ 1961）、ナイト 1921 のリスクと不確実性の区別。サイモンの限定合理性と満足化、ギゲレンツァーの生態学的合理性。カーネマンとトヴェルスキーの近道の判断・プロスペクト理論・決定の枠と、二つの思考への批判。クラインの消防の指揮官の研究と自然主義的意思決定。ダマシオの体の印の仮説とその反論、感情と意思決定の研究。アリソンの三つの模型、ゴミ箱モデル、ミンツバーグらの決定の過程、適切さの論理、ワイクの意味づけ。巻末に、工事中の仮の案を一つ置いている（仮案１。定義ではなく、円と高校の数学のたとえ。pjdhiro と Claude の対話から。Love駆動開発と呼びたいものが意思決定に役立つのではないか、という pjdhiro の見立てのたとえ）：認識されている側を単位円の cos θ、隠れた成分を sin θ に置く。回すと長さは変わらず戻れる。決めると横軸の影に置き換わり、縦の成分は捨てられて戻せない。違和感は、いま決めたら捨てることになる量（隠れた成分の大きさ）を知らせる。回せるなら回し、回せないなら問いとして持ち続ける。漸化式 z → z² + c の c を Love と呼びたいものの力と置くと、決めて縦の成分を捨てても、次の一歩で、力のずれ b（c の縦の成分）が新しい隠れた成分として現れる。</p>
+        <p>これは「意思決定とは」のページです（工事中）。意思決定とは何か。辞書は、選択肢から一つを選ぶことと定義する。研究は、人が実際にどう決めているか、組織で何が起きているかを調べるうちに、見る範囲を、選ぶ一瞬からその前後と、体・組織・状況へ広げてきた。後の論は前の論を、測る物差しや出発点として残している。原典で確かめた論：合理的な選び方の理論（ベルヌーイ 1738・ラムジー 1926・サヴェッジ 1961）とその反例（アレ 1953・エルズバーグ 1961）、ナイト 1921 のリスクと不確実性の区別。サイモンの限定合理性と満足化、ギゲレンツァーの生態学的合理性。カーネマンとトヴェルスキーの近道の判断・プロスペクト理論・決定の枠と、二つの思考への批判。クラインの消防の指揮官の研究と自然主義的意思決定。ダマシオの体の印の仮説とその反論、感情と意思決定の研究。アリソンの三つの模型、ゴミ箱モデル、ミンツバーグらの決定の過程、適切さの論理、ワイクの意味づけ。一旦の定義は、取りうる行為のうちの一つに、人や組織が約束すること（Claude が論を組み合わせて置いた足場）。決めることを円と高校の数学でたとえた仮案１は、別のページ「決めることを、円と二つの軸で見る（仮案１）」にある。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-23<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-25<br>
                 最終レビュー：全体：ChatGPT（GPT-6.2 Astra）・2026-12-02・<a href="https://github.com/uminomae/project-design-theory/blob/eb09e8883b663b24918d9227b1d7adc98f429294/pd/knowledge/research/decision-making/READER-decision-making.md">ver. 1.009</a>／差分だけ：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/compare/eb09e8883b66...13860dd2c62a">ver. 1.009→1.020 の変わった所</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/decision-making/READER-decision-making.md">GitHub の原稿</a><br>
-                注記：まだ中途半端なページです。研究が意思決定をどう見てきたかは並べ終えましたが、Love駆動開発の見方を当てる終わりの章「円と二つの軸で見る、仮案１」は工事中です。
+                注記：章「発達の段階によって、どう受け取られうるか」は工事中です。一旦の定義は、置いたばかりの足場です。
             </div>
             <header class="reader-hero">
-                <h1>意思決定とは <span class="reader-version" data-reader-version="1.049" title="版。直すたびに 0.001 上がります">ver. 1.049</span></h1>
+                <h1>意思決定とは <span class="reader-version" data-reader-version="1.050" title="版。直すたびに 0.001 上がります">ver. 1.050</span></h1>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="dm-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>このページは、pjdhiro の問いに Claude が出典を調べて答え、意思決定という概念を解説し、終わりに Love駆動開発の見方を当てる仮の案を置きます。</p>
+<p>このページは、pjdhiro の問いに Claude が出典を調べて答え、意思決定という概念を解説しています。</p>
 <p>問い：意思決定とは何をすることで、人や組織は実際にどう決めているのでしょうか。</p>
 <p>今のところの答え：研究は、意思決定を見る範囲を、選ぶ一瞬からその前と後へ、そして体・組織・状況のほうへ広げてきました。</p>
-<p>骨格：語の来歴と合理的な選択から始め、限定合理性、判断のずれ、現場の決め方、感情と体を経て、組織の決め方と選ぶことの前と外へと進みます。</p>
-</div>
-
-<p>終わりの章で当てる見方は、Love駆動開発の読み物から来ています。</p>
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="love-driven-dev.html">
-<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの</span><span class="reader-linkcard__sub">人は何に駆られて、プロジェクトを始めるのかを問う読み物。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
-</a>
+<p>骨格：語の来歴と合理的な選択から始め、限定合理性、判断のずれ、現場の決め方、感情と体、組織の決め方を経て、一旦の定義へと進みます。</p>
 </div>
 
 <p class="reader-summary__title" id="overview">概要</p>
@@ -137,11 +130,12 @@
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
 <li>クラス：「意思決定」</li>
-<li>性質（属性）：「辞書の定義」「見る範囲」「前の論」</li>
+<li>性質（属性）：「一旦の定義」「辞書の定義」「見る範囲」「前の論」</li>
 <li>つながり（関連）：「エフェクチュエーション」「抱持」「Love駆動開発」</li>
 <li>区別するもの：「問題解決」「意味づけ」</li>
 <li>制約：「語の指す範囲を、一つに決まると読まない」「最善の決め方があると読まない」「三つの模型を、排し合うものと読まない」「後の論が、前の論を消したと読まない」</li>
-<li>下位の組（面）：「選ぶ」「探して止める」「捉えて見積もる」「見分けて試す」「体と感情に支えられる」「組織から出てくる」「選ぶ前と外」「仮案１（円と二つの軸）」</li>
+<li>下位の組（面）：「選ぶ」「探して止める」「捉えて見積もる」「見分けて試す」「体と感情に支えられる」「組織から出てくる」「選ぶ前と外」</li>
+<li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
 <li>読み取り元：ページに置いた class の印</li>
 <li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
 </ul>
@@ -150,49 +144,72 @@
 <p class="fig-title"><b>意思決定のクラス図</b> <a class="info-i" href="#fig-decision-making-definition-props" aria-label="意思決定のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-decision-making-definition" data-zoom data-zoom-title="意思決定のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 872" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に意思決定の箱（辞書の定義・見る範囲・前の論）があり、下に面の下位（選ぶ・探して止める・捉えて見積もる・見分けて試す・体と感情に支えられる・組織から出てくる・選ぶ前と外・仮案１）、横に問題解決・意味づけとの区別と、エフェクチュエーション・抱持・Love駆動開発への関連、四つの制約の注が付きます。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 872" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「意思決定」のクラスがあります。性質は、「一旦の定義」（取りうる行為の一つに約束する）、「辞書の定義」（選択肢から一つを選ぶ）、「見る範囲」（選ぶ一瞬から前と後・外へ）、「前の論」（物差しや出発点として残る）です。下位の組「面」に、「選ぶ」「探して止める」「捉えて見積もる」「見分けて試す」「体と感情に支えられる」「組織から出てくる」「選ぶ前と外」が並びます。つながりの線が、「エフェクチュエーション」（サイモンから着想を得た論）、「抱持」（決めずに、問いのまま持つ）、「Love駆動開発」（渡された考えを使うかを決める場面）へ伸びます。区別の線が、「問題解決」（課題・目標・行為の設計）、「意味づけ」（混乱を減らす問い）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める四つの制約の注があります：「語の指す範囲を、一つに決まると読まない」「最善の決め方があると読まない」「三つの模型を、排し合うものと読まない」「後の論が、前の論を消したと読まない」。">
 <rect width="1440" height="872" fill="#ffffff"/>
-<rect x="650.0" y="110" width="380" height="180" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect x="622.4" y="110" width="435.2" height="302" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">意思決定</text>
-<rect x="650.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="725.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
-<text x="725.0" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="725.0,70 725.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M717.0,94.0 L725.0,110 L733.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="735.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="650.0" y1="178" x2="1030.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="668.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">辞書の定義 = 選択肢から一つを選ぶ</text>
-<text x="668.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">見る範囲 = 選ぶ一瞬から前と後・外へ</text>
-<text x="668.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">前の論 = 物差しや出発点として残る</text>
+<rect x="622.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="697.4" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="697.4" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="697.4,70 697.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M689.4,94.0 L697.4,110 L705.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="707.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="622.4" y1="178" x2="1057.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#意思決定を一旦どう定義するか" aria-label="性質「一旦の定義」の章へ"><title>性質「一旦の定義」の章へ</title>
+<rect class="uml-link__hit" x="628.4" y="185" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="640.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">一旦の定義 = 取りうる行為の一つに約束する</text>
+</a>
+<a class="uml-link" href="#意思決定を一旦どう定義するか" aria-label="性質「辞書の定義」の章へ"><title>性質「辞書の定義」の章へ</title>
+<rect class="uml-link__hit" x="628.4" y="241" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="640.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">辞書の定義 = 選択肢から一つを選ぶ</text>
+</a>
+<a class="uml-link" href="#意思決定を一旦どう定義するか" aria-label="性質「見る範囲」の章へ"><title>性質「見る範囲」の章へ</title>
+<rect class="uml-link__hit" x="628.4" y="297" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="640.4" y="331" font-size="19" text-anchor="start" fill="#0f172a">見る範囲 = 選ぶ一瞬から前と後・外へ</text>
+</a>
+<a class="uml-link" href="#意思決定を一旦どう定義するか" aria-label="性質「前の論」の章へ"><title>性質「前の論」の章へ</title>
+<rect class="uml-link__hit" x="628.4" y="353" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="640.4" y="387" font-size="19" text-anchor="start" fill="#0f172a">前の論 = 物差しや出発点として残る</text>
+</a>
 <a class="uml-link" href="effectuation.html" aria-label="エフェクチュエーションのページへ"><title>エフェクチュエーションのページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="73.0" font-size="14" text-anchor="middle" fill="#0f172a">エフェクチュエーション</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">サイモンから着想を得た論</text>
-<polyline points="230,66.0 476,66.0 650.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="230,66.0 476,66.0 622.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="holding.html" aria-label="抱持のページへ"><title>抱持のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">抱持</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">回せないとき、問いを持つ</text>
-<polyline points="230,150.0 476,150.0 650.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">決めずに、問いのまま持つ</text>
+<polyline points="230,150.0 476,150.0 622.4,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">違和感と問いが向きの手がかり</text>
-<polyline points="230,234.0 476,234.0 650.0,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="238" y="227.0" font-size="14" text-anchor="start" fill="#334155">渡された考えを使うかを決める場面</text>
+<polyline points="230,234.0 476,234.0 622.4,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">問題解決</text>
 <text x="256" y="311.0" font-size="14" text-anchor="start" fill="#334155">«区別» 課題・目標・行為の設計</text>
-<polyline points="650.0,276 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="622.4,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <rect x="20" y="376" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">意味づけ</text>
 <text x="256" y="395.0" font-size="15" text-anchor="start" fill="#334155">«区別» 混乱を減らす問い</text>
-<polyline points="650.0,276 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<polyline points="840,476 840.0,306.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,290 L848.0,306.0 L832.0,306.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="622.4,398 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
+<path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>
+</a>
+<polyline points="1057.6,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+</a>
+<polyline points="1057.6,154 1144,154 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="840,476 840.0,428.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,412 L848.0,428.0 L832.0,428.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="468" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 面</text>
 <line x1="12" y1="476" x2="1275.0" y2="476" stroke="#6d28d9" stroke-width="2"/>
 <line x1="405.0" y1="476" x2="405.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
@@ -201,53 +218,48 @@
 <text class="uml-link__name" x="405.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">選ぶ</text>
 </a>
 <line x1="695.0" y1="476" x2="695.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#決めることをどう置き直すか" aria-label="「探して止める」の章へ"><title>「探して止める」の章へ</title>
+<a class="uml-link" href="#意思決定のいくつもの面" aria-label="「探して止める」の章へ"><title>「探して止める」の章へ</title>
 <rect x="565.0" y="510" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="695.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">探して止める</text>
 </a>
 <line x1="985.0" y1="476" x2="985.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#決めることをどう置き直すか" aria-label="「捉えて見積もる」の章へ"><title>「捉えて見積もる」の章へ</title>
+<a class="uml-link" href="#意思決定のいくつもの面" aria-label="「捉えて見積もる」の章へ"><title>「捉えて見積もる」の章へ</title>
 <rect x="855.0" y="510" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="985.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">捉えて見積もる</text>
 </a>
 <line x1="1275.0" y1="476" x2="1275.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#決めることをどう置き直すか" aria-label="「見分けて試す」の章へ"><title>「見分けて試す」の章へ</title>
+<a class="uml-link" href="#意思決定のいくつもの面" aria-label="「見分けて試す」の章へ"><title>「見分けて試す」の章へ</title>
 <rect x="1145.0" y="510" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="1275.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">見分けて試す</text>
 </a>
-<line x1="12" y1="576" x2="1275.0" y2="576" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="576" x2="1130.0" y2="576" stroke="#6d28d9" stroke-width="2"/>
 <line x1="12" y1="476" x2="12" y2="576" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="576" x2="405.0" y2="610" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#決めることをどう置き直すか" aria-label="「体と感情に支えられる」の章へ"><title>「体と感情に支えられる」の章へ</title>
-<rect x="275.0" y="610" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="405.0" y="645" font-size="17" text-anchor="middle" fill="#0f172a">体と感情に支えられる</text>
+<line x1="550.0" y1="576" x2="550.0" y2="610" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#意思決定のいくつもの面" aria-label="「体と感情に支えられる」の章へ"><title>「体と感情に支えられる」の章へ</title>
+<rect x="420.0" y="610" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="550.0" y="645" font-size="17" text-anchor="middle" fill="#0f172a">体と感情に支えられる</text>
 </a>
-<line x1="695.0" y1="576" x2="695.0" y2="610" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#決めることをどう置き直すか" aria-label="「組織から出てくる」の章へ"><title>「組織から出てくる」の章へ</title>
-<rect x="565.0" y="610" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="645" font-size="17" text-anchor="middle" fill="#0f172a">組織から出てくる</text>
+<line x1="840.0" y1="576" x2="840.0" y2="610" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#意思決定のいくつもの面" aria-label="「組織から出てくる」の章へ"><title>「組織から出てくる」の章へ</title>
+<rect x="710.0" y="610" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="840.0" y="645" font-size="17" text-anchor="middle" fill="#0f172a">組織から出てくる</text>
 </a>
-<line x1="985.0" y1="576" x2="985.0" y2="610" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#決めることをどう置き直すか" aria-label="「選ぶ前と外」の章へ"><title>「選ぶ前と外」の章へ</title>
-<rect x="855.0" y="610" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="645" font-size="17" text-anchor="middle" fill="#0f172a">選ぶ前と外</text>
-</a>
-<line x1="1275.0" y1="576" x2="1275.0" y2="610" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#決めることをどう置き直すか" aria-label="「仮案１（円と二つの軸）」の章へ"><title>「仮案１（円と二つの軸）」の章へ</title>
-<rect x="1145.0" y="610" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1275.0" y="645" font-size="17" text-anchor="middle" fill="#0f172a">仮案１（円と二つの軸）</text>
+<line x1="1130.0" y1="576" x2="1130.0" y2="610" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#意思決定のいくつもの面" aria-label="「選ぶ前と外」の章へ"><title>「選ぶ前と外」の章へ</title>
+<rect x="1000.0" y="610" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1130.0" y="645" font-size="17" text-anchor="middle" fill="#0f172a">選ぶ前と外</text>
 </a>
 <path class="uml-link__edge" d="M20 700H1408L1420 712V852H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 700V712H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="734" font-size="17" text-anchor="start" fill="#0f172a">{語の指す範囲を、一つに決まると読まない}</text>
 <text x="36" y="766" font-size="17" text-anchor="start" fill="#0f172a">{最善の決め方があると読まない}</text>
 <text x="36" y="798" font-size="17" text-anchor="start" fill="#0f172a">{三つの模型を、排し合うものと読まない}</text>
 <text x="36" y="830" font-size="17" text-anchor="start" fill="#0f172a">{後の論が、前の論を消したと読まない}</text>
-<polyline points="1030.0,270 1432,270 1432,776.0 1420,776.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1057.6,392 1432,392 1432,776.0 1420,776.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>意思決定を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
 
-<details class="acc"><summary>要点 — 定義・視点・効く条件</summary>
+<details class="acc"><summary>要点 — 一旦の定義・辞書の定義・研究の見方</summary>
 
 <div class="tablefit cols-2">
 
@@ -260,7 +272,11 @@
 </thead>
 <tbody>
 <tr>
-<td data-label="項目">語の定義</td>
+<td data-label="項目">一旦の定義</td>
+<td data-label="中身">取りうる行為のうちの一つに、人や組織が約束すること。Claude が論を組み合わせて置いた足場で、章「<a href="#dm-definition">意思決定を、一旦どう定義するか</a>」に組み立てを書いた</td>
+</tr>
+<tr>
+<td data-label="項目">辞書の定義</td>
 <td data-label="中身">辞書と事典は、意思決定を、二つ以上の選択肢から一つを選ぶことと定義する。研究の報告には、課題を決め目標を置き行為を設計することを問題解決、評価して選ぶことを意思決定と呼び分けるものがある</td>
 </tr>
 <tr>
@@ -348,6 +364,17 @@
 <details class="acc"><summary>出典</summary>
 
 <p>出典：American Psychological Association, <em>APA Dictionary of Psychology</em>「<a href="https://dictionary.apa.org/decision-making">decision making</a>」（APA の公開の頁で本文照合済）。コトバンク「<a href="https://kotobank.jp/word/%E6%84%8F%E6%80%9D%E6%B1%BA%E5%AE%9A-30537">意思決定</a>」の『日本大百科全書（ニッポニカ）』（谷藤悦史・野々山隆幸）と『最新 心理学事典』（繁桝算男）の項（本文照合済）。Online Etymology Dictionary「decision」（<a href="https://web.archive.org/web/20240312044330/https://www.etymonline.com/word/decision">Wayback の 2024-03-12 の記録</a>で本文照合済）。National Academy of Sciences ほか（1986）「Report of the Research Briefing Panel on Decision Making and Problem Solving」, <em>Research Briefings 1986</em>, pp.17–36（<a href="https://doi.org/10.17226/911">DOI 10.17226/911</a>。National Academies Press が載せている機械読みの文字を、<a href="http://web.archive.org/web/2022/http://www.nap.edu/read/911/chapter/3">Wayback の記録</a>で読んだ。機械読みのため頁に ±1 の幅がある）。<a href="https://doi.org/10.2307/2392045">Mintzberg, Raisinghani &amp; Théorêt (1976)</a> "The Structure of 'Unstructured' Decision Processes", <em>Administrative Science Quarterly</em> 21(2), 246–275（<a href="https://mintzberg.org/sites/default/files/article/download/hm_the_structure_of_unstructured_decision_processes.pdf">著者のサイトの誌面の写し</a>で本文照合済。p.246）。訳は Claude。</p>
+</details>
+
+</div></details><details class="sec" id="なぜ意思決定という語が切り出されたのか" open><summary><h2 class="sec-h2">なぜ、意思決定という語が切り出されたのか</h2></summary><div class="secbody">
+
+
+<p><a id="dm-why"></a>人は、語ができる前から物事を決めてきました。その中から「意思決定」を取り出して調べる必要は、どこから出てきたのでしょうか。手がかりの一つが、サイモンの仕事です。</p>
+<p>サイモンは、1978 年のノーベル経済学賞の講演で、1947 年の自著『経営行動』から、決定が管理の中心であるという言葉を引いています。続きには、管理の理論の語彙は、人の選択の論理と心理学から引き出されなければならない、とあります。組織の動きを説明する言葉を、人がどう選ぶかの側から組み直そうとした、と読めます。</p>
+<p>『日本大百科全書』も、意思決定の研究が特に進んだのは、第二次世界大戦の後の政治学と経営学だと書いています。組織や政府が何をするのかを説明するために、選ぶことに名前を付けて取り出す必要があったのかもしれません。二つの記述を並べてこう読んだのは Claude です。日本語で「意思決定」の訳語がいつ広まったのかを書いた文献は、見つかっていません。</p>
+<details class="acc"><summary>出典</summary>
+
+<p>出典：Simon, H. A. (1978) ノーベル経済学賞の講演（<a href="https://www.nobelprize.org/uploads/2018/06/simon-lecture.pdf">nobelprize.org の PDF</a>で本文照合済。p.353。『経営行動』の本そのものは読んでいない）。コトバンク「<a href="https://kotobank.jp/word/%E6%84%8F%E6%80%9D%E6%B1%BA%E5%AE%9A-30537">意思決定</a>」の『日本大百科全書（ニッポニカ）』の項（本文照合済）。</p>
 </details>
 
 </div></details><details class="sec" id="合理的に選ぶとはどういうことか"><summary><h2 class="sec-h2">合理的に選ぶとは、どういうことか</h2></summary><div class="secbody">
@@ -981,6 +1008,77 @@
 
 <p>冒頭の三つの問いに戻ります。意思決定とは何をすることか、には、辞書と合理的な選び方の理論が、選択肢から一つを選ぶこと、と答えてきました。人は実際にどう決めているか、には、表の二行目から五行目の研究が、探して止めること、捉えて見積もること、見分けて試すこと、体と感情に支えられることを足しました。組織の中で何が起きているか、には、下の二行の研究が、手順と駆け引きと流れの合流、そして選ぶことの前と外の働きを示しました。見る範囲は、選ぶ一瞬から、その前と後へ、そして体・組織・状況のほうへ広がっています。</p>
 <p>それでも、どの行も、ほかの行を消してはいません。サイモンは期待効用の物差しを出発点にして置き換えを試みました。カーネマンとトヴェルスキーは、合理的な行為者のモデルを、自分たちの帰無仮説の主な出どころにしました（章「<a href="#dm-two-modes">速い判断と、遅い判断</a>」）。ゴミ箱モデルの著者たちも、自分たちの描いた過程は、ふつうの合理的な模型の前提が満たされないときにこそ起きる、と書いています。後の論は、前の論を、測るための物差しや、考えの出発点として残しています。</p>
+</div></details><details class="sec" id="意思決定を一旦どう定義するか" open><summary><h2 class="sec-h2">意思決定を、一旦どう定義するか</h2></summary><div class="secbody">
+
+
+<p><a id="dm-definition"></a>面の表の七つの行は、同じ所を見ていません。このページでは、七つを見わたすための足場として、意思決定を一旦こう置きます。</p>
+<div class="reader-lead"><span class="reader-lead__label">一旦の定義</span>
+<p>意思決定とは、取りうる行為のうちの一つに、人や組織が約束すること。</p>
+</div>
+
+<p>三つの部分は、別々の論から取りました。組み合わせたのは Claude で、どの著者の定義でもありません。</p>
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>部分</th>
+<th>もとにした論</th>
+<th>条件に入れなかったこと</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="部分">取りうる行為のうちの一つ</td>
+<td data-label="もとにした論">辞書と事典の「選ぶこと」</td>
+<td data-label="条件に入れなかったこと">選択肢を並べて比べること。クラインの調べた指揮官は、多くの場面で比べていなかった。いちばんよいものを選ぶことも入れない。サイモンの言う満足化では、十分によいところで止める</td>
+</tr>
+<tr>
+<td data-label="部分">約束する</td>
+<td data-label="もとにした論">ミンツバーグらの「行為への特定の約束」。ふつうは資源の約束になる</td>
+<td data-label="条件に入れなかったこと">約束した行為が、うまくいくこと</td>
+</tr>
+<tr>
+<td data-label="部分">人や組織が</td>
+<td data-label="もとにした論">アリソンの三つの模型</td>
+<td data-label="条件に入れなかったこと">一人の選び手がいること。組織の手順や駆け引きから出てくる決定もある</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>気づく、探す、見積もる、見分けるといった、約束に至るまでの働きは、決定の過程と呼び分けます。ミンツバーグらも、決定と決定の過程を分けて定義しています。過程は、行為を促す刺激を見分けることに始まり、行為への約束で終わります。</p>
+<p>この定義に収まりにくいものもあります。ゴミ箱モデルは、決定を、いくつかの流れの帰結か、その解釈として描きました。後から振り返って「あのとき決まった」と呼ばれるものには、約束した時を指せないことがあるかもしれません。</p>
+<p>何が起きたら約束したと言えるのかも、この定義はまだ答えていません。</p>
+<details class="acc"><summary>出典</summary>
+
+<p>出典：辞書と事典は章「<a href="#dm-words">意思決定という語は、何を指してきたか</a>」、サイモンは章「<a href="#dm-simon">十分によいところで、探すのを止める</a>」、アリソンとゴミ箱モデルは第三部、クラインは第二部の出典の畳みにある。決定と決定の過程の定義は、<a href="https://doi.org/10.2307/2392045">Mintzberg, Raisinghani &amp; Théorêt (1976)</a> p.246（<a href="https://mintzberg.org/sites/default/files/article/download/hm_the_structure_of_unstructured_decision_processes.pdf">著者のサイトの誌面の写し</a>で本文照合済）。</p>
+</details>
+
+</div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
+
+
+<div class="cp-stage-tools">
+<a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
+</div>
+
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+
+<p>保留。約束する所だけを見るか、気づく所からの過程を見るかで、当て方が変わりうるからです。</p>
+</div></details><details class="sec" id="このサイトの中で意思決定はどこに出てくるか" open><summary><h2 class="sec-h2">このサイトの中で、意思決定はどこに出てくるか</h2></summary><div class="secbody">
+
+
+<p><a id="dm-site"></a>意思決定は、いまのところ、次の所に出てきます。</p>
+<ul>
+<li>渡された考えを使うかどうかを決める場面は、「<a href="ldd-input.html#ldd-use">Love駆動開発：入力を整える</a>」にあります。</li>
+<li>決めずに、問いのまま持っておくことは、「<a href="holding.html">抱持とは</a>」にあります。</li>
+</ul>
+<p><a id="dm-circle"></a>決めることを円と高校の数学でたとえた仮の案は、「<a href="decision-circle.html">決めることを、円と二つの軸で見る（仮案１）</a>」に分けて置いています。どの順で決めるかは「<a href="decision-guide.html">意思決定の手順書</a>」に並べています。</p>
+</div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
+<p>他の単語は、<a href="mind-state-words.html">心の状態で言葉はどう誤解されるのか</a>で見られます。</p>
 
 
 </div></details><div class="reader-part" id="part-5"><p class="reader-part__no">巻末</p></div><details class="sec" id="原典と読む順"><summary><h2 class="sec-h2">原典と、読む順</h2></summary><div class="secbody">
@@ -1035,47 +1133,9 @@
 </table></div>
 </div>
 
-</div></details><details class="sec" id="円と二つの軸で見る仮案１"><summary><h2 class="sec-h2">円と二つの軸で見る、仮案１</h2></summary><div class="secbody">
-<p><a id="dm-circle"></a>🚧 この章は工事中です。ここまでの章は、研究が意思決定をどう見てきたかを並べました。このページは、「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの</a>」が意思決定に役立つのではないか、という pjdhiro の見立てから作りました。この章には、その見立てを、円と高校の数学でたとえた仮の案を置きます。</p>
-<p>対話の中で、Claude は、人に認識されているものと、認識されていないものの関係を、複素数平面（横に実数、縦に虚数 i を取る平面）の上を回る点にたとえました。pjdhiro は、こう答えています。</p>
-<blockquote class="reader-callout reader-request">
-<p><strong>pjdhiro の答え：</strong>虚軸のたとえはあってます。コサインだけが認識されていて回転しているものがあるのかどうかが知られていない。それを感じてしまった時に、違和感や欠けのように感じる</p>
-</blockquote>
-<p>下の図は、このたとえを平面に描いたものです。半径 1 の円の上に、点があります。見えているのは、横軸に落ちた影だけです。欠けて見える分は、縦の成分として在ります。</p>
-<figure class="glow-card reader-figure" data-zoom data-zoom-title="回すと、点は円の上を動く"><svg viewBox="0 0 350 384" xmlns="http://www.w3.org/2000/svg" role="img" class="fig-compact" aria-label="横軸と縦軸の上に、半径 1 の円がある。円の右上に点があり、中心から点へ半径が引かれている。点から横軸へ垂線が下りている。中心から垂線の足までの横の長さが cos θ で、認識されている側。決めると、この影が残る。垂線の長さが sin θ で、隠れた成分。決めると、捨てられる。横軸の両端に 1 と −1、縦軸の上に i の目盛り。円の左上に、反時計回りの矢印があり、回す、と書いてある。"><defs><marker id="dm-circle-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--mid)" stroke-width="1.6"/></marker></defs><g fill="none" stroke="var(--mid)" stroke-width="1"><line x1="30" y1="188" x2="322" y2="188"/><line x1="175" y1="44" x2="175" y2="332"/></g><circle cx="175" cy="188" r="120" fill="none" stroke="var(--ink)" stroke-width="1.4"/><path d="M128.5,60.2 A136,136 0 0 0 57.2,120" fill="none" stroke="var(--mid)" stroke-width="1.4" marker-end="url(#dm-circle-arrow)"/><path d="M203,188 A28,28 0 0 0 197.4,171.2" fill="none" stroke="var(--ink)" stroke-width="1"/><line x1="175" y1="188" x2="271" y2="116" stroke="var(--ink)" stroke-width="1.6"/><line x1="175" y1="188" x2="271" y2="188" stroke="var(--navy)" stroke-width="4" stroke-linecap="round"/><line x1="271" y1="116" x2="271" y2="188" stroke="var(--coral)" stroke-width="3"/><circle cx="271" cy="188" r="4.5" fill="var(--navy)"/><circle cx="271" cy="116" r="5" fill="var(--ink)"/><g font-size="15"><text x="211" y="181" fill="var(--ink)">θ</text><text x="223" y="209" text-anchor="middle" fill="var(--navy)">cos θ</text><text x="264" y="160" text-anchor="end" fill="var(--coral)">sin θ</text></g><g font-size="14" fill="var(--mid)"><text x="301" y="207">1</text><text x="49" y="207" text-anchor="end">−1</text><text x="166" y="62" text-anchor="end">i</text><text x="84" y="58" text-anchor="end">回す</text></g><g font-size="13" fill="var(--ink)"><line x1="20" y1="352" x2="44" y2="352" stroke="var(--navy)" stroke-width="4" stroke-linecap="round"/><text x="54" y="357">cos θ　認識されている側。決めると残る影</text><line x1="20" y1="374" x2="44" y2="374" stroke="var(--coral)" stroke-width="3"/><text x="54" y="379">sin θ　隠れた成分。決めると捨てられる</text></g></svg><figcaption>回すと、点は円の上を動く。決めると、点は横軸の影に置き換わる</figcaption></figure>
-
-<h3 id="回すことと決めること">回すことと、決めること</h3>
-<p>回すと、点は円の上を動きます。長さは変わらず、逆に回せば戻れます。決めると、点は横軸の影に置き換わります。縦の成分は捨てられ、戻せません。</p>
-<p>では、違和感は何を感じているのでしょうか。隠れた成分の大きさか、回る向きか、と Claude が聞くと、pjdhiro は「隠れた成分の大きさです」と答えました。違和感は、いま決めたら捨てることになる量を知らせている、と読めます。</p>
-<p>回してから決めるのと、決めてから回すのは、結果が違います。先に決めると、影は短くなり、あとでいくら回しても、元の長さには戻りません。先に回して、縦の成分が小さくなってから決めれば、捨てる分は小さくて済みます。では、いつでも回せるのでしょうか。pjdhiro は、こう話しています。</p>
-<blockquote class="reader-callout reader-request">
-<p><strong>pjdhiro の見方：</strong>軸を選んで回せるなら回す、回せない時に問いとして抱持するしかない。</p>
-</blockquote>
-<p>大きさがわかっても、回転はわかりません。どちらへ回せば縦の成分が小さくなるのかが見えないとき、問いを持ち続けることになります（<a href="holding.html">抱持</a>）。</p>
-<p>見ることも、すでに一つの決めることです。コサインだけが認識されているとは、選ぶ前に、どの軸で見るかが済んでいるということです。章「<a href="#dm-heuristics">判断は、決まった向きにずれる</a>」で見た決定の枠は、この軸の選び方に当たる、と読めます。</p>
-<h3 id="love-と呼びたいものの力を式に置く">Love と呼びたいものの力を、式に置く</h3>
-<p>pjdhiro は、漸化式 z → z<sup>2</sup> + c（マンデルブロ集合やジュリア集合を作る式）の c を、一旦、Love と呼びたいものの力と置いてみて、と言いました。点を z = x + yi、力を c = a + bi と書くと、次の一歩は、見える側が x<sup>2</sup> − y<sup>2</sup> + a、隠れた側が 2xy + b です。ここから、三つのことが読めます。</p>
-<ul>
-<li>見える側の次の値は、見える側だけで見込んだ値（x<sup>2</sup> + a）より、y<sup>2</sup> だけ足りません。二乗なので、効くのは隠れた成分の大きさだけです。</li>
-<li>決めて縦の成分を捨てても（y = 0）、次の一歩で、隠れた側に b が現れます。b は、力のうち、認識の軸からずれている分です。</li>
-<li>この式を遡る一段は、いまの点を w と書くと、±√(w − c) です。大きさは一つに決まり、符号は二つの枝に分かれます。一つ前の点は、z と −z の二つの枝になります。二つは、原点を中心に半回転させた写しです。w = c のときだけ、二つは原点で重なり、一つになります。</li>
-</ul>
-<h3 id="決めることをどう置き直すか">決めることを、どう置き直すか</h3>
-<p>ここから、仮案１を置きます。違和感は、いま決めたら捨てることになる量を知らせます。回せるなら回し、回せないなら、問いとして持ち続けます。決めて縦の成分を捨てても、次の一歩で、Love と呼びたいものの力のずれ b が、新しい隠れた成分として現れます。決めることを、捨てる分が小さくなる向きを探しながら影を取っていくこと、と置いてみます。Love駆動開発が意思決定に役立つとすれば、違和感と問いが、その向きを探す手がかりになる所です。円と式への当てはめは Claude がしたもので、たとえです。</p>
-<p>この案を読み物に置くかを Claude が聞いたとき、pjdhiro はこう答えました。</p>
-<blockquote class="reader-callout reader-request">
-<p><strong>pjdhiro の見方：</strong>仮案１という感じですね。そうだとして考えてみると、という感じ。深掘りの足場になる。もしくは群盲象を評す</p>
-</blockquote>
-<p>群盲象を評すは、何人かの盲人が象の別々の所に触れ、それぞれ違うものだと語る、という古い話です。章「<a href="#dm-faces">意思決定の、いくつもの面</a>」の表に並べた面と同じように、この案も、意思決定の一つの面に触れているだけかもしれません。</p>
-<p>そうだとして考えてみると、次の問いが残ります。</p>
-<ul>
-<li>違和感が残ったまま決めなければならないとき、捨てた分は、どこへ行くのでしょうか。</li>
-<li>見る軸は、誰が、いつ選んだのでしょうか。</li>
-<li>回しても長さは変わらない、という前提（半径 1）は、どこから来るのでしょうか。</li>
-<li>この式の中で、力は点から何も受け取りません。点と力が互いに定め合う形は、どう書けるのでしょうか。</li>
-</ul>
 </div></details><details class="sec" id="保持論点"><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
 <ul>
+<li>何が起きたら、行為に約束したと言えるのか。</li>
 <li>問題に気づき、意味をつくり、行為を約束するまでの流れの中で、選ぶ一瞬を調べた研究（物差し・判断のずれ・近道の判断）は、どこに、どう働いているのか。</li>
 <li>一つの手がかりで決めるような単純な手順が、たくさんの手がかりを重みづける手のこんだ計算と同じか、それ以上に当たるのは、どんな環境の構造のときか。</li>
 <li>感情と体の信号が決め方を助けるとき、その信号は、どこまでが意識されずに働いているのか。</li>
@@ -1089,6 +1149,8 @@
             </article>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="decision-guide.html">意思決定の手順書</a> ・
+                <a href="decision-circle.html">決めることを、円と二つの軸で見る（仮案１）</a> ・
                 <a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a> ・
                 <a href="creative-thinking.html">創造的思考とは</a> ・
                 <a href="anxiety.html">不安とは</a> ・

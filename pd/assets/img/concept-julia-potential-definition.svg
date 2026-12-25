@@ -34,9 +34,9 @@
 <text x="238" y="128.0" font-size="13" text-anchor="start" fill="#334155">その Love と呼びたいものを、</text>
 <text x="238" y="143.0" font-size="13" text-anchor="start" fill="#334155">漸化式の c に置いた</text>
 <polyline points="230,150.0 476,150.0 592.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="decision-making.html" aria-label="意思決定のページへ"><title>意思決定のページへ</title>
+<a class="uml-link" href="decision-circle.html" aria-label="決めることの円（仮案１）のページへ"><title>決めることの円（仮案１）のページへ</title>
 <rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">意思決定</text>
+<text class="uml-link__name" x="125.0" y="241.0" font-size="13" text-anchor="middle" fill="#0f172a">決めることの円（仮案１）</text>
 <path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="227.0" font-size="13" text-anchor="start" fill="#334155">この置き方を意思決定に当てた仮の案</text>

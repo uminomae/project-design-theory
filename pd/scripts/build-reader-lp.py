@@ -1305,6 +1305,20 @@ PAGES = [
         "flow",
     ),
     (
+        # 決めることを、円と二つの軸で見る（仮案１）。自作ライブラリ（own-lib・工事中・#293・2026-12-25）
+        ROOT / "knowledge/research/decision-circle/READER-decision-circle.md",
+        ROOT / "scripts/reader-decision-circle-template.html",
+        ROOT / "reader/decision-circle.html",
+        "flow",
+    ),
+    (
+        # 意思決定の手順書。やり方のページ（proc・工事中・#293・2026-12-25）
+        ROOT / "knowledge/research/decision-guide/READER-decision-guide.md",
+        ROOT / "scripts/reader-decision-guide-template.html",
+        ROOT / "reader/decision-guide.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/nonaka-complement/READER-nonaka-complement.md",
         ROOT / "scripts/reader-nonaka-complement-template.html",
         ROOT / "reader/nonaka-complement.html",

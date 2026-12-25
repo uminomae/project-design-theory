@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/decision-guide.html を直接編集しないでください。
+  正本:   knowledge/research/decision-guide/READER-decision-guide.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中＝noindex。意思決定に関わる部品のページを並べる、やり方のページ（#293・2026-12-25）
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  一つのことを決めるとき、どの順で、何をするのか。意思決定に関わるこのサイトのページを、自分をそろえる所から、決めて動いたあとまでの八つの動きに並べます。まだ書けていない所は、工事中のまま見せています。
+  八つの分け方と、三つめから六つめまでのつなぎは Claude の仮の案です。工事中の所を推測で補わないでください。語の定義は decision-making.html にあります。文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-dita-type" content="pdPractice">
+    <meta name="pd-dita-note" content="読む：pdPractice：一つの決定を八つの動きに分け、動きごとに読むページと、まだ書けていないことを並べる">
+    <meta name="robots" content="noindex">
+    <title>意思決定の手順書 | プロジェクトデザイン</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/decision-guide.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="一つのことを決めるとき、どの順で、何をするのか。意思決定に関わるこのサイトのページを、自分をそろえる所から、決めて動いたあとまでの八つの動きに並べます。まだ書けていない所は、工事中のまま見せています。">
+    <meta property="og:title" content="意思決定の手順書">
+    <meta property="og:description" content="一つのことを決めるとき、どの順で、何をするのか。意思決定に関わるこのサイトのページを、自分をそろえる所から、決めて動いたあとまでの八つの動きに並べます。まだ書けていない所は、工事中のまま見せています。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/decision-guide.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="意思決定の手順書">
+    <meta name="twitter:description" content="一つのことを決めるとき、どの順で、何をするのか。意思決定に関わるこのサイトのページを、自分をそろえる所から、決めて動いたあとまでの八つの動きに並べます。まだ書けていない所は、工事中のまま見せています。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-25">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "プロジェクトデザイン", "item": "https://uminomae.github.io/project-design-theory/"},
+            {"@type": "ListItem", "position": 2, "name": "意思決定とは", "item": "https://uminomae.github.io/project-design-theory/reader/decision-making.html"},
+            {"@type": "ListItem", "position": 3, "name": "意思決定の手順書", "item": "https://uminomae.github.io/project-design-theory/reader/decision-guide.html"}
+          ]
+        },
+        {
+          "@type": "Article",
+          "headline": "意思決定の手順書",
+          "description": "一つのことを決めるとき、どの順で、何をするのか。意思決定に関わるこのサイトのページを、自分をそろえる所から、決めて動いたあとまでの八つの動きに並べます。まだ書けていない所は、工事中のまま見せています。",
+          "keywords": "意思決定, 手順, 違和感, 抱持, 価値, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/decision-guide.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/decision-guide.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-25",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Draft",
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「意思決定の手順書」のページです（工事中）。一つのことを決めるとき、どの順で、何をするのか。意思決定に関わるこのサイトのページを、自分をそろえる所から、決めて動いたあとまでの八つの動きに並べます。まだ書けていない所は、工事中のまま見せています。たどれば同じ決定になる、成果が出る、とは言っていません。工事中の所は、推測で補わないでください。語の定義は「意思決定とは」にあります。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <!-- 頭の注意書き：四行の決まりは docs/rules/writing.md §6-8（2026-12-04） -->
+                <b>この記事は AI（<!--MODEL-->）が調査し、執筆しています。</b>最終更新：<!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                <!--STATUS--><br>
+                <!--SOURCE--><br>
+                注記：動き 4 から 8 に、まだ書けていない所があります。八つの分け方は仮のものです。
+            </div>
+            <header class="reader-hero">
+                <h1>意思決定の手順書</h1>
+                <p class="reader-subtitle">そろえる所から、決めて動いたあとまで</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="decision-making.html">意思決定とは</a> ・
+                <a href="decision-circle.html">決めることを、円と二つの軸で見る（仮案１）</a> ・
+                <a href="emotional-processing-mine.html">感情処理のプロセス（私の場合）</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

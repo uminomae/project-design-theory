@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/decision-circle.html を直接編集しないでください。
+  正本:   knowledge/research/decision-circle/READER-decision-circle.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中＝noindex。もとは「意思決定とは」の巻末の章（#293・2026-12-25）
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  決めるときの違和感は、何を知らせているのか。人に見えているものを円の横軸に落ちた影、見えていないものを縦の成分とたとえ、決めると縦の成分が捨てられると置いてみる仮の案です。pjdhiro の見立てを、Claude が円と高校の数学でたとえました。
+  定義でも、確かめた法則でもありません。意思決定という語の意味と研究は decision-making.html にあります。pjdhiro 本人の言葉は「pjdhiro の答え／見方：」のカードで引用。円と式への当てはめと、外れる条件は Claude が書きました。文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-view">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="own-lib">
+    <meta name="pd-dita-type" content="pdInquiry">
+    <meta name="pd-dita-note" content="読む：pdInquiry：違和感は何を知らせているのかという問いに、円と二つの軸のたとえで仮の答えを置き、外れる条件と残る問いを並べる">
+    <meta name="robots" content="noindex">
+    <title>決めることを、円と二つの軸で見る（仮案１） | プロジェクトデザイン</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/decision-circle.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="決めるときの違和感は、何を知らせているのか。人に見えているものを円の横軸に落ちた影、見えていないものを縦の成分とたとえ、決めると縦の成分が捨てられると置いてみる仮の案です。pjdhiro の見立てを、Claude が円と高校の数学でたとえました。">
+    <meta property="og:title" content="決めることを、円と二つの軸で見る（仮案１）">
+    <meta property="og:description" content="決めるときの違和感は、何を知らせているのか。人に見えているものを円の横軸に落ちた影、見えていないものを縦の成分とたとえ、決めると縦の成分が捨てられると置いてみる仮の案です。pjdhiro の見立てを、Claude が円と高校の数学でたとえました。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/decision-circle.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="決めることを、円と二つの軸で見る（仮案１）">
+    <meta name="twitter:description" content="決めるときの違和感は、何を知らせているのか。人に見えているものを円の横軸に落ちた影、見えていないものを縦の成分とたとえ、決めると縦の成分が捨てられると置いてみる仮の案です。pjdhiro の見立てを、Claude が円と高校の数学でたとえました。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-25">
+    <meta property="article:modified_time" content="2026-12-25">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "プロジェクトデザイン", "item": "https://uminomae.github.io/project-design-theory/"},
+            {"@type": "ListItem", "position": 2, "name": "意思決定とは", "item": "https://uminomae.github.io/project-design-theory/reader/decision-making.html"},
+            {"@type": "ListItem", "position": 3, "name": "決めることを、円と二つの軸で見る（仮案１）", "item": "https://uminomae.github.io/project-design-theory/reader/decision-circle.html"}
+          ]
+        },
+        {
+          "@type": "Article",
+          "headline": "決めることを、円と二つの軸で見る（仮案１）",
+          "description": "決めるときの違和感は、何を知らせているのか。人に見えているものを円の横軸に落ちた影、見えていないものを縦の成分とたとえ、決めると縦の成分が捨てられると置いてみる仮の案です。pjdhiro の見立てを、Claude が円と高校の数学でたとえました。",
+          "keywords": "意思決定, 違和感, 複素数平面, 単位円, 抱持, Love駆動開発, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/decision-circle.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/decision-circle.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-25",
+          "dateModified": "2026-12-25",
+          "creativeWorkStatus": "Draft",
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「決めることを、円と二つの軸で見る（仮案１）」のページです（工事中）。決めるときの違和感は、何を知らせているのか。人に見えているものを円の横軸に落ちた影、見えていないものを縦の成分とたとえ、決めると縦の成分が捨てられると置いてみる仮の案です。pjdhiro の見立てを、Claude が円と高校の数学でたとえました。認識されている側を単位円の cos θ、隠れた成分を sin θ と置きます。漸化式 z → z² + c の c を Love と呼びたいものの力と仮に置く章もあります。意思決定の定義は「意思決定とは」にあり、このページは一つの見方を仮に置いたものです。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <!-- 頭の注意書き：四行の決まりは docs/rules/writing.md §6-8（2026-12-04） -->
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、執筆しています。</b>最終更新：2026-12-25<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/decision-circle/READER-decision-circle.md">GitHub の原稿</a><br>
+                注記：仮の案のページです。意思決定の定義ではありません。
+            </div>
+            <header class="reader-hero">
+                <h1>決めることを、円と二つの軸で見る（仮案１） <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">違和感を、捨てることになる量の知らせと置いてみる</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="dci-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の見立てを Claude が円と高校の数学でたとえ、決めるときに何が残り、何が捨てられるのかを考えています。</p>
+<p>問い：決めるときの違和感は、何を知らせているのでしょうか。</p>
+<p>今のところの答え：いま決めたら捨てることになる量を知らせている、という仮の案があります。</p>
+<p>骨格：見立ての出どころから円の図を置き、回すことと決めることの違い、Love と呼びたいものの力を式に置く形を経て、一般の意思決定との違いと、外れる条件へ進みます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>決めるときの違和感は、何を知らせているのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>仮案１では、人に見えているものを円の横軸に落ちた影、見えていないものを縦の成分とたとえます。決めると、影が残り、縦の成分は捨てられます。違和感は、捨てることになる量を知らせている、と置いてみます。</p>
+<p>意思決定という語の意味と研究は「<a href="decision-making.html">意思決定とは</a>」にあります。</p>
+</div>
+
+<details id="fig-decision-circle-definition-props" data-peek hidden><summary>決めることの円（仮案１）のクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
+<li>クラス：「決めることの円（仮案１）」</li>
+<li>性質（属性）：「横の影（cos θ）」「縦の成分（sin θ）」「違和感」</li>
+<li>つながり（関連）：「抱持」「Love駆動開発」</li>
+<li>区別するもの：「意思決定」</li>
+<li>制約：「たとえを、測って確かめた法則と読まない」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>決めることの円（仮案１）のクラス図</b> <a class="info-i" href="#fig-decision-circle-definition-props" aria-label="決めることの円（仮案１）のクラス図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-decision-circle-definition" data-zoom data-zoom-title="決めることの円（仮案１）のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 446" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「決めることの円（仮案１）」のクラスがあります。性質は、「横の影（cos θ）」（認識されている側。決めると残る）、「縦の成分（sin θ）」（隠れた側。決めると捨てられる）、「違和感」（隠れた成分の大きさを知らせる）です。つながりの線が、「抱持」（回せないとき、問いを持つ）、「Love駆動開発」（違和感と問いが向きの手がかり）へ伸びます。区別の線が、「意思決定」（取りうる行為の一つに約束する）へ伸びます。読み違えを止める一つの制約の注があります：「たとえを、測って確かめた法則と読まない」。">
+<rect width="1440" height="446" fill="#ffffff"/>
+<rect x="584.4" y="110" width="511.2" height="180" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">決めることの円（仮案１）</text>
+<rect x="584.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="659.4" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="659.4" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="659.4,70 659.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M651.4,94.0 L659.4,110 L667.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="669.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="584.4" y1="178" x2="1095.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<text x="602.4" y="208" font-size="19" text-anchor="start" fill="#0f172a">横の影（cos θ） = 認識されている側。決めると残る</text>
+<text x="602.4" y="242" font-size="19" text-anchor="start" fill="#0f172a">縦の成分（sin θ） = 隠れた側。決めると捨てられる</text>
+<text x="602.4" y="276" font-size="19" text-anchor="start" fill="#0f172a">違和感 = 隠れた成分の大きさを知らせる</text>
+<a class="uml-link" href="holding.html" aria-label="抱持のページへ"><title>抱持のページへ</title>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">抱持</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">回せないとき、問いを持つ</text>
+<polyline points="230,66.0 476,66.0 584.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
+<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">違和感と問いが向きの手がかり</text>
+<polyline points="230,150.0 476,150.0 584.4,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="decision-making.html" aria-label="意思決定のページへ"><title>意思決定のページへ</title>
+<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">意思決定</text>
+<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="256" y="227.0" font-size="12" text-anchor="start" fill="#334155">«区別» 取りうる行為の一つに約束する</text>
+<polyline points="584.4,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<path class="uml-link__edge" d="M20 370H1408L1420 382V426H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 370V382H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="404" font-size="17" text-anchor="start" fill="#0f172a">{たとえを、測って確かめた法則と読まない}</text>
+<polyline points="1095.6,270 1432,270 1432,398.0 1420,398.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>仮案１を一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="この見立てはどこから来たか" open><summary><h2 class="sec-h2">この見立ては、どこから来たか</h2></summary><div class="secbody">
+
+
+<p><a id="dci-origin"></a>もとにあるのは、「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの</a>」が意思決定に役立つのではないか、という pjdhiro の見立てです。</p>
+<p>対話の中で、Claude は、人に認識されているものと、認識されていないものの関係を、複素数平面（横に実数、縦に虚数 i を取る平面）の上を回る点にたとえました。pjdhiro は、こう答えています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の答え：</strong>虚軸のたとえはあってます。コサインだけが認識されていて回転しているものがあるのかどうかが知られていない。それを感じてしまった時に、違和感や欠けのように感じる</p>
+</blockquote>
+<p>この案を読み物に置くかを Claude が聞いたとき、pjdhiro はこう答えました。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>仮案１という感じですね。そうだとして考えてみると、という感じ。深掘りの足場になる。もしくは群盲象を評す</p>
+</blockquote>
+<p>群盲象を評すは、何人かの盲人が象の別々の所に触れ、それぞれ違うものだと語る、という古い話です。「意思決定とは」の「<a href="decision-making.html#dm-faces">いくつもの面</a>」の表に並べた面と同じように、この案も、意思決定の一つの面に触れているだけかもしれません。</p>
+</div></details><details class="sec" id="円の上の点と横軸に落ちた影" open><summary><h2 class="sec-h2">円の上の点と、横軸に落ちた影</h2></summary><div class="secbody">
+
+
+<p><a id="dci-circle"></a>下の図は、このたとえを平面に描いたものです。半径 1 の円の上に、点があります。見えているのは、横軸に落ちた影だけです。欠けて見える分は、縦の成分として在ります。</p>
+<figure class="glow-card reader-figure" data-zoom data-zoom-title="回すと、点は円の上を動く"><svg viewBox="0 0 350 384" xmlns="http://www.w3.org/2000/svg" role="img" class="fig-compact" aria-label="横軸と縦軸の上に、半径 1 の円がある。円の右上に点があり、中心から点へ半径が引かれている。点から横軸へ垂線が下りている。中心から垂線の足までの横の長さが cos θ で、認識されている側。決めると、この影が残る。垂線の長さが sin θ で、隠れた成分。決めると、捨てられる。横軸の両端に 1 と −1、縦軸の上に i の目盛り。円の左上に、反時計回りの矢印があり、回す、と書いてある。"><defs><marker id="dci-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--mid)" stroke-width="1.6"/></marker></defs><g fill="none" stroke="var(--mid)" stroke-width="1"><line x1="30" y1="188" x2="322" y2="188"/><line x1="175" y1="44" x2="175" y2="332"/></g><circle cx="175" cy="188" r="120" fill="none" stroke="var(--ink)" stroke-width="1.4"/><path d="M128.5,60.2 A136,136 0 0 0 57.2,120" fill="none" stroke="var(--mid)" stroke-width="1.4" marker-end="url(#dci-arrow)"/><path d="M203,188 A28,28 0 0 0 197.4,171.2" fill="none" stroke="var(--ink)" stroke-width="1"/><line x1="175" y1="188" x2="271" y2="116" stroke="var(--ink)" stroke-width="1.6"/><line x1="175" y1="188" x2="271" y2="188" stroke="var(--navy)" stroke-width="4" stroke-linecap="round"/><line x1="271" y1="116" x2="271" y2="188" stroke="var(--coral)" stroke-width="3"/><circle cx="271" cy="188" r="4.5" fill="var(--navy)"/><circle cx="271" cy="116" r="5" fill="var(--ink)"/><g font-size="15"><text x="211" y="181" fill="var(--ink)">θ</text><text x="223" y="209" text-anchor="middle" fill="var(--navy)">cos θ</text><text x="264" y="160" text-anchor="end" fill="var(--coral)">sin θ</text></g><g font-size="14" fill="var(--mid)"><text x="301" y="207">1</text><text x="49" y="207" text-anchor="end">−1</text><text x="166" y="62" text-anchor="end">i</text><text x="84" y="58" text-anchor="end">回す</text></g><g font-size="13" fill="var(--ink)"><line x1="20" y1="352" x2="44" y2="352" stroke="var(--navy)" stroke-width="4" stroke-linecap="round"/><text x="54" y="357">cos θ　認識されている側。決めると残る影</text><line x1="20" y1="374" x2="44" y2="374" stroke="var(--coral)" stroke-width="3"/><text x="54" y="379">sin θ　隠れた成分。決めると捨てられる</text></g></svg><figcaption>回すと、点は円の上を動く。決めると、点は横軸の影に置き換わる</figcaption></figure>
+
+</div></details><details class="sec" id="回すことと決めること" open><summary><h2 class="sec-h2">回すことと、決めること</h2></summary><div class="secbody">
+
+
+<p><a id="dci-turn"></a>回すと、点は円の上を動きます。長さは変わらず、逆に回せば戻れます。決めると、点は横軸の影に置き換わります。縦の成分は捨てられ、戻せません。</p>
+<p>では、違和感は何を感じているのでしょうか。隠れた成分の大きさか、回る向きか、と Claude が聞くと、pjdhiro は「隠れた成分の大きさです」と答えました。違和感は、いま決めたら捨てることになる量を知らせている、と読めます。</p>
+<p>回してから決めるのと、決めてから回すのは、結果が違います。先に決めると、影は短くなり、あとでいくら回しても、元の長さには戻りません。先に回して、縦の成分が小さくなってから決めれば、捨てる分は小さくて済みます。では、いつでも回せるのでしょうか。pjdhiro は、こう話しています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>軸を選んで回せるなら回す、回せない時に問いとして抱持するしかない。</p>
+</blockquote>
+<p>大きさがわかっても、回転はわかりません。どちらへ回せば縦の成分が小さくなるのかが見えないとき、問いを持ち続けることになります（<a href="holding.html">抱持</a>）。</p>
+<p>見ることも、すでに一つの決めることです。コサインだけが認識されているとは、選ぶ前に、どの軸で見るかが済んでいるということです。「<a href="decision-making.html#dm-heuristics">意思決定とは</a>」で見た決定の枠は、この軸の選び方に当たる、と読めます。</p>
+</div></details><details class="sec" id="love-と呼びたいものの力を式に置く" open><summary><h2 class="sec-h2">Love と呼びたいものの力を、式に置く</h2></summary><div class="secbody">
+
+
+<p><a id="dci-love"></a>pjdhiro は、漸化式 z → z<sup>2</sup> + c（マンデルブロ集合やジュリア集合を作る式）の c を、一旦、Love と呼びたいものの力と置いてみて、と言いました。点を z = x + yi、力を c = a + bi と書くと、次の一歩は、見える側が x<sup>2</sup> − y<sup>2</sup> + a、隠れた側が 2xy + b です。ここから、三つのことが読めます。</p>
+<ul>
+<li>見える側の次の値は、見える側だけで見込んだ値（x<sup>2</sup> + a）より、y<sup>2</sup> だけ足りません。二乗なので、効くのは隠れた成分の大きさだけです。</li>
+<li>決めて縦の成分を捨てても（y = 0）、次の一歩で、隠れた側に b が現れます。b は、力のうち、認識の軸からずれている分です。</li>
+<li>この式を遡る一段は、いまの点を w と書くと、±√(w − c) です。大きさは一つに決まり、符号は二つの枝に分かれます。一つ前の点は、z と −z の二つの枝になります。二つは、原点を中心に半回転させた写しです。w = c のときだけ、二つは原点で重なり、一つになります。</li>
+</ul>
+</div></details><details class="sec" id="決めることをどう置き直すか" open><summary><h2 class="sec-h2">決めることを、どう置き直すか</h2></summary><div class="secbody">
+
+
+<p><a id="dci-restate"></a>ここまでを合わせて、仮案１を置きます。違和感は、いま決めたら捨てることになる量を知らせます。回せるなら回し、回せないなら、問いとして持ち続けます。決めて縦の成分を捨てても、次の一歩で、Love と呼びたいものの力のずれ b が、新しい隠れた成分として現れます。決めることを、捨てる分が小さくなる向きを探しながら影を取っていくこと、と置いてみます。Love駆動開発が意思決定に役立つとすれば、違和感と問いが、その向きを探す手がかりになる所です。円と式への当てはめは Claude がしたもので、たとえです。</p>
+</div></details><details class="sec" id="一般の意思決定とどこが違うか" open><summary><h2 class="sec-h2">一般の意思決定と、どこが違うか</h2></summary><div class="secbody">
+
+
+<p><a id="dci-diff"></a>「<a href="decision-making.html#dm-definition">意思決定とは</a>」は、意思決定を一旦、取りうる行為のうちの一つに、人や組織が約束すること、と置いています。仮案１が使っているのは、一つに決めるとほかが残らない、という所です。</p>
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>見る所</th>
+<th>一旦の定義</th>
+<th>仮案１</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="見る所">決めると起きること</td>
+<td data-label="一旦の定義">一つの行為に約束する</td>
+<td data-label="仮案１">点が影に置き換わり、縦の成分が捨てられる</td>
+</tr>
+<tr>
+<td data-label="見る所">決める前にすること</td>
+<td data-label="一旦の定義">気づく、探す、見積もる、見分ける</td>
+<td data-label="仮案１">捨てる分が小さくなる向きへ回す。回せなければ、問いとして持つ</td>
+</tr>
+<tr>
+<td data-label="見る所">見る軸を選ぶこと</td>
+<td data-label="一旦の定義">定義には出てこない</td>
+<td data-label="仮案１">すでに一つの決めること</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>表の対応は Claude の整理です。</p>
+</div></details><details class="sec" id="どんなときにこの案は外れるか" open><summary><h2 class="sec-h2">どんなときに、この案は外れるか</h2></summary><div class="secbody">
+
+
+<p><a id="dci-limits"></a>三角関数と式の計算は、数学として確かめられます。それを決めることに当てはめる所は、たとえによる仮説です。人の違和感を測って確かめたものではありません。次のことが続けて見られたら、この案は合わなくなります。条件を立てたのは Claude です。</p>
+<ul>
+<li>違和感が小さいときに決めたのに、あとから大きな見落としが現れる。</li>
+<li>違和感が大きいまま決めても、あとから見て、捨てたものが見当たらない。</li>
+</ul>
+</div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+
+
+<p><a id="dci-open"></a>そうだとして考えてみると、次の問いが残ります。</p>
+<ul>
+<li>違和感が残ったまま決めなければならないとき、捨てた分は、どこへ行くのでしょうか。</li>
+<li>見る軸は、誰が、いつ選んだのでしょうか。</li>
+<li>回しても長さは変わらない、という前提（半径 1）は、どこから来るのでしょうか。</li>
+<li>この式の中で、力は点から何も受け取りません。点と力が互いに定め合う形は、どう書けるのでしょうか。</li>
+</ul>
+</div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+
+
+<p>pjdhiro と Claude の対話から出た仮の案を、「意思決定とは」の巻末から分けたページです。pjdhiro の言葉は、カードで引いています。カードのほかの文は、Claude が書いています。</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="decision-making.html">意思決定とは</a> ・
+                <a href="holding.html">抱持とは</a> ・
+                <a href="julia-potential.html">起業家の漸化式と、ジュリア集合</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
