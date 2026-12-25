@@ -5,7 +5,7 @@
 <div class="reader-lead glow-card" id="sf-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いを受けて Claude が、内発的動機・共感・起業家など六つの言葉をつなぎ、意味の変わり方を並べています。</p>
 <p>問い：内発的動機のように、立派で良いものだけを指すようになった言葉は、ほかにもあるのでしょうか。</p>
-<p>今のところの答え：共感・カリスマ・情熱・創造性・起業家に、よく似た変わり方が見つかります。このサイトは、良い意味だけが残るこの変わり方を「聖人化」と呼びます。</p>
+<p>今のところの答え：共感・カリスマ・情熱・創造性・起業家にも見つかります。このサイトは、これを「聖人化」と呼びます。</p>
 <p>骨格：内発的動機から始め、六つの言葉を表に並べ、言葉ごとに、もとの意味と、見えなくなることを見ます。</p>
 </div>
 
@@ -84,8 +84,8 @@
 
 ## 起業家では
 
-- **もとは**：カンティヨンは、1755 年に出た本で、先の決まらない稼ぎで暮らす人を、まとめて起業家（Entrepreneurs）と呼びました。農家・商人・仕立屋・煙突掃除人・水運び人が入ります。物乞いも盗人も、この仲間だと書いています。売れる量も、客がいつまで来るかも分からないので、毎日のように破産する人が出る、とも書きます。分けるのは、稼ぎが決まっているかどうかで、立派な人かどうかは問いません。
-- **いまは**：ヨンセンとソーレンセンは、2017 年の論文で、起業家は特別な能力を持つ独自の人だという考えが、批判されても、SNS や大衆文化に広く残っている、と書いています。二人は、ある有名な起業家の自伝を読み、起業家が危機から救い出す役を負う、宗教的な物語になっていると見ました。同じ論文は、その起業家を、人をうまく操って皆の働きの利を手にした人と見る、別の研究者の批判も引いています。
+- **もとは**：カンティヨンは、1755 年に出た本で、先の決まらない稼ぎで暮らす人を、まとめて起業家（Entrepreneurs）と呼びました。農家・商人・仕立屋・煙突掃除人・水運び人が入ります。物乞いも盗人も、この仲間だと書いています。売れる量も、客がいつまで来るかも分からないので、毎日のように破産する人が出る、とも書きます。起業家は取れるだけ取り、客をだまそうとする、と言う人もいるだろうが、それは自分の主題ではない、とも断っています。分けるのは、稼ぎが決まっているかどうかで、立派な人かどうかは問いません。これは、起業家を経済の論で扱った一つの例で、語のいちばん初めの用法までは、たどっていません。
+- **いまは**：ヨンセンとソーレンセンは、2017 年の論文で、起業家は特別な能力を持つ独自の人だという考えが、批判されても、SNS や大衆文化に広く残っている、と書いています。二人は、ある有名な起業家の自伝を読み、起業家が危機から救い出す役を負う、宗教的な物語になっていると見ました。
 - **もとの意味に戻すと**：「この人は立派か」と「この人は、先の決まらない何を引き受けているか」を分けて問えます。目の前の機会に素早く動くことも、人をうまく使って稼ぐことも、起業家の話の中に戻ります。
 
 機会のつかみ方や人との関わり方が、発達の段階の記述とどう重なるかは、「[メンバーの自我の発達段階から、進め方をデザインする](method-stages.html)」で見ています。社会に害のある結果も生まれうることは、「[エフェクチュエーションとは](effectuation.html#ef-dark)」にあります。
@@ -117,7 +117,7 @@
 - 良い意味だけが残るのは、言葉が広まるからなのか、広めたい人がいるからなのか。
 - 反対に、悪い意味だけが残った言葉には、何があるか。
 - 日本語だけで起きた例には、何があるか。
-- 言葉を文章から学んだ AI の書くものにも、同じ偏りが出るのか。このページを書いた Claude も、起業家と発達の段階を並べたとき、人を利用する面を初め書き落としました。
+- 言葉を文章から学んだ AI の書くものにも、同じ偏りが出るのか。
 
 ## このページについて
 
@@ -133,7 +133,7 @@
 - 創造性のもとの定義：ロジャーズ (1954)、標準の定義、語の来歴の書誌は、「[創造の定義](creation-definition.html)」の出典にあります。
 - 創造性の今の使われ方：Cropley, A. J. (2010). [The Dark Side of Creativity: What Is It?](https://www.cambridge.org/core/books/dark-side-of-creativity/dark-side-of-creativity-what-is-it/8DDAF93710E1135AB9DFC2D279FD8910) *The Dark Side of Creativity*, pp.1–14（出版社が公開している[抜粋](https://assets.cambridge.org/97805211/39601/excerpt/9780521139601_excerpt.pdf)の pp.1–3 で本文照合済。ほぼ自明とされていることと、見過ごされているという指摘は p.1。指摘は James, Clark, & Cropanzano (1999) p.212 からの引用で、この論文そのものは読んでいません）
 - 起業家のもとの意味：Cantillon, R. (1755). [*Essai sur la nature du commerce en général*](https://fr.wikisource.org/wiki/Essai_sur_la_nature_du_commerce_en_g%C3%A9n%C3%A9ral/Texte_entier)（原文で本文照合済。第一部第 13 章。「les Gueux même & les Voleurs sont des Entrepreneurs de cette classe」）
-- 起業家の今の使われ方：Garmann Johnsen, C., & Sørensen, B. M. (2017). [Traversing the Fantasy of the Heroic Entrepreneur](https://research-api.cbs.dk/ws/files/57287236/christian_garmann_johnsen_traversing_the_fantasy_of_the_heroic_entrepreneur_acceptedversion.pdf). *International Journal of Entrepreneurial Behavior & Research* 23(2), 228–244（著者の最終稿で本文照合済。頁は最終稿で、広く残っていることは pp.1–3, 24、宗教的な物語は p.1、別の研究者の批判は p.10。批判は Armstrong (2005) の紹介で、この本そのものは読んでいません）
+- 起業家の今の使われ方：Garmann Johnsen, C., & Sørensen, B. M. (2017). [Traversing the Fantasy of the Heroic Entrepreneur](https://research-api.cbs.dk/ws/files/57287236/christian_garmann_johnsen_traversing_the_fantasy_of_the_heroic_entrepreneur_acceptedversion.pdf). *International Journal of Entrepreneurial Behavior & Research* 23(2), 228–244（著者の最終稿で本文照合済。頁は最終稿で、広く残っていることは pp.1–3, 24、宗教的な物語は p.1）
 - 共感のもとの意味：ティチェナー (1909)・リップス (1903) の書誌と原文は、「[共感とは](empathy.html)」の出典にあります。
 - 共感の今の使われ方：Konrath, S. (2017). [What's the Matter with Empathy?](https://greatergood.berkeley.edu/article/item/whats_the_matter_with_empathy) *Greater Good Magazine*（本文照合済。「we see empathy as morally good」）
 - 情熱：Trudgill, P. (2024). [The language suffering from excess passion](https://www.thenewworld.co.uk/peter-trudgill-the-language-suffering-from-excess-passion). *The New European*（本文照合済）
