@@ -16,7 +16,7 @@
 <p class="fig-title"><b>思考への心理の影響のクラス図</b> <a class="info-i" href="#fig-mind-in-thinking-definition-props" aria-label="思考への心理の影響のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-mind-in-thinking-definition" data-zoom data-zoom-title="思考への心理の影響のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1080" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「思考への心理の影響」のクラスがあります。性質は、「変わるもの」（考えの広さ・向き・受け取り方）です。下位の組「入り込む所」に、「体の状態」「感情」「心の守り」「性格」「発達の段階」「信頼」が並びます。つながりの線が、「感情処理」（思考は、感情が処理された結果の上で動く）、「生存と信頼の信号」（体の内側の信号が、相手の見え方に入り込む）、「意思決定」（感情に結びついた信号が、選択肢を絞るという仮説）、「心理的防衛機制」（考えることが、守るために使われる）、「性格」（思い込みの枠が、出来事を読む濾し器になる）、「自我の発達段階」（何を考えの対象にできるかが変わる）、「信頼」（何を確かめずに受け取るかに関わる）、「メタ認知」（自分がどんな状態で考えているかを見る）、「知への信頼」（知識を信頼が運ぶ、という見方から問いを立てた）、「思考」（考えが、どんな心の上で動くかを見る）、「創造的思考」（創造的思考も、同じ影響を受ける）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める三つの制約の注があります：「影響を受けることを、間違うことと読まない」「状態が、考えの答えを一つに決めると読まない」「読み替えの表を、人の心を言い当てるものと読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1080" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「思考への心理の影響」のクラスがあります。性質は、「変わるもの」（考えの広さ・向き・受け取り方）です。下位の組「入り込む所」に、「体の状態」「感情」「心の守り」「性格」「発達の段階」「信頼」が並びます。つながりの線が、「感情処理」（思考は、感情が処理された結果の上で動く）、「生存と信頼の信号」（体の内側の信号が、相手の見え方に入り込む）、「意思決定」（感情に結びついた信号が、選択肢を絞るという仮説）、「心理的防衛機制」（考えることが、守るために使われる）、「性格」（思い込みの枠が、出来事を読む濾し器になる）、「自我の発達段階」（何を考えの対象にできるかが変わる）、「信頼」（何を確かめずに受け取るかに関わる）、「メタ認知」（自分がどんな状態で考えているかを見る）、「知への信頼」（知識を信頼が運ぶ、という見方から問いを立てた）、「思考」（考えが、どんな心の上で動くかを見る）、「創造的思考」（創造的思考も、同じ影響を受ける）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める三つの制約の注があります：「影響を受けることを、間違うことと読まない」「状態が、考えの答えを一つに決めると読まない」「読み替えの表を、人の心を言い当てるものと読まない」。">
 <rect width="1440" height="1080" fill="#ffffff"/>
 <rect x="622.4" y="303.0" width="435.2" height="134" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="347.0" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">思考への心理の影響</text>
@@ -110,15 +110,17 @@
 <text x="238" y="655.0" font-size="15" text-anchor="start" fill="#334155">創造的思考も、同じ影響を受ける</text>
 <polyline points="230,662.0 476,662.0 622.4,423.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
+<rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="1057.6,347.0 1144,347.0 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1057.6,327.0 1130,327.0 1130,68 1154.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,68 L1154.0,76.0 L1154.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1170" y="120" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1057.6,347.0 1144,347.0 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1057.6,327.0 1130,327.0 1130,148 1154.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,148 L1154.0,156.0 L1154.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <polyline points="840,716 840.0,453.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,437.0 L848.0,453.0 L832.0,453.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="708" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 入り込む所</text>
 <line x1="12" y1="716" x2="1275.0" y2="716" stroke="#6d28d9" stroke-width="2"/>

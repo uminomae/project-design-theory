@@ -5020,6 +5020,90 @@
       }
     },
     {
+      "id": "mind-in-thinking-self-protective",
+      "word": "mind-in-thinking",
+      "stage": "self-protective",
+      "text": "考えの裏を読まれている、と聞こえるのかもしれない。相手の心が分かれば、相手の考えも動かせる、という手立てに見えることもあるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "mind-in-thinking-conformist",
+      "word": "mind-in-thinking",
+      "stage": "conformist",
+      "text": "考えに良くない気持ちが混じっている、と注意されたように聞こえるのかもしれない。自分のことより、ほかの人によくあることとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-emo-1",
+          "conf-feedback"
+        ]
+      }
+    },
+    {
+      "id": "mind-in-thinking-expert",
+      "word": "mind-in-thinking",
+      "stage": "expert",
+      "text": "影響を受けるのは、理屈で考えていない人のほうだ、と受け取られるのかもしれない。自分に向けられると、考えの正しさをまるごと疑われたように聞こえるのかもしれない",
+      "basis": {
+        "items": [
+          "exp-emo-3",
+          "ex-crit"
+        ]
+      }
+    },
+    {
+      "id": "mind-in-thinking-achiever",
+      "word": "mind-in-thinking",
+      "stage": "achiever",
+      "text": "知っておけば整えられるものとして受け取られるのかもしれない。自分の気持ちを探り、影響を減らして、良い結果につなげようとするのかもしれない",
+      "basis": {
+        "items": [
+          "ach-emo-1",
+          "ach-control"
+        ]
+      }
+    },
+    {
+      "id": "mind-in-thinking-pluralist",
+      "word": "mind-in-thinking",
+      "stage": "pluralist",
+      "text": "自分の体験に近い、うなずける話として受け取られるのかもしれない。どの考えもその人の心と体から出たものなので、どれが確かかは決められない、と受け取られることもあるのかもしれない",
+      "basis": {
+        "items": [
+          "plu-emo-2",
+          "pl-rules"
+        ]
+      }
+    },
+    {
+      "id": "mind-in-thinking-strategist",
+      "word": "mind-in-thinking",
+      "stage": "strategist",
+      "text": "強い気持ちが何を知らせているのかを見て、筋道立てた考えと一緒に使うこととして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "str-emo-2",
+          "str-body-1"
+        ]
+      }
+    },
+    {
+      "id": "mind-in-thinking-construct-aware",
+      "word": "mind-in-thinking",
+      "stage": "construct-aware",
+      "text": "考えも気持ちも、移ろいながら同じ型をくり返すものに見えるのかもしれない。思考と心理を分ける言葉のほうが、問い直されることもあるのかもしれない",
+      "basis": {
+        "items": [
+          "ca-emo-1",
+          "ca-uncert"
+        ]
+      }
+    },
+    {
       "id": "ku-self-protective",
       "word": "ku",
       "stage": "self-protective",
@@ -8695,6 +8779,55 @@
         {
           "stage": "construct-aware",
           "reading": "thinking-construct-aware"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "mind-in-thinking",
+      "page": "mind-in-thinking",
+      "lang": "ja",
+      "term": "思考は心理の影響を受ける",
+      "yomi": "しこうはしんりのえいきょうをうける",
+      "title": "「思考は心理の影響を受ける」の受け取られ方",
+      "summary": false,
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「思考は心理の影響を受ける」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、気持ちの扱い、批判の受け取り方、確かさの見方に触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠を、この言い方に当てた Claude の推測です。一つの段階の中にも、いくつもの受け取り方がありえます。",
+        "著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "mind-in-thinking-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "mind-in-thinking-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "mind-in-thinking-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "mind-in-thinking-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "mind-in-thinking-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "mind-in-thinking-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "mind-in-thinking-construct-aware"
         }
       ],
       "kind": "test"
