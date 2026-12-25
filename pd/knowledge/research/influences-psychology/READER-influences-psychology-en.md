@@ -61,7 +61,7 @@ Sources: Jung (1917) *Die Psychologie der unbewußten Prozesse*, English transla
 
 ### Susanne Cook-Greuter — stages of ego development
 
-Cook-Greuter took over Jane Loevinger's theory of ego development. From the answers to a test called the sentence completion method, Cook-Greuter looked at the stages of how people make meaning of the world and of themselves, and described in detail the stages that lie beyond the conventional ones.
+Cook-Greuter built on Jane Loevinger's theory of ego development. From the answers to a test called the sentence completion method, Cook-Greuter looked at the stages of how people make meaning of the world and of themselves, and described in detail the stages that lie beyond the conventional ones.
 
 What can be seen as an object, and what looks threatening, at each stage is looked at in detail in [What are developmental stages?](developmental-stages.html) (in Japanese).
 
@@ -73,7 +73,7 @@ What can be seen as an object, and what looks threatening, at each stage is look
 
 <strong>pjdhiro's impression (translated by Claude):</strong> In the Enneagram there was a classification similar to the classification of personality disorders.
 
-The nine types and their root fears, how research has assessed it, and the levels of health within a type are put together in "[What is the Enneagram?](enneagram.html)" (in Japanese).
+The nine types and their root fears, how research has assessed the Enneagram, and the levels of health within a type are put together in "[What is the Enneagram?](enneagram.html)" (in Japanese).
 
 ## Psychology for becoming happy — as a stepping stone
 

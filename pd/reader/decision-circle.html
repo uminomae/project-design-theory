@@ -52,7 +52,7 @@
     <meta name="twitter:description" content="決めるときの違和感は、何を知らせているのか。人に見えているものを円の横軸に落ちた影、見えていないものを縦の成分とたとえ、決めると縦の成分が捨てられると置いてみる仮の案です。pjdhiro の見立てを、Claude が円と高校の数学でたとえました。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-25">
-    <meta property="article:modified_time" content="2026-12-25">
+    <meta property="article:modified_time" content="2026-12-26">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -80,7 +80,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/decision-circle.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-25",
-          "dateModified": "2026-12-25",
+          "dateModified": "2026-12-26",
           "creativeWorkStatus": "Draft",
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
@@ -104,14 +104,14 @@
         <div class="reader-wrap">
             <div class="draft-banner">
                 <!-- 頭の注意書き：四行の決まりは docs/rules/writing.md §6-8（2026-12-04） -->
-                <b>この記事は AI（Claude Opus 5.6）が調査し、執筆しています。</b>最終更新：2026-12-25<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、執筆しています。</b>最終更新：2026-12-26<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/decision-circle/READER-decision-circle.md">GitHub の原稿</a><br>
                 注記：仮の案のページです。意思決定の定義ではありません。
             </div>
             <header class="reader-hero">
-                <h1>決めることを、円と二つの軸で見る（仮案１） <span class="reader-version" data-reader-version="1.002" title="版。直すたびに 0.001 上がります">ver. 1.002</span></h1>
+                <h1>決めることを、円と二つの軸で見る（仮案１） <span class="reader-version" data-reader-version="1.003" title="版。直すたびに 0.001 上がります">ver. 1.003</span></h1>
                 <p class="reader-subtitle">違和感を、捨てることになる量の知らせと置いてみる</p>
             </header>
             <article class="reader-article prose-block">
@@ -213,7 +213,32 @@
 </div></details><details class="sec" id="回すことと決めること" open><summary><h2 class="sec-h2">回すことと、決めること</h2></summary><div class="secbody">
 
 
-<p><a id="dci-turn"></a>回すと、点は円の上を動きます。長さは変わらず、逆に回せば戻れます。決めると、点は横軸の影に置き換わります。縦の成分は捨てられ、戻せません。</p>
+<p><a id="dci-turn"></a>回すのと決めるのとでは、点に起きることが違います。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>すること</th>
+<th>点に起きること</th>
+<th>戻せるか</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="すること">回す</td>
+<td data-label="点に起きること">円の上を動く。長さは変わらない</td>
+<td data-label="戻せるか">逆に回せば戻れる</td>
+</tr>
+<tr>
+<td data-label="すること">決める</td>
+<td data-label="点に起きること">横軸の影に置き換わり、縦の成分は捨てられる</td>
+<td data-label="戻せるか">戻せない</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
 <p>では、違和感は何を感じているのでしょうか。隠れた成分の大きさか、回る向きか、と Claude が聞くと、pjdhiro は「隠れた成分の大きさです」と答えました。違和感は、いま決めたら捨てることになる量を知らせている、と読めます。</p>
 <p>回してから決めるのと、決めてから回すのは、結果が違います。先に決めると、影は短くなり、あとでいくら回しても、元の長さには戻りません。先に回して、縦の成分が小さくなってから決めれば、捨てる分は小さくて済みます。では、いつでも回せるのでしょうか。pjdhiro は、こう話しています。</p>
 <blockquote class="reader-callout reader-request">
@@ -233,7 +258,8 @@
 </div></details><details class="sec" id="決めることをどう置き直すか" open><summary><h2 class="sec-h2">決めることを、どう置き直すか</h2></summary><div class="secbody">
 
 
-<p><a id="dci-restate"></a>ここまでを合わせて、仮案１を置きます。違和感は、いま決めたら捨てることになる量を知らせます。回せるなら回し、回せないなら、問いとして持ち続けます。決めて縦の成分を捨てても、次の一歩で、Love と呼びたいものの力のずれ b が、新しい隠れた成分として現れます。決めることを、捨てる分が小さくなる向きを探しながら影を取っていくこと、と置いてみます。Love駆動開発が意思決定に役立つとすれば、違和感と問いが、その向きを探す手がかりになる所です。円と式への当てはめは Claude がしたもので、たとえです。</p>
+<p><a id="dci-restate"></a>ここまでを合わせて、仮案１は、決めることを、捨てる分が小さくなる向きを探しながら影を取っていくこと、と置いてみます。Love駆動開発が意思決定に役立つとすれば、違和感と問いが、その向きを探す手がかりになる所です。</p>
+<p>円と式への当てはめは Claude がしたもので、たとえです。</p>
 </div></details><details class="sec" id="一般の意思決定とどこが違うか" open><summary><h2 class="sec-h2">一般の意思決定と、どこが違うか</h2></summary><div class="secbody">
 
 

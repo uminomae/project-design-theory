@@ -52,7 +52,7 @@
     <meta name="twitter:title" content="What Is the Multiplication of Rotations?">
     <meta property="og:locale" content="en_US">
     <meta property="article:published_time" content="2026-12-25">
-    <meta property="article:modified_time" content="2026-12-25">
+    <meta property="article:modified_time" content="2026-12-26">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -72,7 +72,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/rotation-multiplication-en.html",
           "inLanguage": "en",
           "datePublished": "2026-12-25",
-          "dateModified": "2026-12-25",
+          "dateModified": "2026-12-26",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "Complex number"}, {"@type": "Thing", "name": "Imaginary unit"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
@@ -101,11 +101,11 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>This article is researched, judged and written by an AI (Claude Opus 5.6), and translated from the Japanese original by Claude.</b> Last updated: 2026-12-25<br>
+                <b>This article is researched, judged and written by an AI (Claude Opus 5.6), and translated from the Japanese original by Claude.</b> Last updated: 2026-12-26<br>
                 Last review: none yet for this English edition.<br>
                 Status: 🚧 <b>Under construction</b>.<br>
                 Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/rotation-multiplication/READER-rotation-multiplication-en.md">the English manuscript on GitHub</a><br>
-                Note: This page was made by Claude at pjdhiro's request. <b>It has not been checked by pjdhiro.</b> Its quality is no different from text produced in one go from a single prompt. <b>Translated by Claude on 2026-12-25 from the Japanese version last updated on 2026-12-24.</b> The original is <a href="rotation-multiplication.html" hreflang="ja" lang="ja">in Japanese</a>.
+                Note: This page was made by Claude at pjdhiro's request. <b>It has not been checked by pjdhiro.</b> Its quality is no different from text produced in one go from a single prompt. <b>Translated by Claude on 2026-12-25 and updated on 2026-12-26 to match the Japanese version of 2026-12-26.</b> The original is <a href="rotation-multiplication.html" hreflang="ja" lang="ja">in Japanese</a>.
             </div>
             <header class="reader-hero">
                 <h1>What Is the Multiplication of Rotations?</h1>
@@ -124,7 +124,33 @@
 <p class="reader-lead"><span class="reader-lead__label">Question</span>In what sense is multiplying a number a rotation?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-Multiplying by −1 turns an arrow on the number line by 180 degrees around 0, and its direction is reversed. If the number that gives −1 when multiplied twice is written i, then multiplying by i once is a rotation of 90 degrees. The numbers with i are lined up on the imaginary axis, which stands at right angles to the original number line (the real axis), and the two axes make a plane. A point on the imaginary axis comes out as 0 when measured on the real axis. Rotations in solid space can be calculated with quaternions, which use i, j and k, and, unlike rotations in a plane, the answer changes with the order of multiplication.
+Multiplying a number by −1 or by i amounts to turning it around 0. How far it turns depends on the number one multiplies by. The numbers with i are lined up on the imaginary axis, which stands at right angles to the original number line (the real axis), and a point on the imaginary axis comes out as 0 when measured on the real axis.
+</div>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Number to multiply by</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Number to multiply by">−1</td>
+<td data-label="What happens">Turns by 180 degrees; the direction is reversed</td>
+</tr>
+<tr>
+<td data-label="Number to multiply by">i (the number that gives −1 when multiplied twice)</td>
+<td data-label="What happens">Turns by 90 degrees in the plane</td>
+</tr>
+<tr>
+<td data-label="Number to multiply by">Quaternions (numbers that use i, j and k)</td>
+<td data-label="What happens">Rotations in solid space can be calculated. Unlike in the plane, the answer changes with the order of multiplication</td>
+</tr>
+</tbody>
+</table></div>
 </div>
 
 <p>In the other readers, the words "imaginary axis" and "multiplying by i turns by 90 degrees" appear. This page explains, in order from the number line, the view that sees multiplication as rotation. No knowledge of Mathematics III (a Japanese high-school course) is needed.</p>
@@ -167,14 +193,16 @@ Multiplying by −1 turns an arrow on the number line by 180 degrees around 0, a
 <p class="mw-fallback">(This interactive figure runs on JavaScript. Where it does not run: an arrow of length 3 is raised from the real axis toward the imaginary axis. Measured at the point dropped straight down to the real axis, the value gets smaller little by little from 3, and becomes 0 at 90 degrees, straight up. The length of the arrow stays 3.)</p>
 </div>
 
-<p>Raise the arrow, and although its length is the same, the value measured on the real axis gets smaller. This value is found by length × cos(angle). cos (cosine) is the proportion of the length that remains on the real axis when one drops straight down to it from a slanted arrow. Since cos 90 degrees = 0, an arrow standing straight up is 0 on the real axis. A review that reads cos and sin again as the horizontal and vertical positions of the tip of a turned rod is in the chapter on trigonometric ratios of "<a href="angle-rotation.html#ar-ratio">What is an angle?</a>" (in Japanese).</p>
+<h3 id="a-slanted-arrow-is-measured-with-cos">A slanted arrow is measured with cos</h3>
+<p>Raise the arrow, and although its length is the same, the value measured on the real axis gets smaller. This value is found by length × cos(angle). cos (cosine) is the proportion of the length that remains on the real axis when one drops straight down to it from a slanted arrow. Since cos 90 degrees = 0, an arrow standing straight up is 0 on the real axis. For a refresher on cos and sin as the horizontal and vertical position of the tip of a turned rod, see the chapter on trigonometric ratios of "<a href="angle-rotation.html#ar-ratio">What is an angle?</a>" (in Japanese).</p>
+<h3 id="it-is-similar-to-the-height-of-a-mountain-on-a-map">It is similar to the height of a mountain on a map</h3>
 <p>It is similar to measuring the height of a mountain on a map. Height is the direction standing at right angles to the plane of the map. The mountain is there, but since the map has no direction of height, the part climbed straight up comes out as 0 on the map.</p>
 <div class="microworld glow-card" data-microworld="map-mountain" role="group" aria-label="Interactive: a map and a mountain">
 <p class="mw-title">Try it — change the height of the mountain, and the view from above does not show the height</p>
 <p class="mw-fallback">(This interactive figure runs on JavaScript. Where it does not run: a mountain seen from the side is placed above, and the mountain seen from above (a map) below. Change the height of the mountain, and in the view from the side the height changes. The view from above is the same at any height, and the height cannot be known from it.)</p>
 </div>
 
-<p>When the other readers write "there is a value on the imaginary axis, and moreover it is 0", they point to this form.</p>
+<p>When the other readers write "there is a value on the imaginary axis, and yet it is 0", they point to this form.</p>
 </div></details><details class="sec" id="turning-a-solid--quaternions" open><summary><h2 class="sec-h2">Turning a solid — quaternions</h2></summary><div class="secbody">
 
 
@@ -183,7 +211,7 @@ Multiplying by −1 turns an arrow on the number line by 180 degrees around 0, a
 <h3 id="i-j-k-and-quaternions">i, j, k and quaternions</h3>
 <p>To turn a solid, three numbers corresponding to the i of the plane are used. They are written i, j and k. Each of them gives −1 when multiplied twice.</p>
 <p>i × i = −1, j × j = −1, k × k = −1</p>
-<p>In solid space there is no simple correspondence, as there is in the plane, by which multiplying by i once turns by 90 degrees. i, j and k are numbers whose answer changes with the order of multiplication.</p>
+<p>In solid space there is no simple correspondence, as there is in the plane, by which multiplying by i once turns by 90 degrees.</p>
 <p>A number that combines four things, 1 and these i, j and k, is called a quaternion. The direction of the axis and the angle of the turn determine one quaternion, and with that quaternion the orientation of the solid can be calculated. Quaternions are also used in games, when a character or the viewpoint is turned.</p>
 <h3 id="the-answer-changes-with-the-order-of-multiplication">The answer changes with the order of multiplication</h3>
 <p>i × j = k, j × i = −k</p>
@@ -193,12 +221,16 @@ Multiplying by −1 turns an arrow on the number line by 180 degrees around 0, a
 <p class="mw-fallback">(This interactive figure runs on JavaScript. Where it does not run: the cube on the left is turned "90 degrees forward, then 90 degrees to the right", and the cube on the right "90 degrees to the right, then 90 degrees forward". Even with the same two rotations, when the order is changed, a different face ends up at the front.)</p>
 </div>
 
-<p>Rotations in a plane are the same when their order is changed, and rotations of a solid change with their order. Quaternions are one of the tools for calculating rotations of a solid, and their multiplication, too, gives answers that change with the order. The answers of i × j and j × i (k and −k), however, correspond to the same rotation as rotations of a solid, because a quaternion represents the same rotation when its sign is changed. It is rotations like those in the example of the book whose destination changes with the order.</p>
+<details class="acc"><summary>Note — k and −k stand for the same rotation</summary>
+
+<p>As rotations of a solid, the answers of i × j and j × i (k and −k) stand for one and the same rotation, because a quaternion and its negative represent the same rotation. What changes its destination with the order is a rotation like those in the example of the book.</p>
+</details>
+
 </div></details><details class="sec" id="readers-in-which-the-words-of-this-page-appear"><summary><h2 class="sec-h2">Readers in which the words of this page appear</h2></summary><div class="secbody">
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="love-driven-dev-en.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">What I Want to Call Love-Driven Development β</span><span class="reader-linkcard__sub">In the chapter on kesson, the bodily sense of Kesson-Driven Thinking is likened to "there is a value on the imaginary axis, and moreover, in cognition, it is 0".</span><span class="reader-linkcard__url">project-design-theory/reader/love-driven-dev-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What I Want to Call Love-Driven Development β</span><span class="reader-linkcard__sub">In the chapter "When signals and thoughts part, one feels a lack", the bodily sense of Kesson-Driven Thinking is likened to "an intuition that has a value on the imaginary axis and yet is 0 in cognition".</span><span class="reader-linkcard__url">project-design-theory/reader/love-driven-dev-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="three-and-seven-en.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/three-and-seven.png" alt="" width="1200" height="630" loading="lazy">

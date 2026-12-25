@@ -1,7 +1,7 @@
 ---
 title: What Is Intrinsic Motivation?
-status: English edition of READER-intrinsic-motivation.md, translated by Claude (2026-12-25) from the Japanese version last updated on 2026-12-23. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
-date: 2026-12-25
+status: English edition of READER-intrinsic-motivation.md, translated by Claude (2026-12-25) from the Japanese version last updated on 2026-12-26. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+date: 2026-12-26
 ---
 
 # What Is Intrinsic Motivation?
@@ -9,8 +9,8 @@ date: 2026-12-25
 <div class="reader-lead glow-card" id="im-gist"><span class="reader-lead__label">In short</span>
 <p>This page explains the concept of intrinsic motivation; Claude looked into the sources and answered pjdhiro's question.</p>
 <p>Question: What is intrinsic motivation, and how has it been spoken of in research?</p>
-<p>Answer for now: Many of the ways of saying it overlap in being a movement toward the activity itself, and this site places it as a name given to one of the vortices born from the drive moved by lack.</p>
-<p>Outline: The page first sets down a provisional definition, then goes on to how it has been spoken of and the history of the term, why the term was cut out, how it is measured and what has been found, the things hidden in its shadow, the five stages, its meaning within this site, and the stages of development.</p>
+<p>Answer for now: Many of the definitions overlap in being a movement toward the activity itself, and this site places it as a name given to one of the vortices born from the drive moved by lack.</p>
+<p>Outline: The page first sets down a provisional definition, then goes on to how it has been spoken of and the history of the term, why the term was singled out, how it is measured and what has been found, the things hidden in its shadow, the five stages, its meaning within this site, and the stages of development.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -18,8 +18,8 @@ date: 2026-12-25
 <p class="reader-lead"><span class="reader-lead__label">Question</span>What is intrinsic motivation? How has it been spoken of in research? How does this site read it?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>Many of the ways of saying it overlap in being a movement toward the activity itself, not for the sake of a separable consequence. Ryan and Deci, who built self-determination theory, defined intrinsic motivation as doing an activity for its inherent satisfactions.</p>
-<p>The difference appears in what is taken as the unit: whether one speaks in terms of the interest of the task, or in terms of the satisfaction the person obtains. It has been written of both as an inherent tendency in people and as something that lies between a person and a task. Kruglanski and colleagues restated it as the degree to which means and end are felt to be one. There is also a review which writes that looking at separate drives may be easier to handle than dividing things into intrinsic or extrinsic.</p>
+<p>Many of the definitions overlap in being a movement toward the activity itself, not for the sake of a separable consequence. Ryan and Deci, who built self-determination theory, defined intrinsic motivation as doing an activity for its inherent satisfactions.</p>
+<p>The difference appears in what is taken as the unit: how interesting the task is, the satisfaction the person obtains, an inherent tendency, the nexus between a person and a task, the bond of means and end, or separate drives (see <a href="#im-sayings">the table of definitions</a>).</p>
 <p>This site, for now, places intrinsic motivation as follows. Intrinsic motivation is being moved by the interest or satisfaction of the activity itself, and it is a name given to one of the vortices born from the drive moved by lack.</p>
 </div>
 
@@ -27,8 +27,8 @@ date: 2026-12-25
 
 - **Definition**: Ryan and Deci (2000) define intrinsic motivation as doing an activity for its inherent satisfactions rather than for some separable consequence. This site's provisional definition takes over the sentence of that definition, and then places where it wells up from in the view of the drive moved by lack.
 - **Common misunderstandings**: On the side of research, too, Kruglanski and colleagues (2018) write that there is a deep-seated confusion about the meaning of the terms. This is because the same term has been divided between a usage that asks how means and end are connected and a usage that asks which motives count as intrinsic. The ways of receiving this term that are easily misunderstood are looked at one by one on a separate page, "[Misreadings of intrinsic motivation, read through the drive of lack](intrinsic-motivation-misreadings.html)" (in Japanese).
-- **The viewpoint of this page**: The page lines up the ways of saying it, seeing each as touching one aspect of intrinsic motivation. This site's reading, too, is one in that line.
-- **Conditions under which it works**: Ryan and Deci write that people are intrinsically motivated only for activities that hold intrinsic interest for them, and give as examples activities with the appeal of novelty, challenge or aesthetic value. There, being able to choose and having one's feelings acknowledged strengthen it, while tangible rewards promised in advance on condition of doing the task, deadlines and imposed goals weaken it when the person receives them as controlling their behavior.
+- **The viewpoint of this page**: The page lines up the accounts, seeing each as touching one aspect of intrinsic motivation. This site's reading, too, is one in that line.
+- **Conditions under which it works**: Ryan and Deci write that people are intrinsically motivated only for activities that hold intrinsic interest for them, and give as examples activities with the appeal of novelty, challenge or aesthetic value. What strengthens it and what weakens it is looked at in the chapter "[How has research measured intrinsic motivation, and what has it found?](#im-research)".
 
 </details>
 
@@ -38,9 +38,9 @@ date: 2026-12-25
 
 <a id="im-definition"></a>This site, for now, places intrinsic motivation as follows. Intrinsic motivation is being moved by the interest or satisfaction of the activity itself, and it is a name given to one of the vortices born from the drive moved by lack.
 
-The first half takes over, from Ryan and Deci's definition, the part about doing an activity for its inherent satisfactions. The second half comes from the view of the concept page "[Definition of Love-Driven Development](ldd-concept-en.html#ldd-answer)". People move when they feel that something is lacking. pjdhiro speaks of this lack as the gap between what pjdhiro wants to call Love and oneself (the section "[That is the driving source of projects](ldd-love-en.html#ldd-conclusion)" of "Love-Driven Development: What I Want to Call Love"). That reader writes that, in this view, motivation, and what is called intrinsic motivation too, are vortices in the same distortion, and what they well up from is this lack.
+The first half takes over, from Ryan and Deci's definition, the part about doing an activity for its inherent satisfactions. The second half comes from the view of the concept page "[Definition of Love-Driven Development](ldd-concept-en.html#ldd-answer)". People move when they feel that something is lacking. pjdhiro speaks of this lack as the gap between what pjdhiro wants to call Love and pjdhiro's own self (the section "[That is the driving source of projects](ldd-love-en.html#ldd-conclusion)" of "Love-Driven Development: What I Want to Call Love"). That reader writes that, in this view, motivation, and what is called intrinsic motivation too, are vortices in the same distortion, and what they well up from is this lack.
 
-Set beside the ways of saying it that are looked at from the next chapter on, the difference is one. Ryan and Deci's theory sees intrinsic motivation as a tendency acquired in evolution, and, without asking what gives rise to it, has studied the conditions that elicit and sustain it and the conditions that weaken it. This site's definition places one reading, the drive of lack, in the place left unasked. This reading is a view of this site, not written in any of the theories cited here.
+Set beside the accounts that are looked at from the next chapter on, the difference is one. Ryan and Deci's theory sees intrinsic motivation as a tendency acquired in evolution, and, without asking what gives rise to it, has studied the conditions that elicit and sustain it and the conditions that weaken it. This site's definition places one reading, the drive of lack, in the place left unasked. This reading is a view of this site, not written in any of the theories cited here.
 
 ## How has intrinsic motivation been spoken of so far?
 
@@ -48,39 +48,55 @@ Set beside the ways of saying it that are looked at from the next chapter on, th
 
 <a id="im-sayings"></a>Intrinsic motivation is a term that has been defined in psychology in a number of ways. Many of them overlap in being a movement toward the activity itself, not for the sake of a separable consequence. The difference lies in what is taken as the unit.
 
-### In terms of the interest of the task, or of the satisfaction the person obtains
+<div class="tablefit cols-3 ks-stack">
 
-In a paper of 2000, Ryan and Deci write that definitions of intrinsic motivation have divided into two streams: authors who define it in terms of the task being interesting, and authors who define it in terms of the satisfactions a person gains from intrinsically motivated engagement. The first stream studied what properties of a task make an activity interesting. The second stream studied what basic needs are satisfied by intrinsically motivated behavior. Why it divided in two is looked at in the chapter "[Why was the term intrinsic motivation cut out?](#im-why)".
+| Who and when | What is taken as the unit | What intrinsic motivation is |
+|---|---|---|
+| The first stream described by Ryan and Deci | How interesting the task is | The task being interesting |
+| The second stream. Self-determination theory (Ryan and Deci, 2000) also puts its weight on this side | The satisfaction the person obtains | Doing an activity for its inherent satisfactions rather than for some separable consequence |
+| Ryan and Deci (2000) | Something inherent in people | The inherent tendency to seek out novelty and challenges, to extend and exercise one's capacities, to explore, and to learn |
+| Ryan and Deci (2000) | The nexus between a person and a task | Something that exists within individuals, and also in the relation between individuals and activities |
+| Kruglanski and colleagues (2018) | The bond of means and end | The degree to which the activity and the end are felt to be one |
+| Morris and colleagues (2022) | Separate drives | A process partially distinct from, and interacting with, the extrinsic. They propose looking drive by drive, not dividing into intrinsic or extrinsic |
+| <span id="this-sites-provisional-definition"></span>This site ([provisional definition](#im-definition)) | The drive moved by lack | A name given to one of the vortices born from that drive |
+
+</div>
+
+### In terms of how interesting the task is, or of the satisfaction the person obtains
+
+<a id="in-terms-of-the-interest-of-the-task-or-of-the-satisfaction-the-person-obtains"></a>In a paper of 2000, Ryan and Deci write that definitions of intrinsic motivation have divided into these two streams. Why they divided, and what each studied, is looked at in the chapter "[Why was the term intrinsic motivation singled out?](#im-why)".
 
 ### Self-determination theory defined it as doing something for the satisfactions inherent in the activity
 
-Ryan and Deci's self-determination theory puts its weight on the second side, that of satisfaction. In the same paper they defined intrinsic motivation as "the doing of an activity for its inherent satisfactions rather than for some separable consequence". An intrinsically motivated person, they write, moves for the fun or challenge entailed in the activity, not because of external prods, pressures or rewards.
+An intrinsically motivated person, Ryan and Deci write, moves for the fun or challenge entailed in the activity, not because of external prods, pressures or rewards.
 
 What the theory puts its weight on is three innate psychological needs: competence, autonomy and relatedness. They also note that when they speak of "intrinsically interesting activities", they are only speaking of tasks that, on average, many people find to be intrinsically interesting.
 
 ### Speaking of it as an inherent tendency in people
 
-In another paper of the same year, Ryan and Deci wrote of intrinsic motivation as the inherent tendency to seek out novelty and challenges, to extend and exercise one's capacities, to explore, and to learn. They also write: "Perhaps no single phenomenon reflects the positive potential of human nature as much as intrinsic motivation". In the paper in the journal of educational psychology, too, they write that from birth onward humans, in their healthiest states, are active, inquisitive, curious and playful creatures.
+In another paper of the same year, Ryan and Deci write: "Perhaps no single phenomenon reflects the positive potential of human nature as much as intrinsic motivation". In the paper in the journal of educational psychology, too, they write that from birth onward humans, in their healthiest states, are active, inquisitive, curious and playful creatures.
 
 ### It is within the person, and also between the person and the task
 
-Ryan and Deci write of the place of intrinsic motivation in two senses. In one sense, intrinsic motivation exists within individuals. In another sense, it exists in the relation between individuals and activities. People are intrinsically motivated for some activities and not for others, and not everyone is intrinsically motivated for any particular task. Intrinsic motivation, the two write, exists in the nexus between a person and a task. They say that this is also why the definitions divided into two streams.
+People are intrinsically motivated for some activities and not for others, and not everyone is intrinsically motivated for any particular task. Intrinsic motivation, Ryan and Deci write, exists in the nexus between a person and a task. They say that this is also why the definitions divided into two streams.
 
 ### In terms of how far means and end are felt to be one
 
 In a paper of 2018, Kruglanski and colleagues wrote that two different questions have been mixed in the term intrinsic motivation. One is the question of structure, which asks what in the relation of means and end makes a motivation intrinsic. The other is the question of content, which asks which motives count as intrinsic. Most of the research, they write, went toward the question of content.
 
-Kruglanski and colleagues restated intrinsic motivation from the side of the question of structure. The term intrinsic motivation is usually used for activities that are seen as ends in themselves. Extrinsic motivation is used for activities that are separate from their end. In this view, taking a walk, drinking alcohol and listening to opera can each become intrinsic or extrinsic depending on the situation. They further write that the way an action is grasped need not be a dichotomy: there is a continuum of how far the activity and the end are felt to be one. As examples that show positions on that continuum, alongside eating because one wants to eat and running because one wants to run, they give resting because one wants to rest.
+Kruglanski and colleagues restated intrinsic motivation from the side of the question of structure. They also write that the intrinsic motivation of self-determination theory and what they themselves call intrinsic motivation, under the same name, are trying to explain entirely different things.
 
-Kruglanski and colleagues also write that the intrinsic motivation of self-determination theory and what they themselves call intrinsic motivation, under the same name, are trying to explain entirely different things.
+<details><summary>More — the continuum from intrinsic to extrinsic</summary>
+
+The term intrinsic motivation is usually used for activities that are seen as ends in themselves. Extrinsic motivation is used for activities that are separate from their end. In this view, taking a walk, drinking alcohol and listening to opera can each become intrinsic or extrinsic depending on the situation.
+
+They further write that the way an action is grasped need not be a dichotomy: there is a continuum of how far the activity and the end are felt to be one. As examples that show positions on that continuum, alongside eating because one wants to eat and running because one wants to run, they give resting because one wants to rest.
+
+</details>
 
 ### Looking at separate drives, not at intrinsic or extrinsic
 
-Morris and colleagues, who reviewed research on the intrinsic and the extrinsic from the side of psychiatry, wrote in 2022 that the intrinsic and the extrinsic are partially distinct, interacting processes. They also write that intrinsic motivation is by its nature unobservable. On top of that, they write that, rather than defining behavior as intrinsic or extrinsic, it might be more tractable to look at separate drivers of behavior that can be either intrinsic or extrinsic.
-
-### This site's provisional definition
-
-This site reads intrinsic motivation as a name given to one of the vortices born from the drive moved by lack. This reading stands in line as one of the ways of saying it above. Its content is looked at in the chapter "[How is intrinsic motivation defined, for now?](#im-definition)".
+Morris and colleagues reviewed research on the intrinsic and the extrinsic from the side of psychiatry. They write that intrinsic motivation is by its nature unobservable. On top of that, they write that, rather than defining behavior as intrinsic or extrinsic, it might be more tractable to look at separate drivers of behavior that can be either intrinsic or extrinsic.
 
 <details><summary>Sources</summary>
 
@@ -108,17 +124,24 @@ Sources: [Ryan & Deci (2000a)](https://doi.org/10.1006/ceps.1999.1020) *Contempo
 
 </details>
 
-## Why was the term intrinsic motivation cut out?
+## Why was the term intrinsic motivation singled out?
 
 <!--OPEN-->
 
-<a id="im-why"></a>The concept of intrinsic motivation, Ryan and Deci write, was proposed as a critical reaction to two theories of behavior that were dominant in psychology from the 1940s to the 1960s.
+<a id="why-was-the-term-intrinsic-motivation-cut-out"></a><a id="im-why"></a>The concept of intrinsic motivation, Ryan and Deci write, was proposed as a critical reaction to two theories of behavior that were dominant in psychology from the 1940s to the 1960s.
 
-One is Skinner's operant theory. As the two present it, this theory held that all behaviors are motivated by rewards as separable consequences, such as food or money. Against this, intrinsically motivated activities were said to be ones for which the reward is in the activity itself. Researchers then studied what properties of a task make an activity interesting.
+<div class="tablefit cols-4 ks-stack">
 
-The other is Hull's learning theory. As the two present it, this theory held that all behaviors are motivated by drives that come from physiological needs (and drives derived from them). Against this, intrinsically motivated activities were said to be ones that satisfy innate psychological needs. Researchers then studied what basic needs are satisfied.
+| Theory | What moves behavior | How the side of intrinsic motivation put it | The research question that came from it |
+|---|---|---|---|
+| Skinner's operant theory | Rewards as separable consequences, such as food or money | Activities for which the reward is in the activity itself | What properties of a task make an activity interesting? |
+| Hull's learning theory | Drives that come from physiological needs (and drives derived from them) | Activities that satisfy innate psychological needs | What basic needs are satisfied? |
 
-The stream that speaks in terms of the interest of the task and the stream that speaks in terms of the satisfaction the person obtains, seen in the chapter "How has intrinsic motivation been spoken of so far?", divided in part from these two reactions, Ryan and Deci write. It can be read that there were behaviors that neither rewards nor bodily drives could fully explain, and that a term was needed to point to them.
+</div>
+
+As Ryan and Deci present them, the two theories explained all behaviors in this way.
+
+The stream that speaks in terms of how interesting the task is and the stream that speaks in terms of the satisfaction the person obtains, seen in the chapter "How has intrinsic motivation been spoken of so far?", divided in part from these two reactions, Ryan and Deci write. It can be read that there were behaviors that neither rewards nor bodily drives could fully explain, and that a term was needed to point to them.
 
 <details><summary>Sources</summary>
 
@@ -132,11 +155,25 @@ Original wording: "the concept of intrinsic motivation was proposed as a critica
 
 <!--OPEN-->
 
-<a id="im-research"></a>Ryan and Deci give two measures of intrinsic motivation that have often been used. One is free-choice time. Participants in an experiment do a task under conditions such as with or without a reward. Then they are told that they need not do the task any more, and are left alone in a room with the task and other things to pass the time with. On the assumption that there is no extrinsic reason to do the task (such as a reward or approval), the longer the time spent going back to the task, the higher the intrinsic motivation for it is seen to be. The other is self-reports of interest in and enjoyment of the activity itself. Experiments have used measures for each task, and field studies, such as those in schools, have used more general measures.
+<a id="im-research"></a>
+
+### Two ways of measuring
+
+Ryan and Deci give two measures of intrinsic motivation that have often been used. One is free-choice time. Participants in an experiment do a task under conditions such as with or without a reward. Then they are told that they need not do the task any more, and are left alone in a room with the task and other things to pass the time with. On the assumption that there is no extrinsic reason to do the task (such as a reward or approval), the longer the time spent going back to the task, the higher the intrinsic motivation for it is seen to be. The other is self-reports of interest in and enjoyment of the activity itself. Experiments have used measures for each task, and field studies, such as those in schools, have used more general measures.
 
 Morris and colleagues write that both of these ways of measuring are indirect, because intrinsic motivation is by its nature unobservable.
 
-How events from outside act on it has also been studied. The research began from the finding that extrinsic rewards can undermine intrinsic motivation (Deci, 1971, and others). Having written that the debate about rewards was a heated one, Ryan and Deci write that a meta-analysis confirmed that virtually every type of expected tangible reward made contingent on doing the task undermines intrinsic motivation. Not only rewards but also threats, deadlines, directives, pressured evaluations and imposed goals weaken it, when the person receives them as controlling their behavior, while being able to choose and the acknowledgment of feelings strengthen it.
+### Events from outside both weaken and strengthen it
+
+The research began from the finding that extrinsic rewards can undermine intrinsic motivation (Deci, 1971, and others). Having written that the debate about rewards was a heated one, Ryan and Deci put it as follows.
+
+<div class="tablefit cols-2">
+
+| What weakens it | What strengthens it |
+|---|---|
+| • Expected tangible rewards made contingent on doing the task. A meta-analysis confirmed that virtually every type undermines it<br>• Threats, deadlines, directives, pressured evaluations and imposed goals. They weaken it when the person receives them as controlling their behavior | • Being able to choose<br>• The acknowledgment of feelings |
+
+</div>
 
 <details><summary>Sources</summary>
 
@@ -148,32 +185,27 @@ Sources: [Ryan & Deci (2000a)](https://doi.org/10.1006/ceps.1999.1020) *Contempo
 
 <!--OPEN-->
 
-<a id="im-shadow"></a>Beneath the one term intrinsic motivation, several different movements that look the same from outside are hidden: a form that counts as extrinsic even though one is driven from within, a state with no intention to act, a passion in which one is absorbed out of liking, individual differences close to personality, and the pathway of defense.
+<a id="im-shadow"></a>Beneath the one term intrinsic motivation, several different movements that look the same from outside are hidden.
 
-**Introjection is from within, and yet extrinsic**: Ryan and Deci called introjection the form in which one moves with a feeling of pressure, in order to avoid guilt or anxiety, or to attain a heightening of one's own worth such as pride. Although the regulation is inside the person, it is not fully felt as part of oneself. The theory places it as one type of extrinsic motivation. In this division, it can be read that eagerness as seen from outside, or how long something continues, is not a mark of the intrinsic.
+<div class="tablefit cols-3 ks-stack">
 
-**Amotivation is a state with no intention**: The theory calls the state of lacking an intention to act amotivation, apart from both the intrinsic and the extrinsic. It writes that this arises from not valuing the activity, not feeling able to do it, or not expecting it to bring the desired outcome.
-
-**Passion shares the liking, but is internalized into identity**: In a paper of 2003, Vallerand and colleagues called passion a strong inclination toward an activity that people like, that they find important, and in which they invest time and energy. Passion shares with intrinsic motivation the liking of the activity. But intrinsically motivated activities, Vallerand and colleagues write, are typically not seen as being internalized in the person's identity, and are seen as emerging naturally from the short-term interaction of person and task. Vallerand and colleagues predicted that obsessive passion, in which the internalization into identity is a controlled one, produces a rigid persistence that goes on even when the enjoyment is gone and even at a cost. As results, they report that scores of obsessive passion were high among people who cycled in winter as well, and among people who had asked to have themselves barred from casinos.
-
-**Individual differences close to personality are placed under another name**: The theory places individual differences close to personality apart from intrinsic motivation, as causality orientations.
-
-**The pathway of defense**: The theory holds that when the organism's processes are thwarted, in environments that are excessively controlling, too difficult or rejecting, they are, to that extent, supplanted by alternative processes, which are often defensive or self-protective. It also writes that in more extreme cases, motives that seek substitutes for the needs left unsatisfied appear. It also writes that in the functioning of people there are both a growth-oriented pathway and a more defensive one.
-
-The distinctions so far are lined up below, divided into what the sentence of the definition says and what it does not say.
-
-<div class="tablefit cols-2">
-
-| What the definition and the theory around it say | What can be read in the original |
-|---|---|
-| Doing an activity for the satisfactions inherent in that activity | It writes "rather than for some separable consequence". The unit of the definition is the doing of one activity |
-| The inherent tendency to seek novelty and challenge, extend one's capacities, explore and learn | It also writes that perhaps nothing reflects the positive potential of human nature as much as this |
-| Its place is within the person, and also between the person and the activity | It writes that it exists in the nexus between a person and a task |
-| In experiments, it is measured task by task | Measured by self-reports of interest and enjoyment, and by the time spent on the task of one's own accord when there is no extrinsic reason to do it |
-| The state with no intention to act is placed under another name | Amotivation |
-| The form in which one moves with a feeling of pressure, to avoid guilt or anxiety, is one kind of the extrinsic | Introjection |
+| Movement that looks the same from outside | Its name and place in the theory | How it differs from intrinsic motivation |
+|---|---|---|
+| Moving with a feeling of pressure, in order to avoid guilt or anxiety, or to attain a heightening of one's own worth such as pride | Introjection. One type of extrinsic motivation | • Although the regulation is inside the person, it is not fully felt as part of oneself.<br>• It can be read that eagerness as seen from outside, or how long something continues, is not a mark of the intrinsic |
+| No intention to act | Amotivation. Apart from both the intrinsic and the extrinsic | It arises from not valuing the activity, not feeling able to do it, or not expecting it to bring the desired outcome |
+| A strong inclination toward an activity that people like, that they find important, and in which they invest time and energy | Passion (Vallerand and colleagues, 2003) | • It shares with intrinsic motivation the liking of the activity.<br>• Intrinsically motivated activities are typically not seen as being internalized in the person's identity, and are seen as emerging naturally from the short-term interaction of person and task |
+| Individual differences close to personality | Causality orientations | Placed apart from intrinsic motivation |
+| Movement when the organism's processes are thwarted, in environments that are excessively controlling, too difficult or rejecting | The pathway of defense. In the functioning of people there are both a growth-oriented pathway and a more defensive one | • To the extent that they are thwarted, the processes are supplanted by alternative ones, which are often defensive or self-protective.<br>• In more extreme cases, motives that seek substitutes for the needs left unsatisfied also appear |
 
 </div>
+
+<details><summary>More — the prediction about obsessive passion, and the results</summary>
+
+Vallerand and colleagues predicted that obsessive passion, in which the internalization into identity is a controlled one, produces a rigid persistence that goes on even when the enjoyment is gone and even at a cost. As results, they report that scores of obsessive passion were high among people who cycled in winter as well, and among people who had asked to have themselves barred from casinos.
+
+</details>
+
+The sentence of the definition is written with the doing of one activity as its unit. The next table shows what is not in that sentence.
 
 <div class="tablefit cols-2">
 
@@ -200,7 +232,13 @@ Original wording: "the state of lacking an intention to act" (Ryan & Deci 2000a,
 
 <!--OPEN-->
 
-The application is held in suspense. There are two materials. This site's provisional definition reads intrinsic motivation as a name given to one of the vortices. Ryan and Deci write of intrinsic motivation as an inherent propensity that is catalyzed, rather than caused, by surrounding conditions.
+<div class="cp-stage-tools">
+<a class="cp-stage-tools__btn" href="#im-five-stages-fig">Figure of the five stages of creation</a>
+</div>
+
+<figure class="glow-card reader-figure" id="im-five-stages-fig" data-peek data-peek-title="The five stages of creation" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="Five Stages of Creation: structure and process (labels in Japanese). Field: a stable, sea-like state before waves rise; the starting point in theory. Wave: differences arise in the field and rise as oscillation; the situation changes, and differences split and face each other. Edge: the border where heterogeneous things meet and collide; new relations and laws are born there. Vortex: rises as one whole; the two can be told apart, yet are as if one. Bundle: vortices affect one another and remain as a gathering in a new form, which becomes the next field. The table below matches structure and process: field = nothingness (hard to perceive) and drifting; wave = oscillation, opposition and separation; edge = boundary, relation, meeting and collision; vortex = the individual, rising and inclusion; bundle = direction and collection. The five stages do not necessarily proceed in order; they run at the same time and enter into one another." width="2048" height="1152" loading="lazy"><figcaption>The five stages of creation — structure and process (Ver.1.3; labels in Japanese)</figcaption></figure>
+
+We leave this application open for now. There are two materials. This site's provisional definition reads intrinsic motivation as a name given to one of the vortices. Ryan and Deci write of intrinsic motivation as an inherent propensity that is catalyzed, rather than caused, by surrounding conditions.
 
 <details><summary>Sources</summary>
 
@@ -214,7 +252,7 @@ Sources: [Ryan & Deci (2000a)](https://doi.org/10.1006/ceps.1999.1020) *Contempo
 
 <a id="im-site"></a>On this site, intrinsic motivation is dealt with, in the view of Love-Driven Development, as one manifestation of the drive moved by lack.
 
-pjdhiro sees the direction in which the same drive flows as differing from person to person. Going toward the direction called results is common to people; on top of that, some people drift in the direction of money, honor or power, and others are drawn to things that do not make money, like knowledge, and pjdhiro wants to treat these equally, not as good and bad but each as a manifestation ([the viewpoint added about the entrepreneur's mind](ldd-drivers-en.html#ldd-drift)). pjdhiro sees the strength and tendencies of psychological defense mechanisms as bearing on which direction it flows in ("[What are psychological defense mechanisms?](defense-mechanisms.html#ldd-defense)", in Japanese).
+pjdhiro sees the direction in which the same drive flows as differing from person to person. Everyone moves toward what is called results. Beyond that, some people drift toward money, honor or power; others are drawn to things that do not make money, like knowledge. pjdhiro wants to treat these equally, not as good and bad but each as a manifestation ([the viewpoint added about the entrepreneur's mind](ldd-drivers-en.html#ldd-drift)). pjdhiro sees the strength and tendencies of psychological defense mechanisms as bearing on which direction it flows in ("[What are psychological defense mechanisms?](defense-mechanisms.html#ldd-defense)", in Japanese).
 
 - "[Intrinsic motivation](business-words-en.html#ldd-intrinsic)", in the part on words of the mind of the reader "What I Want to Call Love-Driven Development": lines up intrinsic motivation in the same view as psychological safety, GRIT, resilience and negative capability.
 - "Misreadings of intrinsic motivation, read through the drive of lack": looks in the original sources at why each of seven easily misunderstood ways of receiving it is received that way, and then untangles it in the view of Love-Driven Development.
@@ -231,6 +269,8 @@ pjdhiro sees the direction in which the same drive flows as differing from perso
 
 🚧 Under construction. The table of anxiety and defense at each stage is in the chapter "[The source of misunderstanding: judgments of good and bad, and the stages of development](intrinsic-motivation-misreadings.html#誤解の源泉--善悪の判断と発達の段階)" (in Japanese) of a separate page.
 
+Other words can be looked up in "[How words are misunderstood, depending on the state of the mind](mind-state-words.html)" (in Japanese).
+
 ## Open questions
 
 <!--OPEN-->
@@ -239,7 +279,7 @@ pjdhiro sees the direction in which the same drive flows as differing from perso
 
 ## How this page was made
 
-Responsibility for this page lies with Claude. Claude (Anthropic's AI) wrote the ways of speaking of intrinsic motivation on the basis of literature checked by reading the full text, and also introduces some of the research that the literature cites. Each way of saying it is seen as touching one aspect of intrinsic motivation, and no ranking is made among them. The provisional definition is a scaffold that joins the sentence of self-determination theory's definition with the view of the reader "What I Want to Call Love-Driven Development", and will be revised as the study goes on. The chapters that untangle common misunderstandings are placed on a separate page, "[Misreadings of intrinsic motivation, read through the drive of lack](intrinsic-motivation-misreadings.html)" (in Japanese).
+Responsibility for this page lies with Claude. Claude (Anthropic's AI) wrote the accounts of intrinsic motivation on the basis of literature checked by reading the full text, and also introduces some of the research that the literature cites. Each account is seen as touching one aspect of intrinsic motivation, and no ranking is made among them. The provisional definition is a scaffold that joins the sentence of self-determination theory's definition with the view of the reader "What I Want to Call Love-Driven Development", and will be revised as the study goes on. The chapters that untangle common misunderstandings are placed on a separate page, "[Misreadings of intrinsic motivation, read through the drive of lack](intrinsic-motivation-misreadings.html)" (in Japanese).
 
 ## Sources
 

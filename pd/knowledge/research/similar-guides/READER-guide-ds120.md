@@ -3,7 +3,7 @@
 <!--ガイドの項目を引き口にして、このサイトの当たるページへつなぐ目次（2026-12-24・#285）。目次なので自分では論じない（DESIGN-page-kinds.md §目次）。形は READER-guide-essence.md と同じ。項目と頁は原本で照らした-->
 
 <div class="reader-lead glow-card" id="gj-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>このページは、pjdhiro の依頼で Claude が、デジタル庁の標準ガイドライン実践ガイドブック DS-120 の Stepごとに、続きを読めるこのサイトのページを案内しています。</p>
+<p>このページは、pjdhiro の依頼で Claude が、デジタル庁の標準ガイドライン実践ガイドブック DS-120 の Step ごとに、続きを読めるこのサイトのページを案内しています。</p>
 <p>骨格：プロジェクトの管理・企画・設計と開発・運営と、第3編の章の並びのまま進みます。</p>
 </div>
 

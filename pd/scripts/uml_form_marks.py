@@ -174,7 +174,7 @@ def plain(cell):
 
 def next_table(rest):
     """印のすぐ後（包みの div・コメント・図の印だけを挟む）の表を、md でも HTML でも (見出し, 行) で返す。無ければ None（2026-12-24）"""
-    gap = r"(?:\s|<!--.*?-->|<div[^>]*>|<figure.*?</figure>)*"
+    gap = r"(?:\s|<!--(?:(?!-->).)*-->|<div[^>]*>|<figure.*?</figure>)*"  # コメントは一つずつ読む（二つのコメントに挟まれた章の見出しを飛ばさない）
     m = re.match(gap + r"<table[^>]*>(.*?)</table>", rest, re.S)
     if m:
         return html_table(m.group(1))

@@ -116,6 +116,10 @@
 
 <details><summary>出典</summary>
 
-出典：Simon, H. A. (1978) "Rational Decision-Making in Business Organizations"、ノーベル経済学賞の講演（[nobelprize.org の PDF](https://www.nobelprize.org/uploads/2018/06/simon-lecture.pdf)。p.356）。Klein, G. A. (1993) "A recognition-primed decision (RPD) model of rapid decision making", *Decision Making in Action: Models and Methods*, Ablex（[編者クラインの会社 ShadowBox のサイトに置かれた本の PDF](https://www.shadowboxtraining.com/wp-content/uploads/2024/09/Klein-et-al-1993-Decision-Making-in-Action-Models-and-Methods.pdf)。pp.138–147）。Sarasvathy, S. D., & Dew, N. (2005) "New market creation through transformation", *Journal of Evolutionary Economics* 15(5), 533–565（[米海軍大学院の機関リポジトリの写し](https://hdl.handle.net/10945/41240)。pp.554–557）。Ballard and Howell (2003) "An update on Last Planner", IGLC-11（[国際リーン建設研究会の公開の PDF](https://www.iglc.net/papers/details/227/pdf)。PDF pp.10–11）。Haasnoot, Kwakkel, Walker and ter Maat (2013) "Dynamic adaptive policy pathways", *Global Environmental Change* 23(2), 485–498（[トゥウェンテ大学の機関リポジトリの出版社の版](https://ris.utwente.nl/ws/files/247793059/Haasnoot2013dynamic.pdf)。p.486・p.490）。
+- Simon, H. A. (1978) "Rational Decision-Making in Business Organizations"、ノーベル経済学賞の講演（[nobelprize.org の PDF](https://www.nobelprize.org/uploads/2018/06/simon-lecture.pdf)。p.356）
+- Klein, G. A. (1993) "A recognition-primed decision (RPD) model of rapid decision making", *Decision Making in Action: Models and Methods*, Ablex（[編者クラインの会社 ShadowBox のサイトに置かれた本の PDF](https://www.shadowboxtraining.com/wp-content/uploads/2024/09/Klein-et-al-1993-Decision-Making-in-Action-Models-and-Methods.pdf)。pp.138–147）
+- Sarasvathy, S. D., & Dew, N. (2005) "New market creation through transformation", *Journal of Evolutionary Economics* 15(5), 533–565（[米海軍大学院の機関リポジトリの写し](https://hdl.handle.net/10945/41240)。pp.554–557）
+- Ballard and Howell (2003) "An update on Last Planner", IGLC-11（[国際リーン建設研究会の公開の PDF](https://www.iglc.net/papers/details/227/pdf)。PDF pp.10–11）
+- Haasnoot, Kwakkel, Walker and ter Maat (2013) "Dynamic adaptive policy pathways", *Global Environmental Change* 23(2), 485–498（[トゥウェンテ大学の機関リポジトリの出版社の版](https://ris.utwente.nl/ws/files/247793059/Haasnoot2013dynamic.pdf)。p.486・p.490）
 
 </details>

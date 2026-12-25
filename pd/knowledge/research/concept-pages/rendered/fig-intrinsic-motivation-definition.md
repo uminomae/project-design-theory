@@ -107,7 +107,7 @@
 <text class="uml-link__name" x="840.0" y="609" font-size="17" text-anchor="middle" fill="#0f172a">内発にも外発にもなる駆動</text>
 </a>
 <line x1="1130.0" y1="540" x2="1130.0" y2="574" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#このサイトの一旦の定義" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
+<a class="uml-link" href="#内発的動機はこれまでどう言われてきたか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
 <rect x="1000.0" y="574" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text class="uml-link__name" x="1130.0" y="609" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>

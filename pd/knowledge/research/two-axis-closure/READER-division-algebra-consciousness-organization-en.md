@@ -2,8 +2,8 @@
 title: The Division Algebra–Consciousness/Organization Hypothesis — A Reader
 issue: #5
 concept: CN-010
-status: English edition of READER-division-algebra-consciousness-organization.md, translated by Claude (2026-12-25) from the Japanese version 1.054. Terms follow PAPER-division-algebra-en.md. The UML marks and the figure of the definition stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
-date: 2026-12-25
+status: English edition of READER-division-algebra-consciousness-organization.md, translated by Claude (2026-12-25) from the Japanese version 1.054; revised together with the Japanese page on 2026-12-26. Terms follow PAPER-division-algebra-en.md. The UML marks and the figure of the definition stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+date: 2026-12-26
 ---
 
 # The Division Algebra–Consciousness/Organization Hypothesis — A Reader
@@ -19,25 +19,27 @@ date: 2026-12-25
 
 <p class="reader-lead"><span class="reader-lead__label">Question</span>How many people should a team have? When that is viewed through the mathematical glasses called "rotation", why do only 3 people and 7 people look special?</p>
 
-**What you can take away from this page**: The best number cannot be stated. What does come into view is that each number of people "works" in a different way. Three people come together quickly and do not easily deadlock. Five is a compromise between speed and variety. Seven can bundle varied specialties without a hub. **To choose the number of people is to choose this "way of working"**: that is the view you can take away. "Why 3 and 7 people look special" is followed slowly, with analogies and mathematics (it is all right if mathematics is not your strong point; the page proceeds by analogy).
+**What you can take away from this page**: The best number cannot be stated. What does come into view is that each number of people "works" in a different way. Three people come together quickly and do not easily deadlock. Five is a compromise between speed and variety. Seven can bundle varied specialties without a hub. **To choose the number of people is to choose this "way of working"**: that is the view you can take away. Even if mathematics is not your strong point, you can follow the page through its analogies.
 
 > ### Summary (the whole picture first)
 >
-> **Answer 1: What is the "multiplication of rotations" in a team?** The "multiplication of rotations" in a team is not to add up each person's strength into something bigger. It is to bring the timing (phase) of each person's movement into line, and so make the whole bigger. It is the same as the applause in a hall, which grows loud not because each person claps hard but because everyone's timing comes together. Waves in the sea are the same: scattered waves cancel each other out, but when the timing comes together they become one large swell or vortex. With the same number of people and the same strength, the result changes depending on whether they are in line. This can be thought of as the meaning of "not addition, but multiplication". "Rotation" is the operation of turning each person by the amount they are off, and so bringing the timing into line.
+> The main thread of this reader is an inquiry that asks about 3 and 7, with the reading that sees the field as the real axis and persons as imaginary axes. The answers are the following three, and the details of the checking are in [§7](#7-setting-it-against-empirical-research--what-was-ruled-out-and-what-stands).
 >
-> **Answer 2: Why 3 people and 7 people?** This is a story told after setting one premise. The premise is the reading that **matches each person to one imaginary direction (imaginary part)**, seeing the field as the real axis and persons as imaginary axes. It is an assumption set by this reader, not a proven fact.
+> <div class="tablefit ks-stack">
 >
-> Under that premise, the settled theorem that "number systems in which both multiplication and division are neatly closed (finite-dimensional, over the real numbers) exist only in dimensions 1, 2, 4 and 8" narrows the numbers of people that hold while staying closed down to 3 and 7. Three is the smallest number for which the result of an exchange between two people fits exactly into the third (multiplication works). Seven is the largest number for which one can always go back from the result to what was there before (even division works).
+> | Question | Answer for now | How far this can be said |
+> |---|---|---|
+> | (1) What is the "multiplication of rotations" in a team? | <ul><li>It is not to add up each person's strength into something bigger, but to bring the timing (phase) of each person's movement into line, and so make the whole bigger</li><li>"Rotation" is the operation of turning each person by the amount they are off, and so bringing the timing into line</li></ul> | <ul><li>It is one reading of the phrase "not addition, but multiplication"</li><li>As with applause or waves in the sea, with the same number of people and the same strength, the result changes depending on whether they are in line</li></ul> |
+> | (2) Why 3 people and 7 people? | <ul><li>Three is the smallest number for which the result of an exchange between two people fits exactly into the third (multiplication works)</li><li>Seven is the largest number for which one can always go back from the result to what was there before (even division works)</li></ul> | <ul><li>That number systems in which both multiplication and division are neatly closed (finite-dimensional, over the real numbers) exist only in dimensions 1, 2, 4 and 8 is a settled theorem</li><li>The reading that matches each person to one imaginary direction (imaginary part) is an assumption set by this reader, not a proven fact</li></ul> |
+> | (3) Are 3 and 7 optimal? | <ul><li>It cannot be said that they are "optimal". Teams of 5 or 6 also function as a matter of course</li><li>What can be said is a rule of thumb for design: "with 3 or 7, an arrangement that keeps this property can be designed"</li></ul> | <ul><li>Whether the cost of coordination goes down has not been checked yet</li><li>This is not a proven law but one hypothesis that appears when one deliberately looks through the view called "rotation"</li><li>pjdhiro, too, says they are half in doubt, and that this is close to a note thought through only partway</li></ul> |
 >
-> **Answer 3: How far can this be said (honestly)?** It cannot be said, however, that "3 and 7 are optimal". Teams of 5 or 6 also function as a matter of course. What can be said is a rule of thumb for design: "with 3 or 7, an arrangement that keeps this property can be designed". Whether the cost of coordination goes down has not been checked yet. This is not a proven law but one hypothesis that appears when one deliberately looks through the view called "rotation". pjdhiro, too, says they are half in doubt, and that this is close to a note thought through only partway.
+> </div>
 >
-> **Background: why this was thought about.** Each time pjdhiro formed a team, they felt that it goes round well with 3 people and becomes heavy past 7, and around the same time they also came to feel that, while making something, two handholds flow in the body: the sense of "quantity" (the sense of the material) and the sense of "coherence" (the sense of the mental). The starting point is: don't these two have the same shape? pjdhiro sees consciousness as something like a vector and emotion as something like its energy, and thought that, if so, it might be possible to write it with the mathematics of rotation (details in [§0](#0-pjdhiros-experience-everything-began-here)).
+> **Background: why this was thought about.** Each time pjdhiro formed a team, they felt that it runs smoothly with 3 people and becomes heavy past 7, and around the same time they also came to feel that, while making something, two kinds of felt sense flow in the body: the sense of "quantity" (the sense of the material) and the sense of "coherence" (the sense of the mental). The starting point is: don't these two have the same shape? pjdhiro sees consciousness as something like a vector and emotion as something like its energy, and thought that, if so, it might be possible to write it with the mathematics of rotation (details in [§0](#0-pjdhiros-experience-everything-began-here)).
 >
-> **The main thread of this reader is an inquiry that asks about 3 and 7 through "the field and the persons".** With the reading that sees the field as the real axis and persons as imaginary axes, Answers 1 to 3 above are its result (details of the checking are in [§7](#7-setting-it-against-empirical-research--what-did-not-hold-and-what-stands)). [§3](#3-why-is-3-special--the-smallest-number-of-people-for-which-multiplication-works) onward is the main body.
->
-> In addition, ["Another view: even or odd?"](#part-ii-even-or-odd--from-the-view-of-matrices) near the end looks not at "3 or 7" but at "even or odd", from the different angle of bipartiteness (a lens separate from the main thread).
+> In addition, ["Another view: even or odd?"](#part-ii-even-or-odd--from-the-view-of-matrices) near the end looks at "even or odd", from the different angle of bipartiteness (a lens separate from the main thread).
 
-> **Reading routes (three, by how much of a hurry you are in)** — (1) **5 minutes**: "In short" and "Summary" just above → [§6 Consequences](#6-consequences--why-it-settles-at-3-and-7) → "The current scoreboard" in [§7](#7-setting-it-against-empirical-research--what-did-not-hold-and-what-stands). (2) **30 minutes**: only the main text, in order from §0, without opening the folds (the main text is complete as a single path). (3) **Everything**: opening the "More" and "Column" folds too, up to [§9 How this reader is made](#9-how-this-reader-is-made--making-the-method-public-so-that-it-can-be-imitated).
+> **Reading routes (three, by how much of a hurry you are in)** — (1) **5 minutes**: "In short" and "Summary" just above → [§6 Consequences](#6-consequences--why-it-settles-at-3-and-7) → "The current scoreboard" in [§7](#7-setting-it-against-empirical-research--what-was-ruled-out-and-what-stands). (2) **30 minutes**: only the main text, in order from §0, without opening the folds (the main text is complete as a single path). (3) **Everything**: opening the "More" and "Column" folds too, up to [§9 How this reader is made](#9-how-this-reader-is-made--making-the-method-public-so-that-it-can-be-imitated).
 
 
 **This reader is a record of what pjdhiro asked Claude and what Claude answered.** Claude writes the text. pjdhiro's own words (experience, questions, views, impressions) are quoted in the form "pjdhiro's …:", translated by Claude.
@@ -45,20 +47,6 @@ date: 2026-12-25
 Below, this summary is checked one point at a time. The management phrase "not addition, but multiplication" is taken up as the **multiplication of rotations**, and the steps of number (ℝ→ℂ→ℍ→𝕆) are followed in order. The central question is "why only 3 and 7?".
 
 The other aim is to try looking at separate subjects, teams, consciousness and relationships, together through the one view called "rotation". Mathematical explanations continue along the way, but the knowledge itself is not the purpose; they are preparation for using this view. Once the preparation is done, the same subjects begin to look a little different.
-
-<details>
-<summary><strong>FAQ in advance — "Is 6 no good?" "Is 3 or 7 the right answer?" "How many should we team up with?"</strong></summary>
-
-**Q1. "We are 6 people now. According to this reader, is 6 no good, and should we reorganize into 3 or 7?"**
-A. No. It does not say "6 is no good". Teams of 5 and 6 exist as a matter of course and function as a matter of course (this is confirmed empirically as well). 3 and 7 only have something mathematically special about them, and that does not mean "optimal". ([§7](#7-setting-it-against-empirical-research--what-did-not-hold-and-what-stands))
-
-**Q2. "Then is 3 or 7 'optimal' or 'correct'? Is mathematics saying so?"**
-A. No. It cannot be said that "3 and 7 are optimal". What is certain as mathematics goes only as far as the theorem that "numbers in which both multiplication and division are closed exist only in dimensions 1, 2, 4 and 8". The part that applies it to persons and teams is **an assumption set by this reader, not a proven fact**. ([§8](#8-ways-this-may-be-received))
-
-**Q3. "So what is the right number of people for a new team?"**
-A. This reader does not give a "right number". A single point, exactly 3 or exactly 7, cannot be claimed. 3 and 7 are "rules of thumb for design with which people can be added while keeping the property". ([§7](#7-setting-it-against-empirical-research--what-did-not-hold-and-what-stands))
-
-</details>
 
 <details>
 <summary><strong>How to read this reader (the two voices, how words are used, the detailed structure)</strong></summary>
@@ -72,9 +60,9 @@ A. This reader does not give a "right number". A single point, exactly 3 or exac
 
 Where the main text says "**machine-verified**", it means that Claude checked that mathematical claim numerically with a program. The scripts are kept, and anyone can run them again (where they are is given under "References" at the end). The figures are self-contained SVGs that make sense even when taken out on their own.
 
-**How words are used** is settled in advance. A **reading** is an interpretation that applies a mathematical fact to persons or teams. A reading that did not match the research or calculations examined is marked "**did not hold**", and one that was pulled back because it was found to be a misreading, or because nothing matching it was found, is marked "**withdrawn**"; the reasons are kept too. "**Stands**" refers to a reading for which nothing that fails to match has been found within the range examined; it does not mean that it has been shown to be correct. A question not yet fully looked into, or one without an answer even after looking, is marked "**not yet known**", and something being looked into is marked "**exploring**". A "**held question**" is a question that is **left without rushing to an answer**, discomfort and confusion included.
+**How words are used** is settled in advance. A **reading** is an interpretation that applies a mathematical fact to persons or teams. A reading that did not match the research or calculations examined is marked "**ruled out**", and one that was pulled back because it was found to be a misreading, or because nothing matching it was found, is marked "**withdrawn**"; the reasons are kept too. "**Stands**" refers to a reading for which nothing that fails to match has been found within the range examined; it does not mean that it has been shown to be correct. A question not yet fully looked into, or one without an answer even after looking, is marked "**not yet known**", and something being looked into is marked "**exploring**". A "**held question**" is a question that is **left without rushing to an answer**, discomfort and confusion included.
 
-Mathematical theorems (the certain part) and interpretive assumptions (readings not yet fully checked) are written clearly apart. Each time the checking moves forward, [§7](#7-setting-it-against-empirical-research--what-did-not-hold-and-what-stands), "Setting it against empirical research", is added to. It is written **including the parts that did not go well**.
+Mathematical theorems (the certain part) and interpretive assumptions (readings not yet fully checked) are written clearly apart. Each time the checking moves forward, [§7](#7-setting-it-against-empirical-research--what-was-ruled-out-and-what-stands), "Setting it against empirical research", is added to. It is written **including the parts that did not go well**.
 
 **The three levels of main text and folds** are also settled in advance. (1) The **main text** is the main thread. The story is complete as a single path without opening any of the folds. (2) Folds marked "**More**" go deeper into the same story as the main thread. (3) Folds marked "**Column**" (some of whose labels say "a detour") are supplements independent of the main thread. Skipping them does not affect the understanding of the main thread.
 
@@ -86,7 +74,7 @@ Mathematical theorems (the certain part) and interpretive assumptions (readings 
 
 **Experience A: two signals that flow through the body.** pjdhiro puts it like this.
 
-> **pjdhiro's experience (translated by Claude):** When I am making something, I feel two kinds of handhold flowing in my body. One is a sense of "quantity". It is a handhold on how far it spreads, how much there is, and I call this the sense of the **material**. The other is a sense of "coherence". It is a handhold on whether it keeps one meaning, whether it does not fall apart, and I call this the sense of the **mental**. These two are always flowing at the same time, and they pull against each other in opposite directions.
+> **pjdhiro's experience (translated by Claude):** When I am making something, I notice two kinds of felt sense flowing in my body. One is a sense of "quantity". It is a feel for how far it spreads, how much there is, and I call this the sense of the **material**. The other is a sense of "coherence". It is a feel for whether it keeps one meaning, whether it does not fall apart, and I call this the sense of the **mental**. These two are always flowing at the same time, and they pull against each other in opposite directions.
 
 > 📎 **Reference**: On this two-axis feeling, the sister inquiry [What Is Consciousness](https://uminomae.github.io/project-design-theory/as/?lang=en) supposes that a person may be cutting out the world by anticipating two values, whether one can survive (survival) and whether one can stay connected (trust) (the signals of survival and trust; the two are written apart but are not cut off from each other). This reader takes up two feelings close to that as the experience it starts from.
 
@@ -198,7 +186,7 @@ The page now climbs this ladder one rung at a time, checking with analogies.
 <p class="mw-fallback">(This interactive figure runs on JavaScript. Where it does not run: multiplying by the imaginary number <code>i</code> is "turning 90 degrees". However many times you multiply, the size stays 1, and only the direction turns, 90 degrees at a time.)</p>
 </div>
 
-One thing should be stated honestly. The rungs of this ladder (the size, that is the dimension, of each world of numbers) double each time, 1 → 2 → 4 → 8, and end squarely at 8, but the reason **why they double, and why they stop at 8**, lies outside high school mathematics. It is a deep result that mathematicians settled with topology (the mathematics of the "cowlick" that appears later), and here it is fine to accept only that "there is such a theorem" and move on. What this reader lets one grasp with the body goes only as far as the feel of checking, one at a time, the properties of each rung (it can be multiplied, it can be divided, the order matters, and so on). The proof itself of "why only 1, 2, 4 and 8" is left to the mathematicians.
+One thing should be stated honestly. The rungs of this ladder (the size, that is the dimension, of each world of numbers) double each time, 1 → 2 → 4 → 8, and end squarely at 8, but the reason **why they double, and why they stop at 8**, lies outside high school mathematics. It is a deep result that mathematicians settled with topology (the mathematics of the "cowlick" that appears later), and here it is fine to accept only that "there is such a theorem" and move on. What this reader lets one grasp with the body goes only as far as the feel of checking, one at a time, the properties of each rung (multiplication works, division works, the order matters, and so on). The proof itself of "why only 1, 2, 4 and 8" is left to the mathematicians.
 
 ---
 
@@ -208,7 +196,7 @@ One thing should be stated honestly. The rungs of this ladder (the size, that is
 
 ## 3. Why is 3 special? — the smallest number of people for which multiplication works
 
-> **What this section covers**: It explains "why multiplication comes to work when there are 3 people". Thinking with the view called rotation, the position of the third person looks different: not a mediator who joined later, but the place the result of the exchange between the two was heading for from the start. This, too, is one interpretation. For a while from here, this is not the part that checks but the part that puts out ideas, "how it looks if one thinks this way" (the checking is done all together in [§7](#7-setting-it-against-empirical-research--what-did-not-hold-and-what-stands)).
+> **What this section covers**: It explains "why multiplication comes to work when there are 3 people". Thinking with the view called rotation, the position of the third person looks different: not a mediator who joined later, but the place the result of the exchange between the two was heading for from the start. This, too, is one interpretation. For a while from here, this is not the part that checks but the part that puts out ideas, "how it looks if one thinks this way" (the checking is done all together in [§7](#7-setting-it-against-empirical-research--what-was-ruled-out-and-what-stands)).
 
 > **pjdhiro's question and hypothesis (translated by Claude):** I have long thought that 3 people is best for a team. Isn't the essence of the quaternions the same shape as the essence of a relationship among 3 people? If so, what sort of relationship is that? (dialogue log, 2026-07-03)
 >
@@ -242,7 +230,7 @@ The reading that "matches a person to one axis of the numbers that turn" is itse
 
 ### Going round the other way gives a minus: the order matters
 
-`i·j = k`, but `j·i = −k`. Going round the other way gives a minus. This means that it is a ring with a direction. In other words, the order matters.
+`i·j = k`, but `j·i = −k`. Going round the other way gives a minus. This means that it is a loop with a direction. In other words, the order matters.
 
 **You can try it at hand.** Hold one smartphone (or a book), tip it "forward 90 degrees" as if laying it face down on a desk, and then turn it "right 90 degrees". Now swap only the order: first "right 90 degrees", then "forward 90 degrees". The final orientation of the phone should differ from before. Even with the same two rotations, **changing the order changes where it ends up**. This is an example of how the order matters in three-dimensional rotation (`i·j = k` and `j·i = −k` are about rotations of 180 degrees, and `k` and `−k` represent the same rotation of a solid, so it is a different example from this experiment). "The order matters" is not a story inside the head but a real phenomenon that can be checked by hand.
 
@@ -259,7 +247,7 @@ The left is "2 people = sticks out", and the right is "3 people = fits (the trip
 <defs><marker id="arC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
 <line x1="272" y1="70" x2="272" y2="360" stroke="#B4B2A9" stroke-width="0.5" stroke-dasharray="4 4"/>
 <text x="155" y="60" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">2 people: sticks out</text>
-<text x="430" y="60" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">3 people: fits (a ring)</text>
+<text x="430" y="60" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">3 people: fits (a loop)</text>
 <line x1="124" y1="196" x2="186" y2="196" stroke="#888780" stroke-width="2" marker-end="url(#arC)"/>
 <line x1="186" y1="224" x2="124" y2="224" stroke="#888780" stroke-width="2" marker-end="url(#arC)"/>
 <circle cx="100" cy="210" r="22" fill="#F1EFE8" stroke="#888780" stroke-width="0.5"/>
@@ -281,9 +269,9 @@ The left is "2 people = sticks out", and the right is "3 people = fits (the trip
 <text x="330" y="342" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5F5E5A">C · paper</text>
 <text x="400" y="410" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5F5E5A">Arrows: “beats / the product lands on the next”. The other way flips the sign</text>
 </svg>
-<figcaption>With 2 people it sticks out; with 3 the answer fits inside the ring. The same triangle can be read in three ways: persons / rock-paper-scissors / quaternions</figcaption>
+<figcaption>With 2 people it sticks out; with 3 the answer fits inside the loop. The same triangle can be read in three ways: persons / rock-paper-scissors / quaternions</figcaption>
 
-**In terms of points and lines**, 2 people are just a single line. The arrows only push against each other, and there is no place for the outcome to fall. That is, it stays sticking out. Only when the point of the 3rd person comes in does the answer fit inside the ring.
+**In terms of points and lines**, 2 people are just a single line. The arrows only push against each other, and there is no place for the outcome to fall. That is, it stays sticking out. Only when the point of the 3rd person comes in does the answer fit inside the loop.
 
 **In terms of an analogy from real life**, it is rock-paper-scissors. Rock beats scissors, scissors beats paper, and paper beats rock. Only when it becomes a three-way standoff is the "mechanism of winning and losing" complete in itself.
 
@@ -322,7 +310,7 @@ This is the assumption where this reader steps furthest in. The words are not co
 
 Please recall [§2](#2-numbers-that-turn--imaginary-numbers-and-then-quaternions). What the imaginary number `i` really is, was "to turn 90 degrees". The i, j and k of the quaternions, too, are all "ways of turning". So the real meaning of multiplication is not the clerical matter of handing something over to someone. It is the composition of turnings.
 
-- `i`, as in [§2](#2-numbers-that-turn--imaginary-numbers-and-then-quaternions), was a tool for "turning 90 degrees". Here it is read as a movement that turns the way the same situation is received, from the sense of "quantity" (how much there is) to the sense of "coherence" (whether it keeps one meaning) (these two are the two handholds that flow through the body, in Experience A of §0; the two always flow at the same time).
+- `i`, as in [§2](#2-numbers-that-turn--imaginary-numbers-and-then-quaternions), was a tool for "turning 90 degrees". Here it is read as a movement that turns the way the same situation is received, from the sense of "quantity" (how much there is) to the sense of "coherence" (whether it keeps one meaning) (these two are the two kinds of felt sense that flow through the body, in Experience A of §0; the two always flow at the same time).
 - Each member has their own axis. This reader sees what that axis really is not as a "view or viewpoint" but as energy that surrounds the field (these words are still being searched for). It is another rotation, like fluctuation or amplitude. While each receives the same event through both the sense of quantity and the sense of coherence at the same time, each is turning it in a different direction (please do not shrink this into a story about cognitive styles; it is the same line as "the field does not increase; what increases is the imaginary directions that surround the field" in [§5, "Why is the real part not counted as a person?"](#5-why-is-the-real-part-not-counted-as-a-person--the-field-and-the-persons)).
 - **A × B = the composition of A's way of turning and B's way of turning**. Pass the two people's rotations one after the other, and the situation turns by two steps.
 - **The crucial point of the quaternions is that "the between" turns too.** Multiply by `i`, and not only one's own plane but also the plane of (j, k) turns together (i·j = k, i·k = −j). In terms of human relationships, when A moves, "the between" of B and C turns as well. In a group of three there is no "private domain of just the two" that can stay unrelated to the remaining one. Being three is in itself a structure that involves everyone.
@@ -332,7 +320,7 @@ Please recall [§2](#2-numbers-that-turn--imaginary-numbers-and-then-quaternions
 
 **There is one important limit.** "When one person moves, the between turns" and "the direction changes with the order", as said here, are not about **what state** that person is in. They are about what happens **in the situation where two people are involved, the situation of observing** (it is not a claim that a person's state itself is rewritten by the order; it is a claim that the order of involvement and of ways of seeing matters).
 
-**There are two points to note.** First, this reading as "the composition of ways of turning" is an interpretive assumption. It is still being checked ([§7](#7-setting-it-against-empirical-research--what-did-not-hold-and-what-stands)). Second, when observing it, it is brought down to a rough proxy indicator: "is the third axis (the home) where it lands uniquely determined for the business of every pair?" ([§7](#7-setting-it-against-empirical-research--what-did-not-hold-and-what-stands), "a net of triples"). A proxy is not the meaning itself. (What lies behind the feeling "doesn't multiplication increase things beyond addition?" was dealt with in the subsection of the main text, "In the multiplication of rotations, people 'do not increase'".)
+**There are two points to note.** First, this reading as "the composition of ways of turning" is an interpretive assumption. It is still being checked ([§7](#7-setting-it-against-empirical-research--what-was-ruled-out-and-what-stands)). Second, when observing it, it is brought down to a rough proxy indicator: "is the third axis (the home) where it lands uniquely determined for the business of every pair?" ([§7](#7-setting-it-against-empirical-research--what-was-ruled-out-and-what-stands), "a net of triples"). A proxy is not the meaning itself. (What lies behind the feeling "doesn't multiplication increase things beyond addition?" was dealt with in the subsection of the main text, "In the multiplication of rotations, people 'do not increase'".)
 
 </details>
 
@@ -384,7 +372,7 @@ This fluctuation of 2 people is not a defect. It is a phase of destructive and u
 </ol>
 <details class="quiz-explain">
 <summary><strong>Answer and explanation</strong></summary>
-<p>The answer is <strong>c</strong> (<code>i·j = k</code>; the answer fits among the three, <a href="#3-why-is-3-special--the-smallest-number-of-people-for-which-multiplication-works">§3</a>). The point in a, that "an odd number does not split evenly", is real arithmetic, but it is about majority voting and is not the reason in this reader. Empirical evidence like b, that "exactly 3 is optimal", was not found within the range examined (<a href="#7-setting-it-against-empirical-research--what-did-not-hold-and-what-stands">§7</a>).</p>
+<p>The answer is <strong>c</strong> (<code>i·j = k</code>; the answer fits among the three, <a href="#3-why-is-3-special--the-smallest-number-of-people-for-which-multiplication-works">§3</a>). The point in a, that "an odd number does not split evenly", is real arithmetic, but it is about majority voting and is not the reason in this reader. Empirical evidence like b, that "exactly 3 is optimal", was not found within the range examined (<a href="#7-setting-it-against-empirical-research--what-was-ruled-out-and-what-stands">§7</a>).</p>
 </details>
 </div>
 </div>
@@ -433,13 +421,13 @@ Let the 7 imaginary units e₁…e₇ be points, and the 7 triples be lines. The
 
 The e₇ at the center is not treated specially either. It is just the same as the other 6 points and is in exactly 3 groups (you can check this by choosing e₇ in the interactive figure).
 
-> 📖 **How to multiply in this figure** — it is just the rock-paper-scissors ring of [§3](#3-why-is-3-special--the-smallest-number-of-people-for-which-multiplication-works), increased to 7 people.
+> 📖 **How to multiply in this figure** — it is just the rock-paper-scissors loop of [§3](#3-why-is-3-special--the-smallest-number-of-people-for-which-multiplication-works), increased to 7 people.
 >
 > 1. Suppose, for example, you want to know e₁ × e₂. In the figure, look for the line that passes through both e₁ and e₂. For any 2 points there is always exactly 1 such line.
 > 2. The remaining 1 point on that line is the answer (e₁·e₂ = e₃).
 > 3. Along the direction of the arrow it is +, and against it −(e₂·e₁ = −e₃). Multiplying by itself gives eᵢ² = −1 (the same as "90 degrees twice is directly behind" in [§2](#2-numbers-that-turn--imaginary-numbers-and-then-quaternions)).
 >
-> In other words, one line corresponds to one three-way standoff of [§3](#3-why-is-3-special--the-smallest-number-of-people-for-which-multiplication-works). The Fano plane is a wiring diagram of multiplication in which 7 of those rings are woven over each other so that "any 2 people always share just one of them".
+> In other words, one line corresponds to one three-way standoff of [§3](#3-why-is-3-special--the-smallest-number-of-people-for-which-multiplication-works). The Fano plane is a wiring diagram of multiplication in which 7 of those loops are woven over each other so that "any 2 people always share just one of them".
 
 This is a fact that can be checked by counting (it is not a metaphor). Each line has 3 points, each point is on 3 lines, any 2 points share exactly 1 line, and any 2 lines meet at 1 point.
 
@@ -470,11 +458,15 @@ This also resonates with the backbone of this reader. [§8](#8-ways-this-may-be-
 
 This is the difference in quality between 3 and 7. The quaternions (3 people) are associative whichever 3 people are chosen. In the octonions (7 people), associativity breaks for "triples not on one line".
 
-**In terms of points and lines**, for the 7 points, whichever 2 points are taken, they share exactly 1 line (triple). And each point stands on 3 lines.
+Setting the words of the figure beside the words of human relationships, the shape of 7 looks like this (what "home" means is defined just below, in "Won't 2 or 3 triangles do?").
 
-**In terms of an analogy from real life**, 7 is "a fabric in which 7 triangular pieces of cloth are woven together without gaps". 3 is a single piece of it. 7 is the largest that can be woven without breaking down.
+| In the words of the figure | If it were put in terms of human relationships |
+|---|---|
+| Whichever 2 of the 7 points are taken, they share exactly 1 line (triple) | Any two people have exactly one "home triple" |
+| Each point stands on 3 lines | Everyone belongs to 3 triples at once |
+| 7 is a fabric in which 7 triangular pieces of cloth are woven together without gaps; 3 is a single piece of it | The triples make an overlapping net |
 
-**If it were put in terms of human relationships**, in a team of 7 any two people have exactly one "home triple" (what this "home" means is defined just below, in "Won't 2 or 3 triangles do?"). And everyone belongs to 3 triples at once, making an overlapping net.
+7 is the largest for which this fabric can be woven without breaking down.
 
 > 📖 **Extending to 7 people — when one person moves, 3 "betweens" turn at the same time**
 >
@@ -504,7 +496,7 @@ The reason is that the condition for joining is much stricter than it looks. The
 >
 > Either way, it is broken as a "wiring diagram of multiplication". So the condition is "exactly 1".
 >
-> **If it were put in terms of human relationships**, a home is where the third axis lies, on which the consequence of the two people's involvement lands (the reading of multiplication in [§3](#3-why-is-3-special--the-smallest-number-of-people-for-which-multiplication-works)). To have no home means that, inside the team, there is no axis that receives and turns what is born between the two. To have 2 homes means that the landing place is split and it is not decided on which axis to turn it. The rough proxy when observing is "is the place to bring the business of those two uniquely determined?" ([§7](#7-setting-it-against-empirical-research--what-did-not-hold-and-what-stands)).
+> **If it were put in terms of human relationships**, a home is where the third axis lies, on which the consequence of the two people's involvement lands (the reading of multiplication in [§3](#3-why-is-3-special--the-smallest-number-of-people-for-which-multiplication-works)). To have no home means that, inside the team, there is no axis that receives and turns what is born between the two. To have 2 homes means that the landing place is split and it is not decided on which axis to turn it. The rough proxy when observing is "is the place to bring the business of those two uniquely determined?" ([§7](#7-setting-it-against-empirical-research--what-was-ruled-out-and-what-stands)).
 
 <svg width="100%" viewBox="0 0 680 370" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Comparing 1, 2 and 7 triangles: with 2 a pair without a home remains; with 7 every pair has exactly one home">
 <text x="110" y="42" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">1 triangle = 3 people</text>
@@ -548,13 +540,13 @@ The reason is that the condition for joining is much stricter than it looks. The
 <text x="340" y="300" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5F5E5A">A pieced-on fabric always keeps a hole (no home) or an overlap (2 homes)</text>
 <text x="340" y="330" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">After 3 people (1 triangle), the next complete weave is 7 people (7 triangles)</text>
 </svg>
-<figcaption>Joining triangles always leaves a hole or an overlap. After 3 people, the next number that can be woven completely is 7 (7 triangles), and the next is 9 (12 triangles). Only 1 triangle and 7 triangles can carry even a multiplication that can be divided</figcaption>
+<figcaption>Joining triangles always leaves a hole or an overlap. After 3 people, the next number that can be woven completely is 7 (7 triangles), and the next is 9 (12 triangles). Only 1 triangle and 7 triangles can carry a multiplication in which division works as well</figcaption>
 
 - **2 triangles** (the center of the figure): Joined at 1 point, they make 5 people. The pair that spans them (B and D) has no home.
 - You may think, "then why not add {A,B,D}?". It is a good point to notice, and the hole of B–D is indeed filled (the answer to B×D is settled as A). But now the home of A–B becomes 2, {A,B,C} and {A,B,D} (A–D is the same). It is no longer decided whether the answer to A×B is C or D. Fill a hole and an overlap is born; remove an overlap and a hole is born. This whack-a-mole does not end.
 - A wall can be seen just by counting. The number of pairs among n people is n(n−1)/2, and one triangle can take care of 3 pairs. So unless the number of triangles, n(n−1)/6, is a whole number, it cannot even begin. With 5 people it is 10÷3, which does not divide evenly. 4 and 6 people do divide evenly, but it is known that even so no such arrangement exists.
 - In the end, the number of people for which "every pair is given exactly 1 home" is, after 3 people (1 triangle), all at once 7 people (7 triangles) (this complete way of giving homes is called a Steiner system in mathematics; the numbers of people for which one exists are limited).
-- Then what about 9 people (12 triangles)? As a fabric, it can be woven. But this time the multiplication on top of it cannot keep "can be divided" (this is the wall of the fold just below, "Cowlicks and zero divisors"). The points of intersection where both the "complete fabric" and the "multiplication that can be divided" stand are only 1 triangle and 7 triangles.
+- Then what about 9 people (12 triangles)? As a fabric, it can be woven. But this time division no longer works for the multiplication built on it (this is the wall of the fold just below, "Cowlicks and zero divisors"). The points of intersection where both the "complete fabric" and the "multiplication in which division works" stand are only 1 triangle and 7 triangles.
 
 ---
 
@@ -602,7 +594,7 @@ There are exactly 3 triples that pass through the 1 distinguished person. These 
 </ol>
 <details class="quiz-explain">
 <summary><strong>Answer and explanation</strong></summary>
-<p>The answer is <strong>a</strong> (the classification theorem, <a href="#4-why-is-7-special--the-largest-number-of-people-for-which-even-division-works">§4</a>). The 7±2 of b is a real and famous result, but it is about the number of items in short-term memory, and its origin is different (<a href="#8-ways-this-may-be-received">§8</a>). The cost calculation of c is real too, but it is about "getting heavier smoothly" and does not make a special cliff between 7 and 8 (the supplement in <a href="#1-pjdhiros-question">§1</a>).</p>
+<p>The answer is <strong>a</strong> (the classification theorem, <a href="#4-why-is-7-special--the-largest-number-of-people-for-which-even-division-works">§4</a>). The 7±2 of b is a real and famous result, but it is about the number of items in short-term memory, and its origin is different (<a href="#8-ways-this-may-be-received">§8</a>). The cost calculation of c is real too, but it is about "getting heavier smoothly" and does not make a special cliff between 7 and 8 (the fold "the law of cost" in <a href="#7-setting-it-against-empirical-research--what-was-ruled-out-and-what-stands">§7</a>).</p>
 </details>
 </div>
 </div>
@@ -616,11 +608,9 @@ There are exactly 3 triples that pass through the 1 distinguished person. These 
 In [§3](#3-why-is-3-special--the-smallest-number-of-people-for-which-multiplication-works), "division works" was explained roughly as "being able to wind back from the result". In fact these words have four layers (what follows is Claude's arrangement; machine-verified): property, norm, process and place.
 
 - **A. Property**: "Division works" is originally one theorem (for anything that is not 0, there is always a partner with which to divide back). But that theorem has three faces, depending on the angle from which it is seen. In addition, the answer changes depending on whether one divides from the left or from the right (because it is non-commutative). By analogy, in a world in which division works, **one can move both toward the future and toward the past**. One can both carry the rotation forward and wind it back.
-- **B. Norm**: Multiplying by a number of size 1 does not change each person's "size" (`|x·y| = |x|·|y|`, preservation of the norm). This is an important layer that leads to "Reading the preservation of the norm in two steps" just below.
+- **B. Norm**: Multiplying by a number of size 1 does not change each person's "size" (`|x·y| = |x|·|y|`, preservation of the norm). How it reads in the language of human relationships is in the subsection of [§3](#3-why-is-3-special--the-smallest-number-of-people-for-which-multiplication-works), "In the multiplication of rotations, people 'do not increase'", and in the subsection after it.
 - **C. Process**: When a value that is not 0 is multiplied by the same number again and again, it splits into three cases according to the size of the multiplier. At size 1, it is sustained forever. Below 1, it gradually decays. Above 1, it diverges (when division is repeated, decay and divergence are swapped).
 - **D. Place**: In the world of numbers there are "places" with different meanings. 0 is nothing. The real axis is the center. The purely imaginary (imaginary directions only) is the home of states. And where the size is 1 (the unit sphere) is the home of those who turn.
-
-> 📖 **Reading the preservation of the norm in two steps** — When B above (preservation of the norm, `|x·y| = |x|·|y|`) is read in the language of human relationships, it can be read in two steps: "rotation itself does not increase each person's size / what increases is the rise of the waves when the phases come into line". This rereading is treated as the main thread in the subsection of the main text of [§3](#3-why-is-3-special--the-smallest-number-of-people-for-which-multiplication-works), "In the multiplication of rotations, people 'do not increase'", and the whole of the applause analogy is placed in [§8](#8-ways-this-may-be-received), "Isn't it that multiplying together makes the results grow many times over?".
 
 > 📖 **The unit sphere is not a condition but a stage** — In D above it was written that "where the size is 1 = the home of those who turn". This is not "the condition for division to work". It is the **stage**. At the point when this reader said "the multiplication of rotations", it had tacitly chosen as its stage the world of size 1 (the band that neither wastes away nor swells).
 
@@ -637,13 +627,13 @@ The number p of "persons" is the number of imaginary directions. The dimension o
 
 | persons p / dimension d | World of numbers | Rules of multiplication and division | What breaks (governing theorem) |
 |---|---|---|---|
-| 0 / 1 | Real numbers ℝ | commutative, associative, can be divided, ordered | zero imaginary directions = no relationship |
-| 1 / 2 | Complex numbers ℂ | commutative, associative, can be divided | commutative, so direction vanishes and a third party cannot be made |
+| 0 / 1 | Real numbers ℝ | commutative, associative, division works, ordered | zero imaginary directions = no relationship |
+| 1 / 2 | Complex numbers ℂ | commutative, associative, division works | commutative, so direction vanishes and a third party cannot be made |
 | **2 / 3** | **does not exist** | — | there is no division algebra in 3 dimensions. **Zero divisors always arise** (Frobenius / Bott–Milnor–Kervaire) |
-| **3 / 4** | Quaternions ℍ ✓ | non-commutative, associative, can be divided | the price = commutativity is lost. The answer of the 3D cross product fits in the triple |
+| **3 / 4** | Quaternions ℍ ✓ | non-commutative, associative, division works | the price = commutativity is lost. The answer of the 3D cross product fits in the triple |
 | **4,5,6 / 5,6,7** | **does not exist** | — | no division algebra. **Always zero divisors** |
-| **7 / 8** | Octonions 𝕆 ✓ | non-commutative, non-associative (alternative), can be divided, norm preserved | the price = associativity is lost. The last where the answer fits, with the 7D cross product |
-| 15 / 16 | Sedenions 𝕊 | non-commutative, non-associative, non-alternative, **cannot be divided** | preservation of the norm collapses and **zero divisors appear**. Can be multiplied but not divided |
+| **7 / 8** | Octonions 𝕆 ✓ | non-commutative, non-associative (alternative), division works, norm preserved | the price = associativity is lost. The last where the answer fits, with the 7D cross product |
+| 15 / 16 | Sedenions 𝕊 | non-commutative, non-associative, non-alternative, **division fails** | preservation of the norm collapses and **zero divisors appear**. Can be multiplied but not divided |
 
 </div>
 
@@ -651,7 +641,7 @@ The number p of "persons" is the number of imaginary directions. The dimension o
 
 The core of the way it breaks is zero divisors (`a·b=0` even though `a≠0, b≠0`). As seen in [§3](#3-why-is-3-special--the-smallest-number-of-people-for-which-multiplication-works), "only ×0 cannot be undone". From the result, zero, one cannot divide back to what was there before. With ordinary numbers, this accident happens only when one multiplies by 0. In a broken world of numbers, however, multiplying things that are not zero gives zero. That is, although no one has multiplied by 0, "cannot be restored" is built into the mechanism. Two non-zeros combine and vanish: this is what it is for division (resolution) not to work. The ladder of prices paid on the way down (Cayley–Dickson) is this: `ℝ (order) → ℂ (loses order) → ℍ (loses commutativity) → 𝕆 (loses associativity) → 𝕊 (loses alternativity and division)`. (📖 "Alternativity" is the last remnant of the associative law. It is a weak guarantee that in a multiplication where the same element enters twice (such as x·(x·y)), the brackets can always be removed. 𝕆 still has it, but it is lost in 𝕊, the 16-dimensional numbers.)
 
-**If it were put in terms of human relationships**, it would be this: a relationship in which both are lively when alone, and yet when combined nothing is born and, moreover, it can no longer be undone. To read it so is the supposition of this hypothesis (this correspondence has no empirical evidence yet; where the checking stands now is in [§7](#7-setting-it-against-empirical-research--what-did-not-hold-and-what-stands)).
+**If it were put in terms of human relationships**, it would be this: a relationship in which both are lively when alone, and yet when combined nothing is born and, moreover, it can no longer be undone. To read it so is the supposition of this hypothesis (this correspondence has no empirical evidence yet; where the checking stands now is in [§7](#7-setting-it-against-empirical-research--what-was-ruled-out-and-what-stands)).
 
 <div class="microworld glow-card" data-microworld="zero-divisor" role="group" aria-label="Interactive: zero divisors (beyond 8, division no longer works)">
 <p class="mw-title">Try it — non-zero × non-zero = zero happens only beyond 8</p>
@@ -661,11 +651,11 @@ The core of the way it breaks is zero divisors (`a·b=0` even though `a≠0, b�
 <details class="pd-column">
 <summary><strong>Column (a direction being explored) — Division is "reverse rotation": involvement that can be wound back, as in quantum theory</strong></summary>
 
-Put again in the language of rotation, for rotations about the same axis, multiplication is addition of angles and division is subtraction of angles. That is, it is reverse rotation. A "world that can be divided" is a world in which any involvement (rotation) can be wound back by turning it the other way.
+Put again in the language of rotation, for rotations about the same axis, multiplication is addition of angles and division is subtraction of angles. That is, it is reverse rotation. A "world in which division works" is a world in which any involvement (rotation) can be wound back by turning it the other way.
 
-Time evolution in quantum mechanics (the unitary evolution of the wave function) has the same property. The phase only keeps turning, and information never vanishes (it is reversible). The accident seen in [§3](#3-why-is-3-special--the-smallest-number-of-people-for-which-multiplication-works), that "only ×0 cannot be undone", that is, the accident in which information vanishes and cannot be brought back, does not happen structurally. This meaning of "can be divided" is joined into one by the view "a rotation that can be wound back".
+Time evolution in quantum mechanics (the unitary evolution of the wave function) has the same property. The phase only keeps turning, and information never vanishes (it is reversible). The accident seen in [§3](#3-why-is-3-special--the-smallest-number-of-people-for-which-multiplication-works), that "only ×0 cannot be undone", that is, the accident in which information vanishes and cannot be brought back, does not happen structurally. This meaning of "division works" is joined into one by the view "a rotation that can be wound back".
 
-To get ahead and write it accurately, "can divide back" and "information does not vanish" overlap but are not the same. "If it is not 0, one can always divide back" holds throughout ℝ, ℂ, ℍ and 𝕆 (in the 16-dimensional numbers, even where there is an inverse there are zero divisors, so one cannot necessarily divide back). On the other hand, what holds "neither size nor separation changing however long it keeps turning" is rotation that preserves size (multiplication by norm 1). A multiplication that shrinks the size can be put back any number of times, but when repeated the separation becomes endlessly smaller, and with a way of measuring that can read only down to a certain fineness, things eventually can no longer be told apart. With a multiplication that expands, the separation goes on widening. When this reader says "involvement that can be wound back", it takes the former (can be divided) as its foundation and assumes the latter (rotation).
+To get ahead and write it accurately, "can divide back" and "information does not vanish" overlap but are not the same. "If it is not 0, one can always divide back" holds throughout ℝ, ℂ, ℍ and 𝕆 (in the 16-dimensional numbers, even where there is an inverse there are zero divisors, so one cannot necessarily divide back). On the other hand, what holds "neither size nor separation changing however long it keeps turning" is rotation that preserves size (multiplication by norm 1). A multiplication that shrinks the size can be put back any number of times, but when repeated the separation becomes endlessly smaller, and with a way of measuring that can read only down to a certain fineness, things eventually can no longer be told apart. With a multiplication that expands, the separation goes on widening. When this reader says "involvement that can be wound back", it takes the former (division works) as its foundation and assumes the latter (rotation).
 
 One more point. This reversibility in quantum mechanics is about the time while it is not being observed (while the phase keeps turning according to the Schrödinger equation). The moment a measurement (observation) occurs, this possibility of winding back is broken. The quantum world, too, holds within it a process that cannot be wound back (projective measurement). "Can be wound back as in quantum theory" is a way of speaking that borrows only one side of the quantum.
 
@@ -825,7 +815,7 @@ The field does not increase and always stays one. What increases is the imaginar
 That "the real axis receives special treatment mathematically" is itself confirmed by theorems and machine verification, but the reading that calls it "the field" is this reader's interpretation. What the real part really is (whether the field, or progress, or something else) is not yet settled as one thing and is still being searched for.
 
 <details class="pd-column">
-<summary><strong>Column (a provisional explanation, to be corrected later) — What comes into view when the quaternions are taken apart: 2 planes, action that does not soil the field, three ways of measuring, closing in two turns</strong></summary>
+<summary><strong>Column (a provisional explanation, to be corrected later) — What comes into view when the quaternions are taken apart: 2 planes, action that leaves the field untouched, three ways of measuring, closing in two turns</strong></summary>
 
 This column is a provisional explanation. The four matters dealt with here give rise to misunderstanding if leaned too far toward analogy. On the other hand, if written strictly, they become unreadable. Admitting that this is asking too much, each item is for now set out in two layers, "strictly" and "by analogy". It is rewritten each time the checking and the dialogue move forward.
 
@@ -834,7 +824,7 @@ This column is a provisional explanation. The four matters dealt with here give 
 - **Strictly**: The 4 axes of the quaternions (1, i, j, k) can be split into 2 planes at right angles to each other, the plane spanned by {1, i} and the plane spanned by {j, k}. Any quaternion can be written uniquely as `(a+bi) + (c+di)·j`. The 2 planes share just one point, the origin. In our 3 dimensions, 2 planes through the origin always meet in a line (a floor and a wall always share "the line of the corner"). So this arrangement first becomes possible in 4 dimensions, and an accurate picture cannot be drawn. In place of a picture, it is handled by the rules of multiplication (`i·j = k` and so on). `j` is at a right angle to both 1 and `i`. It is a right angle that rises out of the plane.
 - **By analogy**: Place two people at `i` and `j`, and the plane of the two is {i, j} (this is a different cut from the 2 planes above). To this plane, a third person (`k`) brings in "a right angle out of the plane". For the reversal from which one cannot get out however much one turns within the plane (the column in [§3](#3-why-is-3-special--the-smallest-number-of-people-for-which-multiplication-works), "The creativity of two people"), a way out opens.
 
-**(2) Action that does not soil the field (rotors)**
+**(2) Action that leaves the field untouched (rotors)**
 
 - **Strictly**: Rotation in 3 dimensions is written as a sandwich, q v q⁻¹. But the form of the sandwich itself is a matter of convenience in calculation, and there is separately a content that does not depend on the representation. If a situation vector v (one whose real part, that is, its component along the real axis, is 0) is only multiplied from one side (qv), then in general a real part arises in the answer. That is, it leaks into "the field" (the real axis). Every way of moving that keeps the real part at 0 and also preserves size and the handedness of the solid (whether right-handed or left-handed) can be written as a sandwich.
 - **By analogy**: In an involvement where one only keeps acting on it, one believes one has changed the situation, but it is leaking into the field that everyone shares. Only involvement in a form that keeps the field unharmed becomes "pure rotation". When that is written as a formula, it happens to take the form of a sandwich, "multiply from the front and undo it from behind".
@@ -866,7 +856,7 @@ This column is a provisional explanation. The four matters dealt with here give 
 </ol>
 <details class="quiz-explain">
 <summary><strong>Answer and explanation</strong></summary>
-<p>The answer is <strong>c</strong> (<a href="#5-why-is-the-real-part-not-counted-as-a-person--the-field-and-the-persons">§5</a>). It is true that the real axis is the direction of the unit element 1, so b is quite close, but it is not that "custom has decided so". Seeing the field as the real axis and persons as imaginary axes is the central assumption that this reader chose and set. It is neither a mathematical fact nor a custom, and it is still being checked (<a href="#7-setting-it-against-empirical-research--what-did-not-hold-and-what-stands">§7</a>).</p>
+<p>The answer is <strong>c</strong> (<a href="#5-why-is-the-real-part-not-counted-as-a-person--the-field-and-the-persons">§5</a>). It is true that the real axis is the direction of the unit element 1, so b is quite close, but it is not that "custom has decided so". Seeing the field as the real axis and persons as imaginary axes is the central assumption that this reader chose and set. It is neither a mathematical fact nor a custom, and it is still being checked (<a href="#7-setting-it-against-empirical-research--what-was-ruled-out-and-what-stands">§7</a>).</p>
 </details>
 </div>
 </div>
@@ -877,11 +867,11 @@ This column is a provisional explanation. The four matters dealt with here give 
 
 > **What this section covers**: The two central points of this reader, "thinking with the multiplication and division of rotations" ([§2](#2-numbers-that-turn--imaginary-numbers-and-then-quaternions) to [§4](#4-why-is-7-special--the-largest-number-of-people-for-which-even-division-works)) and "the real part is not counted as a person" ([§5](#5-why-is-the-real-part-not-counted-as-a-person--the-field-and-the-persons)), have come together. Putting these two points together, Experience B (3 people and 7 people in a team) can be explained in the form "why 3 and 7". This is, however, the consequence that it looks that way, not a proof.
 
-What is put together here is the **consequence of "the field and the persons → 3 and 7"**.
+This section draws together the **consequence of "the field and the persons → 3 and 7"**.
 
 **There are only 4 number systems in which multiplication and division work while size is preserved in the form of a product (|x·y| = |x|·|y|)** (among systems over the real numbers that are finite-dimensional and have a 1). They are the real numbers (1 dimension), the complex numbers (2 dimensions), the quaternions (4 dimensions) and the octonions (8 dimensions) (Hurwitz's theorem). Number systems in which multiplication and division work are called division algebras in mathematics (this is a word in the name of the hypothesis that follows; if the condition on size is removed, there are other division algebras too, but their dimensions are still limited to 1, 2, 4 and 8). And every one of these systems is made of "one real axis (= the field shared by everyone) + imaginary directions (= persons)", and the number of people was counted as dimension − 1 (the reason for counting this way was explained in [§5](#5-why-is-the-real-part-not-counted-as-a-person--the-field-and-the-persons)).
 
-So, in this view, as persons (imaginary directions) are added around the field (the real axis), the only numbers that can be reached with both multiplication and division kept are 3 people (quaternions) and 7 people (octonions). Experience B (it goes round well with 3 and becomes heavy at 7) corresponds neatly, within this view of "the field and the persons", to the numbers 3 and 7.
+So, in this view, as persons (imaginary directions) are added around the field (the real axis), the only numbers that can be reached with both multiplication and division kept are 3 people (quaternions) and 7 people (octonions). Experience B (it runs smoothly with 3 and becomes heavy past 7) corresponds neatly, within this view of "the field and the persons", to the numbers 3 and 7.
 
 <details>
 <summary><strong>More — A list of the numbers of "persons" (p=0 to 8), and the accuracy of "sharing"</strong></summary>
@@ -909,9 +899,9 @@ Source: [Zurek (2009)](https://doi.org/10.1038/nphys1202) "Quantum Darwinism", *
 
 > **Where we are now**: So far we have looked at "why 3 people and 7 people". Here a common doubt is answered: "then what about 4?".
 
-**It is not that 4 people are "no good".** Teams of 4 are common in reality and function as a matter of course. What can be said here is something more modest: **with 4 people, the logic of multiplication and division no longer holds in the same form**. The guarantees that held for 3 and 7 people, that "the answer always fits among the group" and that "one can always go back from the result", do not mathematically exist for the number 4 (because there is no division algebra corresponding to the number 4; this is explained in detail in a fold of [§4b](#4b-digging-deeper-into-division--the-four-layers-of-division-works)).
+**It is not that 4 people are "no good".** Teams of 4 are common in reality and function as a matter of course. What can be said here is something more modest: **with 4 people, the logic of multiplication and division no longer works in the same form**. The guarantees that held for 3 and 7 people, that "the answer always fits among the group" and that "one can always go back from the result", do not mathematically exist for the number 4 (because there is no division algebra corresponding to the number 4; this is explained in detail in a fold of [§4b](#4b-digging-deeper-into-division--the-four-layers-of-division-works)).
 
-**However, how much that actually affects the working of a team is not known.** That 3 and 7 people "have a mathematically special guarantee" and "whether teams of 4, 5 or 6 function well in reality" are separate questions. Not confusing the two is important in this reader (this point is checked in detail in [§7](#7-setting-it-against-empirical-research--what-did-not-hold-and-what-stands)).
+**However, how much that actually affects the working of a team is not known.** That 3 and 7 people "have a mathematically special guarantee" and "whether teams of 4, 5 or 6 function well in reality" are separate questions. Not confusing the two is important in this reader (this point is checked in detail in [§7](#7-setting-it-against-empirical-research--what-was-ruled-out-and-what-stands)).
 
 ### The hypothesis (separating premise and theorem)
 
@@ -920,41 +910,45 @@ Source: [Zurek (2009)](https://doi.org/10.1038/nphys1202) "Quantum Darwinism", *
 - **Theorems (the hard part)**: Frobenius, Hurwitz, Bott–Milnor–Kervaire, Adams (Hopf invariant 1), the theorem on cross products, the hairy ball (parallelizability), Fano = Steiner S(2,3,7). That division algebras exist only in dimensions 1, 2, 4 and 8 is itself settled mathematics.
 - **Interpretive assumption**: Reading with persons matched to imaginary axes and the field to the real axis (an unproven reading).
 
-What became of this hypothesis in the checking that followed, what stood and what did not hold, is written honestly in [§7](#7-setting-it-against-empirical-research--what-did-not-hold-and-what-stands). The revised version after one round of checking (hypothesis v2, provisional) is also at the end of [§7](#7-setting-it-against-empirical-research--what-did-not-hold-and-what-stands).
+What became of this hypothesis in the checking that followed, what stood and what was ruled out, is written honestly in [§7](#7-setting-it-against-empirical-research--what-was-ruled-out-and-what-stands). The revised version after one round of checking (hypothesis v2, provisional) is also at the end of [§7](#7-setting-it-against-empirical-research--what-was-ruled-out-and-what-stands).
 
 ### Related inquiries (the soil of this reader)
 
 This reader stands at the crossing of inquiries that have been going on.
 
-- **[What Is Consciousness](https://uminomae.github.io/project-design-theory/as/?lang=en)**: The place that digs into "what is consciousness?" from the supposition about the signals of survival and trust. The starting point of this reader (the two axes of Experience A) and the "bridge on the side of consciousness" in [§1](#1-pjdhiros-question) lead here.
+- **[What Is Consciousness](https://uminomae.github.io/project-design-theory/as/?lang=en)**: The place that digs into "what is consciousness?" from the supposition about the signals of survival and trust. The starting point of this reader (the two axes of Experience A) and the two-axis view in [§1](#1-pjdhiros-question) lead here.
 - **[Project Design Theory](https://uminomae.github.io/project-design-theory/?lang=en)**: The main body to which this reader belongs. The organizational side of 3 and 7 people (quaternions and octonions) is inquired into here.
 - **[What Is Creation](https://uminomae.github.io/project-design-theory/cs/?lang=en)**: An inquiry that looks into the process of creation across 30 academic fields. This reader draws on its results as reference material.
 
 ---
 
-## 7. Setting it against empirical research — what did not hold, and what stands
+<a id="7-setting-it-against-empirical-research--what-did-not-hold-and-what-stands"></a>
 
-> **What this section covers**: Up to here ([§2](#2-numbers-that-turn--imaginary-numbers-and-then-quaternions) to [§6](#6-consequences--why-it-settles-at-3-and-7)) was the part that puts out ideas: "thinking with the view called rotation, it looks like this". From this section the content changes. The ideas put out are set against the data of actual team research, and a record is made of what did not hold and what stands. To say it first, the strongest reading ("it does not hold unless it is 3 or 7") did not hold. That is fine, because this is an inquiry not for pushing a hypothesis through but for checking it. (The research, the checking and the reading of the literature are by Claude. This section is added to each time the checking moves forward. Last updated 2026-07-04)
+## 7. Setting it against empirical research — what was ruled out, and what stands
+
+> **What this section covers**: Up to here ([§2](#2-numbers-that-turn--imaginary-numbers-and-then-quaternions) to [§6](#6-consequences--why-it-settles-at-3-and-7)) was the part that puts out ideas: "thinking with the view called rotation, it looks like this". From this section the content changes. The ideas put out are set against the data of actual team research, and a record is made of what was ruled out and what stands. To say it first, the strongest reading ("a team does not work unless it has 3 or 7 people") was ruled out. That is fine, because this is an inquiry not for pushing a hypothesis through but for checking it. (The research, the checking and the reading of the literature are by Claude. This section is added to each time the checking moves forward. Last updated 2026-07-04)
 
 The criteria for the test were set up beforehand. The claims are divided into three layers. The **theorems** (the part with proofs: that the ladder of number stops at 1, 2, 4 and 8, and the properties of the Fano plane) are hard. The **assumptions of correspondence** (the mapping onto reality that a person = an imaginary direction, value = division) are still assumptions. And a correspondence in which the mathematical structure does no work on the side of reality falls into **numerology**, a decoration in which only "the numbers match". The checking below is done by these criteria.
 
-### What did not hold — the strong reading, "there is only 3 and 7"
+<a id="what-did-not-hold--the-strong-reading-there-is-only-3-and-7"></a>
 
-This hypothesis is made of three readings of different strength, stacked on each other. It is not that the mathematics did not hold. What did not hold is only one layer, the strongest reading.
+### What was ruled out — the strong reading, "there is only 3 and 7"
+
+This hypothesis is made of three readings of different strength, stacked on each other. It is not the mathematics that was ruled out. What was ruled out is only one layer, the strongest reading.
 
 <div class="tablefit ks-stack">
 
 | Reading | Claim | State |
 |---|---|---|
-| Mathematics (theorem) | Number systems in which both multiplication and division work exist only in dimensions 1, 2, 4 and 8. The numbers of imaginary directions are 0, 1, 3 and 7 | **Unharmed** (there is a proof) |
-| Strong reading (law of nature) | Therefore, in reality too, teams of 4, 5 or 6 structurally **cannot hold** | **Did not hold** (teams of 5 and 6 exist as a matter of course and function) |
+| Mathematics (theorem) | Number systems in which both multiplication and division work exist only in dimensions 1, 2, 4 and 8. The numbers of imaginary directions are 0, 1, 3 and 7 | **Intact** (there is a proof) |
+| Strong reading (law of nature) | Therefore, in reality too, teams of 4, 5 or 6 structurally **cannot work** | **Ruled out** (teams of 5 and 6 exist as a matter of course and function) |
 | Weak reading (design principle) | **If one chooses** 3 or 7, one can extend while keeping multiplication and division | **Stands** (the present form, under the assumption that matches persons to imaginary directions) |
 
 </div>
 
 Where the strong reading makes its boldest prediction is the numbers between 3 and 7. It is the prediction that "teams of 4, 5 and 6 should collapse through zero divisors and be unable to resolve things". So that is the place to check (it is not that 5 or 6 emerged as a "new special number"; they were only called as witnesses for a counterexample). Actual team research was examined, and the result was as follows.
 
-- Teams of 5 and 6 exist as a matter of course and function as a matter of course. The prediction that "4, 5 and 6 people structurally cannot hold" does not match reality.
+- Teams of 5 and 6 exist as a matter of course and function as a matter of course. The prediction that "4, 5 and 6 people structurally cannot work" does not match reality.
 - Nor was any research found that shows a cliff at 8 people. Among the research that looked numerically at the relation between the number of people and poor working, what could be read was a study of the number of members in national cabinets. When 197 countries are lined up, indicators of governance and development fall below the world average from around where a cabinet exceeds 20 people (Klimek, Hanel & Thurner 2009; this is a correlation comparing countries).
 - A single point, exactly 3 or exactly 7, cannot be claimed.
 
@@ -962,11 +956,11 @@ Of the plain experience this started from, the "suddenly" in "at 8 it suddenly t
 
 ### What stands — 3 and 7 as a design principle
 
-The difference between what did not hold and what stands is easy to understand by thinking of an arch bridge.
+The difference between what was ruled out and what stands is easy to understand by thinking of an arch bridge.
 
 For an arch, there is an ideal curve (the catenary) that balances completely under its own weight alone. Mathematics proves that "for an arch that is a line with no thickness and the same weight per length everywhere, only this shape balances". That is true. But a stone arch with thickness stands even if it is not the ideal shape, as long as the path of the forces fits within the thickness of the stone. In this analogy, shapes in which it does not fit easily are seen as being made to stand with a supplement such as mortar.
 
-- Read as "anything other than the ideal shape collapses", it is wrong. This is the strong reading that did not hold.
+- Read as "anything other than the ideal shape collapses", it is wrong. This is the strong reading that was ruled out.
 - Read as "the ideal shape is one of the shapes that stand without mortar", it is true. This is the design principle that stands.
 
 In this analogy, a team of 5 or 6 corresponds to "an arch standing with mortar (extra coordination cost)", and 3 and 7 correspond to "a shape in which multiplication and division stand by structure alone". The sight of a team of 5 working as a matter of course is not a disproof of the mathematics. It can be read that actual teams stand by using mortar. The question changes from "does it stand or collapse?" to "with how much mortar is it standing?".
@@ -1010,7 +1004,7 @@ So at this point there are two explanations: the division algebras of the chapte
 
 ### The prediction that stands — 7 people are "a net of triples" (still being checked)
 
-In the course of separating out the reading that did not hold, the part of the hypothesis that can be checked became clear.
+In the course of separating out the reading that was ruled out, the part of the hypothesis that can be checked became clear.
 
 The reading by division algebras and the reading by the law of cost draw different pictures for the first time at 7 people. For the law of cost, the substance of a team of 7 is "21 pairs". For the octonions, it is "7 overlapping triples". It is the very multiplication rule of the Fano plane.
 
@@ -1053,13 +1047,13 @@ The reading by division algebras and the reading by the law of cost draw differe
 </g>
 <text x="340" y="400" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5F5E5A">The same 7 people and 21 lines. On the right, rewoven exactly into triangles of 7 colors</text>
 <text x="340" y="424" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5F5E5A">Every pair is in exactly 1 triangle and every person in exactly 3 (the multiplication rule of the Fano plane)</text>
-<text x="340" y="456" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Which reading is closer to real teams that go round well can be decided by observation</text>
+<text x="340" y="456" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Which reading is closer to real teams that run smoothly can be decided by observation</text>
 </svg>
 <figcaption>The same 7 people and the same 21 relationships part into two readings, "21 pairs" and "7 triples"</figcaption>
 
 If the reading by the octonions is right, a team of 7 that functions well should look like this (only at exactly 7 people are both satisfied, that every pair has just one home triple and that each member belongs to exactly 3 triples; for nearby numbers of people, one looks at where something is missing and where something overlaps).
 
-- Coordination goes round in units of triples (it is not that everyone manages the 21 pairs).
+- Coordination runs in units of triples (it is not that everyone manages the 21 pairs).
 - Every pair has just one "home triple to which the relationship of those two belongs".
 - Each member belongs to exactly 3 triples, and the triples overlap by sharing people.
 - Inside a triple one need not mind the order of the steps, but in coordination that spans triples, the result changes with "through whom it is passed first".
@@ -1082,21 +1076,21 @@ This table puts together the claims so far and their present state.
 | Claim | State |
 |---|---|
 | The ladder of number stops at 1, 2, 4 and 8 / the numbers of imaginary directions are 0, 1, 3 and 7 | **Theorem** (settled) |
-| "Only 3 and 7 people can hold" | **Did not hold** (teams of 5 and 6 exist and function) |
+| "Only teams of 3 and 7 people can work" | **Ruled out** (teams of 5 and 6 exist and function) |
 | "It suddenly turns heavy at the 8th person" = zero divisors (the accident in which the product of non-zeros becomes zero) | No empirical evidence (no cliff was found; the decline is smooth) |
 | "**If one chooses** 3 or 7, one can extend while keeping multiplication and division" | **Stands as a design principle** (under the assumption that matches persons to imaginary directions; the present form of this hypothesis) |
-| An organization of 7 people = 7 overlapping triples | **Unchecked, checkable** (the figure above; the surrounding evidence is thick on the side of the sense of quantity (how much there is), and the pass mark was placed at "weaving beyond the density + uniqueness of the home triple") |
-| "A combination that cannot be resolved" = zero divisors | **A candidate for a measurable definition has been set up** (a pair that are each sound on their own, and yet when they team up enter "an absorbing state of trouble" and cannot come back; it was put in a form that can be told apart with the tools of research on married couples and on conflict; there is no empirical evidence for this correspondence yet) |
+| An organization of 7 people = 7 overlapping triples | **Unchecked, checkable** (the figure above)<ul><li>The surrounding evidence is thick on the side of the sense of quantity (how much there is)</li><li>The pass mark was placed at "weaving beyond the density + uniqueness of the home triple"</li></ul> |
+| "A combination that cannot be resolved" = zero divisors | **A candidate for a measurable definition has been set up** <ul><li>A pair that are each sound on their own, and yet when they team up enter "an absorbing state of trouble" and cannot come back</li><li>It was put in a form that can be told apart with the tools of research on married couples and on conflict</li><li>There is no empirical evidence for this correspondence yet</li></ul> |
 
 ### Hypothesis v2 — a rewrite after one round of checking (not final)
 
-The hypothesis was rewritten by cutting away the part that did not hold and tightening the part that survived (2026-07-04). This, too, is a version along the way and not the final form.
+The hypothesis was rewritten by cutting away the part that was ruled out and tightening the part that survived (2026-07-04). This, too, is a version along the way and not the final form.
 
 > **Hypothesis v2** (a summary on the side of the field and the persons, after one round of checking)
 > 1. Value = resolution (that division works) may not be attached after the fact. A pair of which "each is sound on its own, and yet when they team up they enter an absorbing state with no way out other than breaking up" (an irresolvable attractor pair) is defined beforehand and used as what corresponds to zero divisors.
 > 2. 3 and 7 are a design principle: "an arrangement that keeps multiplication and division can be designed". The prediction that 7 people = 7 overlapping triples is the main battlefield (with a pass mark).
 
-What was tightened from v1 is that the way of measuring "resolution (division)" was fixed beforehand so that it cannot be attached after the fact. What does not change is the mathematical theorems (unharmed).
+What was tightened from v1 is that the way of measuring "resolution (division)" was fixed beforehand so that it cannot be attached after the fact. What does not change is the mathematical theorems (intact).
 
 The hypothesis has not shrunk. It has changed from "a story that explains anything" to "a hypothesis with a prediction that can fail".
 
@@ -1111,7 +1105,7 @@ The hypothesis has not shrunk. It has changed from "a story that explains anythi
 </ol>
 <details class="quiz-explain">
 <summary><strong>Answer and explanation</strong></summary>
-<p>The answer is <strong>b</strong> (<a href="#7-setting-it-against-empirical-research--what-did-not-hold-and-what-stands">§7</a>). A strong reading like a ("there is only 3 and 7") did not hold when set against team research. Teams of 5 and 6 also function as a matter of course. As for c, what the theorem guarantees goes only as far as "it ends at dimensions 1, 2, 4 and 8", and the part that applies it to persons is an assumption set by this reader (<a href="#8-ways-this-may-be-received">§8</a>).</p>
+<p>The answer is <strong>b</strong> (<a href="#7-setting-it-against-empirical-research--what-was-ruled-out-and-what-stands">§7</a>). A strong reading like a ("there is only 3 and 7") was ruled out when set against team research. Teams of 5 and 6 also function as a matter of course. As for c, what the theorem guarantees goes only as far as "it ends at dimensions 1, 2, 4 and 8", and the part that applies it to persons is an assumption set by this reader (<a href="#8-ways-this-may-be-received">§8</a>).</p>
 </details>
 </div>
 </div>
@@ -1125,9 +1119,9 @@ The hypothesis has not shrunk. It has changed from "a story that explains anythi
 <details>
 <summary><strong>"So a team fails unless it has 3 or 7 people?"</strong></summary>
 
-**How it is received**: This reader claims a law that "a team cannot hold unless it has 3 or 7 people".
+**How it is received**: This reader claims a law that "a team cannot work unless it has 3 or 7 people".
 
-**Why that is not so**: That way of reading (the strong reading) did not match actual team research and did not hold (§7). Teams of 5 and 6 exist as a matter of course and function as a matter of course.
+**Why that is not so**: That way of reading (the strong reading) did not match actual team research and was ruled out (§7). Teams of 5 and 6 exist as a matter of course and function as a matter of course.
 
 **The right way to take it**: The claim that stands is a design principle: "with 3 and 7, an arrangement that keeps multiplication and division can be designed". Whether the cost of coordination (the mortar) goes down has not been checked yet. A team of 5 is an arch standing with mortar, and it has not collapsed (§7, the arch and the mortar).
 </details>
@@ -1137,9 +1131,18 @@ The hypothesis has not shrunk. It has changed from "a story that explains anythi
 
 **How it is received**: "Not addition, but multiplication" is a claim that multiplying people together increases the results beyond addition (1+1 becomes 3, or even 4).
 
-**Why that is not so (though the feeling is not a mistake)**: In mathematics, the multiplication of rotations does not change each person's size (|x·y| = |x|·|y|, preservation of the norm; machine-verified). Multiplication itself neither increases nor decreases. If the story ended here, "management by multiplication" would not live up to its name. But the feeling itself, that "at the moment of multiplying, it increases greatly", is real. Rotation has a phase. Where there is a phase there are waves, and where waves overlap, interference happens. The moment the phases come into line, the intensity of the overlapping waves (proportional to the square of the amplitude) becomes larger than the sum of the intensities of each, and if they face opposite ways, they cancel each other out and can even become zero. What we have long felt to be "like multiplication" is probably this amplification by interference. The phenomenon felt was real; only the place where it happens was different. What increases was not the multiplication but the superposition of waves.
+**Why that is not so (though the feeling is not a mistake)**: The feeling that "at the moment of multiplying, it increases greatly" is real. But what increases is not the multiplication (rotation) but the superposition of waves (addition) ([§3](#3-why-is-3-special--the-smallest-number-of-people-for-which-multiplication-works)).
 
-**The right way to take it**: Think of it in three parts. Multiplication (rotation) preserves each person's size. What causes amplification and cancellation is addition (superposition). And what decides how they come into line is rotation. It can be likened to the applause in a hall. The hall resounds loudly not because each person clapped hard (size) but because the timing came together (phase). "Management by the multiplication of rotations" is not an operation that makes the results larger but an operation that matches directions and phases. That leap we have been calling "multiplication" is the result of the superposition resounding loudly when rotation brought the phases into line (the honest note in §3).
+<div class="tablefit ks-stack">
+
+| Operation | What it does | Does the size change? |
+|---|---|---|
+| Multiplication (rotation) | Matches directions and phases (timing) | Each person's size does not change (preservation of the norm; machine-verified) |
+| Addition (superposition) | Lays waves over each other, causing amplification and cancellation | <ul><li>When the phases come into line, the intensity of the overlapping waves (proportional to the square of the amplitude) becomes larger than the sum of the intensities of each</li><li>If they face opposite ways, they cancel each other out and can even become zero</li></ul> |
+
+</div>
+
+**The right way to take it**: "Management by the multiplication of rotations" is not an operation that makes the results larger but an operation that matches directions and phases. That leap we have long felt to be "like multiplication" is probably the result of the superposition resounding loudly when rotation brought the phases into line.
 </details>
 
 <details>
@@ -1157,9 +1160,9 @@ The hypothesis has not shrunk. It has changed from "a story that explains anythi
 
 **How it is received**: It is a forced connection made after the fact, only that "the 3 and 7 of bodily sense" and "the 3 and 7 of mathematics" agreed.
 
-**Why that is not so**: This hypothesis itself sets up that danger beforehand as a criterion for the test. A rule was decided first, that a correspondence in which the mathematical structure (multiplication, division, the way of weaving) does no work on the side of reality is regarded as "decoration = numerology". The conditions for disproof were also put in writing beforehand: F1, "are stable teams of 5 or 6 the normal state?" (if so, the strong reading that "only 3 and 7 hold" does not hold); F2, "does the upper limit of a team move with tools?"; F3, "is 'an overlapping net of triples' observed in teams of 7?". And F1 did in fact come about, and the strong reading that "there is only 3 and 7" did not hold. F3 is the main battlefield that remains (§7).
+**Why that is not so**: This hypothesis itself sets up that danger beforehand as a criterion for the test. A rule was decided first, that a correspondence in which the mathematical structure (multiplication, division, the way of weaving) does no work on the side of reality is regarded as "decoration = numerology". The conditions for disproof were also put in writing beforehand: F1, "are stable teams of 5 or 6 the normal state?" (if so, the strong reading that "only 3 and 7 work" is ruled out); F2, "does the upper limit of a team move with tools?"; F3, "is 'an overlapping net of triples' observed in teams of 7?". And F1 did in fact come about, and the strong reading that "there is only 3 and 7" was ruled out. F3 is the main battlefield that remains (§7).
 
-**The right way to take it**: The difference from numerology is "whether it has been put in a form that can fail". This hypothesis has been put in a form that can fail, and the part that actually did not hold is made public. The part that survives (7 people = overlapping triples), too, has been narrowed down to an observation that can fail (with a pass mark).
+**The right way to take it**: The difference from numerology is "whether it has been put in a form that can fail". This hypothesis has been put in a form that can fail, and the part that was actually ruled out is made public. The part that survives (7 people = overlapping triples), too, has been narrowed down to an observation that can fail (with a pass mark).
 </details>
 
 <details>
@@ -1169,7 +1172,7 @@ The hypothesis has not shrunk. It has changed from "a story that explains anythi
 
 **Why that is not so**: What i really is, is a tool of rotation, "turn 90 degrees". It is in practical use today too, as the quaternions with which games turn their characters (§2). What matters is not "does it exist?" but "does the structure do work?". Imaginary numbers as a tool of rotation do work, without question.
 
-**The right way to take it**: What this reader is checking is "does the structure of being able to multiply and divide do work on the side of human relationships as well?". It is sorting out empirically the places where it does work (the ring of 3 people, the net of triples) and the places where it did not (the reading that "multiplying one emotion by another gives the next emotion"; no operation corresponding to multiplication was found in the standard models of emotion research examined, and it was withdrawn). The program of checking that keeps it from ending as a metaphor is §7.
+**The right way to take it**: What this reader is checking is "does the structure of being able to multiply and divide do work on the side of human relationships as well?". It is sorting out empirically the places where it does work (the loop of 3 people, the net of triples) and the places where it did not (the reading that "multiplying one emotion by another gives the next emotion"; no operation corresponding to multiplication was found in the standard models of emotion research examined, and it was withdrawn). The program of checking that keeps it from ending as a metaphor is §7.
 </details>
 
 <details>
@@ -1187,7 +1190,7 @@ The hypothesis has not shrunk. It has changed from "a story that explains anythi
 
 **How it is received**: If a team of 8 is functioning well, the hypothesis of this reader is wrong.
 
-**Why that is not so**: The claim of this reader is not a law that "a team does not hold with 8 people" (as in §7, no research showing a cliff at 8 people was found either). The claim that stands is a rule of thumb for design: "with 3 or 7 people, an arrangement that keeps multiplication and division can be designed". Whether the cost of coordination goes down has not been checked yet. In practice, teams of 5 or 6 also function as a matter of course (§7, the arch and the mortar). That a team of 8 is going round well is compatible with this hypothesis. The reading becomes that it is standing well with mortar (ways worked out for coordination).
+**Why that is not so**: The claim of this reader is not a law that "a team does not work with 8 people" (as in §7, no research showing a cliff at 8 people was found either). The claim that stands is a rule of thumb for design: "with 3 or 7 people, an arrangement that keeps multiplication and division can be designed". Whether the cost of coordination goes down has not been checked yet. In practice, teams of 5 or 6 also function as a matter of course (§7, the arch and the mortar). That a team of 8 is running smoothly is compatible with this hypothesis. The reading becomes that it is standing well with mortar (ways worked out for coordination).
 
 **The right way to take it**: 3 and 7 are not an order to "do it this way". They are a rule of thumb for when one designs. Support from practice has become more modest, as the research went on, than was first thought (§7). That, too, is written honestly.
 </details>
@@ -1212,15 +1215,15 @@ When people are placed as matrices (more exactly, as a relationship graph with s
 
 **"An odd number is good" is usually about majority voting.** Committees, boards of directors and judging panels are given an odd number of members to prevent the votes from splitting into a tie. This is a correct reason in its own right. But it is about a convenience in the arithmetic of voting: "a majority vote does not end in a tie".
 
-**Yet evenness and oddness have another structure, one step deeper.** With the view of the matrix just now (a graph of opposition), consider a ring of opposition in which everyone "wants to take the opposite position from their neighbors".
+**Yet evenness and oddness have another structure, one step deeper.** With the view of the matrix just now (a graph of opposition), consider a cycle of opposition in which everyone "wants to take the opposite position from their neighbors".
 
 - **When it is even**, assigning positions to every other person makes all neighbors opposite. The team splits cleanly into exactly two camps. And when the two camps glare at each other, nothing moves any longer (deadlock).
-- **When it is odd**, trying to do the same all the way round the ring, it cannot be made to add up at the end no matter what. There is nothing for it but to settle into an arrangement in which everyone compromises a little, and it cannot fully harden into two camps (it does not easily deadlock).
+- **When it is odd**, trying to do the same all the way round the cycle, it cannot be made to add up at the end no matter what. There is nothing for it but to settle into an arrangement in which everyone compromises a little, and it cannot fully harden into two camps (it does not easily deadlock).
 
-<svg width="100%" viewBox="0 0 680 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An even ring splits cleanly into two camps; in an odd ring a contradiction always remains after one round">
+<svg width="100%" viewBox="0 0 680 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An even cycle splits cleanly into two camps; in an odd cycle a contradiction always remains after one round">
 <line x1="340" y1="55" x2="340" y2="330" stroke="#B4B2A9" stroke-width="0.5" stroke-dasharray="4 4"/>
-<text x="170" y="48" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Even ring (6 people)</text>
-<text x="510" y="48" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Odd ring (5 people)</text>
+<text x="170" y="48" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Even cycle (6 people)</text>
+<text x="510" y="48" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Odd cycle (5 people)</text>
 <g stroke="#A32D2D" stroke-width="1.5" stroke-dasharray="5 4">
 <line x1="170" y1="120" x2="252" y2="167"/><line x1="252" y1="167" x2="252" y2="263"/><line x1="252" y1="263" x2="170" y2="310"/><line x1="170" y1="310" x2="88" y2="263"/><line x1="88" y1="263" x2="88" y2="167"/><line x1="88" y1="167" x2="170" y2="120"/>
 </g>
@@ -1246,15 +1249,17 @@ When people are placed as matrices (more exactly, as a relationship graph with s
 <text x="510" y="372" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5F5E5A">= cannot harden into two camps (less deadlock)</text>
 <text x="340" y="394" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#888780">Dotted line = opposition (wanting to face the opposite way from a neighbor). Color = assigned camp</text>
 </svg>
-<figcaption>In a ring where everything is opposition, an even number splits cleanly into two camps, while with an odd number a contradiction always remains after one round: the structural reason why odd numbers do not easily deadlock</figcaption>
+<figcaption>In a cycle where everything is opposition, an even number splits cleanly into two camps, while with an odd number a contradiction always remains after one round: the structural reason why odd numbers do not easily deadlock</figcaption>
 
-It is a shape close to a three-way standoff. Even if 3 people want to face away from each other, they cannot part cleanly into two sides, and at least one pair stays on the same side (if one imagines it with directions, it is a shape opened 120 degrees at a time, like an equilateral triangle; the angles are an analogy). Whether they can part into two sides is confirmed as a mathematical theorem about relationship graphs with signs for liking and hostility (Cartwright & Harary 1956, machine-verified). "Splitting cleanly into two camps" and "there being no odd cycle in the ring of opposition" are the same thing. So the difference between even and odd comes not from the arithmetic of majority voting but from **the shape of the relationship graph itself**.
+It is a shape close to a three-way standoff. Even if 3 people want to face away from each other, they cannot part cleanly into two sides, and at least one pair stays on the same side (if one imagines it with directions, it is a shape opened 120 degrees at a time, like an equilateral triangle; the angles are an analogy). Whether they can part into two sides is confirmed as a mathematical theorem about relationship graphs with signs for liking and hostility (Cartwright & Harary 1956, machine-verified). "Splitting cleanly into two camps" and "there being no odd cycle in the graph of opposition" are the same thing. So the difference between even and odd comes not from the arithmetic of majority voting but from **the shape of the relationship graph itself**.
 
-### What to face in a deadlock is not the number of people but the "dividing line"
+<a id="what-to-face-in-a-deadlock-is-not-the-number-of-people-but-the-dividing-line"></a>
 
-"Even numbers quarrel, odd numbers decide" has the backing not only of the arithmetic of majority voting but also of the structure called bipartiteness. Then what one is really facing in a deadlock changes. It is not the evenness or oddness of the number of people itself but the **dividing line**, the single axis of opposition that splits a team in two.
+### What causes a deadlock is not the number of people but the "dividing line"
 
-A dividing line is, for example, something like this: those for and those against over some one issue; management and the front line; department A and department B; the older generation and the newer generation. It is **a single line along which everyone lines up on one side or the other**. When one such line runs clearly through, the team splits into two camps. And when the opposition is connected in one ring and the number of people is even, the two camps face each other at exactly the same size (50:50) and easily harden into a symmetrical glaring match. This is deadlock.
+"Even numbers quarrel, odd numbers decide" has the backing not only of the arithmetic of majority voting but also of the structure called bipartiteness. Then the real cause of a deadlock changes. It is not the evenness or oddness of the number of people itself but the **dividing line**, the single axis of opposition that splits a team in two.
+
+A dividing line is, for example, something like this: those for and those against over some one issue; management and the front line; department A and department B; the older generation and the newer generation. It is **a single line along which everyone lines up on one side or the other**. When one such line runs clearly through, the team splits into two camps. And when the opposition is connected in one cycle and the number of people is even, the two camps face each other at exactly the same size (50:50) and easily harden into a symmetrical glaring match. This is deadlock.
 
 Conversely, **if the dividing lines do not come together into one, the two camps themselves do not form**. The line of roles, the line of specialties and the line of generations each run in different directions and do not coincide. Then someone who is an enemy along one line is an ally along another. No one is fixed as "completely on the other side", so it does not split into two factions.
 
@@ -1264,16 +1269,14 @@ So making the number of people odd is not the only way to avoid deadlock. The fo
 - making the relationship cooperative rather than competitive (loosening the premise that everyone wants to face the opposite way),
 - making the dividing lines cross (not letting roles and ties run along a single line).
 
-Adjusting the number of people is only one of the three. **What one is really facing in a deadlock is not the head count but a dividing line that is single, coinciding and hostile**: that is the view of this part.
+Adjusting the number of people is only one of the three. **The real cause of a deadlock is not the head count but a dividing line that is single, coinciding and hostile**: that is the view of this part.
 
 ### Even among odd numbers, 3, 5, 7 and 9 are not the same
 
 Here Part I (3 and 7) and this part (even and odd) cross. Laying the two lenses over each other without mixing them, differences among the odd numbers come into view. **Though all are odd, 3, 5, 7 and 9 are not the same.**
 
-- **The difference on the side of bipartiteness**: None of the odd numbers can be "cleanly split in two", but the degree changes with the number of people. If the opposition is one ring, at least one relationship is left unsatisfied for any odd number, and its share (1/n) is largest for 3 people. Even among odd numbers, the more people there are, the weaker this not dividing evenly becomes, and the behavior comes closer to the "clean split in two" of even numbers (little by little through 3, 5, 7 and 9 people; machine-verified). Whether it actually deadlocks also depends on the way of deciding.
-- **The difference on the side of division algebras (Part I)**: Among the odd numbers, only 3 and 7 are the special numbers in which both multiplication and division are closed, and the consequence of the involvement of two fits by structure exactly into the seat of the third ([§3](#3-why-is-3-special--the-smallest-number-of-people-for-which-multiplication-works), [§4](#4-why-is-7-special--the-largest-number-of-people-for-which-even-division-works)). 5 and 9 do not have this property. And there is a difference between 3 and 7 as well (3 is one ring in which the arrangement of steps does not matter, and 7 is a net of seven rings in which it does; [§4](#4-why-is-7-special--the-largest-number-of-people-for-which-even-division-works)).
-
-**Laying these two over each other makes the standing of 3 and 7 one step clearer.** 3 and 7 have both at the same time: being odd (not easily deadlocking) and being division algebras (the seat is decided by structure). 5 is odd but is not a division algebra. So 5 is the same as far as "not easily deadlocking", but it does not have the sense of being convinced that "the consequence of two fits by structure into the third seat". **The advantage of 3 and 7 stands where two separate reasons overlap.**
+- **The difference on the side of bipartiteness**: None of the odd numbers can be "cleanly split in two", but the degree changes with the number of people. If the opposition is one cycle, at least one relationship is left unsatisfied for any odd number, and its share (1/n) is largest for 3 people. Even among odd numbers, the more people there are, the weaker this not dividing evenly becomes, and the behavior comes closer to the "clean split in two" of even numbers (little by little through 3, 5, 7 and 9 people; machine-verified). Whether it actually deadlocks also depends on the way of deciding.
+- **The difference on the side of division algebras (Part I)**: Among the odd numbers, only 3 and 7 are the special numbers in which both multiplication and division are closed, and the consequence of the involvement of two fits by structure exactly into the seat of the third ([§3](#3-why-is-3-special--the-smallest-number-of-people-for-which-multiplication-works), [§4](#4-why-is-7-special--the-largest-number-of-people-for-which-even-division-works)). 5 and 9 do not have this property. And there is a difference between 3 and 7 as well (3 is one loop in which the arrangement of steps does not matter, and 7 is a net of seven loops in which it does; [§4](#4-why-is-7-special--the-largest-number-of-people-for-which-even-division-works)).
 
 ### Sorting it out — when to choose 3, 5 or 7 people
 
@@ -1281,29 +1284,29 @@ At this point **three separate reasons** have gathered for "why 3 and 7". They a
 
 1. **Multiplication and division are closed (division algebra)**: the consequence of two fits by structure exactly into the seat of the third. Only 3 and 7 qualify for this (Part I).
 2. **A majority vote does not end in a tie (odd)**: 3, 5, 7, 9 … all odd numbers (this part).
-3. **It does not harden into two factions, because of frustration (odd, bipartiteness)**: again, all odd numbers. If the opposition is one ring, the smallest share of unsatisfied relationships is largest for 3 (this part).
+3. **It does not harden into two factions, because of frustration (odd, bipartiteness)**: again, all odd numbers. If the opposition is one cycle, the smallest share of unsatisfied relationships is largest for 3 (this part).
 
-3 and 7 get all of (1), (2) and (3). 5 gets only (2) and (3) (it does not have (1)). Even numbers lack (2) and (3), and deadlock easily when there is a single hostile division. With this, how to choose the number of people can be seen a little further ahead.
+The advantage of 3 and 7 stands where separate reasons overlap: being odd, and being division algebras. Which number of people has which reason is shown by ○ (yes) and — (no) in the table below.
 
 <div class="tablefit ks-stack">
 
-| Number of people | Strengths gained | Situations it may suit | Points to note |
-|---|---|---|---|
-| **3 people** | division algebra (a sense of being convinced) + odd (greatest resistance to deadlock) | wanting to decide quickly / everyone closely involved / wanting to avoid deadlock and opposition / teaming up with someone it is hard to cooperate with | the load tends to fall on the third person; the variety of viewpoints is limited |
-| **5 people** | odd (a majority vote does not split evenly; does not easily deadlock). But without the sense of being convinced of a division algebra | in between, where 3 people are not enough hands and as many as 7 are not needed. A compromise between speed and variety | seats tend to be decided by majority vote (the sense of being convinced that comes from being decided by structure is weak) |
-| **7 people** | division algebra (the largest in which even division is closed; goes round in a distributed way) + odd | bundling varied specialties / wanting to move autonomously in a distributed way without a hub | the cost of arranging steps (order); the pairs to carry increase to 21 |
-| **Even (4, 6, 8 …)** | — (no strength comes from these two reasons) | less likely to be a problem when relationships are cooperative / when the dividing lines cross | when hostility is connected in one ring, it easily deadlocks as two factions, 50:50 |
+| Number of people | (1) Division algebra (a sense of being convinced) | (2) A majority vote does not tie | (3) Does not harden into two factions | Situations it may suit | Points to note |
+|---|---|---|---|---|---|
+| **3 people** | ○ | ○ | ○ (greatest resistance to deadlock) | wanting to decide quickly / everyone closely involved / wanting to avoid deadlock and opposition / teaming up with someone it is hard to cooperate with | the load tends to fall on the third person; the variety of viewpoints is limited |
+| **5 people** | — | ○ | ○ | in between, where 3 people are not enough hands and as many as 7 are not needed. A compromise between speed and variety | seats tend to be decided by majority vote (the sense of being convinced that comes from being decided by structure is weak) |
+| **7 people** | ○ (the largest in which even division is closed; work is spread across the members) | ○ | ○ | bundling varied specialties / wanting to move autonomously in a distributed way without a hub | the cost of arranging steps (order); the pairs to carry increase to 21 |
+| **Even (4, 6, 8 …)** | — | — | — | less likely to be a problem when relationships are cooperative / when the dividing lines cross | when hostility is connected in one cycle, it easily deadlocks as two factions, 50:50 |
 
 </div>
 
 **It may also be possible to translate the "the seat is decided by structure" of (1) into the language of psychology.** The form in which the consequence of the involvement of two fits into the third seat not by voting but by structure could, it seems, be **proposed** as corresponding to an ease of accepting and a sense of being convinced: not "it was forced on me" but "it settled naturally". But this is a supposition based on similarity of structure, not a confirmed fact of psychology.
 
-**There is one honest difference in level.** (1) (division algebras), as seen in Part I, is a design principle standing on settled mathematics. For (2) and (3) (even and odd), the mathematics as a mechanism is solid, but direct evidence that "human teams actually deadlock according to whether the number of people is even or odd" is still thin. The empirical evidence found in the world that "an odd number is good" (boards of directors and so on) is about the majority voting of (1) and (2), and it is not that the mechanism of bipartiteness in (3) has been confirmed in human teams. So the table above is not an order to "do it this way" but **a rule of thumb worth looking at when choosing**. It becomes a means only once a purpose is decided, such as wanting to avoid deadlock or finding cooperation hard.
+**There is one honest difference in level.** (1) (division algebras), as seen in Part I, is a design principle standing on settled mathematics. For (2) and (3) (even and odd), the mathematics as a mechanism is solid, but direct evidence that "human teams actually deadlock according to whether the number of people is even or odd" is still thin. The empirical evidence found in the world that "an odd number is good" (boards of directors and so on) is about the majority voting of (2), and it is not that the mechanism of bipartiteness in (3) has been confirmed in human teams. So the table above is not an order to "do it this way" but **a rule of thumb worth looking at when choosing**. It becomes a means only once a purpose is decided, such as wanting to avoid deadlock or finding cooperation hard.
 
 <details>
 <summary><strong>More — The theorem of bipartiteness, and how the value is turned upside down</strong></summary>
 
-The mathematical core is the structural balance theorem of Cartwright & Harary (1956, Psychological Review). It is the theorem that for a relationship graph joined by liking (+) and hostility (−), "being balanced" is the same as being able to divide everyone into exactly two groups so that everything within a group is + and everything between the groups is − (= splitting into two parts). From this it follows that, for a ring that is all −, in which "everyone wants to face the opposite way from their neighbors", an even ring splits into two parts and an odd ring cannot be made into two parts (frustration). This is because, painting round the ring opposite, opposite and so on, an odd ring comes to a contradiction after one round. This was checked with a program from 2 to 8 people. This "even = bipartite, odd = non-bipartite" is the form taken by the general theorem of Cartwright and Harary when it is specialized to the shape of a ring (opposition between neighbors).
+The mathematical core is the structural balance theorem of Cartwright & Harary (1956, Psychological Review). It is the theorem that for a relationship graph joined by liking (+) and hostility (−), "being balanced" is the same as being able to divide everyone into exactly two groups so that everything within a group is + and everything between the groups is − (= splitting into two parts). From this it follows that, for a cycle that is all −, in which "everyone wants to face the opposite way from their neighbors", an even cycle splits into two parts and an odd cycle cannot be made into two parts (frustration). This is because, painting round the cycle opposite, opposite and so on, an odd cycle comes to a contradiction after one round. This was checked with a program from 2 to 8 people. This "even = bipartite, odd = non-bipartite" is the form taken by the general theorem of Cartwright and Harary when it is specialized to the shape of a cycle (opposition between neighbors).
 
 One point needs care: the direction of value. In physics, and in research on networks in which opinions spread, this frustration (not dividing evenly) is treated as a defect that is to be resolved sooner or later (there is a conditional result that in a finite system, given time, it settles into some two factions or into unanimity; Antal et al. 2006). For the same structure, in the reading here, it becomes "a welcome property that prevents deadlock". The opposite value is attached to the same mathematics. So it cannot be read that "the same structure means the same conclusion". The structure is neutral, and good or bad is born only once we decide on a purpose.
 
@@ -1331,7 +1334,7 @@ This reader is made by a division of labor between one human and several AI agen
 4. **Have every claim marked with its certainty and the level of its source.** There is a three-step tag: established fact / metaphorical interpretation / conjecture. The sources listed are those whose original text has been read and confirmed. Those that could be read only as far as the abstract or secondary materials are not listed but kept in the records at hand.
 5. **Check mathematical claims with programs.** It does not stop at citing a theorem; claims that can be checked numerically are confirmed by actually calculating (for example, the breaking of the associative law in the octonions, the preservation of the norm, the actual existence of zero divisors). The scripts are kept, and anyone can run them again.
 6. **Have another AI play "the critic".** A critic is set up separately from the researchers and applies 4 tests. What is the strongest objection? Is only convenient evidence being picked up? Is it generalizing beyond the range of the evidence? Is there a leap of logic? For important judgments, 2 critics are run independently and compared.
-7. **Make public what did not hold as well.** If part of the hypothesis does not hold in the checking, that is written in a conspicuous place ([§7](#7-setting-it-against-empirical-research--what-did-not-hold-and-what-stands)). For turns of phrase likely to be misunderstood, a note is placed in advance, before readers misunderstand ([§8](#8-ways-this-may-be-received)).
+7. **Make public what was ruled out as well.** If part of the hypothesis is ruled out in the checking, that is written in a conspicuous place ([§7](#7-setting-it-against-empirical-research--what-was-ruled-out-and-what-stands)). For turns of phrase likely to be misunderstood, a note is placed in advance, before readers misunderstand ([§8](#8-ways-this-may-be-received)).
 
 <details>
 <summary><strong>More detail — The actual tools (Claude Code / agent-team-workflow)</strong></summary>
@@ -1347,22 +1350,24 @@ This reader is made by a division of labor between one human and several AI agen
 **The testing policy of this reader follows the idea that "understanding is the bottleneck".** In an age when AI can write any amount of text, what gets stuck is not the speed of writing but whether the reading side, human or AI, can really understand. So this reader is tested after the three techniques given by Geoffrey Litt in "Understanding is the new bottleneck for AI-assisted coding" ([reference](https://www.geoffreylitt.com/2026/07/02/understanding-is-the-new-bottleneck.html)). All three have been implemented in a form of this reader's own (the third is not real-time co-editing but takes the form of the "public workbench" described later).
 
 - ✅ **Put the explanation first and adjust the pace with comprehension checks**: The harder the matter, the earlier the background and intuition are given, and each time it is tested whether an AI reader with zero background knowledge, given *only* this page to read, mistakes the main point or the flow. If a mistake appears, it is not the reader that is made smarter but **the page that is corrected**. Publication does not move ahead until it passes.
-- ✅ **Figures you can touch and check (interactive small worlds)**: Beyond reading, figures have been placed that one can touch on the spot to get an intuition of the behavior. They are "multiply, and it turns (the size does not change)" and "the same 2 rotations, but the order changes where it ends up" in [§2](#2-numbers-that-turn--imaginary-numbers-and-then-quaternions), "choose one person, and that person's 3 triples light up" (the Fano plane) in [§4](#4-why-is-7-special--the-largest-number-of-people-for-which-even-division-works), and "non-zero × non-zero = zero (zero divisors) happens only beyond 8" in [§4b](#4b-digging-deeper-into-division--the-four-layers-of-division-works) (where JavaScript does not run, the same content can be read as a short text).
-- ✅ **A shared place where reader and maker lay their views over each other**: The state along the way of laying question over answer (what stands now, what did not hold, what is not yet known) is written inside this reader. Where that "shared workbench" stands now, and the entrance by which you can come in, are put together in [A shared place](#a-shared-place--this-reader-is-on-a-public-workbench) next. It is, however, not real-time co-editing but takes the form of a public, asynchronous workbench.
+- ✅ **Figures you can touch and check (interactive small worlds)**: Beyond reading, figures have been placed that one can touch on the spot to get an intuition of the behavior. They are "multiply, and it turns (the size does not change)" in [§2](#2-numbers-that-turn--imaginary-numbers-and-then-quaternions), "the same 2 rotations, but the order changes where it ends up" in [§3](#3-why-is-3-special--the-smallest-number-of-people-for-which-multiplication-works), "choose one person, and that person's 3 triples light up" (the Fano plane) in [§4](#4-why-is-7-special--the-largest-number-of-people-for-which-even-division-works), and "non-zero × non-zero = zero (zero divisors) happens only beyond 8" in [§4b](#4b-digging-deeper-into-division--the-four-layers-of-division-works) (where JavaScript does not run, the same content can be read as a short text).
+- ✅ **A shared place where reader and maker lay their views over each other**: The state along the way of laying question over answer (what stands now, what was ruled out, what is not yet known) is written inside this reader. Where that "shared workbench" stands now, and the entrance by which you can come in, are put together in [A shared place](#a-shared-place--this-reader-is-on-a-public-workbench) next. It is, however, not real-time co-editing but takes the form of a public, asynchronous workbench.
 
 ### A shared place — this reader is on a public workbench
 
-This reader is not handing out finished conclusions. **It makes public the workbench itself, on which one human (pjdhiro) asks and an AI looks into it and answers.** Which readings stood after looking into them, which did not hold, and what is not yet known are written inside this reader.
+This reader is not handing out finished conclusions. **It makes public the workbench itself, on which one human (pjdhiro) asks and an AI looks into it and answers.** Which readings stood after looking into them, which were ruled out, and what is not yet known are written inside this reader.
 
 "A shared map of the mind" is not an exaggerated phrase. If pjdhiro and the AI are out of step about "what is understood now, and what is still hanging in the air", they cannot make the next move together. So that "present state" is made into a single surface, where it can be seen from outside too.
 
-**What is happening on this surface now** (the detailed content is in [the scoreboard of §7](#7-setting-it-against-empirical-research--what-did-not-hold-and-what-stands)):
+The readings that stand and the readings that were ruled out are put together in [the scoreboard of §7](#7-setting-it-against-empirical-research--what-was-ruled-out-and-what-stands). The questions not yet known are the following three.
 
-- **The reading that stands**: "If one 'chooses' 3 or 7, one can extend while keeping multiplication and division" (the reading as a design principle, v2; under the assumption that matches persons to imaginary directions).
-- **Questions not yet known**: "What in the mind do the real part and the imaginary part correspond to?", "May 'a combination that cannot be resolved' be seen as corresponding to zero divisors?", "Does a tangle begin from 'the third person who is outside the two'?". These are not being solved in a hurry but are being raised while left hanging in the air (= the content of this reader that is "not finished yet").
-- **The reading that did not hold**: The strong reading that "it does not hold unless the number of people is 3 or 7" (teams of 5 and 6 do in fact function).
+- What in the mind do the real part and the imaginary part correspond to?
+- May "a combination that cannot be resolved" be seen as corresponding to zero divisors?
+- Does a tangle begin from "the third person who is outside the two"?
 
-**You, too, can come onto the same surface.** This reader is public, so you can read inside it and check it, and you can also bring your own view. The lightest entrance is to lay your own feeling over the question returned to you after this: "in your own team, have you ever felt that 'it suddenly went round once there were 3 of us' or 'it suddenly turned heavy once we passed 7'?". That becomes the next clue for thinking about the "questions not yet known" above.
+These are not being solved in a hurry but are being raised while left hanging in the air. They are what is meant when this reader says it is "not finished yet".
+
+**You, too, can come onto the same surface.** This reader is public, so you can read inside it and check it, and you can also bring your own view. The lightest entrance is to lay your own feeling over the question returned to you after this: "in your own team, have you ever felt that 'it suddenly ran smoothly once there were 3 of us' or 'it suddenly turned heavy once we passed 7'?". That becomes the next clue for thinking about the three questions above.
 
 ---
 
@@ -1371,14 +1376,14 @@ This reader is not handing out finished conclusions. **It makes public the workb
 
 ## This reader is not finished yet
 
-This reader is not a finished product. **The exploration still continues, and each time there is progress, this page itself is rewritten.** What you read today may have been updated by tomorrow. The dates in [§7](#7-setting-it-against-empirical-research--what-did-not-hold-and-what-stands) and [§9](#9-how-this-reader-is-made--making-the-method-public-so-that-it-can-be-imitated) are the points reached at each time.
+This reader is not a finished product. **The exploration still continues, and each time there is progress, this page itself is rewritten.** What you read today may have been updated by tomorrow. The dates in [§7](#7-setting-it-against-empirical-research--what-was-ruled-out-and-what-stands) and [§9](#9-how-this-reader-is-made--making-the-method-public-so-that-it-can-be-imitated) are the points reached at each time.
 
 This reader is connected with two independent inquiries.
 
 - **[What Is Consciousness](https://uminomae.github.io/project-design-theory/as/?lang=en)**: digs into "what is consciousness?" from the supposition about the signals of survival and trust.
 - **[What Is Creation](https://uminomae.github.io/project-design-theory/cs/?lang=en)**: looks into the process of creation across 30 academic fields.
 
-Finally, a question is returned to you who have read this. <strong>In your own teams and relationships, have you ever felt that "it suddenly went round well once there were 3 of us" or that "it suddenly turned heavy once we passed 7"?</strong> That feeling may be the same thing as the structure this reader is looking for, or it may have an entirely different reason. Either way, for this exploration it is the next clue.
+Finally, a question is returned to you who have read this. <strong>In your own teams and relationships, have you ever felt that "it suddenly ran smoothly once there were 3 of us" or that "it suddenly turned heavy once we passed 7"?</strong> That feeling may be the same thing as the structure this reader is looking for, or it may have an entirely different reason. Either way, for this exploration it is the next clue.
 
 ## References
 
