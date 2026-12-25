@@ -1,3 +1,34 @@
+<details class="msw-word" data-yomi="ないはつてきどうき" data-updated="2026-12-25" data-page="25" data-page-title="内発的動機の誤解を、欠けの駆動で解く" data-rows="6" data-basis="12"><summary><span class="msw-head">「内発的動機」の受け取られ方<span class="msw-meta">内発的動機の誤解を、欠けの駆動で解く・6 段階・最終更新 2026-12-25</span></span></summary>
+
+<div id="msw-word-intrinsic-motivation" data-peek-title="「内発的動機」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="intrinsic-motivation-misreadings.html">内発的動機の誤解を、欠けの駆動で解く</a>」</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 「内発的動機」の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-self-protective-other" data-peek-remote data-peek-mark="sf-sp-oth-1">1 分かれば思うように動かせる</a>・<a href="stage-descriptions.html#sf-self-protective-other" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a></li></ul> | <ul class="cell-list"><li>仕事を愛せという求めは、報酬を増やさずに働かせるための手に聞こえるのかもしれない</li><li>本当の動機を聞かれることは、弱みを握られることに感じられるのかもしれない</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-conf-oth-4">8 人に認められることにかかる値打ち</a></li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-conformist-rules" data-peek-remote data-peek-mark="sf-conf-rules">15 規則を問わずに従う</a></li></ul> | <ul class="cell-list"><li>良い働き手が持つはずの、正しいほうの動機として受け取られるのかもしれない</li><li>お金や家族のために働くとは、言いにくくなるのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-expert-other" data-peek-remote data-peek-mark="sf-ex-oth-3">7 意見を足して上に立つ</a></li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-expert-rules" data-peek-remote data-peek-mark="sf-ex-right">15 物事を正しくする</a></li></ul> | <ul class="cell-list"><li>動機の正しいあり方として受け取られるのかもしれない</li><li>自分の基準に届かない人は、動機の足りない人に見えるのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-achiever-other" data-peek-remote data-peek-mark="sf-ach-like-me">3 人にも自分のようであってほしい</a>・<a href="stage-descriptions.html#sf-achiever-other" data-peek-remote data-peek-mark="sf-ach-self-1">4 自分の内を省みる</a></li></ul> | <ul class="cell-list"><li>自分から伸び、成果を出す人の動き方として受け取られるのかもしれない</li><li>みなが自分のように動けばよい、という話になりやすいのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-pluralist-other" data-peek-remote data-peek-mark="sf-pl-oth-3">5 裁くことが少なくなる</a>・<a href="stage-descriptions.html#sf-pluralist-other" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a></li></ul> | <ul class="cell-list"><li>人の数だけある動機の、一つの名前として受け取られるのかもしれない</li><li>どの動機が良いかを決めることに、ためらいが出るのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-strategist-other" data-peek-remote data-peek-mark="sf-st-oth-2">2 加害者でも被害者でもありうる</a>・<a href="stage-descriptions.html#sf-strategist-other" data-peek-remote data-peek-mark="sf-st-oth-7">12 相手の自律を認める</a></li></ul> | <ul class="cell-list"><li>自分の中にも、成長の向きと保身の向きの両方があるものとして受け取られるのかもしれない</li><li>いま動いている動機から始めて、それをどう生かすかに目が向くのかもしれない</li></ul> |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、人をどう見るか、正しさをどう分けるかに触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠を「内発的動機」の語に当てた Claude の推測です。
+
+原典は、段階ごとに「内発的動機」という語がどう受け取られるかを書いたものではありません。
+
+</details>
+
+</div>
+
+</details>
+
 <details class="msw-word" data-yomi="かいぎ" data-updated="2026-12-24" data-page="19" data-page-title="会議とは" data-rows="8" data-basis="21"><summary><span class="msw-head">「会議」の受け取られ方<span class="msw-meta">会議とは・8 段階・最終更新 2026-12-24</span></span></summary>
 
 <div id="msw-word-meeting" data-peek-title="「会議」の受け取られ方">
@@ -595,37 +626,6 @@
 <details class="msw-notes"><summary>この表について</summary>
 
 根拠の列は、クック＝グロイター（2013 年）の段階ごとの記述のうち、規則や正しさと、統制と不確かさの記述から選んだものです。推測の列は、物事を見る枠を人から渡されたときに、それが何として受け取られそうかを、同じ行の根拠から Claude が推測したものです。著者が、枠組みの受け取られ方について書いたものではありません。一つの段階の中にも、いくつもの受け取り方がありえます。衝動の段階は、枠を受け取ることに結びつけられる記述を選べなかったので、行を置いていません。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
-
-</details>
-
-</div>
-
-</details>
-
-<details class="msw-word" data-yomi="ないはつてきどうき" data-updated="2026-12-23" data-page="25" data-page-title="内発的動機の誤解を、欠けの駆動で解く" data-rows="6" data-basis="12"><summary><span class="msw-head">「内発的動機」の受け取られ方<span class="msw-meta">内発的動機の誤解を、欠けの駆動で解く・6 段階・最終更新 2026-12-23</span></span></summary>
-
-<div id="msw-word-intrinsic-motivation" data-peek-title="「内発的動機」の受け取られ方">
-
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="intrinsic-motivation-misreadings.html">内発的動機の誤解を、欠けの駆動で解く</a>」</p>
-
-<div class="tablefit ks-stack">
-
-| 段階 | 根拠にした原典の記述（番号と見出し） | 「内発的動機」の受け取られ方（推測） |
-|---|---|---|
-| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-self-protective-other" data-peek-remote data-peek-mark="sf-sp-oth-1">1 分かれば思うように動かせる</a>・<a href="stage-descriptions.html#sf-self-protective-other" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a></li></ul> | <ul class="cell-list"><li>仕事を愛せという求めは、報酬を増やさずに働かせるための手に聞こえるのかもしれない</li><li>本当の動機を聞かれることは、弱みを握られることに感じられるのかもしれない</li></ul> |
-| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-conf-oth-4">8 人に認められることにかかる値打ち</a></li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-conformist-rules" data-peek-remote data-peek-mark="sf-conf-rules">15 規則を問わずに従う</a></li></ul> | <ul class="cell-list"><li>良い働き手が持つはずの、正しいほうの動機として受け取られるのかもしれない</li><li>お金や家族のために働くとは、言いにくくなるのかもしれない</li></ul> |
-| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-expert-other" data-peek-remote data-peek-mark="sf-ex-oth-3">7 意見を足して上に立つ</a></li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-expert-rules" data-peek-remote data-peek-mark="sf-ex-right">15 物事を正しくする</a></li></ul> | <ul class="cell-list"><li>動機の正しいあり方として受け取られるのかもしれない</li><li>自分の基準に届かない人は、動機の足りない人に見えるのかもしれない</li></ul> |
-| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-achiever-other" data-peek-remote data-peek-mark="sf-ach-like-me">3 人にも自分のようであってほしい</a>・<a href="stage-descriptions.html#sf-achiever-other" data-peek-remote data-peek-mark="sf-ach-self-1">4 自分の内を省みる</a></li></ul> | <ul class="cell-list"><li>自分から伸び、成果を出す人の動き方として受け取られるのかもしれない</li><li>みなが自分のように動けばよい、という話になりやすいのかもしれない</li></ul> |
-| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-pluralist-other" data-peek-remote data-peek-mark="sf-pl-oth-3">5 裁くことが少なくなる</a>・<a href="stage-descriptions.html#sf-pluralist-other" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a></li></ul> | <ul class="cell-list"><li>人の数だけある動機の、一つの名前として受け取られるのかもしれない</li><li>どの動機が良いかを決めることに、ためらいが出るのかもしれない</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-strategist-other" data-peek-remote data-peek-mark="sf-st-oth-2">2 加害者でも被害者でもありうる</a>・<a href="stage-descriptions.html#sf-strategist-other" data-peek-remote data-peek-mark="sf-st-oth-7">12 相手の自律を認める</a></li></ul> | <ul class="cell-list"><li>自分の中にも、成長の向きと保身の向きの両方があるものとして受け取られるのかもしれない</li><li>いま動いている動機から始めて、それをどう生かすかに目が向くのかもしれない</li></ul> |
-
-</div>
-
-<details class="msw-notes"><summary>この表について</summary>
-
-根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、人をどう見るか、正しさをどう分けるかに触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠を「内発的動機」の語に当てた Claude の推測です。
-
-原典は、段階ごとに「内発的動機」という語がどう受け取られるかを書いたものではありません。内発的動機に良し悪しが付くことを調べた研究（クォンら、2023 年）も、発達の段階は調べていません（要旨で見た範囲）。
 
 </details>
 

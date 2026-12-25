@@ -317,9 +317,9 @@ pjdhiro は、出来事を、リソのエニアグラムの 81 の状況と照�
 
 エニアグラムに近い九つの型の模型と、パーソナリティ障害の関わりを、数で調べた研究があります。パーソナリティ障害と診断された外来の 117 人では、九つの気質の型のどれもが、少なくとも一つの障害の得点（障害ごとの該当項目の合計）と有意に相関しました（ユルマズたち 2016 年。型の模型は、著者たちがエニアグラムから組み直したもの）。自己申告で精神疾患の無い 203 人では、型と、障害ごとに特有とされる信念との関わりが、組み合わせによって違う向きに出ました。たとえば正準相関の第一関数では、主に型 3・8、次いで型 5 が、境界性と依存性の信念とは逆の向きに、シゾイドの信念とは同じ向きに関わりました（アクチャたち 2024 年）。
 
-対応を確かめる研究は、まだ少ないです。型の測り方についても、104 の独立した標本を見たレビューは、信頼性と妥当性の証拠をまだらと評価しています（フックたち 2021 年）。このページでは、エニアグラムを、診断のためでなく、心の概念を人と分け合う枠として使っています。
+対応を確かめる研究は、まだ少ないです。型の測り方についても、研究の総説は、質問紙の信頼性はほどほどにあるが、妥当性にはまだ慎重でいるべきだ、とまとめています（サットン 2012 年）。このページでは、エニアグラムを、診断のためでなく、心の概念を人と分け合う枠として使っています。
 
-出典：[Yilmaz, Gencer, Unal, Palanci, Kandemir, Selcuk & Aydemir (2016)](https://doi.org/10.5350/DAJPN2016290102) *Düşünen Adam The Journal of Psychiatry and Neurological Sciences* 29(1):15–28（[雑誌の公開の PDF](https://dusunenadamdergisi.org/storage/upload/pdfs/1585659367-en.pdf) で確認。対象と得点の出し方は Method pp.17–18・Table 1 p.18・結論 p.25・エニアグラムから組み直したことは文献 11 p.26）／[Akça, Ilgın, Şahin Çam & Yanartaş (2024)](https://doi.org/10.5455/pbs.20240923031422) *Psychiatry and Behavioral Sciences* 14(4):132–139（出版社の公開の PDF で確認。要旨 p.132、対象の選び方は Method、正準相関の第一関数 pp.135–136、自己申告による除外を限界に挙げるのは p.138）／[Hook, Hall, Davis, Van Tongeren & Conner (2021)](https://doi.org/10.1002/jclp.23097) *Journal of Clinical Psychology* 77(4):865–883（104 の標本と、証拠がまだらという評価は [PubMed の要旨](https://pubmed.ncbi.nlm.nih.gov/33332604/)で確認。エニアグラムの読み物で、出版社の版の PDF の写しも見ている。要旨 p.1）
+出典：[Yilmaz, Gencer, Unal, Palanci, Kandemir, Selcuk & Aydemir (2016)](https://doi.org/10.5350/DAJPN2016290102) *Düşünen Adam The Journal of Psychiatry and Neurological Sciences* 29(1):15–28（[雑誌の公開の PDF](https://dusunenadamdergisi.org/storage/upload/pdfs/1585659367-en.pdf) で確認。対象と得点の出し方は Method pp.17–18・Table 1 p.18・結論 p.25・エニアグラムから組み直したことは文献 11 p.26）／[Akça, Ilgın, Şahin Çam & Yanartaş (2024)](https://doi.org/10.5455/pbs.20240923031422) *Psychiatry and Behavioral Sciences* 14(4):132–139（出版社の公開の PDF で確認。要旨 p.132、対象の選び方は Method、正準相関の第一関数 pp.135–136、自己申告による除外を限界に挙げるのは p.138）／[Sutton (2012)](https://repository.mmu.ac.uk/articles/journal_contribution/But_Is_It_Real_A_Review_of_Research_on_Enneagram/32436168) *Enneagram Journal* 5:5–20（大学の機関リポジトリの著者稿で本文を確認。稿の p.10）
 
 </details>
 
@@ -380,7 +380,7 @@ ICD-11 のパーソナリティ障害の分類を紹介した論文は、次の�
 
 <details><summary>出典</summary>
 
-原典は、ほかの読み物で本文を確かめたものを引いています。型を守りの型とする説明＝アレクサンダーとシュニプケの解説・Hook et al. (2021)／下がると防衛的になり、上がると囚われがゆるむ＝The Enneagram Institute「How the Enneagram System Works」の「The Levels of Development」の節（この二つは、上のカードの「エニアグラムとは」に訳と出典）／レベルは日ごと刻々と上下する＝Riso & Hudson (1996) 第 13 章 p.421（「恐れの種類とは」に出典）
+原典は、ほかの読み物で本文を確かめたものを引いています。型を守りの型とする説明＝アレクサンダーとシュニプケの解説／下がると防衛的になり、上がると囚われがゆるむ＝The Enneagram Institute「How the Enneagram System Works」の「The Levels of Development」の節（この二つは、上のカードの「エニアグラムとは」に訳と出典）／レベルは日ごと刻々と上下する＝Riso & Hudson (1996) 第 13 章 p.421（「恐れの種類とは」に出典）
 
 </details>
 
@@ -480,13 +480,13 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
 何があると耐えられるかを、いくつかの研究が扱っています。
 
 - **苦痛耐性**：嫌な状態に耐えられると感じる力と、実際に耐える振る舞いの二つで捉えます。耐性は、学んできたこと、体のなりたち、環境のストレスに左右されうる、と見込んでいます。ただし、これはこれから確かめる問いとして出されています（Zvolensky ら 2010）
-- **レジリエンス**：深刻な脅威があっても、よい適応に至る現象です。それは特別なものではなく、人に普通にある適応の働きから生まれる、と書きます。支えになるものに、気にかけてくれる大人とのつながりや、自分を調えるスキルを挙げます（Masten 2001。子どもの発達の研究）
+- **レジリエンス**：働きや存続や発達を脅かす難題に、うまく適応していく力です。それは特別なものではなく、おもに普通の過程から生まれる、と書きます。支えになるものに、気にかけてくれる大人との近い関係や、自分を調えるスキルを挙げます（Masten 2025。子どもの発達の研究）
 - **愛着**：安心してつながっている人は、ストレスのときにも比較的乱れにくく、苦しさから早く立ち直る、と書きます（Mikulincer と Shaver 2012）
 - **回復**：負荷のあとの回復が不完全なまま続くことが、慢性の不調への大事な道筋になる、と書きます（Geurts と Sonnentag 2006。産業保健の研究）
 
 このページでは、耐性に重なる事柄（自他の境・体力や体調・回復の機会など）を、これらと重ねて見ています。同じものではありません。
 
-出典：[Zvolensky, Vujanovic, Bernstein & Leyro (2010)](https://doi.org/10.1177/0963721410388642) *Current Directions in Psychological Science* 19(6):406–410（[PMC7978414](https://pmc.ncbi.nlm.nih.gov/articles/PMC7978414/) の著者稿で本文を確認。節「Theoretical Framework」と「Developmental origins and processes」）／[Masten (2001)](https://doi.org/10.1037/0003-066X.56.3.227) *American Psychologist* 56(3):227–238（回復が人に普通にある適応の働きから生まれることは [PubMed の要旨](https://pubmed.ncbi.nlm.nih.gov/11315249/)で確認。定義と支えの例は、第三者が上げた誌面の写しの p.228・p.234 で見た。出版社の版と正当な公開の写しは取れず、誌面での照合はできていない〔2026-12-12〕）／[Mikulincer & Shaver (2012)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3266769/) *World Psychiatry* 11(1):11–15（PMC の本文で確認。節「The healing effects of attachment security」）／[Geurts & Sonnentag (2006)](https://www.sjweh.fi/article/1053) *Scandinavian Journal of Work, Environment & Health* 32(6):482–492（誌の公開版で本文を確認。要旨と p.483）
+出典：[Zvolensky, Vujanovic, Bernstein & Leyro (2010)](https://doi.org/10.1177/0963721410388642) *Current Directions in Psychological Science* 19(6):406–410（[PMC7978414](https://pmc.ncbi.nlm.nih.gov/articles/PMC7978414/) の著者稿で本文を確認。節「Theoretical Framework」と「Developmental origins and processes」）／Masten, A. S. (2025) *Ordinary Magic: Resilience in Development* 2nd ed. New York: Guilford Press（[出版社が公開している序文と第 1 章](https://guilford.com/excerpts/masten_preface_ch1.pdf?t=1)で本文を確認。普通の過程から生まれることと支えの例 p.8・定義 p.11）／[Mikulincer & Shaver (2012)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3266769/) *World Psychiatry* 11(1):11–15（PMC の本文で確認。節「The healing effects of attachment security」）／[Geurts & Sonnentag (2006)](https://www.sjweh.fi/article/1053) *Scandinavian Journal of Work, Environment & Health* 32(6):482–492（誌の公開版で本文を確認。要旨と p.483）
 
 </details>
 

@@ -22,7 +22,7 @@
 </a>
 <a class="uml-link" href="#強みと囚われ" aria-label="性質「囚われ」の章へ"><title>性質「囚われ」の章へ</title>
 <rect class="uml-link__hit" x="656.0" y="377" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="668.0" y="411" font-size="19" text-anchor="start" fill="#0f172a">囚われ = 痛みから自分を守る防衛</text>
+<text class="uml-link__name" x="668.0" y="411" font-size="19" text-anchor="start" fill="#0f172a">囚われ = 痛みに対処するやり方</text>
 </a>
 <a class="uml-link" href="#型の中の健全さの九つのレベル" aria-label="性質「型の中」の章へ"><title>性質「型の中」の章へ</title>
 <rect class="uml-link__hit" x="656.0" y="433" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
@@ -86,9 +86,9 @@
 <text class="uml-link__name" x="550.0" y="753" font-size="17" text-anchor="middle" fill="#0f172a">エニアグラム研究所</text>
 </a>
 <line x1="840.0" y1="684" x2="840.0" y2="718" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#過程の記号から心の型へ" aria-label="「研究のレビュー」の章へ"><title>「研究のレビュー」の章へ</title>
+<a class="uml-link" href="#過程の記号から心の型へ" aria-label="「アレクサンダーとシュニプケ」の章へ"><title>「アレクサンダーとシュニプケ」の章へ</title>
 <rect x="710.0" y="718" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="840.0" y="753" font-size="17" text-anchor="middle" fill="#0f172a">研究のレビュー</text>
+<text class="uml-link__name" x="840.0" y="753" font-size="17" text-anchor="middle" fill="#0f172a">アレクサンダーとシュニプケ</text>
 </a>
 <line x1="1130.0" y1="684" x2="1130.0" y2="718" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#過程の記号から心の型へ" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>

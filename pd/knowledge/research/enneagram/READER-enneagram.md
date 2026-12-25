@@ -3,7 +3,7 @@
 <div class="reader-lead glow-card" id="en-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いに Claude が原典を調べて答え、エニアグラムという性格の類型を解説しています。</p>
 <p>問い：エニアグラムは、性格をどう描く類型なのでしょうか。</p>
-<p>今のところの答え：人の性格を九つの型で描き、型ごとに強みと、痛みから自分を守る囚われを置く類型で、型の中には健全さのレベルがあります。</p>
+<p>今のところの答え：人の性格を九つの型で描き、型ごとに強みと、痛みに対処するやり方としての囚われを置く類型で、型の中には健全さのレベルがあります。</p>
 <p>骨格：一旦の定義を先に置き、心の守り方の型としての書かれ方と来歴、研究が確かめたこと、パーソナリティ障害との似かた、健全さのレベルを見ていきます。</p>
 </div>
 
@@ -12,12 +12,12 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>エニアグラムは、性格をどう描く類型なのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-エニアグラムは、人の性格を九つの型で描く類型です。研究のレビューは、どの型も「強み」と「囚われ」で言い表せ、囚われは感情の痛みから自分を守る防衛の仕組みだ、という説明を引いています。そのためレビューは、エニアグラムを、精神分析の流れを汲む、性格構造と成長の理論に近いと見ています。リソとハドソンは、型の中に健全さの九つのレベルを置きました。パーソナリティ障害の型と対応させる見方はナランホのころからあり、数で調べた研究もわずかにあります。ただし、対応は一対一ではなく、研究の証拠はまだらと評価されています。
+エニアグラムは、人の性格を九つの型で描く類型です。どの型にも、根の恐れと根の願いがあり、強みと「囚われ」があります。エニアグラム研究所は、囚われを、失ったつながりの痛みに、感情の面で対処するやり方だと説明しています。リソとハドソンは、型の中に健全さの九つのレベルを置きました。パーソナリティ障害の型と対応させる見方はナランホのころからあり、数で調べた研究もわずかにあります。ただし、対応は一対一ではなく、確かめた研究はまだ少ないです。
 </div>
 <!--UML:class エニアグラム-->
 <!--UML:attr 描くもの | 性格を九つの型で-->
 <!--UML:attr 型ごとの中身 | 強みと囚われ-->
-<!--UML:attr 囚われ | 痛みから自分を守る防衛-->
+<!--UML:attr 囚われ | 痛みに対処するやり方-->
 <!--UML:attr 型の中 | 健全さの九つのレベル-->
 
 <!--FIGURE:enneagram-definition-->
@@ -28,9 +28,9 @@
 
 | 項目 | 中身 |
 |---|---|
-| このページの一旦の定義 | 人の性格を九つの型で描き、型ごとに根の恐れと根の願い、強みと囚われ（防衛の仕組み）、健全さのレベルを置く類型 |
+| このページの一旦の定義 | 人の性格を九つの型で描き、型ごとに根の恐れと根の願い、強みと囚われ（痛みに対処するやり方）、健全さのレベルを置く類型 |
 | 型の中身 | 九つの型のそれぞれに、根の恐れと根の願いがある（アレクサンダーとシュニプケ）。型ごとに、健全・通常・不健全の九つのレベルがある（エニアグラム研究所） |
-| 研究の評価 | 104 の独立した標本を見たレビューは、信頼性と妥当性の証拠をまだらと評価した。レビューが見た研究には、九つの型を人の得点のまとまりから導いたものは無かった |
+| 研究の評価 | 研究の総説（サットン、2012 年）は、型を測る質問紙の信頼性はほどほどにあるが、妥当性にはまだ慎重でいるべきだ、と書いている。中心・翼・下位型については、はっきりした研究がまだ無い |
 | パーソナリティ障害との似かた | 型が不健全なときに一つのパーソナリティ障害に当たる、という見方がある。九つの型の尺度の得点と、障害ごとの面接の得点の相関を測った研究では、どの型の得点も少なくとも一つの障害の得点と相関した |
 | このページの視点 | pjdhiro にとって、心理の概念を人と分け合うのに実践でいちばん役に立ったのは、リソのエニアグラムだった。型ごとの健全さの九つの段階を、どのくらい不健全か、健全へ向かう経過とゴールを見るのに使ってきた |
 
@@ -43,7 +43,7 @@
 <!--CP:definition-->
 <!--OPEN-->
 
-このページは、エニアグラムを、人の性格を九つの型で描き、型ごとに根の恐れと根の願い、強みと囚われ（防衛の仕組み）、健全さのレベルを置く類型、と一旦置きます。型を測る研究の証拠はまだらで、パーソナリティ障害の型との対応も一対一ではありません。
+このページは、エニアグラムを、人の性格を九つの型で描き、型ごとに根の恐れと根の願い、強みと囚われ（痛みに対処するやり方）、健全さのレベルを置く類型、と一旦置きます。型を確かめた研究はまだ限られていて、パーソナリティ障害の型との対応も一対一ではありません。
 <!--UML:general 性格の類型 | 九つの型で描く-->
 
 ## エニアグラムは、心の守り方の型として書かれてきた
@@ -66,13 +66,12 @@
 | ナランホ『性格と神経症』（1994 年）の序章 | 九つの性格構造のあいだの関係を地図にする、伝統的な幾何の構造。その型を「エニア・タイプ」と呼び、知られた臨床の症候群と重ねる |
 | パーマー（本人の公式の頁） | 九つの型は、それぞれ独特の、習慣になった注意の焦点（認知と感情の習慣）。内なる観察者が無ければ、また一つの性格類型論にすぎない |
 | エニアグラム研究所（リソとハドソンが開いた研究所の公式の頁） | 九つの人格の型を、三つのセンターに 3×3 に並べたもの。健全さのレベルが無ければ、九つの離れた範疇の「水平の」組に縮む（研究所の頁は、ウィルバーの指摘として書いている） |
-| フックたちのレビュー（2021 年） | どの型も強みと囚われで言い表せる。性格構造と成長の理論に近い（下の「強みと囚われ」） |
 | アレクサンダーとシュニプケ（2020 年） | 九つの型それぞれに、根の恐れと根の願いがある（下の「根の恐れと根の願い」） |
 
 </div>
 
 並べてみると、ウスペンスキーの記録では、エニアグラムは人の性格の型でなく、物や現象を過程として表す記号として言われています。エニアグラム研究所の頁は、この記号と、人格の型の体系とを分けて書き、型の体系を最初に組み上げたのはイチャーソで、グルジエフは記号にかかわる性格理解の体系を何も教えなかった、としています。イチャーソ以後の言い方は、心の過程の地図・性格構造・注意の習慣・型ごとの恐れと願いと、人の心の側に寄っていくように見えます（このページの読み）。このページの一旦の定義は、[エニアグラムを、一旦どう定義するか](#エニアグラムを一旦どう定義するか)にあります。
-<!--UML:genset 言い方 | グルジエフ・イチャーソ・ナランホ・パーマー・エニアグラム研究所・研究のレビュー・このサイトの一旦の定義 | このサイトの一旦の定義-->
+<!--UML:genset 言い方 | グルジエフ・イチャーソ・ナランホ・パーマー・エニアグラム研究所・アレクサンダーとシュニプケ・このサイトの一旦の定義 | このサイトの一旦の定義-->
 <!--UML:constraint 過程の記号と人格の型の体系を、同じものと読まない-->
 
 <details><summary>詳しく — 原文の鍵の文</summary>
@@ -87,13 +86,15 @@
 
 <details><summary>出典</summary>
 
-出典：Ouspensky, P. D. (1950) *In Search of the Miraculous: Fragments of an Unknown Teaching*. London: Routledge & Kegan Paul（初版は 1949 年、New York。[インド電子図書館がデリー大学の蔵書を走査した写し（Internet Archive）](https://archive.org/details/dli.ernet.5892)で本文照合済。第 14 章 pp.285–294）／アリカの学校「[The Enneagram](https://www.arica.org/the-enneagram)」（イチャーソの財団の公式の頁。頁の本文で照合済。頁はイチャーソの本から引いているが、本の頁は示していない）／Naranjo, C. (1994) *Character and Neurosis: An Integrative View*. Gateways/IDHHB の序章「By Way of Introduction」（[ナランホの公式サイトの PDF](https://www.claudionaranjo.net/pdf_files/personality/character_neurosis_intro_english.pdf)で本文照合済。pp.13・17）／Helen Palmer「[Focus of Attention](https://helenpalmer.com/focus-of-attention/)」（本人の公式の頁。本文照合済）／The Enneagram Institute「[How the Enneagram System Works](https://www.enneagraminstitute.com/how-the-enneagram-system-works/)」「[The Traditional Enneagram](https://www.enneagraminstitute.com/the-traditional-enneagram/)」（研究所の公式の頁。本文照合済）。フックたちとアレクサンダーとシュニプケの出典は、この章の終わりの出典の畳みにあります。訳は Claude。
+出典：Ouspensky, P. D. (1950) *In Search of the Miraculous: Fragments of an Unknown Teaching*. London: Routledge & Kegan Paul（初版は 1949 年、New York。[インド電子図書館がデリー大学の蔵書を走査した写し（Internet Archive）](https://archive.org/details/dli.ernet.5892)で本文照合済。第 14 章 pp.285–294）／アリカの学校「[The Enneagram](https://www.arica.org/the-enneagram)」（イチャーソの財団の公式の頁。頁の本文で照合済。頁はイチャーソの本から引いているが、本の頁は示していない）／Naranjo, C. (1994) *Character and Neurosis: An Integrative View*. Gateways/IDHHB の序章「By Way of Introduction」（[ナランホの公式サイトの PDF](https://www.claudionaranjo.net/pdf_files/personality/character_neurosis_intro_english.pdf)で本文照合済。pp.13・17）／Helen Palmer「[Focus of Attention](https://helenpalmer.com/focus-of-attention/)」（本人の公式の頁。本文照合済）／The Enneagram Institute「[How the Enneagram System Works](https://www.enneagraminstitute.com/how-the-enneagram-system-works/)」「[The Traditional Enneagram](https://www.enneagraminstitute.com/the-traditional-enneagram/)」（研究所の公式の頁。本文照合済）。アレクサンダーとシュニプケの出典は、この章の終わりの出典の畳みにあります。訳は Claude。
 
 </details>
 
 ### 強みと囚われ
 
-エニアグラムの研究を集めたフックたちのレビューは、九つの型のどれもが、「強み」と「囚われ（passion）」の二つで言い表せると書いています。レビューが引くローア（1990）の説明では、囚われは、周りと効率よく関わりながら、感情の痛みから自分を守るために築かれた防衛の仕組みです。そのためレビューは、エニアグラムを、動かない特性の理論や類型というより、精神分析の流れを汲む、性格構造と成長の理論に近い、と見ています。
+エニアグラム研究所の頁は、イチャーソの体系を、型ごとの「徳（Virtue）」と「囚われ（Passion）」の組で説明しています。徳は、その型の良い所の焦点と見ることができる、とあります。囚われは、自分の本質とのつながりを失った痛みに、自我が感情の面で対処するやり方です。一時は効くものの、結局は見当の違ったやり方だ、とも書いています。
+
+ナランホは『性格と神経症』の序章で、性格の芯を二つの面で描いています。動機の面にあるのが囚われ（passion）で、認知のかたよりの面にあるのが固着（fixation）です。このページの「強み」は、徳を指しています。
 
 ### 根の恐れと根の願い
 
@@ -120,7 +121,7 @@
 
 <details><summary>出典</summary>
 
-出典：[Hook, Hall, Davis, Van Tongeren & Conner (2021)](https://doi.org/10.1002/jclp.23097) *Journal of Clinical Psychology* 77(4):865–883（出版社の版の PDF の写しで確認。上げた人は未確認。頁は早期公開の版の 1–19 頁による。強みと囚われ p.3・性格構造と成長の理論 p.5）／[Alexander & Schnipke (2020)](https://doi.org/10.1176/appi.ajp-rj.2020.150301) *The American Journal of Psychiatry Residents' Journal* 15(3):2–5（[Wayback に残る出版社の PDF の写し](https://web.archive.org/web/20210416115858/https://psychiatryonline.org/doi/pdf/10.1176/appi.ajp-rj.2020.150301)で確認。型の恐れと願いの表 Table 1 p.3・ストレスと安心 p.2）
+出典：The Enneagram Institute「[The Traditional Enneagram](https://www.enneagraminstitute.com/the-traditional-enneagram)」（頁の本文で照合済。徳と囚われの節）／[Naranjo (1994)](https://www.claudionaranjo.net/pdf_files/personality/character_neurosis_intro_english.pdf) の序章（書誌は上の「過程の記号から、心の型へ」の出典。性格の芯の二つの面）／[Alexander & Schnipke (2020)](https://doi.org/10.1176/appi.ajp-rj.2020.150301) *The American Journal of Psychiatry Residents' Journal* 15(3):2–5（[Wayback に残る出版社の PDF の写し](https://web.archive.org/web/20210416115858/https://psychiatryonline.org/doi/pdf/10.1176/appi.ajp-rj.2020.150301)で確認。型の恐れと願いの表 Table 1 p.3・ストレスと安心 p.2）
 
 </details>
 
@@ -131,11 +132,11 @@
 
 エニアグラムは、どのようにして今の心理学の言葉で語られるようになったのでしょうか。
 
-フックたちのレビューによると、流れは次のとおりです。
+アレクサンダーとシュニプケの解説と、エニアグラム研究所の頁によると、流れは次のとおりです。
 
-- **1950 年代**：チリでアリカの学校を開いたオスカー・イチャーソが、エニアグラムの洞察を現代の心理学に組み込みはじめ、人の変容の教えの一部として、型ごとの健全な心の動きと不健全な心の動きを描いた。
-- **1969〜1970 年**：チリの精神科医クラウディオ・ナランホがそれを学んだ。その後の数年で、型を西洋の心理学の言葉に訳し、現代の診断の基準や、精神分析の性格構造の理論と結びつけた。
-- **1980 年代から**：リソ（1987 年）たちが本として出し、リソとハドソンも、型と現代の心理学の理論をつなぐ仕事を続けた。
+- **20 世紀の半ば**：正確な起こりは、たどるのが難しい。基本の要素をまとめたのは、南米のオスカー・イチャーソだった。
+- **1970 年**：クラウディオ・ナランホやジョン・リリーたちが、チリのアリカへ行き、イチャーソに学んだ。
+- **1970 年代の初め**：ナランホとリリーが、この体系を手直しして米国に紹介した。二人は、性格を描く値打ちと、自分たちが受けた精神分析の訓練とのつながりを認めた。
 
 「エニアグラム」という語そのものは、図形の名として先にありました。英語の辞書『メリアム＝ウェブスター』は、enneagram の意味を二つに分けています。一つは、九つの点をもつ正則な幾何の図形で、もう一つは、円の中の九つの点の星形にもとづいて人格の型を分ける体系です。最も早い用例は 1851 年で、図形の意味だとしています。辞書『Dictionary.com』は、語を ennea-（九）と -gram に分けています。
 
@@ -145,13 +146,7 @@
 
 <details><summary>出典</summary>
 
-出典：「[enneagram](https://web.archive.org/web/20260520024812/https://www.merriam-webster.com/dictionary/enneagram)」、*Merriam-Webster Dictionary*（Internet Archive に残る 2026 年 5 月の写しで本文照合済。語源の詳しい欄は有料の版にだけあり、開いていない）／「[enneagram](https://web.archive.org/web/20240915203415/https://www.dictionary.com/browse/enneagram)」、*Dictionary.com*（Internet Archive に残る 2024 年 9 月の写しで本文照合済）／ウスペンスキー・ナランホ・エニアグラム研究所の出典は、[過程の記号から、心の型へ](#en-sayings)の出典の畳みにあります。1851 年の用例が誰の文献かは、無料の辞書の頁に無く、確かめていません。
-
-</details>
-
-<details><summary>出典</summary>
-
-出典：[Hook et al. (2021)](https://doi.org/10.1002/jclp.23097)（出版社の版の PDF の写しで確認。上げた人は未確認。来歴 p.2）
+出典：「[enneagram](https://web.archive.org/web/20260520024812/https://www.merriam-webster.com/dictionary/enneagram)」、*Merriam-Webster Dictionary*（Internet Archive に残る 2026 年 5 月の写しで本文照合済。語源の詳しい欄は有料の版にだけあり、開いていない）／「[enneagram](https://web.archive.org/web/20240915203415/https://www.dictionary.com/browse/enneagram)」、*Dictionary.com*（Internet Archive に残る 2024 年 9 月の写しで本文照合済）／ウスペンスキー・ナランホ・エニアグラム研究所の出典は、[過程の記号から、心の型へ](#en-sayings)の出典の畳みにあります／来歴の三つの箇条＝[Alexander & Schnipke (2020)](https://doi.org/10.1176/appi.ajp-rj.2020.150301)（書誌と写しは「[根の恐れと根の願い](#根の恐れと根の願い)」の下の出典の畳み。p.2）と、The Enneagram Institute「[The Traditional Enneagram](https://www.enneagraminstitute.com/the-traditional-enneagram)」（頁の本文で照合済）。1851 年の用例が誰の文献かは、無料の辞書の頁に無く、確かめていません。
 
 </details>
 
@@ -183,15 +178,16 @@
 
 エニアグラムの型は、測って確かめられてきたのでしょうか。
 
-### 信頼性と妥当性は、まだら
+### 信頼性はほどほど、妥当性はまだ慎重に
 
-フックたちのレビューは、104 の独立した標本を見て、信頼性と妥当性の証拠をまだらだと評価しました。
+サットンの総説（2012 年）は、型を測る質問紙について、信頼性はほどほどにあるが、妥当性にはまだ慎重でいるべきだ、とまとめています。別の時に答えても同じ結果は出やすいが、それが本当にその人の型だという保証は無い、ということです。
 
-- **支える側**：因子の分析の一部は理論と部分的に合い、ビッグファイブとの相関も理論に沿っていました。たとえば型 1 は、九つの研究のすべてで誠実性と正の相関がありました。
-- **支えない側**：因子の分析では、たいてい九つより少ない因子しか出ていません。九つの型を、人の得点のまとまり（クラスター）から導いた研究は、レビューが見た中にはありません。翼や、ストレスと安心のときの型の移り変わりのような、二次の部分を支える研究も、ほとんどありません。
-- **型の分かれ方**：尺度の得点で型がはっきり分かれるという報告が乏しいことも、限界に挙げています。例に挙げられた一つの研究では、いちばん高い型の得点が二番目より 3 点以上高い人は、半分に満たなかった、とあります。
+- **支える側**：リソとハドソンの質問紙では、135 人の 82% が、二度めも同じ型になりました。ビッグファイブとの関わりも、おおむね理論の予想に沿っていました（287 人）。
+- **支えない側**：同じ質問紙で出た型と、別の質問紙で出た型とが合ったのは、42% にとどまりました。
 
-型で分けるモデルと、特性の次元で測るモデルの違いは、「性格とは」の第一部で見ています。サットンの総説（2012 年）も、中心・翼・下位型や、人格の発達について、はっきりした研究はまだ無い、と書いています。
+アレクサンダーとシュニプケ（2020 年）も、客観的に確かめることと、数で調べることには難しさがある、と書いています。性格そのものが主観にかかわることと、研究の数が、理由に挙げられています。
+
+型で分けるモデルと、特性の次元で測るモデルの違いは、「性格とは」の第一部で見ています。サットンの総説は、中心・翼・下位型や、人格の発達について、はっきりした研究はまだ無い、と書いています。
 <!--UML:constraint 型の証拠を、確かめ済みと読まない-->
 
 ### 講座のあとの、自我の発達の段階
@@ -217,7 +213,7 @@
 
 <details><summary>出典</summary>
 
-出典：[Hook et al. (2021)](https://doi.org/10.1002/jclp.23097)（出版社の版の PDF の写しで確認。上げた人は未確認。要旨 p.1・ビッグファイブとの相関 p.11・型の分かれ方 p.14）／[Sutton (2012)](https://repository.mmu.ac.uk/articles/journal_contribution/But_Is_It_Real_A_Review_of_Research_on_Enneagram/32436168) *Enneagram Journal* 5:5–20（マンチェスター・メトロポリタン大学の機関リポジトリに置かれた著者稿で確認。頁は著者稿のもの。まだ研究の無いところ p.10）／[Daniels, Saracino, Fraley, Christian & Pardo (2018)](https://doi.org/10.1007/s10804-018-9289-x) *Journal of Adult Development* 25(4):229–241（[出版社の公開の版](https://link.springer.com/article/10.1007/s10804-018-9289-x)で確認。CC BY。二つの理論の重なり pp.229–230・どの型にも共通の成長の道 p.232・講座と参加者 pp.232–235・採点 p.235・結果 pp.235–236 の Table 4・著者たちの読みと後慣習の段階 p.237・限界 p.238）
+出典：[Sutton (2012)](https://repository.mmu.ac.uk/articles/journal_contribution/But_Is_It_Real_A_Review_of_Research_on_Enneagram/32436168) *Enneagram Journal* 5:5–20（マンチェスター・メトロポリタン大学の機関リポジトリに置かれた著者稿で確認。頁は著者稿のもの。質問紙の結果 p.5・まとめと、まだ研究の無いところ p.10）／[Alexander & Schnipke (2020)](https://doi.org/10.1176/appi.ajp-rj.2020.150301)（確かめる難しさ p.3）／[Daniels, Saracino, Fraley, Christian & Pardo (2018)](https://doi.org/10.1007/s10804-018-9289-x) *Journal of Adult Development* 25(4):229–241（[出版社の公開の版](https://link.springer.com/article/10.1007/s10804-018-9289-x)で確認。CC BY。二つの理論の重なり pp.229–230・どの型にも共通の成長の道 p.232・講座と参加者 pp.232–235・採点 p.235・結果 pp.235–236 の Table 4・著者たちの読みと後慣習の段階 p.237・限界 p.238）
 
 </details>
 
@@ -243,7 +239,7 @@ pjdhiro は、リソのエニアグラムについて、次のような印象を
 同じことを言ってきた人は、ほかにもいます。アレクサンダーとシュニプケによると、ナランホは、九つの型のそれぞれが、ストレスの下で、DSM が書くパーソナリティ障害の一つに当たる、という理論を書きました。二人の解説は、こうした提案のモデルでは、どの型も、不健全なときに DSM-5 の十のパーソナリティ障害の一つに当たる、とまとめています。例として挙げているのは、不健全な型 3 が自己愛性パーソナリティ障害の特徴を見せうる、というものです。二人は、DSM-5 の代わりの案のモデルが、特性の健全な水準と不健全な水準を書き分ける点で、エニアグラムに似ている、とも書いています。
 <!--UML:assoc パーソナリティ障害 | 不健全なときの型が似る-->
 
-型と障害の関わりを、数で調べた研究もあります。トルコのユルマズたちは、パーソナリティ障害と診断された外来の 117 人に、九つの型を測る自己記入の尺度と、DSM-III-R の 12 のパーソナリティ障害を見る構造化面接（SCID-II）を当てました。九つの型の模型（九つの気質の型）は、型ごとの特徴の並びがエニアグラムの九つの型とよく似ています（このページの読み）。論文の本文はエニアグラムの名を出していませんが、この模型の説明には、同じ著者たちの 2014 年の論文「エニアグラムから九つの気質の型の模型へ：一つの提案」が引かれています。フックたちのレビューは、この研究をエニアグラムと人格の研究の一つに数えています。結果は、どの型の得点も、少なくとも一つのパーソナリティ障害の得点（面接の項目の合計）と有意に相関しました。重回帰の分析では、型の得点のばらつきの 19〜41% が、パーソナリティ障害の得点で説明されました（調整済みの値）。型ごとに、いちばん大きい正の相関の障害（型 2 と型 4 は、二番目に大きいものも）は次のとおりです。
+型と障害の関わりを、数で調べた研究もあります。トルコのユルマズたちは、パーソナリティ障害と診断された外来の 117 人に、九つの型を測る自己記入の尺度と、DSM-III-R の 12 のパーソナリティ障害を見る構造化面接（SCID-II）を当てました。九つの型の模型（九つの気質の型）は、型ごとの特徴の並びがエニアグラムの九つの型とよく似ています（このページの読み）。論文の本文はエニアグラムの名を出していませんが、この模型の説明には、同じ著者たちの 2014 年の論文「エニアグラムから九つの気質の型の模型へ：一つの提案」が引かれています。結果は、どの型の得点も、少なくとも一つのパーソナリティ障害の得点（面接の項目の合計）と有意に相関しました。重回帰の分析では、型の得点のばらつきの 19〜41% が、パーソナリティ障害の得点で説明されました（調整済みの値）。型ごとに、いちばん大きい正の相関の障害（型 2 と型 4 は、二番目に大きいものも）は次のとおりです。
 
 <div class="tablefit">
 
@@ -285,7 +281,7 @@ pjdhiro は、リソのエニアグラムについて、次のような印象を
 
 <details><summary>出典</summary>
 
-出典：[Alexander & Schnipke (2020)](https://doi.org/10.1176/appi.ajp-rj.2020.150301)（[Wayback に残る出版社の PDF の写し](https://web.archive.org/web/20210416115858/https://psychiatryonline.org/doi/pdf/10.1176/appi.ajp-rj.2020.150301)で確認。ナランホの理論 p.2・不健全な型と十の障害・型 3 の例・代わりの案のモデル・研究がほとんど無いこと p.4）／[Yilmaz, Gencer, Unal, Palanci, Kandemir, Selcuk & Aydemir (2016)](https://doi.org/10.5350/DAJPN2016290102) *Düşünen Adam The Journal of Psychiatry and Neurological Sciences* 29(1):15–28（[雑誌の公開の PDF](https://dusunenadamdergisi.org/storage/upload/pdfs/1585659367-en.pdf) で確認。型の特徴 pp.16–17・方法 pp.17–18・相関の目安と Table 1 p.18・重回帰 Table 2 p.19・結論と限界 p.25）／[Akça, Ilgın, Şahin Çam & Yanartaş (2024)](https://doi.org/10.5455/pbs.20240923031422) *Psychiatry and Behavioral Sciences* 14(4):132–139（出版社の公開の PDF で確認。要旨と結論 p.132・対象と条件 p.133・尺度 p.134・四つの組み合わせ pp.134–135・考察 pp.136–137・限界と今後 p.138）／[Sutton (2012)](https://repository.mmu.ac.uk/articles/journal_contribution/But_Is_It_Real_A_Review_of_Research_on_Enneagram/32436168)（著者稿で確認。ナランホの理論 p.4）／レビューでの位置づけ＝[Hook et al. (2021)](https://doi.org/10.1002/jclp.23097)（7.3 節 p.11）／ナランホ自身の対応＝Naranjo (1994) *Character and Neurosis: An Integrative View*（[claudionaranjo.net の PDF](https://www.claudionaranjo.net/pdf_files/not_catagorized/character_and_neurosis_nine_types_english/character_neurosis_Book_english.pdf) で確認。序論 pp.16–19）／ICD-11＝[Bach et al. (2022)](https://doi.org/10.1186/s40479-022-00182-0) *Borderline Personality Disorder and Emotion Dysregulation* 9:12（[PMC8973542](https://pmc.ncbi.nlm.nih.gov/articles/PMC8973542/) の本文で確認）／pjdhiro の印象は、[影響を受けた心理学](influences-psychology.html#ドンリチャードリソ--エニアグラム)のリソの項にも引いています
+出典：[Alexander & Schnipke (2020)](https://doi.org/10.1176/appi.ajp-rj.2020.150301)（[Wayback に残る出版社の PDF の写し](https://web.archive.org/web/20210416115858/https://psychiatryonline.org/doi/pdf/10.1176/appi.ajp-rj.2020.150301)で確認。ナランホの理論 p.2・不健全な型と十の障害・型 3 の例・代わりの案のモデル・研究がほとんど無いこと p.4）／[Yilmaz, Gencer, Unal, Palanci, Kandemir, Selcuk & Aydemir (2016)](https://doi.org/10.5350/DAJPN2016290102) *Düşünen Adam The Journal of Psychiatry and Neurological Sciences* 29(1):15–28（[雑誌の公開の PDF](https://dusunenadamdergisi.org/storage/upload/pdfs/1585659367-en.pdf) で確認。型の特徴 pp.16–17・方法 pp.17–18・相関の目安と Table 1 p.18・重回帰 Table 2 p.19・結論と限界 p.25）／[Akça, Ilgın, Şahin Çam & Yanartaş (2024)](https://doi.org/10.5455/pbs.20240923031422) *Psychiatry and Behavioral Sciences* 14(4):132–139（出版社の公開の PDF で確認。要旨と結論 p.132・対象と条件 p.133・尺度 p.134・四つの組み合わせ pp.134–135・考察 pp.136–137・限界と今後 p.138）／[Sutton (2012)](https://repository.mmu.ac.uk/articles/journal_contribution/But_Is_It_Real_A_Review_of_Research_on_Enneagram/32436168)（著者稿で確認。ナランホの理論 p.4）／ナランホ自身の対応＝Naranjo (1994) *Character and Neurosis: An Integrative View*（[claudionaranjo.net の PDF](https://www.claudionaranjo.net/pdf_files/not_catagorized/character_and_neurosis_nine_types_english/character_neurosis_Book_english.pdf) で確認。序論 pp.16–19）／ICD-11＝[Bach et al. (2022)](https://doi.org/10.1186/s40479-022-00182-0) *Borderline Personality Disorder and Emotion Dysregulation* 9:12（[PMC8973542](https://pmc.ncbi.nlm.nih.gov/articles/PMC8973542/) の本文で確認）／pjdhiro の印象は、[影響を受けた心理学](influences-psychology.html#ドンリチャードリソ--エニアグラム)のリソの項にも引いています
 
 </details>
 
@@ -363,7 +359,7 @@ pjdhiro は、リソのエニアグラムを実践でどう使ってきたので
 <strong>pjdhiro の見方：</strong>リソのエニアグラムは、タイプごとの健全な状態と不健全な状態を 9 段階に分けて現象を記述しています。そこの不健全な状態はパーソナリティ障害の類型と似ています。なので、どのくらいの不健全さか？　そこから健全な状態になっていく過程でどのような変化が見られるか、経過とゴールを判断するのに役立ちました。
 
 - **解説との違い**：不健全な段階がパーソナリティ障害の類型と似ている、というのは pjdhiro の見方です。エニアグラム研究所の解説は、パーソナリティ障害の語を使っていません。どのレベルの人がどの障害に似るかを、レベルを測って照らした研究には、このページの調べでは当たっていません。
-- **防衛との重なり**：囚われを防衛の仕組みと見る書き方と、下がるほど防衛的になる、という書き方は、性格を心理防衛の強弱・傾向と見る pjdhiro の見方（性格とはの冒頭のカード）と、同じ向きです。どのくらい不健全かを見る使い方は、ICD-11 が型でなく重さで分ける向きとも似ています（どちらもこのページの読み）。
+- **防衛との重なり**：囚われを痛みに対処するやり方と見る書き方と、下がるほど防衛的になる、という書き方は、性格を心理防衛の強弱・傾向と見る pjdhiro の見方（性格とはの冒頭のカード）と、同じ向きです。どのくらい不健全かを見る使い方は、ICD-11 が型でなく重さで分ける向きとも似ています（どちらもこのページの読み）。
 - **自我の発達との違い**：健全の方へ上がるほど、自我と防衛の構造への囚われがゆるむ、という解説の書き方は、ダニエルズたちが、どの型の成長にも共通の道として挙げた、自我との同一化が減ることとも、同じ向きを指しています（このページの読み）。ただし、リソのレベルは、同じ型の中での健全さの段階で、ダニエルズたちが測った自我の発達の段階とは、別の物差しです。
 <!--UML:constraint 健全さのレベルを、発達段階と読まない-->
 

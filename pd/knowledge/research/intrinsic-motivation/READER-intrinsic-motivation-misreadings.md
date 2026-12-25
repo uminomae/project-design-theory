@@ -197,11 +197,10 @@
 
 ### 問い：良し悪しは、誰が決めているのか
 
-#### 回答：採用する側や上司や同僚が、外から見て決めている
+#### 回答：採用する側や上司が、外から見て決めている
 
 - **採用する側**：応募者の手紙や面接の映像から、仕事への関心の高さを推し量り、選ぶかどうかを決めていた。読んでいたのは、口にした言葉だった
 - **上司**：米国の靴工場の 117 人では、本人の答えと上司の見立ての相関は .27 だった。高い・中くらい・低いの三つに分けると、同じ所に入ったのは 52 人だった
-- **同僚**：内発的動機を道徳的な高さと結びつけた人は、それが低いと見た同僚を、道徳的に低いと見て、手助けを減らしていた
 
 「内発的動機がある」という評価は、本人の動機の記録というより、見る側が良しとする振る舞いに当てはまった、という記録に近くなります（このページの読み）。
 
@@ -210,7 +209,7 @@
 - 上司の見立ては、でたらめではない。上司に動機が高いと見られた人は、本人の仕事への満足も高い傾向だった。本人の答えと上司の見立てのどちらが動機に近いかは、決められない
 - 採用面接 164 件の研究では、応募者が自分をよく見せようとした度合いについて、面接官の見立てと応募者自身の報告に、はっきりした関係が無かった。作り話のほうは、正直な自己宣伝より正確に見られていた。動機そのものを調べた研究ではない
 
-出典：[Vallerand et al. (2003)](https://doi.org/10.1037/0022-3514.85.4.756) pp.756–757, 760（誤解 2 の出典）／Crocker, J. (2002). [The costs of seeking self-esteem](https://doi.org/10.1111/1540-4560.00279). *Journal of Social Issues* 58(3):597–615（p.611。七つのすべてで 7 点中 3 点以下だった学生が 4%）／WHO [ICD-11](https://icd.who.int/browse/2024-01/mms/en#1456478153)（誤解 3 の出典）／Oudeyer, P.-Y., & Kaplan, F. (2007). [What is intrinsic motivation? A typology of computational approaches](https://doi.org/10.3389/neuro.12.006.2007). *Frontiers in Neurorobotics* 1:6（[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2533589/) の全文で確認。ホワイト、ド・シャーム、ハント、バーライン、チクセントミハイの整理）／[Ryan & Deci (2000a)](https://doi.org/10.1006/ceps.1999.1020) pp.56–58, 62, 65／[Ryan & Deci (2000b)](https://doi.org/10.1037/0003-066X.55.1.68) p.68／[Kruglanski et al. (2018)](https://doi.org/10.1037/rev0000095)（著者が PsyArXiv に置いた稿で確認）／[Reiss (2005)](https://doi.org/10.1007/BF03392100) pp.2, 5, 13／Morris, L. S., et al. (2022). [On what motivates us: A detailed review of intrinsic v. extrinsic motivation](https://doi.org/10.1017/S0033291722001611). *Psychological Medicine* 52(10) p.1803／[Ryan, Koestner, & Deci (1991)](https://selfdeterminationtheory.org/SDT/documents/1991_RyanKoestnerDeci.pdf) pp.185–203（表 I・II・IV。決定的な手段ではないという断りは p.202、物差しの読み方は p.203。書誌は誤解 2 の出典）／Ryan, R. M., & Connell, J. P. (1989). [Perceived locus of causality and internalization: Examining reasons for acting in two domains](https://doi.org/10.1037/0022-3514.57.5.749). *Journal of Personality and Social Psychology* 57(5):749–761（著者のセンターに置かれた[誌面の写し](https://selfdeterminationtheory.org/SDT/documents/1989_RyanConnell.pdf)で確認。pp.750, 756）／[質問紙の項目](https://selfdeterminationtheory.org/wp-content/uploads/2022/02/SRQ_Complete.pdf)（同じセンターの公開分）／[Derfler-Rozin & Pitesa (2020)](https://doi.org/10.5465/amj.2017.0617)（要旨と著者稿。書誌は下の「経営の言葉になって、スローガンで終わるまで」の章の出典）／[Kwon, Cunningham, & Jachimowicz (2023)](https://doi.org/10.5465/amj.2020.1761)（要旨で確認）／[Cook-Greuter (2013)](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) pp.19–20, 34, 40–41, 45, 56, 64／Hektner, J. M., & Csikszentmihalyi, M. (1996). [A longitudinal exploration of flow and intrinsic motivation in adolescents](https://files.eric.ed.gov/fulltext/ED395261.pdf)（米国教育学会での発表。付録 B）／Gruber, J., & Johnson, S. L. (2009). [Positive emotional traits and ambitious goals among people at risk for mania](https://doi.org/10.1521/ijct.2009.2.2.176). *International Journal of Cognitive Therapy* 2(2):176–187（[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2847735/) の全文で確認）／Ilardi, B. C., Leone, D., Kasser, T., & Ryan, R. M. (1993). [Employee and supervisor ratings of motivation](https://doi.org/10.1111/j.1559-1816.1993.tb01066.x). *Journal of Applied Social Psychology* 23(21):1789–1805（著者のセンターに置かれた[誌面の写しの記録](http://web.archive.org/web/20220204073243/http://selfdeterminationtheory.org/SDT/documents/1993_IlardiLeoneKasserRyan.pdf)で確認。pp.1795–1798）／Roulin, N., Bangerter, A., & Levashina, J. Do you see what I see? Interviewers’ perceptions of applicant impression management in high-stakes employment interviews（ルーランの[博士論文](https://libra.unine.ch/bitstreams/e4ba1254-0add-4e43-a952-c81da93ae0eb/download)〔ヌーシャテル大学、2011〕に収めた投稿中の原稿で確認）
+出典：[Vallerand et al. (2003)](https://doi.org/10.1037/0022-3514.85.4.756) pp.756–757, 760（誤解 2 の出典）／Crocker, J. (2002). [The costs of seeking self-esteem](https://doi.org/10.1111/1540-4560.00279). *Journal of Social Issues* 58(3):597–615（p.611。七つのすべてで 7 点中 3 点以下だった学生が 4%）／WHO [ICD-11](https://icd.who.int/browse/2024-01/mms/en#1456478153)（誤解 3 の出典）／Oudeyer, P.-Y., & Kaplan, F. (2007). [What is intrinsic motivation? A typology of computational approaches](https://doi.org/10.3389/neuro.12.006.2007). *Frontiers in Neurorobotics* 1:6（[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2533589/) の全文で確認。ホワイト、ド・シャーム、ハント、バーライン、チクセントミハイの整理）／[Ryan & Deci (2000a)](https://doi.org/10.1006/ceps.1999.1020) pp.56–58, 62, 65／[Ryan & Deci (2000b)](https://doi.org/10.1037/0003-066X.55.1.68) p.68／[Kruglanski et al. (2018)](https://doi.org/10.1037/rev0000095)（著者が PsyArXiv に置いた稿で確認）／[Reiss (2005)](https://doi.org/10.1007/BF03392100) pp.2, 5, 13／Morris, L. S., et al. (2022). [On what motivates us: A detailed review of intrinsic v. extrinsic motivation](https://doi.org/10.1017/S0033291722001611). *Psychological Medicine* 52(10) p.1803／[Ryan, Koestner, & Deci (1991)](https://selfdeterminationtheory.org/SDT/documents/1991_RyanKoestnerDeci.pdf) pp.185–203（表 I・II・IV。決定的な手段ではないという断りは p.202、物差しの読み方は p.203。書誌は誤解 2 の出典）／Ryan, R. M., & Connell, J. P. (1989). [Perceived locus of causality and internalization: Examining reasons for acting in two domains](https://doi.org/10.1037/0022-3514.57.5.749). *Journal of Personality and Social Psychology* 57(5):749–761（著者のセンターに置かれた[誌面の写し](https://selfdeterminationtheory.org/SDT/documents/1989_RyanConnell.pdf)で確認。pp.750, 756）／[質問紙の項目](https://selfdeterminationtheory.org/wp-content/uploads/2022/02/SRQ_Complete.pdf)（同じセンターの公開分）／[Derfler-Rozin & Pitesa (2020)](https://doi.org/10.5465/amj.2017.0617)（要旨と著者稿。書誌は下の「経営の言葉になって、スローガンで終わるまで」の章の出典）／[Cook-Greuter (2013)](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) pp.19–20, 34, 40–41, 45, 56, 64／Hektner, J. M., & Csikszentmihalyi, M. (1996). [A longitudinal exploration of flow and intrinsic motivation in adolescents](https://files.eric.ed.gov/fulltext/ED395261.pdf)（米国教育学会での発表。付録 B）／Gruber, J., & Johnson, S. L. (2009). [Positive emotional traits and ambitious goals among people at risk for mania](https://doi.org/10.1521/ijct.2009.2.2.176). *International Journal of Cognitive Therapy* 2(2):176–187（[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2847735/) の全文で確認）／Ilardi, B. C., Leone, D., Kasser, T., & Ryan, R. M. (1993). [Employee and supervisor ratings of motivation](https://doi.org/10.1111/j.1559-1816.1993.tb01066.x). *Journal of Applied Social Psychology* 23(21):1789–1805（著者のセンターに置かれた[誌面の写しの記録](http://web.archive.org/web/20220204073243/http://selfdeterminationtheory.org/SDT/documents/1993_IlardiLeoneKasserRyan.pdf)で確認。pp.1795–1798）／Roulin, N., Bangerter, A., & Levashina, J. Do you see what I see? Interviewers’ perceptions of applicant impression management in high-stakes employment interviews（ルーランの[博士論文](https://libra.unine.ch/bitstreams/e4ba1254-0add-4e43-a952-c81da93ae0eb/download)〔ヌーシャテル大学、2011〕に収めた投稿中の原稿で確認）
 
 ## 削ぎ落とすと、何が残るか
 
@@ -224,18 +223,17 @@
 
 | 年 | 何を指していたか | 良し悪し |
 |---|---|---|
-| 1950 | 猿が、褒美が無くてもパズルを解く動き。ハーロウの論文の題に「内発的に動機づけられた」とある | 付いていない |
+| 1950 | 猿がパズルを解く動き。ハーロウの論文の題に「内発的に動機づけられた」とある。この動きは、外からの報酬を持ち込むと、かえって乱れることがあった（のちの解説の紹介） | 付いていない |
 | 1971 | 活動そのもののほかに、見て分かる報酬が無いのにすること。デシは、芝刈りの好きな少年を例に挙げた | 付いていない |
-| 1975 | チクセントミハイがフローを書く。遊びや実生活の活動に夢中になる人を調べた | 楽しい、よい体験として書く |
+| 1975 | チクセントミハイが、チェスの名人や岩登りをする人など、外からの見返りの少ない活動に打ち込む人を調べて、フローを書く（本人の 1978 年の論文の説明） | 本人には報いのある体験として書く |
 | 1978 | チクセントミハイとラーソンが、フローは本人には報いがあるが、社会にとっては中立で、作ることにも壊すことにも使える、と書く | 付いていない。中立だと、はっきり書いてある |
 | 2000 | ライアンとデシが、人の本性の前向きな潜在力を、これほど映すものはおそらくほかに無い、と書く | 人の本性の良さになる |
-| 2023 | クォンらが、内発的動機の高い人を道徳的に高いと見る傾向を報告する。題は「Discerning saints（聖人を見分ける）」 | 人の道徳的な高さになる |
 
 </div>
 
 - **初めに指していたもの**：パズルに向かい続ける猿や、芝刈りを楽しむ少年
 - **夢中な状態は、良し悪しを選ばない**：1978 年の論文は、前線での体験を、人生でいちばん充実した時として懐かしむ帰還兵の例を挙げる。教室で挑戦を見つけられない生徒が、規則を破ることに挑戦を見つける、とも論じる
-- **聖人という言葉**：2023 年には、研究の論文の題に現れた。良い意味だけが残ったほかの言葉は、「[良い意味だけが残った言葉を集める](saintification.html)」に並べた
+- **良い意味だけが残ったほかの言葉**：「[良い意味だけが残った言葉を集める](saintification.html)」に並べた
 
 #### まだ言えないこと
 
@@ -271,7 +269,6 @@
 | 本人の健康と満足 | 仕事の動機を型に分けたメタ分析（124 の標本）で、内発的動機がいちばん重要だった | 多くは質問紙の答えどうしの関係 |
 | 出来の質 | 内発的動機のほうが、報酬よりよく予測する | 出来の量では、報酬のほうがよく予測する |
 | 仕事の成績と、役割を超えた協力 | 予測する力は、内発的動機より、大切だと自分で認めてすること（同一化）のほうが強い | 同一化は、外発的動機の一つに数えられる |
-| 周りの人 | 内発的動機が低いと見た同僚への手助けは、減ることがある | 内発的動機を道徳と結びつけた人の場合 |
 | 面白くない仕事 | 内発的動機では支えられない | 定義から言えること |
 
 </div>
@@ -302,7 +299,7 @@
 
 平均では、残りにくいとは言えません。実際の離職を集めたメタ分析では、内側からの動機が高い人ほど、わずかに辞めにくい、という結果でした（補正した相関は −.16）。この「内側からの動機」は、仕事を大切と見る信念なども含む、広い括りです。
 
-出典：Deci, E. L. (1971). [Effects of externally mediated rewards on intrinsic motivation](https://doi.org/10.1037/h0030644). *Journal of Personality and Social Psychology* 18(1):105–115（p.105）／Harlow, H. F. (1950). [Learning and satiation of response in intrinsically motivated complex puzzle performance by monkeys](https://doi.org/10.1037/h0058114). *Journal of Comparative and Physiological Psychology* 43(4):289–294（本文は読んでいない。Ryan, Ryan, & Di Domenico (2019) の[デシ 1971 年の解説](https://selfdeterminationtheory.org/wp-content/uploads/2019/03/2019_RyanRyanDiDomencio_Deci1971.pdf)の紹介で確認）／Csikszentmihalyi (1975) *Beyond boredom and anxiety*（本文は読んでいない。Abuhamdeh, S. (2020). [Investigating the "flow" experience](https://doi.org/10.3389/fpsyg.2020.00158). *Frontiers in Psychology* 11:158 の引用で確認）／Csikszentmihalyi, M., & Larson, R. (1978). [Intrinsic rewards in school crime](https://files.eric.ed.gov/fulltext/ED155822.pdf). *Theoretical Perspectives on School Crime* 1, 第 7 章（pp.253–264）／[Ryan & Deci (2000b)](https://doi.org/10.1037/0003-066X.55.1.68) p.70／[Kwon, Cunningham, & Jachimowicz (2023)](https://doi.org/10.5465/amj.2020.1761)（要旨で確認）／Van den Broeck, A., Howard, J. L., Van Vaerenbergh, Y., Leroy, H., & Gagné, M. (2021). [Beyond intrinsic and extrinsic motivation](https://doi.org/10.1177/20413866211006173). *Organizational Psychology Review* 11(3):240–273（要旨で確認）／[Cerasoli, Nicklin, & Ford (2014)](https://doi.org/10.1037/a0035661)（要旨で確認）／Rubenstein, A. L., Eberly, M. B., Lee, T. W., & Mitchell, T. R. (2018). [Surveying the forest: A meta-analysis, moderator investigation, and future-oriented discussion of the antecedents of voluntary employee turnover](https://doi.org/10.1111/peps.12226). *Personnel Psychology* 71(1):23–65（表 1・表 2。内側からの動機は 17 の標本、5,960 人で、80% の幅は −.36 から .05）／[Cook-Greuter (2013)](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) p.66
+出典：Deci, E. L. (1971). [Effects of externally mediated rewards on intrinsic motivation](https://doi.org/10.1037/h0030644). *Journal of Personality and Social Psychology* 18(1):105–115（p.105）／Ryan, Ryan, & Di Domenico (2019) の[デシ 1971 年の解説](https://selfdeterminationtheory.org/wp-content/uploads/2019/03/2019_RyanRyanDiDomencio_Deci1971.pdf)（本文を確認。ハーロウの 1950 年の論文の紹介と書誌）／Csikszentmihalyi, M., & Larson, R. (1978). [Intrinsic rewards in school crime](https://files.eric.ed.gov/fulltext/ED155822.pdf). *Theoretical Perspectives on School Crime* 1, 第 7 章（pp.253–264）／[Ryan & Deci (2000b)](https://doi.org/10.1037/0003-066X.55.1.68) p.70／Van den Broeck, A., Howard, J. L., Van Vaerenbergh, Y., Leroy, H., & Gagné, M. (2021). [Beyond intrinsic and extrinsic motivation](https://doi.org/10.1177/20413866211006173). *Organizational Psychology Review* 11(3):240–273（ルーヴェン大学の機関リポジトリの[著者稿](https://lirias.kuleuven.be/retrieve/a4e314d7-81a1-45e7-aea8-d443d36c6e90)で本文を確認。稿の pp.17, 21, 29）／[Cerasoli, Nicklin, & Ford (2014)](https://doi.org/10.1037/a0035661)（自己決定理論のセンターのサイトにあった早期公開版の[Wayback の記録](https://web.archive.org/web/20201021133405/http://selfdeterminationtheory.org/wp-content/uploads/2017/06/2014_Cerasoli_Intrinsic.pdf)で本文を確認。早期公開版の pp.8, 16–17）／Rubenstein, A. L., Eberly, M. B., Lee, T. W., & Mitchell, T. R. (2018). [Surveying the forest: A meta-analysis, moderator investigation, and future-oriented discussion of the antecedents of voluntary employee turnover](https://doi.org/10.1111/peps.12226). *Personnel Psychology* 71(1):23–65（表 1・表 2。内側からの動機は 17 の標本、5,960 人で、80% の幅は −.36 から .05）／[Cook-Greuter (2013)](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) p.66
 
 ## 誤解 1　成長に向かう良い動きだけが、内発的動機
 
@@ -369,9 +366,9 @@
 
 - クライン：躁を憂うつからの逃げ道と見たフロイトの説に、妄想的な状態からの逃げ道でもある、と足す（再録 p.297）。躁に特有なのは、対象を支配するために万能感を使うこと。それは対象への恐れを否認するためと、対象への償いをやり遂げるため（再録 pp.297–298）。対象の大切さを軽んじ、蔑むことは躁に特有（p.299）。勝ち誇りは軽蔑と万能感と結びつく（1940・再録 p.319）。
 - ヴァレランら：強迫的な情熱は「a controlled internalization of an activity in one's identity」、調和的な情熱は「an autonomous internalization」（p.756）。強迫的な情熱だけが「rigid persistence」と結びつく（p.758）。危ない冬の道でも自転車を続けたかどうかには、強迫的な情熱だけが結びついていた。カジノへの出入りを自分で断つことを申し出た人は、強迫的な情熱が高く、調和的な情熱には有意な差が出なかった（pp.763–765）。フットボールの選手の研究では、内発的動機と外発の型を統制しても、調和的な情熱が、季節の間の肯定的な感情の変化を予測した（二つの情熱を足した説明の増分は、否定的な感情と続ける意図では有意の手前。pp.761–763）。
-- 自己決定理論の側：自分の値打ちが課題の出来に懸かる状態（自我関与）の人は、課題そのものに向かう人と比べて、よい評価を受けた実験では、自由な時間に課題を続けることが少なく、力を確かめられない評価を受けた実験では多かった。どちらの実験でも、面白さや自分で選んだという感じの報告は、それに見合っていなかった（ライアンら、1991 年）。外から見た続け方だけでは、内発的動機と見分けられない。
+- 自己決定理論の側：自分の値打ちが課題の出来に懸かる状態（自我関与）の人は、課題そのものに向かう人と比べて、よい評価を受けた実験では、自由な時間に課題を続けることが少なく、力を確かめられない評価を受けた実験では、続けた人が多い傾向だった（70% と 48%。統計の上では、はっきりした差に届かない）。三つの実験を合わせると、続けた長さと、面白さや自分で選んだという感じの報告との結びつきは、課題に向かう人より弱かった（ライアンら、1991 年）。外から見た続け方だけでは、内発的動機と見分けられない。
 
-出典：Klein, M. (1935). A contribution to the psychogenesis of manic-depressive states. *IJPA* 16:145–174・(1940). Mourning and its relation to manic-depressive states. *IJPA* 21:125–153（どちらも再録の *Contributions to Psycho-Analysis 1921–1945*〔1948〕で確認。写しは Internet Archive の[ベルリン国際精神分析大学のコレクション](https://archive.org/details/klein-1948-contributions)と[インド電子図書館](https://archive.org/details/in.ernet.dli.2015.187757)。再録の頁 pp.297–299, 319–320。初出の誌面は購読で、頁を突き合わせていない）／[Vallerand et al. (2003)](https://doi.org/10.1037/0022-3514.85.4.756) *Journal of Personality and Social Psychology* 85(4):756–767（ラヴァル大学の教員の公開ファイルに置かれた[誌面の写し](https://www.intranet.fse.ulaval.ca/fichiers/public/prof/pub_1618__Vallerandetal_2003.pdf)で確認。pp.756–758, 761–765）／Ryan, R. M., Koestner, R., & Deci, E. L. (1991). Ego-involved persistence: When free-choice behavior is not intrinsically motivated. *Motivation and Emotion* 15(3):185–205（著者のセンターに置かれた[誌面の写し](https://selfdeterminationtheory.org/SDT/documents/1991_RyanKoestnerDeci.pdf)の要旨で確認。p.185）／[自己決定理論のセンターの IMI の解説](https://selfdeterminationtheory.org/intrinsic-motivation-inventory/)
+出典：Klein, M. (1935). A contribution to the psychogenesis of manic-depressive states. *IJPA* 16:145–174・(1940). Mourning and its relation to manic-depressive states. *IJPA* 21:125–153（どちらも再録の *Contributions to Psycho-Analysis 1921–1945*〔1948〕で確認。写しは Internet Archive の[ベルリン国際精神分析大学のコレクション](https://archive.org/details/klein-1948-contributions)と[インド電子図書館](https://archive.org/details/in.ernet.dli.2015.187757)。再録の頁 pp.297–299, 319–320。初出の誌面は購読で、頁を突き合わせていない）／[Vallerand et al. (2003)](https://doi.org/10.1037/0022-3514.85.4.756) *Journal of Personality and Social Psychology* 85(4):756–767（ラヴァル大学の教員の公開ファイルに置かれた[誌面の写し](https://www.intranet.fse.ulaval.ca/fichiers/public/prof/pub_1618__Vallerandetal_2003.pdf)で確認。pp.756–758, 761–765）／Ryan, R. M., Koestner, R., & Deci, E. L. (1991). Ego-involved persistence: When free-choice behavior is not intrinsically motivated. *Motivation and Emotion* 15(3):185–205（著者のセンターに置かれた[誌面の写し](https://selfdeterminationtheory.org/SDT/documents/1991_RyanKoestnerDeci.pdf)で本文を確認。pp.193, 196–197, 200–201）／[自己決定理論のセンターの IMI の解説](https://selfdeterminationtheory.org/intrinsic-motivation-inventory/)
 
 </details>
 
@@ -521,10 +518,8 @@
 
 #### 回答：広まる途中で、範囲と条件と測り方が抜け落ちやすい
 
-- **流行る概念には、あいまいさがある**：使う人ごとに意味を作り直せる、とベンダースとファン・フェーンは論じた
-- **流行語は、管理職を助ける**：権威を示すこと、行動を促すこと、難しい決定の責任をよそへ移すこと、の三つをクルーリーは挙げる
 
-抜け落ちた所は、使う人の望みで埋められます。
+抜け落ちた所は、使う人の望みで埋められることがあります（このページの読み）。
 
 #### 抜け落ちるもの
 
@@ -535,9 +530,8 @@
 | 1　範囲が消える | 人がする活動のほとんどは、厳密に言えば、内発的に動機づけられたものではない、とライアンとデシが書いている | 著者の文で言える |
 | 2　測ったものが入れ替わる | 報酬が内発的動機を損なうという研究は、報酬が無くなったあとの自由な時間を見ている。仕事の出来は、ふつう調べていない | 総説の指摘で言える |
 | 3　内発か外発かの、二つに割られる | 職場で測ると、二つは一緒に高いことが多い。とくに、大切だと自分で認めてする外発的動機（同一化）とは、.64〜.80 の相関が報告されている | 総説のまとめで言える |
-| 4　良し悪しが付く | 内発的動機の高い人ほど、それを道徳的な高さと結びつけやすい | クォンらの調査と実験の範囲で言える |
-| 5　見分け方が付いてこない | 採用の場では、給与への関心を口にした人が、仕事への関心の低い人と見られる | 採用の実験の範囲で言える |
-| 6　人を選ぶ目標になる | 米国の求人で「情熱」の語が、2007 年の 2% から 2019 年の 16% に増えた | 「情熱」の語の数で、内発的動機の語の数ではない |
+| 4　見分け方が付いてこない | 採用の場では、給与への関心を口にした人が、仕事への関心の低い人と見られる | 採用の実験の範囲で言える |
+| 5　人を選ぶ目標になる | 米国の求人で「情熱」の語が、2007 年の 2% から 2019 年の 16% に増えた | 「情熱」の語の数で、内発的動機の語の数ではない |
 
 </div>
 
@@ -559,9 +553,8 @@
 
 ### 問い：どこで、良し悪しが付いたのか
 
-#### 回答：働く人の受け取り方にも、理論の言葉の中にも、指摘がある
+#### 回答：理論の言葉の中に、指摘がある
 
-- **働く人**：内発的動機の高い人ほど、それを道徳的な高さと結びつけやすい。そう結びつけた人は、それが低いと見た同僚への手助けを減らす（クォンら。中南米の金融機関の 185 のチームの調査と、三つのオンラインの研究）
 - **理論の言葉**：ライスは、デシの内発と外発の分け方を、心の動機を体の動機より上に置いたプラトンの分け方と並べ、似ていると論じた
 
 ### 問い：見分け方も、一緒に広まったのか
@@ -615,11 +608,11 @@
 
 <details><summary>注 — 確かめた範囲</summary>
 
-段階との結びつきは、推測です。ここで引いた採用や道徳化の研究は、発達の段階を調べていません。研究の多くは米国や中南米やオンラインの参加者によるもので、日本の職場で同じことが起きているかは、ここからは分かりません。
+段階との結びつきは、推測です。ここで引いた採用の研究は、発達の段階を調べていません。研究の多くは米国やオンラインの参加者によるもので、日本の職場で同じことが起きているかは、ここからは分かりません。
 
 </details>
 
-出典：Benders, J., & van Veen, K. (2001). [What's in a fashion? Interpretative viability and management fashions](https://doi.org/10.1177/135050840181003). *Organization* 8(1):33–53（要旨で確認）／Cluley, R. (2013). [What makes a management buzzword buzz?](https://doi.org/10.1177/0170840612464750) *Organization Studies* 34(1):33–43（要旨で確認）／[Ryan & Deci (2000a)](https://doi.org/10.1006/ceps.1999.1020) pp.56–58, 60–62／[Gerhart & Fang (2015)](https://doi.org/10.1146/annurev-orgpsych-032414-111418) pp.491, 495／Derfler-Rozin, R., & Pitesa, M. (2020). [Motivation purity bias: Expression of extrinsic motivation undermines perceived intrinsic motivation and engenders bias in selection decisions](https://doi.org/10.5465/amj.2017.0617). *Academy of Management Journal* 63(6):1840–1864（[大学の置き場の著者稿](https://ink.library.smu.edu.sg/lkcsb_research/6492)の [Wayback の記録](https://web.archive.org/web/20200709055742/https://ink.library.smu.edu.sg/cgi/viewcontent.cgi?article=7491&context=lkcsb_research)で確認。著者稿の pp.3, 8–9, 11–14, 23, 39–40）／Ryan, R. M., & Deci, E. L. (2019). [Research on intrinsic and extrinsic motivation is alive, well, and reshaping 21st-century management approaches](https://doi.org/10.1037/mot0000128). *Motivation Science* 5(4):291–294（著者のセンターに置かれた[著者稿](https://selfdeterminationtheory.org/wp-content/uploads/2019/12/2019_RyanDeci_ResearchOnIMAndEM_PrePrint.pdf)で確認）／Kwon, M., Cunningham, J. L., & Jachimowicz, J. M. (2023). [Discerning saints: Moralization of intrinsic motivation and selective prosociality at work](https://doi.org/10.5465/amj.2020.1761). *Academy of Management Journal* 66(6):1625–1650（要旨で確認）／[Reiss (2005)](https://doi.org/10.1007/BF03392100) p.3／「情熱」の求人の数：[ハーバード・ビジネス・スクールの記事](https://www.library.hbs.edu/working-knowledge/passion-at-work-is-a-good-thing-but-only-if-bosses-know-how-to-manage-it)（2023 年。ヤヒモヴィッチとワイズマンの研究の紹介）／Cerasoli, C. P., Nicklin, J. M., & Ford, M. T. (2014). [Intrinsic motivation and extrinsic incentives jointly predict performance: A 40-year meta-analysis](https://doi.org/10.1037/a0035661). *Psychological Bulletin* 140(4):980–1008（要旨で確認）／[Cook-Greuter (2013)](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) pp.25, 34, 37–38, 41, 45／英語の本での語の割合：[Google Books Ngram Viewer](https://books.google.com/ngrams/graph?content=intrinsic+motivation%2Cpassionate+about&year_start=1950&year_end=2019&corpus=en-2019&smoothing=0)（英語 2019 年版。2026-12-23 に確認）
+出典：[Ryan & Deci (2000a)](https://doi.org/10.1006/ceps.1999.1020) pp.56–58, 60–62／[Gerhart & Fang (2015)](https://doi.org/10.1146/annurev-orgpsych-032414-111418) pp.491, 495／Derfler-Rozin, R., & Pitesa, M. (2020). [Motivation purity bias: Expression of extrinsic motivation undermines perceived intrinsic motivation and engenders bias in selection decisions](https://doi.org/10.5465/amj.2017.0617). *Academy of Management Journal* 63(6):1840–1864（[大学の置き場の著者稿](https://ink.library.smu.edu.sg/lkcsb_research/6492)の [Wayback の記録](https://web.archive.org/web/20200709055742/https://ink.library.smu.edu.sg/cgi/viewcontent.cgi?article=7491&context=lkcsb_research)で確認。著者稿の pp.3, 8–9, 11–14, 23, 39–40）／Ryan, R. M., & Deci, E. L. (2019). [Research on intrinsic and extrinsic motivation is alive, well, and reshaping 21st-century management approaches](https://doi.org/10.1037/mot0000128). *Motivation Science* 5(4):291–294（著者のセンターに置かれた[著者稿](https://selfdeterminationtheory.org/wp-content/uploads/2019/12/2019_RyanDeci_ResearchOnIMAndEM_PrePrint.pdf)で確認）／[Reiss (2005)](https://doi.org/10.1007/BF03392100) p.3／「情熱」の求人の数：[ハーバード・ビジネス・スクールの記事](https://www.library.hbs.edu/working-knowledge/passion-at-work-is-a-good-thing-but-only-if-bosses-know-how-to-manage-it)（2023 年。ヤヒモヴィッチとワイズマンの研究の紹介）／Cerasoli, C. P., Nicklin, J. M., & Ford, M. T. (2014). [Intrinsic motivation and extrinsic incentives jointly predict performance: A 40-year meta-analysis](https://doi.org/10.1037/a0035661). *Psychological Bulletin* 140(4):980–1008（自己決定理論のセンターのサイトにあった早期公開版の[Wayback の記録](https://web.archive.org/web/20201021133405/http://selfdeterminationtheory.org/wp-content/uploads/2017/06/2014_Cerasoli_Intrinsic.pdf)で本文を確認。早期公開版の pp.8, 16–17）／[Cook-Greuter (2013)](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) pp.25, 34, 37–38, 41, 45／英語の本での語の割合：[Google Books Ngram Viewer](https://books.google.com/ngrams/graph?content=intrinsic+motivation%2Cpassionate+about&year_start=1950&year_end=2019&corpus=en-2019&smoothing=0)（英語 2019 年版。2026-12-23 に確認）
 
 ## 良い人が去る会社で、何が報酬になるのか
 
@@ -628,7 +621,7 @@
 #### 回答：人を減らした会社の 3 社に 1 社が、優秀な人材の流出を挙げている
 
 - **日本の会社の悩み**：人員を減らした 874 社の 33.0% が、その影響に「優秀な人材の流出」を挙げた。希望退職や早期退職の優遇を使った 299 社では 50.5% で、減らし方の中でいちばん高かった（従業員 300 人以上の会社への調査、2002 年）
-- **成績の高い人**：米国の石油会社では、成績の高い人と低い人が、平均の人より多く辞めていた。成績に応じて給与を上げていた場合は、高い人の離職が大きく少なかった（5,143 人）
+- **成績の高い人**：石油産業のある会社では、成績の高い人と低い人が、平均の人より多く辞めていた。成績に応じて給与を上げていた場合は、高い人の離職が大きく少なかった（5,143 人）
 - **働きより低く評価された人**：日本の自動車の販売会社では、販売台数などから予測されるより低く評価された人が、多く辞めていた
 
 #### まだ言えないこと
@@ -742,7 +735,7 @@
 
 </details>
 
-出典：Trevor, C. O., Gerhart, B., & Boudreau, J. W. (1997). [Voluntary turnover and job performance: Curvilinearity and the moderating influences of salary growth and promotions](https://doi.org/10.1037/0021-9010.82.1.44). *Journal of Applied Psychology* 82(1):44–61（要旨で確認）／Roach, M., & Sauermann, H. (2024). [Can technology startups hire talented early employees? Ability, preferences, and employee first job choice](https://doi.org/10.1287/mnsc.2023.4868). *Management Science* 70(6):3619–3644（2022 年 11 月の[稿](https://conference.nber.org/conf_papers/f174956/f174956.pdf)で確認）／渡部雅之・山本里花 (1989).「[文章完成法による自我発達検査の作成](https://doi.org/10.5926/jjep1953.37.3_286)」『教育心理学研究』37(3):286–292（図 1。割合は、このページが図の棒の長さから読んだおよその値）／[Rubenstein et al. (2018)](https://doi.org/10.1111/peps.12226) 表 2／[Cook-Greuter (2013)](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) pp.22–23, 25, 30, 34, 36–38, 43, 45, 65–66／久保克行 (2004).「[合併に伴う人事制度の統合と雇用・処遇の変化](https://www.jil.go.jp/institute/zassi/backnumber/2004/08/pdf/024-036.pdf)」『日本労働研究雑誌』529:24–36（pp.24–30）／柿澤寿信・中嶋哲夫 (2003).「[早期退職制度による離職行動](https://www.osipp.osaka-u.ac.jp/archives/DP/2004/DP2004J001.pdf)」大阪大学 OSIPP ディスカッションペーパー DP-2004-J-001（§4〜5）／Kato, T., & Owan, H. (2014). [Lessons from the Personnel Data Repository Project](https://newslet.iss.u-tokyo.ac.jp/ssj50/ssj50.pdf). *Social Science Japan* 50（pp.8–9。著者らによる研究の紹介）／余合淳 (2013).「[自発的離職の規定因としての人事評価と公正性](https://www.jstage.jst.go.jp/article/jshrm/14/2/14_105/_article/-char/ja/)」『日本労務学会誌』14(2):105–123（pp.112–117）／Hietaniemi, L., & Hsu, D. H. (2026). [Employee equity and workforce outcomes in startups](https://faculty.wharton.upenn.edu/wp-content/uploads/2026/03/Employee-Equity-Workforce.pdf)（2026-03-15 の稿）／Aldatmaz, S., Ouimet, P., & Van Wesep, E. D. (2018). [The option to quit: The effect of employee stock options on turnover](https://doi.org/10.1016/j.jfineco.2017.10.007). *Journal of Financial Economics* 127(1):136–151（2014 年の[稿](https://www2.census.gov/ces/wp/2014/CES-WP-14-06.pdf)で確認）／竹井仁・池田由美・柳澤健 (1999).「[文章完成法による医療系短期大学生の自我発達測定（第 1 報）](https://doi.org/10.24531/jjhs.2.2_168)」『東京保健科学学会誌』2(2):168–175（p.172）／齋藤信・亀田研・杉本英晴・平石賢二 (2013).「[Kegan の構造発達理論に基づく青年期後期・成人期前期における自己の発達](https://doi.org/10.11201/jjdp.24.99)」『発達心理学研究』24(1):99–110（p.104 の表 3）／Sorkin, I. (2018). [Ranking firms using revealed preference](https://doi.org/10.1093/qje/qjy001). *Quarterly Journal of Economics* 133(3):1331–1393（2017 年の[稿](https://www2.census.gov/ces/wp/2017/CES-WP-17-61.pdf)で確認。要旨と §4.2）／日本労働研究機構 (2002).「[事業再構築と雇用に関する調査](https://www.jil.go.jp/press/koyo/documents/020617.pdf)」（図 11・13 とその説明）／日本経済団体連合会 (2018).「[2018 年度 新卒採用に関するアンケート調査結果](https://www.keidanren.or.jp/policy/2018/110.pdf)」（p.2。2019 年 4 月入社対象）／Kooij, D. T. A. M., de Lange, A. H., Jansen, P. G. W., Kanfer, R., & Dikkers, J. S. E. (2011). [Age and work-related motives: Results of a meta-analysis](https://doi.org/10.1002/job.665). *Journal of Organizational Behavior* 32(2):197–225（著者の大学の公開版で確認。表 4 とその説明）／大日康史・太田聰一・竹廣良司 (1994).「[離職率と賃金構造](http://ritsumeikeizai.koj.jp/koj_pdfs/42603.pdf)」『立命館経済学』42(6):838–880（第 5 節）
+出典：Gerhart, B., Boudreau, J. W., & Trevor, C. O. (1995). Voluntary turnover and job performance: Curvilinearity and the moderating influences of salary growth, promotions, and labor demand. CAHRS Working Paper 95-33, Cornell University（[Wayback の記録](https://web.archive.org/web/20130521173922/http://digitalcommons.ilr.cornell.edu/cgi/viewcontent.cgi?article=1222&context=cahrswp)で本文を確認。pp.15, 24, 29, 41。のちに [*Journal of Applied Psychology* 82(1):44–61（1997）](https://doi.org/10.1037/0021-9010.82.1.44)の論文になった稿で、誌面は読んでいない）／Sorkin, I. (2018). [Ranking firms using revealed preference](https://doi.org/10.1093/qje/qjy001). *Quarterly Journal of Economics* 133(3):1331–1393（2017 年の[稿](https://www2.census.gov/ces/wp/2017/CES-WP-17-61.pdf)で確認。要旨と §4.2）／日本労働研究機構 (2002).「[事業再構築と雇用に関する調査](https://www.jil.go.jp/press/koyo/documents/020617.pdf)」（図 11・13 とその説明）／日本経済団体連合会 (2018).「[2018 年度 新卒採用に関するアンケート調査結果](https://www.keidanren.or.jp/policy/2018/110.pdf)」（p.2。2019 年 4 月入社対象）／Kooij, D. T. A. M., de Lange, A. H., Jansen, P. G. W., Kanfer, R., & Dikkers, J. S. E. (2011). [Age and work-related motives: Results of a meta-analysis](https://doi.org/10.1002/job.665). *Journal of Organizational Behavior* 32(2):197–225（著者の大学の公開版で確認。表 4 とその説明）／大日康史・太田聰一・竹廣良司 (1994).「[離職率と賃金構造](http://ritsumeikeizai.koj.jp/koj_pdfs/42603.pdf)」『立命館経済学』42(6):838–880（第 5 節）
 
 ## 背景 — 負の心理学と、正の心理学
 

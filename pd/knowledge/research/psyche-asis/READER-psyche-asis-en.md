@@ -210,9 +210,9 @@ Mimushi no jutsu (身虫の術), in the Yōnin volume of *Bansenshūkai*, is the
 
 <details><summary>In clinical research — the Enneagram and personality disorders</summary>
 
-Studies that check how the types correspond to personality disorders are still few. A review that looked at 104 independent samples rated the evidence for the reliability and validity of the ways of measuring the types as mixed (Hook and others, 2021). This page uses the Enneagram not for diagnosis, but as a frame for sharing concepts of the mind with others.
+Studies that check how the types correspond to personality disorders are still few. A review of the research concluded that the questionnaires for measuring the types are reasonably reliable, but that we should still be cautious about their validity (Sutton, 2012). This page uses the Enneagram not for diagnosis, but as a frame for sharing concepts of the mind with others.
 
-Sources: [Hook, Hall, Davis, Van Tongeren & Conner (2021)](https://doi.org/10.1002/jclp.23097) *Journal of Clinical Psychology* 77(4):865–883 (checked in the [abstract on PubMed](https://pubmed.ncbi.nlm.nih.gov/33332604/))
+Sources: [Sutton (2012)](https://repository.mmu.ac.uk/articles/journal_contribution/But_Is_It_Real_A_Review_of_Research_on_Enneagram/32436168) *Enneagram Journal* 5:5–20 (checked in the author's manuscript in the university repository, p. 10 of the manuscript)
 
 </details>
 
