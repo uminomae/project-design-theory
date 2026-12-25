@@ -2966,7 +2966,38 @@
      "label": "今の答え",
      "text": "このページの並べ方では、十の学派が、場から束まで創造の流れに沿って並びます。最後のコンフィギュレーションは、束がほどけて次の束になるひと回りを見ています。駆動源が「わからない」のは、コグニティブとコンフィギュレーションの二つです。一方で、どこから何を見ているかで並べると、アントレプレナーとコグニティブのように、学派どうしが重なります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "How do Mintzberg's ten schools, which divided up how strategy is formed, look when two slices, the driving source and the flow of creation, are laid over them?"
+     },
+     {
+      "text": "The management scholar Henry Mintzberg divided the theories of how strategy is formed into ten schools. According to Mintzberg's own retrospective of 1993, a long paper bringing together the ten schools was published in 1990, and there was also a plan to make a book with a chapter for each school, but many of the chapters remained unwritten. For some of the schools, papers corresponding to them remain."
+     },
+     {
+      "text": "The later book Strategy Safari (1998) places Saxe's poem \"The Blind Men and the Elephant\" at its opening. In the poem, people who cannot see each touch a part of an elephant and try to say what the elephant is. The authors write that strategy formation is the elephant and that those who discuss it are the blind people."
+     },
+     {
+      "text": "pjdhiro's view (translated by Claude): The blind men and the elephant. That's about where, and how, one is slicing."
+     },
+     {
+      "text": "Each of the ten schools is also one slice. This page lays two slices over them from the side of What I Want to Call Love-Driven Development. Love-Driven Development is an attempt to approach what is moving people and things through the cut called the driving source. It places that driving source as something one wants to call Love."
+     },
+     {
+      "text": "The first slice is the driving source. It looks at what gives rise to the movement that the school is looking at. What is not yet known is written \"Not known\"."
+     },
+     {
+      "text": "The second slice is the five stages of creation of \"What Is Creation\". \"What Is Creation\" places the field as a state like a stable sea before waves rise; the wave as a difference being born, rising as a swing, dividing and coming to face each other; the edge as the boundary where unlike things meet and collide; the vortex as two things coming together as if they were one, though they can still be told apart; and the bundle as a gathering that remains as a new form, which in turn becomes the next field. An arrow in the table, such as \"wave → vortex\", shows from where to where the school is looking. \"Within the bundle\" means that it looks only inside the finished form, and \"bundle → next field\" that it looks as far as the finished form becoming the conditions of the next creation."
+     },
+     {
+      "label": "Current answer",
+      "text": "In this page's way of lining them up, the ten schools line up along the flow of creation, from field to bundle. The last, configuration, looks at one full round in which a bundle comes undone and becomes the next bundle. The two whose driving source is \"Not known\" are the cognitive and the configuration schools. On the other hand, when they are lined up by what they look at and from where, schools overlap, as the entrepreneurial and the cognitive do."
+     }
+    ]
+   }
   },
   "reader/negative-capability.html": {
    "title": "ネガティブ・ケイパビリティとは",

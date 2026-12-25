@@ -94,7 +94,7 @@ A table that looks at each way of thinking in the table, by the situations where
 
 <details class="pd-column" id="ldd-blind-elephant"><summary>The blind men and the elephant</summary>
 
-There is more than one way to see strategy. Mintzberg, Ahlstrand and Lampel put Saxe's poem "The Blind Men and the Elephant" at the opening of *Strategy Safari* (1998). In the poem, blind men touch an elephant; the one who touches the trunk says it is like a snake, the one who touches the knee says it is like a tree. The story ends by saying that each was partly in the right, and all were in the wrong. (See also: [Mintzberg's schools, seen through driving sources and the flow of creation](mintzberg-schools.html) (in Japanese))
+There is more than one way to see strategy. Mintzberg, Ahlstrand and Lampel put Saxe's poem "The Blind Men and the Elephant" at the opening of *Strategy Safari* (1998). In the poem, blind men touch an elephant; the one who touches the trunk says it is like a snake, the one who touches the knee says it is like a tree. The story ends by saying that each was partly in the right, and all were in the wrong. (See also: [Mintzberg's schools, seen through driving sources and the flow of creation](mintzberg-schools-en.html))
 
 The answers differ because each touches a different part of the same thing. Where this parable comes from, how it has been told, and how it differs from saying that "the structures are similar" are covered in "[What is 'the blind men and the elephant'?](blind-men-elephant.html)" (in Japanese; under construction).
 

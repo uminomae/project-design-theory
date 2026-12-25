@@ -44,7 +44,7 @@ Perhaps the same single word is applied to various aspects. People give names to
 
 Then how much falls within those various aspects?
 
-While looking at the schools of strategy in management studies one by one by what they see as the driving source, a question arose with the school that sees strategy as born from power and maneuvering ([what Mintzberg called the political school](mintzberg-schools.html) (in Japanese); in the later co-authored book *Strategy Safari*, it is called the power school). Are people moving projects by a desire for power or domination being moved by what I want to call Love?
+While looking at the schools of strategy in management studies one by one by what they see as the driving source, a question arose with the school that sees strategy as born from power and maneuvering ([what Mintzberg called the political school](mintzberg-schools-en.html); in the later co-authored book *Strategy Safari*, it is called the power school). Are people moving projects by a desire for power or domination being moved by what I want to call Love?
 
 In the summer of 1932, the physicist Einstein, in a project of the League of Nations' institute, asked Freud, who had founded psychoanalysis, a question by letter: is there a way to free human beings from the calamity of war? In September of that year, Freud wrote his reply from Vienna. Having divided human drives into two, those that seek to unite and those that seek to destroy, he wrote that it seems that hardly ever does only one of them work alone. He also wrote that even the love drive directed at an object must borrow the drive to master it in order to obtain that object. In this letter, Freud writes of the two as separate drives.
 

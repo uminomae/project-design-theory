@@ -107,7 +107,7 @@ The ideas of management studies work well in situations that suit them. When one
 
 </div>
 
-The table that looks at it, as one of Mintzberg's ten schools, by driving source and the five stages of creation is in [Mintzberg's schools, seen through driving sources and the flow of creation](mintzberg-schools.html#エンバイロメント) (in Japanese).
+The table that looks at it, as one of Mintzberg's ten schools, by driving source and the five stages of creation is in [Mintzberg's schools, seen through driving sources and the flow of creation](mintzberg-schools-en.html#the-environmental-school).
 
 ## Internal resources
 
@@ -305,7 +305,7 @@ pjdhiro writes of having a feeling of collecting "things that are believed to be
 
 </div>
 
-The table that looks at it, as one of Mintzberg's ten schools, by driving source and the five stages of creation is in [Mintzberg's schools, seen through driving sources and the flow of creation](mintzberg-schools.html#アントレプレナー) (in Japanese).
+The table that looks at it, as one of Mintzberg's ten schools, by driving source and the five stages of creation is in [Mintzberg's schools, seen through driving sources and the flow of creation](mintzberg-schools-en.html#the-entrepreneurial-school).
 
 ### Effectuation
 

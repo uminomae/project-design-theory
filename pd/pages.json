@@ -5279,7 +5279,7 @@
     "https://uminomae.github.io/project-design-theory/reader/ldd-physics-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/management-drivers-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools.html"
+    "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools-en.html"
    ],
    "adapts": {
     "hub": "Views of the driving source",
@@ -5462,7 +5462,7 @@
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-history.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
-    "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools.html"
+    "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools-en.html"
    ]
   },
   {
@@ -5897,7 +5897,7 @@
     "https://uminomae.github.io/project-design-theory/reader/love-history.html",
     "https://uminomae.github.io/project-design-theory/reader/love-trajectory.html",
     "https://uminomae.github.io/project-design-theory/reader/management-drivers-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools.html",
+    "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools-en.html",
     "https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html",
     "https://uminomae.github.io/project-design-theory/reader/personality.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
@@ -6170,7 +6170,7 @@
    "parents": [],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools.html"
+    "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools-en.html"
    ]
   },
   {
@@ -6714,6 +6714,35 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools-en.html",
+   "path": "pd/reader/mintzberg-schools-en.html",
+   "title": "Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation | Project Design",
+   "lang": "en",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdCatalog",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html"
+   ],
+   "adapts": {
+    "hub": "Three ways of cutting",
+    "members": [
+     "Mintzberg's ten schools",
+     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
+     "https://uminomae.github.io/project-design-theory/cs/"
+    ],
+    "ground": {
+     "kind": "same-object",
+     "note": "The ten schools, the driving source and the flow of creation are laid over one another as slices of the same elephant, how strategy is formed: where and how one cuts it"
+    }
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools.html",
    "path": "pd/reader/mintzberg-schools.html",
    "title": "ミンツバーグの学派を、駆動源と創造の流れで見る | Project Design",
@@ -6723,7 +6752,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.041",
+   "version": "1.042",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",

@@ -432,6 +432,13 @@ PAGES = [
         "flow",
     ),
     (
+        # ミンツバーグの学派を、駆動源と創造の流れで見るの英語版（2026-12-25・Claude の訳・工事中）
+        ROOT / "knowledge/research/mintzberg-schools/READER-mintzberg-schools-en.md",
+        ROOT / "scripts/reader-mintzberg-schools-en-template.html",
+        ROOT / "reader/mintzberg-schools-en.html",
+        "flow",
+    ),
+    (
         # 目撃者とは（工事中）。sākṣin の語の来歴と、ウィルバーの目撃者・引いた原典・自己と同じとするかを原典で並べる概念ページ（2026-12-18）
         ROOT / "knowledge/research/witness/READER-witness.md",
         ROOT / "scripts/reader-witness-template.html",

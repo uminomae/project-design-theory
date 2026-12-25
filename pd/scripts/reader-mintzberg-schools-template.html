@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 mintzberg-schools-en.html（Claude の訳・2026-12-25・工事中）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -43,6 +44,8 @@
     <meta name="robots" content="noindex">
     <title>ミンツバーグの学派を、駆動源と創造の流れで見る | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/mintzberg-schools.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/mintzberg-schools.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/mintzberg-schools-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="経営学者ミンツバーグが戦略形成の論を分けた十の学派（デザイン・プランニング・ポジショニング・アントレプレナー・コグニティブ・ラーニング・ポリティカル・カルチャー・エンバイロメント・コンフィギュレーション）を、ミンツバーグの論文（1993 年の振り返りの時点で学派の章がまだ書かれていなかった七つは近い論文）に当てて読み、二つの切り口を重ねて見る。一つは駆動源（何がその動きを生んでいるか）、もう一つは「創造とは」の創造の五段階（場→波→縁→渦→束）のどこからどこまでを見ているか。学派ごとに、分かる所まで、定義・よくある誤解・Love駆動開発の視点で見た解釈・効く条件を表で並べる。『戦略サファリ』の群盲象は、どこをどうスライスしているかの比喩として引く。">
     <meta property="og:title" content="ミンツバーグの学派を、駆動源と創造の流れで見る">
@@ -89,6 +92,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="mintzberg-schools.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="mintzberg-schools-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
