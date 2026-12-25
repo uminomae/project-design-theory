@@ -3,10 +3,10 @@
 - 図の種類：UML のクラスの箱の中に、操作を順に行う流れ（アクティビティ図）を描いたもの
 - ページの種類（ナレッジタイプ）：やり方（proc）
 - クラス：「ファサード」
-- 操作：「1. 場を整える」「2. 指し示す」「3. つなぐ」「4. 名付ける」「5. くり返す」「6. 持ち上げる」
+- 操作：「1. コントラストを強める」「2. 指し示す」「3. つなぐ」「4. 名付ける」「5. くり返す」「6. 持ち上げる」
 - クラスを形にするページ：このページ（概念ページは無い）
 - 行う人：「プロジェクトをデザインする人」
-- 順に渡すもの：「整えた場」→「丸の付いた言葉」→「線の図」→「名前の付いた線」→「描き直した図」→「入口のツリー」。一巡：使った人が迷うたびに、一巡する
+- 順に渡すもの：「差の見える資料」→「丸の付いた言葉」→「線の図」→「名前の付いた線」→「描き直した図」→「入口のツリー」。一巡：使った人が迷うたびに、一巡する
 - 脇に置くもの：「横の線」（消さずにリンクで残す）
 - 読み取り元：operations の印と、章・表
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -16,7 +16,7 @@
 <p class="fig-title"><b>ファサードを使うときの図</b> <a class="info-i" href="#fig-project-pattern-facade-uml-props" aria-label="ファサードを使うときの図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-project-pattern-facade-uml" data-zoom data-zoom-title="ファサードを使うときの図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 610" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="行う人は、プロジェクトをデザインする人。ファサードのクラスの箱の中に、六つの操作を順に行う流れを描いた図。場を整えると、整えた場が次へ渡る。指し示すと、丸の付いた言葉が渡る。つなぐと、線の図が渡る。名付けると、名前の付いた線が渡る。くり返すと、描き直した図が渡る。持ち上げると、入口のツリーになり、横の線は消さずにリンクで残す。使った人が迷うたびに、一巡する。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 610" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="行う人は、プロジェクトをデザインする人。ファサードのクラスの箱の中に、六つの操作を順に行う流れを描いた図。コントラストを強めると、差の見える資料が次へ渡る。指し示すと、丸の付いた言葉が渡る。つなぐと、線の図が渡る。名付けると、名前の付いた線が渡る。くり返すと、描き直した図が渡る。持ち上げると、入口のツリーになり、横の線は消さずにリンクで残す。使った人が迷うたびに、一巡する。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <g transform="translate(0 130)">
 <rect x="20" y="16" width="1460" height="448" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -27,13 +27,14 @@
 <path d="M115.0,236 L132.0,219 L149.0,236 L132.0,253 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
 <path d="M149.0,236 H173.0 M164.0,230 L173.0,236 L164.0,242" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="175.0" y="190.0" width="84.7" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
-<text x="217.4" y="220.8" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">1.</text>
-<text x="217.4" y="235.1" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">場を整える()</text>
+<text x="217.4" y="213.7" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">1.</text>
+<text x="217.4" y="228.0" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">コントラスト</text>
+<text x="217.4" y="242.3" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">を強める()</text>
 <text x="217.4" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
 <path d="M259.7,236 H283.7 M274.7,230 L283.7,236 L274.7,242" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="285.7" y="204.0" width="55.1" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
-<text x="313.3" y="230.8" font-size="18" text-anchor="middle" fill="#0f172a">整え</text>
-<text x="313.3" y="254.2" font-size="18" text-anchor="middle" fill="#0f172a">た場</text>
+<text x="313.3" y="232.8" font-size="11" text-anchor="middle" fill="#0f172a">差の見</text>
+<text x="313.3" y="247.1" font-size="11" text-anchor="middle" fill="#0f172a">える資料</text>
 <path d="M340.8,236 H364.8 M355.8,230 L364.8,236 L355.8,242" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="366.8" y="190.0" width="84.7" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
 <text x="409.2" y="220.2" font-size="13" text-anchor="middle" fill="#0f172a" font-weight="bold">2.</text>

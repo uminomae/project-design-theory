@@ -49,7 +49,7 @@
 <text x="256" y="311.0" font-size="12" text-anchor="start" fill="#334155">«区別» 作り方はそのまま。2.1 の輪</text>
 <polyline points="540.0,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <path class="uml-link__edge" d="M20 460H1408L1420 472V548H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 460V472H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="494" font-size="17" text-anchor="start" fill="#0f172a">{いつでも場を整えればよい、とは読まない}</text>
+<text x="36" y="494" font-size="17" text-anchor="start" fill="#0f172a">{いつでもコントラストを強めればよい、とは読まない}</text>
 <text x="36" y="526" font-size="17" text-anchor="start" fill="#0f172a">{順番どおりに、一度で進むとは読まない}</text>
 <polyline points="1140.0,360 1432,360 1432,504.0 1420,504.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>

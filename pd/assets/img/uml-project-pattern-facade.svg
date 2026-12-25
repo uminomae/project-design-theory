@@ -9,13 +9,14 @@
 <path d="M115.0,236 L132.0,219 L149.0,236 L132.0,253 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
 <path d="M149.0,236 H173.0 M164.0,230 L173.0,236 L164.0,242" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="175.0" y="190.0" width="84.7" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
-<text x="217.4" y="220.8" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">1.</text>
-<text x="217.4" y="235.1" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">場を整える()</text>
+<text x="217.4" y="213.7" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">1.</text>
+<text x="217.4" y="228.0" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">コントラスト</text>
+<text x="217.4" y="242.3" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">を強める()</text>
 <text x="217.4" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
 <path d="M259.7,236 H283.7 M274.7,230 L283.7,236 L274.7,242" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="285.7" y="204.0" width="55.1" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
-<text x="313.3" y="230.8" font-size="18" text-anchor="middle" fill="#0f172a">整え</text>
-<text x="313.3" y="254.2" font-size="18" text-anchor="middle" fill="#0f172a">た場</text>
+<text x="313.3" y="232.8" font-size="11" text-anchor="middle" fill="#0f172a">差の見</text>
+<text x="313.3" y="247.1" font-size="11" text-anchor="middle" fill="#0f172a">える資料</text>
 <path d="M340.8,236 H364.8 M355.8,230 L364.8,236 L355.8,242" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="366.8" y="190.0" width="84.7" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
 <text x="409.2" y="220.2" font-size="13" text-anchor="middle" fill="#0f172a" font-weight="bold">2.</text>

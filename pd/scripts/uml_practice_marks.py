@@ -282,6 +282,8 @@ def draw_flow(m):
         while fs > 11 and max(_em(s) for s in ls) * fs > room:
             fs -= 1
             ls = [t] if _em(t) * fs <= room else _two_lines(t, fs, room)
+        while _em(ls[-1]) * fs > w:  # いちばん小さくしても、二行では箱からはみ出す長い名は、行を足して折る
+            ls[-1:] = _two_lines(ls[-1], fs, room)
         at = "".join(f' {a.replace("_", "-")}="{v}"' for a, v in k.items())
         for j, s in enumerate(ls):
             o.append(f'<text x="{x + w / 2:.1f}" y="{cy + fs * 0.36 + (j - (len(ls) - 1) / 2) * fs * 1.3:.1f}" font-size="{fs}" text-anchor="middle"{at}>{e(s)}</text>')
