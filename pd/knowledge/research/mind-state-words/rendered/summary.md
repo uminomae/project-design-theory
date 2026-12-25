@@ -1,3 +1,65 @@
+<details class="msw-word" data-yomi="しさくやるーる" data-updated="2026-12-25" data-page="10" data-page-title="心理的安全性とは" data-rows="7" data-basis="27"><summary><span class="msw-head">「心理的安全性を高めよう」が、施策やルールになりやすい形<span class="msw-meta">心理的安全性とは・7 段階・最終更新 2026-12-25</span></span></summary>
+
+<div id="msw-word-psychological-safety-policy" data-peek-title="「心理的安全性を高めよう」が、施策やルールになりやすい形">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="psychological-safety.html">心理的安全性とは</a>」（概念ページ）</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 施策やルールがなりやすい形（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-self-protective-rules" data-peek-remote data-peek-mark="sf-sp-rules">11 目先の得か罰を避けるために守る</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-self-protective-fear" data-peek-remote data-peek-mark="sf-sp-main">13 滅ぼされる・隷属させられる</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-self-protective-defense" data-peek-remote data-peek-mark="sf-sp-def">16 人のせいにする・投影</a></li></ul> | <ul class="cell-list"><li>罰と監視で守らせる規則</li><li>破った人を探す仕組み</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-conformist-rules" data-peek-remote data-peek-mark="sf-conf-rules">15 規則を問わずに従う</a>・<a href="stage-descriptions.html#sf-conformist-rules" data-peek-remote data-peek-mark="sf-conf-rules-2">17 自分たちのやり方が正しい</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-conformist-fear" data-peek-remote data-peek-mark="sf-conf-main">21 属せない・追い出される</a>・<a href="stage-descriptions.html#sf-conformist-fear" data-peek-remote data-peek-mark="sf-conf-main-2">22 大事な人に認められない</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-conformist-defense" data-peek-remote data-peek-mark="sf-conf-def">24 投影と取り入れ・否認</a></li></ul> | <ul class="cell-list"><li>「みんなで仲良く」「波風を立てない」を正解とするルール</li><li>異論を、和を乱すものとして扱う</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-expert-rules" data-peek-remote data-peek-mark="sf-ex-rules">14 唯一の正しいやり方</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-expert-fear" data-peek-remote data-peek-mark="sf-ex-main">18 自分の特別さを失う</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-expert-defense" data-peek-remote data-peek-mark="sf-ex-def">22 知性化・合理化・言い逃れ</a></li></ul> | <ul class="cell-list"><li>一つの正しい手順やチェックリストとしての施策</li><li>手順どおりかで評価する</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-achiever-rules" data-peek-remote data-peek-mark="sf-ach-rules">17 理由を添えて規則を曲げる</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-achiever-fear" data-peek-remote data-peek-mark="sf-ach-fear">24 依存と服従へ引き戻される</a>・<a href="stage-descriptions.html#sf-achiever-fear" data-peek-remote data-peek-mark="sf-ach-fear-2">25 前進と統制を失う</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-achiever-defense" data-peek-remote data-peek-mark="sf-ach-def">26 知性化・合理化・影の抑え込み</a></li></ul> | <ul class="cell-list"><li>成果を上げるための指標としての施策</li><li>数値の目標を置いて高める</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-pluralist-rules" data-peek-remote data-peek-mark="sf-pl-rules">15 どの見方も等しい</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-pluralist-fear" data-peek-remote data-peek-mark="sf-pl-box">20 慣習の枠へ引き戻される</a>・<a href="stage-descriptions.html#sf-pluralist-fear" data-peek-remote data-peek-mark="sf-pl-parts">21 自分の中の違う部分</a>・<a href="stage-descriptions.html#sf-pluralist-fear" data-peek-remote data-peek-mark="sf-pl-text">26 誰も先に立って決めなくなる</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-pluralist-defense" data-peek-remote data-peek-mark="sf-pl-def">27 皮肉と虚無</a></li></ul> | <ul class="cell-list"><li>全員の声を等しく聞く場づくり</li><li>どの見方も等しく見るので、施策の良し悪しを評価する拠り所を置きにくい</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-strategist-rules" data-peek-remote data-peek-mark="sf-st-rules">21 いくつもの見方を比べてまとめる</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-strategist-fear" data-peek-remote data-peek-mark="sf-st-main">28 可能性を果たせない</a>・<a href="stage-descriptions.html#sf-strategist-fear" data-peek-remote data-peek-mark="sf-st-main-3">30 普遍的な原理に沿って生きられない</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-strategist-defense" data-peek-remote data-peek-mark="sf-st-def">32 抑制・利他・ユーモア</a></li></ul> | <ul class="cell-list"><li>場面に合わせて形を変える施策</li><li>異論を、決めるための材料にする仕組み</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-construct-aware-rules" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-construct-aware-fear" data-peek-remote data-peek-mark="sf-ca-main">21 理解してくれる人はいない</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-construct-aware-defense" data-peek-remote data-peek-mark="sf-ca-def">24 昇華・ユーモア・括弧に入れる</a></li></ul> | <ul class="cell-list"><li>正解を置かない施策</li><li>言葉にしにくいものを残す余地</li></ul> |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた、不安・おそれ・防衛・規則や正しさとの関わりです。推測の列は、研究に書かれたものではありません。根拠の列から、Claude が整理したものです。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="しんりてきあんぜんせいをたかめよう" data-updated="2026-12-25" data-page="10" data-page-title="心理的安全性とは" data-rows="7" data-basis="20"><summary><span class="msw-head">「心理的安全性を高めよう」の聞こえ方<span class="msw-meta">心理的安全性とは・7 段階・最終更新 2026-12-25</span></span></summary>
+
+<div id="msw-word-psychological-safety" data-peek-title="「心理的安全性を高めよう」の聞こえ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="psychological-safety.html">心理的安全性とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 「心理的安全性を高めよう」がどう聞こえやすいか（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-self-protective-fear" data-peek-remote data-peek-mark="sf-sp-main">13 滅ぼされる・隷属させられる</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-self-protective-defense" data-peek-remote data-peek-mark="sf-sp-def">16 人のせいにする・投影</a></li></ul> | <ul class="cell-list"><li>自分が責められない、罰されないこと</li><li>言ったことで自分が不利にならないこと</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-conformist-fear" data-peek-remote data-peek-mark="sf-conf-main">21 属せない・追い出される</a>・<a href="stage-descriptions.html#sf-conformist-fear" data-peek-remote data-peek-mark="sf-conf-main-2">22 大事な人に認められない</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-conformist-defense" data-peek-remote data-peek-mark="sf-conf-def">24 投影と取り入れ・否認</a></li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#sf-conformist-org" data-peek-remote data-peek-mark="sf-conf-org">26 明確な階層のある組織</a></li></ul> | <ul class="cell-list"><li>みんなで仲良くし、仲間外れにしないこと</li><li>波風を立てず、角の立つことは言わないこと</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-expert-fear" data-peek-remote data-peek-mark="sf-ex-main">18 自分の特別さを失う</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-expert-defense" data-peek-remote data-peek-mark="sf-ex-def">22 知性化・合理化・言い逃れ</a></li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#sf-expert-org" data-peek-remote data-peek-mark="sf-ex-org">24 専門職の一部がなじむ段階</a></li></ul> | <ul class="cell-list"><li>自分の専門や判断を否定されないこと</li><li>分かっていない人に口を出されないこと</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-achiever-fear" data-peek-remote data-peek-mark="sf-ach-fear">24 依存と服従へ引き戻される</a>・<a href="stage-descriptions.html#sf-achiever-fear" data-peek-remote data-peek-mark="sf-ach-fear-2">25 前進と統制を失う</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-achiever-defense" data-peek-remote data-peek-mark="sf-ach-def">26 知性化・合理化・影の抑え込み</a></li></ul> | <ul class="cell-list"><li>成果に口を出されないこと</li><li>成果を上げるために高める手段</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-pluralist-fear" data-peek-remote data-peek-mark="sf-pl-box">20 慣習の枠へ引き戻される</a>・<a href="stage-descriptions.html#sf-pluralist-fear" data-peek-remote data-peek-mark="sf-pl-parts">21 自分の中の違う部分</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-pluralist-defense" data-peek-remote data-peek-mark="sf-pl-def">27 皮肉と虚無</a></li></ul> | <ul class="cell-list"><li>一つの正解を押しつけられないこと</li><li>上からの「高めよう」という号令そのものが、押しつけに聞こえることもある</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-strategist-fear" data-peek-remote data-peek-mark="sf-st-main">28 可能性を果たせない</a>・<a href="stage-descriptions.html#sf-strategist-fear" data-peek-remote data-peek-mark="sf-st-main-3">30 普遍的な原理に沿って生きられない</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-strategist-defense" data-peek-remote data-peek-mark="sf-st-def">32 抑制・利他・ユーモア</a></li></ul> | 異論や失敗を、学びと変化の材料として出し合えること |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-construct-aware-fear" data-peek-remote data-peek-mark="sf-ca-main">21 理解してくれる人はいない</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-construct-aware-defense" data-peek-remote data-peek-mark="sf-ca-def">24 昇華・ユーモア・括弧に入れる</a></li></ul> | 言葉にしきれないことも、決めつけずに受け止め合えること |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた不安・おそれと防衛に、一部の段階について書いた、引き寄せられる組織の記述を足したものです。推測の列は、研究に書かれたものではありません。根拠の列と、「心理的安全性とは」の第四部の章「受け取り方のずれ」をもとに、Claude が整理したものです。順応の段階で、大きな存在に受け入れられ、守られることを求める、という点だけは、クック＝グロイターが書いています（p.34）。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
+
+段階ごとに人が引き寄せられる組織の記述はありますが、その組み合わせで組織がよく機能することを確かめた研究は、調べた範囲では見当たりませんでした。
+
+</details>
+
+</div>
+
+</details>
+
 <details class="msw-word" data-yomi="かいぎ" data-updated="2026-12-24" data-page="19" data-page-title="会議とは" data-rows="8" data-basis="21"><summary><span class="msw-head">「会議」の受け取られ方<span class="msw-meta">会議とは・8 段階・最終更新 2026-12-24</span></span></summary>
 
 <div id="msw-word-meeting" data-peek-title="「会議」の受け取られ方">
@@ -434,68 +496,6 @@
 原典が、体と心のつながりを名指して書いているのは、多元の段階（個人主義の形・p.57）です。順応・専門家・達成者の説明には、体と心のつながりを名指した所が見つからなかったので、気持ちの扱い方や、確かめ方の記述を根拠にしました。
 
 著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
-
-</details>
-
-</div>
-
-</details>
-
-<details class="msw-word" data-yomi="しさくやるーる" data-updated="2026-12-23" data-page="10" data-page-title="心理的安全性とは" data-rows="7" data-basis="27"><summary><span class="msw-head">「心理的安全性を高めよう」が、施策やルールになりやすい形<span class="msw-meta">心理的安全性とは・7 段階・最終更新 2026-12-23</span></span></summary>
-
-<div id="msw-word-psychological-safety-policy" data-peek-title="「心理的安全性を高めよう」が、施策やルールになりやすい形">
-
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="psychological-safety.html">心理的安全性とは</a>」（概念ページ）</p>
-
-<div class="tablefit ks-stack">
-
-| 段階 | 根拠にした原典の記述（番号と見出し） | 施策やルールがなりやすい形（推測） |
-|---|---|---|
-| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-self-protective-rules" data-peek-remote data-peek-mark="sf-sp-rules">11 目先の得か罰を避けるために守る</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-self-protective-fear" data-peek-remote data-peek-mark="sf-sp-main">13 滅ぼされる・隷属させられる</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-self-protective-defense" data-peek-remote data-peek-mark="sf-sp-def">16 人のせいにする・投影</a></li></ul> | <ul class="cell-list"><li>罰と監視で守らせる規則</li><li>破った人を探す仕組み</li></ul> |
-| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-conformist-rules" data-peek-remote data-peek-mark="sf-conf-rules">15 規則を問わずに従う</a>・<a href="stage-descriptions.html#sf-conformist-rules" data-peek-remote data-peek-mark="sf-conf-rules-2">17 自分たちのやり方が正しい</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-conformist-fear" data-peek-remote data-peek-mark="sf-conf-main">21 属せない・追い出される</a>・<a href="stage-descriptions.html#sf-conformist-fear" data-peek-remote data-peek-mark="sf-conf-main-2">22 大事な人に認められない</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-conformist-defense" data-peek-remote data-peek-mark="sf-conf-def">24 投影と取り入れ・否認</a></li></ul> | <ul class="cell-list"><li>「みんなで仲良く」「波風を立てない」を正解とするルール</li><li>異論を、和を乱すものとして扱う</li></ul> |
-| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-expert-rules" data-peek-remote data-peek-mark="sf-ex-rules">14 唯一の正しいやり方</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-expert-fear" data-peek-remote data-peek-mark="sf-ex-main">18 自分の特別さを失う</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-expert-defense" data-peek-remote data-peek-mark="sf-ex-def">22 知性化・合理化・言い逃れ</a></li></ul> | <ul class="cell-list"><li>一つの正しい手順やチェックリストとしての施策</li><li>手順どおりかで評価する</li></ul> |
-| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-achiever-rules" data-peek-remote data-peek-mark="sf-ach-rules">17 理由を添えて規則を曲げる</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-achiever-fear" data-peek-remote data-peek-mark="sf-ach-fear">24 依存と服従へ引き戻される</a>・<a href="stage-descriptions.html#sf-achiever-fear" data-peek-remote data-peek-mark="sf-ach-fear-2">25 前進と統制を失う</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-achiever-defense" data-peek-remote data-peek-mark="sf-ach-def">26 知性化・合理化・影の抑え込み</a></li></ul> | <ul class="cell-list"><li>成果を上げるための指標としての施策</li><li>数値の目標を置いて高める</li></ul> |
-| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-pluralist-rules" data-peek-remote data-peek-mark="sf-pl-rules">15 どの見方も等しい</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-pluralist-fear" data-peek-remote data-peek-mark="sf-pl-box">20 慣習の枠へ引き戻される</a>・<a href="stage-descriptions.html#sf-pluralist-fear" data-peek-remote data-peek-mark="sf-pl-parts">21 自分の中の違う部分</a>・<a href="stage-descriptions.html#sf-pluralist-fear" data-peek-remote data-peek-mark="sf-pl-text">26 誰も先に立って決めなくなる</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-pluralist-defense" data-peek-remote data-peek-mark="sf-pl-def">27 皮肉と虚無</a></li></ul> | <ul class="cell-list"><li>全員の声を等しく聞く場づくり</li><li>どの見方も等しく見るので、施策の良し悪しを評価する拠り所を置きにくい</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-strategist-rules" data-peek-remote data-peek-mark="sf-st-rules">21 いくつもの見方を比べてまとめる</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-strategist-fear" data-peek-remote data-peek-mark="sf-st-main">28 可能性を果たせない</a>・<a href="stage-descriptions.html#sf-strategist-fear" data-peek-remote data-peek-mark="sf-st-main-3">30 普遍的な原理に沿って生きられない</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-strategist-defense" data-peek-remote data-peek-mark="sf-st-def">32 抑制・利他・ユーモア</a></li></ul> | <ul class="cell-list"><li>場面に合わせて形を変える施策</li><li>異論を、決めるための材料にする仕組み</li></ul> |
-| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-construct-aware-rules" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-construct-aware-fear" data-peek-remote data-peek-mark="sf-ca-main">21 理解してくれる人はいない</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-construct-aware-defense" data-peek-remote data-peek-mark="sf-ca-def">24 昇華・ユーモア・括弧に入れる</a></li></ul> | <ul class="cell-list"><li>正解を置かない施策</li><li>言葉にしにくいものを残す余地</li></ul> |
-
-</div>
-
-<details class="msw-notes"><summary>この表について</summary>
-
-根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた、不安・おそれ・防衛・規則や正しさとの関わりです。推測の列は、研究に書かれたものではありません。根拠の列から、Claude が整理したものです。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
-
-</details>
-
-</div>
-
-</details>
-
-<details class="msw-word" data-yomi="しんりてきあんぜんせいをたかめよう" data-updated="2026-12-23" data-page="10" data-page-title="心理的安全性とは" data-rows="7" data-basis="20"><summary><span class="msw-head">「心理的安全性を高めよう」の聞こえ方<span class="msw-meta">心理的安全性とは・7 段階・最終更新 2026-12-23</span></span></summary>
-
-<div id="msw-word-psychological-safety" data-peek-title="「心理的安全性を高めよう」の聞こえ方">
-
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="psychological-safety.html">心理的安全性とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
-
-<div class="tablefit ks-stack">
-
-| 段階 | 根拠にした原典の記述（番号と見出し） | 「心理的安全性を高めよう」がどう聞こえやすいか（推測） |
-|---|---|---|
-| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-self-protective-fear" data-peek-remote data-peek-mark="sf-sp-main">13 滅ぼされる・隷属させられる</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-self-protective-defense" data-peek-remote data-peek-mark="sf-sp-def">16 人のせいにする・投影</a></li></ul> | <ul class="cell-list"><li>自分が責められない、罰されないこと</li><li>言ったことで自分が不利にならないこと</li></ul> |
-| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-conformist-fear" data-peek-remote data-peek-mark="sf-conf-main">21 属せない・追い出される</a>・<a href="stage-descriptions.html#sf-conformist-fear" data-peek-remote data-peek-mark="sf-conf-main-2">22 大事な人に認められない</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-conformist-defense" data-peek-remote data-peek-mark="sf-conf-def">24 投影と取り入れ・否認</a></li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#sf-conformist-org" data-peek-remote data-peek-mark="sf-conf-org">26 明確な階層のある組織</a></li></ul> | <ul class="cell-list"><li>みんなで仲良くし、仲間外れにしないこと</li><li>波風を立てず、角の立つことは言わないこと</li></ul> |
-| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-expert-fear" data-peek-remote data-peek-mark="sf-ex-main">18 自分の特別さを失う</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-expert-defense" data-peek-remote data-peek-mark="sf-ex-def">22 知性化・合理化・言い逃れ</a></li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#sf-expert-org" data-peek-remote data-peek-mark="sf-ex-org">24 専門職の一部がなじむ段階</a></li></ul> | <ul class="cell-list"><li>自分の専門や判断を否定されないこと</li><li>分かっていない人に口を出されないこと</li></ul> |
-| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-achiever-fear" data-peek-remote data-peek-mark="sf-ach-fear">24 依存と服従へ引き戻される</a>・<a href="stage-descriptions.html#sf-achiever-fear" data-peek-remote data-peek-mark="sf-ach-fear-2">25 前進と統制を失う</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-achiever-defense" data-peek-remote data-peek-mark="sf-ach-def">26 知性化・合理化・影の抑え込み</a></li></ul> | <ul class="cell-list"><li>成果に口を出されないこと</li><li>成果を上げるために高める手段</li></ul> |
-| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-pluralist-fear" data-peek-remote data-peek-mark="sf-pl-box">20 慣習の枠へ引き戻される</a>・<a href="stage-descriptions.html#sf-pluralist-fear" data-peek-remote data-peek-mark="sf-pl-parts">21 自分の中の違う部分</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-pluralist-defense" data-peek-remote data-peek-mark="sf-pl-def">27 皮肉と虚無</a></li></ul> | <ul class="cell-list"><li>一つの正解を押しつけられないこと</li><li>上からの「高めよう」という号令そのものが、押しつけに聞こえることもある</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-strategist-fear" data-peek-remote data-peek-mark="sf-st-main">28 可能性を果たせない</a>・<a href="stage-descriptions.html#sf-strategist-fear" data-peek-remote data-peek-mark="sf-st-main-3">30 普遍的な原理に沿って生きられない</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-strategist-defense" data-peek-remote data-peek-mark="sf-st-def">32 抑制・利他・ユーモア</a></li></ul> | 異論や失敗を、学びと変化の材料として出し合えること |
-| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-construct-aware-fear" data-peek-remote data-peek-mark="sf-ca-main">21 理解してくれる人はいない</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-construct-aware-defense" data-peek-remote data-peek-mark="sf-ca-def">24 昇華・ユーモア・括弧に入れる</a></li></ul> | 言葉にしきれないことも、決めつけずに受け止め合えること |
-
-</div>
-
-<details class="msw-notes"><summary>この表について</summary>
-
-根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた不安・おそれと防衛に、一部の段階について書いた、引き寄せられる組織の記述を足したものです。推測の列は、研究に書かれたものではありません。根拠の列と、「心理的安全性とは」の第四部の章「受け取り方のずれ」をもとに、Claude が整理したものです。順応の段階で、大きな存在に受け入れられ、守られることを求める、という点だけは、クック＝グロイターが書いています（p.34）。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
-
-段階ごとに人が引き寄せられる組織の記述はありますが、その組み合わせで組織がよく機能することを確かめた研究は、調べた範囲では見当たりませんでした。
 
 </details>
 
