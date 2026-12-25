@@ -6353,6 +6353,97 @@
         ]
       },
       "example": "表がひとりで育ち始めたら、手を離す"
+    },
+    {
+      "id": "letting-design-self-protective",
+      "word": "letting-design",
+      "stage": "self-protective",
+      "text": "任せるときは、相手が何を求めているかを読んで、うまく動かそうとするのかもしれない。任されるときは、自分に得があるかを先に見そう。得が見えれば、動き出しは早そう",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-rules"
+        ]
+      },
+      "example": "「それで、私に何の得がありますか」と聞く"
+    },
+    {
+      "id": "letting-design-conformist",
+      "word": "letting-design",
+      "stage": "conformist",
+      "text": "任せるときは、決まりや前例のとおりに頼みそう。任されるときは、はっきりした指示があると動きやすく、直しを求められると、責められたように聞こえるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-instr",
+          "conf-feedback"
+        ]
+      },
+      "example": "「前と同じ形でよいですか」と確かめる"
+    },
+    {
+      "id": "letting-design-expert",
+      "word": "letting-design",
+      "stage": "expert",
+      "text": "任せるときは、自分のやり方でしてほしくなり、違うと引き取ってしまいそう。任されるときは、腕を見せる場になり、直しは腕への非難に聞こえるのかもしれない",
+      "basis": {
+        "items": [
+          "ex-delegate",
+          "ex-crit"
+        ]
+      },
+      "example": "渡した図面を、夜のうちに自分で描き直す"
+    },
+    {
+      "id": "letting-design-achiever",
+      "word": "letting-design",
+      "stage": "achiever",
+      "text": "任せるときは、目標をそろえて、やり方は相手に預けられそう。その分、うまく見通せていると思い、見直す手がかりを渡し忘れることも起こりそう",
+      "basis": {
+        "items": [
+          "ach-oth-6",
+          "ach-control"
+        ]
+      },
+      "example": "目標と期限だけを渡して、途中のずれに後で気づく"
+    },
+    {
+      "id": "letting-design-pluralist",
+      "word": "letting-design",
+      "stage": "pluralist",
+      "text": "任せるときも、任されるときも、一緒に決める過程を大事にするのかもしれない。だれが決めるのかが、あいまいなままになることも起こりそう",
+      "basis": {
+        "items": [
+          "pl-process",
+          "pl-text"
+        ]
+      },
+      "example": "「みんなで決めよう」と言って、決める人がいない"
+    },
+    {
+      "id": "letting-design-strategist",
+      "word": "letting-design",
+      "stage": "strategist",
+      "text": "任せるときは、相手が自分のやり方を見つけるのを待てそう。育ってほしい思いが先に立ち、いまは指示がほしいという求めを見落とすことも起こりそう",
+      "basis": {
+        "items": [
+          "st-oth-7",
+          "st-recipient"
+        ]
+      },
+      "example": "「どうしたいですか」と問い返して、相手が困る"
+    },
+    {
+      "id": "letting-design-construct-aware",
+      "word": "letting-design",
+      "stage": "construct-aware",
+      "text": "自分がいなくても回ることを、任せ終えたしるしと見るのかもしれない。渡した六つの動きも、仮に引いた線の一つとして見えそう",
+      "basis": {
+        "items": [
+          "ca-dispensable",
+          "ca-maps"
+        ]
+      },
+      "example": "手順書を渡しながら、「合わなければ捨ててください」と添える"
     }
   ],
   "tables": {
@@ -9688,6 +9779,55 @@
         {
           "stage": "construct-aware",
           "reading": "metadesign-construct-aware",
+          "label": "構成への気づき（Construct-aware／Ego-aware）"
+        }
+      ],
+      "kind": "test",
+      "compact": true
+    },
+    {
+      "id": "letting-design",
+      "page": "letting-design",
+      "lang": "ja",
+      "term": "任せる",
+      "yomi": "まかせる",
+      "title": "「任せる」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "任せるとき・任されるときに起こりそうなこと（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、人に任せること・指示や講評の受け取り方・統制の記述を拾い、番号と見出しで並べたものです。見出しは Claude が付けました。原典に、人に任せることの記述があるのは、このうち専門家と達成者の段階です。著者は、構成への気づきの段階の記述は、当たる人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと断っています（p.74）。推測の列は、同じ行の根拠を、任せる場面に当てた Claude の推測です。例は、作ったものです。一つの段階の中にも、いくつもの受け取り方がありえます。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "letting-design-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "letting-design-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "letting-design-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "letting-design-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "letting-design-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "letting-design-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "letting-design-construct-aware",
           "label": "構成への気づき（Construct-aware／Ego-aware）"
         }
       ],

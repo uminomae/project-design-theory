@@ -857,6 +857,36 @@
 
 </details>
 
+<details class="msw-word" data-yomi="まかせる" data-updated="2026-12-26" data-page="30" data-page-title="デザインさせる方法" data-rows="7" data-basis="14"><summary><span class="msw-head">「任せる」の受け取られ方<span class="msw-meta">デザインさせる方法・7 段階・最終更新 2026-12-26</span></span></summary>
+
+<div id="msw-word-letting-design" data-peek-title="「任せる」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="letting-design.html">デザインさせる方法</a>」</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 任せるとき・任されるときに起こりそうなこと（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-1">1 分かれば思うように動かせる</a>（p.25）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-rules">11 目先の得か罰を避けるために守る</a>（p.25）</li></ul> | <ul class="cell-list"><li>任せるときは、相手が何を求めているかを読んで、うまく動かそうとするのかもしれない</li><li>任されるときは、自分に得があるかを先に見そう</li><li>得が見えれば、動き出しは早そう</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-feedback">5 講評は批判として受け取る</a>（p.31）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-instr">18 はっきりした指示を好む</a>（p.34）</li></ul> | <ul class="cell-list"><li>任せるときは、決まりや前例のとおりに頼みそう</li><li>任されるときは、はっきりした指示があると動きやすく、直しを求められると、責められたように聞こえるのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-crit">6 批判は人の全体への叱責</a>（p.37）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-delegate">8 任せても、自分のやり方を求める</a>（p.38）</li></ul> | <ul class="cell-list"><li>任せるときは、自分のやり方でしてほしくなり、違うと引き取ってしまいそう</li><li>任されるときは、腕を見せる場になり、直しは腕への非難に聞こえるのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-oth-6">6 本当に人に任せられる</a>（p.48）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control">20 統制できる度合いを高く見る</a>（p.48）</li></ul> | <ul class="cell-list"><li>任せるときは、目標をそろえて、やり方は相手に預けられそう</li><li>その分、うまく見通せていると思い、見直す手がかりを渡し忘れることも起こりそう</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-process">4 成果から過程と関係へ</a>（p.57）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">26 誰も先に立って決めなくなる</a>（p.59）</li></ul> | <ul class="cell-list"><li>任せるときも、任されるときも、一緒に決める過程を大事にするのかもしれない</li><li>だれが決めるのかが、あいまいなままになることも起こりそう</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-recipient">9 受け手の求めを軽んじうる</a>（p.69）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-7">12 相手の自律を認める</a>（p.71）</li></ul> | <ul class="cell-list"><li>任せるときは、相手が自分のやり方を見つけるのを待てそう</li><li>育ってほしい思いが先に立ち、いまは指示がほしいという求めを見落とすことも起こりそう</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-maps">17 全体を包む地図を作る</a>（pp.77–78）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-dispensable">25 自分が要らなくなるとき</a>（p.83）</li></ul> | <ul class="cell-list"><li>自分がいなくても回ることを、任せ終えたしるしと見るのかもしれない</li><li>渡した六つの動きも、仮に引いた線の一つとして見えそう</li></ul> |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、人に任せること・指示や講評の受け取り方・統制の記述を拾い、番号と見出しで並べたものです。見出しは Claude が付けました。原典に、人に任せることの記述があるのは、このうち専門家と達成者の段階です。著者は、構成への気づきの段階の記述は、当たる人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと断っています（p.74）。推測の列は、同じ行の根拠を、任せる場面に当てた Claude の推測です。例は、作ったものです。一つの段階の中にも、いくつもの受け取り方がありえます。
+
+</details>
+
+</div>
+
+</details>
+
 <details class="msw-word" data-yomi="めたでざいん" data-updated="2026-12-26" data-page="29" data-page-title="メタデザインとは" data-rows="7" data-basis="16"><summary><span class="msw-head">「メタデザイン」の受け取られ方<span class="msw-meta">メタデザインとは・7 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-metadesign" data-peek-title="「メタデザイン」の受け取られ方">
