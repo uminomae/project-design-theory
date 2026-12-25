@@ -213,6 +213,7 @@
     "https://uminomae.github.io/project-design-theory/reader/reasoning.html",
     "https://uminomae.github.io/project-design-theory/reader/rotation-multiplication.html",
     "https://uminomae.github.io/project-design-theory/reader/saintification.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-acceptance.html",
     "https://uminomae.github.io/project-design-theory/reader/self-other-boundary.html",
     "https://uminomae.github.io/project-design-theory/reader/self-realization.html",
     "https://uminomae.github.io/project-design-theory/reader/self-stage-circle.html",
@@ -1350,7 +1351,7 @@
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.003",
+   "version": "1.004",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -1359,6 +1360,7 @@
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
     "https://uminomae.github.io/project-design-theory/reader/holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-acceptance.html",
     "https://uminomae.github.io/project-design-theory/reader/self-realization.html",
     "https://uminomae.github.io/project-design-theory/reader/shikan.html",
     "https://uminomae.github.io/project-design-theory/reader/trust.html"
@@ -3650,6 +3652,7 @@
     "https://uminomae.github.io/project-design-theory/reader/psychological-well-being.html",
     "https://uminomae.github.io/project-design-theory/reader/quantum-field-theory.html",
     "https://uminomae.github.io/project-design-theory/reader/reasoning.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-acceptance.html",
     "https://uminomae.github.io/project-design-theory/reader/self-other-boundary.html",
     "https://uminomae.github.io/project-design-theory/reader/self-realization.html",
     "https://uminomae.github.io/project-design-theory/reader/shadow.html",
@@ -6683,6 +6686,7 @@
     "https://uminomae.github.io/project-design-theory/reader/reasoning.html",
     "https://uminomae.github.io/project-design-theory/reader/rotation-multiplication.html",
     "https://uminomae.github.io/project-design-theory/reader/saintification.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-acceptance.html",
     "https://uminomae.github.io/project-design-theory/reader/self-other-boundary.html",
     "https://uminomae.github.io/project-design-theory/reader/self-realization.html",
     "https://uminomae.github.io/project-design-theory/reader/self-stage-circle.html",
@@ -8016,6 +8020,29 @@
    }
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/self-acceptance.html",
+   "path": "pd/reader/self-acceptance.html",
+   "title": "自己受容とは | Project Design",
+   "lang": "ja",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/glossary.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
+    "https://uminomae.github.io/project-design-theory/reader/acceptance.html",
+    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-realization.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/self-other-boundary.html",
    "path": "pd/reader/self-other-boundary.html",
    "title": "自他境界とは | Project Design",
@@ -8950,6 +8977,7 @@
     "https://uminomae.github.io/project-design-theory/reader/reasoning.html",
     "https://uminomae.github.io/project-design-theory/reader/rotation-multiplication.html",
     "https://uminomae.github.io/project-design-theory/reader/saintification.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-acceptance.html",
     "https://uminomae.github.io/project-design-theory/reader/self-other-boundary.html",
     "https://uminomae.github.io/project-design-theory/reader/self-realization.html",
     "https://uminomae.github.io/project-design-theory/reader/self-stage-circle.html",

@@ -2093,6 +2093,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 自己受容とは（標準ライブラリ・工事中）。見かけだけのものと、腹に落ちたものの違いを見る（2026-12-26）
+        ROOT / "knowledge/research/self-acceptance/READER-self-acceptance.md",
+        ROOT / "scripts/reader-self-acceptance-template.html",
+        ROOT / "reader/self-acceptance.html",
+        "flow",
+    ),
+    (
         # 受容を、名前で読み分ける（アダプタ・工事中）。受容の一語が指すものに、条件が分かる用語を付ける（2026-12-25）
         ROOT / "knowledge/research/acceptance-names/READER-acceptance-names.md",
         ROOT / "scripts/reader-acceptance-names-template.html",

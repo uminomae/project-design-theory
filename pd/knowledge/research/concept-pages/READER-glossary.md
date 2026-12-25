@@ -96,6 +96,7 @@
 - **[目撃者](witness.html)**：一旦の定義は、章「[目撃者を、一旦どう定義するか](witness.html#目撃者を一旦どう定義するか)」にあります。
 - **[情動伝染](emotional-contagion.html)**：一旦の定義は、章「[情動伝染を、一旦どう定義するか](emotional-contagion.html#情動伝染を一旦どう定義するか)」にあります。
 - **[価値](value.html)**：一旦の定義は、章「[価値を、一旦どう定義するか](value.html#価値を一旦どう定義するか)」にあります。
+- **[自己受容](self-acceptance.html)**：一旦の定義は、章「[自己受容を、一旦どう定義するか](self-acceptance.html#自己受容を一旦どう定義するか)」にあります。
 - **[受容](acceptance.html)**：一旦の定義は、章「[受容を、一旦どう定義するか](acceptance.html#受容を一旦どう定義するか)」にあります。
 - **[解釈](interpretation.html)**：🚧 一旦の定義は工事中
 - **[開発](development.html)**：一旦の定義は、章「[開発を、一旦どう定義するか](development.html#開発を一旦どう定義するか)」にあります。

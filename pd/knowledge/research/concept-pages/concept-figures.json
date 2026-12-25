@@ -4436,6 +4436,27 @@
       "zoom_title": "受容のクラス図"
     },
     {
+      "id": "self-acceptance-definition",
+      "page": "self-acceptance",
+      "anchor": "READER-self-acceptance.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "「自己受容」が何を指すかの幅と、このサイトが思い描く自己受容を、一枚で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-self-acceptance.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-self-acceptance-definition.svg",
+      "alt": "中央に「自己受容」のクラスがあります。性質は、「受け入れるもの」（良い面も悪い面も含めた、ありのままの自分）、「このサイトが思い描くもの」（見かけや頭の中だけでなく、腹に落ちている）、「不安」（出ても、共にいられる）です。下位の組「自己受容を何と見るか」に、「気づきがひとまとまりになること」「低い評価を認めること」「良い面も悪い面も認めること」「姿勢や過程」が並びます。つながりの線が、「受容」（自分に向く受容）、「自己実現」（最初の位置に置かれる）へ伸びます。区別の線が、「自尊心」（自分を高く評価すること）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「自信があることを、自己受容と読まない」。",
+      "caption": "自己受容を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-26",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "自己受容のクラス図"
+    },
+    {
       "id": "interpretation-definition",
       "page": "interpretation",
       "anchor": "READER-interpretation.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
