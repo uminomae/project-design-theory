@@ -18,7 +18,7 @@ date: 2026-12-13
 
 <!--OPEN-->
 
-人の心は、本人が思っているとおりにできているのでしょうか。小説『ジキル博士とハイド氏』のいちばん大事な場面は、作者のスティーヴンソンが起きて考えたものではありませんでした。スティーヴンソンは、筋が思いつかずに二日のあいだ悩みました。二日目の夜、眠っているあいだに見た夢の中に、ハイドが薬をのんで、追っ手の目の前で姿を変える場面がありました。目が覚めてから、スティーヴンソンは、残りの部分を、起きたまま自分で考えて書きました。のちに随筆「夢についての一章」（1888 年）で、スティーヴンソンは、夢の中で話を作って見せてくれる者たちを「小さな人たち」と呼び、その者たちは誰なのか、夢を見ているのは誰なのか、と問いました。夢を見ているのは自分だ、とスティーヴンソンは答えています。けれども、起きて自分で書いたつもりの部分にも、小さな人たちのやり方が見える、とも書いています。
+人の心は、本人が思っているとおりにできているのでしょうか。小説『ジキル博士とハイド氏』の、ハイドが姿を変える場面は、作者のスティーヴンソンが起きて考えたものではありませんでした。スティーヴンソンは、筋が思いつかずに二日のあいだ悩みました。二日目の夜、眠っているあいだに見た夢の中に、ハイドが薬をのんで、追っ手の目の前で姿を変える場面がありました。目が覚めてから、スティーヴンソンは、残りの部分を、起きたまま自分で考えて書きました。のちに随筆「夢についての一章」（1888 年）で、スティーヴンソンは、夢の中で話を作って見せてくれる者たちを「小さな人たち」と呼び、その者たちは誰なのか、夢を見ているのは誰なのか、と問いました。夢を見ているのは自分だ、とスティーヴンソンは答えています。けれども、起きて自分で書いたつもりの部分にも、小さな人たちのやり方が見える、とも書いています。
 
 pjdhiro は、人の心について、こう見ています。
 
@@ -118,11 +118,11 @@ pjdhiro は、人の心について、こう見ています。
 
 <!--REF:心理学-->
 
-出典：Klein (1946) "Notes on some schizoid mechanisms", *International Journal of Psycho-Analysis* [27:99–110](https://pep-web.org/browse/document/IJP.027.0099A)（PEP-Web の記録・本文は有料。本文照合済。良い乳房と悪い乳房、愛と憎しみの分かれ目 p.99、分析から推し量った仮説だという断り p.99、満たされているときと満たされないとき・空想の中で分ける・良い面を大きくして迫害の恐れから守る p.101、理想化された対象へ逃げ込む p.103。読んだ写しは、上げた人と権利が確かめられないので、リンクを張りません（Internet Archive の走査））。
+出典：Klein (1946) "Notes on some schizoid mechanisms", *International Journal of Psycho-Analysis* [27:99–110](https://pep-web.org/browse/document/IJP.027.0099A)（PEP-Web の記録・本文は有料。本文照合済。良い乳房と悪い乳房、愛と憎しみの分かれ目 p.99、分析から推し量った仮説だという断り p.99、満たされているときと満たされないとき・空想の中で分ける・良い面を大きくして迫害の恐れから守る p.101、理想化された対象へ逃げ込む p.103。読んだ写しは、上げた人と権利が確かめられないので、リンクを張りません）。
 
 <!--REF:心理学-->
 
-出典：Jung (1917) "The Psychology of the Unconscious Processes"（Dora Hecht 訳）, *Collected Papers on Analytical Psychology*, 2nd ed., London: Baillière, Tindall and Cox, 1920, pp.354–444（本文照合済（訳）。親の権威の代わり p.408、父の像 p.409、原初の像 p.410、周りの人への持ち上げと見下し pp.432–433。写しは [Internet Archive の Universal Library の版](https://archive.org/details/CollectedPapersOnAnalyticalPsychology)。訳者名は 1922 年刷の写しでも確かめた）／Jung (1919) "Instinct and the Unconscious", *British Journal of Psychology* 10(1):15–23, [doi:10.1111/j.2044-8295.1919.tb00003.x](https://doi.org/10.1111/j.2044-8295.1919.tb00003.x)（本文照合済。元型と集合的無意識 p.19、アウグスティヌスから取った語 p.21。写しは Zenodo にあるパブリックドメインの版。リンク先は確かめ直している途中で、いまは出版社の DOI のリンクだけを張っています）。
+出典：Jung (1917) "The Psychology of the Unconscious Processes"（Dora Hecht 訳）, *Collected Papers on Analytical Psychology*, 2nd ed., London: Baillière, Tindall and Cox, 1920, pp.354–444（本文照合済（訳）。親の権威の代わり p.408、父の像 p.409、原初の像 p.410、周りの人への持ち上げと見下し pp.432–433。写しは [Internet Archive の Universal Library の版](https://archive.org/details/CollectedPapersOnAnalyticalPsychology)。訳者名は 1922 年刷の写しでも確かめた）／Jung (1919) "Instinct and the Unconscious", *British Journal of Psychology* 10(1):15–23, [doi:10.1111/j.2044-8295.1919.tb00003.x](https://doi.org/10.1111/j.2044-8295.1919.tb00003.x)（本文照合済。元型と集合的無意識 p.19、アウグスティヌスから取った語 p.21。写しは Zenodo にあるパブリックドメインの版）。
 
 <!--REF:心理学-->
 

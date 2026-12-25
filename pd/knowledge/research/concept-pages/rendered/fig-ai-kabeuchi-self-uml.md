@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（クラスの操作と、操作が頼るページ）
 - ページの種類（ナレッジタイプ）：やり方（proc）
 - クラス：「AI 壁打ちでの自己分析」
-- 操作：「AI を、人の平均的な読みとして使う」「判断の仕方を文書にして、AI に毎回全文を読ませる」「聞く前に予想を書き、外れた所を残す」「AI の言葉が、本人の言葉に混ざらないようにする」「直すためでなく、読めるようにする」「同じ読み違いは、二回目から仕組みで止める」
+- 操作：「AI を、人の平均的な読みとして使う」「判断の仕方を文書にして、AI にその芯を毎回読ませる」「聞く前に予想を書き、外れた所を残す」「AI の言葉が、本人の言葉に混ざらないようにする」「直すためでなく、読めるようにする」「同じ読み違いは、くり返すなら仕組みで止める」
 - クラスを形にするページ：このページ（概念ページは無い）
 - 操作の並び：章の並び。行う順番ではない
 - 行う人：「pjdhiro」。向ける相手：「AI の読み」・「本人の判断の仕方」・「AI の予想」・「AI の言葉と、本人の言葉」・「自分」・「AI の読み違い」
@@ -15,7 +15,7 @@
 <p class="fig-title"><b>AI 壁打ちでの自己分析を、一つのクラスとして描いた図</b> <a class="info-i" href="#fig-ai-kabeuchi-self-uml-props" aria-label="AI 壁打ちでの自己分析を、一つのクラスとして描いた図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-ai-kabeuchi-self-uml" data-zoom data-zoom-title="AI 壁打ちでの自己分析を、一つのクラスとして描いた図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 710" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="AI 壁打ちでの自己分析を、一つのクラスとして描いた図。行う人は pjdhiro。操作は六つで、並びは行う順番ではない。AI を人の平均的な読みとして使う（向ける先は、AI の読み）、判断の仕方を文書にして AI に毎回全文を読ませる（本人の判断の仕方）、聞く前に予想を書き外れた所を残す（AI の予想）、AI の言葉が本人の言葉に混ざらないようにする（AI の言葉と、本人の言葉）、直すためでなく読めるようにする（自分）、同じ読み違いは二回目から仕組みで止める（AI の読み違い）。左に、章が案内するページが並ぶ。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 710" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="AI 壁打ちでの自己分析を、一つのクラスとして描いた図。行う人は pjdhiro。操作は六つで、並びは行う順番ではない。AI を人の平均的な読みとして使う（向ける先は、AI の読み）、判断の仕方を文書にして AI にその芯を毎回読ませる（本人の判断の仕方）、聞く前に予想を書き外れた所を残す（AI の予想）、AI の言葉が本人の言葉に混ざらないようにする（AI の言葉と、本人の言葉）、直すためでなく読めるようにする（自分）、同じ読み違いは、くり返すなら仕組みで止める（AI の読み違い）。左に、章が案内するページが並ぶ。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="30" y="174" font-size="17" fill="#64748b">本文が指すページ 12 枚</text>
 <rect x="30" y="190" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
@@ -64,13 +64,13 @@
 <text x="920.0" y="300.0" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">AI 壁打ちでの自己分析</text><line x1="600" y1="316.0" x2="1240" y2="316.0" stroke="#334155" stroke-width="2"/>
 <rect x="600" y="330.0" width="6" height="22" fill="#1d4ed8"/>
 <text x="616" y="347.0" font-size="18" fill="#0f172a">AI を、人の平均的な読みとして使う(AI の読み)</text>
-<text x="616" y="392.0" font-size="18" fill="#0f172a">判断の仕方を文書にして、AI に毎回全文を読ませる(本人の判断の仕方)</text>
+<text x="616" y="392.0" font-size="17" fill="#0f172a">判断の仕方を文書にして、AI にその芯を毎回読ませる(本人の判断の仕方)</text>
 <rect x="600" y="420.0" width="6" height="22" fill="#15803d"/>
 <text x="616" y="437.0" font-size="18" fill="#0f172a">聞く前に予想を書き、外れた所を残す(AI の予想)</text>
 <text x="616" y="482.0" font-size="16" fill="#0f172a">AI の言葉が、本人の言葉に混ざらないようにする(AI の言葉と、本人の言葉)</text>
 <rect x="600" y="510.0" width="6" height="22" fill="#0e7490"/>
 <text x="616" y="527.0" font-size="18" fill="#0f172a">直すためでなく、読めるようにする(自分)</text>
-<text x="616" y="572.0" font-size="18" fill="#0f172a">同じ読み違いは、二回目から仕組みで止める(AI の読み違い)</text>
+<text x="616" y="572.0" font-size="18" fill="#0f172a">同じ読み違いは、くり返すなら仕組みで止める(AI の読み違い)</text>
 <g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="920.0" cy="24" r="11"/><path d="M920.0,35 V64 M900.0,46 H940.0 M920.0,64 L905.0,86 M920.0,64 L935.0,86"/></g>
 <text x="920.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">pjdhiro</text>
 <path d="M920.0,120 V262.0 M914.0,251.0 L920.0,262.0 L926.0,251.0" fill="none" stroke="#0f766e" stroke-width="1.6"/>

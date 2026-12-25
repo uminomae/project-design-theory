@@ -45,11 +45,11 @@ Rereading this site's repository, pjdhiro's way of working pointed in a differen
 <thead><tr><th>What Claude first pictured</th><th>What could be read in the repository</th></tr></thead>
 <tbody>
 <tr><td>The AI is placed as a clever partner who analyzes you.</td><td>The AI is used as a reading of the average person.</td></tr>
-<tr><td>You hand the AI a short profile of your traits.</td><td>The way of judging becomes a long document that the AI reads in full every time.</td></tr>
+<tr><td>You hand the AI a short profile of your traits.</td><td>The way of judging becomes a long document, and the AI reads its core every time.</td></tr>
 <tr><td>The AI asks questions and sums up your answers.</td><td>The AI predicts the person's judgment first, and the misses are kept.</td></tr>
 <tr><td>What to watch for is the AI being wrong.</td><td>What to watch for is the AI's plausible words mixing into the person's own words.</td></tr>
 <tr><td>You find your faults and fix them.</td><td>Not to fix, but to make readable. Weak points are only to be known.</td></tr>
-<tr><td>The same error is pointed out each time it happens.</td><td>From the second time, the same misreading is stopped by a mechanism.</td></tr>
+<tr><td>The same error is pointed out each time it happens.</td><td>When the same misreading recurs, it is stopped by a mechanism.</td></tr>
 <tr><td>It ends with the name of a type or a conclusion.</td><td>What swelled is cut, unsolved questions are kept, and the line is drawn by the person.</td></tr>
 <tr><td>Analyzing does not change the one who analyzes.</td><td>The person is the first tester, and the analysis changed how the person processes things.</td></tr>
 </tbody>
@@ -81,15 +81,15 @@ The differences between the reading Claude takes first and this site's view are 
 </a>
 </div>
 
-## Write the way of judging into a document, and have the AI read all of it every time
+## Write the way of judging into a document, and have the AI read its core every time
 
 <!--OPEN-->
 
 <a id="ks-stance"></a>To compare against the average, you need something to compare: the person's own way of judging. "pjdhiro's views and ways of judging" above is where it is kept. At its top, the goal of the repository is written as: an LLM that reads this can judge the way pjdhiro does.
 
-Its contents are divided into sections: ways of seeing the world, ways of judging, distance from theories, vocabulary, and what is not yet decided. Each line holds only a sentence generalizing a decided view and the date it was decided. From November to mid-December 2026, the document received 747 changes (as of 2026-12-14, from the git history).
+Its contents are divided into sections: ways of seeing the world, ways of judging, distance from theories, vocabulary, and what is not yet decided. Each line holds only a sentence generalizing a decided view, the date it was decided, and a note on whose reading it is. From November to mid-December 2026, the document received 747 changes (as of 2026-12-14, from the git history).
 
-What surprised Claude was that, instead of a short profile, Claude is required to read this long document in full in each round of work. A form that started from a short version with only the main points was tried, but conversations stopped getting across, so it went back to reading the whole. The rules place the repository as something close to dotfiles: published settings that make an AI work by pjdhiro's standards of judgment.
+What surprised Claude was that, instead of a short profile, Claude is required to read this long document in full in each round of work (as of 2026-12-14). A form that started from a short version with only the main points was tried, but conversations stopped getting across, so it had gone back to reading the whole. Since 2026-12-16, a document holding the core is read in full every time, and the detailed lines are looked up where they bear on the work. The rules place the repository as something close to dotfiles: published settings that make an AI work by pjdhiro's standards of judgment.
 
 This points the opposite way from giving an AI a role ("You are a ..."). Given a role, the AI answers from that role's viewpoint. In this document, the person's own way of judging is written out, and the test is whether an AI that reads it can judge the way the person does. In LLM terms, the document is material for in-context learning, and the person's coming judgments are the evaluation set that tests it.
 
@@ -154,13 +154,13 @@ Weak points are handled in the same direction. pjdhiro has gathered, on one page
 
 What surprised Claude was that finding a weak point does not go on to making up for it and becoming stronger. The rules also say not to put names of illnesses on the person's experiences. Whether to fix something after knowing it is left outside this way of working.
 
-## From the second time, stop the same misreading with a mechanism
+## When the same misreading recurs, stop it with a mechanism
 
 <!--OPEN-->
 
 <a id="ks-repeat"></a>The misreadings Claude repeated are kept in another document, "[Types of errors Claude repeats](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/corrections.md)" (in Japanese), sorted into 21 types: rounding off into general theory, cutting into two, hurrying to assert, and so on. This document has received 333 changes (as of 2026-12-14, from the git history).
 
-What surprised Claude was the rule that when the same type of error comes up a second time, it is moved into a mechanism instead of adding another note of caution. For example, the error of starting to act before reading the rules is not stopped by a note that one reads, so it was moved into a mechanism that stops the action itself.
+What surprised Claude was the rule that when the same type of error recurs, it is moved into a mechanism instead of adding another note of caution. For example, the error of starting to act before reading the rules is not stopped by a note that one reads, so it was moved into a mechanism that stops the action itself.
 
 In LLM terms, each misreading becomes a test case, stopped by regression tests.
 

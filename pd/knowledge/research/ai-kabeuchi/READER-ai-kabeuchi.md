@@ -160,11 +160,11 @@ LLM の言葉で言うと、人の判断を正解とした評価セット（eval
 
 このサイトの repo は公開なので、その指示の実物も読めます。
 
-- [CLAUDE.md](https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md)：Claude が始めに読む指示。作業の種類ごとに、何を読むかを決めています。
+- [CLAUDE.md](https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md)：Claude が始めに読む指示。規約の芯をまとめた短い文書を毎回読み、ほかは作業に当たる所を引く、と決めています。
 - [pjdhiro の見方と判断の仕方](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md)：書き留めた判断のうち、見方として一般にできるもの。
 - [Claude が繰り返す誤りの型](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/corrections.md)：くり返したずれを、型に分けたもの。
 
-指示に入れても、同じずれがくり返されることはあります。誤りの型の文書には、くり返した回数も型ごとに書き留めています。
+指示に入れても、同じずれがくり返されることはあります。くり返しは、[別の記録の表](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/records/corrections-repeats.md)に一件ずつ残しています。
 
 ### くり返す誤りは、自動の検査に移す
 
@@ -237,7 +237,7 @@ AI の答えを確かめないまま受け取ってしまう傾向は、概念�
 
 <!--OPEN-->
 
-<a id="kb-cue"></a>壁打ちで返ってきた答えが期待とずれたとき、それは AI の誤りとは限りません。Sato 2026「Vibe to Code」<sup class="reader-ref"><a href="#kb-ref-7">[7]</a></sup>は、熟練のデザイナーが、生成 AI に日本語で指示しながら作業する過程を調べた論文です。この論文は、ずれは必ずしも失敗ではなく、手がかりとして働きうる、と書いています。雰囲気やトーンがずれたとき、人は「自分は何を言いたかったのか」と自分の言葉を見直すことが多かった、という観察です。
+<a id="kb-cue"></a>壁打ちで返ってきた答えが期待とずれたとき、それは AI の誤りとは限りません。Sato 2026「Vibe to Code」<sup class="reader-ref"><a href="#kb-ref-7">[7]</a></sup>は、熟練のデザイナー 5 人が、生成 AI に日本語で指示しながら作業する過程を調べた論文です。この論文は、ずれは必ずしも失敗ではなく、手がかりとして働きうる、と書いています。雰囲気やトーンがずれたとき、人は「自分は何を言いたかったのか」と自分の言葉を見直すことが多かった（10 回中 7 回）、という観察です。論文は、因果は言えない記述の傾向だと断っています。
 
 論文がほかに書いていること（AI を「確率の鏡」と呼ぶ見方と、熟練者のふるまい）は、次の畳みに置いています。
 
@@ -267,7 +267,7 @@ AI の答えを確かめないまま受け取ってしまう傾向は、概念�
 
 ここからは、このサイトの材料から Claude が読んだ、この構えが働く条件です。
 
-- **広げる段で使う**：外れた所があっても足場になるのは、考えを広げる段です。採るか落とすか、公開するかを決めるのは、このサイトでは pjdhiro です（[CLAUDE.md](https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md) の絶対原則）。決める段まで、当たり外れの混じったままで済ませる、という構えではありません。
+- **広げる段で使う**：外れた所があっても足場になるのは、考えを広げる段です。採るか落とすか、公開するかを決めるのは、このサイトでは pjdhiro です（[CLAUDE.md](https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md) の「守ること」）。決める段まで、当たり外れの混じったままで済ませる、という構えではありません。
 - **写して済ませない**：Bastani ほか 2025<sup class="reader-ref"><a href="#kb-ref-6">[6]</a></sup> では、半分ほどしか正しく解けない AI でも、答えを写して済ませた組は、AI を外した試験の点が下がりました。外れを含む答えが足場になるのは、自分で考え直す材料として使うときです。
 - **指した一点も一面**：重ねて指し示した一点も、象の一面です。反する論が見つかれば、揺れます。
 - **原典へ辿れるようにしておく**：外れた所を読む人が見分けられるのは、出典から原典へ辿れるときです。

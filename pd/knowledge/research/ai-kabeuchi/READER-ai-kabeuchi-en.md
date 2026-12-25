@@ -138,11 +138,11 @@ In the language of LLMs, this amounts to collecting an evaluation set (eval) tha
 
 This site's repository is public, so the actual instructions can be read (in Japanese).
 
-- [CLAUDE.md](https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md): the instructions Claude reads first. They set what to read for each kind of work.
+- [CLAUDE.md](https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md): the instructions Claude reads first. They set that a short document holding the core of the rules is read every time, and that the rest is looked up where it bears on the work.
 - [pjdhiro's views and ways of judging](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md): the judgments written down that can be generalized as views.
 - [Error types Claude repeats](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/corrections.md): repeated gaps, sorted into types.
 
-Even after a gap is put into the instructions, the same gap can recur. The document of error types also records, for each type, how many times it has recurred.
+Even after a gap is put into the instructions, the same gap can recur. Recurrences are kept one by one in [a separate table](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/records/corrections-repeats.md).
 
 ### Move repeated errors into automatic checks
 
@@ -243,7 +243,7 @@ A reading that sets this beside how this site is made is on another page (in Jap
 
 What follows is Claude's reading of this site's material: the conditions for this stance to work.
 
-- **Use it at the widening stage**: what misses can still serve as scaffolding at the stage of widening one's thinking. Deciding what to adopt or drop, and whether to publish, is done on this site by pjdhiro (the absolute principles in [CLAUDE.md](https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md)). It is not a stance of settling the deciding stage too with hits and misses still mixed in.
+- **Use it at the widening stage**: what misses can still serve as scaffolding at the stage of widening one's thinking. Deciding what to adopt or drop, and whether to publish, is done on this site by pjdhiro (the section on what to keep (守ること) in [CLAUDE.md](https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md)). It is not a stance of settling the deciding stage too with hits and misses still mixed in.
 - **Do not just copy**: in Bastani et al. 2025<sup class="reader-ref"><a href="#kb-ref-6">[6]</a></sup>, even with an AI that solved only about half the problems correctly, the arm that got by copying answers scored lower on the exam taken without AI. Answers that include misses serve as scaffolding when they are used as material for thinking again oneself.
 - **The point indicated is one side too**: the one point indicated by layering is also one side of the elephant. If a theory against it is found, it wavers.
 - **Keep the path to the originals open**: readers can tell what misses apart only when they can follow the sources to the originals.
