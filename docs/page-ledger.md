@@ -20,7 +20,7 @@
 |---|---|---|---|---|
 | HOME `pd/index.html` | - | ○ | ≠ | 12-25 |
 | 創造とは `cs/index.html` | - | ○ | = | 12-03 |
-| 欠損駆動思考 `ks/index.html` | - | ○ | ≠ | 12-16 |
+| 欠損駆動思考 `ks/index.html` | - | ○ | = | 12-16 |
 | 意識とは `as/index.html` | - | ○ | = | 12-16 |
 
 ## 読み物（検索に出す）
@@ -67,7 +67,8 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `abilities.html` | 能力とは | 1.056 | 1.055 | 工事中 | × | 1.052・12-25（+4） | - | - | - |
 | `about.html` | このサイトについて | 1.055 | 1.054 | 工事中 | × | - | - | - | 12-13・1.017（+38） |
-| `acceptance.html` | 受容とは | 1.011 | = | 工事中 | × | - | - | - | - |
+| `acceptance-names.html` | 受容と呼ばれるものを、深さで読み替える | 1.007 | - | 工事中 | × | - | - | - | - |
+| `acceptance.html` | 受容とは | 1.015 | 1.011 | 工事中 | × | - | - | - | - |
 | `agile.html` | アジャイルとは | 1.010 | = | 工事中 | × | - | - | - | - |
 | `ai-42days-1.html` | AI 協働 42 日の記録：「プロジェクトをデザインする方法」をデザインする | 1.018 | = | 工事中 | × | - | - | - | - |
 | `ai-42days-2.html` | AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書く | 1.014 | = | 工事中 | × | - | - | - | - |
@@ -119,7 +120,7 @@
 | `emotion.html` | 感情とは | 1.045 | = | 工事中 | × | 1.012・12-10（+33） | 1.012→1.044・12-21（+1） | - | - |
 | `emotional-contagion.html` | 情動伝染とは | 1.011 | = | 工事中 | × | - | - | - | - |
 | `emotional-processing-mine.html` | 感情処理のプロセス（私の場合） | 1.006 | = | 工事中 | × | - | - | - | - |
-| `emotional-processing.html` | 感情処理とは | 1.073 | = | 工事中 | × | 1.070・12-25（+3） | - | - | - |
+| `emotional-processing.html` | 感情処理とは | 1.074 | 1.073 | 工事中 | × | 1.070・12-25（+4） | - | - | - |
 | `empathy-interpersonal.html` | 共感を、人間関係のスキルの四つの段で読む | 1.005 | = | 工事中 | × | - | - | - | - |
 | `empathy.html` | 共感とは | 1.069 | = | 工事中 | × | 1.035・12-14（+34） | - | - | - |
 | `enneagram.html` | エニアグラムとは | 1.047 | = | 工事中 | × | 1.041・12-25（+6） | - | - | - |
@@ -214,12 +215,12 @@
 | `protected-holes.html` | 恐れの種類とは | 1.053 | = | 工事中 | × | 1.050・12-25（+3） | - | - | - |
 | `psychological-safety-interpersonal.html` | 心理的安全性を、人間関係のスキルの四つの段で読む | 1.005 | = | 工事中 | × | - | - | - | - |
 | `psychological-safety.html` | 心理的安全性とは | 1.083 | = | 随時更新中（ベータ版） | × | 1.077・12-23（+6） | 1.028→1.060・12-21（+23） | - | 11-14 |
-| `psychological-well-being.html` | 心理的ウェルビーイングとは | 1.036 | = | 工事中 | × | 1.004・12-03（+32） | - | - | - |
+| `psychological-well-being.html` | 心理的ウェルビーイングとは | 1.037 | 1.036 | 工事中 | × | 1.004・12-03（+33） | - | - | - |
 | `quantum-field-theory.html` | 場の量子論とは | 1.012 | = | 工事中 | × | - | - | - | - |
 | `reasoning.html` | 推論とは | 1.056 | 1.055 | 工事中 | × | 1.020・12-02（+36） | 1.020→1.050・12-21（+6） | - | - |
 | `rotation-multiplication.html` | 回転の掛け算とは | 1.040 | = | 工事中 | × | 1.007・12-01（+33） | 1.007→1.018・12-14（+22） | - | - |
 | `self-other-boundary.html` | 自他境界とは | 1.039 | = | 工事中 | × | 1.036・12-25（+3） | - | - | - |
-| `self-realization.html` | 自己実現とは | 1.053 | = | 随時更新中（ベータ版） | × | 1.012・12-02（+41） | 1.012→1.049・12-21（+4） | - | 11-28・1.010（+43） |
+| `self-realization.html` | 自己実現とは | 1.054 | 1.053 | 随時更新中（ベータ版） | × | 1.012・12-02（+42） | 1.012→1.049・12-21（+5） | - | 11-28・1.010（+44） |
 | `self-stage-circle.html` | 能動・受動と Falling を、自他と認知の円に置く（試し） | 1.070 | = | 工事中 | × | 1.047・12-14（+23） | - | - | 12-02・1.008（+62） |
 | `shadow.html` | シャドーとは | 1.028 | = | 工事中 | × | - | - | - | - |
 | `shape-of-debt.html` | 負債の形とは | 1.001 | = | 工事中 | × | - | - | - | - |
@@ -264,7 +265,7 @@
 | `time.html` | 時間とは | 1.021 | = | 工事中 | × | - | - | - | - |
 | `to-james.html` | ジェームズに辿り着くまで | 1.045 | = | 随時更新中（ベータ版） | × | 1.015・12-02（+30） | 1.015→1.026・12-14（+19） | - | - |
 | `trust-interpersonal.html` | 信頼を、人間関係のスキルの四つの段で読む | 1.004 | = | 工事中 | × | - | - | - | - |
-| `trust.html` | 信頼とは | 1.059 | = | 工事中 | × | 1.039・12-21（+20） | - | - | - |
+| `trust.html` | 信頼とは | 1.062 | 1.059 | 工事中 | × | 1.039・12-21（+23） | - | - | - |
 | `uml.html` | UML とは | 1.029 | = | 工事中 | × | - | - | - | - |
 | `unconscious.html` | 無意識とは | 1.002 | = | 工事中 | × | - | - | - | - |
 | `unmeasured-abilities.html` | 頭の能力の、まだ測られていない所 | 1.009 | = | 工事中 | × | - | - | - | - |
@@ -275,7 +276,7 @@
 | `vulnerability.html` | 脆弱性とは | 1.012 | = | 工事中 | × | - | - | - | - |
 | `wef-2027-skills.html` | 2032 年に求められるスキルと、このサイトの読み物 | 1.045 | = | 工事中 | × | - | - | - | 12-14・1.003（+42） |
 | `witness-and-code.html` | 自己は計算機科学で記述するとどうなるのか | 1.014 | = | 工事中 | × | - | - | - | - |
-| `witness.html` | 目撃者とは | 1.026 | 1.025 | 工事中 | × | - | - | - | - |
+| `witness.html` | 目撃者とは | 1.025 | = | 工事中 | × | - | - | - | - |
 | `zen-circle-hs.html` | 禅の円を、高校の数学で読む | 1.052 | = | 工事中 | × | 1.020・12-01（+32） | 1.020→1.032・12-14（+20） | - | - |
 
 ## 原典の訳
@@ -324,13 +325,13 @@
 | `insight-en.html` | What Is Insight? | = | Under construction | × | - |
 | `intrinsic-motivation-en.html` | What Is Intrinsic Motivation? | = | Under construction | × | - |
 | `ldd-compare-en.html` | Love-Driven Development: Where It Looks Different from Other People's Theories | = | Under construction | × | - |
-| `ldd-concept-en.html` | Definition of Love-Driven Development — What it sees as the driving source, and what the name points to | ≠ | Under construction | × | - |
-| `ldd-creation-en.html` | Love-Driven Development: What shape does creation take? | ≠ | Updated over time (beta) | ○ | 12-16 |
+| `ldd-concept-en.html` | Definition of Love-Driven Development — What it sees as the driving source, and what the name points to | = | Under construction | × | - |
+| `ldd-creation-en.html` | Love-Driven Development: What shape does creation take? | = | Updated over time (beta) | ○ | 12-16 |
 | `ldd-development-en.html` | Love-Driven Development: How It Sees Development | = | Under construction | × | - |
-| `ldd-drivers-en.html` | Love-Driven Development: What Has Management Studies Seen as the Driving Source? | ≠ | Under construction | × | - |
-| `ldd-input-en.html` | Love-Driven Development: Arranging the Input | ≠ | Under construction | × | - |
-| `ldd-love-en.html` | Love-Driven Development: What I Want to Call Love | ≠ | Under construction | × | - |
-| `ldd-physics-en.html` | Love-Driven Development: How far does it resemble physics in structure? | ≠ | Updated over time (beta) | ○ | 12-16 |
+| `ldd-drivers-en.html` | Love-Driven Development: What Has Management Studies Seen as the Driving Source? | = | Under construction | × | - |
+| `ldd-input-en.html` | Love-Driven Development: Arranging the Input | = | Under construction | × | - |
+| `ldd-love-en.html` | Love-Driven Development: What I Want to Call Love | = | Under construction | × | - |
+| `ldd-physics-en.html` | Love-Driven Development: How far does it resemble physics in structure? | = | Updated over time (beta) | ○ | 12-16 |
 | `ldd-practice-en.html` | Love-Driven Development: Training and Practice | = | Under construction | × | - |
 | `ldd-unconscious-en.html` | Love-Driven Development: What is the unconscious? | = | Updated over time (beta) | ○ | 12-16 |
 | `ldd-viewpoints-en.html` | Love-Driven Development: Seen from five viewpoints | = | Updated over time (beta) | ○ | 12-16 |

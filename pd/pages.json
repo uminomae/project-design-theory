@@ -1344,41 +1344,35 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
    "path": "pd/reader/acceptance-names.html",
-   "title": "受容は、どこまで深く起きているか | Project Design",
+   "title": "受容と呼ばれるものを、深さで読み替える | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.006",
+   "version": "1.007",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/acceptance.html",
-    "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
-    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
-    "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
-    "https://uminomae.github.io/project-design-theory/reader/holding.html",
     "https://uminomae.github.io/project-design-theory/reader/self-acceptance.html",
     "https://uminomae.github.io/project-design-theory/reader/self-realization.html",
-    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
     "https://uminomae.github.io/project-design-theory/reader/trust.html"
    ],
    "adapts": {
-    "hub": "現実を、どこまで受け容れているか",
+    "hub": "その受容は、深さのどこに当たるか",
     "members": [
      "https://uminomae.github.io/project-design-theory/reader/acceptance.html",
      "https://uminomae.github.io/project-design-theory/reader/trust.html",
      "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
      "https://uminomae.github.io/project-design-theory/reader/self-realization.html",
-     "https://uminomae.github.io/project-design-theory/reader/self-acceptance.html",
-     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
+     "https://uminomae.github.io/project-design-theory/reader/self-acceptance.html"
     ],
     "ground": {
      "kind": "same-word",
-     "note": "受容という一つの語が、現実を仕方なく認める所から、感情でも受け容れた所までを指しているので、深さで読み分ける"
+     "note": "受容という一つの語が、着いた所・そこへ向かう道・どこかまでは言わないものを指しているので、受容とはの深さの幅に当てて読み替える"
     }
    }
   },
@@ -1392,7 +1386,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.014",
+   "version": "1.015",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html"
@@ -1400,9 +1394,13 @@
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
+    "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/self-acceptance.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
     "https://uminomae.github.io/project-design-theory/reader/trust.html"
    ]
   },
@@ -1856,7 +1854,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "glossgroup",
    "status": "beta",
-   "version": "1.042",
+   "version": "1.043",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs.html",
@@ -3194,7 +3192,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.073",
+   "version": "1.074",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -8035,7 +8033,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.003",
+   "version": "1.004",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html"
@@ -9979,7 +9977,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.059",
+   "version": "1.062",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",

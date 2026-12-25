@@ -1,58 +1,57 @@
-<details id="fig-acceptance-names-uml-props" data-peek hidden><summary>受容の深さの目印の図のプロパティ</summary>
+<details id="fig-acceptance-names-uml-props" data-peek hidden><summary>受容の読み替えの図のプロパティ</summary>
 
 - 図の種類：UML のクラス図（«interface» と、それを満たす Realization）
 - ページの種類（ナレッジタイプ）：アダプタ（adapter）
-- 約束（«interface»）の名：「現実を、どこまで受け容れているか」
-- 操作：「現実」「感情」「言葉の例」「続くとどうなるか」
-- 約束を満たすもの：「否認」「現実逃避」「仕方なく認める」「感情が動いている」「腹に落ちている」
+- 約束（«interface»）の名：「その受容は、深さのどこに当たるか」
+- 操作：「もとの使われ方」「深さのどこに当たるか」「当てるときの条件」
+- 約束を満たすもの：「死の受容」「期待外れの受容」「ACT の受容」「リフの自己受容」「諦め」
 - 読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
 </details>
 
-<p class="fig-title"><b>受容の深さの目印の図</b> <a class="info-i" href="#fig-acceptance-names-uml-props" aria-label="受容の深さの目印の図のプロパティ"></a></p>
+<p class="fig-title"><b>受容の読み替えの図</b> <a class="info-i" href="#fig-acceptance-names-uml-props" aria-label="受容の読み替えの図のプロパティ"></a></p>
 
-<figure class="glow-card reader-figure concept-figure" id="fig-acceptance-names-uml" data-zoom data-zoom-title="受容の深さの目印の図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 590" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» 現実を、どこまで受け容れているか、の図。操作は四つ：現実・感情・言葉の例・続くとどうなるか。五つの目印（否認、現実逃避、仕方なく認める、感情が動いている、腹に落ちている）が、点線と白い三角で、この約束を満たす。">
+<figure class="glow-card reader-figure concept-figure" id="fig-acceptance-names-uml" data-zoom data-zoom-title="受容の読み替えの図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 554" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» その受容は、深さのどこに当たるか、の図。操作は三つ：もとの使われ方・深さのどこに当たるか・当てるときの条件。五つの言葉（死の受容、期待外れの受容、ACT の受容、リフの自己受容、諦め）が、点線と白い三角で、この約束を満たす。">
 <rect width="100%" height="100%" fill="#ffffff"/>
-<a class="uml-link" href="#現実逃避から腹に落ちるまで" aria-label="約束「現実を、どこまで受け容れているか」の章へ"><title>約束「現実を、どこまで受け容れているか」の章へ</title>
-<rect x="380" y="20" width="440" height="220" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#五つを深さに当ててみる" aria-label="約束「その受容は、深さのどこに当たるか」の章へ"><title>約束「その受容は、深さのどこに当たるか」の章へ</title>
+<rect x="380" y="20" width="440" height="184" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
-<text class="uml-link__name" x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">現実を、どこまで受け容れているか</text>
+<text class="uml-link__name" x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">その受容は、深さのどこに当たるか</text>
 <line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
-<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">現実()</text>
-<text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">感情()</text>
-<text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">言葉の例()</text>
-<text x="398" y="224" font-size="18" text-anchor="start" fill="#0f172a">続くとどうなるか()</text>
+<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">もとの使われ方()</text>
+<text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">深さのどこに当たるか()</text>
+<text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">当てるときの条件()</text>
 </a>
-<path d="M600.0,256 L600.0,498.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<path d="M540.0,338.0 L600.0,338.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<a class="uml-link" href="#否認" aria-label="「否認」の章へ"><title>「否認」の章へ</title>
-<rect x="220.0" y="310" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="380.0" y="345" font-size="18" text-anchor="middle" fill="#0f172a">否認</text>
+<path d="M600.0,220 L600.0,462.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<path d="M540.0,302.0 L600.0,302.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#死の受容" aria-label="「死の受容」の章へ"><title>「死の受容」の章へ</title>
+<rect x="220.0" y="274" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="380.0" y="309" font-size="18" text-anchor="middle" fill="#0f172a">死の受容</text>
 </a>
-<path d="M660.0,338.0 L600.0,338.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<a class="uml-link" href="#現実逃避" aria-label="「現実逃避」の章へ"><title>「現実逃避」の章へ</title>
-<rect x="660.0" y="310" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="820.0" y="345" font-size="18" text-anchor="middle" fill="#0f172a">現実逃避</text>
+<path d="M660.0,302.0 L600.0,302.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#期待外れの受容" aria-label="「期待外れの受容」の章へ"><title>「期待外れの受容」の章へ</title>
+<rect x="660.0" y="274" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="820.0" y="309" font-size="18" text-anchor="middle" fill="#0f172a">期待外れの受容</text>
 </a>
-<path d="M540.0,418.0 L600.0,418.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<a class="uml-link" href="#仕方なく認める" aria-label="「仕方なく認める」の章へ"><title>「仕方なく認める」の章へ</title>
-<rect x="220.0" y="390" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="380.0" y="425" font-size="18" text-anchor="middle" fill="#0f172a">仕方なく認める</text>
+<path d="M540.0,382.0 L600.0,382.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#act-の受容" aria-label="「ACT の受容」の章へ"><title>「ACT の受容」の章へ</title>
+<rect x="220.0" y="354" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="380.0" y="389" font-size="18" text-anchor="middle" fill="#0f172a">ACT の受容</text>
 </a>
-<path d="M660.0,418.0 L600.0,418.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<a class="uml-link" href="#感情が動いている" aria-label="「感情が動いている」の章へ"><title>「感情が動いている」の章へ</title>
-<rect x="660.0" y="390" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="820.0" y="425" font-size="18" text-anchor="middle" fill="#0f172a">感情が動いている</text>
+<path d="M660.0,382.0 L600.0,382.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#リフの自己受容" aria-label="「リフの自己受容」の章へ"><title>「リフの自己受容」の章へ</title>
+<rect x="660.0" y="354" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="820.0" y="389" font-size="18" text-anchor="middle" fill="#0f172a">リフの自己受容</text>
 </a>
-<path d="M540.0,498.0 L600.0,498.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<a class="uml-link" href="#腹に落ちている" aria-label="「腹に落ちている」の章へ"><title>「腹に落ちている」の章へ</title>
-<rect x="220.0" y="470" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="380.0" y="505" font-size="18" text-anchor="middle" fill="#0f172a">腹に落ちている</text>
+<path d="M540.0,462.0 L600.0,462.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#諦め" aria-label="「諦め」の章へ"><title>「諦め」の章へ</title>
+<rect x="220.0" y="434" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="380.0" y="469" font-size="18" text-anchor="middle" fill="#0f172a">諦め</text>
 </a>
-<path d="M590.0,256 L600.0,240 L610.0,256 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
-<text x="600.0" y="570" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、それぞれの見方の章</text>
+<path d="M590.0,220 L600.0,204 L610.0,220 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="600.0" y="534" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、それぞれの見方の章</text>
 </svg>
-<figcaption>現実をどこまで受け容れているかを見る約束と、五つの目印（表と章から描いた図）</figcaption>
+<figcaption>深さのどこに当たるかを答える約束と、五つの言葉（表と章から描いた図）</figcaption>
 </figure>
