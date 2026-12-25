@@ -1,10 +1,10 @@
 # プロジェクトデザインの方法のデザイン
 
-<!-- 工事中（2026-12-25）。reader/design-rules.html に組み立てる（noindex）。種類は目次。題は仮（pjdhiro があとで決める）。範囲はプロジェクトデザインの方法のデザインで、デザイン全般には広げない。三段のループ図の 3（見直し方の見直し）に当たるやり方を集める。章の分け方・並びは先に決めず、項目がたまってから見る。論はここに書かず、項目には行き先と案内の文だけを置く。 -->
+<!-- 工事中（2026-12-25）。reader/design-rules.html に組み立てる（noindex）。種類は目次。題は仮（pjdhiro があとで決める）。範囲はプロジェクトデザインの方法のデザインで、デザイン全般には広げない。三段のループ図の 3（見直し方の見直し）に当たるやり方を集める。章は、作り方の図に沿って分ける（全体・囲む・つなぐ・二つを助ける外の手法・記録）。章の分け方の物差しは一つにする。論はここに書かず、項目には行き先と案内の文だけを置く。 -->
 
 <div class="reader-lead glow-card" id="dru-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が、プロジェクトデザインの方法を作るときと、作り直すときに使うものを集めて並べ、どこから読むかを案内しています。</p>
-<p>骨格：何の目次かを三段の図で見てから、流れの図と作り方の図、作るときに使うやり方や見方へ進み、実際に作った記録を見ます。</p>
+<p>骨格：何の目次かを三段の図で見てから、作り方の全体、囲むとき、つなぐとき、二つを助ける外の手法の順に進み、やってみた記録を見ます。終わりに、似た言葉の使い分けがあります。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -17,13 +17,15 @@
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>プロジェクトを、どう構想し、どう設計するか。その方法そのものは、どうやって作り、どう作り直せばよいのでしょうか。</p>
 
-ここに並ぶのは、プロジェクトをデザインする方法の、そのまた作り方に関わるページです。このページでは、まとめてデザインルールと呼びます。一つずつ、単独で読めます。
+ここに並ぶのは、プロジェクトをデザインする方法の、そのまた作り方に関わるページです。このページでは、いまは仮に、まとめてデザインルールと呼びます（[似た言葉の使い分け](#似た言葉の使い分け)）。一つずつ、単独で読めます。
 
 どの管理手法を選び、どう組み合わせるかを探していた方には、「[プロジェクトの進め方をデザインする](method-design.html)」があります。
 
-## 図で見る
+## 作り方の全体
 
 <!--OPEN-->
+
+方法を描いた図と、その図の作り方です。作り方の五つの手順は、ファサードのページで一つずつ読めます。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="design-flow.html">
@@ -32,40 +34,60 @@
 <a class="reader-linkcard glow-link" href="asis-tobe-loops.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">デザインフローの作り方</span><span class="reader-linkcard__sub">上の図そのものを、どうやって作り、どう作り直すか。囲む、つなぐ、名付ける、をくり返します。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html</span></span>
 </a>
-</div>
-
-## デザインルール
-
-<!--OPEN-->
-
-<div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="project-pattern-facade.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトのデザインパターン：ファサード</span><span class="reader-linkcard__sub">何が大事かがまだ見えていないとき、丸で囲み、線で結び、名前を付けて、入口になる言葉を見つけます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-pattern-facade.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="project-pattern-adapter.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトのデザインパターン：アダプター</span><span class="reader-linkcard__sub">言葉や見方の違う二つを、どちらも書き換えずに、あいだに対応の表を置いてつなぎます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html</span></span>
-</a>
+</div>
+
+## 囲む — それは何か
+
+<!--OPEN-->
+
+作り方の図の、丸で囲む所で使います。囲んだものが何なのかを、確かめるための見方です。
+
+<div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="blind-men-elephant.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">群盲象を評すとは</span><span class="reader-linkcard__sub">違う答えが並んだとき、同じ一つのものの、別々の所に触れているのかを確かめます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/blind-men-elephant.html</span></span>
-</a>
-<a class="reader-linkcard glow-link" href="structural-similarity.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">構造類似とは</span><span class="reader-linkcard__sub">別々のものが似て見えるとき、どこが重なっていて、どこまでは言っていないのかを分けます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/structural-similarity.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="three-axes.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">三つの軸で照らすとは</span><span class="reader-linkcard__sub">一つの言葉では指しきれないものを、互いに遠い三つの見方から指します。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/three-axes.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="ldd-input.html#ldd-thinking">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：入力を整える：思考の類型と、デザインルール</span><span class="reader-linkcard__sub">ボールドウィンとクラークのデザインルール。部分を別々に設計しても、つなげると一つに働くように、前もって決めておくことです。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-input.html#ldd-thinking</span></span>
+</div>
+
+## つなぐ — どう関わるか
+
+<!--OPEN-->
+
+作り方の図の、線でつなぐ所で使います。二つのものがどこで重なるかを見て、そのままではつながらないときは、あいだに対応を置きます。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="structural-similarity.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">構造類似とは</span><span class="reader-linkcard__sub">別々のものが似て見えるとき、どこが重なっていて、どこまでは言っていないのかを分けます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/structural-similarity.html</span></span>
 </a>
+<a class="reader-linkcard glow-link" href="project-pattern-adapter.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトのデザインパターン：アダプター</span><span class="reader-linkcard__sub">言葉や見方の違う二つを、どちらも書き換えずに、あいだに対応の表を置いてつなぎます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html</span></span>
+</a>
+</div>
+
+## 二つを助ける、外の手法
+
+<!--OPEN-->
+
+囲むときにも、つなぐときにも使える、ほかの分野の手法です。
+
+<div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="design-patterns.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">デザインパターンとは</span><span class="reader-linkcard__sub">くり返し出会う設計の問題と、その解き方の組に、名前を付けたものです。ファサードとアダプターの、もとの説明があります。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-patterns.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="uml.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">UML とは</span><span class="reader-linkcard__sub">何を一つの箱にし、線にどんな関係を書くかを、決まった記号で描く言語です。書いてみると、あいまいな所が見つかることがあります。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/uml.html</span></span>
 </a>
+<a class="reader-linkcard glow-link" href="ldd-input.html#ldd-thinking">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：入力を整える：思考の類型と、デザインルール</span><span class="reader-linkcard__sub">ボールドウィンとクラークのデザインルール。部分を別々に設計しても、つなげると一つに働くように、前もって決めておくことです。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-input.html#ldd-thinking</span></span>
+</a>
 </div>
 
-## 作った記録
+## やってみた記録
 
 <!--OPEN-->
 
@@ -73,6 +95,18 @@
 - [AI 協働 42 日の記録：「プロジェクトをデザインする方法」をデザインする](../ai-collab/ai-42days-1.html)（記録）：作るものと作り方を並べて直していくうちに、何がどの順に形になったかを、時期を追って見ます。
 - [このサイトで、デザインパターンはどこでどのように使われているか](site-design-patterns.html)（読み替え・工事中）：このサイトの作りを、デザインパターンの名前で読みます。
 
+## 似た言葉の使い分け
+
+<!--OPEN-->
+
+デザインルール、デザインパターン、デザイン理論は、似て見えて、もとの分野では指すものが違います。もとの意味と、このサイトでの受け取り方を並べます。
+
+<div class="tablefit ks-stack"><table><thead><tr><th>言葉</th><th>もとの意味</th><th>このサイトでの受け取り方</th></tr></thead><tbody><tr><td><a href="ldd-input.html#ldd-thinking">デザインルール</a></td><td>部分を別々に設計しても、つなげると一つに働くように、前もって決めておくこと（ボールドウィンとクラーク、2000）</td><td>ここに集めたものを、いまは仮に、まとめてこう呼んでいます。もとの意味より広い使い方です</td></tr><tr><td><a href="design-patterns.html">デザインパターン</a></td><td>くり返し出会う設計の問題と、その解き方の組に、名前を付けたもの</td><td>ファサードとアダプターの二つです。プロジェクトの進め方に読み替えて使います</td></tr><tr><td>デザイン論とデザイン方法論</td><td>デザインを説明するのがデザイン論、デザインの手法を提案するのがデザイン方法論（<a href="https://www.jstage.jst.go.jp/article/jcss/17/3/17_3_389/_article/-char/ja">田浦と永井、2010</a>、389 頁）</td><td>この目次は、方法論の側に近い所です。説明する側は「<a href="susumekata.html">プロジェクトデザイン概論</a>」に置いています</td></tr><tr><td>デザイン理論（デザインセオリー）</td><td>ものを作るための知識が、まとまりをもって整ったもの。形と働きの原則、方法、なぜ効くかの裏付けを含む（<a href="https://researchportalplus.anu.edu.au/en/publications/positioning-and-presenting-design-science-research-for-maximum-im/">グレガーとヘブナー、2013</a>、付録 A3 頁）</td><td>ここに並ぶ一つ一つは、まだ裏付けまでそろっていません。理論とは呼んでいません</td></tr><tr><td>デザインの知識（デザインナレッジ）</td><td>言葉・モデル・方法・実際に作られたもの・デザイン理論を、どれも含む（同じ論文の同じ頁）</td><td>「囲む」は言葉、「つなぐ」はモデル、作り方の手順は方法、「やってみた記録」は実際に作られたものに、それぞれ近く見えます</td></tr></tbody></table></div>
+
+グレガーとヘブナーは、情報システムの研究の話として書いています。二人は、知識が育つ途中の段階も認めていて、言葉・方法・モデル・原則・規則を「育ちかけのデザイン理論」と呼びました（342 頁の表 1）。プロジェクトデザインに当てはめたのは、Claude の読みです。
+
+出典：Gregor & Hevner (2013) "[Positioning and Presenting Design Science Research for Maximum Impact](https://researchportalplus.anu.edu.au/en/publications/positioning-and-presenting-design-science-research-for-maximum-im/)", *MIS Quarterly* 37(2), 337–355（本文照合済。342 頁の表 1 と付録 A）／田浦俊春・永井由佳里 (2010)「[デザイン学の課題と研究方法 — 未来・理想・構成の視点から](https://www.jstage.jst.go.jp/article/jcss/17/3/17_3_389/_article/-char/ja)」『認知科学』17(3), 389–402（本文照合済。389 頁）。デザインルールとデザインパターンの出典は、それぞれのリンク先にあります。
+
 ## このページについて
 
-このページは、pjdhiro の依頼で、Claude が書きました（2026-12-25）。範囲をプロジェクトデザインの方法のデザインとすること、デザインルールという呼び名、三段目に当たるものを集めることは、pjdhiro が決めました。どのページを載せるかと、並びと、一行の説明は、Claude の案です。ボールドウィンとクラークの言うデザインルールは、集めたものの一つで、このページの呼び名より狭い意味です。文責は Claude です。
+このページは、pjdhiro の依頼で、Claude が書きました（2026-12-25）。範囲をプロジェクトデザインの方法のデザインとすること、デザインルールという呼び名、三段目に当たるものを集めることは、pjdhiro が決めました。章を作り方の図に沿って分けることも、pjdhiro が選びました。どのページをどの章に置くかと、一行の説明は、Claude の案です。ボールドウィンとクラークの言うデザインルールは、集めたものの一つで、このページの呼び名より狭い意味です。文責は Claude です。
