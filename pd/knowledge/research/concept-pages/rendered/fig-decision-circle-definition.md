@@ -15,7 +15,7 @@
 <p class="fig-title"><b>決めることの円（仮案１）のクラス図</b> <a class="info-i" href="#fig-decision-circle-definition-props" aria-label="決めることの円（仮案１）のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-decision-circle-definition" data-zoom data-zoom-title="決めることの円（仮案１）のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 446" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「決めることの円（仮案１）」のクラスがあります。性質は、「横の影（cos θ）」（認識されている側。決めると残る）、「縦の成分（sin θ）」（隠れた側。決めると捨てられる）、「違和感」（隠れた成分の大きさを知らせる）です。つながりの線が、「抱持」（回せないとき、問いを持つ）、「Love駆動開発」（違和感と問いが向きの手がかり）へ伸びます。区別の線が、「意思決定」（取りうる行為の一つに約束する）へ伸びます。読み違えを止める一つの制約の注があります：「たとえを、測って確かめた法則と読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 446" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「決めることの円（仮案１）」のクラスがあります。性質は、「横の影（cos θ）」（認識されている側。決めると残る）、「縦の成分（sin θ）」（隠れた側。決めると捨てられる）、「違和感」（隠れた成分の大きさを知らせる）です。つながりの線が、「抱持」（回せないとき、問いを持つ）、「Love駆動開発」（違和感と問いが向きの手がかり）へ伸びます。区別の線が、「意思決定」（取りうる行為の一つを選ぶ）へ伸びます。読み違えを止める一つの制約の注があります：「たとえを、測って確かめた法則と読まない」。">
 <rect width="1440" height="446" fill="#ffffff"/>
 <rect x="584.4" y="110" width="511.2" height="180" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">決めることの円（仮案１）</text>
@@ -47,7 +47,7 @@
 <text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">意思決定</text>
 <path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="256" y="227.0" font-size="12" text-anchor="start" fill="#334155">«区別» 取りうる行為の一つに約束する</text>
+<text x="256" y="227.0" font-size="13" text-anchor="start" fill="#334155">«区別» 取りうる行為の一つを選ぶ</text>
 <polyline points="584.4,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <path class="uml-link__edge" d="M20 370H1408L1420 382V426H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 370V382H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="404" font-size="17" text-anchor="start" fill="#0f172a">{たとえを、測って確かめた法則と読まない}</text>

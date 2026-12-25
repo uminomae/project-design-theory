@@ -41,7 +41,7 @@
 - **[心理的防衛機制](defense-mechanisms.html)**：🚧 一旦の定義は工事中
 - **[思考](thinking.html)**：一旦の定義は、章「[思考を、一旦どう定義するか](thinking.html#思考を一旦どう定義するか)」にあります。
 - **[性格](personality.html)**：🚧 一旦の定義は工事中
-- **[意思決定](decision-making.html)**：意思決定とは、取りうる行為のうちの一つに、人や組織が約束すること。
+- **[意思決定](decision-making.html)**：意思決定とは、取りうる行為のうちの一つを、人や組織が選ぶこと。
 - **[感情処理](emotional-processing.html)**：一旦の定義は、章「[感情処理を、一旦どう定義するか：入力から出力まで](emotional-processing.html#感情処理を一旦どう定義するか入力から出力まで)」にあります。
 - **[推論](reasoning.html)**：🚧 一旦の定義は工事中
 - **[止観](shikan.html)**：🚧 一旦の定義は工事中

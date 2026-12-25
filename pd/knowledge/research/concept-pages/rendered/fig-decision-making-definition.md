@@ -17,31 +17,31 @@
 <p class="fig-title"><b>意思決定のクラス図</b> <a class="info-i" href="#fig-decision-making-definition-props" aria-label="意思決定のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-decision-making-definition" data-zoom data-zoom-title="意思決定のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 872" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「意思決定」のクラスがあります。性質は、「一旦の定義」（取りうる行為の一つに約束する）、「辞書の定義」（選択肢から一つを選ぶ）、「見る範囲」（選ぶ一瞬から前と後・外へ）、「前の論」（物差しや出発点として残る）です。下位の組「面」に、「選ぶ」「探して止める」「捉えて見積もる」「見分けて試す」「体と感情に支えられる」「組織から出てくる」「選ぶ前と外」が並びます。つながりの線が、「エフェクチュエーション」（サイモンから着想を得た論）、「抱持」（決めずに、問いのまま持つ）、「Love駆動開発」（渡された考えを使うかを決める場面）へ伸びます。区別の線が、「問題解決」（課題・目標・行為の設計）、「意味づけ」（混乱を減らす問い）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める四つの制約の注があります：「語の指す範囲を、一つに決まると読まない」「最善の決め方があると読まない」「三つの模型を、排し合うものと読まない」「後の論が、前の論を消したと読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 872" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「意思決定」のクラスがあります。性質は、「一旦の定義」（取りうる行為の一つを選ぶ）、「辞書の定義」（選択肢から一つを選ぶ）、「見る範囲」（選ぶ一瞬から前と後・外へ）、「前の論」（物差しや出発点として残る）です。下位の組「面」に、「選ぶ」「探して止める」「捉えて見積もる」「見分けて試す」「体と感情に支えられる」「組織から出てくる」「選ぶ前と外」が並びます。つながりの線が、「エフェクチュエーション」（サイモンから着想を得た論）、「抱持」（決めずに、問いのまま持つ）、「Love駆動開発」（渡された考えを使うかを決める場面）へ伸びます。区別の線が、「問題解決」（課題・目標・行為の設計）、「意味づけ」（混乱を減らす問い）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める四つの制約の注があります：「語の指す範囲を、一つに決まると読まない」「最善の決め方があると読まない」「三つの模型を、排し合うものと読まない」「後の論が、前の論を消したと読まない」。">
 <rect width="1440" height="872" fill="#ffffff"/>
-<rect x="622.4" y="110" width="435.2" height="302" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect x="641.4" y="110" width="397.2" height="302" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">意思決定</text>
-<rect x="622.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="697.4" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
-<text x="697.4" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="697.4,70 697.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M689.4,94.0 L697.4,110 L705.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="707.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="622.4" y1="178" x2="1057.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="641.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="716.4" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="716.4" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="716.4,70 716.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M708.4,94.0 L716.4,110 L724.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="726.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="641.4" y1="178" x2="1038.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#意思決定を一旦どう定義するか" aria-label="性質「一旦の定義」の章へ"><title>性質「一旦の定義」の章へ</title>
-<rect class="uml-link__hit" x="628.4" y="185" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="640.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">一旦の定義 = 取りうる行為の一つに約束する</text>
+<rect class="uml-link__hit" x="647.4" y="185" width="385.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="659.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">一旦の定義 = 取りうる行為の一つを選ぶ</text>
 </a>
 <a class="uml-link" href="#意思決定を一旦どう定義するか" aria-label="性質「辞書の定義」の章へ"><title>性質「辞書の定義」の章へ</title>
-<rect class="uml-link__hit" x="628.4" y="241" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="640.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">辞書の定義 = 選択肢から一つを選ぶ</text>
+<rect class="uml-link__hit" x="647.4" y="241" width="385.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="659.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">辞書の定義 = 選択肢から一つを選ぶ</text>
 </a>
 <a class="uml-link" href="#意思決定を一旦どう定義するか" aria-label="性質「見る範囲」の章へ"><title>性質「見る範囲」の章へ</title>
-<rect class="uml-link__hit" x="628.4" y="297" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="640.4" y="331" font-size="19" text-anchor="start" fill="#0f172a">見る範囲 = 選ぶ一瞬から前と後・外へ</text>
+<rect class="uml-link__hit" x="647.4" y="297" width="385.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="659.4" y="331" font-size="19" text-anchor="start" fill="#0f172a">見る範囲 = 選ぶ一瞬から前と後・外へ</text>
 </a>
 <a class="uml-link" href="#意思決定を一旦どう定義するか" aria-label="性質「前の論」の章へ"><title>性質「前の論」の章へ</title>
-<rect class="uml-link__hit" x="628.4" y="353" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="640.4" y="387" font-size="19" text-anchor="start" fill="#0f172a">前の論 = 物差しや出発点として残る</text>
+<rect class="uml-link__hit" x="647.4" y="353" width="385.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="659.4" y="387" font-size="19" text-anchor="start" fill="#0f172a">前の論 = 物差しや出発点として残る</text>
 </a>
 <a class="uml-link" href="effectuation.html" aria-label="エフェクチュエーションのページへ"><title>エフェクチュエーションのページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -49,39 +49,39 @@
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">サイモンから着想を得た論</text>
-<polyline points="230,66.0 476,66.0 622.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="230,66.0 476,66.0 641.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="holding.html" aria-label="抱持のページへ"><title>抱持のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">抱持</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">決めずに、問いのまま持つ</text>
-<polyline points="230,150.0 476,150.0 622.4,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="230,150.0 476,150.0 641.4,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="227.0" font-size="14" text-anchor="start" fill="#334155">渡された考えを使うかを決める場面</text>
-<polyline points="230,234.0 476,234.0 622.4,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="230,234.0 476,234.0 641.4,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">問題解決</text>
 <text x="256" y="311.0" font-size="14" text-anchor="start" fill="#334155">«区別» 課題・目標・行為の設計</text>
-<polyline points="622.4,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="641.4,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <rect x="20" y="376" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">意味づけ</text>
 <text x="256" y="395.0" font-size="15" text-anchor="start" fill="#334155">«区別» 混乱を減らす問い</text>
-<polyline points="622.4,398 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="641.4,398 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>
 </a>
-<polyline points="1057.6,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1038.6,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
 <path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
 </a>
-<polyline points="1057.6,154 1144,154 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1038.6,154 1144,154 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <polyline points="840,476 840.0,428.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,412 L848.0,428.0 L832.0,428.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="468" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 面</text>
 <line x1="12" y1="476" x2="1275.0" y2="476" stroke="#6d28d9" stroke-width="2"/>
@@ -127,7 +127,7 @@
 <text x="36" y="766" font-size="17" text-anchor="start" fill="#0f172a">{最善の決め方があると読まない}</text>
 <text x="36" y="798" font-size="17" text-anchor="start" fill="#0f172a">{三つの模型を、排し合うものと読まない}</text>
 <text x="36" y="830" font-size="17" text-anchor="start" fill="#0f172a">{後の論が、前の論を消したと読まない}</text>
-<polyline points="1057.6,392 1432,392 1432,776.0 1420,776.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1038.6,392 1432,392 1432,776.0 1420,776.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>意思決定を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
