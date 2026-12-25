@@ -198,6 +198,16 @@
 
 </details>
 
+### 逃避には、二つの向きがある
+
+<a id="dfm-escape"></a>困ったことから離れる逃避は、前の表に並ぶ防衛の名には入っていません。心理学者のステンセンたちは、何かに打ち込むことで離れる逃避を、二つに分けています。良い気持ちを求めて打ち込むものと、困った考えや感情を抑えるために打ち込むものです。走ることを楽しむ 227 人の調べでは、前の側は幸福感の高さと、後の側は幸福感の低さと結びついていました。
+
+<details><summary>出典</summary>
+
+出典：[Stenseng, Steinsholt, Hygen & Kraft (2023)](https://doi.org/10.3389/fpsyg.2022.1035196) *Frontiers in Psychology* 13:1035196（本文で確認。要旨と、二つの逃避のモデルの節）
+
+</details>
+
 ## 防衛は、ゆるむことがある
 
 <!--OPEN-->
@@ -312,6 +322,16 @@ AI で確かめる手間が下がると、自分が信じてきたものの誤�
 DSM-5 の代わりの案のモデルは、自分の働きと対人の働きの障害の重さ（人格の機能の水準）と、五つの領域にわたる病的な特性を組み合わせます。論文は、このモデルの自分の働きはカーンバーグのモデルの同一性に、対人の働きは関わりに重なり、カーンバーグのモデルにあってこのモデルで目立たないのは、防衛と道徳の働きだ、と書いています。カーンバーグのモデルの領域は臨床の経験と理論から、特性は振る舞いを表す語の調べと因子分析から来た、と道の違いも書いています。
 
 出典：[Clarkin, Caligor & Sowislo (2020)](https://doi.org/10.1159/000508353) *Psychopathology* 53(3–4):141–148（CC BY-NC。[PMC7949219](https://pmc.ncbi.nlm.nih.gov/articles/PMC7949219/) の本文で確認。節「Description of the ORT Model of Personality Pathology」「Definition of Personality Disorder」「Domains of Functioning Relevant to the Two Models」・Table 1）／[Lingiardi & McWilliams (2015)](https://doi.org/10.1002/wps.20233) *World Psychiatry* 14(2):237–239（[PMC4471982](https://pmc.ncbi.nlm.nih.gov/articles/PMC4471982/) の本文で確認。pp.237–239）
+
+</details>
+
+### 現実検討は、心の中と外を見分ける力
+
+<a id="dfm-reality"></a>六つの領域の一つに、現実検討がありました。心理学者のダグナルたちの 2018 年の論文が引くところでは、カーンバーグはこれを、自分と自分でないものを見分け、心の中から来たものと外から来たものを見分け、世の中でふつうに現実とされる基準を分かち合い続ける力、と定義しています。この力が大きく崩れると、考えや行いのまとまりが失われる、と説明されています。
+
+<details><summary>出典</summary>
+
+出典：[Dagnall, Denovan, Parker, Drinkwater & Walsh (2018)](https://doi.org/10.3389/fpsyg.2018.01116) *Frontiers in Psychology* 9:1116（本文で確認。序論。Kernberg〔1996〕p.120 の定義の引用と、大きく崩れたときの説明）
 
 </details>
 

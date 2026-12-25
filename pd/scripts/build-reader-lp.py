@@ -2100,7 +2100,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 受容と呼ばれるものを、深さで読み替える（アダプタ・工事中）。死の受容・ACT・諦めなどを、受容とはの深さに当てて読む（2026-12-25・12-26 に組み直し）
+        # 受容と呼ばれるものを、深さで読み替える（アダプタ・工事中）。死の受容・ACT・諦めなどを、現実逃避から腹に落ちるまでのグラデーションに合わせて読む（2026-12-25・12-26 に組み直し）
         ROOT / "knowledge/research/acceptance-names/READER-acceptance-names.md",
         ROOT / "scripts/reader-acceptance-names-template.html",
         ROOT / "reader/acceptance-names.html",

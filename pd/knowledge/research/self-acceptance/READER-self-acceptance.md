@@ -16,7 +16,7 @@
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">自己実現とは</span><span class="reader-linkcard__sub">弱さも悪さも不安も受け容れ、守りがほどけ、ありのままの自己が現実に現れる流れを見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/self-realization.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="acceptance-names.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">受容と呼ばれるものを、深さで読み替える</span><span class="reader-linkcard__sub">死の受容、期待外れの受容、ACT の受容、自己受容、諦めを、受容の深さに当てて読む。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/acceptance-names.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">受容と呼ばれるものを、深さで読み替える</span><span class="reader-linkcard__sub">死の受容、期待外れの受容、ACT の受容、自己受容、諦めを、現実逃避から腹に落ちるまでのグラデーションに合わせて読む。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/acceptance-names.html</span></span>
 </a>
 </div>
 
@@ -165,7 +165,7 @@
 <!--CP:in-this-site-->
 <!--OPEN-->
 
-<a id="sa-site"></a>このサイトは、深く、腹に落ちた受容を「[成熟した受容](acceptance.html#成熟した受容)」と呼んでいます。代表は、期待が外れたあとや、大切なものを失うときの受容です。腹に落ちた自己受容には、ほとんど同じことが並ぶのではないか、という見立てから、二つを並べてみます。真ん中の列は、ロジャーズの 1947 年の講演に書かれていることです。沢崎の論だけは、そう書き添えました。
+<a id="sa-site"></a>このサイトは、深く、腹に落ちた受容を「[成熟した受容](acceptance-names.html#成熟した受容)」と呼んでいます。代表は、期待が外れたあとや、大切なものを失うときの受容です。腹に落ちた自己受容には、ほとんど同じことが並ぶのではないか、という見立てから、二つを並べてみます。真ん中の列は、ロジャーズの 1947 年の講演に書かれていることです。沢崎の論だけは、そう書き添えました。
 
 <div class="tablefit cols-3">
 

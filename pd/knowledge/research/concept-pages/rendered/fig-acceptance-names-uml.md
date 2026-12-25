@@ -15,7 +15,7 @@
 <figure class="glow-card reader-figure concept-figure" id="fig-acceptance-names-uml" data-zoom data-zoom-title="受容の読み替えの図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 554" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» その受容は、深さのどこに当たるか、の図。操作は三つ：もとの使われ方・深さのどこに当たるか・当てるときの条件。五つの言葉（死の受容、期待外れの受容、ACT の受容、リフの自己受容、諦め）が、点線と白い三角で、この約束を満たす。">
 <rect width="100%" height="100%" fill="#ffffff"/>
-<a class="uml-link" href="#五つを深さに当ててみる" aria-label="約束「その受容は、深さのどこに当たるか」の章へ"><title>約束「その受容は、深さのどこに当たるか」の章へ</title>
+<a class="uml-link" href="#五つの言葉をグラデーションに合わせる" aria-label="約束「その受容は、深さのどこに当たるか」の章へ"><title>約束「その受容は、深さのどこに当たるか」の章へ</title>
 <rect x="380" y="20" width="440" height="184" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
 <text class="uml-link__name" x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">その受容は、深さのどこに当たるか</text>

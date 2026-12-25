@@ -255,6 +255,16 @@ pjdhiro の「罪と赦し、恥（弱さ）と救い」の二本立ては、心
 
 罪悪感の側には、謝って赦される道が開けています。恥の側には、その道が開きにくい、と読めます。恥に要るのは赦しとは別の何か、という読みは、ホールとフィンチャムの書いたことではなく、Claude の読みです。
 
+### 謝る言葉が、罪悪感を避ける働きをすることもある
+
+<a id="fs-evade"></a>謝る言葉が出ていても、罪悪感に向き合っているとは限りません。精神分析の論は、罪悪感を避ける動きを二つ書いています。
+
+一つは、自分を罰することです。精神分析家のカーヴェスは、自分を罰することは罪悪感の表れに見えて、罪悪感を感じずに済ませる働きをする、と見ています。罪悪感に向き合って抱えることは、自分の中の良さの感じを取り戻す道を開く、とも書いています。その道は、償うことを通して、心の中にいる、赦してくれる良い相手と自分を重ねることで進みます。
+
+もう一つは、躁的な守りです。つらさや危険を、否認したり小さく見たりします。クラインは、軽い躁の状態にある人は、相手を傷つけたことと、それに伴う悲しみや罪悪感を否認しなければならないので、念入りに償いたい気持ちも否認する、と書きました。フィグリオは、過去をどう思い出すかを論じる中で、償いと「躁的な償い」は同じに見えるが、償いは、相手に与えた傷を気にかけることに拠り、躁的な償いは、自分を大きく見せることと、相手への軽蔑に拠っている、と書いています。
+
+謝り方は、実験でも調べられています。社会心理学者のシューマンは、自分の実験を紹介した記事で、行き届いた謝罪の要素に、過ちを認めること、与えた害を認めること、改める約束などを挙げました。シューマンの実験では、謝る言葉を書く前に、自分が大切にしている価値を思い返した人は、行き届いた謝罪を書き、言い訳や相手のせいにする言葉が少なくなりました。
+
 ### 新田は、怒りと惨めさの処理を、許しの環と救いの環に分けた
 
 新田信也は、心の苦しみを、悪い情動（怒り）と弱い情動（惨めさ）の二つの処理に集めて書いています。新田は、二つの情動を、不健全な形で処理する系と、健全な形で処理する系に分けました。悪い自己を処罰的自己で防衛し合うと「憎み合う関係」に、自分は弱い自己を理想的自己で、相手は弱い対象を誇大的対象で防衛すると「救いのない関係」になり、これを不快ー防衛系と呼びます。健全な側を、不快ー制御系と呼び、許しの環と救いの環を置きます。
@@ -293,6 +303,8 @@ pjdhiro の「罪と赦し、恥（弱さ）と救い」の二本立ては、心
 <details><summary>出典</summary>
 
 出典：Enright (2025) "[What Does It Actually Mean to Forgive?](https://greatergood.berkeley.edu/article/item/what_does_it_actually_mean_to_forgive)", *Greater Good Magazine*（本文照合済。著者本人の記事）／[Wade, Hoyt, Kidwell & Worthington (2014)](https://doi.org/10.1037/a0035268) *Journal of Consulting and Clinical Psychology* 82(1):154–170（本文照合済。[著者のサイトの写し](https://evworthington.squarespace.com/s/efficacy-of-psychotherapeutic-interventions-to-promote-forgiveness.pdf)。Online First の版。要旨）／[Fehr, Gelfand & Nag (2010)](https://doi.org/10.1037/a0019993) *Psychological Bulletin* 136(5):894–914（本文照合済。[カリフォルニア大学バークレー校の研究センターが置いた出版社の版](https://ggsc.berkeley.edu/images/uploads/Fehr_et_al_2010_The_road_to_forgiveness-_A_meta-analytic_synthesis_of_its_situational_and_dispositional_correlates.pdf)。pp.894, 898 と巻末の訂正）／[McCullough, Worthington & Rachal (1997)](https://doi.org/10.1037/0022-3514.73.2.321) *Journal of Personality and Social Psychology* 73(2):321–336（本文照合済。[著者の大学の頁にあった PDF の Wayback の記録](https://web.archive.org/web/20060517093155/http://www.psy.miami.edu:80/faculty/mmccullough/Papers/Interpersonal%20Forgiving%20in%20Close%20Relationships.pdf)。p.327）／[Hall & Fincham (2005)](https://doi.org/10.1521/jscp.2005.24.5.621) *Journal of Social and Clinical Psychology* 24(5):621–637（本文照合済。[著者のサイトにあった PDF の Wayback の記録](https://web.archive.org/web/20160403165514/http://fincham.info/papers/Self-Forgiveness-jscp-in%20press.pdf)。pp.629–631）
+
+出典：[Carveth (2001)](https://doi.org/10.1080/14608950020026827) "The unconscious need for punishment: Expression or evasion of the sense of guilt?", *Psychoanalytic Studies* 3(1):9–21（[著者が大学のサイトに置いた改稿版](https://www.yorku.ca/dcarveth/guilt.html)の本文で確認。要旨と終わりの段）／Klein (1940) "Mourning and its relation to manic-depressive states", *International Journal of Psycho-Analysis* 21:125–153（再録の *Contributions to Psycho-Analysis 1921–1945*〔1948〕の[写し](https://archive.org/details/klein-1948-contributions)の本文で確認。再録の p.318〔躁的な守り〕・p.320〔償いのわけの否認〕）／[Figlio (2014)](https://doi.org/10.1353/aim.2014.0021) "Psychoanalysis, reparation, and historical memory", *American Imago* 71(4):417–443（[エセックス大学の公開の写し](https://repository.essex.ac.uk/13608/1/71.4.figlio.pdf)の本文で確認。p.417）／Schumann (2015) "[Self-affirmation promotes better apologies](https://spsp.org/news-center/character-context-blog/self-affirmation-promotes-better-apologies)", *Character & Context*（本文で確認。著者本人の記事）
 
 出典：新田信也のウェブサイト「精神分析統合理論」の頁「[精神分析統合理論の大綱](https://www.seishin-bunseki.jp/category/1299253.html)」（節「三、許しの環と救いの環」。本文照合済。著者本人のサイト）／同「[情動と精神分析](https://www.seishin-bunseki.jp/category/2102846.html)」（節「救いのない関係（不快ー防衛系）と救いの環(不快ー制御系）」ほか。本文照合済）／同「[新しい心の分析教室：ノート（Ⅵ）](https://www.seishin-bunseki.jp/category/1338732.html)」（節「『老』と『死』」。本文照合済）
 
