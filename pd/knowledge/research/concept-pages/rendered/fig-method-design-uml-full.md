@@ -2,9 +2,9 @@
 
 - 図の種類：つながりの地図（UML の図ではない。ページの UML の印と本文のリンクを、一つのページから階層にたどったもの・フル版）
 - 始まり：「進め方のデザイン」
-- 読み物：245 枚（うち UML の印を持つもの 208 枚）。届くもの：243 枚（始まりのページを除く）
-- たどる回数ごとの枚数：1 回 27 枚・2 回 146 枚・3 回 70 枚
-- ページどうしのつながり：1904 組。図に描く線は、いちばん近い道だけ
+- 読み物：246 枚（うち UML の印を持つもの 209 枚）。届くもの：244 枚（始まりのページを除く）
+- たどる回数ごとの枚数：1 回 27 枚・2 回 146 枚・3 回 71 枚
+- ページどうしのつながり：1913 組。図に描く線は、いちばん近い道だけ
 - どこからも辿れないページ：「デザインルールとかデザインパターンとか、言葉をどう使い分けるの？」
 - 読み取りの出どころ：system の印と、読み物の正本の印・本文のリンク（pd/scripts/uml_system_map.py が組み立てのたびに描き直す）
 
@@ -16,7 +16,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="uml-system" viewBox="0 0 1622 4573" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="進め方のデザインから、サイト全体へのつながりを階層にたどった地図。UML の図ではない。左の端に進め方のデザインがあり、二つの操作・操作でない章が指すページ・このページを指すページの四つに分かれる。そこから右へ、リンクをたどる回数ごとに、サイトの読み物が木の形に並ぶ。箱の色はページの種類を表す。どこからも辿れないページは、いちばん下に名が並ぶ。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="20" y="40.0" font-size="28" font-weight="bold" fill="#0f172a">「進め方のデザイン」から、サイト全体へのつながりの地図</text>
-<text x="20" y="74.0" font-size="17" fill="#334155">このサイトの読み物 245 枚のうち、このページからリンクをたどって、243 枚に届く。つながりは全部で 1904 組あり、線はいちばん近い道だけを描いている。UML の図ではない。</text>
+<text x="20" y="74.0" font-size="17" fill="#334155">このサイトの読み物 246 枚のうち、このページからリンクをたどって、244 枚に届く。つながりは全部で 1913 組あり、線はいちばん近い道だけを描いている。UML の図ではない。</text>
 <rect x="20" y="96" width="18" height="14" rx="3" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
 <text x="44" y="108.0" font-size="14" fill="#334155">標準ライブラリ</text>
 <rect x="166.0" y="96" width="18" height="14" rx="3" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
@@ -39,7 +39,7 @@
 <text x="1156.0" y="108.0" font-size="14" fill="#334155">本文のリンク</text>
 <text x="811.0" y="156.0" font-size="16" text-anchor="middle" font-weight="bold" fill="#64748b">1 回たどる：27 枚</text>
 <text x="1141.0" y="156.0" font-size="16" text-anchor="middle" font-weight="bold" fill="#64748b">2 回たどる：146 枚</text>
-<text x="1471.0" y="156.0" font-size="16" text-anchor="middle" font-weight="bold" fill="#64748b">3 回たどる：70 枚</text>
+<text x="1471.0" y="156.0" font-size="16" text-anchor="middle" font-weight="bold" fill="#64748b">3 回たどる：71 枚</text>
 <text x="20" y="4547.0" font-size="15" fill="#c2410c">まだ、どこからも辿れないページ 1 枚：デザインルールとかデザインパターンとか、言葉をどう使い分けるの？</text>
 <rect x="680" y="181.5" width="262" height="17" rx="4" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.1"/>
 <text x="687" y="194.7" font-size="13" fill="#0f172a">区切りの長さ</text>
@@ -62,22 +62,27 @@
 <rect x="1010" y="307.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.1"/>
 <text class="uml-link__name" x="1017" y="320.7" font-size="13" fill="#0f172a">AI の時代に、差になるスキルは何か</text>
 </a>
-<a class="uml-link" href="subtraction-kinds.html" aria-label="「引き算とは」のページへ"><title>「引き算とは」のページへ</title>
+<a class="uml-link" href="unconscious.html" aria-label="「無意識とは」のページへ"><title>「無意識とは」のページへ</title>
 <rect x="1340" y="328.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
-<text class="uml-link__name" x="1347" y="341.7" font-size="13" fill="#0f172a">引き算とは</text>
+<text class="uml-link__name" x="1347" y="341.7" font-size="13" fill="#0f172a">無意識とは</text>
 </a>
-<path d="M1272,337.0 C1306,337.0 1306,337.0 1340,337.0" fill="none" stroke="#1d4ed8" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M1272,337.0 C1306,337.0 1306,337.0 1340,337.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+<a class="uml-link" href="defense-mechanisms.html" aria-label="「心理的防衛機制とは」のページへ"><title>「心理的防衛機制とは」のページへ</title>
+<rect x="1010" y="328.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
+<text class="uml-link__name" x="1017" y="341.7" font-size="13" fill="#0f172a">心理的防衛機制とは</text>
+</a>
+<a class="uml-link" href="subtraction-kinds.html" aria-label="「引き算とは」のページへ"><title>「引き算とは」のページへ</title>
+<rect x="1340" y="349.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
+<text class="uml-link__name" x="1347" y="362.7" font-size="13" fill="#0f172a">引き算とは</text>
+</a>
+<path d="M1272,358.0 C1306,358.0 1306,358.0 1340,358.0" fill="none" stroke="#1d4ed8" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
 <a class="uml-link" href="reading-directions.html" aria-label="「Claude から LLM への申し送り」のページへ"><title>「Claude から LLM への申し送り」のページへ</title>
-<rect x="1010" y="328.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#be123c" stroke-width="1.1"/>
-<text class="uml-link__name" x="1017" y="341.7" font-size="13" fill="#0f172a">Claude から LLM への申し送り</text>
+<rect x="1010" y="349.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#be123c" stroke-width="1.1"/>
+<text class="uml-link__name" x="1017" y="362.7" font-size="13" fill="#0f172a">Claude から LLM への申し送り</text>
 </a>
 <a class="uml-link" href="anshin.html" aria-label="「安心とは」のページへ"><title>「安心とは」のページへ</title>
-<rect x="1010" y="349.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
-<text class="uml-link__name" x="1017" y="362.7" font-size="13" fill="#0f172a">安心とは</text>
-</a>
-<a class="uml-link" href="defense-mechanisms.html" aria-label="「心理的防衛機制とは」のページへ"><title>「心理的防衛機制とは」のページへ</title>
 <rect x="1010" y="370.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
-<text class="uml-link__name" x="1017" y="383.7" font-size="13" fill="#0f172a">心理的防衛機制とは</text>
+<text class="uml-link__name" x="1017" y="383.7" font-size="13" fill="#0f172a">安心とは</text>
 </a>
 <a class="uml-link" href="heart-sutra.html" aria-label="「般若心経とは」のページへ"><title>「般若心経とは」のページへ</title>
 <rect x="1010" y="391.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#0891b2" stroke-width="1.1"/>
@@ -108,8 +113,8 @@
 <text class="uml-link__name" x="1017" y="530.7" font-size="13" fill="#0f172a">心の動きを見るページ</text>
 </a>
 <path d="M942,421.0 C976,421.0 976,316.0 1010,316.0" fill="none" stroke="#b45309" stroke-width="1.5"/>
-<path d="M942,421.0 C976,421.0 976,337.0 1010,337.0" fill="none" stroke="#be123c" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<path d="M942,421.0 C976,421.0 976,358.0 1010,358.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+<path d="M942,421.0 C976,421.0 976,337.0 1010,337.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+<path d="M942,421.0 C976,421.0 976,358.0 1010,358.0" fill="none" stroke="#be123c" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
 <path d="M942,421.0 C976,421.0 976,379.0 1010,379.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
 <path d="M942,421.0 C976,421.0 976,400.0 1010,400.0" fill="none" stroke="#0891b2" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
 <path d="M942,421.0 C976,421.0 976,421.0 1010,421.0" fill="none" stroke="#4d7c0f" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
@@ -599,9 +604,9 @@
 <path d="M612,2022.8 C646,2022.8 646,2112.0 680,2112.0" fill="none" stroke="#b45309" stroke-width="1.5"/>
 <rect x="350" y="2007.8" width="262" height="30" rx="4" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
 <text x="357" y="2028.5" font-size="16" fill="#0f172a" font-weight="bold">操作でない章が指すページ</text>
-<a class="uml-link" href="ldd-unconscious.html" aria-label="「Love駆動開発：無意識とは」のページへ"><title>「Love駆動開発：無意識とは」のページへ</title>
+<a class="uml-link" href="ldd-unconscious.html" aria-label="「Love駆動開発：信頼や愛の感じは、どこから来るのか」のページへ"><title>「Love駆動開発：信頼や愛の感じは、どこから来るのか」のページへ</title>
 <rect x="1340" y="2140.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
-<text class="uml-link__name" x="1347" y="2153.7" font-size="13" fill="#0f172a">Love駆動開発：無意識とは</text>
+<text class="uml-link__name" x="1347" y="2152.7" font-size="10.2" fill="#0f172a">Love駆動開発：信頼や愛の感じは、どこから来るのか</text>
 </a>
 <a class="uml-link" href="love-driven-dev-refs.html" aria-label="「Love駆動開発と呼びたいもの」のページへ"><title>「Love駆動開発と呼びたいもの」のページへ</title>
 <rect x="1340" y="2161.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
