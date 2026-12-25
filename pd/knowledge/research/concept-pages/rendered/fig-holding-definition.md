@@ -18,7 +18,7 @@
 <p class="fig-title"><b>抱持のクラス図</b> <a class="info-i" href="#fig-holding-definition-props" aria-label="抱持のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-holding-definition" data-zoom data-zoom-title="抱持のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 676" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「抱持」のクラスがあります。一般の語「欠損駆動思考の働き」の下位に立ちます。性質は、「違和感」（反射的に処理せず、問いとして保つ）、「支え」（環境や関係と精神性）です。下位の組「場合」に、「二軸のまま同時に見る」「識別できないまま包む」が並びます。つながりの線が、「欠け」（欠けから構想が始まる所）、「不二（非二元）」（非二元という意味でもある）、「自我の発達段階」（前の段階では難しくなる）へ伸びます。区別の線が、「抱えられること」（相手や環境に抱えられる側）、「気づくこと」（持ち続けるのとは別）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「区別が消えると読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 676" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「抱持」のクラスがあります。一般の語「欠損駆動思考の働き」の下位に立ちます。性質は、「違和感」（反射的に処理せず、問いとして保つ）、「支え」（環境や関係と精神性）です。下位の組「場合」に、「二軸のまま同時に見る」「識別できないまま包む」が並びます。つながりの線が、「欠け」（欠けから構想が始まる所）、「不二（非二元）」（非二元という意味でもある）、「自我の発達段階」（低次では難しくなると pjdhiro は見る）へ伸びます。区別の線が、「抱えられること」（相手や環境に抱えられる側）、「気づくこと」（持ち続けるのとは別）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「区別が消えると読まない」。">
 <rect width="1440" height="676" fill="#ffffff"/>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="840" y="68" font-size="22" text-anchor="middle" fill="#0f172a">欠損駆動思考の働き</text>
@@ -60,7 +60,7 @@
 <text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
 <path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">前の段階では難しくなる</text>
+<text x="238" y="227.0" font-size="12" text-anchor="start" fill="#334155">低次では難しくなると pjdhiro は見る</text>
 <polyline points="230,234.0 476,234.0 622.4,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">抱えられること</text>

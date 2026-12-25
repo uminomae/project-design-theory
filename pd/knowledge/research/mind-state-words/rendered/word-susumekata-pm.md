@@ -1,15 +1,15 @@
 <div class="tablefit ks-stack">
 
-| 段階 | 根拠にした原典の記述 | 「プロジェクトマネジメント」の受け取られ方（推測） |
+| 段階 | 根拠にした原典の記述（番号と見出し） | 「プロジェクトマネジメント」の受け取られ方（推測） |
 |---|---|---|
-| 自己保護 | 不安・おそれ：誰かに支配され、操られ、だまされるのではないかと、いつもおそれている（p.27） | 見張られ、縛られることに見えるかもしれない |
-| 順応 | 規則や正しさ：自分で始める自由より、はっきりした指示や助言や導きを好む（p.34） | はっきり指示してくれる人の役目、と受け取るかもしれない |
-| 専門家 | 規則や正しさ：手順を磨き、効率を上げるのが得意。ほかのやり方でもうまくできるとは、まだ思い描けない（p.38）。防衛：知性化、合理化、言い逃れ。期待どおりに働かないとき、構造や道具や他人の無能のせいにすることが多い（p.39） | <ul class="cell-list"><li>正しい手順と技法の体系、と受け取るかもしれない</li><li>うまくいかないのは、手順を守らない人のせいに見えるかもしれない</li></ul> |
-| 達成者 | 不安・おそれ：（おそれ）前進と統制とはっきりした境目を失うこと。そのおそれを、行動と前へ進み続けることで乗り越えようとする（p.50） | 進行を管理し、目標に届かせる仕組み、と受け取るかもしれない |
-| 多元 | 不安・おそれ：全員の声を等しく扱おうとする集団で、公平さと声を重んじることが行き過ぎると、一方的・非協力的・抑圧的と見られることをおそれて、誰も先に立って決めなくなることがある（p.59） | 統制する役目に居心地の悪さを感じ、決めることを避けるかもしれない |
-| 戦略家 | 統制と不確かさ：達成者に比べ、自分が統制できることの限界を、ずっとよく知っている（p.64） | 状況に合わせて仕立てる営み、と受け取るかもしれない |
-| 構成への気づき（Construct-aware／Ego-aware） | 防衛：Ego-aware の現れ方の人は、ふつう成熟したものを使う。昇華、敵意のないユーモア、括弧に入れる（p.84） | <ul class="cell-list"><li>人が作った枠の一つ</li><li>括弧に入れて使うかもしれない</li></ul> |
-| ユニティブ | 自分と他人：とくに専門家・達成者の段階の人からは、人々に共通する目標や関心に十分に関わらず、超然としているように見えることがある（p.88）。統制と不確かさ：目標に届くことに過剰な緊張を作らない。執着しない構えが、要るところでの、より直接で力のある行為を許す（p.88） | <ul class="cell-list"><li>急がずに見守り、要るところで手を入れる営み、と受け取るかもしれない</li><li>周りからは、とくに専門家・達成者の段階の人からは、人々に共通する目標や関心に十分に関わっていないように見えるかもしれない</li></ul> |
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a>（p.27）</li></ul> | 見張られ、縛られることに見えるかもしれない |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-instr">18 はっきりした指示を好む</a>（p.34）</li></ul> | はっきり指示してくれる人の役目、と受け取るかもしれない |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-eff">17 手順を磨き、効率を上げる</a>（p.38）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-def">22 知性化・合理化・言い逃れ</a>（p.39）</li></ul> | <ul class="cell-list"><li>正しい手順と技法の体系、と受け取るかもしれない</li><li>うまくいかないのは、手順を守らない人のせいに見えるかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-fear-2">25 前進と統制を失う</a>（p.50）</li></ul> | 進行を管理し、目標に届かせる仕組み、と受け取るかもしれない |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">26 誰も先に立って決めなくなる</a>（p.59）</li></ul> | 統制する役目に居心地の悪さを感じ、決めることを避けるかもしれない |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">23 統制できることの限界</a>（p.64）</li></ul> | 状況に合わせて仕立てる営み、と受け取るかもしれない |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-def">24 昇華・ユーモア・括弧に入れる</a>（p.84）</li></ul> | <ul class="cell-list"><li>人が作った枠の一つ</li><li>括弧に入れて使うかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-aloof">4 超然として見える</a>（p.88）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-goal">13 目標に執着しない</a>（p.88）</li></ul> | <ul class="cell-list"><li>急がずに見守り、要るところで手を入れる営み、と受け取るかもしれない</li><li>周りからは、とくに専門家・達成者の段階の人からは、人々に共通する目標や関心に十分に関わっていないように見えるかもしれない</li></ul> |
 
 </div>
 

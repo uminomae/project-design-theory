@@ -7,7 +7,7 @@
 - 性質（属性）：「描くもの」「型ごとの中身」「囚われ」「型の中」「型ごとの根」
 - つながり（関連）：「自我の発達段階」「パーソナリティ障害」
 - 制約：「過程の記号と人格の型の体系を、同じものと読まない」「型の証拠を、確かめ済みと読まない」「障害の型と一対一に対応すると読まない」「健全さのレベルを、発達段階と読まない」
-- 下位の組（言い方）：「グルジエフ」「イチャーソ」「ナランホ」「パーマー」「エニアグラム研究所」「研究のレビュー」「このサイトの一旦の定義」
+- 下位の組（言い方）：「グルジエフ」「イチャーソ」「ナランホ」「パーマー」「エニアグラム研究所」「アレクサンダーとシュニプケ」「このサイトの一旦の定義」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -17,7 +17,7 @@
 <p class="fig-title"><b>エニアグラムのクラス図</b> <a class="info-i" href="#fig-enneagram-definition-props" aria-label="エニアグラムのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-enneagram-definition" data-zoom data-zoom-title="エニアグラムのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 980" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央にエニアグラムの箱（描くもの・型ごとの中身・囚われ・型の中のレベル・型ごとの根）があり、上に一般の語の性格の類型、横に自我の発達段階とパーソナリティ障害への関連と、四つの制約の注が付きます。下には、グルジエフ・イチャーソ・ナランホ・パーマー・エニアグラム研究所・研究のレビューの言い方と、このサイトの一旦の定義（強めて描く）が並ぶ下位の組があります。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 980" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央にエニアグラムの箱（描くもの・型ごとの中身・囚われ・型の中のレベル・型ごとの根）があり、上に一般の語の性格の類型、横に自我の発達段階とパーソナリティ障害への関連と、四つの制約の注が付きます。下には、グルジエフ・イチャーソ・ナランホ・パーマー・エニアグラム研究所・アレクサンダーとシュニプケの言い方と、このサイトの一旦の定義（強めて描く）が並ぶ下位の組があります。">
 <rect width="1440" height="980" fill="#ffffff"/>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="840" y="68" font-size="22" text-anchor="middle" fill="#0f172a">性格の類型</text>
@@ -40,7 +40,7 @@
 </a>
 <a class="uml-link" href="#強みと囚われ" aria-label="性質「囚われ」の章へ"><title>性質「囚われ」の章へ</title>
 <rect class="uml-link__hit" x="656.0" y="377" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="668.0" y="411" font-size="19" text-anchor="start" fill="#0f172a">囚われ = 痛みから自分を守る防衛</text>
+<text class="uml-link__name" x="668.0" y="411" font-size="19" text-anchor="start" fill="#0f172a">囚われ = 痛みに対処するやり方</text>
 </a>
 <a class="uml-link" href="#型の中の健全さの九つのレベル" aria-label="性質「型の中」の章へ"><title>性質「型の中」の章へ</title>
 <rect class="uml-link__hit" x="656.0" y="433" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
@@ -104,9 +104,9 @@
 <text class="uml-link__name" x="550.0" y="753" font-size="17" text-anchor="middle" fill="#0f172a">エニアグラム研究所</text>
 </a>
 <line x1="840.0" y1="684" x2="840.0" y2="718" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#過程の記号から心の型へ" aria-label="「研究のレビュー」の章へ"><title>「研究のレビュー」の章へ</title>
+<a class="uml-link" href="#過程の記号から心の型へ" aria-label="「アレクサンダーとシュニプケ」の章へ"><title>「アレクサンダーとシュニプケ」の章へ</title>
 <rect x="710.0" y="718" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="840.0" y="753" font-size="17" text-anchor="middle" fill="#0f172a">研究のレビュー</text>
+<text class="uml-link__name" x="840.0" y="753" font-size="17" text-anchor="middle" fill="#0f172a">アレクサンダーとシュニプケ</text>
 </a>
 <line x1="1130.0" y1="684" x2="1130.0" y2="718" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#過程の記号から心の型へ" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>

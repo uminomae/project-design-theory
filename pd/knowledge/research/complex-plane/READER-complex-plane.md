@@ -1,7 +1,7 @@
 # 複素平面とは
 
 <div class="reader-lead glow-card" id="cp-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>このページは、pjdhiro の依頼で Claude が、複素数が関わる数学の法則を分野で絞らずに 17 並べ、法則ごとに、人の意識やプロジェクトの駆動源に仮に当てて考えるページへ案内しています。</p>
+<p>このページは、pjdhiro の依頼で Claude が、複素数が関わる数学の法則を分野で絞らずに十七並べ、法則ごとに、人の意識やプロジェクトの駆動源に仮に当てて考えるページへ案内しています。</p>
 <p>骨格：考え始めた二つの法則から読み、今後考えたい十五の法則へ進み、どの行も、働いているものと数直線だと見えないことで見比べます。</p>
 </div>
 
@@ -62,7 +62,7 @@
 | <span class="cp-none">工事中</span> | <span class="cp-law"><span class="cp-num">7</span>量子力学の波動関数（工事中）</span><span class="cp-sub">電子などの状態を、場所ごとに大きさと向きを持つ波で書く</span><span class="cp-sub"><b>働いているもの</b>：波になる・打ち消し合う</span><span class="cp-sub"><b>数直線だと見えないこと</b>：二つの波の位相の差が針の間の角で見え、針の長さと合わせて、どれだけ強め合い、打ち消し合うか（干渉）が分かること</span> |
 | <span class="cp-none">工事中</span> | <span class="cp-law"><span class="cp-num">8</span>留数定理（工事中）</span><span class="cp-sub">ほかに特別な点を囲まず、ある点の周りを反時計回りに一周する道に沿って細かく足し合わせると、答えが、その点に残るもの（留数）だけで決まる</span><span class="cp-sub"><b>働いているもの</b>：一周する・回り込む</span><span class="cp-sub"><b>数直線だと見えないこと</b>：数直線の上では難しい足し合わせが、平面へ出て回り込むと解ける</span> |
 | <span class="cp-none">工事中</span> | <span class="cp-law"><span class="cp-num">9</span>四元数（工事中）</span><span class="cp-sub">複素数を二つ組んだ数で、立体の回転を一つの数で表す。点を回すときは両側から挟み、二つの回転の合成は掛け算一回で書ける</span><span class="cp-sub"><b>働いているもの</b>：立体の中で回る</span><span class="cp-sub"><b>数直線だと見えないこと</b>：立体の回転と、回す順番を入れ替えると結果が変わること</span> |
-| <span class="cp-none">工事中</span> | <span class="cp-law"><span class="cp-num">10</span>リーマン面（複素数の対数 `log z`。工事中）</span><span class="cp-sub">「何乗すればその数になるか」（対数）を平面で考えると、0 の周りを一周するごとに答えが一段ずれる。だから平面を、螺旋の階段のように重ねる</span><span class="cp-sub"><b>働いているもの</b>：回って、一段ずれる</span><span class="cp-sub"><b>数直線だと見えないこと</b>：同じ点に戻っても、何周したかが違う</span> |
+| <span class="cp-none">工事中</span> | <span class="cp-law"><span class="cp-num">10</span>リーマン面（複素数の対数 `log z`。工事中）</span><span class="cp-sub">「e を何乗すればその数になるか」（対数）を平面で考えると、0 の周りを一周するごとに答えが一段ずれる。だから平面を、螺旋の階段のように重ねる</span><span class="cp-sub"><b>働いているもの</b>：回って、一段ずれる</span><span class="cp-sub"><b>数直線だと見えないこと</b>：同じ点に戻っても、何周したかが違う</span> |
 | <span class="cp-none">工事中</span> | <span class="cp-law"><span class="cp-num">11</span>ポアンカレの円板（双曲幾何。工事中）</span><span class="cp-sub">円の中だけで、無限に広がる世界を描く</span><span class="cp-sub"><b>働いているもの</b>：縁へ向かって縮む</span><span class="cp-sub"><b>数直線だと見えないこと</b>：縁に近づくほど、同じ距離が小さく見える。一本の直線と、その上に無い一点を決めると、その点を通って交わらない直線が何本も引ける</span> |
 | <span class="cp-none">工事中</span> | <span class="cp-law"><span class="cp-num">12</span>ニュートン法のフラクタル（工事中）</span><span class="cp-sub">方程式の答えを探す計算を、平面でくり返す。たとえば z³ = 1 では、どの答えに着くかの境目が、どこまで拡大しても細かい模様（フラクタル）になる</span><span class="cp-sub">答えの一つの場所を動かす平面には、マンデルブロ集合の写しが現れる。<code>z² + c</code> だけの形ではない（[ジュリア集合とは](julia-set.html)）</span><span class="cp-sub"><b>働いているもの</b>：くり返す・分かれる</span><span class="cp-sub"><b>数直線だと見えないこと</b>：近い所から始めれば近い答えに着く、とは限らない</span> |
 | <span class="cp-none">工事中</span> | <span class="cp-law"><span class="cp-num">13</span>ラプラス変換と z 変換（工事中）</span><span class="cp-sub">揺れるもの（ばね・電気の回路・音）を、平面の上の特別な点（極）の位置で読む。z 変換では、極が半径 1 の円の内なら揺れは消え、外なら膨らみ、円の上なら、重ならない極は大きさを保ち、重なる極では膨らむことがある（一度だけ入力したあと、前へ進む応答を極ごとの成分に分けて見たとき。ラプラス変換では、左の半分・右の半分・縦の軸が同じ働きをする）</span><span class="cp-sub"><b>働いているもの</b>：回りながら伸びる・縮む</span><span class="cp-sub"><b>数直線だと見えないこと</b>：揺れが消えるか膨らむかが、平面の位置で一目で分かる</span> |

@@ -95,7 +95,7 @@ Claude が最初に取りやすい読みに、このサイトの文章は、ど�
 
 | 項目 | Claude が最初に取りやすい読み | このサイトが足している面 | 出てくるページ |
 |---|---|---|---|
-| ● 主体 | 開発は、私が意図して進めるもの。 | 意図して進めるものも、意図しないまま育つもの、変わっていくものも、開発に入れる。主体は私だが、気づいていない私と私の周りの環境によって開発されていく。受け身と能動を、どちらか一方に直さない。 | [Love駆動開発の「開発をどう見るか」](ldd-development.html#ldd-development) |
+| ● 主体 | 開発は、私が意図して進めるもの。 | 意図して進めるものも、意図しないまま育つもの、変わっていくものも、開発に入れる。主体は私だが、気づいていない私と私の周りの環境によって開発されていく。 | [Love駆動開発の「開発をどう見るか」](ldd-development.html#ldd-development) |
 | ● 駆動源 | 〇〇駆動開発は、テスト駆動開発のような手法の名前で、「駆動」は、開発がテストなどに引っ張られるように進んでいくさまを言う。 | Love駆動開発の名前も、この言い方にならえば、Love と呼びたいものに引っ張られるように進んでいくさまを言う。意識して能動的に先に置くことはできないが、無意識のうちに先に置かれてしまっていることがある。手順の形はとらず、現象の分析と対処の両方を書く。 | [Love駆動開発の名前の段](ldd-concept.html#ldd-development-name) |
 | ● 計画と構想 | まず構想と計画を立て、それに沿って実行する。 | 構想も計画も、意味がない場合も、逆効果の場合も、不要な場合も、必要な場合もある。計画という語には、環境を支配したい、どこかに責任を置きたい、合意したい、のような心理的なものがある、と pjdhiro は見ている。 | [Love駆動開発の「計画」の段](ldd-development.html#ldd-plan-word)・[時間とは：時間の向き - 僕の前に道はない](no-road-ahead.html#nr-plan) |
 | 予測と適応 | 先を予測して計画を立て、そのとおりに進める。率いる人は、先の像と構想と計画と、不確実性を貫く信念を持つ、力強い人。 | 家政婦さんのように、現場に行き、判断し、適応する、を再帰的にやっているだけのシンプルなプロセスかもしれない。誰もがうっすら気づいていたことを、PMBOK 第 7 版は予測型と適応型として現実に即した、と pjdhiro は見ている。 | [Love駆動開発の「構想」の段](business-words.html#ldd-housekeeper)・[Love駆動開発の「計画」の段](ldd-development.html#ldd-plan-word) |
@@ -129,7 +129,7 @@ Claude が最初に取りやすい読みに、このサイトの文章は、ど�
 <details><summary>出典</summary>
 
 - PMBOK 第 7 版の開発の進め方の分け方：Project Management Institute (2021) "The PMBOK® Guide: Seven Facts About the Pending Seventh Edition"（PMI が第 7 版の出る前に公開した案内。2021-01-20 の版。第 7 版は八つのパフォーマンス領域で組まれ、進め方は予測型・適応型・ハイブリッドから選ぶ、とある。[Wayback の記録（元は PMI のサイトの PDF・2021-07-05 の写し）](https://web.archive.org/web/20210705050215/https://www.pmi.org/-/media/pmi/documents/public/pdf/pmbok-standards/pmbok-guide-seven-facts.pdf)）／Project Management Institute (2021) "Project Performance Domains"（その八つのパフォーマンス領域を説明した PMI の公開の資料。p.4 の「開発の進め方とライフサイクル」の領域に、予測型・適応型・ハイブリッドの三つが挙がる。[Wayback の記録（元は PMI のサイトの PDF・2026-10-30 の写し）](https://web.archive.org/web/20261030000410/https://www.pmi.org/-/media/pmi/documents/public/pdf/pmbok-standards/pmi-project-performance-domains.pdf)）
-- このサイトの規約「[Claude が繰り返す誤りの型](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/corrections.md)」「[見方と判断の仕方](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md)」（GitHub）
+- このサイトの規約「[Claude が繰り返す誤りの型](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/corrections.md)」「[pjdhiro の見方と判断の仕方](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md)」（GitHub）
 
 </details>
 
@@ -140,7 +140,7 @@ Claude が最初に取りやすい読みに、このサイトの文章は、ど�
 一覧の項目には、二つの出どころがあります。
 
 - このサイトの公開ページで、一般的な見方に別の面を足して書いている所。
-- このサイトを作る対話の中で、Claude が一般的な見方だけで書き、直された所。一覧では ● を付けました。直された記録は、このサイトの規約（「[Claude が繰り返す誤りの型](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/corrections.md)」「[見方と判断の仕方](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md)」）に残っています。
+- このサイトを作る対話の中で、Claude が一般的な見方だけで書き、直された所。一覧では ● を付けました。直された記録は、このサイトの規約（「[Claude が繰り返す誤りの型](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/corrections.md)」「[pjdhiro の見方と判断の仕方](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md)」）に残っています。
 
 ● の項目は、Claude が一度つまずいた所なので、読む人もつまずきやすいかもしれません。
 

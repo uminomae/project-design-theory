@@ -63,7 +63,7 @@
     <meta name="twitter:description" content="Elad Gil が 2027 年に来ると書いたことは、Claude Code と組む一人の repo で、どこまでもう動いているか。投稿の節の順に照らしたテスト。評価・作業の柵・AI が読む入口は小さな形で動いているが、群れと呼ぶほどの自動化はまだ無い。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-19">
-    <meta property="article:modified_time" content="2026-12-24">
+    <meta property="article:modified_time" content="2026-12-25">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -83,7 +83,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-19",
-          "dateModified": "2026-12-24",
+          "dateModified": "2026-12-25",
           "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "AI 協働"}, {"@type": "Thing", "name": "プロジェクトデザイン"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -108,13 +108,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、執筆しています。</b>最終更新：2026-12-24<br>
-                最終レビュー：まだ受けていません。<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、執筆しています。</b>最終更新：2026-12-25<br>
+                最終レビュー：Claude Fable 5.2・2026-12-25・<a href="https://github.com/uminomae/project-design-theory/blob/f9c540b21f0bede75a0012fd18722cb9edd2d4ac/pd/knowledge/research/ai-10x-2027/READER-ai-10x-2027.md">ver. 1.041</a>。そのあとに更新があります。<br>
                 状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-10x-2027/READER-ai-10x-2027.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>AI 協働状況のテスト：Claude Code と一人の repo を、Gil の 2027 年の見立てに照らす <span class="reader-version" data-reader-version="1.041" title="版。直すたびに 0.001 上がります">ver. 1.041</span></h1>
+                <h1>AI 協働状況のテスト：Claude Code と一人の repo を、Gil の 2027 年の見立てに照らす <span class="reader-version" data-reader-version="1.042" title="版。直すたびに 0.001 上がります">ver. 1.042</span></h1>
                 <p class="reader-subtitle">AI 協働のやり方：Elad Gil の 2027 年の見立てを物差しにしたテスト</p>
             </header>
             <article class="reader-article prose-block">
@@ -143,8 +143,8 @@ Gil が 2027 年に来ると書いたことを、一人と AI の repo に節ご
 <details class="sec" id="1-元記事gil-のai-10x-acceleration-in-2027" open><summary><h2 class="sec-h2">1　元記事：Gil の「AI 10X acceleration in 2027」</h2></summary><div class="secbody">
 
 
-<p>投資家の Elad Gil が、2026 年 12 月 18 日に、2027 年の AI の見立てを X に書きました。題は「AI 10X acceleration in 2027」です。Gil は、見立ての多くは外れるだろう、と先に断っています。</p>
-<p>元記事：<a href="https://x.com/eladgil/status/2133665154470683001">Elad Gil「AI 10X acceleration in 2027」（X）</a></p>
+<p>投資家の Elad Gil が、2026 年 12 月 18 日（日本時間）に、2027 年の AI の見立てを X に書きました。題は「AI 10X acceleration in 2027」です。Gil は、見立ての多くは外れるだろう、と先に断っています。</p>
+<p>元記事：<a href="https://x.com/eladgil/status/2133665154470683001">Elad Gil「AI 10X acceleration in 2027」（X）</a>・<a href="https://blog.eladgil.com/p/ai-10x-in-2027">本人のブログの同じ文</a></p>
 <p>投稿は 26 の節でできています。節ごとの項目は次のとおりです。</p>
 <div class="tablewrap"><div class="tablewrap"><table><tr><th>節</th><th>書いていること</th><th>照らす章</th></tr><tr><td data-label="節">This is a special time.</td><td data-label="書いていること">今は特別な時で、見立ての多くは外れるだろう、という前置き</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Ramp into the singularity</td><td data-label="書いていること">AI の力は指数で伸び、伝わり方と広まり方は線形なので、理解の差と導入の差が開く</td><td data-label="照らす章"><a href="#ch-ramp">2 章</a></td></tr><tr><td data-label="節">Exponential Companies vs Linear Companies</td><td data-label="書いていること">技術の大きな波では、指数で伸びる会社と線形の会社が分かれ、値付けも分かれる</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">The 99%, 1%, 0.0001% of AI</td><td data-label="書いていること">AI をふつうに使う 99%、道具を急いで取り込み加速する 1%、先端の研究所の内側の 0.0001% に分かれる</td><td data-label="照らす章"><a href="#ch-1pct">3 章</a></td></tr><tr><td data-label="節">Reworking companies for the Agentic Age</td><td data-label="書いていること">工場が電力線に合わせて組み直されたように、会社も AI に合わせて流れと手順とチームを組み直す。ロードマップから評価（evals）へ移るのか</td><td data-label="照らす章"><a href="#ch-rework">4 章</a></td></tr><tr><td data-label="節">Agentic Swarms</td><td data-label="書いていること">一つのエージェントから、並んで動く群れ（swarm）が当たり前になる</td><td data-label="照らす章"><a href="#ch-swarm">5 章</a></td></tr><tr><td data-label="節">Why is AI community so terrible at PR?</td><td data-label="書いていること">swarm（群れ）という呼び名は怖く聞こえる。チームや仲間のような、よい言い方を選ぼう</td><td data-label="照らす章"><a href="#ch-swarm">5 章</a></td></tr><tr><td data-label="節">Cyber - paying for 30+ years of security debt</td><td data-label="書いていること">30 年余りに積もった安全の負債（技術的負債）を、AI による攻撃が突く。守りにも群れが要る</td><td data-label="照らす章"><a href="#ch-cyber">6 章</a></td></tr><tr><td data-label="節">Suddenly everything works - Stacking S Curves</td><td data-label="書いていること">分野が急に動くようになる。建築・計画・プロセス管理のようにシステム思考の要る分野で AI の使い方が強まり、2027 年に 10 倍になる</td><td data-label="照らす章"><a href="#ch-systems">7 章</a></td></tr><tr><td data-label="節">Agentic swarms and systems thinking</td><td data-label="書いていること">群れを手順やシステムの問いに当てる所から、面白い進みが出る</td><td data-label="照らす章"><a href="#ch-systems">7 章</a></td></tr><tr><td data-label="節">Weak & Strong RSI</td><td data-label="書いていること">モデルが次のモデルを作る再帰的な自己改善の、弱い形と強い形</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Governance of agents a big thing</td><td data-label="書いていること">会社の中でエージェントのための柵（ガードレール）を作ることが、新しい分野になる</td><td data-label="照らす章"><a href="#ch-gov">8 章</a></td></tr><tr><td data-label="節">The great convergence</td><td data-label="書いていること">関係なさそうな会社が、同じ所へ向かってぶつかる</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Give up faster in AI era</td><td data-label="書いていること">伸びなければ粘らず、早く次へ移る</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Hardware design will accelerate & HW/SW co-design</td><td data-label="書いていること">ハードとソフトを一緒に設計するようになる</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Cool stuff is happening in robotics</td><td data-label="書いていること">ロボットの分野でも動きがある</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Vertically integrated biopharma</td><td data-label="書いていること">AI で縦につながった製薬会社が大きくなる</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Claude Conjectures</td><td data-label="書いていること">書いている途中に出た話題への言及</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Advanced biohacking</td><td data-label="書いていること">個人が AI で薬を設計して取り寄せる動きが出る</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Increasing transparency</td><td data-label="書いていること">世の中がより透明になり、情報を守ることは難しく、大事になる</td><td data-label="照らす章"><a href="#ch-transparency">9 章</a></td></tr><tr><td data-label="節">Physics</td><td data-label="書いていること">物理の分野で AI が何をするかが楽しみ</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">AI Taste</td><td data-label="書いていること">AI が人に代わって道具を選ぶときの好みが三つある。AI が問いを解くやり方にも好みがある</td><td data-label="照らす章"><a href="#ch-taste">10 章</a></td></tr><tr><td data-label="節">Open Source & Open Weights</td><td data-label="書いていること">公開のモデルは先端から 2、3 四半期遅れるが、欠かせない</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Per country AI participation</td><td data-label="書いていること">国ごとに、AI にどう関わるかを考える</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">AI hedgefunds</td><td data-label="書いていること">AI で取引するヘッジファンドが来る</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Time displacement & optimism</td><td data-label="書いていること">人によって生きている時が違い、そのずれが表に出る。未来に楽観的になってよい</td><td data-label="照らす章"><a href="#ch-time">11 章</a></td></tr></table></div></div>
 
@@ -234,7 +234,7 @@ Gil が 2027 年に来ると書いたことを、一人と AI の repo に節ご
 <p>道具も多く取り込んでいます。Claude と ChatGPT を契約し、Claude の作業を止める仕組み（hook）や、作業の画面の横に置くページ（アーティファクト）も使います。ただ、道具が出てからどれだけ早く取り込んだかは、測っていません。</p>
 <details class="acc"><summary>注 — 数の出どころ</summary>
 
-<p>本流の commit は、12 月 17 日までの 42 日で 5,007 件でした（枝を合わせるだけの記録は除く）。数は、ノート「<a href="ai-42days-1.html#7-ふつうの設計とどこが違ったか">AI 協働 42 日の記録：「プロジェクトをデザインする方法」をデザインする</a>」にあります。Claude が使ったトークンは、12 月 7 日から 17 日の 11 日で約 89 億でした。この数は「<a href="site-history-2.html#sh2-volume">このサイトの歩み：12 月 7 日から</a>」に、使ったモデルは「<a href="site-history.html#sh-volume">このサイトの歩み：一つにまとめてからの一か月</a>」にあります。</p>
+<p>本流の commit は、12 月 18 日までの 42 日で 5,007 件でした（枝を合わせるだけの記録は除く）。数は、ノート「<a href="ai-42days-1.html#7-ふつうの設計とどこが違ったか">AI 協働 42 日の記録：「プロジェクトをデザインする方法」をデザインする</a>」にあります。Claude が使ったトークンは、12 月 7 日から 17 日の 11 日で約 89 億でした。この数は「<a href="site-history-2.html#sh2-volume">このサイトの歩み：12 月 7 日から</a>」に、使ったモデルは「<a href="site-history.html#sh-volume">このサイトの歩み：一つにまとめてからの一か月</a>」にあります。</p>
 </details>
 
 <p>Gil が 1% の成果に挙げる、データセンターを速く建てる・新しい薬を作る・数学を一気に解く、のようなものは、この repo には当たりません。0.0001% の側でもありません。</p>
@@ -269,7 +269,7 @@ Gil が 2027 年に来ると書いたことを、一人と AI の repo に節ご
 <!--OPEN-->
 
 <p>Gil は、この 30 年余りに安全をあまり気にせずに書かれたコードの負債（技術的負債）が、最新の LLM による攻撃で突かれる、と書きます。攻めが群れで速まるので、守りにも群れが要る、とも書きます。</p>
-<p>負債と呼ばれるものは、技術的負債のほかにもあります。理解負債は、AI が書いたものを理解しないまま進む危うさを指す語です。読み物「昔から積もった理解負債は、AI で清算されるのか」は、経営や組織の負債、心の負債、何世代も引き継がれてきた知識の負債まで、同じ形の負債を探っています。</p>
+<p>負債と呼ばれるものは、技術的負債のほかにもあります。理解負債は、作ったものに理解が追いつかない差を指す語です。読み物「昔から積もった理解負債は、AI で清算されるのか」は、経営や組織の負債、心の負債、何世代も引き継がれてきた知識の負債まで、同じ形の負債を探っています。</p>
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/comprehension-debt.html#cd-shape">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">昔から積もった理解負債は、AI で清算されるのか：負債の形で見ると、何が見えるのか</span><span class="reader-linkcard__sub">技術的負債・経営の負債・心の負債と理解負債が、同じ形に見えるかを考える章。五つの負債を同じ欄で並べた表は、別のページに置いている。読み物は、ここから知識の負債の清算まで探る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/comprehension-debt.html#cd-shape</span></span>
@@ -320,7 +320,7 @@ Gil が 2027 年に来ると書いたことを、一人と AI の repo に節ご
 </div>
 
 <p>では、AI がシステム思考で推論するようになったら、人の側には何が残るのか。この repo は、二つの見方を置いています。</p>
-<p>一つは、記号情報処理と感情処理の分け方です。記号情報処理は、概論が情報処理と呼ぶ側で、入力・処理・出力をつなぎ、作業をプロセス図のようにつなぐ働きです。概論は、ガントチャートや WBS を、こちらの側に置いています。感情を受け止め、整理し、消化するくり返しは、感情処理の側に置き、二つは依存し合うと書いています。Claude の読みでは、AI の推論は、まず記号情報処理の側を引き受けるのかもしれません。</p>
+<p>一つは、記号情報処理と感情処理の分け方です。記号情報処理は、概論が情報処理と呼ぶ側で、入力・処理・出力をつなぎ、作業をプロセス図のようにつなぐ働きです。概論は、ガントチャートや WBS を、こちらの側に置いています。感情を受け止め、整理し、消化するくり返しは、感情処理の側です。二つは、並行して処理しながら、たがいに依存している、と pjdhiro は見ています（「<a href="../reader/emotional-processing.html">感情処理とは</a>」）。Claude の読みでは、AI の推論は、まず記号情報処理の側を引き受けるのかもしれません。</p>
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/susumekata.html#コミュニケーションという分からない概念">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の入口 — 概論：一方で、コミュニケーションという、よく分からない概念がある</span><span class="reader-linkcard__sub">教科書どおりにはいかない所に、情報処理（記号情報処理）と並ぶ感情処理を置く節。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#コミュニケーションという分からない概念</span></span>
@@ -362,7 +362,7 @@ Gil が 2027 年に来ると書いたことを、一人と AI の repo に節ご
 </a>
 </div>
 
-<p>論の主張を 42 日の跡に当てたテストでは、落ちた主張はありませんでした。</p>
+<p>論の五つの主張を 42 日の跡に当てたテストでは、三つが通り、落ちた主張はありませんでした。主張の多くはこの作業を見ながら書かれたので、落ちにくいテストです。</p>
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-42days-3.html#1-論の主張を42-日の跡でテストする">
 <img class="reader-linkcard__thumb" src="../assets/ogp/ai-42days-3.png" alt="" width="1200" height="630" loading="lazy">
@@ -429,7 +429,7 @@ Gil が 2027 年に来ると書いたことを、一人と AI の repo に節ご
 <p>出典：<a href="https://www.publishersweekly.com/9780765312198">Publishers Weekly の書評</a>・<a href="https://strangehorizons.com/non-fiction/reviews/lady-of-mazes-by-karl-schroeder/">Strange Horizons の書評</a></p>
 </details>
 
-<p>当ててみると、この repo に小さな規模で当たるのは、AI を前提にした組み立て（3 章）、作業の柵（8 章）、AI が読む入口（10 章）などです。群れと呼ぶほどの自動化（5 章）と、コードの安全の負債の攻めと守り（6 章）は当たりません。時間のずれで言えば、AI を前提に組まれていますが、新しいモデルに先に触れる側ではありません。</p>
+<p>当ててみると、この repo に小さな規模で当たるのは、AI を前提にした組み立て（3 章）、評価（4 章）、作業の柵（8 章）、AI が読む入口（10 章）などです。群れと呼ぶほどの自動化（5 章）と、コードの安全の負債の攻めと守り（6 章）は当たりません。時間のずれで言えば、AI を前提に組まれていますが、新しいモデルに先に触れる側ではありません。</p>
 <p>まだ分からないことも残っています。AI と速く作るほど、作ったものに理解が追いつかない差（理解負債）が増えます。それを返す力が追いついているかは、まだ測れていません。</p>
 <p>この repo は、先の見立てを、当てるためでなく、構えを置くために読んでいます。どこで借りてどこで返すかを、来た未来に合わせて組み直していきます。</p>
 </div></details><details class="sec" id="この使い方が働く条件" open><summary><h2 class="sec-h2">この使い方が働く条件</h2></summary><div class="secbody">
@@ -511,7 +511,7 @@ Gil が 2027 年に来ると書いたことを、一人と AI の repo に節ご
 
 <p>このページが引いた、外の投稿と、サイトのページと記録です。commit の数は、repo の git の記録から数えました。</p>
 <ul>
-<li><a href="https://x.com/eladgil/status/2133665154470683001">Elad Gil「AI 10X acceleration in 2027」（X）</a></li>
+<li><a href="https://x.com/eladgil/status/2133665154470683001">Elad Gil「AI 10X acceleration in 2027」（X）</a>・<a href="https://blog.eladgil.com/p/ai-10x-in-2027">本人のブログの同じ文</a></li>
 <li><a href="../reader/comprehension-debt.html">昔から積もった理解負債は、AI で清算されるのか</a></li>
 <li><a href="../reader/plan.html">計画とは</a></li>
 <li><a href="ai-42days-2.html">AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書く</a></li>

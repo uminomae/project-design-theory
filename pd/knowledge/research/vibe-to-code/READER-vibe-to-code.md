@@ -29,7 +29,7 @@ Claude が論文を読んで二つのやり方を並べたあと、pjdhiro は�
 
 <strong>pjdhiro の見方：</strong>この repo を作る私のやり方そのものを客観視する際の、メタ認知的な位置付けの作業だと思う。対比的に、私のやり方を指し示す。他者との相違の中で。
 
-pjdhiro は、自分のやり方を読み物「[Love駆動開発と呼びたいもの β](love-driven-dev.html)」に書いてきました。このページの右側の材料は、おもにそのページから引いています。自分のことは、自分の側からだけでは見えにくいところがあります。似たことをしている他人と並べると、どこが同じで、どこが違うかが、少し外から見えるのかもしれません。
+pjdhiro は、自分のやり方を読み物「[Love駆動開発と呼びたいもの β](love-driven-dev.html)」に書いてきました。このページで pjdhiro の側に置く材料は、おもに、そのページから分けた章のページと「[AI協働の進め方](../ai-collab/ai-collab.html)」から引いています。自分のことは、自分の側からだけでは見えにくいところがあります。似たことをしている他人と並べると、どこが同じで、どこが違うかが、少し外から見えるのかもしれません。
 
 ## 論文は、何をどう調べたか
 
@@ -41,7 +41,7 @@ pjdhiro は、自分のやり方を読み物「[Love駆動開発と呼びたい�
 
 - 出力の雰囲気やトーンが期待とずれたとき、人は「自分は何を言いたかったのか」と自分の言葉を見直すことが多かった（構造のずれでは少なかった）。
 - 熟練者は、指示を細かくするだけでなく、「三つ出して」のような相談の形に切り替え、決めるのは自分の側に残した。
-- 熟練者は、色の番号や大きさの数値まで詰めたあと、わざと「もっと温かい感じ」のような曖昧な言葉に戻って探し直し、また詰めた。論文はこれを戦略的な振動（Strategic Oscillation）と呼んでいます。
+- 熟練者は、色の番号や大きさの数値まで詰めたあと、わざと「もっとスタートアップらしい勢いを」のような曖昧な言葉に戻って探し直し、また詰めた。論文はこれを戦略的な振動（Strategic Oscillation）と呼んでいます。
 
 一人だけ、「もうやめたい」と話し、離れていった人がいました（論文は離脱の事例と呼んでいます）。その人は、数値の指定など操作の細部を足し続け、うまくいかない原因を AI の理解の側に置き続けました。「LP（ランディングページ）」という言葉の中身が、AI とずれたままでした。
 
@@ -57,7 +57,7 @@ pjdhiro は、自分のやり方を読み物「[Love駆動開発と呼びたい�
 
 <details><summary>出典</summary>
 
-Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv（[DOI](https://doi.org/10.51094/jxiv.5731)。[Jxiv の頁](https://jxiv.jst.go.jp/index.php/jxiv/preprint/view/5731)。第 2 版〔2026-08-17・ジャーナルへ投稿した査読前の原稿〕の PDF の本文で確認。CC BY-NC-ND 4.0）。同じ研究は、題を変えて *International Journal of Human–Computer Interaction* に載っています（2026、"From Vibe to Code—and Back"）。このページが読んだのは Jxiv の版です。
+Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv（[DOI](https://doi.org/10.51094/jxiv.5731)。[Jxiv の頁](https://jxiv.jst.go.jp/index.php/jxiv/preprint/view/5731)。第 2 版〔2026-08-17・ジャーナルへ投稿した査読前の原稿〕の PDF の本文で確認。CC BY-NC-ND 4.0）。同じ研究は、題を変えて *International Journal of Human–Computer Interaction* に載っています（2026、["From Vibe to Code—and Back"](https://doi.org/10.1080/10447318.2026.2755250)）。このページが読んだのは Jxiv の版です。
 
 </details>
 
@@ -103,7 +103,7 @@ pjdhiro が、物理や心理学や経営学など、いろいろな分野に言
 
 <a id="vc-tacit"></a>論文は、暗黙知が、適切な他者との対話なしには言葉にできない知だとするなら、AI は、予測できないからこそ振り返りの触媒になるかもしれない、と結んでいます。
 
-pjdhiro は、この一年の作業を、自分というアプリにたとえています。
+pjdhiro は、この一年余りの作業を、自分というアプリにたとえています。
 
 <strong>pjdhiro の言葉：</strong>私というアプリがブラックボックスで、振る舞いと機能を品質テストとして新たな言語でコーディングした、とも言える作業でした。
 
@@ -127,7 +127,7 @@ Love駆動開発は、題に β を付け、「Love と呼びたいもの」と�
 
 <a id="vc-outside-inside"></a>論文は、ほかの人の作業を、口に出してもらった言葉と、あとの聞き取りを、二人の研究者の符号づけで外から見ています。
 
-pjdhiro は、自分の作業を内から見ています。その記録（変更の履歴と、判断のずれを一般にして書いた規約）は、このサイトの公開の場に残っていて、一年の軌跡も別のページで読めます（「[私というアプリを、読めるようにした一年](love-trajectory.html)」）。論文が外から 30 分ずつ見た環を、pjdhiro は自分の上で一年回し続けて記録している、とも読めます。
+pjdhiro は、自分の作業を内から見ています。その記録（変更の履歴と、判断のずれを一般にして書いた規約）は、このサイトの公開の場に残っていて、一年の軌跡も別のページで読めます（「[私というアプリを、読めるようにした一年](love-trajectory.html)」）。論文が外から 30 分ずつ見た環を、pjdhiro は自分の上で一年余り回し続けて記録している、とも読めます。
 
 ### 鏡が映すもの
 
@@ -163,7 +163,7 @@ pjdhiro のやり方では、書き留めたずれは「Claude が繰り返す�
 
 ## 方法と出典
 
-<a id="vc-method"></a>Claude が、論文の Jxiv の第 2 版（全 65 頁）を PDF の本文で読み、方法と見つけたことを頁つきで控えました。そのうえで、pjdhiro のやり方の側の材料を、読み物「[Love駆動開発と呼びたいもの β](love-driven-dev.html)」と pjdhiro のブログから引き、似て見えるところを先に、違って見えるところをあとに並べました。並べ方と読みは Claude のものです。
+<a id="vc-method"></a>Claude が、論文の Jxiv の第 2 版（全 65 頁）を PDF の本文で読み、方法と見つけたことを頁つきで控えました。そのうえで、pjdhiro のやり方の側の材料を、「[Love駆動開発と呼びたいもの β](love-driven-dev.html)」から分けた章のページ、「AI協働の進め方」、一年の軌跡のページ、「信頼とは」、このサイトの規約、pjdhiro のブログから引き、似て見えるところを先に、違って見えるところをあとに並べました。並べ方と読みは Claude のものです。
 
 <details><summary>出典</summary>
 

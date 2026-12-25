@@ -10,7 +10,7 @@ date: 2026-11-09
 <div class="reader-lead glow-card" id="lh-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いに Claude が出典を調べて答え、誰が何を Love と呼んだかを原典で並べて、Love という概念を解説しています。</p>
 <p>問い：Love は、誰に、何として書かれてきたのでしょうか。</p>
-<p>今のところの答え：原典を並べると、Love は一つの語でなく、渇き・育てる心・欲求・関係・神の名など、別々のものとして書かれてきました。</p>
+<p>今のところの答え：原典を並べると、Love は一つの語でなく、渇き・育てる心・欲求・関係・神について言われるものなど、別々のものとして書かれてきました。</p>
 <p>骨格：仏教の流れと西洋哲学の流れを成立の順にたどり、辞書・心理学・神経科学を足して、Love の範囲と種類の表へと進みます。</p>
 </div>
 
@@ -69,7 +69,7 @@ Love や愛と訳されてきた言葉は、原典では別々の語で、何と
 |---|---|---|
 | 第一部 仏教の流れ | 渇愛、愛しいもの、慈・悲・喜・捨、大慈・大悲、愛語、仁、兼愛 | [渇愛](#lh-tanha)・[慈と悲](#lh-metta)・[大乗の慈悲](#lh-karuna)・[仁と兼愛](#lh-ren) |
 | 第二部 西洋哲学の流れ | 愛（Φιλότης）、エロース、友愛（フィリア）、自己への親和、アガペー、amor、自然の愛、amore、Amor、情念の引力、創造的な愛、存在と存在の親和性 | [エンペドクレス](#lh-empedocles)・[プラトン](#lh-plato)・[アリストテレス](#lh-aristotle)・[ストア派](#lh-stoa)・[新約聖書](#lh-agape)・[アウグスティヌス](#lh-augustine)・[トマス・アクィナス](#lh-aquinas)・[ダンテ](#lh-dante)・[スピノザ](#lh-spinoza)・[フーリエ](#lh-fourier)・[パース](#lh-peirce)・[テイヤール・ド・シャルダン](#lh-teilhard) |
-| 第三部 現代の恋愛と、心理学の分類 | love、愛、恋愛、結びつきと愛着行動、情熱的な愛と友愛的な愛、愛の三つの成分、性欲・魅惑・愛着 | [辞書と「恋愛」](#lh-romantic)・[心理学](#lh-psychology)・[神経科学](#lh-neuro) |
+| 第三部 現代の恋愛と、心理学の分類 | love、愛、恋愛、結びつきと愛着行動、情熱的な愛と友愛的な愛、愛の三つの成分、性欲・魅惑・愛着 | [辞書と「恋愛」](#lh-romantic)・[心理学](#lh-psychology)・[神経科学](#lh-neuro)・[統合の反対側](#lh-splitting) |
 | 結論 Love の範囲と種類 | 語ごとの対象の表、原典が立てている区別の表、書かれ方を寄せた表と、良し悪し、信頼や安心との重なり | [範囲](#lh-scope-range)・[種類](#lh-scope-kinds)・[書かれ方](#lh-scope-as)・[良し悪し](#lh-scope-good)・[隣の語](#lh-scope-trust) |
 
 </div>
@@ -348,7 +348,7 @@ Love や愛と訳されてきた言葉は、原典では別々の語で、何と
 
 ## ストア派 — エロスと、自分への親和（オイケイオーシス）
 
-<a id="lh-stoa"></a>ゼノンやクリュシッポスの著作は完本では残っておらず（クリュシッポスにはパピルスの断片があります）、この章で扱う教えは主に、3 世紀ごろのディオゲネス・ラエルティオスの要約や、キケロの対話篇で伝わっています。
+<a id="lh-stoa"></a>ストア派は、エロスと、自分への親和を、別々の所で書いています。ゼノンやクリュシッポスの著作は完本では残っておらず（クリュシッポスにはパピルスの断片があります）、この章で扱う教えは主に、3 世紀ごろのディオゲネス・ラエルティオスの要約や、キケロの対話篇で伝わっています。
 
 ### ディオゲネス・ラエルティオス『ギリシア哲学者列伝』第 7 巻（3 世紀ごろ）
 
@@ -500,7 +500,7 @@ Love や愛と訳されてきた言葉は、原典では別々の語で、何と
 
 ## パース — 創造的な愛による進化（agapasm）
 
-<a id="lh-peirce"></a>パースについては、より詳しく掘り下げたページ「[パースの創造的な愛とアブダクションを、Love と呼びたいもので読む](peirce-love-abduction.html)」があります（工事中）。「進化的な愛（Evolutionary Love）」（1893 年）と、パースが新しい考えの生まれる推論として立てたアブダクションを、原文の鍵の文と一緒に読めます。論文の全文は「[パース「進化的な愛」を、日本語で読む](../translations/peirce-evolutionary-love-ja.html)」で、原文と日本語訳を並べて読めます（訳は Claude によるもので、人の校閲はまだです）。
+<a id="lh-peirce"></a>パースは、愛を、進化が進む様式の一つとして書きました。パースについては、より詳しく掘り下げたページ「[パースの創造的な愛とアブダクションを、Love と呼びたいもので読む](peirce-love-abduction.html)」があります（工事中）。「進化的な愛（Evolutionary Love）」（1893 年）と、パースが新しい考えの生まれる推論として立てたアブダクションを、原文の鍵の文と一緒に読めます。論文の全文は「[パース「進化的な愛」を、日本語で読む](../translations/peirce-evolutionary-love-ja.html)」で、原文と日本語訳を並べて読めます（訳は Claude によるもので、人の校閲はまだです）。
 
 ### 「進化的な愛」（The Monist 3(2), 1893 年, pp.176–200）
 
@@ -771,7 +771,7 @@ Love や愛と訳されてきた言葉は、原典では別々の語で、何と
 | 育てる心や行い | すべての生きものへ限りなく広げる心（[慈経](#lh-metta)）。楽を与え、苦を抜く心（[『大智度論』](#lh-karuna)）。言葉として外に出る行い（[道元の愛語](#lh-karuna)）。命じられる掟（[新約聖書](#lh-agape)） |
 | 欠けているものを求める欲求 | [プラトン『饗宴』](#lh-plato)の、ソクラテスの問答 |
 | 関係 | 互いに善を願い、それを互いに知っている友愛（[アリストテレス](#lh-aristotle)）。母親役の人への子の結びつき（[ボウルビィ](#lh-psychology)が、そのでき方を問うたもの） |
-| 世界を動かす原理や力 | 四つの根を一つに集める働き（[エンペドクレス](#lh-empedocles)）。太陽とほかの星を動かす愛（[ダンテ](#lh-dante)）。進化の様式（[パース](#lh-peirce)） |
+| 世界を動かす原理や力 | 四つの根を一つに集める働き（[エンペドクレス](#lh-empedocles)）。太陽とほかの星を動かす愛（神を指す言い方。[ダンテ](#lh-dante)）。進化の様式（[パース](#lh-peirce)） |
 | 重さ | 自分を運ぶ重さ（[アウグスティヌス](#lh-augustine)） |
 | 神そのもの | 「神は愛である」（[ヨハネの手紙一](#lh-agape)） |
 | 成分の組み合わせ | 親密・情熱・決定／コミットメントの三つ（[スタンバーグ](#lh-psychology)） |
@@ -780,7 +780,7 @@ Love や愛と訳されてきた言葉は、原典では別々の語で、何と
 
 ### 良し悪し — 良いものとしてだけ、書かれてきたのではない
 
-<a id="lh-scope-good"></a>Love は、苦の元や、罰に値する行いの種としても書かれてきました。[初期仏教の渇愛](#lh-tanha)は、苦が生じる元です。[法句経](#lh-tanha)は、愛しいものから憂いと恐れが生じる、と書きます。[ダンテ](#lh-dante)は、愛を、すべての徳と、罰に値するすべての行いの、両方の種だと書きます。[アウグスティヌス](#lh-augustine)は、神を軽んじるまでの自己愛と、自分を軽んじるまでの神への愛が、二つの国を作った、と書きます。
+<a id="lh-scope-good"></a>Love や愛と訳されてきた語は、苦の元や、罰に値する行いの種を指す語としても使われてきました。[初期仏教の渇愛](#lh-tanha)は、苦が生じる元です。[法句経](#lh-tanha)は、愛しいものから憂いと恐れが生じる、と書きます。[ダンテ](#lh-dante)は、愛を、すべての徳と、罰に値するすべての行いの、両方の種だと書きます。[アウグスティヌス](#lh-augustine)は、神を軽んじるまでの自己愛と、自分を軽んじるまでの神への愛が、二つの国を作った、と書きます。
 
 ### 隣の語 — 信頼や安心と、重ねて書かれてきた
 
@@ -789,9 +789,9 @@ Love や愛と訳されてきた言葉は、原典では別々の語で、何と
 - **感情の分類**：プルチック（2001 年）は、愛を喜びと受容の混ざりに置き、「信頼する（trusting）」を、受容から派生した性格の語として並べています（「[信頼は、感情の中で、どこにあるのか](trust.html#ldd-emotion)」）。
 - **愛着**：[ボウルビィ](#lh-psychology)（1958 年）は、子の母への結びつきを、自分の説では結びつき（tie）と愛着行動（attachment behaviour）の語で書き、愛（love）の語は、フロイトなどの説を紹介するところなどで使っています。[フィッシャー](#lh-neuro)（1998 年）は、配偶と生殖にかかわる情動の系の一つに愛着を数え、配偶相手への愛着は、人では落ち着きと安心を伴う、と書いています。
 - **脳の活動**：結婚して長い年月がたっても強く恋していると答えた人の脳では、新しい恋と同じ報酬の領域とともに、母の愛着の研究で出た領域も活動していました（[アセベドら](#lh-neuro)、2012 年）。
-- **「愛している」という言い方**：フレドリクソン（2016 年）は、人が「愛している」と言うときに指しているものには、時間をかけて積み重なった思いや絆、親しさ、約束が多く含まれる、と書いています。
+- **「愛している」という言い方**：フレドリクソン（2016 年）は、人が「愛している」と言うとき、それは、触れたい、そばにいたいという強い欲求や、親しい輪に迎え入れること、深く続く信頼（a deep and abiding trust）、誠実でいる約束を指しうる、と書いています。
 
-どれも、Love と呼ばれるものの中に、信頼や安心と呼ばれるものが入り込んでいる例として読めます。このページで並べたものを見て、pjdhiro は、こう見立てています。
+信頼や安心と呼ばれるものが、Love と呼ばれるもののすぐ隣に出てくる例が、いくつもありました。このページで並べたものを見て、pjdhiro は、こう見立てています。
 
 <strong>pjdhiro の見方：</strong>Love と呼ばれる感情は信頼や安心のような感情に似ていると思う。
 
@@ -818,7 +818,7 @@ Love や愛と訳されてきた言葉は、原典では別々の語で、何と
 | 仏教 | Sn 1.8 *Karaṇīya Mettā Sutta*（慈経） | 原文 | [SuttaCentral（パーリ）](https://suttacentral.net/snp1.8/pli/ms)・[Sujato 訳](https://suttacentral.net/snp1.8/en/sujato) |
 | 仏教 | DN 13 *Tevijja Sutta*・AN 4.125 | 原文 | SuttaCentral の DN 13（[パーリ](https://suttacentral.net/dn13/pli/ms)・[Sujato 訳](https://suttacentral.net/dn13/en/sujato)）・AN 4.125（[パーリ](https://suttacentral.net/an4.125/pli/ms)・[Sujato 訳](https://suttacentral.net/an4.125/en/sujato)） |
 | 仏教 | 『大智度論』T1509, 25.256b（巻 27）・209a〜c（巻 20）・350b（巻 40） | 漢文 | [CBETA T1509 巻 27](https://cbetaonline.dila.edu.tw/zh/T1509_027)・[巻 20](https://cbetaonline.dila.edu.tw/zh/T1509_020)・[巻 40](https://cbetaonline.dila.edu.tw/zh/T1509_040) |
-| 仏教 | Śāntideva, *Bodhicaryāvatāra* 8.90・8.120 | 原文 | [GRETIL](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_zAntideva-bodhicaryAvatAra.txt) |
+| 仏教 | Śāntideva, *Bodhicaryāvatāra* 8.90・8.95–96・8.120 | 原文 | [GRETIL](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_zAntideva-bodhicaryAvatAra.txt) |
 | 仏教 | 『歎異抄』第四条（蓮如書写本） | 講座資料の翻刻 | [親鸞仏教センターの講座資料](https://shinran-bc.higashihonganji.or.jp/site/wp-content/uploads/2025/12/kaimei20250218.pdf) |
 | 仏教 | 道元『正法眼蔵』菩提薩埵四摂法 T2582, 82.174c29–175a20 | 大正蔵の本文 | [SAT 2018](https://21dzk.l.u-tokyo.ac.jp/SAT2018/satdb2018pre.php?mode=detail&ob=1&mode2=2&useid=2582_,82,0174c29)・T2582, 82.174c29–175a20 |
 | 中国の思想 | 『論語』顔淵 12.22 | 原文・Legge 訳 | [zh.wikisource](https://zh.wikisource.org/wiki/論語/顏淵第十二)・[ctext.org](https://ctext.org/analects/yan-yuan)（手で開いた） |
@@ -837,7 +837,7 @@ Love や愛と訳されてきた言葉は、原典では別々の語で、何と
 | 新約とアウグスティヌス | John 21:15–17 | 動詞の分布のみ | [SBLGNT](https://sblgnt.com/)（[GitHub 版](https://github.com/LogosBible/SBLGNT)） |
 | 新約とアウグスティヌス | Augustinus, *Confessiones* 13.9.10／*De doctrina christiana* 1.4.4・1.27.28／*In Epistolam Ioannis ad Parthos tractatus* 7.7–8／*De civitate Dei* 14.28・15.22 | ラテン語 | The Latin Library の[『告白』13](https://www.thelatinlibrary.com/augustine/conf13.shtml)・[『神の国』14](https://www.thelatinlibrary.com/augustine/civ14.shtml)・[15](https://www.thelatinlibrary.com/augustine/civ15.shtml)／augustinus.it の[『キリスト教の教え』1](https://www.augustinus.it/latino/dottrina_cristiana/dottrina_cristiana_1_libro.htm)・[『ヨハネの手紙一講解』7](https://www.augustinus.it/latino/commento_lsg/omelia_07_testo.htm) |
 | 中世 | Thomas Aquinas, *Summa Theologiae* I–II, q.26, a.1 | 英訳 | [New Advent](https://www.newadvent.org/summa/2026.htm)（英国ドミニコ会の英訳・1920） |
-| 近代以降の哲学 | Dante, *Commedia*, Purgatorio 17.91–139・18.19–75, Paradiso 1.103–141・33.145（山川丙三郎訳） | 原文 | Digital Dante の[煉獄篇 17](https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-17/)・[18](https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-18/)・[天国篇 1](https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-1/)・[33](https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-33/)／青空文庫の[『浄火』](https://www.aozora.gr.jp/cards/000961/card42184.html)・[『天堂』](https://www.aozora.gr.jp/cards/000961/card4820.html) |
+| 中世 | Dante, *Commedia*, Purgatorio 17.91–139・18.19–75, Paradiso 1.103–141・33.145（山川丙三郎訳） | 原文 | Digital Dante の[煉獄篇 17](https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-17/)・[18](https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-18/)・[天国篇 1](https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-1/)・[33](https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-33/)／青空文庫の[『浄火』](https://www.aozora.gr.jp/cards/000961/card42184.html)・[『天堂』](https://www.aozora.gr.jp/cards/000961/card4820.html) |
 | 近代以降の哲学 | Spinoza, *Ethica* III def. aff. 6・III P13 schol.・V P32 cor.–P36（Elwes 訳） | 原文 | la.wikisource の[第三部](https://la.wikisource.org/wiki/Ethica/Pars_tertia_-_De_origine_et_natura_affectuum)・[第五部](https://la.wikisource.org/wiki/Ethica/Pars_quinta_-_De_potentia_intellectus_seu_de_libertate_humana)／[Gutenberg #3800](https://www.gutenberg.org/ebooks/3800) |
 | 近代以降の哲学 | Schopenhauer, *Die Welt als Wille und Vorstellung* II, Kap. 44（Haldane & Kemp 訳） | 訳 | [Gutenberg #40868](https://www.gutenberg.org/ebooks/40868) |
 | 近代以降の哲学 | Peirce, C. S. (1893) "Evolutionary Love", *The Monist* 3(2):176–200／*Chance, Love, and Logic*, ed. M. R. Cohen (1923) pp.267–300 | 原文 | Internet Archive の[原誌](https://archive.org/details/sim_monist_1893-01_3_2)・[1923 年版](https://archive.org/details/chanceloveandlog00peiruoft)。全文の訳は[パース「進化的な愛」を、日本語で読む](../translations/peirce-evolutionary-love-ja.html) |

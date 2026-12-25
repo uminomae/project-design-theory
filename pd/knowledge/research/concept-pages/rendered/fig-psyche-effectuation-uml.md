@@ -50,7 +50,7 @@
 <rect x="30" y="790" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="40" y="813" font-size="15" fill="#0f172a">Love駆動開発</text>
 <rect x="30" y="830" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="853" font-size="15" fill="#0f172a">鍛える・修行する</text>
+<text x="40" y="853" font-size="15" fill="#0f172a">Love駆動開発</text>
 <rect x="30" y="870" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="40" y="893" font-size="15" fill="#0f172a">リーダーシップとは</text>
 <rect x="30" y="910" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
@@ -72,13 +72,13 @@
 <rect x="30" y="1230" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="40" y="1253" font-size="15" fill="#0f172a">プロジェクトデザイン論の入口 — 概論</text>
 <rect x="30" y="1270" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="1293" font-size="15" fill="#0f172a">考える構えとは</text>
+<text x="40" y="1293" font-size="15" fill="#0f172a">能力とは</text>
 <rect x="30" y="1310" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="40" y="1333" font-size="15" fill="#0f172a">信頼とは</text>
 <rect x="1170" y="190" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="1180" y="213" font-size="15" fill="#0f172a">心の現状分析手法</text>
 <rect x="1170" y="230" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="1180" y="253" font-size="15" fill="#0f172a">自我の発達段階と性格を、恐れから読む</text>
+<text x="1180" y="253" font-size="13" fill="#0f172a">恐れの見取りを、使うときに確かめること</text>
 <rect x="1170" y="270" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="1180" y="293" font-size="15" fill="#0f172a">プロジェクトの進め方をデザインする</text>
 <rect x="1170" y="310" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>

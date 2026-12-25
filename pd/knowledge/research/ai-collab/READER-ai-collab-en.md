@@ -92,7 +92,7 @@ Of the repeated errors, those a machine can detect are moved into automatic chec
 #### When to use it
 
 - When you want to know who wrote a reader on this site, and how, before reading it
-- When you want to grasp the overall approach before reading the other articles on how to collaborate with AI
+- When you want to grasp the overall approach before reading the other notes on how to collaborate with AI
 
 #### Do not round it into one
 
@@ -117,7 +117,7 @@ Of the repeated errors, those a machine can detect are moved into automatic chec
 </a>
 </div>
 
-The other articles on how to collaborate with AI are listed on the guide page.
+The other notes on how to collaborate with AI are listed on the guide page.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab-en.html">
