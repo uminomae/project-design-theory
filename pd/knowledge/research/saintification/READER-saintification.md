@@ -123,7 +123,7 @@
 - カリスマのもとの意味：Weber, M. (1922). *Wirtschaft und Gesellschaft*（英訳 Henderson & Parsons, 1947, pp.358–363 の[抜粋](https://germanhistory-intersections.org/en/knowledge-and-education/ghis:document-156)で本文照合済。「entirely indifferent for purposes of definition」）
 - カリスマの今の使われ方：Joosse, P., & Lu, Y. (2025). [The concept that went viral: Using machine learning to discover charisma in the wild](https://doi.org/10.1111/1468-4446.13146). *The British Journal of Sociology* 76(1)（本文照合済。6.1.2 節）
 - 創造性のもとの定義：ロジャーズ (1954)、標準の定義、語の来歴の書誌は、「[創造の定義](creation-definition.html)」の出典にあります。
-- 創造性の今の使われ方：Cropley, A. J. (2010). [The Dark Side of Creativity: What Is It?](https://www.cambridge.org/core/books/dark-side-of-creativity/dark-side-of-creativity-what-is-it/8DDAF93710E1135AB9DFC2D279FD8910) *The Dark Side of Creativity*, pp.1–14（出版社の頁の要約で確認）
+- 創造性の今の使われ方：Cropley, A. J. (2010). [The Dark Side of Creativity: What Is It?](https://www.cambridge.org/core/books/dark-side-of-creativity/dark-side-of-creativity-what-is-it/8DDAF93710E1135AB9DFC2D279FD8910) *The Dark Side of Creativity*, pp.1–14（出版社が公開している[抜粋](https://assets.cambridge.org/97805211/39601/excerpt/9780521139601_excerpt.pdf)の pp.1–3 で本文照合済。ほぼ自明とされていることと、見過ごされているという指摘は p.1。指摘は James, Clark, & Cropanzano (1999) p.212 からの引用で、この論文そのものは読んでいません）
 - 共感のもとの意味：ティチェナー (1909)・リップス (1903) の書誌と原文は、「[共感とは](empathy.html)」の出典にあります。
 - 共感の今の使われ方：Konrath, S. (2017). [What's the Matter with Empathy?](https://greatergood.berkeley.edu/article/item/whats_the_matter_with_empathy) *Greater Good Magazine*（本文照合済。「we see empathy as morally good」）
 - 情熱：Trudgill, P. (2024). [The language suffering from excess passion](https://www.thenewworld.co.uk/peter-trudgill-the-language-suffering-from-excess-passion). *The New European*（本文照合済）
