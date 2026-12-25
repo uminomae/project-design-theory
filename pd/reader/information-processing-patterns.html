@@ -51,7 +51,7 @@
     <meta name="twitter:title" content="情報処理のデザインパターン">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-10">
-    <meta property="article:modified_time" content="2026-12-24">
+    <meta property="article:modified_time" content="2026-12-25">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -71,7 +71,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/information-processing-patterns.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-10",
-          "dateModified": "2026-12-24",
+          "dateModified": "2026-12-25",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "情報処理のデザインパターン"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -95,21 +95,21 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
-                最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-13・<a href="https://github.com/uminomae/project-design-theory/blob/8c35fb3265f44f4425d56c9947106492ebba420b/pd/knowledge/research/information-processing-patterns/READER-information-processing-patterns.md">ver. 1.002</a>。そのあとに更新があります。<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-25<br>
+                最終レビュー：Claude Fable 5.2・2026-12-25・<a href="https://github.com/uminomae/project-design-theory/blob/0286e5c92b45669ea036ccef0af231c4dcba3b63/pd/knowledge/research/information-processing-patterns/READER-information-processing-patterns.md">ver. 1.021</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/information-processing-patterns/READER-information-processing-patterns.md">GitHub の原稿</a><br>
                 注記：まだ骨組みだけのページです。章立ては仮で、中身は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>情報処理のデザインパターン <span class="reader-version" data-reader-version="1.021" title="版。直すたびに 0.001 上がります">ver. 1.021</span></h1>
+                <h1>情報処理のデザインパターン <span class="reader-version" data-reader-version="1.022" title="版。直すたびに 0.001 上がります">ver. 1.022</span></h1>
                 <p class="reader-subtitle">記号の面から、処理の型を並べる</p>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="ipp-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が、情報を受けて、変えて、渡すやり方に何度も現れる型を探し、記号の面から並べて解説しています。</p>
 <p>問い：情報処理にはどんな型があり、記号の面から見ると、それぞれは何をしているのでしょうか。</p>
-<p>今ある手がかり：このサイトの情報処理、ソフトウェアのデザインパターン、認知科学の記号処理の三つを、同じ重さで並べて読みます。</p>
+<p>今ある手がかり：このサイトの記号情報処理、ソフトウェアのデザインパターン、認知科学の記号処理の三つを、同じ重さで並べて読みます。</p>
 <p>骨格：型とは何かと記号の面から見るとは何かから始め、受けて解く・変える・選ぶ・まとめる・照らす・分けてつなぐ・くり返す型を並べ、プロジェクトの情報処理に組み、型で扱えないものへと進みます。</p>
 </div>
 
@@ -124,8 +124,8 @@
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>情報処理には、どんな型があり、記号の面から見ると、それぞれは何をしているのでしょうか。</p>
 
-<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-<p>今は、記号の面からの読み方を三つ、同じ重さで並べています。このサイトの情報処理（解読・解釈・符号化）、ソフトウェアのデザインパターン、認知科学の記号処理です。</p>
+<div class="reader-lead"><span class="reader-lead__label">今ある手がかり</span>
+<p>今は、記号の面からの読み方を三つ、同じ重さで並べています。このサイトの記号情報処理（解読・解釈・符号化）、ソフトウェアのデザインパターン、認知科学の記号処理です。</p>
 </div>
 
 <details id="fig-information-processing-patterns-definition-props" data-peek hidden><summary>情報処理のデザインパターンのクラス図のプロパティ</summary>
@@ -189,7 +189,7 @@
 
 <p><a id="ipp-three"></a>このページは、記号の面からの読み方を、三つ同じ重さで並べます。</p>
 <ul>
-<li>このサイトの情報処理：解読・解釈・符号化（概念ページ「<a href="emotional-processing.html#ep-two">感情処理とは</a>」に引いた流れ図）</li>
+<li>このサイトの記号情報処理：解読・解釈・符号化（概念ページ「<a href="symbolic-processing.html">記号情報処理とは</a>」）</li>
 <li>ソフトウェアのデザインパターン</li>
 <li>認知科学の記号処理</li>
 </ul>

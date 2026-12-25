@@ -4,7 +4,7 @@
 <p>このページは、pjdhiro の問いに Claude が原典を調べて答え、理解負債という語を解説しています。</p>
 <p>問い：理解負債とは、何と何の差で、誰がいつから使ってきたのでしょうか。</p>
 <p>今のところの答え：コードを作る速さに、人の理解が追いつかないときに積もる差の名で、確かめられたいちばん早い使い方はコーの 2017 年の論文です。</p>
-<p>骨格：一旦の定義を先に置き、語が指すもの、新しい差なのか、ほかの呼び名と語の来歴を見て、プロジェクトデザインの中で指すものへと進みます。</p>
+<p>骨格：語が指すもの、新しい差なのか、ほかの呼び名と語の来歴を見て、プロジェクトデザインの中で指すものへと進みます。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -88,7 +88,7 @@
 
 <!--OPEN-->
 
-<a id="cdt-others"></a>2026 年には、ほかの人たちもこの語や近い語を使っています。アディ・オスマニは、3 月の記事で、理解負債を、システムにあるコードの量と、人が本当に理解している量との、広がっていく差と定義しています。M.-A. ストーリーは、近い差をチームの側から見て、認知の負債（cognitive debt）と呼びます。先行研究が理解負債と呼んだ、開発者が AI で作れるコードと、本当に理解しているものとの差とは分けて、チームが共有する理解が時間とともに削れていくことを指す語です。そのうえでM.-A. ストーリーは、生成 AI は、技術的負債を減らしながら、認知の負債と意図の負債の積み上がりを速めるかもしれない、としています。
+<a id="cdt-others"></a>2026 年には、ほかの人たちもこの語や近い語を使っています。アディ・オスマニは、3 月の記事で、理解負債を、システムにあるコードの量と、人が本当に理解している量との、広がっていく差と定義しています。同じ所で、これを認知の負債とも呼んでいて、二つの語を分けていません。M.-A. ストーリーは、近い差をチームの側から見て、認知の負債（cognitive debt）と呼びます。先行研究が理解負債と呼んだ、開発者が AI で作れるコードと、本当に理解しているものとの差とは分けて、チームが共有する理解が時間とともに削れていくことを指す語です。そのうえでM.-A. ストーリーは、生成 AI は、技術的負債を減らしながら、認知の負債と意図の負債の積み上がりを速めるかもしれない、としています。
 <!--UML:attr 量で言う | コードの量と理解の量の差-->
 <!--UML:distinct 認知の負債 | チームの共有の理解の削れ-->
 <!--UML:genset 言い方 | コー（2017）・ゴーマン（2025）・オスマニ（2026）-->
@@ -98,9 +98,9 @@
 
 <details><summary>詳しく — 語は誰が作ったと言われているか</summary>
 
-オスマニは、2026 年 1 月の記事と 11 月の X の記事で、語を作ったのは Jeremy Twei だと書いています。X の @jeremytwei の人で、同じ X の名を結んだ GitHub の頁では、名は Jeremy Wei です。指しているのは、2026 年 1 月 26 日（世界時）の X の投稿です。AI エージェントでコードを書く割合が増えていくなかで、理解負債を積み上げていないか、と AI 研究者のアンドレイ・カルパシーに問いかけた投稿でした。ゴーマンの記事は、それより四か月ほど早く同じ語を使っています。ソフトウェアでの使い方は、コーの 2017 年の論文がさらに早いです。
+オスマニは、2026 年 1 月の記事と 11 月の X の記事で、語を作ったのは Jeremy Twei だと書いています。X の名は @jeremytwei です。指しているのは、2026 年 1 月 26 日（世界時）の X の投稿です。AI エージェントでコードを書く割合が増えていくなかで、理解負債を積み上げていないか、と AI 研究者のアンドレイ・カルパシーに問いかけた投稿でした。ゴーマンの記事は、それより四か月ほど早く同じ語を使っています。ソフトウェアでの使い方は、コーの 2017 年の論文がさらに早いです。
 
-出典：Jeremy（[@jeremytwei の X の投稿](https://x.com/jeremytwei/status/2015886793955229705)、2026-01-26 世界時。本文で確認。「do you find yourself accumulating "comprehension debt"」）／Osmani (2026)「[The 80% Problem in Agentic Coding](https://addyo.substack.com/p/the-80-problem-in-agentic-coding)」著者の Substack、2026-01-28（本文で確認。「Jeremy Twei coined the perfect term for this: comprehension debt.」）／Osmani (2026)「[Critical thinking when agents do the work](https://x.com/addyosmani/status/2117512471930167377)」著者の X の記事、2026-11-03（本文で確認。「comprehension debt (a term coined by Jeremy Twei)」）／名は [GitHub の頁](https://github.com/jewei1997)（Jeremy Wei。X の名 jeremytwei を結ぶ）
+出典：Jeremy（[@jeremytwei の X の投稿](https://x.com/jeremytwei/status/2015886793955229705)、2026-01-26 世界時。本文で確認。「do you find yourself accumulating "comprehension debt"」）／Osmani (2026)「[The 80% Problem in Agentic Coding](https://addyo.substack.com/p/the-80-problem-in-agentic-coding)」著者の Substack、2026-01-28（本文で確認。「Jeremy Twei coined the perfect term for this: comprehension debt.」）／Osmani (2026)「[Critical thinking when agents do the work](https://x.com/addyosmani/status/2117512471930167377)」著者の X の記事、2026-11-03（本文で確認。「comprehension debt (a term coined by Jeremy Twei)」）
 
 </details>
 
@@ -121,7 +121,7 @@
 <!--CP:origin-->
 <!--OPEN-->
 
-昔からあったのか、という問いには、語を使った人たち自身が手がかりを書いています。
+昔からあったのか、という問いには、この語や近い語を使った人の何人かが、手がかりを書いています。
 
 <div class="tablefit ks-stack">
 
