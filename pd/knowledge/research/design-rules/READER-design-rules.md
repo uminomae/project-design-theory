@@ -38,14 +38,32 @@
 
 <!--OPEN-->
 
-- [プロジェクトのデザインパターン：ファサード](project-pattern-facade.html)（やり方・工事中）：何が大事かがまだ見えていないとき、丸で囲み、線で結び、名前を付けて、入口になる言葉を見つけます。
-- [プロジェクトのデザインパターン：アダプター](project-pattern-adapter.html)（やり方・工事中）：言葉や見方の違う二つを、どちらも書き換えずに、あいだに対応の表を置いてつなぎます。
-- [群盲象を評すとは](blind-men-elephant.html)（一般の概念・工事中）：違う答えが並んだとき、同じ一つのものの、別々の所に触れているのかを確かめます。
-- [構造類似とは](structural-similarity.html)（自作の概念・工事中）：別々のものが似て見えるとき、どこが重なっていて、どこまでは言っていないのかを分けます。
-- [三つの軸で照らすとは](three-axes.html)（自作の概念・工事中）：一つの言葉では指しきれないものを、互いに遠い三つの見方から指します。
-- [ボールドウィンとクラークのデザインルール](ldd-input.html#ldd-thinking)（やり方のページの中のコラム・工事中）：部分を別々に設計しても、つなげると一つに働くように、前もって決めておくことです。
-- [デザインパターンとは](design-patterns.html)（外の論・工事中）：くり返し出会う設計の問題と、その解き方の組に、名前を付けたものです。ファサードとアダプターの、もとの説明があります。
-- [UML とは](uml.html)（外の論・工事中）：何を一つの箱にし、線にどんな関係を書くかを、決まった記号で描く言語です。書いてみると、あいまいな所が見つかることがあります。
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="project-pattern-facade.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトのデザインパターン：ファサード</span><span class="reader-linkcard__sub">何が大事かがまだ見えていないとき、丸で囲み、線で結び、名前を付けて、入口になる言葉を見つけます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-pattern-facade.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="project-pattern-adapter.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトのデザインパターン：アダプター</span><span class="reader-linkcard__sub">言葉や見方の違う二つを、どちらも書き換えずに、あいだに対応の表を置いてつなぎます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="blind-men-elephant.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">群盲象を評すとは</span><span class="reader-linkcard__sub">違う答えが並んだとき、同じ一つのものの、別々の所に触れているのかを確かめます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/blind-men-elephant.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="structural-similarity.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">構造類似とは</span><span class="reader-linkcard__sub">別々のものが似て見えるとき、どこが重なっていて、どこまでは言っていないのかを分けます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/structural-similarity.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="three-axes.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">三つの軸で照らすとは</span><span class="reader-linkcard__sub">一つの言葉では指しきれないものを、互いに遠い三つの見方から指します。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/three-axes.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="ldd-input.html#ldd-thinking">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：入力を整える：思考の類型と、デザインルール</span><span class="reader-linkcard__sub">ボールドウィンとクラークのデザインルール。部分を別々に設計しても、つなげると一つに働くように、前もって決めておくことです。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-input.html#ldd-thinking</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="design-patterns.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">デザインパターンとは</span><span class="reader-linkcard__sub">くり返し出会う設計の問題と、その解き方の組に、名前を付けたものです。ファサードとアダプターの、もとの説明があります。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-patterns.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="uml.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">UML とは</span><span class="reader-linkcard__sub">何を一つの箱にし、線にどんな関係を書くかを、決まった記号で描く言語です。書いてみると、あいまいな所が見つかることがあります。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/uml.html</span></span>
+</a>
+</div>
 
 ## 作った記録
 

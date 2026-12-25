@@ -700,6 +700,10 @@
   },
   "reader/blind-men-elephant.html": {
    "title": "群盲象を評すとは",
+   "image": "assets/ogp/blind-men-elephant.png",
+   "alt": "群盲象を評すのクラス図。形は、一つの対象に、いくつもの見方",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -1164,6 +1168,10 @@
   },
   "reader/design-patterns.html": {
    "title": "デザインパターンとは",
+   "image": "assets/ogp/design-patterns.png",
+   "alt": "デザインパターンのクラス図。中身は、場面・問題・解き方・結果",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -2990,6 +2998,10 @@
   },
   "reader/project-pattern-adapter.html": {
    "title": "プロジェクトのデザインパターン：アダプター",
+   "image": "assets/ogp/project-pattern-adapter.png",
+   "alt": "アダプターの五つの手順と、手順ごとに渡るものの図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3003,6 +3015,10 @@
   },
   "reader/project-pattern-facade.html": {
    "title": "プロジェクトのデザインパターン：ファサード",
+   "image": "assets/ogp/project-pattern-facade.png",
+   "alt": "ファサードの五つの手順（囲む・つなぐ・名付ける・くり返す・持ち上げる）と、手順ごとに渡るものの図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3689,6 +3705,10 @@
   },
   "reader/structural-similarity.html": {
    "title": "構造類似とは",
+   "image": "assets/ogp/structural-similarity.png",
+   "alt": "構造類似のクラス図。形は、いくつもの対象に、一つの形",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3859,6 +3879,10 @@
   },
   "reader/three-axes.html": {
    "title": "三つの軸で照らすとは",
+   "image": "assets/ogp/three-axes.png",
+   "alt": "三つの軸で照らすのクラス図。選ぶものは、互いに遠い三つの見方",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3937,6 +3961,10 @@
   },
   "reader/uml.html": {
    "title": "UML とは",
+   "image": "assets/ogp/uml.png",
+   "alt": "UML のクラス図。描くものは、システムのモデル",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
