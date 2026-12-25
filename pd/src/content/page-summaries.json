@@ -402,6 +402,15 @@
    ],
    "from": "description"
   },
+  "blog/posts/2026-12-25-am-i-thinking.html": {
+   "title": "私は、考えて決めているのか",
+   "overview": [
+    {
+     "text": "意思決定を言語化してみました。思考よりも、精神の力動と読んだ方が近いかもしれません。"
+    }
+   ],
+   "from": "description"
+  },
   "content/experiments/emotion-sphere.html": {
    "title": "感情は何に駆られて動くのか",
    "image": "assets/ogp/emotion-sphere.png",

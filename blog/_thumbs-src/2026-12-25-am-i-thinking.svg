@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="海の断面。水面の上に小さな舟があり、水の中では、いくつもの流れが重なって動いている">
+  <rect width="1200" height="630" fill="#f7f4ee"/>
+  <path d="M0 190C150 176 260 204 400 190S660 176 800 190 1060 204 1200 188V630H0Z" fill="#e4e9f0"/>
+  <path d="M0 330C200 312 380 350 600 330S1000 312 1200 332V630H0Z" fill="#c3cfde"/>
+  <path d="M0 190C150 176 260 204 400 190S660 176 800 190 1060 204 1200 188" fill="none" stroke="#2f4a6d" stroke-width="6"/>
+  <path d="M812 160h120l-20 32h-80z" fill="#b5452b"/><path d="M868 62v90h-46z" fill="#fffdf8" stroke="#2f4a6d" stroke-width="4"/><path d="M878 78v74h34z" fill="#fffdf8" stroke="#2f4a6d" stroke-width="4"/>
+  <g fill="none" stroke="#2f4a6d" stroke-width="8" stroke-linecap="round">
+    <path d="M90 270C240 220 330 330 480 280S700 240 820 290"/>
+    <path d="M1100 262C960 300 900 250 770 340S520 400 400 350"/>
+    <path d="M160 400C300 350 420 450 560 400S800 370 1040 420"/>
+  </g>
+  <path d="M300 452C420 400 480 330 620 330S800 270 866 214" fill="none" stroke="#b5452b" stroke-width="8" stroke-linecap="round"/>
+  <text x="600" y="565" font-family="'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho',serif" font-size="48" fill="#23211d" text-anchor="middle">私は、考えて決めているのか</text>
+</svg>
