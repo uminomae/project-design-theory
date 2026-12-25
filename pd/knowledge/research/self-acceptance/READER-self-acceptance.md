@@ -1,6 +1,6 @@
 # 自己受容とは
 
-<!--組み立ての決まり：自己受容とはは、標準ライブラリの概念ページ（2026-12-26・工事中）。辞書と研究で自己受容がどう言われてきたかを一つに扱い、このサイトが思い描く自己受容（見かけや頭の中だけでなく、腹に落ちているもの）がそのどこに当たるかを見る。「〇〇な受容」の名付けは、受容を、名前で読み分ける（acceptance-names）が持つ。自己実現の流れの中での置き所は、自己実現とは（self-realization）が持つ-->
+<!--組み立ての決まり：自己受容とはは、標準ライブラリの概念ページ（2026-12-26・工事中）。辞書と研究で自己受容がどう言われてきたかを一つに扱い、このサイトが思い描く自己受容（見かけや頭の中だけでなく、腹に落ちているもの）がそのどこに当たるかを見る。「〇〇な受容」の名付けは、受容は、どこまで深く起きているか（acceptance-names）が持つ。自己実現の流れの中での置き所は、自己実現とは（self-realization）が持つ-->
 
 <div class="reader-lead glow-card" id="sa-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が、自己受容という概念を解説しています。</p>
@@ -9,14 +9,14 @@
 <p>骨格：一旦の定義から始め、これまでの言われ方を並べ、見かけだけのものとの違いと、成熟した受容との重なりを見ます。</p>
 </div>
 
-自己受容の先に何が起きるかを見るページと、受容に名前を付けて読み分けるページがあります。もとの語の「受容」が何を指してきたかは、「[受容とは](acceptance.html)」にあります。
+自己受容の先に何が起きるかを見るページと、受容の深さを見るページがあります。もとの語の「受容」が何を指してきたかは、「[受容とは](acceptance.html)」にあります。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="self-realization.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">自己実現とは</span><span class="reader-linkcard__sub">弱さも悪さも不安も受け容れ、守りがほどけ、ありのままの自己が現実に現れる流れを見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/self-realization.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="acceptance-names.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">受容を、名前で読み分ける</span><span class="reader-linkcard__sub">成熟した受容、死の受容、期待外れの受容など、六つの受容に名前を付ける。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/acceptance-names.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">受容は、どこまで深く起きているか</span><span class="reader-linkcard__sub">現実逃避から、仕方なく認める所を通って、腹に落ちるまでを、一つの図と表で見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/acceptance-names.html</span></span>
 </a>
 </div>
 
@@ -31,7 +31,7 @@
 <!--UML:class 自己受容-->
 <!--UML:attr 受け入れるもの | 良い面も悪い面も含めた、ありのままの自分-->
 <!--UML:attr このサイトが思い描くもの | 見かけや頭の中だけでなく、腹に落ちている-->
-<!--UML:attr 不安 | 出ても、共にいられる-->
+<!--UML:attr 不安（成熟した受容として定義するとき） | 出ても、共にいられる-->
 
 <!--FIGURE:self-acceptance-definition-->
 
@@ -165,7 +165,7 @@
 <!--CP:in-this-site-->
 <!--OPEN-->
 
-<a id="sa-site"></a>このサイトは、期待が外れたあとや、大切なものを失うときの受容を「[成熟した受容](acceptance-names.html#成熟した受容)」と呼んでいます。腹に落ちた自己受容には、ほとんど同じことが並ぶのではないか、という見立てから、二つを並べてみます。真ん中の列は、ロジャーズの 1947 年の講演に書かれていることです。沢崎の論だけは、そう書き添えました。
+<a id="sa-site"></a>このサイトは、深く、腹に落ちた受容を「[成熟した受容](acceptance-names.html#成熟した受容)」と呼んでいます。代表は、期待が外れたあとや、大切なものを失うときの受容です。腹に落ちた自己受容には、ほとんど同じことが並ぶのではないか、という見立てから、二つを並べてみます。真ん中の列は、ロジャーズの 1947 年の講演に書かれていることです。沢崎の論だけは、そう書き添えました。
 
 <div class="tablefit cols-3">
 
@@ -182,7 +182,7 @@
 
 いちばんはっきりしたずれは、不安です。面接のあとの一人は、不安がずっと少なくなったと書き、ロジャーズはそれを、不安から解かれた、とまとめています。pjdhiro も、弱さの守りが無いため不安は少ないと見ていますが、その先に、不安は出る、その不安と共にいられる、と続けています（「[自己実現とは](self-realization.html#sr-anxiety)」）。
 
-このサイトは、不安と共にいられる所まで含めて定義するときの自己受容を、成熟した受容に入れています（「[弱さも悪さも含めて自分を認める受容](acceptance-names.html#acn-self)」）。表の当て方は、Claude の読みです。
+このサイトは、不安と共にいられる所まで含めて定義するときの自己受容を、成熟した受容に入れています（「[自分に向くとき](acceptance-names.html#acn-self)」）。表の当て方は、Claude の読みです。
 <!--UML:assoc 受容 | 自分に向く受容-->
 <!--UML:assoc 自己実現 | 最初の位置に置かれる-->
 

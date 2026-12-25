@@ -2100,7 +2100,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 受容を、名前で読み分ける（アダプタ・工事中）。受容の一語が指すものに、条件が分かる用語を付ける（2026-12-25）
+        # 受容は、どこまで深く起きているか（アダプタ・工事中）。現実逃避から腹に落ちるまでの深さの幅を、図と表で見る（2026-12-25・12-26 に組み直し）
         ROOT / "knowledge/research/acceptance-names/READER-acceptance-names.md",
         ROOT / "scripts/reader-acceptance-names-template.html",
         ROOT / "reader/acceptance-names.html",

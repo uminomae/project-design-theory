@@ -121,6 +121,18 @@
 </tbody></table></div></div>
 </div>
 
+<!-- ===== 深さの帯 ===== -->
+<div class="ds-tag" data-component="depth"><b>深さの帯</b>クラス <code>.reader-depth</code> ＞ <code>.reader-depth__side</code>・<code>.reader-depth__step--1</code>〜<code>--5</code>／置き場 <code>reader.css</code>／手前から深い所までの幅を、暗い色から明るい色への帯で見せる。600px 以下では縦に積む</div>
+<div class="ds-sample">
+<figure class="glow-card reader-figure">
+<div class="reader-depth">
+<div class="reader-depth__side"><div class="reader-depth__label">受容の手前：現実から離れる守り</div><div class="reader-depth__row"><div class="reader-depth__step reader-depth__step--1"><span class="reader-depth__name">否認</span><span class="reader-depth__words">「落ちたはずがない」</span></div><div class="reader-depth__step reader-depth__step--2"><span class="reader-depth__name">現実逃避</span><span class="reader-depth__words">「その話は、いい」</span></div></div></div>
+<div class="reader-depth__side"><div class="reader-depth__label">受容：浅い所から、深い所へ</div><div class="reader-depth__row"><div class="reader-depth__step reader-depth__step--3"><span class="reader-depth__name">仕方なく認める</span><span class="reader-depth__words">「仕方ない。でも納得できない」</span></div><div class="reader-depth__step reader-depth__step--4"><span class="reader-depth__name">感情が動いている</span><span class="reader-depth__words">「悔しい。でも、そうだったんだな」</span></div><div class="reader-depth__step reader-depth__step--5"><span class="reader-depth__name">腹に落ちている</span><span class="reader-depth__words">「それでいい」</span></div></div></div>
+</div>
+<figcaption>企画が通らなかったとき、それをどこまで受け容れているか。境目のある段ではなく、行きつ戻りつします。</figcaption>
+</figure>
+</div>
+
 <!-- ===== 出所の小窓 ===== -->
 <div class="ds-tag" data-component="source-note"><b>出所の小窓（ほかのページの表を指す一文）</b>クラス 本文の <code>a[data-source-note]</code>、開く小窓 <code>dialog.peek.source-note</code>／置き場 <code>reader-flow.css</code>・<code>src/source-note.js</code>・中身は <code>src/content/source-notes.json</code>（正本 md の表から <code>pd/scripts/build-source-notes.py</code> が作る）／ページ名のリンクを押すと表を小窓で開き、右下に「詳細はこちら」を置く</div>
 <div class="ds-sample">

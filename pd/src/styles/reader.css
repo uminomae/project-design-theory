@@ -259,6 +259,28 @@ svg.fig-pair-main { flex: 2 1 20rem; max-width: 26rem; }
     margin: 0.4rem auto 0;
 }
 
+/* 深さの帯：手前から深い所までを、色の帯の並びで一目で見せる。二つの組（手前・本体）に分け、600px 以下では縦に積む（受容の深さ・2026-12-26） */
+.reader-depth { display: grid; grid-template-columns: 2fr 3fr; gap: 0.5rem; }
+.reader-depth__label { font-family: var(--sans); font-size: 0.8rem; line-height: 1.6; color: var(--mid); margin-bottom: 0.4rem; }
+.reader-depth__side { display: flex; flex-direction: column; justify-content: flex-end; min-width: 0; }
+.reader-depth__row { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); flex: 1; }
+.reader-depth__step { display: flex; flex-direction: column; justify-content: space-between; gap: 1.2rem; min-height: 9.5rem; padding: 0.9rem 0.55rem; font-family: var(--sans); color: var(--white); }
+.reader-figure .reader-depth .reader-depth__step,
+.reader-figure .reader-depth .reader-depth__step span { text-shadow: none; } /* 暗い帯の上では、札の光が字のにじみに見える */
+.reader-depth__name { font-size: 0.84rem; font-weight: 500; line-height: 1.5; }
+.reader-depth__words { font-size: 0.8rem; line-height: 1.7; word-break: auto-phrase; }
+.reader-depth__step--1 { background: var(--ink); }
+.reader-depth__step--2 { background: color-mix(in srgb, var(--navy) 60%, var(--coral)); }
+.reader-depth__step--3 { background: var(--coral); }
+.reader-depth__step--4 { background: color-mix(in srgb, color-mix(in srgb, var(--coral) 55%, var(--gold)) 60%, var(--white)); color: var(--ink); }
+.reader-depth__step--5 { background: color-mix(in srgb, var(--gold) 35%, var(--white)); color: var(--ink); }
+@media (max-width: 600px) {
+    .reader-depth { grid-template-columns: 1fr; gap: 1rem; }
+    .reader-depth__row { grid-auto-flow: row; }
+    .reader-depth__step { min-height: 0; gap: 0.2rem; padding: 0.7rem 0.9rem; }
+    .reader-depth__name { font-size: 0.95rem; }
+}
+
 /* 同じ図の、広い幅の版と狭い幅の版。600px 以下では縦長の版に替える（Love駆動開発の as-is/to-be の図・2026-11-17） */
 .reader-figure .fig-narrow { display: none; }
 @media (max-width: 600px) {
