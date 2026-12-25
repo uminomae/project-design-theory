@@ -28,14 +28,14 @@
 | ページ | 題 | 版 | main | 状態 | 検索 | AI 全体 | AI 差分 | しっくり感 | SEO |
 |---|---|---|---|---|---|---|---|---|---|
 | `ai-10x-2027.html` | AI 協働状況のテスト：Claude Code と一人の repo を、Gil の 2027 年の見立てに照らす | 1.042 | 1.041 | 随時更新中（ベータ版） | ○ | 1.041・12-25（+1） | - | - | - |
-| `ai-cherny-12.html` | AI 協働状況のテスト：一人の repo の作業を、Claude Code を作った Boris Cherny の 12 項目に照らす | 1.005 | 1.004 | 推敲中・内容確定 | ○ | - | - | - | - |
+| `ai-cherny-12.html` | AI 協働状況のテスト：一人の repo の作業を、Claude Code を作った Boris Cherny の 12 項目に照らす | 1.006 | 1.004 | 推敲中・内容確定 | ○ | 1.005・12-25（+1） | - | - | - |
 | `ai-collab.html` | AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方 | 1.043 | 1.042 | 随時更新中（ベータ版） | ○ | 1.042・12-25（+1） | - | - | 12-16・1.016（+27） |
-| `ai-comprehension-debt.html` | AI と理解負債：どこで借りて、どこで返すかを、全体で見る | 1.035 | 1.034 | 随時更新中（ベータ版） | ○ | - | - | - | - |
+| `ai-comprehension-debt.html` | AI と理解負債：どこで借りて、どこで返すかを、全体で見る | 1.036 | 1.034 | 随時更新中（ベータ版） | ○ | 1.035・12-25（+1） | - | - | - |
 | `ai-kabeuchi-self.html` | AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする | 1.042 | 1.041 | 随時更新中（ベータ版） | ○ | 1.041・12-25（+1） | - | - | 12-14・1.007（+35） |
 | `ai-kabeuchi.html` | AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る | 1.063 | 1.062 | 随時更新中（ベータ版） | ○ | 1.062・12-25（+1） | - | - | 12-14・1.016（+47） |
 | `business-words.html` | Love駆動開発：事業の言葉は、どこで誤解されるか | 1.040 | 1.039 | 随時更新中（ベータ版） | ○ | 1.039・12-25（+1） | - | - | 12-16・1.010（+30） |
-| `creation-framework-use.html` | 創造の現状分析フレームワーク（やり方） — 物事のいまどこで何が起きているかを、三つの手順で見る | 1.026 | = | 随時更新中（ベータ版） | ○ | 1.015・12-23（+11） | - | - | 12-22・1.010（+17） |
-| `creation-framework.html` | 創造の現状分析フレームワークとは — 物事が生まれる動きを、五つの語で見る枠 | 1.033 | = | 随時更新中（ベータ版） | ○ | 1.020・12-23（+13） | - | - | 12-22・1.006（+28） |
+| `creation-framework-use.html` | 創造の現状分析フレームワーク（やり方） — 物事のいまどこで何が起きているかを、三つの手順で見る | 1.027 | 1.026 | 随時更新中（ベータ版） | ○ | 1.026・12-25（+1） | - | - | 12-22・1.010（+18） |
+| `creation-framework.html` | 創造の現状分析フレームワークとは — 物事が生まれる動きを、五つの語で見る枠 | 1.034 | 1.033 | 随時更新中（ベータ版） | ○ | 1.033・12-25（+1） | - | - | 12-22・1.006（+29） |
 | `ldd-concept.html` | Love駆動開発の定義 — 何を駆動源と見て、何を指す名前か | 1.027 | 1.026 | 随時更新中（ベータ版） | ○ | 1.026・12-25（+1） | - | - | 12-21・1.002（+26） |
 | `ldd-creation.html` | Love駆動開発：創造は、どんな形をしているのか | 1.028 | 1.027 | 随時更新中（ベータ版） | ○ | 1.027・12-25（+1） | - | - | 12-16・1.008（+20） |
 | `ldd-physics.html` | Love駆動開発：物理と、構造はどこまで似ているか | 1.029 | 1.028 | 随時更新中（ベータ版） | ○ | 1.028・12-25（+1） | - | - | 12-16・1.010（+19） |
@@ -163,7 +163,7 @@
 | `ldd-compare.html` | Love駆動開発：ほかの人の論と、どこが違って見えるか | 1.004 | = | 工事中 | × | - | - | - | - |
 | `ldd-development.html` | Love駆動開発：開発をどう見るか | 1.007 | = | 工事中 | × | - | - | - | - |
 | `ldd-drivers.html` | Love駆動開発：経営学は、何を駆動源と見てきたか | 1.005 | = | 工事中 | × | - | - | - | - |
-| `ldd-input.html` | Love駆動開発：入力を整える | 1.025 | 1.024 | 工事中 | × | - | - | - | - |
+| `ldd-input.html` | Love駆動開発：入力を整える | 1.026 | 1.024 | 工事中 | × | - | - | - | - |
 | `ldd-love.html` | Love駆動開発：Love と呼びたいもの | 1.014 | = | 工事中 | × | - | - | - | - |
 | `ldd-practice.html` | Love駆動開発：鍛える・修行する | 1.007 | = | 工事中 | × | - | - | - | - |
 | `leadership.html` | リーダーシップとは | 1.029 | = | 工事中 | × | - | - | - | - |
@@ -200,7 +200,7 @@
 | `project-management.html` | プロジェクトマネジメントとは | 1.029 | = | 工事中 | × | 1.003・12-12（+26） | - | - | - |
 | `project-pattern-adapter.html` | プロジェクトのデザインパターン：アダプター | 1.004 | = | 工事中 | × | - | - | - | - |
 | `project-pattern-facade.html` | プロジェクトのデザインパターン：ファサード | 1.003 | = | 工事中 | × | - | - | - | - |
-| `project.html` | プロジェクトとは | 1.028 | = | 工事中 | × | 1.005・12-12（+23） | - | - | - |
+| `project.html` | プロジェクトとは | 1.029 | 1.028 | 工事中 | × | 1.005・12-12（+24） | - | - | - |
 | `protected-holes.html` | 恐れの種類とは | 1.052 | 1.050 | 工事中 | × | 1.050・12-25（+2） | - | - | - |
 | `psychological-safety-interpersonal.html` | 心理的安全性を、人間関係のスキルの四つの段で読む | 1.005 | = | 工事中 | × | - | - | - | - |
 | `psychological-safety.html` | 心理的安全性とは | 1.084 | 1.081 | 随時更新中（ベータ版） | × | 1.077・12-23（+7） | 1.028→1.060・12-21（+24） | - | 11-14 |
@@ -246,7 +246,7 @@
 | `subtraction-kinds.html` | 引き算とは | 1.039 | = | 工事中 | × | 1.008・12-02（+31） | 1.036→1.037・12-22（+2） | - | - |
 | `survival-trust-signals.html` | 生存と信頼の信号とは | 1.008 | = | 工事中 | × | - | - | - | - |
 | `symbolic-processing.html` | 記号情報処理とは | 1.010 | = | 工事中 | × | - | - | - | - |
-| `talent-management.html` | 人材管理と、このサイトの読み物 | 1.026 | = | 工事中 | × | - | - | - | - |
+| `talent-management.html` | 人材管理と、このサイトの読み物 | 1.027 | 1.026 | 工事中 | × | - | - | - | - |
 | `theory-frame.html` | プロジェクトデザイン論の枠 | 1.007 | = | 工事中 | × | - | - | - | - |
 | `thinking-dispositions.html` | 能力とは：思考を動かす構えと体力 | 1.035 | = | 工事中 | × | 1.004・12-02（+31） | 1.004→1.034・12-21（+1） | - | - |
 | `thinking.html` | 思考とは | 1.076 | = | 工事中 | × | 1.072・12-21（+4） | - | - | - |
@@ -263,7 +263,7 @@
 | `via-vulnerability.html` | 脆弱性から、全体を知る | 1.039 | 1.037 | 工事中 | × | 1.037・12-25（+2） | - | - | - |
 | `vulnerability-questions.html` | 脆弱性を見つめる問いと、使う先 | 1.013 | = | 工事中 | × | - | - | - | - |
 | `vulnerability.html` | 脆弱性とは | 1.012 | = | 工事中 | × | - | - | - | - |
-| `wef-2027-skills.html` | 2032 年に求められるスキルと、このサイトの読み物 | 1.044 | = | 工事中 | × | - | - | - | 12-14・1.003（+41） |
+| `wef-2027-skills.html` | 2032 年に求められるスキルと、このサイトの読み物 | 1.045 | 1.044 | 工事中 | × | - | - | - | 12-14・1.003（+42） |
 | `witness-and-code.html` | 自己は計算機科学で記述するとどうなるのか | 1.014 | = | 工事中 | × | - | - | - | - |
 | `witness.html` | 目撃者とは | 1.025 | = | 工事中 | × | - | - | - | - |
 | `zen-circle-hs.html` | 禅の円を、高校の数学で読む | 1.052 | = | 工事中 | × | 1.020・12-01（+32） | 1.020→1.032・12-14（+20） | - | - |
@@ -325,7 +325,7 @@
 | `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | = | Updated over time (beta) | ○ | 12-16 |
 | `psyche-asis-en.html` | People Side of Current State Analysis: Five Views of the Mind | ≠ | Updated over time (beta) | ○ | 12-22 |
 | `psychological-safety-en.html` | What Is Psychological Safety | ≠ | Updated over time (beta) | × | 11-14 |
-| `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site | = | Updated over time (beta) | ○ | 12-14 |
+| `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site | ≠ | Updated over time (beta) | ○ | 12-14 |
 | `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | ≠ | Updated over time (beta) | ○ | 12-16 |
 | `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | ≠ | Updated over time (beta) | ○ | 12-14 |
 | `ai-kabeuchi-self-en.html` | An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | ≠ | Updated over time (beta) | ○ | 12-14 |

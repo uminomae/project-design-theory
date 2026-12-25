@@ -449,9 +449,9 @@ Love駆動開発の章に限らず、報告のスキル 16 のそれぞれに、
 
 ### 段階によって、このやり方はどう読まれるか
 
-<a id="ldd-reading-stages"></a>発達の段階ごとに、このやり方がどう読まれそうかと、その読みのまま使える所を並べます。段階の呼び名は、読み物「<a href="developmental-stages.html#発達の段階は一般にどう分けられているか" data-source-note="stage-names">自我の発達段階とは</a>」の表によります。中の二列は Claude の推測です。どの段階の読みも、そのまま使えます。
+<a id="ldd-reading-stages"></a>発達の段階ごとに、このやり方がどう読まれそうかと、その読みのまま使える所を並べます。段階の呼び名は、読み物「<a href="developmental-stages.html#発達の段階は一般にどう分けられているか" data-source-note="stage-names">自我の発達段階とは</a>」の表によります。右の二列は Claude の推測です。どの段階の読みも、そのまま使えます。
 
-<!--中の二列は Claude の下書きで、pjdhiro がこのままでよいとした（2026-12-17）-->
+<!--右の二列は Claude の下書きで、pjdhiro がこのままでよいとした（2026-12-17）-->
 <div class="tablefit cols-3">
 
 <!--STAGE-TABLE:method-ldd-input-->

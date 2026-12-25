@@ -26,12 +26,30 @@
         "model": "Claude Fable 5.2"
       }
     ],
+    "ai-cherny-12.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-25",
+        "commit": "6e27b908da4e5696120d5fcd4a5805f7ff552d2e",
+        "version": "1.005",
+        "model": "Claude Fable 5.2"
+      }
+    ],
     "ai-collab.html": [
       {
         "kind": "ai",
         "date": "2026-12-25",
         "commit": "0286e5c92b45669ea036ccef0af231c4dcba3b63",
         "version": "1.042",
+        "model": "Claude Fable 5.2"
+      }
+    ],
+    "ai-comprehension-debt.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-25",
+        "commit": "6e27b908da4e5696120d5fcd4a5805f7ff552d2e",
+        "version": "1.035",
         "model": "Claude Fable 5.2"
       }
     ],
@@ -371,6 +389,20 @@
         "commit": "69841a9ea362d21c73dc34830bedd7d14c59d80b",
         "version": "1.015",
         "model": "ChatGPT（GPT-6.2 Sol）"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-25",
+        "commit": "1da5682687d64b8c399a2bef41fa95820f92ef17",
+        "version": "1.025",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-25",
+        "commit": "6e27b908da4e5696120d5fcd4a5805f7ff552d2e",
+        "version": "1.026",
+        "model": "Claude Fable 5.2"
       }
     ],
     "creation-framework.html": [
@@ -387,6 +419,20 @@
         "commit": "69841a9ea362d21c73dc34830bedd7d14c59d80b",
         "version": "1.020",
         "model": "ChatGPT（GPT-6.2 Sol）"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-25",
+        "commit": "1da5682687d64b8c399a2bef41fa95820f92ef17",
+        "version": "1.032",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-25",
+        "commit": "6e27b908da4e5696120d5fcd4a5805f7ff552d2e",
+        "version": "1.033",
+        "model": "Claude Fable 5.2"
       }
     ],
     "creative-thinking.html": [
