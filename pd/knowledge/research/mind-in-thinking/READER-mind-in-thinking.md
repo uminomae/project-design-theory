@@ -380,6 +380,14 @@ pjdhiro は、心が育つために大切なことを、二つ挙げています
 
 同じ姿が、違う状態から出ていることもあります。表は、人を言い当てるためでなく、自分や場に問いを一つ足すためのものです。
 
+最後の行には、実験の手がかりがあります。専門の人に評価されると聞いてコラージュを作った人は、技術の出来は変わらないのに、創造性の点が低くなりました。
+
+<details><summary>出典</summary>
+
+- Amabile, T. M., et al. (1984). [Social Influences on Creativity: Evaluation, Coaction, and Surveillance](https://files.eric.ed.gov/fulltext/ED256095.pdf). ERIC ED256095。引いた所：研究 2 の方法と結果。1990 年に同じ題の論文が *Creativity Research Journal*, 3, 6–21 に出ています（論文のほうは未読）
+
+</details>
+
 ### 思考から心理へ：考えることが、心の側を動かす
 
 <a id="mt-back"></a>**考える形や、見る場所を変えると、気分も動くようです。** 古くはエピクテトスが、物事が人を乱すのではなく、物事について持つ考えが乱すのだ、と書きました。
@@ -439,124 +447,43 @@ pjdhiro は、心が育つために大切なことを、二つ挙げています
 
 </details>
 
-### 心の中の人：そばにいない支えは、荷を軽くするか
+### 支えは、どこから来るか
 
-<a id="mt-inner"></a>**思い浮かべた相手も、血圧の上がり方を抑えました。痛みは、軽くなりませんでした。** 交際相手のいる大学生 102 人に、冷たい水に足を入れてもらった実験です。血圧の上がり方は、相手がそばにいる時も、思い浮かべた時も、同じくらい抑えられました。痛みが軽くなったのは、本人がそばにいた人たちだけでした。
+<a id="mt-support"></a>三つの入口のうち、人の支えは、そばにいる人からだけ来るわけではなさそうです。心の中の人や、昔の人からも来ます。支える側の人にも、支えが要ります。
 
-思い浮かべる力も残っていない時は、人のいる所へ行くほうが、軽い入口なのかもしれません（見立て）。
+<div class="tablefit cols-4 ks-stack">
 
-心の中にいるのは、一人とは限りません。心理学者のボールドウィンは、多くの人が、温かく世話をされた関係から、冷たく拒まれた関係まで、いくつもの型を心の中に持つのだろう、と書いています。考えに詰まった時の問いは、「いま、心の中の誰の前で考えているのか」と置けそうです。
+| 問い | 今の見立て | 手がかり | 限り |
+|---|---|---|---|
+| <a id="mt-inner"></a>そばに誰もいない時は | 思い浮かべた相手も、体の構えをゆるめることがある | 冷たい水に足を入れる実験で、恋人を思い浮かべた学生も、そばにいる時と同じくらい、血圧の上がり方が抑えられた | 痛みは、そばにいる時だけ軽くなった。心の中には、冷たく拒まれた関係が残っていることもある |
+| <a id="mt-unmet"></a>会ったことのない人でも、支えになるか | 昔の人も、尋ねる相手になる | マキャヴェッリは、職を失った時、夜の書斎で昔の人たちに話しかけ、得たものを小さな本にまとめた。のちの『君主論』 | 都合のよい返事を作っても、「違う」と言ってくれない。書かれたものに戻って読み直すことが要りそう |
+| <a id="mt-differ"></a>手本に「違う」と言うと、支えは失われるか | 「違う」は、慕って読み込んだ中から出てくることもある | 若者に自分の詩の借り物を言い当てられたペトラルカは、驚いて認め、友人にも手紙で知らせた。ウィニコットは、壊してみても壊れず、仕返しをしない相手から、本当に受け取れるようになると考えた | 言えば仕返しがある所で黙るのは、身を守る判断でもある |
+| <a id="mt-rank"></a>目上の人の反応は、判定として届くか | 意図が見えないと、それまでの経験で埋められることがある | 米国の中学校で、直した作文に高い期待を伝える一言が付くと、アフリカ系の生徒の 64% が書き直して出した。別の一言では 27% | 一つの組が 11 人ほどの実験。白人の生徒では、はっきりした差が出なかった。悪い読みが当たっていることもある |
+| <a id="mt-receive"></a>力のある側は、言われたことを受け取れるか | 別の所で自分が確かなことや、聴いてもらうことが、助けになりそう | 大切にしているものについて書いてから、自分の考えに反する報告を読むと、あら探しが減った。よく聴いてもらった人は、話題を深く考えられたと答えた | 上司を調べた実験ではない。報告と同じ話題で自分を確かめると、かえって受け入れにくくなった |
+| <a id="mt-holder"></a>支える側の人は、だれに支えられるか | 支えは、人から人へ巡るものに見える | 赤ん坊の泣き声が聞こえていないように見えた若い母は、話を聴いてもらううちに、自分の悲しみを思い出して泣き、赤ん坊を抱き上げるようになった。会社でかわるがわる聴く研修では、燃え尽きの点が下がった | 母の話は、少ない事例から立てた仮説。研修は、親しくなったことの働きと分けきれていない |
+| <a id="mt-harsh"></a>心の中に残ったのが、厳しい人だったら | 案を見ている声と、自分を裁く声を、分けて聞けるとよさそう | ウルフは、優しく書きなさいとささやく「家庭の天使」と戦った。創ることを止める声は、優しい声のこともある。フェアベーンは、荒れた家で育ち、非行のある子どもが、親よりも自分を悪いと認めやすいことに気づいた | 二つの声の分け方を、直に確かめた研究は見つけていない。自分を責める人ほど、優しくされることを恐れやすい、という調査がある |
+
+</div>
+
+「今の見立て」は Claude のものです。考えに詰まった時の問いは、「いま、心の中の誰の前で考えているのか」と置けそうです。責める声が止まらずつらい時は、一人で戦うより、聴いてくれる人のいる所へ行くほうが、軽い入口になりそうです。
 
 <details><summary>出典</summary>
 
 - Bourassa, K. J. (2019). [*Interdependence, Mental Working Models, and Stress Buffering in Couples: Toward Theoretical Specificity*](https://repository.arizona.edu/handle/10150/634230)（アリゾナ大学の博士論文）。引いた所：三つめの研究の結果と、全体の考察。雑誌に出た形は Bourassa, Ruiz & Sbarra (2019), *Psychophysiology*, 56(5), e13324, [DOI 10.1111/psyp.13324](https://doi.org/10.1111/psyp.13324)。心拍には差が出ていません
 - Baldwin, M. W. (1995). [Relational Schemas and Cognition in Close Relationships](https://www.mcgill.ca/social-intelligence/files/social-intelligence/relational_schemas_and_cognition_in_close_relationships.pdf). *Journal of Social and Personal Relationships*, 12(4), 547–552。引いた所：pp.548–550
-
-</details>
-
-### 会ったことのない人が、支えになる時
-
-<a id="mt-unmet"></a>**昔の人や、物語の中の人も、支えになるようです。** 兼好は『徒然草』に、「見ぬ世の人を友とする」ことを、こよなく慰められることだと書きました。マキャヴェッリは、職を失って田舎にいた時、夜の書斎で昔の人たちに恥じずに話しかけ、そこで得たものを小さな本にまとめました。のちの『君主論』です。
-
-いまの調査でも、会ったことのない配信者や物語の人物は、思いが強ければ、顔見知りの人より気持ちの助けになると見られていました。親しい人には及びません。本当に助けになったかは、測っていません。
-
-会ったことのない人は、こちらを拒みません。一方で、都合のよい返事を作っても、「違う」と言ってくれません。都合のよい返事にしないためには、書かれたものに戻って読み直すことが、手がかりになりそうです（見立て）。
-
-<details><summary>出典</summary>
-
-- 兼好『徒然草』第十三段（[校註日本文學大系の写し](https://ja.wikisource.org/wiki/%E5%BE%92%E7%84%B6%E8%8D%89_(%E6%A0%A1%E8%A8%BB%E6%97%A5%E6%9C%AC%E6%96%87%E5%AD%B8%E5%A4%A7%E7%B3%BB))・Wikisource）
 - Machiavelli, N. [フランチェスコ・ヴェットーリ宛の手紙](https://it.wikisource.org/wiki/Lettere_(Machiavelli)/Lettera_XI_a_Francesco_Vettori)（1513 年 12 月 10 日。イタリア語の原文・Wikisource）。要約は Claude
-- Lotun, S., Lamarche, V. M., Matran-Fernandez, A., & Sandstrom, G. M. (2024). People perceive parasocial relationships to be effective at fulfilling emotional needs. *Scientific Reports*, 14, 8185. [DOI 10.1038/s41598-024-58069-9](https://doi.org/10.1038/s41598-024-58069-9)。引いた所：全体の考察
-
-</details>
-
-### 慕う手本に、「違う」と言えるか
-
-<a id="mt-differ"></a>**「違う」は、慕って読み込んだ中から出てくることもあるようです。** ペトラルカは、詩人ウェルギリウスに夢中な若者に、似るなら、子が父に似るように似なさい、と諭しました。若者は、先生の詩の一行も、ウェルギリウスと同じ終わり方をしている、と返します。ペトラルカは驚いて認め、友人にも手紙で知らせました。
-
-ウィニコットは、心の中で相手を壊してみて、それでも相手が壊れず、仕返しもせずにいる時、はじめてその人から本当に受け取れるようになる、と考えました。赤ん坊と、精神分析の場についての論です。手本に当てはめるなら、「違う」と言ってみて、なお残るものが、支えになるのかもしれません（当てはめは Claude）。
-
-言えば仕返しがある所で黙っているのは、身を守る判断でもあります。
-
-<details><summary>出典</summary>
-
 - Petrarca, F. ボッカッチョに宛てたとされる手紙（1365 年 10 月 28 日）。J. H. Robinson 編訳 [*Petrarch, the First Modern Scholar and Man of Letters*](https://archive.org/details/petrarchfirstmod00petrrich) の英訳で読みました。引いた所：pp.287–293。要約は Claude
 - Winnicott, D. W. (1969). [The Use of an Object](https://aps-tn.wildapricot.org/resources/Documents/Winnicott-D.-The-Use-of-an-Object.pdf). *International Journal of Psycho-Analysis*, 50, 711–716
-
-</details>
-
-### 目上の人の反応は、判定として届くのか
-
-<a id="mt-rank"></a>**意図の見えない反応は、それまでの経験で埋められ、判定として届くことがあるようです**（目上の人への当てはめは Claude）。 米国の中学校で、先生がいつもどおり直した作文に、一言を添えた実験があります。「高い期待を持っていて、あなたなら届くと知っているから書いた」という一言が付いた組では、アフリカ系の生徒の 64% が書き直して出しました。別の一言の組では 27% です。白人の生徒では、はっきりした差は出ませんでした。一つの組が 11 人ほどの、小さな実験です。著者たちは、直しの意図がはっきりしない時に、積み重なった不信が、その空いた所を埋めるのだと説明しています。
-
-評価を待つことは、考えにも響きます。専門の人に評価されると聞いてコラージュを作った人は、技術の出来は変わらないのに、創造性の点が低くなりました。
-
-相手の反応の意味が分からない間、悪い読みで急いで埋めずにいられることは、創造的心理の一つの形に見えます（見立て）。ただし、悪い読みが当たっていることもあります。埋めずにいることは、下の立場の人の務めではありません。なぜ言うのかを先に伝えられるのは、力のある側です。
-
-<details><summary>出典</summary>
-
 - Yeager, D. S., et al. (2014). [Breaking the Cycle of Mistrust: Wise Interventions to Provide Critical Feedback Across the Racial Divide](https://sparq.stanford.edu/sites/g/files/sbiybj19021/files/media/file/yeager_et_al._2014_-_breaking_the_cycle_of_mistrust.pdf). *Journal of Experimental Psychology: General*, 143(2), 804–824. [DOI 10.1037/a0033906](https://doi.org/10.1037/a0033906)。引いた所：研究 1 の方法と結果、全体の考察。割合は補正前の数
-- Amabile, T. M., et al. (1984). [Social Influences on Creativity: Evaluation, Coaction, and Surveillance](https://files.eric.ed.gov/fulltext/ED256095.pdf). ERIC ED256095。引いた所：研究 2 の方法と結果。1990 年に同じ題の論文が *Creativity Research Journal*, 3, 6–21 に出ています（論文のほうは未読）
-
-</details>
-
-### 上の立場の人が、言われたことを受け取れるのは、どんな時か
-
-<a id="mt-receive"></a>**言われた所とは別の所で自分が確かなことや、話を聴いてくれる人がいることが、支えになりそうです**（上司への当てはめは Claude）。
-
-- **力があっても、脅かされる。** 中国の会社の調査では、部下がよく意見を言うチームほど、上司は、上司としての自分が脅かされたと感じていました。昔ながらの上下を重んじる上司に見られたことで、原因と結果までは言えません。
-- **別の所で、自分を確かめる。** 友人との関係など、自分が大切にしているものを書いてから、自分の考えに反する報告を読んだ人は、あら探しが減りました。報告と同じ話題で確かめた人は、かえって受け入れにくくなりました。
-- **よく聴いてもらう。** 反対の意見の相手によく聴いてもらった人は、話題を深く考えられたと答えました。
-
-後の二つは、上司を調べた実験ではありません。受け取れないことを、その人の心だけのせいにもできません。リーダー 55 人への聞き取りでは、間違いを認めることは、力のある人だと見られている時にだけ良く働く、と語られました。
-
-<details><summary>出典</summary>
-
-- Wu, L., et al. (2023). [An identity threat perspective on why and when employee voice brings abusive supervision](https://doi.org/10.3389/fpsyg.2023.1133480). *Frontiers in Psychology*, 14, 1133480。引いた所：方法、仮説 1 と 2 の結果、限界
 - Sherman, D. K., & Cohen, G. L. (2006). [The Psychology of Self-Defense: Self-Affirmation Theory](https://ed.stanford.edu/sites/default/files/self_defense.pdf). *Advances in Experimental Social Psychology*, 38, 183–242. [DOI 10.1016/S0065-2601(06)38004-5](https://doi.org/10.1016/S0065-2601%2806%2938004-5)。引いた所：死刑についての報告を読む実験（pp.191–192）、逆に働く時（pp.218–219）。著者たち自身の実験を多く含むまとめです
 - Itzchakov, G., et al. (2024). [Listening to Understand: The Role of High-Quality Listening on Speakers’ Attitude Depolarization During Disagreements](https://centaur.reading.ac.uk/114502/). *Journal of Personality and Social Psychology*, 126(2), 213–239. [DOI 10.1037/pspa0000366](https://doi.org/10.1037/pspa0000366)。著者の原稿で読みました。引いた所：研究 3 と 4 の方法と結果、限界
-- Owens, B. P., & Hekman, D. R. (2012). [Modeling How to Grow: An Inductive Examination of Humble Leader Behaviors, Contingencies, and Outcomes](https://doi.org/10.5465/amj.2010.0441). *Academy of Management Journal*, 55(4), 787–818。引いた所：力があると見られることの条件（pp.796–797）
-
-</details>
-
-### 支える側の人は、だれに支えられるのか
-
-<a id="mt-holder"></a>**支えは、一人で溜めておくものというより、人から人へ巡るものに見えます**（見立て）。
-
-- **聴かれて、聴けるようになる。** 精神分析家のフライバーグたちは、赤ん坊の泣き声が聞こえていないように見える若い母に会い、母自身の泣き声が聞き届けられていないのだと考えました。話を聴くうちに、母は自分の悲しみを思い出して泣き、赤ん坊を抱き上げるようになりました。少ない事例から立てた仮説です。
-- **かわるがわる聴く。** 会社で、輪になって順に話し、助言も評価もせずに聴く研修を受けた人たちは、燃え尽きの点が下がりました。親しくなったことの働きとは、分けきれていません。
-- **支えてくれた人を思い出す。** 慰めてくれた人のことを書いた学生は、苦しんでいる見知らぬ人のつらい役を、代わると答えることが多くなりました。
-
-思い出があれば周りの支えは要らない、とは読めません。人を支える仕事をしている 11 人への聞き取りでは、相談できる人の少ない所で疲れ切ることが語られています。
-
-<details><summary>出典</summary>
-
 - Fraiberg, S., Adelson, E., & Shapiro, V. (1975). [Ghosts in the Nursery: A Psychoanalytic Approach to the Problems of Impaired Infant-Mother Relationships](https://training.cope.org.au/wp-content/uploads/2025/07/Ghosts-in-the-Nursery.pdf). *Journal of the American Academy of Child Psychiatry*, 14(3), 387–421. [DOI 10.1016/S0002-7138(09)61442-4](https://doi.org/10.1016/S0002-7138%2809%2961442-4)。引いた所：pp.394–397、419–421
 - Itzchakov, G., Weinstein, N., & Cheshin, A. (2023). [Learning to listen: Downstream effects of listening training on employees' relatedness, burnout, and turnover intentions](https://centaur.reading.ac.uk/103063/). *Human Resource Management*, 62(4), 565–580. [DOI 10.1002/hrm.22103](https://doi.org/10.1002/hrm.22103)。引いた所：研修のやり方、研究 1 と 2 の結果、限界
-- Mikulincer, M., Shaver, P. R., Gillath, O., & Nitzberg, R. A. (2005). [Attachment, Caregiving, and Altruism: Boosting Attachment Security Increases Compassion and Helping](https://doi.org/10.1037/0022-3514.89.5.817). *Journal of Personality and Social Psychology*, 89(5), 817–839。引いた所：研究 2 の方法と結果、全体の考察
-- Kane, L., et al. (2023). [Peer supporters' mental health and emotional wellbeing needs: Key factors and opportunities for co‐produced training](https://pmc.ncbi.nlm.nih.gov/articles/PMC10632624/). *Health Expectations*, 26(6), 2387–2395。引いた所：要旨、支えの不足についての結果
-
-</details>
-
-### 心の中に残ったのが、厳しい人だった時
-
-<a id="mt-harsh"></a>**創ることを止める声は、厳しい声とは限らず、優しい声のこともあります。** 作家のウルフは、1931 年の講演で、書こうとすると後ろに来て、優しく書きなさい、自分の考えがあると悟られないように、とささやく「家庭の天使」と戦った話をしています。片づけたと思うたびに戻ってきました。戦えたわけには、遺されたお金があったことも挙げています。
-
-- **なぜ、手放せないのか。** 精神分析家のフェアベーンは、荒れた家で育ち、非行のある子どもを多く診ました。親が悪いとはめったに認めないのに、自分が悪いと認めることには、それほど抵抗がなかったと書いています。自分が悪いことにすれば、周りは良い人のままで、安心も望みも残ります。心の中の厳しい声も、昔、望みを守るために引き受けたものかもしれません（最後の一文は Claude の読み）。
-- **優しくすれば、済むのか。** 自分を責める人ほど、優しくされることや、自分に優しくすることを恐れやすい、という調査があります。自分への思いやりを促すと、自分を裁きがちな学生の独自さがほかの学生と並んだ、という実験があります（86 人。要旨だけで確認）。別の課題を使った卒業論文では、創造性は上がりませんでした（427 人が参加）。
-
-声の中には、案を見ている声と、自分という人を裁く声があるように見えます。二つを分けて聞けることは、創造的心理の一つの形なのかもしれません（見立て。直に確かめた研究は見つけていません）。責める声が止まらずつらい時は、一人で戦うより、聴いてくれる人のいる所へ行くほうが、軽い入口になりそうです。
-
-<details><summary>出典</summary>
-
 - Woolf, V. (1931 年の講演、1942 年刊). [Professions for Women](https://www.sfu.ca/~scheel/english338/Professions.htm). *The Death of the Moth, and Other Essays*。要約は Claude
 - Fairbairn, W. R. D. (1943/1952). The Repression and the Return of Bad Objects. [*Psychoanalytic Studies of the Personality*](https://doi.org/10.4324/9780203129449)。引いた所：pp.64–67
 - Gilbert, P., McEwan, K., Matos, M., & Rivis, A. (2011). [Fears of compassion: Development of three self-report measures](https://self-compassion.org/wp-content/uploads/publications/fears-of-compassion-1.pdf). *Psychology and Psychotherapy: Theory, Research and Practice*, 84, 239–255. [DOI 10.1348/147608310X526511](https://doi.org/10.1348/147608310X526511)。引いた所：要旨、pp.241–243
-- Zabelina, D. L., & Robinson, M. D. (2010). [Don't Be So Hard on Yourself: Self-Compassion Facilitates Creative Originality Among Self-Judgmental Individuals](https://doi.org/10.1080/10400419.2010.503538). *Creativity Research Journal*, 22(3), 288–293（要旨だけ）
-- Warshaw, R. (2018). [Redeeming Procrastination: Self-Compassion and Creativity](https://repository.upenn.edu/wharton_research_scholars/166)（ペンシルベニア大学の卒業論文）。引いた所：方法、結果、考察
 
 </details>
-
 
 <!--UML:constraint 読み替えの表を、人の心を言い当てるものと読まない-->
 
