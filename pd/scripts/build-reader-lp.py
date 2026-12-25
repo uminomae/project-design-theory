@@ -110,6 +110,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 注意という語の概念ページ（2026-12-26）。意識の入り口で何が起きているかを芯に置く
+        ROOT / "knowledge/research/attention/READER-attention.md",
+        ROOT / "scripts/reader-attention-template.html",
+        ROOT / "reader/attention.html",
+        "flow",
+    ),
+    (
         # 判断力という語の概念ページ（2026-12-26）。意思決定とデザインの別の言い方として置く
         ROOT / "knowledge/research/judgment/READER-judgment.md",
         ROOT / "scripts/reader-judgment-template.html",

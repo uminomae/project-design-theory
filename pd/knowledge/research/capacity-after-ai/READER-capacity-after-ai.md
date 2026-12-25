@@ -170,24 +170,10 @@ AI で確かめる手間が下がるとしても、何を確かめに回すか�
 
 ### 注意は、思考の手前にあるのかもしれない
 
-ハーバート・サイモンは 1971 年に、情報が豊かになると、情報が消費するもの、つまり受け手の注意が乏しくなる、と書きました。スマートフォンの通知が増えるほど、どの通知にも気が向かなくなるのと同じ形です。最後まで残る資源は、注意なのかもしれません。では、注意は、思考の量の一つなのでしょうか。pjdhiro は、次のように問うています。
+ハーバート・サイモンは 1971 年に、情報が豊かになると、受け手の注意が乏しくなる、と書きました。AI が答えを増やすほど、どれに目を留めるかが先に問われそうです。
 
-<strong>pjdhiro の問い：</strong>注意は思考なのだろうか？ 意識とは、を考えるとき、意識のゲートを抜けた直後の信号を、意と定義したかった。意思や意義や価値などになる前の、注意のような信号。
-
-サイモンは、組織が情報を処理して決める話の中で、注意を扱っています。その枠では、注意は考えるための資源の側に置かれます。
-
-注意と意識の関係を扱う研究には、注意を、何を意識にもたらすかを選ぶ働きとして書くものがあります。たとえば Anderson ら（2011）は、注意が、感覚の入力のどの面を気づきにもたらすかを選ぶ、という前提から実験を組んでいます。Hohwy（2012）は、どの内容が意識に上るかを注意と知覚が合わせて決める、と見たうえで、注意を、入ってくる信号をどれだけ確かなものとして扱うかを調える働きと見ています。Hohwy は、雑音に比べていちばん強い信号でも意識に上るとは限らないと書き、注意の無い意識もありうると論じています。
-
-このページの仮説として、研究が注意として描く働きの中に、pjdhiro が意と呼びたい信号の面も見つかるかもしれない、と置きます。そうだとすると、注意は、考える働きと、考える前に何かに向く働きにまたがっていることになります。AI の時代に乏しくなる資源は、思考の量だけでなく、その手前の心の側にもあるのかもしれません。
+では、注意は、思考の量の一つなのでしょうか。考えるときには、対象に心が向いています。けれども、物音に引かれるときのように、考える前に向くこともあります。AI の時代に乏しくなる資源は、思考の量だけでなく、その手前にもあるのかもしれません。注意が意識の入り口でどう働くかと、サイモンの書誌は「[注意とは](attention.html)」にあります。
 <!--UML:attr 注意 | 考える働きと向く働きにまたがる（仮説）-->
-
-<details><summary>出典</summary>
-
-- Simon, H. A. (1971). Designing Organizations for an Information-Rich World. In M. Greenberger (Ed.), *Computers, Communications, and the Public Interest*. Johns Hopkins Press. 鍵の文は pp.40–41 の「a wealth of information creates a poverty of attention」。本文は、カーネギーメロン大学図書館の Herbert Simon の文書の電子コレクションにある写し（[Internet Archive の記録](https://web.archive.org/web/20150722072757/http://digitalcollections.library.cmu.edu/awweb/awarchive?type=file&item=33748)）で読みました。
-- Hohwy, J. (2012). Attention and conscious perception in the hypothesis testing brain. *Frontiers in Psychology*, 3, 96. [DOI](https://doi.org/10.3389/fpsyg.2012.00096)（出版社の PDF・CC BY-NC 3.0）。注意は「the optimization of precision expectations」（p.1）。注意の無い意識と、意識の無い注意を両方扱う段は p.5、信号対雑音比がいちばん高いもの（「what has the highest signal to noise ratio」）が意識に上ることは保証されない、という段は p.6。どの内容が意識に上るかを注意と知覚が合わせて決める、という見方は序論（p.1）。
-- Anderson, B. A., Laurent, P. A., & Yantis, S. (2011). Value-driven attentional capture. *PNAS*, 108(25), 10367–10371. [DOI](https://doi.org/10.1073/pnas.1104047108)（[PMC3121816](https://pmc.ncbi.nlm.nih.gov/articles/PMC3121816/) の出版社の版で読んだ）。注意が、感覚の入力のどの面を「awareness」にもたらすかを選ぶ、という文は要旨の一文目（p.10367）。
-
-</details>
 
 ### 心の量
 

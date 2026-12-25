@@ -4793,6 +4793,27 @@
       "zoom_title": "受容の読み替えの図"
     },
     {
+      "id": "attention-definition",
+      "page": "attention",
+      "anchor": "READER-attention.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "注意を一つのクラスとして、向き方・言われ方と、意識・思考・信号への線を一枚で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-attention.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-attention-definition.svg",
+      "alt": "注意のクラス図。一旦の定義は、いくつもあるものの中から、あるものへ心が向くこと。辞書の定義、向き方、保ち方、意識・思考・信号・止観・メタ認知・判断力との関わりを並べる",
+      "caption": "注意を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-26",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "注意のクラス図"
+    },
+    {
       "id": "judgment-definition",
       "page": "judgment",
       "anchor": "READER-judgment.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",

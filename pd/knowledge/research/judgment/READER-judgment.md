@@ -166,6 +166,7 @@
 
 - 信号が流れる：[信号とは](signal.html)
 - 生き延びられるか、つながっていられるかを見込む：[生存と信頼の信号とは](survival-trust-signals.html)
+- 心が、あるものへ向く：[注意とは](attention.html)
 - 湧いた感情を受けて、変える：[感情処理とは](emotional-processing.html)
 - 込み入った心の動きから、感じ取る：[価値とは](value.html)
 - 自分の見方を、対象として見る：[メタ認知とは](metacognition.html)
