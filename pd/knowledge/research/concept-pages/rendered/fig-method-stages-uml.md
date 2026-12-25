@@ -14,62 +14,102 @@
 <p class="fig-title"><b>メンバーに合わせた進め方のデザインを、一つのクラスとして描いた図</b> <a class="info-i" href="#fig-method-stages-uml-props" aria-label="メンバーに合わせた進め方のデザインを、一つのクラスとして描いた図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-method-stages-uml" data-zoom data-zoom-title="メンバーに合わせた進め方のデザインを、一つのクラスとして描いた図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 630" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="メンバーに合わせた進め方のデザインを、一つのクラスとして描いた図。行う人は、プロジェクトをデザインする人。操作は三つで、章の順に番号が付く。1. 進め方の部品を、段階の記述から組む（区切りの長さ・計画の置き方・決まりの示し方・決め方・不安への手当て・振り返りの六つに向ける）、2. 面ごとに混ぜて組む（先の時間の見え方・決まりとの付き合い方・不安の出方）、3. 環境の見立てと合わせる（環境の見立て）。左に、本文が指すページが並ぶ。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 770" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="メンバーに合わせた進め方のデザインを、一つのクラスとして描いた図。行う人は、プロジェクトをデザインする人。操作は三つで、章の順に番号が付く。1. 進め方の部品を、段階の記述から組む（区切りの長さ・計画の置き方・決まりの示し方・決め方・不安への手当て・振り返りの六つに向ける）、2. 面ごとに混ぜて組む（先の時間の見え方・決まりとの付き合い方・不安の出方）、3. 環境の見立てと合わせる（環境の見立て）。左に、本文が指すページが並ぶ。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="30" y="174" font-size="17" fill="#64748b">本文が指すページ 10 枚</text>
-<rect x="30" y="190" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="213" font-size="15" fill="#0f172a">自我の発達段階とは</text>
-<rect x="30" y="230" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="253" font-size="15" fill="#0f172a">プロジェクトとは</text>
-<rect x="30" y="270" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="293" font-size="15" fill="#0f172a">アジャイルとは</text>
-<rect x="30" y="310" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="333" font-size="15" fill="#0f172a">不安とは</text>
-<rect x="30" y="350" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="373" font-size="15" fill="#0f172a">会議とは</text>
-<rect x="30" y="390" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="413" font-size="15" fill="#0f172a">計画とは</text>
-<rect x="30" y="430" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="453" font-size="15" fill="#0f172a">クック＝グロイターの段階の記述</text>
-<rect x="30" y="470" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="493" font-size="15" fill="#0f172a">時間とは</text>
-<rect x="30" y="510" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="533" font-size="15" fill="#0f172a">プロジェクト手法の適用条件</text>
-<rect x="30" y="550" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="573" font-size="15" fill="#0f172a">プロジェクトの進め方をデザインする</text>
-<path d="M600,357.0 C505,357.0 537,287.0 442,287.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
-<path d="M442,287.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,282.0 L330,287.0 L342,292.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="282.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
-<path d="M600,357.0 C505,357.0 537,327.0 442,327.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
-<path d="M442,327.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,322.0 L330,327.0 L342,332.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="322.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
-<path d="M600,357.0 C505,357.0 537,367.0 442,367.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
-<path d="M442,367.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,362.0 L330,367.0 L342,372.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="362.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
-<path d="M600,357.0 C505,357.0 537,407.0 442,407.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
-<path d="M442,407.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,402.0 L330,407.0 L342,412.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="402.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
-<path d="M600,357.0 C505,357.0 537,447.0 442,447.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
-<path d="M442,447.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,442.0 L330,447.0 L342,452.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="442.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
-<path d="M600,357.0 C505,357.0 537,487.0 442,487.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
-<path d="M442,487.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,482.0 L330,487.0 L342,492.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="482.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
-<path d="M600,357.0 C505,357.0 537,527.0 442,527.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
-<path d="M600,425.0 C505,425.0 537,527.0 442,527.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
-<path d="M442,527.0 H330" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,522.0 L330,527.0 L342,532.0" fill="none" stroke="#475569" stroke-width="1.5"/><circle cx="442" cy="527.0" r="3.5" fill="#475569"/><text x="390.0" y="522.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
-<path d="M600,357.0 C505,357.0 537,567.0 442,567.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
-<path d="M600,470.0 C505,470.0 537,567.0 442,567.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/>
-<path d="M442,567.0 H330" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,562.0 L330,567.0 L342,572.0" fill="none" stroke="#475569" stroke-width="1.5"/><circle cx="442" cy="567.0" r="3.5" fill="#475569"/><text x="390.0" y="562.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
-<path d="M600,308.0 C490,308.0 502,207.0 442,207.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
-<path d="M600,308.0 C490,308.0 502,247.0 442,247.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
-<rect x="600" y="280.0" width="640" height="220" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="920.0" y="316.0" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">メンバーに合わせた進め方のデザイン</text><line x1="600" y1="332.0" x2="1240" y2="332.0" stroke="#334155" stroke-width="2"/>
-<rect x="600" y="346.0" width="6" height="22" fill="#1d4ed8"/>
-<text x="616" y="363.0" font-size="15" fill="#0f172a">1. 進め方の部品を、段階の記述から組む(区切りの長さ, 計画の置き方,</text>
-<text x="634" y="386.0" font-size="15" fill="#0f172a">決まりの示し方, 決め方, 不安への手当て, 振り返り)</text>
-<rect x="600" y="414.0" width="6" height="22" fill="#c2410c"/>
-<text x="616" y="431.0" font-size="16" fill="#0f172a">2. 面ごとに混ぜて組む(先の時間の見え方, 決まりとの付き合い方, 不安の出方)</text>
-<rect x="600" y="459.0" width="6" height="22" fill="#15803d"/>
-<text x="616" y="476.0" font-size="18" fill="#0f172a">3. 環境の見立てと合わせる(環境の見立て)</text>
+<a class="uml-link" href="developmental-stages.html" aria-label="「自我の発達段階とは」のページへ"><title>「自我の発達段階とは」のページへ</title>
+<rect x="30" y="190" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="219" font-size="15" fill="#0f172a">自我の発達段階とは</text>
+<path transform="translate(310 194) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="project.html" aria-label="「プロジェクトとは」のページへ"><title>「プロジェクトとは」のページへ</title>
+<rect x="30" y="244" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="273" font-size="15" fill="#0f172a">プロジェクトとは</text>
+<path transform="translate(310 248) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="agile.html" aria-label="「アジャイルとは」のページへ"><title>「アジャイルとは」のページへ</title>
+<rect x="30" y="298" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="327" font-size="15" fill="#0f172a">アジャイルとは</text>
+<path transform="translate(310 302) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="anxiety.html" aria-label="「不安とは」のページへ"><title>「不安とは」のページへ</title>
+<rect x="30" y="352" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="381" font-size="15" fill="#0f172a">不安とは</text>
+<path transform="translate(310 356) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="meeting.html" aria-label="「会議とは」のページへ"><title>「会議とは」のページへ</title>
+<rect x="30" y="406" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="435" font-size="15" fill="#0f172a">会議とは</text>
+<path transform="translate(310 410) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="plan.html" aria-label="「計画とは」のページへ"><title>「計画とは」のページへ</title>
+<rect x="30" y="460" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="489" font-size="15" fill="#0f172a">計画とは</text>
+<path transform="translate(310 464) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="stage-descriptions.html" aria-label="「クック＝グロイターの段階の記述」のページへ"><title>「クック＝グロイターの段階の記述」のページへ</title>
+<rect x="30" y="514" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="543" font-size="15" fill="#0f172a">クック＝グロイターの段階の記述</text>
+<path transform="translate(310 518) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="time.html" aria-label="「時間とは」のページへ"><title>「時間とは」のページへ</title>
+<rect x="30" y="568" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="597" font-size="15" fill="#0f172a">時間とは</text>
+<path transform="translate(310 572) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="method-conditions.html" aria-label="「プロジェクト手法の適用条件」のページへ"><title>「プロジェクト手法の適用条件」のページへ</title>
+<rect x="30" y="622" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="651" font-size="15" fill="#0f172a">プロジェクト手法の適用条件</text>
+<path transform="translate(310 626) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="method-design.html" aria-label="「プロジェクトの進め方をデザインする」のページへ"><title>「プロジェクトの進め方をデザインする」のページへ</title>
+<rect x="30" y="676" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="705" font-size="15" fill="#0f172a">プロジェクトの進め方をデザインする</text>
+<path transform="translate(310 680) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<path d="M600,424.0 C505,424.0 537,321.0 442,321.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,321.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,316.0 L330,321.0 L342,326.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="316.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,424.0 C505,424.0 537,375.0 442,375.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,375.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,370.0 L330,375.0 L342,380.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="370.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,424.0 C505,424.0 537,429.0 442,429.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,429.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,424.0 L330,429.0 L342,434.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="424.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,424.0 C505,424.0 537,483.0 442,483.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,483.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,478.0 L330,483.0 L342,488.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="478.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,424.0 C505,424.0 537,537.0 442,537.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,537.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,532.0 L330,537.0 L342,542.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="532.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,424.0 C505,424.0 537,591.0 442,591.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,591.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,586.0 L330,591.0 L342,596.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="586.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,424.0 C505,424.0 537,645.0 442,645.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M600,494.0 C505,494.0 537,645.0 442,645.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,645.0 H330" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,640.0 L330,645.0 L342,650.0" fill="none" stroke="#475569" stroke-width="1.5"/><circle cx="442" cy="645.0" r="3.5" fill="#475569"/><text x="390.0" y="640.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,424.0 C505,424.0 537,699.0 442,699.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M600,541.0 C505,541.0 537,699.0 442,699.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,699.0 H330" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,694.0 L330,699.0 L342,704.0" fill="none" stroke="#475569" stroke-width="1.5"/><circle cx="442" cy="699.0" r="3.5" fill="#475569"/><text x="390.0" y="694.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,375.0 C490,375.0 502,213.0 442,213.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,375.0 C490,375.0 502,267.0 442,267.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<rect x="600" y="347.0" width="640" height="226" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="920.0" y="383.0" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">メンバーに合わせた進め方のデザイン</text>
+<line x1="600" y1="399.0" x2="1240" y2="399.0" stroke="#334155" stroke-width="2"/>
+<rect x="600" y="413.0" width="6" height="22" fill="#1d4ed8"/>
+<a class="uml-link" href="#進め方の部品を段階の記述から組む" aria-label="「1. 進め方の部品を、段階の記述から組む」の章へ"><title>「1. 進め方の部品を、段階の記述から組む」の章へ</title>
+<rect class="uml-link__hit" x="607" y="403.0" width="626" height="69" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="616" y="430.0" font-size="15" fill="#0f172a">1. 進め方の部品を、段階の記述から組む(区切りの長さ, 計画の置き方,</text>
+<text class="uml-link__name" x="634" y="453.0" font-size="15" fill="#0f172a">決まりの示し方, 決め方, 不安への手当て, 振り返り)</text>
+</a>
+<rect x="600" y="483.0" width="6" height="22" fill="#c2410c"/>
+<a class="uml-link" href="#面ごとに混ぜて組む" aria-label="「2. 面ごとに混ぜて組む」の章へ"><title>「2. 面ごとに混ぜて組む」の章へ</title>
+<rect class="uml-link__hit" x="607" y="473.0" width="626" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="616" y="500.0" font-size="16" fill="#0f172a">2. 面ごとに混ぜて組む(先の時間の見え方, 決まりとの付き合い方, 不安の出方)</text>
+</a>
+<rect x="600" y="530.0" width="6" height="22" fill="#15803d"/>
+<a class="uml-link" href="#環境の見立てと合わせる" aria-label="「3. 環境の見立てと合わせる」の章へ"><title>「3. 環境の見立てと合わせる」の章へ</title>
+<rect class="uml-link__hit" x="607" y="520.0" width="626" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="616" y="547.0" font-size="18" fill="#0f172a">3. 環境の見立てと合わせる(環境の見立て)</text>
+</a>
 <g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="920.0" cy="24" r="11"/><path d="M920.0,35 V64 M900.0,46 H940.0 M920.0,64 L905.0,86 M920.0,64 L935.0,86"/></g>
 <text x="920.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">プロジェクトをデザインする人</text>
-<path d="M920.0,120 V278.0 M914.0,267.0 L920.0,278.0 L926.0,267.0" fill="none" stroke="#0f766e" stroke-width="1.6"/>
-<text x="934.0" y="206.0" font-size="15" fill="#0f766e">行う</text>
+<path d="M920.0,120 V345.0 M914.0,334.0 L920.0,345.0 L926.0,334.0" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<text x="934.0" y="239.5" font-size="15" fill="#0f766e">行う</text>
 </svg>
 <figcaption>三つのやり方と、向ける先（印と章から描いた図）</figcaption>
 </figure>

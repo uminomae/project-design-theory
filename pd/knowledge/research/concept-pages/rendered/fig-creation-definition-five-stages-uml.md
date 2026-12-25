@@ -24,29 +24,45 @@
 <text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">もとの定義()</text>
 <path d="M600.0,220 L600.0,542.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
 <path d="M540.0,302.0 L600.0,302.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#波間の渦のように立ち上がる創造" aria-label="「波間の渦のように立ち上がる創造」の章へ"><title>「波間の渦のように立ち上がる創造」の章へ</title>
 <rect x="210.0" y="274" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="375.0" y="309" font-size="18" text-anchor="middle" fill="#0f172a">波間の渦のように立ち上がる創造</text>
+<text class="uml-link__name" x="375.0" y="309" font-size="18" text-anchor="middle" fill="#0f172a">波間の渦のように立ち上がる創造</text>
+</a>
 <path d="M660.0,302.0 L600.0,302.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#宇宙の始まりから連なる創造" aria-label="「宇宙の始まりから連なる創造」の章へ"><title>「宇宙の始まりから連なる創造」の章へ</title>
 <rect x="660.0" y="274" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="825.0" y="309" font-size="18" text-anchor="middle" fill="#0f172a">宇宙の始まりから連なる創造</text>
+<text class="uml-link__name" x="825.0" y="309" font-size="18" text-anchor="middle" fill="#0f172a">宇宙の始まりから連なる創造</text>
+</a>
 <path d="M540.0,382.0 L600.0,382.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#独創と有効の見込みを探る創造" aria-label="「独創と有効の見込みを探る創造」の章へ"><title>「独創と有効の見込みを探る創造」の章へ</title>
 <rect x="210.0" y="354" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="375.0" y="389" font-size="18" text-anchor="middle" fill="#0f172a">独創と有効の見込みを探る創造</text>
+<text class="uml-link__name" x="375.0" y="389" font-size="18" text-anchor="middle" fill="#0f172a">独創と有効の見込みを探る創造</text>
+</a>
 <path d="M660.0,382.0 L600.0,382.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#学ぶ本人に意味のある創造" aria-label="「学ぶ本人に意味のある創造」の章へ"><title>「学ぶ本人に意味のある創造」の章へ</title>
 <rect x="660.0" y="354" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="825.0" y="389" font-size="18" text-anchor="middle" fill="#0f172a">学ぶ本人に意味のある創造</text>
+<text class="uml-link__name" x="825.0" y="389" font-size="18" text-anchor="middle" fill="#0f172a">学ぶ本人に意味のある創造</text>
+</a>
 <path d="M540.0,462.0 L600.0,462.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#人と素材の関わりから現れる創造" aria-label="「人と素材の関わりから現れる創造」の章へ"><title>「人と素材の関わりから現れる創造」の章へ</title>
 <rect x="210.0" y="434" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="375.0" y="469" font-size="18" text-anchor="middle" fill="#0f172a">人と素材の関わりから現れる創造</text>
+<text class="uml-link__name" x="375.0" y="469" font-size="18" text-anchor="middle" fill="#0f172a">人と素材の関わりから現れる創造</text>
+</a>
 <path d="M660.0,462.0 L600.0,462.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#新しく満足をもたらす創造" aria-label="「新しく満足をもたらす創造」の章へ"><title>「新しく満足をもたらす創造」の章へ</title>
 <rect x="660.0" y="434" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="825.0" y="469" font-size="18" text-anchor="middle" fill="#0f172a">新しく満足をもたらす創造</text>
+<text class="uml-link__name" x="825.0" y="469" font-size="18" text-anchor="middle" fill="#0f172a">新しく満足をもたらす創造</text>
+</a>
 <path d="M540.0,542.0 L600.0,542.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#独創と有効がそろった創造" aria-label="「独創と有効がそろった創造」の章へ"><title>「独創と有効がそろった創造」の章へ</title>
 <rect x="210.0" y="514" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="375.0" y="549" font-size="18" text-anchor="middle" fill="#0f172a">独創と有効がそろった創造</text>
+<text class="uml-link__name" x="375.0" y="549" font-size="18" text-anchor="middle" fill="#0f172a">独創と有効がそろった創造</text>
+</a>
 <path d="M660.0,542.0 L600.0,542.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#集団が受け入れた創造" aria-label="「集団が受け入れた創造」の章へ"><title>「集団が受け入れた創造」の章へ</title>
 <rect x="660.0" y="514" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="825.0" y="549" font-size="18" text-anchor="middle" fill="#0f172a">集団が受け入れた創造</text>
+<text class="uml-link__name" x="825.0" y="549" font-size="18" text-anchor="middle" fill="#0f172a">集団が受け入れた創造</text>
+</a>
 <path d="M590.0,220 L600.0,204 L610.0,220 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
 <text x="600.0" y="614" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、それぞれの見方の章</text>
 </svg>

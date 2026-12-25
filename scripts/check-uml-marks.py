@@ -46,8 +46,12 @@
    あるか、番号と部品が欠けていないか、図と表が今のモデルから作ったものと同じか。« » の語が UML のキーワードか、
    宣言したステレオタイプ（site-about/uml-profile.json・§8.11）で、宣言した相手にだけ付いているか。
 
+16. 図の箱のリンク（§8.11・2026-12-25）：やり方・アダプタ・テストコード・記録の図に、箱のリンクが一つも無ければ止める。
+   公開のページに置いた図のリンク（a.uml-link）の行き先のページと、章の id が、実際にあるか。
+
 見るのは uml_pages.files() の原稿（pd/knowledge/ の下の READER-*.md は、まだ add していない新しいものも）。
 """
+import html
 import json
 import posixpath
 import re
@@ -221,13 +225,15 @@ def main():
         if f"<!--FIGURE:{fid}-->" not in md:
             errs.append(f"{rel}：<!--FIGURE:{fid}--> の印が無い")
         try:
-            svg = uml_form_marks.draw_page(md, page if page in uml_pages.SPECIAL else None)
+            svg = uml_form_marks.draw_page(md, f.get("page"))
         except ValueError as e:
             errs.append(f"{rel}：印から図を描けない：{e}")
             continue
         img = PD / f["image"].removeprefix("../")
         if not img.exists() or img.read_text(encoding="utf-8") != svg:
             errs.append(f"{rel}：{img.relative_to(REPO)} が今の印と表・章から描いた図と違う。直し方：python3 pd/scripts/build-reader-lp.py")
+        if 'class="uml-link"' not in svg:
+            errs.append(f"{rel}：図 {fid} の箱に、リンクが一つも無い（§8.11）")
 
     # つながりの落ち（13）とフル版（14）
     concepts = {}
@@ -340,6 +346,7 @@ def main():
     scope, lack = scope_notes(classes, marked)
     notes += scope
     errs += lack
+    errs += dead_links()
     notes += map_notes()
 
     if errs:
@@ -421,6 +428,32 @@ def scope_notes(classes, marked):
 
 SITE = "https://uminomae.github.io/project-design-theory/"
 TOPS = ("cs", "as", "ks", "blog")
+
+
+def dead_links():
+    """公開のページに置いた図の箱のリンク（a.uml-link）のうち、行き先のファイルか章の id が無いもの（16）"""
+    ls = subprocess.run(["git", "ls-files", "--cached", "--others", "--exclude-standard", "*.html"],
+                        cwd=REPO, capture_output=True, text=True, check=True).stdout.split()
+    ids, out = {}, []
+
+    def has(p, a):
+        if p not in ids:
+            f = REPO / p
+            ids[p] = set(re.findall(r'\bid="([^"]+)"', f.read_text(encoding="utf-8"))) if f.is_file() else None
+        return ids[p] is not None and (not a or a in ids[p])
+    for x in ls:
+        if x.split("/")[0] not in ("pd",) + TOPS or x.endswith("-template.html") or not (REPO / x).is_file():
+            continue
+        h = (REPO / x).read_text(encoding="utf-8")
+        base = x.removeprefix("pd/")
+        for href in sorted(set(re.findall(r'<a class="uml-link" href="([^"]+)"', h))):
+            to, _, a = html.unescape(href).partition("#")
+            if to.startswith("http"):
+                continue
+            sp = posixpath.normpath(posixpath.join(posixpath.dirname(base), to)) + ("/" if to.endswith("/") or to in (".", "..") else "") if to else base
+            if not has(_repo_path("" if sp in (".", "./") else sp), a):
+                out.append(f"{x}：図の箱のリンク {html.unescape(href)} の行き先が無い（§8.11）")
+    return out
 
 
 def _repo_path(sp):

@@ -309,6 +309,74 @@ def names_in(n, title):
     return name_rank(n, title) is not None
 
 
+class Chapters:
+    """図の箱から、同じページの章へ飛ぶ行き先を引く（やり方・アダプタ・テストコード・記録の図・2026-12-25）。
+    章の id は sections() と同じもの。題は、頭の番号・リンク・強調を外して照らす"""
+
+    def __init__(self, md):
+        self.secs = [(i, self.norm(t), k) for i, t, k in sections(md)]
+        self.lines = md.splitlines()
+
+    @staticmethod
+    def norm(t):
+        return re.sub(r"^[0-9]+　", "", plain_title(re.sub(r"\s*\{#[^{}]+\}$", "", t))).strip()
+
+    def line(self, mark):
+        """印（文字列）のある行の番号"""
+        return next((i for i, ln in enumerate(self.lines) if mark in ln), 0)
+
+    def at(self, i):
+        """i 行目を持つ章。冒頭（どの章よりも前）なら None"""
+        h = [k for j, _, k in self.secs if j < i]
+        return "#" + h[-1] if h else None
+
+    def holds(self, text, start=0):
+        """start 行目からあとで、text を含む最初の行の章。無ければ None"""
+        i = next((j for j, ln in enumerate(self.lines) if j >= start and text in ln), None)
+        return None if i is None else self.at(i)
+
+    def named(self, title, start=0, heads=()):
+        """start 行目からあとで、題が title そのものか、title に heads のどれかが続く章 (行, 行き先)。無ければ (start, None)"""
+        t = self.norm(title)
+        ok = lambda x: x == t or any(x.startswith(t + h) for h in heads)
+        return next(((j, "#" + k) for j, x, k in self.secs if j >= start and ok(x)), (start, None))
+
+
+def here_url(page):
+    """ページの公開の URL。/ を含まない名は reader/ を先に、無ければ同じ名のページが一つだけならそれ（AI 協働の棚など）"""
+    _, url_of = page_index()
+    sp = site_path(page)
+    same = [u for k, u in url_of.items() if posixpath.basename(k) == posixpath.basename(sp)]
+    return url_of.get(sp) or (same[0] if len(same) == 1 else None)
+
+
+@functools.lru_cache(maxsize=1)
+def _interface_index():
+    import uml_pages
+    out = {}
+    for p in uml_pages.files():
+        m = re.search(r"<!--UML:interface (.+?)-->", uml_pages.text_of(p))
+        if m:
+            out.setdefault(m[1].strip(), []).append(uml_pages.slug_of(p))
+    return out
+
+
+def interface_page(name, page):
+    """約束の名を置いたアダプタのページへの道。二枚以上か、無ければ None"""
+    at = _interface_index().get(name, [])
+    return page_rel(page, here_url(at[0])) if len(at) == 1 else None
+
+
+def class_page(name, page):
+    """クラスの名を形にするページへの道。自分自身か、無ければ None"""
+    return page_rel(page, page_index()[0].get(name))
+
+
+def page_rel(page, url):
+    here = here_url(page) if page else None
+    return rel_url(here, url) if here and url and url != here else None
+
+
 def links(md, page):
     """箱ごとの行き先。{"page": {名: href}, "attr": {名: #id}, "sub": {名: #id}, "iface": {名: #id}, "miss": [名…]}"""
     idx, url_of = page_index()
@@ -366,12 +434,21 @@ def links(md, page):
     return out
 
 
+LONG = 10  # 名に続く字は、この字数から青くしない（箱の中が青ばかりになるため・2026-12-25）
+
+
+def blue(text, n, name=1):
+    """青くする字の番号の並び。名（name 番目）はいつも。それに続く n 行の字 text は、LONG 字より短いときだけ"""
+    return [name, *range(name + 1, name + 1 + n)] if len(text) < LONG else [name]
+
+
 def wrap(href, label, parts, name=1):
-    """箱を <a> で包む。label は読み上げと hover の題（<title>）。parts の name 番目の text（名の行）に、リンクの字の色の印を付ける（下線は実例の書き方なので使わない）"""
+    """箱を <a> で包む。label は読み上げと hover の題（<title>）。parts の name 番目（いくつかあれば並び）の text に、リンクの字の色の印を付ける（下線は実例の書き方なので使わない）"""
     if not href:
         return parts
     parts = list(parts)
-    parts[name] = parts[name].replace("<text ", '<text class="uml-link__name" ', 1)
+    for n in (name,) if isinstance(name, int) else name:
+        parts[n] = parts[n].replace("<text ", '<text class="uml-link__name" ', 1)
     return [f'<a class="uml-link" href="{esc(href)}" aria-label="{esc(label)}"><title>{esc(label)}</title>'] + parts + ["</a>"]
 
 

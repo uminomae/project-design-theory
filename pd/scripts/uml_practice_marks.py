@@ -44,7 +44,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from uml_class_marks import LINES, ems  # noqa: E402  線の色は、どの図も一か所から取る
+from uml_class_marks import LINES, Chapters, class_page, ems, page_mark, wrap  # noqa: E402  線の色・リンクの部品は、どの図も一か所から取る
 
 MARK = re.compile(r"<!--UML:operations (.+?)-->")
 ON = re.compile(r"<!--UML:on (.+?)-->")
@@ -102,7 +102,7 @@ def parse(md):
                 tt = re.search(r"<title>([^<|]+)", page.read_text(encoding="utf-8"))
                 if tt:
                     titles[p] = tt.group(1).strip()
-    ops, on = [], {}
+    ops, on, heads = [], {}, {}  # heads：操作の名 → 章の見出し
     whole = set()
     secs = []
     for sec in re.split(r"\n## ", md)[1:]:
@@ -136,6 +136,7 @@ def parse(md):
             name = ("" if free else f"{len(ops) + 1}. ") + re.sub(r"^pjdhiro は、", "", head.split(" — ")[0].strip())
             guide = CARD.findall(sec) + SEE.findall(sec)
             ops.append((name, 0, {"use": set(), "assoc": {p for p, _ in guide} | (set(LINK.findall(sec)) | set(HREF.findall(sec)) if wide else set())}))
+            heads[name] = head
             titles.update((p, re.split(r" — |：", t)[0].strip()) for p, t in guide)
             a, _, b = (x.strip() for x in o[0].partition("|"))
             on[name] = (a, b)
@@ -154,13 +155,14 @@ def parse(md):
             links["assoc"] |= (set(LINK.findall(sec)) | set(HREF.findall(sec))) - links["use"]
         # 章の番号（「1　」）は操作の名に入れない（2026-12-20）
         ops.append((re.sub(r"^\d+[　 ]+", "", head.split(" — ")[0].strip()), len(rows), links))
+        heads[ops[-1][0]] = head
         if o:
             a, _, b = (x.strip() for x in o[0].partition("|"))
             on[ops[-1][0]] = (a, b)
     if ops and (bool(who) != bool(on) or (on and len(on) != len(ops))):
         raise ValueError("行う人を書くなら、操作になる表の章のすべてに on の印が要る（on だけも置けない）")
     if not ops:
-        ops = steps(md)  # 番号の節の手順：行う人だけを書ける（on のある章は、上で操作として読まれている）
+        ops = steps(md, heads)  # 番号の節の手順：行う人だけを書ける（on のある章は、上で操作として読まれている）
     if not ops:
         raise ValueError("表を持つ章も、章「手順」の番号の節も無い")
     by_head = by_head and bool(on)
@@ -182,7 +184,17 @@ def parse(md):
     if len(actors(who)) > 1 and any(b for _, b in on.values()):
         raise ValueError("行う人が二人のページでは、on の二つ目の欄（見る人と同じ）を書けない")
     flow, back, outs = flow_marks(md, ops)
-    return {"class": owner, "own": bool(own), "by_head": by_head, "free": bool(free), "wide": bool(wide), "whole": sorted(whole), "ops": ops, "titles": titles, "who": who, "on": on, "flow": flow, "back": back, "out": outs}
+    return {"class": owner, "own": bool(own), "by_head": by_head, "free": bool(free), "wide": bool(wide), "whole": sorted(whole), "ops": ops, "titles": titles, "who": who, "on": on, "flow": flow, "back": back, "out": outs, "heads": heads}
+
+
+def places(md, page=None):
+    """図の箱の行き先（2026-12-25）：{"ops": {操作の名: 章}, "pages": {ページの名: 道}, "class": クラスを形にするページ}"""
+    m, c = parse(md), Chapters(md)
+    pages = {}
+    for href, p in re.findall(r"""(?:\]\(|<a [^>]*href=")((?:\.\./(?:[a-z0-9-]+/)*)?([a-z0-9-]+)\.html)""", md):
+        pages.setdefault(p, href)
+    return {"ops": {n: c.named(h)[1] for n, h in m["heads"].items()}, "pages": pages,
+            "class": None if m["own"] else class_page(m["class"], page)}
 
 
 def actors(who):
@@ -222,7 +234,7 @@ def flow_marks(md, ops):
     return c[0], (c[1], int(c[2])) if len(c) == 3 else None, outs
 
 
-def steps(md):
+def steps(md, heads):
     """表の無いやり方のページ：章「## 手順」の中の「### N　名 — …」を、順のある操作として読む（2026-12-21）"""
     ops = []
     sec = next((s for s in re.split(r"\n## ", md)[1:] if s.split("\n", 1)[0].strip().endswith("手順")), None)
@@ -245,6 +257,7 @@ def steps(md):
                     break
         links = {"use": set(), "assoc": set(DEEP.findall(sub)) | set(HREF.findall(sub))}
         ops.append((f"{h.group(1)}. " + h.group(2).split(" — ")[0].strip(), k, links))
+        heads[ops[-1][0]] = head
     return ops
 
 
@@ -265,7 +278,7 @@ def _two_lines(t, fs, room):
     return [t[:cut].rstrip(), t[cut:].strip()]
 
 
-def draw_flow(m):
+def draw_flow(m, L):
     """クラスの箱の中に、操作を順に行う流れ（Activity）を描く（試し 7）。角の丸い箱が操作、角のある箱が渡すもの・脇に置くもの。
     矢はどれも実線（UML 2.5.1 §15.2.4）。一巡は、終わりの前の分岐から、始めの前の合流へ戻す（ひし形・§15.3.4）。
     途中の手順へも戻るときは、その手順の前にも合流を置き、同じ分岐の下から箱の下を通して戻す"""
@@ -277,9 +290,11 @@ def draw_flow(m):
     aw, ow = unit, unit * 0.65
     side = any(m["out"][k][1] for k, _, _ in m["ops"])
     H = 480 if side else 380 if back else 350
+    title = f'<text x="{W / 2}" y="50" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">{e(m["class"])}</text>'
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="{FONT}" role="img">', '<rect width="100%" height="100%" fill="#ffffff"/>',
          f'<rect x="20" y="16" width="{W - 40}" height="{H - 32}" fill="#ffffff" stroke="#334155" stroke-width="2"/>',
-         f'<text x="{W / 2}" y="50" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">{e(m["class"])}</text>',
+         *(wrap(L["class"], f"「{m['class']}」のページへ",
+                [f'<rect class="uml-link__hit" x="26" y="19" width="{W - 52}" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>', title, page_mark(W - 44, 22)]) if L["class"] else [title]),
          f'<line x1="20" y1="68" x2="{W - 20}" y2="68" stroke="#334155" stroke-width="2"/>']
 
     def words(t, x, w, cy, fs, **k):
@@ -315,9 +330,12 @@ def draw_flow(m):
             x += gap + 34
         arrow(x, x + gap)
         x += gap
+        at = len(o)
         o.append(f'<rect x="{x:.1f}" y="{y - ah / 2}" width="{aw:.1f}" height="{ah}" rx="22" fill="#f8fafc" stroke="{navy}" stroke-width="2.2"/>')
         words(name + "()", x, aw, y - 12, 21, fill="#0f172a", font_weight="bold")
+        last = len(o)
         words(f"問い {k}", x, aw, y + 24, 16, fill="#64748b")
+        o[at:] = wrap(L["ops"].get(name), f"「{name}」の章へ", o[at:], name=range(1, last - at))
         if aside:
             ax, by = x + aw / 2, y + ah / 2
             o.append(f'<path d="M{ax:.1f},{by} V{by + 46} M{ax - 6:.1f},{by + 36} L{ax:.1f},{by + 46} L{ax + 6:.1f},{by + 36}" fill="none" stroke="#334155" stroke-width="2"/>'
@@ -389,11 +407,12 @@ def fold(s, fs, room):
     return out + [s]
 
 
-def draw(m):
+def draw(m, L=None):
     """中にクラスと操作、左に考え方のページ、右に頼るやり方のページを並べる。
     操作からは関連を引けない（UML 2.5.1 §11.5.4）ので、依存（破線の矢・§7.7.4）で書く。向ける相手は、操作の引数（§9.6.4）にする（2026-12-23）"""
+    L = L or {"ops": {}, "pages": {}, "class": None}
     if m["flow"]:
-        return draw_flow(m)
+        return draw_flow(m, L)
     e = html.escape
     def order(kind):
         pages = {p for _, _, ln in m["ops"] for p in ln[kind]}
@@ -403,7 +422,7 @@ def draw(m):
     ap += m["whole"]  # 操作でない章が指すページ（クラスの箱から結ぶ）
     if m["by_head"]:
         ap.sort(key=lambda p: (sum(idx[p]) / len(idx[p]) if idx[p] else -1, p))  # 線が交わりにくいように、操作の順に並べる
-    W, top, ph, gap = 1500, 190 if m["who"] else 80, 34, 6
+    W, top, ph, gap = 1500, 190 if m["who"] else 80, 46, 8  # 箱の高さは、拡大の中で 44px になる大きさ
     lw, tag = 330, 112  # 左の箱の右の端と、«つながり» を書く横の線の長さ
     cx = 600 if ap else 330
     cw = (360 if up else 640) if ap else (640 if up else 840)
@@ -419,7 +438,7 @@ def draw(m):
             if len(ls) > 1 or _em(ls[-1]) * fs + 70 > room:
                 ls.append("")
         rows[n] = (ls, fs, k)
-        oh[n] = 22 + 23 * len(ls)
+        oh[n] = 24 + 23 * len(ls)
     same = [f"{m['on'][n][0]}：{m['on'][n][1]}" for n, _, _ in m["ops"] if n in m["on"] and m["on"][n][1]]
     bh = 62 + sum(oh.values())
     H = max(max(len(up), len(ap)) * (ph + gap) + top + 40, top + bh + 40 + 70 * len(same))
@@ -441,8 +460,9 @@ def draw(m):
         for j, p in enumerate(pages):
             y = top + j * (ph + gap)
             pos[p] = y + ph / 2
+            at = len(o)
             o.append(f'<rect x="{x}" y="{y}" width="{w}" height="{ph}" fill="#f8fafc" stroke="{"#2e3a6e" if by_op else ink[p]}" stroke-width="{1.3 if by_op else 1.6}"/>')
-            t, rm, fs = m["titles"].get(p, p), w - 20, 15  # 題は切らない。一行に収まらなければ二行に折る（2026-12-22）
+            t, rm, fs = m["titles"].get(p, p), w - 40, 15  # 題は切らない。一行に収まらなければ二行に折る（2026-12-22）
             ls = [t]
             if _em(t) * fs > rm:
                 fs = 13
@@ -451,7 +471,9 @@ def draw(m):
                     fs -= 1
                     ls = [s for s in _two_lines(t, fs, rm) if s]
             for i, s in enumerate(ls):
-                o.append(f'<text x="{x + 10}" y="{y + (23 if len(ls) == 1 else 15 + 15 * i)}" font-size="{fs}" fill="#0f172a">{e(s)}</text>')
+                o.append(f'<text x="{x + 10}" y="{y + (29 if len(ls) == 1 else 20 + 16 * i)}" font-size="{fs}" fill="#0f172a">{e(s)}</text>')
+            o.append(page_mark(x + w - 20, y + 4))
+            o[at:] = wrap(L["pages"].get(p), f"「{t}」のページへ", o[at:], name=range(1, len(o) - at - 1))
         return pos
     lp, rp = col(ap, 30, lw - 30), col(up, 1170, 300)
     oy, acc = {}, cy + 56
@@ -479,16 +501,22 @@ def draw(m):
         o.append(f'<path d="M{cx},{cy + 28} C{cx - 110},{cy + 28} {lw + tag + 60},{lp[p]} {lw + tag},{lp[p]} H{lw}" fill="none" stroke="{"#64748b" if by_op else ink[p]}" stroke-width="1.4"/>')
     o.append(f'<rect x="{cx}" y="{cy}" width="{cw}" height="{bh}" fill="#ffffff" stroke="#334155" stroke-width="2"/>')
     fs = next((f for f in range(22, 13, -1) if _em(m["class"]) * f <= room), 14)
-    o.append(f'<text x="{cx + cw / 2}" y="{cy + 36}" font-size="{fs}" text-anchor="middle" font-weight="bold" fill="#0f172a">{e(m["class"])}</text>'
-             f'<line x1="{cx}" y1="{cy + 52}" x2="{cx + cw}" y2="{cy + 52}" stroke="#334155" stroke-width="2"/>')
+    top_box = [f'<rect class="uml-link__hit" x="{cx + 4}" y="{cy + 3}" width="{cw - 8}" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>',
+               f'<text x="{cx + cw / 2}" y="{cy + 36}" font-size="{fs}" text-anchor="middle" font-weight="bold" fill="#0f172a">{e(m["class"])}</text>']
+    o += wrap(L["class"], f"「{m['class']}」のページへ", top_box + [page_mark(cx + cw - 22, cy + 5)]) if L["class"] else top_box[1:]
+    o.append(f'<line x1="{cx}" y1="{cy + 52}" x2="{cx + cw}" y2="{cy + 52}" stroke="#334155" stroke-width="2"/>')
     for n, k, ln in m["ops"]:
         ls, fs, _ = rows[n]
         for x, out in ((cx, ln["assoc"]), (cx + cw - 6, ln["use"])):
             if by_op and out:  # 線の出どころに、操作の色の印を置く
                 o.append(f'<rect x="{x}" y="{oy[n] - 11}" width="6" height="22" fill="{ink[n]}"/>')
+        at = len(o)
+        if L["ops"].get(n):
+            o.append(f'<rect class="uml-link__hit" x="{cx + 7}" y="{oy[n] - 21}" width="{cw - 14}" height="{oh[n] - 1}" rx="4" fill="#ffffff" fill-opacity="0"/>')
         for j, line in enumerate(ls):
             tail = f'<tspan fill="#64748b" font-size="15"{" dx=" + chr(34) + "12" + chr(34) if line else ""}>問い {k}</tspan>' if k and j == len(ls) - 1 else ""
             o.append(f'<text x="{cx + 16 + (18 if j else 0)}" y="{oy[n] + 6 + 23 * j}" font-size="{fs}" fill="#0f172a">{e(line)}{tail}</text>')
+        o[at:] = wrap(L["ops"].get(n), f"「{n}」の章へ", o[at:], name=range(1, len(o) - at))
     if m["who"]:
         o += people(m, cx, cw, cy)
     for i, s in enumerate(same):  # 行う人と相手が同じことは、クラスに付く注釈で言う（§7.2.4）

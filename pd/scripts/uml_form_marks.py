@@ -345,14 +345,104 @@ def _t(x, y, s, size=18, anchor="middle", fill=INK, weight=None, deco=None):
     return f'<text x="{x}" y="{y}" font-size="{size}" text-anchor="{anchor}" fill="{fill}"{w}{d}>{_html.escape(s)}</text>'
 
 
+def _row(x, y, w, h, parts):
+    """箱でない行（組の名など）を押せるようにする、透明な帯を敷く（uml_class_marks の性質の行と同じ）"""
+    return [f'<rect class="uml-link__hit" x="{x}" y="{y}" width="{w}" height="{h}" rx="4" fill="#ffffff" fill-opacity="0"/>', *parts]
+
+
+def cell_links(rest):
+    """表の 1 列目（番号だけの列なら 2 列目）の名 → その行に付いたリンク。md の表と HTML の表の両方を読む（2026-12-25）"""
+    out = {}
+    rows = [cells(ln) for ln in rest.split("\n") if ln.startswith("|") and not SEP.match(ln.strip())]
+    rows += [re.findall(r"<t[hd][^>]*>(.*?)</t[hd]>", r, re.S) for r in re.findall(r"<tr>(.*?)</tr>", rest, re.S)]
+    for r in rows:
+        c = next((x for x in r if not plain(x).isdigit()), "")
+        m = re.search(r'\]\(([^)\s]+)\)|<a (?![^>]*class="info-i")[^>]*href="([^"]+)"', c)
+        if m:
+            out.setdefault(re.sub(r"（[^（）]*）$", "", plain(c)).strip(), m[1] or m[2])
+    return out
+
+
+def places(md, page=None):
+    """アダプタ・テストコード・記録の図の、箱ごとの行き先（2026-12-25）。
+    {"top": 約束の箱, "items": [箱か行ごと], "groups": [組ごと], "note": 制約, "conds": 条件, "all": 場合の注釈の全体, "far": top が別のページか}。
+    行き先は、箱の中身を書いた章。章が無ければ、読み取った表のある章。行の名がリンクなら、その行き先"""
+    from uml_class_marks import Chapters, interface_page
+    c = Chapters(md)
+    kind = next(k for k in ("interface", "tests", "results", "instances") if f"<!--UML:{k} " in md)
+    i = c.line(f"<!--UML:{kind} ")
+    out = {"top": None, "items": [], "groups": [], "note": None, "conds": None, "all": None, "far": False}
+    if kind == "interface":
+        a, here = interface(md), c.at(i)
+        own = cell_links(after(md, "interface")) if not a.get("from_docs") else {}
+        out["top"] = here
+        # 見方の章があればそこへ。無ければ（表の一行がそのまま中身）行のリンクか、その表のある章へ
+        out["items"] = [c.named(x, heads=("では",))[1] or own.get(x) or c.holds(f"<b>{_html.escape(x)}</b>", i) or here for x in a["realizations"]]
+        return out
+    if kind == "instances":
+        a = instances(md)
+        if a.get("from_items"):
+            out["items"] = [c.at(i)] * len(a["instances"])
+            return out
+        for g, hs in a.get("groups") or [(None, a["instances"])]:
+            if g:
+                i, to = c.named(g, i)
+                out["groups"].append(to)
+            for h, _ in hs:
+                j, to = c.named(h, i)
+                i = j + 1 if to else i
+                out["items"].append(to)
+        return out
+    a, rest = globals()[kind](md), after(md, kind)
+    out["top"] = interface_page(a["name"], page)
+    out["far"] = bool(out["top"])
+    said = "|" in one(md, kind)
+    first = next((j for j, ln in enumerate(c.lines) if j > i and (ln.startswith("|") or "<table" in ln)), None)
+    table = c.at(first) if first is not None else c.at(i)
+    out["note"] = c.at(i) if said else c.at(c.line("- **気をつけること**")) if a.get("from_items") else c.named(a["constraint"], i)[1]
+    bullet = next((j for j, ln in enumerate(c.lines) if j > i and ln.startswith("- **")), i)
+    out["conds"] = c.at(bullet) if not said else table
+    base = c.at(i) if a.get("from_list") or a.get("from_source") or a.get("from_words") else table
+    if a.get("from_json") or a.get("from_words"):
+        out["items"] = _json_ids(a.get("from_words"))
+    elif a.get("groups"):
+        for g, hs in a["groups"]:
+            j, to = c.named(g, i)
+            out["groups"].append(to)
+            out["items"] += [c.named(h, j)[1] if a.get("from_groups") else None for h in hs]
+    elif a.get("from_heads"):
+        out["items"] = [c.named(x, i)[1] for x in a["cases"]]
+    else:
+        own = cell_links(rest)
+        got = [own.get(re.sub(r"（[^（）]*）$", "", x.split("　", 1)[-1]).strip()) for x in a["cases"]]
+        out["items"] = [x or base for x in got] if any(got) else []
+    if not any(out["items"]) and not any(out["groups"]):  # どの行も同じ章に書いてあるなら、注釈の全体を一つのリンクにする
+        out["all"], out["items"] = base, []
+    return out
+
+
+def _json_ids(words):
+    """正本の JSON から組む一覧の、項目ごとの id（mind-state-words の言葉・method-conditions の手法）"""
+    import json
+    from pathlib import Path
+    d = Path(__file__).resolve().parent.parent / "knowledge/research"
+    if words:
+        ws = json.loads((d / "mind-state-words/mind-state-words.json").read_text(encoding="utf-8"))["words"]
+        # まとめのページに載せない言葉（summary が false）は、その言葉を扱うページへ
+        return [f"{w['page']}.html" if w.get("summary") is False else "#msw-word-" + w["id"] for w in ws if w["lang"] == "ja" and w.get("kind") == "test"]
+    return ["#md-" + m["id"] for m in json.loads((d / "method-conditions/method-conditions.json").read_text(encoding="utf-8"))["methods"]]
+
+
 def _w(s, size=18):
     """名の見た目の幅の目安（全角は字の大きさ、半角はその半分強）"""
     k = sum(1 for ch in s if ord(ch) <= 255)  # 小数を一字ずつ足さない（uml_class_marks.ems と同じわけ）
     return (len(s) - k) * (size + 2) + k * size * 0.6
 
 
-def draw_interface(a):
-    """約束（«interface»）と、それを満たす見方（Realization）"""
+def draw_interface(a, L=None):
+    """約束（«interface»）と、それを満たす見方（Realization）。L は places() の行き先（無ければ、箱を包まない）"""
+    from uml_class_marks import wrap
+    L = L or {"top": None, "items": [None] * len(a["realizations"])}
     W, ix, iw = 1200, 380, 440
     tall = len(a["realizations"]) > 4 or max(_w(r) for r in a["realizations"]) + 30 > 250  # 一段の箱（幅 250）に収まらない名があるときも二列
     if tall:  # 二列のとき、いちばん長い名の箱が収まる幅にする
@@ -363,14 +453,15 @@ def draw_interface(a):
          _t(ix + iw / 2, 72, a["name"], 21, weight="bold"),
          f'<line x1="{ix}" y1="86" x2="{ix + iw}" y2="86" stroke="{MID}" stroke-width="2"/>']
     b += [_t(ix + 18, 116 + 36 * i, o + "()", 18, "start") for i, o in enumerate(a["ops"])]
+    b = wrap(L["top"], f"約束「{a['name']}」の章へ", b, name=2)
     n, rw = len(a["realizations"]), 250
     if tall:
-        return _draw_interface_tall(a, W, ix, iw, top, b)
+        return _draw_interface_tall(a, W, ix, iw, top, b, L)
     gap, ry = (W - n * rw) / (n + 1), top + 130
     for i, r in enumerate(a["realizations"]):
         x = gap + i * (rw + gap)
         b += [f'<path d="M{x + rw / 2},{ry} L{ix + iw / 2},{top + 16}" fill="none" stroke="{MID}" stroke-width="1.5" stroke-dasharray="7 5"/>',
-              _box(x, ry, rw, 56), _t(x + rw / 2, ry + 35, r, 18)]
+              *wrap(L["items"][i], f"「{r}」の章へ", [_box(x, ry, rw, 56), _t(x + rw / 2, ry + 35, r, 18)])]
     c = ix + iw / 2
     b.append(f'<path d="M{c - 10},{top + 16} L{c},{top} L{c + 10},{top + 16} Z" fill="#ffffff" stroke="{MID}" stroke-width="1.5"/>')
     b.append(_t(W / 2, ry + 100, "点線と白い三角：約束を満たす（Realization）。下の箱は、それぞれの"
@@ -378,8 +469,9 @@ def draw_interface(a):
     return _svg(W, ry + 120, b)
 
 
-def _draw_interface_tall(a, W, ix, iw, top, b):
+def _draw_interface_tall(a, W, ix, iw, top, b, L):
     """見方が五つ以上のとき：中央の点線の幹に、左右二列の見方をつなぐ（線が箱を横切らない）"""
+    from uml_class_marks import wrap
     rs = a["realizations"]
     c, rw, rh, step = ix + iw / 2, max(320, max(_w(r) for r in rs) + 30), 56, 80
     rows = (len(rs) + 1) // 2
@@ -391,7 +483,7 @@ def _draw_interface_tall(a, W, ix, iw, top, b):
         x = c - 60 - rw if i % 2 == 0 else c + 60
         ex = x + rw if i % 2 == 0 else x
         b += [f'<path d="M{ex},{y + rh / 2} L{c},{y + rh / 2}" fill="none" stroke="{MID}" stroke-width="1.5" stroke-dasharray="7 5"/>',
-              _box(x, y, rw, rh), _t(x + rw / 2, y + 35, r, 18)]
+              *wrap(L["items"][i], f"「{r}」の章へ", [_box(x, y, rw, rh), _t(x + rw / 2, y + 35, r, 18)])]
     b.append(f'<path d="M{c - 10},{top + 16} L{c},{top} L{c + 10},{top + 16} Z" fill="#ffffff" stroke="{MID}" stroke-width="1.5"/>')
     ry = y0 + (rows - 1) * step + rh
     note = "左右の箱は、表の一行ずつ" if a.get("from_rows") else "左右の箱は、それぞれの見方の章"
@@ -401,7 +493,7 @@ def _draw_interface_tall(a, W, ix, iw, top, b):
 
 def _note(x, y, w, h, fill="#ffffff"):
     """注釈：右上の角を折った四角（UML 2.5.1 §7.2.4）"""
-    return (f'<path d="M{x},{y} H{x + w - 14} L{x + w},{y + 14} V{y + h} H{x} Z M{x + w - 14},{y} V{y + 14} H{x + w}" '
+    return (f'<path class="uml-link__edge" d="M{x},{y} H{x + w - 14} L{x + w},{y + 14} V{y + h} H{x} Z M{x + w - 14},{y} V{y + 14} H{x + w}" '
             f'fill="{fill}" stroke="{MID}" stroke-width="1.6"/>')
 
 
@@ -410,8 +502,10 @@ def results(md):
     return {**tests(md), "ran": True}
 
 
-def draw_tests(t):
+def draw_tests(t, L=None):
     """使う前の制約・使うときの条件・確かめる場合。三つとも、約束（«interface»）に付く注釈に書く（UML 2.5.1 §7.2.4・§7.6.4・2026-12-23）"""
+    from uml_class_marks import blue, page_mark, wrap
+    L = L or {"top": None, "items": [], "groups": [], "note": None, "conds": None, "all": None, "far": False}
     W, x0, w0, x1, w1 = 1200, 20, 540, 640, 540
     link = lambda d: f'<path d="{d}" fill="none" stroke="{MID}" stroke-width="1.5" stroke-dasharray="4 4"/>'
     fit = lambda s, size, room: next((f for f in range(size, 10, -1) if _w(s, f) <= room), 11)
@@ -421,14 +515,18 @@ def draw_tests(t):
         con_t = [_t(x0 + w0 / 2, 42 + 19 * i, c, fit(c, 15, w0 - 40)) for i, c in enumerate((con[:k], con[k:]))]
     else:
         con_t = [_t(x0 + w0 / 2, 52, con, fit(con, 17, w0 - 40))]
-    b = [_note(x0, 20, w0, 76, "#fffbea"), *con_t, _t(x0 + w0 / 2, 82, "読むときの制約" if t.get("ran") else "使う前の制約", 14, fill=MUTE),
+    lab = "読むときの制約" if t.get("ran") else "使う前の制約"
+    b = [*wrap(L["note"], f"{lab}を書いた章へ", [_note(x0, 20, w0, 76, "#fffbea"), _t(x0 + w0 / 2, 82, lab, 14, fill=MUTE), *con_t], name=blue(t["constraint"], len(con_t))),
          link(f"M{x0 + w0},58 H{x1}"),
-         _box(x1, 20, w1, 76), _t(x1 + w1 / 2, 46, "«interface»", 15, fill=MUTE), _t(x1 + w1 / 2, 76, t["name"], fit(t["name"], 20, w1 - 30), weight="bold")]
+         *wrap(L["top"], f"約束「{t['name']}」のページへ",
+               [_box(x1, 20, w1, 76), _t(x1 + w1 / 2, 46, "«interface»", 15, fill=MUTE), _t(x1 + w1 / 2, 76, t["name"], fit(t["name"], 20, w1 - 30), weight="bold")]
+               + ([page_mark(x1 + w1 - 20, 24)] if L["far"] else []), name=2)]
     end = 96
     if t["conditions"]:  # 番号の箇条の形には条件が無い。空の注釈は描かない
         h = 50 + 30 * len(t["conditions"])
-        b += [_note(x0, 126, w0, h), _t(x0 + 18, 154, "問いごとに見るもの（表の列）" if t.get("from_table") else "使うときの条件", 16, "start", weight="bold")]
-        b += [_t(x0 + 18, 184 + 30 * i, "・" + c.rstrip("。"), fit("・" + c, 15, w0 - 30), "start") for i, c in enumerate(t["conditions"])]
+        cb = [_note(x0, 126, w0, h), _t(x0 + 18, 154, "問いごとに見るもの（表の列）" if t.get("from_table") else "使うときの条件", 16, "start", weight="bold")]
+        cb += [_t(x0 + 18, 184 + 30 * i, "・" + c.rstrip("。"), fit("・" + c, 15, w0 - 30), "start") for i, c in enumerate(t["conditions"])]
+        b += wrap(L["conds"], "見るもの・条件を書いた章へ", cb)
         b.append(link(f"M{x0 + w0},146 H600 V78 H{x1}"))
         end = 126 + h
     y, rows = 154, []
@@ -438,51 +536,68 @@ def draw_tests(t):
                                                                  else "数や地図の正本から" if t.get("from_source") else "ページの表から")
     rows.append(_t(x1 + 18, y, f"確かめ{'た' if t.get('ran') else 'る'}場合 {len(t['cases'])}", 16, "start", weight="bold"))
     rows.append(_t(x1 + w1 - 24, y, note, 13, "end", fill=MUTE))
+    items = L["items"] or [None] * len(t["cases"])
     if t.get("groups"):  # 差分テスト：章ごとの組。組の名の下に ### を並べる
-        for g, hs in t["groups"]:
-            y += 32
-            rows.append(_t(x1 + 18, y, g + f"（{len(hs)}）", 14, "start", fill=MUTE, weight="bold"))
+        k = 0
+        for gi, (g, hs) in enumerate(t["groups"]):
+            to = L["groups"][gi] if L["groups"] else None
+            y += 40 if to else 32
+            row = _t(x1 + 18, y, g + f"（{len(hs)}）", 14, "start", fill=MUTE, weight="bold")
+            rows += wrap(to, f"「{g}」の章へ", _row(x1 + 8, y - 24, w1 - 16, 36, [row])) if to else [row]
             for c in hs:
-                y += 27
-                rows.append(_t(x1 + 30, y, "・" + c, fit("・" + c, 15, w1 - 44), "start"))
+                to = items[k]
+                k += 1
+                y += 37 if to else 27
+                row = _t(x1 + 30, y, "・" + c, fit("・" + c, 15, w1 - 44), "start")
+                rows += wrap(to, f"「{c}」の章へ", _row(x1 + 8, y - 24, w1 - 16, 36, [row])) if to else [row]
     else:
         cols = 1 if max((len(c) for c in t["cases"]), default=0) > 14 else 2  # 長い名は一列に（はみ出さない）
-        cw = (w1 - 30) / cols
+        cw, st = (w1 - 30) / cols, 37 if any(items) else 28  # 押せる行は、拡大の中で 44px になる間を取る
         for i, c in enumerate(t["cases"]):
-            rows.append(_t(x1 + 18 + (i % cols) * cw, y + 30 + (i // cols) * 28, "・" + c, fit("・" + c, 15, cw - 6), "start"))
-        y += 2 + 28 * ((len(t["cases"]) + cols - 1) // cols)
-    b += [_note(x1, 126, w1, y + 22 - 126), link(f"M{x1 + w1 / 2},96 V126")] + rows
+            cx, cy = x1 + 18 + (i % cols) * cw, y + 30 + (i // cols) * st
+            row = _t(cx, cy, "・" + c, fit("・" + c, 15, cw - 6), "start")
+            far = items[i] and not items[i].startswith("#")
+            rows += wrap(items[i], f"「{c}」の" + ("ページへ" if far else "項目へ"), _row(cx - 8, cy - 24, cw - 4, st - 1, [row])) if items[i] else [row]
+        y += 2 + st * ((len(t["cases"]) + cols - 1) // cols)
+    b += [link(f"M{x1 + w1 / 2},96 V126")] + wrap(L["all"], "確かめる場合を書いた章へ", [_note(x1, 126, w1, y + 22 - 126)] + rows)
     return _svg(W, max(end, y + 22) + 24, b)
 
 
-def draw_instance_groups(r):
+def draw_instance_groups(r, L=None):
     """分野ごとの組：組を左から詰めて並べ（入らなければ次の段）、組の名をその上に置く。組の中は左から読む順"""
+    from uml_class_marks import blue, wrap as link
+    L = L or {"items": [None] * len(r["instances"]), "groups": [None] * len(r["groups"])}
     W, cols, bw, bh, gap = 1200, 5, 220, 124, 15
     wrap = lambda x, w: [x[j:j + w] for j in range(0, len(x), w)]
     b = [_t(W / 2, 34, f"名前に下線：実例（同じ型「{r['name']}」の姿）。分野ごとに組にし、番号は{r.get('order') or '読む順'}", 15, fill=MUTE)]
     y, col, k = 56, 0, 0
-    for g, items in r["groups"]:
+    for gi, (g, items) in enumerate(r["groups"]):
         n = len(items)
         if col and col + n > cols:
             y, col = y + 30 + bh + 24, 0
-        b.append(_t(20 + col * (bw + gap) + 4, y + 18, g + f"（{n}）", 15, "start", fill=MID, weight="bold"))
+        gx, gt = 20 + col * (bw + gap), _t(20 + col * (bw + gap) + 4, y + 18, g + f"（{n}）", 15, "start", fill=MID, weight="bold")
+        to = L["groups"][gi]
+        b += link(to, f"「{g}」の章へ", _row(gx, y - 10, bw, 38, [gt]) if to else [gt])
         for i, (h, sl) in enumerate(items):
             k += 1
             c = col + i
             if c >= cols:  # 一段に入らない組は、次の段へ折り返す
                 y, col, c = y + bh + 20, -i, 0
             x, yy = 20 + c * (bw + gap), y + 30
-            b += [_box(x, yy, bw, bh, fill="#ffffff" if sl else "#f8fafc", sw=2 if sl else 1.2),
-                  _t(x + bw / 2, yy + 24, f"{k} : {r['name']}", 14, weight="bold", deco="underline")]
-            b += [_t(x + bw / 2, yy + 48 + j * 19, ln, 13, fill="#475569") for j, ln in enumerate(wrap(h, 15)[:4])]
+            box = [_box(x, yy, bw, bh, fill="#ffffff" if sl else "#f8fafc", sw=2 if sl else 1.2),
+                   _t(x + bw / 2, yy + 24, f"{k} : {r['name']}", 14, weight="bold", deco="underline")]
+            box += [_t(x + bw / 2, yy + 48 + j * 19, ln, 13, fill="#475569") for j, ln in enumerate(wrap(h, 15)[:4])]
+            b += link(L["items"][k - 1], f"「{h}」の章へ", box, name=blue(h, len(box) - 2))
         col = cols if n > cols else col + n  # 折り返した組のあとは、次の段から（組の名の場所を空ける）
     return _svg(W, y + 30 + bh + 20, b)
 
 
-def draw_instances(r):
+def draw_instances(r, L=None):
     """同じ型の、時ごとの姿（左から時の順。手で置いた枠の値を添える）。章が時の順でなければ、印の二つ目の欄の並び"""
+    from uml_class_marks import blue, wrap as link
     W, cols, bw = 1200, 5, 220
     n = len(r["instances"])
+    L = L or {"items": [None] * n}
     rows = (n + cols - 1) // cols
     wrap = lambda x, w: [x[j:j + w] for j in range(0, len(x), w)]
     body = [wrap(h, 13)[:8 if r.get("from_items") else 3] for h, _ in r["instances"]]
@@ -496,35 +611,37 @@ def draw_instances(r):
     b = [_t(W / 2, 34, head, 15, fill=MUTE)]
     for i, (h, sl) in enumerate(r["instances"]):
         x, y = 20 + (i % cols) * (bw + 15), 60 + (i // cols) * (bh + 60)
-        b += [_box(x, y, bw, bh, fill="#ffffff" if sl else "#f8fafc", sw=2 if sl else 1.2),
-              _t(x + bw / 2, y + 26, f"{i + 1} : {r['name']}", 16, weight="bold", deco="underline")]
-        b += [_t(x + bw / 2, y + 50 + k * 20, ln, 13, fill="#475569") for k, ln in enumerate(body[i])]
+        box = [_box(x, y, bw, bh, fill="#ffffff" if sl else "#f8fafc", sw=2 if sl else 1.2),
+               _t(x + bw / 2, y + 26, f"{i + 1} : {r['name']}", 16, weight="bold", deco="underline")]
+        box += [_t(x + bw / 2, y + 50 + k * 20, ln, 13, fill="#475569") for k, ln in enumerate(body[i])]
+        names = blue(h, len(box) - 2)
         if new:
-            b += [_t(x + 12, y + top + 12 + k * 20, ln, 14, "start", fill=WARM) for k, ln in enumerate(slots[i])]
+            box += [_t(x + 12, y + top + 12 + k * 20, ln, 14, "start", fill=WARM) for k, ln in enumerate(slots[i])]
         else:  # 今までの図（時の順・短い値）は、今までどおり下から置く
-            b += [_t(x + 12, y + bh - 12 - k * 20, f"{a} = {v}", 14, "start", fill=WARM) for k, (a, v) in enumerate(sl)]
+            box += [_t(x + 12, y + bh - 12 - k * 20, f"{a} = {v}", 14, "start", fill=WARM) for k, (a, v) in enumerate(sl)]
+        b += link(L["items"][i], f"「{h}」の章へ", box, name=names)
     return _svg(W, 60 + rows * (bh + 60), b)
 
 
 def draw_page(md, page=None):
     """ページの印の種類を見て、そのページの図を描く（概念・やり方・アダプタ・テストコード・記録）。
-    page（ページの名）を渡すと、概念ページの図の箱をリンクで包む（uml_class_marks.links・2026-12-19）"""
+    箱はリンクで包む（uml_class_marks.links・places・2026-12-25）。page（ページの名）は、別のページへの道の起点"""
     import uml_class_marks
     uml_class_marks.check_near(md)
     if "<!--UML:class " in md:
         return uml_class_marks.render(md, page)
     if "<!--UML:operations " in md:
         import uml_practice_marks
-        return uml_practice_marks.draw(uml_practice_marks.parse(md))
+        return uml_practice_marks.draw(uml_practice_marks.parse(md), uml_practice_marks.places(md, page))
     if "<!--UML:interface " in md:
-        return draw_interface(interface(md))
+        return draw_interface(interface(md), places(md))
     if "<!--UML:tests " in md:
-        return draw_tests(tests(md))
+        return draw_tests(tests(md), places(md, page))
     if "<!--UML:results " in md:
-        return draw_tests(results(md))
+        return draw_tests(results(md), places(md, page))
     if "<!--UML:instances " in md:
         r = instances(md)
-        return draw_instance_groups(r) if r.get("groups") else draw_instances(r)
+        return draw_instance_groups(r, places(md)) if r.get("groups") else draw_instances(r, places(md))
     raise ValueError("UML の印が無い")
 
 

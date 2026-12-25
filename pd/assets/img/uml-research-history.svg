@@ -1,29 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 374" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="600.0" y="34" font-size="15" text-anchor="middle" fill="#64748b">名前に下線：実例（同じ型「創造の五段階の調べ」の姿）。分野ごとに組にし、番号は読む順</text>
-<text x="24" y="74" font-size="15" text-anchor="start" fill="#334155" font-weight="bold">二　調べの歩み：仮説は、どう確かめられてきたか（6）</text>
+<a class="uml-link" href="#二-調べの歩み仮説はどう確かめられてきたか" aria-label="「二　調べの歩み：仮説は、どう確かめられてきたか」の章へ"><title>「二　調べの歩み：仮説は、どう確かめられてきたか」の章へ</title>
+<rect class="uml-link__hit" x="20" y="46" width="220" height="38" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="24" y="74" font-size="15" text-anchor="start" fill="#334155" font-weight="bold">二　調べの歩み：仮説は、どう確かめられてきたか（6）</text>
+</a>
+<a class="uml-link" href="#30-の分野に広げた2026-年-23-月" aria-label="「30 の分野に広げた（2026 年 2〜3 月）」の章へ"><title>「30 の分野に広げた（2026 年 2〜3 月）」の章へ</title>
 <rect x="20" y="86" width="220" height="124" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
-<text x="130.0" y="110" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold" text-decoration="underline">1 : 創造の五段階の調べ</text>
+<text class="uml-link__name" x="130.0" y="110" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold" text-decoration="underline">1 : 創造の五段階の調べ</text>
 <text x="130.0" y="134" font-size="13" text-anchor="middle" fill="#475569">30 の分野に広げた（2026</text>
 <text x="130.0" y="153" font-size="13" text-anchor="middle" fill="#475569"> 年 2〜3 月）</text>
+</a>
+<a class="uml-link" href="#原典を集めた2026-年-47-月" aria-label="「原典を集めた（2026 年 4〜7 月）」の章へ"><title>「原典を集めた（2026 年 4〜7 月）」の章へ</title>
 <rect x="255" y="86" width="220" height="124" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
-<text x="365.0" y="110" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold" text-decoration="underline">2 : 創造の五段階の調べ</text>
+<text class="uml-link__name" x="365.0" y="110" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold" text-decoration="underline">2 : 創造の五段階の調べ</text>
 <text x="365.0" y="134" font-size="13" text-anchor="middle" fill="#475569">原典を集めた（2026 年 4</text>
 <text x="365.0" y="153" font-size="13" text-anchor="middle" fill="#475569">〜7 月）</text>
+</a>
+<a class="uml-link" href="#寄り道で方法を試した2026-年-7-月" aria-label="「寄り道で、方法を試した（2026 年 7 月）」の章へ"><title>「寄り道で、方法を試した（2026 年 7 月）」の章へ</title>
 <rect x="490" y="86" width="220" height="124" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
-<text x="600.0" y="110" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold" text-decoration="underline">3 : 創造の五段階の調べ</text>
+<text class="uml-link__name" x="600.0" y="110" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold" text-decoration="underline">3 : 創造の五段階の調べ</text>
 <text x="600.0" y="134" font-size="13" text-anchor="middle" fill="#475569">寄り道で、方法を試した（202</text>
 <text x="600.0" y="153" font-size="13" text-anchor="middle" fill="#475569">6 年 7 月）</text>
+</a>
+<a class="uml-link" href="#反証と盲検を試みた2026-年-3-月11-月" aria-label="「反証と盲検を試みた（2026 年 3 月・11 月）」の章へ"><title>「反証と盲検を試みた（2026 年 3 月・11 月）」の章へ</title>
 <rect x="725" y="86" width="220" height="124" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
-<text x="835.0" y="110" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold" text-decoration="underline">4 : 創造の五段階の調べ</text>
+<text class="uml-link__name" x="835.0" y="110" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold" text-decoration="underline">4 : 創造の五段階の調べ</text>
 <text x="835.0" y="134" font-size="13" text-anchor="middle" fill="#475569">反証と盲検を試みた（2026 </text>
 <text x="835.0" y="153" font-size="13" text-anchor="middle" fill="#475569">年 3 月・11 月）</text>
+</a>
+<a class="uml-link" href="#一つずつ原典で照合し直す2026-年-11-月" aria-label="「一つずつ、原典で照合し直す（2026 年 11 月〜）」の章へ"><title>「一つずつ、原典で照合し直す（2026 年 11 月〜）」の章へ</title>
 <rect x="960" y="86" width="220" height="124" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
-<text x="1070.0" y="110" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold" text-decoration="underline">5 : 創造の五段階の調べ</text>
+<text class="uml-link__name" x="1070.0" y="110" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold" text-decoration="underline">5 : 創造の五段階の調べ</text>
 <text x="1070.0" y="134" font-size="13" text-anchor="middle" fill="#475569">一つずつ、原典で照合し直す（2</text>
 <text x="1070.0" y="153" font-size="13" text-anchor="middle" fill="#475569">026 年 11 月〜）</text>
+</a>
+<a class="uml-link" href="#定義を暫定に置き直した2026-年-11-月-10-日" aria-label="「定義を、暫定に置き直した（2026 年 11 月 10 日）」の章へ"><title>「定義を、暫定に置き直した（2026 年 11 月 10 日）」の章へ</title>
 <rect x="20" y="230" width="220" height="124" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
-<text x="130.0" y="254" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold" text-decoration="underline">6 : 創造の五段階の調べ</text>
+<text class="uml-link__name" x="130.0" y="254" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold" text-decoration="underline">6 : 創造の五段階の調べ</text>
 <text x="130.0" y="278" font-size="13" text-anchor="middle" fill="#475569">定義を、暫定に置き直した（20</text>
 <text x="130.0" y="297" font-size="13" text-anchor="middle" fill="#475569">26 年 11 月 10 日）</text>
+</a>
 </svg>

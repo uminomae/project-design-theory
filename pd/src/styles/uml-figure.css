@@ -9,6 +9,7 @@
 a.uml-link { text-decoration: none; }
 .uml-link[href] { cursor: pointer; }
 .uml-link[href] > .uml-link__name { fill: #1d4ed8; }
+.uml-link[href]:hover > rect, .uml-link[href]:focus-visible > rect, .uml-link[href]:hover > .uml-link__edge, .uml-link[href]:focus-visible > .uml-link__edge { stroke: #2563b8; stroke-width: 3; }
 .uml-link[href]:hover > .uml-link__hit, .uml-link[href]:focus-visible > .uml-link__hit { fill: #2563b8; fill-opacity: .08; }
 .uml-link[href]:focus { outline: none; }
 .uml-link[href]:focus-visible { outline: 3px solid #2563b8; outline-offset: 2px; }
