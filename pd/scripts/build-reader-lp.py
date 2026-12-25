@@ -1786,6 +1786,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 創造的心理とは（工事中）。新しいものが生まれるまでの間の心の状態を見る自作ライブラリの概念ページ（2026-12-25）
+        ROOT / "knowledge/research/creative-mind/READER-creative-mind.md",
+        ROOT / "scripts/reader-creative-mind-template.html",
+        ROOT / "reader/creative-mind.html",
+        "flow",
+    ),
+    (
         # 心と身体の間の仮説（工事中）。as/knowledge/hypothesis-figures/ の八枚の図を並べる自作ライブラリの概念ページ（2026-12-22）
         ROOT / "knowledge/research/consciousness-hypothesis/READER-consciousness-hypothesis.md",
         ROOT / "scripts/reader-consciousness-hypothesis-template.html",

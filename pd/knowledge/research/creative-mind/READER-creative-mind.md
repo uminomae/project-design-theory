@@ -1,0 +1,366 @@
+# 創造的心理とは
+
+<!-- 工事中（2026-12-25）。reader/creative-mind.html に組み立てる（noindex）。種類は自作ライブラリの概念ページ。「思考は心理の影響を受けるのか」に書き溜めていた「創造的心理とは」の章と「支えは、どこから来るか」の節を切り出した。題は仮。受け持ちは、新しいものが生まれるまでの間の、心の状態。思考の側は creative-thinking、思考と心理の間は mind-in-thinking -->
+
+<div class="reader-lead glow-card" id="cm-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の問いに、Claude が論と創った人の言葉を読み比べて答え、新しいものが生まれる時の心の状態を解説しています。</p>
+<p>問い：新しいものが生まれるとき、心はどんな状態にあるのでしょうか。</p>
+<p>今のところの答え：支えがあるので、決まらないまま待て、出てきたものを迎えられる状態のようです。</p>
+<p>骨格：心の側から創造を見た論を見て、この語を立てたわけと定義を置きます。そのあと、五つの面と、支えの来る所を見ます。</p>
+</div>
+
+<p class="reader-summary__title">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>新しい案を考える力は「<a href="creative-thinking.html">創造的思考とは</a>」に並べました。では、案が生まれるのを待つ間、その人の心はどうなっているのでしょうか。作る技術は変わらなくても、評価されると聞くと創造性の点が下がった、という実験があります。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>論を読み比べると、五つの面が重なって見えます。持ちこたえる、支えられたまま遊ぶ、決めずに迎える、一人でも一人ではない、自分にも創れると思える、の五つです。</p>
+<p>一つ一つは、ふだんの心にもあります。それらが、新しいもののほうへ向いてそろった時を、このページでは創造的心理と呼びます。五つの選び方と呼び方は Claude の案です。</p>
+</div>
+
+<!--UML:class 創造的心理-->
+<!--UML:attr 種類 | 入ったり出たりする、心の状態-->
+
+<!--FIGURE:creative-mind-definition-->
+
+<details><summary>要点 — 定義・このページの視点・固さ</summary>
+
+<div class="tablefit cols-2">
+
+| 項目 | 中身 |
+|---|---|
+| このページの定義 | 新しいものが生まれるまでの間、まだ決まらないものを急いで決めずにいられ、出てきたものを迎えられる心の状態 |
+| このページの視点 | 人の性格や才能より、その時の心の状態を見ます |
+| 固さ | 仮説です。論と、創った人の言葉が中心で、五つの面と創造のつながりを直に測った研究は、まだ本文で確かめていません |
+
+</div>
+
+</details>
+
+## 創造を、考えだけで見なかった人たち
+
+<!--CP:sayings-->
+<!--OPEN-->
+
+<a id="cm-sayings"></a>心理学者のリボーは 1900 年に、感情を、それが無ければ創造が起きない酵母にたとえました。心理学者のヴィゴツキーも、想像が形になって現実に戻るまでには、知と感情の両方が要る、と書いています。国際学力調査 PISA 2022 の枠組みは、創造的思考を可能にする内側の資源に、態度や、自分への信念や、動機を数えています。
+
+<details><summary>出典</summary>
+
+- Ribot, T. (1906). [*Essay on the Creative Imagination*](https://www.gutenberg.org/ebooks/26430)（A. H. N. Baron 訳。原著の序の日付は 1900 年）。引いた所：感情の要素の章
+- Vygotsky, L. S. [Imagination and Creativity in Childhood](https://www.marxists.org/archive/vygotsky/works/1927/imagination.pdf)（英訳）。引いた所：pp.17–21
+- OECD (2023). [*PISA 2022 Assessment and Analytical Framework*](https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/08/pisa-2022-assessment-and-analytical-framework_a124aec8/dfe0bf9c-en.pdf)。引いた所：pp.144, 146–147
+
+</details>
+
+## 創造的心理という見方は、どこから来たか
+
+<!--CP:origin-->
+<!--OPEN-->
+
+<a id="cm-origin"></a>きっかけは「[創造的思考とは](creative-thinking.html)」のページです。そこに並ぶ定義の多くは、案を生み、確かめ、よくする力を、考えの側から書いています。心の側を受け持つ所がありませんでした。
+
+「[思考は心理の影響を受けるのか](mind-in-thinking.html)」では、どんな考えにも心が入り込むことを見ました。それなら、新しいものが生まれる時の心にも、名前を付けて見る所が要ります。
+
+<!--UML:assoc 創造的思考 | 新しい案を生む、考えの側-->
+<!--UML:assoc 思考への心理の影響 | 心の状態が考えを変えることの、創造の時の姿-->
+
+## なぜ、創造的心理という語を切り出したのか
+
+<!--CP:why-cut-out-->
+<!--OPEN-->
+
+<a id="cm-why"></a>この語が無いと、見落としそうな所が二つあります（見立て）。
+
+- **技術は同じなのに、創造性が下がる時**：専門の人に評価されると聞いてコラージュを作った人は、技術の出来は変わらないのに、創造性の点が低くなりました（「[思考は心理の影響を受けるのか](mind-in-thinking.html#mt-adapter)」）。考える力の不足だけでは、説明しにくい結果です。
+- **いくつもの心がそろう時**：持ちこたえるだけなら、我慢に終わることもあります。迎えるだけなら、思いつきのまま流れることもあります。支えがあり、持ちこたえ、迎える、とそろった時を指す言葉が要りました。
+
+## 創造的心理の、陰に隠れる細かな事柄
+
+<!--CP:shadow-details-->
+<!--OPEN-->
+
+<a id="cm-shadow"></a>五つの面の多くは、創る時だけの心ではありません。同じ心が、ふだんはこう働きます（並べたのは Claude）。
+
+<div class="tablefit cols-3">
+
+| 面 | 新しいものへ向いた時 | ふだんの時 |
+|---|---|---|
+| 持ちこたえる | まだ形にならない案を、急いで決めない | つらい気持ちや、答えの出ない困りごとを抱えている |
+| 支えられたまま遊ぶ | 知らない所で試す | 不安な場所へ出かける。人に相談する |
+| 一人でも、一人ではない | 前の作り手と話すように作る | 誰かを思い浮かべて、落ち着く |
+| 自分にも創れると思える | 羨みが、作るほうへ向く | 羨みが、勉強のほうへ向く |
+
+</div>
+
+「決めずに迎える」は、創る時にいちばん固有に見えます。ただ、人の話を決めつけずに聴く時の心とも近いので、創造だけのものとは言い切れません。
+
+ほかにも、取り違えやすい所があります。
+
+- **状態と、人の種類**：創造的な人とそうでない人を分ける語ではありません。同じ人が、入ったり出たりする状態として見ています。
+- **心の状態と、出来上がるもの**：この状態なら良いものが生まれる、とは言っていません。
+- **落ち着きと、不安の無さ**：不安が無いことではありません。不安があっても、持ちこたえられることのほうです。
+
+<!--UML:constraint 創造的な人と、そうでない人を分ける語と読まない-->
+<!--UML:constraint この状態なら良いものが生まれると読まない-->
+
+## 創造的心理を、一旦どう定義するか
+
+<!--CP:definition-->
+<!--OPEN-->
+
+<a id="cm-definition"></a>**創造的心理とは、新しいものが生まれるまでの間、支えがあるので、まだ決まらないものを急いで決めずにいられ、そこから出てきたものを迎えられる、という心の状態です。**
+
+論を読み比べて重なった所を、Claude が言葉にしたものです。「新しいもの」は、物や作品に限りません。心理学者のヴィゴツキーは、生まれた新しいものが、本人しか知らない考えや感情であっても、創造的な行いと呼ぶ、と書いています。
+
+この定義は仮説です。五つの面を一つずつ見れば足り、そろった時に何も加わらないと分かったら、この語は要らなくなります。
+
+<details><summary>出典</summary>
+
+- Vygotsky, L. S. [Imagination and Creativity in Childhood](https://www.marxists.org/archive/vygotsky/works/1927/imagination.pdf)（英訳）。引いた所：p.7
+
+</details>
+
+## 五つの面から見る
+
+<!--CP:facets-->
+<!--OPEN-->
+
+<a id="cm-facets"></a>五つは、重なり合っています。数も、これで全部とは決めていません。
+
+<div class="tablefit cols-2">
+
+| 五つの面 | どんな心か |
+|---|---|
+| 持ちこたえる | 分からなさや欠けを、急いで埋めずに持っている |
+| 支えられたまま遊ぶ | 戻れる所に支えられて、知らない所へ出ていける |
+| 決めずに迎える | 出てきたものを、自分のものとも、そうでないとも、まだ決めない |
+| 一人でも、一人ではない | 心の中の人や、創っているものとつながっている |
+| 自分にも創れると思える | 人を羨む気持ちが、作るほうへ向く |
+
+</div>
+
+<!--UML:part 持ちこたえる | 分からなさや欠けを、急いで埋めない-->
+<!--UML:part 支えられたまま遊ぶ | 戻れる所に支えられて、出ていける-->
+<!--UML:part 決めずに迎える | 自分のものとも、そうでないとも決めない-->
+<!--UML:part 一人でも、一人ではない | 心の中の人や、創っているものとつながる-->
+<!--UML:part 自分にも創れると思える | 羨みが、作るほうへ向く-->
+
+### 持ちこたえる
+
+精神分析家の松木邦裕は、わからなさに持ちこたえる姿勢を、真の創造に欠かせないものと書いています。近い所を「[抱持とは](holding.html)」と「[ネガティブ・ケイパビリティとは](negative-capability.html)」で見ています。
+
+<details><summary>出典</summary>
+
+- 松木邦裕（2022）「[ネガティヴ・ケイパビリティ：そして、そこに直観が生まれる](https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/fd97a646-08bb-4e96-9f8b-6dda3c84122a/content)」。引いた所：pp.1, 5
+
+</details>
+
+### 支えられたまま遊ぶ
+
+小児科医で精神分析家のウィニコットは、幼い子が手放さない毛布を、内と外のあいだの領域に置きました。その領域は、大人の芸術や宗教に残り、内と外を分けながらつなぎ続ける仕事の、休み場所になる、といいます。
+
+<details><summary>出典</summary>
+
+- Winnicott, D. W. (1951). [Transitional Objects and Transitional Phenomena](https://hegel1313.law.columbia.edu/files/2026/05/winnicott_transitional_objects_and_transitional_phenomena.pdf)（1958 年の論文集の章。大学の授業用の写し）。引いた所：p.230
+
+</details>
+
+### 決めずに迎える
+
+ウィニコットは、毛布について、自分で思いついたのか、外から渡されたのかを、周りの大人は決して尋ねない、と書きました。作家 181 人の調査では、61% が、自分で創った人物が自分の考えで動くように感じる体験を報告しています（答えたのは、文芸祭に招かれた作家の 12% ほど）。
+
+デザインや構想の成果が生まれる時のことを、pjdhiro はこう言っています。
+
+<strong>pjdhiro の体験：</strong>…私が作ろうとしているようで、場が渦を巻くように生まれてくる。私なのか環境なのかがわからないほど駆動源を複数感じる。因果なのか。相関なのか。<!--出どころ:発言 2026-11-05-->
+
+（「[Falling とは](falling.html)」から）
+
+<details><summary>出典</summary>
+
+- Winnicott, D. W. (1951). [Transitional Objects and Transitional Phenomena](https://hegel1313.law.columbia.edu/files/2026/05/winnicott_transitional_objects_and_transitional_phenomena.pdf)（1958 年の論文集の章。大学の授業用の写し）。引いた所：pp.239–240
+- Foxwell, J., et al. (2020). ["I've learned I need to treat my characters like people"](https://pmc.ncbi.nlm.nih.gov/articles/PMC7068700/). *Consciousness and Cognition*, 79。引いた所：調べた人と結果
+
+</details>
+
+### 一人でも、一人ではない
+
+詩人 76 人への聞き取りでは、名の知られた詩人に、ほかの詩人とのつながりが無いと言った人は、一人もいませんでした。ずっと前に死んだ詩人を、個人的な知り合いのように語る人もいます。まだ知られていない詩人の側には、孤立を語る人もいました。
+
+違和感を、そばに誰もいなくても抱えていられるのはなぜか、に答えた pjdhiro の言葉があります。創ることについて言ったものではありません。
+
+<strong>pjdhiro の見方：</strong>"内面に" 信頼できる誰かがいるから。物理的にいなくても、死んだ人でも大丈夫だと思います。小さい頃のお母さんの記憶でも大丈夫だと思います。<!--出どころ:発言 2026-02-05-->
+
+（「[信頼とは](trust.html#ldd-attach)」から）
+
+<details><summary>出典</summary>
+
+- Webb, J., & Carroll, M. (2017). [A seethe of poets](https://textjournal.scholasticahq.com/article/26051.pdf). *TEXT*。引いた所：pp.10–12
+
+</details>
+
+### 自分にも創れると思える
+
+羨みには、自分を高めようとする向きと、相手を引き下げようとする向きがあります。哲学者の三木清は、嫉妬からは何も作られない、自信は自分で物を作ることから生まれる、と書きました。心理学の実験では、自分も良くなれると思えた組だけが、勉強の予定を増やしました。羨みの実験で、創造を測ったものではありません。
+
+<details><summary>出典</summary>
+
+- 三木清「[嫉妬について](https://www.aozora.gr.jp/cards/000218/files/46845_29569.html)」（『人生論ノート』）
+- van de Ven, N., Zeelenberg, M., & Pieters, R. (2011). [Why envy outperforms admiration](https://repository.tilburguniversity.edu/bitstreams/1891e0b9-0118-483e-a96e-18eecdd39c1a/download). *Personality and Social Psychology Bulletin*, 37(6)
+
+</details>
+
+### 食い違ったまま、残しておく所
+
+次の二つずつは、どちらも残しておく見方です。組にしたのは Claude です。
+
+<div class="tablefit cols-2">
+
+| 一つの見方 | もう一つの見方 |
+|---|---|
+| 足りなさから創る。フロイトは、空想を動かすのは満たされない願いだと書いた | 満ちた所から創る。プラトンの『ティマイオス』では、世界の作り手は善く、妬みが無いから創る |
+| 安心が、創造を支える | 新しい考えは人を脅かし、それに持ちこたえた時に両方が育つ。ビオンの見方として紹介されている |
+| 支えられた経験が、先にある | 一人で進んだあとに、似た人が見つかる |
+
+</div>
+
+<details><summary>出典</summary>
+
+- Freud, S. (1908). [Der Dichter und das Phantasieren](https://www.gutenberg.org/ebooks/28863)
+- Plato. [*Timaeus*](https://classics.mit.edu/Plato/timaeus.html)（B. Jowett 訳）
+- 青柳寛之「[ビオンにおける Container/Contained 論の変遷](https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/c9c88ae7-9f94-4bc9-8766-c12a78368f34/content)」『京都大学教育学部紀要』43。引いた所：pp.122–124
+
+</details>
+
+## 支えは、どこから来るか
+
+<!--OPEN-->
+
+<a id="cm-support"></a>五つの面のうち二つは、支えにかかわっています。その支えは、そばにいる人からだけ来るわけではなさそうです。心の中の人や、昔の人からも来ます。支える側の人にも、支えが要ります。
+
+<div class="tablefit cols-4 ks-stack">
+
+| 問い | 今の見立て | 手がかり | 限り |
+|---|---|---|---|
+| <a id="cm-inner"></a>そばに誰もいない時は | 思い浮かべた相手も、体の構えをゆるめることがある | 冷たい水に足を入れる実験で、恋人を思い浮かべた学生も、そばにいる時と同じくらい、血圧の上がり方が抑えられた | 痛みは、そばにいる時だけ軽くなった。心の中には、冷たく拒まれた関係が残っていることもある |
+| <a id="cm-unmet"></a>会ったことのない人でも、支えになるか | 昔の人も、尋ねる相手になる | マキャヴェッリは、職を失った時、夜の書斎で昔の人たちに話しかけ、得たものを小さな本にまとめた。のちの『君主論』 | 都合のよい返事を作っても、「違う」と言ってくれない。書かれたものに戻って読み直すことが要りそう |
+| 手本に「違う」と言うと、支えは失われるか | 相手が仕返しをしなければ、支えは残りそう | 詩の先生に言い返した若者の話（[表の下](#cm-differ)） | 仕返しがある所で黙るのは、身を守る判断でもある |
+| 目上の人の反応は、判定として届くか | 言った意図が分からないと、悪いほうに読まれることがある | 作文の返し方を変えた実験（[表の下](#cm-rank)） | 悪い読みが、当たっていることもある |
+| 上司や先生は、「違います」と言われて受け取れるか | 仕事とは別の所に自信があったり、話を聴いてもらえたりすると、受け取りやすくなりそう | 反対の意見を読む実験と、話す実験（[表の下](#cm-receive)） | どちらも、上司を調べた実験ではない |
+| <a id="cm-holder"></a>支える側の人は、だれに支えられるか | 支えは、人から人へ巡るものに見える | 赤ん坊の泣き声が聞こえていないように見えた若い母は、話を聴いてもらううちに、自分の悲しみを思い出して泣き、赤ん坊を抱き上げるようになった。会社でかわるがわる聴く研修では、燃え尽きの点が下がった | 母の話は、少ない事例から立てた仮説。研修は、親しくなったことの働きと分けきれていない |
+| <a id="cm-harsh"></a>心の中に残ったのが、厳しい人だったら | 案を見ている声と、自分を裁く声を、分けて聞けるとよさそう | ウルフは、優しく書きなさいとささやく「家庭の天使」と戦った。創ることを止める声は、優しい声のこともある。フェアベーンは、荒れた家で育ち、非行のある子どもが、親よりも自分を悪いと認めやすいことに気づいた | 二つの声の分け方を、直に確かめた研究は見つけていない。自分を責める人ほど、優しくされることを恐れやすい、という調査がある |
+
+</div>
+
+三つの行は、短く書くと分かりにくいので、もう少し説明します。
+
+<a id="cm-differ"></a>**手本に「違う」と言うと、支えは失われるか。** 詩人のペトラルカは、古代の詩人に夢中な若者に、似るなら、子が父に似るように似なさい、と教えました。若者は、もっともだと認めたうえで、先生の詩にも、その詩人の一行と同じ終わり方をした一行があります、と言い返します。ペトラルカは、書いた時には気づいていませんでした。驚いて認め、友人にも手紙で知らせています。若者が気づけたのは、先生の詩もよく読んでいたからかもしれません（見立て）。
+
+精神分析家のウィニコットは、心の中で相手を壊してみて、それでも相手が壊れず、仕返しもしない時に、その人から本当に受け取れるようになる、と考えました。赤ん坊と、精神分析の場について書かれた論です。「違う」と言ったあとに残る関係が、支えになるのかもしれません（手本への当てはめは Claude）。
+
+<a id="cm-rank"></a>**目上の人の反応は、判定として届くか。** 作文に直しがたくさん入って返ってきました。期待されているからとも、見下されているからとも読めます。米国の中学校の実験では、先生の直しに「高い期待を持っていて、あなたなら届くと知っているから書いた」という一言を付けました。すると、アフリカ系の生徒の 64% が書き直して出しました。「感想が手元にあるように書いた」という一言では、27% でした。白人の生徒では、はっきりした差は出ていません。一つの組が 11 人ほどの、小さな実験です。
+
+著者たちは、直しの意図がはっきりしない時、積み重なった不信がその空いた所を埋める、と説明しています。上司や先生の側から、なぜ言うのかを先に伝えると、悪い読みは起きにくくなりそうです（見立て）。
+
+<a id="cm-receive"></a>**上司や先生は、「違います」と言われて受け取れるか。** 力のある側も、脅かされることがあります。中国の会社の調査では、昔ながらの上下を重んじる上司は、部下がよく意見を言うほど、上司としての自分が脅かされたと感じていました。原因と結果までは言えません。
+
+受け取りやすくする手がかりは、二つあります。一つは、言われた所とは別の所で、自分を確かめることです。友人との関係など、大切にしているものについて書いてから、自分の考えに反する報告を読んだ人は、あら探しが減りました。もう一つは、よく聴いてもらうことです。反対の意見の相手によく聴いてもらった人は、話題を深く考えられたと答えました。
+
+「今の見立て」は Claude のものです。考えに詰まった時の問いは、「いま、心の中の誰の前で考えているのか」と置けそうです。責める声が止まらずつらい時は、一人で戦うより、聴いてくれる人のいる所へ行くほうが、軽い入口になりそうです。
+
+<details><summary>出典</summary>
+
+- Bourassa, K. J. (2019). [*Interdependence, Mental Working Models, and Stress Buffering in Couples: Toward Theoretical Specificity*](https://repository.arizona.edu/handle/10150/634230)（アリゾナ大学の博士論文）。引いた所：三つめの研究の結果と、全体の考察。雑誌に出た形は Bourassa, Ruiz & Sbarra (2019), *Psychophysiology*, 56(5), e13324, [DOI 10.1111/psyp.13324](https://doi.org/10.1111/psyp.13324)。心拍には差が出ていません
+- Baldwin, M. W. (1995). [Relational Schemas and Cognition in Close Relationships](https://www.mcgill.ca/social-intelligence/files/social-intelligence/relational_schemas_and_cognition_in_close_relationships.pdf). *Journal of Social and Personal Relationships*, 12(4), 547–552。引いた所：pp.548–550
+- Machiavelli, N. [フランチェスコ・ヴェットーリ宛の手紙](https://it.wikisource.org/wiki/Lettere_(Machiavelli)/Lettera_XI_a_Francesco_Vettori)（1513 年 12 月 10 日。イタリア語の原文・Wikisource）。要約は Claude
+- Petrarca, F. ボッカッチョに宛てたとされる手紙（1365 年 10 月 28 日）。J. H. Robinson 編訳 [*Petrarch, the First Modern Scholar and Man of Letters*](https://archive.org/details/petrarchfirstmod00petrrich) の英訳で読みました。引いた所：pp.287–293。要約は Claude
+- Winnicott, D. W. (1969). [The Use of an Object](https://aps-tn.wildapricot.org/resources/Documents/Winnicott-D.-The-Use-of-an-Object.pdf). *International Journal of Psycho-Analysis*, 50, 711–716
+- Yeager, D. S., et al. (2014). [Breaking the Cycle of Mistrust: Wise Interventions to Provide Critical Feedback Across the Racial Divide](https://sparq.stanford.edu/sites/g/files/sbiybj19021/files/media/file/yeager_et_al._2014_-_breaking_the_cycle_of_mistrust.pdf). *Journal of Experimental Psychology: General*, 143(2), 804–824. [DOI 10.1037/a0033906](https://doi.org/10.1037/a0033906)。引いた所：研究 1 の方法と結果、全体の考察。割合は補正前の数
+- Wu, L., et al. (2023). [An identity threat perspective on why and when employee voice brings abusive supervision](https://doi.org/10.3389/fpsyg.2023.1133480). *Frontiers in Psychology*, 14, 1133480。引いた所：方法、仮説 1 と 2 の結果、限界
+- Sherman, D. K., & Cohen, G. L. (2006). [The Psychology of Self-Defense: Self-Affirmation Theory](https://ed.stanford.edu/sites/default/files/self_defense.pdf). *Advances in Experimental Social Psychology*, 38, 183–242. [DOI 10.1016/S0065-2601(06)38004-5](https://doi.org/10.1016/S0065-2601%2806%2938004-5)。引いた所：死刑についての報告を読む実験（pp.191–192）、逆に働く時（pp.218–219）。著者たち自身の実験を多く含むまとめです
+- Itzchakov, G., et al. (2024). [Listening to Understand: The Role of High-Quality Listening on Speakers’ Attitude Depolarization During Disagreements](https://centaur.reading.ac.uk/114502/). *Journal of Personality and Social Psychology*, 126(2), 213–239. [DOI 10.1037/pspa0000366](https://doi.org/10.1037/pspa0000366)。著者の原稿で読みました。引いた所：研究 3 と 4 の方法と結果、限界
+- Fraiberg, S., Adelson, E., & Shapiro, V. (1975). [Ghosts in the Nursery: A Psychoanalytic Approach to the Problems of Impaired Infant-Mother Relationships](https://training.cope.org.au/wp-content/uploads/2025/07/Ghosts-in-the-Nursery.pdf). *Journal of the American Academy of Child Psychiatry*, 14(3), 387–421. [DOI 10.1016/S0002-7138(09)61442-4](https://doi.org/10.1016/S0002-7138%2809%2961442-4)。引いた所：pp.394–397、419–421
+- Itzchakov, G., Weinstein, N., & Cheshin, A. (2023). [Learning to listen: Downstream effects of listening training on employees' relatedness, burnout, and turnover intentions](https://centaur.reading.ac.uk/103063/). *Human Resource Management*, 62(4), 565–580. [DOI 10.1002/hrm.22103](https://doi.org/10.1002/hrm.22103)。引いた所：研修のやり方、研究 1 と 2 の結果、限界
+- Woolf, V. (1931 年の講演、1942 年刊). [Professions for Women](https://www.sfu.ca/~scheel/english338/Professions.htm). *The Death of the Moth, and Other Essays*。要約は Claude
+- Fairbairn, W. R. D. (1943/1952). The Repression and the Return of Bad Objects. [*Psychoanalytic Studies of the Personality*](https://doi.org/10.4324/9780203129449)。引いた所：pp.64–67
+- Gilbert, P., McEwan, K., Matos, M., & Rivis, A. (2011). [Fears of compassion: Development of three self-report measures](https://self-compassion.org/wp-content/uploads/publications/fears-of-compassion-1.pdf). *Psychology and Psychotherapy: Theory, Research and Practice*, 84, 239–255. [DOI 10.1348/147608310X526511](https://doi.org/10.1348/147608310X526511)。学生 222 人と治療者 53 人のアンケートで、どちらが原因かは言えません。引いた所：pp.241–244, 250–252
+
+</details>
+
+<!--UML:assoc 信頼 | 心の中の信頼できる人が、支えになる-->
+
+## 態度に表れると
+
+<!--OPEN-->
+
+<a id="cm-attitude"></a>同じ状態が、自分や人への接し方に表れたものを、創造的態度と呼べそうです（呼び方は Claude の案）。心理療法家のロジャーズは、創造が生じやすくなる周りの条件に、外から判定しないことを挙げました。反応することは、止めていません。「好きではない」は反応で、「悪い」は判定です。
+
+周りの人にも、心の状態があります。先が見えない状態に置かれた人は、創造的な案が欲しいと口で言っていても、創造性を悪いものと結びつけやすくなった、という実験があります。
+
+<details><summary>出典</summary>
+
+- Rogers, C. R. (1954). Toward a Theory of Creativity（[1970 年の論集への再録の写し](https://gwern.net/doc/psychology/writing/1970-vernon-creativity.pdf)で読みました）。引いた所：pp.147–148
+- Mueller, J. S., Melwani, S., & Goncalo, J. A. (2012). [The Bias Against Creativity](https://harrt.ucla.edu/wp-content/uploads/2015/12/Bias-against-Creativity.pdf)（印刷前の原稿）
+
+</details>
+
+## 創造の5段階にあてはめると
+
+<!--CP:five-stages-->
+<!--OPEN-->
+
+<a id="cm-five"></a>創造的心理を、心の中で起きる一つの過程として、五段に並べてみます。当てはめは Claude の見立てです。
+
+- **場**（安定した海のような状態）：支えがあり、いつもの考え方で落ち着いています。
+- **波**（場に差が生まれて揺れること）：欠けや違和感や羨みが、心を揺らします。すぐに埋めたくなりますが、支えがあると、揺れたまま持ちこたえられます。
+- **縁**（異質なものが出会い、ぶつかる境目）：自分の中から、思ってもいなかったものが出てきます。いつもの考えとは合いません。
+- **渦**（二つが見分けられるのに、一つであるかのようにまとまること）：私が作っているのか、出てきているのか、見分けようとすれば二つあるのに、一つの動きになっています。決めずに迎える、という面が、ここに当たりそうです。
+- **束**（渦が残す新しい形）：形になったものが残ります。それが、次に創る時の支えになったり、ほかの人の心の中で支えになったりします。
+
+段は、この順に一つずつ進むとは限りません。波のところで急いで決めてしまい、そこで終わることもあります。
+
+## このサイトの中で、どこに関わるか
+
+<!--CP:in-this-site-->
+<!--OPEN-->
+
+<a id="cm-site"></a>三つのページで、受け持ちを分けています。分けて書きますが、切り離せるという意味ではありません。
+
+- 「[創造的思考とは](creative-thinking.html)」は、新しい案を生み、確かめる、考えの側を見ます。
+- このページは、その間の、心の側を見ます。
+- 「[思考は心理の影響を受けるのか](mind-in-thinking.html)」は、二つの間を見ます。創造に限らず、心と考えが互いにどう動かし合うかを扱います。
+
+面の一つ一つは、「[抱持とは](holding.html)」「[ネガティブ・ケイパビリティとは](negative-capability.html)」「[信頼とは](trust.html)」「[Falling とは](falling.html)」に、くわしく書かれています。
+
+<!--UML:assoc 抱持 | 違和感を、問いのまま持ち続ける所が近い-->
+<!--UML:assoc ネガティブ・ケイパビリティ | 分からなさに持ちこたえる所が近い-->
+<!--UML:assoc Falling | 作っているのか、生まれているのか分からない体験-->
+
+## 発達の段階によって、どう受け取られうるか
+
+<!--CP:stage-reception-->
+
+🚧 工事中です。
+
+## 保持論点
+
+<!--CP:open-questions-->
+<!--OPEN-->
+
+- 決めずに迎える時から、選んで決める時へ、いつ切り替わるのか。
+- 創造にだけある心は、あるのか。どれも、ふだんの心の向きが変わったものなのか。
+- 心の中の厳しい声のうち、案を良くする声と、自分を裁く声は、どう聞き分けられるのか。
+- 会ったことのない人の支えは、人と会うことの代わりになるのか。会えるまでの間をつなぐのか。
+- 支えてくれる人に「違う」と言っても、支えが無くならないと思えるのは、どんな時か。
+- 支え合う輪に入れない人や、支えを受け取れない人は、どこから支えを得られるのか。
+
+## このページの作り方
+
+<!--CP:how-made-->
+
+精神分析・心理学・教育の論と、創った人の言葉を Claude が読み、重なる所を五つの面に分けました。分け方、面の名、創造の5段階への当てはめは Claude のものです。「見立て」と書いた所も、Claude のものです。pjdhiro の言葉は、どれもほかのページに出ているものです。
+
+## 出典
+
+<!--CP:sources-->
+
+出典は、章と面ごとの終わりの「出典」の畳みに置きました。

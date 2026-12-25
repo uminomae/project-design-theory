@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/creative-mind.html を直接編集しないでください。
+  正本:   knowledge/research/creative-mind/READER-creative-mind.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「創造的心理とは」のページです。支えがあるので、決まらないものを急いで決めずにいられ、出てきたものを迎えられる心の状態を、創造的心理と置いて解説する概念ページ（工事中）。五つの面、支えの来る所、態度への表れを、論と創った人の言葉から並べる。
+  本人の言葉は、どれもほかのページに出ているもの。五つの面の分け方と名は Claude の整理。仮説で、五つの面と創造のつながりを直に測った研究は、まだ本文で確かめていない。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-question">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="own-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
+    <title>創造的心理とは | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/creative-mind.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="支えがあるので、決まらないものを急いで決めずにいられ、出てきたものを迎えられる心の状態を、創造的心理と置いて解説する概念ページ（工事中）。五つの面、支えの来る所、態度への表れを、論と創った人の言葉から並べる。">
+    <meta property="og:title" content="創造的心理とは">
+    <meta property="og:description" content="支えがあるので、決まらないものを急いで決めずにいられ、出てきたものを迎えられる心の状態を、創造的心理と置いて解説する概念ページ（工事中）。五つの面、支えの来る所、態度への表れを、論と創った人の言葉から並べる。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/creative-mind.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="創造的心理とは">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-25">
+    <meta property="article:modified_time" content="2026-12-25">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "創造的心理とは",
+          "description": "支えがあるので、決まらないものを急いで決めずにいられ、出てきたものを迎えられる心の状態を、創造的心理と置いて解説する概念ページ（工事中）。五つの面、支えの来る所、態度への表れを、論と創った人の言葉から並べる。",
+          "keywords": "創造的心理, 創造性, 創造的態度, 心理, 抱持, ネガティブ・ケイパビリティ, 支え, 概念ページ, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/creative-mind.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/creative-mind.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "創造的心理とは", "url": "https://uminomae.github.io/project-design-theory/reader/creative-mind.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "ja",
+          "datePublished": "2026-12-25",
+          "dateModified": "2026-12-25",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "創造的心理とは"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「創造的心理とは」のページです。支えがあるので、決まらないものを急いで決めずにいられ、出てきたものを迎えられる心の状態を、創造的心理と置いて解説する概念ページ（工事中）。五つの面、支えの来る所、態度への表れを、論と創った人の言葉から並べる。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2026-12-25<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/creative-mind/READER-creative-mind.md">GitHub の原稿</a><br>
+                注記：まだ中途半端なページです。題は仮です。発達の段階による受け取られ方の章は、工事中です。
+            </div>
+            <header class="reader-hero">
+                <h1>創造的心理とは <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">新しいものが生まれるとき、心はどんな状態にあるのか</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="cm-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の問いに、Claude が論と創った人の言葉を読み比べて答え、新しいものが生まれる時の心の状態を解説しています。</p>
+<p>問い：新しいものが生まれるとき、心はどんな状態にあるのでしょうか。</p>
+<p>今のところの答え：支えがあるので、決まらないまま待て、出てきたものを迎えられる状態のようです。</p>
+<p>骨格：心の側から創造を見た論を見て、この語を立てたわけと定義を置きます。そのあと、五つの面と、支えの来る所を見ます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>新しい案を考える力は「<a href="creative-thinking.html">創造的思考とは</a>」に並べました。では、案が生まれるのを待つ間、その人の心はどうなっているのでしょうか。作る技術は変わらなくても、評価されると聞くと創造性の点が下がった、という実験があります。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>論を読み比べると、五つの面が重なって見えます。持ちこたえる、支えられたまま遊ぶ、決めずに迎える、一人でも一人ではない、自分にも創れると思える、の五つです。</p>
+<p>一つ一つは、ふだんの心にもあります。それらが、新しいもののほうへ向いてそろった時を、このページでは創造的心理と呼びます。五つの選び方と呼び方は Claude の案です。</p>
+</div>
+
+<details id="fig-creative-mind-definition-props" data-peek hidden><summary>創造的心理のクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
+<li>クラス：「創造的心理」</li>
+<li>性質（属性）：「種類」</li>
+<li>部分（集約。部分は、それだけでも成り立つ）：「持ちこたえる」「支えられたまま遊ぶ」「決めずに迎える」「一人でも、一人ではない」「自分にも創れると思える」</li>
+<li>つながり（関連）：「創造的思考」「思考への心理の影響」「信頼」「抱持」「ネガティブ・ケイパビリティ」「Falling」</li>
+<li>制約：「創造的な人と、そうでない人を分ける語と読まない」「この状態なら良いものが生まれると読まない」</li>
+<li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>創造的心理のクラス図</b> <a class="info-i" href="#fig-creative-mind-definition-props" aria-label="創造的心理のクラス図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-creative-mind-definition" data-zoom data-zoom-title="創造的心理のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 868" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「創造的心理」のクラスがあります。性質は、「種類」（入ったり出たりする、心の状態）です。部分として、「持ちこたえる」（分からなさや欠けを、急いで埋めない）、「支えられたまま遊ぶ」（戻れる所に支えられて、出ていける）、「決めずに迎える」（自分のものとも、そうでないとも決めない）、「一人でも、一人ではない」（心の中の人や、創っているものとつながる）、「自分にも創れると思える」（羨みが、作るほうへ向く）がつながります。つながりの線が、「創造的思考」（新しい案を生む、考えの側）、「思考への心理の影響」（心の状態が考えを変えることの、創造の時の姿）、「信頼」（心の中の信頼できる人が、支えになる）、「抱持」（違和感を、問いのまま持ち続ける所が近い）、「ネガティブ・ケイパビリティ」（分からなさに持ちこたえる所が近い）、「Falling」（作っているのか、生まれているのか分からない体験）へ伸びます。満たす約束の interface は、「創造の5段階」です。段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「創造的な人と、そうでない人を分ける語と読まない」「この状態なら良いものが生まれると読まない」。">
+<rect width="1440" height="868" fill="#ffffff"/>
+<rect x="650.0" y="303.0" width="380" height="134" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="347.0" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">創造的心理</text>
+<rect x="650.0" y="217.0" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="725.0" y="234.0" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="725.0" y="254.0" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="725.0,263.0 725.0,303.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M717.0,287.0 L725.0,303.0 L733.0,287.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="735.0" y="287.0" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="650.0" y1="371.0" x2="1030.0" y2="371.0" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#創造的心理を一旦どう定義するか" aria-label="性質「種類」の章へ"><title>性質「種類」の章へ</title>
+<rect class="uml-link__hit" x="656.0" y="378.0" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="412.0" font-size="19" text-anchor="start" fill="#0f172a">種類 = 入ったり出たりする、心の状態</text>
+</a>
+<text x="20" y="26" font-size="15" text-anchor="start" fill="#334155">創造的心理の部分</text>
+<polyline points="230,62.0 551.0,62.0" fill="none" stroke="#15803d" stroke-width="2"/>
+<polyline points="230,122.0 551.0,122.0" fill="none" stroke="#15803d" stroke-width="2"/>
+<polyline points="230,182.0 551.0,182.0" fill="none" stroke="#15803d" stroke-width="2"/>
+<polyline points="230,242.0 551.0,242.0" fill="none" stroke="#15803d" stroke-width="2"/>
+<polyline points="230,302.0 551.0,302.0" fill="none" stroke="#15803d" stroke-width="2"/>
+<polyline points="551.0,62.0 551.0,317.0" fill="none" stroke="#15803d" stroke-width="2"/><polyline points="551.0,317.0 626.0,317.0" fill="none" stroke="#15803d" stroke-width="2"/><path d="M650.0,317.0 L638.0,309.0 L626.0,317.0 L638.0,325.0 Z" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<rect x="20" y="40" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="69.0" font-size="18" text-anchor="middle" fill="#0f172a">持ちこたえる</text>
+<text x="238" y="55.0" font-size="13" text-anchor="start" fill="#334155">分からなさや欠けを、急いで埋めない</text>
+<rect x="20" y="100" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="129.0" font-size="18" text-anchor="middle" fill="#0f172a">支えられたまま遊ぶ</text>
+<text x="238" y="115.0" font-size="14" text-anchor="start" fill="#334155">戻れる所に支えられて、出ていける</text>
+<rect x="20" y="160" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="189.0" font-size="18" text-anchor="middle" fill="#0f172a">決めずに迎える</text>
+<text x="238" y="175.0" font-size="12" text-anchor="start" fill="#334155">自分のものとも、そうでないとも決めない</text>
+<rect x="20" y="220" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="249.0" font-size="17" text-anchor="middle" fill="#0f172a">一人でも、一人ではない</text>
+<text x="238" y="235.0" font-size="12" text-anchor="start" fill="#334155">心の中の人や、創っているものとつながる</text>
+<rect x="20" y="280" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="309.0" font-size="17" text-anchor="middle" fill="#0f172a">自分にも創れると思える</text>
+<text x="238" y="295.0" font-size="15" text-anchor="start" fill="#334155">羨みが、作るほうへ向く</text>
+<a class="uml-link" href="creative-thinking.html" aria-label="創造的思考のページへ"><title>創造的思考のページへ</title>
+<rect x="20" y="340" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="369.0" font-size="18" text-anchor="middle" fill="#0f172a">創造的思考</text>
+<path transform="translate(210 344) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="355.0" font-size="15" text-anchor="start" fill="#334155">新しい案を生む、考えの側</text>
+<polyline points="230,362.0 476,362.0 650.0,362.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="mind-in-thinking.html" aria-label="思考への心理の影響のページへ"><title>思考への心理の影響のページへ</title>
+<rect x="20" y="400" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="429.0" font-size="18" text-anchor="middle" fill="#0f172a">思考への心理の影響</text>
+<path transform="translate(210 404) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="415.0" font-size="11" text-anchor="start" fill="#334155">心の状態が考えを変えることの、創造の時の姿</text>
+<polyline points="230,422.0 476,422.0 650.0,422.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="trust.html" aria-label="信頼のページへ"><title>信頼のページへ</title>
+<rect x="20" y="460" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="489.0" font-size="18" text-anchor="middle" fill="#0f172a">信頼</text>
+<path transform="translate(210 464) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="475.0" font-size="13" text-anchor="start" fill="#334155">心の中の信頼できる人が、支えになる</text>
+<polyline points="230,482.0 476,482.0 650.0,423.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="holding.html" aria-label="抱持のページへ"><title>抱持のページへ</title>
+<rect x="20" y="520" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="549.0" font-size="18" text-anchor="middle" fill="#0f172a">抱持</text>
+<path transform="translate(210 524) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="535.0" font-size="12" text-anchor="start" fill="#334155">違和感を、問いのまま持ち続ける所が近い</text>
+<polyline points="230,542.0 476,542.0 650.0,423.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="negative-capability.html" aria-label="ネガティブ・ケイパビリティのページへ"><title>ネガティブ・ケイパビリティのページへ</title>
+<rect x="20" y="580" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="599.0" font-size="14" text-anchor="middle" fill="#0f172a">ネガティブ・</text>
+<text class="uml-link__name" x="125.0" y="616.0" font-size="14" text-anchor="middle" fill="#0f172a">ケイパビリティ</text>
+<path transform="translate(210 584) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="595.0" font-size="14" text-anchor="start" fill="#334155">分からなさに持ちこたえる所が近い</text>
+<polyline points="230,602.0 476,602.0 650.0,423.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="falling.html" aria-label="Fallingのページへ"><title>Fallingのページへ</title>
+<rect x="20" y="640" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="669.0" font-size="18" text-anchor="middle" fill="#0f172a">Falling</text>
+<path transform="translate(210 644) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="640.0" font-size="13" text-anchor="start" fill="#334155">作っているのか、生まれているのか分</text>
+<text x="238" y="655.0" font-size="13" text-anchor="start" fill="#334155">からない体験</text>
+<polyline points="230,662.0 476,662.0 650.0,423.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
+<rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+</a>
+<polyline points="1030.0,327.0 1130,327.0 1130,68 1154.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,68 L1154.0,76.0 L1154.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<path class="uml-link__edge" d="M1170 120H1408L1420 132V164H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 120V132H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1295" y="148" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+</a>
+<polyline points="1030.0,347.0 1144,347.0 1144,142 1170,142" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 760H1408L1420 772V848H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 760V772H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="794" font-size="17" text-anchor="start" fill="#0f172a">{創造的な人と、そうでない人を分ける語と読まない}</text>
+<text x="36" y="826" font-size="17" text-anchor="start" fill="#0f172a">{この状態なら良いものが生まれると読まない}</text>
+<polyline points="1030.0,417.0 1432,417.0 1432,804.0 1420,804.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>創造的心理を一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
+
+<details class="acc"><summary>要点 — 定義・このページの視点・固さ</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>中身</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="項目">このページの定義</td>
+<td data-label="中身">新しいものが生まれるまでの間、まだ決まらないものを急いで決めずにいられ、出てきたものを迎えられる心の状態</td>
+</tr>
+<tr>
+<td data-label="項目">このページの視点</td>
+<td data-label="中身">人の性格や才能より、その時の心の状態を見ます</td>
+</tr>
+<tr>
+<td data-label="項目">固さ</td>
+<td data-label="中身">仮説です。論と、創った人の言葉が中心で、五つの面と創造のつながりを直に測った研究は、まだ本文で確かめていません</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="創造を考えだけで見なかった人たち" open><summary><h2 class="sec-h2">創造を、考えだけで見なかった人たち</h2></summary><div class="secbody">
+
+
+<p><a id="cm-sayings"></a>心理学者のリボーは 1900 年に、感情を、それが無ければ創造が起きない酵母にたとえました。心理学者のヴィゴツキーも、想像が形になって現実に戻るまでには、知と感情の両方が要る、と書いています。国際学力調査 PISA 2022 の枠組みは、創造的思考を可能にする内側の資源に、態度や、自分への信念や、動機を数えています。</p>
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>Ribot, T. (1906). <a href="https://www.gutenberg.org/ebooks/26430"><em>Essay on the Creative Imagination</em></a>（A. H. N. Baron 訳。原著の序の日付は 1900 年）。引いた所：感情の要素の章</li>
+<li>Vygotsky, L. S. <a href="https://www.marxists.org/archive/vygotsky/works/1927/imagination.pdf">Imagination and Creativity in Childhood</a>（英訳）。引いた所：pp.17–21</li>
+<li>OECD (2023). <a href="https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/08/pisa-2022-assessment-and-analytical-framework_a124aec8/dfe0bf9c-en.pdf"><em>PISA 2022 Assessment and Analytical Framework</em></a>。引いた所：pp.144, 146–147</li>
+</ul>
+</details>
+
+</div></details><details class="sec" id="創造的心理という見方はどこから来たか" open><summary><h2 class="sec-h2">創造的心理という見方は、どこから来たか</h2></summary><div class="secbody">
+
+
+<p><a id="cm-origin"></a>きっかけは「<a href="creative-thinking.html">創造的思考とは</a>」のページです。そこに並ぶ定義の多くは、案を生み、確かめ、よくする力を、考えの側から書いています。心の側を受け持つ所がありませんでした。</p>
+<p>「<a href="mind-in-thinking.html">思考は心理の影響を受けるのか</a>」では、どんな考えにも心が入り込むことを見ました。それなら、新しいものが生まれる時の心にも、名前を付けて見る所が要ります。</p>
+</div></details><details class="sec" id="なぜ創造的心理という語を切り出したのか" open><summary><h2 class="sec-h2">なぜ、創造的心理という語を切り出したのか</h2></summary><div class="secbody">
+
+
+<p><a id="cm-why"></a>この語が無いと、見落としそうな所が二つあります（見立て）。</p>
+<ul>
+<li><strong>技術は同じなのに、創造性が下がる時</strong>：専門の人に評価されると聞いてコラージュを作った人は、技術の出来は変わらないのに、創造性の点が低くなりました（「<a href="mind-in-thinking.html#mt-adapter">思考は心理の影響を受けるのか</a>」）。考える力の不足だけでは、説明しにくい結果です。</li>
+<li><strong>いくつもの心がそろう時</strong>：持ちこたえるだけなら、我慢に終わることもあります。迎えるだけなら、思いつきのまま流れることもあります。支えがあり、持ちこたえ、迎える、とそろった時を指す言葉が要りました。</li>
+</ul>
+</div></details><details class="sec" id="創造的心理の陰に隠れる細かな事柄" open><summary><h2 class="sec-h2">創造的心理の、陰に隠れる細かな事柄</h2></summary><div class="secbody">
+
+
+<p><a id="cm-shadow"></a>五つの面の多くは、創る時だけの心ではありません。同じ心が、ふだんはこう働きます（並べたのは Claude）。</p>
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>面</th>
+<th>新しいものへ向いた時</th>
+<th>ふだんの時</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="面">持ちこたえる</td>
+<td data-label="新しいものへ向いた時">まだ形にならない案を、急いで決めない</td>
+<td data-label="ふだんの時">つらい気持ちや、答えの出ない困りごとを抱えている</td>
+</tr>
+<tr>
+<td data-label="面">支えられたまま遊ぶ</td>
+<td data-label="新しいものへ向いた時">知らない所で試す</td>
+<td data-label="ふだんの時">不安な場所へ出かける。人に相談する</td>
+</tr>
+<tr>
+<td data-label="面">一人でも、一人ではない</td>
+<td data-label="新しいものへ向いた時">前の作り手と話すように作る</td>
+<td data-label="ふだんの時">誰かを思い浮かべて、落ち着く</td>
+</tr>
+<tr>
+<td data-label="面">自分にも創れると思える</td>
+<td data-label="新しいものへ向いた時">羨みが、作るほうへ向く</td>
+<td data-label="ふだんの時">羨みが、勉強のほうへ向く</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>「決めずに迎える」は、創る時にいちばん固有に見えます。ただ、人の話を決めつけずに聴く時の心とも近いので、創造だけのものとは言い切れません。</p>
+<p>ほかにも、取り違えやすい所があります。</p>
+<ul>
+<li><strong>状態と、人の種類</strong>：創造的な人とそうでない人を分ける語ではありません。同じ人が、入ったり出たりする状態として見ています。</li>
+<li><strong>心の状態と、出来上がるもの</strong>：この状態なら良いものが生まれる、とは言っていません。</li>
+<li><strong>落ち着きと、不安の無さ</strong>：不安が無いことではありません。不安があっても、持ちこたえられることのほうです。</li>
+</ul>
+</div></details><details class="sec" id="創造的心理を一旦どう定義するか" open><summary><h2 class="sec-h2">創造的心理を、一旦どう定義するか</h2></summary><div class="secbody">
+
+
+<p><a id="cm-definition"></a><strong>創造的心理とは、新しいものが生まれるまでの間、支えがあるので、まだ決まらないものを急いで決めずにいられ、そこから出てきたものを迎えられる、という心の状態です。</strong></p>
+<p>論を読み比べて重なった所を、Claude が言葉にしたものです。「新しいもの」は、物や作品に限りません。心理学者のヴィゴツキーは、生まれた新しいものが、本人しか知らない考えや感情であっても、創造的な行いと呼ぶ、と書いています。</p>
+<p>この定義は仮説です。五つの面を一つずつ見れば足り、そろった時に何も加わらないと分かったら、この語は要らなくなります。</p>
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>Vygotsky, L. S. <a href="https://www.marxists.org/archive/vygotsky/works/1927/imagination.pdf">Imagination and Creativity in Childhood</a>（英訳）。引いた所：p.7</li>
+</ul>
+</details>
+
+</div></details><details class="sec" id="五つの面から見る" open><summary><h2 class="sec-h2">五つの面から見る</h2></summary><div class="secbody">
+
+
+<p><a id="cm-facets"></a>五つは、重なり合っています。数も、これで全部とは決めていません。</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>五つの面</th>
+<th>どんな心か</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="五つの面">持ちこたえる</td>
+<td data-label="どんな心か">分からなさや欠けを、急いで埋めずに持っている</td>
+</tr>
+<tr>
+<td data-label="五つの面">支えられたまま遊ぶ</td>
+<td data-label="どんな心か">戻れる所に支えられて、知らない所へ出ていける</td>
+</tr>
+<tr>
+<td data-label="五つの面">決めずに迎える</td>
+<td data-label="どんな心か">出てきたものを、自分のものとも、そうでないとも、まだ決めない</td>
+</tr>
+<tr>
+<td data-label="五つの面">一人でも、一人ではない</td>
+<td data-label="どんな心か">心の中の人や、創っているものとつながっている</td>
+</tr>
+<tr>
+<td data-label="五つの面">自分にも創れると思える</td>
+<td data-label="どんな心か">人を羨む気持ちが、作るほうへ向く</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<h3 id="持ちこたえる">持ちこたえる</h3>
+<p>精神分析家の松木邦裕は、わからなさに持ちこたえる姿勢を、真の創造に欠かせないものと書いています。近い所を「<a href="holding.html">抱持とは</a>」と「<a href="negative-capability.html">ネガティブ・ケイパビリティとは</a>」で見ています。</p>
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>松木邦裕（2022）「<a href="https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/fd97a646-08bb-4e96-9f8b-6dda3c84122a/content">ネガティヴ・ケイパビリティ：そして、そこに直観が生まれる</a>」。引いた所：pp.1, 5</li>
+</ul>
+</details>
+
+<h3 id="支えられたまま遊ぶ">支えられたまま遊ぶ</h3>
+<p>小児科医で精神分析家のウィニコットは、幼い子が手放さない毛布を、内と外のあいだの領域に置きました。その領域は、大人の芸術や宗教に残り、内と外を分けながらつなぎ続ける仕事の、休み場所になる、といいます。</p>
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>Winnicott, D. W. (1951). <a href="https://hegel1313.law.columbia.edu/files/2026/05/winnicott_transitional_objects_and_transitional_phenomena.pdf">Transitional Objects and Transitional Phenomena</a>（1958 年の論文集の章。大学の授業用の写し）。引いた所：p.230</li>
+</ul>
+</details>
+
+<h3 id="決めずに迎える">決めずに迎える</h3>
+<p>ウィニコットは、毛布について、自分で思いついたのか、外から渡されたのかを、周りの大人は決して尋ねない、と書きました。作家 181 人の調査では、61% が、自分で創った人物が自分の考えで動くように感じる体験を報告しています（答えたのは、文芸祭に招かれた作家の 12% ほど）。</p>
+<p>デザインや構想の成果が生まれる時のことを、pjdhiro はこう言っています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の体験：</strong>…私が作ろうとしているようで、場が渦を巻くように生まれてくる。私なのか環境なのかがわからないほど駆動源を複数感じる。因果なのか。相関なのか。</p>
+</blockquote>
+<p>（「<a href="falling.html">Falling とは</a>」から）</p>
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>Winnicott, D. W. (1951). <a href="https://hegel1313.law.columbia.edu/files/2026/05/winnicott_transitional_objects_and_transitional_phenomena.pdf">Transitional Objects and Transitional Phenomena</a>（1958 年の論文集の章。大学の授業用の写し）。引いた所：pp.239–240</li>
+<li>Foxwell, J., et al. (2020). <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7068700/">"I've learned I need to treat my characters like people"</a>. <em>Consciousness and Cognition</em>, 79。引いた所：調べた人と結果</li>
+</ul>
+</details>
+
+<h3 id="一人でも一人ではない">一人でも、一人ではない</h3>
+<p>詩人 76 人への聞き取りでは、名の知られた詩人に、ほかの詩人とのつながりが無いと言った人は、一人もいませんでした。ずっと前に死んだ詩人を、個人的な知り合いのように語る人もいます。まだ知られていない詩人の側には、孤立を語る人もいました。</p>
+<p>違和感を、そばに誰もいなくても抱えていられるのはなぜか、に答えた pjdhiro の言葉があります。創ることについて言ったものではありません。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>"内面に" 信頼できる誰かがいるから。物理的にいなくても、死んだ人でも大丈夫だと思います。小さい頃のお母さんの記憶でも大丈夫だと思います。</p>
+</blockquote>
+<p>（「<a href="trust.html#ldd-attach">信頼とは</a>」から）</p>
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>Webb, J., &amp; Carroll, M. (2017). <a href="https://textjournal.scholasticahq.com/article/26051.pdf">A seethe of poets</a>. <em>TEXT</em>。引いた所：pp.10–12</li>
+</ul>
+</details>
+
+<h3 id="自分にも創れると思える">自分にも創れると思える</h3>
+<p>羨みには、自分を高めようとする向きと、相手を引き下げようとする向きがあります。哲学者の三木清は、嫉妬からは何も作られない、自信は自分で物を作ることから生まれる、と書きました。心理学の実験では、自分も良くなれると思えた組だけが、勉強の予定を増やしました。羨みの実験で、創造を測ったものではありません。</p>
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>三木清「<a href="https://www.aozora.gr.jp/cards/000218/files/46845_29569.html">嫉妬について</a>」（『人生論ノート』）</li>
+<li>van de Ven, N., Zeelenberg, M., &amp; Pieters, R. (2011). <a href="https://repository.tilburguniversity.edu/bitstreams/1891e0b9-0118-483e-a96e-18eecdd39c1a/download">Why envy outperforms admiration</a>. <em>Personality and Social Psychology Bulletin</em>, 37(6)</li>
+</ul>
+</details>
+
+<h3 id="食い違ったまま残しておく所">食い違ったまま、残しておく所</h3>
+<p>次の二つずつは、どちらも残しておく見方です。組にしたのは Claude です。</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>一つの見方</th>
+<th>もう一つの見方</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="一つの見方">足りなさから創る。フロイトは、空想を動かすのは満たされない願いだと書いた</td>
+<td data-label="もう一つの見方">満ちた所から創る。プラトンの『ティマイオス』では、世界の作り手は善く、妬みが無いから創る</td>
+</tr>
+<tr>
+<td data-label="一つの見方">安心が、創造を支える</td>
+<td data-label="もう一つの見方">新しい考えは人を脅かし、それに持ちこたえた時に両方が育つ。ビオンの見方として紹介されている</td>
+</tr>
+<tr>
+<td data-label="一つの見方">支えられた経験が、先にある</td>
+<td data-label="もう一つの見方">一人で進んだあとに、似た人が見つかる</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>Freud, S. (1908). <a href="https://www.gutenberg.org/ebooks/28863">Der Dichter und das Phantasieren</a></li>
+<li>Plato. <a href="https://classics.mit.edu/Plato/timaeus.html"><em>Timaeus</em></a>（B. Jowett 訳）</li>
+<li>青柳寛之「<a href="https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/c9c88ae7-9f94-4bc9-8766-c12a78368f34/content">ビオンにおける Container/Contained 論の変遷</a>」『京都大学教育学部紀要』43。引いた所：pp.122–124</li>
+</ul>
+</details>
+
+</div></details><details class="sec" id="支えはどこから来るか" open><summary><h2 class="sec-h2">支えは、どこから来るか</h2></summary><div class="secbody">
+
+
+<p><a id="cm-support"></a>五つの面のうち二つは、支えにかかわっています。その支えは、そばにいる人からだけ来るわけではなさそうです。心の中の人や、昔の人からも来ます。支える側の人にも、支えが要ります。</p>
+<div class="tablefit cols-4 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>問い</th>
+<th>今の見立て</th>
+<th>手がかり</th>
+<th>限り</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="問い"><a id="cm-inner"></a>そばに誰もいない時は</td>
+<td data-label="今の見立て">思い浮かべた相手も、体の構えをゆるめることがある</td>
+<td data-label="手がかり">冷たい水に足を入れる実験で、恋人を思い浮かべた学生も、そばにいる時と同じくらい、血圧の上がり方が抑えられた</td>
+<td data-label="限り">痛みは、そばにいる時だけ軽くなった。心の中には、冷たく拒まれた関係が残っていることもある</td>
+</tr>
+<tr>
+<td data-label="問い"><a id="cm-unmet"></a>会ったことのない人でも、支えになるか</td>
+<td data-label="今の見立て">昔の人も、尋ねる相手になる</td>
+<td data-label="手がかり">マキャヴェッリは、職を失った時、夜の書斎で昔の人たちに話しかけ、得たものを小さな本にまとめた。のちの『君主論』</td>
+<td data-label="限り">都合のよい返事を作っても、「違う」と言ってくれない。書かれたものに戻って読み直すことが要りそう</td>
+</tr>
+<tr>
+<td data-label="問い">手本に「違う」と言うと、支えは失われるか</td>
+<td data-label="今の見立て">相手が仕返しをしなければ、支えは残りそう</td>
+<td data-label="手がかり">詩の先生に言い返した若者の話（<a href="#cm-differ">表の下</a>）</td>
+<td data-label="限り">仕返しがある所で黙るのは、身を守る判断でもある</td>
+</tr>
+<tr>
+<td data-label="問い">目上の人の反応は、判定として届くか</td>
+<td data-label="今の見立て">言った意図が分からないと、悪いほうに読まれることがある</td>
+<td data-label="手がかり">作文の返し方を変えた実験（<a href="#cm-rank">表の下</a>）</td>
+<td data-label="限り">悪い読みが、当たっていることもある</td>
+</tr>
+<tr>
+<td data-label="問い">上司や先生は、「違います」と言われて受け取れるか</td>
+<td data-label="今の見立て">仕事とは別の所に自信があったり、話を聴いてもらえたりすると、受け取りやすくなりそう</td>
+<td data-label="手がかり">反対の意見を読む実験と、話す実験（<a href="#cm-receive">表の下</a>）</td>
+<td data-label="限り">どちらも、上司を調べた実験ではない</td>
+</tr>
+<tr>
+<td data-label="問い"><a id="cm-holder"></a>支える側の人は、だれに支えられるか</td>
+<td data-label="今の見立て">支えは、人から人へ巡るものに見える</td>
+<td data-label="手がかり">赤ん坊の泣き声が聞こえていないように見えた若い母は、話を聴いてもらううちに、自分の悲しみを思い出して泣き、赤ん坊を抱き上げるようになった。会社でかわるがわる聴く研修では、燃え尽きの点が下がった</td>
+<td data-label="限り">母の話は、少ない事例から立てた仮説。研修は、親しくなったことの働きと分けきれていない</td>
+</tr>
+<tr>
+<td data-label="問い"><a id="cm-harsh"></a>心の中に残ったのが、厳しい人だったら</td>
+<td data-label="今の見立て">案を見ている声と、自分を裁く声を、分けて聞けるとよさそう</td>
+<td data-label="手がかり">ウルフは、優しく書きなさいとささやく「家庭の天使」と戦った。創ることを止める声は、優しい声のこともある。フェアベーンは、荒れた家で育ち、非行のある子どもが、親よりも自分を悪いと認めやすいことに気づいた</td>
+<td data-label="限り">二つの声の分け方を、直に確かめた研究は見つけていない。自分を責める人ほど、優しくされることを恐れやすい、という調査がある</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>三つの行は、短く書くと分かりにくいので、もう少し説明します。</p>
+<p><a id="cm-differ"></a><strong>手本に「違う」と言うと、支えは失われるか。</strong> 詩人のペトラルカは、古代の詩人に夢中な若者に、似るなら、子が父に似るように似なさい、と教えました。若者は、もっともだと認めたうえで、先生の詩にも、その詩人の一行と同じ終わり方をした一行があります、と言い返します。ペトラルカは、書いた時には気づいていませんでした。驚いて認め、友人にも手紙で知らせています。若者が気づけたのは、先生の詩もよく読んでいたからかもしれません（見立て）。</p>
+<p>精神分析家のウィニコットは、心の中で相手を壊してみて、それでも相手が壊れず、仕返しもしない時に、その人から本当に受け取れるようになる、と考えました。赤ん坊と、精神分析の場について書かれた論です。「違う」と言ったあとに残る関係が、支えになるのかもしれません（手本への当てはめは Claude）。</p>
+<p><a id="cm-rank"></a><strong>目上の人の反応は、判定として届くか。</strong> 作文に直しがたくさん入って返ってきました。期待されているからとも、見下されているからとも読めます。米国の中学校の実験では、先生の直しに「高い期待を持っていて、あなたなら届くと知っているから書いた」という一言を付けました。すると、アフリカ系の生徒の 64% が書き直して出しました。「感想が手元にあるように書いた」という一言では、27% でした。白人の生徒では、はっきりした差は出ていません。一つの組が 11 人ほどの、小さな実験です。</p>
+<p>著者たちは、直しの意図がはっきりしない時、積み重なった不信がその空いた所を埋める、と説明しています。上司や先生の側から、なぜ言うのかを先に伝えると、悪い読みは起きにくくなりそうです（見立て）。</p>
+<p><a id="cm-receive"></a><strong>上司や先生は、「違います」と言われて受け取れるか。</strong> 力のある側も、脅かされることがあります。中国の会社の調査では、昔ながらの上下を重んじる上司は、部下がよく意見を言うほど、上司としての自分が脅かされたと感じていました。原因と結果までは言えません。</p>
+<p>受け取りやすくする手がかりは、二つあります。一つは、言われた所とは別の所で、自分を確かめることです。友人との関係など、大切にしているものについて書いてから、自分の考えに反する報告を読んだ人は、あら探しが減りました。もう一つは、よく聴いてもらうことです。反対の意見の相手によく聴いてもらった人は、話題を深く考えられたと答えました。</p>
+<p>「今の見立て」は Claude のものです。考えに詰まった時の問いは、「いま、心の中の誰の前で考えているのか」と置けそうです。責める声が止まらずつらい時は、一人で戦うより、聴いてくれる人のいる所へ行くほうが、軽い入口になりそうです。</p>
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>Bourassa, K. J. (2019). <a href="https://repository.arizona.edu/handle/10150/634230"><em>Interdependence, Mental Working Models, and Stress Buffering in Couples: Toward Theoretical Specificity</em></a>（アリゾナ大学の博士論文）。引いた所：三つめの研究の結果と、全体の考察。雑誌に出た形は Bourassa, Ruiz &amp; Sbarra (2019), <em>Psychophysiology</em>, 56(5), e13324, <a href="https://doi.org/10.1111/psyp.13324">DOI 10.1111/psyp.13324</a>。心拍には差が出ていません</li>
+<li>Baldwin, M. W. (1995). <a href="https://www.mcgill.ca/social-intelligence/files/social-intelligence/relational_schemas_and_cognition_in_close_relationships.pdf">Relational Schemas and Cognition in Close Relationships</a>. <em>Journal of Social and Personal Relationships</em>, 12(4), 547–552。引いた所：pp.548–550</li>
+<li>Machiavelli, N. <a href="https://it.wikisource.org/wiki/Lettere_(Machiavelli)/Lettera_XI_a_Francesco_Vettori">フランチェスコ・ヴェットーリ宛の手紙</a>（1513 年 12 月 10 日。イタリア語の原文・Wikisource）。要約は Claude</li>
+<li>Petrarca, F. ボッカッチョに宛てたとされる手紙（1365 年 10 月 28 日）。J. H. Robinson 編訳 <a href="https://archive.org/details/petrarchfirstmod00petrrich"><em>Petrarch, the First Modern Scholar and Man of Letters</em></a> の英訳で読みました。引いた所：pp.287–293。要約は Claude</li>
+<li>Winnicott, D. W. (1969). <a href="https://aps-tn.wildapricot.org/resources/Documents/Winnicott-D.-The-Use-of-an-Object.pdf">The Use of an Object</a>. <em>International Journal of Psycho-Analysis</em>, 50, 711–716</li>
+<li>Yeager, D. S., et al. (2014). <a href="https://sparq.stanford.edu/sites/g/files/sbiybj19021/files/media/file/yeager_et_al._2014_-_breaking_the_cycle_of_mistrust.pdf">Breaking the Cycle of Mistrust: Wise Interventions to Provide Critical Feedback Across the Racial Divide</a>. <em>Journal of Experimental Psychology: General</em>, 143(2), 804–824. <a href="https://doi.org/10.1037/a0033906">DOI 10.1037/a0033906</a>。引いた所：研究 1 の方法と結果、全体の考察。割合は補正前の数</li>
+<li>Wu, L., et al. (2023). <a href="https://doi.org/10.3389/fpsyg.2023.1133480">An identity threat perspective on why and when employee voice brings abusive supervision</a>. <em>Frontiers in Psychology</em>, 14, 1133480。引いた所：方法、仮説 1 と 2 の結果、限界</li>
+<li>Sherman, D. K., &amp; Cohen, G. L. (2006). <a href="https://ed.stanford.edu/sites/default/files/self_defense.pdf">The Psychology of Self-Defense: Self-Affirmation Theory</a>. <em>Advances in Experimental Social Psychology</em>, 38, 183–242. <a href="https://doi.org/10.1016/S0065-2601%2806%2938004-5">DOI 10.1016/S0065-2601(06)38004-5</a>。引いた所：死刑についての報告を読む実験（pp.191–192）、逆に働く時（pp.218–219）。著者たち自身の実験を多く含むまとめです</li>
+<li>Itzchakov, G., et al. (2024). <a href="https://centaur.reading.ac.uk/114502/">Listening to Understand: The Role of High-Quality Listening on Speakers’ Attitude Depolarization During Disagreements</a>. <em>Journal of Personality and Social Psychology</em>, 126(2), 213–239. <a href="https://doi.org/10.1037/pspa0000366">DOI 10.1037/pspa0000366</a>。著者の原稿で読みました。引いた所：研究 3 と 4 の方法と結果、限界</li>
+<li>Fraiberg, S., Adelson, E., &amp; Shapiro, V. (1975). <a href="https://training.cope.org.au/wp-content/uploads/2025/07/Ghosts-in-the-Nursery.pdf">Ghosts in the Nursery: A Psychoanalytic Approach to the Problems of Impaired Infant-Mother Relationships</a>. <em>Journal of the American Academy of Child Psychiatry</em>, 14(3), 387–421. <a href="https://doi.org/10.1016/S0002-7138%2809%2961442-4">DOI 10.1016/S0002-7138(09)61442-4</a>。引いた所：pp.394–397、419–421</li>
+<li>Itzchakov, G., Weinstein, N., &amp; Cheshin, A. (2023). <a href="https://centaur.reading.ac.uk/103063/">Learning to listen: Downstream effects of listening training on employees' relatedness, burnout, and turnover intentions</a>. <em>Human Resource Management</em>, 62(4), 565–580. <a href="https://doi.org/10.1002/hrm.22103">DOI 10.1002/hrm.22103</a>。引いた所：研修のやり方、研究 1 と 2 の結果、限界</li>
+<li>Woolf, V. (1931 年の講演、1942 年刊). <a href="https://www.sfu.ca/~scheel/english338/Professions.htm">Professions for Women</a>. <em>The Death of the Moth, and Other Essays</em>。要約は Claude</li>
+<li>Fairbairn, W. R. D. (1943/1952). The Repression and the Return of Bad Objects. <a href="https://doi.org/10.4324/9780203129449"><em>Psychoanalytic Studies of the Personality</em></a>。引いた所：pp.64–67</li>
+<li>Gilbert, P., McEwan, K., Matos, M., &amp; Rivis, A. (2011). <a href="https://self-compassion.org/wp-content/uploads/publications/fears-of-compassion-1.pdf">Fears of compassion: Development of three self-report measures</a>. <em>Psychology and Psychotherapy: Theory, Research and Practice</em>, 84, 239–255. <a href="https://doi.org/10.1348/147608310X526511">DOI 10.1348/147608310X526511</a>。学生 222 人と治療者 53 人のアンケートで、どちらが原因かは言えません。引いた所：pp.241–244, 250–252</li>
+</ul>
+</details>
+
+</div></details><details class="sec" id="態度に表れると" open><summary><h2 class="sec-h2">態度に表れると</h2></summary><div class="secbody">
+
+
+<p><a id="cm-attitude"></a>同じ状態が、自分や人への接し方に表れたものを、創造的態度と呼べそうです（呼び方は Claude の案）。心理療法家のロジャーズは、創造が生じやすくなる周りの条件に、外から判定しないことを挙げました。反応することは、止めていません。「好きではない」は反応で、「悪い」は判定です。</p>
+<p>周りの人にも、心の状態があります。先が見えない状態に置かれた人は、創造的な案が欲しいと口で言っていても、創造性を悪いものと結びつけやすくなった、という実験があります。</p>
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>Rogers, C. R. (1954). Toward a Theory of Creativity（<a href="https://gwern.net/doc/psychology/writing/1970-vernon-creativity.pdf">1970 年の論集への再録の写し</a>で読みました）。引いた所：pp.147–148</li>
+<li>Mueller, J. S., Melwani, S., &amp; Goncalo, J. A. (2012). <a href="https://harrt.ucla.edu/wp-content/uploads/2015/12/Bias-against-Creativity.pdf">The Bias Against Creativity</a>（印刷前の原稿）</li>
+</ul>
+</details>
+
+</div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
+
+
+<div class="cp-stage-tools">
+<a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
+</div>
+
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+
+<p><a id="cm-five"></a>創造的心理を、心の中で起きる一つの過程として、五段に並べてみます。当てはめは Claude の見立てです。</p>
+<ul>
+<li><strong>場</strong>（安定した海のような状態）：支えがあり、いつもの考え方で落ち着いています。</li>
+<li><strong>波</strong>（場に差が生まれて揺れること）：欠けや違和感や羨みが、心を揺らします。すぐに埋めたくなりますが、支えがあると、揺れたまま持ちこたえられます。</li>
+<li><strong>縁</strong>（異質なものが出会い、ぶつかる境目）：自分の中から、思ってもいなかったものが出てきます。いつもの考えとは合いません。</li>
+<li><strong>渦</strong>（二つが見分けられるのに、一つであるかのようにまとまること）：私が作っているのか、出てきているのか、見分けようとすれば二つあるのに、一つの動きになっています。決めずに迎える、という面が、ここに当たりそうです。</li>
+<li><strong>束</strong>（渦が残す新しい形）：形になったものが残ります。それが、次に創る時の支えになったり、ほかの人の心の中で支えになったりします。</li>
+</ul>
+<p>段は、この順に一つずつ進むとは限りません。波のところで急いで決めてしまい、そこで終わることもあります。</p>
+</div></details><details class="sec" id="このサイトの中でどこに関わるか" open><summary><h2 class="sec-h2">このサイトの中で、どこに関わるか</h2></summary><div class="secbody">
+
+
+<p><a id="cm-site"></a>三つのページで、受け持ちを分けています。分けて書きますが、切り離せるという意味ではありません。</p>
+<ul>
+<li>「<a href="creative-thinking.html">創造的思考とは</a>」は、新しい案を生み、確かめる、考えの側を見ます。</li>
+<li>このページは、その間の、心の側を見ます。</li>
+<li>「<a href="mind-in-thinking.html">思考は心理の影響を受けるのか</a>」は、二つの間を見ます。創造に限らず、心と考えが互いにどう動かし合うかを扱います。</li>
+</ul>
+<p>面の一つ一つは、「<a href="holding.html">抱持とは</a>」「<a href="negative-capability.html">ネガティブ・ケイパビリティとは</a>」「<a href="trust.html">信頼とは</a>」「<a href="falling.html">Falling とは</a>」に、くわしく書かれています。</p>
+</div></details><details class="sec" id="発達の段階によってどう受け取られうるか"><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
+<p>🚧 工事中です。</p>
+<p>他の単語は、<a href="mind-state-words.html">心の状態で言葉はどう誤解されるのか</a>で見られます。</p>
+</div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+
+
+<ul>
+<li>決めずに迎える時から、選んで決める時へ、いつ切り替わるのか。</li>
+<li>創造にだけある心は、あるのか。どれも、ふだんの心の向きが変わったものなのか。</li>
+<li>心の中の厳しい声のうち、案を良くする声と、自分を裁く声は、どう聞き分けられるのか。</li>
+<li>会ったことのない人の支えは、人と会うことの代わりになるのか。会えるまでの間をつなぐのか。</li>
+<li>支えてくれる人に「違う」と言っても、支えが無くならないと思えるのは、どんな時か。</li>
+<li>支え合う輪に入れない人や、支えを受け取れない人は、どこから支えを得られるのか。</li>
+</ul>
+</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+<p>精神分析・心理学・教育の論と、創った人の言葉を Claude が読み、重なる所を五つの面に分けました。分け方、面の名、創造の5段階への当てはめは Claude のものです。「見立て」と書いた所も、Claude のものです。pjdhiro の言葉は、どれもほかのページに出ているものです。</p>
+</div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+<p>出典は、章と面ごとの終わりの「出典」の畳みに置きました。</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="site-architecture.html">このサイトのページの種類</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
