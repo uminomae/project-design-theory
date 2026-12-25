@@ -1288,6 +1288,13 @@ PAGES = [
         "flow",
     ),
     (
+        # メタデザインとは（工事中・noindex・標準ライブラリ）。この語が何を指してきたかと、このサイトの扱う範囲との重なりを見る（2026-12-26）
+        ROOT / "knowledge/research/metadesign/READER-metadesign.md",
+        ROOT / "scripts/reader-metadesign-template.html",
+        ROOT / "reader/metadesign.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/euler-formula/READER-euler-formula.md",
         ROOT / "scripts/reader-euler-formula-template.html",
         ROOT / "reader/euler-formula.html",

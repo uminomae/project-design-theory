@@ -659,6 +659,20 @@
       }
     },
     {
+      "id": "metadesign",
+      "title": "メタデザインとは",
+      "type": "concept",
+      "src": "pd/knowledge/research/metadesign/READER-metadesign.md",
+      "html": "pd/reader/metadesign.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "yes", "neighbors": "yes", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-26）"},
+        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-26）"}
+      }
+    },
+    {
       "id": "unconscious",
       "title": "無意識とは",
       "type": "concept",

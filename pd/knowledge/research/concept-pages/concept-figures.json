@@ -3281,6 +3281,27 @@
       "zoom_title": "知能のクラス図"
     },
     {
+      "id": "metadesign-definition",
+      "page": "metadesign",
+      "anchor": "READER-metadesign.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "メタデザインを一つのクラスとして、言い方・隣の語・このサイトとのつながりを一枚で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-metadesign.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-metadesign-definition.svg",
+      "alt": "中央に「メタデザイン」のクラスがあります。性質は、「何か」（デザインの進め方や環境をデザインすること）、「前提」（作る時に、使い方を予想しきれない）、「育て方」（種まき・育ち・まき直し）です。下位の組「言い方」に、過程のデザイン、使う人が作れる環境のデザイン、技術への警戒、このサイトの一旦の定義が並びます。利用者中心のデザインと参加型デザインとは、区別の線で結ばれます。つながりの線が、「プロジェクトの進め方をデザインする」「プロジェクトデザインフローの作り方」「デザイン」へ伸びます。読み違えを止める三つの制約の注があります。",
+      "caption": "メタデザインを一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-26",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "メタデザインのクラス図"
+    },
+    {
       "id": "unconscious-definition",
       "page": "unconscious",
       "anchor": "READER-unconscious.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",

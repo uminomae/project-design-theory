@@ -1,7 +1,7 @@
 {
  "counts": {
-  "pages": 303,
-  "mapped_pages": 145,
+  "pages": 304,
+  "mapped_pages": 146,
   "sho": 296,
   "touched": 44,
   "chu": 66,
@@ -162,6 +162,7 @@
        "name": "デザイン学",
        "pages": [
         "design",
+        "metadesign",
         "vibe-to-code",
         "what-is-project-design",
         "boundary-objects",
@@ -1047,6 +1048,7 @@
        "name": "デザイン学",
        "pages": [
         "design",
+        "metadesign",
         "vibe-to-code",
         "what-is-project-design",
         "boundary-objects",
@@ -2323,6 +2325,7 @@
        "name": "デザイン学",
        "pages": [
         "design",
+        "metadesign",
         "vibe-to-code",
         "what-is-project-design",
         "boundary-objects",
@@ -2523,6 +2526,7 @@
   "mind-state-words": "心の状態で言葉はどう誤解されるのか",
   "self-stage-circle": "能動・受動と Falling を、自他と認知の円に置く（試し）",
   "design": "デザインとは",
+  "metadesign": "メタデザインとは",
   "carus-onslaught-on-necessity-ja": "ケーラス「パース氏の必然論への猛攻」を、日本語で読む",
   "clausius-art-der-bewegung-ja": "クラウジウス「熱と呼ぶ運動の種類について」（1857）を、日本語で読む",
   "clausius-bewegende-kraft-der-warme-ja": "クラウジウス「熱の動力について」（1850）を、日本語で読む",
