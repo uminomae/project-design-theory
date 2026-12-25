@@ -79,20 +79,26 @@
 </a>
 <a class="uml-link" href="#組織" aria-label="「組織」の章へ"><title>「組織」の章へ</title>
 <rect class="uml-link__hit" x="255" y="224" width="220" height="38" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="259" y="252" font-size="15" text-anchor="start" fill="#334155" font-weight="bold">組織（2）</text>
+<text class="uml-link__name" x="259" y="252" font-size="15" text-anchor="start" fill="#334155" font-weight="bold">組織（3）</text>
 </a>
-<a class="uml-link" href="#野中郁次郎竹内弘高-知識創造企業1996-年の版" aria-label="「野中郁次郎、竹内弘高 —『知識創造企業』（1996 年の版）」の章へ"><title>「野中郁次郎、竹内弘高 —『知識創造企業』（1996 年の版）」の章へ</title>
+<a class="uml-link" href="#ハーバートaサイモン-経営行動邦訳" aria-label="「ハーバート・A・サイモン —『経営行動』（邦訳）」の章へ"><title>「ハーバート・A・サイモン —『経営行動』（邦訳）」の章へ</title>
 <rect x="255" y="264" width="220" height="124" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
 <text class="uml-link__name" x="365.0" y="288" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold" text-decoration="underline">7 : 影響を受けた本</text>
-<text x="365.0" y="312" font-size="13" text-anchor="middle" fill="#475569">野中郁次郎、竹内弘高 —『知識</text>
-<text x="365.0" y="331" font-size="13" text-anchor="middle" fill="#475569">創造企業』（1996 年の版）</text>
+<text x="365.0" y="312" font-size="13" text-anchor="middle" fill="#475569">ハーバート・A・サイモン —『</text>
+<text x="365.0" y="331" font-size="13" text-anchor="middle" fill="#475569">経営行動』（邦訳）</text>
 </a>
-<a class="uml-link" href="#ジムコリンズジェリーポラス-ビジョナリーカンパニー" aria-label="「ジム・コリンズ、ジェリー・ポラス —『ビジョナリー・カンパニー』」の章へ"><title>「ジム・コリンズ、ジェリー・ポラス —『ビジョナリー・カンパニー』」の章へ</title>
+<a class="uml-link" href="#野中郁次郎竹内弘高-知識創造企業1996-年の版" aria-label="「野中郁次郎、竹内弘高 —『知識創造企業』（1996 年の版）」の章へ"><title>「野中郁次郎、竹内弘高 —『知識創造企業』（1996 年の版）」の章へ</title>
 <rect x="490" y="264" width="220" height="124" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
 <text class="uml-link__name" x="600.0" y="288" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold" text-decoration="underline">8 : 影響を受けた本</text>
-<text x="600.0" y="312" font-size="13" text-anchor="middle" fill="#475569">ジム・コリンズ、ジェリー・ポラ</text>
-<text x="600.0" y="331" font-size="13" text-anchor="middle" fill="#475569">ス —『ビジョナリー・カンパニ</text>
-<text x="600.0" y="350" font-size="13" text-anchor="middle" fill="#475569">ー』</text>
+<text x="600.0" y="312" font-size="13" text-anchor="middle" fill="#475569">野中郁次郎、竹内弘高 —『知識</text>
+<text x="600.0" y="331" font-size="13" text-anchor="middle" fill="#475569">創造企業』（1996 年の版）</text>
+</a>
+<a class="uml-link" href="#ジムコリンズジェリーポラス-ビジョナリーカンパニー" aria-label="「ジム・コリンズ、ジェリー・ポラス —『ビジョナリー・カンパニー』」の章へ"><title>「ジム・コリンズ、ジェリー・ポラス —『ビジョナリー・カンパニー』」の章へ</title>
+<rect x="725" y="264" width="220" height="124" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<text class="uml-link__name" x="835.0" y="288" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold" text-decoration="underline">9 : 影響を受けた本</text>
+<text x="835.0" y="312" font-size="13" text-anchor="middle" fill="#475569">ジム・コリンズ、ジェリー・ポラ</text>
+<text x="835.0" y="331" font-size="13" text-anchor="middle" fill="#475569">ス —『ビジョナリー・カンパニ</text>
+<text x="835.0" y="350" font-size="13" text-anchor="middle" fill="#475569">ー』</text>
 </a>
 </svg>
 <figcaption>影響を受けた経営学の本の、分野ごとの並び（章と見出しから描いた図）</figcaption>
