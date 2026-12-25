@@ -315,14 +315,15 @@
 |---|---|---|---|---|---|
 | `business-words-en.html` | Love-Driven Development: Where are the words of business misunderstood? | = | Updated over time (beta) | ○ | 12-16 |
 | `creative-thinking-en.html` | What Is Creative Thinking? | = | Updated over time (beta) | ○ | 12-14 |
+| `gravity-love-en.html` | Isn't love like gravity? — A center that does not move, where nothing is, that cannot be seen from itself, and yet turns everything | - | Under construction | × | - |
 | `insight-en.html` | What Is Insight? | = | Under construction | × | - |
 | `ldd-compare-en.html` | Love-Driven Development: Where It Looks Different from Other People's Theories | = | Under construction | × | - |
-| `ldd-concept-en.html` | Definition of Love-Driven Development — What it sees as the driving source, and what the name points to | = | Under construction | × | - |
+| `ldd-concept-en.html` | Definition of Love-Driven Development — What it sees as the driving source, and what the name points to | ≠ | Under construction | × | - |
 | `ldd-creation-en.html` | Love-Driven Development: What shape does creation take? | = | Updated over time (beta) | ○ | 12-16 |
 | `ldd-development-en.html` | Love-Driven Development: How It Sees Development | = | Under construction | × | - |
 | `ldd-drivers-en.html` | Love-Driven Development: What Has Management Studies Seen as the Driving Source? | = | Under construction | × | - |
 | `ldd-input-en.html` | Love-Driven Development: Arranging the Input | = | Under construction | × | - |
-| `ldd-love-en.html` | Love-Driven Development: What I Want to Call Love | = | Under construction | × | - |
+| `ldd-love-en.html` | Love-Driven Development: What I Want to Call Love | ≠ | Under construction | × | - |
 | `ldd-physics-en.html` | Love-Driven Development: How far does it resemble physics in structure? | = | Updated over time (beta) | ○ | 12-16 |
 | `ldd-practice-en.html` | Love-Driven Development: Training and Practice | = | Under construction | × | - |
 | `ldd-unconscious-en.html` | Love-Driven Development: What is the unconscious? | = | Updated over time (beta) | ○ | 12-16 |

@@ -104,7 +104,7 @@ This page calls this sense "the stability of being connected without confirming"
 
 <details><summary>More — when stability wells up though one cannot see ahead</summary>
 
-Though one cannot see ahead, why does stability well up rather than anxiety? The sister reader "Isn't Love like gravity?" lines up three threads on why it is stability rather than anxiety ([chapter 4](gravity-love.html#gl-manager), in Japanese). What cannot be seen is not because something is missing but because one is riding on it. Stability comes not from knowing but from being connected. Not seeing ahead becomes anxiety when one sees what lies ahead as other; if one is not cut off, the unseen ahead becomes the side one belongs to. These three are an arrangement that used first-person reports as material, not a proof. In this picture, the one connected to is not seen and has not been confirmed.
+Though one cannot see ahead, why does stability well up rather than anxiety? The sister reader "Isn't love like gravity?" lines up three threads on why it is stability rather than anxiety ([chapter 4](gravity-love-en.html#gl-manager)). What cannot be seen is not because something is missing but because one is riding on it. Stability comes not from knowing but from being connected. Not seeing ahead becomes anxiety when one sees what lies ahead as other; if one is not cut off, the unseen ahead becomes the side one belongs to. These three are an arrangement that used first-person reports as material, not a proof. In this picture, the one connected to is not seen and has not been confirmed.
 
 The dividing line changes from person to person, and even within the same person from time to time, and both may be welling up within one person. At the stage of bearing the anxiety of not seeing ahead without filling it, it can be read that the signal of survival is still sounding and the signal of trust is holding it down. pjdhiro sees wondering what it would be if something welled up in a place where the signal is zero as the noticing of kesson (the chapter "[When signals and thoughts part, one feels a lack](love-driven-dev-en.html#ldd-kesson)" of the original reader). In the research looked at here, there is not yet an index for measuring from outside which is welling up and telling them apart.
 
@@ -167,7 +167,7 @@ By what logic the signal of trust wells up is not yet known. About what people c
 
 <strong>pjdhiro's estimate (translated by Claude):</strong> Maybe part of it is evaluating by similarity to the experience of reassurance. From when we were fetuses. When I do metacognition I feel that kind of stability. When only the one who observes remains, I feel something like a connection with others somewhere. Like a wormhole. Maybe the gap from that sense is used as the measure of a sense of something being off, or of good and bad. Beauty, goodness and so on.
 
-A wormhole is something considered in physics as a bridge connecting two distant places (for the physics, see "[What is the Einstein–Rosen bridge?](einstein-rosen-bridge.html)" (in Japanese); it was set beside pjdhiro's image in [chapter 4](gravity-love.html#gl-manager) of the sister reader "Isn't Love like gravity?", in Japanese).
+A wormhole is something considered in physics as a bridge connecting two distant places (for the physics, see "[What is the Einstein–Rosen bridge?](einstein-rosen-bridge.html)" (in Japanese); it was set beside pjdhiro's image in [chapter 4](gravity-love-en.html#gl-manager) of the sister reader "Isn't love like gravity?").
 
 </details>
 
@@ -221,13 +221,13 @@ People move when they feel that something is missing. That missingness is usuall
 
 ### Placing the four explorations on the picture of the gravity well
 
-<a id="ldd-summary"></a>Let us place the explorations so far on the single picture of the [gravity well](gravity-well.html) (in Japanese), the [well in the figure](love-driven-dev-en.html#ldd-well) in the chapter "What comes into view when Love is laid over gravity?". Which part of the picture, whether the shape of the hollow a mass makes, its center, or the picture as a whole, corresponds to what I want to call Love is not yet known. The [four explorations](ldd-concept-en.html#ldd-four) pjdhiro has continued over this year ("What Is Creation", "What Is Consciousness", "Kesson-Driven Thinking" and the reader "Isn't Love like gravity?") look at the same picture from different sides. pjdhiro sees oneself, standing in the hollow, as also in the picture, and that self as being among people.
+<a id="ldd-summary"></a>Let us place the explorations so far on the single picture of the [gravity well](gravity-well.html) (in Japanese), the [well in the figure](love-driven-dev-en.html#ldd-well) in the chapter "What comes into view when Love is laid over gravity?". Which part of the picture, whether the shape of the hollow a mass makes, its center, or the picture as a whole, corresponds to what I want to call Love is not yet known. The [four explorations](ldd-concept-en.html#ldd-four) pjdhiro has continued over this year ("What Is Creation", "What Is Consciousness", "Kesson-Driven Thinking" and the reader "Isn't love like gravity?") look at the same picture from different sides. pjdhiro sees oneself, standing in the hollow, as also in the picture, and that self as being among people.
 
 <div class="tablefit cols-3">
 
 | Exploration | The side it looks at | In the picture of the well |
 |---|---|---|
-| Isn't Love like gravity? | The structure of the place of zero | There is mass at the center. That mass hollows out its surroundings. What has been called attraction is seen as the shape of this hollow. The center itself looks as if nothing is there, is hard to perceive, and cannot be seen from oneself standing in the hollow |
+| Isn't love like gravity? | The structure of the place of zero | There is mass at the center. That mass hollows out its surroundings. What has been called attraction is seen as the shape of this hollow. The center itself looks as if nothing is there, is hard to perceive, and cannot be seen from oneself standing in the hollow |
 | Kesson-Driven Thinking | A logic in which 0 and a value coexist | The center is read as 0 in cognition, yet the body receives the size of the hollow |
 | What Is Consciousness | Two axes for evaluating the hollow | People may be able to evaluate the hollow only up to the two axes of survival and trust. The signal of trust wants to name the hollow Love. It is hard to ignore the signal and pursue survival alone; one ends up going on as if drawn into the hollow |
 | What Is Creation | From the hollow to a vortex arising | The hollow becomes the driving source, orbits (vortices) are born and become a form (a bundle). The driving source and its result |
@@ -240,7 +240,7 @@ People move when they feel that something is missing. That missingness is usuall
 
 Other pages that touch on what I want to call Love are these.
 
-- Isn't it like gravity? — "[Isn't Love like gravity?](gravity-love.html)" (in Japanese)
+- Isn't it like gravity? — "[Isn't love like gravity?](gravity-love-en.html)"
 - What other people have written as Love — "[What is Love?](love-history.html)" (in Japanese)
 
 ## How it may be received at different stages of development
@@ -267,7 +267,7 @@ The last three are looked at in detail, still as questions, in the folds below.
 
 <strong>pjdhiro's question (translated by Claude):</strong> The role of a manager is decision-making. But the role concerning being is not yet clarified. Could it be that being itself is the source?
 
-The sister reader "Isn't Love like gravity?" sets two views side by side on this question ([chapter 4](gravity-love.html#gl-manager), [chapter 5](gravity-love.html#gl-hypothesis), in Japanese). One is the view that the very presence of the person who decides makes the shape of the well's hollow. In the word decision-making, deciding and moving things, and the presence of the person who decides, are still contained undivided. It reads that dividing off the side of movement reveals a layer that does not move but decides the shape around it. The other is the view that that person too is one point drawn to the center and orbiting it.
+The sister reader "Isn't love like gravity?" sets two views side by side on this question ([chapter 4](gravity-love-en.html#gl-manager), [chapter 5](gravity-love-en.html#gl-hypothesis)). One is the view that the very presence of the person who decides makes the shape of the well's hollow. In the word decision-making, deciding and moving things, and the presence of the person who decides, are still contained undivided. It reads that dividing off the side of movement reveals a layer that does not move but decides the shape around it. The other is the view that that person too is one point drawn to the center and orbiting it.
 
 <strong>pjdhiro's view (translated by Claude):</strong> Even managers may be drawn by a central driving source like love.
 
@@ -288,7 +288,7 @@ The moment one divides into good and evil, rational and irrational, that itself 
 
 <details><summary>More — the question of the "between" in human, space and time</summary>
 
-At the root of the view of dividing oneself, pjdhiro places the following question ([chapter 6](gravity-love.html#gl-roots) of the sister reader "Isn't Love like gravity?", in Japanese).
+At the root of the view of dividing oneself, pjdhiro places the following question ([chapter 6](gravity-love-en.html#gl-roots) of the sister reader "Isn't love like gravity?").
 
 <strong>pjdhiro's question (translated by Claude):</strong> What if a human (*ningen*) exists in the between of person and person, and the self (*jibun*) exists where one has divided oneself? I think a question like that is at the root. The word *jibun* expresses exactly that.
 

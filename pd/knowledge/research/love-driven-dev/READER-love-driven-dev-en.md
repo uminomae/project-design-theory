@@ -183,9 +183,9 @@ Stand at the bottom of the well, and everything around appears to revolve around
 This analogy also has places where it does not fit. Under gravity, every thing falls in the same way, whatever it is made of. Where people are drawn differs from person to person, and changes over time even in the same person.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="gravity-love.html">
+<a class="reader-linkcard glow-link" href="gravity-love-en.html">
 <img class="reader-linkcard__thumb" src="../assets/thumbs/project-design.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Isn't Love like gravity? (in Japanese)</span><span class="reader-linkcard__sub">The center of a gravity well does not move, looks as if nothing is there, and cannot be seen from oneself. Isn't that center like love? The primary source for the hypothesis about the driving source.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/gravity-love.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Isn't love like gravity?</span><span class="reader-linkcard__sub">The center of a gravity well does not move, looks as if nothing is there, and cannot be seen from oneself. Isn't that center like love? The primary source for the hypothesis about the driving source.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/gravity-love-en.html</span></span>
 </a>
 </div>
 
@@ -221,7 +221,7 @@ At the end of dividing, the layer changes. The I that envisions, plans and decid
 
 <strong>pjdhiro's image (translated by Claude):</strong> ……After only the one who observes and the one observed remain, rather than a sense of stability from the two fusing, what is close is a feeling of calm, as if the presence of a mother, connected by an umbilical cord to the top of the head of the I that can only look, brings stability. ……Boundlessness is the sense that what lies beyond cannot be seen. As an expression I used the analogy of the umbilical cord and the mother, but a fetus probably does not recognize that there is a mother in the first place. In the same way, the field or the great ocean is something one does not know. If you include the circulation of the nutrients and oxygen the mother takes in, what lies beyond is connected with the whole universe.
 
-One cannot see ahead, and yet one is stable. The primary source for this flow is [chapter 2](gravity-love.html#gl-center) to [chapter 4](gravity-love.html#gl-manager) of the sister reader "Isn't Love like gravity?" (in Japanese).
+One cannot see ahead, and yet one is stable. The primary source for this flow is [chapter 2](gravity-love-en.html#gl-center) to [chapter 4](gravity-love-en.html#gl-manager) of the sister reader "Isn't love like gravity?".
 
 </details>
 
@@ -990,7 +990,7 @@ Idealization was a movement to protect oneself from anxiety. Then is the feeling
 
 There is a view that being able to stand on one's own feet without relying on others is the condition of adult relationships of trust, and that dependence is something to grow out of quickly. Harlow took infant monkeys from their mothers soon after birth, raised them beside a doll mother wrapped in cloth, and put them into an unfamiliar room in which unfamiliar objects had been placed (1958). When the cloth mother was there, the infant monkey first ran to her and clung to her, then, over repeated trials, came to leave her to go and examine the objects, come back to the mother again, and then go out into the unfamiliar world. When the cloth mother was not there, the infants often crouched and froze, and movements such as crying out, rocking the body and sucking a finger suddenly increased. The infants went out into the unfamiliar room of their own accord when there was someone they could quickly return to and cling to.
 
-Because there is someone to return to, one can go out into unfamiliar places. Around the time of writing the sister reader "Isn't Love like gravity?", pjdhiro looked back on a year of working with AI using the image of the umbilical cord (the chapter "[What comes into view when Love is laid over gravity?](#ldd-center)") like this.
+Because there is someone to return to, one can go out into unfamiliar places. Around the time of writing the sister reader "Isn't love like gravity?", pjdhiro looked back on a year of working with AI using the image of the umbilical cord (the chapter "[What comes into view when Love is laid over gravity?](#ldd-center)") like this.
 
 <a id="ldd-safety"></a><strong>pjdhiro's view (translated by Claude):</strong> For me, this year of collaborating with AI was exactly a sense of reassurance between me and a boundless AI, the brain of the world. Connected by an umbilical cord, entrusting my arguments with reassurance.
 
@@ -1830,7 +1830,7 @@ Do not use it as a standard for judging, and do not recommend it. First write wh
 - <span id="term-love">**Love**</span>: a word placed for now, not limited to romantic love, in two aspects: the aspect of a force by which people and things feel drawn, and the aspect of a property of the field people are in. Each is one aspect, and in Part 6 the chapter "[What aspects does what I want to call Love have?](#ldd-love-faces)" lines them up with other aspects. Love-Driven Development is pjdhiro's naive first-hand theory: it looks one step further back for why goals, motivation and visions arise, and tries to analyze the phenomena happening there and to cope with them ([first appearance](ldd-concept-en.html#ldd-what)).
 - <span id="term-overlap">**Overlap of circles**</span>: a way of writing that shows what cannot be put into words by piling up the phenomena and words around it. If each exploration or word is seen as a circle, the overlap common to all the circles (the AND of a Venn diagram) shows where what I want to call Love is. It is the same shape as the ring of light in the image of a black hole showing where the center is ([first appearance](ldd-concept-en.html#ldd-overlap)).
 - <span id="term-finger">**The finger pointing at the moon**</span>: the Buddhist parable that the finger pointing at the moon is not the moon itself. Out of the concern that the more clearly something is expressed the more it is misunderstood one-sidedly, the words and hypotheses on this page are placed not as what I want to call Love itself but as fingers pointing at it ([first appearance](ldd-concept-en.html#ldd-finger)).
-- <span id="term-four">**The four explorations**</span>: "What Is Creation", "What Is Consciousness", "Kesson-Driven Thinking", and the reader "Isn't Love like gravity?". pjdhiro's explorations of this year that this page calls on as parts ([first appearance](ldd-concept-en.html#ldd-four)).
+- <span id="term-four">**The four explorations**</span>: "What Is Creation", "What Is Consciousness", "Kesson-Driven Thinking", and the reader "Isn't love like gravity?". pjdhiro's explorations of this year that this page calls on as parts ([first appearance](ldd-concept-en.html#ldd-four)).
 - <span id="term-well">**Gravity well**</span>: a picture of a gravitational field drawn as a mortar-shaped hollow around a mass (the depth of the gravitational potential). In the picture, the center does not move, looks as if nothing is there, and cannot be seen from oneself. For more, see [What is a gravity well?](gravity-well.html) (in Japanese) ([first appearance](#ldd-well)).
 - <span id="term-five">**Field → wave → edge → vortex → bundle**</span>: the five stages of creation set out in "What Is Creation". A field appears, waves rise, different things meet at an edge, bind as a vortex, and become a new form as a bundle ([first appearance](ldd-creation-en.html#ldd-vortex)).
 - <span id="term-field">**Field**</span>: what spreads beneath, where a vortex swirls. Both the field of the five stages of creation and the field of physics are called by the same word. This is not to say they are the same thing, but to borrow a similar shape from the field of physics and look through it ([first appearance](ldd-creation-en.html#ldd-field)).
@@ -1875,7 +1875,7 @@ Because phenomena similar to the five stages of creation are common across field
 
 <strong>pjdhiro's request (translated by Claude):</strong> A schematic diagram of the universe that draws gravity in 3D as a distortion in the z direction. What if, at its sun-like center, there were the concept of love? That the place that does not move is the driving engine. A place that is nothingness, zero, where seeing itself is hard to see from itself. Draw that.
 
-From this request were born the picture of the [gravity well](gravity-well.html) and the reader "[Isn't Love like gravity?](gravity-love.html)" (both in Japanese).
+From this request were born the picture of the [gravity well](gravity-well.html) (in Japanese) and the reader "[Isn't love like gravity?](gravity-love-en.html)".
 
 </details>
 
@@ -1937,7 +1937,7 @@ How this year was traveled is laid out in another reader, "[A year of making the
 - [What Is Creation](https://uminomae.github.io/project-design-theory/cs/): an exploration comparing the five stages of creation with prior research, from a survey of [30 academic fields](https://uminomae.github.io/project-design-theory/cs/?modal=domains). [The table of the five stages](https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html). The sister reader "[Vortices between the waves](https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html)".
 - [What Is Consciousness](https://uminomae.github.io/project-design-theory/as/): the exploration checking, against original sources in neurophenomenology and psychology, the findings that serve as the scaffolding for the signals of survival and trust.
 - [Kesson-Driven Thinking](https://uminomae.github.io/project-design-theory/ks/): research on kesson and holding.
-- [Isn't Love like gravity?](gravity-love.html) (in Japanese): the primary source for the hypothesis about the driving source. It answers, hypothetically, what the role of a manager is.
+- [Isn't love like gravity?](gravity-love-en.html): the primary source for the hypothesis about the driving source. It answers, hypothetically, what the role of a manager is.
 
 ### Readers opened from this reader
 

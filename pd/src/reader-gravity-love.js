@@ -210,7 +210,10 @@ function makePanel(host, spec, onResize) {
             if (spec.bodies && W > 300) {
                 ctx.fillStyle = pal.mid;
                 ctx.font = '12px ' + cssVar('--sans', 'sans-serif');
-                ctx.fillText(spec.bodies[i], s[0] + rad + 3, s[1] - rad);
+                // 名前が右の端で切れるときは、点の左に出す（英語は語が長い）
+                const nameW = ctx.measureText(spec.bodies[i]).width;
+                const nameX = s[0] + rad + 3 + nameW > W ? s[0] - rad - 3 - nameW : s[0] + rad + 3;
+                ctx.fillText(spec.bodies[i], nameX, s[1] - rad);
             }
         });
 

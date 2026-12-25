@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  gravity-love.html の英語版（2026-12-25・Claude の全訳・手書き）。中身を直すときは、日本語版と同じ所を両方直す。
+  日本語版だけにあるもの：UML の印とクラス図（定義の図は日本語版に一枚だけ置く）、LLM 向けの長い要約の全文。
+  図の英語は src/reader-gravity-love.js が <html lang="en"> を見て切り替える。
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-view">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="own-lib">
+    <meta name="pd-dita-type" content="pdInquiry">
+    <meta name="pd-dita-note" content="読む：一つだけ：題の問い「愛は、重力に似ていないか」を立て、「これまで、どう言われてきたか」から、経営者の役割への仮説、「先が見えないのに、安定する」など、事実・比喩・推測を分けて組み直す（章は見出しの外の部立てで書かれる）">
+    <meta name="robots" content="noindex">
+    <title>Isn't love like gravity? — A center that does not move, where nothing is, that cannot be seen from itself, and yet turns everything | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/gravity-love-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/gravity-love.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/gravity-love-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="The center of a gravity well does not move, looks as if nothing is there, and cannot be seen from itself, and yet it turns everything around it. Isn't love like that? A reader that looks for power as a driving source, which moves what is around it, from the similarity in structure of two phenomena. In the second half, on the basis of that similarity, it answers the question &quot;what is the role of a manager?&quot; hypothetically.">
+    <meta property="og:title" content="Isn't love like gravity? — A center that does not move, where nothing is, that cannot be seen from itself, and yet turns everything">
+    <meta property="og:description" content="The center of a gravity well does not move, looks as if nothing is there, and cannot be seen from itself, and yet it turns everything around it. Isn't love like that? A reader that looks for power as a driving source, which moves what is around it, from the similarity in structure of two phenomena. In the second half, on the basis of that similarity, it answers the question &quot;what is the role of a manager?&quot; hypothetically.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/gravity-love-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/gravity-love.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Isn't love like gravity? — A center that does not move, where nothing is, that cannot be seen from itself, and yet turns everything">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/gravity-love.png">
+    <meta property="article:published_time" content="2026-12-25">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "creativeWorkStatus": "Draft",
+          "headline": "Isn't love like gravity? — A center that does not move, where nothing is, that cannot be seen from itself, and yet turns everything",
+          "url": "https://uminomae.github.io/project-design-theory/reader/gravity-love-en.html",
+          "image": "https://uminomae.github.io/project-design-theory/assets/ogp/gravity-love.png",
+          "inLanguage": "en",
+          "translationOfWork": {"@type": "Article", "url": "https://uminomae.github.io/project-design-theory/reader/gravity-love.html", "inLanguage": "ja"},
+          "author": {"@type": "Person", "name": "Claude"},
+          "contributor": {"@type": "Person", "name": "pjdhiro"},
+          "datePublished": "2026-12-25",
+          "abstract": "The center of a gravity well does not move, looks as if nothing is there, and cannot be seen from itself, and yet it turns everything around it. Isn't love like that? A reader that looks for power as a driving source, which moves what is around it, from the similarity in structure of two phenomena. In the second half, on the basis of that similarity, it answers the question \"what is the role of a manager?\" hypothetically.",
+          "keywords": "love, gravity, role of a manager, decision-making, metacognition, gravitational potential, rubber-sheet model, unmoved mover, viewpoint, nothingness, similarity in structure, nonduality, Einstein–Rosen bridge, Kesson-Driven Thinking, negative capability, Love-Driven Development, Project Design Theory"
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="gravity-love.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="gravity-love-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this reader (for LLMs with no context; not shown to people)</h2>
+        <p>This is the English edition, translated by Claude, of a reader on management studies and project design. The Japanese original (gravity-love.html) holds a longer version of this summary. The question of this page is "isn't love like gravity?". What it is concerned with is power as a driving source: usually one sees what is moving as what does the moving, but may what moves the surroundings not be the center that does not move? It does not explain love by the law of gravity; it asks about the similarity in structure of two phenomena, writes facts, metaphors and conjecture apart, and gives no conclusion. In the second half it answers the question "what is the role of a manager?" hypothetically.</p>
+        <p>Chapters: 1 two wells of the same shape (figure). 2 the center of a gravity well: it does not move, nothing is there, it cannot be seen from itself. 3 isn't that center like love: seen also as a distortion of the field (pjdhiro's hypothesis of a Love field), where the analogy does not fit, and precedents in order of year (Empedocles, Aristotle, Augustine, Thomas Aquinas, Dante, Fourier, Weil, Teilhard). 4 back to the manager: decision-making contains Doing and Being without their being divided; metacognition as the work of dividing oneself; the point where the I that watches and the I that is watched can no longer be divided; one cannot see ahead, and yet one is stable (pjdhiro's image of the umbilical cord). 5 a hypothesis: being itself is the source; an imaginary axis of being orthogonal to the axis of action (cos 90° = 0); field and fluctuation give birth to the vortex; even managers may be drawn by a center like love. 6 the question at the root: the between of person and person, and where one has divided oneself. Then: what it means to be not two, the sorting of facts and metaphors, questions left open, and where the reader is within Project Design Theory.</p>
+        <p>Sorting: descriptions of physics are facts; that the point from which one is looking does not appear in the field of view is a logic of viewpoint; the correspondences of metacognition with the electron and of love with a manager are metaphors of structure; the claims about love, managers and being are conjecture (held questions). pjdhiro's first-person reports are treated as material and not as evidence.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude Opus 5.6), and translated from the Japanese original by Claude.</b> Last updated: 2026-12-25<br>
+                Last review: none yet for this English edition.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/reader/gravity-love-en.html">the English manuscript on GitHub</a><br>
+                Note: <b>this is a note under exploration.</b> <b>Translated by Claude on 2026-12-25 from the Japanese version last updated on 2026-12-24.</b> The original is <a href="gravity-love.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero" id="overview">
+                <p class="reader-kicker">What is the role of a manager? — <span class="nb">from the similarity in structure</span> of love and gravity, <span class="nb">a hypothetical answer</span></p>
+                <h1>Isn't love like gravity?</h1>
+                <p class="reader-subtitle">A center that does not move, where nothing is, that cannot be seen from itself, and yet turns everything</p>
+                <p class="reader-meta">The figures can be turned by dragging (the two move together)<br><a href="../index.html?lang=en">Project Design</a></p>
+            </header>
+            <article class="reader-article prose-block">
+
+<div class="reader-lead glow-card" id="gl-gist"><span class="reader-lead__label">In short</span>
+<p>On this page Claude puts together pjdhiro's view, looks at whether the center of a gravity well and the shape of love are similar, and brings that similarity to the question of the role of a manager.</p>
+<p>Question: Isn't love like the center of a gravity well?</p>
+<p>Answer for now: As a hypothesis, the page supposes that behind a manager's deciding and moving things there may also be a layer in which being there itself works as the source.</p>
+<p>Outline: The page starts from whether gravity and love are similar, sets the properties of the center of the well beside love, divides a manager's decision-making to look at its layers, and moves on to the hypothesis of whether being itself is the source, and to the question of the between of person and person.</p>
+</div>
+
+<p class="reader-summary__title">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>Isn't love like gravity? As a center that does not move, that has nothing there, that cannot be seen from itself, and yet turns everything around it, are the two shapes similar?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>The center of a gravity well does not move and cannot be seen from itself, and yet it turns everything around it. This reader asks whether love is like that too, and looks at where the two structures are similar. It then places the hypothesis that behind a manager's deciding and moving things there may be a layer in which being there itself works as the source. It gives no conclusion and goes on widening the question.</p>
+</div>
+
+<div class="reader-epigraph">
+<p>The love that moves the sun and the other stars</p>
+<p class="reader-epigraph-orig" lang="it">l'amor che move il sole e l'altre stelle</p>
+<p class="reader-epigraph-src">— Dante, <i>Divine Comedy</i>, Paradiso, Canto 33, line 145 (<a href="https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-33/">original text and commentary</a>)</p>
+</div>
+
+<p>The question of this reader is "<strong>isn't love like gravity?</strong>". It does not explain love by the law of gravity. It asks whether the shapes of the two phenomena, that is, their structures, are similar.</p>
+<p>The center of a gravity well does not move and cannot be seen from itself, and yet it turns everything around it. Isn't love like that too? Usually one sees what is moving as what does the moving, so neither of them is readily counted among the things that move others.</p>
+<p><strong>In the first place</strong>, what is <strong>power as a driving source</strong>, which moves what is around it? In <a href="https://uminomae.github.io/project-design-theory/cs/?lang=en">What Is Creation</a>, too, this is still a question. This reader is one of the attempts to look for that driving source.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="https://uminomae.github.io/project-design-theory/cs/?lang=en">
+<img class="reader-linkcard__thumb" src="../assets/thumbs/creation-space.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Creation</span><span class="reader-linkcard__sub">Exploring the five stages of creation (field → wave → edge → vortex → bundle) from 30 academic fields.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/cs</span></span>
+</a>
+</div>
+
+<p>This question has something before it. In the course of looking for the driving source, an attempt was being made to picture what moves the <a href="https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html">vortices between the waves</a> (in Japanese) of creation, behind the sea and the waves. Applying the words nothingness, zero or emptiness only adds to the confusion. What was being looked for was a shape that can be grasped with the eyes and with a plain sense. There is one more thread. Beyond repeated <strong>metacognition</strong>, in which one watches what is inside oneself as an object, when one tries to put into words what is held to be the higher recognition in the <strong>stages of ego development</strong>, one meets the keyword <strong>nonduality</strong>. It is a way of seeing things in which two are neither lined up and made compatible nor melted into one, but seen as not two. What set out that metacognition and those stages of ego development beforehand is the <a href="stages-screener.html">Breadth-of-Perspective Screener</a> (in Japanese). How can this nonduality be expressed experientially, in a shape that can be grasped with the eyes? What welled up while thinking about this was "isn't love like gravity?". For pjdhiro it was a question they noticed as if pointing at something they had been dimly storing up.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="stages-screener.html">
+<img class="reader-linkcard__thumb" src="../assets/thumbs/stages-screener.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Breadth-of-Perspective Screener (in Japanese)</span><span class="reader-linkcard__sub">A page for noticing things about metacognition. Answer 16 questions, and a rough guide appears to what you can now watch as an object, and from inside what you are watching.</span><span class="reader-linkcard__url">project-design-theory/reader/stages-screener.html</span></span>
+</a>
+</div>
+
+<p>The first half (chapters 1 to 3) looks at how far the center of a gravity well and love are similar as structures. The second half (chapters 4 to 6) brings that similarity to a question of management studies, "what is the role of a manager?". It is the hypothesis that behind a manager's deciding and moving things there may be a layer in which being there itself works as the source. It is one of the topics of <a href="../index.html?lang=en">Project Design</a>. Facts of physics, metaphors and conjecture are written apart, and they are sorted in <a href="#facts-and-metaphors">the table at the end</a>. It gives no conclusion and goes on widening the question.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../index.html?lang=en">
+<img class="reader-linkcard__thumb" src="../assets/ogp/home.jpg" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Project Design Theory</span><span class="reader-linkcard__sub">Love-Driven Development. Seeing a project as an event that includes both Doing (what is done) and Being (what is happening).</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory</span></span>
+</a>
+</div>
+
+<!-- The break between the overview and the main text (DESIGN-RULES §16) -->
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="gl-similar" open><summary>1. Are gravity and love similar?</summary><div class="secbody">
+
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's request (translated by Claude):</strong> A schematic diagram of the universe that draws gravity in 3D as a distortion in the z direction. What if, at its sun-like center, there were the concept of love? That the place that does not move is the driving engine. A place that is nothingness, zero, where seeing itself is hard to see from itself. Draw that.</p>
+</blockquote>
+
+<div class="microworld glow-card" data-gravity-love role="group" aria-label="An interactive figure placing a gravity well and a well of love side by side">
+    <p class="mw-title">Two wells of the same shape</p>
+    <div class="gl-pair">
+        <div data-gl-panel data-label="A　Gravity" data-center="Sun" data-accent="navy"
+             data-bodies="Mercury,Venus,Earth,Mars,Jupiter"
+             data-aria="Figure A: a grid sinks deeper toward the center, and five planets orbit around it. The Sun at the center does not move.">
+            <div class="gl-stage"></div>
+            <p class="gl-caption">Center = the Sun. Depth of the hollow = gravitational potential</p>
+        </div>
+        <div data-gl-panel data-label="B　Love" data-center="Love" data-accent="coral"
+             data-bodies="People,Intentions,Actions,Feelings,Relations"
+             data-aria="Figure B: love is at the center of a hollow of the same shape, and people, intentions, actions, feelings and relations orbit around it. The center does not move.">
+            <div class="gl-stage"></div>
+            <p class="gl-caption">Center = love. Depth of the hollow = strength of attraction (a metaphor)</p>
+        </div>
+    </div>
+    <div class="mw-controls"></div>
+    <p class="mw-status" aria-live="polite"></p>
+    <p class="mw-fallback">(Where JavaScript runs, two 3D wells appear here side by side. In both, a grid sinks toward the center and five points orbit around it. The center on the left is the Sun; the center on the right is love. Press "View from the center" to look around from the bottom of the hollow.)</p>
+</div>
+
+<p>(How to read the figure: <a href="gravity-well.html#gw-what">What does the gravity well depict?</a> / <a href="gravity-well.html#gw-caution">Points to note when looking at the picture</a>; both in Japanese)</p>
+
+<p>Why do these two look the same shape? First the figure on the left, the side of gravity, is looked at.</p>
+
+</div></details><details class="sec" id="gl-center" open><summary>2. The center of a gravity well — it does not move, nothing is there, and it cannot be seen from itself</summary><div class="secbody">
+
+<p>Look at the center of the figure on the left. Where is the driving source of what is turning around it?</p>
+
+<ul>
+<li><strong>It does not move, and yet it drives.</strong> In this picture the center never moves once. Even so, in the actual solar system the paths of what orbits around it are determined by the initial motion of each and by the shape of the hollow the center has made.</li>
+<li><strong>Nothing is there.</strong> What turns the surroundings is less the "thing" placed at the center than the shape of the hollow the center has made.</li>
+<li><strong>It cannot be seen from itself.</strong> Stand at the bottom of the well, and everything around can be seen, but the very center one is looking from shows up in no direction one faces.</li>
+</ul>
+<p>(In more detail: <a href="gravity-well.html#gw-center">Three properties of the center</a> / <a href="gravity-well.html#gw-faq">A common misunderstanding: does the Sun really not move?</a>; both in Japanese)</p>
+<p>What determines how the surroundings turn is in a place without movement. This is the opposite direction from the usual view that "what is moving does the moving".</p>
+<p>That nothing is at the center and that the center cannot be seen from itself may be two faces of one and the same property. It is the reading that if it were something it should be visible, but because it is not anything it cannot be seen.</p>
+
+<p id="gl-detour">In physics there are "centers" other than the Sun as well. In the images of black holes (such as the image of M87 published in 2019), the center itself does not appear; the ring of light around it and the shadow do. For the electron, no size has been found however finely it is examined. Each has places that are similar and places that are not. Black holes are dealt with in a chapter of "<a href="gravity-well.html#gw-blackhole">What is a gravity well?</a>", and elementary particles such as the electron in "<a href="looking-closer.html">What happens when one looks ever more closely?</a>" (both in Japanese).</p>
+
+</div></details><details class="sec" id="gl-love" open><summary>3. Isn't that center like love?</summary><div class="secbody">
+
+<p>Now back to the figure on the right. A place that does not move, where nothing is, that cannot be seen from itself, and yet turns everything around it. Isn't it like love?</p>
+<ul>
+<li><strong>It does not move, and yet it moves others.</strong> Love itself goes nowhere, but around it people move, choose, and come closer or draw apart.</li>
+<li><strong>Nothing is there.</strong> Love is not a thing one can point at and take out, saying "this". Even so, people and actions are drawn there.</li>
+<li><strong>It cannot be seen from itself.</strong> Before it is something to look at, love may be the place from which one is looking at people and the world. If so, the love within oneself is what shows up least to one's own eyes.</li>
+</ul>
+
+<h3 id="gl-field">Seeing it not only as a center but also as a distortion of the field</h3>
+<p>So far we have looked at the center of the well. Next we look at the hollow around the center, that is, at the field. In the five stages of creation, the field fluctuates, waves rise, and vortices swirl between the waves. What do that field, and the driving source that makes the vortices swirl, resemble? To pjdhiro, gravity felt close. Seeing that Love also seems related to something like a gravitational field, pjdhiro placed the following hypothesis.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's hypothesis (translated by Claude):</strong> In a field where waves appear as if made of grains of love, a Love field, the universe and we drift as if drawn by the distortions of the field of Love.</p>
+</blockquote>
+<p>Love-Driven Development places Love, for now, with <a href="ldd-concept-en.html#ldd-definition">two faces</a>: the face of a force by which one feels drawn, and the face of the character of a field that people are in. As an analogy for this, pjdhiro adds the relation between gravity and spacetime. Gravity is felt as a force that draws things, and in general relativity it is also written as a character of a field: the distortion of spacetime around a mass. Stars and light alike travel along that distortion, and those inside do not see a hollowed surface with their eyes.</p>
+<p>Dots connecting within one person, being moved by fluctuations of the field, and people gathering and something beginning to be born may all, to put it as an analogy, happen within that distortion.</p>
+<p id="gl-limit">This analogy also has places where it does not fit. Where only gravity is at work, every thing falls in the same way, whatever it is made of. Where people are drawn differs from person to person, and changes over time even in the same person.</p>
+<h3 id="gl-said">How has it been spoken of so far?</h3>
+<p>This similarity is not a new idea. Ways of speaking that lay love over weight or over a force of attraction appear in many ages, from antiquity to the present. They are lined up here in order of year. (The links on names go to chapters of a page in Japanese.)</p>
+<ul>
+<li><strong><a href="love-history.html#lh-empedocles">Empedocles</a> (5th century BCE)</strong>: He wrote that Love gathers the four roots, fire, air, earth and water, into one, and that Strife pulls them apart. It is an old example of calling the force of attraction and the force of separation by the names of love and strife (<a href="https://sourcebooks.web.fordham.edu/ancient/empedocles-fragments.asp">fragment 17</a>).</li>
+<li><strong><a href="love-history.html#lh-aristotle">Aristotle</a> (4th century BCE)</strong>: He wrote that the "unmoved mover", which moves the heavens without itself moving, moves them <strong>as something loved</strong> (<a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0052:book=12:section=1072b"><i>Metaphysics</i>, Book Λ, chapter 7</a>).</li>
+<li><strong><a href="love-history.html#lh-augustine">Augustine</a> (around 400)</strong>: After saying that bodies make for their own places by their respective weights, fire upward and a stone downward, he wrote "<strong>my weight is my love</strong>". It is a sentence saying that wherever I am carried, I am carried by love (<a href="https://www.thelatinlibrary.com/augustine/conf13.shtml"><i>Confessions</i>, Book 13</a>).</li>
+<li><strong><a href="love-history.html#lh-aquinas">Thomas Aquinas</a> (13th century)</strong>: He wrote that a heavy thing's being born to make for the center is due to its weight, and that this may be called "natural love" (<a href="https://www.newadvent.org/summa/2026.htm"><i>Summa Theologiae</i></a>).</li>
+<li><strong><a href="love-history.html#lh-dante">Dante</a> (14th century)</strong>: The line placed at the start is the last line of the <i>Divine Comedy</i>. The long journey through hell to heaven closes by calling what moves the sun and the other stars love (<a href="https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-33/">Paradiso, Canto 33</a>).</li>
+<li><strong><a href="love-history.html#lh-fourier">Charles Fourier</a> (1808)</strong>: He wrote that the laws of passionate attraction, which draws people, agree at every point with the laws of material attraction explained by Newton and Leibniz (<a href="https://archive.org/details/oeuvrescompltes01four"><i>The Theory of the Four Movements</i></a>). He tried to see the world of things and the world of the mind through one mechanism of movement.</li>
+<li><strong>Simone Weil (1947)</strong>: She wrote that the natural movements of the soul follow laws similar to physical gravity, and that grace alone is the exception (<a href="https://www.routledge.com/Gravity-and-Grace-1st-Edition/Weil/p/book/9780415290012"><i>Gravity and Grace</i></a>). It is a way of speaking that sets the law of gravity at work in the natural movements of the soul against grace, its exception.</li>
+<li><strong><a href="love-history.html#lh-teilhard">Teilhard de Chardin</a> (1955)</strong>: He called love "the affinity of being with being" and wrote that even in the molecule there is an inclination to unite. He also writes that the universal gravity of bodies, whether seen as a force or as a curvature, is only the reverse side or the shadow of what really moves nature (<i>The Phenomenon of Man</i>, a book).</li>
+</ul>
+<p>Lined up, all of them lay love or grace over things gathering, moving, or following weight. What differs is the relation to weight. There is the way of speaking that sees love as weight itself (Augustine), the way that calls being born, by weight, to make for the center natural love (Thomas), the way that sees it as the same law as weight (Fourier), the way that sees weight as the reverse side or shadow of what really moves nature (Teilhard), and the way that sees it as working from outside weight (Weil's grace). The view that lays love over what moves others without moving goes back at least to Aristotle, more than two thousand years ago.</p>
+<details>
+<summary>More — the original text of each</summary>
+<p>The original texts are quoted in short pieces. The English is by the translators named; where no translator is named, it is Claude's. The links on names go to the chapters of "<a href="love-history.html">What is Love?</a>" (in Japanese), which lines up, together with the surrounding context, what each person wrote love as, and the links on titles go to the text of the originals.</p>
+<ul>
+<li><a href="love-history.html#lh-empedocles">Empedocles</a>, <a href="https://sourcebooks.web.fordham.edu/ancient/empedocles-fragments.asp">fragment 17</a> (Burnet's English translation): "At one time all uniting in one through Love, at another each borne in different directions by the repulsion of Strife."</li>
+<li><a href="love-history.html#lh-aristotle">Aristotle</a>, <i><a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0052:book=12:section=1072b">Metaphysics</a></i>, Book 12, 1072b (Tredennick's English translation): "it causes motion as being an object of love".</li>
+<li><a href="love-history.html#lh-augustine">Augustine</a>, <i><a href="https://www.thelatinlibrary.com/augustine/conf13.shtml">Confessions</a></i>, Book 13, chapter 9, section 10: "corpus pondere suo nititur ad locum suum." A body, by its weight, makes for its own place. "ignis sursum tendit, deorsum lapis" Fire tends upward, a stone downward. After that comes "pondus meum amor meus; eo feror, quocumque feror." My weight is my love; by it I am carried, wherever I am carried.</li>
+<li><a href="love-history.html#lh-aquinas">Thomas Aquinas</a>, <i><a href="https://www.newadvent.org/summa/2026.htm">Summa Theologiae</a></i>, First Part of the Second Part, Question 26, Article 1 (English translation by the Fathers of the English Dominican Province): "the connaturalness of a heavy body for the centre, is by reason of its weight and may be called "natural love.""</li>
+<li><a href="love-history.html#lh-dante">Dante</a>, <i>Divine Comedy</i>, <a href="https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-33/">Paradiso, Canto 33</a>, line 145: "l'amor che move il sole e l'altre stelle" The love that moves the sun and the other stars.</li>
+<li><a href="love-history.html#lh-fourier">Fourier</a>, <i><a href="https://archive.org/details/oeuvrescompltes01four">The Theory of the Four Movements</a></i>, section 3 of the preliminary discourse, "On passionate attraction and its connection with the exact sciences": "les lois de l'Attraction passionnée étaient en tout point conformes à celles de l'Attraction matérielle, expliquées par Newton et Leibnitz" The laws of passionate attraction agreed at every point with those of material attraction explained by Newton and Leibniz. The same sentence goes on to say that there is one mechanism of movement for the material world and for the spiritual world.</li>
+<li>Weil, the first section, "Gravity and Grace", of <i><a href="https://www.routledge.com/Gravity-and-Grace-1st-Edition/Weil/p/book/9780415290012">Gravity and Grace</a></i> (English translation): "All the natural movements of the soul are controlled by laws analogous to those of physical gravity. Grace is the only exception."</li>
+<li><a href="love-history.html#lh-teilhard">Teilhard</a>, <i>The Phenomenon of Man</i>, Part 4, chapter 2, the section "Love as Energy" (English translation, a book): he calls love "the affinity of being with being" and writes that it is not peculiar to human beings. A passage follows saying that if there were no inclination to unite even in the molecule, human love could not appear. Of gravity he writes that "Whether as a force or a curvature, the universal gravity of bodies" is only the "reverse or shadow" of what really moves nature.</li>
+</ul>
+</details>
+<details class="pd-info">
+<summary>Sources: how it has been spoken of so far (originals and translations)</summary>
+<p>Aristotle: <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0052:book=12:section=1072b"><i>Metaphysics</i>, Book 12, 1072b</a> (Perseus Digital Library; Tredennick's English translation; the passage "it causes motion as being an object of love") / Empedocles: <a href="https://sourcebooks.web.fordham.edu/ancient/empedocles-fragments.asp">Fragments (tr. Burnet)</a> (Fordham University, Internet Ancient History Sourcebook; the numbers are Burnet's) / Augustine: <a href="https://www.thelatinlibrary.com/augustine/conf13.shtml"><i>Confessions</i>, Book 13 (Latin)</a> (The Latin Library) / Thomas Aquinas: <a href="https://www.newadvent.org/summa/2026.htm"><i>Summa Theologiae</i>, First Part of the Second Part, Question 26</a> (New Advent; English translation by the Fathers of the English Dominican Province, 1920) / Dante: <a href="https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-33/">Digital Dante — Paradiso, Canto 33</a> (Columbia University; original text, English translations, commentary), <a href="https://dante.princeton.edu/pdp/">Princeton Dante Project</a> (Princeton University; original text, readings, notes), <a href="https://www.aozora.gr.jp/cards/000961/card4820.html">Aozora Bunko, <i>Divine Comedy 03: Paradise</i></a> (tr. Heizaburo Yamakawa, in Japanese) / Fourier: <a href="https://archive.org/details/oeuvrescompltes01four"><i>Œuvres complètes</i>, vol. 1 (1846; contains <i>The Theory of the Four Movements</i>)</a> (Internet Archive; what was checked is this reissue, and it has not been checked against the first edition of 1808) / Weil: <i>Gravity and Grace</i> (English translation 1952; original <i>La pesanteur et la grâce</i>, 1947; <a href="https://www.routledge.com/Gravity-and-Grace-1st-Edition/Weil/p/book/9780415290012">Routledge edition</a>) / Teilhard de Chardin: <i>The Phenomenon of Man</i> (English translation by Bernard Wall, 1959; original <i>Le Phénomène humain</i>, 1955), Part 4, chapter 2, "Beyond the Collective: The Hyper-Personal", the section "Love as Energy", pp. 264–265 (a book; because the translation is still under copyright, no link to the full text is placed)</p>
+</details>
+
+</div></details><details class="sec" id="gl-manager" open><summary>4. Considerations — back to the manager: as decision-making is divided, the layer changes</summary><div class="secbody">
+
+<p>From here we go back to the manager.</p>
+
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's interpretation (translated by Claude):</strong> The role of a manager is decision-making. But the role concerning being is not yet clarified. Could it be that being itself is the source?</p>
+</blockquote>
+
+<p>Decision-making is the work of thinking, deciding and moving things. It can also be called the work of giving a direction to each of the things around one.</p>
+<p>However, the word "decision-making" has mixed into it not only movement but also something originally separate: that the person who decides is there, and that the person's will is there. <a href="../index.html?lang=en">Project Design</a> sees a project as an event that includes both "<a href="../index.html?lang=en#doing">what is done (Doing)</a>" and "<a href="../index.html?lang=en#being">what is happening (Being)</a>". In those words, inside the single word decision-making, Doing and Being are contained without yet being divided.</p>
+<p>So let us first see decision-making as "movement" and try cutting out from it what belongs to Being. There is one premise here. When one tries to cut out "being" and look into it, the road divides in two. Look into being as matter, and it becomes chemistry and physics. What lies ahead when things are divided further and further is the world of elementary particles and quanta, also touched on in chapter 2. Look into being as mind, and it becomes a field such as neurophenomenology. Neurophenomenology is a field that sets first-person descriptions, which watch experience carefully from inside, against brain science, and it also takes trained introspection such as meditation as a clue (proposed in 1996 by the neuroscientist Francisco Varela). That quantum theory appears side by side with <i>shikan</i> and metacognition from here on is because these two roads are being looked at side by side.</p>
+<p>pjdhiro lays the work of "cutting out" on the side of mind over metacognition.</p>
+<p>At the center of metacognition is a working called making the self an object. It is coming to be able to watch, as if pointing at them, feelings and thoughts that could not be seen because they overlapped with oneself (in more detail, "<a href="metacognition.html#mc-self-object">What is metacognition?</a>", in Japanese). Metacognition is the work of repeating this "dividing". Cutting out what belongs to Being from decision-making, too, is to watch in this way the self that is deciding.</p>
+<p>As a page for checking this "dividing" for oneself, Project Design Theory provides the <a href="stages-screener.html">Breadth-of-Perspective Screener</a> (in Japanese). It is a page for noticing things about metacognition while answering 16 questions. The table "<a href="developmental-stages.html#何を対象にできるかできないか">What can and cannot be made an object</a>" in <a href="developmental-stages.html">What are developmental stages?</a> (in Japanese), which holds the explanation of the stages, lines up stage by stage how what could not be watched at one stage, because it overlapped with oneself, moves to the side of what is watched at the next. It is the figure of what happens when one says again "there is a me who is angry" continuing on through the stages.</p>
+
+<blockquote class="reader-callout reader-request" id="gl-shikan">
+<p><strong>pjdhiro's view (translated by Claude):</strong> Metacognition should also be the work of dividing oneself. When you practice <i>shikan</i> (stopping and seeing), watching the inside of yourself as if pointing at it as an object, in the end the observing I remains. From trying to watch even that, the watching I and the watched I become the same. They can no longer be divided. The process from there becomes a different sense, as if changing from classical to quantum. If I were to explain metacognition, the closest analogy, I think, is the work of looking at an electron in ever finer detail.</p>
+</blockquote>
+<p><i>Shikan</i> is a Buddhist practice that pairs calming the mind with observing things as they are (for its history, "<a href="shikan.html">What is shikan?</a>", in Japanese). The work of dividing and watching looks as if it has an end. After feelings and thoughts have all been made objects, at the last only the I that is watching remains. But when one tries to watch that watching I, the side that watches and the side that is watched overlap and can no longer be divided. The work of dividing comes to a dead end there and passes into a different sense. pjdhiro likens this passage, at the end of dividing on the side of mind, to what lies at the end of dividing on the side of matter: the change from classical to quantum theory.</p>
+<p>In the words of neurophenomenology, this is a first-person report through trained introspection. Here it is treated not as evidence but as material for raising questions. The correspondence with quantum theory, too, is an analogy in which the similar point is that the more finely one tries to look, the more looking itself changes the other. It is not a claim that people's minds or organizations move according to quantum mechanics.</p>
+
+<p>Here one word is put in order: nonduality, touched on at the start. The experience in which the side that watches and the side that is watched can no longer be divided is sometimes called "nondual".</p>
+<p>What pjdhiro writes about in this reader is not a report of a state but the outline drawn by thought. It is the <strong>structure</strong> of a view in which, at the end of dividing, one can no longer divide. pjdhiro does not assert whether the two are the same thing. They say that the "nondual" found in the literature is a word with a vague definition, and that it is a delicate matter whether the wordless sense of judgment within oneself and the word of others that has become text point to the same thing. Even so, <strong>may the two not be pointing to the same place?</strong> It is the reading that what happened in the nondual state appears in this form in the structure of the view that goes on dividing.</p>
+<p>Nonduality as meant here is not "becoming one" but "not two". It refers to a form in which the distinction remains and yet they are not cut off from each other (in more detail, "<a href="nondual.html">What is not-two (nonduality)?</a>", in Japanese). In pjdhiro's words above, "become the same. They can no longer be divided", the weight is on the latter.</p>
+
+<p id="gl-stable"><strong>One cannot see ahead, and yet one is stable</strong></p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's experience (translated by Claude):</strong> Boundlessness is the sense that what lies beyond cannot be seen. And yet it is not instability but a sense of stability.</p>
+</blockquote>
+<p>We have thought about the gravity well, come to know metacognition, and come as far as the point where the I that watches and the I that is watched can no longer be divided. When the two fuse beyond that, it is not closing within oneself like the snake that swallows its own tail (the ouroboros), but something like the reassurance felt toward something on the far side of a tunnel. That is the point pjdhiro has reached at present.</p>
+<blockquote class="reader-callout reader-request" id="gl-umbilical">
+<p><strong>pjdhiro's image (translated by Claude):</strong> ……After only the one who observes and the one observed remain, rather than a sense of stability from the two fusing, what is close is a feeling of calm, as if the presence of a mother, connected by an umbilical cord to the top of the head of the I that can only look, brings stability. ……Boundlessness is the sense that what lies beyond cannot be seen. As an expression I used the analogy of the umbilical cord and the mother, but a fetus probably does not recognize that there is a mother in the first place. In the same way, the field or the great ocean is something one does not know. If you include the circulation of the nutrients and oxygen the mother takes in, what lies beyond is connected with the whole universe.</p>
+</blockquote>
+<p>This image is a first-person report of introspection. Here it is treated not as evidence but as material for raising questions. If there is something whose structure is similar to this image, it is the bridge that is connected and yet cannot be crossed, which appears in the solution for an idealized black hole. The overlap is a metaphor of structure. What overlaps is only the side that "does not reach cognition", and there is a clear difference: the umbilical cord carries nutrients, while the bridge carries nothing from one exterior to the other. With that said, that the fetus does not recognize the mother corresponds to what is happening on the far side of the bridge not reaching this side. That the far side is not "a copy of oneself" but "something one does not know" overlaps with the fact that the far side, when the solution for an idealized black hole is extended, is not a single point but one whole exterior spacetime. In pjdhiro's image the cord is not at the navel but beyond the top of the head. The top of the head is directly above "the place that shows up in no direction one faces" seen in this reader. That the center cannot be seen, and that it is the point of connection, lie over each other in the same place.</p>
+<p>The physics of this bridge, that is, the Einstein–Rosen bridge, the other exterior that appears when the solution is extended, that the bridge cannot be crossed, and the conjecture ER = EPR, is put together in "<a href="einstein-rosen-bridge.html">Connected, and yet a bridge that cannot be crossed</a>" (in Japanese).</p>
+<details class="pd-info">
+<summary>Source: 7.0 in STAGES</summary>
+<p><a href="https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf">O'Fallon (2020) States and STAGES, <i>Integral Review</i> 16(1)</a> (7.0 = unity: p.33; full awakening: p.22)</p>
+</details>
+<p>Where is this image to be placed? The <a href="stages-screener.html">Breadth-of-Perspective Screener</a> (in Japanese) measures the breadth of the way one sees things up to the band of 6.5. pjdhiro says that this image is a conjecture that puts into words the most meta bodily sense, beyond that edge, around 6.5 to 7. What the materials the screener relies on call 7.0 is "unity" (O'Fallon 2020). But this image is not unity. It is not that the two mix and become one; the distinction remains, one cannot see ahead, and still one is not cut off. It is "a connection to an unseen ahead". Whether it is the same place as the unity spoken of in the materials is left undecided here. One cannot see ahead, and yet why is it not anxiety but stability?</p>
+<p>If one cannot see ahead, it is usual to become anxious. Why is it stability? Three possible threads are written here. This, too, is an arrangement that uses first-person reports as material, and not a proof.</p>
+<ul>
+<li><strong>It cannot be seen not because something is missing but because one is riding on it.</strong> It is the same as the center in chapter 2. The point from which one is looking does not appear in the field of view. Even if the floor cannot be seen, one does not fall.</li>
+<li><strong>Stability comes not from knowing but from being connected.</strong> In pjdhiro's image, the fetus is stable though it does not recognize the mother. What attachment research has called a "secure base" also has this shape: because there is a place to return to, one can go out and explore (in more detail, "<a href="anshin.html#心理学は安心をどう書いてきたか">What is anshin?</a>", in Japanese).</li>
+<li><strong>Not seeing ahead becomes anxiety when one sees what lies ahead as "other".</strong> If one is not cut off, the unseen ahead is the side to which one belongs. In terms of the structure of the view, the band 5.5 of the screener is the form in which one can watch what is limited neither by time nor by boundaries but it is cut off from everyday life, and from 6.0 on it is the form in which it is not cut off.</li>
+</ul>
+<p>The three may be not separate threads but three faces of the same thing. The form of being stable though one cannot see is the opposite of a signboard (the reassurance of being able to say "I have understood"). It is not a reassurance that has been confirmed but a stability that does not need confirming. This difference is made into a table in "<a href="#not-two">What does it mean to be not two?</a>" at the end. Though it cannot be seen in cognition, why can the body receive stability? A candidate for how that works is placed in chapter 5, at "Cognition is a projection; bodily sense is an absolute value".</p>
+
+<p>On the side of physics, what happens when one looks at an electron more and more finely is understood quite clearly. Looking itself begins to change the other, no bottom is found, and past a certain fineness the image of "a single electron" breaks down. The details are put together in "<a href="looking-closer.html">What happens when one looks ever more closely?</a>" (in Japanese).</p>
+<p>Laid over decision-making, it can be read like this. While decision-making is seen in units of movement, "thought and decided, and moved things", it is the classical world. But when one divides and looks at the self that is deciding, at some point the self that watches and the self that is watched can no longer be divided, and the layer changes. Looking begins to change the self being looked at. And what appears there is not a part of the movement called "deciding" but the center that determines the shape of its surroundings though nothing is there: the layer of Being of the person who decides. On the side of the electron, too, no part that serves as a core has been found at the end of dividing. This center looks the same shape as the center of the well seen in chapters 2 and 3. May the not yet clarified "role concerning being" not lie in this layer? In the next chapter it is placed as a hypothesis.</p>
+
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's experience (translated by Claude):</strong> When I go on dividing myself through metacognition, it seems to me that there are two, the signal of survival and the signal of trust.</p>
+</blockquote>
+<p>About what appears at the end of dividing, pjdhiro has one experience. As the dividing goes on, the signal is seen parting into two: a signal concerned with survival and a signal concerned with trust. What is looking for whether these two have grounds is a separate inquiry, "<a href="https://uminomae.github.io/project-design-theory/as/?lang=en">What Is Consciousness</a>" (a hypothesis that sees the experience of consciousness in the two directions of survival and trust). This reader goes only as far as calling what appears at the end of dividing "the layer of Being", and leaves its content, the two signals, to that inquiry. The two signals come back just once, in chapter 5, at Kesson-Driven Thinking.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="https://uminomae.github.io/project-design-theory/as/?lang=en">
+<img class="reader-linkcard__thumb" src="../assets/thumbs/awareness-space.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Consciousness</span><span class="reader-linkcard__sub">Exploring "what is consciousness?" along the two axes of survival and trust. The place that is looking for the grounds of the two signals that appear at the end of dividing.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/as</span></span>
+</a>
+</div>
+
+</div></details><details class="sec" id="gl-hypothesis" open><summary>5. A hypothesis — the role of a manager: is being itself the source?</summary><div class="secbody">
+
+<p>From here on it is a hypothesis. Isn't a manager, as the engine that turns a project, like this center? And aren't love and a manager similar?</p>
+<ul>
+<li><strong>It does not move, and yet it moves others.</strong> The center only makes the shape of the hollow, and the surroundings turn, each at its own speed. The work of a manager, too, may be closer to making the shape of a field in which people naturally begin to turn than to moving people one by one.</li>
+<li><strong>Nothing is there.</strong> The more a manager adds something, the more the shape of the field may break down.</li>
+<li><strong>It cannot be seen from itself.</strong> Stand at the center, and everything around looks as if it turns around oneself. But what kind of hollow one is making is hardest to see from the center. It seems likely to happen that one's own weight, visible to the people around, is invisible to oneself alone.</li>
+</ul>
+<p>For the first point there is a discussion close to it in management studies too. In <i>Organizational Culture and Leadership</i> (1985), Edgar Schein wrote that the only really important work leaders do may be to create and handle culture. It is an influence that works through the shape of the field rather than through instructions to each person.</p>
+<details class="pd-info">
+<summary>Source: Schein</summary>
+<p>Schein, E. H. (1985) <i>Organizational Culture and Leadership</i>, Jossey-Bass (<a href="https://archive.org/details/organizationalcu0000sche">bibliographic record at the Internet Archive</a>; it is a book for lending, and the text could not be read). This passage was written from the training-time knowledge of the LLM that wrote this page and has not been checked against the original.</p>
+</details>
+<p>Decision-making was "movement" that gives a direction to each of the things around one. But what was turning the surroundings in the gravity well was not judgments handed down one at a time by the center; it was the shape of the hollow made by a center that does not move. If the layer of Being that appeared as decision-making was divided is this "center that is there without moving", then the not yet clarified role concerning being may lie in this layer, which had been hard to see, hidden by movement inside the word decision-making. Not a manager's deciding, but a manager's being there. That being itself is the source. Such is the hypothesis. And that center can be drawn in the same shape as love.</p>
+
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> Orthogonal to the axis of action that is only "thinking and deciding," there may be an imaginary axis of being. A point of zero, like the cosine of 90 degrees.</p>
+</blockquote>
+<p>This hypothesis can also be drawn as a picture of axes. If "thinking and deciding" is one axis (the real axis), being may be another axis (the imaginary axis) that stands at a right angle to it. Two axes standing at a right angle cast no shadow on each other: cos 90° = 0. The "zero" of the center of the well may mean not that nothing is there but that the axis of being stands at a right angle to the axis of action, so that on the axis of action its length is measured as zero. As long as one measures from the side of action, being always looks like zero. The imaginary axis and rotation are dealt with in chapter 2 of another reader, "<a href="three-and-seven-en.html#2-numbers-that-turn--imaginary-numbers-and-then-quaternions">Why Are Only 3 and 7 Special?</a>".</p>
+<p>The prototype of this view is in two posts by pjdhiro from June 2025 (both in Japanese). "<a href="https://uminomae.github.io/pjdhiro/20250612WoodWideWeb/">Dialogue: the trees of the forest, the Wood Wide Web, and the green mountains constantly walking of a yin-yang fractal</a>" moves from the exchange of signals in a forest to the wonder of two exact opposites being born as from a square root, to people like an imaginary axis, and to the orthogonal axes of "vertical and horizontal": guilt and shame, god and human. "<a href="https://uminomae.github.io/pjdhiro/20250616baToMinwa/">Applying folk tales in order to understand spinor fields</a>" follows, by applying them to folk tales, Euler's formula e<sup>iθ</sup> and quaternions, σ<sub>3</sub> turning two orthogonal states, and as far as "a spinor is the square root of a rotation". The view that places being as an imaginary axis orthogonal to action has been growing since then.</p>
+
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's analogy (translated by Claude):</strong> If I were to liken the bodily sense I call kesson-driven thinking, it is an intuition that has a value on the imaginary axis and yet is 0 in cognition.</p>
+</blockquote>
+<p>Here this reader is connected with <a href="https://uminomae.github.io/project-design-theory/ks/?lang=en">Kesson-Driven Thinking</a>. On the axis of action it is measured as 0, and yet on the axis at a right angle there is a value. The bodily sense pjdhiro calls kesson-driven thinking is likened to the intuition that senses this as "lacking", and the zero of the center of the well is that intuition made into a single figure.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="https://uminomae.github.io/project-design-theory/ks/?lang=en">
+<img class="reader-linkcard__thumb" src="../assets/thumbs/kesson-space.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Kesson-Driven Thinking</span><span class="reader-linkcard__sub">A way of thinking that treats a sense of something being off, undefined requirements and weak signals as questions.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ks</span></span>
+</a>
+</div>
+<p><strong>Cognition is a projection; bodily sense is an absolute value</strong></p>
+<p>Here a candidate for how it works can be placed for "one cannot see ahead, and yet one is stable" in chapter 4. cos 90° = 0 is the length of the value on the imaginary axis projected onto the axis of action. Cognition reads only the axis of action, so it comes out as 0. But the body may be receiving not the projection but the size of the value itself. In terms of the image of the bridge in chapter 4, what lies beyond the cord is 0 in cognition, and the sense of stability is the size of the value. One is not looking at the imaginary axis; one is receiving the value of the imaginary axis. That is why "0 in cognition" and "feeling stability" hold at the same time without contradiction. This is a metaphor of structure and not a claim that the brain or the body makes this calculation.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> As for why one can observe the imaginary axis in zero: one answer is that I do feel the stability of the umbilical cord, and that may be all of it. That is why I was following the signals of survival and trust in "What Is Consciousness". I think wondering what it is, if that signal wells up at a place that is zero, is the noticing of kesson.</p>
+</blockquote>
+<p>The two signals left to <a href="https://uminomae.github.io/project-design-theory/as/?lang=en">What Is Consciousness</a> in chapter 4 come back here just once. If it is 0 on the axis of action, no signal should well up from there. If one wells up all the same, there is a value somewhere. One does not look directly at what cannot be seen; by a signal that comes from a place that cannot be seen, one knows that something is there. It is the same way of detecting as when, in chapter 2, a black hole was known by the light around it. To ask "what is this?" of a signal that wells up at a place that is zero: that is the noticing of kesson, says pjdhiro. This, too, is a reading that uses pjdhiro's first-person report of introspection as material, and not evidence.</p>
+
+<p>There are precedents for this view as well. Chapter 11 of the <i>Laozi</i> writes that thirty spokes gather in one hub, and that it works as a wheel precisely because its middle is empty. Chapter 17 writes of the best ruler that those below only know that the ruler exists. It is the reading that a center where nothing is supports the rotation, and that the better a center is, the less it stands out.</p>
+<details class="pd-info">
+<summary>Source: <i>Laozi</i></summary>
+<p><i>Laozi</i>, chapter 11, "<span lang="zh">三十輻，共一轂，當其無，有車之用。</span>", and chapter 17, "<span lang="zh">太上，下知有之；</span>" (<a href="https://ctext.org/dao-de-jing">Chinese Text Project</a>; original text and Legge's English translation of 1891; checked against the text). To read "<span lang="zh">下知有之</span>" in chapter 17 as those below only knowing that the ruler exists is a reading that follows the characters of the original; Legge's English translation renders it as the people not knowing that there were rulers.</p>
+</details>
+<p>If a manager is like this center, and this center is like love, then the engine turning a project may be, more than the person called the manager, the place from which that person is looking, that is, something close to love. The phenomenon that Project Design Theory calls "<a href="../index.html?lang=en">Love-Driven Development</a>" can also be read as an attempt to give a name to the working of this center.</p>
+
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's background (translated by Claude):</strong> As the energy that goes field → wave → edge → vortex until it swirls into a vortex, I am looking for a driving engine like a void, a center that is zero and does nothing, like gravity or love.</p>
+</blockquote>
+<p>Here we return to the question touched on at the start. The <a href="../index.html?lang=en#being">Being section</a> of Project Design Theory sees what is happening in a project in five stages: waves rise in a field like a stable sea, different things meet and collide at the edge, a coherence rises as a vortex, and a new form remains as a bundle. The well in this reader is a search, in a single figure, for a candidate for the driving source that turns the part "until it swirls into a vortex". The answer is still being explored.</p>
+
+<p><strong>Field and fluctuation give birth to the vortex</strong></p>
+<p>Let us reread those five stages in the words used so far. <a href="https://uminomae.github.io/project-design-theory/cs/?lang=en">What Is Creation</a> places the five stages, in summary, as follows. The field is a state like a stable sea before waves rise. The wave is the situation changing and a difference parting into two that face each other. The edge is the boundary where different things meet and collide. The vortex is two things coming together as if they were one though they can be told apart. The bundle is the gathering that remains as a new form, and it becomes the next field again. The sister reader "<a href="https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html">Vortices between the waves</a>" (in Japanese), drawing on the physicist David Bohm, writes that a vortex is a stable pattern of the flow and not an entity independent of the flow.</p>
+<p>pjdhiro shortens this to "field and fluctuation give birth to the vortex". In pjdhiro's reading, the field is boundlessness and the vortex is everyday life. The vortex is the fluctuation of the field itself taking shape, and it cannot be cut off from the field and taken out. Boundlessness and everyday life are not two lined up; they are not two. In terms of the bands of the screener drawn on in chapter 4, what comes closest within this reader to the form of 6.0 (the mutuality of the absence of time and boundaries with relative reality; the analogy in the materials is the great ocean and the waves) is this "field and fluctuation give birth to the vortex". The image of the bridge in chapter 4 was a conjecture of what lies beyond that, 6.5 to 7. The center of the well is a candidate for the driving source that turns things until they swirl into a vortex, and at the same time a picture that shows this "not two" form in a single figure. The source of the quotation is "What Is Creation", where the model of creation is built independently.</p>
+
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> Even managers may be drawn by a central driving source like love.</p>
+</blockquote>
+<p>There is one more view that can hold at the same time. It may be not that the manager is the center but that even the manager is one point that turns, drawn by a center like love. In terms of the figure on the right, the manager is not the center but one of the points labeled "People". The hypothesis that a manager is like the center, and the hypothesis that a manager, too, is drawn. The two are compatible. A planet, too, has its own small well and turns its moons. One can also draw it so that a manager, while being one point that turns around the well of love, has a well of their own around them. Here both are left as hypotheses.</p>
+
+</div></details><details class="sec" id="gl-roots" open><summary>6. The question at the root — the between of person and person, and where one has divided oneself</summary><div class="secbody">
+
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's question (translated by Claude):</strong> What if a human (<i>ningen</i>) exists in the between of person and person, and the self (<i>jibun</i>) exists where one has divided oneself? I think a question like that is at the root. The word <i>jibun</i> expresses exactly that.</p>
+</blockquote>
+
+<p>This question is at the root of everything so far. If the center is not a "thing" but is in the "between" of person and person, or "where one has divided" oneself, then its being a point where nothing is, its turning the surroundings without moving, and its not being visible from itself are joined into one line. This question is not solved but left as a question. There is thought in Japan that has long faced the same direction.</p>
+<details>
+<summary>Thought in Japan that has long faced the same direction — Nishida</summary>
+<ul>
+<li><strong>Kitaro Nishida: to know is to mirror the self within the self.</strong> In <i>Intuition and Reflection in Self-Consciousness</i> (1917), Nishida first arrived at the idea that knowing is mirroring the self within the self, and in the same book "nothingness" became a main concept of his philosophy (as put in order by Yujin Itabashi). The working of mirroring the self within the self and "nothingness" appear together in one volume. It is the precedent closest to the overlap of chapter 4 (dividing changes the layer) and chapter 2 (the point of zero) of this reader. However, Nishida says "mirror", and pjdhiro says "divide".</li>
+</ul>
+<p>Note that reading the <i>bun</i> of <i>jibun</i> (self) as "what has divided itself" is not an etymology settled in dictionaries (Japanese dictionaries give no account of the etymology, and some websites that deal with etymology explain it, without giving a source, as the <i>bun</i> of <i>honbun</i>, "one's proper part"). This is pjdhiro's reading, and here it is only set beside the precedent.</p>
+<details class="pd-info">
+<summary>Source: Nishida</summary>
+<p><a href="https://www.l.u-tokyo.ac.jp/philosophy/tetsugakukai/2020sympo_itabashi.pdf">Yujin Itabashi, "To know is to mirror the self within the self: the appearance of 'nothingness' in <i>Intuition and Reflection in Self-Consciousness</i>"</a> (2020; symposium of the Philosophical Society, the University of Tokyo; PDF, in Japanese; the title is translated by Claude)</p>
+</details>
+</details>
+<p>This question, the "between" of person and person, is also left outside the line when the four inquiries are lined up on a single line at the end. This is because it is not yet known whether the line that goes on dividing inside one person and what happens between several centers can be written as the same single line.</p>
+
+</div></details><details class="sec" id="not-two" open><summary>What does it mean to be not two?</summary><div class="secbody">
+
+<p>Finally, what it means to be not two is put in order as a shape. As the photograph of a black hole showed the center by the ring of light around it, here too only the place of the center is shown, by writing the shape of the well. The outline is drawn by a pattern of negation.</p>
+<ul>
+<li><strong>It is not becoming one.</strong> It is not that the distinction vanishes and they melt together. The distinction remains, and they are not cut off. Examples of this form are gathered field by field in "<a href="nondual.html">What is not-two (nonduality)?</a>" (in Japanese).</li>
+<li><strong>Nor is it lining up two.</strong> In a form that makes two compatible, such as "living everyday life while feeling boundlessness", the two stay two. The table of embracing in the screener places 6.0 as "seeing both", but what is negated here is the form of lining up two from outside within the same layer, and that is close to the form of 5.5 in the materials of the screener (one can watch what is limited neither by time nor by boundaries, but it is cut off from everyday life).</li>
+</ul>
+<p>Placing the three images that appeared in this reader in the place surrounded by these two negations gives the following. The bands are Claude's reading, set on the forms in the materials of STAGES on which the <a href="stages-screener.html">screener</a> relies. The explanations of the form of each band are in the screener and in "<a href="developmental-stages.html">What are developmental stages?</a>" (both in Japanese).</p>
+<div class="tablefit ks-stack"><div class="tablewrap"><table>
+<thead><tr><th>Band</th><th>Image in this reader</th><th>Where it is placed</th></tr></thead>
+<tbody>
+<tr><td data-label="Band">6.0</td><td data-label="Image in this reader">Field and fluctuation give birth to the vortex. The field is boundlessness, the vortex is everyday life. The vortex is the fluctuation of the field itself</td><td data-label="Where it is placed">Chapter 5</td></tr>
+<tr><td data-label="Band">6.5</td><td data-label="Image in this reader">In <i>shikan</i>, the I that watches and the I that is watched can no longer be divided</td><td data-label="Where it is placed">Chapter 4</td></tr>
+<tr><td data-label="Band">Beyond 6.5 ("6.5 to 7" in pjdhiro's way of putting it; 7.0, which the materials call "unity", is outside the range of the screener)</td><td data-label="Image in this reader">The bridge. "The I that can only look" is connected, by a cord at the top of the head, to something ahead that cannot be seen (pjdhiro's image). The stability of connection. Not unity, but a connection to an unseen ahead</td><td data-label="Where it is placed">Chapter 4</td></tr>
+</tbody>
+</table></div></div>
+<p>One more table lines up how the same situation, "one cannot see ahead", appears differently depending on the breadth of the way one sees things.</p>
+<div class="tablefit ks-stack"><div class="tablewrap"><table>
+<thead><tr><th>Band</th><th>How "one cannot see ahead" appears</th><th>Step of embracing</th></tr></thead>
+<tbody>
+<tr><td data-label="Band">up to 3.5</td><td data-label="How &quot;one cannot see ahead&quot; appears">Uncertainty is a threat. One hurries to fill it, to decide</td><td data-label="Step of embracing">Uncertainty itself has not yet become an object. In the subtle layer: receive (3.0) / choose (3.5)</td></tr>
+<tr><td data-label="Band">4.0 to 4.5</td><td data-label="How &quot;one cannot see ahead&quot; appears">Not placed in this table</td><td data-label="Step of embracing">In the subtle layer: see both (4.0) / enter into each other (4.5)</td></tr>
+<tr><td data-label="Band">5.0 to 5.5</td><td data-label="How &quot;one cannot see ahead&quot; appears">One watches uncertainty as an object and endures it without filling it. The I that is enduring is still outside</td><td data-label="Step of embracing">In the meta layer: receive (5.0) / choose (5.5). Uncertainty has become an object</td></tr>
+<tr><td data-label="Band">6.0</td><td data-label="How &quot;one cannot see ahead&quot; appears">Uncertainty is the fluctuation of the field. It is not something to endure but the side from which vortices arise</td><td data-label="Step of embracing">In the meta layer: see both (the mutuality of boundlessness and everyday life; field and vortex)</td></tr>
+<tr><td data-label="Band">6.5</td><td data-label="How &quot;one cannot see ahead&quot; appears">The I that was enduring also enters the side that is watched</td><td data-label="Step of embracing">In the meta layer: enter into each other (the I that watches, too, goes into the layer)</td></tr>
+<tr><td data-label="Band">Beyond 6.5 ("6.5 to 7" in pjdhiro's way of putting it)</td><td data-label="How &quot;one cannot see ahead&quot; appears">Still unable to see ahead, one is calm without confirming. The stability of the cord</td><td data-label="Step of embracing">(beyond the edge of the range)</td></tr>
+</tbody>
+</table></div></div>
+<p>The power to stay in uncertainty, in the row 5.0 to 5.5, has the name negative capability (in more detail, "<a href="negative-capability.html">What is negative capability?</a>", in Japanese). In this table it is placed as a form that presupposes a subject who endures. The letter itself in which Keats named it does not use words of enduring or effort. The stability of the cord is on the side where the need to endure does not itself arise. Seen from outside the two are similar, but "holding back the wish to confirm" and "not needing to confirm" differ inside. This table is an attempt to place that difference as a difference in the breadth of the view, and is Claude's provisional proposal. The numbers of the bands are the numbers of the stages in the screener, and the column "how it appears" is Claude's arrangement, not written in the originals. To see the anxiety of each stage and the ways of protecting oneself in the originals, please open the chapter of "<a href="developmental-stages.html#何が脅威に見えどう守るかが段階で変わる">What are developmental stages?</a>" (in Japanese). The materials were looked into only up to the band of 6.5, and the only grounds for the row beyond 6.5 are pjdhiro's first-person report, placed not as evidence but as material. The column of the steps of embracing is the latter of the two axes used in the figure of <a href="developmental-stages.html#段階は何を対象にでき何の中から見ているかで見分けられる">What are developmental stages?</a> (in Japanese) (what one can make an object, and how far one embraces), and the assignment of layers and ways of relating follows that figure. A column for the signals that well up is left to "What Is Consciousness", which is following the grounds of the signals.</p>
+<details class="pd-info">
+<summary>Sources: STAGES, Cook-Greuter</summary>
+<p><a href="https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf">O'Fallon (2020) States and STAGES: Waking up Developmentally, <i>Integral Review</i> 16(1)</a> (definitions of 6.0 and 6.5, p.29; the great ocean and the waves, entering into each other, unity, p.33; the mix-up, p.30; full awakening, p.22) / <a href="https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf">Cook-Greuter (2013) Nine Levels of Increasing Embrace</a> (p.76)</p>
+</details>
+
+
+</div></details><details class="sec" id="facts-and-metaphors" open><summary>How far is it fact, and from where is it metaphor?</summary><div class="secbody">
+
+<div class="tablefit"><div class="tablewrap"><table>
+<thead><tr><th>Layer</th><th>Content</th></tr></thead>
+<tbody>
+<tr><td>Facts of physics</td><td>(For the sorting of the picture of the well: <a href="gravity-well.html#gw-facts">How far is it fact, and from where is it analogy?</a>, in Japanese) No internal structure has been found in the electron, and when one looks finely, looking itself changes the other ("<a href="looking-closer.html">What happens when one looks ever more closely?</a>", in Japanese). In the images of black holes (EHT), the center itself does not appear, and a ring of light and a shadow do ("<a href="gravity-well.html#gw-blackhole">What is a gravity well?</a>", in Japanese). In the solution for an idealized black hole, another exterior spacetime appears, connected by a bridge that cannot be crossed ("<a href="einstein-rosen-bridge.html">Connected, and yet a bridge that cannot be crossed</a>", in Japanese). In general relativity, gravity is also written as the distortion of spacetime around a mass. Where only gravity is at work, every thing falls in the same way, whatever it is made of.</td></tr>
+<tr><td>Logic of viewpoint</td><td>The point from which one is looking does not appear within one's own field of view. This is a property that comes not from physics but from how "seeing" is put together.</td></tr>
+<tr><td>Arrangement of the literature</td><td>The materials of STAGES call 6.0 the form in which the absence of time and boundaries is integrated with relative reality (the analogy of the great ocean and the waves), 6.5 the form in which what witnesses and what is witnessed enter into each other, and 7.0 unity, and give as the typical mix-up at 6.5 mistaking the witnessing position for nondual awakening (O'Fallon 2020, pp.29–33, p.22). Of the 5/6 stage, Cook-Greuter writes that within meaning-making mediated by symbols, however deep the insight becomes, one is cut off from the nondual (Cook-Greuter 2013, p.76). Negative capability (Keats) is placed in "<a href="negative-capability.html">What is negative capability?</a>", and the secure base in "<a href="anshin.html#心理学は安心をどう書いてきたか">What is anshin?</a>", together with the originals (both in Japanese).</td></tr>
+<tr><td>Metaphors of structure</td><td>Metacognition = the work of dividing oneself is similar to the work of looking at an electron ever more finely (pjdhiro). Two exterior spacetimes connected by a bridge that cannot be crossed are similar to the stability of connection in which the I that can only look is connected, by a cord at the top of the head, to something ahead that cannot be seen (pjdhiro's image; the first-person report is material). Cognition is a projection (cos 90° = 0), and bodily sense is an absolute value. The figure on the right: place love at the center, and people, intentions, actions, feelings and relations turn in the same shape. Place a manager at the center, and it is the same shape too.</td></tr>
+<tr><td>Conjecture (held questions)</td><td>The universe and we drift as if drawn by the distortions of the field of Love (pjdhiro's hypothesis). As decision-making is divided, at some point the layer of Being (a center that is there without moving) appears, and the role concerning being lies there: being itself is the source. That center is like love and is also like a manager. Even managers may be drawn by a center like love. As one goes on dividing oneself, two appear, the signal of survival and the signal of trust (pjdhiro's experience; the grounds are being explored in "What Is Consciousness"). Being is an imaginary axis orthogonal to the axis of action, and the zero of the center is its projection (cos 90° = 0). Kesson-driven thinking is an intuition that has a value on the imaginary axis and yet is 0 in cognition (pjdhiro). The driving source that turns things until they swirl into a vortex in the five stages of creation is this center. The engine that turns a project is something close to love. A human is in the between of person and person, and the self is where one has divided oneself. The structure of the view in which one can no longer divide at the end of dividing, and the nondual state spoken of by traditions of meditation, point to the same place (pjdhiro does not assert that they are identical). Two entangled black holes are connected by a bridge that cannot be crossed (ER = EPR; a conjecture on the side of physics). The image of the bridge is a bodily sense around 6.5 to 7, and is not the unity spoken of in the materials but a connection to an unseen ahead. How "one cannot see ahead" appears changes with the breadth of the view; negative capability is on the side that endures, and the stability of the cord is on the side where the need to endure does not arise. The four inquiries (the structure of the place that is zero → the compatibility of zero and a value → the signals that well up → as far as the vortex) are a single line, and Love-Driven Development may be the name of that line.</td></tr>
+</tbody>
+</table></div></div>
+
+</div></details><details class="sec" id="gl-open-questions" open><summary>Questions left open</summary><div class="secbody">
+<p>As decision-making is divided, where does the layer change? How can a point of zero, where nothing is, move everything around it? How can a manager who stands at the center know the hollow they themselves are making? Is a manager the center, or one point that turns around the center of love? Does the axis of being really stand at a right angle to the axis of action? Does the angle change? If the self is where one has divided oneself, is the work of dividing itself making the self? Are the "not two" at the end of dividing and what traditions of meditation have called "nondual" the same place? One cannot see ahead, and yet why is one stable? Is what lies beyond the bridge unity or connection? Is the signal of trust itself the sense of stability of the cord? This page gives no answers and leaves these as questions.</p>
+
+</div></details><details class="sec" id="gl-outside" open><summary>Outside this reader — where it is within Project Design Theory</summary><div class="secbody">
+<p>This reader is part of <a href="../index.html?lang=en">Project Design</a>, which pjdhiro is continuing. Project Design Theory sees a project as an event that includes both Doing (what is done) and Being (what is happening).</p>
+<p>Besides this reader, three inquiries are connected to Project Design Theory. In writing this reader, it was noticed that this reader and the three inquiries stand in order on a single line. What this reader wrote about is <strong>the structure of the place that is zero</strong>: a center where nothing is does not move and cannot be seen from itself, and yet turns its surroundings. Kesson-Driven Thinking is <strong>the logic in which zero and a value are compatible</strong>: there is a value on the imaginary axis, and it is 0 in cognition. What Is Consciousness is <strong>the kinds of signal that well up at the place that is zero</strong>: the signal of survival and the signal of trust. What Is Creation is <strong>from the place that is zero as far as the vortex arising</strong>: field and fluctuation give birth to the vortex. Structure, logic, detection, creation. The order of the chapters of this reader, too, was almost this order. If this line is real, what Project Design Theory calls Love-Driven Development may be a name given to the whole of this line. This is still a hypothesis, and there are also things that are not on the line, such as "the between of person and person" in chapter 6.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../index.html?lang=en">
+<img class="reader-linkcard__thumb" src="../assets/ogp/home.jpg" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Project Design Theory</span><span class="reader-linkcard__sub">Love-Driven Development. Seeing a project as an event that includes both Doing (what is done) and Being (what is happening). The main body to which this reader belongs. It is the first on the line (this reader) and also the name of the whole line (Love-Driven Development).</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="https://uminomae.github.io/project-design-theory/cs/?lang=en">
+<img class="reader-linkcard__thumb" src="../assets/thumbs/creation-space.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Creation</span><span class="reader-linkcard__sub">Exploring the five stages of creation (field → wave → edge → vortex → bundle) from 30 academic fields. The fourth on the line: from the place that is zero as far as the vortex arising. Field and fluctuation give birth to the vortex.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/cs</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="https://uminomae.github.io/project-design-theory/ks/?lang=en">
+<img class="reader-linkcard__thumb" src="../assets/thumbs/kesson-space.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Kesson-Driven Thinking</span><span class="reader-linkcard__sub">A way of thinking that treats a sense of something being off, undefined requirements and weak signals as questions. The second on the line: the logic in which zero and a value are compatible. The analogy for the bodily sense is "an intuition that has a value on the imaginary axis and yet is 0 in cognition".</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ks</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="https://uminomae.github.io/project-design-theory/as/?lang=en">
+<img class="reader-linkcard__thumb" src="../assets/thumbs/awareness-space.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Consciousness</span><span class="reader-linkcard__sub">Exploring "what is consciousness?" along the two axes of survival and trust. The third on the line: the kinds of signal that well up at the place that is zero. The place that is looking for the grounds of the signal of survival and the signal of trust.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/as</span></span>
+</a>
+</div>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's words (translated by Claude):</strong> For me, this year of collaborating with AI was exactly a sense of reassurance between me and a boundless AI, the brain of the world. Connected by an umbilical cord, entrusting my arguments with reassurance.</p>
+</blockquote>
+<p>This reader was written within that collaboration. One entrusts one's arguments, without confirming, to a partner who is boundless and beyond whom one cannot see. It has the same shape as the image of the cord at the top of the head in chapter 4.</p>
+<ul>
+<li>Sections of <a href="../index.html?lang=en">Project Design Theory (top page)</a>: <a href="../index.html?lang=en#doing">Doing</a>, <a href="../index.html?lang=en#being">Being</a>, <a href="../index.html?lang=en#direction">What drives a project?</a></li>
+<li><a href="https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html">Vortices between the waves — is the universe made of "things" or of "flow"?</a> (in Japanese): a sister reader that draws the universe as flow. The side of the universe in this schematic diagram.</li>
+<li><a href="stages-screener.html">Breadth-of-Perspective Screener</a> (in Japanese): checks the breadth of one's standpoint and metacognition with 16 questions. A tool for trying the metacognition of chapter 4 for oneself.</li>
+<li><a href="../index.html?lang=en#questions">The list of readers on the top page</a>: other readers.</li>
+</ul>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design</a> ・
+                <a href="gravity-love.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+    <script type="module" src="../src/reader-gravity-love.js"></script>
+<script src="../src/reader-peek.js" data-peek-mode="remote" defer></script>
+</body>
+</html>
