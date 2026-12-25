@@ -142,6 +142,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `looking-closer.html` | `knowledge/research/looking-closer/READER-looking-closer.md`（細かく見ていくと、何が起きるか・2026-11-28・工事中・noindex。「愛は、重力に似ていないか」の 4 章の「電子を細かく見ていくと起きること」と、2 章の寄り道の素粒子の段から切り出したモジュール。ブラックホールの段は重力の井戸とはへ移した） | flow |
 | `negative-capability.html` | `knowledge/research/negative-capability/READER-negative-capability.md`（ネガティブ・ケイパビリティとは・2026-11-28・工事中・noindex。「愛は、重力に似ていないか」の末尾の表の下の段から切り出し、キーツの手紙を Colvin 編 1891 で照らしたモジュール。ビオンは本文が読めないので載せていない） | flow |
 | `holding.html` | `knowledge/research/holding/READER-holding.md`（抱持とは・副題「違和感を、問いのまま持ち続けること」・2026-12-11・工事中・noindex。違和感を問いとして抱え保つこと〔欠損駆動思考の言葉〕を定義する概念ページ。欠損駆動思考の入口・信号の層と Love駆動開発に散っていた説明を一つにまとめた。心の現状分析手法の耐性の章の畳み「このrepoでは」から呼ぶ） |
+| `judgment.html` | `knowledge/research/judgment/READER-judgment.md`（判断力とは・副題「意思決定とデザインをする力」・2026-12-26・工事中・noindex。標準ライブラリの概念ページ。ひな形 `scripts/reader-judgment-template.html`） |
 | `unconscious.html` | `knowledge/research/unconscious/READER-unconscious.md`（無意識とは・副題「意識に上らずに動いている側」・2026-12-25・工事中・noindex。Love駆動開発の第四部の章「無意識とは、何か」を分けた標準ライブラリの概念ページ。ひな形 `scripts/reader-unconscious-template.html`） |
 | `shadow.html` | `knowledge/research/shadow/READER-shadow.md`（シャドーとは・副題「意識が見ていない、心のもう一方の側」・2026-12-13・工事中・noindex。ユングの語、影〔シャドー〕を定義する概念ページ。周りの節にペルソナとアニマ・アニムス。ジュリア集合の読み物の畳み `#jp-shadow` から呼ぶ） |
 | `leadership.html` | `knowledge/research/leadership/READER-leadership.md`（リーダーシップとは・副題「集団の内から、人に働きかけること」・2026-12-14・工事中・noindex。リーダーシップの語を定義する概念ページ。WEF のスキルの案内のページで当たるページが無かったのを受けて作った。HOME の棚「経営学と組織」と、能力の棚の「人と関わる力」の子に置く） |

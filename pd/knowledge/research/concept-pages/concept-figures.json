@@ -4791,6 +4791,27 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "受容の読み替えの図"
+    },
+    {
+      "id": "judgment-definition",
+      "page": "judgment",
+      "anchor": "READER-judgment.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "判断力を一つのクラスとして、言われ方と、意思決定・デザインへの線を一枚で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-judgment.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-judgment-definition.svg",
+      "alt": "判断力のクラス図。一旦の定義は、意思決定とデザインをする力。辞書の定義、育ち方、意思決定・デザイン・信号・価値・メタ認知との関わりを並べる。言い方の組は、辞書・カント・心理学の辞典・このサイトの一旦の定義",
+      "caption": "判断力を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-26",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "判断力のクラス図"
     }
   ]
 }

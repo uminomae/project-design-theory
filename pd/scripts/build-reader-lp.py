@@ -110,6 +110,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 判断力という語の概念ページ（2026-12-26）。意思決定とデザインの別の言い方として置く
+        ROOT / "knowledge/research/judgment/READER-judgment.md",
+        ROOT / "scripts/reader-judgment-template.html",
+        ROOT / "reader/judgment.html",
+        "flow",
+    ),
+    (
         # Love駆動開発の章を別ページに分けた（2026-12-13）。元のページの前に作る（<!--MOVED-ANCHORS--> の表）
         ROOT / "knowledge/research/unconscious/READER-unconscious.md",
         ROOT / "scripts/reader-unconscious-template.html",

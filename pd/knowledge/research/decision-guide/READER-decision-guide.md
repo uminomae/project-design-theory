@@ -15,7 +15,7 @@
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 <p>はじめに、自分をそろえ、波が立ったことに気づき、それを分けます。受け取った言葉と相手を見て、多軸の価値に当て、残る違和感を見ます。そのあとで決め、動いて、また受けます。</p>
-<p>意思決定という語が何を指すかは「<a href="decision-making.html#dm-definition">意思決定とは</a>」にあります。</p>
+<p>意思決定という語が何を指すかは「<a href="decision-making.html#dm-definition">意思決定とは</a>」に、判断力という語とのつながりは「<a href="judgment.html#jd-do">判断力とは</a>」にあります。</p>
 </div>
 
 <!--UML:operations 意思決定 | 決める人-->
