@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。本人の確認が済んだら外し、sitemap.xml・llms.txt に入れる
+  - 英語版 rotation-multiplication-en.html（Claude の訳・2026-12-25・工事中）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -41,6 +42,8 @@
     <meta name="robots" content="noindex">
     <title>回転の掛け算とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/rotation-multiplication.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/rotation-multiplication.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/rotation-multiplication-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="数学 III を習っていない読者のための前提知識。数に −1 を掛けると向きが反対になる（180 度回る）、2 回掛けると −1 になる数 i は 1 回で 90 度回す、i の付いた数が並ぶ虚軸はもとの数直線（実軸）と直角に立つ、直角の軸の値はもとの軸の上で測ると 0 になる（真上に登っても、地図の上の位置は変わらないのと似ている）、を順に説明する。立体（三次元）の回転として、i・j・k の三つの数を使う四元数（i² = j² = k² = −1、i × j = k、j × i = −k）と、掛ける順序で向きが変わることを説明する。">
     <meta property="og:title" content="回転の掛け算とは">
@@ -86,6 +89,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="rotation-multiplication.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="rotation-multiplication-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -103,7 +110,7 @@
                 注記：このページは、pjdhiro が Claude に依頼して作りました。<b>pjdhiro のチェックは入っていません。</b>プロンプト一つで一度に出した文章と、品質は変わりません。
             </div>
             <header class="reader-hero">
-                <h1>回転の掛け算とは <span class="reader-version" data-reader-version="1.038" title="版。直すたびに 0.001 上がります">ver. 1.038</span></h1>
+                <h1>回転の掛け算とは <span class="reader-version" data-reader-version="1.039" title="版。直すたびに 0.001 上がります">ver. 1.039</span></h1>
                 <p class="reader-subtitle">虚軸を読むための前提知識</p>
             </header>
             <article class="reader-article prose-block">

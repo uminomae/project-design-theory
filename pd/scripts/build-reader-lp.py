@@ -268,6 +268,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 回転の掛け算とはの英語版（2026-12-25・Claude の訳・工事中）
+        ROOT / "knowledge/research/rotation-multiplication/READER-rotation-multiplication-en.md",
+        ROOT / "scripts/reader-rotation-multiplication-en-template.html",
+        ROOT / "reader/rotation-multiplication-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/subtraction-kinds/READER-subtraction-kinds.md",
         ROOT / "scripts/reader-subtraction-kinds-template.html",
         ROOT / "reader/subtraction-kinds.html",

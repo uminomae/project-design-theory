@@ -414,7 +414,7 @@ Kesson-driven thinking can also be called an attitude of picking up error as a q
 
 <details><summary>More — the imaginary axis, and the axis of being</summary>
 
-Why the imaginary axis stands at right angles to the original number line is on the prerequisite page "[The multiplication of rotation](rotation-multiplication.html)" (in Japanese). The value on an axis standing at right angles comes out as 0 when measured on the original axis.
+Why the imaginary axis stands at right angles to the original number line is on the prerequisite page "[What is the multiplication of rotations?](rotation-multiplication-en.html)". The value on an axis standing at right angles comes out as 0 when measured on the original axis.
 
 pjdhiro sees it as possible that an axis of being stands at right angles to the axis of the action of "thinking and deciding". Symbols such as words and numbers are things lined up on the axis of "thinking and deciding". When the column in the first chapter of this part, "[People cut out the world with signals of survival and trust](#people-cut-out-the-world-with-signals-of-survival-and-trust)", wrote that even where symbols show 0 the body is receiving something, this is the 0 it meant.
 
@@ -1948,7 +1948,7 @@ How this year was traveled is laid out in another reader, "[A year of making the
 - [How far do the ideas of management studies work?](management-drivers.html) (in Japanese): looks at each way of thinking in the Part 1 table, by the situations where it works well and the misreadings likely when it is spread as the right answer.
 - [Mintzberg's schools, seen through driving sources and the flow of creation](mintzberg-schools.html) (in Japanese): looks at the ten schools of strategy formation by what they see as the driving source and through the flow of the five stages of creation.
 - [What Is Psychological Safety](psychological-safety-en.html): looks at what the words psychological safety point to from two viewpoints, defense against anxiety and stages of development.
-- [The multiplication of rotation](rotation-multiplication.html) (in Japanese): prerequisite knowledge on the imaginary axis and the multiplication of rotation.
+- [What is the multiplication of rotations?](rotation-multiplication-en.html): prerequisite knowledge on the imaginary axis and the multiplication of rotation.
 - [What are psychological defense mechanisms?](defense-mechanisms.html) (in Japanese): looks at the mind's moves to protect itself, by what it protects against and how.
 - [What is personality?](personality.html) (in Japanese): what psychology has said about personality (the view that sorts into types and the view that measures traits, and how personality disorders are classified).
 - [What are developmental stages?](developmental-stages.html) (in Japanese): the stages of adult development, and what looks threatening at each stage and how one protects oneself.

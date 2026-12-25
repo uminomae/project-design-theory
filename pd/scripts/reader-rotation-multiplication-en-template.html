@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/rotation-multiplication-en.html directly.
+  Source: knowledge/research/rotation-multiplication/READER-rotation-multiplication-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of rotation-multiplication.html (translated by Claude, 2026-12-25). Under construction, noindex. When the Japanese page changes, change this page in the same piece of work.
+    When it is opened to search, change noindex, pd-page-status, creativeWorkStatus, the shelf label and llms together (docs/rules/writing.md §6-7)
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: rotation-multiplication.html, "回転の掛け算とは") of "What Is the Multiplication of Rotations?". Prerequisite knowledge for readers who have not taken Mathematics III (a Japanese high-school course). It explains in order: multiplying a number by −1 reverses its direction (a turn of 180 degrees); i, the number that gives −1 when multiplied twice, turns by 90 degrees each time; the imaginary axis, on which the numbers with i are lined up, stands at right angles to the original number line (the real axis); and a value on an axis at right angles comes out as 0 when measured on the original axis (much as climbing straight up does not change one's position on a map). For rotation in solid space (three dimensions), it explains the quaternions, which use the three numbers i, j and k (i² = j² = k² = −1, i × j = k, j × i = −k), and that the final orientation changes with the order of multiplication.
+  This page was made independent as prerequisite knowledge for the other readers that use the imaginary axis (What I Want to Call Love-Driven Development β; Why Are Only 3 and 7 Special?). Responsibility for the text: Claude.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="std-lib">
+    <meta name="pd-dita-type" content="pdExplainer">
+    <meta name="pd-dita-note" content="読む：掛け算を回転として見る見方を、数直線から −1・i・虚軸・四元数と段を追って説明する。「触ってみる」の模型は各段の中の補い（内側の 動かす模型の concept）">
+    <meta name="robots" content="noindex">
+    <title>What Is the Multiplication of Rotations? | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/rotation-multiplication-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/rotation-multiplication.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/rotation-multiplication-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="Prerequisite knowledge for readers who have not taken Mathematics III (a Japanese high-school course). It explains in order: multiplying a number by −1 reverses its direction (a turn of 180 degrees); i, the number that gives −1 when multiplied twice, turns by 90 degrees each time; the imaginary axis, on which the numbers with i are lined up, stands at right angles to the original number line (the real axis); and a value on an axis at right angles comes out as 0 when measured on the original axis (much as climbing straight up does not change one&#x27;s position on a map). For rotation in solid space (three dimensions), it explains the quaternions, which use the three numbers i, j and k (i² = j² = k² = −1, i × j = k, j × i = −k), and that the final orientation changes with the order of multiplication.">
+    <meta property="og:title" content="What Is the Multiplication of Rotations?">
+    <meta property="og:description" content="Prerequisite knowledge for readers who have not taken Mathematics III (a Japanese high-school course). It explains in order: multiplying a number by −1 reverses its direction (a turn of 180 degrees); i, the number that gives −1 when multiplied twice, turns by 90 degrees each time; the imaginary axis, on which the numbers with i are lined up, stands at right angles to the original number line (the real axis); and a value on an axis at right angles comes out as 0 when measured on the original axis (much as climbing straight up does not change one&#x27;s position on a map). For rotation in solid space (three dimensions), it explains the quaternions, which use the three numbers i, j and k (i² = j² = k² = −1, i × j = k, j × i = −k), and that the final orientation changes with the order of multiplication.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/rotation-multiplication-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="What Is the Multiplication of Rotations?">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2026-12-25">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "What Is the Multiplication of Rotations?",
+          "description": "Prerequisite knowledge for readers who have not taken Mathematics III (a Japanese high-school course). It explains in order: multiplying a number by −1 reverses its direction (a turn of 180 degrees); i, the number that gives −1 when multiplied twice, turns by 90 degrees each time; the imaginary axis, on which the numbers with i are lined up, stands at right angles to the original number line (the real axis); and a value on an axis at right angles comes out as 0 when measured on the original axis (much as climbing straight up does not change one's position on a map). For rotation in solid space (three dimensions), it explains the quaternions, which use the three numbers i, j and k (i² = j² = k² = −1, i × j = k, j × i = −k), and that the final orientation changes with the order of multiplication.",
+          "keywords": "multiplication of rotations, imaginary numbers, imaginary axis, complex numbers, complex plane, cosine, quaternions, rotation in three dimensions, prerequisite knowledge, project design theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/rotation-multiplication-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/rotation-multiplication-en.html",
+          "inLanguage": "en",
+          "datePublished": "2026-12-25",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "Complex number"}, {"@type": "Thing", "name": "Imaginary unit"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/rotation-multiplication.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="rotation-multiplication.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="rotation-multiplication-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: rotation-multiplication.html, "回転の掛け算とは") of "What Is the Multiplication of Rotations?". Prerequisite knowledge for readers who have not taken Mathematics III (a Japanese high-school course). It explains in order: multiplying a number by −1 reverses its direction (a turn of 180 degrees); i, the number that gives −1 when multiplied twice, turns by 90 degrees each time; the imaginary axis, on which the numbers with i are lined up, stands at right angles to the original number line (the real axis); and a value on an axis at right angles comes out as 0 when measured on the original axis (much as climbing straight up does not change one's position on a map). For rotation in solid space (three dimensions), it explains the quaternions, which use the three numbers i, j and k (i² = j² = k² = −1, i × j = k, j × i = −k), and that the final orientation changes with the order of multiplication. This page was made independent as prerequisite knowledge for the other readers that use the imaginary axis (What I Want to Call Love-Driven Development β; Why Are Only 3 and 7 Special?). Responsibility for the text: Claude. Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (<!--MODEL-->), and translated from the Japanese original by Claude.</b> Last updated: <!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                <!--STATUS--><br>
+                <!--SOURCE--><br>
+                Note: This page was made by Claude at pjdhiro's request. <b>It has not been checked by pjdhiro.</b> Its quality is no different from text produced in one go from a single prompt. <b>Translated by Claude on 2026-12-25 from the Japanese version last updated on 2026-12-24.</b> The original is <a href="rotation-multiplication.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>What Is the Multiplication of Rotations?</h1>
+                <p class="reader-subtitle">Prerequisite knowledge for reading about the imaginary axis</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="love-driven-dev-en.html">What I Want to Call Love-Driven Development β</a> ・
+                <a href="three-and-seven-en.html">Why Are Only 3 and 7 Special?</a> ・
+                <a href="rotation-multiplication.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-microworlds.js"></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

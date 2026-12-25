@@ -189,7 +189,7 @@ To check the "multiplication of rotations", one first needs to grasp, on the sid
 - **2 dimensions (the complex numbers ℂ)**: Like the hand of a clock, it can turn smoothly. What the imaginary number `i` really is, is "a rotation of 90 degrees". Turn twice and it is 180 degrees, which is `−1`, directly behind (this is the meaning of `i² = −1`). This "tool for turning 90 degrees" appears in [§5](#5-why-is-the-real-part-not-counted-as-a-person--the-field-and-the-persons) as the world of "the field and one person".
 - **Turning 3 dimensions (the quaternions ℍ)**: To turn a solid smoothly, four numbers are bundled: the ordinary number `1` and three imaginary directions `i, j, k`. Quaternions are a real tool, still used today when games turn their characters. They become the center of the next section, [§3](#3-why-is-3-special--the-smallest-number-of-people-for-which-multiplication-works).
 
-Those who want to read in order from −1 being 180 degrees, i being 90 degrees, and the imaginary axis standing at a right angle can also start from the page of background knowledge, "[What is rotation multiplication? (in Japanese)](rotation-multiplication.html)".
+Those who want to read in order from −1 being 180 degrees, i being 90 degrees, and the imaginary axis standing at a right angle can also start from the page of background knowledge, "[What is the multiplication of rotations?](rotation-multiplication-en.html)".
 
 The page now climbs this ladder one rung at a time, checking with analogies.
 

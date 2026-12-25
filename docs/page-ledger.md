@@ -20,7 +20,7 @@
 |---|---|---|---|---|
 | HOME `pd/index.html` | - | ○ | ≠ | 12-20 |
 | 創造とは `cs/index.html` | - | ○ | = | 12-03 |
-| 欠損駆動思考 `ks/index.html` | - | ○ | = | 12-16 |
+| 欠損駆動思考 `ks/index.html` | - | ○ | ≠ | 12-16 |
 | 意識とは `as/index.html` | - | ○ | = | 12-16 |
 
 ## 読み物（検索に出す）
@@ -213,7 +213,7 @@
 | `psychological-well-being.html` | 心理的ウェルビーイングとは | 1.036 | = | 工事中 | × | 1.004・12-03（+32） | - | - | - |
 | `quantum-field-theory.html` | 場の量子論とは | 1.012 | = | 工事中 | × | - | - | - | - |
 | `reasoning.html` | 推論とは | 1.055 | 1.054 | 工事中 | × | 1.020・12-02（+35） | 1.020→1.050・12-21（+5） | - | - |
-| `rotation-multiplication.html` | 回転の掛け算とは | 1.038 | = | 工事中 | × | 1.007・12-01（+31） | 1.007→1.018・12-14（+20） | - | - |
+| `rotation-multiplication.html` | 回転の掛け算とは | 1.039 | 1.038 | 工事中 | × | 1.007・12-01（+32） | 1.007→1.018・12-14（+21） | - | - |
 | `saintification.html` | 良い意味だけが残った言葉を集める | 1.006 | - | 工事中 | × | - | - | - | - |
 | `self-other-boundary.html` | 自他境界とは | 1.038 | 1.037 | 工事中 | × | 1.036・12-25（+2） | - | - | - |
 | `self-realization.html` | 自己実現とは | 1.053 | = | 随時更新中（ベータ版） | × | 1.012・12-02（+41） | 1.012→1.049・12-21（+4） | - | 11-28・1.010（+43） |
@@ -333,6 +333,7 @@
 | `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | = | Updated over time (beta) | ○ | 12-16 |
 | `psyche-asis-en.html` | People Side of Current State Analysis: Five Views of the Mind | = | Updated over time (beta) | ○ | 12-22 |
 | `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 |
+| `rotation-multiplication-en.html` | What Is the Multiplication of Rotations? | - | Under construction | × | - |
 | `three-and-seven-en.html` | Why Are Only 3 and 7 Special? — The Division Algebra–Consciousness/Organization Hypothesis | - | Under construction | × | - |
 | `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site | ≠ | Updated over time (beta) | ○ | 12-14 |
 | `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | = | Updated over time (beta) | ○ | 12-16 |

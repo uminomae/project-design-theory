@@ -3452,7 +3452,23 @@
     {
      "text": "ほかの読み物に、「虚軸」や「i を掛けると 90 度回る」という言葉が出てきます。このページでは、掛け算を回転として見る見方を、数直線から順に説明します。数学 III の知識は要りません。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is the Multiplication of Rotations?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "In what sense is multiplying a number a rotation?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Multiplying by −1 turns an arrow on the number line by 180 degrees around 0, and its direction is reversed. If the number that gives −1 when multiplied twice is written i, then multiplying by i once is a rotation of 90 degrees. The numbers with i are lined up on the imaginary axis, which stands at right angles to the original number line (the real axis), and the two axes make a plane. A point on the imaginary axis comes out as 0 when measured on the real axis. Rotations in solid space can be calculated with quaternions, which use i, j and k, and, unlike rotations in a plane, the answer changes with the order of multiplication."
+     },
+     {
+      "text": "In the other readers, the words \"imaginary axis\" and \"multiplying by i turns by 90 degrees\" appear. This page explains, in order from the number line, the view that sees multiplication as rotation. No knowledge of Mathematics III (a Japanese high-school course) is needed."
+     }
+    ]
+   }
   },
   "reader/saintification.html": {
    "title": "良い意味だけが残った言葉を集める",

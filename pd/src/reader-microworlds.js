@@ -685,7 +685,7 @@ function mountTurnArrow(host, cfg) {
         anim = { from, to, t0: performance.now() };
         requestAnimationFrame(tick);
     });
-    button(row, '最初に戻す', () => { anim = null; count = 0; ang = 0; draw(); });
+    button(row, tr('最初に戻す', 'Back to the start'), () => { anim = null; count = 0; ang = 0; draw(); });
 
     function tick(now) {
         if (!anim) return;
@@ -740,14 +740,20 @@ function mountTurnArrow(host, cfg) {
     draw();
 }
 const signed = v => (v < 0 ? '−' + (-v) : String(v));
+const times = n => (n === 1 ? 'once' : n === 2 ? 'twice' : n + ' times');
 function mountNegRotation(host) {
     mountTurnArrow(host, {
         start: 3, step: 180, range: 4, btn: '× (−1)',
-        status: n => n === 0
+        status: n => EN
+            ? (n === 0
+                ? 'The number is now <b>3</b>. Press “× (−1)” and the arrow turns around 0.'
+                : '3 has been multiplied by −1 <b>' + times(n) + '</b>. The number is now <b>' + signed(n % 2 ? -3 : 3) + '</b>. The arrow has turned <b>'
+                  + (n * 180) + ' degrees</b>, and its length from 0 is still 3.')
+            : n === 0
             ? 'いまの数は <b>3</b> です。「× (−1)」を押すと、矢印が 0 を中心に回ります。'
             : '3 に −1 を <b>' + n + '</b> 回掛けました。いまの数は <b>' + signed(n % 2 ? -3 : 3) + '</b> です。回した角度は <b>'
               + (n * 180) + ' 度</b>で、0 からの長さは 3 のままです。',
-        aria: '数直線の上の矢印。−1 を掛けると、矢印が 0 を中心に 180 度回って反対を向く。長さは変わらない。',
+        aria: tr('数直線の上の矢印。−1 を掛けると、矢印が 0 を中心に 180 度回って反対を向く。長さは変わらない。', 'An arrow on the number line. Multiplying by −1 turns the arrow 180 degrees around 0 so that it points the opposite way. Its length does not change.'),
     });
 }
 function mountIRotation(host) {
@@ -756,13 +762,19 @@ function mountIRotation(host) {
         start: 1, step: 90, range: 2, btn: '× i',
         tipLabel: n => (n % 2 ? VAL[n % 4] : ''),
         status: n => {
+            if (EN) {
+                if (n === 0) return 'The number is now <b>1</b>. Press “× i” and the arrow turns 90 degrees around 0.';
+                return '1 has been multiplied by i <b>' + times(n) + '</b>. The number is now <b>' + VAL[n % 4] + '</b>, '
+                    + (n % 2 ? 'outside the number line' : 'back on the number line') + '. The arrow has turned <b>' + (n * 90) + ' degrees</b>.'
+                    + (n === 2 ? ' (Multiplying by i twice gives −1.)' : '');
+            }
             if (n === 0) return 'いまの数は <b>1</b> です。「× i」を押すと、矢印が 0 を中心に 90 度回ります。';
             const v = VAL[n % 4];
             const where = n % 2 ? '数直線の外にあります。' : '数直線の上に戻りました。';
             return '1 に i を <b>' + n + '</b> 回掛けました。いまの数は <b>' + v + '</b> で、' + where
                 + '回した角度は <b>' + (n * 90) + ' 度</b>です。' + (n === 2 ? '（i を 2 回掛けると −1）' : '');
         },
-        aria: '数直線の上の矢印。i を掛けると、矢印が 0 を中心に 90 度ずつ回る。1 回で数直線の外（0 の真上）、2 回で −1 に着く。',
+        aria: tr('数直線の上の矢印。i を掛けると、矢印が 0 を中心に 90 度ずつ回る。1 回で数直線の外（0 の真上）、2 回で −1 に着く。', 'An arrow on the number line. Each multiplication by i turns the arrow 90 degrees around 0. Once takes it outside the number line (straight above 0), and twice takes it to −1.'),
     });
 }
 
@@ -789,7 +801,7 @@ function mountComplexPlane(host) {
         anim = { r: Math.hypot(a, b), from: Math.atan2(b, a), t0: performance.now(), to };
         requestAnimationFrame(tick);
     });
-    button(row, '最初に戻す', () => { anim = null; a = 2; b = 1; draw(); });
+    button(row, tr('最初に戻す', 'Back to the start'), () => { anim = null; a = 2; b = 1; draw(); });
 
     function tick(now) {
         if (!anim) return;
@@ -850,8 +862,8 @@ function mountComplexPlane(host) {
             ctx.textAlign = 'right'; ctx.fillText(numText(0, n), cx - 6, cy - n * unit + 4);
         }
         ctx.font = '12px sans-serif'; ctx.fillStyle = P.navy;
-        ctx.textAlign = 'right'; ctx.fillText('実軸', cx + unit * (N + 0.5), cy - 8);
-        ctx.textAlign = 'left'; ctx.fillText('虚軸', cx + 8, cy - unit * (N + 0.3));
+        ctx.textAlign = 'right'; ctx.fillText(tr('実軸', 'Real axis'), cx + unit * (N + 0.5), cy + tr(-8, 30));
+        ctx.textAlign = 'left'; ctx.fillText(tr('虚軸', 'Imaginary axis'), cx + 8, cy - unit * (N + 0.3));
 
         // 点の位置（回転中は角度で、止まっているときは整数の値で）
         let px, py;
@@ -875,11 +887,14 @@ function mountComplexPlane(host) {
         ctx.fillStyle = P.ink; ctx.beginPath(); ctx.arc(cx, cy, 3, 0, Math.PI * 2); ctx.fill();
 
         if (angle == null) {
-            st.innerHTML = '横（実軸）の値は <b>' + signed(a) + '</b>、縦（虚軸）の値は <b>' + signed(b) + '</b> です。この点の数は <b>'
+            st.innerHTML = EN
+                ? 'The horizontal value (real axis) is <b>' + signed(a) + '</b> and the vertical value (imaginary axis) is <b>' + signed(b)
+                    + '</b>. The number of this point is <b>' + numText(a, b) + '</b>. Press anywhere on the plane and the point moves to the nearest grid point.'
+                : '横（実軸）の値は <b>' + signed(a) + '</b>、縦（虚軸）の値は <b>' + signed(b) + '</b> です。この点の数は <b>'
                 + numText(a, b) + '</b> です。平面のどこかを押すと、点が、その近くの格子点へ移ります。';
         }
     }
-    view.canvas.setAttribute('aria-label', '実軸（横）と虚軸（縦）の平面。点を置くと、横と縦の値とその点の数が出る。× i で点が 0 を中心に 90 度回る。');
+    view.canvas.setAttribute('aria-label', tr('実軸（横）と虚軸（縦）の平面。点を置くと、横と縦の値とその点の数が出る。× i で点が 0 を中心に 90 度回る。', 'The plane of the real axis (horizontal) and the imaginary axis (vertical). Placing a point shows its horizontal and vertical values and the number of the point. × i turns the point 90 degrees around 0.'));
     view.onResize = () => draw();
     draw();
 }
@@ -896,7 +911,7 @@ function mountMapMountain(host) {
     const row = controls(host);
     const st = status(host);
     let h = 3000;   // 山の高さ（m）
-    slider(row, { label: '山の高さ', min: 500, max: 4000, step: 500, value: h, onInput: v => { h = v; draw(); } });
+    slider(row, { label: tr('山の高さ', 'Height of the mountain'), min: 500, max: 4000, step: 500, value: h, onInput: v => { h = v; draw(); } });
 
     function draw() {
         const { ctx, W, H } = view;
@@ -909,17 +924,17 @@ function mountMapMountain(host) {
         const ground = H * 0.44, top = H * 0.10;
         const peak = ground - h * (ground - top) / 4000;
         ctx.font = '12px sans-serif'; ctx.textAlign = 'left';
-        ctx.fillStyle = P.mid; ctx.fillText('横から見た山', xl, top - 12 > 10 ? top - 12 : 12);
+        ctx.fillStyle = P.mid; ctx.fillText(tr('横から見た山', 'The mountain from the side'), xl, top - 12 > 10 ? top - 12 : 12);
         ctx.strokeStyle = P.mid; ctx.lineWidth = 1.2;
         ctx.beginPath(); ctx.moveTo(xl, ground); ctx.lineTo(xr, ground); ctx.stroke();
         ctx.fillStyle = P.navy; ctx.strokeStyle = P.navy;
         ctx.beginPath(); ctx.moveTo(px - R, ground); ctx.lineTo(px, peak); ctx.lineTo(px + R, ground); ctx.closePath();
         ctx.globalAlpha = 0.12; ctx.fill(); ctx.globalAlpha = 1; ctx.stroke();
         ctx.fillStyle = P.coral; ctx.textAlign = 'center';
-        ctx.fillText('高さ ' + h + ' m', px, peak - 8);
+        ctx.fillText(tr('高さ ', 'Height ') + h + ' m', px, peak - 8);
         // ---- 下: 上から見た山（地図）----
         const my = H * 0.74, y0 = H * 0.54, y1 = H * 0.94;
-        ctx.fillStyle = P.mid; ctx.textAlign = 'left'; ctx.fillText('上から見た山（地図）', xl, y0 - 6);
+        ctx.fillStyle = P.mid; ctx.textAlign = 'left'; ctx.fillText(tr('上から見た山（地図）', 'The mountain from above (a map)'), xl, y0 - 6);
         ctx.strokeStyle = P.line; ctx.lineWidth = 1;
         for (let km = -6; km <= 6; km += 2) {
             const gx = kmToX(km);
@@ -930,8 +945,8 @@ function mountMapMountain(host) {
             ctx.beginPath(); ctx.moveTo(xl, gy); ctx.lineTo(xr, gy); ctx.stroke();
         }
         ctx.fillStyle = P.navy; ctx.font = '11px sans-serif';
-        ctx.textAlign = 'right'; ctx.fillText('東', xr, y1 + 13);
-        ctx.textAlign = 'left'; ctx.fillText('西', xl, y1 + 13);
+        ctx.textAlign = 'right'; ctx.fillText(tr('東', 'E'), xr, y1 + 13);
+        ctx.textAlign = 'left'; ctx.fillText(tr('西', 'W'), xl, y1 + 13);
         // すそ（円）と、山頂からすそへの尾根
         ctx.strokeStyle = P.navy; ctx.fillStyle = P.navy; ctx.lineWidth = 1.2;
         ctx.beginPath(); ctx.arc(px, my, R, 0, Math.PI * 2);
@@ -947,11 +962,13 @@ function mountMapMountain(host) {
         ctx.fillStyle = P.coral;
         ctx.beginPath(); ctx.arc(px, my, 4.5, 0, Math.PI * 2); ctx.fill();
         ctx.font = '12px sans-serif'; ctx.textAlign = 'center';
-        ctx.fillText('高さはわからない', px, my + R + 15 < y1 ? my + R + 15 : y1 - 4);
+        ctx.fillText(tr('高さはわからない', 'Height cannot be known'), px, my + R + 15 < y1 ? my + R + 15 : y1 - 4);
 
-        st.innerHTML = '横から見ると、山の高さは <b>' + h + ' m</b> です。上から見た図は、山をどの高さにしても同じで、高さはわかりません。';
+        st.innerHTML = EN
+            ? 'Seen from the side, the height of the mountain is <b>' + h + ' m</b>. The view from above is the same whatever the height, and the height cannot be known from it.'
+            : '横から見ると、山の高さは <b>' + h + ' m</b> です。上から見た図は、山をどの高さにしても同じで、高さはわかりません。';
     }
-    view.canvas.setAttribute('aria-label', '上は横から見た山、下は上から見た山（地図）。山の高さを変えると横から見た図は変わるが、上から見た図は変わらず、高さはわからない。');
+    view.canvas.setAttribute('aria-label', tr('上は横から見た山、下は上から見た山（地図）。山の高さを変えると横から見た図は変わるが、上から見た図は変わらず、高さはわからない。', 'Above, the mountain seen from the side; below, the mountain seen from above (a map). Changing the height changes the view from the side, but the view from above does not change, and the height cannot be known from it.'));
     view.onResize = draw;
     draw();
 }
@@ -968,8 +985,8 @@ function mountProjectToReal(host) {
     const st = status(host);
     const L = 3;
     let deg = 30;
-    const sl = slider(row, { label: '矢印の角度', min: 0, max: 90, step: 1, value: deg, onInput: v => { deg = v; draw(); } });
-    button(row, '真上（90 度）', () => { deg = 90; sl.value = 90; draw(); });
+    const sl = slider(row, { label: tr('矢印の角度', 'Angle of the arrow'), min: 0, max: 90, step: 1, value: deg, onInput: v => { deg = v; draw(); } });
+    button(row, tr('真上（90 度）', 'Straight up (90 degrees)'), () => { deg = 90; sl.value = 90; draw(); });
 
     function draw() {
         const { ctx, W, H } = view;
@@ -987,8 +1004,8 @@ function mountProjectToReal(host) {
             ctx.textAlign = 'right'; ctx.fillText(n === 1 ? 'i' : n + 'i', cx - 6, cy - n * unit + 4); ctx.textAlign = 'center';
         }
         ctx.font = '12px sans-serif'; ctx.fillStyle = P.navy;
-        ctx.textAlign = 'right'; ctx.fillText('実軸', cx + unit * 3.6, cy - 8);
-        ctx.textAlign = 'left'; ctx.fillText('虚軸', cx + 8, cy - unit * 3.2);
+        ctx.textAlign = 'right'; ctx.fillText(tr('実軸', 'Real axis'), cx + unit * 3.6, cy - 8);
+        ctx.textAlign = 'left'; ctx.fillText(tr('虚軸', 'Imaginary axis'), cx + 8, Math.max(14, cy - unit * 3.2));
         const r = deg * Math.PI / 180;
         const a = L * Math.cos(r), b = L * Math.sin(r);
         const x = cx + a * unit, y = cy - b * unit;
@@ -1008,10 +1025,10 @@ function mountProjectToReal(host) {
         ctx.fillStyle = P.ink; ctx.beginPath(); ctx.arc(cx, cy, 3, 0, Math.PI * 2); ctx.fill();
 
         const fmt = v => (Math.abs(v) < 0.05 ? '0' : v.toFixed(1));
-        st.innerHTML = '実軸の上で測った値は 3 × cos ' + deg + ' 度 ' + (deg === 0 || deg === 60 || deg === 90 ? '=' : '≈') + ' <b>' + fmt(a) + '</b> です。'
-            + (deg === 90 ? '矢印は虚軸の上の 3i で、cos 90 度 = 0 です。' : '');
+        st.innerHTML = tr('実軸の上で測った値は 3 × cos ', 'Measured on the real axis, the value is 3 × cos ') + deg + tr(' 度 ', '° ') + (deg === 0 || deg === 60 || deg === 90 ? '=' : '≈') + ' <b>' + fmt(a) + tr('</b> です。', '</b>.')
+            + (deg === 90 ? tr('矢印は虚軸の上の 3i で、cos 90 度 = 0 です。', ' The arrow is 3i on the imaginary axis, and cos 90° = 0.') : '');
     }
-    view.canvas.setAttribute('aria-label', '長さ 3 の矢印を実軸から虚軸の向きへ起こす。実軸の上で測った値は小さくなり、真上の 90 度で 0 になる。');
+    view.canvas.setAttribute('aria-label', tr('長さ 3 の矢印を実軸から虚軸の向きへ起こす。実軸の上で測った値は小さくなり、真上の 90 度で 0 になる。', 'An arrow of length 3 is raised from the real axis toward the imaginary axis. The value measured on the real axis gets smaller and becomes 0 at 90 degrees, straight up.'));
     view.onResize = draw;
     draw();
 }
