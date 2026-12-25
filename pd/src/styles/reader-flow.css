@@ -966,5 +966,6 @@ body.reader-flow .ah-ref__kind {
     font-style: italic;
     font-weight: 600;
 }
+body.reader-flow .reader-article a.info-i[href]:not(.reader-linkcard):not(.ac-card)::after { content: none; }  /* 読み方をほかのページから呼ぶ i にも、行き先の紙の印を重ねない（2026-12-25） */
 .reader-article a.info-i:hover,
 .reader-article a.info-i:focus-visible { color: var(--text, inherit); border-color: currentColor; }

@@ -5,6 +5,7 @@ import { createModalRouter } from './app/modal-router.js';
 import { loadRandomShader } from './bootstrap/shaders.js';
 import { KNOWLEDGE_ENTRIES, MENU_ITEMS, SHADER_PATHS, TRANSLATIONS } from './content/site-data.mjs';
 import { getSearchParams } from './lib/query-state.js';
+import { bindFigureReadings } from './ui/figure-reading.js';
 import { createHomeToc } from './ui/home-toc.js';
 import { createHeroGallery } from './ui/hero-gallery.js';
 import { runHeroIntro } from './ui/hero-intro.js';
@@ -112,6 +113,7 @@ bindAppEvents({
 });
 
 createHomeToc();
+bindFigureReadings();
 
 async function init() {
     await i18n.switchLang(detectLang());

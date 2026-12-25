@@ -299,6 +299,12 @@
       k.hidden = false;
       /* 畳み（段階の特徴の段階ごとなど）を小窓で開いたときは、開いて見せる（2026-12-11・まとめのページの根拠の列） */
       if (k.tagName === 'DETAILS') k.open = true;
+      /* 本文に出さない説明（hidden の <details>。図の読み方など）は、畳みの枠と題を外して中身だけを見せる。題は小窓の頭にある（2026-12-25） */
+      if (el.hidden && k.tagName === 'DETAILS' && titleEl.textContent) {
+        var plain = document.createElement('div');
+        Array.prototype.slice.call(k.children).forEach(function (c) { if (c.tagName !== 'SUMMARY') plain.appendChild(c); });
+        k = plain;
+      }
       Array.prototype.forEach.call(k.querySelectorAll('[id]'), function (x) { x.removeAttribute('id'); });
       /* 写した先のページの中のリンク（#…）は、そのページへのリンクに直す */
       Array.prototype.forEach.call(k.querySelectorAll('a[href^="#"]'), function (x) {

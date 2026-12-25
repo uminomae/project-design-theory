@@ -354,6 +354,58 @@
     margin: 0;
 }
 
+/* 図の題と、図の読み方を開く i（2026-12-25・docs/rules/figures.md §5）。形は読み物の .info-i と同じ丸囲みの斜体の i。押せる広さは ::after で 44px まで広げる */
+.pd-flow__head {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.pd-flow__head .pd-flow__title {
+    margin: 0;
+    min-width: 0;
+}
+
+.pd-flow__head .info-i {
+    position: relative;
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.4rem;
+    height: 1.4rem;
+    padding: 0;
+    border: 1px solid var(--mid);
+    border-radius: 50%;
+    background: none;
+    color: var(--mid);
+    font-size: 0.85rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.pd-flow__head .info-i::before {
+    content: "i";
+    font-family: var(--serif-en);
+    font-style: italic;
+    font-weight: 600;
+}
+
+.pd-flow__head .info-i::after {
+    content: "";
+    position: absolute;
+    inset: 50% auto auto 50%;
+    width: 44px;
+    height: 44px;
+    transform: translate(-50%, -50%);
+}
+
+.pd-flow__head .info-i:hover,
+.pd-flow__head .info-i:focus-visible {
+    color: var(--ink);
+    border-color: var(--ink);
+}
+
 /* 図の添え題（作り方の図・2026-12-25）：題のすぐ下に小さく置く。grid の gap の分だけ上へ詰める */
 .pd-flow > .pd-flow__sub {
     margin: -0.9rem 0 0;
