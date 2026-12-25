@@ -113,6 +113,8 @@
 
 三つとも、<a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">1993 年の論文</a>の 5 章「Related Work」（9〜10 頁）によります。
 
+デザインルールやデザイン理論など、名前の似た言葉との違いは、「<!--DW:pattern|似た言葉の使い分け-->」にあります。
+
 ### 言っていないこと
 
 - 多く使うほど良い設計になる、とは言っていません。ガンマは、23 を全部使おうとすることを、よくない使い方として挙げています（<a href="https://www.artima.com/articles/how-to-use-design-patterns">2005 年の記事</a>）。

@@ -460,11 +460,16 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/design-patterns.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/design-rules.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/design-words.html</loc>
     <lastmod>2026-12-25</lastmod>
     <priority>0.5</priority>
   </url>
@@ -1460,12 +1465,12 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/llms.txt</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/llms-full.txt</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>

@@ -900,6 +900,14 @@ PAGES = [
         "flow",
     ),
     (
+        # デザインルール・デザインパターン・デザイン理論の使い分け（題は仮・工事中・noindex・2026-12-25）。
+        # 表は design-words.json から <!--DESIGN-WORDS--> に差し込む。表（#dw-table）を、ほかのページから <!--DW:id--> の印の小窓で開く
+        ROOT / "knowledge/research/design-words/READER-design-words.md",
+        ROOT / "scripts/reader-design-words-template.html",
+        ROOT / "reader/design-words.html",
+        "flow",
+    ),
+    (
         # デザインフローの作り方（題は仮。はじめの題は「As-Is から To-Be への途中で、ずれに気づいたら」・工事中・noindex・2026-12-24）
         ROOT / "knowledge/research/asis-tobe-loops/READER-asis-tobe-loops.md",
         ROOT / "scripts/reader-asis-tobe-loops-template.html",
@@ -2692,6 +2700,10 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     import method_conditions_markup
     body_md, mc_files = method_conditions_markup.expand(body_md)
     date_paths += [str(p) for p in mc_files]
+    # デザインの似た言葉の表と、小窓のリンク <!--DW:id--> は、一つの JSON から差し込む（2026-12-25）
+    import design_words_markup
+    body_md, dw_files = design_words_markup.expand(body_md)
+    date_paths += [str(p) for p in dw_files]
     # まとめ（2026-12-12）：<!--SUMMARY:page:page|embed--> を、正本の <page>-summary.json から組む。図の印を出すので、概念ページの前に呼ぶ
     import summary_markup
     body_md, sm_files = summary_markup.expand(body_md)
