@@ -15,7 +15,7 @@
 <p class="fig-title"><b>性格のクラス図</b> <a class="info-i" href="#fig-personality-definition-props" aria-label="性格のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-personality-definition" data-zoom data-zoom-title="性格のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 624" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に性格の箱（中身・働き・形づくるもの）があり、下に言い方の下位（型・特性・恐れと備え・pjdhiro の見方を強める）、横に心理的防衛機制・パーソナリティ障害・エニアグラムへの関連と、二つの制約の注が付きます。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 624" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に性格の箱（中身・働き・形づくるもの）があり、下に言い方の下位（型で分ける・特性で測る・恐れと備えで分ける・pjdhiro の見方）、横に心理的防衛機制・パーソナリティ障害・エニアグラムへの関連と、二つの制約の注が付きます。">
 <rect width="1440" height="624" fill="#ffffff"/>
 <rect x="641.4" y="110" width="397.2" height="246" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">性格</text>
