@@ -4,7 +4,7 @@
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「目撃者」
 - 性質（属性）：「見るもの」「見られないこと」「見られるものとの関係」
-- つながり（関連）：「One Taste」「止観」
+- つながり（関連）：「One Taste」「止観」「共感」
 - 制約：「特別な体験や、到達する状態と読まない」
 - 下位の組（言い方）：「ウパニシャッド」「サーンキヤ」「シャンカラ」「ウィルバー」「心理学」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
@@ -16,7 +16,7 @@
 <p class="fig-title"><b>目撃者のクラス図</b> <a class="info-i" href="#fig-witness-definition-props" aria-label="目撃者のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-witness-definition" data-zoom data-zoom-title="目撃者のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 692" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="目撃者のクラス図。性質は三つ：思い・感じ・体・世界を見る。目撃者そのものは対象にならない。見られるものとの関係は、分けておく形も、二つでない形もある。言い方の下位は、ウパニシャッド・サーンキヤ・シャンカラ・ウィルバー・心理学。One Taste・止観につながる。制約：特別な体験や、到達する状態と読まない。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 692" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="目撃者のクラス図。性質は三つ：思い・感じ・体・世界を見る。目撃者そのものは対象にならない。見られるものとの関係は、分けておく形も、二つでない形もある。言い方の下位は、ウパニシャッド・サーンキヤ・シャンカラ・ウィルバー・心理学。One Taste・止観・共感につながる。制約：特別な体験や、到達する状態と読まない。">
 <rect width="1440" height="692" fill="#ffffff"/>
 <rect x="565.4" y="110" width="549.2" height="246" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">目撃者</text>
@@ -47,8 +47,15 @@
 <text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">止観</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">心で指さす作業の、見る側</text>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">しているのは、目撃者の私</text>
 <polyline points="230,150.0 476,150.0 565.4,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="empathy.html" aria-label="共感のページへ"><title>共感のページへ</title>
+<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">共感</text>
+<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">しているのは、目撃者以外の私</text>
+<polyline points="230,234.0 476,234.0 565.4,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>
