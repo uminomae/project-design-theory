@@ -25,7 +25,7 @@
 
 <!--OPEN-->
 
-方法を描いた図と、その図の作り方です。作り方の五つの手順は、ファサードのページで一つずつ読めます。
+方法を描いた図と、その図の作り方です。作り方の手順は、ファサードのページで一つずつ読めます。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="design-flow.html">
