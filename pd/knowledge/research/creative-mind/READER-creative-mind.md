@@ -284,6 +284,12 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 
 面白くて続けるうちに大事になり、あとから「守りたいもの」になる、という順もありそうです（見立て）。必ずそうなるわけではありません。
 
+<a id="cm-return"></a>では、もう一度、面白さへ戻ることはあるのでしょうか。音楽を職業にするのをやめ、アマチュアの楽団で弾き直した人は、思い切って試しても構わない所を、また見つけたようだ、と語りました。同じことを、別の場所でやり直した例です。
+
+評価や報酬が外れるだけでは、決まらないようです。感染症で舞台が止まった奏者 24 人の聞き取りでは、音楽への愛にまた火がついた、と語る人がいました。弾く気になりにくい、と語った人も 8 人います。理由は、何のために弾くのか、お金、子育て、一人では弾きにくいことなど、さまざまでした。大学で運動の奨学金を受けた人は、平均で 26 年ほどあとも、その競技をする楽しさの点が、受けなかった人より低めでした。差は小さく、観る楽しさでは差が出ていません。一度きりの調査で、原因とは言えません。
+
+怖さが消えるとも限りません。仕事へ戻った時の喜びと、気分が悪くなるほどの緊張の、両方を語った奏者がいます。面白さへ戻らなければ創れない、とも言えません。人前で話して冷たい反応を受けた人が、すぐあとに作ったコラージュは、好意の反応を受けた人のものより、創造性の点が高くなりました。10 分の作品で、上がり方は人によって違います。
+
 <details><summary>出典</summary>
 
 - Smith, R. H. (2004). [Envy and Its Transmutations](https://psychology.as.uky.edu/sites/default/files/Smith2004.pdf)（論集の章。著者の大学に置かれた写し）。引いた所：pp.47–48, 53
@@ -300,6 +306,11 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 - Silvia, P. J. [Knowledge Emotions](https://nobaproject.com/modules/knowledge-emotions-feelings-that-foster-learning-exploring-and-reflecting)（著者による教科書の一章）。引いた所：興味の節
 - Amabile, T. M. (1985). [Motivation and Creativity](https://doi.org/10.1037/0022-3514.48.2.393). *Journal of Personality and Social Psychology* 48(2), 393–399。引いた所：pp.395–398
 - Lalande, D., et al. (2015). [Obsessive Passion](https://univ-reunion.hal.science/hal-01389139v1). *Journal of Personality* 85(2), 163–178（公開の著者稿）。引いた所：研究 1–4
+- Pitts, S. E., & Robinson, K. (2016). [Dropping in and dropping out](https://doi.org/10.1017/S0265051716000152). *British Journal of Music Education* 33(3), 327–346。引いた所：先行公開の版の p.14
+- Cohen, S., & Ginsborg, J. (2021). [The Experiences of Mid-career and Seasoned Orchestral Musicians in the UK During the First COVID-19 Lockdown](https://doi.org/10.3389/fpsyg.2021.645967). *Frontiers in Psychology* 12, 645967。引いた所：主題 3 と 5
+- Cohen, S., & Ginsborg, J. (2022). [One Year on](https://doi.org/10.3389/fpsyg.2022.885606). *Frontiers in Psychology* 13, 885606。引いた所：仕事に戻る時の節
+- Moller, A. C., & Sheldon, K. M. (2020). [Athletic scholarships are negatively associated with intrinsic motivation for sports, even decades later](https://doi.org/10.1037/mot0000133). *Motivation Science* 6(1), 43–48（[著者の公開の原稿](https://osf.io/zarpf)で読みました）。引いた所：結果と限界
+- Akinola, M., & Mendes, W. B. (2008). [The Dark Side of Creativity](https://doi.org/10.1177/0146167208323933). *Personality and Social Psychology Bulletin* 34(12), 1677–1686（[著者の大学にある原稿](https://business.columbia.edu/sites/default/files-efs/pubfiles/3461/Akinola%26Mendes-PSPB.pdf)で読みました）。引いた所：方法と結果
 
 </details>
 
@@ -362,12 +373,15 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 
 急いで閉じたのか、熟したのかは、手応えだけでは決めにくそうです。手品の種を当てる実験では、平均すると、正しい答えのほうが「分かった」という感じは強く出ました。それでも、間違った答えの 37% には、正しい答えの平均より強い「分かった」がありました。あとで開き直せるかが、一つの手がかりかもしれません（見立て）。
 
+ただし、戻せるほうが良い、とは言えません。くじの景品を選ばせた実験（博士論文の一章）では、あとで変えられない組のほうが、次に考えた煉瓦の使い道の、創造性の平均が高くなりました。案の数には差が無く、論理の問題では、変えられる組のほうが良い成績でした。学生 60 人の 1 分の課題で、自分の作品の決めを調べたものではありません。開き直せるかは、決め方を見分ける印にとどめておきます（見立て）。
+
 <details><summary>出典</summary>
 
 - Winnicott, D. W. (1951). [Transitional Objects and Transitional Phenomena](https://hegel1313.law.columbia.edu/files/2026/05/winnicott_transitional_objects_and_transitional_phenomena.pdf)（1958 年の論文集の章。大学の授業用の写し）。引いた所：pp.239–240
 - Foxwell, J., et al. (2020). ["I've learned I need to treat my characters like people"](https://pmc.ncbi.nlm.nih.gov/articles/PMC7068700/). *Consciousness and Cognition*, 79。引いた所：調べた人と結果
 - Ibert, O., et al. (2018). [Uncertainty as an asset for creativity?](https://www.wiwiss.fu-berlin.de/forschung/organized-creativity/media/Ibert_et_al_2018_Disc.pdf)（ベルリン自由大学の討議資料）。引いた所：pp.11–13
 - Danek, A. H., & Wiley, J. (2017). [What about False Insights?](https://doi.org/10.3389/fpsyg.2016.02077) *Frontiers in Psychology*, 7, 2077。70 人。引いた所：結果
+- Bullens, L., & van Harreveld, F. (2013). [Art or Algebra?](https://pure.uva.nl/ws/files/1746408/130119_thesis.pdf)（アムステルダム大学の博士論文の第 5 章）。引いた所：pp.96–100
 
 </details>
 
@@ -436,10 +450,11 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 | 上司や先生は、「違います」と言われて受け取れるか | 仕事とは別の所に自信があったり、話を聴いてもらえたりすると、受け取りやすくなりそう | 反対の意見を読む実験と、話す実験（[表の下](#cm-receive)） | どちらも、上司を調べた実験ではない |
 | <a id="cm-holder"></a>支える側の人は、だれに支えられるか | 支えは、人から人へ巡るものに見える | 赤ん坊の泣き声が聞こえていないように見えた若い母は、話を聴いてもらううちに、自分の悲しみを思い出して泣き、赤ん坊を抱き上げるようになった。会社でかわるがわる聴く研修では、燃え尽きの点が下がった | 母の話は、少ない事例から立てた仮説。研修は、親しくなったことの働きと分けきれていない |
 | <a id="cm-harsh"></a>心の中に残ったのが、厳しい人だったら | 声のあとに、直せる道が残るかを聞くとよさそう。二つの声は、混ざることもある（[表の下](#cm-voice)） | ウルフは、優しく書きなさいとささやく「家庭の天使」と戦った。創ることを止める声は、優しい声のこともある。フェアベーンは、荒れた家で育ち、非行のある子どもが、親よりも自分を悪いと認めやすいことに気づいた | 二つの声の分け方を、創る場面で直に確かめた研究は見つけていない。自分を責める人ほど、優しくされることを恐れやすい、という調査がある |
+| 支えの輪に入れない時や、支えを受け取れない時は | 入れない時は、本や道具が役の一部をする。受け取れない時は、だれから、どう届くかで変わりそう | 本を師にした詩人の話と、手助けを受ける場面の実験（[表の下](#cm-outside)） | 創る場面で、二つを比べた研究は見つけていない |
 
 </div>
 
-四つの行は、短く書くと分かりにくいので、もう少し説明します。
+五つの行は、短く書くと分かりにくいので、もう少し説明します。
 
 <a id="cm-differ"></a>**手本に「違う」と言うと、支えは失われるか。** 詩人のペトラルカは、古代の詩人に夢中な若者に、似るなら、子が父に似るように似なさい、と教えました。若者は、もっともだと認めたうえで、先生の詩にも、その詩人の一行と同じ終わり方をした一行があります、と言い返します。ペトラルカは、書いた時には気づいていませんでした。驚いて認め、友人にも手紙で知らせています。若者が気づけたのは、先生の詩もよく読んでいたからかもしれません（見立て）。
 
@@ -458,6 +473,22 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 手がかりの一つは、直せる道が残るかどうかです。学生の二つの実験では、自分の出来を評価させると、創造性の課題の点が下がりました。下がったのは、始めに出来の悪い人はあとも伸びない、と聞いた組だけです。一組 9 人と 15 人ほどの小さな実験で、心の声は測っていません。二つめの実験は、一人ずつの一番よい案だけで比べると、差が出ませんでした。失敗への心配と創造性に、はっきりした関係が出なかった調査もあります。
 
 一つの声が、両方の働きをすることもあります。自尊心の低さを感じる 9 人が、自分を責める声の役になって話すと、多くが、その声に心配や守りの働きを見つけました。目当てには賛成でも、やり方には賛成しない、と分けた人もいます。声を仕分けきれなくても、「直せる所を一つ教えてくれているか」と聞いてみることはできそうです（見立て）。
+
+<a id="cm-outside"></a>**支えの輪に入れない時は。** 修道女で詩人のソル・フアナは、師も学友もなく、物言わぬ本を師に、インク壺を学友にした、と書きました。大変な苦労だった、とも書いています。
+
+本や道具は、いつ支えになるのでしょうか。ウィニコットは、赤ん坊が毛布などの移行対象を使えるのは、心の中の相手が生きていて、十分に良い時だ、と書きました。外の相手の失敗が長く続くと、心の中の相手も、移行対象も、意味を失います。大人の本や道具も、心の中の誰かを通して、人の役の一部をするのかもしれません（当てはめは Claude）。
+
+外されて、点が上がる人もいます。グループに選ばれなかった学生は、「私」に目を向けた組では、言葉をつなぐ課題の点が、選ばれた時より高く出ました。「私たち」に目を向けた組では、低く出ました。一組 20 人ほどの実験です。
+
+<a id="cm-refuse"></a>**支えを受け取れない時は。** 三つの所から見られそうです（並べたのは Claude）。
+
+- **どう聞こえるか。** 発達心理学者のクック＝グロイターの記述では、批判は、ある段階では人そのものへの叱責に聞こえ、別の段階では役立つ情報になります（「[発達段階とは](developmental-stages.html#段階ごとに同じ言葉の意味はどう違うか)」）。
+- **だれから、何を受け取るか。** 自分よりできる同僚に仕事を手伝ってもらう場面を読むと、立場が脅かされる感じが強まり、それが羨みとつながっていました。愚痴を聴いてもらう場面では、強まっていません。創造は測っていない実験です。
+- **要らないと感じるか。** ウィニコットは、世話が当てにならないと、考える働きが母に取って代わり、母を要らなくすることがある、と書きました。同じ読書が、人へ戻る支えにも、人を遠ざける守りにもなりそうです（見立て）。
+
+手助けの量も関わりそうです。恋人や夫婦の四つの調査、合わせて 298 組のまとめでは、頼ることを避ける人のつらさは、手助けが中くらいの時に強く、もっと多いと和らぎました。ただし、調査ごとの結果はそろっていません。
+
+受け取らないことが、いつも守りとは限りません。相手が本当に見下している時は、断るほうが理にかなっています。
 
 「今の見立て」は Claude のものです。考えに詰まった時の問いは、「いま、心の中の誰の前で考えているのか」と置けそうです。責める声が止まらずつらい時は、一人で戦うより、聴いてくれる人のいる所へ行くほうが、軽い入口になりそうです。
 
@@ -481,6 +512,12 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 - Silvia, P. J., & Phillips, A. G. (2004). [Self-Awareness, Self-Evaluation, and Creativity](https://web.archive.org/web/20200305182542/http://libres.uncg.edu/ir/uncg/f/P_Silvia_Self-awareness_2004%28MULTI%20UNCG%20AUTHORS%29.pdf)（著者の大学に置かれた版の、Wayback の写し）. *Personality and Social Psychology Bulletin*, 30(8), 1009–1017. [DOI 10.1177/0146167204264073](https://doi.org/10.1177/0146167204264073)。引いた所：実験 1 と 2
 - Wigert, B., et al. (2012). [Perfectionism: The good, the bad, and the creative](https://web.archive.org/web/20160615163247/http://libres.uncg.edu:80/ir/uncg/f/P_Silvia_Perfectionism_2012.pdf)（同じ大学に置かれた版の、Wayback の写し）. *Journal of Research in Personality*, 46(6), 775–779。引いた所：結果
 - Indramohan, S., et al. (2026). ['From a place of vulnerability': Experiences of Voice Dialogue to explore self-criticism](https://pmc.ncbi.nlm.nih.gov/articles/PMC13162176/). [DOI 10.1111/papt.70028](https://doi.org/10.1111/papt.70028)。引いた所：主題 2 と 3
+- Sor Juana Inés de la Cruz (1691). [*Respuesta a Sor Filotea de la Cruz*](https://es.wikisource.org/wiki/Respuesta_a_sor_Filotea_de_la_Cruz)（スペイン語の原文・Wikisource）。要約は Claude
+- Kim, S. H., Vincent, L. C., & Goncalo, J. A. (2013). [Outside Advantage: Can Social Rejection Fuel Creative Thought?](https://web.archive.org/web/20191115113323/http://digitalcommons.ilr.cornell.edu:80/cgi/viewcontent.cgi?article=1622&context=articles)（著者の原稿。大学に置かれた版の、Wayback の写し）. *Journal of Experimental Psychology: General*, 142(3), 605–611. [DOI 10.1037/a0029728](https://doi.org/10.1037/a0029728)。引いた所：実験 2
+- Girme, Y. U., et al. (2015). ["All or Nothing": Attachment Avoidance and the Curvilinear Effects of Partner Support](https://web.archive.org/web/20241202163926/https://socialinteractionlab.psych.umn.edu/sites/socialinteractionlab.psych.umn.edu/files/files/2015/2015/Girme%2520et%2520al%2520%2528JPSP%252C%25202015%2529.pdf)（著者の研究室に置かれた版の、Wayback の写し）. *Journal of Personality and Social Psychology*, 108(3), 450–475. [DOI 10.1037/a0038866](https://doi.org/10.1037/a0038866)。引いた所：四つの調査をまとめた分析と、全体の考察
+- Winnicott, D. W. (1951). [Transitional Objects and Transitional Phenomena](https://hegel1313.law.columbia.edu/files/2026/05/winnicott_transitional_objects_and_transitional_phenomena.pdf)（1958 年の論文集の章。大学の授業用の写し）。引いた所：p.237
+- Winnicott, D. W. (1949). [Mind and its Relation to the Psyche-Soma](https://doi.org/10.1111/j.2044-8341.1954.tb00864.x)（リンクは 1954 年の雑誌の版）。読んだのは 1958 年の論文集の章で、上げた人と権利の分からない写しです。引いた所：論文集の pp.246–247
+- Tai, K., Lin, K. J., Lam, C. K., & Liu, W. (2023). [Biting the Hand That Feeds](https://ira.lib.polyu.edu.hk/bitstream/10397/94878/1/Tai_Biting_Hand_Feeds.pdf)（著者の原稿。大学の公開リポジトリ）. *Journal of Applied Psychology*, 108(1), 27–52. [DOI 10.1037/apl0000580](https://doi.org/10.1037/apl0000580)。引いた所：研究 3A
 
 </details>
 
@@ -546,19 +583,20 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 
 - 「あの人は値する」と思えるかどうかは、何が決めるのか。
 - まぶしい人とのつながりを感じると、創る時にも「自分は変われる」と思えるのか。
-- 面白くて始めたものは、いつ「守りたいもの」に変わるのか。変わったあとで、面白さへ戻れるのか。
+- 面白くて始めたものは、いつ「守りたいもの」に変わるのか。変わったあとで戻る面白さは、始めの面白さと同じものなのか（「[面白くて始めた時は](#cm-return)」）。
 - 決めずに迎える時から、選んで決める時へ移る時、守りで急いだのか、熟したのかは、どう見分けられるのか（「[決めずに迎える](#cm-switch)」）。
+- 「自分は変われる」「決めを戻せる」「作品を直せる」は、別のことなのか。どれが、いつ、創ることを助けるのか。
 - 創造にだけある心は、あるのか。どれも、ふだんの心の向きが変わったものなのか。
 - 心の中の厳しい声は、直せる道を残しているかで、聞き分けられるのか。良くするための声が、自分を裁く声に変わるのは、どんな時か。
 - 会ったことのない人の支えは、人と会うことの代わりになるのか。会えるまでの間をつなぐのか。
 - 支えてくれる人に「違う」と言っても、支えが無くならないと思えるのは、どんな時か。
-- 支え合う輪に入れない人や、支えを受け取れない人は、どこから支えを得られるのか。
+- 支え合う輪に入れない人が、本や道具や、顔の見えない読み手から得る支えは、創り続ける力になるのか。支えを受け取れない人に、無力だと見られていると感じさせずに届く支えは、創る時にも働くのか。
 
 ## このページの作り方
 
 <!--CP:how-made-->
 
-精神分析・心理学・教育の論と、創った人の言葉を Claude が読み、重なる所を五つの面に分けました。分け方、面の名、創造の5段階への当てはめは Claude のものです。「見立て」と書いた所も、Claude のものです。羨望を守りと見る仮説は pjdhiro のもので、四つの段・出方・二つの問いの表に並べたのは Claude です。引いた pjdhiro の言葉は、どれもほかのページに出ているものです。
+精神分析・心理学・教育の論と、創った人の言葉を Claude が読み、重なる所を五つの面に分けました。分け方、面の名、創造の5段階への当てはめは Claude のものです。「見立て」と書いた所も、Claude のものです。羨望を守りと見る仮説は pjdhiro のもので、四つの段・出方・二つの問いの表に並べたのは Claude です。支えを受け取れない時を、移行対象・発達段階・羨望・考える働きによる守りから見る案も pjdhiro のもので、手がかりを探して並べたのは Claude です。引いた pjdhiro の言葉は、どれもほかのページに出ているものです。
 
 ## 出典
 
