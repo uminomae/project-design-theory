@@ -277,35 +277,17 @@
     opacity: 0.8;
 }
 
-/* === やること：章題とガイド文のあとに白いカード（行動原理を全幅、その下に環境適応とコミュニケーション（二列分））。
-   欠損駆動思考のカードのあとに、サブセット（経営学・AI 社会への変わり目・能力とは・感情処理）の棚を三列で（2026-11-26 home-rethink・2026-11-30 に白いカードと棚を分けた） === */
-.doing-grid {
-    margin-bottom: 3rem;
-}
+/* === やること：欠損駆動思考のカードのあとに、サブセット（経営学・AI 社会への変わり目・能力とは・感情処理）の棚を三列で（2026-11-26 home-rethink。白いカードは 2026-12-20 に概念ページ theory-frame へ移した） === */
 
 /* 欠損駆動思考のカードのあとに並べるので、起きていることの棚（.shelf-grid）と同じ間をあける */
 .repo-grid + .doing-subgrid {
     margin-top: 3rem;
 }
 
-.doing-grid .doing-principles {
-    grid-column: 1 / -1;
-}
-
-.doing-grid .doing-comm {
-    grid-column: 2 / 4;
-}
-
 .doing-subgrid .sub-col {
     min-width: 0;
     align-self: start;
     padding: 0.5rem 1rem 0;
-}
-
-@media (max-width: 768px) {
-    .doing-grid .doing-comm {
-        grid-column: auto;
-    }
 }
 
 .card-sub__title {

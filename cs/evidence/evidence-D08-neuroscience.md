@@ -3,7 +3,7 @@ file_id: EV-D08
 domain: neuroscience
 domain_id: D08
 title: "神経科学：論ごとの照合の記録"
-last_updated: 2026-12-14
+last_updated: 2026-12-24
 status: reviewed
 source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D08-neuroscience.md"
 ---
@@ -11,7 +11,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D08-neuro
 # 神経科学：論ごとの照合の記録
 
 この記録の文責は Claude にあります。pjdhiro はここで扱う原典を読んでいません。本人の言葉が出てくる所は、Claude の要約への感想です。
-この記録は AI（Claude Fable 5.1）が執筆し、AI（Claude Opus 5.5）が直しています。
+この記録は AI（Claude Fable 5.1）が執筆し、AI（Claude Opus 5.6・Claude Opus 5.5）が直しています。
 
 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-14（§1〜§8・§11）・版 [d7274779](https://github.com/uminomae/project-design-theory/blob/d7274779/cs/evidence/evidence-D08-neuroscience.md?plain=1)。そのあとに更新があります。
 
@@ -48,7 +48,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D08-neuro
 | 論 | 対立 | 衝突 | 統合／新たな安定、または統合に至らずにどう終わったか | 論の微細さ | 照合の状態 |
 |---|---|---|---|---|---|
 | 1. 予測符号化（Rao & Ballard 1999） | 上位の領域が送る予測と、下位の領域の実際の活動 | 予測と入力のずれ（残差）が、順方向の結合で上位へ送られる | ずれを小さくするように推定と結合の重みが組み替わる。自然画像で学ぶと単純細胞に似た受容野が育ち、残差を運ぶ一部のニューロンに、同じ線分が受容野の外へ伸びると応答が下がる性質（エンドストッピング）が出る。至らない形は、読んだ頁に書かれていない | 視覚皮質の階層のモデル | 本文照合済（pp.79–80・83–86） |
-| 2. 自由エネルギー原理（Friston 2010） | 生物と、無秩序に向かう傾向（驚きの長い平均、エントロピー） | 感覚入力が予測と食い違う | 二つの道で自由エネルギー（驚きの上限）を減らす。内部の推定を変えるか、行為で感覚入力を変えるか。生物は、価値のある少ない状態で多くの時を過ごす（p.133）。ずれが減らない形は、両眼視野闘争と妄想の行に分けて書いた（節 2） | 細胞から個体まで | 本文照合済（pp.127–129・132–133）。研究の一線 |
+| 2. 自由エネルギー原理（Friston 2010） | 生物と、無秩序に向かう傾向（驚きの長い平均、エントロピー） | 感覚入力が予測と食い違う | 二つの道で自由エネルギー（驚きの上限）を減らす。内部の推定を変えるか、行為で感覚入力を変えるか。生物は、価値のある少ない状態で多くの時を過ごす（p.133）。ずれが減らない形は、両眼視野闘争と妄想の行に分けて書いた（節 2） | 細胞から個体まで | 本文照合済（pp.127–130・132–133）。研究の一線 |
 | 2. 両眼視野闘争（Clark 2013 が引く Hohwy ら 2008） | 左右の眼に入る別々の像を説明する二つの仮説 | どちらの仮説も入力の全部を説明できない | 統合に至らない。二つの半安定な状態を行き来し、勝った側のずれはそのつど減る。混じった像も短いあいだは現れるが安定しない。競争が起きる理由として「一つの場所には一つの物しかない」という事前の想定が挙がっている | 知覚 | 本文照合済（Clark pp.185・196） |
 | 2. 妄想と幻覚（Clark 2013 §4.2） | 異常な誤差から生まれた信念と、その信念に形づくられた知覚 | 精度の重みづけが狂う | 悪い統合。偽の推論が自分に返って養い合い、妄想と幻覚が固まる（統合失調症の陽性症状についての提案として） | 一人 | 本文照合済（Clark p.197） |
 | 3. 内受容的推論（Seth & Friston 2016） | 身体の状態についての予測と、身体から上がる信号 | 内受容の予測誤差 | 下りる予測が自律神経の反射を動かして身体を予測に合わせ、上がる信号が予測を直す。循環する因果で恒常性が保たれる、と著者は提案する（直接の証拠はまだ無い、と原典が書く）。至らない形（暴走から固着へ）は、うつと疲労の行に分けて書いた（節 3） | 身体と脳 | 本文照合済（PMC5062097、節「Interoceptive inference」） |
@@ -86,16 +86,16 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D08-neuro
 
 **一次情報**：
 
-- Friston, K. (2010). The free-energy principle: a unified brain theory? *Nature Reviews Neuroscience* 11(2), 127–138. DOI: [10.1038/nrn2787](https://doi.org/10.1038/nrn2787)。著者の UCL のページの PDF（https://www.fil.ion.ucl.ac.uk/~karl/The%20free-energy%20principle%20A%20unified%20brain%20theory.pdf、早期公開版（AOP）の 12 頁。頁は誌面の頁で控え、PDF の頁は p.1＝p.127 から順に対応する）。台帳に「Friston 2010」の行がある。
+- Friston, K. (2010). The free-energy principle: a unified brain theory? *Nature Reviews Neuroscience* 11(2), 127–138. DOI: [10.1038/nrn2787](https://doi.org/10.1038/nrn2787)。著者の UCL のページの PDF（https://www.fil.ion.ucl.ac.uk/~karl/The%20free-energy%20principle%20A%20unified%20brain%20theory.pdf 、早期公開版（AOP）の 12 頁。頁は誌面の頁で控え、PDF の頁は p.1＝p.127 から順に対応する）。台帳に「Friston 2010」の行がある。
 - Clark, A. (2013). Whatever next? Predictive brains, situated agents, and the future of cognitive science. *Behavioral and Brain Sciences* 36(3), 181–204. DOI: [10.1017/S0140525X12000477](https://doi.org/10.1017/S0140525X12000477)。台帳の「Clark 2013」の行の OA の URL（Cambridge Core の PDF、73 頁。論評と応答を含む）。
 
-**読んだ頁**：Friston p.127（"resist a natural tendency to disorder"）、p.128（自由エネルギーは驚きの上限）、p.129（"they can change sensory input by acting on the world or they can change their recognition density"）、p.132（精度が予測誤差と予測の相対的な影響を決める）、p.133（"spend most of their time in a small number of valuable states"）。Clark p.185（両眼視野闘争。"No single hypothesis accounts for all the data, so the system alternates between the two semi-stable states"）、p.193（暗い部屋の問題）、p.196（「一つの場所には一つの物」という超事前分布）、p.197（"false inferences spiral and feed back upon themselves. Delusion and hallucination then become entrenched"）。
+**読んだ頁**：Friston p.127（"resist a natural tendency to disorder"）、p.128（自由エネルギーは驚きの上限）、p.129（"they can change sensory input by acting on the world or they can change their recognition density"）、p.130（ラプラス近似のもとでは、自由エネルギーは予測と感覚の差になる）、p.132（精度が予測誤差と予測の相対的な影響を決める）、p.133（"spend most of their time in a small number of valuable states"）。Clark p.185（両眼視野闘争。"No single hypothesis accounts for all the data, so the system alternates between the two semi-stable states"）、p.193（暗い部屋の問題）、p.196（「一つの場所には一つの物」という超事前分布）、p.197（"false inferences spiral and feed back upon themselves. Delusion and hallucination then become entrenched"）。
 
 **照合の状態**：本文照合済。自由エネルギー原理は争いのある理論なので、研究の一線として扱います。
 
 **対立・衝突・統合の読み**：
 
-- 原典に書いてあること：予測と入力のずれは、推定を変えるか行為で入力を変えるかで減らされます（Friston p.129）。一つの仮説ではずれを減らしきれない場合も書かれています。両眼視野闘争では二つの仮説を行き来し（Clark p.185）、精度が狂うと偽の推論が固まります（p.197）。
+- 原典に書いてあること：自由エネルギーは、推定を変えるか、行為で入力を変えるかで減らされます（Friston p.129）。推定の分布をガウス分布と置く仮定（ラプラス近似）のもとでは、自由エネルギーは、予測と感覚の差になります（p.130）。一つの仮説ではずれを減らしきれない場合も書かれています。両眼視野闘争では二つの仮説を行き来し（Clark p.185）、精度が狂うと偽の推論が固まります（p.197）。
 - Claude の読み替え：両眼視野闘争は、統合に至らずに片方の勝利が入れ替わり続ける形、つまり波として揺らいでいる形に読めます。妄想は、ずれを包んだつもりで固まった悪い統合に読めます。どちらも、この理論の中では例外でなく、同じ仕組みの別の結末として書かれています。
 
 **旧報告から変わったこと**：

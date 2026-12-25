@@ -52,7 +52,7 @@
     <meta name="twitter:title" content="引き算とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-12">
-    <meta property="article:modified_time" content="2026-12-19">
+    <meta property="article:modified_time" content="2026-12-23">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -72,7 +72,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/subtraction-kinds.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-12",
-          "dateModified": "2026-12-19",
+          "dateModified": "2026-12-23",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "引き算"}, {"@type": "Thing", "name": "平方根"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -96,21 +96,21 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-19<br>
-                最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-02・<a href="https://github.com/uminomae/project-design-theory/blob/2361ba5afb82ee17688acdd35d8fe2501c215d55/pd/knowledge/research/subtraction-kinds/READER-subtraction-kinds.md">ver. 1.008</a>。そのあとに更新があります。<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-23<br>
+                最終レビュー：全体：ChatGPT（GPT-6.2 Astra）・2026-12-02・<a href="https://github.com/uminomae/project-design-theory/blob/2361ba5afb82ee17688acdd35d8fe2501c215d55/pd/knowledge/research/subtraction-kinds/READER-subtraction-kinds.md">ver. 1.008</a>／差分だけ：ChatGPT（GPT-6.2 Astra）・2026-12-22・<a href="https://github.com/uminomae/project-design-theory/compare/a0b4b4039497...bf0acb292266">ver. 1.036→1.037 の変わった所</a>（「どう定義されてきたか」の章だけ）。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/subtraction-kinds/READER-subtraction-kinds.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>引き算とは <span class="reader-version" data-reader-version="1.035" title="版。直すたびに 0.001 上がります">ver. 1.035</span></h1>
+                <h1>引き算とは <span class="reader-version" data-reader-version="1.039" title="版。直すたびに 0.001 上がります">ver. 1.039</span></h1>
                 <p class="reader-subtitle">一本の数直線の外で差を測るための前提知識</p>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="su-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が書き、ふつうの引き算では 0 と出る差を測る、ほかの形の引き算を解説しています。</p>
 <p>問い：数直線の上の引き算で 0 と出る差は、どんな引き算で測れるのでしょうか。</p>
-<p>今のところの答え：根・微分・交換子・集合の差など九つの引き算は、ふつうの引き算で 0 と出ても残っている違いを、それぞれの形で測ります。</p>
-<p>骨格：二乗した姿の差と根から始め、720 度、微分、大きさの差、符号付きの面積、位相のずれ、道、交換子、集合の差へと進みます。</p>
+<p>今のところの答え：根・微分・交換子・集合の差など九つの引き算は、ある量どうしのふつうの引き算では 0 と出ても残っている違いを、それぞれの形で測ります。</p>
+<p>骨格：二乗した姿の差と根から、微分・符号付きの面積・道・交換子など九つの例をたどり、最後に、数の引き算と集合の差の定め方を比べます。</p>
 </div>
 
 <p class="reader-summary__title" id="overview">概要</p>
@@ -118,7 +118,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>一本の数直線の上の引き算では 0 と出る差や、そもそも出てこない差は、どんな引き算で測れるのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-数学には、ふつうの引き算のほかに、差の取り方の違う引き算があり、このページは九つを見ます。二乗した姿の差が 0 でも、もとの数は二つの根に分かれていることがあり、その根は一周しても元に戻らず、二周で戻ります。値の差が 0 でも、微分で測る変わり方は違うことがあります。大きさの差が 0 でも差の大きさは残り、定積分が 0 でも面積はあり、足すと消える二つの波もどちらも在ります。同じ所に戻っても向きが変わっていることがあり、掛ける順番を入れ替えた差（交換子）が 0 にならない数もあります。集合の差は、数の差が 0 でも、何が違うかを残します。
+数学には、ふつうの引き算のほかに、差の取り方の違う引き算があり、このページは九つを見ます。二乗した姿の差が 0 でも、もとの数は二つの根に分かれていることがあります。0 を囲む円で x を回すと、その根は一周しても元に戻らず、二周で戻ります。値の差が 0 でも、微分で測る変わり方は違うことがあります。大きさの差が 0 でも、向きが違えば差の大きさは残ります。定積分が 0 でも面積があることがあり、足すと消える二つの波もどちらも在ります。同じ所に戻っても向きが変わっていることがあり、掛ける順番を入れ替えた差（交換子）が 0 にならない数もあります。集合の差は、数の差が 0 でも、何が違うかを残します。
 </div>
 
 <p>ふつうの引き算は、一本の数直線の上で、二つの数の差をとります。答えは一つの数で、0 なら差は無いと読みます。数学には、ほかの形の引き算もあります。このページでは、一本の数直線の上の引き算では 0 と出る差や、そもそも出てこない差を測る引き算を、九つ見ます。初めの三つは、欠損駆動思考の章に関わる引き算です。数学 III の知識は要りません。虚軸や i が初めての人は、先に「<a href="rotation-multiplication.html">回転の掛け算とは</a>」を読むと分かりやすくなります。</p>
@@ -128,9 +128,9 @@
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
 <li>クラス：「引き算」</li>
-<li>性質（属性）：「ふつうの引き算」</li>
+<li>性質（属性）：「ふつうの引き算」「引き算の定め方」</li>
 <li>つながり（関連）：「回転の掛け算」</li>
-<li>制約：「数の差が 0 なら、何も違わないと読まない」</li>
+<li>制約：「数の差が 0 なら、何も違わないと読まない」「同じ記号「−」を、同じ決め方の引き算と読まない」</li>
 <li>下位の組（ほかの形）：「二乗した姿の差と根」「角度と 720 度」「微分」「大きさの差と差の大きさ」「符号付きの面積」「位相のずれ」「道」「交換子」「集合の差」</li>
 <li>読み取り元：ページに置いた class の印</li>
 <li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
@@ -140,75 +140,82 @@
 <p class="fig-title"><b>引き算のクラス図</b> <a class="info-i" href="#fig-subtraction-kinds-definition-props" aria-label="引き算のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-subtraction-kinds-definition" data-zoom data-zoom-title="引き算のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 658" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="引き算のクラス。性質は ふつうの引き算：一本の数直線の上で、二つの数の差をとる。答えは一つの数 «教科書の事実»。下位の組 {incomplete, overlapping}「ほかの形」に、二乗した姿の差と根・角度と 720 度・微分・大きさの差と差の大きさ・符号付きの面積・位相のずれ・道・交換子・集合の差。回転の掛け算への関連の線と、制約 {数の差が 0 なら、何も違わないと読まない}。">
-<rect width="1200" height="658" fill="#ffffff"/>
-<rect x="381.0" y="110" width="438" height="112" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">引き算</text>
-<rect x="381.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="456.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="456.0,70 456.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M448.0,94.0 L456.0,110 L464.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="466.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="381.0" y1="178" x2="819.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="399.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">ふつうの引き算：差は一つの数</text>
-<text x="805.0" y="208" font-size="14" text-anchor="end" fill="#334155">«教科書の事実»</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 816" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「引き算」のクラスがあります。性質は、「ふつうの引き算」（差は一つの数）、「引き算の定め方」（取り去った残りの等しさ（ユークリッドの共通概念）・加法の逆（算数）・足すと 0 になるものを足す（線形代数）・一方にあり他方に無いもの（集合））です。下位の組「ほかの形」に、「二乗した姿の差と根」「角度と 720 度」「微分」「大きさの差と差の大きさ」「符号付きの面積」「位相のずれ」「道」「交換子」「集合の差」が並びます。つながりの線が、「回転の掛け算」（虚軸と i を先に読む）へ伸びます。読み違えを止める二つの制約の注があります：「数の差が 0 なら、何も違わないと読まない」「同じ記号「−」を、同じ決め方の引き算と読まない」。">
+<rect width="1440" height="816" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="238" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">引き算</text>
+<rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="615.0" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<text x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» ふつうの引き算 = 差は一つの数</text>
+<a class="uml-link" href="#引き算はどう定義されてきたか" aria-label="性質「引き算の定め方」の章へ"><title>性質「引き算の定め方」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="241" width="588" height="102" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">引き算の定め方 = 取り去った残りの等しさ（ユークリッドの共通</text>
+<text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">概念）・加法の逆（算数）・足すと 0 になるものを足す（線形代</text>
+<text class="uml-link__name" x="558.0" y="323" font-size="19" text-anchor="start" fill="#0f172a">数）・一方にあり他方に無いもの（集合）</text>
+</a>
 <a class="uml-link" href="rotation-multiplication.html" aria-label="回転の掛け算のページへ"><title>回転の掛け算のページへ</title>
-<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">回転の掛け算</text>
-<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">虚軸と i を先に読む</text>
-<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">回転の掛け算</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 381.0,124" fill="none" stroke="#334155" stroke-width="2"/>
-<polyline points="600,258 600.0,238.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,222 L608.0,238.0 L592.0,238.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="612" y="250" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} ほかの形</text>
-<line x1="12" y1="258" x2="1035.0" y2="258" stroke="#334155" stroke-width="2"/>
-<line x1="165.0" y1="258" x2="165.0" y2="292" stroke="#334155" stroke-width="2"/>
-<rect x="35.0" y="292" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="165.0" y="327" font-size="17" text-anchor="middle" fill="#0f172a">二乗した姿の差と根</text>
-<line x1="455.0" y1="258" x2="455.0" y2="292" stroke="#334155" stroke-width="2"/>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">虚軸と i を先に読む</text>
+<polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="840,384 840.0,364.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,348 L848.0,364.0 L832.0,364.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="376" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} ほかの形</text>
+<line x1="12" y1="384" x2="1275.0" y2="384" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="384" x2="405.0" y2="418" stroke="#6d28d9" stroke-width="2"/>
+<rect x="275.0" y="418" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="405.0" y="453" font-size="17" text-anchor="middle" fill="#0f172a">二乗した姿の差と根</text>
+<line x1="695.0" y1="384" x2="695.0" y2="418" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#一周しても戻らない--角度と-720-度" aria-label="「角度と 720 度」の章へ"><title>「角度と 720 度」の章へ</title>
-<rect x="325.0" y="292" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="455.0" y="327" font-size="17" text-anchor="middle" fill="#0f172a">角度と 720 度</text>
+<rect x="565.0" y="418" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="453" font-size="17" text-anchor="middle" fill="#0f172a">角度と 720 度</text>
 </a>
-<line x1="745.0" y1="258" x2="745.0" y2="292" stroke="#334155" stroke-width="2"/>
+<line x1="985.0" y1="384" x2="985.0" y2="418" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#値が同じでも変わり方が違う--微分" aria-label="「微分」の章へ"><title>「微分」の章へ</title>
-<rect x="615.0" y="292" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="745.0" y="327" font-size="17" text-anchor="middle" fill="#0f172a">微分</text>
+<rect x="855.0" y="418" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="453" font-size="17" text-anchor="middle" fill="#0f172a">微分</text>
 </a>
-<line x1="1035.0" y1="258" x2="1035.0" y2="292" stroke="#334155" stroke-width="2"/>
-<rect x="905.0" y="292" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1035.0" y="327" font-size="17" text-anchor="middle" fill="#0f172a">大きさの差と差の大きさ</text>
-<line x1="12" y1="358" x2="1035.0" y2="358" stroke="#334155" stroke-width="2"/>
-<line x1="12" y1="258" x2="12" y2="358" stroke="#334155" stroke-width="2"/>
-<line x1="165.0" y1="358" x2="165.0" y2="392" stroke="#334155" stroke-width="2"/>
+<line x1="1275.0" y1="384" x2="1275.0" y2="418" stroke="#6d28d9" stroke-width="2"/>
+<rect x="1145.0" y="418" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1275.0" y="453" font-size="17" text-anchor="middle" fill="#0f172a">大きさの差と差の大きさ</text>
+<line x1="12" y1="484" x2="1275.0" y2="484" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="384" x2="12" y2="484" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="484" x2="405.0" y2="518" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#上と下で打ち消す--符号付きの面積" aria-label="「符号付きの面積」の章へ"><title>「符号付きの面積」の章へ</title>
-<rect x="35.0" y="392" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="165.0" y="427" font-size="17" text-anchor="middle" fill="#0f172a">符号付きの面積</text>
+<rect x="275.0" y="518" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="553" font-size="17" text-anchor="middle" fill="#0f172a">符号付きの面積</text>
 </a>
-<line x1="455.0" y1="358" x2="455.0" y2="392" stroke="#334155" stroke-width="2"/>
+<line x1="695.0" y1="484" x2="695.0" y2="518" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#重ねると消える--位相のずれ" aria-label="「位相のずれ」の章へ"><title>「位相のずれ」の章へ</title>
-<rect x="325.0" y="392" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="455.0" y="427" font-size="17" text-anchor="middle" fill="#0f172a">位相のずれ</text>
+<rect x="565.0" y="518" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="553" font-size="17" text-anchor="middle" fill="#0f172a">位相のずれ</text>
 </a>
-<line x1="745.0" y1="358" x2="745.0" y2="392" stroke="#334155" stroke-width="2"/>
+<line x1="985.0" y1="484" x2="985.0" y2="518" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#同じ所に戻っても向きが変わっている--道" aria-label="「道」の章へ"><title>「道」の章へ</title>
-<rect x="615.0" y="392" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="745.0" y="427" font-size="17" text-anchor="middle" fill="#0f172a">道</text>
+<rect x="855.0" y="518" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="553" font-size="17" text-anchor="middle" fill="#0f172a">道</text>
 </a>
-<line x1="1035.0" y1="358" x2="1035.0" y2="392" stroke="#334155" stroke-width="2"/>
+<line x1="1275.0" y1="484" x2="1275.0" y2="518" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#掛ける順番の差--交換子" aria-label="「交換子」の章へ"><title>「交換子」の章へ</title>
-<rect x="905.0" y="392" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1035.0" y="427" font-size="17" text-anchor="middle" fill="#0f172a">交換子</text>
+<rect x="1145.0" y="518" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="553" font-size="17" text-anchor="middle" fill="#0f172a">交換子</text>
 </a>
-<line x1="12" y1="458" x2="600.0" y2="458" stroke="#334155" stroke-width="2"/>
-<line x1="12" y1="258" x2="12" y2="458" stroke="#334155" stroke-width="2"/>
-<line x1="600.0" y1="458" x2="600.0" y2="492" stroke="#334155" stroke-width="2"/>
+<line x1="12" y1="584" x2="840.0" y2="584" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="384" x2="12" y2="584" stroke="#6d28d9" stroke-width="2"/>
+<line x1="840.0" y1="584" x2="840.0" y2="618" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#いくつ足りないかと何が無いか--集合の差" aria-label="「集合の差」の章へ"><title>「集合の差」の章へ</title>
-<rect x="470.0" y="492" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="600.0" y="527" font-size="17" text-anchor="middle" fill="#0f172a">集合の差</text>
+<rect x="710.0" y="618" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="840.0" y="653" font-size="17" text-anchor="middle" fill="#0f172a">集合の差</text>
 </a>
-<rect x="20" y="582" width="1160" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="616" font-size="17" text-anchor="start" fill="#0f172a">{数の差が 0 なら、何も違わないと読まない}</text>
-<polyline points="819.0,202 1192,202 1192,610.0 1180,610.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 708H1408L1420 720V796H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 708V720H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="742" font-size="17" text-anchor="start" fill="#0f172a">{数の差が 0 なら、何も違わないと読まない}</text>
+<text x="36" y="774" font-size="17" text-anchor="start" fill="#0f172a">{同じ記号「−」を、同じ決め方の引き算と読まない}</text>
+<polyline points="1140.0,328 1432,328 1432,752.0 1420,752.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>引き算を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -287,7 +294,25 @@
 </div></details><details class="sec" id="引き算はどう定義されてきたか" open><summary><h2 class="sec-h2">引き算は、どう定義されてきたか</h2></summary><div class="secbody">
 
 
-<p>🚧 工事中</p>
+<p><a id="su-defs"></a>ここまでは、九つの形の引き算を見てきました。もとのふつうの引き算も、一つの決め方だけで定められてきたわけではありません。古代ギリシャの幾何学から、日本の学校の算数と数学、大学の教科書まで、原典で照らせた定め方を並べます。</p>
+<p>古代ギリシャのユークリッドの『原論』は、第 1 巻の初めに、証明の前に皆が認める共通の考え（共通概念）を置いています。その三つめは、Heath の英訳で「等しいものから等しいものを取り去れば、残りは等しい」です。ここで、引き算は、取り去って、残りを見ることとして出てきます。引き算そのものの定義ではなく、取り去ることについての共通の了解として置かれています。</p>
+<p>日本の小学校の算数は、引き算（減法）を、足し算（加法）の逆の計算として教えます。文部科学省の学習指導要領の解説は、第 1 学年について、「減法は加法の逆演算であり，求残と求差の場面などを取り扱う」と書いています。求残は、取り去って残りを求める場面で、求差は、二つの数の違いを求める場面です。求差では、二つの組のものを一つずつ対応させ、対応のつかなかったものを数える操作を使います。解説は、この操作と、大きい方から小さい方を取り去って残りを求める操作とを対応付け、同じ結果になることを理解させる、と書いています。同じ解説は、減法を、一つの集合を二つの集合に分けたときの、一方の集合の要素の個数を求める演算とも書いています。</p>
+<p>中学校の数学では、負の数を入れて、引き算の決め方が広がります。学習指導要領の解説は、0 と正の数の範囲では、足し算はいつでもできるが、引き算はいつでもできるとは限らない、と書いています。そのため数の範囲を負の数まで拡げ、正の数と負の数のよさとして、引き算がいつでもできるようになることと、足し算と引き算を統一的に表せることを挙げています。たとえば 3 − 2 は、「−」を引き算の記号と見れば引き算ですが、(+3) + (−2) と表し、「−」を符号と見れば足し算と見ることができます。</p>
+<p>大学の線形代数の教科書は、この見方を定義にしています。Axler の教科書は、複素数 α に足すと 0 になる、ただ一つの複素数を −α と書き、β − α を β + (−α) と定めています。ベクトルでも、w − v を w + (−v) と定めています。ここでは、引き算は、独立した計算ではなく、足すと 0 になるものを足すこととして決まっています。</p>
+<p>集合の差は、同じ記号を使いますが、決め方が違います。Hammack の教科書は、集合 A と B の差を、A − B = {x : x ∈ A かつ x ∉ B}、つまり A にあって B に無いものの集まりと定めています。ここには、足すと 0 になるものを足す、という決め方は出てきません。たとえば、A = {1, 2}、B = {2, 3} なら A − B = {1} です。これに B を合わせても {1, 2, 3} で、A には戻りません。数の引き算では、差に引いた数を足すと、もとの数に戻ります。</p>
+<p><span class="step-mark">見方</span>このページの九つの例で、「−」が何を引いているかを見ると、違いが分かります。二乗した姿の差 a × a − b × b は、二乗した値どうしを引きます。交換子 AB − BA は、掛ける順を替えた二つの積どうしを引きます。大きさの差と差の大きさは、引き算と、大きさをとる操作の、順番の違いです。微分の例は傾きどうしを、符号付きの面積は上の面積から下の面積を引きます。位相のずれの例は、引くのではなく、足すと消える二つの値を見ています。根の例と道の例は、一周の前後で、どの根にいるか、どの向きを指しているかを比べます。集合の差は、数でなく、ものの集まりを返します。</p>
+<p>引き算は、足し算の逆、足すと 0 になるものを足すこと、一方にあって他方に無いものを集めること、と定められてきました。ユークリッドの共通概念は、取り去ったあとの残りの等しさを、皆が認める考えとして置いています。決め方が違えば、差が「無い」ときに言えることも違います。数の差が 0 なら、二つの数は等しいと言えます。集合の差 A − B が空なら、言えるのは、A のものがすべて B にもあることまでです。</p>
+<details class="acc"><summary>出典 — 引き算の定義</summary>
+
+<ul>
+<li>ユークリッド『原論』第 1 巻 共通概念 3（T. L. Heath 訳・注、The Thirteen Books of Euclid's Elements, 第 1 巻, Cambridge University Press, 1908, p. 155）（<a href="https://archive.org/details/bub_gb_UhgPAAAAIAAJ">Internet Archive の写し</a>）。訳は Claude。</li>
+<li>文部科学省『小学校学習指導要領（平成 29 年告示）解説 算数編』（<a href="https://www.mext.go.jp/content/20211102-mxt_kyoiku02-100002607_04.pdf">文部科学省の PDF</a>）：第 1 学年の減法の意味（p. 45）、減法の場面と、集合を二つに分ける演算（p. 84）。</li>
+<li>文部科学省『中学校学習指導要領（平成 29 年告示）解説 数学編』（<a href="https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2019/03/18/1387018_004.pdf">文部科学省の PDF</a>）：0 と正の数の範囲で減法はいつでもできるとは限らないこと（p. 21）、正の数と負の数のよさと、3 − 2 を (+3) + (−2) と見ること（pp. 66〜67）。</li>
+<li>Sheldon Axler, Linear Algebra Done Right, 第 4 版, Springer, 2024（<a href="https://doi.org/10.1007/978-3-031-41026-0">doi:10.1007/978-3-031-41026-0</a>・<a href="https://linear.axler.net/LADR4e.pdf">著者の公開の PDF</a>）：定義 1.5 の引き算（p. 4）、ベクトルの引き算 1.28（p. 15）。訳は Claude。</li>
+<li>Richard Hammack, Book of Proof, 第 3 版（<a href="https://richardhammack.github.io/BookOfProof/Main.pdf">著者の公開の PDF</a>）：定義 1.5 の集合の差（p. 18）。訳は Claude。</li>
+</ul>
+</details>
+
 </div></details><details class="sec" id="このページの言葉が出てくる読み物"><summary><h2 class="sec-h2">このページの言葉が出てくる読み物</h2></summary><div class="secbody">
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../ks/#ks-subtraction">

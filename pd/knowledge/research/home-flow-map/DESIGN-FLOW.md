@@ -18,8 +18,8 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 - minWidth：600
 - 題（日本語）：プロジェクトデザインのフロー
 - 題（英語）：The flow of project design
-- 説明（日本語）：プロジェクトデザインのフローの図。自分の枠では、入力・処理・出力（投入・活動・産出）の段ごとに頭・心・身体の三つの円が重なり、段から次の段へ三本の矢印が進む。外部・環境からの変化・イベントは、自分にも作業にも入る（作業へは要求として）。自分の出力は作業（現状を分析する・構想する・設計する・実行する）へ進み、そこから応答として環境へ出る。作業の中では、実行から設計へフィードバック・改善の矢印が戻る。作業の中には、同じ流れが入れ子に入る（メタ。再帰・入れ子）。上に駆動源があり、駆動源が Love の場合が Love駆動開発。環境と自分は同じ高さの枠で、あいだの下の端に、創造とはなどの全体（システム）を横断する見方を置く。円と箱は Being・状態・資源、矢印は Doing・振る舞い・変化。緑のラベルはサイトのページへのリンク。
-- 説明（英語）：The flow of project design. Inside the self, the three circles of head, heart, and body overlap at each stage of input, processing, and output (inputs, activities, outputs), and three arrows lead from one stage to the next. Changes and events from the external environment reach both the self and the work (the work receives them as requests). The self's output goes to the work (analyze, envision, design, execute), which sends a response to the environment. Inside the work, a feedback / improvement arrow returns from execute to design. The same flow nests inside the work (meta: recursion, nesting). Above sits the driving source; when it is Love, the whole is Love-Driven Dev. The self and the environment are frames of the same height, and at the bottom edge between them sit views that cross the whole (system), such as creation. Circles and boxes are Being / state / resource; arrows are Doing / behavior / change. Green labels link to pages on this site.
+- 説明（日本語）：プロジェクトデザインのフローの図。自分の枠では、入力・処理・出力（投入・活動・産出）の段ごとに頭・心・身体の三つの円が重なり、段から次の段へ三本の矢印が進む。外部・環境からの変化・イベントは、自分にも作業にも入る（作業へは要求として）。自分の出力は作業（現状を分析する・構想する・設計する・実行する）へ進み、そこから応答として環境へ出る。作業の中では、実行から設計へ、また現状の分析へ、フィードバック・改善の矢印が戻る。作業の中には、同じ流れが入れ子に入る（メタ。再帰・入れ子）。上に駆動源があり、駆動源が Love の場合が Love駆動開発。環境と自分は同じ高さの枠で、あいだの下の端に、創造とはなどの全体（システム）を横断する見方を置く。円と箱は Being・状態・資源、矢印は Doing・振る舞い・変化。緑のラベルはサイトのページへのリンク。
+- 説明（英語）：The flow of project design. Inside the self, the three circles of head, heart, and body overlap at each stage of input, processing, and output (inputs, activities, outputs), and three arrows lead from one stage to the next. Changes and events from the external environment reach both the self and the work (the work receives them as requests). The self's output goes to the work (analyze, envision, design, execute), which sends a response to the environment. Inside the work, feedback / improvement arrows return from execute to design and to analyze. The same flow nests inside the work (meta: recursion, nesting). Above sits the driving source; when it is Love, the whole is Love-Driven Dev. The self and the environment are frames of the same height, and at the bottom edge between them sit views that cross the whole (system), such as creation. Circles and boxes are Being / state / resource; arrows are Doing / behavior / change. Green labels link to pages on this site.
 
 ## 形
 
@@ -35,7 +35,7 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 | circle |  |  |  |  |  |  | 246 | 431 | 34 |
 | circle |  |  |  |  |  |  | 294 | 431 | 34 |
 | circle |  |  |  |  |  |  | 270 | 465 | 34 |
-| rect | box | 595 | 309 | 110 | 230 | 8 |  |  |  |
+| rect | box | 595 | 309 | 127 | 230 | 8 |  |  |  |
 | rect | box | 602 | 323 | 96 | 32 | 6 |  |  |  |
 | rect | box | 602 | 377 | 96 | 32 | 6 |  |  |  |
 | rect | box | 602 | 431 | 96 | 32 | 6 |  |  |  |
@@ -58,11 +58,12 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 | `M650 411 V428` |  |  |
 | `M650 465 V482` |  |  |
 | `M626 483 V466` |  | フィードバック・改善（作業の中で、実行から設計へ） |
+| `M700 501 H714 V339 H701` |  | フィードバック・改善（作業の中で、実行から現状の分析へ） |
 | `M796 186 H332` | 2 | 環境からの入力（自分へ） |
 | `M650 186 V305` | 2 | 環境からの入力（作業へ・要求） |
 | `M690 128 V183` | 2 | 駆動源から入力へ |
 | `M330 448 H591` | 2 | 自分の出力から作業へ |
-| `M709 448 H796` | 2 | 作業から環境への出力（応答） |
+| `M726 448 H796` | 2 | 作業から環境への出力（応答） |
 | `M330 673 H366` | 2 | 凡例 |
 
 ## 文字とリンク
@@ -135,10 +136,10 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 | 入力 | Input |  | 745 | 176 |  | 11 |  | 600 | middle |  |  |  |
 | 要求 | Request |  | 656 | 215 |  | 11 |  |  |  |  |  | request |
 | AI 社会の諸問題↗ | Problems of the AI society↗ | reader/shelf-ai-society.html | 656 | 229 |  | 10 |  |  |  |  |  |  |
-| 出力 | Output |  | 750 | 438 |  | 11 |  | 600 | middle |  |  |  |
-| 応答 | Response |  | 750 | 464 |  | 11 |  |  | middle |  |  | response |
-| アウトプット | Outputs |  | 750 | 478 |  | 9 |  |  | middle | 0.85 |  | outputs |
-| アウトカム | Outcomes |  | 750 | 490 |  | 9 |  |  | middle | 0.85 |  | outcome |
+| 出力 | Output |  | 761 | 438 |  | 11 |  | 600 | middle |  |  |  |
+| 応答 | Response |  | 761 | 464 |  | 11 |  |  | middle |  |  | response |
+| アウトプット | Outputs |  | 761 | 478 |  | 9 |  |  | middle | 0.85 |  | outputs |
+| アウトカム | Outcomes |  | 761 | 490 |  | 9 |  |  | middle | 0.85 |  | outcome |
 | 環境適応（経営学・PMBOK など） | Adaptation (management, PMBOK) |  | 650 | 580 |  | 9 |  |  | middle |  |  |  |
 | 経営学と金融を見るページ↗ | `Management science and finance↗` | reader/shelf-org.html | 650 | 595 |  | 10 |  |  | middle |  |  |  |
 | プロジェクトマネジメントとは↗ | Project management↗ | reader/project-management.html | 650 | 610 |  | 10 |  |  | middle |  |  |  |

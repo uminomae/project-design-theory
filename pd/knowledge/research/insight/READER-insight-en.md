@@ -2,8 +2,10 @@
 <!--English edition of READER-insight.md, translated by Claude (2026-12-18). The UML marks and the definition figure stay on the Japanese page only. Links to pages without an English edition point to the Japanese page and say (in Japanese). When the Japanese page changes, change this page in the same piece of work.-->
 
 <div class="reader-lead glow-card" id="is-gist"><span class="reader-lead__label">In short</span>
-<p>This is a concept page that defines the word insight. This site layers many theories and AI answers, and tries to see whether AI can be prompted toward insight. It is the current way, still being worked out by trial and error.</p>
-<p>This page sets out, from the original sources Claude read, what insight has been said to be. It then places this site's use of the word as a provisional definition.</p>
+<p>This page is Claude's answer to pjdhiro's question, researched in the original sources; it explains the word insight, and places this site's use of the word as a provisional definition.</p>
+<p>Question: What does insight point to, as this site uses the word?</p>
+<p>Answer for now: Provisionally, a way of pointing to a place that cannot be put into words.</p>
+<p>Outline: The page first places a provisional definition, looks at how insight has been described, where the word came from, why it was cut out and the fine points in its shadow, and goes on to what it points to within this site.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -28,6 +30,16 @@
 </div>
 
 </details>
+
+## How insight is provisionally defined
+
+<!--OPEN-->
+
+<a id="is-definition"></a>This page places insight, for now, as follows.
+
+**Insight is a way of pointing to a place that cannot be put into words. Where it points is not stated as final, and is placed provisionally.**
+
+This definition is not a rewording of any row of the table of descriptions in the next chapter. It has sides close to Köhler's solution that appears when the structure of the whole is grasped, and to the APA dictionary's note that how one got there may stay unclear. Neither of them, though, goes as far as saying that where it points cannot be put into words.
 
 ## How insight has been described
 
@@ -93,16 +105,6 @@ The first sense in the Japanese dictionaries (seeing through) was in use before 
 - **Piled-up insight still stays within words**: Cook-Greuter writes of the view at one stage of ego development (Construct-aware) that, within the meaning-making of reasoning through words and symbols, however much abstraction and insight one piles up, one is always cut off from the nondual (p. 76). She goes on that people at this stage see truth through understanding by representation as always partial and bound to a viewpoint. The content is on "[自我の発達段階とは](developmental-stages.html)" (in Japanese).
 
 🚧 Other fine points are under construction.
-
-## How insight is provisionally defined
-
-<!--OPEN-->
-
-<a id="is-definition"></a>This page places insight, for now, as follows.
-
-**Insight is a way of pointing to a place that cannot be put into words. Where it points is not stated as final, and is placed provisionally.**
-
-This definition is not a rewording of any row of the table of descriptions. It has sides close to Köhler's solution that appears when the structure of the whole is grasped, and to the APA dictionary's note that how one got there may stay unclear. Neither of them, though, goes as far as saying that where it points cannot be put into words.
 
 ## Applied to the five stages of creation
 

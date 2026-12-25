@@ -4,7 +4,7 @@
 <p>このページは、pjdhiro の問いに Claude が調べて答え、使うものに理解が追いつかない差を、文字の時代から AI までたどって考えています。</p>
 <p>問い：昔から積もってきた理解負債は、AI によって清算されるのでしょうか。</p>
 <p>今のところの答え：清算は AI で起きるかもしれず、それは返して終えるだけでなく、常識の土台ごと替わることもありえます。</p>
-<p>骨格：語の由来と負債の形から始め、昔の技術の差がどう埋まり誰が払ったかをたどり、負う心と一人の人生を見て、AI による清算へ進みます。</p>
+<p>骨格：語の由来と負債の形から始め、昔の技術や常識の差がどう埋まり誰が払ったかをたどり、負う心と一人の人生を見て、AI による清算へ進みます。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -12,12 +12,16 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>昔から積もってきた理解負債は、AI によって清算されるのでしょうか。そもそも人は、なぜ負債を負ってまで進んできたのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-<p>理解負債は、いま、AI が書いたものを理解しないまま進む危うさを指して使われている語です（語そのものは、2017 年の論文にも出てきます）。けれども、使っているものに理解が追いつかない差は、AI の前からずっとありました。語を使ったゴーマン自身が、古いコードでも同じことは起きてきた、新しいのは規模だ、と書いています（参考：<a href="comprehension-debt-term.html#理解負債は新しい差なのか">理解負債とは</a>）。</p>
-<p>負債という語には、いつか返す面と、先へ進むための面があります。会計と金融の図で見ると、負債の話は、享受したメリットとリスクを誰が負担するのか、という話になります。同じ形は、技術・組織・心にも見えます。人は先へ進みたいから負債を負い、負ったから恐れる。欲と恐れは同じ負債の両面だ、と pjdhiro は見ています。</p>
-<p>過去にも、理解されないまま使われた技術は多くありました。このページが並べた例では、理解が追いついて差が埋まった例より、害が出てから規制や禁止で止めた例や、埋まらないまま使い続けている例のほうが多く見えます。AI については、作業を AI に任せると、あとで AI なしで試したときに理解が下がる、という研究がいくつも出ています。ただ、何を AI に渡すか、AI を疑うか、道具がどう作られているかで、結果は分かれています。</p>
-<p>そのうえで pjdhiro は、時代ごとに積もった理解負債の清算が、AI によって行われるかもしれない、と見ています。ここでの清算は、返して終えることや畳むことだけでなく、負債が乗っていた土台ごと替わることも含みます。今は、安定していた場から AI という波が立ち、既存のものと衝突して縁を作っている最中だ、と pjdhiro は見ています。pjdhiro は、その清算は、神は死んだ、のようなことが起きるかもしれないほど、常識を壊すかもしれない、とも見ています。</p>
-<p>神は死んだ、と書いた哲学者のニーチェは、神への信と、人が抱える負い目（負債の感じ）とを結びつけて論じた人でもあるので、このページはその記述を足場にします。ニーチェは、神への信が衰えれば、神への負い目からも解かれるかもしれない、と書きました。けれども同じ本で、負い目が自分の良心の内へ向かうと、返しようのないものになる、とも書いています。清算で常識が壊れるときも、両方がありうるのかもしれません。</p>
-<p>一人の人生の中にも、同じ形の負債が残るように見えます。一つのことに打ち込んだ同じ年月に、育ったものと、あとに残ったものがあります。</p>
+<p>時代ごとに積もった理解負債の清算は、AI によって行われるかもしれない、と pjdhiro は見ています。ここでの清算は、返して終えることや畳むことだけでなく、負債が乗っていた土台ごと替わることも含みます。</p>
+<ul class="reader-lead__list">
+<li><b><a href="#cd-term">差は、AI の前からあった</a></b>：語を使ったゴーマン自身が、古いコードでも同じことは起きてきた、新しいのは規模だ、と書いています（参考：<a href="comprehension-debt-term.html#理解負債は新しい差なのか">理解負債とは</a>）。</li>
+<li><b><a href="#cd-shape">負債には、いつか返す面と、先へ進むための面がある</a></b>：同じ形は、技術・組織・心にも、<a href="#cd-life">一人の人生の中</a>にも見えます。見るのは、享受したメリットとリスクを、誰が負担するのかです。</li>
+<li><b><a href="#cd-past">過去には、害が出てから止めた差や、埋まらないままの差が多く見える</a></b>：並べた技術の例では、理解が追いついて埋まったのは一部でした。常識や制度に残った誤解の四つの例では、改まるまでに十年から数十年かかっていました。</li>
+<li><b><a href="#cd-why">人は、先へ進みたいから負債を負い、負ったから恐れる</a></b>：欲と恐れは同じ負債の両面だ、と pjdhiro は見ています。</li>
+<li><b><a href="#cd-ai-evidence">AI がどちらに働くかは、使い方と道具の作りで分かれる</a></b>：作業を AI に任せると、あとで AI なしで試したときに理解が下がる、という研究がいくつも出ています。</li>
+<li><b><a href="#cd-settle">清算は、常識を壊すほどのことかもしれない</a></b>：神は死んだ、のようなことが起きるかもしれないほど、と pjdhiro は見ています。</li>
+<li><b><a href="#cd-coping">差が見つかっても、人が動くまで変わらなかった</a></b>：AI で差は見つかりやすくなるかもしれません。ただ、過去の例では、人が動いてやり方や決まりを変えるまで、そのまま続いていました。</li>
+</ul>
 </div>
 <!--UML:class 理解負債の清算-->
 <!--UML:attr 問い | 積もった理解負債は AI で清算されるか-->
@@ -31,18 +35,18 @@
 
 | 問い | 今の答え | 清算にどう効くか | 読む所 |
 |---|---|---|---|
-| 理解負債は、AI が生んだ新しい差なのか | 語は、いま、AI が書いたものを理解しないまま進む危うさを指して使われている（語そのものは 2017 年の論文にも出てくる）。けれども似た差は昔からあった。AI で変わったのは規模と速さ | 清算されうる負債が、時代ごとに積もっている在りか | [第一章](#cd-term) |
-| 負債の形で見ると、何が見えるのか | 先に受け取り、あとで渡すと約束した形。技術・経営・心にも、後に回した差が積もり、圧のかかる場面で表に出る形が見える。負債の形は、見方の一つで、全部ではない | 🚧 工事中 | [第二章](#cd-shape) |
+| 理解負債は、AI が生んだ新しい差なのか | 語は、いま、AI が書いたものを理解しないまま進む危うさを指して使われている（語そのものは 2017 年の論文にも出てくる）。けれども似た差は昔からあった。AI で変わったのは規模と速さと見つけにくさ | 清算されうる負債が、時代ごとに積もっている在りか | [第一章](#cd-term) |
+| 負債の形で見ると、何が見えるのか | 先に受け取り、あとで渡すと約束した形。まだ無い先の価値を今使い、元手より大きく動ける面と、あとで返す約束が残り、その負担が進んだあとで一気に見える面がある。技術・経営・心にも、後に回した差が積もり、圧のかかる場面で表に出る形が見える。負債の形は、見方の一つで、全部ではない | どこで借り、どこで返すかを全体で見る視点（pjdhiro） | [第二章](#cd-shape) |
 | 社会が変わるたびに、同じ形の差は書かれてきたか | 似た差は、文字の時代から書かれてきた。どれも、得と一緒に語られている | 昔の対処の手がかりと、これからの見通しの元 | [第三章](#cd-eras) |
-| 理解されないまま使われた技術の差は、どう埋まったのか | 埋まり方は六つに分けられる（このページの分け方）。理解が追いついた例より、害が出てからの規制や禁止、期限、埋まらないまま使い続ける例が多い | 清算の形の、過去の見本 | [第四章](#cd-past) |
-| その不利益は、誰が払ったのか | 害が出るまでが長いものほど、作った人から遠い人が払っていた。理解負債の負担も、未来の自分・後任・利用者・社会などに行きうる | 清算のときに、誰が払うか | [第五章](#cd-who-paid) |
-| 差が分かっていても、なぜ止まらなかったのか | 記録に残る理由は、目先の得・作り手による研究の抱え込み・代わりが儲からないこと・害の証拠が無いことを害が無いことと取り違えること・短い時間軸 | 清算されないまま残る仕組み | [第六章](#cd-why-not-stop) |
+| 理解されないまま受け継がれた技術や常識の差は、どう埋まったのか | 埋まり方は六つに分けられる（このページの分け方）。常識や制度に残った誤解は、並べた四つの例では、誤りが分かる材料が出てから改まるまでに十年から数十年かかっていた | 清算の形の、過去の見本 | [第四章](#cd-past) |
+| その不利益は、誰が払ったのか | 払ったのは、やり方を決める場から遠い人が多い。理解負債の負担も、後任・利用者・社会などに行きうる | 清算のときに、誰が払うか | [第五章](#cd-who-paid) |
+| 差が分かっていても、なぜ止まらなかったのか | 差が分かるだけでは止まらなかった。記録からは、目先の得と短い時間軸のほかに、誤解の上に載った暮らしや仕組みと、認めれば責めを負う事情が読み取れる | 清算されないまま残る仕組み | [第六章](#cd-why-not-stop) |
 | 人は、なぜ負債を負ってまで進むのか | 先へ進みたいから負う。進んだあとに、返す約束が残る（pjdhiro） | 清算しにくさの源 | [第七章](#cd-why) |
 | 負った差は、心に何を起こすのか | 負ったから恐れる。欲と恐れは、同じ負債の両面（pjdhiro）。延びていた満期が一度に来ると、知られるおそれや恥も来るのかもしれない | 清算しにくさの源 | [第八章](#cd-fear) |
 | 一人の人生にも、同じ形の差は残るのか | 暮らしに合わせて早く居場所を得た分、身につけたやり方を組み直す手間が残る。返し方は人それぞれにありうる | 一人の人生の中にも、清算されうる負債が残る | [第九章](#cd-part4) |
 | AI は、差を広げるのか、埋めるのか | 作業を AI に任せると、理解が下がる研究がいくつもある。何を渡すか・疑うか・道具の作り・もとの力で分かれる | 清算に AI を使えるかの分かれ目 | [第十章](#cd-ai-evidence) |
 | AI は、何世代も積もった負債を清算するのか | AI は、古い記録と今の説明を照らし合わせる助けになる。常識の土台ごと替わるかもしれない、というのは pjdhiro の見方 | 清算は、負い目を解くことにも、内へ閉じることにもなりうる | [第十一章](#cd-settle) |
-| 今回も、同じことが起きるのか | 🚧 工事中 | 🚧 工事中 | [第十二章](#cd-coping) |
+| 今回も、同じことが起きるのか | 同じことが起きるのかもしれない。違うのは、これまで見過ごされてきた差が、AI で見つかりやすくなること。ただ、過去の例では、差が見つかっても、人が動くまでそのまま続いていた | AI は差を見つける助けになるかもしれないが、やり方や決まりは、人が動いて変える | [第十二章](#cd-coping) |
 
 </div>
 
@@ -75,29 +79,39 @@
 
 <a id="cd-term"></a>理解負債は、使うものが増えたり変わったりするのに、理解が追いつかない差が積み重なったものです。
 
-語を使ったジェイソン・ゴーマン自身は、この差を新しいものとは見ていません。変える前にまず理解が要る、という意味では、他人が何十年も前に書いた古いシステムでも同じことが起きてきた、と書いています。新しいのは規模です。
+### 新しいのは、差の規模と速さと見つけにくさ
 
-ソフトウェア工学の研究者のマーガレット＝アン・ストーリーは、チームの側から見た近い差（認知の負債）は新しくなく、新しいのは差が積もる速さと見つけにくさだ、と書いています。
+差そのものは新しくない、と二人とも書いています。
+
+- 語を使ったジェイソン・ゴーマン：他人が何十年も前に書いた古いシステムでも、変える前にまず理解が要る、という意味では、同じことが起きてきた。新しいのは規模だ
+- ソフトウェア工学の研究者のマーガレット＝アン・ストーリー：チームの側から見た近い差（認知の負債）で新しいのは、差が積もる速さと見つけにくさだ
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="comprehension-debt-term.html#cdt-scale">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">理解負債とは：理解負債は、新しい差なのか</span><span class="reader-linkcard__sub">二人の書いたものと出典、語の出どころ、ほかの人の呼び方を見る概念ページ</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html#cdt-scale</span></span>
 </a>
 </div>
-<!--UML:assoc 理解負債 | 語と、新しい差なのかを見る概念ページ-->
+<!--UML:assoc 理解負債 | 新しい差なのか-->
 
-このページでは、同じ形の差を、コードの外にも当ててみます。道具・言葉・暮らしの仕組みのように、使っているものの量や難しさと、人がそれを理解している量との差です。そう広げると、AI の前の時代にも、人の一生の中にも、同じ形の差が見つかるかもしれません。
+### コードの外にも、同じ形の差はあるのか
+
+道具・言葉・暮らしの仕組みにも、同じ形を当ててみます。使っているものの量や難しさと、人がそれを理解している量との差です。AI の前の時代にも、人の一生の中にも、見つかるかもしれません。
 <!--UML:attr 当てる範囲 | コードの外の同じ形の差にも-->
 
-<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>理解負債と呼ばれる差は、AI の前からありました。AI で変わったのは、規模と速さです。このページは、この差をコードの外にも当てます。</p>
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>理解負債と呼ばれる差は、AI の前からありました。AI で変わったのは、規模と速さと見つけにくさです。このページは、この差をコードの外にも当てます。</p>
 
 ## 負債の形で見ると、何が見えるのか
 
 <!--OPEN-->
 
-<a id="cd-shape"></a><a id="負債とは"></a><a id="ほかの負債も同じ形なのか"></a>理解負債は、負債の語で呼ばれています。負債の形を見方の一つとして当てると、理解負債の何が見えるのでしょうか。まず負債の形を確かめ、次に、同じ形がほかの所にもあるかを見ます。
+<a id="cd-shape"></a><a id="負債とは"></a><a id="ほかの負債も同じ形なのか"></a>「[負債の形](shape-of-debt.html)」を、理解負債を見る見方の一つとして当ててみます。
 
-<a id="cd-debt"></a><a id="cd-merit"></a><a id="cd-demerit"></a><a id="cd-essence"></a>金融の目で、借りた側から見ると、負債は、まだ無い先の価値を、今のお金に替えて使うことです。借りたお金を元手に重ねて、元手より大きく動くことを、梃子（レバレッジ）と言います。その代わりに、決まった日に決まった額を返す約束が残ります。先へ進めることと、負担が見えることの間には、時間の差があります。
+### <span class="toc-sec"></span>負債には、進む面と、返す約束が残る面がある
+
+<a id="cd-debt"></a><a id="cd-merit"></a><a id="cd-demerit"></a><a id="cd-essence"></a>金融の目で、借りた側から見ると、負債は、まだ無い先の価値を、今のお金に替えて使うことです。
+
+- 進む面：借りたお金を元手に重ねて、元手より大きく動ける（梃子、レバレッジ）
+- 残る面：決まった日に決まった額を返す約束が残る。その負担は、進んだあとで見える
 
 参考：「[負債とは](debt.html)」の「[負債を、一旦どう定義するか](debt.html#db-definition)」「[会計の目と、金融の目の間](debt.html#db-two-eyes)」「[今と、先の間](debt.html#db-now-later)」
 <!--UML:assoc 負債 | 一旦の定義・会計の目と金融の目の間・今と先の間-->
@@ -109,11 +123,17 @@
 </a>
 </div>
 
-<a id="cd-three"></a>理解負債と似た「負債」の形は、ほかの所にもありそうです。エンジニアの側には技術的負債が、経営の側にはマネジメントの負債や組織の負債が、心の側には、自我の発達の中で、過去が消化されないまま残るもの（固着や抑圧など）があります。どれも、先へ進むときに後に回したものが積もり、圧のかかった場面で表に出る、という形に見えます。本当に同じ形と言えるのかを、原典の文で確かめてみます。ここでも、先に得たメリットを誰が享受し、あとに残るリスクを誰が負担するのか、を見ていきます。
+### <span class="toc-sec"></span>技術・経営・心にも、似た形が見える
 
-### 名が似ているから、同じ形なのか
+<a id="cd-three"></a>どれも、先へ進むときに後に回したものが積もり、圧のかかった場面で表に出る、という形に見えます。
 
-名が似ていることは、同じ形の証にはなりません。名は、借金のたとえから技術的負債へ、技術的負債から経営の側の二つの名へ、なぞらえて渡ってきたからです。
+- エンジニアの側：技術的負債
+- 経営の側：マネジメントの負債、組織の負債
+- 心の側：自我の発達の中で、過去が消化されないまま残るもの（固着や抑圧など）
+
+### <span class="toc-sec"></span>名が似ているから、同じ形なのか
+
+同じ形の証にはなりません。名は、借金のたとえから技術的負債へ、そこから経営の側の二つの名へ、なぞらえて渡ってきたからです。
 
 <details><summary>詳しく — 名の渡り方と、原典で言える所</summary>
 
@@ -125,7 +145,14 @@
 
 </details>
 
-心の側の形は、負債の名を持っていません。自我の発達や心の課題では、過去が消化されないまま残ることが、いろいろな名で言われてきました。精神分析の固着や抑圧も、その一つです。固着の語の元は、フロイトの、性の欲動の発達の論です（参考：[自我の発達段階とは](developmental-stages.html#固着と退行段階が進んでも前のところへ戻ることがある)）。自我の発達の話として見ると、この形は、いろいろな論に書かれています。たとえば思想家のケン・ウィルバーは、自己は段ごとにその段に自分を重ね、次の段へ進むときにその重なりを手放す、と書きました。手放すべきものを持ち続けることを固着と呼び、まだ消化しないうちに切り離すことを抑圧と呼んでいます。どちらが起きても、その段に特有の病理が現れる、と書いています。
+### <span class="toc-sec"></span>心の側の形は、負債の名を持たない
+
+自我の発達や心の課題では、過去が消化されないまま残ることが、いろいろな名で言われてきました。精神分析の固着や抑圧も、その一つです。固着の語の元は、フロイトの、性の欲動の発達の論です（参考：[自我の発達段階とは](developmental-stages.html#固着と退行段階が進んでも前のところへ戻ることがある)）。
+
+思想家のケン・ウィルバーは、自己は段ごとにその段に自分を重ね、次の段へ進むときにその重なりを手放す、と書きました。次のどちらが起きても、その段に特有の病理が現れる、と書いています。
+
+- 固着：手放すべきものを持ち続ける
+- 抑圧：まだ消化しないうちに切り離す
 
 <details><summary>詳しく — 自我の発達で、過去が消化されないまま残るわけ</summary>
 
@@ -135,57 +162,28 @@
 
 心理学者のマズローは、なぜ前へ育つのが難しいのかを問い、満たされない欠乏の欲求には、人を引き留め、戻す力がある、と書きました。人の中には、恐れから安全にしがみつく力と、前へ進ませる力の両方があり、安全の欲求は成長の欲求より強く働く、と書いています。子どもは、次の一歩で挫かれたり、退けられたり、笑われたりしたときにだけ、そこに固着するか、戻る、とも書いています（1956 年）。
 
-三人の言い方は違いますが、どれも、過去が消化されないまま残り、圧のかかった場面で表に出る形を書いているように見えます。このページは、それらを一つの論にまとめず、次の表の「自我の発達」の列に並べます。
+三人の言い方は違いますが、どれも、過去が消化されないまま残り、圧のかかった場面で表に出る形を書いているように見えます。このページは、それらを一つの論にまとめず、「[負債の形を、技術・経営・心・理解に当てる](debt-shapes.html)」の表の「自我の発達」の行に並べました。
 
 </details>
 
-### 中身を並べると、どこが同じなのか
+### <span class="toc-sec"></span>中身を並べると、どこが同じなのか
 
-そこで、名でなく中身を、同じ項目で並べます。項目は、差ができてから返すまでの順にしました。
+技術的負債、マネジメント・組織の負債、自我の発達で残るもの、理解負債に、当ててみたイノベーションのジレンマを足した五つを、差ができてから返すまでの順の七つの欄で並べました。表は「[負債の形を、技術・経営・心・理解に当てる](debt-shapes.html)」にあります。このサイトの読みでは、次のように見えます。
 
-<div class="tablefit ks-stack">
+- 同じ所：[負債の形](shape-of-debt.html)。後に回した差が積もり、圧のかかる場面で表に出る
+- 違う所：積もる所と見え方。理解負債は、自我の発達で残るものやイノベーションのジレンマと同じく、動いているあいだは差が見えにくい側にある
 
-| 項目 | 技術的負債（エンジニア） | マネジメント・組織の負債（経営） | 自我の発達（心） | 理解負債 | イノベーションのジレンマ（経営。当ててみたもの） |
-|---|---|---|---|---|---|
-| 何と何の差か | 出荷した最初のコードのまま、書き直してまとめていない分（カニンガム 1992 のたとえから） | 手早い短期の決定と、高くつく長期の帰結との差（ホロウィッツ 2012） | 次の段へ進んだ自己と、手放さずに持ち続けた前の段の自己や、消化しないうちに切り離した面との差（ウィルバー 1984） | システムにあるコードの量と、人が理解している量との差（オスマニ 2026） | 企業が出す改善の速さと、顧客が使いこなせる改善の速さとの差（クリステンセン 17.2） |
-| どこに積もるか | コードの中（M.-A. ストーリー 2026・アフマド 2026） | 人と文化、組織の決め方の中（ブランク 2015・ホロウィッツ 2012） | 自己が、段ごとに自分を重ねたものの中（ウィルバー 1984） | チームの頭の中と、共有の理解の中（アフマド 2026） | 企業の、資源配分の仕組みと、上の市場へ向かう動機の中（クリステンセン 17.2） |
-| どう積もるか | まだ少しずれたコードに使う一分一分が、利息になる（カニンガム 1992） | 一つの職に二人を置く例では、時とともに悪くなる（ホロウィッツ 2012）。伸びている会社を、混乱に変えうる（ブランク 2015） | 満たされない欠乏の欲求が、引き留める。次の一歩で挫かれ、退けられ、笑われると、固着するか、戻る（マズロー 1956） | 理解が、コードの伸びに遅れる（アフマド 2026）。生成の速さで加速する（ゴーマン 2025） | いちばん大事な顧客を満たし、利益のいちばん魅力のある所に投資し続けることで積もる（クリステンセン 17.5） |
-| どう見えるか | ビルドが遅い・依存が絡む・触るのが怖い、という摩擦として表に出る（オスマニ 2026） | 評価の仕組みを作らない例では、目に見えない税として表に出る。行き着く代価は、会社の出来がいつも振るわないこと（ホロウィッツ 2012） | 切り離した面は、気づきの外に置かれる（ウィルバー 1984 の第二部）。固い守りや安全の策が、育つ道を自分で断ち、それが自分で続いていく（マズロー 1956） | テストが通ったまま見えにくく、理解の要る場面が来るまで表に出ない（オスマニ 2026・アフマド 2026） | 下の市場を手放すことが、利の大きい合理的な選択として見える（クリステンセン 17.2.1） |
-| いつ表に出るか | 未熟なコードも、よく動いて顧客に受け入れられているうちは出ない。量が過ぎると、プログラムが手に負えなくなる（カニンガム 1992） | 会社が伸びて規模を支える段に移るとき。人を急に増やしていたトムの会社の例では、思うより早く来るだろう、と見ている（ブランク 2015） | ストレスの下で、後ろの段階を使うか、そこへ戻るとき（クック＝グロイター 2013） | コードを変える時（ゴーマン 2025） | 下の市場で足場を得た新しい製品が良くなり、より多くを求める顧客の求めに届いたとき（クリステンセン 17.2） |
-| 返せないと、どうなるか | 開発の組織ごと止まりうる（カニンガム 1992） | 勘定に入れないまま負うと、いずれ経営の破産に至る（ホロウィッツ 2012） | その段に特有の病理が現れる（ウィルバー 1984） | 理論を持つチームが解けると、プログラムも死ぬ（ナウア 1985） | 攻める側がこの力を使うと、業界の先頭の企業は、これまでほとんどいつも倒されてきた（クリステンセン 17.5） |
-| どう返すか | 書き直し、まとめ直す（カニンガム 1992） | 一つの職に二人を置く例では、一人に決める難しい決定で、まとめて払う（ホロウィッツ 2012）。組織を作り直す（ブランク 2015） | 切り離した面を気づきへ戻し、中心の自己に組み込み直す。消化されないまま残った名残に触れ直し、止まっていた部分を、発達の歩みへ戻す（ウィルバー 1984 の第二部）。締め出してきた自分の部分を受け入れ、自分についての考えを作り直す（ロジャーズ 1946） | 手を入れる前に、理解する時間を払う（ゴーマン 2025） | 伸びを取り込みたい既存の企業は、費用の仕組みの別な、自立した事業の中でそうする（クリステンセン 17.2.4） |
+### <span class="toc-sec"></span>負債の形は、どこにでもあるのか
 
-</div>
-
-<details><summary>詳しく — 表の項目と、列の埋め方</summary>
-
-項目のうち、どこに積もるか・どう見えるか・どう積もるかは、アフマド 2026 が理解負債と技術的負債の違いとして挙げた三つから取り、M.-A. ストーリーとオスマニの記述も当てました。理解負債の列のどこに積もるかは、M.-A. ストーリー 2026 も、認知の負債について同じ所を挙げています。ほかの行は、このページが足したものです。マネジメント・組織の負債と自我の発達の列は、ホロウィッツ・ブランク・ウィルバー・クック＝グロイター・マズロー・ロジャーズの文を、この項目に当ててみたものです。イノベーションのジレンマの列も、負債の語で書かれた説明ではないので、クリステンセンの説明を当ててみたものです。自我の発達の列は、一つの論の言い方でなく、過去が消化されないまま残る形を、三人の文から行ごとに当てています。どう返すかの行のロジャーズの 1946 年の講演も、固着の語は使わず、締め出した自分の部分について書いた文です。
-
-</details>
-
-表から言えることは、次のとおりです。この読みは、このページのものです。
-
-- 同じ形に見える所：先へ進むときに後に回した差があり、積もり、圧のかかる場面で表に出て、返さないと全体が止まるか戻る。返すには、手間をかけて作り直すか、扱い直す
-- 違う所：積もる所（コード・組織・心・チームの頭）と、見え方（摩擦・見えない税・気づかないくり返し・見えにくさ）
-- 理解負債にいちばん近い所：自我の発達で残ったものと同じく、表に出るまで本人たちに見えにくい。イノベーションのジレンマでも、企業は合理的に動いたまま崩れる。どれも、動いているあいだは差が見えず、差が育ってから表に出る
-
-pjdhiro は、パーソナリティ障害の治療法やカウンセリングの論は、どれも、本質は固着を解くことではないか、と見ています。表の自我の発達の列の「どう返すか」の行は、その見方に近い記述が見える所です。ウィルバーは、止まっていた部分を解き放って、発達の歩みへ戻す、と書いています。ロジャーズは、固着の語を使っていません。
-
-<details><summary>詳しく — 技術的負債と理解負債は、分けて見られるか</summary>
-
-分けて見ることもできます。アフマド 2026 は、技術的負債はコードの中に、理解負債はチームの頭と共有の理解の中に積もる、と書き分けています。技術的負債は摩擦として見えるが、理解負債は見えにくい、という違いも挙げています。ただ、ナウア 1985 の見方では、プログラムは理論を持つ人と切り離せず、理論を持つチームが解けるとプログラムも死にます（参考：[理解負債とは](comprehension-debt-term.html#cdt-naur)）。カニンガムも、同じ報告で、まだ熟していないコードが多すぎると、プログラムは手に負えなくなり、プログラマの極端な専門化を招く、と書いています。二つの負債は、積もる所で分けられても、切り離されてはいないのかもしれません。
-
-</details>
-
-### 負債の形は、どこにでもあるのか
-
-<a id="cd-everywhere"></a>pjdhiro は、構造が似ていることから、負債の形は、いつの時代も、どんな対象に対しても起きてきた、と見ています。プログラムや会社の外にも、次のような負債がある、というのです。
+<a id="cd-everywhere"></a>pjdhiro は、構造が似ていることから、負債の形は、いつの時代も、どんな対象に対しても起きてきた、と見ています。プログラムや会社の外では、次のものです。
 
 - 人と人とのあいだの、貸し借り
 - 心の成長と発達で、社会に合わせるのと引き換えに残る固着。人生の負債（参考：[一人の人生にも、同じ形の差は残るのか](#cd-life)）
 - その文化で常識として取り繕われた誤解（参考：[生産装置の変化](production-apparatus.html#pa-flow)）
 
-そうであれば、どの負債を負って進み、どれを返すのかを、一つずつでなく全体で見る視点が、どこにでも要るはずなのに、欠けている、と pjdhiro は見ています。その視点として pjdhiro が挙げるのは、ボストン・コンサルティング・グループのポートフォリオ・マネジメントです。負債に当てると、どこで借りて進み、どこで返すかを、全体のつり合いで見る視点、と読めます。
+### <span class="toc-sec"></span>全体で見る視点は、欠けているのか
+
+どの負債を負って進み、どれを返すのかを、一つずつでなく全体で見る視点が、どこにでも要るはずなのに、欠けている、と pjdhiro は見ています。その視点として pjdhiro が挙げるのは、ボストン・コンサルティング・グループのポートフォリオ・マネジメントです。負債に当てると、どこで借りて進み、どこで返すかを、全体のつり合いで見る視点、と読めます。
 
 <details><summary>詳しく — ポートフォリオ・マネジメントは、何を組み合わせるのか</summary>
 
@@ -195,15 +193,15 @@ pjdhiro は、パーソナリティ障害の治療法やカウンセリングの
 
 <details><summary>出典</summary>
 
-出典：Cunningham (1992)「[The WyCash Portfolio Management System](http://c2.com/doc/oopsla92.html)」OOPSLA '92 Experience Report（著者のサイトの全文で確認。「Shipping first time code is like going into debt. A little debt speeds development so long as it is paid back promptly with a rewrite.」「Every minute spent on not-quite-right code counts as interest on that debt.」「Entire engineering organizations can be brought to a stand-still under the debt load of an unconsolidated implementation」「Although immature code may work fine and be completely acceptable to the customer, excess quantities will make a program unmasterable, leading to extreme specialization of programmers」。DOI は [10.1145/157709.157715](https://doi.org/10.1145/157709.157715)）／Horowitz (2012)「[Management Debt](https://a16z.com/management-debt/)」a16z、2012-01-19（著者の会社のサイトの本文で確認。「Like technical debt, management debt is incurred when you make an expedient, short-term management decision with an expensive, long-term consequence.」。破産は「you will eventually go management bankrupt」、見えない税は、評価と意見を返す仕組みを作らない例の「the larger payment will be a silent tax」、時とともに悪くなることとまとめての支払いは、一つの職に二人を置く例の「they tend to get worse over time」「make a lump sum payment by making the hard decision and putting one in the box」。語を作ったのは Joanne Bradford と末尾に書く）／Blank (2015)「[Organizational Debt is like Technical debt – but worse](https://steveblank.com/2015/05/19/organizational-debt-is-like-technical-debt-but-worse/)」著者のブログ、2015-05-19（本文で確認。「Organizational debt is all the people/culture compromises made to "just get it done" in the early stages of a startup.」。伸びている会社を混乱に変えうるは「organizational debt can turn a growing company into a chaotic nightmare」、思うより早く来るは「organizational debt was going to hit faster than they could imagine」、作り直すは「refactor」）／Freud『A General Introduction to Psychoanalysis』（Boni and Liveright, 1920。G. Stanley Hall の序を付けた英訳。米国でパブリックドメイン。Internet Archive の [1920 年版の写し](https://archive.org/details/generalintroduct00freuiala)で確認）。第 22 講「Theories of Development and Regression—Etiology」pp.294–296。二つの危うさは p.294 の「this development involves two dangers, inhibition and regression」。早い段階に止まって残ることは、移っていく民のたとえの「small groups or associations of these wandering peoples would stop on the way, and, while the majority passes on, they would settle down at these way-stations」、困難の前で戻ることと、途中に残したものが多いほど効くことは「The stronger the fixations in the process of development prove to be, the more readily will the function evade external difficulties by a regression back to those fixations」「The more they have left on the way, however, the greater is their chance of defeat」／ゴーマン 2025 の書誌と引いた文は、[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)の出典／[Storey (2026)](https://doi.org/10.48550/arXiv.2603.22106) の本文と、著者のブログの記事「[How Generative and Agentic AI Shift Concern from Technical Debt to Cognitive Debt](https://margaretstorey.com/blog/2026/02/09/cognitive-debt/)」（2026-02-09）の図「Technical debt lives in the code; cognitive debt lives in developers' minds」／Henderson (1970)「[The Product Portfolio](https://www.bcg.com/publications/1970/strategy-the-product-portfolio)」BCG Perspectives（BCG のサイトの本文を、Wayback の記録〔2026-12-02〕で確認。「To be successful, a company should have a portfolio of products with different growth rates and different market shares」「High growth products require cash inputs to grow. Low growth products should generate excess cash. Both kinds are needed simultaneously.」）／Ahmad (2026)「[Comprehension Debt in GenAI-Assisted Software Engineering Projects](https://arxiv.org/abs/2604.13277)」arXiv:2604.13277（著者が置いた版の本文で確認。§2 の「CD differs from TD in three key ways: (1) TD resides in artifacts; CD resides in cognition; (2) TD can be inspected; CD remains invisible until cognitive demand exceeds understanding; (3) TD accrues through design shortcuts; CD accrues when understanding lags behind code growth.」）／[Osmani (2026)](https://addyosmani.com/blog/comprehension-debt/) の本文（技術的負債は摩擦として表に出る、理解負債は偽りの安心を生む、という段）／クリステンセンの説明は、生産装置の変化の章が出典に挙げた Christensen「[Disruptive Innovation](https://ixdf.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/disruptive-innovation)」（*The Encyclopedia of Human-Computer Interaction* 第 2 版の第 17 章。改善の速さが使いこなせる速さを追い越すのは 17.2 の「this pace of technological progress almost always outstrips the ability of customers … to use it」、資源配分の仕組みと非対称な動機は 17.2、下の市場を手放して喜ぶのは 17.2.1 の「the integrated mills were happy to be rid of」、いちばん大事な顧客は 17.5 の「satisfying their most important customers and investing where profits are most attractive」。表に出る時は 17.2 の「the previously not-good-enough technology eventually improves enough to intersect with the needs of more demanding customers. When that happens, the disruptors are on a path that will ultimately crush the incumbents」、倒されるは 17.5 の「Historically, these forces almost always have toppled the industry leaders when an attacker has harnessed them」、自立した事業は 17.2.4 の「established firms that hope to capture the growth created by disruption need to do so from within an autonomous business」）／[Merton (1974)](https://doi.org/10.1111/j.1540-6261.1974.tb03058.x)「On the Pricing of Corporate Debt: The Risk Structure of Interest Rates」*The Journal of Finance* 29(2), pp.449–470（出版社の版の PDF の [Wayback の記録](https://web.archive.org/web/20230818151015/https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1540-6261.1974.tb03058.x)〔2023-08-18〕で本文を確認。払うか会社を渡すかの段は pp.452–453（「the firm promises to pay a total of B dollars to the bondholders on the specified calendar date T」「in the event this payment is not met, the bondholders immediately take over the company」））／Wilber (1984) の第一部・第二部の書誌は、畳み「[以前のやり方が残ること](#理解しないまま超えると何が残るのか)」の出典にあります（第一部は本文で確認。p.84 の、前の段の自己は固着が無ければ手放され、前の段の構造は梯子の段として残り組み込まれなければならない、p.85 の「Morbid preservation, in other words, is nothing but fixation」「Morbid negation … is simply repression」、p.94 の「If at any fulcrum there is morbid preservation (fixation) or morbid negation (splitting, dissociation, repression), a characteristic pathology emerges」。第二部は本文で確認。p.139 の、覆いを取る手法は気づきの外に置かれた面を気づきへ戻し、中心の自己に組み込み直す、p.153 の、止まっていた部分を解き放って発達の歩みへ戻す）／[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（本文で確認。p.2 の「Each later stage includes and transcends the previous ones. That is, the earlier perspectives remain part of our current experience and knowledge」、p.5 の「a place people employ or fall back to under stress」、p.7 の「temporary or permanent regression due to life circumstances, environment, stress and disease」。頁は論文の刷りの頁）／Maslow (1956) "Defense and growth", *Merrill-Palmer Quarterly* 3(1):36–47（本文で確認。パブリックドメイン。[Internet Archive が走査した誌面](https://archive.org/details/sim_merrill-palmer-quarterly_fall-1956_3_1)。p.37 の「the fixative and regressive power of ungratified deficiency-needs」と、安全にしがみつく力と前へ進ませる力の二組、p.40 の「Safety needs are prepotent over growth needs」、p.44 の「the person who is "stuck" in fixation, in rigid defenses, in safety measures which cut off the possibilities of growth. Neurosis is self-perpetuating」、p.45 の「Only if frustration, failure, disapproval, ridicule come at the next step does he fixate or regress」）／Rogers, C. R. (1946)「Significant Aspects of Client-Centered Therapy」*American Psychologist* 1, pp.415–422（ヨーク大学の [Classics in the History of Psychology](https://psychclassics.yorku.ca/Rogers/therapy.htm) の写しで確認。「The Predictable Process of Client-Centered Therapy」の節の「will come to be aware of aspects of his attitudes which he has previously denied」「the acceptance of hitherto denied elements of the self, and a reformulating of the self-concept」）
+出典：Cunningham (1992)「[The WyCash Portfolio Management System](http://c2.com/doc/oopsla92.html)」OOPSLA '92 Experience Report（著者のサイトの全文で確認。「Shipping first time code is like going into debt. A little debt speeds development so long as it is paid back promptly with a rewrite.」「Every minute spent on not-quite-right code counts as interest on that debt.」「Entire engineering organizations can be brought to a stand-still under the debt load of an unconsolidated implementation」「Although immature code may work fine and be completely acceptable to the customer, excess quantities will make a program unmasterable, leading to extreme specialization of programmers」。DOI は [10.1145/157709.157715](https://doi.org/10.1145/157709.157715)）／Horowitz (2012)「[Management Debt](https://a16z.com/management-debt/)」a16z、2012-01-19（著者の会社のサイトの本文で確認。「Like technical debt, management debt is incurred when you make an expedient, short-term management decision with an expensive, long-term consequence.」。破産は「you will eventually go management bankrupt」、見えない税は、評価と意見を返す仕組みを作らない例の「the larger payment will be a silent tax」、時とともに悪くなることとまとめての支払いは、一つの職に二人を置く例の「they tend to get worse over time」「make a lump sum payment by making the hard decision and putting one in the box」。語を作ったのは Joanne Bradford と末尾に書く）／Blank (2015)「[Organizational Debt is like Technical debt – but worse](https://steveblank.com/2015/05/19/organizational-debt-is-like-technical-debt-but-worse/)」著者のブログ、2015-05-19（本文で確認。「Organizational debt is all the people/culture compromises made to "just get it done" in the early stages of a startup.」。伸びている会社を混乱に変えうるは「organizational debt can turn a growing company into a chaotic nightmare」、思うより早く来るは「organizational debt was going to hit faster than they could imagine」、作り直すは「refactor」）／Freud『A General Introduction to Psychoanalysis』（Boni and Liveright, 1920。G. Stanley Hall の序を付けた英訳。米国でパブリックドメイン。Internet Archive の [1920 年版の写し](https://archive.org/details/generalintroduct00freuiala)で確認）。第 22 講「Theories of Development and Regression—Etiology」pp.294–296。二つの危うさは p.294 の「this development involves two dangers, inhibition and regression」。早い段階に止まって残ることは、移っていく民のたとえの「small groups or associations of these wandering peoples would stop on the way, and, while the majority passes on, they would settle down at these way-stations」、困難の前で戻ることと、途中に残したものが多いほど効くことは「The stronger the fixations in the process of development prove to be, the more readily will the function evade external difficulties by a regression back to those fixations」「The more they have left on the way, however, the greater is their chance of defeat」／ゴーマン 2025 の書誌と引いた文は、[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)の出典／Henderson (1970)「[The Product Portfolio](https://www.bcg.com/publications/1970/strategy-the-product-portfolio)」BCG Perspectives（BCG のサイトの本文を、Wayback の記録〔2026-12-02〕で確認。「To be successful, a company should have a portfolio of products with different growth rates and different market shares」「High growth products require cash inputs to grow. Low growth products should generate excess cash. Both kinds are needed simultaneously.」）／Wilber (1984) の第一部・第二部の書誌は、畳み「[以前のやり方が残ること](#理解しないまま超えると何が残るのか)」の出典にあります（第一部は本文で確認。p.84 の、前の段の自己は固着が無ければ手放され、前の段の構造は梯子の段として残り組み込まれなければならない、p.85 の「Morbid preservation, in other words, is nothing but fixation」「Morbid negation … is simply repression」、p.94 の「If at any fulcrum there is morbid preservation (fixation) or morbid negation (splitting, dissociation, repression), a characteristic pathology emerges」。第二部は本文で確認。p.139 の、覆いを取る手法は気づきの外に置かれた面を気づきへ戻し、中心の自己に組み込み直す、p.153 の、止まっていた部分を解き放って発達の歩みへ戻す）／[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（本文で確認。p.2 の「Each later stage includes and transcends the previous ones. That is, the earlier perspectives remain part of our current experience and knowledge」、p.5 の「a place people employ or fall back to under stress」、p.7 の「temporary or permanent regression due to life circumstances, environment, stress and disease」。頁は論文の刷りの頁）／Maslow (1956) "Defense and growth", *Merrill-Palmer Quarterly* 3(1):36–47（本文で確認。パブリックドメイン。[Internet Archive が走査した誌面](https://archive.org/details/sim_merrill-palmer-quarterly_fall-1956_3_1)。p.37 の「the fixative and regressive power of ungratified deficiency-needs」と、安全にしがみつく力と前へ進ませる力の二組、p.40 の「Safety needs are prepotent over growth needs」、p.44 の「the person who is "stuck" in fixation, in rigid defenses, in safety measures which cut off the possibilities of growth. Neurosis is self-perpetuating」、p.45 の「Only if frustration, failure, disapproval, ridicule come at the next step does he fixate or regress」）／ほかの章で使うアフマド 2026・マートン 1974・ロジャーズ 1946 の書誌と引いた文は、「[負債の形を、技術・経営・心・理解に当てる](debt-shapes.html)」の出典
 
 </details>
 
-<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>負債は、先に受け取り、あとで渡すと約束したものです。メリットは、まだ無い先の価値を今使い、元手より大きく動けることです。デメリットは、あとで返す約束が残り、その負担が、進んだあとで一気に見えることです。技術・経営・心・理解負債には、先へ進むときに後に回した差が積もり、圧のかかる場面で表に出る、という同じ形が見えます。どこで借り、どこで返すかを全体で見る視点は欠けている、と pjdhiro は見ています。負債の形は、理解負債を見る見方の一つで、全部ではありません。</p>
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>負債は、先に受け取り、あとで渡すと約束したものです。まだ無い先の価値を今使って、元手より大きく動けます。その代わり、返す約束が残り、負担は進んだあとで一気に見えます。技術・経営・心・理解負債には、後に回した差が積もり、圧のかかる場面で表に出る、という同じ形が見えます。どこで借り、どこで返すかを全体で見る視点は欠けている、と pjdhiro は見ています。負債の形は、見方の一つで、全部ではありません。</p>
 
 <!--TURN-->
 
-第一部では、理解負債と呼ばれる差が AI の前からあり、AI で変わったのは差の規模と速さだ、と見ました。負債の形で見ると、先に受け取ったものに、あとで払う約束が残る、という形が、技術・経営・心にも見えました。
+第一部では、理解負債と呼ばれる差が AI の前からあり、AI で変わったのは差の規模と速さと見つけにくさだ、と見ました。負債の形で見ると、先に受け取ったものに、あとで払う約束が残る、という形が、技術・経営・心にも見えました。
 
 第二部では、似た差が過去にもあったのかを見ます。差は、どう書かれ、どう埋まり、その不利益を誰が払ったのでしょうか。
 
@@ -215,9 +213,14 @@ pjdhiro は、パーソナリティ障害の治療法やカウンセリングの
 
 <!--OPEN-->
 
-理解負債は、AI エージェントによって加速すると言われています。けれども、第一部の頭の問いのように、もし昔からあったのなら、二つのことに役立つかもしれません。一つは、これまで人がどう対処してきたかが、今の対処の手がかりになることです。もう一つは、これまで差がどう広がり、どう埋まってきたかが、これから起きることの見通しになることです。
+理解負債は、AI エージェントによって加速すると言われています。もし昔からあったのなら、次の二つに役立つかもしれません。
 
-<a id="cd-info"></a><a id="cd-eras"></a>社会が大きく変わるたびに、使うものが速く、多くなり、人の受け止め方が追いつかない、という文が書かれてきたようです。次の表は、当時の人が書いた文から、その一部を並べたものです。
+- 今の対処の手がかり：これまで人が、どう対処してきたか
+- これからの見通し：これまで差が、どう広がり、どう埋まってきたか
+
+### <span class="toc-sec"></span>社会が変わるたびに、追いつかないと書かれてきた
+
+<a id="cd-info"></a><a id="cd-eras"></a>当時の人が書いた文から、その一部を並べます。
 
 <div class="tablefit ks-stack">
 
@@ -235,34 +238,83 @@ pjdhiro は、パーソナリティ障害の治療法やカウンセリングの
 
 </div>
 
-表から言えることは、次の二つです。
+### <span class="toc-sec"></span>並べたどの文にも、同じ形の差がある
 
-- 同じ形：どの時代の文にも、使うものが速く、多くなり、受け止める力が追いつかない差が書かれている。追いつかないものの中身（知恵・学ぶこと・頭と心・神経・値付けの知識・記録を使う力・注意・集中・理解）は、時代ごとに違う
-- 得と一緒に語られている：文字は、記憶と知恵の薬として差し出された。カーライルも、機械が人の力を大きくし、より良く食べ、着て、住めるようにしたことを先に認めてから、頭と心の話に移っている。カーも、集中がそれるようになったと書いたすぐあとで、ウェブが書き手の自分には天の恵みだったと認め、その恵みには代償がある、と続けている。負債の二つの面と同じく、進む面と、あとに残る面が、一つの変化の中に並んでいる
+使うものが速く、多くなり、受け止める力が追いつかない差です。追いつかないものの中身（知恵・学ぶこと・頭と心・神経・値付けの知識・記録を使う力・注意・集中・理解）は、時代ごとに違います。
 
-pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消化したい欲求に応える解説で広まると、満足は本物のまま、誤解も一緒に広がる、と見ています（参考：[生産装置の変化](production-apparatus.html#pa-flow)）。この流れでは、誰も騙していないのに、誤解が常識として残ります。そうして時代ごとに残った誤解も、積もった理解負債なのかもしれない、とこのページは読みます。
+### <span class="toc-sec"></span>差は、得と一緒に語られている
+
+負債の二つの面と同じく、進む面と、あとに残る面が、一つの変化の中に並んでいます。
+
+- 文字：記憶と知恵の薬として差し出された
+- 機械：カーライルは、機械が人の力を大きくし、より良く食べ、着て、住めるようにしたことを先に認めてから、頭と心の話に移っている
+- 検索：カーは、集中がそれるようになったと書いたすぐあとで、ウェブが書き手の自分には天の恵みだったと認め、その恵みには代償がある、と続けている
+
+### <span class="toc-sec"></span>時代ごとに残った誤解も、積もった理解負債なのか
+
+pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消化したい欲求に応える解説で広まると、満足は本物のまま、誤解も一緒に広がる、と見ています（参考：[生産装置の変化](production-apparatus.html#pa-flow)）。この流れでは、誰も騙していないのに、誤解が常識として残ります。それも、積もった理解負債なのかもしれない、とこのページは読みます。
 <!--UML:assoc 生産装置の変化 | 言葉が解説で広まると、誤解も一緒に広がる-->
 
-表が示すのは、似た差を嘆いた文が、時代ごとに書かれてきたことまでです。次のことは、表からは分かりません。
+### <span class="toc-sec"></span>表からは、分からないこと
+
+表が示すのは、似た差を嘆いた文が、時代ごとに書かれてきたことまでです。次のことは分かりません。
 
 - 差が実際にどれほど積もり、後の世代に何が残ったか
-- 嘆いたとおりにならなかった例（まだ並べていない。🚧 工事中）
+- 嘆きのうち、どれが当たり、どれが外れたか（次の節で、六つを後の研究と並べる）
 - 言葉が生まれた時代（当時の人の文が残りえないので、表に入れていない）
 
 
-<details><summary>出典</summary>
+### <span class="toc-sec"></span>嘆きは、どこまで当たっていたのか
 
-出典：Carlyle「Signs of the Times」*Edinburgh Review*, 1829（『Critical and Miscellaneous Essays』Vol. I〔Chapman & Hall の Shilling Edition〕の [Internet Archive の写し](https://archive.org/details/criticalmiscella0001carl)で本文を確認。機械の時代と暮らしが良くなったことは pp.100–101 の「It is the Age of Machinery, in every outward and inward sense of that word」「the living artisan is driven from his workshop, to make room for a speedier, inanimate one」、内の働きも機械では同じ頁の「Not the external and physical alone is now managed by machinery, but the internal and spiritual also」、頭と心は p.103 の「Men are grown mechanical in head and in heart, as well as in hand」）／Beard『American Nervousness: Its Causes and Consequences』Putnam, 1881（[Internet Archive の写し](https://archive.org/details/cu31924031269248)〔コーネル大学図書館〕で本文を確認。五つの特徴は序文 p.vi の「The chief and primary cause of this development and very rapid increase of nervousness is modern civilization, which is distinguished from the ancient by these five characteristics: steam-power, the periodical press, the telegraph, the sciences, and the mental activity of women」、卸の値下げが知られる速さは p.105 の「every cut in prices in wholesale lines in the smallest of any of the Western cities, becomes known in less than an hour all over the Union」、求めと耐える力の差は p.138 の「The capacity of the nervous system for sustained work and worry has not increased in proportion to the demands for work and worry that are made upon it」「under the press and stimulus of the telegraph and railway, the methods and incitements of brain-work have multiplied far in excess of average cerebral development」）／Erasmus『Adagiorum chiliades quatuor cum sesquicenturia』（Oliva Roberti Stephani, 1558。ナポリ国立図書館の本を走査した [Internet Archive の写し](https://archive.org/details/bub_gb_q9o5RQWC6M8C)で本文を確認）の「Festina lente」（ゆっくり急げ。Chil. II, Cent. I, 1）の項。「Iam typographorum innumerabilis turba contundit omnia, praesertim apud Germanos」「Vbi terrarum non volitant nouorum libellorum examina? quorum si singuli adferrent aliquid scitu dignum, tamen ipsa turba studiis vehementer officeret」「horum turba facit vt frugiferis etiam libellis suus pereat fructus」。horum が指すのは、直前に並ぶ「ineptis, indoctis, maledicis, famosis, rabiosis, impiis ac seditiosis」の小冊子。この段が何年の版で足されたかは確かめていない／Keynes『The General Theory of Employment, Interest and Money』（Macmillan, 1936。インドのデジタル図書館の [Internet Archive の写し](https://archive.org/details/in.ernet.dli.2015.50092)で本文を確認）の第 12 章。所有と経営の分かれは p.150 の「With the separation between ownership and management which prevails to-day and with the development of organised investment markets」、知識が減ったことは p.153 の「the element of real knowledge in the valuation of investments by those who own them or contemplate purchasing them has seriously declined」／Bush「As We May Think」*The Atlantic Monthly*, 1945 年 7 月号（The Atlantic の許しを得て載せた、と頭に書かれた写しを、W3C が [自分のサイト](https://www.w3.org/History/1945/vbush/vbush.txt) に置いたもので本文を確認。頁は無い）の第 1 節。「There is a growing mountain of research」「The investigator is staggered by the findings and conclusions of thousands of other workers - conclusions which he cannot find time to grasp」「publication has been extended far beyond our present ability to make real use of the record. The summation of human experience is being expanded at a prodigious rate」「the same as was used in the days of square-rigged ships」／Carr「Is Google Making Us Stupid? What the Internet is doing to our brains」*The Atlantic*, 2008 年 7・8 月号（出版社のページは今は購読の案内が出て途中から読めないので、[Wayback に残る出版社のページ（2012-08-17 の記録）](https://web.archive.org/web/20120817064752/http://www.theatlantic.com:80/magazine/archive/2008/07/is-google-making-us-stupid/306868/)で本文を確認。頁は無い）の、冒頭の HAL の段のあとの三段。「searching and surfing and sometimes adding to the great databases of the Internet」「The Web has been a godsend to me as a writer」「Research that once required days in the stacks or periodical rooms of libraries can now be done in minutes」「Now my concentration often starts to drift after two or three pages」「But that boon comes at a price」「what the Net seems to be doing is chipping away my capacity for concentration and contemplation」／Gandhi『Indian Home Rule』Fifth Edition, Ganesh & Co., Madras, 1922（1909 年にグジャラート語で書かれた『ヒンド・スワラージ』の英訳。[Project Gutenberg の写し](https://www.gutenberg.org/ebooks/40461)で本文を確認。鉄道は Chapter IX「The Condition of India (Continued): Railways」の「It must be manifest to you that, but for the railways, the English could not have such a hold on India as they have.」、体の限りと途方に暮れることは Chapter X「The Condition of India (Continued): The Hindus and the Mahomedans」の「man is so made by nature as to require him to restrict his movements as far as his hands and feet will take him」「God set a limit to a man's locomotive ambition in the construction of his body.」「In thus attempting the impossible, man comes in contact with different natures, different religions and is utterly confounded.」）／マートンで、株主が足りない分まで払わないのは、有限責任を置く p.453 と、満期の取り分 Max[0, V − B] の p.454（書誌は章「[負債の形で見ると、何が見えるのか](#cd-three)」の出典）／ゴーマン 2025 の書誌と引いた文は、[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)の出典。日本語は Claude の訳
+<a id="cd-lament-check"></a>嘆きのうち六つに、関わりのある後の研究を並べます。どの研究を並べるかは、このページが選びました。
+
+<div class="tablefit ks-stack">
+
+| 嘆き | 後の研究で分かったこと | その研究からは、言えないこと |
+|---|---|---|
+| 文字は、学ぶ人に忘れることをもたらす（プラトン） | 札合わせの前に札を書き留め、その紙を不意に取り上げられた人は、書き留めずに覚えた人より、札の場所を覚えていなかった。札の絵柄は、同じくらい覚えていた（エスクリットとマー 2014） | 一回の遊びでの記憶の話で、文字を使う社会の記憶や知恵のことではない |
+| 文明のせいで、神経質が急に増えた（ビアード） | ビアードが広めた神経衰弱という診断は、ロンドンのある病院で、1890 年代の終わりから 1930 年まで退院した人の 6〜11% を占め、そのあとほとんど消えた。病が無くなったのでなく、心の病の診断に分け直された、と著者は結論する（テイラー 2001） | 一つの病院の記録。文明が原因だったかは、確かめていない |
+| 株の値付けの中の、本当の知識が減った（ケインズ） | 1962〜2016 年のアメリカで、株の値段から先の利益を読み取れる度合いは、大きな会社の組（S&P 500）では上がり、上場する会社の全体では下がった（ファルブーディほか 2019） | ケインズが書いた 1936 年より前と比べたものではない。測ったのは値段で、株を持つ人の知識ではない |
+| 研究の記録が、使う力を越えて増えた（ブッシュ） | 論文が多く出る分野ほど、引用が、すでによく引かれている論文に集まり、新しい論文がよく引かれるようになることは少ない（チューとエヴァンズ 2021） | 測ったのは引用のされ方で、調べる人の理解ではない |
+| 情報の豊かさは、注意の貧しさを生む（サイモン） | 一つの話題に多くの人の注意が集まる期間は、短くなっていた。Twitter で上位 50 に入った話題の印（ハッシュタグ）は、2013 年には平均 17.5 時間、2016 年には 11.9 時間とどまった。論文の引用と Wikipedia では、この変化はほとんど見られなかった（ロレンツ＝シュプレーンほか 2019） | 測ったのは大勢の注意の移り方で、一人の集中する力ではない |
+| ネットは、集中し、じっくり考える力を削っているようだ（カー） | 集中の試験の点は、1990 年から 2021 年まで、32 か国の 21,291 人分で比べると、大人では下がらず、ほどほどに上がっていた。子どもでは、はっきりした変化が無かった（アンジェイェフスキほか 2024）。一方、同じような文章を紙と画面で読み比べた研究を集めると、紙のほうがよく理解できていた（デルガドほか 2018） | どちらも、本や長い記事に浸る力が、ネットのせいで減ったかは測っていない |
+
+</div>
+
+表から読めるのは、嘆きは丸ごと当たったのでも、丸ごと外れたのでもなさそうだ、ということです。次の三つは、このページの読みです。
+
+- **嘆きに近いことが、測れる形で見えた例がある。** 書き留めた札の場所、論文の引用、話題に注意が集まる期間
+- **一つの嘆きの中でも、分かれる。** 株の値付けは、大きな会社と全体で逆に動いた。ネットの嘆きは、集中の試験では見えず、画面での読み取りでは見えた
+- **名前が替わって、見えにくくなった例がある。** 神経衰弱は、別の診断の名に分かれた
+
+印刷と機械の嘆きは、並べられる研究をまだ見つけていません。「頭と心まで機械のようになった」のように、何を測れば確かめたことになるのかが、決めにくい嘆きもあります。
+
+<details><summary>注 — 集中の試験と、読み比べの研究について</summary>
+
+- 集中の試験は、似た印を見分けて消していく 8〜10 分ほどのもの（d2）。カーの嘆きが外れた、とまでは言えない
+- ドイツ語圏だけで見ると、大人の点の伸びは、統計でははっきりしなかった
+- 子どもでは、誤りの数が増えていた。著者は、急いで答える受け方が増えたのかもしれない、と読んでいる
+- 読み比べで紙がまさったのは、説明の文章を使った研究で、物語だけを使った研究では差が見えなかった。差の大きさは、小さめ（g = −0.21）
 
 </details>
 
-<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>使うものが速く、多くなり、受け止める力が追いつかない差は、社会が変わるたびに書かれてきました。どれも、得と一緒に語られています。昔からあったのなら、今の対処の手がかりと、これからの見通しになります。</p>
+<details><summary>出典</summary>
 
-## 理解されないまま使われた技術の差は、どう埋まったのか
+出典：Carlyle「Signs of the Times」*Edinburgh Review*, 1829（『Critical and Miscellaneous Essays』Vol. I〔Chapman & Hall の Shilling Edition〕の [Internet Archive の写し](https://archive.org/details/criticalmiscella0001carl)で本文を確認。機械の時代と暮らしが良くなったことは pp.100–101 の「It is the Age of Machinery, in every outward and inward sense of that word」「the living artisan is driven from his workshop, to make room for a speedier, inanimate one」、内の働きも機械では同じ頁の「Not the external and physical alone is now managed by machinery, but the internal and spiritual also」、頭と心は p.103 の「Men are grown mechanical in head and in heart, as well as in hand」）／Beard『American Nervousness: Its Causes and Consequences』Putnam, 1881（[Internet Archive の写し](https://archive.org/details/cu31924031269248)〔コーネル大学図書館〕で本文を確認。五つの特徴は序文 p.vi の「The chief and primary cause of this development and very rapid increase of nervousness is modern civilization, which is distinguished from the ancient by these five characteristics: steam-power, the periodical press, the telegraph, the sciences, and the mental activity of women」、卸の値下げが知られる速さは p.105 の「every cut in prices in wholesale lines in the smallest of any of the Western cities, becomes known in less than an hour all over the Union」、求めと耐える力の差は p.138 の「The capacity of the nervous system for sustained work and worry has not increased in proportion to the demands for work and worry that are made upon it」「under the press and stimulus of the telegraph and railway, the methods and incitements of brain-work have multiplied far in excess of average cerebral development」）／Erasmus『Adagiorum chiliades quatuor cum sesquicenturia』（Oliva Roberti Stephani, 1558。ナポリ国立図書館の本を走査した [Internet Archive の写し](https://archive.org/details/bub_gb_q9o5RQWC6M8C)で本文を確認）の「Festina lente」（ゆっくり急げ。Chil. II, Cent. I, 1）の項。「Iam typographorum innumerabilis turba contundit omnia, praesertim apud Germanos」「Vbi terrarum non volitant nouorum libellorum examina? quorum si singuli adferrent aliquid scitu dignum, tamen ipsa turba studiis vehementer officeret」「horum turba facit vt frugiferis etiam libellis suus pereat fructus」。horum が指すのは、直前に並ぶ「ineptis, indoctis, maledicis, famosis, rabiosis, impiis ac seditiosis」の小冊子。この段が何年の版で足されたかは確かめていない／Keynes『The General Theory of Employment, Interest and Money』（Macmillan, 1936。インドのデジタル図書館の [Internet Archive の写し](https://archive.org/details/in.ernet.dli.2015.50092)で本文を確認）の第 12 章。所有と経営の分かれは p.150 の「With the separation between ownership and management which prevails to-day and with the development of organised investment markets」、知識が減ったことは p.153 の「the element of real knowledge in the valuation of investments by those who own them or contemplate purchasing them has seriously declined」／Bush「As We May Think」*The Atlantic Monthly*, 1945 年 7 月号（The Atlantic の許しを得て載せた、と頭に書かれた写しを、W3C が [自分のサイト](https://www.w3.org/History/1945/vbush/vbush.txt) に置いたもので本文を確認。頁は無い）の第 1 節。「There is a growing mountain of research」「The investigator is staggered by the findings and conclusions of thousands of other workers - conclusions which he cannot find time to grasp」「publication has been extended far beyond our present ability to make real use of the record. The summation of human experience is being expanded at a prodigious rate」「the same as was used in the days of square-rigged ships」／Carr「Is Google Making Us Stupid? What the Internet is doing to our brains」*The Atlantic*, 2008 年 7・8 月号（出版社のページは今は購読の案内が出て途中から読めないので、[Wayback に残る出版社のページ（2012-08-17 の記録）](https://web.archive.org/web/20120817064752/http://www.theatlantic.com:80/magazine/archive/2008/07/is-google-making-us-stupid/306868/)で本文を確認。頁は無い）の、冒頭の HAL の段のあとの三段。「searching and surfing and sometimes adding to the great databases of the Internet」「The Web has been a godsend to me as a writer」「Research that once required days in the stacks or periodical rooms of libraries can now be done in minutes」「Now my concentration often starts to drift after two or three pages」「But that boon comes at a price」「what the Net seems to be doing is chipping away my capacity for concentration and contemplation」／Andrzejewski, Zeilinger & Pietschnig (2024)「[Is there a Flynn effect for attention? Cross-temporal meta-analytical evidence for better test performance (1990–2021)](https://doi.org/10.1016/j.paid.2023.112417)」*Personality and Individual Differences* 216, 112417（CC BY 4.0。ウィスコンシン大学の授業の頁に置かれた[出版社の版の写し](https://internet.psych.wisc.edu/wp-content/uploads/532-Master/532-UnitPages/Unit-09/Andrzejewski_PID_2024.pdf)で本文を確認。大人の伸びと子どもは要旨の「moderate generational test score gains in concentration performance in adults, but not children」、ドイツ語圏は p.7 の「The time trends for CP in adults found in the main analysis were not observed in the DACH region」、子どもの誤りは p.8 の「a moderate-to-large significant increase in overall errors」）／Eskritt & Ma (2014)「[Intentional forgetting: Note-taking as a naturalistic example](https://doi.org/10.3758/s13421-013-0362-1)」*Memory & Cognition* 42(2), pp.237–246（著者の大学が置いた写しの [Wayback の記録](https://web.archive.org/web/20220709002417/https://www.msvu.ca/wp-content/uploads/2020/05/eskritt2020ma202014.pdf)で本文を確認。要旨の「the study group remembered significantly more location information than did the note-taking group」。学生 94 人の実験 1）／Taylor (2001)「[Death of neurasthenia and its psychological reincarnation](https://doi.org/10.1192/bjp.179.6.550)」*British Journal of Psychiatry* 179(6), pp.550–557（出版社のページで本文を確認。クイーンスクエア病院の年報。要旨の「Neurasthenia accounted for 6–11% of total discharges from the late 1890s to 1930, when it virtually disappeared」「Neurasthenia did not disappear, but was reclassified into psychological diagnoses」）／Farboodi, Matray, Veldkamp & Venkateswaran「Where Has All the Data Gone?」2019 年 10 月の稿（ペンシルベニア大学ウォートン校が置いた[写し](https://fnce.wharton.upenn.edu/wp-content/uploads/2019/10/VeldkampFMVV_DataGone_Oct2019.pdf)で本文を確認。「For small firms, and for the entire sample, price informativeness declines」。のちに *Review of Financial Studies* 35(7), 2022, pp.3101–3138 に載った。S&P 500 の組で上がったことは、先に Bai, Philippon & Savov の [2014 年 4 月の稿](https://www.stern.nyu.edu/sites/default/files/assets/documents/NYU-%20Philippon%20Savov.pdf)〔ニューヨーク大学が置いた写し〕が示した。この稿は、全体で下がったのは会社の顔ぶれが変わったためだろう、と読む）／Chu & Evans (2021)「[Slowed canonical progress in large fields of science](https://doi.org/10.1073/pnas.2021636118)」*PNAS* 118(41), e2021636118（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8522281/)で本文を確認。「citations flow disproportionately to already well-cited papers」「new papers are unlikely to ever become highly cited」）／Lorenz-Spreen, Mønsted, Hövel & Lehmann (2019)「[Accelerating dynamics of collective attention](https://doi.org/10.1038/s41467-019-09311-w)」*Nature Communications* 10, 1759（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6465266/)で本文を確認。「in 2013 a hashtag stayed within the top 50 for 17.5 hours on average, a number which gradually decreases to 11.9 hours in 2016」「For scientific citations and traffic on Wikipedia pages, there is negligible growth of relative gains and losses」）／Delgado, Vargas, Ackerman & Salmerón (2018)「[Don't throw away your printed books](https://doi.org/10.1016/j.edurev.2018.09.003)」*Educational Research Review* 25, pp.23–38（著者がバレンシア大学のサイトに置いた[著者稿](https://www.uv.es/lasalgon/papers/Delgado%202018%20dont%20throw%20away%20your%20printed%20books.pdf)で本文を確認。2000〜2017 年の 54 の研究）／Gandhi『Indian Home Rule』Fifth Edition, Ganesh & Co., Madras, 1922（1909 年にグジャラート語で書かれた『ヒンド・スワラージ』の英訳。[Project Gutenberg の写し](https://www.gutenberg.org/ebooks/40461)で本文を確認。鉄道は Chapter IX「The Condition of India (Continued): Railways」の「It must be manifest to you that, but for the railways, the English could not have such a hold on India as they have.」、体の限りと途方に暮れることは Chapter X「The Condition of India (Continued): The Hindus and the Mahomedans」の「man is so made by nature as to require him to restrict his movements as far as his hands and feet will take him」「God set a limit to a man's locomotive ambition in the construction of his body.」「In thus attempting the impossible, man comes in contact with different natures, different religions and is utterly confounded.」）／マートンで、株主が足りない分まで払わないのは、有限責任を置く p.453 と、満期の取り分 Max[0, V − B] の p.454（書誌は「[負債の形を、技術・経営・心・理解に当てる](debt-shapes.html)」の出典）／ゴーマン 2025 の書誌と引いた文は、[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)の出典。日本語は Claude の訳
+
+</details>
+
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>使うものが速く、多くなり、受け止める力が追いつかない差は、社会が変わるたびに書かれてきました。どれも、得と一緒に語られています。後の研究と並べると、嘆きに近いことが見えた面と、見えなかった面とがありました。昔からあったのなら、今の対処の手がかりと、これからの見通しになります。</p>
+
+## 理解されないまま受け継がれた技術や常識の差は、どう埋まったのか
 
 <!--OPEN-->
 
-<a id="cd-past"></a>前の章では、似た差が時代ごとに書かれてきたことを見ました。では、理解されないまま使われた技術の差は、そのあと、どう埋まったのでしょうか。仕組みが分からないまま世の中で使われた技術の例を、医療・環境・計算機から並べます。どの例を選び、どう分けたかは、このページがしたことです。
+<a id="cd-past"></a>前の章で見た似た差は、そのあと、どう埋まったのでしょうか。
+
+### <span class="toc-sec"></span>技術の差の埋まり方は、六つに分けられる
+
+仕組みが分からないまま世の中で使われた技術の例を、医療・環境・計算機から並べます。どの例を選び、どう分けたかは、このページがしたことです。
 
 <div class="tablefit ks-stack">
 
@@ -277,32 +329,53 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 
 </div>
 
-表から言えることは、次のとおりです。この読みは、このページのものです。
+### <span class="toc-sec"></span>理解が追いつく前に扱った例のほうが多い
+
+この読みは、このページのものです。
 
 - 理解が追いついて埋まった例もある（アスピリン）
-- けれども、理解が追いつく前に、害が出てからの規制や禁止、期限、作り直しで差を扱った例のほうが多い
+- 理解が追いつく前に、害が出てからの規制や禁止、期限、作り直しで差を扱った例のほうが多い
 - 理解の差は、使い続けているときだけでなく、作り方や材料を変えたときにも表に出る
 <!--UML:attr 過去の埋まり方 | 害が出てからの規制や作り直し-->
 
-使っていたころに仕組みが分からなくても、差が損を生まなかった例もあります。ローマのコンクリートは何千年も残ってきましたが、長持ちする仕組みはまだ謎とされ、作り方の順も曖昧なままです（シーモアほか 2023）。
+### <span class="toc-sec"></span>仕組みが分からなくても、損を生まなかった例もある
 
-### 清算には、どんな形があるのか
+ローマのコンクリートは何千年も残ってきましたが、長持ちする仕組みはまだ謎とされ、作り方の順も曖昧なままです（シーモアほか 2023）。
 
-六つの埋まり方は、清算の形としても読めます。清算には、次の三つの形が考えられます。
+### <span class="toc-sec"></span>長く残った誤解は、どう改まったのか
 
-- **返す。** 根拠をたどり、誤解を直す。
-- **畳む。** 前提が通用しなくなった仕組みを終え、残った負担を誰かが引き受ける。
-- **土台ごと替わる。** 働き方や学び方が変わり、何を知っておくべきかが変わる。
+<a id="cd-inherited"></a>理解の差は、常識や制度の中にも残ります。次の四つは、誤りが分かる材料が出たあとも、しばらく続いた例です。例の選び方と、何が働いたかの整理は、このページのものです。
 
-科学が追いつく形は返す形に、害の後に禁止や置き換えで止める形は畳む形に、近く見えます。この重ね方は、このページの読みです。
+<div class="tablefit ks-stack">
+
+| 例 | 誤りが分かる材料 | 改まった時 | 改まるときに働いたもの |
+|---|---|---|---|
+| ハンセン病の強制隔離 | 遅くとも 1960 年には、隔離の必要が失われていた（熊本地裁の判決） | 1996 年に、法が廃止された | 廃止には、厚生省で担当だった大谷藤郎が大きな役割を果たした。患者の会が 1963 年などに出した改正の要望は、政策に反映されていなかった（検証会議 2005） |
+| 陸軍の脚気と白米 | 海軍が 1884 年に食事を替えると、患者が大きく減った（スギヤマとセイタ 2013） | 陸軍は、日露戦争のさなかに麦を送った | 医務局を通さない、陸軍大臣の命令（ベイ 2008） |
+| 乳児のうつぶせ寝 | 1970 年には、二つの研究を合わせれば害が見えた | 英国では 1991 年に、公の呼びかけが始まった | 1986 年からの研究と、公の呼びかけ（ギルバートほか 2005） |
+| 胃潰瘍の原因はストレスと酸 | 1982 年に、患者の胃から菌を培養できた | 1994 年の合意会議で、まず菌を除くことになった | 試験の積み重ねと、専門家の合意の場（マーシャル 2005） |
+
+</div>
+
+### <span class="toc-sec"></span>全部を理解する前でも、害は減らせた
+
+海軍の高木兼寛は、脚気の原因を、たんぱく質の不足と考えていました。ビタミン B1 の不足だとは、まだ知りませんでした（スギヤマとセイタ 2013）。それでも、比べて確かめることで、害を減らせた例です。
+
+### <span class="toc-sec"></span>清算には、どんな形があるのか
+
+六つの埋まり方は、清算の形としても読めます。考えられるのは、次の三つです。埋まり方との重ね方は、このページの読みです。
+
+- **返す。** 根拠をたどり、誤解を直す。科学が追いつく形は、これに近く見える
+- **畳む。** 前提が通用しなくなった仕組みを終え、残った負担を誰かが引き受ける。害の後に禁止や置き換えで止める形は、これに近く見える
+- **土台ごと替わる。** 働き方や学び方が変わり、何を知っておくべきかが変わる
 
 <details><summary>出典</summary>
 
-出典：Sneader「The discovery of aspirin: a reappraisal」*BMJ* 321, 2000, pp.1591–1594（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC1119266/)で本文を確認。「This was marketed in 1899 under the registered trademark of Aspirin.」）／Wood「From plant extract to molecular panacea: a commentary on Stone (1763)」*Philosophical Transactions of the Royal Society B* 370, 2015, 20140317（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4360122/)で本文を確認。「the mechanism of action of aspirin and related drugs remained uncertain until 1971」）／Hemmings ほか「Towards a Comprehensive Understanding of Anesthetic Mechanisms of Action: A Decade of Discovery」*Trends in Pharmacological Sciences* 40, 2019, pp.464–481（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6830308/)で本文を確認。「Since the discovery of anesthesia over 170 years ago」「rather than closing in on a unitary target, multiple approaches consistently reveal multiple targets」）／Gazdag & Ungvari「Electroconvulsive therapy: 80 years old and still going strong」*World Journal of Psychiatry* 9, 2019, pp.1–6（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6323557/)で本文を確認。「April 11, 1938」「the mechanism of action of ECT remains to be elucidated」「muscle relaxation and anaesthesia were introduced by the early 1950s」）／McFarland, Hauer & Reuben「Half of US population exposed to adverse lead levels in early childhood」*PNAS* 119(11), 2022, e2118631119（[出版社の全文](https://doi.org/10.1073/pnas.2118631119)で本文を確認。「Leaded gasoline was first sold in 1923」）／EEA『Late lessons from early warnings: the precautionary principle 1896–2000』Environmental issue report No 22, 2001（[EEA の PDF](https://www.eea.europa.eu/en/analysis/publications/environmental_issue_report_2001_22/environmental_issue_report_2001_22/@@download/file) で本文を確認。アスベストは p.55 の「The average latent period between first exposure and the mesothelioma cancer appearing was about 40 years」、フロンは pp.82–83 の「it was not known what happens to CFCs when they are released to the atmosphere」と p.82 の「Serious negotiations did not begin until severe depletion had occurred」）／米国の有鉛ガソリンの禁止は、EPA の 1996 年 1 月 29 日の発表（[EPA の記録](https://www.epa.gov/archive/epa/aboutepa/epa-takes-final-step-phaseout-leaded-gasoline.html)で本文を確認）「Effective January 1, 1996, the Clean Air Act banned the sale of the small amount of leaded fuel」（マクファーランドほか 2022 も 1996 年の禁止に触れる）／U.S. Senate Special Committee on the Year 2000 Technology Problem『Investigating the Impact of the Year 2000 Problem』S. Prt. 106-10, 1999（[govinfo の PDF](https://www.govinfo.gov/content/pkg/GPO-CPRT-106sprt10/pdf/GPO-CPRT-106sprt10.pdf) で本文を確認。pp.7–8 の「started as an innocuous short-term solution to the oppressively high cost of computer memory in the 1950s and 1960s」）と『Y2K Aftermath – Crisis Averted, Final Committee Report』2000（[govinfo の PDF](https://www.govinfo.gov/content/pkg/GOVPUB-Y1_3-PURL-LPS90964/pdf/GOVPUB-Y1_3-PURL-LPS90964.pdf) で本文を確認。pp.17–18 の「IT inventory was inaccurate or absent」「created system documentation for the first time」）／GAO「Information Technology: Agencies Need to Develop Modernization Plans for Critical Legacy Systems」GAO-19-471, 2019（[GAO の PDF](https://www.gao.gov/assets/gao-19-471.pdf) で本文を確認。「Agencies have had difficulty finding employees with such knowledge」「The Departments of Education, Health and Human Services, and Transportation did not have documented modernization plans」）／Zhang ほか「Understanding deep learning requires rethinking generalization」ICLR 2017（[arXiv:1611.03530](https://arxiv.org/abs/1611.03530) で本文を確認。「we have yet to discover a precise formal measure under which these enormous models are simple」）／Tröhler「James Lind and scurvy: 1747 to 1795」*JLL Bulletin*, 2003（[James Lind Library の本文](https://www.jameslindlibrary.org/articles/james-lind-and-scurvy-1747-to-1795/)で確認。「Lind's experiment had not been based on pathophysiological theory, but rather "controlled empiricism"」「heat destroys much of the ascorbic acid in fresh juice」）／Seymour ほか「Hot mixing: Mechanistic insights into the durability of ancient Roman concrete」*Science Advances* 9, 2023, eadd1602（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9821858/)で本文を確認。「Ancient Roman concretes have survived millennia, but mechanistic insights into their durability remain an enigma」「the exact order of operations for Roman mortar production … remains ambiguous」）。日本語は Claude の訳
+出典：Sneader「The discovery of aspirin: a reappraisal」*BMJ* 321, 2000, pp.1591–1594（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC1119266/)で本文を確認。「This was marketed in 1899 under the registered trademark of Aspirin.」）／Wood「From plant extract to molecular panacea: a commentary on Stone (1763)」*Philosophical Transactions of the Royal Society B* 370, 2015, 20140317（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4360122/)で本文を確認。「the mechanism of action of aspirin and related drugs remained uncertain until 1971」）／Hemmings ほか「Towards a Comprehensive Understanding of Anesthetic Mechanisms of Action: A Decade of Discovery」*Trends in Pharmacological Sciences* 40, 2019, pp.464–481（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6830308/)で本文を確認。「Since the discovery of anesthesia over 170 years ago」「rather than closing in on a unitary target, multiple approaches consistently reveal multiple targets」）／Gazdag & Ungvari「Electroconvulsive therapy: 80 years old and still going strong」*World Journal of Psychiatry* 9, 2019, pp.1–6（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6323557/)で本文を確認。「April 11, 1938」「the mechanism of action of ECT remains to be elucidated」「muscle relaxation and anaesthesia were introduced by the early 1950s」）／McFarland, Hauer & Reuben「Half of US population exposed to adverse lead levels in early childhood」*PNAS* 119(11), 2022, e2118631119（[出版社の全文](https://doi.org/10.1073/pnas.2118631119)で本文を確認。「Leaded gasoline was first sold in 1923」）／EEA『Late lessons from early warnings: the precautionary principle 1896–2000』Environmental issue report No 22, 2001（[EEA の PDF](https://www.eea.europa.eu/en/analysis/publications/environmental_issue_report_2001_22/environmental_issue_report_2001_22/@@download/file) で本文を確認。アスベストは p.55 の「The average latent period between first exposure and the mesothelioma cancer appearing was about 40 years」、フロンは pp.82–83 の「it was not known what happens to CFCs when they are released to the atmosphere」と p.82 の「Serious negotiations did not begin until severe depletion had occurred」）／米国の有鉛ガソリンの禁止は、EPA の 1996 年 1 月 29 日の発表（[EPA の記録](https://www.epa.gov/archive/epa/aboutepa/epa-takes-final-step-phaseout-leaded-gasoline.html)で本文を確認）「Effective January 1, 1996, the Clean Air Act banned the sale of the small amount of leaded fuel」（マクファーランドほか 2022 も 1996 年の禁止に触れる）／U.S. Senate Special Committee on the Year 2000 Technology Problem『Investigating the Impact of the Year 2000 Problem』S. Prt. 106-10, 1999（[govinfo の PDF](https://www.govinfo.gov/content/pkg/GPO-CPRT-106sprt10/pdf/GPO-CPRT-106sprt10.pdf) で本文を確認。pp.7–8 の「started as an innocuous short-term solution to the oppressively high cost of computer memory in the 1950s and 1960s」）と『Y2K Aftermath – Crisis Averted, Final Committee Report』2000（[govinfo の PDF](https://www.govinfo.gov/content/pkg/GOVPUB-Y1_3-PURL-LPS90964/pdf/GOVPUB-Y1_3-PURL-LPS90964.pdf) で本文を確認。pp.17–18 の「IT inventory was inaccurate or absent」「created system documentation for the first time」）／GAO「Information Technology: Agencies Need to Develop Modernization Plans for Critical Legacy Systems」GAO-19-471, 2019（[GAO の PDF](https://www.gao.gov/assets/gao-19-471.pdf) で本文を確認。「Agencies have had difficulty finding employees with such knowledge」「The Departments of Education, Health and Human Services, and Transportation did not have documented modernization plans」）／Zhang ほか「Understanding deep learning requires rethinking generalization」ICLR 2017（[arXiv:1611.03530](https://arxiv.org/abs/1611.03530) で本文を確認。「we have yet to discover a precise formal measure under which these enormous models are simple」）／Tröhler「James Lind and scurvy: 1747 to 1795」*JLL Bulletin*, 2003（[James Lind Library の本文](https://www.jameslindlibrary.org/articles/james-lind-and-scurvy-1747-to-1795/)で確認。「Lind's experiment had not been based on pathophysiological theory, but rather "controlled empiricism"」「heat destroys much of the ascorbic acid in fresh juice」）／Seymour ほか「Hot mixing: Mechanistic insights into the durability of ancient Roman concrete」*Science Advances* 9, 2023, eadd1602（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9821858/)で本文を確認。「Ancient Roman concretes have survived millennia, but mechanistic insights into their durability remain an enigma」「the exact order of operations for Roman mortar production … remains ambiguous」）／厚生労働省『ハンセン病問題に関する検証会議 最終報告書』2005 の「第一 熊本地裁判決と真相究明」（[厚生労働省の PDF](https://www.mhlw.go.jp/topics/bukyoku/kenkou/hansen/kanren/dl/4a2.pdf) で本文を確認。判決の「遅くとも昭和 35 年以降においては、すべての入所者及びハンセン病患者について隔離の必要性が失われた」）と「第五 らい予防法の改廃が遅れた理由」pp.155–167（[厚生労働省の PDF](https://www.mhlw.go.jp/topics/bukyoku/kenkou/hansen/kanren/dl/4a17.pdf) で本文を確認。p.159 の「「らい予防法」廃止に大きな役割を果たした大谷藤郎」、p.164 の「1963年、1984年、1988年、1991年の改正要望が政策に反映されなかった」、担当だったことは p.165）／Bay「Beriberi, Military Medicine, and Medical Authority in Prewar Japan」*Japan Review* 20, 2008, pp.111–156（[国際日本文化研究センターの PDF](https://nichibun.repo.nii.ac.jp/record/227/files/JN2004.pdf) で本文を確認。p.124 の「sidestepped the Bureau and ordered barley sent to the front」）／Sugiyama & Seita「Kanehiro Takaki and the control of beriberi in the Japanese Navy」2013（[James Lind Library の頁](https://www.jameslindlibrary.org/articles/kanehiro-takaki-and-the-control-of-beriberi-in-the-japanese-navy/)で本文を確認）／Gilbert, Salanti, Harden & See「[Infant sleeping position and the sudden infant death syndrome](https://doi.org/10.1093/ije/dyi088)」*International Journal of Epidemiology* 34, 2005, pp.874–887（[インスブルック医科大学に置かれた写し](https://epidownload.i-med.ac.at/download/public/LV%20Ulmer/uebungen/uebung%20metaanalyse%20sids%20lesen/gilbert_2005_sidsmeta.pdf)で本文を確認。要点の「contrary to evidence available from 1970 that this was likely to be harmful」）／Marshall「Helicobacter Connections」ノーベル講演 2005（[ノーベル財団の PDF](https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf) で本文を確認。p.276 の 1994 年の合意会議）。日本語は Claude の訳
 
 </details>
 
-<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>理解されないまま使われた技術の差の埋まり方は、六つに分けられます。科学が遅れて追いつく、試した結果を根拠に使い続ける、害が出てから止める、期限が来てまとめて払う、埋まらないまま作り直しの途中にある、作り方を変えて効き目を失う、です。理解が追いついた例より、害の後の規制や期限で止めた例や、埋まらないまま使い続けている例が多く見えます。</p>
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>理解が追いついて埋まった差は、一部でした。多くは、害が出たあとの規制や、期限や、作り直しで扱われ、埋まらないまま使い続けているものもあります。このページが並べた、常識や制度に残った誤解の四つの例では、誤りが分かる材料が出てからも、改まるまでに十年から数十年かかっていました。</p>
 
 ## その不利益は、誰が払ったのか
 
@@ -318,17 +391,23 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 - アスベスト：作り手の利益は、病の害の費用でほとんど減らなかった。費用は、病を負った労働者・その家族・医療・保険・建物の持ち主へ「外に出された」（欧州環境庁 2001）
 - COBOL の基幹系：米国の政府の IT の支出の約 8 割は、今ある仕組みの運用と保守に使われている（米国会計検査院 2019）
 - 機械学習：中身の見えないモデルで利益を得る会社は、一つ一つの予測の質に責任を負うとは限らない。長すぎる刑を受けた人は何年も苦しみうるが、作った会社は影響を受けない（ルディン 2019）
+- 脚気：日露戦争で、約 25 万件の脚気が出て、2 万 7 千人を超える人が亡くなった（ベイ 2008）
+- ハンセン病：隔離された人は、社会の中で平穏に生活する権利を侵害された（熊本地裁の判決）
+- うつぶせ寝：1974 年から 1991 年に、イングランドとウェールズで、約 1 万 1 千人の乳児が余分に亡くなった、と著者は粗く見積もっている（ギルバートほか 2005）
 - 逆向きの例：リチウムは、仕組みがはっきりしないことが、使うのをためらわせてきた、と書かれている（チャタジーほか 2022）
 
-並べると、次のように見えます。この読みは、このページのものです。
+### <span class="toc-sec"></span>払ったのは、決める場から遠い人が多い
+
+この読みは、このページのものです。
 
 - 害が出るまでが長いものほど、払う人は、作った人から遠い人（使った人・その子・先の世代）になっている
+- 害が早く出た例でも、払ったのは、やり方を決める場にいなかった人だった（兵士・患者・乳児）
 - 作った人がいなくなったあとは、使い続ける組織や納税者が払っている
 - 仕組みが分からないことが、効く治療をためらわせ、受けられなかった人が払う向きもある
 
 <details><summary>出典</summary>
 
-出典：McFarland ほか 2022 の書誌は、章「[理解されないまま使われた技術の差は、どう埋まったのか](#cd-past)」の出典（「lead is responsible for the loss of 824,097,690 IQ points as of 2015」）／EEA Report No 1/2013『Late lessons from early warnings: science, precaution, innovation』の第 3 章、Needleman & Gee「Lead in petrol 'makes the mind give way'」pp.46–65（[EEA の第 3 章の PDF](https://www.eea.europa.eu/en/analysis/publications/late-lessons-2/late-lessons-chapters/late-lessons-ii-chapter-3/@@download/file) で本文を確認。p.62 の「The health and other costs … to the taxpayer, the Health service and to the economy have been huge」）／EEA 2001 の書誌は同じ出典（[EEA の PDF](https://www.eea.europa.eu/en/analysis/publications/environmental_issue_report_2001_22/environmental_issue_report_2001_22/@@download/file)）。p.58 の「These profits suffered little from the ill health and contamination costs of asbestos, which were 'externalised' onto workers with disease, their families, the health service, insurance carriers and building owners」／GAO-19-471 の書誌は同じ出典（[GAO の PDF](https://www.gao.gov/assets/gao-19-471.pdf)）。「About 80 percent of this amount is used to operate and maintain existing IT investments」／Rudin「Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead」*Nature Machine Intelligence* 1, 2019（[arXiv:1811.10154](https://arxiv.org/abs/1811.10154) の版で本文を確認。§3 の「the companies that profit from these models are not necessarily responsible for the quality of individual predictions」「whereas the company that constructed this complicated model is unaffected」）／Chatterjee, Beaulieu & Ahmad, *Frontiers in Molecular Neuroscience* 15, 2022, 1028963（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9731798/)で本文を確認。「Lithium is the most mysterious drug used in psychiatry」「Hesitancy toward lithium may be explained by」「a lack of clear mechanisms」）。日本語は Claude の訳
+出典：McFarland ほか 2022 の書誌は、章「[理解されないまま受け継がれた技術や常識の差は、どう埋まったのか](#cd-past)」の出典（「lead is responsible for the loss of 824,097,690 IQ points as of 2015」）／EEA Report No 1/2013『Late lessons from early warnings: science, precaution, innovation』の第 3 章、Needleman & Gee「Lead in petrol 'makes the mind give way'」pp.46–65（[EEA の第 3 章の PDF](https://www.eea.europa.eu/en/analysis/publications/late-lessons-2/late-lessons-chapters/late-lessons-ii-chapter-3/@@download/file) で本文を確認。p.62 の「The health and other costs … to the taxpayer, the Health service and to the economy have been huge」）／EEA 2001 の書誌は同じ出典（[EEA の PDF](https://www.eea.europa.eu/en/analysis/publications/environmental_issue_report_2001_22/environmental_issue_report_2001_22/@@download/file)）。p.58 の「These profits suffered little from the ill health and contamination costs of asbestos, which were 'externalised' onto workers with disease, their families, the health service, insurance carriers and building owners」／GAO-19-471 の書誌は同じ出典（[GAO の PDF](https://www.gao.gov/assets/gao-19-471.pdf)）。「About 80 percent of this amount is used to operate and maintain existing IT investments」／Rudin「Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead」*Nature Machine Intelligence* 1, 2019（[arXiv:1811.10154](https://arxiv.org/abs/1811.10154) の版で本文を確認。§3 の「the companies that profit from these models are not necessarily responsible for the quality of individual predictions」「whereas the company that constructed this complicated model is unaffected」）／Chatterjee, Beaulieu & Ahmad, *Frontiers in Molecular Neuroscience* 15, 2022, 1028963（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9731798/)で本文を確認。「Lithium is the most mysterious drug used in psychiatry」「Hesitancy toward lithium may be explained by」「a lack of clear mechanisms」）／検証会議 2005・ベイ 2008・ギルバートほか 2005 の書誌は、章「[理解されないまま受け継がれた技術や常識の差は、どう埋まったのか](#cd-past)」の出典（Bay p.123 の「approximately 250,000 cases of beriberi with over 27,000 deaths」、Gilbert ほかの「11 000 excess deaths」）。日本語は Claude の訳
 
 </details>
 
@@ -346,7 +425,7 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 
 ### <span class="toc-sec"></span>負担は、どんな形で移るのか
 
-<a id="cd-forms"></a>負担が、帰属すべき人に行かない形は、金融・公害・保険・法・心理の文献に、いくつも書かれてきました。どうやって負担が移るかで分けると、先に去る・守りの制度に寄りかかる・得ていない人に付ける・薄く広げる・分けて溶かす・見えなくする・力の差で押す・未来の自分へ回す、の八つの形になります。分け方は、このページの読みです。
+<a id="cd-forms"></a>負担が、帰属すべき人に行かない形は、金融・公害・保険・法・心理の文献に、いくつも書かれてきました。どうやって負担が移るかで分けると、八つの形になります（名は、次の節の表の左の列）。分け方は、このページの読みです。
 
 <details><summary>詳しく — 負担が移る八つの形と、原典にある例</summary>
 
@@ -374,7 +453,7 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 
 ### <span class="toc-sec"></span>理解負債では、負担は誰に行くのか
 
-<a id="cd-shift-cd"></a>八つの形を理解負債に当てると、負担は、次の人たちに行きうる、とこのページは読みます。表は、このページの推測です。
+<a id="cd-shift-cd"></a>八つの形を理解負債に当てると、次の人たちに行きうる、とこのページは読みます。表は、このページの推測です。
 
 <div class="tablefit ks-stack">
 
@@ -393,13 +472,13 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 
 参考：「[理解負債とは](comprehension-debt-term.html)」の「[理解負債の語は、何を指すのか](comprehension-debt-term.html#理解負債の語は何を指すのか)」・章「[負債の形で見ると、何が見えるのか](#cd-three)」
 
-<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>過去の例では、害が出るまでが長いものほど、作った人から遠い人（使った人・その子・先の世代）が払っていました。負担する人が別になると、責任が帰属すべき人に行かず、先に取った人が得をする、やったもん勝ちになる、と pjdhiro は見ています。負担が移る形は、先に去る・守りの制度に寄りかかる・得ていない人に付ける・薄く広げる・分けて溶かす・見えなくする・力の差で押す・未来の自分へ回す、の八つに分けられます。お金の負債は借りた本人が返しますが、理解負債の負担は、作った本人とは限らず、未来の自分・後任・承認した人・確かめる人・利用者・委託先・社会などに行きうる、とこのページは読みます。</p>
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>過去の例で不利益を払ったのは、使った人・その子・患者・兵士など、やり方を決める場から遠い人が多く見えます。理解負債の負担も、作った本人だけでなく、後任・利用者・社会などに行きうる、とこのページは読みます。</p>
 
 <!--TURN-->
 
-第二部では、似た差が、社会が変わるたびに、得と一緒に書かれてきたことを見ました。ただし、差が実際にどれほど積もったかは、まだ分かりません。理解されないまま使われた技術の差が、過去にどう埋まり、誰が払ったのかも見ました。理解が追いついた例より、害が出てから止めた例や、埋まらないまま使い続けている例が多く、不利益は作った人から遠い人に行きがちでした。
+第二部では、似た差が、社会が変わるたびに、得と一緒に書かれてきたことを見ました。理解が追いついた例より、害が出てから止めた例や、埋まらないまま使い続けている例が多く、不利益は作った人から遠い人に行きがちでした。ただし、差が実際にどれほど積もったかは、まだ分かりません。
 
-第三部では、差が分かっていても、なぜ止まらないのかを見ます。記録に残る理由と、負う人の心と、一人の人生の中の差を見ます。
+第三部では、差が分かっていても、なぜ止まらないのかを、記録に残る理由と、負う人の心と、一人の人生の中で見ます。
 
 <!--/TURN-->
 
@@ -409,7 +488,7 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 
 <!--OPEN-->
 
-<a id="cd-why-not-stop"></a>前の章までの例には、害や差が分かっていたのに、使い続けたものがあります。記録には、止まらなかった理由も書かれています。まず、記録に残る理由を並べます。どの理由をどの名で括るかは、このページがしたことです。
+<a id="cd-why-not-stop"></a>前の章までの例には、害や差が分かっていたのに、使い続けたものがあります。記録に残る理由を並べます。どの理由をどの名で括るかは、このページがしたことです。
 
 <div class="tablefit ks-stack">
 
@@ -425,19 +504,35 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 
 </div>
 
-並べると、次のように見えます。この読みは、このページのものです。
+### 理由の多くは、目先の得と短い時間軸に関わる
 
-- 理由の多くは、目先の得と短い時間軸に関わっている
+この読みは、このページのものです。ほかに、次のことも見えます。
+
 - 害の証拠が無いことを、害が無いことと取り違えた例がある。有鉛ガソリンでは、実験のデータを取らないまま安全と言い、体の中の鉛の量を「自然」と見た（欧州環境庁 2013）
 - このページが並べた例には、負わないで、と言うだけで止まった例は見当たらない
 
+### 誤りが分かれば、改まるのか
+
+<a id="cd-know-not-enough"></a>第四章で並べた四つの例では、誤りが分かる材料が出ても、すぐには改まりませんでした。記録から読み取れる理由を並べます。並べ方は、このページのものです。
+
+- 暮らしや仕組みが、誤解の上に載っていた。ハンセン病の隔離の法は、入所者の暮らしを良くする予算を得る理由に使われていた（検証会議 2005）
+- 認めると、責めを負うことになった。食事が原因だと認めれば、軍の医務局の上の人たちは、脚気の流行を招いた責めを暗に負うことになった、と研究者は読む（ベイ 2008）
+- 自分たちの決まりに合う証拠でなかった。陸軍と東京帝国大学の医師は、統計を正しい科学の証拠と認めず、実験室の結果だけを認めた（ベイ 2008）
+- 材料が、別々に置かれていた。うつぶせ寝の害を示す二つの研究は、合わせて見られなかった（ギルバートほか 2005）
+- もう分かっている、と思われていた。胃潰瘍の原因は、1982 年には「すでに知られて」いた、とマーシャルは振り返る（マーシャル 2005）
+
 <details><summary>出典</summary>
 
-出典：U.S. Public Health Service『Proceedings of a Conference to Determine Whether or Not There Is a Public Health Question in the Manufacture, Distribution, or Use of Tetraethyl Lead Gasoline』Public Health Bulletin No. 158, 1925（toxicdocs に置かれた [走査の写し](https://cdn.toxicdocs.org/LK/LK5LYGeBwEdb3RdJ43onX0Bvq/LK5LYGeBwEdb3RdJ43onX0Bvq.pdf) で本文を確認。pp.105–106 の Frank Howard の「we have this apparent gift of God—of 3 cubic centimeters of tetraethyl lead」）／EEA 2013 の第 3 章の書誌は、章「[その不利益は、誰が払ったのか](#cd-who-paid)」の出典。p.50 の「although no actual experimental data has been taken」と、代わりの段の「Alternatives … such as ethanol, were available. They were likely to be much less profitable」、p.56 の「For the next 40 years all studies of TEL were conducted and funded by the Ethyl Corporation and GM」、pp.57–58 の、体の中の鉛の量を「自然」と見た段／EEA 2001 の書誌は、章「[理解されないまま使われた技術の差は、どう埋まったのか](#cd-past)」の出典。p.80 の「It was to deny the existence of reputable evidence until 1986」、p.53 の「not refuted but simply ignored」、p.59 の「It is very difficult for governments to overcome powerful economic interests that usually operate on the same short timescales as most politicians」／S. Prt. 106-10 の書誌は同じ出典（[govinfo の PDF](https://www.govinfo.gov/content/pkg/GPO-CPRT-106sprt10/pdf/GPO-CPRT-106sprt10.pdf)）。p.7 の「Two common human failings contributed to the crisis—the tendency to follow a path of least resistance and the reluctance to champion difficult and complex issues」「Y2K remediation costs are difficult to justify to taxpayers or shareholders」／Rudin 2019 の書誌は、章「[その不利益は、誰が払ったのか](#cd-who-paid)」の出典。§3 の「Corporations can make profits from the intellectual property afforded to a black box」。日本語は Claude の訳
+出典：U.S. Public Health Service『Proceedings of a Conference to Determine Whether or Not There Is a Public Health Question in the Manufacture, Distribution, or Use of Tetraethyl Lead Gasoline』Public Health Bulletin No. 158, 1925（toxicdocs に置かれた [走査の写し](https://cdn.toxicdocs.org/LK/LK5LYGeBwEdb3RdJ43onX0Bvq/LK5LYGeBwEdb3RdJ43onX0Bvq.pdf) で本文を確認。pp.105–106 の Frank Howard の「we have this apparent gift of God—of 3 cubic centimeters of tetraethyl lead」）／EEA 2013 の第 3 章の書誌は、章「[その不利益は、誰が払ったのか](#cd-who-paid)」の出典。p.50 の「although no actual experimental data has been taken」と、代わりの段の「Alternatives … such as ethanol, were available. They were likely to be much less profitable」、p.56 の「For the next 40 years all studies of TEL were conducted and funded by the Ethyl Corporation and GM」、pp.57–58 の、体の中の鉛の量を「自然」と見た段／EEA 2001 の書誌は、章「[理解されないまま受け継がれた技術や常識の差は、どう埋まったのか](#cd-past)」の出典。p.80 の「It was to deny the existence of reputable evidence until 1986」、p.53 の「not refuted but simply ignored」、p.59 の「It is very difficult for governments to overcome powerful economic interests that usually operate on the same short timescales as most politicians」／S. Prt. 106-10 の書誌は同じ出典（[govinfo の PDF](https://www.govinfo.gov/content/pkg/GPO-CPRT-106sprt10/pdf/GPO-CPRT-106sprt10.pdf)）。p.7 の「Two common human failings contributed to the crisis—the tendency to follow a path of least resistance and the reluctance to champion difficult and complex issues」「Y2K remediation costs are difficult to justify to taxpayers or shareholders」／Rudin 2019 の書誌は、章「[その不利益は、誰が払ったのか](#cd-who-paid)」の出典。§3 の「Corporations can make profits from the intellectual property afforded to a black box」／検証会議 2005・ベイ 2008・ギルバートほか 2005・マーシャル 2005 の書誌は、章「[理解されないまま受け継がれた技術や常識の差は、どう埋まったのか](#cd-past)」の出典（検証会議 p.156 の「処遇改善に必要な予算を獲得するために、大蔵省に対し、新法の隔離条項の存在を強調し」、Bay p.111 の「only laboratory-based data, not statistics, could be regarded as legitimate scientific evidence」と p.126 の「implicitly at least, guilty of “engineering” the beriberi epidemics」、Gilbert ほか p.882 の「the results of Frogatt and Carpenter were not combined」、Marshall p.251 の「already known」）。日本語は Claude の訳
 
 </details>
 
-<a id="cd-repeat"></a>こうした形は、分かっていても繰り返されてきました。たとえば水俣病では、原因が工場の排水である可能性が高いと、1959 年ごろには認識できました。それでも、製造が止まったのは、公式確認から 12 年後の 1968 年でした。あとからの対策は、先に防ぐ費用と比べて、経済的ではありませんでした（環境省）。国の借金の危機も、八百年にわたって繰り返されてきました。間が空くので、毎回「今回は違う」と思われてきました（ラインハートとロゴフ 2008）。
+### 分かっていても、繰り返されてきた
+
+<a id="cd-repeat"></a>たとえば、次の二つです。
+
+- 水俣病：原因が工場の排水である可能性が高いと、1959 年ごろには認識できた。それでも、製造が止まったのは、公式確認から 12 年後の 1968 年だった。あとからの対策は、先に防ぐ費用と比べて、経済的ではなかった（環境省）
+- 国の借金の危機：八百年にわたって繰り返されてきた。間が空くので、毎回「今回は違う」と思われてきた（ラインハートとロゴフ 2008）
 
 参考：章「[社会が変わるたびに、同じ形の差は書かれてきたか](#cd-eras)」
 
@@ -447,13 +542,13 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 
 </details>
 
-<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>記録に残る理由は、目先の得・作り手による研究の抱え込み・代わりが儲からないこと・害の証拠が無いことを害が無いことと取り違えること・短い時間軸でした。分かっていても繰り返されてきました。このページが並べた例には、負わないで、と言うだけで止まった例は見当たりません。</p>
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>差が分かっても、それだけでは止まりませんでした。記録からは、目先の得や短い時間軸のほかに、誤解の上に暮らしや仕組みが載っていたことや、認めれば責めを負うことになった事情が読み取れます。このページが並べた例には、負わないで、と言うだけで止まった例は見当たりません。</p>
 
 ## 人は、なぜ負債を負ってまで進むのか
 
 <!--OPEN-->
 
-<a id="cd-why"></a>前の章では、止まらない理由を記録から見ました。負債を負うと、何が手に入るのでしょうか。いくつかの例で見てみます。次の表は、負うと手に入るもの（メリット）の例ごとに、その裏にありそうな心や駆動源を添えたものです。
+<a id="cd-why"></a>負債を負うと、何が手に入るのでしょうか。手に入るもの（メリット）の例ごとに、その裏にありそうな心や駆動源を添えます。その心や駆動源の語は pjdhiro の見方で、どの例に当てるかは、このページの読みです。
 
 <div class="tablefit ks-stack">
 
@@ -467,11 +562,15 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 
 </div>
 
-心や駆動源の列の語は pjdhiro の見方で、どの例に当てるかは、このページの読みです。並べると、どの例の裏にも、先へ進みたい心があるのではないでしょうか。おそれやラットレースも、進めなくなることへの心として読めそうです。
+### どの例の裏にも、先へ進みたい心があるのか
+
+あるように見えます。おそれやラットレースも、進めなくなることへの心として読めそうです。
+
+### 負債を負わせるものは、プロジェクトを動かすものでもあるのか
 
 pjdhiro は、負債を負わせているのが何かという問いは、プロジェクトを動かしているのは何かという問いの一つの面だ、と見ています。
 
-参考：「[負債とは](debt.html)」の「[保持論点](debt.html#db-views)」にある pjdhiro の見方・「[Falling とは](falling.html)」・「[Love駆動開発と呼びたいもの](love-driven-dev.html)」の「[それが、プロジェクトの駆動源である](love-driven-dev.html#ldd-conclusion)」
+参考：「[負債とは](debt.html)」の「[保持論点](debt.html#db-views)」にある pjdhiro の見方・「[Falling とは](falling.html)」・「[Love駆動開発：Love と呼びたいもの](ldd-love.html)」の「[それが、プロジェクトの駆動源である](ldd-love.html#ldd-conclusion)」
 <!--UML:assoc Falling | 今ほしいものへ、止められずに向かう-->
 <!--UML:assoc Love駆動開発 | 負債を負わせているものは、プロジェクトを動かしているものの一つの面-->
 
@@ -495,25 +594,38 @@ pjdhiro は、計画が要ると感じることも、先が見えないことへ
 
 </details>
 
-<a id="cd-stages"></a><a id="cd-shame"></a>欲と恐れは、負う人の段階によっても違って現れそうです。同じ負債の語が、ある人には返す借金に、ある人には進むための梃子に聞こえます。負債という語が段階ごとにどう受け取られうるか、返せないことが恥や罪の感じとして来ることもあるか、は概念ページ「[負債とは](debt.html#db-stages)」に置いています。表は小窓でも開けます（<!--WORD-PEEK:comprehension-debt-->）。
+### 同じ負債の語が、段階で違って聞こえる
+
+<a id="cd-stages"></a><a id="cd-shame"></a>欲と恐れは、負う人の段階によっても違って現れそうです。負債の語が、ある人には返す借金に、ある人には進むための梃子に聞こえます。段階ごとの受け取られ方と、返せないことが恥や罪の感じとして来ることもあるかは、概念ページ「[負債とは](debt.html#db-stages)」に置いています。表は小窓でも開けます（<!--WORD-PEEK:comprehension-debt-->）。
 
 ### 清算は、心に何を起こすのか
 
-<a id="cd-mind"></a>🚧 工事中：この節は、試しに組んだ叩き台です。見方の軸も含めて、これから組み直すことがあります。
-
-負った差は、清算のときにも心に届きます。清算に向き合うのは、その知識を、分からないまま使って暮らしてきた人の心でもあります。この節では、清算が、理解を後に回してきた人の心に何を起こしうるかを見ます。このページの読みです。
+<a id="cd-mind"></a>清算に向き合うのは、その知識を、分からないまま使って暮らしてきた人の心でもあります。その心に何が起こりうるかを見ます。このページの読みです。
 
 #### 先へ延びていた満期は、一度に来るのか
 
 会社の負債の決着は、満期の一点で一気に来ます（参考：[負債とは](debt.html#db-now-later)）。理解しないまま作り、ほかの人に使ってもらってきたものにも、満期に近いものがあるのかもしれません。
 
-確かめるには手間がかかります。その手間が大きいあいだは、分かっているはずだという信用が、確かめられないまま通ってきました。確かめにかかる手間のおかげで、満期が先へ延びていた、と読めます。
+確かめる手間が大きいあいだは、分かっているはずだという信用が、確かめられないまま通ってきました。その手間のおかげで、満期が先へ延びていた、と読めます。
 
-AI は、古い記録を探し、今の説明と照らし合わせる手間を下げます。そうなると、先へ延びていた満期が、多くの人に一度に来るのかもしれません。満期が来ることは、分かっているように取り繕ってきたことが、露見することに当たります。取り繕いの上で回っていた暮らしから、現実に引き戻されることにも当たります。
+AI は、古い記録を探し、今の説明と照らし合わせる手間を下げます。そうなると、延びていた満期が、多くの人に一度に来るのかもしれません。それは、次のことに当たります。
 
-そのとき人が受け取るのは、損だけではなさそうです。分かっていなかったことを知られるおそれがあります。知られたときの恥もあります。頼ってきた常識が崩れる心細さもあります。古い常識が揺らいで初めて、どれほど深くその常識に頼っていたかが見えてくるのかもしれません。見えてくるときには、こうした心の動きも一緒に来るのかもしれません。
+- 分かっているように取り繕ってきたことが、露見する
+- 取り繕いの上で回っていた暮らしから、現実に引き戻される
 
-一方で、同じ AI は、取り繕いを増やす側にも働きます。概念ページ「[認知の降伏とは](cognitive-surrender.html)」で見る実験では、AI が誤った答えを返した試行の多くで、参加者がその誤りに従い、自信も高く出ていました（認知の降伏）。AI は、延びていた満期を呼び寄せる力にも、確かめないままの新しい借りを積ませる力にもなります。
+#### そのとき、人は何を受け取るのか
+
+損だけではなさそうです。
+
+- 分かっていなかったことを、知られるおそれ
+- 知られたときの恥
+- 頼ってきた常識が崩れる心細さ
+
+古い常識が揺らいで初めて、どれほど深くその常識に頼っていたかが見えてくるのかもしれません。こうした心の動きも、そのときに一緒に来るのかもしれません。
+
+#### 同じ AI は、取り繕いを増やす側にも働く
+
+概念ページ「[認知の降伏とは](cognitive-surrender.html)」で見る実験では、AI が誤った答えを返した試行の多くで、参加者がその誤りに従い、自信も高く出ていました（認知の降伏）。AI は、延びていた満期を呼び寄せる力にも、確かめないままの新しい借りを積ませる力にもなります。
 <!--UML:assoc 認知の降伏 | 同じ AI は、取り繕いを増やす側にも働く-->
 
 <a id="cd-object"></a>認知の降伏は、AI の出力に、判断と努力と責任を委ね、確かめないまま自分の推論の代わりに受け取ってしまう傾向です。理解負債が見えにくいのは、AI の出力の一部を、自分で眺められるもの（客体）として扱えないまま、それに動かされて使っているからかもしれません（参考：[認知の降伏とは](cognitive-surrender.html#cs-debt)）。
@@ -524,27 +636,35 @@ AI は、古い記録を探し、今の説明と照らし合わせる手間を�
 
 <!--OPEN-->
 
-<a id="cd-part4"></a><a id="心の成長にはどんな負債が残るのか"></a>ここまでは、世界の知識の負債を見てきました。知識の負債は、使っているものと、それを理解している量との差でした。ここで見るのは、暮らしが求めるものと、育ってきた心との差です。知識の差が、受け取る人の段階で違って扱われうることは、概念ページ「[理解負債とは](comprehension-debt-term.html#cdt-gap-stages)」に表を置いています。ここでは、心の段階そのものが移るときに、何が残るのかを見ます。
+<a id="cd-part4"></a><a id="心の成長にはどんな負債が残るのか"></a>ここまでは、世界の知識の負債（使っているものと、それを理解している量との差）を見てきました。ここで見るのは、暮らしが求めるものと、育ってきた心との差です。心の段階そのものが移るときに、何が残るのでしょうか。
+
+参考：知識の差が、受け取る人の段階で違って扱われうることは、概念ページ「[理解負債とは](comprehension-debt-term.html#cdt-gap-stages)」の表
 
 ### <span class="toc-sec"></span>暮らしに合わせたやり方が、あとに残る
 
-<a id="cd-life"></a>人は、その時々の暮らしに合わせて生き方を覚えます。周りの期待に応えることで、居場所を得たり、仕事を任せてもらえたりします。生活が変わると、そのやり方を続けることに苦しさが生まれることがあります。
+<a id="cd-life"></a>人は、その時々の暮らしに合わせて生き方を覚えます。生活が変わると、そのやり方を続けることに苦しさが生まれることがあります。負債の形に当てると、次のようになります。
 
-これを負債の形に当てると、先に受け取るのは、その暮らしで早く居場所を得られることです。あとに残るのは、暮らしが変わったときに、身につけたやり方を組み直す手間です。技術的負債が、製品を早く出す代わりに、無理のある作りを直す手間を残すのと同じ形です。
+- 先に受け取るもの：周りの期待に応えることで、早く居場所を得たり、仕事を任せてもらえたりする
+- あとに残るもの：暮らしが変わったときに、身につけたやり方を組み直す手間
 
-残り方は、二つありそうです。以前のやり方がそのまま残る場合と、一つのことに打ち込んで、別のことを後回しにした分が残る場合です。どちらも、本人が選ばなくても、暮らしの求めが変わることで差が開くことがあります。
+技術的負債が、製品を早く出す代わりに、無理のある作りを直す手間を残すのと同じ形です。
+
+### <span class="toc-sec"></span>残り方は、二つありそう
+
+- 以前のやり方が、そのまま残る
+- 一つのことに打ち込んで、別のことを後回しにした分が残る
+
+どちらも、本人が選ばなくても、暮らしの求めが変わることで差が開くことがあります。
 
 <details class="acc" id="理解しないまま超えると何が残るのか"><summary>以前のやり方が残ること</summary>
 
-<a id="cd-wilber"></a>返さないまま先へ進んだ差は、そのあと何として残るのでしょうか。思想家のケン・ウィルバーは、前のものを含みそこなうと病理になる、と書きました。理解しないまま超えたものは、消えずに残り、あとで別の形で表に出るのかもしれません。pjdhiro は、このページの負債の語に近いのは、発達の固着だと見ています。
-
-章の頭の問いに、ここで戻ります。返し方の道を、原典の文で一つずつ見ます。
+<a id="cd-wilber"></a>返さないまま先へ進んだ差は、そのあと何として残るのでしょうか。思想家のケン・ウィルバーは、前のものを含みそこなうと病理になる、と書きました。理解しないまま超えたものは、消えずに残り、あとで別の形で表に出るのかもしれません。pjdhiro は、ウィルバーのこの言い方を、精神分析の固着と退行の像に近いと見ています。そして、このページの負債という語に近いのは、発達の固着ではないか、と見ています（原典の文は「[負債の形を、技術・経営・心・理解に当てる](debt-shapes.html#自我の発達では)」）。
 
 <details><summary>詳しく — 後回しにしたものは、どう残り、どう返せるのか</summary>
 
 #### 何が残るのか
 
-章「[負債の形で見ると、何が見えるのか](#cd-three)」で見たように、自我の発達では、過去が消化されないまま残ることが、いろいろな名で言われてきました。次の表は、ウィルバーが文化の波について書いた記述と、理解負債と、自我の発達で残ったものを、同じ行に並べたものです。三つを一つの行に並べるのは、このページの読みです。
+ウィルバーが文化の波について書いた記述と、理解負債と、自我の発達で残ったものを、同じ行に並べます。この並べ方は、このページの読みです。
 
 <div class="tablefit ks-stack">
 
@@ -560,38 +680,39 @@ AI は、古い記録を探し、今の説明と照らし合わせる手間を�
 
 - どれも、超えたものは消えずに残り、圧のかかった場面で表に出る、という形に見えます
 - 後から正すことはできても、高くつく、という向きも近く見えます
-- 負債が積もることを、過去が消化されないまま残ることに、取り立てが圧のかかった場面で表に出ることを、前の段階へ戻ることに、重ねてみることもできそうです。この重ね方は、このページの読みです
-
-#### 負債の語に近いのは、発達の中で残ったものなのか
-
-pjdhiro は、ウィルバーのこの言い方を、精神分析の固着と退行の像に近いと見ています。そして、このページの負債という語に近いのは、発達の固着ではないか、と見ています。自我の発達で残ったものの原典の文は、章「[負債の形で見ると、何が見えるのか](#cd-three)」の表にあります。
+- 負債が積もることを、消化されないまま残ることに、取り立てを、前の段階へ戻ることに、重ねてみることもできそうです（このページの読み）
 
 #### 誰が享受し、誰が負担するのか
 
-仕事に打ち込んで、人に任せる力が育った年月を、会計と金融の図（[負債とは](debt.html#db-two-eyes)）に当ててみます。育った力を享受するのは、本人と、仕事の場の人たちです。後回しにした時間を負担するのは、身近な人たちと、のちの本人です。第五章「[その不利益は、誰が払ったのか](#cd-put)」の言い方で言えば、今の自分が先へ進む面を受け、未来の自分が返す面を受ける形に、身近な人へ移した分が重なります。この当て方は、このページの読みです。
+仕事に打ち込んで、人に任せる力が育った年月を、会計と金融の図（[負債とは](debt.html#db-two-eyes)）に当ててみます。この当て方は、このページの読みです。
+
+- 育った力を享受する人：本人と、仕事の場の人たち
+- 後回しにした時間を負担する人：身近な人たちと、のちの本人。今の自分が先へ進む面を受け、未来の自分が返す面を受ける形に、身近な人へ移した分が重なる（第五章「[その不利益は、誰が払ったのか](#cd-put)」）
 
 #### 返すとは、何をすることか
 
 原典には、いくつもの返し方が書かれています。
 
-- 触れ直して、組み込み直す：ウィルバーは、切り離した面を気づきへ戻し、中心の自己に組み込み直すことを、覆いを取る手法の狙いとして書いています。消化されないまま残った名残に、要るなら層ごとに触れ直し、感じ直して、止まっていた部分を、発達の歩みへ戻す、とも書いています
-- 安全を足場に、少しずつ進む：マズローは、安全だと感じられる子だけが、健やかに前へ育つ勇気を持てる、と書いています。手を貸す人は、前へ誘うだけでなく、退いて傷を癒やし、力を取り戻すことも尊重しなければならない、とも書いています
+- 触れ直して、組み込み直す：ウィルバーは、切り離した面を気づきへ戻し、中心の自己に組み込み直すことを、覆いを取る手法の狙いとして書いています。消化されないまま残った名残には、要るなら層ごとに触れ直し、感じ直します
+- 安全を足場に、少しずつ進む：マズローは、安全だと感じられる子だけが、健やかに前へ育つ勇気を持てる、と書いています。退いて傷を癒やし、力を取り戻すことも尊重しなければならない、とも書いています
 - 締め出した自分を受け入れる：ロジャーズは、それまで締め出してきた自分の部分を受け入れ、自分についての考えを作り直すことを書いています
 - 別の計画へ移る：ユングは、人生の午後を、午前の計画で生きることはできない、と書いています（参考：[表の元にした記述](#人生の時間の中でも同じ形の差は起きてきたか)）
 
 #### 身につけた力は、返すのに使えるのか
 
-クック＝グロイターは、前の段階に手が届き、場面と必要に応じて、その強みを選んで使えることを、後の段階の力のしるしと見ています。打ち込んだ年月に育った力も、そのように選んで使える力の一つになるのかもしれません。
+クック＝グロイターの書くことから、三つの手がかりが読めます。
 
-一方で、クック＝グロイターは、ふだん見落とす自分の振る舞いに触れられるのは、人との親密なやりとりの中だけで、人からの思いやりと、批判的なフィードバックの両方が要る、とも書いています。これは AI の前に書かれた文です。AI から助言を得られる今も、人との関わり方は、暮らしの中の人とのやりとりで育つ、とこのページは読みます。いつもより成熟していない守りに戻ったときには、それを一時の後戻りと気づき、自分を許して先へ進める人もいる、とも書いています。
+- 場面と必要に応じて、前の段階の強みを選んで使えることは、後の段階の力のしるしと見られている。打ち込んだ年月に育った力も、そう使えるのかもしれない
+- ふだん見落とす自分の振る舞いに触れられるのは、人との親密なやりとりの中だけで、思いやりと批判的なフィードバックの両方が要る。AI の前に書かれた文だが、人との関わり方は、今も人とのやりとりで育つ、とこのページは読む
+- いつもより成熟していない守りに戻ったとき、それを一時の後戻りと気づき、自分を許して先へ進める人もいる
 
-どれか一つが正しい返し方、というわけではなさそうです。どの道が合うかは、何を後回しにしてきたか、誰がそれを負担してきたかによっても、人それぞれに違うのかもしれません。
+どの道が合うかは、何を後回しにし、誰がそれを負担してきたかによって、人それぞれに違うのかもしれません。
 
 </details>
 
 <details><summary>詳しく — ウィルバーは、何と書いたのか</summary>
 
-ウィルバーがここで書いているのは、一人の人の発達というより、瞬間から瞬間への受け継ぎと、文化の波のことです。
+一人の人の発達というより、瞬間から瞬間への受け継ぎと、文化の波について書いた文です。
 
 - 前の瞬間の全体は、ある程度は超えられても、含まれなければならない。含まないと、今は自分の昨日を解離し、抑圧する
 - 含みそこなえば、病理になる
@@ -603,7 +724,7 @@ pjdhiro は、ウィルバーのこの言い方を、精神分析の固着と退
 
 <details><summary>出典</summary>
 
-出典：Wilber の Kosmos 三部作の第二巻（抜粋のときの仮の題〔working title〕は *Kosmic Karma and Creativity*。抜粋 C の頭の注に書かれている）の抜粋 A「An Integral Age at the Leading Edge」（出版社 Shambhala が運営した著者のサイト「Ken Wilber Online」に著者が出した抜粋。2006 年の Wayback の記録で確認。頁番号は無い）。含まないと解離と抑圧になる、は [Part I](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part1.cfm)（「it also must be included, or the present suffers a dissociation and repression of its own yesterday」）。さもなければ病理、は [Part IV の 1 頁](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part4-1.cfm)（「which the succeeding moment must include, on pain of pathology」）。ゆがんで出た波は、そのゆがんだ形のまま後に受け継がれる、と、後の波が前の病理を正すが代価が大きい、は [Part II](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part2.cfm)（「If a particular wave emerges in a deformed, warped, fragmented, or pathological fashion … then that unhealthy form will be inherited by the future」「subsequent waves can, to some extent, transcend and redress previous pathologies: but at what a cost!」）。Part I・II・IV は、瞬間から瞬間への受け継ぎと、文化の波についての段。[Part III の 2 頁](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part3-2.cfm)は、一人一人が段階を一から上ることに触れ、段階ごとに病理があるので、多くの段階を含む文化ほど病む仕方も多い、と書くが、段階ごとの病理の中身を論じた段ではない。表のナウア・カニンガムの書誌と引いた文は、章「[負債の形で見ると、何が見えるのか](#cd-three)」と[理解負債とは](comprehension-debt-term.html#cdt-naur)の出典にある／Wilber, K. (1984). [The developmental spectrum and psychopathology: Part I, Stages and types of pathology](https://www.atpweb.org/jtparchive/trps-16-84-01-075.pdf). *Journal of Transpersonal Psychology*, 16(1), 75–118（本文で確認。p.84 の「The lower self-stage is (barring fixation) released and negated, but the lower basic structure remains in existence as a necessary rung in the ladder of consciousness, and must therefore be integrated」、p.85 の「Morbid preservation, in other words, is nothing but fixation」「Morbid negation, on the other hand, is a differentiation or dis-identification from a component before it has been properly integrated, digested, and assimilated」）／Wilber, K. (1984). [The developmental spectrum and psychopathology: Part II, Treatment modalities](https://www.atpweb.org/jtparchive/trps-16-84-02-137.pdf). *Journal of Transpersonal Psychology*, 16(2), 137–166（本文で確認。p.139 の「The uncovering techniques are designed specifically to bring these unconscious aspects back into awareness, where they can be re-integrated with the central self」、p.153 の「One of the aims of psychotherapy in general is to re-contact and re-experience the particular undigested subphase residues, layer by layer if necessary」「to be released or "freed-up" to rejoin the ongoing march of structural organization and development」）／[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（本文で確認。p.5 の「We consider the trailing or secondary stage as a place people employ or fall back to under stress」、p.20 の「It is seen as a sign of later stage capacity if one has access to prior stages and can choose to employ their strengths depending on the context and the need of the situation」、p.68 の「Only the dynamic and intimate exchange with others makes it possible to get in touch with aspects of one's behavior one would otherwise tend to overlook」「One needs both the caring and the critical presence of others」、p.71 の「When they use less mature defenses, they may realize it as momentary fallback」「able to forgive themselves and move on」。頁は論文の刷りの頁）／Maslow (1956) "Defense and growth", *Merrill-Palmer Quarterly* 3(1):36–47（本文で確認。パブリックドメイン。[Internet Archive が走査した誌面](https://archive.org/details/sim_merrill-palmer-quarterly_fall-1956_3_1)。p.40 の「only a child who feels safe dares to grow forward healthily」「the ungratified safety needs will remain forever underground, always calling for satisfaction」、p.44 の「We must be quite ready, not only to beckon forward, but to respect retreat to lick wounds, to recover strength」）／Rogers (1946) の書誌と引いた文は、章「[負債の形で見ると、何が見えるのか](#cd-three)」の出典に、Jung「The Stages of Life」の書誌は、畳み「[仕事や人との関わりで、育つものとあとに残るもの](#人生の時間の中でも同じ形の差は起きてきたか)」の出典にあります。日本語は Claude の訳
+出典：Wilber の Kosmos 三部作の第二巻（抜粋のときの仮の題〔working title〕は *Kosmic Karma and Creativity*。抜粋 C の頭の注に書かれている）の抜粋 A「An Integral Age at the Leading Edge」（出版社 Shambhala が運営した著者のサイト「Ken Wilber Online」に著者が出した抜粋。2006 年の Wayback の記録で確認。頁番号は無い）。含まないと解離と抑圧になる、は [Part I](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part1.cfm)（「it also must be included, or the present suffers a dissociation and repression of its own yesterday」）。さもなければ病理、は [Part IV の 1 頁](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part4-1.cfm)（「which the succeeding moment must include, on pain of pathology」）。ゆがんで出た波は、そのゆがんだ形のまま後に受け継がれる、と、後の波が前の病理を正すが代価が大きい、は [Part II](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part2.cfm)（「If a particular wave emerges in a deformed, warped, fragmented, or pathological fashion … then that unhealthy form will be inherited by the future」「subsequent waves can, to some extent, transcend and redress previous pathologies: but at what a cost!」）。Part I・II・IV は、瞬間から瞬間への受け継ぎと、文化の波についての段。[Part III の 2 頁](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part3-2.cfm)は、一人一人が段階を一から上ることに触れ、段階ごとに病理があるので、多くの段階を含む文化ほど病む仕方も多い、と書くが、段階ごとの病理の中身を論じた段ではない。表のナウアの書誌と引いた文は、[理解負債とは](comprehension-debt-term.html#cdt-naur)の出典にある／Wilber, K. (1984). [The developmental spectrum and psychopathology: Part I, Stages and types of pathology](https://www.atpweb.org/jtparchive/trps-16-84-01-075.pdf). *Journal of Transpersonal Psychology*, 16(1), 75–118（本文で確認。p.84 の「The lower self-stage is (barring fixation) released and negated, but the lower basic structure remains in existence as a necessary rung in the ladder of consciousness, and must therefore be integrated」、p.85 の「Morbid preservation, in other words, is nothing but fixation」「Morbid negation, on the other hand, is a differentiation or dis-identification from a component before it has been properly integrated, digested, and assimilated」）／Wilber, K. (1984). [The developmental spectrum and psychopathology: Part II, Treatment modalities](https://www.atpweb.org/jtparchive/trps-16-84-02-137.pdf). *Journal of Transpersonal Psychology*, 16(2), 137–166（本文で確認。p.139 の「The uncovering techniques are designed specifically to bring these unconscious aspects back into awareness, where they can be re-integrated with the central self」、p.153 の「One of the aims of psychotherapy in general is to re-contact and re-experience the particular undigested subphase residues, layer by layer if necessary」「to be released or "freed-up" to rejoin the ongoing march of structural organization and development」）／[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（本文で確認。p.5 の「We consider the trailing or secondary stage as a place people employ or fall back to under stress」、p.20 の「It is seen as a sign of later stage capacity if one has access to prior stages and can choose to employ their strengths depending on the context and the need of the situation」、p.68 の「Only the dynamic and intimate exchange with others makes it possible to get in touch with aspects of one's behavior one would otherwise tend to overlook」「One needs both the caring and the critical presence of others」、p.71 の「When they use less mature defenses, they may realize it as momentary fallback」「able to forgive themselves and move on」。頁は論文の刷りの頁）／Maslow (1956) "Defense and growth", *Merrill-Palmer Quarterly* 3(1):36–47（本文で確認。パブリックドメイン。[Internet Archive が走査した誌面](https://archive.org/details/sim_merrill-palmer-quarterly_fall-1956_3_1)。p.40 の「only a child who feels safe dares to grow forward healthily」「the ungratified safety needs will remain forever underground, always calling for satisfaction」、p.44 の「We must be quite ready, not only to beckon forward, but to respect retreat to lick wounds, to recover strength」）／Rogers (1946) の書誌と引いた文は、「[負債の形を、技術・経営・心・理解に当てる](debt-shapes.html)」の出典に、Jung「The Stages of Life」の書誌は、畳み「[仕事や人との関わりで、育つものとあとに残るもの](#人生の時間の中でも同じ形の差は起きてきたか)」の出典にあります。日本語は Claude の訳
 
 </details>
 
@@ -637,17 +758,17 @@ pjdhiro は、ウィルバーのこの言い方を、精神分析の固着と退
 
 - 差が積もり、求めが変わったときに表に出る点は、ほかの負債と同じ形に見えます
 - 差を誰かの怠けとしてだけ見ると、見落とすものがあります
-- 先に受け取ったものは、社会への適応だ、と pjdhiro は見ています。ユングのペルソナもその一つで、ほかにもあるかもしれない、というのです。そう見ると、ここでも、先に受け取ったものに、あとで払う約束が残る、という負債の形がそろいます
+- 先に受け取ったものは、社会への適応だ、と pjdhiro は見ています。ユングのペルソナもその一つで、ほかにもあるかもしれない、というのです。そう見ると、負債の形がそろいます
 
 #### 科目は、プロジェクトでもあるのか
 
-pjdhiro は、この科目の一つ一つを、どれもプロジェクトとして見ています。親になることも、パートナーであることも、働くことも、多様な社会で生きることも、プロジェクトの対象に入ります。そう見ると、生活の求めと人の心との差は、プロジェクトが求めるものと、それを進める人の心との差としても読めるかもしれません（参考：[Love駆動開発と呼びたいもの](love-driven-dev.html)）。
+pjdhiro は、この科目の一つ一つを、どれもプロジェクトとして見ています。そう見ると、生活の求めと人の心との差は、プロジェクトが求めるものと、それを進める人の心との差としても読めるかもしれません（参考：[Love駆動開発と呼びたいもの](love-driven-dev.html)）。
 
 <details><summary>詳しく — キーガンの問いと、心の移り変わり、ピーターの話</summary>
 
 #### キーガンは、何を問うたのか
 
-pjdhiro は、キーガンが成人の発達について書いたことが、この問いに関わりそうだと見ていました。キーガンが 1994 年の本『In Over Our Heads』（頭まで水に浸かって、手に負えない、という意味の言い回し）で立てたのは、現代の大人の生活が、人に何を求めているか、という問いです。
+1994 年の本『In Over Our Heads』（頭まで水に浸かって、手に負えない、という意味の言い回し）で立てたのは、現代の大人の生活が、人に何を求めているか、という問いです。
 
 - 今の西洋の文化を一つの学校と見ると、親になること、パートナーであること、働くこと、多様になる社会で生きることは、ほとんどの大人が同時に取っている科目にあたる
 - キーガンはこれを、大人の生活の隠れたカリキュラムと呼んだ
@@ -662,7 +783,7 @@ pjdhiro は、キーガンが成人の発達について書いたことが、こ
 
 #### ピーターは、なぜ手に負えなくなったのか
 
-キーガンが例に挙げたピーターは、長く勤めた会社で、任されていた製品の線が独立した事業部になり、その長になって難しさに向き合います。キーガンは、それはピーターの学び方が悪かったからでも、足りなかったからでもない、と書いています。向き合う生活のカリキュラムが、質的に難しくなったからだ、というのです。
+ピーターは、長く勤めた会社で、任されていた製品の線が独立した事業部になり、その長になって難しさに向き合います。学び方が悪かったからでも、足りなかったからでもなく、生活のカリキュラムが質的に難しくなったからだ、とキーガンは書いています。
 
 </details>
 
@@ -676,7 +797,7 @@ pjdhiro は、キーガンが成人の発達について書いたことが、こ
 
 ### <span class="toc-sec"></span>打ち込んだ年月に、育つものと残るもの
 
-たとえば、仕事に打ち込んで、人に任せる力が育つことがあります。その年月に、身近な人と過ごす時間を後回しにしてきたことが、仕事を離れてから寂しさとして表れることもあります。一つのことに力を注いだ同じ年月に、育ったものと、あとに残ったものがあります。育ったものを誰が享受し、あとに残ったものを誰が負担するのか、と見ると、ここにも会計と金融の図の見方が当てはまりそうです。
+たとえば、仕事に打ち込んで、人に任せる力が育つことがあります。その年月に、身近な人と過ごす時間を後回しにしてきたことが、仕事を離れてから寂しさとして表れることもあります。育ったものを誰が享受し、あとに残ったものを誰が負担するのか、と見ると、ここにも会計と金融の図の見方が当てはまりそうです。
 
 <details class="acc" id="人生の時間の中でも同じ形の差は起きてきたか"><summary>仕事や人との関わりで、育つものとあとに残るもの</summary>
 
@@ -684,12 +805,12 @@ pjdhiro は、キーガンが成人の発達について書いたことが、こ
 
 #### 科目ごとに、二つの面はどう見えるのか
 
-負債の語でこの形を名指した先人は、まだ見つけられていません。ただ、科目ごとに、近い記述が心理学にも自我の発達段階の研究にもあります。負債の図で言えば、一つの科目への打ち込みは、上に開いた賭けと読めます。
+負債の語でこの形を名指した先人は、まだ見つけられていません。ただ、近い記述は、心理学にも自我の発達段階の研究にもあります。
 
 - 梃子の面：うまくいけば、打ち込んだ科目で育った力や作ったものが、ほかの科目の受け皿になる
 - 取り立ての面：後に回した科目の求めが、あとで別の形で表に出る
 
-次の表は、原典の記述を、科目ごとに二つの面に分けて並べたものです。表の振り分けは、このページの読みです。
+原典の記述を、科目ごとに二つの面に分けて並べます。振り分けは、このページの読みです。
 
 <div class="tablefit ks-stack">
 
@@ -703,12 +824,10 @@ pjdhiro は、キーガンが成人の発達について書いたことが、こ
 
 </div>
 
-表から言えること：
+表から言えること（このページの読み）：
 
-- どの科目でも、取り立ての面は、その科目が回っているあいだは見えにくく、ユングの言う人生の正午のころや、勤めの終わりのように圧のかかる場面で表に出るのかもしれません。固着が圧のかかる場面で表に出る形と、向きが近く見えます
-- 後半に表に出る差は、消すべき誤りとしてより、午前の計画から午後の計画へ移るところで起きる揺れとして見ることもできるのかもしれません
-
-この二つは、このページの読みです。
+- 取り立ての面は、その科目が回っているあいだは見えにくく、人生の正午のころや勤めの終わりのように、圧のかかる場面で表に出るのかもしれません。固着の形と、向きが近く見えます
+- 後半に表に出る差は、消すべき誤りというより、午前の計画から午後の計画へ移るところで起きる揺れとして見ることもできるのかもしれません
 
 #### 職業は、人生の負債で梃子を効かせているのか
 
@@ -718,37 +837,57 @@ pjdhiro は、職業の側からも見ています。
 - そう見ると、一つの科目で競争の優位を保てるのは、人生の負債で梃子を効かせているからでもある
 - この面を忘れると、過信や搾取に気づかないことが起きるのだろう
 
-仕事のつらさに応じて稼ぎに上乗せが付くことは、アダム・スミスが 1776 年の『国富論』で書いています。ただ、同じ節でスミスは、逆向きの職も挙げています。法のような名誉ある専門職は、稼ぎでは明らかに報われていないのに、志の高い人が押し寄せる。兵の給料は普通の労働者より低いのに、若者は危険を軽んじて志願する。人生を賭ける職でも、人が集まり、稼ぎが下がることがある、と読めます。
+仕事のつらさに応じて稼ぎに上乗せが付くことは、アダム・スミスが 1776 年の『国富論』で書いています。ただ、同じ節でスミスは、名誉や危険の軽視から人が集まり、稼ぎが低くなる逆向きの職（法の専門職・兵）も挙げています。
 
 <details><summary>詳しく — 表の元にした記述（クック＝グロイター・ウェア・エリクソン・ユング）</summary>
 
 ##### 働くこと
 
-働くことについては、自我の発達段階の研究者クック＝グロイターが、成果を上げることを重んじる段階の人を達成者と呼んでいます。達成者は、多くの仕事に優先順位を付け、効き目と効率のつり合いを取り、人に任せることもできる、と書いています。打ち込んだ科目で育つ力と読めます。同じ段階では、目標に届き、独立を保つことに多くの力が向かい、勤めの終わりや引退が近づくと、独立を手放すことが、自分を失うように感じられる、ともあります（参考：[自我の発達段階とは](developmental-stages.html)）。緩和ケアで最期の数週間に付き添ったブロニー・ウェアは、聞いた後悔の二つめに「あんなに働かなければよかった」を挙げ、看た男性の患者の全員から出た、と書いています。子どもの幼い時期と、伴侶と過ごす時間を逃した、というのです。これは一人の介護者の体験の記述で、数えた調査ではありません。
+- 梃子の面：自我の発達段階の研究者クック＝グロイターは、成果を上げることを重んじる段階の人（達成者）は、多くの仕事に優先順位を付け、効き目と効率のつり合いを取り、人に任せることもできる、と書いている（参考：[自我の発達段階とは](developmental-stages.html)）
+- 取り立ての面：同じ段階では、独立を保つことに多くの力が向かい、勤めの終わりや引退が近づくと、独立を手放すことが、自分を失うように感じられる、ともある
+- 取り立ての面：緩和ケアで最期の数週間に付き添ったブロニー・ウェアは、聞いた後悔の二つめに「あんなに働かなければよかった」を挙げた。看た男性の患者の全員から出て、子どもの幼い時期と、伴侶と過ごす時間を逃した、というものだった。一人の介護者の体験の記述で、数えた調査ではない
 
 ##### 親になること
 
-親になることに近いのは、エリク・エリクソンが 1950 年の本で書いた、生殖性と停滞の対です。生殖性は、次の世代を築き、導くことへの関心です。エリクソンは、その対象が、人によっては、それに代わる親のような責任の対象にもなる、と書いています。打ち込んだ仕事や作ったものが、次の世代への関心の受け皿になることもある、と読めます。それが実らないと、停滞と、人とのつながりの貧しさの感じが広がることがある、とも書いています。
+エリク・エリクソンが 1950 年の本で書いた、生殖性と停滞の対を当てました。生殖性は、次の世代を築き、導くことへの関心です。
+
+- 梃子の面：その対象は、人によっては、それに代わる親のような責任の対象にもなる。打ち込んだ仕事や作ったものが、次の世代への関心の受け皿になることもある、と読める
+- 取り立ての面：それが実らないと、停滞と、人とのつながりの貧しさの感じが広がることがある
 
 ##### パートナーであること
 
-パートナーであることには、エリクソンの記述を当てました。梃子の面には、エリクソンが次の生殖性の段の頭で書いた、身と心の出会いに自分を失える力が、生み出したものへの関心へと少しずつ広がる、という一文を当てました。パートナーとのあいだで育つ力が、親になる科目の受け皿になる、と読めます。
-
-取り立ての面には、エリクソンが同じ本で書いた、親密と孤立の対が近いと読めます。自分を失う怖れから、親しい友情のように身をゆだねる体験を避けると、深い孤立と、自分への没入に向かうことがある、というのです。同じ頁で、エリクソンはフロイトの「愛することと働くこと」に触れ、フロイトが言った働くことは、人が愛する力を失うほどには人を占めてしまわないものだ、と言い換えています。クック＝グロイターも、達成者の次の多元の段階で、慣習の考え方を超えて育つことが、とくに親密な関係の中で張りつめを生む、と書いています。配偶者や長い友人のように、いちばん近い味方だった人と、世界を違う目で見るようになると、両方に大きな苦しみが生まれうる、というのです。
+- 梃子の面：エリクソンは、身と心の出会いに自分を失える力が、生み出したものへの関心へと少しずつ広がる、と書いている。パートナーとのあいだで育つ力が、親になる科目の受け皿になる、と読める
+- 取り立ての面：同じ本の、親密と孤立の対が近い。自分を失う怖れから、親しい友情のように身をゆだねる体験を避けると、深い孤立と、自分への没入に向かうことがある。エリクソンは、フロイトの「愛することと働くこと」の働くことを、人が愛する力を失うほどには人を占めてしまわないものだ、と言い換えている
+- 取り立ての面：クック＝グロイターは、達成者の次の多元の段階で、慣習の考え方を超えて育つことが、とくに親密な関係の中で張りつめを生む、と書いている。いちばん近い味方だった人と、世界を違う目で見るようになると、両方に大きな苦しみが生まれうる
 
 <details><summary>寄り道 — 孤独は、数えた調査ではどう出ているか</summary>
 
-エリクソンの孤立のように、孤独は、この科目に出る形の一つと読めます。ただ、人数を数えた調査では、中年は孤独がむしろ低い時期として出ています。ドイツの 1 万 6 千人ほどの調査では、孤独の感じの山は 30 歳ごろと 60 歳ごろにあり、40 歳ごろは谷でした（ルーマンとホークリー 2016）。20 か国以上の 12 万 8 千人ほどを追った九つの調査を合わせた分析でも、孤独は若い大人から中年へ下がり、高齢で上がる U 字の形でした（グラハムほか 2024）。グラハムらは、中年では人とのつながりや役割が安定し、満ち足りてくるのかもしれない、と書いています。これは大人の全体をならした平均で、その役割の外にいる人は映していないのかもしれません。同じ分析では、離婚した人や伴侶を亡くした人は孤独が高く出ていますが、結婚したことのない人は、合わせた推定では差が出ていません。数えた調査からは、一つの科目に打ち込んだことが孤独を生む、とまでは言えません。
+人数を数えた調査では、中年は孤独がむしろ低い時期として出ています。
+
+- ドイツの 1 万 6 千人ほどの調査では、孤独の感じの山は 30 歳ごろと 60 歳ごろにあり、40 歳ごろは谷だった（ルーマンとホークリー 2016）
+- 20 か国以上の 12 万 8 千人ほどを追った九つの調査を合わせた分析でも、若い大人から中年へ下がり、高齢で上がる U 字の形だった。中年では人とのつながりや役割が安定し、満ち足りてくるのかもしれない、と著者は書いている（グラハムほか 2024）
+- 同じ分析では、離婚した人や伴侶を亡くした人は孤独が高く、結婚したことのない人は、合わせた推定では差が出ていない
+
+大人の全体をならした平均なので、その役割の外にいる人は映していないのかもしれません。一つの科目に打ち込んだことが孤独を生む、とまでは言えません。
 
 </details>
 
 ##### 多様な社会で生きること
 
-多様な社会で生きることに近いのは、クック＝グロイターの書く、成果を求める考え方の問い直しです。梃子の面には、達成者の段階で、目的も性質も違う集まりに、引き裂かれずに同時に属せるようになる、という記述を当てました。働くことで育つ力が、この科目の受け皿になる、と読めます。達成者の段階でも、成功とお金を追う暮らしから降りて、家族と穏やかな暮らしを選ぶ人はいます。ただ、それは好みの選び方にとどまり、成果を求める考え方の前提そのものを本気で問い直すのは、次の多元の段階だ、と書いています。その多元の段階の落ち込みの一つに、社会の求めに押されて、達成者の「ラットレース」に引き戻されることへの、現実的な恐れが挙がっています。ラットレースは、ネズミが回し車を走り続けるように、成果と稼ぎを追い続けて降りられない暮らしを指す言い回しです。
+どちらの面も、クック＝グロイターの記述です。
+
+- 梃子の面：達成者の段階では、目的も性質も違う集まりに、引き裂かれずに同時に属せるようになる。働くことで育つ力が、この科目の受け皿になる、と読める
+- 取り立ての面：多元の段階の落ち込みの一つに、社会の求めに押されて、達成者の「ラットレース」（成果と稼ぎを追い続けて降りられない暮らし）に引き戻されることへの、現実的な恐れが挙がっている
+
+達成者の段階でも、成功とお金を追う暮らしから降りて、家族と穏やかな暮らしを選ぶ人はいます。ただ、成果を求める考え方の前提そのものを本気で問い直すのは、次の多元の段階だ、と書いています。
 
 ##### 人生の午前と午後
 
-人生の時間の全体については、カール・ユングが、35 歳から 40 歳ごろに、心の大きな変化の準備が始まる、と書いています。人生の午前の意味は、一人一人が育ち、外の世界に根を張り、子を育てることにあり、それは自然の目的だ、とします。そのうえで、人生の午後を、午前の計画で生きることはできない、と書きました。午前の決まりを午後に持ち込む人は、魂の損傷でそれを支払うことになる、とも書いています。一方でユングは、午後には午後の意味があるはずだと書き、それは文化ではないか、と問うています。昔の部族では、老いた人が、決まりと文化の受け継ぎの守り手だった、ともあります。
+カール・ユングは、35 歳から 40 歳ごろに、心の大きな変化の準備が始まる、と書いています。
+
+- 午前の意味：一人一人が育ち、外の世界に根を張り、子を育てること。それは自然の目的だ、とする
+- 午後の意味：午後には午後の意味があるはずで、それは文化ではないか、と問う。昔の部族では、老いた人が、決まりと文化の受け継ぎの守り手だった
+- 移るとき：人生の午後を、午前の計画で生きることはできない。午前の決まりを午後に持ち込む人は、魂の損傷でそれを支払うことになる
 
 </details>
 
@@ -764,7 +903,15 @@ pjdhiro は、職業の側からも見ています。
 
 AI から助言を得られる今も、人との関わり方は日々の暮らしの中で育ちます。これまでに身につけた力を、後回しにしてきたことに使う。そこから、心の負債を少しずつ返せるのでしょうか。
 
-原典を見ると、返し方は一つではなさそうです。消化しないまま残したものに触れ直して組み込み直す、安全を足場に少しずつ前へ進む、前の段階の強みを選んで使う、人とのやりとりの中で自分の見落としに気づく、午前とは別の計画で午後を生きる、と、いくつもの道が書かれています。どの道を、いつ、どれだけ使うかは、人それぞれなのかもしれません。
+原典を見ると、返し方は一つではなさそうです。
+
+- 消化しないまま残したものに触れ直して、組み込み直す
+- 安全を足場に、少しずつ前へ進む
+- 前の段階の強みを選んで使う
+- 人とのやりとりの中で、自分の見落としに気づく
+- 午前とは別の計画で、午後を生きる
+
+どの道を、いつ、どれだけ使うかは、人それぞれなのかもしれません。
 
 ### <span class="toc-sec"></span>心の段階と、理解負債はどうつながるのか
 
@@ -784,7 +931,7 @@ AI から助言を得られる今も、人との関わり方は日々の暮ら�
 
 人は、周りに合わせたやり方で暮らしを回しています。そのやり方を続けるために、周りの速さに合わせて分かったことにしたり、遅れを見せないために確かめずに使ったりすることがあります。そうして理解を後回しにするなら、理解負債は、心の負債の取り立てを先へ延ばすための利払いとして負われるのかもしれません。
 
-本当に利払いのような形なのかを、ここまでの章で理解負債を負債として見た見方で、二つの負債に当ててみます。行に並べたのは、その章で使った見方です。欄に何を当てるかは、このページの読みです。利払いの行は、原典に当たったものではなく、このページの仮説です。
+本当に利払いのような形なのかを、ここまでの章で使った見方で、二つの負債に当ててみます。欄に何を当てるかは、このページの読みです。利払いの行は、原典に当たったものではなく、このページの仮説です。
 
 <div class="tablefit ks-stack">
 
@@ -803,13 +950,13 @@ AI から助言を得られる今も、人との関わり方は日々の暮ら�
 
 表から言えることは、次のとおりです。
 
-- 重なる所：先に受け取るのは、どちらも、今の場に早く合わせて進めることです。あとで払うのは、どちらも、確かめ直す手間や組み直す手間です。表に出るのは、どちらも、求めが変わる時や圧のかかる場面です
-- 仮説の芯：理解を後回しにする一つの行いが、心の負債の側では利払いに、理解負債の側では新しい借りに当たります。同じ行いが、二つの列に出ます
-- 重ならない所：ふつうの利払いは、払っても借りは増えません。ここでは、理解を後回しにする形で払うので、払うたびに理解負債が積もります。利息を、新しい借りで払う形に近く、利払いのたとえが合うのは、取り立てを先へ延ばす所までです
+- 重なる所：どちらも、今の場に早く合わせて進めることを先に受け取り、確かめ直す手間や組み直す手間をあとで払います。求めが変わる時や圧のかかる場面で表に出る所も同じです
+- 仮説の芯：理解を後回しにする一つの行いが、心の負債の側では利払いに、理解負債の側では新しい借りに当たります
+- 重ならない所：ふつうの利払いは、払っても借りは増えません。ここでは、払うたびに理解負債が積もるので、利息を新しい借りで払う形に近く、たとえが合うのは、取り立てを先へ延ばす所までです
 - 重ならない所：理解負債のすべてが利払いではありません。すぐ返すことを条件に、速さのために負う借り（カニンガム）は、心の負債と関わらずに負えます
 - 重ならない所：負担する人がずれることがあります。理解負債の損は、使う顧客や社会に移ることがあります。心の負債は、身近な人たちとのちの本人が負担します
 
-仮説のとおりなら、理解負債の満期が来たときに、利払いの道も絶たれます。そのとき、心の負債の取り立ても一緒に来るのかもしれません（[清算は、心に何を起こすのか](#cd-mind)）。表の原典の文は、章「[負債の形で見ると、何が見えるのか](#cd-three)」の表と出典、畳み「[キーガンが考えた大人の暮らしの課題](#発達の段階で同じ形の差は起きてきたか)」の出典にあります。
+仮説のとおりなら、理解負債の満期が来たときに、利払いの道も絶たれます。そのとき、心の負債の取り立ても一緒に来るのかもしれません（[清算は、心に何を起こすのか](#cd-mind)）。表の原典の文は、「[負債の形を、技術・経営・心・理解に当てる](debt-shapes.html)」の表と出典、畳み「[キーガンが考えた大人の暮らしの課題](#発達の段階で同じ形の差は起きてきたか)」の出典にあります。
 
 #### まだ確かめていないこと
 
@@ -846,11 +993,11 @@ AI から助言を得られる今も、人との関わり方は日々の暮ら�
 
 <!--OPEN-->
 
-<a id="cd-ai-evidence"></a>過去の道具は、差を広げることも、差に対処する助けになることもありました。AI はどちらに働くのでしょうか。まず、AI を使うと理解がどうなるかを測った研究を並べ、次に、同じ道具が差を生み、差への対処にも使われてきた昔の議論を見ます。
+<a id="cd-ai-evidence"></a>過去の道具は、差を広げることも、差に対処する助けになることもありました。AI はどちらに働くのでしょうか。
 
-### AI を使うと、理解はどうなるのか
+### <span class="toc-sec"></span>AI を使うと、理解はどうなるのか
 
-AI を使った人の理解や確かめ方を測った研究を並べます。どれも短い期間の、少ない人数の研究で、査読の前の論文も含みます。
+AI を使った人の理解や確かめ方を測った研究です。どれも短い期間の、少ない人数の研究で、査読の前の論文も含みます。
 
 <div class="tablefit ks-stack">
 
@@ -872,16 +1019,18 @@ AI を使った人の理解や確かめ方を測った研究を並べます。�
 
 </div>
 
-### 何で分かれるのか
+### <span class="toc-sec"></span>何で分かれるのか
 
-研究を並べると、結果は次の所で分かれて見えます。どの研究も、これを一度に示してはいません。分け方は、このページがしたことです。
+結果は、次の所で分かれて見えます。分け方は、このページがしたことで、どの研究も、これを一度に示してはいません。
 
 - 何を AI に渡すか：作業や答えを渡すと理解は下がり、説明や概念を聞く使い方では保たれた（シェンとタムキン・バスタニほか）
 - AI を疑うか：AI を信じるほど確かめなくなり、疑って問いを組み直す人は結果が良かった（リーほか・ペリーほか）。速くなったという感じは、測った時間と食い違った（ベッカーほか）
 - 道具の作り：答えを出さない作りや、教え方の知見で組んだ作りは、下がりを消したり、伸ばしたりした（バスタニほか・ケスティンほか・ワンほか）
 - もとの力：経験のある人や、事前の力が高い人ほど得をした（ナムほか・カゼミタバールほか）
 
-古いコードを、AI の説明で人が理解できるようになったかを直接測った研究には、まだ当たっていません。AI は古いコードに注釈を付けられ（ディッグスほか）、移す手間も減らしました（ジフチほか）。けれども、説明が出せることと、人が理解したことは別です。
+### <span class="toc-sec"></span>古いコードを、人は AI の説明で理解できるようになるのか
+
+直接測った研究には、まだ当たっていません。AI は古いコードに注釈を付けられ（ディッグスほか）、移す手間も減らしました（ジフチほか）。けれども、説明が出せることと、人が理解したことは別です。
 
 <details><summary>出典</summary>
 
@@ -889,7 +1038,7 @@ AI を使った人の理解や確かめ方を測った研究を並べます。�
 
 </details>
 
-### 昔の議論には、どんな対処の手がかりがあるのか
+### <span class="toc-sec"></span>昔の議論には、どんな対処の手がかりがあるのか
 
 向きの列は、それぞれの記述から、このページが読み取ったものです。
 
@@ -905,12 +1054,10 @@ AI を使った人の理解や確かめ方を測った研究を並べます。�
 
 #### 情報を濃くして返す使い方は、盾になるのか
 
-章「[社会が変わるたびに、同じ形の差は書かれてきたか](#cd-eras)」で見た、サイモンの原則（情報を処理する仕組みが注意を節約するのは、作り出すより多く吸い込むときだけ）を、AI に当ててみます。
+サイモンの原則（情報を処理する仕組みが注意を節約するのは、作り出すより多く吸い込むときだけ。[第三章の表](#cd-eras)）を、AI に当ててみます。この当てはめは Claude のものです。
 
 - 人が読める量より多くのコードや文章を作り出す使い方は、注意の求めを増やし、理解負債を積もらせる向きに働きそう
 - 読んだものを吸い込み、要る所へ濃くして返す使い方は、注意の求めを減らす向きに働きそう
-
-この当てはめは Claude のものです。
 
 <details><summary>詳しく — AI の説明は理論を持つ人の代わりになるのか、確かめる力はどこに残るのか</summary>
 
@@ -967,11 +1114,13 @@ Anthropic が自社のエンジニアと研究者を調べた報告は、監督�
 
 #### 差を生んだ道具は、その差への対処にも使われてきたのか
 
-<a id="cd-hoko"></a>差を嘆いた人が、同じ文書の中で、道具が益にも働くことや、道具による対処を書いている例が、過去にもあります。
+<a id="cd-hoko"></a>差を嘆いた人が、同じ文書の中で、道具が益にも働くことや、道具による対処を書いている例があります。
 
 - 文字：テウトは文字を記憶と知恵の薬として差し出し、王は、思い出させることの薬で、知恵の見かけを与える、と言い直した。同じ薬の語が、効くものと害になるものの両方を指す（上の畳み「道具が益にも害にもなる話」）
 - 研究の記録：ブッシュは、出版が記録を本当に使う力をはるかに越えて広がった、と書いた同じ節で、新しい強力な道具（光電管・写真・真空管・継電器など）が使われ始め、科学の記録の扱い方を変える兆しがある、と書いている
 - 情報の豊かさ：サイモンは、情報を処理する仕組みが注意の求めを減らすのは、作り出すより多く吸い込むときだけだ、と書いている（上の表）
+
+#### 矛と盾は、同じ能力を持つのか
 
 過去にもこうした例があるなら、AI も、差を広げる矛にも、差を埋める盾にも使えるかもしれない、と pjdhiro は見ています。この形を、pjdhiro は、矛と盾が同じ能力を持つ、と言います。同じ能力が矛にも盾にもなることは、過去と同じかもしれない、とも見ています。
 
@@ -993,17 +1142,53 @@ Anthropic が自社のエンジニアと研究者を調べた報告は、監督�
 
 <!--OPEN-->
 
-<a id="cd-settle"></a>文字や印刷で、知識を次の世代に渡しやすくなりました。よく確かめられた知識も、常識として通ってきた誤解も、どちらも引き継がれます。前の世代が享受した便利さのリスクを、あとの世代が負担している形だ、とこのページは読みます。この章でいう知識の負債は、根拠を確かめないまま受け継いで使ってきた知識と、その中に混じって常識として通ってきた誤解の両方を指します。清算の対象として見るのは、とくに後の誤解の方です。
+<a id="cd-settle"></a>文字や印刷で、知識を次の世代に渡しやすくなりました。よく確かめられた知識も、常識として通ってきた誤解も、どちらも引き継がれます。前の世代が享受した便利さのリスクを、あとの世代が負担している形だ、とこのページは読みます。
 
-pjdhiro は、AI が広がることで、数百年かけて積もった知識の負債に決着をつける時が来るかもしれないと見ています。このページで示したいのも、そうしたさまざまな理解負債の清算が AI によって行われることで、IT システムの保守の話ではなく、世界の知識の話だ、というのです。章「[社会が変わるたびに、同じ形の差は書かれてきたか](#cd-eras)」の表のように、カーライルは 1829 年に、人は手だけでなく、頭と心まで機械のようになった、と書きました。そのころから受け継いだ常識にも、確かめないまま積もったものがあるのかもしれません。
+### <span class="toc-sec"></span>この章でいう、知識の負債とは
 
-AI は、古い記録を探し、いまの説明と照らし合わせる助けになります。AI が作ったもっともらしい誤りも、広まりやすくなります。
+次の両方を指します。清算の対象として見るのは、とくに後の誤解の方です。
+
+- 根拠を確かめないまま、受け継いで使ってきた知識
+- その中に混じって、常識として通ってきた誤解
+
+### <span class="toc-sec"></span>積もった知識の負債に、決着をつける時が来るのか
+
+pjdhiro は、AI が広がることで、数百年かけて積もった知識の負債に決着をつける時が来るかもしれないと見ています。このページで示したいのも、そうしたさまざまな理解負債の清算が AI によって行われることで、IT システムの保守の話ではなく、世界の知識の話だ、というのです。
+
+カーライルは 1829 年に、人は手だけでなく、頭と心まで機械のようになった、と書きました（[第三章の表](#cd-eras)）。そのころから受け継いだ常識にも、確かめないまま積もったものがあるのかもしれません。
+
+### <span class="toc-sec"></span>AI は、照らす助けにも、誤りを広める側にもなる
+
+AI は、古い記録を探し、いまの説明と照らし合わせる助けになります。一方で、AI が作ったもっともらしい誤りも、広まりやすくなります。
 <!--UML:attr AI の働き | 古い記録と今の説明を照らす助け-->
 
-### 清算は、どこまで進むのか
+<a id="cd-crosscheck"></a>次の例を並べて、どちらの向きもありうることを見ます。例の選び方は、このページのものです。
 
-このページの材料で示せるのは、AI が古い記録と今の説明を照らし合わせる助けになる、というところまでです。清算がそこまで進むかは、pjdhiro の見方として置いています。
+- **照らし合わせて、誤りが分かった例。** コンスタンティヌスの寄進状は、8 世紀の半ばを過ぎたころに書かれたとされる文書で、15 世紀に、ロレンツォ・ヴァッラが偽りだと示した。ヴァッラは、言葉の使われ方が時代とともに変わることを手がかりにした（コールマン 1922）
+- **誤りを正す話が、誤りだった例。** ホウレンソウに鉄が多いと信じられたのは小数点の打ち間違いのせいだ、という話は、学術の文献でくり返し引かれてきた。引用を一つずつたどると、打ち間違いがあったという証拠は無かった（レクダル 2014）
+- **文献が、誤りを裏書きしている例。** 学び方の型（学習スタイル）に合わせて教えると成果が上がる、という考えは、くり返し試され、うまくいかないと示されてきた。それでも、医療の教育の論文 112 本の 91% は、学習スタイルが役に立つという前提で書かれていた（ニュートンほか 2021）
+
+初めの二つは、人が手間をかけて照らし合わせた例です。AI がその手間を小さくすれば、同じことをしやすくなるかもしれません。けれども、三つめのように、頼る文献の多くが誤りを裏書きしていれば、AI も、その誤りを引き継ぐのかもしれません。
+
+### <span class="toc-sec"></span>AI と話すと、思い込みは弱まるのか
+
+<a id="cd-ai-dialogue"></a>陰謀論を信じる 2,190 人を、信じる根拠について AI（GPT-4 Turbo）と話す人と、別の話題で AI と話す人に分けて比べた研究があります。根拠について話した人では、信じる度合いが約 20% 下がり、2 か月後も戻っていませんでした（コステロほか 2024）。
+
+- この AI は、陰謀論を信じないように説得せよ、と指示されていた。著者は、歯止めが無ければ、AI が疑わしい考えを信じ込ませることも十分にありうる、と書いている
+- 測ったのは、一人ひとりの信じる度合い。常識や制度が改まるかは、測っていない
+
+<details><summary>出典</summary>
+
+出典：Coleman 訳『The Treatise of Lorenzo Valla on the Donation of Constantine』Yale University Press, 1922 の訳者の序（[Project Gutenberg #70092](https://www.gutenberg.org/ebooks/70092)。本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/7/0/0/9/70092/70092-0.txt) の写しで確認。「written probably not long after the middle of the eighth century」「he used effectively the method of studying the usage of words in the variations of their meaning and application」。序は、クザーヌスが約 7 年先に同じ論点の一部を書いていた、とも述べる）／Rekdal「Academic urban legends」*Social Studies of Science* 44(4), 2014, pp.638–654（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4232290/)で本文を確認。「there is no evidence indicating that the decimal point error ever occurred」）／Newton ほか「The Learning Styles Neuromyth Is Still Thriving in Medical Education」*Frontiers in Human Neuroscience* 15, 2021, 708540（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8385406/)で本文を確認。「91% of 112 recent research papers published on Learning Styles are based upon the premise that Learning Styles are a useful approach to education」「This has been tested repeatedly and been shown not to work」）／Costello ほか「Durably reducing conspiracy beliefs through dialogues with AI」*Science* 385(6714), 2024, [eadq1814](https://doi.org/10.1126/science.adq1814)（ペンシルベニア大学ウォートン校が置いた[著者稿](https://marketing.wharton.upenn.edu/wp-content/uploads/2024/08/David-Rand-Paper_Durably-reducing-conspiracy-beliefs-through-dialogues-with-AI-Full-manuscript-RR-Science-Preprint-1.pdf)で本文を確認。「engaged 2,190 conspiracy believers in personalized evidence-based dialogues with GPT-4 Turbo. The intervention reduced conspiracy belief by ~20%. The effect remained 2 months later」「Absent appropriate guardrails, however, it is entirely possible that such models could also convince people to adopt epistemically suspect beliefs」）。日本語は Claude の訳
+
+</details>
+
+### <span class="toc-sec"></span>清算は、どこまで進むのか
+
+このページの材料で示せるのは、AI が古い記録と今の説明を照らし合わせる助けになることと、AI との対話で一人の思い込みが弱まった研究があることまでです。清算が、常識の土台まで進むかは、pjdhiro の見方として置いています。
 <!--UML:constraint 清算が常識の土台まで進むことを、このページの材料で示せたと読まない-->
+
+### <span class="toc-sec"></span>常識を壊すほどのことも、起きるのか
 
 古い常識が揺らいで初めて、どれほど深くその常識に頼っていたかが見えてくるのかもしれません。
 
@@ -1022,7 +1207,7 @@ pjdhiro は、その清算は、神は死んだ、のようなことが起きる
 | 向き | 何をするか | このページの材料 | 土台 |
 |---|---|---|---|
 | 返して終える | 貸し借りを差し引いて、決まりをつける | 書き直して返す（カニンガム）。組織を作り直して返す（ブランク）。理解が要る部分だけを AI に説明させて作り直す（オスマニが紹介した Claude Code のチームのやり方。章「[AI は、差を広げるのか、埋めるのか](#cd-ai-evidence)」） | 今のまま残る |
-| 畳んで引き取らせる | 続けられなくなったものを畳み、残りを引き取らせる | 払えなければ、債権者がすぐに会社を引き取る（マートン。章「[負債の形で見ると、何が見えるのか](#cd-three)」） | 今のまま残る |
+| 畳んで引き取らせる | 続けられなくなったものを畳み、残りを引き取らせる | 払えなければ、債権者がすぐに会社を引き取る（マートン。「[負債の形を、技術・経営・心・理解に当てる](debt-shapes.html#収まらない所)」） | 今のまま残る |
 | 土台ごと替わる | 負債が乗っていた土台そのものが替わり、返す相手も、返す仕方も、今のままでは残らない | 神への信が退くと、その信の上に建っていた道徳も崩れる。負い目から解かれることも、負い目が内へ閉じて返せなくなることもある（ニーチェ。下の節「[常識が壊れることもあるのか](#常識が壊れることもあるのか)」） | 替わる |
 
 </div>
@@ -1114,33 +1299,65 @@ pjdhiro は、その清算は、神は死んだ、のようなことが起きる
 
 </details>
 
-<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>清算には、返す・畳む・土台ごと替わる、の三つの形がありえます。このページの材料で言えるのは、AI が古い記録と今の説明を照らし合わせる助けになる所までです。常識の土台ごと替わるかもしれない、というのは pjdhiro の見方です。</p>
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>清算には、返す・畳む・土台ごと替わる、の三つの形がありえます。このページの材料で言えるのは、AI が古い記録と今の説明を照らし合わせる助けになり、AI との対話で一人の思い込みが弱まった研究もある、という所までです。AI が誤りを引き継ぐこともありえます。常識の土台ごと替わるかもしれない、というのは pjdhiro の見方です。</p>
 
 ## 今回も、同じことが起きるのか
 
 <!--OPEN-->
 
-<a id="cd-coping"></a><a id="いま開いている差をどう扱えるのか"></a>過去には、理解されないまま使われた技術の差が、害が出てから止められたり、埋まらないまま使い続けられたりしてきました。今回も、同じことが起きるのでしょうか。まず、ここまでの章に出た対処を、どの負債の、どの範囲に効くかで並べ、そのあとで、これから何が起きるかを見ます。
+<a id="cd-coping"></a><a id="いま開いている差をどう扱えるのか"></a>前の章では、AI は、古い記録と今の説明を照らし合わせる助けになる、というところまでを見ました。差が見つかれば、今回は、過去と違う終わり方をするのでしょうか。ここまでの章で見えたことを、今に当てて見ます。
 
-🚧 工事中です。今回も同じことが起きるのか、という問いの答えは、まだ書けていません。
+### 過去と同じになりそうなのは、どこか
 
+「今に当てると」の欄は、このページの読みです。
 
-### ここまでに出た対処は、どの負債の、どこまでに効くのか
+<div class="tablefit cols-2 ks-stack">
 
-<a id="cd-coping-map"></a>負債は悪い面だけではない、とここまで見てきました。これまでの章には、返し方や扱い方も書かれています。どれも、原典が特定の負債と場面について書いたものです。
+| 過去に見えたこと | 今に当てると |
+|---|---|
+| 仕組みが分からないまま使われた（[第四章](#cd-past)） | AI も、大きなモデルの仕組みが分かりきらないまま使われている（[第四章](#cd-past)の機械学習の行）。AI が書いたものも、理解しないまま受け取られうる（[第一章](#cd-term)） |
+| 害が出てからの規制や、期限、作り直しで扱われた例が多い（[第四章](#cd-past)） | 今回も、害が出てから止めることになるかもしれない |
+| 払ったのは、やり方を決める場から遠い人が多い（[第五章](#cd-who-paid)） | 後任・利用者・社会が払うことになるかもしれない |
+| 差が分かっても、それだけでは止まらなかった（[第六章](#cd-why-not-stop)） | 目先の得も、先へ進みたい心（[第七章](#cd-why)）も、無くなりそうにない |
 
-- 技術的負債：すぐに書き直して返すことを条件に、少し負うと、開発が速まる。返さないと、ずれたコードに使う時間が利息になる。場面は、最初のコードを出荷するとき（カニンガム 1992。章「[負債の形で見ると、何が見えるのか](#cd-three)」）
-- マネジメントの負債・組織の負債：一つの職に二人を置く例では、一人に決める難しい決定で、まとめて払う（ホロウィッツ 2012）。組織を作り直して返す（ブランク 2015）。どちらも、新しい会社が大きくなる場面の話（章「[負債の形で見ると、何が見えるのか](#cd-three)」）
-- 会社の負債：決まった日に返せなければ、貸した側が会社を引き取って終わる。場面は、有限責任の会社が満期のある約束で借りるとき（マートン 1974。章「[負債の形で見ると、何が見えるのか](#cd-three)」）
-- 理解負債：手を入れる前に、理解する時間を払う（ゴーマン 2025）。理解が要る部分だけを AI に説明させて作り直す（オスマニ 2026 が紹介した、一つのチームのやり方）。場面は、どちらもコードを変えるとき。一方でナウア 1985 は、文書だけから理論を立て直すことは、厳密には不可能だと書いている（第十章の畳み「AI の説明は、理論を持つ人の代わりになるのか」）
-- 心の発達に残る負債：切り離した面に触れ直して組み込み直す（ウィルバー 1984）、締め出した自分を受け入れる（ロジャーズ 1946）、安全を足場に少しずつ進む（マズロー 1956）、人生の午後を、午前の計画で生きることはできない、と書く（ユング）。場面は、一人の人の心と人生（章「[一人の人生にも、同じ形の差は残るのか](#cd-life)」）
-- 情報と知識の差：昔の議論に書かれた手がかりは、章「[AI は、差を広げるのか、埋めるのか](#cd-ai-evidence)」の表に並べた（ソクラテス・エラスムス・サイモン）
+</div>
 
-ここからは、このページの読みです。上の対処は、どれも、その負債とその場面に向けて書かれています。知識の負債や、AI の時代の理解負債の全体にまで効くかは、まだ確かめていません。前の章「[AI は、何世代も積もった負債を清算するのか](#cd-settle)」の三つの向きに当てれば、技術・組織・理解負債の返し方は返して終える向きで、会社の負債の引き取りは畳む向きです。土台ごと替わる向きの対処は、ここには書かれていません。
+理解が追いつかないまま、使われ続けるものもありそうです。全身麻酔は、見つかって 170 年を超えても、仕組みが一つの標的に絞られていません。損を生まなかった例としてこのページが挙げたのは、ローマのコンクリートだけです（どちらも[第四章](#cd-past)）。今回も損を生まずに済む、と前もって当てにはできません。
+
+### 過去と違いうるのは、どこか
+
+- **速さ。** AI が差を広げる速さも、差に対処する力も、これまでより大きくなりそうです。どちらが先に育つかは、まだ分かりません
+- **見つけやすさ。** AI が書いたものの差は、見つけにくくなりました（[第一章](#cd-term)）。一方で、古い記録と今の説明を照らし合わせる手間が小さくなれば、積もった古い差は、見つかりやすくなるかもしれません（[第十一章](#cd-settle)）
+- **まだ言えないこと。** AI の説明で、人が古い差を理解できたかは、まだ測られていません（[第十章](#cd-ai-evidence)）
+
+### 見つかった差は、どうすれば改まるのか
+
+長く残った誤解の四つの例では、誤りが分かる材料が出ることと、改まることは別でした。改まるときには、人の動きがありました（[第四章](#cd-inherited)）。
+
+- 陸軍の脚気：陸軍大臣が、医務局を通さずに命じた
+- 乳児のうつぶせ寝：研究が重なり、公の呼びかけが始まった
+- 胃潰瘍：試験が積み重なり、専門家が合意する場があった
+- ハンセン病の強制隔離：厚生省で担当だった大谷藤郎が、廃止に大きな役割を果たした
+
+海軍の脚気のように、全部を理解する前に、比べて確かめて害を減らせた例もあります。何世代も前から積もった差も、見つける、比べて確かめる、決める立場の人がやり方や決まりを変える、という順で扱えるのかもしれません。この順は、このページの読みです。
+
+### 見つかった差を、認められるのか
+
+<a id="cd-admit"></a>差が見つかっても、それを認める人には、知られるおそれや恥が来るのかもしれません（[第八章](#cd-mind)）。陸軍の脚気では、食事が原因だと認めれば、軍の医務局の上の人たちは責めを負うことになった、と研究者は読んでいます（[第六章](#cd-know-not-enough)）。
+
+人が動くには、誤りを認めても、力や自尊、自分らしさを失わずに済む、と感じられることも要るのかもしれません。組織の研究者シャインは、それらを失うのではないかという不安を下げるものとして、心理的安全を書きました（1995 年）。このつなぎ方は、このページの読みです。
+
+参考：「[心理的安全性とは](psychological-safety.html)」の「[心理的安全の論は、不安と気まずさをどう書いてきたか](psychological-safety.html#心理的安全の論は不安と気まずさをどう書いてきたか)」
+
+<details><summary>出典</summary>
+
+出典：[Schein (1995)](https://hdl.handle.net/1721.1/2576) *Kurt Lewin's change theory in the field and in the classroom: Notes toward a model of managed learning*. MIT Sloan Working Paper 3821（学ぶ不安の中身と面目 p.4・心理的安全 pp.3–5）／[Schein (1995)](https://hdl.handle.net/1721.1/2581) *Organizational and managerial culture as a facilitator or inhibitor of organizational transformation*. MIT Sloan Working Paper 3831（心理的安全 pp.6–7）。どちらも本文で確認
+
+</details>
 
 ### これから、何が起きるのか
 
-AI が差を広げる速さも、差に対処する力も、これまでより大きくなりそうです。どちらが先に育つかは、まだ分かりません。差が開く場面と、差が埋まる場面が、同時に起きるのかもしれません。分からないまま使うなら、どこが自分の理解の外に積もっているかを、要るときに確かめ直せる力を残しておけるかが、問われるのかもしれません。
+差が開く場面と、差が埋まる場面が、同時に起きるのかもしれません。分からないまま使うなら、どこが自分の理解の外に積もっているかを、要るときに確かめ直せる力を残しておけるかが、問われるのかもしれません。
 
 pjdhiro は、対処の行き着く所について、次のように見ています。
 
@@ -1150,7 +1367,22 @@ pjdhiro は、対処の行き着く所について、次のように見ていま
 
 AI が理解負債を生むだけでなく、その解決にも使えるなら、その確かめ直しにも AI を使えることになりそうです。
 
-<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>🚧 工事中です。ページに出た対処は、どれも特定の負債と場面に向けて書かれたもので、いま開いている差の全体に効くかは、まだ分かりません。同じ AI が、差を広げる向きにも、埋める向きにも効きそうです。</p>
+<details><summary>詳しく — ここまでに出た対処は、どの負債の、どこまでに効くのか</summary>
+
+<a id="cd-coping-map"></a>負債は悪い面だけではない、とここまで見てきました。これまでの章には、返し方や扱い方も書かれています。どれも、原典が特定の負債と場面について書いたものです。
+
+- 技術的負債：すぐに書き直して返すことを条件に、少し負うと、開発が速まる。返さないと、ずれたコードに使う時間が利息になる。場面は、最初のコードを出荷するとき（カニンガム 1992。「[負債の形を、技術・経営・心・理解に当てる](debt-shapes.html#技術的負債では)」）
+- マネジメントの負債・組織の負債：一つの職に二人を置く例では、一人に決める難しい決定で、まとめて払う（ホロウィッツ 2012）。組織を作り直して返す（ブランク 2015）。どちらも、新しい会社が大きくなる場面の話（「[負債の形を、技術・経営・心・理解に当てる](debt-shapes.html#マネジメント組織の負債では)」）
+- 会社の負債：決まった日に返せなければ、貸した側が会社を引き取って終わる。場面は、有限責任の会社が満期のある約束で借りるとき（マートン 1974。「[負債の形を、技術・経営・心・理解に当てる](debt-shapes.html#収まらない所)」）
+- 理解負債：手を入れる前に、理解する時間を払う（ゴーマン 2025）。理解が要る部分だけを AI に説明させて作り直す（オスマニ 2026 が紹介した、一つのチームのやり方）。場面は、どちらもコードを変えるとき。一方でナウア 1985 は、文書だけから理論を立て直すことは、厳密には不可能だと書いている（第十章の畳み「AI の説明は、理論を持つ人の代わりになるのか」）
+- 心の発達に残る負債：切り離した面に触れ直して組み込み直す（ウィルバー 1984）、締め出した自分を受け入れる（ロジャーズ 1946）、安全を足場に少しずつ進む（マズロー 1956）、人生の午後を、午前の計画で生きることはできない、と書く（ユング）。場面は、一人の人の心と人生（章「[一人の人生にも、同じ形の差は残るのか](#cd-life)」）
+- 情報と知識の差：昔の議論に書かれた手がかりは、章「[AI は、差を広げるのか、埋めるのか](#cd-ai-evidence)」の表に並べた（ソクラテス・エラスムス・サイモン）
+
+ここからは、このページの読みです。上の対処は、どれも、その負債とその場面に向けて書かれています。知識の負債や、AI の時代の理解負債の全体にまで効くかは、まだ確かめていません。前の章「[AI は、何世代も積もった負債を清算するのか](#cd-settle)」の三つの向きに当てれば、技術・組織・理解負債の返し方は返して終える向きで、会社の負債の引き取りは畳む向きです。土台ごと替わる向きの対処は、ここには書かれていません。
+
+</details>
+
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>同じことは、今回も起きるのかもしれません。使う速さが理解を追い越し、害が出てから止めたり、埋まらないまま使い続けたりする形です。違うのは、古い記録と今の説明を照らし合わせる手間が小さくなり、これまで見過ごされてきた差が見つかりやすくなることです。ただ、過去の例では、差が見つかっても、人が動いてやり方や決まりを変えるまで、そのまま続いていました。今回も、現場で確かめ直すことと、外からの歯止めが要りそうです。</p>
 
 <!--PART:結び-->
 
@@ -1158,11 +1390,14 @@ AI が理解負債を生むだけでなく、その解決にも使えるなら�
 
 <!--OPEN-->
 
-<a id="cd-lens"></a>題の問いへの今の答えは、清算は AI で起きるかもしれず、返して終えるだけでなく、常識の土台ごと替わることもありうる、です。副題の問いには、人は先へ進みたいから負債を負い、負ったから恐れる、と pjdhiro は見ています。章ごとの今の答えと、それぞれが清算にどう効くかは、冒頭の[地図](#cd-map)の表で一覧できます。
+<a id="cd-lens"></a>題の問いと、副題の問いへの、今の答えです。章ごとの今の答えは、冒頭の[地図](#cd-map)の表で一覧できます。
+
+- 積もった理解負債は、AI で清算されるのか：清算は AI で起きるかもしれず、返して終えるだけでなく、常識の土台ごと替わることもありうる。ただ、過去の例では、理解が追いつくより、害が出てから止めた例が多かった（[第四章](#cd-past)）。AI がどちらに働くかも、使い方と道具の作りで分かれる（[第十章](#cd-ai-evidence)）。AI は差を見つける助けになるかもしれないが、やり方や決まりは、人が動いて変える、とこのページは読む（[第十二章](#cd-coping)）
+- 人は、なぜ負債を負ってまで進んできたのか：先へ進みたいから負債を負い、負ったから恐れる、と pjdhiro は見ている
 
 ### 二つの負債を、同じ問いで並べる
 
-本文の問いは、世界の知識の負債と、心の成長に残る負債（第九章）の両方に向けてきました。同じ三つの問いに、二つを並べて答えます。
+世界の知識の負債と、心の成長に残る負債（第九章）に、同じ三つの問いを当てます。
 
 <div class="tablefit ks-stack">
 
@@ -1190,9 +1425,7 @@ AI が理解負債を生むだけでなく、その解決にも使えるなら�
 <!--UML:assoc 心理的防衛機制 | 心は何を守り、何に固着するのか-->
 <!--UML:assoc 自我の発達段階 | 同じ言葉が、段階でどう違って受け取られるのか-->
 
-負債という一つの語から、どこまで見えるのかは、まだ問いのままです。
-
-残った問いは、下の「残っている問い」に置きました。
+負債という一つの語から、どこまで見えるのかは、まだ問いのままです。残った問いは、下の「残っている問い」に置きました。
 
 <details class="acc" id="保持論点"><summary>残っている問い</summary>
 

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/shelf-situation-analysis.html を直接編集しないでください。
+  正本:   knowledge/research/reader-shelves/READER-shelf-situation-analysis.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 並べたページの多くが工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  この文書は「現状分析のやり方を見るページ」です。モジュールの題と一行の説明を並べただけのページで、本文の主張はありません。一行の説明は、各ページの冒頭から Claude が書きました。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="map">
+    <meta name="pd-dita-type" content="pdGuideMap">
+    <meta name="pd-dita-note" content="読む：現状分析のやり方のページを並べ、一行の説明で案内する">
+    <meta name="robots" content="noindex">
+    <title>現状分析のやり方を見るページ | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/shelf-situation-analysis.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="物事や人の心のいまを見る、現状分析のやり方のページの並び。創造の現状分析フレームワーク（やり方）・心の現状分析手法（私の場合）。">
+    <meta property="og:title" content="現状分析のやり方を見るページ">
+    <meta property="og:description" content="物事や人の心のいまを見る、現状分析のやり方のページの並び。創造の現状分析フレームワーク（やり方）・心の現状分析手法（私の場合）。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/shelf-situation-analysis.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="現状分析のやり方を見るページ">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-24">
+    <meta property="article:modified_time" content="2026-12-24">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "headline": "現状分析のやり方を見るページ",
+          "description": "物事や人の心のいまを見る、現状分析のやり方のページの並び。創造の現状分析フレームワーク（やり方）・心の現状分析手法（私の場合）。",
+          "keywords": "現状分析, フレームワーク, やり方, 創造, 心, モジュール, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/shelf-situation-analysis.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/shelf-situation-analysis.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-24",
+          "dateModified": "2026-12-24",
+                    "about": [{"@type": "Thing", "name": "現状分析のやり方を見るページ"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方と問いの言葉"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「現状分析のやり方を見るページ」です。物事や人の心のいまを見る、現状分析のやり方のページの並び。創造の現状分析フレームワーク（やり方）・心の現状分析手法（私の場合）。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>モジュールを並べたページです。並べ方と一行の説明は AI（Claude Opus 5.6）が書いています。</b>最終更新：2026-12-24<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/reader-shelves/READER-shelf-situation-analysis.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>現状分析のやり方を見るページ <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="ssa-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が、物事や人の心のいまを見る、現状分析のやり方のページを並べ、どこから読むかを案内しています。</p>
+<p>骨格：物事のいまを五つの語で見るやり方から始め、人の心のいまを五つの見方で見るやり方へ進みます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>プロジェクトのいまを見るとき、物事の動きと、関わる人の心は、どうすれば見えるのでしょうか。</p>
+
+<p>このページは、現状分析のやり方のページの並びです。一つずつ、単独で読めます。</p>
+<p>SWOT や PESTEL などの、ほかの手法も含めた案内は、<a href="situation-analysis.html">プロジェクトの現状を、どう分析するか</a>にあります。</p>
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="現状分析のやり方" open><summary><h2 class="sec-h2">現状分析のやり方</h2></summary><div class="secbody">
+
+
+<ul>
+<li><a href="creation-framework-use.html">創造の現状分析フレームワーク（やり方）</a>（随時更新中）：目の前の物事を、五つの語（場・波・縁・渦・束）でどう見ればよいのでしょうか。</li>
+<li><a href="psyche-asis.html">心の現状分析手法（私の場合）</a>（随時更新中）：人の心のいまの状態を、pjdhiro はどう見ているのでしょうか。</li>
+</ul>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

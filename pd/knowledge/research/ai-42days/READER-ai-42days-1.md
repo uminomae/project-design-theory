@@ -1,8 +1,8 @@
-# AI と 42 日、「プロジェクトをデザインする方法」をデザインした事例
+# AI 協働 42 日の記録：「プロジェクトをデザインする方法」をデザインする
 
 
 
-<!--分類「AI 協働のやり方」のノート（カテゴリ 事例・42 日の事例 1／3・2026-12-18）。下書きは .cache/note-design（git に入らない）。本人の言葉は decisions.md の「出すと決めた本人の言葉」の「AI と 42 日の事例のノート」の行。新しい事実は足さない。初めて読者に出すかは pjdhiro が決める-->
+<!--分類「AI 協働のやり方」のノート（カテゴリ ログ・42 日 1／3・2026-12-18。12-20 に事例から移した）。下書きは .cache/note-design（git に入らない）。本人の言葉は decisions.md の「出すと決めた本人の言葉」の「AI と 42 日の記録のノート」の行。新しい事実は足さない。初めて読者に出すかは pjdhiro が決める-->
 
 <div class="reader-lead glow-card" id="ks-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の見方を、Claude がまとめ、pjdhiro が AI と 42 日でプロジェクトの進め方そのものを作った一例を、時期を追って紹介しています。</p>
@@ -11,14 +11,14 @@
 <p>骨格：前の半年の前提から始め、42 日を六つの時期に分けてフローの図に当て、ふつうの設計との違いと、論の言葉になっていない部品へ進みます。</p>
 </div>
 
-42 日の事例は、三つのノートに分けています。ほかの二つは、次のとおりです。
+AI 協働 42 日は、三つのノートに分けています。ほかの二つは、次のとおりです。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-42days-2.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI の弱点を使い、コアは自分で書く — AI と 42 日の事例から</span><span class="reader-linkcard__sub">理解負債への手当てと、AI の弱点を使い道に変えた六つのやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書く</span><span class="reader-linkcard__sub">理解負債への手当てと、AI の弱点を使い道に変えた六つのやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-42days-3.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 日の跡を、フローと視点で見直す — AI と 42 日の事例から</span><span class="reader-linkcard__sub">論の主張のテストと、フローの図・ほかの視点からの見直し。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直す</span><span class="reader-linkcard__sub">論の主張のテストと、フローの図・ほかの視点からの見直し。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html</span></span>
 </a>
 </div>
 
@@ -80,6 +80,10 @@ AI と 42 日、プロジェクトをデザインする方法そのものをデ�
 
 <figure class="glow-card reader-figure reader-figure--zoom" data-zoom data-zoom-title="下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した）"><img src="../assets/img/ai-42days-flow-main.svg" alt="プロジェクトデザインのフローの図を薄く敷き、この 42 日で当たるものを赤で書き込んだ図" loading="lazy"><figcaption>下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した）。赤の書き込みは Claude の読み。</figcaption></figure>
 
+<!--UML:instances 作るものと作り方-->
+
+<!--FIGURE:ai-42days-1-uml-->
+
 ## 0　前史：前提を定めた半年
 
 <!--OPEN-->
@@ -112,7 +116,7 @@ AI と 42 日、プロジェクトをデザインする方法そのものをデ�
 
 <!--OPEN-->
 
-中心の読み物は、ここまでにも名の出た「Love駆動開発と呼びたいもの」です（以下、Love駆動開発。英語の頭文字で LDD とも書きます）。pjdhiro のやり方を、何に動かされているか（駆動源）から見る見方としてまとめたものです。11 月 7〜8 日には、ほかのサイトの入口をこの読み物の筋に合わせ、読み物を問いと答えの形に組み直しました。
+中心の読み物は、ここまでにも名の出た「Love駆動開発と呼びたいもの」です（以下、Love駆動開発）。pjdhiro のやり方を、何に動かされているか（駆動源）から見る見方としてまとめたものです。11 月 7〜8 日には、ほかのサイトの入口をこの読み物の筋に合わせ、読み物を問いと答えの形に組み直しました。
 
 この読み物は、42 日で 619 回直されました。そのうち 355 回は、11 月 9〜23 日の 15 日に集まっています。フローで言えば、駆動源の Love を書く「実行」です。
 
@@ -120,7 +124,7 @@ AI と 42 日、プロジェクトをデザインする方法そのものをデ�
 
 Love駆動開発の読み物で何を書いたかを、pjdhiro は、こう振り返っています。
 
-<strong>pjdhiro の言葉：</strong>まずは私のやり方の記述で、ワールドの仕様のようなものを記述した。LDD で。物質や心など。<br>それに紐づく、さまざまなワード・概念を、ライブラリのように定義しなければならなかった。<!--出どころ:decisions 2026-12-18-->
+<strong>pjdhiro の言葉：</strong>まずは私のやり方の記述で、ワールドの仕様のようなものを記述した。Love駆動開発で。物質や心など。<br>それに紐づく、さまざまなワード・概念を、ライブラリのように定義しなければならなかった。<!--出どころ:decisions 2026-12-18-->
 
 <a href="../reader/love-driven-dev.html">読み物</a>の見出しを、何の記述かで分けると、次のようになります。
 
@@ -140,7 +144,7 @@ Love駆動開発の読み物で何を書いたかを、pjdhiro は、こう振�
 
 <details><summary>表：誤解を解く説明のページが生まれた日</summary>
 
-<table><tr><th>日</th><th>ページ・節</th></tr><tr><td>11-07</td><td><a href="../reader/developmental-stages.html">自我の発達段階とは</a>（前の repo から）</td></tr><tr><td>11-09</td><td>Love駆動開発の節「発達の段階で、何が脅威に見えるかが変わる」</td></tr><tr><td>11-22</td><td><a href="../reader/stages-defense.html">自我の発達段階と心理的防衛機制</a>・<a href="../reader/metacognition.html">メタ認知とは</a></td></tr><tr><td>12-02</td><td><a href="../reader/mind-state-words.html">心の状態で言葉はどう誤解されるのか</a></td></tr><tr><td>12-08</td><td><a href="../reader/knowledge-trust.html">知への信頼とは</a>・<a href="../reader/cognitive-surrender.html">認知の降伏とは</a></td></tr><tr><td>12-11</td><td><a href="../reader/trust.html">信頼とは</a></td></tr><tr><td>12-13</td><td><a href="../reader/business-words.html">事業の言葉は、どこで誤解されるか</a></td></tr><tr><td>12-17</td><td>Love駆動開発の節「段階によって、このやり方はどう読まれるか」</td></tr><tr><td>12-18</td><td><a href="../reader/intrinsic-motivation-misreadings.html">内発的動機の誤解を、欠けの駆動で解く</a></td></tr></table>
+<table><tr><th>日</th><th>ページ・節</th></tr><tr><td>11-07</td><td><a href="../reader/developmental-stages.html">自我の発達段階とは</a>（前の repo から）</td></tr><tr><td>11-09</td><td>Love駆動開発の節「発達の段階で、何が脅威に見えるかが変わる」</td></tr><tr><td>11-22</td><td><a href="../reader/stages-defense.html">自我の発達段階と心理的防衛機制を、海の像で読む</a>・<a href="../reader/metacognition.html">メタ認知とは</a></td></tr><tr><td>12-02</td><td><a href="../reader/mind-state-words.html">心の状態で言葉はどう誤解されるのか</a></td></tr><tr><td>12-08</td><td><a href="../reader/knowledge-trust.html">知への信頼とは</a>・<a href="../reader/cognitive-surrender.html">認知の降伏とは</a></td></tr><tr><td>12-11</td><td><a href="../reader/trust.html">信頼とは</a></td></tr><tr><td>12-13</td><td><a href="../reader/business-words.html">事業の言葉は、どこで誤解されるか</a></td></tr><tr><td>12-17</td><td>Love駆動開発の節「段階によって、このやり方はどう読まれるか」</td></tr><tr><td>12-18</td><td><a href="../reader/intrinsic-motivation-misreadings.html">内発的動機の誤解を、欠けの駆動で解く</a></td></tr></table>
 
 </details>
 
@@ -188,7 +192,7 @@ Love駆動開発を書くことから、中心の読み物と、そこで使う�
 
 12 月 10〜13 日の 4 日には、「<a href="../reader/psyche-asis.html">心の現状分析手法（私の場合）</a>」のページを 238 回直しました。フローの図で言えば、このページは、「自分」の心の側について「現状を分析する」所に当たります。このページは、2 章で引いた「頭脳による記号処理だけではないことも説明しなければならなかった」の続きでもあります。pjdhiro は、こう話しています。
 
-<strong>pjdhiro の言葉：</strong>そのために、私のやり方を、心の現状分析という形で、Love駆動コミュニケーションのようなものを記述した。LDD の情報処理の認知・心理面。<!--出どころ:decisions 2026-12-18-->
+<strong>pjdhiro の言葉：</strong>そのために、私のやり方を、心の現状分析という形で、Love駆動コミュニケーションのようなものを記述した。Love駆動開発の情報処理の認知・心理面。<!--出どころ:decisions 2026-12-18-->
 
 ページの側にも、その跡があります。ページは、この手法を Love駆動のコミュニケーションと見る、と書いています。思考は、身体や心の信号が先に処理された上で動いている、とも書きます。これを通信の層にたとえ、思考をいちばん上の層に置いています。
 
@@ -196,7 +200,7 @@ Love駆動開発を書くことから、中心の読み物と、そこで使う�
 
 12 月 14〜17 日には、ページそのものに種類を付けました。種類は、プログラムの部品にたとえています。たとえば、概念ページの種類は、2 章で見た「ライブラリ」です。UML の図では、概念ページの一枚を、一つのクラス（ものの型）として描きます。手順を書くページ（サイトでの種類の名は「やり方」）は、クラスの操作に当たります。
 
-各ページに、UML でどのクラスや操作に当たるかの印を置きました。その印をもとに、「UML で見る」と「C4 で見る」のページで、サイトの組み立てを図にしました。C4 は、システムを大きい所から順に描く図の書き方です。
+各ページに、UML でどのクラスや操作に当たるかの印を置きました。その印をもとに、「このサイトを、UML で読む」と「このサイトを、C4 モデルで読む」のページで、サイトの組み立てを図にしました。C4 は、システムを大きい所から順に描く図の書き方です。
 
 UML の語は、git の記録では 12 月 14 日に初めて出ます。けれども、プログラムの語で自分のやり方を書くことは、その前からありました。Love駆動開発の読み物の最初の版（11 月 7 日）は、pjdhiro がそれまでの一年の作業を、自分というアプリのリファクタリングにたとえている、と書いています。名前を付け、関数を切り分け、モジュールにしていくと、構造がはっきりしていった、という話です。同じ版は、pjdhiro が Love駆動開発をテストコードにもたとえている、とも書いています。
 
@@ -218,7 +222,7 @@ UML の語は、git の記録では 12 月 14 日に初めて出ます。けれ�
 
 心の現状分析が書けたあと、pjdhiro は、それを UML で書けるかを試しました。
 
-<strong>pjdhiro の言葉：</strong>それができたので、環境適応も含む総論としての LDD、そのうちのコミュニケーション部分である感情処理も含む信号処理としての情報処理系を、UML で記述できないかと試した。<!--出どころ:decisions 2026-12-18-->
+<strong>pjdhiro の言葉：</strong>それができたので、環境適応も含む総論としての Love駆動開発、そのうちのコミュニケーション部分である感情処理も含む信号処理としての情報処理系を、UML で記述できないかと試した。<!--出どころ:decisions 2026-12-18-->
 
 その試みの記録は「このサイトを、クラスの集まりで書けるか」という題で、12 月 17 日の三つの試みが残っています。最初の試みの題材は、「<a href="../reader/emotional-processing.html">感情処理とは</a>」と「心の現状分析手法」です。感情処理を、情報処理の一種とする線（汎化）を引いています。
 
@@ -255,6 +259,8 @@ UML の語は、git の記録では 12 月 14 日に初めて出ます。けれ�
 <figure class="glow-card reader-figure reader-figure--zoom" data-zoom data-zoom-title="下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した）"><img src="../assets/img/ai-42days-flow-parts.svg" alt="プロジェクトデザインのフローの図を薄く敷き、作り方の部品を当たる作業の横に置いた図" loading="lazy"><figcaption>下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した）。部品の置き場は Claude の読み。Claude «AI» は、フローの図に無い部品なので、実行するの横に置いた。</figcaption></figure>
 
 42 日目に、作り方の部品は一枚の図に重なりました。
+
+<!--UML:until ふつうの設計との違い-->
 
 ## 7　ふつうの設計と、どこが違ったか
 
@@ -324,14 +330,14 @@ UML の語は、git の記録では 12 月 14 日に初めて出ます。けれ�
 
 <!--OPEN-->
 
-<a id="ks-links"></a>42 日の事例は、三つのノートに分けています。
+<a id="ks-links"></a>AI 協働 42 日は、三つのノートに分けています。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-42days-2.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI の弱点を使い、コアは自分で書く — AI と 42 日の事例から</span><span class="reader-linkcard__sub">理解負債への手当てと、AI の弱点を使い道に変えた六つのやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書く</span><span class="reader-linkcard__sub">理解負債への手当てと、AI の弱点を使い道に変えた六つのやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-42days-3.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 日の跡を、フローと視点で見直す — AI と 42 日の事例から</span><span class="reader-linkcard__sub">論の主張のテストと、フローの図・ほかの視点からの見直し。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直す</span><span class="reader-linkcard__sub">論の主張のテストと、フローの図・ほかの視点からの見直し。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html</span></span>
 </a>
 </div>
 
@@ -339,7 +345,7 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方 ノート集</span><span class="reader-linkcard__sub">AI 壁打ちほか、AI を使って調べたり考えたりするやり方のノートの一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方 ノート集</span><span class="reader-linkcard__sub">プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html</span></span>
 </a>
 </div>
 
@@ -353,12 +359,12 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 - [プロジェクトデザインのフロー — 自分から、作業を通って環境へ出る流れ](../reader/design-flow.html)
 - [Love駆動開発と呼びたいもの β](../reader/love-driven-dev.html)
 - [ナレッジタイプとは](../reader/knowledge-type.html)
-- [UML で見る：論の概念と、ファイルと使われ方](../reader/site-uml.html)
-- [C4 で見る：何が何に入り、どこで動くか](../reader/site-c4.html)
+- [このサイトを、UML で読む：論の概念と、ファイルと使われ方](../reader/site-uml.html)
+- [このサイトを、C4 モデルで読む：何が何に入り、どこで動くか](../reader/site-c4.html)
 - [このサイトの歩み：一つにまとめてからの一か月](site-history.html)
 - [このサイトの歩み：12 月 7 日から](site-history-2.html)
 - [自我の発達段階とは](../reader/developmental-stages.html)
-- [自我の発達段階と心理的防衛機制](../reader/stages-defense.html)
+- [自我の発達段階と心理的防衛機制を、海の像で読む](../reader/stages-defense.html)
 - [メタ認知とは](../reader/metacognition.html)
 - [心の状態で言葉はどう誤解されるのか](../reader/mind-state-words.html)
 - [知への信頼とは](../reader/knowledge-trust.html)

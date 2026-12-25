@@ -1,20 +1,14 @@
 import { toggles, breathConfig } from '../core/config.js';
 import { requestScroll } from './scroll-coordinator.js';
-import { pxFromViewportHeight } from '../nav/responsive.js';
 
 const DIVE_SCROLL_VH = 1.5;
 
 let _overlay;
 let _credit;
 let _controlGuide;
-let _scrollHintBottom;
-let _scrollHintTop;
 let _surfaceBtn;
 let _articlesSection;
-let _graphicSwitcher;
 let _devVersionInline;
-let _heroSpacer;
-let _topbar;
 
 let _cleanup = null;
 
@@ -24,25 +18,16 @@ export function initScrollUI() {
     _overlay = document.getElementById('overlay');
     _credit = document.getElementById('credit');
     _controlGuide = document.getElementById('control-guide');
-    _scrollHintBottom = document.getElementById('scroll-hint');
-    _scrollHintTop = document.getElementById('scroll-hint-top');
     _surfaceBtn = document.getElementById('surface-btn');
     _articlesSection = document.getElementById('articles-section');
-    _graphicSwitcher = document.getElementById('graphic-switcher');
     _devVersionInline = document.getElementById('dev-version-inline');
-    _heroSpacer = document.getElementById('hero-spacer');
-    _topbar = document.getElementById('kesson-topbar');
 
     if (_surfaceBtn) {
         _surfaceBtn.addEventListener('click', scrollToTop);
     }
-    if (_scrollHintTop) {
-        _scrollHintTop.addEventListener('click', scrollToTop);
-    }
 
     _cleanup = () => {
         if (_surfaceBtn) _surfaceBtn.removeEventListener('click', scrollToTop);
-        if (_scrollHintTop) _scrollHintTop.removeEventListener('click', scrollToTop);
     };
 }
 
@@ -59,25 +44,15 @@ export function refreshGuideLang() {
     // Guide text now follows the shared page-language data-i18n bindings.
 }
 
-function isNearBottom() {
-    const scrollBottom = window.scrollY + window.innerHeight;
-    const docHeight = document.documentElement.scrollHeight;
-    const nearBottomThresholdPx = pxFromViewportHeight(60, { minScale: 0.7, maxScale: 1.4 });
-    return (docHeight - scrollBottom) < nearBottomThresholdPx;
-}
-
 export function getScrollProgress() {
     const diveScrollPx = window.innerHeight * DIVE_SCROLL_VH;
     return Math.min(1, window.scrollY / diveScrollPx);
 }
 
 export function updateScrollUI(scrollProg, breathVal) {
-    const atTopThresholdPx = pxFromViewportHeight(20, { minScale: 0.7, maxScale: 1.4 });
-    const atTop = window.scrollY < atTopThresholdPx;
-    const atBottom = isNearBottom();
     const topFade = Math.max(0, 1 - scrollProg * 4);
 
-    updateOverlayFade(scrollProg, breathVal);
+    updateOverlayBreath(breathVal);
 
     if (_credit) {
         _credit.style.opacity = topFade;
@@ -87,28 +62,8 @@ export function updateScrollUI(scrollProg, breathVal) {
         _controlGuide.style.opacity = topFade;
     }
 
-    if (_graphicSwitcher) {
-        _graphicSwitcher.style.opacity = topFade;
-        _graphicSwitcher.style.pointerEvents = topFade < 0.1 ? 'none' : '';
-    }
-
     if (_devVersionInline) {
         _devVersionInline.style.opacity = topFade;
-    }
-
-    if (_scrollHintBottom) {
-        const showBottomHint = atTop && !atBottom;
-        _scrollHintBottom.classList.toggle('visible', showBottomHint);
-    }
-
-    if (_scrollHintTop) {
-        // 「▴ scroll」はヒーローの上だけで出す。本文（前置きの文・カード）がトップバーの下まで来たら消す（#63-5）
-        const showTop = !atTop && scrollProg > 0.15 && !isContentUnderTopHint();
-        if (showTop) {
-            _scrollHintTop.classList.add('visible');
-        } else {
-            _scrollHintTop.classList.remove('visible');
-        }
     }
 
     if (_surfaceBtn) {
@@ -118,14 +73,6 @@ export function updateScrollUI(scrollProg, breathVal) {
     }
 
     updateArticlesFocusability(scrollProg);
-}
-
-function isContentUnderTopHint() {
-    if (!_heroSpacer) return false;
-    const topbarBottom = _topbar ? _topbar.getBoundingClientRect().bottom : 0;
-    const hintHeight = _scrollHintTop ? _scrollHintTop.offsetHeight : 0;
-    // ヒーローの下端（＝本文の始まり）が「▴ scroll」の下端より上に来たら、本文と重なる
-    return _heroSpacer.getBoundingClientRect().bottom < topbarBottom + hintHeight + 24;
 }
 
 function updateArticlesFocusability(scrollProg) {
@@ -162,27 +109,21 @@ function updateArticlesFocusability(scrollProg) {
     });
 }
 
-function updateOverlayFade(scrollProg, breathVal) {
+// 左下の題の呼吸だけを描く。読み始めたら消すのは CSS（body.is-scrolled・shell-content.css）が HOME と同じ境で行う
+function updateOverlayBreath(breathVal) {
     if (!_overlay) return;
 
-    const scrollFade = Math.max(0, 1 - scrollProg * 3.3);
-
-    if (toggles.htmlBreath && scrollFade > 0) {
+    if (toggles.htmlBreath) {
         const opacity = breathConfig.htmlMinOpacity
             + breathVal * (breathConfig.htmlMaxOpacity - breathConfig.htmlMinOpacity);
         const blur = breathConfig.htmlMaxBlur * (1 - breathVal);
         const scale = breathConfig.htmlMinScale + breathVal * (1 - breathConfig.htmlMinScale);
-        _overlay.style.opacity = opacity * scrollFade;
+        _overlay.style.opacity = opacity;
         _overlay.style.filter = `blur(${blur}px)`;
         _overlay.style.transform = `scale(${scale})`;
-        _overlay.style.pointerEvents = '';
-    } else if (scrollFade > 0) {
-        _overlay.style.opacity = breathConfig.htmlMaxOpacity * scrollFade;
+    } else {
+        _overlay.style.opacity = breathConfig.htmlMaxOpacity;
         _overlay.style.filter = 'none';
         _overlay.style.transform = 'scale(1)';
-        _overlay.style.pointerEvents = '';
-    } else {
-        _overlay.style.opacity = '0';
-        _overlay.style.pointerEvents = 'none';
     }
 }

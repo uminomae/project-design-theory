@@ -1,94 +1,95 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 912" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 872" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
-<rect width="1200" height="912" fill="#ffffff"/>
-<rect x="410.0" y="110" width="380" height="180" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">意思決定</text>
-<rect x="410.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="485.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="485.0,70 485.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M477.0,94.0 L485.0,110 L493.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="495.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="410.0" y1="178" x2="790.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="428.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">辞書の定義：選択肢から一つを選ぶ</text>
-<text x="428.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">見る範囲：選ぶ一瞬から前と後・外へ</text>
-<text x="428.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">前の論：物差しや出発点として残る</text>
+<rect width="1440" height="872" fill="#ffffff"/>
+<rect x="650.0" y="110" width="380" height="180" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">意思決定</text>
+<rect x="650.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="725.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="725.0" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="725.0,70 725.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M717.0,94.0 L725.0,110 L733.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="735.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="650.0" y1="178" x2="1030.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<text x="668.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">辞書の定義 = 選択肢から一つを選ぶ</text>
+<text x="668.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">見る範囲 = 選ぶ一瞬から前と後・外へ</text>
+<text x="668.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">前の論 = 物差しや出発点として残る</text>
 <a class="uml-link" href="effectuation.html" aria-label="エフェクチュエーションのページへ"><title>エフェクチュエーションのページへ</title>
-<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="68" font-size="18" text-anchor="middle" fill="#0f172a">エフェクチュエーション</text>
-<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">サイモンから着想を得た論</text>
-<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="14" text-anchor="middle" fill="#0f172a">エフェクチュエーション</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 410.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">サイモンから着想を得た論</text>
+<polyline points="230,66.0 476,66.0 650.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="holding.html" aria-label="抱持のページへ"><title>抱持のページへ</title>
-<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">抱持</text>
-<text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">回せないとき、問いを持つ</text>
-<path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">抱持</text>
+<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,165.0 410.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
-<rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
-<text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">違和感と問いが向きの手がかり</text>
-<path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">回せないとき、問いを持つ</text>
+<polyline points="230,150.0 476,150.0 650.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
+<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
+<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,257.0 410.0,257.0" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">問題解決</text>
-<text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">«区別» 課題・目標・行為の設計</text>
-<polyline points="410.0,276 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M280.5,334.5 L270,349.0 L287.9,348.7" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="20" y="408" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="436" font-size="20" text-anchor="middle" fill="#0f172a">意味づけ</text>
-<text x="145" y="460" font-size="15" text-anchor="middle" fill="#334155">«区別» 混乱を減らす問い</text>
-<polyline points="410.0,276 270,441.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M274.3,423.6 L270,441.0 L286.5,434.0" fill="none" stroke="#334155" stroke-width="2"/>
-<polyline points="600,516 600.0,306.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,290 L608.0,306.0 L592.0,306.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="612" y="508" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 面</text>
-<line x1="12" y1="516" x2="1035.0" y2="516" stroke="#334155" stroke-width="2"/>
-<line x1="165.0" y1="516" x2="165.0" y2="550" stroke="#334155" stroke-width="2"/>
+<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">違和感と問いが向きの手がかり</text>
+<polyline points="230,234.0 476,234.0 650.0,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">問題解決</text>
+<text x="256" y="311.0" font-size="14" text-anchor="start" fill="#334155">«区別» 課題・目標・行為の設計</text>
+<polyline points="650.0,276 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<rect x="20" y="376" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">意味づけ</text>
+<text x="256" y="395.0" font-size="15" text-anchor="start" fill="#334155">«区別» 混乱を減らす問い</text>
+<polyline points="650.0,276 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="840,476 840.0,306.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,290 L848.0,306.0 L832.0,306.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="468" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 面</text>
+<line x1="12" y1="476" x2="1275.0" y2="476" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="476" x2="405.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#言い表し方で選ぶものが変わる" aria-label="「選ぶ」の章へ"><title>「選ぶ」の章へ</title>
-<rect x="35.0" y="550" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="165.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">選ぶ</text>
+<rect x="275.0" y="510" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">選ぶ</text>
 </a>
-<line x1="455.0" y1="516" x2="455.0" y2="550" stroke="#334155" stroke-width="2"/>
+<line x1="695.0" y1="476" x2="695.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#決めることをどう置き直すか" aria-label="「探して止める」の章へ"><title>「探して止める」の章へ</title>
-<rect x="325.0" y="550" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="455.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">探して止める</text>
+<rect x="565.0" y="510" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">探して止める</text>
 </a>
-<line x1="745.0" y1="516" x2="745.0" y2="550" stroke="#334155" stroke-width="2"/>
+<line x1="985.0" y1="476" x2="985.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#決めることをどう置き直すか" aria-label="「捉えて見積もる」の章へ"><title>「捉えて見積もる」の章へ</title>
-<rect x="615.0" y="550" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="745.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">捉えて見積もる</text>
+<rect x="855.0" y="510" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">捉えて見積もる</text>
 </a>
-<line x1="1035.0" y1="516" x2="1035.0" y2="550" stroke="#334155" stroke-width="2"/>
+<line x1="1275.0" y1="476" x2="1275.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#決めることをどう置き直すか" aria-label="「見分けて試す」の章へ"><title>「見分けて試す」の章へ</title>
-<rect x="905.0" y="550" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1035.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">見分けて試す</text>
+<rect x="1145.0" y="510" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">見分けて試す</text>
 </a>
-<line x1="12" y1="616" x2="1035.0" y2="616" stroke="#334155" stroke-width="2"/>
-<line x1="12" y1="516" x2="12" y2="616" stroke="#334155" stroke-width="2"/>
-<line x1="165.0" y1="616" x2="165.0" y2="650" stroke="#334155" stroke-width="2"/>
+<line x1="12" y1="576" x2="1275.0" y2="576" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="476" x2="12" y2="576" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="576" x2="405.0" y2="610" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#決めることをどう置き直すか" aria-label="「体と感情に支えられる」の章へ"><title>「体と感情に支えられる」の章へ</title>
-<rect x="35.0" y="650" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="165.0" y="685" font-size="17" text-anchor="middle" fill="#0f172a">体と感情に支えられる</text>
+<rect x="275.0" y="610" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="645" font-size="17" text-anchor="middle" fill="#0f172a">体と感情に支えられる</text>
 </a>
-<line x1="455.0" y1="616" x2="455.0" y2="650" stroke="#334155" stroke-width="2"/>
+<line x1="695.0" y1="576" x2="695.0" y2="610" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#決めることをどう置き直すか" aria-label="「組織から出てくる」の章へ"><title>「組織から出てくる」の章へ</title>
-<rect x="325.0" y="650" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="455.0" y="685" font-size="17" text-anchor="middle" fill="#0f172a">組織から出てくる</text>
+<rect x="565.0" y="610" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="645" font-size="17" text-anchor="middle" fill="#0f172a">組織から出てくる</text>
 </a>
-<line x1="745.0" y1="616" x2="745.0" y2="650" stroke="#334155" stroke-width="2"/>
+<line x1="985.0" y1="576" x2="985.0" y2="610" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#決めることをどう置き直すか" aria-label="「選ぶ前と外」の章へ"><title>「選ぶ前と外」の章へ</title>
-<rect x="615.0" y="650" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="745.0" y="685" font-size="17" text-anchor="middle" fill="#0f172a">選ぶ前と外</text>
+<rect x="855.0" y="610" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="645" font-size="17" text-anchor="middle" fill="#0f172a">選ぶ前と外</text>
 </a>
-<line x1="1035.0" y1="616" x2="1035.0" y2="650" stroke="#334155" stroke-width="2"/>
+<line x1="1275.0" y1="576" x2="1275.0" y2="610" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#決めることをどう置き直すか" aria-label="「仮案１（円と二つの軸）」の章へ"><title>「仮案１（円と二つの軸）」の章へ</title>
-<rect x="905.0" y="650" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1035.0" y="685" font-size="17" text-anchor="middle" fill="#0f172a">仮案１（円と二つの軸）</text>
+<rect x="1145.0" y="610" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="645" font-size="17" text-anchor="middle" fill="#0f172a">仮案１（円と二つの軸）</text>
 </a>
-<rect x="20" y="740" width="1160" height="152" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="774" font-size="17" text-anchor="start" fill="#0f172a">{語の指す範囲を、一つに決まると読まない}</text>
-<text x="36" y="806" font-size="17" text-anchor="start" fill="#0f172a">{最善の決め方があると読まない}</text>
-<text x="36" y="838" font-size="17" text-anchor="start" fill="#0f172a">{三つの模型を、排し合うものと読まない}</text>
-<text x="36" y="870" font-size="17" text-anchor="start" fill="#0f172a">{後の論が、前の論を消したと読まない}</text>
-<polyline points="790.0,270 1192,270 1192,816.0 1180,816.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 700H1408L1420 712V852H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 700V712H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="734" font-size="17" text-anchor="start" fill="#0f172a">{語の指す範囲を、一つに決まると読まない}</text>
+<text x="36" y="766" font-size="17" text-anchor="start" fill="#0f172a">{最善の決め方があると読まない}</text>
+<text x="36" y="798" font-size="17" text-anchor="start" fill="#0f172a">{三つの模型を、排し合うものと読まない}</text>
+<text x="36" y="830" font-size="17" text-anchor="start" fill="#0f172a">{後の論が、前の論を消したと読まない}</text>
+<polyline points="1030.0,270 1432,270 1432,776.0 1420,776.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>

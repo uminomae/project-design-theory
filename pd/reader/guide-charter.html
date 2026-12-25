@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/guide-charter.html を直接編集しないでください。
+  正本:   knowledge/research/similar-guides/READER-guide-charter.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  この文書は「総務省の「プロジェクト憲章の作成」に接続する — 四つのワークから、このサイトのページへ」のページです（工事中）。総務省の実践ガイド「プロジェクト憲章の作成」のワークごとに、続きを読めるこのサイトのページを並べた目次です。ゴール・ストーリー・互いへの期待・価値観のワークから、構想・信頼・価値・振り返りなどのページへつなぎます。対応は Claude の整理で、ガイドの持ち主が認めたものではありません。優劣の比べでもありません。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="map">
+    <meta name="pd-dita-type" content="pdCatalog">
+    <meta name="pd-dita-note" content="読む：「項目ごとのつなぎ先」の表が、ガイドの項目ごとにつなぎ先を並べる一覧。内側の topic：なし">
+    <meta name="robots" content="noindex">
+    <title>総務省の「プロジェクト憲章の作成」に接続する — 四つのワークから、このサイトのページへ | プロジェクトデザイン</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/guide-charter.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="総務省の実践ガイド「プロジェクト憲章の作成」のワークごとに、続きを読めるこのサイトのページを並べた目次です。ゴール・ストーリー・互いへの期待・価値観のワークから、構想・信頼・価値・振り返りなどのページへつなぎます。">
+    <meta property="og:title" content="総務省の「プロジェクト憲章の作成」に接続する — 四つのワークから、このサイトのページへ">
+    <meta property="og:description" content="総務省の実践ガイド「プロジェクト憲章の作成」のワークごとに、続きを読めるこのサイトのページを並べた目次です。ゴール・ストーリー・互いへの期待・価値観のワークから、構想・信頼・価値・振り返りなどのページへつなぎます。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/guide-charter.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="総務省の「プロジェクト憲章の作成」に接続する — 四つのワークから、このサイトのページへ">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-24">
+    <meta property="article:modified_time" content="2026-12-24">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "総務省の「プロジェクト憲章の作成」に接続する",
+          "description": "総務省の実践ガイド「プロジェクト憲章の作成」のワークごとに、続きを読めるこのサイトのページを並べた目次です。ゴール・ストーリー・互いへの期待・価値観のワークから、構想・信頼・価値・振り返りなどのページへつなぎます。",
+          "keywords": "プロジェクト憲章, 総務省, 実践ガイド, ワーク, 期待のすり合わせ, 価値観, ふりかえり, プロジェクトデザイン, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/guide-charter.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/guide-charter.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-24",
+          "dateModified": "2026-12-24",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "実践ガイド「プロジェクト憲章の作成」（総務省）"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。ページの向きと決め"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「総務省の「プロジェクト憲章の作成」に接続する — 四つのワークから、このサイトのページへ」のページです（工事中）。総務省の実践ガイド「プロジェクト憲章の作成」のワークごとに、続きを読めるこのサイトのページを並べた目次です。ゴール・ストーリー・互いへの期待・価値観のワークから、構想・信頼・価値・振り返りなどのページへつなぎます。使うとき：「プロジェクト憲章の作成」を使う人に、人の心に関わる項目の続きを読むページを案内するとき。しないこと：この対応をガイドの持ち主の見解として伝えること、ガイドの優劣を言うこと、つなぎ先の組み方を効き目の確かめられたものとして伝えること。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/similar-guides/READER-guide-charter.md">GitHub の原稿</a><br>
+                注記：まだ途中のページです。
+            </div>
+            <header class="reader-hero">
+                <h1>総務省の「プロジェクト憲章の作成」に接続する <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">四つのワークから、このサイトのページへ</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="gc-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が、総務省の実践ガイド「プロジェクト憲章の作成」のワークごとに、続きを読めるこのサイトのページを案内しています。</p>
+<p>骨格：憲章とは・四つのワーク・活用と、ガイドの並びのまま進みます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p>ユーザー向けガイドの項目のうち、人の心に関わるものを挙げます。ワークの手順と時間配分は、ガイドに任せます。ほかのガイドは「<a href="project-guides.html">プロジェクトを設計する人のためのガイド</a>」に並べています。</p>
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="項目ごとのつなぎ先" open><summary><h2 class="sec-h2">項目ごとのつなぎ先</h2></summary><div class="secbody">
+
+
+<p><a id="gc-map"></a></p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>領域</th>
+<th>ガイドの項目</th>
+<th>このサイトで読むページ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="領域">1 憲章とは</td>
+<td data-label="ガイドの項目"><strong>Why</strong><br>＜Why＞や＜価値観＞を共有する（p.8）</td>
+<td data-label="このサイトで読むページ"><a href="intrinsic-motivation.html">内発的動機とは</a></td>
+</tr>
+<tr>
+<td data-label="領域">2 ワークの進め方</td>
+<td data-label="ガイドの項目"><strong>準備</strong><br>意見を出しやすい環境（p.12）</td>
+<td data-label="このサイトで読むページ"><a href="psychological-safety.html">心理的安全性とは</a></td>
+</tr>
+<tr>
+<td data-label="領域">2 ワークの進め方</td>
+<td data-label="ガイドの項目"><strong>準備</strong><br>発散と収束を意識する（p.13）</td>
+<td data-label="このサイトで読むページ"><a href="creative-thinking.html">創造的思考とは</a></td>
+</tr>
+<tr>
+<td data-label="領域">2 ワークの進め方</td>
+<td data-label="ガイドの項目"><strong>ワーク 1</strong><br>プロジェクトのゴールを議論する（p.14）</td>
+<td data-label="このサイトで読むページ"><a href="kousou.html">構想とは</a><br><a href="situation-analysis.html">プロジェクトの現状を、どう分析するか</a></td>
+</tr>
+<tr>
+<td data-label="領域">2 ワークの進め方</td>
+<td data-label="ガイドの項目"><strong>ワーク 2</strong><br>プロジェクトストーリーを議論する（p.20）</td>
+<td data-label="このサイトで読むページ"><a href="plan.html">計画とは</a></td>
+</tr>
+<tr>
+<td data-label="領域">2 ワークの進め方</td>
+<td data-label="ガイドの項目"><strong>ワーク 3</strong><br>お互いへの期待を確認する（p.24）</td>
+<td data-label="このサイトで読むページ"><a href="trust.html">信頼とは</a><br><a href="mind-state-words.html">心の状態で言葉はどう誤解されるのか</a></td>
+</tr>
+<tr>
+<td data-label="領域">2 ワークの進め方</td>
+<td data-label="ガイドの項目"><strong>ワーク 4</strong><br>価値観をすり合わせる（p.30）</td>
+<td data-label="このサイトで読むページ"><a href="value.html">価値とは</a><br><a href="method-design.html#関わる人とどう合意するか">関わる人と、どう合意するか</a></td>
+</tr>
+<tr>
+<td data-label="領域">3 憲章の活用</td>
+<td data-label="ガイドの項目"><strong>活用</strong><br>会議とふりかえりで使う（p.35）</td>
+<td data-label="このサイトで読むページ"><a href="method-stages.html#振り返り">振り返り</a></td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</div></details><details class="sec" id="出典" open><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+
+
+<p><a id="gc-sources"></a></p>
+<ul>
+<li>総務省「<a href="https://www.soumu.go.jp/main_content/001068280.pdf">実践ガイド「プロジェクト憲章の作成」ユーザー向けガイド</a>」（2026 年 3 月。頁は刷りの番号。<a href="https://www.soumu.go.jp/main_sosiki/gyoukan/kanri/02gyokan01_04000510.html">掲載頁</a>）</li>
+</ul>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="method-design.html">プロジェクトの進め方をデザインする</a> ・
+                <a href="project-guides.html">プロジェクトを設計する人のためのガイド</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

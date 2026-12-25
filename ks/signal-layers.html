@@ -13,7 +13,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="pd-knowledge-place" content="src">
 <meta name="pd-knowledge-authorship" content="pjdhiro-view">
-<meta name="pd-knowledge-type" content="own-lib">
+<meta name="pd-knowledge-type" content="log">
 <meta name="pd-dita-type" content="pdSurvey">
 <meta name="pd-dita-note" content="pjdhiro：研究を五つの系に並べ、pjdhiro の八つの見方を当て、「当てて見えたこと」でまとめる。見方を当てて確かめる面は内側の pdInquiry">
 <meta name="pd-page-status" content="beta">
@@ -142,6 +142,7 @@
   <link rel="stylesheet" href="../src/styles/site-bar-shell.css" data-site-bar-style="site-bar-shell">
   <link rel="stylesheet" href="../src/styles/site-bar.css" data-site-bar-style="site-bar">
   <script type="module" src="../src/site-bar.js"></script>
+<link rel="stylesheet" href="../src/styles/uml-figure.css">
 </head>
 <body>
   <nav class="cs-top" aria-label="ページの移動">
@@ -153,7 +154,7 @@
     <article class="reading-article">
       <div class="reading-body" data-reading-lang="ja" lang="ja">
         <div class="draft-banner">
-          <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-18<br>
+          <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
           最終レビュー：まだ受けていません。<br>
           状態：<b>随時更新中（ベータ版）</b>です。<br>
           正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/ks/signal-layers.html">GitHub の原稿</a>
@@ -212,6 +213,7 @@
         <section class="reading-chapter" id="sl-each">
           <h2 class="reading-chapter-title">八つの見方を、五つの系に当てる<span class="reading-chapter-sub"> — 当たるところ、当たらないところ、こぼれるもの</span></h2>
           <p>当てたのは、pjdhiro がこれまでに言ってきた見方のうち、pjdhiro が選んだ八つです。言葉は言ったとおりに引きました。下の表は、見方ごとに、どの系に当たり、何が五つの系の外にこぼれたかをまとめたものです。畳みの中に、<span class="scale-tag">当たる</span><span class="scale-tag">当たらない</span><span class="scale-tag">こぼれる</span>の三つを書きました。</p>
+<!--UML:results 五つの系に当てた八つの見方 | どれかを選ぶためでなく、何でないかを切り取る視点として使う-->
           <table class="cs-table">
             <thead><tr><th>見方</th><th>当たる系</th><th>こぼれるもの</th></tr></thead>
             <tbody>
@@ -225,6 +227,40 @@
               <tr><td data-label="見方"><a href="#sl-h8">8 ずれの基準は、多種類ある</a></td><td data-label="当たる系">1〜5 に、それぞれ違う基準</td><td data-label="こぼれるもの">大きな時間の基準・向かう先にある基準</td></tr>
             </tbody>
           </table>
+<!--FIGURE:signal-layers-uml-->
+<figure class="uml-figure" id="fig-signal-layers-uml" data-zoom data-zoom-title="五つの系に当てた八つの見方の図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 426" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="五つの系に当てた八つの見方の図。読むときの制約は、どれかを選ぶためでなく、何でないかを切り取る視点として使うこと。確かめた場合は八つの見方で、それぞれ、当たる系とこぼれるものを見る。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<path d="M20,20 H546 L560,34 V96 H20 Z M546,20 V34 H560" fill="#fffbea" stroke="#334155" stroke-width="1.6"/>
+<text x="290.0" y="52" font-size="14" text-anchor="middle" fill="#0f172a">{どれかを選ぶためでなく、何でないかを切り取る視点として使う}</text>
+<text x="290.0" y="82" font-size="14" text-anchor="middle" fill="#64748b">読むときの制約</text>
+<path d="M560,58 H640" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="640" y="20" width="540" height="76" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="910.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
+<text x="910.0" y="76" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">五つの系に当てた八つの見方</text>
+<path d="M20,126 H546 L560,140 V236 H20 Z M546,126 V140 H560" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<text x="38" y="154" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">問いごとに見るもの（表の列）</text>
+<text x="38" y="184" font-size="15" text-anchor="start" fill="#0f172a">・当たる系</text>
+<text x="38" y="214" font-size="15" text-anchor="start" fill="#0f172a">・こぼれるもの</text>
+<path d="M560,146 H600 V78 H640" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M640,126 H1166 L1180,140 V402 H640 Z M1166,126 V140 H1180" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<path d="M910.0,96 V126" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="658" y="154" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">確かめた場合 8</text>
+<text x="1156" y="154" font-size="13" text-anchor="end" fill="#64748b">ページの表から</text>
+<text x="658.0" y="184" font-size="15" text-anchor="start" fill="#0f172a">・1 信号は、予測と誤差があるときに立つ</text>
+<text x="658.0" y="212" font-size="15" text-anchor="start" fill="#0f172a">・2 気づきと抱持は別</text>
+<text x="658.0" y="240" font-size="15" text-anchor="start" fill="#0f172a">・3 「無い」の報告に、持てなかった場合が混ざる</text>
+<text x="658.0" y="268" font-size="15" text-anchor="start" fill="#0f172a">・4 ゼロにする理由は、体の側と心の側</text>
+<text x="658.0" y="296" font-size="15" text-anchor="start" fill="#0f172a">・5 ゼロの場所で湧く信号を「何？」と思う</text>
+<text x="658.0" y="324" font-size="15" text-anchor="start" fill="#0f172a">・6 判断の手前で、感じてしまう</text>
+<text x="658.0" y="352" font-size="15" text-anchor="start" fill="#0f172a">・7 欠けは、落ちていく方向</text>
+<text x="658.0" y="380" font-size="15" text-anchor="start" fill="#0f172a">・8 ずれの基準は、多種類ある</text>
+</svg>
+<figcaption>読むときの制約と、確かめた八つの見方（見方ごとの表から描いた図）</figcaption>
+</figure>
+<details class="uml-figure-props"><summary>五つの系に当てた八つの見方の図のプロパティ</summary><ul><li>図の種類：UML のクラス図（約束に当てた結果。読むときの制約・見たもの・確かめた場合）</li><li>ページの種類（ナレッジタイプ）：記録（log）</li><li>確かめた約束：「五つの系に当てた八つの見方」</li><li>読むときの制約：「どれかを選ぶためでなく、何でないかを切り取る視点として使う」</li><li>見たもの：2 件</li><li>確かめた場合：「1 信号は、予測と誤差があるときに立つ」「2 気づきと抱持は別」「3 「無い」の報告に、持てなかった場合が混ざる」「4 ゼロにする理由は、体の側と心の側」「5 ゼロの場所で湧く信号を「何？」と思う」「6 判断の手前で、感じてしまう」「7 欠けは、落ちていく方向」「8 ずれの基準は、多種類ある」</li><li>読み取り元：results の印の一文（制約）・印のあとの表の 2 列目からの見出し（条件）・表の 1 列目（場合）</li><li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li></ul></details>
+<!--/FIGURE-->
+
 
           <details class="reading-details" id="sl-h1">
             <summary>1　信号は、予測と誤差があるときに立つ。それが気づきの部品</summary>
@@ -369,5 +405,6 @@
     </article>
   </main>
   <script type="module" src="../src/page-top.js"></script>
+<script src="../src/reader-peek.js" data-peek-mode="remote" defer></script>
 </body>
 </html>

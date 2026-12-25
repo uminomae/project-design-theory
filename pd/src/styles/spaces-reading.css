@@ -11,7 +11,8 @@
      --reading-link              リンク
      --reading-focus-outline     キーボードで選んだときの枠
      --reading-fold-text         記録の畳みの見出し
-   本文の地・枠・影は、ページの CSS に残す（ks は kesson-panel の地、as は白く透かした地）。 */
+   本文の地・枠・影は、ページの CSS に残す（ks は kesson-panel の地）。
+   as のように本文に .reading-article--pd を付けると、面・章題・畳み・本人の言葉のカードも pd の読み物の形になる（このファイルの終わり）。 */
 
 #reading-section {
   position: relative;
@@ -93,3 +94,89 @@ html[lang="en"] [data-reading-lang="ja"] { display: none !important; }
 html.lang-pending [data-lang-pending],
 html.lang-pending [data-i18n],
 html.lang-pending [data-ja][data-en] { visibility: hidden; }
+
+/* pd の読み物（reader-flow.css の .reader-wrap・details.sec の章題・details.acc・.reader-callout）と同じ形（2026-12-22）。
+   本文の .reading-article に .reading-article--pd を足したページだけに当たる。形はここで決め、ページは次の色だけを決める。
+     --reading-surface・--reading-border・--reading-shadow   本文の面
+     --reading-card・--reading-card-hover                    畳み・本人の言葉・記録のカードの地
+     --reading-heading                                       章題・畳みの見出し・カードの左の線
+     --reading-rule                                          章題の下の線 */
+.reading-article--pd {
+  --reading-pad: clamp(1.25rem, 4vw, 2.25rem);
+  max-width: 860px;
+  padding: var(--reading-pad);
+  border: 1px solid var(--reading-border);
+  border-radius: 16px;
+  box-shadow: var(--reading-shadow);
+  isolation: isolate;
+  overflow: clip;
+}
+/* 地とぼかしは、画面に貼り付く画面の高さの一枚に置く。縦に長い本文の全体に掛けると、動く背景の上で
+   描き込みが遅れた一瞬に背景が素のまま出る（reader-ldd-dark.css の読書欄と同じ組み方）。
+   下の余白は、字の位置を変えないように、上の詰めと章の間（gap）を打ち消す */
+.reading-article--pd::before {
+  content: "";
+  position: sticky;
+  top: 0;
+  z-index: -1;
+  flex: none;
+  height: 100lvh;
+  margin: calc(-1 * var(--reading-pad)) calc(-1 * var(--reading-pad)) calc(var(--reading-pad) - 2.25rem - 100lvh);
+  background: var(--reading-surface);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  pointer-events: none;
+}
+.reading-article--pd .reading-title,
+.reading-article--pd .reading-chapter-title { color: var(--reading-heading); }
+.reading-article--pd .reading-chapter-title {
+  font-weight: 600;
+  font-size: clamp(1.1rem, 3.4vw, 1.35rem);
+  line-height: 1.5;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--reading-rule);
+}
+.reading-article--pd .reading-chapter-sub { font-weight: 400; }
+.reading-article--pd .reading-quote {
+  padding: 14px 20px;
+  background: var(--reading-card);
+  border: 1px solid var(--reading-border);
+  border-left: 4px solid var(--reading-heading);
+  border-radius: 10px;
+}
+.reading-article--pd .reading-details {
+  padding: 0 20px 4px;
+  background: var(--reading-card);
+  border: 1px solid var(--reading-border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.reading-article--pd .reading-details > summary {
+  position: relative;
+  margin: 0 -20px;
+  padding: 14px 46px 14px 20px;
+  list-style: none;
+  color: var(--reading-heading);
+  font-weight: 700;
+  line-height: 1.6;
+}
+.reading-article--pd .reading-details[open] > summary { margin-bottom: .4rem; }
+.reading-article--pd .reading-details > summary::-webkit-details-marker { display: none; }
+.reading-article--pd .reading-details > summary::after {
+  content: "＋";
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--reading-sub);
+  font-weight: 400;
+  font-size: 1.1rem;
+}
+.reading-article--pd .reading-details[open] > summary::after { content: "−"; }
+.reading-article--pd .reading-details > summary:hover { background: var(--reading-card-hover); }
+/* 枠の外側の線は overflow で切れるので、内側に引く */
+.reading-article--pd .reading-details > summary:focus-visible { outline-offset: -3px; }
+@media (max-width: 600px) {
+  .reading-article--pd { --reading-pad: 16px; }
+  .reading-article--pd .reading-quote { padding: 12px 16px; }
+}

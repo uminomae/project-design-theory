@@ -6,6 +6,9 @@
 <meta name="pd-knowledge-place" content="src">
 <meta name="pd-knowledge-authorship" content="claude-request">
 <meta name="pd-knowledge-type" content="adapter">
+<meta name="pd-adapts-hub" content="感情を動かすもの">
+<meta name="pd-adapts-members" content="reader/emotion.html | 精神分析統合理論（新田信也） | 評価理論（シェラーら） | 感情を作る予測（リサ・フェルドマン・バレット）">
+<meta name="pd-adapts-ground" content="same-object | 新田信也の理論・評価理論・感情を作る予測は、同じ場面で感情を動かすものを、別の所から語っている">
 <meta name="pd-dita-type" content="concept">
 <meta name="pd-dita-note" content="読む：concept（動かす模型が主のページは二枚なので、型を足さず元の型。設計書 §6）：「3Dで考えてみる」「どんな動きを見ますか」で論者と言葉を選んで経路を再生する球と、その読み方。concept：「同じ不快から、別の方向へ」「同じ場面を、別の理論で見る」が論者ごとに説明する。reference：「理論の土台と参照先」。内側の topic：「同じ場面を、別の理論で見る」を内側の concept、「理論の土台と参照先」を内側の reference">
 <meta name="pd-page-status" content="draft">
@@ -33,6 +36,7 @@
 <link rel="stylesheet" href="../../src/styles/reader.css">
 <link rel="stylesheet" href="../../src/styles/reader-flow.css">
 <link rel="stylesheet" href="../../src/styles/emotion-sphere.css">
+<link rel="stylesheet" href="../../src/styles/uml-figure.css">
 </head>
 <body class="reader-flow emotion-sphere">
 <div class="top-bar" role="group" aria-label="サイト操作">
@@ -43,7 +47,7 @@
 <main id="content">
 <div class="reader-wrap">
 <div class="draft-banner">
-  <b>図と文は AI（Claude Opus 5.5 ほか）が書いています。</b>最終更新：2026-12-17<br>
+  <b>図と文は AI（Claude Opus 5.5 ほか）が書いています。</b>最終更新：2026-12-24<br>
   最終レビュー：まだ受けていません。<br>
   状態：🚧 <b>工事中</b>です。<br>
   正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/content/experiments/emotion-sphere.html">GitHub の原稿</a><br>
@@ -108,6 +112,7 @@
 </section>
 <section class="article-copy" id="theory-comparison" aria-labelledby="theory-heading">
   <h2 id="theory-heading">球に使っている論</h2>
+  <!--UML:interface 感情を動かすもの-->
   <p class="hint">球で経路を再生できる三つの論です。</p>
   <p>信頼している人から、自分の失敗を指摘された。胸が詰まり、言い返したくなる。相手は続けて「一緒に直そう」と言った。</p>
   <div id="theory-summaries">
@@ -131,6 +136,32 @@
     </section>
   </div>
 </section>
+<!--FIGURE:emotion-sphere-uml-->
+<figure class="uml-figure" id="fig-emotion-sphere-uml" data-zoom data-zoom-title="感情を動かすものと、三つの論の図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 402" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» 感情を動かすものの図。操作は「この場面では」。新田信也｜防衛と制御・評価理論（シェラーら）｜出来事をどう評価するか・リサ・フェルドマン・バレット｜感情を作る予測の三つが、点線と白い三角で、この約束を満たす。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="380" y="20" width="440" height="112" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
+<text x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">感情を動かすもの</text>
+<line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
+<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">この場面では()</text>
+<path d="M600.0,148 L600.0,310.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<path d="M540.0,230.0 L600.0,230.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="50.0" y="202" width="490.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="295.0" y="237" font-size="18" text-anchor="middle" fill="#0f172a">新田信也｜防衛と制御</text>
+<path d="M660.0,230.0 L600.0,230.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="202" width="490.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="905.0" y="237" font-size="18" text-anchor="middle" fill="#0f172a">評価理論（シェラーら）｜出来事をどう評価するか</text>
+<path d="M540.0,310.0 L600.0,310.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="50.0" y="282" width="490.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="295.0" y="317" font-size="18" text-anchor="middle" fill="#0f172a">リサ・フェルドマン・バレット｜感情を作る予測</text>
+<path d="M590.0,148 L600.0,132 L610.0,148 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="600.0" y="382" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、それぞれの見方の章</text>
+</svg>
+<figcaption>感情を動かすものという約束と、それを満たす三つの論（章から描いた図）</figcaption>
+</figure>
+<details class="uml-figure-props"><summary>感情を動かすものと、三つの論の図のプロパティ</summary><ul><li>図の種類：UML のクラス図（«interface» と、それを満たす Realization）</li><li>ページの種類（ナレッジタイプ）：アダプタ（adapter）</li><li>約束（«interface»）の名：「感情を動かすもの」</li><li>操作：「この場面では」</li><li>約束を満たすもの：「新田信也｜防衛と制御」「評価理論（シェラーら）｜出来事をどう評価するか」「リサ・フェルドマン・バレット｜感情を作る予測」</li><li>読み取り元：interface の印のあとの ### の章と、章ごとの表に共通の行</li><li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li></ul></details>
+<!--/FIGURE-->
 <section class="article-copy" aria-labelledby="trial-heading">
   <h2 id="trial-heading">いま試していること</h2>
   <dl class="trial-notes">
@@ -636,5 +667,6 @@ function draw(now){
 }
 requestAnimationFrame(draw);
 </script>
+<script src="../../src/reader-peek.js" data-peek-mode="remote" defer></script>
 </body>
 </html>

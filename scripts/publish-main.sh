@@ -68,6 +68,20 @@ if [ -n "$old" ]; then
   echo
 fi
 
+# LLM に伝えること（pjdhiro 2026-12-20・main へ送る前のレビューで毎回見る）。
+# 出る差で、読み物の題・説明文が変わったのに、LLM 向けの所（機械可読要約・申し送りの畳み・llms）が一緒に変わっていないものを出す。
+# 機械で見られるのは「一緒に変わったか」だけ。中身が伝わるかは、下の問いで読んで確かめる。
+echo "## LLM に伝えること（出る差で変わる読み物ごと。○ 一緒に変わる・— 変わらない）"
+# 表は scripts/check-leftovers.py（commit の前にも public-page-review.sh が同じものを index で出す）。
+python3 -I "$(dirname "$0")/check-leftovers.py" --range origin/main "$sha" --table
+llm_flag=$?
+if [ "$llm_flag" -ne 0 ] && [ "$llm_flag" -ne 3 ]; then echo "一緒に変わったかの表を作れなかった（終了コード $llm_flag）" >&2; exit 1; fi
+echo "  問い：直しで変わった見方・読み手・位置づけ・使い方が、LLM 向けの所（頭の LLM 向けの案内・機械可読要約・"
+echo "  「LLM への申し送り事項」の畳み・巻末の「AI がこのページを使うとき」・llms の行と問いの節）に入っているか。"
+echo "  いつ使うか・してはいけない使い方・何を返すかまで、文脈ゼロの LLM が読んで分かるか。開いて読む（docs/rules/structure.md「やり方の紹介のページ」）。"
+[ "$llm_flag" -eq 3 ] && echo "  ← の付いたページは、送る前に LLM 向けの所を直すか、直さなくてよい理由を報告に書く。" >&2
+echo
+
 echo "公開の判断を待っている別のセッションの変更が入っていれば、そのまま送らない。自分の commit だけを origin/main に載せた枝を"
 echo "bash scripts/pick-to-main.sh <枝> <commit>... で作り（worktree で枝を切り替えない）、その枝でもう一度これを走らせる"
 echo "（docs/rules/decisions.md・2026-11-09）。迷えば pjdhiro に聞く。"

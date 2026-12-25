@@ -5,7 +5,7 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
-  - 分類「AI 協働のやり方」のノート（カテゴリ AI 壁打ち・2026-12-14・付箋 i20261213180400sde）。検索に出す（随時更新中・ベータ版）。日本語版 ai-kabeuchi-self.html の英語版（Claude の訳・2026-12-14）。hreflang で結ぶ。llms.txt・llms-full.txt・sitemap.xml に置く
+  - 分類「AI 協働のやり方」のノート（カテゴリ AI 壁打ち・2026-12-14）。検索に出す（随時更新中・ベータ版）。日本語版 ai-kabeuchi-self.html の英語版（Claude の訳・2026-12-14）。hreflang で結ぶ。llms.txt・llms-full.txt・sitemap.xml に置く
   - やり方の紹介のページ（docs/rules/structure.md）。申し送りの正本は knowledge/research/method-pages/llm-handover.json
 -->
 <!--
@@ -62,7 +62,7 @@ This document is the English edition of "An AI Sounding Board for Self-Analysis:
     <meta name="twitter:description" content="One case of using an AI sounding board (AI kabeuchi) for self-analysis, in which Claude reread the repository and picked out what surprised it. The AI is used as a reading of the average person: one's own way of judging is written into a document, the AI predicts that judgment first, and where it misses is written down as the outline of oneself. The AI's words are kept from mixing into the person's words, the aim is to make oneself readable rather than to fix, the same misreading is stopped by a mechanism from the second time, and the line is drawn by the person. One case from pjdhiro's practice. English edition, translated by Claude.">
     <meta property="og:locale" content="en_US">
     <meta property="article:published_time" content="2026-12-14">
-    <meta property="article:modified_time" content="2026-12-19">
+    <meta property="article:modified_time" content="2026-12-22">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -82,7 +82,7 @@ This document is the English edition of "An AI Sounding Board for Self-Analysis:
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self-en.html",
           "inLanguage": "en",
           "datePublished": "2026-12-14",
-          "dateModified": "2026-12-19",
+          "dateModified": "2026-12-22",
           "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "AI sounding board"}, {"@type": "Thing", "name": "AI collaboration"}, {"@type": "Thing", "name": "Self-analysis"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
@@ -111,7 +111,7 @@ This document is the English edition of "An AI Sounding Board for Self-Analysis:
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>This article is researched and written by an AI (Claude Opus 5.5 and others), and translated from the Japanese original by Claude.</b> Last updated: 2026-12-19<br>
+                <b>This article is researched and written by an AI (Claude Opus 5.5 and others), and translated from the Japanese original by Claude.</b> Last updated: 2026-12-22<br>
                 Last review: none yet for this English edition.<br>
                 Status: <b>Updated over time (beta)</b>.<br>
                 Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-kabeuchi-self/READER-ai-kabeuchi-self-en.md">the English manuscript on GitHub</a><br>
@@ -122,11 +122,11 @@ This document is the English edition of "An AI Sounding Board for Self-Analysis:
                 <p class="reader-subtitle">Ways of collaborating with AI: using an AI sounding board to come to know yourself</p>
             </header>
             <article class="reader-article prose-block">
-<!--English edition of READER-ai-kabeuchi-self.md, translated by Claude (2026-12-14). The quoted cards are re-quoted from love-trajectory.html, via-vulnerability.html (Japanese only) and love-driven-dev-en.html, translated by Claude, and marked so.-->
-
 <div class="reader-lead glow-card" id="ks-gist"><span class="reader-lead__label">In short</span>
-<p>When you use an AI sounding board for self-analysis, what should you leave to the AI? In Japanese this is called AI kabeuchi, hitting a ball against a wall. This page is one case of pjdhiro using it to come to know oneself, written by Claude (an AI).</p>
-<p>Claude reread the repository that holds this site's manuscripts and rules, and picked out what surprised it. The biggest surprise was that the AI is used less as a clever advisor than as a reading of the average person.</p>
+<p>This page is Claude's summary of pjdhiro's view, made by rereading the repository, and introduces pjdhiro's way of using an AI sounding board to come to know oneself, centred on what surprised Claude.</p>
+<p>Question: In self-analysis with an AI sounding board, what should you have the AI do, and how should you treat its answers?</p>
+<p>Answer for now: Have the AI predict your judgment first, and write down where it misses as marks of where you depart from most people's reading.</p>
+<p>Outline: The page starts from the form Claude first pictured, goes through using the AI as a reading of the average person, writing the prediction and keeping the misses, keeping the words apart and stopping errors with a mechanism, and goes on to how the person changed.</p>
 </div>
 
 <p>If you were looking for how to use an AI sounding board to research and to come to know things, there is another note.</p>
@@ -279,7 +279,7 @@ When you use an AI sounding board for self-analysis, what do you have the AI do,
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/psyche-asis-en.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Method for Analyzing the Current State of the Mind (in My Case)</span><span class="reader-linkcard__sub">Initializing, merging, matching, splitting into factors, modeling. pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">People Side of Current State Analysis: Five Views of the Mind</span><span class="reader-linkcard__sub">Initializing, merging, matching, splitting into factors, modeling. pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
 </a>
 </div>
 
@@ -294,7 +294,7 @@ When you use an AI sounding board for self-analysis, what do you have the AI do,
 
 <p><a id="ks-limits"></a>From here on is what Claude read from this site's material.</p>
 <ul>
-<li><strong>It takes time</strong>: pjdhiro writes that it took about five years before practicing the method for analyzing the current state of the mind helped in making decisions ("<a href="../reader/psyche-asis-en.html#pa-train">A Method for Analyzing the Current State of the Mind</a>"). The document of ways of judging, too, is grown a little in each round of work.</li>
+<li><strong>It takes time</strong>: pjdhiro writes that it took about five years before practicing the method for analyzing the current state of the mind helped in making decisions ("<a href="../reader/psyche-asis-en.html#pa-train">People Side of Current State Analysis</a>"). The document of ways of judging, too, is grown a little in each round of work.</li>
 <li><strong>Keep predictions and misses where they can be read later</strong>: unless the prediction is written first and the misses are written down, there is nothing to compare. In pjdhiro's case, changes to the documents remain in the git history, and the course of the year can also be traced through blog posts.</li>
 <li><strong>It relies on the baseline being close to the average</strong>: the use rests on the AI's first reading being close to most people's reading. With another AI, or a model from another time, the way it misses may change.</li>
 <li><strong>Keep the deciding on the person's side</strong>: the AI's answers and outside measures are clues for reading yourself. What to keep or drop and how to read yourself are decided by the person.</li>
@@ -370,7 +370,7 @@ When you use an AI sounding board for self-analysis, what do you have the AI do,
 </a>
 <a class="reader-linkcard glow-link" href="../reader/psyche-asis-en.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Method for Analyzing the Current State of the Mind (in My Case)</span><span class="reader-linkcard__sub">Five ways of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">People Side of Current State Analysis: Five Views of the Mind</span><span class="reader-linkcard__sub">Five ways of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-collab-en.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/ai-collab-en.png" alt="" width="1200" height="630" loading="lazy">
@@ -382,11 +382,12 @@ When you use an AI sounding board for self-analysis, what do you have the AI do,
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab-en.html?cat=ai-kabeuchi">
 <img class="reader-linkcard__thumb" src="../assets/ogp/shelf-ai-collab-en.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Ways of Collaborating with AI: A Collection of Notes</span><span class="reader-linkcard__sub">A list of notes on using AI as a sounding board and more. Filter by category, search by words, and sort.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html?cat=ai-kabeuchi</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Ways of Collaborating with AI: A Collection of Notes</span><span class="reader-linkcard__sub">Notes on how pjdhiro and an AI (Claude) have worked together in the project of building the site for the theory of project design. Filter by category, search by words, and sort.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html?cat=ai-kabeuchi</span></span>
 </a>
 </div>
 </div></details>
             </article>
+            <nav class="reader-trail" aria-label="This series"><p class="reader-trail__row"><span class="reader-trail__label">This series</span><a class="reader-trail__up" href="shelf-ai-collab-en.html">Ways of Collaborating with AI: A Collection of Notes</a><a class="reader-trail__prev" rel="prev" href="ai-kabeuchi-en.html">← Previous：An AI Sounding Board for Research</a></p></nav>
             <footer class="reader-footer">
                 <a href="ai-kabeuchi-self.html" hreflang="ja" lang="ja">Japanese original</a> ・
                 <a href="../index.html?lang=en">Project Design Theory</a> ・

@@ -14,35 +14,32 @@
 <p class="fig-title"><b>野中の言葉を使うときの問いの図</b> <a class="info-i" href="#fig-nonaka-complement-uml-props" aria-label="野中の言葉を使うときの問いの図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-nonaka-complement-uml" data-zoom data-zoom-title="野中の言葉を使うときの問いの図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 316" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="野中の言葉を使うときの問いの図。使う前の制約は「悪い所を探すことでなく、言葉の足りない所を見つけて補う」。問いごとに見るものは二つ：何を見るか・物差しにした章。確かめる場合は 8 つの問い：言葉に歯止めがあるか・分ける段があるか・誰の段階で読まれるか・出典と同じ向きか・条件が書かれているか・問題に仕組みで答えているか・分けることに値打ちがあるか・誰に心地よいか。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 314" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="野中の言葉を使うときの問いの図。使う前の制約は「悪い所を探すことでなく、言葉の足りない所を見つけて補う」。問いごとに見るものは二つ：何を見るか・物差しにした章。確かめる場合は 8 つの問い：言葉に歯止めがあるか・分ける段があるか・誰の段階で読まれるか・出典と同じ向きか・条件が書かれているか・問題に仕組みで答えているか・分けることに値打ちがあるか・誰に心地よいか。">
 <rect width="100%" height="100%" fill="#ffffff"/>
-<rect x="20" y="20" width="560" height="70" rx="6" fill="#fffbea" stroke="#334155" stroke-width="2"/>
-<text x="300" y="50" font-size="17" text-anchor="middle" fill="#0f172a">{悪い所を探すことでなく、言葉の足りない所を見つけて補う}</text>
-<text x="300" y="76" font-size="14" text-anchor="middle" fill="#64748b">使う前の制約</text>
-<rect x="20" y="110" width="560" height="100" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="300" y="138" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">問いごとに見るもの（表の列）</text>
-<text x="36" y="172" font-size="15" text-anchor="start" fill="#0f172a">・何を見るか</text>
-<text x="36" y="202" font-size="15" text-anchor="start" fill="#0f172a">・物差しにした章</text>
-<path d="M580,55 L640,45" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
-<rect x="640" y="20" width="540" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="910" y="52" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">«interface» 野中の言葉を使うときの問い</text>
-<rect x="640" y="90" width="265" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="772.5" y="114" font-size="15" text-anchor="middle" fill="#0f172a">言葉に歯止めがあるか</text>
-<rect x="915" y="90" width="265" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="1047.5" y="114" font-size="15" text-anchor="middle" fill="#0f172a">分ける段があるか</text>
-<rect x="640" y="134" width="265" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="772.5" y="158" font-size="15" text-anchor="middle" fill="#0f172a">誰の段階で読まれるか</text>
-<rect x="915" y="134" width="265" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="1047.5" y="158" font-size="15" text-anchor="middle" fill="#0f172a">出典と同じ向きか</text>
-<rect x="640" y="178" width="265" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="772.5" y="202" font-size="15" text-anchor="middle" fill="#0f172a">条件が書かれているか</text>
-<rect x="915" y="178" width="265" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="1047.5" y="202" font-size="15" text-anchor="middle" fill="#0f172a">問題に仕組みで答えているか</text>
-<rect x="640" y="222" width="265" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="772.5" y="246" font-size="15" text-anchor="middle" fill="#0f172a">分けることに値打ちがあるか</text>
-<rect x="915" y="222" width="265" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="1047.5" y="246" font-size="15" text-anchor="middle" fill="#0f172a">誰に心地よいか</text>
-<text x="910" y="296" font-size="14" text-anchor="middle" fill="#64748b">確かめる場合 8：ページの表から</text>
+<path d="M20,20 H546 L560,34 V96 H20 Z M546,20 V34 H560" fill="#fffbea" stroke="#334155" stroke-width="1.6"/>
+<text x="290.0" y="52" font-size="15" text-anchor="middle" fill="#0f172a">{悪い所を探すことでなく、言葉の足りない所を見つけて補う}</text>
+<text x="290.0" y="82" font-size="14" text-anchor="middle" fill="#64748b">使う前の制約</text>
+<path d="M560,58 H640" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="640" y="20" width="540" height="76" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="910.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
+<text x="910.0" y="76" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">野中の言葉を使うときの問い</text>
+<path d="M20,126 H546 L560,140 V236 H20 Z M546,126 V140 H560" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<text x="38" y="154" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">問いごとに見るもの（表の列）</text>
+<text x="38" y="184" font-size="15" text-anchor="start" fill="#0f172a">・何を見るか</text>
+<text x="38" y="214" font-size="15" text-anchor="start" fill="#0f172a">・物差しにした章</text>
+<path d="M560,146 H600 V78 H640" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M640,126 H1166 L1180,140 V290 H640 Z M1166,126 V140 H1180" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<path d="M910.0,96 V126" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="658" y="154" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">確かめる場合 8</text>
+<text x="1156" y="154" font-size="13" text-anchor="end" fill="#64748b">ページの表から</text>
+<text x="658.0" y="184" font-size="15" text-anchor="start" fill="#0f172a">・言葉に歯止めがあるか</text>
+<text x="913.0" y="184" font-size="15" text-anchor="start" fill="#0f172a">・分ける段があるか</text>
+<text x="658.0" y="212" font-size="15" text-anchor="start" fill="#0f172a">・誰の段階で読まれるか</text>
+<text x="913.0" y="212" font-size="15" text-anchor="start" fill="#0f172a">・出典と同じ向きか</text>
+<text x="658.0" y="240" font-size="15" text-anchor="start" fill="#0f172a">・条件が書かれているか</text>
+<text x="913.0" y="240" font-size="15" text-anchor="start" fill="#0f172a">・問題に仕組みで答えているか</text>
+<text x="658.0" y="268" font-size="15" text-anchor="start" fill="#0f172a">・分けることに値打ちがあるか</text>
+<text x="913.0" y="268" font-size="15" text-anchor="start" fill="#0f172a">・誰に心地よいか</text>
 </svg>
 <figcaption>使う前の制約・問いごとに見るもの・確かめる場合（章の表から描いた図）</figcaption>
 </figure>

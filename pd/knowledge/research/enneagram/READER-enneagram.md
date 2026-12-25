@@ -1,8 +1,10 @@
 # エニアグラムとは
 
 <div class="reader-lead glow-card" id="en-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>エニアグラムは、人の性格を九つの型で描く類型です。型ごとに、何を恐れ、何を願い、どう自分を守るかが書かれています。</p>
-<p>このページは、エニアグラムがどんな類型で、研究で何が確かめられてきたかを、Claude が原典を調べて並べています。パーソナリティ障害の型と似ているか、という問いと、型の中の健全さのレベルも見ます。</p>
+<p>このページは、pjdhiro の問いに Claude が原典を調べて答え、エニアグラムという性格の類型を解説しています。</p>
+<p>問い：エニアグラムは、性格をどう描く類型なのでしょうか。</p>
+<p>今のところの答え：人の性格を九つの型で描き、型ごとに強みと、痛みから自分を守る囚われを置く類型で、型の中には健全さのレベルがあります。</p>
+<p>骨格：一旦の定義を先に置き、心の守り方の型としての書かれ方と来歴、研究が確かめたこと、パーソナリティ障害との似かた、健全さのレベルを見ていきます。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -35,6 +37,14 @@
 </div>
 
 </details>
+
+## エニアグラムを、一旦どう定義するか
+
+<!--CP:definition-->
+<!--OPEN-->
+
+このページは、エニアグラムを、人の性格を九つの型で描き、型ごとに根の恐れと根の願い、強みと囚われ（防衛の仕組み）、健全さのレベルを置く類型、と一旦置きます。型を測る研究の証拠はまだらで、パーソナリティ障害の型との対応も一対一ではありません。
+<!--UML:general 性格の類型 | 九つの型で描く-->
 
 ## エニアグラムは、心の守り方の型として書かれてきた
 
@@ -332,14 +342,6 @@ pjdhiro は、リソのエニアグラムについて、次のような印象を
 
 </details>
 
-## エニアグラムを、一旦どう定義するか
-
-<!--CP:definition-->
-<!--OPEN-->
-
-このページは、エニアグラムを、人の性格を九つの型で描き、型ごとに根の恐れと根の願い、強みと囚われ（防衛の仕組み）、健全さのレベルを置く類型、と一旦置きます。型を測る研究の証拠はまだらで、パーソナリティ障害の型との対応も一対一ではありません。
-<!--UML:general 性格の類型 | 九つの型で描く-->
-
 ## 創造の5段階にあてはめると
 
 <!--CP:five-stages-->
@@ -372,7 +374,7 @@ pjdhiro は、リソのエニアグラムを実践でどう使ってきたので
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れの種類とは：「自我の発達段階」と「発達のレベル（リソ）」は、どこが違うか</span><span class="reader-linkcard__sub">型とレベルを掛けて、いまの心の状態を見直します。「自我の発達段階」と「発達のレベル（リソ）」の違いの表もあります</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/protected-holes.html#自我の発達段階と発達のレベルリソはどこが違うか</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="fear-stages-personality.html#掛け合わせて見る三つのページ">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れから、自我の発達段階と性格をつないでみる：掛け合わせて見る三つのページ</span><span class="reader-linkcard__sub">型と障害の似かたと、レベルの見方を、恐れでつなぐ足場にしています</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html#掛け合わせて見る三つのページ</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">自我の発達段階と性格を、恐れから読む：掛け合わせて見る三つのページ</span><span class="reader-linkcard__sub">型と障害の似かたと、レベルの見方を、恐れでつなぐ足場にしています</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html#掛け合わせて見る三つのページ</span></span>
 </a>
 </div>
 

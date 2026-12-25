@@ -35,6 +35,7 @@ export function createHeroGallery(root) {
     const timeline = root.querySelector('[data-gallery-timeline]');
     const julia = root.querySelector('[data-gallery-julia]');
     const debt = root.querySelector('[data-gallery-debt]');
+    const creation = root.querySelector('[data-gallery-creation]');
     const pause = root.querySelector('[data-gallery-pause]');
     const previews = new Map();
     let index = 0;
@@ -66,6 +67,7 @@ export function createHeroGallery(root) {
     register(timeline, async () => (await import('./hero-timeline-preview.js')).loadTimelinePreview());
     register(julia, async () => (await import('./hero-julia-preview.js')).createJuliaPreview);
     register(debt, async () => (await import('./hero-debt-preview.js')).createDebtPreview);
+    register(creation, async () => (await import('./hero-creation-preview.js')).createCreationPreview);
 
     function isVisible() {
         return !scrollHidden && !introPending && onScreen && !document.hidden;

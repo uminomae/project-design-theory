@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/unmeasured-abilities.html を直接編集しないでください。
+  正本:   knowledge/research/unmeasured-abilities/READER-unmeasured-abilities.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  頭の能力とされてきたものの分け方の中で、まだ測られていない所はどこか。思考と知能が重なり合うが同じではないことから始め、知能・実行機能・作業記憶の文献のどれにも、仮説を思いつく力が能力の名として出てこないことを確かめ、測る方法は、人によって差が出て、限られた時間に採点できる働きを拾ってきたのかもしれない、という仮説を並べるページ。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-question">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="own-lib">
+    <meta name="pd-dita-type" content="pdInquiry">
+    <meta name="pd-dita-note" content="読む：pdInquiry：頭の能力とされてきたものの分け方の中で、まだ測られていない所はどこかという問いに、知能・実行機能・作業記憶の文献のどれにも、仮説を思いつく力が能力の名として出てこないことを確かめ、測る方法が拾ってきた働きの形を仮説として並べる">
+    <title>頭の能力の、まだ測られていない所 | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/unmeasured-abilities.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="頭の能力とされてきたものの分け方の中で、まだ測られていない所はどこか。思考と知能が重なり合うが同じではないことから始め、知能・実行機能・作業記憶の文献のどれにも、仮説を思いつく力が能力の名として出てこないことを確かめ、測る方法は、人によって差が出て、限られた時間に採点できる働きを拾ってきたのかもしれない、という仮説を並べるページ。">
+    <meta property="og:title" content="頭の能力の、まだ測られていない所">
+    <meta property="og:description" content="頭の能力とされてきたものの分け方の中で、まだ測られていない所はどこか。思考と知能が重なり合うが同じではないことから始め、知能・実行機能・作業記憶の文献のどれにも、仮説を思いつく力が能力の名として出てこないことを確かめ、測る方法は、人によって差が出て、限られた時間に採点できる働きを拾ってきたのかもしれない、という仮説を並べるページ。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/unmeasured-abilities.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="頭の能力の、まだ測られていない所">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-20">
+    <meta property="article:modified_time" content="2026-12-24">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "頭の能力の、まだ測られていない所",
+          "description": "頭の能力とされてきたものの分け方の中で、まだ測られていない所はどこか。思考と知能が重なり合うが同じではないことから始め、知能・実行機能・作業記憶の文献のどれにも、仮説を思いつく力が能力の名として出てこないことを確かめ、測る方法は、人によって差が出て、限られた時間に採点できる働きを拾ってきたのかもしれない、という仮説を並べるページ。",
+          "keywords": "頭の能力, 知能, 思考, 実行機能, 作業記憶, CHC, アブダクション, 仮説, 創造性, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/unmeasured-abilities.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/unmeasured-abilities.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-20",
+          "dateModified": "2026-12-24",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "知能"}, {"@type": "Thing", "name": "思考"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「頭の能力の、まだ測られていない所」のページです（工事中）。頭の能力とされてきたものの分け方の中で、まだ測られていない所はどこか。思考と知能が重なり合うが同じではないことから始め、知能・実行機能・作業記憶の文献のどれにも、仮説を思いつく力が能力の名として出てこないことを確かめ、測る方法は、人によって差が出て、限られた時間に採点できる働きを拾ってきたのかもしれない、という仮説を並べるページ。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/unmeasured-abilities/READER-unmeasured-abilities.md">GitHub の原稿</a><br>
+                注記：まだ途中のページです。
+            </div>
+            <header class="reader-hero">
+                <h1>頭の能力の、まだ測られていない所 <span class="reader-version" data-reader-version="1.009" title="版。直すたびに 0.001 上がります">ver. 1.009</span></h1>
+                <p class="reader-subtitle">測る方法が拾ってきた働きと、拾ってこなかった働き</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="um-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の問いに Claude が原典を読んで答え、頭の能力の測り方が拾ってこなかった所を見ています。</p>
+<p>問い：頭の能力とされてきたものの分け方の中で、まだ測られていない所はどこでしょうか。</p>
+<p>今のところの答え：仮説を思いつく力は、三つのページで読んだ文献のどれにも能力の名として出てこず、測る方法が限られた時間に採点できる働きを拾ってきたためかもしれません。</p>
+<p>骨格：思考と知能が同じものではないことから始め、測られていない所を文献で確かめ、仮説として並べます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>頭の能力とされてきたものの分け方の中で、まだ測られていない所はどこでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>三つのページで読んだ、知能検査の点の相関から分ける整理（一般因子・CHC）と、実行機能と作業記憶の筋の文献のどれにも、仮説を思いつく力という名の能力はありません。研究者たち自身も、分類に空きがあると書いています。三つのページの文献を並べて立てた仮説では、測る方法が、人によって差が出て、限られた時間に正誤か数で採点できる働きを拾ってきたので、仮説を一つ思いつく働きは、その形に乗りにくいのかもしれません。</p>
+</div>
+
+<details id="fig-unmeasured-abilities-definition-props" data-peek hidden><summary>まだ測られていない頭の能力のクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
+<li>クラス：「まだ測られていない頭の能力」</li>
+<li>性質（属性）：「名が出てこないもの」「測る方法が拾うもの」</li>
+<li>つながり（関連）：「推論」「創造的思考」「メタ認知」</li>
+<li>制約：「測る方法についての仮説を、文献が言っていることと読まない」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>まだ測られていない頭の能力のクラス図</b> <a class="info-i" href="#fig-unmeasured-abilities-definition-props" aria-label="まだ測られていない頭の能力のクラス図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-unmeasured-abilities-definition" data-zoom data-zoom-title="まだ測られていない頭の能力のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 428" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="まだ測られていない頭の能力のクラス図。性質は、名が出てこないもの（仮説を思いつく力）・測る方法が拾うもの（差が出て、短い時間に採点できる働き）。推論・創造的思考・メタ認知への関連の線。制約：測る方法についての仮説を、文献が言っていることと読まない。">
+<rect width="1440" height="428" fill="#ffffff"/>
+<rect x="555.9" y="110" width="568.2" height="146" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">まだ測られていない頭の能力</text>
+<rect x="555.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="630.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="630.9" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="630.9,70 630.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M622.9,94.0 L630.9,110 L638.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="640.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="555.9" y1="178" x2="1124.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<text x="573.9" y="208" font-size="19" text-anchor="start" fill="#0f172a">名が出てこないもの = 仮説を思いつく力</text>
+<text x="573.9" y="242" font-size="19" text-anchor="start" fill="#0f172a">測る方法が拾うもの = 差が出て、短い時間に採点できる働き</text>
+<a class="uml-link" href="reasoning.html" aria-label="推論のページへ"><title>推論のページへ</title>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">推論</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="59.0" font-size="12" text-anchor="start" fill="#334155">仮説を、推論の形としてどう置いてきたか</text>
+<polyline points="230,66.0 476,66.0 555.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="creative-thinking.html" aria-label="創造的思考のページへ"><title>創造的思考のページへ</title>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">創造的思考</text>
+<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="143.0" font-size="11" text-anchor="start" fill="#334155">新しい考えを生み、確かめ、よくする力の全体</text>
+<polyline points="230,150.0 476,150.0 555.9,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="metacognition.html" aria-label="メタ認知のページへ"><title>メタ認知のページへ</title>
+<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">メタ認知</text>
+<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">考えることを考える働き</text>
+<polyline points="230,234.0 476,234.0 555.9,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path class="uml-link__edge" d="M20 352H1408L1420 364V408H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 352V364H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="386" font-size="17" text-anchor="start" fill="#0f172a">{測る方法についての仮説を、文献が言っていることと読まない}</text>
+<polyline points="1124.1,236 1432,236 1432,380.0 1420,380.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>まだ測られていない頭の能力を一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
+
+<p>頭の能力とされてきたものを見るページの並びは、目次「<a href="cognitive-abilities.html">頭脳の能力とされてきたもの</a>」にあります。</p>
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="思考と知能はどう並べて扱われてきたか" open><summary><h2 class="sec-h2">思考と知能は、どう並べて扱われてきたか</h2></summary><div class="secbody">
+
+
+<p><a id="um-thinking-intelligence"></a>目次「<a href="cognitive-abilities.html#ca-thinking-intelligence">頭脳の能力とされてきたもの</a>」は、思考と知能を、重なり合うが同じではないものとして置いています。この章は、二つがどう並べて扱われてきたかを見ます。</p>
+<p>大学の入門の教科書の一つ『Psychology 2e』（OpenStax）の第 7 章は、思考と知能を一つの章で並べて扱います。章の始めは、知能とは何か、人によってどう違うのか、と問い、この章で思考と知能を学ぶ、と書きます。章の六つの節の並びは、「思考とは」の<a href="thinking.html#th-psychology">心理学の章</a>で見ています。</p>
+<p>心理学者のスタノヴィッチとウェストは、2014 年の記事で、ふつうに測られる知能は、大事な認知の領域、つまり思考そのものの領域を取りこぼしている、と書きました。確率の推論や科学の推論の課題と知能との相関の大きさ（絶対値）は、およそ .20 から .35 の範囲だった、と紹介し、この大きさの相関では、知能と合理性のあいだに大きな食い違いが起こりうる、と書いています。</p>
+<details class="acc"><summary>出典</summary>
+
+<p>出典：Spielman, Jenkins &amp; Lovett (2020) <em>Psychology 2e</em>, OpenStax（CC BY-NC-SA）。第 7 章の<a href="https://openstax.org/books/psychology-2e/pages/7-introduction">始め</a>（「What is intelligence, and how does it vary from person to person?」「These questions and more will be explored in this chapter as you study thinking and intelligence.」）で本文照合済。／Stanovich, K. E., &amp; West, R. F. (2014) "<a href="https://www.bps.org.uk/psychologist/what-intelligence-tests-miss">What intelligence tests miss</a>", <em>The Psychologist</em>（英国心理学会。2014 年 2 月 15 日。記事の頁で本文照合済。「intelligence, as conventionally measured, leaves out critical cognitive domains – domains of thinking itself」と、相関の「roughly (in absolute magnitude) in the range of .20 to .35 for probabilistic reasoning tasks and scientific reasoning tasks」と、「a magnitude of correlation that allows for substantial discrepancies between intelligence and rationality」）。</p>
+</details>
+
+</div></details><details class="sec" id="測られていない所" open><summary><h2 class="sec-h2">測られていない所</h2></summary><div class="secbody">
+
+
+<p><a id="ca-gap"></a>知能・実行機能・作業記憶の整理は、百年以上をかけて、測れることを確かめながら積み上げられてきました。では、その中に、仮説を思いつく力は、どこに置かれているのでしょうか。</p>
+<p>目次「<a href="cognitive-abilities.html">頭脳の能力とされてきたもの</a>」に並ぶ三つのページ（<a href="intelligence-structure.html">知能とは</a>・<a href="executive-functions.html">実行機能と作業記憶</a>・<a href="unsupported-ability-models.html">測定で残らなかった分け方</a>）で読んだ知能・実行機能・作業記憶の文献のどれにも、アブダクション（観察から、それを説明する仮説を思いつく推論）という語は出てきません。仮説は、CHC では、流動性知能の定義の中で、心の操作の例の一つ（仮説を作って確かめる）として出てくるだけで、仮説を思いつく力という名の能力はありません。演繹に当たる一般的な系列推論が、別の名で「仮説演繹的な推論」と呼ばれているのも、仮説を立てたあとの側です。<a href="insight.html">洞察</a>（ひらめき）も、能力の名としては出てきません。創造に当たる能力は、「<a href="intelligence-structure.html#ca-chc">知能とは</a>」の畳みにあるように、速く出す力として、着想の流暢さ・問題への感受性・独創性が、同じ広い能力の下に並んでいます。実行機能と創造性を測ったザベリナらの 2019 年の研究では、三つの働きを一緒に入れて調べると、着想の多さは作業記憶の更新と結びつきましたが、着想の独自性は、どの実行機能とも結びつきませんでした（一つずつのふつうの相関では、着想の多さも独自性も、どの実行機能とも結びついていません）。一方、つい出る反応を抑える力は、質問紙で本人が答えた、実生活での芸術の創作の実績と結びつきました。著者たちは、創造性をどう測るかで、関わる実行機能が変わる、と結んでいます（参加者は 47 人で、著者たちは大きな標本で確かめる必要があると書いています）。</p>
+<p>研究者たち自身も、空きを書いています。マグルーは、触覚・運動感覚・嗅覚の能力に、CHC の分類の大きな空きがあると書き、2023 年には、まだよく分かっていない、またはまだ見つかっていない狭い能力を探し続けるべきだ、と結んでいます。カーペンターらは、人による差を測るやり方は、知的なふるまいに欠かせないのに、だれにも共通しているので差にならない働きを、考えの上でも測る上でも外してしまいうる、と書きました。</p>
+<p>並べてみると、測る方法は、人によって差が出て、限られた時間に正誤か数で採点できる働きを、拾ってきたように見えます。仮説を一つ思いつき、それが当たっていたかが、あとになってからしか分からない働きは、その形に乗りにくいのかもしれません。これは、三つのページで読んだ文献を並べて立てた仮説で、文献のどれかが言っていることではありません。</p>
+<p>仮説を推論の形としてどう置いてきたかは「<a href="reasoning.html">推論とは</a>」と「<a href="peirce-love-abduction.html">パースの創造的な愛とアブダクションを、Love と呼びたいもので読む</a>」に、新しい考えを生み、確かめ、よくしていく力の全体は「<a href="creative-thinking.html">創造的思考とは</a>」にあります。「考える」ことを考える働き（メタ認知）は、CHC の広い能力の表には出てきません。それは「<a href="metacognition.html">メタ認知とは</a>」で見ています。「考える」ことを動かす構えや、新しく能力として呼ばれ始めたものは、「<a href="thinking-dispositions.html">能力とは：思考を動かす構えと体力</a>」と「<a href="emerging-abilities.html">能力とは：新しく注目されている能力</a>」で見ています。心の構えや身体の力、人と関わる力も含めた能力のページは、「<a href="abilities.html">能力とは</a>」に並べています。</p>
+<details class="acc"><summary>出典</summary>
+
+<p>出典：語の有無は、三つのページで読んだ文献の本文を検索して確かめました。CHC の定義と空きは、McGrew (2009)（触覚・運動感覚・嗅覚の空きは p.3、§3 の本文、Gf の定義の「generating and testing hypothesis」は p.5 の表 1）、McGrew の定義の稿（RG の「hypothetico-deductive reasoning」は p.1）、McGrew (2023)（まだ見つかっていない狭い能力は §5）。人による差の方法が外しうる働きは、Carpenter, Just &amp; Shell (1990) の報告 p.32。Zabelina, D. L., Friedman, N. P., &amp; Andrews-Hanna, J. (<a href="https://doi.org/10.1016/j.concog.2018.12.005">2019</a>) Unity and diversity of executive functions in creativity. <em>Consciousness and Cognition</em> 68, 47–56（<a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6594373/">PMC の著者稿</a>で本文照合済。結果と結びは Abstract、独自性がどの実行機能とも結びつかなかったことは Discussion、ふつうの相関と、三つを一緒に入れた回帰の結果は Results、標本の小ささは「Limitations and future directions」の節）。ほかの文献の書誌と写しは、三つのページのそれぞれの出典にあります。</p>
+</details>
+
+</div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+
+
+<p>このページは、目次「<a href="cognitive-abilities.html">頭脳の能力とされてきたもの</a>」から、思考と知能を分ける一文の「詳しく」と、章「測られていない所」を移したものです（2026-12-20）。英文の訳は、どれも Claude です。文責は Claude です。</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="cognitive-abilities.html">頭脳の能力とされてきたもの</a> ・
+                <a href="intelligence-structure.html">知能とは</a> ・
+                <a href="thinking.html">思考とは</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

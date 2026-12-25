@@ -1,14 +1,14 @@
 {
  "counts": {
-  "pages": 228,
-  "mapped_pages": 130,
+  "pages": 289,
+  "mapped_pages": 144,
   "sho": 296,
   "touched": 44,
   "chu": 66,
   "chu_touched": 19,
   "dai": 13,
   "dai_touched": 8,
-  "unmapped_n": 98
+  "unmapped_n": 145
  },
  "dai": [
   {
@@ -46,7 +46,12 @@
         "to-james",
         "william-james-self-ja",
         "inseparable-abilities",
-        "knowledge-trust"
+        "creation-definition",
+        "consciousness",
+        "knowledge-trust",
+        "structural-similarity",
+        "blind-men-elephant",
+        "saintification"
        ]
       },
       {
@@ -63,7 +68,8 @@
         "nondual",
         "shikan",
         "witness",
-        "zen-circle-hs"
+        "zen-circle-hs",
+        "blind-men-elephant"
        ]
       },
       {
@@ -158,7 +164,8 @@
         "design",
         "vibe-to-code",
         "what-is-project-design",
-        "boundary-objects"
+        "boundary-objects",
+        "boundary-objects-ai"
        ]
       }
      ]
@@ -413,6 +420,7 @@
         "method-design",
         "method-frameworks",
         "situation-analysis",
+        "guides-mind",
         "method-stages",
         "method-conditions",
         "project",
@@ -424,7 +432,9 @@
         "what-is-project-design",
         "project-word-misreadings",
         "knowledge-boundaries",
-        "boundary-objects"
+        "boundary-objects",
+        "debt-shapes",
+        "boundary-objects-ai"
        ]
       },
       {
@@ -555,6 +565,9 @@
         "psychological-well-being",
         "empathy",
         "interpersonal-abilities",
+        "trust-interpersonal",
+        "psychological-safety-interpersonal",
+        "empathy-interpersonal",
         "intrinsic-motivation",
         "intrinsic-motivation-misreadings",
         "love-driven-dev",
@@ -564,11 +577,13 @@
         "psychological-safety-en",
         "emotional-processing",
         "self-other-boundary",
+        "guides-mind",
         "william-james-self-ja",
         "emotion",
         "emotion-history",
         "what-is-interpersonal-skills",
-        "knowledge-trust"
+        "knowledge-trust",
+        "saintification"
        ]
       },
       {
@@ -580,11 +595,15 @@
         "mind-state-words",
         "self-stage-circle",
         "intelligence-structure",
+        "unmeasured-abilities",
         "unsupported-ability-models",
         "creative-thinking",
         "developmental-stages",
         "influences-psychology",
         "interpersonal-abilities",
+        "trust-interpersonal",
+        "psychological-safety-interpersonal",
+        "empathy-interpersonal",
         "intrinsic-motivation",
         "intrinsic-motivation-misreadings",
         "metacognition",
@@ -597,7 +616,9 @@
         "society-stages",
         "stages-screener",
         "thinking-dispositions",
+        "creation-definition",
         "what-is-interpersonal-skills",
+        "debt-shapes",
         "stage-descriptions"
        ]
       },
@@ -632,6 +653,7 @@
         "breath-filter",
         "executive-functions",
         "intelligence-structure",
+        "unmeasured-abilities",
         "unsupported-ability-models",
         "decision-making",
         "no-road-ahead",
@@ -653,7 +675,8 @@
         "love-driven-dev",
         "love-driven-dev-en",
         "thinking",
-        "inseparable-abilities"
+        "inseparable-abilities",
+        "structural-similarity"
        ]
       }
      ]
@@ -713,7 +736,8 @@
        "name": "数理解析学",
        "pages": [
         "julia-potential",
-        "julia-potential-hs"
+        "julia-potential-hs",
+        "julia-set"
        ]
       },
       {
@@ -860,7 +884,8 @@
         "gravity-love",
         "gravity-well",
         "einstein-rosen-bridge",
-        "looking-closer"
+        "looking-closer",
+        "quantum-field-theory"
        ]
       },
       {
@@ -1021,7 +1046,8 @@
         "design",
         "vibe-to-code",
         "what-is-project-design",
-        "boundary-objects"
+        "boundary-objects",
+        "boundary-objects-ai"
        ]
       },
       {
@@ -2248,8 +2274,10 @@
         "witness-and-code",
         "method-design",
         "method-frameworks",
+        "guides-mind",
         "method-stages",
-        "method-conditions"
+        "method-conditions",
+        "debt-shapes"
        ]
       },
       {
@@ -2294,7 +2322,8 @@
         "design",
         "vibe-to-code",
         "what-is-project-design",
-        "boundary-objects"
+        "boundary-objects",
+        "boundary-objects-ai"
        ]
       },
       {
@@ -2307,7 +2336,8 @@
         "love-driven-dev",
         "love-driven-dev-en",
         "thinking",
-        "inseparable-abilities"
+        "inseparable-abilities",
+        "structural-similarity"
        ]
       },
       {
@@ -2495,6 +2525,7 @@
   "clausius-bewegende-kraft-der-warme-ja": "クラウジウス「熱の動力について」（1850）を、日本語で読む",
   "executive-functions": "能力とは：実行機能と作業記憶",
   "intelligence-structure": "知能とは",
+  "unmeasured-abilities": "頭の能力の、まだ測られていない所",
   "unsupported-ability-models": "能力とは：広く知られたが、測定で残らなかった分け方",
   "creative-thinking": "創造的思考とは",
   "hypothesis-thinking": "仮説思考とは",
@@ -2520,6 +2551,9 @@
   "herschel-quetelet-probabilities-ja": "ハーシェル「ケトレーの確率論」（1850）を、日本語で読む",
   "influences-psychology": "影響を受けた心理学",
   "interpersonal-abilities": "人と関わる力は、どう研究されてきたか",
+  "trust-interpersonal": "信頼を、人間関係のスキルの四つの段で読む",
+  "psychological-safety-interpersonal": "心理的安全性を、人間関係のスキルの四つの段で読む",
+  "empathy-interpersonal": "共感を、人間関係のスキルの四つの段で読む",
   "intrinsic-motivation": "内発的動機とは",
   "intrinsic-motivation-misreadings": "内発的動機の誤解を、欠けの駆動で解く",
   "james-substance-and-shadow-ja": "ジェイムズ（父）『実体と影』の「創造的な愛」の所を、日本語で読む",
@@ -2530,7 +2564,7 @@
   "love-driven-dev": "Love駆動開発と呼びたいもの β",
   "love-driven-dev-en": "What I Want to Call Love-Driven Development β",
   "love-history": "Love とは",
-  "man": "数学の関数の man",
+  "man": "数学の関数を、man の書き方で読む",
   "management-drivers": "経営学の考え方は、どこまで効くか",
   "mandeville-grumbling-hive-ja": "マンデヴィル『蜂の寓話』（1714）の詩「ぶつぶつ言う蜂の巣」を、日本語で読む",
   "mansel-limits-of-religious-thought-ja": "マンセル『宗教的思考の限界』（1858）の序文を、日本語で読む",
@@ -2547,7 +2581,7 @@
   "peirce-evolutionary-love-ja": "パース「進化的な愛」を、日本語で読む",
   "peirce-glassy-essence-ja": "パース「人間のガラスのような本質」を、日本語で読む",
   "peirce-law-of-mind-ja": "パース「心の法則」を、日本語で読む",
-  "peirce-love-abduction": "パースの創造的な愛と、アブダクション",
+  "peirce-love-abduction": "パースの創造的な愛とアブダクションを、Love と呼びたいもので読む",
   "personality": "性格とは",
   "psychological-safety": "心理的安全性とは",
   "psychological-safety-en": "What Is Psychological Safety",
@@ -2561,10 +2595,11 @@
   "witness": "目撃者とは",
   "witness-and-code": "自己は計算機科学で記述するとどうなるのか",
   "soft-skills": "ソフトスキル・非認知能力とは",
-  "stages-defense": "自我の発達段階と心理的防衛機制",
+  "stages-defense": "自我の発達段階と心理的防衛機制を、海の像で読む",
   "method-design": "プロジェクトの進め方をデザインする — どの管理手法を採るか",
   "method-frameworks": "経営学の分析の枠組みを、いつ・どう使うか — 進め方を組むときの点検の道具として",
   "situation-analysis": "プロジェクトの現状を、どう分析するか — 現状分析の手法の案内",
+  "guides-mind": "プロジェクトのガイドは、心の側をどこまで書いているか",
   "method-stages": "メンバーの自我の発達段階から、進め方をデザインする",
   "method-conditions": "プロジェクト手法の適用条件",
   "project": "プロジェクトとは",
@@ -2590,16 +2625,25 @@
   "inseparable-abilities": "能力とは：思考・心理・身体知が分けられないところ",
   "einstein-rosen-bridge": "アインシュタイン＝ローゼン橋とは",
   "looking-closer": "重力の井戸とは：細かく見ていくと、何が起きるか",
+  "creation-definition": "創造の定義",
+  "consciousness": "意識の定義",
+  "julia-set": "ジュリア集合とは",
+  "quantum-field-theory": "場の量子論とは",
   "negative-capability": "ネガティブ・ケイパビリティとは",
   "emotion": "感情とは",
   "emotion-history": "感情とは：感情は、どう言われてきたか",
   "what-is-interpersonal-skills": "人間関係のスキルとは",
   "knowledge-trust": "知への信頼とは",
-  "what-is-project-design": "プロジェクトデザインとは",
+  "what-is-project-design": "プロジェクトデザインとは — 語の使われ方と、一つの定義",
   "project-word-misreadings": "プロジェクトの語は、どこで取り違えられるか",
   "loss-first": "何が失われないかを先に伝える",
   "knowledge-boundaries": "知識の境目とは",
   "boundary-objects": "境界物とは",
-  "stage-descriptions": "クック＝グロイターの段階の記述"
+  "debt-shapes": "負債の形を、技術・経営・心・理解に当てる",
+  "boundary-objects-ai": "境界物の論を、AI と働く場に当てる",
+  "stage-descriptions": "クック＝グロイターの段階の記述",
+  "structural-similarity": "構造類似とは",
+  "blind-men-elephant": "群盲象を評すとは",
+  "saintification": "良い意味だけが残った言葉を集める"
  }
 }

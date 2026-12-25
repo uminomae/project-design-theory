@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/ldd-input.html を直接編集しないでください。
+  正本:   knowledge/research/love-driven-dev/READER-ldd-input.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - Love駆動開発と呼びたいもの β を目次と部品に分ける設計（knowledge/research/love-driven-dev/PLAN-split-into-parts.md）で、受け取った言葉や数字を確かめるやり方のページとして立てた（2026-12-21）。読み物から章を 1 章ずつ移す。元のページの古いアンカーは src/reader-flow.js がここへ送る
+  - 英語版 ldd-input-en.html（Claude の訳・2026-12-23・工事中）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  この文書は「Love駆動開発と呼びたいもの β」（https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html）から、受け取った言葉や数字を確かめるやり方の章を、別のページに分けたものです。
+  やり方のページ（入力を整える）。開発の中で使われている言葉は、どう確かめればよいのか。理論や指示を当てる前に、価値・信頼・構想・創造といった言葉を、場や波から切り離された一つの物として扱っていないかを、最初に確かめる。何かを形にするときは、デザインが関わる先を、形にするもの（渦）と、それが生まれ、受け取られる場の両方に見る。入力を整えると見る向きが一つ加わり、分析が鋭くなり偏りが減るほか、適用条件・数に出ないもの・計画の外のことを取りこぼしにくくなる。成功を約束するものではなく、効き方は使う人と立場で変わる。役立つのは、発注する側・不安を守りに頼らずに処理したいとき・意思決定の場面などで、手元のやり方が前提にしている状況と目の前の状況がずれているときに活きる。pjdhiro の一事例として読むこと。読み物から 4 章を移し終えた。事例などの一部は工事中。
+  章は初めから開いています。前後の文脈は元のページで読むこと。
+  pjdhiro 本人の言葉は「pjdhiro の見方／問い：」などで引用。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-view">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-dita-type" content="pdPractice">
+    <meta name="pd-dita-note" content="pjdhiro：Love駆動開発の読み物を目次と部品に分けるときに、受け取った言葉や数字を確かめるやり方のページとして立てた（四つのメタデータは pjdhiro が決めた。2026-12-20）">
+    <meta name="robots" content="noindex">
+    <title>Love駆動開発：入力を整える | プロジェクトデザイン</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/ldd-input.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/ldd-input.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="開発の中で使われている言葉は、どう確かめればよいのでしょうか。理論や指示を当てる前に、価値・信頼・構想・創造といった言葉を、場や波から切り離された一つの物として扱っていないかを、最初に確かめます。「Love駆動開発と呼びたいもの β」から、受け取った言葉や数字を確かめるやり方の章を分けたページ（工事中）。">
+    <meta property="og:title" content="Love駆動開発：入力を整える">
+    <meta property="og:description" content="開発の中で使われている言葉は、どう確かめればよいのでしょうか。理論や指示を当てる前に、価値・信頼・構想・創造といった言葉を、場や波から切り離された一つの物として扱っていないかを、最初に確かめます。「Love駆動開発と呼びたいもの β」から、受け取った言葉や数字を確かめるやり方の章を分けたページ（工事中）。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/ldd-input.html">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/love-driven-dev-dark.jpg">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Love駆動開発：入力を整える">
+    <meta name="twitter:description" content="開発の中で使われている言葉は、どう確かめればよいのでしょうか。理論や指示を当てる前に、価値・信頼・構想・創造といった言葉を、場や波から切り離された一つの物として扱っていないかを、最初に確かめます。「Love駆動開発と呼びたいもの β」から、受け取った言葉や数字を確かめるやり方の章を分けたページ（工事中）。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-21">
+    <meta property="article:modified_time" content="2026-12-23">
+    <meta name="pd-page-subject" content="pjdhiro-method">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "プロジェクトデザイン", "item": "https://uminomae.github.io/project-design-theory/"},
+            {"@type": "ListItem", "position": 2, "name": "Love駆動開発と呼びたいもの β", "item": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"},
+            {"@type": "ListItem", "position": 3, "name": "Love駆動開発：入力を整える", "item": "https://uminomae.github.io/project-design-theory/reader/ldd-input.html"}
+          ]
+        },
+        {
+          "@type": "Article",
+          "headline": "Love駆動開発：入力を整える",
+          "description": "開発の中で使われている言葉は、どう確かめればよいのでしょうか。理論や指示を当てる前に、価値・信頼・構想・創造といった言葉を、場や波から切り離された一つの物として扱っていないかを、最初に確かめます。「Love駆動開発と呼びたいもの β」から、受け取った言葉や数字を確かめるやり方の章を分けたページ（工事中）。",
+          "keywords": "入力を整える, Love駆動開発, 言葉を確かめる, 渦, 場, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/ldd-input.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/ldd-input.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-21",
+          "dateModified": "2026-12-23",
+          "creativeWorkStatus": "Draft",
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "isPartOf": {"@type": "Article", "headline": "Love駆動開発と呼びたいもの β", "url": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow" data-page-subject="pjdhiro-method">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="ldd-input.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="ldd-input-en.html" hreflang="en" lang="en">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「Love駆動開発と呼びたいもの β」（https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html）から、受け取った言葉や数字を確かめるやり方の章を、別のページに分けたものです。やり方のページ。開発の中で使われている言葉を、理論や指示を当てる前に、場や波から切り離された一つの物として扱っていないかを確かめる。何かを形にするときは、デザインが関わる先を、形にするもの（渦）と、それが生まれ、受け取られる場の両方に見る。入力を整えると見る向きが一つ加わり、分析が鋭くなり偏りが減るほか、適用条件・数に出ないもの・計画の外のことを取りこぼしにくくなる。成功を約束するものではなく、効き方は使う人と立場で変わる。役立つのは、発注する側・不安を守りに頼らずに処理したいとき・意思決定の場面などで、手元のやり方が前提にしている状況と目の前の状況がずれているときに活きる。pjdhiro の一事例として読むこと。読み物から 4 章を移し終えた。事例などの一部は工事中。前後の文脈は元のページで読むこと。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <!-- 頭の注意書き：四行の決まりは docs/rules/writing.md §6-8（2026-12-04） -->
+                <b>この記事は AI（Claude Opus 5.6 ほか）が調査し、執筆しています。</b>最終更新：2026-12-23<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/love-driven-dev/READER-ldd-input.md">GitHub の原稿</a><br>
+                注記：読み物「Love駆動開発と呼びたいもの β」から、受け取った言葉や数字を確かめるやり方の 4 章を移したページです。事例などの一部は、まだ工事中です。
+            </div>
+            <header class="reader-hero">
+                <h1>Love駆動開発：入力を整える <span class="reader-version" data-reader-version="1.024" title="版。直すたびに 0.001 上がります">ver. 1.024</span></h1>
+                <p class="reader-subtitle">開発の言葉を、場から切り離さずに確かめる</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="ldi-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro のやり方を Claude がまとめ、Love駆動開発の見方で、受け取った言葉や数字を確かめるやり方を紹介しています。</p>
+<p>問い：開発の中で使われている言葉は、どう確かめればよいのでしょうか。</p>
+<p>今のところの答え：理論や指示を当てる前に、価値・信頼・構想・創造といった言葉を、場や波から切り離された一つの物として扱っていないかを、最初に確かめます。</p>
+<p>骨格：言葉を場から切り離さずに確かめるとは何かから始め、何かを形にするとき、デザインがどこに関わるかを見て、入力を整えると何が変わり、効き方が使う人と立場でどう変わるかを見て、この見方が何の役に立ち、どんな場面で役立つかと、発達の段階ごとの読まれ方を見ます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>理論や指示を受け取ったとき、その中で使われている言葉は、どう確かめればよいのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>pjdhiro の見方では、構想も、心の言葉も、価値も、場から生まれた渦に当てた名前で、渦は、場から切り離せません。理論や指示を当てる前に、それを、人や商品の中にある部品のように切り離して扱っていないかを確かめます。</p>
+<p>確かめると何が変わるかと、その効き方は、使う人と立場で変わります。</p>
+</div>
+
+<details id="fig-ldd-input-uml-props" data-peek hidden><summary>開発の言葉を確かめるときの図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（クラスの操作と、操作が頼るページ）</li>
+<li>ページの種類（ナレッジタイプ）：やり方（proc）</li>
+<li>クラス：「Love駆動開発」</li>
+<li>操作：「開発の言葉を、場から切り離さずに、どう確かめるか」</li>
+<li>行う人：「使う人」。向ける相手：「受け取った言葉や数字」</li>
+<li>読み取り元：operations の印と、章・表</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>開発の言葉を確かめるときの図</b> <a class="info-i" href="#fig-ldd-input-uml-props" aria-label="開発の言葉を確かめるときの図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-ldd-input-uml" data-zoom data-zoom-title="開発の言葉を確かめるときの図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1790" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="Love駆動開発の操作「開発の言葉を、場から切り離さずに、どう確かめるか」の図。行う人は、使う人。向ける先は、受け取った言葉や数字。確かめる場面は三つ：受け取った言葉を確かめる・何かを形にする・確かめると何が変わり、どこまで効くか。左に、本文が指すページが並ぶ。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="30" y="174" font-size="17" fill="#64748b">本文が指すページ 39 枚</text>
+<rect x="30" y="190" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="205" font-size="13" fill="#0f172a">Love駆動開発：事業の言葉は、</text>
+<text x="40" y="220" font-size="13" fill="#0f172a">どこで誤解されるか</text>
+<rect x="30" y="230" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="253" font-size="15" fill="#0f172a">開発とは</text>
+<rect x="30" y="270" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="293" font-size="15" fill="#0f172a">自我の発達段階とは</text>
+<rect x="30" y="310" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="333" font-size="15" fill="#0f172a">構想とは</text>
+<rect x="30" y="350" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="365" font-size="13" fill="#0f172a">Love駆動開発：創造は、</text>
+<text x="40" y="380" font-size="13" fill="#0f172a">どんな形をしているのか</text>
+<rect x="30" y="390" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="405" font-size="13" fill="#0f172a">パースの創造的な愛とアブダクションを、</text>
+<text x="40" y="420" font-size="13" fill="#0f172a">Love と呼びたいもので読む</text>
+<rect x="30" y="430" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="453" font-size="15" fill="#0f172a">信頼とは</text>
+<rect x="30" y="470" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="493" font-size="15" fill="#0f172a">安心とは</text>
+<rect x="30" y="510" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="533" font-size="15" fill="#0f172a">不安とは</text>
+<rect x="30" y="550" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="573" font-size="15" fill="#0f172a">創造的思考とは</text>
+<rect x="30" y="590" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="613" font-size="15" fill="#0f172a">意思決定とは</text>
+<rect x="30" y="630" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="653" font-size="15" fill="#0f172a">心理的防衛機制とは</text>
+<rect x="30" y="670" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="693" font-size="15" fill="#0f172a">デザインとは</text>
+<rect x="30" y="710" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="733" font-size="15" fill="#0f172a">感情とは</text>
+<rect x="30" y="750" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="773" font-size="15" fill="#0f172a">感情処理とは</text>
+<rect x="30" y="790" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="813" font-size="15" fill="#0f172a">共感とは</text>
+<rect x="30" y="830" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="853" font-size="15" fill="#0f172a">Falling とは</text>
+<rect x="30" y="870" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="893" font-size="15" fill="#0f172a">仮説思考とは</text>
+<rect x="30" y="910" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="933" font-size="15" fill="#0f172a">欠けとは</text>
+<rect x="30" y="950" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="973" font-size="15" fill="#0f172a">Love駆動開発の定義</text>
+<rect x="30" y="990" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1005" font-size="13" fill="#0f172a">Love駆動開発：経営学は、</text>
+<text x="40" y="1020" font-size="13" fill="#0f172a">何を駆動源と見てきたか</text>
+<rect x="30" y="1030" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1053" font-size="15" fill="#0f172a">Love駆動開発：鍛える・修行する</text>
+<rect x="30" y="1070" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1093" font-size="15" fill="#0f172a">Love駆動開発：五つの視点で見る</text>
+<rect x="30" y="1110" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1133" font-size="15" fill="#0f172a">リーダーシップとは</text>
+<rect x="30" y="1150" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1165" font-size="13" fill="#0f172a">駆動源とは：人生の駆動源は、</text>
+<text x="40" y="1180" font-size="13" fill="#0f172a">何として見られてきたか</text>
+<rect x="30" y="1190" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1213" font-size="15" fill="#0f172a">Love駆動開発と呼びたいもの β</text>
+<rect x="30" y="1230" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1253" font-size="13" fill="#0f172a">私というアプリを、読めるようにした一年</text>
+<rect x="30" y="1270" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1293" font-size="15" fill="#0f172a">経営学の考え方は、どこまで効くか</text>
+<rect x="30" y="1310" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1333" font-size="15" fill="#0f172a">メタ認知とは</text>
+<rect x="30" y="1350" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1373" font-size="15" fill="#0f172a">性格とは</text>
+<rect x="30" y="1390" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1413" font-size="15" fill="#0f172a">プロジェクトとは</text>
+<rect x="30" y="1430" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1453" font-size="15" fill="#0f172a">プロジェクトマネジメントとは</text>
+<rect x="30" y="1470" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1493" font-size="15" fill="#0f172a">推論とは</text>
+<rect x="30" y="1510" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1533" font-size="15" fill="#0f172a">止観とは</text>
+<rect x="30" y="1550" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1573" font-size="15" fill="#0f172a">生存と信頼の信号とは</text>
+<rect x="30" y="1590" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1613" font-size="15" fill="#0f172a">思考とは</text>
+<rect x="30" y="1630" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1653" font-size="15" fill="#0f172a">価値とは</text>
+<rect x="30" y="1670" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1685" font-size="13" fill="#0f172a">2032 年に求められるスキルと、</text>
+<text x="40" y="1700" font-size="13" fill="#0f172a">このサイトの読み物</text>
+<rect x="30" y="1710" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1733" font-size="15" fill="#0f172a">プロジェクトデザインとは</text>
+<path d="M600,993.5 C505,993.5 537,207.0 442,207.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,207.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,202.0 L330,207.0 L342,212.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="202.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,993.5 C505,993.5 537,247.0 442,247.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,247.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,242.0 L330,247.0 L342,252.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="242.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,993.5 C505,993.5 537,287.0 442,287.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,287.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,282.0 L330,287.0 L342,292.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="282.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,993.5 C505,993.5 537,327.0 442,327.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,327.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,322.0 L330,327.0 L342,332.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="322.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,993.5 C505,993.5 537,367.0 442,367.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,367.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,362.0 L330,367.0 L342,372.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="362.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,993.5 C505,993.5 537,407.0 442,407.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,407.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,402.0 L330,407.0 L342,412.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="402.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,993.5 C505,993.5 537,447.0 442,447.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,447.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,442.0 L330,447.0 L342,452.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="442.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,944.5 C490,944.5 502,487.0 442,487.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,527.0 442,527.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,567.0 442,567.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,607.0 442,607.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,647.0 442,647.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,687.0 442,687.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,727.0 442,727.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,767.0 442,767.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,807.0 442,807.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,847.0 442,847.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,887.0 442,887.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,927.0 442,927.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,967.0 442,967.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,1007.0 442,1007.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,1047.0 442,1047.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,1087.0 442,1087.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,1127.0 442,1127.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,1167.0 442,1167.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,1207.0 442,1207.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,1247.0 442,1247.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,1287.0 442,1287.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,1327.0 442,1327.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,1367.0 442,1367.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,1407.0 442,1407.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,1447.0 442,1447.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,1487.0 442,1487.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,1527.0 442,1527.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,1567.0 442,1567.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,1607.0 442,1607.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,1647.0 442,1647.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,1687.0 442,1687.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,944.5 C490,944.5 502,1727.0 442,1727.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<rect x="600" y="916.5" width="640" height="107" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="920.0" y="952.5" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">Love駆動開発</text><line x1="600" y1="968.5" x2="1240" y2="968.5" stroke="#334155" stroke-width="2"/>
+<rect x="600" y="982.5" width="6" height="22" fill="#1d4ed8"/>
+<text x="616" y="999.5" font-size="15" fill="#0f172a">開発の言葉を、場から切り離さずに、どう確かめるか(受け取った言葉や数字)<tspan fill="#64748b" font-size="15" dx="12">問い 3</tspan></text>
+<g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="920.0" cy="24" r="11"/><path d="M920.0,35 V64 M900.0,46 H940.0 M920.0,64 L905.0,86 M920.0,64 L935.0,86"/></g>
+<text x="920.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">使う人</text>
+<path d="M920.0,120 V914.5 M914.0,903.5 L920.0,914.5 L926.0,903.5" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<text x="934.0" y="524.25" font-size="15" fill="#0f766e">行う</text>
+</svg>
+<figcaption>行う人・向ける先と、本文が指すページ（印と表・本文から描いた図）</figcaption>
+</figure>
+
+<p>このページは、次の読み物「Love駆動開発と呼びたいもの β」から、受け取った言葉や数字を確かめるやり方の章を、別のページに分けたものです。前後の文脈は、元のページで読めます。</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="love-driven-dev.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β</span><span class="reader-linkcard__sub">何に駆られてプロジェクトを行うのか。なぜ、過去とは違うものになろうとするのか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
+</a>
+</div>
+
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>一事例として読む：pjdhiro の素朴体験論（N=1）から、受け取った言葉や数字を確かめるやり方を紹介したページです。一般の法則や、成功を約束する手順として読まないでください。</li><li>本人の言葉と Claude の説明を分ける：「pjdhiro の見方：」などのカードが本人の言葉で、ほかの文の多くは Claude の説明です。AI の読みを、pjdhiro の判断として書かないでください。</li><li>段階ごとの読みを一つに丸めない：節「<a href="#ldd-reading-stages">段階によって、このやり方はどう読まれるか</a>」の表は、発達の段階ごとの読まれ方と、その読みのまま使える所を並べています。どの読みも、そのまま使えるものとして置いています。</li><li>いつ使うか・何を返すかは、元の読み物の巻末の節「<a href="love-driven-dev.html#ldd-ai">AI がこのページを使うとき</a>」にあります。</li></ul></details>
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="開発の言葉を場から切り離さずにどう確かめるか" open><summary><h2 class="sec-h2">開発の言葉を、場から切り離さずに、どう確かめるか</h2></summary><div class="secbody">
+
+
+<p>では、<a href="development.html">開発</a>の中で使われている言葉は、どう確かめればよいのでしょうか。</p>
+<p><a id="ldd-screen"></a>pjdhiro の見方では、<a href="kousou.html">構想</a>も、心の言葉も、価値も、場から生まれた渦に当てた名前で、渦は、場から切り離せません。それを、人や商品の中にある部品のように切り離して扱うところで、誤解が生まれる、と読めます。同じ名前が、受け取る人の発達の段階によって違うものとして届くこともあります（「<a href="developmental-stages.html#同じ言葉が段階で違って受け取られる">同じ言葉が、段階で違って受け取られる</a>」）。そこで、このページでは、開発の中で使われている言葉を、理論や指示を当てる前に確かめていきます。pjdhiro は、Love駆動開発を、考えたり決めたりする前に受け取る言葉や数字（入力）を整えるもの、渦を渦として扱っていないかと問うふるいと見ています。このふるいでは、価値、信頼、構想、創造といった言葉を、場や波から切り離された一つの物として扱っていないかを、最初に確かめます。</p>
+<p>確かめる場面は、三つに分かれます。受け取った言葉を確かめるとき（「<a href="business-words.html">事業の言葉は、どこで誤解されるか</a>」）、何かを形にするとき（「<a href="#ldd-design-field">デザインは、どこに関わるか</a>」）、そして、確かめると何が変わり、どこまで効くか（「<a href="#ldd-effects">入力を整えると、何が変わるか</a>」）です。一つ目は、別のページにあります。事業や経営の場面で使われている言葉を扱うので、話を事業に限ります。あとの二つは、このページの章で、例は事業から取りますが、話は事業に限りません。この見方が何の役に立ち、どんな場面で役立つかは、このページの章「<a href="#ldd-use">この見方は、何の役に立ち、どんな場面で役立つか</a>」で、まとめて見ます。</p>
+<div class="uml-ops">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>確かめる場面</th>
+<th>やり方を書いたページ</th>
+<th>考え方を書いたページ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="確かめる場面">受け取った言葉を確かめる</td>
+<td data-label="やり方を書いたページ">—</td>
+<td data-label="考え方を書いたページ"><a href="business-words.html">事業の言葉は、どこで誤解されるか</a>・<a href="developmental-stages.html#同じ言葉が段階で違って受け取られる">自我の発達段階とは</a></td>
+</tr>
+<tr>
+<td data-label="確かめる場面">何かを形にする</td>
+<td data-label="やり方を書いたページ">—</td>
+<td data-label="考え方を書いたページ"><a href="ldd-creation.html">創造は、どんな形をしているのか</a>・<a href="peirce-love-abduction.html#pa-design">パースの創造的な愛とアブダクションを、Love と呼びたいもので読む</a></td>
+</tr>
+<tr>
+<td data-label="確かめる場面">確かめると何が変わり、どこまで効くか</td>
+<td data-label="やり方を書いたページ">—</td>
+<td data-label="考え方を書いたページ"><a href="business-words.html#ldd-words">事業の言葉は、どこで誤解されるか</a>・<a href="trust.html#ldd-expect">期待は裏切られてからがキックオフ</a></td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>表は、三つの場面と、それぞれの場面の章が指しているページをまとめたものです。</p>
+</div></details><details class="sec" id="デザインはどこに関わるか" open><summary><h2 class="sec-h2">デザインは、どこに関わるか</h2></summary><div class="secbody">
+
+
+<p>では、何かを形にする側では、この見方はどう使えるのでしょうか。価値の認識や創造が、作り手の手の中だけで起きないとしたら、形にする作業は、どんな作業と呼べるのでしょうか。</p>
+<p><a href="design.html">デザイン</a>と聞くと、作り手が形を正確に、美しく整える仕事を思い浮かべます。その「正確に」を外した図があります。1931 年にハリー・ベックがまとめたロンドンの地下鉄の路線図は、地理の上で正確ではありませんでした。駅の位置も駅のあいだの距離も地上のとおりにせず、どの線がどこでつながり、どこで乗り換えられるかが一目で分かることを選んでいました。地下鉄の会社は、はじめ、急進的すぎるとして退けました。1932 年に試しに出して乗客の声を聞くと、評判は良く、翌年に刷られました。この図の良さを決めていたのは、地図としての正確さより、地下で乗り換えを探す人たちの使い方のほうでした。形にする作業は、図を描き上げたところで終わらず、使う人の中で良さが認められるところまで続いていた、と読めます。</p>
+<blockquote class="reader-callout reader-request">
+<p><a id="ldd-design-field"></a><strong>pjdhiro の見方：</strong>プロジェクトの　構想・設計・やり方　について、価値の認識や創造はデザイン作業です</p>
+</blockquote>
+<p>価値を感じている状態は受け取る人の意識の中にあり（「<a href="value.html">価値とは</a>」）、創造は場と揺らぎが渦を生む過程だ（「<a href="ldd-creation.html">創造は、どんな形をしているのか</a>」）、と見ています。そうだとすると、デザインという作業が関わる先は、形にするもの（渦）と、それが生まれ、受け取られる場の両方になります。場に関わるとは、形にする物や、それを作る人だけでなく、その周りの状況や関係、そこにある対立や揺らぎにも目を向けて作業すること、と読めます。場に関わっても、渦が思うように生まれるとは限りません。</p>
+<details class="acc"><summary>詳しく — 渦しか見られない人は、場の揺らぎを軽く見る</summary>
+
+<p>受け取る側の場から見ます。pjdhiro は、こう見ています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>渦しか見られない人は、場の揺らぎを軽視する。</p>
+</blockquote>
+<p>たとえば、商品に価値を埋め込むクリエーターを求める求人は、間違った行動ではない、と pjdhiro は言います。ただ、それを信じ込む人は、雇ったあとに、とんちんかんな指示を出して困らせるだろう、とも言います。その後、そのクリエーターが指示に困惑しながら価値創造を達成するかもしれない、とも言います。とんちんかんな指示の、ありそうな場面として挙げるのが、次の例です。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の例：</strong>（本人の言葉を、本人の頼みで言い直したもの）作り手が「市場調査はいらないので、良い商品を作らせてください。実際に顧客が使っている現場を見て、共感して感じ取りたいので、行かせてください」と願います。それに対して、雇った側が「現場を推測した調査があるので、その報告書を見てください」と返します。</p>
+</blockquote>
+<p>pjdhiro は、<a href="ldd-creation.html#ldd-vortex">言語や記号や数値は一面の切り取りで、場の渦を指している</a>と見ています。報告書は、現場を言葉や数にしたもので、渦の側にあります。現場に行くことは、その渦を生んでいる場の揺らぎに、体で触れに行くことです。</p>
+<p>🚧 報告書と現場の違いを、渦と場の揺らぎの言葉でどこまで言えるかは、工事中です。</p>
+</details>
+
+<details class="acc"><summary>詳しく — 作る側でも、成果を上げている渦だけを見ない</summary>
+
+<p>作る側の場も見ます。「<a href="business-words.html#ldd-creation">事業の言葉は、どこで誤解されるか</a>」の価値創造の段では、作る人もまた、場の中の一つの渦と読みました。「Love駆動開発の定義」の「<a href="ldd-concept.html#ldc-before">構想が言葉になる前から、動き始めているもの</a>」で引いた pjdhiro の体験（私が作ろうとしているようで、場が渦を巻くように生まれてくる）は、デザインや構想の成果についての言葉でした。pjdhiro は、個人という渦ばかり見ていると、場や、そこにある対立や揺らぎを軽く見がちになる、とも見ていました。成果を上げている人や組織について、pjdhiro はこう話しています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>「どんな環境でも成果を上げる」という、再現してるかのような人や組織を見ることがあります。天才かもしれないし、やり切る力かもしれないし、偶然かもしれないし、再現できているかのように取り繕ってるだけかもしれない。「成果を上げている」ことに対する視点がもっと多くても良いと思うことが多い。</p>
+</blockquote>
+<p>🚧 作る側の場の具体の事例と、それについての pjdhiro の発言は、工事中です。</p>
+</details>
+
+<details class="pd-column"><summary>プロジェクトデザイン論のトップページが置く「デザイン」</summary>
+
+<p>このページを置いている<a href="../index.html">プロジェクトデザイン論のトップページ</a>は、<a href="what-is-project-design.html">プロジェクトデザイン</a>を、「プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営み」と置いています。同じページは、ここでいう<a href="project.html">プロジェクト</a>は、「引かれてなってしまうこと（<a href="falling.html">Falling</a>）」「起きていること（Being）」「やること（Doing）」を含む出来事です、とも書いています。pjdhiro は、起きていることだけでなく、起きるであろうことや、起きるかもしれないことまで構想し、設計する、と見ていて、それを不確実性への対処と言い表しています。そうすると、関わる先は、やることの中身や、できあがる物に限られません。</p>
+</details>
+
+<details class="pd-column" id="ldd-thinking"><summary><span>思考の類型と、デザインルール<span class="pd-column__sub">論理・プロセス・システム・デザインの思考と、ボールドウィンとクラークのモジュール化</span></span></summary>
+
+<p>デザインの話には、デザイン思考のように「<a href="thinking.html">思考</a>」の名が付いた考え方がよく出てきます。ほかにも、論理的な思考、プロセス思考、システム思考などの名前があります。どれも、考えるという一つの営みのうち、どこに目を向けるかに名前を当てたもの、と見ることができます。ここでは、それぞれが何を見る考え方として書かれてきたかを、代表的な出どころから短く並べます。どの出どころを当てたかは、このページの整理です。</p>
+<ul>
+<li><strong>論理的な思考</strong>：根拠から結論へのつながりをたどる考え方として語られます。哲学者のデューイは 1910 年の『How We Think』の第 1 章で、ある信念を、それを支える根拠と、そこから導かれる結論に照らして、能動的に、粘り強く、注意深く吟味することを「反省的思考」と呼びました。</li>
+<li><strong>プロセス思考</strong>：物事を、止まった個の集まりでなく、成りゆく過程として見る考え方です。スタンフォード哲学百科事典の「プロセス哲学」の項は、存在は動的で、その動的なところを実在の説明の中心に置くべきだ、という前提に立つ哲学だと書いています。同じ項は、西洋の形而上学が長く、実在を静的な個の集まりとして書いてきた、とも書いています。</li>
+<li><strong>システム思考</strong>：部分よりも、部分どうしの関係と全体を見る考え方です。システム工学の知識体系（SEBoK）の「システム思考とは」の項は、センゲの言い方を引いて、全体を見るための規律、物でなく相互の関係を見るための枠組み、と書いています。同じ項は、範囲や時間の境界を狭く取りすぎると、いまの問題を解いた代わりに、ほかの場所や先の時間に同じか、より大きな問題を生む例が多い、とも書いています。</li>
+<li><strong>デザイン思考</strong>：IDEO のページは、デザイン思考を、複雑な問題を解くための人間中心のやり方と書いています。人にとって望ましいこと、組織にとって成り立つこと、技術でできることの三つを合わせる、という形です。独立ページ「<a href="management-drivers.html#デザイン思考">経営学の考え方は、どこまで効くか</a>」の表にも、デザイン思考を置いています。パースがアブダクションと呼んだ<a href="reasoning.html">推論</a>（驚くような事実から、それを説明する仮説へ遡る推論）からデザイン思考を見る試みは、独立ページ「<a href="peirce-love-abduction.html#pa-design">パースの創造的な愛とアブダクションを、Love と呼びたいもので読む</a>」に置いています（🚧 工事中）。</li>
+</ul>
+<p>デザインの側で「ルール」を考えた仕事に、ボールドウィンとクラークの『Design Rules, Vol. 1: The Power of Modularity』（2000）があります。クラークは当時、ハーバード・ビジネス・スクールの学長でした。二人は同じ年の対談で、IBM が 1960 年代のはじめに出した System/360 を、最初のモジュール式のコンピューターの系列として挙げています。コンピューターの部分を、別々の専門の組が互いに独立して設計でき、前もって決めた一組のデザインルールに従っている限り、つなげると一つに働く、という形です。</p>
+<p>ルールに従っていれば、ほかの部分の設計者に見えなくてよいところは、自由に変えられます。二人は、そこを「隠れた設計パラメーター」と呼んでいます。ボールドウィンは、こうしたモジュール性は偶然には生まれず、設計して作り込むものだ、とも言っています。ルールを知っていれば、誰でもそのシステムで働く部品を作れます。二人は、System/360 のあと、ディスク装置の設計者が次々と IBM を離れて自分の会社を作り、互換の装置で競ったことを、シリコンバレーの成長の大きな出来事に挙げています。</p>
+<p>このページの言葉で読むなら、デザインルールは、一つ一つの部品という渦よりも、渦が生まれる場の側の決めごとに近く見えます。pjdhiro は自分の一年の作業を、<a href="love-trajectory.html#lt-split">モジュールに切り分けるリファクタリング</a>に喩えています。</p>
+<p>では、考えることそのものは、何に動かされているのでしょうか。デューイは同じ第 1 章で、考えることの起こりを、何かの戸惑い・混乱・疑いに置きました。考えることは自然に燃え出すものでなく、それを呼び起こす何かがある、とも書いています。pjdhiro は、こう見ています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>思考も<a href="life-drivers.html">駆動源</a>は謎なんですよね。Loveかもしれない。知への欲望や欠乏、<a href="anshin.html">安心</a>感のための。</p>
+</blockquote>
+<details class="acc"><summary>出典</summary>
+
+
+
+<p>出典：Dewey (1910) <em><a href="https://www.gutenberg.org/ebooks/37423">How We Think</a></em>, Chapter I（Project Gutenberg にあるパブリックドメインの D. C. Heath 1910 年の版で本文照合済。第 1 章の第 1 節と第 4 節）／Seibt (2022) "<a href="https://plato.stanford.edu/entries/process-philosophy/">Process Philosophy</a>", <em>Stanford Encyclopedia of Philosophy</em>（公開の項で本文照合済。冒頭の節）／Adcock, Wells &amp; Lawson (2026) "<a href="https://sebokwiki.org/wiki/Systems_Thinking_Overview">What is Systems Thinking?</a>", <em>SEBoK</em>（公開の項の 2026-10-17 の版（版の番号 79415）で本文照合済。節 Thoughts on Systems Thinking。項は同じ月に「Systems Thinking Overview」と改題・改稿され、今の版にこの節は無い。センゲの言い方は Senge 2006, pp.68–69 からの、この項の引用）／IDEO "<a href="https://designthinking.ideo.com/">Design thinking</a>"（IDEO が公開している頁で本文照合済）／Baldwin &amp; Clark (2000) "<a href="https://www.library.hbs.edu/working-knowledge/more-than-the-sum-of-its-parts-the-impact-of-modularity-on-the-computer-industry">More Than the Sum of Its Parts: The Impact of Modularity on the Computer Industry</a>", <em>HBS Working Knowledge</em>, 2000-09-25（二人の本『Design Rules, Vol. 1』を紹介した対談。HBS が公開している頁で本文照合済。本そのものは読めていない）</p>
+</details>
+
+</details>
+
+<details class="acc"><summary>出典</summary>
+
+
+
+<p>ベックの路線図：London Museum "How Harry Beck revolutionised the Tube map"（<a href="https://www.londonmuseum.org.uk/collections/london-stories/harry-beck-revolutionised-tube-map/">ロンドン博物館が公開している頁</a>で本文照合済。1931 年の図、地理の正確さにこだわらずつながりと乗り換えを分かりやすくしたこと、はじめ急進的すぎるとして退けられたこと、1932 年の試しと乗客の声、1933 年に刷られたこと）。</p>
+</details>
+
+</div></details><details class="sec" id="入力を整えると何が変わるか" open><summary><h2 class="sec-h2">入力を整えると、何が変わるか</h2></summary><div class="secbody">
+
+
+<p>では、入力を整えると、何が変わるのでしょうか。</p>
+<h3 id="入力を整えると見る向きが一つ加わる"><span class="toc-sec"></span>入力を整えると、見る向きが一つ加わる</h3>
+<p>分析というと、一つの見方をじっと突き詰める姿が浮かびます。身の回りには、見方を足す分析もあります。健康診断の胸の写真に影が見つかると、精密検査では、CT で体の周りをぐるりと回りながら、いくつもの向きから測ったデータから断面の像を組み立て、一枚の写真では分からなかった影の大きさや深さを確かめます。道を選ぶナビも、平らな道の地図に、渋滞や工事、時間帯の混み方を重ねて、いちばん早い道を出します。地図の上でいちばん近く見える道が、重ねた情報で見ると、いちばん遅いこともあります。3D の眼鏡が、わずかにずれた二枚の絵から奥行きを生むのも、同じ形です。分析は、一つの見方を深く掘ることだけでなく、見方の軸を足して、平らに見えていたものを奥行きのある形で見ることでもあります。</p>
+<p>入力を整えることも、この形をしています。受け取った言葉や数字に、渦を渦として扱っていないかと問うと、名前の付いた形だけを見ていたところに、その形を生んでいる場の側から見る向きが、一つ加わります。</p>
+<blockquote class="reader-callout reader-request">
+<p><a id="ldd-effects"></a><strong>pjdhiro の見方：</strong>視点が多いと数直線が平面になるくらいの理解度と表現力になる。……渦のように認知しやすいものに惑わされることが減る。</p>
+</blockquote>
+<p>pjdhiro は、入力を整えることの効き目を、軽く考えても二種類と見ています。分析が鋭くなることと、バイアスが減ることです。ほかに、適用条件がわかる、定性的なことへの配慮ができる、変化に強くなる、なども挙げています。視点や次元が増えると、一列の数で見ていたものが面で見えるようになり、名前の付いた渦を、場から切り離された物として扱う誤りも起きにくくなります。理論や常識がどこまで効くかが見え、数に出ないものや、計画の外で起きること、これから起きるかもしれないことも、取りこぼしにくくなります。ただし、Love駆動開発を知っても、成功が約束されるわけではありません。その利点は、成功の確率を下げないようにすることにあるのかもしれません。使う人の認知レベルや性格によって、効き方も変わります。</p>
+<h3 id="分析が鋭くなりバイアスが減る"><span class="toc-sec"></span>分析が鋭くなり、バイアスが減る</h3>
+<details class="acc"><summary>詳しく — ① 分析が鋭くなる（二つの軸で見る、いくつもの見方を使う）</summary>
+
+<p><a id="ldd-use-1"></a>視点や次元が増えると、一列の数で見ていたものが、面で見えるようになります。pjdhiro は、理解度と表現力が、数直線が平面になるくらい変わると見ています。Love駆動開発の見方では、<a href="survival-trust-signals.html#ldd-signals">生存と信頼の二つの信号</a>と、直角に立つもう一本の軸である<a href="lack.html#ldd-kesson">虚軸</a>が、その増えた軸にあたります。</p>
+<p>経営の実務にも、軸を増やして見る道具があります。1970 年、ボストン・コンサルティング・グループの創業者ヘンダーソンは、製品を市場の成長率と（相対的な）市場占有率の二つの軸で四つに分け、それぞれを「金のなる木」「花形」「問題児」「負け犬」（原文は cash cows・stars・question marks・pets）と呼びました。成長だけ、利益だけ、という一つの物差しでは見えない、事業の組み合わせの釣り合いが見えるようになります。</p>
+<details class="acc"><summary>注 — この二つの軸の、その後</summary>
+
+<p>この二つの軸は、今もそのまま当てはまるわけではありません。同じ会社は 2014 年の振り返りで、市場占有率がもう、続く業績を直接には予測しないこと、米国の上場企業を事業の単位に見立てて比べると、調べた業界の 75% で、事業が区分のあいだを移る速さが上がり、それらの業界では一つの区分にとどまる平均の期間が、1992 年の約 4 年から 2012 年の 2 年足らずに縮んだことを書いています。</p>
+</details>
+
+<p>研究の側では、一人の中でも、最初の答えとは少し違う知識に戻って二つ目の答えを出し、二つを平均すると、誤りが減るという研究があります（ヘルツォークとヘルトヴィヒ、2009 年）。</p>
+<details class="acc"><summary>出典</summary>
+
+
+
+<p>出典：Henderson (1970) "<a href="https://www.bcg.com/publications/1970/strategy-the-product-portfolio">The Product Portfolio</a>", BCG（BCG が公開している頁で本文照合済）／Reeves, Moose &amp; Venema (2014) "<a href="https://www.bcg.com/en-gb/publications/2014/growth-share-matrix-bcg-classics-revisited">BCG Classics Revisited: The Growth Share Matrix</a>", BCG（BCG が公開している頁で本文照合済）／Herzog &amp; Hertwig (2009) "<a href="https://doi.org/10.1111/j.1467-9280.2009.02271.x">The wisdom of many in one mind</a>", <em>Psychological Science</em> 20(2):231（マックス・プランク人間発達研究所の図書館にあった誌面の PDF の Wayback の記録（2017 年 8 月 9 日）で本文照合済。p.231 の要旨）。</p>
+</details>
+
+</details>
+
+<details class="acc"><summary>詳しく — ② バイアスが減る（抽象を具体と取り違える誤りと、それを減らす方法）</summary>
+
+<p><a id="ldd-use-2"></a>渦のように認知しやすいものに、惑わされることが減ります。pjdhiro は、認知の歪みや限界への対処になると見ています。「<a href="ldd-creation.html">創造は、どんな形をしているのか</a>」の畳み「<a href="ldd-creation.html#ldd-vortex">言葉は、波間に見えた渦の名前</a>」で、人が名前を当てたのは認知しやすい形だった、と見ました。名前の付いた渦を、場から切り離された物として扱うところで、誤りが起きやすくなります。</p>
+<p>哲学者のホワイトヘッドは、1925 年の『科学と近代世界』の第 3 章で、抽象を具体と取り違える誤りを「置き違えられた具体性の誤り」と名付けました。同じ箇所で、知性がこの罠に落ちる必要はない、とも書いています。抽象を捨てるのでなく、抽象だと分かったうえで使う、という向きです。渦に名前を当てることと、名前の付いた渦を物として扱うことの違いは、この区別と同じ形をしています。</p>
+<p>心理学では、偏りを減らす方法が調べられてきました。モアウェッジらは 2015 年、二つの実験で三つずつのバイアス（確証バイアスやアンカリングなど）を扱い、ゲームか動画で一度訓練するだけで、偏りが中程度から大きな幅で減り、8 週後または 12 週後も効果が残ったと報告しています。</p>
+<p>投資の実務でも、同じことが語られてきました。バーバーとオディーンは 2000 年、米国の一つの証券会社の 6 万 6 千あまりの家計の売買（1991〜1996 年）を調べ、いちばんよく売買した家計の、取引の費用を引いた年の成績が 11.4% で、市場の 17.9% を大きく下回ったことを示し、その売買の多さを自信過剰で説明できる、と論じました。投資家のチャーリー・マンガーは 1994 年の講演で、「ハンマーしか持たない人には、どの問題も釘に見える」という言い回しを引き、いくつもの分野の考え方を格子のように組み合わせて持つよう勧めました。視点を増やすことと、偏りを減らすことを、一つの手立てとして語っている例です。</p>
+<details class="acc"><summary>出典</summary>
+
+
+
+<p>出典：Whitehead (1925) <em><a href="https://www.gutenberg.org/ebooks/68611">Science and the Modern World</a></em>, Chapter III（Project Gutenberg にあるパブリックドメインの Macmillan 1925 年の版で本文照合済。第 III 章、本の索引で p.72）／Morewedge, Yoon, Scopelliti, Symborski, Korris &amp; Kassam (2015) "<a href="https://openaccess.city.ac.uk/id/eprint/12324/">Debiasing decisions</a>", <em>Policy Insights from the Behavioral and Brain Sciences</em> 2(1):129（City, University of London の機関リポジトリにある著者稿で本文照合済。著者稿 pp.2–3）／Barber &amp; Odean (2000) "<a href="https://faculty.haas.berkeley.edu/odean/Papers%20current%20versions/Individual_Investor_Performance_Final.pdf">Trading is hazardous to your wealth</a>", <em>Journal of Finance</em> 55(2):773（著者 Odean のカリフォルニア大学バークレー校の頁にある誌面の PDF の Wayback の記録（2026 年 10 月 6 日）で本文照合済。p.773 の要旨）／Munger (1994) "<a href="https://www.stripe.press/poor-charlies-almanack/book">A Lesson on Elementary, Worldly Wisdom</a>", 南カリフォルニア大学での講演（出版社 Stripe Press が公開している <em>Poor Charlie's Almanack</em> のウェブ版の Talk Two で本文照合済）。</p>
+</details>
+
+</details>
+
+<p>人の心のいまを分析するときに、いくつもの見方を重ねて使う pjdhiro のやり方の事例は、「心の現状分析手法」にまとめています。</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="psyche-asis.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（私の場合）</span><span class="reader-linkcard__sub">初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する。自分や目の前の人の心のいまを見る、pjdhiro のやり方の事例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
+</a>
+</div>
+
+<h3 id="ほかに何が変わるのか"><span class="toc-sec"></span>ほかに、何が変わるのか</h3>
+<details class="acc"><summary>詳しく — ほかに：適用条件がわかる</summary>
+
+<p><a id="ldd-use-3"></a>理論や常識が、どこまで効くかが見えるようになります。pjdhiro は、これを元の読み物の大きな貢献と見ています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>既存のカルチャーや価値観・視点のメジャーなものを並べ、それが何で駆動しているのかを言葉にし、それらでは説明できない、または、うまくいかない、そういうものに対応するために Loveと呼びたいもの　を知ることで、善とされたものが条件付きであったことに気づくのではないか？</p>
+</blockquote>
+<p>その条件が見えてくる例として、pjdhiro は、<a href="metacognition.html">メタ認知</a>と、他者の視点を取ることを挙げています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>例えば　メタ認知は自己の対象化であり他者視点取得はとある自我の発達段階にとって成長を意味するが、その段階に到達している人は停滞を意味する。などの既存理論の効く範囲を特定していけますね。</p>
+</blockquote>
+<p>他者の視点を取ることが良いことかどうかは、pjdhiro の見方では、その人が発達のどの段階にいるかで変わります。<a href="business-words.html#ldd-profit">利益と長期の問い</a>も、pjdhiro が、善いとされることが条件付きの正解である例として挙げたものです。<a href="ldd-drivers.html#ldr-seven">経営学の表</a>の「効果的な状況」の列と、<a href="business-words.html#ldd-words">心の言葉の表</a>の「効く条件」の行に、それぞれの条件を書いています。</p>
+<details class="acc"><summary>詳しく — 自己の対象化、他者の視点、段階ごとに対象にできるもの</summary>
+
+<p>メタ認知は、意識の研究では、認知を対象とする高次の過程と書かれます（Overgaard と Sandberg、2012 年）。自分が考えていることを、考えの対象として見る働きです。</p>
+<p>成人の発達の研究では、ある段階でその中から見ていて対象にできないものが、次の段階では対象として見えるようになる、と書かれます。オファロンは、一つの段階を一つの視点として定義し、何人称の視点を取れるかで数えています（2020 年、p.18。「自我の発達段階とは」の「<a href="developmental-stages.html#何が脅威に見えどう守るかが段階で変わる">何が脅威に見え、どう守るかが、段階で変わる</a>」の章）。自分の考えや価値観も、その中から見ているあいだは見えず、対象になったときに見えるようになります。自分自身も、この移り変わりの中で、少しずつ対象として見えるようになります。</p>
+<p>段階ごとに何が対象として見えるようになるかは、<a href="developmental-stages.html#何を対象にできるかできないか">自我の発達段階とは</a>の「何を対象にできるか、できないか」の表に、オファロンとバルタの記述から要約して並べています。他者の視点と自分の見え方に関わるところを拾うと、2.0 で相手から自分がどう見えるか、2.5 で相手の気持ち、3.0 で少し離れて見た自分、4.0 で考えている自分と、自分の価値観が育ちや文化で作られたこと、4.5 で相手が自分をどう見ているかと、自分の意味づけの仕組みが、対象として見えるようになります。</p>
+<p>クック＝グロイターの段階の記述にも、他者の見方の扱いが段階ごとに出てきます。専門家の段階では、他人の見方に開くと今の確かさを失うことが、怖れになります（2013 年、pp.39–40）。多元の段階では、いくつもの視点が見えていて、公平さと声の尊重が強すぎると、一方的と見られる恐れから決められなくなる、と書かれています（pp.53・58–59）。前の段階の人にとって、他者の視点を取ることは、怖れを越えて、まだ対象にできなかったものを見えるようにすることにあたり、すでにいくつもの視点が見えている人にとっては、今いるところにとどまることにもなりえます。</p>
+<p>🚧 pjdhiro の言う成長と停滞を、この二つの段階の記述にこう当てるのは Claude の読みで、pjdhiro にはまだ確かめていません。主体と客体の考えを、キーガン（1982 年）の原典の本文で確かめることも、工事中です。</p>
+<details class="acc"><summary>出典</summary>
+
+
+
+<p>出典：<a href="https://doi.org/10.1098/rstb.2011.0425">Overgaard &amp; Sandberg (2012)</a> "Kinds of access: different methods for report reveal different kinds of metacognitive access", <em>Philosophical Transactions of the Royal Society B</em> 367(1594):1287（出版社の PDF の Wayback の記録（2019 年 10 月 27 日）で本文照合済。p.1287。照合の記録は「<a href="https://uminomae.github.io/project-design-theory/as/">意識とは</a>」の文献の記録（意識と気づき）にある）／O'Fallon (2020) "<a href="https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf">States and STAGES: Waking up Developmentally</a>", <em>Integral Review</em> 16(1)（本文照合済。段階を視点として定義する p.18）／Cook-Greuter (2013) "<a href="https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1&#39;14%2097p%5B1%5D.pdf">Nine Levels of Increasing Embrace in Ego Development</a>", prepublication version（本文照合済。専門家 pp.39–40、多元 pp.53・58–59）。</p>
+</details>
+
+</details>
+
+</details>
+
+<details class="acc"><summary>詳しく — ほかに：定性的なことへの配慮ができる（測りやすいものだけを測ると）</summary>
+
+<p><a id="ldd-use-4"></a>数に出ないものを、取りこぼしにくくなります。元の読み物では、<a href="lack.html#ldd-kesson">虚軸</a>の値が、記号の上では 0 に読まれることを見ました。信頼に関わる価値や、形容詞の数ほどの軸でできている価値も、数に載せると抜け落ちやすいものです。</p>
+<p>社会心理学者のキャンベルは、1976 年の論文で、少なくとも米国で見た傾向として、量的な社会指標を社会の意思決定に使えば使うほど、その指標は歪められる圧力を受けやすくなり、見張るはずの社会の動きを歪めやすくなる、と書きました。数に載せた時点で、数に載らないものは見張りの外に出ます。</p>
+<details class="acc"><summary>出典</summary>
+
+
+
+<p>出典：Campbell (1976) "<a href="https://jmde.journals.publicknowledgeproject.org/index.php/jmde_1/article/view/297">Assessing the Impact of Planned Social Change</a>", Western Michigan University の Evaluation Center の Occasional Paper Series 8（<em>Evaluation and Program Planning</em> 2(1):67, 1979 にも所収。リンク先の <em>Journal of MultiDisciplinary Evaluation</em> 7(15), 2011 の再掲（オープンアクセス誌の出版社の版）で本文照合済。p.34）。</p>
+</details>
+
+</details>
+
+<details class="acc"><summary>詳しく — ほかに：変化に強くなる（点と点は、振り返ってつながる）</summary>
+
+<p><a id="ldd-use-5"></a>計画の外で起きることを、取りこぼさずに受け取れるようになります。これから起きるかもしれない変化にも、起きる前から構えていられます。<a href="ldd-concept.html#ldc-before">一人の中で点がつながること、場が揺らいでいること</a>、<a href="trust.html#ldd-expect">期待は裏切られてからがキックオフ</a>という pjdhiro の見方、レジリエンスを新たな自分が創られていく過程と見る pjdhiro の見方（<a href="business-words.html#ldd-words">心の言葉の表</a>）が、ここにつながります。</p>
+<p>スティーブ・ジョブズは、2005 年 6 月 12 日、スタンフォード大学の卒業式のスピーチで、大学をやめたあとにもぐり込んだカリグラフィーの授業が、10 年後に最初のマッキントッシュの美しい文字につながった話をしました。そして、点と点は先を見てつなぐことはできず、振り返ってつなぐしかない、だから、点はいつか何らかの形でつながると信じるしかない、と話しました。pjdhiro は、一人の中で準備が始まっていたかのように感じることを、この話に近いと見ています。</p>
+<details class="acc"><summary>出典</summary>
+
+
+
+<p>出典：Jobs (2005) "<a href="https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says">You've got to find what you love</a>", スタンフォード大学の卒業式のスピーチ（Stanford Report, 2005 年 6 月 14 日に全文。リンク先と元の頁の Wayback の記録（2024 年 5 月 15 日・2005 年 6 月 17 日）で本文照合済）。</p>
+</details>
+
+</details>
+
+<h3 id="効き方は使う人と立場で変わる"><span class="toc-sec"></span>効き方は、使う人と立場で変わる</h3>
+<details class="acc"><summary>詳しく — 効く範囲と相性</summary>
+
+<p>pjdhiro は、Love駆動開発をテストコードにたとえています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>たくさんあるテストコードの一つですよ。私の論で分解できるものがある。誤解を解くように。それは使用者の認知レベルや性格によっても違う。相性はありますね。</p>
+</blockquote>
+<p>引用のとおり、使う人の認知レベルや<a href="personality.html">性格</a>によって、効き方が変わります。「<a href="business-words.html#ldd-creation">事業の言葉は、どこで誤解されるか</a>」の章の価値創造の段で作る人について書いたように、使う人もまた、一つの渦と見ることができます。使うのは、経営者や指示を出す側とは限りません。</p>
+</details>
+
+<details class="acc"><summary>詳しく — 指示を受ける側にとって</summary>
+
+<p>pjdhiro は、「そんな調査をせずとも作るのがプロでしょう」とべき論を押し付けてくるクライアントもいる、と言います。創造は人の能力でなんとかするもの、という見方が、べき論として出た形と読めます。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>そういうクライアントに巻き込まれないために生きる術かもしれませんね</p>
+</blockquote>
+<p>指示の出どころが、価値を記号の側だけで、創造を能力の側だけで見ているところにあると分かれば、べき論を自分の足りなさとして受け取らずに済むのかもしれません。</p>
+</details>
+
+<details class="acc"><summary>詳しく — 儲けることと、価値を認識できること</summary>
+
+<p><a id="ldd-profit-aware"></a> pjdhiro は、価値は顧客の意識で生まれ、顧客の知識や意識で変わるものと見ています。社会の側が公害や副作用を認識していなければ、悪い製品にも価値があることになり、取り繕いと副作用だらけの製品を販売するほうが儲かり、それを知っている人は倫理観で儲からない、と見ています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>ビジネスで儲けることと、価値を認識できることは別。知らない方が儲かることも多い。顧客との相性で決まるということへの気づきでもあります</p>
+</blockquote>
+<p>善悪で裁かずに、何が価値として認識されているかを、構造として見ることができます。</p>
+</details>
+
+<aside id="ldd-go-listening" class="reader-listening glow-card" aria-labelledby="ldd-go-listening-title">
+  <h3 id="ldd-go-listening-title" class="reader-listening__title">あわせて聴きたい</h3>
+  <p>おっくせんまん。一点へ収束しそうな瞬間に、数字を剥がす。裁かず、固定せず、出来事を模様として見る。</p>
+  <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/4JK0mde40oht6yuwDS2qYE" title="Spotifyで聴く 郷ひろみ「2億4千万の瞳 -エキゾチック・ジャパン-」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+</aside>
+
+</div></details><details class="sec" id="この見方は何の役に立ちどんな場面で役立つか" open><summary><h2 class="sec-h2">この見方は、何の役に立ち、どんな場面で役立つか</h2></summary><div class="secbody">
+
+
+<p>ここまでの話を聞いた読者は、次のように問うだろう、と pjdhiro は言います。</p>
+<blockquote class="reader-callout reader-request">
+<p><a id="ldd-use"></a><strong>pjdhiro の問い：</strong>で、それってなんの役に立つの？どう使うの？</p>
+</blockquote>
+<p>仕事や社会では、再現性、ベストプラクティス、成功の方程式、事業計画のような、さまざまなやり方が話題になります。こうした言葉を聞くと、役に立つ考え方とは、うまくいったやり方の形のことで、その形をまねれば、ほかでも同じように効く、と思えてきます。物理学者のファインマンは、1974 年にカリフォルニア工科大学の卒業式で話した講演で、南の海の島の、カーゴ・カルト（積み荷の信仰）と呼ばれる人々の話をしています。ファインマンの語るところでは、戦争のあいだ、島には飛行機が降り、たくさんの物資を運んできました。人々は、同じことがまた起きてほしいと、滑走路のようなものを作り、両脇に火を焚き、木の小屋に人を座らせ、木のヘッドホンと竹のアンテナを付けて、飛行機を待ちました。形は申し分ないのに、飛行機は降りてこなかった、とファインマンは語ります。ファインマンは、これを、研究の決まりや形には従っているのに、何か肝心なものが欠けている科学のたとえにしました。仕事のやり方でも、うまくいった形をまねる前に、その形がどんな状況の中でうまくいったのかを確かめないと、同じことが起きえます。</p>
+<p>この見方の使い道は、理論や指示を当てる前に、受け取ったものを確かめることです。それを、受け取った言葉を確かめるとき（「<a href="business-words.html#ldd-vision">事業の言葉は、どこで誤解されるか</a>」）と、何かを形にするとき（このページの「<a href="#ldd-design-field">デザインは、どこに関わるか</a>」）に当て、確かめると何が変わるかを、このページの「<a href="#ldd-effects">入力を整えると、何が変わるか</a>」で見ました。</p>
+<h3 id="役立つと見ている場面">役立つと見ている場面</h3>
+<p><a id="ldd-scenes"></a>経営学や<a href="project-management.html">プロジェクトマネジメント</a>の考え方は、それぞれ、よく効く場面を持っています。「<a href="ldd-drivers.html#ldr-seven">経営学は、何を駆動源と見てきたか</a>」の表は、代表的な考え方を、効果的な状況とともに並べました。この見方がどんな場面で、どんな条件で役立つかを並べると、それらとの違いが見えやすくなります。pjdhiro は、役立つ場面を次のように見ています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>私は、プロジェクト発注者に役立つ視点だと思っています。また、不安に対する感情処理を防衛（焦燥や責任回避）ではない成熟した形で行いたい場合など。</p>
+</blockquote>
+<p>日本の外の読者についても、pjdhiro は役立つ場面を見ています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>禅に興味のある日本以外の文化圏の人には、異なる視点として役立つと思う。瞑想やマインドフルネスに興味のある方とか。</p>
+</blockquote>
+<p>一つめは、プロジェクトを発注する側の場面です。二つめは、<a href="anxiety.html">不安</a>が湧いたときに、焦りや責任の回避という守りに頼らずに、<a href="emotional-processing.html">感情を処理</a>したい場面です。不安は消すものではない、という見方は「信頼とは」の「<a href="trust.html#ldd-uncertain">不安とは、何か</a>」の章で、守りのしくみは「<a href="defense-mechanisms.html">心理的防衛機制とは</a>」で見ました。三つめに pjdhiro が挙げたのは、日本以外の文化圏で、禅や瞑想、マインドフルネスに関心を持つ人が、異なる視点としてこの見方に触れる場面です。元の読み物が禅や仏教の言葉を引いた場所は、「<a href="ldd-viewpoints.html">五つの視点で見る</a>」の「<a href="ldd-viewpoints.html#ldd-zen">禅の視点で見る</a>」の章に並べました。</p>
+<p>四つめは、<a href="decision-making.html">意思決定</a>をする場面です。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>意思決定の品質に影響します。物事の一面にとらわれずに済むからです。それは、詐欺・搾取・取り繕い・巻き込みなどの搾取的な侵入を防ぐ、個人のセキュリティのようなものです。違う言い方をすれば、物事を分けて明確にするだけでも、その理解は道具として使えます。けれども、意思決定者は、それを利用するかどうかを判断しなければなりません。</p>
+</blockquote>
+<p>カードの後半で何を伝えたかったかを、pjdhiro は次のように書き足しています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>ある概念を道具として利用するだけなら、理解のために“分解して明確にする”ことだけで足りるかもしれない。しかし、その概念が解決の道具としてふさわしいかは、分離したものを包摂するように抽象的、包摂的、非二元的に扱える方が多軸の視点で立体的に捉えることができる。</p>
+</blockquote>
+<p>切り分けて明確にすれば、道具としては使えます。けれども、その道具が解決にふさわしいかを判断するには、切り分けたものを包み込むように扱うほうが、いくつもの軸から立体的に見られる、ということです。</p>
+<p>では、決めるときに何を価値とするかは、どうでしょうか。pjdhiro は、自分の意思決定の個性を次のように見ています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>私の個性として、営利と非営利の両方を睨んでる。ファイナンスと会計は基礎として持っています。また、レーダーチャートのような多軸の価値をz方向に押すようにプロジェクトの意思決定をする。価値に対する価値観が少し多軸かもしれません。</p>
+</blockquote>
+<p>ファイナンスと会計は、お金の物差しで価値を測る道具です。お金の物差しだけで決めたときに何を壊しうるかは、「事業の言葉は、どこで誤解されるか」の「<a href="business-words.html#ldd-profit">利益と、長期の問い</a>」で見ました。pjdhiro は公開の投稿「<a href="https://uminomae.github.io/pjdhiro/20250429AlternativeInvestment/">人生の60/40ポートフォリオ</a>」でも、「営利と非営利は難しい」と書き、虚軸のような無相関の方向に正解のヒントがある、と見ています。</p>
+<p>🚧 工事中：この四つめの場面を支える事例やたとえは、これから補います。それぞれの場面で、この見方が何をもたらすかと、その表が並べた効果的な状況との違いも、これから書きます。</p>
+<h3 id="コミュニケーションの場面で">コミュニケーションの場面で</h3>
+<p><a id="ldd-communication"></a>コミュニケーションの場面について、pjdhiro は、自分や目の前の人の心のいまを見るやり方を、Love駆動のコミュニケーションと見ています。その事例は「心の現状分析手法」にまとめています。</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="psyche-asis.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（私の場合）</span><span class="reader-linkcard__sub">初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する。自分や目の前の人の心のいまを見る、pjdhiro のやり方の事例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
+</a>
+</div>
+
+<h3 id="これから求められるスキル世界経済フォーラムとの重なり">これから求められるスキル（世界経済フォーラム）との重なり</h3>
+<p><a id="ldd-skills2030"></a>世界経済フォーラムは、報告『<a href="https://www.weforum.org/publications/the-future-of-jobs-report-2027/">仕事の未来レポート2027</a>』（2026 年 12 月）で、世界の雇用主への調査から、2032 年に中核となるスキルを示しました。今すでに中核と考える雇用主が多く、2032 年までに使われ方が増えると見込む雇用主も多いスキルです。報告の本文がこの区画に挙げるのは、AI リテラシー、AI・自動化・データの活用、機敏さ・柔軟性・レジリエンス、創造的思考、分析的思考とシステム思考、リーダーシップと社会的影響力、協働、好奇心と生涯学習です。区画の中心寄りには、サイバーセキュリティとネットワーク、品質とリスクの管理、人材管理、ビジネスの倫理とガバナンス、動機付けと自己認識、積極的傾聴と共感が入ります。</p>
+<p>一つ前の版の『<a href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/">仕事の未来レポート2025</a>』（2025 年）にも、同じ考え方の図「2030 年の中核スキル」がありました。その図を見て、pjdhiro は次のように書いています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の思い：</strong>この新しいスキルの獲得に役立つと嬉しいと思う。</p>
+</blockquote>
+<p>2027 年の報告の区画のうち、Love駆動開発の章と話題が重なるのは、次の六つです。読むとそのスキルが身につくかは確かめていません。</p>
+<ul>
+<li>動機付けと自己認識：自分の<a href="emotion.html">感情</a>を対象として観る感情メタ認知（「信頼とは」の「<a href="trust.html#ldd-discern">信頼と似た感じは、なぜ見分けにくいのか</a>」）と、止観（「<a href="shikan.html">止観とは</a>」）で自分の中を観ること（「鍛える・修行する」の章「<a href="ldd-practice.html#ldd-practice">どう鍛えるのか、どう修行するのか</a>」）。</li>
+<li>機敏さ・柔軟性・レジリエンス：レジリエンスを、本人の強さだけでなく、逆境のあとに周りの支えとともに起きる立ち直りの流れとして見る段（「<a href="business-words.html#レジリエンス">レジリエンス</a>」）と、この章の二つめの場面（不安を、守りに頼らずに処理する）。</li>
+<li>好奇心と生涯学習：自分をデバッグし続ける、という pjdhiro の見方（「<a href="ldd-concept.html#ldd-debug">Love駆動開発の定義：確かめて直す行程と、自己刷新</a>」）。</li>
+<li>分析的思考とシステム思考：報告では一つの項目ですが、ここでは二つの働きとして読みます。切り分けて明確にすることと、切り分けたものを包み込むように、いくつもの軸から見ることです（この章の四つめの場面）。</li>
+<li>創造的思考：物事が生まれるときの形（「<a href="ldd-creation.html#創造はどんな形をしているのか">創造は、どんな形をしているのか</a>」）。創造的思考の一般の定義と研究は、独立したページ「<a href="creative-thinking.html">創造的思考とは</a>」に、仮説を立てる思考との関わりは「<a href="hypothesis-thinking.html">仮説思考とは</a>」に並べています。</li>
+<li>積極的傾聴と<a href="empathy.html">共感</a>：ロジャーズが共感と呼んだ聞き方（相手の言うことを注意深く聞き、少し言い換えて返す）を、守りがゆるむ状況の一つとして見る段（元の読み物の「<a href="love-driven-dev.html#心の防衛はどんな状況でゆるむのか">心の防衛は、どんな状況でゆるむのか</a>」）。</li>
+</ul>
+<p>Love駆動開発の章に限らず、報告のスキル 16 のそれぞれに、このサイトのどのページが当たるか（当たらないものも含めて）を知りたい方には、次の案内のページがあります。報告の調べ方と三つの並びも、そこにまとめています。</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="wef-2027-skills.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">2032 年に求められるスキルと、このサイトの読み物</span><span class="reader-linkcard__sub">報告が挙げるスキル 16 のそれぞれに、このサイトのどのページが当たるかを、根拠の一文とともに並べた表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/wef-2027-skills.html</span></span>
+</a>
+</div>
+
+<details class="acc"><summary>詳しく — 報告は、スキルをどう分け、どう選んだか</summary>
+
+<p>報告が 34 のスキルについて雇用主に何を聞き、図 3.13「Core skills in 2032」の区画をどう決めたかは、案内のページの「<a href="wef-2027-skills.html#wf-report">報告は、どんなスキルを挙げたか</a>」にあります。英語の名前も、そこの表にあります。上に挙げたのは、本文がこの区画として名指したスキルで、図では、技術のリテラシー（AI を除く）も同じ区画にあります。</p>
+<p>図の色で見ると、Love駆動開発と重なると読んだ六つは、どれも報告の五つの領域のうち、人を中心にしたスキル（Human-centric skills）の領域に入ります。領域の分け方と、この領域の説明も、案内のページの同じ節にあります。ソフトスキルやヒューマンスキルと呼ばれてきた力と、重なる所の多い領域です。</p>
+<p>報告は、縮む職から伸びる職へ移る道筋の試算も、初めて本体に組み込みました。隔たりを縮める側の大きな三つ（分析的思考とシステム思考・好奇心と生涯学習・創造的思考）と、その数は、「<a href="creative-thinking.html#ct-wef">創造的思考とは</a>」にあります。動機付けと自己認識は、縮む職から伸びる職への道筋では、隔たりを縮めも広げもしませんでした。積極的傾聴と共感は、どの道筋でも隔たりを縮めも広げもしない項目として、図から外されています。</p>
+<p>一つ前の版とは聞いたスキルの数と分け方が変わったので、同じ物差しの上では比べられません。共感と積極的傾聴（empathy and active listening）は、そのときは、今は中核だが 2030 年までに大きく増えるとは見込まれない区画（右下）にありました。</p>
+<details class="acc"><summary>出典</summary>
+
+
+
+<p>出典：World Economic Forum (2026) <a href="https://www.weforum.org/publications/the-future-of-jobs-report-2027/"><em>Future of Jobs Report 2027</em></a>（2026 年 12 月。<a href="https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf">報告の PDF</a> で本文照合済。五つの領域と「Human-centric skills」の説明 Box 3.1・p.34、34 のスキルと 2027 年の中核スキル p.36・図 3.3 p.37、使われ方の増減の問い p.43、2032 年の中核スキルの本文と図 3.13 p.53、職を移る道筋を本体に組み込んだのは初めて p.64、隔たりを縮める 32・31・29 と 138 の道筋、動機付けと自己認識 p.76、図 4.10 と積極的傾聴と共感を図から外した注 p.78）。World Economic Forum (2025) <a href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/"><em>The Future of Jobs Report 2025</em></a>（<a href="https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf">報告の PDF</a> で本文照合済。2030 年の中核スキルの本文と共感と積極的傾聴の区画 p.40、図 3.6 p.41）</p>
+</details>
+
+</details>
+
+<p>残りのうち、リーダーシップと社会的影響力と、人材管理についても、pjdhiro は、この見方が使えると見ています（リーダーシップの語は「<a href="leadership.html">リーダーシップとは</a>」）。</p>
+<h3 id="活きるのはやり方と状況がずれているとき">活きるのは、やり方と状況がずれているとき</h3>
+<p>どんな仕事にも要るわけではない、とも pjdhiro は見ています。何も考えずに、剥き出しの支配欲で動いても利益が出るビジネスはあり、この見方を知らなくてもうまくいく領域があります。この見方が活きるのは、手元のやり方が前提にしている状況と、目の前の状況がずれているときです。「<a href="ldd-drivers.html#ldr-seven">経営学は、何を駆動源と見てきたか</a>」の表のように、どの考え方にも効く状況があります。決まった顧客に決まったものを届ける仕事では、今のやり方がそのまま効きやすく、相手が広く、何を求めているかが読みにくい仕事では、ずれが起きやすい、と pjdhiro は見ています。</p>
+<p>この見方の位置を、よく知られた言葉で示すと、近くにあるのはティール組織の議論です。フレデリック・ラルーは、2014 年の本『Reinventing Organizations』（邦訳『ティール組織』）で、組織の形を段階として並べました。ラルーは、後の段階をより良いものと読まず、世界へのより複雑な向き合い方と読むほうがよいと書き、どの段階にも、よく合う状況があるとしています。その先のティールへ移ることを、ラルーは、自分のエゴから距離をとり、コントロールしたい、よく見られたい、なじみたいという欲を小さくすることとして描きました。生き方には、恐れと欠乏から生きるのと、信頼と豊かさから生きるのとの二つがある、とも書いています。</p>
+<p>近いと読んだのは、この二つの生き方が、元の読み物が「<a href="survival-trust-signals.html">生存と信頼の信号</a>」と呼んできたものと向きが近く、どの段階にも合う状況があるという見方が、上の段の、どの考え方にも効く状況がある、という見方と重なるからです。</p>
+<details class="acc"><summary>詳しく — ティール組織は、組織の形をどう並べたか</summary>
+
+<p>ラルーは、組織の形を五つの色で並べています。色は、哲学者ウィルバーの色の呼び方を借りたものです。赤は、命令する権威で動き、長が恐れを与え続けて下の者を従わせる組織です。琥珀は、決まった役割と階層、繰り返せる手順で動く組織です。オレンジは、目標を与え、自由と報酬で人を動かす組織で、たとえは機械です。緑は、協力と平等を重んじ、文化と価値に投資する組織で、たとえは家族です。ティールは、その先の段階です。どの段階も前の段階を含んで超え、組織の色は、人でなく仕組みと慣行の重心で言うもので、同じ組織でも部署ごとに違う、とラルーは書いています。組織がどの段階で動くかは、その指導者が世界を見る段階で決まり、組織は指導者の段階を超えては進まない、とも書いています。</p>
+<p>ラルーは、先駆の組織 12 を調べ、そこから三つの突破を挙げました。自主経営（self-management）は、階層にも合意にも頼らない、対等な関係の仕組みです。全体性（wholeness）は、自分のすべてを職場に持ち込むよう誘う慣行です。進化する目的（evolutionary purpose）は、未来を予測しコントロールしようとする代わりに、組織が何になりたいかに耳を澄ますことです。</p>
+<p>この議論の確かさには、限りがあります。ラルー自身が、ティールの組織が成果の飛躍をもたらすかは統計では示せず、逸話の証拠に頼るしかない、12 の組織の標本では広い結論は出せない、と書いています。そのうえで、伝統的な組織と同じかそれ以上の成果は示せている、とも書いています。ティール組織についての研究を集めた 2019 年の文献レビューも、この主題には総説や科学的な研究、掘り下げた実証研究が乏しい、と書いています。</p>
+<details class="acc"><summary>出典</summary>
+
+
+
+<p>出典：Laloux, F. (2014) <em>Reinventing Organizations</em>（邦訳『ティール組織』英治出版、2018 年）。著者は、自分のサイトの<a href="https://www.reinventingorganizations.com/pay-what-feels-right.html">配布の頁</a>で、読んだあとに払う額を決める形で本を配っている（本文照合済。2014 年 1 月 31 日に作られた著者の電子版の Wayback の記録で読んだ。著者が写しを人に回さず配布の頁を紹介するよう求めているので、写しには張らない。頁はその版のもの：後の段階はより良いのでなくより複雑・どの段階にも合う状況 pp.37–38、前の段階を含んで超える p.38、仕組みと慣行の重心 pp.40–41、指導者の段階 p.41、エゴから距離をとる・恐れと欠乏から／信頼と豊かさから pp.43–44、三つの突破 p.56、逸話の証拠と 12 の組織 pp.287・290）／Laloux, F. (2015) "<a href="https://www.strategy-business.com/article/00344">The future of management is teal</a>", <em>strategy+business</em>, 2015 年 7 月 6 日（同誌 2015 年秋号に載った記事の版。記事のページで本文照合済。五つの色と、色はウィルバーから借りたこと）／Wyrzykowska, B. (2019) "Teal Organizations: Literature Review and Future Research Directions", <em>Central European Management Journal</em> 27(4), 124–141（<a href="https://doi.org/10.7206/cemj.2658-0845.12">DOI 10.7206/cemj.2658-0845.12</a>。DOI の行き先は今は開けず、<a href="https://web.archive.org/web/20250724075025/https://journals.kozminski.edu.pl/system/files/Wyrzykowska.pdf">Wayback の記録（元は出版社の PDF、CC BY-NC-ND 3.0）</a>で本文照合済。実証研究が乏しい pp.124・134）</p>
+</details>
+
+</details>
+
+<h3 id="段階によってこのやり方はどう読まれるか">段階によって、このやり方はどう読まれるか</h3>
+<p><a id="ldd-reading-stages"></a>発達の段階ごとに、このやり方がどう読まれそうかと、その読みのまま使える所を並べます。段階の呼び名は、読み物「<a href="developmental-stages.html#発達の段階は一般にどう分けられているか" data-source-note="stage-names">自我の発達段階とは</a>」の表によります。中の二列は Claude の推測です。どの段階の読みも、そのまま使えます。</p>
+<!--中の二列は Claude の下書きで、pjdhiro がこのままでよいとした（2026-12-17）-->
+
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>どう読みそうか</th>
+<th>その読みで使える所</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段階">衝動（2）</td>
+<td data-label="どう読みそうか">Love の語が目に入り、好きなものを作る話として読む</td>
+<td data-label="その読みで使える所">好きだと感じるものを一つ挙げるだけでも、何が自分を動かしているかを見る入口になる</td>
+</tr>
+<tr>
+<td data-label="段階">自己保護（2/3）</td>
+<td data-label="どう読みそうか">Love を、つけこまれる弱みか、人を動かす手立てとして読む</td>
+<td data-label="その読みで使える所">何が自分を動かしているかを、人に明かさずに自分で確かめる手がかりになる</td>
+</tr>
+<tr>
+<td data-label="段階">順応（3）</td>
+<td data-label="どう読みそうか">好きなことを仕事にしよう、という励ましや、チームの仲の良さの話として読む</td>
+<td data-label="その読みで使える所">信頼と安心を見る部を、チームでの関わり方を見直す手がかりとして使える</td>
+</tr>
+<tr>
+<td data-label="段階">専門家（3/4）</td>
+<td data-label="どう読みそうか">物理や心理学の語の使い方を、厳密さで読み、たとえを不正確と見る</td>
+<td data-label="その読みで使える所">章ごとの出典の畳みから原典へたどれるので、論拠を自分の分野の語で確かめ直せる</td>
+</tr>
+<tr>
+<td data-label="段階">達成者（4）</td>
+<td data-label="どう読みそうか">成果を出すための動機づけの方法として読む</td>
+<td data-label="その読みで使える所">入力を整えるふるい（渦を渦として扱っていないか）を、判断の前の点検として使える</td>
+</tr>
+<tr>
+<td data-label="段階">多元（4/5）</td>
+<td data-label="どう読みそうか">Love の語の広さを、いろいろな見方がある例として楽しむ</td>
+<td data-label="その読みで使える所">元の読み物の第一部の、Love と呼ばれてきたものの並びを、一つに決めずに並べて見る例として使える</td>
+</tr>
+<tr>
+<td data-label="段階">戦略家（5）</td>
+<td data-label="どう読みそうか">駆動源・場・渦を、自分の開発とチームの開発を一つにつなぐ枠として読む</td>
+<td data-label="その読みで使える所">作ったものと作る人の自己刷新を、同じ確かめて直す行程として見る地図として使える</td>
+</tr>
+<tr>
+<td data-label="段階">構成への気づき（5/6）</td>
+<td data-label="どう読みそうか">Love も渦も、言葉で切った切り口として読む</td>
+<td data-label="その読みで使える所">遠い分野のたとえを相関の少ない向きとして並べ、言葉で記述しきれないものを指す材料になる</td>
+</tr>
+<tr>
+<td data-label="段階">ユニティブ（6）</td>
+<td data-label="どう読みそうか">Love の語そのものを、説明の要らないものとして受け取る</td>
+<td data-label="その読みで使える所">説明を読まずに、題の一語だけで足りる</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>出典</summary>
+
+
+
+<p>出典：R. P. Feynman (1974) "Cargo Cult Science", <em>Engineering and Science</em> 37(7)（カリフォルニア工科大学の 1974 年の卒業式の講演）。大学の雑誌の保管庫の<a href="https://calteches.library.caltech.edu/51/2/CargoCult.htm">本文</a>で本文照合済。滑走路と火、木の小屋と木のヘッドホン、竹のアンテナ、形は申し分ない（"The form is perfect."）、飛行機は降りない、研究の決まりや形に従っているのに肝心なものが欠けている（"they follow all the apparent precepts and forms of scientific investigation, but they're missing something essential"）は講演の中ほどの段。</p>
+</details>
+
+
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

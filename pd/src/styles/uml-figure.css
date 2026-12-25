@@ -1,0 +1,25 @@
+/* UML の図（pd/scripts/uml_pages.py の figure() が置く <figure class="uml-figure">・2026-12-24）。
+   cs・ks のページと、正本が HTML のページで使う。拡大のボタンと画面は reader-peek.js の 3（見た目は reader-flow.css の .fig-zoom と同じ）。 */
+.uml-figure { box-sizing: border-box; max-width: 100%; margin: 1.6em 0 .6em; padding: .8rem; border: 1px solid #cbd5e1; border-radius: 12px; background: #fff; color: #334155; }
+.uml-figure > svg { display: block; width: 100%; height: auto; }
+.uml-figure figcaption { margin: .5rem 0 0; font-size: .88rem; line-height: 1.7; text-align: center; color: #475569; text-shadow: none; }
+.uml-figure-props { margin: 0 0 1.6em; font-size: .88rem; line-height: 1.8; }
+.uml-figure-props summary { cursor: pointer; padding: .7em 0; }
+.uml-figure-props ul { margin: .2em 0 0; padding-left: 1.3em; overflow-wrap: anywhere; }
+a.uml-link { text-decoration: none; }
+.uml-link[href] { cursor: pointer; }
+.uml-link[href] > .uml-link__name { fill: #1d4ed8; }
+.uml-link[href]:hover > .uml-link__hit, .uml-link[href]:focus-visible > .uml-link__hit { fill: #2563b8; fill-opacity: .08; }
+.uml-link[href]:focus { outline: none; }
+.uml-link[href]:focus-visible { outline: 3px solid #2563b8; outline-offset: 2px; }
+.uml-figure .fig-zoom { display: block; margin: 0 0 .5rem auto; min-height: 44px; padding: 0 1.1rem; border: 1px solid #cbd5e1; border-radius: 999px; background: #fff; color: #1e293b; font: inherit; font-size: .9rem; cursor: pointer; }
+.uml-figure .fig-zoom:focus-visible { outline: 3px solid #2563b8; outline-offset: 2px; }
+.fig-zoom-modal { position: fixed; inset: 0; width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; border: 0; padding: 0; color: #0f172a; background: #fff; }
+.fig-zoom-modal[open] { display: flex; flex-direction: column; }
+.fig-zoom-modal__head { display: flex; align-items: center; gap: .5rem; padding: .4rem .6rem .4rem 1rem; border-bottom: 1px solid #e2e8f0; flex: none; }
+.fig-zoom-modal__title { flex: 1; min-width: 0; margin: 0; font-size: 1rem; font-weight: 700; line-height: 1.5; color: #0f172a; text-shadow: none; }
+.fig-zoom-modal__x { flex: none; width: 44px; height: 44px; border: 0; border-radius: 50%; background: transparent; font-size: 1.4rem; line-height: 1; cursor: pointer; color: #334155; }
+.fig-zoom-modal__body { flex: 1; min-height: 0; overflow: auto; padding: .6rem; }
+.fig-zoom-modal__body > img[hidden] { display: none; }
+.fig-zoom-modal__body > svg { display: block; width: min(100%, calc((100dvh - 5rem) * var(--fz-ar, 1.24))); height: auto; margin: 0 auto; }
+@media (max-width: 700px) { .fig-zoom-modal__body > svg { width: max(1100px, calc((100dvh - 5rem) * var(--fz-ar, 1.24))); } }

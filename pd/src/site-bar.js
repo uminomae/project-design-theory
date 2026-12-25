@@ -247,6 +247,8 @@ function mount() {
     mountLang(parts.bar);
     // cs・ks の読み物の右の目次（<html data-page-toc="本文の選択子">・page-toc.js）
     if (document.documentElement.dataset.pageToc) import('./page-toc.js').then((m) => m.mountPageToc());
+    // 題の上のページのメタデータ（ナレッジタイプ・DITA・UML・noindex。2026-12-20）
+    import('./page-meta.js').then((m) => m.mountPageMeta());
     if (pendingStyles.length) {
         const hidden = [parts.bar, parts.menu];
         hidden.forEach((el) => { el.style.visibility = 'hidden'; });

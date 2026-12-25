@@ -90,6 +90,8 @@ export function createHomeToc({ root = document } = {}) {
        開いているあいだは、目次が Menu・JA/EN より前に出る（toc.css の z-index・2026-12-04） */
     const open = () => {
         document.body.classList.add('toc-open');
+        /* 閉じたときにフォーカスを戻すボタンを、図の上でも隠したままにしない */
+        document.body.classList.remove('toc-btn-yield');
         btn.setAttribute('aria-expanded', 'true');
         syncVisibility();
         requestAnimationFrame(() => {
@@ -128,12 +130,29 @@ export function createHomeToc({ root = document } = {}) {
         }
     });
 
+    /* 流れの図（figure.pd-flow の二枚）の上に右下の「目次」ボタンが来ている間は、ボタンを隠す。
+       スマートフォンでは、ボタンが図の右下（外部・環境の列とリンク）を隠すため。図を送り過ぎれば戻る。
+       ボタンにフォーカスがあるときと、目次を開いているときは隠さない（toc.css の .toc-btn-yield・2026-12-22） */
+    const flows = [...root.querySelectorAll('figure.pd-flow [data-design-flow]')];
+    const yieldToFlow = () => {
+        let over = false;
+        if (flows.length && document.activeElement !== btn && !document.body.classList.contains('toc-open')) {
+            const b = btn.getBoundingClientRect();
+            over = b.width > 0 && flows.some((flow) => {
+                const f = flow.getBoundingClientRect();
+                return f.left < b.right && f.right > b.left && f.top < b.bottom && f.bottom > b.top;
+            });
+        }
+        document.body.classList.toggle('toc-btn-yield', over);
+    };
+
     /* スクロール位置に応じて現在地をハイライト */
     let ticking = false;
     function spy() {
         ticking = false;
         if (!isDrawer() && document.body.classList.contains('toc-open')) close();
         syncVisibility();
+        yieldToFlow();
         let current = null;
         let best = -Infinity;
         for (const sec of sections) {
@@ -163,6 +182,7 @@ export function createHomeToc({ root = document } = {}) {
         document.body.classList.toggle('toc-fits', document.documentElement.clientWidth - textRight >= 242);
         if (!isDrawer() && document.body.classList.contains('toc-open')) close();
         syncVisibility();
+        yieldToFlow();
     };
     window.addEventListener('resize', fit, { passive: true });
     fit();

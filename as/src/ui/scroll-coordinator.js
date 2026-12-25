@@ -13,6 +13,8 @@ export const SCROLL_PRIORITY = Object.freeze({
 });
 const PAGE_EXIT_ARM_SOURCE = 'page-exit';
 const SCROLL_DEBUG = false;
+// 右上の頭の部品の下に章題が隠れない分
+const HASH_TARGET_OFFSET = 96;
 
 let lockDepth = 0;
 let activeRequestId = 0;
@@ -29,6 +31,14 @@ function logDebug(...args) {
 function normalizeY(targetY) {
     if (!Number.isFinite(targetY)) return 0;
     return Math.max(0, Math.round(targetY));
+}
+
+function decodeHash(hash) {
+    try {
+        return decodeURIComponent(hash.slice(1));
+    } catch (error) {
+        return hash.slice(1);
+    }
 }
 
 function normalizeBehavior(behavior) {
@@ -198,9 +208,23 @@ export function initScrollCoordinator({ forceTopOnLoad = true } = {}) {
         }
     });
 
-    if (forceTopOnLoad) {
+    // ほかのページから章へ直に来たとき（#as-signals など）は、先頭でなく、その章へ動かす（2026-12-22）
+    const hasHashTarget = window.location.hash.length > 1;
+
+    if (forceTopOnLoad && !hasHashTarget) {
         requestTop('initial-load', SCROLL_PRIORITY.INITIAL_TOP);
     }
+
+    const scrollToHashTarget = () => {
+        if (!hasHashTarget) return;
+        const target = document.getElementById(decodeHash(window.location.hash));
+        if (!target) return;
+        const offset = parseFloat(getComputedStyle(target).scrollMarginTop) || HASH_TARGET_OFFSET;
+        window.scrollTo({ top: normalizeY(target.getBoundingClientRect().top + window.scrollY - offset), behavior: 'instant' });
+    };
+    // 字と一覧がそろうと章の位置が動くので、読み込みの終わりに一度だけ動かす
+    if (document.readyState === 'complete') scrollToHashTarget();
+    else window.addEventListener('load', scrollToHashTarget, { once: true });
 
     const autoCommit = () => {
         waitForTwoAnimationFrames().then(() => {

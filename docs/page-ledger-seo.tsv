@@ -106,3 +106,17 @@ pd/ai-collab/ai-collab.html	2026-12-16	1.016	ade33b84351393a23646d362b40c5b715da
 pd/ai-collab/ai-collab-en.html	2026-12-16	-	ade33b84351393a23646d362b40c5b715daadd00	物差しで照らし、題・説明文・og・twitter・JSON-LD に食い違いが無かったので記録だけ
 ks/index.html	2026-12-16	-	ade33b84351393a23646d362b40c5b715daadd00	題・og:title・twitter:title に副題「記号の上では 0 と出るところで、人は何を感じているのか」を足し、転送の雛形と表の題もそろえた
 as/index.html	2026-12-16	-	ade33b84351393a23646d362b40c5b715daadd00	題・og:title・twitter:title に副題「人は、何で世界を切り取っているのか」を足し、転送の雛形と表の題もそろえた
+pd/reader/psyche-asis.html	2026-12-20	1.263	b039af24a1fb12f12ccadbc3aa21d8c87ad41535	読み手をフレームワークに一つ足したい人に絞り、説明文の頭と広がりの一文・keywords・llms を直した
+pd/reader/psyche-asis-en.html	2026-12-20	-	b039af24a1fb12f12ccadbc3aa21d8c87ad41535	日本語版と同じ向きに、説明文の頭と広がりの一文・keywords を直した
+pd/ai-collab/shelf-ai-collab.html	2026-12-20	1.023	c8a509779243b3b49ea29563e04f6240b1ecb4aa	題の副題・説明文・og・JSON-LD・機械向けの要約・llms を、プロジェクトデザイン論を作る一つのプロジェクトでの AI 協働の記録として読める形に直した
+pd/ai-collab/shelf-ai-collab-en.html	2026-12-20	-	c8a509779243b3b49ea29563e04f6240b1ecb4aa	Same as the Japanese page: title subtitle, description, og, JSON-LD, machine summary and llms now present the notes as records of one project
+pd/reader/what-is-project-design.html	2026-12-20	1.004	a206e2f75694b965ce5040f5c36be53ed269447f	題に副題「語の使われ方と、一つの定義」、説明文を問い・使われ方・pjdhiro の今のところの定義の順に、DefinedTerm に description と alternateName、contributor、twitter:description を足した
+pd/index.html	2026-12-20	-	a206e2f75694b965ce5040f5c36be53ed269447f	題の頭から「とは」を外し（着地は概念ページ）、FAQ の二つの答えから概念ページを指した
+pd/reader/ldd-concept.html	2026-12-21	1.002	b43079b363e1ea7e575402068de72563769f59cc	noindex を外して検索に出し、題・説明文・og・twitter・JSON-LD・llms を「Love駆動開発」で着く概念ページとしてそろえた
+pd/reader/psyche-asis.html	2026-12-22	1.269	9ed4e33eda9dc8f1b2a8268103cb55502df25059	読み手を起業家・経営者（それを支えるコンサルタント）の As-Is/To-Be 分析へ向け直した：説明文の頭の問い・keywords・機械向けの要約・llms
+pd/reader/psyche-asis-en.html	2026-12-22	-	9ed4e33eda9dc8f1b2a8268103cb55502df25059	読み手を起業家・経営者（それを支えるコンサルタント）の As-Is/To-Be 分析へ向け直した：説明文の頭の問い・keywords・機械向けの要約・llms
+pd/reader/psyche-asis-summary.html	2026-12-22	1.037	9ed4e33eda9dc8f1b2a8268103cb55502df25059	読み手を起業家・経営者（それを支えるコンサルタント）の As-Is/To-Be 分析へ向け直した：説明文の頭の問い・keywords・機械向けの要約・llms
+pd/reader/psyche-asis.html	2026-12-22	1.270	21474e9941d36a9eae4227b0b156052331b91259	巻末の AI がこのページを使うときの頭に、指示の欄に貼る一文を日英で置いた
+pd/reader/creation-framework.html	2026-12-22	1.006	d84c0850355264856e3c5cf822c4ddb45deb806a	題に副題を足し、後ろの名をプロジェクトデザインに揃えた
+pd/reader/creation-framework-use.html	2026-12-22	1.010	d84c0850355264856e3c5cf822c4ddb45deb806a	題に副題を足し、後ろの名をプロジェクトデザインに揃え、章題を単独で読める形にした
+pd/reader/psyche-asis-en.html	2026-12-22	-	e592c47fa8a4cb0eb93b623960112b2298172c51	題を People Side of Current State Analysis: Five Views of the Mind に、説明文を短くし、概要に使う場面と例を足した。HOME・カード・llms の題もそろえた。公開を確かめ、2026-12-22 に Search Console でインデックス登録をリクエスト済み（その前は URL が Google に未認識・表示 0）

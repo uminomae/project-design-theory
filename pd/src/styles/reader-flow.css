@@ -327,8 +327,10 @@ body.reader-flow .reader-article .tablewrap tbody tr:last-child td { border-bott
         overflow-wrap: anywhere;
     }
     body.reader-flow .reader-article .tablewrap thead th { white-space: normal; }
-    /* 出典の URL をそのまま字にしたリンクは、切れ目が無く横にはみ出す（2026-12-17・UML とはの出典） */
-    body.reader-flow .reader-article a { overflow-wrap: anywhere; }
+    /* 出典の URL をそのまま字にしたリンクは、切れ目が無く横にはみ出す（2026-12-17・UML とはの出典）。
+       文の中の code に入れた URL も同じ（2026-12-23・このサイトについて。pre の中は white-space が折り返しを止めるので変わらない） */
+    body.reader-flow .reader-article a,
+    body.reader-flow .reader-article code { overflow-wrap: anywhere; }
 }
 
 /* 横スクロールなしで収める表（正本 MD で <div class="tablefit"> に囲む。DESIGN-RULES B1: 320px 幅で横スクロールなし） */
@@ -345,6 +347,19 @@ body.reader-flow .reader-article .tablefit.cols-3 th:first-child,
 body.reader-flow .reader-article .tablefit.cols-3 td:first-child { width: 32%; }
 body.reader-flow .reader-article .tablefit.cols-3 th:nth-child(2),
 body.reader-flow .reader-article .tablefit.cols-3 td:nth-child(2) { width: 30%; }
+/* 事例を並べる表（名とねらい・事例・違う所）：真ん中の列を広く取り、行の高さを詰める（2026-12-24） */
+@media (min-width: 601px) {
+    body.reader-flow .reader-article .tablefit.cases th:first-child { width: 27%; }
+    body.reader-flow .reader-article .tablefit.cases th:nth-child(2) { width: 51%; }
+    body.reader-flow .reader-article .tablefit.years th:first-child { width: 32%; }
+    /* パターン × 三つの視点（四列） */
+    body.reader-flow .reader-article .tablefit.cases.four th:first-child { width: 23%; }
+    body.reader-flow .reader-article .tablefit.cases.four th:nth-child(2) { width: 25%; }
+    body.reader-flow .reader-article .tablefit.cases.four th:nth-child(3) { width: 30%; }
+    /* 三列目に文が入る表（デザインパターンとは）：三列目も広く取る */
+    body.reader-flow .reader-article .tablefit.cases.even th:first-child { width: 22%; }
+    body.reader-flow .reader-article .tablefit.cases.even th:nth-child(2) { width: 43%; }
+}
 body.reader-flow .reader-article .tablefit.cols-4 th:first-child,
 body.reader-flow .reader-article .tablefit.cols-4 td:first-child { width: 22%; }
 body.reader-flow .reader-article .tablefit.cols-4 th:nth-child(2),
@@ -594,6 +609,8 @@ body.reader-flow .reader-article .peek__go { min-height: 44px; padding: 0 16px; 
 body.reader-flow .reader-article .peek__body pre { max-width: 100%; overflow-x: auto; }
 /* ほかのページに一か所だけ書いた中身を小窓で呼ぶリンク（reader-import.js・2026-11-26・人類の man） */
 body.reader-flow .reader-article a.peek__go { display: inline-flex; align-items: center; text-decoration: none; }
+/* 出所の小窓（source-note.js・DESIGN-RULES §16）：表の下の出典の一行 */
+body.reader-flow .reader-article .source-note__cite { margin-top: 0.8rem; font-family: var(--sans); font-size: 0.8rem; color: var(--mute); }
 body.reader-flow .reader-article a.man-import { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid var(--glass-border-faint); background: var(--glass-bg-faint); color: var(--navy); border-radius: 99px; text-decoration: none; font-weight: 500; }
 body.reader-flow .reader-article a.man-import::before { content: "man "; font-family: ui-monospace, Menlo, monospace; margin-right: .4em; opacity: .7; }
 /* 概念ページの創造の5段階の章の見出しのすぐ下：図を小窓で開くボタン「創造の5段階の図」（concept_pages_markup.py・2026-12-09）。創造とはへのリンクは小窓の図のキャプションに置く。形は man-import と同じ */
@@ -789,6 +806,9 @@ body.reader-flow .rmap-list li { margin: 0.2rem 0; }
     body.reader-flow .reader-article .tablefit.ks-stack tbody tr:last-child { border-bottom: none; }
     body.reader-flow .reader-article .tablefit.ks-stack td { border-bottom: none; padding: 2px 0; }
     body.reader-flow .reader-article .tablefit.ks-stack td:first-child { width: auto; font-weight: 500; }
+    body.reader-flow .reader-article .tablefit.ks-stack.cols-3 td:nth-child(2),
+    body.reader-flow .reader-article .tablefit.ks-stack.cols-4 td:nth-child(2),
+    body.reader-flow .reader-article .tablefit.ks-stack.cols-4 td:nth-child(3) { width: auto; } /* 積んだときは PC の列の幅を外す */
     body.reader-flow .reader-article .tablefit.ks-stack td:nth-child(n+2)::before {
         content: attr(data-label);
         display: block; font-size: 0.72rem; color: var(--navy); opacity: 0.7; margin-top: 6px;
@@ -877,12 +897,12 @@ ul.cell-list li { margin: 0 0 .2em; }
 .fig-zoom { display: block; margin: 0 0 .5rem auto; min-height: 44px; padding: 0 1.1rem; border: 1px solid #cbd5e1; border-radius: 999px; background: #fff; color: #1e293b; font: inherit; font-family: var(--sans); font-size: .9rem; cursor: pointer; }
 .fig-zoom:hover { background: #f1f5f9; }
 .fig-zoom:focus-visible { outline: 3px solid #2563b8; outline-offset: 2px; }
-/* 図の箱のリンク（pd/scripts/uml_class_marks.py が箱を包む <a class="uml-link">・2026-12-19）。押せる箱は、名の下線（いつも）・手のカーソル・hover の縁の色と太さで見分ける。
+/* 図の箱のリンク（pd/scripts/uml_class_marks.py が箱を包む <a class="uml-link">・2026-12-19）。押せる箱は、名の字の色（いつも。UML では下線の名は実例と読まれるので、下線は使わない・設計書 §8.11・2026-12-23）・手のカーソル・hover の縁の色と太さで見分ける。
    キーボードの focus も同じ縁に、外の輪を足す。拡大の中でリンクを止めるときは href を外すので、[href] で絞る */
 .reader-article a.uml-link, a.uml-link { text-decoration: none; }
 .uml-link[href] { cursor: pointer; }
-.uml-link[href] > .uml-link__name { text-decoration: underline; }
-.uml-link[href]:hover > rect, .uml-link[href]:focus-visible > rect { stroke: #2563b8; stroke-width: 3; }
+.uml-link[href] > .uml-link__name { fill: #1d4ed8; }
+.uml-link[href]:hover > rect, .uml-link[href]:focus-visible > rect, .uml-link[href]:hover > .uml-link__edge, .uml-link[href]:focus-visible > .uml-link__edge { stroke: #2563b8; stroke-width: 3; }
 .uml-link[href]:hover > .uml-link__hit, .uml-link[href]:focus-visible > .uml-link__hit { fill: #2563b8; fill-opacity: .08; stroke-width: 1.5; }
 .uml-link[href]:focus { outline: none; }
 .uml-link[href]:focus-visible { outline: 3px solid #2563b8; outline-offset: 2px; }
@@ -899,8 +919,16 @@ ul.cell-list li { margin: 0 0 .2em; }
 .fig-zoom-modal__many { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 1rem 2rem; }
 .fig-zoom-modal__many > svg { display: block; flex: 1 1 22rem; max-width: 40rem; height: auto; }
 @media (max-width: 700px) { .fig-zoom-modal__body > img, .fig-zoom-modal__body > svg { width: max(600px, calc((100dvh - 5rem) * var(--fz-ar, 1.24))); } }
-/* クラス図の箱と性質の行は押せるリンク。スマホの拡大では 1 単位 0.9px 以上（幅 1200 の 1080px）で出し、いちばん低い箱（高さ 50）も 44px を超える（DESIGN-RULES のタッチターゲット・2026-12-19） */
-@media (max-width: 700px) { .fig-zoom-modal__body > svg:has(a.uml-link) { width: max(1080px, calc((100dvh - 5rem) * var(--fz-ar, 1.24))); } }
+/* クラス図の箱と性質の行は押せるリンク。スマホの拡大では 1 単位 1px 以上（図の幅 1440 を 1440px）で出し、いちばん低い箱（高さ 44）も 44px を下回らない（DESIGN-RULES のタッチターゲット・2026-12-19。図の幅が広がったので 2026-12-23 に 1080px から直した） */
+@media (max-width: 700px) { .fig-zoom-modal__body > svg:has(a.uml-link) { width: max(1440px, calc((100dvh - 5rem) * var(--fz-ar, 1.24))); } }
+/* つながりの全部をたどるフル版の図（uml_system_map.py）：縦に長いので、画面の高さに縮めず、字の読める幅で開いて送る（2026-12-23） */
+.fig-zoom-modal__body > svg.uml-system { width: max(100%, 1700px); margin: 0; }
+/* 低い横向き（スマートフォンを横にしたとき）は、幅いっぱいに出して縦に送る。高さに合わせると字が 3 分の 1 ほどに縮み読めないため。
+   クラス図は上と同じく 1440px を下回らない（HOME の流れの図の拡大と同じ決まり・2026-12-22） */
+@media (orientation: landscape) and (max-height: 500px) {
+    .fig-zoom-modal__body > img, .fig-zoom-modal__body > svg { width: 100%; }
+    .fig-zoom-modal__body > svg:has(a.uml-link) { width: max(1440px, 100%); }
+}
 
 /* 箇条書きにした図の添え書きは左にそろえる（真ん中寄せの箇条は読みにくい・2026-12-12） */
 .reader-figure figcaption:has(ul) { text-align: left; }

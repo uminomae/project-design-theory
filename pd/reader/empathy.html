@@ -53,7 +53,7 @@
     <meta name="twitter:title" content="共感とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-17">
-    <meta property="article:modified_time" content="2026-12-19">
+    <meta property="article:modified_time" content="2026-12-24">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -74,7 +74,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "共感", "url": "https://uminomae.github.io/project-design-theory/reader/empathy.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-11-17",
-          "dateModified": "2026-12-19",
+          "dateModified": "2026-12-24",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "共感"}, {"@type": "Thing", "name": "情動伝染"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -99,20 +99,20 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-19<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/blob/13860dd2c62ab687117d5e320c07e89e7f951a7c/pd/knowledge/research/empathy/READER-empathy.md">ver. 1.035</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/empathy/READER-empathy.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>共感とは <span class="reader-version" data-reader-version="1.061" title="版。直すたびに 0.001 上がります">ver. 1.061</span></h1>
+                <h1>共感とは <span class="reader-version" data-reader-version="1.068" title="版。直すたびに 0.001 上がります">ver. 1.068</span></h1>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="em-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いに Claude が出典を調べて答え、共感という概念を解説しています。</p>
 <p>問い：「共感」という言葉は、何を指しているのでしょうか。</p>
 <p>今のところの答え：共感は広くも狭くも定義されてきた語で、相手と同じ状態になってしまう現象に近い心理学の名は、情動伝染です。</p>
-<p>骨格：語の二つの流れと定義の広さから始め、情動伝染・模倣・心の理論・同情・共感的理解を見て、pjdhiro の現象と使い分けへ進み、誤解の生まれる所と見分け方で終えます。</p>
+<p>骨格：一旦の定義を先に置き、語の二つの流れと定義の広さ、情動伝染・模倣・心の理論・同情・共感的理解を見て、pjdhiro の現象と使い分けへ進み、誤解の生まれる所と見分け方で終えます。</p>
 </div>
 
 <p class="reader-summary__title" id="overview">概要</p>
@@ -129,7 +129,7 @@
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の見方：</strong>私は共振や共鳴とも言えそうな情動伝染を扱いたい。全く同じ状態になってしまうことを。無意識をコピーしたかのような現象を。</p>
 </blockquote>
-<p>同じ読み物で、人と人との間に何を感じているかを聞かれて、pjdhiro は次の体験を挙げていました（「<a href="love-driven-dev.html#ldd-between">まだ分からないこと</a>」の章）。</p>
+<p>同じ読み物で、人と人との間に何を感じているかを聞かれて、pjdhiro は次の体験を挙げていました（「<a href="ldd-love.html#ldd-between">Love と呼びたいもの：保持論点</a>」）。</p>
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の体験：</strong>人の気持ちや視点が、伝染するように、コピーするように、私の中に現れることがあるんですね。そう思うよりも先に、そうなってしまっている。たとえば、相手を見て「悲しそうに見える」というようなことではなく、気づかぬうちに「私が悲しい」になっていて、後から気づくことがある。錯覚かもしれませんが、そう感じるのです。雰囲気というか、察するというか、共感というか、人と人との間に何かあるような。</p>
 </blockquote>
@@ -156,107 +156,113 @@
 <p class="fig-title"><b>共感のクラス図</b> <a class="info-i" href="#fig-empathy-definition-props" aria-label="共感のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-empathy-definition" data-zoom data-zoom-title="共感のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「共感」の箱に、広さ・狭く取ると・広く取ると・隣に置くものの属性があり、言い方の下位（sympathy・Einfühlung・広い共感・狭い共感・このサイトの一旦の定義）に分かれます。情動伝染・視点取得・思いやり・投影や転移との区別の線、自我の発達段階・自他境界・心の現状分析手法へのつながり、二つの制約の注が付きます。">
-<rect width="1200" height="690" fill="#ffffff"/>
-<rect x="363.5" y="110" width="473" height="302" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">共感</text>
-<rect x="363.5" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="438.5" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="438.5,70 438.5,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M430.5,94.0 L438.5,110 L446.5,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="448.5" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="363.5" y1="178" x2="836.5" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 690" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「共感」の箱に、広さ・狭く取ると・広く取ると・隣に置くものの属性があり、言い方の下位（sympathy・Einfühlung・広い共感・狭い共感・このサイトの一旦の定義）に分かれます。情動伝染・視点取得・思いやり・投影や転移、逆転移との区別の線、自我の発達段階・自他境界・心の現状分析手法へのつながり、満たす約束の二つの interface（創造の5段階・段階の受け取られ方）への実現の線が付きます。">
+<rect width="1440" height="690" fill="#ffffff"/>
+<rect x="593.9" y="110" width="492.2" height="302" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">共感</text>
+<rect x="593.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="668.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="668.9" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="668.9,70 668.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M660.9,94.0 L668.9,110 L676.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="678.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="593.9" y1="178" x2="1086.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#共感を一旦どう定義するか" aria-label="性質「広さ」の章へ"><title>性質「広さ」の章へ</title>
-<rect class="uml-link__hit" x="369.5" y="185" width="461" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="381.5" y="219" font-size="19" text-anchor="start" fill="#0f172a">広さ：広くも狭くも定義されてきた</text>
+<rect class="uml-link__hit" x="599.9" y="185" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">広さ = 広くも狭くも定義されてきた</text>
 </a>
 <a class="uml-link" href="#共感を一旦どう定義するか" aria-label="性質「狭く取ると」の章へ"><title>性質「狭く取ると」の章へ</title>
-<rect class="uml-link__hit" x="369.5" y="241" width="461" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="381.5" y="275" font-size="19" text-anchor="start" fill="#0f172a">狭く取ると：同じ形の気持ちで、源を知る</text>
+<rect class="uml-link__hit" x="599.9" y="241" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">狭く取ると = 同じ形の気持ちで、源を知る</text>
 </a>
 <a class="uml-link" href="#共感を一旦どう定義するか" aria-label="性質「広く取ると」の章へ"><title>性質「広く取ると」の章へ</title>
-<rect class="uml-link__hit" x="369.5" y="297" width="461" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="381.5" y="331" font-size="19" text-anchor="start" fill="#0f172a">広く取ると：うつることから思いやりまで</text>
+<rect class="uml-link__hit" x="599.9" y="297" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">広く取ると = うつることから思いやりまで</text>
 </a>
 <a class="uml-link" href="#共感と一緒に名指すもの" aria-label="性質「隣に置くもの」の章へ"><title>性質「隣に置くもの」の章へ</title>
-<rect class="uml-link__hit" x="369.5" y="353" width="461" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="381.5" y="387" font-size="19" text-anchor="start" fill="#0f172a">隣に置くもの：自己観察・判断・持ちこたえること</text>
+<rect class="uml-link__hit" x="599.9" y="353" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="387" font-size="19" text-anchor="start" fill="#0f172a">隣に置くもの = 自己観察・判断・持ちこたえること</text>
 </a>
 <a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
-<rect x="20" y="40" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="62" font-size="18" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
-<text x="145" y="82" font-size="14" text-anchor="middle" fill="#334155">段階ごとの自分と他人の境</text>
-<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="40" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="69.0" font-size="18" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,65.0 363.5,124" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="238" y="55.0" font-size="15" text-anchor="start" fill="#334155">段階ごとの自分と他人の境</text>
+<polyline points="230,62.0 476,62.0 593.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="self-other-boundary.html" aria-label="自他境界のページへ"><title>自他境界のページへ</title>
-<rect x="20" y="100" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="122" font-size="18" text-anchor="middle" fill="#0f172a">自他境界</text>
-<text x="145" y="142" font-size="14" text-anchor="middle" fill="#334155">自分と人の感情を分ける</text>
-<path transform="translate(250 104) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="100" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="129.0" font-size="18" text-anchor="middle" fill="#0f172a">自他境界</text>
+<path transform="translate(210 104) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,125.0 363.5,125.0" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="20" y="160" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="182" font-size="18" text-anchor="middle" fill="#0f172a">心の現状分析手法</text>
-<text x="145" y="202" font-size="14" text-anchor="middle" fill="#334155">pjdhiro が人と関わる事例</text>
-<polyline points="270,185.0 363.5,185.0" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="20" y="220" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="242" font-size="18" text-anchor="middle" fill="#0f172a">情動伝染</text>
-<text x="145" y="262" font-size="14" text-anchor="middle" fill="#334155">«区別» 源が相手だと分かっていない</text>
-<polyline points="363.5,245.0 270,245.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,237.0 L270,245.0 L286.0,253.0" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="20" y="280" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="302" font-size="18" text-anchor="middle" fill="#0f172a">視点取得</text>
-<text x="145" y="322" font-size="14" text-anchor="middle" fill="#334155">«区別» 自分は感情の状態にない</text>
-<polyline points="363.5,305.0 270,305.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,297.0 L270,305.0 L286.0,313.0" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="20" y="340" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="362" font-size="18" text-anchor="middle" fill="#0f172a">思いやり</text>
-<text x="145" y="382" font-size="14" text-anchor="middle" fill="#334155">«区別» 相手のために感じる</text>
-<polyline points="363.5,365.0 270,365.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,357.0 L270,365.0 L286.0,373.0" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="20" y="400" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="422" font-size="18" text-anchor="middle" fill="#0f172a">投影・転移・逆転移</text>
-<text x="145" y="442" font-size="14" text-anchor="middle" fill="#334155">«区別» 戻れるか・何に使うか</text>
-<polyline points="363.5,398 270,425.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M283.2,412.9 L270,425.0 L287.6,428.2" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="238" y="115.0" font-size="15" text-anchor="start" fill="#334155">自分と人の感情を分ける</text>
+<polyline points="230,122.0 476,122.0 593.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="psyche-asis.html" aria-label="心の現状分析手法のページへ"><title>心の現状分析手法のページへ</title>
+<rect x="20" y="160" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="189.0" font-size="18" text-anchor="middle" fill="#0f172a">心の現状分析手法</text>
+<path transform="translate(210 164) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="175.0" font-size="15" text-anchor="start" fill="#334155">pjdhiro が人と関わる事例</text>
+<polyline points="230,182.0 476,182.0 593.9,182.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="emotional-contagion.html" aria-label="情動伝染のページへ"><title>情動伝染のページへ</title>
+<rect x="20" y="220" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="249.0" font-size="18" text-anchor="middle" fill="#0f172a">情動伝染</text>
+<path transform="translate(210 224) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="256" y="235.0" font-size="12" text-anchor="start" fill="#334155">«区別» 源が相手だと分かっていない</text>
+<polyline points="593.9,242.0 476,242.0 230,242.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,234.0 L230,242.0 L246.0,250.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<rect x="20" y="280" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="309.0" font-size="18" text-anchor="middle" fill="#0f172a">視点取得</text>
+<text x="256" y="295.0" font-size="14" text-anchor="start" fill="#334155">«区別» 自分は感情の状態にない</text>
+<polyline points="593.9,302.0 476,302.0 230,302.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,294.0 L230,302.0 L246.0,310.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<rect x="20" y="340" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="369.0" font-size="18" text-anchor="middle" fill="#0f172a">思いやり</text>
+<text x="256" y="355.0" font-size="15" text-anchor="start" fill="#334155">«区別» 相手のために感じる</text>
+<polyline points="593.9,362.0 476,362.0 230,362.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,354.0 L230,362.0 L246.0,370.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<rect x="20" y="400" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="429.0" font-size="18" text-anchor="middle" fill="#0f172a">投影・転移・逆転移</text>
+<text x="256" y="415.0" font-size="15" text-anchor="start" fill="#334155">«区別» 戻れるか・何に使うか</text>
+<polyline points="593.9,398 476,422.0 230,422.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,414.0 L230,422.0 L246.0,430.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text class="uml-link__name" x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+<rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="836.5,134 890,134 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="1086.1,134 1130,134 1130,68 1154.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,68 L1154.0,76.0 L1154.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <a class="uml-link" href="#段階ごとに共感はどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<rect x="930" y="120" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1055" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text class="uml-link__name" x="1055" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+<rect x="1170" y="120" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="836.5,134 890,134 890,148 914.0,148.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,148 L914.0,156.0 L914.0,140.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="898" y="192" font-size="14" text-anchor="start" fill="#334155">実現</text>
-<polyline points="600,476 600.0,428.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,412 L608.0,428.0 L592.0,428.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="612" y="468" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 言い方</text>
-<line x1="12" y1="476" x2="1035.0" y2="476" stroke="#334155" stroke-width="2"/>
-<line x1="165.0" y1="476" x2="165.0" y2="510" stroke="#334155" stroke-width="2"/>
+<polyline points="1086.1,134 1130,134 1130,148 1154.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,148 L1154.0,156.0 L1154.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<polyline points="840,476 840.0,428.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,412 L848.0,428.0 L832.0,428.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="468" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="476" x2="1275.0" y2="476" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="476" x2="405.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#共感を一旦どう定義するか" aria-label="「sympathy」の章へ"><title>「sympathy」の章へ</title>
-<rect x="35.0" y="510" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="165.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">sympathy</text>
+<rect x="275.0" y="510" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">sympathy</text>
 </a>
-<line x1="455.0" y1="476" x2="455.0" y2="510" stroke="#334155" stroke-width="2"/>
+<line x1="695.0" y1="476" x2="695.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#共感を一旦どう定義するか" aria-label="「Einfühlung」の章へ"><title>「Einfühlung」の章へ</title>
-<rect x="325.0" y="510" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="455.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">Einfühlung</text>
+<rect x="565.0" y="510" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">Einfühlung</text>
 </a>
-<line x1="745.0" y1="476" x2="745.0" y2="510" stroke="#334155" stroke-width="2"/>
+<line x1="985.0" y1="476" x2="985.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#共感を一旦どう定義するか" aria-label="「広い共感」の章へ"><title>「広い共感」の章へ</title>
-<rect x="615.0" y="510" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="745.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">広い共感</text>
+<rect x="855.0" y="510" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">広い共感</text>
 </a>
-<line x1="1035.0" y1="476" x2="1035.0" y2="510" stroke="#334155" stroke-width="2"/>
+<line x1="1275.0" y1="476" x2="1275.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#共感を一旦どう定義するか" aria-label="「狭い共感」の章へ"><title>「狭い共感」の章へ</title>
-<rect x="905.0" y="510" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1035.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">狭い共感</text>
+<rect x="1145.0" y="510" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">狭い共感</text>
 </a>
-<line x1="12" y1="576" x2="600.0" y2="576" stroke="#334155" stroke-width="2"/>
-<line x1="12" y1="476" x2="12" y2="576" stroke="#334155" stroke-width="2"/>
-<line x1="600.0" y1="576" x2="600.0" y2="610" stroke="#334155" stroke-width="2"/>
+<line x1="12" y1="576" x2="840.0" y2="576" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="476" x2="12" y2="576" stroke="#6d28d9" stroke-width="2"/>
+<line x1="840.0" y1="576" x2="840.0" y2="610" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#共感を一旦どう定義するか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="470.0" y="610" width="260" height="56" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="600.0" y="645" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="710.0" y="610" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="840.0" y="645" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
 </svg>
 <figcaption>共感を一つのクラスとして見る（ページの印から描いた図）</figcaption>
@@ -312,15 +318,18 @@
 
 </details>
 
-
-
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
-<div class="reader-part" id="part-1"><p class="reader-part__no">第一部</p><p class="reader-part__title">「共感」と呼ばれてきたもの</p></div><details class="sec" id="共感の語には二つの流れがある" open><summary><h2 class="sec-h2">「共感」の語には、二つの流れがある</h2></summary><div class="secbody">
+<details class="sec" id="共感を一旦どう定義するか"><summary><h2 class="sec-h2">共感を、一旦どう定義するか</h2></summary><div class="secbody">
+<p><a id="em-definition"></a>このページの「共感」を、一旦こう置きます。細かな区別は、このあとの部で並べます。</p>
+<p>このページでは、「共感」を狭い意味で使います。相手の気持ちを見たり思い描いたりして、相手と同じ形の気持ちを持ち、それが相手から来たと分かっている状態です。ドゥ・ヴィニュモンとジンガーの四つの条件の趣旨です。広い意味で使うときは「広い意味の共感」と書き、ロジャーズの聞き方を指すときは「共感的理解」と書きます。これは Claude の選んだ置き方で、ほかの選び方もありえます。</p>
+
+
+</div></details><div class="reader-part" id="part-1"><p class="reader-part__no">第一部</p><p class="reader-part__title">「共感」と呼ばれてきたもの</p></div><details class="sec" id="共感の語には二つの流れがある" open><summary><h2 class="sec-h2">「共感」の語には、二つの流れがある</h2></summary><div class="secbody">
 
 
 <p><a id="em-two-streams"></a>一つめの流れは、英語の sympathy です。18 世紀のスコットランドで、ヒュームとアダム・スミスが、この語で、人の気持ちが人に伝わることを論じました。ヒュームは、sympathy を、自分とは違う、ときには反対の、他人の傾きや気持ちを、伝わりによって受け取る性向、と書きます。スミスは、私たちは他人が何を感じているかを直に経験できないので、想像で相手の立場に身を置き、同じ場面で自分なら何を感じるかを思い描くことで、相手の感じに近づく、と書きます。スミスは、この語を、どんな情念であれ、他人の情念を共に感じること（fellow-feeling）を指すのに使ってよい、としました。</p>
 <p>二つめの流れは、ドイツ語の Einfühlung（感情移入）です。美学者のリップスは、1903 年に、高い所で危ない芸をする軽業師を見ているとき、見ている自分は、芸人の中にいて、芸人の場所で感じている、と書きました。リップスは、それを、内側で真似ること（innere Nachahmung）と呼びます。同じ年の論文では、感情移入を、自分と対象との対立が消える、正しく言えば、まだ無い、という事実だ、と書きます。1909 年の講義録で、心理学者のティチェナーは、Einfühlung の訳として empathy という英語を提案しました。</p>
-<p>日本語の「共感」は、この二つの流れのどちらの訳にも使われます。このサイトの読み物でも、パースの sympathy（「<a href="peirce-love-abduction.html">パースの創造的な愛と、アブダクション</a>」）、ロジャーズの empathy（「<a href="anxiety.html">不安とは</a>」）、フロイトの Sympathie（「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」の転移の段）が、どれも「共感」と訳されています。一つの訳語の下に、原語の違う語が並んでいます。</p>
+<p>日本語の「共感」は、この二つの流れのどちらの訳にも使われます。このサイトの読み物でも、パースの sympathy（「<a href="peirce-love-abduction.html">パースの創造的な愛とアブダクションを、Love と呼びたいもので読む</a>」）、ロジャーズの empathy（「<a href="anxiety.html">不安とは</a>」）、フロイトの Sympathie（「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」の転移の段）が、どれも「共感」と訳されています。一つの訳語の下に、原語の違う語が並んでいます。</p>
 <details class="acc"><summary>詳しく — 原文の鍵の文</summary>
 
 <div class="tablefit cols-2">
@@ -517,7 +526,7 @@
 
 
 </div></details><div class="reader-part" id="part-2"><p class="reader-part__no">第二部</p><p class="reader-part__title">似た言葉を、何が同じになるかで分ける</p></div><details class="sec" id="気持ちがうつる情動伝染"><summary><h2 class="sec-h2">気持ちがうつる、情動伝染</h2></summary><div class="secbody">
-<p><a id="em-contagion"></a>まず、pjdhiro が扱いたいと言った「情動伝染」の語が、研究でどう定義されているかです。冒頭の体験の、気づかぬうちに「私が悲しい」になっている所に近い、研究の語です。</p>
+<p><a id="em-contagion"></a>まず、pjdhiro が扱いたいと言った「情動伝染」の語が、研究でどう定義されているかです。冒頭の体験の、気づかぬうちに「私が悲しい」になっている所に近い、研究の語です。pjdhiro がこの語を感情処理の入力の段に置く見方は、「<a href="emotional-contagion.html">情動伝染とは</a>」にあります。</p>
 <p>たとえば、笑い声の上がっている部屋に入ると、何がおかしいのかを知らないうちに、自分の顔もゆるんでいることがあります。</p>
 <p>社会心理学者のハットフィールドらは、1993 年の論文で、情動伝染を、相手の表情・声・姿勢・動きを、自動的に真似て同調させ、その結果として、感情が相手に近づいていく傾向、と定義しました。人は、相手の束の間の表情を、気づかないまま自動的に真似るうちに、相手の気持ちの淡い写しを感じるようになることが多い、と書きます。真似は複雑で速すぎて、意識してはうまくできないだろう、とも書きます。そして、人は、この真似と同調が出会いの中でどれほど大事かに気づいていないように見える、と書きます。</p>
 <p>ハットフィールドらは、この情動伝染を「原始的な共感」とも呼び、発達の研究者は、それと、もっと認知の働く共感や同情とを、はっきり分けてきた、と書いています。ハットフィールドらは、自分と相手の区別の語は使っていません。前の章の狭い定義で言えば、情動伝染は、源が相手だと分かっている、という四つめの条件を欠く所に置かれます。</p>
@@ -711,7 +720,7 @@
 
 </div></details><details class="sec" id="かのようにを保つ共感的理解"><summary><h2 class="sec-h2">「かのように」を保つ、共感的理解</h2></summary><div class="secbody">
 <p><a id="em-as-if"></a>心理療法の場にも、「共感」と呼ばれてきたものがあります。このサイトの読み物で「共感的理解」と書くのは、これです。</p>
-<p>来談者中心療法のロジャーズは、1957 年の論文で、建設的な人格の変化に要る条件の一つに、治療者の共感的理解を挙げました。来談者の私的な世界を、自分のもののように感じる。しかし「かのように」の質を決して失わない。それが共感だ、と書きます。来談者の怒りや恐れや混乱を、自分のもののように感じても、自分の怒りや恐れや混乱がそこに巻き込まれないこと、とも書きます。</p>
+<p>来談者中心療法のロジャーズは、1957 年の論文で、建設的な人格の変化に要ると仮説を立てた六つの条件の一つに、治療者の共感的理解を挙げました。来談者の私的な世界を、自分のもののように感じる。しかし「かのように」の質を決して失わない。それが共感だ、と書きます。来談者の怒りや恐れや混乱を、自分のもののように感じても、自分の怒りや恐れや混乱がそこに巻き込まれないこと、とも書きます。</p>
 <details class="acc"><summary>詳しく — 狭い定義に重ねて読む</summary>
 
 <p>デセティとジャクソンは、ロジャーズの 1959 年の定義から「かのように」の条件を引き、能動的で制御の効いた働きで、そこで人は、自分と相手が溶け合っていることに気づいたままでいる、と読みました。狭い定義に重ねれば、ロジャーズの共感は、四つめの条件（源が相手だと分かっている）を、聞き方の構えとして保ち続けるもの、と読めます。</p>
@@ -1018,9 +1027,6 @@
 
 <p>違いも見えます。ハットフィールドらが書く情動伝染で感じるのは、多くは「淡い写し」で、全く同じ状態になるとは書かれていません。シェーラーの一体感は、同じになるのが気持ちにとどまらず相手の自我にまで及ぶ、伝染の極みです。フロイトの伝わりは、気持ちでなく無意識の派生物を受け取って、無意識を組み立て直す働きです。共鳴のたとえは、受け取った側も自分で鳴ることです。pjdhiro の現象を一つの語で呼ぶと、どれか一つの面だけを指すことになります。</p>
 <p>このページでは、pjdhiro の現象を、まず「情動伝染」と呼びます。ドゥ・ヴィニュモンとジンガーらの分け方で、区別のつかないまま気持ちがうつることを指す名だからです。そのうえで、全く同じになる面を「一体感」、無意識の面を「無意識どうしの伝わり」、二人のあいだで共に起きる面を「共鳴」と呼び分けます。これは Claude の選んだ呼び分けで、ほかの選び方もありえます。</p>
-</div></details><details class="sec" id="共感を一旦どう定義するか"><summary><h2 class="sec-h2">共感を、一旦どう定義するか</h2></summary><div class="secbody">
-<p><a id="em-definition"></a>細かな区別を並べたうえで、このページの「共感」を、一旦こう置きます。</p>
-<p>このページでは、「共感」を狭い意味で使います。相手の気持ちを見たり思い描いたりして、相手と同じ形の気持ちを持ち、それが相手から来たと分かっている状態です。ドゥ・ヴィニュモンとジンガーの四つの条件の趣旨です。広い意味で使うときは「広い意味の共感」と書き、ロジャーズの聞き方を指すときは「共感的理解」と書きます。これは Claude の選んだ置き方で、ほかの選び方もありえます。</p>
 
 
 </div></details><div class="reader-part" id="part-4"><p class="reader-part__no">第四部</p><p class="reader-part__title">共感を、渦として見る</p></div><details class="sec" id="創造の5段階"><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
@@ -1028,7 +1034,7 @@
 <a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
 </div>
 
-<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の五段階：構造とプロセス（Five Stages of Creation）。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
 
 <p><a id="em-vortex"></a>ここまでの部では、共感の近くの言葉を、何が同じになるかと、自分と相手の区別があるかで分けてきました。pjdhiro は、言葉を分けるのとは別の向きからも、共感を見ています。</p>
 <blockquote class="reader-callout reader-request">
@@ -1040,7 +1046,7 @@
 <p><strong>pjdhiro の見方：</strong>私は二者関係が母子関係や父子関係のような親しさや近さを伴うとき、縁の段階となって共感と呼びたい現象が渦となって湧くのだと思っています。</p>
 </blockquote>
 <h3 id="治療の場の二人"><span class="toc-sec"></span>治療の場の二人</h3>
-<p>ロジャーズは、1957 年の論文で、人格が建設的に変わるために要る条件として、次の六つを挙げました。二人が心理的な接触にあること。来談者が、経験と自己像のずれの中にいて、傷つきやすいか、不安でいること。治療者が、関係の中で一致していること。治療者が、来談者を無条件に肯定的に受け止めていること。治療者が、来談者の内側の枠組みを共感的に理解し、それを伝えようとすること。治療者の共感的理解と無条件の肯定的な受け止めが、来談者に最低限は伝わること。</p>
+<p>ロジャーズは、1957 年の論文で、人格が建設的に変わるために要る条件を次の六つにまとめ、検証に開かれた仮説として示しました。二人が心理的な接触にあること。来談者が、経験と自己像のずれの中にいて、傷つきやすいか、不安でいること。治療者が、関係の中で一致していること。治療者が、来談者を無条件に肯定的に受け止めていること。治療者が、来談者の内側の枠組みを共感的に理解し、それを伝えようとすること。治療者の共感的理解と無条件の肯定的な受け止めが、来談者に最低限は伝わること。</p>
 <p>この六つを五段階に当てると、次のように読めます。当てたのは Claude です。ロジャーズは条件を並べただけで、段階として書いてはいません。</p>
 <div class="tablefit cols-2">
 
@@ -1088,7 +1094,7 @@
 <p>ル・ボンは、何の目当てもなく広場にたまたま集まった千人は、心理学の意味での群衆にはならない、と書いています。キカラらは、2011 年の総説で、同じ人種の人の手がピンで刺されるのを見ると、見ている人の同じ手の筋に共鳴の反応（運動誘発電位で測ったもの）が出て、違う人種の人の手では出なかった実験を紹介しています。ジンガーとクリメッキは、自分と相手の区別がぼやけると、苦しみを分かち合うことが難しくなることがあり、それが自分に向いた強い苦痛になると、自分を守るために退きたくなる、と書いていました（「<a href="#em-compassion">相手のために感じる、同情と思いやり</a>」の章）。どれも、出会ったものが、渦にならずに離れていく形として読めます。</p>
 <details class="acc"><summary>詳しく — 同じ論文の、もう一つの読み方</summary>
 
-<p>このサイトの「創造とは」の心理学の調べでは、同じ 1957 年の論文を、来談者の人格が変わっていく過程として、五段階に当てています。そこでは、場は二人の接触です。縁は、自己像と食い違う経験に気づきが近づいて、不安になる所です。渦は、来談者の中で、ものごとがはっきりし、ほどけて、あるべき所に収まる所です（論文が引く、来談者の言葉）。上の表と同じなのは、波だけでした。この違いについて、pjdhiro はこう言っています。</p>
+<p>このサイトの「創造とは」の心理学の調べでは、同じ 1957 年の論文を、来談者の人格が変わっていく過程として読み、五段階に近く読める所を書いています。どの段に当たるかの判定ではなく、Claude の読みです。そこで場に近いのは、二人の接触です。縁に近いのは、自己像と食い違う経験に気づきが近づいて、不安になる所です。渦に近いのは、来談者の中で、ものごとがはっきりし、ほどけて、あるべき所に収まる所です（論文が引く、来談者の言葉）。上の表と同じなのは、波だけでした。この違いについて、pjdhiro はこう言っています。</p>
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の見方：</strong>そうですね。共感と呼ばれる現象か、治療のゴールか、渦をどこに置いたかですね。どちらも当たってるように思います。</p>
 </blockquote>
@@ -1317,7 +1323,7 @@
 </tr>
 <tr>
 <td data-label="段階">多元</td>
-<td data-label="根拠にした原典の記述">自分と他人：（個人主義の形）人が場面によって違ってふるまうことを見る（p.57）。（個人主義の形）人を裁くことが少なくなる（p.58）。自分の見方も解釈の一つと知り、人に押しつけたくない。多元が多い集団では、どの声にも場を作ることが多い。一方で、近しい人にも自分のようになってほしいと願う（p.59）。自分に触れ、内省する力が大きく高まることで、人に共感する力と、違う考えやふるまいを受け容れる力が増す（p.60）。感情：（個人主義の形）今ここの自分の体験・感覚・考え・気持ちを頼りにする。「すること」から「在ることと感じること」へ重みが移る（p.56）。（個人主義の形）気持ちが体じゅうに広がっていることに気づき、気持ちと考えと体の感覚が互いに影響し合うことに気づき始める（p.57）</td>
+<td data-label="根拠にした原典の記述">自分と他人：（個人主義の形）人が場面によって違ってふるまうことを見る（p.57）。（個人主義の形）人を裁くことが少なくなる（p.58）。自分の見方も解釈の一つと知り、人に押しつけたくない。多元が多い集団では、どの声にも場を作ることが多い。一方で、初期のポスト慣習的な段階への移りの中では、長く付き合う近しい相手にも、自分のようになってほしいと願うことが多い（p.59）。自分に触れ、内省する力が大きく高まることで、人に共感する力と、違う考えやふるまいを受け容れる力が増す（p.60）。感情：（個人主義の形）今ここの自分の体験・感覚・考え・気持ちを頼りにする。「すること」から「在ることと感じること」へ重みが移る（p.56）。（個人主義の形）気持ちが体じゅうに広がっていることに気づき、気持ちと考えと体の感覚が互いに影響し合うことに気づき始める（p.57）</td>
 <td data-label="「共感」の受け取られ方（推測）"><ul class="cell-list"><li>共感は、それぞれの人の見方を、その人の側から感じ取り、違いを裁かずに受け容れることとして受け取られるのかもしれない</li><li>体で感じ取ることも、共感に入るのかもしれない</li><li>声を上げられなかった人の声が聞かれる場面には、とくに心が動くのかもしれない</li><li>評価や上下づけは、共感が欠けているしるしに見えることがあり、見方の違う近しい人には、共感してほしいのにされない、という痛みが生まれるのかもしれない</li></ul></td>
 </tr>
 <tr>
@@ -1341,9 +1347,9 @@
 
 <details class="acc"><summary>詳しく — 「共感」の受け取られ方の表について</summary>
 
-<p>同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「<a href="developmental-stages.html#同じ言葉が段階で違って受け取られる">発達段階とは</a>」の章「同じ言葉が、段階で違って受け取られる」）。この表は、その仮説を「共感」の語に当てたものです。</p>
+<p>同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「<a href="developmental-stages.html#同じ言葉が段階で違って受け取られる" data-peek-remote>発達段階とは</a>」の章「同じ言葉が、段階で違って受け取られる」）。この表は、その仮説を「共感」の語に当てたものです。</p>
 <p>根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、自分と他人の境に触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠を「共感」の語に当てた Claude の推測です。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。</p>
-<p>この章で見た発達の原典のどれも、同じ「共感」の語が、段階ごとに違うものを指す、とは書いていません。原典が書いているのは、段階ごとに自分と他人の境の持ち方が違うことと、共感する力が増すのは多元の段階だ、のように、段階の説明の中で共感の語を使うところまでです。</p>
+<p>「共感とは」で見た発達の原典のどれも、同じ「共感」の語が、段階ごとに違うものを指す、とは書いていません。原典が書いているのは、段階ごとに自分と他人の境の持ち方が違うことと、共感する力が増すのは多元の段階だ、のように、段階の説明の中で共感の語を使うところまでです。</p>
 <p>段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。</p>
 <p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>
 </details>
@@ -1507,9 +1513,9 @@
 </blockquote>
 <p>この見方では、情動伝染や転移は、共感から外れたものではありません。自分と相手という、二つではない二つが、縁で出会い、渦になる所です。原典にも、近い書き方があります。フロイトは、同一視からまねを経て共感へ、一本の道が通じている、と書いていました。クラインは、よい部分を相手の中へ投げ入れることが、よい関係を育てるのに欠かせない、と書いています。ハイマンは、逆転移を、捨てるものでなく、患者の無意識を調べる道具として書きました。どれも、境が揺らぐことそのものを、次の形へ進む手がかりとして書いている、と読めます。</p>
 <p>自分の感情と人の感情を分けること、そのものを見るページは「<a href="self-other-boundary.html">自他境界とは</a>」です。</p>
-<p>わからなさについて、pjdhiro は、別の所でも話しています。Love駆動開発の読み物で、心の防衛がゆるむ状況を見る章で、治療者の側で起きることとして、河合隼雄などのユング派の論を覚えている形で挙げていました（「<a href="love-driven-dev.html#ldd-holding">心の防衛は、どんな状況でゆるむのか</a>」）。</p>
+<p>わからなさについて、pjdhiro は、別の所でも話しています。心の防衛がゆるむ状況を考えていたとき、治療者の側で起きることとして、河合隼雄などのユング派の論を覚えている形で挙げていました（防衛がゆるむ状況は「<a href="defense-mechanisms.html#防衛はゆるむことがある">心理的防衛機制とは</a>」）。</p>
 <blockquote class="reader-callout reader-request">
-<p><strong>pjdhiro の見方：</strong>河合隼雄などのユング派だと思いますが、共感や逆転移のようなクライアントと同じ体験をするようになると、その時の主観的な状態はクライアントが抱える葛藤や問題が「わからない」という感覚をそのまま追体験する。とあったように思います。悩み迷い困る、その状態のことです。どうしていいかわからない。何が悪いのかも分からない。問題も解決法もわからない。そんなわからなさ。</p>
+<p><a id="em-not-knowing"></a><strong>pjdhiro の見方：</strong>河合隼雄などのユング派だと思いますが、共感や逆転移のようなクライアントと同じ体験をするようになると、その時の主観的な状態はクライアントが抱える葛藤や問題が「わからない」という感覚をそのまま追体験する。とあったように思います。悩み迷い困る、その状態のことです。どうしていいかわからない。何が悪いのかも分からない。問題も解決法もわからない。そんなわからなさ。</p>
 </blockquote>
 <p>相手と同じ「わからない」を追体験するのは、相手の葛藤の中に入ることです。そのわからなさの中で、何がわからないのかを切り分け、そうでないもの達の輪郭から、朧げに気づいていく。pjdhiro の言う分離と包摂は、フェレンツィの書く、相手に寄ることと、自分を見て判断することのあいだの揺れと、同じ動きに読めます。見分けることは、切り離して終わるのでなく、切り分けた輪郭から、相手と自分をもう一度包むことにつながっています。pjdhiro は、そのくり返しを、成長のステップで、自己刷新という創造性だと見ています。共感は、そうした成長や創造の過程としても見えてきます。</p>
 <details class="acc"><summary>詳しく — 原文の鍵の文</summary>
@@ -1607,6 +1613,7 @@
 </a>
 </div>
 
+<p>このページの章を、人間関係のスキルの一旦の定義の四つの段に当てたものは、「<a href="empathy-interpersonal.html">共感を、人間関係のスキルの四つの段で読む</a>」にあります（工事中）。</p>
 
 
 </div></details><div class="reader-part" id="part-6"><p class="reader-part__no">巻末</p></div><details class="sec" id="原典と読む順"><summary><h2 class="sec-h2">原典と、読む順</h2></summary><div class="secbody">

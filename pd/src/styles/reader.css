@@ -120,7 +120,7 @@ body:not(.reader-flow) .draft-banner a { color: var(--navy); text-decoration: un
 }
 
 /* 動画の埋め込み（YouTube。16:9 で幅いっぱい・2026-11-26） */
-.reader-article .reader-video { margin: 0 0 1.5rem; }
+.reader-article .reader-video { margin: 1.5rem 0; }
 .reader-article .reader-video__frame { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 6px; overflow: hidden; background: var(--glass-bg-medium); }
 .reader-article .reader-video__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .reader-article .reader-video figcaption { font-size: 0.85rem; color: var(--mid); margin-top: 0.4rem; text-align: center; }
@@ -377,6 +377,10 @@ svg.fig-pair-main { flex: 2 1 20rem; max-width: 26rem; }
     content: "閉じる";
 }
 
+/* 英語版（<html lang="en">）では、ラベルの言葉も英語にする */
+:where(html[lang="en"]) .reader-article summary::after { content: "More"; }
+:where(html[lang="en"]) .reader-article details[open] > summary::after { content: "Close"; }
+
 .reader-article details[open] {
     padding-bottom: 1rem;
 }
@@ -413,6 +417,9 @@ svg.fig-pair-main { flex: 2 1 20rem; max-width: 26rem; }
 .reader-article details.pd-column[open] > summary::after {
     content: "閉じる";
 }
+
+:where(html[lang="en"]) .reader-article details.pd-column > summary::after { content: "Aside"; }
+:where(html[lang="en"]) .reader-article details.pd-column[open] > summary::after { content: "Close"; }
 
 /* ⓘ 補足（論と無関係な操作説明・出典など）: 寄り道よりさらに一段控えめにしまう。
  * 背景・枠・影なし、小さな文字、▶ の代わりに丸囲みの i（2026-11-01 pjdhiro 指示・#15・DESIGN-RULES §9a）。 */
@@ -532,6 +539,11 @@ svg.fig-pair-main { flex: 2 1 20rem; max-width: 26rem; }
 
 .mw-slider-label { white-space: nowrap; }
 
+/* スマートフォンの幅で、名が長くてつまみと並びきらないときは、つまみを名の下の行へ送る（2026-12-23・引き算とは） */
+@media (max-width: 600px) {
+    .mw-slider { flex-wrap: wrap; }
+}
+
 .mw-status {
     font-family: var(--sans);
     font-size: 0.85rem;
@@ -598,9 +610,9 @@ svg.fig-pair-main { flex: 2 1 20rem; max-width: 26rem; }
     font-size: 0.95rem;
     color: var(--mute);
 }
-/* ページの出発点になる依頼・問いの引用は本文と同じ濃さで読ませる（通常の引用は --mute・#15） */
-.reader-article blockquote.reader-request p,
-.reader-hero blockquote.reader-request p {
+/* 枠（.reader-callout）に載せた引用は、本文と同じ濃さで読ませる。--mute は白い枠の上で比 2.56 しかなく読みにくい（2026-12-24）。枠の無い引用（全訳の原文など）は --mute のまま */
+.reader-article blockquote.reader-callout p,
+.reader-hero blockquote.reader-callout p {
     color: var(--mid);
 }
 
@@ -1146,6 +1158,46 @@ svg.fig-pair-main { flex: 2 1 20rem; max-width: 26rem; }
     font-size: 0.8rem;
     color: var(--mid);
     letter-spacing: 0.02em;
+}
+
+/* リンクカードの隅の「概要」（2026-12-22・#253・DESIGN-RULES §16）。page-summary.js がカードを包みに入れ、包みの右上の隅に置く。
+   押すと行き先の概要を小窓で見せ、カードそのものは今どおり移る。ボタンはカードの縁に半分かけて置き、カードの字に重ねない。
+   押せる広さは 44px（見た目より上下に広げる）。JavaScript の無い画面には出ない。 */
+.reader-linkcard-wrap {
+    position: relative;
+}
+
+.reader-linkcard__peek {
+    position: absolute;
+    top: -0.7rem;
+    right: 0.75rem;
+    z-index: 1;
+    padding: 0.1rem 0.7rem;
+    border: 1px solid rgba(0, 0, 0, 0.18);
+    border-radius: 999px;
+    background: #fff;
+    color: var(--mid);
+    font-family: var(--sans);
+    font-size: 0.75rem;
+    line-height: 1.6;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+}
+
+.reader-linkcard__peek::before {
+    content: "";
+    position: absolute;
+    inset: -0.7rem -0.2rem;
+}
+
+.reader-linkcard__peek:hover {
+    border-color: rgba(0, 0, 0, 0.35);
+    color: var(--ink);
+}
+
+.reader-linkcard__peek:focus-visible {
+    outline: 3px solid #2563b8;
+    outline-offset: 2px;
 }
 
 @media (max-width: 480px) {

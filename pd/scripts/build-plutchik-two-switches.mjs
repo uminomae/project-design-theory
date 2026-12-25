@@ -4,7 +4,7 @@
 //
 // 何を描くか：
 //   ・プルチックの八つの基本の感情を円に並べ、隣り合う二つの混ざりを間に置く（訳語は Plutchik 2001 とウィキペディア日本語版の図。
-//     anticipation は本文に合わせて予期、disappointment は原典に合わせて失望）。
+//     anticipation は本文に合わせて予期、disappointment は原典に合わせて失望、acceptance は原典の基本の感情の名に合わせて受容）。
 //   ・二つのスイッチの軸は、混ざりの向かい合う組を通す（2026-12-13）：攻撃性と畏敬を通る赤い軸が生存の信号（闘争と逃避）、
 //     愛と自責感を通る緑の軸が信頼の信号（信頼と嫌悪）。混ざりのほかの二組（楽観主義と失望・忍従と軽蔑）は点線。
 //   ・悪と弱（心が防衛したいもの）、ゆるし（感謝と謝罪）、救い、体の内側から湧く信号（内受容感覚）＝スイッチ、は前の図のまま。
@@ -23,7 +23,7 @@ const at = (deg, rad = R) => ({ x: C.x + rad * Math.cos(deg * Math.PI / 180), y:
 
 // 基本の八つ（角度は上が 90°）
 const basics = [
-  ['喜び', 90, '#FFE15A', '#222'], ['信頼', 45, '#8CDB78', '#222', '（受容）'], ['恐れ', 0, '#2E8B3A', '#fff'],
+  ['喜び', 90, '#FFE15A', '#222'], ['受容', 45, '#8CDB78', '#222'], ['恐れ', 0, '#2E8B3A', '#fff'],
   ['驚き', -45, '#4A90D9', '#fff'], ['悲しみ', -90, '#2B3AA6', '#fff'], ['嫌悪', -135, '#B54FC9', '#fff'],
   ['怒り', 180, '#D3382E', '#fff'], ['予期', 135, '#F0913A', '#222'],
 ];
@@ -103,7 +103,7 @@ for (const [x, y2] of [[250, 806], [512, 738], [700, 806]]) out.push(line({ x, y
 out.push(`<text x="716" y="836" font-size="13.5" fill="${GRAY}">感情の言葉は、あとから当たる名前</text>`);
 
 // 出典
-out.push(`<text x="990" y="984" text-anchor="end" font-size="10.5" fill="#888">円の配置と言葉：Plutchik (2001)／訳語：ウィキペディア日本語版の図による（anticipation は本文に合わせて予期、disappointment は原典に合わせて失望）</text>`);
+out.push(`<text x="990" y="984" text-anchor="end" font-size="10.5" fill="#888">円の配置と言葉：Plutchik (2001)／訳語：ウィキペディア日本語版の図による（anticipation は本文に合わせて予期、disappointment と acceptance は原典に合わせて失望・受容）</text>`);
 out.push(`<text x="990" y="1004" text-anchor="end" font-size="10.5" fill="#888">悪さと弱さ・ゆるし（感謝と謝罪）と救い：pjdhiro が新田信也の精神分析統合理論から受け取った見方</text>`);
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif">

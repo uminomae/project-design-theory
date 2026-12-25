@@ -11,7 +11,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="fear-stages-personality.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れから、自我の発達段階と性格をつないでみる</span><span class="reader-linkcard__sub">発達の段階・性格の型・パーソナリティ障害・心理的防衛機制を、恐れでつなぐ暫定の見取りを組んでいます</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">自我の発達段階と性格を、恐れから読む</span><span class="reader-linkcard__sub">発達の段階・性格の型・パーソナリティ障害・心理的防衛機制を、恐れでつなぐ暫定の見取りを組んでいます</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html</span></span>
 </a>
 </div>
 
@@ -35,7 +35,7 @@
 
 見取りが分かりやすいほど、分かったつもりになりやすくなります。いま自分が何を守っているかは、本人にも見えにくいものです。pjdhiro は、怒りを例に、怒っている本人にも、その怒りが何を守っているのかは分からないことがある、と見ています（言葉は「[心理的防衛機制とは](defense-mechanisms.html#防衛は心のどんな弱点を守っているのか)」のカード）。
 
-だから、見取りを使うには、自分の心の動きを対象として見る力（「[メタ認知とは](metacognition.html)」）や、相手に向けて自分に湧く感情を手がかりにする技能（「[共感とは](empathy.html#共感は近くの現象とどう見分けるのか)」）が要ります。発達の段階で見る見方と同じく、これも数ある視点の一つです。型・レベル・障害の名についての、よくある読み違いは、「[恐れの種類とは](protected-holes.html#よくある誤解)」にあります。
+だから、見取りを使うには、自分の心の動きを対象として見る力（「[メタ認知とは](metacognition.html)」）や、相手に向けて自分に湧く感情を手がかりにする技能（「[共感とは](empathy.html#共感は近くの現象とどう見分けるのか)」）が要ります。発達の段階で見る見方と同じく、これも数ある視点の一つです。型・レベル・障害の名の受け取り方のずれは、「[恐れの種類とは](protected-holes.html#受け取り方のずれ)」で見ています。
 
 ## 使うときの手がかり
 
@@ -61,7 +61,7 @@ pjdhiro がリソのエニアグラムで見てきたのは、どのくらい不
 
 手がかりの四つめでは、言葉がすれ違うとき、段階の違いも候補に入れました。段階ごとの受け取られ方は、「[心の状態で言葉はどう誤解されるのか](mind-state-words.html)」に、言葉ごとの表があります。ここでは、同じ形の表を、段階でなく恐れの種類で、試しに一枚だけ組んでみます。
 
-行には、「[恐れから、自我の発達段階と性格をつないでみる](fear-stages-personality.html)」の第二部の結び「[四つの見方を恐れでつなぐと、守りたい穴はこの種類にまとまる](fear-stages-personality.html#四つの見方を恐れでつなぐと守りたい穴はこの種類にまとまる)」で数え直した、守りたい穴の種類を置きます。数を先に決めた分け方ではなく、四つの見方が書く恐れを数え直して行き着いた種類で、恐れを守りたい穴と呼ぶこのページの言い方に、そのまま乗るからです。いまは 16 で、仮の結論です。言葉は、段階の表にもある三つ、「[計画](mind-state-words.html#msw-word-susumekata-plan)」「[進め方から見直そう](mind-state-words.html#msw-word-susumekata-minaoshi)」「[心理的安全性を高めよう](mind-state-words.html#msw-word-psychological-safety)」です。
+行には、「[自我の発達段階と性格を、恐れから読む](fear-stages-personality.html)」の第二部の結び「[四つの見方を恐れでつなぐと、守りたい穴はこの種類にまとまる](fear-stages-personality.html#四つの見方を恐れでつなぐと守りたい穴はこの種類にまとまる)」で数え直した、守りたい穴の種類を置きます。数を先に決めた分け方ではなく、四つの見方が書く恐れを数え直して行き着いた種類で、恐れを守りたい穴と呼ぶこのページの言い方に、そのまま乗るからです。いまは 16 で、仮の結論です。言葉は、段階の表にもある三つ、「[計画](mind-state-words.html#msw-word-susumekata-plan)」「[進め方から見直そう](mind-state-words.html#msw-word-susumekata-minaoshi)」「[心理的安全性を高めよう](mind-state-words.html#msw-word-psychological-safety)」です。
 
 <div class="tablefit ks-stack">
 
@@ -102,4 +102,4 @@ pjdhiro がリソのエニアグラムで見てきたのは、どのくらい不
 
 ## このページについて
 
-このページの四つの章は、「[恐れから、自我の発達段階と性格をつないでみる](fear-stages-personality.html)」の第三部「現場で、どう使うか」だったものです。見取りを組む部分と、使うときに確かめる部分を分けて置くため、2026-12-17 に一枚にしました。仮定と仮説は元のページに置き、このページからはリンクで呼びます。使うときの手がかりの並べ方と、守りたい穴ごとに三つの言葉の聞こえ方を推測した表は、Claude の案と試しです。
+このページの四つの章は、「[自我の発達段階と性格を、恐れから読む](fear-stages-personality.html)」の第三部「現場で、どう使うか」だったものです。見取りを組む部分と、使うときに確かめる部分を分けて置くため、2026-12-17 に一枚にしました。仮定と仮説は元のページに置き、このページからはリンクで呼びます。使うときの手がかりの並べ方と、守りたい穴ごとに三つの言葉の聞こえ方を推測した表は、Claude の案と試しです。

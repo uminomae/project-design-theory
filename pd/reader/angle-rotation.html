@@ -53,7 +53,7 @@
     <meta name="twitter:title" content="角度とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-26">
-    <meta property="article:modified_time" content="2026-12-19">
+    <meta property="article:modified_time" content="2026-12-24">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -73,7 +73,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/angle-rotation.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-26",
-          "dateModified": "2026-12-19",
+          "dateModified": "2026-12-24",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "三角関数"}, {"@type": "Thing", "name": "複素数"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -98,13 +98,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-19<br>
-                最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-02・<a href="https://github.com/uminomae/project-design-theory/blob/2361ba5afb82ee17688acdd35d8fe2501c215d55/pd/knowledge/research/angle-rotation/READER-angle-rotation.md">ver. 1.007</a>。そのあとに更新があります。<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
+                最終レビュー：全体：ChatGPT（GPT-6.2 Astra）・2026-12-02・<a href="https://github.com/uminomae/project-design-theory/blob/2361ba5afb82ee17688acdd35d8fe2501c215d55/pd/knowledge/research/angle-rotation/READER-angle-rotation.md">ver. 1.007</a>／差分だけ：ChatGPT（GPT-6.2 Astra）・2026-12-22・<a href="https://github.com/uminomae/project-design-theory/compare/a0b4b4039497...bf0acb292266">ver. 1.033→1.034 の変わった所</a>（「どう定義されてきたか」の章だけ）。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/angle-rotation/READER-angle-rotation.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>角度とは <span class="reader-version" data-reader-version="1.032" title="版。直すたびに 0.001 上がります">ver. 1.032</span></h1>
+                <h1>角度とは <span class="reader-version" data-reader-version="1.036" title="版。直すたびに 0.001 上がります">ver. 1.036</span></h1>
                 <p class="reader-subtitle">中学の図形から e<sup>iθ</sup> まで、角度を回る量として読み直す</p>
             </header>
             <article class="reader-article prose-block">
@@ -133,9 +133,9 @@
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
 <li>クラス：「角度」</li>
-<li>性質（属性）：「読み方」「外角の和」「cos と sin」「一般角」「弧度法」「加法定理」</li>
+<li>性質（属性）：「読み方」「凸多角形の外角の和」「cos と sin」「一般角」「弧度法」「加法定理」「古代の言い方」「近代の定義の三つの群」「ベクトルの角」</li>
 <li>つながり（関連）：「オイラーの式」「回転の掛け算」「オイラーの等式がたたんだもの」「代数学の基本定理」</li>
-<li>制約：「顔ごとに別のものと読まない」</li>
+<li>制約：「顔ごとに別のものと読まない」「一つの定義だけを角度の全体と読まない」</li>
 <li>下位の組（角度の顔）：「回転の大きさ」「図形の角」「三角比」「三角関数」「弧度法」「複素数の掛け算」「e^iθ」</li>
 <li>読み取り元：ページに置いた class の印</li>
 <li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
@@ -145,107 +145,126 @@
 <p class="fig-title"><b>角度のクラス図</b> <a class="info-i" href="#fig-angle-rotation-definition-props" aria-label="角度のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-angle-rotation-definition" data-zoom data-zoom-title="角度のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="クラス「角度」。性質は、読み方（どれだけ回ったかの量）・外角の和・cos と sin・一般角・弧度法・加法定理（回して、また回すと、回った量が足される）。下位の組「角度の顔」に回転の大きさ・図形の角・三角比・三角関数・弧度法・複素数の掛け算・e^iθ を並べ、オイラーの式・回転の掛け算・オイラーの等式がたたんだもの・代数学の基本定理と線で結び、制約は「顔ごとに別のものと読まない」。">
-<rect width="1200" height="860" fill="#ffffff"/>
-<rect x="300.0" y="110" width="600" height="414" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">角度</text>
-<rect x="300.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="375.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="375.0,70 375.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M367.0,94.0 L375.0,110 L383.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="385.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="300.0" y1="178" x2="900.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="318.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">読み方：どれだけ回ったかの量</text>
-<a class="uml-link" href="#角度はどれだけ回ったかの量" aria-label="性質「外角の和」の章へ"><title>性質「外角の和」の章へ</title>
-<rect class="uml-link__hit" x="306.0" y="241" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="318.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">外角の和：一周すると一回転（360 度）</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1084" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「角度」のクラスがあります。性質は、「読み方」（どれだけ回ったかの量）、「凸多角形の外角の和」（一周すると一回転（360 度））、「cos と sin」（長さ 1 の棒を回した先の、横と縦の位置）、「一般角」（360 度を超える角も回った量）、「弧度法」（回った量を、半径 1 の円の上を進んだ道のりで測る）、「加法定理」（回して、また回すと、回った量が足される）、「古代の言い方」（二本の線の傾き・面の縮まり・線のあいだの隔たり）、「近代の定義の三つの群」（向きの違い・回転の量・平面の部分）、「ベクトルの角」（内積から arccos で決める（0 から π まで））です。下位の組「角度の顔」に、「回転の大きさ」「図形の角」「三角比」「三角関数」「弧度法」「複素数の掛け算」「e^iθ」が並びます。つながりの線が、「オイラーの式」（回る点の横と縦が波を描く様子と、e のときに回る角度が道のり θ になるわけ）、「回転の掛け算」（i を掛けると 90 度回ることを、一歩ずつ見る説明）、「オイラーの等式がたたんだもの」（単位円を基本に並べ直して、全体に通る見方を見渡す）、「代数学の基本定理」（角度と回転の言い方で読める）へ伸びます。読み違えを止める二つの制約の注があります：「顔ごとに別のものと読まない」「一つの定義だけを角度の全体と読まない」。">
+<rect width="1440" height="1084" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="606" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">角度</text>
+<rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="615.0" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<text x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">読み方 = どれだけ回ったかの量</text>
+<a class="uml-link" href="#角度はどれだけ回ったかの量" aria-label="性質「凸多角形の外角の和」の章へ"><title>性質「凸多角形の外角の和」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="241" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">凸多角形の外角の和 = 一周すると一回転（360 度）</text>
 </a>
 <a class="uml-link" href="#三角比は回した棒の先の横と縦" aria-label="性質「cos と sin」の章へ"><title>性質「cos と sin」の章へ</title>
-<rect class="uml-link__hit" x="306.0" y="297" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="318.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">cos と sin：長さ 1 の棒を回した先の、横と縦の位置</text>
+<rect class="uml-link__hit" x="546.0" y="297" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">cos と sin = 長さ 1 の棒を回した先の、横と縦の位置</text>
 </a>
 <a class="uml-link" href="#三角関数は回り続ける棒の先の横と縦が描く波" aria-label="性質「一般角」の章へ"><title>性質「一般角」の章へ</title>
-<rect class="uml-link__hit" x="306.0" y="353" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="318.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">一般角：360 度を超える角も回った量</text>
+<rect class="uml-link__hit" x="546.0" y="353" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">一般角 = 360 度を超える角も回った量</text>
 </a>
 <a class="uml-link" href="#弧度法は回った量を道のりで測ること" aria-label="性質「弧度法」の章へ"><title>性質「弧度法」の章へ</title>
-<rect class="uml-link__hit" x="306.0" y="409" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="318.0" y="443" font-size="19" text-anchor="start" fill="#0f172a">弧度法：回った量を、半径 1 の円の上を進んだ道のりで測る</text>
+<rect class="uml-link__hit" x="546.0" y="409" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="443" font-size="19" text-anchor="start" fill="#0f172a">弧度法 = 回った量を、半径 1 の円の上を進んだ道のりで測る</text>
 </a>
 <a class="uml-link" href="#複素数を掛けると回る" aria-label="性質「加法定理」の章へ"><title>性質「加法定理」の章へ</title>
-<rect class="uml-link__hit" x="306.0" y="465" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="318.0" y="499" font-size="19" text-anchor="start" fill="#0f172a">加法定理：回して、また回すと、回った量が足される</text>
+<rect class="uml-link__hit" x="546.0" y="465" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="499" font-size="19" text-anchor="start" fill="#0f172a">加法定理 = 回して、また回すと、回った量が足される</text>
+</a>
+<a class="uml-link" href="#角度はどう定義されてきたか" aria-label="性質「古代の言い方」の章へ"><title>性質「古代の言い方」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="521" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="555" font-size="19" text-anchor="start" fill="#0f172a">古代の言い方 = 二本の線の傾き・面の縮まり・線のあいだの隔た</text>
+<text class="uml-link__name" x="558.0" y="579" font-size="19" text-anchor="start" fill="#0f172a">り</text>
+</a>
+<a class="uml-link" href="#角度はどう定義されてきたか" aria-label="性質「近代の定義の三つの群」の章へ"><title>性質「近代の定義の三つの群」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="601" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="635" font-size="19" text-anchor="start" fill="#0f172a">近代の定義の三つの群 = 向きの違い・回転の量・平面の部分</text>
+</a>
+<a class="uml-link" href="#角度はどう定義されてきたか" aria-label="性質「ベクトルの角」の章へ"><title>性質「ベクトルの角」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="657" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="691" font-size="19" text-anchor="start" fill="#0f172a">ベクトルの角 = 内積から arccos で決める（0 から π まで）</text>
 </a>
 <a class="uml-link" href="euler-formula.html" aria-label="オイラーの式のページへ"><title>オイラーの式のページへ</title>
-<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">オイラーの式</text>
-<text x="145" y="92" font-size="11" text-anchor="middle" fill="#334155">回る点の横と縦が波を描く様子と、e のときに回る角度が道のり θ になるわけ</text>
-<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">オイラーの式</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 300.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="238" y="45.0" font-size="12" text-anchor="start" fill="#334155">回る点の横と縦が波を描く様子と、e</text>
+<text x="238" y="59.0" font-size="12" text-anchor="start" fill="#334155">のときに回る角度が道のり θ になるわけ</text>
+<polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="rotation-multiplication.html" aria-label="回転の掛け算のページへ"><title>回転の掛け算のページへ</title>
-<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">回転の掛け算</text>
-<text x="145" y="184" font-size="11" text-anchor="middle" fill="#334155">i を掛けると 90 度回ることを、一歩ずつ見る説明</text>
-<path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">回転の掛け算</text>
+<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,165.0 300.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="238" y="128.0" font-size="13" text-anchor="start" fill="#334155">i を掛けると 90 度回ることを、</text>
+<text x="238" y="143.0" font-size="13" text-anchor="start" fill="#334155">一歩ずつ見る説明</text>
+<polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="euler-unfolded.html" aria-label="オイラーの等式がたたんだもののページへ"><title>オイラーの等式がたたんだもののページへ</title>
-<rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="252" font-size="14" text-anchor="middle" fill="#0f172a">オイラーの等式がたたんだもの</text>
-<text x="145" y="276" font-size="11" text-anchor="middle" fill="#334155">単位円を基本に並べ直して、全体に通る見方を見渡す</text>
-<path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="231.0" font-size="14" text-anchor="middle" fill="#0f172a">オイラーの等式がたたん</text>
+<text class="uml-link__name" x="125.0" y="248.0" font-size="14" text-anchor="middle" fill="#0f172a">だもの</text>
+<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,257.0 300.0,257.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="238" y="212.0" font-size="13" text-anchor="start" fill="#334155">単位円を基本に並べ直して、</text>
+<text x="238" y="227.0" font-size="13" text-anchor="start" fill="#334155">全体に通る見方を見渡す</text>
+<polyline points="230,234.0 476,234.0 540.0,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="fundamental-theorem-of-algebra.html" aria-label="代数学の基本定理のページへ"><title>代数学の基本定理のページへ</title>
-<rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">代数学の基本定理</text>
-<text x="145" y="368" font-size="13" text-anchor="middle" fill="#334155">このページの言い方で読める独立ページ</text>
-<path transform="translate(250 320) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">代数学の基本定理</text>
+<path transform="translate(210 296) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,349.0 300.0,349.0" fill="none" stroke="#334155" stroke-width="2"/>
-<polyline points="600,560 600.0,540.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,524 L608.0,540.0 L592.0,540.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="612" y="552" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 角度の顔</text>
-<line x1="12" y1="560" x2="1035.0" y2="560" stroke="#334155" stroke-width="2"/>
-<line x1="165.0" y1="560" x2="165.0" y2="594" stroke="#334155" stroke-width="2"/>
+<text x="238" y="311.0" font-size="15" text-anchor="start" fill="#334155">角度と回転の言い方で読める</text>
+<polyline points="230,318.0 476,318.0 540.0,318.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="840,752 840.0,732.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,716 L848.0,732.0 L832.0,732.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="744" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 角度の顔</text>
+<line x1="12" y1="752" x2="1275.0" y2="752" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="752" x2="405.0" y2="786" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#習った順とこのページの順" aria-label="「回転の大きさ」の章へ"><title>「回転の大きさ」の章へ</title>
-<rect x="35.0" y="594" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="165.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">回転の大きさ</text>
+<rect x="275.0" y="786" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="821" font-size="17" text-anchor="middle" fill="#0f172a">回転の大きさ</text>
 </a>
-<line x1="455.0" y1="560" x2="455.0" y2="594" stroke="#334155" stroke-width="2"/>
+<line x1="695.0" y1="752" x2="695.0" y2="786" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#習った順とこのページの順" aria-label="「図形の角」の章へ"><title>「図形の角」の章へ</title>
-<rect x="325.0" y="594" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="455.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">図形の角</text>
+<rect x="565.0" y="786" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="821" font-size="17" text-anchor="middle" fill="#0f172a">図形の角</text>
 </a>
-<line x1="745.0" y1="560" x2="745.0" y2="594" stroke="#334155" stroke-width="2"/>
+<line x1="985.0" y1="752" x2="985.0" y2="786" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#三角比は回した棒の先の横と縦" aria-label="「三角比」の章へ"><title>「三角比」の章へ</title>
-<rect x="615.0" y="594" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="745.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">三角比</text>
+<rect x="855.0" y="786" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="821" font-size="17" text-anchor="middle" fill="#0f172a">三角比</text>
 </a>
-<line x1="1035.0" y1="560" x2="1035.0" y2="594" stroke="#334155" stroke-width="2"/>
+<line x1="1275.0" y1="752" x2="1275.0" y2="786" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#三角関数は回り続ける棒の先の横と縦が描く波" aria-label="「三角関数」の章へ"><title>「三角関数」の章へ</title>
-<rect x="905.0" y="594" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1035.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">三角関数</text>
+<rect x="1145.0" y="786" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="821" font-size="17" text-anchor="middle" fill="#0f172a">三角関数</text>
 </a>
-<line x1="12" y1="660" x2="890.0" y2="660" stroke="#334155" stroke-width="2"/>
-<line x1="12" y1="560" x2="12" y2="660" stroke="#334155" stroke-width="2"/>
-<line x1="310.0" y1="660" x2="310.0" y2="694" stroke="#334155" stroke-width="2"/>
+<line x1="12" y1="852" x2="1130.0" y2="852" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="752" x2="12" y2="852" stroke="#6d28d9" stroke-width="2"/>
+<line x1="550.0" y1="852" x2="550.0" y2="886" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#弧度法は回った量を道のりで測ること" aria-label="「弧度法」の章へ"><title>「弧度法」の章へ</title>
-<rect x="180.0" y="694" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="310.0" y="729" font-size="17" text-anchor="middle" fill="#0f172a">弧度法</text>
+<rect x="420.0" y="886" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="550.0" y="921" font-size="17" text-anchor="middle" fill="#0f172a">弧度法</text>
 </a>
-<line x1="600.0" y1="660" x2="600.0" y2="694" stroke="#334155" stroke-width="2"/>
+<line x1="840.0" y1="852" x2="840.0" y2="886" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#習った順とこのページの順" aria-label="「複素数の掛け算」の章へ"><title>「複素数の掛け算」の章へ</title>
-<rect x="470.0" y="694" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="600.0" y="729" font-size="17" text-anchor="middle" fill="#0f172a">複素数の掛け算</text>
+<rect x="710.0" y="886" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="840.0" y="921" font-size="17" text-anchor="middle" fill="#0f172a">複素数の掛け算</text>
 </a>
-<line x1="890.0" y1="660" x2="890.0" y2="694" stroke="#334155" stroke-width="2"/>
+<line x1="1130.0" y1="852" x2="1130.0" y2="886" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#習った順とこのページの順" aria-label="「e^iθ」の章へ"><title>「e^iθ」の章へ</title>
-<rect x="760.0" y="694" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="890.0" y="729" font-size="17" text-anchor="middle" fill="#0f172a">e^iθ</text>
+<rect x="1000.0" y="886" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1130.0" y="921" font-size="17" text-anchor="middle" fill="#0f172a">e^iθ</text>
 </a>
-<rect x="20" y="784" width="1160" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="818" font-size="17" text-anchor="start" fill="#0f172a">{顔ごとに別のものと読まない}</text>
-<polyline points="900.0,504 1192,504 1192,812.0 1180,812.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 976H1408L1420 988V1064H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 976V988H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="1010" font-size="17" text-anchor="start" fill="#0f172a">{顔ごとに別のものと読まない}</text>
+<text x="36" y="1042" font-size="17" text-anchor="start" fill="#0f172a">{一つの定義だけを角度の全体と読まない}</text>
+<polyline points="1140.0,696 1432,696 1432,1020.0 1420,1020.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>角度を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -306,7 +325,7 @@
 <p>(cos a cos b − sin a sin b) + i (sin a cos b + cos a sin b)</p>
 
 <p>一方で、掛けた結果は、距離が 1 × 1 = 1、角度が a + b の点なので、cos(a + b) + i sin(a + b) です。横どうし、縦どうしを比べると、加法定理の二つの式になります。</p>
-<p>ここでは、「掛けると角度が足される」を先に使いました。学校では、数学 II で加法定理を先に習い、数学 C の複素数平面で、掛けると角度が足されることを、加法定理を使って導きます（学習指導要領の解説の書き方）。どちらも同じことを、反対の向きからたどっています。</p>
+<p>ここでは、「掛けると角度が足される」を先に使いました。学習指導要領の解説では、数学 C の複素数平面で、掛けると角度が足されることを、数学 II で扱う加法定理を使って導きます。数学 II を履修していない場合は、加法定理を補うなどの配慮が要る、と書いています。どちらも同じことを、反対の向きからたどっています。</p>
 </details>
 
 </div></details><details class="sec" id="e-の-iθ-乗は円の上を進む点" open><summary><h2 class="sec-h2">e の iθ 乗は、円の上を進む点</h2></summary><div class="secbody">
@@ -410,7 +429,32 @@
 </div></details><details class="sec" id="角度はどう定義されてきたか" open><summary><h2 class="sec-h2">角度は、どう定義されてきたか</h2></summary><div class="secbody">
 
 
-<p>🚧 工事中</p>
+<p><a id="ar-defs"></a>ここまでは、角度を回った量として読んできました。角度の定義は、一つではありません。古代ギリシャの幾何学から、今の線形代数の教科書と国際単位系まで、原典で照らせた定義を並べます。</p>
+<p>古代ギリシャのユークリッドの『原論』は、第 1 巻の定義 8 で、平面の角を、平面の上で交わり、一直線にはならない二本の線の、互いへの傾き（inclination）と定めています。Heath は、この英訳に付けた注で、角を「傾き」と呼んだのはユークリッドの新しい言い方だったと見ています。それより前のアリストテレスのころには、角は、線が折れ曲がることとして考えられていたようだ、とも書いています。</p>
+<p>古代には、ほかの言い方もありました。Heath の注は、プロクロスの注釈から、次のような定義を挙げています。どちらも面と立体の場合まで含めた定義で、ここでは平面の場合を取ります。アポロニオスは、角を、折れた線のもとで、面が一点に縮まることと言いました。カルポスは、角を、角を囲む二本の線のあいだの隔たりという量と言いました。角が量なのか、質なのか、関係なのかも、哲学者のあいだで論じられました。プロクロス（ここでは師のシリアノスの説）は、角はその三つのどれにも与っている、とまとめています。</p>
+<p>Heath が紹介する Schotten（1893）の整理では、近代の教科書の定義は、一、二の例外を除いて、おおむね三つの群に分かれます。</p>
+<ul>
+<li>二本の直線の、向きの違い</li>
+<li>一方の辺を、平面から出さずに、もう一方の辺の位置まで回すのに要る回転の量</li>
+<li>一点で交わる二本の直線にはさまれた、平面の部分</li>
+</ul>
+<p>同じ注は、二つ目（回転の量）でない定義をとる教科書のほとんども、角と回転のつながりを何か書き添えている、と書いています。注は、そこに、角の本質が回転と深く結びついていることのしるしを見ています。このページの読み方は、この二つ目の、回転の量の定義に当たります。小学校の算数の学習指導要領も、第 4 学年で、角の大きさを回転の大きさとして捉えるとしています。</p>
+<p>角を測る単位にも、定義があります。国際単位系（SI）の文書は、平面の角の単位をラジアンとし、1 ラジアンを、円の半径と同じ長さの弧が、円の中心に張る角と定めています。別の定義として、直角を π/2 ラジアンとする言い方も挙げています。同じ注は、この定義から rad = m/m（長さ割る長さ）と書けそうに見えるが、角はほかの長さの比と同じ種類の量ではないので、その書き方は誤解を招きうる、と断っています。また、ラジアンは位相の角（くり返す現象の、一周期のうちどこまで進んだかを表す角）の単位でもあり、くり返す現象では、位相の角が 1 周期ごとに 2π ラジアンずつ増える、と書いています。度は SI の外の単位で、1° = (π/180) rad と定められています。</p>
+<p>線形代数の教科書は、角を、ベクトルの式で定めます。Hefferon の教科書は、まず平面で、二つのベクトルの描く三角形に余弦定理を当て、角の式を出します。そのうえで、絵の描けない高い次元でも同じ式を使えるように、実数を n 個の成分に持つ、二つの 0 でないベクトル u と v のあいだの角を、次の式で定めています。</p>
+<p>θ = arccos( u・v / (|u| |v|) )</p>
+
+<p>u・v は、成分どうしを掛けて足した内積、|u| はベクトルの長さです。arccos s は、余弦が s になる角を、0 から π までの範囲で返します。どちらかが 0 のベクトルなら、この式は割り算ができません。そのときは、角を直角とする、と Hefferon は別に約束しています。arccos の値は 0 から π までなので、この式で決まる角は、向きを持たず、半回転より大きくなりません。一般角のように、360 度を超えて回り続ける量やマイナスの角は、回転の量として読む側の言い方です。</p>
+<p>角度は、二本の線の傾き、回転の量、平面の部分、内積と、いくつもの側から定められてきました。角を測る単位のラジアンは、円の弧と半径で定められています。定めた側ごとに、言えることの範囲も違います。このページは、そのうちの回転の量の側から、学校で習う角度の顔を並べ直しました。</p>
+<details class="acc"><summary>出典 — 角度の定義</summary>
+
+<ul>
+<li>ユークリッド『原論』第 1 巻 定義 8・9 と、その注（T. L. Heath 訳・注、The Thirteen Books of Euclid's Elements, 第 1 巻, Cambridge University Press, 1908, p. 153・pp. 176〜180）（<a href="https://archive.org/details/bub_gb_UhgPAAAAIAAJ">Internet Archive の写し</a>）。定義の英訳は <a href="http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0086:book=1:type=Def">Perseus Digital Library の本文</a>でも照らした。アポロニオスとカルポスの定義、量・質・関係の議論、Schotten（1893）の三つの群は、どれも Heath の注の記述で、プロクロスと Schotten の原典は照らしていない。訳は Claude。</li>
+<li>Bureau International des Poids et Mesures, The International System of Units (SI), 第 9 版 2019（V4.01, 2026 年 6 月）（<a href="https://doi.org/10.59161/AUEZ1291">doi:10.59161/AUEZ1291</a>・<a href="https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf">BIPM の PDF</a>）：表 4 の注 (b)（p. 134）、表 8 の度（p. 140）。訳は Claude。</li>
+<li>Jim Hefferon, Linear Algebra, 第 4 版（<a href="https://hefferon.net/linearalgebra/">著者の頁</a>・<a href="https://jheffero.w3.uvm.edu/linearalgebra/book.pdf">PDF</a>）：第 1 章 II.2 の定義 2.7 と、その前の余弦定理からの導き（pp. 43〜46）。訳は Claude。</li>
+<li><a href="https://www.mext.go.jp/content/20230120-mxt_kyoiku02-100002604_01.pdf">小学校学習指導要領（平成 29 年告示）</a>：算数 第 4 学年「角の大きさを回転の大きさとして捉えること」（印刷の p.80）。</li>
+</ul>
+</details>
+
 </div></details><details class="sec" id="このあとに読むもの" open><summary><h2 class="sec-h2">このあとに読むもの</h2></summary><div class="secbody">
 
 

@@ -186,6 +186,14 @@ def fill_template(tpl: str, fields: dict) -> str:
     return tpl
 
 
+def uml_pages():
+    """UML の印から図を描く道具（pd/scripts/uml_pages.py・2026-12-24）"""
+    import sys as _s
+    _s.path.insert(0, str(ROOT.parent / "pd/scripts"))
+    import uml_pages as m
+    return m
+
+
 def build(src: Path, out: Path) -> None:
     if not src.exists():
         sys.exit(f"ERROR: source MD not found: {src}")
@@ -203,6 +211,11 @@ def build(src: Path, out: Path) -> None:
     if TOC_MARKER not in body_md:
         sys.exit("ERROR: <!--TOC--> marker not found in source MD")
     body_md = body_md.replace(TOC_MARKER, TOC_PLACEHOLDER, 1)
+
+    # UML の印は公開の HTML に出さず、図の印の所に、今の印から描いた図を置く（2026-12-24）
+    figs = re.findall(r"<!--FIGURE:([a-z0-9-]+)-->", body_md)
+    body_md = re.sub(r"^<!--UML:.+?-->\n?", "", body_md, flags=re.M)
+    body_md = re.sub(r"<!--FIGURE:([a-z0-9-]+)-->", r"\n\nUMLFIGURE-\1-END\n\n", body_md)
 
     # 最終更新日は正本の git 履歴から取る（未追跡ファイル＝fixture 等は unknown）
     try:
@@ -239,6 +252,11 @@ def build(src: Path, out: Path) -> None:
     if not ph.search(html):
         sys.exit("ERROR: <!--TOC--> marker (placeholder) not found in generated body")
     html = ph.sub(lambda _: "", html, count=1)
+
+    for fid in figs:  # 見出し・表・札の後処理が図に及ばないよう、最後に差し込む
+        html = re.sub(rf"<p>\s*UMLFIGURE-{fid}-END\s*</p>", lambda _: uml_pages().figure(fid, fields["FACET_ROLE"]), html, count=1)
+    if "UMLFIGURE-" in html:
+        sys.exit("ERROR: 図の置き場が埋まっていない")
 
     page = fill_template(TPL.read_text(encoding="utf-8"), fields).replace("<!--BODY-->", html)
     # 中身が日付の所しか違わなければ、今の日付を保って書き換えない（pd の build-reader-lp.py と同じ）。

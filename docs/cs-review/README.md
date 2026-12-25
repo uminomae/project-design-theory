@@ -16,7 +16,7 @@
 
 本番のセッションは、最初に次の順で進める。
 
-1. 読む：CLAUDE.md と `docs/rules/`（CLAUDE.md「対話・執筆の前に読む」の表のとおり。理論を扱うので `stance-theories.md` も）、本体の checkout の `.cache/session/` のその日と前の日の記録、この文書、`history.md`（これまで何をしたか）、`trial-20261108.md`。
+1. 読む：CLAUDE.md と `docs/rules/`（芯 `core.md` の全文と、芯の 8 の索引から当たる節。理論を扱うので `stance-theories.md` も）、本体の checkout の `.cache/session/` のその日と前の日の記録、この文書、`history.md`（これまで何をしたか）、`trial-20261108.md`。
 2. 今の状態を確かめる：worktree で始めるときは、まず worktree の枝が develop と同じかを見る（2026-11-08 の本番は 3 commit 古いまま始めていて、スキルと「調査の手順」が無かった）。`git log --oneline -20 develop` で、ほかのセッションが cs・wiki・`docs/rules/` を直していないかを見る（試しの日にも、別のセッションがスクリプトと旧 repo の参照を直していた）。この文書のチェックと食い違えば、先にこの文書を直す。
 3. 「判断が要ること」に答えが出ているかを見る。出ていないものは、stance.md で予想を添え、見本を並べたページにして pjdhiro に見せる。答えを待つ間も、下の 4 は進められる。
 4. 頭の「今いる段」から続ける（2026-11-08 の本番は、段 0 から始めて段 2 の照合の周に入った。照合の周は 30 分野とも済んでいる）。判断の基準はこの文書と `docs/rules/` にあるので、止まらずに自律で回す（pjdhiro 2026-11-08「判断基準が明確なら自律的に可能でしょう。時間さえあれば」）。pjdhiro に見せるのは、基準で答えが出ないものと、最初の 5 領域のあとに記録の形を一度だけ。
@@ -181,7 +181,7 @@ pjdhiro の repo（`uminomae/pjdhiro`・手元の `~/dev/pd/pjdhiro`・`uminomae
 ### 6. 直す・公開する
 
 - [ ] 1〜5 の判断がそろったものから直す。大きく組み直すものは、Issue に計画を書いてから（stance 2-5）。
-- [ ] 直したら、develop へすぐに入れ、3001 で見る。
+- [ ] 直したら、worktree の確かめ用サーバーで見て、`docs/rules/git.md`「取り込みの手順」で、許可を得てから develop へ入れる。
 - [ ] 一つの直しを、出どころから生成物まで通す。日本語の md を直したら、英語版・プレゼン版・PDF・図・`domains.json`・cs の写し・evidence の記録まで同じ直しを当てる（`sources.md` §7-2「誤りの出どころの記録も直す」）。`cs/transform/domains/WORKFLOW.md` から取るのは、生成の順番（日本語版が確定してから英語版、PDF は生成物で手で直さない）だけ。そこに書いてある git の手順（今は無い creation-space の develop を main へ merge・pjdhiro の repo の main への push）と、pjdhiro の repo への配置は、今までの repo のもので、使わない（2026-11-10 に WORKFLOW の頭にも断りを置いた）。今までの報告は 2026-11-10 に下げたので、英語版・プレゼン版・PDF を新しい記録から作り直すかは、まだ決まっていない。前例：2026-07 の D13 の直しは、日本語の md・日本語の PDF・`domains.json` だけで、英語版・プレゼン版・写しは直っていない。
 - [ ] `progress_level`・`quality_level`・トップの「多段階検証済」の表示は、pjdhiro が決める（旧 `WORKFLOW.md` 179 行）。旧い規則の「逆行は原則禁止」は、誤りを見つけても下げられないので、今の規約と合わない（「判断が要ること」）。
 

@@ -53,7 +53,7 @@
     <meta name="twitter:title" content="構想とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-28">
-    <meta property="article:modified_time" content="2026-12-19">
+    <meta property="article:modified_time" content="2026-12-23">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -74,7 +74,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "構想", "url": "https://uminomae.github.io/project-design-theory/reader/kousou.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-11-28",
-          "dateModified": "2026-12-19",
+          "dateModified": "2026-12-23",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "構想"}, {"@type": "Thing", "name": "自我の発達段階"}, {"@type": "Thing", "name": "駆動源"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -99,14 +99,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-19<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-23<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/blob/13860dd2c62ab687117d5e320c07e89e7f951a7c/pd/knowledge/research/kousou/READER-kousou.md">ver. 1.042</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/kousou/READER-kousou.md">GitHub の原稿</a><br>
                 注記：まだ中途半端なページで、作品のほかに都市や事業についても構想の語が使われてきた道筋と、事業構想の分野での定義は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>構想とは <span class="reader-version" data-reader-version="1.067" title="版。直すたびに 0.001 上がります">ver. 1.067</span></h1>
+                <h1>構想とは <span class="reader-version" data-reader-version="1.074" title="版。直すたびに 0.001 上がります">ver. 1.074</span></h1>
                 <p class="reader-subtitle">これまでの言われ方と、自我の発達段階ごとの読みを照らし合わせる</p>
             </header>
             <article class="reader-article prose-block">
@@ -114,7 +114,7 @@
 <p>このページは、pjdhiro の問いに Claude が出典を調べて答え、構想という概念を解説し、自我の発達段階ごとの受け取られ方と照らし合わせます。</p>
 <p>問い：構想という言葉は、誰にとっても同じものを指しているのでしょうか。</p>
 <p>今のところの答え：同じ構想の語でも、聞く人の発達の段階によって、向かう先の道筋や、人が組み立てた物語といった違う面を指しているのかもしれません。</p>
-<p>骨格：これまでの言われ方と語の来歴から始め、切り出された訳、陰に隠れる事柄、一旦の定義、照らし合わせて見えるもの、五段階、Love と呼びたいものとの関わりを経て、発達段階ごとの受け取られ方へと進みます。</p>
+<p>骨格：一旦の定義を先に置き、言われ方と語の来歴、切り出されたわけ、陰に隠れる事柄、照らし合わせて見えるもの、五段階、Love と呼びたいものとの関わりを経て、段階ごとの受け取られ方へと進みます。</p>
 </div>
 
 <p class="reader-summary__title" id="overview">概要</p>
@@ -131,12 +131,12 @@
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
 <li>クラス：「構想」</li>
-<li>性質（属性）：「向き」「中身」「始め方」「見積もり方」「もたらすもの」「二つの側」</li>
-<li>つながり（関連）：「デザイン」「Love駆動開発」「自我の発達段階」</li>
+<li>性質（属性）：「向き」「中身」「二つの側」「始め方」「見積もり方」「もたらすもの」</li>
+<li>つながり（関連）：「デザイン」「Love駆動開発」</li>
 <li>区別するもの：「計画」「構想力」</li>
 <li>制約：「構想の出どころを、一つに決めて読まない」「段階の上下を、優劣と読まない」</li>
 <li>下位の組（言い方）：「辞書」「事業の研究」「哲学」「このサイトの一旦の定義」</li>
-<li>満たす約束（«interface»）：「創造の5段階」</li>
+<li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
 <li>読み取り元：ページに置いた class の印</li>
 <li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
 </ul>
@@ -145,106 +145,103 @@
 <p class="fig-title"><b>構想のクラス図</b> <a class="info-i" href="#fig-kousou-definition-props" aria-label="構想のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-kousou-definition" data-zoom data-zoom-title="構想のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 792" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="構想のクラス図。構想は一般の語そのもの。性質は六つ：これからすることに向く。中身と道筋を、先に組み立てて思い描く。始め方は市場の予測からも、手元の手段からも。見積もり方は計画の中身からも、似た事例の分布からも。もたらすものは誤った認識にも、創造的な認識にも。組み立てる働きと、思い描かれた像の二つの側を持つ。下位の言い方は、辞書・事業の研究・哲学・このサイトの一旦の定義（強めて描く）。デザイン・Love駆動開発・自我の発達段階につながり、計画（類語に並ぶ）・構想力（構想する力・想像力）とは区別する。創造の5段階への当てはめは保留。制約は二つ：構想の出どころを一つに決めて読まない、段階の上下を優劣と読まない。">
-<rect width="1200" height="792" fill="#ffffff"/>
-<rect x="344.5" y="110" width="511" height="414" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">構想</text>
-<rect x="344.5" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="419.5" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="419.5,70 419.5,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M411.5,94.0 L419.5,110 L427.5,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="429.5" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="344.5" y1="178" x2="855.5" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 792" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="構想のクラス図。構想は一般の語そのもの。性質は六つ：これからすることに向く。中身と道筋を、先に組み立てて思い描く。始め方は市場の予測からも、手元の手段からも。見積もり方は計画の中身からも、似た事例の分布からも。もたらすものは誤った認識にも、創造的な認識にも。組み立てる働きと、思い描かれた像の二つの側を持つ。下位の言い方は、辞書・事業の研究・哲学・このサイトの一旦の定義（強めて描く）。デザイン・Love駆動開発につながり、約束「段階の受け取られ方」を満たす。計画（類語に並ぶ）・構想力（構想する力・想像力）とは区別する。創造の5段階への当てはめは保留。制約は二つ：構想の出どころを一つに決めて読まない、段階の上下を優劣と読まない。">
+<rect width="1440" height="792" fill="#ffffff"/>
+<rect x="574.9" y="110" width="530.2" height="414" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">構想</text>
+<rect x="574.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="649.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="649.9" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="649.9,70 649.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M641.9,94.0 L649.9,110 L657.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="659.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="574.9" y1="178" x2="1105.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#構想を一旦どう定義するか" aria-label="性質「向き」の章へ"><title>性質「向き」の章へ</title>
-<rect class="uml-link__hit" x="350.5" y="185" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="362.5" y="219" font-size="19" text-anchor="start" fill="#0f172a">向き：これからすること</text>
+<rect class="uml-link__hit" x="580.9" y="185" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="592.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">向き = これからすること</text>
 </a>
 <a class="uml-link" href="#構想を一旦どう定義するか" aria-label="性質「中身」の章へ"><title>性質「中身」の章へ</title>
-<rect class="uml-link__hit" x="350.5" y="241" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="362.5" y="275" font-size="19" text-anchor="start" fill="#0f172a">中身：中身と道筋を、先に組み立てて思い描く</text>
-</a>
-<a class="uml-link" href="#構想の陰に隠れる細かな事柄" aria-label="性質「始め方」の章へ"><title>性質「始め方」の章へ</title>
-<rect class="uml-link__hit" x="350.5" y="297" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="362.5" y="331" font-size="19" text-anchor="start" fill="#0f172a">始め方：市場の予測からも、手元の手段からも</text>
-</a>
-<a class="uml-link" href="#構想の陰に隠れる細かな事柄" aria-label="性質「見積もり方」の章へ"><title>性質「見積もり方」の章へ</title>
-<rect class="uml-link__hit" x="350.5" y="353" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="362.5" y="387" font-size="19" text-anchor="start" fill="#0f172a">見積もり方：計画の中身からも、似た事例の分布からも</text>
-</a>
-<a class="uml-link" href="#構想の陰に隠れる細かな事柄" aria-label="性質「もたらすもの」の章へ"><title>性質「もたらすもの」の章へ</title>
-<rect class="uml-link__hit" x="350.5" y="409" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="362.5" y="443" font-size="19" text-anchor="start" fill="#0f172a">もたらすもの：誤った認識にも、創造的な認識にも</text>
+<rect class="uml-link__hit" x="580.9" y="241" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="592.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">中身 = 中身と道筋を、先に組み立てて思い描く</text>
 </a>
 <a class="uml-link" href="#構想を一旦どう定義するか" aria-label="性質「二つの側」の章へ"><title>性質「二つの側」の章へ</title>
-<rect class="uml-link__hit" x="350.5" y="465" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="362.5" y="499" font-size="19" text-anchor="start" fill="#0f172a">二つの側：組み立てる働きと、思い描かれた像</text>
+<rect class="uml-link__hit" x="580.9" y="297" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="592.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">二つの側 = 組み立てる働きと、思い描かれた像</text>
+</a>
+<a class="uml-link" href="#構想の陰に隠れる細かな事柄" aria-label="性質「始め方」の章へ"><title>性質「始め方」の章へ</title>
+<rect class="uml-link__hit" x="580.9" y="353" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="592.9" y="387" font-size="19" text-anchor="start" fill="#0f172a">始め方 = 市場の予測からも、手元の手段からも</text>
+</a>
+<a class="uml-link" href="#構想の陰に隠れる細かな事柄" aria-label="性質「見積もり方」の章へ"><title>性質「見積もり方」の章へ</title>
+<rect class="uml-link__hit" x="580.9" y="409" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="592.9" y="443" font-size="19" text-anchor="start" fill="#0f172a">見積もり方 = 計画の中身からも、似た事例の分布からも</text>
+</a>
+<a class="uml-link" href="#構想の陰に隠れる細かな事柄" aria-label="性質「もたらすもの」の章へ"><title>性質「もたらすもの」の章へ</title>
+<rect class="uml-link__hit" x="580.9" y="465" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="592.9" y="499" font-size="19" text-anchor="start" fill="#0f172a">もたらすもの = 誤った認識にも、創造的な認識にも</text>
 </a>
 <a class="uml-link" href="design.html" aria-label="デザインのページへ"><title>デザインのページへ</title>
-<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">デザイン</text>
-<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">計画と意匠の結合と重なる</text>
-<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">デザイン</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 344.5,124" fill="none" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
-<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
-<text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">駆動源が分かるまで分からない</text>
-<path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">計画と意匠の結合と重なる</text>
+<polyline points="230,66.0 476,66.0 574.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
+<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,165.0 344.5,165.0" fill="none" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
-<rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
-<text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">時間の見え方で届き方が変わる</text>
-<path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<polyline points="270,257.0 344.5,257.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">駆動源が分かるまで分からない</text>
+<polyline points="230,150.0 476,150.0 574.9,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="plan.html" aria-label="計画のページへ"><title>計画のページへ</title>
-<rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">計画</text>
-<text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">«区別» 類語に並ぶ</text>
-<path transform="translate(250 320) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">計画</text>
+<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="344.5,349.0 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,341.0 L270,349.0 L286.0,357.0" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="20" y="408" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="436" font-size="20" text-anchor="middle" fill="#0f172a">構想力</text>
-<text x="145" y="460" font-size="15" text-anchor="middle" fill="#334155">«区別» 構想する力・想像力</text>
-<polyline points="344.5,441.0 270,441.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,433.0 L270,441.0 L286.0,449.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="256" y="227.0" font-size="15" text-anchor="start" fill="#334155">«区別» 類語に並ぶ</text>
+<polyline points="574.9,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">構想力</text>
+<text x="256" y="311.0" font-size="15" text-anchor="start" fill="#334155">«区別» 構想する力・想像力</text>
+<polyline points="574.9,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text class="uml-link__name" x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+<path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>
 </a>
-<polyline points="855.5,134 890,134 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1172" y="116" font-size="14" text-anchor="end" fill="#334155">保留</text>
-<text x="898" y="132" font-size="14" text-anchor="start" fill="#334155">実現</text>
-<polyline points="600,560 600.0,540.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,524 L608.0,540.0 L592.0,540.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="612" y="552" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 言い方</text>
-<line x1="195.0" y1="560" x2="1005.0" y2="560" stroke="#334155" stroke-width="2"/>
-<line x1="195.0" y1="560" x2="195.0" y2="594" stroke="#334155" stroke-width="2"/>
+<polyline points="1105.1,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<a class="uml-link" href="#自我の発達段階ごとに構想はどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<rect x="1170" y="100" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="122" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+</a>
+<polyline points="1105.1,134 1130,134 1130,128 1154.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,128 L1154.0,136.0 L1154.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<polyline points="840,560 840.0,540.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,524 L848.0,540.0 L832.0,540.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="552" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="435.0" y1="560" x2="1245.0" y2="560" stroke="#6d28d9" stroke-width="2"/>
+<line x1="435.0" y1="560" x2="435.0" y2="594" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#辞書は構想をどう書いているか" aria-label="「辞書」の章へ"><title>「辞書」の章へ</title>
-<rect x="75.0" y="594" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="195.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">辞書</text>
+<rect x="315.0" y="594" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="435.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">辞書</text>
 </a>
-<line x1="465.0" y1="560" x2="465.0" y2="594" stroke="#334155" stroke-width="2"/>
+<line x1="705.0" y1="560" x2="705.0" y2="594" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#事業の研究は構想の順番と確かさを問い直した" aria-label="「事業の研究」の章へ"><title>「事業の研究」の章へ</title>
-<rect x="345.0" y="594" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="465.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">事業の研究</text>
+<rect x="585.0" y="594" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="705.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">事業の研究</text>
 </a>
-<line x1="735.0" y1="560" x2="735.0" y2="594" stroke="#334155" stroke-width="2"/>
+<line x1="975.0" y1="560" x2="975.0" y2="594" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#構想を一旦どう定義するか" aria-label="「哲学」の章へ"><title>「哲学」の章へ</title>
-<rect x="615.0" y="594" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="735.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">哲学</text>
+<rect x="855.0" y="594" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="975.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">哲学</text>
 </a>
-<line x1="1005.0" y1="560" x2="1005.0" y2="594" stroke="#334155" stroke-width="2"/>
+<line x1="1245.0" y1="560" x2="1245.0" y2="594" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#構想を一旦どう定義するか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="885.0" y="594" width="240" height="56" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="1005.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="1125.0" y="594" width="240" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="1245.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<rect x="20" y="684" width="1160" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<path class="uml-link__edge" d="M20 684H1408L1420 696V772H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 684V696H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="718" font-size="17" text-anchor="start" fill="#0f172a">{構想の出どころを、一つに決めて読まない}</text>
 <text x="36" y="750" font-size="17" text-anchor="start" fill="#0f172a">{段階の上下を、優劣と読まない}</text>
-<polyline points="855.5,504 1192,504 1192,728.0 1180,728.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1105.1,504 1432,504 1432,728.0 1420,728.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>構想を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -284,7 +281,15 @@
 </details>
 
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
-<details class="sec" id="構想はこれまでどう言われてきたか" open><summary><h2 class="sec-h2">構想は、これまでどう言われてきたか</h2></summary><div class="secbody">
+<details class="sec" id="構想を一旦どう定義するか" open><summary><h2 class="sec-h2">構想を、一旦どう定義するか</h2></summary><div class="secbody">
+
+
+<p>辞書の言葉を合わせて、このページでは、構想をひとまず次のように置きます。</p>
+<p class="reader-lead"><span class="reader-lead__label">一旦の定義</span>構想とは、これからすることの中身と道筋を、先に組み立てて思い描くこと、またその像。</p>
+
+<p>「これからすること」は、大辞泉の「これからしようとする物事」から取りました。「中身と道筋」は内容・規模・実現方法を、「組み立てて」は骨組みをまとめることと日本国語大辞典の一つめの意味を受けています。「思い描く」は、二つめの意味の想像を受けています。「先に」は辞書の言葉には無く、動く前に組み立てる順番として、このページが足した語です。</p>
+<p>組み立てる働きと、思い描かれた像とを、一つの文に入れたままにしています。どちらの辞書も「また、その考え」と、働きと出来たものを一つの見出しに並べているからです。このあとの章で見るように、構想を働きの側から見るか、像の側から見るかで、見えるものが変わります。</p>
+</div></details><details class="sec" id="構想はこれまでどう言われてきたか" open><summary><h2 class="sec-h2">構想は、これまでどう言われてきたか</h2></summary><div class="secbody">
 
 
 <h3 id="辞書は構想をどう書いているか">辞書は、構想をどう書いているか</h3>
@@ -331,14 +336,6 @@
 <li>像をどう見積もるか：計画の中身から見ることも、似た事例の結果の分布から見ることもあります（カーネマンとトヴェルスキー）</li>
 <li>像が何をもたらすか：前の体験をもとに新しい像を思い浮かべる力は、誤った認識の原因にも、創造的な認識の源にもなります（日本大百科全書の「構想力」）</li>
 </ul>
-</div></details><details class="sec" id="構想を一旦どう定義するか" open><summary><h2 class="sec-h2">構想を、一旦どう定義するか</h2></summary><div class="secbody">
-
-
-<p>辞書の言葉を合わせて、このページでは、構想をひとまず次のように置きます。</p>
-<p class="reader-lead"><span class="reader-lead__label">一旦の定義</span>構想とは、これからすることの中身と道筋を、先に組み立てて思い描くこと、またその像。</p>
-
-<p>「これからすること」は、大辞泉の「これからしようとする物事」から取りました。「中身と道筋」は内容・規模・実現方法を、「組み立てて」は骨組みをまとめることと日本国語大辞典の一つめの意味を受けています。「思い描く」は、二つめの意味の想像を受けています。「先に」は辞書の言葉には無く、動く前に組み立てる順番として、このページが足した語です。</p>
-<p>組み立てる働きと、思い描かれた像とを、一つの文に入れたままにしています。どちらの辞書も「また、その考え」と、働きと出来たものを一つの見出しに並べているからです。このあとの章で見るように、構想を働きの側から見るか、像の側から見るかで、見えるものが変わります。</p>
 </div></details><details class="sec" id="照らし合わせると構想は何に見えるか" open><summary><h2 class="sec-h2">照らし合わせると、構想は何に見えるか</h2></summary><div class="secbody">
 
 
@@ -353,7 +350,7 @@
 <p>叡智の面では、構想は、先を見通して形にする力として見えるのかもしれません（叡智をこう読むのは Claude の読みです）。心の守りの面では、先が見えない怖さを埋めるために、像が保たれていることがあります。pjdhiro は、計画の必要性を、バックミラーだけを見て車を運転する怖さにたとえ、怖いからなんとかしたい、という支配欲や防衛でもある、と見ています（「<a href="no-road-ahead.html#nr-plan">時間とは：時間の向き - 僕の前に道はない</a>」）。像の中身だけでは、先を見通したものか、怖さから保たれているものかを見分けにくいところがあります（「<a href="business-words.html#ldd-vision">事業の言葉は、どこで誤解されるか</a>」の構想の段）。</p>
 <p>行動の先の面では、構想は、動いた先で形をとります。デューたちの調査では、起業家は学生にくらべて、判断に自分の経験を多く用いていました。pjdhiro が自己紹介で「家政婦さんみたいなことが得意です」と言うのも、この面に近いところにあります（Love駆動開発の構想の段の、体験の言葉です）。先の像を先に持つより、現場に行って判断し、適応することをくり返すうちに、構想が形をとっていく、と読めます。</p>
 <h3 id="構想の手前の動きとして">構想の手前の動きとして</h3>
-<p>pjdhiro は、構想の手前の動きを、人が引き寄せられることに限らないと見ています。構想が言葉になる前から、何かが動き始めていたように見えることがあります。一人の中で、あとから点と点がつながるように感じることもあれば、社会の動きのように、場そのものが揺らいでいることもあります。人が引き寄せられて集まり、何かが始まるのは、その中の一つの場合です（「<a href="love-driven-dev.html#ldd-question">Love駆動開発と呼びたいもの</a>」の最初の章の畳み）。この面から見ると、言葉になった構想は、手前で動いていたものの一部が、あとから像になったものかもしれません。</p>
+<p>pjdhiro は、構想の手前の動きを、人が引き寄せられることに限らないと見ています。構想が言葉になる前から、何かが動き始めていたように見えることがあります。一人の中で、あとから点と点がつながるように感じることもあれば、社会の動きのように、場そのものが揺らいでいることもあります。人が引き寄せられて集まり、何かが始まるのは、その中の一つの場合です（「<a href="ldd-concept.html#ldc-before">Love駆動開発の定義</a>」の「構想が言葉になる前から、動き始めているもの」）。この面から見ると、言葉になった構想は、手前で動いていたものの一部が、あとから像になったものかもしれません。</p>
 <h3 id="一面ずつ並べると">一面ずつ並べると</h3>
 <p>このページの一旦の定義は、骨組みを組む働きと思い描かれた像の両方を一つの文に入れています。使われ方としては、先の枠を組み立てる使い方（発達の段階の論でいう達成者の段階のもの）にいちばん近いのかもしれません。一人の中にも、ここで並べた面はどれもあるのかもしれません。</p>
 </div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
@@ -363,7 +360,7 @@
 <a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
 </div>
 
-<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の五段階：構造とプロセス（Five Stages of Creation）。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
 
 <p>当てはめは、保留にしています。構想を、創造の五つの段（場・波・縁・渦・束）の一つの過程として見られるかは、まだ判断がついていません。手がかりになりそうな原典の記述は三つあります。運命が筋をつける自然の事実は、人間の構想で作り上げた小説よりも無法則だ、という漱石の一文（『坑夫』）、十年のあいだ構思し、一句を得るとすぐに書き留めた、という左思の伝（『晋書』）、起業家は学生より、判断に自分の経験を多く用いていた、というデューたちの調査（2009 年）です。</p>
 </div></details><details class="sec" id="構想はlove-と呼びたいものが分かるまで分からない" open><summary><h2 class="sec-h2">構想は、Love と呼びたいものが分かるまで分からない</h2></summary><div class="secbody">
@@ -371,7 +368,7 @@
 
 <p>では、構想とは結局何なのでしょうか。</p>
 <p>pjdhiro は、構想がどこから、なぜ、どのように湧くのかは、その手前で働いている駆動源、Love と呼びたいものが分かるまでは分からないのではないか、と見ています。構想とされるものの 5W1H や構造、プロセスが分からないうちに出どころを一つに決めると、分かった気になって探す手が止まる、という見方です（「<a href="business-words.html#ldd-vision">事業の言葉は、どこで誤解されるか</a>」）。</p>
-<p>だから、このページの問いへの今の答えも、一つの定義には閉じません。同じ構想という語は、同じものの違う面を、聞く人ごとに指しているのかもしれません。構想が要るか要らないかも、pjdhiro は、その場で起きるであろうことまで含めて、そのつど対処していくものと見ています（「<a href="love-driven-dev.html#ldd-taisho">Love駆動開発と呼びたいもの</a>」の手順と、構想や計画への構えの畳み・「<a href="love-driven-dev.html#ldd-plan-word">計画</a>」の段）。プロジェクトを何が動かしているのかは、「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの</a>」で探しています。</p>
+<p>だから、このページの問いへの今の答えも、一つの定義には閉じません。同じ構想という語は、同じものの違う面を、聞く人ごとに指しているのかもしれません。構想が要るか要らないかも、pjdhiro は、その場で起きるであろうことまで含めて、そのつど対処していくものと見ています（「<a href="ldd-development.html#ldd-taisho">Love駆動開発：開発をどう見るか</a>」の手順と、構想や計画への構えの節・「<a href="ldd-development.html#ldd-plan-word">計画</a>」の段）。プロジェクトを何が動かしているのかは、「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの</a>」で探しています。</p>
 </div></details><details class="sec" id="自我の発達段階ごとに構想はどう受け取られうるか" open><summary><h2 class="sec-h2">自我の発達段階ごとに、構想はどう受け取られうるか</h2></summary><div class="secbody">
 
 
@@ -437,7 +434,7 @@
 
 <details class="acc"><summary>詳しく — 「構想」の受け取られ方の表について</summary>
 
-<p>同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「<a href="developmental-stages.html#同じ言葉が段階で違って受け取られる">発達段階とは</a>」の章「同じ言葉が、段階で違って受け取られる」）。クック＝グロイターも、ほとんどどんな概念との関わり方も、発達の道のりに沿って違って見える、と書き、その例に時間を挙げています（2013 年、p.10）。この表は、その仮説を構想という語に当て、成人の発達の研究から推測したものです。研究者が「構想」という語について書いたものではありません。</p>
+<p>同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「<a href="developmental-stages.html#同じ言葉が段階で違って受け取られる" data-peek-remote>発達段階とは</a>」の章「同じ言葉が、段階で違って受け取られる」）。クック＝グロイターも、ほとんどどんな概念との関わり方も、発達の道のりに沿って違って見える、と書き、その例に時間を挙げています（2013 年、p.10）。この表は、その仮説を構想という語に当て、成人の発達の研究から推測したものです。研究者が「構想」という語について書いたものではありません。</p>
 <p>根拠の列は、クック＝グロイター（2013 年）の段階ごとの記述のうち、先の時間に関わるものと、不安・おそれを、面の名を添えて並べたものです。達成者の行だけ、オファロン（2020 年）の記述も入れています。推測の列は、同じ行の根拠を構想に当てた Claude の推測です。クック＝グロイターは、不安やおそれを、段階によって「主な不安」「抑うつ」「おそれ」と違う見出しで書いています。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。</p>
 <p>段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。</p>
 <p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>
@@ -445,7 +442,7 @@
 
 <p>他の単語は、<a href="mind-state-words.html#msw-word-kousou">心の状態で言葉はどう誤解されるのか</a>で見られます。</p>
 <p>表の推測を並べると、同じ構想の語が、どの段階で聞かれるかで、目の前の手立てにも、集まりの筋書きにも、自分の腕で描く筋にも、中身と道筋の骨組みにも、知りえない先の仮の像にも、原理に沿って生きていることを確かめる像にも、人の作った物語にもなるのかもしれません。辞書の意味（内容と実現の方法の骨組み）にいちばん近い形で受け取られるのは、5 年から 10 年先を思い描く枠を持ち、行動を計画的に進める、と書かれる達成者の段階（pp.41–42）のあたりかもしれません。クック＝グロイターは、ベッドのような日々の語でさえ、誰の頭の中の像も同じではないのに、その語はたいていの用には足りている、と書いています（p.73）。構想の話も、互いに別のものを指したまま進むことがありそうです。</p>
-<p>表の推測の列は、どれも、その段階の不安やおそれと結びつけて構想を読んでいます。そう読むと、多くの段階で、構想は、そのとき失いたくないものを守る像として掴まれうるのかもしれません。章「照らし合わせると、構想は何に見えるか」の、心の守りの面は、この掴まれ方に当たるのかもしれません。段階ごとの主な不安と防衛は、「<a href="love-driven-dev.html#発達の段階で何が脅威に見えるかが変わる">Love駆動開発と呼びたいもの</a>」の章「発達の段階で、何が脅威に見えるかが変わる」の表にまとめてあります。</p>
+<p>表の推測の列は、どれも、その段階の不安やおそれと結びつけて構想を読んでいます。そう読むと、多くの段階で、構想は、そのとき失いたくないものを守る像として掴まれうるのかもしれません。章「照らし合わせると、構想は何に見えるか」の、心の守りの面は、この掴まれ方に当たるのかもしれません。段階ごとの主な不安と防衛は、「<a href="developmental-stages.html#何が脅威に見えどう守るかが段階で変わる">自我の発達段階とは</a>」の章「何が脅威に見え、どう守るかが、段階で変わる」の表にまとめてあります。</p>
 <p>一人の中でも、先の時間の見え方が変わるにつれて、照らし合わせの章で並べた面のうち、前に出る面が移っていくのかもしれません。</p>
 <details class="acc"><summary>詳しく — 語を知っていることと、構想の受け取られ方</summary>
 

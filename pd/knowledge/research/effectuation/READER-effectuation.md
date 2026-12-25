@@ -4,7 +4,7 @@
 <p>このページは、pjdhiro の依頼で Claude が原典を調べ、経営学者のサラスバシーが論じたエフェクチュエーションという決め方を解説しています。</p>
 <p>問い：エフェクチュエーションは、何をどう決めるやり方で、目標から始めるやり方とどこが違うのでしょうか。</p>
 <p>今のところの答え：手元の手段を出発点にして、その手段で作れる結果の中から選ぶ決め方で、目標から選ぶ決め方とは、同じ人の中で重なって働きえます。</p>
-<p>骨格：言われ方と語の来歴から始め、研究と隣の語、陰に隠れる事柄を見て、一旦の定義を置き、五段階、プロジェクトデザインでの意味、発達の段階へと進みます。</p>
+<p>骨格：一旦の定義を先に置き、言われ方と語の来歴、研究と隣の語、陰に隠れる事柄を見て、五段階、プロジェクトデザインでの意味、発達の段階へと進みます。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -37,6 +37,22 @@
 </div>
 
 </details>
+
+## エフェクチュエーションを、一旦どう定義するか
+
+<!--CP:definition-->
+<!--OPEN-->
+
+<a id="ef-definition"></a>このページは、エフェクチュエーションを、サラスバシーの 2001 年の論文と、ダーデン経営大学院の論文の言い方に沿って、一旦、次のように置きます。
+
+**エフェクチュエーションは、手元にある手段を出発点にし、その手段で作れるいくつもの結果の中から選んでいく、決め方の過程です。先を予測することより、自分たちで制御できることに拠ります。具体的な目標は、創業者と関わる人たちの願いから、時間とともに生まれてくるものとして扱います。**
+<!--UML:general 決め方の過程 | 何を与えられたものとし、何の中から選ぶか-->
+
+### <span class="toc-sec"></span>どんな場面で役立つとされるか
+
+<a id="ef-scope"></a>2001 年の論文は、この論理がとくに役立つのは、人の行動が、一人でも集まってでも、未来の形を決める主な要因である領域だ、と書いています。同じ頁で、新しい技術の専門の知識のように、既にある知識が競争の優位の源なら、コーゼーションのほうがよいかもしれない、とも書いています（p.252）。
+
+ダーデン経営大学院の論文は、熟練の起業家が、エフェクチュエーションの推論を好むのは新しい事業の初めの段で、会社が一定の大きさを越えると、コーゼーションの考え方で補い、ときに置き換える要がある、と書いています（pp.2・5）。どちらか一方を選ぶものではなく、同じ人が場面に応じて二つとも使う、という見方です（p.2）。
 
 ## エフェクチュエーションは、これまでどう言われてきたか
 
@@ -159,22 +175,6 @@
 
 ほかの細かな事柄は、🚧 工事中です。
 
-## エフェクチュエーションを、一旦どう定義するか
-
-<!--CP:definition-->
-<!--OPEN-->
-
-<a id="ef-definition"></a>このページは、エフェクチュエーションを、サラスバシーの 2001 年の論文と、ダーデン経営大学院の論文の言い方に沿って、一旦、次のように置きます。
-
-**エフェクチュエーションは、手元にある手段を出発点にし、その手段で作れるいくつもの結果の中から選んでいく、決め方の過程です。先を予測することより、自分たちで制御できることに拠ります。具体的な目標は、創業者と関わる人たちの願いから、時間とともに生まれてくるものとして扱います。**
-<!--UML:general 決め方の過程 | 何を与えられたものとし、何の中から選ぶか-->
-
-### <span class="toc-sec"></span>どんな場面で役立つとされるか
-
-<a id="ef-scope"></a>2001 年の論文は、この論理がとくに役立つのは、人の行動が、一人でも集まってでも、未来の形を決める主な要因である領域だ、と書いています。同じ頁で、新しい技術の専門の知識のように、既にある知識が競争の優位の源なら、コーゼーションのほうがよいかもしれない、とも書いています（p.252）。
-
-ダーデン経営大学院の論文は、熟練の起業家が、エフェクチュエーションの推論を好むのは新しい事業の初めの段で、会社が一定の大きさを越えると、コーゼーションの考え方で補い、ときに置き換える要がある、と書いています（pp.2・5）。どちらか一方を選ぶものではなく、同じ人が場面に応じて二つとも使う、という見方です（p.2）。
-
 ## 創造の5段階にあてはめると
 
 <!--CP:five-stages-->
@@ -193,8 +193,8 @@
 <a class="reader-linkcard glow-link" href="psyche-effectuation.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">エフェクチュエーションを実際にやるときの、細かな知識</span><span class="reader-linkcard__sub">実際にやるときに足りなくなる細かな知識と、それがこのサイトのどこにあるかを並べたガイド。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-effectuation.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="love-driven-dev.html#ldd-management">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β：経営学は、何を駆動源と見てきたか</span><span class="reader-linkcard__sub">経営学の考え方を、何を駆動源と見てきたかで並べた表。エフェクチュエーションは、駆動源を起業家の心に置く考え方の行にある。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html#ldd-management</span></span>
+<a class="reader-linkcard glow-link" href="ldd-drivers.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：経営学は、何を駆動源と見てきたか</span><span class="reader-linkcard__sub">経営学の考え方を、何を駆動源と見てきたかで並べた表。エフェクチュエーションは、駆動源を起業家の心に置く考え方の行にある。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-drivers.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="julia-potential.html#jp-effectuation">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">起業家の漸化式と、ジュリア集合：補足：木で意思決定を見る、経営学のほかの見方</span><span class="reader-linkcard__sub">エフェクチュエーションの進み方を、木の中を歩きながら進む、入れ子の深さ優先探索として置いた所。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/julia-potential.html#jp-effectuation</span></span>
@@ -204,7 +204,6 @@
 </a>
 </div>
 
-<!--UML:assoc やるときの細かな知識 | 足りなくなる知識の置き場-->
 <!--UML:assoc Love駆動開発 | 駆動源を起業家の心に置く行-->
 <!--UML:assoc 起業家の漸化式 | 入れ子の深さ優先探索-->
 ## 発達の段階によって、どう受け取られうるか

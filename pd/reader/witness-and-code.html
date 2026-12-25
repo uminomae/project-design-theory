@@ -39,6 +39,7 @@
     <meta name="pd-dita-note" content="読む：計算機科学の論を、反射の塔・輪と不動点・盲点などの見方ごとに章で並べ、「並べて分かること」でまとめる">
     <meta name="pd-adapts-hub" content="自己の置き場所">
     <meta name="pd-adapts-members" content="reader/witness.html | 計算機科学の、自分を扱うプログラムと自己の模型の論">
+    <meta name="pd-adapts-ground" content="same-form | 見ていて見られない自己と、自分を扱うプログラムに、見る者を見る者が要るという後退を止める形が似て見える">
     <meta name="robots" content="noindex">
     <title>自己は計算機科学で記述するとどうなるのか | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/witness-and-code.html">
@@ -53,7 +54,7 @@
     <meta name="twitter:title" content="自己は計算機科学で記述するとどうなるのか">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-18">
-    <meta property="article:modified_time" content="2026-12-19">
+    <meta property="article:modified_time" content="2026-12-23">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -73,7 +74,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/witness-and-code.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-18",
-          "dateModified": "2026-12-19",
+          "dateModified": "2026-12-23",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "自己"}, {"@type": "Thing", "name": "計算の反射"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -98,19 +99,17 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-19<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-23<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/witness-and-code/READER-witness-and-code.md">GitHub の原稿</a><br>
                 注記：まだ途中のページです。
             </div>
             <header class="reader-hero">
-                <h1>自己は計算機科学で記述するとどうなるのか <span class="reader-version" data-reader-version="1.010" title="版。直すたびに 0.001 上がります">ver. 1.010</span></h1>
+                <h1>自己は計算機科学で記述するとどうなるのか <span class="reader-version" data-reader-version="1.014" title="版。直すたびに 0.001 上がります">ver. 1.014</span></h1>
                 <p class="reader-subtitle">見る働きの置き場所と、見ることを見るのは何かの止め方で、計算の論を並べる</p>
             </header>
             <article class="reader-article prose-block">
-<!-- 下書き（2026-12-18）。組み立て（HTML の生成）にも穴の表にも入れていない。読者に出すかは pjdhiro が決める。種類はアダプタ（adapter）。親は概念ページ「目撃者とは」（../witness/READER-witness.md・まだ下書き）。材料と照合の状態は同じディレクトリの README.md と SURVEY-A〜F。このページに載せたのは、本文照合済の出典だけ。 -->
-
 <div class="reader-lead glow-card" id="wc-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いに、Claude が原典を調べて答え、目撃者（見ていて見られない自己）を、計算機科学の自分を扱うプログラムと自己の模型の論につないでいます。</p>
 <p>問い：見ていて、それ自身は見られない自己を、計算機科学の言葉で書くと、どうなるのでしょうか。</p>
@@ -263,68 +262,68 @@
 <p class="fig-title"><b>計算の論の図</b> <a class="info-i" href="#fig-witness-and-code-uml-props" aria-label="計算の論の図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-witness-and-code-uml" data-zoom data-zoom-title="計算の論の図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 986" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» 自己の置き場所の図。操作は二つ：見る働きをどこに置くか・後退をどこで止めるか。スミス・マース・渡部と米澤・Smalltalk-80・ワンドとフリードマン・不動点定理・フォン・ノイマン・トンプソン・シュミットフーバー・サンドベッド＝スミスほか・イデイほか・カビほか・リマノフスキとブランケンブルク・ボンガードほか・サンほか・谷・リンゼイの十七の論が、点線と白い三角で、この約束を満たす。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 998" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» 自己の置き場所の図。操作は二つ：見る働きをどこに置くか・後退をどこで止めるか。スミス・マース・渡部と米澤・Smalltalk-80・ワンドとフリードマン・不動点定理・フォン・ノイマン・トンプソン・シュミットフーバー・サンドベッド＝スミスほか・イデイほか・カビほか・リマノフスキとブランケンブルク・ボンガードほか・サンほか・谷・リンゼイの十七の論が、点線と白い三角で、この約束を満たす。">
 <rect width="100%" height="100%" fill="#ffffff"/>
-<rect x="380" y="20" width="440" height="136" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="380" y="20" width="440" height="148" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
 <text x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">自己の置き場所</text>
 <line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
 <text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">見る働きをどこに置くか()</text>
 <text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">後退をどこで止めるか()</text>
-<path d="M600.0,172 L600.0,894.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<path d="M540.0,254.0 L600.0,254.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="210.0" y="226" width="330" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="375.0" y="261" font-size="18" text-anchor="middle" fill="#0f172a">スミス</text>
-<path d="M660.0,254.0 L600.0,254.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="660.0" y="226" width="330" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="825.0" y="261" font-size="18" text-anchor="middle" fill="#0f172a">マース</text>
-<path d="M540.0,334.0 L600.0,334.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="210.0" y="306" width="330" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="375.0" y="341" font-size="18" text-anchor="middle" fill="#0f172a">渡部と米澤</text>
-<path d="M660.0,334.0 L600.0,334.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="660.0" y="306" width="330" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="825.0" y="341" font-size="18" text-anchor="middle" fill="#0f172a">Smalltalk-80</text>
-<path d="M540.0,414.0 L600.0,414.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="210.0" y="386" width="330" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="375.0" y="421" font-size="18" text-anchor="middle" fill="#0f172a">ワンドとフリードマン</text>
-<path d="M660.0,414.0 L600.0,414.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="660.0" y="386" width="330" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="825.0" y="421" font-size="18" text-anchor="middle" fill="#0f172a">不動点定理</text>
-<path d="M540.0,494.0 L600.0,494.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="210.0" y="466" width="330" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="375.0" y="501" font-size="18" text-anchor="middle" fill="#0f172a">フォン・ノイマン</text>
-<path d="M660.0,494.0 L600.0,494.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="660.0" y="466" width="330" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="825.0" y="501" font-size="18" text-anchor="middle" fill="#0f172a">トンプソン</text>
-<path d="M540.0,574.0 L600.0,574.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="210.0" y="546" width="330" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="375.0" y="581" font-size="18" text-anchor="middle" fill="#0f172a">シュミットフーバー</text>
-<path d="M660.0,574.0 L600.0,574.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="660.0" y="546" width="330" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="825.0" y="581" font-size="18" text-anchor="middle" fill="#0f172a">サンドベッド＝スミスほか</text>
-<path d="M540.0,654.0 L600.0,654.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="210.0" y="626" width="330" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="375.0" y="661" font-size="18" text-anchor="middle" fill="#0f172a">イデイほか</text>
-<path d="M660.0,654.0 L600.0,654.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="660.0" y="626" width="330" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="825.0" y="661" font-size="18" text-anchor="middle" fill="#0f172a">カビほか</text>
-<path d="M540.0,734.0 L600.0,734.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="210.0" y="706" width="330" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="375.0" y="741" font-size="18" text-anchor="middle" fill="#0f172a">リマノフスキとブランケンブルク</text>
-<path d="M660.0,734.0 L600.0,734.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="660.0" y="706" width="330" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="825.0" y="741" font-size="18" text-anchor="middle" fill="#0f172a">ボンガードほか</text>
-<path d="M540.0,814.0 L600.0,814.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="210.0" y="786" width="330" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="375.0" y="821" font-size="18" text-anchor="middle" fill="#0f172a">サンほか</text>
-<path d="M660.0,814.0 L600.0,814.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="660.0" y="786" width="330" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="825.0" y="821" font-size="18" text-anchor="middle" fill="#0f172a">谷</text>
-<path d="M540.0,894.0 L600.0,894.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="210.0" y="866" width="330" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="375.0" y="901" font-size="18" text-anchor="middle" fill="#0f172a">リンゼイ</text>
-<path d="M590.0,172 L600.0,156 L610.0,172 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
-<text x="600.0" y="966" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、それぞれの見方の章</text>
+<path d="M600.0,184 L600.0,906.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<path d="M540.0,266.0 L600.0,266.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="210.0" y="238" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="375.0" y="273" font-size="18" text-anchor="middle" fill="#0f172a">スミス</text>
+<path d="M660.0,266.0 L600.0,266.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="238" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="825.0" y="273" font-size="18" text-anchor="middle" fill="#0f172a">マース</text>
+<path d="M540.0,346.0 L600.0,346.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="210.0" y="318" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="375.0" y="353" font-size="18" text-anchor="middle" fill="#0f172a">渡部と米澤</text>
+<path d="M660.0,346.0 L600.0,346.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="318" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="825.0" y="353" font-size="18" text-anchor="middle" fill="#0f172a">Smalltalk-80</text>
+<path d="M540.0,426.0 L600.0,426.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="210.0" y="398" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="375.0" y="433" font-size="18" text-anchor="middle" fill="#0f172a">ワンドとフリードマン</text>
+<path d="M660.0,426.0 L600.0,426.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="398" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="825.0" y="433" font-size="18" text-anchor="middle" fill="#0f172a">不動点定理</text>
+<path d="M540.0,506.0 L600.0,506.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="210.0" y="478" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="375.0" y="513" font-size="18" text-anchor="middle" fill="#0f172a">フォン・ノイマン</text>
+<path d="M660.0,506.0 L600.0,506.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="478" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="825.0" y="513" font-size="18" text-anchor="middle" fill="#0f172a">トンプソン</text>
+<path d="M540.0,586.0 L600.0,586.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="210.0" y="558" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="375.0" y="593" font-size="18" text-anchor="middle" fill="#0f172a">シュミットフーバー</text>
+<path d="M660.0,586.0 L600.0,586.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="558" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="825.0" y="593" font-size="18" text-anchor="middle" fill="#0f172a">サンドベッド＝スミスほか</text>
+<path d="M540.0,666.0 L600.0,666.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="210.0" y="638" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="375.0" y="673" font-size="18" text-anchor="middle" fill="#0f172a">イデイほか</text>
+<path d="M660.0,666.0 L600.0,666.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="638" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="825.0" y="673" font-size="18" text-anchor="middle" fill="#0f172a">カビほか</text>
+<path d="M540.0,746.0 L600.0,746.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="210.0" y="718" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="375.0" y="753" font-size="18" text-anchor="middle" fill="#0f172a">リマノフスキとブランケンブルク</text>
+<path d="M660.0,746.0 L600.0,746.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="718" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="825.0" y="753" font-size="18" text-anchor="middle" fill="#0f172a">ボンガードほか</text>
+<path d="M540.0,826.0 L600.0,826.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="210.0" y="798" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="375.0" y="833" font-size="18" text-anchor="middle" fill="#0f172a">サンほか</text>
+<path d="M660.0,826.0 L600.0,826.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="798" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="825.0" y="833" font-size="18" text-anchor="middle" fill="#0f172a">谷</text>
+<path d="M540.0,906.0 L600.0,906.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="210.0" y="878" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="375.0" y="913" font-size="18" text-anchor="middle" fill="#0f172a">リンゼイ</text>
+<path d="M590.0,184 L600.0,168 L610.0,184 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="600.0" y="978" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、それぞれの見方の章</text>
 </svg>
 <figcaption>自己の置き場所の約束と、それを満たす計算の論（表と章から描いた図）</figcaption>
 </figure>
@@ -456,7 +455,7 @@
 <p>二人は、模型を模型と見ないこと（透明さ）が、自己模型から起きるはずの無限後退を避けている、というメッツィンガーの議論を引いています（p.7）。</p>
 <details class="acc"><summary>注 — この章の論が言っていないこと</summary>
 
-<p>サンドベッド＝スミスほかの三つめの層の動きは、読みやすさのために、前半は高く後半は低く、手で決めたものです（p.11）。イデイほかは純粋な気づきについて、さらに研究が要る、と書いています（p.40）。カビほかは、仏教の語との対応を類比にとどめ、原典がこの四つの段の周期を定めているとは言わない、と断っています（p.43）。カビほかとイデイほかは、査読前の原稿（プレプリント）です。</p>
+<p>サンドベッド＝スミスほかの三つめの層の動きは、読みやすさのために、前半は高く後半は低く、手で決めたものです（p.11）。イデイほかは純粋な気づきについて、さらに研究が要る、と書いています（p.40）。カビほかは、仏教の語との対応を類比にとどめ、原典がこの呼吸への集中の周期を定めているとは言わない、と断っています（p.43）。カビほかとイデイほかは、査読前の原稿（プレプリント）です。</p>
 </details>
 
 <details class="acc"><summary>出典</summary>

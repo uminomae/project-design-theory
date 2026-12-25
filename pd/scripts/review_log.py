@@ -23,7 +23,8 @@ version は commit の時点の版（reader_version.py の数え方）で、chec
   python3 pd/scripts/review_log.py add <ページ.html> --ai "ChatGPT（GPT-6.2 Astra）" --commit SHA [--date YYYY-MM-DD]
   python3 pd/scripts/review_log.py add <ページ.html> --ai-diff "ChatGPT（GPT-6.2 Astra）" --base SHA --commit SHA
   python3 pd/scripts/review_log.py show <ページ.html>     生成される最終レビューの行を出す
-  （add のあとは cd pd && python3 scripts/build-reader-lp.py で生成し直す）
+  python3 pd/scripts/review_log.py relink [--dry-run]     載せ直しで変わった commit の番号を、今の番号に付け替える
+  （add と relink のあとは cd pd && python3 scripts/build-reader-lp.py で生成し直す）
 """
 from __future__ import annotations
 
@@ -141,8 +142,21 @@ def render_en(name: str, data: dict | None = None) -> str:
     return line
 
 
+def _on_branch(commit: str) -> bool:
+    """commit が今の枝（HEAD）の履歴にあるか。
+
+    手元の git に在るだけでは足りない。載せ直し（rebase）で番号が変わる前の commit は手元にだけ残り、
+    新しい clone（GitHub の Check）には無く、公開ページの正本へのリンクも開けない（2026-12-22）。
+    """
+    def within(tip):
+        return subprocess.run(["git", "merge-base", "--is-ancestor", commit, tip], cwd=ROOT, capture_output=True).returncode == 0
+    # 合流の途中（MERGE_HEAD がある間）は、合流する相手の履歴も、次の commit の履歴に入る（2026-12-23）
+    merging = subprocess.run(["git", "rev-parse", "-q", "--verify", "MERGE_HEAD"], cwd=ROOT, capture_output=True).returncode == 0
+    return within("HEAD") or (merging and within("MERGE_HEAD"))
+
+
 def check_ledger() -> int:
-    """台帳の行が、ページ・commit・版の数え方と合うかを見る。合わなければ 1。"""
+    """台帳の行が、ページ・commit・版の数え方と合い、commit が今の枝の履歴にあるかを見る。合わなければ 1。"""
     bad = 0
     data = load()
     known = reader_version.pages()
@@ -152,6 +166,13 @@ def check_ledger() -> int:
             print(f"   台帳：en_parts の {name} は英語版のページに無い（pd/content/reviews.json）")
             bad = 1
     for name, entries in data["pages"].items():
+        off = [(key, e[key]) for e in entries for key in ("commit", "base") if e.get(key) and not _on_branch(e[key])]
+        if off:
+            for key, sha in off:
+                print(f"   台帳：{name} の {key} {sha[:9]} が今の枝（HEAD）の履歴に無い。載せ直しで番号が変わったなら、"
+                      "python3 -I pd/scripts/review_log.py relink で付け替えて生成し直す（pd/content/reviews.json）")
+            bad = 1
+            continue
         if name in en:
             rel = en[name][0].relative_to(ROOT.parent).as_posix()
             for e in entries:
@@ -208,6 +229,78 @@ def check_ledger() -> int:
     return bad
 
 
+def _identity(commit: str) -> str | None:
+    """載せ直しても変わらない、commit の作成日時と題。commit が手元の git に無ければ None。"""
+    try:
+        return _git("log", "-1", "--format=%at %s", commit, "--")
+    except subprocess.CalledProcessError:
+        return None
+
+
+def _contents(name: str, commit: str) -> list[str | None]:
+    """commit の時点の、ページの正本とひな形の中身（blob の番号。無ければ None）。"""
+    en = reader_version.en_pages()
+    paths = [str(p) for p in en[name][:2]] if name in en else reader_version._paths(name)
+    found = []
+    for p in paths:
+        rel = Path(p).relative_to(ROOT.parent).as_posix()
+        r = subprocess.run(["git", "rev-parse", "--verify", "-q", f"{commit}:{rel}"],
+                           cwd=ROOT, capture_output=True, text=True)
+        found.append(r.stdout.strip() if r.returncode == 0 else None)
+    return found
+
+
+def relink(dry_run: bool = False) -> int:
+    """今の枝の履歴に無い commit・base を、載せ直したあとの番号に付け替える（2026-12-22）。
+
+    替えるのは、作成日時と題が同じで、ページの正本とひな形の中身も同じ commit が、今の枝に一つだけあるとき。
+    中身が違えば、レビューした版と別のものなので替えない（ほかのセッションの直しと合わさったときなど）。
+    付け替えられないものが残れば 1。dry_run は書かずに、ずれがあれば 1。
+    """
+    data = load()
+    by_identity: dict[str, list[str]] = {}
+    changed = left = 0
+    for name, entries in data["pages"].items():
+        for e in entries:
+            vname = e.get("reviewed_page", name)
+            for key, vkey in (("commit", "version"), ("base", "base_version")):
+                old = e.get(key)
+                if not old or _on_branch(old):
+                    continue
+                if not by_identity:
+                    for row in _git("log", "--format=%H %at %s", "HEAD").splitlines():
+                        sha, _, ident = row.partition(" ")
+                        by_identity.setdefault(ident.strip(), []).append(sha)
+                ident = _identity(old)
+                if ident is None:
+                    print(f"   替えられない：{name} の {key} {old[:9]} は手元の git に無い")
+                    left += 1
+                    continue
+                same = by_identity.get(ident, [])
+                want = _contents(vname, old)
+                found = [c for c in same if any(want) and _contents(vname, c) == want]
+                if len(found) != 1:
+                    why = ("同じ作成日時と題の commit が今の枝に無い" if not same
+                           else "正本かひな形の中身が、載せ直しの前と違う" if not found
+                           else f"当たる commit が {len(found)} 個ある")
+                    print(f"   替えられない：{name} の {key} {old[:9]}：{why}（{ident.partition(' ')[2]}）")
+                    left += 1
+                    continue
+                ver = (en_version if vname in reader_version.en_pages() else reader_version.version)(vname, found[0])
+                moved = "" if ver == e.get(vkey) else f"・ver. {e.get(vkey)} → {ver}"
+                print(f"   {'替えられる' if dry_run else '替えた'}：{name} の {key} {old[:9]} → {found[0][:9]}{moved}")
+                e[key], e[vkey] = found[0], ver
+                changed += 1
+    if changed and not dry_run:
+        save(data)
+        print("生成し直す：cd pd && python3 scripts/build-reader-lp.py")
+    if left:
+        print("替えられなかった行は、載せ直しの前と後の差分を見てから、手で直す（pd/content/reviews.json）")
+    if not changed and not left:
+        print("台帳の commit は、どれも今の枝の履歴にある")
+    return 1 if left or (dry_run and changed) else 0
+
+
 def add(name: str, kind: str, commit: str, day: str, model: str | None, who: str | None, note: str | None,
         base: str | None = None) -> None:
     if name not in reader_version.pages():
@@ -248,10 +341,14 @@ def main() -> None:
     a.add_argument("--note")
     s = sub.add_parser("show", help="生成される最終レビューの行を出す")
     s.add_argument("page")
+    r = sub.add_parser("relink", help="載せ直しで変わった commit の番号を、今の番号に付け替える")
+    r.add_argument("--dry-run", action="store_true", help="書かずに、替えるものだけを出す")
     args = ap.parse_args()
     if args.cmd == "add":
         kind = "ai" if args.ai else "ai-diff" if args.ai_diff else "shikkuri"
         add(args.page, kind, args.commit, args.date, args.ai or args.ai_diff, args.who, args.note, args.base)
+    elif args.cmd == "relink":
+        sys.exit(relink(args.dry_run))
     else:
         print(render_ja(args.page))
 

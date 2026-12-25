@@ -142,7 +142,7 @@ def build() -> str:
         "",
         "- 版：ver. 1.xxx（`pd/scripts/reader_version.py`。正本とひな形に触れた commit で 0.001）。英語版は数えない。",
         "- main：origin/main に出ている版。= は今の版と同じ、- は main に無い（手元の origin/main で見る）。",
-        "- 状態：ページの頭の「状態：」（工事中・随時更新中（ベータ版）ほか）。検索：○ 出す／× noindex。",
+        "- 状態：ページの頭の「状態：」（工事中／推敲中・内容確定／随時更新中（ベータ版）ほか）。検索：○ 出す／× noindex。",
         "- AI 全体・AI 差分・しっくり感：いちばん新しいものの版と日付（`pd/content/reviews.json`）。（+N）は、そのあと N 版進んだ。",
         "- SEO：検索の入口として整え終えた日と版（`docs/page-ledger-seo.tsv`。`python3 scripts/page-ledger.py seo <ページ>` で足す）。物差しは `docs/seo-pages.md`。",
         "- しっくり感を待っているページの一覧は、手で書く `docs/page-ledger-shikkuri.md`（優先の高・低と、見てほしいところ）。",

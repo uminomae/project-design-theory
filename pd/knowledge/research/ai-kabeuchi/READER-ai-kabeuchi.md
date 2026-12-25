@@ -36,6 +36,14 @@ AI は間違えることがあるのに、なぜ AI 壁打ちを、調べるこ�
 
 <p class="reader-lead"><span class="reader-lead__label">注意</span>pjdhiro の実践の一事例です。</p>
 
+ここから見ていくやり方を、プログラミングのクラスにたとえて、一つのクラスが持つ操作として描くと、次の図になります。
+
+<!--UML:operations AI 壁打ちでの調べもの | pjdhiro | このページ | | 本文のリンク-->
+
+<!--UML:nolink デザイン・信頼・思考・時間 | 論文が調べた作業の名・答えの当てになる度合い・発散思考という段の名・時間に追われる場面で、概念ページの語の使い方と違う-->
+
+<!--FIGURE:ai-kabeuchi-uml-->
+
 ## AI は、どんなふうに間違えるのか
 
 <!--OPEN-->
@@ -57,7 +65,7 @@ OpenAI などの研究者の論文（Kalai ほか 2025）<sup class="reader-ref"
 
 ### このページでいう AI 壁打ち
 
-<a id="kb-what"></a>それでも、このサイトは、プロジェクトデザイン論を作るために、心理学・経営学・物理などの論を、AI との壁打ちで集めてきました。
+<a id="kb-what"></a>それでも、このサイトは、[プロジェクトデザイン](../reader/what-is-project-design.html)論を作るために、心理学・経営学・物理などの論を、AI との壁打ちで集めてきました。
 
 このページでは、AI に問いを投げ、返ってきた答えを受けて次の問いを投げる、そのくり返しを AI 壁打ちと呼びます。使い道は、文章を整えることより、調べること・知ることにあります。
 
@@ -73,11 +81,13 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <!--OPEN-->
 
+<!--UML:on 論と、AI の答え-->
+
 <a id="kb-face"></a>AI と壁打ちすると、一つの問いに、いくつもの分野の論が返ってきます。このサイトは、そのどれか一つを選ばず、どれも象の一面として並べます。
 
 ### 一つの論から、結論を導かない
 
-群盲象を評すの一人ひとりは、自分が触った所については間違えていません。それでも、象の全体をその形だと言った所で、どこか間違えています。論も AI の答えも、同じように見ます。
+[群盲象を評す](../reader/blind-men-elephant.html)の一人ひとりは、自分が触った所については間違えていません。それでも、象の全体をその形だと言った所で、どこか間違えています。論も AI の答えも、同じように見ます。
 
 こう見ると、AI の答えに外れた所があっても、それだけで捨てる理由にはなりません。一つの答えで決めず、ほかの面と並べて見ればよいからです。
 
@@ -96,6 +106,8 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 ## 重ねて、言葉にし得ない所を指し示す
 
 <!--OPEN-->
+
+<!--UML:on 並べた面-->
 
 <a id="kb-insight"></a>一面を重ねて全体の形を見る、というのは、何をしていることなのか。重ねると、形の芯はここではないか、と指せる所が出てくることがあります。言葉にし得ない所を指し示す洞察を、AI に促せないかと試行錯誤している、今のやり方です。洞察の語がこれまでどう言われてきたかと、このサイトの仮の定義は、「[洞察とは](../reader/insight.html)」にまとめています。
 
@@ -121,12 +133,14 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 ### 原典に当たって削る
 
+<!--UML:on AI の書いたもの-->
+
 <a id="kb-cut"></a>AI の書いたものは、原典にあるか、自分が理解できるかで確かめ、根拠の無いものは外します（今の決まり：「[調べ方と原典の照合](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/sources.md)」）。
 
 ほかの言葉で言い直すと、次の二つに当たります。
 
 - **LLM の言葉で**：原典に根拠の無い枠組みは、ハルシネーションに当たります。それを、出典という外の情報源に突き合わせて確かめる作業です。
-- **情報処理の言葉で**：取り込んだデータを元の台帳と照合し、台帳に無いレコードは捨てる、入力の検証に近い作業です。
+- **[情報処理](../reader/information-processing.html)の言葉で**：取り込んだデータを元の台帳と照合し、台帳に無いレコードは捨てる、入力の検証に近い作業です。
 
 このサイトでも、もっともらしい名前の付いた枠組みを外した例があります。
 
@@ -137,6 +151,8 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 </div>
 
 ### ずれを書き留め、毎回読む指示に入れる
+
+<!--UML:on 判断のずれ-->
 
 <a id="kb-eval"></a>pjdhiro は、Claude の書いたものをレビューし、pjdhiro の判断と Claude の判断がずれたところを、その理由と一緒に書き留めています。書き留めた判断は、Claude が書き始める前に毎回読む指示に入れています（「[AI協働の進め方](ai-collab.html)」）。
 
@@ -151,6 +167,8 @@ LLM の言葉で言うと、人の判断を正解とした評価セット（eval
 指示に入れても、同じずれがくり返されることはあります。誤りの型の文書には、くり返した回数も型ごとに書き留めています。
 
 ### くり返す誤りは、自動の検査に移す
+
+<!--UML:on くり返した誤り-->
 
 <a id="kb-check"></a>くり返した誤りのうち、機械で見分けられるものは、自動の検査に移しています（「[AI協働の進め方](ai-collab.html)」）。たとえば、読み物の出典に、原典へのリンクが付いているかを見る検査があります（[check-source-links.mjs](https://github.com/uminomae/project-design-theory/blob/main/scripts/check-source-links.mjs)）。人が毎回目で見る所を減らし、判断の要る所にだけ目を向けるためです。
 
@@ -225,7 +243,7 @@ AI の答えを確かめないまま受け取ってしまう傾向は、概念�
 
 <details><summary>論文がほかに書いていること</summary>
 
-論文は、AI を「確率の鏡」とも呼んでいます。AI は共感して推し量らず、言葉をそのまま受け取って返すので、使う人は自分の言葉の曖昧さに向き合わされる、という意味です。
+論文は、AI を「確率の鏡」とも呼んでいます。AI は[共感](../reader/empathy.html)して推し量らず、言葉をそのまま受け取って返すので、使う人は自分の言葉の曖昧さに向き合わされる、という意味です。
 
 熟練者は、細かく詰めたあとにわざと曖昧な言葉へ戻って探し直し、案を出させても、決めるのは自分の側に残していました。
 
@@ -320,7 +338,7 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab.html?cat=ai-kabeuchi">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方 ノート集</span><span class="reader-linkcard__sub">AI 壁打ちほか、調べること・知ることに AI を使うノートの一覧。カテゴリで絞り、語で探し、並べ替えられます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html?cat=ai-kabeuchi</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方 ノート集</span><span class="reader-linkcard__sub">プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの一覧。カテゴリで絞り、語で探し、並べ替えられます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html?cat=ai-kabeuchi</span></span>
 </a>
 </div>
 

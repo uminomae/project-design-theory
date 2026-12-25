@@ -29,4 +29,5 @@ if (!document.querySelector('.page-top')) {
     const onScroll = () => document.body.classList.toggle('is-scrolled', window.scrollY > window.innerHeight * 0.15);
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
 }

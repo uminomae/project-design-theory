@@ -6,7 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
-  - サイトの歩みの記事（記録・2026-12-17・付箋 i20261214131453jxb）。日本語だけ。短い文だけで組み、細かな材料は出さない
+  - サイトの歩みの記事（記録・2026-12-17）。日本語だけ。短い文だけで組み、細かな材料は出さない
 -->
 <!--
   ============================================================================
@@ -59,7 +59,7 @@
     <meta name="twitter:description" content="2026 年 11 月 7 日に四つのサイトを一つにまとめてから、12 月 6 日までの最初の一か月の作業を、出来事と量で短くたどるページ。書き手の主力は Claude Opus 5.5。読み物と原典の訳のページは 13 本から 133 本になった。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-17">
-    <meta property="article:modified_time" content="2026-12-20">
+    <meta property="article:modified_time" content="2026-12-24">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -79,7 +79,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/ai-collab/site-history.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-17",
-          "dateModified": "2026-12-20",
+          "dateModified": "2026-12-24",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "このサイトの歩み"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -103,21 +103,25 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-20<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-history/READER-site-history.md">GitHub の原稿</a>
             </div>
-            <header class="reader-hero" id="overview">
-                <h1>このサイトの歩み：一つにまとめてからの一か月 <span class="reader-version" data-reader-version="1.013" title="版。直すたびに 0.001 上がります">ver. 1.013</span></h1>
+            <header class="reader-hero">
+                <h1>このサイトの歩み：一つにまとめてからの一か月 <span class="reader-version" data-reader-version="1.016" title="版。直すたびに 0.001 上がります">ver. 1.016</span></h1>
                 <p class="reader-subtitle">2026 年 11 月 7 日から 12 月 6 日まで</p>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="sh-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>このサイトは 2026 年 11 月 7 日に、四つに分かれていたサイトを一つにまとめて始まりました。</p>
-<p>そこから 12 月 6 日までの最初の一か月の作業を、出来事と量で短くたどります。書き手の主力は Claude Opus 5.5 で、読み物と原典の訳のページは 13 本から 133 本になりました。</p>
+<p>このページは、pjdhiro の依頼で Claude が、2026 年 11 月 7 日に四つのサイトを一つにまとめてから、12 月 6 日までの一か月の作業を並べています。</p>
+<p>骨格：まとめる前から始め、11 月 7 日の統合と一か月の量を見て、何をしていたかへと進みます。</p>
 </div>
 
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p>このサイトは 2026 年 11 月 7 日に、四つに分かれていたサイトを一つにまとめて始まりました。</p>
+<p>そこから 12 月 6 日までの最初の一か月の作業を、出来事と量で短くたどります。書き手の主力は Claude Opus 5.5 で、読み物と原典の訳のページは 13 本から 133 本になりました。</p>
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
 <details class="sec" id="まとめる前" open><summary><h2 class="sec-h2">まとめる前</h2></summary><div class="secbody">
 
@@ -145,11 +149,55 @@
 <li><strong>11 月後半</strong>：原典の訳と、概念ページを増やしました。</li>
 <li><strong>12 月の初め</strong>：ChatGPT にもレビューを頼むようにしました。ページの頭に、書いたモデル・レビュー・状態を並べる帯を置きました。</li>
 </ul>
+<details id="fig-site-history-uml-props" data-peek hidden><summary>このサイトの一か月の作業の図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のオブジェクト図（同じ型の、時ごとの姿）</li>
+<li>ページの種類（ナレッジタイプ）：記録（log）</li>
+<li>型：「このサイトの作業」</li>
+<li>姿（時の順）：「11 月前半：創造とはの 30 分野の調べを見直し、Love駆動開発の読み物を、問いと答えの形に組み直しました」「11 月半ば：読み物に版の番号を付け、最初の英語版を置きました」「11 月後半：原典の訳と、概念ページを増やしました」「12 月の初め：ChatGPT にもレビューを頼むようにしました」</li>
+<li>読み取り元：instances の印のあとの、日付の箇条</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>このサイトの一か月の作業の図</b> <a class="info-i" href="#fig-site-history-uml-props" aria-label="このサイトの一か月の作業の図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-site-history-uml" data-zoom data-zoom-title="このサイトの一か月の作業の図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 282" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="このサイトの作業を、2026 年 11 月前半から 12 月の初めまで、時の順に並べた図。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="600.0" y="34" font-size="15" text-anchor="middle" fill="#64748b">名前に下線：実例（同じ型「このサイトの作業」の時ごとの姿）。番号は時の順。橙の「=」は枠の値</text>
+<rect x="20" y="60" width="220" height="162" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<text x="130.0" y="86" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold" text-decoration="underline">1 : このサイトの作業</text>
+<text x="130.0" y="110" font-size="13" text-anchor="middle" fill="#475569">11 月前半：創造とはの </text>
+<text x="130.0" y="130" font-size="13" text-anchor="middle" fill="#475569">30 分野の調べを見直し、</text>
+<text x="130.0" y="150" font-size="13" text-anchor="middle" fill="#475569">Love駆動開発の読み物を</text>
+<text x="130.0" y="170" font-size="13" text-anchor="middle" fill="#475569">、問いと答えの形に組み直し</text>
+<text x="130.0" y="190" font-size="13" text-anchor="middle" fill="#475569">ました</text>
+<rect x="255" y="60" width="220" height="162" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<text x="365.0" y="86" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold" text-decoration="underline">2 : このサイトの作業</text>
+<text x="365.0" y="110" font-size="13" text-anchor="middle" fill="#475569">11 月半ば：読み物に版の</text>
+<text x="365.0" y="130" font-size="13" text-anchor="middle" fill="#475569">番号を付け、最初の英語版を</text>
+<text x="365.0" y="150" font-size="13" text-anchor="middle" fill="#475569">置きました</text>
+<rect x="490" y="60" width="220" height="162" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<text x="600.0" y="86" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold" text-decoration="underline">3 : このサイトの作業</text>
+<text x="600.0" y="110" font-size="13" text-anchor="middle" fill="#475569">11 月後半：原典の訳と、</text>
+<text x="600.0" y="130" font-size="13" text-anchor="middle" fill="#475569">概念ページを増やしました</text>
+<rect x="725" y="60" width="220" height="162" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<text x="835.0" y="86" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold" text-decoration="underline">4 : このサイトの作業</text>
+<text x="835.0" y="110" font-size="13" text-anchor="middle" fill="#475569">12 月の初め：ChatG</text>
+<text x="835.0" y="130" font-size="13" text-anchor="middle" fill="#475569">PT にもレビューを頼むよ</text>
+<text x="835.0" y="150" font-size="13" text-anchor="middle" fill="#475569">うにしました</text>
+</svg>
+<figcaption>時期ごとの作業（日付の箇条から描いた図）</figcaption>
+</figure>
+
 <p>12 月 7 日からの作業は、「<a href="site-history-2.html">このサイトの歩み：12 月 7 日から</a>」でたどっています。</p>
 </div></details><details class="sec" id="このページについて"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
 <p><a id="sh-about"></a>数は 2026 年 12 月 17 日に数えました。commit とページの数は、このサイトの変更の記録から数えました。トークンは、作業した計算機に残っている Claude Code の記録から数えたもので、ほかの場所で動かした分は入っていません。日付は日本時間です。作業の跡は、<a href="https://github.com/uminomae/project-design-theory/commits/develop/">GitHub の変更の記録</a>にすべて残っています。</p>
 </div></details>
             </article>
+            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-ai-collab.html">AI協働のやり方 ノート集</a><a class="reader-trail__prev" rel="prev" href="ai-kabeuchi-self.html">← 前へ：AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする</a><a class="reader-trail__next" rel="next" href="site-history-2.html">次へ：このサイトの歩み：12 月 7 日から →</a></p></nav>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
                 <a href="../reader/love-trajectory.html">私というアプリを、読めるようにした一年</a> ・

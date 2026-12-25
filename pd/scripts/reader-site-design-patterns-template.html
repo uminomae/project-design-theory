@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/site-design-patterns.html を直接編集しないでください。
+  正本:   knowledge/research/site-about/READER-site-design-patterns.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - このサイトで、デザインパターンはどこでどのように使われているか（2026-12-24。「このサイトのページの種類」の子。四つの見方の一つ）
+  - 工事中は noindex（llms.txt・llms-full.txt では工事中の節に並ぶ）。外すときは、sitemap.xml に入れ、llms の検索に出す節へ移す
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  この文書は「このサイトで、デザインパターンはどこでどのように使われているか」です。デザインパターンとこのサイトの関わりを、書き手がコンテンツを整理する・書き手がプログラムを書く・読み手が論とやり方をパターンとして読む、の三つの視点に分け、23 のパターンをどこでどのように使っているかを示す。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="docs">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="adapter">
+    <meta name="pd-dita-type" content="pdSiteGuide">
+    <meta name="pd-dita-note" content="読む：このサイトの作りを、デザインパターンの名前で説明する。23 の一覧と判断の基準は内側の pdFrameworkMap">
+    <meta name="pd-adapts-hub" content="デザインパターンを、このサイトに当てる">
+    <meta name="pd-adapts-members" content="index.html | reader/design-patterns.html">
+    <meta name="pd-adapts-ground" content="frame | ガンマたち四人のデザインパターンの名前とねらいを、このサイトのページの整理・プログラム・論とやり方に当てて読む">
+    <meta name="robots" content="noindex">
+    <title>このサイトで、デザインパターンはどこでどのように使われているか | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/site-design-patterns.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="デザインパターンとこのサイトの関わりを、書き手がコンテンツを整理する・書き手がプログラムを書く・読み手が論とやり方をパターンとして読む、の三つの視点に分け、23 のパターンをどこでどのように使っているかを示す。">
+    <meta property="og:title" content="このサイトで、デザインパターンはどこでどのように使われているか">
+    <meta property="og:description" content="デザインパターンとこのサイトの関わりを、書き手がコンテンツを整理する・書き手がプログラムを書く・読み手が論とやり方をパターンとして読む、の三つの視点に分け、23 のパターンをどこでどのように使っているかを示す。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/site-design-patterns.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="このサイトで、デザインパターンはどこでどのように使われているか">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-24">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "このサイトで、デザインパターンはどこでどのように使われているか",
+          "description": "デザインパターンとこのサイトの関わりを、書き手がコンテンツを整理する・書き手がプログラムを書く・読み手が論とやり方をパターンとして読む、の三つの視点に分け、23 のパターンをどこでどのように使っているかを示す。",
+          "keywords": "デザインパターン, GoF, Facade, Adapter, ページの種類, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/site-design-patterns.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/site-design-patterns.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-24",
+          "dateModified": "<!--UPDATED-->",
+                    "about": [{"@type": "Thing", "name": "このサイトで、デザインパターンはどこでどのように使われているか"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "サイトの作り手。見方を立て、採否を判定する"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「このサイトで、デザインパターンはどこでどのように使われているか」です。デザインパターンとこのサイトの関わりを、書き手がコンテンツを整理する・書き手がプログラムを書く・読み手が論とやり方をパターンとして読む、の三つの視点に分け、23 のパターンをどこでどのように使っているかを示す。文責は Claude。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>図と表は AI（<!--MODEL-->）が書いています。</b>最終更新：<!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                <!--STATUS--><br>
+                <!--SOURCE-->
+            </div>
+            <header class="reader-hero">
+                <h1>このサイトで、デザインパターンはどこでどのように使われているか</h1>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="about.html">このサイトについて</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

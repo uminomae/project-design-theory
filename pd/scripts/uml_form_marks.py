@@ -9,6 +9,7 @@
   確かめる場合を JSON の正本から組むページは、その一覧の印（JSON_CASES）から JSON の名を読む。
   約束を置いたアダプタがあれば、確かめる場合は、そのページのどれかの表の 1 列目と同じ並びでなければならない（片方だけ増えたら止める）。
   まだ無ければ止めず、対の約束が無いと知らせる。
+- 記録（当ててみた結果） <!--UML:results 約束の名 | 制約の一文-->：形はテストコードと同じに読む。場合は、もう確かめたもの（2026-12-24）
 - 記録 <!--UML:instances 型の名-->：印のあとの章（「このページ」で始まる章の手前まで）＝同じ型の、時ごとの姿
   （InstanceSpecification）。並び＝時の順。枠の値は見出しから読めないので、要る章にだけ <!--UML:slot 枠 = 値--> を手で置く。
 """
@@ -58,31 +59,32 @@ def html_table(text):
 
 # 行ごとに、このサイトの側の読みを書いた列。この列があれば、表の行そのものが実現の中身で、見方ごとの章は求めない
 # （外の枠をこのサイトに当てる向きのアダプタ。C4・UML・DITA の三枚・2026-12-17。
+#  授業の回に読み物を当てる表も同じ形。事業構想の授業の案・2026-12-24。
 #  元の箱を、たとえの名前に置き換える辞書の表も同じ形。魔導書・ゲームワールドモデルの二枚・2026-12-19）
-SITE_COLS = ("このサイトで", "元の型", "魔導書での名前", "ゲームワールドモデルでの名前")
+SITE_COLS = ("このサイトで", "① コンテンツの整理", "元の型", "魔導書での名前", "ゲームワールドモデルでの名前", "読み物の対応")
 
 
-# 項目のアダプタ（2026-12-18）：アダプタを md のページでなく JSON の一項目に持ち、目次のページが畳んで並べるもの。
-# 印の後にその目次の入れ物があれば、約束を満たすもの（Realization）を JSON の項目から読む。表をページに足さない。
+# 項目のテストコード（2026-12-24。12-18 からはアダプタ）：md のページでなく JSON の一項目に持ち、目次のページが畳んで並べるもの。
+# 印の後にその目次の入れ物があれば、確かめる場合を JSON の項目から読む。表をページに足さない。
 def _msw_items():
     import json
     from pathlib import Path
     p = Path(__file__).resolve().parent.parent / "knowledge/research/mind-state-words/mind-state-words.json"
-    ws = [w for w in json.loads(p.read_text(encoding="utf-8"))["words"] if w["lang"] == "ja" and w.get("kind") == "adapter"]
-    return {"ops": ["根拠にした原典の記述", "受け取られ方（推測）"],
-            "realizations": [re.sub(r"（[^（）]*）」$", "」", w["title"].removesuffix("の受け取られ方")) for w in ws]}
+    ws = [w for w in json.loads(p.read_text(encoding="utf-8"))["words"] if w["lang"] == "ja" and w.get("kind") == "test"]
+    return {"conditions": ["根拠にした原典の記述", "受け取られ方（推測）"],
+            "cases": [re.sub(r"（[^（）]*）」$", "」", w["title"].removesuffix("の受け取られ方")) for w in ws]}
 
 
 JSON_ITEMS = {'id="msw-body"': _msw_items}
 
 
+def unlink(cell):
+    return re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", cell)
+
+
 def interface(md):
     name = one(md, "interface")
     rest = after(md, "interface")
-    src = next((f for k, f in JSON_ITEMS.items() if k in rest), None)
-    if src:
-        it = src()
-        return {"name": name, "ops": it["ops"], "realizations": it["realizations"], "tables": [], "from_json": True}
     t = tables(rest)
     # 印のすぐ後が HTML の表なら、それを読む（設計の文書のページは HTML の表で書いてある）
     hm = re.search(r"<table>(.*?)</table>", rest, re.S)
@@ -106,6 +108,10 @@ def interface(md):
         real = [h.strip() for h in chs[0::2]]
         firsts = [[r[0] for r in tables(c)[0][1] if r] for c in chs[1::2] if tables(c)]
         ops = [c for c in firsts[0] if all(c in f for f in firsts)] if firsts and len(firsts) == len(real) else []
+        if not firsts:  # 章に表が無ければ、どの章にも出る、段の頭の太字の札＝操作（感情は何に駆られて動くのか・2026-12-24）
+            tags = [re.findall(r"<p[^>]*><strong>([^<]+)</strong>", c) for c in chs[1::2]]
+            ops = [t for t in tags[0] if all(t in x for x in tags)] if tags else []
+        real = [re.sub(r"\s*\{#[^{}]+\}$", "", r) for r in real]
         if not ops:
             raise ValueError("interface の印（章の形）のあとの ### の章に、どれにも出る行を持つ表が無い")
         return {"name": name, "ops": ops, "realizations": real, "tables": [[r[0] for r in b if r] for _, b in tables(md)],
@@ -113,8 +119,11 @@ def interface(md):
     if not t:
         raise ValueError("interface の印のあとに表が無い")
     head, rows = t[0]
+    if rows and all(r and r[0].isdigit() for r in rows):  # 1 列目が番号だけの表は、2 列目を名として読む（2026-12-24）
+        head, rows = head[1:], [r[1:] for r in rows]
     # 見方の名は、行の末尾の括弧書き（「（のちの呼び名はパワー）」など）を除いて読む
-    real = [re.sub(r"（[^（）]*）$", "", r[0]).strip() for r in rows if r and r[0]]
+    # 行の名を章へのリンクにしてあれば、その文字だけを読む（2026-12-23）
+    real = [re.sub(r"（[^（）]*）$", "", unlink(r[0])).strip() for r in rows if r and r[0]]
     # 中身の章は「## （見方）では…」か、見方の名だけの章か小見出し「## （見方）」「### （見方）」（2026-12-17）
     heads = re.findall(r"^## (.+)$", md, re.M)
     subs = [h.strip() for h in re.findall(r"^#{2,3} (.+)$", md, re.M)]
@@ -123,7 +132,8 @@ def interface(md):
     missing = [r for r in real if not any(h.startswith(r + "では") for h in heads) and r not in subs]
     if missing:
         raise ValueError(f"見方 {'・'.join(missing)} の章（「## （見方）では…」か、名だけの「## （見方）」「### （見方）」）が無い")
-    return {"name": name, "ops": head[1:], "realizations": real, "tables": [[r[0] for r in b if r] for _, b in tables(md)]}
+    return {"name": name, "ops": head[1:], "realizations": real, "tables": [[unlink(r[0]) for r in b if r] for _, b in tables(md)],
+            "from_rows": any(h in SITE_COLS for h in head[1:])}
 
 
 # 確かめる場合を md の表でなく JSON の正本から組むページの印 → その JSON から名を読む関数（2026-12-17）
@@ -139,14 +149,69 @@ def _method_names():
 JSON_CASES = {"<!--METHOD-INDEX-->": _method_names, 'id="mc-index"': _method_names}
 
 
+# 数や地図を正本から組むページの印 → 確かめる場合の名（2026-12-24）。制約は印の一文に書く
+def _kaken_names():
+    import json
+    from pathlib import Path
+    p = Path(__file__).resolve().parents[2] / "docs/release-stages/kaken-map.json"
+    return [f"大区分 {d['id']}（中区分 {len(d['chu'])}）" for d in json.loads(p.read_text(encoding="utf-8"))["dai"]]
+
+
+def _kind_names():
+    import kind_count_markup
+    return [n for n, v in kind_count_markup.ROLES if v != "outside"]
+
+
+SAID_CASES = {"<!--RELEASE-MAP-->": _kaken_names, "<!--KIND-ROLES-->": _kind_names,
+              "<th>ナレッジタイプ</th><th>印の値</th>": _kind_names}  # 二つ目は、表に置き換わったあとの形
+
+
+def plain(cell):
+    """表の 1 列目から、名だけを読む：改行（<br>）の後ろ・リンク・強調・頭の ● を除く（2026-12-24）"""
+    c = re.split(r"<br\s*/?>", unlink(cell))[0]
+    return re.sub(r"^●\s*", "", html.unescape(re.sub(r"<[^>]+>|\*\*", "", c)).strip())
+
+
+def next_table(rest):
+    """印のすぐ後（包みの div・コメント・図の印だけを挟む）の表を、md でも HTML でも (見出し, 行) で返す。無ければ None（2026-12-24）"""
+    gap = r"(?:\s|<!--.*?-->|<div[^>]*>|<figure.*?</figure>)*"
+    m = re.match(gap + r"<table[^>]*>(.*?)</table>", rest, re.S)
+    if m:
+        return html_table(m.group(1))
+    m = re.match(gap + r"(?=\|)", rest, re.S)
+    return tables(rest[m.end():])[0] if m else None
+
+
+def table_groups(body):
+    """見出しの列が同じ表を持つ章（## か ###）が二つ以上並ぶとき、章ごとの組 [(章の名, [1 列目])] を返す（2026-12-24）"""
+    out, first = [], None
+    for chap in re.split(r"^#{2,3} ", body, flags=re.M)[1:]:
+        for head, rows in tables(chap):
+            first = first or head
+            if head == first:
+                out.append((plain(chap.split("\n", 1)[0]), [plain(r[0]) for r in rows if r and r[0]]))
+    return (first, out) if len(out) > 1 else None
+
+
 def tests(md):
-    raw = one(md, "tests")
-    rest = after(md, "tests")
+    kind = "results" if "<!--UML:results " in md else "tests"  # 当ててみた結果（記録・2026-12-24）も、同じ形で読む
+    raw = one(md, kind)
+    rest = re.split(r"<!--UML:until .+?-->", after(md, kind), maxsplit=1)[0]  # 確かめる場合を読む終わり（2026-12-24）
     name, _, said = (x.strip() for x in raw.partition("|"))
     if said:
+        src = next((f for k, f in JSON_ITEMS.items() if k in rest), None)
+        if src:  # 項目の形（2026-12-24）：目次のページが畳んで並べる JSON の項目の一つずつが、確かめる場合
+            return {"name": name, "constraint": said, **src(), "from_json": False, "from_table": True, "from_words": True}
         # 章の形（2026-12-18）：制約は印に書いた一文（頭の文にあり、形からは読めない）。確かめる場合は印のあとの ### の見出し、
         # 使うときの条件は ### ごとの表の 1 列目に、どれにも出る行。道具のために、ページへ章や一覧の表を足さない
+        src = next((f for k, f in SAID_CASES.items() if k in md), None)
+        if src:  # 正本の形（2026-12-24）：数や地図を正本から組むページ
+            return {"name": name, "constraint": said, "conditions": [], "cases": src(), "from_json": False, "from_source": True}
         body = rest.split("\n## このページ", 1)[0]
+        near = next_table(rest)  # 1 列目が番号だけの表は、2 列目を名に足して読む
+        if near:  # 印のすぐ後の表（2026-12-24）：あとの章に ### があっても、この表を読む
+            return {"name": name, "constraint": said, "conditions": [plain(h) for h in near[0][2 if near[1] and plain(near[1][0][0]).isdigit() else 1:]],
+                    "cases": [f"{plain(r[0])}　{plain(r[1])}" if plain(r[0]).isdigit() else plain(r[0]) for r in near[1] if r and r[0]], "from_json": False, "from_table": True}
         cases = [h.strip() for h in re.findall(r"^### (.+)$", body, re.M)]
         ch = re.split(r"^## ", rest, maxsplit=1, flags=re.M)[0]
         if not cases and tables(ch):
@@ -173,6 +238,10 @@ def tests(md):
                     "from_json": False, "from_groups": True}
         firsts = [[r[0] for r in b if r] for _, b in tables(body)]
         conds = [c for c in firsts[0] if all(c in f for f in firsts)] if firsts else []
+        tg = None if conds and cases else table_groups(body)
+        if tg:  # 章ごとの表の形（2026-12-24）：同じ見出しの列の表が章ごとにある。1 列目＝確かめる場合、章の名＝組
+            return {"name": name, "constraint": said, "conditions": [plain(h) for h in tg[0][1:]],
+                    "cases": [c for _, g in tg[1] for c in g], "groups": tg[1], "from_json": False, "from_table": True}
         if not cases or not conds:
             raise ValueError("tests の印（章の形）のあとに、### の章か、どの章の表にも出る行が無い")
         return {"name": name, "constraint": said, "conditions": conds, "cases": cases, "from_json": False, "from_heads": True}
@@ -214,6 +283,14 @@ def instances(md):
     # （題から明らかなことを図に描くと、人が読むものにならない。pjdhiro・2026-12-19）。たとえば「影響を受けた本 | 上から読む順 | 本 | pjdhiro が影響を受けてきた」
     parts = [x.strip() for x in raw.split("|")] + ["", "", ""]
     name, order, kind, via = parts[:4]
+    # 時ごとの章の終わり（2026-12-24）：時の順でない章があとに続くとき、<!--UML:until 次の章--> までを読む
+    rest = re.split(r"<!--UML:until .+?-->", rest, maxsplit=1)[0]
+    # 日付の箇条の形（2026-12-24）：印のすぐ後に「- **いつ**：したこと」が並ぶ。一つの箇条が一つの姿
+    m = re.match(r"(?:\s|<!--.*?-->)*((?:- \*\*.+?\*\*：.+(?:\n|$))+)", rest)
+    if m:
+        items = re.findall(r"^- \*\*(.+?)\*\*：(.+)$", m.group(1), re.M)
+        return {"name": name, "instances": [(f"{a}：{plain(b).split('。')[0]}", []) for a, b in items], "order": order,
+                "kind": kind, "via": via, "from_items": True}
     out = []
     for sec in re.split(r"^## ", rest, flags=re.M)[1:]:
         head = sec.split("\n", 1)[0].strip()
@@ -225,7 +302,7 @@ def instances(md):
                 raise ValueError(f"slot の印に「=」が無い：{s}")
             k, v = (x.strip() for x in s.split("=", 1))
             slots.append((k, v))
-        out.append((head, slots))
+        out.append((re.sub(r"^[0-9]+　", "", head), slots))  # 章の番号は、図の番号（時の順）と二重になるので除く
     if not out:
         raise ValueError("instances の印のあとに章が無い")
     # 分野ごとの形（2026-12-18・influences）：章の下に ### が並ぶとき、### が実例、章はその組
@@ -259,7 +336,7 @@ def _svg(W, H, body):
 
 
 def _box(x, y, w, h, fill="#ffffff", sw=2):
-    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="6" fill="{fill}" stroke="{MID}" stroke-width="{sw}"/>'
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{fill}" stroke="{MID}" stroke-width="{sw}"/>'
 
 
 def _t(x, y, s, size=18, anchor="middle", fill=INK, weight=None, deco=None):
@@ -270,22 +347,24 @@ def _t(x, y, s, size=18, anchor="middle", fill=INK, weight=None, deco=None):
 
 def _w(s, size=18):
     """名の見た目の幅の目安（全角は字の大きさ、半角はその半分強）"""
-    return sum(size + 2 if ord(ch) > 255 else size * 0.6 for ch in s)
+    k = sum(1 for ch in s if ord(ch) <= 255)  # 小数を一字ずつ足さない（uml_class_marks.ems と同じわけ）
+    return (len(s) - k) * (size + 2) + k * size * 0.6
 
 
 def draw_interface(a):
     """約束（«interface»）と、それを満たす見方（Realization）"""
     W, ix, iw = 1200, 380, 440
-    if len(a["realizations"]) > 4:  # 二列のとき、いちばん長い名の箱が収まる幅にする
+    tall = len(a["realizations"]) > 4 or max(_w(r) for r in a["realizations"]) + 30 > 250  # 一段の箱（幅 250）に収まらない名があるときも二列
+    if tall:  # 二列のとき、いちばん長い名の箱が収まる幅にする
         W = max(W, 2 * (max(320, max(_w(r) for r in a["realizations"]) + 30) + 80))
         ix = W // 2 - iw // 2
-    top = 84 + 36 * len(a["ops"])
+    top = 96 + 36 * len(a["ops"])
     b = [_box(ix, 20, iw, top - 20), _t(ix + iw / 2, 46, "«interface»", 15, fill=MUTE),
          _t(ix + iw / 2, 72, a["name"], 21, weight="bold"),
          f'<line x1="{ix}" y1="86" x2="{ix + iw}" y2="86" stroke="{MID}" stroke-width="2"/>']
     b += [_t(ix + 18, 116 + 36 * i, o + "()", 18, "start") for i, o in enumerate(a["ops"])]
     n, rw = len(a["realizations"]), 250
-    if n > 4:
+    if tall:
         return _draw_interface_tall(a, W, ix, iw, top, b)
     gap, ry = (W - n * rw) / (n + 1), top + 130
     for i, r in enumerate(a["realizations"]):
@@ -315,52 +394,72 @@ def _draw_interface_tall(a, W, ix, iw, top, b):
               _box(x, y, rw, rh), _t(x + rw / 2, y + 35, r, 18)]
     b.append(f'<path d="M{c - 10},{top + 16} L{c},{top} L{c + 10},{top + 16} Z" fill="#ffffff" stroke="{MID}" stroke-width="1.5"/>')
     ry = y0 + (rows - 1) * step + rh
-    note = "左右の箱は、JSON の一項目ずつのアダプタ（目次のページが畳んで並べる）" if a.get("from_json") else "左右の箱は、それぞれの見方の章"
+    note = "左右の箱は、表の一行ずつ" if a.get("from_rows") else "左右の箱は、それぞれの見方の章"
     b.append(_t(W / 2, ry + 44, "点線と白い三角：約束を満たす（Realization）。" + note, 15, fill=MUTE))
     return _svg(W, ry + 64, b)
 
 
+def _note(x, y, w, h, fill="#ffffff"):
+    """注釈：右上の角を折った四角（UML 2.5.1 §7.2.4）"""
+    return (f'<path d="M{x},{y} H{x + w - 14} L{x + w},{y + 14} V{y + h} H{x} Z M{x + w - 14},{y} V{y + 14} H{x + w}" '
+            f'fill="{fill}" stroke="{MID}" stroke-width="1.6"/>')
+
+
+def results(md):
+    """当ててみた結果（記録）。読む形はテストコードと同じで、場合は、もう確かめたもの（2026-12-24）"""
+    return {**tests(md), "ran": True}
+
+
 def draw_tests(t):
-    """使う前の制約・使うときの条件・確かめる場合"""
-    W, cw, cols = 1200, 265, 2
-    if max((len(c) for c in t["cases"]), default=0) > 14:  # 長い名は一列に（はみ出さない）
-        cw, cols = 540, 1
-    b = [_box(20, 20, 560, 70, fill="#fffbea"), _t(300, 50, "{" + t["constraint"] + "}", 17),
-         _t(300, 76, "使う前の制約", 14, fill=MUTE)]  # 制約は { } だけで示す（判断 j2・2026-12-18）
-    if t["conditions"]:  # 番号の箇条の形には条件が無い。空の箱は描かない
-        b += [_box(20, 110, 560, 40 + 30 * len(t["conditions"])),
-              _t(300, 138, "問いごとに見るもの（表の列）" if t.get("from_table") else "使うときの条件", 16, weight="bold")]
-        b += [_t(36, 172 + 30 * i, "・" + c.rstrip("。"), 15, "start") for i, c in enumerate(t["conditions"])]
-    b += [f'<path d="M580,55 L640,45" fill="none" stroke="{MID}" stroke-width="1.5" stroke-dasharray="4 4"/>',
-          _box(640, 20, 540, 50), _t(910, 52, "«interface» " + t["name"], 18, weight="bold")]
-    if t.get("groups"):
-        # 差分テスト：章ごとの組。組の名を小さく置き、その下に ### を並べる
-        y = 90
-        for g, hs in t["groups"]:
-            b.append(_t(650, y + 18, g + f"（{len(hs)}）", 14, "start", fill=MUTE, weight="bold"))
-            y += 28
-            for c in hs:
-                b += [_box(640, y, 540, 36, fill="#f8fafc", sw=1.3), _t(910, y + 24, c, 15)]
-                y += 44
-            y += 6
-        H = y + 44
+    """使う前の制約・使うときの条件・確かめる場合。三つとも、約束（«interface»）に付く注釈に書く（UML 2.5.1 §7.2.4・§7.6.4・2026-12-23）"""
+    W, x0, w0, x1, w1 = 1200, 20, 540, 640, 540
+    link = lambda d: f'<path d="{d}" fill="none" stroke="{MID}" stroke-width="1.5" stroke-dasharray="4 4"/>'
+    fit = lambda s, size, room: next((f for f in range(size, 10, -1) if _w(s, f) <= room), 11)
+    con = "{" + t["constraint"] + "}"
+    k = con.find("、", len(con) // 3) + 1
+    if fit(con, 17, w0 - 40) < 14 and k:  # 小さくなりすぎる長い制約は、読点の後で二行に折る
+        con_t = [_t(x0 + w0 / 2, 42 + 19 * i, c, fit(c, 15, w0 - 40)) for i, c in enumerate((con[:k], con[k:]))]
     else:
-        for i, c in enumerate(t["cases"]):
-            x, y = 640 + (i % cols) * (cw + 10), 90 + (i // cols) * 44
-            b += [_box(x, y, cw, 36, fill="#f8fafc", sw=1.3), _t(x + cw / 2, y + 24, c, 15)]
-        H = 90 + ((len(t["cases"]) + cols - 1) // cols) * 44 + 50
-    note = "手法の一覧（正本の JSON）から" if t.get("from_json") else ("ページの ### の章から" if t.get("from_heads") else "ページの箇条の後の表から" if t.get("from_items")
+        con_t = [_t(x0 + w0 / 2, 52, con, fit(con, 17, w0 - 40))]
+    b = [_note(x0, 20, w0, 76, "#fffbea"), *con_t, _t(x0 + w0 / 2, 82, "読むときの制約" if t.get("ran") else "使う前の制約", 14, fill=MUTE),
+         link(f"M{x0 + w0},58 H{x1}"),
+         _box(x1, 20, w1, 76), _t(x1 + w1 / 2, 46, "«interface»", 15, fill=MUTE), _t(x1 + w1 / 2, 76, t["name"], fit(t["name"], 20, w1 - 30), weight="bold")]
+    end = 96
+    if t["conditions"]:  # 番号の箇条の形には条件が無い。空の注釈は描かない
+        h = 50 + 30 * len(t["conditions"])
+        b += [_note(x0, 126, w0, h), _t(x0 + 18, 154, "問いごとに見るもの（表の列）" if t.get("from_table") else "使うときの条件", 16, "start", weight="bold")]
+        b += [_t(x0 + 18, 184 + 30 * i, "・" + c.rstrip("。"), fit("・" + c, 15, w0 - 30), "start") for i, c in enumerate(t["conditions"])]
+        b.append(link(f"M{x0 + w0},146 H600 V78 H{x1}"))
+        end = 126 + h
+    y, rows = 154, []
+    note = "正本の JSON の項目から" if t.get("from_words") else "手法の一覧（正本の JSON）から" if t.get("from_json") else ("ページの ### の章から" if t.get("from_heads") else "ページの箇条の後の表から" if t.get("from_items")
                                                                  else "ページの番号の箇条から（長いものは切った）" if t.get("from_list")
-                                                                 else "ページの章ごとの ### から" if t.get("from_groups") else "ページの表から")
-    b.append(_t(910, H - 20, f"確かめる場合 {len(t['cases'])}：{note}", 14, fill=MUTE))
-    return _svg(W, max(H, 190 + 30 * len(t["conditions"])), b)
+                                                                 else "ページの章ごとの ### から" if t.get("from_groups")
+                                                                 else "数や地図の正本から" if t.get("from_source") else "ページの表から")
+    rows.append(_t(x1 + 18, y, f"確かめ{'た' if t.get('ran') else 'る'}場合 {len(t['cases'])}", 16, "start", weight="bold"))
+    rows.append(_t(x1 + w1 - 24, y, note, 13, "end", fill=MUTE))
+    if t.get("groups"):  # 差分テスト：章ごとの組。組の名の下に ### を並べる
+        for g, hs in t["groups"]:
+            y += 32
+            rows.append(_t(x1 + 18, y, g + f"（{len(hs)}）", 14, "start", fill=MUTE, weight="bold"))
+            for c in hs:
+                y += 27
+                rows.append(_t(x1 + 30, y, "・" + c, fit("・" + c, 15, w1 - 44), "start"))
+    else:
+        cols = 1 if max((len(c) for c in t["cases"]), default=0) > 14 else 2  # 長い名は一列に（はみ出さない）
+        cw = (w1 - 30) / cols
+        for i, c in enumerate(t["cases"]):
+            rows.append(_t(x1 + 18 + (i % cols) * cw, y + 30 + (i // cols) * 28, "・" + c, fit("・" + c, 15, cw - 6), "start"))
+        y += 2 + 28 * ((len(t["cases"]) + cols - 1) // cols)
+    b += [_note(x1, 126, w1, y + 22 - 126), link(f"M{x1 + w1 / 2},96 V126")] + rows
+    return _svg(W, max(end, y + 22) + 24, b)
 
 
 def draw_instance_groups(r):
     """分野ごとの組：組を左から詰めて並べ（入らなければ次の段）、組の名をその上に置く。組の中は左から読む順"""
     W, cols, bw, bh, gap = 1200, 5, 220, 124, 15
     wrap = lambda x, w: [x[j:j + w] for j in range(0, len(x), w)]
-    b = [_t(W / 2, 34, f"名前に下線：実例（同じ型「{r['name']}」の姿）。分野ごとに組にし、左から{r.get('order') or '読む順'}", 15, fill=MUTE)]
+    b = [_t(W / 2, 34, f"名前に下線：実例（同じ型「{r['name']}」の姿）。分野ごとに組にし、番号は{r.get('order') or '読む順'}", 15, fill=MUTE)]
     y, col, k = 56, 0, 0
     for g, items in r["groups"]:
         n = len(items)
@@ -376,8 +475,6 @@ def draw_instance_groups(r):
             b += [_box(x, yy, bw, bh, fill="#ffffff" if sl else "#f8fafc", sw=2 if sl else 1.2),
                   _t(x + bw / 2, yy + 24, f"{k} : {r['name']}", 14, weight="bold", deco="underline")]
             b += [_t(x + bw / 2, yy + 48 + j * 19, ln, 13, fill="#475569") for j, ln in enumerate(wrap(h, 15)[:4])]
-            if i < n - 1 and c != cols - 1:
-                b.append(f'<path d="M{x + bw},{yy + bh / 2} L{x + bw + gap},{yy + bh / 2}" stroke="#94a3b8" stroke-width="2"/>')
         col = cols if n > cols else col + n  # 折り返した組のあとは、次の段から（組の名の場所を空ける）
     return _svg(W, y + 30 + bh + 20, b)
 
@@ -388,14 +485,14 @@ def draw_instances(r):
     n = len(r["instances"])
     rows = (n + cols - 1) // cols
     wrap = lambda x, w: [x[j:j + w] for j in range(0, len(x), w)]
-    body = [wrap(h, 13)[:3] for h, _ in r["instances"]]
+    body = [wrap(h, 13)[:8 if r.get("from_items") else 3] for h, _ in r["instances"]]
     slots = [[ln for a, v in sl for ln in wrap(f"{a} = {v}", 14)] for _, sl in r["instances"]]
     top = 50 + 20 * max(len(x) for x in body) + 8
     o = r.get("order")
-    new = bool(o) or any(len(f"{a} = {v}") > 14 for _, sl in r["instances"] for a, v in sl)
+    new = bool(o) or bool(r.get("from_items")) or any(len(f"{a} = {v}") > 14 for _, sl in r["instances"] for a, v in sl)
     bh = max(120, top + 20 * max((len(x) for x in slots), default=0) + 4) if new else 120
-    head = (f"名前に下線：実例（同じ型「{r['name']}」の姿）。左から{o}。橙の「=」は枠の値" if o
-            else f"名前に下線：実例（同じ型「{r['name']}」の時ごとの姿）。左から時の順。橙の「=」は枠の値")
+    head = (f"名前に下線：実例（同じ型「{r['name']}」の姿）。番号は{o}。橙の「=」は枠の値" if o
+            else f"名前に下線：実例（同じ型「{r['name']}」の時ごとの姿）。番号は時の順。橙の「=」は枠の値")
     b = [_t(W / 2, 34, head, 15, fill=MUTE)]
     for i, (h, sl) in enumerate(r["instances"]):
         x, y = 20 + (i % cols) * (bw + 15), 60 + (i // cols) * (bh + 60)
@@ -406,8 +503,6 @@ def draw_instances(r):
             b += [_t(x + 12, y + top + 12 + k * 20, ln, 14, "start", fill=WARM) for k, ln in enumerate(slots[i])]
         else:  # 今までの図（時の順・短い値）は、今までどおり下から置く
             b += [_t(x + 12, y + bh - 12 - k * 20, f"{a} = {v}", 14, "start", fill=WARM) for k, (a, v) in enumerate(sl)]
-        if i % cols != cols - 1 and i < n - 1:
-            b.append(f'<path d="M{x + bw},{y + bh / 2} L{x + bw + 15},{y + bh / 2}" stroke="#94a3b8" stroke-width="2"/>')
     return _svg(W, 60 + rows * (bh + 60), b)
 
 
@@ -425,6 +520,8 @@ def draw_page(md, page=None):
         return draw_interface(interface(md))
     if "<!--UML:tests " in md:
         return draw_tests(tests(md))
+    if "<!--UML:results " in md:
+        return draw_tests(results(md))
     if "<!--UML:instances " in md:
         r = instances(md)
         return draw_instance_groups(r) if r.get("groups") else draw_instances(r)
@@ -458,12 +555,19 @@ def props(md, ktype=None):
             out.append("二つの層（試し）：真ん中の箱は一つの物（実例）。つながり・区別・読みの並びは、語と概念の網の層で、下位クラスではない")
         if c["attr"]:
             out.append("性質（属性）：" + _q(a[0] for a in c["attr"]))
+        if c["part"]:
+            out.append("部分（集約。部分は、それだけでも成り立つ）：" + _q(a[0] for a in c["part"]))
+        whole = uml_class_marks.wholes(c["class"])
+        if whole:
+            out.append("この概念を部分に持つもの（集約の全体）：" + "・".join(f"「{a}」（{b}）" for a, b in whole))
         if c["assoc"]:
             out.append("つながり（関連）：" + _q(a[0] for a in c["assoc"]))
         if c["distinct"]:
             out.append("区別するもの：" + _q(d[0] for d in c["distinct"]))
         if c["constraint"]:
             out.append("制約：" + _q(c["constraint"]))
+        if c["genset_none"]:
+            out.append(f"言い方の組：該当無し（{c['genset_none']}）")
         for g in c["genset"]:
             out.append(f"下位の組（{g[0]}）：" + _q(g[1]))
         if c["instance"]:
@@ -477,29 +581,45 @@ def props(md, ktype=None):
         out = ["図の種類：UML のクラス図（クラスの操作と、操作が頼るページ）",
                check_kind or "ページの種類（ナレッジタイプ）：やり方（operations の印）",
                f"クラス：「{p['class']}」", "操作：" + _q(o[0] for o in p["ops"])]
+        if p["own"]:
+            out.append("クラスを形にするページ：このページ（概念ページは無い）")
+        if p["free"]:
+            out.append("操作の並び：章の並び。行う順番ではない")
+        if p["who"]:
+            out.append(f"行う人：「{p['who']}」" + ("。向ける相手：" if p["on"] else "") + "・".join("・".join(f"「{x}」" for x in a.split(" / ")) + (f"（{b}）" if b else "") for a, b in p["on"].values()))
+        if p["flow"]:
+            out[0] = "図の種類：UML のクラスの箱の中に、操作を順に行う流れ（アクティビティ図）を描いたもの"
+            out.append("順に渡すもの：" + "→".join(f"「{a}」" for a, _, _ in p["out"].values()) + (f"。戻る線：［{p['flow']}］なら 1 へ、［{p['back'][0]}］なら {p['back'][1]} へ" if p["back"] else f"。一巡：{p['flow']}"))
+            aside = [f"「{b}」（{c}）" for _, b, c in p["out"].values() if b]
+            if aside:
+                out.append("脇に置くもの：" + "・".join(aside))
         src = "operations の印と、章・表"
     elif "<!--UML:interface " in md:
         a = interface(md)
         out = ["図の種類：UML のクラス図（«interface» と、それを満たす Realization）",
-               check_kind or ("ページの種類（ナレッジタイプ）：目次（項目の一つずつが、JSON に持つアダプタ）" if a.get("from_json")
-                              else "ページの種類（ナレッジタイプ）：アダプタ（interface の印）"),
+               check_kind or "ページの種類（ナレッジタイプ）：アダプタ（interface の印）",
                f"約束（«interface»）の名：「{a['name']}」", "操作：" + _q(a["ops"]),
                "約束を満たすもの：" + _q(a["realizations"])]
-        src = ("interface の印と、JSON の項目（種類がアダプタのもの）" if a.get("from_json")
-               else "interface の印のあとの ### の章と、章ごとの表に共通の行" if a.get("from_heads")
+        src = ("interface の印のあとの ### の章と、章ごとの表に共通の行" if a.get("from_heads")
                else "interface の印のすぐ後の形の約束の表（1 列目）と、説明書（help-doc）の名" if a.get("from_docs")
                else "interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し")
-    elif "<!--UML:tests " in md:
-        t = tests(md)
-        out = ["図の種類：UML のクラス図（約束に当てる、使う前の制約・使うときの条件・確かめる場合）",
-               check_kind or "ページの種類（ナレッジタイプ）：テストコード（tests の印）",
-               f"確かめる約束：「{t['name']}」", f"使う前の制約：「{t['constraint']}」",
-               f"使うときの条件：{len(t['conditions'])} 件", "確かめる場合：" + _q(t["cases"])]
-        src = ("tests の印の一文（制約）・印のあとの表の 2 列目からの見出し（条件）・表の 1 列目（場合）" if t.get("from_table")
+    elif "<!--UML:tests " in md or "<!--UML:results " in md:
+        ran = "<!--UML:results " in md
+        t = results(md) if ran else tests(md)
+        out = ["図の種類：UML のクラス図（約束に当て" + ("た結果。読むときの制約・見たもの・確かめた場合）" if ran else "る、使う前の制約・使うときの条件・確かめる場合）"),
+               check_kind or ("ページの種類（ナレッジタイプ）：記録（results の印）" if ran else "ページの種類（ナレッジタイプ）：テストコード（tests の印）"),
+               f"確かめ{'た' if ran else 'る'}約束：「{t['name']}」", f"{'読むとき' if ran else '使う前'}の制約：「{t['constraint']}」",
+               f"{'見たもの' if ran else '使うときの条件'}：{len(t['conditions'])} 件", ("確かめた場合：" if ran else "確かめる場合：") + _q(t["cases"])]
+        src = ("tests の印の一文（制約）・正本の JSON の項目（場合。一つずつが、目次のページが畳んで並べるテストコード）" if t.get("from_words")
+               else "tests の印の一文（制約）・数や地図の正本（場合）" if t.get("from_source")
+               else "tests の印の一文（制約）・章ごとの同じ形の表（1 列目が場合、2 列目からの見出しが条件。章の名で組に分ける）" if t.get("from_table") and t.get("groups")
+               else "tests の印の一文（制約）・印のあとの表の 2 列目からの見出し（条件）・表の 1 列目（場合）" if t.get("from_table")
                else "tests の印の一文（制約）・印のあとの番号付きの箇条（場合）" if t.get("from_list")
                else "tests の印の一文（制約）・印のあとの章ごとの ### の見出し（場合。章の名で組に分ける）" if t.get("from_groups")
                else "tests の印のあとの「気をつけること」の箇条（制約）・ほかの太字の箇条（条件）・そのあとの表の 1 列目（場合）"
                if t.get("from_items") else "tests の印のあとの最初の章の見出し・太字で始まる箇条・表の 1 列目")
+        if ran:
+            src = src.replace("tests の印", "results の印")
     elif "<!--UML:instances " in md:
         r = instances(md)
         o = r.get("order") or ("読む順" if r.get("groups") else "時の順")
@@ -515,7 +635,7 @@ def props(md, ktype=None):
             out.append("枠の値：" + _q(slots))
         if r.get("groups"):
             out.append("組（分野）：" + _q(f"{g}（{len(i)}）" for g, i in r["groups"]))
-        src = "instances の印のあとの章の ### と、章の名（組）" if r.get("groups") else "instances の印のあとの章と、slot の印"
+        src = "instances の印のあとの、日付の箇条" if r.get("from_items") else "instances の印のあとの章の ### と、章の名（組）" if r.get("groups") else "instances の印のあとの章と、slot の印"
     else:
         raise ValueError("UML の印が無い")
     out += [f"読み取り元：{src}", "描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す"]

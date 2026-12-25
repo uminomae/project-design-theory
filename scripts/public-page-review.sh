@@ -64,12 +64,20 @@ fi
 echo "## commit しようとしている公開ページ"
 printf '%s\n' "$files" | sed 's/^/  /'
 echo
-echo "## 見る節（.claude/skills/public-page-review/SKILL.md）"
-echo "  §1 機械・§2 載せてはいけないもの：毎回"
+echo "## 見る所（docs/rules/page-review/ の、当たる見出しだけ）"
+echo "  always.md  §1 機械・§2 載せてはいけないもの：毎回"
 has() { printf '%s\n' "$files" | grep -q -E "$1"; }
-if has '^pd/(reader|ai-collab|translations)/|READER-.*\.md$|^pd/wiki/|\.md$|\.html$'; then echo "  §3 中身：文を書いた・直したとき"; fi
-if has '\.html$|\.md$|\.pdf$'; then echo "  §4 リンクと行き先"; fi
-if has '\.(html|css|js|mjs|glsl|frag|vert)$|/src/'; then echo "  §5 画面（その worktree の確かめ用サーバーを PC とスマートフォンの幅で開く）"; fi
-if has '^pd/(index\.html|reader/|ai-collab/|translations/|llms|sitemap)|index\.html$'; then echo "  §6 ページの外側（meta・要約・noindex・日付）"; fi
+if has '^pd/(reader|ai-collab|translations)/|READER-.*\.md$|^pd/wiki/|\.md$|\.html$'; then echo "  content.md §3 中身：文を書いた・直したとき"; fi
+if has '\.html$|\.md$|\.pdf$'; then echo "  links.md   §4 リンクと行き先"; fi
+if has '\.(html|css|js|mjs|glsl|frag|vert)$|/src/'; then echo "  screen.md  §5 画面（その worktree の確かめ用サーバーを PC とスマートフォンの幅で開く）"; fi
+if has '^pd/(index\.html|reader/|ai-collab/|translations/|llms|sitemap)|index\.html$'; then echo "  outside.md §6 ページの外側（meta・要約・noindex・日付・LLM に伝えることが入っているか）"; fi
+echo
+# 直し残し（題・章題・中身を直したのに、LLM 向けの所やほかのページが前のまま）。知らせるだけで止めない
+left="$(python3 -I "$(dirname "$0")/check-leftovers.py")"
+case $? in
+  0) echo "直し残しの知らせ：無し（scripts/check-leftovers.py）" ;;
+  3) printf '%s\n' "$left"; echo "  ← 開いて見て、直すか、残すわけを commit の前に決める" ;;
+  *) echo "直し残しの検査を回せなかった：python3 scripts/check-leftovers.py を単独で回して見る" >&2 ;;
+esac
 echo
 echo "表を通し、当たったものを直してから：bash scripts/public-page-review.sh --done"

@@ -51,7 +51,7 @@
     <meta name="twitter:title" content="情報処理のデザインパターン">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-10">
-    <meta property="article:modified_time" content="2026-12-19">
+    <meta property="article:modified_time" content="2026-12-24">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -71,7 +71,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/information-processing-patterns.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-10",
-          "dateModified": "2026-12-19",
+          "dateModified": "2026-12-24",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "情報処理のデザインパターン"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -89,20 +89,20 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「情報処理のデザインパターン」のページです（工事中）。情報を受けて、変えて、渡すやり方に何度も現れる型を探し、記号の面から解説する読み物（工事中・骨組みだけ）。読み方は、このサイトの情報処理（解読・解釈・符号化）、ソフトウェアのデザインパターン、認知科学の記号処理の三つを同じ重さで並べる。語の定義は概念ページ「情報処理とは」が受け持つ。</p>
+        <p>これは「情報処理のデザインパターン」のページです。情報を受けて、変えて、渡すやり方に何度も現れる型を探し、記号の面から解説する読み物（工事中・骨組みだけ）。読み方は、このサイトの情報処理（解読・解釈・符号化）、ソフトウェアのデザインパターン、認知科学の記号処理の三つを同じ重さで並べる。語の定義は概念ページ「情報処理とは」が受け持つ。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-19<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-13・<a href="https://github.com/uminomae/project-design-theory/blob/8c35fb3265f44f4425d56c9947106492ebba420b/pd/knowledge/research/information-processing-patterns/READER-information-processing-patterns.md">ver. 1.002</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/information-processing-patterns/READER-information-processing-patterns.md">GitHub の原稿</a><br>
                 注記：まだ骨組みだけのページです。章立ては仮で、中身は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>情報処理のデザインパターン <span class="reader-version" data-reader-version="1.019" title="版。直すたびに 0.001 上がります">ver. 1.019</span></h1>
+                <h1>情報処理のデザインパターン <span class="reader-version" data-reader-version="1.021" title="版。直すたびに 0.001 上がります">ver. 1.021</span></h1>
                 <p class="reader-subtitle">記号の面から、処理の型を並べる</p>
             </header>
             <article class="reader-article prose-block">
@@ -145,34 +145,36 @@
 <p class="fig-title"><b>情報処理のデザインパターンのクラス図</b> <a class="info-i" href="#fig-information-processing-patterns-definition-props" aria-label="情報処理のデザインパターンのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-information-processing-patterns-definition" data-zoom data-zoom-title="情報処理のデザインパターンのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="情報処理のデザインパターンのクラス。性質は、何か（情報を受けて、変えて、渡すやり方に、何度も現れる型）・記号の面からの読み方（このサイトの情報処理・ソフトウェアのデザインパターン・認知科学の記号処理）。情報処理へ «区別»（語の定義は、概念ページ「情報処理とは」が受け持つ）。感情処理へ関連の線。">
-<rect width="1200" height="370" fill="#ffffff"/>
-<rect x="316.0" y="110" width="568" height="190" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">情報処理のデザインパターン</text>
-<rect x="316.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="391.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="391.0,70 391.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M383.0,94.0 L391.0,110 L399.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="401.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="316.0" y1="178" x2="884.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="334.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">何か：情報を受けて、変えて、渡すやり方に、何度も現れる型</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 370" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="情報処理のデザインパターンのクラス。性質は、何か（情報を受けて、変えて、渡すやり方に、何度も現れる型）・記号の面からの読み方（このサイトの情報処理・ソフトウェアのデザインパターン・認知科学の記号処理）。情報処理へ «区別»（語の定義は、概念ページ「情報処理とは」が受け持つ）。感情処理へ関連の線。">
+<rect width="1440" height="370" fill="#ffffff"/>
+<rect x="546.4" y="110" width="587.2" height="190" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">情報処理のデザインパターン</text>
+<rect x="546.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="621.4" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="621.4" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="621.4,70 621.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M613.4,94.0 L621.4,110 L629.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="631.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="546.4" y1="178" x2="1133.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<text x="564.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">何か = 情報を受けて、変えて、渡すやり方に、何度も現れる型</text>
 <a class="uml-link" href="#記号の面から見るとは" aria-label="性質「記号の面からの読み方」の章へ"><title>性質「記号の面からの読み方」の章へ</title>
-<rect class="uml-link__hit" x="322.0" y="241" width="556" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="334.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">記号の面からの読み方：三つを同じ重さで</text>
+<rect class="uml-link__hit" x="552.4" y="241" width="575.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="564.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">記号の面からの読み方 = 三つを同じ重さで</text>
 </a>
 <a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
-<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
-<text x="145" y="92" font-size="12" text-anchor="middle" fill="#334155">解読・解釈・符号化の流れ図を引いたページ</text>
-<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 316.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">解読・解釈・符号化の流れ</text>
+<polyline points="230,66.0 476,66.0 546.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="information-processing.html" aria-label="情報処理のページへ"><title>情報処理のページへ</title>
-<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">情報処理</text>
-<text x="145" y="184" font-size="11" text-anchor="middle" fill="#334155">«区別» 語の定義は、概念ページ「情報処理とは」が受け持つ</text>
-<path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">情報処理</text>
+<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="316.0,165.0 270,165.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,157.0 L270,165.0 L286.0,173.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="256" y="129.0" font-size="12" text-anchor="start" fill="#334155">«区別» 語の定義は、概念ページ「情報</text>
+<text x="256" y="143.0" font-size="12" text-anchor="start" fill="#334155">処理とは」が受け持つ</text>
+<polyline points="546.4,150.0 476,150.0 230,150.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 </svg>
 <figcaption>情報処理のデザインパターンを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

@@ -5,7 +5,7 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
-  - 分類「AI 協働のやり方」の単発の記事（2026-12-13・付箋 i202612131122006wb）。検索に出す（随時更新中・ベータ版）。日本語版 ai-kabeuchi.html の英語版（Claude の訳・2026-12-13。訳し直し 2026-12-14）。hreflang で結ぶ。llms.txt・llms-full.txt・sitemap.xml に置く
+  - 分類「AI 協働のやり方」の単発の記事（2026-12-13）。検索に出す（随時更新中・ベータ版）。日本語版 ai-kabeuchi.html の英語版（Claude の訳・2026-12-13。訳し直し 2026-12-14）。hreflang で結ぶ。llms.txt・llms-full.txt・sitemap.xml に置く
   - やり方の紹介のページ（docs/rules/structure.md）。申し送りの正本は knowledge/research/method-pages/llm-handover.json
 -->
 <!--
@@ -62,7 +62,7 @@ This document is the English edition of "An AI Sounding Board for Research — T
     <meta name="twitter:description" content="One case of using AI as a sounding board (AI kabeuchi) to research and to come to know things. Like the blind men and the elephant, every theory and every AI answer is taken as one side; distant sides are layered, and the shape of the whole is pointed to between them. Even if only about 60 percent right, it can serve as scaffolding. What misses is cut back against the original sources, and gaps in judgment are written down and put into the instructions the AI reads every time. English edition, translated by Claude.">
     <meta property="og:locale" content="en_US">
     <meta property="article:published_time" content="2026-12-13">
-    <meta property="article:modified_time" content="2026-12-18">
+    <meta property="article:modified_time" content="2026-12-24">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -82,7 +82,7 @@ This document is the English edition of "An AI Sounding Board for Research — T
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-en.html",
           "inLanguage": "en",
           "datePublished": "2026-12-13",
-          "dateModified": "2026-12-18",
+          "dateModified": "2026-12-24",
           "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "AI sounding board"}, {"@type": "Thing", "name": "AI collaboration"}, {"@type": "Thing", "name": "Divergent thinking"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
@@ -111,7 +111,7 @@ This document is the English edition of "An AI Sounding Board for Research — T
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>This article is researched and written by an AI (Claude Opus 5.5 and others), and translated from the Japanese original by Claude.</b> Last updated: 2026-12-18<br>
+                <b>This article is researched and written by an AI (Claude Opus 5.5 and others), and translated from the Japanese original by Claude.</b> Last updated: 2026-12-24<br>
                 Last review: none yet for this English edition.<br>
                 Status: <b>Updated over time (beta)</b>.<br>
                 Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-kabeuchi/READER-ai-kabeuchi-en.md">the English manuscript on GitHub</a><br>
@@ -122,11 +122,11 @@ This document is the English edition of "An AI Sounding Board for Research — T
                 <p class="reader-subtitle">Ways of collaborating with AI: using AI to research and to come to know things</p>
             </header>
             <article class="reader-article prose-block">
-<!--English edition of READER-ai-kabeuchi.md, translated by Claude (2026-12-13; rebuilt around the blind men and the elephant on 2026-12-14). The quoted cards reuse the English already published on love-driven-dev-en.html where it exists; the others are translated by Claude and marked so. The factor-analysis figure and how distant sides are chosen are left to the Japanese page three-axes.html; this page keeps only the plain parts and links there (2026-12-18).-->
-
 <div class="reader-lead glow-card" id="kb-gist"><span class="reader-lead__label">In short</span>
-<p>An AI can answer plausibly even when it does not know. So why do some people seem to make good use of it for research? This page cuts out, from how pjdhiro has been building this site, one example of using an AI sounding board to research. In Japanese this is called AI kabeuchi, hitting a ball against a wall.</p>
-<p>At its core is the stance of the blind men and the elephant. In the parable, blind men touch different parts of an elephant and each says it is a different thing. Each AI answer and each theory is only one side, but layered together they can show a shape that no single side states directly.</p>
+<p>This page is Claude's summary of pjdhiro's view, and introduces pjdhiro's way of using an AI sounding board to research, with at its core the stance of the blind men and the elephant, which layers theories that each show one side.</p>
+<p>Question: Why can an AI, which can make mistakes, be used to research and to come to know things?</p>
+<p>Answer for now: In pjdhiro's view, if AI answers and theories are layered as sides of the elephant and what misses is cut back against the originals, even about 60 percent of hits can serve as scaffolding.</p>
+<p>Outline: The page starts from how an AI gets things wrong, lines up theories as sides of the elephant and layers them, goes through what to do with what misses and when you want a 100 percent correct answer, and goes on to using a gap to look again at your own words.</p>
 </div>
 
 <p>If you were looking for how to use an AI sounding board for self-analysis, there is another note.</p>
@@ -188,7 +188,7 @@ AI can make mistakes, so why can an AI sounding board still be used to research 
 
 <p><a id="kb-face"></a>A sounding board with AI brings back theories from many fields in answer to a single question. This site does not pick one of them; it lines up every one as one side of the elephant.</p>
 <h3 id="do-not-derive-a-conclusion-from-one-theory">Do not derive a conclusion from one theory</h3>
-<p>Each of the blind men in the parable is not wrong about the part he touched. Yet each is wrong somewhere, in saying that the whole elephant has that shape. Theories and AI answers are seen in the same way.</p>
+<p>Each of <a href="../reader/blind-men-elephant.html">the blind men in the parable</a> (in Japanese; under construction) is not wrong about the part he touched. Yet each is wrong somewhere, in saying that the whole elephant has that shape. Theories and AI answers are seen in the same way.</p>
 <p>Seen this way, a miss in an AI's answer is not in itself a reason to throw the answer away. One does not decide on one answer; one lines it up with other sides and looks.</p>
 <p>An example of actually lining up theories from many fields in this way is the "<a href="../cs/reader/research-history.html">Research history</a>" of What Is Creation (in Japanese).</p>
 <h3 id="papers-too-are-placed-as-scaffolding-for-viewpoints">Papers too are placed as scaffolding for viewpoints</h3>
@@ -371,7 +371,7 @@ AI can make mistakes, so why can an AI sounding board still be used to research 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab-en.html?cat=ai-kabeuchi">
 <img class="reader-linkcard__thumb" src="../assets/ogp/shelf-ai-collab-en.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Ways of Collaborating with AI: A Collection of Notes</span><span class="reader-linkcard__sub">Notes on using AI as a sounding board and more, to research and to come to know things. Filter them by category, search them, and sort them.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html?cat=ai-kabeuchi</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Ways of Collaborating with AI: A Collection of Notes</span><span class="reader-linkcard__sub">Notes on how pjdhiro and an AI (Claude) have worked together in the project of building the site for the theory of project design. Filter them by category, search them, and sort them.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html?cat=ai-kabeuchi</span></span>
 </a>
 </div>
 
@@ -393,6 +393,7 @@ AI can make mistakes, so why can an AI sounding board still be used to research 
 </details>
 </div></details>
             </article>
+            <nav class="reader-trail" aria-label="This series"><p class="reader-trail__row"><span class="reader-trail__label">This series</span><a class="reader-trail__up" href="shelf-ai-collab-en.html">Ways of Collaborating with AI: A Collection of Notes</a><a class="reader-trail__prev" rel="prev" href="ai-collab-en.html">← Previous：How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site</a><a class="reader-trail__next" rel="next" href="ai-kabeuchi-self-en.html">Next：An AI Sounding Board for Self-Analysis: Use the AI&#x27;s Ordinary Reading as a Sample →</a></p></nav>
             <footer class="reader-footer">
                 <a href="ai-kabeuchi.html" hreflang="ja" lang="ja">Japanese original</a> ・
                 <a href="../index.html?lang=en">Project Design Theory</a> ・

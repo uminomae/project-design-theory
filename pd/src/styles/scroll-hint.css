@@ -1,4 +1,8 @@
-/* === Scroll Hint === */
+/* scroll-hint.css — 下の真ん中の「scroll ▾」。HOME・cs・as・ks で共用する（2026-12-22）。決まりは docs/DESIGN-RULES.md §15。
+   HOME は style.css から、cs・as・ks は各ページの <link> から読む。
+   出し消しは body.is-scrolled だけで決める（付けるのは HOME が app/events.js、ほかは page-top.js）。
+   右下の top（page-top.css）と入れ替わりに消える。ページごとの JS で出し消しをしない。
+   色は右下の top と同じ --page-top-color。片方だけ替えるときは --scroll-hint-color */
 .scroll-hint {
     position: fixed;
     bottom: 2rem;
@@ -9,29 +13,27 @@
     flex-direction: column;
     align-items: center;
     gap: 0.25rem;
-    opacity: 0;
-    visibility: hidden;
+    color: var(--scroll-hint-color, var(--page-top-color, var(--mute, currentColor)));
     transition: opacity 0.6s ease, visibility 0.6s ease;
     pointer-events: none;
-}
-
-.scroll-hint.visible {
-    opacity: 1;
-    visibility: visible;
     animation: scrollHintPulse 3s ease-in-out infinite;
 }
 
+body.is-scrolled .scroll-hint {
+    opacity: 0;
+    visibility: hidden;
+    animation: none;
+}
+
 .scroll-hint span {
-    font-family: var(--serif-en);
+    font-family: var(--serif-en, "EB Garamond", Georgia, serif);
     font-size: 0.75rem;
     letter-spacing: 0.15em;
     text-transform: uppercase;
-    color: var(--mute);
 }
 
 .scroll-hint__arrow {
     font-size: 0.85rem;
-    color: var(--mute);
     line-height: 1;
 }
 
@@ -40,8 +42,18 @@
     50% { transform: translateX(-50%) translateY(4px); }
 }
 
+@media (max-width: 600px) {
+    .scroll-hint { bottom: 1.25rem; }
+}
+
 @media (prefers-reduced-motion: reduce) {
-    .scroll-hint.visible {
-        animation: none;
-    }
+    .scroll-hint { animation: none; }
+}
+
+/* 送っても消せない画面（JavaScript が動かない）と、紙には出さない */
+@media (scripting: none) {
+    .scroll-hint { display: none; }
+}
+@media print {
+    .scroll-hint { display: none; }
 }

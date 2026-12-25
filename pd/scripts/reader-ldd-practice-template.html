@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/ldd-practice.html を直接編集しないでください。
+  正本:   knowledge/research/love-driven-dev/READER-ldd-practice.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - Love駆動開発と呼びたいもの β を目次と部品に分ける設計（knowledge/research/love-driven-dev/PLAN-split-into-parts.md）で、鍛え方と修行の仕方のページとして立てた（2026-12-23）。読み物の第八部の一章を移した。元のページの古いアンカーは src/reader-flow.js がここへ送る
+  - 英語版 ldd-practice-en.html（Claude の訳・2026-12-23・工事中）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  この文書は「Love駆動開発と呼びたいもの β」（https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html）から、鍛え方と修行の仕方の章を、別のページに分けたものです。
+  やり方のページ（鍛える・修行する）。考えを押さえ込もうとすると、かえってとらわれることがある（白い熊の実験。ウェグナーら 1987）。pjdhiro は、修行を、心のシステムからバグを取ることとして見る。一つめは、止観と心理学の知識で、自分の心のしくみと、その中で起きていることを知る側。二つめは、防衛をゆるめ、弱さや悪さを受け容れて、感情を処理する側。感情処理の流れ（入力・処理・出力）と、私の実践（在る・分ける）を、pjdhiro のサイトのページ「感情処理」から引く。止観を見る前の準備として使うやり方と、感じたものを消化する対処は、「心の現状分析手法」（https://uminomae.github.io/project-design-theory/reader/psyche-asis.html）にある。pjdhiro の一事例として読むこと。修行としての止観を、いつ、どこで、どのようにしているかと、段階ごとの読まれ方の節は工事中。
+  章は初めから開いています。前後の文脈は元のページで読むこと。
+  pjdhiro 本人の言葉は「pjdhiro の見方／問い：」などで引用。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-view">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-dita-type" content="pdPractice">
+    <meta name="pd-dita-note" content="pjdhiro：Love駆動開発の読み物を目次と部品に分けるときに、鍛え方と修行の仕方のページとして立てた（四つのメタデータは pjdhiro が決めた。2026-12-20）。場面は「押さえ込むと、かえってとらわれる」、やり方は「知る」「受け容れて、処理する」の二つの節（順は決めない）、次へは「自分をデバッグし続ける」の節">
+    <meta name="robots" content="noindex">
+    <title>Love駆動開発：鍛える・修行する | プロジェクトデザイン</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/ldd-practice.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/ldd-practice.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/ldd-practice-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="物事の見方や感じ方、感情や思考は、努力や我慢で達成できるものなのでしょうか。押さえ込むと、かえってとらわれることがあります。止観で心を指さすように観て、起きていることを知る。守りをゆるめ、弱さや悪さを受け容れて、感情を処理する。pjdhiro の修行の仕方を、二つの側に分けて紹介します。「Love駆動開発と呼びたいもの β」から、鍛え方と修行の仕方の章を分けたページ（工事中）。">
+    <meta property="og:title" content="Love駆動開発：鍛える・修行する">
+    <meta property="og:description" content="物事の見方や感じ方、感情や思考は、努力や我慢で達成できるものなのでしょうか。押さえ込むと、かえってとらわれることがあります。止観で心を指さすように観て、起きていることを知る。守りをゆるめ、弱さや悪さを受け容れて、感情を処理する。pjdhiro の修行の仕方を、二つの側に分けて紹介します。「Love駆動開発と呼びたいもの β」から、鍛え方と修行の仕方の章を分けたページ（工事中）。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/ldd-practice.html">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/love-driven-dev-dark.jpg">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Love駆動開発：鍛える・修行する">
+    <meta name="twitter:description" content="物事の見方や感じ方、感情や思考は、努力や我慢で達成できるものなのでしょうか。押さえ込むと、かえってとらわれることがあります。止観で心を指さすように観て、起きていることを知る。守りをゆるめ、弱さや悪さを受け容れて、感情を処理する。pjdhiro の修行の仕方を、二つの側に分けて紹介します。「Love駆動開発と呼びたいもの β」から、鍛え方と修行の仕方の章を分けたページ（工事中）。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-23">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <meta name="pd-page-subject" content="pjdhiro-method">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "プロジェクトデザイン", "item": "https://uminomae.github.io/project-design-theory/"},
+            {"@type": "ListItem", "position": 2, "name": "Love駆動開発と呼びたいもの β", "item": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"},
+            {"@type": "ListItem", "position": 3, "name": "Love駆動開発：鍛える・修行する", "item": "https://uminomae.github.io/project-design-theory/reader/ldd-practice.html"}
+          ]
+        },
+        {
+          "@type": "Article",
+          "headline": "Love駆動開発：鍛える・修行する",
+          "description": "物事の見方や感じ方、感情や思考は、努力や我慢で達成できるものなのでしょうか。押さえ込むと、かえってとらわれることがあります。止観で心を指さすように観て、起きていることを知る。守りをゆるめ、弱さや悪さを受け容れて、感情を処理する。pjdhiro の修行の仕方を、二つの側に分けて紹介します。「Love駆動開発と呼びたいもの β」から、鍛え方と修行の仕方の章を分けたページ（工事中）。",
+          "keywords": "鍛える, 修行, Love駆動開発, 感情処理, 止観, 受容, 心の現状分析手法, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/ldd-practice.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/ldd-practice.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-23",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Draft",
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "isPartOf": {"@type": "Article", "headline": "Love駆動開発と呼びたいもの β", "url": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow" data-page-subject="pjdhiro-method">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="ldd-practice.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="ldd-practice-en.html" hreflang="en" lang="en">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「Love駆動開発と呼びたいもの β」（https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html）から、鍛え方と修行の仕方の章を、別のページに分けたものです。やり方のページ。考えを押さえ込もうとすると、かえってとらわれることがある（白い熊の実験。ウェグナーら 1987）。pjdhiro は、修行を、心のシステムからバグを取ることとして見る。一つめは、止観と心理学の知識で、自分の心のしくみと、その中で起きていることを知る側。二つめは、防衛をゆるめ、弱さや悪さを受け容れて、感情を処理する側。感情処理の流れ（入力・処理・出力）と、私の実践（在る・分ける）を、pjdhiro のサイトのページ「感情処理」から引く。止観を見る前の準備として使うやり方と、感じたものを消化する対処は、「心の現状分析手法」（https://uminomae.github.io/project-design-theory/reader/psyche-asis.html）にある。pjdhiro の一事例として読むこと。修行としての止観を、いつ、どこで、どのようにしているかと、段階ごとの読まれ方の節は工事中。前後の文脈は元のページで読むこと。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <!-- 頭の注意書き：四行の決まりは docs/rules/writing.md §6-8（2026-12-04） -->
+                <b>この記事は AI（<!--MODEL-->）が調査し、執筆しています。</b>最終更新：<!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                <!--STATUS--><br>
+                <!--SOURCE--><br>
+                注記：読み物「Love駆動開発と呼びたいもの β」から、鍛え方と修行の仕方の章を移して作ったページです。修行としての止観をいつ、どこで、どのようにしているかと、段階ごとの読まれ方の節は、まだ工事中です。
+            </div>
+            <header class="reader-hero">
+                <h1>Love駆動開発：鍛える・修行する</h1>
+                <p class="reader-subtitle">心で起きていることを知り、弱さや悪さを受け容れる</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

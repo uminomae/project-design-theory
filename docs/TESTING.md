@@ -10,7 +10,7 @@
 
 1. 白黒がつくものは機械で見て、develop と main に入れるたびに回す。今までの `ci.yml`・`test.yml`・config の整合のテストがこれに当たる。
 2. 判断が要るものは、機械は候補を挙げるだけにして、一つずつ見る。言い訳の地の文や帰属の形の監査がこれに当たる。判定は、Claude が見て、迷うものを pjdhiro に聞く。
-3. 見た目と動きは画面で確かめる。今までは E2E のランナーや Claude in Chrome で見ていた。今は、その worktree の確かめ用サーバー（アプリの preview_start で `.claude/launch.json` の `site`。空き番号を取る）を、アプリのブラウザで開いて見る。取り込み済みの全体は、本体の checkout を常駐させた http://localhost:3001/ で見る（芯 `docs/rules/core.md` の 7・`docs/rules/git.md`・2026-12-19）。
+3. 見た目と動きは画面で確かめる。今までは E2E のランナーや Claude in Chrome で見ていた。今は、その worktree の確かめ用 URL（`http://localhost:3001/w/<worktree のフォルダー名>/`）を、アプリのブラウザで開いて見る。取り込み済みの全体は、本体の checkout を常駐させた http://localhost:3001/ で見る（芯 `docs/rules/core.md` の 7・`docs/rules/git.md`・2026-12-19）。
 4. 道具立ては小さくする。エージェントの種類・段階の名前・通知の仕組みは、今の進め方（セッションと、セッションの記録）で足りるなら作らない。
 
 ## 今あるもの
@@ -25,8 +25,8 @@
 | pd：repo をまたぐ URL | 公開の URL の形 | project-design の `ci.yml` |
 | pd：読み物の内部アンカー | 読み物の中の「§2」などのページ内リンクの行き先。ほかの読み物の章へ飛ぶリンク（`<ほかの読み物>.html#id`）の行き先も見る（2026-11-10・#111。Love駆動開発の章題が変わって 5 本が切れていた） | project-design。ページをまたぐ分は新しく足した |
 | pd：進化的な愛の引いている文献の訳の一覧 | パース「進化的な愛」の対訳の冒頭の一覧「引いている文献の訳」（`READER-peirce-evolutionary-love-ja.md` の `id="cited-translations"`）が、訳の本文（`peirce-1893-evolutionary-love.md`）の段と注からの `*-ja.html` へのリンク、訳のページの正本から「進化的な愛」へ戻るリンクと、同じページを指すか。並びが本文で初めて出る段の順（注のリンクは注の印のある段に置く）か、各行の ¶ の印がその段か。一覧は題の言い方を選ぶので手で書く。#175 で訳を足すたびに本文にだけリンクして、15 本が一覧から漏れていた | 新しく書いた（`pd/scripts/cited-translations-check.py`・2026-11-25・付箋 i20261125055644z8c） |
-| 規約：芯と CLAUDE.md の字数の上限 | 毎回読む芯 `docs/rules/core.md` が 12,000 字まで、`CLAUDE.md` が 4,000 字まで（空白・改行も数える）。超えたら、足す前に削る。前の、正本から作る芯（`stance-core.md`・`corrections-core.md`）と一致の検査（`rules-core.py`）は、芯を手で書く形に替えたので 2026-12-16 に外した。試しは、芯に字を足して上限を超えさせると落ちるかで見た | 新しく書いた（`scripts/check-core-size.py`・規約の見直しの手順 4・5・2026-12-16） |
-| pd：読み物の版番号 | Love駆動開発と心理的安全性とはの題の隣の版（1.xxx）が、正本とテンプレートに触れた commit の数と合うか（`pd/scripts/reader_version.py`）。1.500 に届いたら、2.x にするかを pjdhiro に諮る知らせを出す（2026-11-13） | 新しく足した |
+| 規約：芯と CLAUDE.md の字数の上限 | 毎回読む芯 `docs/rules/core.md` が 9,500 字まで（要約のあとに hook が全文を入れ直せる長さ・2026-12-22）、`CLAUDE.md` が 4,000 字まで（空白・改行も数える）。超えたら、足す前に削る。前の、正本から作る芯（`stance-core.md`・`corrections-core.md`）と一致の検査（`rules-core.py`）は、芯を手で書く形に替えたので 2026-12-16 に外した。試しは、芯に字を足して上限を超えさせると落ちるかで見た | 新しく書いた（`scripts/check-core-size.py`・規約の見直しの手順 4・5・2026-12-16） |
+| pd：読み物の版番号 | Love駆動開発と心理的安全性とはの題の隣の版（1.xxx）が、正本とテンプレートに触れた commit の数と合うか（`pd/scripts/reader_version.py`）。1.500 に届いたら、2.x にするかを pjdhiro に諮る知らせを出す（2026-11-13）。レビューの台帳 `pd/content/reviews.json` の commit が、今の枝（HEAD）の履歴にあるかも見る。載せ直しで番号が変わる前の commit は手元にだけ残り、GitHub の Check で落ちるため（2026-12-22） | 新しく足した |
 | pd：引用カードの前の文脈 | 対話の形の読み物（いまは Love駆動開発の正本 md）で、pjdhiro の発言の引用カードの直前（空行を除く）が、見出し・畳みの題・組む道具の印（`<!--OPEN-->` など）になっていない。発言の前に、なぜその発言が出たのかが分かる文を置く（`docs/rules/writing.md` §5 の 10）。直前に文があっても唐突なことはあるので、通して読む確かめは残る | 新しく書いた（`scripts/check-quote-context.mjs`・型 R の繰り返し・2026-11-10・#96） |
 | pd：pjdhiro の言葉の出どころの印の書き方 | md の `<!--出どころ:…-->` が、決まった三つの形（付箋の id・発言の日付・decisions の決めた日）のどれか。新しく足したカードと「pjdhiro は〜と見ています」に印が無いのを止めるのは `.githooks/pre-commit`（差分で見る。前からあるものは止めない）。印は読み物の組み立てで消え、公開の HTML に出ない | 新しく書いた（`scripts/check-voice-source.py`・型 H・2026-12-10） |
 | pd：wiki の孤立ページ・不在の出典・旧用語 | 公開する wiki の孤立ページ・出典のパス・使わなくなった用語。`--check` で報告を書き換えずに見る | project-design の `wiki-lint` |
@@ -51,11 +51,11 @@
 
 公開してよいかの点検（`docs/PUBLISH-CHECK.md`・`scripts/publish-check.sh`）は、commit のときに `.githooks/pre-commit` が、commit しようとしている分だけを回す。repo の全部（`--all`）は、`.github/workflows/check.yml` が develop と main で回す。手元だけの語の一覧は git に無いので、そこで回るのは形の点検だけ（手元のパス・鍵・メール・共有のリンク・書庫の中のファイルの名前）。語の点検を全部に回すのは、手元で `scripts/publish-check.sh --all`（8 秒ほど）。形のうち `~/` のパス・一時置き場のパスは、通す一覧（`.publish-check-allow`）で、確かめて通したもの（ok）と判断待ち（wait）を持つ。共有のリンクは、公開の repo に置いてよいかを pjdhiro が決めるまで、止めずに数とファイルを知らせる（2026-11-10・#111）。手元の `--all` は、書庫 1 本（中に非公開の repo の発言の置き場の名前）が判断待ちで、いまは落ちる。
 
-### 画面で確かめる：確かめ用サーバー・3001 と `pd/src/page-check.js`
+### 画面で確かめる：確かめ用 URL・3001 と `pd/src/page-check.js`
 
-直したら、その worktree の確かめ用サーバーをアプリのブラウザで開いて見る。日英は `?lang=en` を付けて、スマートフォンは幅を変えて、開き直す。コンソールのエラーも見る。
+直したら、その worktree の確かめ用 URL をアプリのブラウザで開いて見る。日英は `?lang=en` を付けて、スマートフォンは幅を変えて、開き直す。コンソールのエラーも見る。
 
-wiki（Quartz）を手元で組むと、サンドボックスの中では画像の生成（フォントの取得）で止まる。worktree に `pd/quartz/node_modules` が無ければ、確かめ用サーバーは /wiki/ を組まない。wiki の確かめは、取り込んだあとに 3001 で行う（launchd が `pd/wiki/` の変化で組み直す）（2026-11-10・#111 の wiki の直しのセッション）。
+wiki（Quartz）を手元で組むと、サンドボックスの中では画像の生成（フォントの取得）で止まる。worktree の確かめ用 URL では /wiki/ を組まない。wiki の確かめは、取り込んだあとに 3001 で行う（launchd が `pd/wiki/` の変化で組み直す）（2026-11-10・#111 の wiki の直しのセッション）。
 
 欠損駆動思考（`/ks/`）と意識とは（`/as/`）のトップページは、開いたまま次を回すと、部品・言葉・リンク・横のはみ出しを機械で見られる。見た目の良し悪しは見ない。
 
@@ -67,7 +67,9 @@ const { run } = await import('../src/page-check.js'); await run();
 
 ### 作る・直すたびの点検の表：`.claude/skills/public-page-review/SKILL.md`
 
-公開ページを作る・直すたびに、commit の前と main に送る前に通す表。これまで公開ページで起きた誤り（fix の commit・#111 の束）から項目を取り、各行に起きた commit を添えてある。直しや指摘があったら同じ作業で行を足し、二度目の誤りは機械の検査へ移す。履歴をどこまで読んだかもスキルに書いてある（2026-11-10）。公開ページを含む commit は、`.githooks/pre-commit` が、表を通した印（`bash scripts/public-page-review.sh --done`。今の index の tree の番号と時刻）が無ければ止める。
+項目は `docs/rules/page-review/` に、触ったものごとに分けて置き、当たる所だけを読む（2026-12-24）。`public-page-review.sh` は、直し残しの知らせ（`scripts/check-leftovers.py`）も出す：外した題・副題・章題がほかのページや正本に残っていないか、章題か中身が大きく変わったのに LLM 向けの所が前のままでないか。止めない。12-16〜12-24 の読み物に触る commit 727 のうち、鳴ったのは 71。main へ送る前の `publish-main.sh` も同じ道具で表を出す。試し：`bash scripts/test-check-leftovers.sh`。
+
+公開ページを作る・直すたびに、commit の前と main に送る前に通す表。これまで公開ページで起きた誤り（fix の commit・#111 の束）から項目を取った。起きた commit と経緯は `docs/rules/records/public-page-review-history.md` に、項目の番号で置く。直しや指摘があったら同じ作業で行を足し（規約の見直しのあいだは INBOX へ）、二度目の誤りは機械の検査へ移す。履歴をどこまで読んだかもスキルに書いてある（2026-11-10）。公開ページを含む commit は、`.githooks/pre-commit` が、表を通した印（`bash scripts/public-page-review.sh --done`。今の index の tree の番号と時刻）が無ければ止める。
 
 ### 念入りなレビュー：`docs/rules/review.md`
 
@@ -98,7 +100,7 @@ const { run } = await import('../src/page-check.js'); await run();
 - hook・settings・`scripts/check.sh` は、Claude が Edit で書き換えられない（settings の deny・2026-12-18）。直すときは pjdhiro が deny を外す。
 - `.claude/hooks/content-compile.sh`：公開ページが読む Markdown を書き換えたら、wiki のリンク入りの版を作り直す。pd・cs・ks・as の正本を直したら、それを出典にする wiki のページを Claude に知らせる（`pd/scripts/wiki-stale-check.mjs`・2026-11-10）。知らされたページは、その作業では作り直さず、週に一度まとめて作り直す（`.claude/skills/wiki-compile/SKILL.md`「週の作り直し」・2026-11-24）。hook は本体の checkout（`~/dev/pd/project-design-theory`）の版が動く。worktree で hook を直したときは、develop に取り込んでから効く（2026-11-10 に確かめた）。
 - wiki の週の作り直し：週に一度、週のまとめのレビューの司令塔が `node pd/scripts/wiki-stale-check.mjs --weekly --log <記録の名前>` を走らせ（並べた分に、本体の `.cache/wiki-order.json` で出した印を付け、24 時間のうちにほかのセッションが同じものを出さない。#130）、古いページと、出典ノートがあるのに出典ページが無い原典があれば、別のセッションに作り直しを出す（`.claude/skills/wiki-compile/SKILL.md`「週の作り直し」）。古いページは、出典が `compiled` 日より後に変わったものと、同じ日にページの最後の commit より後に変わったもの（2026-11-11 から。`compiled` が日付だけで、作り直したあとの同じ日の直しを拾えなかった）。週のあいだは、`.claude/hooks/wiki-session-start.sh`（SessionStart）と `scripts/session-digest.sh` の終わりが古いページの数を一行で出す（2026-11-24 に決めた。2026-11-10 から 11-24 までは、区切るたびに出していた）。
-- launchd（`com.uminomae.project-design-theory`）：本体の checkout を `scripts/serve.sh` で 3001 に常駐させる（取り込み済みの全体を見る所）。worktree の確かめ用サーバーは `.claude/launch.json` の `site` で、3010 から空き番号を取る。fswatch があれば、`pd/wiki/` が変わると wiki を組み直す（今までの `wiki-build.sh` の役目）。
+- launchd（`com.uminomae.project-design-theory`）：本体の checkout を `scripts/serve.sh` で 3001 に常駐させる（取り込み済みの全体を見る所）。worktree も、同じ 3001 が `/w/<worktree のフォルダー名>/` で配る（2026-12-24）。fswatch があれば、`pd/wiki/` が変わると wiki を組み直す（今までの `wiki-build.sh` の役目）。
 - GitHub Actions：`check.yml`（上の検査）と `pages.yml`（公開）。
 - 定期実行（launchd の定期・routine・scheduled task）は置いていない。
 

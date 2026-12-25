@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/ldd-concept-en.html directly.
+  Source: knowledge/research/love-driven-dev/READER-ldd-concept-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of ldd-concept.html (translated by Claude, 2026-12-23). Under construction, noindex. When the Japanese page changes, change this page in the same piece of work.
+    When it is opened to search, change noindex, pd-page-status, creativeWorkStatus, the shelf label and llms together (docs/rules/writing.md §6-7). src/reader-flow.js sends the old anchors of love-driven-dev-en.html here
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: ldd-concept.html, "Love駆動開発の定義") of the concept page that explains the term Love-Driven Development. Its chapters were moved out of "What I Want to Call Love-Driven Development β" (https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html).
+  Love-Driven Development is pjdhiro's naive first-hand theory: it looks one step further back for why goals, motivation and visions arise, and tries to analyze the phenomena happening there and to cope with them. What moves them is placed, provisionally, as what pjdhiro wants to call Love.
+  It does not take the form of a procedure; pjdhiro answers that it is "both an analysis of the phenomenon and a way of dealing with it". Three questions are not yet settled: what the name points to, whether the driving source is what pjdhiro wants to call Love or the gap between it and oneself, and whether there are cases where the driving source is not Love (Open questions).
+  Chapters, in the order of a concept page: where the term came from; why it was cut out; is it the name of a method; fine points in its shadow (structure, viewpoint, principle, process; the four explorations); the provisional definition; checking and fixing, and self-renewal; seeing the whole by seeing the here and now (growth rings); open questions; how the page was made; sources. The five stages of creation, how the term may be received at different stages of development, and the definition that bundles what pjdhiro wants to call Love with the lack are under construction.
+  The chapters are open from the start, but the "More" folds are inside closed details elements. Sources are in the last chapter. Read the surrounding context on the original page.
+  pjdhiro's words are quoted as "pjdhiro's view / question (translated by Claude)".
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-view">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="own-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="pjdhiro：Love駆動開発の読み物を目次と部品に分けるときに、Love駆動開発という語をこのサイトでの意味で説明する概念ページとして立てた（四つのメタデータは pjdhiro が決めた。2026-12-20）">
+    <title>Definition of Love-Driven Development — What it sees as the driving source, and what the name points to | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/ldd-concept.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="What is Love-Driven Development? It is pjdhiro's naive first-hand theory: it looks one step further back for why goals, motivation and visions arise, and tries to analyze the phenomena happening there and to cope with them. What moves them is placed, provisionally, as what pjdhiro wants to call Love. This page looks at where the term came from and why it was cut out, how it differs from the names of methods such as test-driven development, a provisional definition, and two sides of it: the stages of checking and fixing, and growth rings. English edition, translated by Claude (under construction).">
+    <meta property="og:title" content="Definition of Love-Driven Development — What it sees as the driving source, and what the name points to">
+    <meta property="og:description" content="What is Love-Driven Development? It is pjdhiro's naive first-hand theory: it looks one step further back for why goals, motivation and visions arise, and tries to analyze the phenomena happening there and to cope with them. What moves them is placed, provisionally, as what pjdhiro wants to call Love. This page looks at where the term came from and why it was cut out, how it differs from the names of methods such as test-driven development, a provisional definition, and two sides of it: the stages of checking and fixing, and growth rings. English edition, translated by Claude (under construction).">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/love-driven-dev-dark.jpg">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Definition of Love-Driven Development — What it sees as the driving source, and what the name points to">
+    <meta name="twitter:description" content="What is Love-Driven Development? It is pjdhiro's naive first-hand theory: it looks one step further back for why goals, motivation and visions arise, and tries to analyze the phenomena happening there and to cope with them. What moves them is placed, provisionally, as what pjdhiro wants to call Love. This page looks at where the term came from and why it was cut out, how it differs from the names of methods such as test-driven development, a provisional definition, and two sides of it: the stages of checking and fixing, and growth rings. English edition, translated by Claude (under construction).">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2026-12-23">
+    <meta property="article:modified_time" content="2026-12-23">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Project Design", "item": "https://uminomae.github.io/project-design-theory/"},
+            {"@type": "ListItem", "position": 2, "name": "What I Want to Call Love-Driven Development β", "item": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html"},
+            {"@type": "ListItem", "position": 3, "name": "Definition of Love-Driven Development", "item": "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html"}
+          ]
+        },
+        {
+          "@type": "Article",
+          "headline": "Definition of Love-Driven Development — What it sees as the driving source, and what the name points to",
+          "description": "What is Love-Driven Development? It is pjdhiro's naive first-hand theory: it looks one step further back for why goals, motivation and visions arise, and tries to analyze the phenomena happening there and to cope with them. What moves them is placed, provisionally, as what pjdhiro wants to call Love. This page looks at where the term came from and why it was cut out, how it differs from the names of methods such as test-driven development, a provisional definition, and two sides of it: the stages of checking and fixing, and growth rings. English edition, translated by Claude (under construction).",
+          "keywords": "Love-Driven Development, what is Love-Driven Development, driving source, X-driven development, test-driven development, self-renewal, psychological safety, project design",
+          "url": "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "Love-Driven Development", "alternateName": "Love駆動開発", "description": "Love-Driven Development is pjdhiro's naive first-hand theory: it looks one step further back for why goals, motivation and visions arise, and tries to analyze the phenomena happening there and to cope with them. What moves them is placed, provisionally, as what pjdhiro wants to call Love.", "url": "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "en",
+          "datePublished": "2026-12-23",
+          "dateModified": "2026-12-23",
+          "creativeWorkStatus": "Draft",
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "The person who gave Love-Driven Development its name; the view behind the definition for now"},
+          "isPartOf": {"@type": "Article", "headline": "What I Want to Call Love-Driven Development β", "url": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html"
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="ldd-concept.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="ldd-concept-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: ldd-concept.html, "Love駆動開発の定義") of the concept page that explains the term Love-Driven Development. Its chapters were moved out of "What I Want to Call Love-Driven Development β" (https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html). Love-Driven Development is pjdhiro's naive first-hand theory: it looks one step further back for why goals, motivation and visions arise, and tries to analyze the phenomena happening there and to cope with them. What moves them is placed, provisionally, as what pjdhiro wants to call Love. It does not take the form of a procedure; pjdhiro answers that it is "both an analysis of the phenomenon and a way of dealing with it". Three questions are not yet settled: what the name points to, whether the driving source is what pjdhiro wants to call Love or the gap between it and oneself, and whether there are cases where the driving source is not Love (Open questions). Chapters, in the order of a concept page: where the term came from; why it was cut out; is it the name of a method; fine points in its shadow (structure, viewpoint, principle, process; the four explorations); the provisional definition; checking and fixing, and self-renewal; seeing the whole by seeing the here and now (growth rings); open questions; how the page was made; sources. The five stages of creation, how the term may be received at different stages of development, and the definition that bundles what pjdhiro wants to call Love with the lack are under construction. Read the surrounding context on the original page. Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched and written by an AI (Claude Opus 5.6), and translated from the Japanese original by Claude.</b> Last updated: 2026-12-23<br>
+                Last review: none yet for this English edition.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/love-driven-dev/READER-ldd-concept-en.md">the English manuscript on GitHub</a><br>
+                Note: <b>translated by Claude on 2026-12-23 from the Japanese version 1.024.</b> The original is <a href="ldd-concept.html" hreflang="ja" lang="ja">in Japanese</a>. The bundled definition, the five stages of creation and how the term may be received at different stages of development are under construction.
+            </div>
+            <header class="reader-hero">
+                <h1>Definition of Love-Driven Development</h1>
+                <p class="reader-subtitle">What it sees as the driving source, and what the name points to</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="ldc-gist"><span class="reader-lead__label">In short</span>
+<p>This page explains the concept of Love-Driven Development. Claude has put together pjdhiro's view and checked it against sources.</p>
+<p>Question: What does Love-Driven Development look at in a project, and what does it try to do?</p>
+<p>Answer for now: It is pjdhiro's naive first-hand theory. It looks one step further back for why goals, motivation and visions arise, and tries to analyze the phenomena happening there and to cope with them.</p>
+<p>Outline: The page starts from where the name came from and why the term was cut out, and goes on to how it differs from the names of methods, the fine points beneath the name, a provisional definition, and two sides of it: the stages of checking and fixing, and growth rings.</p>
+</div>
+
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>It happens that a person decides their own purpose, is full of motivation, and still ends up somewhere entirely different. How does Love-Driven Development try to approach what was moving that person?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>Love-Driven Development is pjdhiro's naive first-hand theory: it looks one step further back for why goals, motivation and visions arise, and tries to analyze the phenomena happening there and to cope with them. What moves them is placed, provisionally, as what pjdhiro wants to call Love.</p>
+<p>It does not take the form of a procedure. Three questions, including what the name points to, are not yet settled (the chapter "<a href="#ldc-open">Open questions</a>").</p>
+</div>
+
+<details class="acc"><summary>Key points — definition, this page's viewpoint, conditions where it works</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Item">This page's provisional definition</td>
+<td data-label="Content">pjdhiro's naive first-hand theory, which looks one step further back for why goals, motivation and visions arise, and tries to analyze the phenomena happening there and to cope with them. What moves them is placed, provisionally, as what pjdhiro wants to call Love</td>
+</tr>
+<tr>
+<td data-label="Item">This page's viewpoint</td>
+<td data-label="Content">Looking at a project from one step further back: why do goals and motivation arise at all?</td>
+</tr>
+<tr>
+<td data-label="Item">Conditions where it works</td>
+<td data-label="Content">🚧 Under construction</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="where-did-the-term-love-driven-development-come-from" open><summary><h2 class="sec-h2">Where did the term Love-Driven Development come from?</h2></summary><div class="secbody">
+
+
+<p>The name Love-Driven Development was given afterward to events encountered again and again. The name came first, and what it is that pjdhiro wants to call by that name has been explored since then.</p>
+<p><a id="ldd-name"></a>As pjdhiro remembers it, pjdhiro was calling it "Love駆動開発" (Love-Driven Development) to friends around 2022–2023. Writing it in blogs and posts came after that: it appeared as "LOVE駆動開発" (LOVE-driven development) in the tags of a post in May 2025, and became "Love駆動開発" in February 2026.</p>
+<p>The term has the same form as "X-driven development", the names of software development methods. How it differs from the names of methods is in the chapter "<a href="#ldd-development-name">Is Love-Driven Development the name of a method?</a>".</p>
+</div></details><details class="sec" id="why-was-the-term-love-driven-development-cut-out" open><summary><h2 class="sec-h2">Why was the term Love-Driven Development cut out?</h2></summary><div class="secbody">
+
+
+<p>Management studies has seen markets, goals, motivation and the entrepreneur's mind as what moves a project (this page calls it the driving source; see "<a href="ldd-drivers-en.html#ldd-management">What has management studies seen as the driving source?</a>"). What has been overlooked in that way of grouping?</p>
+<blockquote class="reader-callout reader-request">
+<p><a id="ldd-what"></a><strong>pjdhiro's view (translated by Claude):</strong> Until now, the concepts of a project have been grouped in ways like moving people by goals (management by objectives), by their motivation (motivation theory), or by a vision (vision-led management). I think I went one step further and looked for why those arise.</p>
+</blockquote>
+<p>Among these groupings so far, the view of moving people by goals puts weight on setting goals and on the people who have taken them on checking their progress as they go. The view of moving people by motivation puts weight on people's motivation and on the conditions that nurture or undermine it. The two are different views, but both look at how purpose and motivation set the direction in which people go. Yet it happens that a person decides their own purpose, is full of motivation, and still ends up somewhere entirely different.</p>
+<p>When he was young, Vincent van Gogh believed he was called to preach, and became an evangelist in the Borinage, a coal-mining region of Belgium. He was so devoted that he stayed up through the night beside the sick and injured, and gave away most of his clothes to others. Even so, after a trial period, the church did not keep him on as an evangelist. The reason was that he lacked the ability to speak in front of people. In a letter to his brother after losing the post, Van Gogh wrote, as the thought of someone who wants to work but is kept from working, "there is something inside me, what can it be!" (translated by Claude), and went on to say that he himself could be seen as such a person. In a letter three months later, he wrote that since he had picked up the pencil he had put aside and decided to return to drawing, everything seemed to have changed. From here, Van Gogh went on drawing and painting.</p>
+<p>Both the purpose and the motivation were real. Even so, what moved Van Gogh seems to lie further behind purpose and motivation, something that even he could only call "something".</p>
+<p>Love-Driven Development is a term for looking at this "something", further behind purpose and motivation.</p>
+<details class="pd-column"><summary>When someone else decides the purpose</summary>
+
+<p>It is sometimes thought that if someone else decides the purpose, people will move toward it. Child-rearing in which parents decide the path their child will take is one example. Charles Darwin's father had his son study medicine in Edinburgh to make him a doctor, and when he learned that it did not suit him, proposed that he become a clergyman. Darwin liked the thought of being a country clergyman, but had scruples about declaring his belief in all the dogmas of the Church of England, so he asked for time to consider, and then went on to Cambridge. In his autobiography, Darwin wrote that, except for Hope's lectures on chemistry, the medical lectures were intolerably dull, and also that his father scolded him for caring about nothing but shooting, dogs and rat-catching. What absorbed him at Cambridge was collecting beetles. He wrote that once, holding a rare beetle in each hand, he saw a third, new kind, and not wanting to lose it, put the one in his right hand into his mouth. The path to becoming a clergyman, Darwin wrote, died a natural death when he sailed on the Beagle as a naturalist after graduating. His father decided the path, but what absorbed Darwin was collecting beetles.</p>
+</details>
+
+<h3 id="what-begins-to-move-before-a-vision-is-put-into-words">What begins to move before a vision is put into words</h3>
+<p><a id="ldc-before"></a>The "something" that moved Van Gogh seems to have been at work before it was put into words. About the results of design and vision, pjdhiro, too, feels the following.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's experience (translated by Claude):</strong> …It seems as if I am trying to make it, but it is born as if the field were swirling into a vortex. I feel so many driving sources that I cannot tell whether it is me or the environment. Is it causation? Is it correlation?</p>
+</blockquote>
+<p>Looking back, it seems as though something had begun to move before the vision was put into words. pjdhiro sees this feeling of dots connecting within one person as close to what Steve Jobs talked about in a <a href="https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says">Stanford commencement speech</a> (2005). After dropping out of college, he sat in on a calligraphy class because he found it interesting, with no prospect of it ever being useful, and ten years later it became the beautiful typography of the first Macintosh. Jobs said that you cannot connect the dots looking forward; you can only connect them looking backward.</p>
+<details class="acc"><summary>More — some forms of the movement before a vision</summary>
+
+<p>The movement before a vision is put into words takes several forms. Within one person, dots may connect afterward, as if preparation had already begun. Often the field itself is fluctuating, as with social movements and trends, and people start to move riding that fluctuation, or sometimes betting against it. People being drawn together and something beginning is one case among these.</p>
+</details>
+
+<details class="acc"><summary>More — the path management studies has written, and what is not yet known</summary>
+
+<p>Management studies and project management have described in detail the path that follows once a vision has been put into words: set the purpose, make a plan, gather people and resources, check progress and correct course. Such descriptions work as they are in many situations. Which way of thinking has treated what as the driving source is listed in "<a href="ldd-drivers-en.html#ldd-management">What has management studies seen as the driving source?</a>".</p>
+<p>Love-Driven Development asks about the 5W1H of the vision itself: why it arises, and where, in whom, when, from what and how. Whether business opportunities are discovered or created is still debated in entrepreneurship research (in 2000 Shane and Venkataraman framed the field around the discovery, evaluation and exploitation of opportunities, and in 2007 Alvarez and Barney set side by side two views, discovery and creation).</p>
+<p>Looking back, many people have experienced dots connecting before a vision, as if preparation had already begun, or being moved by fluctuations in the field. What Love-Driven Development tries to see is something like a law that works on people, beyond their control, behind such things happening. For now it approaches the "why" of this from the angle of the driving source.</p>
+<details class="acc"><summary>Sources</summary>
+
+
+
+<p>Sources: <a href="https://doi.org/10.5465/amr.2000.2791611">Shane &amp; Venkataraman (2000)</a> "The promise of entrepreneurship as a field of research", <em>Academy of Management Review</em> 25(1):217 (full text checked against <a href="https://indico.ph.liv.ac.uk/event/1424/sessions/1150/attachments/3345/4673/Shane%20and%20Venkataraman-PromiseEntrepreneurshipField-2000.pdf">a copy of the journal pages on a University of Liverpool server</a>; definition of the field p.218) / <a href="https://doi.org/10.1002/sej.4">Alvarez &amp; Barney (2007)</a> "Discovery and creation: alternative theories of entrepreneurial action", <em>Strategic Entrepreneurship Journal</em> 1(1–2):11 (full text checked against <a href="https://effectuation.org/hubfs/Journal%20Articles/2017/05/Alvarez_et_al-2007-Strategic_Entrepreneurship_Journal.pdf">a copy of the journal pages on the site of the research group effectuation.org</a>; discovery theory and creation theory p.11).</p>
+</details>
+
+</details>
+
+<details class="pd-column" id="ldd-dots"><summary><span>Dots connect looking backward<span class="pd-column__sub">Steve Jobs's speech</span></span></summary>
+
+<p>To the dots that connect looking backward, pjdhiro adds the following image.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's image (translated by Claude):</strong> Heading toward the North Star, circling around it — that is one image of what I want to call Love.</p>
+</blockquote>
+</details>
+
+</div></details><details class="sec" id="is-love-driven-development-the-name-of-a-method" open><summary><h2 class="sec-h2">Is Love-Driven Development the name of a method?</h2></summary><div class="secbody">
+
+
+<p><a id="ldd-development-name"></a>It is a term for looking at that "something", and yet the name has the same form as the names of development methods. A name of the form "X-driven development" is usually the name of a development method, such as test-driven development. Then is Love-Driven Development also the name of a way of doing things?</p>
+<p>Love-Driven Development calls the "something" of the previous chapter what I want to call Love, and sees people as being inside it (the chapter "<a href="#ldd-definition">How Love-Driven Development is provisionally defined</a>"). The "driven" in a method's name says what the developer places first and proceeds from (in test-driven development, the tests are written before the program itself). Then do people place what they want to call Love first? pjdhiro says this.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> You can't consciously, actively place it first, but sometimes it has already been placed first unconsciously, and from others' point of view, that is the person's own doing.</p>
+</blockquote>
+<p>Procedures are written on the premise that the person moving things can manipulate the other, so Love-Driven Development does not take the form of a procedure. Even so, people do not do nothing. Where not everything can be controlled, people deal with what is happening and with what may happen. What Love-Driven Development tries to write is the structure and process of that phenomenon. To this question, pjdhiro answers that Love-Driven Development is "both an analysis of the phenomenon and a way of dealing with it" (on how pjdhiro chose the word dealing, see "<a href="ldd-development-en.html#ldd-taisho">Procedures, and the stance toward vision and planning</a>" in "How It Sees Development").</p>
+<p>This chapter saw that Love-Driven Development, though it has the same form as the names of methods, is not the name of a procedure, and points to both an analysis of the phenomenon and a way of dealing with it.</p>
+<details class="acc"><summary>More — names of methods, and the name Love-Driven Development</summary>
+
+<p>"X-driven" is a phrase often used in the names of software development methods.</p>
+<ul>
+<li>Test-driven development: test code is written before the body, and the body is written so as to pass those tests.</li>
+<li>Behaviour-driven development: the next most important behaviour the system does not yet have is written as a sentence, and the code is written to meet it (begun by North from around 2003, replacing the word "test" in test-driven development with "behaviour"; he wrote up its history in 2006).</li>
+<li>Domain-driven design: the domain the software deals with, such as a field of business, is analysed with people versed in it and made into a model, and its structure is carried over into the code.</li>
+</ul>
+<p>In each, development proceeds as if pulled along by tests, behaviour or the domain. The phrase "X-driven" can be read as saying that development does not proceed only by the developer's intent, but moves on pulled by X. Following this phrasing, the name Love-Driven Development would speak of development moving on as if pulled by what one wants to call Love.</p>
+</details>
+
+<details class="acc"><summary>More — Wilber's integral theory, and the process of development</summary>
+
+<p>As a theory close to the process of development, pjdhiro names the philosopher Wilber's integral theory.</p>
+<blockquote class="reader-callout reader-request">
+<p><a id="ldd-wilber"></a><strong>pjdhiro's view (translated by Claude):</strong> I think Wilber's integral theory is close too. The process of development. I don't remember the driving source</p>
+</blockquote>
+<p>In a 1997 paper, Wilber looked at consciousness and its development from four aspects: the inside of one person (intention), the outside of one person (behavior), the inside of a group (culture), and the outside of a group (society). Every aspect, Wilber writes, unfolds through a dozen or so stages. And he wrote that inner consciousness can continue a process of transcending while including the earlier stages.</p>
+<p>In excerpts from a book that he later put on the author's site, the same view is written moment by moment. The whole of the previous moment is handed to the present moment as something given. It exists before the present moment registers it. But it does not stay merely given. The present moment takes it up, includes and transcends it, and reworks it.</p>
+<p>Two places look close. One is pjdhiro's view in this chapter that "sometimes it has already been placed first unconsciously", alongside the point that the previous moment is given before one is aware of it. The other is that the inside and outside of one person and of a group unfold at the same time. This overlaps with Love-Driven Development seeing development as something that happens in one person, in a group of people, and in society ("Who" in <a href="ldd-development-en.html#ldd-development-scope">the table that lays out the breadth of development in six</a>).</p>
+<p>Wilber also writes of something corresponding to the driving source. In the excerpts, he gives it the name Eros, and restates it as a "tilt" or a "pull" toward greater depth, complexity, consciousness and care. Alongside Eros, which reaches up, he also writes of Agape, which embraces what came before and reaches down. The way of speaking of a tilt or a pull seems close, in the direction of its image, to the view that likens what I want to call Love to gravity ("<a href="love-driven-dev-en.html#ldd-well">What comes into view when Love is laid over gravity?</a>"). The pairing of Eros and Agape also sits next to the view in which Peirce wrote of evolution by love (<a href="love-driven-dev-en.html#ldd-agapasm">Peirce's agapasm</a>).</p>
+<p>There are also places that look different. Wilber gives Eros a direction toward greater depth, and lines up all the aspects and stages in one frame. Development as Love-Driven Development sees it searches assuming misses, includes going back, and does not place its direction as one ("<a href="ldd-development-en.html#ldd-development">How It Sees Development</a>").</p>
+<p>Then what do Eros and Agape correspond to in the words of Love-Driven Development? pjdhiro restates them this way.</p>
+<blockquote class="reader-callout reader-request">
+<p><a id="ldd-wilber-eros-agape"></a><strong>pjdhiro's view (translated by Claude):</strong> A feeling of seeking, and a feeling of embracing, right. A positive activeness, and an active passivity like acceptance. I treat both of those driving sources, while they stay vague, as what I want to call Love.</p>
+</blockquote>
+<p>If only the upward direction is seen as the driving source, the movement of the embracing side is placed outside the driving. If both are put into what I want to call Love, both seeking and moving forward and accepting can be read as movements within the same driving.</p>
+</details>
+
+</div></details><details class="sec" id="fine-points-in-the-shadow-of-love-driven-development" open><summary><h2 class="sec-h2">Fine points in the shadow of Love-Driven Development</h2></summary><div class="secbody">
+
+
+<p><a id="ldd-four-sides"></a>If it does not take the form of a procedure, what does the name Love-Driven Development point to in the first place? pjdhiro asks again this way.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's question (translated by Claude):</strong> Am I talking about the structure of a project, or a viewpoint for looking at projects, or the principle of why projects are born and move, or a design process?</p>
+</blockquote>
+<p><a id="ldd-four"></a>Over this year, pjdhiro has continued "<a href="https://uminomae.github.io/project-design-theory/cs/">What Is Creation</a>", "<a href="https://uminomae.github.io/project-design-theory/as/">What Is Consciousness</a>" and "<a href="https://uminomae.github.io/project-design-theory/ks/">Kesson-Driven Thinking</a>", and the reader "<a href="gravity-love.html">Isn't Love like gravity?</a>" (in Japanese). Each is an exploration that has described, from a different side, how the things being moved move. It is the same way of writing as the way gravity has been described by how the things it moves move (the fold below, "gravity has been described by the things it moves"). These are called the <strong>four explorations</strong>.</p>
+<p>Placed side by side, the four explorations do not fit into any single one of these. The driving source is close to the principle of why things are born and move. <a href="gravity-well.html">The gravity well</a> (in Japanese; a picture of a gravitational field drawn as a hollow around a mass) is close to a structure, of what is where. <a href="ldd-creation-en.html#ldd-vortex">Field → wave → edge → vortex → bundle</a> (the five stages of creation set out in "What Is Creation") is close to a process, of how things proceed. <a href="love-driven-dev-en.html#ldd-shikan">The work of dividing oneself</a> (observing one's own feelings and thoughts as objects through metacognition) is close to a viewpoint, of where one looks from.</p>
+<p>They can be read as the same single thing seen from different sides: explorations that have touched, from different sides, something invisible that moves before a vision, and that keeps moving beneath it after it is put into words.</p>
+<details class="acc"><summary>More — how to point to something that cannot be seen</summary>
+
+<p>Answering "It is Love" conveys almost nothing. What lies before a vision cannot be observed directly. The word love, too, is easily read through its easily recognized aspects, such as romance and liking.</p>
+<p><a id="ldd-overlap"></a>So the view of Love-Driven Development writes the way physics has written about gravity. It piles up phenomena that are moved by what I want to call Love, and the words that have described them. Each one, like a circle, encloses a certain range. When many circles are laid over one another, the overlap common to all of them remains: in a Venn diagram, the AND of all the circles. That overlap shows where what I want to call Love is.</p>
+</details>
+
+<details class="pd-column"><summary>The finger pointing at the moon</summary>
+
+<p><a id="ldd-finger"></a>pjdhiro thinks that the more clearly something is expressed, the more it is misunderstood one-sidedly. As in the Buddhist parable of the finger pointing at the moon (the finger pointing at the moon is not the moon itself; <em>Śūraṅgama Sūtra</em> fascicle 2, <em>Dà zhìdù lùn</em> fascicle 9), the words and hypotheses of Love-Driven Development are not what I want to call Love itself, but fingers pointing at it.</p>
+</details>
+
+<details class="acc"><summary>More — gravity has been described by the things it moves</summary>
+
+<p><a id="ldd-gravity-written"></a>There is a precedent for describing what cannot be seen: physics. No one has seen gravity itself. Even so, it has been inferred that a falling apple and the orbiting moon follow the same law, and, from how the glowing gas on the outskirts of galaxies rotates, that there is mass not visible in light. Gravity has been described by how the things it moves move. In the image of a black hole (published in 2019), the center itself does not appear either. What appears is a dark shadow and the ring of light that rims it. Where the center is can be told from the surrounding light.</p>
+</details>
+
+</div></details><details class="sec" id="how-love-driven-development-is-provisionally-defined" open><summary><h2 class="sec-h2">How Love-Driven Development is provisionally defined</h2></summary><div class="secbody">
+
+
+<p><a id="ldd-definition"></a>Then what is Love-Driven Development? The chapters so far saw that the term was cut out to look at a "something" behind purpose and motivation, that it does not take the form of a procedure, and that it does not fit into any single one of structure, viewpoint, principle and process.</p>
+<p><a id="ldd-answer"></a><strong>Love-Driven Development is pjdhiro's naive first-hand theory: it looks one step further back for why goals, motivation and visions arise, and tries to analyze the phenomena happening there and to cope with them. What moves them is placed, provisionally, as what pjdhiro wants to call Love.</strong></p>
+<p>Love-Driven Development does not limit Love to romantic love, and for now places it in two aspects: the aspect of a force by which people and things feel drawn, and the aspect of a property of the field that people are in. pjdhiro sees both as right, and each as one aspect, like what each of the people who touched the elephant said in <a href="ldd-drivers-en.html#ldd-blind-elephant">the parable of the blind men and the elephant</a> (people who cannot see touch different parts of an elephant, and each says it is a different creature). The driving sources management studies has looked at were things of a size people can see with their eyes and talk about in words, like markets, goals, motivation and the entrepreneur's mind. What I want to call Love is what moves those from behind them.</p>
+<details class="acc"><summary>More — what moves behind, before a vision is put into words</summary>
+
+<p>Something begins to be born while there is not yet a vision put into words or a shared intention. Within one person, in a group of people, and in the flow of society, such movements happen before a vision is put into words.</p>
+<p>The chapter "<a href="ldd-love-en.html#ldd-love-faces">What aspects does what I want to call Love have?</a>" of "What I Want to Call Love" looks at these two aspects alongside other aspects.</p>
+</details>
+
+<p>"<a href="love-driven-dev-en.html#ldd-development-answer">The answer of the second half</a>" of the original reader places it this way: what moves the whole of what is called development may be the gap, the lack, between what I want to call Love and oneself.</p>
+<p>This definition does not settle what the name Love-Driven Development points to. About what has been looked for, pjdhiro puts it as follows.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> Maybe I was looking for two things: the "method" of decision-making and judgment, and a source like truth (or the driving source of that existence).</p>
+</blockquote>
+<p>🚧 Under construction: a definition that bundles what I want to call Love and the gap between it and oneself (the lack) into one will be written. The questions not yet settled are listed in the chapter "<a href="#ldc-open">Open questions</a>".</p>
+</div></details><details class="sec" id="checking-and-fixing-and-self-renewal" open><summary><h2 class="sec-h2">Checking and fixing, and self-renewal</h2></summary><div class="secbody">
+
+
+<p><a id="ldd-debug"></a>Even without the form of a procedure, there are things people do within development. The work of development has stages of checking and fixing what was made, such as testing, debugging and refactoring. These can look like unglamorous work for maintaining quality, and seem separate from creation, which produces something new. What are the stages of checking and fixing for?</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> Debugging and refactoring may also exist for creation. At least in the sense of self-renewal. I think it gains something like mental strength that doesn't let others manipulate your life and doesn't create hesitation in your thinking. It doesn't mean not listening to others. It's for taking them as reference and including them.</p>
+</blockquote>
+<p>In this view, the stages of checking and fixing are directed not only at what was made but also at the person making it. Rechecking one's own knowledge and experience, and continuing to be oneself while rearranging what is inside, is self-renewal. It could also be called the creation of the self.</p>
+<p>What gets fixed is the gaps in the mind through which manipulative others get in, something like an individual's security holes.</p>
+<p>pjdhiro sees this something like mental strength as the power to provide psychological safety to the field. Psychological safety is something shared in the field, and the power to provide it to the field lies within each person. pjdhiro sees these two as compatible (<a href="psychological-safety-en.html">What is psychological safety?</a>). It can be read that an individual's power connects to the psychological safety of the field in this direction: when there is someone who does not break down on receiving outside voices, the other people in that field also find it easier to speak up.</p>
+<p>Then what kind of state is not breaking down while receiving outside voices?</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> Keeping the general-purpose module called me open so that it accepts any input, and because of that my behavior gets busy with error handling — something like conditional branches grows for processing that fast, without bugs.</p>
+</blockquote>
+<p>If you narrow the input, what does not fit is rejected at the entrance, and processing becomes easier. In exchange, what can be received becomes narrow. If you keep the input open, what does not fit also comes in, so the work of handling it after receiving increases. Errors can also be read as material from which the way of handling grows, within the stages of checking and fixing. The patterns by which the mind protects itself ("<a href="love-driven-dev-en.html#ldd-defense">The mind has mechanisms to protect itself</a>") can also be read as being rearranged in this way.</p>
+<p>This chapter saw that the stages of checking and fixing are directed not only at what was made but also at the person making it.</p>
+<details class="acc"><summary>More — is creation born in unglamorous stages?</summary>
+
+<p>In a climate that demands new, ambitious and creative things, where is creation born?</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> Doing something creative may not only be having AI make something in a creative atmosphere. It may not be sparkly. It may be born in the unglamorous stages of testing, quality control and debugging. Like gears spinning round and round with inverse elements.</p>
+</blockquote>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> To do ambitious, creative things, I keep debugging. Myself. Like refactoring, like code aiming for consistent behavior of "the app called 'me'". Test-driven development too. You could also say it raises security. So nothing intrudes. So it doesn't get hacked. Reality, that is.</p>
+</blockquote>
+<p>The protection in the second remark points in a different direction from protection that closes the entrance. It is protection in which one's behavior does not break down because one keeps running the stages of checking and fixing. pjdhiro sees that fluctuations may be opposing within one person, and conflict may be producing something (the entry "Value creation" in "<a href="business-words-en.html#ldd-creation">Where are the words of business misunderstood?</a>"). The stages of checking and fixing can also be read as work that repeatedly runs the receiving and handling of that opposition.</p>
+</details>
+
+<details class="acc"><summary>More — a book that wrote of the creation of the self as the most important creation</summary>
+
+<p><a id="ldd-self-creation"></a>The way of speaking that calls renewing the self creation is also found in a book describing personality types. In their 1996 book on the Enneagram, Riso and Hudson, where they describe the healthy form of the type that lives toward art and beauty (Type Four), write that creation is not only for artists but something everyone should bring about within themselves. On that basis, they put forward that the most important creation is renewing oneself by going beyond the ego, turning everything, good and bad, into something for growing as a person (pp.144–145).</p>
+<p>The same book writes, as the form of the type when it moves in a healthy direction, that what is made becomes objective, and the maker can learn from it what is true about themselves. What is made may be a work of art, an act of kindness, or a relationship that went well (p.167).</p>
+<p>"because integrating Fours have transcended themselves, what they create is objective, something from which they can learn what is true about themselves." (p.167)</p>
+<p>This seems to point in the same direction as this chapter's reading that the stages of checking and fixing are directed not only at what was made but also at the person making it. Riso and Hudson write it as a description of a type, not about the process of development work. Setting the two side by side like this is Claude's analogy.</p>
+</details>
+
+</div></details><details class="sec" id="seeing-the-whole-by-seeing-the-here-and-now" open><summary><h2 class="sec-h2">Seeing the whole by seeing the here and now</h2></summary><div class="secbody">
+
+
+<p><a id="ldd-tree-rings"></a>Then from where does this view see the whole? When this view and the five stages of creation (<a href="ldd-creation-en.html#ldd-vortex">field → wave → edge → vortex → bundle</a>) are expressed as a single viewpoint, pjdhiro sees it as follows.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> If I express Love-Driven Development or the five stages of creation as a viewpoint, it seems it would turn into something paradoxical: seeing the whole by seeing the here and now.</p>
+</blockquote>
+<p>This paradox can be seen in one picture by comparing it to the growth rings of a tree. The cross-section of a stump is one surface cut through the tree as it is now. On that surface, the years from when the tree grew to that height to this year are lined up as rings. The thin rings of years when it did not grow much and the thick rings of years when it grew well are on the same surface. Looking down on the forest from the sky is also one way of seeing the whole. Growth rings are a different way: seeing the whole from the past to now by looking at the present cross-section.</p>
+<p>The view of Love-Driven Development also has a shape close to growth rings. A vortex visible here and now (one event, or one feeling) reflects the fluctuations of the field beneath it and the interactions up to then. Still, what growth rings reflect is the time of one tree, not the whole forest. The viewpoints of education, computer science, philosophy, Zen and mathematics ("<a href="ldd-viewpoints-en.html">Love-Driven Development: Seen from five viewpoints</a>") also each look at this view as one cross-section.</p>
+</div></details><details class="sec" id="applied-to-the-five-stages-of-creation" open><summary><h2 class="sec-h2">Applied to the five stages of creation</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction.</p>
+</div></details><details class="sec" id="what-love-driven-development-points-to-within-project-design" open><summary><h2 class="sec-h2">What Love-Driven Development points to within Project Design</h2></summary><div class="secbody">
+
+
+<p>On this site, the reader "<a href="love-driven-dev-en.html">What I Want to Call Love-Driven Development β</a>" follows Love-Driven Development part by part.</p>
+<p>Where the driving source enters the flow of a project is drawn in the box at the top of the figure "<a href="susumekata.html#ps-flow">The flow of project design</a>" (in Japanese).</p>
+<p>From the viewpoints of education, computer science, philosophy, Zen and mathematics, it is seen in "<a href="ldd-viewpoints-en.html">Love-Driven Development: Seen from five viewpoints</a>".</p>
+</div></details><details class="sec" id="how-it-may-be-received-at-different-stages-of-development" open><summary><h2 class="sec-h2">How it may be received at different stages of development</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction.</p>
+</div></details><details class="sec" id="open-questions" open><summary><h2 class="sec-h2">Open questions</h2></summary><div class="secbody">
+
+
+<p><a id="ldc-open"></a>These are the questions about the definition that are not yet settled.</p>
+<ul>
+<li>Does the name Love-Driven Development point to what is happening (the phenomenon of being developed without noticing it oneself, or the whole of the exchanges among the environment, the work and oneself), or to analyzing it and coping with it?</li>
+<li>Is the driving source what I want to call Love, or the gap between it and oneself (the lack)? How can the two be bundled into one definition?</li>
+<li>Are there cases where the driving source is not Love? If <a href="ldd-love-en.html#ldd-love-not">the desire for power or domination is also seen as one aspect of Love</a>, does every project become Love-Driven Development?</li>
+</ul>
+<p>A question left over from another chapter:</p>
+<ul>
+<li>What growth rings reflect is the time of one tree, not the whole forest. Is there another cross-section from which the whole can be seen?</li>
+</ul>
+</div></details><details class="sec" id="how-this-page-was-made" open><summary><h2 class="sec-h2">How this page was made</h2></summary><div class="secbody">
+
+
+<p>The chapters of this page are those concerning the definition of the term Love-Driven Development, moved from the reader "What I Want to Call Love-Driven Development β" and rearranged in the order of a concept page. The context around each chapter can be read in the original reader.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="love-driven-dev-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What I Want to Call Love-Driven Development β</span><span class="reader-linkcard__sub">What drives us to do projects? Why do we try to become something different from what we were?</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html</span></span>
+</a>
+</div>
+
+<p>The sources at the end, in the chapter "Sources", are only those checked against the text of the originals. The <a href="ldd-concept.html">Japanese page</a> also has a figure of the definition, which this English page does not have.</p>
+<details class="pd-column"><summary>What the pages of Love-Driven Development write, and how</summary>
+
+<p><a id="ldd-method"></a>pjdhiro has experienced many times the phenomenon pjdhiro wants to call Love-Driven Development. From that experience, the pages of Love-Driven Development put into words a viewpoint, a stance and a way of working toward projects. What they deal with is the driving source of projects. Projects are not limited to business; they include life and family. Such human activities are a domain sociology has broadly taken as its subject, and management studies and economics have dealt with part of it. Love-Driven Development reads that domain from the angle of the driving source, from the viewpoint of psychology. In doing so, it draws on structural similarities with physics (gravity and quantum theory) and on findings from neurophenomenology (a way of looking that sets descriptions of experience against findings on how nerves work).</p>
+<p>When a project moves, people are thinking and feeling something. That is looked at in light of how nerves work. Nerves, too, are made of the same matter as everything else in the universe and follow the same laws of physics. So when the way thinking and feeling move is set beside the behavior of gravity and quanta, there are places where the shapes look similar. Those similar shapes are used as clues to infer the invisible driving source.</p>
+<p>Much of the knowledge cited is what the four explorations have each researched. The papers and books cited are gathered in "<a href="love-driven-dev-refs-en.html#ldd-refs">Sources and references</a>", and the pages of the four explorations in "<a href="love-driven-dev-en.html#ldd-links">Links</a>".</p>
+<p>Love-Driven Development also has the aspect of confirming, from the viewpoint of Western science, what has long been taught in Eastern thought, because that is how pjdhiro has thought.</p>
+</details>
+
+</div></details><details class="sec" id="sources"><summary><h2 class="sec-h2">Sources</h2></summary><div class="secbody">
+
+
+<p>Sources: <a href="https://doi.org/10.1086/150317">Rubin &amp; Ford (1970)</a> <em>ApJ</em> 159:379 (full text checked against the scan of the journal pages made public by NASA ADS; abstract p.379, the velocities of the emission regions of M31 and the rotation curve fitted so as to be nearly flat at the outer edge, Figure 9 on p.390) / <a href="https://doi.org/10.1086/158003">Rubin, Ford &amp; Thonnard (1980)</a> <em>ApJ</em> 238:471 (galaxy rotation curves; full text checked against the scan of the journal pages made public by NASA ADS; abstract on p.471 on mass beyond the optical image) / <a href="https://doi.org/10.3847/2041-8213/ab0ec7">Event Horizon Telescope Collaboration (2019)</a> <em>ApJL</em> 875:L1 (the image of M87; full text checked against the journal version (CC BY) on arXiv 1906.11238; abstract on p.1 on the ring of light and the dark center) / <a href="https://21dzk.l.u-tokyo.ac.jp/SAT2018/satdb2018pre.php?mode=detail&amp;ob=1&amp;mode2=2&amp;useid=0945_,19,0111a"><em>Śūraṅgama Sūtra</em> fascicle 2</a> (Taishō T19 No.945, p.111a) and <a href="https://21dzk.l.u-tokyo.ac.jp/SAT2018/satdb2018pre.php?mode=detail&amp;ob=1&amp;mode2=2&amp;useid=1509_,25,0125b"><em>Dà zhìdù lùn</em> fascicle 9</a> (Taishō T25 No.1509, p.125b) (both full text checked against the SAT Daizōkyō Text Database).</p>
+
+
+<p>Sources: <a href="https://e-words.jp/w/%E3%83%86%E3%82%B9%E3%83%88%E9%A7%86%E5%8B%95%E9%96%8B%E7%99%BA.html">IT glossary e-Words, "Test-driven development"</a> (in Japanese; checked against the text, 2026-11-10) / <a href="https://e-words.jp/w/%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3%E9%A7%86%E5%8B%95%E8%A8%AD%E8%A8%88.html">the same, "Domain-driven design"</a> (in Japanese; checked against the text, 2026-12-04) / North (2006) <a href="https://dannorth.net/blog/introducing-bdd/">"Introducing BDD"</a> (checked against the text on the author's site, 2026-12-04; the passages replacing "test" with "behaviour" and asking for the next most important behaviour).</p>
+
+
+<p>Sources: Wilber, K. (1997) "An Integral Theory of Consciousness", <em>Journal of Consciousness Studies</em> 4(1):71–92 (full text checked against <a href="https://web.archive.org/web/2004/http://www.imprint.co.uk/Wilber.htm">the Wayback Machine record</a> of the full text that was on the site of the journal's publisher, Imprint Academic; the four aspects and the stages in the abstract, the process of transcending and including in the section "The Further Reaches of Human Nature") / Wilber, K., excerpt A "An Integral Age at the Leading Edge" and excerpt B "The Many Ways We Touch" from Volume 2 of the Kosmos trilogy (full text checked against the Wayback Machine records of the excerpts the author put on "Ken Wilber Online", the author's site at the publisher Shambhala; the previous moment being given and reworked in <a href="https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part4-1.cfm">excerpt A, part 4</a>, the tilt of Eros in <a href="https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part2.cfm">excerpt A, part 2</a>, the pull in <a href="https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part3-2.cfm">excerpt A, part 3</a>, Eros and Agape in <a href="https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptB/part2.cfm">excerpt B, part 2</a>).</p>
+
+
+<p>Sources: The Van Gogh example: Van Gogh, V., letter 155 to his brother Theo (Cuesmes, c. 22–24 June 1880; "il y a quelque chose au dedans de moi, qu'est ce que c'est donc!") and letter 158 (Cuesmes, 24 September 1880; picking up the pencil again and returning to drawing), and the entry "Wasmes" in the 1879–1880 annual report of the evangelization committee of the Belgian Protestant church (Comité synodal d’évangélisation), cited in note 4 to letter 153 (his belief that he was called to preach, his devotion, his lack of the ability to speak; pp.17–18 of the report checked against <a href="https://dick.wursten.be/VanGogh_comiteSynodal_1880.pdf">a scanned copy</a>). The letters and notes were all checked against <a href="https://vangoghletters.org/vg/letters/let155/letter.html">Vincent van Gogh – The Letters</a> (the edition of the Van Gogh Museum and Huygens ING). Translations are by Claude. / The Darwin example: Darwin, C. <em>The Autobiography of Charles Darwin 1809–1882</em>, ed. N. Barlow (London: Collins, 1958) (full text checked against <a href="http://darwin-online.org.uk/content/frameset?itemID=F1497&amp;viewtype=text&amp;pageseq=1">the full text on Darwin Online</a>; his father's words p.28, the medical lectures in Edinburgh p.47, from doctor to clergyman pp.56–57, the path to the clergy fading p.57, collecting beetles p.62).</p>
+
+
+<p>Sources: Riso with Hudson (1996) <em>Personality Types: Using the Enneagram for Self-Discovery</em>, revised edition. Houghton Mifflin (chapter 6, Type Four; full text checked in the e-book; can be read free through <a href="https://archive.org/details/personalitytypes0000riso">lending on the Internet Archive</a>; page numbers follow the printed-edition page markers embedded in the e-book and were rechecked against the Internet Archive scan of the print edition; pp.144–145, 167).</p>
+
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="love-driven-dev-en.html">What I Want to Call Love-Driven Development β</a> ・
+                <a href="ldd-concept.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

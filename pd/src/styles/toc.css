@@ -181,6 +181,18 @@ body.home-toc.toc-fits.is-scrolled #toc {
     body.home-toc.toc-fits.is-scrolled #toc { transition: none; }
 }
 
+/* HOME の流れの図の上に「目次」ボタンが来ている間は隠す（home-toc.js が付ける。図の右下の列とリンクを隠さないため・2026-12-22） */
+body.home-toc.toc-btn-yield:not(.toc-open) #toc-btn {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.25s ease, visibility 0s linear 0.25s;
+}
+body.home-toc #toc-btn { transition: opacity 0.25s ease, visibility 0s; }
+@media (prefers-reduced-motion: reduce) {
+    body.home-toc #toc-btn { transition: none; }
+}
+
 /* 狭い画面では、先頭で出る目次ボタンにスクロールの印を重ねない。 */
 @media (max-width: 440px) {
     body.home-toc #scroll-hint { left: 2.5rem; }

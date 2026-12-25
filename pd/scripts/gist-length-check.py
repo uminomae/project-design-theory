@@ -61,7 +61,7 @@ def gist_lengths(text):
     return out
 
 
-LABELS = ("今のところの答え：", "今ある手がかり：")
+LABELS = ("今のところの答え：", "今ある手がかり：", "結果の限り：")  # 結果の限り：道具の札（gist.md §6）
 WIP = ("工事中", "🚧")
 
 
@@ -72,6 +72,20 @@ def gist_text(text):
 
 Q_LABEL = "問い："
 SKELETON = "骨格："
+# 道具のページの札（gist.md §6・2026-12-20）：問い→分かること、答え→結果の限り、骨格→使い方
+TOOL_Q, TOOL_SKELETON = "分かること：", "使い方："
+
+
+def norm_tool(paras):
+    """道具の札を、問い・骨格の札に読み替えた段の並び。"""
+    out = []
+    for p in paras:
+        if p.startswith(TOOL_Q):
+            p = Q_LABEL + p[len(TOOL_Q):]
+        elif p.startswith(TOOL_SKELETON):
+            p = SKELETON + p[len(TOOL_SKELETON):]
+        out.append(p)
+    return out
 
 
 def gist_paras(text):
@@ -98,7 +112,8 @@ def four_elements(paras, kind, text=""):
     else:
         m = re.search(r"<h1[^>]*>(.*?)</h1>", text, re.S)
         title = m.group(1) if m else ""
-        bad = [j for j in JARGON if j in "".join(paras) and j not in title]  # 題そのものの語は種類の名と見ない
+        body = "".join(paras).replace("ナレッジタイプ・", "")  # ほかの見方と並べて題材にしている所（ナレッジタイプ・C4・…）は数えない
+        bad = [j for j in JARGON if j in body and j not in title]  # 題そのものの語は種類の名と見ない
         if bad:
             missing.append(f"種類の名だけの言い方「{'・'.join(bad)}」")
     if kind != "map":
@@ -132,7 +147,7 @@ def knowledge_type(text):
         return "map"
     # 記録（log）のうち、並べるだけの棚の形と決めたページ（gist.md §6。サイトの歩み・影響を受けた論の一覧・一年の歩み）
     # と、測った結果のページを並べて案内するだけのページ（このサイトの評価・束⑤）
-    if re.search(r'<link rel="canonical" href="[^"]*/(reader|ai-collab)/(site-history|site-history-2|influences-management|influences-psychology|love-trajectory|site-evaluation)\.html"', text):
+    if re.search(r'<link rel="canonical" href="[^"]*/(reader|ai-collab)/(site-history|site-history-2|influences-management|influences-psychology|love-trajectory|site-evaluation|stage-descriptions)\.html"', text):
         return "map"
     m = re.search(r'<meta name="pd-knowledge-type" content="([^"]*)"', text)
     return m.group(1) if m else ""
@@ -157,7 +172,7 @@ def main():
         g = gist_text(text) or ""
         if knowledge_type(text) != "map" and not any(l in g for l in LABELS):
             no_label.append(os.path.basename(f))
-        paras = gist_paras(text)
+        paras = norm_tool(gist_paras(text))
         miss = four_elements(paras, knowledge_type(text), text)
         if miss:
             lack.append((os.path.basename(f), miss))
@@ -179,7 +194,7 @@ def main():
         print("どのページも収まっている")
     for name, lens in exceptions:
         print(f"五段落：{name}: {len(lens)} 段落 {lens}")
-    print(f"札（今のところの答え：・今ある手がかり：）の無い枠：{len(no_label)} ページ（docs/rules/gist.md §2）")
+    print(f"札（今のところの答え：・今ある手がかり：・道具は結果の限り：）の無い枠：{len(no_label)} ページ（docs/rules/gist.md §2）")
     for name in no_label:
         print(f"  {name}")
     print(f"工事中の語のある枠：{len(wip)} ページ（帯の注記へ移す。core.md 6）")

@@ -3,10 +3,10 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「情報処理」
-- 性質（属性）：「受けるもの」「すること」「広い意味」
-- つながり（関連）：「デザインパターン」
-- 制約：「二つを、切り離して読まない」
-- 下位の組（主に見る面）：「記号の処理」「感情処理」
+- 性質（属性）：「受けるもの」「すること」「信号の例」「別の呼び名」
+- つながり（関連）：「信号」「情報処理のデザインパターン」
+- 制約：「二つを、切り離して読まない」「二つは大まかな枠で、収まらない所が出る」「情報の量を、意味の量と読まない」
+- 下位の組（主に見る面）：「記号情報処理」「感情処理」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -16,62 +16,77 @@
 <p class="fig-title"><b>情報処理のクラス図</b> <a class="info-i" href="#fig-information-processing-definition-props" aria-label="情報処理のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-information-processing-definition" data-zoom data-zoom-title="情報処理のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 592" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="情報処理のクラス図。性質は三つ：信号を受ける。解き、ほかの形に変えて渡す。広い意味では、記号の信号も、身体や心の信号も含む。主に見る面で分けた下位は、記号の処理と感情処理。デザインパターン（情報処理の型を並べる読み物）につながる。創造の5段階と段階の受け取られ方の二つの切り口を実現する。制約は、二つを切り離して読まない。">
-<rect width="1200" height="592" fill="#ffffff"/>
-<rect x="392.0" y="110" width="416" height="246" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">情報処理</text>
-<rect x="392.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="467.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="467.0,70 467.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M459.0,94.0 L467.0,110 L475.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="477.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="392.0" y1="178" x2="808.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 760" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="情報処理のクラス図。性質は四つ：信号（身体の中を流れ、信号のように扱えるもの全部）を受ける。解き、ほかの形に変えて渡す。信号の例は神経伝達物質・ホルモン・神経の働き・視覚や聴覚の信号。別の呼び名は信号処理。主に見る面で分けた下位は、記号情報処理と感情処理。信号（受けるもの）と、情報処理のデザインパターン（情報処理の型を並べる読み物）につながる。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いてある。制約は三つ：二つを切り離して読まない、二つは大まかな枠で、収まらない所が出る、情報の量を意味の量と読まない。">
+<rect width="1440" height="760" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="350" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">情報処理</text>
+<rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="615.0" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="性質「受けるもの」の章へ"><title>性質「受けるもの」の章へ</title>
-<rect class="uml-link__hit" x="398.0" y="185" width="404" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="410.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">受けるもの：信号</text>
+<rect class="uml-link__hit" x="546.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">受けるもの = 信号（身体の中を流れ、信号のように扱えるもの全</text>
+<text class="uml-link__name" x="558.0" y="243" font-size="19" text-anchor="start" fill="#0f172a">部）</text>
 </a>
 <a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="性質「すること」の章へ"><title>性質「すること」の章へ</title>
-<rect class="uml-link__hit" x="398.0" y="241" width="404" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="410.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">すること：解き、ほかの形に変えて渡す</text>
+<rect class="uml-link__hit" x="546.0" y="265" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">すること = 解き、ほかの形に変えて渡す</text>
 </a>
-<a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="性質「広い意味」の章へ"><title>性質「広い意味」の章へ</title>
-<rect class="uml-link__hit" x="398.0" y="297" width="404" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="410.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">広い意味：記号の信号も、身体や心の信号も</text>
+<a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="性質「信号の例」の章へ"><title>性質「信号の例」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="321" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">信号の例 = 神経伝達物質・ホルモン・神経の働き・</text>
+<text class="uml-link__name" x="558.0" y="379" font-size="19" text-anchor="start" fill="#0f172a">視覚や聴覚の信号</text>
 </a>
-<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">デザインパターン</text>
-<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">情報処理の型を並べる</text>
-<polyline points="270,73.0 392.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="性質「別の呼び名」の章へ"><title>性質「別の呼び名」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="401" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="435" font-size="19" text-anchor="start" fill="#0f172a">別の呼び名 = 信号処理</text>
+</a>
+<a class="uml-link" href="signal.html" aria-label="信号のページへ"><title>信号のページへ</title>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">信号</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">受けて処理する</text>
+<polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="information-processing-patterns.html" aria-label="情報処理のデザインパターンのページへ"><title>情報処理のデザインパターンのページへ</title>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="147.0" font-size="14" text-anchor="middle" fill="#0f172a">情報処理のデザインパ</text>
+<text class="uml-link__name" x="125.0" y="164.0" font-size="14" text-anchor="middle" fill="#0f172a">ターン</text>
+<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">情報処理の型を並べる</text>
+<polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text class="uml-link__name" x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+<path class="uml-link__edge" d="M1195.0 40H1408.0L1420.0 52V84H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1307.0" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
 </a>
-<polyline points="808.0,134 890,134 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1172" y="116" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
+<polyline points="1140.0,154 1169.0,154 1169.0,62 1195.0,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<rect x="930" y="140" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1055" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text class="uml-link__name" x="1055" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+<path class="uml-link__edge" d="M1195.0 100H1408.0L1420.0 112V144H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 100V112H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1307.0" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
 </a>
-<polyline points="808.0,134 890,134 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1172" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
-<text x="898" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>
-<polyline points="600,392 600.0,372.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,356 L608.0,372.0 L592.0,372.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="612" y="384" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 主に見る面</text>
-<line x1="465.0" y1="392" x2="735.0" y2="392" stroke="#334155" stroke-width="2"/>
-<line x1="465.0" y1="392" x2="465.0" y2="426" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="「記号の処理」の章へ"><title>「記号の処理」の章へ</title>
-<rect x="345.0" y="426" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="465.0" y="461" font-size="17" text-anchor="middle" fill="#0f172a">記号の処理</text>
+<polyline points="1140.0,154 1169.0,154 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="840,496 840.0,476.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,460 L848.0,476.0 L832.0,476.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="488" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 主に見る面</text>
+<line x1="705.0" y1="496" x2="975.0" y2="496" stroke="#6d28d9" stroke-width="2"/>
+<line x1="705.0" y1="496" x2="705.0" y2="530" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="「記号情報処理」の章へ"><title>「記号情報処理」の章へ</title>
+<rect x="585.0" y="530" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="705.0" y="565" font-size="17" text-anchor="middle" fill="#0f172a">記号情報処理</text>
 </a>
-<line x1="735.0" y1="392" x2="735.0" y2="426" stroke="#334155" stroke-width="2"/>
+<line x1="975.0" y1="496" x2="975.0" y2="530" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="「感情処理」の章へ"><title>「感情処理」の章へ</title>
-<rect x="615.0" y="426" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="735.0" y="461" font-size="17" text-anchor="middle" fill="#0f172a">感情処理</text>
+<rect x="855.0" y="530" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="975.0" y="565" font-size="17" text-anchor="middle" fill="#0f172a">感情処理</text>
 </a>
-<rect x="20" y="516" width="1160" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="550" font-size="17" text-anchor="start" fill="#0f172a">{二つを、切り離して読まない}</text>
-<polyline points="808.0,336 1192,336 1192,544.0 1180,544.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 620H1408L1420 632V740H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 620V632H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="654" font-size="17" text-anchor="start" fill="#0f172a">{二つを、切り離して読まない}</text>
+<text x="36" y="686" font-size="17" text-anchor="start" fill="#0f172a">{二つは大まかな枠で、収まらない所が出る}</text>
+<text x="36" y="718" font-size="17" text-anchor="start" fill="#0f172a">{情報の量を、意味の量と読まない}</text>
+<polyline points="1140.0,440 1432,440 1432,680.0 1420,680.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>情報処理を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

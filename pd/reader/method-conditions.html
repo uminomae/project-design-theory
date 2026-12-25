@@ -52,7 +52,7 @@
     <meta name="twitter:title" content="プロジェクト手法の適用条件">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-06">
-    <meta property="article:modified_time" content="2026-12-19">
+    <meta property="article:modified_time" content="2026-12-23">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -72,7 +72,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/method-conditions.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-06",
-          "dateModified": "2026-12-19",
+          "dateModified": "2026-12-23",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "プロジェクトマネジメントの手法"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -97,20 +97,20 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-19<br>
-                最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-10・<a href="https://github.com/uminomae/project-design-theory/blob/88aeca2a8c71ae944f18a1226d2d08724aa1ab99/pd/knowledge/research/method-conditions/READER-method-conditions.md">ver. 1.014</a>。そのあとに更新があります。<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-23<br>
+                最終レビュー：全体：ChatGPT（GPT-6.2 Astra）・2026-12-10・<a href="https://github.com/uminomae/project-design-theory/blob/88aeca2a8c71ae944f18a1226d2d08724aa1ab99/pd/knowledge/research/method-conditions/READER-method-conditions.md">ver. 1.014</a>／差分だけ：ChatGPT（GPT-6.2 Sol）・2026-12-21・<a href="https://github.com/uminomae/project-design-theory/compare/88aeca2a8c71...85816ef78684">ver. 1.014→1.035 の変わった所</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/method-conditions/READER-method-conditions.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>プロジェクト手法の適用条件 <span class="reader-version" data-reader-version="1.035" title="版。直すたびに 0.001 上がります">ver. 1.035</span></h1>
+                <h1>プロジェクト手法の適用条件 <span class="reader-version" data-reader-version="1.036" title="版。直すたびに 0.001 上がります">ver. 1.036</span></h1>
                 <p class="reader-subtitle">手法の論文が書いた、合う場と限界</p>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="mc-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が論文を調べ、17 の進め方の手法に、原典や調べた論文が書いた合う場と限界を当てて、論文の言葉と頁で並べています。</p>
 <p>問い：プロジェクトの進め方の手法は、論文の上で、どんな場に合うと書かれてきたのでしょうか。</p>
-<p>今のところの答え：論文は手法ごとに環境の側と人の側の条件を書いており、実務家の調査では 732 件中 562 件がやり方を組み合わせていました。</p>
+<p>今のところの答え：論文の多くは、要求の変わりやすさや開発者の技能など、手法が向く場の条件を書いており、実務家の調査では 732 件中 562 件がやり方を組み合わせていました。</p>
 <p>骨格：17 の手法の合う場と限界を三つの括りで並べ、絞り込める一覧にして、このページの作り方へ進みます。</p>
 </div>
 
@@ -149,53 +149,41 @@
 <p class="fig-title"><b>進め方の手法を当てる図</b> <a class="info-i" href="#fig-method-conditions-uml-props" aria-label="進め方の手法を当てる図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-method-conditions-uml" data-zoom data-zoom-title="進め方の手法を当てる図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 888" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="進め方の手法を当てるときの図。使う前の制約は「手法ごとの、合う場と限界」。使うときの条件は二つ：環境の側の条件を見る・人の側の条件を見る。確かめる場合は 17 の手法。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 678" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="進め方の手法を当てるときの図。使う前の制約は「手法ごとの、合う場と限界」。使うときの条件は二つ：環境の側の条件を見る・人の側の条件を見る。確かめる場合は 17 の手法。">
 <rect width="100%" height="100%" fill="#ffffff"/>
-<rect x="20" y="20" width="560" height="70" rx="6" fill="#fffbea" stroke="#334155" stroke-width="2"/>
-<text x="300" y="50" font-size="17" text-anchor="middle" fill="#0f172a">{手法ごとの、合う場と限界}</text>
-<text x="300" y="76" font-size="14" text-anchor="middle" fill="#64748b">使う前の制約</text>
-<rect x="20" y="110" width="560" height="100" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="300" y="138" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">使うときの条件</text>
-<text x="36" y="172" font-size="15" text-anchor="start" fill="#0f172a">・環境の側の条件を見る</text>
-<text x="36" y="202" font-size="15" text-anchor="start" fill="#0f172a">・人の側の条件を見る</text>
-<path d="M580,55 L640,45" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
-<rect x="640" y="20" width="540" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="910" y="52" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">«interface» 進め方の手法</text>
-<rect x="640" y="90" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="114" font-size="15" text-anchor="middle" fill="#0f172a">CPM（クリティカルパス法）</text>
-<rect x="640" y="134" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="158" font-size="15" text-anchor="middle" fill="#0f172a">大きなソフトウェアの開発の管理（ロイス）</text>
-<rect x="640" y="178" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="202" font-size="15" text-anchor="middle" fill="#0f172a">クリティカルチェーン（CCPM）</text>
-<rect x="640" y="222" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="246" font-size="15" text-anchor="middle" fill="#0f172a">動的適応政策経路（DAPP）</text>
-<rect x="640" y="266" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="290" font-size="15" text-anchor="middle" fill="#0f172a">反復と増分の開発</text>
-<rect x="640" y="310" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="334" font-size="15" text-anchor="middle" fill="#0f172a">アジャイルの手法（総称）</text>
-<rect x="640" y="354" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="378" font-size="15" text-anchor="middle" fill="#0f172a">XP（エクストリーム・プログラミング）</text>
-<rect x="640" y="398" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="422" font-size="15" text-anchor="middle" fill="#0f172a">スクラム</text>
-<rect x="640" y="442" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="466" font-size="15" text-anchor="middle" fill="#0f172a">カンバン（ソフトウェア開発）</text>
-<rect x="640" y="486" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="510" font-size="15" text-anchor="middle" fill="#0f172a">リーンのソフトウェア開発（アジャイルに足す・移る）</text>
-<rect x="640" y="530" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="554" font-size="15" text-anchor="middle" fill="#0f172a">ラスト・プランナー</text>
-<rect x="640" y="574" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="598" font-size="15" text-anchor="middle" fill="#0f172a">合う場（ホームグラウンド）で選ぶ</text>
-<rect x="640" y="618" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="642" font-size="15" text-anchor="middle" fill="#0f172a">カネヴィン（状況の領域で見立てる）</text>
-<rect x="640" y="662" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="686" font-size="15" text-anchor="middle" fill="#0f172a">厄介な問題（wicked problems）</text>
-<rect x="640" y="706" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="730" font-size="15" text-anchor="middle" fill="#0f172a">ソフトシステム方法論（SSM）</text>
-<rect x="640" y="750" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="774" font-size="15" text-anchor="middle" fill="#0f172a">ハイブリッド（従来型とアジャイルの組み合わせ）</text>
-<rect x="640" y="794" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="818" font-size="15" text-anchor="middle" fill="#0f172a">アジャイル・ステージゲート（組み合わせ）</text>
-<text x="910" y="868" font-size="14" text-anchor="middle" fill="#64748b">確かめる場合 17：手法の一覧（正本の JSON）から</text>
+<path d="M20,20 H546 L560,34 V96 H20 Z M546,20 V34 H560" fill="#fffbea" stroke="#334155" stroke-width="1.6"/>
+<text x="290.0" y="52" font-size="17" text-anchor="middle" fill="#0f172a">{手法ごとの、合う場と限界}</text>
+<text x="290.0" y="82" font-size="14" text-anchor="middle" fill="#64748b">使う前の制約</text>
+<path d="M560,58 H640" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="640" y="20" width="540" height="76" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="910.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
+<text x="910.0" y="76" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">進め方の手法</text>
+<path d="M20,126 H546 L560,140 V236 H20 Z M546,126 V140 H560" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<text x="38" y="154" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">使うときの条件</text>
+<text x="38" y="184" font-size="15" text-anchor="start" fill="#0f172a">・環境の側の条件を見る</text>
+<text x="38" y="214" font-size="15" text-anchor="start" fill="#0f172a">・人の側の条件を見る</text>
+<path d="M560,146 H600 V78 H640" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M640,126 H1166 L1180,140 V654 H640 Z M1166,126 V140 H1180" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<path d="M910.0,96 V126" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="658" y="154" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">確かめる場合 17</text>
+<text x="1156" y="154" font-size="13" text-anchor="end" fill="#64748b">手法の一覧（正本の JSON）から</text>
+<text x="658.0" y="184" font-size="15" text-anchor="start" fill="#0f172a">・CPM（クリティカルパス法）</text>
+<text x="658.0" y="212" font-size="15" text-anchor="start" fill="#0f172a">・大きなソフトウェアの開発の管理（ロイス）</text>
+<text x="658.0" y="240" font-size="15" text-anchor="start" fill="#0f172a">・クリティカルチェーン（CCPM）</text>
+<text x="658.0" y="268" font-size="15" text-anchor="start" fill="#0f172a">・動的適応政策経路（DAPP）</text>
+<text x="658.0" y="296" font-size="15" text-anchor="start" fill="#0f172a">・反復と増分の開発</text>
+<text x="658.0" y="324" font-size="15" text-anchor="start" fill="#0f172a">・アジャイルの手法（総称）</text>
+<text x="658.0" y="352" font-size="15" text-anchor="start" fill="#0f172a">・XP（エクストリーム・プログラミング）</text>
+<text x="658.0" y="380" font-size="15" text-anchor="start" fill="#0f172a">・スクラム</text>
+<text x="658.0" y="408" font-size="15" text-anchor="start" fill="#0f172a">・カンバン（ソフトウェア開発）</text>
+<text x="658.0" y="436" font-size="15" text-anchor="start" fill="#0f172a">・リーンのソフトウェア開発（アジャイルに足す・移る）</text>
+<text x="658.0" y="464" font-size="15" text-anchor="start" fill="#0f172a">・ラスト・プランナー</text>
+<text x="658.0" y="492" font-size="15" text-anchor="start" fill="#0f172a">・合う場（ホームグラウンド）で選ぶ</text>
+<text x="658.0" y="520" font-size="15" text-anchor="start" fill="#0f172a">・カネヴィン（状況の領域で見立てる）</text>
+<text x="658.0" y="548" font-size="15" text-anchor="start" fill="#0f172a">・厄介な問題（wicked problems）</text>
+<text x="658.0" y="576" font-size="15" text-anchor="start" fill="#0f172a">・ソフトシステム方法論（SSM）</text>
+<text x="658.0" y="604" font-size="15" text-anchor="start" fill="#0f172a">・ハイブリッド（従来型とアジャイルの組み合わせ）</text>
+<text x="658.0" y="632" font-size="15" text-anchor="start" fill="#0f172a">・アジャイル・ステージゲート（組み合わせ）</text>
 </svg>
 <figcaption>使う前の制約・使うときの条件・確かめる場合（章と手法の一覧から描いた図）</figcaption>
 </figure>
@@ -403,7 +391,7 @@
 <ul class="mc-list mc-studies">
 <li><span class="mc-role">総説</span><a href="https://doi.org/10.1016/j.infsof.2008.01.006">Dybå and Dingsøyr (2008)</a><br>アジャイルの開発を調べた実証の研究を集めて読んだ総説です。上の条件・利点・限界は、この総説から取りました。<br><span id="md-agile-hsf" data-peek-title="アジャイルの手法（総称）">人と社会の要因（組織の文化・協働の仕方・チームの特徴）を調べた研究を、一つの節にまとめています。<span class="mc-page">（ディベーとディングソイル、§4.5、pp.844–846）</span></span></li>
 <li><span class="mc-role">調査</span><a href="https://doi.org/10.1109/TSE.2021.3099532">Kuhrmann ほか (2022)</a><br>感じられるアジャイルさは、使っている手法の名前より、個々の実践の選び方と強く関わる、と書きます。<span class="mc-page">（p.8）</span><br>どの手法・実践も、案件が従来型かアジャイルかを決めない。どれも両方の側で見られる、と書きます。<span class="mc-page">（p.10）</span><br>アジャイルさは見る人しだいの主観的なもので、協働の組み立て方という文化の話として見るべきだ、と書きます。<span class="mc-page">（p.14）</span></li>
-<li><span class="mc-role">調査</span><a href="https://doi.org/10.1016/j.ijproman.2020.02.001">Tam ほか (2020)</a><br><span id="md-agile-cust" data-peek-title="アジャイルの手法（総称）">ポルトガルのアジャイルの実務家 216 人への調査で、顧客の関与は進行中のアジャイルの案件の成功に効いていたが、チームの力のほうが影響は大きかった、と書きます。<span class="mc-page">（タムたち、p.2・p.15・p.19・p.21）</span></span><br>一つの国での調査なので、一般化には限界がある、と断っています。<span class="mc-page">（タムたち、p.26）</span></li>
+<li><span class="mc-role">調査</span><a href="https://doi.org/10.1016/j.ijproman.2020.02.001">Tam ほか (2020)</a><br><span id="md-agile-cust" data-peek-title="アジャイルの手法（総称）">ポルトガルのアジャイルの実務家 216 人への調査で、進行中のアジャイルの案件について実務家が評定した成功の度合いは、顧客の関与と結びついていたが、チームの力との結びつきのほうが大きかった、と書きます。<span class="mc-page">（タムたち、p.2・p.15・p.19・p.21）</span></span><br>一つの国での調査なので、一般化には限界がある、と断っています。<span class="mc-page">（タムたち、p.26）</span></li>
 <li><span class="mc-role">総説</span><a href="https://doi.org/10.1016/j.infsof.2018.06.004">Heeager and Nielsen (2018)</a><br><span id="md-agile-safety" data-peek-title="アジャイルの手法（総称）">安全が要るソフトウェアの開発でアジャイルを使った研究をまとめた総説です。くり返して作り直す反復型より、少しずつ足していく増分型のほうが合うようだ、と書きます。<span class="mc-page">（ヒーガーとニールセン、写しの p.2・pp.19–20）</span></span><br><span id="md-agile-safety-iter" data-peek-title="アジャイルの手法（総称）">ヒーガーとニールセンの総説は、安全が要る開発でもくり返しの進め方は行えた、という研究と、作業を分けて先に深く理解するようになるので利点もある、という研究も挙げています。区切りは、安全が要らない開発で勧められる長さより長くなりうる、とも書きます。<span class="mc-page">（ヒーガーとニールセン、写しの p.14 の §3.3.3）</span></span></li>
 </ul>
 <p class="mc-group">このページの括り：くり返して少しずつ作る・手法</p>
@@ -610,7 +598,7 @@
 <article class="mc-entry" id="md-cynefin" data-peek-title="カネヴィン（状況の領域で見立てる）" data-year="2003" data-group="select" data-kind="frame">
 <h3 class="mc-name">カネヴィン（状況の領域で見立てる） <span class="mc-en">Cynefin</span></h3>
 <p class="mc-gist">カーツとスノーデン（2003 年）は、状況を因果の分かり方で分け、領域ごとに合う動き方を書きます。どの領域も、ほかより望ましくはない、と書きます。</p>
-<p class="mc-origin">原典：カーツとスノーデン、2003 年（<a href="https://doi.org/10.1147/sj.423.0462">Kurtz and Snowden (2003)</a>）。</p>
+<p class="mc-origin">原典：カーツとスノーデン、2003 年（<a href="https://doi.org/10.1147/sj.423.0462">Kurtz and Snowden (2003)</a>）。著者らのグループが数年にわたって使ってきた枠組みを、まとめて示した論文です（p.467）。</p>
 <p class="mc-h">原典の呼び名と分け方</p>
 <p class="mc-terms" id="md-cynefin-terms" data-peek-title="カネヴィン（状況の領域で見立てる）（カーツとスノーデン、2003 年）">状況を、因果の分かり方の違う領域と、真ん中の無秩序に分けます。</p>
 <p class="mc-h">原典が書く、合う場と条件</p>
@@ -696,7 +684,7 @@
 
 <article class="mc-entry" id="md-hybrid" data-peek-title="ハイブリッド（従来型とアジャイルの組み合わせ）" data-year="2017" data-group="select" data-kind="mix">
 <h3 class="mc-name">ハイブリッド（従来型とアジャイルの組み合わせ） <span class="mc-en">Hybrid development approaches</span></h3>
-<p class="mc-gist">クリュンダーたち（2019 年）の国際調査では、分析した回答 732 件のうち 562 件（76.8%）が、組み合わせたやり方を使っていると答えました。設定した目標への合い方で見ると、まず組み合わせを計画し、経験にもとづいて育てるのが最善の戦略らしい、とも書きます（効果の大きさは小さい、と断ります）。</p>
+<p class="mc-gist">クリュンダーたち（2019 年）の国際調査では、分析した回答 732 件のうち 562 件（76.8%）が、組み合わせたやり方を使っていると答えました。設定した目標への合い方を回答者に評定してもらった結果から、まず組み合わせを計画し、経験にもとづいて育てるのが最善の戦略らしい、とも書きます（効果の大きさは小さい、と断ります）。</p>
 <p class="mc-origin">一つの提唱の論文を持たない実態の名として、組み合わせの実態を調べた論文で示します。</p>
 <p class="mc-h">論文の呼び名と分け方</p>
 <p class="mc-terms" id="md-hybrid-terms" data-peek-title="ハイブリッド（従来型とアジャイルの組み合わせ）">総説は、Water-Scrum-Fall・Waterfall-Agile・ハイブリッド V モデル・Agile-Stage-Gate の四つの組み方を整理します（ライフとシュレーゲル、pp.49–54）。</p>
@@ -706,7 +694,7 @@
 </ul>
 <p class="mc-h">論文が書く利点</p>
 <ul class="mc-list">
-<li>設定した目標への合い方で見ると、まず組み合わせを計画し、経験にもとづいて育てるのが最善の戦略らしい、と書きます。<span class="mc-page">（クリュンダーたち、p.8）</span></li>
+<li>設定した目標への合い方を回答者に評定してもらった結果から、まず組み合わせを計画し、経験にもとづいて育てるのが最善の戦略らしい、と書きます。<span class="mc-page">（クリュンダーたち、p.8）</span></li>
 </ul>
 <p class="mc-h">論文が書く限界</p>
 <ul class="mc-list">
@@ -724,7 +712,7 @@
 <li><span class="mc-role">調査</span><a href="https://doi.org/10.1109/ICSE-SEIP.2019.00036">Klünder ほか (2019)</a></li>
 <li><span class="mc-role">総説</span><a href="https://doi.org/10.12821/ijispm100203">Reiff and Schlegel (2022)</a></li>
 <li><span class="mc-role">調査</span><a href="https://doi.org/10.1109/TSE.2021.3099532">Kuhrmann ほか (2022)</a><br><span id="md-hybrid-kuhrmann" data-peek-title="ハイブリッド（従来型とアジャイルの組み合わせ）">国際調査の 556 件の回答を、プロジェクト管理・実装など 11 の分野ごとに、従来型寄りかアジャイル寄りかで見ました。全部の分野をそろえて、アジャイル寄り・従来型寄り・半々のどれかで進めている、と答えたのは 83 件（14.93%）でした。この 83 件には、全部の分野を半々で進める 14 件も入ります。回答者の約 75% が組み合わせたやり方を使う、という数は、この論文の分析でなく、著者たちの前の調査から引いたものです。<span class="mc-page">（クールマンたち 2022、p.1・p.4・p.8）</span></span></li>
-<li><span class="mc-role">調査</span><a href="https://doi.org/10.1145/3379177.3388898">Klünder ほか (2020)</a><br><span id="md-hybrid-klunder2020" data-peek-title="ハイブリッド（従来型とアジャイルの組み合わせ）">クリュンダーたちの 2019 年の論文と同じ国際調査から選んだ 829 件の回答で、使われている手法の群と、状況の要因との結びつきを調べました。どの群が使われるかに効いた要因は、一つの大陸の中での分散開発・用途の分野・小さな規模など、わずかでした。<span class="mc-page">（クリュンダーたち 2020、p.1・p.9）</span></span><br><span id="md-hybrid-tailor" data-peek-title="ハイブリッド（従来型とアジャイルの組み合わせ）">先行研究を引いて、案件ごとに進め方を仕立てる作業は、証拠よりも、その場の必要と経験にもとづいて行われているようだ、と書きます。<span class="mc-page">（クリュンダーたち 2020、p.1）</span></span><br>回答者の役割・経験の年数のように回答者が決める問いと、案件のアジャイルさの度合いのような知覚の問い、それに国は、分析の要因から外しています。<span class="mc-page">（クリュンダーたち 2020、p.3）</span></li>
+<li><span class="mc-role">調査</span><a href="https://doi.org/10.1145/3379177.3388898">Klünder ほか (2020)</a><br><span id="md-hybrid-klunder2020" data-peek-title="ハイブリッド（従来型とアジャイルの組み合わせ）">クリュンダーたちの 2019 年の論文と同じ国際調査から選んだ 829 件の回答で、使われている手法の群と、状況の要因との結びつきを調べました。群ごとに、その群の手法の半分より多くを使うことと結びついた要因はわずかで、群によって、一つの大陸の中での分散開発・用途の分野・小さな規模などが挙がりました。<span class="mc-page">（クリュンダーたち 2020、p.1・p.9）</span></span><br><span id="md-hybrid-tailor" data-peek-title="ハイブリッド（従来型とアジャイルの組み合わせ）">先行研究を引いて、案件ごとに進め方を仕立てる作業は、証拠よりも、その場の必要と経験にもとづいて行われているようだ、と書きます。<span class="mc-page">（クリュンダーたち 2020、p.1）</span></span><br>回答者の役割・経験の年数のように回答者が決める問いと、案件のアジャイルさの度合いのような知覚の問い、それに国は、分析の要因から外しています。<span class="mc-page">（クリュンダーたち 2020、p.3）</span></li>
 </ul>
 <p class="mc-group">このページの括り：環境に合わせて選び、組み合わせる・手法の組み合わせ</p>
 <details class="mc-src"><summary>出典</summary>
@@ -771,7 +759,7 @@
 
 
 <p>載せたのは、査読のある論文と会議の論文のうち、Claude が本文を開いて頁を確かめたものだけです。手法の説明は、論文が書いたことの要約で、英語の短い引用は原文のままにしています。「合う場と条件」には、著者が書いた前提と、条件で結果が変わった観測を置きます。使われた事例・広がりの記録・使っている割合の数は、「使われた事例と広がり」に分けました。</p>
-<p>一件の頭の「原典」は、手法を提唱した人が書いた文です。提唱した最初の論文のほか、提唱者があとで手法を書き直した論文や、振り返った講演の要約もあり、どれかは一件の頭に書いています。提唱の論文を置かなかった手法は、一件の頭に「提唱の論文は置かず」と書き、その手法を調べた論文（総説・調査・事例研究など）で示しています。「その後の論文」は、手法が出たあとの論文で、一件の頭に置いた文より前に出たものもあります。その欄の役の名（総説・調査・事例研究・実証・検証・批判・歴史・理論）は、論文が何をしたものかを、このページが一語で添えたものです。</p>
+<p>一件の頭の「原典」は、手法や見立ての枠組みを提唱した人が書いた文です。提唱した最初の論文のほか、提唱者があとで手法を書き直した論文や、振り返った講演の要約もあり、どれかは一件の頭に書いています。提唱の論文を置かなかった手法は、一件の頭に「提唱の論文は置かず」と書き、その手法を調べた論文（総説・調査・事例研究など）で示しています。「その後の論文」は、手法が出たあとの論文で、一件の頭に置いた文より前に出たものもあります。その欄の役の名（総説・調査・事例研究・実証・検証・批判・歴史・理論）は、論文が何をしたものかを、このページが一語で添えたものです。</p>
 </div></details>
             </article>
             <footer class="reader-footer">

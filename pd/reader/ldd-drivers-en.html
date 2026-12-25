@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/ldd-drivers-en.html directly.
+  Source: knowledge/research/love-driven-dev/READER-ldd-drivers-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of ldd-drivers.html (translated by Claude, 2026-12-23). Under construction, noindex. When the Japanese page changes, change this page in the same piece of work.
+    When it is opened to search, change noindex, pd-page-status, creativeWorkStatus, the shelf label and llms together (docs/rules/writing.md §6-7). src/reader-flow.js sends the old anchors of love-driven-dev-en.html here
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: ldd-drivers.html, "Love駆動開発：経営学は、何を駆動源と見てきたか") of the page on what management studies has seen as the driving source. It holds the chapter "What has management studies seen as the driving source?" of Part 1 and the passage on management studies of Part 6, moved out of "What I Want to Call Love-Driven Development β" (https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html).
+  Its center is a table that sorts representative ways of thinking in management studies into seven by what they see as the driving source (external environment; internal resources; an endpoint decided in advance; action and learning; what a group shares; the inside of the person; the entrepreneur's mind) and lines up the situations where each works well. The division of the table and the "Situations where it works" column are Claude's arrangement, not an established theory of management studies. Each is seen as working well in situations that suit it; it is not a table for choosing which is right. Saxe's poem "The Blind Men and the Elephant", which Strategy Safari places at its opening, is placed as a side path. Love-Driven Development looks at what moves the mind behind the seven (provisionally, what pjdhiro wants to call Love). In pjdhiro's view the concept of management is a vortex too, and the personality and physical traits called entrepreneurial are one manifestation of something equivalent. A table that looks at each way of thinking by the situations where it works and its likely misreadings is at https://uminomae.github.io/project-design-theory/reader/management-drivers.html (in Japanese).
+  The chapters are open from the start, but the "More" folds are inside closed details elements. Read the surrounding context on the original page.
+  pjdhiro's words are quoted as "pjdhiro's view / question / image (translated by Claude)" and so on.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-view">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="adapter">
+    <meta name="pd-dita-type" content="pdCatalog">
+    <meta name="pd-dita-note" content="読む：経営学の考え方を七つの駆動源の行に並べ、同じ欄（代表する考え方・効果的な状況）で見る一覧が主。前後の章は、その行を Love駆動開発の見方で読む説明">
+    <meta name="pd-adapts-hub" content="Views of the driving source">
+    <meta name="pd-adapts-members" content="reader/management-drivers.html | reader/ldd-concept-en.html">
+    <meta name="pd-adapts-ground" content="same-object | The seven driving sources of management studies and Love-Driven Development look at different places of the same thing, what moves a project">
+    <title>Love-Driven Development: What Has Management Studies Seen as the Driving Source? | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/ldd-drivers.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="Representative ways of thinking in management studies, sorted into seven by what they see as the driving source and connected to the view of Love-Driven Development. From markets and competition to the entrepreneur's mind, a table lines up the situations where each works well, followed by how Love-Driven Development sees what moves the mind behind them. English edition, translated by Claude (under construction).">
+    <meta property="og:title" content="Love-Driven Development: What Has Management Studies Seen as the Driving Source?">
+    <meta property="og:description" content="Representative ways of thinking in management studies, sorted into seven by what they see as the driving source and connected to the view of Love-Driven Development. From markets and competition to the entrepreneur's mind, a table lines up the situations where each works well, followed by how Love-Driven Development sees what moves the mind behind them. English edition, translated by Claude (under construction).">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/love-driven-dev-dark.jpg">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Love-Driven Development: What Has Management Studies Seen as the Driving Source?">
+    <meta name="twitter:description" content="Representative ways of thinking in management studies, sorted into seven by what they see as the driving source and connected to the view of Love-Driven Development. From markets and competition to the entrepreneur's mind, a table lines up the situations where each works well, followed by how Love-Driven Development sees what moves the mind behind them. English edition, translated by Claude (under construction).">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2026-12-23">
+    <meta property="article:modified_time" content="2026-12-24">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Project Design", "item": "https://uminomae.github.io/project-design-theory/"},
+            {"@type": "ListItem", "position": 2, "name": "What I Want to Call Love-Driven Development β", "item": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html"},
+            {"@type": "ListItem", "position": 3, "name": "Love-Driven Development: What Has Management Studies Seen as the Driving Source?", "item": "https://uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html"}
+          ]
+        },
+        {
+          "@type": "Article",
+          "headline": "Love-Driven Development: What Has Management Studies Seen as the Driving Source?",
+          "description": "Representative ways of thinking in management studies, sorted into seven by what they see as the driving source and connected to the view of Love-Driven Development. From markets and competition to the entrepreneur's mind, a table lines up the situations where each works well, followed by how Love-Driven Development sees what moves the mind behind them. English edition, translated by Claude (under construction).",
+          "keywords": "driving source, management studies, strategy, entrepreneur's mind, the blind men and the elephant, motivation, Love-Driven Development, project design",
+          "url": "https://uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html",
+          "inLanguage": "en",
+          "datePublished": "2026-12-23",
+          "dateModified": "2026-12-24",
+          "creativeWorkStatus": "Draft",
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "The person whose views are quoted"},
+          "isPartOf": {"@type": "Article", "headline": "What I Want to Call Love-Driven Development β", "url": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/ldd-drivers.html"
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="ldd-drivers.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="ldd-drivers-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: ldd-drivers.html, "Love駆動開発：経営学は、何を駆動源と見てきたか") of the page on what management studies has seen as the driving source. It holds the chapter "What has management studies seen as the driving source?" of Part 1 and the passage on management studies of Part 6, moved out of "What I Want to Call Love-Driven Development β" (https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html). Its center is a table that sorts representative ways of thinking in management studies into seven by what they see as the driving source (external environment; internal resources; an endpoint decided in advance; action and learning; what a group shares; the inside of the person; the entrepreneur's mind) and lines up the situations where each works well. The division of the table and the "Situations where it works" column are Claude's arrangement, not an established theory of management studies. Each is seen as working well in situations that suit it; it is not a table for choosing which is right. Saxe's poem "The Blind Men and the Elephant", which Strategy Safari places at its opening, is placed as a side path. Love-Driven Development looks at what moves the mind behind the seven (provisionally, what pjdhiro wants to call Love). In pjdhiro's view the concept of management is a vortex too, and the personality and physical traits called entrepreneurial are one manifestation of something equivalent. A table that looks at each way of thinking by the situations where it works and its likely misreadings is at https://uminomae.github.io/project-design-theory/reader/management-drivers.html (in Japanese). Read the surrounding context on the original page. Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched and written by an AI (Claude Opus 5.6), and translated from the Japanese original by Claude.</b> Last updated: 2026-12-24<br>
+                Last review: none yet for this English edition.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/love-driven-dev/READER-ldd-drivers-en.md">the English manuscript on GitHub</a><br>
+                Note: <b>translated by Claude on 2026-12-23 and brought in line with Japanese version 1.004 on 2026-12-24.</b> The original is <a href="ldd-drivers.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>Love-Driven Development: What Has Management Studies Seen as the Driving Source?</h1>
+                <p class="reader-subtitle">From markets and competition to the entrepreneur's mind, and what moves things behind them</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="ldr-gist"><span class="reader-lead__label">In short</span>
+<p>This page is Claude's summary of pjdhiro's view; it sorts representative ways of thinking in management studies into seven by what they see as the driving source, and connects them to the view of Love-Driven Development.</p>
+<p>Question: What is the driving source of a project?</p>
+<p>Answer for now: Each of the seven that management studies has seen works well in situations that suit it, and Love-Driven Development follows what moves the mind behind them.</p>
+<p>Outline: The page starts from the example of a team that fell apart the year after its title, looks at the table of seven driving sources, and goes on to how Love-Driven Development reads that table.</p>
+</div>
+
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>Even with the same manager and the same club, there are years that go well and years that fall apart. What is moving a project?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>Management studies has seen the driving source in many places, from markets and competition to the entrepreneur's mind. Each works well in situations that suit it, and even laid on top of one another, something still seems missing. Love-Driven Development follows what lies further behind the entrepreneur's mind and moves it.</p>
+</div>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="what-was-different-between-the-year-of-the-title-and-the-next-year" open><summary><h2 class="sec-h2">What was different between the year of the title and the next year?</h2></summary><div class="secbody">
+
+
+<p>When explaining Love-Driven Development, pjdhiro has put answering the following question at the core of the explanation.</p>
+<blockquote class="reader-callout reader-request">
+<p><a id="ldd-management"></a><strong>pjdhiro's question (translated by Claude):</strong> What is the driving source of a project?</p>
+</blockquote>
+<p>In England's Premier League, Leicester City won the league in 2016 under manager Claudio Ranieri. Nine months later, with 13 games left, the team was one point above the relegation zone, and the club dismissed Ranieri. In its statement, the club wrote that there was no doubt Ranieri was the most successful manager in the club's history.</p>
+<p>What was different between the year of the title and the next year? Did key players leave, did opponents study the team, did the goals or the training plans change, did the manager's enthusiasm spin its wheels, or was the title year just lucky? Many explanations come up, and each seems a little right. Still, no single one is enough, and even adding them together, something remains that cannot be fully explained about how much things changed under the same manager and the same club tradition.</p>
+<p>Management studies, too, has seen the driving source in many places: markets and competition, a company's resources, goals and plans, learning from action, organizational culture, people's motivation. The explanations listed for Leicester each correspond to one of these driving sources.</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Explanation listed</th>
+<th>Driving source in management studies</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Explanation listed">Key players left</td>
+<td data-label="Driving source in management studies">A company's resources</td>
+</tr>
+<tr>
+<td data-label="Explanation listed">Opponents studied the team</td>
+<td data-label="Driving source in management studies">Markets and competition</td>
+</tr>
+<tr>
+<td data-label="Explanation listed">The goals or the training plans changed</td>
+<td data-label="Driving source in management studies">Goals and plans</td>
+</tr>
+<tr>
+<td data-label="Explanation listed">The manager's enthusiasm spun its wheels</td>
+<td data-label="Driving source in management studies">People's motivation</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</div></details><details class="sec" id="lining-up-the-two-views-at-three-places" open><summary><h2 class="sec-h2">Lining up the two views at three places</h2></summary><div class="secbody">
+
+
+<p>Both the ways of thinking in management studies and Love-Driven Development try to see what is moving a project. Here we line up where each looks and how far each asks.</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>What is connected</th>
+<th>What is seen as the driving source</th>
+<th>How far it asks</th>
+<th>How the entrepreneur's mind is seen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="What is connected">Management studies</td>
+<td data-label="What is seen as the driving source">Seven, from markets and competition to the entrepreneur's mind</td>
+<td data-label="How far it asks">In which situations each driving source works well</td>
+<td data-label="How the entrepreneur&#x27;s mind is seen">One of the seven driving sources. Vision, desire and instinct are at work</td>
+</tr>
+<tr>
+<td data-label="What is connected">Love-Driven Development</td>
+<td data-label="What is seen as the driving source">What moves the mind behind the seven, placed provisionally as what I want to call Love</td>
+<td data-label="How far it asks">Why goals, motivation and visions arise</td>
+<td data-label="How the entrepreneur&#x27;s mind is seen">Seen as a manifestation of something equivalent, without attaching good or bad</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</div></details><details class="sec" id="management-studies-sees-the-driving-source-in-seven-places" open><summary><h2 class="sec-h2">Management studies sees the driving source in seven places</h2></summary><div class="secbody">
+
+
+<p><a id="ldr-seven"></a>The table below sorts representative ways of thinking into seven groups by what they see as the driving source. They are ordered from the external environment toward the inside of the person, and the right-hand column gives the situations where each works well.</p>
+<div class="tablefit cols-3 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Driving source</th>
+<th>Representative ways of thinking</th>
+<th>Situations where it works</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Driving source">External environment (markets, competition, customers, stakeholders, the wider environment)</td>
+<td data-label="Representative ways of thinking">Shareholder value maximization, competitive strategy, disruptive innovation, marketing (Kotler), stakeholder theory, the environmental school</td>
+<td data-label="Situations where it works">Right as long as the forces coming from outside line up with the direction people are drawn in</td>
+</tr>
+<tr>
+<td data-label="Driving source">Internal resources</td>
+<td data-label="Representative ways of thinking">Resource-based view (VRIO)</td>
+<td data-label="Situations where it works">Right as long as the people who make use of the resources are drawn to them</td>
+</tr>
+<tr>
+<td data-label="Driving source">An endpoint decided in advance (goals, plans, efficiency)</td>
+<td data-label="Representative ways of thinking">Management by objectives (MBO), OKR, business planning, scientific management, lean production</td>
+<td data-label="Situations where it works">Right as long as one does not ask where the endpoint came from</td>
+</tr>
+<tr>
+<td data-label="Driving source">Action and learning</td>
+<td data-label="Representative ways of thinking">Lean startup, real options, emergent strategy</td>
+<td data-label="Situations where it works">Right as long as what to test and where to move keep arising</td>
+</tr>
+<tr>
+<td data-label="Driving source">What a group shares (norms, culture, purpose)</td>
+<td data-label="Representative ways of thinking">Business ethics, compliance, CSR, organizational culture, knowledge creation theory (Nonaka), purpose-driven management</td>
+<td data-label="Situations where it works">Right as long as the group is open and what is shared keeps arising</td>
+</tr>
+<tr>
+<td data-label="Driving source">The inside of the person (empathy, motivation, judgment)</td>
+<td data-label="Representative ways of thinking">Design thinking, motivation theories, rational choice</td>
+<td data-label="Situations where it works">Right as long as one does not ask where empathy and motivation come from</td>
+</tr>
+<tr>
+<td data-label="Driving source">The entrepreneur's mind (vision, desire, instinct)</td>
+<td data-label="Representative ways of thinking">The entrepreneurial school, effectuation</td>
+<td data-label="Situations where it works">Right as long as one does not ask what moves that mind</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>Each way of thinking works well in situations that suit it. Yet laid on top of one another, they feel like the parable of the blind men and the elephant: each surely touches part of the elephant, and still something seems missing. Going down from the outside inward, one finally arrives at the entrepreneur's mind. What Love-Driven Development follows is what lies further behind that mind and moves it.</p>
+<details class="acc"><summary>More — how to read the table of seven</summary>
+
+<p>When people look only at the part they touched and think the whole elephant is there, words turn into hollow buzzwords. What Love-Driven Development tries to do is touch the parts not yet touched.</p>
+<p>In the entrepreneur's mind, vision, desire and instinct all surely work as driving sources. The careers of Kotler and Ikujiro Nonaka, who kept updating their theories for decades, also seem to show their center of gravity shifting toward people's feelings and values. The management books pjdhiro has read are listed, with the editions read and pjdhiro's impressions, on the separate page "<a href="influences-management.html">Management studies that influenced me</a>" (in Japanese; under construction).</p>
+<p>A table that looks at each way of thinking in the table, by the situations where it works well and the misreadings likely when it is spread as the right answer, is in <a href="management-drivers.html">How far do the ideas of management studies work?</a> (in Japanese).</p>
+</details>
+
+<details class="pd-column" id="ldd-blind-elephant"><summary>The blind men and the elephant</summary>
+
+<p>There is more than one way to see strategy. Mintzberg, Ahlstrand and Lampel put Saxe's poem "The Blind Men and the Elephant" at the opening of <em>Strategy Safari</em> (1998). In the poem, blind men touch an elephant; the one who touches the trunk says it is like a snake, the one who touches the knee says it is like a tree. The story ends by saying that each was partly in the right, and all were in the wrong. (See also: <a href="mintzberg-schools.html">Mintzberg's schools, seen through driving sources and the flow of creation</a> (in Japanese))</p>
+<p>The answers differ because each touches a different part of the same thing. Where this parable comes from, how it has been told, and how it differs from saying that "the structures are similar" are covered in "<a href="blind-men-elephant.html">What is 'the blind men and the elephant'?</a>" (in Japanese; under construction).</p>
+<p>The story has been cited in religion and in science as well, to show how people declare the whole from one aspect alone.</p>
+<p>The Indian religious teacher Ramakrishna told this story at the gathering for his birthday on 11 March 1883, when telling a Vaishnava goswami who was present about people who quarrel, each saying that only their own religion is true. He says that someone who has seen only one aspect of God limits God to that aspect.</p>
+<p>The physicist Bohm cited the story in his textbook <em>Quantum Theory</em> (1951), where he explains the particle and wave behavior of light (<a href="ldd-physics-en.html">How far does it resemble physics in structure?</a>).</p>
+<p>Idries Shah rewrote the story as one in which scientists keep debating in front of a magnified image of a surface like skin, and as the camera pulls back, it turns out to be an elephant. Richard Williams made Shah's rewritten story into a short animated film in 1965 (the script, according to Shah's foundation, was by Shah). The story is included as the title story of the 1970 book <em>The Dermis Probe</em>.</p>
+</details>
+
+</div></details><details class="sec" id="love-driven-development-looks-at-what-moves-things-behind-the-seven" open><summary><h2 class="sec-h2">Love-Driven Development looks at what moves things behind the seven</h2></summary><div class="secbody">
+
+
+<p>Love-Driven Development looks one step further for why goals, motivation and visions arise ("<a href="ldd-concept-en.html#ldd-what">Definition of Love-Driven Development</a>"). It sees the driving source of a project as perhaps being the lack one feels as a gap from the stability of connection ("<a href="ldd-love-en.html#ldd-conclusion">That is the driving source of projects</a>").</p>
+<p>In the table of management studies, markets, goals, motivation and the entrepreneur's mind are lined up as driving sources. Following on from the point that there is no framework for analyzing the founders of family businesses that have lasted a thousand years, only about three generations at most, pjdhiro says this.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> So management studies and the concept of management are vortices too</p>
+</blockquote>
+<p>In every project, people move within the distortion of the field without being able to fully intend or fully control.</p>
+<p>The table's row for "the inside of the person" was set down as right as long as one does not ask where empathy and motivation well up from. In this view, motivation, and what is called intrinsic motivation too, are vortices in the same distortion, and what they well up from is this lack ("<a href="business-words-en.html#ldd-intrinsic">Intrinsic motivation</a>" in "Where are the words of business misunderstood?").</p>
+<p>After reading this section, pjdhiro added one viewpoint about the entrepreneur's mind.</p>
+<blockquote class="reader-callout reader-request">
+<p><a id="ldd-drift"></a><strong>pjdhiro's view (translated by Claude):</strong> There is a viewpoint I want to add here. Aren't the personality and physical traits called entrepreneurial "manifestations of something equivalent"? For example, being driven by Love toward the direction called results is common to humankind, but some people drift in the direction of money, honor or power, and others are drawn to things that don't make money, like knowledge or descendants. I want to treat this phenomenon, which might be called "personality", as equivalent. Not good and bad, but each being a manifestation. Understanding that leads to "acceptance". And of course to the recognition of separation called diversity.</p>
+</blockquote>
+<p>pjdhiro's view of personality as the strength and tendencies of psychological defense is in the chapter "<a href="love-driven-dev-en.html#ldd-defense">The mind has mechanisms to protect itself</a>" of the original reader.</p>
+</div></details><details class="sec" id="open-questions" open><summary><h2 class="sec-h2">Open questions</h2></summary><div class="secbody">
+
+
+<ul>
+<li>What moves the entrepreneur's mind?</li>
+<li>How could one find out what was moving the people who began family businesses that have lasted a thousand years?</li>
+</ul>
+</div></details><details class="sec" id="how-this-page-was-made" open><summary><h2 class="sec-h2">How this page was made</h2></summary><div class="secbody">
+
+
+<p>This page moves and rearranges the chapter "What has management studies seen as the driving source?" in Part 1 of the reader "What I Want to Call Love-Driven Development β", and the passage on management studies that was in Part 6. The way the table is divided into seven and the "Situations where it works" column are Claude's arrangement.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="love-driven-dev-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What I Want to Call Love-Driven Development β</span><span class="reader-linkcard__sub">What drives us to do projects? Why do we try to become something different from what we were?</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html</span></span>
+</a>
+</div>
+
+<p>The <a href="ldd-drivers.html">Japanese page</a> also has a figure that connects the two views, which this English page does not have.</p>
+</div></details><details class="sec" id="sources"><summary><h2 class="sec-h2">Sources</h2></summary><div class="secbody">
+
+
+<p>Sources: Mintzberg, Ahlstrand &amp; Lampel (1998) <em>Strategy Safari</em> (full text checked, in translation, against the <a href="https://web.archive.org/web/20191020102857/https://www.m-vg.de/mediafiles/Leseprobe/9783898796750.pdf">Wayback Machine record of the publisher's reading sample</a> (20 October 2019) of the German translation <em>Strategy Safari. Der Wegweiser durch den Dschungel des strategischen Managements</em>, tr. J. T. A. Wegberg, FinanzBuch Verlag, 2012; Saxe's poem at the opening, pp.15–17) / Saxe "The Blind Men and the Elephant" (full text checked against the public-domain edition of <em>The Poems of John Godfrey Saxe</em> (1872) <a href="https://en.wikisource.org/wiki/The_Poems_of_John_Godfrey_Saxe/The_Blind_Men_and_the_Elephant">on Wikisource</a>; scans 279–281) / Kotler, Kartajaya &amp; Setiawan (2010) <em>Marketing 3.0</em> (<a href="https://media.wiley.com/product_data/excerpt/24/04705988/0470598824.pdf">full text checked against the publisher Wiley's excerpt; chapter 1 p.4</a>) and (2021) <em>Marketing 5.0</em> (<a href="https://catalogimages.wiley.com/images/db/pdf/9781119668510.excerpt.pdf">full text checked against the publisher Wiley's excerpt; chapter 1 pp.3, 5</a>) / Nonaka &amp; Katsumi (2020) <em>Kyōkan keiei</em> [Empathy management] (in Japanese; full text checked against the <a href="https://bookplus.nikkei.com/atcl/column/032900009/011300261/">introduction published on Nikkei BOOK Plus on 20 January 2023</a> by Nikkei BP, the publisher of the book). The grouping of the table and the "Situations where it works" column are Claude's arrangement. / The Leicester City example: UEFA, "<a href="https://www.uefa.com/uefachampionsleague/news/0236-0e96579ac381-9a18124c9a02-1000--premier-league-champions-leicester-sack-ranieri">Premier League champions Leicester sack Ranieri</a>" (23 February 2017; full text checked: the dismissal nine months after the title, one point above the relegation zone with 13 games left, the club's statement).</p>
+
+
+<p>Sources: The Ramakrishna story: <em>The Gospel of Sri Ramakrishna</em>, M's (Mahendranath Gupta's) record translated into English by Swami Nikhilananda (English translation 1942; the edition of Sri Ramakrishna Math, Madras, full text checked against <a href="https://archive.org/details/in.ernet.dli.2015.462256">the copy in the Digital Library of India</a>; the entry for 11 March 1883, p.191) / Bohm (1951) <em>Quantum Theory</em>, Prentice-Hall (the Dover reprint [an unabridged republication of the 1951 edition], full text checked against <a href="https://books.google.co.jp/books?id=GKVGDwAAQBAJ&amp;pg=PA26">the publisher's preview on Google Books</a>; p.26) / Shah (1970) <em>The Dermis Probe</em> (full text checked against <a href="https://idriesshahfoundation.org/pdfviewer/the-dermis-probe/">the 2016 edition that The Idries Shah Foundation publishes free of charge</a>; note on the film p.xi, the title story pp.1–3).</p>
+
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="love-driven-dev-en.html">What I Want to Call Love-Driven Development β</a> ・
+                <a href="ldd-drivers.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

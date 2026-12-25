@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 825" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img" aria-label="五つの手順の見取り図。一、重要なことを丸で囲む。二、関係を線で結ぶ。三、線に関係の名前を付ける。四、くり返して、隠れていた丸を足す。五、線の集まる所を上へ持ち上げ、横の線はリンクで残す。使った人が迷ったら、一か二へ戻る。">
+<rect x="0" y="0" width="640" height="825" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="15" y="15" width="295" height="255" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="31" y="49" font-size="24" fill="#2e3a6e" text-anchor="start" font-weight="700">1　囲む</text>
+<text x="31" y="77" font-size="19" fill="#334155" text-anchor="start">重要なことを丸で</text>
+<circle cx="68" cy="137" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="158" cy="117" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="253" cy="142" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="63" cy="217" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="163" cy="232" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="258" cy="222" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<rect x="330" y="15" width="295" height="255" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="346" y="49" font-size="24" fill="#2e3a6e" text-anchor="start" font-weight="700">2　つなぐ</text>
+<text x="346" y="77" font-size="19" fill="#334155" text-anchor="start">関係を線で</text>
+<line x1="383" y1="137" x2="473" y2="117" stroke="#334155" stroke-width="2.5"/>
+<line x1="473" y1="117" x2="568" y2="142" stroke="#334155" stroke-width="2.5"/>
+<line x1="383" y1="137" x2="378" y2="217" stroke="#334155" stroke-width="2.5"/>
+<line x1="473" y1="117" x2="478" y2="232" stroke="#334155" stroke-width="2.5"/>
+<line x1="568" y1="142" x2="573" y2="222" stroke="#334155" stroke-width="2.5"/>
+<line x1="478" y1="232" x2="573" y2="222" stroke="#334155" stroke-width="2.5"/>
+<circle cx="383" cy="137" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="473" cy="117" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="568" cy="142" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="378" cy="217" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="478" cy="232" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="573" cy="222" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<rect x="15" y="285" width="295" height="255" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="31" y="319" font-size="24" fill="#2e3a6e" text-anchor="start" font-weight="700">3　名付ける</text>
+<text x="31" y="347" font-size="19" fill="#334155" text-anchor="start">線に、関係の名前を</text>
+<line x1="68" y1="407" x2="158" y2="387" stroke="#334155" stroke-width="2.5"/>
+<line x1="158" y1="387" x2="253" y2="412" stroke="#334155" stroke-width="2.5"/>
+<line x1="68" y1="407" x2="63" y2="487" stroke="#334155" stroke-width="2.5"/>
+<line x1="158" y1="387" x2="163" y2="502" stroke="#334155" stroke-width="2.5"/>
+<line x1="253" y1="412" x2="258" y2="492" stroke="#334155" stroke-width="2.5"/>
+<line x1="163" y1="502" x2="258" y2="492" stroke="#334155" stroke-width="2.5"/>
+<rect x="96.0" y="390.0" width="34" height="14" rx="7" fill="#8a7040" stroke="#ffffff" stroke-width="2"/>
+<rect x="188.5" y="392.5" width="34" height="14" rx="7" fill="#8a7040" stroke="#ffffff" stroke-width="2"/>
+<rect x="48.5" y="440.0" width="34" height="14" rx="7" fill="#8a7040" stroke="#ffffff" stroke-width="2"/>
+<rect x="143.5" y="437.5" width="34" height="14" rx="7" fill="#8a7040" stroke="#ffffff" stroke-width="2"/>
+<rect x="238.5" y="445.0" width="34" height="14" rx="7" fill="#8a7040" stroke="#ffffff" stroke-width="2"/>
+<rect x="193.5" y="490.0" width="34" height="14" rx="7" fill="#8a7040" stroke="#ffffff" stroke-width="2"/>
+<circle cx="68" cy="407" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="158" cy="387" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="253" cy="412" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="63" cy="487" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="163" cy="502" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="258" cy="492" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<rect x="330" y="285" width="295" height="255" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="346" y="319" font-size="24" fill="#2e3a6e" text-anchor="start" font-weight="700">4　くり返す</text>
+<text x="346" y="347" font-size="19" fill="#334155" text-anchor="start">隠れていた丸を足す</text>
+<line x1="383" y1="407" x2="378" y2="487" stroke="#334155" stroke-width="2.5"/>
+<line x1="568" y1="412" x2="573" y2="492" stroke="#334155" stroke-width="2.5"/>
+<line x1="478" y1="447" x2="383" y2="407" stroke="#334155" stroke-width="2.5"/>
+<line x1="478" y1="447" x2="473" y2="387" stroke="#334155" stroke-width="2.5"/>
+<line x1="478" y1="447" x2="568" y2="412" stroke="#334155" stroke-width="2.5"/>
+<line x1="478" y1="447" x2="378" y2="487" stroke="#334155" stroke-width="2.5"/>
+<line x1="478" y1="447" x2="478" y2="502" stroke="#334155" stroke-width="2.5"/>
+<line x1="478" y1="447" x2="573" y2="492" stroke="#334155" stroke-width="2.5"/>
+<circle cx="383" cy="407" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="473" cy="387" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="568" cy="412" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="378" cy="487" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="478" cy="502" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="573" cy="492" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="478" cy="447" r="22" fill="#b04050" stroke="#b04050" stroke-width="2.5"/>
+<rect x="15" y="555" width="295" height="255" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="31" y="589" font-size="24" fill="#2e3a6e" text-anchor="start" font-weight="700">5　持ち上げる</text>
+<text x="31" y="617" font-size="19" fill="#334155" text-anchor="start">線の集まる所を上へ</text>
+<line x1="93" y1="672" x2="53" y2="762" stroke="#334155" stroke-width="2.5"/>
+<line x1="93" y1="672" x2="128" y2="762" stroke="#334155" stroke-width="2.5"/>
+<circle cx="93" cy="672" r="24" fill="#2e3a6e" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="53" cy="762" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="128" cy="762" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<line x1="233" y1="672" x2="198" y2="762" stroke="#334155" stroke-width="2.5"/>
+<line x1="233" y1="672" x2="268" y2="762" stroke="#334155" stroke-width="2.5"/>
+<circle cx="233" cy="672" r="24" fill="#2e3a6e" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="198" cy="762" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="268" cy="762" r="17" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<line x1="145" y1="762" x2="181" y2="762" stroke="#b04050" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="163" y="799" font-size="19" fill="#b04050" text-anchor="middle">横の線は、リンクで残す</text>
+<rect x="330" y="555" width="295" height="255" rx="12" fill="#ffffff" stroke="#b04050" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="477" y="673" font-size="24" fill="#b04050" text-anchor="middle" font-weight="700">使った人が迷ったら</text>
+<text x="477" y="709" font-size="24" fill="#b04050" text-anchor="middle" font-weight="700">1 か 2 へ戻る</text>
+</svg>

@@ -11,7 +11,7 @@
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「感情処理とは」のページです（工事中）。感情処理（心理学の研究でも使われる語。このサイトでは pjdhiro の整理として、感情を受け止め、整理し、消化する、くり返しの過程を指す）が、何を受けて、何をして、何を渡すのかを、入力から出力まで通して案内する概念ページ。対の「情報処理とは」と同じ作り。pjdhiro が 2025 年に書いた流れ（入力＝瞑想・情動伝染、処理＝感情メタ認知・心理的境界・価値・受容、出力＝解釈・慈悲。処理しきれないものは投影や行動化として漏れる。このページでは、瞑想を入力の前に置く準備とする）を段ごとに短く書き、詳しい話は段ごとの概念ページ（止観とは・共感とは・メタ認知とは・自他境界とは・心理的防衛機制とは）へ案内する。心の層と OSI 参照モデルの対応、情報処理と並ぶ流れ図、分析する作業での実装例として心の現状分析手法を置く。
+この文書は「感情処理とは」のページです（工事中）。感情処理とは、感情が湧く入力から出力までの、変換の流れです。感じたり、気づいて名づけたりするうちに、受けたものは形を変えて、言葉やふるまいとして外へ出ます。そのうち望まれる感情処理を分けて置きます。心理学の研究での使われ方（ラックマン・フォアとコザック・ベイカーたちなど）を照らし、感情調整や感情表出との違い、このサイトでの使い方を分けて説明します。このサイトでの使い方は pjdhiro の整理で（入力＝情動伝染、処理＝感情メタ認知・心理的境界・価値・受容、出力＝解釈・慈悲。瞑想は入力の前の準備）、章「このサイトの中で」にあります。段ごとの詳しい話は、概念ページ（止観とは・情動伝染とは・共感とは・メタ認知とは・自他境界とは・価値とは・受容とは・解釈とは・慈悲とは・心理的防衛機制とは）に分けています。pjdhiro の事例は emotional-processing-mine.html に分けています。一般の定義と pjdhiro の整理を混ぜて引かないでください。
   pjdhiro 本人の言葉は「pjdhiro の見方：」「pjdhiro のたとえ：」で引用（誤字と表記だけ直した）。図の日本語の訳と図の読みは Claude。
   文責は Claude。
   ============================================================================
@@ -33,7 +33,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="pd-knowledge-place" content="src">
-    <meta name="pd-knowledge-authorship" content="pjdhiro-view">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-question">
     <meta name="pd-page-status" content="draft">
     <meta name="pd-knowledge-type" content="own-lib">
     <meta name="pd-dita-type" content="pdTerm">
@@ -42,22 +42,22 @@
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/emotional-processing.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
-    <meta name="description" content="感情処理（心理学の研究でも使われる語。このサイトでは pjdhiro の整理として、感情を受け止め、整理し、消化する、くり返しの過程を指す）が、何を受けて、何をして、何を渡すのかを、入力から出力まで通して案内する概念ページ。対の「情報処理とは」と同じ作り。pjdhiro が 2025 年に書いた流れ（入力＝瞑想・情動伝染、処理＝感情メタ認知・心理的境界・価値・受容、出力＝解釈・慈悲。処理しきれないものは投影や行動化として漏れる。このページでは、瞑想を入力の前に置く準備とする）を段ごとに短く書き、詳しい話は段ごとの概念ページ（止観とは・共感とは・メタ認知とは・自他境界とは・心理的防衛機制とは）へ案内する。心の層と OSI 参照モデルの対応、情報処理と並ぶ流れ図、分析する作業での実装例として心の現状分析手法を置く。">
+    <meta name="description" content="感情処理とは、感情が湧く入力から出力までの、変換の流れです。感じたり、気づいて名づけたりするうちに、受けたものは形を変えて、言葉やふるまいとして外へ出ます。そのうち望まれる感情処理を分けて置きます。心理学の研究での使われ方（ラックマン・フォアとコザック・ベイカーたちなど）を照らし、感情調整や感情表出との違い、このサイトでの使い方を分けて説明します。">
     <meta property="og:title" content="感情処理とは">
-    <meta property="og:description" content="感情処理（心理学の研究でも使われる語。このサイトでは pjdhiro の整理として、感情を受け止め、整理し、消化する、くり返しの過程を指す）が、何を受けて、何をして、何を渡すのかを、入力から出力まで通して案内する概念ページ。対の「情報処理とは」と同じ作り。pjdhiro が 2025 年に書いた流れ（入力＝瞑想・情動伝染、処理＝感情メタ認知・心理的境界・価値・受容、出力＝解釈・慈悲。処理しきれないものは投影や行動化として漏れる。このページでは、瞑想を入力の前に置く準備とする）を段ごとに短く書き、詳しい話は段ごとの概念ページ（止観とは・共感とは・メタ認知とは・自他境界とは・心理的防衛機制とは）へ案内する。心の層と OSI 参照モデルの対応、情報処理と並ぶ流れ図、分析する作業での実装例として心の現状分析手法を置く。">
+    <meta property="og:description" content="感情処理とは、感情が湧く入力から出力までの、変換の流れです。感じたり、気づいて名づけたりするうちに、受けたものは形を変えて、言葉やふるまいとして外へ出ます。そのうち望まれる感情処理を分けて置きます。心理学の研究での使われ方（ラックマン・フォアとコザック・ベイカーたちなど）を照らし、感情調整や感情表出との違い、このサイトでの使い方を分けて説明します。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/emotional-processing.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/emotional-processing.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="pjdhiro のコミュニケーションの流れ図の上の部分。左に情報処理、右に感情処理の列があり、入力の段の瞑想・フィードバック・メッセージ・情動伝染が、処理の段の二重拘束へつながる">
+    <meta property="og:image:alt" content="pjdhiro のコミュニケーションの流れ図の上の部分。左に記号情報処理、右に感情処理の列があり、入力の段の瞑想・フィードバック・メッセージ・情動伝染が、処理の段の二重拘束へつながる">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="感情処理とは">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/emotional-processing.png">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-04">
-    <meta property="article:modified_time" content="2026-12-20">
+    <meta property="article:modified_time" content="2026-12-24">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -71,14 +71,14 @@
         {
           "@type": "Article",
           "headline": "感情処理とは",
-          "description": "感情処理（心理学の研究でも使われる語。このサイトでは pjdhiro の整理として、感情を受け止め、整理し、消化する、くり返しの過程を指す）が、何を受けて、何をして、何を渡すのかを、入力から出力まで通して案内する概念ページ。対の「情報処理とは」と同じ作り。pjdhiro が 2025 年に書いた流れ（入力＝瞑想・情動伝染、処理＝感情メタ認知・心理的境界・価値・受容、出力＝解釈・慈悲。処理しきれないものは投影や行動化として漏れる。このページでは、瞑想を入力の前に置く準備とする）を段ごとに短く書き、詳しい話は段ごとの概念ページ（止観とは・共感とは・メタ認知とは・自他境界とは・心理的防衛機制とは）へ案内する。心の層と OSI 参照モデルの対応、情報処理と並ぶ流れ図、分析する作業での実装例として心の現状分析手法を置く。",
-          "keywords": "感情処理, 情報処理, コミュニケーション, 瞑想, 情動伝染, 感情メタ認知, 心理的境界, 価値, 受容, 投影, 行動化, プロジェクトデザイン論",
+          "description": "感情処理とは、感情が湧く入力から出力までの、変換の流れです。感じたり、気づいて名づけたりするうちに、受けたものは形を変えて、言葉やふるまいとして外へ出ます。そのうち望まれる感情処理を分けて置きます。心理学の研究での使われ方（ラックマン・フォアとコザック・ベイカーたちなど）を照らし、感情調整や感情表出との違い、このサイトでの使い方を分けて説明します。",
+          "keywords": "感情処理, 感情調整, 感情表出, 記号情報処理, コミュニケーション, 瞑想, 情動伝染, 感情メタ認知, 心理的境界, 価値, 受容, 投影, 行動化, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
           "mainEntity": {"@type": "DefinedTerm", "name": "感情処理", "url": "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-04",
-          "dateModified": "2026-12-20",
+          "dateModified": "2026-12-24",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "感情処理"}, {"@type": "Thing", "name": "コミュニケーション"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -97,47 +97,55 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「感情処理とは」のページです（工事中）。感情処理（心理学の研究でも使われる語。このサイトでは pjdhiro の整理として、感情を受け止め、整理し、消化する、くり返しの過程を指す）が、何を受けて、何をして、何を渡すのかを、入力から出力まで通して案内する概念ページ。対の「情報処理とは」と同じ作り。pjdhiro が 2025 年に書いた流れ（入力＝瞑想・情動伝染、処理＝感情メタ認知・心理的境界・価値・受容、出力＝解釈・慈悲。処理しきれないものは投影や行動化として漏れる。このページでは、瞑想を入力の前に置く準備とする）を段ごとに短く書き、詳しい話は段ごとの概念ページ（止観とは・共感とは・メタ認知とは・自他境界とは・心理的防衛機制とは）へ案内する。心の層と OSI 参照モデルの対応、情報処理と並ぶ流れ図、分析する作業での実装例として心の現状分析手法を置く。情報処理（入力・処理・出力をつなぎ作業をつなぐ。作業の日程を表すガントチャートや、作業の範囲を分ける WBS もこちらに置く）だけで見ると抜けるものとして切り出した理由を書き、pjdhiro の実践（在る・分ける、「光をあて、風で包む」）と、このサイトのつながる読み物（プロジェクトデザイン概論・不安とは・安心とは・心理的安全性とは・共感とは・メタ認知とは・止観とは・心理的防衛機制とは・自我の発達段階とは）を案内する。</p>
+        <p>これは「感情処理とは」のページです（工事中）。感情処理とは、感情が湧く入力から出力までの、変換の流れです。感じたり、気づいて名づけたりするうちに、受けたものは形を変えて、言葉やふるまいとして外へ出ます。そのうち望まれる感情処理を分けて置きます。心理学の研究での使われ方（ラックマン・フォアとコザック・ベイカーたちなど）を照らし、感情調整や感情表出との違い、このサイトでの使い方を分けて説明します。このサイトでの使い方は pjdhiro の整理で（入力＝情動伝染、処理＝感情メタ認知・心理的境界・価値・受容、出力＝解釈・慈悲。瞑想は入力の前の準備）、章「このサイトの中で」にあります。段ごとの詳しい話は、概念ページ（止観とは・情動伝染とは・共感とは・メタ認知とは・自他境界とは・価値とは・受容とは・解釈とは・慈悲とは・心理的防衛機制とは）に分けています。pjdhiro の事例は emotional-processing-mine.html に分けています。一般の定義と pjdhiro の整理を混ぜて引かないでください。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-20<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/blob/13860dd2c62ab687117d5e320c07e89e7f951a7c/pd/knowledge/research/emotional-processing/READER-emotional-processing.md">ver. 1.022</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/emotional-processing/READER-emotional-processing.md">GitHub の原稿</a><br>
-                注記：価値と受容の段は、まだ短い説明だけです。出力の慈悲の段は、まだ説明がありません。
+                注記：創造の5段階と、段階の受け取られ方の章は工事中です。段ごとの語は別のページに分けていて、解釈と慈悲のページは、まだ一旦の定義がありません。
             </div>
             <header class="reader-hero">
-                <h1>感情処理とは <span class="reader-version" data-reader-version="1.053" title="版。直すたびに 0.001 上がります">ver. 1.053</span></h1>
-                <p class="reader-subtitle">情報処理と並んで動く、もう一つの処理系</p>
+                <h1>感情処理とは <span class="reader-version" data-reader-version="1.070" title="版。直すたびに 0.001 上がります">ver. 1.070</span></h1>
+                <p class="reader-subtitle">感情が湧く入力から、出力までの、変換の流れ</p>
             </header>
             <article class="reader-article prose-block">
-<!--組み立ての決まり：情報処理とはと感情処理とは（emotional-processing・information-processing）は対の概念ページで、構造を似たものにそろえる。どちらも入力から出力までの総論のガイドで、ファサードの関数のような位置付け：各段から各論の概念ページ（モジュール）を呼び出し、各論はここに書かない。一事例のページ（心の現状分析手法）は、分析する段での実装例として案内する。片方の章立てを変えたら、もう片方も見る（stance.md 1-4・decisions.md の両ページの行。2026-12-12）-->
-
 <div class="reader-lead glow-card" id="ep-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>このページは、pjdhiro の見方を Claude が出典と照らしてまとめ、感情処理という概念を、入力から出力まで通して解説しています。</p>
+<p>このページは、pjdhiro の問いに Claude が研究を調べて答え、感情処理という概念を解説し、このサイトでの使い方を分けて紹介しています。</p>
 <p>問い：感情処理とは、何を受けて、何をして、何を渡すことでしょうか。</p>
-<p>今のところの答え：pjdhiro の見方では、感情処理は、外から受けた感情を観て、人と自分の感情を分け、受け入れて、解釈と慈悲を渡す、くり返しの過程です。</p>
-<p>骨格：これまでの言われ方と語の来歴から始め、入力から出力までの一旦の定義、層に積まれた処理、創造の5段階、このサイトでの意味、発達の段階へと進みます。</p>
+<p>今のところの答え：感情が湧く入力から、言葉やふるまいとして外へ出る出力までの、変換の流れです。</p>
+<p>骨格：入力から出力までの一旦の定義を先に置き、研究での使われ方と語の来歴、似た語との違い、層に積まれた処理へ進み、そのあとで、このサイトでの使い方を見ます。</p>
 </div>
 
-<p>対になる情報処理も、同じ作りで定義しています。</p>
+<p>pjdhiro が湧いた感情を実際にどう受け止めているかは、事例のページに分けています。</p>
 <div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="emotional-processing-mine.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/emotional-processing.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理のプロセス（私の場合）</span><span class="reader-linkcard__sub">湧いたものを受け止めて、消化し、渡すまでの、一つの事例（🚧 工事中）。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing-mine.html</span></span>
+</a>
+</div>
+
+<p>対になる記号情報処理も、同じ作りで定義しています。二つを包む広い意味の情報処理は、別のページにあります。</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="symbolic-processing.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">記号情報処理とは</span><span class="reader-linkcard__sub">記号の面を主に見た側面を、入力から出力まで通して見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/symbolic-processing.html</span></span>
+</a>
 <a class="reader-linkcard glow-link" href="information-processing.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">情報処理とは</span><span class="reader-linkcard__sub">情報処理が、何を受けて、何をすることかを定義する。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/information-processing.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">情報処理とは</span><span class="reader-linkcard__sub">信号を受けて、解き、ほかの形に変えて渡す処理を、二つの側面を包んで見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/information-processing.html</span></span>
 </a>
 </div>
 
 <p class="reader-summary__title" id="overview">概要</p>
 
-<p class="reader-lead"><span class="reader-lead__label">注意</span>このページは、pjdhiro の見方をまとめたページです。このページの流れと六つの要素は、pjdhiro の整理です。pjdhiro の言葉は、帰属を付けて引きます。図の日本語は Claude の訳で、図の読みは Claude の読みです。</p>
-
-<p class="reader-lead"><span class="reader-lead__label">問い</span>このサイトでいう感情処理とは、何を受けて、何をして、何を渡すことでしょうか。</p>
+<p class="reader-lead"><span class="reader-lead__label">問い</span>感情処理とは、何を受けて、何をして、何を渡すことでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-pjdhiro は、感情処理を、感情を受け止め、整理し、消化する、くり返しの過程と見ています。入力は情動伝染で、外の環境や人から、感情の刺激を受け取ります。処理は感情メタ認知・心理的境界・価値・受容で、感情を観て、人の感情と自分の感情を分け、価値を見出し、受け入れます。出力は解釈と慈悲です。瞑想は、入力の前に心を 0 にそろえる準備の作業だ、と pjdhiro は見ています。処理しきれないものは、溜まったり、投影や行動化のような形で漏れたりする、とも pjdhiro は書いています。感情処理は、言葉や記号を扱う情報処理と、並行して処理しながら、たがいに依存している、とも pjdhiro は見ています。
+<p>感情処理は、感情が湧く入力から出力までの、変換の流れです。感じたり、気づいて名づけたりするうちに、受けたものは形を変えて、言葉やふるまいとして外へ出ます。そのうち、ほかの体験や行動が妨げられない所まで収めていくものを、このページでは、<a href="#ep-desired">望まれる感情処理</a>と呼び分けます。心理学の研究では、この過程の全体を指すことも、感情を理解しようとする働きのような一部を指すこともあります。</p>
+<p>このサイトでは、pjdhiro の整理に沿って、人から移ってくる感情を受け取る所から、解釈と慈悲を渡す所までを指して使います（<a href="#ep-site-definition">このサイトでの使い方</a>）。</p>
 </div>
 
 <details id="fig-emotional-processing-definition-props" data-peek hidden><summary>感情処理のクラス図のプロパティ</summary>
@@ -147,9 +155,10 @@ pjdhiro は、感情処理を、感情を受け止め、整理し、消化する
 <li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
 <li>クラス：「感情処理」</li>
 <li>何の一種か（汎化）：「情報処理」</li>
-<li>性質（属性）：「入力の前」「入力」「処理」「出力」「処理しきれないもの」</li>
+<li>性質（属性）：「入力」「処理」「出力」「処理しきれないもの」</li>
+<li>部分（集約。部分は、それだけでも成り立つ）：「止観」「情動伝染」「メタ認知」「自他境界」「価値」「受容」「解釈」「慈悲」</li>
 <li>つながり（関連）：「心の現状分析手法」「Love駆動開発」「心理的安全性」</li>
-<li>区別するもの：「研究での感情処理」</li>
+<li>区別するもの：「感情調整」「感情表出」</li>
 <li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
 <li>読み取り元：ページに置いた class の印</li>
 <li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
@@ -159,80 +168,137 @@ pjdhiro は、感情処理を、感情を受け止め、整理し、消化する
 <p class="fig-title"><b>感情処理のクラス図</b> <a class="info-i" href="#fig-emotional-processing-definition-props" aria-label="感情処理のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-emotional-processing-definition" data-zoom data-zoom-title="感情処理のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 618" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="感情処理のクラス図。感情処理は、信号を処理する広い意味での情報処理の一部。性質は五つ：入力の前は瞑想で心を 0 にそろえる、入力は情動伝染、処理は感情メタ認知・心理的境界・価値・受容、出力は解釈・慈悲、処理しきれないものは溜まり、漏れる。心の現状分析手法（処理の実装例）・Love駆動開発・心理的安全性につながり、研究での感情処理（流れの一部を指す）とは区別する。創造の5段階と段階の受け取られ方の二つの切り口を実現し、どちらも工事中。">
-<rect width="1200" height="618" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 870" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「感情処理」のクラスがあります。一般の語「情報処理」の下位に立ちます。性質は、「入力」（出来事に触れる）、「処理」（評価・体験・気づき・名づけ）、「出力」（感情を表す）、「処理しきれないもの」（考えや行動の乱れとして残る）です。つながりの線が、「心の現状分析手法」（処理の実装例）、「Love駆動開発」（感情処理の考えが流れ込む）、「心理的安全性」（思ったことを言えるか）へ伸びます。区別の線が、「感情調整」（目的のために、感情に働きかける）、「感情表出」（含むかどうかが、論によって違う）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。">
+<rect width="1440" height="870" fill="#ffffff"/>
 <a class="uml-link" href="information-processing.html" aria-label="情報処理のページへ"><title>情報処理のページへ</title>
-<rect x="470" y="30" width="260" height="60" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="600" y="55" font-size="16" text-anchor="middle" fill="#334155">（一般の語）</text>
-<text class="uml-link__name" x="600" y="78" font-size="22" text-anchor="middle" fill="#0f172a">情報処理</text>
-<path transform="translate(712 34) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="840" y="68" font-size="22" text-anchor="middle" fill="#0f172a">情報処理</text>
+<path transform="translate(952 34) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<rect x="382.5" y="190" width="435" height="358" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="234" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">感情処理</text>
-<rect x="382.5" y="112" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="457.5" y="137" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="457.5,150 457.5,190" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M449.5,174.0 L457.5,190 L465.5,174.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="467.5" y="174" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="382.5" y1="258" x2="817.5" y2="258" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#感情処理を一旦どう定義するか入力から出力まで" aria-label="性質「入力の前」の章へ"><title>性質「入力の前」の章へ</title>
-<rect class="uml-link__hit" x="388.5" y="265" width="423" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="400.5" y="299" font-size="19" text-anchor="start" fill="#0f172a">入力の前：瞑想で、心を 0 にそろえる</text>
-</a>
-<a class="uml-link" href="#感情処理を一旦どう定義するか入力から出力まで" aria-label="性質「入力」の章へ"><title>性質「入力」の章へ</title>
-<rect class="uml-link__hit" x="388.5" y="321" width="423" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="400.5" y="355" font-size="19" text-anchor="start" fill="#0f172a">入力：情動伝染</text>
+<text x="982" y="52" font-size="15" text-anchor="start" fill="#334155">一般の語</text>
+<rect x="593.9" y="279.0" width="492.2" height="302" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="323.0" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">感情処理</text>
+<rect x="593.9" y="193.0" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="668.9" y="210.0" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="668.9" y="230.0" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="668.9,239.0 668.9,279.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M660.9,263.0 L668.9,279.0 L676.9,263.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="678.9" y="263.0" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="593.9" y1="347.0" x2="1086.1" y2="347.0" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#入力から出力までに起きること" aria-label="性質「入力」の章へ"><title>性質「入力」の章へ</title>
+<rect class="uml-link__hit" x="599.9" y="354.0" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="388.0" font-size="19" text-anchor="start" fill="#0f172a">入力 = 出来事に触れる</text>
 </a>
 <a class="uml-link" href="#処理は層に積まれて動く" aria-label="性質「処理」の章へ"><title>性質「処理」の章へ</title>
-<rect class="uml-link__hit" x="388.5" y="377" width="423" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="400.5" y="411" font-size="19" text-anchor="start" fill="#0f172a">処理：感情メタ認知・心理的境界・価値・受容</text>
+<rect class="uml-link__hit" x="599.9" y="410.0" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="444.0" font-size="19" text-anchor="start" fill="#0f172a">処理 = 評価・体験・気づき・名づけ</text>
 </a>
 <a class="uml-link" href="#感情処理を一旦どう定義するか入力から出力まで" aria-label="性質「出力」の章へ"><title>性質「出力」の章へ</title>
-<rect class="uml-link__hit" x="388.5" y="433" width="423" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="400.5" y="467" font-size="19" text-anchor="start" fill="#0f172a">出力：解釈・慈悲</text>
+<rect class="uml-link__hit" x="599.9" y="466.0" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="500.0" font-size="19" text-anchor="start" fill="#0f172a">出力 = 感情を表す</text>
 </a>
 <a class="uml-link" href="#感情処理を一旦どう定義するか入力から出力まで" aria-label="性質「処理しきれないもの」の章へ"><title>性質「処理しきれないもの」の章へ</title>
-<rect class="uml-link__hit" x="388.5" y="489" width="423" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="400.5" y="523" font-size="19" text-anchor="start" fill="#0f172a">処理しきれないもの：溜まる、漏れる</text>
+<rect class="uml-link__hit" x="599.9" y="522.0" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="556.0" font-size="19" text-anchor="start" fill="#0f172a">処理しきれないもの = 考えや行動の乱れとして残る</text>
 </a>
-<polyline points="600,190 600.0,106.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="616" y="148" font-size="16" text-anchor="start" fill="#334155">信号を処理する広い意味での</text>
-<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">心の現状分析手法</text>
-<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">処理の実装例</text>
-<polyline points="270,73.0 382.5,204" fill="none" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
-<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
-<text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">中心の読み物</text>
-<path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="840,279.0 840.0,106.0" fill="none" stroke="#1d4ed8" stroke-width="2"/><path d="M840,90 L848.0,106.0 L832.0,106.0 Z" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="856" y="148" font-size="16" text-anchor="start" fill="#1d4ed8">信号を処理する広い意味での</text>
+<text x="20" y="26" font-size="15" text-anchor="start" fill="#334155">感情処理の部分</text>
+<polyline points="230,62.0 522.95,62.0" fill="none" stroke="#15803d" stroke-width="2"/>
+<polyline points="230,122.0 522.95,122.0" fill="none" stroke="#15803d" stroke-width="2"/>
+<polyline points="230,182.0 522.95,182.0" fill="none" stroke="#15803d" stroke-width="2"/>
+<polyline points="230,242.0 522.95,242.0" fill="none" stroke="#15803d" stroke-width="2"/>
+<polyline points="230,302.0 522.95,302.0" fill="none" stroke="#15803d" stroke-width="2"/>
+<polyline points="230,362.0 522.95,362.0" fill="none" stroke="#15803d" stroke-width="2"/>
+<polyline points="230,422.0 522.95,422.0" fill="none" stroke="#15803d" stroke-width="2"/>
+<polyline points="230,482.0 522.95,482.0" fill="none" stroke="#15803d" stroke-width="2"/>
+<polyline points="522.95,62.0 522.95,482.0" fill="none" stroke="#15803d" stroke-width="2"/><polyline points="522.95,293.0 569.9,293.0" fill="none" stroke="#15803d" stroke-width="2"/><path d="M593.9,293.0 L581.9,285.0 L569.9,293.0 L581.9,301.0 Z" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<a class="uml-link" href="shikan.html" aria-label="止観のページへ"><title>止観のページへ</title>
+<rect x="20" y="40" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="69.0" font-size="18" text-anchor="middle" fill="#0f172a">止観</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,165.0 382.5,204" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="238" y="55.0" font-size="15" text-anchor="start" fill="#334155">瞑想の段</text>
+<a class="uml-link" href="emotional-contagion.html" aria-label="情動伝染のページへ"><title>情動伝染のページへ</title>
+<rect x="20" y="100" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="129.0" font-size="18" text-anchor="middle" fill="#0f172a">情動伝染</text>
+<path transform="translate(210 104) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="115.0" font-size="15" text-anchor="start" fill="#334155">入力の段</text>
+<a class="uml-link" href="metacognition.html" aria-label="メタ認知のページへ"><title>メタ認知のページへ</title>
+<rect x="20" y="160" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="189.0" font-size="18" text-anchor="middle" fill="#0f172a">メタ認知</text>
+<path transform="translate(210 164) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="175.0" font-size="15" text-anchor="start" fill="#334155">感情メタ認知の段</text>
+<a class="uml-link" href="self-other-boundary.html" aria-label="自他境界のページへ"><title>自他境界のページへ</title>
+<rect x="20" y="220" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="249.0" font-size="18" text-anchor="middle" fill="#0f172a">自他境界</text>
+<path transform="translate(210 224) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="235.0" font-size="15" text-anchor="start" fill="#334155">心理的境界の段</text>
+<a class="uml-link" href="value.html" aria-label="価値のページへ"><title>価値のページへ</title>
+<rect x="20" y="280" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="309.0" font-size="18" text-anchor="middle" fill="#0f172a">価値</text>
+<path transform="translate(210 284) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="295.0" font-size="15" text-anchor="start" fill="#334155">処理の段</text>
+<a class="uml-link" href="acceptance.html" aria-label="受容のページへ"><title>受容のページへ</title>
+<rect x="20" y="340" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="369.0" font-size="18" text-anchor="middle" fill="#0f172a">受容</text>
+<path transform="translate(210 344) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="355.0" font-size="15" text-anchor="start" fill="#334155">処理の段</text>
+<a class="uml-link" href="interpretation.html" aria-label="解釈のページへ"><title>解釈のページへ</title>
+<rect x="20" y="400" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="429.0" font-size="18" text-anchor="middle" fill="#0f172a">解釈</text>
+<path transform="translate(210 404) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="415.0" font-size="15" text-anchor="start" fill="#334155">出力の段</text>
+<a class="uml-link" href="compassion.html" aria-label="慈悲のページへ"><title>慈悲のページへ</title>
+<rect x="20" y="460" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="489.0" font-size="18" text-anchor="middle" fill="#0f172a">慈悲</text>
+<path transform="translate(210 464) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="475.0" font-size="15" text-anchor="start" fill="#334155">出力の段</text>
+<a class="uml-link" href="psyche-asis.html" aria-label="心の現状分析手法のページへ"><title>心の現状分析手法のページへ</title>
+<rect x="20" y="520" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="549.0" font-size="18" text-anchor="middle" fill="#0f172a">心の現状分析手法</text>
+<path transform="translate(210 524) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="535.0" font-size="15" text-anchor="start" fill="#334155">処理の実装例</text>
+<polyline points="230,542.0 476,542.0 593.9,542.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
+<rect x="20" y="580" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="609.0" font-size="18" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
+<path transform="translate(210 584) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="595.0" font-size="15" text-anchor="start" fill="#334155">感情処理の考えが流れ込む</text>
+<polyline points="230,602.0 476,602.0 593.9,567.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="psychological-safety.html" aria-label="心理的安全性のページへ"><title>心理的安全性のページへ</title>
-<rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">心理的安全性</text>
-<text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">思ったことを言えるか</text>
-<path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="640" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="669.0" font-size="18" text-anchor="middle" fill="#0f172a">心理的安全性</text>
+<path transform="translate(210 644) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,257.0 382.5,257.0" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">研究での感情処理</text>
-<text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">«区別» 流れの一部を指す</text>
-<polyline points="382.5,349.0 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,341.0 L270,349.0 L286.0,357.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="238" y="655.0" font-size="15" text-anchor="start" fill="#334155">思ったことを言えるか</text>
+<polyline points="230,662.0 476,662.0 593.9,567.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<rect x="20" y="700" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="729.0" font-size="18" text-anchor="middle" fill="#0f172a">感情調整</text>
+<text x="256" y="715.0" font-size="11" text-anchor="start" fill="#334155">«区別» 目的のために、感情に働きかける</text>
+<polyline points="593.9,567.0 476,722.0 230,722.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,714.0 L230,722.0 L246.0,730.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<rect x="20" y="760" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="789.0" font-size="18" text-anchor="middle" fill="#0f172a">感情表出</text>
+<text x="256" y="775.0" font-size="11" text-anchor="start" fill="#334155">«区別» 含むかどうかが、論によって違う</text>
+<polyline points="593.9,567.0 476,782.0 230,782.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,774.0 L230,782.0 L246.0,790.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text class="uml-link__name" x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+<path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
 </a>
-<polyline points="817.5,214 890,214 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1172" y="116" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
+<polyline points="1086.1,323.0 1144,323.0 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<rect x="930" y="140" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1055" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text class="uml-link__name" x="1055" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
 </a>
-<polyline points="817.5,214 890,214 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1172" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
-<text x="898" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>
+<polyline points="1086.1,323.0 1144,323.0 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>感情処理を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -251,15 +317,19 @@ pjdhiro は、感情処理を、感情を受け止め、整理し、消化する
 <tbody>
 <tr>
 <td data-label="項目">定義</td>
-<td data-label="中身">感情を受け止め、整理し、消化する、くり返しの過程（pjdhiro の見方）。入力は情動伝染、処理は感情メタ認知・心理的境界・価値・受容、出力は解釈と慈悲</td>
+<td data-label="中身">感情が湧く入力から出力までの、変換の流れ（pjdhiro の見方と研究の記述から組んだ、一旦の定義）</td>
 </tr>
 <tr>
-<td data-label="項目">このページの視点</td>
-<td data-label="中身">入力から出力までを通して見る総論。段ごとの詳しい話は、それぞれの概念ページに任せる</td>
+<td data-label="項目">望まれる感情処理</td>
+<td data-label="中身">心を乱す出来事に触れて湧いた感情を、気づき、感じ、名づけ、表しながら、ほかの体験や行動が妨げられない所まで収めていく過程</td>
+</tr>
+<tr>
+<td data-label="項目">このサイトでの使い方</td>
+<td data-label="中身">感情を受け止め、整理し、消化する、くり返しの過程（pjdhiro の見方）</td>
 </tr>
 <tr>
 <td data-label="項目">対になるもの</td>
-<td data-label="中身">言葉や記号を扱う情報処理（「<a href="information-processing.html">情報処理とは</a>」）。二つは並んで動く</td>
+<td data-label="中身">言葉や記号の面を主に見た記号情報処理（「<a href="symbolic-processing.html">記号情報処理とは</a>」）</td>
 </tr>
 <tr>
 <td data-label="項目">効く条件</td>
@@ -272,18 +342,72 @@ pjdhiro は、感情処理を、感情を受け止め、整理し、消化する
 </details>
 
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
-<details class="sec" id="感情処理はこれまでどう言われてきたか" open><summary><h2 class="sec-h2">感情処理は、これまでどう言われてきたか</h2></summary><div class="secbody">
+<details class="sec" id="感情処理を一旦どう定義するか入力から出力まで" open><summary><h2 class="sec-h2">感情処理を、一旦どう定義するか：入力から出力まで</h2></summary><div class="secbody">
 
 
-<p><a id="ep-what"></a>「感情処理」の語は、心理学の研究でも使われてきました。このサイトでいう感情処理は、pjdhiro の整理です。</p>
+<p><a id="ep-definition"></a>このページは、感情処理を、一旦次のように置きます。</p>
+<p><strong>感情処理は、感情が湧く入力から出力までの、変換の流れです。</strong></p>
+<p>感じたり、気づいて名づけたりするうちに、受けたものは形を変えて、言葉やふるまいとして外へ出ます。pjdhiro は、感情処理を、変換に近いものと見ています。変換と見ると、どんな形で出ても、感情処理の中に入ります。良い形で出たものだけを指す語ではありません。</p>
+<p>この定義は、広く、曖昧なまま置いています。これから狭まっていくだろう、と pjdhiro は見ています。</p>
+<h3 id="望まれる感情処理">望まれる感情処理</h3>
+<p><a id="ep-desired"></a>感情処理のうち、望まれるものは、もっと狭く書けます。</p>
+<p><strong>望まれる感情処理は、心を乱す出来事に触れて湧いた感情を、気づき、感じ、名づけ、表しながら、ほかの体験や行動が妨げられない所まで収めていく過程です。</strong></p>
+<p>アンガーマネジメント（怒りとの付き合い方を学ぶ取り組み）のようなものは、こちらに当たります。</p>
+<p>望まれる形にならない処理も、感情処理です。幼い子のイヤイヤ期や、思春期のように、周りとぶつかり、迷惑をかけながら処理していく時期があります。悪いとされるふるまいも、心の発達に必要なものだ、と pjdhiro は見ています。</p>
+<p>二つに分ける見方と、「変換の流れ」は、pjdhiro のものです。望まれる感情処理の文は、心理学者のラックマンの定義と、ベイカーたちのモデルから、Claude が組みました。</p>
+<h3 id="入力から出力までに起きること">入力から出力までに起きること</h3>
+<p>ベイカーたちのモデルは、感情処理を、入力から出力までの流れとして書いています（マルティーノたち 2019 の紹介による）。</p>
+<div class="tablefit cols-2" id="ep-general-flow">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>流れ</th>
+<th>起きること</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="流れ">入力</td>
+<td data-label="起きること">出来事に触れる。意識していることも、気づいていないこともある</td>
+</tr>
+<tr>
+<td data-label="流れ">処理：評価</td>
+<td data-label="起きること">出来事の意味を、すばやく、意識しないうちに見積もる</td>
+</tr>
+<tr>
+<td data-label="流れ">処理：体験</td>
+<td data-label="起きること">感情を、一つのまとまりとして感じる。感情に気づき、見分けて名づけ、もとになった出来事と結びつける</td>
+</tr>
+<tr>
+<td data-label="流れ">出力</td>
+<td data-label="起きること">感情を、ふさわしい形で表す</td>
+</tr>
+<tr>
+<td data-label="流れ">残ったとき</td>
+<td data-label="起きること">嫌な感情を、長く、または過度に避けたり抑えたりすると、考えが割り込んできたり、行動や体験が乱れたりすることがある</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>真ん中に来るのは、感情を体験することです。紹介されている流れの中に、感情を消すことは出てきません。</p>
+</div></details><details class="sec" id="感情処理はこれまでどう言われてきたか" open><summary><h2 class="sec-h2">感情処理は、これまでどう言われてきたか</h2></summary><div class="secbody">
+
+
+<p><a id="ep-what"></a>研究での感情処理は、一つの意味にそろっていません。過程の全体を指す使い方と、その一部を指す使い方があります。</p>
 <details class="ps-sub" id="ep-research" open data-peek-title="研究で使われてきた感情処理（感情処理とは）"><summary>研究で使われてきた感情処理</summary>
 
-<p>ストレスへの対処（コーピング）の研究では、スタントンらが作った尺度が、自分が感じていることを理解しようとし、その意義を探すことで対処しようとする働きを、感情処理（emotional processing）と呼んでいます。感じていることを外に出す感情表出は、それとは別の下位尺度として扱っています（内田・山崎 2007、p.101 の紹介による）。</p>
-<p>不安や恐怖の治療の研究では、フォアとコザックが 1986 年に、ラックマンの 1980 年の定義（感情の反応が鎮まっていく過程）を紹介しています。そのうえで、恐怖の記憶の構造に新しい情報が取り込まれて変わることとして、捉え直しています（フォアとコザック 1986、p.22）。</p>
-<p>どちらも、感情を受け取ってから外へ出すまでの全体ではなく、その一部を指しています。</p>
+<p><strong>乱れが収まっていく過程として</strong><br>ラックマンは 1980 年に、感情処理を、感情の乱れが吸収され、ほかの体験や行動が妨げられずに進められる所まで減っていく過程、と定義しました（マルティーノたち 2019 の引用による）。人は、出会う嫌な出来事のほとんどを、うまく処理している、ともラックマンは述べています。</p>
+<p><strong>恐怖の記憶が変わる過程として</strong><br>不安や恐怖の治療の研究では、フォアとコザックが 1986 年に、ラックマンの定義を、感情の反応が鎮まっていく過程として紹介しました。そのうえで、恐怖の記憶の構造に新しい情報が取り込まれて変わることとして、捉え直しています（フォアとコザック 1986、p.22）。</p>
+<p><strong>入力から出力までの流れとして</strong><br>ベイカーたちは、ラックマンの考えをもとに、出来事に触れてから感情を表すまでのモデルを作りました。つまずきは、出来事の登録・評価・体験・気づき・表出の、どの段階でも起こりうるとされます（ゲイたち 2017 の紹介による。ベイカーも著者の一人）。</p>
+<p><strong>感情を理解しようとする対処として</strong><br>ストレスへの対処（コーピング）の研究では、スタントンたちが作った尺度が、自分が感じていることを理解しようとし、その意義を探すことで対処しようとする働きを、感情処理と呼んでいます。感情を外に出す感情表出は、別の下位尺度です（内田・山崎 2007、p.101 の紹介による）。</p>
+<p><strong>脳の働きとして</strong><br>脳の研究では、もっと広く使われます。エトキンたちの総説は、恐怖や不安を例に、感情の評価と表出にかかわる働きと、感情を生む領域を調整する働きの両方を、感情処理への寄与として扱っています（エトキンたち 2011、要旨）。</p>
+<p>ベイカーたちのモデルは、入力から出力までの全体を指します。スタントンたちの尺度は、その途中の、理解する働きを指します。</p>
 <details class="acc"><summary>出典</summary>
 
-<p>出典：<a href="https://doi.org/10.2132/personality.16.100">内田香奈子・山崎勝之（2007）</a>「大学生用感情コーピング尺度の作成ならびに信頼性，妥当性の検討」『パーソナリティ研究』16(1):100–109（<a href="https://www.jstage.jst.go.jp/article/personality/16/1/16_1_100/_pdf/-char/ja">J-STAGE の公開 PDF</a>で本文を確認。感情処理と感情表出の区別は p.101）／<a href="https://doi.org/10.1037/0033-2909.99.1.20">Foa &amp; Kozak (1986)</a> "Emotional processing of fear: Exposure to corrective information", <em>Psychological Bulletin</em> 99(1):20–35（<a href="http://www.personal.kent.edu/~dfresco/CBT_Readings/foa_&amp;_kozak_1986.pdf">大学の教員の頁に置かれた誌面の写し</a>で本文を確認。ラックマンの定義の紹介と、新しい情報を取り込むという見方は p.22）。ラックマン（1980）の定義は、フォアとコザックの p.22 の紹介によります。</p>
+<p>出典：<a href="https://doi.org/10.1177/2055102919844501">Martino et al. (2019)</a> "Longitudinal effect of emotional processing on psychological symptoms in women under 50 with breast cancer", <em>Health Psychology Open</em> 6(1)（<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6475855/">PMC の版</a>で本文を確認。ラックマンの定義の引用と、ベイカーたちのモデルの紹介は序の部分）／<a href="https://doi.org/10.1037/0033-2909.99.1.20">Foa &amp; Kozak (1986)</a> "Emotional processing of fear: Exposure to corrective information", <em>Psychological Bulletin</em> 99(1):20–35（<a href="http://www.personal.kent.edu/~dfresco/CBT_Readings/foa_&amp;_kozak_1986.pdf">大学の教員の頁に置かれた誌面の写し</a>で本文を確認。p.22）／<a href="https://doi.org/10.1186/s12883-017-0803-8">Gay et al. (2017)</a> "Anxiety, emotional processing and depression in people with multiple sclerosis", <em>BMC Neurology</em> 17:43（<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5324294/">PMC の版</a>で本文を確認。段階の並びは序の部分）／<a href="https://doi.org/10.2132/personality.16.100">内田香奈子・山崎勝之（2007）</a>「大学生用感情コーピング尺度の作成ならびに信頼性，妥当性の検討」『パーソナリティ研究』16(1):100–109（<a href="https://www.jstage.jst.go.jp/article/personality/16/1/16_1_100/_pdf/-char/ja">J-STAGE の公開 PDF</a>で本文を確認。感情処理と感情表出の区別は p.101）／<a href="https://doi.org/10.1016/j.tics.2010.11.004">Etkin, Egner &amp; Kalisch (2011)</a> "Emotional processing in anterior cingulate and medial prefrontal cortex", <em>Trends in Cognitive Sciences</em> 15(2):85–93（<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3035157/">PMC の著者稿</a>で確認）。ラックマン・ベイカーたち・スタントンたちの論は、それぞれ上の論文の紹介によります。</p>
+<p>原文：「a process whereby emotional disturbances are absorbed, and decline to the extent that other experiences and behaviour can proceed without disruption」（ラックマン 1980, p.51。Martino et al. 2019 の引用から）</p>
 <p>原文：「a process by which emotional responses decrease. In contrast to this definition, our view that emotional processing involves incorporation of new information」（Foa &amp; Kozak 1986, p.22）</p>
 </details>
 
@@ -292,137 +416,32 @@ pjdhiro は、感情処理を、感情を受け止め、整理し、消化する
 </div></details><details class="sec" id="感情処理という語はどこから来たか" open><summary><h2 class="sec-h2">感情処理という語は、どこから来たか</h2></summary><div class="secbody">
 
 
+<p>研究の語としては、1980 年のラックマンの論文が、のちの研究で起点として引かれています。フォアとコザックは 1986 年に恐怖の治療の理論へ、ベイカーたちは 2000 年代に、入力から出力までのモデルと質問紙へ広げました。</p>
 <details class="ps-sub" id="ep-site" open><summary>このサイトでいう感情処理</summary>
 
-<p>このサイトでいう感情処理は、pjdhiro が 2025 年の初めに、自分のブログで使い始めた言い方です。感情を受け取ってから外へ出すまでを、一つの流れとして指します。</p>
-<p>pjdhiro は、感情の流れや構造を、分子や電子のように、架空の粒の「感情子」として捉えています。心理学の概念や用語を使いながら、禅の価値観を通じて、内と外の調和と成長を目指す取り組みとして、この見方を使っています。</p>
-<blockquote class="reader-callout reader-request">
-<p><strong>pjdhiro のたとえ：</strong>この流れは、生命活動における食事と排泄のように、感情を取り込み、内的に処理し、不必要なものを排出して新たなエネルギーに変える循環として例えることができます。また、計算機に例えることもできます。私自身を関数とし、環境や対象を引数として取り込むことで、内外の値を相互作用的に更新していくイメージです。</p>
-</blockquote>
-<p>pjdhiro は、この過程を探ることが、自分を深く理解し成長させることになると同時に、共感や心理的安全性、デザイン思考や<a href="agile.html">アジャイル</a>といった、プロジェクトに要る概念の深い理解につながる、と見ています。事業や市場の開発だけでなく、人生というプロジェクトや、家族、組織のような、人が関わるあらゆる場面に当てはめられる、とも見ています。</p>
+<p>このサイトでいう感情処理は、pjdhiro が 2025 年の初めに、自分のブログで使い始めた言い方です。感情を受け取ってから外へ出すまでを、一つの流れとして指します。食事と排泄にたとえた説明と、感情を粒に見立てた「感情子」の話は、事例のページの「<a href="emotional-processing-mine.html#epm-metaphor">たとえると、食事と排泄のよう</a>」にあります。</p>
 </details>
 
 </div></details><details class="sec" id="なぜ感情処理という語が切り出されたのか" open><summary><h2 class="sec-h2">なぜ、感情処理という語が切り出されたのか</h2></summary><div class="secbody">
 
 
-<p><a id="ep-why"></a>プロジェクトのコミュニケーションを、情報処理だけで見ると、抜けるものがある、と pjdhiro は見ています。</p>
+<p>ラックマンは、人は嫌な出来事のほとんどをうまく処理しているが、感情の乱れを吸収できないと、気持ちの割り込みが多く、日々のことに集中しにくくなる、と述べました（マルティーノたち 2019 の紹介による）。思い出が何度も割り込んでくるような様子は、出来事がまだ十分に処理されていないしるしと見られます（ゲイたち 2017 の紹介による）。感情処理は、この、収まったときと収まらないときの違いを見るための語だった、と読めます（Claude の読み）。</p>
+<p><a id="ep-why"></a>このサイトでは、別のわけがあります。プロジェクトのコミュニケーションを、記号情報処理だけで見ると、抜けるものがある、と pjdhiro は見ています。</p>
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の見方：</strong>コミュニケーションには大きく二つの側面があります。耳や目で捉える、言葉や情報の側面と、心の反応を通じて感じ取る、感情の側面です。</p>
 </blockquote>
-<p>情報処理は、入力と処理と出力をつなぎ、作業をプロセス図のようにつないでいくことです。作業の日程を表すガントチャートや、作業の範囲を分ける WBS（作業分解構成図）も、こちらに置いています。PMBOK ガイドのようなプロジェクトの教科書が詳しく扱ってきたのも、こちらだ、と pjdhiro は見ています。言葉や記号で情報を伝え、理解することは、情報科学を中心に、論理学や社会学でも詳しく扱われてきた、とも見ています。pjdhiro は、自分のブログでは、情報処理の解説を省き、感情処理に焦点を当てて書いてきました。</p>
-<p>頭脳の働きと心の働きを、別のものと見る人もいます。コミュニケーションを語るときも、情報と感情は分けて語られることがあり、コンピュータの通信には感情がありません。一方で、信号を処理するという広い見方に立つと、人は、記号と感情を同時に、互いに頼り合いながら処理している、と pjdhiro は見ています。感情処理は、その見方から、信号を処理する広い意味での情報処理の一部として切り出した語です。</p>
-<p>情報処理の側から見た一旦の定義は、概念ページ「<a href="information-processing.html#ip-definition">情報処理とは</a>」にあります。</p>
+<p>記号情報処理は、入力と処理と出力をつなぎ、作業をプロセス図のようにつないでいくことです。作業の日程を表すガントチャートや、作業の範囲を分ける WBS（作業分解構成図）も、こちらに置いています。PMBOK ガイドのようなプロジェクトの教科書が詳しく扱ってきたのも、こちらだ、と pjdhiro は見ています。言葉や記号で情報を伝え、理解することは、情報科学を中心に、論理学や社会学でも詳しく扱われてきた、とも見ています。pjdhiro は、自分のブログでは、記号情報処理の側の解説を省き、感情処理に焦点を当てて書いてきました。</p>
+<p>頭脳の働きと心の働きを、別のものと見る人もいます。コミュニケーションを語るときも、情報と感情は分けて語られることがあり、コンピュータの通信には感情がありません。一方で、信号を処理するという広い見方に立つと、人は、記号と感情を同時に、互いに頼り合いながら処理している、と pjdhiro は見ています。感情処理は、その見方から、信号を処理する広い意味での情報処理の、一つの側面として切り出した語です。</p>
+<p>広い意味の情報処理の一旦の定義は、概念ページ「<a href="information-processing.html#ip-definition">情報処理とは</a>」にあります。対になる記号情報処理は、「<a href="symbolic-processing.html">記号情報処理とは</a>」にあります。</p>
 </div></details><details class="sec" id="感情処理の陰に隠れる細かな事柄" open><summary><h2 class="sec-h2">感情処理の陰に隠れる細かな事柄</h2></summary><div class="secbody">
 
 
-<p>🚧 工事中</p>
-</div></details><details class="sec" id="感情処理を一旦どう定義するか入力から出力まで" open><summary><h2 class="sec-h2">感情処理を、一旦どう定義するか：入力から出力まで</h2></summary><div class="secbody">
+<p><a id="ep-shadow"></a>感情処理と取り違えやすい語が、二つあります。</p>
+<p><strong>感情調整</strong><br>感情調整は、心の健康を安定させるといった目的のために、感情に働きかけようとすることを主に指します。感情処理は、つらい出来事を乗り越えていく過程が、何によって妨げられるかに目を向けます。自分の感情が分からないことは、感情処理の見方では、処理を妨げるものとして調べられます（マロティたち 2022）。ただ、二つの考えは近く、ベイカーたちのモデルを感情調整のモデルと呼ぶ論文もあります（ゲイたち 2017）。</p>
+<p><strong>感情表出</strong><br>感情を外に出すことです。スタントンたちの尺度では、感情処理と並ぶ別のものです。ベイカーたちのモデルでは、感情処理の出力の段に入ります。同じ「感情処理」でも、表すことを含むかどうかが、論によって違います。</p>
+<details class="acc"><summary>出典</summary>
 
-
-<blockquote class="reader-callout reader-request">
-<p><a id="ep-definition"></a><strong>pjdhiro の見方：</strong>感情処理とは、感情を受け止め、整理や消化する、繰り返しのプロセスです。</p>
-</blockquote>
-<p>pjdhiro は、この処理を、関数のようなものとしても書いています。用語の「性格」の項で、pjdhiro は次のように書いています。</p>
-<blockquote class="reader-callout reader-request">
-<p><strong>pjdhiro の見方：</strong>人には、ある瞬間の心理パターン（感情処理ライブラリのメソッド・関数のような）があって、それを不断に用いている。同じような状況で同じパターンの処理がされているように見えるので、性格と呼ばれる偏りになる。</p>
-</blockquote>
-<p><a id="ep-flow-table"></a>pjdhiro は、感情処理の流れを、入力・処理・出力の三つに分けています。HOME の図「<a href="../index.html#pd-flow-title">プロジェクトデザインのフロー</a>」では、このページは自分の処理の段に置かれていますが、感情処理そのものにも、入力・処理・出力があります。下の「情報処理と、並んで動く」の流れ図では、瞑想が中央の上に、感情処理の出力が情動伝染にありますが、このページでは、瞑想を入力の前に置く準備とし、入力を情動伝染、出力を解釈と慈悲と置きます。</p>
-<div class="tablefit">
-
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>流れ</th>
-<th>要素</th>
-<th>pjdhiro が添えた言葉</th>
-<th>詳しく見る先</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="流れ">入力の前</td>
-<td data-label="要素">瞑想</td>
-<td data-label="pjdhiro が添えた言葉">感情処理を始めるための準備。心をそろえ直し、内側を静かに見つめる</td>
-<td data-label="詳しく見る先"><a href="shikan.html">止観とは</a></td>
-</tr>
-<tr>
-<td data-label="流れ">入力</td>
-<td data-label="要素">情動伝染</td>
-<td data-label="pjdhiro が添えた言葉">外の環境や人との関わりから、感情の刺激を受け取る。内では、自分の体の反応や違和感を手がかりに、感情や思考を意識のうちで捉える</td>
-<td data-label="詳しく見る先"><a href="empathy.html#気持ちがうつる情動伝染">共感とは</a></td>
-</tr>
-<tr>
-<td data-label="流れ">処理</td>
-<td data-label="要素">感情メタ認知・心理的境界・価値・受容</td>
-<td data-label="pjdhiro が添えた言葉">メタ認知を使って、感情を観て、自分の反応を外から見る。心理的境界を意識して、人の感情と自分の感情を分ける</td>
-<td data-label="詳しく見る先"><a href="metacognition.html">メタ認知とは</a>・<a href="self-other-boundary.html">自他境界とは</a></td>
-</tr>
-<tr>
-<td data-label="流れ">出力</td>
-<td data-label="要素">解釈・慈悲</td>
-<td data-label="pjdhiro が添えた言葉">処理した後の感情を出す。処理しきれないものは、溜まったり、漏れたり（投影・行動化など）する</td>
-<td data-label="詳しく見る先"><a href="defense-mechanisms.html">心理的防衛機制とは</a></td>
-</tr>
-</tbody>
-</table></div>
-</div>
-
-<p>段ごとに、受けるもの・すること・渡すものを、短く書きます。詳しい話は、段ごとの「詳しく見る先」にあります。</p>
-<details class="ps-sub" id="瞑想" open><summary>瞑想：整える、そろえ直す、在る</summary>
-
-<p>瞑想は、入力の前に置く、感情処理を始めるための準備の作業だ、と pjdhiro は見ています。散らばった意識を整え、心を 0 にそろえて、自分の感情に気づく土台を作ります。次の段に渡すのは、わずかな感情の変化にも気づける、静かな状態です。</p>
-<p>瞑想を、pjdhiro は止観として行っていて、心を 0 にそろえることを C 言語の bzero() 関数にたとえています。そのたとえと来歴は「<a href="shikan.html#sk-pjdhiro">止観とは</a>」にあります。</p>
-</details>
-
-<details class="ps-sub" id="情動伝染" open><summary>情動伝染：つながる、取り入れる、分け合う</summary>
-
-<p>情動伝染は、ある人の感情が、自然に、多くは意識の外で、別の人に移ることです。pjdhiro は、これをコミュニケーションの最初の入り口と見ています。受けるのは、外の環境や人からの感情の刺激です。次の段に渡すのは、自分の中に湧いた感情や、体の反応です。pjdhiro は、東日本大震災の復興の現場で、人の感情が流れ込んでくるように湧く体験を振り返る中で、この語にたどり着いた、と書いています。</p>
-<blockquote class="reader-callout reader-request">
-<p><strong>pjdhiro の見方：</strong>重要なのは、「情動伝染」という言葉の厳密な定義そのものではありません。まずは、感情のやり取りが実際に起きていることに気づくことが大切です。</p>
-</blockquote>
-<p>研究の中で情動伝染がどう定義されてきたかは、「共感とは」の「<a href="empathy.html#気持ちがうつる情動伝染">気持ちがうつる、情動伝染</a>」にあります。</p>
-</details>
-
-<details class="ps-sub" id="感情メタ認知" open><summary>感情メタ認知：気づく、知る、心の中を分ける</summary>
-
-<p>感情メタ認知は、自分の感情を、外から観察するように意識することです。受けた感情を外から捉え、その意味や背景を知ることで、それに合った応じ方ができるようになる、と pjdhiro は見ています。</p>
-<div id="ep-labeling" data-peek-title="感情処理とは：感情メタ認知の段から">
-
-<p>心の中を分けることの一つに、いま感じている感情に、言葉で名前を付けることがあります。心理学は、これを感情のラベリングと呼び、どこまで細かく見分けられるかを、感情の粒度と呼んで調べてきました。研究の話は、「メタ認知とは」の「<a href="metacognition.html#mc-labeling">感情に名前を付ける、どこまで細かく見分ける</a>」にあります。</p>
-</div>
-
-<p>メタ認知という語が研究でどう定義されてきたかは「<a href="metacognition.html">メタ認知とは</a>」に、心の中の動きを一つずつ指さしていく pjdhiro の実践は「<a href="shikan.html">止観とは</a>」にあります。</p>
-</details>
-
-<details class="ps-sub" id="心理的境界" open><summary>心理的境界：自分と人を分ける</summary>
-
-<p>心理的境界は、自分の感情と人の感情を区別する力です。人の感情とのあいだに、ほどよい距離を保つことで、状況を見て分けることができる、と pjdhiro は見ています。</p>
-<div id="ep-bowen" data-peek-title="感情処理とは：心理的境界の段から">
-
-<p>自分と人を分けたうえで、つながり続ける形に近いものを、家族の心理学は「自己の分化」と呼んできました。研究の話は、「自他境界とは」の「<a href="self-other-boundary.html#sb-bowen">つながりながら分かれる、自己の分化</a>」にあります。</p>
-</div>
-
-<p>自分と人の感情が分かれていない所から分けていくこと、分けたうえで分け合うことは「<a href="self-other-boundary.html">自他境界とは</a>」にあります。人の感情を自分のもののように感じながら、それに巻き込まれない、という共感の見方は、「共感とは」の「<a href="empathy.html#かのようにを保つ共感的理解">「かのように」を保つ、共感的理解</a>」にあります。</p>
-</details>
-
-<details class="ps-sub" id="価値" open><summary>価値：生まれる、見出す、分かる</summary>
-
-<p>人は、自分と人の、いろいろな感情や、善悪・好き嫌いのような込み入った心の動きから、「価値」を感じ取る、と pjdhiro は見ています。この価値は、レーダーチャートのように、多くの次元の釣り合いとしてあり、それを定義し、評価することが大事だ、とも見ています。</p>
-<p>この段を詳しく見る概念ページは、🚧 まだありません。</p>
-</details>
-
-<details class="ps-sub" id="受容" open><summary>受容：許す、在る、分け合う</summary>
-
-<p>受容は、感情を否定せず、その感情があることを受け入れることです。諦念や忍耐に似た面もあるが、感情と共にいることで心が穏やかになり、信頼や自信を築く土台にもなる、と pjdhiro は見ています。</p>
-<p>この段を詳しく見る概念ページは、🚧 まだありません。</p>
-</details>
-
-<details class="ps-sub" id="処理しきれないもの" open><summary>出力と、処理しきれないもの</summary>
-
-<p>処理した感情は、外へ出ていきます。pjdhiro は、その出力を、解釈と慈悲の二つの語で書いています。</p>
-<p>慈悲：🚧 工事中</p>
-<p>処理しきれないものは、溜まったり、投影や行動化のような形で漏れたりします。</p>
-<p>投影や行動化は、心理学で防衛（不安や苦痛から心を守る動き）と呼ばれてきたものの名前です。防衛の種類と、それが周りの人にどう現れるかは「<a href="defense-mechanisms.html">心理的防衛機制とは</a>」に、何が脅威に見えるかが自我の発達段階ごとにどう違うと書かれてきたかは「<a href="developmental-stages.html#何が脅威に見えどう守るかが段階で変わる">自我の発達段階とは</a>」にあります。</p>
+<p>出典：<a href="https://doi.org/10.1038/s41598-022-14712-x">Maroti et al. (2022)</a> "Psychometric properties of the emotional processing scale in individuals with psychiatric symptoms and the development of a brief 15-item version", <em>Scientific Reports</em> 12（出版社の公開版で本文を確認。感情調整との違いは序の部分）。ほかは、章「感情処理は、これまでどう言われてきたか」の出典にあります。</p>
 </details>
 
 </div></details><details class="sec" id="処理は層に積まれて動く" open><summary><h2 class="sec-h2">処理は、層に積まれて動く</h2></summary><div class="secbody">
@@ -430,11 +449,11 @@ pjdhiro は、感情処理を、感情を受け止め、整理し、消化する
 
 <details class="ps-sub" id="ep-layers" open data-peek-title="縦に積んで見る：心の層と、通信の七つの層（感情処理とは）"><summary>縦に積んで見る：心の層と、通信の七つの層</summary>
 
-<p>上の章では、感情処理を、入力から出力へ横に並べて見てきました。pjdhiro は、心の働きを、縦に積み上がった層としても見ています。いちばん下に、身体や心の信号の層があります。その上で、感情や認知の処理の層が動きます。いちばん上で、思考や言葉や知識の層が動きます。上の層は、下の層が処理した結果の上で動きます。</p>
+<p>「<a href="#ep-definition">感情処理を、一旦どう定義するか</a>」の章では、感情処理を、入力から出力へ横に並べて見ました。pjdhiro は、心の働きを、縦に積み上がった層としても見ています。いちばん下に、身体や心の信号の層があります。その上で、感情や認知の処理の層が動きます。いちばん上で、思考や言葉や知識の層が動きます。上の層は、下の層が処理した結果の上で動きます。</p>
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の見方：</strong>身体の微細な信号の処理。物理層の、低レイヤーの。</p>
 </blockquote>
-<p>ここでいう上と下は、時間の前後ではありません。どの層も、同時に動いています。層の名の「感情や認知の処理」は、心の中ほどで動く働きを指します。このページの感情処理（入力から出力までの流れ）とは、指すものが違います。横に並べた情報処理と感情処理は、どちらか一方が上の層に当たるのではありません。この節の層の見方では、二つとも、三つの層の全部を使って動きます。</p>
+<p>ここでいう上と下は、時間の前後ではありません。どの層も、同時に動いています。層の名の「感情や認知の処理」は、心の中ほどで動く働きを指します。このページの感情処理（入力から出力までの流れ）とは、指すものが違います。横に並べた記号情報処理と感情処理は、どちらか一方が上の層に当たるのではありません。この節の層の見方では、二つとも、三つの層の全部を使って動きます。</p>
 <p>通信の世界には、この積み方とよく似た決まりがあります。ISO・IEC と、国連の専門機関 ITU の電気通信標準化部門（ITU-T）が同じ文で定めた OSI 参照モデルは、通信の働きを七つの層に分けています。いちばん下の物理層（第 1 層）は、ビットを送るための物理的なつながりを、機械的・電気的な手段で張り、保ち、解きます。いちばん上のアプリケーション層（第 7 層）は、アプリケーションが通信を使うための、ただ一つの入口です。あいだの層は、すぐ下の層のサービスを使い、すぐ上の層にサービスを渡します。層の中の働きを変えても、ほかの層に響かないように境を引く、というのが、層を分けるときの原則の一つです。</p>
 <div class="tablewrap"><table>
 <thead>
@@ -485,41 +504,150 @@ pjdhiro は、感情処理を、感情を受け止め、整理し、消化する
 <a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
 </div>
 
-<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の五段階：構造とプロセス（Five Stages of Creation）。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
 
 <p>🚧 工事中</p>
 </div></details><details class="sec" id="このサイトの中で感情処理は何を指すか" open><summary><h2 class="sec-h2">このサイトの中で、感情処理は何を指すか</h2></summary><div class="secbody">
 
 
-<details class="ps-sub" id="ep-two" open data-peek-title="情報処理と、並んで動く（感情処理とは）"><summary>情報処理と、並んで動く</summary>
+<p><a id="ep-site-definition"></a>ここからは、このサイトでの使い方です。流れと六つの要素は、pjdhiro の整理です。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>感情処理とは、感情を受け止め、整理や消化する、繰り返しのプロセスです。</p>
+</blockquote>
+<p>受け取ってから出すまでを一つの流れと見る所は、上で置いた一般の定義と同じです。違いは、入力に、人から移ってくる感情（情動伝染）を置くことと、出力に、解釈と慈悲を置くことです。</p>
+<p><a id="ep-flow-table"></a>pjdhiro は、感情処理の流れを、入力・処理・出力の三つに分けています。瞑想は、入力の前に置く準備です。</p>
+<div class="tablefit">
 
-<p>pjdhiro は、プロジェクトの実務を、物の条件に合わせる環境適応と、物でない条件を扱うコミュニケーションに分け、コミュニケーションを、さらに情報処理と感情処理に分けています。二つは、並行して処理しながら、たがいに依存している、と pjdhiro は見ています。対になる情報処理は「<a href="information-processing.html">情報処理とは</a>」が受け持ちます。</p>
-<figure class="glow-card reader-figure reader-figure--zoom" id="ep-flow" data-zoom data-zoom-title="pjdhiro が作った、コミュニケーションの流れ図（英語）"><img src="../assets/img/emotional-processing-comflow.png" alt="pjdhiro のコミュニケーションの流れ図。左に情報処理、右に感情処理の列があり、どちらも入力・処理・出力の三段に分かれる。中央の上に瞑想とフィードバック、その下に二重拘束がある。処理の段の中ほどを、多様な価値を認める、の枠が囲み、情報処理の側に解読・解釈・符号化、感情処理の側に感情メタ認知・心理的境界・感情のありのままの分析・価値・ジレンマ・受容が並ぶ。出力は、情報処理がメッセージ、感情処理が情動伝染で、どちらもフィードバックへ戻る。" style="width:100%;height:auto"><figcaption>pjdhiro が作った、コミュニケーションの流れ図（英語）。右上の「拡大する」で、大きく開けます。読み方は下の畳みにあります。</figcaption></figure>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>流れ</th>
+<th>要素</th>
+<th>pjdhiro が添えた言葉</th>
+<th>詳しく見る先</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="流れ">入力の前</td>
+<td data-label="要素">瞑想</td>
+<td data-label="pjdhiro が添えた言葉">感情処理を始めるための準備。心をそろえ直し、内側を静かに見つめる</td>
+<td data-label="詳しく見る先"><a href="shikan.html">止観とは</a></td>
+</tr>
+<tr>
+<td data-label="流れ">入力</td>
+<td data-label="要素">情動伝染</td>
+<td data-label="pjdhiro が添えた言葉">外の環境や人との関わりから、感情の刺激を受け取る。内では、自分の体の反応や違和感を手がかりに、感情や思考を意識のうちで捉える</td>
+<td data-label="詳しく見る先"><a href="emotional-contagion.html">情動伝染とは</a>・<a href="empathy.html#気持ちがうつる情動伝染">共感とは</a></td>
+</tr>
+<tr>
+<td data-label="流れ">処理</td>
+<td data-label="要素">感情メタ認知・心理的境界・価値・受容</td>
+<td data-label="pjdhiro が添えた言葉">メタ認知を使って、感情を観て、自分の反応を外から見る。心理的境界を意識して、人の感情と自分の感情を分ける</td>
+<td data-label="詳しく見る先"><a href="metacognition.html">メタ認知とは</a>・<a href="self-other-boundary.html">自他境界とは</a>・<a href="value.html">価値とは</a>・<a href="acceptance.html">受容とは</a></td>
+</tr>
+<tr>
+<td data-label="流れ">出力</td>
+<td data-label="要素">解釈・慈悲</td>
+<td data-label="pjdhiro が添えた言葉">処理した後の感情を出す。処理しきれないものは、溜まったり、漏れたり（投影・行動化など）する</td>
+<td data-label="詳しく見る先"><a href="interpretation.html">解釈とは</a>・<a href="compassion.html">慈悲とは</a>・<a href="defense-mechanisms.html">心理的防衛機制とは</a></td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>段ごとに、受けるもの・すること・渡すものを、短く書きます。詳しい話は、段ごとの「詳しく見る先」にあります。</p>
+<details class="ps-sub" id="瞑想" open><summary>瞑想：整える、そろえ直す、在る</summary>
+
+<p>瞑想は、入力の前に置く、感情処理を始めるための準備の作業だ、と pjdhiro は見ています。散らばった意識を整え、心を 0 にそろえて、自分の感情に気づく土台を作ります。次の段に渡すのは、わずかな感情の変化にも気づける、静かな状態です。</p>
+<p>瞑想を止観として説明したページは「<a href="shikan.html">止観とは</a>」です。</p>
+</details>
+
+<details class="ps-sub" id="情動伝染" open><summary>情動伝染：つながる、取り入れる、分け合う</summary>
+
+<p>情動伝染は、ある人の感情が、自然に、多くは意識の外で、別の人に移ることです。pjdhiro は、これをコミュニケーションの最初の入り口と見ています。受けるのは、外の環境や人からの感情の刺激です。次の段に渡すのは、自分の中に湧いた感情や、体の反応です。pjdhiro がこの語にたどり着いた体験は、事例のページの「<a href="emotional-processing-mine.html#epm-when">人の感情が移ってきたときに働く</a>」にあります。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>重要なのは、「情動伝染」という言葉の厳密な定義そのものではありません。まずは、感情のやり取りが実際に起きていることに気づくことが大切です。</p>
+</blockquote>
+<p>研究の中で情動伝染がどう定義されてきたかは、「共感とは」の「<a href="empathy.html#気持ちがうつる情動伝染">気持ちがうつる、情動伝染</a>」にあります。この段の語の中身は「<a href="emotional-contagion.html">情動伝染とは</a>」にあります。</p>
+</details>
+
+<details class="ps-sub" id="感情メタ認知" open><summary>感情メタ認知：気づく、知る、心の中を分ける</summary>
+
+<p>感情メタ認知は、自分の感情を、外から観察するように意識することです。受けた感情を外から捉え、その意味や背景を知ることで、それに合った応じ方ができるようになる、と pjdhiro は見ています。</p>
+<div id="ep-labeling" data-peek-title="感情処理とは：感情メタ認知の段から">
+
+<p>心の中を分けることの一つに、いま感じている感情に、言葉で名前を付けることがあります。心理学は、これを感情のラベリングと呼び、どこまで細かく見分けられるかを、感情の粒度と呼んで調べてきました。研究の話は、「メタ認知とは」の「<a href="metacognition.html#mc-labeling">感情に名前を付ける、どこまで細かく見分ける</a>」にあります。</p>
+</div>
+
+<p>メタ認知という語が研究でどう定義されてきたかは「<a href="metacognition.html">メタ認知とは</a>」に、心の中の動きを一つずつ指さしていく pjdhiro の実践は「<a href="shikan.html">止観とは</a>」にあります。</p>
+</details>
+
+<details class="ps-sub" id="心理的境界" open><summary>心理的境界：自分と人を分ける</summary>
+
+<p>心理的境界は、自分の感情と人の感情を区別する力です。人の感情とのあいだに、ほどよい距離を保つことで、状況を見て分けることができる、と pjdhiro は見ています。</p>
+<div id="ep-bowen" data-peek-title="感情処理とは：心理的境界の段から">
+
+<p>自分と人を分けたうえで、つながり続ける形に近いものを、家族の心理学は「自己の分化」と呼んできました。研究の話は、「自他境界とは」の「<a href="self-other-boundary.html#sb-bowen">つながりながら分かれる、自己の分化</a>」にあります。</p>
+</div>
+
+<p>自分と人の感情が分かれていない所から分けていくこと、分けたうえで分け合うことは「<a href="self-other-boundary.html">自他境界とは</a>」にあります。人の感情を自分のもののように感じながら、それに巻き込まれない、という共感の見方は、「共感とは」の「<a href="empathy.html#かのようにを保つ共感的理解">「かのように」を保つ、共感的理解</a>」にあります。</p>
+</details>
+
+<details class="ps-sub" id="価値" open><summary>価値：生まれる、見出す、分かる</summary>
+
+<p>人は、自分と人の、いろいろな感情や、善悪・好き嫌いのような込み入った心の動きから、「価値」を感じ取る、と pjdhiro は見ています。この価値は、レーダーチャートのように、多くの次元の釣り合いとしてあり、それを定義し、評価することが大事だ、とも見ています。</p>
+<p>この段の語の中身は「<a href="value.html">価値とは</a>」にあります。</p>
+</details>
+
+<details class="ps-sub" id="受容" open><summary>受容：許す、在る、分け合う</summary>
+
+<p>受容は、感情を否定せず、その感情があることを受け入れることです。諦念や忍耐に似た面もあるが、感情と共にいることで心が穏やかになり、信頼や自信を築く土台にもなる、と pjdhiro は見ています。</p>
+<p>この段の語の中身は「<a href="acceptance.html">受容とは</a>」にあります。</p>
+</details>
+
+<details class="ps-sub" id="処理しきれないもの" open><summary>出力と、処理しきれないもの</summary>
+
+<p>処理した感情は、外へ出ていきます。pjdhiro は、その出力を、解釈と慈悲の二つの語で書いています。二つの語の中身は「<a href="interpretation.html">解釈とは</a>」と「<a href="compassion.html">慈悲とは</a>」に置きますが、どちらも 🚧 工事中です。</p>
+<p>処理しきれないものは、溜まったり、投影や行動化のような形で漏れたりします。</p>
+<p>投影や行動化は、心理学で防衛（不安や苦痛から心を守る動き）と呼ばれてきたものの名前です。防衛の種類と、それが周りの人にどう現れるかは「<a href="defense-mechanisms.html">心理的防衛機制とは</a>」に、何が脅威に見えるかが自我の発達段階ごとにどう違うと書かれてきたかは「<a href="developmental-stages.html#何が脅威に見えどう守るかが段階で変わる">自我の発達段階とは</a>」にあります。</p>
+</details>
+
+<p>pjdhiro は、この処理を、関数のようなものとしても書いています。用語の「性格」の項で、次のように書いています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>人には、ある瞬間の心理パターン（感情処理ライブラリのメソッド・関数のような）があって、それを不断に用いている。同じような状況で同じパターンの処理がされているように見えるので、性格と呼ばれる偏りになる。</p>
+</blockquote>
+<p>HOME の図「<a href="../index.html#pd-flow-title">プロジェクトデザインのフロー</a>」では、このページは自分の処理の段に置かれています。下の流れ図では、瞑想が中央の上に、感情処理の出力が情動伝染にありますが、このページでは、入力を情動伝染、出力を解釈と慈悲と置きます。</p>
+<details class="ps-sub" id="ep-two" open data-peek-title="記号情報処理と、並んで動く（感情処理とは）"><summary>記号情報処理と、並んで動く</summary>
+
+<p>pjdhiro は、プロジェクトの実務を、物の条件に合わせる環境適応と、物でない条件を扱うコミュニケーションに分け、コミュニケーションを、さらに記号情報処理と感情処理に分けています。二つは、並行して処理しながら、たがいに依存している、と pjdhiro は見ています。対になる記号情報処理は「<a href="symbolic-processing.html">記号情報処理とは</a>」が、二つを包む広い意味の情報処理は「<a href="information-processing.html">情報処理とは</a>」が受け持ちます。</p>
+<figure class="glow-card reader-figure reader-figure--zoom" id="ep-flow" data-zoom data-zoom-title="pjdhiro が作った、コミュニケーションの流れ図"><img src="../assets/img/emotional-processing-comflow-ja.svg" alt="pjdhiro のコミュニケーションの流れ図。左に記号情報処理、右に感情処理の列があり、どちらも入力・処理・出力の三段に分かれる。中央の上に瞑想とフィードバック、その下に二重拘束がある。処理の段の中ほどを、多様な価値を認める、の枠が囲み、記号情報処理の側に解読・解釈・符号化、感情処理の側に感情メタ認知・心理的境界・感情のありのままの分析・価値・ジレンマ・受容が並ぶ。出力は、記号情報処理がメッセージ、感情処理が情動伝染で、どちらもフィードバックへ戻る。" style="width:100%;height:auto"><figcaption>pjdhiro が作った、コミュニケーションの流れ図。元は英語の図で、文字を日本語にして描き直しました。右上の「拡大する」で、大きく開けます。読み方は下の畳みにあります。</figcaption></figure>
+
+<details class="acc"><summary>元の英語の図</summary>
+
+<figure class="reader-figure" id="ep-flow-en"><img src="../assets/img/emotional-processing-comflow.png" alt="pjdhiro が作った、英語のコミュニケーションの流れ図。上の日本語の図と同じ並びで、左の列の名は Information Processing、右の列の名は Emotional Processing。" loading="lazy" style="width:100%;height:auto"><figcaption>pjdhiro が作った、元の英語の流れ図。</figcaption></figure>
+
+</details>
 
 <details class="acc"><summary>図の読み方（Claude の訳と読み）</summary>
 
-<p>図は、左の列が情報処理（Information Processing）、右の列が感情処理（Emotional Processing）です。どちらも、入力（Input）・処理（Processing）・出力（Output）の三段に分かれています。</p>
-<p><strong>入力</strong><br>情報処理の入力は、メッセージ（Message）です。感情処理の入力は、情動伝染（Emotional Contagion）です。中央の上には瞑想（Meditation）があり、その下のフィードバック（Feedback）へつながっています。</p>
-<p><strong>処理</strong><br>メッセージと情動伝染は、中央の二重拘束（Double bind。食い違う二つの知らせを同時に受け、どちらに応じても抜け出せない状態）で出会います。その下を、多様な価値を認める（Acknowledging Diverse Values）の枠が囲みます。情報処理の側には、解読（Decode）・解釈（Interpreter）・符号化（Encode）が縦に並びます。感情処理の側では、感情メタ認知（Emotional Metacognition）と心理的境界（Personal Boundaries）が、感情のありのままの分析（As-Is Analysis of Emotions）へつながります。解釈と価値（Value）のあいだには、バランスを取る（Achieving Balance）の線が引かれ、価値は、ジレンマ（Dilemmas）を通って、受容（Acceptance）へ進みます。</p>
-<p><strong>出力</strong><br>情報処理の出力はメッセージ、感情処理の出力は情動伝染です。どちらも、図の外側の線でフィードバックへ戻ります。</p>
-<p><strong>両脇の札</strong><br>左の情報処理の側には、意味の解釈・分析力・抽象と具体の思考・発散と収束の思考・アジャイル・実現が、右の感情処理の側には、マインドフルネス瞑想・EI（感情の知能）・心理的安全性・共感が、札として添えられています。</p>
+<p>括弧の中は、元の英語の図の語です。図は、左の列が記号情報処理（Information Processing）、右の列が感情処理（Emotional Processing）です。どちらも、入力（Input）・処理（Processing）・出力（Output）の三段に分かれています。</p>
+<p><strong>入力</strong><br>記号情報処理の入力は、メッセージ（Message）です。感情処理の入力は、情動伝染（Emotional Contagion）です。中央の上には瞑想（Meditation）があり、その下のフィードバック（Feedback）へつながっています。</p>
+<p><strong>処理</strong><br>メッセージと情動伝染は、中央の二重拘束（Double bind。食い違う二つの知らせを同時に受け、どちらに応じても抜け出せない状態）で出会います。その下を、多様な価値を認める（Acknowledging Diverse Values）の枠が囲みます。記号情報処理の側には、解読（Decode）・解釈（Interpreter）・符号化（Encode）が縦に並びます。感情処理の側では、感情メタ認知（Emotional Metacognition）と心理的境界（Personal Boundaries）が、感情のありのままの分析（As-Is Analysis of Emotions）へつながります。解釈と価値（Value）のあいだには、バランスを取る（Achieving Balance）の線が引かれ、価値は、ジレンマ（Dilemmas）を通って、受容（Acceptance）へ進みます。</p>
+<p><strong>出力</strong><br>記号情報処理の出力はメッセージ、感情処理の出力は情動伝染です。どちらも、図の外側の線でフィードバックへ戻ります。</p>
+<p><strong>両脇の札</strong><br>左の記号情報処理の側には、意味の解釈・分析力・抽象と具体の思考・発散と収束の思考・アジャイル・実現が、右の感情処理の側には、マインドフルネス瞑想・EI（感情の知能）・心理的安全性・共感が、札として添えられています。</p>
 <p>二つの列は、別々に流れるのではなく、二重拘束とバランスの線で交わり、フィードバックで一つの輪に戻る、と読めます。</p>
 </details>
 
 </details>
 
-<details class="ps-sub" id="ep-example" open><summary>処理の実装例：心の現状分析手法</summary>
+<details class="ps-sub" id="ep-example" open><summary>事例：pjdhiro の場合</summary>
 
-<p>このページは、感情処理の総論です。その処理を、HOME の図「<a href="../index.html#pd-flow-title">プロジェクトデザインのフロー</a>」の作業のうち「現状を分析する」で、pjdhiro が実際にどう動かしているかの例は、「<a href="psyche-asis.html">心の現状分析手法（私の場合）</a>」にあります。心を静めてそろえ、相手に溶け込んでから戻り、照らし合わせて分ける、という具体のやり方です。短くまとめたものは「<a href="psyche-asis-summary.html">心の現状分析手法（まとめ）</a>」にあります。</p>
-</details>
-
-<details class="ps-sub" id="ep-practice" open><summary>pjdhiro の実践：在る、分ける</summary>
-
-<p>pjdhiro は、感情処理の実践として、二つのことを意識している、と書いています。</p>
-<blockquote class="reader-callout reader-request">
-<p><strong>pjdhiro の見方：</strong>シンプルに二つのことを意識しています。たとえるならば、「光をあて、風で包む」ように。「在る」：心や思考に在るものに気づく。そのまま、ただ在る。「分ける」：曖昧なものを分ける（差異を明確にする）。分け合う（共有し、包み込む）。</p>
-</blockquote>
-<p>この実践は、「Love駆動開発と呼びたいもの β」の「<a href="love-driven-dev.html#ldd-practice">どう鍛えるのか、どう修行するのか</a>」にも置いています。</p>
+<p><a id="ep-practice"></a>pjdhiro が実際にどうしているかは、二つの事例のページに分けて置いています。</p>
+<ul>
+<li>湧いた感情を受け止めて、消化し、渡すまで：「<a href="emotional-processing-mine.html">感情処理のプロセス（私の場合）</a>」（🚧 工事中）</li>
+<li>自分や相手の心のいまを見る：「<a href="psyche-asis.html">心の現状分析手法（私の場合）</a>」。短くまとめたものは「<a href="psyche-asis-summary.html">心の現状分析手法（まとめ）</a>」</li>
+</ul>
 </details>
 
 <p><a id="ep-links"></a>感情処理の考えは、このサイトのいくつもの読み物に流れ込んでいます。</p>
@@ -529,7 +657,7 @@ pjdhiro は、感情処理を、感情を受け止め、整理し、消化する
 <li>安心が、守りをほどくのか、固めるのか：「<a href="anshin.html">安心とは</a>」</li>
 <li>チームで思ったことを言えるかどうか：「<a href="psychological-safety.html">心理的安全性とは</a>」</li>
 <li>人と関わる力と括られてきたもの：「<a href="interpersonal-abilities.html">人と関わる力は、どう研究されてきたか</a>」</li>
-<li>このサイトの中心の読み物：「<a href="love-driven-dev.html#ldd-what">Love駆動開発と呼びたいもの β</a>」</li>
+<li>このサイトの中心の読み物：「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</li>
 <li>感情処理の言葉が、どの頃から出ていたか：「<a href="love-trajectory.html#lt-before">私というアプリを、読めるようにした一年</a>」</li>
 </ul>
 </div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
@@ -541,17 +669,20 @@ pjdhiro は、感情処理を、感情を受け止め、整理し、消化する
 
 
 <ul>
-<li>情報処理と感情処理は、どこで分けられ、どこで分けられないのか。</li>
+<li>広く曖昧に置いた定義は、これからどう狭まっていくのか。</li>
+<li>どこまで収まれば、感情処理が済んだと言えるのか。</li>
+<li>周りに迷惑をかけながら進む処理と、処理しきれずに漏れたものは、どこで分かれるのか。</li>
+<li>記号情報処理と感情処理は、どこで分けられ、どこで分けられないのか。</li>
 <li>現状を分析する作業の実装例（心の現状分析手法）のほかに、設計する作業や実行する作業では、どんな処理が加わるのか。</li>
 <li>出力の慈悲は、何を渡すのか。</li>
 </ul>
 </div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
-<p>このページは、pjdhiro のブログの「感情処理」のページ（2025-01-14）と、その下の瞑想・情動伝染・感情メタ認知・心理的境界・価値・受容のページ、「プロジェクトデザイン」のページの領域とコミュニケーションの段と、コミュニケーションの流れ図、用語のページの「性格」の項を、ここにまとめ直したものです。リンクは張らず、中身をここに写しています。pjdhiro の言葉は、趣旨を変えずに、誤字と表記だけを直しています。研究の話は、原典の本文で照らしてから書いています。段ごとの詳しい研究の話は、それぞれの概念ページに置いています。</p>
+<p>一般の定義は、pjdhiro の見方を芯に、Claude が研究の記述と合わせて書きました。研究の話は、論文の本文で照らしています。紹介をとおして読んだ論は、どの論文の紹介によるかを添えています。このサイトでの使い方は、pjdhiro のブログの「感情処理」のページ（2025-01-14）と、その下のページ、「プロジェクトデザイン」のページ、コミュニケーションの流れ図、用語のページの「性格」の項をまとめたものです。pjdhiro の言葉は、趣旨を変えずに、誤字と表記だけを直しています。</p>
 </div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
 <p>出典は、章ごとの「出典」の畳みにあります。</p>
 </div></details>
             </article>
-            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-mind.html">心の動きを見るページ</a><a class="reader-trail__prev" rel="prev" href="emotion-history.html">← 前へ：感情とは：感情は、どう言われてきたか</a><a class="reader-trail__next" rel="next" href="self-other-boundary.html">次へ：自他境界とは →</a></p></nav>
+            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-mind.html">心の動きを見るページ</a><a class="reader-trail__prev" rel="prev" href="emotion-history.html">← 前へ：感情とは：感情は、どう言われてきたか</a><a class="reader-trail__next" rel="next" href="symbolic-processing.html">次へ：記号情報処理とは →</a></p></nav>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
                 <a href="love-driven-dev.html">Love駆動開発と呼びたいもの</a> ・

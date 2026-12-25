@@ -1,13 +1,28 @@
 ---
-title: Where are the words of business misunderstood? — from What I Want to Call Love-Driven Development β
+title: Love-Driven Development: Where are the words of business misunderstood?
 issue: 付箋帳 i20261212192438z2i
 status: A chapter of Part 7 of the English Love-Driven Development page, split off without changing its content because the page was too long to load (2026-12-13). The three sections of the chapter (vision, the words of the mind, value creation) are the chapters of this page
 date: 2026-12-13
 ---
 
+<div class="reader-lead glow-card" id="bw-gist"><span class="reader-lead__label">In short</span>
+<p>This page is Claude's summary of pjdhiro's view; it links the business words vision, the words of the mind and value creation to the view of What I Want to Call Love-Driven Development, and reads them anew.</p>
+<p>Question: Where are the words often used in business settings misunderstood?</p>
+<p>Answer for now: Many words of the mind that theories write about as matters of groups and relations are taken in the field as qualities inside a person, and misunderstanding arises from that difference of viewpoint.</p>
+<p>Outline: The page asks where vision comes from, looks at seven words of the mind one by one, and goes on to where value is born and who creates.</p>
+</div>
+
+<p class="reader-summary__title">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>Where are words often used in business settings, such as vision, the words of the mind and value creation, misunderstood?</p>
+
 This page is the chapter "[Where are the words of business misunderstood?](love-driven-dev-en.html#where-are-the-words-of-business-misunderstood)" of Part 7 of "[What I Want to Call Love-Driven Development β](love-driven-dev-en.html)", moved to a separate page.
 
 The use of checking the words one has received is looked at with three words often used in business settings: vision, the words of the mind, and value creation.
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+Words of the mind such as psychological safety and GRIT are often written about, on the side of theory, as matters of groups and relations, yet in the field they tend to be taken as abilities, qualities or states inside a person. Each word works as it is in the settings it fits, and misunderstanding arises where the viewpoints differ. With vision, deciding on a single source makes you feel you have understood, and the search stops. The phrase value creation tends to be taken to mean that value is embedded in a product and that creation is done by creators; in pjdhiro's view, creation is not only an ability of the individual.
+</div>
 
 ## Vision
 
@@ -17,9 +32,9 @@ Where does vision come from?
 
 The order often shown as the way to run a business is to first research the market and draw up a vision, and then start moving. There is research that looked at how experienced entrepreneurs proceed. Dew, Sarasvathy and colleagues gave 27 entrepreneurs, who had founded several companies and had more than 15 years of experience, and 37 students at a business school (MBA), the same task of starting a business with a new product, and asked them to think aloud. Many of the entrepreneurs rejected methods of market research such as questionnaires. Those who said they did not believe the market forecast figures written in the task were 15 of the 27 entrepreneurs and 2 of the 37 students. One entrepreneur, answering the task, said that instead of research such as questionnaires, he would first go and sell, making the selling itself the market research, even before the machine existed.
 
-The view this study rests on is called effectuation (it is also placed in the table of "[What has management studies seen as the driving source?](love-driven-dev-en.html#ldd-management)"). It is the view of starting from the means at hand and producing new ends. Dew and colleagues compare it to the difference between a cook who makes a dish by following a recipe and a cook who imagines what dishes can be made from the ingredients at hand, and see the thinking of experienced entrepreneurs as the latter form.
+The view this study rests on is called effectuation (it is also placed in the table of "[What has management studies seen as the driving source?](ldd-drivers-en.html#ldd-management)"). It is the view of starting from the means at hand and producing new ends. Dew and colleagues compare it to the difference between a cook who makes a dish by following a recipe and a cook who imagines what dishes can be made from the ingredients at hand, and see the thinking of experienced entrepreneurs as the latter form.
 
-pjdhiro says something close to this form when introducing himself.
+pjdhiro says something close to this form in self-introductions.
 
 <div id="ldd-kousou-faces">
 
@@ -92,9 +107,9 @@ Words about the mind, such as psychological safety, GRIT, intrinsic motivation a
 
 | Item | Content |
 |---|---|
-| Definition | A shared belief held by members of a team that the team is safe for interpersonal risk taking. It rests on trust and respect, and points to a climate in which people are comfortable being themselves (Edmondson, 1999). Schein writes of it as a condition that lowers learning anxiety so that disconfirming information can be received (Schein, 1995) |
+| Definition | Schein writes of it as a condition that lowers learning anxiety so that disconfirming information can be received. Learning anxiety is the feeling that admitting errors may cost us our effectiveness, our self-esteem and maybe even our identity (Schein, 1995). Research on teams has also defined it as a shared belief that the team is safe for interpersonal risk taking (1999) |
 | Common misunderstandings | Getting along well; having no strictness. A system in which one is not punished. Something that can be made by declaring "please say anything" and putting systems in place. Something that is better the higher it is, in any organization |
-| Interpretation from the viewpoint of Love-Driven Development | The source encompasses both not having to fear punishment or ridicule, and being trusted and respected. In the field, only the former, which is easy to confirm with mechanisms and systems, is sometimes used. In the words of pjdhiro's question: hasn't it turned, before we knew it, into something with the nuance of caring only for lower-order needs? |
+| Interpretation from the viewpoint of Love-Driven Development | The definition in research on teams encompasses both not having to fear punishment or ridicule, and being trusted and respected. In the field, only the former, which is easy to confirm with mechanisms and systems, is sometimes used. In the words of pjdhiro's question: hasn't it turned, before we knew it, into something with the nuance of caring only for lower-order needs? |
 | Conditions under which it works | pjdhiro sees it as perhaps working in work that deals with intangible things, such as services and design |
 
 </div>
@@ -105,7 +120,7 @@ Then, if one is psychologically safe and reassured, do good things happen?
 
 The reassurance Schein wrote of was a condition for being able to receive disconfirming information. When reassurance of the same name is sought as a condition for continuing to be protected from that information, it works on the side of keeping defense up rather than letting it down (see also: [The mind has mechanisms to protect itself](love-driven-dev-en.html#ldd-defense)).
 
-To read the theory of psychological safety, you can go from [What Is Psychological Safety](psychological-safety-en.html) to the papers of Edmondson and Schein.
+To read the theory of psychological safety, you can go from [What Is Psychological Safety](psychological-safety-en.html) to the papers of Schein and others.
 
 ### GRIT
 
@@ -184,7 +199,7 @@ Sources: (in Japanese) *Seisenban Nihon kokugo daijiten*, ["わび【侘・詫�
 
 </div>
 
-Then where does intrinsic motivation well up from? The theory does not ask that; it treats it as a tendency acquired in evolution, and studies the conditions that draw it out and sustain it and the conditions that weaken it. This reader has looked one step further there. The view is that people, within the distortion of the field we want to call Love, feel in the body the gap between Love and me as a lack, and are moved by that lack (the chapter "[That is the driving source of projects](love-driven-dev-en.html#ldd-conclusion)"). In this view, being moved by the interest of the activity itself is also a name given to one of the vortices that this driving produces. pjdhiro sees the same driving as drifting toward results, toward money, fame or power, or toward things that do not turn into money, such as knowledge ([the viewpoint added on the entrepreneur's mind](love-driven-dev-en.html#ldd-drift)). The misunderstanding of intrinsic motivation can be read as lying in taking out from all of this only the ideal direction of growing and learning.
+Then where does intrinsic motivation well up from? The theory does not ask that; it treats it as a tendency acquired in evolution, and studies the conditions that draw it out and sustain it and the conditions that weaken it. This reader has looked one step further there. The view is that people, within the distortion of the field we want to call Love, feel in the body the gap between Love and me as a lack, and are moved by that lack (the chapter "[That is the driving source of projects](ldd-love-en.html#ldd-conclusion)"). In this view, being moved by the interest of the activity itself is also a name given to one of the vortices that this driving produces. pjdhiro sees the same driving as drifting toward results, toward money, fame or power, or toward things that do not turn into money, such as knowledge ([the viewpoint added on the entrepreneur's mind](ldd-drivers-en.html#ldd-drift)). The misunderstanding of intrinsic motivation can be read as lying in taking out from all of this only the ideal direction of growing and learning.
 
 <details><summary>More — one aspect of an ideal state, and a psychological state</summary>
 
@@ -267,7 +282,7 @@ All three look like two things in opposition. What differs is where, and what co
 |---|---|
 | Definition | The "entrepreneur's mind" row of the management studies table (vision, desire, instinct). Entrepreneurship research has two views: that opportunities are found, or that they are created (Alvarez and Barney, 2007) |
 | Common misunderstandings | Something to be given to people through education |
-| Interpretation from the viewpoint of Love-Driven Development | What moves that mind lies beyond the reach of the table. It connects to the hypothesis in "[Is being itself the source?](love-driven-dev-en.html#ldd-conclusion-being)" in the chapter "What is still not known", that managers too may be one point orbiting a center |
+| Interpretation from the viewpoint of Love-Driven Development | What moves that mind lies beyond the reach of the table. It connects to the hypothesis in "[Is being itself the source?](ldd-love-en.html#ldd-love-being)" in the open questions of "What I Want to Call Love", that managers too may be one point orbiting a center |
 | Conditions under which it works | As a description of situations in which a vision brings people together |
 
 </div>

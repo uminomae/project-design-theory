@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/human-information-processing.html を直接編集しないでください。
+  正本:   knowledge/research/human-information-processing/READER-human-information-processing.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「人の情報処理の語を、意識とはの地図で読む」のページです（工事中）。人の側の処理を語ってきた外の語（認知、情動と感情、情動調整、神経伝達・内分泌、免疫の働き、神経の符号化、内受容感覚）を、このサイトの、意識とは（../as/）を根に信号（signal.html）・記号情報処理（symbolic-processing.html）・感情処理（emotional-processing.html）へ展開する概念に読み替えるアダプタ。外側の創造とは（../cs/）は、意識や脳が生まれることも包む仮説の枠。定義は、情報処理（information-processing.html）・信号・記号情報処理・感情処理の各ページが持ち、このページは読み替えだけを持つ。外の語とこのサイトの概念が同じ所を指すとは言っていない。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="adapter">
+    <meta name="pd-dita-type" content="concept">
+    <meta name="pd-dita-note" content="読む：外の語ごとに、原典の書き方と、このサイトの意識とはから展開する切り口への読み替えを並べる説明。読み手が何かを行う形ではない">
+    <meta name="pd-adapts-hub" content="意識とはから展開する切り口">
+    <meta name="pd-adapts-members" content="reader/signal.html | reader/symbolic-processing.html | reader/emotional-processing.html | reader/information-processing.html | 認知、情動と感情、情動調整、神経伝達・内分泌、免疫の働き、神経の符号化、内受容感覚の外の語">
+    <meta name="pd-adapts-ground" content="same-object | 認知・情動・免疫の働きなどの外の語は、人の側の情報処理を別々の所から語っていて、このサイトの概念の地図の何か所かに分かれて当たる">
+    <title>人の情報処理の語を、意識とはの地図で読む | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/human-information-processing.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="人の側の処理を語ってきた外の語（認知、情動と感情、情動調整、神経伝達・内分泌、免疫の働き、神経の符号化、内受容感覚）を、このサイトの、意識とはを根に信号・記号情報処理・感情処理へ展開する概念に読み替えるアダプタのページ（工事中）。定義は、情報処理とは・信号とは・記号情報処理とは・感情処理とはが持ち、このページは読み替えだけを持つ。調べた範囲では、身体の信号まで包む一語は見つかっていない。">
+    <meta property="og:title" content="人の情報処理の語を、意識とはの地図で読む">
+    <meta property="og:description" content="人の側の処理を語ってきた外の語（認知、情動と感情、情動調整、神経伝達・内分泌、免疫の働き、神経の符号化、内受容感覚）を、このサイトの、意識とはを根に信号・記号情報処理・感情処理へ展開する概念に読み替えるアダプタのページ（工事中）。定義は、情報処理とは・信号とは・記号情報処理とは・感情処理とはが持ち、このページは読み替えだけを持つ。調べた範囲では、身体の信号まで包む一語は見つかっていない。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/human-information-processing.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="人の情報処理の語を、意識とはの地図で読む">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-20">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "人の情報処理の語を、意識とはの地図で読む",
+          "description": "人の側の処理を語ってきた外の語（認知、情動と感情、情動調整、神経伝達・内分泌、免疫の働き、神経の符号化、内受容感覚）を、このサイトの、意識とはを根に信号・記号情報処理・感情処理へ展開する概念に読み替えるアダプタのページ（工事中）。定義は、情報処理とは・信号とは・記号情報処理とは・感情処理とはが持ち、このページは読み替えだけを持つ。調べた範囲では、身体の信号まで包む一語は見つかっていない。",
+          "keywords": "人の情報処理, 認知, 情動, 感情, 内受容感覚, 神経伝達, 信号, 情報処理, アダプタ, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/human-information-processing.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/human-information-processing.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-20",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "人の情報処理"}, {"@type": "Thing", "name": "認知"}, {"@type": "Thing", "name": "内受容感覚"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「人の情報処理の語を、意識とはの地図で読む」のページです。人の側の処理を語ってきた外の語（認知、情動と感情、情動調整、神経伝達・内分泌、免疫の働き、神経の符号化、内受容感覚）を、このサイトの、意識とはを根に信号・記号情報処理・感情処理へ展開する概念に読み替えるアダプタのページ（工事中）。定義は、情報処理とは・信号とは・記号情報処理とは・感情処理とはが持ち、このページは読み替えだけを持つ。調べた範囲では、身体の信号まで包む一語は見つかっていない。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（<!--MODEL-->）が調査し、判断し、執筆しています。</b>最終更新：<!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                <!--STATUS--><br>
+                <!--SOURCE--><br>
+                注記：表に行の無い語は、まだ調べていません。
+            </div>
+            <header class="reader-hero">
+                <h1>人の情報処理の語を、意識とはの地図で読む</h1>
+                <p class="reader-subtitle">認知、情動と感情、情動調整、神経伝達・内分泌、免疫の働き、神経の符号化、内受容感覚を、このサイトの概念に読み替える</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="information-processing.html">情報処理とは</a> ・
+                <a href="signal.html">信号とは</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

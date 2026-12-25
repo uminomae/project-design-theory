@@ -64,6 +64,8 @@ run "pd：サイト内検索の索引（題・見出し・本文）が今のペ�
 # ページの部品表（pd/pages.json）と印の値の schema（pd/schema/page-marks.json）が、今のページと設計図書の表から作ったものと合うか。
 # 読み物は build-reader-lp.py の終わりで作り直す。手書きのページ（cs・as・ks・HOME）を直したら手で回す（2026-12-18）
 run "pd：ページの部品表と印の値の schema が今のページと合う" python3 -I scripts/build-pages-json.py --check
+# 小窓で出すページの概要（pd/src/content/page-summaries.json）が、今のページから作ったものと合うか（2026-12-22・#253）
+run "pd：ページの概要（小窓で出す所）の JSON が今のページと合う" python3 -I pd/scripts/build-page-summaries.py --check
 run "pd：AI 協働のやり方のガイドページのカードが、記事と合う" python3 -I pd/scripts/article_cards_markup.py --check
 run "英語版のあるページに JA/EN があり、head の hreflang の alternate と合う（DESIGN-RULES §17a）" python3 -I scripts/check-lang-toggle.py
 run "pd：HOME の木が独立ページを網羅" python3 -I pd/scripts/home-coverage-check.py

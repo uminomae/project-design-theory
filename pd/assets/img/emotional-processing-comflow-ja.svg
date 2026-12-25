@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1560 1600" width="1560" height="1600" role="img" aria-labelledby="t">
+<title id="t">pjdhiro が作ったコミュニケーションの流れ図を、日本語にしたもの</title>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 Z" fill="#555"/></marker></defs>
+<g font-family="Hiragino Sans,Hiragino Kaku Gothic ProN,Noto Sans JP,Yu Gothic,sans-serif">
+<rect width="1560" height="1600" fill="#fff"/>
+<rect x="163" y="183" width="617" height="1374" fill="#f1f1f3" stroke="#555" stroke-width="1.6"/>
+<rect x="813" y="183" width="617" height="1374" fill="#f1f1f3" stroke="#555" stroke-width="1.6"/>
+<path d="M402,1472 L313,1472 L313,338 L688,338 L688,400 L725,400" stroke="#555" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<path d="M1190,1472 L1338,1472 L1338,338 L900,338 L900,400 L868,400" stroke="#555" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<rect x="163" y="12" width="1267" height="62" rx="3" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<line x1="289" y1="12" x2="289" y2="74" stroke="#555" stroke-width="1.6"/>
+<line x1="1304" y1="12" x2="1304" y2="74" stroke="#555" stroke-width="1.6"/>
+<text x="796.5" y="43.0" font-size="22" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">コミュニケーションの流れ図：私の方法論の要点</text>
+<rect x="163" y="103" width="618" height="56" rx="3" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<line x1="225" y1="103" x2="225" y2="159" stroke="#555" stroke-width="1.6"/>
+<line x1="719" y1="103" x2="719" y2="159" stroke="#555" stroke-width="1.6"/>
+<text x="472.0" y="131.0" font-size="22" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">記号情報処理</text>
+<rect x="812" y="103" width="618" height="56" rx="3" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<line x1="874" y1="103" x2="874" y2="159" stroke="#555" stroke-width="1.6"/>
+<line x1="1368" y1="103" x2="1368" y2="159" stroke="#555" stroke-width="1.6"/>
+<text x="1121.0" y="131.0" font-size="22" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">感情処理</text>
+<rect x="163" y="183" width="617" height="55" rx="3" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<line x1="225" y1="183" x2="225" y2="238" stroke="#555" stroke-width="1.6"/>
+<line x1="718" y1="183" x2="718" y2="238" stroke="#555" stroke-width="1.6"/>
+<text x="471.5" y="210.5" font-size="15" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">入力</text>
+<rect x="813" y="183" width="617" height="55" rx="3" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<line x1="875" y1="183" x2="875" y2="238" stroke="#555" stroke-width="1.6"/>
+<line x1="1368" y1="183" x2="1368" y2="238" stroke="#555" stroke-width="1.6"/>
+<text x="1121.5" y="210.5" font-size="15" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">入力</text>
+<rect x="163" y="475" width="617" height="55" rx="3" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<line x1="225" y1="475" x2="225" y2="530" stroke="#555" stroke-width="1.6"/>
+<line x1="718" y1="475" x2="718" y2="530" stroke="#555" stroke-width="1.6"/>
+<text x="471.5" y="502.5" font-size="15" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">処理</text>
+<rect x="813" y="475" width="617" height="55" rx="3" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<line x1="875" y1="475" x2="875" y2="530" stroke="#555" stroke-width="1.6"/>
+<line x1="1368" y1="475" x2="1368" y2="530" stroke="#555" stroke-width="1.6"/>
+<text x="1121.5" y="502.5" font-size="15" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">処理</text>
+<rect x="163" y="1362" width="617" height="55" rx="3" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<line x1="225" y1="1362" x2="225" y2="1417" stroke="#555" stroke-width="1.6"/>
+<line x1="718" y1="1362" x2="718" y2="1417" stroke="#555" stroke-width="1.6"/>
+<text x="471.5" y="1389.5" font-size="15" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">出力</text>
+<rect x="813" y="1362" width="617" height="55" rx="3" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<line x1="875" y1="1362" x2="875" y2="1417" stroke="#555" stroke-width="1.6"/>
+<line x1="1368" y1="1362" x2="1368" y2="1417" stroke="#555" stroke-width="1.6"/>
+<text x="1121.5" y="1389.5" font-size="15" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">出力</text>
+<path d="M313,475 L313,530" stroke="#555" stroke-width="1.6" fill="none"/>
+<path d="M313,1362 L313,1417" stroke="#555" stroke-width="1.6" fill="none"/>
+<path d="M1338,475 L1338,530" stroke="#555" stroke-width="1.6" fill="none"/>
+<path d="M1338,1362 L1338,1417" stroke="#555" stroke-width="1.6" fill="none"/>
+<path d="M796,619 L796,668" stroke="#555" stroke-width="1.6" fill="none"/>
+<path d="M502,766 L502,668 L1254,668 L1254,1268 L544,1268" stroke="#555" stroke-width="1.6" fill="none"/>
+<path d="M502,821 L502,898" stroke="#555" stroke-width="1.6" fill="none"/>
+<path d="M502,953 L502,1234" stroke="#555" stroke-width="1.6" fill="none"/>
+<text x="878" y="686.0" font-size="14" font-weight="400" fill="#333" text-anchor="middle" dominant-baseline="central">多様な価値を認める</text>
+<path d="M796,323 L796,372" stroke="#555" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<path d="M541,400 L633,400 L633,591 L725,591" stroke="#555" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<path d="M1050,403 L959,403 L959,591 L867,591" stroke="#555" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<path d="M1049,740 L960,740 L960,837" stroke="#555" stroke-width="1.6" fill="none"/>
+<path d="M1050,837 L870,837" stroke="#555" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<path d="M544,926 L1050,926" stroke="#555" stroke-width="1.6" fill="none"/>
+<text x="878" y="944.0" font-size="14" font-weight="400" fill="#333" text-anchor="middle" dominant-baseline="central">バランスを取る</text>
+<path d="M1192,926 L1254,926" stroke="#555" stroke-width="1.6" fill="none"/>
+<path d="M1058,953 L1058,1014 L797,1014 L797,1076" stroke="#555" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<path d="M797,1131 L797,1206 L1048,1206" stroke="#555" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<rect x="725" y="268" width="142" height="55" rx="3" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<line x1="738" y1="268" x2="738" y2="323" stroke="#555" stroke-width="1.6"/>
+<line x1="854" y1="268" x2="854" y2="323" stroke="#555" stroke-width="1.6"/>
+<text x="796.0" y="295.5" font-size="14" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">瞑想</text>
+<rect x="726" y="372" width="142" height="55" rx="3" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<line x1="739" y1="372" x2="739" y2="427" stroke="#555" stroke-width="1.6"/>
+<line x1="855" y1="372" x2="855" y2="427" stroke="#555" stroke-width="1.6"/>
+<text x="797.0" y="399.5" font-size="14" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">フィードバック</text>
+<rect x="399" y="372" width="142" height="55" rx="3" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<line x1="412" y1="372" x2="412" y2="427" stroke="#555" stroke-width="1.6"/>
+<line x1="528" y1="372" x2="528" y2="427" stroke="#555" stroke-width="1.6"/>
+<text x="470.0" y="399.5" font-size="14" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">メッセージ</text>
+<rect x="1050" y="375" width="142" height="55" rx="3" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<line x1="1063" y1="375" x2="1063" y2="430" stroke="#555" stroke-width="1.6"/>
+<line x1="1179" y1="375" x2="1179" y2="430" stroke="#555" stroke-width="1.6"/>
+<text x="1121.0" y="402.5" font-size="14" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">情動伝染</text>
+<rect x="725" y="563" width="142" height="55" rx="3" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<line x1="738" y1="563" x2="738" y2="618" stroke="#555" stroke-width="1.6"/>
+<line x1="854" y1="563" x2="854" y2="618" stroke="#555" stroke-width="1.6"/>
+<text x="796.0" y="590.5" font-size="14" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">二重拘束</text>
+<rect x="402" y="766" width="142" height="55" rx="3" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<line x1="415" y1="766" x2="415" y2="821" stroke="#555" stroke-width="1.6"/>
+<line x1="531" y1="766" x2="531" y2="821" stroke="#555" stroke-width="1.6"/>
+<text x="473.0" y="793.5" font-size="14" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">解読</text>
+<rect x="402" y="898" width="142" height="55" rx="3" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<line x1="415" y1="898" x2="415" y2="953" stroke="#555" stroke-width="1.6"/>
+<line x1="531" y1="898" x2="531" y2="953" stroke="#555" stroke-width="1.6"/>
+<text x="473.0" y="925.5" font-size="14" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">解釈</text>
+<rect x="402" y="1234" width="142" height="55" rx="3" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<line x1="415" y1="1234" x2="415" y2="1289" stroke="#555" stroke-width="1.6"/>
+<line x1="531" y1="1234" x2="531" y2="1289" stroke="#555" stroke-width="1.6"/>
+<text x="473.0" y="1261.5" font-size="14" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">符号化</text>
+<rect x="1049" y="712" width="142" height="55" rx="3" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<line x1="1062" y1="712" x2="1062" y2="767" stroke="#555" stroke-width="1.6"/>
+<line x1="1178" y1="712" x2="1178" y2="767" stroke="#555" stroke-width="1.6"/>
+<text x="1120.0" y="739.5" font-size="14" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">感情メタ認知</text>
+<rect x="1050" y="807" width="142" height="55" rx="3" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<line x1="1063" y1="807" x2="1063" y2="862" stroke="#555" stroke-width="1.6"/>
+<line x1="1179" y1="807" x2="1179" y2="862" stroke="#555" stroke-width="1.6"/>
+<text x="1121.0" y="834.5" font-size="14" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">心理的境界</text>
+<rect x="728" y="810" width="142" height="55" rx="3" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<line x1="741" y1="810" x2="741" y2="865" stroke="#555" stroke-width="1.6"/>
+<line x1="857" y1="810" x2="857" y2="865" stroke="#555" stroke-width="1.6"/>
+<text x="799.0" y="828.7" font-size="13" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">感情のありのままの</text>
+<text x="799.0" y="846.3" font-size="13" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">分析</text>
+<rect x="1050" y="898" width="142" height="55" rx="3" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<line x1="1063" y1="898" x2="1063" y2="953" stroke="#555" stroke-width="1.6"/>
+<line x1="1179" y1="898" x2="1179" y2="953" stroke="#555" stroke-width="1.6"/>
+<text x="1121.0" y="925.5" font-size="14" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">価値</text>
+<rect x="726" y="1076" width="142" height="55" rx="3" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<line x1="739" y1="1076" x2="739" y2="1131" stroke="#555" stroke-width="1.6"/>
+<line x1="855" y1="1076" x2="855" y2="1131" stroke="#555" stroke-width="1.6"/>
+<text x="797.0" y="1103.5" font-size="14" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">ジレンマ</text>
+<rect x="1048" y="1179" width="142" height="55" rx="3" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<line x1="1061" y1="1179" x2="1061" y2="1234" stroke="#555" stroke-width="1.6"/>
+<line x1="1177" y1="1179" x2="1177" y2="1234" stroke="#555" stroke-width="1.6"/>
+<text x="1119.0" y="1206.5" font-size="14" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">受容</text>
+<rect x="402" y="1444" width="142" height="55" rx="3" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<line x1="415" y1="1444" x2="415" y2="1499" stroke="#555" stroke-width="1.6"/>
+<line x1="531" y1="1444" x2="531" y2="1499" stroke="#555" stroke-width="1.6"/>
+<text x="473.0" y="1471.5" font-size="14" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">メッセージ</text>
+<rect x="1048" y="1444" width="142" height="55" rx="3" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<line x1="1061" y1="1444" x2="1061" y2="1499" stroke="#555" stroke-width="1.6"/>
+<line x1="1177" y1="1444" x2="1177" y2="1499" stroke="#555" stroke-width="1.6"/>
+<text x="1119.0" y="1471.5" font-size="14" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">情動伝染</text>
+<path d="M50,371 L154,371 L180,398.5 L154,426 L50,426 Q40,426 40,398.5 Q40,371 50,371 Z" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<text x="102.0" y="398.5" font-size="13" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">意味の解釈</text>
+<path d="M50,836 L154,836 L180,863.5 L154,891 L50,891 Q40,891 40,863.5 Q40,836 50,836 Z" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<text x="102.0" y="863.5" font-size="13" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">分析力</text>
+<path d="M50,1021 L154,1021 L180,1048.5 L154,1076 L50,1076 Q40,1076 40,1048.5 Q40,1021 50,1021 Z" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<text x="102.0" y="1039.7" font-size="13" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">抽象と具体の</text>
+<text x="102.0" y="1057.3" font-size="13" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">思考</text>
+<path d="M50,1086 L154,1086 L180,1113.5 L154,1141 L50,1141 Q40,1141 40,1113.5 Q40,1086 50,1086 Z" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<text x="102.0" y="1104.7" font-size="13" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">発散と収束の</text>
+<text x="102.0" y="1122.3" font-size="13" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">思考</text>
+<path d="M50,1228 L154,1228 L180,1255.5 L154,1283 L50,1283 Q40,1283 40,1255.5 Q40,1228 50,1228 Z" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<text x="102.0" y="1255.5" font-size="13" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">アジャイル</text>
+<path d="M50,1444 L154,1444 L180,1471.5 L154,1499 L50,1499 Q40,1499 40,1471.5 Q40,1444 50,1444 Z" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<text x="102.0" y="1471.5" font-size="13" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">実現</text>
+<path d="M1437,269 L1541,269 Q1551,269 1551,296.5 Q1551,324 1541,324 L1437,324 L1411,296.5 Z" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<text x="1489.0" y="287.7" font-size="13" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">マインドフルネス</text>
+<text x="1489.0" y="305.3" font-size="13" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">瞑想</text>
+<path d="M1437,748 L1541,748 Q1551,748 1551,775.5 Q1551,803 1541,803 L1437,803 L1411,775.5 Z" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<text x="1489.0" y="766.7" font-size="13" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">EI</text>
+<text x="1489.0" y="784.3" font-size="13" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">（感情の知能）</text>
+<path d="M1437,1086 L1541,1086 Q1551,1086 1551,1113.5 Q1551,1141 1541,1141 L1437,1141 L1411,1113.5 Z" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<text x="1489.0" y="1113.5" font-size="13" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">心理的安全性</text>
+<path d="M1437,1179 L1541,1179 Q1551,1179 1551,1206.5 Q1551,1234 1541,1234 L1437,1234 L1411,1206.5 Z" fill="#fff" stroke="#555" stroke-width="1.6"/>
+<text x="1489.0" y="1206.5" font-size="13" font-weight="400" fill="#222" text-anchor="middle" dominant-baseline="central">共感</text>
+</g>
+</svg>

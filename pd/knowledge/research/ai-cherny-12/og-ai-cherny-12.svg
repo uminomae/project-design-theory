@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif" text-anchor="middle">
+<rect width="1200" height="630" fill="#fbfaf7"/>
+<text x="600" y="130" font-size="50" font-weight="700" fill="#1f2a44">AI 協働状況のテスト</text>
+<text x="600" y="182" font-size="24" font-weight="400" fill="#5b6475">一人の repo の作業を、Boris Cherny の 12 項目に照らす</text>
+<path d="M450 322 C450 375 600 355 600 416" fill="none" stroke="#c26a00" stroke-width="2.5"/>
+<path d="M510 322 C510 375 600 355 600 416" fill="none" stroke="#c26a00" stroke-width="2.5"/>
+<path d="M570 322 C570 375 600 355 600 416" fill="none" stroke="#c26a00" stroke-width="2.5"/>
+<path d="M593 410 L600 424 L607 410 Z" fill="#c26a00"/>
+<rect x="248" y="278" width="44" height="44" rx="7" fill="#e8eef8" stroke="#3b6fc4" stroke-width="2"/>
+<rect x="308" y="278" width="44" height="44" rx="7" fill="#e8eef8" stroke="#3b6fc4" stroke-width="2"/>
+<rect x="368" y="278" width="44" height="44" rx="7" fill="#e8eef8" stroke="#3b6fc4" stroke-width="2"/>
+<rect x="428" y="278" width="44" height="44" rx="7" fill="#fff4e6" stroke="#c26a00" stroke-width="3"/>
+<rect x="488" y="278" width="44" height="44" rx="7" fill="#fff4e6" stroke="#c26a00" stroke-width="3"/>
+<rect x="548" y="278" width="44" height="44" rx="7" fill="#fff4e6" stroke="#c26a00" stroke-width="3"/>
+<rect x="608" y="278" width="44" height="44" rx="7" fill="#e8eef8" stroke="#3b6fc4" stroke-width="2"/>
+<rect x="668" y="278" width="44" height="44" rx="7" fill="#e8eef8" stroke="#3b6fc4" stroke-width="2"/>
+<rect x="728" y="278" width="44" height="44" rx="7" fill="#e8eef8" stroke="#3b6fc4" stroke-width="2"/>
+<rect x="788" y="278" width="44" height="44" rx="7" fill="#e8eef8" stroke="#3b6fc4" stroke-width="2"/>
+<rect x="848" y="278" width="44" height="44" rx="7" fill="#e8eef8" stroke="#3b6fc4" stroke-width="2"/>
+<rect x="908" y="278" width="44" height="44" rx="7" fill="#e8eef8" stroke="#3b6fc4" stroke-width="2"/>
+<rect x="500" y="426" width="200" height="72" rx="12" fill="#e8eef8" stroke="#3b6fc4" stroke-width="3"/><text x="600" y="472" font-size="28" font-weight="600" fill="#1f2a44">一人の repo</text>
+<text x="600" y="590" font-size="22" font-weight="400" fill="#5b6475">Project Design - pjdhiro</text>
+</svg>

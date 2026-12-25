@@ -32,7 +32,7 @@
 
 ## 先に読む規約（本体の checkout の中）
 
-- 必ず：`CLAUDE.md`・`docs/rules/stance.md`（§1・§2・§4）・`docs/rules/corrections.md`（型の表）。
+- 必ず：`CLAUDE.md`・`docs/rules/core.md`（芯）の全文と、芯の 8 の索引から、持ち場に当たる節。
 - 公開文を見る持ち場は：`docs/rules/writing.md`・`docs/rules/review.md`・`docs/rules/sources.md` §3。理論や東洋の語に触れるなら `docs/rules/stance-theories.md`。
 
 ## 指摘の形

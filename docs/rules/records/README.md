@@ -7,3 +7,5 @@
 | `corrections-repeats.md` | 型 A〜U を繰り返した日と、したこと |
 | `corrections-k-repeats.md` | 型 K（K0〜K4）を繰り返した日と、したこと |
 | `public-page-review-updates.md` | 公開ページの点検の表の更新の記録 |
+| `public-page-review-history.md` | 公開ページの点検の表の、項目ごとの経緯（起きた日・commit・場面） |
+| `skills-updates.md` | ほかの skill の更新の記録 |

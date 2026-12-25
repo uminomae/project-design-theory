@@ -4,7 +4,7 @@
 <p>このページは、pjdhiro の問いに Claude が出典を調べて答え、知への信頼という概念を解説しています。</p>
 <p>問い：知識が人から人へ伝わるとき、そこで働く信頼は、何でできているのでしょうか。</p>
 <p>今のところの答え：知への信頼は、受け取る人が伝える人を信じ、伝える人がそれに値するという関係で、記号の側の知識を心の側に乗せて運びます。</p>
-<p>骨格：これまでの言われ方と呼び名の来歴から始め、語が切り出された訳、陰に隠れる事柄、一旦の定義、五段階、サイトの中でつなぐもの、発達の段階へと進みます。</p>
+<p>骨格：一旦の定義を先に置き、これまでの言われ方と呼び名の来歴、語が切り出されたわけ、陰に隠れる事柄、五段階、サイトの中でつなぐもの、発達の段階へと進みます。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -34,6 +34,30 @@
 | 効く条件 | 自分が誰の知識に、どれだけ頼って暮らしているかを見直す足場になります。自分が伝える側に立つとき、何に値することが求められているかを見る足場にもなります |
 
 </div>
+
+</details>
+
+## 知への信頼を、一旦どう定義するか
+
+<!--CP:definition-->
+<!--OPEN-->
+
+<a id="kt-definition"></a>このページは、知への信頼を、次のように一旦定義します。
+
+**知への信頼は、知識が人から人へ伝わるときに、受け取る人が伝える人を信じ、伝える人がその信頼に値する、という関係です。**
+<!--UML:general 信頼 | 知識の伝わりに働く信頼-->
+
+知識は、伝える人から受け取る人へ流れます。その流れは、二つの側の信頼に乗っています。受け取る人の側では、伝える人を信じることです。伝える人の側では、その信頼に値することです。ハードウィグは 1991 年の論文で、受け取る人は信頼し、伝える人は信頼に値しなければならない、と書きました。
+
+伝える人は、一人の専門家のことも、上の人のことも、誰が何を知っているかを分け持つ集まりのこともあります。受け取る人は、証拠を持たず、ときには十分に理解しないまま、伝える人を通して知ります。ハードウィグは 1985 年の論文で、共同の研究が知識を生むとするなら、人が証拠を持たず、十分に理解もしないまま、代わりに知ることを認めるか、知っているのは一人ひとりでなく研究者の共同体だと考えるかの、どちらかになる、と論じています。
+
+<!--FIGURE:knowledge-trust-flow-->
+
+<details><summary>出典</summary>
+
+出典：[Hardwig (1991)](https://doi.org/10.2307/2027007)（[Wayback の記録](https://web.archive.org/web/20150616073635/http://web.utk.edu/~jhardwig/RoleTrust.pdf)で本文を確認）。信頼することと信頼に値することは p.700。[Hardwig (1985)](https://doi.org/10.2307/2026523)（[Wayback の記録](https://web.archive.org/web/20150616073629/http://web.utk.edu/~jhardwig/EpDep.pdf)で本文を確認）。代わりに知ることは p.348、共同体が知るという別の答えは p.349。書誌の全体は、章「知への信頼は、これまでどう言われてきたか」の出典にあります。
+
+原文：「In short, A must TRUST B … And B must be TRUSTWORTHY」（Hardwig 1991, p.700）／「someone can know "vicariously"—i.e., without possessing the evidence for the truth of what he knows, perhaps without even fully understanding what he knows」（Hardwig 1985, p.348）／「Perhaps that p is known, not by any one person, but by the community composed of A, B, C, D, and E.」（Hardwig 1985, p.349）。日本語は Claude の訳
 
 </details>
 
@@ -123,30 +147,6 @@
 
 </details>
 
-## 知への信頼を、一旦どう定義するか
-
-<!--CP:definition-->
-<!--OPEN-->
-
-<a id="kt-definition"></a>このページは、知への信頼を、次のように一旦定義します。
-
-**知への信頼は、知識が人から人へ伝わるときに、受け取る人が伝える人を信じ、伝える人がその信頼に値する、という関係です。**
-<!--UML:general 信頼 | 知識の伝わりに働く信頼-->
-
-知識は、伝える人から受け取る人へ流れます。その流れは、二つの側の信頼に乗っています。受け取る人の側では、伝える人を信じることです。伝える人の側では、その信頼に値することです。ハードウィグは 1991 年の論文で、受け取る人は信頼し、伝える人は信頼に値しなければならない、と書きました。
-
-伝える人は、一人の専門家のことも、上の人のことも、誰が何を知っているかを分け持つ集まりのこともあります。受け取る人は、証拠を持たず、ときには十分に理解しないまま、伝える人を通して知ります。ハードウィグは 1985 年の論文で、共同の研究が知識を生むとするなら、人が証拠を持たず、十分に理解もしないまま、代わりに知ることを認めるか、知っているのは一人ひとりでなく研究者の共同体だと考えるかの、どちらかになる、と論じています。
-
-<!--FIGURE:knowledge-trust-flow-->
-
-<details><summary>出典</summary>
-
-出典：[Hardwig (1991)](https://doi.org/10.2307/2027007)（[Wayback の記録](https://web.archive.org/web/20150616073635/http://web.utk.edu/~jhardwig/RoleTrust.pdf)で本文を確認）。信頼することと信頼に値することは p.700。[Hardwig (1985)](https://doi.org/10.2307/2026523)（[Wayback の記録](https://web.archive.org/web/20150616073629/http://web.utk.edu/~jhardwig/EpDep.pdf)で本文を確認）。代わりに知ることは p.348、共同体が知るという別の答えは p.349。書誌の全体は、章「知への信頼は、これまでどう言われてきたか」の出典にあります。
-
-原文：「In short, A must TRUST B … And B must be TRUSTWORTHY」（Hardwig 1991, p.700）／「someone can know "vicariously"—i.e., without possessing the evidence for the truth of what he knows, perhaps without even fully understanding what he knows」（Hardwig 1985, p.348）／「Perhaps that p is known, not by any one person, but by the community composed of A, B, C, D, and E.」（Hardwig 1985, p.349）。日本語は Claude の訳
-
-</details>
-
 ## 創造の5段階にあてはめると
 
 <!--CP:five-stages-->
@@ -162,7 +162,7 @@
 <a id="kt-knot"></a>このサイトは、人と人の伝え合いを、記号を扱う情報処理と、感情を扱う感情処理に分けて見てきました（参考：[感情処理とは](emotional-processing.html#ep-two)）。知識は、情報処理の側にあります。けれども人から人へは、信頼という心の側に乗って運ばれます。知への信頼は、分けてきた二つを、区別を残したままつなぐ所にある、とこのページは読みます。
 <!--UML:assoc 感情処理 | 情報処理と感情処理の分け方-->
 
-pjdhiro は、知への信頼を、このサイトの読み物を通して流れている信頼の主題につながるものと見ています（参考：[人は、生存と信頼の信号で世界を切り取る](love-driven-dev.html#ldd-signals)）。また、プロジェクトデザインを統合するときに頭脳と心をつなぐ、大事な間にある概念の一つとも見ています。頭脳と心のつながりには、ほかの面もあるはずです。
+pjdhiro は、知への信頼を、このサイトの読み物を通して流れている信頼の主題につながるものと見ています（参考：[生存と信頼の信号とは](survival-trust-signals.html#ldd-signals)）。また、プロジェクトデザインを統合するときに頭脳と心をつなぐ、大事な間にある概念の一つとも見ています。頭脳と心のつながりには、ほかの面もあるはずです。
 
 もう一つの面は、一人の中の縦の積み重なりです。感情処理とはの「[縦に積んで見る：心の層と、通信の七つの層](emotional-processing.html#ep-layers)」は、思考や言葉の層が、その下の信号や感情の処理の結果の上で動くことを、通信の OSI 参照モデルの七つの層にたとえています。似ているのは、記号の側（知識・思考）が、心の側から離れて一人で動いてはいない、という所までです。信頼をその層のどれかに置くことはせず、人と人のあいだの流れと、一人の中の積み重なりとして、向きを分けて見ます。
 <!--UML:constraint 信頼を心の層のどれかに置くと読まない-->

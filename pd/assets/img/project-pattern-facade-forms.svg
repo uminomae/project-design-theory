@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 615" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img" aria-label="一枚で見渡す四つの形。WBS は、作るもので分けたツリー。ガントチャートは、時間の軸に並ぶ棒。マインドマップは、中心から外へ広がる枝。コンセプトマップは、丸を線で結び、線に名前を付けた図。">
+<rect x="0" y="0" width="640" height="615" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="15" y="15" width="295" height="285" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="162" y="51" font-size="24" fill="#2e3a6e" text-anchor="middle" font-weight="700">WBS</text>
+<text x="162" y="81" font-size="20" fill="#334155" text-anchor="middle">作るもので分ける</text>
+<line x1="162" y1="135" x2="162" y2="155" stroke="#334155" stroke-width="2.5"/>
+<line x1="70" y1="155" x2="254" y2="155" stroke="#334155" stroke-width="2.5"/>
+<rect x="122" y="101" width="80" height="34" rx="5" fill="#2e3a6e" stroke="#2e3a6e" stroke-width="2"/>
+<line x1="70" y1="155" x2="70" y2="259" stroke="#334155" stroke-width="2.5"/>
+<rect x="34" y="173" width="72" height="30" rx="5" fill="#ffffff" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="44" y="217" width="52" height="26" rx="5" fill="#ffffff" stroke="#2e3a6e" stroke-width="1.5"/>
+<rect x="44" y="255" width="52" height="26" rx="5" fill="#ffffff" stroke="#2e3a6e" stroke-width="1.5"/>
+<line x1="162" y1="155" x2="162" y2="217" stroke="#334155" stroke-width="2.5"/>
+<rect x="126" y="173" width="72" height="30" rx="5" fill="#ffffff" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="136" y="217" width="52" height="26" rx="5" fill="#ffffff" stroke="#2e3a6e" stroke-width="1.5"/>
+<line x1="254" y1="155" x2="254" y2="259" stroke="#334155" stroke-width="2.5"/>
+<rect x="218" y="173" width="72" height="30" rx="5" fill="#ffffff" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="228" y="217" width="52" height="26" rx="5" fill="#ffffff" stroke="#2e3a6e" stroke-width="1.5"/>
+<rect x="228" y="255" width="52" height="26" rx="5" fill="#ffffff" stroke="#2e3a6e" stroke-width="1.5"/>
+<rect x="330" y="15" width="295" height="285" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="477" y="51" font-size="24" fill="#2e3a6e" text-anchor="middle" font-weight="700">ガントチャート</text>
+<text x="477" y="81" font-size="20" fill="#334155" text-anchor="middle">時間で並べる</text>
+<line x1="370" y1="107" x2="370" y2="255" stroke="#94a3b8" stroke-width="1"/>
+<line x1="424" y1="107" x2="424" y2="255" stroke="#94a3b8" stroke-width="1"/>
+<line x1="478" y1="107" x2="478" y2="255" stroke="#94a3b8" stroke-width="1"/>
+<line x1="532" y1="107" x2="532" y2="255" stroke="#94a3b8" stroke-width="1"/>
+<line x1="586" y1="107" x2="586" y2="255" stroke="#94a3b8" stroke-width="1"/>
+<rect x="370" y="117" width="80" height="22" rx="4" fill="#2e3a6e" stroke="#2e3a6e" stroke-width="0"/>
+<rect x="424" y="151" width="90" height="22" rx="4" fill="#2e3a6e" stroke="#2e3a6e" stroke-width="0"/>
+<rect x="478" y="185" width="70" height="22" rx="4" fill="#2e3a6e" stroke="#2e3a6e" stroke-width="0"/>
+<rect x="520" y="219" width="66" height="22" rx="4" fill="#2e3a6e" stroke="#2e3a6e" stroke-width="0"/>
+<line x1="370" y1="261" x2="582" y2="261" stroke="#334155" stroke-width="2.5"/>
+<path d="M580,254 l12,7 l-12,7 z" fill="#334155"/>
+<text x="477" y="287" font-size="19" fill="#334155" text-anchor="middle">時間</text>
+<rect x="15" y="315" width="295" height="285" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="162" y="351" font-size="24" fill="#2e3a6e" text-anchor="middle" font-weight="700">マインドマップ</text>
+<text x="162" y="381" font-size="20" fill="#334155" text-anchor="middle">連想を広げる</text>
+<path d="M162,493 Q138.6,441 84,441" fill="none" stroke="#2e3a6e" stroke-width="6"/>
+<line x1="84" y1="441" x2="50" y2="419" stroke="#2e3a6e" stroke-width="2.5"/>
+<line x1="84" y1="441" x2="46" y2="455" stroke="#2e3a6e" stroke-width="2.5"/>
+<path d="M162,493 Q185.4,441 240,441" fill="none" stroke="#2e3a6e" stroke-width="6"/>
+<line x1="240" y1="441" x2="274" y2="419" stroke="#2e3a6e" stroke-width="2.5"/>
+<line x1="240" y1="441" x2="278" y2="455" stroke="#2e3a6e" stroke-width="2.5"/>
+<path d="M162,493 Q138.6,541 84,541" fill="none" stroke="#2e3a6e" stroke-width="6"/>
+<line x1="84" y1="541" x2="48" y2="543" stroke="#2e3a6e" stroke-width="2.5"/>
+<line x1="84" y1="541" x2="70" y2="577" stroke="#2e3a6e" stroke-width="2.5"/>
+<path d="M162,493 Q185.4,541 240,541" fill="none" stroke="#2e3a6e" stroke-width="6"/>
+<line x1="240" y1="541" x2="276" y2="543" stroke="#2e3a6e" stroke-width="2.5"/>
+<line x1="240" y1="541" x2="254" y2="577" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="162" cy="493" r="30" fill="#2e3a6e" stroke="#2e3a6e" stroke-width="2.5"/>
+<rect x="330" y="315" width="295" height="285" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="477" y="351" font-size="24" fill="#2e3a6e" text-anchor="middle" font-weight="700">コンセプトマップ</text>
+<text x="477" y="381" font-size="20" fill="#334155" text-anchor="middle">関係に名前を付ける</text>
+<line x1="477" y1="423" x2="392" y2="495" stroke="#334155" stroke-width="2.5"/>
+<rect x="414.5" y="451.0" width="40" height="16" rx="8" fill="#8a7040" stroke="#ffffff" stroke-width="2"/>
+<line x1="477" y1="423" x2="562" y2="495" stroke="#334155" stroke-width="2.5"/>
+<rect x="499.5" y="451.0" width="40" height="16" rx="8" fill="#8a7040" stroke="#ffffff" stroke-width="2"/>
+<line x1="392" y1="495" x2="392" y2="567" stroke="#334155" stroke-width="2.5"/>
+<rect x="372.0" y="523.0" width="40" height="16" rx="8" fill="#8a7040" stroke="#ffffff" stroke-width="2"/>
+<line x1="562" y1="495" x2="562" y2="567" stroke="#334155" stroke-width="2.5"/>
+<rect x="542.0" y="523.0" width="40" height="16" rx="8" fill="#8a7040" stroke="#ffffff" stroke-width="2"/>
+<line x1="392" y1="567" x2="562" y2="567" stroke="#b04050" stroke-width="2.5" stroke-dasharray="6 5"/>
+<rect x="457.0" y="559.0" width="40" height="16" rx="8" fill="#8a7040" stroke="#ffffff" stroke-width="2"/>
+<circle cx="477" cy="423" r="20" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="392" cy="495" r="20" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="562" cy="495" r="20" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="392" cy="567" r="20" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<circle cx="562" cy="567" r="20" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+</svg>

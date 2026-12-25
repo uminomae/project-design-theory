@@ -15,75 +15,76 @@
 <p class="fig-title"><b>推論のクラス図</b> <a class="info-i" href="#fig-reasoning-definition-props" aria-label="推論のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-reasoning-definition" data-zoom data-zoom-title="推論のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 868" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に推論の箱（働き・第一の切れ目・広げる側の当て・類推の席）があり、下に数え方の下位（アリストテレス・カント・ミル・パース・CHC・このサイトの一旦の定義を強める）と、四つの形（演繹・帰納・仮説・類推）、横に思考・創造的思考への関連、四つの制約の注が付きます。">
-<rect width="1200" height="868" fill="#ffffff"/>
-<rect x="392.0" y="110" width="416" height="358" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">推論</text>
-<rect x="392.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="467.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="467.0,70 467.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M459.0,94.0 L467.0,110 L475.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="477.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="392.0" y1="178" x2="808.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="410.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">働き：分かることから分からないことを引く</text>
-<text x="410.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">第一の切れ目：結論が前提から必ず出るか</text>
-<text x="410.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">広げる側の当て：「似ている」こと</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 868" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に推論の箱（働き・第一の切れ目・広げる側の当て・形〔演繹・帰納・仮説・類推〕・類推の席）があり、下に数え方の下位（アリストテレス・カント・ミル・パース・CHC）、横に思考・創造的思考への関連、三つの制約の注が付きます。">
+<rect width="1440" height="868" fill="#ffffff"/>
+<rect x="622.4" y="110" width="435.2" height="358" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">推論</text>
+<rect x="622.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="697.4" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="697.4" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="697.4,70 697.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M689.4,94.0 L697.4,110 L705.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="707.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="622.4" y1="178" x2="1057.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<text x="640.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">働き = 分かることから分からないことを引く</text>
+<text x="640.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">第一の切れ目 = 結論が前提から必ず出るか</text>
+<text x="640.4" y="331" font-size="19" text-anchor="start" fill="#0f172a">広げる側の当て = 「似ている」こと</text>
 <a class="uml-link" href="#四つの形を何から何へ推論するかで並べる" aria-label="性質「形」の章へ"><title>性質「形」の章へ</title>
-<rect class="uml-link__hit" x="398.0" y="353" width="404" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="410.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">形：演繹・帰納・仮説・類推</text>
+<rect class="uml-link__hit" x="628.4" y="353" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="640.4" y="387" font-size="19" text-anchor="start" fill="#0f172a">形 = 演繹・帰納・仮説・類推</text>
 </a>
 <a class="uml-link" href="#類推の席は数え方で変わる" aria-label="性質「類推の席」の章へ"><title>性質「類推の席」の章へ</title>
-<rect class="uml-link__hit" x="398.0" y="409" width="404" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="410.0" y="443" font-size="19" text-anchor="start" fill="#0f172a">類推の席：どの形にも入り込む</text>
+<rect class="uml-link__hit" x="628.4" y="409" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="640.4" y="443" font-size="19" text-anchor="start" fill="#0f172a">類推の席 = どの形にも入り込む</text>
 </a>
 <a class="uml-link" href="thinking.html" aria-label="思考のページへ"><title>思考のページへ</title>
-<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">思考</text>
-<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">「考える」が指すもの</text>
-<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">思考</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 392.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">「考える」が指すもの</text>
+<polyline points="230,66.0 476,66.0 622.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="creative-thinking.html" aria-label="創造的思考のページへ"><title>創造的思考のページへ</title>
-<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">創造的思考</text>
-<text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">考えを生み、確かめる力</text>
-<path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">創造的思考</text>
+<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,165.0 392.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
-<polyline points="600,504 600.0,484.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,468 L608.0,484.0 L592.0,484.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="612" y="496" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 数え方</text>
-<line x1="12" y1="504" x2="1035.0" y2="504" stroke="#334155" stroke-width="2"/>
-<line x1="165.0" y1="504" x2="165.0" y2="538" stroke="#334155" stroke-width="2"/>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">考えを生み、確かめる力</text>
+<polyline points="230,150.0 476,150.0 622.4,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="840,504 840.0,484.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,468 L848.0,484.0 L832.0,484.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="496" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 数え方</text>
+<line x1="12" y1="504" x2="1275.0" y2="504" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="504" x2="405.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#推論はいくつに数えられてきたか" aria-label="「アリストテレス」の章へ"><title>「アリストテレス」の章へ</title>
-<rect x="35.0" y="538" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="165.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">アリストテレス</text>
+<rect x="275.0" y="538" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">アリストテレス</text>
 </a>
-<line x1="455.0" y1="504" x2="455.0" y2="538" stroke="#334155" stroke-width="2"/>
+<line x1="695.0" y1="504" x2="695.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#推論はいくつに数えられてきたか" aria-label="「カント」の章へ"><title>「カント」の章へ</title>
-<rect x="325.0" y="538" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="455.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">カント</text>
+<rect x="565.0" y="538" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">カント</text>
 </a>
-<line x1="745.0" y1="504" x2="745.0" y2="538" stroke="#334155" stroke-width="2"/>
+<line x1="985.0" y1="504" x2="985.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#推論はいくつに数えられてきたか" aria-label="「ミル」の章へ"><title>「ミル」の章へ</title>
-<rect x="615.0" y="538" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="745.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">ミル</text>
+<rect x="855.0" y="538" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">ミル</text>
 </a>
-<line x1="1035.0" y1="504" x2="1035.0" y2="538" stroke="#334155" stroke-width="2"/>
+<line x1="1275.0" y1="504" x2="1275.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#推論はいくつに数えられてきたか" aria-label="「パース」の章へ"><title>「パース」の章へ</title>
-<rect x="905.0" y="538" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1035.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">パース</text>
+<rect x="1145.0" y="538" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">パース</text>
 </a>
-<line x1="12" y1="604" x2="600.0" y2="604" stroke="#334155" stroke-width="2"/>
-<line x1="12" y1="504" x2="12" y2="604" stroke="#334155" stroke-width="2"/>
-<line x1="600.0" y1="604" x2="600.0" y2="638" stroke="#334155" stroke-width="2"/>
+<line x1="12" y1="604" x2="840.0" y2="604" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="504" x2="12" y2="604" stroke="#6d28d9" stroke-width="2"/>
+<line x1="840.0" y1="604" x2="840.0" y2="638" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#推論はいくつに数えられてきたか" aria-label="「CHC」の章へ"><title>「CHC」の章へ</title>
-<rect x="470.0" y="638" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="600.0" y="673" font-size="17" text-anchor="middle" fill="#0f172a">CHC</text>
+<rect x="710.0" y="638" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="840.0" y="673" font-size="17" text-anchor="middle" fill="#0f172a">CHC</text>
 </a>
-<rect x="20" y="728" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<path class="uml-link__edge" d="M20 728H1408L1420 740V848H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 728V740H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="762" font-size="17" text-anchor="start" fill="#0f172a">{分け方に、合意があると読まない}</text>
 <text x="36" y="794" font-size="17" text-anchor="start" fill="#0f172a">{1883 年の仮説を、のちのアブダクションと読まない}</text>
 <text x="36" y="826" font-size="17" text-anchor="start" fill="#0f172a">{形を、切り離されて働くものと読まない}</text>
-<polyline points="808.0,448 1192,448 1192,788.0 1180,788.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1057.6,448 1432,448 1432,788.0 1420,788.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>推論を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

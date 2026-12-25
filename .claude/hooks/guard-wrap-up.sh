@@ -27,5 +27,5 @@ if bad:
     sys.exit(2)
 if tool.endswith("wrap_up") and (inp.get("ask") or "").strip():
     print(json.dumps({"hookSpecificOutput": {"hookEventName": "PreToolUse", "additionalContext":
-        "知らせ（型 P）：この問いは、取り消せない・価値判断・新しいページを初めて読者に出すか・しっくり感のどれかに当たるか。頼まれた作業の範囲に残った項目なら、聞かずに済ませて伝える。専門の語には何のためのものかを一言添える。"}}, ensure_ascii=False))
+        "知らせ（型 P）：この問いは、取り消せない・価値判断・新しいページを初めて読者に出すか・しっくり感のどれかに当たるか。頼まれた作業の範囲に残った項目なら、聞かずに済ませて伝える。develop への取り込みの許可を聞く問いは、これに当たらないので、そのまま聞く。専門の語には何のためのものかを一言添える。"}}, ensure_ascii=False))
 '

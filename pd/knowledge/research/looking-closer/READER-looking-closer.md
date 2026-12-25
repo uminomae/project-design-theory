@@ -14,7 +14,7 @@
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-光の顕微鏡で細かく見るには波長の短い光を当てる必要があり、波長が短いほど相手は強く弾かれて変わります。電子には、どれだけ細かく調べても内部の構造が見つかっていません。電子を換算コンプトン波長ほどの範囲に閉じ込めようとすると、電子と陽電子の対が生まれうるようになり、電荷も近づくほど大きく見えます。古典と量子の境目は大きさだけでは決まらず、まわりとの関わり合いで、量子のふるまいが少しずつ薄れていくところに現れます。
+光の顕微鏡で細かく見るには波長の短い光を当てる必要があり、波長が短いほど相手は強く弾かれて変わります。電子には、どれだけ細かく調べても内部の構造が見つかっていません。電子を換算コンプトン波長ほどの範囲に閉じ込めようとすると、一個の粒子だけの記述では足りなくなり、外から十分なエネルギーが加われば電子と陽電子の対も生まれえます。電荷も近づくほど大きく見えます。古典と量子の境目は大きさだけでは決まらず、まわりとの関わり合いで、量子のふるまいが少しずつ薄れていくところに現れます。
 </div>
 <!--UML:class 細かく見ていくこと-->
 <!--UML:attr 見ることの働き | 細かく見るほど、当てる光で相手を強く変える-->
@@ -40,7 +40,7 @@ Hilgevoord, J. & Uffink, J. "The Uncertainty Principle", *Stanford Encyclopedia 
 
 ## 分けても、底が見つからない
 
-<a id="lc-size"></a>電子には、どれだけ細かく調べても、内部の構造が見つかっていません。ノースウェスタン大学の Gabrielse 研究室は、電子の大きさに上限を付ける二つの測り方を紹介しています。一つは、電子の磁気モーメントの精密な測定が、理論の予測と合うことから、電子の半径に上限を付ける方法です。もう一つは、ヨーロッパの加速器 LEP のデータで、10 TeV ほどのエネルギーの尺度まで電子の構造を探したもので、研究室はこの感度を長さに換算して、半径は 2×10<sup>−20</sup> メートルより小さい、と紹介しています。分けても分けても、「これが芯だ」という部品は出てきていません。
+<a id="lc-size"></a>電子には、どれだけ細かく調べても、内部の構造が見つかっていません。ノースウェスタン大学の Gabrielse 研究室は、電子の大きさに上限を付ける二つの測り方を紹介しています。一つは、電子の磁気モーメントの精密な測定が、理論の予測と合うことから、電子の内部構造のモデルを置いて、電子の半径に上限を付ける方法です。もう一つは、ヨーロッパの加速器 LEP のデータで接触相互作用を探し、10 TeV ほどのエネルギーの尺度まで電子の構造を探したもので、研究室はこの感度を長さに換算して、半径は 2×10<sup>−20</sup> メートルより小さい、と紹介しています。分けても分けても、「これが芯だ」という部品は出てきていません。
 
 電子より大きな陽子では、中に部品があります。けれど、陽子の重さは、部品の重さを足したものになっていません。陽子の質量は 938 MeV で、中の価クォーク（陽子の性質を決めている三つのクォーク）の質量は、一つあたり約 3 MeV です。三つを合わせても、陽子の 1% ほどです。
 
@@ -48,9 +48,9 @@ Hilgevoord, J. & Uffink, J. "The Uncertainty Principle", *Stanford Encyclopedia 
 
 <details><summary>出典</summary>
 
-[電子の内部構造の探索](https://cfp.physics.northwestern.edu/gabrielse-group/electron-substructure.html)（ノースウェスタン大学 Gabrielse 研究室。本文照合済）：磁気モーメント（g/2）の測定と QED の予測の一致から構成粒子の質量と半径に上限を付けること、LEP での接触相互作用の探索が「probes for electron structure at the 10 TeV energy scale」こと、その結果の R < 2×10<sup>−20</sup> m（D. Bourilkov, *Phys. Rev. D* 64, 071701R, 2001 として引かれている）。
+[電子の内部構造の探索](https://cfp.physics.northwestern.edu/gabrielse-group/electron-substructure.html)（ノースウェスタン大学 Gabrielse 研究室。本文照合済）：磁気モーメント（g/2）の測定と QED の予測の一致から、「chirally invariant」なモデル（Brodsky & Drell 1980）を置いて構成粒子の質量と半径に上限を付けること、LEP での接触相互作用の探索が「probes for electron structure at the 10 TeV energy scale」こと、その結果の R < 2×10<sup>−20</sup> m（D. Bourilkov, *Phys. Rev. D* 64, 071701R, 2001 として引かれている）。
 
-[Yang, Y.-B. et al.（χQCD Collaboration）(2018)](https://doi.org/10.1103/PhysRevLett.121.212001) "Proton Mass Decomposition from the QCD Energy Momentum Tensor", *Phys. Rev. Lett.* 121, 212001（[arXiv の写し](https://arxiv.org/abs/1808.08677)。本文照合済）：刊行版の要旨と本文の quark energy 32(4)(4)%・glue field energy 36(5)(4)%・trace anomaly の四分の一 23(1)(1)%・u・d・s のスカラー凝縮 9(2)(1)%（MS‾ スキーム、µ = 2 GeV。arXiv v2 の要旨だけは 33%・37%）。9% は先行の研究の値を使ったもの。序論の「The masses of the valence quarks in the proton are just ∼3 MeV per quark …, while the total proton mass is 938 MeV」。「1% ほど」は、この二つの数から Claude が割り算したもの。
+[Yang, Y.-B. et al.（χQCD Collaboration）(2018)](https://doi.org/10.1103/PhysRevLett.121.212001) "Proton Mass Decomposition from the QCD Energy Momentum Tensor", *Phys. Rev. Lett.* 121, 212001（[arXiv の写し](https://arxiv.org/abs/1808.08677)。本文照合済）：刊行版の要旨と本文の quark energy 32(4)(4)%・glue field energy 36(5)(4)%・trace anomaly の四分の一 23(1)(1)%・u・d・s のスカラー凝縮 9(2)(1)%（MS‾ スキーム、µ = 2 GeV。arXiv の要旨は v1・v2 とも 33%・37%）。9% は先行の研究の値を使ったもの。序論の「The masses of the valence quarks in the proton are just ∼3 MeV per quark …, while the total proton mass is 938 MeV」。「1% ほど」は、この二つの数から Claude が割り算したもの。
 
 </details>
 
@@ -101,12 +101,12 @@ Sean Oh, *Quantum Mechanics and Atomic Physics*, Lecture 17「Hydrogen Atom Prob
 
 ツェー（1970 年）とズレック（1981・1982 年）らが進めたデコヒーレンスの考え方では、大きなものは、まわり（環境）から切り離されていることがありません。まわりと関わり合ううちに、まわりとの相関ができ、物だけを見ると、重ね合わせの成分どうしの干渉（コヒーレンス）が見えにくくなり、古典のように見えるふるまいが現れます。
 
-漏れ出しにかかる時間は、質量や温度、重ね合わせた位置の離れ方で大きく変わります。ズレックの見積もりでは、室温で 1 グラムのものを 1 センチ離した重ね合わせでは、コヒーレンスが失われる時間は、まわりと熱をやりとりして落ち着く時間（緩和の時間）の 10<sup>−40</sup> 倍ほどです。緩和の時間を宇宙の年齢ほど（10<sup>17</sup> 秒）と仮に置いても、10<sup>−23</sup> 秒ほどです。電子では、この時間が、原子の大きさで起きる出来事の時間よりずっと長くなりえます。量子か古典かは、物の種類で決まる二択ではなく、まわりとの関わり合いの度合いで移っていきます。
+コヒーレンスが失われるまでの時間は、質量や温度、重ね合わせた位置の離れ方で大きく変わります。ズレックが、粒子をまわりの場（熱浴）につないだモデルで見積もった例では、室温で 1 グラムのものを 1 センチ離した重ね合わせでは、コヒーレンスが失われる時間は、まわりとの関わりで運動が減衰していく時間（緩和の時間）の 10<sup>−40</sup> 倍ほどです。緩和の時間を宇宙の年齢ほど（10<sup>17</sup> 秒）と仮に置いても、10<sup>−23</sup> 秒ほどです。電子では、この時間が、原子の大きさで起きる出来事の時間よりずっと長くなりえます。量子か古典かは、物の種類で決まる二択ではなく、まわりとの関わり合いの度合いで移っていきます。
 <!--UML:constraint 量子か古典かを、物の種類で決まる二択と読まない-->
 
 <details><summary>出典</summary>
 
-Zurek, W. H. (2002) "Decoherence and the Transition from Quantum to Classical—Revisited", *Los Alamos Science* 27, 2–25（1991 年の *Physics Today* の記事を改めたもの。[arXiv の写し](https://arxiv.org/abs/quant-ph/0306072)。本文照合済）：「In the absence of a crisp criterion to distinguish between quantum and classical, an identification of the classical with the macroscopic has often been tentatively accepted.」と、一トンにもなる低温のウェーバー棒を量子の調和振動子として扱う例（p.4）、「Macroscopic systems are never isolated from their environments」とツェー（1970）・ズレック（1981・1982）（p.5）、デコヒーレンスによる有効な境目（p.6）、T = 300 K・m = 1 g・Δx = 1 cm で τ<sub>D</sub> ∼ 10<sup>−23</sup> 秒、電子ではずっと長くなりうること（pp.13–14）。
+Zurek, W. H. (2002) "Decoherence and the Transition from Quantum to Classical—Revisited", *Los Alamos Science* 27, 2–25（1991 年の *Physics Today* の記事を改めたもの。[arXiv の写し](https://arxiv.org/abs/quant-ph/0306072)。本文照合済）：「In the absence of a crisp criterion to distinguish between quantum and classical, an identification of the classical with the macroscopic has often been tentatively accepted.」と、一トンにもなる低温のウェーバー棒を量子の調和振動子として扱う例（p.4）、「Macroscopic systems are never isolated from their environments」とツェー（1970）・ズレック（1981・1982）（p.5）、デコヒーレンスによる有効な境目（p.6）、粒子を場につないだモデルで、緩和の率 γ が平均の運動量の減少とエネルギーの損失を表し、τ<sub>R</sub> = γ<sup>−1</sup> とすること（pp.12–13）、T = 300 K・m = 1 g・Δx = 1 cm で τ<sub>D</sub>/τ<sub>R</sub> ∼ 10<sup>−40</sup>、τ<sub>D</sub> ∼ 10<sup>−23</sup> 秒、電子ではずっと長くなりうること（pp.13–14）。
 
 </details>
 

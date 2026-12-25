@@ -1,0 +1,62 @@
+/* ページのメタデータ（src/page-meta.js・2026-12-20）。題の版の隣の小さな i と、押すと開く小窓。
+   目立たない細い字。色と字は tokens.css の変数だけ。決まりは docs/DESIGN-RULES.md §17b */
+.page-meta-pop {
+    position: relative;
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 6px;
+    font-size: 1rem;
+    line-height: 1;
+}
+.page-meta-pop__btn {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    border: 1px solid var(--mute, #94a3b8);
+    background: transparent;
+    color: var(--mute, #94a3b8);
+    font: italic 400 0.75rem/1 var(--serif-en, serif);
+    cursor: pointer;
+    padding: 0;
+    /* 押せる広さは 44px にとる（見た目の丸は 22px） */
+    box-shadow: 0 0 0 11px transparent;
+}
+.page-meta-pop__btn:hover,
+.page-meta-pop__btn:focus-visible,
+.page-meta-pop__btn[aria-expanded="true"] {
+    color: var(--navy, #2e3a6e);
+    border-color: var(--navy, #2e3a6e);
+}
+.page-meta-pop__btn:focus-visible { outline: 2px solid var(--navy, #2e3a6e); outline-offset: 2px; }
+
+.page-meta {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 30;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    width: max-content;
+    max-width: min(80vw, 22rem);
+    margin: 0;
+    padding: 8px 12px;
+    background: var(--glass-bg-strong, #fff);
+    border: 1px solid var(--glass-border-soft, rgba(0, 0, 0, 0.1));
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    font-family: var(--sans, sans-serif);
+    font-size: 0.78rem;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 1.6;
+    letter-spacing: 0.02em;
+    color: var(--mute, #94a3b8);
+    text-align: left;
+    white-space: normal;
+}
+.page-meta[hidden] { display: none; }
+.page-meta__item { white-space: nowrap; }
+.page-meta__value { font-weight: 400; }
+/* 位置は、開くときに page-meta.js の fit() が i の真下に置き、画面の中へ寄せる。スクロールすると閉じる */

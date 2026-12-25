@@ -24,10 +24,11 @@
 | `ninja/` | 個別テーマ外の作業メモ・補助資料 |
 | `stages-screener/` | 自我発達ステージ簡易スクリーナー（STAGES の定義を借りた 16問×5択・pd#131）。README が正本 |
 | `psychological-safety/` | 「心理的安全性とは」（pd#151）。調べの一巡目＝`SURVEY-00-first-pass.md`（原典照合の状態と主張の段の印つき） |
+| `guides-mind/` | 「プロジェクトのガイドは、心の側をどこまで書いているか」（2026-12-24・アダプタ・工事中・noindex・#291）。正本は `READER-guides-mind.md`（`pd/reader/guides-mind.html`）。調べの記録は `SURVEY-guides-mind-20261224.md` |
 | `anxiety/` | 「不安とは」（#135）。正本 `READER-anxiety.md`、新田信也の不安の定義の照合の記録は `README.md` |
 | `forgiveness-salvation/` | 「赦しと救いとは」（付箋帳 i20261118234114cox）。正本 `READER-forgiveness-salvation.md`、照合の状態と張り先の決めは `README.md`。調べの記録は `love-driven-dev/SURVEY-forgiveness-salvation-20261119.md` |
 | `anshin/` | 「安心とは」。正本 `READER-anshin.md`、安心の語が指してきたものの照合の記録は `SURVEY-01-what-anshin-points-to.md` |
-| `peirce-love-abduction/` | 「パースの創造的な愛と、アブダクション」。正本 `READER-peirce-love-abduction.md`、読んだ原典と照合の状態・残したことは `README.md` |
+| `peirce-love-abduction/` | 「パースの創造的な愛とアブダクションを、Love と呼びたいもので読む」。正本 `READER-peirce-love-abduction.md`、読んだ原典と照合の状態・残したことは `README.md` |
 | `creative-thinking/` | 「創造的思考とは」。正本 `READER-creative-thinking.md`、読んだ原典と照合の状態・残したことは `README.md` |
 | `hypothesis-thinking/` | 「仮説思考とは」（工事中・#270）。創造的思考とはの第二部・第三部を移して立てた概念ページ。正本 `READER-hypothesis-thinking.md`、移した経緯と照合の状態は `README.md` |
 | `beauty/` | 「美とは」。探索して追記していくページ。正本 `READER-beauty.md`、読んだ原典と照合の状態・追記の決まり・残したことは `README.md` |
@@ -38,7 +39,7 @@
 | `breath-filter/` | 「聞こえていなかった呼吸の音」（副題「意識に昇る前の補正と、me」・2026-11-25・同じ日に公開）。正本は `READER-breath-filter.md`（`pd/reader/breath-filter.html`）。起きがけの呼吸の音から、体の信号が意識に昇る前に弱められ組み直されること（感覚の減衰・耳管・予測処理と内受容）と、me の芯は体の感じ（ジェームズ）を重ねる仮説の独立ページ。出典はどれも本文で照合 |
 | `breath/` | 呼吸は、何と何の境目として取り上げられてきたか（2026-11-27・調べの記録。ほかの記録から呼び出すモジュール。公開ページは無い）。`SURVEY-breath-boundaries-20261127.md`：息と霊の語（ギリシア・ラテン・聖書・ウパニシャッド・荘子と孟子）・安般念と数息と調息・ヨーガ・スートラ・呼吸の生理学（自動と随意）・現象学・中動態・態が乱れる事例（摂食障害と呼吸）を、原典の文で並べた。二つの自分（stance 1-3）の足場。中動は 2026-12-04 に論の概念として使わないと決めた |
 | `swedenborg-kant-goethe/` | スウェーデンボルグは、カントとゲーテのどこに触れたのか（付箋 i20261123203621y13・2026-11-25）。本人の文（カントの手紙・『視霊者の夢』・講義録・『純粋理性批判』、ゲーテの書評・『ファウスト』・手紙・『色彩論』）と、研究者の読み（Sewall 1900 の序・モリス 1902）を分けた照合の記録。読み物には組み込んでいない |
-| `emotional-processing/` | 「感情処理とは」（副題「情報処理と並んで動く、もう一つの処理系」・2026-12-04・工事中・noindex）。正本は `READER-emotional-processing.md`（`pd/reader/emotional-processing.html`）。pjdhiro の言葉「感情処理」を、本人が 2025 年に書いた流れ（入力・処理・出力）と六つの要素、情報処理と感情処理に分けたコミュニケーションの流れ図（`pd/assets/img/emotional-processing-comflow.png`）からまとめ直す |
+| `emotional-processing/` | 「感情処理とは」（副題「記号情報処理と並んで動く、もう一つの処理系」・2026-12-04・工事中・noindex）。正本は `READER-emotional-processing.md`（`pd/reader/emotional-processing.html`）。pjdhiro の言葉「感情処理」を、本人が 2025 年に書いた流れ（入力・処理・出力）と六つの要素、情報処理と感情処理に分けたコミュニケーションの流れ図（`pd/assets/img/emotional-processing-comflow.png`）からまとめ直す |
 | `self-other-boundary/` | 「自他境界とは」（副題「自分の気持ちと人の気持ちを、分けて、分け合う」・2026-12-05・工事中・noindex）。正本は `READER-self-other-boundary.md`（`pd/reader/self-other-boundary.html`）。pjdhiro の言葉「自他境界」（2025 年は「心理的境界」）を、本人の書いたものと図から見て、自他の区別・愛着と自他の似かたの原典と並べる |
 | `emotion/` | 「感情とは」（副題「体と、解釈と、感じられる気持ちのあいだ」・2026-12-05・工事中・noindex）。正本は `READER-emotion.md`（`pd/reader/emotion.html`）。感情について一般に言われてきた見方（ジェームズ＝ランゲ説・キャノン・二要因説・基本の感情・評価理論・円環と中核感情・構成された感情・ソマティック・マーカー・状態と感じと概念の区別）を、原典で照合して年の順に並べる。pjdhiro の見方は足していない。照合の記録は `README.md` |
 | `falling/` | 「Falling とは」（副題「引かれてなってしまうことを扱うページの案内」・2026-12-05・工事中・noindex）。正本は `READER-falling.md`（`pd/reader/falling.html`）。Falling に関わるページへの案内で、論は足していない。Falling の説明の言い方は HOME（`pd/src/content/site-data.mjs` の section.falling）と概論（`READER-susumekata.md` の三つの視点の段）にそろえる |
@@ -56,13 +57,16 @@
 | `site-history/` | 「このサイトの歩み」の二つのページ（2026-12-17・工事中・noindex・日本語だけ）。`READER-site-history.md`（一つにまとめてからの一か月・11-07〜12-06・`pd/ai-collab/site-history.html`）と `READER-site-history-2.md`（12 月 7 日から・更新中・`pd/ai-collab/site-history-2.html`）。出来事と量で短くたどる |
 | `time/` | 「時間とは」（副題「時間は、どう定義されてきたか」・2026-12-16・工事中・noindex・骨組みだけ）。正本は `READER-time.md`（`pd/reader/time.html`）。時間という語を定義する概念ページ。部品の見出しと印だけを置いた。子の読み物は `no-road-ahead/`（時間とは：時間の向き - 僕の前に道はない） |
 | `insight/` | 「洞察とは」（副題「洞察は、どう言われてきたか」・2026-12-18・工事中・noindex・#271）。正本は `READER-insight.md`（`pd/reader/insight.html`）。洞察という語を定義する標準ライブラリの概念ページ。これまでの言われ方を原典で並べ、このサイトの使い方（言葉にし得ない所を指し示すやり方）を仮の定義として置く |
+| `development/` | 「開発とは」（2026-12-23・工事中・noindex・#277）。正本は `READER-development.md`（`pd/reader/development.html`）。開発という語を定義する標準ライブラリの概念ページ。Love駆動開発での見方は `love-driven-dev/READER-ldd-development.md`（アダプタ） |
+| `lack/` | 「欠けとは」（2026-12-23・工事中・noindex・#277）。正本は `READER-lack.md`（`pd/reader/lack.html`）。Love駆動開発の第三部の章「信号と考えがずれると、欠けを感じる」と第六部の畳みを移した自作ライブラリの概念ページ。欠損の定義の正本は `ks/knowledge/schema/core-definitions.md` |
 | `agile/` | 「アジャイルとは」（副題「アジャイルとスクラムは、どこから来たか」・2026-12-18・工事中・noindex）。正本は `READER-agile.md`（`pd/reader/agile.html`）。アジャイルという語を定義する標準ライブラリの概念ページ。これまでの言われ方を原典で並べ、スクラムの名が竹内・野中 1986 の論文から受け継がれた経緯をたどる。原典の写しは本体の `.cache/raw/agile/`（git の外） |
 | `c4-model/`・`uml/`・`dita/`・`knowledge-type/` | 「C4 モデルとは」「UML とは」「DITA とは」「ナレッジタイプとは」（2026-12-17・工事中・noindex）。正本は各フォルダの `READER-*.md`（`pd/reader/c4-model.html`・`uml.html`・`dita.html`・`knowledge-type.html`）。「このサイトのページの種類」（`site-about/READER-site-architecture.md`）の四つの見方の、見方そのものを定義する概念ページ。このサイトへの当てはめは `site-about/READER-site-*.md`。C4・UML・DITA は標準ライブラリ、ナレッジタイプはこのサイトが立てた語なので自作ライブラリ。UML は仕様の本文（PDF）で照らせていない所を工事中にした |
+| `design-patterns/` | 「デザインパターンとは」（2026-12-24・工事中・noindex・外部ライブラリ）。正本は `READER-design-patterns.md`（`pd/reader/design-patterns.html`）。このサイトへの当てはめは `site-about/READER-site-design-patterns.md` |
 | `information-processing/` | 「情報処理とは」（副題「感情処理と並んで動く、記号の処理系」・2026-12-10・工事中・noindex・骨組みだけ）。正本は `READER-information-processing.md`（`pd/reader/information-processing.html`）。感情処理とはと対になる、情報処理を定義する概念ページ。部品の見出しと印だけを置いた。型の解説は `information-processing-patterns/` が受け持つ |
 | `information-processing-patterns/` | 「情報処理のデザインパターン」（副題「記号の面から、処理の型を並べる」・2026-12-10・工事中・noindex・骨組みだけ）。正本は `READER-information-processing-patterns.md`（`pd/reader/information-processing-patterns.html`）。情報処理の型を、このサイトの情報処理・ソフトウェアのデザインパターン・認知科学の記号処理の三つの読み方を同じ重さで並べて解説する読み物。章は型ごと（仮） |
 | `enneagram/` | 「エニアグラムとは」（副題「九つの型と根の恐れ、研究の評価、健全さのレベル」・2026-12-10・工事中・noindex）。正本は `READER-enneagram.md`（`pd/reader/enneagram.html`）。「性格とは」の第二部・第三部（エニアグラムの型・研究・パーソナリティ障害との似かた・健全さのレベル）を概念ページに分けた |
 | `shikan/` | 「止観とは」（副題「止と観の来歴と、pjdhiro の止観」〔仮〕・2026-11-25・工事中・noindex）。正本は `READER-shikan.md`（`pd/reader/shikan.html`）。止と観を二つ一組に説く経（『増支部』2.31・4.170・『雑阿含経』464）、天台の智顗の『摩訶止観』（594 年の講義・三種止観・円頓止観の定義）と『天台小止観』、禅の『六祖壇経』の定慧一体と静けさへの戒め、pjdhiro の止観（bzero のたとえ・静かな海面・心で指さす）。ほかの読み物で止観に触れる所は、ここを指す（付箋 i20261125042552ukq） |
-| `witness-and-code/` | 「止観のプログラミング言語的な記述（仮）」（#265・2026-12-18・調べの記録だけ・公開のページではない）。目撃者・心・「私」の感覚の言われ方（サーンキヤ・ヨーガ・スートラ・唯識の四分・陳那・アビダンマ・西田・デカルト・ヒューム・カント・サルトル・デイクマンほか）と、心・自己・瞑想を計算で書いた先の試み（Sloman・Dennett・Metzinger・アビダルマの知識ベース・能動的推論の瞑想の模型）を、原典で確かめて並べた。見る者の置き場所の表と、止観とはの下のアダプタの下書きは `README.md` |
+| `witness-and-code/` | 「止観のプログラミング言語的な記述（仮）」（#265・2026-12-18・reader/witness-and-code.html に組み立てた（noindex））。目撃者・心・「私」の感覚の言われ方（サーンキヤ・ヨーガ・スートラ・唯識の四分・陳那・アビダンマ・西田・デカルト・ヒューム・カント・サルトル・デイクマンほか）と、心・自己・瞑想を計算で書いた先の試み（Sloman・Dennett・Metzinger・アビダルマの知識ベース・能動的推論の瞑想の模型）を、原典で確かめて並べた。見る者の置き場所の表と、止観とはの下のアダプタの下書きは `README.md` |
 | `witness/` | 「目撃者とは」の材料（2026-12-18・調べの記録と概念ページの下書き・公開のページではない）。ケン・ウィルバーの目撃者（Lion's Roar 1998・*The Eye of Spirit* の抜粋）と、sākṣin／witness の語の来歴（パーニニ・ウパニシャッド・サーンキヤと 1837 の英訳・シャンカラ・ラマナ・デイクマンほか）を原典で確かめて並べた。記録は `README.md`、下書きは `READER-witness.md` |
 | `heart-sutra/` | 「般若心経とは」（副題「短い経は、どう読まれてきたか」・2026-12-12・工事中・noindex）。正本は `READER-heart-sutra.md`（`pd/reader/heart-sutra.html`）。玄奘訳を CBETA の行で段ごとに読み、中観・唯識・華厳・禅・真言の読みと、成り立ちの論争（Nattier・石井・張本・Attwood）を割れたまま並べる。照らしの記録は `SURVEY-sources-20261212.md` |
 | `complex-plane/` | 「複素平面で考える」（副題「複素数が関わる、十七の法則」・2026-11-25・工事中・noindex・#204）。正本は `READER-complex-plane.md`（`pd/reader/complex-plane.html`）。複素数が関わる有名な数学十五の目次（分野で絞らない・stance 1-4）。独立ページは一つずつ別に作り、できたら表の名前をリンクにする |
@@ -88,3 +92,9 @@
 | `summary-robustness/` | 公開ページを文脈の無い LLM に要約させ、要点が残るかを確かめた記録（#191）。README が入口 |
 | `developmental-stages/` | 「発達段階とは」の調査ノート（pd#152）。段階ごとの不安・防衛・組織。pd#151 の足場 |
 | `intrinsic-motivation/` | 内発的動機が前提にしている人の像（pd#154）。調べの一巡目＝`SURVEY-00-first-pass.md`（Ryan & Deci 2000・Cook-Greuter 2013 の自己保護の段は本文照合） |
+| `boundary-objects-ai/` | 「境界物の論を、AI と働く場に当てる」（2026-12-20・アダプタ・工事中・noindex）。正本は `READER-boundary-objects-ai.md`（`pd/reader/boundary-objects-ai.html`） |
+| `shape-of-debt/` | 「負債の形とは」（2026-12-24・自作ライブラリ・工事中・noindex）。正本は `READER-shape-of-debt.md`（`pd/reader/shape-of-debt.html`）。五つの負債への当てはめは `debt-shapes/` |
+| `project-pattern-adapter/` | 「プロジェクトのデザインパターン：アダプター」（2026-12-24・やり方・工事中・noindex）。正本は `READER-project-pattern-adapter.md`（`pd/reader/project-pattern-adapter.html`）。デザインパターンの定義は `design-patterns/`、このサイトでの使われ方は `site-about/` |
+| `project-pattern-facade/` | 「プロジェクトのデザインパターン：ファサード」（2026-12-24・やり方・工事中・noindex）。正本は `READER-project-pattern-facade.md`（`pd/reader/project-pattern-facade.html`）。対になるやり方は `project-pattern-adapter/`、デザインパターンの定義は `design-patterns/` |
+| `similar-guides/` | 「プロジェクトを設計する人のためのガイド」（2026-12-24・目次・工事中・noindex・#285）。正本は `READER-project-guides.md`（`pd/reader/project-guides.html`）。ガイドごとの目次から当たるページへつなぐ「〜に接続する」は `READER-guide-*.md`（Essence・Disciplined Agile・ICB4・Praxis・PM²・DS-120・プロジェクト憲章の作成の七枚。`pd/reader/guide-*.html`）。調べの記録は `SURVEY-similar-guides-20261224.md` |
+| `debt-shapes/` | 「負債の形を、技術・経営・心・理解に当てる」（2026-12-20・アダプタ・工事中・noindex）。正本は `READER-debt-shapes.md`（`pd/reader/debt-shapes.html`） |

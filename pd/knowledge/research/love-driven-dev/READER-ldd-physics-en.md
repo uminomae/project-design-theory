@@ -1,5 +1,5 @@
 ---
-title: How far does it resemble physics in structure? — from What I Want to Call Love-Driven Development β
+title: Love-Driven Development: How far does it resemble physics in structure?
 issue: 付箋帳 i20261212192438z2i
 status: chapter of Part 2 of the English Love-Driven Development page, moved without changing its content because the page was too long to load (2026-12-13)
 date: 2026-12-13
@@ -28,7 +28,7 @@ What this analogy is meant to say is two things. The first is that even when an 
 
 ### Which shapes of physics the four explorations overlap with
 
-Physics, too, has a way of seeing one thing from several shapes. The physicist Bohm, in his textbook *Quantum Theory* (1951), cited the story of [the blind men and the elephant](love-driven-dev-en.html#ldd-blind-elephant) to explain that light behaves like particles in some situations and like waves in others. Just as the one idea of an elephant brings together the blind men's separate experiences, he asks whether one idea can be found that brings together the separate experiences of light. The shapes of physics lined up in this chapter, too, are not set out with any one of them as Love's answer, but as each touching one face of the invisible driving source.
+Physics, too, has a way of seeing one thing from several shapes. The physicist Bohm, in his textbook *Quantum Theory* (1951), cited the story of [the blind men and the elephant](ldd-drivers-en.html#ldd-blind-elephant) to explain that light behaves like particles in some situations and like waves in others. Just as the one idea of an elephant brings together the blind men's separate experiences, he asks whether one idea can be found that brings together the separate experiences of light. The shapes of physics lined up in this chapter, too, are not set out with any one of them as Love's answer, but as each touching one face of the invisible driving source.
 
 The two chapters of Part 2 borrowed shapes from physics: the [gravity well](gravity-well.html), the change of scale from classical to quantum touched on in a fold, and the vortices between the waves and the fluctuation of the field. Gathering the borrowed shapes in one place, each of the four explorations this reader is built from seems to overlap with a shape of physics, as follows.
 

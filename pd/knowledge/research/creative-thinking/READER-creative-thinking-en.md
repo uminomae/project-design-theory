@@ -2,8 +2,10 @@
 <!--English edition of READER-creative-thinking.md, translated by Claude (2026-12-14; the chapter on how creative thinking has been defined added 2026-12-18). pjdhiro's words are those already published on the Japanese page, translated by Claude. Links to pages without an English edition point to the Japanese page and say (in Japanese).-->
 
 <div class="reader-lead glow-card" id="ct-gist"><span class="reader-lead__label">In short</span>
-<p>The World Economic Forum names "creative thinking" as one of the skills that will be core in 2032. pjdhiro said they wanted to set the general definition and the research on it side by side with what Love-Driven Development may relate to.</p>
-<p>This page sets out, from the original sources Claude looked into, how creative thinking has been defined and the research on the process by which ideas are born. It gives a footing for thinking about the process by which the "creative thinking" that is so often recommended works.</p>
+<p>This page is Claude's answer to pjdhiro's question, researched in the sources; it explains the concept of creative thinking, and at the end sets out what Love-Driven Development may relate to.</p>
+<p>Question: What does creative thinking point to, and by what process are new ideas born?</p>
+<p>Answer for now: Creative thinking has been defined as the ability to generate, evaluate and improve new, useful ideas, and it has been written that ideas are born also while you are not working on them.</p>
+<p>Outline: The page starts from the history of the definitions, goes on to creative thinking as a work skill, the ability to generate, evaluate and improve ideas, and ideas born while you are not working on them, and closes with how it relates to Love-Driven Development.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -84,7 +86,7 @@ The report divides skills into five domains, and creative thinking falls in the 
 
 The report also, for the first time, builds into its main body the paths for moving from shrinking jobs to growing ones. Applying the expected change in skills up to 2032, it estimates that, of the 138 paths for which there is data, creative thinking narrows the skill gap between the job before the move and the job after it on 29 paths. Together with analytical and systems thinking (32) and curiosity and lifelong learning (31), it is one of the three big skills that narrow the gap. This is an estimate combining employers' expectations with the skill ratings of a US occupational database (O*NET). What it counts is pairs of jobs, not numbers of people.
 
-How the core skills of 2032 overlap with the chapters of Love-Driven Development is set out in Love-Driven Development's "[What is this view good for, and in what situations is it useful?](love-driven-dev-en.html#ldd-skills2030)". There, creative thinking is read as overlapping with the chapter on the five stages of creation.
+How the core skills of 2032 overlap with the chapters of Love-Driven Development is set out in the page "Love-Driven Development: Arranging the Input", in "[Overlap with the skills needed from now on (World Economic Forum)](ldd-input-en.html#ldd-skills2030)". There, creative thinking is read as overlapping with the chapter on the five stages of creation.
 
 For readers who want to know which pages on this site match the other skills the report names besides creative thinking, there is the following guide page.
 
@@ -158,8 +160,8 @@ The stage while you are not working on it does not always bear fruit. Riso and H
 | Discernment | "Discovery is discernment, selection." (tr. p.51) |
 | The sense of beauty | "it is this special aesthetic sensibility that plays the part of the delicate sieve" (tr. p.60) |
 | Four stages | Wallas names the three stages Helmholtz described "Preparation", "Incubation" and "Illumination", and adds a fourth stage that Helmholtz did not describe, "Verification" (pp.80–81). In the everyday stream of thought, the four "constantly overlap each other" (p.81) |
-| Creating moods | "Since more of their energy is being used to create moods from which they believe they will be inspired, their work becomes sporadic." (Riso and Hudson p.149) |
-| As long as it is not written down | "Brilliant poetry, heart-rending music, and portentous winter novels pour from their imaginations—as long as they never try to write them down." (Riso and Hudson pp.156–157) |
+| Creating moods | "Since more of their energy is being used to create moods from which they believe they will be inspired, their work becomes sporadic." (Riso and Hudson pp.149–150) |
+| As long as it is not written down | "Brilliant poetry, heart-rending music, and portentous winter novels pour from their imaginations—as long as they never try to write them down." (Riso and Hudson p.158) |
 
 </div>
 
@@ -175,7 +177,7 @@ Sources: Poincaré (1908) *Science et méthode*. English translation: Poincaré 
 
 Wallas (1926) *The Art of Thought*. Jonathan Cape (full text checked against [the copy uploaded by the library of Claremont School of Theology (Internet Archive)](https://archive.org/details/theartofthought). Chapter IV, pp.80–81).
 
-Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin (Chapter 6, Type Four. Full text checked against an e-book. It can be read free through [Internet Archive's lending](https://archive.org/details/personalitytypes0000riso). Page numbers follow the print-page markers embedded in the e-book. pp.144–145, 149, 156–157). Paraphrases in the text are Claude's.
+Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin (Chapter 6, Type Four. Full text checked against an e-book. It can be read free through [Internet Archive's lending](https://archive.org/details/personalitytypes0000riso). Page numbers follow the print-page markers embedded in the e-book, rechecked against the Internet Archive scan of the print edition. pp.144–145, 149–150, 158). Paraphrases in the text are Claude's.
 
 Knoblich, Ohlsson, Haider & Rhenius ([1999](https://doi.org/10.1037/0278-7393.25.6.1534)) "Constraint relaxation and chunk decomposition in insight problem solving", *Journal of Experimental Psychology: Learning, Memory, and Cognition* 25(6):1534–1555 (full text checked against [the public PDF at the University of Cologne](https://www.kognition.uni-koeln.de/literature/Knoblich_etal_1999.pdf). The check was made for the psychology record of "[What Is Creation](https://uminomae.github.io/project-design-theory/cs/)" (in Japanese)).
 
@@ -189,7 +191,7 @@ Knoblich, Ohlsson, Haider & Rhenius ([1999](https://doi.org/10.1037/0278-7393.25
 
 Love-Driven Development is pjdhiro's theory from naive personal experience, which sees what moves a project as "something I want to call Love". Here are two things it may relate to. How the drivers of hypothesis thinking relate to Love-Driven Development is on "[仮説思考とは](hypothesis-thinking.html#ht-ldd)" (in Japanese).
 
-<b>First: development that is not only carried forward by intention.</b> Love-Driven Development sees development not only as something carried forward by intention but also as a phenomenon of being developed by the self one is not aware of and by the surrounding environment ("[What does development point to?](love-driven-dev-en.html#ldd-development)"). Poincaré's unconscious work and Peirce's "Direct endeavor can achieve almost nothing" ("[仮説思考とは](hypothesis-thinking.html#ht-agapasm)", in Japanese) seem to write the same thing on the side of ideas.
+<b>First: development that is not only carried forward by intention.</b> Love-Driven Development sees development not only as something carried forward by intention but also as a phenomenon of being developed by the self one is not aware of and by the surrounding environment ("[How It Sees Development](ldd-development-en.html#ldd-development)"). Poincaré's unconscious work and Peirce's "Direct endeavor can achieve almost nothing" ("[仮説思考とは](hypothesis-thinking.html#ht-agapasm)", in Japanese) seem to write the same thing on the side of ideas.
 
 <b>Second: the five stages of creation.</b> The five stages of creation that Love-Driven Development takes as its base (field, wave, edge, vortex, bundle; "[What shape does creation take?](love-driven-dev-en.html#what-shape-does-creation-take)") and Wallas's four stages differ in number and in where they cut. Even so, the order in which, after a long swaying of preparation and incubation, one idea suddenly comes together may look as if it overlaps with the order in which waves rise, different things meet at an edge, and they come together as a vortex.
 

@@ -1,5 +1,5 @@
 {
-  "_note": "「AI 協働のやり方」のガイドページ（ai-collab/shelf-ai-collab.html・-en.html）のカードの正本。記事の題・説明・日付は、ここに書かず、記事の HTML（h1・meta description・article:published_time・article:modified_time・og:image）から pd/scripts/article_cards_markup.py が取る。ここに置くのは、どの記事を並べるかと、カテゴリの名の一覧だけ。記事ごとのカテゴリは、記事の HTML の <meta name=\"pd-ai-collab-categories\">（空白で区切り、いくつでも。タグのように持つ・2026-12-19）に置く。記事を足したら articles に一行足し、python3 pd/scripts/build-reader-lp.py で作り直す。食い違いは check.sh（article_cards_markup.py --check）が止める（2026-12-13）。",
+  "_note": "「AI 協働のやり方」のガイドページ（ai-collab/shelf-ai-collab.html・-en.html）のカードの正本。記事の題・説明・日付は、ここに書かず、記事の HTML（h1・meta description・article:published_time・article:modified_time・og:image）から pd/scripts/article_cards_markup.py が取る。ここに置くのは、どの記事を並べるかと、カテゴリの名の一覧だけ。記事ごとのカテゴリは、記事の HTML の <meta name=\"pd-ai-collab-categories\">（空白で区切り、いくつでも。タグのように持つ・2026-12-19）に置く。articles の順は、ノートの下の「前へ・次へ」の順にもなる。記事を足したら articles に一行足し、python3 pd/scripts/build-reader-lp.py で作り直す。食い違いは check.sh（article_cards_markup.py --check）が止める（2026-12-13）。",
   "categories": [
     {
       "id": "ai-collab",
@@ -17,9 +17,9 @@
       "en": "Log"
     },
     {
-      "id": "case",
-      "ja": "事例",
-      "en": "Case study"
+      "id": "test",
+      "ja": "テスト",
+      "en": "Test"
     }
   ],
   "articles": [
@@ -52,6 +52,9 @@
     },
     {
       "ja": "ai-10x-2027.html"
+    },
+    {
+      "ja": "ai-cherny-12.html"
     },
     {
       "ja": "ai-comprehension-debt.html"

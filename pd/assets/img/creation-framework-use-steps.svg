@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img" aria-label="創造の現状分析フレームワーク（やり方）三つの手順の図。一、時間と空間のスケールを決め、見る範囲を決める。二、その範囲の中で、場・波・縁・渦・束の五つの語に当てはめる。三、生まれた気づきを、次の揺らぎとして置く。別のスケールで見えたものは、別の範囲に分ける。">
+  <rect width="1200" height="520" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <!-- 1 枠：スケール -->
+  <rect x="40" y="70" width="820" height="250" rx="14" fill="#f8fafc" stroke="#2e3a6e" stroke-width="3" stroke-dasharray="12 8"/>
+  <text x="60" y="50" font-size="22" fill="#2e3a6e" font-weight="700">1　スケールを決める（時間と空間の範囲）</text>
+
+  <!-- 2 五つの語 -->
+  <text x="450" y="118" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="700">2　範囲の中で、五つの語に当てはめる</text>
+  <g font-size="34" text-anchor="middle" fill="#0f172a">
+    <circle cx="130" cy="210" r="54" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/><text x="130" y="222">場</text>
+    <circle cx="290" cy="210" r="54" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/><text x="290" y="222">波</text>
+    <circle cx="450" cy="210" r="54" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/><text x="450" y="222">縁</text>
+    <circle cx="610" cy="210" r="54" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/><text x="610" y="222">渦</text>
+    <circle cx="770" cy="210" r="54" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/><text x="770" y="222">束</text>
+  </g>
+  <g stroke="#334155" stroke-width="2.5" marker-end="url(#ah)">
+    <line x1="186" y1="210" x2="232" y2="210"/>
+    <line x1="346" y1="210" x2="392" y2="210"/>
+    <line x1="506" y1="210" x2="552" y2="210"/>
+    <line x1="666" y1="210" x2="712" y2="210"/>
+  </g>
+  <text x="450" y="298" font-size="17" text-anchor="middle" fill="#64748b">どの段にも収まらない所は、収まらないまま残す</text>
+
+  <!-- 3 気づき -->
+  <path d="M824,210 C930,210 960,130 1010,130" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="1012" y="92" width="160" height="76" rx="10" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+  <text x="1092" y="124" font-size="20" text-anchor="middle" fill="#0f172a">気づき</text>
+  <text x="1092" y="152" font-size="16" text-anchor="middle" fill="#64748b">次の揺らぎ</text>
+  <text x="1092" y="62" font-size="20" text-anchor="middle" fill="#2e3a6e" font-weight="700">3　気づきを置く</text>
+
+  <!-- 別の枠 -->
+  <rect x="40" y="370" width="520" height="120" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="10 8"/>
+  <text x="60" y="400" font-size="17" fill="#475569">別のスケールで見えたものは、別の範囲で見る</text>
+  <g font-size="20" text-anchor="middle" fill="#475569">
+    <circle cx="110" cy="450" r="24" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><text x="110" y="457">場</text>
+    <circle cx="200" cy="450" r="24" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><text x="200" y="457">波</text>
+    <circle cx="290" cy="450" r="24" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><text x="290" y="457">縁</text>
+    <circle cx="380" cy="450" r="24" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><text x="380" y="457">渦</text>
+    <circle cx="470" cy="450" r="24" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><text x="470" y="457">束</text>
+  </g>
+  <g stroke="#94a3b8" stroke-width="2" marker-end="url(#ah)">
+    <line x1="136" y1="450" x2="172" y2="450"/>
+    <line x1="226" y1="450" x2="262" y2="450"/>
+    <line x1="316" y1="450" x2="352" y2="450"/>
+    <line x1="406" y1="450" x2="442" y2="450"/>
+  </g>
+  <text x="600" y="445" font-size="17" fill="#64748b">混ぜない</text>
+</svg>

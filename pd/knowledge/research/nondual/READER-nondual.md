@@ -246,7 +246,7 @@ I は me を呼び出し、me に応えます。応える側の I は、me が�
 
 <details><summary>出典</summary>
 
-出典：Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin（第 6 章 Type Four。電子書籍で本文照合済。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso)で読める）。気づきと気づきを越えることの張り合いと霊感の瞬間は pp.135–136。訳は Claude。
+出典：Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin（第 6 章 Type Four。電子書籍で本文照合済。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso)で読める。頁は Internet Archive の印刷版の走査で照らした）。気づきと気づきを越えることの張り合いと霊感の瞬間は pp.136–137。訳は Claude。
 
 </details>
 
@@ -330,7 +330,7 @@ I は me を呼び出し、me に応えます。応える側の I は、me が�
 
 二つの福音は、どちらも、進歩がどこから来るかを言う説として並べられています。パースは論文の後半で、偶然による進化も愛による進化の一種だ、と書きます。愛は反対のものを持つことができず、自分に最も対立するものを、自分の形のくずれた一つの場合（退化した場合）として抱きしめなければならない、という理由です。論文の初めには、愛の運動は円を描き、ただ一つの衝動で、創ったものを独立へ送り出すと同時に調和へ引き寄せる、という文もあります。パース自身は、二つの福音の段のすぐあとで、どちらの側にも言うべきことは多いと認めたうえで、自分が愛の側を強く好んでいることを隠さずに告白しています。
 
-二つの福音は、向きの違う二つとして見分けられます。パースが「一種」と書いたのは偶然による進化についてですが、それを二つの福音に重ねると、愛の側は、もう一方を外に置いて争うのでなく、自分の一つの場合として包んでいる、と読めます（この読みは Claude のものです）。対訳と、パースの愛の論の読み方は、「[パースの創造的な愛と、アブダクション](peirce-love-abduction.html#pa-love)」と「[パース「進化的な愛」の日本語訳](../translations/peirce-evolutionary-love-ja.html#p16)」に置いています。
+二つの福音は、向きの違う二つとして見分けられます。パースが「一種」と書いたのは偶然による進化についてですが、それを二つの福音に重ねると、愛の側は、もう一方を外に置いて争うのでなく、自分の一つの場合として包んでいる、と読めます（この読みは Claude のものです）。対訳と、パースの愛の論の読み方は、「[パースの創造的な愛とアブダクションを、Love と呼びたいもので読む](peirce-love-abduction.html#pa-love)」と「[パース「進化的な愛」の日本語訳](../translations/peirce-evolutionary-love-ja.html#p16)」に置いています。
 
 <details><summary>出典</summary>
 
@@ -363,7 +363,7 @@ I は me を呼び出し、me に応えます。応える側の I は、me が�
 
 <details><summary>出典</summary>
 
-出典：『般若波羅蜜多心経』玄奘訳（大正蔵 8 巻 No.251、848 頁下段 7〜8 行「色不異空。空不異色。色即是空。空即是色。」。[SAT 大正新脩大藏經テキストデータベース](https://21dzk.l.u-tokyo.ac.jp/SAT2018/T0251.html)の本文で本文照合済。句点は大正蔵の印刷のとおり）。『維摩詰所説経』鳩摩羅什訳、入不二法門品第九（大正蔵 14 巻 No.475、551 頁上段 19〜22 行の喜見菩薩「色、色空為二。色即是空，非色滅空，色性自空」。[CBETA の電子テキスト](https://cbetaonline.dila.edu.tw/zh/T0475_002)で本文照合済）。
+出典：『般若波羅蜜多心経』玄奘訳（大正蔵 8 巻 No.251、848 頁下段 7〜8 行「色不異空。空不異色。色即是空。空即是色。」。[SAT 大正新脩大藏經テキストデータベース](https://21dzk.l.u-tokyo.ac.jp/SAT2018/T0251.html)の本文で本文照合済。句点は SAT の本文のとおり）。『維摩詰所説経』鳩摩羅什訳、入不二法門品第九（大正蔵 14 巻 No.475、551 頁上段 19〜22 行の喜見菩薩「色、色空為二。色即是空，非色滅空，色性自空」。[CBETA の電子テキスト](https://cbetaonline.dila.edu.tw/zh/T0475_002)で本文照合済）。
 
 </details>
 

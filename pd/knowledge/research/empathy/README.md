@@ -25,7 +25,7 @@
 |---|---|---|---|
 | 1 | Love駆動開発 転移の段（本文と出典の行） | Sympathie（Freud 1912 p.171「Sympathie, Freundschaft, Zutrauen」・zb219124 の走査で確かめた） | 済（pjdhiro の答え 2026-11-17：「好感」に替えず、「共感（Sympathie）」と原語を添える。本文と出典の行） |
 | 2 | Love駆動開発 防衛がゆるむ章の地の文 2・工事中の一行・安心・依存の章の頭 1 | （Claude の地の文。ロジャーズの聞き方を指す） | 済（答え 2026-11-17：「共感的理解」に替えた。ロジャーズが共感と呼んだ、という語の話の段は今のまま） |
-| 3 | パースの創造的な愛と、アブダクション 4・創造的思考とは 2 | sympathy（Peirce 1893 p.287） | 済（答え 2026-11-17：各ページの初出に「共感（sympathy）」と原語を添えた） |
+| 3 | パースの創造的な愛とアブダクションを、Love と呼びたいもので読む 4・創造的思考とは 2 | sympathy（Peirce 1893 p.287） | 済（答え 2026-11-17：各ページの初出に「共感（sympathy）」と原語を添えた） |
 | 4 | Love駆動開発「まだ分からないこと」の間の体験の段 | empathy（de Vignemont & Singer） | 済（答え 2026-11-17：段の終わりに、使い分けは「共感とは」の表〔`empathy.html#em-usage`〕にある、の一文とリンクを足した） |
 | 5 | Love の歴史 辞書の語義の表 | Merriam-Webster の love の語義 4a（2025-09-29 の Wayback の記録で確かめた：「unselfish loyal and benevolent concern for the good of another: such as (1) the fatherly concern of God for humankind (2) brotherly concern for others」） | 済（答え 2026-11-17：原文に合わせ、「他者への共感・気遣い・世話」を「他者への兄弟のような気遣い」に、「神の人への気遣い」を「神の人への父のような気遣い」に直した） |
 | — | ウィニコット（Love駆動開発 2・安心とは 1） | empathy（Winnicott 1960 p.591「reliable in a way that implies the mother's empathy」・同じ巻の走査で確かめた） | 今のまま |

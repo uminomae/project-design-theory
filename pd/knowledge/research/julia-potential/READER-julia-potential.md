@@ -31,7 +31,7 @@
 <p class="jp-fig__title">ジュリア集合とは</p>
 <div class="jp-stage"><canvas id="jp-intro-cv" width="520" height="660" aria-label="ジュリア集合ができるまでを、場面ごとに動かして見せるアニメ。c を一つ決め、0 から二乗して c を足すをくり返し、遠くへ行く点と行かない点を塗り分け、その縁がジュリア集合になる。一歩を逆に戻すと点は二つに分かれて境目に集まる。c を変えると形が変わる"></canvas><p class="jp-stage__no" id="jp-intro-no">1 / 8</p><p class="jp-stage__cap" id="jp-intro-cap" aria-live="polite">z も c も、平面の上の一点で表せる数（複素数）です。まず、c を一つ決めます。</p></div>
 <div class="jp-media" role="group" aria-label="再生の操作"><button type="button" id="jp-intro-reset" class="jp-media__icon" aria-label="最初から" title="最初から"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2.4v14H6zM19 5v14L9 12z"/></svg></button><button type="button" id="jp-intro-play" class="jp-media__play" aria-pressed="false" aria-label="再生" title="再生・止める"><svg class="jp-media__on" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="jp-media__off" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg></button><button type="button" id="jp-intro-back" class="jp-media__word">一場面戻す</button><button type="button" id="jp-intro-step" class="jp-media__word">一場面進める</button></div>
-<figcaption>ジュリア集合は、<code>z → z² + c</code> のような簡単な式をくり返すと現れる形です。名は、フランスの数学者ガストン・ジュリアにちなみます。二乗のはたらきは図「<a href="#jp-sq">二乗を手で動かす</a>」で、遡る一段は章「<a href="#jp-back">ジュリア集合を、逆にたどる</a>」で、手で動かして見られます。図は、このページで計算して描きました（計算は Claude）。出典：J. Milnor (1990) "<a href="https://arxiv.org/abs/math/9201272">Dynamics in One Complex Variable: Introductory Lectures</a>"（arXiv の本文で照合済）。くり返しても遠くへ行かない点の集まり（充填ジュリア集合）の縁がジュリア集合であることは、§17 の補題 17.1（p.17-1）。マンデルブロ集合の定め（0 から打った値が遠くへ行かない <code>c</code> の集まりで、そのとき形がひとつながりになる）は、付録 F（p.F-1）。</figcaption>
+<figcaption>ジュリア集合は、<code>z → z² + c</code> のような簡単な式をくり返すと現れる形です。名は、フランスの数学者ガストン・ジュリアにちなみます。定義と、似た形が別の式の地図にも現れるわけは、概念ページ「<a href="julia-set.html">ジュリア集合とは</a>」にあります。二乗のはたらきは図「<a href="#jp-sq">二乗を手で動かす</a>」で、遡る一段は章「<a href="#jp-back">ジュリア集合を、逆にたどる</a>」で、手で動かして見られます。図は、このページで計算して描きました（計算は Claude）。出典：J. Milnor (1990) "<a href="https://arxiv.org/abs/math/9201272">Dynamics in One Complex Variable: Introductory Lectures</a>"（arXiv の本文で照合済）。くり返しても遠くへ行かない点の集まり（充填ジュリア集合）の縁がジュリア集合であることは、§17 の補題 17.1（p.17-1）。マンデルブロ集合の定め（0 から打った値が遠くへ行かない <code>c</code> の集まりで、そのとき形がひとつながりになる）は、付録 F（p.F-1）。</figcaption>
 </figure>
 
 <figure class="reader-video" id="jp-reference-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/wjWa7iUuq1A" title="参考動画「Left of Centre - A Julia Set Fractal Zoom」（Maths Town・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>参考動画「<a href="https://www.youtube.com/watch?v=wjWa7iUuq1A">Left of Centre - A Julia Set Fractal Zoom</a>」（Maths Town・YouTube）</figcaption></figure>
@@ -242,7 +242,7 @@ pjdhiro は、こう見ています。
 
 <details><summary>詳しく — 探して選ぶより、変えていく（サラスバシーとデュー）</summary>
 
-サラスバシーとデューは、のちに、新しい市場は、ありうる市場の全体を探して選ぶこと（探索と選択）より、手元の現実を変えていくこと（変換）で生まれる、と見ました（2005）。見つけたものから次の木が立つ、という絵は、この変換の見方とも重なって見えます。Love駆動開発でも、pjdhiro は、ほどける・離れる・戻ることを開発に入れ、そのイメージを深さ優先探索で言っています（「[Love駆動開発と呼びたいもの](love-driven-dev.html#ldd-development-scope)」の章「開発とは、何を指すか」）。
+サラスバシーとデューは、のちに、新しい市場は、ありうる市場の全体を探して選ぶこと（探索と選択）より、手元の現実を変えていくこと（変換）で生まれる、と見ました（2005）。見つけたものから次の木が立つ、という絵は、この変換の見方とも重なって見えます。Love駆動開発でも、pjdhiro は、ほどける・離れる・戻ることを開発に入れ、そのイメージを深さ優先探索で言っています（「[Love駆動開発：開発をどう見るか](ldd-development.html#ldd-development-when)」）。
 </details>
 
 この三つの木を、過去・今・未来の時間の向きで並べ直すと何が見えるかは、[時間とは：時間の向き - 僕の前に道はない](no-road-ahead.html#nr-search)で見ています。
@@ -430,12 +430,12 @@ pjdhiro は、初めの値は、起業家ごと、状況ごと、時代ごとに
 
 電気の力には、引き合う向きと退け合う向きがありますが、重力のもとになる質量には、知られている限り、符号が一つしかありません。式で符号が一つに当たるのは、`c` がいつも足され、引かれることが無い所だ、と見ます。`c` = −1 や −0.8 + 0.16i のように値に − が付いていても、それは引き寄せる向き（左や下）を表すだけで、一歩ごとに、その向きへ同じだけ足されます。
 
-Love駆動開発で、pjdhiro は、同じ駆動が、成果と呼ばれる向きにも、お金や名誉や権力の向きにも、知識や子孫のようなお金にならないものの向きにもドリフトする、と見ています。どの向きも、善悪でなく、同等の現れと見ます（「[Love駆動開発と呼びたいもの](love-driven-dev.html#ldd-drift)」で引いた見方）。式でも、`c` の値に、良い値と悪い値はありません。違う `c` は、違う形を残すだけです。
+Love駆動開発で、pjdhiro は、同じ駆動が、成果と呼ばれる向きにも、お金や名誉や権力の向きにも、知識や子孫のようなお金にならないものの向きにもドリフトする、と見ています。どの向きも、善悪でなく、同等の現れと見ます（「[Love駆動開発：経営学は、何を駆動源と見てきたか](ldd-drivers.html#ldd-drift)」で引いた見方）。式でも、`c` の値に、良い値と悪い値はありません。違う `c` は、違う形を残すだけです。
 <!--UML:constraint c の値に、良い値と悪い値があると読まない-->
 
 </details>
 
-式の数学そのものは、Love駆動開発の章「[数学の視点で見る](love-driven-dev.html#ldd-math)」で見ています。この置き方を意思決定に当てた仮の案は、「[意思決定とは](decision-making.html#dm-circle)」の巻末にあります。
+式の数学そのものは、「Love駆動開発：五つの視点で見る」の章「[数学の視点で見る](ldd-viewpoints.html#ldd-math)」で見ています。この置き方を意思決定に当てた仮の案は、「[意思決定とは](decision-making.html#dm-circle)」の巻末にあります。
 <!--UML:assoc 意思決定 | この置き方を意思決定に当てた仮の案-->
 
 ## 平面の数で、式を一歩ずつ見る
@@ -775,7 +775,7 @@ Love駆動開発は、プロジェクトを動かしているもの（駆動源�
 - 偽ディオニュシオス『神名論』第 4 章（5 世紀末〜6 世紀ごろ）：神を善・美・愛の名で呼ぶ。美は、すべてのものを自分のほうへ呼び寄せるので「美」と呼ばれ、すべては美と善への憧れに動かされる（[ロルト訳 1920 の走査](https://archive.org/details/dionysiusareopag00dion)。7 節 p.95・10 節 pp.99–102。ギリシア語の原典とは照らしていません）
 - プラトン『饗宴』：愛する人たちが目指すのは、美の中で生むこと。美を順に見ていく人は、終わりに突然、美そのものを見る（[ジョウエット訳](http://classics.mit.edu/Plato/symposium.html)。ディオティマの話の段）
 - エンペドクレス（紀元前 5 世紀）：愛が渦の中心に達したとき、すべてが集まって一つになる（[バーネットの英訳](https://en.wikisource.org/wiki/Early_Greek_Philosophy/Empedokles_of_Akragas)。断片 35・p.211）
-- パース「進化的な愛」（1893）：愛の運動は円く、作ったものを独立へ押し出すことと、調和へ引き寄せることが、一つの衝動の中にある（[原文と対訳](../translations/peirce-evolutionary-love-ja.html)。p.177。読み物「[パースの創造的な愛と、アブダクション](peirce-love-abduction.html#pa-love)」）
+- パース「進化的な愛」（1893）：愛の運動は円く、作ったものを独立へ押し出すことと、調和へ引き寄せることが、一つの衝動の中にある（[原文と対訳](../translations/peirce-evolutionary-love-ja.html)。p.177。読み物「[パースの創造的な愛とアブダクションを、Love と呼びたいもので読む](peirce-love-abduction.html#pa-love)」）
 
 三つを一つの源に重ねる所、愛と美を生み出すことと結ぶ所、愛を渦や円い動きとして書く所を借ります。その源の形をジュリア集合のようなものに見て、式の渦と重ねるのは、このページの仮説です。どれも本文で照らしました。訳は Claude。
 
@@ -788,6 +788,10 @@ Love駆動開発は、プロジェクトを動かしているもの（駆動源�
 <strong>pjdhiro の仮説：</strong>その仮説が、あらゆるスケールで自己相似だとしたら、宇宙の場や、光の励起する背景など、至る所にジュリア集合が現れる。30 領域で創造が報告された理由の仮説です。
 
 自己相似は、部分を拡大すると全体と同じ形が見える、という性質です。このページで選んだ黄金角の `c` のジュリア集合の境目も、どれほど拡大しても込み入った模様が続きます（`c` = 0 の円や、`c` = −2 の線分のように、拡大しても模様の出ない `c` もあります）。もしも美・神・愛の場の形が、どの大きさでも同じなら、宇宙のような大きなものから、人の心の小さな動きまで、至る所に同じ形が現れることになります。pjdhiro は、起業家・組織・社会がフラクタルで、起業家の内面の微細な心理要素も同じ形で相似する、とも見ています。どこかの大きさで当てはまるものが見つかれば、ほかの大きさにも当てて読める、という見方です。
+
+数学の中には、別の式にも似た形が現れる例があります。三次式の答えをニュートン法で探す計算を、答えの場所を動かす数で並べた地図には、マンデルブロ集合の写しが現れます（Douady と Hubbard、1985）。ただし、そうなる理由は、大きさを変えた自己相似ではありません。式をくり返した一部が、円板のような所で、`z² + c` と同じように二対一に折り返すことです。この章の仮説と似ているのは、同じ形が別の所に現れる、という所までです。詳しくは、概念ページ「[ジュリア集合とは](julia-set.html)」にあります。
+
+このページは、章「[平面の数で、式を一歩ずつ見る](#jp-sq)」で、`z` と `−z` を一つに送る二対一を見てきました。写しが別の式に現れるのも同じ二対一の折り返しからなので、二つは一つの所でつながっているのかもしれません。これは Claude の読みで、確かめたことではありません。
 
 どの大きさでも同じ形、という所には、部分に全体が入るという東アジアの古典の見方が近く、至る所にある創造を神の名と結んだ研究者もいます。
 
@@ -1102,7 +1106,7 @@ Love駆動開発は、プロジェクトを動かしているもの（駆動源�
 
 pjdhiro は、この一点の解釈を、はじめ「一点によっていくことの解釈はわからない。ブラックホールのようなものかもしれないし、私を構成する主要な点かもしれない」と抱えていました。一点は、名のとおり動かない点（不動点）で、北極星に近い形をしています。
 
-臍の緒のたとえは、pjdhiro が、メタ認知の先で感じた安定を言うときに使ってきたものです（「[Love駆動開発と呼びたいもの](love-driven-dev.html#ldd-love-umbilical)」の「確かめずにつながっている安定」）。そこで pjdhiro は、「そもそも母がいることを胎児は認識していないでしょう」とも言っています。「中心は確かめようがない」と、同じ形をしています。
+臍の緒のたとえは、pjdhiro が、メタ認知の先で感じた安定を言うときに使ってきたものです（「[Love駆動開発：Love と呼びたいもの](ldd-love.html#ldd-love-umbilical)」の「確かめずにつながっている安定」）。そこで pjdhiro は、「そもそも母がいることを胎児は認識していないでしょう」とも言っています。「中心は確かめようがない」と、同じ形をしています。
 
 </details>
 
@@ -1435,6 +1439,13 @@ pjdhiro は、素数の波の不規則さと、ジュリア集合の縁のギリ
 <b>`c`：一定の力と、届かない一点の二つの面。</b>Love を、重力のように一定の力（`c`）と、それが作り出す、届かないけど惹かれる一点に分けて置きました（章「[内側の一点は、届かないけど惹かれる Love かもしれない](#jp-star)」）。
 
 結びでは、`c`・渦のような軌跡・届かない一点の三つを星座のように結び、ジュリア集合を、`z` の軌跡を眺めるために付けた星座の名と読みました（章「[三つの星を結び、全体を感じる](#jp-close)」）。
+
+## 保持論点
+
+<!--OPEN-->
+
+- 二対一の折り返しから似た形が現れる、という数学の事実は、数学の外の物事を見るのに借りるとき、どこまで似ていると言えるのか。
+- 二つが一つに重なる臨界点は、数学の外では何に当たるのか、当たるものがあるのか。
 
 ## 原典と、読む順
 

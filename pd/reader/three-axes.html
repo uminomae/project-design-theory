@@ -52,7 +52,7 @@
     <meta name="twitter:title" content="三つの軸で照らすとは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-17">
-    <meta property="article:modified_time" content="2026-12-19">
+    <meta property="article:modified_time" content="2026-12-23">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -73,7 +73,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "三つの軸で照らす", "url": "https://uminomae.github.io/project-design-theory/reader/three-axes.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-17",
-          "dateModified": "2026-12-19",
+          "dateModified": "2026-12-23",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "三つの軸で照らす"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -97,14 +97,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-19<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-23<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/three-axes/READER-three-axes.md">GitHub の原稿</a><br>
                 注記：まだ中途半端なページです。五つの段への当てはめ、段階の受け取られ方、図は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>三つの軸で照らすとは <span class="reader-version" data-reader-version="1.016" title="版。直すたびに 0.001 上がります">ver. 1.016</span></h1>
+                <h1>三つの軸で照らすとは <span class="reader-version" data-reader-version="1.019" title="版。直すたびに 0.001 上がります">ver. 1.019</span></h1>
                 <p class="reader-subtitle">互いに遠い三つの見方から照らし、引き合う所として指すこと</p>
             </header>
             <article class="reader-article prose-block">
@@ -112,7 +112,7 @@
 <p>このページは、pjdhiro の見方を Claude が出典と照らしてまとめ、三つの軸で照らすというやり方を解説しています。</p>
 <p>問い：一つの言葉では指しきれないものを、語に引きずられずに指すには、どうすればよいのでしょうか。</p>
 <p>今のところの答え：互いに遠い三つの見方を選び、三つが引き合って釣り合う所として指します。</p>
-<p>骨格：これまでの言われ方と語の来歴から始め、因子分析の像と近い概念との違いを見て、一旦の定義を置き、このサイトの中での使い方へと進みます。</p>
+<p>骨格：一旦の定義を先に置き、これまでの言われ方と語の来歴、因子分析の像と近い概念との違いを見て、このサイトの中での使い方へと進みます。</p>
 </div>
 
 <p class="reader-summary__title" id="overview">概要</p>
@@ -131,7 +131,7 @@
 <li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
 <li>クラス：「三つの軸で照らす」</li>
 <li>性質（属性）：「選ぶもの」「指す所」「使う所」「書かないもの」</li>
-<li>つながり（関連）：「心の現状分析手法」「AI 壁打ち」「このサイトのページの種類」</li>
+<li>つながり（関連）：「心の現状分析手法」「AI 壁打ち」「このサイトを、四つの設計の描き方で読む」</li>
 <li>区別するもの：「収束的妥当性」「平均を取ること」</li>
 <li>制約：「指す所を、中身の重なりや足し合わせと読まない」「三つが無相関だと確かめたと読まない」「指す所を言い切ったと読まない」</li>
 <li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
@@ -143,74 +143,73 @@
 <p class="fig-title"><b>三つの軸で照らすのクラス図</b> <a class="info-i" href="#fig-three-axes-definition-props" aria-label="三つの軸で照らすのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-three-axes-definition" data-zoom data-zoom-title="三つの軸で照らすのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「三つの軸で照らす」の Class（選ぶもの・指す所・使う所・書かないもの）があります。収束的妥当性・平均を取ることとの区別の線、心の現状分析手法・AI 壁打ち・このサイトのページの種類とのつながりの線、読み違えを止める三つの制約の注があります。">
-<rect width="1200" height="700" fill="#ffffff"/>
-<rect x="410.0" y="110" width="380" height="302" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">三つの軸で照らす</text>
-<rect x="410.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="485.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="485.0,70 485.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M477.0,94.0 L485.0,110 L493.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="495.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="410.0" y1="178" x2="790.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 660" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「三つの軸で照らす」のクラスがあります。性質は、「選ぶもの」（互いに遠い三つの見方）、「指す所」（三つが引き合い、釣り合う所）、「使う所」（人への説明・LLM への渡し）、「書かないもの」（指す所そのもの）です。つながりの線が、「心の現状分析手法」（遠い三つで照らす）、「AI 壁打ち」（遠い面を選ぶ）、「このサイトを、四つの設計の描き方で読む」（三つの側を見方として並べる）へ伸びます。区別の線が、「収束的妥当性」（測りの一致か、遠い三つか）、「平均を取ること」（足し合わせず、並べたまま）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める三つの制約の注があります：「指す所を、中身の重なりや足し合わせと読まない」「三つが無相関だと確かめたと読まない」「指す所を言い切ったと読まない」。">
+<rect width="1440" height="660" fill="#ffffff"/>
+<rect x="650.0" y="110" width="380" height="302" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">三つの軸で照らす</text>
+<rect x="650.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="725.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="725.0" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="725.0,70 725.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M717.0,94.0 L725.0,110 L733.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="735.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="650.0" y1="178" x2="1030.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#三つの軸で照らすやり方を一旦どう定義するか" aria-label="性質「選ぶもの」の章へ"><title>性質「選ぶもの」の章へ</title>
-<rect class="uml-link__hit" x="416.0" y="185" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="428.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">選ぶもの：互いに遠い三つの見方</text>
+<rect class="uml-link__hit" x="656.0" y="185" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">選ぶもの = 互いに遠い三つの見方</text>
 </a>
 <a class="uml-link" href="#三つの軸で照らすやり方を一旦どう定義するか" aria-label="性質「指す所」の章へ"><title>性質「指す所」の章へ</title>
-<rect class="uml-link__hit" x="416.0" y="241" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="428.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">指す所：三つが引き合い、釣り合う所</text>
+<rect class="uml-link__hit" x="656.0" y="241" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">指す所 = 三つが引き合い、釣り合う所</text>
 </a>
 <a class="uml-link" href="#三つの軸で照らすやり方を一旦どう定義するか" aria-label="性質「使う所」の章へ"><title>性質「使う所」の章へ</title>
-<rect class="uml-link__hit" x="416.0" y="297" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="428.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">使う所：人への説明・LLM への渡し</text>
+<rect class="uml-link__hit" x="656.0" y="297" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">使う所 = 人への説明・LLM への渡し</text>
 </a>
 <a class="uml-link" href="#三つの軸で照らすやり方を一旦どう定義するか" aria-label="性質「書かないもの」の章へ"><title>性質「書かないもの」の章へ</title>
-<rect class="uml-link__hit" x="416.0" y="353" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="428.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">書かないもの：指す所そのもの</text>
+<rect class="uml-link__hit" x="656.0" y="353" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">書かないもの = 指す所そのもの</text>
 </a>
-<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">心の現状分析手法</text>
-<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">遠い三つで照らす</text>
-<polyline points="270,73.0 410.0,124" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">AI 壁打ち</text>
-<text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">遠い面を選ぶ</text>
-<polyline points="270,165.0 410.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="site-architecture.html" aria-label="このサイトのページの種類のページへ"><title>このサイトのページの種類のページへ</title>
-<rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="252" font-size="17" text-anchor="middle" fill="#0f172a">このサイトのページの種類</text>
-<text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">三つの側を見方として並べる</text>
-<path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<a class="uml-link" href="psyche-asis.html" aria-label="心の現状分析手法のページへ"><title>心の現状分析手法のページへ</title>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">心の現状分析手法</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,257.0 410.0,257.0" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">収束的妥当性</text>
-<text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">«区別» 測りの一致か、遠い三つか</text>
-<polyline points="410.0,349.0 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,341.0 L270,349.0 L286.0,357.0" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="20" y="408" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="436" font-size="20" text-anchor="middle" fill="#0f172a">平均を取ること</text>
-<text x="145" y="460" font-size="15" text-anchor="middle" fill="#334155">«区別» 足し合わせず、並べたまま</text>
-<polyline points="410.0,398 270,441.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M282.9,428.7 L270,441.0 L287.6,443.9" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">遠い三つで照らす</text>
+<polyline points="230,66.0 476,66.0 650.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">AI 壁打ち</text>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">遠い面を選ぶ</text>
+<polyline points="230,150.0 476,150.0 650.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="site-multiview.html" aria-label="このサイトを、四つの設計の描き方で読むのページへ"><title>このサイトを、四つの設計の描き方で読むのページへ</title>
+<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="241.0" font-size="11" text-anchor="middle" fill="#0f172a">このサイトを、四つの設計の描き方で読む</text>
+<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">三つの側を見方として並べる</text>
+<polyline points="230,234.0 476,234.0 650.0,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">収束的妥当性</text>
+<text x="256" y="311.0" font-size="13" text-anchor="start" fill="#334155">«区別» 測りの一致か、遠い三つか</text>
+<polyline points="650.0,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<rect x="20" y="376" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">平均を取ること</text>
+<text x="256" y="395.0" font-size="13" text-anchor="start" fill="#334155">«区別» 足し合わせず、並べたまま</text>
+<polyline points="650.0,398 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text class="uml-link__name" x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+<path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>
 </a>
-<polyline points="790.0,134 890,134 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1172" y="116" font-size="14" text-anchor="end" fill="#334155">保留</text>
+<polyline points="1030.0,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<rect x="930" y="140" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1055" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text class="uml-link__name" x="1055" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
 </a>
-<polyline points="790.0,134 890,134 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1172" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
-<text x="898" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>
-<rect x="20" y="560" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="594" font-size="17" text-anchor="start" fill="#0f172a">{指す所を、中身の重なりや足し合わせと読まない}</text>
-<text x="36" y="626" font-size="17" text-anchor="start" fill="#0f172a">{三つが無相関だと確かめたと読まない}</text>
-<text x="36" y="658" font-size="17" text-anchor="start" fill="#0f172a">{指す所を言い切ったと読まない}</text>
-<polyline points="790.0,392 1192,392 1192,620.0 1180,620.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1030.0,154 1144,154 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 520H1408L1420 532V640H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 520V532H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="554" font-size="17" text-anchor="start" fill="#0f172a">{指す所を、中身の重なりや足し合わせと読まない}</text>
+<text x="36" y="586" font-size="17" text-anchor="start" fill="#0f172a">{三つが無相関だと確かめたと読まない}</text>
+<text x="36" y="618" font-size="17" text-anchor="start" fill="#0f172a">{指す所を言い切ったと読まない}</text>
+<polyline points="1030.0,392 1432,392 1432,580.0 1420,580.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>三つの軸で照らすを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -250,7 +249,12 @@
 </details>
 
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
-<details class="sec" id="三つの軸で照らすやり方はこれまでどう言われてきたか" open><summary><h2 class="sec-h2">三つの軸で照らすやり方は、これまでどう言われてきたか</h2></summary><div class="secbody">
+<details class="sec" id="三つの軸で照らすやり方を一旦どう定義するか" open><summary><h2 class="sec-h2">三つの軸で照らすやり方を、一旦どう定義するか</h2></summary><div class="secbody">
+
+
+<p><a id="cv-definition"></a>このページは、三つの軸で照らすやり方を、次のように一旦置きます。</p>
+<p><strong>三つの軸で照らすとは、言葉や記号にしづらい概念を、互いに遠い三つの見方から照らし、三つが別々の向きに引き合って釣り合う所として指すやり方です。指す所そのものは書きません。三つの選び方は、因子分析で、いくつもの観測の背後にある少数の因子から、互いに無相関な三つを選ぶ形にたとえられます。</strong></p>
+</div></details><details class="sec" id="三つの軸で照らすやり方はこれまでどう言われてきたか" open><summary><h2 class="sec-h2">三つの軸で照らすやり方は、これまでどう言われてきたか</h2></summary><div class="secbody">
 
 
 <p><a id="cv-sayings"></a>いちばん近い像は、統計の因子分析にあります。Thurstone（1947）は、因子分析の手法が作られた探索の問題では、ねらいは、多くの変数のあいだに隠れた秩序を見つけ、その中身を見分けることだ、と書いています（<a href="https://archive.org/details/dli.ernet.17805">Thurstone, 1947, p. 62</a>）。たくさんの観測を、少数の因子でまとめて捉えるやり方です。中身は、下の章「<a href="#cv-factor">因子分析の像</a>」で詳しく見ます。</p>
@@ -330,11 +334,6 @@
 <li>指す所は、指し示されるだけで、言い切られません。選ぶ三つが変われば、指す所も変わりえます。</li>
 </ul>
 <p>🚧 ほかの細かな事柄は、工事中です。</p>
-</div></details><details class="sec" id="三つの軸で照らすやり方を一旦どう定義するか" open><summary><h2 class="sec-h2">三つの軸で照らすやり方を、一旦どう定義するか</h2></summary><div class="secbody">
-
-
-<p><a id="cv-definition"></a>このページは、三つの軸で照らすやり方を、次のように一旦置きます。</p>
-<p><strong>三つの軸で照らすとは、言葉や記号にしづらい概念を、互いに遠い三つの見方から照らし、三つが別々の向きに引き合って釣り合う所として指すやり方です。指す所そのものは書きません。三つの選び方は、因子分析で、いくつもの観測の背後にある少数の因子から、互いに無相関な三つを選ぶ形にたとえられます。</strong></p>
 </div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
 
 
@@ -342,7 +341,7 @@
 <a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
 </div>
 
-<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の五段階：構造とプロセス（Five Stages of Creation）。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
 
 <p>当てはめは、保留にしています。三つの軸で照らすやり方を、創造の五つの段（場・波・縁・渦・束）の一つの過程として見られるかは、まだ判断がついていません。</p>
 </div></details><details class="sec" id="このサイトの中で三つの軸で照らすやり方は何を指すか" open><summary><h2 class="sec-h2">このサイトの中で、三つの軸で照らすやり方は何を指すか</h2></summary><div class="secbody">
@@ -352,7 +351,7 @@
 <ul>
 <li><a href="psyche-asis.html">心の現状分析手法</a>：心の状態を見るやり方を、忍術の書・臨床の研究・アニメの歌という、なるべく遠い三つで照らしています</li>
 <li><a href="../ai-collab/ai-kabeuchi.html#kb-insight">AI 壁打ち</a>：論や AI の答えを一面として重ね、なるべく遠い面を選んで、そのあいだの一点を指しています</li>
-<li><a href="site-architecture.html#llm-handover">このサイトのページの種類</a>：おまけの章の三つの側（作る側・使う側・住む側）を、互いに遠い見方として並べています</li>
+<li><a href="site-multiview.html#pjdhiro-の三つの読み">このサイトを、四つの設計の描き方で読む</a>：三つの側（作る側・使う側・住む側）を、互いに遠い見方として並べています</li>
 </ul>
 </div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
 

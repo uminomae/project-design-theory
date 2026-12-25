@@ -5,11 +5,11 @@
       "lang": "ja",
       "items": [
         "一事例として読む：pjdhiro の素朴体験論（N=1）として書いた仮説です。一般の法則や、平均した答えとして読まないでください。",
-        "一つに丸めない：Love は、引き寄せられるように感じる力の面と、人がその中にいる場の性質の面で、ひとまず置いた言葉で、どちらも一面です。言葉や仮説は、月そのものでなく、月を指す指として置いています。このページは、現象の分析と対処の両方を書いています。",
+        "一つに丸めない：Love は、引き寄せられるように感じる力の面と、人がその中にいる場の性質の面で、ひとまず置いた言葉で、どちらも一面です。言葉や仮説は、月そのものでなく、月を指す指として置いています。Love駆動開発は手順の形をとらず、pjdhiro はそれを現象の分析と対処の両方だと言っています（語の定義は概念ページ ldd-concept.html）。",
         "本人の言葉と Claude の説明を分ける：「pjdhiro の見方：」などのカードが本人の言葉で、ほかの文の多くは Claude の説明です。AI の読みを、pjdhiro の判断として書かないでください。",
         {
-          "text": "段階ごとの読みを一つに丸めない：節「[[段階によって、このやり方はどう読まれるか]]」の表は、発達の段階ごとの読まれ方と、その読みのまま使える所を並べています。どの読みも、そのまま使えるものとして置いています。一つの読みに寄せたり、正しい読みと誤りに分けたりしないでください。",
-          "href": "#ldd-reading-stages"
+          "text": "段階ごとの読みを一つに丸めない：やり方のページ「入力を整える」の節「[[段階によって、このやり方はどう読まれるか]]」の表は、発達の段階ごとの読まれ方と、その読みのまま使える所を並べています。どの読みも、そのまま使えるものとして置いています。一つの読みに寄せたり、正しい読みと誤りに分けたりしないでください。",
+          "href": "ldd-input.html#ldd-reading-stages"
         },
         {
           "text": "いつ使うか・何を返すか・ほかのページとの受け持ちは、巻末の節「[[AI がこのページを使うとき]]」にあります。",
@@ -33,6 +33,7 @@
       "lang": "ja",
       "items": [
         "一事例として読む：pjdhiro の実践の一事例です。平均した方法や、誰にでも当てはまる手順として読まないでください。",
+        "使い道：起業家や経営者、それを支えるコンサルタントの As-Is/To-Be 分析で、As-Is の側に、関わる人と自分の心のいまを見る一つとして足すものです。To-Be の側では、描いた姿に見る側の私欲が混ざっていないかの確かめと、差を埋める段で関わる人が変化をどう受け止めるかを見るときに使えるかもしれません。ありたい姿を描く手順や、人を型で埋める表としては使わないでください。",
         "一つに丸めない：三つの題材（忍術の伝書・臨床の研究・アニメの歌）は、なるべく相関の少ない、遠く離れた極として置いています。一つに寄せて読まないでください。五つの見方は、順に通す手順ではなく、重ねて使うものです。",
         "ラベルを与えない：性格の型や解決策のラベルを、相手に与えません。照らし合わせは、手がかりまでにとどめます。",
         "本人の言葉と Claude の説明を分ける：「pjdhiro のやり方：」「pjdhiro の見方：」などのカードが本人の言葉で、ほかの文は Claude の説明です。",
@@ -50,6 +51,7 @@
       "lang": "en",
       "items": [
         "Read it as a single case: it is one case of pjdhiro's own practice. Do not read it as an averaged method or as a procedure that fits everyone.",
+        "What it is for: in an As-Is/To-Be analysis by entrepreneurs and executives, and the consultants who support them, it is added on the As-Is side as one way of looking at the current state of the minds of the people involved and of one's own. On the To-Be side, it may help to check whether the observer's self-interest has crept into the picture of where to go, and to see how the people involved take a change while the gap is closed. Do not use it as a procedure for drawing the To-Be, or as a table for filling people in with types.",
         "Do not fold it into one: the three sources (the ninja books, clinical research, and anime songs) are placed as poles as far apart and as little correlated as possible. Do not lean toward one of them. The five views are not steps to go through in order; they are used layered on one another.",
         "Do not hand out labels: do not give the other person a personality type or a label for a solution. Comparisons stop at clues.",
         "Keep pjdhiro's words apart from Claude's explanation: the cards such as \"pjdhiro's way:\" and \"pjdhiro's view:\" are pjdhiro's own words, and the other text is Claude's explanation.",
@@ -205,12 +207,25 @@
         }
       ]
     },
+    "ai-cherny-12.html": {
+      "lang": "ja",
+      "items": [
+        "一事例として読む：一つの repo の一事例です。12 項目や、ここで真似した三つを、誰にでも当てはまる手順として勧めないでください。",
+        "効き目を言い切らない：真似した三つが誤りを減らすかは、まだ測っていません。",
+        "Claude の読みと分ける：12 項目を repo に当てた読みと、四つの分け方は、Claude の読みです。",
+        "引用と要約を分ける：pjdhiro の言葉の引用はありません。Cherny の投稿の中身は Claude の要約で、言葉どおりではありません。",
+        {
+          "text": "いつ使うか・何を返すかは、巻末の節「[[AI がこのページを使うとき]]」にあります。",
+          "href": "#bc-ai"
+        }
+      ]
+    },
     "ai-10x-2027.html": {
       "lang": "ja",
       "items": [
         "一事例として読む：pjdhiro の実践の一事例です。平均して読まず、誰にでも当てはまる手順や、勧める方法として読まないでください。",
         "未来を言い切らない：先の見立ては、当てるためでなく、構えを置くために読んでいます。AI の読みで、未来を言い切らないでください。",
-        "Claude の読みと分ける：理解負債を負債の形で読み直したこと、この先の空想は、Claude の読みです。",
+        "Claude の読みと分ける：見立ての項目を repo に当てた読みと、7 章の S 字の重ね・10 章の三つの好みの整理は、Claude の読みです。",
         "本人の言葉と Claude の説明を分ける：本人の見方は、文末で本人の見方だと分かるように書き、ほかの文は Claude の説明です。",
         "段階ごとの読みを一つに丸めない：読む人の段階によって読まれ方が変わります（巻末の節は工事中）。",
         {
@@ -233,6 +248,102 @@
         {
           "text": "いつ使うか・何を返すかは、巻末の節「[[AI がこのページを使うとき]]」にあります。",
           "href": "#ks-ai"
+        }
+      ]
+    },
+    "creation-framework-use.html": {
+      "lang": "ja",
+      "items": [
+        {
+          "href": "creation-framework.html",
+          "text": "定義の置き場を分ける：五段階の暫定の定義と仮説の検証は「創造とは」に、分析の枠としての定義は「[[創造の現状分析フレームワークとは]]」にあります。このページの例を、検証の結果として引かないでください。"
+        },
+        "スケールを混ぜない：一つの範囲の中で当てはめます。違う時間や範囲で見えたものを、同じ五つの段の中に並べないでください。",
+        "当てはめすぎない：どの段にも収まらない所は、収まらないまま残します。五つがそろわないことも、そのまま答えとして扱ってください。",
+        "例の出どころを分ける：会議の一例は Claude が作った例で、実際の出来事の記録ではありません。さまざまな分野のたとえは概念ページにあり、構造が似ていると見ているだけで、同じ法則だとは言っていません。",
+        {
+          "href": "#cfu-stages",
+          "text": "段階ごとの読みを一つに丸めない：「[[段階によって、このやり方はどう読まれるか]]」の表の読みは、どれもそのまま使える読みです。"
+        },
+        {
+          "href": "#cfu-ai",
+          "text": "いつ使うか・何を返すかは、巻末の節「[[AI がこのページを使うとき]]」にあります。"
+        }
+      ]
+    },
+    "ldd-input.html": {
+      "lang": "ja",
+      "items": [
+        "一事例として読む：pjdhiro の素朴体験論（N=1）から、受け取った言葉や数字を確かめるやり方を紹介したページです。一般の法則や、成功を約束する手順として読まないでください。",
+        "本人の言葉と Claude の説明を分ける：「pjdhiro の見方：」などのカードが本人の言葉で、ほかの文の多くは Claude の説明です。AI の読みを、pjdhiro の判断として書かないでください。",
+        {
+          "text": "段階ごとの読みを一つに丸めない：節「[[段階によって、このやり方はどう読まれるか]]」の表は、発達の段階ごとの読まれ方と、その読みのまま使える所を並べています。どの読みも、そのまま使えるものとして置いています。",
+          "href": "#ldd-reading-stages"
+        },
+        {
+          "text": "いつ使うか・何を返すかは、元の読み物の巻末の節「[[AI がこのページを使うとき]]」にあります。",
+          "href": "love-driven-dev.html#ldd-ai"
+        }
+      ]
+    },
+    "ldd-input-en.html": {
+      "lang": "en",
+      "items": [
+        "Read it as a single case: this page introduces, from pjdhiro's naive personal experience (N=1), a way of checking the words and numbers one has received. Do not read it as a general law or as a procedure that promises success.",
+        "Keep pjdhiro's words apart from Claude's explanation: the cards such as \"pjdhiro's view:\" are pjdhiro's own words, and most of the other text is Claude's explanation. Do not write an AI's reading as pjdhiro's judgment.",
+        {
+          "text": "Do not fold the readings of the stages into one: the table in the section \"[[How this way of doing it may be read, stage by stage]]\" lines up how it may be read at each stage of development, and what can be used as it is, with that reading. Every reading is placed as something that can be used as it is.",
+          "href": "#ldd-reading-stages"
+        },
+        {
+          "text": "When to use it and what to return are in the closing section \"[[When an AI uses this page]]\" of the original reader.",
+          "href": "love-driven-dev-en.html#ldd-ai"
+        }
+      ]
+    },
+    "emotional-processing-mine.html": {
+      "lang": "ja",
+      "items": [
+        "一事例として読む：pjdhiro 一人の事例です。一般の法則や、治療・診断の手引きとして読まないでください。",
+        "工事中の段を補わない：段 4（価値）・段 5（消化）・段 6（渡す）には、まだ書かれていない所があります。推測で埋めないでください。",
+        "本人の言葉と Claude の説明を分ける：「pjdhiro の体験：」などのカードが本人の言葉で、ほかの文は Claude の説明です。",
+        {
+          "text": "段階ごとの読みを一つに丸めない：「[[発達の段階によって、このやり方はどう読まれるか]]」は工事中です。書かれるまで、一つの読みを正しい読みとして補わないでください。",
+          "href": "#epm-stages"
+        },
+        {
+          "text": "いつ使うか・何を返すかは、巻末の節「[[AI がこのページを使うとき]]」にあります。",
+          "href": "#epm-ai"
+        }
+      ]
+    },
+    "ldd-practice-en.html": {
+      "lang": "en",
+      "items": [
+        "Read it as a single case: this page introduces, from pjdhiro's naive personal experience (N=1), a way of training the mind and practicing. Do not read it as a general law or as a procedure that promises success.",
+        "Keep pjdhiro's words apart from Claude's explanation: the cards such as \"pjdhiro's view:\" are pjdhiro's own words, and most of the other text is Claude's explanation. Do not write an AI's reading as pjdhiro's judgment.",
+        {
+          "text": "Do not fold the readings of the stages into one: the section \"[[How this way of doing it may be read, stage by stage]]\" is under construction. Until it is written, do not supply one reading as the right one.",
+          "href": "#ldp-reading-stages"
+        },
+        {
+          "text": "When to use it and what to return are in the closing section \"[[When an AI uses this page]]\" of the original reader.",
+          "href": "love-driven-dev-en.html#ldd-ai"
+        }
+      ]
+    },
+    "ldd-practice.html": {
+      "lang": "ja",
+      "items": [
+        "一事例として読む：pjdhiro の素朴体験論（N=1）から、鍛え方と修行の仕方を紹介したページです。一般の法則や、成功を約束する手順として読まないでください。",
+        "本人の言葉と Claude の説明を分ける：「pjdhiro の見方：」などのカードが本人の言葉で、ほかの文の多くは Claude の説明です。AI の読みを、pjdhiro の判断として書かないでください。",
+        {
+          "text": "段階ごとの読みを一つに丸めない：節「[[段階によって、このやり方はどう読まれるか]]」は工事中です。書かれるまで、一つの読みを正しい読みとして補わないでください。",
+          "href": "#ldp-reading-stages"
+        },
+        {
+          "text": "いつ使うか・何を返すかは、元の読み物の巻末の節「[[AI がこのページを使うとき]]」にあります。",
+          "href": "love-driven-dev.html#ldd-ai"
         }
       ]
     }

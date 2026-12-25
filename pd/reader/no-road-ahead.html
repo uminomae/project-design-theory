@@ -53,7 +53,7 @@
     <meta name="twitter:title" content="時間とは：時間の向き - 僕の前に道はない">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-22">
-    <meta property="article:modified_time" content="2026-12-19">
+    <meta property="article:modified_time" content="2026-12-24">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -73,7 +73,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/no-road-ahead.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-22",
-          "dateModified": "2026-12-19",
+          "dateModified": "2026-12-24",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "時間"}, {"@type": "Thing", "name": "意思決定"}, {"@type": "Thing", "name": "ジュリア集合"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -84,14 +84,14 @@
     }
     </script>
     <style>
-      /* 第二部の「同じ木を三つの位置から見る」図（起業家の漸化式と、ジュリア集合から写した）。狭い幅では縦に積む（2026-11-21・付箋 i20261120175741hig） */
+      /* 第二部の「同じ木を三つの位置から見る」図（起業家の漸化式と、ジュリア集合から写した）。狭い幅では縦に積む（2026-11-21） */
       .jp-trees { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 0.6rem; }
       .jp-trees svg { display: block; width: 100%; height: auto; max-width: 22rem; margin-inline: auto; }
       .jp-fig { --panel:#ffffff; --mid:#5b6476; --coral:#c4573f; --gold:#b7950b; --set:#1d2433; --esc0:#e6eaf2; --esc1:#9fb0cf; --line:#d9dde5; --navy:#24407a; padding: 1rem; }
       .jp-fig__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 1rem; }
       .jp-fig__panel { min-width: 0; }
       .jp-fig__label { margin: 0 0 .3rem; font-size: .85rem; }
-      /* アニメの中の字幕：図の下の余白に、その場面・その一歩の一文を重ねる（2026-11-21・付箋 i20261121043634uo3「ジュリア集合の解説は動画やアニメと一緒に、そのアニメの中に文章を入れた方がいい。」） */
+      /* アニメの中の字幕：図の下の余白に、その場面・その一歩の一文を重ねる（2026-11-21） */
       .jp-fig[hidden] { display: none !important; }
       .jp-stage { position: relative; }
       #jp-about-julia .jp-stage { max-width: 30rem; margin-inline: auto; }
@@ -113,7 +113,7 @@
       .jp-fig__readout { font-size: .85rem; margin: .6rem 0 0; }
       .jp-fig__readout--pre { white-space: pre-line; font-variant-numeric: tabular-nums; }
       .jp-fig__grid--three { grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); }
-      /* 一枚の図は小さめにし、操作のボタンをすぐ下に、状態の文はその後に置く。図と操作が一つの画面に収まり、スクロールせずに動かせる（pjdhiro 2026-11-20・付箋 i20261120135335jag） */
+      /* 一枚の図は小さめにし、操作のボタンをすぐ下に、状態の文はその後に置く。図と操作が一つの画面に収まり、スクロールせずに動かせる（pjdhiro 2026-11-20） */
       .jp-fig__grid--one { grid-template-columns: 1fr; max-width: 18rem; margin-inline: auto; }
       .jp-fig__grid--fold { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); align-items: start; }
       .jp-fig__grid--btree { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
@@ -125,7 +125,7 @@
       details.jp-fig__fold > summary { cursor: pointer; padding: 0; background: none; }
       #jp-lab-c, #jp-lab-1, #jp-lab-2 { cursor: crosshair; }
       .jp-fig__btns button[aria-pressed="true"] { background: var(--navy); color: var(--panel); border-color: var(--navy); }
-      /* 図の再生の操作は、オーディオや動画の操作のように、図のすぐ下に一列で置く（pjdhiro 2026-11-20・付箋 i20261120140451d66・i20261120140707ezl）。▶ と ⏸ は aria-pressed で入れ替える */
+      /* 図の再生の操作は、オーディオや動画の操作のように、図のすぐ下に一列で置く（pjdhiro 2026-11-20）。▶ と ⏸ は aria-pressed で入れ替える */
       .jp-media { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-top: .6rem; padding: .35rem .5rem; border: 1px solid var(--line); border-radius: 1.6rem; background: var(--panel); width: fit-content; max-width: 100%; }
       .jp-media button { font: inherit; font-size: .86rem; color: var(--set); background: transparent; border: 0; border-radius: 999px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
       .jp-media button:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
@@ -159,14 +159,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-19<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
                 最終レビュー：全体：ChatGPT（GPT-6.2 Astra）・2026-12-04・<a href="https://github.com/uminomae/project-design-theory/blob/0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0/pd/knowledge/research/no-road-ahead/READER-no-road-ahead.md">ver. 1.021</a>／差分だけ：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/compare/0c8cc06c3bac...13860dd2c62a">ver. 1.021→1.031 の変わった所</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/no-road-ahead/READER-no-road-ahead.md">GitHub の原稿</a><br>
                 注記：<b>探索中のノートです。</b>木と時間の当てはめは、どれも仮に置いたもので、論証ではありません。
             </div>
             <header class="reader-hero">
-                <h1>時間とは：時間の向き - 僕の前に道はない <span class="reader-version" data-reader-version="1.056" title="版。直すたびに 0.001 上がります">ver. 1.056</span></h1>
+                <h1>時間とは：時間の向き - 僕の前に道はない <span class="reader-version" data-reader-version="1.059" title="版。直すたびに 0.001 上がります">ver. 1.059</span></h1>
                 <p class="reader-subtitle">3つのツリーと自我の発達段階</p>
             </header>
             <article class="reader-article prose-block">
@@ -213,52 +213,53 @@
 <p class="fig-title"><b>時間の向きのクラス図</b> <a class="info-i" href="#fig-no-road-ahead-definition-props" aria-label="時間の向きのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-no-road-ahead-definition" data-zoom data-zoom-title="時間の向きのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 664" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="時間の向きのクラス。性質は、二つの基準（未来に向かう・未来がやってくる。どちらも正しい）・二つの見方（素朴な一本の線・木の形の構造。両方を持つ）・意思決定の木（先の側で枝が分かれる）・遡りの木（過去の側で枝が分かれる。枝は誰も選んでいない）。時間（時間の向きを見る読み物）・自我の発達段階・起業家の漸化式（二種類の木の出どころ）への関連があり、制約は、深さ優先探索の「戻る」を時間が戻ることと読まない・「過去は一本で、未来は枝分かれする」を必ずそうなるものと読まない・計画を要らないものと読まない・取り違えを学びの失敗と読まない。">
-<rect width="1200" height="664" fill="#ffffff"/>
-<rect x="306.5" y="110" width="587" height="302" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">時間の向き</text>
-<rect x="306.5" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="381.5" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="381.5,70 381.5,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M373.5,94.0 L381.5,110 L389.5,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="391.5" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="306.5" y1="178" x2="893.5" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="324.5" y="219" font-size="19" text-anchor="start" fill="#0f172a">二つの基準：未来に向かう・未来がやってくる。どちらも正しい</text>
-<text x="324.5" y="275" font-size="19" text-anchor="start" fill="#0f172a">二つの見方：一本の線と木の形。両方を持つ</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 664" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="時間の向きのクラス。性質は、二つの基準（未来に向かう・未来がやってくる。どちらも正しい）・二つの見方（素朴な一本の線・木の形の構造。両方を持つ）・意思決定の木（先の側で枝が分かれる）・遡りの木（過去の側で枝が分かれる。枝は誰も選んでいない）。時間（未来へ進むのか、未来がやってくるのか）・自我の発達段階・起業家の漸化式（二種類の木の出どころ）への関連があり、制約は、深さ優先探索の「戻る」を時間が戻ることと読まない・「過去は一本で、未来は枝分かれする」を必ずそうなるものと読まない・計画を要らないものと読まない・取り違えを学びの失敗と読まない。">
+<rect width="1440" height="664" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="302" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">時間の向き</text>
+<rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="615.0" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<text x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">二つの基準 = 未来に向かう・未来がやってくる。どちらも正しい</text>
+<text x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">二つの見方 = 一本の線と木の形。両方を持つ</text>
 <a class="uml-link" href="#意思決定の木は先の側で枝が分かれる" aria-label="性質「意思決定の木」の章へ"><title>性質「意思決定の木」の章へ</title>
-<rect class="uml-link__hit" x="312.5" y="297" width="575" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="324.5" y="331" font-size="19" text-anchor="start" fill="#0f172a">意思決定の木：先の側で枝が分かれる</text>
+<rect class="uml-link__hit" x="546.0" y="297" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">意思決定の木 = 先の側で枝が分かれる</text>
 </a>
 <a class="uml-link" href="#遡りの木は過去の側で枝が分かれる" aria-label="性質「遡りの木」の章へ"><title>性質「遡りの木」の章へ</title>
-<rect class="uml-link__hit" x="312.5" y="353" width="575" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="324.5" y="387" font-size="19" text-anchor="start" fill="#0f172a">遡りの木：過去の側で枝が分かれる。枝は誰も選んでいない</text>
+<rect class="uml-link__hit" x="546.0" y="353" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">遡りの木 = 過去の側で枝が分かれる。枝は誰も選んでいない</text>
 </a>
 <a class="uml-link" href="time.html" aria-label="時間のページへ"><title>時間のページへ</title>
-<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">時間</text>
-<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">時間の向きを見る読み物</text>
-<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">時間</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 306.5,124" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="238" y="59.0" font-size="12" text-anchor="start" fill="#334155">未来へ進むのか、未来がやってくるのか</text>
+<polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
-<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
-<text x="145" y="184" font-size="14" text-anchor="middle" fill="#334155">木がどう見えるかと、心の育ちの段階</text>
-<path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
+<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,165.0 306.5,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="238" y="143.0" font-size="13" text-anchor="start" fill="#334155">木がどう見えるかと、心の育ちの段階</text>
+<polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="julia-potential.html" aria-label="起業家の漸化式のページへ"><title>起業家の漸化式のページへ</title>
-<rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">起業家の漸化式</text>
-<text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">二種類の木の出どころ</text>
-<path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">起業家の漸化式</text>
+<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,257.0 306.5,257.0" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="20" y="492" width="1160" height="152" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">二種類の木の出どころ</text>
+<polyline points="230,234.0 476,234.0 540.0,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path class="uml-link__edge" d="M20 492H1408L1420 504V644H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 492V504H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="526" font-size="17" text-anchor="start" fill="#0f172a">{深さ優先探索の「戻る」を、時間が戻ることと読まない}</text>
 <text x="36" y="558" font-size="17" text-anchor="start" fill="#0f172a">{「過去は一本で、未来は枝分かれする」を、必ずそうなるものと読まない}</text>
 <text x="36" y="590" font-size="17" text-anchor="start" fill="#0f172a">{計画を要らないものと読まない}</text>
 <text x="36" y="622" font-size="17" text-anchor="start" fill="#0f172a">{取り違えを、学びの失敗と読まない}</text>
-<polyline points="893.5,392 1192,392 1192,568.0 1180,568.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1140.0,392 1432,392 1432,568.0 1420,568.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>時間の向きを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -276,7 +277,7 @@
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の見方：</strong>道程はもしかすると恐怖を表すかもね。本当は善悪判断のない事実。でも、目の前が崖っぷちのような、道がない感じの恐怖を感じる人のシステムがあるかもね。生存の信号として。希望と絶望の二つがあるのは、心理のバグかもね。</p>
 </blockquote>
-<p>「前に道がない」は善悪のない事実なのに、<a href="https://uminomae.github.io/project-design-theory/as/#as-signals">生存の信号</a>が強く立つ人には崖のような恐怖として、立たない人には道を作る希望として届くのかもしれず、受け止め方が二つに分かれること自体が、心理のバグの一つかもしれません。102 行の初出の形には、その両方が書かれています。振り返った自分の道を「戰慄に値ひする」と書き、前を見て「恐ろしい世界の果へ行つてしまふのかと思ふ時もある」と書き、それでも終わり近くで「歩け、歩け」と自分を促します。</p>
+<p>「前に道がない」は善悪のない事実なのに、<a href="survival-trust-signals.html#as-signals">生存の信号</a>が強く立つ人には崖のような恐怖として、立たない人には道を作る希望として届くのかもしれず、受け止め方が二つに分かれること自体が、心理のバグの一つかもしれません。102 行の初出の形には、その両方が書かれています。振り返った自分の道を「戰慄に値ひする」と書き、前を見て「恐ろしい世界の果へ行つてしまふのかと思ふ時もある」と書き、それでも終わり近くで「歩け、歩け」と自分を促します。</p>
 <p>では、詩そのものは、二つの受け止め方のどちらを書いているのか。pjdhiro は、この詩をこう解釈しています。</p>
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の見方：</strong>この高村の詩は、絶望の後の諦念と受容、その後の自信という、自身の状況への善悪合わせた確信、という解釈です。</p>

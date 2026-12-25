@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# worktree の枝を develop に揃える。セッションの始めと、確かめ済みの一件を develop へ取り込む直前に回す。
+# worktree の枝を develop に揃える。セッションの始めと、区切るときに develop へ取り込む直前に回す。
 # fetch・早送り（または枝の commit を develop の先へ載せ直す）・結果の確かめを一つにまとめる。
 #
 #   bash scripts/sync-develop.sh
@@ -93,6 +93,12 @@ else
   else
     if git rebase -q develop >/dev/null 2>&1; then
       say "枝の commit ${ahead} 本を develop の先へ載せ直した（${old:0:7} → $(git rev-parse --short HEAD)）"
+      # レビューの台帳は枝の commit の番号を持つ。載せ直しで番号が変わるので、ずれを知らせる（ここでは書き換えない）
+      if ! relinks="$(python3 -I pd/scripts/review_log.py relink --dry-run 2>&1)"; then
+        say "注意：レビューの台帳（pd/content/reviews.json）の commit の番号が、載せ直しでずれた："
+        say "$relinks"
+        say "  python3 -I pd/scripts/review_log.py relink で付け替えてから、読み物を生成し直す（docs/rules/git.md「取り込みの手順」の 3）"
+      fi
     else
       conflicts="$(git diff --name-only --diff-filter=U)"
       git rebase --abort >/dev/null 2>&1
@@ -128,5 +134,6 @@ if [ "$old" != "$now" ]; then
   fi
 fi
 say "揃った。"
-say "決まり（2026-12-19・docs/rules/git.md）：確かめはこの worktree の確かめ用サーバー（preview_start の site・空き番号）で見て、報告にその URL を付ける。"
-say "  develop へは、確かめた一件だけを「取り込みの手順」で一度に入れる（commit のたびに早送りしない）。"
+say "確かめ用 URL（止まらず、番号も変わらない。立てなくてよい）：http://localhost:3001/w/$(basename "$(git rev-parse --show-toplevel)")/"
+say "決まり（docs/rules/git.md）：確かめはこの URL で見て、報告にも、この下のページの URL を付ける。3010 からの番号は出さない。"
+say "  develop へは、pjdhiro がセッションを区切ると言ったときに、許可を得て一度で入れる。それまでは枝に commit し、許可も聞かない。"

@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<script>
+if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-X5WQCB3JYT');
+}
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex" data-scope="search-out">
+<!-- ナレッジタイプの印（pd/knowledge/research/site-about/DESIGN-page-kinds.md §4）。記事は日記なので、中身がどうであっても記録（log）。文責は §4.2：本人の言葉なら pjdhiro-view、本人の問いに Claude が組んだなら pjdhiro-question -->
+<meta name="pd-knowledge-place" content="src">
+<meta name="pd-knowledge-authorship" content="pjdhiro-question">
+<meta name="pd-knowledge-type" content="log">
+<meta name="pd-dita-type" content="pdRecord">
+<meta name="pd-dita-note" content="読む：blog の記事は日記なので記録（blog/README.md）。この日は、note に記事を出したことと、その元になった Gemini の作業を書いた">
+<title>note に「Geminiと図とthree.jsの2026年」を出した記録 | pjdhiro blog | Project Design</title>
+<meta name="description" content="2026-12-22、note の募集「#AIで広がった2026」に記事を出した。記事の形と、元になった Gemini の作業（図を言葉のように使う往復・静止画から three.js へ）を、note の記事が無くなっても分かるように残す。">
+<link rel="canonical" href="https://uminomae.github.io/project-design-theory/blog/posts/2026-12-22-note-gemini.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="note に「Geminiと図とthree.jsの2026年」を出した記録">
+<meta property="og:description" content="2026-12-22、note の募集「#AIで広がった2026」に記事を出した。記事の形と、元になった Gemini の作業（図を言葉のように使う往復・静止画から three.js へ）を、note の記事が無くなっても分かるように残す。">
+<!-- サムネイル（カードと og:image の一枚・1200×630 の .png か .jpg）は、どちらかの道で作る。手順は blog/README.md の「サムネイル」
+     ① pjdhiro が画像を渡す：bash scripts/blog-thumb.sh <渡された画像> <記事の名前>
+     ② Claude が描く：blog/_thumbs-src/<記事の名前>.svg に描いて bash scripts/blog-thumb.sh blog/_thumbs-src/<記事の名前>.svg <記事の名前>
+     この記事は ① の道（note の記事の見出し画像にした、創造とはの背景の静止画 cs/assets/ogp/cs.jpg） -->
+<meta property="og:image" content="https://uminomae.github.io/project-design-theory/blog/assets/thumbs/2026-12-22-note-gemini.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<!-- 一覧のカードは、ここまでの題（og:title）・概要（description）・サムネイル（og:image）と、下の日付・タグから scripts/blog-index.py が作る -->
+<!-- 作った日時（記事のファイルを作った時刻）。一覧はこれで新しい順に並ぶ。本文の <time> は日付だけ -->
+<meta property="article:published_time" content="2026-12-22T07:18+09:00">
+<meta property="article:tag" content="Gemini">
+<meta property="article:tag" content="インフォグラフィック">
+<meta property="article:tag" content="three.js">
+<meta property="article:tag" content="note">
+<link rel="icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&family=Noto+Serif+JP:wght@400;500&display=swap">
+<link rel="stylesheet" href="../design-system/tokens.css">
+<link rel="stylesheet" href="../design-system/base.css">
+<link rel="stylesheet" href="../design-system/components.css">
+<script src="../design-system/theme.js"></script>
+<script src="../design-system/menu.js" defer></script>
+<script src="../design-system/dialog.js" defer></script>
+</head>
+<body>
+<header class="bl-header">
+  <div class="bl-header__inner">
+    <a class="bl-header__name" href="../">pjdhiro blog</a>
+    <nav class="bl-header__nav" aria-label="サイト">
+      <button type="button" class="bl-menu-toggle" data-bl-menu-toggle aria-expanded="false" aria-controls="bl-menu">Menu</button>
+      <button type="button" class="bl-theme-toggle" data-bl-theme-toggle>暗く</button>
+    </nav>
+    <nav class="bl-menu" id="bl-menu" aria-label="サイトの Menu" hidden><a href="../../">HOME</a></nav>
+  </div>
+</header>
+
+<main class="bl-main">
+  <article class="bl-post">
+    <header class="bl-post__head">
+      <h1 class="bl-post__title">note に「Geminiと図とthree.jsの2026年」を出した記録</h1>
+      <div class="bl-post__meta">
+        <time datetime="2026-12-22">2026-12-22</time>
+        <ul class="bl-tags" aria-label="タグ">
+          <li><a class="bl-tag" href="../?tag=Gemini">#Gemini</a></li>
+          <li><a class="bl-tag" href="../?tag=インフォグラフィック">#インフォグラフィック</a></li>
+          <li><a class="bl-tag" href="../?tag=three.js">#three.js</a></li>
+          <li><a class="bl-tag" href="../?tag=note">#note</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <div class="bl-post__body">
+      <p>2026 年 12 月 22 日、pjdhiro が note に記事「Geminiと図とthree.jsの2026年」を出しました。note の募集「#AIで広がった2026」（Google の Gemini と note の企画）に応じたものです。</p>
+      <p>この記録は、note の記事が消えても、何を書いたかと、その元になった Gemini の作業が分かるように、サイトの側に残すものです。記録は Claude がまとめました。</p>
+
+      <h2>記事の形</h2>
+      <p>考えることを、漫才の伏線回収にたとえています。問いの奥へ潜っていき、途中の状態を積みながら折り返して、まとめながら戻ってくる流れです。プログラムの言葉では、後置再帰関数のような形です。</p>
+      <p>章は六つで、それぞれの終わりに「今年は、〜が広がりました。」と置いています。</p>
+      <ol>
+        <li>線から、面へ（入力：言葉を画像にしてもらう）。広がったのは、プログラミング言語。</li>
+        <li>面を、繋げる（記憶：2D の地図を抱持して進む）。広がったのは、記憶場所。</li>
+        <li>奥へ（処理：思考を止めて信号を感じる）。広がったのは、感じられるもの。</li>
+        <li>下へ。そして折り返す（私を再実装する）。広がったのは、書き換えられるもの。</li>
+        <li>裏面も（弱さも悪さも、全部使う）。広がったのは、受容と安心。</li>
+        <li>面から、立体へ（出力：three.js で動かしてもらう）。広がったのは、表せるもの。</li>
+      </ol>
+      <p>結びの見出しは「広がれ広がり」で、広がったのは、家族に遺したいもの、としています。付録に three.js の背景の動画とページを並べました。見出しの画像は、「創造とは」のページの背景の静止画です。</p>
+
+      <h2>元になった Gemini の作業</h2>
+      <h3>図を、プログラミング言語のように使う</h3>
+      <p>記事の芯は、Gemini を初めて使ったときの「インフォグラフィックはプログラミング言語だ」という感じ方です。プログラミング言語は、人が読めて、機械にも渡せる言葉です。図も、直感の人にも、論理の人にも、AI にも読めます。</p>
+      <p>やり方は、次の往復です。</p>
+      <ol>
+        <li>お題を置き、Gemini（Nano Banana Pro）に答えをインフォグラフィックにしてもらう。</li>
+        <li>出てきた絵に「画像で一言」のように答え、それを次のお題にする。</li>
+        <li>途中の問いは、絵になって待っている。問いをいくつも積んでおける。</li>
+        <li>「しっくりくる」感じが来たら止め、元の問いへ戻ってまとめる。</li>
+      </ol>
+      <p>役の分け方は、図「ゴリラ特化×再帰：AI外注」の下の一行のとおりです。AI は、分岐案を出す・深掘り・反証・編集。人は、体の信号に気づく・止める・まとめる・決める。</p>
+      <p>記事に載せた図は、次のものです。</p>
+      <ul>
+        <li>問いの奥へ潜って、折り返し、まとめながら戻ってくる流れ（Gemini）</li>
+        <li>「創造の構造とプロセス」Ver.1.1・1.2・1.3（Gemini との壁打ちで描き直していったもの）</li>
+        <li>「ゴリラ特化×再帰：AI外注」（Nano Banana Pro で作った図に、pjdhiro が赤い札を書き足したもの）</li>
+        <li>「『私』の再実装：総力戦の人間OSのアップデート」（NotebookLM）</li>
+        <li>「私へ、私からの『バイブコーディング』」（Gemini）</li>
+        <li>Gemini に渡した図の一枚</li>
+      </ul>
+
+      <h3>静止画から、three.js へ</h3>
+      <p>Gemini で作った静止画を、また Gemini に渡し、「three.js で」と一言添えて動く 3D にしてもらいました。たとえば「意識の構造」の試作では、静止画を参考にして、ジャイロイド状の干渉の模様をシェーダーに組み直し、止まった絵に「時間」と「呼吸」を足した、と Gemini の側の解説にあります。</p>
+      <p>背景を頼むときは、前に作ってもらった背景を見せ、「その兄弟を」と頼みました。ページの意味は、図解でなく、形と動きの質感として込めてもらいました。作業の分け方は、Claude が段取りと頼む文、Gemini がシェーダー、人はブラウザで見て決める、です。</p>
+      <p>比べる相手として、2025 年 6 月に ChatGPT と書いた四元数の可視化を記事に置きました。同じ主題（創造の瞬間に波間に立つ渦）で、当時は点を並べて動かすところまででした。</p>
+
+      <h3>AI の弱点も使う</h3>
+      <p>記事では、AI の弱点を「ありきたりになる。間違える。毎回違う。」とまとめ、それを人間の仕様書にもあるものとして書いています。似ていない図を何枚か渡して一つに統合してもらい、毎回違う出力を、探索の材料にしました。</p>
+    </div>
+
+    <section class="bl-related" aria-labelledby="related-title">
+      <h2 class="bl-related__title" id="related-title">関連するページ</h2>
+      <ul class="bl-related__list">
+        <li class="bl-related__item">
+          <p class="bl-related__note">この記録の元の記事（note）</p>
+          <a class="bl-related__link" href="https://note.com/pjdhiro/n/naac50375d125">Geminiと図とthree.jsの2026年</a>
+          <p class="bl-related__desc">note の募集「#AIで広がった2026」に出した記事</p>
+        </li>
+        <li class="bl-related__item">
+          <p class="bl-related__note">記事で紹介した three.js の背景</p>
+          <a class="bl-related__link" href="../../cs/">創造とは — 物事が生まれるとき、どんな構造と過程をたどるのか</a>
+          <p class="bl-related__desc">物事が生まれるとき、どんな構造と過程をたどるのか</p>
+        </li>
+        <li class="bl-related__item">
+          <p class="bl-related__note">記事の冒頭に置いた three.js の背景</p>
+          <a class="bl-related__link" href="../../ks/">欠損駆動思考 — 記号の上では 0 と出るところで、人は何を感じているのか</a>
+          <p class="bl-related__desc">記号の上では 0 と出るところで、人は何を感じているのか</p>
+        </li>
+      </ul>
+    </section>
+  </article>
+</main>
+
+<footer class="bl-footer">
+  <div class="bl-footer__inner">
+    <a href="../">記事の一覧</a>
+    <a href="../../">Project Design</a>
+  </div>
+</footer>
+</body>
+</html>

@@ -10,15 +10,15 @@ This page is one of the explorations behind the reading "Love駆動開発と呼�
 - **Site URL**: https://uminomae.github.io/project-design-theory/as/
 - **Sitemap**: https://uminomae.github.io/project-design-theory/as/sitemap.xml (every public page, including those not shown in search engines)
 - **Topics**: Consciousness and awareness, signals of survival and trust, Intersubjectivity
-- **Aim**: to become able to say what consciousness (意識) is. Whether it can be told apart from awareness (気づき) is used internally as a test of that aim: without that difference, the outline of the word consciousness stays vague. The page places pjdhiro's first-person experience at its center; research in neurophenomenology and psychology is examined as material for thinking about it.
+- **Aim**: to become able to say what consciousness (意識) is. Whether it can be told apart from awareness (気づき) is used internally as a test of that aim: without that difference, the outline of the word consciousness stays vague. The exploration places pjdhiro's first-person experience at its center; research in neurophenomenology and psychology is examined as material for thinking about it.
 
 ## Core Concepts
 
-The top page is one continuous reading, in Japanese and English. Each chapter has a short visible part; explanations and sources are folded under "詳しく" (More). All claims are held as tentative views (〜かもしれない), not conclusions.
+The Japanese top page is a guide: it points to a page on what the word "consciousness" refers to (this site has not yet set a definition of its own), the hypotheses, how both changed over time, and the records. These live on three concept pages (in Japanese, under construction): "意識の定義" (../reader/consciousness.html), "心と身体の間の仮説" (../reader/consciousness-hypothesis.html, eight figures) and "生存と信頼の信号とは" (../reader/survival-trust-signals.html). The English top page is still one continuous reading; explanations and sources are folded under "More". All claims are held as tentative views (〜かもしれない), not conclusions.
 
-### Consciousness as a named vortex (意識も、波間に見えた渦の一つ)
+### What consciousness is (意識とは何か)
 
-Consciousness may be one of the names people gave to a vortex they could cut out at a size easy to perceive. The cause of a vortex is not found by searching inside it; the vortex is continuous with the waves and the sea.
+Even in research, what the word "consciousness" points to differs from theory to theory. This site has not yet set a definition of its own. The page "意識の定義" sets out what research has called by that name.
 
 ### Signals of survival and trust (生存と信頼の信号)
 
@@ -32,7 +32,7 @@ Words and numbers line up in one row. When a person anticipates two values, a sy
 
 ### Intersubjectivity (間主観性)
 
-Experience and meaning being shared between people. One of the things the trust signal looks at. This page also asks how consciousness arises within relationships between people.
+Experience and meaning being shared between people. One of the things the trust signal looks at. This exploration also asks how consciousness arises within relationships between people.
 
 ## Important Note
 
@@ -41,7 +41,7 @@ The site is written with AI assistance and may contain errors. pjdhiro's own wor
 ## Site Structure
 
 - `index.html` — Main entry point with visualization (the list of records is rendered by JS)
-- `evidence/answers.md` — Questions and answers: for each question on the top page, how the research in the records speaks to it (in Japanese; a draft, with unanswered parts marked as under construction)
+- `evidence/answers.md` — Questions and answers: for each question on the page "生存と信頼の信号とは", how the research in the records speaks to it (in Japanese; a draft, with unanswered parts marked as under construction)
 - `evidence/evidence-*.md` — Records checked against the original sources (listed below)
 - `evidence/reviewed.json` — The list of those records shown on the top page
 - `knowledge/raw/manifest.md` — Ledger of the original sources (bibliography and how each was obtained; PDFs are not published)
@@ -51,7 +51,7 @@ The site is written with AI assistance and may contain errors. pjdhiro's own wor
 
 Research that bears on consciousness and awareness is re-examined area by area by going back to the original papers. Each record sets out what each study established and what it did not, where it was read, and the verification status of each source. The records are in Japanese and are written by Claude (AI); they may contain errors. The top page lists them under "調べてきたこと" (What has been explored).
 
-- [論点と回答：既存の知見はどう言っているか / Questions and answers: what existing research says](https://uminomae.github.io/project-design-theory/as/evidence/answers.md) — For each question on the top page, how the research in the records below speaks to it. A draft; parts not yet answered are left marked as under construction
+- [論点と回答：既存の知見はどう言っているか / Questions and answers: what existing research says](https://uminomae.github.io/project-design-theory/as/evidence/answers.md) — For each question on the page "生存と信頼の信号とは", how the research in the records below speaks to it. A draft; parts not yet answered are left marked as under construction
 - [神経現象学の方法 / Methods of neurophenomenology](https://uminomae.github.io/project-design-theory/as/evidence/evidence-A01-neurophenomenology-method.md) — How descriptions of experience are gathered and set against neural measures, and how far those descriptions can be trusted
 - [予測と気づき / Prediction and awareness](https://uminomae.github.io/project-design-theory/as/evidence/evidence-A02-prediction-and-awareness.md) — How prediction and prediction error relate to what reaches consciousness, and whether predictive processing is a theory of consciousness
 - [自己と境界 / Self and its boundaries](https://uminomae.github.io/project-design-theory/as/evidence/evidence-A03-self-and-boundary.md) — How watching one's own mind and the thinning of the sense of self have been described and measured in metacognition and meditation research
@@ -68,6 +68,7 @@ Research that bears on consciousness and awareness is re-examined area by area b
 - [受け取る側の選び方 / How the receiver selects](https://uminomae.github.io/project-design-theory/as/evidence/evidence-A14-selection-by-the-receiver.md) — How attention picks out threat cues and social cues; studies in which value and concern capture attention, and critiques of how reliably these are measured; and what the salience network has been said to pick up
 - [取り違えへの気づき / Noticing misattribution](https://uminomae.github.io/project-design-theory/as/evidence/evidence-A15-noticing-misattribution.md) — How far self-reported motives match motives measured through stories; the limits of self-knowledge and noticing within life narratives; and experiments on misattributing the cause of a feeling, with their replications
 - [神経系の分かれ方と二つの信号 / Divisions of the nervous system and the two signals](https://uminomae.github.io/project-design-theory/as/evidence/evidence-A16-neural-divisions.md) — Whether any research divides self-protective signals from signals of connection somewhere in the nervous system: the view of the brain as old and new layers and its critics, the cerebellum and emotion, the spinal cord and the heart's nervous system, and the chemical systems of bonding and stress
+- [意識は生きものに根ざすか / Is consciousness rooted in living things?](https://uminomae.github.io/project-design-theory/as/evidence/evidence-A17-biological-naturalism.md) — Whether consciousness can arise from computation alone or needs a living body: Seth (2025) and the works it cites, set out by what each calls "consciousness", whether its contents are given by prediction or by prediction error, and what is said to remain when error disappears
 
 Earlier versions (three reader guides, a topic page and its slides, and a survey overview) were written before the claims were checked against the original sources. They were withdrawn from this site on 2026-11-10 and are no longer listed here. The image cards of notes from divergent thinking were withdrawn on 2026-11-12.
 

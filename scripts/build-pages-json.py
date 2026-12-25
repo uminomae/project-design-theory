@@ -11,7 +11,7 @@
 - 呼ぶ先（calls）：本文（article、無いかリンクが無ければ main、それも無ければ body）から、ほかの公開のページへのリンク。
 - 一つのファイルに全部のページが載るので、取り込み（merge）で食い違ったら、どちらかを取らずに作り直して取る。
 - 親（parents）：目次（map）のページのうち、このページを呼ぶもの。
-- 束ねる約束とつなぐもの（adapts・itemAdapters）：アダプタの head の pd-adapts-hub・pd-adapts-members と、目次の pd-adapts-items が指す JSON から（2026-12-18）。
+- 束ねる約束とつなぐもの（adapts・itemAdapters）：アダプタの head の pd-adapts-hub・pd-adapts-members・pd-adapts-ground（なぜつなげるのか・2026-12-24）と、目次の pd-adapts-items が指す JSON から（2026-12-18）。
 - ほかの一覧との役の違い：docs/page-ledger.md は作業者向けの状態の台帳、pd/llms.txt は LLM 向けの散文の案内、
   pd/src/content/search-index.json はサイト内検索の索引。
 
@@ -32,6 +32,13 @@ BASE = "https://uminomae.github.io/project-design-theory/"
 OUT = os.path.join(REPO, "pd", "pages.json")
 SCHEMA_OUT = os.path.join(REPO, "pd", "schema", "page-marks.json")
 SCHEMA_URL = BASE + "schema/page-marks.json"
+# 題の上に出すページのメタデータ（src/page-meta.js）が読む小さな表（2026-12-20）。印の名と、head に無い UML の形だけを持つ
+META_OUT = os.path.join(REPO, "pd", "src", "content", "page-meta.json")
+# ナレッジタイプの英語の名。日本語の名は設計図書 §4 の表から引く
+TYPE_EN = {"map": "Map", "proc": "Procedure", "std-lib": "Standard library", "own-lib": "Own library",
+           "ext-lib": "External library", "adapter": "Adapter", "test": "Test code", "log": "Log", "other": "Other"}
+UML_FORMS = ("class", "operations", "interface", "tests", "results", "instances")
+COPY = re.compile(r"-(en|hs|summary)$")
 DESIGN = os.path.join(REPO, "pd", "knowledge", "research", "site-about", "DESIGN-page-kinds.md")
 DESIGN_GH = "https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/DESIGN-page-kinds.md"
 
@@ -105,6 +112,7 @@ def schema():
     auth = [{"const": plain(r[0]), "description": plain(r[1])} for r in design_table("| 値 | 意味 |")]  # 文責の表には名の列が無い
     status = [
         {"const": "draft", "title": "工事中", "description": "帯の状態の行が「工事中」のページ"},
+        {"const": "polish", "title": "推敲中・内容確定", "description": "帯の状態の行が「推敲中・内容確定」のページ（内容は固まり、細かい表現の直しが残る）"},
         {"const": "beta", "title": "随時更新中（ベータ版）", "description": "帯の状態の行が「随時更新中（ベータ版）」のページ"},
     ]
     # DITA の型は、道具（pd/scripts/dita_table_markup.py の TYPES・検査が設計書 §6 の表と照らす）から。元の型を説明に書く
@@ -153,7 +161,9 @@ def schema():
             "adapts": {
                 "type": "object", "required": ["hub", "members"],
                 "properties": {"hub": {"type": "string", "description": "束ねる約束（ページの «interface» の名）"},
-                               "members": {"type": "array", "items": {"type": "string"}, "description": "約束でつなぐもの。公開のページなら URL、ほかは名。並びに向きは無い"}},
+                               "members": {"type": "array", "items": {"type": "string"}, "description": "約束でつなぐもの。公開のページなら URL、ほかは名。並びに向きは無い"},
+                               "ground": {"type": "object", "required": ["kind", "note"], "description": "<meta name=\"pd-adapts-ground\">。なぜつなげるのか。設計図書 §6",
+                                          "properties": {"kind": {"enum": ["same-object", "same-form", "frame", "same-word"]}, "note": {"type": "string"}}}},
             },
         },
         "type": "object",
@@ -186,7 +196,7 @@ def pages():
             "status": meta(s, "pd-page-status"),
             "ditaType": meta(s, "pd-dita-type"),
             "version": ver.group(1) if ver else None,
-            "_hub": meta(s, "pd-adapts-hub"), "_members": meta(s, "pd-adapts-members"), "_items": meta(s, "pd-adapts-items"),
+            "_hub": meta(s, "pd-adapts-hub"), "_members": meta(s, "pd-adapts-members"), "_items": meta(s, "pd-adapts-items"), "_ground": meta(s, "pd-adapts-ground"),
         })
         raw[u] = body_part(s)
     known = {r["url"] for r in recs}
@@ -218,11 +228,14 @@ def pages():
                 out.append(x)
         return out
     for r in recs:
-        hb, mb, it = r.pop("_hub"), r.pop("_members"), r.pop("_items")
+        hb, mb, it, gr = r.pop("_hub"), r.pop("_members"), r.pop("_items"), r.pop("_ground")
         if r["knowledgeType"] == "adapter" and not (hb and mb):
             print(f"知らせ：{r['path']}：アダプタなのに、head に pd-adapts-hub・pd-adapts-members が無い", file=sys.stderr)
         if hb or mb:
             r["adapts"] = {"hub": hb or "", "members": side(mb or "", r["path"])}
+            if gr:
+                kind, _, note = gr.partition(" | ")
+                r["adapts"]["ground"] = {"kind": kind, "note": note}
         if it:
             d = json.load(open(os.path.join(REPO, it), encoding="utf-8"))
             a = d["adapts"]
@@ -240,20 +253,60 @@ def pages():
     return [{**{k: r[k] for k in keys}, **{k: r[k] for k in ("adapts", "itemAdapters") if k in r}} for r in recs]
 
 
+def uml_forms():
+    """正本 md（pd/knowledge の READER-*.md）の UML の印から、ページの名 → 形の並び（uml_model.py と同じ見分け方）。"""
+    import subprocess
+    ls = subprocess.run(["git", "ls-files", "--cached", "pd/knowledge"],
+                        cwd=REPO, capture_output=True, text=True, check=True).stdout.split()
+    out = {}
+    for x in ls:
+        name = os.path.basename(x)
+        if not (name.startswith("READER-") and name.endswith(".md")):
+            continue
+        md = open(os.path.join(REPO, x), encoding="utf-8").read()
+        forms = [f for f in UML_FORMS if f"<!--UML:{f} " in md]
+        if forms:
+            out[name[len("READER-"):-3]] = forms
+    return out
+
+
+def page_meta(pages_list):
+    """題の上のメタデータの表。ナレッジタイプの名（日英）と、pd のページの UML の形。
+    版のページ（-en・-hs・-summary・translations/）は、設計図書 §8.1 のとおり元のページの形を受ける。"""
+    names = {plain(r[1]): r[0] for r in design_table("| 種類 | 印の値 |")}
+    forms = uml_forms()
+    uml = {}
+    for p in pages_list:
+        m = re.fullmatch(r"pd/(?:reader|translations|ai-collab)/([a-z0-9-]+)\.html", p["path"])
+        if not m:
+            continue
+        f = forms.get(COPY.sub("", m.group(1)))
+        if f:
+            uml[p["path"][3:]] = f
+    return {
+        "_about": "題の上に出すページのメタデータ（src/page-meta.js）が読む表。生成物（scripts/build-pages-json.py）で、手で直さない。"
+                  "ナレッジタイプ・DITA の型・noindex はページの head の印を読み、UML の形だけをここに持つ（正本 md の <!--UML:…--> の印から）。",
+        "types": {k: {"ja": names[k], "en": TYPE_EN[k]} for k in TYPE_EN},
+        "uml": dict(sorted(uml.items())),
+    }
+
+
 def render():
+    plist = pages()
     doc = {
         "$schema": SCHEMA_URL,
         "_about": "ページの部品表。生成物で、手で直さない（scripts/build-pages-json.py）。公開ページごとに、印・版・親（呼ぶ目次）・呼ぶ先（本文のリンク）を並べる。印の値の意味は $schema。",
         "site": BASE,
-        "pages": pages(),
+        "pages": plist,
     }
     return (json.dumps(doc, ensure_ascii=False, indent=1) + "\n",
-            json.dumps(schema(), ensure_ascii=False, indent=1) + "\n")
+            json.dumps(schema(), ensure_ascii=False, indent=1) + "\n",
+            json.dumps(page_meta(plist), ensure_ascii=False, indent=1) + "\n")
 
 
 def main():
     check = "--check" in sys.argv[1:]
-    out = dict(zip((OUT, SCHEMA_OUT), render()))
+    out = dict(zip((OUT, SCHEMA_OUT, META_OUT), render()))
     bad = []
     for path, text in out.items():
         cur = open(path, encoding="utf-8").read() if os.path.exists(path) else None

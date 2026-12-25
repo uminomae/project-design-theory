@@ -6,7 +6,8 @@
   status が live の図だけを、ここで figure に組んで差し込み、none・draft・stale の印は消す（古い図を隠すのは JSON の
   status を stale にするだけ）。JSON に無い id は止める。
 - <!--CP:five-stages-->：創造の5段階の章（題は「創造の5段階にあてはめると」）の印。消す代わりに、見出しのすぐ下に、
-  創造の五段階の図を小窓で開くボタン「創造の5段階の図」を置き、図そのものは hidden の figure（data-peek）として章に置く。
+  創造の五段階の図を小窓で開くボタン「創造の5段階の図」を置き（図の alt も、本文とボタンにそろえて「創造の5段階の図」で始め、
+  図の中の題「創造の五段階：構造とプロセス」は、図の字のまま引く・2026-12-22）、図そのものは hidden の figure（data-peek）として章に置く。
   創造とは（cs）へのリンクは、ボタンでなく、小窓の中の図のキャプションに置く。小窓は reader-peek.js の図の小窓
   （新しく作らない）。図は Love駆動開発と同じ Ver.1.3。どの概念ページも、印さえあれば同じ形になる（2026-12-09）。
   章の id は、題を変える前の「創造の5段階」を保つ（keep_ids。ほかから張ったリンクを切らない）。
@@ -36,7 +37,7 @@ FIVE_TOOLS = (
     f'<a class="cp-stage-tools__btn" href="#{FIVE_FIG_ID}">創造の5段階の図</a>\n'
     '</div>\n\n'
     f'<figure class="glow-card reader-figure" id="{FIVE_FIG_ID}" data-peek data-peek-title="創造の5段階" hidden>'
-    '<img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の五段階：構造とプロセス（Five Stages of Creation）。'
+    '<img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。'
     '場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。'
     '状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、'
     '渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、'
@@ -119,7 +120,7 @@ def expand(md, ktype=None, here=None):
         # やり方のページの印（uml_practice_marks.py）も、公開の html には出さない
         return UML.sub("", md), []
     figs = None
-    props = None
+    props = {}
     if "<!--UML:" in md:
         # from_uml の図は、印からその場で描き直す（印が図の正本。手で頼む図の代わり）。印の種類ごとの描き方は uml_form_marks.draw_page
         import uml_form_marks
@@ -127,9 +128,14 @@ def expand(md, ktype=None, here=None):
         for fid in FIGURE.findall(md):
             f = figs.get(fid) or {}
             if f.get("from_uml"):
+                if fid.endswith("-uml-full"):  # つながりの全部をたどるフル版（<!--UML:system …-->・試し 14）
+                    import uml_system_map
+                    (ROOT / f["image"].removeprefix("../")).write_text(uml_system_map.draw(md, f["page"]), encoding="utf-8")
+                    props[fid] = uml_system_map.props(md, f["page"])
+                    continue
                 (ROOT / f["image"].removeprefix("../")).write_text(uml_form_marks.draw_page(md, here or f.get("page")), encoding="utf-8")
                 # 図の題と、題の i の小窓に置くプロパティ（2026-12-17）。プロパティは印から作るので、手で書かない
-                props = uml_form_marks.props(md, ktype)
+                props[fid] = uml_form_marks.props(md, ktype)
     md = UML.sub("", md)  # どの種類のページの印も、公開の html には出さない
     md = FIVE.sub(lambda m: "\n" + (m.group(1) or "") + "\n" + FIVE_TOOLS, md, count=1)
     md = CP.sub("", md)
@@ -143,8 +149,8 @@ def expand(md, ktype=None, here=None):
                 raise KeyError(f"<!--FIGURE:{fid}--> の id が concept-figures.json に無い")
             f = figs[fid]
             text = figure_md(f)
-            if text and f.get("from_uml") and props:
-                text = uml_head(f, props) + text
+            if text and f.get("from_uml") and props.get(fid):
+                text = uml_head(f, props[fid]) + text
             return _keep("fig-" + fid, text, used)
 
         md = FIGURE.sub(rep, md)

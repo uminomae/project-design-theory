@@ -1,5 +1,5 @@
 // scroll-ui.js — スクロール連動のHTML UI制御
-// overlay, control-guide, scroll hints, surface button の表示/非表示を一元管理
+// overlay, control-guide, surface button の表示/非表示を一元管理
 
 import { toggles, breathConfig } from './config.js';
 import { detectLang } from './i18n.js';
@@ -11,8 +11,6 @@ let _overlay;
 let _credit;
 let _controlGuide;
 let _langToggle;
-let _scrollHintBottom;
-let _scrollHintTop;
 let _surfaceBtn;
 let _devlogHeader;
 let _devlogSection;
@@ -30,8 +28,6 @@ export function initScrollUI() {
     _credit = document.getElementById('credit');
     _controlGuide = document.getElementById('control-guide');
     _langToggle = document.getElementById('lang-toggle');
-    _scrollHintBottom = document.getElementById('scroll-hint');
-    _scrollHintTop = document.getElementById('scroll-hint-top');
     _surfaceBtn = document.getElementById('surface-btn');
     _devlogHeader = document.getElementById('devlog-gallery-header');
     _devlogSection = document.getElementById('devlog-gallery-section');
@@ -44,10 +40,6 @@ export function initScrollUI() {
     if (_surfaceBtn) {
         _surfaceBtn.addEventListener('click', scrollToTop);
     }
-    // 上部scroll hint: クリックでページ最上部へ
-    if (_scrollHintTop) {
-        _scrollHintTop.addEventListener('click', scrollToTop);
-    }
 
     // 操作ガイドの言語切替
     applyGuideLang();
@@ -55,7 +47,6 @@ export function initScrollUI() {
     // --- クリーンアップ関数を登録 ---
     _cleanup = () => {
         if (_surfaceBtn) _surfaceBtn.removeEventListener('click', scrollToTop);
-        if (_scrollHintTop) _scrollHintTop.removeEventListener('click', scrollToTop);
     };
 }
 
@@ -86,17 +77,6 @@ function applyGuideLang() {
 
 export function refreshGuideLang() {
     applyGuideLang();
-}
-
-/**
- * ページ最下部判定
- */
-function isNearBottom() {
-    const scrollBottom = window.scrollY + window.innerHeight;
-    const docHeight = document.documentElement.scrollHeight;
-    // Phase C: px固定をビューポート基準へ置換（UI近接判定のみ対象）
-    const nearBottomThresholdPx = pxFromViewportHeight(60, { minScale: 0.7, maxScale: 1.4 });
-    return (docHeight - scrollBottom) < nearBottomThresholdPx;
 }
 
 function syncSectionFocusability(sectionEl, shouldEnable) {
@@ -136,10 +116,6 @@ function syncSectionFocusability(sectionEl, shouldEnable) {
  * @param {number} breathVal  - 呼吸値 (0~1)
  */
 export function updateScrollUI(scrollProg, breathVal) {
-    const atTopThresholdPx = pxFromViewportHeight(20, { minScale: 0.7, maxScale: 1.4 });
-    const atTop = window.scrollY < atTopThresholdPx;
-    const atBottom = isNearBottom();
-
     // --- 共通フェード係数（credit と同じタイミング） ---
     const topFade = Math.max(0, 1 - scrollProg * 4);
 
@@ -160,25 +136,6 @@ export function updateScrollUI(scrollProg, breathVal) {
     if (_langToggle && !_langToggle.closest('#kesson-topbar')) {
         _langToggle.style.opacity = topFade;
         _langToggle.style.pointerEvents = topFade > 0.05 ? 'auto' : 'none';
-    }
-
-    // --- 下部 scroll hint: 最下部で非表示 ---
-    if (_scrollHintBottom) {
-        if (atBottom) {
-            _scrollHintBottom.classList.remove('visible');
-        } else {
-            _scrollHintBottom.classList.add('visible');
-        }
-    }
-
-    // --- 上部 scroll hint: スクロール中のみ表示、最上部で消える ---
-    if (_scrollHintTop) {
-        const showTop = !atTop && scrollProg > 0.15;
-        if (showTop) {
-            _scrollHintTop.classList.add('visible');
-        } else {
-            _scrollHintTop.classList.remove('visible');
-        }
     }
 
     // --- 浮上ボタン: 80%以上で表示 ---

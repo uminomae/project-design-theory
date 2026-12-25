@@ -14,53 +14,41 @@
 <p class="fig-title"><b>進め方の手法を当てる図</b> <a class="info-i" href="#fig-method-conditions-uml-props" aria-label="進め方の手法を当てる図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-method-conditions-uml" data-zoom data-zoom-title="進め方の手法を当てる図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 888" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="進め方の手法を当てるときの図。使う前の制約は「手法ごとの、合う場と限界」。使うときの条件は二つ：環境の側の条件を見る・人の側の条件を見る。確かめる場合は 17 の手法。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 678" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="進め方の手法を当てるときの図。使う前の制約は「手法ごとの、合う場と限界」。使うときの条件は二つ：環境の側の条件を見る・人の側の条件を見る。確かめる場合は 17 の手法。">
 <rect width="100%" height="100%" fill="#ffffff"/>
-<rect x="20" y="20" width="560" height="70" rx="6" fill="#fffbea" stroke="#334155" stroke-width="2"/>
-<text x="300" y="50" font-size="17" text-anchor="middle" fill="#0f172a">{手法ごとの、合う場と限界}</text>
-<text x="300" y="76" font-size="14" text-anchor="middle" fill="#64748b">使う前の制約</text>
-<rect x="20" y="110" width="560" height="100" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="300" y="138" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">使うときの条件</text>
-<text x="36" y="172" font-size="15" text-anchor="start" fill="#0f172a">・環境の側の条件を見る</text>
-<text x="36" y="202" font-size="15" text-anchor="start" fill="#0f172a">・人の側の条件を見る</text>
-<path d="M580,55 L640,45" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
-<rect x="640" y="20" width="540" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="910" y="52" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">«interface» 進め方の手法</text>
-<rect x="640" y="90" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="114" font-size="15" text-anchor="middle" fill="#0f172a">CPM（クリティカルパス法）</text>
-<rect x="640" y="134" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="158" font-size="15" text-anchor="middle" fill="#0f172a">大きなソフトウェアの開発の管理（ロイス）</text>
-<rect x="640" y="178" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="202" font-size="15" text-anchor="middle" fill="#0f172a">クリティカルチェーン（CCPM）</text>
-<rect x="640" y="222" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="246" font-size="15" text-anchor="middle" fill="#0f172a">動的適応政策経路（DAPP）</text>
-<rect x="640" y="266" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="290" font-size="15" text-anchor="middle" fill="#0f172a">反復と増分の開発</text>
-<rect x="640" y="310" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="334" font-size="15" text-anchor="middle" fill="#0f172a">アジャイルの手法（総称）</text>
-<rect x="640" y="354" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="378" font-size="15" text-anchor="middle" fill="#0f172a">XP（エクストリーム・プログラミング）</text>
-<rect x="640" y="398" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="422" font-size="15" text-anchor="middle" fill="#0f172a">スクラム</text>
-<rect x="640" y="442" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="466" font-size="15" text-anchor="middle" fill="#0f172a">カンバン（ソフトウェア開発）</text>
-<rect x="640" y="486" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="510" font-size="15" text-anchor="middle" fill="#0f172a">リーンのソフトウェア開発（アジャイルに足す・移る）</text>
-<rect x="640" y="530" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="554" font-size="15" text-anchor="middle" fill="#0f172a">ラスト・プランナー</text>
-<rect x="640" y="574" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="598" font-size="15" text-anchor="middle" fill="#0f172a">合う場（ホームグラウンド）で選ぶ</text>
-<rect x="640" y="618" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="642" font-size="15" text-anchor="middle" fill="#0f172a">カネヴィン（状況の領域で見立てる）</text>
-<rect x="640" y="662" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="686" font-size="15" text-anchor="middle" fill="#0f172a">厄介な問題（wicked problems）</text>
-<rect x="640" y="706" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="730" font-size="15" text-anchor="middle" fill="#0f172a">ソフトシステム方法論（SSM）</text>
-<rect x="640" y="750" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="774" font-size="15" text-anchor="middle" fill="#0f172a">ハイブリッド（従来型とアジャイルの組み合わせ）</text>
-<rect x="640" y="794" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
-<text x="910.0" y="818" font-size="15" text-anchor="middle" fill="#0f172a">アジャイル・ステージゲート（組み合わせ）</text>
-<text x="910" y="868" font-size="14" text-anchor="middle" fill="#64748b">確かめる場合 17：手法の一覧（正本の JSON）から</text>
+<path d="M20,20 H546 L560,34 V96 H20 Z M546,20 V34 H560" fill="#fffbea" stroke="#334155" stroke-width="1.6"/>
+<text x="290.0" y="52" font-size="17" text-anchor="middle" fill="#0f172a">{手法ごとの、合う場と限界}</text>
+<text x="290.0" y="82" font-size="14" text-anchor="middle" fill="#64748b">使う前の制約</text>
+<path d="M560,58 H640" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="640" y="20" width="540" height="76" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="910.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
+<text x="910.0" y="76" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">進め方の手法</text>
+<path d="M20,126 H546 L560,140 V236 H20 Z M546,126 V140 H560" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<text x="38" y="154" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">使うときの条件</text>
+<text x="38" y="184" font-size="15" text-anchor="start" fill="#0f172a">・環境の側の条件を見る</text>
+<text x="38" y="214" font-size="15" text-anchor="start" fill="#0f172a">・人の側の条件を見る</text>
+<path d="M560,146 H600 V78 H640" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M640,126 H1166 L1180,140 V654 H640 Z M1166,126 V140 H1180" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<path d="M910.0,96 V126" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="658" y="154" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">確かめる場合 17</text>
+<text x="1156" y="154" font-size="13" text-anchor="end" fill="#64748b">手法の一覧（正本の JSON）から</text>
+<text x="658.0" y="184" font-size="15" text-anchor="start" fill="#0f172a">・CPM（クリティカルパス法）</text>
+<text x="658.0" y="212" font-size="15" text-anchor="start" fill="#0f172a">・大きなソフトウェアの開発の管理（ロイス）</text>
+<text x="658.0" y="240" font-size="15" text-anchor="start" fill="#0f172a">・クリティカルチェーン（CCPM）</text>
+<text x="658.0" y="268" font-size="15" text-anchor="start" fill="#0f172a">・動的適応政策経路（DAPP）</text>
+<text x="658.0" y="296" font-size="15" text-anchor="start" fill="#0f172a">・反復と増分の開発</text>
+<text x="658.0" y="324" font-size="15" text-anchor="start" fill="#0f172a">・アジャイルの手法（総称）</text>
+<text x="658.0" y="352" font-size="15" text-anchor="start" fill="#0f172a">・XP（エクストリーム・プログラミング）</text>
+<text x="658.0" y="380" font-size="15" text-anchor="start" fill="#0f172a">・スクラム</text>
+<text x="658.0" y="408" font-size="15" text-anchor="start" fill="#0f172a">・カンバン（ソフトウェア開発）</text>
+<text x="658.0" y="436" font-size="15" text-anchor="start" fill="#0f172a">・リーンのソフトウェア開発（アジャイルに足す・移る）</text>
+<text x="658.0" y="464" font-size="15" text-anchor="start" fill="#0f172a">・ラスト・プランナー</text>
+<text x="658.0" y="492" font-size="15" text-anchor="start" fill="#0f172a">・合う場（ホームグラウンド）で選ぶ</text>
+<text x="658.0" y="520" font-size="15" text-anchor="start" fill="#0f172a">・カネヴィン（状況の領域で見立てる）</text>
+<text x="658.0" y="548" font-size="15" text-anchor="start" fill="#0f172a">・厄介な問題（wicked problems）</text>
+<text x="658.0" y="576" font-size="15" text-anchor="start" fill="#0f172a">・ソフトシステム方法論（SSM）</text>
+<text x="658.0" y="604" font-size="15" text-anchor="start" fill="#0f172a">・ハイブリッド（従来型とアジャイルの組み合わせ）</text>
+<text x="658.0" y="632" font-size="15" text-anchor="start" fill="#0f172a">・アジャイル・ステージゲート（組み合わせ）</text>
 </svg>
 <figcaption>使う前の制約・使うときの条件・確かめる場合（章と手法の一覧から描いた図）</figcaption>
 </figure>

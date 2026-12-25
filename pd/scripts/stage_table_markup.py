@@ -7,6 +7,7 @@
   一か所だけで、ほかからは小窓（stage-descriptions.html#stage-features。2026-12-19 に心の状態の言葉から一枚に分けた）で呼ぶ。段階へは #stage-features-<段階の id> で跳べる。
 - <!--MIND-STATE-SUMMARY-->：まとめのページ。日本語の言葉の表を、言葉ごとに畳んで並べる（表と特記事項）。
 - <!--STAGE-TABLE:名前-->：推測の無い段階の表（tables[名前]）。表を包む div は正本 MD の側に書く。
+  やり方のページの「どう読まれるか」の表（tables[method-…]・列は推測）も同じ印で置く（2026-12-23）。
 - <!--WORD-PEEK:id-->・<!--WORD-PEEKS:id,id-->（2026-12-07・Love駆動開発）：まとめのページの言葉の表を小窓で開くリンク。
   PEEKS は箇条にして、まとめのページへのリンクを添える。題は JSON の title から取る。
 - 段階の受け取られ方の章（日本語の言葉の表、または <!--CP:stage-reception-->）には、章ごとに一度、一覧（まとめのページ）へ
@@ -109,6 +110,8 @@ def table_md(name, data):
             where = f"{name} の {row['stage']} の {col.get('key', col['type'])}"
             if col["type"] == "stage":
                 label = row.get("label", st["ja"])
+                if col.get("form") == "no":  # 番号を添えた短い名（「専門家（3/4）」）。やり方のページの表
+                    label = f'{st.get("short", st["ja"])}（{st["no"]}）'
                 if check == "label":
                     # 段階の欄に頁を書く表（不安とは）：結んだ記述の頁が、欄の頁の中に入っているか
                     _check_within(label, [items[i]["page"] for c in spec["columns"] if c["type"] == "items"
@@ -136,6 +139,9 @@ SUMMARY = "<!--MIND-STATE-SUMMARY-->"
 def _page_title(page):
     """読み物の題は、正本 md の頭の「# 題」から取る（ここに題を写さない）"""
     p = DATA.parents[1] / page / f"READER-{page}.md"
+    if not p.exists():
+        # 正本の名がフォルダの名と違うページ（内発的動機の誤解など）
+        p = next(DATA.parents[1].glob(f"*/READER-{page}.md"), p)
     text = p.read_text(encoding="utf-8")
     m = re.search(r"^# (.+)$", text, re.M) if not text.startswith("---") else re.search(r"^title: (.+?)(?: — 読み物)?$", text, re.M)
     return m.group(1).strip() if m else page
@@ -224,6 +230,31 @@ def word_block(wid, data, short=False):
     return lead, "\n".join(lines), "\n".join(extra)
 
 
+def compact_table(w, data):
+    """事例の入った短い表（words[].compact。デザインパターンとは・2026-12-24）：段階 | 受け取られ方と例（推測） | 根拠。
+    根拠は words[].brief の短い文で出し、押すと、訳した記述の全文を小窓で開く。段階の名は、段階の特徴のその段階へ張る。
+    まとめのページ（一覧）は、ほかの言葉と同じ三列のまま"""
+    stages = {s["id"]: s for s in data["stages"]}
+    readings = {r["id"]: r for r in data["readings"]}
+    items = {it["id"]: it for it in data["items"]}
+    lines = [_row([TXT["ja"]["stage"], w["heads"]["reading"].replace("（推測）", "と例（推測）"), w["heads"]["basis"]]),
+             "|---|---|---|"]
+    for row in w["rows"]:
+        r, sid = readings[row["reading"]], row["stage"]
+        if r["word"] != w["id"] or r["stage"] != sid:
+            raise ValueError(f"reading {r['id']} は {w['id']} の {sid} の行のものではない")
+        basis = []
+        for i in r["basis"]["items"]:
+            page = items[i]["page"]
+            pp = "pp." if re.search(r"[–・,]", page) else "p."
+            basis.append(f'<a href="stage-descriptions.html#sf-{sid}-{_aspect(i, items)}" data-peek-remote '
+                         f'data-peek-mark="sf-{i}">{w["brief"][i]}</a>（{pp}{page}）')
+        label = _stage_label(row, stages[sid], "ja")
+        lines.append(_row([f'<a href="stage-descriptions.html#stage-features-{sid}" data-peek-remote>{label}</a>',
+                           f'{r["text"]}。<br>例：{html.escape(r["example"], quote=False)}', "<br>".join(basis)]))
+    return "\n".join(lines)
+
+
 def _notes(w):
     out = list(w.get("notes", []))
     f = TXT[w["lang"]]["features"]
@@ -236,10 +267,15 @@ def word_md(wid, data):
     """各ページ：表を開いて置き、特記事項はすぐ下の畳みに置く"""
     w = {x["id"]: x for x in data["words"]}[wid]
     lead, table, extra = word_block(wid, data)
-    out = ([lead, ""] if lead else []) + ['<div class="tablefit ks-stack">', "", table, "", "</div>", ""]
+    cls = "tablefit ks-stack"
+    if w.get("compact"):
+        table, cls = compact_table(w, data), cls + " cases even"
+    out = ([lead, ""] if lead else []) + [f'<div class="{cls}">', "", table, "", "</div>", ""]
     if extra:
         out += [extra, ""]
     notes = _notes(w)
+    if w.get("compact"):
+        notes.insert(0, "根拠の列は、記述を短くしたものです。押すと、訳した記述の全文が小窓で開きます。例は、場面を思い描くために Claude が作ったもので、これも推測です。")
     if notes:
         out += [f"<details><summary>{TXT[w['lang']]['notes'].format(title=w['title'])}</summary>", ""]
         for n in notes:

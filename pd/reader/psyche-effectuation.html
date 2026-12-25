@@ -5,7 +5,7 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
-  - ガイド（ページの種類は site-architecture の表。DITA の map のように、概念ページと手順のページを束ねる。2026-12-15 にノートから改めた。2026-12-14・付箋 i20261214081022ew4）。日本語だけ。心の現状分析手法の「広がり」と HOME の棚（心の現状分析手法の下）から結ぶ。2026-12-15 に検索に出した（随時更新中・ベータ版）。llms.txt・llms-full.txt の読み物の節に置く
+  - ガイド（ページの種類は site-architecture の表。DITA の map のように、概念ページと手順のページを束ねる。2026-12-15 にノートから改めた。2026-12-14）。日本語だけ。心の現状分析手法の「広がり」と HOME の棚（心の現状分析手法の下）から結ぶ。2026-12-15 に検索に出した（随時更新中・ベータ版）。llms.txt・llms-full.txt の読み物の節に置く
   - やり方の紹介のページの決まり（docs/rules/structure.md の「ノート」）を当てる。申し送りの正本は knowledge/research/method-pages/llm-handover.json
 -->
 <!--
@@ -55,7 +55,7 @@
     <meta name="twitter:description" content="エフェクチュエーションを実際にやろうとすると、どんな細かな知識が足りなくなるのか。熟練の起業家の決め方を外から書いたこの論の五つの原則ごとに、やるときに出てくる問いを細かく並べ、本や専門家に聞くことを短く書き、このサイトの中で関わるページを案内する。原則の外に置かれた動機と、予測して計画するやり方へ移るときも扱う。まだ無い所は工事中と書く。成功の正解を示すものではない。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-14">
-    <meta property="article:modified_time" content="2026-12-20">
+    <meta property="article:modified_time" content="2026-12-23">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -75,7 +75,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-14",
-          "dateModified": "2026-12-20",
+          "dateModified": "2026-12-23",
           "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "エフェクチュエーション"}, {"@type": "Thing", "name": "心の現状分析手法"}, {"@type": "Thing", "name": "意思決定"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -100,18 +100,16 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、執筆しています。</b>最終更新：2026-12-20<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、執筆しています。</b>最終更新：2026-12-23<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/psyche-effectuation/READER-psyche-effectuation.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>エフェクチュエーションを実際にやるときの、細かな知識 <span class="reader-version" data-reader-version="1.069" title="版。直すたびに 0.001 上がります">ver. 1.069</span></h1>
+                <h1>エフェクチュエーションを実際にやるときの、細かな知識 <span class="reader-version" data-reader-version="1.079" title="版。直すたびに 0.001 上がります">ver. 1.079</span></h1>
                 <p class="reader-subtitle">エフェクチュエーションの原則ごとに、実際にやるときに足りなくなる知識と、その在りかを並べる</p>
             </header>
             <article class="reader-article prose-block">
-<!--ガイド（ページの種類。概念ページと手順のページを束ねる map。2026-12-15 にノートから改めた。2026-12-14・付箋 i20261214081022ew4。2026-12-15 に、エフェクチュエーションのとおりに動くときに関わる知識の在りかを案内するページに組み直し、同じ日に、題と主旨を、実際にやるときに足りなくなる細かな知識に絞った。意思決定の全体〔何をつくるか・何を観るか〕に広げない）。題・日本語だけ・心の現状分析手法の「広がり」からのリンクは、判断のページで pjdhiro が選んだ。成功の正解を示さない。原則ごとに、要りそうなことを細部まで並べ、経営学の教科書にある一般の知識は短く書いて概念ページを工事中とし、このサイトにある所へリンクし、無い所は工事中と書く。一般の知識の列は LLM の学習時の知識で、原典と照らしていないと書く。手順の列と説明の列は、リンク先に、何に対して何をするかが書いてあり、そのとおりにやってみられるかで分ける。ほかのページの手順を名前で指すだけの所は説明に入れる（2026-12-15）。五つの比喩の名は effectuation.org を出典にし、2001 年の論文の言葉として書かない。調べの記録や Issue を読者に指さない-->
-
 <div class="reader-lead glow-card" id="pe-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が原典とこのサイトのページを読み、エフェクチュエーションを実際にやる人が、原則ごとの細かな問いから要る知識の在りかを引けるように並べています。</p>
 <p>問い：エフェクチュエーションを実際にやるとき、足りなくなる知識はどこにあるのでしょうか。</p>
@@ -171,6 +169,7 @@
 <li>ページの種類（ナレッジタイプ）：やり方（proc）</li>
 <li>クラス：「エフェクチュエーション」</li>
 <li>操作：「なぜ、それをやるのか」「手中の鳥」「許容できる損失」「クレイジーキルト」「レモネード」「飛行機のパイロット」</li>
+<li>行う人：「実際にやる人」。向ける相手：「駆動源」・「手元にあるもの」・「賭けられる量」・「仲間」・「驚き」・「制御できること」</li>
 <li>読み取り元：operations の印と、章・表</li>
 <li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
 </ul>
@@ -179,158 +178,230 @@
 <p class="fig-title"><b>エフェクチュエーションの操作の図</b> <a class="info-i" href="#fig-psyche-effectuation-uml-props" aria-label="エフェクチュエーションの操作の図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-psyche-effectuation-uml" data-zoom data-zoom-title="エフェクチュエーションの操作の図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1200" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="エフェクチュエーションのクラス図。操作は6つ：なぜ、それをやるのか・手中の鳥・許容できる損失・クレイジーキルト・レモネード・飛行機のパイロット。右に、操作が頼るやり方のページ 13 枚を «use» の点線で、左に、考え方のページ 27 枚を関連の線で結ぶ。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1390" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="エフェクチュエーションのクラス図。行う人は、実際にやる人。操作は六つで、それぞれに向ける先がある：なぜ、それをやるのか（駆動源）・手中の鳥（手元にあるもの）・許容できる損失（賭けられる量）・クレイジーキルト（仲間）・レモネード（驚き）・飛行機のパイロット（制御できること）。向ける先は、操作の名の後ろの括弧に書く。右に、操作が頼るやり方のページ 14 枚を «use» の破線の矢で、左に、考え方のページ 29 枚を «つながり» の破線の矢で結ぶ。">
 <rect width="100%" height="100%" fill="#ffffff"/>
-<text x="180" y="40" font-size="17" text-anchor="middle" fill="#64748b">関連（考え方を書いたページ）27 枚</text>
-<text x="1320" y="40" font-size="17" text-anchor="middle" fill="#64748b">«use»（やり方を書いたページ）12 枚</text>
-<rect x="30" y="80" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="103" font-size="15" fill="#0f172a">心理的防衛機制とは</text>
-<rect x="30" y="120" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="143" font-size="15" fill="#0f172a">不安とは</text>
-<rect x="30" y="160" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="183" font-size="15" fill="#0f172a">抱持とは</text>
-<rect x="30" y="200" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="223" font-size="15" fill="#0f172a">ネガティブ・ケイパビリティとは</text>
-<rect x="30" y="240" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="263" font-size="15" fill="#0f172a">時間とは</text>
-<rect x="30" y="280" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="303" font-size="15" fill="#0f172a">心の現状分析手法</text>
-<rect x="30" y="320" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="343" font-size="15" fill="#0f172a">AI の時代に、差になるスキルは何</text>
-<rect x="30" y="360" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="383" font-size="15" fill="#0f172a">意思決定とは</text>
-<rect x="30" y="400" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="423" font-size="15" fill="#0f172a">共感とは</text>
-<rect x="30" y="440" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="463" font-size="15" fill="#0f172a">エニアグラムとは</text>
-<rect x="30" y="480" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="503" font-size="15" fill="#0f172a">人と関わる力は、どう研究されてきた</text>
-<rect x="30" y="520" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="543" font-size="15" fill="#0f172a">内発的動機とは</text>
-<rect x="30" y="560" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="583" font-size="15" fill="#0f172a">起業家の漸化式と、ジュリア集合</text>
-<rect x="30" y="600" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="623" font-size="15" fill="#0f172a">知への信頼とは</text>
-<rect x="30" y="640" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="663" font-size="15" fill="#0f172a">リーダーシップとは</text>
-<rect x="30" y="680" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="703" font-size="15" fill="#0f172a">駆動源とは</text>
-<rect x="30" y="720" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="743" font-size="15" fill="#0f172a">Love駆動開発と呼びたいもの β</text>
-<rect x="30" y="760" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="783" font-size="15" fill="#0f172a">メタ認知とは</text>
-<rect x="30" y="800" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="823" font-size="15" fill="#0f172a">計画とは</text>
-<rect x="30" y="840" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="863" font-size="15" fill="#0f172a">プロジェクトマネジメントとは</text>
-<rect x="30" y="880" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="903" font-size="15" fill="#0f172a">心理的安全性とは</text>
-<rect x="30" y="920" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="943" font-size="15" fill="#0f172a">自他境界とは</text>
-<rect x="30" y="960" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="983" font-size="15" fill="#0f172a">プロジェクトの現状を、どう分析する</text>
-<rect x="30" y="1000" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="1023" font-size="15" fill="#0f172a">ソフトスキル・非認知能力とは</text>
-<rect x="30" y="1040" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="1063" font-size="15" fill="#0f172a">プロジェクトデザイン論の入口 — </text>
-<rect x="30" y="1080" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="1103" font-size="15" fill="#0f172a">考える構えとは</text>
-<rect x="30" y="1120" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="1143" font-size="15" fill="#0f172a">信頼とは</text>
-<rect x="1170" y="80" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="1180" y="103" font-size="15" fill="#0f172a">心の現状分析手法</text>
-<rect x="1170" y="120" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="1180" y="143" font-size="15" fill="#0f172a">恐れから、自我の発達段階と性格をつ</text>
-<rect x="1170" y="160" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="1180" y="183" font-size="15" fill="#0f172a">プロジェクトの進め方をデザインする</text>
-<rect x="1170" y="200" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="1180" y="223" font-size="15" fill="#0f172a">メンバーの自我の発達段階から、進め</text>
-<rect x="1170" y="240" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="1180" y="263" font-size="15" fill="#0f172a">感情処理とは</text>
-<rect x="1170" y="280" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="1180" y="303" font-size="15" fill="#0f172a">経営学の分析の枠組みを、いつ・どう</text>
-<rect x="1170" y="320" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="1180" y="343" font-size="15" fill="#0f172a">止観とは</text>
-<rect x="1170" y="360" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="1180" y="383" font-size="15" fill="#0f172a">プロジェクトの現状を、どう分析する</text>
-<rect x="1170" y="400" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="1180" y="423" font-size="15" fill="#0f172a">脆弱性を見つめる問いと、使う先</text>
-<rect x="1170" y="440" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="1180" y="463" font-size="15" fill="#0f172a">良いの自滅</text>
-<rect x="1170" y="480" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="1180" y="503" font-size="15" fill="#0f172a">仮説思考とは</text>
-<rect x="1170" y="520" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="1180" y="543" font-size="15" fill="#0f172a">ものの見方の広さスクリーナー</text>
-<path d="M570,534.0 C430,534.0 470,537.0 330,537.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,534.0 C430,534.0 470,577.0 330,577.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,534.0 C430,534.0 470,697.0 330,697.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,534.0 C430,534.0 470,737.0 330,737.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M930,534.0 C1070,534.0 1030,337.0 1160,337.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,332.0 L1170,337.0 L1156,342.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M570,578.0 C430,578.0 470,337.0 330,337.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,578.0 C430,578.0 470,97.0 330,97.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,578.0 C430,578.0 470,457.0 330,457.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,578.0 C430,578.0 470,617.0 330,617.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,578.0 C430,578.0 470,777.0 330,777.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,578.0 C430,578.0 470,297.0 330,297.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,578.0 C430,578.0 470,1017.0 330,1017.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,578.0 C430,578.0 470,1097.0 330,1097.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M930,578.0 C1070,578.0 1030,137.0 1160,137.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,132.0 L1170,137.0 L1156,142.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,578.0 C1070,578.0 1030,537.0 1160,537.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,532.0 L1170,537.0 L1156,542.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M570,622.0 C430,622.0 470,137.0 330,137.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,622.0 C430,622.0 470,97.0 330,97.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,622.0 C430,622.0 470,177.0 330,177.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,622.0 C430,622.0 470,217.0 330,217.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,622.0 C430,622.0 470,257.0 330,257.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,622.0 C430,622.0 470,297.0 330,297.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M930,622.0 C1070,622.0 1030,257.0 1160,257.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,252.0 L1170,257.0 L1156,262.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,622.0 C1070,622.0 1030,137.0 1160,137.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,132.0 L1170,137.0 L1156,142.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,622.0 C1070,622.0 1030,457.0 1160,457.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,452.0 L1170,457.0 L1156,462.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,622.0 C1070,622.0 1030,217.0 1160,217.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,212.0 L1170,217.0 L1156,222.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,622.0 C1070,622.0 1030,97.0 1160,97.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,92.0 L1170,97.0 L1156,102.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M570,666.0 C430,666.0 470,417.0 330,417.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,666.0 C430,666.0 470,497.0 330,497.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,666.0 C430,666.0 470,657.0 330,657.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,666.0 C430,666.0 470,897.0 330,897.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,666.0 C430,666.0 470,937.0 330,937.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,666.0 C430,666.0 470,1137.0 330,1137.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M930,666.0 C1070,666.0 1030,177.0 1160,177.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,172.0 L1170,177.0 L1156,182.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,666.0 C1070,666.0 1030,217.0 1160,217.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,212.0 L1170,217.0 L1156,222.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,666.0 C1070,666.0 1030,97.0 1160,97.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,92.0 L1170,97.0 L1156,102.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,666.0 C1070,666.0 1030,417.0 1160,417.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,412.0 L1170,417.0 L1156,422.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M570,710.0 C430,710.0 470,137.0 330,137.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,710.0 C430,710.0 470,97.0 330,97.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,710.0 C430,710.0 470,177.0 330,177.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,710.0 C430,710.0 470,217.0 330,217.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,710.0 C430,710.0 470,257.0 330,257.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M930,710.0 C1070,710.0 1030,257.0 1160,257.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,252.0 L1170,257.0 L1156,262.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,710.0 C1070,710.0 1030,137.0 1160,137.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,132.0 L1170,137.0 L1156,142.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,710.0 C1070,710.0 1030,497.0 1160,497.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,492.0 L1170,497.0 L1156,502.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,710.0 C1070,710.0 1030,177.0 1160,177.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,172.0 L1170,177.0 L1156,182.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,710.0 C1070,710.0 1030,297.0 1160,297.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,292.0 L1170,297.0 L1156,302.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,710.0 C1070,710.0 1030,97.0 1160,97.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,92.0 L1170,97.0 L1156,102.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,710.0 C1070,710.0 1030,337.0 1160,337.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,332.0 L1170,337.0 L1156,342.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,710.0 C1070,710.0 1030,377.0 1160,377.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,372.0 L1170,377.0 L1156,382.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,710.0 C1070,710.0 1030,417.0 1160,417.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,412.0 L1170,417.0 L1156,422.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M570,754.0 C430,754.0 470,377.0 330,377.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,754.0 C430,754.0 470,817.0 330,817.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,754.0 C430,754.0 470,857.0 330,857.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,754.0 C430,754.0 470,977.0 330,977.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M570,754.0 C430,754.0 470,1057.0 330,1057.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
-<path d="M930,754.0 C1070,754.0 1030,177.0 1160,177.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,172.0 L1170,177.0 L1156,182.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,754.0 C1070,754.0 1030,297.0 1160,297.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,292.0 L1170,297.0 L1156,302.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,754.0 C1070,754.0 1030,217.0 1160,217.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,212.0 L1170,217.0 L1156,222.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,754.0 C1070,754.0 1030,97.0 1160,97.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,92.0 L1170,97.0 L1156,102.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<path d="M930,754.0 C1070,754.0 1030,377.0 1160,377.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,372.0 L1170,377.0 L1156,382.0" fill="none" stroke="#475569" stroke-width="1.3"/>
-<rect x="570" y="458.0" width="360" height="324" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="750.0" y="494.0" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">エフェクチュエーション</text><line x1="570" y1="510.0" x2="930" y2="510.0" stroke="#334155" stroke-width="2"/>
-<text x="586" y="540.0" font-size="19" fill="#0f172a">なぜ、それをやるのか()  <tspan fill="#94a3b8" font-size="15">問い 3</tspan></text>
-<text x="586" y="584.0" font-size="19" fill="#0f172a">手中の鳥()  <tspan fill="#94a3b8" font-size="15">問い 5</tspan></text>
-<text x="586" y="628.0" font-size="19" fill="#0f172a">許容できる損失()  <tspan fill="#94a3b8" font-size="15">問い 5</tspan></text>
-<text x="586" y="672.0" font-size="19" fill="#0f172a">クレイジーキルト()  <tspan fill="#94a3b8" font-size="15">問い 5</tspan></text>
-<text x="586" y="716.0" font-size="19" fill="#0f172a">レモネード()  <tspan fill="#94a3b8" font-size="15">問い 4</tspan></text>
-<text x="586" y="760.0" font-size="19" fill="#0f172a">飛行機のパイロット()  <tspan fill="#94a3b8" font-size="15">問い 5</tspan></text>
+<text x="30" y="174" font-size="17" fill="#64748b">考え方を書いたページ 29 枚</text>
+<text x="1470" y="174" font-size="17" text-anchor="end" fill="#64748b">やり方を書いたページ 14 枚</text>
+<rect x="30" y="190" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="213" font-size="15" fill="#0f172a">心理的防衛機制とは</text>
+<rect x="30" y="230" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="253" font-size="15" fill="#0f172a">不安とは</text>
+<rect x="30" y="270" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="293" font-size="15" fill="#0f172a">抱持とは</text>
+<rect x="30" y="310" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="333" font-size="15" fill="#0f172a">ネガティブ・ケイパビリティとは</text>
+<rect x="30" y="350" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="373" font-size="15" fill="#0f172a">時間とは</text>
+<rect x="30" y="390" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="413" font-size="15" fill="#0f172a">心の現状分析手法</text>
+<rect x="30" y="430" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="453" font-size="15" fill="#0f172a">AI の時代に、差になるスキルは何か</text>
+<rect x="30" y="470" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="493" font-size="15" fill="#0f172a">意思決定とは</text>
+<rect x="30" y="510" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="533" font-size="15" fill="#0f172a">共感とは</text>
+<rect x="30" y="550" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="573" font-size="15" fill="#0f172a">エニアグラムとは</text>
+<rect x="30" y="590" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="613" font-size="15" fill="#0f172a">人と関わる力は、どう研究されてきたか</text>
+<rect x="30" y="630" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="653" font-size="15" fill="#0f172a">内発的動機とは</text>
+<rect x="30" y="670" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="693" font-size="15" fill="#0f172a">起業家の漸化式と、ジュリア集合</text>
+<rect x="30" y="710" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="733" font-size="15" fill="#0f172a">知への信頼とは</text>
+<rect x="30" y="750" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="773" font-size="15" fill="#0f172a">Love駆動開発</text>
+<rect x="30" y="790" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="813" font-size="15" fill="#0f172a">Love駆動開発</text>
+<rect x="30" y="830" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="853" font-size="15" fill="#0f172a">鍛える・修行する</text>
+<rect x="30" y="870" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="893" font-size="15" fill="#0f172a">リーダーシップとは</text>
+<rect x="30" y="910" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="933" font-size="15" fill="#0f172a">駆動源とは</text>
+<rect x="30" y="950" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="973" font-size="15" fill="#0f172a">メタ認知とは</text>
+<rect x="30" y="990" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1013" font-size="15" fill="#0f172a">計画とは</text>
+<rect x="30" y="1030" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1053" font-size="15" fill="#0f172a">プロジェクトマネジメントとは</text>
+<rect x="30" y="1070" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1093" font-size="15" fill="#0f172a">心理的安全性とは</text>
+<rect x="30" y="1110" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1133" font-size="15" fill="#0f172a">自他境界とは</text>
+<rect x="30" y="1150" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1173" font-size="15" fill="#0f172a">プロジェクトの現状を、どう分析するか</text>
+<rect x="30" y="1190" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1213" font-size="15" fill="#0f172a">ソフトスキル・非認知能力とは</text>
+<rect x="30" y="1230" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1253" font-size="15" fill="#0f172a">プロジェクトデザイン論の入口 — 概論</text>
+<rect x="30" y="1270" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1293" font-size="15" fill="#0f172a">考える構えとは</text>
+<rect x="30" y="1310" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="1333" font-size="15" fill="#0f172a">信頼とは</text>
+<rect x="1170" y="190" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="1180" y="213" font-size="15" fill="#0f172a">心の現状分析手法</text>
+<rect x="1170" y="230" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="1180" y="253" font-size="15" fill="#0f172a">自我の発達段階と性格を、恐れから読む</text>
+<rect x="1170" y="270" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="1180" y="293" font-size="15" fill="#0f172a">プロジェクトの進め方をデザインする</text>
+<rect x="1170" y="310" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="1180" y="325" font-size="13" fill="#0f172a">メンバーの自我の発達段階から、</text>
+<text x="1180" y="340" font-size="13" fill="#0f172a">進め方をデザインする</text>
+<rect x="1170" y="350" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="1180" y="373" font-size="15" fill="#0f172a">感情処理のプロセス（私の場合）</text>
+<rect x="1170" y="390" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="1180" y="413" font-size="13" fill="#0f172a">経営学の分析の枠組みを、いつ・どう使うか</text>
+<rect x="1170" y="430" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="1180" y="453" font-size="15" fill="#0f172a">止観とは</text>
+<rect x="1170" y="470" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="1180" y="493" font-size="15" fill="#0f172a">プロジェクトの現状を、どう分析するか</text>
+<rect x="1170" y="510" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="1180" y="533" font-size="15" fill="#0f172a">脆弱性を見つめる問いと、使う先</text>
+<rect x="1170" y="550" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="1180" y="573" font-size="15" fill="#0f172a">AI 壁打ちを調査に使う</text>
+<rect x="1170" y="590" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="1180" y="613" font-size="15" fill="#0f172a">感情処理とは</text>
+<rect x="1170" y="630" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="1180" y="653" font-size="15" fill="#0f172a">良いの自滅</text>
+<rect x="1170" y="670" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="1180" y="693" font-size="15" fill="#0f172a">仮説思考とは</text>
+<rect x="1170" y="710" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="1180" y="733" font-size="15" fill="#0f172a">ものの見方の広さスクリーナー</text>
+<path d="M600,726.0 C505,726.0 537,207.0 442,207.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M600,771.0 C505,771.0 537,207.0 442,207.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M600,861.0 C505,861.0 537,207.0 442,207.0" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,207.0 H330" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,202.0 L330,207.0 L342,212.0" fill="none" stroke="#475569" stroke-width="1.5"/><circle cx="442" cy="207.0" r="3.5" fill="#475569"/><text x="390.0" y="202.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,771.0 C505,771.0 537,247.0 442,247.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M600,861.0 C505,861.0 537,247.0 442,247.0" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,247.0 H330" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,242.0 L330,247.0 L342,252.0" fill="none" stroke="#475569" stroke-width="1.5"/><circle cx="442" cy="247.0" r="3.5" fill="#475569"/><text x="390.0" y="242.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,771.0 C505,771.0 537,287.0 442,287.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M600,861.0 C505,861.0 537,287.0 442,287.0" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,287.0 H330" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,282.0 L330,287.0 L342,292.0" fill="none" stroke="#475569" stroke-width="1.5"/><circle cx="442" cy="287.0" r="3.5" fill="#475569"/><text x="390.0" y="282.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,771.0 C505,771.0 537,327.0 442,327.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M600,861.0 C505,861.0 537,327.0 442,327.0" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,327.0 H330" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,322.0 L330,327.0 L342,332.0" fill="none" stroke="#475569" stroke-width="1.5"/><circle cx="442" cy="327.0" r="3.5" fill="#475569"/><text x="390.0" y="322.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,771.0 C505,771.0 537,367.0 442,367.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M600,861.0 C505,861.0 537,367.0 442,367.0" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,367.0 H330" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,362.0 L330,367.0 L342,372.0" fill="none" stroke="#475569" stroke-width="1.5"/><circle cx="442" cy="367.0" r="3.5" fill="#475569"/><text x="390.0" y="362.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,726.0 C505,726.0 537,407.0 442,407.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M600,771.0 C505,771.0 537,407.0 442,407.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,407.0 H330" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,402.0 L330,407.0 L342,412.0" fill="none" stroke="#475569" stroke-width="1.5"/><circle cx="442" cy="407.0" r="3.5" fill="#475569"/><text x="390.0" y="402.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,726.0 C505,726.0 537,447.0 442,447.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,447.0 H330" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,442.0 L330,447.0 L342,452.0" fill="none" stroke="#c2410c" stroke-width="1.5"/><text x="390.0" y="442.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,906.0 C505,906.0 537,487.0 442,487.0" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,487.0 H330" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,482.0 L330,487.0 L342,492.0" fill="none" stroke="#b91c1c" stroke-width="1.5"/><text x="390.0" y="482.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,816.0 C505,816.0 537,527.0 442,527.0" fill="none" stroke="#a21caf" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,527.0 H330" fill="none" stroke="#a21caf" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,522.0 L330,527.0 L342,532.0" fill="none" stroke="#a21caf" stroke-width="1.5"/><text x="390.0" y="522.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,726.0 C505,726.0 537,567.0 442,567.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,567.0 H330" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,562.0 L330,567.0 L342,572.0" fill="none" stroke="#c2410c" stroke-width="1.5"/><text x="390.0" y="562.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,816.0 C505,816.0 537,607.0 442,607.0" fill="none" stroke="#a21caf" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,607.0 H330" fill="none" stroke="#a21caf" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,602.0 L330,607.0 L342,612.0" fill="none" stroke="#a21caf" stroke-width="1.5"/><text x="390.0" y="602.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,681.0 C505,681.0 537,647.0 442,647.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,647.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,642.0 L330,647.0 L342,652.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="642.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,681.0 C505,681.0 537,687.0 442,687.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,687.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,682.0 L330,687.0 L342,692.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="682.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,726.0 C505,726.0 537,727.0 442,727.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,727.0 H330" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,722.0 L330,727.0 L342,732.0" fill="none" stroke="#c2410c" stroke-width="1.5"/><text x="390.0" y="722.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,681.0 C505,681.0 537,767.0 442,767.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,767.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,762.0 L330,767.0 L342,772.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="762.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,681.0 C505,681.0 537,807.0 442,807.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,807.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,802.0 L330,807.0 L342,812.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="802.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,681.0 C505,681.0 537,847.0 442,847.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,847.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,842.0 L330,847.0 L342,852.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="842.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,816.0 C505,816.0 537,887.0 442,887.0" fill="none" stroke="#a21caf" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,887.0 H330" fill="none" stroke="#a21caf" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,882.0 L330,887.0 L342,892.0" fill="none" stroke="#a21caf" stroke-width="1.5"/><text x="390.0" y="882.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,681.0 C505,681.0 537,927.0 442,927.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,927.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,922.0 L330,927.0 L342,932.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="922.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,726.0 C505,726.0 537,967.0 442,967.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,967.0 H330" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,962.0 L330,967.0 L342,972.0" fill="none" stroke="#c2410c" stroke-width="1.5"/><text x="390.0" y="962.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,906.0 C505,906.0 537,1007.0 442,1007.0" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,1007.0 H330" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,1002.0 L330,1007.0 L342,1012.0" fill="none" stroke="#b91c1c" stroke-width="1.5"/><text x="390.0" y="1002.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,906.0 C505,906.0 537,1047.0 442,1047.0" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,1047.0 H330" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,1042.0 L330,1047.0 L342,1052.0" fill="none" stroke="#b91c1c" stroke-width="1.5"/><text x="390.0" y="1042.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,816.0 C505,816.0 537,1087.0 442,1087.0" fill="none" stroke="#a21caf" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,1087.0 H330" fill="none" stroke="#a21caf" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,1082.0 L330,1087.0 L342,1092.0" fill="none" stroke="#a21caf" stroke-width="1.5"/><text x="390.0" y="1082.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,816.0 C505,816.0 537,1127.0 442,1127.0" fill="none" stroke="#a21caf" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,1127.0 H330" fill="none" stroke="#a21caf" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,1122.0 L330,1127.0 L342,1132.0" fill="none" stroke="#a21caf" stroke-width="1.5"/><text x="390.0" y="1122.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,906.0 C505,906.0 537,1167.0 442,1167.0" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,1167.0 H330" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,1162.0 L330,1167.0 L342,1172.0" fill="none" stroke="#b91c1c" stroke-width="1.5"/><text x="390.0" y="1162.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,726.0 C505,726.0 537,1207.0 442,1207.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,1207.0 H330" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,1202.0 L330,1207.0 L342,1212.0" fill="none" stroke="#c2410c" stroke-width="1.5"/><text x="390.0" y="1202.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,906.0 C505,906.0 537,1247.0 442,1247.0" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,1247.0 H330" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,1242.0 L330,1247.0 L342,1252.0" fill="none" stroke="#b91c1c" stroke-width="1.5"/><text x="390.0" y="1242.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,726.0 C505,726.0 537,1287.0 442,1287.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,1287.0 H330" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,1282.0 L330,1287.0 L342,1292.0" fill="none" stroke="#c2410c" stroke-width="1.5"/><text x="390.0" y="1282.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,816.0 C505,816.0 537,1327.0 442,1327.0" fill="none" stroke="#a21caf" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,1327.0 H330" fill="none" stroke="#a21caf" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,1322.0 L330,1327.0 L342,1332.0" fill="none" stroke="#a21caf" stroke-width="1.5"/><text x="390.0" y="1322.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M960,771.0 C1042,771.0 1014,207.0 1096,207.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M960,816.0 C1042,816.0 1014,207.0 1096,207.0" fill="none" stroke="#a21caf" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M960,861.0 C1042,861.0 1014,207.0 1096,207.0" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M960,906.0 C1042,906.0 1014,207.0 1096,207.0" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M1096,207.0 H1170" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M1158,202.0 L1170,207.0 L1158,212.0" fill="none" stroke="#475569" stroke-width="1.5"/><circle cx="1096" cy="207.0" r="3.5" fill="#475569"/><text x="1129.0" y="202.0" font-size="13" text-anchor="middle" fill="#334155">«use»</text>
+<path d="M960,726.0 C1042,726.0 1014,247.0 1096,247.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M960,771.0 C1042,771.0 1014,247.0 1096,247.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M960,861.0 C1042,861.0 1014,247.0 1096,247.0" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M1096,247.0 H1170" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M1158,242.0 L1170,247.0 L1158,252.0" fill="none" stroke="#475569" stroke-width="1.5"/><circle cx="1096" cy="247.0" r="3.5" fill="#475569"/><text x="1129.0" y="242.0" font-size="13" text-anchor="middle" fill="#334155">«use»</text>
+<path d="M960,816.0 C1042,816.0 1014,287.0 1096,287.0" fill="none" stroke="#a21caf" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M960,861.0 C1042,861.0 1014,287.0 1096,287.0" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M960,906.0 C1042,906.0 1014,287.0 1096,287.0" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M1096,287.0 H1170" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M1158,282.0 L1170,287.0 L1158,292.0" fill="none" stroke="#475569" stroke-width="1.5"/><circle cx="1096" cy="287.0" r="3.5" fill="#475569"/><text x="1129.0" y="282.0" font-size="13" text-anchor="middle" fill="#334155">«use»</text>
+<path d="M960,771.0 C1042,771.0 1014,327.0 1096,327.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M960,816.0 C1042,816.0 1014,327.0 1096,327.0" fill="none" stroke="#a21caf" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M960,906.0 C1042,906.0 1014,327.0 1096,327.0" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M1096,327.0 H1170" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M1158,322.0 L1170,327.0 L1158,332.0" fill="none" stroke="#475569" stroke-width="1.5"/><circle cx="1096" cy="327.0" r="3.5" fill="#475569"/><text x="1129.0" y="322.0" font-size="13" text-anchor="middle" fill="#334155">«use»</text>
+<path d="M960,771.0 C1042,771.0 1014,367.0 1096,367.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M960,861.0 C1042,861.0 1014,367.0 1096,367.0" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M1096,367.0 H1170" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M1158,362.0 L1170,367.0 L1158,372.0" fill="none" stroke="#475569" stroke-width="1.5"/><circle cx="1096" cy="367.0" r="3.5" fill="#475569"/><text x="1129.0" y="362.0" font-size="13" text-anchor="middle" fill="#334155">«use»</text>
+<path d="M960,861.0 C1042,861.0 1014,407.0 1096,407.0" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M960,906.0 C1042,906.0 1014,407.0 1096,407.0" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M1096,407.0 H1170" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M1158,402.0 L1170,407.0 L1158,412.0" fill="none" stroke="#475569" stroke-width="1.5"/><circle cx="1096" cy="407.0" r="3.5" fill="#475569"/><text x="1129.0" y="402.0" font-size="13" text-anchor="middle" fill="#334155">«use»</text>
+<path d="M960,681.0 C1042,681.0 1014,447.0 1096,447.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M960,861.0 C1042,861.0 1014,447.0 1096,447.0" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M1096,447.0 H1170" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M1158,442.0 L1170,447.0 L1158,452.0" fill="none" stroke="#475569" stroke-width="1.5"/><circle cx="1096" cy="447.0" r="3.5" fill="#475569"/><text x="1129.0" y="442.0" font-size="13" text-anchor="middle" fill="#334155">«use»</text>
+<path d="M960,861.0 C1042,861.0 1014,487.0 1096,487.0" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M960,906.0 C1042,906.0 1014,487.0 1096,487.0" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M1096,487.0 H1170" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M1158,482.0 L1170,487.0 L1158,492.0" fill="none" stroke="#475569" stroke-width="1.5"/><circle cx="1096" cy="487.0" r="3.5" fill="#475569"/><text x="1129.0" y="482.0" font-size="13" text-anchor="middle" fill="#334155">«use»</text>
+<path d="M960,816.0 C1042,816.0 1014,527.0 1096,527.0" fill="none" stroke="#a21caf" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M960,861.0 C1042,861.0 1014,527.0 1096,527.0" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M1096,527.0 H1170" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M1158,522.0 L1170,527.0 L1158,532.0" fill="none" stroke="#475569" stroke-width="1.5"/><circle cx="1096" cy="527.0" r="3.5" fill="#475569"/><text x="1129.0" y="522.0" font-size="13" text-anchor="middle" fill="#334155">«use»</text>
+<path d="M960,726.0 C1042,726.0 1014,567.0 1096,567.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M1096,567.0 H1170" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M1158,562.0 L1170,567.0 L1158,572.0" fill="none" stroke="#c2410c" stroke-width="1.5"/><text x="1129.0" y="562.0" font-size="13" text-anchor="middle" fill="#334155">«use»</text>
+<path d="M960,771.0 C1042,771.0 1014,607.0 1096,607.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M1096,607.0 H1170" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M1158,602.0 L1170,607.0 L1158,612.0" fill="none" stroke="#15803d" stroke-width="1.5"/><text x="1129.0" y="602.0" font-size="13" text-anchor="middle" fill="#334155">«use»</text>
+<path d="M960,771.0 C1042,771.0 1014,647.0 1096,647.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M1096,647.0 H1170" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M1158,642.0 L1170,647.0 L1158,652.0" fill="none" stroke="#15803d" stroke-width="1.5"/><text x="1129.0" y="642.0" font-size="13" text-anchor="middle" fill="#334155">«use»</text>
+<path d="M960,861.0 C1042,861.0 1014,687.0 1096,687.0" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M1096,687.0 H1170" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M1158,682.0 L1170,687.0 L1158,692.0" fill="none" stroke="#0e7490" stroke-width="1.5"/><text x="1129.0" y="682.0" font-size="13" text-anchor="middle" fill="#334155">«use»</text>
+<path d="M960,726.0 C1042,726.0 1014,727.0 1096,727.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M1096,727.0 H1170" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M1158,722.0 L1170,727.0 L1158,732.0" fill="none" stroke="#c2410c" stroke-width="1.5"/><text x="1129.0" y="722.0" font-size="13" text-anchor="middle" fill="#334155">«use»</text>
+<rect x="600" y="604.0" width="360" height="332" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="780.0" y="640.0" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">エフェクチュエーション</text><line x1="600" y1="656.0" x2="960" y2="656.0" stroke="#334155" stroke-width="2"/>
+<rect x="600" y="670.0" width="6" height="22" fill="#1d4ed8"/>
+<rect x="954" y="670.0" width="6" height="22" fill="#1d4ed8"/>
+<text x="616" y="687.0" font-size="18" fill="#0f172a">なぜ、それをやるのか(駆動源)<tspan fill="#64748b" font-size="15" dx="12">問い 3</tspan></text>
+<rect x="600" y="715.0" width="6" height="22" fill="#c2410c"/>
+<rect x="954" y="715.0" width="6" height="22" fill="#c2410c"/>
+<text x="616" y="732.0" font-size="18" fill="#0f172a">手中の鳥(手元にあるもの)<tspan fill="#64748b" font-size="15" dx="12">問い 5</tspan></text>
+<rect x="600" y="760.0" width="6" height="22" fill="#15803d"/>
+<rect x="954" y="760.0" width="6" height="22" fill="#15803d"/>
+<text x="616" y="777.0" font-size="18" fill="#0f172a">許容できる損失(賭けられる量)<tspan fill="#64748b" font-size="15" dx="12">問い 5</tspan></text>
+<rect x="600" y="805.0" width="6" height="22" fill="#a21caf"/>
+<rect x="954" y="805.0" width="6" height="22" fill="#a21caf"/>
+<text x="616" y="822.0" font-size="18" fill="#0f172a">クレイジーキルト(仲間)<tspan fill="#64748b" font-size="15" dx="12">問い 5</tspan></text>
+<rect x="600" y="850.0" width="6" height="22" fill="#0e7490"/>
+<rect x="954" y="850.0" width="6" height="22" fill="#0e7490"/>
+<text x="616" y="867.0" font-size="18" fill="#0f172a">レモネード(驚き)<tspan fill="#64748b" font-size="15" dx="12">問い 4</tspan></text>
+<rect x="600" y="895.0" width="6" height="22" fill="#b91c1c"/>
+<rect x="954" y="895.0" width="6" height="22" fill="#b91c1c"/>
+<text x="616" y="912.0" font-size="15" fill="#0f172a">飛行機のパイロット(制御できること)<tspan fill="#64748b" font-size="15" dx="12">問い 5</tspan></text>
+<g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="780.0" cy="24" r="11"/><path d="M780.0,35 V64 M760.0,46 H800.0 M780.0,64 L765.0,86 M780.0,64 L795.0,86"/></g>
+<text x="780.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">実際にやる人</text>
+<path d="M780.0,120 V602.0 M774.0,591.0 L780.0,602.0 L786.0,591.0" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<text x="794.0" y="368.0" font-size="15" fill="#0f766e">行う</text>
 </svg>
-<figcaption>エフェクチュエーションの操作と、頼るやり方・考え方（章と表から描いた図）</figcaption>
+<figcaption>エフェクチュエーションを行う人・向ける先と、頼るやり方・考え方（印と表から描いた図）</figcaption>
 </figure>
 
 <details class="acc"><summary>このサイトの書き方</summary>
@@ -348,7 +419,7 @@
 <p>原典は、動機を見落としたのではなく、わざと分析の外に置いています。分析では動機に何の縛りも置かない、と書きます（Sarasvathy &amp; Dew 2005, p.553）。約束する理由は、情熱や信念でも、損得や楽しみでもよく、分析には人の好みや目標の明確さについての細かな仮定は要らない、とも書きます（同, p.554）。目標は、創業者と、関わる人たちの、さまざまな想像と願いから生まれてくる、とも書きます（Darden の論文, p.2）。</p>
 <p>この節では、エフェクチュエーションの原則の外に置かれたこの所、何に動かされているかを確かめるための知識を並べます。</p>
 <p>読み物「<a href="julia-potential.html#jp-drift">起業家の漸化式と、ジュリア集合</a>」で、pjdhiro は、エフェクチュエーションの論では起業家を動かすものは謎のまま残っている、と見ています。このサイトが追いかけてきたのは、この所です。</p>
-<div class="tablefit ks-stack">
+<div class="tablefit ks-stack uml-ops">
 
 <div class="tablewrap"><table>
 <thead>
@@ -364,19 +435,19 @@
 <td data-label="問い">何に動かされて、それをやろうとしているか</td>
 <td data-label="本や専門家に聞くこと">起業の動機の分け方（機会を見て始めるか、必要に迫られて始めるか）。ミッションやビジョンの書き方<br>頼める人：キャリアコンサルタント・コーチ</td>
 <td data-label="やり方を書いたページ">🚧 工事中</td>
-<td data-label="考え方を書いたページ"><a href="love-driven-dev.html#ldd-management">Love駆動開発と呼びたいもの β：経営学は、何を駆動源と見てきたか</a><br><a href="love-driven-dev.html#それがプロジェクトの駆動源である">Love駆動開発と呼びたいもの β：それがプロジェクトの駆動源である</a><br><a href="intrinsic-motivation.html#im-definition">内発的動機とは：内発的動機を、一旦どう定義するか</a><br><a href="life-drivers.html">駆動源とは：人生の駆動源は、何として見られてきたか</a></td>
+<td data-label="考え方を書いたページ"><a href="ldd-drivers.html">Love駆動開発：経営学は、何を駆動源と見てきたか</a><br><a href="ldd-love.html#ldd-conclusion">Love駆動開発：Love と呼びたいもの：それが、プロジェクトの駆動源である</a><br><a href="intrinsic-motivation.html#im-definition">内発的動機とは：内発的動機を、一旦どう定義するか</a><br><a href="life-drivers.html">駆動源とは：人生の駆動源は、何として見られてきたか</a></td>
 </tr>
 <tr>
 <td data-label="問い">追っているつもりのものと、本当に追っているものが、ずれていないか</td>
 <td data-label="本や専門家に聞くこと">—</td>
 <td data-label="やり方を書いたページ">🚧 工事中</td>
-<td data-label="考え方を書いたページ"><a href="love-driven-dev.html#ldd-drift">Love駆動開発と呼びたいもの β</a>の、お金・名誉・知識へのドリフト<br><a href="julia-potential.html#jp-drift">起業家の漸化式と、ジュリア集合</a></td>
+<td data-label="考え方を書いたページ"><a href="ldd-drivers.html#ldd-drift">Love駆動開発：経営学は、何を駆動源と見てきたか</a>の、お金・名誉・知識へのドリフト<br><a href="julia-potential.html#jp-drift">起業家の漸化式と、ジュリア集合</a></td>
 </tr>
 <tr>
 <td data-label="問い">駆動源を、どう確かめるか</td>
 <td data-label="本や専門家に聞くこと">—</td>
 <td data-label="やり方を書いたページ">一部だけ：<a href="shikan.html#立った-1-を心で指さす">止観とは：立った 1 を、心で指さす</a>（湧いた思いを、一つずつ対象として捉える）<br>駆動源を確かめる手順としては🚧 工事中</td>
-<td data-label="考え方を書いたページ"><a href="love-driven-dev.html#どう鍛えるのかどう修行するのか">Love駆動開発と呼びたいもの β：どう鍛えるのか、どう修行するのか</a></td>
+<td data-label="考え方を書いたページ"><a href="ldd-practice.html#ldd-practice">鍛える・修行する：どう鍛えるのか、どう修行するのか</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -386,7 +457,7 @@
 
 
 <p><a id="pe-bird"></a>手中の鳥（Bird in Hand）は、手元にあるもの、つまり自分は誰か・何を知っているか・誰を知っているか、から始める原則です（Read ほか 2009, p.3。原則の名と短い言い方は effectuation.org。ほかの原則の名も同じ）。三つとも、自分の棚卸しの問いです。</p>
-<div class="tablefit ks-stack">
+<div class="tablefit ks-stack uml-ops">
 
 <div class="tablewrap"><table>
 <thead>
@@ -401,7 +472,7 @@
 <tr>
 <td data-label="問い">自分はどんな人か（何を大事にし、何を怖れるか）</td>
 <td data-label="本や専門家に聞くこと">価値観の書き出し。強みの診断の道具<br>頼める人：キャリアコンサルタント</td>
-<td data-label="やり方を書いたページ"><a href="fear-stages-use.html#使うときの手がかり">恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり</a>（強い反応が湧いた場面で、触れた穴を仮に置く）</td>
+<td data-label="やり方を書いたページ"><a href="fear-stages-use.html#使うときの手がかり">自我の発達段階と性格を、恐れから読む：使うときの手がかり</a>（強い反応が湧いた場面で、触れた穴を仮に置く）</td>
 <td data-label="考え方を書いたページ"><a href="psyche-asis.html#pa-axes">心の現状分析手法</a>の三つの軸<br><a href="enneagram.html">エニアグラムとは</a></td>
 </tr>
 <tr>
@@ -436,7 +507,7 @@
 
 
 <p><a id="pe-loss"></a>許容できる損失（Affordable Loss）は、失ってよい以上を賭けない原則です。持っているお金や暮らしの、すでに分かっていることから決める、と書かれています（Sarasvathy &amp; Dew 2005, pp.554–555）。賭けられる量は、お金・時間と並べて、感情でも見る、とも書かれています（Read ほか 2009, p.3）。感情の量をどう見積もるかは、読んだ箇所には書かれていません。</p>
-<div class="tablefit ks-stack">
+<div class="tablefit ks-stack uml-ops">
 
 <div class="tablewrap"><table>
 <thead>
@@ -463,13 +534,13 @@
 <tr>
 <td data-label="問い">心の負荷を、どこまで負えるか</td>
 <td data-label="本や専門家に聞くこと">ストレスとその対処<br>頼める人：医師・カウンセラー</td>
-<td data-label="やり方を書いたページ"><a href="psyche-asis.html#推測する">心の現状分析手法：推測する</a>（圧が耐性を超えていないかを見る）<br><a href="fear-stages-use.html#使うときの手がかり">恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり</a>（大きな変化の前に、どの穴に触れそうかを思い描く）<br><a href="emotional-processing.html#ep-flow-table">感情処理とは：感情処理の流れ</a>（段ごとに、受けるもの・すること・渡すものを見る）</td>
+<td data-label="やり方を書いたページ"><a href="psyche-asis.html#推測する">心の現状分析手法：推測する</a>（圧が耐性を超えていないかを見る）<br><a href="fear-stages-use.html#使うときの手がかり">自我の発達段階と性格を、恐れから読む：使うときの手がかり</a>（大きな変化の前に、どの穴に触れそうかを思い描く）<br><a href="emotional-processing.html#ep-flow-table">感情処理とは：感情処理の流れ</a>（段ごとに、受けるもの・すること・渡すものを見る）</td>
 <td data-label="考え方を書いたページ"><a href="psyche-asis.html#耐性に重なるもの">心の現状分析手法：耐性に重なるもの</a><br><a href="anxiety.html">不安とは</a></td>
 </tr>
 <tr>
 <td data-label="問い">失いはじめたとき、心が守りに寄っていないか</td>
 <td data-label="本や専門家に聞くこと">—</td>
-<td data-label="やり方を書いたページ"><a href="fear-stages-use.html#使うときの手がかり">恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり</a>（同じ場面の反応が、前より防衛的・自動的になっていないかを見る）<br><a href="emotional-processing.html#ep-practice">感情処理とは：pjdhiro の実践</a>（心に在るものに気づき、曖昧なものを分ける）</td>
+<td data-label="やり方を書いたページ"><a href="fear-stages-use.html#使うときの手がかり">自我の発達段階と性格を、恐れから読む：使うときの手がかり</a>（同じ場面の反応が、前より防衛的・自動的になっていないかを見る）<br><a href="emotional-processing-mine.html#epm-two">感情処理のプロセス（私の場合）</a>（心に在るものに気づき、曖昧なものを分ける）</td>
 <td data-label="考え方を書いたページ"><a href="defense-mechanisms.html">心理的防衛機制とは</a><br><a href="holding.html#ho-definition">抱持とは</a><br><a href="negative-capability.html">ネガティブ・ケイパビリティとは</a></td>
 </tr>
 <tr>
@@ -486,7 +557,7 @@
 
 
 <p><a id="pe-quilt"></a>クレイジーキルト（Crazy Quilt）は、早いうちに仲間と組む原則です。仲間は、自分で選んで加わる人だ、と書かれています（Sarasvathy &amp; Dew 2005, p.556）。相手を値打ちで選ぶのでなく、実際に約束したかで決めます。始めのうちは、相手の動機も、自分の動機も、予測できないことが多いからです（同, p.557）。加わる人には、目標を自分のものと感じること（emotional ownership）が要る、とも書かれています（Darden の論文, p.8）。約束の手前で相手の心をどう観るかは、読んだ箇所には書かれていません。</p>
-<div class="tablefit ks-stack">
+<div class="tablefit ks-stack uml-ops">
 
 <div class="tablewrap"><table>
 <thead>
@@ -536,7 +607,7 @@
 
 
 <p><a id="pe-lemonade"></a>レモネード（Lemonade）は、驚きを機会にする原則です。予測の側は驚きを避けるもの、効果の側は良いものと見る、と並べられています（Read ほか 2009, 表 1, p.3）。論理の違いとしては書かれていますが、驚いたときに心がどう動くかは、読んだ箇所には書かれていません。</p>
-<div class="tablefit ks-stack">
+<div class="tablefit ks-stack uml-ops">
 
 <div class="tablewrap"><table>
 <thead>
@@ -557,13 +628,13 @@
 <tr>
 <td data-label="問い">驚いたとき、自分の心はどう動いたか</td>
 <td data-label="本や専門家に聞くこと">—</td>
-<td data-label="やり方を書いたページ">一部だけ：<a href="shikan.html#立った-1-を心で指さす">止観とは：立った 1 を、心で指さす</a>（湧いた思いを、一つずつ対象として捉える）<br><a href="fear-stages-use.html#使うときの手がかり">恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり</a><br><a href="psyche-asis.html#推測する">心の現状分析手法：推測する</a></td>
+<td data-label="やり方を書いたページ">一部だけ：<a href="shikan.html#立った-1-を心で指さす">止観とは：立った 1 を、心で指さす</a>（湧いた思いを、一つずつ対象として捉える）<br><a href="fear-stages-use.html#使うときの手がかり">自我の発達段階と性格を、恐れから読む：使うときの手がかり</a><br><a href="psyche-asis.html#推測する">心の現状分析手法：推測する</a></td>
 <td data-label="考え方を書いたページ"><a href="anxiety.html">不安とは</a><br><a href="defense-mechanisms.html">心理的防衛機制とは</a></td>
 </tr>
 <tr>
 <td data-label="問い">見通しの効かなさを、どう抱えるか</td>
 <td data-label="本や専門家に聞くこと">—</td>
-<td data-label="やり方を書いたページ">一部だけ：<a href="emotional-processing.html#ep-practice">感情処理とは：pjdhiro の実践</a>（心に在るものに気づき、そのまま在る）<br>見通しの効かなさを抱える手順としては🚧 工事中</td>
+<td data-label="やり方を書いたページ">一部だけ：<a href="emotional-processing-mine.html#epm-two">感情処理のプロセス（私の場合）</a>（心に在るものに気づき、そのまま在る）<br>見通しの効かなさを抱える手順としては🚧 工事中</td>
 <td data-label="考え方を書いたページ"><a href="holding.html#ho-definition">抱持とは</a><br><a href="negative-capability.html">ネガティブ・ケイパビリティとは</a><br><a href="no-road-ahead.html">時間とは：時間の向き - 僕の前に道はない</a></td>
 </tr>
 <tr>
@@ -580,7 +651,7 @@
 
 
 <p><a id="pe-pilot"></a>飛行機のパイロット（Pilot in the Plane）は、制御できることに力を注ぐ原則です。論の全体の土台として、未来を制御できる限り、予測しなくてよい、と書かれています（Read ほか 2009, p.2）。</p>
-<div class="tablefit ks-stack">
+<div class="tablefit ks-stack uml-ops">
 
 <div class="tablewrap"><table>
 <thead>
@@ -697,9 +768,9 @@
 <a class="reader-linkcard glow-link" href="decision-making.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">意思決定とは</span><span class="reader-linkcard__sub">決めることが、研究でどう言われてきたかを見る概念ページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/decision-making.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="love-driven-dev.html#ldd-management">
+<a class="reader-linkcard glow-link" href="ldd-drivers.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β：経営学は、何を駆動源と見てきたか</span><span class="reader-linkcard__sub">エフェクチュエーションを、ほかの経営学の考え方と並べた表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html#ldd-management</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：経営学は、何を駆動源と見てきたか</span><span class="reader-linkcard__sub">エフェクチュエーションを、ほかの経営学の考え方と並べた表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-drivers.html</span></span>
 </a>
 </div>
 

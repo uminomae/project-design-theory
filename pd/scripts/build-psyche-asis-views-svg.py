@@ -165,8 +165,8 @@ def build(lang):
     o.append(f'<path d="M444 339 H590" fill="none" stroke="{AC}" stroke-width="5" marker-end="url(#ahp)"/>')
     o += text(517, 330, 11, t["page"], "middle", 700, fill=AC)
     # 対処：作業の段（点線の囲み）の右の、出力の手前に添える
-    o.append(f'<path d="M703 396 H716" stroke="{VW}" stroke-width="1.6" stroke-dasharray="3 2"/>')
-    o += text(720, 394, 10, "<br>".join(t["resp"]), weight=700, fill=VW)
+    o.append(f'<path d="M703 396 H724" stroke="{VW}" stroke-width="1.6" stroke-dasharray="3 2"/>')
+    o += text(728, 394, 10 if lang == "ja" else 9, "<br>".join(t["resp"]), weight=700, fill=VW)
     # 見方の凡例（自分の枠の下の空き）
     y = 528
     for n, body in t["legend"]:

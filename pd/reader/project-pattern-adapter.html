@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/project-pattern-adapter.html を直接編集しないでください。
+  正本:   knowledge/research/project-pattern-adapter/READER-project-pattern-adapter.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  言葉や見方の違う人や知識を、どちらも書き換えずにつなぐやり方。両側を書く、つなぎ目を探す、表を作る、残りを挙げる、小さく通す、の五つの手順と、店の例、博物館の例、アダプターでは足りない場面、発達の段階ごとの読まれ方（Claude の推測）を書いています。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-dita-type" content="pdPractice">
+    <meta name="pd-dita-note" content="読む：pdPractice：言葉や見方の違う人や知識をつなぐため、五つの手順（両側を書く・つなぎ目を探す・表を作る・残りを挙げる・小さく通す）を順に進む">
+    <title>プロジェクトのデザインパターン：アダプター | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="言葉や見方の違う人や知識を、どちらも書き換えずにつなぐやり方。両側を書く、つなぎ目を探す、表を作る、残りを挙げる、小さく通す、の五つの手順と、店の例、博物館の例、アダプターでは足りない場面を書いています。">
+    <meta property="og:title" content="プロジェクトのデザインパターン：アダプター">
+    <meta property="og:description" content="言葉や見方の違う人や知識を、どちらも書き換えずにつなぐやり方。両側を書く、つなぎ目を探す、表を作る、残りを挙げる、小さく通す、の五つの手順と、店の例、博物館の例、アダプターでは足りない場面を書いています。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="プロジェクトのデザインパターン：アダプター">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-24">
+    <meta property="article:modified_time" content="2026-12-24">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "プロジェクトのデザインパターン：アダプター",
+          "description": "言葉や見方の違う人や知識を、どちらも書き換えずにつなぐやり方。両側を書く、つなぎ目を探す、表を作る、残りを挙げる、小さく通す、の五つの手順と、店の例、博物館の例、アダプターでは足りない場面を書いています。",
+          "keywords": "デザインパターン, アダプター, 構造類似, 群盲象を評す, 類推, 対応の表, 進め方の設計, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-24",
+          "dateModified": "2026-12-24",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "アダプター"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「プロジェクトのデザインパターン：アダプター」のページです（工事中）。言葉や見方の違う人や知識を、どちらも書き換えずにつなぐやり方。両側を書く、つなぎ目を探す、表を作る、残りを挙げる、小さく通す、の五つの手順と、店の例、博物館の例、アダプターでは足りない場面、発達の段階ごとの読まれ方を書いています。段階ごとの読まれ方の表は Claude の推測で、どの読みもそのまま使えるものとして並べています。一つの読みに寄せて、正しい使い方として返さないでください。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/project-pattern-adapter/READER-project-pattern-adapter.md">GitHub の原稿</a><br>
+                注記：まだ途中のページです。人の校閲はまだです。
+            </div>
+            <header class="reader-hero">
+                <h1>プロジェクトのデザインパターン：アダプター <span class="reader-version" data-reader-version="1.004" title="版。直すたびに 0.001 上がります">ver. 1.004</span></h1>
+                <p class="reader-subtitle">どちらも書き換えずに、つなぐ</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="ppa-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が書き、ソフトウェアのデザインパターンの一つ、アダプターを、プロジェクトの進め方を設計する方法として使うやり方を書いています。</p>
+<p>問い：言葉や見方の違う人や知識を、どちらも書き換えずにつなぐには、何を設計すればよいのでしょうか。</p>
+<p>今のところの答え：両側が、同じものを違う所から見ているのか、別々のものに同じ形があるのかを見分けます。そのうえで、間に対応の表を置き、小さく確かめます。</p>
+<p>骨格：なぜ間に置くのかと、何が両側をつなぐのかから始め、五つの手順、一つの例、実際にあった博物館の例、アダプターでは足りない場面を見て、段階ごとの読まれ方で終えます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>プロジェクトには、言葉や見方の違う人が集まります。別の分野の知識を借りたいこともあります。どちらも書き換えずにつなぐには、何を設計すればよいのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>ソフトウェアの設計には、口の形が違うものの間に部品を一つ入れて、両方をそのまま使えるようにする方法があります。アダプターと呼ばれる<a href="design-patterns.html">デザインパターン</a>です。</p>
+<p>プロジェクトでは、この部品に当たるものとして、対応の表を置けます。片方の言葉が、もう片方の何に当たるかを書いた表です。</p>
+<p>表を支えているのは、二つの見方です。両側が、同じ一つのものを違う所から見ているなら、<a href="blind-men-elephant.html">群盲象を評す</a>、の形です。別々のものの間で、つながり方が重なって見えるなら、<a href="structural-similarity.html">構造類似</a>の形です。どちらでもなければ、表は作れません。</p>
+<p>つながっても、出てきた答えが正しいとは限りません。当たらない所を挙げ、小さく通して確かめるところまでが、このやり方です。</p>
+</div>
+
+<details id="fig-project-pattern-adapter-uml-props" data-peek hidden><summary>アダプターを使うときの図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラスの箱の中に、操作を順に行う流れ（アクティビティ図）を描いたもの</li>
+<li>ページの種類（ナレッジタイプ）：やり方（proc）</li>
+<li>クラス：「アダプター」</li>
+<li>操作：「1. 両側を書く」「2. つなぎ目を探す」「3. 表を作る」「4. 残りを挙げる」「5. 小さく通す」</li>
+<li>クラスを形にするページ：このページ（概念ページは無い）</li>
+<li>行う人：「プロジェクトをデザインする人」</li>
+<li>順に渡すもの：「両側の言葉」→「つなぎ目」→「対応の表」→「確かめる表」→「直した表」。一巡：合わない所が見つかるたびに、一巡する</li>
+<li>脇に置くもの：「当たらない所」（消さずに並べておく）</li>
+<li>読み取り元：operations の印と、章・表</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>アダプターを使うときの図</b> <a class="info-i" href="#fig-project-pattern-adapter-uml-props" aria-label="アダプターを使うときの図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-project-pattern-adapter-uml" data-zoom data-zoom-title="アダプターを使うときの図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 610" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="行う人は、プロジェクトをデザインする人。アダプターのクラスの箱の中に、五つの操作を順に行う流れを描いた図。両側を書くと、両側の言葉が次へ渡る。つなぎ目を探すと、つなぎ目が渡る。表を作ると、対応の表が渡る。残りを挙げると、確かめる表が渡り、当たらない所は消さずに並べておく。小さく通すと、直した表になる。合わない所が見つかるたびに、一巡する。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(0 130)">
+<rect x="20" y="16" width="1460" height="448" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750.0" y="50" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">アダプター</text>
+<line x1="20" y1="68" x2="1480" y2="68" stroke="#334155" stroke-width="2"/>
+<circle cx="68" cy="236" r="13" fill="#0f172a"/>
+<path d="M81.0,236 H113.0 M104.0,230 L113.0,236 L104.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M115.0,236 L132.0,219 L149.0,236 L132.0,253 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<path d="M149.0,236 H173.0 M164.0,230 L173.0,236 L164.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="175.0" y="190.0" width="108.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text x="229.0" y="219.9" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">1.</text>
+<text x="229.0" y="238.1" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">両側を書く()</text>
+<text x="229.0" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
+<path d="M283.0,236 H307.0 M298.0,230 L307.0,236 L298.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="309.0" y="204.0" width="70.2" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="344.1" y="230.8" font-size="18" text-anchor="middle" fill="#0f172a">両側の</text>
+<text x="344.1" y="254.2" font-size="18" text-anchor="middle" fill="#0f172a">言葉</text>
+<path d="M379.2,236 H403.2 M394.2,230 L403.2,236 L394.2,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="405.2" y="190.0" width="108.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text x="459.2" y="220.8" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">2.</text>
+<text x="459.2" y="235.1" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">つなぎ目を探す()</text>
+<text x="459.2" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 3</text>
+<path d="M513.2,236 H537.2 M528.2,230 L537.2,236 L528.2,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="539.2" y="204.0" width="70.2" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="574.3" y="230.8" font-size="18" text-anchor="middle" fill="#0f172a">つなぎ</text>
+<text x="574.3" y="254.2" font-size="18" text-anchor="middle" fill="#0f172a">目</text>
+<path d="M609.4,236 H633.4 M624.4,230 L633.4,236 L624.4,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="635.4" y="190.0" width="108.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text x="689.4" y="219.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3.</text>
+<text x="689.4" y="241.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">表を作る()</text>
+<text x="689.4" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
+<path d="M743.4,236 H767.4 M758.4,230 L767.4,236 L758.4,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="769.4" y="204.0" width="70.2" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="804.5" y="230.8" font-size="18" text-anchor="middle" fill="#0f172a">対応の</text>
+<text x="804.5" y="254.2" font-size="18" text-anchor="middle" fill="#0f172a">表</text>
+<path d="M839.6,236 H863.6 M854.6,230 L863.6,236 L854.6,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="865.6" y="190.0" width="108.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text x="919.6" y="220.5" font-size="12" text-anchor="middle" fill="#0f172a" font-weight="bold">4.</text>
+<text x="919.6" y="236.1" font-size="12" text-anchor="middle" fill="#0f172a" font-weight="bold">残りを挙げる()</text>
+<text x="919.6" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
+<path d="M919.6,282.0 V328.0 M913.6,318.0 L919.6,328.0 L925.6,318.0" fill="none" stroke="#334155" stroke-width="2"/><rect x="855.6" y="330.0" width="128.0" height="72" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="919.6" y="358.5" font-size="18" text-anchor="middle" fill="#0f172a">当たらない所</text>
+<text x="919.6" y="376.4" font-size="16" text-anchor="middle" fill="#64748b">消さずに並べて</text>
+<text x="919.6" y="397.2" font-size="16" text-anchor="middle" fill="#64748b">おく</text>
+<path d="M973.6,236 H997.6 M988.6,230 L997.6,236 L988.6,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="999.6" y="204.0" width="70.2" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="1034.7" y="230.8" font-size="18" text-anchor="middle" fill="#0f172a">確かめ</text>
+<text x="1034.7" y="254.2" font-size="18" text-anchor="middle" fill="#0f172a">る表</text>
+<path d="M1069.8,236 H1093.8 M1084.8,230 L1093.8,236 L1084.8,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="1095.8" y="190.0" width="108.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text x="1149.8" y="219.9" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">5.</text>
+<text x="1149.8" y="238.1" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">小さく通す()</text>
+<text x="1149.8" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
+<path d="M1203.8,236 H1227.8 M1218.8,230 L1227.8,236 L1218.8,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="1229.8" y="204.0" width="70.2" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="1264.9" y="230.8" font-size="18" text-anchor="middle" fill="#0f172a">直した</text>
+<text x="1264.9" y="254.2" font-size="18" text-anchor="middle" fill="#0f172a">表</text>
+<path d="M1300.0,236 H1324.0 M1315.0,230 L1324.0,236 L1315.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M1326.0,236 L1343.0,219 L1360.0,236 L1343.0,253 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><text x="1362.0" y="224" font-size="16" fill="#334155">[else]</text>
+<path d="M1360.0,236 H1411.0 M1402.0,230 L1411.0,236 L1402.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<circle cx="1428.0" cy="236" r="15" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="1428.0" cy="236" r="9" fill="#0f172a"/>
+<path d="M1343.0,219 V122 H132.0 V217 M126.0,206 L132.0,217 L138.0,206" fill="none" stroke="#c2410c" stroke-width="2"/><text x="737.5" y="110" font-size="18" text-anchor="middle" fill="#c2410c">[合わない所が見つかるたびに、一巡する]</text>
+</g>
+<g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="750.0" cy="24" r="11"/><path d="M750.0,35 V64 M730.0,46 H770.0 M750.0,64 L735.0,86 M750.0,64 L765.0,86"/></g>
+<text x="750.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">プロジェクトをデザインする人</text>
+<path d="M750.0,120 V144 M744.0,133 L750.0,144 L756.0,133" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<text x="764.0" y="139.0" font-size="15" fill="#0f766e">行う</text>
+</svg>
+<figcaption>五つの手順で、何が次へ渡り、何を脇に残すか（印と章から描いた図）</figcaption>
+</figure>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="なぜ間に一つ置くのか" open><summary><h2 class="sec-h2">なぜ、間に一つ置くのか</h2></summary><div class="secbody">
+
+
+<p>話が通じないとき、まず思いつくのは、言葉をそろえることです。全員が同じ用語を使えば、すれ違いは減りそうに見えます。</p>
+<p>けれども、言葉は、それぞれの仕事に合わせてできています。店の人は「行列」と言い、プログラムを作る人は「処理の件数」と言います。どちらかの言葉に寄せると、寄せた側は、仕事に使ってきた細かな区別を失うかもしれません。定義をそろえても、同じ語が違うものとして受け取られることもあります（「<a href="project-word-misreadings.html">プロジェクトの語は、どこで取り違えられるか</a>」）。</p>
+<p>アダプターの考え方では、両側をそのままにして、間に一つ置きます。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>ソフトウェアのアダプター</th><th>プロジェクトでは</th></tr></thead><tbody>
+<tr><td data-label="ソフトウェアのアダプター">使う側と、使いたいものの口が合わない</td><td data-label="プロジェクトでは">人や分野で、言葉や見方が合わない</td></tr>
+<tr><td data-label="ソフトウェアのアダプター">間に部品を一つ入れる</td><td data-label="プロジェクトでは">間に、対応の表を置く</td></tr>
+<tr><td data-label="ソフトウェアのアダプター">元のものは書き換えない</td><td data-label="プロジェクトでは">相手の言葉や、借りた知識は、そのまま残す</td></tr>
+<tr><td data-label="ソフトウェアのアダプター">決めたとおりに変換される</td><td data-label="プロジェクトでは">人が読んで使う。つながった先の答えは、確かめるまで推測</td></tr>
+</tbody></table></div></div></div>
+
+<p>プロジェクトデザイン論は、プロジェクトの中身だけでなく、進め方そのものの設計も対象にしています（「<a href="theory-frame.html">プロジェクトデザイン論の枠</a>」）。誰と誰を、何でつなぐかを決めることは、進め方の設計の一部です。アダプターは、その設計に使える型の一つです。</p>
+</div></details><details class="sec" id="何が両側をつないでいるのか" open><summary><h2 class="sec-h2">何が、両側をつないでいるのか</h2></summary><div class="secbody">
+
+
+<p><a id="ppa-core"></a>対応の表は、言葉を二つ並べただけでは働きません。左と右を同じ行に置いてよいわけが要ります。そのわけは、二つに分けて考えられます。</p>
+<p><strong>群盲象を評す：同じものを、違う所から見ている。</strong> 一頭の象の、足に触れた人は柱のようだと言い、耳に触れた人は箕のようだと言う話です（「<a href="blind-men-elephant.html">群盲象を評すとは</a>」）。答えが違っても、象は一頭です。店の人とプログラムを作る人が、同じ店の昼の話をしているなら、この形です。</p>
+<p><strong>構造類似：別々のものに、同じ形がある。</strong> コードに積もるものと、心に残るものは、別のものです。それでも、後に回した差が積もり、圧のかかる場面で表に出る、という成り行きは重なって見えます（「<a href="structural-similarity.html">構造類似とは</a>」）。片方の分野の知識を、もう片方で借りたいときは、この形です。</p>
+<p>二つは、つなぎ方も、当たらない所の意味も違います。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>見ること</th><th>群盲象を評す</th><th>構造類似</th></tr></thead><tbody>
+<tr><td data-label="見ること">両側にあるもの</td><td data-label="群盲象を評す">同じ一つのものの、別々の面</td><td data-label="構造類似">別々のもの</td></tr>
+<tr><td data-label="見ること">表の一行をつなぐもの</td><td data-label="群盲象を評す">両側が触れている、同じもの</td><td data-label="構造類似">両側で重なる、つながり方</td></tr>
+<tr><td data-label="見ること">当たらない所が教えること</td><td data-label="群盲象を評す">片方がまだ触れていない面かもしれない</td><td data-label="構造類似">二つのものの違い。写してはいけない所</td></tr>
+<tr><td data-label="見ること">先に確かめること</td><td data-label="群盲象を評す">ほんとうに、同じものの話をしているか</td><td data-label="構造類似">どこまで重なり、どこから違うか</td></tr>
+</tbody></table></div></div></div>
+
+<p>二つは、一緒に働くこともあります。同じ例が、どちらの形にも読めることもあります（「<a href="structural-similarity.html#ss-hard-case">切り分けが難しい例</a>」）。取り違えると、別々のものを同じものだと思い込んだり、同じものの話なのに別々に進めたりしかねません。</p>
+<p>アダプターが両側を書き換えずに済むのも、ここから説明できます。群盲象を評すの形なら、どちらの言葉も一つの面を言っています。構造類似の形なら、どちらも、それぞれのものについての言葉です。どちらの場合も、片方を正しい言葉に決めてもう片方を直す必要はありません。</p>
+</div></details><details class="sec" id="五つの手順" open><summary><h2 class="sec-h2">五つの手順</h2></summary><div class="secbody">
+
+
+<p><a id="ppa-steps"></a>手順を行うのは、プロジェクトをデザインする人です。話がすれ違ったときや、別の分野の知識を借りたいときに使います。</p>
+<h3 id="1-両側を書く--それぞれの言葉のまま">1　両側を書く — それぞれの言葉のまま</h3>
+<p>使う側が求めているものと、渡す側がいま出せるものを、それぞれの言葉のまま書きます。まだ言い換えません。</p>
+<p>確かめる問いは、次の二つです。</p>
+<ul>
+<li>使う側は、何が手に入れば次へ進めるか。</li>
+<li>渡す側は、いま何を、どんな言葉で出しているか。</li>
+</ul>
+<h3 id="2-つなぎ目を探す--同じものか同じ形か">2　つなぎ目を探す — 同じものか、同じ形か</h3>
+<p>両側が同じものの話をしているのか、別々のものに同じ形があるのかを見分けます（「<a href="#ppa-core">何が、両側をつないでいるのか</a>」）。別々のもののときは、見た目や言葉ではなく、つながり方を見比べます。重なりを手がかりに、片方で分かっていることをもう片方へ写す働きは、類推として研究されてきました（「<a href="analogy.html">類推とは</a>」）。</p>
+<p>確かめる問いは、次の三つです。</p>
+<ul>
+<li>両側は、同じ一つのものの話をしているか。</li>
+<li>別々のものなら、両側に、同じ順序や、同じ原因と結果の関係があるか。</li>
+<li>似ているのは名前だけで、関係は違う、ということはないか。</li>
+</ul>
+<p>同じものの話でもなく、重なる形も見つからなければ、ここで止まります。無理に表を作ると、つながったように見えて、食い違いが隠れます。</p>
+<h3 id="3-表を作る--何を何に当てるか">3　表を作る — 何を、何に当てるか</h3>
+<p>片方の言葉を左に、当てる先を右に書きます。一行に一つずつ書き、仮の当てはめであることを残しておきます。</p>
+<p>確かめる問いは、次の二つです。</p>
+<ul>
+<li>一つの言葉が、二つのものに当たっていないか。</li>
+<li>両側の人が見て、それぞれ自分の言葉だと分かるか。</li>
+</ul>
+<h3 id="4-残りを挙げる--当たらない所">4　残りを挙げる — 当たらない所</h3>
+<p>表に入らなかったものを、消さずに並べておきます。当たらない所が一つも見つからないときは、見落としているのかもしれません。</p>
+<p>確かめる問いは、次の二つです。</p>
+<ul>
+<li>片方にだけあって、もう片方に当たるものが無いのは何か。</li>
+<li>それを落としたまま進めると、誰が困るか。</li>
+</ul>
+<h3 id="5-小さく通す--一件だけ試して表を直す">5　小さく通す — 一件だけ試して、表を直す</h3>
+<p>表を使って、一件だけやりとりします。使う側が次へ進めたかを見て、表を直します。</p>
+<p>確かめる問いは、次の二つです。</p>
+<ul>
+<li>渡したものを、使う側は説明なしで使えたか。</li>
+<li>出てきた答えは、実際に起きたことと合っていたか。</li>
+</ul>
+</div></details><details class="sec" id="例--店の行列と作る側の件数" open><summary><h2 class="sec-h2">例 — 店の「行列」と、作る側の「件数」</h2></summary><div class="secbody">
+
+
+<p><a id="ppa-example"></a>五つの手順を、一つの例でたどります。飲食店の店長が、注文の仕組みを作ってほしいと頼む場面です。これは Claude が作った例で、実際の出来事の記録ではありません。</p>
+<p>店長は「昼の行列を短くしたい」と言います。作る人は「どの画面が要りますか」と聞きます。店長は画面のことが分からず、作る人は店の昼を知りません。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>手順</th><th>この例では</th></tr></thead><tbody>
+<tr><td data-label="手順">1　両側を書く</td><td data-label="この例では">店長：昼の行列が短くなること。作る人：注文の画面と、厨房への知らせ</td></tr>
+<tr><td data-label="手順">2　つなぎ目を探す</td><td data-label="この例では">二人は、同じ店の昼の話をしている（群盲象を評す）。店の動きと、これから作る仕組みは別々のものだが、受ける・作る・渡す、の順が重なる（構造類似）</td></tr>
+<tr><td data-label="手順">3　表を作る</td><td data-label="この例では">下の表</td></tr>
+<tr><td data-label="手順">4　残りを挙げる</td><td data-label="この例では">行列を見て帰る客は、注文として記録されない。常連との会話も、仕組みの側に当たるものが無い</td></tr>
+<tr><td data-label="手順">5　小さく通す</td><td data-label="この例では">一日の昼だけ試す。店長が、記録を見て翌日の人の配置を決められたかを見る</td></tr>
+</tbody></table></div></div></div>
+
+<p>3 で作る表は、次のようになります。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>店長の言葉</th><th>作る人の言葉</th></tr></thead><tbody>
+<tr><td data-label="店長の言葉">行列</td><td data-label="作る人の言葉">まだ受けていない注文の数</td></tr>
+<tr><td data-label="店長の言葉">手が足りない</td><td data-label="作る人の言葉">同じ時間に、作れる数より多くの注文が来ている</td></tr>
+<tr><td data-label="店長の言葉">できたよ、と呼ぶ</td><td data-label="作る人の言葉">出来上がりの知らせ</td></tr>
+</tbody></table></div></div></div>
+
+<p>店長は、画面の用語を覚えずに済みます。作る人は、「行列を短くする」を、何を減らすことかに置き換えて考えられます。4 で挙げた「行列を見て帰る客」は、表だけを見ていると落ちます。並んだ人数を店の人が数える、といった別の手立てが要ると分かります。</p>
+</div></details><details class="sec" id="実際にあった例--博物館と採集家" open><summary><h2 class="sec-h2">実際にあった例 — 博物館と採集家</h2></summary><div class="secbody">
+
+
+<p><a id="ppa-museum"></a>20 世紀の初め、カリフォルニア大学バークレー校の脊椎動物学博物館では、生物学者が、素人の採集家に標本を集めてもらっていました。採集家の中には、生物学の理論を知らない人もいました。</p>
+<p>館長のグリネルは、標本の集め方、札の書き方、野外の記録の付け方を細かく決めました。採集家が動物を得たときに書き込む、決まった形の用紙もありました。理論は、そろえていません。それでも、素人が集めた情報は、専門家が分析に使えるものになりました。この事例を調べたスターとグリーズマーは、そろえたのは「何を」「なぜ」でなく「どうやって」だった、と書いています（1989 年、pp.406–407, 411）。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>アダプターの役</th><th>博物館では</th></tr></thead><tbody>
+<tr><td data-label="アダプターの役">使う側</td><td data-label="博物館では">分析に使える情報がほしい生物学者</td></tr>
+<tr><td data-label="アダプターの役">渡す側</td><td data-label="博物館では">野外で動物を捕まえる採集家</td></tr>
+<tr><td data-label="アダプターの役">間に置いたもの</td><td data-label="博物館では">決まった書き方と、記録の用紙</td></tr>
+</tbody></table></div></div></div>
+
+<p>アダプターと違う所もあります。採集家は、書き方を覚える必要がありました。渡す側が、まったく変わらずに済んだわけではありません。二人は、指示を、野外の仕事の邪魔になるほど込み入らせてはならない、とも書いています（p.407）。間に置くものは、渡す側の負担が小さいほど使われやすいのかもしれません。</p>
+<p>やり方をそろえるだけでは足りず、立場の違う人が協働するには、ほかの手立ても要りました（p.408）。二人はそれを境界物と呼んでいます。</p>
+<p>アダプターの役に当てはめたのは、このページの読みです。論文の中身は「<a href="boundary-objects.html">境界物とは</a>」にあります。</p>
+</div></details><details class="sec" id="アダプターでは足りない場面" open><summary><h2 class="sec-h2">アダプターでは足りない場面</h2></summary><div class="secbody">
+
+
+<p><a id="ppa-limits"></a>つながらないわけが、言葉の違いとは限りません。経営学者のカーライルは、組織の中で知識が受け渡される境目を三つに分けました（2004 年、pp.5–7。「<a href="knowledge-boundaries.html">知識の境目とは</a>」）。右の列は、アダプターが使えるかを、このページが当ててみたものです。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>何が違うか</th><th>カーライルの当たり方</th><th>アダプターは使えるか</th></tr></thead><tbody>
+<tr><td data-label="何が違うか">言葉</td><td data-label="カーライルの当たり方">知識を移す</td><td data-label="アダプターは使えるか">使える。言葉の一覧で足りることもある</td></tr>
+<tr><td data-label="何が違うか">意味</td><td data-label="カーライルの当たり方">知識を訳す</td><td data-label="アダプターは使えるか">向いている。対応の表が、訳す手立てになる</td></tr>
+<tr><td data-label="何が違うか">利害</td><td data-label="カーライルの当たり方">知識を作り変える</td><td data-label="アダプターは使えるか">足りない。どちらも、いまの形のままでは進めない</td></tr>
+</tbody></table></div></div></div>
+
+<p>カーライルは、利害が違う境目に、知識を移すやり方で当たると、食い違いと硬直が起きる、としています。表を作る前に、どちらが何を手放すかを話し合うほうがよいのかもしれません。</p>
+<p>おそれが働いているときも、表だけでは届きにくいかもしれません。そのときは、「<a href="loss-first.html">何が失われないかを先に伝える</a>」のほうが先です。</p>
+</div></details><details class="sec" id="このサイトの中の例" open><summary><h2 class="sec-h2">このサイトの中の例</h2></summary><div class="secbody">
+
+
+<p>このサイトには、別の分野の論を、同じ形でつないでいるページがあります。人と人ではなく、知識と知識をつなぐ例です。</p>
+<ul>
+<li><a href="debt-shapes.html">負債の形を、技術・経営・心・理解に当てる</a>：言葉の違う論を、同じ成り行きの表でつなぐ</li>
+<li><a href="fundamental-theorem-of-algebra-analogy.html">代数学の基本定理から、構造の類似を考える</a>：数学の登場人物を、駆動源の問いに仮に当てる。<a href="fundamental-theorem-of-algebra-analogy.html#当たらない所">当たらない所</a>も挙げている</li>
+<li><a href="mintzberg-schools.html">ミンツバーグの学派を、駆動源と創造の流れで見る</a>：外の論を、このサイトの切り口につなぐ</li>
+</ul>
+<p>アダプターと、ほかのパターンが、このサイトのどこにあるかは「<a href="site-design-patterns.html">このサイトで、デザインパターンはどこでどのように使われているか</a>」にあります。</p>
+</div></details><details class="sec" id="段階によってこのやり方はどう読まれるか" open><summary><h2 class="sec-h2">段階によって、このやり方はどう読まれるか</h2></summary><div class="secbody">
+
+
+<p><a id="ppa-stages"></a>つなぐ相手だけでなく、このやり方を読む人も、同じ所に目を留めるとは限りません。発達の段階ごとに、このやり方がどう読まれそうかと、その読みのまま使える所を並べます。段階の呼び名は、読み物「<a href="developmental-stages.html#発達の段階は一般にどう分けられているか" data-source-note="stage-names">自我の発達段階とは</a>」の表によります。右の二列は Claude の推測です。どの段階の読みも、そのまま使えます。</p>
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>どう読みそうか</th>
+<th>その読みで使える所</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段階">衝動（2）</td>
+<td data-label="どう読みそうか">話が通じないもどかしさを、すぐになくしてくれる表として読む</td>
+<td data-label="その読みで使える所">手順 1 は、言い換えを考えずに、自分の言葉と相手の言葉を書くだけで始められる</td>
+</tr>
+<tr>
+<td data-label="段階">自己保護（2/3）</td>
+<td data-label="どう読みそうか">相手の言葉を先に押さえて、こちらの求めを通す手立てとして読む</td>
+<td data-label="その読みで使える所">相手は何が手に入れば次へ進めるか（手順 1 の問い）を、やりとりの前につかんでおく控えとして使える</td>
+</tr>
+<tr>
+<td data-label="段階">順応（3）</td>
+<td data-label="どう読みそうか">みんなの言葉をそろえて、すれ違いをなくす決まりとして読む</td>
+<td data-label="その読みで使える所">表を全員で同じものとして持つと、話が食い違ったときに、誰かを責めるより先に、表を見て確かめられる</td>
+</tr>
+<tr>
+<td data-label="段階">専門家（3/4）</td>
+<td data-label="どう読みそうか">左右の言葉の当て方が正確か、ソフトウェアのアダプターの定義と合っているかで読む</td>
+<td data-label="その読みで使える所">手順 4 の当たらない所を挙げる問いを、表の粗さを確かめる物差しとして使える</td>
+</tr>
+<tr>
+<td data-label="段階">達成者（4）</td>
+<td data-label="どう読みそうか">立場の違う人と、早く確かに成果へ進むための方法として読む</td>
+<td data-label="その読みで使える所">手順 5 の、一件だけ試し、実際に起きたことと合っていたかを見て表を直す進め方を、そのまま仕事の計画に入れられる</td>
+</tr>
+<tr>
+<td data-label="段階">多元（4/5）</td>
+<td data-label="どう読みそうか">どちらの言葉も書き換えない、という所を拾い、両方の見方を等しく大切にするやり方として読む</td>
+<td data-label="その読みで使える所">両側の人が見て自分の言葉だと分かるか（手順 3 の問い）を、表がどちらかに寄っていないかを話し合う材料として使える</td>
+</tr>
+<tr>
+<td data-label="段階">戦略家（5）</td>
+<td data-label="どう読みそうか">対応の表を、言葉だけでなく、利害やおそれも含めた人と人の関わりの一部として読む</td>
+<td data-label="その読みで使える所">三つの境目の表（アダプターでは足りない場面）を、表を置くか、先に話し合うかを見分ける手がかりとして使える</td>
+</tr>
+<tr>
+<td data-label="段階">構成への気づき（5/6）</td>
+<td data-label="どう読みそうか">左右の言葉も、同じものか別々のものかという分け方も、人が引いた切り口として読む</td>
+<td data-label="その読みで使える所">同じ例が、群盲象を評すと構造類似のどちらにも読めるとき、どちらかに決めきらずに、両方の表を並べてみる手がかりとして使える</td>
+</tr>
+<tr>
+<td data-label="段階">ユニティブ（6）</td>
+<td data-label="どう読みそうか">両側を、もともと一つの営みの現れとして受け取り、表は、しばらく間に置かれているものと見る</td>
+<td data-label="その読みで使える所">保持論点の一つ目（表は、いつまで間に置いておくとよいか）を急いで決めずに、両側の言葉が変わっていく様子を見守る見方として使える</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+
+
+<ul>
+<li>対応の表は、いつまで間に置いておくとよいのでしょうか。使い続けるうちに、両側の言葉のほうが変わることはないのでしょうか。</li>
+<li>つなぐ相手が三つ、四つと増えたとき、表を一組ずつ作るのと、共通の言葉を一つ決めるのとでは、どこで向き不向きが分かれるのでしょうか。</li>
+</ul>
+</div></details><details class="sec" id="関連するページ" open><summary><h2 class="sec-h2">関連するページ</h2></summary><div class="secbody">
+
+
+<p>両側をつなぐ二つの見方と、その見方で重なりを写す働きを、それぞれ解説したページです。</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="blind-men-elephant.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">群盲象を評すとは</span><span class="reader-linkcard__sub">一つの対象の別々の所に触れた人たちが、違う答えを持つこと。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/blind-men-elephant.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="structural-similarity.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">構造類似とは</span><span class="reader-linkcard__sub">別々のもののあいだで、部品どうしのつながり方が重なって見えること。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/structural-similarity.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="analogy.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">類推とは</span><span class="reader-linkcard__sub">離れたものの間で関係を重ねる働きを、研究がどう言ってきたか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/analogy.html</span></span>
+</a>
+</div>
+
+</div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+
+
+<p>このページは、pjdhiro の依頼で、Claude が書きました（2026-12-24）。五つの手順、店の例、段階ごとの読まれ方の表は Claude が作ったもので、実際のプロジェクトで試した記録はまだありません。博物館の例と三つの境目は、それぞれの概念ページで原典の本文を確かめたものです。デザインパターンの来歴と書誌は「<a href="design-patterns.html">デザインパターンとは</a>」にあります。文責は Claude です。</p>
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>Star, S. L., &amp; Griesemer, J. R. (1989). <a href="https://doi.org/10.1177/030631289019003001">Institutional Ecology, ‘Translations’ and Boundary Objects</a>. <em>Social Studies of Science</em>, 19(3), 387–420.</li>
+<li>Carlile, P. R. (2004). <a href="https://warwick.ac.uk/fac/soc/wbs/conf/olkc/archive/oklc6/papers/carlile.pdf">The Dynamics of Firm Knowledge and Competitive Advantage: A Framework and Case Example</a>. 学会の発表原稿。</li>
+</ul>
+</details>
+</div></details>
+            </article>
+            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-project-patterns.html">プロジェクトのデザインパターンを見るページ</a><a class="reader-trail__next" rel="next" href="project-pattern-facade.html">次へ：プロジェクトのデザインパターン：ファサード →</a></p></nav>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="method-design.html">プロジェクトの進め方をデザインする</a> ・
+                <a href="design-patterns.html">デザインパターンとは</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

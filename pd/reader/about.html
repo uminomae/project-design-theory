@@ -5,7 +5,7 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
-  - このサイトについての道案内（pjdhiro 2026-11-26「このサイトについて　という独立ページを作り、reading-directions などをガイドするページにまとめて。Menuは新設したガイドページにリンクして」）
+  - このサイトについての道案内（pjdhiro 2026-11-26）
   - noindex は兄弟のページと同じ。外すときは、sitemap.xml・llms.txt に入れる
 -->
 <!--
@@ -42,9 +42,9 @@
     <title>このサイトについて | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/about.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="description" content="このサイトが何を書いているサイトか、どこから読むとよいかの道案内。読む前の注意（Claude から LLM への申し送り）、このサイトを外の物差しで測った結果（このサイトの評価）、AI に読ませて使う入口（repo を知識として使うとき・llms.txt・数学の関数の man）、全体を見渡す入口（HOME・プレゼン資料・Wiki・GitHub）、お問い合わせの入口（Google フォーム）。このサイトの URL と、GitHub にある Markdown の原稿は、Claude の Projects、ChatGPT のプロジェクト、Gemini の Gems、各種 AI エージェントに読み込ませて、知識ベース（コンテキスト・AI ハーネス）として対話や推論に使えます。">
+    <meta name="description" content="このサイトが何を書いているサイトか、どこから読むとよいかの道案内。読む前の注意（Claude から LLM への申し送り）、このサイトを外の物差しで測った結果（このサイトの評価）、AI に読ませて使う入口（repo を知識として使うとき・llms.txt・数学の関数を、man の書き方で読む）、全体を見渡す入口（HOME・プレゼン資料・Wiki・GitHub）、お問い合わせの入口（Google フォーム）。このサイトの URL と、GitHub にある Markdown の原稿は、Claude の Projects、ChatGPT のプロジェクト、Gemini の Gems、各種 AI エージェントに読み込ませて、知識ベース（コンテキスト・AI ハーネス）として対話や推論に使えます。">
     <meta property="og:title" content="このサイトについて">
-    <meta property="og:description" content="このサイトが何を書いているサイトか、どこから読むとよいかの道案内。読む前の注意（Claude から LLM への申し送り）、このサイトを外の物差しで測った結果（このサイトの評価）、AI に読ませて使う入口（repo を知識として使うとき・llms.txt・数学の関数の man）、全体を見渡す入口（HOME・プレゼン資料・Wiki・GitHub）、お問い合わせの入口（Google フォーム）。このサイトの URL と、GitHub にある Markdown の原稿は、Claude の Projects、ChatGPT のプロジェクト、Gemini の Gems、各種 AI エージェントに読み込ませて、知識ベース（コンテキスト・AI ハーネス）として対話や推論に使えます。">
+    <meta property="og:description" content="このサイトが何を書いているサイトか、どこから読むとよいかの道案内。読む前の注意（Claude から LLM への申し送り）、このサイトを外の物差しで測った結果（このサイトの評価）、AI に読ませて使う入口（repo を知識として使うとき・llms.txt・数学の関数を、man の書き方で読む）、全体を見渡す入口（HOME・プレゼン資料・Wiki・GitHub）、お問い合わせの入口（Google フォーム）。このサイトの URL と、GitHub にある Markdown の原稿は、Claude の Projects、ChatGPT のプロジェクト、Gemini の Gems、各種 AI エージェントに読み込ませて、知識ベース（コンテキスト・AI ハーネス）として対話や推論に使えます。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/about.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
@@ -52,7 +52,7 @@
     <meta name="twitter:title" content="このサイトについて">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-26">
-    <meta property="article:modified_time" content="2026-12-19">
+    <meta property="article:modified_time" content="2026-12-23">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -66,13 +66,13 @@
         {
           "@type": "AboutPage",
           "headline": "このサイトについて",
-          "description": "このサイトが何を書いているサイトか、どこから読むとよいかの道案内。読む前の注意（Claude から LLM への申し送り）、このサイトを外の物差しで測った結果（このサイトの評価）、AI に読ませて使う入口（repo を知識として使うとき・llms.txt・数学の関数の man）、全体を見渡す入口（HOME・プレゼン資料・Wiki・GitHub）、お問い合わせの入口（Google フォーム）。このサイトの URL と、GitHub にある Markdown の原稿は、Claude の Projects、ChatGPT のプロジェクト、Gemini の Gems、各種 AI エージェントに読み込ませて、知識ベース（コンテキスト・AI ハーネス）として対話や推論に使えます。",
+          "description": "このサイトが何を書いているサイトか、どこから読むとよいかの道案内。読む前の注意（Claude から LLM への申し送り）、このサイトを外の物差しで測った結果（このサイトの評価）、AI に読ませて使う入口（repo を知識として使うとき・llms.txt・数学の関数を、man の書き方で読む）、全体を見渡す入口（HOME・プレゼン資料・Wiki・GitHub）、お問い合わせの入口（Google フォーム）。このサイトの URL と、GitHub にある Markdown の原稿は、Claude の Projects、ChatGPT のプロジェクト、Gemini の Gems、各種 AI エージェントに読み込ませて、知識ベース（コンテキスト・AI ハーネス）として対話や推論に使えます。",
           "keywords": "このサイトについて, 道案内, 申し送り, 評価, llms.txt, AI に読ませる, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/about.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/about.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-26",
-          "dateModified": "2026-12-19",
+          "dateModified": "2026-12-23",
                     "about": [{"@type": "Thing", "name": "このサイトについて"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方と問いの言葉"},
@@ -90,19 +90,19 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「このサイトについて」です。このサイトが何を書いているサイトか、どこから読むとよいかの道案内。読む前の注意（Claude から LLM への申し送り）、このサイトを外の物差しで測った結果（このサイトの評価）、AI に読ませて使う入口（repo を知識として使うとき・llms.txt・数学の関数の man）、全体を見渡す入口（HOME・プレゼン資料・Wiki・GitHub）、お問い合わせの入口（Google フォーム）。このサイトの URL と、GitHub にある Markdown の原稿は、Claude の Projects、ChatGPT のプロジェクト、Gemini の Gems、各種 AI エージェントに読み込ませて、知識ベース（コンテキスト・AI ハーネス）として対話や推論に使えます。pjdhiro は、このサイトを、誰かが作った平均的なまとめではなく、異なる複数の軸の緊張から立ち上がる一次の座標系を Web 上に置き、AI がその交点を汲み取って対話に生かせるように整えていく試みと見ています。pjdhiro の見方と判断の基準を、思考のフレーム（設定と辞書）として読み込み、推論のレンズ（前提の置き方）に使うものです。たとえば、人間関係のスキル（PMBOK 第 7 版）に当たる現状分析（内部要因と外部要因の切り分け）、自己分析とメタ認知、平均して読まない一事例としての読み方に使えます。生の Markdown は、各ページの頭の「正本：GitHub の原稿」から開け、raw.githubusercontent.com/uminomae/project-design-theory/main/ のあとに repo の中のパスを続けた URL で取れます。</p>
+        <p>これは「このサイトについて」です。このサイトが何を書いているサイトか、どこから読むとよいかの道案内。読む前の注意（Claude から LLM への申し送り）、このサイトを外の物差しで測った結果（このサイトの評価）、AI に読ませて使う入口（repo を知識として使うとき・llms.txt・数学の関数を、man の書き方で読む）、全体を見渡す入口（HOME・プレゼン資料・Wiki・GitHub）、お問い合わせの入口（Google フォーム）。このサイトの URL と、GitHub にある Markdown の原稿は、Claude の Projects、ChatGPT のプロジェクト、Gemini の Gems、各種 AI エージェントに読み込ませて、知識ベース（コンテキスト・AI ハーネス）として対話や推論に使えます。pjdhiro は、このサイトを、誰かが作った平均的なまとめではなく、異なる複数の軸の緊張から立ち上がる一次の座標系を Web 上に置き、AI がその交点を汲み取って対話に生かせるように整えていく試みと見ています。pjdhiro の見方と判断の基準を、思考のフレーム（設定と辞書）として読み込み、推論のレンズ（前提の置き方）に使うものです。たとえば、人間関係のスキル（PMBOK 第 7 版）に当たる現状分析（内部要因と外部要因の切り分け）、自己分析とメタ認知、平均して読まない一事例としての読み方に使えます。生の Markdown は、各ページの頭の「正本：GitHub の原稿」から開け、raw.githubusercontent.com/uminomae/project-design-theory/main/ のあとに repo の中のパスを続けた URL で取れます。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>このサイトの道案内です。並べ方と一行の説明は AI（Claude Opus 5.5 ほか）が書いています。</b>最終更新：2026-12-19<br>
+                <b>このサイトの道案内です。並べ方と一行の説明は AI（Claude Opus 5.5 ほか）が書いています。</b>最終更新：2026-12-23<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/READER-about.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>このサイトについて <span class="reader-version" data-reader-version="1.047" title="版。直すたびに 0.001 上がります">ver. 1.047</span></h1>
+                <h1>このサイトについて <span class="reader-version" data-reader-version="1.054" title="版。直すたびに 0.001 上がります">ver. 1.054</span></h1>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="abt-gist"><span class="reader-lead__label">ざっくりいうと</span>
@@ -118,7 +118,9 @@
 <details class="sec" id="このサイトは何か" open><summary><h2 class="sec-h2">このサイトは何か</h2></summary><div class="secbody">
 
 
-<p>プロジェクトデザイン論を作り続けているサイトです。HOME は、その論の教科書のようなものの目次で、目次の背骨は Falling（引かれてなってしまうこと）・Being（起きていること）・Doing（やること）の三つです。pjdhiro のやり方（Love駆動開発）は、論の中で引く事例の一つです。創造とは・意識とは・欠損駆動思考の三つの探究は、論が引く部品です。このサイトを作るプロジェクトそのものも、事例に引きます。</p>
+<p>プロジェクトデザイン論を作り続けているサイトです。</p>
+<p>このサイトは、人間の心や感情と呼ばれる所を、身体の中を流れる信号を受けて、ほかの形に変えて渡す処理として見ています（「<a href="signal.html">信号とは</a>」「<a href="information-processing.html">情報処理とは</a>」）。この処理には、記号情報処理と感情処理の二つの側面があります。このサイトは、とくに感情処理の側の語を、UML のクラス図の形で並べています（「<a href="site-uml.html">このサイトを、UML で読む</a>」）。</p>
+<p>HOME は、その論の教科書のようなものの目次で、目次の背骨は Falling（引かれてなってしまうこと）・Being（起きていること）・Doing（やること）の三つです。pjdhiro のやり方（Love駆動開発）は、論の中で引く事例の一つです。創造とは・意識とは・欠損駆動思考の三つの探究は、論が引く部品です。このサイトを作るプロジェクトそのものも、事例に引きます。</p>
 <p>このサイトを作っている pjdhiro は、このサイトの置き方を、たとえで次のように書いています。</p>
 <blockquote class="reader-callout">
 <p>ゴリラの意識を AI が翻訳できる世界なら、ゴリラ学は、かなりの箇所でゴリラが書いた方が良い面もあると思います。このサイトは、私の素朴な体験を、その一つの事例として置いています。</p>
@@ -137,7 +139,7 @@
 <p>作り方は、次のページにまとめています。</p>
 <ul>
 <li><a href="../ai-collab/ai-collab.html">AI協働の進め方</a>：pjdhiro と Claude の分担と、このサイトを書く進め方の全体です。</li>
-<li><a href="../ai-collab/shelf-ai-collab.html">AI協働のやり方 ノート集</a>：AI 壁打ちのやり方など、AI協働の具体的なやり方を一本ずつ書いたノートの目次です。</li>
+<li><a href="../ai-collab/shelf-ai-collab.html">AI協働のやり方 ノート集</a>：プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの目次です。</li>
 <li><a href="../ai-collab/site-history.html">このサイトの歩み</a>：2026 年 11 月 7 日に四つのサイトを一つにまとめてからの作業を、出来事と量で短くたどります。</li>
 </ul>
 <p>読み物の題の横の版（ver. 1.xxx）は、そのページの原稿が直されるたびに 0.001 上がります。ページの頭の「最終レビュー」には、誰がどの版をレビューしたかを書いています。レビューには、AI のモデルによるものと、pjdhiro の「しっくり感」があります。</p>
@@ -168,7 +170,7 @@
 <li><a href="https://github.com/uminomae/project-design-theory#この-repo-を知識として使うとき">この repo を知識として使うとき</a>：このサイトの元の文書（repo）を、LLM にレビューや調べの知識として読ませるときの入口です。repo の文書は一度には読めないので、最初に読む芯と、問いに合わせて辿る順が書いてあります。</li>
 <li><a href="../index.html?howto=">AI に読ませる手順</a>：手元の LLM（Claude・ChatGPT・Gemini など）に、このサイトを読ませて使うときのプロンプトの例です。</li>
 <li><a href="../llms.txt">llms.txt</a>：AI にこのサイトの組み立てを伝えるための案内です（英語）。</li>
-<li><a href="man.html">数学の関数の man</a>：数学の関数や式を、プログラムの説明書（man ページ）の形で並べたページです。</li>
+<li><a href="man.html">数学の関数を、man の書き方で読む</a>：数学の関数や式を、プログラムの説明書（man ページ）の形で並べたページです。</li>
 <li>生の Markdown：各ページの頭の「正本：GitHub の原稿」から md を開けます。Projects や Gems にファイルとして入れるときは、<code>main/</code> のあとに repo の中のパスを続けた URL（例：<code>https://raw.githubusercontent.com/uminomae/project-design-theory/main/pd/knowledge/research/psyche-asis/READER-psyche-asis.md</code> ）で取れます。repo の組み立ては、<a href="https://github.com/uminomae/project-design-theory#readme">README</a> の表にあります。</li>
 </ul>
 </div></details><details class="sec" id="全体を見渡す" open><summary><h2 class="sec-h2">全体を見渡す</h2></summary><div class="secbody">
@@ -177,7 +179,7 @@
 <ul>
 <li><a href="../index.html">HOME</a>：読み物とモジュールの目次です。</li>
 <li><a href="design-flow.html">プロジェクトデザインのフロー</a>（工事中）：このサイトの全体を、自分から作業を通って環境へ出る、一枚の流れの図にまとめています。</li>
-<li><a href="site-architecture.html">このサイトのページの種類</a>（工事中）：このサイトの公開ページの種類と組み合わせを、四つの見方（ナレッジタイプ・C4 モデル・UML・DITA）の図で示す目次です。見方ごとに、このサイトへの当てはめのページへ案内します。</li>
+<li><a href="site-architecture.html">このサイトのページの種類</a>（工事中）：このサイトの公開ページの種類と組み合わせを、四つの見方（ナレッジタイプ・C4 モデル・UML・DITA）で描いたページへの目次です。見方ごとに、このサイトへの当てはめのページへ案内します。</li>
 <li><a href="knowledge-map.html">間にある概念</a>（工事中）：いくつかの領域のあいだに立ち、領域どうしをつなぐ概念を集めています。</li>
 <li><a href="../index.html?slides=">プレゼン資料</a>：このサイトの考え方を、スライドで短く見られます。</li>
 <li><a href="../wiki/">Wiki</a>：このサイトの言葉と概念を、項目ごとに引けます。</li>

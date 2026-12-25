@@ -14,7 +14,7 @@ bad="$(printf '%s\n' "$body" | grep -iE '^Co-Authored-By:[[:space:]]*Claude([[:s
   | grep -vE '^Co-Authored-By: Claude (Fable|Opus|Sonnet|Haiku) [0-9]+(\.[0-9]+)*( \([^)]*\))? <[^>]+>[[:space:]]*$')"
 if [ -n "$bad" ]; then
   echo "commit-msg: Co-Authored-By のモデルの名の形が違います：$bad" >&2
-  echo "  Co-Authored-By: Claude <モデル名> <noreply@anthropic.com>（例：Claude Opus 5.5）と書いてください（docs/rules/git.md）。" >&2
+  echo "  Co-Authored-By: Claude <モデル名> <noreply@anthropic.com>（例：Claude Opus 5.6。途中で替わったら、この commit を書いたモデル）と書いてください（docs/rules/git.md）。" >&2
   exit 1
 fi
 exit 0

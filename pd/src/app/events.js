@@ -162,18 +162,15 @@ export function bindAppEvents({ i18n, menuController, modalRouter, slideViewer }
 }
 
 export function bindHomeScroll(setGalleryScrollHidden) {
-    const scrollHint = document.getElementById('scroll-hint');
-    if (!scrollHint) return;
-    let scrollHintHidden;
+    let isScrolled;
     function handleScroll() {
         const shouldHide = window.scrollY > window.innerHeight * 0.15;
 
-        if (shouldHide === scrollHintHidden) {
+        if (shouldHide === isScrolled) {
             return;
         }
 
-        scrollHintHidden = shouldHide;
-        scrollHint.classList.toggle('visible', !shouldHide);
+        isScrolled = shouldHide;
         // scroll の印、右の目次、図版、右下の top を同じ境で切り替える。
         document.body.classList.toggle('is-scrolled', shouldHide);
         setGalleryScrollHidden?.(shouldHide);

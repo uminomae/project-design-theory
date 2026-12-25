@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/theory-frame.html を直接編集しないでください。
+  正本:   knowledge/research/theory-frame/READER-theory-frame.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  プロジェクトデザイン論がどこまでを扱うかの枠を一枚にまとめたページ。対象はプロジェクトの構想・設計・実行と、実行・管理方法の構想・設計。主な射程は営利・非営利の事業で、研究や人生などへは構造の類似を手がかりに広げて考える。領域はコミュニケーション（記号情報処理と感情処理）と環境適応。やることは、行動原理・環境適応・コミュニケーションの三つの枠で見る。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="own-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：プロジェクトデザイン論の枠（対象・射程・領域・行動原理・環境適応・コミュニケーション）">
+    <title>プロジェクトデザイン論の枠 | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/theory-frame.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="プロジェクトデザイン論がどこまでを扱うかの枠を一枚にまとめたページ。対象はプロジェクトの構想・設計・実行と、実行・管理方法の構想・設計。主な射程は営利・非営利の事業で、研究や人生などへは構造の類似を手がかりに広げて考える。領域はコミュニケーション（記号情報処理と感情処理）と環境適応。やることは、行動原理・環境適応・コミュニケーションの三つの枠で見る。">
+    <meta property="og:title" content="プロジェクトデザイン論の枠">
+    <meta property="og:description" content="プロジェクトデザイン論がどこまでを扱うかの枠を一枚にまとめたページ。対象はプロジェクトの構想・設計・実行と、実行・管理方法の構想・設計。主な射程は営利・非営利の事業で、研究や人生などへは構造の類似を手がかりに広げて考える。領域はコミュニケーション（記号情報処理と感情処理）と環境適応。やることは、行動原理・環境適応・コミュニケーションの三つの枠で見る。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/theory-frame.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="プロジェクトデザイン論の枠">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-20">
+    <meta property="article:modified_time" content="2026-12-24">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "プロジェクトデザイン論の枠",
+          "description": "プロジェクトデザイン論がどこまでを扱うかの枠を一枚にまとめたページ。対象はプロジェクトの構想・設計・実行と、実行・管理方法の構想・設計。主な射程は営利・非営利の事業で、研究や人生などへは構造の類似を手がかりに広げて考える。領域はコミュニケーション（記号情報処理と感情処理）と環境適応。やることは、行動原理・環境適応・コミュニケーションの三つの枠で見る。",
+          "keywords": "プロジェクトデザイン, 対象, 射程, 領域, 行動原理, 環境適応, コミュニケーション, 感情処理, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/theory-frame.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/theory-frame.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-20",
+          "dateModified": "2026-12-24",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "プロジェクトデザイン"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「プロジェクトデザイン論の枠」のページです（工事中）。プロジェクトデザイン論がどこまでを扱うかの枠を一枚にまとめたページ。対象はプロジェクトの構想・設計・実行と、実行・管理方法の構想・設計。主な射程は営利・非営利の事業で、研究や人生などへは構造の類似を手がかりに広げて考える。領域はコミュニケーション（記号情報処理と感情処理）と環境適応。やることは、行動原理・環境適応・コミュニケーションの三つの枠で見る。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/theory-frame/READER-theory-frame.md">GitHub の原稿</a><br>
+                注記：まだ途中のページです。
+            </div>
+            <header class="reader-hero">
+                <h1>プロジェクトデザイン論の枠 <span class="reader-version" data-reader-version="1.007" title="版。直すたびに 0.001 上がります">ver. 1.007</span></h1>
+                <p class="reader-subtitle">対象・射程・領域と、やることを見る三つの枠</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="fr-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が、プロジェクトデザイン論がどこまでを扱うかの枠を、一枚にまとめています。</p>
+<p>問い：プロジェクトデザイン論は、何を対象に、どこまでを、どんな枠で見るのでしょうか。</p>
+<p>今のところの答え：プロジェクトの構想・設計・実行と、実行・管理方法の構想・設計を対象に、主に営利・非営利の事業を、行動原理・環境適応・コミュニケーションの三つの枠で見ます。</p>
+<p>骨格：対象・射程・領域の枠を先に置き、そのあとに、やることを見る三つの枠を置きます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>プロジェクトデザイン論は、何を対象にし、どこまでを射程にし、どの領域を見るのでしょうか。やることは、どんな枠で見るのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>対象は、プロジェクトの構想・設計・実行と、実行・管理方法の構想・設計です。主な射程は営利・非営利の事業で、研究や人生のような営み一般へは、構造の類似を手がかりに広げて考えます。領域は、コミュニケーションと環境適応です。</p>
+<p>やることは、行動原理・環境適応・コミュニケーションの三つで見ます。</p>
+</div>
+
+<details id="fig-theory-frame-definition-props" data-peek hidden><summary>プロジェクトデザイン論のクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
+<li>クラス：「プロジェクトデザイン論」</li>
+<li>性質（属性）：「対象」「射程」「領域」「行動原理」「環境適応」「コミュニケーション」</li>
+<li>制約：「営み一般へ広げて考えることを、論証と読まない」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>プロジェクトデザイン論のクラス図</b> <a class="info-i" href="#fig-theory-frame-definition-props" aria-label="プロジェクトデザイン論のクラス図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-theory-frame-definition" data-zoom data-zoom-title="プロジェクトデザイン論のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="プロジェクトデザイン論のクラス。性質は、対象（プロジェクトと、その実行・管理方法）・射程（主に営利・非営利の事業）・領域（コミュニケーションと環境適応）・行動原理（受容れる・バランス・常に適応）・環境適応（焦点は非物質的条件）・コミュニケーション（記号情報処理と感情処理）。制約は、営み一般へ広げて考えることを、論証と読まない。">
+<rect width="1200" height="680" fill="#ffffff"/>
+<rect x="372.9" y="110" width="454.2" height="414" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">プロジェクトデザイン論</text>
+<rect x="372.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="447.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="447.9" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="447.9,70 447.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M439.9,94.0 L447.9,110 L455.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="457.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="372.9" y1="178" x2="827.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#対象" aria-label="性質「対象」の章へ"><title>性質「対象」の章へ</title>
+<rect class="uml-link__hit" x="378.9" y="185" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="390.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">対象 = プロジェクトと、その実行・管理方法</text>
+</a>
+<a class="uml-link" href="#射程" aria-label="性質「射程」の章へ"><title>性質「射程」の章へ</title>
+<rect class="uml-link__hit" x="378.9" y="241" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="390.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">射程 = 主に営利・非営利の事業</text>
+</a>
+<a class="uml-link" href="#領域" aria-label="性質「領域」の章へ"><title>性質「領域」の章へ</title>
+<rect class="uml-link__hit" x="378.9" y="297" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="390.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">領域 = コミュニケーションと環境適応</text>
+</a>
+<a class="uml-link" href="#行動原理" aria-label="性質「行動原理」の章へ"><title>性質「行動原理」の章へ</title>
+<rect class="uml-link__hit" x="378.9" y="353" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="390.9" y="387" font-size="19" text-anchor="start" fill="#0f172a">行動原理 = 受容れる・バランス・常に適応</text>
+</a>
+<a class="uml-link" href="#環境適応" aria-label="性質「環境適応」の章へ"><title>性質「環境適応」の章へ</title>
+<rect class="uml-link__hit" x="378.9" y="409" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="390.9" y="443" font-size="19" text-anchor="start" fill="#0f172a">環境適応 = 焦点は非物質的条件</text>
+</a>
+<a class="uml-link" href="#コミュニケーション" aria-label="性質「コミュニケーション」の章へ"><title>性質「コミュニケーション」の章へ</title>
+<rect class="uml-link__hit" x="378.9" y="465" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="390.9" y="499" font-size="19" text-anchor="start" fill="#0f172a">コミュニケーション = 記号情報処理と感情処理</text>
+</a>
+<path class="uml-link__edge" d="M20 604H1168L1180 616V660H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1168 604V616H1180" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="638" font-size="17" text-anchor="start" fill="#0f172a">{営み一般へ広げて考えることを、論証と読まない}</text>
+<polyline points="827.1,504 1192,504 1192,632.0 1180,632.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>プロジェクトデザイン論を一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
+
+<p>この枠の中の動きは、<a href="../index.html">HOME</a> の「プロジェクトデザインのフロー」の図にまとめています。プロジェクトデザインの一旦の定義と、その説明に要る語は、「<a href="susumekata.html">プロジェクトデザイン概論</a>」にあります。</p>
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="対象射程領域" open><summary><h2 class="sec-h2">対象・射程・領域</h2></summary><div class="secbody">
+
+
+<p><a id="fr-scope"></a></p>
+<h3 id="対象">対象</h3>
+<ul>
+<li>プロジェクトの構想・設計・実行</li>
+<li>実行・管理方法の構想・設計</li>
+</ul>
+<h3 id="射程">射程</h3>
+<p>営利・非営利の事業を主たる適用対象とします（論証の射程）。研究、人生など、主体が目的を持って行為する営み一般へは、構造の類似を手がかりに広げて考えます（論証ではなく試み）。</p>
+<h3 id="領域">領域</h3>
+<p>コミュニケーション（記号情報処理＋感情処理）と環境適応（経営学など）</p>
+</div></details><details class="sec" id="やることを見る枠" open><summary><h2 class="sec-h2">やることを見る枠</h2></summary><div class="secbody">
+
+
+<p><a id="fr-doing"></a></p>
+<h3 id="行動原理">行動原理</h3>
+<ul>
+<li>多様な価値観を受容れる</li>
+<li>バランスを達成する</li>
+<li>状況に常に適応する</li>
+</ul>
+<h3 id="環境適応">環境適応</h3>
+<p>「PMBOK 第 7 版」などに基づいて、物質的条件を整理します。このサイトでは、非物質的条件へ焦点を当てます。</p>
+<h3 id="コミュニケーション">コミュニケーション</h3>
+<p>記号情報処理と感情処理。心の反応を通じて感じ取る感情の側面を中心に扱います。</p>
+</div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+
+
+<p>このページは、HOME の二組の白いカード（「プロジェクトデザインとは」の章の対象・射程・領域と、「やること - Doing」の章の行動原理・環境適応・コミュニケーション）を移したものです（2026-12-20）。そのあと、狭い意味の情報処理を、記号情報処理と言い直しました。ページの並べ方は Claude がしたもので、文責は Claude です。</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="susumekata.html">プロジェクトデザイン概論</a> ・
+                <a href="design-flow.html">プロジェクトデザインのフロー</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

@@ -24,6 +24,7 @@ function setButtonState(mode) {
         button.classList.toggle('active', isActive);
         button.setAttribute('aria-pressed', isActive ? 'true' : 'false');
     });
+    syncSiteBarTheme();
 }
 
 const MODULE_MAP = {
@@ -42,6 +43,17 @@ export function prefersReducedMotion() {
     return typeof window.matchMedia === 'function' && window.matchMedia(REDUCED_MOTION_QUERY).matches;
 }
 
+// 暗い背景のときだけ、右上の頭の部品も暗い色にする（動かない背景は明るいので、明るい色のまま）
+function syncSiteBarTheme() {
+    const root = document.documentElement;
+    const isDark = root.dataset.asGraphic === 'mirareru' && !root.classList.contains(STATIC_BACKGROUND_CLASS);
+    if (isDark) {
+        root.dataset.siteBarTheme = 'dark';
+    } else {
+        delete root.dataset.siteBarTheme;
+    }
+}
+
 function setStaticBackground(reason) {
     const root = document.documentElement;
     root.classList.toggle(STATIC_BACKGROUND_CLASS, Boolean(reason));
@@ -50,6 +62,7 @@ function setStaticBackground(reason) {
     } else {
         delete root.dataset.bgStatic;
     }
+    syncSiteBarTheme();
 }
 
 function cleanupActiveModule() {

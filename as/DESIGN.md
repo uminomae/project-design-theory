@@ -1,4 +1,6 @@
-# awareness-space — DESIGN.md
+# 意識とは（`as/`）— DESIGN.md
+
+> 2026-12-22：トップの本文の形は `pd/` の読み物にそろえた。形は `pd/src/styles/spaces-reading.css` の `.reading-article--pd`、頭の部品・右下の top・下の scroll は `pd/docs/DESIGN-RULES.md` §15・§17a の共通の部品。`as/` が決めるのは色だけで、背景ごとに変数を替える（明るい「風神雷神」は `shell-content.css` の `--reading-*` と `awareness.css` の `body.awareness-page`、暗い「観られる者」は `awareness.css` の `html[data-as-graphic="mirareru"]`）。新しい部品を足すときは、先に `pd/docs/DESIGN-RULES.md` §16 の表を見る。下の 1〜9 は移す前の値の記録で、食い違うときはこの段が勝つ。
 
 > Self-contained design system entrypoint for Claude Design ingestion.
 > Source of truth: `src/styles/tokens.css`. Programmatic version: `src/styles/tokens.json`.
@@ -76,6 +78,7 @@ Z-index は `--as-z-*` semantic tokens に集約 (cs/as/ks 命名同型):
 content (1, 2) → raised (5) → ui-low (10) → ui-mid (15-21)
 → ui-high (58) → topbar (60) → about-overlay (72) → hud (100)
 → dev-overlay (1001) → dev-panel (1200) → slides (1500-1510)
+→ modal-top (100002)
 ```
 
 Shadow:

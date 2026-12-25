@@ -142,6 +142,7 @@
   <link rel="stylesheet" href="../src/styles/site-bar-shell.css" data-site-bar-style="site-bar-shell">
   <link rel="stylesheet" href="../src/styles/site-bar.css" data-site-bar-style="site-bar">
   <script type="module" src="../src/site-bar.js"></script>
+<link rel="stylesheet" href="../src/styles/uml-figure.css">
 </head>
 <body>
   <nav class="cs-top" aria-label="ページの移動">
@@ -153,7 +154,7 @@
     <article class="reading-article">
       <div class="reading-body" data-reading-lang="ja" lang="ja">
         <div class="draft-banner">
-          <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-18<br>
+          <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
           最終レビュー：まだ受けていません。<br>
           状態：<b>随時更新中（ベータ版）</b>です。<br>
           正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/ks/connection-stability.html">GitHub の原稿</a>
@@ -165,6 +166,7 @@
         </header>
 
         <section class="reading-chapter" id="cs-origin">
+<!--UML:class つながりの安定-->
           <h2 class="reading-chapter-title">この問いが出てきたところ<span class="reading-chapter-sub"> — 欠けは、何からのずれとして感じられるのか</span></h2>
           <p>欠損駆動思考は、人が「何かが欠けている」と感じるところを見ています。欠けを感じるなら、何かと比べてずれている、ということになります。では、何と比べているのでしょうか。</p>
           <p>この問いに、pjdhiro は自分の内側を観ていった経験から、一つの見立てを置いています。その経験は、メタ認知の先で感じたものです。メタ認知は、自分の感情や考えを、対象として観ることです。pjdhiro は、これを、自分を分けていく作業だと見ています。感情を観て、考えを観て、そうして分けていくと、最後に観ている私が残ります。その私も観ようとすると、観る私と観られる私が、分けられなくなります。そこで感じたものを、pjdhiro は次のように書いています。</p>
@@ -178,14 +180,16 @@
             <summary>詳しく — この像が出てきた流れ</summary>
             <p>自分を分けていく作業と、その先で感じたものの流れは、Love駆動開発の読み物に、pjdhiro の言葉で書かれています。ワームホールは、物理で、離れた二つの場所をつなぐ橋として考えられているもので、ここではたとえです。</p>
             <ul class="reading-links">
-              <li><a href="../reader/love-driven-dev.html#ldd-center">Love駆動開発と呼びたいもの — 見えない中心を、自分を分けて見る</a></li>
-              <li><a href="../reader/love-driven-dev.html#ldd-love-umbilical">Love駆動開発と呼びたいもの — 確かめずにつながっている安定</a></li>
+              <li><a href="../reader/gravity-love.html#gl-stable">愛は、重力に似ていないか — 先が見えないのに、安定する</a></li>
+              <li><a href="../reader/ldd-love.html#ldd-love-umbilical">Love駆動開発：Love と呼びたいもの — 確かめずにつながっている安定</a></li>
             </ul>
           </details>
         </section>
 
         <section class="reading-chapter" id="cs-scales">
           <h2 class="reading-chapter-title">二つの時間の尺度を、分けて読む<span class="reading-chapter-sub"> — 脳と体の微細な瞬間と、認知できる大きな時間</span></h2>
+<!--UML:attr 時間の尺度 | 脳と体の微細な瞬間と、認知できる大きな時間-->
+<!--UML:constraint 二つの時間の尺度を、一つの器に混ぜない-->
           <p>つながりの安定を扱う論は、二つの時間の尺度に分かれます。一つは、脳と体の微細な瞬間です。1 秒に満たない心拍の合いや、意識に上らない速さの反応を測ります。もう一つは、認知できる大きな時間です。発達や関係や人生のあいだに育ち、本人が感じとして語れるものを書きます。</p>
           <p>二つは、同じ「つながり」の語で書かれても、見ているものが違います。このページは、二つを一つの器に混ぜず、段ごとに分けて書きます。一つの論が両方を書いているときも、分けて書きます。</p>
           <details class="reading-details">
@@ -196,6 +200,8 @@
 
         <section class="reading-chapter" id="cs-tiers">
           <h2 class="reading-chapter-title">つながりの先で、九つの段に並べる<span class="reading-chapter-sub"> — 触れている体から、名の無い先まで</span></h2>
+<!--UML:attr つながりの先 | 触れている体のような具体の先から、名の無い先まで-->
+<!--UML:genset つながりの先 | 触れている体・目の前にいる特定の相手・いないが名指せる相手・包む環境としての母・集団と社会・まわりの環境・自然と生きもの・外界の全体・名の無い先-->
           <p>集めた論を横に並べて見たあと、pjdhiro はこう言いました。</p>
           <p class="reading-quote"><strong>pjdhiro の見方：</strong>みんな群盲象を評しているのかもしれない。</p>
           <p>群盲象は、目の見えない人たちが象のそれぞれ違うところを触り、象とは何かを言い合うたとえです。どの論も、つながりの安定の一面を触っているのかもしれません。そこで、論を、つながりの先（何とつながっているか）で分け、具体の先から、名を当てにくい先へと並べました。上ほど、触れて測れる具体の先です。下ほど、名を当てにくい先です。段の分け方と並びは、このページがしたもので、原典の著者たちの分け方ではありません。</p>
@@ -213,6 +219,89 @@
               <tr><td data-label="段">9</td><td data-label="つながりの先">名の無い先（あとから名が付く先）</td><td data-label="ここに並べた論">絶対依存の感情（Schleiermacher）・象徴的な人物（Mikulincer と Shaver）・気づかない聖なる語（Inzlicht と Tullett）</td></tr>
             </tbody>
           </table>
+<!--FIGURE:connection-stability-definition-->
+<figure class="uml-figure" id="fig-connection-stability-definition" data-zoom data-zoom-title="つながりの安定のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="つながりの安定のクラス。性質は、時間の尺度（脳と体の微細な瞬間と、認知できる大きな時間）とつながりの先。下位の組「つながりの先」は、触れている体から名の無い先まで九つ。制約は、二つの時間の尺度を、一つの器に混ぜない。">
+<!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
+<rect width="1200" height="760" fill="#ffffff"/>
+<rect x="300.0" y="110" width="600" height="214" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">つながりの安定</text>
+<rect x="300.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="375.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="375.0" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="375.0,70 375.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M367.0,94.0 L375.0,110 L383.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="385.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="300.0" y1="178" x2="900.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#cs-scales" aria-label="性質「時間の尺度」の章へ"><title>性質「時間の尺度」の章へ</title>
+<rect class="uml-link__hit" x="306.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="318.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">時間の尺度 = 脳と体の微細な瞬間と、認知できる大きな時間</text>
+</a>
+<a class="uml-link" href="#cs-tiers" aria-label="性質「つながりの先」の章へ"><title>性質「つながりの先」の章へ</title>
+<rect class="uml-link__hit" x="306.0" y="241" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="318.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">つながりの先 = 触れている体のような具体の先から、</text>
+<text class="uml-link__name" x="318.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">名の無い先まで</text>
+</a>
+<polyline points="600,360 600.0,340.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M600,324 L608.0,340.0 L592.0,340.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="612" y="352" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} つながりの先</text>
+<line x1="12" y1="360" x2="1035.0" y2="360" stroke="#6d28d9" stroke-width="2"/>
+<line x1="165.0" y1="360" x2="165.0" y2="394" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#cs-tiers" aria-label="「触れている体」の章へ"><title>「触れている体」の章へ</title>
+<rect x="35.0" y="394" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="165.0" y="429" font-size="17" text-anchor="middle" fill="#0f172a">触れている体</text>
+</a>
+<line x1="455.0" y1="360" x2="455.0" y2="394" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#cs-tiers" aria-label="「目の前にいる特定の相手」の章へ"><title>「目の前にいる特定の相手」の章へ</title>
+<rect x="325.0" y="394" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="455.0" y="429" font-size="17" text-anchor="middle" fill="#0f172a">目の前にいる特定の相手</text>
+</a>
+<line x1="745.0" y1="360" x2="745.0" y2="394" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#cs-tiers" aria-label="「いないが名指せる相手」の章へ"><title>「いないが名指せる相手」の章へ</title>
+<rect x="615.0" y="394" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="745.0" y="429" font-size="17" text-anchor="middle" fill="#0f172a">いないが名指せる相手</text>
+</a>
+<line x1="1035.0" y1="360" x2="1035.0" y2="394" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#cs-tiers" aria-label="「包む環境としての母」の章へ"><title>「包む環境としての母」の章へ</title>
+<rect x="905.0" y="394" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1035.0" y="429" font-size="17" text-anchor="middle" fill="#0f172a">包む環境としての母</text>
+</a>
+<line x1="12" y1="460" x2="1035.0" y2="460" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="360" x2="12" y2="460" stroke="#6d28d9" stroke-width="2"/>
+<line x1="165.0" y1="460" x2="165.0" y2="494" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#cs-tiers" aria-label="「集団と社会」の章へ"><title>「集団と社会」の章へ</title>
+<rect x="35.0" y="494" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="165.0" y="529" font-size="17" text-anchor="middle" fill="#0f172a">集団と社会</text>
+</a>
+<line x1="455.0" y1="460" x2="455.0" y2="494" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#cs-tiers" aria-label="「まわりの環境」の章へ"><title>「まわりの環境」の章へ</title>
+<rect x="325.0" y="494" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="455.0" y="529" font-size="17" text-anchor="middle" fill="#0f172a">まわりの環境</text>
+</a>
+<line x1="745.0" y1="460" x2="745.0" y2="494" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#cs-tiers" aria-label="「自然と生きもの」の章へ"><title>「自然と生きもの」の章へ</title>
+<rect x="615.0" y="494" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="745.0" y="529" font-size="17" text-anchor="middle" fill="#0f172a">自然と生きもの</text>
+</a>
+<line x1="1035.0" y1="460" x2="1035.0" y2="494" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#cs-tiers" aria-label="「外界の全体」の章へ"><title>「外界の全体」の章へ</title>
+<rect x="905.0" y="494" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1035.0" y="529" font-size="17" text-anchor="middle" fill="#0f172a">外界の全体</text>
+</a>
+<line x1="12" y1="560" x2="600.0" y2="560" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="360" x2="12" y2="560" stroke="#6d28d9" stroke-width="2"/>
+<line x1="600.0" y1="560" x2="600.0" y2="594" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#cs-tiers" aria-label="「名の無い先」の章へ"><title>「名の無い先」の章へ</title>
+<rect x="470.0" y="594" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="600.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">名の無い先</text>
+</a>
+<path class="uml-link__edge" d="M20 684H1168L1180 696V740H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1168 684V696H1180" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="718" font-size="17" text-anchor="start" fill="#0f172a">{二つの時間の尺度を、一つの器に混ぜない}</text>
+<polyline points="900.0,304 1192,304 1192,712.0 1180,712.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>つながりの安定を一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
+<details class="uml-figure-props"><summary>つながりの安定のクラス図のプロパティ</summary><ul><li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li><li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li><li>クラス：「つながりの安定」</li><li>性質（属性）：「時間の尺度」「つながりの先」</li><li>制約：「二つの時間の尺度を、一つの器に混ぜない」</li><li>下位の組（つながりの先）：「触れている体」「目の前にいる特定の相手」「いないが名指せる相手」「包む環境としての母」「集団と社会」「まわりの環境」「自然と生きもの」「外界の全体」「名の無い先」</li><li>読み取り元：ページに置いた class の印</li><li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li></ul></details>
+<!--/FIGURE-->
+
           <details class="reading-details">
             <summary>詳しく — 並べた論の範囲</summary>
             <p>この表に並べたのは、原典の本文を読んで確かめられた論だけです。集めた論はほかにもあり、段 4 に置ける論もほかにありました。ほかの論の本文が読めれば、どの段にも書き足します。</p>
@@ -427,5 +516,6 @@
     </article>
   </main>
   <script type="module" src="../src/page-top.js"></script>
+<script src="../src/reader-peek.js" data-peek-mode="remote" defer></script>
 </body>
 </html>

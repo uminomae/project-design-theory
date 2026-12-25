@@ -1,5 +1,5 @@
 ---
-title: What shape does creation take? — from What I Want to Call Love-Driven Development β
+title: Love-Driven Development: What shape does creation take?
 issue: 付箋帳 i20261212192438z2i
 status: chapter of Part 2 of the English Love-Driven Development page, moved without changing its content because the page was too long to load (2026-12-13)
 date: 2026-12-13
@@ -166,7 +166,7 @@ Picture a single electron as a small, independent ball on its own, and you stumb
 
 <!--REF:Physics and the history of science-->
 
-Sources: [Dirac (1927)](https://doi.org/10.1098/rspa.1927.0039) "The Quantum Theory of the Emission and Absorption of Radiation", *Proc. R. Soc. A* 114:243 (full text checked against [the Wayback Machine record of the publisher Royal Society's PDF](https://web.archive.org/web/20210921014432/https://royalsocietypublishing.org/doi/pdf/10.1098/rspa.1927.0039) (21 September 2021); pp.243–245).
+Sources: [Dirac (1927)](https://doi.org/10.1098/rspa.1927.0039) "The Quantum Theory of the Emission and Absorption of Radiation", *Proc. R. Soc. A* 114:243 (full text checked against [the Wayback Machine record of the publisher Royal Society's PDF](https://web.archive.org/web/20210704205510/https://royalsocietypublishing.org/doi/pdf/10.1098/rspa.1927.0039) (4 July 2021); pp.243–245).
 
 </details>
 

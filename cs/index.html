@@ -141,6 +141,7 @@
   <link rel="stylesheet" href="./src/styles/startup-errors.css">
   <link rel="stylesheet" href="./src/styles/shell.css">
   <link rel="stylesheet" href="../src/styles/page-top.css">
+  <link rel="stylesheet" href="../src/styles/scroll-hint.css">
   <link rel="stylesheet" href="../src/styles/link-mark.css">
   <link rel="stylesheet" href="./src/styles/topbar.css">
   <link rel="stylesheet" href="./src/styles/articles.css">
@@ -226,9 +227,9 @@
       </div>
     </div>
 
-    <div id="scroll-hint">
+    <div id="scroll-hint" class="scroll-hint" aria-hidden="true">
       <span>scroll</span>
-      <div class="arrow">▾</div>
+      <div class="scroll-hint__arrow">&#9662;</div>
     </div>
 
     <div class="container">
@@ -241,6 +242,8 @@
       <p class="cs-intro-body" data-i18n="introBody">数学から伝統知まで、30 の分野の論を原典で読み、何と何が対立し、どうぶつかり、どう包まれ、何が残ったかを並べています。多くの論が、対立やぶつかり合いを経て新しい形が生まれる過程を書いていました。新しい形に至らずに終わる形（片方が勝つ・固まる・消える）も、同じ論の中に書かれていました。どの論も一面で、並べていくと、五つの段（場・波・縁・渦・束）の形が少しずつ見えてきます。</p>
       <p class="cs-intro-body"><span data-i18n="introReaderBefore">読み物「</span><a href="../reader/love-driven-dev.html" data-i18n="introReaderLink">Love駆動開発と呼びたいもの</a><span data-i18n="introReaderAfter">」は、この五段階の図を使っています。</span></p>
       <p class="cs-intro-body"><span data-i18n="introDriversBefore">五段階の次に、創造は何に動かされて起きるのかを、読み物「</span><a href="./reader/creative-drivers.html" data-i18n="introDriversLink">創造の駆動源は何？</a><span data-i18n="introDriversMiddle">」で見ています。創造的思考という言葉の定義は、「</span><a href="../reader/creative-thinking.html" data-i18n="introThinkingLink">創造的思考とは</a><span data-i18n="introDriversAfter">」で見ています。どちらも工事中です。</span></p>
+      <!-- 創造の語の三つの読み方への案内（一般の定義・このサイトの定義・二つをつなぐページ。#288） -->
+      <p class="cs-intro-body"><span data-i18n="introDefinitionBefore">「創造」の語は、一般の意味と、このサイトの意味とで、指す範囲が違います。一般にどう言われてきたかは「</span><a href="../reader/creation-definition.html" data-i18n="introDefinitionLink">創造の定義</a><span data-i18n="introDefinitionMiddle">」、このサイトの定義は「</span><a href="./reader/five-stages.html" data-i18n="introFiveStagesLink" data-i18n-attr-href="introFiveStagesHref">創造の5段階 — 現在の定義</a><span data-i18n="introFiveStagesAfter">」、どの創造の話かを名前で読み分けるのは「</span><a href="../reader/creation-definition-five-stages.html" data-i18n="introAdapterLink">創造の定義と創造の5段階を、名前で読み分ける</a><span data-i18n="introAdapterAfter">」です。一つ目と三つ目は工事中です。</span></p>
     </section>
 
     <section id="model-section" aria-labelledby="model-section-heading">

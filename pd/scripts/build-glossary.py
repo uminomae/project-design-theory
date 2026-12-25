@@ -33,6 +33,8 @@ def definition(s: str, name: str) -> "str | None":
     m = re.search(r'<span class="reader-lead__label">一旦の定義[^<]*</span>(.*?)</p>', s, re.S)
     if not m:
         c = re.search(r'<details class="sec" id="([^"]+)"[^>]*><summary><h2 class="sec-h2">([^<]*一旦[^<]*定義[^<]*)</h2>', s)
+        if c and re.sub(r"<[^>]+>|\s+", "", s[c.end():c.end() + 400]).startswith("🚧"):
+            return None  # 章はあるが、定義はまだ置いていない
         if c:
             return f"一旦の定義は、章「[{c.group(2)}]({name}#{c.group(1)})」にあります。"
         return None

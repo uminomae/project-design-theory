@@ -4,22 +4,14 @@
   "about": [
     "段階ごとの原典の記述（items）と、言葉ごとの受け取られ方の推測（readings・words）の元。サイトの組み立て（pd/scripts/build-reader-lp.py）の中で、pd/scripts/stage_table_markup.py が正本 md の印を表や箇条に置き換える（#236）。組んだ写しは mind-state-words/rendered/<名前>.md に置き、ページの最終更新の日付はその写しの履歴から取る。",
     "items は原典の記述。一つの記述を一つの項目にし、出典（source）・頁（page）・原典の見出し（heading。無いものは null）を持つ。aspect は記述の面で、名と並びは stage_table_markup.py の ASPECTS（other 自分と他人・emotion 感情・time 先の時間・rules 規則や正しさ・control 統制と不確かさ・fear 不安・おそれ・defense 防衛・org 組織）。ja は表に出す文で、段階の特徴にも根拠の列にも、この文がそのまま出る。en は英語の表が使う項目だけが持つ。同じ文を二つの面に重ねて置かない（2026-12-05）。",
-    "features は段階の特徴。items を段階ごとに、面ごとの箇条で全部並べる（文を持たない。表にしない）。本文に置くのは、まとめのページ（pd/reader/mind-state-words.html。正本 md の <!--STAGE-FEATURES-->・#stage-features）の一か所だけで、ほかのページからは小窓で呼ぶ。",
+    "features は段階の特徴。items を段階ごとに、面ごとの箇条で全部並べる（文を持たない。表にしない）。本文に置くのは、段階の記述のページ（pd/reader/stage-descriptions.html。正本 md の <!--STAGE-FEATURES-->・#stage-features）の一か所だけで、ほかのページからは小窓で呼ぶ。",
     "words は言葉ごとの表。「段階 | 根拠にした原典の記述 | 受け取られ方（推測）」の三列で、行ごとに根拠と推測を一対にする。正本 md の <!--WORD-TABLE:id--> に表を流し込み、特記事項（notes）はすぐ下の畳みに置く。出る先は page のページ（構想とは・概論・理解負債とは・共感とは・心理的安全性とは〔日英〕・感情とは）。日本語の表は、まとめのページ（<!--MIND-STATE-SUMMARY-->）にも言葉ごとの畳みで並ぶ。basis_ref のある表は、根拠を別の表の同じ行に任せて二列にする（2026-12-05・pjdhiro）。",
     "readings は推測（Claude）。text は推測の文だけを書く。basis は結んだ記述の id（items）だけを持ち、根拠の列の文は、その記述の ja・en から組む。根拠に選ぶ面は言葉ごとに自由で、面の名は ASPECTS から付く。",
-    "tables は、推測の無い段階の表（不安とは・内発的動機とは・Love駆動開発〔日英〕）。正本 md の <!--STAGE-TABLE:名前--> に流し込む。セルは {items, text} で、これまでの組み方のまま。",
+    "tables は、推測の無い段階の表（不安とは・内発的動機とは・Love駆動開発〔日英〕・感情の言い表し方）と、やり方のページが段階ごとにどう読まれそうかの表（名の頭が method-。こちらの二つの列は推測）。正本 md の <!--STAGE-TABLE:名前--> に流し込む。セルは {items, text} か、文だけ。段階の番号（stages の no）と短い名（short）は、列に form: no を書いた表に出る。",
     "段階 × 面の升を埋めない。原典に記述の無い所は空きのまま。性格の恐れの種類（#235）は、まだ調べていないので入れない。",
     "まとめのページの並べ替え（2026-12-07）：日本語の言葉（summary が false でないもの）は yomi（ひらがなの読み）を持ち、五十音順に使う。言葉ごとの最終更新の日付は JSON に持たず、組んだ写し rendered/word-<id>.md の git の履歴から取る（未コミットの直しがあれば今日）。載っているページは、正本 md の <!--WORD-TABLE:id--> と、小窓で呼ぶ印 <!--WORD-PEEK:id-->・<!--WORD-PEEKS:id,id-->（Love駆動開発ほか）から拾う。概念ページは concept-pages.json の words から引く。",
-    "words の一項目ずつは、アダプタ（kind: adapter・2026-12-18）。一般の語（標準ライブラリ。たとえば「計画」）に、外の論の自我の発達段階（外部ライブラリ）を当てて、このサイト用に訳す。アダプタを md のページでなく JSON の項目に持ち、まとめのページ（目次）が畳んで並べる。図は pd/scripts/uml_form_marks.py が、正本 md の interface の印とこの項目から描く。"
+    "words の一項目ずつは、テストコード（kind: test・2026-12-24。それまではアダプタ）。同じ言葉を、自我の発達段階ごとに、伝えたいとおりに届くかを確かめる場合の並び。中身は推測で、確かめた結果ではない。項目は md のページでなく JSON に持ち、まとめのページ（目次）が畳んで並べる。図は pd/scripts/uml_form_marks.py が、正本 md の tests の印とこの項目から描く。"
   ],
-  "adapts": {
-    "_about": "words の種類がアダプタの項目ごとの、束ねる約束と、つなぐもの（2026-12-18）。約束とつなぐものの一つ目は全部の項目で同じ。項目ごとに、その page の概念ページ（無ければ term）を足す。ページの一覧 pd/pages.json が拾う",
-    "hub": "段階での受け取られ方",
-    "members": [
-      "reader/developmental-stages.html"
-    ],
-    "item_member": "page"
-  },
   "sources": {
     "cg2013": {
       "cite": "Cook-Greuter (2013)",
@@ -38,48 +30,58 @@
     {
       "id": "impulsive",
       "ja": "衝動",
-      "en": "Impulsive"
+      "en": "Impulsive",
+      "no": "2"
     },
     {
       "id": "self-protective",
       "ja": "自己保護",
-      "en": "Self-protective"
+      "en": "Self-protective",
+      "no": "2/3"
     },
     {
       "id": "conformist",
       "ja": "順応",
-      "en": "Conformist"
+      "en": "Conformist",
+      "no": "3"
     },
     {
       "id": "expert",
       "ja": "専門家",
-      "en": "Expert"
+      "en": "Expert",
+      "no": "3/4"
     },
     {
       "id": "achiever",
       "ja": "達成者",
-      "en": "Achiever"
+      "en": "Achiever",
+      "no": "4"
     },
     {
       "id": "pluralist",
       "ja": "多元",
-      "en": "Pluralist"
+      "en": "Pluralist",
+      "no": "4/5"
     },
     {
       "id": "strategist",
       "ja": "戦略家",
-      "en": "Strategist"
+      "en": "Strategist",
+      "no": "5"
     },
     {
       "id": "construct-aware",
       "ja": "構成への気づき（Construct-aware／Ego-aware）",
-      "en": "Construct-aware / Ego-aware"
+      "en": "Construct-aware / Ego-aware",
+      "no": "5/6",
+      "short": "構成への気づき"
     },
     {
       "id": "unitive",
       "ja": "ユニティブ",
       "note": "原典は、この段階の主な不安を挙げていない",
-      "en": "Unitive"
+      "en": "Unitive",
+      "no": "6"
     }
   ],
   "items": [
@@ -703,6 +705,16 @@
       "label": "忠誠は信念や理想に向く"
     },
     {
+      "id": "ach-like-me",
+      "stage": "achiever",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "45",
+      "heading": null,
+      "ja": "人にも高い基準を持ち、自分と同じように自分で決めて責任を負うことを期待する。自分より前の、見方の限られた段階の人がいることを、まだ本当には分かれない。ほかの人がもっと自分のようなら、世の中はもっと良い所になる、と信じる",
+      "label": "人にも自分のようであってほしい"
+    },
+    {
       "id": "ach-oth-2",
       "stage": "achiever",
       "aspect": "other",
@@ -889,7 +901,7 @@
       "source": "cg2013",
       "page": "59",
       "heading": null,
-      "ja": "自分の見方も解釈の一つと知り、人に押しつけたくない。多元が多い集団では、どの声にも場を作ることが多い。一方で、近しい人にも自分のようになってほしいと願う",
+      "ja": "自分の見方も解釈の一つと知り、人に押しつけたくない。多元が多い集団では、どの声にも場を作ることが多い。一方で、初期のポスト慣習的な段階への移りの中では、長く付き合う近しい相手にも、自分のようになってほしいと願うことが多い",
       "label": "自分の見方も解釈の一つ"
     },
     {
@@ -1129,8 +1141,8 @@
       "source": "cg2013",
       "page": "25",
       "heading": null,
-      "ja": "規則は知っているが、目先の得のためか、罰を避けるために守る",
-      "en": "Knows the rules, but keeps them for immediate gain or to avoid punishment",
+      "ja": "規則は知っているが、おもに目先の得のためか、罰を避けるために守る",
+      "en": "Knows the rules, but mostly keeps them for immediate gain or to avoid punishment",
       "label": "目先の得か罰を避けるために守る"
     },
     {
@@ -1227,8 +1239,8 @@
       "source": "cg2013",
       "page": "80–81",
       "heading": null,
-      "ja": "良い・悪いを自動で判断する癖そのものに気づく",
-      "en": "Becomes aware of the very habit of automatically judging good and bad",
+      "ja": "一部の人は、良い・悪いを自動で判断する癖そのものに気づくようになる",
+      "en": "Some become aware of the very habit of automatically judging good and bad",
       "label": "良い・悪いを判断する癖"
     },
     {
@@ -1524,6 +1536,16 @@
       "label": "気持ちと考えと体の感覚"
     },
     {
+      "id": "plu-body-1",
+      "stage": "pluralist",
+      "aspect": "emotion",
+      "source": "cg2013",
+      "page": "57",
+      "heading": "感情の扱い",
+      "ja": "（個人主義の形）体と心がつながっているという新しい感じがあり、経験が織り合わさった仕組みのようなものだと分かり始める",
+      "label": "体と心のつながり"
+    },
+    {
       "id": "str-emo-1",
       "stage": "strategist",
       "aspect": "emotion",
@@ -1542,6 +1564,16 @@
       "heading": "感情の扱い",
       "ja": "似た気持ちの細かな違いを見分ける。強い気持ちは、自分と人の中で見るべき大事なものの手がかりとして、関心の対象になる",
       "label": "強い気持ちは手がかり"
+    },
+    {
+      "id": "str-body-1",
+      "stage": "strategist",
+      "aspect": "emotion",
+      "source": "cg2013",
+      "page": "69",
+      "heading": "感情の扱い",
+      "ja": "さまざまな感覚と感情に感じ入ることが、どんな経験にも近づく道の一つになる。筋道立てた考えと、対象から離れた分析は、問題を見定めて解く全体の進め方の中に、まとめて入っている",
+      "label": "感覚と感情に感じ入る"
     },
     {
       "id": "str-trust-emo",
@@ -1572,6 +1604,16 @@
       "heading": "感情の扱い",
       "ja": "（自我への気づきの形）どんな感情も感じうるが、感じたり表したりしたそばから、その感情の確かさと適切さを問い直すことがある",
       "label": "感情の確かさを問い直す"
+    },
+    {
+      "id": "ca-body-1",
+      "stage": "construct-aware",
+      "aspect": "emotion",
+      "source": "cg2013",
+      "page": "81",
+      "heading": "感情の扱い",
+      "ja": "直観、体の状態、気持ち、夢などに触れることが増える。それらが、筋道立てた考えと同じくらい、経験の意味をつかむのに大切になりうる",
+      "label": "体の状態も知の源"
     },
     {
       "id": "uni-emo-2",
@@ -2090,6 +2132,116 @@
       "ja": "率いる人として、自分で新しい組織をつくるか、人類への自分の最善の寄与と思うことを一人で行う傾向がある。組織で触媒や変革の役を取るのを好む人もいるが、変革の仕事が済んだと感じると、すぐにその役を離れる",
       "en": "As leaders, they tend to build their own novel organizations or work alone; some take on the roles of catalysts or transformers in organizations, but readily leave these when they feel their transformational work is done",
       "label": "新しい組織か、一人で"
+    },
+    {
+      "id": "conf-iskill",
+      "stage": "conformist",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "30",
+      "heading": null,
+      "ja": "分け合うことや守り合うことのような、人間関係の基本のスキル（basic interpersonal skills）を知る、社会化されたと言える最初の段階",
+      "label": "人間関係の基本のスキル"
+    },
+    {
+      "id": "st-iskill",
+      "stage": "strategist",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "64",
+      "heading": null,
+      "ja": "持っている専門が何であれ、経験から学んだ人間関係のスキル（interpersonal skills）と世慣れた知恵が、それを高めていることが多そうだ、と原典は見ている",
+      "label": "専門を高めるスキル"
+    },
+    {
+      "id": "st-iskill-risk",
+      "stage": "strategist",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "70–71",
+      "heading": null,
+      "ja": "この段階の一部の人は、人を惹きつける道徳的な指導者になる。原典は、惹きつける力と道徳の確信と人間関係のスキルが組み合わさると、抑えが無ければ危ういものになりうる、と書く",
+      "label": "抑えの無いときの危うさ"
+    },
+    {
+      "id": "ca-iskill",
+      "stage": "construct-aware",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "83",
+      "heading": null,
+      "ja": "公の場で働くことを選ぶとき、磨かれた人間関係のスキル（fine-tuned interpersonal skills）と、ほかの人の複雑で動いていく人柄への洞察を頼りにすることが多い",
+      "label": "磨かれたスキルと洞察"
+    },
+    {
+      "id": "ex-self-1",
+      "stage": "expert",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "35",
+      "heading": null,
+      "ja": "自分を、少し離れた所から対象として見ることが初めてでき、自分と人のふるまいを振り返り始める。ただし、この力はまだ芽生えたばかりで、関心の多くは外に向いている",
+      "label": "自分を対象として見始める"
+    },
+    {
+      "id": "ach-self-1",
+      "stage": "achiever",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "45",
+      "heading": null,
+      "ja": "自分を対象として見る見方と、人生を時とともに変わるものとして見る見方が十分に育ち、ほんとうに自分の内を省みるようになる",
+      "label": "自分の内を省みる"
+    },
+    {
+      "id": "pl-self-1",
+      "stage": "pluralist",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "55",
+      "heading": null,
+      "ja": "文化に気づかずに埋め込まれていた所から、それを見る側へ移る。この移り方は、解き放たれることでも、戸惑うことでもありうる",
+      "label": "文化を見る側へ移る"
+    },
+    {
+      "id": "pl-self-2",
+      "stage": "pluralist",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "55",
+      "heading": null,
+      "ja": "（個人主義の形）自分の信じていることを意識して吟味し、前提を試せるようになりうる",
+      "label": "自分の信じることを吟味する"
+    },
+    {
+      "id": "st-self-1",
+      "stage": "strategist",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "64",
+      "heading": null,
+      "ja": "気づきが広がり、動くときに使う情報の道がさらに増える。力の動き（物理的なものも、そうでないものも）をしばしば意識し、長い時間の中でしか現れない型に気づく",
+      "label": "広がった気づき"
+    },
+    {
+      "id": "ca-self-1",
+      "stage": "construct-aware",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "82",
+      "heading": null,
+      "ja": "（自我への気づきの形）考えや気持ちが来ては去るのを、向きを変えようとせずに見届けている、と前の段階の人より多く報告する。ただし長くは続かず、評価し裁いたとたんに途切れる",
+      "label": "考えや気持ちの行き来を見届ける"
+    },
+    {
+      "id": "un-self-1",
+      "stage": "unitive",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "86–87",
+      "heading": null,
+      "ja": "意識して向ける注意や、ほかの段階の気がかりなしに、経験を見届けられる。気づきに入ってくるものに、とらわれずに波長を合わせる",
+      "label": "とらわれずに見届ける"
     }
   ],
   "readings": [
@@ -5050,6 +5202,1240 @@
           "ca-seeds"
         ]
       }
+    },
+    {
+      "id": "creation-framework-self-protective",
+      "word": "creation-framework",
+      "stage": "self-protective",
+      "text": "この枠は、使えば得をするときや、使わないと困ったことになるときに手に取る、決まりごとの一つとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-rules"
+        ]
+      }
+    },
+    {
+      "id": "creation-framework-conformist",
+      "word": "creation-framework",
+      "stage": "conformist",
+      "text": "この枠は、物事を五つのどれかに正しく当てはめるための決まりとして受け取られるのかもしれない。どの段に当たるかを、はっきり教えてほしいと感じるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-instr"
+        ]
+      }
+    },
+    {
+      "id": "creation-framework-expert",
+      "word": "creation-framework",
+      "stage": "expert",
+      "text": "この枠は、当てはめ方をきちんと定めて磨いていく分析の手順として受け取られるのかもしれない。自分の分析のやり方が既にあれば、それと合わない枠は、正しくないやり方に見えるのかもしれない",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-eff"
+        ]
+      }
+    },
+    {
+      "id": "creation-framework-achiever",
+      "word": "creation-framework",
+      "stage": "achiever",
+      "text": "この枠は、いまの段を測って次の段を予測し、結果を思う向きへ動かすための道具として受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-control"
+        ]
+      }
+    },
+    {
+      "id": "creation-framework-pluralist",
+      "word": "creation-framework",
+      "stage": "pluralist",
+      "text": "この枠は、いくつもある見方の一つで、ほかの枠より確かだとは言えないものとして受け取られるのかもしれない。当てはめる前に、そもそも何を問題と見るのかを問い直すのかもしれない",
+      "basis": {
+        "items": [
+          "pl-rules",
+          "pl-problem"
+        ]
+      }
+    },
+    {
+      "id": "creation-framework-strategist",
+      "word": "creation-framework",
+      "stage": "strategist",
+      "text": "この枠は、ほかの枠と比べて、合う所と合わない所を見極めながら使う見方として受け取られるのかもしれない。いまが見えても、先まで思いどおりにはできないことも、初めから見込まれているのかもしれない",
+      "basis": {
+        "items": [
+          "st-rules",
+          "st-limits"
+        ]
+      }
+    },
+    {
+      "id": "creation-framework-construct-aware",
+      "word": "creation-framework",
+      "stage": "construct-aware",
+      "text": "構成に気づく形の人には、人が作ったものと知りながら、物事の全体を見るために使う地図の一つとして受け取られるのかもしれない。自我に気づく形の人には、当てはめたそばから崩していくものとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "ca-maps",
+          "ca-dismantle"
+        ]
+      }
+    },
+    {
+      "id": "creation-framework-unitive",
+      "word": "creation-framework",
+      "stage": "unitive",
+      "text": "この枠の五つの語は、人と通じ合うために要る名として受け取られるのかもしれない。名を付ける前の所には、分けるものが無いとも見ているのかもしれない",
+      "basis": {
+        "items": [
+          "un-names"
+        ]
+      }
+    },
+    {
+      "id": "interpersonal-skills-self-protective",
+      "word": "interpersonal-skills",
+      "stage": "self-protective",
+      "text": "人間関係のスキルは、相手が何を求めているかを読んで、思うように動かす手立てとして受け取られるのかもしれない。自分の側を知られないことも、その手立てに入るのかもしれない",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "interpersonal-skills-conformist",
+      "word": "interpersonal-skills",
+      "stage": "conformist",
+      "text": "人間関係のスキルは、分け合い、守り合い、感じよくふるまって、仲間に受け入れられることとして受け取られるのかもしれない。波風を立てないことが、うまくやれているしるしになるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-iskill",
+          "conf-oth-3",
+          "conf-boat"
+        ]
+      }
+    },
+    {
+      "id": "interpersonal-skills-expert",
+      "word": "interpersonal-skills",
+      "stage": "expert",
+      "text": "人間関係のスキルは、専門の腕前と比べて、二の次のものに見えるのかもしれない。学ぶなら、正しいやり方のある手順として磨こうとするのかもしれない",
+      "basis": {
+        "items": [
+          "ex-solo",
+          "ex-eff"
+        ]
+      }
+    },
+    {
+      "id": "interpersonal-skills-achiever",
+      "word": "interpersonal-skills",
+      "stage": "achiever",
+      "text": "人間関係のスキルは、人の気持ちや動機を知って、目標に届くために生かす力として受け取られるのかもしれない。相手の話を、自分の解釈を足さずに聞くことも、その中に入るのかもしれない",
+      "basis": {
+        "items": [
+          "ach-oth-2",
+          "ach-oth-5"
+        ]
+      }
+    },
+    {
+      "id": "interpersonal-skills-pluralist",
+      "word": "interpersonal-skills",
+      "stage": "pluralist",
+      "text": "人間関係のスキルという言い方は、人との関わりを、場面を問わず使える技のように扱う言葉に聞こえるのかもしれない。大切なのは、どの声にも場があることと、関わりの過程のほうだと感じるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-oth-2",
+          "pl-oth-4",
+          "pl-process"
+        ]
+      }
+    },
+    {
+      "id": "interpersonal-skills-strategist",
+      "word": "interpersonal-skills",
+      "stage": "strategist",
+      "text": "人間関係のスキルは、経験から身につき、ほかの力を高めるものとして受け取られるのかもしれない。人が育つのを助けるために使う一方で、相手の求めと力を軽んじてしまう危うさは、本人から見えにくいのかもしれない",
+      "basis": {
+        "items": [
+          "st-iskill",
+          "st-oth-3",
+          "st-recipient",
+          "st-iskill-risk"
+        ]
+      }
+    },
+    {
+      "id": "interpersonal-skills-construct-aware",
+      "word": "interpersonal-skills",
+      "stage": "construct-aware",
+      "text": "人間関係のスキルは、相手の複雑さに気づき、共にいることの中で働くものとして受け取られるのかもしれない。スキルを使っても、相手の経験を全部は分からない、という感じが残るのかもしれない",
+      "basis": {
+        "items": [
+          "ca-iskill",
+          "ca-oth-3",
+          "ca-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "interpersonal-skills-unitive",
+      "word": "interpersonal-skills",
+      "stage": "unitive",
+      "text": "人間関係のスキルは、身につけて使う技としては、あまり意識されないのかもしれない。相手に今と違う人であることを求めずに関わることが、先にあるのかもしれない",
+      "basis": {
+        "items": [
+          "un-oth-1",
+          "un-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "conflict-self-protective",
+      "word": "conflict",
+      "stage": "self-protective",
+      "text": "葛藤は、敵か味方かの力の争いとして受け取られるのかもしれない。心の中で迷うことも、誰かのせいで起きたことに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-oth-3",
+          "sp-def"
+        ]
+      }
+    },
+    {
+      "id": "conflict-conformist",
+      "word": "conflict",
+      "stage": "conformist",
+      "text": "葛藤は、仲間のあいだに起きてはいけないものとして受け取られるのかもしれない。違う意見が出ても、無かったことにするか、上の人に決めてもらおうとするのかもしれない",
+      "basis": {
+        "items": [
+          "conf-def",
+          "conf-boat",
+          "conf-diverse"
+        ]
+      }
+    },
+    {
+      "id": "conflict-expert",
+      "word": "conflict",
+      "stage": "expert",
+      "text": "葛藤は、どちらが正しいかを決める問題として受け取られるのかもしれない。自分の考えへの反対は、自分の全体を責められたように聞こえるのかもしれない",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-crit"
+        ]
+      }
+    },
+    {
+      "id": "conflict-achiever",
+      "word": "conflict",
+      "stage": "achiever",
+      "text": "葛藤は、目標に届くまでに解く問題の一つとして受け取られるのかもしれない。反対の意見も聞けるが、決まらないまま置いておくことは、選びにくいのかもしれない",
+      "basis": {
+        "items": [
+          "ach-trust",
+          "ach-society"
+        ]
+      }
+    },
+    {
+      "id": "conflict-pluralist",
+      "word": "conflict",
+      "stage": "pluralist",
+      "text": "葛藤は、違いが表に現れたものとして、それ自体に関心が向くのかもしれない。どの声にも場を作るうちに、誰も決められなくなることもあるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-diff",
+          "pl-oth-4",
+          "pl-text"
+        ]
+      }
+    },
+    {
+      "id": "conflict-strategist",
+      "word": "conflict",
+      "stage": "strategist",
+      "text": "葛藤は、頼り合う二つの価値の間にいつもある張りとして受け取られるのかもしれない。急いで片方に決めず、相手なりの解き方にも任せるのかもしれない",
+      "basis": {
+        "items": [
+          "st-design",
+          "st-paradox",
+          "st-oth-7"
+        ]
+      }
+    },
+    {
+      "id": "conflict-construct-aware",
+      "word": "conflict",
+      "stage": "construct-aware",
+      "text": "葛藤と名付けて、良い・悪いを決めたくなる自分の癖のほうに、先に気づくのかもしれない。相手の解き方を、限界も見ながら受け容れるのかもしれない",
+      "basis": {
+        "items": [
+          "ca-rules",
+          "ca-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "conflict-unitive",
+      "word": "conflict",
+      "stage": "unitive",
+      "text": "葛藤は、解いたり打ち消したりしなくてもよい、在ることの一部として見届けられるのかもしれない",
+      "basis": {
+        "items": [
+          "un-conflict"
+        ]
+      }
+    },
+    {
+      "id": "meeting-self-protective",
+      "word": "meeting",
+      "stage": "self-protective",
+      "text": "会議は、誰が力を握っているかを見る場として受け取られるのかもしれない。自分の望みや困りごとを口に出すと、つけこまれると感じるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "meeting-conformist",
+      "word": "meeting",
+      "stage": "conformist",
+      "text": "会議は、仲間の一人としてそこにいることを確かめる場として受け取られるのかもしれない。違う考えがあっても、波風を立てずに、上の人の話に合わせるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-boat",
+          "conf-lead",
+          "conf-diverse"
+        ]
+      }
+    },
+    {
+      "id": "meeting-expert",
+      "word": "meeting",
+      "stage": "expert",
+      "text": "会議は、正しいやり方を示す場として受け取られるのかもしれない。相手の話を聞いてから自分の意見を足し、出した案への指摘は、自分の全体への叱責に聞こえるのかもしれない",
+      "basis": {
+        "items": [
+          "ex-oth-3",
+          "ex-rules",
+          "ex-crit"
+        ]
+      }
+    },
+    {
+      "id": "meeting-achiever",
+      "word": "meeting",
+      "stage": "achiever",
+      "text": "会議は、目標に向けて決めるための場として受け取られるのかもしれない。人の気持ちにも関心を向けるが、決まらずに終わる会議は、時間が過ぎていくものに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "ach-oth-2",
+          "ach-urgent",
+          "ach-society"
+        ]
+      }
+    },
+    {
+      "id": "meeting-pluralist",
+      "word": "meeting",
+      "stage": "pluralist",
+      "text": "会議は、どの声にも場を作るためのものとして受け取られるのかもしれない。結論よりも進み方と関係に関心が向き、誰も先に立って決めなくなることもあるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-oth-4",
+          "pl-process",
+          "pl-text"
+        ]
+      }
+    },
+    {
+      "id": "meeting-strategist",
+      "word": "meeting",
+      "stage": "strategist",
+      "text": "会議は、誰の声が要るかを選びながら、違う見方を比べてまとめる場として受け取られるのかもしれない。強い気持ちが出たときは、見るべきものの手がかりとして扱うのかもしれない",
+      "basis": {
+        "items": [
+          "st-stake",
+          "st-rules",
+          "str-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "meeting-construct-aware",
+      "word": "meeting",
+      "stage": "construct-aware",
+      "text": "会議で決めた目的や区切りも、人が作ったものだと気づきながら、そこにいるのかもしれない。すぐに良い・悪いを決めたくなる自分の癖にも、気づくのかもしれない",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-rules"
+        ]
+      }
+    },
+    {
+      "id": "meeting-unitive",
+      "word": "meeting",
+      "stage": "unitive",
+      "text": "会議は、決まることも決まらないことも、過度に張りつめずに見届ける場として受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-goal",
+          "un-conflict"
+        ]
+      }
+    },
+    {
+      "id": "negotiation-self-protective",
+      "word": "negotiation",
+      "stage": "self-protective",
+      "text": "交渉は、相手の欲しいものを先につかみ、思うように動かすこととして受け取られるのかもしれない。自分の望みを知られることは、力を握られることに感じられるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-preocc"
+        ]
+      }
+    },
+    {
+      "id": "negotiation-conformist",
+      "word": "negotiation",
+      "stage": "conformist",
+      "text": "交渉は、関係を壊しかねない、避けたいこととして受け取られるのかもしれない。自分の望みを言うより、相手が望んでいそうなことに合わせるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-oth-3",
+          "conf-boat",
+          "conf-main-2"
+        ]
+      }
+    },
+    {
+      "id": "negotiation-expert",
+      "word": "negotiation",
+      "stage": "expert",
+      "text": "交渉は、自分の案の正しさを通すこととして受け取られるのかもしれない。譲ることは、知らないことや弱さを認めることに感じられるのかもしれない",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-main-4"
+        ]
+      }
+    },
+    {
+      "id": "negotiation-achiever",
+      "word": "negotiation",
+      "stage": "achiever",
+      "text": "交渉は、目標に届くための手段の一つとして受け取られるのかもしれない。相手の気持ちや動機に関心を持ち、それを目標に生かせないかと考えるのかもしれない",
+      "basis": {
+        "items": [
+          "ach-oth-2",
+          "ach-result"
+        ]
+      }
+    },
+    {
+      "id": "negotiation-pluralist",
+      "word": "negotiation",
+      "stage": "pluralist",
+      "text": "交渉は、違う見方が出会うこととして受け取られるのかもしれない。違いをまとめて脇へ置くことや、自分の見方を押しつけることには、ためらいがあるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-diff",
+          "pl-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "negotiation-strategist",
+      "word": "negotiation",
+      "stage": "strategist",
+      "text": "交渉は、対立しながら頼り合う二つの価値を、どちらも手放さずに扱うこととして受け取られるのかもしれない。相手なりの解き方も認めるのかもしれない",
+      "basis": {
+        "items": [
+          "st-design",
+          "st-oth-7"
+        ]
+      }
+    },
+    {
+      "id": "negotiation-construct-aware",
+      "word": "negotiation",
+      "stage": "construct-aware",
+      "text": "どちらの言い分も、その人なりに作られた意味として見えるのかもしれない。相手の言い分を、限界も見ながら受け容れるのかもしれない",
+      "basis": {
+        "items": [
+          "ca-oth-2",
+          "ca-rules"
+        ]
+      }
+    },
+    {
+      "id": "negotiation-unitive",
+      "word": "negotiation",
+      "stage": "unitive",
+      "text": "交渉は、取り決めにとらわれずに、要る所では、まっすぐに言うこととして受け取られるのかもしれない。相手に、今と違う人であることは求めないのかもしれない",
+      "basis": {
+        "items": [
+          "un-goal",
+          "un-oth-1"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-self-protective",
+      "word": "nemawashi",
+      "stage": "self-protective",
+      "text": "根回しは、自分の知らない所で進む企みとして受け取られるのかもしれない。自分が行うときは、味方を増やして先に手を打つこととして掴まれるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-conformist",
+      "word": "nemawashi",
+      "stage": "conformist",
+      "text": "根回しは、皆の前で波風を立てないための心配りとして受け取られるのかもしれない。自分だけ聞いていなかったと分かると、仲間から外されたように感じるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-boat",
+          "conf-main",
+          "conf-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-expert",
+      "word": "nemawashi",
+      "stage": "expert",
+      "text": "根回しは、正しい案なら要らない、回り道の手間として受け取られるのかもしれない。行うときも、相手の話を聞くより、自分の案の正しさを説くことになりやすいのかもしれない",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-oth-3",
+          "ex-solo"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-achiever",
+      "word": "nemawashi",
+      "stage": "achiever",
+      "text": "根回しは、目標に早く届くための段取りとして受け取られるのかもしれない。皆のためと考えて進めたことが、ほかの人には、一方的に決めたように見えることもあるのかもしれない",
+      "basis": {
+        "items": [
+          "ach-control-2",
+          "tm-ach-2"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-pluralist",
+      "word": "nemawashi",
+      "stage": "pluralist",
+      "text": "根回しは、表に出ない所で力が働くこととして、疑いの目で受け取られるのかもしれない。一方で、一人ずつの声を先に聞くことには、値打ちを見るのかもしれない",
+      "basis": {
+        "items": [
+          "pl-rules-2",
+          "pl-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-strategist",
+      "word": "nemawashi",
+      "stage": "strategist",
+      "text": "根回しは、決める前に、誰の意見が要るかを選んで聞くこととして受け取られるのかもしれない。早くまとめることと、違う声を残すことの、両方に気を配るのかもしれない",
+      "basis": {
+        "items": [
+          "st-stake",
+          "st-design"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-construct-aware",
+      "word": "nemawashi",
+      "stage": "construct-aware",
+      "text": "相手のためと思って話して回る自分の中に、相手に変わってほしい望みがあることにも、気づくのかもしれない",
+      "basis": {
+        "items": [
+          "ca-shadow",
+          "ca-rules"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-unitive",
+      "word": "nemawashi",
+      "stage": "unitive",
+      "text": "根回しは、まとめようと力まずに、一人ひとりと会っておくこととして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-goal",
+          "un-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-self-protective",
+      "word": "mind-body-between",
+      "stage": "self-protective",
+      "text": "間として見えるより、気分が悪い、腹が立つ、のような、ひとまとまりの具合として受け取られるのかもしれない。図の門や輪より、いまの具合が誰のせいで、どうすれば楽になるかに、目が向くのかもしれない",
+      "basis": {
+        "items": [
+          "sp-emo-2",
+          "sp-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-conformist",
+      "word": "mind-body-between",
+      "stage": "conformist",
+      "text": "体の調子がよければ気持ちも明るい、のような、周りでよく言われる言い方で受け取られるのかもしれない。受け入れられにくい気持ちが体に出ていても、自分のこととしては言われにくいのかもしれない",
+      "basis": {
+        "items": [
+          "conf-emo-2",
+          "conf-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-expert",
+      "word": "mind-body-between",
+      "stage": "expert",
+      "text": "体は体、気持ちは気持ちと分けて、どの仕組みの説明が正しいかの話として受け取られるのかもしれない。図は、自分の専門の基準で正しいかを確かめる相手に見えるのかもしれない",
+      "basis": {
+        "items": [
+          "exp-emo-3",
+          "ex-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-achiever",
+      "word": "mind-body-between",
+      "stage": "achiever",
+      "text": "測って確かめられる、原因と結果のつながりとして受け取られるのかもしれない。仕組みが分かれば、体調や気持ちを整えて目標に生かせるもの、に見えるのかもしれない",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-pluralist",
+      "word": "mind-body-between",
+      "stage": "pluralist",
+      "text": "説明される仕組みより、今ここで感じられるつながりとして受け取られるのかもしれない。気持ちと考えと体の感覚が影響し合う、という自分の体験に近く、部品に分けた図は、分けすぎに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "plu-emo-2",
+          "plu-body-1"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-strategist",
+      "word": "mind-body-between",
+      "stage": "strategist",
+      "text": "感じることと、筋道立てて考えることの、両方から近づくものとして受け取られるのかもしれない。図は、強い気持ちが何を知らせているのかを見る、手がかりの一つになるのかもしれない",
+      "basis": {
+        "items": [
+          "str-body-1",
+          "str-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-construct-aware",
+      "word": "mind-body-between",
+      "stage": "construct-aware",
+      "text": "体の状態は、考えと同じくらい頼りになる知らせとして受け取られるのかもしれない。一方で、心と身体に分ける言葉も、間を描いた図も、人が組み立てたものに見え、描いたそばから崩したくなるのかもしれない",
+      "basis": {
+        "items": [
+          "ca-body-1",
+          "ca-dismantle"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-unitive",
+      "word": "mind-body-between",
+      "stage": "unitive",
+      "text": "「心」も「身体」も「間」も、境の無い所に人が引いた区切りとして受け取られるのかもしれない。区切りは、通じ合うために要るものとして、そのまま使われるのかもしれない",
+      "basis": {
+        "items": [
+          "uni-emo-2",
+          "un-names"
+        ]
+      }
+    },
+    {
+      "id": "creation-definition-self-protective",
+      "word": "creation-definition",
+      "stage": "self-protective",
+      "text": "創造は、自分の得になるかどうかで値打ちが決まるものとして受け取られるのかもしれない。得にならない新しさは、手を出す理由の無いものに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-rules"
+        ]
+      }
+    },
+    {
+      "id": "creation-definition-conformist",
+      "word": "creation-definition",
+      "stage": "conformist",
+      "text": "創造は、しきたりからはみ出して波風を立てることとして、用心して受け取られるのかもしれない。何をどう作ればよいかを、はっきり示してほしいと感じるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-boat",
+          "conf-instr"
+        ]
+      }
+    },
+    {
+      "id": "creation-definition-expert",
+      "word": "creation-definition",
+      "stage": "expert",
+      "text": "創造は、専門の腕を磨いて、人には作れないものを仕上げることとして受け取られるのかもしれない。自分のやり方と違う作り方は、出来の悪いものに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-auth"
+        ]
+      }
+    },
+    {
+      "id": "creation-definition-achiever",
+      "word": "creation-definition",
+      "stage": "achiever",
+      "text": "創造は、社会や仕事を良くする成果を生む力として受け取られるのかもしれない。どれだけ創造的かを測り、伸ばせるものと見るのかもしれない",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-society"
+        ]
+      }
+    },
+    {
+      "id": "creation-definition-pluralist",
+      "word": "creation-definition",
+      "stage": "pluralist",
+      "text": "個人主義の形の人には、自分でいられる余地の中で、自由に試し、遊ぶように探ることとして受け取られるのかもしれない。どの作品が優れているかを決めることには、ためらいがあるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-room",
+          "pl-problem",
+          "pl-rules"
+        ]
+      }
+    },
+    {
+      "id": "creation-definition-strategist",
+      "word": "creation-definition",
+      "stage": "strategist",
+      "text": "創造は、慣習のやり方も退けずに考えに入れながら、枠の外から、長い先の問題をまとまった形で解いていくこととして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "st-creative"
+        ]
+      }
+    },
+    {
+      "id": "creation-definition-construct-aware",
+      "word": "creation-definition",
+      "stage": "construct-aware",
+      "text": "構成に気づく形の人には、意味は作られたものと知りながら、全体を包むものを献身をもって作ることとして受け取られるのかもしれない。自我に気づく形の人には、作ったそばから崩れていく動きとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "ca-maps",
+          "ca-dismantle"
+        ]
+      }
+    },
+    {
+      "id": "creation-definition-unitive",
+      "word": "creation-definition",
+      "stage": "unitive",
+      "text": "創造は、来るものにとらわれずに波長を合わせ、現れてくるものを見届けることとして受け取られるのかもしれない。作ったものに名を付けることも、通じ合うために要ると見ているのかもしれない",
+      "basis": {
+        "items": [
+          "un-self-1",
+          "un-names"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-self-protective",
+      "word": "consciousness",
+      "stage": "self-protective",
+      "text": "意識は、相手に気を配り、すきを見せないこととして受け取られるのかもしれない。自分の内を見ようという誘いは、弱みを知られることに感じられるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-emo-1",
+          "sp-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-conformist",
+      "word": "consciousness",
+      "stage": "conformist",
+      "text": "意識は、「意識が高い」のように、周りが良しとする心がけのこととして受け取られるのかもしれない。自分の内に合わない気持ちがあることは、まだ意識の話に入ってこないのかもしれない",
+      "basis": {
+        "items": [
+          "conf-uncert",
+          "conf-emo-1",
+          "conf-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-expert",
+      "word": "consciousness",
+      "stage": "expert",
+      "text": "意識は、正しい説明が一つある、専門の問題として受け取られるのかもしれない。自分の内を見ることより、どの説が正しいかに目が向くのかもしれない",
+      "basis": {
+        "items": [
+          "ex-self-1",
+          "ex-rules",
+          "exp-emo-3"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-achiever",
+      "word": "consciousness",
+      "stage": "achiever",
+      "text": "意識は、自分を振り返り、良くしていくための力として受け取られるのかもしれない。何が分かっていないかより、どう使えるかが問われるのかもしれない",
+      "basis": {
+        "items": [
+          "ach-self-1",
+          "ach-society"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-pluralist",
+      "word": "consciousness",
+      "stage": "pluralist",
+      "text": "意識は、人と文化によって違って現れる、その人の体験として受け取られるのかもしれない。一つの定義に決めることは、ほかの体験を落とすことに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-self-1",
+          "pl-self-2",
+          "plu-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-strategist",
+      "word": "consciousness",
+      "stage": "strategist",
+      "text": "意識は、自分と人と場の動きに、いくつもの道で気づいていくこととして受け取られるのかもしれない。論ごとの違いは、選んで一つにするより、比べてまとめる材料に見えるのかもしれない",
+      "basis": {
+        "items": [
+          "st-self-1",
+          "st-rules"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-construct-aware",
+      "word": "consciousness",
+      "stage": "construct-aware",
+      "text": "意識という語も、見ている自分も、人が作った区切りとして見えるのかもしれない。語で言い当てようとするほど、見届けていた経験から離れると感じるのかもしれない",
+      "basis": {
+        "items": [
+          "ca-self-1",
+          "ca-rules"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-unitive",
+      "word": "consciousness",
+      "stage": "unitive",
+      "text": "意識は、誰かが持っているものというより、来るものを見届けている、その開かれた場のこととして受け取られるのかもしれない。名を付ける要りようは認めたまま、名の無い所も含めて見るのかもしれない",
+      "basis": {
+        "items": [
+          "un-self-1",
+          "un-names"
+        ]
+      }
+    },
+    {
+      "id": "intrinsic-motivation-self-protective",
+      "word": "intrinsic-motivation",
+      "stage": "self-protective",
+      "text": "仕事を愛せという求めは、報酬を増やさずに働かせるための手に聞こえるのかもしれない。本当の動機を聞かれることは、弱みを握られることに感じられるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "intrinsic-motivation-conformist",
+      "word": "intrinsic-motivation",
+      "stage": "conformist",
+      "text": "良い働き手が持つはずの、正しいほうの動機として受け取られるのかもしれない。お金や家族のために働くとは、言いにくくなるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "intrinsic-motivation-expert",
+      "word": "intrinsic-motivation",
+      "stage": "expert",
+      "text": "動機の正しいあり方として受け取られるのかもしれない。自分の基準に届かない人は、動機の足りない人に見えるのかもしれない",
+      "basis": {
+        "items": [
+          "ex-oth-3",
+          "ex-right"
+        ]
+      }
+    },
+    {
+      "id": "intrinsic-motivation-achiever",
+      "word": "intrinsic-motivation",
+      "stage": "achiever",
+      "text": "自分から伸び、成果を出す人の動き方として受け取られるのかもしれない。みなが自分のように動けばよい、という話になりやすいのかもしれない",
+      "basis": {
+        "items": [
+          "ach-like-me",
+          "ach-self-1"
+        ]
+      }
+    },
+    {
+      "id": "intrinsic-motivation-pluralist",
+      "word": "intrinsic-motivation",
+      "stage": "pluralist",
+      "text": "人の数だけある動機の、一つの名前として受け取られるのかもしれない。どの動機が良いかを決めることに、ためらいが出るのかもしれない",
+      "basis": {
+        "items": [
+          "pl-oth-3",
+          "pl-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "intrinsic-motivation-strategist",
+      "word": "intrinsic-motivation",
+      "stage": "strategist",
+      "text": "自分の中にも、成長の向きと保身の向きの両方があるものとして受け取られるのかもしれない。いま動いている動機から始めて、それをどう生かすかに目が向くのかもしれない",
+      "basis": {
+        "items": [
+          "st-oth-2",
+          "st-oth-7"
+        ]
+      }
+    },
+    {
+      "id": "design-patterns-self-protective",
+      "word": "design-patterns",
+      "stage": "self-protective",
+      "text": "名前を知っている人が、その場で優位に立つための言葉に聞こえるのかもしれない。使うのは、目の前の得になるときか、使わないと責められるときになりそう",
+      "basis": {
+        "items": [
+          "sp-rules",
+          "sp-oth-1"
+        ]
+      },
+      "example": "会議でパターンの名を出され、知らないことを突かれたと感じる"
+    },
+    {
+      "id": "design-patterns-conformist",
+      "word": "design-patterns",
+      "stage": "conformist",
+      "text": "「23 の正しい型があり、そのとおりに作る」という決まりとして受け取られ、どれを使うかの指示を待つのかもしれない。みんなが使っていることが、使う理由になりそう",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-instr"
+        ]
+      },
+      "example": "「この場面では、どれを使えばいいですか」と先に聞く"
+    },
+    {
+      "id": "design-patterns-expert",
+      "word": "design-patterns",
+      "stage": "expert",
+      "text": "身に付けて完璧に使いこなす技として受け取られるのかもしれない。どれだけ知っているか、定義どおりに書けているかで、人の設計を測ることも起こりそう",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-oth-3",
+          "ex-auth"
+        ]
+      },
+      "example": "人の書いたものを見て、「それは Strategy ではない」と定義との違いを直す"
+    },
+    {
+      "id": "design-patterns-achiever",
+      "word": "design-patterns",
+      "stage": "achiever",
+      "text": "速く、直しやすく作るための道具として受け取られるのかもしれない。目標に合うものを選び、効き目を成果で確かめそう",
+      "basis": {
+        "items": [
+          "tm-ach-2",
+          "ach-result"
+        ]
+      },
+      "example": "直しの多い所に一つ入れ、直す手間が減ったかを見る"
+    },
+    {
+      "id": "design-patterns-pluralist",
+      "word": "design-patterns",
+      "stage": "pluralist",
+      "text": "数ある見方の一つとして受け取られるのかもしれない。誰が何を「問題」と呼んだのかを先に問い、23 の一覧が正しいかどうかは決めにくくなりそう",
+      "basis": {
+        "items": [
+          "pl-rules",
+          "pl-problem"
+        ]
+      },
+      "example": "「それは誰にとっての問題か」と、一覧を開く前に話し合う"
+    },
+    {
+      "id": "design-patterns-strategist",
+      "word": "design-patterns",
+      "stage": "strategist",
+      "text": "良い所と困る所を比べ、場面に合うかを見極めるための言葉として受け取られるのかもしれない。使わないことも、選べるものの一つになりそう",
+      "basis": {
+        "items": [
+          "st-rules",
+          "st-design"
+        ]
+      },
+      "example": "変わりやすい所にだけ使い、小さなプログラムでは使わない"
+    },
+    {
+      "id": "design-patterns-construct-aware",
+      "word": "design-patterns",
+      "stage": "construct-aware",
+      "text": "名前を付けて区切ったこと自体が、人の作った枠として見えるのかもしれない。役に立つと知りながら、その区切りも問い直しそう",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-uncert"
+        ]
+      },
+      "example": "23 に分けた線の引き方を、そのまま話題にする"
+    },
+    {
+      "id": "structural-similarity-self-protective",
+      "word": "structural-similarity",
+      "stage": "self-protective",
+      "text": "自分を言いくるめるための理屈かもしれないと、用心して受け取られるのかもしれない。目先の得になる使い道が見えれば、借りられるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-rules"
+        ]
+      }
+    },
+    {
+      "id": "structural-similarity-conformist",
+      "word": "structural-similarity",
+      "stage": "conformist",
+      "text": "「似ている」が「同じ」と受け取られ、合っているか間違っているかを知りたくなるのかもしれない。似ている所と違う所の両方がある、という話には、戸惑うのかもしれない",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-diverse"
+        ]
+      }
+    },
+    {
+      "id": "structural-similarity-expert",
+      "word": "structural-similarity",
+      "stage": "expert",
+      "text": "自分の専門の基準で、対応が正しいかを確かめるものとして受け取られるのかもしれない。細部の違いが一つ見つかると、似ているという話の全体が退けられるのかもしれない",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-detail"
+        ]
+      }
+    },
+    {
+      "id": "structural-similarity-achiever",
+      "word": "structural-similarity",
+      "stage": "achiever",
+      "text": "ほかの分野で効いたやり方を、自分の目標に移すための手がかりとして受け取られるのかもしれない。どれだけ似ているかを測れば、結果も予測できると見るのかもしれない",
+      "basis": {
+        "items": [
+          "ach-result",
+          "ach-measure"
+        ]
+      }
+    },
+    {
+      "id": "structural-similarity-pluralist",
+      "word": "structural-similarity",
+      "stage": "pluralist",
+      "text": "どこから見るかで変わる、見え方の一つとして受け取られるのかもしれない。似ている所をまとめるより、まとめると見えなくなる違いのほうに、関心が向くのかもしれない",
+      "basis": {
+        "items": [
+          "pl-rules",
+          "pl-diff"
+        ]
+      }
+    },
+    {
+      "id": "structural-similarity-strategist",
+      "word": "structural-similarity",
+      "stage": "strategist",
+      "text": "別々の出来事の下に、同じ型が時間をかけて現れる、という話として受け取られるのかもしれない。いくつもの見方を比べ、どこまで似ていると言ってよいかを見極めようとするのかもしれない",
+      "basis": {
+        "items": [
+          "st-self-1",
+          "st-rules"
+        ]
+      }
+    },
+    {
+      "id": "structural-similarity-construct-aware",
+      "word": "structural-similarity",
+      "stage": "construct-aware",
+      "text": "重なって見える形も、人が作ったものとして受け取られるのかもしれない。そうと知りながら大きな見取りを作り、それが日々の暮らしにどう役立つのかを問い返すのかもしれない",
+      "basis": {
+        "items": [
+          "ca-maps",
+          "ca-sowhat"
+        ]
+      }
+    },
+    {
+      "id": "structural-similarity-unitive",
+      "word": "structural-similarity",
+      "stage": "unitive",
+      "text": "一つのものの限りのある姿と、ほかのものにも通う意味とを、同時に見ることとして受け取られるのかもしれない。似ていると言うことも、違うと言うことも、通じ合うために要る区別と見るのかもしれない",
+      "basis": {
+        "items": [
+          "un-grain",
+          "un-names"
+        ]
+      }
+    },
+    {
+      "id": "blind-men-elephant-self-protective",
+      "word": "blind-men-elephant",
+      "stage": "self-protective",
+      "text": "「あなたには一部しか見えていない」と、相手が上に立つために言った言葉に聞こえるのかもしれない。違う答えは、敵の言い分に見えるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-oth-3",
+          "sp-preocc"
+        ]
+      }
+    },
+    {
+      "id": "blind-men-elephant-conformist",
+      "word": "blind-men-elephant",
+      "stage": "conformist",
+      "text": "自分の答えを言い張って波風を立ててはいけない、という戒めとして受け取られるのかもしれない。象の全体を知っている人に、正しい答えを教えてほしいと感じるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-boat",
+          "conf-instr"
+        ]
+      }
+    },
+    {
+      "id": "blind-men-elephant-expert",
+      "word": "blind-men-elephant",
+      "stage": "expert",
+      "text": "一部しか見ていないのは、ほかの人のほうだと受け取られるのかもしれない。自分の答えも、数ある答えの一つだという所は、聞き落とされやすいのかもしれない",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-solo"
+        ]
+      }
+    },
+    {
+      "id": "blind-men-elephant-achiever",
+      "word": "blind-men-elephant",
+      "stage": "achiever",
+      "text": "人の答えも聞いて集めれば、象の全体が分かる、という進め方として受け取られるのかもしれない。まだ誰も触れていない所が残る、という話は、飲み込みにくいのかもしれない",
+      "basis": {
+        "items": [
+          "ach-trust",
+          "ach-society"
+        ]
+      }
+    },
+    {
+      "id": "blind-men-elephant-pluralist",
+      "word": "blind-men-elephant",
+      "stage": "pluralist",
+      "text": "どの答えも等しく正しい、という話として受け取られるのかもしれない。どの声にも場を作るうちに、答えを比べて選ぶことは、ためらわれるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-rules",
+          "pl-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "blind-men-elephant-strategist",
+      "word": "blind-men-elephant",
+      "stage": "strategist",
+      "text": "触れた所の違いを比べてまとめ、どれを使うかを見極めるための見方として受け取られるのかもしれない。まとめたあとにも食い違いが残ることを、見積もりに入れておくのかもしれない",
+      "basis": {
+        "items": [
+          "st-rules",
+          "st-paradox"
+        ]
+      }
+    },
+    {
+      "id": "blind-men-elephant-construct-aware",
+      "word": "blind-men-elephant",
+      "stage": "construct-aware",
+      "text": "一頭の象がいる、という置き方のほうも、人が作ったものとして問い直されるのかもしれない。自分の答えも、確かだと思えたところから疑い始めるのかもしれない",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-uncert"
+        ]
+      }
+    },
+    {
+      "id": "blind-men-elephant-unitive",
+      "word": "blind-men-elephant",
+      "stage": "unitive",
+      "text": "違う答えがぶつかっていることを、解いたり打ち消したりせずに、見届けるだけでよいこととして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-conflict"
+        ]
+      }
     }
   ],
   "tables": {
@@ -5560,6 +6946,719 @@
           }
         }
       ]
+    },
+    "method-psyche-asis": {
+      "about": "やり方のページが段階ごとにどう読まれそうか。二つの列は Claude の推測で、言葉の受け取られ方（words）とは別の組。まとめのページには出さない",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "どう読みそうか",
+          "type": "text",
+          "key": "reading"
+        },
+        {
+          "head": "その読みで使える所",
+          "type": "text",
+          "key": "use"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "reading": "自分がいまどう感じているか、相手が欲しいものをくれるかで読む",
+          "use": "「いま、どんな感じか」と自分に聞くだけでも、気持ちに名前を付ける入口になる"
+        },
+        {
+          "stage": "self-protective",
+          "reading": "相手の望みを知って、思うように動かすための手立てとして読む",
+          "use": "溶け込む・照らし合わせるの章を、相手が何を望み、何を怖れているかを見る見立てとして使える"
+        },
+        {
+          "stage": "conformist",
+          "reading": "相手の気持ちを気にかけ、場の期待に応える気配りの手引きとして読む",
+          "use": "溶け込むの章を、相手の感じに寄り添う手順として、そのまま使える"
+        },
+        {
+          "stage": "expert",
+          "reading": "エニアグラムや臨床の論と比べ、分け方が正しいかで読む",
+          "use": "型とレベルの表と臨床の畳みを、照らし合わせる物差しとして使える。出典から原典へたどれる"
+        },
+        {
+          "stage": "achiever",
+          "reading": "自分と相手の動機を知り、目標に生かすための分析の道具として読む",
+          "use": "穴・圧・耐性の章を、問題を内の要因と外の要因に分けて、対処を選ぶ枠として使える"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "一人の事例として、自分の見方も解釈の一つと知りながら読む",
+          "use": "三つの遠い視点（忍術の書・臨床の研究・アニメの歌）を、どれか一つに寄せずに並べて味わう例として使える"
+        },
+        {
+          "stage": "strategist",
+          "reading": "五つの見方を、自分と相手を同時に見るひと続きの仕組みとして読む",
+          "use": "三つの軸の章を、誰かのせいにせず、仕組みとして見て関わり方を組み立てる地図として使える"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "分ける線もまた、人が引いた切り口として読む",
+          "use": "五つの見方を相関の少ない切り口として並べ、言葉で記述しきれない心のいまを指す材料になる"
+        },
+        {
+          "stage": "unitive",
+          "reading": "分けずに、そのまま見届けることとして読む",
+          "use": "止観の章（初期化して、そのまま見る）だけで足りる"
+        }
+      ]
+    },
+    "method-ldd-input": {
+      "about": "やり方のページが段階ごとにどう読まれそうか。二つの列は Claude の推測で、言葉の受け取られ方（words）とは別の組。まとめのページには出さない",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "どう読みそうか",
+          "type": "text",
+          "key": "reading"
+        },
+        {
+          "head": "その読みで使える所",
+          "type": "text",
+          "key": "use"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "reading": "Love の語が目に入り、好きなものを作る話として読む",
+          "use": "好きだと感じるものを一つ挙げるだけでも、何が自分を動かしているかを見る入口になる"
+        },
+        {
+          "stage": "self-protective",
+          "reading": "Love を、つけこまれる弱みか、人を動かす手立てとして読む",
+          "use": "何が自分を動かしているかを、人に明かさずに自分で確かめる手がかりになる"
+        },
+        {
+          "stage": "conformist",
+          "reading": "好きなことを仕事にしよう、という励ましや、チームの仲の良さの話として読む",
+          "use": "信頼と安心を見る部を、チームでの関わり方を見直す手がかりとして使える"
+        },
+        {
+          "stage": "expert",
+          "reading": "物理や心理学の語の使い方を、厳密さで読み、たとえを不正確と見る",
+          "use": "章ごとの出典の畳みから原典へたどれるので、論拠を自分の分野の語で確かめ直せる"
+        },
+        {
+          "stage": "achiever",
+          "reading": "成果を出すための動機づけの方法として読む",
+          "use": "入力を整えるふるい（渦を渦として扱っていないか）を、判断の前の点検として使える"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "Love の語の広さを、いろいろな見方がある例として楽しむ",
+          "use": "元の読み物の第一部の、Love と呼ばれてきたものの並びを、一つに決めずに並べて見る例として使える"
+        },
+        {
+          "stage": "strategist",
+          "reading": "駆動源・場・渦を、自分の開発とチームの開発を一つにつなぐ枠として読む",
+          "use": "作ったものと作る人の自己刷新を、同じ確かめて直す行程として見る地図として使える"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "Love も渦も、言葉で切った切り口として読む",
+          "use": "遠い分野のたとえを相関の少ない向きとして並べ、言葉で記述しきれないものを指す材料になる"
+        },
+        {
+          "stage": "unitive",
+          "reading": "Love の語そのものを、説明の要らないものとして受け取る",
+          "use": "説明を読まずに、題の一語だけで足りる"
+        }
+      ]
+    },
+    "method-ldd-input-en": {
+      "about": "method-ldd-input の英語版（Claude の訳・2026-12-23）。日本語の表を直したら、同じ作業で合わせる",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "Stage",
+          "type": "stage"
+        },
+        {
+          "head": "How it may be read",
+          "type": "text",
+          "key": "reading"
+        },
+        {
+          "head": "What can be used with that reading",
+          "type": "text",
+          "key": "use"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "label": "Impulsive",
+          "reading": "The word Love catches the eye, and it is read as a story about making things one likes",
+          "use": "Even naming one thing one feels one likes becomes an entrance to seeing what is moving oneself"
+        },
+        {
+          "stage": "self-protective",
+          "label": "Self-protective",
+          "reading": "Love is read as a weakness that can be taken advantage of, or as a means of moving people",
+          "use": "It becomes a clue for checking by oneself what is moving oneself, without revealing it to others"
+        },
+        {
+          "stage": "conformist",
+          "label": "Conformist",
+          "reading": "Read as a call to make one's work out of what one likes, or as a story about a team getting along well",
+          "use": "The part that looks at trust and reassurance can be used as a clue for looking again at how one relates to others in a team"
+        },
+        {
+          "stage": "expert",
+          "label": "Expert",
+          "reading": "The use of words from physics and psychology is read for its rigor, and the analogies are seen as inaccurate",
+          "use": "The originals can be reached from the folds of sources in each chapter, so the grounds can be rechecked in the words of one's own field"
+        },
+        {
+          "stage": "achiever",
+          "label": "Achiever",
+          "reading": "Read as a method of motivation for producing results",
+          "use": "The sieve that arranges the input (is one treating vortices as vortices?) can be used as a check before a judgment"
+        },
+        {
+          "stage": "pluralist",
+          "label": "Pluralist",
+          "reading": "The breadth of the word Love is enjoyed as an example of there being various ways of seeing",
+          "use": "The line-up of what has been called Love, in Part 1 of the original reader, can be used as an example of looking at things side by side without settling on one"
+        },
+        {
+          "stage": "strategist",
+          "label": "Strategist",
+          "reading": "The driving source, the field and the vortex are read as a frame that joins the development of oneself and the development of a team into one",
+          "use": "It can be used as a map for seeing what was made and the self-renewal of the person making it as the same stages of checking and fixing"
+        },
+        {
+          "stage": "construct-aware",
+          "label": "Construct-aware",
+          "reading": "Love and the vortex too are read as cuts made with words",
+          "use": "It becomes material for lining up analogies from distant fields as directions with little correlation, and pointing at what cannot be fully described in words"
+        },
+        {
+          "stage": "unitive",
+          "label": "Unitive",
+          "reading": "The word Love itself is received as something that needs no explanation",
+          "use": "The one word in the title is enough, without reading the explanation"
+        }
+      ]
+    },
+    "method-site-multiview": {
+      "about": "やり方のページが段階ごとにどう読まれそうか。二つの列は Claude の推測で、言葉の受け取られ方（words）とは別の組。まとめのページには出さない",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "どう読みそうか",
+          "type": "text",
+          "key": "reading"
+        },
+        {
+          "head": "その読みで使える所",
+          "type": "text",
+          "key": "use"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "reading": "図や語が多いので、いま自分に役立つ所があるかで拾い読みする",
+          "use": "目についた図や語を一つ覚えておくと、あとで別のページへの入口になる"
+        },
+        {
+          "stage": "self-protective",
+          "reading": "どのページを使えば得をするか、近道はどこかを探して読む",
+          "use": "やり方のページを、すぐ手に取れる道具の棚として使える"
+        },
+        {
+          "stage": "conformist",
+          "reading": "ページの種類の分け方を、決まった型として受け取る。設計の語や、[ゲームワールドモデル](site-game-world.html)と[魔導書](site-grimoire.html)の二つのたとえを、場にそぐわないと感じることもある",
+          "use": "種類の表や辞書の表を、ページを探すときの対応表として、そのまま使える"
+        },
+        {
+          "stage": "expert",
+          "reading": "C4・UML・DITA の本来の描き方と比べ、このサイトへの当てはめ方の粗さを見る",
+          "use": "図は設計の語のまま描いてあるので、元の描き方と照らして確かめられる"
+        },
+        {
+          "stage": "achiever",
+          "reading": "このサイトが何の役に立つかで読み、使える道具とその説明書を探す",
+          "use": "やり方・ライブラリ・テストコードを、自分のプロジェクトの道具・説明書・点検として使える"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "四つの見方と二つのたとえを、どれも等しく成り立つ見方として並べて楽しむ",
+          "use": "同じリポジトリが、見る側によって別のシステムに見えることを確かめる例として使える"
+        },
+        {
+          "stage": "strategist",
+          "reading": "四つの見方と三つの読みを、一つの設計にどう組み合わせるかで読む",
+          "use": "図どうしの対応をたどり、サイト全体の地図として使える"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "たとえも図も、言葉で切った部分の切り口として読む",
+          "use": "[三つの軸で照らす](three-axes.html)（互いに遠い三つの見方から照らし、三つが引き合う所として指すこと）ための材料になる。言葉では記述できないものを、切り口のあいだの緊張を保ったまま指せる"
+        },
+        {
+          "stage": "unitive",
+          "reading": "四つの見方も、たとえも、ほかの段階の読みも、一つの全体の中にあるものとして、見守るように読む。どれか一つを正しいと選ばない",
+          "use": "どの読みも、同じ一つのリポジトリの別の顔として、そのまま受け取れる"
+        }
+      ]
+    },
+    "method-creation-framework-use": {
+      "about": "やり方のページが段階ごとにどう読まれそうか。二つの列は Claude の推測で、言葉の受け取られ方（words）とは別の組。まとめのページには出さない",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "どう読みそうか",
+          "type": "text",
+          "key": "reading"
+        },
+        {
+          "head": "その読みで使える所",
+          "type": "text",
+          "key": "use"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "reading": "五つの語を、いま自分が感じていることの名前として読む",
+          "use": "「いまはもやもやの波か、ぱっと見えた渦か」と一語当てはめるだけでも、自分のいまに気づく入口になる"
+        },
+        {
+          "stage": "self-protective",
+          "reading": "相手や場がいまどの段にいるかを見抜き、物事を自分に有利に動かす手立てとして読む",
+          "use": "縁の問い（何と何が向かい合い、ぶつかっているか）を、どこで衝突が起きているかを見つける見立てとして使える"
+        },
+        {
+          "stage": "conformist",
+          "reading": "三つの手順と確かめる問いを、順にこなす決まった型として読む",
+          "use": "手順 1 から 3 の確かめる問いを、そのまま順に答える点検の一覧として使える"
+        },
+        {
+          "stage": "expert",
+          "reading": "五つの語の定義が正しいか、たとえの当てはめが原典と合っているかで読む",
+          "use": "小窓で開く見極める点の表と、概念ページのたとえごとの原典のリンクを、当てはめの粗さを確かめる物差しとして使える"
+        },
+        {
+          "stage": "achiever",
+          "reading": "仕事やプロジェクトのいまを見立て、次の手を選ぶための分析の枠として読む",
+          "use": "スケールを決めてから当てはめる手順を、いまどの段かを見立て、次にどこへ働きかけるかを選ぶ枠として使える"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "会議の一例と、概念ページの物理・宗教・神話・生命・数学・流体・チームのたとえを、どれも等しく成り立つ見方として並べて読む",
+          "use": "同じ五つの語が、さまざまな分野で、それぞれ違う形で当てはまることを確かめる例として使える"
+        },
+        {
+          "stage": "strategist",
+          "reading": "入れ子のスケールを行き来し、短い時間の段と長い時間の段のつながりを、一つの仕組みとして読む",
+          "use": "別の範囲に分けた当てはめを並べ、あるスケールの気づきが、別のスケールの揺らぎになる道をたどる手がかりとして使える"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "五つの語も、スケールの区切りも、人が引いた切り口として読む",
+          "use": "どの段にも収まらない所を、収まらないまま残す手順として使える。[三つの軸で照らす](three-axes.html)（互いに遠い三つの見方から照らし、三つが引き合う所として指すこと）ための材料になる"
+        },
+        {
+          "stage": "unitive",
+          "reading": "当てはめて分けることより、気づきが次の揺らぎになる流れを、そのまま見届けることとして読む",
+          "use": "三つの手順の中で、とくに手順 3（気づきを置く）"
+        }
+      ]
+    },
+    "method-project-pattern-adapter": {
+      "about": "やり方のページが段階ごとにどう読まれそうか。二つの列は Claude の推測で、言葉の受け取られ方（words）とは別の組。まとめのページには出さない",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "どう読みそうか",
+          "type": "text",
+          "key": "reading"
+        },
+        {
+          "head": "その読みで使える所",
+          "type": "text",
+          "key": "use"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "reading": "話が通じないもどかしさを、すぐになくしてくれる表として読む",
+          "use": "手順 1 は、言い換えを考えずに、自分の言葉と相手の言葉を書くだけで始められる"
+        },
+        {
+          "stage": "self-protective",
+          "reading": "相手の言葉を先に押さえて、こちらの求めを通す手立てとして読む",
+          "use": "相手は何が手に入れば次へ進めるか（手順 1 の問い）を、やりとりの前につかんでおく控えとして使える"
+        },
+        {
+          "stage": "conformist",
+          "reading": "みんなの言葉をそろえて、すれ違いをなくす決まりとして読む",
+          "use": "表を全員で同じものとして持つと、話が食い違ったときに、誰かを責めるより先に、表を見て確かめられる"
+        },
+        {
+          "stage": "expert",
+          "reading": "左右の言葉の当て方が正確か、ソフトウェアのアダプターの定義と合っているかで読む",
+          "use": "手順 4 の当たらない所を挙げる問いを、表の粗さを確かめる物差しとして使える"
+        },
+        {
+          "stage": "achiever",
+          "reading": "立場の違う人と、早く確かに成果へ進むための方法として読む",
+          "use": "手順 5 の、一件だけ試し、実際に起きたことと合っていたかを見て表を直す進め方を、そのまま仕事の計画に入れられる"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "どちらの言葉も書き換えない、という所を拾い、両方の見方を等しく大切にするやり方として読む",
+          "use": "両側の人が見て自分の言葉だと分かるか（手順 3 の問い）を、表がどちらかに寄っていないかを話し合う材料として使える"
+        },
+        {
+          "stage": "strategist",
+          "reading": "対応の表を、言葉だけでなく、利害やおそれも含めた人と人の関わりの一部として読む",
+          "use": "三つの境目の表（アダプターでは足りない場面）を、表を置くか、先に話し合うかを見分ける手がかりとして使える"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "左右の言葉も、同じものか別々のものかという分け方も、人が引いた切り口として読む",
+          "use": "同じ例が、群盲象を評すと構造類似のどちらにも読めるとき、どちらかに決めきらずに、両方の表を並べてみる手がかりとして使える"
+        },
+        {
+          "stage": "unitive",
+          "reading": "両側を、もともと一つの営みの現れとして受け取り、表は、しばらく間に置かれているものと見る",
+          "use": "保持論点の一つ目（表は、いつまで間に置いておくとよいか）を急いで決めずに、両側の言葉が変わっていく様子を見守る見方として使える"
+        }
+      ]
+    },
+    "method-project-pattern-facade": {
+      "about": "やり方のページが段階ごとにどう読まれそうか。二つの列は Claude の推測で、言葉の受け取られ方（words）とは別の組。まとめのページには出さない",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "どう読みそうか",
+          "type": "text",
+          "key": "reading"
+        },
+        {
+          "head": "その読みで使える所",
+          "type": "text",
+          "key": "use"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "reading": "言葉を丸で囲み、線でつなぐと図ができていくことを、その場のおもしろさとして読む",
+          "use": "手順 1 は、順番も大きさも決めずに、思いついた言葉を囲むだけで始められる"
+        },
+        {
+          "stage": "self-protective",
+          "reading": "入口を先に押さえて、中の人や資料を、自分に有利に動かす手立てとして読む",
+          "use": "入口の一枚の「どんなときに開くか」と「行き先」を、困ったときに、どこを見て誰に聞くかをつかむ控えとして使える"
+        },
+        {
+          "stage": "conformist",
+          "reading": "五つの手順を、順番どおりに進める決まった型として読む。入口の一枚は、みんなが従う目次に見える",
+          "use": "入口の言葉をチームでそろえておくと、新しく来た人に、誰でも同じ案内ができる"
+        },
+        {
+          "stage": "expert",
+          "reading": "ソフトウェアのファサードの定義と合っているか、線の名前が正確かで読む",
+          "use": "手順 3 の問い（丸・線・丸を続けて読むと、意味の通る文になるか）を、線を一本ずつ確かめる物差しとして使える"
+        },
+        {
+          "stage": "achiever",
+          "reading": "引き継ぎや立ち上げを、早く確かに進めるための方法として読む",
+          "use": "入口の一枚に書く五つのことを、次の引き継ぎの前にそろえるものの一覧として使える"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "描く人が違えば、線の集まる所も違うのではないかと見て、どの入口も一つの見方として読む",
+          "use": "立場の違う人がそれぞれ描いた図を並べ、同じ中身に入口を二つ付けるかどうかを話し合う材料として使える"
+        },
+        {
+          "stage": "strategist",
+          "reading": "入口・ツリー・横の線と、使った人の迷いを、影響し合う一つの仕組みとして読む",
+          "use": "迷った所から 1 か 2 へ戻る線を、中身が変わっても入口を直し続ける仕組みとして使える"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "丸も線も、線の名前も、人が引いた切り口として読む。入口が見せるものと一緒に、見えなくするものにも目が向く",
+          "use": "保持論点の一つ目（線が集まる所は、ほんとうに重要な所か）を、閉じずに持ったまま入口を見直す問いとして使える"
+        },
+        {
+          "stage": "unitive",
+          "reading": "入口と中身を分けて置きながら、どちらも同じ一つの営みの現れとして受け取る",
+          "use": "入口を完成させることを急がず、いま線がどこに集まっているかを見守る見方として使える"
+        }
+      ]
+    },
+    "method-ai-comprehension-debt": {
+      "about": "やり方のページが段階ごとにどう読まれそうか。二つの列は Claude の推測で、言葉の受け取られ方（words）とは別の組。まとめのページには出さない",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "どう読みそうか",
+          "type": "text",
+          "key": "reading"
+        },
+        {
+          "head": "その読みで使える所",
+          "type": "text",
+          "key": "use"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "reading": "理解負債の語より、AI に任せれば速く作れる、という所を拾って読む",
+          "use": "自分で書く所を一つだけ決めておくと、どこで借りているかに気づく入口になる"
+        },
+        {
+          "stage": "self-protective",
+          "reading": "分からない所を、人に見せずに済ませる工夫として読む",
+          "use": "返せない分の置き場（3 章のお金の形の表）を、自分の分からない所を自分で把握しておく台帳として使える"
+        },
+        {
+          "stage": "conformist",
+          "reading": "決まりと検査に任せておけば安心できる型として読む",
+          "use": "3 章のお金の形の表の返す力を、チームの決まりや検査を見直す手がかりとして使える"
+        },
+        {
+          "stage": "expert",
+          "reading": "負債やポートフォリオの語の当てはめ方と、4 章の数の数え方の粗さを見る",
+          "use": "注の畳みから元のノートへたどれるので、数え方を自分の記録で確かめ直せる"
+        },
+        {
+          "stage": "achiever",
+          "reading": "速く作り続けるための、借りの配分の手順として読む",
+          "use": "コアと周辺の分け方を、どこまで AI に任せるかを決める前の点検として使える"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "どこまで借りるかに正解は無い、という所を、人ごとに違う配分の例として読む",
+          "use": "このサイトの配分を、自分の場の配分と並べて見る一例として使える"
+        },
+        {
+          "stage": "strategist",
+          "reading": "借り・返す力・ハーネスを、人と AI の仕組み全体を組む枠として読む",
+          "use": "4 章のずれの割合の表のように、記録から人の判定が要る所を見つけ、決まりと検査に移す所を選ぶ地図として使える"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "元手・借り・返す力も、お金の語で切った一つの切り口として読む",
+          "use": "5 章の残る問いを、閉じずに抱えておく問いとして使える"
+        },
+        {
+          "stage": "unitive",
+          "reading": "借りも返しも、人と AI が作る流れの一部として、そのまま受け取る",
+          "use": "配分の良し悪しを決めずに、今どこで借りて、どこで返しているかを見守る見方として使える"
+        }
+      ]
+    },
+    "method-ai-cherny-12": {
+      "about": "やり方のページが段階ごとにどう読まれそうか。二つの列は Claude の推測で、言葉の受け取られ方（words）とは別の組。まとめのページには出さない",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "どう読みそうか",
+          "type": "text",
+          "key": "reading"
+        },
+        {
+          "head": "その読みで使える所",
+          "type": "text",
+          "key": "use"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "reading": "「作った人の使い方」という所に引かれ、すぐ試せそうな項目だけを拾って読む",
+          "use": "12 項目の表から、気になる一つを選んで試す入口になる"
+        },
+        {
+          "stage": "self-protective",
+          "reading": "真似すれば楽ができる項目と、しなくて済む項目を探して読む",
+          "use": "7 章の結果の表を、自分に要らない項目を先に外すための一覧として使える"
+        },
+        {
+          "stage": "conformist",
+          "reading": "Claude Code を作った人のやり方なので、正しい手本として受け取る",
+          "use": "12 項目の表を、自分の場にまだ無いものを見つける点検の表として使える"
+        },
+        {
+          "stage": "expert",
+          "reading": "検査や点検の表の作り方と、6 章の数の数え方の粗さを見る",
+          "use": "検査の道具も数の記録も公開の repo にあるので、自分の手で確かめ直せる"
+        },
+        {
+          "stage": "achiever",
+          "reading": "自分の仕事の成果が上がる項目はどれかを選ぶために読む",
+          "use": "真似する・形を変える・真似しないの分け方を、道具を取り入れる前の判断の手順として使える"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "誰にでも合う一つのやり方は無い、という断りを芯に、場ごとの違いとして読む",
+          "use": "製品のコードを作るチームと、文章を作る一人の repo の違いを、自分の場と並べて見られる"
+        },
+        {
+          "stage": "strategist",
+          "reading": "どこを AI に任せ、どこに人の判断を残すかという、仕組み全体の組み方として読む",
+          "use": "5 章のレビューと承認の分け方を、自分の仕組みの境目を引き直す材料に使える"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "12 項目も四つの分け方も、一つの切り取り方として読む",
+          "use": "項目に当たらない所を、自分の物差しを見直す手がかりとして使える"
+        },
+        {
+          "stage": "unitive",
+          "reading": "真似したことも、しなかったことも、人と AI の作業が形を変えていく流れの一部として受け取る",
+          "use": "良し悪しを決めずに、いまの自分の作業の形を眺める一枚として使える"
+        }
+      ]
+    },
+    "emotion-naming": {
+      "about": "感情を言い表す言葉の細かさ（Cook-Greuter 2013 の要約）。自我の発達段階とは と 信頼とは の両方が、ここから出す。items は重なる記述で、文のほうが広い行もある",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage"
+        },
+        {
+          "head": "感情をどう言い表すか",
+          "type": "items",
+          "key": "naming"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "naming": {
+            "items": [
+              "sp-emo-2"
+            ],
+            "text": "気分が悪い、動揺している、興奮している、怒っている、のような、ごく単純な感情だけを分ける。体の言葉で、体でないものを言うことがある"
+          }
+        },
+        {
+          "stage": "conformist",
+          "naming": {
+            "items": [
+              "conf-emo-2",
+              "conf-emo-1"
+            ],
+            "text": "悲しい、嬉しい、緊張している、動揺している、のような「受け入れられる」感情を言い、細かくは分けない。内面の感情への言及は型どおりで、文化の期待に沿う。否定的な気持ちや失望は、過度に前向きな気持ちと熱意を見せることで打ち消されることが多く、怒りなどの気持ちは抑えられて、気づきにまで届くことが少ない"
+          }
+        },
+        {
+          "stage": "expert",
+          "naming": {
+            "items": [
+              "exp-emo-1"
+            ],
+            "text": "心の状態を言う言葉が、少し細かくなり始める。心のことは、変わらない気分や性格の言葉でとらえる。恥や罪悪感は、単純な言葉で言うか、理屈で片づける"
+          }
+        },
+        {
+          "stage": "achiever",
+          "naming": {
+            "items": [
+              "ach-emo-1",
+              "ach-emo-2"
+            ],
+            "text": "人であることのいろいろな面を、ずっと細かく分けられるようになる。見かけと感情、言われたことと言われなかったことを分ける。今の自分の理解に合わない感情を、否認したり人に投げたりするより、探ろうとする。そうした防衛は使い続けるが、見られる経験の範囲が広がる。分けた感情を言い表し、矛盾する性質を自分のものとして持てる（「私は楽観的な悲観主義者だ」）"
+          }
+        },
+        {
+          "stage": "pluralist",
+          "naming": {
+            "items": [
+              "plu-emo-2"
+            ],
+            "text": "感情が体じゅうに広がっていることに気づき、感情と考えと体の感覚が互いに影響し合うことに気づき始める"
+          }
+        },
+        {
+          "stage": "strategist",
+          "naming": {
+            "items": [
+              "str-emo-1",
+              "str-emo-2"
+            ],
+            "text": "両価的な気持ちは自然なものだと分かる。似た感情の細かな違いを見分ける。悲しみ、嘆き、後悔、失望などを分けるだろう、と著者は例に挙げる"
+          }
+        },
+        {
+          "stage": "construct-aware",
+          "naming": {
+            "items": [
+              "ca-emo-2"
+            ],
+            "text": "自分の感情と理屈の処理の型に注意を向け始める。どんな感情も感じられるが、感じたり表したりしたそのそばから、その感情の確かさと適切さを問い直す"
+          }
+        }
+      ]
     }
   },
   "features": {
@@ -5586,7 +7685,7 @@
         "reading": "構想の受け取られ方（推測）"
       },
       "notes": [
-        "同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「[発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)」の章「同じ言葉が、段階で違って受け取られる」）。クック＝グロイターも、ほとんどどんな概念との関わり方も、発達の道のりに沿って違って見える、と書き、その例に時間を挙げています（2013 年、p.10）。この表は、その仮説を構想という語に当て、成人の発達の研究から推測したものです。研究者が「構想」という語について書いたものではありません。",
+        "同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「<a href=\"developmental-stages.html#同じ言葉が段階で違って受け取られる\" data-peek-remote>発達段階とは</a>」の章「同じ言葉が、段階で違って受け取られる」）。クック＝グロイターも、ほとんどどんな概念との関わり方も、発達の道のりに沿って違って見える、と書き、その例に時間を挙げています（2013 年、p.10）。この表は、その仮説を構想という語に当て、成人の発達の研究から推測したものです。研究者が「構想」という語について書いたものではありません。",
         "根拠の列は、クック＝グロイター（2013 年）の段階ごとの記述のうち、先の時間に関わるものと、不安・おそれを、面の名を添えて並べたものです。達成者の行だけ、オファロン（2020 年）の記述も入れています。推測の列は、同じ行の根拠を構想に当てた Claude の推測です。クック＝グロイターは、不安やおそれを、段階によって「主な不安」「抑うつ」「おそれ」と違う見出しで書いています。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
         "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
       ],
@@ -5623,11 +7722,11 @@
           "label": "構成への気づき（Construct-aware／Ego-aware）"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "susumekata",
-      "page": "susumekata",
+      "page": "what-is-project-design",
       "lang": "ja",
       "term": "プロジェクトデザイン",
       "yomi": "ぷろじぇくとでざいん",
@@ -5637,7 +7736,7 @@
         "reading": "進め方の見え方（推測）"
       },
       "notes": [
-        "同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「[発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)」の章「同じ言葉が、段階で違って受け取られる」）。この表は、その仮説を、進め方を選び直すことに当てたものです。",
+        "同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「<a href=\"developmental-stages.html#同じ言葉が段階で違って受け取られる\" data-peek-remote>発達段階とは</a>」の章「同じ言葉が、段階で違って受け取られる」）。この表は、その仮説を、進め方を選び直すことに当てたものです。",
         "根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた不安・おそれです。原典は、段階によって「主な不安」「抑うつ」「おそれ」と違う見出しで書いていますが、このページでは、不安・おそれを分けずに、一つの列で扱います。構成への気づきの行には、目的や時間まで人が作ったものだと気づく、という記述も入れています。ユニティブは、原典が主な不安を挙げていないので、ほかの面の記述を入れています（このページのほかの表も同じです）。推測の列は、同じ行の根拠からこのページが推測したものです。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
         "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
       ],
@@ -5675,7 +7774,7 @@
           "reading": "susumekata-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "susumekata-minaoshi",
@@ -5688,7 +7787,7 @@
         "reading": "説明し直しても届かないわけと、聞けるようになるもの（推測）"
       },
       "notes": [
-        "根拠は、第一章の段階の表（「プロジェクトデザイン」の受け取られ方）と同じ、クック＝グロイター（2013 年）が段階ごとに書いた不安・おそれで、同じ記述を二度並べないよう、根拠の列を省いています。「進め方から見直そう」がどう聞こえうるかは、第一章の表の推測の列にあたります。この表の推測の列は、同じ段階の根拠からこのページが推測したもので、説明し直しても届かないわけと、何が失われないと分かれば聞けるか、の二つを一つの欄に並べています。ユニティブは、原典が主な不安を挙げていないので、ほかの面の記述を根拠にしています。",
+        "根拠は、「プロジェクトデザイン」の受け取られ方の表と同じ、クック＝グロイター（2013 年）が段階ごとに書いた不安・おそれで、同じ記述を二度並べないよう、根拠の列を省いています。「進め方から見直そう」がどう聞こえうるかは、その表の推測の列にあたります。この表の推測の列は、同じ段階の根拠からこのページが推測したもので、説明し直しても届かないわけと、何が失われないと分かれば聞けるか、の二つを一つの欄に並べています。ユニティブは、原典が主な不安を挙げていないので、ほかの面の記述を根拠にしています。",
         "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
       ],
       "rows": [
@@ -5726,7 +7825,7 @@
         }
       ],
       "basis_ref": "susumekata",
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "susumekata-project",
@@ -5777,7 +7876,7 @@
           "reading": "susumekata-project-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "susumekata-outcome",
@@ -5828,7 +7927,7 @@
           "reading": "susumekata-outcome-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "susumekata-pm",
@@ -5879,7 +7978,7 @@
           "reading": "susumekata-pm-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "susumekata-plan",
@@ -5930,7 +8029,7 @@
           "reading": "susumekata-plan-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "susumekata-design",
@@ -5981,7 +8080,7 @@
           "reading": "susumekata-design-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "comprehension-debt",
@@ -6029,7 +8128,7 @@
           "label": "構成への気づき（Construct-aware／Ego-aware）"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "comprehension-debt-gap",
@@ -6077,7 +8176,7 @@
           "label": "構成への気づき（Construct-aware／Ego-aware）"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "comprehension-debt-term",
@@ -6125,7 +8224,7 @@
           "label": "構成への気づき（Construct-aware／Ego-aware）"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "empathy",
@@ -6139,9 +8238,9 @@
         "reading": "「共感」の受け取られ方（推測）"
       },
       "notes": [
-        "同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「[発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)」の章「同じ言葉が、段階で違って受け取られる」）。この表は、その仮説を「共感」の語に当てたものです。",
+        "同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「<a href=\"developmental-stages.html#同じ言葉が段階で違って受け取られる\" data-peek-remote>発達段階とは</a>」の章「同じ言葉が、段階で違って受け取られる」）。この表は、その仮説を「共感」の語に当てたものです。",
         "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、自分と他人の境に触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠を「共感」の語に当てた Claude の推測です。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
-        "この章で見た発達の原典のどれも、同じ「共感」の語が、段階ごとに違うものを指す、とは書いていません。原典が書いているのは、段階ごとに自分と他人の境の持ち方が違うことと、共感する力が増すのは多元の段階だ、のように、段階の説明の中で共感の語を使うところまでです。",
+        "「共感とは」で見た発達の原典のどれも、同じ「共感」の語が、段階ごとに違うものを指す、とは書いていません。原典が書いているのは、段階ごとに自分と他人の境の持ち方が違うことと、共感する力が増すのは多元の段階だ、のように、段階の説明の中で共感の語を使うところまでです。",
         "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
       ],
       "rows": [
@@ -6178,7 +8277,7 @@
           "reading": "empathy-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "psychological-safety",
@@ -6192,7 +8291,7 @@
         "reading": "「心理的安全性を高めよう」がどう聞こえやすいか（推測）"
       },
       "notes": [
-        "根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた不安・おそれと防衛に、一部の段階について書いた、引き寄せられる組織の記述を足したものです。推測の列は、研究に書かれたものではありません。根拠の列と、このページの第四部の章「よくある誤解」をもとに、Claude が整理したものです。順応の段階で、大きな存在に受け入れられ、守られることを求める、という点だけは、クック＝グロイターが書いています（p.34）。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
+        "根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた不安・おそれと防衛に、一部の段階について書いた、引き寄せられる組織の記述を足したものです。推測の列は、研究に書かれたものではありません。根拠の列と、「心理的安全性とは」の第四部の章「受け取り方のずれ」をもとに、Claude が整理したものです。順応の段階で、大きな存在に受け入れられ、守られることを求める、という点だけは、クック＝グロイターが書いています（p.34）。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
         "段階ごとに人が引き寄せられる組織の記述はありますが、その組み合わせで組織がよく機能することを確かめた研究は、調べた範囲では見当たりませんでした。",
         "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
       ],
@@ -6227,7 +8326,7 @@
           "label": "構成への気づき（Construct-aware／Ego-aware）"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "psychological-safety-policy",
@@ -6275,7 +8374,7 @@
           "label": "構成への気づき（Construct-aware／Ego-aware）"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "psychological-safety-en",
@@ -6288,7 +8387,7 @@
         "reading": "How \"Let's raise psychological safety\" tends to sound (inference)"
       },
       "notes": [
-        "The basis column gives what Cook-Greuter (2013) wrote for each stage about anxiety and fear and about defenses, with her descriptions, for some stages, of the kinds of organization people are drawn to. The inference column is not written in the research. Claude arranged it from the basis column and from the chapter Common misunderstandings in Part 4 of this page. Only one point, that at the Conformist stage people seek to be accepted and protected by something larger, is something Cook-Greuter wrote (p.34).",
+        "The basis column gives what Cook-Greuter (2013) wrote for each stage about anxiety and fear and about defenses, with her descriptions, for some stages, of the kinds of organization people are drawn to. The inference column is not written in the research. Claude arranged it from the basis column and from the chapter Gaps in how it is received in Part 4 of this page. Only one point, that at the Conformist stage people seek to be accepted and protected by something larger, is something Cook-Greuter wrote (p.34). She writes that the descriptions of the last two stages (Construct-aware and Unitive) are more tentative than those up to Strategist, because few people score there and the descriptions rest on sentence completion tests (p.74).",
         "There are descriptions of the organizations people at each stage are drawn to, but within the range we searched we found no research confirming that organizations function well with those combinations.",
         "The order of the stages is not a ranking of better and worse, and the table is not for judging people."
       ],
@@ -6322,7 +8421,7 @@
           "reading": "psychological-safety-en-construct-aware"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "psychological-safety-en-policy",
@@ -6335,7 +8434,7 @@
         "reading": "Shapes that measures and rules tend to take (inference)"
       },
       "notes": [
-        "The basis column gives what Cook-Greuter (2013) wrote for each stage about anxiety and fear, defenses, and the relation to rules and rightness. The inference column is not written in the research. Claude arranged it from the basis column.",
+        "The basis column gives what Cook-Greuter (2013) wrote for each stage about anxiety and fear, defenses, and the relation to rules and rightness. The inference column is not written in the research. Claude arranged it from the basis column. She writes that the descriptions of the last two stages (Construct-aware and Unitive) are more tentative than those up to Strategist, because few people score there and the descriptions rest on sentence completion tests (p.74).",
         "The order of the stages is not a ranking of better and worse, and the table is not for judging people."
       ],
       "rows": [
@@ -6368,7 +8467,7 @@
           "reading": "psychological-safety-en-policy-construct-aware"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "emotion",
@@ -6382,7 +8481,7 @@
         "reading": "「感情」の受け取られ方（推測）"
       },
       "notes": [
-        "同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「[発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)」の章「同じ言葉が、段階で違って受け取られる」）。クック＝グロイターも、ほとんどどんな概念との関わり方も発達の道のりに沿って違って見え、ある概念が何を意味するかは、それを使う人とその概念との関わり方による、と書いています（2013 年、pp.10–11）。この表は、その仮説を「感情」の語に当てたものです。",
+        "同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「<a href=\"developmental-stages.html#同じ言葉が段階で違って受け取られる\" data-peek-remote>発達段階とは</a>」の章「同じ言葉が、段階で違って受け取られる」）。クック＝グロイターも、ほとんどどんな概念との関わり方も発達の道のりに沿って違って見え、ある概念が何を意味するかは、それを使う人とその概念との関わり方による、と書いています（2013 年、pp.10–11）。この表は、その仮説を「感情」の語に当てたものです。",
         "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、自分の感情の扱い（どこまで気づき、言い表し、対象として見られるか）に触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠を「感情」の語に当てた Claude の推測です。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
         "クック＝グロイターが段階ごとに書いているのは、感情の扱われ方の違いです。「感情」という語について、段階ごとにどう受け取られるかを書いたわけではありません。",
         "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
@@ -6421,7 +8520,7 @@
           "reading": "emotion-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "ms-kugiri",
@@ -6468,7 +8567,7 @@
           "reading": "ms-kugiri-construct-aware"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "ms-keikaku",
@@ -6515,7 +8614,7 @@
           "reading": "ms-keikaku-construct-aware"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "ms-kimari",
@@ -6562,7 +8661,7 @@
           "reading": "ms-kimari-construct-aware"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "ms-kimekata",
@@ -6609,7 +8708,7 @@
           "reading": "ms-kimekata-construct-aware"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "ms-fuan",
@@ -6656,7 +8755,7 @@
           "reading": "ms-fuan-construct-aware"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "ms-furikaeri",
@@ -6703,7 +8802,7 @@
           "reading": "ms-furikaeri-construct-aware"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "falling",
@@ -6754,7 +8853,7 @@
           "reading": "falling-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "protected-holes",
@@ -6805,7 +8904,7 @@
           "reading": "protected-holes-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "trust",
@@ -6864,7 +8963,7 @@
           "reading": "trust-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "love",
@@ -6923,7 +9022,7 @@
           "reading": "love-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "knowledge-trust",
@@ -6971,7 +9070,7 @@
           "reading": "knowledge-trust-construct-aware"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "thinking",
@@ -7019,7 +9118,7 @@
           "reading": "thinking-construct-aware"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "ku",
@@ -7071,7 +9170,7 @@
           "reading": "ku-unitive"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
     },
     {
       "id": "leadership",
@@ -7119,7 +9218,700 @@
           "label": "構成への気づき（Construct-aware／Ego-aware）"
         }
       ],
-      "kind": "adapter"
+      "kind": "test"
+    },
+    {
+      "id": "creation-framework",
+      "page": "creation-framework",
+      "lang": "ja",
+      "term": "創造の現状分析フレームワーク",
+      "yomi": "そうぞうのげんじょうぶんせきふれーむわーく",
+      "title": "「創造の現状分析フレームワーク」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "この枠の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの記述のうち、規則や正しさと、統制と不確かさの記述から選んだものです。推測の列は、物事を見る枠を人から渡されたときに、それが何として受け取られそうかを、同じ行の根拠から Claude が推測したものです。著者が、枠組みの受け取られ方について書いたものではありません。一つの段階の中にも、いくつもの受け取り方がありえます。衝動の段階は、枠を受け取ることに結びつけられる記述を選べなかったので、行を置いていません。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "creation-framework-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "creation-framework-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "creation-framework-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "creation-framework-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "creation-framework-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "creation-framework-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "creation-framework-construct-aware",
+          "label": "構成への気づき（Construct-aware／Ego-aware）"
+        },
+        {
+          "stage": "unitive",
+          "reading": "creation-framework-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "interpersonal-skills",
+      "page": "what-is-interpersonal-skills",
+      "lang": "ja",
+      "term": "人間関係のスキル",
+      "yomi": "にんげんかんけいのすきる",
+      "title": "「人間関係のスキル」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "人間関係のスキルの受け取られ方（推測）"
+      },
+      "notes": [
+        "クック＝グロイター（2013 年）は、人間関係のスキル（interpersonal skills）の語を、順応、戦略家、構成への気づきの段階の説明で使っています。この表は、その記述と、ほかの段階の、人との関わり方の記述を根拠に、「人間関係のスキル」という語の受け取られ方を推測したものです。",
+        "自己保護、専門家、達成者、多元、ユニティブの段階の説明には、この語は出てきません。この五つの行は、人との関わり方などの記述を根拠にしました。根拠の列の頭にある面の名（自分と他人・規則や正しさ など）が、どの特徴を根拠にしたかを示します。",
+        "推測の列は、同じ行の根拠を人間関係のスキルに当てた Claude の推測です。原典にこの形の表はありません。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "interpersonal-skills-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "interpersonal-skills-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "interpersonal-skills-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "interpersonal-skills-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "interpersonal-skills-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "interpersonal-skills-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "interpersonal-skills-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "interpersonal-skills-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "conflict",
+      "page": "conflict",
+      "lang": "ja",
+      "term": "葛藤",
+      "yomi": "かっとう",
+      "title": "「葛藤」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "葛藤の受け取られ方（推測）"
+      },
+      "notes": [
+        "この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「葛藤」という語の受け取られ方を推測したものです。",
+        "順応とユニティブの行は、ぶつかり合いへの向き合い方をじかに述べた記述を根拠にしています。ほかの行には、人との関わり方・守り方・決め方などの記述も使いました。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。",
+        "推測の列は、同じ行の根拠を葛藤に当てた Claude の推測です。原典にこの形の表はありません。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "conflict-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "conflict-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "conflict-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "conflict-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "conflict-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "conflict-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "conflict-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "conflict-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "meeting",
+      "page": "meeting",
+      "lang": "ja",
+      "term": "会議",
+      "yomi": "かいぎ",
+      "title": "「会議」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "会議の受け取られ方（推測）"
+      },
+      "notes": [
+        "この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「会議」という語の受け取られ方を推測したものです。",
+        "多元と戦略家の行は、集まりの中での決め方をじかに述べた記述を根拠にしています。ほかの行には、人との関わり方・守り方・決め方などの記述を使いました。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。",
+        "推測の列は、同じ行の根拠を会議に当てた Claude の推測です。原典にこの形の表はありません。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "meeting-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "meeting-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "meeting-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "meeting-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "meeting-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "meeting-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "meeting-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "meeting-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "negotiation",
+      "page": "negotiation",
+      "lang": "ja",
+      "term": "交渉",
+      "yomi": "こうしょう",
+      "title": "「交渉」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "交渉の受け取られ方（推測）"
+      },
+      "notes": [
+        "この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「交渉」という語の受け取られ方を推測したものです。",
+        "自己保護と達成者の行は、相手の望みや気持ちの扱い方をじかに述べた記述を根拠にしています。ほかの行には、人との関わり方・守り方・決め方などの記述を使いました。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。",
+        "推測の列は、同じ行の根拠を交渉に当てた Claude の推測です。原典にこの形の表はありません。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "negotiation-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "negotiation-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "negotiation-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "negotiation-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "negotiation-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "negotiation-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "negotiation-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "negotiation-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "nemawashi",
+      "page": "nemawashi",
+      "lang": "ja",
+      "term": "根回し",
+      "yomi": "ねまわし",
+      "title": "「根回し」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "根回しの受け取られ方（推測）"
+      },
+      "notes": [
+        "この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「根回し」という語の受け取られ方を推測したものです。",
+        "戦略家の行は、決める前に誰の意見を聞くかをじかに述べた記述を根拠にしています。ほかの行には、人との関わり方・守り方・決め方などの記述を使いました。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。",
+        "推測の列は、同じ行の根拠を根回しに当てた Claude の推測です。原典にこの形の表はありません。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "nemawashi-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "nemawashi-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "nemawashi-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "nemawashi-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "nemawashi-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "nemawashi-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "nemawashi-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "nemawashi-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "mind-body-between",
+      "page": "consciousness-hypothesis",
+      "lang": "ja",
+      "term": "心と身体の間",
+      "yomi": "こころとからだのあいだ",
+      "title": "「心と身体の間」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「心と身体の間」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、体の感覚と、気持ちと、考えの扱いに触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠を「心と身体の間」の語に当てた Claude の推測です。",
+        "原典が、体と心のつながりを名指して書いているのは、多元の段階（個人主義の形・p.57）です。順応・専門家・達成者の説明には、体と心のつながりを名指した所が見つからなかったので、気持ちの扱い方や、確かめ方の記述を根拠にしました。",
+        "著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "mind-body-between-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "mind-body-between-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "mind-body-between-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "mind-body-between-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "mind-body-between-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "mind-body-between-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "mind-body-between-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "mind-body-between-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "creation-definition",
+      "page": "creation-definition",
+      "lang": "ja",
+      "term": "創造",
+      "yomi": "そうぞう",
+      "title": "「創造」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「創造」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、決まりややり方との距離、値打ちの見方、新しいものの探し方に触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠を「創造」の語に当てた Claude の推測です。",
+        "原典は、段階ごとに「創造」という語がどう受け取られるかを書いたものではありません。衝動の段階は、「創造」に結びつけられる記述を選べなかったので、行を置いていません。",
+        "著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "creation-definition-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "creation-definition-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "creation-definition-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "creation-definition-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "creation-definition-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "creation-definition-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "creation-definition-construct-aware",
+          "label": "構成への気づき（Construct-aware／Ego-aware）"
+        },
+        {
+          "stage": "unitive",
+          "reading": "creation-definition-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "consciousness",
+      "page": "consciousness",
+      "lang": "ja",
+      "term": "意識",
+      "yomi": "いしき",
+      "title": "「意識」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「意識」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、自分の内をどこまで見るか、見ている自分をどう見るかに触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠を「意識」の語に当てた Claude の推測です。",
+        "原典は、段階ごとに「意識」という語がどう受け取られるかを書いたものではありません。原典では、consciousness の語が、発達そのものを指すことも、気づきに入ってくるものの場を指すこともあります。",
+        "著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "consciousness-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "consciousness-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "consciousness-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "consciousness-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "consciousness-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "consciousness-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "consciousness-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "consciousness-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "intrinsic-motivation",
+      "page": "intrinsic-motivation-misreadings",
+      "lang": "ja",
+      "term": "内発的動機",
+      "yomi": "ないはつてきどうき",
+      "title": "「内発的動機」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「内発的動機」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、人をどう見るか、正しさをどう分けるかに触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠を「内発的動機」の語に当てた Claude の推測です。",
+        "原典は、段階ごとに「内発的動機」という語がどう受け取られるかを書いたものではありません。内発的動機に良し悪しが付くことを調べた研究（クォンら、2023 年）も、発達の段階は調べていません（要旨で見た範囲）。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人や、論を書いた人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "intrinsic-motivation-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "intrinsic-motivation-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "intrinsic-motivation-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "intrinsic-motivation-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "intrinsic-motivation-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "intrinsic-motivation-strategist"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "design-patterns",
+      "page": "design-patterns",
+      "lang": "ja",
+      "term": "デザインパターン",
+      "yomi": "でざいんぱたーん",
+      "title": "「デザインパターン」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「デザインパターン」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、規則や正しさ・人の見方・感情・先の見通し・統制の記述を拾い、Claude が訳して並べたものです。原典は、デザインパターンという語の受け取られ方を書いていません。著者は、構成への気づきの段階の記述は、当たる人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと断っています（p.74）。推測の列は、同じ行の根拠を「デザインパターン」の語に当てた Claude の推測です。一つの段階の中にも、いくつもの受け取り方がありえます。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "design-patterns-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "design-patterns-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "design-patterns-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "design-patterns-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "design-patterns-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "design-patterns-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "design-patterns-construct-aware",
+          "label": "構成への気づき（Construct-aware／Ego-aware）"
+        }
+      ],
+      "kind": "test",
+      "compact": true,
+      "brief": {
+        "sp-rules": "規則は、目先の得か、罰を避けるために守る",
+        "sp-oth-1": "望みを知られたら、相手に力を握られると感じる",
+        "conf-rules": "規則を問わずに従い、正しいか間違いかに分ける",
+        "conf-instr": "はっきりした指示や助言や導きを好む",
+        "ex-rules": "自分のやり方を唯一の正しいやり方と見る",
+        "ex-oth-3": "人を自分の力と基準で測る",
+        "ex-auth": "専門の知識は、自分を際立たせる手段",
+        "tm-ach-2": "計画的に進め、見直し、新しい目標へ向き直れる",
+        "ach-result": "良い結果を見ることが、自分を確かめる道になる",
+        "pl-rules": "どの見方も等しいと見る",
+        "pl-problem": "解くより先に、何を問題とするかを見定める",
+        "st-rules": "評価し選ぶことを欠かせないと見る",
+        "st-design": "対立しながら頼り合う二つの価値に気を配る",
+        "tm-ca": "目的や時間や自我まで、人が作ったものだと気づく",
+        "ca-uncert": "確かだと思えたことをすべて問い直す"
+      }
+    },
+    {
+      "id": "structural-similarity",
+      "page": "structural-similarity",
+      "lang": "ja",
+      "term": "構造類似",
+      "yomi": "こうぞうるいじ",
+      "title": "「構造類似」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「構造類似」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、規則や正しさ・人の見方・統制と不確かさの記述を拾い、Claude が訳して並べたものです。原典は、「構造類似」という語の受け取られ方を書いていません。推測の列は、同じ行の根拠を、「この二つは、構造が似ています」と人から言われた場面に当てた Claude の推測です。一つの段階の中にも、いくつもの受け取り方がありえます。",
+        "衝動の段階は、この語に結びつけられる記述を選べなかったので、行を置いていません。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "structural-similarity-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "structural-similarity-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "structural-similarity-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "structural-similarity-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "structural-similarity-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "structural-similarity-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "structural-similarity-construct-aware",
+          "label": "構成への気づき（Construct-aware／Ego-aware）"
+        },
+        {
+          "stage": "unitive",
+          "reading": "structural-similarity-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "blind-men-elephant",
+      "page": "blind-men-elephant",
+      "lang": "ja",
+      "term": "群盲象を評す",
+      "yomi": "ぐんもうぞうをひょうす",
+      "title": "「群盲象を評す」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「群盲象を評す」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、人の見方・規則や正しさ・統制と不確かさの記述を拾い、Claude が訳して並べたものです。原典は、「群盲象を評す」という語の受け取られ方を書いていません。推測の列は、同じ行の根拠を、意見の割れた場で「群盲象を評すですね」と人から言われた場面に当てた Claude の推測です。一つの段階の中にも、いくつもの受け取り方がありえます。",
+        "衝動の段階は、この語に結びつけられる記述を選べなかったので、行を置いていません。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "blind-men-elephant-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "blind-men-elephant-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "blind-men-elephant-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "blind-men-elephant-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "blind-men-elephant-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "blind-men-elephant-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "blind-men-elephant-construct-aware",
+          "label": "構成への気づき（Construct-aware／Ego-aware）"
+        },
+        {
+          "stage": "unitive",
+          "reading": "blind-men-elephant-unitive"
+        }
+      ],
+      "kind": "test"
     }
   ]
 }

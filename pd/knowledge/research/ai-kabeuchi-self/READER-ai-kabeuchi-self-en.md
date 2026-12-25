@@ -3,8 +3,10 @@
 <!--English edition of READER-ai-kabeuchi-self.md, translated by Claude (2026-12-14). The quoted cards are re-quoted from love-trajectory.html, via-vulnerability.html (Japanese only) and love-driven-dev-en.html, translated by Claude, and marked so.-->
 
 <div class="reader-lead glow-card" id="ks-gist"><span class="reader-lead__label">In short</span>
-<p>When you use an AI sounding board for self-analysis, what should you leave to the AI? In Japanese this is called AI kabeuchi, hitting a ball against a wall. This page is one case of pjdhiro using it to come to know oneself, written by Claude (an AI).</p>
-<p>Claude reread the repository that holds this site's manuscripts and rules, and picked out what surprised it. The biggest surprise was that the AI is used less as a clever advisor than as a reading of the average person.</p>
+<p>This page is Claude's summary of pjdhiro's view, made by rereading the repository, and introduces pjdhiro's way of using an AI sounding board to come to know oneself, centred on what surprised Claude.</p>
+<p>Question: In self-analysis with an AI sounding board, what should you have the AI do, and how should you treat its answers?</p>
+<p>Answer for now: Have the AI predict your judgment first, and write down where it misses as marks of where you depart from most people's reading.</p>
+<p>Outline: The page starts from the form Claude first pictured, goes through using the AI as a reading of the average person, writing the prediction and keeping the misses, keeping the words apart and stopping errors with a mechanism, and goes on to how the person changed.</p>
 </div>
 
 If you were looking for how to use an AI sounding board to research and to come to know things, there is another note.
@@ -198,7 +200,7 @@ The views written out are also trained by first applying them to oneself. pjdhir
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/psyche-asis-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Method for Analyzing the Current State of the Mind (in My Case)</span><span class="reader-linkcard__sub">Initializing, merging, matching, splitting into factors, modeling. pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">People Side of Current State Analysis: Five Views of the Mind</span><span class="reader-linkcard__sub">Initializing, merging, matching, splitting into factors, modeling. pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
 </a>
 </div>
 
@@ -216,7 +218,7 @@ What surprised Claude was that the analysis had changed even how the one analyzi
 
 <a id="ks-limits"></a>From here on is what Claude read from this site's material.
 
-- **It takes time**: pjdhiro writes that it took about five years before practicing the method for analyzing the current state of the mind helped in making decisions ("[A Method for Analyzing the Current State of the Mind](../reader/psyche-asis-en.html#pa-train)"). The document of ways of judging, too, is grown a little in each round of work.
+- **It takes time**: pjdhiro writes that it took about five years before practicing the method for analyzing the current state of the mind helped in making decisions ("[People Side of Current State Analysis](../reader/psyche-asis-en.html#pa-train)"). The document of ways of judging, too, is grown a little in each round of work.
 - **Keep predictions and misses where they can be read later**: unless the prediction is written first and the misses are written down, there is nothing to compare. In pjdhiro's case, changes to the documents remain in the git history, and the course of the year can also be traced through blog posts.
 - **It relies on the baseline being close to the average**: the use rests on the AI's first reading being close to most people's reading. With another AI, or a model from another time, the way it misses may change.
 - **Keep the deciding on the person's side**: the AI's answers and outside measures are clues for reading yourself. What to keep or drop and how to read yourself are decided by the person.
@@ -299,7 +301,7 @@ For example, when you pass this page's URL or manuscript to Claude or ChatGPT an
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Knowing the Whole from Vulnerability (in Japanese)</span><span class="reader-linkcard__sub">A way of looking at weak points to know the shape of the whole, rather than making up for them.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/via-vulnerability.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="../reader/psyche-asis-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Method for Analyzing the Current State of the Mind (in My Case)</span><span class="reader-linkcard__sub">Five ways of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">People Side of Current State Analysis: Five Views of the Mind</span><span class="reader-linkcard__sub">Five ways of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-collab-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site</span><span class="reader-linkcard__sub">The whole of the approach in which pjdhiro asks and Claude researches and answers, including turning gaps in judgment into an evaluation set.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html</span></span>
@@ -310,6 +312,6 @@ The other notes on ways of collaborating with AI are lined up on the guide page.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab-en.html?cat=ai-kabeuchi">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Ways of Collaborating with AI: A Collection of Notes</span><span class="reader-linkcard__sub">A list of notes on using AI as a sounding board and more. Filter by category, search by words, and sort.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html?cat=ai-kabeuchi</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Ways of Collaborating with AI: A Collection of Notes</span><span class="reader-linkcard__sub">Notes on how pjdhiro and an AI (Claude) have worked together in the project of building the site for the theory of project design. Filter by category, search by words, and sort.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html?cat=ai-kabeuchi</span></span>
 </a>
 </div>
