@@ -117,6 +117,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 判断力・意思決定のやり方・デザイン方法のデザイン方法を並べる目次（2026-12-26）。アダプタに育つかもしれない
+        ROOT / "knowledge/research/judgment-ai-era/READER-judgment-ai-era.md",
+        ROOT / "scripts/reader-judgment-ai-era-template.html",
+        ROOT / "reader/judgment-ai-era.html",
+        "flow",
+    ),
+    (
         # Love駆動開発の章を別ページに分けた（2026-12-13）。元のページの前に作る（<!--MOVED-ANCHORS--> の表）
         ROOT / "knowledge/research/unconscious/READER-unconscious.md",
         ROOT / "scripts/reader-unconscious-template.html",

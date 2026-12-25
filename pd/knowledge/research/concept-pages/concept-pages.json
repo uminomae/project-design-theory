@@ -681,6 +681,17 @@
       "override": {}
     },
     {
+      "id": "judgment-ai-era",
+      "title": "AI 時代の判断力",
+      "type": "entrance",
+      "src": "pd/knowledge/research/judgment-ai-era/READER-judgment-ai-era.md",
+      "html": "pd/reader/judgment-ai-era.html",
+      "words": [],
+      "note": "入口のページなので、この様式から外す。数に入れない（2026-12-26）",
+      "auto": {},
+      "override": {}
+    },
+    {
       "id": "unconscious",
       "title": "無意識とは",
       "type": "concept",
