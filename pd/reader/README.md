@@ -9,6 +9,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | ページ | 正本（編集はこちら） | style |
 |---|---|---|
 | `three-and-seven.html` | `knowledge/research/two-axis-closure/READER-division-algebra-consciousness-organization.md` | glow（透過記事＋glow-card） |
+| `three-and-seven-en.html` | `knowledge/research/two-axis-closure/READER-division-algebra-consciousness-organization-en.md`（英語版・2026-12-25。Claude の全訳。触って動かす図と小テストの英語は `src/reader-microworlds.js`・`src/reader-quiz.js` が `<html lang="en">` を見て切り替える） | flow |
 | `stages-screener.html` | `knowledge/research/stages-screener/READER-stages-screener.md`（本文）＋ `screener-data.json`（問いと選択肢・version） | flow（`<!--SCREENER-->` に 16問×5択を差し込み、「答える」章だけ `<!--OPEN-->` で開く。上部にトップと同じ Menu（`src/reader-menu.js`）、状態は最終更新日とバージョン。DESIGN-RULES §13・§14） |
 | `gravity-love.html` | **初版・手書き（生成元なし）**。図は `src/reader-gravity-love.js`。後で正本 MD＋生成へ移す（#15） | flow（二枚並置の 3D 井戸） |
 | `gravity-well.html` | `knowledge/research/gravity-well/READER-gravity-well.md`（重力の井戸とは・#64。Love駆動開発がたとえに使う絵の説明。何を描いた絵か・中心の三つの性質・なぜたとえに使うか・事実とたとえの境目・出てくる場所へ戻るリンク。井戸の絵の説明はここにだけ置き、`gravity-love.html` からは `#gw-what`・`#gw-caution`・`#gw-center`・`#gw-faq`・`#gw-facts` へリンクする・#92） | flow（二枚並置の 3D 井戸は `src/reader-gravity-love.js`。**工事中＝noindex**。Love駆動開発の確認と一緒に外す） |

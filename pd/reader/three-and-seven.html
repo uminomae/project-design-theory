@@ -10,6 +10,7 @@
   - カラー/タイポは src/styles/tokens.css の CSS 変数のみ。独自テーマ・埋め込み standalone CSS の新造は禁止
   - ページ固有スタイルは src/styles/reader.css ＋ src/styles/reader-flow.css（flow 型・DESIGN-RULES §13。章は details.sec、目次は src/reader-flow.js）
   - glow 型から flow 型に替えた（2026-12-18・ほかの読み物と同じ頭の部品と右の目次にそろえる）
+  - 英語版 three-and-seven-en.html（Claude の訳・2026-12-25・工事中）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <html lang="ja">
 <head>
@@ -36,6 +37,8 @@
     <meta name="robots" content="noindex">
     <title>なぜ 3 と 7 だけが特別なのか — 可除代数‑意識/組織仮説（読み物） | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/three-and-seven.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/three-and-seven.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/three-and-seven-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="「チームは3がベスト・7が上限」という体感と、生存と信頼の二軸という意識の仮説から、「足し算ではなく掛け算の経営」を本気で問う——その掛け算が回転の掛け算だとしたら？ pjdhiro の問いに、Claude が数の梯子（ℝ→ℂ→ℍ→𝕆）をたどって答えた読み物。検証の現在地を、うまくいかなかった部分も含めて随時更新する。">
     <meta property="og:title" content="なぜ 3 と 7 だけが特別なのか — 可除代数‑意識/組織仮説">
@@ -112,6 +115,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="three-and-seven.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="three-and-seven-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="webgl-container" aria-hidden="true"></div>
@@ -125,7 +132,7 @@
             注記：<b>探索中のノートです。</b>このページは、pjdhiro が Claude に依頼して作りました。<b>pjdhiro のチェックは入っていません。</b>プロンプト一つで一度に出した文章と、品質は変わりません。
         </div>
         <header class="reader-hero">
-            <h1>なぜ 3 と 7 だけが特別なのか <span class="reader-version" data-reader-version="1.054" title="版。直すたびに 0.001 上がります">ver. 1.054</span></h1>
+            <h1>なぜ 3 と 7 だけが特別なのか <span class="reader-version" data-reader-version="1.055" title="版。直すたびに 0.001 上がります">ver. 1.055</span></h1>
             <p class="reader-subtitle">足し算ではなく、回転の掛け算の経営 — チームの 3 と 7 を数学で考える読み物</p>
             <p class="reader-meta">検証の現在地は 7 章・9 章<br>各章は見出しをタップで開閉できます</p>
         </header>

@@ -3,6 +3,10 @@
 // 依存ライブラリなし（vanilla）。各ウィジェットは <div data-microworld="..."> にマウントされる。
 // 数理核（Cayley–Dickson 乗算・八元数の合成則・16元数の零因子）は node で機械検証済み（RR-011/§4）。
 
+// 英語版の読み物（<html lang="en">）では図の言葉も英語にする（2026-12-25・three-and-seven の英語版で使う四つの図）
+const EN = (document.documentElement.lang || "").slice(0, 2) === "en";
+const tr = (ja, en) => (EN ? en : ja);
+
 // ---- palette: tokens.css の確立色のみを使う（新色ハードコード禁止 §0a-4）----
 const cssVar = (name, fallback) => {
     try {
@@ -115,11 +119,11 @@ function mountComplexRotation(host) {
     const inAng = 33;    // 入力点の初期角（度）
 
     const slInput = slider(row, {
-        label: '掛ける回転', min: 0, max: 360, value: theta,
+        label: tr('掛ける回転', 'Rotation to multiply by'), min: 0, max: 360, value: theta,
         onInput: v => { theta = v; draw(); },
     });
-    button(row, '× i（90°）', () => { theta = (theta + 90) % 360; slInput.value = theta; draw(); });
-    button(row, 'リセット', () => { theta = 0; slInput.value = theta; draw(); });
+    button(row, tr('× i（90°）', '× i (90°)'), () => { theta = (theta + 90) % 360; slInput.value = theta; draw(); });
+    button(row, tr('リセット', 'Reset'), () => { theta = 0; slInput.value = theta; draw(); });
 
     function draw() {
         const { ctx, W, H } = view;
@@ -142,11 +146,15 @@ function mountComplexRotation(host) {
         ctx.strokeStyle = P.gold; ctx.lineWidth = 2;
         ctx.beginPath(); ctx.arc(cx, cy, R * 0.55, -rad(outAng), -rad(inAng), theta < 0); ctx.stroke();
         // 入力ベクトル（navy）
-        drawVec(ctx, cx, cy, pt(inAng), P.navy, '入力');
+        drawVec(ctx, cx, cy, pt(inAng), P.navy, tr('入力', 'input'));
         // 出力ベクトル（coral）
-        drawVec(ctx, cx, cy, pt(outAng), P.coral, '掛けた後');
-        st.innerHTML = '掛ける回転 <b>' + Math.round(theta) + '°</b> ／ 大きさは <b>1 のまま</b>（回るだけ、増えも減りもしない）。'
-            + (theta % 90 === 0 && theta !== 0 ? ' ＝ 「× i」を ' + (theta / 90) + ' 回。' : '');
+        drawVec(ctx, cx, cy, pt(outAng), P.coral, tr('掛けた後', 'after ×'));
+        const quarter = theta % 90 === 0 && theta !== 0;
+        st.innerHTML = EN
+            ? 'Rotation to multiply by: <b>' + Math.round(theta) + '°</b> / the size <b>stays 1</b> (it only turns, neither increasing nor decreasing).'
+                + (quarter ? ' = “× i” ' + (theta / 90) + (theta === 90 ? ' time.' : ' times.') : '')
+            : '掛ける回転 <b>' + Math.round(theta) + '°</b> ／ 大きさは <b>1 のまま</b>（回るだけ、増えも減りもしない）。'
+                + (quarter ? ' ＝ 「× i」を ' + (theta / 90) + ' 回。' : '');
     }
     function drawVec(ctx, cx, cy, [x, y], color, label) {
         ctx.strokeStyle = color; ctx.fillStyle = color; ctx.lineWidth = 2.5;
@@ -155,7 +163,7 @@ function mountComplexRotation(host) {
         ctx.font = '12px sans-serif'; ctx.textAlign = 'center';
         ctx.fillText(label, x + (x > cx ? 6 : -6) * 0, y + (y > cy ? 16 : -10));
     }
-    view.canvas.setAttribute('aria-label', '複素数の掛け算＝回転。掛けても大きさは変わらず向きだけ回る。');
+    view.canvas.setAttribute('aria-label', tr('複素数の掛け算＝回転。掛けても大きさは変わらず向きだけ回る。', 'Multiplication of complex numbers = rotation. Multiplying does not change the size; only the direction turns.'));
     view.onResize = draw;
     draw();
 }
@@ -184,12 +192,12 @@ function mountQuaternionOrder(host) {
     // 立方体: 6面（頂点インデックス・法線・色・ラベル）
     const V = [[-1, -1, -1], [1, -1, -1], [1, 1, -1], [-1, 1, -1], [-1, -1, 1], [1, -1, 1], [1, 1, 1], [-1, 1, 1]];
     const faces = [
-        { idx: [4, 5, 6, 7], n: [0, 0, 1], c: P.navy, t: '前' },
-        { idx: [1, 0, 3, 2], n: [0, 0, -1], c: P.mute, t: '後' },
-        { idx: [3, 2, 6, 7], n: [0, 1, 0], c: P.gold, t: '上' },
-        { idx: [0, 1, 5, 4], n: [0, -1, 0], c: P.mid, t: '下' },
-        { idx: [1, 2, 6, 5], n: [1, 0, 0], c: P.coral, t: '右' },
-        { idx: [0, 4, 7, 3], n: [-1, 0, 0], c: P.ink, t: '左' },
+        { idx: [4, 5, 6, 7], n: [0, 0, 1], c: P.navy, t: tr('前', 'Front') },
+        { idx: [1, 0, 3, 2], n: [0, 0, -1], c: P.mute, t: tr('後', 'Back') },
+        { idx: [3, 2, 6, 7], n: [0, 1, 0], c: P.gold, t: tr('上', 'Top') },
+        { idx: [0, 1, 5, 4], n: [0, -1, 0], c: P.mid, t: tr('下', 'Bottom') },
+        { idx: [1, 2, 6, 5], n: [1, 0, 0], c: P.coral, t: tr('右', 'Right') },
+        { idx: [0, 4, 7, 3], n: [-1, 0, 0], c: P.ink, t: tr('左', 'Left') },
     ];
     const Vview = mat3mul(rotX(-22), rotY(28)); // 3面が見える固定視点
     // 各立方体: 完了済み向き M0、実行中ステップ列
@@ -197,12 +205,12 @@ function mountQuaternionOrder(host) {
     let left, right, playing = false, raf = 0;
     reset();
 
-    button(row, '▶ 同時に回す', () => { if (!playing) { reset(); play(); } });
-    button(row, 'リセット', () => { cancelAnimationFrame(raf); playing = false; reset(); draw(); setStatus(); });
+    button(row, tr('▶ 同時に回す', '▶ Turn both at once'), () => { if (!playing) { reset(); play(); } });
+    button(row, tr('リセット', 'Reset'), () => { cancelAnimationFrame(raf); playing = false; reset(); draw(); setStatus(); });
 
     function reset() {
-        left = makeCube([{ f: rotX, d: 90, name: '前へ90°' }, { f: rotY, d: 90, name: '右へ90°' }], '① 前 → 右');
-        right = makeCube([{ f: rotY, d: 90, name: '右へ90°' }, { f: rotX, d: 90, name: '前へ90°' }], '② 右 → 前');
+        left = makeCube([{ f: rotX, d: 90, name: '前へ90°' }, { f: rotY, d: 90, name: '右へ90°' }], tr('① 前 → 右', '① forward → right'));
+        right = makeCube([{ f: rotY, d: 90, name: '右へ90°' }, { f: rotX, d: 90, name: '前へ90°' }], tr('② 右 → 前', '② right → forward'));
     }
     function curMat(cube) {
         if (cube.i >= cube.steps.length) return cube.M0;
@@ -250,7 +258,7 @@ function mountQuaternionOrder(host) {
             // ラベル（面中心）
             const cxp = f.idx.reduce((s, k) => s + pv[k][0], 0) / 4;
             const cyp = f.idx.reduce((s, k) => s + pv[k][1], 0) / 4;
-            ctx.fillStyle = '#fff'; ctx.font = '600 15px sans-serif';
+            ctx.fillStyle = '#fff'; ctx.font = tr('600 15px sans-serif', '600 11px sans-serif');
             ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
             ctx.fillText(f.t, cxp, cyp);
         });
@@ -269,15 +277,18 @@ function mountQuaternionOrder(host) {
     }
     function setStatus(finished) {
         if (finished) {
-            st.innerHTML = '同じ2つの回転を、順序だけ変えました。<b>手前に来る面が違います</b>——順序が効く。'
-                + '三次元の回転に、順序が効くことの例です。';
+            st.innerHTML = tr('同じ2つの回転を、順序だけ変えました。<b>手前に来る面が違います</b>——順序が効く。'
+                + '三次元の回転に、順序が効くことの例です。',
+                'The same 2 rotations, with only the order changed. <b>The face that comes to the front is different</b>: the order matters. '
+                + 'This is an example of how the order matters in three-dimensional rotation.');
         } else if (playing) {
-            st.textContent = '回転中…（左は 前→右、右は 右→前）';
+            st.textContent = tr('回転中…（左は 前→右、右は 右→前）', 'Turning… (left: forward → right; right: right → forward)');
         } else {
-            st.innerHTML = '「▶ 同時に回す」を押すと、左右が同じ2回転を<b>逆の順序</b>で行います。';
+            st.innerHTML = tr('「▶ 同時に回す」を押すと、左右が同じ2回転を<b>逆の順序</b>で行います。',
+                'Press “▶ Turn both at once”, and the left and right make the same 2 rotations in <b>opposite orders</b>.');
         }
     }
-    view.canvas.setAttribute('aria-label', '2つの立方体を同じ2つの90°回転で、順序を変えて回す。最終の向きが違う。');
+    view.canvas.setAttribute('aria-label', tr('2つの立方体を同じ2つの90°回転で、順序を変えて回す。最終の向きが違う。', 'Two cubes are turned by the same two 90° rotations in different orders. Their final orientations differ.'));
     view.onResize = draw;
     draw(); setStatus();
 }
@@ -317,8 +328,8 @@ function mountZeroDivisor(host) {
     const st = status(host);
     const wbtns = {};
     Object.keys(worlds).forEach(k => { wbtns[k] = button(wrow, k, () => { key = k; t = 0; sl.value = 0; markWorld(); draw(); }); });
-    const sl = slider(row, { label: 'y を、相手に近づける', min: 0, max: 100, value: 0, onInput: v => { t = v / 100; draw(); } });
-    button(row, 'リセット', () => { t = 0; sl.value = 0; draw(); });
+    const sl = slider(row, { label: tr('y を、相手に近づける', 'Bring y closer to the partner'), min: 0, max: 100, value: 0, onInput: v => { t = v / 100; draw(); } });
+    button(row, tr('リセット', 'Reset'), () => { t = 0; sl.value = 0; draw(); });
     function markWorld() { Object.entries(wbtns).forEach(([k, b]) => b.classList.toggle('is-on', k === key)); }
 
     function ratioAt(w, tt) {
@@ -350,22 +361,28 @@ function mountZeroDivisor(host) {
         ctx.strokeStyle = r < 0.02 ? P.coral : P.mute; ctx.lineWidth = 2;
         ctx.beginPath(); ctx.moveTo(ax + rr, py); ctx.lineTo(bx - rr, py); ctx.stroke();
         ctx.fillStyle = P.mid; ctx.font = '12px sans-serif';
-        ctx.fillText('x・y とも非ゼロ（|x|=' + _norm(w.x).toFixed(2) + '、|y|>0）', W * 0.5, py + 32);
+        ctx.fillText(tr('x・y とも非ゼロ（|x|=', 'both x and y are non-zero (|x|=') + _norm(w.x).toFixed(2) + tr('、|y|>0）', ', |y|>0)'), W * 0.5, py + 32);
 
         const composition = w.dim <= 8;
         if (composition) {
-            st.innerHTML = '<b>' + key + '</b>：向きをどう近づけても、比は <b>1.00 のまま</b>。'
-                + '非ゼロ×非ゼロは<b>絶対にゼロになりません</b>——だから割り戻せます（割れる世界）。';
+            st.innerHTML = '<b>' + key + '</b>' + tr('：向きをどう近づけても、比は <b>1.00 のまま</b>。'
+                + '非ゼロ×非ゼロは<b>絶対にゼロになりません</b>——だから割り戻せます（割れる世界）。',
+                ': However close the directions are brought, the ratio <b>stays 1.00</b>. '
+                + 'Non-zero × non-zero <b>never becomes zero</b>, so one can divide back (a world that can be divided).');
         } else if (r < 1e-9) {
-            st.innerHTML = '<b>' + key + '</b>：二人とも非ゼロなのに、積が <b>ゼロ</b>になりました。'
-                + '結果のゼロからは元を割り戻せません——<b>零因子</b>（割れない世界）。';
+            st.innerHTML = '<b>' + key + '</b>' + tr('：二人とも非ゼロなのに、積が <b>ゼロ</b>になりました。'
+                + '結果のゼロからは元を割り戻せません——<b>零因子</b>（割れない世界）。',
+                ': Although both are non-zero, the product has become <b>zero</b>. '
+                + 'From the result, zero, one cannot divide back to what was there before: <b>zero divisors</b> (a world that cannot be divided).');
         } else {
-            st.innerHTML = '<b>' + key + '</b>：<code>y</code> を零因子の相手に近づけると、比が下がっていきます。'
-                + 'スライダーを右端まで動かすと…（8 を超えた数の世界だけで起きます）';
+            st.innerHTML = '<b>' + key + '</b>' + tr('：<code>y</code> を零因子の相手に近づけると、比が下がっていきます。'
+                + 'スライダーを右端まで動かすと…（8 を超えた数の世界だけで起きます）',
+                ': As <code>y</code> is brought closer to its zero-divisor partner, the ratio goes down. '
+                + 'Move the slider all the way to the right, and… (this happens only in worlds of number beyond 8)');
         }
     }
     markWorld();
-    view.canvas.setAttribute('aria-label', 'ℂ・ℍ・𝕆 では非ゼロの積はゼロにならないが、16元数では零因子が現れる。');
+    view.canvas.setAttribute('aria-label', tr('ℂ・ℍ・𝕆 では非ゼロの積はゼロにならないが、16元数では零因子が現れる。', 'In ℂ, ℍ and 𝕆 the product of non-zeros does not become zero, but in the 16-dimensional numbers zero divisors appear.'));
     view.onResize = draw;
     draw();
 }
@@ -397,8 +414,8 @@ function mountFanoHome(host) {
     const SUB = ['e₁', 'e₂', 'e₃', 'e₄', 'e₅', 'e₆', 'e₇'];
     let sel = -1; // 選択中の点（-1 = なし）
 
-    button(row, '次の点へ', () => { sel = (sel + 1) % 7; draw(); });
-    button(row, '選択解除', () => { sel = -1; draw(); });
+    button(row, tr('次の点へ', 'Next point'), () => { sel = (sel + 1) % 7; draw(); });
+    button(row, tr('選択解除', 'Clear selection'), () => { sel = -1; draw(); });
 
     function xy(i) {
         const s = view.W / 680;
@@ -445,11 +462,15 @@ function mountFanoHome(host) {
             ctx.globalAlpha = 1;
         }
         if (sel < 0) {
-            st.innerHTML = '点に触れる（タップ）か「次の点へ」で、一人を選んでください。その人が入る<b>3つの三つ組</b>が光ります。';
+            st.innerHTML = tr('点に触れる（タップ）か「次の点へ」で、一人を選んでください。その人が入る<b>3つの三つ組</b>が光ります。',
+                'Touch (tap) a point or press “Next point” to choose one person. The <b>3 triples</b> that person is in light up.');
         } else {
-            const partners = homesOf(sel).map(L => '(' + L.m.filter(i => i !== sel).sort((a, b) => a - b).map(i => SUB[i]).join(',') + ')').join('・');
-            st.innerHTML = '<b>' + SUB[sel] + '</b> のホーム三つ組は ' + partners + ' — <b>ちょうど3つ</b>。'
-                + (sel === 6 ? ' 中心の e₇ も、他の点と同じ扱いです。' : ' どの点を選んでも、必ず3つです。');
+            const partners = homesOf(sel).map(L => '(' + L.m.filter(i => i !== sel).sort((a, b) => a - b).map(i => SUB[i]).join(',') + ')').join(tr('・', ', '));
+            st.innerHTML = EN
+                ? 'The home triples of <b>' + SUB[sel] + '</b> are those with ' + partners + ': <b>exactly 3</b>.'
+                    + (sel === 6 ? ' The e₇ at the center is treated the same as the other points.' : ' Whichever point you choose, there are always 3.')
+                : '<b>' + SUB[sel] + '</b> のホーム三つ組は ' + partners + ' — <b>ちょうど3つ</b>。'
+                    + (sel === 6 ? ' 中心の e₇ も、他の点と同じ扱いです。' : ' どの点を選んでも、必ず3つです。');
         }
     }
     function pick(ev) {
@@ -472,7 +493,7 @@ function mountFanoHome(host) {
         const i = pick(ev);
         if (i !== sel) { sel = i; draw(); }
     });
-    view.canvas.setAttribute('aria-label', 'ファノ平面。どの点もちょうど3本の線に入っている。点を選ぶとその3本が強調される。');
+    view.canvas.setAttribute('aria-label', tr('ファノ平面。どの点もちょうど3本の線に入っている。点を選ぶとその3本が強調される。', 'The Fano plane. Every point is on exactly 3 lines. Choose a point and those 3 lines are highlighted.'));
     view.onResize = draw;
     draw();
 }

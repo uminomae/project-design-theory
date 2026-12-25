@@ -4,6 +4,12 @@
 // 正本 MD 側に静的マークアップ（質問・選択肢・<details>答えと解説）があり、本モジュールは
 // 選択肢をボタン化して「押すとその場で答え合わせ」を足すだけ。no-JS でも同じ内容が読める。
 
+// 英語版の読み物（<html lang="en">）では英語で答える（2026-12-25）
+const EN = (document.documentElement.lang || "").slice(0, 2) === "en";
+const SAY = EN
+    ? { right: '○ That is right. The explanation has been opened below.', wrong: '△ This differs from the answer in this reader (it is natural to read it that way too). Please see “Answer and explanation” below.' }
+    : { right: '○ そのとおりです。下に解説を開きました。', wrong: '△ この読み物の答えとは違います（そう読めるのも自然です）。下の「答えと解説」にどうぞ。' };
+
 function enhanceQuestion(q) {
     const answer = q.getAttribute('data-quiz-answer');
     const choices = q.querySelectorAll('.quiz-choices li');
@@ -26,11 +32,11 @@ function enhanceQuestion(q) {
             q.querySelectorAll('.quiz-choice').forEach(b => b.classList.remove('is-correct', 'is-wrong'));
             if (key === answer) {
                 btn.classList.add('is-correct');
-                st.textContent = '○ そのとおりです。下に解説を開きました。';
+                st.textContent = SAY.right;
                 if (details) details.open = true;
             } else {
                 btn.classList.add('is-wrong');
-                st.textContent = '△ この読み物の答えとは違います（そう読めるのも自然です）。下の「答えと解説」にどうぞ。';
+                st.textContent = SAY.wrong;
             }
         });
         li.textContent = '';

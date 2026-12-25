@@ -718,7 +718,12 @@ svg.fig-pair-main { flex: 2 1 20rem; max-width: 26rem; }
 
 /* 解説の details は「詳しく」ラベルでなく「答え合わせ」に */
 .reader-article details.quiz-explain > summary::after { content: "答え合わせ"; }
+:where(html[lang="en"]) .reader-article details.quiz-explain > summary::after { content: "Check"; }
 .reader-article details.quiz-explain[open] > summary::after { content: "閉じる"; }
+:where(html[lang="en"]) .reader-article details.quiz-explain[open] > summary::after { content: "Close"; }
+
+/* 英語のページの表：狭い升で長い語が字の途中で割れるとき、ハイフンを付けて折る（点検の表 5-35） */
+@media (max-width: 600px) { html[lang="en"] .reader-article :is(td, th) { hyphens: auto; } }
 
 .reader-footer {
     max-width: 760px;

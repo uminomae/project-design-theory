@@ -74,6 +74,13 @@ PAGES = [
         ROOT / "reader/three-and-seven.html",
         "flow",  # glow 型から替えた（2026-12-18・頭の部品と右の目次をほかの読み物にそろえる）
     ),
+    (
+        # なぜ 3 と 7 だけが特別なのかの英語版（2026-12-25・Claude の訳・工事中）
+        ROOT / "knowledge/research/two-axis-closure/READER-division-algebra-consciousness-organization-en.md",
+        ROOT / "scripts/reader-three-and-seven-en-template.html",
+        ROOT / "reader/three-and-seven-en.html",
+        "flow",
+    ),
     # energy-flow（エネルギーの流れ）は 2026-11-10 に reader/archive/ へしまい、生成の対象から外した（Issue #111）。
     (
         ROOT / "knowledge/research/stages-screener/READER-stages-screener.md",

@@ -4063,7 +4063,46 @@
     {
      "text": "もう一つの狙いは、「回転」という一つの見方で、チーム・意識・関係という別々の対象をまとめて眺めてみることです。途中で数学の説明が続きますが、知識そのものが目的ではなく、この見方を使うための準備です。準備が済むと、同じ対象が少し違って見えてきます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Why Are Only 3 and 7 Special?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "How many people should a team have? When that is viewed through the mathematical glasses called \"rotation\", why do only 3 people and 7 people look special?"
+     },
+     {
+      "text": "What you can take away from this page: The best number cannot be stated. What does come into view is that each number of people \"works\" in a different way. Three people come together quickly and do not easily deadlock. Five is a compromise between speed and variety. Seven can bundle varied specialties without a hub. To choose the number of people is to choose this \"way of working\": that is the view you can take away. \"Why 3 and 7 people look special\" is followed slowly, with analogies and mathematics (it is all right if mathematics is not your strong point; the page proceeds by analogy)."
+     },
+     {
+      "text": "Answer 1: What is the \"multiplication of rotations\" in a team? The \"multiplication of rotations\" in a team is not to add up each person's strength into something bigger. It is to bring the timing (phase) of each person's movement into line, and so make the whole bigger. It is the same as the applause in a hall, which grows loud not because each person claps hard but because everyone's timing comes together. Waves in the sea are the same: scattered waves cancel each other out, but when the timing comes together they become one large swell or vortex. With the same number of people and the same strength, the result changes depending on whether they are in line. This can be thought of as the meaning of \"not addition, but multiplication\". \"Rotation\" is the operation of turning each person by the amount they are off, and so bringing the timing into line."
+     },
+     {
+      "text": "Answer 2: Why 3 people and 7 people? This is a story told after setting one premise. The premise is the reading that matches each person to one imaginary direction (imaginary part), seeing the field as the real axis and persons as imaginary axes. It is an assumption set by this reader, not a proven fact."
+     },
+     {
+      "text": "Under that premise, the settled theorem that \"number systems in which both multiplication and division are neatly closed (finite-dimensional, over the real numbers) exist only in dimensions 1, 2, 4 and 8\" narrows the numbers of people that hold while staying closed down to 3 and 7. Three is the smallest number for which the result of an exchange between two people fits exactly into the third (multiplication works). Seven is the largest number for which one can always go back from the result to what was there before (even division works)."
+     },
+     {
+      "text": "Answer 3: How far can this be said (honestly)? It cannot be said, however, that \"3 and 7 are optimal\". Teams of 5 or 6 also function as a matter of course. What can be said is a rule of thumb for design: \"with 3 or 7, an arrangement that keeps this property can be designed\". Whether the cost of coordination goes down has not been checked yet. This is not a proven law but one hypothesis that appears when one deliberately looks through the view called \"rotation\". pjdhiro, too, says they are half in doubt, and that this is close to a note thought through only partway."
+     },
+     {
+      "text": "Background: why this was thought about. Each time pjdhiro formed a team, they felt that it goes round well with 3 people and becomes heavy past 7, and around the same time they also came to feel that, while making something, two handholds flow in the body: the sense of \"quantity\" (the sense of the material) and the sense of \"coherence\" (the sense of the mental). The starting point is: don't these two have the same shape? pjdhiro sees consciousness as something like a vector and emotion as something like its energy, and thought that, if so, it might be possible to write it with the mathematics of rotation (details in §0)."
+     },
+     {
+      "text": "In addition, \"Another view: even or odd?\" near the end looks not at \"3 or 7\" but at \"even or odd\", from the different angle of bipartiteness (a lens separate from the main thread)."
+     },
+     {
+      "text": "This reader is a record of what pjdhiro asked Claude and what Claude answered. Claude writes the text. pjdhiro's own words (experience, questions, views, impressions) are quoted in the form \"pjdhiro's …:\", translated by Claude."
+     },
+     {
+      "text": "Below, this summary is checked one point at a time. The management phrase \"not addition, but multiplication\" is taken up as the multiplication of rotations, and the steps of number (ℝ→ℂ→ℍ→𝕆) are followed in order. The central question is \"why only 3 and 7?\"."
+     },
+     {
+      "text": "The other aim is to try looking at separate subjects, teams, consciousness and relationships, together through the one view called \"rotation\". Mathematical explanations continue along the way, but the knowledge itself is not the purpose; they are preparation for using this view. Once the preparation is done, the same subjects begin to look a little different."
+     }
+    ]
+   }
   },
   "reader/three-axes.html": {
    "title": "三つの軸で照らすとは",
