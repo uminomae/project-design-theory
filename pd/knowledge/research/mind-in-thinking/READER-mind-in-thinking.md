@@ -81,7 +81,7 @@
 
 ### 体の状態：考えられる広さが変わる
 
-五時間以上食べずに嫌な目にあった学生は、食事をしてきた学生より、相手を「決めつける人」と評しました。先に自分の気持ちに目を向けていた学生では、この差は出ていません。著者たちが、予備的な結果だとしている実験です。神経科学者のアーンステンは、自分では何とかできないと感じる急なストレスは、軽くても、考えや行動を調整する脳の場所の働きを大きく失わせうる、と書いています。行動は、身についた反応の側へ切り替わります。
+五時間以上食べずに嫌な目にあった学生は、食事をしてきた学生より、相手を「決めつける人」と評しました。先に自分の気持ちに目を向けていた学生では、この差は出ていません。著者たちが、予備的な結果だとしている実験です。神経科学者のアーンステンは、自分では何とかできないと感じる急なストレスは、軽くても、考えや行動を調整する脳の場所の働きを大きく失わせうる、と書いています。行動は、身についた反応の側へ切り替わるといいます。昔の実験では、自分で何とかできると感じていた人は、多くの場合、働きが落ちませんでした。
 
 <!--UML:assoc 生存と信頼の信号 | 体の内側の信号が、相手の見え方に入り込む-->
 
@@ -421,7 +421,10 @@ pjdhiro は、心が育つために大切なことを、二つ挙げています
 
 <a id="mt-loop"></a>**追い込まれている時は、考えのほかに、体や人の支えという入口もありそうです**（見立て）。 心の状態が考えを変え、その考えが次の心の状態を変えます。ところが、いちばん考えで心を動かしたい時に、その考えが働きにくくなることがあります。
 
-氷水に腕を入れた人たちでは、前の日に練習した、怖さを和らげる考え方が効きませんでした。ぬるい水の人たちでは効いています。ただし、あとの実験の結果はそろっていません。
+氷水に腕を入れた人たちでは、前の日に練習した、怖さを和らげる考え方が効きませんでした。ぬるい水の人たちでは効いています。ただし、あとの実験の結果はそろっていません。人前で話すなどの急なストレスのあとに、嫌な写真の見方を変えてもらった実験が二つあります。
+
+- 一つでは、始めの 20 分は差がなく、次の 20 分で、うまくいきにくくなりました（50 人）。著者たちは、疲れのためかもしれないと書いています。
+- もう一つでは、男性だけ、かえってうまくいきました（118 人。うち男性 40 人）。
 
 <div class="tablefit cols-4 ks-stack">
 
@@ -440,7 +443,8 @@ pjdhiro は、心が育つために大切なことを、二つ挙げています
 <details><summary>出典</summary>
 
 - Raio, C. M., Orederu, T. A., Palazzolo, L., Shurick, A. A., & Phelps, E. A. (2013). Cognitive emotion regulation fails the stress test. *PNAS*, 110(37), 15139–15144. [DOI 10.1073/pnas.1305706110](https://doi.org/10.1073/pnas.1305706110)。分析は 80 人（うち氷水 36 人）。怖さは、皮膚の電気の反応で測っています
-- そろわない結果：[Cognitive reappraisal and acceptance following acute stress（2024）](https://doi.org/10.1002/smi.3469)は影響が見られず、[The influence of acute stress exposure on cognitive reappraisal（2024）](https://doi.org/10.1080/10253890.2024.2329663)は 20〜40 分後に影響が出た、としています。どちらも要旨だけを確認
+- Wessa, M., Sandner, M., Rimpel, J., & Schönfelder, S. (2024). [The influence of acute stress exposure on cognitive reappraisal: a psychophysiological study](https://repository.publisso.de/resource/frl:6489429/data). *Stress*, 27(1), 2329663. [DOI 10.1080/10253890.2024.2329663](https://doi.org/10.1080/10253890.2024.2329663)。引いた所：方法、結果 3.2、考察、限界。対照の組が後半に上達したことも、差に入っています
+- Langer, K., Hagedorn, B., Stock, L.-M., Otto, T., Wolf, O. T., & Jentsch, V. L. (2020). Acute stress improves the effectivity of cognitive emotion regulation in men. *Scientific Reports*, 10, 11571. [DOI 10.1038/s41598-020-68137-5](https://doi.org/10.1038/s41598-020-68137-5)。引いた所：方法、結果、考察
 - Moser, J. S., et al. (2017). Third-person self-talk facilitates emotion regulation without engaging cognitive control: Converging evidence from ERP and fMRI. *Scientific Reports*, 7, 4519. [DOI 10.1038/s41598-017-04047-3](https://doi.org/10.1038/s41598-017-04047-3)。引いた所：考察、方法
 - Balban, M. Y., et al. (2023). Brief structured respiration practices enhance mood and reduce physiological arousal. *Cell Reports Medicine*, 4(1), 100895. [DOI 10.1016/j.xcrm.2022.100895](https://doi.org/10.1016/j.xcrm.2022.100895)。108 人。引いた所：結果、限界の節
 - Coan, J. A., & Sbarra, D. A. (2015). Social Baseline Theory: The Social Regulation of Risk and Effort. *Current Opinion in Psychology*, 1, 87–91. [DOI 10.1016/j.copsyc.2014.12.021](https://doi.org/10.1016/j.copsyc.2014.12.021)。著者たち自身の論のまとめ
@@ -496,7 +500,7 @@ pjdhiro は、心が育つために大切なことを、二つ挙げています
 - Itzchakov, G., Weinstein, N., & Cheshin, A. (2023). [Learning to listen: Downstream effects of listening training on employees' relatedness, burnout, and turnover intentions](https://centaur.reading.ac.uk/103063/). *Human Resource Management*, 62(4), 565–580. [DOI 10.1002/hrm.22103](https://doi.org/10.1002/hrm.22103)。引いた所：研修のやり方、研究 1 と 2 の結果、限界
 - Woolf, V. (1931 年の講演、1942 年刊). [Professions for Women](https://www.sfu.ca/~scheel/english338/Professions.htm). *The Death of the Moth, and Other Essays*。要約は Claude
 - Fairbairn, W. R. D. (1943/1952). The Repression and the Return of Bad Objects. [*Psychoanalytic Studies of the Personality*](https://doi.org/10.4324/9780203129449)。引いた所：pp.64–67
-- Gilbert, P., McEwan, K., Matos, M., & Rivis, A. (2011). [Fears of compassion: Development of three self-report measures](https://self-compassion.org/wp-content/uploads/publications/fears-of-compassion-1.pdf). *Psychology and Psychotherapy: Theory, Research and Practice*, 84, 239–255. [DOI 10.1348/147608310X526511](https://doi.org/10.1348/147608310X526511)。引いた所：要旨、pp.241–243
+- Gilbert, P., McEwan, K., Matos, M., & Rivis, A. (2011). [Fears of compassion: Development of three self-report measures](https://self-compassion.org/wp-content/uploads/publications/fears-of-compassion-1.pdf). *Psychology and Psychotherapy: Theory, Research and Practice*, 84, 239–255. [DOI 10.1348/147608310X526511](https://doi.org/10.1348/147608310X526511)。学生 222 人と治療者 53 人のアンケートで、どちらが原因かは言えません。引いた所：pp.241–244, 250–252
 
 </details>
 
@@ -561,7 +565,7 @@ pjdhiro は、心が育つために大切なことを、二つ挙げています
 - James, W. (1907). [A Defence of Pragmatism: Its Mediating Office](https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_70/March_1907/A_Defence_of_Pragmatism:_Its_Mediating_Office_I). *Popular Science Monthly*, 70（3 月号）。引いた所：哲学の歴史と気質の段（Wikisource の写しで確認）
 - Poincaré, H. (1914). [*Science and Method*](https://archive.org/details/cu31924012248179)（F. Maitland 訳。原著は 1908 年）。引いた所：第一巻第三章
 - Damasio, A. R. (1996). The somatic marker hypothesis and the possible functions of the prefrontal cortex. *Philosophical Transactions of the Royal Society B*, 351, 1413–1420. [DOI 10.1098/rstb.1996.0125](https://doi.org/10.1098/rstb.1996.0125)。反論と応答の書誌は「[意思決定とは](decision-making.html#dm-emotion)」
-- Arnsten, A. F. T. (2009). Stress signalling pathways that impair prefrontal cortex structure and function. *Nature Reviews Neuroscience*, 10(6), 410–422. [DOI 10.1038/nrn2648](https://doi.org/10.1038/nrn2648)。引いた所：要旨
+- Arnsten, A. F. T. (2009). Stress signalling pathways that impair prefrontal cortex structure and function. *Nature Reviews Neuroscience*, 10(6), 410–422. [DOI 10.1038/nrn2648](https://doi.org/10.1038/nrn2648)。[著者の原稿](https://pmc.ncbi.nlm.nih.gov/articles/PMC2907136/)で読みました。人と動物の研究をまとめた総説です。引いた所：要旨、原稿の pp.2–3、Box 1
 - Vaillant, G. E. (2011). Involuntary coping mechanisms: a psychodynamic perspective. *Dialogues in Clinical Neuroscience*, 13(3), 366–370. [DOI 10.31887/DCNS.2011.13.2/gvaillant](https://doi.org/10.31887/DCNS.2011.13.2/gvaillant)。引いた所：p.366
 - Cook-Greuter, S. R. (2013). [Nine Levels of Increasing Embrace in Ego Development](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)。引いた所：p.3
 - Dadomo, H., et al. (2016). Schema Therapy for Emotional Dysregulation: Theoretical Implication and Clinical Applications. *Frontiers in Psychology*, 7, 1987. [DOI 10.3389/fpsyg.2016.01987](https://doi.org/10.3389/fpsyg.2016.01987)
