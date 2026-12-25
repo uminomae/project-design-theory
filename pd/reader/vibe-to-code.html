@@ -52,7 +52,7 @@
     <meta name="twitter:title" content="Vibe to Code と並べて見る、pjdhiro のやり方">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-25">
-    <meta property="article:modified_time" content="2026-12-24">
+    <meta property="article:modified_time" content="2026-12-25">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -72,7 +72,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-25",
-          "dateModified": "2026-12-24",
+          "dateModified": "2026-12-25",
           "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "AI 協働"}, {"@type": "Thing", "name": "暗黙知の表出化"}, {"@type": "Thing", "name": "Love駆動開発"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -97,13 +97,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
-                最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-04・<a href="https://github.com/uminomae/project-design-theory/blob/0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0/pd/knowledge/research/vibe-to-code/READER-vibe-to-code.md">ver. 1.003</a>。そのあとに更新があります。<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-25<br>
+                最終レビュー：Claude Fable 5.2・2026-12-25・<a href="https://github.com/uminomae/project-design-theory/blob/0286e5c92b45669ea036ccef0af231c4dcba3b63/pd/knowledge/research/vibe-to-code/READER-vibe-to-code.md">ver. 1.039</a>。そのあとに更新があります。<br>
                 状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/vibe-to-code/READER-vibe-to-code.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>Vibe to Code と並べて見る、pjdhiro のやり方 <span class="reader-version" data-reader-version="1.039" title="版。直すたびに 0.001 上がります">ver. 1.039</span></h1>
+                <h1>Vibe to Code と並べて見る、pjdhiro のやり方 <span class="reader-version" data-reader-version="1.040" title="版。直すたびに 0.001 上がります">ver. 1.040</span></h1>
                 <p class="reader-subtitle">生成 AI との対話で、言葉にならないものを言葉にする</p>
             </header>
             <article class="reader-article prose-block">
@@ -136,7 +136,7 @@
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の見方：</strong>この repo を作る私のやり方そのものを客観視する際の、メタ認知的な位置付けの作業だと思う。対比的に、私のやり方を指し示す。他者との相違の中で。</p>
 </blockquote>
-<p>pjdhiro は、自分のやり方を読み物「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」に書いてきました。このページの右側の材料は、おもにそのページから引いています。自分のことは、自分の側からだけでは見えにくいところがあります。似たことをしている他人と並べると、どこが同じで、どこが違うかが、少し外から見えるのかもしれません。</p>
+<p>pjdhiro は、自分のやり方を読み物「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」に書いてきました。このページで pjdhiro の側に置く材料は、おもに、そのページから分けた章のページと「<a href="../ai-collab/ai-collab.html">AI協働の進め方</a>」から引いています。自分のことは、自分の側からだけでは見えにくいところがあります。似たことをしている他人と並べると、どこが同じで、どこが違うかが、少し外から見えるのかもしれません。</p>
 </div></details><details class="sec" id="論文は何をどう調べたか"><summary><h2 class="sec-h2">論文は、何をどう調べたか</h2></summary><div class="secbody">
 <p><a id="vc-paper"></a>論文は、北陸先端科学技術大学院大学（JAIST）の知識科学の大学院の Sato, D. が書いた、探索的な質的研究です。2026 年 8 月に JST のプレプリントサーバー Jxiv に置かれました。</p>
 <p>問いは、組織の知の論（野中郁次郎・竹内弘高の SECI モデル）が「表出化」と呼ぶ段、つまり言葉にしにくい知（暗黙知）を言葉にする段で、生成 AI との対話がそれをどう変えるか、です。UI/UX の実務を 11〜20 年続けてきたデザイナー 5 人に、ウェブページの最上部の画面を、生成 AI の道具（Figma Make）へ日本語の文字の指示だけで 30 分作ってもらいました。作業のあいだ、考えていることを口に出してもらい（思考発話）、その言葉を分析しています。</p>
@@ -144,7 +144,7 @@
 <ul>
 <li>出力の雰囲気やトーンが期待とずれたとき、人は「自分は何を言いたかったのか」と自分の言葉を見直すことが多かった（構造のずれでは少なかった）。</li>
 <li>熟練者は、指示を細かくするだけでなく、「三つ出して」のような相談の形に切り替え、決めるのは自分の側に残した。</li>
-<li>熟練者は、色の番号や大きさの数値まで詰めたあと、わざと「もっと温かい感じ」のような曖昧な言葉に戻って探し直し、また詰めた。論文はこれを戦略的な振動（Strategic Oscillation）と呼んでいます。</li>
+<li>熟練者は、色の番号や大きさの数値まで詰めたあと、わざと「もっとスタートアップらしい勢いを」のような曖昧な言葉に戻って探し直し、また詰めた。論文はこれを戦略的な振動（Strategic Oscillation）と呼んでいます。</li>
 </ul>
 <p>一人だけ、「もうやめたい」と話し、離れていった人がいました（論文は離脱の事例と呼んでいます）。その人は、数値の指定など操作の細部を足し続け、うまくいかない原因を AI の理解の側に置き続けました。「LP（ランディングページ）」という言葉の中身が、AI とずれたままでした。</p>
 <details class="acc"><summary>詳しく — 論文の鍵の文</summary>
@@ -160,7 +160,7 @@
 
 <details class="acc"><summary>出典</summary>
 
-<p>Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv（<a href="https://doi.org/10.51094/jxiv.5731">DOI</a>。<a href="https://jxiv.jst.go.jp/index.php/jxiv/preprint/view/5731">Jxiv の頁</a>。第 2 版〔2026-08-17・ジャーナルへ投稿した査読前の原稿〕の PDF の本文で確認。CC BY-NC-ND 4.0）。同じ研究は、題を変えて <em>International Journal of Human–Computer Interaction</em> に載っています（2026、"From Vibe to Code—and Back"）。このページが読んだのは Jxiv の版です。</p>
+<p>Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv（<a href="https://doi.org/10.51094/jxiv.5731">DOI</a>。<a href="https://jxiv.jst.go.jp/index.php/jxiv/preprint/view/5731">Jxiv の頁</a>。第 2 版〔2026-08-17・ジャーナルへ投稿した査読前の原稿〕の PDF の本文で確認。CC BY-NC-ND 4.0）。同じ研究は、題を変えて <em>International Journal of Human–Computer Interaction</em> に載っています（2026、<a href="https://doi.org/10.1080/10447318.2026.2755250">"From Vibe to Code—and Back"</a>）。このページが読んだのは Jxiv の版です。</p>
 </details>
 
 </div></details><details class="sec" id="どこが重なって見えるか"><summary><h2 class="sec-h2">どこが重なって見えるか</h2></summary><div class="secbody">
@@ -187,7 +187,7 @@
 <p>（「<a href="love-trajectory.html#lt-fields">いくつもの分野に探しに行ったのは、なぜか</a>」）</p>
 <h3 id="対話の中で言葉にならないものを言葉にする">対話の中で、言葉にならないものを言葉にする</h3>
 <p><a id="vc-tacit"></a>論文は、暗黙知が、適切な他者との対話なしには言葉にできない知だとするなら、AI は、予測できないからこそ振り返りの触媒になるかもしれない、と結んでいます。</p>
-<p>pjdhiro は、この一年の作業を、自分というアプリにたとえています。</p>
+<p>pjdhiro は、この一年余りの作業を、自分というアプリにたとえています。</p>
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の言葉：</strong>私というアプリがブラックボックスで、振る舞いと機能を品質テストとして新たな言語でコーディングした、とも言える作業でした。</p>
 </blockquote>
@@ -203,7 +203,7 @@
 <p><a id="vc-faces"></a>違って見えるところも、どちらが良いかでなく、同じことを違う位置から見た面として並べます。</p>
 <h3 id="外から-5-人を-30-分内から一人を一年余り">外から 5 人を 30 分、内から一人を一年余り</h3>
 <p><a id="vc-outside-inside"></a>論文は、ほかの人の作業を、口に出してもらった言葉と、あとの聞き取りを、二人の研究者の符号づけで外から見ています。</p>
-<p>pjdhiro は、自分の作業を内から見ています。その記録（変更の履歴と、判断のずれを一般にして書いた規約）は、このサイトの公開の場に残っていて、一年の軌跡も別のページで読めます（「<a href="love-trajectory.html">私というアプリを、読めるようにした一年</a>」）。論文が外から 30 分ずつ見た環を、pjdhiro は自分の上で一年回し続けて記録している、とも読めます。</p>
+<p>pjdhiro は、自分の作業を内から見ています。その記録（変更の履歴と、判断のずれを一般にして書いた規約）は、このサイトの公開の場に残っていて、一年の軌跡も別のページで読めます（「<a href="love-trajectory.html">私というアプリを、読めるようにした一年</a>」）。論文が外から 30 分ずつ見た環を、pjdhiro は自分の上で一年余り回し続けて記録している、とも読めます。</p>
 <h3 id="鏡が映すもの">鏡が映すもの</h3>
 <p><a id="vc-mirror"></a>論文は、AI を「確率の鏡」と呼びました。共感せず、言葉をそのまま受け取るので、使う人が自分の言葉の曖昧さに向き合わされる、という意味です。</p>
 <p>このサイトの作り方では、鏡に映るものがもう一つ増えているように見えます。pjdhiro は、Claude は人間の模倣で、Claude が誤解したことは読者も高い確率で誤解する、と見て、Claude をレビューの役にも使っています（このサイトの規約の「<a href="https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md">pjdhiro の見方と判断の仕方</a>」2-8）。鏡には、自分の言葉の曖昧さと、ほかの人の読み違いの、両方が映っているのかもしれません。</p>
@@ -269,7 +269,7 @@
 <p>論文は、それを、暗黙知を言葉にする「表出化」の名前で書いています。熟練者が相談の形に切り替えた理由は、人ごとに違ったと書かれています。一人は「その方が速い」、別の一人は「AI の方が選択肢を多く持っているかもしれない」と話しました（pp.41–42）。けれども、何が人をそこへ駆っているのかは、論文の問いに入っていません。そこが、Love駆動開発が追っている駆動源の所で、二つのやり方がいちばん離れて見える所です。</p>
 <p>もう一つ、論文の結びは、AI を、人どうしの対話だけでは届かない振り返りの触媒に置くところまでを言っています。pjdhiro のやり方では、自分と Claude のあいだに、二人で読み書きする公開の記録（このサイトと、その変更の履歴）が置かれています。pjdhiro は、repo が覚えていて、自分の中の記憶を読み取って組み直しているのかもしれず、セッションをまたいで覚えていない Claude と似ている、と見ています（このサイトの規約の「<a href="https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md">pjdhiro の見方と判断の仕方</a>」1-2）。他者との対話に、記録という三つめのものが加わっている、と見ることもできそうです。</p>
 </div></details><details class="sec" id="方法と出典"><summary><h2 class="sec-h2">方法と出典</h2></summary><div class="secbody">
-<p><a id="vc-method"></a>Claude が、論文の Jxiv の第 2 版（全 65 頁）を PDF の本文で読み、方法と見つけたことを頁つきで控えました。そのうえで、pjdhiro のやり方の側の材料を、読み物「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」と pjdhiro のブログから引き、似て見えるところを先に、違って見えるところをあとに並べました。並べ方と読みは Claude のものです。</p>
+<p><a id="vc-method"></a>Claude が、論文の Jxiv の第 2 版（全 65 頁）を PDF の本文で読み、方法と見つけたことを頁つきで控えました。そのうえで、pjdhiro のやり方の側の材料を、「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」から分けた章のページ、「AI協働の進め方」、一年の軌跡のページ、「信頼とは」、このサイトの規約、pjdhiro のブログから引き、似て見えるところを先に、違って見えるところをあとに並べました。並べ方と読みは Claude のものです。</p>
 <details class="acc"><summary>出典</summary>
 
 <ul>

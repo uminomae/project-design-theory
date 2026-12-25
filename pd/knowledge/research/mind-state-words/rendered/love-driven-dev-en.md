@@ -1,9 +1,9 @@
 | Stage | Anxiety and fear | Defense |
 |---|---|---|
-| Self-protective | Being annihilated, being enslaved | Blaming others, and a system of receiving things distorted. Fantasy, acting out, projection (the "immature" level) |
-| Conformist | Not belonging, being cast out. No longer being accepted by important people or the group. Losing "the me accepted by others" | Projection and introjection. Denying problems, rephrasing, seeing only the good side. Asking those above when in trouble. Conflict is not yet registered, or avoided as too threatening |
-| Expert | Losing the specialness just acquired. Being pulled back into the herd. Losing certainty by opening to others' views. Countered by a posture of not showing weakness | Intellectualization, rationalization, explaining things away. Blaming structures, tools, others' incompetence |
-| Achiever | Being pulled back into the dependence and subordination of conformity. Losing progress, control and clear boundaries | Intellectualization, rationalization, suppression of the shadow |
-| Pluralist | Being pulled back into conventional frames. Integrating the parts of oneself that have come to look scattered | Cynicism and nihilism against the feeling that "everything is relative". When fairness and respect for voices are too strong, being unable to decide for fear of being seen as one-sided |
-| Strategist | Not fulfilling one's potential. Not being able to live by, or neglecting, the universal principles one values above all, such as justice and tolerance. Losing courage | Mainly the "mature" level. Suppression, positive reframing, altruism, humor without hostility. Even when an immature defense comes out, one can notice it as a temporary regression |
-| Construct-aware / Ego-aware | Being understood by hardly anyone. The anxiety that fearing so may itself be arrogant | Sublimation, humor without hostility, bracketing. The very need to protect oneself and look good fades |
+| Self-protective | Being destroyed or enslaved (p.27) | Blame and projection (p.27) |
+| Conformist | Being left out; Losing approval; Losing the accepted self (p.34) | Denial, projection, introjection (pp.33–34) |
+| Expert | Losing what makes one special; Being absorbed by the crowd; Losing certainty; Hiding weakness (p.40) | Rationalizing and blaming circumstances (p.39) |
+| Achiever | Slipping back into dependence; Losing momentum and control (p.50) | Rationalizing, keeping the shadow down (p.49) |
+| Pluralist | Pulled back into convention (p.53); Holding a divided self together (p.58) | Cynicism and nihilism (p.58); No one takes the lead (p.59) |
+| Strategist | Unused potential; Failing one’s principles; Losing courage (p.72) | Mature defenses such as humor and altruism (p.72) |
+| Construct-aware / Ego-aware | Being understood by almost no one; Is this fear itself arrogant? (p.85) | Mature defenses such as sublimation (p.84) |

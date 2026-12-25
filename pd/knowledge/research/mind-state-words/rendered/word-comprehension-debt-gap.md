@@ -1,14 +1,14 @@
 <div class="tablefit ks-stack">
 
-| 段階 | 根拠にした原典の記述 | 差の扱われ方（推測） |
+| 段階 | 根拠にした原典の記述（番号と見出し） | 差の扱われ方（推測） |
 |---|---|---|
-| 自己保護 | 自分と他人：自分について知られるほど、つけこまれると感じる（p.26） | 分からないことは、人に知られれば弱みになるものとして、隠しておくものになるのかもしれない |
-| 順応 | 防衛：主な対処は、投影と取り入れ。問題には、否認し、言い換え、良い面だけを見る。困ったら上の人に尋ねる。葛藤には、まだ気づかないか、気づいても脅かすものとして避ける（pp.33–34） | 分からない差は、上の人や皆のやり方に預けて、見ないでおけるものとして受け取られるのかもしれない |
-| 専門家 | 不安・おそれ：人の見方に開くと、確かさと強い自分の感じを失うというおそれを、強い構えを見せ、知らないことや弱さを認めないことで打ち消す（p.40） | 分からないことは、認めずに打ち消すものとして、差が口に出されないまま残るのかもしれない |
-| 達成者 | 不安・おそれ：（おそれ）前進と統制とはっきりした境目を失うこと。そのおそれを、行動と前へ進み続けることで乗り越えようとする（p.50） | 差は、立ち止まって確かめるより、前へ進み続けることで追い越そうとするものになるのかもしれない |
-| 多元 | 自分と他人：自分の見方も解釈の一つと知り、人に押しつけたくない。多元が多い集団では、どの声にも場を作ることが多い。一方で、初期のポスト慣習的な段階への移りの中では、長く付き合う近しい相手にも、自分のようになってほしいと願うことが多い（p.59） | 自分の分かり方も一つの解釈と見て、差を、人によって分かり方が違うこととして受け取るのかもしれない |
-| 戦略家 | 自分と他人：強い気持ちを、良いものも悪いものも、自分の中で認め、人と分かち合える。変化を促す力として自分を磨くには、他者からの思いやりと、批判的なフィードバックの両方が要る（p.68） | 自分では見落とす差を、思いやってくれる人と批判してくれる人とのやりとりで見つける手がかりとして受け取るのかもしれない |
-| 構成への気づき（Construct-aware／Ego-aware） | 先の時間：目的や直線の時間や自我まで、人が作った構成物だと気づく（p.73） | 「分かった」という感じそのものも人が作ったものと見て、差は無くしきれないまま抱えるものとして受け取るのかもしれない |
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>（p.26）</li></ul> | 分からないことは、人に知られれば弱みになるものとして、隠しておくものになるのかもしれない |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-def">24 投影と取り入れ・否認</a>（pp.33–34）</li></ul> | 分からない差は、上の人や皆のやり方に預けて、見ないでおけるものとして受け取られるのかもしれない |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main-4">21 強い構えで打ち消す</a>（p.40）</li></ul> | 分からないことは、認めずに打ち消すものとして、差が口に出されないまま残るのかもしれない |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-fear-2">25 前進と統制を失う</a>（p.50）</li></ul> | 差は、立ち止まって確かめるより、前へ進み続けることで追い越そうとするものになるのかもしれない |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）</li></ul> | 自分の分かり方も一つの解釈と見て、差を、人によって分かり方が違うこととして受け取るのかもしれない |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-4">6 強い気持ちを分かち合う</a>（p.68）</li></ul> | 自分では見落とす差を、思いやってくれる人と批判してくれる人とのやりとりで見つける手がかりとして受け取るのかもしれない |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a>（p.73）</li></ul> | 「分かった」という感じそのものも人が作ったものと見て、差は無くしきれないまま抱えるものとして受け取るのかもしれない |
 
 </div>
 

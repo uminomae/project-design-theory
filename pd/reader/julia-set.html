@@ -52,7 +52,7 @@
     <meta name="twitter:title" content="ジュリア集合とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-22">
-    <meta property="article:modified_time" content="2026-12-24">
+    <meta property="article:modified_time" content="2026-12-25">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -73,7 +73,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "ジュリア集合", "url": "https://uminomae.github.io/project-design-theory/reader/julia-set.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-22",
-          "dateModified": "2026-12-24",
+          "dateModified": "2026-12-25",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "ジュリア集合"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -97,14 +97,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
-                最終レビュー：ChatGPT（gpt-6.2-astra）・2026-12-22・<a href="https://github.com/uminomae/project-design-theory/blob/b4dabd13ddc145d0345845112f73909fbb16ae92/pd/knowledge/research/julia-set/READER-julia-set.md">ver. 1.002</a>。そのあとに更新があります。<br>
+                <b>この記事は AI（Claude Opus 5.6 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-25<br>
+                最終レビュー：Claude Fable 5.2・2026-12-25・<a href="https://github.com/uminomae/project-design-theory/blob/0286e5c92b45669ea036ccef0af231c4dcba3b63/pd/knowledge/research/julia-set/READER-julia-set.md">ver. 1.014</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/julia-set/READER-julia-set.md">GitHub の原稿</a><br>
                 注記：まだ中途半端なページです。定義の文は仮です。陰に隠れる細かな事柄の一部と、段階の受け取られ方は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>ジュリア集合とは <span class="reader-version" data-reader-version="1.014" title="版。直すたびに 0.001 上がります">ver. 1.014</span></h1>
+                <h1>ジュリア集合とは <span class="reader-version" data-reader-version="1.015" title="版。直すたびに 0.001 上がります">ver. 1.015</span></h1>
                 <p class="reader-subtitle">くり返しの一部が二対一なら、似た形が現れる</p>
             </header>
             <article class="reader-article prose-block">
@@ -267,7 +267,7 @@
 
 <p><a id="js-why"></a>式をくり返したときの、動かない点（不動点）の近くのふるまいは、19 世紀の終わりには、よく調べられていました。けれども、平面全体でのふるまいは、ほとんど分かっていませんでした（Milnor の講義録、p.3-1）。</p>
 <p>1906 年のファトゥの例では、ほとんどの点はくり返すと 0 へ寄っていくのに、例外の点がカントール集合をなして、0 から離れたままでした。講義録は、この例が大きな関心を呼んだと書いています（p.3-1）。</p>
-<p>第一次世界大戦のあと、ファトゥとジュリアがこの全体のふるまいを深く調べました（p.3-1）。講義録は、その流れを受けて、平面（無限遠を足したリーマン球面）の点を、ふるまいがおとなしい点と荒れている点の二つに分けて定義します（p.3-1）。例外の点の集まりに名前があると、多項式の場合は、くり返しの全体を、その縁の形として調べられるのかもしれません。</p>
+<p>第一次世界大戦のあと、ファトゥとジュリアがこの全体のふるまいを深く調べました（p.3-1）。講義録は、この経緯のあとで、平面（無限遠を足したリーマン球面）の点を、ふるまいがおとなしい点と荒れている点の二つに分けて定義します（p.3-1）。荒れている点の集まりに名前があると、くり返しの全体を、その集まりの形として調べられるのかもしれません。多項式の場合、荒れている点の集まりは、くり返しても遠くへ行かない点の集まりの縁に当たります。</p>
 <details class="acc"><summary>注 — 最後の一文について</summary>
 
 <p>最後の一文は、Claude の見立てです。講義録は、名前を付けた理由を書いていません。</p>
@@ -285,7 +285,7 @@
 <li><strong>小さな写しは、ふるまいが急に変わる所に散らばっています</strong>。分数の式（有理関数）を一つの数で並べた族で、どんなに近くを見ても、吸い寄せる周期の軌道の数が一定にならない所などを、分岐の集まり（bifurcation locus）と呼びます（McMullen、p.1）。分岐の集まりは、空でなければ、ある次数 d のマンデルブロ集合（<code>z</code> の d 乗に <code>c</code> を足す式の地図）の縁の、ゆがみをいくらでも小さくできる写しを含みます（定理 1.1・4.3）。分岐の集まりのどの点のどんな近くにも、小さな写しがあります（系 1.2）。分岐の集まりは、地図の中の開いた円板を一つも含みません。それでも、空でなければ、広がりの度合い（ハウスドルフ次元）は平面と同じ 2 です（p.1・系 1.6）。マンデルブロ集合そのものの中にも、本体に似た小さな粒が散らばっています（Douady と Hubbard、p.289）。</li>
 <li><strong>相転移の模型の境にも、ジュリア集合が現れます</strong>。階層格子のポッツ模型という、特別な格子に粒を並べた模型があります。粒はそれぞれ q とおりの状態をとります（Peitgen と Richter、p.112）。この格子を一段粗く見直すと、温度に当たる数 <code>x</code> が、分数の式で次の値に変わります（p.115）。<code>x</code> は、複素数まで広げて考えます（p.114）。格子を見直すこの一歩は、二対一の式 <code>((x + q − 1)/(x − 1))²</code> を二回くり返したものです（p.124。二対一であることは計算で確かめられます）。格子を見直す一歩をくり返すと、1 へ寄る値と、∞ へ寄る値があります。1 は熱い相、∞ は冷たい相に当たる点です（p.124）。二つの領域に共通の縁が、ジュリア集合です（p.116）。二つの領域がそのまま二つの相に当たることは、予想として書かれています（p.116）。q が 4 のとき、この縁は一本の閉じた曲線で、正の実数の軸とただ一点で交わり、そこが相転移の点になります（p.129）。q を複素数として動かす地図には、マンデルブロ集合の写しのような形も見えますが、写しであることは予想として書かれています（p.120・p.124）。格子の作り方は現実の物質と離れていて、Peitgen と Richter も、物理としての意味は疑わしいと断っています（p.111・p.112）。この模型とジュリア集合のつながりは、Derrida・De Seze・Itzykson の論文（1983）が示しました。3 人は、分配関数という式を 0 にする <code>x</code> の値（複素数）の集まりが、格子を限りなく大きくした極限で、このジュリア集合になると導きました（Derrida ら、p.562・p.563）。Peitgen と Richter は、同じことを予想として置き、どの q で成り立つかを問いにしています（p.116・p.117）。Derrida らは、普通の格子では、この形が残らないことも十分ありうる、とも書いています（p.560）。</li>
 </ul>
-<p>四つめと五つめの点には、限りが四つあります。一つめに、写しは合同でなく、ゆがんでいます。McMullen の写しの次数 d は 2 とは限らず、一般的な族で d が 2 になります（McMullen、系 4.4）。二つめに、McMullen の定理は、単位円板の上で正則に並べた分数の式の族についてのもので、分岐の集まりが空なら写しはありません。代数的な族では、自明な族とごく限られた例外の族を除けば、分岐が生じます（定理 1.1・1.9・系 1.10）。三つめに、二次の多項式のような写像を並べた族でも、地図の上の集まりが空になることや、マンデルブロ集合を何重にも覆う形になる場合があります。一枚の写し（同相）になるのは、パラメータについての次数が 1 のときです（Douady と Hubbard、p.328）。四つめに、Douady と Hubbard は、この現れ方がとても一般的だと書いたうえで、写しは「しばしば」現れる、と言っています（p.292）。</p>
+<p>四つめと五つめの点には、限りが四つあります。一つめに、写しは合同でなく、ゆがんでいます。McMullen の写しの次数 d は 2 とは限らず、一般的な族で d が 2 になります（McMullen、系 4.4）。二つめに、McMullen の定理は、単位円板の上で正則に並べた分数の式の族についてのもので、分岐の集まりが空なら写しはありません。代数的な族では、自明な族とごく限られた例外の族を除けば、分岐が生じます（定理 1.1・1.9・系 1.10）。三つめに、二次の多項式のような写像を並べた族でも、地図の上の集まりが空になることや、マンデルブロ集合を何重にも覆う形になる場合があります。地図の上の集まりがコンパクトなとき、一枚の写し（同相）になるのは、パラメータについての次数が 1 のときです（Douady と Hubbard、p.328）。四つめに、Douady と Hubbard は、この現れ方がとても一般的だと書いたうえで、写しは「しばしば」現れる、と言っています（p.292）。</p>
 <details class="acc"><summary>詳しく — ニュートン法の地図で、なぜ写しが現れるか</summary>
 
 <p>Douady と Hubbard の例は、三次式 <code>(z − 1)(z + 1/2 + λ)(z + 1/2 − λ)</code> です。この答えを、0 から始めてニュートン法で探します。λ を、どの答えに着くかで塗り分け、どの答えにも着かない λ を白く塗ると、図 4 で拡大した領域に、マンデルブロ集合によく似た形が白く現れます（p.289・p.292）。写しに入る λ が白く塗られることは、p.337 で確かめられています。</p>
@@ -317,7 +317,7 @@
 <ul>
 <li><a href="julia-potential.html">起業家の漸化式と、ジュリア集合</a>：起業家の歩みを、式 <code>z → z² + c</code> のくり返しに当てて読む読み物です</li>
 <li><a href="julia-potential-hs.html">起業家の進み方と、ジュリア集合の式</a>：同じ読みを、高校の数学で読む形にしたものです</li>
-<li><a href="complex-plane.html">複素平面で考える</a>：複素数が関わる十七の数学の三つめに、ジュリア集合を置いています</li>
+<li><a href="complex-plane.html">複素平面とは</a>：複素数が関わる十七の数学の三つめに、ジュリア集合を置いています</li>
 <li><a href="creation-framework.html">創造の現状分析フレームワークとは</a>：たとえの一つとして、五つの語に当てはめています</li>
 </ul>
 </div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
@@ -332,7 +332,7 @@
 <li>どんな族の地図なら、マンデルブロ集合の一枚の写しが現れるのか。原典は「しばしば」と書くが、それがどれほどの広さなのか。</li>
 </ul>
 </div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
-<p>J. Milnor の講義録「Dynamics in One Complex Variable」（arXiv の v1）の 3 章・17 章・付録 F、A. Douady と J. H. Hubbard の論文（1985）の序と 1 章と 4 章、C. T. McMullen の論文（2000）の 1 章と 4 章、B. Derrida と L. De Seze と C. Itzykson の論文（1983）の本文、H.-O. Peitgen と P. H. Richter の総説（1985）の当たる頁を、Claude が本文で読んで確かめました。McMullen の頁は、著者のサイトの前刷りの頁です。動画の題と章は、YouTube の動画の情報で確かめました。動画の中身は、このページの本文の出所にしていません。このサイトの中での使われ方は、Claude が公開のページから並べました。定義の文は Claude の案で、pjdhiro の判定を待っています。</p>
+<p>J. Milnor の講義録「Dynamics in One Complex Variable」（arXiv の v1）の 3 章・17 章・付録 F、A. Douady と J. H. Hubbard の論文（1985）の序と 1 章と 4 章と 6 章の 1 節、C. T. McMullen の論文（2000）の 1 章と 4 章、B. Derrida と L. De Seze と C. Itzykson の論文（1983）の本文、H.-O. Peitgen と P. H. Richter の総説（1985）の当たる頁を、Claude が本文で読んで確かめました。McMullen の頁は、著者のサイトの前刷りの頁です。動画の題と章は、YouTube の動画の情報で確かめました。動画の中身は、このページの本文の出所にしていません。このサイトの中での使われ方は、Claude が公開のページから並べました。定義の文は Claude の案で、pjdhiro の判定を待っています。</p>
 </div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
 <details class="acc"><summary>出典</summary>
 

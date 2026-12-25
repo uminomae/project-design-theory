@@ -1,15 +1,15 @@
 <div class="tablefit ks-stack">
 
-| 段階 | 根拠にした原典の記述 | 「成果」の受け取られ方（推測） |
+| 段階 | 根拠にした原典の記述（番号と見出し） | 「成果」の受け取られ方（推測） |
 |---|---|---|
-| 自己保護 | 規則や正しさ：規則は知っているが、おもに目先の得のためか、罰を避けるために守る（p.25）。防衛：人のせいにすることと、歪めて受け取る体系。空想、行動化、投影（p.27） | <ul class="cell-list"><li>自分に何が返ってくるかで測るかもしれない</li><li>出なければ、誰かに奪われた、邪魔されたと感じるかもしれない</li></ul> |
-| 順応 | 不安・おそれ：大事な人に認められないこと、見捨てられること。自分の集団から拒まれること（p.34）。防衛：主な対処は、投影と取り入れ。問題には、否認し、言い換え、良い面だけを見る。困ったら上の人に尋ねる。葛藤には、まだ気づかないか、気づいても脅かすものとして避ける（pp.33–34） | <ul class="cell-list"><li>上の人やみんなに認められることが成果に感じられるかもしれない</li><li>出なかった成果は、良い面だけで語られるかもしれない</li></ul> |
-| 専門家 | 規則や正しさ：正しいことをするより、物事を正しくすることに目が向く（p.37） | 使われるかどうかより、出来の確かさと品質で測るかもしれない |
-| 達成者 | 不安・おそれ：（おそれ）前進と統制とはっきりした境目を失うこと。そのおそれを、行動と前へ進み続けることで乗り越えようとする（p.50）。防衛：知性化、合理化、影の抑え込み（p.49） | <ul class="cell-list"><li>達成した目標と数字で測るかもしれない</li><li>届かなかった所は、見ないでおかれるかもしれない</li></ul> |
-| 多元 | 不安・おそれ：（抑うつ）世の求めで、達成者の競争へ吸い戻されるおそれ（p.58） | <ul class="cell-list"><li>結果より、関わった人それぞれにとっての意味で見るかもしれない</li><li>数字だけの成果は、競争への引き戻しに見えるかもしれない</li></ul> |
-| 戦略家 | 先の時間：時間の枠は、歴史の視野と一生の見通し（pp.62–63）。防衛：主に成熟したもの。抑制、肯定的な捉え直し、利他、敵意のないユーモア（p.72） | <ul class="cell-list"><li>長い目で見た変化で見るかもしれない</li><li>果たせなかったことを、肯定的に捉え直すかもしれない</li></ul> |
-| 構成への気づき（Construct-aware／Ego-aware） | 先の時間：他者を支える場面では、成功や報いへの関心が薄く、芽が出るか分からない種をまくことも、することの一部（p.84） | <ul class="cell-list"><li>誰が何を成果と呼ぶか、という語りの一つと見るかもしれない</li><li>芽が出るか分からないものも成果に含めるかもしれない</li></ul> |
-| ユニティブ | 統制と不確かさ：目標に届くことに過剰な緊張を作らない。執着しない構えが、要るところでの、より直接で力のある行為を許す（p.88） | 届くことに執着せず、要るところで動いた結果として受け取るかもしれない |
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-rules">11 目先の得か罰を避けるために守る</a>（p.25）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-def">16 人のせいにする・投影</a>（p.27）</li></ul> | <ul class="cell-list"><li>自分に何が返ってくるかで測るかもしれない</li><li>出なければ、誰かに奪われた、邪魔されたと感じるかもしれない</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-main-2">22 大事な人に認められない</a>（p.34）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-def">24 投影と取り入れ・否認</a>（pp.33–34）</li></ul> | <ul class="cell-list"><li>上の人やみんなに認められることが成果に感じられるかもしれない</li><li>出なかった成果は、良い面だけで語られるかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-right">15 物事を正しくする</a>（p.37）</li></ul> | 使われるかどうかより、出来の確かさと品質で測るかもしれない |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-fear-2">25 前進と統制を失う</a>（p.50）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-def">26 知性化・合理化・影の抑え込み</a>（p.49）</li></ul> | <ul class="cell-list"><li>達成した目標と数字で測るかもしれない</li><li>届かなかった所は、見ないでおかれるかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-dep-a">22 達成者の競争へ吸い戻される</a>（p.58）</li></ul> | <ul class="cell-list"><li>結果より、関わった人それぞれにとっての意味で見るかもしれない</li><li>数字だけの成果は、競争への引き戻しに見えるかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-history">18 歴史の視野と一生の見通し</a>（pp.62–63）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-def">32 抑制・利他・ユーモア</a>（p.72）</li></ul> | <ul class="cell-list"><li>長い目で見た変化で見るかもしれない</li><li>果たせなかったことを、肯定的に捉え直すかもしれない</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-seeds">14 分からない種をまく</a>（p.84）</li></ul> | <ul class="cell-list"><li>誰が何を成果と呼ぶか、という語りの一つと見るかもしれない</li><li>芽が出るか分からないものも成果に含めるかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-goal">13 目標に執着しない</a>（p.88）</li></ul> | 届くことに執着せず、要るところで動いた結果として受け取るかもしれない |
 
 </div>
 

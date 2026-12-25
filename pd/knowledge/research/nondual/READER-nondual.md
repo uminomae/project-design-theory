@@ -54,7 +54,7 @@
 | ガウダパーダ『マーンドゥーキヤ・カーリカー』 | 個我とアートマン。知と、知られるもの（ブラフマン）。取るものと、取られるもの | 二つあることは、ただのマーヤー（幻）で、最高の真実としては二つでない。ただし、二つでないものが二つとして現れることは語る |
 | シャンカラの不二一元論（『スタンフォード哲学百科事典』の項目の整理） | 自己の核（アートマン）と、ブラフマン | 数の上で同一。多くのものは、ふだんの経験の層では残り、究極の層では消える |
 | ナーガールジュナ『中論』第 25 章 | 輪廻と、涅槃 | 互いを区別するものは何も無い。二つの際（きわ）のあいだには、ごくわずかの隔たりも無い |
-| 『中辺分別論』第 1 章、世親『唯識三十頌』 | 取るものと、取られるもの（主と客） | 虚妄な分別（識）はあり、そこに二つが無い。識は残し、主と客の二つを離れる |
+| 『中辺分別論』第 1 章、世親『唯識三十論頌』 | 取るものと、取られるもの（主と客） | 虚妄な分別（識）はあり、そこに二つが無い。識は残し、主と客の二つを離れる |
 | 『信心銘』（大正蔵は隋の僧璨の作とする） | 自と他。愛と憎 | 二は一によってある。その一も守らない |
 | 『六祖大師法寶壇經』 | 明と無明。常と無常。蘊と界 | 凡夫は二つと見る。智者は、その本性が二つでないと通達する |
 | ジョシポヴィッチ、瞑想の脳の研究（2014） | 経験の主の極と、客の極 | 片方や両方を消すのでなく、一つの経験の場の二つの面として置き直す |
@@ -64,7 +64,7 @@
 
 </div>
 
-日本語の辞書では、「不二」という語の意味は、読みで分かれます。『デジタル大辞泉』は、「ふじ」の最初の意味を、二つとないこと（無二）としています。「ふに」は仏語で、対立していて二元的に見える事柄も、絶対的な立場から見ると対立がなく一つのものであること、としています。
+『デジタル大辞泉』は、「不二」を「ふじ」と「ふに」の二つの読みで載せています。「ふじ」の一つめの意味は、二つとないこと（無二）、二つめは、二つに見えるが実際は一つであることです。「ふに」は仏語で、対立していて二元的に見える事柄も、絶対的な立場から見ると対立がなく一つのものであること、としています。
 
 並べてみると、二つでないとされる対は、伝統ごとに違います（このページの読み）。区別の扱いも分かれるように見えます。ガウダパーダや『六祖壇経』は、二つを、最高の真実や本性の側では無いとし、現れや凡夫の見方の側に置きます。唯識は、分別そのものは残し、主と客の二つだけを無いとします。ジョシポヴィッチと、西田を読む注釈者は、区別を残したまま、切り離せないとします。『信心銘』は、二を消して一に立つことも退けます。このページが置く「見分けられるのに、切り離せない」は、区別を残す言い方の近くに立ちます。
 <!--UML:genset 何が二つでないか | ガウダパーダ・シャンカラ・中論・唯識・信心銘・六祖壇経・ジョシポヴィッチ・ロイ・西田-->
@@ -76,19 +76,19 @@
 - 『スタンフォード哲学百科事典』「Śaṅkara」：「It is one without a second, nondual, infinite existence, and numerically identical with brahman.」
 - 『中論』25.19：「na saṃsārasya nirvāṇāt kiṃcid asti viśeṣaṇam / na nirvāṇasya saṃsārāt kiṃcid asti viśeṣaṇam」。鳩摩羅什訳（大正蔵 30 巻 No.1564、36 頁上段 4 行）：「涅槃與世間，無有少分別；世間與涅槃，亦無少分別。」25.20 の訳（36 頁上段 10〜11 行）：「涅槃之實際，及與世間際，如是二際者，無毫釐差別。」
 - 『中辺分別論』1.2：「abhūtaparikalpo 'sti dvayaṃ tatra na vidyate」。真諦訳（大正蔵 31 巻 No.1599、451 頁上段 16 行）：「虛妄分別有，彼處無有二」、釈（19〜20 行）「無有二者，謂能執、所執此二永無」。
-- 『唯識三十頌』玄奘訳（大正蔵 31 巻 No.1586、61 頁中段 14〜15 行）：「若時於所緣，智都無所得，爾時住唯識，離二取相故。」
+- 『唯識三十論頌』玄奘訳（大正蔵 31 巻 No.1586、61 頁中段 14〜15 行）：「若時於所緣，智都無所得，爾時住唯識，離二取相故。」
 - 『信心銘』（大正蔵 48 巻 No.2010、376 頁中段 20 行〜377 頁上段 9 行）：「至道無難，唯嫌揀擇；但莫憎愛，洞然明白。」「二由一有，一亦莫守」「真如法界，無他無自。要急相應，唯言不二」「信心不二，不二信心」。
 - 『六祖大師法寶壇經』（大正蔵 48 巻 No.2008、349 頁下段 26〜27 行）：「蘊之與界，凡夫見二，智者了達其性無二，無二之性即是佛性。」360 頁上段 4〜5 行：「明與無明，凡夫見二；智者了達，其性無二。」
 - ジョシポヴィッチ（2014）：「the subjective and objective poles of experience are recontextualized within the basic space of NDA, and in doing so, realized to be the two sides of one unified field of experiencing.」同じ所で、片方を消すやり方と、両方を消して経験をやめることを目ざすやり方と区別しています。
 - ジョシポヴィッチ（2019）：「the brain and consciousness are two sides of the same one reality, like two sides of a coin, both same in being one, and different in being non-reducible to one another.」
 - ロイ（2019 年の版の序論 p.xxiv）：「the term nonduality refers exclusively to the nonduality of (more narrowly) seer and seen, (more broadly) subject and object. … At least five different meanings can be distinguished, all of them intimately related」
-- 『スタンフォード哲学百科事典』「Nishida Kitarō」：「his insistence on irreducible but inseparable terms in relation, explain why the holistic tendency evident in his methodology does not devolve into a simple monism, and why many commentators refer to his philosophy as non-dualist instead.」
+- 『スタンフォード哲学百科事典』「Nishida Kitarō」：「His rejection of a positive foundation or substratum, and his insistence on irreducible but inseparable terms in relation, explain why the holistic tendency evident in his methodology does not devolve into a simple monism, and why many commentators refer to his philosophy as non-dualist instead.」
 
 </details>
 
 <details><summary>出典</summary>
 
-出典：Gauḍapāda, *Āgamaśāstra*（[GRETIL の電子テキスト](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_gauDapAda-AgamazAstra.txt)。底本は Anandasrama Sanskrit Series 10、1921。本文照合済。偈の番号で引き、刊本の頁は見ていない）／Dalal, "[Śaṅkara](https://plato.stanford.edu/entries/shankara/)", *Stanford Encyclopedia of Philosophy*（冒頭と第 3 節で本文照合済）／Nāgārjuna, *Mūlamadhyamakakārikā* 25.19–20（[GRETIL の電子テキスト](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_nAgArjuna-mUlamadhyamakakArikA.txt)で本文照合済。底本の刊本の記載が無い）と、『中論』鳩摩羅什訳、観涅槃品（大正蔵 30 巻 No.1564。[CBETA の電子テキスト](https://cbetaonline.dila.edu.tw/zh/T1564_004)で本文照合済）／*Madhyāntavibhāga* 1.2（[GRETIL の電子テキスト](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_maitreya-madhyAntavibhAgakArikA.txt)。底本は Pandeya 1971。本文照合済）と、『中辺分別論』真諦訳（大正蔵 31 巻 No.1599。[CBETA の電子テキスト](https://cbetaonline.dila.edu.tw/zh/T1599_001)で本文照合済）／『唯識三十論頌』玄奘訳（大正蔵 31 巻 No.1586。[CBETA の電子テキスト](https://cbetaonline.dila.edu.tw/zh/T1586_001)で本文照合済）／『信心銘』（大正蔵 48 巻 No.2010。[CBETA の電子テキスト](https://cbetaonline.dila.edu.tw/zh/T2010_001)で本文照合済）／『六祖大師法寶壇經』宗寶編（大正蔵 48 巻 No.2008。[CBETA の電子テキスト](https://cbetaonline.dila.edu.tw/zh/T2008_001)で本文照合済）／Josipovic, Z. (2014) "Neural correlates of nondual awareness in meditation", *Annals of the New York Academy of Sciences* 1307:9–18（[著者が開いた Nonduality Institute のサイトの早期公開版の写し（Internet Archive）](https://web.archive.org/web/20170809020056/http://www.nondualityinstitute.org/Library/Josipovic_2013_Neural%20correlates%20of%20NDA_NYAS.pdf)で本文照合済。頁は早期公開版の pp.1–3）／Josipovic, Z. (2019) "Nondual awareness: Consciousness-as-such as non-representational reflexivity", *Progress in Brain Research* 244（[著者が OSF に上げた原稿](https://osf.io/jvup5)で本文照合済。原稿の p.6）／Loy, D. (2019) *Nonduality: In Buddhism and Beyond*. Wisdom Publications（1988 年の *Nonduality: A Study in Comparative Philosophy* の再刊。[著者のサイトの序論の抜き（Internet Archive）](https://web.archive.org/web/20190919104355/http://www.davidloy.org/downloads/Loy_Nonduality_Intro_2019.pdf)で、序論だけを本文照合済。p.xxiv）／Maraldo, "[Nishida Kitarō](https://plato.stanford.edu/entries/nishida-kitaro/)", *Stanford Encyclopedia of Philosophy*（第 7 節の末で本文照合済）／「[不二](https://kotobank.jp/word/不二)」、『デジタル大辞泉』（コトバンク。本文照合済）。訳と読み下しは Claude。
+出典：Gauḍapāda, *Āgamaśāstra*（[GRETIL の電子テキスト](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_gauDapAda-AgamazAstra.txt)。底本は Anandasrama Sanskrit Series 10、1921。本文照合済。偈の番号で引き、刊本の頁は見ていない）／Dalal, "[Śaṅkara](https://plato.stanford.edu/entries/shankara/)", *Stanford Encyclopedia of Philosophy*（冒頭と 2.3 節で本文照合済）／Nāgārjuna, *Mūlamadhyamakakārikā* 25.19–20（[GRETIL の電子テキスト](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_nAgArjuna-mUlamadhyamakakArikA.txt)で本文照合済。底本の刊本の記載が無い）と、『中論』鳩摩羅什訳、観涅槃品（大正蔵 30 巻 No.1564。[CBETA の電子テキスト](https://cbetaonline.dila.edu.tw/zh/T1564_004)で本文照合済）／*Madhyāntavibhāga* 1.2（[GRETIL の電子テキスト](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_maitreya-madhyAntavibhAgakArikA.txt)。底本は Pandeya 1971。本文照合済）と、『中辺分別論』真諦訳（大正蔵 31 巻 No.1599。[CBETA の電子テキスト](https://cbetaonline.dila.edu.tw/zh/T1599_001)で本文照合済）／『唯識三十論頌』玄奘訳（大正蔵 31 巻 No.1586。[CBETA の電子テキスト](https://cbetaonline.dila.edu.tw/zh/T1586_001)で本文照合済）／『信心銘』（大正蔵 48 巻 No.2010。[CBETA の電子テキスト](https://cbetaonline.dila.edu.tw/zh/T2010_001)で本文照合済）／『六祖大師法寶壇經』宗寶編（大正蔵 48 巻 No.2008。[CBETA の電子テキスト](https://cbetaonline.dila.edu.tw/zh/T2008_001)で本文照合済）／Josipovic, Z. (2014) "Neural correlates of nondual awareness in meditation", *Annals of the New York Academy of Sciences* 1307:9–18（[著者が開いた Nonduality Institute のサイトの早期公開版の写し（Internet Archive）](https://web.archive.org/web/20170809020056/http://www.nondualityinstitute.org/Library/Josipovic_2013_Neural%20correlates%20of%20NDA_NYAS.pdf)で本文照合済。頁は早期公開版の pp.1–3）／Josipovic, Z. (2019) "Nondual awareness: Consciousness-as-such as non-representational reflexivity", *Progress in Brain Research* 244（[著者が OSF に上げた原稿](https://osf.io/jvup5)で本文照合済。原稿の p.6）／Loy, D. (2019) *Nonduality: In Buddhism and Beyond*. Wisdom Publications（1988 年の *Nonduality: A Study in Comparative Philosophy* の再刊。[著者のサイトの序論の抜き（Internet Archive）](https://web.archive.org/web/20190919104355/http://www.davidloy.org/downloads/Loy_Nonduality_Intro_2019.pdf)で、序論だけを本文照合済。p.xxiv）／Maraldo, "[Nishida Kitarō](https://plato.stanford.edu/entries/nishida-kitaro/)", *Stanford Encyclopedia of Philosophy*（第 7 節の末で本文照合済）／「[不二](https://kotobank.jp/word/不二)」、『デジタル大辞泉』（コトバンク。本文照合済）。訳と読み下しは Claude。
 
 </details>
 
@@ -304,7 +304,7 @@ I は me を呼び出し、me に応えます。応える側の I は、me が�
 
 <details><summary>出典</summary>
 
-出典：Burnet (1920) *Early Greek Philosophy*. London: A. & C. Black, Herakleitos の章（[Internet Archive の走査](https://archive.org/details/earlygreekphilos00burnrich)。カリフォルニア大学の図書館の蔵書を Internet Archive が走査したもの。本文照合済）。断片の番号はバイウォーターの配列で、弓と竪琴は fr.45（p.136。"It is an attunement of opposite tensions, like that of the bow and the lyre."）、川は fr.41・42（p.136）、上り道と下り道は fr.69（p.138。"The way up and the way down is one and the same."）。ディールスの番号との対応は、Diels (1903) *Die Fragmente der Vorsokratiker*（[Internet Archive の走査](https://archive.org/details/b24869673)。ウェルカム図書館の蔵書。本文照合済）で確かめた：B51（p.74）・B12（pp.68–69）・B60（p.75）。訳は Claude。
+出典：Burnet (1920) *Early Greek Philosophy*. London: A. & C. Black, Herakleitos の章（[Internet Archive の走査](https://archive.org/details/earlygreekphilos00burnrich)。カリフォルニア大学の図書館の蔵書を Internet Archive が走査したもの。本文照合済）。断片の番号はバイウォーターの配列で、弓と竪琴は fr.45（p.136。"It is an attunement of opposite tensions, like that of the bow and the lyre."）、川は fr.41・42（p.136）、上り道と下り道は fr.69（p.138。"The way up and the way down is one and the same."）。ディールスの番号との対応は、Diels (1903) *Die Fragmente der Vorsokratiker*（[Internet Archive の走査](https://archive.org/details/b24869673)。ウェルカム図書館の蔵書。本文照合済）で確かめた：B51（p.74）・B12（pp.68–69。「同じ流れに入る者には違う水が流れ寄る」の文）と B91（p.79。「同じ川に二度は入れない」の文）・B60（p.75）。訳は Claude。
 
 </details>
 
@@ -340,7 +340,7 @@ I は me を呼び出し、me に応えます。応える側の I は、me が�
 
 ## 東洋と日本の古典
 
-<a id="nd-east"></a>東洋の思想は、すべては一つだ、と教えているように見えるかもしれません。けれど原典を読むと、多くの文は、二つをまず二つと名指してから、片方だけを取り出せないことを言っています。
+<a id="nd-east"></a>東洋の思想は、すべては一つだ、と教えているように見えるかもしれません。けれど原典を読むと、この章で読む文は、二つをまず二つと名指してから、片方だけを取り出せないことを言っています。
 
 ### 水と波
 

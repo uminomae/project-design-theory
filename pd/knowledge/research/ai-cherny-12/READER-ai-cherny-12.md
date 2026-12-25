@@ -36,7 +36,7 @@ Boris Cherny は、Anthropic で Claude Code を作った人です。2026 年 12
 
 <!--FIGURE:ai-cherny-12-uml-->
 
-この記事は、項目を四つに分けて照らします。<a class="info-i" href="#bc-material" aria-label="照らす repo について"></a>
+この記事は、項目を四つに分けて照らし、真似した三つは 6 章にまとめます。<a class="info-i" href="#bc-material" aria-label="照らす repo について"></a>
 
 <details id="bc-material" data-peek hidden><summary>照らす repo</summary>
 
@@ -118,7 +118,7 @@ Cherny は、レビューと承認の多くを Claude が行う、と書きま�
 </a>
 </div>
 
-承認は、真似しませんでした。新しいページを初めて読者に出すかと、言葉がしっくりくるかは、pjdhiro が決めます。チームの記事も、作るかどうかの判断と、結果への責任は、人に残しています。
+承認は、真似しませんでした。新しいページを初めて読者に出すかと、言葉がしっくりくるかは、pjdhiro が決めます。チームの記事も、作るかどうかの判断、危うい所と手本になる組み立てのレビュー、結果への責任などを人に残し、エージェントの承認は人の承認に数えない、と書いています。
 
 最適化は、当たる事例がありません。検査の時間やページの読み込みに、数の目標を置いていないからです。
 

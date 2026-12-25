@@ -62,7 +62,7 @@ This document is the English edition of "An AI Sounding Board for Research — T
     <meta name="twitter:description" content="One case of using AI as a sounding board (AI kabeuchi) to research and to come to know things. Like the blind men and the elephant, every theory and every AI answer is taken as one side; distant sides are layered, and the shape of the whole is pointed to between them. Even if only about 60 percent right, it can serve as scaffolding. What misses is cut back against the original sources, and gaps in judgment are written down and put into the instructions the AI reads every time. English edition, translated by Claude.">
     <meta property="og:locale" content="en_US">
     <meta property="article:published_time" content="2026-12-13">
-    <meta property="article:modified_time" content="2026-12-24">
+    <meta property="article:modified_time" content="2026-12-25">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -82,7 +82,7 @@ This document is the English edition of "An AI Sounding Board for Research — T
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-en.html",
           "inLanguage": "en",
           "datePublished": "2026-12-13",
-          "dateModified": "2026-12-24",
+          "dateModified": "2026-12-25",
           "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "AI sounding board"}, {"@type": "Thing", "name": "AI collaboration"}, {"@type": "Thing", "name": "Divergent thinking"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
@@ -111,7 +111,7 @@ This document is the English edition of "An AI Sounding Board for Research — T
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>This article is researched and written by an AI (Claude Opus 5.5 and others), and translated from the Japanese original by Claude.</b> Last updated: 2026-12-24<br>
+                <b>This article is researched and written by an AI (Claude Opus 5.5 and others), and translated from the Japanese original by Claude.</b> Last updated: 2026-12-25<br>
                 Last review: none yet for this English edition.<br>
                 Status: <b>Updated over time (beta)</b>.<br>
                 Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-kabeuchi/READER-ai-kabeuchi-en.md">the English manuscript on GitHub</a><br>
@@ -229,11 +229,11 @@ AI can make mistakes, so why can an AI sounding board still be used to research 
 <p>In the language of LLMs, this amounts to collecting an evaluation set (eval) that takes human judgment as the right answer, and changing behavior through the context given to read (details: the evaluation set in "<a href="ai-collab-en.html#ac-eval">How the collaboration with AI proceeds</a>").</p>
 <p>This site's repository is public, so the actual instructions can be read (in Japanese).</p>
 <ul>
-<li><a href="https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md">CLAUDE.md</a>: the instructions Claude reads first. They set what to read for each kind of work.</li>
+<li><a href="https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md">CLAUDE.md</a>: the instructions Claude reads first. They set that a short document holding the core of the rules is read every time, and that the rest is looked up where it bears on the work.</li>
 <li><a href="https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md">pjdhiro's views and ways of judging</a>: the judgments written down that can be generalized as views.</li>
 <li><a href="https://github.com/uminomae/project-design-theory/blob/main/docs/rules/corrections.md">Error types Claude repeats</a>: repeated gaps, sorted into types.</li>
 </ul>
-<p>Even after a gap is put into the instructions, the same gap can recur. The document of error types also records, for each type, how many times it has recurred.</p>
+<p>Even after a gap is put into the instructions, the same gap can recur. Recurrences are kept one by one in <a href="https://github.com/uminomae/project-design-theory/blob/main/docs/rules/records/corrections-repeats.md">a separate table</a>.</p>
 <h3 id="move-repeated-errors-into-automatic-checks">Move repeated errors into automatic checks</h3>
 <p><a id="kb-check"></a>Of the repeated errors, those a machine can detect are moved into automatic checks ("<a href="ai-collab-en.html">How the collaboration with AI proceeds</a>"). For example, there is a check that the sources in the readers carry links to the originals (<a href="https://github.com/uminomae/project-design-theory/blob/main/scripts/check-source-links.mjs">check-source-links.mjs</a>). It reduces what a person must look at by eye every time, so that attention goes only where judgment is needed.</p>
 </div></details><details class="sec" id="when-you-want-a-100-percent-correct-answer-from-ai" open><summary><h2 class="sec-h2">When you want a 100 percent correct answer from AI</h2></summary><div class="secbody">
@@ -305,7 +305,7 @@ AI can make mistakes, so why can an AI sounding board still be used to research 
 <p><a id="kb-limits"></a>AI can make mistakes, so why can it be used for research? In this site's one example, an AI's answers have not been taken as correct; they have been layered as sides that include misses, and one point between them has been pointed to. What misses is cut back against the originals, gaps in judgment are written down for the AI to read from then on, and the deciding is kept on the human side.</p>
 <p>What follows is Claude's reading of this site's material: the conditions for this stance to work.</p>
 <ul>
-<li><strong>Use it at the widening stage</strong>: what misses can still serve as scaffolding at the stage of widening one's thinking. Deciding what to adopt or drop, and whether to publish, is done on this site by pjdhiro (the absolute principles in <a href="https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md">CLAUDE.md</a>). It is not a stance of settling the deciding stage too with hits and misses still mixed in.</li>
+<li><strong>Use it at the widening stage</strong>: what misses can still serve as scaffolding at the stage of widening one's thinking. Deciding what to adopt or drop, and whether to publish, is done on this site by pjdhiro (the section on what to keep (守ること) in <a href="https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md">CLAUDE.md</a>). It is not a stance of settling the deciding stage too with hits and misses still mixed in.</li>
 <li><strong>Do not just copy</strong>: in Bastani et al. 2025<sup class="reader-ref"><a href="#kb-ref-6">[6]</a></sup>, even with an AI that solved only about half the problems correctly, the arm that got by copying answers scored lower on the exam taken without AI. Answers that include misses serve as scaffolding when they are used as material for thinking again oneself.</li>
 <li><strong>The point indicated is one side too</strong>: the one point indicated by layering is also one side of the elephant. If a theory against it is found, it wavers.</li>
 <li><strong>Keep the path to the originals open</strong>: readers can tell what misses apart only when they can follow the sources to the originals.</li>

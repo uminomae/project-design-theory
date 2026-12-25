@@ -16,6 +16,6 @@ date: 2026-12-13
 
 ## 出典と参照
 
-<a id="ldd-refs"></a>「[Love駆動開発と呼びたいもの β](love-driven-dev.html)」の各章に置いた出典を、分野ごとに集めました。各行の頭の章の名から、その出典を置いた章へ戻れます。関連するページは、元のページの巻末の「[リンク集](love-driven-dev.html#ldd-links)」にあります。
+<a id="ldd-refs"></a>「[Love駆動開発と呼びたいもの β](love-driven-dev.html)」の各章に置いた出典を、分野ごとに集めました。各行の頭の名から、その出典を置いた所へ戻れます。頭が「出典」の行は、章を分けたページの巻末の出典へ戻ります。関連するページは、元のページの巻末の「[リンク集](love-driven-dev.html#ldd-links)」にあります。
 
 <!--REFS-FROM:love-driven-dev.html,ldd-drivers.html,ldd-concept.html,ldd-love.html,ldd-development.html,survival-trust-signals.html,lack.html,business-words.html,ldd-input.html,ldd-practice.html,ldd-viewpoints.html,ldd-creation.html,ldd-physics.html,ldd-unconscious.html,defense-mechanisms.html,love-trajectory.html-->
