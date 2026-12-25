@@ -57,34 +57,34 @@
 <text class="uml-link__name" x="40" y="597" font-size="15" fill="#0f172a">Love駆動開発の定義</text>
 <path transform="translate(310 572) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="ldd-unconscious.html" aria-label="「Love駆動開発：無意識とは」のページへ"><title>「Love駆動開発：無意識とは」のページへ</title>
+<a class="uml-link" href="love-driven-dev.html" aria-label="「Love駆動開発と呼びたいもの β」のページへ"><title>「Love駆動開発と呼びたいもの β」のページへ</title>
 <rect x="30" y="622" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text class="uml-link__name" x="40" y="651" font-size="15" fill="#0f172a">Love駆動開発：無意識とは</text>
+<text class="uml-link__name" x="40" y="651" font-size="15" fill="#0f172a">Love駆動開発と呼びたいもの β</text>
 <path transform="translate(310 626) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="love-driven-dev.html" aria-label="「Love駆動開発と呼びたいもの β」のページへ"><title>「Love駆動開発と呼びたいもの β」のページへ</title>
+<a class="uml-link" href="metacognition.html" aria-label="「メタ認知とは」のページへ"><title>「メタ認知とは」のページへ</title>
 <rect x="30" y="676" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text class="uml-link__name" x="40" y="705" font-size="15" fill="#0f172a">Love駆動開発と呼びたいもの β</text>
+<text class="uml-link__name" x="40" y="705" font-size="15" fill="#0f172a">メタ認知とは</text>
 <path transform="translate(310 680) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="metacognition.html" aria-label="「メタ認知とは」のページへ"><title>「メタ認知とは」のページへ</title>
+<a class="uml-link" href="shikan.html" aria-label="「止観とは」のページへ"><title>「止観とは」のページへ</title>
 <rect x="30" y="730" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text class="uml-link__name" x="40" y="759" font-size="15" fill="#0f172a">メタ認知とは</text>
+<text class="uml-link__name" x="40" y="759" font-size="15" fill="#0f172a">止観とは</text>
 <path transform="translate(310 734) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="shikan.html" aria-label="「止観とは」のページへ"><title>「止観とは」のページへ</title>
+<a class="uml-link" href="thinking.html" aria-label="「思考とは」のページへ"><title>「思考とは」のページへ</title>
 <rect x="30" y="784" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text class="uml-link__name" x="40" y="813" font-size="15" fill="#0f172a">止観とは</text>
+<text class="uml-link__name" x="40" y="813" font-size="15" fill="#0f172a">思考とは</text>
 <path transform="translate(310 788) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="thinking.html" aria-label="「思考とは」のページへ"><title>「思考とは」のページへ</title>
+<a class="uml-link" href="trust.html" aria-label="「信頼とは」のページへ"><title>「信頼とは」のページへ</title>
 <rect x="30" y="838" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text class="uml-link__name" x="40" y="867" font-size="15" fill="#0f172a">思考とは</text>
+<text class="uml-link__name" x="40" y="867" font-size="15" fill="#0f172a">信頼とは</text>
 <path transform="translate(310 842) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="trust.html" aria-label="「信頼とは」のページへ"><title>「信頼とは」のページへ</title>
+<a class="uml-link" href="unconscious.html" aria-label="「無意識とは」のページへ"><title>「無意識とは」のページへ</title>
 <rect x="30" y="892" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text class="uml-link__name" x="40" y="921" font-size="15" fill="#0f172a">信頼とは</text>
+<text class="uml-link__name" x="40" y="921" font-size="15" fill="#0f172a">無意識とは</text>
 <path transform="translate(310 896) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <a class="uml-link" href="value.html" aria-label="「価値とは」のページへ"><title>「価値とは」のページへ</title>

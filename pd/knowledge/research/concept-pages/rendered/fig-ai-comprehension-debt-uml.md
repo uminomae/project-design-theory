@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（クラスの操作と、操作が頼るページ）
 - ページの種類（ナレッジタイプ）：やり方（proc）
 - クラス：「理解負債」
-- 操作：「理解負債を、借りとして見る」「コアで返し、周辺で借りる」「元手・借り・返す力に、組み直す」「どこで、借りが返されているか」
+- 操作：「理解負債を、借りとして見る」「コアで返し、周辺で借りる」「元手・借り・返す力に、組み直す」「人の判定は、どこで多く要るか」
 - 行う人：「pjdhiro」。向ける相手：「作ったものと理解の差」・「コアと周辺」・「人の判定」・「作業の記録」
 - 読み取り元：operations の印と、章・表
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -13,7 +13,7 @@
 <p class="fig-title"><b>理解負債の持ち方の図</b> <a class="info-i" href="#fig-ai-comprehension-debt-uml-props" aria-label="理解負債の持ち方の図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-ai-comprehension-debt-uml" data-zoom data-zoom-title="理解負債の持ち方の図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 595" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="理解負債のクラス図。行う人は pjdhiro。操作は四つで、それぞれに向ける先がある：借りとして見る（作ったものと理解の差）・コアで返し周辺で借りる（コアと周辺）・元手と借りと返す力に組み直す（人の判定）・どこで借りが返されているか（作業の記録）。右に頼るやり方のページ（AI の弱点を使い、コアは自分で書く・AI 協働状況のテスト）、左に考え方のページ（理解負債とは・負債とは・昔から積もった理解負債は、AI で清算されるのか・Love駆動開発と呼びたいもの）。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 595" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="理解負債のクラス図。行う人は pjdhiro。操作は四つで、それぞれに向ける先がある：借りとして見る（作ったものと理解の差）・コアで返し周辺で借りる（コアと周辺）・元手と借りと返す力に組み直す（人の判定）・人の判定は、どこで多く要るか（作業の記録）。右に頼るやり方のページ（AI の弱点を使い、コアは自分で書く・AI 協働状況のテスト）、左に考え方のページ（理解負債とは・負債とは・昔から積もった理解負債は、AI で清算されるのか・Love駆動開発と呼びたいもの）。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="30" y="174" font-size="17" fill="#64748b">考え方を書いたページ 4 枚</text>
 <text x="1470" y="174" font-size="17" text-anchor="end" fill="#64748b">やり方を書いたページ 2 枚</text>
@@ -92,9 +92,9 @@
 <text class="uml-link__name" x="634" y="459" font-size="15" fill="#0f172a"><tspan fill="#64748b" font-size="15">問い 3</tspan></text>
 </a>
 <rect x="954" y="489" width="6" height="22" fill="#a21caf"/>
-<a class="uml-link" href="#4-どこで借りが返されているか" aria-label="「どこで、借りが返されているか」の章へ"><title>「どこで、借りが返されているか」の章へ</title>
+<a class="uml-link" href="#4-人の判定はどこで多く要るか" aria-label="「人の判定は、どこで多く要るか」の章へ"><title>「人の判定は、どこで多く要るか」の章へ</title>
 <rect class="uml-link__hit" x="607" y="479" width="346" height="69" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="616" y="506" font-size="15" fill="#0f172a">どこで、借りが返されているか(作業の記録)</text>
+<text class="uml-link__name" x="616" y="506" font-size="15" fill="#0f172a">人の判定は、どこで多く要るか(作業の記録)</text>
 <text class="uml-link__name" x="634" y="529" font-size="15" fill="#0f172a"><tspan fill="#64748b" font-size="15">問い 2</tspan></text>
 </a>
 <g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="780.0" cy="24" r="11"/><path d="M780.0,35 V64 M760.0,46 H800.0 M780.0,64 L765.0,86 M780.0,64 L795.0,86"/></g>

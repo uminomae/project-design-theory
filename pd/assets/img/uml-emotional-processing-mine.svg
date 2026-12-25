@@ -21,19 +21,19 @@
 <text class="uml-link__name" x="40" y="381" font-size="15" fill="#0f172a">共感とは</text>
 <path transform="translate(310 356) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="ldd-unconscious.html" aria-label="「夢で、思いどおりにならない側に触れる」のページへ"><title>「夢で、思いどおりにならない側に触れる」のページへ</title>
+<a class="uml-link" href="metacognition.html" aria-label="「メタ認知とは」のページへ"><title>「メタ認知とは」のページへ</title>
 <rect x="30" y="406" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text class="uml-link__name" x="40" y="435" font-size="13" fill="#0f172a">夢で、思いどおりにならない側に触れる</text>
+<text class="uml-link__name" x="40" y="435" font-size="15" fill="#0f172a">メタ認知とは</text>
 <path transform="translate(310 410) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="metacognition.html" aria-label="「メタ認知とは」のページへ"><title>「メタ認知とは」のページへ</title>
+<a class="uml-link" href="self-other-boundary.html" aria-label="「自他境界とは」のページへ"><title>「自他境界とは」のページへ</title>
 <rect x="30" y="460" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text class="uml-link__name" x="40" y="489" font-size="15" fill="#0f172a">メタ認知とは</text>
+<text class="uml-link__name" x="40" y="489" font-size="15" fill="#0f172a">自他境界とは</text>
 <path transform="translate(310 464) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="self-other-boundary.html" aria-label="「自他境界とは」のページへ"><title>「自他境界とは」のページへ</title>
+<a class="uml-link" href="unconscious.html" aria-label="「夢で、思いどおりにならない側に触れる」のページへ"><title>「夢で、思いどおりにならない側に触れる」のページへ</title>
 <rect x="30" y="514" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text class="uml-link__name" x="40" y="543" font-size="15" fill="#0f172a">自他境界とは</text>
+<text class="uml-link__name" x="40" y="543" font-size="13" fill="#0f172a">夢で、思いどおりにならない側に触れる</text>
 <path transform="translate(310 518) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <a class="uml-link" href="value.html" aria-label="「価値とは」のページへ"><title>「価値とは」のページへ</title>
@@ -50,12 +50,12 @@
 <path d="M442,321.0 H330" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,316.0 L330,321.0 L342,326.0" fill="none" stroke="#c2410c" stroke-width="1.5"/><text x="390.0" y="316.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
 <path d="M600,358.0 C505,358.0 537,375.0 442,375.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
 <path d="M442,375.0 H330" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,370.0 L330,375.0 L342,380.0" fill="none" stroke="#c2410c" stroke-width="1.5"/><text x="390.0" y="370.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
-<path d="M600,499.0 C505,499.0 537,429.0 442,429.0" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/>
-<path d="M442,429.0 H330" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,424.0 L330,429.0 L342,434.0" fill="none" stroke="#0e7490" stroke-width="1.5"/><text x="390.0" y="424.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,405.0 C505,405.0 537,429.0 442,429.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,429.0 H330" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,424.0 L330,429.0 L342,434.0" fill="none" stroke="#15803d" stroke-width="1.5"/><text x="390.0" y="424.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
 <path d="M600,405.0 C505,405.0 537,483.0 442,483.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/>
 <path d="M442,483.0 H330" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,478.0 L330,483.0 L342,488.0" fill="none" stroke="#15803d" stroke-width="1.5"/><text x="390.0" y="478.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
-<path d="M600,405.0 C505,405.0 537,537.0 442,537.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/>
-<path d="M442,537.0 H330" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,532.0 L330,537.0 L342,542.0" fill="none" stroke="#15803d" stroke-width="1.5"/><text x="390.0" y="532.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,499.0 C505,499.0 537,537.0 442,537.0" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,537.0 H330" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,532.0 L330,537.0 L342,542.0" fill="none" stroke="#0e7490" stroke-width="1.5"/><text x="390.0" y="532.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
 <path d="M600,452.0 C505,452.0 537,591.0 442,591.0" fill="none" stroke="#a21caf" stroke-width="1.5" stroke-dasharray="6 4"/>
 <path d="M442,591.0 H330" fill="none" stroke="#a21caf" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,586.0 L330,591.0 L342,596.0" fill="none" stroke="#a21caf" stroke-width="1.5"/><text x="390.0" y="586.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
 <rect x="600" y="234.0" width="640" height="344" fill="#ffffff" stroke="#334155" stroke-width="2"/>

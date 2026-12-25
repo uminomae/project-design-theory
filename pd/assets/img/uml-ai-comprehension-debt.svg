@@ -77,9 +77,9 @@
 <text class="uml-link__name" x="634" y="459" font-size="15" fill="#0f172a"><tspan fill="#64748b" font-size="15">問い 3</tspan></text>
 </a>
 <rect x="954" y="489" width="6" height="22" fill="#a21caf"/>
-<a class="uml-link" href="#4-どこで借りが返されているか" aria-label="「どこで、借りが返されているか」の章へ"><title>「どこで、借りが返されているか」の章へ</title>
+<a class="uml-link" href="#4-人の判定はどこで多く要るか" aria-label="「人の判定は、どこで多く要るか」の章へ"><title>「人の判定は、どこで多く要るか」の章へ</title>
 <rect class="uml-link__hit" x="607" y="479" width="346" height="69" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="616" y="506" font-size="15" fill="#0f172a">どこで、借りが返されているか(作業の記録)</text>
+<text class="uml-link__name" x="616" y="506" font-size="15" fill="#0f172a">人の判定は、どこで多く要るか(作業の記録)</text>
 <text class="uml-link__name" x="634" y="529" font-size="15" fill="#0f172a"><tspan fill="#64748b" font-size="15">問い 2</tspan></text>
 </a>
 <g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="780.0" cy="24" r="11"/><path d="M780.0,35 V64 M760.0,46 H800.0 M780.0,64 L765.0,86 M780.0,64 L795.0,86"/></g>
