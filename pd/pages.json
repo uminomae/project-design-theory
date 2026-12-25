@@ -3596,7 +3596,7 @@
    "authorship": "claude-request",
    "ditaType": "glossgroup",
    "status": "draft",
-   "version": "1.058",
+   "version": "1.060",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],

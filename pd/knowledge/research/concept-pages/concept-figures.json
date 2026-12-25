@@ -4749,6 +4749,27 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "良い意味だけが残った、六つの言葉の図"
+    },
+    {
+      "id": "acceptance-names-uml",
+      "page": "acceptance-names",
+      "anchor": "READER-acceptance-names.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-acceptance-names.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-acceptance-names.svg",
+      "alt": "«interface» その受容は、深さのどこに当たるか、の図。操作は三つ：もとの使われ方・深さのどこに当たるか・当てるときの条件。五つの言葉（死の受容、期待外れの受容、ACT の受容、リフの自己受容、諦め）が、点線と白い三角で、この約束を満たす。",
+      "caption": "深さのどこに当たるかを答える約束と、五つの言葉（表と章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-26",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "受容の読み替えの図"
     }
   ]
 }
