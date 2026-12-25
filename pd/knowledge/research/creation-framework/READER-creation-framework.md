@@ -343,7 +343,7 @@
 - 渦：育ったゆらぎが、外とのエネルギーのやりとりで支えられた秩序になり、層が細胞に分かれます。
 - 束：ばらばらの多角形が、ゆっくり正六角形の網に近づいていきます（ベナールの実験で報告された傾向）。
 
-この当てはめは、「[創造は、どんな形をしているのか](ldd-creation.html#創造は場波縁渦束と進む)」の記述から写しました。物理学の記録の論 8 と、複雑系科学の記録の論 1 にも入っています。
+この当てはめは、「[創造は、どんな形をしているのか](ldd-creation.html#創造は場波縁渦束と進む)」の記述から写しました。
 
 原典：[Prigogine（1977）](https://www.nobelprize.org/uploads/2018/06/prigogine-lecture.pdf)・[Rayleigh（1916）](https://doi.org/10.1080/14786441608635602)・[Bénard（1901）](https://archive.org/details/lestourbillonsce00bena)
 

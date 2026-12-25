@@ -18,7 +18,7 @@ This page is the chapter "What shape does creation take?" of Part 2 of the reade
 
 <!--OPEN-->
 
-pjdhiro says of the outcomes of design and envisioning, "It seems as if I am trying to make it, yet it is born as if the field were swirling into a vortex" (translated by Claude). Looking only at what has been completed, the movement around it that gave birth to it cannot be seen. Then, through what kind of flow do things come into being? One of the explorations, "What Is Creation", writes about that flow. This reader uses it, into the second half of this page, as a basis for seeing the shape of creation.
+pjdhiro says of the outcomes of design and envisioning, "It seems as if I am trying to make it, yet it is born as if the field were swirling into a vortex" (translated by Claude). Looking only at what has been completed, the movement around it that gave birth to it cannot be seen. Then, through what kind of flow do things come into being? One of the explorations, "What Is Creation", writes about that flow. Love-Driven Development uses this shape of creation as a basis, through the later chapters.
 
 ### <span class="toc-sec"></span>Creation proceeds through field, wave, edge, vortex and bundle
 
@@ -166,7 +166,7 @@ Sources: [Kelvin (1901)](https://doi.org/10.1080/14786440109462664) "Nineteenth 
 
 In the minute world of physics, too, the way names are given has something in common with vortices between the waves. In quantum field theory, electrons and photons are treated as one of the ways a field vibrates (an excitation). The name electron is a word people gave to a certain way a field vibrates. What is similar is that a name has been given to a state that cannot be cut off from the field (it does not mean that an electron has the shape of a vortex).
 
-In this view, particles are created and absorbed in interactions with other fields. Even in a vacuum with no particles at all, the field fluctuates (one of the beginnings was Dirac in 1927, who wrote the photon as a lump of vibration of the electromagnetic field and treated the emission and absorption of light).
+In this view, particles are created and absorbed in interactions with other fields (one of the beginnings was Dirac in 1927, who wrote the photon as a lump of vibration of the electromagnetic field and treated the emission and absorption of light). Even in a vacuum with no particles at all, the field fluctuates.
 
 Picture a single electron as a small, independent ball on its own, and you stumble in this world. An electron is both something counted as one grain and a name people gave to a certain way a field vibrates. The names awareness and trust, which come later, can be read the same way: as names given to ways of vibrating that cannot be cut off from the field.
 
