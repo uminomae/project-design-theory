@@ -20,6 +20,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+# 図の説明文（読み上げ用の説明も）の正本は一つの JSON（2026-12-25）
+NOTES = json.loads((ROOT / "src/content/figure-notes.json").read_text(encoding="utf-8"))
 FLOWS = [
     (ROOT / "knowledge/research/home-flow-map/DESIGN-FLOW.md", ROOT / "src/content/design-flow.json"),
     (ROOT / "knowledge/research/home-flow-map/NAIVE-FLOW.md", ROOT / "src/content/design-flow-naive.json"),
@@ -105,7 +107,7 @@ def build(md):
         "viewBox": base["viewBox"] if base else [num(v) for v in meta["viewBox"].split()],
         "minWidth": base["minWidth"] if base else num(meta["minWidth"]),
         "title": {"ja": meta["題（日本語）"], "en": meta["題（英語）"]},
-        "desc": {"ja": meta["説明（日本語）"], "en": meta["説明（英語）"]},
+        "desc": NOTES["naive" if "NAIVE" in md.name else "flow"]["desc"],
         "shapes": [], "arrows": [], "texts": [],
     }
     if "下地の淡さ" in meta:
@@ -170,10 +172,10 @@ def main():
         json.loads(out)
         if "--check" in sys.argv:
             if not out_path.exists() or out_path.read_text(encoding="utf-8") != out:
-                print(f"{out_path.name} が正本の {md.name} と食い違う：python3 -I pd/scripts/build-design-flow-json.py で作り直す")
+                print(f"{out_path.name} が正本の {md.name}・figure-notes.json と食い違う：python3 -I pd/scripts/build-design-flow-json.py で作り直す")
                 bad = True
             else:
-                print(f"OK: {out_path.name} は {md.name} と合う")
+                print(f"OK: {out_path.name} は {md.name}・figure-notes.json と合う")
             continue
         out_path.write_text(out, encoding="utf-8")
         print(f"WROTE: {out_path.relative_to(ROOT.parent)}（形 {len(data['shapes'])}・矢印 {len(data['arrows'])}・文字 {len(data['texts'])}）")

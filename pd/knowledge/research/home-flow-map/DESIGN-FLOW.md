@@ -11,6 +11,7 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 - 文字とリンクの表の列：x・y は文字の位置、xEn は英語の画面だけの x。字は文字の大きさ、英字は英語の画面だけの大きさ。太さは文字の太さ（700 が太字）。寄せは start（既定）・middle・end。淡さは 0〜1。役の sample は凡例の見本。鍵は、ほかの図（自他と認知の円に重ねた図など）がこの語を引くための名で、この図の見た目には効かない（2026-12-12）。行き先（サイトの根から見たページ）を書いた行は緑のリンクになり、押すとまずモーダルで行き先の概要を見せる。
 - 図の語（2026-12-10・pjdhiro）：凡例は Being・状態・資源／Doing・振る舞い・変化、自分の段は入力・処理・出力（投入・活動・産出）、環境から自分へは変化・イベント、枠は作業（中にフィードバック・改善の矢印と入れ子〔フローで、フローを直す〕の注記）、作業へは要求・環境へは応答、外部・環境、全体（システム）。英語は対応する短い語。
 - 置き方の決まり（どのページを図に置くか、どこに置くか）は、`pd/index.html` の `<head>` のコメント「HOME の組み立ての決まり」の流れの図の段にある。
+- 読み上げ用の説明は、この md でなく `pd/src/content/figure-notes.json` に書く。図の説明文は、どの図もここに集める（2026-12-25）。
 
 ## 図の設定
 
@@ -18,8 +19,6 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 - minWidth：600
 - 題（日本語）：プロジェクトデザインのフロー
 - 題（英語）：The flow of project design
-- 説明（日本語）：プロジェクトデザインのフローの図。自分の枠では、入力・処理・出力（投入・活動・産出）の段ごとに頭・心・身体の三つの円が重なり、段から次の段へ三本の矢印が進む。外部・環境からの変化・イベントは、自分にも作業にも入る（作業へは要求として）。自分の出力は作業（現状を分析する・構想する・設計する・実行する）へ進み、そこから応答として環境へ出る。作業の中では、実行から設計へ、また現状の分析へ、フィードバック・改善の矢印が戻る。作業の中には、同じ流れが入れ子に入る（フローで、フローを直す）。上に駆動源があり、駆動源が Love の場合が Love駆動開発。環境と自分は同じ高さの枠で、あいだの下の端に、創造とはなどの全体（システム）を横断する見方を置く。円と箱は Being・状態・資源、矢印は Doing・振る舞い・変化。緑のラベルはサイトのページへのリンク。
-- 説明（英語）：The flow of project design. Inside the self, the three circles of head, heart, and body overlap at each stage of input, processing, and output (inputs, activities, outputs), and three arrows lead from one stage to the next. Changes and events from the external environment reach both the self and the work (the work receives them as requests). The self's output goes to the work (analyze, envision, design, execute), which sends a response to the environment. Inside the work, feedback / improvement arrows return from execute to design and to analyze. The same flow nests inside the work (the flow improves the flow). Above sits the driving source; when it is Love, the whole is Love-Driven Dev. The self and the environment are frames of the same height, and at the bottom edge between them sit views that cross the whole (system), such as creation. Circles and boxes are Being / state / resource; arrows are Doing / behavior / change. Green labels link to pages on this site.
 
 ## 形
 

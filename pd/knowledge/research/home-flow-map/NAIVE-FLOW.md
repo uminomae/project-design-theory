@@ -10,6 +10,7 @@ HOME の「pjdhiro の素朴体験」に置く図の正本です。骨格は、�
 - 一つの段に限らない見方の入口（情報処理の「おそれから逆算する」）は、pjdhiro が決めた語をラベルにし、言葉の列は空ける（小窓は行き先の問い・今の答えの一文だけ。2026-12-10）。
 - 骨格（形・矢印・リンクでない文字・viewBox）は書かない。図の設定の「骨格」の md（`DESIGN-FLOW.md`）から取るので、二枚の図で違うのはリンクだけになる。ここに書くのはリンクの行だけ。骨格の文字のうち、リンクに付く前置き（「Love の場合＝」）は「骨格から外す文字」に書いて外す。長いラベルは、骨格を変えずに、字の大きさと置き場で収める（2026-12-10）。
 - 素朴体験にかかる札（リンク）を前景に出し、骨格を下地として淡くする（2026-12-13）。図の設定の「下地の淡さ」が形と矢印の淡さ、「下地の文字の淡さ」がリンクでない文字の淡さの上限（0〜1）。札は、サイトの色の `--gold` の太字で、地の色の縁取りを付けて上に描く（`pd/src/ui/design-flow.js` の focus）。プロジェクトデザインのフローの図（`DESIGN-FLOW.md`）には書かず、今までの描き方のまま。
+- 読み上げ用の説明は、この md でなく `pd/src/content/figure-notes.json` に書く。図の説明文は、どの図もここに集める（2026-12-25）。
 
 ## 図の設定
 
@@ -19,8 +20,6 @@ HOME の「pjdhiro の素朴体験」に置く図の正本です。骨格は、�
 - 下地の文字の淡さ：0.6
 - 題（日本語）：pjdhiro の素朴体験
 - 題（英語）：pjdhiro's naive experience
-- 説明（日本語）：プロジェクトデザインのフローと同じ骨格の図に、pjdhiro の見方を置いたもの。自分の枠では、入力・処理・出力の段ごとに頭・心・身体の三つの円が重なり、自分の出力は作業（現状を分析する・構想する・設計する・実行する）へ進み、そこから環境へ出る。上に駆動源がある。段のそばの金色のラベルは、公開ページのカードにある pjdhiro の言葉への入口で、押すとカードの言葉とページの概要を小窓で見せる。
-- 説明（英語）：The same frame as the flow of project design, with pjdhiro's own views placed on it. Inside the self, head, heart, and body overlap at each stage of input, processing, and output; the self's output goes to the work (analyze, envision, design, execute), and from there to the environment. Above sits the driving source. The gold labels by each stage lead to cards of pjdhiro's words on this site; clicking one shows the card and a summary of the page.
 
 ## 文字とリンク
 

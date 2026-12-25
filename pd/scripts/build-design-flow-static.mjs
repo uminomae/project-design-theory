@@ -13,6 +13,7 @@
 // デザインフローの作り方の図（design-flow-make.json。正本はこの JSON）は、印 <!--design-flow:make-->…<!--/design-flow:make--> に同じく入れる（id は dfm-。2026-12-25）。
 // 作り方の図の題も JSON の title から入れる：読み物は印 <!--design-flow:make_title-->…<!--/design-flow:make_title-->、HOME は h3 と site-data.mjs の overview.make.title（日英）。
 // 三段のループ図（design-levels.svg。正本はこの SVG）は、印 <!--design-flow:levels-->…<!--/design-flow:levels--> に同じく入れる。何のページか・何の目次かを、冒頭で示す図（2026-12-25）。
+// 図の説明文（図の下に見せる文・題の隣の i の小窓の箇条）の正本は src/content/figure-notes.json の一つ。HOME の印（home_…）・site-data.mjs の figure-notes の印（日英）・読み物の印（flow_cap・flow_read・make_note・make_read）へ写す（2026-12-25）。
 // 新しいページに図を置くとき：md に置き場（<div data-design-flow="make" data-design-flow-rendered="ja">）と印を書き、雛形で design-flow.js を読む。印のあるファイルは自動で拾う（一覧に足さなくてよい）。
 // ブログの記事（blog/）は、書いた時点の記録なので拾わない。図は画像で貼り、あとから図が変わっても直さない（2026-12-25）。
 // 独立ページ（reader/design-flow.html）のリンクの一覧も、印 design-flow:links で同じく作る。desc の印も使えるが、独立ページの「図の読み方」は正本の md に「です・ます」で書く（2026-12-09）。
@@ -65,9 +66,25 @@ globalThis.document = {
     documentElement: { lang: 'ja' },
 };
 const mod = await import(pathToFileURL(path.join(pd, 'src/ui/design-flow.js')).href);
+// 図の説明文は figure-notes.json の一つ。写すときは、先に図の JSON（読み上げ用の説明 desc）へ入れてから読む。フローと素朴体験の図は build-design-flow-json.py が、作り方の図は下で入れる（2026-12-25）
+const check = process.argv.includes('--check');
+const stale = [];
+const notes = JSON.parse(readFileSync(path.join(pd, 'src/content/figure-notes.json'), 'utf8'));
+if (!check) execFileSync('python3', ['-I', path.join(pd, 'scripts/build-design-flow-json.py')], { stdio: 'inherit' });
 const data = JSON.parse(readFileSync(path.join(pd, 'src/content/design-flow.json'), 'utf8'));
 const naive = JSON.parse(readFileSync(path.join(pd, 'src/content/design-flow-naive.json'), 'utf8'));
 const make = JSON.parse(readFileSync(path.join(pd, 'src/content/design-flow-make.json'), 'utf8'));
+if (JSON.stringify(make.desc) !== JSON.stringify(notes.make.desc)) {
+    if (check) stale.push('pd/src/content/design-flow-make.json：desc が figure-notes.json と食い違う');
+    else {
+        const file = path.join(pd, 'src/content/design-flow-make.json');
+        const { ja, en } = notes.make.desc;
+        const line = `  "desc": {"ja": ${JSON.stringify(ja)}, "en": ${JSON.stringify(en)}},`;
+        writeFileSync(file, readFileSync(file, 'utf8').replace(/^  "desc": .*$/m, () => line));
+        make.desc = notes.make.desc;
+        console.log('書いた：pd/src/content/design-flow-make.json（desc）');
+    }
+}
 const levels = readFileSync(path.join(pd, 'src/content/design-levels.svg'), 'utf8').trim();
 const siteRoot = pathToFileURL(pd + '/').href;
 
@@ -88,7 +105,39 @@ function linkList(prefix) {
     return `<ul class="df-links">${items.join('')}</ul>`;
 }
 
+// 図の説明文（figure-notes.json）。HTML の小さな部品（リンク）をそのまま書けるので、エスケープしない
+const readItems = (name, place) => notes[name].read.filter((item) => item.on.includes(place));
+const capOf = (name, lang) => notes[name].cap[lang] + (notes[name].note ? (lang === 'en' ? ' ' : '') + notes[name].note[lang] : '');
+const readList = (name) => `<ul>${readItems(name, 'page').map((item) => `<li>${item.ja}</li>`).join('')}</ul>`;
+const homeButton = (name) => `<button type="button" class="info-i" data-figure-reading="pd-${name}-reading" aria-haspopup="dialog" data-i18n-aria-label-key="overview.${name}.readTitle" aria-label="${esc(notes[name].readTitle.ja)}"></button>`;
+const homeCap = (name) => `<figcaption class="pd-flow__cap" data-i18n-key="overview.${name}.cap">${capOf(name, 'ja')}</figcaption>`;
+const homeDialog = (name) => `<dialog id="pd-${name}-reading" class="fig-reading" aria-labelledby="pd-${name}-reading-title">
+        <div class="fig-reading__inner">
+            <div class="howto-modal__header">
+                <h2 id="pd-${name}-reading-title" data-i18n-key="overview.${name}.readTitle">${notes[name].readTitle.ja}</h2>
+                <button class="modal__close" type="button" data-i18n-aria-label-key="modal.close" aria-label="閉じる">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+                </button>
+            </div>
+            <ul class="fig-reading__list">
+${readItems(name, 'home').map((item, i) => `                <li data-i18n-key="overview.${name}.read${i + 1}">${item.ja}</li>`).join('\n')}
+            </ul>
+        </div>
+    </dialog>`;
+// 小窓を持つ図だけ（素朴体験の図は、添え書きも i も置かない）
+const NOTE_NAMES = Object.keys(notes).filter((name) => notes[name].read);
+
 const BLOCKS = {
+    flow_title: () => esc(data.title.ja),
+    flow_cap: () => capOf('flow', 'ja'),
+    flow_read: () => readList('flow'),
+    make_note: () => notes.make.note.ja,
+    make_read: () => readList('make'),
+    home_flow_i: () => homeButton('flow'),
+    home_make_i: () => homeButton('make'),
+    home_flow_cap: () => homeCap('flow'),
+    home_make_cap: () => homeCap('make'),
+    home_readings: () => NOTE_NAMES.map(homeDialog).join('\n    '),
     static: (prefix) => drawStatic(prefix),
     desc: () => `<p>${esc(data.desc.ja)}</p>`,
     links: (prefix) => linkList(prefix),
@@ -119,6 +168,33 @@ function syncHomeTitle(check) {
     }
 }
 
+// HOME の言語の切り替えの文（site-data.mjs）の、figure-notes の印のあいだを書き直す
+function syncNoteTexts(check) {
+    const file = 'pd/src/content/site-data.mjs';
+    const full = path.join(repo, file);
+    const text = readFileSync(full, 'utf8');
+    let out = text;
+    for (const lang of ['ja', 'en']) {
+        const lines = NOTE_NAMES.flatMap((name) => [
+            ['cap', capOf(name, lang)],
+            ['readTitle', notes[name].readTitle[lang]],
+            ...readItems(name, 'home').map((item, i) => [`read${i + 1}`, item[lang]]),
+        ].map(([key, value]) => {
+            if (!value) stale.push(`figure-notes.json：${name} の ${key} に ${lang} が無い`);
+            return `    "overview.${name}.${key}": ${JSON.stringify(value ?? '')},\n`;
+        }));
+        const pattern = new RegExp(`(/\\* figure-notes:${lang} \\*/\\n)[\\s\\S]*?(    /\\* /figure-notes:${lang} \\*/)`);
+        if (!pattern.test(out)) stale.push(`${file}：印 figure-notes:${lang} が見つからない`);
+        out = out.replace(pattern, (whole, before, after) => before + lines.join('') + after);
+    }
+    if (out === text) return;
+    if (check) stale.push(`${file}：図の説明文が figure-notes.json と食い違う`);
+    else {
+        writeFileSync(full, out);
+        console.log(`書いた：${file}（図の説明文）`);
+    }
+}
+
 function fill(text, prefix) {
     let count = 0;
     const out = text.replace(/<!--design-flow:(\w+)-->[\s\S]*?<!--\/design-flow:\1-->/g, (whole, name) => {
@@ -129,8 +205,6 @@ function fill(text, prefix) {
     return { out, count };
 }
 
-const check = process.argv.includes('--check');
-const stale = [];
 for (const { file, prefix } of FILES) {
     const full = path.join(repo, file);
     const text = readFileSync(full, 'utf8');
@@ -140,13 +214,14 @@ for (const { file, prefix } of FILES) {
         continue;
     }
     if (out === text) continue;
-    if (check) stale.push(`${file}：図の写しが JSON と食い違う`);
+    if (check) stale.push(`${file}：図か説明文の写しが JSON と食い違う`);
     else {
         writeFileSync(full, out);
         console.log(`書いた：${file}`);
     }
 }
 syncHomeTitle(check);
+syncNoteTexts(check);
 
 // rsvg-convert は CSS 変数と color-mix を読めないので、既定の色に直し、混ぜた色を計算して入れる（読めないと箱が黒くなる）
 function plainColors(svg) {

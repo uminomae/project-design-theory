@@ -1,5 +1,5 @@
 {
-  "_about": "デザインフローの作り方の図の正本（この JSON を直に直す）。直したら node pd/scripts/build-design-flow-static.mjs で写しを書き直し、続けて読み物の HTML を作り直す。描くのは pd/src/ui/design-flow.js。呼び方は data-design-flow=\"make\"、写しの印は design-flow:make。題（title）も写しと一緒に入る（印は design-flow:make_title。HOME は overview.make.title）。新しいページに置く書き方は build-design-flow-static.mjs の頭。印のあるページは自動で拾う。c は色（TONE）、dash は点線。",
+  "_about": "デザインフローの作り方の図の正本（この JSON を直に直す。読み上げ用の説明 desc だけは figure-notes.json に書き、ここへは写しが入る）。直したら node pd/scripts/build-design-flow-static.mjs で写しを書き直し、続けて読み物の HTML を作り直す。描くのは pd/src/ui/design-flow.js。呼び方は data-design-flow=\"make\"、写しの印は design-flow:make。題（title）も写しと一緒に入る（印は design-flow:make_title。HOME は overview.make.title）。新しいページに置く書き方は build-design-flow-static.mjs の頭。印のあるページは自動で拾う。c は色（TONE）、dash は点線。",
   "viewBox": [0, 0, 340, 684],
   "minWidth": 0,
   "maxWidth": "26rem",
