@@ -255,6 +255,18 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 
 痛みだけでは、作ることへ向かわないようです。このあとの五つの面と支えは、痛みを持ったまま「自分も変われる」と思えるようにするもの、とも読めます（見立て）。
 
+### 「変われる」と思えるのは、どんな時か
+
+<a id="cm-tie"></a>二つめの問いの「変われる」は、どこから来るのでしょうか。「能力は伸びる」と教われば、そう思えるようになりそうです。けれども、手がかりはもう一つあります。**その人と自分が、つながっていると感じられること**です。
+
+米国の 9・10 年生 402 人が、名高い科学者の話を読みました。ある組は、研究の失敗や、暮らしの苦労の話を読みました。別の組は、偉業だけの話を読みました。そのあとの理科の成績は、苦労の話を読んだ組のほうが良く、差が出たのは、もとの成績が低い生徒でした。苦労の話を読んだ組は、科学者とのつながりも多く感じていました。
+
+ところが、「知能は伸びる」という信念には、差が出ませんでした。著者たちは、つながりを感じたことが効いたのではないか、と推測しています。
+
+差は小さなものです。苦労の話を読んだ組も、読む前と比べてはっきり上がったとまでは言えません。偉業だけの話を読んだ組は、クラスの中での成績が下がっていました。測ったのは理科の成績で、創造ではありません。「能力は伸びる」と教える試みを 63 の研究から集めた分析でも、成績への効果はとても小さいものでした。
+
+まぶしい人を見た時、完成した姿だけが見えると、遠い人に見えます。つまずいた跡も見えると、自分と地続きの人に見えて、「自分も」と思いやすくなるのかもしれません（見立て）。
+
 ### この見方に、合わない所
 
 - **羨みの始まりは、痛みそのもの**：心理学者のスミスは、羨みの敵意を、自尊心をおびやかされた痛みへの、防衛的な反応と見ることができる、と書きました。防衛と呼んでいるのは敵意の部分で、羨みの始まりには、劣っているという痛みを置いています。
@@ -267,6 +279,8 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 - Smith, R. H. (2004). [Envy and Its Transmutations](https://psychology.as.uky.edu/sites/default/files/Smith2004.pdf)（論集の章。著者の大学に置かれた写し）。引いた所：pp.47–48, 53
 - Van de Ven, N., Zeelenberg, M., & Pieters, R. (2012). [Appraisal patterns of envy and related emotions](https://pmc.ncbi.nlm.nih.gov/articles/PMC3356518/). *Motivation and Emotion* 36(2), 195–204。引いた所：Study 2
 - Van de Ven, N., Zeelenberg, M., & Pieters, R. (2011). [Why envy outperforms admiration](https://repository.tilburguniversity.edu/bitstreams/1891e0b9-0118-483e-a96e-18eecdd39c1a/download). *Personality and Social Psychology Bulletin* 37(6), 784–795（大学の公開リポジトリにある、出版社の版）。引いた所：Study 2–4, pp.787–790
+- Lin-Siegler, X., et al. (2016). [Even Einstein Struggled: Effects of Learning About Great Scientists’ Struggles on High School Students’ Motivation to Learn Science](https://www.tc.columbia.edu/media/administration/tc-academy/program-images/Even-Einstein-Struggled.pdf). *Journal of Educational Psychology* 108(3), 314–328. [DOI 10.1037/edu0000092](https://doi.org/10.1037/edu0000092)（著者の大学に置かれた、出版社の版）。引いた所：結果と考察、限界
+- Macnamara, B. N., & Burgoyne, A. P. (2022). [Do Growth Mindset Interventions Impact Students’ Academic Achievement?](https://doi.org/10.1037/bul0000352) *Psychological Bulletin*（先行公開の版）。引いた所：全体の効果の結果
 - Riso, D. R., & Hudson, R. (1996). *Personality Types*（改訂版）。引いた所：第 6 章 pp.142–145, 158–160、第 14 章 Table 14.3
 - Yilmaz, E. D., et al. (2016). [外来の 117 人で、九つの気質の型とパーソナリティ障害の得点を比べた研究](https://dusunenadamdergisi.org/storage/upload/pdfs/1585659367-en.pdf)（雑誌の公開の PDF。*Düşünen Adam* 29(1), 15–28）
 - The Enneagram Institute. [Type Four](https://www.enneagraminstitute.com/type-4/)・[Type Five](https://www.enneagraminstitute.com/type-5/)（研究所の公式のページ）。引いた所：Examples の一覧
@@ -501,7 +515,8 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 <!--CP:open-questions-->
 <!--OPEN-->
 
-- 「あの人は値する」「自分は変われる」と思えるかどうかは、何が決めるのか。
+- 「あの人は値する」と思えるかどうかは、何が決めるのか。
+- まぶしい人とのつながりを感じると、創る時にも「自分は変われる」と思えるのか。
 - 面白くて始めた創造では、何が守られているのか。何も守っていないのか。
 - 決めずに迎える時から、選んで決める時へ、いつ切り替わるのか。
 - 創造にだけある心は、あるのか。どれも、ふだんの心の向きが変わったものなのか。
