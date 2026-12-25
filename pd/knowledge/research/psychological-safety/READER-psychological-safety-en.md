@@ -322,7 +322,7 @@ Porges, of polyvagal theory, wrote in a 2022 paper that feeling safe is not the 
 
 We arrange four pairs into the side concerned with threat and the side of cues of safety or trust. This division is one made on this page.
 
-<div class="tablefit cols-4">
+<div class="tablefit cols-4 ks-stack">
 
 | The pair in the source | The side concerned with threat | The side of cues of safety or trust | How the two relate |
 |---|---|---|---|
