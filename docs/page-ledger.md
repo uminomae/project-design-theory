@@ -118,7 +118,7 @@
 | `emotional-processing-mine.html` | 感情処理のプロセス（私の場合） | 1.005 | = | 工事中 | × | - | - | - | - |
 | `emotional-processing.html` | 感情処理とは | 1.072 | 1.071 | 工事中 | × | 1.070・12-25（+2） | - | - | - |
 | `empathy-interpersonal.html` | 共感を、人間関係のスキルの四つの段で読む | 1.005 | = | 工事中 | × | - | - | - | - |
-| `empathy.html` | 共感とは | 1.068 | = | 工事中 | × | 1.035・12-14（+33） | - | - | - |
+| `empathy.html` | 共感とは | 1.069 | 1.068 | 工事中 | × | 1.035・12-14（+34） | - | - | - |
 | `enneagram.html` | エニアグラムとは | 1.047 | 1.042 | 工事中 | × | 1.041・12-25（+6） | - | - | - |
 | `euler-formula.html` | オイラーの式とは | 1.041 | = | 工事中 | × | 1.012・12-02（+29） | 1.012→1.038・12-21（+3） | - | - |
 | `euler-unfolded.html` | オイラーの等式が、たたんだもの | 1.080 | = | 工事中 | × | 1.044・12-04（+36） | 1.044→1.053・12-14（+27） | - | - |
@@ -145,7 +145,7 @@
 | `human-information-processing.html` | 人の情報処理の語を、意識とはの地図で読む | 1.010 | = | 工事中 | × | - | - | - | - |
 | `hypothesis-thinking.html` | 仮説思考とは | 1.016 | = | 工事中 | × | - | - | - | - |
 | `influences-management.html` | 影響を受けた経営学 | 1.032 | = | 工事中 | × | 1.006・12-02（+26） | 1.006→1.031・12-21（+1） | - | - |
-| `influences-psychology.html` | 影響を受けた心理学 | 1.038 | = | 工事中 | × | 1.011・12-02（+27） | 1.011→1.021・12-14（+17） | - | - |
+| `influences-psychology.html` | 影響を受けた心理学 | 1.039 | 1.038 | 工事中 | × | 1.011・12-02（+28） | 1.011→1.021・12-14（+18） | - | - |
 | `information-processing-patterns.html` | 情報処理のデザインパターン | 1.023 | 1.022 | 工事中 | × | 1.021・12-25（+2） | - | - | - |
 | `information-processing.html` | 情報処理とは | 1.039 | 1.037 | 工事中 | × | 1.036・12-25（+3） | - | - | - |
 | `inseparable-abilities.html` | 能力とは：思考・心理・身体知が分けられないところ | 1.038 | = | 工事中 | × | 1.014・12-12（+24） | - | - | - |
@@ -154,8 +154,8 @@
 | `interpersonal-abilities.html` | 人と関わる力は、どう研究されてきたか | 1.045 | = | 工事中 | × | 1.004・12-02（+41） | 1.004→1.036・12-21（+9） | - | - |
 | `interpersonal-skills.html` | 人間関係のスキルのガイド | 1.063 | = | 工事中 | × | 1.062・12-25（+1） | 1.012→1.024・12-14（+39） | - | - |
 | `interpretation.html` | 解釈とは | 1.010 | = | 工事中 | × | - | - | - | - |
-| `intrinsic-motivation-misreadings.html` | 内発的動機の誤解を、欠けの駆動で解く | 1.027 | 1.022 | 工事中 | × | 1.024・12-25（+3） | - | - | - |
-| `intrinsic-motivation.html` | 内発的動機とは | 1.065 | = | 工事中 | × | 1.064・12-23（+1） | 1.016→1.053・12-21（+12） | - | - |
+| `intrinsic-motivation-misreadings.html` | 内発的動機の誤解を、欠けの駆動で解く | 1.028 | 1.022 | 工事中 | × | 1.024・12-25（+4） | - | - | - |
+| `intrinsic-motivation.html` | 内発的動機とは | 1.066 | 1.065 | 工事中 | × | 1.064・12-23（+2） | 1.016→1.053・12-21（+13） | - | - |
 | `julia-potential-hs.html` | 起業家の進み方と、ジュリア集合の式 | 1.028 | = | 工事中 | × | 1.004・12-02（+24） | 1.004→1.027・12-21（+1） | - | - |
 | `julia-potential.html` | 起業家の漸化式と、ジュリア集合 | 1.212 | 1.211 | 工事中 | × | 1.177・12-14（+35） | - | - | - |
 | `julia-set.html` | ジュリア集合とは | 1.017 | 1.015 | 工事中 | × | 1.014・12-25（+3） | - | - | - |
@@ -188,7 +188,7 @@
 | `method-stages.html` | メンバーの自我の発達段階から、進め方をデザインする | 1.050 | = | 工事中 | × | 1.023・12-12（+27） | 1.023→1.047・12-21（+3） | - | - |
 | `middle-voice.html` | 中動とは | 1.037 | = | 工事中 | × | 1.018・12-13（+19） | - | - | 12-01・1.006（+31） |
 | `mind-state-words.html` | 心の状態で言葉はどう誤解されるのか | 1.057 | 1.056 | 工事中 | × | 1.055・12-25（+2） | 1.016→1.028・12-14（+29） | - | - |
-| `mintzberg-schools.html` | ミンツバーグの学派を、駆動源と創造の流れで見る | 1.041 | = | 工事中 | × | 1.011・12-02（+30） | 1.011→1.039・12-21（+2） | - | - |
+| `mintzberg-schools.html` | ミンツバーグの学派を、駆動源と創造の流れで見る | 1.043 | 1.041 | 工事中 | × | 1.011・12-02（+32） | 1.011→1.039・12-21（+4） | - | - |
 | `negative-capability.html` | ネガティブ・ケイパビリティとは | 1.035 | = | 工事中 | × | 1.002・12-03（+33） | 1.002→1.033・12-21（+2） | - | - |
 | `negotiation.html` | 交渉とは | 1.008 | = | 工事中 | × | - | - | - | - |
 | `nemawashi.html` | 根回しとは | 1.008 | = | 工事中 | × | - | - | - | - |
@@ -209,7 +209,7 @@
 | `project.html` | プロジェクトとは | 1.029 | 1.028 | 工事中 | × | 1.005・12-12（+24） | - | - | - |
 | `protected-holes.html` | 恐れの種類とは | 1.052 | 1.051 | 工事中 | × | 1.050・12-25（+2） | - | - | - |
 | `psychological-safety-interpersonal.html` | 心理的安全性を、人間関係のスキルの四つの段で読む | 1.005 | = | 工事中 | × | - | - | - | - |
-| `psychological-safety.html` | 心理的安全性とは | 1.081 | = | 随時更新中（ベータ版） | × | 1.077・12-23（+4） | 1.028→1.060・12-21（+21） | - | 11-14 |
+| `psychological-safety.html` | 心理的安全性とは | 1.082 | 1.081 | 随時更新中（ベータ版） | × | 1.077・12-23（+5） | 1.028→1.060・12-21（+22） | - | 11-14 |
 | `psychological-well-being.html` | 心理的ウェルビーイングとは | 1.036 | = | 工事中 | × | 1.004・12-03（+32） | - | - | - |
 | `quantum-field-theory.html` | 場の量子論とは | 1.012 | = | 工事中 | × | - | - | - | - |
 | `reasoning.html` | 推論とは | 1.055 | 1.054 | 工事中 | × | 1.020・12-02（+35） | 1.020→1.050・12-21（+5） | - | - |
@@ -256,7 +256,7 @@
 | `theory-frame.html` | プロジェクトデザイン論の枠 | 1.007 | = | 工事中 | × | - | - | - | - |
 | `thinking-dispositions.html` | 能力とは：思考を動かす構えと体力 | 1.035 | = | 工事中 | × | 1.004・12-02（+31） | 1.004→1.034・12-21（+1） | - | - |
 | `thinking.html` | 思考とは | 1.076 | = | 工事中 | × | 1.072・12-21（+4） | - | - | - |
-| `three-and-seven.html` | なぜ 3 と 7 だけが特別なのか — 可除代数‑意識/組織仮説（読み物） | 1.054 | = | 工事中 | × | 1.019・12-01（+35） | 1.019→1.033・12-14（+21） | - | - |
+| `three-and-seven.html` | なぜ 3 と 7 だけが特別なのか — 可除代数‑意識/組織仮説（読み物） | 1.055 | 1.054 | 工事中 | × | 1.019・12-01（+36） | 1.019→1.033・12-14（+22） | - | - |
 | `three-axes.html` | 三つの軸で照らすとは | 1.020 | 1.019 | 工事中 | × | - | - | - | - |
 | `time.html` | 時間とは | 1.021 | = | 工事中 | × | - | - | - | - |
 | `to-james.html` | ジェームズに辿り着くまで | 1.045 | = | 随時更新中（ベータ版） | × | 1.015・12-02（+30） | 1.015→1.026・12-14（+19） | - | - |
@@ -321,23 +321,25 @@
 | `intrinsic-motivation-en.html` | What Is Intrinsic Motivation? | - | Under construction | × | - |
 | `ldd-compare-en.html` | Love-Driven Development: Where It Looks Different from Other People's Theories | = | Under construction | × | - |
 | `ldd-concept-en.html` | Definition of Love-Driven Development — What it sees as the driving source, and what the name points to | ≠ | Under construction | × | - |
-| `ldd-creation-en.html` | Love-Driven Development: What shape does creation take? | ≠ | Updated over time (beta) | ○ | 12-16 |
+| `ldd-creation-en.html` | Love-Driven Development: What shape does creation take? | = | Updated over time (beta) | ○ | 12-16 |
 | `ldd-development-en.html` | Love-Driven Development: How It Sees Development | = | Under construction | × | - |
 | `ldd-drivers-en.html` | Love-Driven Development: What Has Management Studies Seen as the Driving Source? | ≠ | Under construction | × | - |
 | `ldd-input-en.html` | Love-Driven Development: Arranging the Input | ≠ | Under construction | × | - |
 | `ldd-love-en.html` | Love-Driven Development: What I Want to Call Love | ≠ | Under construction | × | - |
 | `ldd-physics-en.html` | Love-Driven Development: How far does it resemble physics in structure? | = | Updated over time (beta) | ○ | 12-16 |
 | `ldd-practice-en.html` | Love-Driven Development: Training and Practice | = | Under construction | × | - |
-| `ldd-unconscious-en.html` | Love-Driven Development: What is the unconscious? | = | Updated over time (beta) | ○ | 12-16 |
+| `ldd-unconscious-en.html` | Love-Driven Development: What is the unconscious? | ≠ | Updated over time (beta) | ○ | 12-16 |
 | `ldd-viewpoints-en.html` | Love-Driven Development: Seen from five viewpoints | ≠ | Updated over time (beta) | ○ | 12-16 |
-| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | = | Updated over time (beta) | ○ | 12-14 |
-| `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | = | Updated over time (beta) | ○ | 12-16 |
+| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | ≠ | Updated over time (beta) | ○ | 12-14 |
+| `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | ≠ | Updated over time (beta) | ○ | 12-16 |
+| `management-drivers-en.html` | How Far Do the Ideas of Management Studies Work? | - | Under construction | × | - |
+| `mintzberg-schools-en.html` | Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation | - | Under construction | × | - |
 | `psyche-asis-en.html` | People Side of Current State Analysis: Five Views of the Mind | = | Updated over time (beta) | ○ | 12-22 |
-| `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 |
+| `psychological-safety-en.html` | What Is Psychological Safety | ≠ | Updated over time (beta) | × | 11-14 |
 | `rotation-multiplication-en.html` | What Is the Multiplication of Rotations? | - | Under construction | × | - |
 | `three-and-seven-en.html` | Why Are Only 3 and 7 Special? — The Division Algebra–Consciousness/Organization Hypothesis | - | Under construction | × | - |
 | `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site | ≠ | Updated over time (beta) | ○ | 12-14 |
-| `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | ≠ | Updated over time (beta) | ○ | 12-16 |
-| `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | ≠ | Updated over time (beta) | ○ | 12-14 |
-| `ai-kabeuchi-self-en.html` | An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | ≠ | Updated over time (beta) | ○ | 12-14 |
-| `shelf-ai-collab-en.html` | Ways of Collaborating with AI: A Collection of Notes from the project of building a theory of project design | ≠ | Updated over time (beta) | ○ | 12-20 |
+| `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | = | Updated over time (beta) | ○ | 12-16 |
+| `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | = | Updated over time (beta) | ○ | 12-14 |
+| `ai-kabeuchi-self-en.html` | An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | = | Updated over time (beta) | ○ | 12-14 |
+| `shelf-ai-collab-en.html` | Ways of Collaborating with AI: A Collection of Notes from the project of building a theory of project design | = | Updated over time (beta) | ○ | 12-20 |
