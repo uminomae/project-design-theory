@@ -44,7 +44,7 @@
 <rect x="1095.8" y="190.0" width="108.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
 <text x="1149.8" y="219.9" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">5.</text>
 <text x="1149.8" y="238.1" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">持ち上げる()</text>
-<text x="1149.8" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 3</text>
+<text x="1149.8" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 4</text>
 <path d="M1149.8,282.0 V328.0 M1143.8,318.0 L1149.8,328.0 L1155.8,318.0" fill="none" stroke="#334155" stroke-width="2"/><rect x="1085.8" y="330.0" width="128.0" height="72" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
 <text x="1149.8" y="358.5" font-size="18" text-anchor="middle" fill="#0f172a">横の線</text>
 <text x="1149.8" y="376.4" font-size="16" text-anchor="middle" fill="#64748b">消さずにリンク</text>

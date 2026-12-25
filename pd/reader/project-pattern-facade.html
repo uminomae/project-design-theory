@@ -51,7 +51,7 @@
     <meta name="twitter:title" content="プロジェクトのデザインパターン：ファサード">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-24">
-    <meta property="article:modified_time" content="2026-12-24">
+    <meta property="article:modified_time" content="2026-12-25">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -71,7 +71,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-24",
-          "dateModified": "2026-12-24",
+          "dateModified": "2026-12-25",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "ファサード"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -95,21 +95,21 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-25<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/project-pattern-facade/READER-project-pattern-facade.md">GitHub の原稿</a><br>
                 注記：まだ途中のページです。人の校閲はまだです。
             </div>
             <header class="reader-hero">
-                <h1>プロジェクトのデザインパターン：ファサード <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
-                <p class="reader-subtitle">線が集まる所を、入口にする</p>
+                <h1>プロジェクトのデザインパターン：ファサード <span class="reader-version" data-reader-version="1.002" title="版。直すたびに 0.001 上がります">ver. 1.002</span></h1>
+                <p class="reader-subtitle">線が集まる所を手がかりに、入口を見つける</p>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="ppf-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が書き、ソフトウェアのデザインパターンの一つ、ファサードを、プロジェクトの進め方を設計する方法として使うやり方を書いています。</p>
 <p>問い：込み入った営みを、中を全部知らない人にも始められるようにするには、どんな入口を、どう作ればよいのでしょうか。</p>
-<p>今のところの答え：重要なことを丸で囲み、関係を線で結んで名前を付けます。線が集まった所を上に置くと、入口の言葉が見つかります。</p>
+<p>今のところの答え：重要なことを丸で囲み、関係を線で結んで名前を付けます。線が集まった所を手がかりに、しっくりくるものを上に置くと、入口の言葉になります。</p>
 <p>骨格：なぜ入口を付けるのかから始め、五つの手順、引き継ぎの例、入口の一枚の書き方、実際の入口を見て、ほかの図との違いと、足りない場面へ進みます。</p>
 </div>
 
@@ -119,7 +119,7 @@
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 <p>ソフトウェアの設計には、込み入った中身の手前に、簡単な窓口を一つ置く方法があります。ファサードと呼ばれる<a href="design-patterns.html">デザインパターン</a>です。</p>
-<p>プロジェクトでは、この窓口に当たるものとして、いくつかの言葉を並べた目次を置けます。入口の言葉は、初めに決めるのではなく、中のことを線で結んでいくうちに、線が集まる所として見つかります。</p>
+<p>プロジェクトでは、この窓口に当たるものとして、いくつかの言葉を並べた目次を置けます。入口の言葉は、初めに決めるのではなく、中のことを線で結んでいくうちに見つかります。線が集まる所を手がかりに、しっくりくるものを選びます。</p>
 <p>見つかった言葉を上に置き、残りをその下にぶら下げると、ツリーになります。ツリーに入りきらない横の線は、消さずにリンクとして残します。</p>
 <p>入口があっても、中へじかに行く道は閉じません。使った人が迷った所は、囲み直す所、結び直す所を教えてくれます。</p>
 </div>
@@ -189,7 +189,7 @@
 <rect x="1095.8" y="190.0" width="108.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
 <text x="1149.8" y="219.9" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">5.</text>
 <text x="1149.8" y="238.1" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">持ち上げる()</text>
-<text x="1149.8" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 3</text>
+<text x="1149.8" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 4</text>
 <path d="M1149.8,282.0 V328.0 M1143.8,318.0 L1149.8,328.0 L1155.8,318.0" fill="none" stroke="#334155" stroke-width="2"/><rect x="1085.8" y="330.0" width="128.0" height="72" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
 <text x="1149.8" y="358.5" font-size="18" text-anchor="middle" fill="#0f172a">横の線</text>
 <text x="1149.8" y="376.4" font-size="16" text-anchor="middle" fill="#64748b">消さずにリンク</text>
@@ -262,11 +262,12 @@
 <li>似た名前の線が、いくつも出てきていないか。</li>
 <li>もう一巡しても、描き直した図はほとんど変わらないか。変わらなければ、次へ進む。</li>
 </ul>
-<h3 id="5-持ち上げる--線が集まる所を上に置く">5　持ち上げる — 線が集まる所を、上に置く</h3>
-<p>線が集まる丸を、上の層に持ち上げます。残りの丸は、いちばん関係の深いものの下にぶら下げます。これが入口のツリーで、上に並んだ言葉が入口になります。</p>
+<h3 id="5-持ち上げる--しっくりくるものを上に置く">5　持ち上げる — しっくりくるものを、上に置く</h3>
+<p>線が集まる丸を手がかりに、しっくりくるものを選び、上の層に持ち上げます。線の数だけでは決まりません。残りの丸は、いちばん関係の深いものの下にぶら下げます。これが入口のツリーで、上に並んだ言葉が入口になります。</p>
 <p>ツリーでは、一つのものは一か所にしか置けません。二つの枝にまたがる線は、ツリーから外れます。この横の線は消さずに、リンクとして残します。</p>
-<p>確かめる問いは、次の三つです。</p>
+<p>確かめる問いは、次の四つです。</p>
 <ul>
+<li>上に並んだ言葉は、しっくりくるか。こないなら、線が多くても選び直す。</li>
 <li>上に並んだ言葉だけを読んで、初めての人が、自分の用のある所を選べるか。</li>
 <li>線は少なくても、落とすと困るものは無いか。あれば、それも入口に置く。</li>
 <li>ツリーから外れた線は、どれか。</li>
@@ -290,7 +291,7 @@
 <tr><td data-label="丸">当日の判断</td><td data-label="線の名前">苦情が来たら、応じる</td><td data-label="つながる丸">近所</td></tr>
 </tbody></table></div></div></div>
 
-<p>線は九本あり、日程・お金・当日の判断に三本ずつ集まっています。この三つを上に持ち上げると、次のツリーになります。</p>
+<p>線は九本あり、日程・お金・当日の判断に三本ずつ集まっています。三つとも、二人には、入口の言葉としてしっくりきました。この三つを上に持ち上げると、次のツリーになります。</p>
 <div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>入口の言葉</th><th>下にぶら下げるもの</th><th>横の線（リンクで残す）</th></tr></thead><tbody>
 <tr><td data-label="入口の言葉">日程を決める</td><td data-label="下にぶら下げるもの">会場・許可・近所</td><td data-label="横の線（リンクで残す）">会場は「お金を回す」へ。近所は「当日に判断する」へ</td></tr>
 <tr><td data-label="入口の言葉">お金を回す</td><td data-label="下にぶら下げるもの">協力店・係の食事</td><td data-label="横の線（リンクで残す）">協力店は「当日に判断する」へ</td></tr>
