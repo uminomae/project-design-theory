@@ -101,12 +101,12 @@
                 注記：まだ途中のページです。題は仮です。項目は、これから足していきます。人の校閲はまだです。
             </div>
             <header class="reader-hero">
-                <h1>プロジェクトデザインの方法のデザイン <span class="reader-version" data-reader-version="1.006" title="版。直すたびに 0.001 上がります">ver. 1.006</span></h1>
+                <h1>プロジェクトデザインの方法のデザイン <span class="reader-version" data-reader-version="1.007" title="版。直すたびに 0.001 上がります">ver. 1.007</span></h1>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="dru-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が、プロジェクトデザインの方法を作るときと、作り直すときに使うものを集めて並べ、どこから読むかを案内しています。</p>
-<p>骨格：何の目次かを三段の図で見てから、作り方の全体、囲むとき、つなぐとき、二つを助ける外の手法の順に進み、やってみた記録を見ます。</p>
+<p>骨格：何の目次かを三段の図で見てから、作り方の全体、それは何か、どう関わるか、二つを助ける外の手法の順に進み、やってみた記録を見ます。</p>
 </div>
 
 <p class="reader-summary__title" id="overview">概要</p>
@@ -117,7 +117,7 @@
 <p>図の読み方と、三段の見分け方は「<a href="asis-tobe-loops.html#atl-loop">デザインフローの作り方</a>」にあります。</p>
 <p class="reader-lead"><span class="reader-lead__label">問い</span>プロジェクトを、どう構想し、どう設計するか。その方法そのものは、どうやって作り、どう作り直せばよいのでしょうか。</p>
 
-<p>ここに並ぶのは、プロジェクトをデザインする方法の、そのまた作り方に関わるページです。このページでは、いまは仮に、まとめてデザインルールと呼びます（デザインパターンやデザイン理論との違いは、小窓の「<a href="design-words.html#dw-table" data-peek-remote data-peek-mark="dw-rule">似た言葉の使い分け</a>」）。一つずつ、単独で読めます。</p>
+<p>ここに並ぶのは、プロジェクトをデザインする方法の、そのまた作り方に関わるページです。約束、名前の付いた解き方、ものの見方、記録と、種類はまちまちです。まとめて一つの名では呼ばず、それぞれに合う言葉を使います（選び方は、小窓の「<a href="design-words.html#dw-table" data-peek-remote data-peek-mark="dw-rule">似た言葉の使い分け</a>」）。一つずつ、単独で読めます。</p>
 <p>どの管理手法を選び、どう組み合わせるかを探していた方には、「<a href="method-design.html">プロジェクトの進め方をデザインする</a>」があります。</p>
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
 <details class="sec" id="作り方の全体" open><summary><h2 class="sec-h2">作り方の全体</h2></summary><div class="secbody">
@@ -139,10 +139,10 @@
 </a>
 </div>
 
-</div></details><details class="sec" id="囲む--それは何か" open><summary><h2 class="sec-h2">囲む — それは何か</h2></summary><div class="secbody">
+</div></details><details class="sec" id="それは何か--概念を定義する" open><summary><h2 class="sec-h2">それは何か — 概念を定義する</h2></summary><div class="secbody">
 
 
-<p>作り方の図の、丸で囲む所で使います。囲んだものが何なのかを、確かめるための見方です。</p>
+<p>大事なことを一つ取り出して、それは何か、つまりどういうことかを、言葉で指し示します。一言では言い切れないときに、次の二つの見方が使えます。作り方の図では、「囲む」の箱に当たります。</p>
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="blind-men-elephant.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/blind-men-elephant.png" alt="" width="1200" height="630" loading="lazy">
@@ -154,10 +154,10 @@
 </a>
 </div>
 
-</div></details><details class="sec" id="つなぐ--どう関わるか" open><summary><h2 class="sec-h2">つなぐ — どう関わるか</h2></summary><div class="secbody">
+</div></details><details class="sec" id="どう関わるか--関係を書く" open><summary><h2 class="sec-h2">どう関わるか — 関係を書く</h2></summary><div class="secbody">
 
 
-<p>作り方の図の、線でつなぐ所で使います。二つのものがどこで重なるかを見て、そのままではつながらないときは、あいだに対応を置きます。</p>
+<p>取り出した二つが、どこで重なり、どう関わるかを書きます。そのままではつながらないときは、あいだに対応を置きます。作り方の図では、「つなぐ」と「アダプター」の箱に当たります。</p>
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="structural-similarity.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/structural-similarity.png" alt="" width="1200" height="630" loading="lazy">
@@ -172,7 +172,7 @@
 </div></details><details class="sec" id="二つを助ける外の手法" open><summary><h2 class="sec-h2">二つを助ける、外の手法</h2></summary><div class="secbody">
 
 
-<p>囲むときにも、つなぐときにも使える、ほかの分野の手法です。</p>
+<p>それは何かを定めるときにも、どう関わるかを書くときにも使える、ほかの分野の手法です。</p>
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="design-patterns.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/design-patterns.png" alt="" width="1200" height="630" loading="lazy">
@@ -197,7 +197,7 @@
 <li><a href="site-design-patterns.html">このサイトで、デザインパターンはどこでどのように使われているか</a>（読み替え・工事中）：このサイトの作りを、デザインパターンの名前で読みます。</li>
 </ul>
 </div></details><details class="sec" id="このページについて"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
-<p>このページは、pjdhiro の依頼で、Claude が書きました（2026-12-25）。範囲をプロジェクトデザインの方法のデザインとすること、デザインルールという呼び名、三段目に当たるものを集めることは、pjdhiro が決めました。章を作り方の図に沿って分けることも、pjdhiro が選びました。どのページをどの章に置くかと、一行の説明は、Claude の案です。ボールドウィンとクラークの言うデザインルールは、集めたものの一つで、このページの呼び名より狭い意味です。文責は Claude です。</p>
+<p>このページは、pjdhiro の依頼で、Claude が書きました（2026-12-25）。範囲をプロジェクトデザインの方法のデザインとすること、三段目に当たるものを集めること、一つの総称に決めないことは、pjdhiro が決めました。章を作り方の図に沿って分けることも、pjdhiro が選びました。章の題と、どのページをどの章に置くかと、一行の説明は、Claude の案です。文責は Claude です。</p>
 </div></details>
             </article>
             <footer class="reader-footer">

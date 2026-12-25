@@ -1,60 +1,72 @@
 {
-  "_about": "デザインルール・デザインパターン・デザイン理論など、似た言葉の、もとの意味と、このサイトでの受け取り方の正本（2026-12-25）。ここだけを直す。読み物 reader/design-words.html の表と出典は、ここから pd/scripts/design_words_markup.py で組む。ほかのページは、原稿に <!--DW:id--> か <!--DW:id|見せる字--> と書くと、表を小窓で開き、その言葉の行に印を付けるリンクになる（ページの雛形に reader-peek.js が要る）。id はほかのページが指すので変えない。origin は原典の記述の要約と頁で、本文で照合したものだけを置く。here はこのサイトでの受け取り方で、by が claude のものは Claude の読み。文の中のリンクは [字](行き先) で書く。",
+  "_about": "似た言葉（デザインルール・デザインパターン・デザイン理論など）から、その場に合うものを選ぶための決まりの正本（2026-12-25）。ここだけを直す。使い方：書くとき・レビューのときに、指しているものを見て、use が当たる言葉を選ぶ。集めたもの全体を呼ぶ一つの名は、いまは決めない。どれも当たらなければ、「見方」「手順」「記録」のように、そのものを言う。読み物 reader/design-words.html の表と出典は、ここから pd/scripts/design_words_markup.py で組む。ほかのページは、原稿に <!--DW:id--> か <!--DW:id|見せる字--> と書くと、表を小窓で開き、その言葉の行に印を付けるリンクになる（ページの雛形に reader-peek.js が要る）。id はほかのページが指すので変えない。origin は原典の記述の要約と頁で、本文で照合したものだけを置く。use はこのサイトで選ぶとき（どれも Claude の案）。文の中のリンクは [字](行き先) で書く。",
   "updated": "2026-12-25",
   "words": [
     {
       "id": "rule",
       "name": "デザインルール",
       "en": "design rules",
-      "origin": { "text": "部分を別々に設計しても、つなげると一つに働くように、前もって決めておくこと", "who": "ボールドウィンとクラーク、2000", "see": "ldd-input.html#ldd-thinking" },
-      "here": "「[プロジェクトデザインの方法のデザイン](design-rules.html)」に集めたものを、いまは仮に、まとめてこう呼んでいます。もとの意味より広い使い方です",
-      "by": "pjdhiro",
-      "status": "provisional"
+      "origin": {
+        "text": "部分を別々に設計しても、つなげると一つに働くように、前もって決めておくこと",
+        "who": "ボールドウィンとクラーク、2000",
+        "see": "ldd-input.html#ldd-thinking"
+      },
+      "use": "部分をあとでつなげるために、前もって決めておく約束を指すとき"
     },
     {
       "id": "pattern",
       "name": "デザインパターン",
       "en": "design patterns",
-      "origin": { "text": "くり返し出会う設計の問題と、その解き方の組に、名前を付けたもの", "who": "「デザインパターンとは」の一旦の定義", "see": "design-patterns.html" },
-      "here": "プロジェクトの進め方に読み替えて使います。いまあるのは、[ファサード](project-pattern-facade.html)と[アダプター](project-pattern-adapter.html)の二つです",
-      "by": "claude",
-      "status": "in-use"
+      "origin": {
+        "text": "くり返し出会う設計の問題と、その解き方の組に、名前を付けたもの",
+        "who": "「デザインパターンとは」の一旦の定義",
+        "see": "design-patterns.html"
+      },
+      "use": "くり返し出会う困りごとと、その解き方の組を、名前で呼ぶとき。例：[ファサード](project-pattern-facade.html)、[アダプター](project-pattern-adapter.html)"
     },
     {
       "id": "methodology",
       "name": "デザイン方法論",
       "en": "design methodology",
-      "origin": { "text": "デザインの手法を提案するもの", "ref": "taura-nagai-2010", "p": "389 頁" },
-      "here": "「[プロジェクトデザインの方法のデザイン](design-rules.html)」に集めたものは、この側に近く見えます",
-      "by": "claude",
-      "status": "reading"
+      "origin": {
+        "text": "デザインの手法を提案するもの",
+        "ref": "taura-nagai-2010",
+        "p": "389 頁"
+      },
+      "use": "プロジェクトデザインの方法を、どう作り、どう直すかを言うとき。例：[デザインフローの作り方](asis-tobe-loops.html)"
     },
     {
       "id": "design-ron",
       "name": "デザイン論",
       "en": "",
-      "origin": { "text": "デザインを説明するもの。方法論と対にして置かれている", "ref": "taura-nagai-2010", "p": "389 頁" },
-      "here": "プロジェクトデザインを説明する側は、「[プロジェクトデザイン概論](susumekata.html)」に置いています",
-      "by": "claude",
-      "status": "reading"
+      "origin": {
+        "text": "デザインを説明するもの。方法論と対にして置かれている",
+        "ref": "taura-nagai-2010",
+        "p": "389 頁"
+      },
+      "use": "プロジェクトデザインとは何かを説明するとき。例：[プロジェクトデザイン概論](susumekata.html)"
     },
     {
       "id": "theory",
       "name": "デザイン理論（デザインセオリー）",
       "en": "design theory",
-      "origin": { "text": "ものを作るための知識が、まとまりをもって整ったもの。形と働きの原則、方法、なぜ効くかの裏付けを含む", "ref": "gregor-hevner-2013", "p": "付録 A3 頁" },
-      "here": "集めたものの一つ一つは、まだ裏付けまでそろっていないので、理論とは呼んでいません",
-      "by": "claude",
-      "status": "not-used"
+      "origin": {
+        "text": "ものを作るための知識が、まとまりをもって整ったもの。形と働きの原則、方法、なぜ効くかの裏付けを含む",
+        "ref": "gregor-hevner-2013",
+        "p": "付録 A3 頁"
+      },
+      "use": "なぜ効くかの裏付けまで、そろったものを指すとき。このサイトで集めたものには、まだ使いません"
     },
     {
       "id": "knowledge",
       "name": "デザインの知識（デザインナレッジ）",
       "en": "design knowledge",
-      "origin": { "text": "言葉・モデル・方法・実際に作られたもの・デザイン理論を、どれも含む", "ref": "gregor-hevner-2013", "p": "付録 A3 頁" },
-      "here": "[デザインフローの作り方](asis-tobe-loops.html)の「囲む」は言葉、「つなぐ」はモデル、手順は方法、やってみた記録は実際に作られたものに、それぞれ近く見えます",
-      "by": "claude",
-      "status": "reading"
+      "origin": {
+        "text": "言葉・モデル・方法・実際に作られたもの・デザイン理論を、どれも含む",
+        "ref": "gregor-hevner-2013",
+        "p": "付録 A3 頁"
+      },
+      "use": "言葉・モデル・方法・作られたものを、まとめて広く指すとき"
     }
   ],
   "refs": {

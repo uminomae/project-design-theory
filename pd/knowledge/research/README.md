@@ -96,6 +96,6 @@
 | `project-pattern-adapter/` | 「プロジェクトのデザインパターン：アダプター」（2026-12-24・やり方・工事中・noindex）。正本は `READER-project-pattern-adapter.md`（`pd/reader/project-pattern-adapter.html`）。デザインパターンの定義は `design-patterns/`、このサイトでの使われ方は `site-about/` |
 | `project-pattern-facade/` | 「プロジェクトのデザインパターン：ファサード」（2026-12-24・やり方・工事中・noindex）。正本は `READER-project-pattern-facade.md`（`pd/reader/project-pattern-facade.html`）。対になるやり方は `project-pattern-adapter/`、デザインパターンの定義は `design-patterns/` |
 | `asis-tobe-loops/` | 「デザインフローの作り方」（題は仮。はじめの題は「As-Is から To-Be への途中で、ずれに気づいたら」・2026-12-24・自作ライブラリ・工事中・noindex）。正本は `READER-asis-tobe-loops.md`（`pd/reader/asis-tobe-loops.html`）。As-Is/To-Be 分析そのものの説明と来歴は `flow-patterns/READER-situation-analysis.md` |
-| `design-words/` | 「デザインルール・デザインパターン・デザイン理論の使い分け」（題は仮・2026-12-25・工事中・noindex）。言葉の意味と受け取り方の正本は `design-words.json`、文の正本は `READER-design-words.md`（`pd/reader/design-words.html`） |
+| `design-words/` | 「デザインルール・デザインパターン・デザイン理論の使い分け」（題は仮・2026-12-25・工事中・noindex）。言葉の意味と、選ぶときの決まりの正本は `design-words.json`、文の正本は `READER-design-words.md`（`pd/reader/design-words.html`） |
 | `design-rules/` | 「プロジェクトデザインの方法のデザイン」（題は仮・2026-12-25・目次・工事中・noindex）。正本は `READER-design-rules.md`（`pd/reader/design-rules.html`）。三段のループ図の 3 に当たるやり方を集める目次。図の正本は `asis-tobe-loops/` と `pd/src/content/design-flow-make.json` |
 | `debt-shapes/` | 「負債の形を、技術・経営・心・理解に当てる」（2026-12-20・アダプタ・工事中・noindex）。正本は `READER-debt-shapes.md`（`pd/reader/debt-shapes.html`） |

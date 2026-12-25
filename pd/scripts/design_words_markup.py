@@ -37,10 +37,10 @@ def _origin(w, refs):
 
 def table(data):
     rows = "".join(
-        f'<tr id="dw-{w["id"]}"><td>{_e(w["name"])}</td><td>{_origin(w, data["refs"])}</td><td>{_rich(w["here"])}</td></tr>'
+        f'<tr id="dw-{w["id"]}"><td>{_e(w["name"])}</td><td>{_origin(w, data["refs"])}</td><td>{_rich(w["use"])}</td></tr>'
         for w in data["words"])
     return ('<div class="tablefit ks-stack" id="dw-table" data-peek-title="似た言葉の使い分け"><table><thead><tr><th>言葉</th><th>もとの意味</th>'
-            f'<th>このサイトでの受け取り方</th></tr></thead><tbody>{rows}</tbody></table></div>')
+            f'<th>このサイトで選ぶとき</th></tr></thead><tbody>{rows}</tbody></table></div>')
 
 
 def sources(data):
