@@ -81,6 +81,9 @@
   "ai-collab/site-history.html": [
    "instances"
   ],
+  "reader/acceptance-names.html": [
+   "interface"
+  ],
   "reader/acceptance.html": [
    "class"
   ],

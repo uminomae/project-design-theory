@@ -2093,6 +2093,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 受容を、名前で読み分ける（アダプタ・工事中）。受容の一語が指すものに、条件が分かる用語を付ける（2026-12-25）
+        ROOT / "knowledge/research/acceptance-names/READER-acceptance-names.md",
+        ROOT / "scripts/reader-acceptance-names-template.html",
+        ROOT / "reader/acceptance-names.html",
+        "flow",
+    ),
+    (
         # 解釈とは（工事中）。感情処理とはの出力の段の語を定義する概念ページ（2026-12-21）
         ROOT / "knowledge/research/interpretation/READER-interpretation.md",
         ROOT / "scripts/reader-interpretation-template.html",
