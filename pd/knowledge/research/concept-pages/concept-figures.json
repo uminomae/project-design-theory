@@ -865,6 +865,27 @@
       "zoom_title": "創造を読み分ける用語の図"
     },
     {
+      "id": "metadesign-names-uml",
+      "page": "metadesign-names",
+      "anchor": "READER-metadesign-names.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-metadesign-names.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-metadesign-names.svg",
+      "alt": "«interface» どのメタデザインかを、名前で言う、の図。操作は二つ：何をデザインするか・だれの使い方か。三つの用語（〇〇のメタデザイン、人が加われるようにするメタデザイン、人の知覚を形作るメタデザイン）が、点線と白い三角で、この約束を満たす。",
+      "caption": "どのメタデザインかを名前で言う約束と、それを満たす三つの用語（表と章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-26",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "メタデザインを読み分ける用語の図"
+    },
+    {
       "id": "consciousness-definition",
       "page": "consciousness",
       "anchor": "READER-consciousness.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",

@@ -172,6 +172,7 @@
     "https://uminomae.github.io/project-design-theory/reader/material-checklist.html",
     "https://uminomae.github.io/project-design-theory/reader/meeting.html",
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
+    "https://uminomae.github.io/project-design-theory/reader/metadesign-names.html",
     "https://uminomae.github.io/project-design-theory/reader/metadesign.html",
     "https://uminomae.github.io/project-design-theory/reader/method-conditions.html",
     "https://uminomae.github.io/project-design-theory/reader/method-design.html",
@@ -6305,6 +6306,37 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/metadesign-names.html",
+   "path": "pd/reader/metadesign-names.html",
+   "title": "メタデザインを、名前で読み分ける | Project Design",
+   "lang": "ja",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "concept",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
+    "https://uminomae.github.io/project-design-theory/reader/metadesign.html"
+   ],
+   "adapts": {
+    "hub": "どのメタデザインかを、名前で言う",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/metadesign.html",
+     "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html"
+    ],
+    "ground": {
+     "kind": "same-word",
+     "note": "メタデザインという一つの語が、論ごとに別のものを指しているので、名前を付けて読み分ける"
+    }
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/metadesign.html",
    "path": "pd/reader/metadesign.html",
    "title": "メタデザインとは | Project Design",
@@ -6314,7 +6346,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.001",
+   "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
@@ -6325,6 +6357,7 @@
     "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
     "https://uminomae.github.io/project-design-theory/reader/design.html",
+    "https://uminomae.github.io/project-design-theory/reader/metadesign-names.html",
     "https://uminomae.github.io/project-design-theory/reader/method-design.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html"
    ]
@@ -6526,6 +6559,7 @@
     "https://uminomae.github.io/project-design-theory/reader/material-checklist.html",
     "https://uminomae.github.io/project-design-theory/reader/meeting.html",
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
+    "https://uminomae.github.io/project-design-theory/reader/metadesign-names.html",
     "https://uminomae.github.io/project-design-theory/reader/metadesign.html",
     "https://uminomae.github.io/project-design-theory/reader/method-conditions.html",
     "https://uminomae.github.io/project-design-theory/reader/method-frameworks.html",
@@ -8780,6 +8814,7 @@
     "https://uminomae.github.io/project-design-theory/reader/material-checklist.html",
     "https://uminomae.github.io/project-design-theory/reader/meeting.html",
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
+    "https://uminomae.github.io/project-design-theory/reader/metadesign-names.html",
     "https://uminomae.github.io/project-design-theory/reader/metadesign.html",
     "https://uminomae.github.io/project-design-theory/reader/method-conditions.html",
     "https://uminomae.github.io/project-design-theory/reader/method-design.html",
@@ -9149,6 +9184,7 @@
     "https://uminomae.github.io/project-design-theory/reader/man.html",
     "https://uminomae.github.io/project-design-theory/reader/management-drivers.html",
     "https://uminomae.github.io/project-design-theory/reader/material-checklist.html",
+    "https://uminomae.github.io/project-design-theory/reader/metadesign-names.html",
     "https://uminomae.github.io/project-design-theory/reader/method-conditions.html",
     "https://uminomae.github.io/project-design-theory/reader/method-design.html",
     "https://uminomae.github.io/project-design-theory/reader/method-frameworks.html",

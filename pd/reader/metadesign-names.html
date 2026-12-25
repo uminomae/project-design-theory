@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/metadesign-names.html を直接編集しないでください。
+  正本:   knowledge/research/metadesign-names/READER-metadesign-names.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「メタデザインを、名前で読み分ける」のページです（工事中）。一般の「メタデザイン」の使われ方（metadesign.html）と、このサイトの三段のデザイン（asis-tobe-loops.html）を対等に並べ、中身が分かる用語を付けるアダプタ。このサイトの「〇〇のメタデザイン」は、〇〇のデザイン方法のデザイン方法。フィッシャーとジャカルディなどの使い方は「人が加われるようにするメタデザイン」、技術が人の知覚を形作ることへの警戒は「人の知覚を形作るメタデザイン」と呼び分ける。用語はこのサイトで作ったもので、論者の言葉ではない。どれが正しいメタデザインかは決めていない。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="adapter">
+    <meta name="pd-dita-type" content="concept">
+    <meta name="pd-dita-note" content="読む：メタデザインの使い方ごとに、読み分ける用語と中身を並べる説明。読み手が何かを行う形ではない">
+    <meta name="pd-adapts-hub" content="どのメタデザインかを、名前で言う">
+    <meta name="pd-adapts-members" content="reader/metadesign.html | reader/asis-tobe-loops.html">
+    <meta name="pd-adapts-ground" content="same-word | メタデザインという一つの語が、論ごとに別のものを指しているので、名前を付けて読み分ける">
+    <title>メタデザインを、名前で読み分ける | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/metadesign-names.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="「メタデザイン」の一語が指すものを、名前で読み分けるページ（工事中）。このサイトの「〇〇のメタデザイン」は、〇〇のデザイン方法のデザイン方法を指す。フィッシャーとジャカルディなどの使い方は「人が加われるようにするメタデザイン」、技術が人の知覚を形作ることへの警戒は「人の知覚を形作るメタデザイン」と呼び分ける。用語はこのサイトで作ったもので、論者の言葉ではない。">
+    <meta property="og:title" content="メタデザインを、名前で読み分ける">
+    <meta property="og:description" content="「メタデザイン」の一語が指すものを、名前で読み分けるページ（工事中）。このサイトの「〇〇のメタデザイン」は、〇〇のデザイン方法のデザイン方法を指す。フィッシャーとジャカルディなどの使い方は「人が加われるようにするメタデザイン」、技術が人の知覚を形作ることへの警戒は「人の知覚を形作るメタデザイン」と呼び分ける。用語はこのサイトで作ったもので、論者の言葉ではない。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/metadesign-names.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="メタデザインを、名前で読み分ける">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-26">
+    <meta property="article:modified_time" content="2026-12-26">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "メタデザインを、名前で読み分ける",
+          "description": "「メタデザイン」の一語が指すものを、名前で読み分けるページ（工事中）。このサイトの「〇〇のメタデザイン」は、〇〇のデザイン方法のデザイン方法を指す。フィッシャーとジャカルディなどの使い方は「人が加われるようにするメタデザイン」、技術が人の知覚を形作ることへの警戒は「人の知覚を形作るメタデザイン」と呼び分ける。用語はこのサイトで作ったもので、論者の言葉ではない。",
+          "keywords": "メタデザイン, metadesign, プロジェクトのメタデザイン, デザイン方法, アダプタ, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/metadesign-names.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/metadesign-names.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-26",
+          "dateModified": "2026-12-26",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "メタデザイン"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「メタデザインを、名前で読み分ける」のページです。「メタデザイン」の一語が指すものを、名前で読み分けるページ（工事中）。このサイトの「〇〇のメタデザイン」は、〇〇のデザイン方法のデザイン方法を指す。フィッシャーとジャカルディなどの使い方は「人が加われるようにするメタデザイン」、技術が人の知覚を形作ることへの警戒は「人の知覚を形作るメタデザイン」と呼び分ける。用語はこのサイトで作ったもので、論者の言葉ではない。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2026-12-26<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/metadesign-names/READER-metadesign-names.md">GitHub の原稿</a><br>
+                注記：用語は、使いながら見直します。
+            </div>
+            <header class="reader-hero">
+                <h1>メタデザインを、名前で読み分ける <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">「メタデザイン」と言うとき、どのメタデザインの話をしているのか</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="mdn-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が書き、メタデザインの一般の使われ方と、このサイトの使い方をつなぎ、読み分けるための名前を付けています。</p>
+<p>問い：「メタデザイン」と言うとき、どのメタデザインの話をしているのでしょうか。</p>
+<p>今のところの答え：このサイトでは「〇〇のメタデザイン」と言い、〇〇のデザイン方法をデザインする方法を指します。</p>
+<p>骨格：三つの用語を表で見てから、このサイトで使うために何を調整したかを、一つずつ解説します。</p>
+</div>
+
+<p>つなぐ二つは、それぞれのページにあります。</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="metadesign.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">メタデザインとは</span><span class="reader-linkcard__sub">一般に「メタデザイン」と呼ばれてきたもの。論ごとに、指すものが違う。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/metadesign.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="asis-tobe-loops.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/design-flow-make.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインフローの作り方</span><span class="reader-linkcard__sub">デザイン、デザイン方法、その作り方の三段。このサイトのメタデザインは、三段めに当たる。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html</span></span>
+</a>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>「メタデザイン」と言うとき、どのメタデザインの話をしているのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>このサイトでは、<b>〇〇のメタデザイン＝〇〇の、デザイン方法のデザイン方法</b>、という意味で使います。デザイン方法とは、デザインフローやガントチャートのような方法のことです。</p>
+<p>ほかの論では、人がデザインに加われるようにすることや、技術が人の知覚を形作っていくことも、メタデザインと呼びます。それぞれに、別の名前を付けて分けます。</p>
+</div>
+
+<p><a id="mdn-terms"></a></p>
+<div class="tablefit cols-3 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>用語</th>
+<th>何をデザインするか</th>
+<th>だれの使い方か</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="用語">〇〇のメタデザイン</td>
+<td data-label="何をデザインするか">〇〇のデザイン方法</td>
+<td data-label="だれの使い方か">このサイト。「デザインの過程のデザイン」という訳し方も、これに近い</td>
+</tr>
+<tr>
+<td data-label="用語">人が加われるようにするメタデザイン</td>
+<td data-label="何をデザインするか">人が自分でデザインできる、道具や環境</td>
+<td data-label="だれの使い方か">フィッシャーとジャカルディなど</td>
+</tr>
+<tr>
+<td data-label="用語">人の知覚を形作るメタデザイン</td>
+<td data-label="何をデザインするか">人の知覚と認知。技術が形作っていく</td>
+<td data-label="だれの使い方か">ヴィリリオ</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details id="fig-metadesign-names-uml-props" data-peek hidden><summary>メタデザインを読み分ける用語の図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（«interface» と、それを満たす Realization）</li>
+<li>ページの種類（ナレッジタイプ）：アダプタ（adapter）</li>
+<li>約束（«interface»）の名：「どのメタデザインかを、名前で言う」</li>
+<li>操作：「何をデザインするか」「だれの使い方か」</li>
+<li>約束を満たすもの：「〇〇のメタデザイン」「人が加われるようにするメタデザイン」「人の知覚を形作るメタデザイン」</li>
+<li>読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>メタデザインを読み分ける用語の図</b> <a class="info-i" href="#fig-metadesign-names-uml-props" aria-label="メタデザインを読み分ける用語の図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-metadesign-names-uml" data-zoom data-zoom-title="メタデザインを読み分ける用語の図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 438" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» どのメタデザインかを、名前で言う、の図。操作は二つ：何をデザインするか・だれの使い方か。三つの用語（〇〇のメタデザイン、人が加われるようにするメタデザイン、人の知覚を形作るメタデザイン）が、点線と白い三角で、この約束を満たす。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="380" y="20" width="440" height="148" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
+<text x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">どのメタデザインかを、名前で言う</text>
+<line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
+<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">何をデザインするか()</text>
+<text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">だれの使い方か()</text>
+<path d="M600.0,184 L600.0,346.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<path d="M540.0,266.0 L600.0,266.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#〇〇のメタデザイン" aria-label="「〇〇のメタデザイン」の章へ"><title>「〇〇のメタデザイン」の章へ</title>
+<rect x="170.0" y="238" width="370.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="355.0" y="273" font-size="18" text-anchor="middle" fill="#0f172a">〇〇のメタデザイン</text>
+</a>
+<path d="M660.0,266.0 L600.0,266.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#人が加われるようにするメタデザイン" aria-label="「人が加われるようにするメタデザイン」の章へ"><title>「人が加われるようにするメタデザイン」の章へ</title>
+<rect x="660.0" y="238" width="370.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="845.0" y="273" font-size="18" text-anchor="middle" fill="#0f172a">人が加われるようにするメタデザイン</text>
+</a>
+<path d="M540.0,346.0 L600.0,346.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#人の知覚を形作るメタデザイン" aria-label="「人の知覚を形作るメタデザイン」の章へ"><title>「人の知覚を形作るメタデザイン」の章へ</title>
+<rect x="170.0" y="318" width="370.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="355.0" y="353" font-size="18" text-anchor="middle" fill="#0f172a">人の知覚を形作るメタデザイン</text>
+</a>
+<path d="M590.0,184 L600.0,168 L610.0,184 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="600.0" y="418" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、それぞれの見方の章</text>
+</svg>
+<figcaption>どのメタデザインかを名前で言う約束と、それを満たす三つの用語（表と章から描いた図）</figcaption>
+</figure>
+
+<p>用語は、読み分けるためにこのサイトで作ったもので、論を書いた人たちの言葉ではありません。どれが正しいかを決めるものでもなく、一つの仕事に、いくつもの名前が当たることもあります。もとの使い方は「<a href="metadesign.html">メタデザインとは</a>」で解説しています。ここから先は、それをこのサイトで使うために、何をどう調整したかです。</p>
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="〇〇のメタデザイン"><summary><h2 class="sec-h2">〇〇のメタデザイン</h2></summary><div class="secbody">
+<p>調整したのは、二つです。</p>
+<p>一つめは、頭に〇〇を付けたことです。「メタデザイン」だけでは、ほかの使い方と混ざり、何の方法の話かも分かりません。〇〇には、デザインするものの名を入れます。このサイトがおもに扱うのは「プロジェクトのメタデザイン」です。「<a href="design-rules.html">プロジェクトデザインの方法のデザイン</a>」を、言いやすく縮めた名前です。</p>
+<p>二つめは、「過程」を「方法」に言い換えたことです。もとの使い方のうち、いちばん近いのは「デザインの過程のデザイン」という訳し方です（ジャカルディ・2005、p.7）。このサイトは、「それは、どうやるのか」と問うて段を上がるので、答えになる「方法」のほうで言います。</p>
+<p>催しを開くプロジェクトで言うと、次の三段になります。例は Claude が作ったものです。</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段</th>
+<th>催しで言うと</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段">3　プロジェクトのメタデザイン</td>
+<td data-label="催しで言うと">2 の方法を、どうやって作り、どう作り直すか</td>
+</tr>
+<tr>
+<td data-label="段">2　プロジェクトのデザイン方法</td>
+<td data-label="催しで言うと">1 を決めるのに使う、デザインフローやガントチャートなどの方法</td>
+</tr>
+<tr>
+<td data-label="段">1　プロジェクトのデザイン</td>
+<td data-label="催しで言うと">催しの中身、日取り、準備の順番</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>このサイトで 3 に当たるのは、「<a href="asis-tobe-loops.html">プロジェクトデザインフローの作り方</a>」です。</p>
+</div></details><details class="sec" id="人が加われるようにするメタデザイン"><summary><h2 class="sec-h2">人が加われるようにするメタデザイン</h2></summary><div class="secbody">
+<p>調整したのは、「使う人」の読み方です。もとの論では、ソフトウェアなどを使う人を指します。プロジェクトには、できたものを使う人のほかに、一緒に進める人もいます。そこで「使う人」を「人」に広げ、参加する人や、一緒に進める人も含めました。</p>
+<p>三段の中での置き場所も決めました。3 へ上がることでなく、1 のデザインに加われる人を増やすことと見ます。催しで言えば、参加する人が、当日に自分で企画を足せる場を用意することに当たります。</p>
+</div></details><details class="sec" id="人の知覚を形作るメタデザイン"><summary><h2 class="sec-h2">人の知覚を形作るメタデザイン</h2></summary><div class="secbody">
+<p>これは、名前を付けただけで、中身はまだ調整していません。もとの警戒の意味のまま置いています。</p>
+<p>三段には当てませんでした。前の二つは、人が何かをデザインする話です。これは、技術によって、人のほうが形作られていく話で、向きが逆だからです。このサイトのどこにかかるのかが決まったら、そこで調整します。</p>
+</div></details><details class="sec" id="保持論点"><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+<ul>
+<li>デザイン方法のデザイン方法は、どうデザインするのか。さらに手前の段にも、名前は要るのか。</li>
+<li>技術が人の知覚を形作っていくことへの警戒は、このサイトの何にかかるのか。</li>
+</ul>
+</div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+
+
+<p>このページの文責は Claude です。このサイトの使い方を除いて、用語と、使い方の分け方と、調整の仕方と、催しの例は、Claude の案です。原典の書き方は、「<a href="metadesign.html">メタデザインとは</a>」で本文を読んだ範囲で書いています。ヴィリリオの使い方は、ジャカルディの論文を通しています。</p>
+</div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+<ul>
+<li>Giaccardi, E. (2005). Metadesign as an emergent design culture. <em>Leonardo</em>, 38(4), 342–349. <a href="https://doi.org/10.1162/0024094054762098">DOI 10.1162/0024094054762098</a>。読んだ写し：<a href="https://web.archive.org/web/20060611205854/http://x.i-dat.org/~eg/research/pdf/Giaccardi_Leonardo05.pdf">著者のサイトの著者稿（Internet Archive）</a>。引いた所：著者稿の pp.5（ヴィリリオ）・7（過程のデザイン）</li>
+</ul>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="metadesign.html">メタデザインとは</a> ・
+                <a href="design-rules.html">プロジェクトデザインの方法のデザイン</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

@@ -1295,6 +1295,13 @@ PAGES = [
         "flow",
     ),
     (
+        # メタデザインを、名前で読み分ける（アダプタ・工事中）。一般の使われ方と、このサイトの「〇〇のメタデザイン」を用語で読み分ける（2026-12-26）
+        ROOT / "knowledge/research/metadesign-names/READER-metadesign-names.md",
+        ROOT / "scripts/reader-metadesign-names-template.html",
+        ROOT / "reader/metadesign-names.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/euler-formula/READER-euler-formula.md",
         ROOT / "scripts/reader-euler-formula-template.html",
         ROOT / "reader/euler-formula.html",
