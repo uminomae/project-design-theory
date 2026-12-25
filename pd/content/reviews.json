@@ -295,7 +295,7 @@
       {
         "kind": "ai",
         "date": "2026-12-25",
-        "commit": "c08735ad43cd646124c78d230c70e98d64f75a9e",
+        "commit": "1da5682687d64b8c399a2bef41fa95820f92ef17",
         "version": "1.025",
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
@@ -318,7 +318,7 @@
       {
         "kind": "ai",
         "date": "2026-12-25",
-        "commit": "c08735ad43cd646124c78d230c70e98d64f75a9e",
+        "commit": "1da5682687d64b8c399a2bef41fa95820f92ef17",
         "version": "1.032",
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
