@@ -1,14 +1,14 @@
 {
  "counts": {
-  "pages": 292,
-  "mapped_pages": 144,
+  "pages": 295,
+  "mapped_pages": 145,
   "sho": 296,
   "touched": 44,
   "chu": 66,
   "chu_touched": 19,
   "dai": 13,
   "dai_touched": 8,
-  "unmapped_n": 148
+  "unmapped_n": 150
  },
  "dai": [
   {
@@ -372,6 +372,7 @@
        "pages": [
         "good-self-destruction",
         "decision-making",
+        "decision-stopping",
         "mandeville-grumbling-hive-ja",
         "newcomb-political-economy-ja"
        ]
@@ -407,6 +408,7 @@
         "good-self-destruction",
         "kousou",
         "decision-making",
+        "decision-stopping",
         "gravity-love",
         "interpersonal-abilities",
         "julia-potential",
@@ -656,6 +658,7 @@
         "unmeasured-abilities",
         "unsupported-ability-models",
         "decision-making",
+        "decision-stopping",
         "no-road-ahead",
         "thinking",
         "thinking-dispositions",
@@ -2532,6 +2535,7 @@
   "darwin-historical-sketch-ja": "ダーウィン「歴史的概略」（『種の起源』第 3 版の巻頭）を、日本語で読む",
   "darwin-wallace-1858-ja": "ダーウィンとウォレスのリンネ協会の論文（1858）を、日本語で読む",
   "decision-making": "意思決定とは",
+  "decision-stopping": "いつ止めて、決めて、見直すか",
   "defense-mechanisms": "心理的防衛機制とは",
   "developmental-stages": "自我の発達段階とは",
   "draper-intellectual-development-ja": "ドレイパー『ヨーロッパの知的発展の歴史』（1863）の第 10 章「東方の信仰の時代」を、日本語で読む",

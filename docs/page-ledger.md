@@ -40,7 +40,7 @@
 | `ldd-creation.html` | Love駆動開発：創造は、どんな形をしているのか | 1.028 | = | 随時更新中（ベータ版） | ○ | 1.027・12-25（+1） | - | - | 12-16・1.008（+20） |
 | `ldd-physics.html` | Love駆動開発：物理と、構造はどこまで似ているか | 1.029 | = | 随時更新中（ベータ版） | ○ | 1.028・12-25（+1） | - | - | 12-16・1.010（+19） |
 | `ldd-unconscious.html` | Love駆動開発：無意識とは | 1.028 | = | 随時更新中（ベータ版） | ○ | 1.027・12-25（+1） | - | - | 12-16・1.008（+20） |
-| `ldd-viewpoints.html` | Love駆動開発：五つの視点で見る | 1.040 | = | 随時更新中（ベータ版） | ○ | 1.039・12-25（+1） | - | - | 12-16・1.014（+26） |
+| `ldd-viewpoints.html` | Love駆動開発：五つの視点で見る | 1.041 | 1.040 | 随時更新中（ベータ版） | ○ | 1.039・12-25（+2） | - | - | 12-16・1.014（+27） |
 | `love-driven-dev-refs.html` | Love駆動開発と呼びたいもの：出典と参照 | 1.031 | = | 随時更新中（ベータ版） | ○ | 1.030・12-25（+1） | - | - | 12-16・1.008（+23） |
 | `love-driven-dev.html` | Love駆動開発と呼びたいもの β | 1.449 | 1.448 | 随時更新中（ベータ版） | ○ | 1.289・12-04（+160） | - | - | 12-14・1.378（+71） |
 | `love-trajectory.html` | 私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする | 1.044 | 1.042 | 随時更新中（ベータ版） | ○ | 1.006・12-03（+38） | 1.006→1.015・12-14（+29） | - | 12-13・1.015（+29） |
@@ -96,7 +96,10 @@
 | `creative-thinking.html` | 創造的思考とは | 1.069 | 1.068 | 工事中 | × | 1.067・12-25（+2） | - | - | 12-14・1.037（+32） |
 | `debt-shapes.html` | 負債の形を、技術・経営・心・理解に当てる | 1.013 | = | 工事中 | × | - | - | - | - |
 | `debt.html` | 負債とは | 1.051 | = | 工事中 | × | 1.021・12-13（+30） | - | - | 12-09・1.012（+39） |
-| `decision-making.html` | 意思決定とは | 1.049 | = | 工事中 | × | 1.009・12-02（+40） | 1.009→1.020・12-14（+29） | - | - |
+| `decision-circle.html` | 決めることを、円と二つの軸で見る（仮案１） | 1.002 | - | 工事中 | × | - | - | - | - |
+| `decision-guide.html` | 意思決定の手順書 | 1.003 | - | 工事中 | × | - | - | - | - |
+| `decision-making.html` | 意思決定とは | 1.051 | 1.049 | 工事中 | × | 1.009・12-02（+42） | 1.009→1.020・12-14（+31） | - | - |
+| `decision-stopping.html` | いつ止めて、決めて、見直すか | 1.001 | - | 工事中 | × | - | - | - | - |
 | `defense-mechanisms.html` | 心理的防衛機制とは | 1.060 | 1.058 | 工事中 | × | 1.057・12-25（+3） | 1.010→1.028・12-14（+32） | - | - |
 | `design-flow.html` | プロジェクトデザインのフロー — 自分から、作業を通って環境へ出る流れ | 1.056 | 1.045 | 工事中 | × | 1.026・12-14（+30） | - | - | 12-09・1.007（+49） |
 | `design-patterns.html` | デザインパターンとは | 1.009 | 1.007 | 工事中 | × | - | - | - | - |
@@ -126,7 +129,7 @@
 | `forgiveness-salvation.html` | 赦しと救いとは | 1.038 | = | 工事中 | × | 1.004・12-02（+34） | 1.004→1.014・12-14（+24） | - | - |
 | `fundamental-theorem-of-algebra-analogy.html` | 代数学の基本定理から、構造の類似を考える | 1.032 | = | 工事中 | × | 1.006・12-02（+26） | 1.006→1.014・12-14（+18） | - | - |
 | `fundamental-theorem-of-algebra.html` | 代数学の基本定理とは | 1.031 | = | 工事中 | × | 1.005・12-02（+26） | 1.005→1.029・12-21（+2） | - | - |
-| `glossary.html` | 用語集 | 1.054 | = | 工事中 | × | - | - | - | - |
+| `glossary.html` | 用語集 | 1.056 | 1.054 | 工事中 | × | - | - | - | - |
 | `good-self-destruction.html` | 良いの自滅 | 1.032 | = | 工事中 | × | 1.004・12-02（+28） | 1.004→1.013・12-14（+19） | - | - |
 | `gravity-well.html` | 重力の井戸とは | 1.054 | = | 工事中 | × | 1.053・12-25（+1） | 1.016→1.024・12-14（+30） | - | - |
 | `guide-charter.html` | 総務省の「プロジェクト憲章の作成」に接続する — 四つのワークから、このサイトのページへ | 1.001 | - | 工事中 | × | - | - | - | - |
@@ -154,7 +157,7 @@
 | `intrinsic-motivation-misreadings.html` | 内発的動機の誤解を、欠けの駆動で解く | 1.027 | 1.022 | 工事中 | × | 1.024・12-25（+3） | - | - | - |
 | `intrinsic-motivation.html` | 内発的動機とは | 1.065 | = | 工事中 | × | 1.064・12-23（+1） | 1.016→1.053・12-21（+12） | - | - |
 | `julia-potential-hs.html` | 起業家の進み方と、ジュリア集合の式 | 1.028 | = | 工事中 | × | 1.004・12-02（+24） | 1.004→1.027・12-21（+1） | - | - |
-| `julia-potential.html` | 起業家の漸化式と、ジュリア集合 | 1.211 | = | 工事中 | × | 1.177・12-14（+34） | - | - | - |
+| `julia-potential.html` | 起業家の漸化式と、ジュリア集合 | 1.212 | 1.211 | 工事中 | × | 1.177・12-14（+35） | - | - | - |
 | `julia-set.html` | ジュリア集合とは | 1.017 | 1.015 | 工事中 | × | 1.014・12-25（+3） | - | - | - |
 | `kaken-map.html` | 科研費の審査区分で測った、このサイトの範囲 | 1.028 | = | 工事中 | × | 1.027・12-25（+1） | - | - | - |
 | `knowledge-boundaries.html` | 知識の境目とは | 1.007 | = | 工事中 | × | - | - | - | - |
@@ -323,7 +326,7 @@
 | `ldd-physics-en.html` | Love-Driven Development: How far does it resemble physics in structure? | = | Updated over time (beta) | ○ | 12-16 |
 | `ldd-practice-en.html` | Love-Driven Development: Training and Practice | = | Under construction | × | - |
 | `ldd-unconscious-en.html` | Love-Driven Development: What is the unconscious? | = | Updated over time (beta) | ○ | 12-16 |
-| `ldd-viewpoints-en.html` | Love-Driven Development: Seen from five viewpoints | = | Updated over time (beta) | ○ | 12-16 |
+| `ldd-viewpoints-en.html` | Love-Driven Development: Seen from five viewpoints | ≠ | Updated over time (beta) | ○ | 12-16 |
 | `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | = | Updated over time (beta) | ○ | 12-14 |
 | `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | = | Updated over time (beta) | ○ | 12-16 |
 | `psyche-asis-en.html` | People Side of Current State Analysis: Five Views of the Mind | = | Updated over time (beta) | ○ | 12-22 |
