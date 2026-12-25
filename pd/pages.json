@@ -1552,6 +1552,9 @@
     "https://uminomae.github.io/project-design-theory/blog/posts/2026-12-24-one-stroke-42days.html",
     "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/decision-circle.html",
+    "https://uminomae.github.io/project-design-theory/reader/decision-guide.html",
+    "https://uminomae.github.io/project-design-theory/reader/decision-stopping.html",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
@@ -2528,6 +2531,7 @@
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/ks/signal-layers.html",
+    "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
     "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender.html",
     "https://uminomae.github.io/project-design-theory/reader/decision-circle.html",
     "https://uminomae.github.io/project-design-theory/reader/decision-making.html",
@@ -2604,6 +2608,7 @@
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/decision-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/decision-making.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
     "https://uminomae.github.io/project-design-theory/reader/effectuation.html",
     "https://uminomae.github.io/project-design-theory/reader/holding.html",
     "https://uminomae.github.io/project-design-theory/reader/method-conditions.html",
@@ -6314,7 +6319,7 @@
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.004",
+   "version": "1.005",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-words.html"
