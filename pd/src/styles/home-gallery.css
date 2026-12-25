@@ -270,7 +270,7 @@ body.is-scrolled #hero::before {
     pointer-events: none;
 }
 
-:is(.hero-gallery__art--circle, .hero-gallery__art--julia, .hero-gallery__art--debt)[data-preview-ready] > img {
+:is(.hero-gallery__art--circle, .hero-gallery__art--julia, .hero-gallery__art--debt, .hero-gallery__art--stage-words)[data-preview-ready] > img {
     opacity: 0;
 }
 

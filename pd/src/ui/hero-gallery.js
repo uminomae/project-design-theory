@@ -36,6 +36,7 @@ export function createHeroGallery(root) {
     const julia = root.querySelector('[data-gallery-julia]');
     const debt = root.querySelector('[data-gallery-debt]');
     const creation = root.querySelector('[data-gallery-creation]');
+    const stageWords = root.querySelector('[data-gallery-stage-words]');
     const pause = root.querySelector('[data-gallery-pause]');
     const previews = new Map();
     let index = 0;
@@ -68,6 +69,7 @@ export function createHeroGallery(root) {
     register(julia, async () => (await import('./hero-julia-preview.js')).createJuliaPreview);
     register(debt, async () => (await import('./hero-debt-preview.js')).createDebtPreview);
     register(creation, async () => (await import('./hero-creation-preview.js')).createCreationPreview);
+    register(stageWords, async () => (await import('./hero-stage-words-preview.js')).createStageWordsPreview);
 
     function isVisible() {
         return !scrollHidden && !introPending && onScreen && !document.hidden;
