@@ -2756,14 +2756,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/design-words.html",
    "path": "pd/reader/design-words.html",
-   "title": "デザインルールとかデザインパターンとか、どう使い分けるの？ | Project Design",
+   "title": "デザインルールとかデザインパターンとか、言葉をどう使い分けるの？ | Project Design",
    "lang": "ja",
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.003",
+   "version": "1.004",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html"

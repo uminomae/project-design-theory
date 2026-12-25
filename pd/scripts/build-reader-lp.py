@@ -900,7 +900,7 @@ PAGES = [
         "flow",
     ),
     (
-        # デザインルールとかデザインパターンとか、どう使い分けるの？（題は仮・工事中・noindex・2026-12-25）。
+        # デザインルールとかデザインパターンとか、言葉をどう使い分けるの？（工事中・noindex・2026-12-25）。
         # 表は design-words.json から <!--DESIGN-WORDS--> に差し込む。表（#dw-table）を、ほかのページから <!--DW:id--> の印の小窓で開く
         ROOT / "knowledge/research/design-words/READER-design-words.md",
         ROOT / "scripts/reader-design-words-template.html",

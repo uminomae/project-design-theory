@@ -452,7 +452,7 @@ export const TRANSLATIONS = {
     "shelfItem.projectPatternAdapter": "プロジェクトのデザインパターン：アダプター",
     "shelfItem.projectPatternFacade": "プロジェクトのデザインパターン：ファサード",
     "shelfItem.designRules": "プロジェクトデザインの方法のデザイン",
-    "shelfItem.designWords": "デザインルールとかデザインパターンとか、どう使い分けるの？",
+    "shelfItem.designWords": "デザインルールとかデザインパターンとか、言葉をどう使い分けるの？",
     "shelfItem.asisTobeLoops": "プロジェクトデザインフローの作り方",
     "shelfItem.projectGuides": "プロジェクトを設計する人のためのガイド",
     "shelfItem.guideEssence": "OMG の Essence に接続する",

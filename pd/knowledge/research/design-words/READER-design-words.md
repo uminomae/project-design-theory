@@ -1,6 +1,6 @@
-# デザインルールとかデザインパターンとか、どう使い分けるの？
+# デザインルールとかデザインパターンとか、言葉をどう使い分けるの？
 
-<!-- 工事中（2026-12-25）。reader/design-words.html に組み立てる（noindex）。題は仮。種類は目次（言葉を引くための一覧）。表と出典の正本は design-words.json で、ここには書かない（pd/scripts/design_words_markup.py が組む）。ほかのページは <!--DW…--> の印（JSON の _about）で、この表を小窓で呼ぶ。範囲は、プロジェクトデザインの方法を作るときに使う言葉に限る。 -->
+<!-- 工事中（2026-12-25）。reader/design-words.html に組み立てる（noindex）。種類は目次（言葉を引くための一覧）。表と出典の正本は design-words.json で、ここには書かない（pd/scripts/design_words_markup.py が組む）。ほかのページは <!--DW…--> の印（JSON の _about）で、この表を小窓で呼ぶ。範囲は、プロジェクトデザインの方法を作るときに使う言葉に限る。 -->
 
 <div class="reader-lead glow-card" id="dw-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が論文を調べ、デザインルール・デザインパターン・デザイン理論などの似た言葉について、もとの意味と、このサイトでどんなときに選ぶかを並べています。</p>
