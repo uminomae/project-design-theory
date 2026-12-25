@@ -203,8 +203,8 @@ pjdhiro は、元記事の中で、この二つの節をいちばん重要と見
 もう一つは、自分の誤りを受け容れる量です。概念ページ「AI の時代に、差になるスキルは何か」は、もっともらしい答えを作る量は AI が引き受け、何を確かめ、どこを問い、崩れたものを手放して組み直すかが、人に残るかもしれない、と書いています。鍵になりそうなのは、自分の誤りを見なかったことにせず受け容れる量だ、という仮説です。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/capacity-after-ai.html#鍵は受容か">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI の時代に、差になるスキルは何か：鍵は受容か</span><span class="reader-linkcard__sub">照らされた自分の誤りを受け容れる量が、人の差になるかもしれないという仮説。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/capacity-after-ai.html#鍵は受容か</span></span>
+<a class="reader-linkcard glow-link" href="../reader/capacity-after-ai.html#ここまでのまとめ">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI の時代に、差になるスキルは何か：ここまでのまとめ</span><span class="reader-linkcard__sub">照らされた自分の誤りを受け容れる量が、人の差になるかもしれないという仮説。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/capacity-after-ai.html#ここまでのまとめ</span></span>
 </a>
 </div>
 

@@ -632,7 +632,7 @@ export const TRANSLATIONS = {
       "「5段階モデル（場→波→縁→渦→束）で創作プロセスを設計して」",
     "howto.era.heading": "D. AI の時代に、このサイトをどう使うか",
     "howto.era.desc":
-      "AI で確かめる手間が下がると、確かめられないまま通ってきた正解めいたものが、照らされていくかもしれません。そのとき差になるのは、受け止める側の量かもしれません。読み物「<a href=\"./reader/capacity-after-ai.html\">AI の時代に、差になるスキルは何か</a>」に、その見立てと、このサイトが手伝えることを置いています。",
+      "AI で確かめる手間が下がると、確かめられないまま通ってきた正解めいたものが、照らされていくかもしれません。そのとき差になるのは、何を選ぶかを決める判断力と、自分の誤りを受け容れる力かもしれません。読み物「<a href=\"./reader/capacity-after-ai.html\">AI の時代に、差になるスキルは何か</a>」に、その見立てと、このサイトが手伝えることを置いています。",
     "howto.map.heading": "なぜ1つのURLで済むのか",
     "howto.map.desc":
       "四つの論を一つのrepoにまとめています（pd/・cs/・as/・ks/）。LLMがそれらを辿り、目的に合う知見を引き出します。",
@@ -1165,7 +1165,7 @@ export const TRANSLATIONS = {
       '"Design a creative process using the 5-stage model (Field → Wave → Edge → Vortex → Bundle)"',
     "howto.era.heading": "D. How to Use This Site in the AI Era",
     "howto.era.desc":
-      "As AI lowers the cost of checking, “correct-looking” answers that were never checked may come to light. What sets people apart then may be the capacity to receive rather than to produce. The reader “<a href=\"./reader/capacity-after-ai.html\">AI の時代に、差になるスキルは何か</a>” (in Japanese) sets out this view and what this site can help with.",
+      "As AI lowers the cost of checking, “correct-looking” answers that were never checked may come to light. What sets people apart then may be the judgment to decide what to choose, and the capacity to accept one’s own mistakes. The reader “<a href=\"./reader/capacity-after-ai.html\">AI の時代に、差になるスキルは何か</a>” (in Japanese) sets out this view and what this site can help with.",
     "howto.map.heading": "Why One URL Is Enough",
     "howto.map.desc":
       "The four theories live in one repo (pd/, cs/, as/, ks/). The LLM follows them to find knowledge that fits your purpose.",
