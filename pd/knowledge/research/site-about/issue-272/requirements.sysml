@@ -82,7 +82,8 @@ package ProjectDesignTheorySystem {
         frame concern use : UseConcern;
         requirement <'R1'> readablePages {
             doc /* 公開ページを、AI 用の md から作る読み物として置く。論を知らない読者も、
-                 * 概説から独立ページへ、出典から原典へ辿れるようにする */
+                 * 概説から独立ページへ、出典から原典へ辿れるようにする
+                 * （読書ガイドとしての働き。宣言はせず、形で示す） */
         }
         requirement <'R2'> highSchoolDigest {
             doc /* 高校生向けの解説を、公開ページから短くシンプルに書き直して置く */
