@@ -118,7 +118,7 @@ pjdhiro は、人の心について、こう見ています。
 
 <!--REF:心理学-->
 
-出典：Klein (1946) "Notes on some schizoid mechanisms", *International Journal of Psycho-Analysis* [27:99–110](https://pep-web.org/browse/document/IJP.027.0099A)（PEP-Web の記録・本文は有料。本文照合済。良い乳房と悪い乳房、愛と憎しみの分かれ目 p.99、分析から推し量った仮説だという断り p.99、満たされているときと満たされないとき・空想の中で分ける・良い面を大きくして迫害の恐れから守る p.101、理想化された対象へ逃げ込む p.103。読んだ写しは、上げた人と権利が確かめられないので、リンクを張りません）。
+出典：Klein (1946) "Notes on some schizoid mechanisms", *International Journal of Psycho-Analysis* [27:99–110](https://pep-web.org/browse/document/IJP.027.0099A)（PEP-Web の記録・本文は有料。本文照合済。良い乳房と悪い乳房、愛と憎しみの分かれ目 p.99、分析から推し量った仮説だという断り p.99、満たされているときと満たされないとき・空想の中で分ける・良い面を大きくして迫害の恐れから守る p.101、理想化された対象へ逃げ込む p.103。本文は、学会と著者の相続人の許可を得た再録〔*Journal of Psychotherapy Practice and Research* 5(2):160–179、1996。米国国立医学図書館の [PMC3330415](https://pmc.ncbi.nlm.nih.gov/articles/PMC3330415/)〕で、引いた所を確かめた。再録の頁は pp.164・168・169）。
 
 <!--REF:心理学-->
 

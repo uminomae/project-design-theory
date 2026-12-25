@@ -1194,7 +1194,7 @@
      "text": "今の答えの終わりに出た、人格の重さと型を、一枚に並べた表を見ます。精神分析の流れの研究者たちは、人格の病理を、重さの水準と、その上に現れる型に分けて並べてきました。次の表は、その一つです。"
     },
     {
-     "text": "同じ自己愛性が、三つの水準に挙がっています。同じ型が、軽くも重くも現れる、という並べ方です。表は、クラーキン、カリゴール、ソウィスロの 2020 年の論文の表（Table 1）をもとに、このページが縮めて訳したものです。表の並べ方は、カーンバーグの対象関係論のモデルから来ています。"
+     "text": "同じ自己愛性が、三つの水準に挙がっています。同じ型が、軽くも重くも現れる、という並べ方です。水準と型の並びは、クラーキン、カリゴール、ソウィスロの 2020 年の論文（Table 1）によります。様子の列は、論文を読んだ Claude が自分の文で書いた要約で、訳ではありません。並べ方は、カーンバーグの対象関係論のモデルから来ています。"
     }
    ]
   },
@@ -2568,18 +2568,32 @@
    "alt": "Love駆動開発：五つの視点で見る",
    "overview": [
     {
-     "text": "教育（学び手どうしが教え合い学び合うピア・ラーニング）・計算機科学（コンウェイの法則・ペアプログラミングとモブプログラミング）・哲学（プラグマティズム・純粋経験・実存主義・東洋の古典）・禅・数学（ジュリア集合の漸化式）の五つの視点から、Love駆動開発と呼びたいものの見方を見る。「Love駆動開発と呼びたいもの β」の第八部の五つの章を分けたページ。"
+     "label": "問い",
+     "text": "Love駆動開発は、目標や意欲がなぜ生まれるのかを、もう一段探そうとする見方です。この見方を、教育・計算機科学・哲学・禅・数学の側から見ると、どこが近く、どこが違って見えるのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "近さと違いは、どれも Claude の読みです。似ていることは、この見方の論拠にはなりません。 教育：学び合いの手法は、教える中身より先に、教室の関わり合いの形に手を入れています。 計算機科学：できあがるシステムは、それを作る人たちの意思の通い方を写す、と見られてきました。 哲学：知ることを行いから切り離さない流れや、知る私と知られる物を先に分けない流れがあります。流れごとに、違って見える所もあります。 禅：二つに分けて名前を付けても離れてはいない、という言葉が近く見えます。教えを整理して並べるところは、まだ書いていません。 数学：くり返しの式では、境目が、先に引かれずに現れます。違うのは、式の決まった数が、動く点から何も受け取らない所です。この見方では、場と渦は互いに関わり合います。"
+    },
+    {
+     "text": "このページは、次の読み物「Love駆動開発と呼びたいもの β」の第八部の章「教育の視点で見る」「計算機科学の視点で見る」「哲学の視点で見る」「禅の視点で見る」「数学の視点で見る」を、別のページに分けたものです。前後の文脈は、元のページで読めます。"
     }
    ],
-   "from": "description",
    "en": {
     "title": "Love-Driven Development: Seen from five viewpoints",
     "overview": [
      {
-      "text": "The view of what I want to call Love-Driven Development, seen from five viewpoints: education (peer learning), computer science (Conway's law, pair and mob programming), philosophy (pragmatism, pure experience, existentialism, the Eastern classics), Zen, and mathematics (the recurrence of the Julia set). Five chapters…"
+      "label": "Question",
+      "text": "Love-Driven Development is a view that tries to look one step further back for why goals and motivation arise. Seen from education, computer science, philosophy, Zen and mathematics, where does this view look close, and where does it look different?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The closeness and the differences are all Claude's readings. Looking alike does not count as grounds for this view. Education: methods of learning from one another work on the form of relations in the classroom before the content taught. Computer science: a finished system has been seen as copying how the people who make it communicate. Philosophy: there are currents that do not cut knowing off from doing, and currents that do not first divide the knower from the known. Each current also has places that look different. Zen: the words saying that two things, though divided and named, are not apart look close. Organizing the teachings and setting them side by side is not written yet. Mathematics: in a repeated formula, a boundary appears without being drawn first. The difference is that the fixed number in the formula receives nothing from the moving point. In this view, field and vortex affect each other."
+     },
+     {
+      "text": "This page is the chapters \"Seen from education\", \"Seen from computer science\", \"Seen from philosophy\", \"Seen from Zen\", \"Seen from mathematics\" of Part 8 of the reader below, \"What I Want to Call Love-Driven Development β\", moved to a separate page. The surrounding context can be read on the original page."
      }
-    ],
-    "from": "description"
+    ]
    }
   },
   "reader/leadership.html": {

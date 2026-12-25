@@ -5,6 +5,28 @@ status: chapters of Part 8 of the English Love-Driven Development page, moved wi
 date: 2026-12-13
 ---
 
+<div class="reader-lead glow-card" id="ldv-gist"><span class="reader-lead__label">In short</span>
+<p>This page looks at the view of Love-Driven Development from the side of five fields. Claude has put together pjdhiro's view and set it beside the original sources.</p>
+<p>Question: Seen from other fields, where does the view of Love-Driven Development look close, and where does it look different?</p>
+<p>Answer for now: From all five, what looks close is turning first to relations and the field, before the finished form. Differences are starting to show as well.</p>
+<p>Outline: The page goes through education, computer science, philosophy, Zen and mathematics, and in each chapter sets that field's ideas beside this view.</p>
+</div>
+
+<p class="reader-summary__title">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>Love-Driven Development is a view that tries to look one step further back for why goals and motivation arise. Seen from education, computer science, philosophy, Zen and mathematics, where does this view look close, and where does it look different?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>The closeness and the differences are all Claude's readings. Looking alike does not count as grounds for this view.</p>
+<ul>
+<li>Education: methods of learning from one another work on the form of relations in the classroom before the content taught.</li>
+<li>Computer science: a finished system has been seen as copying how the people who make it communicate.</li>
+<li>Philosophy: there are currents that do not cut knowing off from doing, and currents that do not first divide the knower from the known. Each current also has places that look different.</li>
+<li>Zen: the words saying that two things, though divided and named, are not apart look close. Organizing the teachings and setting them side by side is not written yet.</li>
+<li>Mathematics: in a repeated formula, a boundary appears without being drawn first. The difference is that the fixed number in the formula receives nothing from the moving point. In this view, field and vortex affect each other.</li>
+</ul>
+</div>
+
 This page is the chapters "Seen from education", "Seen from computer science", "Seen from philosophy", "Seen from Zen", "Seen from mathematics" of Part 8 of the reader below, "What I Want to Call Love-Driven Development β", moved to a separate page. The surrounding context can be read on the original page.
 
 <div class="reader-linkcards">

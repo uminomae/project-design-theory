@@ -114,7 +114,7 @@ Sources: Freud (1912) "Zur Dynamik der Übertragung", *Zentralblatt für Psychoa
 
 <!--REF:Psychology-->
 
-Sources: Klein (1946) "Notes on some schizoid mechanisms", *International Journal of Psycho-Analysis* [27:99–110](https://pep-web.org/browse/document/IJP.027.0099A) (PEP-Web record, paywalled; full text checked; the good breast and the bad breast, the dividing line between love and hate p.99, the note that these are hypotheses inferred from analysis p.99, gratification and frustration, splitting in phantasy, enlarging the good aspect to guard against persecutory fear p.101, flight to the idealized object p.103; the copy we read could not be checked for who uploaded it or its rights, so it is not linked (a scan on the Internet Archive)).
+Sources: Klein (1946) "Notes on some schizoid mechanisms", *International Journal of Psycho-Analysis* [27:99–110](https://pep-web.org/browse/document/IJP.027.0099A) (PEP-Web record, paywalled; full text checked; the good breast and the bad breast, the dividing line between love and hate p.99, the note that these are hypotheses inferred from analysis p.99, gratification and frustration, splitting in phantasy, enlarging the good aspect to guard against persecutory fear p.101, flight to the idealized object p.103; the cited passages were checked in a reprint made with the permission of the Institute of Psycho-Analysis and the author's heirs [*Journal of Psychotherapy Practice and Research* 5(2):160–179, 1996; [PMC3330415](https://pmc.ncbi.nlm.nih.gov/articles/PMC3330415/), U.S. National Library of Medicine], pp.164, 168, 169 of the reprint).
 
 <!--REF:Psychology-->
 
