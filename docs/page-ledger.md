@@ -178,7 +178,7 @@
 | `loss-first.html` | 何が失われないかを先に伝える | 1.008 | = | 工事中 | × | - | - | - | - |
 | `love-history.html` | Love とは | 1.059 | 1.057 | 工事中 | × | 1.056・12-25（+3） | - | - | - |
 | `man.html` | 数学の関数を、man の書き方で読む | 1.041 | = | 工事中 | × | 1.009・12-04（+32） | 1.009→1.037・12-21（+4） | - | - |
-| `management-drivers.html` | 経営学の考え方は、どこまで効くか | 1.038 | = | 工事中 | × | 1.012・12-04（+26） | 1.012→1.036・12-21（+2） | - | - |
+| `management-drivers.html` | 経営学の考え方は、どこまで効くか | 1.039 | 1.038 | 工事中 | × | 1.012・12-04（+27） | 1.012→1.036・12-21（+3） | - | - |
 | `material-checklist.html` | 教材としての評価チェックシート | 1.028 | = | 工事中 | × | 1.003・12-04（+25） | 1.003→1.025・12-21（+3） | - | - |
 | `meeting.html` | 会議とは | 1.008 | = | 工事中 | × | - | - | - | - |
 | `metacognition.html` | メタ認知とは | 1.049 | = | 随時更新中（ベータ版） | × | 1.010・12-03（+39） | 1.010→1.041・12-21（+8） | - | 11-22・1.004（+45） |
@@ -323,8 +323,8 @@
 | `ldd-concept-en.html` | Definition of Love-Driven Development — What it sees as the driving source, and what the name points to | ≠ | Under construction | × | - |
 | `ldd-creation-en.html` | Love-Driven Development: What shape does creation take? | = | Updated over time (beta) | ○ | 12-16 |
 | `ldd-development-en.html` | Love-Driven Development: How It Sees Development | = | Under construction | × | - |
-| `ldd-drivers-en.html` | Love-Driven Development: What Has Management Studies Seen as the Driving Source? | = | Under construction | × | - |
-| `ldd-input-en.html` | Love-Driven Development: Arranging the Input | = | Under construction | × | - |
+| `ldd-drivers-en.html` | Love-Driven Development: What Has Management Studies Seen as the Driving Source? | ≠ | Under construction | × | - |
+| `ldd-input-en.html` | Love-Driven Development: Arranging the Input | ≠ | Under construction | × | - |
 | `ldd-love-en.html` | Love-Driven Development: What I Want to Call Love | ≠ | Under construction | × | - |
 | `ldd-physics-en.html` | Love-Driven Development: How far does it resemble physics in structure? | = | Updated over time (beta) | ○ | 12-16 |
 | `ldd-practice-en.html` | Love-Driven Development: Training and Practice | = | Under construction | × | - |

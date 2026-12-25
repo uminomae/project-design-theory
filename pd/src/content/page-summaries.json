@@ -2785,7 +2785,26 @@
     {
      "text": "「Love駆動開発：経営学は、何を駆動源と見てきたか」では、代表的な考え方を、駆動源の違いで七行の表に並べました。このページでは、その考え方を一つずつ取り出して、よく効く場面と、どの場面でも効く正解として広げたときに起きやすい取り違えを、短い表で見ます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "How Far Do the Ideas of Management Studies Work?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "In what situations does each of the representative ways of thinking in management studies work well, and what is easily misread when it is spread as the right answer that works in every situation?"
+     },
+     {
+      "label": "Current answer",
+      "text": "This page's assessment is that each of the 21 ways of thinking lined up in the seven divisions works in situations that suit it. When one way of thinking is treated as the right answer that works in every situation, misreadings arise in the situations where it does not work. For example, shareholder value maximization works when decisions about gathering and allocating resources are made with a single yardstick; when it is spread, and the profit figures are taken to reflect all of a company's workings, things that do not easily show up in numbers, such as trust and motivation, drop out of the decision."
+     },
+     {
+      "text": "The ideas of management studies work well in situations that suit them. When one way of thinking is treated as the right answer that works in every situation, misreadings arise in the situations where it does not work."
+     },
+     {
+      "text": "\"Love-Driven Development: What Has Management Studies Seen as the Driving Source?\" lined up representative ways of thinking in a table of seven rows, by the difference in driving source. This page takes those ways of thinking out one at a time and looks, in short tables, at the situations where each works well and at the misreadings likely to arise when it is spread as the right answer that works in every situation."
+     }
+    ]
+   }
   },
   "reader/material-checklist.html": {
    "title": "教材としての評価チェックシート",

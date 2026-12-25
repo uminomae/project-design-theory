@@ -88,7 +88,7 @@ When people look only at the part they touched and think the whole elephant is t
 
 In the entrepreneur's mind, vision, desire and instinct all surely work as driving sources. The careers of Kotler and Ikujiro Nonaka, who kept updating their theories for decades, also seem to show their center of gravity shifting toward people's feelings and values. The management books pjdhiro has read are listed, with the editions read and pjdhiro's impressions, on the separate page "[Management studies that influenced me](influences-management.html)" (in Japanese; under construction).
 
-A table that looks at each way of thinking in the table, by the situations where it works well and the misreadings likely when it is spread as the right answer, is in [How far do the ideas of management studies work?](management-drivers.html) (in Japanese).
+A table that looks at each way of thinking in the table, by the situations where it works well and the misreadings likely when it is spread as the right answer, is in [How far do the ideas of management studies work?](management-drivers-en.html).
 
 </details>
 

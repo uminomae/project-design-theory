@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 management-drivers-en.html（Claude の訳・2026-12-25・工事中）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="robots" content="noindex">
     <title>経営学の考え方は、どこまで効くか | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/management-drivers.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/management-drivers.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/management-drivers-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="経営学の代表的な考え方（株主価値の最大化・競争戦略・破壊的イノベーション・マーケティング・ステークホルダー理論・環境学派・資源ベース理論・目標管理と OKR・科学的管理法とリーン生産・リーン・スタートアップ・リアル・オプション・創発戦略・企業倫理と CSR・組織文化・知識創造理論・パーパス経営・デザイン思考・動機づけ理論・合理的選択・アントレプレナー学派・エフェクチュエーション）を、駆動源の違いで七つに分け、一つずつ、よく効く場面・正解として広げたときに起きやすい取り違えを表で見る（出どころと考え方の欄は、一部を除いて工事中）。一つの考え方をどの場面でも効く正解として扱うと、効かない場面で取り違えが起きる。">
     <meta property="og:title" content="経営学の考え方は、どこまで効くか">
@@ -86,6 +89,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="management-drivers.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="management-drivers-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

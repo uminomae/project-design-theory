@@ -419,6 +419,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 経営学の考え方は、どこまで効くかの英語版（2026-12-25・Claude の訳・工事中）
+        ROOT / "knowledge/research/management-drivers/READER-management-drivers-en.md",
+        ROOT / "scripts/reader-management-drivers-en-template.html",
+        ROOT / "reader/management-drivers-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/mintzberg-schools/READER-mintzberg-schools.md",
         ROOT / "scripts/reader-mintzberg-schools-template.html",
         ROOT / "reader/mintzberg-schools.html",

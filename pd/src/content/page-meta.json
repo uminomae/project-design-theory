@@ -447,6 +447,9 @@
   "reader/man.html": [
    "interface"
   ],
+  "reader/management-drivers-en.html": [
+   "tests"
+  ],
   "reader/management-drivers.html": [
    "tests"
   ],
