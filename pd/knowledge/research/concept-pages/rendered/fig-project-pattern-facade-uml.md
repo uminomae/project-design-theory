@@ -3,10 +3,10 @@
 - 図の種類：UML のクラスの箱の中に、操作を順に行う流れ（アクティビティ図）を描いたもの
 - ページの種類（ナレッジタイプ）：やり方（proc）
 - クラス：「ファサード」
-- 操作：「1. 囲む」「2. つなぐ」「3. 名付ける」「4. くり返す」「5. 持ち上げる」
+- 操作：「1. 指し示す」「2. つなぐ」「3. 名付ける」「4. くり返す」「5. 持ち上げる」
 - クラスを形にするページ：このページ（概念ページは無い）
 - 行う人：「プロジェクトをデザインする人」
-- 順に渡すもの：「丸の集まり」→「線の図」→「名前の付いた線」→「描き直した図」→「入口のツリー」。一巡：使った人が迷うたびに、一巡する
+- 順に渡すもの：「丸の付いた言葉」→「線の図」→「名前の付いた線」→「描き直した図」→「入口のツリー」。一巡：使った人が迷うたびに、一巡する
 - 脇に置くもの：「横の線」（消さずにリンクで残す）
 - 読み取り元：operations の印と、章・表
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -16,7 +16,7 @@
 <p class="fig-title"><b>ファサードを使うときの図</b> <a class="info-i" href="#fig-project-pattern-facade-uml-props" aria-label="ファサードを使うときの図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-project-pattern-facade-uml" data-zoom data-zoom-title="ファサードを使うときの図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 610" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="行う人は、プロジェクトをデザインする人。ファサードのクラスの箱の中に、五つの操作を順に行う流れを描いた図。囲むと、丸の集まりが次へ渡る。つなぐと、線の図が渡る。名付けると、名前の付いた線が渡る。くり返すと、描き直した図が渡る。持ち上げると、入口のツリーになり、横の線は消さずにリンクで残す。使った人が迷うたびに、一巡する。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 610" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="行う人は、プロジェクトをデザインする人。ファサードのクラスの箱の中に、五つの操作を順に行う流れを描いた図。指し示すと、丸の付いた言葉が次へ渡る。つなぐと、線の図が渡る。名付けると、名前の付いた線が渡る。くり返すと、描き直した図が渡る。持ち上げると、入口のツリーになり、横の線は消さずにリンクで残す。使った人が迷うたびに、一巡する。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <g transform="translate(0 130)">
 <rect x="20" y="16" width="1460" height="448" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -27,12 +27,13 @@
 <path d="M115.0,236 L132.0,219 L149.0,236 L132.0,253 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
 <path d="M149.0,236 H173.0 M164.0,230 L173.0,236 L164.0,242" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="175.0" y="190.0" width="108.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
-<text x="229.0" y="230.5" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. 囲む()</text>
-<text x="229.0" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 3</text>
+<text x="229.0" y="219.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">1.</text>
+<text x="229.0" y="241.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">指し示す()</text>
+<text x="229.0" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 4</text>
 <path d="M283.0,236 H307.0 M298.0,230 L307.0,236 L298.0,242" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="309.0" y="204.0" width="70.2" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
-<text x="344.1" y="230.8" font-size="18" text-anchor="middle" fill="#0f172a">丸の集</text>
-<text x="344.1" y="254.2" font-size="18" text-anchor="middle" fill="#0f172a">まり</text>
+<text x="344.1" y="232.2" font-size="13" text-anchor="middle" fill="#0f172a">丸の付い</text>
+<text x="344.1" y="249.1" font-size="13" text-anchor="middle" fill="#0f172a">た言葉</text>
 <path d="M379.2,236 H403.2 M394.2,230 L403.2,236 L394.2,242" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="405.2" y="190.0" width="108.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
 <text x="459.2" y="229.4" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">2. つなぐ()</text>

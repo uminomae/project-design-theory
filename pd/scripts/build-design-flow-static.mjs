@@ -184,7 +184,7 @@ function writeOgp(name, set, { center = 600, side = '' } = {}) {
 }
 if (process.argv.includes('--ogp')) writeOgp('design-flow', data);
 if (process.argv.includes('--ogp-make')) {
-    const words = ['囲む', 'つなぐ', '名付ける'];
+    const words = ['指し示す', 'つなぐ', '名付ける'];
     const side = words.map((word, i) => `<text x="120" y="${195 + i * 155}" font-size="104" font-weight="600" fill="#b04050">${word}</text>`).join('');
     writeOgp('design-flow-make', make, { center: 890, side });
 }

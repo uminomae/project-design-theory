@@ -19,7 +19,7 @@
 </a>
 <a class="uml-link" href="#できるための条件" aria-label="性質「できるための条件」の章へ"><title>性質「できるための条件」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="297" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">できるための条件 = くくるには、それが何か。つなぐには、</text>
+<text class="uml-link__name" x="558.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">できるための条件 = 指し示すには、それが何か。つなぐには、</text>
 <text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">二つの細かな理解</text>
 </a>
 <a class="uml-link" href="project-pattern-adapter.html" aria-label="アダプターのページへ"><title>アダプターのページへ</title>
@@ -34,8 +34,8 @@
 <text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">ファサード</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="128.0" font-size="13" text-anchor="start" fill="#334155">囲む・つなぐ・名付けるをくり返す、</text>
-<text x="238" y="143.0" font-size="13" text-anchor="start" fill="#334155">手順のほう</text>
+<text x="238" y="128.0" font-size="13" text-anchor="start" fill="#334155">指し示す・つなぐ・名付けるをくり返</text>
+<text x="238" y="143.0" font-size="13" text-anchor="start" fill="#334155">す、手順のほう</text>
 <polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="241.0" font-size="14" text-anchor="middle" fill="#0f172a">フローで、フローを直すこと</text>
