@@ -1,14 +1,14 @@
 <div class="tablefit ks-stack">
 
-| 段階 | 根拠にした原典の記述 | 「理解負債」の語の受け取られ方（推測） |
+| 段階 | 根拠にした原典の記述（番号と見出し） | 「理解負債」の語の受け取られ方（推測） |
 |---|---|---|
-| 自己保護 | 規則や正しさ：規則は知っているが、おもに目先の得のためか、罰を避けるために守る（p.25） | 理解負債の語は、罰を避けるために聞いておく注意として受け取られ、自分の得に関わるときだけ気にかけるものになるのかもしれない |
-| 順応 | 規則や正しさ：規則を自分の内に取り込み始め、問わずに従う。正しいか間違いかの二つに分ける（p.32）。自分で始める自由より、はっきりした指示や助言や導きを好む（p.34） | 「理解しないまま使ってはいけない」という決まりとして、正しいか間違いかで受け取られ、どうすればよいかの指示を待つのかもしれない |
-| 専門家 | 規則や正しさ：自分のやり方を唯一の正しいやり方と見て、手順を完璧にしようとする（pp.37–38） | 手順（読み直し・試験・文書）を完璧にすれば無くせる欠陥として、自分のやり方の正しさで測る語に受け取られるのかもしれない |
-| 達成者 | 統制と不確かさ：人が統制できる度合いを、高く見積もりやすい（p.48） | 測って統制できる指標や危険として受け取られ、どこまで管理できるかを高く見積もるのかもしれない |
-| 多元 | 規則や正しさ：どの見方も等しく、確かに評価できる場所は無いと見る（p.53） | 誰の理解を基準にするかで変わる語として受け取られ、何を負債と呼ぶかを決めにくいものになるのかもしれない |
-| 戦略家 | 統制と不確かさ：達成者に比べ、自分が統制できることの限界を、ずっとよく知っている（p.64）。逆説と解けない問いを、状況の見積もりの一部として抱える（p.71） | 統制しきれない限りと、無くしきれない逆説を含んだ見方として受け取られ、どの差を抱え、どの差を返すかを見極める道具になるのかもしれない |
-| 構成への気づき（Construct-aware／Ego-aware） | 統制と不確かさ：確かだと思えたことをすべて問い直す、行き渡った分からなさ（p.76） | 理解の量を測って差を言えるという、語の前提そのものも問い直す対象として受け取られるのかもしれない |
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-rules">11 目先の得か罰を避けるために守る</a>（p.25）</li></ul> | 理解負債の語は、罰を避けるために聞いておく注意として受け取られ、自分の得に関わるときだけ気にかけるものになるのかもしれない |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-rules">15 規則を問わずに従う</a>（p.32）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-instr">18 はっきりした指示を好む</a>（p.34）</li></ul> | 「理解しないまま使ってはいけない」という決まりとして、正しいか間違いかで受け取られ、どうすればよいかの指示を待つのかもしれない |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">14 唯一の正しいやり方</a>（pp.37–38）</li></ul> | 手順（読み直し・試験・文書）を完璧にすれば無くせる欠陥として、自分のやり方の正しさで測る語に受け取られるのかもしれない |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control">20 統制できる度合いを高く見る</a>（p.48）</li></ul> | 測って統制できる指標や危険として受け取られ、どこまで管理できるかを高く見積もるのかもしれない |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules">15 どの見方も等しい</a>（p.53）</li></ul> | 誰の理解を基準にするかで変わる語として受け取られ、何を負債と呼ぶかを決めにくいものになるのかもしれない |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">23 統制できることの限界</a>（p.64）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-paradox">25 逆説と解けない問いを抱える</a>（p.71）</li></ul> | 統制しきれない限りと、無くしきれない逆説を含んだ見方として受け取られ、どの差を抱え、どの差を返すかを見極める道具になるのかもしれない |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-uncert">16 行き渡った分からなさ</a>（p.76）</li></ul> | 理解の量を測って差を言えるという、語の前提そのものも問い直す対象として受け取られるのかもしれない |
 
 </div>
 

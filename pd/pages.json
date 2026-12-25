@@ -6321,7 +6321,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.056",
+   "version": "1.057",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -7047,7 +7047,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.287",
+   "version": "1.288",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
@@ -8800,7 +8800,7 @@
    "authorship": "claude-request",
    "ditaType": "pdCatalog",
    "status": "beta",
-   "version": "1.008",
+   "version": "1.009",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",

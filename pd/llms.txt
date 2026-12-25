@@ -108,7 +108,7 @@ Public explainer pages, written to be uniquely readable by LLMs without external
 
 ### クック＝グロイターの段階の記述
 - URL: https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html
-- One-line: A numbered list of selected descriptions that the adult-development researcher Cook-Greuter (2013) wrote for each stage of ego development, arranged by stage (from Impulsive to Unitive) and by facet (self and others, feelings, time horizon, rules and rightness, control and uncertainty, anxiety, fear, defense, organizations). The grounds of the site's table of words for states of mind point to descriptions by these numbers.
+- One-line: Short summaries in Claude’s own words of each stage of ego development, with a numbered guide to the pages where the adult-development researcher Cook-Greuter (2013) describes it (headings and page numbers only; no text or translation of the paper), arranged by stage (from Impulsive to Unitive) and by facet (self and others, feelings, time horizon, rules and rightness, control and uncertainty, anxiety, fear, defense, organizations). The grounds of the site's table of words for states of mind point to this guide by these numbers.
 - Status: updated over time (beta). Written by Claude; pjdhiro's views are quoted and marked.
 
 ### 人間関係のスキルとは

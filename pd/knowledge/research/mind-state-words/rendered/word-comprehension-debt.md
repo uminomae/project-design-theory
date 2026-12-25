@@ -1,14 +1,14 @@
 <div class="tablefit ks-stack">
 
-| 段階 | 根拠にした原典の記述 | 負債の受け取られ方（推測） |
+| 段階 | 根拠にした原典の記述（番号と見出し） | 負債の受け取られ方（推測） |
 |---|---|---|
-| 自己保護 | 不安・おそれ：滅ぼされること、隷属させられること（p.27） | <ul class="cell-list"><li>借りることは、相手に握られることとして感じられるのかもしれない</li><li>借りるなら、目の前で得るための手立てとして</li></ul> |
-| 順応 | 不安・おそれ：属せないこと、追い出されること。大事な人に認められないこと、見捨てられること。自分の集団から拒まれること（p.34） | 返さないことが、仲間から外れることとして、まず負の面で受け取られるのかもしれない |
-| 専門家 | 不安・おそれ：見つけたばかりの、自分の特別さを失うこと。人の見方に開くと、いまの確かさと強い自分の感じを失うこと（p.40） | 負債は、自分の腕の正しさに付いた傷として、直すべき誤りに見えるのかもしれない |
-| 達成者 | 不安・おそれ：（抑うつ）目標や理想を果たせなかったこと、果たせる感じを失ったことへの罪悪感。統制と自律を失うことへの、深く続くおそれ（p.50） | <ul class="cell-list"><li>目標に届くための梃子として、正の面が先に見えるのかもしれない</li><li>同時に、統制を失うおそれから、返す計画で縛ろうとするのかもしれない</li></ul> |
-| 多元 | 不安・おそれ：（抑うつ）世の求めで、達成者の競争へ吸い戻されるおそれ（p.58） | 誰が負い、誰が払うのかという関係として、借りる側と貸す側の両方から見えるのかもしれない |
-| 戦略家 | 不安・おそれ：自分の可能性を果たせないこと。正義や寛容のように、何より大切にしている普遍的な原理に沿って生きられないこと、それをおろそかにすること。勇気を失うこと（p.72） | 返す面と進む面を両方持ったまま、どの負債をどれだけ負うかを選ぶ形として見えるのかもしれない |
-| 構成への気づき（Construct-aware／Ego-aware） | 先の時間：目的や直線の時間や自我まで、人が作った構成物だと気づく（p.73）。不安・おそれ：その複雑さのまま理解し、経験に寄り添ってくれる人は、ほとんどいないのではないか、ということ。そして、そうおそれる自分は思い上がっているのではないか、ということ（p.85） | 負債という語そのものを、借金のたとえから名が渡ってきた、人が作った言葉として見るのかもしれない |
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-main">13 滅ぼされる・隷属させられる</a>（p.27）</li></ul> | <ul class="cell-list"><li>借りることは、相手に握られることとして感じられるのかもしれない</li><li>借りるなら、目の前で得るための手立てとして</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-main">21 属せない・追い出される</a>（p.34）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-main-2">22 大事な人に認められない</a>（p.34）</li></ul> | 返さないことが、仲間から外れることとして、まず負の面で受け取られるのかもしれない |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main">18 自分の特別さを失う</a>（p.40）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main-3">20 確かさを失う</a>（p.40）</li></ul> | 負債は、自分の腕の正しさに付いた傷として、直すべき誤りに見えるのかもしれない |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-dep">23 理想を果たせなかった罪悪感</a>（p.50）</li></ul> | <ul class="cell-list"><li>目標に届くための梃子として、正の面が先に見えるのかもしれない</li><li>同時に、統制を失うおそれから、返す計画で縛ろうとするのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-dep-a">22 達成者の競争へ吸い戻される</a>（p.58）</li></ul> | 誰が負い、誰が払うのかという関係として、借りる側と貸す側の両方から見えるのかもしれない |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main">28 可能性を果たせない</a>（p.72）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main-3">30 普遍的な原理に沿って生きられない</a>（p.72）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main-4">31 勇気を失う</a>（p.72）</li></ul> | 返す面と進む面を両方持ったまま、どの負債をどれだけ負うかを選ぶ形として見えるのかもしれない |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a>（p.73）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-main">21 理解してくれる人はいない</a>（p.85）</li></ul> | 負債という語そのものを、借金のたとえから名が渡ってきた、人が作った言葉として見るのかもしれない |
 
 </div>
 

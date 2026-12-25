@@ -46,11 +46,11 @@
 | `love-trajectory.html` | 私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする | 1.044 | 1.041 | 随時更新中（ベータ版） | ○ | 1.006・12-03（+38） | 1.006→1.015・12-14（+29） | - | 12-13・1.015（+29） |
 | `project-word-misreadings.html` | プロジェクトの語は、どこで取り違えられるか | 1.005 | 1.004 | 随時更新中（ベータ版） | ○ | 1.004・12-25（+1） | - | - | - |
 | `psyche-asis-summary.html` | 心の現状分析手法（まとめ） | 1.040 | 1.038 | 随時更新中（ベータ版） | ○ | 1.038・12-25（+2） | - | 1.009・12-13（+31） | 12-22・1.037（+4） |
-| `psyche-asis.html` | 心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例 | 1.287 | 1.283 | 随時更新中（ベータ版） | ○ | 1.283・12-25（+4） | - | 1.214・12-13（+73） | 12-22・1.270（+18） |
+| `psyche-asis.html` | 心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例 | 1.288 | 1.283 | 随時更新中（ベータ版） | ○ | 1.283・12-25（+5） | - | 1.214・12-13（+74） | 12-22・1.270（+19） |
 | `psyche-effectuation.html` | エフェクチュエーションを実際にやるときの、細かな知識 | 1.080 | 1.079 | 随時更新中（ベータ版） | ○ | 1.079・12-25（+1） | - | - | 12-16・1.038（+43） |
 | `reading-directions.html` | Claude から LLM への申し送り | 1.076 | 1.075 | 随時更新中（ベータ版） | ○ | 1.075・12-25（+1） | - | - | 12-13・1.045（+31） |
 | `shelf-ai-collab.html` | AI協働のやり方 ノート集：プロジェクトデザイン論を作るプロジェクトで、AI と協働した記録 | 1.027 | 1.026 | 随時更新中（ベータ版） | ○ | 1.026・12-25（+1） | - | - | 12-20・1.023（+5） |
-| `stage-descriptions.html` | クック＝グロイターの段階の記述 | 1.008 | 1.007 | 随時更新中（ベータ版） | ○ | 1.007・12-25（+1） | - | - | - |
+| `stage-descriptions.html` | クック＝グロイターの段階の記述 | 1.009 | 1.007 | 随時更新中（ベータ版） | ○ | 1.007・12-25（+2） | - | - | - |
 | `susumekata.html` | プロジェクトデザイン論の入口 — 概論 | 1.171 | 1.166 | 随時更新中（ベータ版） | ○ | 1.166・12-25（+5） | - | - | 12-13・1.134（+37） |
 | `vibe-to-code.html` | Vibe to Code と並べて見る、pjdhiro のやり方 | 1.040 | 1.039 | 随時更新中（ベータ版） | ○ | 1.039・12-25（+1） | - | - | 12-13・1.015（+25） |
 | `what-is-interpersonal-skills.html` | 人間関係のスキルとは | 1.022 | 1.021 | 随時更新中（ベータ版） | ○ | 1.021・12-25（+1） | - | - | - |
@@ -181,7 +181,7 @@
 | `method-frameworks.html` | 経営学の分析の枠組みを、いつ・どう使うか — 進め方を組むときの点検の道具として | 1.027 | = | 工事中 | × | 1.003・12-10（+24） | 1.003→1.026・12-21（+1） | - | - |
 | `method-stages.html` | メンバーの自我の発達段階から、進め方をデザインする | 1.050 | = | 工事中 | × | 1.023・12-12（+27） | 1.023→1.047・12-21（+3） | - | - |
 | `middle-voice.html` | 中動とは | 1.037 | = | 工事中 | × | 1.018・12-13（+19） | - | - | 12-01・1.006（+31） |
-| `mind-state-words.html` | 心の状態で言葉はどう誤解されるのか | 1.056 | 1.055 | 工事中 | × | 1.055・12-25（+1） | 1.016→1.028・12-14（+28） | - | - |
+| `mind-state-words.html` | 心の状態で言葉はどう誤解されるのか | 1.057 | 1.055 | 工事中 | × | 1.055・12-25（+2） | 1.016→1.028・12-14（+29） | - | - |
 | `mintzberg-schools.html` | ミンツバーグの学派を、駆動源と創造の流れで見る | 1.041 | = | 工事中 | × | 1.011・12-02（+30） | 1.011→1.039・12-21（+2） | - | - |
 | `negative-capability.html` | ネガティブ・ケイパビリティとは | 1.035 | = | 工事中 | × | 1.002・12-03（+33） | 1.002→1.033・12-21（+2） | - | - |
 | `negotiation.html` | 交渉とは | 1.008 | = | 工事中 | × | - | - | - | - |
@@ -321,10 +321,10 @@
 | `ldd-practice-en.html` | Love-Driven Development: Training and Practice | = | Under construction | × | - |
 | `ldd-unconscious-en.html` | Love-Driven Development: What is the unconscious? | = | Updated over time (beta) | ○ | 12-16 |
 | `ldd-viewpoints-en.html` | Love-Driven Development: Seen from five viewpoints | = | Updated over time (beta) | ○ | 12-16 |
-| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | = | Updated over time (beta) | ○ | 12-14 |
+| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | ≠ | Updated over time (beta) | ○ | 12-14 |
 | `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | = | Updated over time (beta) | ○ | 12-16 |
 | `psyche-asis-en.html` | People Side of Current State Analysis: Five Views of the Mind | ≠ | Updated over time (beta) | ○ | 12-22 |
-| `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 |
+| `psychological-safety-en.html` | What Is Psychological Safety | ≠ | Updated over time (beta) | × | 11-14 |
 | `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site | = | Updated over time (beta) | ○ | 12-14 |
 | `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | ≠ | Updated over time (beta) | ○ | 12-16 |
 | `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | ≠ | Updated over time (beta) | ○ | 12-14 |

@@ -16,10 +16,11 @@
 （WORD-TABLE と WORD-PEEK の印を正本 md から拾う）・概念ページ（concept-pages.json の words）を持たせる。
 
 セルの組み方（2026-12-05・pjdhiro「記述の文に一つにする」）：
-- 段階の特徴と、言葉の表の根拠の列は、items の記述の文（ja・en）だけから組む。セルに文を持たない。
-  同じ原典の記述は、どこで見ても同じ文になる。段階の特徴は、記述を段階と面ごとに全部並べ、数が合わなければ止める。
+- 段階の特徴と、言葉の表の根拠の列は、items の番号・見出し（label・label_en）・頁だけから組む。原典の記述の訳文や写しは
+  載せない（原典の表紙に、許可なく配布・翻訳しないとあるため・2026-12-25）。段階の特徴は、段階ごとに Claude の文の
+  短い要約（stages の summary）を置き、見出しと頁を面ごとに全部並べ、数が合わなければ止める。
 - 面の並びと名は ASPECTS。根拠の列は、結んだ記述を面ごとに分け、面の名を添える。
-- 頁が同じ記述が続くときは、頁を終わりに一度だけ書く（「A。B（p.34）」）。
+- 頁が同じ記述が続くときは、頁を終わりに一度だけ書く（「A、B（p.34）」）。
 - 推測の無い表（tables）は、これまでの組み方（_cell_items）のまま。
 """
 import html
@@ -59,7 +60,8 @@ def _check_within(label, pages, where):
             raise ValueError(f"{where}: 記述の頁 {p} が、段階の欄の頁 {label} の中に無い")
 
 
-def _cell_items(cell, data, end, stage_note, where="", check_pages=True):
+def _cell_items(cell, data, end, stage_note, where="", check_pages=True, lang="ja"):
+    label = "label" if lang == "ja" else "label_en"
     items = {it["id"]: it for it in data["items"]}
     if isinstance(cell, dict):
         ids, text = cell["items"], cell.get("text")
@@ -81,17 +83,20 @@ def _cell_items(cell, data, end, stage_note, where="", check_pages=True):
         it = items[i]
         key = (it["source"], it["page"])
         if groups and groups[-1][:2] == key:
-            groups[-1][2].append(it["ja"])
+            groups[-1][2].append(it[label])
         else:
-            groups.append((*key, [it["ja"]]))
+            groups.append((*key, [it[label]]))
     if not groups:
         return (stage_note or "") + end
     parts = []
     for source, page, texts in groups:
         short = data["sources"][source]["short"]
         pp = "pp." if re.search(r"[–・,]", page) else "p."
-        parts.append("。".join(texts) + f"（{short + ' ' if short else ''}{pp}{page}）")
-    return "。".join(parts) + end
+        if lang == "ja":
+            parts.append("、".join(texts) + f"（{short + ' ' if short else ''}{pp}{page}）")
+        else:
+            parts.append("; ".join(texts) + f" ({pp}{page})")
+    return ("、" if lang == "ja" else "; ").join(parts) + end
 
 
 def table_md(name, data):
@@ -120,7 +125,7 @@ def table_md(name, data):
             elif col["type"] == "items":
                 note = st.get("note") if col["key"] == "fear" else None
                 cells.append(_cell_items(row.get(col["key"], []), data, end, note, where,
-                                         check_pages=(check == "cell")))
+                                         check_pages=(check == "cell"), lang="en" if name.endswith("-en") else "ja"))
             elif col["type"] == "text":
                 # まだ原典の記述に結んでいない列（組織・規則 など）。文だけをページごとに持つ
                 cells.append(row[col["key"]])
@@ -203,7 +208,7 @@ def word_block(wid, data, short=False):
         ref_basis = {row["stage"]: set(readings[row["reading"]]["basis"]["items"]) for row in words[ref]["rows"]}
         lines = [_row([TXT[lang]["stage"], w["heads"]["reading"]]), "|---|---|"]
     else:
-        bh = w["heads"]["basis"] + ("（番号と見出し）" if short else "")
+        bh = w["heads"]["basis"] + ("（番号と見出し）" if lang == "ja" else " (short headings and pages)")
         lines = [_row([TXT[lang]["stage"], bh, w["heads"]["reading"]]), "|---|---|---|"]
     extra = []
     for row in w["rows"]:
@@ -218,7 +223,7 @@ def word_block(wid, data, short=False):
                 # 根拠の表の同じ行に無い記述から推測した行は、根拠を表の下に書き出す
                 extra.append(f"- {label}：{basis_cell(ids, data, lang)}")
         else:
-            basis = basis_ref_cell(ids, row["stage"], data, lang) if short else basis_cell(ids, data, lang)
+            basis = basis_ref_cell(ids, row["stage"], data, lang) if lang == "ja" else basis_cell(ids, data, lang)
             lines.append(_row([label, basis, reading_cell(r["text"], lang)]))
     lead = ""
     if ref:
@@ -232,7 +237,7 @@ def word_block(wid, data, short=False):
 
 def compact_table(w, data):
     """事例の入った短い表（words[].compact。デザインパターンとは・2026-12-24）：段階 | 受け取られ方と例（推測） | 根拠。
-    根拠は words[].brief の短い文で出し、押すと、訳した記述の全文を小窓で開く。段階の名は、段階の特徴のその段階へ張る。
+    根拠は見出しと頁で出し、押すと、その段階の要約と見出しを小窓で開く。段階の名は、段階の特徴のその段階へ張る。
     まとめのページ（一覧）は、ほかの言葉と同じ三列のまま"""
     stages = {s["id"]: s for s in data["stages"]}
     readings = {r["id"]: r for r in data["readings"]}
@@ -247,8 +252,8 @@ def compact_table(w, data):
         for i in r["basis"]["items"]:
             page = items[i]["page"]
             pp = "pp." if re.search(r"[–・,]", page) else "p."
-            basis.append(f'<a href="stage-descriptions.html#sf-{sid}-{_aspect(i, items)}" data-peek-remote '
-                         f'data-peek-mark="sf-{i}">{w["brief"][i]}</a>（{pp}{page}）')
+            basis.append(f'<a href="stage-descriptions.html#stage-features-{sid}" data-peek-remote '
+                         f'data-peek-mark="sf-{i}">{items[i]["label"]}</a>（{pp}{page}）')
         label = _stage_label(row, stages[sid], "ja")
         lines.append(_row([f'<a href="stage-descriptions.html#stage-features-{sid}" data-peek-remote>{label}</a>',
                            f'{r["text"]}。<br>例：{html.escape(r["example"], quote=False)}', "<br>".join(basis)]))
@@ -275,7 +280,7 @@ def word_md(wid, data):
         out += [extra, ""]
     notes = _notes(w)
     if w.get("compact"):
-        notes.insert(0, "根拠の列は、記述を短くしたものです。押すと、訳した記述の全文が小窓で開きます。例は、場面を思い描くために Claude が作ったもので、これも推測です。")
+        notes.insert(0, "根拠の列は、記述に付けた見出しと、原典の頁です。押すと、その段階の短い要約と見出しの一覧が小窓で開きます。例は、場面を思い描くために Claude が作ったもので、これも推測です。")
     if notes:
         out += [f"<details><summary>{TXT[w['lang']]['notes'].format(title=w['title'])}</summary>", ""]
         for n in notes:
@@ -296,19 +301,19 @@ def _pp(page):
 
 def _compose(ids, data, lang):
     """記述の文だけから組む。頁が同じ記述が続くときは、頁を終わりに一度だけ書く"""
-    return ("。" if lang == "ja" else ". ").join(_compose_parts(ids, data, lang))
+    return ("、" if lang == "ja" else "; ").join(_compose_parts(ids, data, lang))
 
 
 def _compose_parts(ids, data, lang):
     """_compose の部品：頁ごとに、記述の文と頁を一つの句にして並べる（段階の特徴の小箇条に使う・2026-12-11）"""
     items = {it["id"]: it for it in data["items"]}
-    sep = "。" if lang == "ja" else ". "
+    sep = "、" if lang == "ja" else "; "
     groups = []
     for i in ids:
         it = items[i]
-        text = it.get(lang)
+        text = it.get("label" if lang == "ja" else "label_en")
         if not text:
-            raise ValueError(f"記述 {i} に {lang} の文が無い")
+            raise ValueError(f"記述 {i} に {lang} の見出しが無い")
         key = (it["source"], it["page"])
         if groups and groups[-1][:2] == key:
             groups[-1][2].append(text)
@@ -330,7 +335,7 @@ def _aspect(i, items):
 
 
 def basis_cell(ids, data, lang):
-    """根拠の列：結んだ記述を面ごとに分け、面の名を添えて、記述の文だけで組む（段階の特徴と同じ文）"""
+    """根拠の列：結んだ記述を面ごとに分け、面の名を添えて、見出しと頁だけで組む（段階の特徴と同じ見出し）"""
     items = {it["id"]: it for it in data["items"]}
     out = []
     for key, ja, en in ASPECTS:
@@ -368,10 +373,9 @@ def basis_ref_cell(ids, stage, data, lang):
         g = sorted([i for i in ids if _aspect(i, items) == key], key=lambda i: nums[i])
         if not g:
             continue
-        # 小窓には、指した記述の一段上（その段階のその面の記述の全部）を出し、指した記述に印を付ける（data-peek-mark）。
-        # 読む人が、前後を見ながら番号で探して読めるように（2026-12-11・pjdhiro）
-        links = "・".join(f'<a href="stage-descriptions.html#sf-{stage}-{key}" data-peek-remote data-peek-mark="sf-{i}">'
-                          f'{nums[i]} {items[i]["label"]}</a>' for i in g)
+        # 小窓には、その段階の要約と見出しの全部を出し、指した見出しに印を付ける（data-peek-mark・2026-12-25）
+        links = "・".join(f'<a href="stage-descriptions.html#stage-features-{stage}" data-peek-remote data-peek-mark="sf-{i}">'
+                          f'{nums[i]} {items[i]["label"]}</a>（{_pp(items[i]["page"])}）' for i in g)
         lis.append(f'<li><span class="cell-list__k">{ja if lang == "ja" else en}</span>{links}</li>')
     return '<ul class="cell-list cell-list--basis">' + "".join(lis) + "</ul>"
 
@@ -390,6 +394,7 @@ def features_md(data):
         tag = ' <span class="msw-tag">暫定</span>' if prov else ""
         out += [f'<details class="acc stage-features__fold" id="stage-features-{st["id"]}" data-peek-title="{st["ja"]}">'
                 f'<summary>{st["ja"]}{tag}</summary>', ""]
+        out += [f'{st["summary"]}（{st["summary_pages"]}）', ""]
         if prov:
             out += [data["features"]["provisional"]["note"], ""]
         # 面を太字の頭にし、記述を一つずつ、番号と見出しを付けた小箇条にする。
@@ -403,7 +408,7 @@ def features_md(data):
                 for i in g:
                     no = nums[i["id"]]
                     out.append(f'    - <span class="sf-item" id="sf-{i["id"]}">'
-                               f'<span class="sf-no">{no}</span><b>{i["label"]}</b>　{_compose([i["id"]], data, "ja")}</span>')
+                               f'<span class="sf-no">{no}</span>{_compose([i["id"]], data, "ja")}</span>')
                 if not g:
                     out.append(f"    - {st['note']}")
                 out += ["", "</div>", ""]

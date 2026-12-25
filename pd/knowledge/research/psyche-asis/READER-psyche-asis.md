@@ -284,7 +284,7 @@ pjdhiro は、出来事を、リソのエニアグラムの 81 の状況と照�
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">自我の発達段階とは：段階ごとの、不安と防衛</span><span class="reader-linkcard__sub">発達の段階ごとに、何が脅威に見え、どう守るかを一枚の表で。小窓で開き、詳しい章へのリンクも付いています</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/developmental-stages.html#ds-threat</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="stage-descriptions.html#段階の特徴">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">クック＝グロイターの段階の記述：段階の特徴</span><span class="reader-linkcard__sub">自我の発達の段階ごとの記述を、面ごとに並べた一覧</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/stage-descriptions.html#段階の特徴</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">クック＝グロイターの段階の記述：段階の特徴</span><span class="reader-linkcard__sub">自我の発達の段階ごとの短い要約と、原典の頁の案内</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/stage-descriptions.html#段階の特徴</span></span>
 </a>
 </div>
 

@@ -1,15 +1,15 @@
 <div class="tablefit ks-stack">
 
-| 段階 | 根拠にした原典の記述 | 進め方の見え方（推測） |
+| 段階 | 根拠にした原典の記述（番号と見出し） | 進め方の見え方（推測） |
 |---|---|---|
-| 自己保護 | 不安・おそれ：滅ぼされること、隷属させられること。誰かに支配され、操られ、だまされるのではないかと、いつもおそれている（p.27） | <ul class="cell-list"><li>駆け引き</li><li>見直しは、つけこまれる隙</li></ul> |
-| 順応 | 不安・おそれ：属せないこと、追い出されること（p.34） | 「ここでのやり方」から外れること。 |
-| 専門家 | 不安・おそれ：見つけたばかりの、自分の特別さを失うこと。人の見方に開くと、いまの確かさと強い自分の感じを失うこと（p.40） | <ul class="cell-list"><li>手順を磨く技術</li><li>別案は、自分のやり方を崩すもの</li></ul> |
-| 達成者 | 不安・おそれ：（おそれ）前進と統制とはっきりした境目を失うこと。そのおそれを、行動と前へ進み続けることで乗り越えようとする（p.50） | 目標に効率よく届き、進行を管理するための戦略。 |
-| 多元 | 不安・おそれ：（抑うつ）世の求めで、達成者の競争へ吸い戻されるおそれ（p.58）。全員の声を等しく扱おうとする集団で、公平さと声を重んじることが行き過ぎると、一方的・非協力的・抑圧的と見られることをおそれて、誰も先に立って決めなくなることがある（p.59） | 進め方を問い直すことには共感できるが、決めることが押しつけに見える。 |
-| 戦略家 | 不安・おそれ：自分の可能性を果たせないこと。正義や寛容のように、何より大切にしている普遍的な原理に沿って生きられないこと、それをおろそかにすること。勇気を失うこと（p.72） | <ul class="cell-list"><li>場に応じて見直し続ける構え</li><li>ただし、他の人を自分の枠に入れることも</li></ul> |
-| 構成への気づき（Construct-aware／Ego-aware） | 先の時間：目的や直線の時間や自我まで、人が作った構成物だと気づく（p.73）。不安・おそれ：その複雑さのまま理解し、経験に寄り添ってくれる人は、ほとんどいないのではないか、ということ。そして、そうおそれる自分は思い上がっているのではないか、ということ。そうおそれること自体が、傲慢ではないかという不安（p.85） | <ul class="cell-list"><li>人がつくる物語</li><li>種をまくように案を置くことも、決めることから距離を置くことも</li></ul> |
-| ユニティブ | 自分と他人：開いた境を持ち、それまでのどの意味づけも、思いやりと平静をもって見届ける。つながっている感じと、自分が別で独自である感じが、過度に張りつめずに経験される。相手の本質を尊び、相手に、今と違う人であることを求めない（p.87） | <ul class="cell-list"><li>起きていることを見守りながら見直す</li><li>急ぐ人には、何もしていないように見える</li></ul> |
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-main">13 滅ぼされる・隷属させられる</a>（p.27）・<a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a>（p.27）</li></ul> | <ul class="cell-list"><li>駆け引き</li><li>見直しは、つけこまれる隙</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-main">21 属せない・追い出される</a>（p.34）</li></ul> | 「ここでのやり方」から外れること。 |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main">18 自分の特別さを失う</a>（p.40）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main-3">20 確かさを失う</a>（p.40）</li></ul> | <ul class="cell-list"><li>手順を磨く技術</li><li>別案は、自分のやり方を崩すもの</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-fear-2">25 前進と統制を失う</a>（p.50）</li></ul> | 目標に効率よく届き、進行を管理するための戦略。 |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-dep-a">22 達成者の競争へ吸い戻される</a>（p.58）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">26 誰も先に立って決めなくなる</a>（p.59）</li></ul> | 進め方を問い直すことには共感できるが、決めることが押しつけに見える。 |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main">28 可能性を果たせない</a>（p.72）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main-3">30 普遍的な原理に沿って生きられない</a>（p.72）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main-4">31 勇気を失う</a>（p.72）</li></ul> | <ul class="cell-list"><li>場に応じて見直し続ける構え</li><li>ただし、他の人を自分の枠に入れることも</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a>（p.73）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-main">21 理解してくれる人はいない</a>（p.85）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-main-2">22 そのおそれ自体が傲慢か</a>（p.85）</li></ul> | <ul class="cell-list"><li>人がつくる物語</li><li>種をまくように案を置くことも、決めることから距離を置くことも</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a>（p.87）</li></ul> | <ul class="cell-list"><li>起きていることを見守りながら見直す</li><li>急ぐ人には、何もしていないように見える</li></ul> |
 
 </div>
 

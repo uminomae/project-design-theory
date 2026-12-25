@@ -1,19 +1,19 @@
 <div class="tablefit ks-stack">
 
-| 段階 | 根拠にした原典の記述 | 「内発的動機」の受け取られ方（推測） |
+| 段階 | 根拠にした原典の記述（番号と見出し） | 「内発的動機」の受け取られ方（推測） |
 |---|---|---|
-| 自己保護 | 自分と他人：他人を、自分と別の人として気づき始める最初の段階で、他人が何を求めているかが分かれば、思うように動かせる、と考える。自分の望みを知られたら、相手に力を握られると感じる。孤立を感じても、ほかの関わり方を知らない（p.25）。自分について知られるほど、つけこまれると感じる（p.26） | <ul class="cell-list"><li>仕事を愛せという求めは、報酬を増やさずに働かせるための手に聞こえるのかもしれない</li><li>本当の動機を聞かれることは、弱みを握られることに感じられるのかもしれない</li></ul> |
-| 順応 | 自分と他人：人がいまどう思い、どう感じているかをいつも気にかける。自分の値打ちが、人に認められることにかかっているから（p.34）。規則や正しさ：規則を自分の内に取り込み始め、問わずに従う。正しいか間違いかの二つに分ける（p.32） | <ul class="cell-list"><li>良い働き手が持つはずの、正しいほうの動機として受け取られるのかもしれない</li><li>お金や家族のために働くとは、言いにくくなるのかもしれない</li></ul> |
-| 専門家 | 自分と他人：相手の話を聞いてから自分の意見を足して、上に立とうとすることが多い。人を自分の力と基準で測る（p.38）。規則や正しさ：正しいことをするより、物事を正しくすることに目が向く（p.37） | <ul class="cell-list"><li>動機の正しいあり方として受け取られるのかもしれない</li><li>自分の基準に届かない人は、動機の足りない人に見えるのかもしれない</li></ul> |
-| 達成者 | 自分と他人：人にも高い基準を持ち、自分と同じように自分で決めて責任を負うことを期待する。自分より前の、見方の限られた段階の人がいることを、まだ本当には分かれない。ほかの人がもっと自分のようなら、世の中はもっと良い所になる、と信じる。自分を対象として見る見方と、人生を時とともに変わるものとして見る見方が十分に育ち、ほんとうに自分の内を省みるようになる（p.45） | <ul class="cell-list"><li>自分から伸び、成果を出す人の動き方として受け取られるのかもしれない</li><li>みなが自分のように動けばよい、という話になりやすいのかもしれない</li></ul> |
-| 多元 | 自分と他人：（個人主義の形）人を裁くことが少なくなる（p.58）。自分の見方も解釈の一つと知り、人に押しつけたくない。多元が多い集団では、どの声にも場を作ることが多い。一方で、初期のポスト慣習的な段階への移りの中では、長く付き合う近しい相手にも、自分のようになってほしいと願うことが多い（p.59） | <ul class="cell-list"><li>人の数だけある動機の、一つの名前として受け取られるのかもしれない</li><li>どの動機が良いかを決めることに、ためらいが出るのかもしれない</li></ul> |
-| 戦略家 | 自分と他人：自分も相手も、加害者でも被害者でもありうると見る（p.63）。相手の自律と、争いへの相手なりの解き方を認められる（p.71） | <ul class="cell-list"><li>自分の中にも、成長の向きと保身の向きの両方があるものとして受け取られるのかもしれない</li><li>いま動いている動機から始めて、それをどう生かすかに目が向くのかもしれない</li></ul> |
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-1">1 分かれば思うように動かせる</a>（p.25）・<a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>（p.26）</li></ul> | <ul class="cell-list"><li>仕事を愛せという求めは、報酬を増やさずに働かせるための手に聞こえるのかもしれない</li><li>本当の動機を聞かれることは、弱みを握られることに感じられるのかもしれない</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-oth-4">8 人に認められることにかかる値打ち</a>（p.34）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-rules">15 規則を問わずに従う</a>（p.32）</li></ul> | <ul class="cell-list"><li>良い働き手が持つはずの、正しいほうの動機として受け取られるのかもしれない</li><li>お金や家族のために働くとは、言いにくくなるのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-3">7 意見を足して上に立つ</a>（p.38）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-right">15 物事を正しくする</a>（p.37）</li></ul> | <ul class="cell-list"><li>動機の正しいあり方として受け取られるのかもしれない</li><li>自分の基準に届かない人は、動機の足りない人に見えるのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-like-me">3 人にも自分のようであってほしい</a>（p.45）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-self-1">4 自分の内を省みる</a>（p.45）</li></ul> | <ul class="cell-list"><li>自分から伸び、成果を出す人の動き方として受け取られるのかもしれない</li><li>みなが自分のように動けばよい、という話になりやすいのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-3">5 裁くことが少なくなる</a>（p.58）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）</li></ul> | <ul class="cell-list"><li>人の数だけある動機の、一つの名前として受け取られるのかもしれない</li><li>どの動機が良いかを決めることに、ためらいが出るのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-2">2 加害者でも被害者でもありうる</a>（p.63）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-7">12 相手の自律を認める</a>（p.71）</li></ul> | <ul class="cell-list"><li>自分の中にも、成長の向きと保身の向きの両方があるものとして受け取られるのかもしれない</li><li>いま動いている動機から始めて、それをどう生かすかに目が向くのかもしれない</li></ul> |
 
 </div>
 
 <details><summary>詳しく — 「内発的動機」の受け取られ方の表について</summary>
 
-根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、人をどう見るか、正しさをどう分けるかに触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠を「内発的動機」の語に当てた Claude の推測です。
+根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、人をどう見るか、正しさをどう分けるかに触れた所を拾い、番号と見出しで並べたものです。見出しは Claude が付けました。原典にこの形の表はありません。推測の列は、同じ行の根拠を「内発的動機」の語に当てた Claude の推測です。
 
 原典は、段階ごとに「内発的動機」という語がどう受け取られるかを書いたものではありません。
 
