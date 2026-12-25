@@ -287,6 +287,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 内発的動機とはの英語版（2026-12-25・Claude の訳・工事中）
+        ROOT / "knowledge/research/intrinsic-motivation/READER-intrinsic-motivation-en.md",
+        ROOT / "scripts/reader-intrinsic-motivation-en-template.html",
+        ROOT / "reader/intrinsic-motivation-en.html",
+        "flow",
+    ),
+    (
         # 内発的動機の誤解を、欠けの駆動で解く（工事中・アダプタ）。「内発的動機とは」の誤解の章を、言葉を変えずに移した（2026-12-18）
         ROOT / "knowledge/research/intrinsic-motivation/READER-intrinsic-motivation-misreadings.md",
         ROOT / "scripts/reader-intrinsic-motivation-misreadings-template.html",

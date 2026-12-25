@@ -2112,7 +2112,20 @@
      "label": "今の答え",
      "text": "多くの言い方は、切り離せる結果のためでなく、活動そのものに向かう動き、という所で重なります。自己決定理論を組み立てたライアンとデシは、内発的動機を、ある活動を、その活動に備わる満足のためにすること、と定義しました。 違いが出るのは、何を単位に言うかです。課題の面白さで言うか、人が得る満足で言うか。人に生まれつき備わった傾向としても、人と課題の間にあるものとしても書かれてきました。クルグランスキーらは、手段と目的がどれだけ一つに感じられるかの度合いで言い直しました。内発か外発かで分けるより、別々の駆動を見るほうが扱いやすいかもしれない、と書く総説もあります。 このサイトは、内発的動機を一旦、次のように置きます。内発的動機は、活動そのものの面白さや満足に動かされることで、欠けに動かされる駆動が生む渦の一つに当てた名前です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Intrinsic Motivation?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What is intrinsic motivation? How has it been spoken of in research? How does this site read it?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Many of the ways of saying it overlap in being a movement toward the activity itself, not for the sake of a separable consequence. Ryan and Deci, who built self-determination theory, defined intrinsic motivation as doing an activity for its inherent satisfactions. The difference appears in what is taken as the unit: whether one speaks in terms of the interest of the task, or in terms of the satisfaction the person obtains. It has been written of both as an inherent tendency in people and as something that lies between a person and a task. Kruglanski and colleagues restated it as the degree to which means and end are felt to be one. There is also a review which writes that looking at separate drives may be easier to handle than dividing things into intrinsic or extrinsic. This site, for now, places intrinsic motivation as follows. Intrinsic motivation is being moved by the interest or satisfaction of the activity itself, and it is a name given to one of the vortices born from the drive moved by lack."
+     }
+    ]
+   }
   },
   "reader/julia-potential-hs.html": {
    "title": "起業家の進み方と、ジュリア集合の式",

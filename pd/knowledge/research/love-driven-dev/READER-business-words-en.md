@@ -219,13 +219,13 @@ The theory also describes ways of moving that, even though driven from within, a
 
 <!--REF:Psychology-->
 
-Sources: [Ryan & Deci (2000)](https://doi.org/10.1037/0003-066X.55.1.68) *American Psychologist* 55(1):68 (positive potential pp.69–70, introjection p.73; the full text was checked on the page "[What is intrinsic motivation?](intrinsic-motivation.html)" (in Japanese)). pjdhiro's two remarks are also placed on that page.
+Sources: [Ryan & Deci (2000)](https://doi.org/10.1037/0003-066X.55.1.68) *American Psychologist* 55(1):68 (positive potential pp.69–70, introjection p.73; the full text was checked on the page "[What is intrinsic motivation?](intrinsic-motivation-en.html)"). pjdhiro's two remarks are also placed on that page.
 
 </details>
 
 </details>
 
-To read the theory of intrinsic motivation, you can go from [What is intrinsic motivation?](intrinsic-motivation.html) (in Japanese) to the paper of Ryan and Deci. The theory of stages can be followed from [What are developmental stages?](developmental-stages.html) (in Japanese).
+To read the theory of intrinsic motivation, you can go from [What is intrinsic motivation?](intrinsic-motivation-en.html) to the paper of Ryan and Deci. The theory of stages can be followed from [What are developmental stages?](developmental-stages.html) (in Japanese).
 
 <a id="ldd-negative-capability"></a>
 

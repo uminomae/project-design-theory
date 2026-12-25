@@ -1955,7 +1955,7 @@ How this year was traveled is laid out in another reader, "[A year of making the
 - [What is anshin?](anshin.html) (in Japanese): follows the word *anshin* (reassurance) in the order of its history.
 - [Peirce's creative love, and abduction](peirce-love-abduction.html) (in Japanese): looks at the main points of Peirce's "evolutionary love" and abduction, and places pjdhiro's view that what I want to call Love resembles Peirce's agapism.
 - [What is Love?](love-history.html) (in Japanese): lines up who called what Love, and when, from the full text of the original sources.
-- [What is intrinsic motivation?](intrinsic-motivation.html) (in Japanese): looks again at intrinsic motivation (self-determination theory) from the image of the person the theory depicts.
+- [What is intrinsic motivation?](intrinsic-motivation-en.html): looks again at intrinsic motivation (self-determination theory) from the image of the person the theory depicts.
 - [A year of making the app called me readable](love-trajectory.html) (in Japanese): follows pjdhiro's year until what I want to call Love-Driven Development came into being.
 
 ### Project Design Theory

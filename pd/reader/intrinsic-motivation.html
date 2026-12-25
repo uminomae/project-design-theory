@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 intrinsic-motivation-en.html（Claude の訳・2026-12-25・工事中）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <meta name="robots" content="noindex">
     <title>内発的動機とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="内発的動機（自己決定理論・Ryan & Deci 2000）の定義と、その範囲（定義が言っていること・言っていないこと）、無動機・外発的動機との区別を原典で見て、Love駆動開発の見方（Love と呼びたいものと私とのギャップを欠けとして感じ、その駆動が生む渦の一つ）で読む。よくある誤解を解く章は「内発的動機の誤解を、欠けの駆動で解く」に分けた。">
     <meta property="og:title" content="内発的動機とは">
@@ -89,6 +92,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="intrinsic-motivation.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="intrinsic-motivation-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -106,7 +113,7 @@
                 注記：工事中の章があります。
             </div>
             <header class="reader-hero">
-                <h1>内発的動機とは <span class="reader-version" data-reader-version="1.065" title="版。直すたびに 0.001 上がります">ver. 1.065</span></h1>
+                <h1>内発的動機とは <span class="reader-version" data-reader-version="1.066" title="版。直すたびに 0.001 上がります">ver. 1.066</span></h1>
                 <p class="reader-subtitle">理論の定義と、このサイトでの読み</p>
             </header>
             <article class="reader-article prose-block">
