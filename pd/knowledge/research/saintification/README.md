@@ -1,10 +1,10 @@
-# 良い意味だけが残った言葉を集める
+# 聖人化：良い意味だけが残った言葉を集める
 
-正本は `READER-saintification.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-saintification-template.html`）→ `pd/reader/saintification.html`。工事中（noindex・`creativeWorkStatus: Draft`）。
+正本は `READER-saintification.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-saintification-template.html`）→ `pd/reader/saintification.html`。2026-12-26 に検索に出した（随時更新中）。
 
 ## 起点
 
-内発的動機が、もとの意味を離れて立派な良い動機だけを指すようになったことの、類似の言葉を集める（#292）。「聖人化」はこの repo の語彙。同じ日に、概念ページ → 似た論のアダプタ → 言葉の事例集、と組み直した。題は仮。
+内発的動機が、もとの意味を離れて立派な良い動機だけを指すようになったことの、類似の言葉を集める（#292）。「聖人化」はこの repo の語彙。同じ日に、概念ページ → 似た論のアダプタ → 言葉の事例集、と組み直した。題は 2026-12-26 に頭へ「聖人化」を足した。
 
 ## 載せる物差し
 
@@ -22,7 +22,3 @@
 ## 原典で確かめたいもの
 
 - クロプリー (2010) は、出版社が公開している抜粋の pp.1–3 で、本文に引いた二つの文を確かめた（2026-12-26）。引用元の James ほか (1999) は未読。
-
-## 残り
-
-- noindex を外すときに、HOME・llms.txt の表記を合わせる。

@@ -2964,7 +2964,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.031",
+   "version": "1.032",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -2983,7 +2983,8 @@
     "https://uminomae.github.io/project-design-theory/reader/method-frameworks.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools.html",
-    "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html"
+    "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
+    "https://uminomae.github.io/project-design-theory/reader/saintification.html"
    ]
   },
   {
@@ -4537,7 +4538,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.030",
+   "version": "1.031",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html"
@@ -6734,7 +6735,7 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.051",
+   "version": "1.052",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/guide-charter.html",
@@ -6758,6 +6759,7 @@
     "https://uminomae.github.io/project-design-theory/reader/method-design.html",
     "https://uminomae.github.io/project-design-theory/reader/plan.html",
     "https://uminomae.github.io/project-design-theory/reader/project.html",
+    "https://uminomae.github.io/project-design-theory/reader/saintification.html",
     "https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html",
     "https://uminomae.github.io/project-design-theory/reader/time.html"
    ]
@@ -7939,21 +7941,23 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/saintification.html",
    "path": "pd/reader/saintification.html",
-   "title": "良い意味だけが残った言葉を集める | Project Design",
+   "title": "聖人化：良い意味だけが残った言葉を集める | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
    "ditaType": "reference",
-   "status": "draft",
-   "version": "1.008",
+   "status": "beta",
+   "version": "1.009",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/creation-definition.html",
+    "https://uminomae.github.io/project-design-theory/reader/effectuation.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
-    "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings.html"
+    "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-stages.html"
    ],
    "adapts": {
     "hub": "聖人化",
@@ -7962,11 +7966,12 @@
      "https://uminomae.github.io/project-design-theory/reader/empathy.html",
      "カリスマ（ウェーバー 1922）",
      "情熱（トラッドギル 2024）",
-     "https://uminomae.github.io/project-design-theory/reader/creation-definition.html"
+     "https://uminomae.github.io/project-design-theory/reader/creation-definition.html",
+     "起業家（カンティヨン 1755）"
     ],
     "ground": {
      "kind": "same-form",
-     "note": "動機・感情・人を引きつける力・工夫という別々のものを指す言葉に、もとの意味から良い所だけが残る変わり方が重なって見える"
+     "note": "動機・感情・人を引きつける力・工夫・稼ぎ方という別々のものを指す言葉に、もとの意味から良い所だけが残る変わり方が重なって見える"
     }
    }
   },
