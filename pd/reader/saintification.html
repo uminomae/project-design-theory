@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/saintification.html を直接編集しないでください。
+  正本:   knowledge/research/saintification/READER-saintification.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  良い意味だけが残った言葉をつなぐアダプタ。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-question">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="adapter">
+    <meta name="pd-dita-type" content="reference">
+    <meta name="pd-dita-note" content="読む：「一覧」の五つの言葉の表と、言葉ごとの章が同じ問いの中身を持つ">
+    <meta name="pd-adapts-hub" content="聖人化">
+    <meta name="pd-adapts-members" content="reader/intrinsic-motivation.html | reader/empathy.html | カリスマ（ウェーバー 1922） | 情熱（トラッドギル 2024） | reader/creation-definition.html">
+    <meta name="pd-adapts-ground" content="same-form | 動機・感情・人を引きつける力・工夫という別々のものを指す言葉に、もとの意味から良い所だけが残る変わり方が重なって見える">
+    <title>良い意味だけが残った言葉を集める | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/saintification.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="内発的動機は、面白くてしている状態を指す言葉から、立派な良い動機だけを指すように受け取られることがあります。共感・カリスマ・情熱・創造性に、似た変わり方を探し、もとの意味と、見えなくなることを一つの表に並べます">
+    <meta property="og:title" content="良い意味だけが残った言葉を集める">
+    <meta property="og:description" content="内発的動機は、面白くてしている状態を指す言葉から、立派な良い動機だけを指すように受け取られることがあります。共感・カリスマ・情熱・創造性に、似た変わり方を探し、もとの意味と、見えなくなることを一つの表に並べます">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/saintification.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="良い意味だけが残った言葉を集める">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-24">
+    <meta property="article:modified_time" content="2026-12-25">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "良い意味だけが残った言葉を集める",
+          "description": "内発的動機は、面白くてしている状態を指す言葉から、立派な良い動機だけを指すように受け取られることがあります。共感・カリスマ・情熱・創造性に、似た変わり方を探し、もとの意味と、見えなくなることを一つの表に並べます",
+          "keywords": "聖人化, 内発的動機, 共感, カリスマ, 情熱, 創造性, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/saintification.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/saintification.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-24",
+          "dateModified": "2026-12-25",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "聖人化"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「良い意味だけが残った言葉を集める」というページです（工事中）。内発的動機は、面白くてしている状態を指す言葉から、立派な良い動機だけを指すように受け取られることがあります。共感・カリスマ・情熱・創造性に、似た変わり方を探し、もとの意味と、見えなくなることを一つの表に並べます。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2026-12-25<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/saintification/READER-saintification.md">GitHub の原稿</a><br>
+                注記：まだ途中のページです。題は仮に置いています。
+            </div>
+            <header class="reader-hero">
+                <h1>良い意味だけが残った言葉を集める <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">内発的動機・共感・カリスマ・情熱・創造性</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="sf-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の問いを受けて Claude が、内発的動機と共感など五つの言葉をつなぎ、意味の変わり方を並べています。</p>
+<p>問い：内発的動機のように、立派で良いものだけを指すようになった言葉は、ほかにもあるのでしょうか。</p>
+<p>今のところの答え：共感・カリスマ・情熱・創造性に、よく似た変わり方が見つかります。</p>
+<p>骨格：内発的動機から始め、五つの言葉を表に並べ、言葉ごとに、もとの意味と、見えなくなることを見ます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>内発的動機は、面白くてしている状態を指す言葉でした。それが、立派な良い動機だけを指すように受け取られることがあります。同じように、もとの意味から、良い所だけが残った言葉は、ほかにもあるのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>共感は、相手や物の中に自分の心を移し入れる働きの名前でした。カリスマは、英雄にも扇動家にも使う言葉でした。情熱は、憎しみや怒りも含む強い感情を指していました。創造性は、良し悪しを条件にせずに定義されていました。いまは、どれも良いものとして語られることが多くなっています。</p>
+<p>このサイトは、この変わり方を「聖人化」と呼びます。良い意味だけで使うと、同じ力が困ったことにも働く場面が、言葉の外に出てしまいます。</p>
+</div>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="内発的動機では"><summary><h2 class="sec-h2">内発的動機では</h2></summary><div class="secbody">
+<p><a id="sf-motivation"></a>1971 年にデシが書いた内発的動機は、活動そのもののほかに、見て分かる報酬が無いのにすることでした。良し悪しは付いていません。1978 年には、チクセントミハイとラーソンが、夢中な状態は社会にとって中立で、作ることにも壊すことにも使える、と書いています。教室で挑戦を見つけられない生徒が、規則を破ることに挑戦を見つける、という例も出てきます。</p>
+<p>いまは、受け取られ方が変わっています。2023 年には、内発的動機の高い人が道徳的に高いと見られる傾向を、クォンらが「Discerning saints（聖人を見分ける）」という題の論文で報告しました。クォンは大学の誌の談話で、アメリカでは仕事を愛することが道徳的な期待になった、と話しています。</p>
+<p>規則を破る面白さも、もとの意味なら内発的動機に入ります。良い動機だけを指す言葉にすると、それが見えなくなります。途中の道のりは、「<a href="intrinsic-motivation-misreadings.html#問い夢中な状態がいつの間にか聖人になったのか">内発的動機の誤解を、欠けの駆動で解く</a>」の年表に並べています。</p>
+</div></details><details class="sec" id="一覧--五つの言葉を同じ問いで並べる" open><summary><h2 class="sec-h2">一覧 — 五つの言葉を、同じ問いで並べる</h2></summary><div class="secbody">
+
+
+<p>どの言葉にも、同じ三つの問いを当てます。この表は、このページが組んだものです。右の列は、もとの意味から Claude が考えました。言葉の名を押すと、その章が開きます。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>言葉</th>
+<th>もとは、何を指していたか</th>
+<th>どう良い言葉になったか</th>
+<th>良い意味だけにすると、何が見えなくなるか</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="言葉"><a href="#内発的動機では">内発的動機</a></td>
+<td data-label="もとは、何を指していたか">報酬が見当たらないのに、することそのもの</td>
+<td data-label="どう良い言葉になったか">道徳的に高い人のしるしになる</td>
+<td data-label="良い意味だけにすると、何が見えなくなるか">規則を破ることに夢中になる時</td>
+</tr>
+<tr>
+<td data-label="言葉"><a href="#共感では">共感</a></td>
+<td data-label="もとは、何を指していたか">自分の心を、他人や物の中に移し入れる働き</td>
+<td data-label="どう良い言葉になったか">道徳的に良い人の性質になる</td>
+<td data-label="良い意味だけにすると、何が見えなくなるか">相手の気持ちが分かることが、人を操るのにも使えること</td>
+</tr>
+<tr>
+<td data-label="言葉"><a href="#カリスマでは">カリスマ</a></td>
+<td data-label="もとは、何を指していたか">並外れた力を持つと見なされ、人が従うこと。英雄にも扇動家にも使う</td>
+<td data-label="どう良い言葉になったか">自分を高め、うまくいくための魅力になる</td>
+<td data-label="良い意味だけにすると、何が見えなくなるか">人が、危うい相手にも同じように従うこと</td>
+</tr>
+<tr>
+<td data-label="言葉"><a href="#情熱では">情熱</a></td>
+<td data-label="もとは、何を指していたか">苦しみ。のちに、憎しみや怒りも含む強い感情</td>
+<td data-label="どう良い言葉になったか">仕事に打ち込む、望ましい熱意になる</td>
+<td data-label="良い意味だけにすると、何が見えなくなるか">強い感情が、人を苦しめ、縛ること</td>
+</tr>
+<tr>
+<td data-label="言葉"><a href="#創造性では">創造性</a></td>
+<td data-label="もとは、何を指していたか">新しいものを生むこと。良し悪しは条件にしない</td>
+<td data-label="どう良い言葉になったか">良いことだと、ほぼ決まっている</td>
+<td data-label="良い意味だけにすると、何が見えなくなるか">人を害する工夫にも、創造性が要ること</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details id="fig-saintification-uml-props" data-peek hidden><summary>良い意味だけが残った、五つの言葉の図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（«interface» と、それを満たす Realization）</li>
+<li>ページの種類（ナレッジタイプ）：アダプタ（adapter）</li>
+<li>約束（«interface»）の名：「聖人化」</li>
+<li>操作：「もとは、何を指していたか」「どう良い言葉になったか」「良い意味だけにすると、何が見えなくなるか」</li>
+<li>約束を満たすもの：「内発的動機」「共感」「カリスマ」「情熱」「創造性」</li>
+<li>読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>良い意味だけが残った、五つの言葉の図</b> <a class="info-i" href="#fig-saintification-uml-props" aria-label="良い意味だけが残った、五つの言葉の図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-saintification-uml" data-zoom data-zoom-title="良い意味だけが残った、五つの言葉の図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 554" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» 聖人化、の図。操作は三つ：もとは、何を指していたか・どう良い言葉になったか・良い意味だけにすると、何が見えなくなるか。内発的動機・共感・カリスマ・情熱・創造性の五つが、点線と白い三角で、この約束を満たす。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="380" y="20" width="440" height="184" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
+<text x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">聖人化</text>
+<line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
+<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">もとは、何を指していたか()</text>
+<text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">どう良い言葉になったか()</text>
+<text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">良い意味だけにすると、何が見えなくなるか()</text>
+<path d="M600.0,220 L600.0,462.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<path d="M540.0,302.0 L600.0,302.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="220.0" y="274" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="380.0" y="309" font-size="18" text-anchor="middle" fill="#0f172a">内発的動機</text>
+<path d="M660.0,302.0 L600.0,302.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="274" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="820.0" y="309" font-size="18" text-anchor="middle" fill="#0f172a">共感</text>
+<path d="M540.0,382.0 L600.0,382.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="220.0" y="354" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="380.0" y="389" font-size="18" text-anchor="middle" fill="#0f172a">カリスマ</text>
+<path d="M660.0,382.0 L600.0,382.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="354" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="820.0" y="389" font-size="18" text-anchor="middle" fill="#0f172a">情熱</text>
+<path d="M540.0,462.0 L600.0,462.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="220.0" y="434" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="380.0" y="469" font-size="18" text-anchor="middle" fill="#0f172a">創造性</text>
+<path d="M590.0,220 L600.0,204 L610.0,220 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="600.0" y="534" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、それぞれの見方の章</text>
+</svg>
+<figcaption>聖人化の約束と、それを満たす五つの言葉（表と章から描いた図）</figcaption>
+</figure>
+
+</div></details><details class="sec" id="共感では"><summary><h2 class="sec-h2">共感では</h2></summary><div class="secbody">
+<p>英語の empathy は、心理学者のティチェナーが、1909 年に、ドイツ語の Einfühlung（感情移入）の訳として作った語です。Einfühlung は、美学の言葉でした。リップスは 1903 年に、高い所の軽業師のような、見ている相手の中に、自分を感じることとして書いています。働きの名前で、良い人かどうかの話ではありません。</p>
+<p>心理学者のコンラスは、2017 年の記事で、いまの私たちは共感を道徳的に良いものと見ている、と書いています。同じ記事は、人の気持ちを読む力が、相手を操ることにも使われうることを挙げています。</p>
+<p>もとの意味に戻すと、「相手の気持ちが分かること」と「相手のために動くこと」を分けて問えます。語の来歴は、「<a href="empathy.html#em-why-cut-out">共感とは</a>」で見ています。</p>
+</div></details><details class="sec" id="カリスマでは"><summary><h2 class="sec-h2">カリスマでは</h2></summary><div class="secbody">
+<p>社会学者のウェーバーは、カリスマを、並外れた力を持つ人として扱われ、人が従うことの説明に使いました。1922 年の本では、その力を道徳などの面から見てどう評価するかは、定義には関わりがない、と書いています。狂戦士も、自分の扇動の成功に酔った人も、いちばん偉大とされる英雄や救い主と同じ列に置きました。</p>
+<p>ヨーゼとルーは、2025 年の論文で、ウェーバーの文章、社会科学の論文、X の投稿での使われ方を比べました。もとの見方では、ヒトラーにもキング牧師にもカリスマがあると言えます。X の投稿でのカリスマは、はっきり良いもので、自分を高めることや成功と結びついていました。二人は、ふだんの使い方を間違いとして退けずに、調べる値打ちのあるものとして扱っています。</p>
+<p>もとの意味に戻すと、「なぜ人は、この人に従うのか」を、相手が立派かどうかと分けて問えます。</p>
+</div></details><details class="sec" id="情熱では"><summary><h2 class="sec-h2">情熱では</h2></summary><div class="secbody">
+<p>言語学者のトラッドギルは、2024 年の記事で、英語の passion の来歴をたどっています。いちばん古い意味は苦しみで、キリストや殉教者の苦しみを指しました。16 世紀までには、欲望・憎しみ・怒り・恐れのような、強い感情を指すようになっています。</p>
+<p>いまは、熱意を指す言葉として、企業の売り文句によく出てきます。米国の求人で「情熱」の語が出る割合は、2007 年の 2% から 2019 年の 16% に増えました。心理学のヴァレランらは、好きな活動でも、自尊心が懸かっているとやめられなくなる、強迫的な情熱を書いています。</p>
+<p>もとの意味も並べると、「この熱意は、本人を苦しめていないか」を問えます。求人の数と二つの情熱は、「<a href="intrinsic-motivation-misreadings.html">内発的動機の誤解を、欠けの駆動で解く</a>」で扱っています。</p>
+</div></details><details class="sec" id="創造性では"><summary><h2 class="sec-h2">創造性では</h2></summary><div class="secbody">
+<p>心理学者のロジャーズは、1954 年の論文で、創造の定義に良し悪しを入れませんでした。痛みを和らげる方法を見つけることも、新しい拷問の方法を考えることも、どちらも創造だと書いています。</p>
+<p>研究で標準とされる定義は、独創と有効の両方を条件にします。有効は、働くかどうかの条件です。このサイトで読んだ創造の定義の中に、人としての善悪を条件に書いたものはありませんでした。</p>
+<p>心理学者のクロプリーは、2010 年の本の章で、ふだんの使い方でも学問の議論でも、創造性が良いものであることは、ほぼ自明とされている、と書きました。創造の努力の多くが、悪い目的のために行われていることが見過ごされている、という指摘も引いています。</p>
+<p>ほかの言葉と違う所もあります。創造は、長いあいだ神や自然の働きに結びつき、人には当てられない言葉でした。良いものに見えるのは、定義のあとから付いた見方だけでなく、この来歴の響きも残っているのかもしれません（Claude の見立てです）。</p>
+<p>定義に戻すと、「新しいか」「働くか」「誰のためになるか」を分けて問えます。創造の言われ方と来歴は、「<a href="creation-definition.html#crd-sayings">創造の定義</a>」に並べています。</p>
+</div></details><details class="sec" id="並べて見えること" open><summary><h2 class="sec-h2">並べて見えること</h2></summary><div class="secbody">
+
+
+<p>五つは、どれも人の内側や、人を引きつける力を指す言葉です。もとの意味では、その力は、良いことにも困ったことにも向かいました。良い意味だけになると、力の名前が、立派な人のしるしに変わります。</p>
+<ul>
+<li><strong>良し悪しを含まない所から</strong>：内発的動機・共感・カリスマ・創造性。定義は、働きや関係だけを書いています。創造性には、神の働きを指した古い来歴もあります。</li>
+<li><strong>良いものも悪いものも含む所から</strong>：情熱。憎しみも熱意も、同じ言葉の中にありました。</li>
+</ul>
+</div></details><details class="sec" id="良い意味だけになっていると気づいたら何を問うか" open><summary><h2 class="sec-h2">良い意味だけになっていると気づいたら、何を問うか</h2></summary><div class="secbody">
+
+
+<p><a id="sf-return"></a>会議や面談で、誰もが良いものとして使う言葉が出てきたら、その場の人が次の二つを問うと、もとの意味を使えるようになります（Claude の案です）。</p>
+<ol type="1">
+<li><strong>この言葉の働きが、困ったことに向いた例は何か。</strong> 例が一つも浮かばなければ、良い意味だけで使っているのかもしれません。</li>
+<li><strong>良いと言いたいのは、働きか、向かう先か。</strong>「共感が大事」を、「気持ちが分かることか、相手のために動くことか」と分けて言い直します。</li>
+</ol>
+<p>言葉を良い意味で使うことも、理想を持つことも、そのままで構いません。良い意味の横に、もとの意味も置いておくと、両方を使えます。</p>
+</div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+
+
+<ul>
+<li>良い意味だけが残るのは、言葉が広まるからなのか、広めたい人がいるからなのか。</li>
+<li>反対に、悪い意味だけが残った言葉には、何があるか。</li>
+<li>日本語だけで起きた例には、何があるか。</li>
+</ul>
+</div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+
+
+<p>このページは、pjdhiro の問いを受けて、Claude が書きました。言葉の選び方、並べ方、見えなくなること、問いは、Claude の整理です。英文の訳は Claude です。論文の全文を読めなかったものは、読めた範囲を出典に書いています。文責は Claude です。</p>
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>内発的動機：クォンの談話 "<a href="https://business.rice.edu/wisdom/love-for-work-virtue-motivation">Loving Your Work Is Good. But It's Not a Virtue.</a>", <em>Rice Business Wisdom</em>（本文照合済。「In the U.S., loving your work has become a moral expectation.」）。猿の実験と 2023 年の論文の書誌は、「<a href="intrinsic-motivation-misreadings.html">内発的動機の誤解を、欠けの駆動で解く</a>」の出典にあります。</li>
+<li>カリスマのもとの意味：Weber, M. (1922). <em>Wirtschaft und Gesellschaft</em>（英訳 Henderson &amp; Parsons, 1947, pp.358–363 の<a href="https://germanhistory-intersections.org/en/knowledge-and-education/ghis:document-156">抜粋</a>で本文照合済。「entirely indifferent for purposes of definition」）</li>
+<li>カリスマの今の使われ方：Joosse, P., &amp; Lu, Y. (2025). <a href="https://doi.org/10.1111/1468-4446.13146">The concept that went viral: Using machine learning to discover charisma in the wild</a>. <em>The British Journal of Sociology</em> 76(1)（本文照合済。6.1.2 節）</li>
+<li>創造性のもとの定義：ロジャーズ (1954)、標準の定義、語の来歴の書誌は、「<a href="creation-definition.html">創造の定義</a>」の出典にあります。</li>
+<li>創造性の今の使われ方：Cropley, A. J. (2010). <a href="https://www.cambridge.org/core/books/dark-side-of-creativity/dark-side-of-creativity-what-is-it/8DDAF93710E1135AB9DFC2D279FD8910">The Dark Side of Creativity: What Is It?</a> <em>The Dark Side of Creativity</em>, pp.1–14（出版社の頁の要約で確認）</li>
+<li>共感のもとの意味：ティチェナー (1909)・リップス (1903) の書誌と原文は、「<a href="empathy.html">共感とは</a>」の出典にあります。</li>
+<li>共感の今の使われ方：Konrath, S. (2017). <a href="https://greatergood.berkeley.edu/article/item/whats_the_matter_with_empathy">What's the Matter with Empathy?</a> <em>Greater Good Magazine</em>（本文照合済。「we see empathy as morally good」）</li>
+<li>情熱：Trudgill, P. (2024). <a href="https://www.thenewworld.co.uk/peter-trudgill-the-language-suffering-from-excess-passion">The language suffering from excess passion</a>. <em>The New European</em>（本文照合済）</li>
+<li>デシ、チクセントミハイとラーソン、クォンら、ヴァレランらの論文と、求人の分析の書誌は、「<a href="intrinsic-motivation-misreadings.html">内発的動機の誤解を、欠けの駆動で解く</a>」の出典にあります。</li>
+</ul>
+</details>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="intrinsic-motivation-misreadings.html">内発的動機の誤解を、欠けの駆動で解く</a> ・
+                <a href="psychological-safety.html">心理的安全性とは</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

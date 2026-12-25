@@ -24,6 +24,7 @@
 | `ninja/` | 個別テーマ外の作業メモ・補助資料 |
 | `stages-screener/` | 自我発達ステージ簡易スクリーナー（STAGES の定義を借りた 16問×5択・pd#131）。README が正本 |
 | `psychological-safety/` | 「心理的安全性とは」（pd#151）。調べの一巡目＝`SURVEY-00-first-pass.md`（原典照合の状態と主張の段の印つき） |
+| `guides-mind/` | 「プロジェクトのガイドは、心の側をどこまで書いているか」（2026-12-24・アダプタ・工事中・noindex・#291）。正本は `READER-guides-mind.md`（`pd/reader/guides-mind.html`）。調べの記録は `SURVEY-guides-mind-20261224.md` |
 | `anxiety/` | 「不安とは」（#135）。正本 `READER-anxiety.md`、新田信也の不安の定義の照合の記録は `README.md` |
 | `forgiveness-salvation/` | 「赦しと救いとは」（付箋帳 i20261118234114cox）。正本 `READER-forgiveness-salvation.md`、照合の状態と張り先の決めは `README.md`。調べの記録は `love-driven-dev/SURVEY-forgiveness-salvation-20261119.md` |
 | `anshin/` | 「安心とは」。正本 `READER-anshin.md`、安心の語が指してきたものの照合の記録は `SURVEY-01-what-anshin-points-to.md` |
@@ -98,4 +99,5 @@
 | `asis-tobe-loops/` | 「デザインフローの作り方」（題は仮。はじめの題は「As-Is から To-Be への途中で、ずれに気づいたら」・2026-12-24・自作ライブラリ・工事中・noindex）。正本は `READER-asis-tobe-loops.md`（`pd/reader/asis-tobe-loops.html`）。As-Is/To-Be 分析そのものの説明と来歴は `flow-patterns/READER-situation-analysis.md` |
 | `design-words/` | 「デザインルール・デザインパターン・デザイン理論の使い分け」（題は仮・2026-12-25・工事中・noindex）。言葉の意味と、選ぶときの決まりの正本は `design-words.json`、文の正本は `READER-design-words.md`（`pd/reader/design-words.html`） |
 | `design-rules/` | 「プロジェクトデザインの方法のデザイン」（題は仮・2026-12-25・目次・工事中・noindex）。正本は `READER-design-rules.md`（`pd/reader/design-rules.html`）。三段のループ図の 3 に当たるやり方を集める目次。図の正本は `asis-tobe-loops/` と `pd/src/content/design-flow-make.json` |
+| `similar-guides/` | 「プロジェクトを設計する人のためのガイド」（2026-12-24・目次・工事中・noindex・#285）。正本は `READER-project-guides.md`（`pd/reader/project-guides.html`）。ガイドごとの目次から当たるページへつなぐ「〜に接続する」は `READER-guide-*.md`（Essence・Disciplined Agile・ICB4・Praxis・PM²・DS-120・プロジェクト憲章の作成の七枚。`pd/reader/guide-*.html`）。調べの記録は `SURVEY-similar-guides-20261224.md` |
 | `debt-shapes/` | 「負債の形を、技術・経営・心・理解に当てる」（2026-12-20・アダプタ・工事中・noindex）。正本は `READER-debt-shapes.md`（`pd/reader/debt-shapes.html`） |

@@ -150,7 +150,9 @@ page	shelf-love	-	reader/shelf-love.html	並び
 page	shelf-mind	-	reader/shelf-mind.html	並び
 page	shelf-number	-	reader/shelf-number.html	並び
 page	shelf-org	-	reader/shelf-org.html	並び
+page	shelf-project-patterns	-	reader/shelf-project-patterns.html	並び
 page	shelf-self	-	reader/shelf-self.html	並び
+page	shelf-situation-analysis	-	reader/shelf-situation-analysis.html	並び
 page	shelf-translations	-	reader/shelf-translations.html	並び
 page	emotional-processing	10010 10030	reader/emotional-processing.html	感情処理の流れ（情動伝染・心理的境界・受容）と、処理しきれないものの防衛（投影・行動化）
 page	emotional-processing-mine	-	reader/emotional-processing-mine.html	やり方のページ（主に扱う小区分は置かない）
@@ -165,6 +167,7 @@ page	stages-defense	10030 10020	reader/stages-defense.html	段階と防衛
 page	method-design	07060 60050	reader/method-design.html	どの管理手法を採るかの総論（組織の形を環境に合わせる組織論の流れ・プロジェクトの手法の系譜・組み合わせる見方・状況の見立て・経営学の分析の枠組みの使いどころ）
 page	method-frameworks	07060 60050	reader/method-frameworks.html	経営学の分析の枠組み（7S・バランスト・スコアカード・ブルーオーシャン・BCG マトリクス・PESTEL・破壊的な技術・ジョブ理論・エフェクチュエーション）の原典と検証の論文を並べ、プロジェクトの状況の見立ての点検に使う使い方
 page	situation-analysis	07060	reader/situation-analysis.html	現状分析の手法（PESTEL・ファイブフォース・7S・SWOT・プロダクト・ポートフォリオ）を、何を見るかで分けて並べ、SWOT の成り立ちを史料の論文で確かめ、心理の現状分析の一事例へつなぐ
+page	guides-mind	07060 60050 10010	reader/guides-mind.html	プロジェクトの管理のガイドが、心理的安全性・信頼をどこまで書いているか（経営学・ソフトウェア・社会心理学）
 page	method-stages	07060 60050 10020	reader/method-stages.html	プロジェクトの管理手法の論文（CPM・アジャイルの実証・合う場）と、成人の発達段階の記述を並べた部品の組み方
 page	method-conditions	07060 60050	reader/method-conditions.html	プロジェクトの管理手法（CPM・クリティカルチェーン・アジャイル・スクラム・カンバン・リーン・ハイブリッド）とその選び方の枠組み（合う場・カネヴィン・厄介な問題）の適用条件を、論文の記述で並べたもの
 page	project	07060	reader/project.html	プロジェクトの語の定義（PMI・APM・AXELOS・英国政府の共通用語集・辞書）と、一時的な組織の研究（バッカー 2010）
@@ -278,8 +281,17 @@ page	project-pattern-facade	-	reader/project-pattern-facade.html	プロジェク
 page	asis-tobe-loops	-	reader/asis-tobe-loops.html	As-Is/To-Be の線の途中でずれに気づく点と三つの輪の図（工事中。区分は中身が入ってから当てる）
 page	design-words	-	reader/design-words.html	デザインルール・デザインパターン・デザイン理論の使い分け（題は仮・言葉の一覧・工事中。区分は当てない）
 page	design-rules	-	reader/design-rules.html	プロジェクトデザインの方法のデザイン（題は仮・目次・工事中。区分は当てない）
+page	project-guides	-	reader/project-guides.html	プロジェクトの設計に使えるガイドを並べた案内（工事中。研究の区分には当てない）
+page	guide-essence	-	reader/guide-essence.html	OMG の Essence の目次から、このサイトのページへつなぐ案内（工事中。研究の区分には当てない）
+page	guide-da	-	reader/guide-da.html	PMI の Disciplined Agile の約束と目標から、このサイトのページへつなぐ案内（工事中。研究の区分には当てない）
+page	guide-icb4	-	reader/guide-icb4.html	IPMA の能力の基準 ICB4 の要素から、このサイトのページへつなぐ案内（工事中。研究の区分には当てない）
+page	guide-praxis	-	reader/guide-praxis.html	Praxis Framework の人に関わる項目から、このサイトのページへつなぐ案内（工事中。研究の区分には当てない）
+page	guide-pm2	-	reader/guide-pm2.html	欧州委員会の PM² 概要（2026 年）の節から、このサイトのページへつなぐ案内（工事中。研究の区分には当てない）
+page	guide-ds120	-	reader/guide-ds120.html	デジタル庁の標準ガイドライン実践ガイドブック DS-120 の Stepから、このサイトのページへつなぐ案内（工事中。研究の区分には当てない）
+page	guide-charter	-	reader/guide-charter.html	総務省の実践ガイド「プロジェクト憲章の作成」のワークから、このサイトのページへつなぐ案内（工事中。研究の区分には当てない）
 page	debt-shapes	60050 07060 10020	reader/debt-shapes.html	負債の形を、技術的負債・マネジメントと組織の負債・自我の発達・理解負債・イノベーションのジレンマに当てる
 page	boundary-objects-ai	07060 80010	reader/boundary-objects-ai.html	境界物の論を、研究機関・Wikipedia・AI エージェントのチームに当てる
 page	stage-descriptions	10020	reader/stage-descriptions.html	成人の自我発達（クック＝グロイターの段階ごとの記述の一覧）
 page	structural-similarity	01010 80030	reader/structural-similarity.html	同型・形式的な類比・類推との違い（Claude の読み・2026-12-24）
 page	blind-men-elephant	01020 01010	reader/blind-men-elephant.html	仏典のたとえの語られ方・見方の並べ方（Claude の読み・2026-12-24）
+page	saintification	10010 01010	reader/saintification.html	内発的動機と、良い意味だけが残った五つの言葉のつなぎ（Claude の読み・2026-12-24）

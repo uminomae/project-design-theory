@@ -35,7 +35,7 @@
     {
      "const": "adapter",
      "title": "アダプタ",
-     "description": "アダプタ。外部ライブラリや標準ライブラリ（一般の語）を、このシステムの切り口（駆動源・創造の五段階など）で使えるようにつなぐ。一般の語の誤解を解く・足す・補うのも含む"
+     "description": "アダプタ。外部ライブラリや標準ライブラリ（一般の語）を、このシステムの切り口（駆動源・創造の五段階など）で使えるようにつなぐ。一般の語の誤解を解く・足す・補うのも含む。構造類似も群盲象を評すも、つなぐ形として受ける（§6 のアダプタの節）"
     },
     {
      "const": "test",
@@ -339,6 +339,27 @@
       "type": "string"
      },
      "description": "約束でつなぐもの。公開のページなら URL、ほかは名。並びに向きは無い"
+    },
+    "ground": {
+     "type": "object",
+     "required": [
+      "kind",
+      "note"
+     ],
+     "description": "<meta name=\"pd-adapts-ground\">。なぜつなげるのか。設計図書 §6",
+     "properties": {
+      "kind": {
+       "enum": [
+        "same-object",
+        "same-form",
+        "frame",
+        "same-word"
+       ]
+      },
+      "note": {
+       "type": "string"
+      }
+     }
     }
    }
   }

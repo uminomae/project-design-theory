@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「類推」
-- 性質（属性）：「重ねるもの」「系統性」「比べ方の中の位置」「典型的な過程」「思い出しにくさ」「答えに使える二つの例を比べる」「育ち」「仮説が生まれる所」
+- 性質（属性）：「研究での絞り方」「似ている点」「系統性」「比べ方の中の位置」「典型的な過程」「思い出しにくさ」「答えに使える二つの例を比べる」「育ち」「仮説が生まれる所」
 - つながり（関連）：「知能」「構造類似」「推論」「仮説思考」「創造的思考」
 - 制約：「類推と文字どおりの似かたを、二つに分かれるものと読まない」「候補の推論を、確かめる前から正しいと読まない」
 - 下位の組（見方）：「構造写像の論」「多重の制約の論」「知覚の側からの見方」
@@ -15,9 +15,9 @@
 <p class="fig-title"><b>類推のクラス図</b> <a class="info-i" href="#fig-analogy-definition-props" aria-label="類推のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-analogy-definition" data-zoom data-zoom-title="類推のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 928" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「類推」のクラスがあります。性質は、「重ねるもの」（ものの見た目でなく、ものどうしの関係）、「系統性」（高い次元の関係でつながった系ほど写されやすい）、「比べ方の中の位置」（主に関係が重なる）、「典型的な過程」（思い出す・対応づける・推測する・一般化する）、「思い出しにくさ」（離れた領域の例は自分から出にくい）、「答えに使える二つの例を比べる」（共通の構造が取り出されることがある）、「育ち」（関係の似かたを見ることが、年齢とともに強まる）、「仮説が生まれる所」（重ねて出た推測が候補になる所）です。下位の組「見方」に、「構造写像の論」「多重の制約の論」「知覚の側からの見方」が並びます。つながりの線が、「知能」（知能検査の類推の問題と、流動性知能への結びつき）、「構造類似」（類推が見つけて使う、重なっている関係）、「推論」（類推を、推論の形の一つとしてその下に置く）、「仮説思考」（仮説を立てる思考）、「創造的思考」（新しい考えを生み、確かめ、よくしていく力の全体）へ伸びます。読み違えを止める二つの制約の注があります：「類推と文字どおりの似かたを、二つに分かれるものと読まない」「候補の推論を、確かめる前から正しいと読まない」。">
-<rect width="1440" height="928" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="550" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 984" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「類推」のクラスがあります。性質は、「研究での絞り方」（見た目でなく、ものどうしの関係を重ねる）、「似ている点」（観察できる特徴のことも、構造のこともある）、「系統性」（高い次元の関係でつながった系ほど写されやすい）、「比べ方の中の位置」（主に関係が重なる）、「典型的な過程」（思い出す・対応づける・推測する・一般化する）、「思い出しにくさ」（離れた領域の例は自分から出にくい）、「答えに使える二つの例を比べる」（共通の構造が取り出されることがある）、「育ち」（関係の似かたを見ることが、年齢とともに強まる）、「仮説が生まれる所」（重ねて出た推測が候補になる所）です。下位の組「見方」に、「構造写像の論」「多重の制約の論」「知覚の側からの見方」が並びます。つながりの線が、「知能」（知能検査の類推の問題と、流動性知能への結びつき）、「構造類似」（類推・アナロジーのうち、構造が似ているもの）、「推論」（類推を、推論の形の一つとしてその下に置く）、「仮説思考」（仮説を立てる思考）、「創造的思考」（新しい考えを生み、確かめ、よくしていく力の全体）へ伸びます。読み違えを止める二つの制約の注があります：「類推と文字どおりの似かたを、二つに分かれるものと読まない」「候補の推論を、確かめる前から正しいと読まない」。">
+<rect width="1440" height="984" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="606" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">類推</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -25,35 +25,39 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">重ねるもの = ものの見た目でなく、ものどうしの関係</text>
-<a class="uml-link" href="#類推はものでなく関係を重ねる" aria-label="性質「系統性」の章へ"><title>性質「系統性」の章へ</title>
+<text x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">研究での絞り方 = 見た目でなく、ものどうしの関係を重ねる</text>
+<a class="uml-link" href="#類推アナロジーは何を指してきた語か" aria-label="性質「似ている点」の章へ"><title>性質「似ている点」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="241" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">系統性 = 高い次元の関係でつながった系ほど写されやすい</text>
+<text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">似ている点 = 観察できる特徴のことも、構造のこともある</text>
+</a>
+<a class="uml-link" href="#類推はものでなく関係を重ねる" aria-label="性質「系統性」の章へ"><title>性質「系統性」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="297" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">系統性 = 高い次元の関係でつながった系ほど写されやすい</text>
 </a>
 <a class="uml-link" href="#類推はものでなく関係を重ねる" aria-label="性質「比べ方の中の位置」の章へ"><title>性質「比べ方の中の位置」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="297" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">比べ方の中の位置 = 主に関係が重なる</text>
+<rect class="uml-link__hit" x="546.0" y="353" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">比べ方の中の位置 = 主に関係が重なる</text>
 </a>
 <a class="uml-link" href="#離れた例は思い出されにくい" aria-label="性質「典型的な過程」の章へ"><title>性質「典型的な過程」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="353" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">典型的な過程 = 思い出す・対応づける・推測する・一般化する</text>
+<rect class="uml-link__hit" x="546.0" y="409" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="443" font-size="19" text-anchor="start" fill="#0f172a">典型的な過程 = 思い出す・対応づける・推測する・一般化する</text>
 </a>
 <a class="uml-link" href="#離れた例は思い出されにくい" aria-label="性質「思い出しにくさ」の章へ"><title>性質「思い出しにくさ」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="409" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="443" font-size="19" text-anchor="start" fill="#0f172a">思い出しにくさ = 離れた領域の例は自分から出にくい</text>
+<rect class="uml-link__hit" x="546.0" y="465" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="499" font-size="19" text-anchor="start" fill="#0f172a">思い出しにくさ = 離れた領域の例は自分から出にくい</text>
 </a>
 <a class="uml-link" href="#離れた例は思い出されにくい" aria-label="性質「答えに使える二つの例を比べる」の章へ"><title>性質「答えに使える二つの例を比べる」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="465" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="499" font-size="19" text-anchor="start" fill="#0f172a">答えに使える二つの例を比べる = 共通の構造が取り出されること</text>
-<text class="uml-link__name" x="558.0" y="523" font-size="19" text-anchor="start" fill="#0f172a">がある</text>
+<rect class="uml-link__hit" x="546.0" y="521" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="555" font-size="19" text-anchor="start" fill="#0f172a">答えに使える二つの例を比べる = 共通の構造が取り出されること</text>
+<text class="uml-link__name" x="558.0" y="579" font-size="19" text-anchor="start" fill="#0f172a">がある</text>
 </a>
 <a class="uml-link" href="#関係を見る力は育ち構えで変わる" aria-label="性質「育ち」の章へ"><title>性質「育ち」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="545" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="579" font-size="19" text-anchor="start" fill="#0f172a">育ち = 関係の似かたを見ることが、年齢とともに強まる</text>
+<rect class="uml-link__hit" x="546.0" y="601" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="635" font-size="19" text-anchor="start" fill="#0f172a">育ち = 関係の似かたを見ることが、年齢とともに強まる</text>
 </a>
 <a class="uml-link" href="#類推は仮説をどこで生むか" aria-label="性質「仮説が生まれる所」の章へ"><title>性質「仮説が生まれる所」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="601" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="635" font-size="19" text-anchor="start" fill="#0f172a">仮説が生まれる所 = 重ねて出た推測が候補になる所</text>
+<rect class="uml-link__hit" x="546.0" y="657" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="691" font-size="19" text-anchor="start" fill="#0f172a">仮説が生まれる所 = 重ねて出た推測が候補になる所</text>
 </a>
 <a class="uml-link" href="intelligence-structure.html" aria-label="知能のページへ"><title>知能のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -68,7 +72,7 @@
 <text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">構造類似</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="143.0" font-size="12" text-anchor="start" fill="#334155">類推が見つけて使う、重なっている関係</text>
+<text x="238" y="143.0" font-size="11" text-anchor="start" fill="#334155">類推・アナロジーのうち、構造が似ているもの</text>
 <polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="reasoning.html" aria-label="推論のページへ"><title>推論のページへ</title>
 <rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -92,28 +96,28 @@
 <text x="238" y="380.0" font-size="13" text-anchor="start" fill="#334155">新しい考えを生み、確かめ、</text>
 <text x="238" y="395.0" font-size="13" text-anchor="start" fill="#334155">よくしていく力の全体</text>
 <polyline points="230,402.0 476,402.0 540.0,402.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<polyline points="840,696 840.0,676.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,660 L848.0,676.0 L832.0,676.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="688" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 見方</text>
-<line x1="570.0" y1="696" x2="1110.0" y2="696" stroke="#6d28d9" stroke-width="2"/>
-<line x1="570.0" y1="696" x2="570.0" y2="730" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,752 840.0,732.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,716 L848.0,732.0 L832.0,732.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="744" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 見方</text>
+<line x1="570.0" y1="752" x2="1110.0" y2="752" stroke="#6d28d9" stroke-width="2"/>
+<line x1="570.0" y1="752" x2="570.0" y2="786" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#何を重ねるかは構造だけでは決まらない" aria-label="「構造写像の論」の章へ"><title>「構造写像の論」の章へ</title>
-<rect x="450.0" y="730" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="570.0" y="765" font-size="17" text-anchor="middle" fill="#0f172a">構造写像の論</text>
+<rect x="450.0" y="786" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="570.0" y="821" font-size="17" text-anchor="middle" fill="#0f172a">構造写像の論</text>
 </a>
-<line x1="840.0" y1="696" x2="840.0" y2="730" stroke="#6d28d9" stroke-width="2"/>
+<line x1="840.0" y1="752" x2="840.0" y2="786" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#何を重ねるかは構造だけでは決まらない" aria-label="「多重の制約の論」の章へ"><title>「多重の制約の論」の章へ</title>
-<rect x="720.0" y="730" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="840.0" y="765" font-size="17" text-anchor="middle" fill="#0f172a">多重の制約の論</text>
+<rect x="720.0" y="786" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="840.0" y="821" font-size="17" text-anchor="middle" fill="#0f172a">多重の制約の論</text>
 </a>
-<line x1="1110.0" y1="696" x2="1110.0" y2="730" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1110.0" y1="752" x2="1110.0" y2="786" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#何を重ねるかは構造だけでは決まらない" aria-label="「知覚の側からの見方」の章へ"><title>「知覚の側からの見方」の章へ</title>
-<rect x="990.0" y="730" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1110.0" y="765" font-size="17" text-anchor="middle" fill="#0f172a">知覚の側からの見方</text>
+<rect x="990.0" y="786" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1110.0" y="821" font-size="17" text-anchor="middle" fill="#0f172a">知覚の側からの見方</text>
 </a>
-<path class="uml-link__edge" d="M20 820H1408L1420 832V908H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 820V832H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="854" font-size="17" text-anchor="start" fill="#0f172a">{類推と文字どおりの似かたを、二つに分かれるものと読まない}</text>
-<text x="36" y="886" font-size="17" text-anchor="start" fill="#0f172a">{候補の推論を、確かめる前から正しいと読まない}</text>
-<polyline points="1140.0,640 1432,640 1432,864.0 1420,864.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 876H1408L1420 888V964H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 876V888H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="910" font-size="17" text-anchor="start" fill="#0f172a">{類推と文字どおりの似かたを、二つに分かれるものと読まない}</text>
+<text x="36" y="942" font-size="17" text-anchor="start" fill="#0f172a">{候補の推論を、確かめる前から正しいと読まない}</text>
+<polyline points="1140.0,696 1432,696 1432,920.0 1420,920.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>類推を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

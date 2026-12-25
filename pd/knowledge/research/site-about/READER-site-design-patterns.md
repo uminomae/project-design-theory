@@ -3,8 +3,8 @@
 <div class="reader-lead glow-card" id="sdp-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いに Claude がページとプログラムを調べて答え、デザインパターンとこのサイトをつなぎ、パターンの名前でこのサイトの作りを読み替えています。</p>
 <p>問い：このサイトで、デザインパターンはどこでどのように使われているのでしょうか。</p>
-<p>今のところの答え：書き手は、コンテンツの整理とプログラムの二つで使っています。読者は、心や創造にくり返し出てくるものを、名前の付いた形で読めます。</p>
-<p>骨格：混ざりやすい三つの視点を分け、23 の一覧を置いてから、コンテンツの整理・プログラム・論とやり方の順に実物を見て、収まらない所へ進みます。</p>
+<p>今のところの答え：書き手は、コンテンツの整理とプログラムの二つで使っています。読者は、心や創造にくり返し出てくるものと、プロジェクトの進め方を設計する手順を、名前の付いた形で読めます。</p>
+<p>骨格：23 の一覧を先に置き、混ざりやすい三つの視点の見分け方を例でたどってから、コンテンツの整理・プログラム・論とやり方の順に実物を見て、収まらない所へ進みます。</p>
 </div>
 
 デザインパターンそのものの説明と来歴は、別のページにあります。
@@ -29,11 +29,34 @@
 <p>名前が分かると、このサイトの作りを、ソフトウェアで知られた形を手がかりに読めます。</p>
 </div>
 
+## 23 のパターンの一覧
+
+<!--OPEN-->
+
+23 のパターンを、三つの視点で並べます。誰が、何をするために使うかの違いです。
+
+<div><div class="tablefit ks-stack"><table><thead><tr><th>視点</th><th>誰が、何をするか</th><th>例</th></tr></thead><tbody><tr><td><b>① コンテンツの整理</b></td><td>書き手が、ページを分けて、つなぐ</td><td><a href="shelf-mind.html">心の動きの目次</a></td></tr><tr><td><b>② プログラム</b></td><td>書き手が、原稿をページにして届ける仕組みを作る</td><td>図を描く道具、検査の窓口</td></tr><tr><td><b>③ 論とやり方</b></td><td>読者が、書いてあることを持って帰り、自分の場面で使う</td><td><a href="design-flow.html">プロジェクトデザインのフロー</a></td></tr></tbody></table></div></div>
+
+<div><p>23 のうち、使っているものが 21、一部だけ重なるものが 2 です。パターンの名は下の説明へ、事例はその箇所へつながります。プログラムへのリンクは、2026 年 12 月 24 日の版の、その行を開きます。</p></div>
+
+### 使っている 21
+
+<div><p>一つのパターンを、さまざまな箇所で使っています。たとえば Facade と Strategy は、三つの視点のどれにもあります。欄の終わりの「違う所」は、パターンの定義と違う所です。</p><p>Facade と、①の Adapter は、設計で名を当てると決めてあるものです。ほかは、名は当てていませんが、同じ形で動いています。</p></div>
+
+<!--UML:interface デザインパターンを、このサイトに当てる-->
+<div><div class="tablefit ks-stack cases four"><table><thead><tr><th>パターン（ねらい）</th><th>① コンテンツの整理</th><th>② プログラム</th><th>③ 論とやり方</th></tr></thead><tbody><tr><td><a href="#facadeたくさんのページに一つの入口を付ける">Facade</a>（込み入った中身に、一つの入口を付ける）</td><td>目次：<a href="shelf-mind.html">心の動き</a>・<a href="shelf-ai-society.html">AI 社会</a>・<a href="site-architecture.html">ページの種類</a><br>AI への入口：<a href="https://uminomae.github.io/project-design-theory/llms.txt">llms.txt</a><br>違う所：道を示すまで。読み進めるのは読者</td><td>六十ほどの検査を、一度に動かす<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/scripts/check.sh#L15-L19">窓口</a></td><td>やり方：<a href="project-pattern-facade.html">プロジェクトのデザインパターン：ファサード</a><br>成果事例：<a href="design-flow.html#図の読み方">プロジェクトデザインのフロー</a></td></tr><tr><td><a href="#adapter一般の概念や外の論をこのサイトで扱えるようにつなぐ">Adapter</a>（口の合わないものを、求める口に変える）</td><td>外の論をつなぐ：<a href="mintzberg-schools.html">ミンツバーグの学派</a>・<a href="peirce-love-abduction.html">パースの創造的な愛</a><br>語をつなぐ：<a href="debt-shapes.html">負債の形</a>・<a href="intrinsic-motivation-misreadings.html">内発的動機の誤解</a></td><td>八つの検索先の返事を、<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/scripts/find_source.py#L427-L433">一つの形</a>に直す</td><td>やり方：<a href="project-pattern-adapter.html">プロジェクトのデザインパターン：アダプター</a><br>借りた構造を、自分の問いにつなぐ：<a href="fundamental-theorem-of-algebra-analogy.html#式の登場人物を仮に当てる">方程式の答えと自己</a>・<a href="analogy.html#類推は仮説をどこで生むか">熱と引力</a><br>違う所：出てきた答えは、確かめるまで推測</td></tr><tr><td><a href="#composite目次も一枚のページ">Composite</a>（部分と全体を、同じように扱う）</td><td>目次の中の目次：<a href="abilities.html">能力とは</a> → <a href="cognitive-abilities.html">頭脳の能力とされてきたもの</a><br>どちらも一枚と数える<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/pages.json#L5-L17">部品表</a><br>違う所：一枚が、いくつもの目次に入る</td><td>—</td><td>—</td></tr><tr><td><a href="#strategy同じサイトを読む見方をいくつか用意する">Strategy</a>（やり方を、取り替えられる部品にする）</td><td>このサイトを読む見方：<a href="site-c4.html">C4</a>・<a href="site-uml.html">UML</a>・<a href="site-dita.html">DITA</a><br>違う所：書き手でなく、読者が選ぶ</td><td>図の名前から描き方を引く<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/src/reader-microworlds.js#L2081-L2100">対応表</a>。例：<a href="euler-formula.html#同じ数を掛け続けると回り続けることがある">回り続ける点</a><br>背景の描き方を、使う人の機械に合わせて<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/src/bootstrap/shaders.js#L42-L52">選ぶ所</a></td><td>照らし合わせの二つのやり方：<a href="psyche-asis.html#九つの型--九つのレベル--81-の状況">エニアグラム</a>と<a href="psyche-asis.html#簡易版として--発達の段階を見る">発達の段階</a><br>違う所：書き手でなく、読者が選ぶ</td></tr><tr><td><a href="#observer言語が変わったことをみんなに知らせる">Observer</a>（一つが変わったら、見ているものへ知らせる）</td><td>—</td><td><a href="../ks/">欠損駆動思考</a>の言語の切り替え：<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/ks/src/i18n.js#L91-L93">合図を出す所</a>と<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/ks/src/main/page-language.js#L68">聞く所</a><br>AI の作業の節目：<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/.claude/settings.json#L33-L40">始まり</a>・<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/.claude/settings.json#L66-L78">道具を使う前</a><br>違う所：聞く相手は、前もって決まっている</td><td>—</td></tr><tr><td><a href="#ハーネスai-と作業するときの決まりと道具">Command</a>（頼みごとを物にして、溜めたり記録したりする）</td><td>—</td><td>窓を開く命令を<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/reports/index.js#L189-L199">登録する所</a>と<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/reports/generic-history.js#L213-L228">呼ぶ所</a><br>ChatGPT への頼みごとを、<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/scripts/ask-chatgpt.sh#L103-L107">番号の付いたファイル</a>に残す<br>節目に<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/.claude/settings.json#L38-L39">動かす命令</a>を書いておく<br>違う所：取り消しはしない</td><td>読者が持ち帰って Claude に貼る、<a href="stages-screener.html#claude-で再現する">頼む文</a><br>違う所：命令は、ふつうの文</td></tr><tr><td><a href="#chain-of-responsibility押されたリンクを受け持てる係に渡す">Chain of Responsibility</a>（受け持てる相手に当たるまで、順に渡す）</td><td>—</td><td>押されたリンクを、<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/src/reader-peek.js#L380-L406">小窓の係</a>が先に見る。受け持てなければ、<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/src/reader-flow.js#L69-L78">移動の係</a>へ渡る<br>違う所：順に渡すのは、ブラウザの仕組み</td><td>—</td></tr><tr><td><a href="#mediator窓の開け閉めを一つの係に集める">Mediator</a>（物どうしのやりとりを、一つの仲立ちに集める）</td><td>—</td><td>HOME の窓を預かる<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/src/app/modal-router.js#L4">係</a>。例：<a href="../index.html?about=">概要の窓</a><br>週のレビューの<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/.claude/skills/weekly-review/SKILL.md?plain=1#L10-L16">司令塔</a><br>違う所：仲立ちに仕事が集まる</td><td>—</td></tr><tr><td><a href="#背景の絵骨格は共通で部品を差し替える">Template Method</a>（手順の骨格を決め、一部の段を下位に任せる）</td><td>「〜とは」のページの様式：<a href="debt.html">負債とは</a>・<a href="uml.html">UML とは</a><br>違う所：部品の並びを決めた形</td><td>背景の絵の<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/scene/core.js#L336-L369">骨格</a>。絵柄ごとの段は<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/scene/scene-hold.js#L762-L772">差し替え</a><br>レビュー役に渡す<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/.claude/skills/weekly-review/reviewer-common.md?plain=1#L1-L7">共通の決まり</a>。持ち場だけを入れ替える<br>違う所：継承でなく、関数や文書を渡す</td><td>四つの見方に、<a href="fear-stages-personality.html#四つの見方に恐れから同じ三つの問いを当てる">同じ三つの問い</a>を同じ順で当てる<br>違う所：答えるのは読者</td></tr><tr><td><a href="#ページの印visitor-で読み方を足していく">Visitor</a>（要素の作りを変えずに、新しい操作を足す）</td><td>—</td><td>ページの印を読んで回る：<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/uml_form_marks.py#L509-L528">図を描く</a>・<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/uml_form_marks.py#L540">性質を書き出す</a>・<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/uml_alt.py#L36">図を文にする</a>・<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/scripts/check-uml-marks.py#L81">確かめる</a><br>違う所：ページは読まれるだけ</td><td>—</td></tr><tr><td><a href="#proxy押したときに初めて取りに行く">Proxy</a>（本物の代わりに立ち、要るときにつなぐ）</td><td>—</td><td>ほかのページの一節を開く小窓：<a href="mind-state-words.html#言葉ごとの受け取られ方">段階の特徴を開くリンク</a><br>押されて初めて<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/src/reader-peek.js#L272-L281">読みに行く所</a><br>違う所：一節だけを見せる</td><td>—</td></tr><tr><td><a href="#decorator出来たページに一つずつ重ねる">Decorator</a>（元を変えずに、外から機能を足す）</td><td>—</td><td>ページに順に重ねる<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/build-reader-lp.py#L2786-L2789">四つの係</a><br>重なったもの：<a href="debt.html#db-gist">概要の枠</a>・<a href="psyche-asis.html#llm-handover">AI への申し送り</a><br>違う所：読者は外せない</td><td>—</td></tr><tr><td><a href="#builder同じ手順で違うページを組み立てる">Builder</a>（組み立ての手順と、出来上がりの姿を分ける）</td><td>—</td><td><a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/build-reader-lp.py#L2584">同じ手順</a>に、<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/build-reader-lp.py#L70">ページごとの材料</a>を渡す。できたもの：<a href="debt.html">負債とは</a>・<a href="euler-formula.html">オイラーの式とは</a><br>違う所：組み立てる係は一つ</td><td>—</td></tr><tr><td><a href="#singleton窓を一つだけ作りみんなで使う">Singleton</a>（一つだけ作り、みんなで使う）</td><td>—</td><td>概要の小窓を、<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/src/ui/page-summary.js#L88-L102">一つだけ作る所</a>。使う所：リンクカードの「概要」と、<a href="design-flow.html">プロジェクトデザインのフロー</a>の<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/src/ui/design-flow.js#L211">図のリンク</a><br>図の拡大の窓を、<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/src/reader-peek.js#L429-L431">一つだけ作る所</a><br>違う所：一つなのは、開いているページの中だけ</td><td>—</td></tr><tr><td><a href="#interpreter一行の印を読み解いて図にする">Interpreter</a>（小さな言語の文法を決め、文を読み解く）</td><td>—</td><td>印の<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/uml_class_marks.py#L44">書き方</a>と<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/uml_class_marks.py#L89">読み解く所</a>。描けた図：<a href="debt.html#fig-debt-definition">負債の定義</a><br>違う所：文の中に文は入らない</td><td>—</td></tr><tr><td><a href="#prototype元の一節を写して手を加える">Prototype</a>（見本を複製し、手を加えて作る）</td><td><a href="site-game-world.html#ゲームワールドモデルで読む">ゲームワールドモデル</a>と<a href="site-grimoire.html#魔導書で読む">魔導書</a>の図。元の図を写し、箱の名を替える<br>違う所：箱の名のほかは変えない</td><td>一節を<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/src/reader-import.js#L59-L64">写して番号を外す所</a><br>カメラを<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/ks/src/main/bootstrap.js#L46-L52">写して、別の場面で使う所</a><br>写しが出る所：<a href="creation-framework-use.html#2-五つの語に当てはめる--いまどの段か">五つの語の説明</a><br>違う所：写す働きは、ブラウザと 3D の部品のもの</td><td>—</td></tr><tr><td><a href="#memento前に開いていた窓へ戻る">Memento</a>（ある時の状態を取っておき、後で戻す）</td><td>—</td><td>HOME で「戻る」を押したときに<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/src/app/modal-router.js#L380-L390">窓を戻す所</a><br>背景の設定を<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/main-graphic-mode-runtime.js#L18-L20">取っておく所</a>と<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/main-bootstrap.js#L41-L44">戻す所</a><br>枝がぶつかったら<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/scripts/sync-develop.sh#L94-L104">始める前に戻す所</a><br>違う所：住所は誰でも読める。枝の控えは Git が持つ</td><td>—</td></tr><tr><td><a href="#iterator棚に戻らずに次へ進む">Iterator</a>（中の作りを見せずに、順にたどらせる）</td><td>—</td><td>ページの終わりの「前へ・次へ」：<a href="abilities.html#能力を見る">能力とは</a>の下<br>ページの中身を、木の作りを知らなくても<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/scripts/page-index.py#L95-L99">順に取り出す所</a><br>前後を<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/build-reader-lp.py#L3000-L3012">棚から取り出す所</a><br>違う所：棚に載るページだけ</td><td>—</td></tr><tr><td><a href="#背景の絵骨格は共通で部品を差し替える">Bridge</a>（抽象と実装を離し、別々に変えられるようにする）</td><td>名前は一つ、中身はいくつもの論：<a href="debt.html#負債はこれまでどう言われてきたか">負債</a>・<a href="intrinsic-motivation.html#内発的動機はこれまでどう言われてきたか">内発的動機</a><br>違う所：一つをつながず、並べて見せる</td><td>絵の使い方（<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/main-bootstrap.js#L56-L72">本体の画面</a>・<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/graphics-entry.js#L37-L59">ページへの埋め込み</a>）と、<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/scene-module-loader.js#L5-L13">三つの絵柄</a>を離す。埋め込んだ例：<a href="../cs/reader/wave-vortex.html">渦のページ</a><br>違う所：クラスでなく、同じ名の関数でつなぐ</td><td>—</td></tr><tr><td><a href="#背景の絵骨格は共通で部品を差し替える">Factory Method</a>（何を作るかの判断を、下位に任せる）</td><td>—</td><td>骨格が<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/scene/core.js#L357">流れの絵を頼む所</a>。作るのは絵柄の側（<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/scene/scene.js#L335-L353">一つめ</a>・<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/scene/scene-hold.js#L113-L214">二つめ</a>）<br>違う所：継承でなく、関数を渡す</td><td>—</td></tr><tr><td><a href="#背景の絵骨格は共通で部品を差し替える">Abstract Factory</a>（組になる部品を、そろえて作る）</td><td>—</td><td>絵柄ごとに、星・点・流れを作る関数を<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/scene/core.js#L104-L116">組で受け取る所</a>。渡す組：<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/scene/scene.js#L926-L935">一つめ</a>・<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/scene/scene-hold.js#L762-L772">二つめ</a><br>違う所：工場のクラスは無く、関数の組</td><td>—</td></tr></tbody></table></div></div>
+
+<!--FIGURE:site-design-patterns-uml-->
+
+### 一部だけ重なる 2
+
+<div><p>同じ所はありますが、「使っている」と言うと、取り違えやすいものです。</p><div class="tablefit ks-stack cases four"><table><thead><tr><th>パターン（ねらい）</th><th>① コンテンツの整理</th><th>② プログラム</th><th>③ 論とやり方</th></tr></thead><tbody><tr><td><a href="#論の中身が23-のパターンと似て見える所">State</a>（中の状態が変わると、振る舞いも変わる）</td><td>—</td><td>点検の<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/.githooks/pre-commit#L27-L44">印の有無と古さ</a>で、門の答えが変わる<br>違う所：一つの門の中で確かめる</td><td><a href="creation-framework.html#五つの語と当てはめるときの見極め">創造の5段階</a>。どの語で見えるかで、問いが変わる<br>違う所：五つが同時に走る</td></tr><tr><td>Flyweight（共有して、たくさんの細かな物を支える）</td><td>一か所に書いた<a href="stage-descriptions.html#stage-features">段階の特徴</a>を、<a href="debt.html#段階によってどう受け取られうるか">負債とは</a>などから呼ぶ<br>違う所：ねらいは、食い違いを防ぐこと</td><td>一枚の図の中で、<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/uml_trunk.py#L401-L402">矢じりの形</a>を一度だけ書き、どの線からも<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/uml_trunk.py#L366">呼ぶ</a><br>違う所：数が少なく、軽くなるかは測っていない</td><td>—</td></tr></tbody></table></div></div>
+
 ## 混ざりやすい、三つの視点
 
 <!--OPEN-->
 
-<a id="sdp-views"></a>つながりのある二枚のページから見ていきます。「[負債の形とは](shape-of-debt.html)」と、「[負債の形を、技術・経営・心・理解に当てる](debt-shapes.html)」です。この二枚ができるまでを、順にたどります。
+<a id="sdp-views"></a>一覧の三つの欄は、混ざりやすいものです。見分け方を、つながりのある二枚のページでたどります。「[負債の形とは](shape-of-debt.html)」と、「[負債の形を、技術・経営・心・理解に当てる](debt-shapes.html)」です。この二枚ができるまでを、順にたどります。
 
 ### 分けて、つなぐ（①）
 
@@ -73,9 +96,9 @@
 
 ### 三つを、並べる
 
-章の順に並べると、次のようになります。
+三つの視点を、この二枚に当てると、次のようになります。
 
-<div><div class="tablefit ks-stack"><table><thead><tr><th>視点</th><th>誰が、何をするか</th><th>この二枚では</th></tr></thead><tbody><tr><td><b>① コンテンツの整理</b></td><td>書き手が、ページを分けて、つなぐ</td><td>形の話を分け、<a href="debt-shapes.html">当てるページ</a>が五つの論とつなぐ</td></tr><tr><td><b>② プログラム</b></td><td>書き手が、原稿をページにして届ける仕組みを作る</td><td>印から図を描き、組み立て、確かめる</td></tr><tr><td><b>③ 論とやり方</b></td><td>読者が、書いてあることを持って帰り、自分の場面で使う</td><td><a href="shape-of-debt.html">負債の形</a>という名前と、問いを持って帰る</td></tr></tbody></table></div></div>
+<div><div class="tablefit cols-2 ks-stack"><table><thead><tr><th>視点</th><th>この二枚では</th></tr></thead><tbody><tr><td><b>① コンテンツの整理</b></td><td>形の話を分け、<a href="debt-shapes.html">当てるページ</a>が五つの論とつなぐ</td></tr><tr><td><b>② プログラム</b></td><td>印から図を描き、組み立て、確かめる</td></tr><tr><td><b>③ 論とやり方</b></td><td><a href="shape-of-debt.html">負債の形</a>という名前と、問いを持って帰る</td></tr></tbody></table></div></div>
 
 このサイトは、プロジェクトの設計の仕方を伝えるガイドで、そのガイドも設計されています。設計の仕方のガイドを設計しているので、「設計」や「パターン」が、作る側の話にも、書いてあることの話にも出てきます。
 
@@ -90,25 +113,6 @@
 同じ Facade でも、目次はこのサイトの中でだけ入口になり、フローは、読者が自分のプロジェクトを見るときにも入口になります。
 
 負債の形を別のページに分けたのも、この線に沿っています。分けていないページでは、一枚が①と③の両方に当たることもあります。
-
-## 23 のパターンの一覧
-
-<!--OPEN-->
-
-<div><p>①②③の番号は、前の章の三つの視点です。①はコンテンツの整理、②はプログラム、③は論とやり方を指します。</p><p>23 のうち、使っているものが 21、一部だけ重なるものが 2 です。パターンの名は下の説明へ、事例はその箇所へつながります。プログラムへのリンクは、2026 年 12 月 24 日の版の、その行を開きます。</p></div>
-
-### 使っている 21
-
-<div><p>一つのパターンを、さまざまな箇所で使っています。たとえば Facade と Strategy は、三つの視点のどれにもあります。欄の終わりの「違う所」は、パターンの定義と違う所です。</p><p>Facade と、①の Adapter は、設計で名を当てると決めてあるものです。ほかは、名は当てていませんが、同じ形で動いています。</p></div>
-
-<!--UML:interface デザインパターンを、このサイトに当てる-->
-<div><div class="tablefit ks-stack cases four"><table><thead><tr><th>パターン（ねらい）</th><th>① コンテンツの整理</th><th>② プログラム</th><th>③ 論とやり方</th></tr></thead><tbody><tr><td><a href="#facadeたくさんのページに一つの入口を付ける">Facade</a>（込み入った中身に、一つの入口を付ける）</td><td>目次：<a href="shelf-mind.html">心の動き</a>・<a href="shelf-ai-society.html">AI 社会</a>・<a href="site-architecture.html">ページの種類</a><br>AI への入口：<a href="https://uminomae.github.io/project-design-theory/llms.txt">llms.txt</a><br>違う所：道を示すまで。読み進めるのは読者</td><td>六十ほどの検査を、一度に動かす<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/scripts/check.sh#L15-L19">窓口</a></td><td>やり方：<a href="project-pattern-facade.html">プロジェクトのデザインパターン：ファサード</a><br>成果事例：<a href="design-flow.html#図の読み方">プロジェクトデザインのフロー</a></td></tr><tr><td><a href="#adapter一般の概念や外の論をこのサイトで扱えるようにつなぐ">Adapter</a>（口の合わないものを、求める口に変える）</td><td>外の論をつなぐ：<a href="mintzberg-schools.html">ミンツバーグの学派</a>・<a href="peirce-love-abduction.html">パースの創造的な愛</a><br>語をつなぐ：<a href="debt-shapes.html">負債の形</a>・<a href="intrinsic-motivation-misreadings.html">内発的動機の誤解</a></td><td>八つの検索先の返事を、<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/scripts/find_source.py#L427-L433">一つの形</a>に直す</td><td>やり方：<a href="project-pattern-adapter.html">プロジェクトのデザインパターン：アダプター</a><br>借りた構造を、自分の問いにつなぐ：<a href="fundamental-theorem-of-algebra-analogy.html#式の登場人物を仮に当てる">方程式の答えと自己</a>・<a href="analogy.html#類推は仮説をどこで生むか">熱と引力</a><br>違う所：出てきた答えは、確かめるまで推測</td></tr><tr><td><a href="#composite目次も一枚のページ">Composite</a>（部分と全体を、同じように扱う）</td><td>目次の中の目次：<a href="abilities.html">能力とは</a> → <a href="cognitive-abilities.html">頭脳の能力とされてきたもの</a><br>どちらも一枚と数える<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/pages.json#L5-L17">部品表</a><br>違う所：一枚が、いくつもの目次に入る</td><td>—</td><td>—</td></tr><tr><td><a href="#strategy同じサイトを読む見方をいくつか用意する">Strategy</a>（やり方を、取り替えられる部品にする）</td><td>このサイトを読む見方：<a href="site-c4.html">C4</a>・<a href="site-uml.html">UML</a>・<a href="site-dita.html">DITA</a><br>違う所：書き手でなく、読者が選ぶ</td><td>図の名前から描き方を引く<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/src/reader-microworlds.js#L2081-L2100">対応表</a>。例：<a href="euler-formula.html#同じ数を掛け続けると回り続けることがある">回り続ける点</a><br>背景の描き方を、使う人の機械に合わせて<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/src/bootstrap/shaders.js#L42-L52">選ぶ所</a></td><td>照らし合わせの二つのやり方：<a href="psyche-asis.html#九つの型--九つのレベル--81-の状況">エニアグラム</a>と<a href="psyche-asis.html#簡易版として--発達の段階を見る">発達の段階</a><br>違う所：書き手でなく、読者が選ぶ</td></tr><tr><td><a href="#observer言語が変わったことをみんなに知らせる">Observer</a>（一つが変わったら、見ているものへ知らせる）</td><td>—</td><td><a href="../ks/">欠損駆動思考</a>の言語の切り替え：<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/ks/src/i18n.js#L91-L93">合図を出す所</a>と<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/ks/src/main/page-language.js#L68">聞く所</a><br>AI の作業の節目：<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/.claude/settings.json#L33-L40">始まり</a>・<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/.claude/settings.json#L66-L78">道具を使う前</a><br>違う所：聞く相手は、前もって決まっている</td><td>—</td></tr><tr><td><a href="#ハーネスai-と作業するときの決まりと道具">Command</a>（頼みごとを物にして、溜めたり記録したりする）</td><td>—</td><td>窓を開く命令を<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/reports/index.js#L189-L199">登録する所</a>と<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/reports/generic-history.js#L213-L228">呼ぶ所</a><br>ChatGPT への頼みごとを、<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/scripts/ask-chatgpt.sh#L103-L107">番号の付いたファイル</a>に残す<br>節目に<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/.claude/settings.json#L38-L39">動かす命令</a>を書いておく<br>違う所：取り消しはしない</td><td>読者が持ち帰って Claude に貼る、<a href="stages-screener.html#claude-で再現する">頼む文</a><br>違う所：命令は、ふつうの文</td></tr><tr><td><a href="#chain-of-responsibility押されたリンクを受け持てる係に渡す">Chain of Responsibility</a>（受け持てる相手に当たるまで、順に渡す）</td><td>—</td><td>押されたリンクを、<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/src/reader-peek.js#L380-L406">小窓の係</a>が先に見る。受け持てなければ、<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/src/reader-flow.js#L69-L78">移動の係</a>へ渡る<br>違う所：順に渡すのは、ブラウザの仕組み</td><td>—</td></tr><tr><td><a href="#mediator窓の開け閉めを一つの係に集める">Mediator</a>（物どうしのやりとりを、一つの仲立ちに集める）</td><td>—</td><td>HOME の窓を預かる<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/src/app/modal-router.js#L4">係</a>。例：<a href="../index.html?about=">概要の窓</a><br>週のレビューの<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/.claude/skills/weekly-review/SKILL.md?plain=1#L10-L16">司令塔</a><br>違う所：仲立ちに仕事が集まる</td><td>—</td></tr><tr><td><a href="#背景の絵骨格は共通で部品を差し替える">Template Method</a>（手順の骨格を決め、一部の段を下位に任せる）</td><td>「〜とは」のページの様式：<a href="debt.html">負債とは</a>・<a href="uml.html">UML とは</a><br>違う所：部品の並びを決めた形</td><td>背景の絵の<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/scene/core.js#L336-L369">骨格</a>。絵柄ごとの段は<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/scene/scene-hold.js#L762-L772">差し替え</a><br>レビュー役に渡す<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/.claude/skills/weekly-review/reviewer-common.md?plain=1#L1-L7">共通の決まり</a>。持ち場だけを入れ替える<br>違う所：継承でなく、関数や文書を渡す</td><td>四つの見方に、<a href="fear-stages-personality.html#四つの見方に恐れから同じ三つの問いを当てる">同じ三つの問い</a>を同じ順で当てる<br>違う所：答えるのは読者</td></tr><tr><td><a href="#ページの印visitor-で読み方を足していく">Visitor</a>（要素の作りを変えずに、新しい操作を足す）</td><td>—</td><td>ページの印を読んで回る：<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/uml_form_marks.py#L509-L528">図を描く</a>・<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/uml_form_marks.py#L540">性質を書き出す</a>・<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/uml_alt.py#L36">図を文にする</a>・<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/scripts/check-uml-marks.py#L81">確かめる</a><br>違う所：ページは読まれるだけ</td><td>—</td></tr><tr><td><a href="#proxy押したときに初めて取りに行く">Proxy</a>（本物の代わりに立ち、要るときにつなぐ）</td><td>—</td><td>ほかのページの一節を開く小窓：<a href="mind-state-words.html#言葉ごとの受け取られ方">段階の特徴を開くリンク</a><br>押されて初めて<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/src/reader-peek.js#L272-L281">読みに行く所</a><br>違う所：一節だけを見せる</td><td>—</td></tr><tr><td><a href="#decorator出来たページに一つずつ重ねる">Decorator</a>（元を変えずに、外から機能を足す）</td><td>—</td><td>ページに順に重ねる<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/build-reader-lp.py#L2786-L2789">四つの係</a><br>重なったもの：<a href="debt.html#db-gist">概要の枠</a>・<a href="psyche-asis.html#llm-handover">AI への申し送り</a><br>違う所：読者は外せない</td><td>—</td></tr><tr><td><a href="#builder同じ手順で違うページを組み立てる">Builder</a>（組み立ての手順と、出来上がりの姿を分ける）</td><td>—</td><td><a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/build-reader-lp.py#L2584">同じ手順</a>に、<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/build-reader-lp.py#L70">ページごとの材料</a>を渡す。できたもの：<a href="debt.html">負債とは</a>・<a href="euler-formula.html">オイラーの式とは</a><br>違う所：組み立てる係は一つ</td><td>—</td></tr><tr><td><a href="#singleton窓を一つだけ作りみんなで使う">Singleton</a>（一つだけ作り、みんなで使う）</td><td>—</td><td>概要の小窓を、<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/src/ui/page-summary.js#L88-L102">一つだけ作る所</a>。使う所：リンクカードの「概要」と、<a href="design-flow.html">プロジェクトデザインのフロー</a>の<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/src/ui/design-flow.js#L211">図のリンク</a><br>図の拡大の窓を、<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/src/reader-peek.js#L429-L431">一つだけ作る所</a><br>違う所：一つなのは、開いているページの中だけ</td><td>—</td></tr><tr><td><a href="#interpreter一行の印を読み解いて図にする">Interpreter</a>（小さな言語の文法を決め、文を読み解く）</td><td>—</td><td>印の<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/uml_class_marks.py#L44">書き方</a>と<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/uml_class_marks.py#L89">読み解く所</a>。描けた図：<a href="debt.html#fig-debt-definition">負債の定義</a><br>違う所：文の中に文は入らない</td><td>—</td></tr><tr><td><a href="#prototype元の一節を写して手を加える">Prototype</a>（見本を複製し、手を加えて作る）</td><td><a href="site-game-world.html#ゲームワールドモデルで読む">ゲームワールドモデル</a>と<a href="site-grimoire.html#魔導書で読む">魔導書</a>の図。元の図を写し、箱の名を替える<br>違う所：箱の名のほかは変えない</td><td>一節を<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/src/reader-import.js#L59-L64">写して番号を外す所</a><br>カメラを<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/ks/src/main/bootstrap.js#L46-L52">写して、別の場面で使う所</a><br>写しが出る所：<a href="creation-framework-use.html#2-五つの語に当てはめる--いまどの段か">五つの語の説明</a><br>違う所：写す働きは、ブラウザと 3D の部品のもの</td><td>—</td></tr><tr><td><a href="#memento前に開いていた窓へ戻る">Memento</a>（ある時の状態を取っておき、後で戻す）</td><td>—</td><td>HOME で「戻る」を押したときに<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/src/app/modal-router.js#L380-L390">窓を戻す所</a><br>背景の設定を<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/main-graphic-mode-runtime.js#L18-L20">取っておく所</a>と<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/main-bootstrap.js#L41-L44">戻す所</a><br>枝がぶつかったら<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/scripts/sync-develop.sh#L94-L104">始める前に戻す所</a><br>違う所：住所は誰でも読める。枝の控えは Git が持つ</td><td>—</td></tr><tr><td><a href="#iterator棚に戻らずに次へ進む">Iterator</a>（中の作りを見せずに、順にたどらせる）</td><td>—</td><td>ページの終わりの「前へ・次へ」：<a href="abilities.html#能力を見る">能力とは</a>の下<br>ページの中身を、木の作りを知らなくても<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/scripts/page-index.py#L95-L99">順に取り出す所</a><br>前後を<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/build-reader-lp.py#L3000-L3012">棚から取り出す所</a><br>違う所：棚に載るページだけ</td><td>—</td></tr><tr><td><a href="#背景の絵骨格は共通で部品を差し替える">Bridge</a>（抽象と実装を離し、別々に変えられるようにする）</td><td>名前は一つ、中身はいくつもの論：<a href="debt.html#負債はこれまでどう言われてきたか">負債</a>・<a href="intrinsic-motivation.html#内発的動機はこれまでどう言われてきたか">内発的動機</a><br>違う所：一つをつながず、並べて見せる</td><td>絵の使い方（<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/main-bootstrap.js#L56-L72">本体の画面</a>・<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/graphics-entry.js#L37-L59">ページへの埋め込み</a>）と、<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/scene-module-loader.js#L5-L13">三つの絵柄</a>を離す。埋め込んだ例：<a href="../cs/reader/wave-vortex.html">渦のページ</a><br>違う所：クラスでなく、同じ名の関数でつなぐ</td><td>—</td></tr><tr><td><a href="#背景の絵骨格は共通で部品を差し替える">Factory Method</a>（何を作るかの判断を、下位に任せる）</td><td>—</td><td>骨格が<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/scene/core.js#L357">流れの絵を頼む所</a>。作るのは絵柄の側（<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/scene/scene.js#L335-L353">一つめ</a>・<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/scene/scene-hold.js#L113-L214">二つめ</a>）<br>違う所：継承でなく、関数を渡す</td><td>—</td></tr><tr><td><a href="#背景の絵骨格は共通で部品を差し替える">Abstract Factory</a>（組になる部品を、そろえて作る）</td><td>—</td><td>絵柄ごとに、星・点・流れを作る関数を<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/scene/core.js#L104-L116">組で受け取る所</a>。渡す組：<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/scene/scene.js#L926-L935">一つめ</a>・<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/cs/src/scene/scene-hold.js#L762-L772">二つめ</a><br>違う所：工場のクラスは無く、関数の組</td><td>—</td></tr></tbody></table></div></div>
-
-<!--FIGURE:site-design-patterns-uml-->
-
-### 一部だけ重なる 2
-
-<div><p>同じ所はありますが、「使っている」と言うと、取り違えやすいものです。</p><div class="tablefit ks-stack cases four"><table><thead><tr><th>パターン（ねらい）</th><th>① コンテンツの整理</th><th>② プログラム</th><th>③ 論とやり方</th></tr></thead><tbody><tr><td><a href="#論の中身が23-のパターンと似て見える所">State</a>（中の状態が変わると、振る舞いも変わる）</td><td>—</td><td>点検の<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/.githooks/pre-commit#L27-L44">印の有無と古さ</a>で、門の答えが変わる<br>違う所：一つの門の中で確かめる</td><td><a href="creation-framework.html#五つの語と当てはめるときの見極め">創造の5段階</a>。どの語で見えるかで、問いが変わる<br>違う所：五つが同時に走る</td></tr><tr><td>Flyweight（共有して、たくさんの細かな物を支える）</td><td>一か所に書いた<a href="stage-descriptions.html#stage-features">段階の特徴</a>を、<a href="debt.html#段階によってどう受け取られうるか">負債とは</a>などから呼ぶ<br>違う所：ねらいは、食い違いを防ぐこと</td><td>一枚の図の中で、<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/uml_trunk.py#L401-L402">矢じりの形</a>を一度だけ書き、どの線からも<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/uml_trunk.py#L366">呼ぶ</a><br>違う所：数が少なく、軽くなるかは測っていない</td><td>—</td></tr></tbody></table></div></div>
 
 ## ① 書き手が、コンテンツを整理するために使う
 
@@ -164,9 +168,71 @@ Bridge は、動くときに実装を一つつなぎます。一般の語のペ�
 
 どれも、初めからパターンを選んで書いたものではなく、名は後から当てています。
 
+働く場所ごとに、代表を一つずつ見ていきます。画面と組み立ての、ほかのパターンは、章の終わりに畳んであります。
+
 ### Builder：同じ手順で、違うページを組み立てる
 
 一枚ごとに原稿とひな形を渡すと、同じ手順でページができます。頭の帯や目次の決まりを変えるときは、手順の側を直して作り直せば、どのページにもそろって入ります。
+
+### ハーネス：AI と作業するときの、決まりと道具
+
+このサイトは、AI（Claude）と一緒に作っています。頼むたびに同じ注意を言わなくても済むように、決まりと道具を、AI の作業のまわりに組んであります。この組み合わせを、ここではハーネスと呼びます。
+
+**節目に動く：Observer と Command**
+
+AI の作業には、始める・道具を使う・終える、という節目があります。[設定](https://github.com/uminomae/project-design-theory/blob/main/.claude/settings.json)には、どの節目に何を動かすかが書いてあります。節目が来ると合図が出て、登録してある道具が動きます。ここが Observer です。
+
+登録してあるのは、動かす命令そのものです。合図を出す側は、中で何をするのかを知らずに動かします。頼みごとを物として渡す Command の形です。
+
+**順に確かめる：三つの門**
+
+直した中身を記録（commit）する前に、三つの門が順に見ます。公開してよい中身か、pjdhiro の言葉に出どころが付いているか、公開ページの点検を済ませたか、です。引っかかった門が、そこで止めます。
+
+Chain of Responsibility に似て見えますが、ねらいが違います。Chain は、受け持てる相手を一人探します。三つの門は、全部を通ることを求めます。
+
+<details><summary>詳しく — ハーネスで見える、ほかの五つ（Facade・Adapter・Command・Mediator と Template Method・Memento）</summary>
+
+**一つ呼べば済む：Facade**
+
+検査は六十ほどあります。[検査の窓口](https://github.com/uminomae/project-design-theory/blob/main/scripts/check.sh)を一つ呼ぶと全部が動き、終わりに、落ちたものの名前が並びます。一つずつ、じかに呼ぶこともできます。
+
+**違う返事を、同じ形にそろえる：Adapter**
+
+論文を探す[道具](https://github.com/uminomae/project-design-theory/blob/main/scripts/find_source.py)は、八つの検索先に尋ねます。返事の形は、先ごとに違います。先ごとに受け口があり、どの返事も「どこで見つけたか・行き先・無料で読めるか」という同じ形に直してから並べます。
+
+**頼みごとを残す：Command**
+
+ChatGPT にレビューを頼むときは、[頼む文](https://github.com/uminomae/project-design-theory/blob/main/scripts/ask-chatgpt.sh)を番号の付いたファイルにして、返事と並べて置きます。どの版を読ませ、何を頼んだかを、後からたどれます。
+
+**手分けして読む：Mediator と Template Method**
+
+週のまとめの[レビュー](https://github.com/uminomae/project-design-theory/blob/main/.claude/skills/weekly-review/SKILL.md)では、いくつもの AI が、持ち場を分けて読みます。読む役どうしは話しません。司令塔が報告を集め、重なりを見て、一つにまとめます。
+
+読む役には、同じ[決まりの文書](https://github.com/uminomae/project-design-theory/blob/main/.claude/skills/weekly-review/reviewer-common.md)を渡します。読み方と報告の形は決まっていて、持ち場だけが違います。手順の骨格を決めて一部を任せる、Template Method の形です。
+
+**始める前の姿に戻す：Memento**
+
+作業の枝を新しい版の上に載せ直すとき、ほかの直しとぶつかることがあります。[道具](https://github.com/uminomae/project-design-theory/blob/main/scripts/sync-develop.sh)は、ぶつかると始める前の姿に戻し、どのファイルでぶつかったかを知らせます。
+
+</details>
+
+### ページの印：Visitor で、読み方を足していく
+
+どのページにも、種類・文責・状態などの印が付いています。題の隣の小さな i を押すと、その一部が見えます。語の意味や、ほかの語とのつながりも、原稿に印で書いてあります。
+
+印を読んで回る道具は、いくつもあります。図を描く道具、図の説明を文にする道具、部品表を作る道具、決まりどおりかを確かめる道具です。新しい道具を足しても、ページの側は直さずに済みます。要素の作りを変えずに操作を足す所が、Visitor に似ています。
+
+印は、このサイトの見方ごとに分かれています。[ナレッジタイプ](site-knowledge-type.html)は一枚の働きを、[DITA](site-dita.html) は中身の型を、[UML](site-uml.html) は概念どうしの関係を書きます。
+
+### AI に読ませる所：申し送りを重ねる
+
+このサイトは、人だけでなく、AI にも読まれます。ページの組み立てでは、出来たページに「LLM への申し送り事項」という畳みを重ねます。そのページを取り違えずに読むための注意を、AI に向けて書いたものです。本文には手を入れずに足すので、Decorator の一つです。
+
+### 画面と組み立ての、ほかのパターン
+
+どこで何をしているかは、[一覧の表](#使っている-21)にあります。ここには、それぞれがどう動いているかを書いています。
+
+<details><summary>詳しく — ページを組み立てる所（Decorator・Interpreter）</summary>
 
 ### Decorator：出来たページに、一つずつ重ねる
 
@@ -175,6 +241,10 @@ Bridge は、動くときに実装を一つつなぎます。一般の語のペ�
 ### Interpreter：一行の印を読み解いて、図にする
 
 「〜とは」のページにある定義の図は、手で描いていません。原稿に「この語には、こういう性質がある」という決まった書き方の一行を置くと、プログラムがそれを読み解いて図にします。文章を直すときに、図の材料も同じ場所で直せます。
+
+</details>
+
+<details><summary>詳しく — 画面を動かす所（Proxy から Chain of Responsibility までの九つ）</summary>
 
 ### Proxy：押したときに、初めて取りに行く
 
@@ -214,6 +284,16 @@ HOME では、同じ切り替えを Mediator の係がまとめて受けてい�
 
 読み終えたページの下に、「前へ」と「次へ」があります。どの棚の何番目にいるかを読者が覚えていなくても、並びをたどれます。前後は、ページを組み立てるときに、棚の並びから取り出しています。
 
+### Chain of Responsibility：押されたリンクを、受け持てる係に渡す
+
+このサイトのページ内リンクには、小窓で開くものと、その場所へ移るものがあります。リンクが押されると、小窓の係が先に見ます。小窓で開けるものなら、そこで受け持って終わります。開けないものは、移動の係へ渡ります。
+
+リンクを置く側は、どちらの係が受け持つかを気にせずに済みます。
+
+</details>
+
+<details><summary>詳しく — 背景の絵（四つが重なる所）</summary>
+
 ### 背景の絵：骨格は共通で、部品を差し替える
 
 [創造とは](../cs/)の背景では、星や流れの絵が動いています。絵柄はいくつかあり、そのうち二つは、同じ骨格から作られています。ここには、四つのパターンが重なっています。
@@ -222,61 +302,7 @@ HOME では、同じ切り替えを Mediator の係がまとめて受けてい�
 
 四人の本では、クラスの継承を使って段を任せる形が多く出てきます。ここでは、関数を渡して任せています。
 
-### Chain of Responsibility：押されたリンクを、受け持てる係に渡す
-
-このサイトのページ内リンクには、小窓で開くものと、その場所へ移るものがあります。リンクが押されると、小窓の係が先に見ます。小窓で開けるものなら、そこで受け持って終わります。開けないものは、移動の係へ渡ります。
-
-リンクを置く側は、どちらの係が受け持つかを気にせずに済みます。
-
-### ハーネス：AI と作業するときの、決まりと道具
-
-このサイトは、AI（Claude）と一緒に作っています。頼むたびに同じ注意を言わなくても済むように、決まりと道具を、AI の作業のまわりに組んであります。この組み合わせを、ここではハーネスと呼びます。
-
-**節目に動く：Observer と Command**
-
-AI の作業には、始める・道具を使う・終える、という節目があります。[設定](https://github.com/uminomae/project-design-theory/blob/main/.claude/settings.json)には、どの節目に何を動かすかが書いてあります。節目が来ると合図が出て、登録してある道具が動きます。ここが Observer です。
-
-登録してあるのは、動かす命令そのものです。合図を出す側は、中で何をするのかを知らずに動かします。頼みごとを物として渡す Command の形です。
-
-**順に確かめる：三つの門**
-
-直した中身を記録（commit）する前に、三つの門が順に見ます。公開してよい中身か、pjdhiro の言葉に出どころが付いているか、公開ページの点検を済ませたか、です。引っかかった門が、そこで止めます。
-
-Chain of Responsibility に似て見えますが、ねらいが違います。Chain は、受け持てる相手を一人探します。三つの門は、全部を通ることを求めます。
-
-**一つ呼べば済む：Facade**
-
-検査は六十ほどあります。[検査の窓口](https://github.com/uminomae/project-design-theory/blob/main/scripts/check.sh)を一つ呼ぶと全部が動き、終わりに、落ちたものの名前が並びます。一つずつ、じかに呼ぶこともできます。
-
-**違う返事を、同じ形にそろえる：Adapter**
-
-論文を探す[道具](https://github.com/uminomae/project-design-theory/blob/main/scripts/find_source.py)は、八つの検索先に尋ねます。返事の形は、先ごとに違います。先ごとに受け口があり、どの返事も「どこで見つけたか・行き先・無料で読めるか」という同じ形に直してから並べます。
-
-**頼みごとを残す：Command**
-
-ChatGPT にレビューを頼むときは、[頼む文](https://github.com/uminomae/project-design-theory/blob/main/scripts/ask-chatgpt.sh)を番号の付いたファイルにして、返事と並べて置きます。どの版を読ませ、何を頼んだかを、後からたどれます。
-
-**手分けして読む：Mediator と Template Method**
-
-週のまとめの[レビュー](https://github.com/uminomae/project-design-theory/blob/main/.claude/skills/weekly-review/SKILL.md)では、いくつもの AI が、持ち場を分けて読みます。読む役どうしは話しません。司令塔が報告を集め、重なりを見て、一つにまとめます。
-
-読む役には、同じ[決まりの文書](https://github.com/uminomae/project-design-theory/blob/main/.claude/skills/weekly-review/reviewer-common.md)を渡します。読み方と報告の形は決まっていて、持ち場だけが違います。手順の骨格を決めて一部を任せる、Template Method の形です。
-
-**始める前の姿に戻す：Memento**
-
-作業の枝を新しい版の上に載せ直すとき、ほかの直しとぶつかることがあります。[道具](https://github.com/uminomae/project-design-theory/blob/main/scripts/sync-develop.sh)は、ぶつかると始める前の姿に戻し、どのファイルでぶつかったかを知らせます。
-
-### ページの印：Visitor で、読み方を足していく
-
-どのページにも、種類・文責・状態などの印が付いています。題の隣の小さな i を押すと、その一部が見えます。語の意味や、ほかの語とのつながりも、原稿に印で書いてあります。
-
-印を読んで回る道具は、いくつもあります。図を描く道具、図の説明を文にする道具、部品表を作る道具、決まりどおりかを確かめる道具です。新しい道具を足しても、ページの側は直さずに済みます。要素の作りを変えずに操作を足す所が、Visitor に似ています。
-
-印は、このサイトの見方ごとに分かれています。[ナレッジタイプ](site-knowledge-type.html)は一枚の働きを、[DITA](site-dita.html) は中身の型を、[UML](site-uml.html) は概念どうしの関係を書きます。
-
-### AI に読ませる所：申し送りを重ねる
-
-このサイトは、人だけでなく、AI にも読まれます。ページの組み立てでは、出来たページに「LLM への申し送り事項」という畳みを重ねます。そのページを取り違えずに読むための注意を、AI に向けて書いたものです。本文には手を入れずに足すので、Decorator の一つです。
+</details>
 
 ## ③ 読み手が、論とやり方をパターンとして読む
 
@@ -284,39 +310,29 @@ ChatGPT にレビューを頼むときは、[頼む文](https://github.com/umino
 
 <a id="sdp-own"></a>ここで見るのは、ページの作り方ではなく、ページに書いてある論とやり方です。このサイトには、くり返し出てくるものを見つけ、名前を付けて書き出しているページがあります。
 
-GoF の 23 そのものの説明は「[デザインパターンとは](design-patterns.html)」にあります。この章のページが書いているのは、ソフトウェアの設計ではなく、心や創造や組織に、くり返し出てくるものです。
+GoF の 23 そのものの説明は「[デザインパターンとは](design-patterns.html)」にあります。この章のページが書いているのは、ソフトウェアの設計ではなく、心や創造、組織やプロジェクトに、くり返し出てくるものです。
 
 ### 名前を付けて、書き出しているページ
 
 ガンマたち四人は、設計のうまい人は、たくさんの経験に頼っていると見ていました（<a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">1993 年の論文</a> 1 頁）。経験が名前の付いた形で置いてあれば、次の人は、同じことを一から見つけ直さずに済みます。次のページは、同じことをしようとしているように見えます。
 
-<div><div class="tablefit ks-stack"><table><thead><tr><th>ページ</th><th>くり返し出てくるもの</th><th>付いている名前</th><th>パターンと比べると</th></tr></thead><tbody><tr><td><a href="creation-framework.html">創造の現状分析フレームワークとは</a></td><td>物事が生まれる動き。pjdhiro が 25 年使ってきた感覚を、言葉にしたもの</td><td>場・波・縁・渦・束</td><td>どこで何が起きているかを見る語で、解き方は、<a href="creation-framework-use.html">やり方のページ</a>が受け持つ</td></tr><tr><td><a href="shape-of-debt.html">負債の形とは</a></td><td>後に回した差が積もり、圧のかかる場面で表に出る</td><td>負債の形</td><td>場面・成り行き・返し方を、例と並べて書いている。中心は問題の形で、返し方は短い</td></tr><tr><td><a href="defense-mechanisms.html">心理的防衛機制とは</a></td><td>心が、不安や苦痛から自分を守る動き</td><td>投影・抑圧など。心理学の研究が付けた名前</td><td>多くは無意識の動きで、選んで使う解き方ではない</td></tr><tr><td><a href="psyche-effectuation.html">エフェクチュエーションを実際にやるときの、細かな知識</a></td><td>先の読めない場面での、事業の始め方</td><td>手中の鳥など五つの原則。外の論の名前</td><td>このサイトが足しているのは、原則を使うときの問いと、知識の在りか</td></tr><tr><td><a href="information-processing-patterns.html">情報処理のデザインパターン</a></td><td>情報を受けて、変えて、渡すやり方</td><td>受けて解く・変える・選ぶ、など</td><td>名前だけを先に並べた、工事中のページ</td></tr></tbody></table></div></div>
+<div><div class="tablefit ks-stack"><table><thead><tr><th>ページ</th><th>くり返し出てくるもの</th><th>付いている名前</th><th>パターンと比べると</th></tr></thead><tbody><tr><td><a href="project-pattern-adapter.html">プロジェクトのデザインパターン：アダプター</a></td><td>言葉や見方の違う人や知識が、そのままではつながらない</td><td>アダプター。GoF の名前</td><td>場面と手順を、例と並べて書いている。ソフトウェアの部品でなく、人が行う</td></tr><tr><td><a href="project-pattern-facade.html">プロジェクトのデザインパターン：ファサード</a></td><td>中が込み入っていて、初めての人が、どこから見ればよいか分からない</td><td>ファサード。GoF の名前</td><td>アダプターと同じ。入口になるのは、いくつかの言葉を並べた目次</td></tr><tr><td><a href="creation-framework.html">創造の現状分析フレームワークとは</a></td><td>物事が生まれる動き。pjdhiro が 25 年使ってきた感覚を、言葉にしたもの</td><td>場・波・縁・渦・束</td><td>どこで何が起きているかを見る語で、解き方は、<a href="creation-framework-use.html">やり方のページ</a>が受け持つ</td></tr><tr><td><a href="shape-of-debt.html">負債の形とは</a></td><td>後に回した差が積もり、圧のかかる場面で表に出る</td><td>負債の形</td><td>場面・成り行き・返し方を、例と並べて書いている。中心は問題の形で、返し方は短い</td></tr><tr><td><a href="defense-mechanisms.html">心理的防衛機制とは</a></td><td>心が、不安や苦痛から自分を守る動き</td><td>投影・抑圧など。心理学の研究が付けた名前</td><td>多くは無意識の動きで、選んで使う解き方ではない</td></tr><tr><td><a href="psyche-effectuation.html">エフェクチュエーションを実際にやるときの、細かな知識</a></td><td>先の読めない場面での、事業の始め方</td><td>手中の鳥など五つの原則。外の論の名前</td><td>このサイトが足しているのは、原則を使うときの問いと、知識の在りか</td></tr><tr><td><a href="information-processing-patterns.html">情報処理のデザインパターン</a></td><td>情報を受けて、変えて、渡すやり方</td><td>受けて解く・変える・選ぶ、など</td><td>名前だけを先に並べた、工事中のページ</td></tr></tbody></table></div></div>
 
-名前には、このサイトで付けたものと、外の論から借りたものがあります。初めからデザインパターンとして書いているのは、最後の一枚だけです。
+名前には、このサイトで付けたものと、外の論から借りたものがあります。初めからデザインパターンとして書いているのは、上の二枚と、最後の一枚です。
 
 四人の一覧に入ったのは、実際に使われて、うまくいったものでした（<a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">1993 年の論文</a> 2 頁）。上のページの名前が、ほかの人の場面でも役に立つかは、ページごとに確かめている途中です。
 
 ### Facade：込み入った営みを、四つの語で見渡す
 
-プロジェクトの中では、たくさんのことが同時に起きています。「[プロジェクトデザインのフロー](design-flow.html)」は、それを、現状を分析する・構想する・設計する・実行する、の四つの語で見渡せる一枚の図にしています。
+「[プロジェクトデザインのフロー](design-flow.html)」は、プロジェクトの中で同時に起きていることを、現状を分析する・構想する・設計する・実行する、の四つの語で見渡せる一枚の図にしています。読者は、中を全部知らなくても、自分のプロジェクトがいまどこにあるかを、この四つの語で見始められます。
 
-四つの語は、それぞれが入口です。「構想する」は、図では一つの処理のように描いてありますが、中ではたくさんのことが参照され、呼び出されています（「[図の読み方](design-flow.html#図の読み方)」）。読者は、中を全部知らなくても、自分のプロジェクトがいまどこにあるかを、四つの語で見始められます。詳しく知りたい所だけ、図の緑のラベルから、そのページをじかに開けます。
-
-こうした入口を、プロジェクトで作る手順にしたものが「[プロジェクトのデザインパターン：ファサード](project-pattern-facade.html)」です。
+こうした入口を、プロジェクトで作る手順は「[プロジェクトのデザインパターン：ファサード](project-pattern-facade.html)」にあります。
 
 ### Adapter：借りた構造を、自分の問いにつなぐ
 
-いま抱えている問いを、手持ちの言葉だけでは考えにくいことがあります。そのとき、よく調べられた別の分野の構造を借りる、というやり方があります。借りる側と自分の問いでは言葉が違うので、間に対応の表を置きます。この表が、Adapter の役をします。
+「[代数学の基本定理から、構造の類似を考える](fundamental-theorem-of-algebra-analogy.html#式の登場人物を仮に当てる)」は、数学の構造を借りて、手持ちの言葉だけでは考えにくい問いを考えるページです。間に対応の表を置く所が、Adapter に当たります。プログラムの Adapter と違い、出てきた答えは、確かめるまで推測です。
 
-たとえば「[代数学の基本定理から、構造の類似を考える](fundamental-theorem-of-algebra-analogy.html#式の登場人物を仮に当てる)」では、方程式を「いま抱えている一つの問い」に、方程式の答えを「ありうる自己」に、仮に当てています。数学の側は書き換えません。進め方は、読者が別の題材でも使えます。
-
-<div><div class="tablefit ks-stack"><table><thead><tr><th>順</th><th>すること</th><th>このページの例</th></tr></thead><tbody><tr><td>1</td><td>登場人物を、一つずつ仮に当てる</td><td>方程式の答えを、ありうる自己に当てる</td></tr><tr><td>2</td><td>借りた側で起きることを、当てた先の言葉で読む</td><td>数直線の上だけで探すと、答えが足りない。認知できる側だけで探すと、答えが無いと出るのではないか</td></tr><tr><td>3</td><td><a href="fundamental-theorem-of-algebra-analogy.html#当たらない所">当たらない所</a>を挙げる</td><td>方程式の答えは止まって並ぶだけで、動かない</td></tr><tr><td>4</td><td>残ったものを、<a href="fundamental-theorem-of-algebra-analogy.html#駆動源に返すもの">元の問いに返す</a></td><td>駆動源が無いのではなく、探す軸が一本足りないのかもしれない</td></tr></tbody></table></div></div>
-
-科学にも、同じやり方があります。マクスウェルは、熱の流れと引力の決まりが同じ形の式になることに目を留めました。引力の中心を熱源に、ポテンシャルを温度に置き換えると、片方の知識をもう片方で使えます（「[類推とは](analogy.html#類推は仮説をどこで生むか)」）。
-
-プログラムの Adapter と違い、つながっても、出てきた答えが正しいとは限りません。答えは、確かめるまで推測です。3 の順は、そのために要ります。
-
-この進め方を、プロジェクトで使う手順にしたものが「[プロジェクトのデザインパターン：アダプター](project-pattern-adapter.html)」です。
+対応の表を、プロジェクトで作る手順は「[プロジェクトのデザインパターン：アダプター](project-pattern-adapter.html)」にあります。
 
 ### Strategy：同じ目的の、いくつかのやり方を読む
 

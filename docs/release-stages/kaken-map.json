@@ -1,14 +1,14 @@
 {
  "counts": {
-  "pages": 280,
-  "mapped_pages": 142,
+  "pages": 292,
+  "mapped_pages": 144,
   "sho": 296,
   "touched": 44,
   "chu": 66,
   "chu_touched": 19,
   "dai": 13,
   "dai_touched": 8,
-  "unmapped_n": 138
+  "unmapped_n": 148
  },
  "dai": [
   {
@@ -50,7 +50,8 @@
         "consciousness",
         "knowledge-trust",
         "structural-similarity",
-        "blind-men-elephant"
+        "blind-men-elephant",
+        "saintification"
        ]
       },
       {
@@ -419,6 +420,7 @@
         "method-design",
         "method-frameworks",
         "situation-analysis",
+        "guides-mind",
         "method-stages",
         "method-conditions",
         "project",
@@ -575,11 +577,13 @@
         "psychological-safety-en",
         "emotional-processing",
         "self-other-boundary",
+        "guides-mind",
         "william-james-self-ja",
         "emotion",
         "emotion-history",
         "what-is-interpersonal-skills",
-        "knowledge-trust"
+        "knowledge-trust",
+        "saintification"
        ]
       },
       {
@@ -2270,6 +2274,7 @@
         "witness-and-code",
         "method-design",
         "method-frameworks",
+        "guides-mind",
         "method-stages",
         "method-conditions",
         "debt-shapes"
@@ -2594,6 +2599,7 @@
   "method-design": "プロジェクトの進め方をデザインする — どの管理手法を採るか",
   "method-frameworks": "経営学の分析の枠組みを、いつ・どう使うか — 進め方を組むときの点検の道具として",
   "situation-analysis": "プロジェクトの現状を、どう分析するか — 現状分析の手法の案内",
+  "guides-mind": "プロジェクトのガイドは、心の側をどこまで書いているか",
   "method-stages": "メンバーの自我の発達段階から、進め方をデザインする",
   "method-conditions": "プロジェクト手法の適用条件",
   "project": "プロジェクトとは",
@@ -2637,6 +2643,7 @@
   "boundary-objects-ai": "境界物の論を、AI と働く場に当てる",
   "stage-descriptions": "クック＝グロイターの段階の記述",
   "structural-similarity": "構造類似とは",
-  "blind-men-elephant": "群盲象を評すとは"
+  "blind-men-elephant": "群盲象を評すとは",
+  "saintification": "良い意味だけが残った言葉を集める"
  }
 }

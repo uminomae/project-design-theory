@@ -1077,6 +1077,62 @@ PAGES = [
         "flow",
     ),
     (
+        # プロジェクトを設計する人のためのガイド：ほかのガイドと並べる案内（目次・工事中・noindex・2026-12-24・#285）
+        ROOT / "knowledge/research/similar-guides/READER-project-guides.md",
+        ROOT / "scripts/reader-project-guides-template.html",
+        ROOT / "reader/project-guides.html",
+        "flow",
+    ),
+    (
+        # OMG の Essence に接続する：ガイドの目次から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        ROOT / "knowledge/research/similar-guides/READER-guide-essence.md",
+        ROOT / "scripts/reader-guide-essence-template.html",
+        ROOT / "reader/guide-essence.html",
+        "flow",
+    ),
+    (
+        # PMI の Disciplined Agile に接続する：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        ROOT / "knowledge/research/similar-guides/READER-guide-da.md",
+        ROOT / "scripts/reader-guide-da-template.html",
+        ROOT / "reader/guide-da.html",
+        "flow",
+    ),
+    (
+        # IPMA の ICB4 に接続する：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        ROOT / "knowledge/research/similar-guides/READER-guide-icb4.md",
+        ROOT / "scripts/reader-guide-icb4-template.html",
+        ROOT / "reader/guide-icb4.html",
+        "flow",
+    ),
+    (
+        # Praxis Framework に接続する：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        ROOT / "knowledge/research/similar-guides/READER-guide-praxis.md",
+        ROOT / "scripts/reader-guide-praxis-template.html",
+        ROOT / "reader/guide-praxis.html",
+        "flow",
+    ),
+    (
+        # 欧州委員会の PM² に接続する：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        ROOT / "knowledge/research/similar-guides/READER-guide-pm2.md",
+        ROOT / "scripts/reader-guide-pm2-template.html",
+        ROOT / "reader/guide-pm2.html",
+        "flow",
+    ),
+    (
+        # デジタル庁の DS-120 に接続する：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        ROOT / "knowledge/research/similar-guides/READER-guide-ds120.md",
+        ROOT / "scripts/reader-guide-ds120-template.html",
+        ROOT / "reader/guide-ds120.html",
+        "flow",
+    ),
+    (
+        # 総務省の「プロジェクト憲章の作成」に接続する：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        ROOT / "knowledge/research/similar-guides/READER-guide-charter.md",
+        ROOT / "scripts/reader-guide-charter-template.html",
+        ROOT / "reader/guide-charter.html",
+        "flow",
+    ),
+    (
         # 管理手法のデザインの一つめのモジュール。部品の表は mind-state-words.json の words（ms-*。summary: false）から差し込む
         ROOT / "knowledge/research/flow-patterns/READER-method-stages.md",
         ROOT / "scripts/reader-method-stages-template.html",
@@ -1303,7 +1359,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 構造類似とは（工事中・noindex・自作ライブラリ）。別々の対象に同じ形が重なって見えることを、群盲象を評す・類推と分ける（2026-12-24）
+        # 構造類似とは（工事中・noindex・自作ライブラリ）。類推・アナロジーのうち、表面でなく構造が似ているものだけを指す語として分ける（2026-12-24）
         ROOT / "knowledge/research/structural-similarity/READER-structural-similarity.md",
         ROOT / "scripts/reader-structural-similarity-template.html",
         ROOT / "reader/structural-similarity.html",
@@ -1314,6 +1370,13 @@ PAGES = [
         ROOT / "knowledge/research/blind-men-elephant/READER-blind-men-elephant.md",
         ROOT / "scripts/reader-blind-men-elephant-template.html",
         ROOT / "reader/blind-men-elephant.html",
+        "flow",
+    ),
+    (
+        # 良い意味だけが残った言葉を集める（工事中・noindex・アダプタ）。五つの言葉の、もとの意味と今の使われ方を並べる（2026-12-24）
+        ROOT / "knowledge/research/saintification/READER-saintification.md",
+        ROOT / "scripts/reader-saintification-template.html",
+        ROOT / "reader/saintification.html",
         "flow",
     ),
     (
@@ -1364,6 +1427,13 @@ PAGES = [
         ROOT / "knowledge/research/psychological-safety/READER-psychological-safety-interpersonal.md",
         ROOT / "scripts/reader-psychological-safety-interpersonal-template.html",
         ROOT / "reader/psychological-safety-interpersonal.html",
+        "flow",
+    ),
+    (
+        # プロジェクトのガイドは、心の側をどこまで書いているか（工事中・アダプタ）。七つのガイドの言葉と「心理的安全性とは」をつなぐ（2026-12-24・#291）
+        ROOT / "knowledge/research/guides-mind/READER-guides-mind.md",
+        ROOT / "scripts/reader-guides-mind-template.html",
+        ROOT / "reader/guides-mind.html",
         "flow",
     ),
     (
@@ -1451,6 +1521,20 @@ PAGES = [
         ROOT / "knowledge/research/reader-shelves/READER-shelf-ai-society.md",
         ROOT / "scripts/reader-shelf-ai-society-template.html",
         ROOT / "reader/shelf-ai-society.html",
+        "flow",
+    ),
+    (
+        # プロジェクトのデザインパターンのやり方を並べた棚（2026-12-24）
+        ROOT / "knowledge/research/reader-shelves/READER-shelf-project-patterns.md",
+        ROOT / "scripts/reader-shelf-project-patterns-template.html",
+        ROOT / "reader/shelf-project-patterns.html",
+        "flow",
+    ),
+    (
+        # 現状分析のやり方を並べた棚（2026-12-24）
+        ROOT / "knowledge/research/reader-shelves/READER-shelf-situation-analysis.md",
+        ROOT / "scripts/reader-shelf-situation-analysis-template.html",
+        ROOT / "reader/shelf-situation-analysis.html",
         "flow",
     ),
     (
@@ -3061,6 +3145,7 @@ HANDOVER_TEXT = {
 # 並びの案内（2026-12-16）。
 # 棚（READER-shelf-*.md）の箇条に載るページに、その棚へ戻るリンクと、同じ棚の前後のページへのリンクを置く。
 # DITA の map の入れ子から生まれる parent・previous・next のリンクに当たる。棚の箇条の順が並びの順。
+# ノート集の棚（<!--ARTICLE-CARDS--> の棚）は、箇条の代わりに ai-collab-articles.json の articles の順を読む（2026-12-24）。
 # 棚の箇条の行の頭のリンク（「- [題](x.html)」）だけを数え、文の中のリンクは数えない。置き場は本文（article）の後・footer の前
 SHELF_DIR = ROOT / "knowledge/research/reader-shelves"
 TRAIL_TEXT = {
@@ -3090,6 +3175,14 @@ def shelves() -> list:
                     continue
                 seen.add(path)
                 items.append((re.sub(r"[*_`]", "", m.group(1)), path))
+            if "<!--ARTICLE-CARDS-->" in text:
+                lang = "en" if md.stem.endswith("-en") else "ja"
+                for art in json.loads((SHELF_DIR / "ai-collab-articles.json").read_text(encoding="utf-8"))["articles"]:
+                    path = shelf_html.parent / art[lang] if lang in art else None
+                    if path and path.exists():
+                        # 題は og:title から取る（h1 には版の数が入る）。副題（「 — 」の後）は付けない
+                        og = re.search(r'<meta property="og:title" content="([^"]+)"', path.read_text(encoding="utf-8"))
+                        items.append((htmllib.unescape(og.group(1)).split(" — ")[0].strip(), path.resolve()))
             _SHELVES.append((head.group(1).strip(), shelf_html, items))
     return _SHELVES
 

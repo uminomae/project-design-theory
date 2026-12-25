@@ -6245,6 +6245,197 @@
         ]
       },
       "example": "23 に分けた線の引き方を、そのまま話題にする"
+    },
+    {
+      "id": "structural-similarity-self-protective",
+      "word": "structural-similarity",
+      "stage": "self-protective",
+      "text": "自分を言いくるめるための理屈かもしれないと、用心して受け取られるのかもしれない。目先の得になる使い道が見えれば、借りられるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-rules"
+        ]
+      }
+    },
+    {
+      "id": "structural-similarity-conformist",
+      "word": "structural-similarity",
+      "stage": "conformist",
+      "text": "「似ている」が「同じ」と受け取られ、合っているか間違っているかを知りたくなるのかもしれない。似ている所と違う所の両方がある、という話には、戸惑うのかもしれない",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-diverse"
+        ]
+      }
+    },
+    {
+      "id": "structural-similarity-expert",
+      "word": "structural-similarity",
+      "stage": "expert",
+      "text": "自分の専門の基準で、対応が正しいかを確かめるものとして受け取られるのかもしれない。細部の違いが一つ見つかると、似ているという話の全体が退けられるのかもしれない",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-detail"
+        ]
+      }
+    },
+    {
+      "id": "structural-similarity-achiever",
+      "word": "structural-similarity",
+      "stage": "achiever",
+      "text": "ほかの分野で効いたやり方を、自分の目標に移すための手がかりとして受け取られるのかもしれない。どれだけ似ているかを測れば、結果も予測できると見るのかもしれない",
+      "basis": {
+        "items": [
+          "ach-result",
+          "ach-measure"
+        ]
+      }
+    },
+    {
+      "id": "structural-similarity-pluralist",
+      "word": "structural-similarity",
+      "stage": "pluralist",
+      "text": "どこから見るかで変わる、見え方の一つとして受け取られるのかもしれない。似ている所をまとめるより、まとめると見えなくなる違いのほうに、関心が向くのかもしれない",
+      "basis": {
+        "items": [
+          "pl-rules",
+          "pl-diff"
+        ]
+      }
+    },
+    {
+      "id": "structural-similarity-strategist",
+      "word": "structural-similarity",
+      "stage": "strategist",
+      "text": "別々の出来事の下に、同じ型が時間をかけて現れる、という話として受け取られるのかもしれない。いくつもの見方を比べ、どこまで似ていると言ってよいかを見極めようとするのかもしれない",
+      "basis": {
+        "items": [
+          "st-self-1",
+          "st-rules"
+        ]
+      }
+    },
+    {
+      "id": "structural-similarity-construct-aware",
+      "word": "structural-similarity",
+      "stage": "construct-aware",
+      "text": "重なって見える形も、人が作ったものとして受け取られるのかもしれない。そうと知りながら大きな見取りを作り、それが日々の暮らしにどう役立つのかを問い返すのかもしれない",
+      "basis": {
+        "items": [
+          "ca-maps",
+          "ca-sowhat"
+        ]
+      }
+    },
+    {
+      "id": "structural-similarity-unitive",
+      "word": "structural-similarity",
+      "stage": "unitive",
+      "text": "一つのものの限りのある姿と、ほかのものにも通う意味とを、同時に見ることとして受け取られるのかもしれない。似ていると言うことも、違うと言うことも、通じ合うために要る区別と見るのかもしれない",
+      "basis": {
+        "items": [
+          "un-grain",
+          "un-names"
+        ]
+      }
+    },
+    {
+      "id": "blind-men-elephant-self-protective",
+      "word": "blind-men-elephant",
+      "stage": "self-protective",
+      "text": "「あなたには一部しか見えていない」と、相手が上に立つために言った言葉に聞こえるのかもしれない。違う答えは、敵の言い分に見えるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-oth-3",
+          "sp-preocc"
+        ]
+      }
+    },
+    {
+      "id": "blind-men-elephant-conformist",
+      "word": "blind-men-elephant",
+      "stage": "conformist",
+      "text": "自分の答えを言い張って波風を立ててはいけない、という戒めとして受け取られるのかもしれない。象の全体を知っている人に、正しい答えを教えてほしいと感じるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-boat",
+          "conf-instr"
+        ]
+      }
+    },
+    {
+      "id": "blind-men-elephant-expert",
+      "word": "blind-men-elephant",
+      "stage": "expert",
+      "text": "一部しか見ていないのは、ほかの人のほうだと受け取られるのかもしれない。自分の答えも、数ある答えの一つだという所は、聞き落とされやすいのかもしれない",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-solo"
+        ]
+      }
+    },
+    {
+      "id": "blind-men-elephant-achiever",
+      "word": "blind-men-elephant",
+      "stage": "achiever",
+      "text": "人の答えも聞いて集めれば、象の全体が分かる、という進め方として受け取られるのかもしれない。まだ誰も触れていない所が残る、という話は、飲み込みにくいのかもしれない",
+      "basis": {
+        "items": [
+          "ach-trust",
+          "ach-society"
+        ]
+      }
+    },
+    {
+      "id": "blind-men-elephant-pluralist",
+      "word": "blind-men-elephant",
+      "stage": "pluralist",
+      "text": "どの答えも等しく正しい、という話として受け取られるのかもしれない。どの声にも場を作るうちに、答えを比べて選ぶことは、ためらわれるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-rules",
+          "pl-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "blind-men-elephant-strategist",
+      "word": "blind-men-elephant",
+      "stage": "strategist",
+      "text": "触れた所の違いを比べてまとめ、どれを使うかを見極めるための見方として受け取られるのかもしれない。まとめたあとにも食い違いが残ることを、見積もりに入れておくのかもしれない",
+      "basis": {
+        "items": [
+          "st-rules",
+          "st-paradox"
+        ]
+      }
+    },
+    {
+      "id": "blind-men-elephant-construct-aware",
+      "word": "blind-men-elephant",
+      "stage": "construct-aware",
+      "text": "一頭の象がいる、という置き方のほうも、人が作ったものとして問い直されるのかもしれない。自分の答えも、確かだと思えたところから疑い始めるのかもしれない",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-uncert"
+        ]
+      }
+    },
+    {
+      "id": "blind-men-elephant-unitive",
+      "word": "blind-men-elephant",
+      "stage": "unitive",
+      "text": "違う答えがぶつかっていることを、解いたり打ち消したりせずに、見届けるだけでよいこととして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-conflict"
+        ]
+      }
     }
   ],
   "tables": {
@@ -7065,7 +7256,7 @@
         {
           "stage": "impulsive",
           "reading": "五つの語を、いま自分が感じていることの名前として読む",
-          "use": "「いまはもやもやの波か、ぱっと見えた渦か」と一語当てはめるだけでも、自分のいまに気づく入口になる"
+          "use": "「いまはもやもやの波か、二つのものが一つに見えた渦か」と一語当てはめるだけでも、自分のいまに気づく入口になる"
         },
         {
           "stage": "self-protective",
@@ -7090,7 +7281,7 @@
         {
           "stage": "pluralist",
           "reading": "会議の一例と、概念ページの物理・宗教・神話・生命・数学・流体・チームのたとえを、どれも等しく成り立つ見方として並べて読む",
-          "use": "同じ五つの語が、さまざまな分野で、それぞれ違う形で当てはまることを確かめる例として使える"
+          "use": "同じ五つの語で見たときに、分野ごとにどこが似ていて、どこが合わないかを見比べる例として使える"
         },
         {
           "stage": "strategist",
@@ -7106,6 +7297,144 @@
           "stage": "unitive",
           "reading": "当てはめて分けることより、気づきが次の揺らぎになる流れを、そのまま見届けることとして読む",
           "use": "三つの手順の中で、とくに手順 3（気づきを置く）"
+        }
+      ]
+    },
+    "method-project-pattern-adapter": {
+      "about": "やり方のページが段階ごとにどう読まれそうか。二つの列は Claude の推測で、言葉の受け取られ方（words）とは別の組。まとめのページには出さない",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "どう読みそうか",
+          "type": "text",
+          "key": "reading"
+        },
+        {
+          "head": "その読みで使える所",
+          "type": "text",
+          "key": "use"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "reading": "話が通じないもどかしさを、すぐになくしてくれる表として読む",
+          "use": "手順 1 は、言い換えを考えずに、自分の言葉と相手の言葉を書くだけで始められる"
+        },
+        {
+          "stage": "self-protective",
+          "reading": "相手の言葉を先に押さえて、こちらの求めを通す手立てとして読む",
+          "use": "相手は何が手に入れば次へ進めるか（手順 1 の問い）を、やりとりの前につかんでおく控えとして使える"
+        },
+        {
+          "stage": "conformist",
+          "reading": "みんなの言葉をそろえて、すれ違いをなくす決まりとして読む",
+          "use": "表を全員で同じものとして持つと、話が食い違ったときに、誰かを責めるより先に、表を見て確かめられる"
+        },
+        {
+          "stage": "expert",
+          "reading": "左右の言葉の当て方が正確か、ソフトウェアのアダプターの定義と合っているかで読む",
+          "use": "手順 4 の当たらない所を挙げる問いを、表の粗さを確かめる物差しとして使える"
+        },
+        {
+          "stage": "achiever",
+          "reading": "立場の違う人と、早く確かに成果へ進むための方法として読む",
+          "use": "手順 5 の、一件だけ試し、実際に起きたことと合っていたかを見て表を直す進め方を、そのまま仕事の計画に入れられる"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "どちらの言葉も書き換えない、という所を拾い、両方の見方を等しく大切にするやり方として読む",
+          "use": "両側の人が見て自分の言葉だと分かるか（手順 3 の問い）を、表がどちらかに寄っていないかを話し合う材料として使える"
+        },
+        {
+          "stage": "strategist",
+          "reading": "対応の表を、言葉だけでなく、利害やおそれも含めた人と人の関わりの一部として読む",
+          "use": "三つの境目の表（アダプターでは足りない場面）を、表を置くか、先に話し合うかを見分ける手がかりとして使える"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "左右の言葉も、同じものか別々のものかという分け方も、人が引いた切り口として読む",
+          "use": "同じ例が、群盲象を評すと構造類似のどちらにも読めるとき、どちらかに決めきらずに、両方の表を並べてみる手がかりとして使える"
+        },
+        {
+          "stage": "unitive",
+          "reading": "両側を、もともと一つの営みの現れとして受け取り、表は、しばらく間に置かれているものと見る",
+          "use": "保持論点の一つ目（表は、いつまで間に置いておくとよいか）を急いで決めずに、両側の言葉が変わっていく様子を見守る見方として使える"
+        }
+      ]
+    },
+    "method-project-pattern-facade": {
+      "about": "やり方のページが段階ごとにどう読まれそうか。二つの列は Claude の推測で、言葉の受け取られ方（words）とは別の組。まとめのページには出さない",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "どう読みそうか",
+          "type": "text",
+          "key": "reading"
+        },
+        {
+          "head": "その読みで使える所",
+          "type": "text",
+          "key": "use"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "reading": "言葉に丸を付け、線でつなぐと図ができていくことを、その場のおもしろさとして読む",
+          "use": "手順 2 は、順番も大きさも決めずに、思いついた言葉に丸を付けるだけで始められる"
+        },
+        {
+          "stage": "self-protective",
+          "reading": "入口を先に押さえて、中の人や資料を、自分に有利に動かす手立てとして読む",
+          "use": "入口の一枚の「どんなときに開くか」と「行き先」を、困ったときに、どこを見て誰に聞くかをつかむ控えとして使える"
+        },
+        {
+          "stage": "conformist",
+          "reading": "六つの手順を、順番どおりに進める決まった型として読む。入口の一枚は、みんなが従う目次に見える",
+          "use": "入口の言葉をチームでそろえておくと、新しく来た人に、誰でも同じ案内ができる"
+        },
+        {
+          "stage": "expert",
+          "reading": "ソフトウェアのファサードの定義と合っているか、線の名前が正確かで読む",
+          "use": "手順 4 の問い（丸・線・丸を続けて読むと、意味の通る文になるか）を、線を一本ずつ確かめる物差しとして使える"
+        },
+        {
+          "stage": "achiever",
+          "reading": "引き継ぎや立ち上げを、早く確かに進めるための方法として読む",
+          "use": "入口の一枚に書く五つのことを、次の引き継ぎの前にそろえるものの一覧として使える"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "描く人が違えば、線の集まる所も違うのではないかと見て、どの入口も一つの見方として読む",
+          "use": "立場の違う人がそれぞれ描いた図を並べ、同じ中身に入口を二つ付けるかどうかを話し合う材料として使える"
+        },
+        {
+          "stage": "strategist",
+          "reading": "入口・ツリー・横の線と、使った人の迷いを、影響し合う一つの仕組みとして読む",
+          "use": "迷った所から 2 か 3 へ戻る線を、中身が変わっても入口を直し続ける仕組みとして使える"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "丸も線も、線の名前も、人が引いた切り口として読む。入口が見せるものと一緒に、見えなくするものにも目が向く",
+          "use": "保持論点の一つ目（線が集まる所は、ほんとうに重要な所か）を、閉じずに持ったまま入口を見直す問いとして使える"
+        },
+        {
+          "stage": "unitive",
+          "reading": "入口と中身を分けて置きながら、どちらも同じ一つの営みの現れとして受け取る",
+          "use": "入口を完成させることを急がず、いま線がどこに集まっているかを見守る見方として使える"
         }
       ]
     },
@@ -7964,7 +8293,7 @@
       "notes": [
         "根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた不安・おそれと防衛に、一部の段階について書いた、引き寄せられる組織の記述を足したものです。推測の列は、研究に書かれたものではありません。根拠の列と、「心理的安全性とは」の第四部の章「受け取り方のずれ」をもとに、Claude が整理したものです。順応の段階で、大きな存在に受け入れられ、守られることを求める、という点だけは、クック＝グロイターが書いています（p.34）。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
         "段階ごとに人が引き寄せられる組織の記述はありますが、その組み合わせで組織がよく機能することを確かめた研究は、調べた範囲では見当たりませんでした。",
-        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>自我の発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
       ],
       "rows": [
         {
@@ -8012,7 +8341,7 @@
       },
       "notes": [
         "根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた、不安・おそれ・防衛・規則や正しさとの関わりです。推測の列は、研究に書かれたものではありません。根拠の列から、Claude が整理したものです。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
-        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>自我の発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
       ],
       "rows": [
         {
@@ -9477,6 +9806,112 @@
         "tm-ca": "目的や時間や自我まで、人が作ったものだと気づく",
         "ca-uncert": "確かだと思えたことをすべて問い直す"
       }
+    },
+    {
+      "id": "structural-similarity",
+      "page": "structural-similarity",
+      "lang": "ja",
+      "term": "構造類似",
+      "yomi": "こうぞうるいじ",
+      "title": "「構造類似」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「構造類似」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、規則や正しさ・人の見方・統制と不確かさの記述を拾い、Claude が訳して並べたものです。原典は、「構造類似」という語の受け取られ方を書いていません。推測の列は、同じ行の根拠を、「この二つは、構造が似ています」と人から言われた場面に当てた Claude の推測です。一つの段階の中にも、いくつもの受け取り方がありえます。",
+        "衝動の段階は、この語に結びつけられる記述を選べなかったので、行を置いていません。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "structural-similarity-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "structural-similarity-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "structural-similarity-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "structural-similarity-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "structural-similarity-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "structural-similarity-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "structural-similarity-construct-aware",
+          "label": "構成への気づき（Construct-aware／Ego-aware）"
+        },
+        {
+          "stage": "unitive",
+          "reading": "structural-similarity-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "blind-men-elephant",
+      "page": "blind-men-elephant",
+      "lang": "ja",
+      "term": "群盲象を評す",
+      "yomi": "ぐんもうぞうをひょうす",
+      "title": "「群盲象を評す」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「群盲象を評す」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、人の見方・規則や正しさ・統制と不確かさの記述を拾い、Claude が訳して並べたものです。原典は、「群盲象を評す」という語の受け取られ方を書いていません。推測の列は、同じ行の根拠を、意見の割れた場で「群盲象を評すですね」と人から言われた場面に当てた Claude の推測です。一つの段階の中にも、いくつもの受け取り方がありえます。",
+        "衝動の段階は、この語に結びつけられる記述を選べなかったので、行を置いていません。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "blind-men-elephant-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "blind-men-elephant-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "blind-men-elephant-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "blind-men-elephant-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "blind-men-elephant-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "blind-men-elephant-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "blind-men-elephant-construct-aware",
+          "label": "構成への気づき（Construct-aware／Ego-aware）"
+        },
+        {
+          "stage": "unitive",
+          "reading": "blind-men-elephant-unitive"
+        }
+      ],
+      "kind": "test"
     }
   ]
 }

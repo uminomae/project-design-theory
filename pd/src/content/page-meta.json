@@ -267,6 +267,9 @@
   "reader/gravity-well.html": [
    "class"
   ],
+  "reader/guides-mind.html": [
+   "interface"
+  ],
   "reader/heart-sutra.html": [
    "class"
   ],
@@ -551,6 +554,9 @@
   ],
   "reader/rotation-multiplication.html": [
    "class"
+  ],
+  "reader/saintification.html": [
+   "interface"
   ],
   "reader/self-other-boundary.html": [
    "class"

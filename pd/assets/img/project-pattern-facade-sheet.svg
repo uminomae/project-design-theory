@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 664" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img" aria-label="入口の一枚の例。一、入口の言葉。二、どんなときに開くか。三、行き先。四、横のリンク。五、資料の全部の一覧。「日程を決める」「お金を回す」「当日に判断する」の三つの欄が並ぶ。">
+<rect x="0" y="0" width="640" height="664" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="72" y="50" font-size="24" fill="#2e3a6e" text-anchor="start" font-weight="700">夏祭りの引き継ぎ — どこから見るか</text>
+<rect x="66" y="74" width="560" height="192" rx="10" fill="#ffffff" stroke="#2e3a6e" stroke-width="2"/>
+<text x="84" y="112" font-size="25" fill="#2e3a6e" text-anchor="start" font-weight="700">日程を決める</text>
+<text x="84" y="148" font-size="19" fill="#0f172a" text-anchor="start">開くとき：日を動かす話が出たとき</text>
+<text x="84" y="180" font-size="19" fill="#0f172a" text-anchor="start">行き先：会場の予約表・許可の書類</text>
+<text x="84" y="212" font-size="19" fill="#b04050" text-anchor="start">→ お金を回す（会場：先に払う）</text>
+<text x="84" y="244" font-size="19" fill="#b04050" text-anchor="start">→ 当日に判断する（近所：苦情なら応じる）</text>
+<circle cx="38" cy="104" r="14" fill="#8a7040" stroke="#8a7040" stroke-width="2.5"/>
+<text x="38" y="111" font-size="19" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<circle cx="38" cy="141" r="14" fill="#8a7040" stroke="#8a7040" stroke-width="2.5"/>
+<text x="38" y="148" font-size="19" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<circle cx="38" cy="173" r="14" fill="#8a7040" stroke="#8a7040" stroke-width="2.5"/>
+<text x="38" y="180" font-size="19" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<circle cx="38" cy="205" r="14" fill="#8a7040" stroke="#8a7040" stroke-width="2.5"/>
+<text x="38" y="212" font-size="19" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<rect x="66" y="280" width="560" height="160" rx="10" fill="#ffffff" stroke="#2e3a6e" stroke-width="2"/>
+<text x="84" y="318" font-size="25" fill="#2e3a6e" text-anchor="start" font-weight="700">お金を回す</text>
+<text x="84" y="354" font-size="19" fill="#0f172a" text-anchor="start">開くとき：集めるとき、払うとき</text>
+<text x="84" y="386" font-size="19" fill="#0f172a" text-anchor="start">行き先：出納帳・協力店の名簿</text>
+<text x="84" y="418" font-size="19" fill="#b04050" text-anchor="start">→ 当日に判断する（協力店：雨なら連絡する）</text>
+<rect x="66" y="454" width="560" height="128" rx="10" fill="#ffffff" stroke="#2e3a6e" stroke-width="2"/>
+<text x="84" y="492" font-size="25" fill="#2e3a6e" text-anchor="start" font-weight="700">当日に判断する</text>
+<text x="84" y="528" font-size="19" fill="#0f172a" text-anchor="start">開くとき：雨が降りそうなとき、苦情が来たとき</text>
+<text x="84" y="560" font-size="19" fill="#0f172a" text-anchor="start">行き先：係の表・去年の責任者</text>
+<rect x="66" y="596" width="560" height="52" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="84" y="630" font-size="21" fill="#334155" text-anchor="start" font-weight="700">資料の一覧（全部）</text>
+<circle cx="38" cy="622" r="14" fill="#8a7040" stroke="#8a7040" stroke-width="2.5"/>
+<text x="38" y="629" font-size="19" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+</svg>
