@@ -189,6 +189,9 @@
   "reader/decision-making.html": [
    "class"
   ],
+  "reader/decision-stopping.html": [
+   "interface"
+  ],
   "reader/defense-mechanisms.html": [
    "class"
   ],

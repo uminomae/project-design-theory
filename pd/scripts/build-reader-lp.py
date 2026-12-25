@@ -1319,6 +1319,13 @@ PAGES = [
         "flow",
     ),
     (
+        # いつ止めて、決めて、見直すか。意思決定の手順書の四つの問いを、五つの論に当てる（adapter・工事中・#293・2026-12-25）
+        ROOT / "knowledge/research/decision-stopping/READER-decision-stopping.md",
+        ROOT / "scripts/reader-decision-stopping-template.html",
+        ROOT / "reader/decision-stopping.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/nonaka-complement/READER-nonaka-complement.md",
         ROOT / "scripts/reader-nonaka-complement-template.html",
         ROOT / "reader/nonaka-complement.html",
