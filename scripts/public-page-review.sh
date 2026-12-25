@@ -79,5 +79,12 @@ case $? in
   3) printf '%s\n' "$left"; echo "  ← 開いて見て、直すか、残すわけを commit の前に決める" ;;
   *) echo "直し残しの検査を回せなかった：python3 scripts/check-leftovers.py を単独で回して見る" >&2 ;;
 esac
+# HOME の棚と、その親のページ（目次）の中身がそろっているか。知らせるだけで止めない（2026-12-25）
+toc="$(python3 -I "$(dirname "$0")/check-home-toc.py")"
+case $? in
+  0) printf '%s\n' "$toc" ;;
+  3) printf '%s\n' "$toc"; echo "  ← 両方を開いて見て、目次に足すか、並べないわけを commit の前に決める" ;;
+  *) echo "HOME と目次の突き合わせを回せなかった：python3 scripts/check-home-toc.py を単独で回して見る" >&2 ;;
+esac
 echo
 echo "表を通し、当たったものを直してから：bash scripts/public-page-review.sh --done"
