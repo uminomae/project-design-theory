@@ -44,7 +44,8 @@ def _read(svg):
             dx, dy, k = dx + k * float(m[1] or 0), dy + k * float(m[2] or 0), k * float(m[3] or 1)
         fs, anchor = _num(n.get("font-size"), fs), n.get("text-anchor", anchor)
         x, y = _num(n.get("x")) * k + dx, _num(n.get("y")) * k + dy
-        if tag == "rect" and "%" not in (n.get("width") or ""):
+        # 押せる範囲を広げる透明な帯（uml-link__hit）は、見える箱ではないので数えない
+        if tag == "rect" and "%" not in (n.get("width") or "") and "uml-link__hit" not in (n.get("class") or ""):
             rects.append((x, y, _num(n.get("width")) * k, _num(n.get("height")) * k))
         if tag == "text":
             s = "".join(n.itertext()).strip()
