@@ -282,8 +282,8 @@ page	shape-of-debt	-	reader/shape-of-debt.html	負債の形を定義する概念
 page	project-pattern-adapter	-	reader/project-pattern-adapter.html	プロジェクトのデザインパターン：アダプター（やり方・工事中。区分は中身が入ってから当てる）
 page	project-pattern-facade	-	reader/project-pattern-facade.html	プロジェクトのデザインパターン：ファサード（やり方・工事中。区分は中身が入ってから当てる）
 page	asis-tobe-loops	-	reader/asis-tobe-loops.html	As-Is/To-Be の線の途中でずれに気づく点と三つの輪の図（工事中。区分は中身が入ってから当てる）
-page	design-words	-	reader/design-words.html	デザインルール・デザインパターン・デザイン理論の使い分け（題は仮・言葉の一覧・工事中。区分は当てない）
-page	design-rules	-	reader/design-rules.html	プロジェクトデザインの方法のデザイン（題は仮・目次・工事中。区分は当てない）
+page	design-words	-	reader/design-words.html	デザインルールとかデザインパターンとか、どう使い分けるの？（題は仮・言葉の一覧・工事中。区分は当てない）
+page	design-rules	-	reader/design-rules.html	プロジェクトデザインの方法のデザイン（目次・工事中。区分は当てない）
 page	project-guides	-	reader/project-guides.html	プロジェクトの設計に使えるガイドを並べた案内（工事中。研究の区分には当てない）
 page	guide-essence	-	reader/guide-essence.html	OMG の Essence の目次から、このサイトのページへつなぐ案内（工事中。研究の区分には当てない）
 page	guide-da	-	reader/guide-da.html	PMI の Disciplined Agile の約束と目標から、このサイトのページへつなぐ案内（工事中。研究の区分には当てない）

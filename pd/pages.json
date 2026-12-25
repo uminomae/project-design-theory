@@ -1498,14 +1498,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
    "path": "pd/reader/asis-tobe-loops.html",
-   "title": "デザインフローの作り方 | Project Design",
+   "title": "プロジェクトデザインフローの作り方 | Project Design",
    "lang": "ja",
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -2643,7 +2643,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.056",
+   "version": "1.057",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
@@ -2731,7 +2731,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.009",
+   "version": "1.010",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -2756,14 +2756,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/design-words.html",
    "path": "pd/reader/design-words.html",
-   "title": "デザインルール・デザインパターン・デザイン理論の使い分け | Project Design",
+   "title": "デザインルールとかデザインパターンとか、どう使い分けるの？ | Project Design",
    "lang": "ja",
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.002",
+   "version": "1.003",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html"
@@ -8973,7 +8973,7 @@
    "authorship": "claude-request",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.030",
+   "version": "1.031",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/guide-charter.html",

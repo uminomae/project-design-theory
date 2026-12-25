@@ -893,14 +893,14 @@ PAGES = [
         "flow",
     ),
     (
-        # プロジェクトデザインの方法のデザイン（目次・題は仮・工事中・noindex・2026-12-25）
+        # プロジェクトデザインの方法のデザイン（目次・工事中・noindex・2026-12-25）
         ROOT / "knowledge/research/design-rules/READER-design-rules.md",
         ROOT / "scripts/reader-design-rules-template.html",
         ROOT / "reader/design-rules.html",
         "flow",
     ),
     (
-        # デザインルール・デザインパターン・デザイン理論の使い分け（題は仮・工事中・noindex・2026-12-25）。
+        # デザインルールとかデザインパターンとか、どう使い分けるの？（題は仮・工事中・noindex・2026-12-25）。
         # 表は design-words.json から <!--DESIGN-WORDS--> に差し込む。表（#dw-table）を、ほかのページから <!--DW:id--> の印の小窓で開く
         ROOT / "knowledge/research/design-words/READER-design-words.md",
         ROOT / "scripts/reader-design-words-template.html",
@@ -908,7 +908,7 @@ PAGES = [
         "flow",
     ),
     (
-        # デザインフローの作り方（題は仮。はじめの題は「As-Is から To-Be への途中で、ずれに気づいたら」・工事中・noindex・2026-12-24）
+        # プロジェクトデザインフローの作り方（はじめの題は「As-Is から To-Be への途中で、ずれに気づいたら」・工事中・noindex・2026-12-24）
         ROOT / "knowledge/research/asis-tobe-loops/READER-asis-tobe-loops.md",
         ROOT / "scripts/reader-asis-tobe-loops-template.html",
         ROOT / "reader/asis-tobe-loops.html",
