@@ -125,7 +125,7 @@ function textSvg(item, lang, focus) {
         : lines.map((line, i) => `<tspan x="${x}"${i ? ` dy="${size * 1.25}"` : ''}>${esc(line)}</tspan>`).join('');
     const text = `<text ${attrs}>${body}</text>`;
     if (!item.href) return text;
-    const href = new URL(item.href, SITE_ROOT).href;
+    const href = new URL((en && item.hrefEn) || item.href, SITE_ROOT).href;
     const quote = item.q ? ` data-df-q="${esc(item.q)}" data-df-ql="${esc(item.ql || '')}"` : '';
     return `<a class="df-link" href="${esc(href)}" data-df-key="${esc(item.href.split('#')[0])}"${quote}>${text}</a>`;
 }

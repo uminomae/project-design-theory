@@ -1,5 +1,5 @@
 {
-  "_about": "デザインフローの図。正本は pd/knowledge/research/home-flow-map/DESIGN-FLOW.md で、この JSON は pd/scripts/build-design-flow-json.py が作る（手で直さない）。描くのは pd/src/ui/design-flow.js。呼び方：<div data-design-flow></div> と <script type=\"module\" src=\"(site root)/src/ui/design-flow.js\"></script>。href はサイトの根（pd/）から見た行き先。q は小窓に出す pjdhiro の言葉、ql はその札。",
+  "_about": "デザインフローの図。正本は pd/knowledge/research/home-flow-map/DESIGN-FLOW.md で、この JSON は pd/scripts/build-design-flow-json.py が作る（手で直さない）。描くのは pd/src/ui/design-flow.js。呼び方：<div data-design-flow></div> と <script type=\"module\" src=\"(site root)/src/ui/design-flow.js\"></script>。href はサイトの根（pd/）から見た行き先。hrefEn は英語の画面の行き先で、英語版（-en.html）があるページだけに付く。q は小窓に出す pjdhiro の言葉、ql はその札。",
   "viewBox": [0, 0, 880, 710],
   "minWidth": 600,
   "title": { "ja": "プロジェクトデザインのフロー", "en": "The flow of project design" },
@@ -49,7 +49,7 @@
   "texts": [
     { "x": 440, "y": 24, "s": 13, "w": 700, "a": "middle", "href": "reader/susumekata.html", "ja": "プロジェクトデザインとは（概論）↗", "en": "What is project design? (Introduction)↗" },
     { "x": 636, "y": 52, "s": 11, "a": "end", "ja": "Love の場合＝", "en": "When it is Love: " },
-    { "x": 638, "y": 52, "s": 11, "href": "reader/love-driven-dev.html", "ja": "Love駆動開発↗", "en": "Love-Driven Dev↗" },
+    { "x": 638, "y": 52, "s": 11, "href": "reader/love-driven-dev.html", "hrefEn": "reader/love-driven-dev-en.html", "ja": "Love駆動開発↗", "en": "Love-Driven Dev↗" },
     { "x": 650, "y": 82, "s": 13, "w": 700, "a": "middle", "key": "driver", "ja": "駆動源", "en": "Driving source" },
     { "x": 650, "y": 117, "s": 9, "a": "middle", "href": "reader/shelf-love.html", "ja": "Love と駆動源を見るページ↗", "en": "Love and driving sources↗" },
     { "x": 723, "y": 82, "s": 10, "href": "reader/life-drivers.html", "ja": "人生の駆動源↗", "en": "Life drivers↗" },
@@ -89,7 +89,7 @@
     { "x": 334, "y": 291, "s": 10, "href": "reader/anxiety.html", "ja": "不安とは↗", "en": "Anxiety↗" },
     { "x": 334, "y": 304, "s": 10, "href": "reader/defense-mechanisms.html", "ja": "心理的防衛機制とは↗", "en": "Defense mechanisms↗" },
     { "x": 334, "y": 317, "s": 10, "href": "reader/shelf-mind.html", "ja": "心の動きを見るページ↗", "en": "Movements of the mind↗" },
-    { "x": 334, "y": 330, "s": 10, "href": "reader/psychological-safety.html", "ja": "心理的安全性とは↗", "en": "Psychological safety↗" },
+    { "x": 334, "y": 330, "s": 10, "href": "reader/psychological-safety.html", "hrefEn": "reader/psychological-safety-en.html", "ja": "心理的安全性とは↗", "en": "Psychological safety↗" },
 
     { "x": 650, "y": 551, "s": 12, "sEn": 11, "w": 700, "a": "middle", "key": "work", "ja": "作業", "en": "Work" },
     { "x": 650, "y": 338, "s": 12, "sEn": 11, "w": 700, "a": "middle", "key": "analyze", "ja": "現状を分析する", "en": "Analyze" },

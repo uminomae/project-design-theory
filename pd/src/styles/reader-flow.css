@@ -470,6 +470,11 @@ body.reader-flow .reader-article details.acc h5 + p { margin-top: 2px; }
 /* 二列の項目表（概念ごとの 出どころ／考え方／よく効く場面／届かないところ。pjdhiro 2026-11-04 #20「２列三行がいい」） */
 body.reader-flow .reader-article .tablefit.cols-2 th:first-child,
 body.reader-flow .reader-article .tablefit.cols-2 td:first-child { width: 28%; color: var(--mute); }
+/* 英語のページ：大文字で始まる語（Interpretation など）はブラウザがハイフンで折らないので、狭い幅では左の列に一語が入る幅を取る */
+@media (max-width: 600px) {
+    html[lang="en"] body.reader-flow .reader-article .tablefit.cols-2 th:first-child,
+    html[lang="en"] body.reader-flow .reader-article .tablefit.cols-2 td:first-child { width: 38%; }
+}
 body.reader-flow .reader-article details.acc .tablefit.cols-2 .tablewrap { margin: 6px 0 14px; }
 
 /* ===== 章と章のあいだの転回点（正本 MD の <!--TURN-->。章を閉じていても見える。#20） ===== */

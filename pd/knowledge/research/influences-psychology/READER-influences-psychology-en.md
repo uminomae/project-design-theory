@@ -51,7 +51,7 @@ Sources: Jung (1917) *Die Psychologie der unbewußten Prozesse*, English transla
 
 🚧 Under construction.
 
-### <span lang="ja">新田信也</span> — a viewpoint that classifies by badness and weakness
+### Shinya Nitta — a viewpoint that classifies by badness and weakness
 
 🚧 Under construction.
 
