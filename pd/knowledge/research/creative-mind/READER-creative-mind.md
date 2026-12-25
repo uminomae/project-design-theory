@@ -62,6 +62,29 @@
 
 「[思考は心理の影響を受けるのか](mind-in-thinking.html)」では、どんな考えにも心が入り込むことを見ました。それなら、新しいものが生まれる時の心にも、名前を付けて見る所が要ります。
 
+どこを見落としていたのかを、図に置いてみます。仮説の図です。
+
+<figure class="reader-figure" id="cm-layers">
+<svg class="fig-compact" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 318" role="img" aria-label="左に三つの層が縦に積み上がっています。上から、思考・言葉・知識（PISA の試験が測る所）、感情や認知の処理（恐れ・守り・動機）、身体や心の信号（思考はこの上で動く）です。右に、三つの層の全部にわたる縦長の箱があり、態度（心理が外に出る所）と書かれています。" style="font-family:var(--sans)">
+<rect x="0" y="0" width="232" height="100" rx="6" fill="#2e3a6e"/>
+<text x="14" y="45" font-size="22" font-weight="700" fill="#ffffff">思考・言葉・知識</text>
+<text x="14" y="77" font-size="19" fill="#ffffff">PISA の試験が測る所</text>
+<rect x="0" y="109" width="232" height="100" rx="6" fill="#dde2f1"/>
+<text x="14" y="154" font-size="22" font-weight="700" fill="#0f172a">感情や認知の処理</text>
+<text x="14" y="186" font-size="19" fill="#0f172a">恐れ・守り・動機</text>
+<rect x="0" y="218" width="232" height="100" rx="6" fill="#dde2f1"/>
+<text x="14" y="263" font-size="22" font-weight="700" fill="#0f172a">身体や心の信号</text>
+<text x="14" y="295" font-size="19" fill="#0f172a">思考はこの上で動く</text>
+<rect x="240" y="0" width="180" height="318" rx="6" fill="#b04050"/>
+<text x="254" y="150" font-size="22" font-weight="700" fill="#ffffff">態度</text>
+<text x="254" y="182" font-size="19" fill="#ffffff">心理が外に出る所</text>
+</svg>
+<figcaption>仮説の図：思考の下で動く層と、外に出る態度</figcaption></figure>
+
+創造的思考の力を測る PISA の試験は、いちばん上の層を見ています。その下では、恐れや守りや動機が動き、さらに下では、体や心の信号が動いています。このページが見るのは、新しいものが生まれる時の、下の二つの層です。羨望という守りの話（「[創造的心理は、何を守っているのか](#cm-guard)」）は、まん中の層に当たります。
+
+右の態度は、どれか一つの層ではなく、心の状態が外に出た所として、三つの層の横に置きました（「[態度に表れると](#cm-attitude)」）。左の三つの層は pjdhiro の見方で、「[感情処理とは](emotional-processing.html#ep-layers)」にあります。態度の置き方と、層ごとの書き添えは Claude のものです。<!--出どころ:発言 2026-12-11-->
+
 <!--UML:assoc 創造的思考 | 新しい案を生む、考えの側-->
 <!--UML:assoc 思考への心理の影響 | 心の状態が考えを変えることの、創造の時の姿-->
 
