@@ -65,7 +65,7 @@
 | イチャーソ（アリカの学校の公式の頁が載せる言葉） | 人の心のあらゆる過程を記述する、108 のエニアグラムの組。図には、中世の書物の「カルデアの印章」で初めて出会った |
 | ナランホ『性格と神経症』（1994 年）の序章 | 九つの性格構造のあいだの関係を地図にする、伝統的な幾何の構造。その型を「エニア・タイプ」と呼び、知られた臨床の症候群と重ねる |
 | パーマー（本人の公式の頁） | 九つの型は、それぞれ独特の、習慣になった注意の焦点（認知と感情の習慣）。内なる観察者が無ければ、また一つの性格類型論にすぎない |
-| エニアグラム研究所（リソとハドソンが開いた研究所の公式の頁） | 九つの人格の型を、三つのセンターに 3×3 に並べたもの。健全さのレベルが無ければ、九つの離れた範疇の「水平の」組に縮む |
+| エニアグラム研究所（リソとハドソンが開いた研究所の公式の頁） | 九つの人格の型を、三つのセンターに 3×3 に並べたもの。健全さのレベルが無ければ、九つの離れた範疇の「水平の」組に縮む（研究所の頁は、ウィルバーの指摘として書いている） |
 | フックたちのレビュー（2021 年） | どの型も強みと囚われで言い表せる。性格構造と成長の理論に近い（下の「強みと囚われ」） |
 | アレクサンダーとシュニプケ（2020 年） | 九つの型それぞれに、根の恐れと根の願いがある（下の「根の恐れと根の願い」） |
 
@@ -81,7 +81,7 @@
 - アリカの学校の頁が載せるイチャーソの言葉：「It was in an ancient text (a medieval grimoire) about the Chaldean Seal (enneagram) where I first came across this diagram」「… finally completely developed the set of 108 enneagrams that describe all the processes of the human psyche.」
 - ナランホ『性格と神経症』序章 p.13：「These relations are mapped according to the traditional geometric structure called an 'enneagram.' Correspondingly, I will speak of ennea-types short for 'personality type according to the enneagram.'」p.17：「in the case of each one of the ennea-types we find that it coincides with a known clinical syndrome」
 - パーマーの頁「Focus of Attention」：「Each of the nine Enneagram types is marked by a distinctive habitual focus of attention.」「the Inner Observer, without which the Enneagram is nothing more than another personality typology」
-- エニアグラム研究所「How the Enneagram System Works」：「The Enneagram is a 3 x 3 arrangement of nine personality types in three Centers.」「without the Levels, the Enneagram is reduced to a "horizontal" set of nine discrete categories.」「The Traditional Enneagram」：「the person who originally put the system together was Oscar Ichazo.」「But Gurdjieff never taught anything about a system of understanding character related to the Enneagram symbol.」
+- エニアグラム研究所「How the Enneagram System Works」：「The Enneagram is a 3 x 3 arrangement of nine personality types in three Centers.」「As pioneering consciousness philosopher Ken Wilber has noted, without the Levels, the Enneagram is reduced to a "horizontal" set of nine discrete categories.」「The Traditional Enneagram」：「the person who originally put the system together was Oscar Ichazo.」「But Gurdjieff never taught anything about a system of understanding character related to the Enneagram symbol.」
 
 </details>
 

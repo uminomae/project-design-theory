@@ -310,7 +310,7 @@ Love駆動開発を、入力と出力を持つ仕組みの図として描けな�
 
 表の構成への気づきの行の記述は、構成への気づき（自我への気づき）の段階のものです。ユニティブの段階には、原典に主な不安と防衛の記述がありません。
 
-表を上から下へ並べて読むと、順応から多元までの主な不安は、いま立っているところを失うことに向き、専門家・達成者・多元では、手前の段階へ引き戻されることにも向いています。自己保護では消されること、戦略家では自分の可能性や大切な原理に沿って生きられないこと、構築を自覚する段階ではほとんど誰にも理解されないことが、主な不安として書かれています。何が脅威に見え、どう守るかの違いは、この見方では、扱える細部と複雑さの側、つまり何を対象にでき、何の中から見ているかの側にあります（Claude の読み）。
+表を上から下へ並べて読むと、順応から多元までの主な不安は、いま立っているところを失うことに向き、専門家・達成者・多元では、手前の段階へ引き戻されることにも向いています。自己保護では消されること、戦略家では自分の可能性や大切な原理に沿って生きられないこと、構成への気づきの段階ではほとんど誰にも理解されないことが、主な不安として書かれています。何が脅威に見え、どう守るかの違いは、この見方では、扱える細部と複雑さの側、つまり何を対象にでき、何の中から見ているかの側にあります（Claude の読み）。
 
 防衛は、悪いものとしてだけ書かれているわけではありません（防衛の性質は「[心理的防衛機制とは](defense-mechanisms.html#防衛は心が自分を守る不随意の動き)」）。クック＝グロイターは、脅威が大きく感じられるほど、人は今の見方を固めることがある、と書いています（p.9）。全体として、段階が後になるほど、防衛的な動きの必要は減る、と書いています（p.9）。同時に、自己愛的な傾向はどの段階にも現れる、とも書いています（p.10）。防衛の無い段階は、ここにも描かれていません。
 
@@ -337,7 +337,7 @@ Love駆動開発を、入力と出力を持つ仕組みの図として描けな�
 
 **防衛**<br>心には、不安や苦痛から自分を守る動きがあり、防衛と呼ばれます（「[心理的防衛機制とは](defense-mechanisms.html)」）。クック＝グロイターは、いまの意味づけの仕組みが乱されると、人は、知っていることの中に安全にとどまろうとして、乱すものを否認したり、見ないでいたりしやすい、脅威が大きく感じられるほど、今の見方を固めることがある、と書いています。心理的な防衛の例には、否認・投影・合理化を挙げています。一方で、防衛は、生きのびることとストレスへの対処に欠かせない、とも書いています（p.9）。
 
-**レヴィンジャーの文**<br>クック＝グロイターが引くレヴィンジャー（ハイとの共著の本の p.4）は、自我は、いまの状態と合わない観察を選んで締め出すことで、自分の安定とまとまりを保つ、と書き、ある人にとって筋の通ったことが、別の人には意味をなさない言葉になる、とも認めています（クック＝グロイターの p.9）。
+**ラヴィンジャーの文**<br>クック＝グロイターが引くラヴィンジャー（ハイとの共著の本の p.4）は、自我は、いまの状態と合わない観察を選んで締め出すことで、自分の安定とまとまりを保つ、と書き、ある人にとって筋の通ったことが、別の人には意味をなさない言葉になる、とも認めています（クック＝グロイターの p.9）。
 
 </details>
 
@@ -484,7 +484,7 @@ pjdhiro は、こうした広まり方を、誰かの誤りとしてだけは見
 
 **技能か、人の全体か。** クック＝グロイターの理論は、新しい技能や知識を足すことを、同じ段階の中の横の広がりとし、段階が移ることを、縦の変容として分けています（p.7、p.16）。そのうえで、理論は人の全体を見る、と書いています（p.12）。この書き方では、段階は、技能のように練習で足していくものとしては扱われていません。これが、段階の話が人そのものの評価のように聞こえやすい理由の一つかもしれません。段階を測る側では、スタインとヘイッキネンが、発達の測りは課題への応答を段階に分けるもので、その測りが人の暮らしと共同体の形に効くので、測りの質は正義の問題とも重なる、と書いています（2009 年、p.7、pp.12–13、p.19）。
 
-**「社会人」の語。** 日本国語大辞典は、「社会人」の一つ目の意味を「社会を構成する一員としての個人」とし、二つ目に「社会で職業につき、活動している人。学生、生徒などに対していう」を置いています。この語は、学生と働く人を分けますが、働く人の内側の違いまでは言い表していません。経済産業省の「社会人基礎力」は、「職場や地域社会で多様な人々と仕事をしていくために必要な基礎的な力」を、三つの能力と十二の能力要素で示しています（2006 年）。2017 年には、ライフステージの各段階で活躍し続けるための力として定め直し、自分を振り返ることを加えました。どちらにも、何を感じられるかの違いは出てきません。ただ、それが段階の話題を遠ざけた、と書いた文献には当たっていません。
+**「社会人」の語。** 日本国語大辞典は、「社会人」の一つ目の意味を「社会を構成する一員としての個人」とし、二つ目に「社会で職業につき、活動している人。学生、生徒などに対していう」を置いています。この語は、学生と働く人を分けますが、働く人の内側の違いまでは言い表していません。経済産業省の「社会人基礎力」は、「職場や地域社会で多様な人々と仕事をしていくために必要な基礎的な力」を、三つの能力と十二の能力要素で示しています（2006 年）。2017 年度の研究会で、ライフステージの各段階で活躍し続けるための力として定め直し、自分を振り返ることを加えました。どちらにも、何を感じられるかの違いは出てきません。ただ、それが段階の話題を遠ざけた、と書いた文献には当たっていません。
 
 **年功序列と儒教の序列。** 『孟子』は、人と人の関わりの五つの一つに「長幼有序」（年長と年少のあいだの順序）を挙げています（滕文公上）。この順序を崩していく流れと、大人の発達の違いが話されにくくなったことを結ぶ文献には、当たっていません。
 
@@ -514,14 +514,14 @@ pjdhiro にとって、成人の発達の理論は、そのすれ違いを人と
 
 <details><summary>出典</summary>
 
-出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認。pp.9–11, 13, 25, 27, 29, 31, 34, 37–38, 40, 48, 50, 57–59, 61–64, 71–72, 76, 84–85, 87–89。頁は論文の刷りの頁）／Hy, L. X., & Loevinger, J. (1996). *Measuring Ego Development*, 2nd ed., Lawrence Erlbaum Associates（[出版社の試し読み](https://api.pageplace.de/preview/DT0400.9781317779247_A23925125/preview-9781317779247_A23925125.pdf)で本文を確認。レヴィンジャーの文は p.4。クック＝グロイターは p.9 で、この頁を示して引いている）。段階の名と順は、最初の章「[発達の段階は、一般にどう分けられているか](#発達の段階は一般にどう分けられているか)」の表と同じです。
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認。pp.9–11, 13, 25, 27, 29, 31, 34, 37–38, 40, 48, 50, 57–59, 61–64, 71–72, 76, 84–85, 87–89。頁は論文の刷りの頁）／Hy, L. X., & Loevinger, J. (1996). *Measuring Ego Development*, 2nd ed., Lawrence Erlbaum Associates（[出版社の試し読み](https://api.pageplace.de/preview/DT0400.9781317779247_A23925125/preview-9781317779247_A23925125.pdf)で本文を確認。ラヴィンジャーの文は p.4。クック＝グロイターは p.9 で、この頁を示して引いている）。段階の名と順は、最初の章「[発達の段階は、一般にどう分けられているか](#発達の段階は一般にどう分けられているか)」の表と同じです。
 
 </details>
 
 <details><summary>詳しく — 原文</summary>
 
 - Cook-Greuter (2013) p.25（自己保護）：「Rules are recognized, but mostly followed for immediate advantage or to avoid punishment.」
-- p.9：「When our current meaning making system is disturbed, we tend to deny or ignore the intrusion in order to remain safely with what we know. The greater the perceived threat, the more we may cement our current way of seeing things」「Defenses are vital for survival and for coping with stressors.」「Other defenses are more psychological such as, for example, denial, projection and rationalization」。レヴィンジャーの文：「the ego maintains its stability, its identity, and its coherence by selectively gating out observations inconsistent with its current state – granting that one person’s coherence is another person’s gibberish」（Hy & Loevinger 1996, p.4 の文を引いたもの）
+- p.9：「When our current meaning making system is disturbed, we tend to deny or ignore the intrusion in order to remain safely with what we know. The greater the perceived threat, the more we may cement our current way of seeing things」「Defenses are vital for survival and for coping with stressors.」「Other defenses are more psychological such as, for example, denial, projection and rationalization」。ラヴィンジャーの文：「the ego maintains its stability, its identity, and its coherence by selectively gating out observations inconsistent with its current state – granting that one person’s coherence is another person’s gibberish」（Hy & Loevinger 1996, p.4 の文を引いたもの）
 - p.10：「the relationship to almost any concept can be shown to differ along the developmental path.」
 - p.11：「What a particular concept means depends on the user and his or her relationship or view of a given concept.」「Structure looks at the way a person responds to life, at what is in their awareness and how they frame that awareness. Content refers to the choice of topics and concepts a person mentions.」「These concepts have been adopted in all kinds of contexts at various levels of understanding.」
 - p.13：「knowing about something has little relationship to being able to integrate that understanding into one’s living and being.」

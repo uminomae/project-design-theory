@@ -12,7 +12,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>理解負債とは、何と何の差でしょうか。この語は、誰が、いつから使ってきたのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-理解負債は、コードを作る速さに、人がそれを理解する速さが追いつかないときに積もる差の名前です。確かめられたいちばん早い使い方は、エイミー・コーの 2017 年の論文です。AI が生むコードに当てた早い使い方は、ジェイソン・ゴーマンの 2025 年 9 月の記事です。オスマニは、システムにあるコードの量と、人が本当に理解している量との差、と定義しています。語を使ったゴーマンは、差そのものは新しくなく、新しいのは規模だ、と書いています。近い差を認知の負債と呼ぶ M.-A. ストーリーは、新しいのは差が積もる速さだ、と書いています。四十年前のナウアの論文にも、文書に写せない理論として、同じ差の一つの面が書かれていたと読めます。
+理解負債は、コードを作る速さに、人がそれを理解する速さが追いつかないときに積もる差の名前です。確かめられたいちばん早い使い方は、エイミー・コーの 2017 年の論文です。AI が生むコードに当てた早い使い方は、ジェイソン・ゴーマンの 2025 年 9 月の記事です。オスマニは、システムにあるコードの量と、人が本当に理解している量との差、と定義しています。語を使ったゴーマンは、差そのものは新しくなく、新しいのは規模だ、と書いています。近い差を認知の負債と呼ぶ M.-A. ストーリーは、新しいのは差が積もる速さと見つけにくさだ、と書いています。四十年前のナウアの論文にも、文書に写せない理論として、同じ差の一つの面が書かれていたと読めます。
 </div>
 <!--UML:class 理解負債-->
 <!--UML:attr 差 | 作る速さと理解する速さ-->
@@ -67,7 +67,7 @@
 翌月の記事では、ゴーマンは AI を、もとからあった差を速めるものとして書いています。AI の生成を開発につなぐことを、消防ホースをつなぐことにたとえています。水が一度に大量に噴き出すように、コードが一度に大量に出てくる、というたとえです。ゴーマンは、それが理解負債を生む促進剤（火を燃え広がらせるもの）になる、と書いています。AI がコードを書く前から古いコードは業界の大きな問題で、それが今は社会への脅威になりつつある、というのがゴーマンの見方です。
 
 チームの側から見た近い差についても、同じ見方があります。ソフトウェア工学の研究者のマーガレット＝アン・ストーリーは、その差（認知の負債。次の章で見ます）は新しくなく、新しいのは差が積もる速さと見つけにくさだ、と書いています。
-<!--UML:attr 新しいもの | 規模と、差が積もる速さ-->
+<!--UML:attr 新しいもの | 規模と、差が積もる速さ・見つけにくさ-->
 
 <details><summary>詳しく — 文書に写せない理論（ナウア 1985）</summary>
 
@@ -80,7 +80,7 @@
 
 <details><summary>出典</summary>
 
-出典：[Gorman (2025-09-30)](https://codemanship.wordpress.com/2025/09/30/comprehension-debt-the-ticking-time-bomb-of-llm-generated-code/) の古いシステムと規模の段は「If you've worked on legacy systems that were written by other people, perhaps decades ago, you'll recognise this phenomenon. … In that sense, this is nothing new. What is new is the scale of the problem」（書誌は章「[理解負債の語は、何を指すのか](#理解負債の語は何を指すのか)」の出典）／[Gorman (2025-10-26)](https://codemanship.wordpress.com/2025/10/26/the-ai-ready-software-developer-10-comprehension-debt/) の促進剤の段は「Attaching a code-generating firehose to our development process is an accelerant for the creation of comprehension debt. Pre-LLMs, legacy code was a big problem for our industry.」／Storey (2026)「[From Technical Debt to Cognitive and Intent Debt: Rethinking Software Health in the Age of AI](https://doi.org/10.48550/arXiv.2603.22106)」arXiv:2603.22106（著者が置いた版の本文で確認。「Cognitive debt is not new; … What is new is the rate at which this gap can accumulate」。共有の理解をナウアのシステムの理論とするのは p.2 の「Shared understanding: the dynamic mental models that developers, architects, product managers, and other stakeholders hold about how the system works and how it can be reasoned about, what Naur called the "theory of the system"」）／[Naur (1985)](https://doi.org/10.1016/0165-6074(85)90032-8)「Programming as Theory Building」*Microprocessing and Microprogramming* 15(5), pp.253–261（Cockburn『Agile Software Development』2002 の付録への再録を、ウィスコンシン大学の教員の頁に置かれた[写し](https://pages.cs.wisc.edu/~remzi/Naur.pdf)で確認。文書を超える知識は再録の p.231、死と受け継ぎは p.234、蘇りが「strictly impossible」なのは p.235。1985 年の誌面の頁とは照らしていない）
+出典：[Gorman (2025-09-30)](https://codemanship.wordpress.com/2025/09/30/comprehension-debt-the-ticking-time-bomb-of-llm-generated-code/) の古いシステムと規模の段は「If you've worked on legacy systems that were written by other people, perhaps decades ago, you'll recognise this phenomenon. … In that sense, this is nothing new. What is new is the scale of the problem」（書誌は章「[理解負債の語は、何を指すのか](#理解負債の語は何を指すのか)」の出典）／[Gorman (2025-10-26)](https://codemanship.wordpress.com/2025/10/26/the-ai-ready-software-developer-10-comprehension-debt/) の促進剤の段は「Attaching a code-generating firehose to our development process is an accelerant for the creation of comprehension debt. Pre-LLMs, legacy code was a big problem for our industry.」／Storey (2026)「[From Technical Debt to Cognitive and Intent Debt: Rethinking Software Health in the Age of AI](https://doi.org/10.48550/arXiv.2603.22106)」arXiv:2603.22106（著者が置いた版の本文で確認。「Cognitive debt is not new; … What is new is the rate at which this gap can accumulate, and the difficulty of detecting it in AI-assisted development.」。共有の理解をナウアのシステムの理論とするのは p.2 の「Shared understanding: the dynamic mental models that developers, architects, product managers, and other stakeholders hold about how the system works and how it can be reasoned about, what Naur called the "theory of the system"」）／[Naur (1985)](https://doi.org/10.1016/0165-6074(85)90032-8)「Programming as Theory Building」*Microprocessing and Microprogramming* 15(5), pp.253–261（Cockburn『Agile Software Development』2002 の付録への再録を、ウィスコンシン大学の教員の頁に置かれた[写し](https://pages.cs.wisc.edu/~remzi/Naur.pdf)で確認。文書を超える知識は再録の p.231、死と受け継ぎは p.234、蘇りが「strictly impossible」なのは p.235。1985 年の誌面の頁とは照らしていない）
 
 </details>
 
@@ -129,7 +129,7 @@
 |---|---|---|
 | エイミー・J・コー（2017） | 技術者が頭に持つ実装の振る舞いの像と、実際の振る舞いとのずれを、理解負債と呼んだ | AI がコードを書く前の使い方 |
 | ジェイソン・ゴーマン（2025） | チームが理解できるより速くコードを作ると、理解負債が生まれる。翌月の記事では、壊さずに変えるために理解するのにかかる余分な時間、と書き直した | 他人が何十年も前に書いた古いシステムでも、同じことは起きてきた。新しいのは規模 |
-| マーガレット＝アン・ストーリー（2026） | チームが共有する理解の側の差を、認知の負債と呼んだ（理解負債とは分けて名付けた語） | 認知の負債は新しくない。新しいのは、差が積もる速さ |
+| マーガレット＝アン・ストーリー（2026） | チームが共有する理解の側の差を、認知の負債と呼んだ（理解負債とは分けて名付けた語） | 認知の負債は新しくない。新しいのは、差が積もる速さと、見つけにくさ |
 
 </div>
 

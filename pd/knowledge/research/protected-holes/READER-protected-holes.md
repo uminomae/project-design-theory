@@ -7,7 +7,7 @@
 <p>骨格：一旦の定義を先に置き、恐れの種類のこれまでの言われ方と来歴、二つの発達の物差しの違い、段階と性格のつながりへと進み、型とレベルを掛けた見取りで終えます。</p>
 </div>
 
-性格の見方の全体は、性格とはにあります。
+性格の見方の全体は、「性格とは」にあります。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="personality.html">

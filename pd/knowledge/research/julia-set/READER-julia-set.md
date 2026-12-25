@@ -152,7 +152,7 @@ Douady と Hubbard は、この「ようにふるまう」を、多項式のよ�
 
 - [起業家の漸化式と、ジュリア集合](julia-potential.html)：起業家の歩みを、式 <code>z → z² + c</code> のくり返しに当てて読む読み物です
 - [起業家の進み方と、ジュリア集合の式](julia-potential-hs.html)：同じ読みを、高校の数学で読む形にしたものです
-- [複素平面で考える](complex-plane.html)：複素数が関わる十七の数学の三つめに、ジュリア集合を置いています
+- [複素平面とは](complex-plane.html)：複素数が関わる十七の数学の三つめに、ジュリア集合を置いています
 - [創造の現状分析フレームワークとは](creation-framework.html)：たとえの一つとして、五つの語に当てはめています
 <!--UML:assoc 起業家の漸化式 | 起業家の歩みを、式のくり返しに当てて読む-->
 <!--UML:constraint 数学の外の話に重ねるたとえを、数学の主張と読まない-->
@@ -175,7 +175,7 @@ Douady と Hubbard は、この「ようにふるまう」を、多項式のよ�
 
 <!--CP:how-made-->
 
-J. Milnor の講義録「Dynamics in One Complex Variable」（arXiv の v1）の 3 章・17 章・付録 F、A. Douady と J. H. Hubbard の論文（1985）の序と 1 章と 4 章、C. T. McMullen の論文（2000）の 1 章と 4 章、B. Derrida と L. De Seze と C. Itzykson の論文（1983）の本文、H.-O. Peitgen と P. H. Richter の総説（1985）の当たる頁を、Claude が本文で読んで確かめました。McMullen の頁は、著者のサイトの前刷りの頁です。動画の題と章は、YouTube の動画の情報で確かめました。動画の中身は、このページの本文の出所にしていません。このサイトの中での使われ方は、Claude が公開のページから並べました。定義の文は Claude の案で、pjdhiro の判定を待っています。
+J. Milnor の講義録「Dynamics in One Complex Variable」（arXiv の v1）の 3 章・17 章・付録 F、A. Douady と J. H. Hubbard の論文（1985）の序と 1 章と 4 章と 6 章の 1 節、C. T. McMullen の論文（2000）の 1 章と 4 章、B. Derrida と L. De Seze と C. Itzykson の論文（1983）の本文、H.-O. Peitgen と P. H. Richter の総説（1985）の当たる頁を、Claude が本文で読んで確かめました。McMullen の頁は、著者のサイトの前刷りの頁です。動画の題と章は、YouTube の動画の情報で確かめました。動画の中身は、このページの本文の出所にしていません。このサイトの中での使われ方は、Claude が公開のページから並べました。定義の文は Claude の案で、pjdhiro の判定を待っています。
 
 ## 出典
 
