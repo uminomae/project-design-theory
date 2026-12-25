@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/letting-design.html を直接編集しないでください。
+  正本:   knowledge/research/letting-design/READER-letting-design.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。人や AI にデザインを任せるときのやり方のページ（2026-12-26）
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  デザインを人や AI に任せるとき、何を渡せばよいのか。自分でデザインすることとの違いを見てから、任せる所を分け、狙いと範囲、相手に合う細かさのやり方、見直す手がかりを渡し、返ってきたものを受けて渡し方を直すまでの、六つの動きに並べます。このサイトを AI と作ったときの例を添えています。
+  「デザインする方法」と分けて読んでください。六つの動きへの分け方は Claude の仮の案です。工事中の所を推測で補わないでください。文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-dita-type" content="pdPractice">
+    <meta name="pd-dita-note" content="読む：pdPractice：デザインを任せるときにすることを六つの動きに分け、動きごとに渡すものと例を並べる">
+    <meta name="robots" content="noindex">
+    <title>デザインさせる方法 — 人や AI に任せるとき、何を渡すか | プロジェクトデザイン</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/letting-design.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="デザインを人や AI に任せるとき、何を渡せばよいのか。自分でデザインすることとの違いを見てから、任せる所を分け、狙いと範囲、相手に合う細かさのやり方、見直す手がかりを渡し、返ってきたものを受けて渡し方を直すまでの、六つの動きに並べます。このサイトを AI と作ったときの例を添えています。">
+    <meta property="og:title" content="デザインさせる方法 — 人や AI に任せるとき、何を渡すか">
+    <meta property="og:description" content="デザインを人や AI に任せるとき、何を渡せばよいのか。自分でデザインすることとの違いを見てから、任せる所を分け、狙いと範囲、相手に合う細かさのやり方、見直す手がかりを渡し、返ってきたものを受けて渡し方を直すまでの、六つの動きに並べます。このサイトを AI と作ったときの例を添えています。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/letting-design.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="デザインさせる方法 — 人や AI に任せるとき、何を渡すか">
+    <meta name="twitter:description" content="デザインを人や AI に任せるとき、何を渡せばよいのか。自分でデザインすることとの違いを見てから、任せる所を分け、狙いと範囲、相手に合う細かさのやり方、見直す手がかりを渡し、返ってきたものを受けて渡し方を直すまでの、六つの動きに並べます。このサイトを AI と作ったときの例を添えています。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-26">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "プロジェクトデザイン", "item": "https://uminomae.github.io/project-design-theory/"},
+            {"@type": "ListItem", "position": 2, "name": "メタデザインとは", "item": "https://uminomae.github.io/project-design-theory/reader/metadesign.html"},
+            {"@type": "ListItem", "position": 3, "name": "デザインさせる方法", "item": "https://uminomae.github.io/project-design-theory/reader/letting-design.html"}
+          ]
+        },
+        {
+          "@type": "Article",
+          "headline": "デザインさせる方法",
+          "description": "デザインを人や AI に任せるとき、何を渡せばよいのか。自分でデザインすることとの違いを見てから、任せる所を分け、狙いと範囲、相手に合う細かさのやり方、見直す手がかりを渡し、返ってきたものを受けて渡し方を直すまでの、六つの動きに並べます。このサイトを AI と作ったときの例を添えています。",
+          "keywords": "任せ方, 委任, メタデザイン, AI 協働, デザイン, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/letting-design.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/letting-design.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-26",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Draft",
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「デザインさせる方法」のページです（工事中）。デザインを人や AI に任せるとき、何を渡せばよいのか。自分でデザインすることとの違いを見てから、任せる所を分け、狙いと範囲、相手に合う細かさのやり方、見直す手がかりを渡し、返ってきたものを受けて渡し方を直すまでの、六つの動きに並べます。このサイトを AI と作ったときの例を添えています。 任せられるようになる、とは言っていません。工事中の所は、推測で補わないでください。見直す手がかりの表は asis-tobe-loops.html#atl-when にあります。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <!-- 頭の注意書き：四行の決まりは docs/rules/writing.md §6-8（2026-12-04） -->
+                <b>この記事は AI（<!--MODEL-->）が調査し、執筆しています。</b>最終更新：<!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                <!--STATUS--><br>
+                <!--SOURCE--><br>
+                注記：六つの動きの分け方は仮のものです。相手が読者のときと、段階による読まれ方は、まだ書けていません。
+            </div>
+            <header class="reader-hero">
+                <h1>デザインさせる方法</h1>
+                <p class="reader-subtitle">人や AI に任せるとき、何を渡すか</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="metadesign-names.html">メタデザインを、名前で読み分ける</a> ・
+                <a href="asis-tobe-loops.html">プロジェクトデザインフローの作り方</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

@@ -798,6 +798,15 @@
       "label": "意見を足して上に立つ"
     },
     {
+      "id": "ex-delegate",
+      "stage": "expert",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "38",
+      "heading": null,
+      "label": "任せても、自分のやり方を求める"
+    },
+    {
       "id": "ex-oth-4",
       "stage": "expert",
       "aspect": "other",
@@ -6251,6 +6260,99 @@
           "un-conflict"
         ]
       }
+    },
+    {
+      "id": "metadesign-self-protective",
+      "word": "metadesign",
+      "stage": "self-protective",
+      "text": "だれが決める力を握るのか、の話に聞こえるのかもしれない。「好きに作り変えてよい」と渡されても、裏があると構えることも起こりそう",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-rules"
+        ]
+      },
+      "example": "「変えて、あとで責められないか」と先に確かめる"
+    },
+    {
+      "id": "metadesign-conformist",
+      "word": "metadesign",
+      "stage": "conformist",
+      "text": "進め方は、上の人や作った人が決めるものに見えて、自分が変えてよいと言われると戸惑うのかもしれない。はっきりした使い方の指示のほうを求めそう",
+      "basis": {
+        "items": [
+          "conf-instr",
+          "conf-rules"
+        ]
+      },
+      "example": "自由に直せる表を渡されて、「正しい使い方を教えてください」と聞く"
+    },
+    {
+      "id": "metadesign-expert",
+      "word": "metadesign",
+      "stage": "expert",
+      "text": "正しいやり方を、さらに磨き上げることとして受け取られるのかもしれない。人が作り変えた所は、崩されたように見えて、自分で直してしまいそう",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-delegate"
+        ]
+      },
+      "example": "ほかの人が足した欄を、元の形に戻しておく"
+    },
+    {
+      "id": "metadesign-achiever",
+      "word": "metadesign",
+      "stage": "achiever",
+      "text": "成果のために、進め方のほうも見直すこととして、なじみやすいのかもしれない。自分と違うやり方で進む人にも任せられる一方で、どう使われるかまで見通せると思うことも起こりそう",
+      "basis": {
+        "items": [
+          "ach-frame",
+          "ach-oth-6",
+          "ach-control"
+        ]
+      },
+      "example": "目標だけをそろえて、表の使い方は各自に任せる"
+    },
+    {
+      "id": "metadesign-pluralist",
+      "word": "metadesign",
+      "stage": "pluralist",
+      "text": "できた物より、みんなが作る過程に加わることのほうに、心が動くのかもしれない。全員の声を等しく聞こうとして、だれも決めなくなることも起こりそう",
+      "basis": {
+        "items": [
+          "pl-process",
+          "pl-text"
+        ]
+      },
+      "example": "欄を足すかどうかを話し合い続けて、表が決まらない"
+    },
+    {
+      "id": "metadesign-strategist",
+      "word": "metadesign",
+      "stage": "strategist",
+      "text": "相手が自分の解き方を見つけられるように、環境を整えることとして受け取られるのかもしれない。よかれと思うあまり、作り手になりたくない人の求めを見落とすことも起こりそう",
+      "basis": {
+        "items": [
+          "st-oth-7",
+          "st-limits",
+          "st-recipient"
+        ]
+      },
+      "example": "使い方の例をいくつか置いて、あとは相手の工夫を待つ"
+    },
+    {
+      "id": "metadesign-construct-aware",
+      "word": "metadesign",
+      "stage": "construct-aware",
+      "text": "自分がいなくても作り変えられていくことに、手応えを感じるのかもしれない。「メタ」と「デザイン」を分けた線も、人が引いたものとして見えそう",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-dispensable"
+        ]
+      },
+      "example": "表がひとりで育ち始めたら、手を離す"
     }
   ],
   "tables": {
@@ -9542,6 +9644,55 @@
         }
       ],
       "kind": "test"
+    },
+    {
+      "id": "metadesign",
+      "page": "metadesign",
+      "lang": "ja",
+      "term": "メタデザイン",
+      "yomi": "めたでざいん",
+      "title": "「メタデザイン」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「メタデザイン」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、規則や正しさ・人に任せること・指示の受け取り方・統制の記述を拾い、番号と見出しで並べたものです。見出しは Claude が付けました。原典は、メタデザインという語の受け取られ方を書いていません。著者は、構成への気づきの段階の記述は、当たる人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと断っています（p.74）。推測の列は、同じ行の根拠を「メタデザイン」の語に当てた Claude の推測です。例は、上の章の一覧表の場面で考えた、作ったものです。一つの段階の中にも、いくつもの受け取り方がありえます。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "metadesign-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "metadesign-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "metadesign-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "metadesign-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "metadesign-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "metadesign-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "metadesign-construct-aware",
+          "label": "構成への気づき（Construct-aware／Ego-aware）"
+        }
+      ],
+      "kind": "test",
+      "compact": true
     }
   ]
 }

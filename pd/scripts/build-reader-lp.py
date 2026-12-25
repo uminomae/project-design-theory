@@ -1295,6 +1295,13 @@ PAGES = [
         "flow",
     ),
     (
+        # デザインさせる方法。人や AI にデザインを任せるときのやり方（proc・工事中・2026-12-26）
+        ROOT / "knowledge/research/letting-design/READER-letting-design.md",
+        ROOT / "scripts/reader-letting-design-template.html",
+        ROOT / "reader/letting-design.html",
+        "flow",
+    ),
+    (
         # メタデザインを、名前で読み分ける（アダプタ・工事中）。一般の使われ方と、このサイトの「〇〇のメタデザイン」を用語で読み分ける（2026-12-26）
         ROOT / "knowledge/research/metadesign-names/READER-metadesign-names.md",
         ROOT / "scripts/reader-metadesign-names-template.html",
@@ -1375,14 +1382,14 @@ PAGES = [
         "flow",
     ),
     (
-        # 意思決定の手順書。やり方のページ（proc・工事中・#293・2026-12-25）
+        # 意思決定のやり方。やり方のページ（proc・工事中・#293・2026-12-25）
         ROOT / "knowledge/research/decision-guide/READER-decision-guide.md",
         ROOT / "scripts/reader-decision-guide-template.html",
         ROOT / "reader/decision-guide.html",
         "flow",
     ),
     (
-        # いつ止めて、決めて、見直すか。意思決定の手順書の四つの問いを、五つの論に当てる（adapter・工事中・#293・2026-12-25）
+        # いつ止めて、決めて、見直すか。意思決定のやり方の四つの問いを、五つの論に当てる（adapter・工事中・#293・2026-12-25）
         ROOT / "knowledge/research/decision-stopping/READER-decision-stopping.md",
         ROOT / "scripts/reader-decision-stopping-template.html",
         ROOT / "reader/decision-stopping.html",

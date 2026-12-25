@@ -98,10 +98,11 @@
 | `shape-of-debt/` | 「負債の形とは」（2026-12-24・自作ライブラリ・工事中・noindex）。正本は `READER-shape-of-debt.md`（`pd/reader/shape-of-debt.html`）。五つの負債への当てはめは `debt-shapes/` |
 | `project-pattern-adapter/` | 「プロジェクトのデザインパターン：アダプター」（2026-12-24・やり方・工事中・noindex）。正本は `READER-project-pattern-adapter.md`（`pd/reader/project-pattern-adapter.html`）。デザインパターンの定義は `design-patterns/`、このサイトでの使われ方は `site-about/` |
 | `project-pattern-facade/` | 「プロジェクトのデザインパターン：ファサード」（2026-12-24・やり方・工事中・noindex）。正本は `READER-project-pattern-facade.md`（`pd/reader/project-pattern-facade.html`）。対になるやり方は `project-pattern-adapter/`、デザインパターンの定義は `design-patterns/` |
-| `asis-tobe-loops/` | 「プロジェクトデザインフローの作り方」（はじめの題は「As-Is から To-Be への途中で、ずれに気づいたら」・2026-12-24・自作ライブラリ・工事中・noindex）。正本は `READER-asis-tobe-loops.md`（`pd/reader/asis-tobe-loops.html`）。As-Is/To-Be 分析そのものの説明と来歴は `flow-patterns/READER-situation-analysis.md` |
+| `asis-tobe-loops/` | 「プロジェクトデザインフローの作り方」（はじめの題は「As-Is から To-Be への途中で、ずれに気づいたら」・2026-12-24・自作ライブラリ・随時更新中）。正本は `READER-asis-tobe-loops.md`（`pd/reader/asis-tobe-loops.html`）。As-Is/To-Be 分析そのものの説明と来歴は `flow-patterns/READER-situation-analysis.md` |
 | `design-words/` | 「デザインルールとかデザインパターンとか、言葉をどう使い分けるの？」（2026-12-25・工事中・noindex）。言葉の意味と、選ぶときの決まりの正本は `design-words.json`、文の正本は `READER-design-words.md`（`pd/reader/design-words.html`） |
 | `design-rules/` | 「プロジェクトデザインの方法のデザイン」（2026-12-25・目次・工事中・noindex）。正本は `READER-design-rules.md`（`pd/reader/design-rules.html`）。三段のループ図の 3 に当たるやり方を集める目次。図の正本は `asis-tobe-loops/` と `pd/src/content/design-flow-make.json` |
-| `metadesign/` | 「メタデザインとは」（副題「デザインの進め方や環境を、デザインする」・2026-12-26・工事中・noindex・標準ライブラリ）。正本は `READER-metadesign.md`（`pd/reader/metadesign.html`）。読めた原典と、載せなかった原典のわけは `README.md` |
-| `metadesign-names/` | 「メタデザインを、名前で読み分ける」（2026-12-26・工事中・noindex・アダプタ）。正本は `READER-metadesign-names.md`（`pd/reader/metadesign-names.html`）。用語の付け方の決まりは `README.md` |
+| `metadesign/` | 「メタデザインとは」（副題「デザインの進め方や環境を、デザインする」・2026-12-26・随時更新中・標準ライブラリ）。正本は `READER-metadesign.md`（`pd/reader/metadesign.html`）。読めた原典と、載せなかった原典のわけは `README.md` |
+| `metadesign-names/` | 「メタデザインを、名前で読み分ける」（2026-12-26・随時更新中・アダプタ）。正本は `READER-metadesign-names.md`（`pd/reader/metadesign-names.html`）。用語の付け方の決まりは `README.md` |
+| `letting-design/` | 「デザインさせる方法」（2026-12-26・やり方・工事中・noindex）。正本は `READER-letting-design.md`（`pd/reader/letting-design.html`） |
 | `similar-guides/` | 「プロジェクトを設計する人のためのガイド」（2026-12-24・目次・工事中・noindex・#285）。正本は `READER-project-guides.md`（`pd/reader/project-guides.html`）。ガイドごとの目次から当たるページへつなぐ「〜に接続する」は `READER-guide-*.md`（Essence・Disciplined Agile・ICB4・Praxis・PM²・DS-120・プロジェクト憲章の作成の七枚。`pd/reader/guide-*.html`）。調べの記録は `SURVEY-similar-guides-20261224.md` |
 | `debt-shapes/` | 「負債の形を、技術・経営・心・理解に当てる」（2026-12-20・アダプタ・工事中・noindex）。正本は `READER-debt-shapes.md`（`pd/reader/debt-shapes.html`） |

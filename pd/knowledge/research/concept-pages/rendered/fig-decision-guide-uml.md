@@ -1,4 +1,4 @@
-<details id="fig-decision-guide-uml-props" data-peek hidden><summary>意思決定の手順書の図のプロパティ</summary>
+<details id="fig-decision-guide-uml-props" data-peek hidden><summary>意思決定のやり方の図のプロパティ</summary>
 
 - 図の種類：UML のクラスの箱の中に、操作を順に行う流れ（アクティビティ図）を描いたもの
 - ページの種類（ナレッジタイプ）：やり方（proc）
@@ -12,9 +12,9 @@
 
 </details>
 
-<p class="fig-title"><b>意思決定の手順書の図</b> <a class="info-i" href="#fig-decision-guide-uml-props" aria-label="意思決定の手順書の図のプロパティ"></a></p>
+<p class="fig-title"><b>意思決定のやり方の図</b> <a class="info-i" href="#fig-decision-guide-uml-props" aria-label="意思決定のやり方の図のプロパティ"></a></p>
 
-<figure class="glow-card reader-figure concept-figure" id="fig-decision-guide-uml" data-zoom data-zoom-title="意思決定の手順書の図">
+<figure class="glow-card reader-figure concept-figure" id="fig-decision-guide-uml" data-zoom data-zoom-title="意思決定のやり方の図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 610" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="意思決定の六つの動きを、順につないだ図。そろえて、気づき、分ける・受け取った言葉と、相手を見る・多軸の価値に当てる・残る違和感を見る・決める・動いて、また受ける、の順に矢印で進み、動きの間に次へ渡すものがある。残る違和感を見る、からは、問いを脇に置いて持っておく。決める、からは、選ばない案を脇に置き、その扱いは工事中。動いたあとは、また一つめへ戻る。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <g transform="translate(0 130)">

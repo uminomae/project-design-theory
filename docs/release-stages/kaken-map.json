@@ -1,14 +1,14 @@
 {
  "counts": {
-  "pages": 305,
-  "mapped_pages": 146,
+  "pages": 306,
+  "mapped_pages": 148,
   "sho": 296,
   "touched": 44,
   "chu": 66,
   "chu_touched": 19,
   "dai": 13,
   "dai_touched": 8,
-  "unmapped_n": 159
+  "unmapped_n": 158
  },
  "dai": [
   {
@@ -163,9 +163,11 @@
        "pages": [
         "design",
         "metadesign",
+        "metadesign-names",
         "vibe-to-code",
         "what-is-project-design",
         "boundary-objects",
+        "asis-tobe-loops",
         "boundary-objects-ai"
        ]
       }
@@ -1049,9 +1051,11 @@
        "pages": [
         "design",
         "metadesign",
+        "metadesign-names",
         "vibe-to-code",
         "what-is-project-design",
         "boundary-objects",
+        "asis-tobe-loops",
         "boundary-objects-ai"
        ]
       },
@@ -2326,9 +2330,11 @@
        "pages": [
         "design",
         "metadesign",
+        "metadesign-names",
         "vibe-to-code",
         "what-is-project-design",
         "boundary-objects",
+        "asis-tobe-loops",
         "boundary-objects-ai"
        ]
       },
@@ -2526,7 +2532,8 @@
   "mind-state-words": "心の状態で言葉はどう誤解されるのか",
   "self-stage-circle": "能動・受動と Falling を、自他と認知の円に置く（試し）",
   "design": "デザインとは",
-  "metadesign": "メタデザインとは",
+  "metadesign": "メタデザインとは — デザインの進め方と、使う人が作り変えられる環境をデザインする",
+  "metadesign-names": "メタデザインを、名前で読み分ける — AI の時代に、だれが何をデザインするのか",
   "carus-onslaught-on-necessity-ja": "ケーラス「パース氏の必然論への猛攻」を、日本語で読む",
   "clausius-art-der-bewegung-ja": "クラウジウス「熱と呼ぶ運動の種類について」（1857）を、日本語で読む",
   "clausius-bewegende-kraft-der-warme-ja": "クラウジウス「熱の動力について」（1850）を、日本語で読む",
@@ -2647,6 +2654,7 @@
   "loss-first": "何が失われないかを先に伝える",
   "knowledge-boundaries": "知識の境目とは",
   "boundary-objects": "境界物とは",
+  "asis-tobe-loops": "プロジェクトデザインフローの作り方 — デザインの方法を、どう作り、いつ見直すか",
   "debt-shapes": "負債の形を、技術・経営・心・理解に当てる",
   "boundary-objects-ai": "境界物の論を、AI と働く場に当てる",
   "stage-descriptions": "クック＝グロイターの段階の記述",

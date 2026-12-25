@@ -26,7 +26,8 @@ page	mind-state-words	10020	reader/mind-state-words.html	成人の自我発達�
 page	self-stage-circle	10020	reader/self-stage-circle.html	成人の自我発達（段階ごとの自己の記述を円に置いた試しの図）
 page	design	80010	reader/design.html	デザインの語の来歴と、デザインの研究（ブキャナン 1992 の四つの領域・構想と計画）
 page	metadesign	80010	reader/metadesign.html	メタデザインの語の使われ方（フィッシャーとジャカルディ 2006・ジャカルディ 2005 のデザインの論）
-page	metadesign-names	-	reader/metadesign-names.html	メタデザインの使われ方を、自作の用語で読み分けるアダプタ（工事中・読者に出すと決まってから区分を当てる）
+page	metadesign-names	80010	reader/metadesign-names.html	メタデザインの使われ方を、自作の用語で読み分けるアダプタ
+page	letting-design	-	reader/letting-design.html	やり方のページ（主に扱う小区分は置かない）
 page	carus-onslaught-on-necessity-ja	01080 01040 01010	translations/carus-onslaught-on-necessity-ja.html	対訳・必然論
 page	clausius-art-der-bewegung-ja	01080 13010	translations/clausius-art-der-bewegung-ja.html	対訳・気体の運動論
 page	clausius-bewegende-kraft-der-warme-ja	01080 19020	translations/clausius-bewegende-kraft-der-warme-ja.html	対訳・熱力学
@@ -52,7 +53,7 @@ page	darwin-wallace-1858-ja	45020 01080	translations/darwin-wallace-1858-ja.html
 page	decision-making	07060 10040 07010	reader/decision-making.html	意思決定
 page	decision-circle	-	reader/decision-circle.html	仮の案のページ（主に扱う小区分は置かない）
 page	decision-guide	-	reader/decision-guide.html	やり方のページ（主に扱う小区分は置かない）
-page	decision-stopping	07060 10040 07010	reader/decision-stopping.html	意思決定の手順書の四つの問いを、意思決定と計画の五つの論に当てる
+page	decision-stopping	07060 10040 07010	reader/decision-stopping.html	意思決定のやり方の四つの問いを、意思決定と計画の五つの論に当てる
 page	defense-mechanisms	10030	reader/defense-mechanisms.html	防衛機制
 page	developmental-stages	10020	reader/developmental-stages.html	成人の自我発達
 page	draper-intellectual-development-ja	03040 01030 01080	translations/draper-intellectual-development-ja.html	対訳
@@ -291,7 +292,7 @@ page	boundary-objects	07060 80010	reader/boundary-objects.html	境界物（ス�
 page	shape-of-debt	-	reader/shape-of-debt.html	負債の形を定義する概念（工事中。区分は中身が入ってから当てる）
 page	project-pattern-adapter	-	reader/project-pattern-adapter.html	プロジェクトのデザインパターン：アダプター（やり方・工事中。区分は中身が入ってから当てる）
 page	project-pattern-facade	-	reader/project-pattern-facade.html	プロジェクトのデザインパターン：ファサード（やり方・工事中。区分は中身が入ってから当てる）
-page	asis-tobe-loops	-	reader/asis-tobe-loops.html	As-Is/To-Be の線の途中でずれに気づく点と三つの輪の図（工事中。区分は中身が入ってから当てる）
+page	asis-tobe-loops	80010	reader/asis-tobe-loops.html	As-Is/To-Be の線の途中でずれに気づく点と三つの輪の図・デザインの方法の作り方
 page	design-words	-	reader/design-words.html	デザインルールとかデザインパターンとか、言葉をどう使い分けるの？（言葉の一覧・工事中。区分は当てない）
 page	design-rules	-	reader/design-rules.html	プロジェクトデザインの方法のデザイン（目次・工事中。区分は当てない）
 page	project-guides	-	reader/project-guides.html	プロジェクトの設計に使えるガイドを並べた案内（工事中。研究の区分には当てない）

@@ -1,6 +1,6 @@
 # メタデザインを、名前で読み分ける
 
-正本は `READER-metadesign-names.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-metadesign-names-template.html`）→ `pd/reader/metadesign-names.html`。種類はアダプタ。工事中（noindex）。
+正本は `READER-metadesign-names.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-metadesign-names-template.html`）→ `pd/reader/metadesign-names.html`。種類はアダプタ。随時更新中・2026-12-26 に検索に出した。
 
 - 形は `creation-definition-five-stages/`（創造の定義を名前で読み分けるアダプタ）にならう。
 - このサイトの語は「〇〇のメタデザイン」＝〇〇の、デザイン方法のデザイン方法。この形は、このサイトの語だけに使う。

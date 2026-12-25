@@ -5,14 +5,14 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
-  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 2026-12-26 に noindex を外し、随時更新中にした（pjdhiro の判定）
   - 英語版は無い（2026-12-26）
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「メタデザインとは」のページです。メタデザイン（metadesign / meta-design）という語を解説する概念ページ（工事中）。デザインの進め方をデザインすることと、使う人が自分で作り変えていける環境をデザインすることの、二つの向きを原典で見て、一旦の定義を置く。AI の時代の使われ方と、「プロジェクトデザインの方法のデザイン」との重なりと違いも見る。
+この文書は「メタデザインとは」のページです。メタデザインとは何か。作る物の手前にある、デザインの進め方や、人がデザインに加われる環境のほうを、デザインの対象にすることです。フィッシャーとジャカルディなどの原典から二つの向きを見て、一旦の定義を置きます。AI の時代の使われ方と、プロジェクトの進め方のデザインと重なる所も並べています。
   標準ライブラリの概念ページ（2026-12-26）。引いた外の出典は Fischer & Giaccardi (2006)・Giaccardi (2005)・水野 (2014)・Fischer (2026)・Fogli ほか (2026) で、Claude が本文を確かめた。ヤングブラッド・デ・ケルコフ・ヴィリリオの言い方は Giaccardi (2005) による。pjdhiro の言葉は引いていない。
   文責は Claude。
   ============================================================================
@@ -35,22 +35,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="pd-knowledge-place" content="src">
     <meta name="pd-knowledge-authorship" content="claude-request">
-    <meta name="pd-page-status" content="draft">
+    <meta name="pd-page-status" content="beta">
     <meta name="pd-knowledge-type" content="std-lib">
     <meta name="pd-dita-type" content="pdTerm">
     <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
-    <title>メタデザインとは | Project Design</title>
+    <title>メタデザインとは — デザインの進め方と、使う人が作り変えられる環境をデザインする | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/metadesign.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="robots" content="noindex">
-    <meta name="description" content="メタデザイン（metadesign / meta-design）という語を解説する概念ページ（工事中）。デザインの進め方をデザインすることと、使う人が自分で作り変えていける環境をデザインすることの、二つの向きを原典で見て、一旦の定義を置く。AI の時代の使われ方と、「プロジェクトデザインの方法のデザイン」との重なりと違いも見る。">
-    <meta property="og:title" content="メタデザインとは">
-    <meta property="og:description" content="メタデザイン（metadesign / meta-design）という語を解説する概念ページ（工事中）。デザインの進め方をデザインすることと、使う人が自分で作り変えていける環境をデザインすることの、二つの向きを原典で見て、一旦の定義を置く。AI の時代の使われ方と、「プロジェクトデザインの方法のデザイン」との重なりと違いも見る。">
+    <meta name="description" content="メタデザインとは何か。作る物の手前にある、デザインの進め方や、人がデザインに加われる環境のほうを、デザインの対象にすることです。フィッシャーとジャカルディなどの原典から二つの向きを見て、一旦の定義を置きます。AI の時代の使われ方と、プロジェクトの進め方のデザインと重なる所も並べています。">
+    <meta property="og:title" content="メタデザインとは — デザインの進め方と、使う人が作り変えられる環境をデザインする">
+    <meta property="og:description" content="メタデザインとは何か。作る物の手前にある、デザインの進め方や、人がデザインに加われる環境のほうを、デザインの対象にすることです。フィッシャーとジャカルディなどの原典から二つの向きを見て、一旦の定義を置きます。AI の時代の使われ方と、プロジェクトの進め方のデザインと重なる所も並べています。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/metadesign.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="メタデザインとは">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/metadesign.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="メタデザインのクラス図。中身は、一旦の定義、これまでの言われ方、隣の語">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/metadesign.png">
+    <meta name="twitter:title" content="メタデザインとは — デザインの進め方と、使う人が作り変えられる環境をデザインする">
+    <meta name="twitter:description" content="メタデザインとは何か。作る物の手前にある、デザインの進め方や、人がデザインに加われる環境のほうを、デザインの対象にすることです。フィッシャーとジャカルディなどの原典から二つの向きを見て、一旦の定義を置きます。AI の時代の使われ方と、プロジェクトの進め方のデザインと重なる所も並べています。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-26">
     <meta property="article:modified_time" content="2026-12-26">
@@ -67,7 +72,8 @@
         {
           "@type": "Article",
           "headline": "メタデザインとは",
-          "description": "メタデザイン（metadesign / meta-design）という語を解説する概念ページ（工事中）。デザインの進め方をデザインすることと、使う人が自分で作り変えていける環境をデザインすることの、二つの向きを原典で見て、一旦の定義を置く。AI の時代の使われ方と、「プロジェクトデザインの方法のデザイン」との重なりと違いも見る。",
+          "image": "https://uminomae.github.io/project-design-theory/assets/ogp/metadesign.png",
+          "description": "メタデザインとは何か。作る物の手前にある、デザインの進め方や、人がデザインに加われる環境のほうを、デザインの対象にすることです。フィッシャーとジャカルディなどの原典から二つの向きを見て、一旦の定義を置きます。AI の時代の使われ方と、プロジェクトの進め方のデザインと重なる所も並べています。",
           "keywords": "メタデザイン, metadesign, meta-design, フィッシャー, ジャカルディ, エンドユーザー開発, SER モデル, デザインの進め方, 概念ページ, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/metadesign.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/metadesign.html",
@@ -75,7 +81,7 @@
           "inLanguage": "ja",
           "datePublished": "2026-12-26",
           "dateModified": "2026-12-26",
-          "creativeWorkStatus": "Draft",
+          "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "メタデザイン"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
                     "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
@@ -92,7 +98,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「メタデザインとは」のページです。メタデザイン（metadesign / meta-design）という語を解説する概念ページ（工事中）。デザインの進め方をデザインすることと、使う人が自分で作り変えていける環境をデザインすることの、二つの向きを原典で見て、一旦の定義を置く。AI の時代の使われ方と、「プロジェクトデザインの方法のデザイン」との重なりと違いも見る。</p>
+        <p>これは「メタデザインとは」のページです（随時更新中・ベータ版）。メタデザインとは何か。作る物の手前にある、デザインの進め方や、人がデザインに加われる環境のほうを、デザインの対象にすることです。フィッシャーとジャカルディなどの原典から二つの向きを見て、一旦の定義を置きます。AI の時代の使われ方と、プロジェクトの進め方のデザインと重なる所も並べています。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -100,12 +106,12 @@
             <div class="draft-banner">
                 <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-26<br>
                 最終レビュー：まだ受けていません。<br>
-                状態：🚧 <b>工事中</b>です。<br>
+                状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/metadesign/READER-metadesign.md">GitHub の原稿</a><br>
-                注記：まだ部品の多くが工事中のページです。
+                注記：随時追記中です。用語と定義は、一旦置いたものです。
             </div>
             <header class="reader-hero">
-                <h1>メタデザインとは <span class="reader-version" data-reader-version="1.003" title="版。直すたびに 0.001 上がります">ver. 1.003</span></h1>
+                <h1>メタデザインとは <span class="reader-version" data-reader-version="1.004" title="版。直すたびに 0.001 上がります">ver. 1.004</span></h1>
                 <p class="reader-subtitle">デザインの進め方や環境を、デザインする</p>
             </header>
             <article class="reader-article prose-block">
@@ -200,15 +206,17 @@
 <text x="256" y="395.0" font-size="11" text-anchor="start" fill="#334155">«区別» おもに作る時に、使う人が加わる</text>
 <polyline points="593.9,342 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
+<rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="1086.1,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1086.1,134 1130,134 1130,68 1154.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,68 L1154.0,76.0 L1154.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1170" y="120" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1086.1,154 1144,154 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1086.1,134 1130,134 1130,148 1154.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,148 L1154.0,156.0 L1154.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <polyline points="840,476 840.0,372.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,356 L848.0,372.0 L832.0,372.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="468" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="435.0" y1="476" x2="1245.0" y2="476" stroke="#6d28d9" stroke-width="2"/>
@@ -411,7 +419,16 @@
 
 <figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
 
-<p>🚧 工事中</p>
+<p><a id="md-five"></a>Claude の見立て：作りきらずに渡した物が、使う人の手で育っていく過程は、創造の5段階を一回りする過程として読めるのではないか。何人かで使う、持ち物の一覧表で、仮に当ててみます。</p>
+<ul>
+<li><strong>場</strong>：作った人の考えた使い方のまま、表が使われています。</li>
+<li><strong>波</strong>：使う人が、自分の用には少し合わないと感じ始めます。</li>
+<li><strong>縁</strong>：書き込みたいことがあるのに、書く欄がありません。使う人に要ることと、表の働きがぶつかって、手が止まります。</li>
+<li><strong>渦</strong>：使う人が欄を足し、それを見たほかの人が別の使い方を始め、作った人も考えを変えます。だれが作る人で、だれが使う人なのかが、行き来の中で分けにくくなります。</li>
+<li><strong>束</strong>：増えた欄をまとめ直して、新しい表になります。次は、そこから使い始めます。</li>
+</ul>
+<p>縁の行き詰まりは、フィッシャーとジャカルディが、新しい見方や知識のもとになると書いた所です。束は、二人の言う「種のまき直し」に近い所です。</p>
+<p>渦がいつ起きるかや、どんな形になるかは、作る人には決められません。欄を足せない表なら、縁で止まったままになることもあります。そう読むと、メタデザインがしているのは、渦を作ることよりも、渦が起きうるように、その手前を整えておくことです。</p>
 </div></details><details class="sec" id="このサイトのプロジェクトデザインの方法のデザインとどこが重なるか" open><summary><h2 class="sec-h2">このサイトの「プロジェクトデザインの方法のデザイン」と、どこが重なるか</h2></summary><div class="secbody">
 
 
@@ -473,8 +490,72 @@
 </div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
 
 
-<p>🚧 工事中</p>
-<p>他の単語は、<a href="mind-state-words.html">心の状態で言葉はどう誤解されるのか</a>で見られます。</p>
+<p><a id="md-stages"></a>ここまで一旦の定義を置いてきましたが、同じ定義を読んでも、同じものが伝わるとは限りません。「進め方のほうをデザインする」「作り変えられるように渡す」という言葉は、受け取る人の発達の段階によって、違うものに聞こえるのかもしれません。ここからは、このページの推測です。推測の根拠にした、発達の研究者クック＝グロイターの記述と、行ごとに並べます。段階ごとの特徴の全体は「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」にあります。</p>
+<div id="md-stages-table" data-peek-title="「メタデザイン」の受け取られ方">
+
+<div class="tablefit ks-stack cases even">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>「メタデザイン」の受け取られ方と例（推測）</th>
+<th>根拠にした原典の記述</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段階"><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote>自己保護</a></td>
+<td data-label="「メタデザイン」の受け取られ方と例（推測）">だれが決める力を握るのか、の話に聞こえるのかもしれない。「好きに作り変えてよい」と渡されても、裏があると構えることも起こりそう。<br>例：「変えて、あとで責められないか」と先に確かめる</td>
+<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">支配され、操られ、だまされる</a>（p.27）<br><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-rules">目先の得か罰を避けるために守る</a>（p.25）</td>
+</tr>
+<tr>
+<td data-label="段階"><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote>順応</a></td>
+<td data-label="「メタデザイン」の受け取られ方と例（推測）">進め方は、上の人や作った人が決めるものに見えて、自分が変えてよいと言われると戸惑うのかもしれない。はっきりした使い方の指示のほうを求めそう。<br>例：自由に直せる表を渡されて、「正しい使い方を教えてください」と聞く</td>
+<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-instr">はっきりした指示を好む</a>（p.34）<br><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-rules">規則を問わずに従う</a>（p.32）</td>
+</tr>
+<tr>
+<td data-label="段階"><a href="stage-descriptions.html#stage-features-expert" data-peek-remote>専門家</a></td>
+<td data-label="「メタデザイン」の受け取られ方と例（推測）">正しいやり方を、さらに磨き上げることとして受け取られるのかもしれない。人が作り変えた所は、崩されたように見えて、自分で直してしまいそう。<br>例：ほかの人が足した欄を、元の形に戻しておく</td>
+<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">唯一の正しいやり方</a>（pp.37–38）<br><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-delegate">任せても、自分のやり方を求める</a>（p.38）</td>
+</tr>
+<tr>
+<td data-label="段階"><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote>達成者</a></td>
+<td data-label="「メタデザイン」の受け取られ方と例（推測）">成果のために、進め方のほうも見直すこととして、なじみやすいのかもしれない。自分と違うやり方で進む人にも任せられる一方で、どう使われるかまで見通せると思うことも起こりそう。<br>例：目標だけをそろえて、表の使い方は各自に任せる</td>
+<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-frame">問題の立て方そのもの</a>（p.42）<br><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-oth-6">本当に人に任せられる</a>（p.48）<br><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control">統制できる度合いを高く見る</a>（p.48）</td>
+</tr>
+<tr>
+<td data-label="段階"><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote>多元</a></td>
+<td data-label="「メタデザイン」の受け取られ方と例（推測）">できた物より、みんなが作る過程に加わることのほうに、心が動くのかもしれない。全員の声を等しく聞こうとして、だれも決めなくなることも起こりそう。<br>例：欄を足すかどうかを話し合い続けて、表が決まらない</td>
+<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-process">成果から過程と関係へ</a>（p.57）<br><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">誰も先に立って決めなくなる</a>（p.59）</td>
+</tr>
+<tr>
+<td data-label="段階"><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote>戦略家</a></td>
+<td data-label="「メタデザイン」の受け取られ方と例（推測）">相手が自分の解き方を見つけられるように、環境を整えることとして受け取られるのかもしれない。よかれと思うあまり、作り手になりたくない人の求めを見落とすことも起こりそう。<br>例：使い方の例をいくつか置いて、あとは相手の工夫を待つ</td>
+<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-7">相手の自律を認める</a>（p.71）<br><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">統制できることの限界</a>（p.64）<br><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-recipient">受け手の求めを軽んじうる</a>（p.69）</td>
+</tr>
+<tr>
+<td data-label="段階"><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote>構成への気づき（Construct-aware／Ego-aware）</a></td>
+<td data-label="「メタデザイン」の受け取られ方と例（推測）">自分がいなくても作り変えられていくことに、手応えを感じるのかもしれない。「メタ」と「デザイン」を分けた線も、人が引いたものとして見えそう。<br>例：表がひとりで育ち始めたら、手を離す</td>
+<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">時間も自我も構成物</a>（p.73）<br><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-dispensable">自分が要らなくなるとき</a>（p.83）</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 「メタデザイン」の受け取られ方の表について</summary>
+
+<p>根拠の列は、記述に付けた見出しと、原典の頁です。押すと、その段階の短い要約と見出しの一覧が小窓で開きます。例は、場面を思い描くために Claude が作ったもので、これも推測です。</p>
+<p>根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、規則や正しさ・人に任せること・指示の受け取り方・統制の記述を拾い、番号と見出しで並べたものです。見出しは Claude が付けました。原典は、メタデザインという語の受け取られ方を書いていません。著者は、構成への気づきの段階の記述は、当たる人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと断っています（p.74）。推測の列は、同じ行の根拠を「メタデザイン」の語に当てた Claude の推測です。例は、上の章の一覧表の場面で考えた、作ったものです。一つの段階の中にも、いくつもの受け取り方がありえます。</p>
+<p>段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。</p>
+<p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>
+</details>
+
+<p>他の単語は、<a href="mind-state-words.html#msw-word-metadesign">心の状態で言葉はどう誤解されるのか</a>で見られます。</p>
+</div>
+
+<p>表のように受け取り方が分かれるのだとすると、使う人が作り変えられる環境を用意しても、だれもが作り変え始めるわけではありません。指示がほしい人もいれば、人に直されたくない人もいます。渡す側の受け取り方も、渡し方を変えます。</p>
+<p>出典：<a href="https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf">Cook-Greuter (2013)</a> "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認）。頁はこの稿の刷りの頁。</p>
 </div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
 
 
@@ -484,7 +565,7 @@
 <li>使う人が作り手になりたくないとき、作りきらずに渡すことは、その人の助けになるのか。</li>
 </ul>
 </div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
-<p>このページは、pjdhiro の依頼で、Claude が書きました（2026-12-26）。論文は、Claude が本文を読んで確かめました（一部の節だけを読んだものは、出典にそう書いています）。訳は Claude のものです。頁と読んだ版は、出典に書いています。言われ方を二つの向きに分けたことと、このサイトとの重なりの読みは、Claude の案です。文責は Claude です。</p>
+<p>このページは、pjdhiro の依頼で、Claude が書きました（2026-12-26）。論文は、Claude が本文を読んで確かめました（一部の節だけを読んだものは、出典にそう書いています）。訳は Claude のものです。頁と読んだ版は、出典に書いています。言われ方を二つの向きに分けたことと、このサイトとの重なりの読み、創造の5段階への当てはめ、段階ごとの受け取られ方は、Claude の案です。文責は Claude です。</p>
 </div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
 <details class="acc"><summary>出典</summary>
 

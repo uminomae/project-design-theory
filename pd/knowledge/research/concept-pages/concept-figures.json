@@ -1664,6 +1664,27 @@
       "zoom_title": "決めることの円（仮案１）のクラス図"
     },
     {
+      "id": "letting-design-uml",
+      "page": "letting-design",
+      "anchor": "READER-letting-design.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "六つの動きの順と、次へ渡すもの・脇に置くもの・また受けるための戻りを、UML の動きの図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-letting-design.md の UML の印と、章「手順」の番号の節"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-letting-design.svg",
+      "alt": "デザインを任せるときの六つの動きを、順につないだ図。任せる所と自分で持つ所を分ける・狙いと範囲を渡す・やり方を相手に合う細かさで渡す・見直す手がかりを渡す・返ってきたものを受ける・渡し方のほうを直す、の順に矢印で進み、動きの間に次へ渡すものがある。分けるところからは、自分で持つ所を脇に置く。渡し方を直したあとは、また一つめへ戻る。",
+      "caption": "六つの動きと、次へ渡すもの（章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_practice_marks.py（正本 md の印と、章「手順」の番号の節から作る）",
+      "updated": "2026-12-26",
+      "stale_when": "印・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "デザインさせる方法の図"
+    },
+    {
       "id": "decision-guide-uml",
       "page": "decision-guide",
       "anchor": "READER-decision-guide.md の UML の印の近く（ページに開いて置く）",
@@ -1682,7 +1703,7 @@
       "stale_when": "印・章を直したとき（組み立てのたびに描き直す）",
       "inline": true,
       "from_uml": true,
-      "zoom_title": "意思決定の手順書の図"
+      "zoom_title": "意思決定のやり方の図"
     },
     {
       "id": "decision-stopping-uml",

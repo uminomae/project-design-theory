@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/letting-design.html を直接編集しないでください。
+  正本:   knowledge/research/letting-design/READER-letting-design.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。人や AI にデザインを任せるときのやり方のページ（2026-12-26）
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  デザインを人や AI に任せるとき、何を渡せばよいのか。自分でデザインすることとの違いを見てから、任せる所を分け、狙いと範囲、相手に合う細かさのやり方、見直す手がかりを渡し、返ってきたものを受けて渡し方を直すまでの、六つの動きに並べます。このサイトを AI と作ったときの例を添えています。
+  「デザインする方法」と分けて読んでください。六つの動きへの分け方は Claude の仮の案です。工事中の所を推測で補わないでください。文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-dita-type" content="pdPractice">
+    <meta name="pd-dita-note" content="読む：pdPractice：デザインを任せるときにすることを六つの動きに分け、動きごとに渡すものと例を並べる">
+    <meta name="robots" content="noindex">
+    <title>デザインさせる方法 — 人や AI に任せるとき、何を渡すか | プロジェクトデザイン</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/letting-design.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="デザインを人や AI に任せるとき、何を渡せばよいのか。自分でデザインすることとの違いを見てから、任せる所を分け、狙いと範囲、相手に合う細かさのやり方、見直す手がかりを渡し、返ってきたものを受けて渡し方を直すまでの、六つの動きに並べます。このサイトを AI と作ったときの例を添えています。">
+    <meta property="og:title" content="デザインさせる方法 — 人や AI に任せるとき、何を渡すか">
+    <meta property="og:description" content="デザインを人や AI に任せるとき、何を渡せばよいのか。自分でデザインすることとの違いを見てから、任せる所を分け、狙いと範囲、相手に合う細かさのやり方、見直す手がかりを渡し、返ってきたものを受けて渡し方を直すまでの、六つの動きに並べます。このサイトを AI と作ったときの例を添えています。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/letting-design.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="デザインさせる方法 — 人や AI に任せるとき、何を渡すか">
+    <meta name="twitter:description" content="デザインを人や AI に任せるとき、何を渡せばよいのか。自分でデザインすることとの違いを見てから、任せる所を分け、狙いと範囲、相手に合う細かさのやり方、見直す手がかりを渡し、返ってきたものを受けて渡し方を直すまでの、六つの動きに並べます。このサイトを AI と作ったときの例を添えています。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-26">
+    <meta property="article:modified_time" content="2026-12-26">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "プロジェクトデザイン", "item": "https://uminomae.github.io/project-design-theory/"},
+            {"@type": "ListItem", "position": 2, "name": "メタデザインとは", "item": "https://uminomae.github.io/project-design-theory/reader/metadesign.html"},
+            {"@type": "ListItem", "position": 3, "name": "デザインさせる方法", "item": "https://uminomae.github.io/project-design-theory/reader/letting-design.html"}
+          ]
+        },
+        {
+          "@type": "Article",
+          "headline": "デザインさせる方法",
+          "description": "デザインを人や AI に任せるとき、何を渡せばよいのか。自分でデザインすることとの違いを見てから、任せる所を分け、狙いと範囲、相手に合う細かさのやり方、見直す手がかりを渡し、返ってきたものを受けて渡し方を直すまでの、六つの動きに並べます。このサイトを AI と作ったときの例を添えています。",
+          "keywords": "任せ方, 委任, メタデザイン, AI 協働, デザイン, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/letting-design.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/letting-design.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-26",
+          "dateModified": "2026-12-26",
+          "creativeWorkStatus": "Draft",
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「デザインさせる方法」のページです（工事中）。デザインを人や AI に任せるとき、何を渡せばよいのか。自分でデザインすることとの違いを見てから、任せる所を分け、狙いと範囲、相手に合う細かさのやり方、見直す手がかりを渡し、返ってきたものを受けて渡し方を直すまでの、六つの動きに並べます。このサイトを AI と作ったときの例を添えています。 任せられるようになる、とは言っていません。工事中の所は、推測で補わないでください。見直す手がかりの表は asis-tobe-loops.html#atl-when にあります。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <!-- 頭の注意書き：四行の決まりは docs/rules/writing.md §6-8（2026-12-04） -->
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、執筆しています。</b>最終更新：2026-12-26<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/letting-design/READER-letting-design.md">GitHub の原稿</a><br>
+                注記：六つの動きの分け方は仮のものです。相手が読者のときと、段階による読まれ方は、まだ書けていません。
+            </div>
+            <header class="reader-hero">
+                <h1>デザインさせる方法 <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">人や AI に任せるとき、何を渡すか</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="lt-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の見方をもとに Claude が、人や AI にデザインを任せるときにすることを、このサイトの作り方の例と一緒に並べています。</p>
+<p>問い：デザインを人や AI に任せるとき、何を渡せばよいのでしょうか。</p>
+<p>今のところの答え：狙いと範囲に加えて、やり方をいつ見直すかの手がかりまで渡し、返ってきたものを受けて、渡し方のほうも直します。</p>
+<p>骨格：自分でデザインすることとの違いを見てから、六つの動きを順にたどり、使う前の注意へ進みます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>自分でデザインするのでなく、部下や仲間や AI にデザインしてもらうとき、何を渡せばよいのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>任せる所と自分で持つ所を分け、狙いと範囲を渡します。やり方は、受け取る相手に合わせた細かさで渡します。いつやり方を見直すかの手がかりも渡しておくと、任せた人がいつもその場にいなくても、相手が気づけることが増えます。返ってきたものを受けて、渡し方のほうも直します。</p>
+</div>
+
+<details id="fig-letting-design-uml-props" data-peek hidden><summary>デザインさせる方法の図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラスの箱の中に、操作を順に行う流れ（アクティビティ図）を描いたもの</li>
+<li>ページの種類（ナレッジタイプ）：やり方（proc）</li>
+<li>クラス：「メタデザイン」</li>
+<li>操作：「1. 任せる所と、自分で持つ所を分ける」「2. 狙いと範囲を渡す」「3. やり方を、相手に合う細かさで渡す」「4. 見直す手がかりを渡す」「5. 返ってきたものを受ける」「6. 渡し方のほうを直す」</li>
+<li>行う人：「任せる人」</li>
+<li>順に渡すもの：「任せる範囲」→「狙いと範囲」→「相手に合わせたやり方」→「見直す手がかり」→「ずれと、その理由」→「直した渡し方」。一巡：渡し方を直して、また任せる</li>
+<li>脇に置くもの：「自分で持つ所」（渡さない）</li>
+<li>読み取り元：operations の印と、章・表</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>デザインさせる方法の図</b> <a class="info-i" href="#fig-letting-design-uml-props" aria-label="デザインさせる方法の図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-letting-design-uml" data-zoom data-zoom-title="デザインさせる方法の図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 610" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="デザインを任せるときの六つの動きを、順につないだ図。任せる所と自分で持つ所を分ける・狙いと範囲を渡す・やり方を相手に合う細かさで渡す・見直す手がかりを渡す・返ってきたものを受ける・渡し方のほうを直す、の順に矢印で進み、動きの間に次へ渡すものがある。分けるところからは、自分で持つ所を脇に置く。渡し方を直したあとは、また一つめへ戻る。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(0 130)">
+<rect x="20" y="16" width="1460" height="448" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="metadesign.html" aria-label="「メタデザイン」のページへ"><title>「メタデザイン」のページへ</title>
+<rect class="uml-link__hit" x="26" y="19" width="1448" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="750.0" y="50" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">メタデザイン</text>
+<path transform="translate(1456 22) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<line x1="20" y1="68" x2="1480" y2="68" stroke="#334155" stroke-width="2"/>
+<circle cx="68" cy="236" r="13" fill="#0f172a"/>
+<path d="M81.0,236 H113.0 M104.0,230 L113.0,236 L104.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M115.0,236 L132.0,219 L149.0,236 L132.0,253 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<path d="M149.0,236 H173.0 M164.0,230 L173.0,236 L164.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#1-任せる所と自分で持つ所を分ける--全部を渡さない" aria-label="「1. 任せる所と、自分で持つ所を分ける」の章へ"><title>「1. 任せる所と、自分で持つ所を分ける」の章へ</title>
+<rect x="175.0" y="190.0" width="84.7" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="217.4" y="218.5" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">1.</text>
+<text class="uml-link__name" x="217.4" y="232.8" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">任せる所と、</text>
+<text class="uml-link__name" x="217.4" y="247.1" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">自分で持つ所</text>
+<text class="uml-link__name" x="217.4" y="261.4" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">を分ける()</text>
+</a>
+<path d="M217.4,282.0 V328.0 M211.4,318.0 L217.4,328.0 L223.4,318.0" fill="none" stroke="#334155" stroke-width="2"/><rect x="165.0" y="330.0" width="104.7" height="72" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="217.4" y="346.8" font-size="18" text-anchor="middle" fill="#0f172a">自分で持</text>
+<text x="217.4" y="370.2" font-size="18" text-anchor="middle" fill="#0f172a">つ所</text>
+<text x="217.4" y="386.8" font-size="16" text-anchor="middle" fill="#64748b">渡さない</text>
+<path d="M259.7,236 H283.7 M274.7,230 L283.7,236 L274.7,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="285.7" y="204.0" width="55.1" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="313.3" y="232.2" font-size="13" text-anchor="middle" fill="#0f172a">任せる</text>
+<text x="313.3" y="249.1" font-size="13" text-anchor="middle" fill="#0f172a">範囲</text>
+<path d="M340.8,236 H364.8 M355.8,230 L364.8,236 L355.8,242" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#2-狙いと範囲を渡す--何のためかどこまでか" aria-label="「2. 狙いと範囲を渡す」の章へ"><title>「2. 狙いと範囲を渡す」の章へ</title>
+<rect x="366.8" y="190.0" width="84.7" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="409.2" y="225.7" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">2.</text>
+<text class="uml-link__name" x="409.2" y="240.0" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">狙いと範囲を</text>
+<text class="uml-link__name" x="409.2" y="254.3" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">渡す()</text>
+</a>
+<path d="M451.6,236 H475.6 M466.6,230 L475.6,236 L466.6,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="477.6" y="204.0" width="55.1" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="505.1" y="232.2" font-size="13" text-anchor="middle" fill="#0f172a">狙いと</text>
+<text x="505.1" y="249.1" font-size="13" text-anchor="middle" fill="#0f172a">範囲</text>
+<path d="M532.7,236 H556.7 M547.7,230 L556.7,236 L547.7,242" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#3-やり方を相手に合う細かさで渡す--手順書か目標だけか" aria-label="「3. やり方を、相手に合う細かさで渡す」の章へ"><title>「3. やり方を、相手に合う細かさで渡す」の章へ</title>
+<rect x="558.7" y="190.0" width="84.7" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="601.0" y="218.5" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">3.</text>
+<text class="uml-link__name" x="601.0" y="232.8" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">やり方を、</text>
+<text class="uml-link__name" x="601.0" y="247.1" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">相手に合う細</text>
+<text class="uml-link__name" x="601.0" y="261.4" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">かさで渡す()</text>
+</a>
+<path d="M643.4,236 H667.4 M658.4,230 L667.4,236 L658.4,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="669.4" y="204.0" width="55.1" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="697.0" y="225.7" font-size="11" text-anchor="middle" fill="#0f172a">相手に</text>
+<text x="697.0" y="240.0" font-size="11" text-anchor="middle" fill="#0f172a">合わせ</text>
+<text x="697.0" y="254.3" font-size="11" text-anchor="middle" fill="#0f172a">たやり方</text>
+<path d="M724.5,236 H748.5 M739.5,230 L748.5,236 L739.5,242" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#4-見直す手がかりを渡す--いつやり方を疑うか" aria-label="「4. 見直す手がかりを渡す」の章へ"><title>「4. 見直す手がかりを渡す」の章へ</title>
+<rect x="750.5" y="190.0" width="84.7" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="792.9" y="225.7" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">4.</text>
+<text class="uml-link__name" x="792.9" y="240.0" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">見直す手がか</text>
+<text class="uml-link__name" x="792.9" y="254.3" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">りを渡す()</text>
+</a>
+<path d="M835.2,236 H859.2 M850.2,230 L859.2,236 L850.2,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="861.2" y="204.0" width="55.1" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="888.8" y="232.8" font-size="11" text-anchor="middle" fill="#0f172a">見直す</text>
+<text x="888.8" y="247.1" font-size="11" text-anchor="middle" fill="#0f172a">手がかり</text>
+<path d="M916.3,236 H940.3 M931.3,230 L940.3,236 L931.3,242" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#5-返ってきたものを受ける--引き取らずに見る" aria-label="「5. 返ってきたものを受ける」の章へ"><title>「5. 返ってきたものを受ける」の章へ</title>
+<rect x="942.3" y="190.0" width="84.7" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="984.7" y="225.7" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">5.</text>
+<text class="uml-link__name" x="984.7" y="240.0" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">返ってきたも</text>
+<text class="uml-link__name" x="984.7" y="254.3" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">のを受ける()</text>
+</a>
+<path d="M1027.1,236 H1051.1 M1042.1,230 L1051.1,236 L1042.1,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="1053.1" y="204.0" width="55.1" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="1080.6" y="225.7" font-size="11" text-anchor="middle" fill="#0f172a">ずれ</text>
+<text x="1080.6" y="240.0" font-size="11" text-anchor="middle" fill="#0f172a">と、</text>
+<text x="1080.6" y="254.3" font-size="11" text-anchor="middle" fill="#0f172a">その理由</text>
+<path d="M1108.2,236 H1132.2 M1123.2,230 L1132.2,236 L1123.2,242" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#6-渡し方のほうを直す--相手でなく渡したものを見る" aria-label="「6. 渡し方のほうを直す」の章へ"><title>「6. 渡し方のほうを直す」の章へ</title>
+<rect x="1134.2" y="190.0" width="84.7" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="1176.5" y="225.7" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">6.</text>
+<text class="uml-link__name" x="1176.5" y="240.0" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">渡し方のほう</text>
+<text class="uml-link__name" x="1176.5" y="254.3" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">を直す()</text>
+</a>
+<path d="M1218.9,236 H1242.9 M1233.9,230 L1242.9,236 L1233.9,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="1244.9" y="204.0" width="55.1" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="1272.5" y="232.2" font-size="13" text-anchor="middle" fill="#0f172a">直した</text>
+<text x="1272.5" y="249.1" font-size="13" text-anchor="middle" fill="#0f172a">渡し方</text>
+<path d="M1300.0,236 H1324.0 M1315.0,230 L1324.0,236 L1315.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M1326.0,236 L1343.0,219 L1360.0,236 L1343.0,253 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><text x="1362.0" y="224" font-size="16" fill="#334155">[else]</text>
+<path d="M1360.0,236 H1411.0 M1402.0,230 L1411.0,236 L1402.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<circle cx="1428.0" cy="236" r="15" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="1428.0" cy="236" r="9" fill="#0f172a"/>
+<path d="M1343.0,219 V122 H132.0 V217 M126.0,206 L132.0,217 L138.0,206" fill="none" stroke="#c2410c" stroke-width="2"/><text x="737.5" y="110" font-size="18" text-anchor="middle" fill="#c2410c">[渡し方を直して、また任せる]</text>
+</g>
+<g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="750.0" cy="24" r="11"/><path d="M750.0,35 V64 M730.0,46 H770.0 M750.0,64 L735.0,86 M750.0,64 L765.0,86"/></g>
+<text x="750.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">任せる人</text>
+<path d="M750.0,120 V144 M744.0,133 L750.0,144 L756.0,133" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<text x="764.0" y="139.0" font-size="15" fill="#0f766e">行う</text>
+</svg>
+<figcaption>六つの動きと、次へ渡すもの（章から描いた図）</figcaption>
+</figure>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="デザインすることとさせることはどこが違うか" open><summary><h2 class="sec-h2">デザインすることと、させることは、どこが違うか</h2></summary><div class="secbody">
+
+
+<p><a id="lt-differ"></a>自分でデザインするときは、作るものに働きかけます。させるときは、デザインする相手に働きかけます。そのため、デザインが上手な人が、任せるのも上手とは限りません。</p>
+<p>発達の研究者クック＝グロイターは、専門家の段階の人について、人に任せるときも自分のやり方でしてほしいと望み、そうならないと仕事をすぐ引き取って自分でやってしまう、と書いています（2013 年、p.38）。腕があることが、任せにくさにもなる例です。達成者の段階では、相手が自分と違うやり方で進めても、よい仕事ができると信じて、本当に任せられることが多くなる、とも書いています（p.48）。</p>
+<p>二つは、分けて書きますが、切り離せるものではありません。させる方法を考えるのも、一つのデザインです。このサイトでの話題の分け方は「<a href="metadesign-names.html#mdn-let">メタデザインを、名前で読み分ける</a>」にあります。</p>
+<p>出典：<a href="https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf">Cook-Greuter (2013)</a> "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認）。頁はこの稿の刷りの頁。</p>
+</div></details><details class="sec" id="任せる前から渡し方を直すまでの手順" open><summary><h2 class="sec-h2">任せる前から、渡し方を直すまでの手順</h2></summary><div class="secbody">
+
+
+<p><a id="lt-steps"></a>番号は、読むための順です。実際には、動きは重なり、行き来します。六つに分けたのは、Claude の仮の案です。</p>
+<h3 id="1-任せる所と自分で持つ所を分ける--全部を渡さない">1　任せる所と、自分で持つ所を分ける — 全部を渡さない</h3>
+<p><a id="lt-1"></a>はじめに、任せる範囲と、自分で持つ所を分けます。このサイトを AI と作ったときは、論のコアを pjdhiro が自分で書き、周辺を AI に任せました。</p>
+<p>任せやすさは、作業の種類で違いました。42 日分の作業の記録を数えると、AI の推奨と pjdhiro の判断がずれた割合は、おおよそ、実行する所で 15%、構想する所で 71% でした（「<a href="../ai-collab/ai-42days-2.html">AI 協働 42 日の進め方</a>」）。一つの事例なので、ほかのプロジェクトで同じ割合になるとは言えません。</p>
+<h3 id="2-狙いと範囲を渡す--何のためかどこまでか">2　狙いと範囲を渡す — 何のためか、どこまでか</h3>
+<p><a id="lt-2"></a>次に、狙いと範囲を言葉にして渡します。何のためにするのか、どこまで変えてよいのか、どこからは相談してほしいのか、の三つです。</p>
+<p>このサイトでは、取り消せない操作と、価値の判断を伴う操作は、pjdhiro が承認してから進めることにしています。決まりと材料から決まることは、AI が決めて進めます。</p>
+<p>言葉で渡しても、同じものが伝わるとは限りません。「デザイン」や「計画」の一語でも、受け取る人によって違うものに聞こえるかもしれません（「<a href="susumekata.html#ps-words">プロジェクトデザイン概論</a>」）。</p>
+<h3 id="3-やり方を相手に合う細かさで渡す--手順書か目標だけか">3　やり方を、相手に合う細かさで渡す — 手順書か、目標だけか</h3>
+<p><a id="lt-3"></a>やり方をどこまで細かく渡すかは、相手によって変わります。はっきりした指示を好む人に「自由にやってよい」とだけ言うと、戸惑うかもしれません。自分で工夫したい人に細かい手順を渡すと、狭く感じるかもしれません。相手の様子から組み立てる例は「<a href="method-stages.html">メンバーの自我の発達段階から、進め方をデザインする</a>」にあります。</p>
+<p>作りきらずに渡すやり方もあります。フィッシャーとジャカルディは、使う人が自分で解を作れるように、わざと作りきらない所を残すことを、メタデザインの特徴に挙げました。そのとき作る人は、決める力をいくらか手放すことになります（「<a href="metadesign.html#md-why">メタデザインとは</a>」）。</p>
+<p>AI に渡すときは、書いたものを増やしすぎることも起きます。このサイトの規約は、2026 年 12 月 15 日の時点で約 76 万字あり、足すことより減らすことのほうが課題になりました（「<a href="../ai-collab/ai-cherny-12.html#ch-give">AI 協働状況のテスト</a>」）。</p>
+<h3 id="4-見直す手がかりを渡す--いつやり方を疑うか">4　見直す手がかりを渡す — いつ、やり方を疑うか</h3>
+<p><a id="lt-4"></a>やり方だけを渡すと、合わなくなっても、相手はそのまま進むかもしれません。そうなると、任せた人が、見抜く役としていつもその場にいることになります。pjdhiro は、ここは人に任せるときも、AI に任せるときも、同じ課題だと見ています。</p>
+<p>渡せるのは、気づくための手がかりです。同じずれがまた出る、つなぐ先が見つからない、違和感が残る、といったものを「<a href="asis-tobe-loops.html#atl-when">いつ、方法のほうを見直すか</a>」に並べています。違和感をいつまで持っておくかは、状況によって変わるので、時を決めて渡すことはできません。</p>
+<h3 id="5-返ってきたものを受ける--引き取らずに見る">5　返ってきたものを受ける — 引き取らずに見る</h3>
+<p><a id="lt-5"></a>できたものが返ってきたら、狙いに照らして見ます。自分のやり方と違うことと、狙いから外れていることは、分けて見ます。すぐに引き取って直してしまうと、相手には、どこがどう違ったのかが残りません。</p>
+<p>このサイトでは、AI の書いたものを pjdhiro がレビューし、判断がずれた所を、その理由と一緒に書き留めています。書き留めたものは、AI が次に書き始める前に読む指示に入れます（「<a href="../ai-collab/ai-collab.html#ac-eval">AI協働の進め方</a>」）。</p>
+<h3 id="6-渡し方のほうを直す--相手でなく渡したものを見る">6　渡し方のほうを直す — 相手でなく、渡したものを見る</h3>
+<p><a id="lt-6"></a>同じずれがくり返し出るときは、相手に言い直すだけでなく、渡したもののほうを見ます。範囲の分け方、狙いの言葉、細かさ、手がかりの、どこが合っていなかったのかを探します。</p>
+<p>このサイトでは、同じ型の誤りが 3 回を超えたら、注意の文を直すのでなく、確かめる仕組みか、作業の順番を直す案を出すことにしています。直したら、また任せます。この行き来は「<a href="design-flow.html">プロジェクトデザインのフロー</a>」の輪と同じ形です。</p>
+</div></details><details class="sec" id="相手が読者のとき" open><summary><h2 class="sec-h2">相手が読者のとき</h2></summary><div class="secbody">
+
+
+<p><a id="lt-readers"></a>このサイトのページも、読者にデザインを任せる側から書いています。読者とは、返ってきたものを一緒に見ることが、ほとんどできません。その分、どう使うか、どこで合わなくなるかを、先に書いておくことになります。</p>
+<p>🚧 工事中（読者に任せるとき、六つの動きのどれが変わるか）</p>
+</div></details><details class="sec" id="発達の段階によってこのやり方はどう読まれるか" open><summary><h2 class="sec-h2">発達の段階によって、このやり方はどう読まれるか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中（任せる人の側と、任される人の側とで、どう違うか）</p>
+</div></details><details class="sec" id="使う前に" open><summary><h2 class="sec-h2">使う前に</h2></summary><div class="secbody">
+
+
+<p><a id="lt-caution"></a>ここに並べたのは、任せるときに見る所です。たどれば任せられるようになる、よいものが返ってくる、ということではありません。例の多くは、一つのサイトを一人と AI で作ったときのものです。人に任せたときに同じになるかは、確かめていません。</p>
+</div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+
+
+<ul>
+<li>言葉にしきれないものは、どうすれば任せられるのか。</li>
+<li>違和感に気づく力は、手がかりを渡せば育つのか。それとも、一緒に見る時間が要るのか。</li>
+<li>任せた相手が、狙いのほうを疑い始めたとき、任せた人はどうするのか。</li>
+</ul>
+</div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+
+
+<p>「デザインする方法」と「デザインさせる方法」を分けることと、見直す時の見抜き方まで渡さなければ任せられないという見方は、pjdhiro のものです。六つの動きへの分け方と、外の論やこのサイトの例の当て方は、Claude の案です。文責は Claude です。</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="metadesign-names.html">メタデザインを、名前で読み分ける</a> ・
+                <a href="asis-tobe-loops.html">プロジェクトデザインフローの作り方</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

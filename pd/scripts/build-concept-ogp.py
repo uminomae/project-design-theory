@@ -22,6 +22,9 @@ PAGES = {
     "structural-similarity": ("構造類似", "concept-structural-similarity-definition"),
     "three-axes": ("三つの軸で照らす", "concept-three-axes-definition"),
     "design-patterns": ("デザインパターン", "concept-design-patterns-definition"),
+    "metadesign": ("メタデザイン", "concept-metadesign-definition"),
+    "metadesign-names": ("名前で読み分ける", "uml-metadesign-names"),
+    "decision-guide": ("意思決定のやり方", "uml-decision-guide"),
     "uml": ("UML", "concept-uml-definition"),
 }
 BOX = (40, 190, 1120, 420)  # 図を収める枠（x・y・幅・高さ）

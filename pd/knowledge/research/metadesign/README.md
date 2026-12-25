@@ -1,6 +1,6 @@
 # メタデザイン（metadesign / meta-design）の調べ
 
-「メタデザインとは」（`READER-metadesign.md` → `pd/reader/metadesign.html`。2026-12-26・工事中・noindex）の材料の記録。ページに載せたのは、載せてよい写しで本文を読めた論だけ。
+「メタデザインとは」（`READER-metadesign.md` → `pd/reader/metadesign.html`。随時更新中・2026-12-26 に検索に出した）の材料の記録。ページに載せたのは、載せてよい写しで本文を読めた論だけ。
 
 ## 読めたもの
 

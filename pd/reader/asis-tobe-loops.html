@@ -5,13 +5,13 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
-  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 2026-12-26 に noindex を外し、随時更新中にした（pjdhiro の判定）
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-  プロジェクトデザインのフローを、どうやって作り、どう作り直すかを図で解説しています。このサイトが扱う三種類のデザインのどこに当たるかを三段のループ図で見てから、指し示す・つなぐ・名付けるをくり返す作り方の流れと、その中身である概念定義と関係記述、できるための条件へ進みます。
+  プロジェクトデザインの進め方（デザインフロー）は、どうやって作り、いつ見直すのか。重要なことを指し示し、つなぎ、名付けることをくり返す作り方を、図で解説します。デザイン・デザインの方法・方法の作り方の三段の見分け方と、方法のほうを見直す手がかりも並べています。
   文責は Claude。
   ============================================================================
 -->
@@ -33,17 +33,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="pd-knowledge-place" content="src">
     <meta name="pd-knowledge-authorship" content="pjdhiro-view">
-    <meta name="pd-page-status" content="draft">
+    <meta name="pd-page-status" content="beta">
     <meta name="pd-knowledge-type" content="own-lib">
     <meta name="pd-dita-type" content="pdTerm">
     <meta name="pd-dita-note" content="読む：pdTerm：デザインフローの作り方が三段のどこに当たり、何をすることかを、図に沿って説明する">
-    <title>プロジェクトデザインフローの作り方 | Project Design</title>
+    <title>プロジェクトデザインフローの作り方 — デザインの方法を、どう作り、いつ見直すか | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="robots" content="noindex">
-    <meta name="description" content="プロジェクトデザインのフローを、どうやって作り、どう作り直すかを図で解説しています。このサイトが扱う三種類のデザインのどこに当たるかを三段のループ図で見てから、指し示す・つなぐ・名付けるをくり返す作り方の流れと、その中身である概念定義と関係記述、できるための条件へ進みます。">
-    <meta property="og:title" content="プロジェクトデザインフローの作り方">
-    <meta property="og:description" content="プロジェクトデザインのフローを、どうやって作り、どう作り直すかを図で解説しています。このサイトが扱う三種類のデザインのどこに当たるかを三段のループ図で見てから、指し示す・つなぐ・名付けるをくり返す作り方の流れと、その中身である概念定義と関係記述、できるための条件へ進みます。">
+    <meta name="description" content="プロジェクトデザインの進め方（デザインフロー）は、どうやって作り、いつ見直すのか。重要なことを指し示し、つなぎ、名付けることをくり返す作り方を、図で解説します。デザイン・デザインの方法・方法の作り方の三段の見分け方と、方法のほうを見直す手がかりも並べています。">
+    <meta property="og:title" content="プロジェクトデザインフローの作り方 — デザインの方法を、どう作り、いつ見直すか">
+    <meta property="og:description" content="プロジェクトデザインの進め方（デザインフロー）は、どうやって作り、いつ見直すのか。重要なことを指し示し、つなぎ、名付けることをくり返す作り方を、図で解説します。デザイン・デザインの方法・方法の作り方の三段の見分け方と、方法のほうを見直す手がかりも並べています。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
@@ -53,7 +52,8 @@
     <meta property="og:image:alt" content="デザインフローの作り方の流れの図。左に大きく、指し示す・つなぐ・名付ける、の三つの言葉">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/design-flow-make.png">
-    <meta name="twitter:title" content="プロジェクトデザインフローの作り方">
+    <meta name="twitter:title" content="プロジェクトデザインフローの作り方 — デザインの方法を、どう作り、いつ見直すか">
+    <meta name="twitter:description" content="プロジェクトデザインの進め方（デザインフロー）は、どうやって作り、いつ見直すのか。重要なことを指し示し、つなぎ、名付けることをくり返す作り方を、図で解説します。デザイン・デザインの方法・方法の作り方の三段の見分け方と、方法のほうを見直す手がかりも並べています。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-24">
     <meta property="article:modified_time" content="2026-12-26">
@@ -71,14 +71,14 @@
           "@type": "Article",
           "headline": "プロジェクトデザインフローの作り方",
           "image": "https://uminomae.github.io/project-design-theory/assets/ogp/design-flow-make.png",
-          "description": "プロジェクトデザインのフローを、どうやって作り、どう作り直すかを図で解説しています。このサイトが扱う三種類のデザインのどこに当たるかを三段のループ図で見てから、指し示す・つなぐ・名付けるをくり返す作り方の流れと、その中身である概念定義と関係記述、できるための条件へ進みます。",
+          "description": "プロジェクトデザインの進め方（デザインフロー）は、どうやって作り、いつ見直すのか。重要なことを指し示し、つなぎ、名付けることをくり返す作り方を、図で解説します。デザイン・デザインの方法・方法の作り方の三段の見分け方と、方法のほうを見直す手がかりも並べています。",
           "keywords": "デザインフロー, プロジェクトデザイン, 方法のデザイン, 概念定義, 関係記述, ファサード, アダプター, As-Is/To-Be, 見直し, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-24",
           "dateModified": "2026-12-26",
-          "creativeWorkStatus": "Draft",
+          "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "デザインフローの作り方"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
                     "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
@@ -95,7 +95,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「プロジェクトデザインフローの作り方」のページです（工事中）。プロジェクトデザインのフローを、どうやって作り、どう作り直すかを図で解説しています。このサイトが扱う三種類のデザインのどこに当たるかを三段のループ図で見てから、指し示す・つなぐ・名付けるをくり返す作り方の流れと、その中身である概念定義と関係記述、できるための条件へ進みます。三段は、このサイトが扱う三種類のデザインに当たります。1 は AI 協働のデザイン、2 はプロジェクトデザインフロー（構想・設計・デザインのやり方・手順）、3 はデザインフローの作り方です。3 の中身は、概念定義（それは何か、何を持つか）と関係記述（二つがどう関わるか）の二つです。重要なことを一つずつ指し示し、つなぎ、名付けることをくり返すやり方で、指し示すにはそれが何かの理解が、つなぐには二つのものの細かな理解が要ります。素直につながる場合と、あいだにアダプターを置き、翻訳・解釈してつなぐ場合があります。できたものがしっくりこないときは、指し示す所へ戻ります。2 の中でデザインフロー自身を直すことは 2.1 と呼び、段に数えません。3 の中身は書きかけです。</p>
+        <p>これは「プロジェクトデザインフローの作り方」のページです（随時更新中・ベータ版）。プロジェクトデザインの進め方（デザインフロー）は、どうやって作り、いつ見直すのか。重要なことを指し示し、つなぎ、名付けることをくり返す作り方を、図で解説します。デザイン・デザインの方法・方法の作り方の三段の見分け方と、方法のほうを見直す手がかりも並べています。三段は、このサイトが扱う三種類のデザインに当たります。1 は AI 協働のデザイン、2 はプロジェクトデザインフロー（構想・設計・デザインのやり方・手順）、3 はデザインフローの作り方です。3 の中身は、概念定義（それは何か、何を持つか）と関係記述（二つがどう関わるか）の二つです。重要なことを一つずつ指し示し、つなぎ、名付けることをくり返すやり方で、指し示すにはそれが何かの理解が、つなぐには二つのものの細かな理解が要ります。素直につながる場合と、あいだにアダプターを置き、翻訳・解釈してつなぐ場合があります。できたものがしっくりこないときは、指し示す所へ戻ります。2 の中でデザインフロー自身を直すことは 2.1 と呼び、段に数えません。3 の中身は書きかけです。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -103,12 +103,12 @@
             <div class="draft-banner">
                 <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-26<br>
                 最終レビュー：まだ受けていません。<br>
-                状態：🚧 <b>工事中</b>です。<br>
+                状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/asis-tobe-loops/READER-asis-tobe-loops.md">GitHub の原稿</a><br>
-                注記：まだ途中のページです。人の校閲はまだです。
+                注記：随時追記中です。人の校閲はまだです。
             </div>
             <header class="reader-hero">
-                <h1>プロジェクトデザインフローの作り方 <span class="reader-version" data-reader-version="1.027" title="版。直すたびに 0.001 上がります">ver. 1.027</span></h1>
+                <h1>プロジェクトデザインフローの作り方 <span class="reader-version" data-reader-version="1.029" title="版。直すたびに 0.001 上がります">ver. 1.029</span></h1>
                 <p class="reader-subtitle">指し示す・つなぐ・名付けるを、くり返す</p>
             </header>
             <article class="reader-article prose-block">
@@ -206,7 +206,7 @@
 <tr>
 <td data-label="手がかり">しっくりこない、<a href="decision-circle.html">違和感</a>が残る</td>
 <td data-label="見直す所">すぐには決めず、問いのまま持っておく</td>
-<td data-label="書いて渡せるか">気づき方と持ち方は書ける（「<a href="decision-guide.html">意思決定の手順書</a>」の一つめと四つめの動き）。何にしっくりこないかは、人によって違う</td>
+<td data-label="書いて渡せるか">気づき方と持ち方は書ける（「<a href="decision-guide.html">意思決定のやり方</a>」の一つめと四つめの動き）。何にしっくりこないかは、人によって違う</td>
 </tr>
 </tbody>
 </table></div>

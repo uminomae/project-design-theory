@@ -160,6 +160,7 @@
     "https://uminomae.github.io/project-design-theory/reader/ldd-unconscious.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints.html",
     "https://uminomae.github.io/project-design-theory/reader/leadership.html",
+    "https://uminomae.github.io/project-design-theory/reader/letting-design.html",
     "https://uminomae.github.io/project-design-theory/reader/life-drivers.html",
     "https://uminomae.github.io/project-design-theory/reader/looking-closer.html",
     "https://uminomae.github.io/project-design-theory/reader/loss-first.html",
@@ -1533,14 +1534,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
    "path": "pd/reader/asis-tobe-loops.html",
-   "title": "プロジェクトデザインフローの作り方 | Project Design",
+   "title": "プロジェクトデザインフローの作り方 — デザインの方法を、どう作り、いつ見直すか | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
-   "status": "draft",
-   "version": "1.027",
+   "status": "beta",
+   "version": "1.029",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -2518,14 +2519,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/decision-guide.html",
    "path": "pd/reader/decision-guide.html",
-   "title": "意思決定の手順書 | プロジェクトデザイン",
+   "title": "意思決定のやり方 — 決める前から決めたあとまでの、六つの動き | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "proc",
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "ditaType": "pdPractice",
-   "status": "draft",
-   "version": "1.004",
+   "status": "beta",
+   "version": "1.006",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -2601,7 +2602,7 @@
    "authorship": "claude-request",
    "ditaType": "reference",
    "status": "draft",
-   "version": "1.002",
+   "version": "1.004",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -2626,7 +2627,7 @@
     ],
     "ground": {
      "kind": "frame",
-     "note": "「意思決定の手順書」の四つの問い（どこまで見たら進むか・いつまで持つか・何をもって決めたとするか・いつ見直すか）を、場面の違う五つの論に当てて読む"
+     "note": "「意思決定のやり方」の四つの問い（どこまで見たら進むか・いつまで持つか・何をもって決めたとするか・いつ見直すか）を、場面の違う五つの論に当てて読む"
     }
    }
   },
@@ -4703,6 +4704,7 @@
     "https://uminomae.github.io/project-design-theory/reader/angle-rotation.html",
     "https://uminomae.github.io/project-design-theory/reader/anshin.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
+    "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
     "https://uminomae.github.io/project-design-theory/reader/beauty.html",
     "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects-ai.html",
@@ -4760,6 +4762,7 @@
     "https://uminomae.github.io/project-design-theory/reader/man.html",
     "https://uminomae.github.io/project-design-theory/reader/management-drivers.html",
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
+    "https://uminomae.github.io/project-design-theory/reader/metadesign-names.html",
     "https://uminomae.github.io/project-design-theory/reader/metadesign.html",
     "https://uminomae.github.io/project-design-theory/reader/method-conditions.html",
     "https://uminomae.github.io/project-design-theory/reader/method-design.html",
@@ -5786,6 +5789,32 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/letting-design.html",
+   "path": "pd/reader/letting-design.html",
+   "title": "デザインさせる方法 — 人や AI に任せるとき、何を渡すか | プロジェクトデザイン",
+   "lang": "ja",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdPractice",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-cherny-12.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
+    "https://uminomae.github.io/project-design-theory/reader/metadesign-names.html",
+    "https://uminomae.github.io/project-design-theory/reader/metadesign.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/life-drivers.html",
    "path": "pd/reader/life-drivers.html",
    "title": "駆動源とは：人生の駆動源は、何として見られてきたか | Project Design",
@@ -6312,14 +6341,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/metadesign-names.html",
    "path": "pd/reader/metadesign-names.html",
-   "title": "メタデザインを、名前で読み分ける | Project Design",
+   "title": "メタデザインを、名前で読み分ける — AI の時代に、だれが何をデザインするのか | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "ditaType": "concept",
-   "status": "draft",
-   "version": "1.005",
+   "status": "beta",
+   "version": "1.006",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-words.html"
@@ -6330,6 +6359,7 @@
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
     "https://uminomae.github.io/project-design-theory/reader/design-words.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-input.html",
+    "https://uminomae.github.io/project-design-theory/reader/letting-design.html",
     "https://uminomae.github.io/project-design-theory/reader/metadesign.html"
    ],
    "adapts": {
@@ -6347,27 +6377,30 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/metadesign.html",
    "path": "pd/reader/metadesign.html",
-   "title": "メタデザインとは | Project Design",
+   "title": "メタデザインとは — デザインの進め方と、使う人が作り変えられる環境をデザインする | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "ditaType": "pdTerm",
-   "status": "draft",
-   "version": "1.003",
+   "status": "beta",
+   "version": "1.004",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
-    "https://uminomae.github.io/project-design-theory/reader/glossary.html"
+    "https://uminomae.github.io/project-design-theory/reader/glossary.html",
+    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
     "https://uminomae.github.io/project-design-theory/reader/design.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/metadesign-names.html",
     "https://uminomae.github.io/project-design-theory/reader/method-design.html",
-    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html"
+    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html"
    ]
   },
   {
@@ -6555,6 +6588,7 @@
     "https://uminomae.github.io/project-design-theory/reader/ldd-unconscious.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints.html",
     "https://uminomae.github.io/project-design-theory/reader/leadership.html",
+    "https://uminomae.github.io/project-design-theory/reader/letting-design.html",
     "https://uminomae.github.io/project-design-theory/reader/life-drivers.html",
     "https://uminomae.github.io/project-design-theory/reader/looking-closer.html",
     "https://uminomae.github.io/project-design-theory/reader/loss-first.html",
@@ -6791,6 +6825,7 @@
     "https://uminomae.github.io/project-design-theory/reader/leadership.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/meeting.html",
+    "https://uminomae.github.io/project-design-theory/reader/metadesign.html",
     "https://uminomae.github.io/project-design-theory/reader/method-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/negotiation.html",
     "https://uminomae.github.io/project-design-theory/reader/nemawashi.html",
@@ -8810,6 +8845,7 @@
     "https://uminomae.github.io/project-design-theory/reader/ldd-unconscious.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints.html",
     "https://uminomae.github.io/project-design-theory/reader/leadership.html",
+    "https://uminomae.github.io/project-design-theory/reader/letting-design.html",
     "https://uminomae.github.io/project-design-theory/reader/life-drivers.html",
     "https://uminomae.github.io/project-design-theory/reader/looking-closer.html",
     "https://uminomae.github.io/project-design-theory/reader/loss-first.html",
@@ -9187,6 +9223,7 @@
     "https://uminomae.github.io/project-design-theory/reader/ldd-love.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-practice.html",
     "https://uminomae.github.io/project-design-theory/reader/leadership.html",
+    "https://uminomae.github.io/project-design-theory/reader/letting-design.html",
     "https://uminomae.github.io/project-design-theory/reader/loss-first.html",
     "https://uminomae.github.io/project-design-theory/reader/love-trajectory.html",
     "https://uminomae.github.io/project-design-theory/reader/man.html",

@@ -5,13 +5,13 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
-  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 2026-12-26 に noindex を外し、随時更新中にした（pjdhiro の判定）
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「メタデザインを、名前で読み分ける」のページです（工事中）。一般の「メタデザイン」の使われ方（metadesign.html）と、このサイトの三段のデザイン（asis-tobe-loops.html）を対等に並べ、中身が分かる用語を付けるアダプタ。このサイトの「〇〇のメタデザイン」は、〇〇のデザイン方法のデザイン方法。フィッシャーとジャカルディなどの使い方は「人が加われるようにするメタデザイン」、技術が人の知覚と認知を形作ることは「人の知覚を形作るメタデザイン」と呼び分け、AI 社会の不確実性として読む。用語はこのサイトで作ったもので、論者の言葉ではない。どれが正しいメタデザインかは決めていない。
+この文書は「メタデザインを、名前で読み分ける」のページです（随時更新中・ベータ版）。一般の「メタデザイン」の使われ方（metadesign.html）と、このサイトの三段のデザイン（asis-tobe-loops.html）を対等に並べ、中身が分かる用語を付けるアダプタ。このサイトの「〇〇のメタデザイン」は、〇〇のデザイン方法のデザイン方法。フィッシャーとジャカルディなどの使い方は「人が加われるようにするメタデザイン」、技術が人の知覚と認知を形作ることは「人の知覚を形作るメタデザイン」と呼び分け、AI 社会の不確実性として読む。用語はこのサイトで作ったもので、論者の言葉ではない。どれが正しいメタデザインかは決めていない。
   文責は Claude。
   ============================================================================
 -->
@@ -33,25 +33,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="pd-knowledge-place" content="src">
     <meta name="pd-knowledge-authorship" content="claude-request">
-    <meta name="pd-page-status" content="draft">
+    <meta name="pd-page-status" content="beta">
     <meta name="pd-knowledge-type" content="adapter">
     <meta name="pd-dita-type" content="concept">
     <meta name="pd-dita-note" content="読む：メタデザインの使い方ごとに、読み分ける用語と中身を並べる説明。読み手が何かを行う形ではない">
     <meta name="pd-adapts-hub" content="どのメタデザインかを、名前で言う">
     <meta name="pd-adapts-members" content="reader/metadesign.html | reader/asis-tobe-loops.html">
     <meta name="pd-adapts-ground" content="same-word | メタデザインという一つの語が、論ごとに別のものを指しているので、名前を付けて読み分ける">
-    <title>メタデザインを、名前で読み分ける | Project Design</title>
+    <title>メタデザインを、名前で読み分ける — AI の時代に、だれが何をデザインするのか | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/metadesign-names.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="robots" content="noindex">
-    <meta name="description" content="「メタデザイン」の一語が指すものを、名前で読み分けるページ（工事中）。このサイトの「〇〇のメタデザイン」は、〇〇のデザイン方法のデザイン方法を指す。フィッシャーとジャカルディなどの使い方は「人が加われるようにするメタデザイン」、技術が人の知覚と認知を形作ることは「人の知覚を形作るメタデザイン」と呼び分け、AI 社会の不確実性として読む。用語はこのサイトで作ったもので、論者の言葉ではない。">
-    <meta property="og:title" content="メタデザインを、名前で読み分ける">
-    <meta property="og:description" content="「メタデザイン」の一語が指すものを、名前で読み分けるページ（工事中）。このサイトの「〇〇のメタデザイン」は、〇〇のデザイン方法のデザイン方法を指す。フィッシャーとジャカルディなどの使い方は「人が加われるようにするメタデザイン」、技術が人の知覚と認知を形作ることは「人の知覚を形作るメタデザイン」と呼び分け、AI 社会の不確実性として読む。用語はこのサイトで作ったもので、論者の言葉ではない。">
+    <meta name="description" content="「メタデザイン」と言うとき、どのメタデザインの話をしているのか。デザイン方法のデザイン方法、使う人が加われるようにする環境づくり、技術が人の知覚を形作ることの三つに、名前を付けて読み分けます。自分でデザインするか、AI にやらせるか、読者にやらせるかでも、話題を分けます。用語は、このサイトで付けたものです。">
+    <meta property="og:title" content="メタデザインを、名前で読み分ける — AI の時代に、だれが何をデザインするのか">
+    <meta property="og:description" content="「メタデザイン」と言うとき、どのメタデザインの話をしているのか。デザイン方法のデザイン方法、使う人が加われるようにする環境づくり、技術が人の知覚を形作ることの三つに、名前を付けて読み分けます。自分でデザインするか、AI にやらせるか、読者にやらせるかでも、話題を分けます。用語は、このサイトで付けたものです。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/metadesign-names.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="メタデザインを、名前で読み分ける">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/metadesign-names.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="メタデザインを名前で読み分ける図">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/metadesign-names.png">
+    <meta name="twitter:title" content="メタデザインを、名前で読み分ける — AI の時代に、だれが何をデザインするのか">
+    <meta name="twitter:description" content="「メタデザイン」と言うとき、どのメタデザインの話をしているのか。デザイン方法のデザイン方法、使う人が加われるようにする環境づくり、技術が人の知覚を形作ることの三つに、名前を付けて読み分けます。自分でデザインするか、AI にやらせるか、読者にやらせるかでも、話題を分けます。用語は、このサイトで付けたものです。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-26">
     <meta property="article:modified_time" content="<!--UPDATED-->">
@@ -68,14 +73,15 @@
         {
           "@type": "Article",
           "headline": "メタデザインを、名前で読み分ける",
-          "description": "「メタデザイン」の一語が指すものを、名前で読み分けるページ（工事中）。このサイトの「〇〇のメタデザイン」は、〇〇のデザイン方法のデザイン方法を指す。フィッシャーとジャカルディなどの使い方は「人が加われるようにするメタデザイン」、技術が人の知覚と認知を形作ることは「人の知覚を形作るメタデザイン」と呼び分け、AI 社会の不確実性として読む。用語はこのサイトで作ったもので、論者の言葉ではない。",
+          "image": "https://uminomae.github.io/project-design-theory/assets/ogp/metadesign-names.png",
+          "description": "「メタデザイン」と言うとき、どのメタデザインの話をしているのか。デザイン方法のデザイン方法、使う人が加われるようにする環境づくり、技術が人の知覚を形作ることの三つに、名前を付けて読み分けます。自分でデザインするか、AI にやらせるか、読者にやらせるかでも、話題を分けます。用語は、このサイトで付けたものです。",
           "keywords": "メタデザイン, metadesign, プロジェクトのメタデザイン, デザイン方法, アダプタ, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/metadesign-names.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/metadesign-names.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-26",
           "dateModified": "<!--UPDATED-->",
-          "creativeWorkStatus": "Draft",
+          "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "メタデザイン"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
                     "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
@@ -92,7 +98,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「メタデザインを、名前で読み分ける」のページです。「メタデザイン」の一語が指すものを、名前で読み分けるページ（工事中）。このサイトの「〇〇のメタデザイン」は、〇〇のデザイン方法のデザイン方法を指す。フィッシャーとジャカルディなどの使い方は「人が加われるようにするメタデザイン」、技術が人の知覚と認知を形作ることは「人の知覚を形作るメタデザイン」と呼び分け、AI 社会の不確実性として読む。用語はこのサイトで作ったもので、論者の言葉ではない。</p>
+        <p>これは「メタデザインを、名前で読み分ける」のページです（随時更新中・ベータ版）。「メタデザイン」と言うとき、どのメタデザインの話をしているのか。デザイン方法のデザイン方法、使う人が加われるようにする環境づくり、技術が人の知覚を形作ることの三つに、名前を付けて読み分けます。自分でデザインするか、AI にやらせるか、読者にやらせるかでも、話題を分けます。用語は、このサイトで付けたものです。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -102,7 +108,7 @@
                 <!--LAST-REVIEW--><br>
                 <!--STATUS--><br>
                 <!--SOURCE--><br>
-                注記：用語は、使いながら見直します。
+                注記：随時追記中です。用語は、使いながら見直します。
             </div>
             <header class="reader-hero">
                 <h1>メタデザインを、名前で読み分ける</h1>

@@ -208,61 +208,62 @@
     - <span class="sf-item" id="sf-ex-oth-6"><span class="sf-no">5</span>特別であるから受け入れられたい（p.37）</span>
     - <span class="sf-item" id="sf-ex-crit"><span class="sf-no">6</span>批判は人の全体への叱責（p.37）</span>
     - <span class="sf-item" id="sf-ex-oth-3"><span class="sf-no">7</span>意見を足して上に立つ（p.38）</span>
-    - <span class="sf-item" id="sf-ex-solo"><span class="sf-no">8</span>一人で成果を出したい（p.38）</span>
-    - <span class="sf-item" id="sf-ex-oth-4"><span class="sf-no">9</span>弱みを見せない（p.40）</span>
+    - <span class="sf-item" id="sf-ex-delegate"><span class="sf-no">8</span>任せても、自分のやり方を求める（p.38）</span>
+    - <span class="sf-item" id="sf-ex-solo"><span class="sf-no">9</span>一人で成果を出したい（p.38）</span>
+    - <span class="sf-item" id="sf-ex-oth-4"><span class="sf-no">10</span>弱みを見せない（p.40）</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-expert-emotion" data-peek-title="専門家 › 感情">
 
 - **感情**
-    - <span class="sf-item" id="sf-exp-emo-2"><span class="sf-no">10</span>抑えた気持ちに気づく課題（p.37）</span>
-    - <span class="sf-item" id="sf-exp-emo-3"><span class="sf-no">11</span>極端に理屈に寄る（pp.38–39）</span>
-    - <span class="sf-item" id="sf-exp-emo-1"><span class="sf-no">12</span>「〜すべき」と恥や罪悪感（p.39）</span>
+    - <span class="sf-item" id="sf-exp-emo-2"><span class="sf-no">11</span>抑えた気持ちに気づく課題（p.37）</span>
+    - <span class="sf-item" id="sf-exp-emo-3"><span class="sf-no">12</span>極端に理屈に寄る（pp.38–39）</span>
+    - <span class="sf-item" id="sf-exp-emo-1"><span class="sf-no">13</span>「〜すべき」と恥や罪悪感（p.39）</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-expert-time" data-peek-title="専門家 › 先の時間">
 
 - **先の時間**
-    - <span class="sf-item" id="sf-tm-ex"><span class="sf-no">13</span>直線の時間で捉え始める（pp.36–37）</span>
+    - <span class="sf-item" id="sf-tm-ex"><span class="sf-no">14</span>直線の時間で捉え始める（pp.36–37）</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-expert-rules" data-peek-title="専門家 › 規則や正しさ">
 
 - **規則や正しさ**
-    - <span class="sf-item" id="sf-ex-rules"><span class="sf-no">14</span>唯一の正しいやり方（pp.37–38）</span>
-    - <span class="sf-item" id="sf-ex-right"><span class="sf-no">15</span>物事を正しくする（p.37）</span>
-    - <span class="sf-item" id="sf-ex-auth"><span class="sf-no">16</span>専門の知識で際立つ（p.37）</span>
-    - <span class="sf-item" id="sf-ex-eff"><span class="sf-no">17</span>手順を磨き、効率を上げる（p.38）</span>
+    - <span class="sf-item" id="sf-ex-rules"><span class="sf-no">15</span>唯一の正しいやり方（pp.37–38）</span>
+    - <span class="sf-item" id="sf-ex-right"><span class="sf-no">16</span>物事を正しくする（p.37）</span>
+    - <span class="sf-item" id="sf-ex-auth"><span class="sf-no">17</span>専門の知識で際立つ（p.37）</span>
+    - <span class="sf-item" id="sf-ex-eff"><span class="sf-no">18</span>手順を磨き、効率を上げる（p.38）</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-expert-fear" data-peek-title="専門家 › 不安・おそれ">
 
 - **不安・おそれ**
-    - <span class="sf-item" id="sf-ex-main"><span class="sf-no">18</span>自分の特別さを失う（p.40）</span>
-    - <span class="sf-item" id="sf-ex-main-2"><span class="sf-no">19</span>群れへ引き戻される（p.40）</span>
-    - <span class="sf-item" id="sf-ex-main-3"><span class="sf-no">20</span>確かさを失う（p.40）</span>
-    - <span class="sf-item" id="sf-ex-main-4"><span class="sf-no">21</span>強い構えで打ち消す（p.40）</span>
+    - <span class="sf-item" id="sf-ex-main"><span class="sf-no">19</span>自分の特別さを失う（p.40）</span>
+    - <span class="sf-item" id="sf-ex-main-2"><span class="sf-no">20</span>群れへ引き戻される（p.40）</span>
+    - <span class="sf-item" id="sf-ex-main-3"><span class="sf-no">21</span>確かさを失う（p.40）</span>
+    - <span class="sf-item" id="sf-ex-main-4"><span class="sf-no">22</span>強い構えで打ち消す（p.40）</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-expert-defense" data-peek-title="専門家 › 防衛">
 
 - **防衛**
-    - <span class="sf-item" id="sf-ex-def"><span class="sf-no">22</span>知性化・合理化・言い逃れ（p.39）</span>
+    - <span class="sf-item" id="sf-ex-def"><span class="sf-no">23</span>知性化・合理化・言い逃れ（p.39）</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-expert-org" data-peek-title="専門家 › 組織">
 
 - **組織**
-    - <span class="sf-item" id="sf-ex-detail"><span class="sf-no">23</span>細部に目が向く（p.37）</span>
-    - <span class="sf-item" id="sf-ex-org"><span class="sf-no">24</span>専門職の一部がなじむ段階（p.39）</span>
-    - <span class="sf-item" id="sf-ex-noq"><span class="sf-no">25</span>「私のするとおりにすれば大丈夫」（p.39）</span>
-    - <span class="sf-item" id="sf-ex-lead"><span class="sf-no">26</span>実際的なリーダーシップの型（p.39）</span>
+    - <span class="sf-item" id="sf-ex-detail"><span class="sf-no">24</span>細部に目が向く（p.37）</span>
+    - <span class="sf-item" id="sf-ex-org"><span class="sf-no">25</span>専門職の一部がなじむ段階（p.39）</span>
+    - <span class="sf-item" id="sf-ex-noq"><span class="sf-no">26</span>「私のするとおりにすれば大丈夫」（p.39）</span>
+    - <span class="sf-item" id="sf-ex-lead"><span class="sf-no">27</span>実際的なリーダーシップの型（p.39）</span>
 
 </div>
 
