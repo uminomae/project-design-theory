@@ -121,8 +121,8 @@ pd/reader/creation-framework.html	2026-12-22	1.006	d84c0850355264856e3c5cf822c4d
 pd/reader/creation-framework-use.html	2026-12-22	1.010	d84c0850355264856e3c5cf822c4ddb45deb806a	題に副題を足し、後ろの名をプロジェクトデザインに揃え、章題を単独で読める形にした
 pd/reader/psyche-asis-en.html	2026-12-22	-	e592c47fa8a4cb0eb93b623960112b2298172c51	題を People Side of Current State Analysis: Five Views of the Mind に、説明文を短くし、概要に使う場面と例を足した。HOME・カード・llms の題もそろえた。公開を確かめ、2026-12-22 に Search Console でインデックス登録をリクエスト済み（その前は URL が Google に未認識・表示 0）
 pd/index.html	2026-12-25	-	0771f59663b30a998f5342f46de8b2af43b8da5a	定義の章に、だれに向けたサイトかの一文を足し、読者に「プロジェクトデザイナー」を入れた（日英・JSON-LD の audience・llms も）
-pd/reader/metadesign.html	2026-12-26	1.004	5d1f255c2dfad3182d228f96196424e01723ec89	題に副題・説明文・og・共有画像をそろえ、noindex を外した
-pd/reader/metadesign-names.html	2026-12-26	1.006	5d1f255c2dfad3182d228f96196424e01723ec89	題に副題・説明文・og・共有画像をそろえ、noindex を外した
-pd/reader/asis-tobe-loops.html	2026-12-26	1.029	5d1f255c2dfad3182d228f96196424e01723ec89	題に副題・説明文・og・共有画像をそろえ、noindex を外した
-pd/reader/decision-guide.html	2026-12-26	1.006	5d1f255c2dfad3182d228f96196424e01723ec89	題に副題・説明文・og・共有画像をそろえ、noindex を外した
-pd/reader/saintification.html	2026-12-26	1.009	b16d8b32ca78bdc931b23ee2f0b3c13f4f55b42e	題の頭に聖人化・説明文・og・共有画像をそろえ、noindex を外した
+pd/reader/metadesign.html	2026-12-26	1.004	01aced1e3b80da7855a794b2ab448defe2d8dd73	題に副題・説明文・og・共有画像をそろえ、noindex を外した
+pd/reader/metadesign-names.html	2026-12-26	1.006	01aced1e3b80da7855a794b2ab448defe2d8dd73	題に副題・説明文・og・共有画像をそろえ、noindex を外した
+pd/reader/asis-tobe-loops.html	2026-12-26	1.029	01aced1e3b80da7855a794b2ab448defe2d8dd73	題に副題・説明文・og・共有画像をそろえ、noindex を外した
+pd/reader/decision-guide.html	2026-12-26	1.006	01aced1e3b80da7855a794b2ab448defe2d8dd73	題に副題・説明文・og・共有画像をそろえ、noindex を外した
+pd/reader/saintification.html	2026-12-26	1.009	1f4bb22577d941f3067db1703dee9d37a01487f5	題の頭に聖人化・説明文・og・共有画像をそろえ、noindex を外した
