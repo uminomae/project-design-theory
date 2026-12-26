@@ -26,7 +26,9 @@ if __name__ == "__main__":
         while chain[-1] in how:
             chain.append(how[chain[-1]])
         print(" → ".join(chain))
-    print("答えがまだ見つからない、すること・なること：", "・".join(x for x in W if W[x]["種類"] != "あること" and x not in how and x not in how.values()))
+    for e in E["どうやっての案"]:
+        print(f"案（計算に入れない）：{e['問い']} → {'／'.join(e['すること'])} → {e['降りる先']}")
+    print("本文に答えがまだ見つからない、すること・なること：", "・".join(x for x in W if W[x]["種類"] != "あること" and x not in how and x not in how.values()))
     for name, kinds in (("順を入れない", set(KINDS[:4])), ("順も入れる", set(KINDS))):
         rows, loops = needs.solve(set(W), kinds)
         print(f"\n## {name}\n言葉｜種類｜段｜直に上｜届く上")
