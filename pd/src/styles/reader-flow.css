@@ -624,10 +624,6 @@ body.reader-flow .reader-article a.cp-stage-tools__btn { display: inline-flex; a
 body.reader-flow .reader-article a.cp-stage-tools__btn:hover { color: var(--gold); }
 body.reader-flow .reader-article a.cp-stage-tools__btn:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
 /* ページの関連の図を小窓で開くボタン（page-relations.js・2026-12-26）。形は cp-stage-tools__btn と同じ。図だけのページは、図が読めるよう読書の欄を広げる */
-body.reader-flow .reader-article a.page-relations-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid var(--glass-border-faint); background: var(--glass-bg-faint); color: var(--navy); border-radius: 99px; text-decoration: none; font-weight: 500; }
-body.reader-flow .reader-article a.page-relations-btn:hover { color: var(--gold); }
-body.reader-flow .reader-article a.page-relations-btn:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
-body.reader-flow .reader-article a.page-relations-btn::after { content: none !important; } /* 小窓で開くので、別ページの印は付けない */
 body.reader-flow.page-relations-page .reader-wrap { max-width: 1280px; }
 body.reader-flow .jump-back {
     position: fixed;

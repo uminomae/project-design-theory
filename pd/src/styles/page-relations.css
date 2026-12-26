@@ -1,5 +1,5 @@
 /* ページの関連の図（src/ui/page-relations.js が、図を開くときに読む・2026-12-26）。
-   小窓の形は reader-flow.css の .peek を借りる。ボタン .page-relations-btn の形は、図を読む前から要るので reader-flow.css に置く。 */
+   小窓の形は reader-flow.css の .peek を借りる。開くのは、リンクカードの右上の「概要」（ui/page-summary.js）。 */
 .pr.is-ready {
     --pr-bg: #ffffff; --pr-ink: #0f172a; --pr-sub: #475569; --pr-hot: #b45309;
     --pr-own: #b45309; --pr-std: #1d4ed8; --pr-ext: #008573; --pr-proc: #a21caf;
