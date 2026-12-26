@@ -1749,8 +1749,8 @@
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/guide-icb4.html",
-    "https://uminomae.github.io/project-design-theory/reader/page-relations.html",
-    "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
+    "https://uminomae.github.io/project-design-theory/reader/susumekata.html",
+    "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects-ai.html",
@@ -2015,8 +2015,8 @@
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
-    "https://uminomae.github.io/project-design-theory/reader/page-relations.html",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-society.html"
+    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-society.html",
+    "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
@@ -2259,7 +2259,7 @@
     "https://uminomae.github.io/project-design-theory/reader/guide-praxis.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
-    "https://uminomae.github.io/project-design-theory/reader/page-relations.html"
+    "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
@@ -3115,8 +3115,8 @@
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
-    "https://uminomae.github.io/project-design-theory/reader/page-relations.html",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-org.html"
+    "https://uminomae.github.io/project-design-theory/reader/shelf-org.html",
+    "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/",
@@ -3829,8 +3829,8 @@
    "version": "1.032",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/page-relations.html",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-love.html"
+    "https://uminomae.github.io/project-design-theory/reader/shelf-love.html",
+    "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools.html",
@@ -4268,7 +4268,8 @@
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/page-relations.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary.html",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html"
+    "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
+    "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
@@ -4341,7 +4342,7 @@
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/guide-icb4.html",
-    "https://uminomae.github.io/project-design-theory/reader/page-relations.html"
+    "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
@@ -4484,7 +4485,7 @@
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
-    "https://uminomae.github.io/project-design-theory/reader/page-relations.html"
+    "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -10868,7 +10869,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.003",
+   "version": "1.004",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html"
@@ -10876,10 +10877,18 @@
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
     "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
+    "https://uminomae.github.io/project-design-theory/reader/boundary-objects.html",
+    "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender.html",
+    "https://uminomae.github.io/project-design-theory/reader/conflict.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
     "https://uminomae.github.io/project-design-theory/reader/decision-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/decision-stopping.html",
+    "https://uminomae.github.io/project-design-theory/reader/effectuation.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing-mine.html",
+    "https://uminomae.github.io/project-design-theory/reader/good-self-destruction.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html",
+    "https://uminomae.github.io/project-design-theory/reader/inseparable-abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/letting-design.html",
     "https://uminomae.github.io/project-design-theory/reader/loss-first.html",
     "https://uminomae.github.io/project-design-theory/reader/method-conditions.html",
