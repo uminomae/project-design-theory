@@ -22,7 +22,7 @@
 
 <p class="reader-lead"><span class="reader-lead__label">注意</span>一つのサイトの一事例です。pjdhiro の名前を添えた引用の枠が本人の言葉で、地の文は Claude が書いています。章の順は手順の順で、実際の作業は行ったり来たりしながら進みました。出来事を手順に当てたのは、Claude の読みです。</p>
 
-初めからあったのは、入口のあるサイトの姿と、構造と決まりを与えて管理する構想でした。進め方の計画と、手順の名前はありませんでした。12 月の終わりに七週間をふり返り、直感的にしていたことを流れの図に描いたのが、<strong>メタデザインフロー</strong>です。章は、その順に並べます。
+初めからあったのは、入口のあるサイトの姿と、構造と決まりを与えて管理する構想でした。進め方の計画と、手順の名前はありませんでした。12 月の終わりに七週間をふり返り、直感的にしていたことを流れの図に描いたのが、<strong>メタデザインフロー</strong>です。章は、その順に並べます。最後の「持ち上げる」は、いまもしているところです。
 
 <details><summary>この記事で使う、七つの言葉</summary>
 
@@ -178,24 +178,26 @@ Claude は一晩で 37 枚に図を付けました。形は整っていました
 
 くり返しは、線を増やすだけでなく、減らしもします。
 
-## 7　持ち上げる — HOME とナビも、ファサード
+## 7　持ち上げる — いま、能力の土壌を探している
 
 <!--OPEN-->
 <a id="oj-lift"></a>
 
-<!--UML:on 入口の言葉-->
+<!--UML:on 探しているものに近い丸-->
 
 <div class="reader-lead glow-card"><span class="reader-lead__label">手順 7</span>
 <p>線が集まる丸を手がかりに、しっくりくるものを上に置き、残りをその下につなぎます。上に並んだ言葉が、入口になります。</p>
 </div>
 
-サイトの概念や論は、336 の箱と 769 本の線でつながりました。初めて見る人には、込み入りすぎています。だから、手前に入口が要ります。ウェブサイトなら、<strong>HOME とナビゲーションのメニュー</strong>です。
+この手順は、いま進めているところです。
 
-入口の言葉は、中身から選び直すことがあります。下の目次の章は、「デザインルール」から「<strong>それは何か</strong>」「<strong>どう関わるか</strong>」に替わりました。丸を付けるときの問いと、線を引くときの問いが、そのまま上がっています。何を上に置くかは、しっくりくるかを pjdhiro が見て決めます。
+探しているのは、能力のうち、ほかの能力を下で支える<strong>土壌のようなもの</strong>です。UML でつないだ概念を見渡して、それに近いものを上へ持ってきます。12 月 27 日の時点でいちばん上にあるのは、<strong>Falling</strong>（引かれて、なってしまうこと）に近いものです。「ただ感じる」や「情動伝染」などが入ります。
+
+線の数だけでは決まりません。しっくりくるかを pjdhiro が見ながら、置くものを替えています。図は、まだ描き直している途中です。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/design-rules.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインの方法のデザイン</span><span class="reader-linkcard__sub">中身から章の題を選び直した目次。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-rules.html</span></span>
+<a class="reader-linkcard glow-link" href="../reader/falling.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Falling とは</span><span class="reader-linkcard__sub">いま、いちばん上に置いているものの手がかり。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/falling.html</span></span>
 </a>
 </div>
 
@@ -273,7 +275,7 @@ pjdhiro は、この言葉も重ねています。
 <a id="oj-try"></a>
 
 <div class="tablefit ks-stack">
-<table><thead><tr><th>手順</th><th>自分の知識に聞くこと</th></tr></thead><tbody><tr><td>1 分かる</td><td>役に立つかを決めずに、長く持っている問いは何か</td></tr><tr><td>2 コントラスト</td><td>何の視点を決めると、要る言葉が浮き出るか</td></tr><tr><td>3 指し示す</td><td>どの丸にも、同じように書いていることは何か</td></tr><tr><td>4 つなぐ</td><td>形だけ整って、つながっていない線は、どれか</td></tr><tr><td>5 名付ける</td><td>丸・線・丸を続けて読むと、文になるか</td></tr><tr><td>6 くり返す</td><td>似た言葉の線は、同じことを言っていないか</td></tr><tr><td>7 持ち上げる</td><td>物の種類で分けていないか。その言葉だけで、用のある所を選べるか</td></tr></tbody></table>
+<table><thead><tr><th>手順</th><th>自分の知識に聞くこと</th></tr></thead><tbody><tr><td>1 分かる</td><td>役に立つかを決めずに、長く持っている問いは何か</td></tr><tr><td>2 コントラスト</td><td>何の視点を決めると、要る言葉が浮き出るか</td></tr><tr><td>3 指し示す</td><td>どの丸にも、同じように書いていることは何か</td></tr><tr><td>4 つなぐ</td><td>形だけ整って、つながっていない線は、どれか</td></tr><tr><td>5 名付ける</td><td>丸・線・丸を続けて読むと、文になるか</td></tr><tr><td>6 くり返す</td><td>似た言葉の線は、同じことを言っていないか</td></tr><tr><td>7 持ち上げる</td><td>何を探しているか。それに近いものは、どれか</td></tr></tbody></table>
 </div>
 
 ## この使い方が働く条件
@@ -364,6 +366,9 @@ pjdhiro は、この言葉も重ねています。
 ### 表出化した、やり方
 
 <div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/design-rules.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインの方法のデザイン</span><span class="reader-linkcard__sub">「それは何か」「どう関わるか」で分けた目次。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-rules.html</span></span>
+</a>
 </div>
 
 ### やってみた実物

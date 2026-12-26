@@ -6,9 +6,9 @@
 <text class="uml-link__name" x="40" y="219" font-size="15" fill="#0f172a">愛は、重力に似ていないか</text>
 <path transform="translate(310 194) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="../reader/design-rules.html" aria-label="「プロジェクトデザインの方法のデザイン」のページへ"><title>「プロジェクトデザインの方法のデザイン」のページへ</title>
+<a class="uml-link" href="../reader/falling.html" aria-label="「Falling とは」のページへ"><title>「Falling とは」のページへ</title>
 <rect x="30" y="244" width="300" height="46" fill="#f8fafc" stroke="#c2410c" stroke-width="1.6"/>
-<text class="uml-link__name" x="40" y="273" font-size="13" fill="#0f172a">プロジェクトデザインの方法のデザイン</text>
+<text class="uml-link__name" x="40" y="273" font-size="15" fill="#0f172a">Falling とは</text>
 <path transform="translate(310 248) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <path d="M600,267 C505,267 537,213.0 442,213.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
@@ -42,9 +42,9 @@
 <rect class="uml-link__hit" x="607" y="481" width="626" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="616" y="508" font-size="18" fill="#0f172a">6　くり返す(似た名前の線)</text>
 </a>
-<a class="uml-link" href="#7-持ち上げる--home-とナビもファサード" aria-label="「7　持ち上げる」の章へ"><title>「7　持ち上げる」の章へ</title>
+<a class="uml-link" href="#7-持ち上げる--いま能力の土壌を探している" aria-label="「7　持ち上げる」の章へ"><title>「7　持ち上げる」の章へ</title>
 <rect class="uml-link__hit" x="607" y="528" width="626" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="616" y="555" font-size="18" fill="#0f172a">7　持ち上げる(入口の言葉)</text>
+<text class="uml-link__name" x="616" y="555" font-size="18" fill="#0f172a">7　持ち上げる(探しているものに近い丸)</text>
 </a>
 <g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="920.0" cy="24" r="11"/><path d="M920.0,35 V64 M900.0,46 H940.0 M920.0,64 L905.0,86 M920.0,64 L935.0,86"/></g>
 <text x="920.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">pjdhiro</text>
