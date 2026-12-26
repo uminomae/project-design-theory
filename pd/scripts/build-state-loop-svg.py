@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""概念ページ「状態の輪とは」の図三枚（pd/assets/img/concept-state-loop-*.svg）を作る。
+"""概念ページ「状態の輪とは」の図四枚（pd/assets/img/concept-state-loop-*.svg）を作る。
 
     python3 pd/scripts/build-state-loop-svg.py
 
@@ -51,6 +51,17 @@ def five():
     write("five", 600, 380, "五つの状態と、その間の道", "".join(p))
 
 
+def melos():
+    """『走れメロス』のメロスが通った道だけを、five() と同じ置き方で描く。"""
+    p = [arrow("M172,56 H384"), label(278, 26, ["① 橋が流され、", "山賊に遭う"], "middle"),
+         arrow("M400,102 L336,166"), label(352, 118, ["④ 待つ友を", "思う"], "end"),
+         arrow("M442,102 V296"), label(434, 192, ["② 力", "尽きる"], "end"),
+         arrow("M508,298 V104"), label(518, 196, ["③ 水を", "一口飲む"]),
+         arrow("M224,234 L160,296"), label(206, 270, ["⑤ 信じられて", "いるから走る"]),
+         box(20, 40, "回っている"), box(390, 40, "揺れている"), box(205, 170, "抱えている"), box(390, 300, "守っている"), box(20, 300, "変わっている")]
+    write("melos", 600, 380, "メロスが通った道", "".join(p))
+
+
 def between():
     y = {"揺れている": 70, "抱えている": 185, "守っている": 300}
     p = []
@@ -80,6 +91,7 @@ def whole():
 
 if __name__ == "__main__":
     five()
+    melos()
     between()
     whole()
-    print("concept-state-loop-five・between・whole を書いた")
+    print("concept-state-loop-five・melos・between・whole を書いた")

@@ -553,6 +553,27 @@
       "zoom_title": "五つの状態と、その間の道"
     },
     {
+      "id": "state-loop-melos",
+      "page": "state-loop",
+      "anchor": "章「物語の人物は、どう動いているか」のメロスの節",
+      "purpose": "メロスが、守りから水と待つ友をきっかけに戻り、走る理由が変わったこと",
+      "prompt": "メロスが、守りから水と待つ友をきっかけに戻り、走る理由が変わったこと。形・字・色は pd/scripts/build-state-loop-svg.py が持つ。",
+      "inputs": [
+        "READER-state-loop.md",
+        "太宰治「走れメロス」（青空文庫）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-state-loop-melos.svg",
+      "alt": "『走れメロス』のメロスが通った道の図。①回っている所から、橋が流され山賊に遭って揺れている所へ。②力尽きて、守っている所へ。③水を一口飲んで、揺れている所へ戻る。④待つ友を思って、抱えている所へ。⑤信じられているから走る、と理由が変わり、変わっている所へ。",
+      "caption": "メロスが通った道",
+      "reading": null,
+      "made_with": "pd/scripts/build-state-loop-svg.py",
+      "updated": "2026-12-27",
+      "stale_when": "五つの状態か、その間の道を直したとき",
+      "inline": true,
+      "zoom_title": "メロスが通った道"
+    },
+    {
       "id": "state-loop-whole",
       "page": "state-loop",
       "anchor": "同じ章の「詳しく — ほかにも道がある」の畳み",
