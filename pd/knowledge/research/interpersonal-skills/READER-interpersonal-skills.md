@@ -1,13 +1,13 @@
 # 人間関係のスキルのガイド
 
 <div class="reader-lead glow-card" id="isk-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>このページは、pjdhiro の問いに Claude が、人間関係のスキルを扱うこのサイトのページを、「人間関係のスキルとは」が挙げる、なぜ重要かの五つの理由ごとに並べています。</p>
-<p>骨格：語の解説への入口から始め、五つの理由ごとの並び（目的ごとの並びにも切り替えられます）、力として名づけ測る研究への入口、ほかの枠組みの項目から来たときの案内へと進みます。</p>
+<p>このページは、pjdhiro の問いに Claude が、人間関係のスキルを扱うこのサイトのページを、「人間関係のスキルとは」が挙げる、なぜ重要かの例ごとに並べています。</p>
+<p>骨格：語の解説への入口から始め、重要なわけごとの並び（目的ごとの並びにも切り替えられます）、力として名づけ測る研究への入口、ほかの枠組みの項目から来たときの案内へと進みます。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
 
-<a id="is-concept"></a>このページは、人間関係のスキルを扱うページへ案内する目次です。人間関係のスキルが何で、なぜ重要かは、概念ページ「[人間関係のスキルとは](what-is-interpersonal-skills.html)」にあります。ここでは、その五つの理由ごとに、詳しく読めるページを章「[五つの理由から、どう括るか](#is-frame)」に並べました。どのページをどの理由に置くかは、Claude の整理です。
+<a id="is-concept"></a>このページは、人間関係のスキルを扱うページへ案内する目次です。人間関係のスキルが何で、なぜ重要かは、概念ページ「[人間関係のスキルとは](what-is-interpersonal-skills.html)」にあります。ここでは、重要なわけを五つに括り、詳しく読めるページを章「[重要なわけから、どう括るか](#is-frame)」に並べました。括り方と、どのページをどこに置くかは、Claude の整理です。
 
 人間関係のスキルは、一般の語です。外の研究が社会的知能・情動知能・関係のスキル・集団の知能のような別々の名で測ってきたものをまとめて指すときは、このサイトでは人と関わる力と呼びます。二つは同じ所を指しますが、中身は全部は一致しません。どこが一致しないかは、「[人と関わる力は、どう研究されてきたか](interpersonal-abilities.html#ia-across)」の章「並べて見えること」の表にあります。人と関わる力の研究の並びは、章「[力として名づけ、測ること](#is-research)」から読めます。
 
@@ -15,7 +15,7 @@
 
 <!--OPEN-->
 
-<a id="is-why"></a>人間関係のスキルという語が何と呼ばれてきたか、このサイトでの一旦の定義、なぜ重要かの五つの理由は、概念ページ「[人間関係のスキルとは](what-is-interpersonal-skills.html)」にあります。
+<a id="is-why"></a>人間関係のスキルという語が何と呼ばれてきたか、このサイトでの一旦の定義、なぜ重要かの例は、概念ページ「[人間関係のスキルとは](what-is-interpersonal-skills.html)」にあります。
 
 一旦の定義の四つの段に、近い概念のページのどこが当たるかを見たものは、次の三つです。
 
@@ -23,16 +23,16 @@
 - [心理的安全性を、人間関係のスキルの四つの段で読む](psychological-safety-interpersonal.html)：言葉を出す側から見ます。
 - [共感を、人間関係のスキルの四つの段で読む](empathy-interpersonal.html)：相手の気持ちを感じ取る側から見ます。
 
-## 五つの理由から、どう括るか
+## 重要なわけから、どう括るか
 
 <!--OPEN-->
 
 <a id="is-frame"></a>人間関係のスキルは、いろいろな括り方ができます。目的ごと（理解する・伝える・合意する・決める・育てる）、形式ごと（一対一の対話・会議・文書）、規模ごと（自分・相手・集まり）などです。同じページは一通りでなく括れるので、ここでは二つの括りを置き、切り替えて見られるようにしました。二つの括りで、並べるページも少し違います。
 
-最初の括りは、概念ページの五つの理由で括ったものです。理由ごとの説明は、概念ページ「[人間関係のスキルとは](what-is-interpersonal-skills.html)」の章「[人間関係のスキルは、なぜ重要なのか](what-is-interpersonal-skills.html#is-why)」にあり、見出しはその節の題と同じにしています。ここには、それぞれの理由を詳しく読めるページを並べます。
+最初の括りは、人間関係が重要なわけで括ったものです。わけの説明は、概念ページ「[人間関係のスキルとは](what-is-interpersonal-skills.html)」の章「[人間関係のスキルは、なぜ重要なのか](what-is-interpersonal-skills.html#is-why)」にあります。ここには、そこで挙げた例を、詳しく読めるページと並べます。
 
 <div class="mc-tools" id="is-frame-tools" hidden>
-<div class="mc-tools__row" role="group" aria-label="括り方"><span class="mc-tools__label">括り方</span><button type="button" data-is-view="answer" aria-pressed="true" aria-controls="is-view-answer">五つの理由の括り</button><button type="button" data-is-view="purpose" aria-pressed="false" aria-controls="is-view-purpose">目的ごとの括り</button></div>
+<div class="mc-tools__row" role="group" aria-label="括り方"><span class="mc-tools__label">括り方</span><button type="button" data-is-view="answer" aria-pressed="true" aria-controls="is-view-answer">重要なわけの括り</button><button type="button" data-is-view="purpose" aria-pressed="false" aria-controls="is-view-purpose">目的ごとの括り</button></div>
 </div>
 
 <div id="is-view-answer" data-is-view-panel="answer">

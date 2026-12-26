@@ -4,8 +4,8 @@
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「人間関係のスキル」
 - 何の一種か（汎化）：「ソフトスキル・非認知能力」
-- 性質（属性）：「中身」「通り道の段」「細かな技能」「向き」
-- つながり（関連）：「自我の発達段階」「感情処理」「心理的防衛機制」「知への信頼」「信頼」
+- 性質（属性）：「中身」「やりとりの段」「細かな技能」「向き」
+- つながり（関連）：「自我の発達段階」「感情処理」「知への信頼」「心理的防衛機制」「信頼」
 - 区別するもの：「人と関わる力」「技術的技能」
 - 制約：「人に見えるふるまいだけを指すとは読まない」
 - 下位の組（言い方）：「社会的知能」「対人的知能」「情動知能」「関係のスキル」「協働」「このサイトの一旦の定義」
@@ -18,7 +18,7 @@
 <p class="fig-title"><b>人間関係のスキルのクラス図</b> <a class="info-i" href="#fig-what-is-interpersonal-skills-definition-props" aria-label="人間関係のスキルのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-what-is-interpersonal-skills-definition" data-zoom data-zoom-title="人間関係のスキルのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 828" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「人間関係のスキル」のクラスがあります。一般の語「ソフトスキル・非認知能力」の下位に立ちます。性質は、「中身」（段ごとに働く動機・知識・技能）、「通り道の段」（枠づけ・読み・判定・信頼の四つ）、「細かな技能」（挨拶から集まりのまとめまで、六つの群）、「向き」（相手に届くことと、受け取ること）です。下位の組「言い方」に、「社会的知能」「対人的知能」「情動知能」「関係のスキル」「協働」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「自我の発達段階」（受け取る人の読み方を変えうる）、「感情処理」（言葉や情報と並んで動く感情の側面）、「心理的防衛機制」（情報の受け取り方を左右する）、「知への信頼」（知識が、人への信頼に乗って運ばれる）、「信頼」（受け取られることが重なって生まれる）へ伸びます。区別の線が、「人と関わる力」（同じ所を指すが、中身は全部は一致しない）、「技術的技能」（物を扱う技能（メイヨー））へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「人に見えるふるまいだけを指すとは読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 828" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「人間関係のスキル」のクラスがあります。一般の語「ソフトスキル・非認知能力」の下位に立ちます。性質は、「中身」（段ごとに働く動機・知識・技能）、「やりとりの段」（枠づけ・読み・判定・信頼の四つ）、「細かな技能」（挨拶から集まりのまとめまで、六つの群）、「向き」（相手に届くことと、受け取ること）です。下位の組「言い方」に、「社会的知能」「対人的知能」「情動知能」「関係のスキル」「協働」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「自我の発達段階」（受け取る人の読み方を変えうる）、「感情処理」（言葉や情報と並んで動く感情の側面）、「知への信頼」（知識が、人への信頼に乗って運ばれる）、「心理的防衛機制」（情報の受け取り方を左右する）、「信頼」（受け取られることが重なって生まれる）へ伸びます。区別の線が、「人と関わる力」（同じ所を指すが、中身は全部は一致しない）、「技術的技能」（物を扱う技能（メイヨー））へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「人に見えるふるまいだけを指すとは読まない」。">
 <rect width="1440" height="828" fill="#ffffff"/>
 <a class="uml-link" href="soft-skills.html" aria-label="ソフトスキル・非認知能力のページへ"><title>ソフトスキル・非認知能力のページへ</title>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -38,9 +38,9 @@
 <rect class="uml-link__hit" x="590.4" y="265" width="499.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="602.4" y="299" font-size="19" text-anchor="start" fill="#0f172a">中身 = 段ごとに働く動機・知識・技能</text>
 </a>
-<a class="uml-link" href="#人間関係のスキルを一旦どう定義するか" aria-label="性質「通り道の段」の章へ"><title>性質「通り道の段」の章へ</title>
+<a class="uml-link" href="#人間関係のスキルを一旦どう定義するか" aria-label="性質「やりとりの段」の章へ"><title>性質「やりとりの段」の章へ</title>
 <rect class="uml-link__hit" x="590.4" y="321" width="499.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="602.4" y="355" font-size="19" text-anchor="start" fill="#0f172a">通り道の段 = 枠づけ・読み・判定・信頼の四つ</text>
+<text class="uml-link__name" x="602.4" y="355" font-size="19" text-anchor="start" fill="#0f172a">やりとりの段 = 枠づけ・読み・判定・信頼の四つ</text>
 </a>
 <a class="uml-link" href="#陰に隠れる細かな事柄" aria-label="性質「細かな技能」の章へ"><title>性質「細かな技能」の章へ</title>
 <rect class="uml-link__hit" x="590.4" y="377" width="499.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
@@ -66,19 +66,19 @@
 </a>
 <text x="238" y="115.0" font-size="14" text-anchor="start" fill="#334155">言葉や情報と並んで動く感情の側面</text>
 <polyline points="230,122.0 476,122.0 584.4,204" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="defense-mechanisms.html" aria-label="心理的防衛機制のページへ"><title>心理的防衛機制のページへ</title>
+<a class="uml-link" href="knowledge-trust.html" aria-label="知への信頼のページへ"><title>知への信頼のページへ</title>
 <rect x="20" y="160" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="189.0" font-size="18" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
+<text class="uml-link__name" x="125.0" y="189.0" font-size="18" text-anchor="middle" fill="#0f172a">知への信頼</text>
 <path transform="translate(210 164) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="175.0" font-size="15" text-anchor="start" fill="#334155">情報の受け取り方を左右する</text>
+<text x="238" y="175.0" font-size="13" text-anchor="start" fill="#334155">知識が、人への信頼に乗って運ばれる</text>
 <polyline points="230,182.0 476,182.0 584.4,204" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="knowledge-trust.html" aria-label="知への信頼のページへ"><title>知への信頼のページへ</title>
+<a class="uml-link" href="defense-mechanisms.html" aria-label="心理的防衛機制のページへ"><title>心理的防衛機制のページへ</title>
 <rect x="20" y="220" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="249.0" font-size="18" text-anchor="middle" fill="#0f172a">知への信頼</text>
+<text class="uml-link__name" x="125.0" y="249.0" font-size="18" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
 <path transform="translate(210 224) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="235.0" font-size="13" text-anchor="start" fill="#334155">知識が、人への信頼に乗って運ばれる</text>
+<text x="238" y="235.0" font-size="15" text-anchor="start" fill="#334155">情報の受け取り方を左右する</text>
 <polyline points="230,242.0 476,242.0 584.4,242.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="trust.html" aria-label="信頼のページへ"><title>信頼のページへ</title>
 <rect x="20" y="280" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>

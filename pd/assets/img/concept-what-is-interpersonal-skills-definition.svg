@@ -19,9 +19,9 @@
 <rect class="uml-link__hit" x="590.4" y="265" width="499.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="602.4" y="299" font-size="19" text-anchor="start" fill="#0f172a">中身 = 段ごとに働く動機・知識・技能</text>
 </a>
-<a class="uml-link" href="#人間関係のスキルを一旦どう定義するか" aria-label="性質「通り道の段」の章へ"><title>性質「通り道の段」の章へ</title>
+<a class="uml-link" href="#人間関係のスキルを一旦どう定義するか" aria-label="性質「やりとりの段」の章へ"><title>性質「やりとりの段」の章へ</title>
 <rect class="uml-link__hit" x="590.4" y="321" width="499.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="602.4" y="355" font-size="19" text-anchor="start" fill="#0f172a">通り道の段 = 枠づけ・読み・判定・信頼の四つ</text>
+<text class="uml-link__name" x="602.4" y="355" font-size="19" text-anchor="start" fill="#0f172a">やりとりの段 = 枠づけ・読み・判定・信頼の四つ</text>
 </a>
 <a class="uml-link" href="#陰に隠れる細かな事柄" aria-label="性質「細かな技能」の章へ"><title>性質「細かな技能」の章へ</title>
 <rect class="uml-link__hit" x="590.4" y="377" width="499.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
@@ -47,19 +47,19 @@
 </a>
 <text x="238" y="115.0" font-size="14" text-anchor="start" fill="#334155">言葉や情報と並んで動く感情の側面</text>
 <polyline points="230,122.0 476,122.0 584.4,204" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="defense-mechanisms.html" aria-label="心理的防衛機制のページへ"><title>心理的防衛機制のページへ</title>
+<a class="uml-link" href="knowledge-trust.html" aria-label="知への信頼のページへ"><title>知への信頼のページへ</title>
 <rect x="20" y="160" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="189.0" font-size="18" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
+<text class="uml-link__name" x="125.0" y="189.0" font-size="18" text-anchor="middle" fill="#0f172a">知への信頼</text>
 <path transform="translate(210 164) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="175.0" font-size="15" text-anchor="start" fill="#334155">情報の受け取り方を左右する</text>
+<text x="238" y="175.0" font-size="13" text-anchor="start" fill="#334155">知識が、人への信頼に乗って運ばれる</text>
 <polyline points="230,182.0 476,182.0 584.4,204" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="knowledge-trust.html" aria-label="知への信頼のページへ"><title>知への信頼のページへ</title>
+<a class="uml-link" href="defense-mechanisms.html" aria-label="心理的防衛機制のページへ"><title>心理的防衛機制のページへ</title>
 <rect x="20" y="220" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="249.0" font-size="18" text-anchor="middle" fill="#0f172a">知への信頼</text>
+<text class="uml-link__name" x="125.0" y="249.0" font-size="18" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
 <path transform="translate(210 224) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="235.0" font-size="13" text-anchor="start" fill="#334155">知識が、人への信頼に乗って運ばれる</text>
+<text x="238" y="235.0" font-size="15" text-anchor="start" fill="#334155">情報の受け取り方を左右する</text>
 <polyline points="230,242.0 476,242.0 584.4,242.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="trust.html" aria-label="信頼のページへ"><title>信頼のページへ</title>
 <rect x="20" y="280" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>

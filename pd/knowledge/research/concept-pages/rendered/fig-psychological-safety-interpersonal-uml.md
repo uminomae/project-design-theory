@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（«interface» と、それを満たす Realization）
 - ページの種類（ナレッジタイプ）：アダプタ（adapter）
 - 約束（«interface»）の名：「人間関係のスキル」
-- 操作：「関係と感情の通り道をどう扱うか」「相手の読み方をどう知るか」「相手と場の判定をどう受け止めるか」「信頼をどう育てるか」
+- 操作：「関係と感情処理をどう扱うか」「相手の読み方をどう知るか」「相手と場の判定をどう受け止めるか」「信頼をどう育てるか」
 - 約束を満たすもの：「「心理的安全性とは」」
 - 読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -13,14 +13,14 @@
 <p class="fig-title"><b>心理的安全性とはをつなぐ図</b> <a class="info-i" href="#fig-psychological-safety-interpersonal-uml-props" aria-label="心理的安全性とはをつなぐ図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-psychological-safety-interpersonal-uml" data-zoom data-zoom-title="心理的安全性とはをつなぐ図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 490" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» 人間関係のスキルの図。操作は四つ：関係と感情の通り道をどう扱うか・相手の読み方をどう知るか・相手と場の判定をどう受け止めるか・信頼をどう育てるか。「心理的安全性とは」（概念ページ）が、点線と白い三角で、この約束を満たす。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 490" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» 人間関係のスキルの図。操作は四つ：関係と感情処理をどう扱うか・相手の読み方をどう知るか・相手と場の判定をどう受け止めるか・信頼をどう育てるか。「心理的安全性とは」（概念ページ）が、点線と白い三角で、この約束を満たす。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <a class="uml-link" href="#四つの段に心理的安全性とはのどこが当たるか" aria-label="約束「人間関係のスキル」の章へ"><title>約束「人間関係のスキル」の章へ</title>
 <rect x="380" y="20" width="440" height="220" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
 <text class="uml-link__name" x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">人間関係のスキル</text>
 <line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
-<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">関係と感情の通り道をどう扱うか()</text>
+<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">関係と感情処理をどう扱うか()</text>
 <text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">相手の読み方をどう知るか()</text>
 <text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">相手と場の判定をどう受け止めるか()</text>
 <text x="398" y="224" font-size="18" text-anchor="start" fill="#0f172a">信頼をどう育てるか()</text>
