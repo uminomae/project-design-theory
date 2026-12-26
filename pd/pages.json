@@ -1328,7 +1328,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.056",
+   "version": "1.057",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -1337,14 +1337,18 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/site-history.html",
+    "https://uminomae.github.io/project-design-theory/reader/business-words.html",
     "https://uminomae.github.io/project-design-theory/reader/competency-frameworks.html",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
+    "https://uminomae.github.io/project-design-theory/reader/influences.html",
     "https://uminomae.github.io/project-design-theory/reader/information-processing.html",
+    "https://uminomae.github.io/project-design-theory/reader/julia-potential.html",
     "https://uminomae.github.io/project-design-theory/reader/kaken-map.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/man.html",
     "https://uminomae.github.io/project-design-theory/reader/material-checklist.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
     "https://uminomae.github.io/project-design-theory/reader/reading-directions.html",
     "https://uminomae.github.io/project-design-theory/reader/signal.html",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html",
@@ -1854,6 +1858,7 @@
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/reader/about.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/holding.html",
@@ -1887,15 +1892,17 @@
    "authorship": "pjdhiro-view",
    "ditaType": "glossgroup",
    "status": "beta",
-   "version": "1.043",
+   "version": "1.044",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/about.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/reader/about.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
@@ -2074,7 +2081,7 @@
    "authorship": "claude-own",
    "ditaType": "pdFrameworkMap",
    "status": "draft",
-   "version": "1.091",
+   "version": "1.092",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -4409,6 +4416,7 @@
    "version": "1.041",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/about.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html"
    ],
@@ -4837,6 +4845,7 @@
    "version": "1.213",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/about.html",
     "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
     "https://uminomae.github.io/project-design-theory/reader/page-relations.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-number.html"
@@ -8043,6 +8052,7 @@
    "version": "1.292",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/about.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/page-relations.html",

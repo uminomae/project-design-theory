@@ -38,7 +38,9 @@ pjdhiro says something close to this form in self-introductions.
 
 <div id="ldd-kousou-faces">
 
-<a id="ldd-housekeeper"></a><strong>pjdhiro's experience (translated by Claude):</strong> When I introduce myself, I often say that I'm good at the kind of things a housekeeper does. I think there is an image of people who lead projects as strong people who have a vision of the future, have a conception and a plan for getting there, and have forecasts and convictions that pierce through uncertainty, and I'm not that kind of person, so please don't misunderstand. Against uncertainty, it may be a simple process of just doing (going to the site + judging and adapting) recursively.
+<a id="ldd-housekeeper"></a><strong>pjdhiro's experience (translated by Claude):</strong> When I introduce myself, I often say that I'm good at the kind of things a housekeeper does. I think there is an image of people who lead projects as strong people who have a vision of the future, have a conception and a plan for getting there, and have forecasts and convictions that pierce through uncertainty, and I'm not that kind of person, so please don't misunderstand. Against uncertainty, it may be a simple process of just doing (going to the site + judging and adapting) as a post-order recursion.
+
+A post-order recursion goes ahead first and puts things together on the way back. The formula and an example are in [About this site (in Japanese)](about.html#ab-pjdhiro).
 
 A housekeeper puts together what can be done from the ingredients and tools in the house they visit and from how life is going there that day. This can be read as the work of the cook who imagines what dishes can be made from the ingredients at hand. The way of proceeding by repeatedly going to the site, judging and adapting also overlaps with what one entrepreneur in the study by Dew and colleagues said: first go and sell, making the selling itself the market research. It is one aspect: a vision may also take shape at the end of moving. About where vision comes from, pjdhiro also lines up other aspects.
 
