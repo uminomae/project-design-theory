@@ -57,6 +57,10 @@
 概念ページとやり方のページには、ほかのページとどう関わるかを、「関連」の印で書いています。この印だけを線にして、ページどうしのつながりを一枚の図に並べました。並べ方の輪と球の殻は UML の書き方に無いので、UML の図には数えていません。
 
 <div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="uml-overview.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">UML全体図</span><span class="reader-linkcard__sub">同じクラスを、見方ごとに並べ替えた図で見ます（工事中）</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/uml-overview.html</span></span>
+</a>
+
 <a class="reader-linkcard glow-link" href="page-relations.html" data-page-relations>
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">ページの関連性を見る</span><span class="reader-linkcard__sub">概念とやり方のページのつながりを、平面と三次元の図で見ます</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/page-relations.html</span></span>
 </a>

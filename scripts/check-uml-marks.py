@@ -51,6 +51,8 @@
    公開のページに置いた図のリンク（a.uml-link）の行き先のページと、章の id が、実際にあるか。
 17. ページの関連の図（2026-12-26）：図のデータ（pd/src/content/page-relations.json）が今の関連の印と合い、手で直されていないか。
    図だけのページ（reader/page-relations.html）の静的な一覧が、同じデータから作ったものか。
+18. UML全体図（2026-12-27）：手で直す並べ方の JSON（pd/src/content/uml-overview.json）のクラスの名が合い、二度出ていないか。
+   ページ（reader/uml-overview.html）の静的な一覧が、同じ JSON から作ったものか。引用が本文に無いときは、知らせるだけ。
 
 見るのは uml_pages.files() の原稿（pd/knowledge/ の下の READER-*.md は、まだ add していない新しいものも）。
 """
@@ -71,6 +73,7 @@ import uml_practice_marks  # noqa: E402
 import uml_relations  # noqa: E402
 import uml_form_marks  # noqa: E402
 import uml_model  # noqa: E402
+import uml_overview  # noqa: E402
 import uml_pages  # noqa: E402
 import uml_system_map  # noqa: E402
 import uml_trunk  # noqa: E402
@@ -351,6 +354,10 @@ def main():
     old = uml_relations.behind()
     if old:
         errs.append(f"ページの関連の図：{old}")
+    old = uml_overview.behind()
+    if old:
+        errs.append(f"UML全体図：{old}")
+    notes += ["UML全体図：" + x for x in uml_overview.missing(uml_overview.load()[0])]
     errs += ["論の幹：" + e for e in uml_trunk.problems(uml_trunk.load())]
 
     scope, lack = scope_notes(classes, marked)

@@ -1,0 +1,19 @@
+/* UML全体図（src/ui/uml-overview.js が読む・2026-12-27）。道具の並び・説明の欄・点の形は page-relations.css を借りる */
+.pr.is-ready { --uo-rel: #2563a8; --uo-need: #b4232a; --uo-help: #15803d; }
+.pr-see .uo-flat { height: auto; aspect-ratio: 1; }
+.uo-disc { stroke: #64748b; stroke-opacity: 0.35; }
+.uo-layer { font-size: 19px; font-weight: 700; fill: #5b3b0c; stroke: #ffffff; stroke-opacity: 0.85; stroke-width: 5; paint-order: stroke; pointer-events: none; }
+.uo-box { fill: var(--pr-bg); stroke: var(--pr-sub); stroke-width: 1.4; }
+.uo-box.is-strong { stroke: #92600a; stroke-width: 2.6; }
+.pr-node:hover .uo-box { stroke: var(--pr-hot); stroke-width: 3; }
+.uo-line { fill: none; stroke-width: 1.5; stroke-opacity: 0.6; }
+.uo-line--rel { stroke: var(--uo-rel); }
+.uo-line--need { stroke: var(--uo-need); stroke-width: 2.2; stroke-opacity: 0.85; }
+.uo-line--help { stroke: var(--uo-help); stroke-width: 2.2; stroke-opacity: 0.85; }
+.uo-line.is-far { stroke-opacity: 0.16; }
+.uo-tip-need { fill: var(--uo-need); } .uo-tip-help { fill: var(--uo-help); }
+.uo-flat.is-on .uo-line { stroke-opacity: 0.06; }
+.uo-flat.is-on .uo-line.is-hit { stroke-opacity: 1; stroke-width: 3.2; }
+.uo-flat.is-on .pr-node.is-me .uo-box { stroke: var(--pr-hot); stroke-width: 4; }
+.uo-key { display: inline-block; width: 26px; vertical-align: middle; border-top: 3px solid var(--uo-rel); }
+.uo-key--need { border-color: var(--uo-need); } .uo-key--help { border-color: var(--uo-help); }

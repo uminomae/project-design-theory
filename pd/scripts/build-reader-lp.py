@@ -1765,6 +1765,13 @@ PAGES = [
         "flow",
     ),
     (
+        # UML全体図（2026-12-27・図だけのページ。並べ方は src/content/uml-overview.json を手で直す。図は src/ui/uml-overview.js）
+        ROOT / "knowledge/research/site-about/READER-uml-overview.md",
+        ROOT / "scripts/reader-uml-overview-template.html",
+        ROOT / "reader/uml-overview.html",
+        "flow",
+    ),
+    (
         # C4 で見る（2026-12-16。「このサイトのページの種類」の子。四つの見方の一つ）
         ROOT / "knowledge/research/site-about/READER-site-c4.md",
         ROOT / "scripts/reader-site-c4-template.html",
@@ -2954,6 +2961,10 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     import uml_relations
     body_md, pr_files = uml_relations.expand(body_md)
     date_paths += [str(p) for p in pr_files]
+    # UML全体図の一覧と読み方は、手で直す並べ方の JSON から入れる（2026-12-27）
+    import uml_overview
+    body_md, uo_files = uml_overview.expand(body_md)
+    date_paths += [str(p) for p in uo_files]
     # 魔導書・ゲームワールドモデルの名前に読み替えた図は、元の図と原稿の辞書から組む（2026-12-23）
     if "<!-- grimoire-figure" in body_md:
         import importlib

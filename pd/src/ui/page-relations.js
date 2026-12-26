@@ -1,18 +1,19 @@
 // page-relations.js — ページの関連の図を描く、ただ一つの部品（2026-12-26・DESIGN-RULES §16）。
 // 図だけのページ（mountPage）も、ほかのページの小窓（openDialog）も、ここと ../content/page-relations.json を使う。
 // JSON は pd/scripts/uml_relations.py が UML の関連の印から作る。座標も入っているので、ここでは並べ直さない。
+// 名を付けて出している部品（el・svg・shape・drawBall など）は、UML全体図（uml-overview.js）も使う。
 // 平面は SVG、三次元は canvas。点を選ぶと、つながる相手と、どう関わるかの文を横（狭い幅では下）に出す。
 
 const ROOT = new URL('../../', import.meta.url); // サイトの根。JSON のページの道は、ここから見た道
 const DATA_URL = new URL('../content/page-relations.json', import.meta.url);
 const CSS_URL = new URL('../styles/page-relations.css', import.meta.url);
 const NS = 'http://www.w3.org/2000/svg';
-const KINDS = [['一般的な概念', 'std', '■'], ['このサイトの言葉', 'own', '●'], ['一般的ではない他者の論', 'ext', '▲'], ['やり方・手順', 'proc', '◆']];
-const KIND = Object.fromEntries(KINDS.map(([name, key]) => [name, key]));
+export const KINDS = [['一般的な概念', 'std', '■'], ['このサイトの言葉', 'own', '●'], ['一般的ではない他者の論', 'ext', '▲'], ['やり方・手順', 'proc', '◆']];
+export const KIND = Object.fromEntries(KINDS.map(([name, key]) => [name, key]));
 const READING_ID = 'page-relations-reading';
 
 let ready = null;
-function load() {
+export function load() {
   if (ready) return ready;
   const css = new Promise((done, fail) => {
     const link = document.createElement('link');
@@ -30,32 +31,32 @@ function load() {
   return ready;
 }
 
-function el(tag, cls, ...inside) {
+export function el(tag, cls, ...inside) {
   const e = document.createElement(tag);
   if (cls) e.className = cls;
   e.append(...inside);
   return e;
 }
-function svg(tag, attrs, ...inside) {
+export function svg(tag, attrs, ...inside) {
   const e = document.createElementNS(NS, tag);
   Object.entries(attrs).forEach(([k, v]) => e.setAttribute(k, v));
   e.append(...inside);
   return e;
 }
-function button(cls, text, press) {
+export function button(cls, text, press) {
   const b = el('button', cls, text);
   b.type = 'button';
   b.addEventListener('click', press);
   return b;
 }
-function pageLink(text, path) {
+export function pageLink(text, path) {
   const a = el('a', '', text);
   a.setAttribute('href', new URL(path, ROOT).pathname); // http で始めると、外のサイトの印が付く
   return a;
 }
 const deg = (r, a) => [r * Math.cos(a * Math.PI / 180), r * Math.sin(a * Math.PI / 180)];
 
-function shape(kind, x, y, r) {
+export function shape(kind, x, y, r) {
   const cls = `pr-k-${kind}`;
   if (kind === 'own') return svg('circle', { class: cls, cx: x, cy: y, r });
   if (kind === 'std') return svg('rect', { class: cls, x: x - r * 0.9, y: y - r * 0.9, width: r * 1.8, height: r * 1.8 });
@@ -134,7 +135,7 @@ function drawFlat(d, pick) {
 }
 
 /* ---------- 三次元 ---------- */
-function drawBall(d, pick, say) {
+export function drawBall(d, pick, say) {
   const canvas = el('canvas', 'pr-ball');
   canvas.tabIndex = 0;
   canvas.setAttribute('role', 'img');
