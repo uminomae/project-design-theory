@@ -578,6 +578,9 @@ export const TRANSLATIONS = {
     "repo.refManagement": "影響を受けた経営学",
     "repo.refManagementDesc":
       "戦略・ファイナンス・マーケティング・プロジェクトマネジメント・イノベーション・組織。読んだ版と、pjdhiro の印象の順に紹介する（印象は一部が工事中）",
+    "repo.refPhilosophy": "影響を受けた哲学",
+    "repo.refPhilosophyDesc":
+      "西田幾多郎『善の研究』から。本の短い説明と、pjdhiro の言葉を並べて紹介する（印象とほかの本は工事中）",
     "repo.screener": "ものの見方の広さスクリーナー",
     "repo.screenerDesc":
       "視座・メタ認知・インクルーシブ（包摂）の三つから、どこまでを含めて観ているかを、問いに答えて確かめる。上の端の帯では、区別を残したまま切り離さずに見ているかも見る",
@@ -1109,6 +1112,9 @@ export const TRANSLATIONS = {
     "repo.refManagement": "Management That Influenced pjdhiro",
     "repo.refManagementDesc":
       "Strategy, finance, marketing, project management, innovation, and organizations: the edition pjdhiro read, and pjdhiro's impression; some impressions are still under construction (Japanese)",
+    "repo.refPhilosophy": "Philosophy That Influenced pjdhiro",
+    "repo.refPhilosophyDesc":
+      "Starting from Kitaro Nishida's An Inquiry into the Good: a short note on the book, with pjdhiro's words; the impression and other books are still under construction (Japanese)",
     "repo.screener": "Breadth-of-View Screener",
     "repo.screenerDesc":
       "Perspective, metacognition, and inclusiveness: answer the questions to see how much you take in. The top bands also look at whether things are seen as distinct yet not separate. (Japanese only)",

@@ -128,6 +128,7 @@
     "https://uminomae.github.io/project-design-theory/reader/human-information-processing.html",
     "https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html",
     "https://uminomae.github.io/project-design-theory/reader/influences-management.html",
+    "https://uminomae.github.io/project-design-theory/reader/influences-philosophy.html",
     "https://uminomae.github.io/project-design-theory/reader/influences-psychology.html",
     "https://uminomae.github.io/project-design-theory/reader/information-processing-patterns.html",
     "https://uminomae.github.io/project-design-theory/reader/information-processing.html",
@@ -4396,6 +4397,27 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/influences-philosophy.html",
+   "path": "pd/reader/influences-philosophy.html",
+   "title": "影響を受けた哲学 | Project Design",
+   "lang": "ja",
+   "knowledgeType": "log",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdCatalog",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/just-feeling.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints.html",
+    "https://uminomae.github.io/project-design-theory/reader/nondual.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/influences-psychology-en.html",
    "path": "pd/reader/influences-psychology-en.html",
    "title": "Psychology That Influenced pjdhiro | Project Design",
@@ -4912,7 +4934,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.003",
+   "version": "1.004",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -4930,6 +4952,7 @@
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/falling.html",
     "https://uminomae.github.io/project-design-theory/reader/holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/influences-philosophy.html",
     "https://uminomae.github.io/project-design-theory/reader/inseparable-abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints.html",
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
@@ -6216,6 +6239,7 @@
     "https://uminomae.github.io/project-design-theory/reader/heart-sutra.html",
     "https://uminomae.github.io/project-design-theory/reader/holding.html",
     "https://uminomae.github.io/project-design-theory/reader/influences-management.html",
+    "https://uminomae.github.io/project-design-theory/reader/influences-philosophy.html",
     "https://uminomae.github.io/project-design-theory/reader/influences-psychology-en.html",
     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-compare-en.html",
@@ -6332,7 +6356,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdGuideMap",
    "status": "beta",
-   "version": "1.450",
+   "version": "1.451",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/as/",
@@ -6363,6 +6387,7 @@
     "https://uminomae.github.io/project-design-theory/reader/gravity-well.html",
     "https://uminomae.github.io/project-design-theory/reader/holding.html",
     "https://uminomae.github.io/project-design-theory/reader/influences-management.html",
+    "https://uminomae.github.io/project-design-theory/reader/influences-philosophy.html",
     "https://uminomae.github.io/project-design-theory/reader/influences-psychology.html",
     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation.html",
     "https://uminomae.github.io/project-design-theory/reader/lack.html",
@@ -6847,6 +6872,7 @@
     "https://uminomae.github.io/project-design-theory/reader/human-information-processing.html",
     "https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html",
     "https://uminomae.github.io/project-design-theory/reader/influences-management.html",
+    "https://uminomae.github.io/project-design-theory/reader/influences-philosophy.html",
     "https://uminomae.github.io/project-design-theory/reader/influences-psychology.html",
     "https://uminomae.github.io/project-design-theory/reader/information-processing-patterns.html",
     "https://uminomae.github.io/project-design-theory/reader/information-processing.html",
@@ -9360,6 +9386,7 @@
     "https://uminomae.github.io/project-design-theory/reader/human-information-processing.html",
     "https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html",
     "https://uminomae.github.io/project-design-theory/reader/influences-management.html",
+    "https://uminomae.github.io/project-design-theory/reader/influences-philosophy.html",
     "https://uminomae.github.io/project-design-theory/reader/influences-psychology.html",
     "https://uminomae.github.io/project-design-theory/reader/information-processing-patterns.html",
     "https://uminomae.github.io/project-design-theory/reader/information-processing.html",
@@ -9763,6 +9790,7 @@
     "https://uminomae.github.io/project-design-theory/reader/heart-sutra.html",
     "https://uminomae.github.io/project-design-theory/reader/human-information-processing.html",
     "https://uminomae.github.io/project-design-theory/reader/influences-management.html",
+    "https://uminomae.github.io/project-design-theory/reader/influences-philosophy.html",
     "https://uminomae.github.io/project-design-theory/reader/influences-psychology.html",
     "https://uminomae.github.io/project-design-theory/reader/information-processing.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-abilities.html",

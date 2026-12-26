@@ -1943,6 +1943,7 @@ How this year was traveled is laid out in another reader, "[A year of making the
 
 - [Psychology that influenced pjdhiro](influences-psychology-en.html): lines up the theories of psychology that have influenced pjdhiro (psychoanalysis and developmental psychology), with the scholars' names and pjdhiro's impressions.
 - [Management studies that influenced pjdhiro](influences-management.html) (in Japanese): lines up the books of management studies that have influenced pjdhiro (strategy, finance, marketing, project management, innovation, organization), with the editions read and pjdhiro's impressions (under construction).
+- [Philosophy that influenced pjdhiro](influences-philosophy.html) (in Japanese): lines up the books of philosophy that have influenced pjdhiro, starting from Kitaro Nishida's *An Inquiry into the Good* (under construction).
 - [What is a gravity well?](gravity-well.html) (in Japanese): an explanation of the picture this page uses as an analogy.
 - [Breadth-of-perspective screener](stages-screener.html) (in Japanese): a tool for trying out the work of dividing oneself yourself.
 - [How far do the ideas of management studies work?](management-drivers-en.html): looks at each way of thinking in the Part 1 table, by the situations where it works well and the misreadings likely when it is spread as the right answer.

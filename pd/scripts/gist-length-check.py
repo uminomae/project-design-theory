@@ -147,7 +147,7 @@ def knowledge_type(text):
         return "map"
     # 記録（log）のうち、並べるだけの棚の形と決めたページ（gist.md §6。サイトの歩み・影響を受けた論の一覧・一年の歩み）
     # と、測った結果のページを並べて案内するだけのページ（このサイトの評価・束⑤）
-    if re.search(r'<link rel="canonical" href="[^"]*/(reader|ai-collab)/(site-history|site-history-2|influences-management|influences-psychology|love-trajectory|site-evaluation|stage-descriptions)\.html"', text):
+    if re.search(r'<link rel="canonical" href="[^"]*/(reader|ai-collab)/(site-history|site-history-2|influences-management|influences-philosophy|influences-psychology|love-trajectory|site-evaluation|stage-descriptions)\.html"', text):
         return "map"
     m = re.search(r'<meta name="pd-knowledge-type" content="([^"]*)"', text)
     return m.group(1) if m else ""

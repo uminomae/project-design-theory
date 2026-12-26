@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 840" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 808" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
-<rect width="1440" height="840" fill="#ffffff"/>
+<rect width="1440" height="808" fill="#ffffff"/>
 <rect x="555.9" y="127.0" width="568.2" height="246" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="171.0" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">ただ感じる</text>
 <rect x="555.9" y="41.0" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -113,9 +113,8 @@
 <rect x="855.0" y="610" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text class="uml-link__name" x="985.0" y="645" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<path class="uml-link__edge" d="M20 700H1408L1420 712V820H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 700V712H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<path class="uml-link__edge" d="M20 700H1408L1420 712V788H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 700V712H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="734" font-size="17" text-anchor="start" fill="#0f172a">{何も感じない、静かな心と読まない}</text>
 <text x="36" y="766" font-size="17" text-anchor="start" fill="#0f172a">{感情のままに動くことと読まない}</text>
-<text x="36" y="798" font-size="17" text-anchor="start" fill="#0f172a">{西田の純粋経験と、同じものと読まない}</text>
-<polyline points="1124.1,353.0 1432,353.0 1432,760.0 1420,760.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1124.1,353.0 1432,353.0 1432,744.0 1420,744.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>

@@ -269,6 +269,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 影響を受けた哲学（工事中）。最初の一冊は西田幾多郎『善の研究』（2026-12-26）
+        ROOT / "knowledge/research/influences-philosophy/READER-influences-philosophy.md",
+        ROOT / "scripts/reader-influences-philosophy-template.html",
+        ROOT / "reader/influences-philosophy.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/rotation-multiplication/READER-rotation-multiplication.md",
         ROOT / "scripts/reader-rotation-multiplication-template.html",
         ROOT / "reader/rotation-multiplication.html",
