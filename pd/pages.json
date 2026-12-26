@@ -7911,14 +7911,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html",
    "path": "pd/reader/psyche-asis-loop.html",
-   "title": "心の現状分析手法を、状態の輪につなぐ | Project Design",
+   "title": "心の現状は、どう動くのか | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.001",
+   "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -7927,14 +7927,14 @@
     "https://uminomae.github.io/project-design-theory/reader/state-loop.html"
    ],
    "adapts": {
-    "hub": "見たものを、輪のどこへ渡すか",
+    "hub": "その時の心の現状は、どうなっているか",
     "members": [
      "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
      "https://uminomae.github.io/project-design-theory/reader/state-loop.html"
     ],
     "ground": {
      "kind": "same-object",
-     "note": "一人の心のいまを、心の現状分析手法は何がどのくらいかかっているかから、状態の輪は次にどこへ移りうるかから語っている"
+     "note": "一つの事例の心を、心の現状分析手法はある時の現状として、状態の輪は状態の移り変わりとして見ている"
     }
    }
   },
@@ -9916,7 +9916,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.004",
+   "version": "1.005",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",

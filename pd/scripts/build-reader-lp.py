@@ -2114,7 +2114,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 心の現状分析手法を、状態の輪につなぐ（アダプタ・下書き・題は仮。2026-12-27）
+        # 心の現状は、どう動くのか（アダプタ・下書き・題は仮。2026-12-27）
         ROOT / "knowledge/research/psyche-asis-loop/READER-psyche-asis-loop.md",
         ROOT / "scripts/reader-psyche-asis-loop-template.html",
         ROOT / "reader/psyche-asis-loop.html",

@@ -616,24 +616,24 @@
       "zoom_title": "二人の状態が、互いを動かす"
     },
     {
-      "id": "psyche-asis-loop-fork",
+      "id": "psyche-asis-loop-case",
       "page": "psyche-asis-loop",
-      "anchor": "章「分かれ道で、二つがつながる」",
-      "purpose": "揺れたあと、抱えるか守るかの分かれ道に、圧・耐性・守りたい穴の三つが効くこと",
-      "prompt": "形・字・色は pd/scripts/build-state-loop-svg.py が持つ。良し悪しを感じさせる色分けをしない。",
+      "anchor": "章「一つの事例を、動かして見る」",
+      "purpose": "一つの事例の現状が、何が変わって次の現状へ動いたか",
+      "prompt": "箱に場面と状態、矢印に手法で見えるものの変化を書く。形・字・色は pd/scripts/build-state-loop-svg.py が持つ。良し悪しを感じさせる色分けをしない。",
       "inputs": [
         "READER-psyche-asis-loop.md"
       ],
       "status": "live",
-      "image": "../assets/img/concept-state-loop-fork.svg",
-      "alt": "分かれ道の図。「揺れている」から、耐えられると「抱えている」へ、耐性を超えると「守っている」へ道が分かれる。分かれ道の間に、圧・耐性・守りたい穴の三つを置き、この三つが効く、と添える。",
-      "caption": "揺れたあとの分かれ道と、そこに効く三つ",
+      "image": "../assets/img/concept-state-loop-case.svg",
+      "alt": "メロスの一件を六つのコマでつないだ状態遷移図。箱は、その時の場面と状態。①圧がかかり、「歌って歩く（回っている）」から「橋の前で泣く（揺れている）」へ。②圧が耐性を超え、「投げ出す（守っている）」へ。③耐性が戻り、「夢から覚める（揺れている）」へ。④信じる友が支えになり、「つらいまま走る（抱えている）」へ。⑤守るものが変わり、「友に打ち明ける（変わっている）」へ。",
+      "caption": "メロスの一件の動き。箱が、その時の現状。矢印が、次までに変わったもの",
       "reading": null,
       "made_with": "pd/scripts/build-state-loop-svg.py",
       "updated": "2026-12-27",
-      "stale_when": "分かれ道の条件を直したとき",
+      "stale_when": "コマか、コマの間で変わるものを直したとき",
       "inline": true,
-      "zoom_title": "揺れたあとの分かれ道"
+      "zoom_title": "一つの事例の動き"
     },
     {
       "id": "psyche-asis-loop-uml",
@@ -646,15 +646,15 @@
       ],
       "status": "live",
       "image": "../assets/img/uml-psyche-asis-loop.svg",
-      "alt": "«interface» 見たものを、輪のどこへ渡すか、の図。操作は三つ：見るもの・輪のどこへ渡すか・渡すときの条件。五つの見方（初期化する、溶け込む、照らし合わせる、要因に分ける、モデル化する）が、点線と白い三角で、この約束を満たす。",
-      "caption": "見たものを輪のどこへ渡すかを答える約束と、五つの見方（表と章から描いた図）",
+      "alt": "«interface» その時の心の現状は、どうなっているか、の図。操作は五つ：状態・圧・耐性・守りたい穴・守り方。六つのコマ（歌って歩く、橋の前で泣く、投げ出す、夢から覚める、つらいまま走る、友に打ち明ける）が、点線と白い三角で、この約束を満たす。",
+      "caption": "その時の心の現状を答える約束と、六つのコマ（表と章から描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
       "updated": "2026-12-27",
       "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
       "inline": true,
       "from_uml": true,
-      "zoom_title": "五つの見方の渡し方の図"
+      "zoom_title": "六つのコマの図"
     },
     {
       "id": "shape-of-debt-definition",

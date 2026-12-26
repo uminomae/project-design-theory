@@ -677,9 +677,9 @@
 <rect x="1010" y="2413.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#0f766e" stroke-width="1.1"/>
 <text class="uml-link__name" x="1017" y="2426.3" font-size="11.8" fill="#0f172a">プロジェクトのデザインパターン：アダプター</text>
 </a>
-<a class="uml-link" href="psyche-asis-loop.html" aria-label="「心の現状分析手法を、状態の輪につなぐ」のページへ"><title>「心の現状分析手法を、状態の輪につなぐ」のページへ</title>
+<a class="uml-link" href="psyche-asis-loop.html" aria-label="「心の現状は、どう動くのか」のページへ"><title>「心の現状は、どう動くのか」のページへ</title>
 <rect x="1340" y="2434.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1.1"/>
-<text class="uml-link__name" x="1347" y="2447.7" font-size="13" fill="#0f172a">心の現状分析手法を、状態の輪につなぐ</text>
+<text class="uml-link__name" x="1347" y="2447.7" font-size="13" fill="#0f172a">心の現状は、どう動くのか</text>
 </a>
 <path d="M1272,2443.0 C1306,2443.0 1306,2443.0 1340,2443.0" fill="none" stroke="#7c3aed" stroke-width="1.5"/>
 <a class="uml-link" href="state-loop.html" aria-label="「状態の輪とは」のページへ"><title>「状態の輪とは」のページへ</title>

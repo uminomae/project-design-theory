@@ -62,15 +62,19 @@ def melos():
     write("melos", 600, 380, "メロスが通った道", "".join(p))
 
 
-def fork():
-    """揺れたあとの分かれ道に、圧・耐性・守りたい穴の三つが効くこと（ページ psyche-asis-loop）。"""
-    p = [arrow("M250,102 L148,276"), label(176, 176, ["耐えられる"], "end"),
-         arrow("M350,102 L452,276"), label(424, 176, ["耐性を", "超える"]),
-         box(225, 40, "揺れている"), box(60, 280, "抱えている"), box(390, 280, "守っている")]
-    for y, s in ((150, "圧"), (190, "耐性"), (230, "守りたい穴")):
-        p.append(f'<rect x="240" y="{y}" width="120" height="32" rx="16" fill="#ffffff" stroke="{GOLD}" stroke-width="2"/>' + label(300, y + 22, [s], "middle", GOLD))
-    p.append(label(300, 286, ["この三つが効く"], "middle", GOLD))
-    write("fork", 600, 360, "揺れたあとの分かれ道と、そこに効く三つ", "".join(p))
+def case():
+    """一つの事例の動き：箱が、その時の現状。矢印が、次のコマまでに変わったもの（ページ psyche-asis-loop）。"""
+    def frame(x, y, state, *scenes):
+        h = 44 + 26 * len(scenes)
+        return box(x, y, "", 160, h) + "".join(label(x + 80, y + 30 + k * 26, [f'<tspan font-weight="700" fill="{INK}">{c}</tspan>'], "middle") for k, c in enumerate(scenes)) + label(x + 80, y + h - 14, [state], "middle", GOLD)
+    p = [arrow("M182,65 H414"), label(298, 53, ["① 圧がかかる"], "middle"),
+         arrow("M424,120 L362,196"), label(372, 140, ["④ 信じる友が", "支えになる"], "end"),
+         arrow("M476,120 V348"), label(466, 300, ["② 圧が耐性", "を超える"], "end"),
+         arrow("M546,350 V122"), label(556, 230, ["③ 耐性が", "戻る"]),
+         arrow("M240,272 L172,348"), label(188, 290, ["⑤ 守るものが", "変わる"], "end"),
+         frame(20, 30, "回っている", "歌って歩く"), frame(418, 20, "揺れている", "橋の前で泣く", "夢から覚める"), frame(219, 200, "抱えている", "つらいまま走る"),
+         frame(418, 352, "守っている", "投げ出す"), frame(20, 352, "変わっている", "友に打ち明ける")]
+    write("case", 640, 440, "一つの事例の動き", "".join(p))
 
 
 def between():
@@ -103,7 +107,7 @@ def whole():
 if __name__ == "__main__":
     five()
     melos()
-    fork()
+    case()
     between()
     whole()
-    print("concept-state-loop-five・melos・fork・between・whole を書いた")
+    print("concept-state-loop-five・melos・case・between・whole を書いた")
