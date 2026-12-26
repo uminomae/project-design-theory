@@ -35,9 +35,9 @@
 | `ai-kabeuchi.html` | AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る | 1.065 | = | 随時更新中（ベータ版） | ○ | 1.062・12-25（+3） | - | - | 12-14・1.016（+49） |
 | `asis-tobe-loops.html` | プロジェクトデザインフローの作り方 — デザインの方法を、どう作り、いつ見直すか | 1.029 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.029（+1） |
 | `business-words.html` | Love駆動開発：事業の言葉は、どこで誤解されるか | 1.043 | = | 随時更新中（ベータ版） | ○ | 1.039・12-25（+4） | - | - | 12-16・1.010（+33） |
-| `creation-framework-use.html` | 創造の現状分析フレームワーク（やり方） — 物事のいまどこで何が起きているかを、三つの手順で見る | 1.031 | 1.029 | 随時更新中（ベータ版） | ○ | 1.026・12-25（+5） | - | - | 12-22・1.010（+22） |
+| `creation-framework-use.html` | 創造の現状分析フレームワーク（やり方） — 物事のいまどこで何が起きているかを、三つの手順で見る | 1.031 | = | 随時更新中（ベータ版） | ○ | 1.026・12-25（+5） | - | - | 12-22・1.010（+22） |
 | `creation-framework.html` | 創造の現状分析フレームワークとは — 物事が生まれる動きを、五つの語で見る枠 | 1.038 | = | 随時更新中（ベータ版） | ○ | 1.033・12-25（+5） | - | - | 12-22・1.006（+33） |
-| `decision-guide.html` | 意思決定のやり方 — 決める前から決めたあとまでの、六つの動き | 1.006 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.006（+1） |
+| `decision-guide.html` | 意思決定のやり方 — 決める前から決めたあとまでの、六つの動き | 1.008 | 1.006 | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.006（+3） |
 | `ldd-concept.html` | Love駆動開発の定義 — 何を駆動源と見て、何を指す名前か | 1.030 | = | 随時更新中（ベータ版） | ○ | 1.026・12-25（+4） | - | - | 12-21・1.002（+29） |
 | `ldd-creation.html` | Love駆動開発：創造は、どんな形をしているのか | 1.031 | = | 随時更新中（ベータ版） | ○ | 1.027・12-25（+4） | - | - | 12-16・1.008（+23） |
 | `ldd-physics.html` | Love駆動開発：物理と、構造はどこまで似ているか | 1.030 | = | 随時更新中（ベータ版） | ○ | 1.028・12-25（+2） | - | - | 12-16・1.010（+20） |
@@ -119,8 +119,8 @@
 | `emotion-history.html` | 感情とは：感情は、どう言われてきたか | 1.026 | = | 工事中 | × | 1.003・12-12（+23） | - | - | - |
 | `emotion.html` | 感情とは | 1.045 | = | 工事中 | × | 1.012・12-10（+33） | 1.012→1.044・12-21（+1） | - | - |
 | `emotional-contagion.html` | 情動伝染とは | 1.012 | = | 工事中 | × | - | - | - | - |
-| `emotional-processing-mine.html` | 感情処理のプロセス（私の場合） | 1.006 | = | 工事中 | × | - | - | - | - |
-| `emotional-processing.html` | 感情処理とは | 1.077 | = | 工事中 | × | 1.070・12-25（+7） | - | - | - |
+| `emotional-processing-mine.html` | 感情処理のプロセス | 1.010 | 1.006 | 工事中 | × | - | - | - | - |
+| `emotional-processing.html` | 感情処理とは | 1.081 | 1.077 | 工事中 | × | 1.070・12-25（+11） | - | - | - |
 | `empathy-interpersonal.html` | 共感を、人間関係のスキルの四つの段で読む | 1.008 | = | 工事中 | × | - | - | - | - |
 | `empathy.html` | 共感とは | 1.070 | = | 工事中 | × | 1.035・12-14（+35） | - | - | - |
 | `enneagram.html` | エニアグラムとは | 1.047 | = | 工事中 | × | 1.041・12-25（+6） | - | - | - |
@@ -221,7 +221,7 @@
 | `reasoning.html` | 推論とは | 1.056 | = | 工事中 | × | 1.020・12-02（+36） | 1.020→1.050・12-21（+6） | - | - |
 | `rotation-multiplication.html` | 回転の掛け算とは | 1.040 | = | 工事中 | × | 1.007・12-01（+33） | 1.007→1.018・12-14（+22） | - | - |
 | `self-acceptance.html` | 自己受容とは | 1.005 | = | 工事中 | × | - | - | - | - |
-| `self-other-boundary.html` | 自他境界とは | 1.039 | = | 工事中 | × | 1.036・12-25（+3） | - | - | - |
+| `self-other-boundary.html` | 自他境界とは | 1.040 | 1.039 | 工事中 | × | 1.036・12-25（+4） | - | - | - |
 | `self-realization.html` | 自己実現とは | 1.054 | = | 随時更新中（ベータ版） | × | 1.012・12-02（+42） | 1.012→1.049・12-21（+5） | - | 11-28・1.010（+44） |
 | `self-stage-circle.html` | 能動・受動と Falling を、自他と認知の円に置く（試し） | 1.070 | = | 工事中 | × | 1.047・12-14（+23） | - | - | 12-02・1.008（+62） |
 | `shadow.html` | シャドーとは | 1.028 | = | 工事中 | × | - | - | - | - |
@@ -321,8 +321,8 @@
 | ページ | 題 | main | 状態 | 検索 | SEO |
 |---|---|---|---|---|---|
 | `business-words-en.html` | Love-Driven Development: Where are the words of business misunderstood? | = | Updated over time (beta) | ○ | 12-16 |
-| `creation-framework-en.html` | Current State Analysis Framework for Creation: Seeing What Is Taking Shape in Five Words | ≠ | Updated over time (beta) | ○ | 12-26 |
-| `creation-framework-use-en.html` | How to Use the Current State Analysis Framework for Creation: Seeing What Is Happening Now, and Where, in Three Steps | - | Updated over time (beta) | ○ | - |
+| `creation-framework-en.html` | Current State Analysis Framework for Creation: Seeing What Is Taking Shape in Five Words | = | Updated over time (beta) | ○ | 12-26 |
+| `creation-framework-use-en.html` | How to Use the Current State Analysis Framework for Creation: Seeing What Is Happening Now, and Where, in Three Steps | = | Updated over time (beta) | ○ | - |
 | `creative-thinking-en.html` | What Is Creative Thinking? | = | Updated over time (beta) | ○ | 12-14 |
 | `gravity-love-en.html` | Isn't love like gravity? — A center that does not move, where nothing is, that cannot be seen from itself, and yet turns everything | = | Under construction | × | - |
 | `influences-psychology-en.html` | Psychology That Influenced pjdhiro | = | Under construction | × | - |
