@@ -35,8 +35,8 @@
 | `ai-kabeuchi.html` | AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る | 1.065 | = | 随時更新中（ベータ版） | ○ | 1.062・12-25（+3） | - | - | 12-14・1.016（+49） |
 | `asis-tobe-loops.html` | プロジェクトデザインフローの作り方 — デザインの方法を、どう作り、いつ見直すか | 1.029 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.029（+1） |
 | `business-words.html` | Love駆動開発：事業の言葉は、どこで誤解されるか | 1.044 | 1.043 | 随時更新中（ベータ版） | ○ | 1.039・12-25（+5） | - | - | 12-16・1.010（+34） |
-| `creation-framework-use.html` | 創造の現状分析フレームワーク（やり方） — 物事のいまどこで何が起きているかを、三つの手順で見る | 1.034 | 1.032 | 随時更新中（ベータ版） | ○ | 1.026・12-25（+8） | - | - | 12-22・1.010（+25） |
-| `creation-framework.html` | 創造の現状分析フレームワークとは — 物事が生まれる動きを、五つの語で見る枠 | 1.041 | 1.039 | 随時更新中（ベータ版） | ○ | 1.033・12-25（+8） | - | - | 12-22・1.006（+36） |
+| `creation-framework-use.html` | 創造の現状分析フレームワーク（やり方） — 物事のいまどこで何が起きているかを、三つの手順で見る | 1.034 | 1.033 | 随時更新中（ベータ版） | ○ | 1.026・12-25（+8） | - | - | 12-22・1.010（+25） |
+| `creation-framework.html` | 創造の現状分析フレームワークとは — 物事が生まれる動きを、五つの語で見る枠 | 1.041 | 1.040 | 随時更新中（ベータ版） | ○ | 1.033・12-25（+8） | - | - | 12-22・1.006（+36） |
 | `decision-guide.html` | 意思決定のやり方 — 決める前から決めたあとまでの、六つの動き | 1.008 | 1.006 | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.006（+3） |
 | `ldd-concept.html` | Love駆動開発の定義 — 何を駆動源と見て、何を指す名前か | 1.030 | = | 随時更新中（ベータ版） | ○ | 1.026・12-25（+4） | - | - | 12-21・1.002（+29） |
 | `ldd-creation.html` | Love駆動開発：創造は、どんな形をしているのか | 1.031 | = | 随時更新中（ベータ版） | ○ | 1.027・12-25（+4） | - | - | 12-16・1.008（+23） |
@@ -185,7 +185,7 @@
 | `man.html` | 数学の関数を、man の書き方で読む | 1.041 | = | 工事中 | × | 1.009・12-04（+32） | 1.009→1.037・12-21（+4） | - | - |
 | `management-drivers.html` | 経営学の考え方は、どこまで効くか | 1.041 | 1.040 | 工事中 | × | 1.012・12-04（+29） | 1.012→1.036・12-21（+5） | - | - |
 | `material-checklist.html` | 教材としての評価チェックシート | 1.028 | = | 工事中 | × | 1.003・12-04（+25） | 1.003→1.025・12-21（+3） | - | - |
-| `meeting.html` | 会議とは | 1.011 | 1.009 | 工事中 | × | - | - | - | - |
+| `meeting.html` | 会議とは | 1.011 | 1.010 | 工事中 | × | - | - | - | - |
 | `metacognition.html` | メタ認知とは | 1.049 | = | 随時更新中（ベータ版） | × | 1.010・12-03（+39） | 1.010→1.041・12-21（+8） | - | 11-22・1.004（+45） |
 | `method-conditions.html` | プロジェクト手法の適用条件 | 1.036 | = | 工事中 | × | 1.014・12-10（+22） | 1.014→1.035・12-21（+1） | - | - |
 | `method-design.html` | プロジェクトの進め方をデザインする — どの管理手法を採るか | 1.046 | = | 工事中 | × | 1.008・12-10（+38） | 1.008→1.035・12-21（+11） | - | - |
@@ -322,8 +322,8 @@
 | ページ | 題 | main | 状態 | 検索 | SEO |
 |---|---|---|---|---|---|
 | `business-words-en.html` | Love-Driven Development: Where are the words of business misunderstood? | ≠ | Updated over time (beta) | ○ | 12-16 |
-| `creation-framework-en.html` | Current State Analysis Framework for Creation: Seeing What Is Taking Shape in Five Words | ≠ | Updated over time (beta) | ○ | 12-26 |
-| `creation-framework-use-en.html` | How to Use the Current State Analysis Framework for Creation: Seeing What Is Happening Now, and Where, in Three Steps | ≠ | Updated over time (beta) | ○ | 12-26 |
+| `creation-framework-en.html` | Current State Analysis Framework for Creation: Seeing What Is Taking Shape in Five Words | = | Updated over time (beta) | ○ | 12-26 |
+| `creation-framework-use-en.html` | How to Use the Current State Analysis Framework for Creation: Seeing What Is Happening Now, and Where, in Three Steps | = | Updated over time (beta) | ○ | 12-26 |
 | `creative-thinking-en.html` | What Is Creative Thinking? | = | Updated over time (beta) | ○ | 12-14 |
 | `gravity-love-en.html` | Isn't love like gravity? — A center that does not move, where nothing is, that cannot be seen from itself, and yet turns everything | = | Under construction | × | - |
 | `influences-en.html` | Theories and Books That Influenced pjdhiro | - | Under construction | × | - |
