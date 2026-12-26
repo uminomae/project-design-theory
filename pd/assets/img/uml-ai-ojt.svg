@@ -6,14 +6,14 @@
 <text class="uml-link__name" x="40" y="219" font-size="15" fill="#0f172a">愛は、重力に似ていないか</text>
 <path transform="translate(310 194) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="../reader/ldd-love.html" aria-label="「Love駆動開発」のページへ"><title>「Love駆動開発」のページへ</title>
+<a class="uml-link" href="../reader/design-rules.html" aria-label="「プロジェクトデザインの方法のデザイン」のページへ"><title>「プロジェクトデザインの方法のデザイン」のページへ</title>
 <rect x="30" y="244" width="300" height="46" fill="#f8fafc" stroke="#c2410c" stroke-width="1.6"/>
-<text class="uml-link__name" x="40" y="273" font-size="15" fill="#0f172a">Love駆動開発</text>
+<text class="uml-link__name" x="40" y="273" font-size="13" fill="#0f172a">プロジェクトデザインの方法のデザイン</text>
 <path transform="translate(310 248) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <path d="M600,267 C505,267 537,213.0 442,213.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
 <path d="M442,213.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,208.0 L330,213.0 L342,218.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="208.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
-<path d="M600,267 C505,267 537,267.0 442,267.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M600,549 C505,549 537,267.0 442,267.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
 <path d="M442,267.0 H330" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,262.0 L330,267.0 L342,272.0" fill="none" stroke="#c2410c" stroke-width="1.5"/><text x="390.0" y="262.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
 <rect x="600" y="190" width="640" height="391" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="920.0" y="226" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">ファサードパターンのやり方</text>

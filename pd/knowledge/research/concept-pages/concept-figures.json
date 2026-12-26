@@ -2735,46 +2735,6 @@
       "zoom_title": "理解負債への手当てを、操作として描いた図"
     },
     {
-      "id": "ai-ojt-wells",
-      "page": "ai-ojt",
-      "anchor": "1 章「七週間の手前で起きたこと」の依頼の後",
-      "purpose": "まだ何か分からないものを、形の似たものの隣に置くと、見比べる所が三つ見えることを見せる",
-      "prompt": null,
-      "inputs": [
-        "pd/knowledge/research/ai-ojt/figures.json"
-      ],
-      "status": "live",
-      "image": "../assets/img/concept-ai-ojt-wells.svg",
-      "alt": "重力の井戸と、Love と呼びたいものを、同じ形のくぼみとして並べた図。左の中心は太陽で、周りを惑星が回る。右の中心は Love で、周りを人や行為が回る。似ていると見た三つの所は、動かないのに周りを動かす、何もないかのように見える、自分からは見えない。",
-      "caption": "同じ形のくぼみを、二つ並べた。当時の絵は 3D で、これは Claude が簡単に描き直したもの。形が似ていると見ただけで、同じ法則で動くという意味ではない。",
-      "reading": null,
-      "made_with": "pd/scripts/build-ai-ojt-figures.py が figures.json から描く（読み物の組み立ての頭で描き直す）",
-      "updated": "2026-12-27",
-      "stale_when": "figures.json か、1・2 章の本文を直したとき",
-      "inline": true,
-      "zoom_title": "重力の井戸と、Love と呼びたいもの"
-    },
-    {
-      "id": "ai-ojt-words",
-      "page": "ai-ojt",
-      "anchor": "2 章「浮き出てきた言葉」の頭",
-      "purpose": "駆動源を問うページで、心の言葉の割合が増え、構想や思考の割合が下がったことを見せる",
-      "prompt": null,
-      "inputs": [
-        "pd/knowledge/research/ai-ojt/figures.json"
-      ],
-      "status": "live",
-      "image": "../assets/img/concept-ai-ojt-words.svg",
-      "alt": "1 万字あたりの回数が、11 月 7 日から 11 月 11 日でどう動いたか。感情は 2.4 から 11.8、防衛は 2.7 から 6.4、不安は 2.1 から 5.0、プロジェクトは 3.6 から 5.2、信頼は 12.4 から 15.3、安心は 2.7 から 2.6、計画は 3.3 から 3.0、デザインは 2.4 から 1.5、構想は 12.7 から 5.7、思考は 5.8 から 1.9。",
-      "caption": "「Love駆動開発と呼びたいもの」のページでの、1 万字あたりの回数。白い丸が 11 月 7 日、塗った丸が 11 月 11 日。1 割を超えて増えた言葉に、色を付けた。",
-      "reading": null,
-      "made_with": "pd/scripts/build-ai-ojt-figures.py が figures.json から描く（読み物の組み立ての頭で描き直す）",
-      "updated": "2026-12-27",
-      "stale_when": "figures.json か、1・2 章の本文を直したとき",
-      "inline": true,
-      "zoom_title": "ページの中で、割合の増えた言葉"
-    },
-    {
       "id": "ai-ojt-uml",
       "page": "ai-ojt",
       "anchor": "READER-ai-ojt.md の UML の印の近く（ページに開いて置く）",
