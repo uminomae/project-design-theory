@@ -2114,6 +2114,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 心の現状分析手法を、状態の輪につなぐ（アダプタ・下書き・題は仮。2026-12-27）
+        ROOT / "knowledge/research/psyche-asis-loop/READER-psyche-asis-loop.md",
+        ROOT / "scripts/reader-psyche-asis-loop-template.html",
+        ROOT / "reader/psyche-asis-loop.html",
+        "flow",
+    ),
+    (
         # 自己受容とは（標準ライブラリ・工事中）。見かけだけのものと、腹に落ちたものの違いを見る（2026-12-26）
         ROOT / "knowledge/research/self-acceptance/READER-self-acceptance.md",
         ROOT / "scripts/reader-self-acceptance-template.html",

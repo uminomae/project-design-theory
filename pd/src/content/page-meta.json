@@ -558,6 +558,9 @@
   "reader/psyche-asis-en.html": [
    "operations"
   ],
+  "reader/psyche-asis-loop.html": [
+   "interface"
+  ],
   "reader/psyche-asis-summary.html": [
    "operations"
   ],

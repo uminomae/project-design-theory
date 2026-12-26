@@ -203,6 +203,7 @@
     "https://uminomae.github.io/project-design-theory/reader/project-word-misreadings.html",
     "https://uminomae.github.io/project-design-theory/reader/project.html",
     "https://uminomae.github.io/project-design-theory/reader/protected-holes.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
@@ -6819,6 +6820,7 @@
     "https://uminomae.github.io/project-design-theory/reader/project-word-misreadings.html",
     "https://uminomae.github.io/project-design-theory/reader/project.html",
     "https://uminomae.github.io/project-design-theory/reader/protected-holes.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-interpersonal.html",
@@ -7905,6 +7907,36 @@
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
     "https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html"
    ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html",
+   "path": "pd/reader/psyche-asis-loop.html",
+   "title": "心の現状分析手法を、状態の輪につなぐ | Project Design",
+   "lang": "ja",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "concept",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-loop.html"
+   ],
+   "adapts": {
+    "hub": "見たものを、輪のどこへ渡すか",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
+     "https://uminomae.github.io/project-design-theory/reader/state-loop.html"
+    ],
+    "ground": {
+     "kind": "same-object",
+     "note": "一人の心のいまを、心の現状分析手法は何がどのくらいかかっているかから、状態の輪は次にどこへ移りうるかから語っている"
+    }
+   }
   },
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary.html",
@@ -9315,6 +9347,7 @@
     "https://uminomae.github.io/project-design-theory/reader/project-word-misreadings.html",
     "https://uminomae.github.io/project-design-theory/reader/project.html",
     "https://uminomae.github.io/project-design-theory/reader/protected-holes.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
@@ -9676,6 +9709,7 @@
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html",
     "https://uminomae.github.io/project-design-theory/reader/project-word-misreadings.html",
     "https://uminomae.github.io/project-design-theory/reader/protected-holes.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-interpersonal.html",
@@ -9882,7 +9916,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.003",
+   "version": "1.004",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -9903,6 +9937,7 @@
     "https://uminomae.github.io/project-design-theory/reader/meeting.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/nonaka-complement.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html",
     "https://uminomae.github.io/project-design-theory/reader/society-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/survival-trust-signals.html",

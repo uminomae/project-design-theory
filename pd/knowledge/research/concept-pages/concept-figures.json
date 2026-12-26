@@ -616,6 +616,47 @@
       "zoom_title": "二人の状態が、互いを動かす"
     },
     {
+      "id": "psyche-asis-loop-fork",
+      "page": "psyche-asis-loop",
+      "anchor": "章「分かれ道で、二つがつながる」",
+      "purpose": "揺れたあと、抱えるか守るかの分かれ道に、圧・耐性・守りたい穴の三つが効くこと",
+      "prompt": "形・字・色は pd/scripts/build-state-loop-svg.py が持つ。良し悪しを感じさせる色分けをしない。",
+      "inputs": [
+        "READER-psyche-asis-loop.md"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-state-loop-fork.svg",
+      "alt": "分かれ道の図。「揺れている」から、耐えられると「抱えている」へ、耐性を超えると「守っている」へ道が分かれる。分かれ道の間に、圧・耐性・守りたい穴の三つを置き、この三つが効く、と添える。",
+      "caption": "揺れたあとの分かれ道と、そこに効く三つ",
+      "reading": null,
+      "made_with": "pd/scripts/build-state-loop-svg.py",
+      "updated": "2026-12-27",
+      "stale_when": "分かれ道の条件を直したとき",
+      "inline": true,
+      "zoom_title": "揺れたあとの分かれ道"
+    },
+    {
+      "id": "psyche-asis-loop-uml",
+      "page": "psyche-asis-loop",
+      "anchor": "READER-psyche-asis-loop.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-psyche-asis-loop.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-psyche-asis-loop.svg",
+      "alt": "«interface» 見たものを、輪のどこへ渡すか、の図。操作は三つ：見るもの・輪のどこへ渡すか・渡すときの条件。五つの見方（初期化する、溶け込む、照らし合わせる、要因に分ける、モデル化する）が、点線と白い三角で、この約束を満たす。",
+      "caption": "見たものを輪のどこへ渡すかを答える約束と、五つの見方（表と章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-27",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "五つの見方の渡し方の図"
+    },
+    {
       "id": "shape-of-debt-definition",
       "page": "shape-of-debt",
       "anchor": "READER-shape-of-debt.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",

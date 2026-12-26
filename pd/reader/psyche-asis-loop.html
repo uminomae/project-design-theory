@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/psyche-asis-loop.html を直接編集しないでください。
+  正本:   knowledge/research/psyche-asis-loop/READER-psyche-asis-loop.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「心の現状分析手法を、状態の輪につなぐ」のページです。心の現状分析手法（pjdhiro のやり方）で見たものを、状態の輪につなぐアダプタのページ（工事中）。揺れたあと、抱えていられるか守りに向かうかの分かれ道に、圧・耐性・守りたい穴の三つを渡す。『走れメロス』の二つの時点で試し、合わない所も書く。つなぎ方は Claude の案で、人を判定するためのものではない。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="adapter">
+    <meta name="pd-dita-type" content="concept">
+    <meta name="pd-dita-note" content="読む：五つの見方を、状態の輪のどこへ渡すかを並べる説明。使う手順は短い一章だけ">
+    <meta name="pd-adapts-hub" content="見たものを、輪のどこへ渡すか">
+    <meta name="pd-adapts-members" content="reader/psyche-asis.html | reader/state-loop.html">
+    <meta name="pd-adapts-ground" content="same-object | 一人の心のいまを、心の現状分析手法は何がどのくらいかかっているかから、状態の輪は次にどこへ移りうるかから語っている">
+    <title>心の現状分析手法を、状態の輪につなぐ | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="心の現状分析手法（pjdhiro のやり方）で見たものを、状態の輪につなぐアダプタのページ（工事中）。揺れたあと、抱えていられるか守りに向かうかの分かれ道に、圧・耐性・守りたい穴の三つを渡す。『走れメロス』の二つの時点で試し、合わない所も書く。つなぎ方は Claude の案で、人を判定するためのものではない。">
+    <meta property="og:title" content="心の現状分析手法を、状態の輪につなぐ">
+    <meta property="og:description" content="心の現状分析手法（pjdhiro のやり方）で見たものを、状態の輪につなぐアダプタのページ（工事中）。揺れたあと、抱えていられるか守りに向かうかの分かれ道に、圧・耐性・守りたい穴の三つを渡す。『走れメロス』の二つの時点で試し、合わない所も書く。つなぎ方は Claude の案で、人を判定するためのものではない。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="心の現状分析手法を、状態の輪につなぐ">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-27">
+    <meta property="article:modified_time" content="2026-12-27">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "心の現状分析手法を、状態の輪につなぐ",
+          "description": "心の現状分析手法（pjdhiro のやり方）で見たものを、状態の輪につなぐアダプタのページ（工事中）。揺れたあと、抱えていられるか守りに向かうかの分かれ道に、圧・耐性・守りたい穴の三つを渡す。『走れメロス』の二つの時点で試し、合わない所も書く。つなぎ方は Claude の案で、人を判定するためのものではない。",
+          "keywords": "心の現状分析手法, 状態の輪, 状態遷移, 圧, 耐性, 心理的防衛, アダプタ, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-27",
+          "dateModified": "2026-12-27",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "心の現状分析手法"}, {"@type": "Thing", "name": "状態の輪"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「心の現状分析手法を、状態の輪につなぐ」のページです。心の現状分析手法（pjdhiro のやり方）で見たものを、状態の輪につなぐアダプタのページ（工事中）。揺れたあと、抱えていられるか守りに向かうかの分かれ道に、圧・耐性・守りたい穴の三つを渡す。『走れメロス』の二つの時点で試し、合わない所も書く。つなぎ方は Claude の案で、人を判定するためのものではない。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2026-12-27<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/psyche-asis-loop/READER-psyche-asis-loop.md">GitHub の原稿</a><br>
+                注記：題とつなぎ方は、まだ仮です。
+            </div>
+            <header class="reader-hero">
+                <h1>心の現状分析手法を、状態の輪につなぐ <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">いま何がかかっているかから、次にどこへ移りうるかを見る</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="pal-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が、心の現状分析手法で見たものを、状態の輪につなぐ案を書いています。</p>
+<p>問い：心のいまを見たあと、次にどう動きうるかを、どう見ればよいのでしょうか。</p>
+<p>今のところの答え：手法で見た圧・耐性・守りたい穴を、輪の分かれ道に渡します。時を置いて二度見ると、何が変わって動いたのかの候補が見えます。</p>
+<p>骨格：分かれ道の図を見てから、五つの見方を一つずつ輪に渡し、『走れメロス』の二つの時点で試します。</p>
+</div>
+
+<p>つなぐ二つのページは、次のとおりです。</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="psyche-asis.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（私の場合）</span><span class="reader-linkcard__sub">人や自分の心のいまを、五つの見方で見る、pjdhiro のやり方</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="state-loop.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">状態の輪とは（工事中）</span><span class="reader-linkcard__sub">回る・揺れる・守る・抱える・変わる、の五つの状態を行き来する輪</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-loop.html</span></span>
+</a>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>相手がいま、強い圧を受けていると分かったとします。では、その人は次に閉じるのでしょうか。持ちこたえるのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>二つのページは、同じ一人の心を、違う所から見ています。</p>
+<p>心の現状分析手法は、いま何が、どのくらいかかっているかを見ます。状態の輪は、いまどのあたりにいて、次にどこへ移りうるかを見ます。</p>
+<p>手法で見たものを輪に渡すと、移りうる道のうち、どちらへ寄っていそうかを推測できます。言い当てることはできません。</p>
+</div>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="分かれ道で二つがつながる" open><summary><h2 class="sec-h2">分かれ道で、二つがつながる</h2></summary><div class="secbody">
+
+
+<p>状態の輪では、揺れたあとに道が分かれます。支えがあれば抱えていられ、足りなければ守りに向かいます。ただ、「支え」の中身は、大まかにしか書かれていません。</p>
+<p>心の現状分析手法には、その中身に当たるものがあります。<a href="psyche-asis.html#pa-load">要因に分ける章</a>は、圧が耐性を超えていれば、言葉の受け取り方が防衛の側へ寄るかもしれない、と書いています。</p>
+<figure class="glow-card reader-figure concept-figure" id="fig-psyche-asis-loop-fork" data-zoom data-zoom-title="揺れたあとの分かれ道">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="揺れたあとの分かれ道と、そこに効く三つ" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif"><defs><marker id="sl-fork-334155" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs><path d="M250,102 L148,276" fill="none" stroke="#334155" stroke-width="2.6" marker-end="url(#sl-fork-334155)"/><text x="176" y="176" text-anchor="end" font-size="17" fill="#334155">耐えられる</text><path d="M350,102 L452,276" fill="none" stroke="#334155" stroke-width="2.6" marker-end="url(#sl-fork-334155)"/><text x="424" y="176" text-anchor="start" font-size="17" fill="#334155">耐性を</text><text x="424" y="196" text-anchor="start" font-size="17" fill="#334155">超える</text><rect x="225" y="40" width="150" height="60" rx="14" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><text x="300" y="77" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">揺れている</text><rect x="60" y="280" width="150" height="60" rx="14" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><text x="135" y="317" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">抱えている</text><rect x="390" y="280" width="150" height="60" rx="14" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><text x="465" y="317" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">守っている</text><rect x="240" y="150" width="120" height="32" rx="16" fill="#ffffff" stroke="#8a7040" stroke-width="2"/><text x="300" y="172" text-anchor="middle" font-size="17" fill="#8a7040">圧</text><rect x="240" y="190" width="120" height="32" rx="16" fill="#ffffff" stroke="#8a7040" stroke-width="2"/><text x="300" y="212" text-anchor="middle" font-size="17" fill="#8a7040">耐性</text><rect x="240" y="230" width="120" height="32" rx="16" fill="#ffffff" stroke="#8a7040" stroke-width="2"/><text x="300" y="252" text-anchor="middle" font-size="17" fill="#8a7040">守りたい穴</text><text x="300" y="286" text-anchor="middle" font-size="17" fill="#8a7040">この三つが効く</text></svg>
+<figcaption>揺れたあとの分かれ道と、そこに効く三つ</figcaption>
+</figure>
+
+<ul>
+<li><strong>圧</strong>：環境から、心にかかる負荷です。</li>
+<li><strong>耐性</strong>：体力や、自分と人の境、回復の機会などが重なったものです。</li>
+<li><strong>守りたい穴</strong>：心が無意識に守ろうとする、弱いところです。</li>
+</ul>
+<p>「支えが足りない」と一言で済ませていた所を、この三つに分けて見ます。すると、働きかけ方も三つに分かれます。圧を下げる、耐性が戻るのを待つ、穴に触れない言い方にする、の三つです。</p>
+</div></details><details class="sec" id="五つの見方を輪に渡す" open><summary><h2 class="sec-h2">五つの見方を、輪に渡す</h2></summary><div class="secbody">
+
+
+<p>次の表は、手法の五つの見方を、輪のどこへ渡すかを並べたものです。渡し方は Claude の案です。</p>
+<p><a id="pal-terms"></a></p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>見方</th>
+<th>見るもの</th>
+<th>輪のどこへ渡すか</th>
+<th>渡すときの条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="見方">初期化する</td>
+<td data-label="見るもの">見る側の、いつもの落ち着きからのずれ</td>
+<td data-label="輪のどこへ渡すか">見る側の、いまの状態</td>
+<td data-label="渡すときの条件">自分も輪の中にいると見る</td>
+</tr>
+<tr>
+<td data-label="見方">溶け込む</td>
+<td data-label="見るもの">相手の感じと、自分の感じ</td>
+<td data-label="輪のどこへ渡すか">揺れが、人から人へ移る線</td>
+<td data-label="渡すときの条件">相手の心を見るときだけ使う</td>
+</tr>
+<tr>
+<td data-label="見方">照らし合わせる</td>
+<td data-label="見るもの">守りたい穴の種類と、囚われの強さ</td>
+<td data-label="輪のどこへ渡すか">何が脅威に見えるか</td>
+<td data-label="渡すときの条件">手がかりにとどめ、型で決めない</td>
+</tr>
+<tr>
+<td data-label="見方">要因に分ける</td>
+<td data-label="見るもの">穴・圧・耐性</td>
+<td data-label="輪のどこへ渡すか">揺れたあとの分かれ道</td>
+<td data-label="渡すときの条件">推測は、推測と書く</td>
+</tr>
+<tr>
+<td data-label="見方">モデル化する</td>
+<td data-label="見るもの">防衛か制御か、自分と人のどちらへ向くか</td>
+<td data-label="輪のどこへ渡すか">分かれ道の行き先と、守りの向き</td>
+<td data-label="渡すときの条件">制御を、抱えることと同じと見ない</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details id="fig-psyche-asis-loop-uml-props" data-peek hidden><summary>五つの見方の渡し方の図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（«interface» と、それを満たす Realization）</li>
+<li>ページの種類（ナレッジタイプ）：アダプタ（adapter）</li>
+<li>約束（«interface»）の名：「見たものを、輪のどこへ渡すか」</li>
+<li>操作：「見るもの」「輪のどこへ渡すか」「渡すときの条件」</li>
+<li>約束を満たすもの：「初期化する」「溶け込む」「照らし合わせる」「要因に分ける」「モデル化する」</li>
+<li>読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>五つの見方の渡し方の図</b> <a class="info-i" href="#fig-psyche-asis-loop-uml-props" aria-label="五つの見方の渡し方の図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-psyche-asis-loop-uml" data-zoom data-zoom-title="五つの見方の渡し方の図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 554" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» 見たものを、輪のどこへ渡すか、の図。操作は三つ：見るもの・輪のどこへ渡すか・渡すときの条件。五つの見方（初期化する、溶け込む、照らし合わせる、要因に分ける、モデル化する）が、点線と白い三角で、この約束を満たす。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<a class="uml-link" href="#五つの見方を輪に渡す" aria-label="約束「見たものを、輪のどこへ渡すか」の章へ"><title>約束「見たものを、輪のどこへ渡すか」の章へ</title>
+<rect x="380" y="20" width="440" height="184" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
+<text class="uml-link__name" x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">見たものを、輪のどこへ渡すか</text>
+<line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
+<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">見るもの()</text>
+<text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">輪のどこへ渡すか()</text>
+<text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">渡すときの条件()</text>
+</a>
+<path d="M600.0,220 L600.0,462.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<path d="M540.0,302.0 L600.0,302.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#初期化する" aria-label="「初期化する」の章へ"><title>「初期化する」の章へ</title>
+<rect x="220.0" y="274" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="380.0" y="309" font-size="18" text-anchor="middle" fill="#0f172a">初期化する</text>
+</a>
+<path d="M660.0,302.0 L600.0,302.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#溶け込む" aria-label="「溶け込む」の章へ"><title>「溶け込む」の章へ</title>
+<rect x="660.0" y="274" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="820.0" y="309" font-size="18" text-anchor="middle" fill="#0f172a">溶け込む</text>
+</a>
+<path d="M540.0,382.0 L600.0,382.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#照らし合わせる" aria-label="「照らし合わせる」の章へ"><title>「照らし合わせる」の章へ</title>
+<rect x="220.0" y="354" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="380.0" y="389" font-size="18" text-anchor="middle" fill="#0f172a">照らし合わせる</text>
+</a>
+<path d="M660.0,382.0 L600.0,382.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#要因に分ける" aria-label="「要因に分ける」の章へ"><title>「要因に分ける」の章へ</title>
+<rect x="660.0" y="354" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="820.0" y="389" font-size="18" text-anchor="middle" fill="#0f172a">要因に分ける</text>
+</a>
+<path d="M540.0,462.0 L600.0,462.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#モデル化する" aria-label="「モデル化する」の章へ"><title>「モデル化する」の章へ</title>
+<rect x="220.0" y="434" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="380.0" y="469" font-size="18" text-anchor="middle" fill="#0f172a">モデル化する</text>
+</a>
+<path d="M590.0,220 L600.0,204 L610.0,220 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="600.0" y="534" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、それぞれの見方の章</text>
+</svg>
+<figcaption>見たものを輪のどこへ渡すかを答える約束と、五つの見方（表と章から描いた図）</figcaption>
+</figure>
+
+<p>五つの見方は重ねて使うもので、輪の矢印の順とは対応していません。</p>
+<h3 id="初期化する">初期化する</h3>
+<p>見る前に、自分の心を静めます。輪で言えば、見る側がいまどの状態にいるかを先に見ることです。</p>
+<p>自分が守っている状態で相手を見ると、相手のふるまいが責めや脅しに見えるかもしれません。その見立てを輪に渡しても、写るのは自分の守りのほうです。</p>
+<h3 id="溶け込む">溶け込む</h3>
+<p>相手の感じが、自分の側にも湧くことがあります。輪の「揺れが移る」線に当たります。</p>
+<p>移った揺れを抱えていられれば、相手の支えになります。守りに回れば、相手への圧になります。見る人は図の外から眺めているのでなく、相手にとっての場の一部です。</p>
+<h3 id="照らし合わせる">照らし合わせる</h3>
+<p>どの穴を強く守るかで、同じ出来事が脅威に見えるかどうかが変わります。輪では、年の単位でゆっくり動く「遅い層」に渡します。</p>
+<p>一度見た型は、すぐには変わりません。日ごとに動くのは、囚われの強さのほうです。</p>
+<h3 id="要因に分ける">要因に分ける</h3>
+<p>前の章の図の所です。穴と耐性は内側に、圧は外側にあります。分けておくと、その人の弱さだけを理由にせずに済みます。</p>
+<h3 id="モデル化する">モデル化する</h3>
+<p>防衛に寄れば、輪では守っている状態に向かいます。守りには向きもあります。自分を責めるか、人を責めるかです。これは状態を増やさず、守っている状態の中の違いとして見ます。</p>
+<p>健全な制御が輪のどこに当たるかは、まだ決めていません。下の「合わない所」に書きます。</p>
+</div></details><details class="sec" id="メロスで二度見る" open><summary><h2 class="sec-h2">メロスで、二度見る</h2></summary><div class="secbody">
+
+
+<p>手法が見るのは、ある時の心です。時を置いてもう一度見ると、何が変わったかを比べられます。</p>
+<p>太宰治『走れメロス』の、峠の下で倒れた所と、湧き水を飲んだあとで試します。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>見るもの</th>
+<th>倒れた所</th>
+<th>水を飲んだあと</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="見るもの">守りたい穴</td>
+<td data-label="倒れた所">裏切り者と見られること</td>
+<td data-label="水を飲んだあと">同じ</td>
+</tr>
+<tr>
+<td data-label="見るもの">圧</td>
+<td data-label="倒れた所">日没が迫り、友の命がかかっている</td>
+<td data-label="水を飲んだあと">かかっているものは同じ。残りの時間は減っている</td>
+</tr>
+<tr>
+<td data-label="見るもの">耐性</td>
+<td data-label="倒れた所">疲れ切って、動けない</td>
+<td data-label="水を飲んだあと">眠りと水で、体が戻りはじめる</td>
+</tr>
+<tr>
+<td data-label="見るもの">行き先</td>
+<td data-label="倒れた所">投げ出す。精一杯やった、と言い訳を並べる</td>
+<td data-label="水を飲んだあと">待っている人がいる、と思って走り出す</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>外からかかっている圧は、減っていません。変わったのは耐性のほう、と読めます。体が戻り、それと一緒に希望が生まれた、と書かれています。行き先が変わったわけの候補が、一つ見えます。</p>
+<p>別の読みも残ります。日没までにはまだ間がある、と本人は思っています。圧が減ったのでなく、同じ圧が軽く見えるようになったのかもしれません。</p>
+<p>行き先も、一つには決まりません。走り出したメロスは、さっきの弱音を、悪い夢だから忘れてしまえ、と自分に言い聞かせます。揺れを抱えているとも、見ないように守っているとも読めます。だから、状態の候補は二つ以上置きます。</p>
+<p>当てはめは Claude の読みで、作者がそう書いているわけではありません。</p>
+</div></details><details class="sec" id="自分の場面で使うとき" open><summary><h2 class="sec-h2">自分の場面で使うとき</h2></summary><div class="secbody">
+
+
+<ol type="1">
+<li>自分がいま、どの状態で見ているかを先に見ます。</li>
+<li>圧・耐性・守りたい穴を、一行ずつ書きます。分からない所は空けておきます。</li>
+<li>いまの状態の候補を、二つ以上挙げます。</li>
+<li>時を置いて、もう一度書きます。変わった行が、動いたわけの候補です。</li>
+</ol>
+<p>人を判定するためには使いません。書いたものは推測で、外から見て状態は決められません。</p>
+</div></details><details class="sec" id="合わない所" open><summary><h2 class="sec-h2">合わない所</h2></summary><div class="secbody">
+
+
+<ul>
+<li><strong>健全な制御：</strong> 手法は、その場で処理を閉じて、溜めないこととしています。輪の「抱えている」は、答えにせず持っていることです。同じものではありません。制御は、抱えている所から変わっている所への動きに近いのかもしれません。</li>
+<li><strong>自分と人：</strong> 手法は、守りがどちらへ向くかを一つの軸にしています。輪の五つの状態には、向きがありません。</li>
+<li><strong>楽しい動き：</strong> 好奇心に引かれて揺れに行く道が、輪にはあります。手法の圧・耐性・穴は、守る側を見る言葉なので、この道を受け取る所がまだありません。</li>
+</ul>
+</div></details><details class="sec" id="保持論点"><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+<ul>
+<li>健全な制御は、輪のどこに当たるのでしょうか。</li>
+<li>二度めは、どのくらい時を置いて見ればよいのでしょうか。</li>
+<li>見る人が相手に与えている圧を、見る人自身はどう気づけるのでしょうか。</li>
+</ul>
+</div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+
+
+<p>このページの文責は Claude です。五つの見方は pjdhiro のやり方で、状態の輪と、二つのつなぎ方は、Claude がまとめた案です（2026-12-27）。</p>
+</div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+<ul>
+<li>太宰治「走れメロス」（<a href="https://www.aozora.gr.jp/cards/000035/files/1567_14913.html">青空文庫</a>。底本は『太宰治全集3』ちくま文庫、1988 年）</li>
+</ul>
+<p>手法と輪が引いている論の原典は、それぞれのページの出典にあります。</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="psyche-asis.html">心の現状分析手法</a> ・
+                <a href="state-loop.html">状態の輪とは</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
