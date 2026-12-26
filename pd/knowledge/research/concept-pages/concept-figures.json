@@ -4090,7 +4090,7 @@
       "status": "live",
       "image": "../assets/img/uml-emotional-processing-mine.svg",
       "alt": "感情が湧いた人と、感情処理の六つの操作（心をそろえる・湧いたものに気づく・指さして、分ける・価値を感じ取る・受け容れて、消化する・渡す）と、関係するやり方・概念のページの図。",
-      "caption": "六つの段と、関係するやり方・概念のページ（章から描いた図）",
+      "caption": "三つの枠と六つの段、関係するやり方・概念のページ（章から描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_practice_marks.py（正本 md の印と、章「手順」の番号の節から作る）",
       "updated": "2026-12-23",
