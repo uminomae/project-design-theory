@@ -12,7 +12,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="creation-framework-use.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">創造の現状分析フレームワーク（やり方）</span><span class="reader-linkcard__sub">スケールを決め、五つの語に当てはめ、気づきを置く。三つの手順と、会議で二つの案がぶつかる一例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/creation-framework-use.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">創造の現状分析フレームワーク（やり方）</span><span class="reader-linkcard__sub">スケールを決め、五つの語に当てはめ、気づきを置く。三つの手順と、『ロミオとジュリエット』でたどる一例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/creation-framework-use.html</span></span>
 </a>
 </div>
 

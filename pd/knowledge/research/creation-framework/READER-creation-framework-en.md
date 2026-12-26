@@ -18,7 +18,7 @@ If you were looking for how to use the framework on something in front of you, t
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="creation-framework-use-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">How to Use the Current State Analysis Framework for Creation</span><span class="reader-linkcard__sub">Set the scale, map what you see to the five words, and set down the insight. Three steps, with an example of two proposals colliding in a meeting.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/creation-framework-use-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">How to Use the Current State Analysis Framework for Creation</span><span class="reader-linkcard__sub">Set the scale, map what you see to the five words, and set down the insight. Three steps, with <i>Romeo and Juliet</i> as an example.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/creation-framework-use-en.html</span></span>
 </a>
 </div>
 

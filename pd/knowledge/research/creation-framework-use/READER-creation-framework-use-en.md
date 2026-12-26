@@ -10,7 +10,7 @@ date: 2026-12-26
 <p>On this page, Claude sums up the way pjdhiro, the author of this site, sees things, and sets out how to look at what is in front of you with the <a href="creation-framework-en.html">Current State Analysis Framework for Creation</a>.</p>
 <p>Question: How can you look at what is in front of you with five words: field, wave, edge, vortex and bundle?</p>
 <p>Answer for now: First set the scale of time and space. Within that range, map what you see to the definitions of the five words. Then take the insight that arises, and set it down as the next question.</p>
-<p>Outline: The page starts with why you would do this, goes through three steps in order (set the scale, map what you see to the five words, set down the insight), follows them through one example of a meeting, and ends with how the method might be read at each developmental stage.</p>
+<p>Outline: The page starts with why you would do this, goes through three steps in order (set the scale, map what you see to the five words, set down the insight), follows them through one example, <i>Romeo and Juliet</i>, and ends with how the method might be read at each developmental stage.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -77,7 +77,7 @@ Ask yourself these two questions.
 
 The view that insight is a vortex opens from <a href="creation-framework-en.html#cf-five-stages" data-import="creation-framework-en.html#cf-five-stages-doc" data-import-title="Insight as a vortex">the section on the page that defines the framework</a>.
 
-## Example: two proposals collide in a meeting
+## Example: *Romeo and Juliet*, seen in the five words
 
 <!--OPEN-->
 
@@ -85,18 +85,18 @@ The view that insight is a vortex opens from <a href="creation-framework-en.html
 
 ### One example, step by step
 
-<a id="cfu-walk"></a>This follows steps 1 to 3 with one thing: a regular meeting of a team of five. Claude made up this example. It is not a record of an actual event.
+<a id="cfu-walk"></a>This follows steps 1 to 3 with one story: Shakespeare's play *Romeo and Juliet*. The son and the daughter of two feuding houses fall in love. Love across two sides at war is a plot found in other stories too. The musical *West Side Story*, for example, is based on this play and moves it to New York in the 1950s. It was Claude who applied the five words.
 
 #### 1. Set the scale
 
 <div class="tablefit cols-2 ks-stack">
 
-| What to set | In this meeting |
+| What to set | In this story |
 |---|---|
-| Who looks, and when | One of the participants looks back over the minutes and the plan, after the meeting and before the next regular one |
-| Time | From one meeting (one hour) until just before the next regular meeting begins |
-| Space | The team of five |
-| What goes into a separate range | What is happening in each person's heart is at a narrower scale, so it is not mixed into this range. The company's plan for the year is at a wider scale, so it is also a separate range. |
+| Who looks, and when | Someone who has read the play to the end goes back over the text |
+| Time | From the beginning of the play to its end |
+| Space | The two feuding houses in the city of Verona, the Montagues and the Capulets |
+| What goes into a separate range | What happens between Romeo and Juliet themselves is at a narrower scale, so it is not mixed into this range. |
 
 </div>
 
@@ -104,27 +104,37 @@ The view that insight is a vortex opens from <a href="creation-framework-en.html
 
 <div class="tablefit cols-2 ks-stack">
 
-| Word | In this meeting |
+| Word | In this story |
 |---|---|
-| Field | The usual regular meeting. It runs in the set way, and no one raises a question. |
-| Wave | One person voices a sense that something is off: “If we go on this way, won't we miss the deadline?” People divide into those who think the team will make it and those who think it will not. |
-| Edge | They come to agree that the deadline is at risk, but two proposals collide over how to deal with it. One adds people to go faster. The other narrows the scope of what is made. |
-| Vortex | One proposal comes into view: narrow the scope to the features needed by the deadline, and add people only for finishing those features. Adding people and narrowing the scope remain distinguishable, and have become one proposal. |
-| Bundle | Not known yet. That proposal was written into the next plan. Whether it becomes the premise of the next regular meeting (the next field), and whether it and other vortices affect one another, cannot be seen within this range, so it is not called a bundle here. |
-| What does not fit | One person said nothing throughout the meeting. Which stage that silence belongs to cannot be decided from the minutes. It is left as not fitting. |
+| Field | The two houses are at odds out of an “ancient grudge” (Prologue). That the feud goes on is the usual state of this city. |
+| Wave | The two meet at a feast and fall in love. When Juliet learns that he is the son of the enemy house, she says, “My only love sprung from my only hate!” (1.5). Where there was only hate, something different rises. |
+| Edge | Love and the grudge collide. The two marry in secret, but soon after, Mercutio and Tybalt, a Capulet kinsman, die in a street fight, and Romeo is banished from the city (2.6, 3.1). |
+| Vortex | After the two are dead, Capulet calls Montague brother and asks for his hand (5.3). The two houses remain two, and join hands. |
+| Bundle | Not known yet. The play ends as each father promises a golden statue of the other's child. Whether the peace lasts and becomes the usual state of the city (the next field) cannot be seen within this range. |
+| What does not fit | Mercutio, who belongs to neither house, dies in the fighting. Which stage his words “A plague o' both your houses” belong to cannot be decided. They are left as not fitting. |
 
 </div>
+
+**What you see when you follow it in time.** If you look only at the last scene, you see two deaths and a reconciliation. If you follow the story in time, you see that a marriage joining the two houses had taken place well before the reconciliation. The parents did not know of it until the two were dead.
+
+**What you see when you change the scale.** If you look only at what is between the two lovers, the vortex is their marriage, in which the friar says that holy church will “incorporate two in one” (2.6). But the two die, and that form does not remain. At the scale of the two houses, the marriage is an event within the edge, and the vortex is the reconciliation. If you look without setting the scale, these two vortices get mixed.
 
 #### 3. Set down the insight
 
 <div class="tablefit cols-2 ks-stack">
 
-| What to set down | In this meeting |
+| What to set down | In this story |
 |---|---|
-| Insight | In the minutes, after the sense that something was off was voiced, two proposals appeared, and a new proposal arose. The first difference that can be traced in the minutes is this remark. |
-| The next fluctuation | The insight becomes the next question: at the next regular meeting, where does the first difference appear, and how do the others take it when it is voiced? When you look at the next meeting, you take that meeting as a new range, and look with this question in mind. |
+| Insight | Something that joined the two houses had already come into being in the middle of the feud. The parents of the feuding houses did not see it. |
+| The next fluctuation | The insight becomes the next question: in the conflict you are looking at now, what already joins the two sides but has not been seen yet? When you look at something in front of you, you take it as a new range, and look with this question in mind. |
 
 </div>
+
+<details><summary>Source</summary>
+
+William Shakespeare, *Romeo and Juliet* ([Project Gutenberg edition](https://www.gutenberg.org/ebooks/1513)): the Prologue and scenes 1.5, 2.6, 3.1 and 5.3.
+
+</details>
 
 ## How this method might be read, depending on the reader's stage of development
 
@@ -171,7 +181,7 @@ When you paste an instruction into an AI project's instruction field (system pro
 
 #### Keep the origins of the examples apart
 
-- Claude made up the meeting example. It is not a record of an actual event
+- In the *Romeo and Juliet* example, Claude applied the five words to the plot of the play. It is not an established interpretation of the play, nor proof of the hypothesis of five stages
 - The analogies from various fields are on the page that defines the framework. In them, Claude applied the five stages to what the original sources describe. They only say that the structures look similar, not that the same law is at work
 
 #### Do not fold the readings by stage into one
@@ -184,4 +194,4 @@ When you paste an instruction into an AI project's instruction field (system pro
 
 <!--OPEN-->
 
-The definitions of the five words and what to check when applying them are kept on the page “[Current State Analysis Framework for Creation](creation-framework-en.html)”, and this page calls them up in a small window. The check questions in step 2 are those definitions put into the form of questions. Claude made the order of the chapters and the meeting example.
+The definitions of the five words and what to check when applying them are kept on the page “[Current State Analysis Framework for Creation](creation-framework-en.html)”, and this page calls them up in a small window. The check questions in step 2 are those definitions put into the form of questions. Claude made the order of the chapters and applied the five words to *Romeo and Juliet*.
