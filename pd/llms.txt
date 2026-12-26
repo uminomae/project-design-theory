@@ -133,7 +133,7 @@ Public explainer pages, written to be uniquely readable by LLMs without external
 
 ### 人間関係のスキルとは
 - URL: https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html
-- One-line: What have interpersonal skills (the abilities needed to get along and engage with people) been called, and why do they matter? A concept page that sets other names (social intelligence, emotional intelligence, relationship skills) beside the broader soft skills and non-cognitive skills, reads words and information as reaching others through a path of relationship and feeling, where whether they arrived is judged by the other person and the setting, and provisionally defines interpersonal skills as the abilities that work at the four stages of that path (the relationship frames the content; the receiver reads it; the other and the setting judge it; trust arises).
+- One-line: What have interpersonal skills (the abilities needed to get along and engage with people) been called, and why do they matter? A concept page that sets other names (social intelligence, emotional intelligence, relationship skills) beside the broader soft skills and non-cognitive skills, provisionally defines interpersonal skills as the abilities that let words and information reach others through a path of relationship and feeling and be received as appropriate and trustworthy (four stages: the relationship frames the content; the receiver reads it; the other person judges it within the setting; trust arises).
 - Status: updated over time (beta). Written by Claude; pjdhiro's views are quoted and marked.
 
 ### 心理的安全性とは
