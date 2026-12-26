@@ -48,6 +48,7 @@ page	creative-thinking-en	-	reader/creative-thinking-en.html	英語版（区分�
 page	creation-framework	-	reader/creation-framework.html	創造の五段階を現状分析に使う枠の定義（主に扱う小区分は置かない）
 page	creation-framework-en	-	reader/creation-framework-en.html	英語版
 page	creation-framework-use	-	reader/creation-framework-use.html	やり方のページ（主に扱う小区分は置かない）
+page	creation-framework-use-en	-	reader/creation-framework-use-en.html	英語版
 page	hypothesis-thinking	01010 01080	reader/hypothesis-thinking.html	仮説思考とは（ヒューウェル・パース・デューイ・アブダクションと仮説演繹法の言い方、駆動源）
 page	darwin-historical-sketch-ja	45020 01080	translations/darwin-historical-sketch-ja.html	対訳
 page	darwin-wallace-1858-ja	45020 01080	translations/darwin-wallace-1858-ja.html	対訳
@@ -73,9 +74,11 @@ page	hamilton-philosophy-of-the-unconditioned-ja	01010 01040	translations/hamilt
 page	helmholtz-erhaltung-der-kraft-ja	01080 13010	translations/helmholtz-erhaltung-der-kraft-ja.html	対訳・力の保存
 page	herapath-mathematical-physics-ja	01080 13010	translations/herapath-mathematical-physics-ja.html	対訳・気体の運動論
 page	herschel-quetelet-probabilities-ja	01080 12030 12010	translations/herschel-quetelet-probabilities-ja.html	対訳・確率論
-page	influences-management	-	reader/influences-management.html	並びのページ（影響を受けた経営学の本の並び。中身は呼ぶ先のページの側）
-page	influences-psychology	10030 10020	reader/influences-psychology.html	影響を受けた心理学
-page	influences-psychology-en	-	reader/influences-psychology-en.html	英語版
+page	influences	10030 10020	reader/influences.html	影響を受けた論（心理学・経営学・哲学・文学の並び。区分は前の心理学のページのもの）
+page	influences-en	-	reader/influences-en.html	英語版
+page	influences-management	-	reader/influences-management.html	転送のページ（影響を受けた論へ）
+page	influences-psychology	-	reader/influences-psychology.html	転送のページ（影響を受けた論へ）
+page	influences-psychology-en	-	reader/influences-psychology-en.html	転送のページ（影響を受けた論の英語版へ）
 page	interpersonal-abilities	10010 10020 07060	reader/interpersonal-abilities.html	社会的知能・情動知能・社会情動的スキル・集団の知能（社会心理学・知能と性格の測定・組織のチーム）
 page	trust-interpersonal	10010 10020	reader/trust-interpersonal.html	信頼・人間関係のスキル
 page	psychological-safety-interpersonal	10010 10020	reader/psychological-safety-interpersonal.html	心理的安全性・人間関係のスキル
@@ -258,6 +261,7 @@ page	acceptance	-	reader/acceptance.html	感情処理の処理の段の語を定
 page	state-loop	-	reader/state-loop.html	状態の輪の概念ページ（自作ライブラリ・下書き。読者に出すと決まってから区分を当てる）
 page	psyche-asis-loop	-	reader/psyche-asis-loop.html	心の現状分析手法で見た一つの事例の動きを見せるアダプタ（下書き。読者に出すと決まってから区分を当てる）
 page	self-acceptance	-	reader/self-acceptance.html	自己受容の概念ページ（標準ライブラリ・工事中。読者に出すと決まってから区分を当てる）
+page	just-feeling	-	reader/just-feeling.html	ただ感じるの概念ページ（標準ライブラリ・工事中の下書き。読者に出すと決まってから区分を当てる）
 page	acceptance-names	-	reader/acceptance-names.html	「受容」の一語を、自作の用語で読み分けるアダプタ（工事中・読者に出すと決まってから区分を当てる）
 page	interpretation	-	reader/interpretation.html	感情処理の出力の段の語を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	compassion	-	reader/compassion.html	感情処理の出力の段の語を定義する概念（工事中のため、区分は中身が入ってから当てる）
@@ -298,9 +302,11 @@ page	boundary-objects	07060 80010	reader/boundary-objects.html	境界物（ス�
 page	shape-of-debt	-	reader/shape-of-debt.html	負債の形を定義する概念（工事中。区分は中身が入ってから当てる）
 page	project-pattern-adapter	-	reader/project-pattern-adapter.html	プロジェクトのデザインパターン：アダプター（やり方・工事中。区分は中身が入ってから当てる）
 page	project-pattern-facade	-	reader/project-pattern-facade.html	プロジェクトのデザインパターン：ファサード（やり方・工事中。区分は中身が入ってから当てる）
+page	creation-framework-patterns	-	reader/creation-framework-patterns.html	創造の現状分析フレームワークの使い方：情報のデザインパターン（やり方・工事中。区分は中身が固まってから当てる）
 page	asis-tobe-loops	80010	reader/asis-tobe-loops.html	As-Is/To-Be の線の途中でずれに気づく点と三つの輪の図・デザインの方法の作り方
 page	design-words	-	reader/design-words.html	デザインルールとかデザインパターンとか、言葉をどう使い分けるの？（言葉の一覧・工事中。区分は当てない）
 page	design-rules	-	reader/design-rules.html	プロジェクトデザインの方法のデザイン（目次・工事中。区分は当てない）
+page	what-to-use-when	-	reader/what-to-use-when.html	こんなときは（困りごとからやり方を逆引きする目次・工事中。区分は当てない）
 page	project-guides	-	reader/project-guides.html	プロジェクトの設計に使えるガイドを並べた案内（工事中。研究の区分には当てない）
 page	guide-essence	-	reader/guide-essence.html	OMG の Essence の目次から、このサイトのページへつなぐ案内（工事中。研究の区分には当てない）
 page	guide-da	-	reader/guide-da.html	PMI の Disciplined Agile の約束と目標から、このサイトのページへつなぐ案内（工事中。研究の区分には当てない）

@@ -250,22 +250,17 @@ PAGES = [
         "flow",
     ),
     (
-        ROOT / "knowledge/research/influences-psychology/READER-influences-psychology.md",
-        ROOT / "scripts/reader-influences-psychology-template.html",
-        ROOT / "reader/influences-psychology.html",
+        # 影響を受けた論（工事中）。心理学・経営学・哲学の三枚を一枚にまとめ、文学を足した（2026-12-26）
+        ROOT / "knowledge/research/influences/READER-influences.md",
+        ROOT / "scripts/reader-influences-template.html",
+        ROOT / "reader/influences.html",
         "flow",
     ),
     (
-        # 影響を受けた心理学の英語版（2026-12-25・Claude の訳・工事中）
-        ROOT / "knowledge/research/influences-psychology/READER-influences-psychology-en.md",
-        ROOT / "scripts/reader-influences-psychology-en-template.html",
-        ROOT / "reader/influences-psychology-en.html",
-        "flow",
-    ),
-    (
-        ROOT / "knowledge/research/influences-management/READER-influences-management.md",
-        ROOT / "scripts/reader-influences-management-template.html",
-        ROOT / "reader/influences-management.html",
+        # 影響を受けた論の英語版（Claude の訳・工事中）
+        ROOT / "knowledge/research/influences/READER-influences-en.md",
+        ROOT / "scripts/reader-influences-en-template.html",
+        ROOT / "reader/influences-en.html",
         "flow",
     ),
     (
@@ -942,10 +937,24 @@ PAGES = [
         "flow",
     ),
     (
+        # 創造の現状分析フレームワークの使い方：情報のデザインパターン（やり方・工事中・noindex・ほかのページからリンクしない・2026-12-26）
+        ROOT / "knowledge/research/creation-framework-patterns/READER-creation-framework-patterns.md",
+        ROOT / "scripts/reader-creation-framework-patterns-template.html",
+        ROOT / "reader/creation-framework-patterns.html",
+        "flow",
+    ),
+    (
         # プロジェクトデザインの方法のデザイン（目次・工事中・noindex・2026-12-25）
         ROOT / "knowledge/research/design-rules/READER-design-rules.md",
         ROOT / "scripts/reader-design-rules-template.html",
         ROOT / "reader/design-rules.html",
+        "flow",
+    ),
+    (
+        # こんなときは（困りごとからやり方を逆引きする目次・工事中・noindex・2026-12-26）
+        ROOT / "knowledge/research/what-to-use-when/READER-what-to-use-when.md",
+        ROOT / "scripts/reader-what-to-use-when-template.html",
+        ROOT / "reader/what-to-use-when.html",
         "flow",
     ),
     (
@@ -1233,7 +1242,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 感情処理のプロセス（私の場合）。やり方のページ（proc・工事中・#282・2026-12-23）
+        # 感情処理のプロセス。やり方のページ（proc・工事中・#282・2026-12-23）
         ROOT / "knowledge/research/emotional-processing-mine/READER-emotional-processing-mine.md",
         ROOT / "scripts/reader-emotional-processing-mine-template.html",
         ROOT / "reader/emotional-processing-mine.html",
@@ -1954,6 +1963,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 創造の現状分析フレームワーク（やり方）の英語版（2026-12-26・Claude の訳・検索に出す）
+        ROOT / "knowledge/research/creation-framework-use/READER-creation-framework-use-en.md",
+        ROOT / "scripts/reader-creation-framework-use-en-template.html",
+        ROOT / "reader/creation-framework-use-en.html",
+        "flow",
+    ),
+    (
         # 洞察とは（工事中）。洞察という語を定義する標準ライブラリの概念ページ。これまでの言われ方を原典で並べ、
         # このサイトの使い方（言葉にし得ない所を指し示すやり方）を仮の定義として置く（#271・2026-12-18）
         ROOT / "knowledge/research/insight/READER-insight.md",
@@ -2118,6 +2134,13 @@ PAGES = [
         ROOT / "knowledge/research/psyche-asis-loop/READER-psyche-asis-loop.md",
         ROOT / "scripts/reader-psyche-asis-loop-template.html",
         ROOT / "reader/psyche-asis-loop.html",
+        "flow",
+    ),
+    (
+        # ただ感じるとは（標準ライブラリ・工事中の下書き）。感じることを、指さすことの手前で切り出す（2026-12-26）
+        ROOT / "knowledge/research/just-feeling/READER-just-feeling.md",
+        ROOT / "scripts/reader-just-feeling-template.html",
+        ROOT / "reader/just-feeling.html",
         "flow",
     ),
     (

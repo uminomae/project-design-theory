@@ -168,6 +168,12 @@
   "reader/creation-framework-en.html": [
    "class"
   ],
+  "reader/creation-framework-patterns.html": [
+   "operations"
+  ],
+  "reader/creation-framework-use-en.html": [
+   "operations"
+  ],
   "reader/creation-framework-use.html": [
    "operations"
   ],
@@ -297,13 +303,10 @@
   "reader/hypothesis-thinking.html": [
    "class"
   ],
-  "reader/influences-management.html": [
+  "reader/influences-en.html": [
    "instances"
   ],
-  "reader/influences-psychology-en.html": [
-   "instances"
-  ],
-  "reader/influences-psychology.html": [
+  "reader/influences.html": [
    "instances"
   ],
   "reader/information-processing-patterns.html": [
@@ -346,6 +349,9 @@
    "class"
   ],
   "reader/julia-set.html": [
+   "class"
+  ],
+  "reader/just-feeling.html": [
    "class"
   ],
   "reader/kaken-map.html": [

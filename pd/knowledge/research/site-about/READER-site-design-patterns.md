@@ -50,7 +50,7 @@
 
 ### 一部だけ重なる 2
 
-<div><p>同じ所はありますが、「使っている」と言うと、取り違えやすいものです。</p><div class="tablefit ks-stack cases four"><table><thead><tr><th>パターン（ねらい）</th><th>① コンテンツの整理</th><th>② プログラム</th><th>③ 論とやり方</th></tr></thead><tbody><tr><td><a href="#論の中身が23-のパターンと似て見える所">State</a>（中の状態が変わると、振る舞いも変わる）</td><td>—</td><td>点検の<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/.githooks/pre-commit#L27-L44">印の有無と古さ</a>で、門の答えが変わる<br>違う所：一つの門の中で確かめる</td><td><a href="creation-framework.html#五つの語と当てはめるときの見極め">創造の5段階</a>。どの語で見えるかで、問いが変わる<br>違う所：五つが同時に走る</td></tr><tr><td>Flyweight（共有して、たくさんの細かな物を支える）</td><td>一か所に書いた<a href="stage-descriptions.html#stage-features">段階の特徴</a>を、<a href="debt.html#段階によってどう受け取られうるか">負債とは</a>などから呼ぶ<br>違う所：ねらいは、食い違いを防ぐこと</td><td>一枚の図の中で、<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/uml_trunk.py#L401-L402">矢じりの形</a>を一度だけ書き、どの線からも<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/uml_trunk.py#L366">呼ぶ</a><br>違う所：数が少なく、軽くなるかは測っていない</td><td>—</td></tr></tbody></table></div></div>
+<div><p>同じ所はありますが、「使っている」と言うと、取り違えやすいものです。</p><div class="tablefit ks-stack cases four"><table><thead><tr><th>パターン（ねらい）</th><th>① コンテンツの整理</th><th>② プログラム</th><th>③ 論とやり方</th></tr></thead><tbody><tr><td><a href="#論の中身が23-のパターンと似て見える所">State</a>（中の状態が変わると、振る舞いも変わる）</td><td>—</td><td>点検の<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/.githooks/pre-commit#L27-L44">印の有無と古さ</a>で、門の答えが変わる<br>違う所：一つの門の中で確かめる</td><td><a href="creation-framework.html#五つの語と当てはめるときの見極め">創造の5段階</a>。どの語で見えるかで、問いが変わる<br>違う所：五つは、同時に起きているようにも見える</td></tr><tr><td>Flyweight（共有して、たくさんの細かな物を支える）</td><td>一か所に書いた<a href="stage-descriptions.html#stage-features">段階の特徴</a>を、<a href="debt.html#段階によってどう受け取られうるか">負債とは</a>などから呼ぶ<br>違う所：ねらいは、食い違いを防ぐこと</td><td>一枚の図の中で、<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/uml_trunk.py#L401-L402">矢じりの形</a>を一度だけ書き、どの線からも<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/uml_trunk.py#L366">呼ぶ</a><br>違う所：数が少なく、軽くなるかは測っていない</td><td>—</td></tr></tbody></table></div></div>
 
 ## 混ざりやすい、三つの視点
 
@@ -354,7 +354,7 @@ GoF の 23 そのものの説明は「[デザインパターンとは](design-pa
 
 [創造の現状分析フレームワーク](creation-framework.html)は、物事を、場・波・縁・渦・束の五つの語で見ます。どの語で見えるかによって立てる問いが変わる所は、状態によって振る舞いが変わる State に似ています。
 
-ただし、State では、ある時の状態は一つです。五つの段は、同時に走り、入り込み合います。State の図で描くと、一段ずつ進む道に見えてしまいます。
+ただし、State では、ある時の状態は一つです。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見えます。State の図で描けるのは、段階を踏んでいるように見える側だけです。
 
 **Composite と、スケールの入れ子**
 

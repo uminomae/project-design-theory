@@ -28,7 +28,7 @@
 
 <!--UML:flow 動いたあとで、また受ける-->
 
-<a id="dg-steps"></a>番号は、読むための順です。実際には、動きは重なり、行き来します。動いたあとは、また一つめへ戻ります。途中へ戻る手がかりは「[いつ、方法のほうを見直すか](asis-tobe-loops.html#atl-when)」に並べています。一つめの中の順は「[感情処理のプロセス（私の場合）](emotional-processing-mine.html)」の段から取りました。一つめから四つめまでのつなぎは、Claude が仮に置いたものです。
+<a id="dg-steps"></a>番号は、読むための順です。実際には、動きは重なり、行き来します。動いたあとは、また一つめへ戻ります。途中へ戻る手がかりは「[いつ、方法のほうを見直すか](asis-tobe-loops.html#atl-when)」に並べています。一つめの中の順は「[感情処理のプロセス](emotional-processing-mine.html)」の段から取りました。一つめから四つめまでのつなぎは、Claude が仮に置いたものです。
 
 ### 1　そろえて、気づき、分ける — 決める前の準備と、波が立ったとき
 
@@ -40,9 +40,9 @@
 
 | すること | やり方 | もっと知る |
 |---|---|---|
-| そろえる | [感情処理のプロセス 段 1](emotional-processing-mine.html#epm-1) | 静かな海面のたとえは「[止観とは](shikan.html#sk-pjdhiro)」 |
-| 気づく | [感情処理のプロセス 段 2](emotional-processing-mine.html#epm-2) | 人から移る感情は「[情動伝染とは](emotional-contagion.html)」、受け取る信号は「[信号とは](signal.html)」 |
-| 分ける | [感情処理のプロセス 段 3](emotional-processing-mine.html#epm-3) | 「[メタ認知とは](metacognition.html)」と「[自他境界とは](self-other-boundary.html)」 |
+| そろえる | [感情処理のプロセス：整える](emotional-processing-mine.html#epm-1) | 静かな海面のたとえは「[止観とは](shikan.html#sk-pjdhiro)」 |
+| 気づく | [感情処理のプロセス：気づく](emotional-processing-mine.html#epm-2) | 人から移る感情は「[情動伝染とは](emotional-contagion.html)」、受け取る信号は「[信号とは](signal.html)」 |
+| 分ける | [感情処理のプロセス：分けて、知る](emotional-processing-mine.html#epm-3) | 「[メタ認知とは](metacognition.html)」と「[自他境界とは](self-other-boundary.html)」 |
 
 </div>
 

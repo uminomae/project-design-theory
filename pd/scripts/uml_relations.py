@@ -30,6 +30,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import uml_model  # noqa: E402
 from uml_trunk import width  # noqa: E402
+from unlinked_pages import UNLINKED  # noqa: E402
 
 
 def polar(r, a):
@@ -293,6 +294,7 @@ def model():
     m = uml_model.collect()
     if m["errors"]:
         raise SystemExit("印が読めない：" + "／".join(m["errors"]))
+    m["classes"] = {c: v for c, v in m["classes"].items() if v["slug"] not in UNLINKED}  # 点からページへ飛べるので、図に入れない
     return m
 
 

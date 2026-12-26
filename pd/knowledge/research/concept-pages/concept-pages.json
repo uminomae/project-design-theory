@@ -1180,6 +1180,19 @@
       }
     },
     {
+      "id": "just-feeling",
+      "title": "ただ感じるとは",
+      "type": "concept",
+      "src": "pd/knowledge/research/just-feeling/READER-just-feeling.md",
+      "html": "pd/reader/just-feeling.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "yes", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-26）"}
+      }
+    },
+    {
       "id": "self-acceptance",
       "title": "自己受容とは",
       "type": "concept",

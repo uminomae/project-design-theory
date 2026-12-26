@@ -32,6 +32,10 @@
   章の案内だけを読むページは「案内だけ」と書く。どちらかを必ず書く（黙って落とさないため・試し 14）。
 - 小見出しの操作（試し 11・2026-12-23）：章を操作として読む形で、on を小見出し（###）の中に置くと、その小見出しが操作になる。
   章の見出しが操作の名でなく、中の小見出しが一つずつ操作を書いている章に使う。同じ章で、章と小見出しの両方には置けない。
+- 枠（2026-12-26。印のあるページだけに効く）：番号の節を、大きな枠（入力・処理・出力など）の章に分けて書くページは、枠になる章に
+  <!--UML:frame 枠の名--> を置く。枠の章の中の「### N　名 — …」を、章をまたいで順に読む。番号は枠をまたいで続ける。
+  図では、操作の区画の中に、枠の名を見出しとして書く。枠のあるページでは、節の表の「やり方」の列は «use»、「概念」の列は «つながり» として読み、
+  列の無いリンクは今までどおり関連として読む。
 - 表の列と線の種類の対応は、ここで一度だけ決める（COLUMNS）。ページごとには書かない。
   やり方を書いたページ → «use»（その操作をするとき頼るやり方）
   考え方を書いたページ → 依存 «つながり»（操作からは関連を引けない・設計書 §8.6）
@@ -50,6 +54,7 @@ MARK = re.compile(r"<!--UML:operations (.+?)-->")
 ON = re.compile(r"<!--UML:on (.+?)-->")
 FLOW = re.compile(r"<!--UML:flow (.+?)-->")
 OUT = re.compile(r"<!--UML:out (.+?)-->")
+FRAME = re.compile(r"<!--UML:frame (.+?)-->")
 UML_OPS = re.compile(r'<div class="[^"]*\buml-ops\b[^"]*">(.*?)</div>', re.S)
 COLUMNS = {"やり方を書いたページ": "use", "考え方を書いたページ": "assoc"}
 # 同じ置き場のページ（名.html）も、ほかの置き場のページ（../reader/名.html）も、名で読む（2026-12-20）
@@ -165,6 +170,7 @@ def parse(md):
         ops = steps(md, heads)  # 番号の節の手順：行う人だけを書ける（on のある章は、上で操作として読まれている）
     if not ops:
         raise ValueError("表を持つ章も、章「手順」の番号の節も無い")
+    frames = framing(md, ops)
     by_head = by_head and bool(on)
     if free and not by_head:
         raise ValueError("「順なし」は、章を操作として読む形だけに書く")
@@ -184,7 +190,7 @@ def parse(md):
     if len(actors(who)) > 1 and any(b for _, b in on.values()):
         raise ValueError("行う人が二人のページでは、on の二つ目の欄（見る人と同じ）を書けない")
     flow, back, outs = flow_marks(md, ops)
-    return {"class": owner, "own": bool(own), "by_head": by_head, "free": bool(free), "wide": bool(wide), "whole": sorted(whole), "ops": ops, "titles": titles, "who": who, "on": on, "flow": flow, "back": back, "out": outs, "heads": heads}
+    return {"class": owner, "own": bool(own), "by_head": by_head, "free": bool(free), "wide": bool(wide), "whole": sorted(whole), "ops": ops, "titles": titles, "who": who, "on": on, "flow": flow, "back": back, "out": outs, "heads": heads, "frames": frames}
 
 
 def places(md, page=None):
@@ -234,13 +240,32 @@ def flow_marks(md, ops):
     return c[0], (c[1], int(c[2])) if len(c) == 3 else None, outs
 
 
+def framing(md, ops):
+    """枠の印（frame）を読む。戻り値 {枠の始めの操作の名: 枠の名}。無ければ {}"""
+    out = {}
+    for sec in re.split(r"\n## ", md)[1:]:
+        f = FRAME.findall(sec)
+        if not f:
+            continue
+        nums = re.findall(r"\n### (\d+)[　 ]", sec)
+        if len(f) != 1 or not nums:
+            raise ValueError(f"章「{sec.split(chr(10), 1)[0]}」の frame の印が {len(f)} 個・番号の節が {len(nums)} 個（印は章に一つ、節は一つから）")
+        first = next((n for n, _, _ in ops if n.startswith(nums[0] + ". ")), None)
+        if first is None:
+            raise ValueError("frame の印は、番号の節を操作として読むページだけに置く")
+        out[first] = f[0].strip()
+    return out
+
+
 def steps(md, heads):
     """表の無いやり方のページ：章「## 手順」の中の「### N　名 — …」を、順のある操作として読む（2026-12-21）"""
     ops = []
-    sec = next((s for s in re.split(r"\n## ", md)[1:] if s.split("\n", 1)[0].strip().endswith("手順")), None)
-    if sec is None:
+    secs = re.split(r"\n## ", md)[1:]
+    framed = [s for s in secs if FRAME.search(s)]
+    sec = next((s for s in secs if s.split("\n", 1)[0].strip().endswith("手順")), None)
+    if not framed and sec is None:
         return ops
-    for sub in re.split(r"\n### ", sec)[1:]:
+    for sub in [x for s in framed or [sec] for x in re.split(r"\n### ", s)[1:]]:
         head = sub.split("\n", 1)[0]
         h = re.match(r"(\d+)[　 ]+(.+)", head)
         if not h:
@@ -256,6 +281,14 @@ def steps(md, heads):
                 elif ln.strip() and k:
                     break
         links = {"use": set(), "assoc": set(DEEP.findall(sub)) | set(HREF.findall(sub))}
+        if framed:
+            if int(h.group(1)) != len(ops) + 1:
+                raise ValueError(f"枠の中の番号が続いていない：「{head}」（次は {len(ops) + 1}）")
+            table = [cells(ln) for ln in sub.split("\n") if ln.startswith("| ")]
+            if table and "やり方" in table[0]:
+                i = table[0].index("やり方")
+                links["use"] = {p for r in table[1:] if i < len(r) for p in DEEP.findall(r[i])}
+                links["assoc"] = {p for r in table[1:] for j, c in enumerate(r) if j != i for p in DEEP.findall(c)} - links["use"]
         ops.append((f"{h.group(1)}. " + h.group(2).split(" — ")[0].strip(), k, links))
         heads[ops[-1][0]] = head
     return ops
@@ -421,6 +454,10 @@ def draw(m, L=None):
     up, ap = order("use"), order("assoc")
     idx = {p: [i for i, (_, _, ln) in enumerate(m["ops"]) if p in ln["assoc"]] for p in ap + m["whole"]}
     ap += m["whole"]  # 操作でない章が指すページ（クラスの箱から結ぶ）
+    if m["frames"]:  # 枠のあるページは、左右とも段の順に並べる
+        at = lambda kind: lambda p: (sum(x := [i for i, (_, _, ln) in enumerate(m["ops"]) if p in ln[kind]]) / len(x) if any(p in ln[kind] for _, _, ln in m["ops"]) else -1, p)
+        ap.sort(key=at("assoc"))
+        up.sort(key=at("use"))
     if m["by_head"]:
         ap.sort(key=lambda p: (sum(idx[p]) / len(idx[p]) if idx[p] else -1, p))  # 線が交わりにくいように、操作の順に並べる
     W, top, ph, gap = 1500, 190 if m["who"] else 80, 46, 8  # 箱の高さは、拡大の中で 44px になる大きさ
@@ -440,8 +477,9 @@ def draw(m, L=None):
                 ls.append("")
         rows[n] = (ls, fs, k)
         oh[n] = 24 + 23 * len(ls)
+    frames, fh = m["frames"], 40  # 枠の見出しの高さ
     same = [f"{m['on'][n][0]}：{m['on'][n][1]}" for n, _, _ in m["ops"] if n in m["on"] and m["on"][n][1]]
-    bh = 62 + sum(oh.values())
+    bh = 62 + sum(oh.values()) + fh * len(frames)
     H = max(max(len(up), len(ap)) * (ph + gap) + top + 40, top + bh + 40 + 70 * len(same))
     cy = top + max(0, (H - top - 40 - bh - 70 * len(same)) / 2)
     by_op = len(m["ops"]) <= len(set(ap) | set(up))
@@ -453,8 +491,8 @@ def draw(m, L=None):
         """操作 op から行き先 to への線の色"""
         return ink[op if by_op else to]
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H:.0f}" font-family="{FONT}" role="img">', '<rect width="100%" height="100%" fill="#ffffff"/>',
-         f'<text x="30" y="{top - 16}" font-size="17" fill="#64748b">{"本文が指す" if m["wide"] else "各章が案内する" if m["by_head"] else "考え方を書いた"}ページ {len(ap)} 枚</text>' if ap else "",
-         f'<text x="1470" y="{top - 16}" font-size="17" text-anchor="end" fill="#64748b">やり方を書いたページ {len(up)} 枚</text>' if up else ""]
+         f'<text x="30" y="{top - 16}" font-size="17" fill="#64748b">{"本文が指す" if m["wide"] else "各章が案内する" if m["by_head"] else "概念の" if m["frames"] else "考え方を書いた"}ページ {len(ap)} 枚</text>' if ap else "",
+         f'<text x="1470" y="{top - 16}" font-size="17" text-anchor="end" fill="#64748b">{"やり方の" if m["frames"] else "やり方を書いた"}ページ {len(up)} 枚</text>' if up else ""]
 
     def col(pages, x, w):
         pos = {}
@@ -479,6 +517,7 @@ def draw(m, L=None):
     lp, rp = col(ap, 30, lw - 30), col(up, 1170, 300)
     oy, acc = {}, cy + 56
     for n, _, _ in m["ops"]:
+        acc += fh if n in frames else 0
         oy[n] = acc + 21
         acc += oh[n]
     # 同じ印の依存で行き先が同じものは、点で一つにまとめ、矢じりと印を一度だけ書く（§7.7.4 の、たくさんの元を持つ依存）
@@ -508,6 +547,10 @@ def draw(m, L=None):
     o.append(f'<line x1="{cx}" y1="{cy + 52}" x2="{cx + cw}" y2="{cy + 52}" stroke="#334155" stroke-width="2"/>')
     for n, k, ln in m["ops"]:
         ls, fs, _ = rows[n]
+        if n in frames:
+            y = oy[n] - 21 - fh
+            o.append(f'<rect x="{cx + 1}" y="{y + 4}" width="{cw - 2}" height="{fh - 8}" fill="#eef2f7"/>'
+                     f'<text x="{cx + 16}" y="{y + 26}" font-size="17" font-weight="bold" fill="#2e3a6e">{e(frames[n])}</text>')
         for x, out in ((cx, ln["assoc"]), (cx + cw - 6, ln["use"])):
             if by_op and out:  # 線の出どころに、操作の色の印を置く
                 o.append(f'<rect x="{x}" y="{oy[n] - 11}" width="6" height="22" fill="{ink[n]}"/>')

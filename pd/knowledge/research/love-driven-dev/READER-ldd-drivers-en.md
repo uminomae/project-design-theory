@@ -86,7 +86,7 @@ Each way of thinking works well in situations that suit it. Yet laid on top of o
 
 When people look only at the part they touched and think the whole elephant is there, words turn into hollow buzzwords. What Love-Driven Development tries to do is touch the parts not yet touched.
 
-In the entrepreneur's mind, vision, desire and instinct all surely work as driving sources. The careers of Kotler and Ikujiro Nonaka, who kept updating their theories for decades, also seem to show their center of gravity shifting toward people's feelings and values. The management books pjdhiro has read are listed, with the editions read and pjdhiro's impressions, on the separate page "[Management studies that influenced me](influences-management.html)" (in Japanese; under construction).
+In the entrepreneur's mind, vision, desire and instinct all surely work as driving sources. The careers of Kotler and Ikujiro Nonaka, who kept updating their theories for decades, also seem to show their center of gravity shifting toward people's feelings and values. The management books pjdhiro has read are listed, with the editions read and pjdhiro's impressions, on the separate page "[Theories and books that influenced pjdhiro](influences-en.html)" (under construction).
 
 A table that looks at each way of thinking in the table, by the situations where it works well and the misreadings likely when it is spread as the right answer, is in [How far do the ideas of management studies work?](management-drivers-en.html).
 

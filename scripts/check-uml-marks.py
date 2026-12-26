@@ -135,7 +135,7 @@ def main():
             # やり方のページ：印は operations の一行だけ。章と表から操作と線を読む
             if bad:
                 continue
-            if re.search(r"<!--UML:(?!operations |on |flow |out |system |nolink )", md):
+            if re.search(r"<!--UML:(?!operations |on |flow |out |frame |system |nolink )", md):
                 errs.append(f"{rel}：operations の印のあるページに、ほかの印がある（やり方のページは表から読む）")
                 continue
             others[page] = (rel, md)

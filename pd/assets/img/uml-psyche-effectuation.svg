@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1796" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="30" y="174" font-size="17" fill="#64748b">考え方を書いたページ 29 枚</text>
-<text x="1470" y="174" font-size="17" text-anchor="end" fill="#64748b">やり方を書いたページ 14 枚</text>
+<text x="1470" y="174" font-size="17" text-anchor="end" fill="#64748b">やり方を書いたページ 13 枚</text>
 <a class="uml-link" href="defense-mechanisms.html" aria-label="「心理的防衛機制とは」のページへ"><title>「心理的防衛機制とは」のページへ</title>
 <rect x="30" y="190" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text class="uml-link__name" x="40" y="219" font-size="15" fill="#0f172a">心理的防衛機制とは</text>
@@ -168,9 +168,9 @@
 <text class="uml-link__name" x="1180" y="388" font-size="13" fill="#0f172a">進め方をデザインする</text>
 <path transform="translate(1450 356) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="emotional-processing-mine.html" aria-label="「感情処理のプロセス（私の場合）」のページへ"><title>「感情処理のプロセス（私の場合）」のページへ</title>
+<a class="uml-link" href="emotional-processing-mine.html" aria-label="「感情処理のプロセス」のページへ"><title>「感情処理のプロセス」のページへ</title>
 <rect x="1170" y="406" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text class="uml-link__name" x="1180" y="435" font-size="15" fill="#0f172a">感情処理のプロセス（私の場合）</text>
+<text class="uml-link__name" x="1180" y="435" font-size="15" fill="#0f172a">感情処理のプロセス</text>
 <path transform="translate(1450 410) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <a class="uml-link" href="method-frameworks.html" aria-label="「経営学の分析の枠組みを、いつ・どう使うか」のページへ"><title>「経営学の分析の枠組みを、いつ・どう使うか」のページへ</title>
@@ -198,25 +198,20 @@
 <text class="uml-link__name" x="1180" y="705" font-size="15" fill="#0f172a">AI 壁打ちを調査に使う</text>
 <path transform="translate(1450 680) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="emotional-processing.html" aria-label="「感情処理とは」のページへ"><title>「感情処理とは」のページへ</title>
+<a class="uml-link" href="good-self-destruction.html" aria-label="「良いの自滅」のページへ"><title>「良いの自滅」のページへ</title>
 <rect x="1170" y="730" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text class="uml-link__name" x="1180" y="759" font-size="15" fill="#0f172a">感情処理とは</text>
+<text class="uml-link__name" x="1180" y="759" font-size="15" fill="#0f172a">良いの自滅</text>
 <path transform="translate(1450 734) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="good-self-destruction.html" aria-label="「良いの自滅」のページへ"><title>「良いの自滅」のページへ</title>
+<a class="uml-link" href="hypothesis-thinking.html" aria-label="「仮説思考とは」のページへ"><title>「仮説思考とは」のページへ</title>
 <rect x="1170" y="784" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text class="uml-link__name" x="1180" y="813" font-size="15" fill="#0f172a">良いの自滅</text>
+<text class="uml-link__name" x="1180" y="813" font-size="15" fill="#0f172a">仮説思考とは</text>
 <path transform="translate(1450 788) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="hypothesis-thinking.html" aria-label="「仮説思考とは」のページへ"><title>「仮説思考とは」のページへ</title>
-<rect x="1170" y="838" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text class="uml-link__name" x="1180" y="867" font-size="15" fill="#0f172a">仮説思考とは</text>
-<path transform="translate(1450 842) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
 <a class="uml-link" href="stages-screener.html" aria-label="「ものの見方の広さスクリーナー」のページへ"><title>「ものの見方の広さスクリーナー」のページへ</title>
-<rect x="1170" y="892" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text class="uml-link__name" x="1180" y="921" font-size="15" fill="#0f172a">ものの見方の広さスクリーナー</text>
-<path transform="translate(1450 896) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1170" y="838" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="1180" y="867" font-size="15" fill="#0f172a">ものの見方の広さスクリーナー</text>
+<path transform="translate(1450 842) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <path d="M600,925.0 C505,925.0 537,213.0 442,213.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
 <path d="M600,972.0 C505,972.0 537,213.0 442,213.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/>
@@ -319,12 +314,10 @@
 <path d="M1096,699.0 H1170" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M1158,694.0 L1170,699.0 L1158,704.0" fill="none" stroke="#c2410c" stroke-width="1.5"/><text x="1129.0" y="694.0" font-size="13" text-anchor="middle" fill="#334155">«use»</text>
 <path d="M960,972.0 C1042,972.0 1014,753.0 1096,753.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/>
 <path d="M1096,753.0 H1170" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M1158,748.0 L1170,753.0 L1158,758.0" fill="none" stroke="#15803d" stroke-width="1.5"/><text x="1129.0" y="748.0" font-size="13" text-anchor="middle" fill="#334155">«use»</text>
-<path d="M960,972.0 C1042,972.0 1014,807.0 1096,807.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/>
-<path d="M1096,807.0 H1170" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M1158,802.0 L1170,807.0 L1158,812.0" fill="none" stroke="#15803d" stroke-width="1.5"/><text x="1129.0" y="802.0" font-size="13" text-anchor="middle" fill="#334155">«use»</text>
-<path d="M960,1066.0 C1042,1066.0 1014,861.0 1096,861.0" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/>
-<path d="M1096,861.0 H1170" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M1158,856.0 L1170,861.0 L1158,866.0" fill="none" stroke="#0e7490" stroke-width="1.5"/><text x="1129.0" y="856.0" font-size="13" text-anchor="middle" fill="#334155">«use»</text>
-<path d="M960,925.0 C1042,925.0 1014,915.0 1096,915.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
-<path d="M1096,915.0 H1170" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M1158,910.0 L1170,915.0 L1158,920.0" fill="none" stroke="#c2410c" stroke-width="1.5"/><text x="1129.0" y="910.0" font-size="13" text-anchor="middle" fill="#334155">«use»</text>
+<path d="M960,1066.0 C1042,1066.0 1014,807.0 1096,807.0" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M1096,807.0 H1170" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M1158,802.0 L1170,807.0 L1158,812.0" fill="none" stroke="#0e7490" stroke-width="1.5"/><text x="1129.0" y="802.0" font-size="13" text-anchor="middle" fill="#334155">«use»</text>
+<path d="M960,925.0 C1042,925.0 1014,861.0 1096,861.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M1096,861.0 H1170" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M1158,856.0 L1170,861.0 L1158,866.0" fill="none" stroke="#c2410c" stroke-width="1.5"/><text x="1129.0" y="856.0" font-size="13" text-anchor="middle" fill="#334155">«use»</text>
 <rect x="600" y="801.0" width="360" height="344" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="effectuation.html" aria-label="「エフェクチュエーション」のページへ"><title>「エフェクチュエーション」のページへ</title>
 <rect class="uml-link__hit" x="604" y="804.0" width="352" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
