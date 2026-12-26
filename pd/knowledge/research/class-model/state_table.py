@@ -14,7 +14,7 @@ sys.path.insert(0, str(HERE))
 from check_state_parts import missing  # noqa: E402
 
 CSS = """body{font:16px/1.7 "Hiragino Sans","Noto Sans JP",sans-serif;color:#1b2430;background:#fff;margin:0 auto;padding:24px 16px 48px;max-width:1080px}
-h1{font-size:1.5rem;line-height:1.4;margin:0 0 8px}h2{font-size:1.2rem;margin:40px 0 8px}p{margin:8px 0}
+h1{font-size:1.5rem;line-height:1.4;margin:0 0 8px}h2{font-size:1.2rem;margin:40px 0 8px}h3{font-size:1.02rem;margin:28px 0 8px}table.l th:first-child{width:9em}table.l{min-width:640px}p{margin:8px 0}
 .wrap{overflow-x:auto}svg{display:block;min-width:860px;width:100%;height:auto}
 table{border-collapse:collapse;min-width:860px;width:100%;table-layout:fixed;font-size:.82rem;line-height:1.55}
 th,td{border:1px solid #c3cbd6;padding:8px;vertical-align:top;text-align:left}thead th{background:#eef2f7}tbody th{background:#f7f9fc}
@@ -105,6 +105,66 @@ def diagram(mc):
             + "".join(o) + "</svg></div>")
 
 
+def svg(height, label, parts):
+    return (f"<div class='wrap'><svg viewBox='0 0 1040 {height}' role='img' aria-label='{h(label)}' font-family='Hiragino Sans, Noto Sans JP, sans-serif'>"
+            "<defs><marker id='b' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='context-stroke'/></marker></defs>"
+            + "".join(parts) + "</svg></div>")
+
+
+def txt(x, y, s, size=12.5, color="#1b2430", weight=400, anchor="middle"):
+    return f"<text x='{x:.0f}' y='{y:.0f}' text-anchor='{anchor}' font-size='{size}' font-weight='{weight}' fill='{color}' paint-order='stroke' stroke='#fff' stroke-width='4'>{h(s)}</text>"
+
+
+def box(x, y, w, bh, s, fill="#eef4fb", extra=""):
+    return f"<rect x='{x:.0f}' y='{y}' width='{w}' height='{bh}' rx='14' fill='{fill}' stroke='#1b2430' stroke-width='1.6'{extra}/>" + (
+        f"<text x='{x + w / 2:.0f}' y='{y + bh / 2 + 6:.0f}' text-anchor='middle' font-size='16' font-weight='700' fill='#1b2430'>{h(s)}</text>")
+
+
+def links(data):
+    """A と B のつながり：重なり（同じ時に、どこにいるか）と、動かし合い。"""
+    A, B = data["machines"]
+    na, nb = ({s[0]: s[1] for s in m["states"]} for m in (A, B))
+    bw, gap = 150, 62.5
+    bx = {s[0]: 20 + i * (bw + gap) for i, s in enumerate(B["states"])}
+    ax = {}
+    for s in A["states"]:                       # A の箱は、重なる B の箱の真上に、その幅で置く
+        xs = [bx[o["b"]] for o in data["overlap"] if o["a"] == s[0]]
+        ax[s[0]] = (min(xs), max(xs) - min(xs) + bw)
+    p = [txt(20, 20, "A　守りと不安", 14, "#4d5a6b", 700, "start"), txt(20, 292, "B　受容", 14, "#4d5a6b", 700, "start")]
+    for o in data["overlap"]:
+        c = bx[o["b"]] + bw / 2
+        if o["a"]:
+            dash = " stroke-dasharray='6 5'" if o.get("read") else ""
+            p.append(f"<path d='M{c:.0f},96 V120 M{c:.0f},166 V196' stroke='#6a4c9c' stroke-width='3'{dash}/>")
+        else:
+            p.append(box(bx[o["b"]], 32, bw, 64, "空", "#f7f7f8", " stroke-dasharray='3 5'"))
+        for i, l in enumerate(wrap(("＊" if o.get("read") else "") + o["say"], 11)):
+            p.append(txt(c, 138 + i * 17, l, color="#53378a" if o["a"] else "#6b7685"))
+    p += [box(x, 32, w, 64, na[k]) for k, (x, w) in ax.items()] + [box(x, 196, bw, 64, nb[k], "#f3f8ef") for k, x in bx.items()]
+    fig1 = svg(306, "守りと不安の状態と、受容の状態の重なり", p)
+
+    p = []
+    for d, y0, x1, x2, col in (("AB", 24, 206, 830, "#1f5fa8"), ("BA", 24 + 58 * sum(m["dir"] == "AB" for m in data["drive"]) + 14, 830, 206, "#4b7a2b")):
+        for i, m in enumerate([m for m in data["drive"] if m["dir"] == d]):
+            y = y0 + i * 58 + 26
+            dash = " stroke-dasharray='6 5'" if m.get("read") else ""
+            p.append(f"<path d='M{x1},{y} H{x2}' stroke='{col}' stroke-width='2'{dash} marker-end='url(#b)'/>")
+            p.append(txt(518, y - 8, f"{'＊' if m.get('read') else ''}{m['when']}　⇒　{m['then']}", 14, col, 600))
+            p.append(txt(518, y + 17, m["who"], 11.5, "#4d5a6b"))
+    H = 58 * len(data["drive"]) + 50
+    p += [box(20, 16, 180, H - 32, "A　守りと不安"), box(840, 16, 180, H - 32, "B　受容", "#f3f8ef")]
+    fig2 = svg(H, "守りと不安と、受容が、互いを動かす", p)
+
+    def src(o):
+        return f"<details open><summary>出どころ</summary>{h(o['src'][0])}「{h(o['src'][1])}」</details>" if o["src"] else ""
+    rows = "".join(f"<tr><th>重なる</th><td>{h(nb[o['b']])} ＝ {h(na[o['a']]) if o['a'] else '空'}{'＊' if o.get('read') else ''}<br>{h(o['say'])}</td><td>{h(o['who'])}{src(o)}</td></tr>" for o in data["overlap"])
+    rows += "".join(f"<tr><th>{'A が B を動かす' if m['dir'] == 'AB' else 'B が A を動かす'}</th><td>{h(m['when'])} ⇒ {h(m['then'])}{'＊' if m.get('read') else ''}</td><td>{h(m['who'])}{src(m)}</td></tr>" for m in data["drive"])
+    return ("<h2>A と B のつながり</h2><p>二つは、順に並ぶのでなく、重なって動く。A は一人のその場の状態、B は一つの出来事についての状態なので、同じ人の中で、出来事の数だけ B がある（この持ち方は Claude の読み）。</p>"
+            "<h3>1　どこで重なるか</h3>" + fig1 + "<h3>2　互いを、どう動かすか</h3>" + fig2 +
+            "<p>守りがゆるむと受け容れやすくなり、受け容れると守りが要らなくなる。どちらが先かは論者で違うが、輪として見れば、どちらからでも入れる（輪と見るのは Claude の読み）。反対向きの輪もある。不安が高いままだと否認に戻り、守りが固いほど受け容れにくい。</p>"
+            f"<h3>出どころ</h3><div class='wrap'><table class='l'><thead><tr><th>つながり</th><th>中身</th><th>誰の見方か・元の文</th></tr></thead><tbody>{rows}</tbody></table></div>")
+
+
 def wrap(s, n=13):
     out = []
     while s:
@@ -122,6 +182,7 @@ def main():
         st, ev = {s[0] for s in mc["states"]}, {e[0] for e in mc["events"]}
         assert all(m["from"] in st and m["on"] in ev and (m["to"] is None or m["to"] in st) for m in mc["moves"]), mc["id"]
     pairs = [m["src"] for mc in data["machines"] for m in mc["moves"]]
+    pairs += [o["src"] for o in data["overlap"] + data["drive"] if o["src"]]
     bad = missing(pairs)
     if bad:
         raise SystemExit("本文に無い文：\n" + "\n".join(bad))
@@ -135,7 +196,7 @@ def main():
         f"<title>心の状態遷移表（試作）</title><style>{CSS}</style><h1>心の状態遷移表（試作）</h1>"
         "<p>このサイトのページに書かれている移り変わりだけを、状態遷移表に置いたもの。書かれていない升は「空」のまま残した。人を判定する表ではない。</p>"
         "<p><b class='r'>＊と破線</b>は、行き先や置き場所が Claude の読み。青は進む向き、赤は戻る向き、灰はとどまる。［ ］は条件。どの矢印も「移りうる」で、必ず移るとは書かれていない。</p>"
-        + "".join(body) + "</html>\n", encoding="utf-8")
+        + "".join(body) + links(data) + "</html>\n", encoding="utf-8")
     print(f"照らした文 {len(pairs)}、見つからない 0")
 
 
