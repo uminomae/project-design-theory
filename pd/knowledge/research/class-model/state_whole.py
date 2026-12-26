@@ -82,6 +82,24 @@ def nest(d, name):
     return frame(420, "集団の輪の中に、一人の輪が入っている図", p)
 
 
+def things(d, name):
+    """物（情報・体・お金・時間）が、見え方を通って、どの状態に効くか。"""
+    p = [f"<rect x='372' y='10' width='150' height='470' rx='24' fill='#eceaf4' stroke='#6d6396' stroke-width='2'/>"]
+    p += [txt(447, 36 + i * 20, l, 14, "#463d6e", 700) for i, l in enumerate(["何の印に", "見えるか"])] + [txt(447, 468, "（遅い層）", 12.5, "#463d6e")]
+    last = {}
+    for i, m in enumerate(d["things"]):
+        y = 92 + i * 62
+        col = {"揺": "#6a4c9c", "抱": BLUE, "守": RED}[m["to"]] if m["case"] != "食事と休息" else BLUE
+        dash = " stroke-dasharray='7 5'" if m.get("read") else ""
+        p += [f"<rect x='20' y='{y - 23}' width='330' height='46' rx='12' fill='#fff' stroke='#1b2430' stroke-width='1.4'/>",
+              txt(38, y + 5, m["what"], 14, "#1b2430", 700, "start"), txt(92, y + 5, m["case"], 14, anchor="start"),
+              f"<path d='M352,{y} H846' stroke='{col}' stroke-width='2.4'{dash} marker-end='url(#b)'/>", txt(686, y - 8, m["say"], 13.5, col, 600)]
+        last.setdefault(m["to"], []).append(y)
+    p += [box(850, ys[0] - 12, BW, 86, name[k], FILL.get(k, "#eef4fb")) for k, ys in last.items()]
+    p += ["<path d='M935,506 H185 V436' fill='none' stroke='#3f6430' stroke-width='2.4' marker-end='url(#b)'/>", txt(560, 530, "状態から物へ：いまの状態で、出せるものが変わる。人が加わると、使えるものが増える", 14, "#3f6430", 600)]
+    return frame(542, "物が、見え方を通って、状態に効く図", p)
+
+
 def diagram(d):
     p = [f"<rect x='8' y='44' width='{W - 16}' height='600' rx='34' fill='#f6faf4' stroke='#7a9a6b' stroke-width='2'/>",
          txt(34, 74, "場　人・関係・環境・仕事", 15, "#3f6430", 700, "start"),
@@ -117,7 +135,7 @@ def main():
     d = json.loads((HERE / "state_whole.json").read_text(encoding="utf-8"))
     name = {s[0]: s[1] for s in d["states"]}
     assert {m["from"] + m["to"] + m.get("way", "") for m in d["moves"]} == set(ROUTE)
-    pairs = [x["src"] for k in ("moves", "wraps", "between", "nest", "cases") for x in d[k]]
+    pairs = [x["src"] for k in ("moves", "wraps", "between", "things", "things_notes", "nest", "cases") for x in d[k]]
     bad = missing(pairs)
     if bad:
         raise SystemExit("本文に無い文：\n" + "\n".join(bad))
@@ -132,6 +150,8 @@ def main():
     rows += "".join(f"<tr><th>{h(w['name'])}</th><td>{h(w['say'])}{star(w)}</td><td>{src(w)}</td></tr>" for w in d["wraps"])
     rows += "".join(f"<tr><th>人と人</th><td>{h(name[m['row']])} {m['dir']} {h(m['say'])}{star(m)}</td><td>{src(m)}</td></tr>" for m in d["between"])
     rows += "".join(f"<tr><th>一人と集団</th><td>{h(m['say'])}{star(m)}</td><td>{src(m)}</td></tr>" for m in d["nest"])
+    rows += "".join(f"<tr><th>物：{h(m['what'])}</th><td>{h(m['case'])} → {h(name[m['to']])}。{h(m['say'])}{star(m)}</td><td>{src(m)}</td></tr>" for m in d["things"])
+    rows += "".join(f"<tr><th>物：{h(m['name'])}</th><td>{h(m['say'])}{star(m)}</td><td>{src(m)}</td></tr>" for m in d["things_notes"])
     rows += "".join(f"<tr><th>例：{h(c['name'])}</th><td>五つの状態への当てはめ＊</td><td>{src(c)}</td></tr>" for c in d["cases"])
     (HERE / "STATE-whole.html").write_text(
         "<!DOCTYPE html><html lang='ja'><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><meta name='robots' content='noindex'>"
@@ -139,9 +159,10 @@ def main():
         "<p>守りと不安、受容、やり方の見直し、負債、集団の変化を、一つの動きの別々の現れとして見る。人にも、チームにも、プロジェクトにも当てられるかを試すための図で、人を判定する図ではない。</p>"
         "<p>五つの状態と、この包み方は、Claude の案。<b class='r'>＊と破線</b>は、元の文がその場面のことだけを書いていて、全体の動きに広げたのが Claude の読み。どの矢印も「移りうる」で、必ず移るとは書いていない。箱は区切りでなく、目印。青は動いていく矢印、赤は守りへ向かう矢印。守りは悪い状態ではない。</p>"
         "<h2>1　全体</h2>" + diagram(d) +
-        "<h2>2　人と人：場は、ほかの人の輪でできている</h2><p>一人の揺れは、そばにいる人に移る。移った揺れを抱えられれば、相手の支えになる。守りに回れば、相手には圧になる。1 の図の「支え」と「圧」の一部は、外の条件でなく、そばにいる人がいまどの状態にいるかから来る。この結び方は Claude の読み。</p>" + between(d, name) +
+        "<h2>2　人と人：場は、ほかの人の輪でできている</h2><p>一人の揺れは、そばにいる人に移る。移った揺れを抱えられれば、相手の支えになる。守りに回れば、相手には圧になる。1 の図の「支え」と「圧」の一部は、外の条件でなく、そばにいる人がいまどの状態にいるかから来る。場をほかの人の輪と見ることは、このサイトの見方。矢印ごとの当てはめは Claude の読み。</p>" + between(d, name) +
         "<h2>3　一人と集団：輪の中に、輪がある</h2><p>チームや組織にも、同じ五つを当ててみた。集団の輪は一人ひとりの輪の足し算ではなく、決まりやふるまいとして残る。同じ形がくり返すという仮説と、一人と集団は似ているのでなく補い合うという論の、両方がある。ここでは決めずに、両方を出どころに並べた。</p>" + nest(d, name) +
-        "<h2>4　同じ一枚に、何が入るか</h2><p>当てはめは、どれも Claude の読み。似ていると見ているだけで、同じ法則だとは言っていない。元の話に無い所は「空」のまま残した。</p>"
+        "<h2>4　物の場：時間・お金・体・情報</h2><p>物は、状態をじかには決めない。揺れの大きさ、抱えられるか、閉じるかに効く。同じ物でも、何の印に見えるかで効き方が変わる。使うと減る入れ物のようには描かない。矢印の置き場は Claude の読み。</p>" + things(d, name) +
+        "<h2>5　同じ一枚に、何が入るか</h2><p>当てはめは、どれも Claude の読み。似ていると見ているだけで、同じ法則だとは言っていない。元の話に無い所は「空」のまま残した。</p>"
         "<div class='wrap'><table><thead><tr><th>題材 ＼ 状態</th>" + "".join(f"<th>{h(s[1])}<small>{h(s[2])}</small></th>" for s in d["states"]) + f"</tr></thead><tbody>{cases}</tbody></table></div>"
         f"<h2>出どころ</h2><div class='wrap'><table class='l'><thead><tr><th>所</th><th>中身</th><th>元の文</th></tr></thead><tbody>{rows}</tbody></table></div></html>\n", encoding="utf-8")
     print(f"状態 {len(name)}、遷移 {len(d['moves'])}、例 {len(d['cases'])}、照らした文 {len(pairs)}、見つからない 0")
