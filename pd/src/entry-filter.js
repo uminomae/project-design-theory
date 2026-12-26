@@ -100,15 +100,24 @@
     var count = el("span");
     count.setAttribute("role", "status");
     var reset = button("ac-textbtn", T.reset, function () { set({ cat: "", said: false, q: "" }, true); });
-    var copy = button("ac-textbtn", T.copy, function () {
+    // 鎖の印と、写した後のチェックの印。形は小窓の「リンクをコピー」（reader-peek.js の ICON_LINK・ICON_DONE）と同じ
+    var ICON = '<svg class="ef-copy__icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">';
+    var ICON_LINK = ICON + '<path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg>';
+    var ICON_DONE = ICON + '<path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+    function copyFace(done) {
+        copy.innerHTML = done ? ICON_DONE : ICON_LINK;
+        copy.appendChild(el("span", "", done ? T.copied : T.copy));
+    }
+    var copy = button("ac-textbtn ef-copy", "", function () {
         var link = location.origin + url(state).split("#")[0];
         var done = function () {
-            copy.textContent = T.copied;
-            setTimeout(function () { copy.textContent = T.copy; }, 1600);
+            copyFace(true);
+            setTimeout(function () { copyFace(false); }, 1600);
         };
         if (navigator.clipboard) navigator.clipboard.writeText(link).then(done, function () { prompt("URL", link); });
         else prompt("URL", link);
     });
+    copyFace(false);
     [count, reset, copy].forEach(function (n) { status.appendChild(n); });
     form.appendChild(status);
     var empty = el("p", "ac-empty", T.empty);

@@ -30,3 +30,9 @@ body.reader-flow .ef-tag:focus-visible {
     outline: 2px solid var(--gold);
     outline-offset: 2px;
 }
+body.reader-flow .ef-copy {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+}
+body.reader-flow .ef-copy__icon { flex: none; }
