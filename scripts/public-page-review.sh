@@ -86,5 +86,12 @@ case $? in
   3) printf '%s\n' "$toc"; echo "  ← 両方を開いて見て、目次に足すか、並べないわけを commit の前に決める" ;;
   *) echo "HOME と目次の突き合わせを回せなかった：python3 scripts/check-home-toc.py を単独で回して見る" >&2 ;;
 esac
+# 開いた本文の量（長い段落・文だけの章）。知らせるだけで止めない（structure.md「文章量を減らす手順」・2026-12-26）
+volume="$(python3 -I "$(dirname "$0")/check-text-volume.py")"
+case $? in
+  0) echo "本文の量の知らせ：無し（scripts/check-text-volume.py）" ;;
+  3) echo "## 開いた本文が多い読み物（content.md の 3-69）"; printf '%s\n' "$volume"; echo "  ← 表・箇条・畳み・i の小窓に移せる所が無いかを見る。筋が通るなら残してよい" ;;
+  *) echo "本文の量の検査を回せなかった：python3 -I scripts/check-text-volume.py を単独で回して見る" >&2 ;;
+esac
 echo
 echo "表を通し、当たったものを直してから：bash scripts/public-page-review.sh --done"

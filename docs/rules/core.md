@@ -155,7 +155,7 @@
 | 公開文を書く・直す | `writing.md` の当たる節。冒頭のざっくりは `gist.md`。念入りは `review.md` |
 | 公開ページを作る・直す | 点検の表（skill `public-page-review`）の §1・§2 と触ったものの節 |
 | 調べる・引用する | `sources.md`・skill `find-source` |
-| 読み物の部・章・節・目次・やり方の紹介のページ | `structure.md` |
+| 読み物の部・章・節・目次・文章量を減らす手順・やり方の紹介のページ | `structure.md` |
 | 図・図表の読み方 | `figures.md` |
 | 概念ページ | `concept-pages.md` |
 | 特定のページ・Issue | `decisions.md` のその行 |
