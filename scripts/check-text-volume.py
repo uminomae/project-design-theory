@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """読み物の、開いた本文の量を数えて知らせる（止めない）。
 
-決まりは docs/rules/structure.md「文章量を減らす手順」（pjdhiro 2026-12-26）。
+決まりは docs/rules/structure.md「文章量を減らす手順」。一段落は 140 字を目安に、長くて 280 字（pjdhiro 2026-12-26）。
 開いた本文は、章（##）の中の、畳み（details）・表・箇条・カード・引用・図の外にある段落。
 字数は、タグとリンクの行き先を外し、空白を除いて数える。作り方・出典の章は見ない。
 英語版（-en.md）は、字の数え方が合わないので見ない。
 
-知らせるのは二つ：
-- 長い段落：LONG 字を超える段落が、開いた段落の SHARE 以上で、かつ MIN_LONG 本以上ある
+知らせるのは三つ：
+- 長すぎる段落：LIMIT 字を超える段落が一本でもある
+- 長めの段落が多い：目安の LONG 字を超える段落が、開いた段落の SHARE 以上で、かつ MIN_LONG 本以上ある
 - 文だけの章：開いた地の文が PLAIN 字を超えるのに、表・箇条・畳み・図が一つも無い（小見出しだけでは足りない）
 
 使い方：
@@ -24,7 +25,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LONG, SHARE, MIN_LONG, PLAIN = 120, 0.4, 5, 600
+LONG, LIMIT, SHARE, MIN_LONG, PLAIN = 140, 280, 0.4, 5, 600
 SKIP = re.compile(r"出典|作り方|集め方|参考文献|文責|このページについて|保持論点")
 
 
@@ -72,7 +73,7 @@ def measure(source: str) -> dict:
         if sum(here) > PLAIN and not helps:
             plain.append((title.strip(), sum(here)))
     long = [n for n in paras if n > LONG]
-    return {"chapters": chapters, "paras": len(paras), "chars": sum(paras), "long": len(long),
+    return {"chapters": chapters, "paras": len(paras), "chars": sum(paras), "long": len(long), "over": sum(n > LIMIT for n in paras),
             "max": max(paras, default=0), "folds": folds, "plain": plain,
             "too_long": len(long) >= MIN_LONG and len(long) >= len(paras) * SHARE}
 
@@ -93,14 +94,16 @@ def main(argv: list[str]) -> int:
     hits = 0
     for name in files:
         m = measure((ROOT / name).read_text(encoding="utf-8"))
-        if not (m["too_long"] or m["plain"]):
+        if not (m["over"] or m["too_long"] or m["plain"]):
             continue
         hits += 1
         if everything:
             continue
         print(f"  {name}：開いた地の文 {m['chars']} 字・{m['paras']} 段落・畳み {m['folds']}")
+        if m["over"]:
+            print(f"    上限の {LIMIT} 字を超える段落が {m['over']} 本（いちばん長いものは {m['max']} 字）")
         if m["too_long"]:
-            print(f"    {LONG} 字を超える段落が {m['long']} 本（いちばん長いものは {m['max']} 字）")
+            print(f"    目安の {LONG} 字を超える段落が {m['long']} 本（いちばん長いものは {m['max']} 字）")
         for title, n in m["plain"]:
             print(f"    文だけの章（{n} 字。表・箇条・畳み・図が無い）：{title}")
     if everything:
