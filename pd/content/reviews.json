@@ -917,42 +917,6 @@
         "model": "Claude Fable 5.2"
       }
     ],
-    "influences-management.html": [
-      {
-        "kind": "ai",
-        "model": "ChatGPT（GPT-6.2 Astra）",
-        "date": "2026-12-02",
-        "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
-        "version": "1.006"
-      },
-      {
-        "kind": "ai-diff",
-        "date": "2026-12-21",
-        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
-        "version": "1.031",
-        "model": "ChatGPT（GPT-6.2 Sol）",
-        "base": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
-        "base_version": "1.006"
-      }
-    ],
-    "influences-psychology.html": [
-      {
-        "kind": "ai",
-        "model": "ChatGPT（GPT-6.2 Astra）",
-        "date": "2026-12-02",
-        "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
-        "version": "1.011"
-      },
-      {
-        "kind": "ai-diff",
-        "date": "2026-12-14",
-        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
-        "version": "1.021",
-        "model": "ChatGPT（GPT-6.2 Astra）",
-        "base": "eb09e8883b663b24918d9227b1d7adc98f429294",
-        "base_version": "1.011"
-      }
-    ],
     "information-processing-patterns.html": [
       {
         "kind": "ai",

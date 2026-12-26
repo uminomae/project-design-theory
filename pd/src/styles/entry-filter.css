@@ -1,0 +1,32 @@
+/* entry-filter.css — 項目を並べたページ（reader/influences.html・-en.html）の、項目のカード（2026-12-26）。
+   絞り込みの操作は article-cards.css の .ac-* を使う。動きは pd/src/entry-filter.js。色と字は tokens.css の変数だけ（DESIGN-RULES §0a）。 */
+body.reader-flow .ef-controls { margin-top: 1.5rem; }
+body.reader-flow .ef-entry {
+    margin: 0 0 1rem;
+    padding: 1rem 1.1rem 0.4rem;
+    background: var(--glass-bg-strong);
+    border: 1px solid var(--glass-border-soft);
+    border-radius: 10px;
+    box-shadow: var(--glass-shadow);
+}
+body.reader-flow .ef-entry[hidden],
+body.reader-flow details.sec[hidden],
+body.reader-flow .ac-textbtn[hidden] { display: none; }
+body.reader-flow .reader-article .ef-entry > h3 { margin-top: 0; }
+body.reader-flow .reader-article .ef-tags {
+    display: flex;
+    gap: 0.35rem;
+    flex-wrap: wrap;
+    margin: 0.4rem 0 0.8rem;
+}
+body.reader-flow .ef-tag {
+    font: inherit;
+    font-size: 0.75rem;
+    background: none;
+    cursor: pointer;
+}
+body.reader-flow .ef-tag:hover { color: var(--navy); border-color: var(--navy); }
+body.reader-flow .ef-tag:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 2px;
+}

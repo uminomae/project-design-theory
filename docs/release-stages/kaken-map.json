@@ -1,6 +1,6 @@
 {
  "counts": {
-  "pages": 312,
+  "pages": 313,
   "mapped_pages": 148,
   "sho": 296,
   "touched": 44,
@@ -8,7 +8,7 @@
   "chu_touched": 19,
   "dai": 13,
   "dai_touched": 8,
-  "unmapped_n": 164
+  "unmapped_n": 165
  },
  "dai": [
   {
@@ -604,7 +604,7 @@
         "unsupported-ability-models",
         "creative-thinking",
         "developmental-stages",
-        "influences-psychology",
+        "influences",
         "interpersonal-abilities",
         "trust-interpersonal",
         "psychological-safety-interpersonal",
@@ -636,7 +636,7 @@
         "psychological-well-being",
         "defense-mechanisms",
         "empathy",
-        "influences-psychology",
+        "influences",
         "love-driven-dev",
         "love-driven-dev-en",
         "personality",
@@ -2564,7 +2564,7 @@
   "helmholtz-erhaltung-der-kraft-ja": "ヘルムホルツ『力の保存について』（1847）を、日本語で読む",
   "herapath-mathematical-physics-ja": "ヘラパス『数理物理学』（1847）の、気体の運動論の所を、日本語で読む",
   "herschel-quetelet-probabilities-ja": "ハーシェル「ケトレーの確率論」（1850）を、日本語で読む",
-  "influences-psychology": "影響を受けた心理学",
+  "influences": "影響を受けた論",
   "interpersonal-abilities": "人と関わる力は、どう研究されてきたか",
   "trust-interpersonal": "信頼を、人間関係のスキルの四つの段で読む",
   "psychological-safety-interpersonal": "心理的安全性を、人間関係のスキルの四つの段で読む",

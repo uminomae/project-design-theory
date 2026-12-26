@@ -40,6 +40,10 @@ BASES = {
 # 名を変えてファイルを移したページの、前の正本とテンプレート（repo の根からのパス）。
 # git rev-list はパスの付け替えを追わないので、前のパスも数えて、版が戻らないようにする（2026-12-18）
 RENAMED = {
+    "influences.html": [
+        "pd/knowledge/research/influences-psychology/READER-influences-psychology.md",
+        "pd/scripts/reader-influences-psychology-template.html",
+    ],
     "three-axes.html": [
         "pd/knowledge/research/convergent-pointing/READER-convergent-pointing.md",
         "pd/scripts/reader-convergent-pointing-template.html",

@@ -571,16 +571,10 @@ export const TRANSLATIONS = {
     "section.references.title": "影響を受けた論",
     "section.references.body":
       "pjdhiro が影響を受けてきた論です。原典の一部は、日本語で読めます。",
-    "repo.refPsychology": "影響を受けた心理学",
-    "repo.refPsychology.href": "./reader/influences-psychology.html",
-    "repo.refPsychologyDesc":
-      "精神分析・発達心理・幸せになるための心理学。学者の名前、主要な論の短い説明、pjdhiro の印象の順に紹介する（説明と印象は一部が工事中）",
-    "repo.refManagement": "影響を受けた経営学",
-    "repo.refManagementDesc":
-      "戦略・ファイナンス・マーケティング・プロジェクトマネジメント・イノベーション・組織。読んだ版と、pjdhiro の印象の順に紹介する（印象は一部が工事中）",
-    "repo.refPhilosophy": "影響を受けた哲学",
-    "repo.refPhilosophyDesc":
-      "西田幾多郎『善の研究』から。本の短い説明と、pjdhiro の言葉を並べて紹介する（印象とほかの本は工事中）",
+    "repo.refInfluences": "影響を受けた論",
+    "repo.refInfluences.href": "./reader/influences.html",
+    "repo.refInfluencesDesc":
+      "心理学・経営学・哲学・文学。論と本を一つずつ、短い説明と pjdhiro の言葉とともに並べ、分野や語で絞り込める（説明と印象は一部が工事中）",
     "repo.screener": "ものの見方の広さスクリーナー",
     "repo.screenerDesc":
       "視座・メタ認知・インクルーシブ（包摂）の三つから、どこまでを含めて観ているかを、問いに答えて確かめる。上の端の帯では、区別を残したまま切り離さずに見ているかも見る",
@@ -1105,16 +1099,10 @@ export const TRANSLATIONS = {
     "section.references.title": "Influences",
     "section.references.body":
       "The theories that have influenced pjdhiro. Some of the source texts can be read in Japanese translation.",
-    "repo.refPsychology": "Psychology That Influenced pjdhiro",
-    "repo.refPsychology.href": "./reader/influences-psychology-en.html",
-    "repo.refPsychologyDesc":
-      "Psychoanalysis, developmental psychology, and psychology for becoming happy: the scholar, a short note on the main theory, and pjdhiro's impression; some notes are still under construction",
-    "repo.refManagement": "Management That Influenced pjdhiro",
-    "repo.refManagementDesc":
-      "Strategy, finance, marketing, project management, innovation, and organizations: the edition pjdhiro read, and pjdhiro's impression; some impressions are still under construction (Japanese)",
-    "repo.refPhilosophy": "Philosophy That Influenced pjdhiro",
-    "repo.refPhilosophyDesc":
-      "Starting from Kitaro Nishida's An Inquiry into the Good: a short note on the book, with pjdhiro's words; the impression and other books are still under construction (Japanese)",
+    "repo.refInfluences": "Theories and Books That Influenced pjdhiro",
+    "repo.refInfluences.href": "./reader/influences-en.html",
+    "repo.refInfluencesDesc":
+      "Psychology, management, philosophy and literature: each theory or book with a short explanation and pjdhiro's words, to be narrowed down by field or word; some notes are still under construction",
     "repo.screener": "Breadth-of-View Screener",
     "repo.screenerDesc":
       "Perspective, metacognition, and inclusiveness: answer the questions to see how much you take in. The top bands also look at whether things are seen as distinct yet not separate. (Japanese only)",

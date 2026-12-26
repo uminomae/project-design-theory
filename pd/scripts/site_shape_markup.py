@@ -24,7 +24,7 @@ KIND_NAME = {v: n for n, v in KINDS}
 COMMON = {"reader-menu", "reader-app", "reader-flow", "reader-peek", "reader-import", "app"}
 RUN = {"reader-microworlds", "reader-run", "reader-quiz", "reader-gravity-love"}
 SCREEN = {"reader-screener"}
-PICK = {"article-cards", "reader-release-map"}
+PICK = {"article-cards", "entry-filter", "reader-release-map"}
 # 入口は設計書 §8.3 が決めた一覧
 ENTRY = ("index.html", "reader/about.html", "reader/glossary.html", "reader/susumekata.html", "reader/psyche-asis-summary.html")
 FACES = (("ファイル", ("derive", "run", "draw", "redirect")), ("使われ方", ("package", "entry", "measure", "pick")),

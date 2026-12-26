@@ -250,29 +250,17 @@ PAGES = [
         "flow",
     ),
     (
-        ROOT / "knowledge/research/influences-psychology/READER-influences-psychology.md",
-        ROOT / "scripts/reader-influences-psychology-template.html",
-        ROOT / "reader/influences-psychology.html",
+        # 影響を受けた論（工事中）。心理学・経営学・哲学の三枚を一枚にまとめ、文学を足した（2026-12-26）
+        ROOT / "knowledge/research/influences/READER-influences.md",
+        ROOT / "scripts/reader-influences-template.html",
+        ROOT / "reader/influences.html",
         "flow",
     ),
     (
-        # 影響を受けた心理学の英語版（2026-12-25・Claude の訳・工事中）
-        ROOT / "knowledge/research/influences-psychology/READER-influences-psychology-en.md",
-        ROOT / "scripts/reader-influences-psychology-en-template.html",
-        ROOT / "reader/influences-psychology-en.html",
-        "flow",
-    ),
-    (
-        ROOT / "knowledge/research/influences-management/READER-influences-management.md",
-        ROOT / "scripts/reader-influences-management-template.html",
-        ROOT / "reader/influences-management.html",
-        "flow",
-    ),
-    (
-        # 影響を受けた哲学（工事中）。最初の一冊は西田幾多郎『善の研究』（2026-12-26）
-        ROOT / "knowledge/research/influences-philosophy/READER-influences-philosophy.md",
-        ROOT / "scripts/reader-influences-philosophy-template.html",
-        ROOT / "reader/influences-philosophy.html",
+        # 影響を受けた論の英語版（Claude の訳・工事中）
+        ROOT / "knowledge/research/influences/READER-influences-en.md",
+        ROOT / "scripts/reader-influences-en-template.html",
+        ROOT / "reader/influences-en.html",
         "flow",
     ),
     (

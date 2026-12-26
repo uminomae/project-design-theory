@@ -74,10 +74,11 @@ page	hamilton-philosophy-of-the-unconditioned-ja	01010 01040	translations/hamilt
 page	helmholtz-erhaltung-der-kraft-ja	01080 13010	translations/helmholtz-erhaltung-der-kraft-ja.html	対訳・力の保存
 page	herapath-mathematical-physics-ja	01080 13010	translations/herapath-mathematical-physics-ja.html	対訳・気体の運動論
 page	herschel-quetelet-probabilities-ja	01080 12030 12010	translations/herschel-quetelet-probabilities-ja.html	対訳・確率論
-page	influences-management	-	reader/influences-management.html	並びのページ（影響を受けた経営学の本の並び。中身は呼ぶ先のページの側）
-page	influences-philosophy	-	reader/influences-philosophy.html	並びのページ（影響を受けた哲学の本の並び。工事中。中身は呼ぶ先のページの側）
-page	influences-psychology	10030 10020	reader/influences-psychology.html	影響を受けた心理学
-page	influences-psychology-en	-	reader/influences-psychology-en.html	英語版
+page	influences	10030 10020	reader/influences.html	影響を受けた論（心理学・経営学・哲学・文学の並び。区分は前の心理学のページのもの）
+page	influences-en	-	reader/influences-en.html	英語版
+page	influences-management	-	reader/influences-management.html	転送のページ（影響を受けた論へ）
+page	influences-psychology	-	reader/influences-psychology.html	転送のページ（影響を受けた論へ）
+page	influences-psychology-en	-	reader/influences-psychology-en.html	転送のページ（影響を受けた論の英語版へ）
 page	interpersonal-abilities	10010 10020 07060	reader/interpersonal-abilities.html	社会的知能・情動知能・社会情動的スキル・集団の知能（社会心理学・知能と性格の測定・組織のチーム）
 page	trust-interpersonal	10010 10020	reader/trust-interpersonal.html	信頼・人間関係のスキル
 page	psychological-safety-interpersonal	10010 10020	reader/psychological-safety-interpersonal.html	心理的安全性・人間関係のスキル

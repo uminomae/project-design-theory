@@ -605,7 +605,7 @@ DITA の見方では、サイトの公開ページを技術文書の集まりと
 | テストコード | 7 | method-conditions・management-drivers・nonaka-complement・nonaka-complement-hs・method-frameworks・vibe-to-code・fear-stages-use（2026-12-17 に fear-stages-personality の第三部を分けた。2026-12-24 に vibe-to-code・ldd-compare を、並べてみた結果なので記録へ移した） |
 | アダプタ | 6 | mintzberg-schools・business-words（2026-12-17 にテストコードから移した）・fear-stages-personality・stages-defense・emotion-sphere・man（2026-12-18 に intrinsic-motivation-misreadings を分けて足し、witness-and-code を足した。peirce-love-abduction を外部ライブラリから移した） |
 | 目次（ファサード・map） | 8 | susumekata・knowledge-map・interpersonal-skills・abilities・design-flow・cognitive-abilities・situation-analysis・mind-state-words（2026-12-18 にテストコードから移した）。love-driven-dev を、部品に分け終えたので、やり方から移した（2026-12-23） |
-| 記録（ログ） | 5 | breath-filter・to-james・love-trajectory・influences-management・influences-psychology |
+| 記録（ログ） | 4 | breath-filter・to-james・love-trajectory・influences |
 
 - ナレッジタイプを見直した（2026-12-16・決めた）：頭脳の能力とされてきたもの・プロジェクトの現状を、どう分析するか を目次へ、忍術の伝書に書かれた、心の持ち方 を外部ライブラリへ移した。パースの創造的な愛とアブダクションを、Love と呼びたいもので読む も外部ライブラリへ移した（2026-12-18 にアダプタへ移した）。無意識とは、何か は標準ライブラリのまま。人生の駆動源は、何として見られてきたか は、まだ無い「駆動源とは」の下に入れる（一旦）。分析は `ANALYSIS-std-readings.md`。
 - 手順書は、読み物の中では主な中身とまで言えるものが無く、いちばん近い二枚を置いた。やり方の種類へ移す候補。
@@ -890,7 +890,7 @@ UML 2.5.1（OMG formal/2017-12-05）では、要素はみな、ちょうど一�
 | アダプタ | `<!--UML:interface 約束の名-->`（表のすぐ前） | 表の 2 列目からの見出し＝約束の操作。1 列目の行＝満たすもの（Realization。行の末尾の括弧書きは除いて読む）。「（満たすもの）では…」の章か、満たすものの名だけの章・小見出し（## か ###）＝その実現の中身 |
 | テストコード | `<!--UML:tests 約束の名-->`（制約が頭の文にだけあるときは `<!--UML:tests 約束の名 \| 制約の一文-->`） | 印のあとの最初の章の見出し＝使う前の制約。太字で始まる箇条＝使うときの条件。表の 1 列目の行＝確かめる場合 |
 | 記録（当ててみた結果） | `<!--UML:results 約束の名 \| 制約の一文-->`（版 1・Claude・2026-12-24） | 形はテストコードと同じに読む（§8.8 のテストコードの行の、印に一文があるもの）。図では「確かめた場合」「読むときの制約」と書く |
-| 記録 | `<!--UML:instances 型の名-->`（章が時の順でないときは `<!--UML:instances 型の名 \| 並び-->`） | 印のあとの章（「このページ」で始まる章の手前まで）＝同じ型の、時ごとの姿（InstanceSpecification）。並び＝時の順（二つ目の欄があればその並び）。🚧 試し（2026-12-19）：三つ目・四つ目の欄 `\| 種類 \| 関わり` は、型がその種類の役（role）で、役が関わりで決まることを言う。図には描かず（題から明らかなので。pjdhiro・2026-12-19）、図のプロパティと uml-model.json にだけ出す。今は influences-management の一枚だけ（調べの記録 `uml-conceptual-modeling/README.md` §9） |
+| 記録 | `<!--UML:instances 型の名-->`（章が時の順でないときは `<!--UML:instances 型の名 \| 並び-->`） | 印のあとの章（「このページ」で始まる章の手前まで）＝同じ型の、時ごとの姿（InstanceSpecification）。並び＝時の順（二つ目の欄があればその並び）。🚧 試し（2026-12-19）：三つ目・四つ目の欄 `\| 種類 \| 関わり` は、型がその種類の役（role）で、役が関わりで決まることを言う。図には描かず（題から明らかなので。pjdhiro・2026-12-19）、図のプロパティと uml-model.json にだけ出す。今は influences の一枚だけ（調べの記録 `uml-conceptual-modeling/README.md` §9） |
 
 - ページと項目（pjdhiro・2026-12-18）：種類を付けるものは、正本が md で HTML 一枚になるページと、正本が JSON の一項目で目次のページが畳んで並べる項目の二つ。項目の種類は、項目の `kind`。道具は、目次のページの印と JSON の項目から読み、ページに表を足さない（`uml_form_marks.py` の `JSON_ITEMS`）。
 - **段階ごとの言葉の受け取られ方は、テストコード（pjdhiro・2026-12-24・決めた）**：同じ言葉を、段階ごとに、伝えたいとおりに届くかを確かめる場合の並びと読む。mind-state-words の言葉ごとの項目を `kind: adapter` から `kind: test` に替え、目次のページの印を `tests` にした。中身は推測で、確かめた結果ではないので、記録ではない。概念ページややり方のページの「段階によって、どう受け取られうるか」の章は、そのページに付いたテストの章で、ページの種類は変えない（行や節に印を付けない決まり）。

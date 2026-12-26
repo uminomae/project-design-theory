@@ -2777,67 +2777,25 @@
       "zoom_title": "呼吸の音の届き方の図"
     },
     {
-      "id": "influences-management-uml",
-      "page": "influences-management",
-      "anchor": "READER-influences-management.md の UML の印の近く（段 6・ページに開いて置く）",
+      "id": "influences-uml",
+      "page": "influences",
+      "anchor": "READER-influences.md の UML の印の近く（段 6・ページに開いて置く）",
       "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
       "prompt": null,
       "inputs": [
-        "READER-influences-management.md の UML の印（instances）と章の ### の見出し"
+        "READER-influences.md の UML の印（instances）と章の ### の見出し"
       ],
       "status": "live",
-      "image": "../assets/img/uml-influences-management.svg",
-      "alt": "影響を受けた経営学の本を、分野ごとの組にして、上から読む順に並べた図。戦略：ヘンリー・ミンツバーグほか —『戦略サファリ』（初版）。ファイナンス：リチャード・ブリーリー、スチュワート・マイヤーズ —『コーポレート・ファイナンス』（第 6 版）。マーケティング：フィリップ・コトラー —『マーケティング・マネジメント 第 7 版』。プロジェクトマネジメント：PMI —『PMBOK ガイド』（第 1 版）／PMI —『PMBOK ガイド』（第 7 版）。イノベーション：クレイトン・クリステンセン —『イノベーションのジレンマ』（増補改訂版）。組織：ハーバート・A・サイモン —『経営行動』（邦訳）／野中郁次郎、竹内弘高 —『知識創造企業』（1996 年の版）／ジム・コリンズ、ジェリー・ポラス —『ビジョナリー・カンパニー』。",
-      "caption": "影響を受けた経営学の本の、分野ごとの並び（章と見出しから描いた図）",
-      "reading": null,
-      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
-      "updated": "2026-12-17",
-      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
-      "inline": true,
-      "from_uml": true,
-      "zoom_title": "影響を受けた経営学の本の図"
-    },
-    {
-      "id": "influences-philosophy-uml",
-      "page": "influences-philosophy",
-      "anchor": "READER-influences-philosophy.md の UML の印の近く（段 6・ページに開いて置く）",
-      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
-      "prompt": null,
-      "inputs": [
-        "READER-influences-philosophy.md の UML の印（instances）と章の ### の見出し"
-      ],
-      "status": "live",
-      "image": "../assets/img/uml-influences-philosophy.svg",
-      "alt": "影響を受けた哲学の本を、分野ごとの組にして、上から読む順に並べた図。日本の哲学：西田幾多郎 —『善の研究』。",
-      "caption": "影響を受けた哲学の本の、分野ごとの並び（章と見出しから描いた図）",
+      "image": "../assets/img/uml-influences.svg",
+      "alt": "影響を受けた論を、分野ごとの組にして、上から読む順に並べた図。心理学：精神分析＝ジークムント・フロイト — 転移／カール・グスタフ・ユング — 無意識と夢／河合隼雄 — 神話・民話と元型／メラニー・クライン — 対象関係／ドナルド・ウィニコット — ホールディング／ウィルフレッド・ビオン — ベータ要素／新田信也 — 悪さと弱さで分類する視点。心理学：発達心理＝スザンヌ・クック＝グロイター — 自我の発達段階／ケン・ウィルバー — 四象限／ドン・リチャード・リソ — エニアグラム。心理学：幸せになるための心理学 — 踏み台として＝エイブラハム・マズロー — 欲求の階層／マーティン・セリグマンとミハイ・チクセントミハイ — ポジティブ心理学。経営学：戦略＝ヘンリー・ミンツバーグほか —『戦略サファリ』（初版）。経営学：ファイナンス＝リチャード・ブリーリー、スチュワート・マイヤーズ —『コーポレート・ファイナンス』（第 6 版）。経営学：マーケティング＝フィリップ・コトラー —『マーケティング・マネジメント 第 7 版』。経営学：プロジェクトマネジメント＝PMI —『PMBOK ガイド』（第 1 版）／PMI —『PMBOK ガイド』（第 7 版）。経営学：イノベーション＝クレイトン・クリステンセン —『イノベーションのジレンマ』（増補改訂版）。経営学：組織＝ハーバート・A・サイモン —『経営行動』（邦訳）／野中郁次郎、竹内弘高 —『知識創造企業』（1996 年の版）／ジム・コリンズ、ジェリー・ポラス —『ビジョナリー・カンパニー』。哲学＝西田幾多郎 —『善の研究』。文学＝フランツ・カフカ —『城』。",
+      "caption": "影響を受けた論の、分野ごとの並び（章と見出しから描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
       "updated": "2026-12-26",
       "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
       "inline": true,
       "from_uml": true,
-      "zoom_title": "影響を受けた哲学の本の図"
-    },
-    {
-      "id": "influences-psychology-uml",
-      "page": "influences-psychology",
-      "anchor": "READER-influences-psychology.md の UML の印の近く（段 6・ページに開いて置く）",
-      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
-      "prompt": null,
-      "inputs": [
-        "READER-influences-psychology.md の UML の印（instances）と章の ### の見出し"
-      ],
-      "status": "live",
-      "image": "../assets/img/uml-influences-psychology.svg",
-      "alt": "影響を受けた心理学の論を、分野ごとの組にして、上から読む順に並べた図。精神分析：ジークムント・フロイト — 転移／カール・グスタフ・ユング — 無意識と夢／河合隼雄 — 神話・民話と元型／メラニー・クライン — 対象関係／ドナルド・ウィニコット — ホールディング／ウィルフレッド・ビオン — ベータ要素／新田信也 — 悪さと弱さで分類する視点。発達心理：スザンヌ・クック＝グロイター — 自我の発達段階／ケン・ウィルバー — 四象限／ドン・リチャード・リソ — エニアグラム。幸せになるための心理学 — 踏み台として：エイブラハム・マズロー — 欲求の階層／マーティン・セリグマンとミハイ・チクセントミハイ — ポジティブ心理学。",
-      "caption": "影響を受けた心理学の論の、分野ごとの並び（章と見出しから描いた図）",
-      "reading": null,
-      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
-      "updated": "2026-12-17",
-      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
-      "inline": true,
-      "from_uml": true,
-      "zoom_title": "影響を受けた心理学の論の図"
+      "zoom_title": "影響を受けた論の図"
     },
     {
       "id": "ldd-concept-definition",
