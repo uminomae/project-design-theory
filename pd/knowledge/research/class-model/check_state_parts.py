@@ -21,12 +21,22 @@ def find(slug):
     return hits[0] if hits else None
 
 
-pairs = re.findall(r"`([\w-]+)`「([^」]+)」", (HERE / "STATE-parts.md").read_text(encoding="utf-8"))
-bad = []
-for slug, quote in pairs:
-    f = find(slug)
-    if not f or plain(quote) not in plain(f.read_text(encoding="utf-8")):
-        bad.append(f"{slug}：{quote}" + ("" if f else "（ページが無い）"))
-print(f"照らした文 {len(pairs)}、見つからない {len(bad)}")
-if bad or not pairs:
-    raise SystemExit("\n".join(bad) or "照らす文が一つも無い")
+def missing(pairs):
+    bad = []
+    for slug, quote in pairs:
+        f = find(slug)
+        if not f or plain(quote) not in plain(f.read_text(encoding="utf-8")):
+            bad.append(f"{slug}：{quote}" + ("" if f else "（ページが無い）"))
+    return bad
+
+
+def main():
+    pairs = re.findall(r"`([\w-]+)`「([^」]+)」", (HERE / "STATE-parts.md").read_text(encoding="utf-8"))
+    bad = missing(pairs)
+    print(f"照らした文 {len(pairs)}、見つからない {len(bad)}")
+    if bad or not pairs:
+        raise SystemExit("\n".join(bad) or "照らす文が一つも無い")
+
+
+if __name__ == "__main__":
+    main()

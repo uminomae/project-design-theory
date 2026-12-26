@@ -1,0 +1,143 @@
+#!/usr/bin/env python3
+"""state_table.json から、状態遷移の図と表（STATE-table.html）を作る。
+
+    python3 pd/knowledge/research/class-model/state_table.py
+
+引いた文が本文に無ければ、作らずに止まる。書かれていない升は「空」と出す。"""
+import json
+import sys
+from html import escape as h
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+from check_state_parts import missing  # noqa: E402
+
+CSS = """body{font:16px/1.7 "Hiragino Sans","Noto Sans JP",sans-serif;color:#1b2430;background:#fff;margin:0 auto;padding:24px 16px 48px;max-width:1080px}
+h1{font-size:1.5rem;line-height:1.4;margin:0 0 8px}h2{font-size:1.2rem;margin:40px 0 8px}p{margin:8px 0}
+.wrap{overflow-x:auto}svg{display:block;min-width:860px;width:100%;height:auto}
+table{border-collapse:collapse;min-width:860px;width:100%;table-layout:fixed;font-size:.82rem;line-height:1.55}
+th,td{border:1px solid #c3cbd6;padding:8px;vertical-align:top;text-align:left}thead th{background:#eef2f7}tbody th{background:#f7f9fc}
+th small{font-weight:400;display:block;color:#4d5a6b}td.e{background:repeating-linear-gradient(45deg,#fff,#fff 6px,#f3f4f6 6px,#f3f4f6 12px);color:#6b7685;text-align:center;vertical-align:middle}
+.m+.m{margin-top:8px;padding-top:8px;border-top:1px dashed #c3cbd6}.m b{display:block}.r{color:#8a4b00}
+details{color:#4d5a6b}summary{cursor:pointer}"""
+
+
+def move_text(m, names):
+    to = "まま" if m["to"] == m["from"] else f"→ {names[m['to']]}" if m["to"] else "→ 行き先は空"
+    return to + ("＊" if m.get("read") else "")
+
+
+def table(mc):
+    names = {s[0]: s[1] for s in mc["states"]}
+    out = ["<div class='wrap'><table><thead><tr><th>いまの状態 ＼ きっかけ</th>" + "".join(f"<th>{h(e[1])}</th>" for e in mc["events"]) + "</tr></thead><tbody>"]
+    empty = 0
+    for s in mc["states"]:
+        row = f"<tr><th>{h(s[1])}<small>{h(s[2])}</small></th>"
+        for e in mc["events"]:
+            ms = [m for m in mc["moves"] if (m["from"], m["on"]) == (s[0], e[0])]
+            empty += not ms
+            row += "<td class='e'>空</td>" if not ms else "<td>" + "".join(
+                f"<div class='m'><b{' class=r' if m.get('read') else ''}>{h(move_text(m, names))}</b>{h(m['if'])}"
+                f"<details><summary>出どころ</summary>{h(m['src'][0])}「{h(m['src'][1])}」</details></div>" for m in ms) + "</td>"
+        out.append(row + "</tr>")
+    n = len(mc["states"]) * len(mc["events"])
+    return "".join(out) + f"</tbody></table></div><p>升 {n} のうち、書かれているもの {n - empty}、空 {empty}。</p>", n, empty
+
+
+def diagram(mc):
+    """状態を左から右へ並べ、上に進む矢印、下に戻る矢印、箱の下にとどまる理由を描く。"""
+    st, ev = mc["states"], {e[0]: e[1] for e in mc["events"]}
+    W, bw, y, bh = 1040, 150, 230, 64
+    gap = (W - 40 - bw * len(st)) / (len(st) - 1)
+    x = {s[0]: 20 + i * (bw + gap) for i, s in enumerate(st)}
+    order = [s[0] for s in st]
+    groups = {}
+    for m in mc["moves"]:
+        groups.setdefault((m["from"], m["to"]), []).append(m)
+    o = []
+
+    def text(cx, cy, lines, color="#1b2430", anchor="middle"):
+        for i, l in enumerate(lines):
+            o.append(f"<text x='{cx:.0f}' y='{cy + i * 17:.0f}' font-size='12.5' text-anchor='{anchor}' fill='{color}' paint-order='stroke' stroke='#fff' stroke-width='4'>{h(l)}</text>")
+
+    def label(ms):
+        """きっかけを一行、条件［ ］を次の行から。"""
+        return [p for m in ms for p in [("＊" if m.get("read") else "") + short(ev[m["on"]])] + (wrap(f"［{m['if']}］") if m["if"] else [])]
+
+    def short(s):
+        return {"外からの刺激で、守りがはがれる": "外からの刺激", "共感・休息など、支えが来る": "支えが来る", "起きたことを、起きたこととして見られる": "現実を見られる",
+                "人の良さを信じる気持ちが強まり、恐れが減る": "恐れが減る", "きっかけが書かれていない": "きっかけは空", "そのまま時が過ぎる": "時が過ぎる"}.get(s, s)
+
+    up = down = 0
+    for (a, b), ms in sorted(groups.items(), key=lambda g: abs(order.index(g[0][0]) - order.index(g[0][1])) if g[0][1] else 0):
+        read = all(m.get("read") for m in ms)
+        dash = " stroke-dasharray='6 5'" if read else ""
+        cx = x[a] + bw / 2
+        if a == b:
+            o.append(f"<path d='M{cx - 22:.0f},{y + bh} c-4,34 48,34 44,3' fill='none' stroke='#6b7685' stroke-width='1.6'{dash} marker-end='url(#a)'/>")
+            text(cx, y + bh + 46, label(ms), "#4d5a6b")
+        elif b is None:
+            first = a == order[0]
+            nx, tx, an = (x[a] + 24, x[a], "start") if first else (x[a] + bw - 24, x[a] + bw, "end")
+            lines = label(ms) + ["行き先は空"]
+            o.append(f"<path d='M{nx:.0f},{y} v-50' fill='none' stroke='#6b7685' stroke-width='1.6' stroke-dasharray='2 5' marker-end='url(#a)'/>")
+            text(tx, y - 62 - 17 * (len(lines) - 1), lines, "#4d5a6b", an)
+        else:
+            fwd = order.index(b) > order.index(a)
+            span = abs(order.index(b) - order.index(a))
+            sx, ex = (x[a] + bw - 18 - (span - 1) * 40, x[b] + 18 + (span - 1) * 40) if fwd else (x[a] + 14, x[b] + bw - 14)
+            lines = label(ms)
+            if fwd:
+                top = y - 46 - (span - 1) * 85
+                o.append(f"<path d='M{sx:.0f},{y} C{sx:.0f},{top} {ex:.0f},{top} {ex:.0f},{y - 3}' fill='none' stroke='#1f5fa8' stroke-width='2'{dash} marker-end='url(#a)'/>")
+                peak = y - (y - top) * .75
+                text((sx + ex) / 2, peak - 8 - 17 * (len(lines) - 1), lines, "#174a84")
+            else:
+                low = y + bh + 46
+                o.append(f"<path d='M{sx:.0f},{y + bh} C{sx:.0f},{low} {ex:.0f},{low} {ex:.0f},{y + bh + 3}' fill='none' stroke='#a23b2a' stroke-width='2'{dash} marker-end='url(#a)'/>")
+                text((sx + ex) / 2, y + bh + 56, lines, "#8a2f20")
+    for s in st:
+        o.append(f"<rect x='{x[s[0]]:.0f}' y='{y}' width='{bw}' height='{bh}' rx='14' fill='#eef4fb' stroke='#1b2430' stroke-width='1.6'/>"
+                 f"<text x='{x[s[0]] + bw / 2:.0f}' y='{y + 38}' text-anchor='middle' font-size='16' font-weight='700' fill='#1b2430'>{h(s[1])}</text>")
+    return (f"<div class='wrap'><svg viewBox='0 0 {W} 420' role='img' aria-label='{h(mc['title'])}の状態遷移図' font-family='Hiragino Sans, Noto Sans JP, sans-serif'>"
+            "<defs><marker id='a' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='context-stroke'/></marker></defs>"
+            + "".join(o) + "</svg></div>")
+
+
+def wrap(s, n=13):
+    out = []
+    while s:
+        k = n
+        while k < len(s) and (s[k] in "］、。／" or len(s) - k < 2):    # 行の頭に閉じ括弧や読点を置かない
+            k += 1
+        out.append(s[:k])
+        s = s[k:]
+    return out
+
+
+def main():
+    data = json.loads((HERE / "state_table.json").read_text(encoding="utf-8"))
+    for mc in data["machines"]:
+        st, ev = {s[0] for s in mc["states"]}, {e[0] for e in mc["events"]}
+        assert all(m["from"] in st and m["on"] in ev and (m["to"] is None or m["to"] in st) for m in mc["moves"]), mc["id"]
+    pairs = [m["src"] for mc in data["machines"] for m in mc["moves"]]
+    bad = missing(pairs)
+    if bad:
+        raise SystemExit("本文に無い文：\n" + "\n".join(bad))
+    body = []
+    for mc in data["machines"]:
+        t, n, empty = table(mc)
+        print(f"{mc['id']}：遷移 {len(mc['moves'])}、升 {n}、空 {empty}")
+        body.append(f"<h2>{h(mc['id'])}　{h(mc['title'])}</h2>{diagram(mc)}{t}")
+    (HERE / "STATE-table.html").write_text(
+        "<!DOCTYPE html><html lang='ja'><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><meta name='robots' content='noindex'>"
+        f"<title>心の状態遷移表（試作）</title><style>{CSS}</style><h1>心の状態遷移表（試作）</h1>"
+        "<p>このサイトのページに書かれている移り変わりだけを、状態遷移表に置いたもの。書かれていない升は「空」のまま残した。人を判定する表ではない。</p>"
+        "<p><b class='r'>＊と破線</b>は、行き先や置き場所が Claude の読み。青は進む向き、赤は戻る向き、灰はとどまる。［ ］は条件。どの矢印も「移りうる」で、必ず移るとは書かれていない。</p>"
+        + "".join(body) + "</html>\n", encoding="utf-8")
+    print(f"照らした文 {len(pairs)}、見つからない 0")
+
+
+if __name__ == "__main__":
+    main()
