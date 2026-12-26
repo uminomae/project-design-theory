@@ -558,6 +558,14 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 
 </details>
 
+#### <a id="cm-disagree"></a>「違う」と言われても、受け入れられていると感じるのは
+
+付き合いの長さだけでは、決まらないようです。米国の恋人と夫婦、176 組の調査があります。恋人は、良く評価してくれる相手ほど親密だと答えました。夫婦では、自分で思うとおりに見てくれる相手のほうが親密で、自己評価の低い人でも同じです。この違いは、付き合いの長さでは説明できませんでした。
+
+二次創作の書き手への聞き取りでは、信頼のできた友人になら、「うまくいっていない」と正直に言いやすいと話した人がいます。書き手のほうも、相手がどういうつもりで言っているかを知っています。長い付き合いも、[添えられた一言](#cm-rank)も、「違う」の意図を読む手がかりになるのかもしれません（見立て）。
+
+親密なら受け入れられている、とも限りません。先の調査では、相手を低く評価した配偶者は、人としても低く見がちでした。
+
 届き方は、言葉の中身だけでは決まらないようです。届ける側にも、事情があります。
 
 ### <span class="toc-sec"></span>支える側は、だれに支えられるか
@@ -613,6 +621,8 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 - Brummelman, E., et al. (2014). [On feeding those hungry for praise](https://pure.uva.nl/ws/files/22394371/On_feeding_those_hungry_for_praise.pdf). *Journal of Experimental Psychology: General*, 143(1), 9–14. [DOI 10.1037/a0031917](https://doi.org/10.1037/a0031917)。引いた所：研究 2（8〜13 歳、313 人）
 - Nemeth, C. J., & Ormiston, M. (2007). [Creative idea generation: Harmony versus stimulation](https://web.archive.org/web/20230701132014/https://escholarship.org/content/qt72b658w9/qt72b658w9.pdf)（著者の原稿。Wayback の写し）. *European Journal of Social Psychology*, 37(3), 524–535. [DOI 10.1002/ejsp.373](https://doi.org/10.1002/ejsp.373)。米国の女子学生 41 組
 - Nemeth, C. J., et al. (2004). [The liberating role of conflict in group creativity](https://web.archive.org/web/20220131005806/https://escholarship.org/content/qt4k70n7v8/qt4k70n7v8.pdf)（著者の原稿。Wayback の写し）. *European Journal of Social Psychology*, 34(4), 365–374. [DOI 10.1002/ejsp.210](https://doi.org/10.1002/ejsp.210)。引いた所：話し合いの案の数
+- Swann, W. B., Jr., De La Ronde, C., & Hixon, J. G. (1994). [Authenticity and Positivity Strivings in Marriage and Courtship](https://web.archive.org/web/20201028151804/https://labs.la.utexas.edu/swann/files/2016/03/swAPSMC94.PDF)（著者の研究室の頁。Wayback の写し）. *Journal of Personality and Social Psychology*, 66(5), 857–869. [DOI 10.1037/0022-3514.66.5.857](https://doi.org/10.1037/0022-3514.66.5.857)。引いた所：結果と付録 B
+- Cheng, R., & Frens, J. (2022). [Feedback Exchange and Online Affinity](https://arxiv.org/abs/2209.12810). *Proceedings of the ACM on Human-Computer Interaction*, 6(CSCW2), 402. [DOI 10.1145/3555127](https://doi.org/10.1145/3555127)。29 人。引いた所：4.1.3
 
 </details>
 
@@ -688,7 +698,7 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 - 本や道具や、顔の見えない読み手からの支えは、創り続ける力になるのか。守りになっている時を、本人は見分けられるのか（「[本へ向かうのは](#cm-reading)」）。
 - 無力だと見られていると感じさせずに届く支えは、創る時にも働くのか。
 - 助言が届くのは、自分で求めたからか、受け入れられていると感じるからか（「[教えるのと聴くのは](#cm-teach)」）。
-- 「違う」と言われても受け入れられていると感じられるのは、付き合いの長さによるのか、言われ方によるのか（「[受け入れられていると感じるのは](#cm-accepted)」）。
+- 「違う」の意図が読めれば、付き合いが浅くても、受け入れられていると感じられるのか（「[「違う」と言われても](#cm-disagree)」）。
 
 ## このページの作り方
 
