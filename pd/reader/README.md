@@ -208,6 +208,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `asis-tobe-loops.html` | `knowledge/research/asis-tobe-loops/READER-asis-tobe-loops.md`（プロジェクトデザインフローの作り方〔2026-12-25 に組み直し。はじめの題は「As-Is から To-Be への途中で、ずれに気づいたら」〕・自作ライブラリ・2026-12-24・随時更新中。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `design-words.html` | `knowledge/research/design-words/READER-design-words.md`（デザインルールとかデザインパターンとか、言葉をどう使い分けるの？・2026-12-25・工事中・noindex。表と出典は `design-words.json` から `scripts/design_words_markup.py` が組む。ほかのページは `<!--DW:id-->` の印で小窓に呼ぶ） | flow |
 | `design-rules.html` | `knowledge/research/design-rules/READER-design-rules.md`（プロジェクトデザインの方法のデザイン・目次・2026-12-25・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
+| `what-to-use-when.html` | `knowledge/research/what-to-use-when/READER-what-to-use-when.md`（こんなときは・目次・2026-12-26・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `shelf-project-patterns.html` | `knowledge/research/reader-shelves/READER-shelf-project-patterns.md`（プロジェクトのデザインパターンを見るページ。やり方のページの題と一行の説明を並べただけの棚・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下。載せたページの下に、前へ・次へが付く） | flow |
 | `shelf-situation-analysis.html` | `knowledge/research/reader-shelves/READER-shelf-situation-analysis.md`（現状分析のやり方を見るページ。やり方のページの題と一行の説明を並べただけの棚・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下。載せたページの下に、前へ・次へが付く） | flow |
 | `project-guides.html` | `knowledge/research/similar-guides/READER-project-guides.md`（プロジェクトを設計する人のためのガイド・目次・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |

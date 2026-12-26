@@ -949,6 +949,13 @@ PAGES = [
         "flow",
     ),
     (
+        # こんなときは（困りごとからやり方を逆引きする目次・工事中・noindex・2026-12-26）
+        ROOT / "knowledge/research/what-to-use-when/READER-what-to-use-when.md",
+        ROOT / "scripts/reader-what-to-use-when-template.html",
+        ROOT / "reader/what-to-use-when.html",
+        "flow",
+    ),
+    (
         # デザインルールとかデザインパターンとか、言葉をどう使い分けるの？（工事中・noindex・2026-12-25）。
         # 表は design-words.json から <!--DESIGN-WORDS--> に差し込む。表（#dw-table）を、ほかのページから <!--DW:id--> の印の小窓で開く
         ROOT / "knowledge/research/design-words/READER-design-words.md",
