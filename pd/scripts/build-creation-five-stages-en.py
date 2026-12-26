@@ -24,7 +24,7 @@ COLS, ROWS = [612, 864, 1117, 1370], [757, 815, 874, 933, 992, 1051, 1109]
 # (x0, y0, x1, y1, 字は明るいか)
 ERASE = [(520, 15, 1480, 145, False), (60, 180, 335, 365, True), (450, 185, 800, 360, False),
          (835, 180, 1175, 365, False), (1272, 185, 1575, 328, False), (1272, 328, 1628, 360, False), (1704, 185, 2002, 360, True),
-         (680, 1115, 1300, 1148, False)]
+         (630, 1115, 1350, 1148, False)]
 ERASE += [(COLS[c] + 4, ROWS[r] + 5, COLS[c + 1] - 4, ROWS[r + 1] - 5, False) for r in range(6) for c in range(3) if r or c]
 
 STAGES = [
@@ -85,7 +85,7 @@ def main():
             if t:
                 mid = ((COLS[c] + COLS[c + 1]) / 2, (ROWS[r] + ROWS[r + 1]) / 2)
                 put(d, mid, t, font("bold", 24 if len(t) < 20 else 18), DARK, "mm", COLS[c + 1] - COLS[c] - 10)
-    put(d, (990, 1132), "The five stages do not always proceed in order. They run at the same time and enter into one another.",
+    put(d, (990, 1132), "The five stages look like steps, and they also look as if they happen at the same time.",
         font("demi", 20), GREY, "mm", 1000)
     img.save(OUT, quality=90)
     # 日本語版の共有画像と同じく、下の注の行を落として 1200×630 にする

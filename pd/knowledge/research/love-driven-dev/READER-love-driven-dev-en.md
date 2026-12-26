@@ -480,7 +480,7 @@ As for the vortex, value, including the value on the imaginary axis seen in the 
 
 Words and prices that have become a bundle become part of the field again, and enter into the next meeting and into how makers put things in.
 
-The five stages do not necessarily proceed in order in one pass. They run at the same time and enter into one another. If the maker's side also has the same five stages, it may also be possible to see it as two vortices meeting at an edge.
+The five stages look like steps taken one after another, and they also look as if they happen at the same time. It cannot be said that they go in order, nor that they all run in parallel. If the maker's side also has the same five stages, it may also be possible to see it as two vortices meeting at an edge.
 
 </details>
 

@@ -30,7 +30,7 @@
 <text class="uml-link__name" x="352.9" y="443" font-size="19" text-anchor="start" fill="#0f172a">束 = 渦どうしが影響し合い、新しい形として残る集まり</text>
 </a>
 <path class="uml-link__edge" d="M20 548H1168L1180 560V636H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1168 548V560H1180" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="582" font-size="17" text-anchor="start" fill="#0f172a">{順に進むとは限らず、同時に走り、入り込み合う}</text>
+<text x="36" y="582" font-size="17" text-anchor="start" fill="#0f172a">{段階を踏んでいるようにも、同時に起きているようにも見える}</text>
 <text x="36" y="614" font-size="17" text-anchor="start" fill="#0f172a">{定義は暫定}</text>
 <polyline points="865.1,448 1192,448 1192,592.0 1180,592.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
