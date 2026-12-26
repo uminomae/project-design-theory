@@ -3474,6 +3474,8 @@ GLOSSARY_OUT = ROOT / "reader/glossary.html"
 def main() -> None:
     # おまけの魔導書の図は、ナレッジタイプの図を辞書の表で置き換えて作る。図の直しに追うため、先に作り直す（2026-12-17）
     subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "build-grimoire-figure.py")], check=True)
+    # ノート「AI に OJT」の 1・2 章の図は、JSON の正本から描く（2026-12-27）
+    subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "build-ai-ojt-figures.py")], check=True)
     # ページどうしの関連の図の JSON は、印が変わっていれば作り直す。図だけのページの一覧がこれを読む（2026-12-26）
     subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "uml_relations.py")], check=True)
     for src, tpl, out, style in PAGES:
