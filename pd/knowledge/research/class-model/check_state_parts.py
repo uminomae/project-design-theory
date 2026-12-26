@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""STATE-parts.md の「`ページの名`「本文の文」」が、本当に本文にあるかを照らす。
+"""STATE-parts.md と STATE-needs.md の「`ページの名`「本文の文」」が、本当に本文にあるかを照らす。
 
     python3 -I pd/knowledge/research/class-model/check_state_parts.py"""
 import re
@@ -31,7 +31,7 @@ def missing(pairs):
 
 
 def main():
-    pairs = re.findall(r"`([\w-]+)`「([^」]+)」", (HERE / "STATE-parts.md").read_text(encoding="utf-8"))
+    pairs = re.findall(r"`([\w-]+)`「([^」]+)」", "".join((HERE / n).read_text(encoding="utf-8") for n in ("STATE-parts.md", "STATE-needs.md")))
     bad = missing(pairs)
     print(f"照らした文 {len(pairs)}、見つからない {len(bad)}")
     if bad or not pairs:

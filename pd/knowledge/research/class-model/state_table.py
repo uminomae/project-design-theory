@@ -67,7 +67,7 @@ def diagram(mc):
 
     def short(s):
         return {"外からの刺激で、守りがはがれる": "外からの刺激", "共感・休息など、支えが来る": "支えが来る", "起きたことを、起きたこととして見られる": "現実を見られる",
-                "人の良さを信じる気持ちが強まり、恐れが減る": "恐れが減る", "きっかけが書かれていない": "きっかけは空", "そのまま時が過ぎる": "時が過ぎる"}.get(s, s)
+                "人の良さを信じる気持ちが強まり、恐れが減る": "恐れが減る", "きっかけが書かれていない": "きっかけは空", "そのまま時が過ぎる": "時が過ぎる", "手がかりを渡されていない": "手がかりが無い", "同じずれが、直してもまた出る": "同じずれがまた出る", "つなぐ先が無くて止まる": "つなげずに止まる", "先に決めた条件に当たる": "決めた条件に当たる", "いつ移るかは、決められない": "いつかは空"}.get(s, s)
 
     up = down = 0
     for (a, b), ms in sorted(groups.items(), key=lambda g: abs(order.index(g[0][0]) - order.index(g[0][1])) if g[0][1] else 0):
@@ -122,7 +122,7 @@ def box(x, y, w, bh, s, fill="#eef4fb", extra=""):
 
 def links(data):
     """A と B のつながり：重なり（同じ時に、どこにいるか）と、動かし合い。"""
-    A, B = data["machines"]
+    A, B = data["machines"][:2]
     na, nb = ({s[0]: s[1] for s in m["states"]} for m in (A, B))
     bw, gap = 150, 62.5
     bx = {s[0]: 20 + i * (bw + gap) for i, s in enumerate(B["states"])}
@@ -191,12 +191,14 @@ def main():
         t, n, empty = table(mc)
         print(f"{mc['id']}：遷移 {len(mc['moves'])}、升 {n}、空 {empty}")
         body.append(f"<h2>{h(mc['id'])}　{h(mc['title'])}</h2>{diagram(mc)}{t}")
+        if mc["id"] == "B":
+            body.append(links(data))
     (HERE / "STATE-table.html").write_text(
         "<!DOCTYPE html><html lang='ja'><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><meta name='robots' content='noindex'>"
-        f"<title>心の状態遷移表（試作）</title><style>{CSS}</style><h1>心の状態遷移表（試作）</h1>"
+        f"<title>状態遷移表（試作）</title><style>{CSS}</style><h1>状態遷移表（試作）</h1>"
         "<p>このサイトのページに書かれている移り変わりだけを、状態遷移表に置いたもの。書かれていない升は「空」のまま残した。人を判定する表ではない。</p>"
         "<p><b class='r'>＊と破線</b>は、行き先や置き場所が Claude の読み。青は進む向き、赤は戻る向き、灰はとどまる。［ ］は条件。どの矢印も「移りうる」で、必ず移るとは書かれていない。</p>"
-        + "".join(body) + links(data) + "</html>\n", encoding="utf-8")
+        + "".join(body) + "</html>\n", encoding="utf-8")
     print(f"照らした文 {len(pairs)}、見つからない 0")
 
 
