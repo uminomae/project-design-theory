@@ -2121,6 +2121,13 @@ PAGES = [
         "flow",
     ),
     (
+        # ただ感じるとは（標準ライブラリ・工事中の下書き・題と slug は仮）。感じることを、指さすことの手前で切り出す（2026-12-26）
+        ROOT / "knowledge/research/just-feeling/READER-just-feeling.md",
+        ROOT / "scripts/reader-just-feeling-template.html",
+        ROOT / "reader/just-feeling.html",
+        "flow",
+    ),
+    (
         # 自己受容とは（標準ライブラリ・工事中）。見かけだけのものと、腹に落ちたものの違いを見る（2026-12-26）
         ROOT / "knowledge/research/self-acceptance/READER-self-acceptance.md",
         ROOT / "scripts/reader-self-acceptance-template.html",

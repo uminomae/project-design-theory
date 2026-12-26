@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/just-feeling.html を直接編集しないでください。
+  正本:   knowledge/research/just-feeling/READER-just-feeling.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「ただ感じるとは」のページです。「ただ感じる」が何を指すかの概念ページ（工事中・下書き）。湧いている感じに、名前も判断も足さず、変えようともせずに、そのまま感じていること。西田幾多郎・ジェームズ・パーリ語の経典・ジェンドリン・ACT の言い方を並べ、止観・受容・感情との違いを見る。 感じたものを指さす所は shikan.html、深い受容に要るものは acceptance-names.html、する順は emotional-processing-mine.html にある。題と URL は仮。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="std-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：一つだけ：概念ページの章の順（多くが工事中）。台帳に載る">
+    <title>ただ感じるとは | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/just-feeling.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="「ただ感じる」が何を指すかの概念ページ（工事中・下書き）。湧いている感じに、名前も判断も足さず、変えようともせずに、そのまま感じていること。西田幾多郎・ジェームズ・パーリ語の経典・ジェンドリン・ACT の言い方を並べ、止観・受容・感情との違いを見る。">
+    <meta property="og:title" content="ただ感じるとは">
+    <meta property="og:description" content="「ただ感じる」が何を指すかの概念ページ（工事中・下書き）。湧いている感じに、名前も判断も足さず、変えようともせずに、そのまま感じていること。西田幾多郎・ジェームズ・パーリ語の経典・ジェンドリン・ACT の言い方を並べ、止観・受容・感情との違いを見る。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/just-feeling.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="ただ感じるとは">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-26">
+    <meta property="article:modified_time" content="2026-12-26">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "ただ感じるとは",
+          "description": "「ただ感じる」が何を指すかの概念ページ（工事中・下書き）。湧いている感じに、名前も判断も足さず、変えようともせずに、そのまま感じていること。西田幾多郎・ジェームズ・パーリ語の経典・ジェンドリン・ACT の言い方を並べ、止観・受容・感情との違いを見る。",
+          "keywords": "ただ感じる, 感じる, 純粋経験, 受, 止観, 概念ページ, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/just-feeling.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/just-feeling.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "ただ感じる", "url": "https://uminomae.github.io/project-design-theory/reader/just-feeling.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "ja",
+          "datePublished": "2026-12-26",
+          "dateModified": "2026-12-26",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "ただ感じる"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「ただ感じるとは」のページです。「ただ感じる」が何を指すかの概念ページ（工事中・下書き）。湧いている感じに、名前も判断も足さず、変えようともせずに、そのまま感じていること。西田幾多郎・ジェームズ・パーリ語の経典・ジェンドリン・ACT の言い方を並べ、止観・受容・感情との違いを見る。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2026-12-26<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/just-feeling/READER-just-feeling.md">GitHub の原稿</a><br>
+                注記：まだ途中の下書きで、題も仮のものです。🚧 の章は、工事中です。
+            </div>
+            <header class="reader-hero">
+                <h1>ただ感じるとは <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">名前も判断も足さず、変えようともしない所</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="jf-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が出典を調べ、「ただ感じる」という概念を解説しています。</p>
+<p>問い：「ただ感じる」とは、何をしていることなのでしょうか。</p>
+<p>今のところの答え：湧いている感じに、名前も判断も足さず、変えようともせずに、そのまま感じていることです。</p>
+<p>骨格：一旦の定義から始め、哲学・仏教・心理学での言われ方を並べ、似たものとの違いを見て、止観や受容とのつながりへ進みます。</p>
+</div>
+
+<p>感じたものを、心で指さして確かめる所は、次のページにあります。</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="shikan.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">止観とは</span><span class="reader-linkcard__sub">心を静める止と、ありのままに観る観を、離さずに修める行。原典と、pjdhiro の実践を並べて見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/shikan.html</span></span>
+</a>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>足の裏が床に触れています。胸のあたりが、少し重いかもしれません。それを「ただ感じる」とは、何をしていることなのでしょうか。気づくことや、受け容れることとは、どこが違うのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>感じは、名前が付く前から、もう感じられています。それを「悲しみだ」と名付けたり、良い悪いを決めたり、消そうとしたりせずに、感じているままでいる。このページは、そこを「ただ感じる」と呼びます（<a href="#jf-definition">一旦の定義</a>）。</p>
+<p>哲学・仏教・心理学の論は、それぞれ違う目的で、近い所を書いてきました（<a href="#jf-sayings">これまでの言われ方</a>）。感じていることを確かめ、指さすのは、その次の動きとして、止観の側に置きます。二つは続いていて、切り離せません（<a href="#jf-shikan">止観との切れ目</a>）。</p>
+</div>
+
+<details id="fig-just-feeling-definition-props" data-peek hidden><summary>ただ感じるのクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
+<li>クラス：「ただ感じる」</li>
+<li>性質（属性）：「感じるもの」「足さないもの」「感じている私（仮の切れ目）」</li>
+<li>つながり（関連）：「止観」「受容」「感情処理」</li>
+<li>区別するもの：「内受容」「感情」「共感」</li>
+<li>制約：「何も感じない、静かな心と読まない」「感情のままに動くことと読まない」「西田の純粋経験と、同じものと読まない」</li>
+<li>下位の組（近い所を何と呼ぶか）：「純粋経験（西田）」「じかに知ること（ジェームズ）」「受（パーリ語の経典）」「感じられている過程（ジェンドリン）」「守りなしに感じること（ヘイズたち）」「このサイトの一旦の定義」</li>
+<li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>ただ感じるのクラス図</b> <a class="info-i" href="#fig-just-feeling-definition-props" aria-label="ただ感じるのクラス図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-just-feeling-definition" data-zoom data-zoom-title="ただ感じるのクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 780" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「ただ感じる」のクラスがあります。性質は、「感じるもの」（体の感覚・感情・浮かんでくる思い）、「足さないもの」（名前・良し悪しの判断・変えようとすること）、「感じている私（仮の切れ目）」（まだ確かめていない）です。下位の組「近い所を何と呼ぶか」に、「純粋経験（西田）」「じかに知ること（ジェームズ）」「受（パーリ語の経典）」「感じられている過程（ジェンドリン）」「守りなしに感じること（ヘイズたち）」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「止観」（感じたものを、確かめ、指さす）、「受容」（深い受容は、感じることを通る）、「感情処理」（はじめの段で、心をそろえる）へ伸びます。区別の線が、「内受容」（体の内側の変化を感じる働きの名）、「感情」（湧いてくるものの側の名）、「共感」（相手の気持ちに向かう）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める三つの制約の注があります：「何も感じない、静かな心と読まない」「感情のままに動くことと読まない」「西田の純粋経験と、同じものと読まない」。">
+<rect width="1440" height="780" fill="#ffffff"/>
+<rect x="555.9" y="110" width="568.2" height="246" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">ただ感じる</text>
+<rect x="555.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="630.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="630.9" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="630.9,70 630.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M622.9,94.0 L630.9,110 L638.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="640.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="555.9" y1="178" x2="1124.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#ただ感じるを一旦どう定義するか" aria-label="性質「感じるもの」の章へ"><title>性質「感じるもの」の章へ</title>
+<rect class="uml-link__hit" x="561.9" y="185" width="556.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="573.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">感じるもの = 体の感覚・感情・浮かんでくる思い</text>
+</a>
+<a class="uml-link" href="#ただ感じるを一旦どう定義するか" aria-label="性質「足さないもの」の章へ"><title>性質「足さないもの」の章へ</title>
+<rect class="uml-link__hit" x="561.9" y="241" width="556.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="573.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">足さないもの = 名前・良し悪しの判断・変えようとすること</text>
+</a>
+<a class="uml-link" href="#ただ感じるを一旦どう定義するか" aria-label="性質「感じている私（仮の切れ目）」の章へ"><title>性質「感じている私（仮の切れ目）」の章へ</title>
+<rect class="uml-link__hit" x="561.9" y="297" width="556.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="573.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">感じている私（仮の切れ目） = まだ確かめていない</text>
+</a>
+<a class="uml-link" href="shikan.html" aria-label="止観のページへ"><title>止観のページへ</title>
+<rect x="20" y="40" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="69.0" font-size="18" text-anchor="middle" fill="#0f172a">止観</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="55.0" font-size="15" text-anchor="start" fill="#334155">感じたものを、確かめ、指さす</text>
+<polyline points="230,62.0 476,62.0 555.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="acceptance.html" aria-label="受容のページへ"><title>受容のページへ</title>
+<rect x="20" y="100" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="129.0" font-size="18" text-anchor="middle" fill="#0f172a">受容</text>
+<path transform="translate(210 104) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="115.0" font-size="15" text-anchor="start" fill="#334155">深い受容は、感じることを通る</text>
+<polyline points="230,122.0 476,122.0 555.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
+<rect x="20" y="160" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="189.0" font-size="18" text-anchor="middle" fill="#0f172a">感情処理</text>
+<path transform="translate(210 164) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="175.0" font-size="15" text-anchor="start" fill="#334155">はじめの段で、心をそろえる</text>
+<polyline points="230,182.0 476,182.0 555.9,182.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<rect x="20" y="220" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="249.0" font-size="18" text-anchor="middle" fill="#0f172a">内受容</text>
+<text x="256" y="235.0" font-size="11" text-anchor="start" fill="#334155">«区別» 体の内側の変化を感じる働きの名</text>
+<polyline points="555.9,242.0 476,242.0 230,242.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,234.0 L230,242.0 L246.0,250.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<a class="uml-link" href="emotion.html" aria-label="感情のページへ"><title>感情のページへ</title>
+<rect x="20" y="280" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="309.0" font-size="18" text-anchor="middle" fill="#0f172a">感情</text>
+<path transform="translate(210 284) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="256" y="295.0" font-size="14" text-anchor="start" fill="#334155">«区別» 湧いてくるものの側の名</text>
+<polyline points="555.9,302.0 476,302.0 230,302.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,294.0 L230,302.0 L246.0,310.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<a class="uml-link" href="empathy.html" aria-label="共感のページへ"><title>共感のページへ</title>
+<rect x="20" y="340" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="369.0" font-size="18" text-anchor="middle" fill="#0f172a">共感</text>
+<path transform="translate(210 344) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="256" y="355.0" font-size="15" text-anchor="start" fill="#334155">«区別» 相手の気持ちに向かう</text>
+<polyline points="555.9,342 476,362.0 230,362.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,354.0 L230,362.0 L246.0,370.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
+<path class="uml-link__edge" d="M1179.1 40H1408.0L1420.0 52V84H1179.1Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1299.1" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>
+</a>
+<polyline points="1124.1,154 1153.1,154 1153.1,62 1179.1,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<path class="uml-link__edge" d="M1179.1 100H1408.0L1420.0 112V144H1179.1Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 100V112H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1299.1" y="128" font-size="14" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+</a>
+<polyline points="1124.1,154 1153.1,154 1153.1,122 1179.1,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="840,416 840.0,372.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,356 L848.0,372.0 L832.0,372.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="408" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 近い所を何と呼ぶか</text>
+<line x1="12" y1="416" x2="1275.0" y2="416" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="416" x2="405.0" y2="450" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#ただ感じるはこれまでどう言われてきたか" aria-label="「純粋経験（西田）」の章へ"><title>「純粋経験（西田）」の章へ</title>
+<rect x="275.0" y="450" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="485" font-size="17" text-anchor="middle" fill="#0f172a">純粋経験（西田）</text>
+</a>
+<line x1="695.0" y1="416" x2="695.0" y2="450" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#ただ感じるはこれまでどう言われてきたか" aria-label="「じかに知ること（ジェームズ）」の章へ"><title>「じかに知ること（ジェームズ）」の章へ</title>
+<rect x="565.0" y="450" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="485" font-size="17" text-anchor="middle" fill="#0f172a">じかに知ること（ジェームズ）</text>
+</a>
+<line x1="985.0" y1="416" x2="985.0" y2="450" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#ただ感じるはこれまでどう言われてきたか" aria-label="「受（パーリ語の経典）」の章へ"><title>「受（パーリ語の経典）」の章へ</title>
+<rect x="855.0" y="450" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="485" font-size="17" text-anchor="middle" fill="#0f172a">受（パーリ語の経典）</text>
+</a>
+<line x1="1275.0" y1="416" x2="1275.0" y2="450" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#ただ感じるはこれまでどう言われてきたか" aria-label="「感じられている過程（ジェンドリン）」の章へ"><title>「感じられている過程（ジェンドリン）」の章へ</title>
+<rect x="1145.0" y="450" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="485" font-size="14" text-anchor="middle" fill="#0f172a">感じられている過程（ジェンドリン）</text>
+</a>
+<line x1="12" y1="516" x2="985.0" y2="516" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="416" x2="12" y2="516" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="516" x2="695.0" y2="550" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#ただ感じるはこれまでどう言われてきたか" aria-label="「守りなしに感じること（ヘイズたち）」の章へ"><title>「守りなしに感じること（ヘイズたち）」の章へ</title>
+<rect x="565.0" y="550" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="585" font-size="14" text-anchor="middle" fill="#0f172a">守りなしに感じること（ヘイズたち）</text>
+</a>
+<line x1="985.0" y1="516" x2="985.0" y2="550" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#ただ感じるはこれまでどう言われてきたか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
+<rect x="855.0" y="550" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="985.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+</a>
+<path class="uml-link__edge" d="M20 640H1408L1420 652V760H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 640V652H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="674" font-size="17" text-anchor="start" fill="#0f172a">{何も感じない、静かな心と読まない}</text>
+<text x="36" y="706" font-size="17" text-anchor="start" fill="#0f172a">{感情のままに動くことと読まない}</text>
+<text x="36" y="738" font-size="17" text-anchor="start" fill="#0f172a">{西田の純粋経験と、同じものと読まない}</text>
+<polyline points="1124.1,336 1432,336 1432,700.0 1420,700.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>ただ感じるを一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
+
+<details class="acc"><summary>要点 — 定義・このページの視点・効く条件</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>中身</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="項目">このページの定義</td>
+<td data-label="中身">ただ感じるとは、湧いている感じに、名前も判断も足さず、変えようともせずに、そのまま感じていることです。</td>
+</tr>
+<tr>
+<td data-label="項目">このページの視点</td>
+<td data-label="中身">感じることを、確かめる・指さすことの手前で切り出して見る</td>
+</tr>
+<tr>
+<td data-label="項目">効く条件</td>
+<td data-label="中身">🚧 工事中</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="ただ感じるを一旦どう定義するか" open><summary><h2 class="sec-h2">「ただ感じる」を、一旦どう定義するか</h2></summary><div class="secbody">
+
+
+<p><a id="jf-definition"></a>このページは、「ただ感じる」を、一旦次のように置きます。</p>
+<p><strong>ただ感じるとは、湧いている感じに、名前も判断も足さず、変えようともせずに、そのまま感じていることです。</strong></p>
+<ul>
+<li><strong>感じるもの</strong>：足の裏の感覚、呼吸、胸の重さ、悲しさや苛立ち。ふと浮かんでくる思いも、浮かんでいる感じとして入れます。</li>
+<li><strong>足さないもの</strong>：「これは不安だ」という名前、「感じてはいけない」という判断、消そう・長引かせようとする動き。</li>
+</ul>
+<p>足してしまったら失敗、という意味ではありません。名前も判断も、ふだんはすぐに湧いてきます。湧いてきたら、それもまた、感じられているものの一つです。</p>
+<p>「ただ」の三つの中身は、次の章の論から、Claude が取り出してまとめたものです。</p>
+</div></details><details class="sec" id="ただ感じるはこれまでどう言われてきたか" open><summary><h2 class="sec-h2">「ただ感じる」は、これまでどう言われてきたか</h2></summary><div class="secbody">
+
+
+<p><a id="jf-sayings"></a>「ただ感じる」という名の論があるわけではありません。近い所を書いた論を並べます。論の名を押すと、解説が開きます。</p>
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>論 <a class="info-i" href="#jf-checked" aria-label="どこまで確かめたかについて"></a></th>
+<th>近い所を、何と呼んだか</th>
+<th>何を足さないか</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="論"><a href="#jf-nishida">西田幾多郎</a>（1911）</td>
+<td data-label="近い所を、何と呼んだか">純粋経験</td>
+<td data-label="何を足さないか">判断と、「我がこれを感じている」という考え</td>
+</tr>
+<tr>
+<td data-label="論"><a href="#jf-james">ジェームズ</a>（1890）</td>
+<td data-label="近い所を、何と呼んだか">じかに知ること</td>
+<td data-label="何を足さないか">それについての説明</td>
+</tr>
+<tr>
+<td data-label="論"><a href="#jf-vedana">パーリ語の経典</a></td>
+<td data-label="近い所を、何と呼んだか">受（vedanā）</td>
+<td data-label="何を足さないか">痛みの感じに重ねる、嘆きや抵抗</td>
+</tr>
+<tr>
+<td data-label="論"><a href="#jf-gendlin">ジェンドリン</a>（1964）</td>
+<td data-label="近い所を、何と呼んだか">感じられている過程</td>
+<td data-label="何を足さないか">言葉。注意を向けていなくても、感じられている</td>
+</tr>
+<tr>
+<td data-label="論"><a href="#jf-hayes">ヘイズたち</a>（2006）</td>
+<td data-label="近い所を、何と呼んだか">感じとして、守りなしに十分に感じること</td>
+<td data-label="何を足さないか">要らないのに変えようとすること</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>並べてみると、足さないものが少しずつ違います。はじめの二人は知ることの元を、経典は苦しみを、あとの二つは心理療法で起きることを書いています。同じものを指しているとは限りません。</p>
+<details id="jf-checked" data-peek hidden><summary>どこまで確かめたか</summary>
+
+<ul>
+<li>西田は青空文庫の本文、ジェームズは公開された章の本文で読みました。</li>
+<li>経典は、パーリ語の本文とスジャートの英訳を並べて読み、Claude が日本語にしました。</li>
+<li>ジェンドリンは、著者の研究所のサイトにあった本文の写しで読みました。</li>
+<li>ヘイズたちは、大学の機関リポジトリの著者稿で読みました。</li>
+<li>並べ方と「何を足さないか」の列は、Claude の読みです。</li>
+</ul>
+</details>
+
+<details class="acc"><summary>詳しく — 「我がこれを感じている」という考えもない（西田）</summary>
+
+<p><a id="jf-nishida"></a>西田幾多郎は『善の研究』の第一章で、純粋経験を、色を見、音を聞く刹那に置きました。まだ、外の物の働きだとか、「我がこれを感じている」とかいう考えがないだけでなく、この色やこの音は何であるという判断も加わらない前だ、と書いています。</p>
+<p>ただ、西田の言う純粋経験は、感じることだけを指していません。記憶も、考えることも、意志も、この形で現れると見ています。比べた所は、下の「<a href="#jf-pure">純粋経験と、どこが違うか</a>」にあります。</p>
+</details>
+
+<details class="acc"><summary>詳しく — 青は、見れば分かるが、説明はできない（ジェームズ）</summary>
+
+<p><a id="jf-james"></a>ジェームズは『心理学原理』で、知ることを二つに分けました。じかに知ること（knowledge of acquaintance）と、それについて知ること（knowledge-about）です。青い色は、見れば分かる。梨の味は、味わえば分かる。けれども、それが何であるかは何も言えない、といいます。</p>
+<p>二つの違いは、感じ（feeling）と考え（thought）という語に表れている、とも書いています。感じを通してじかに知り、考えによって、それについて知る、というのです。ただし二つは程度の違いで、同じものが、比べる相手によって、どちらにも呼ばれます。</p>
+</details>
+
+<details class="acc"><summary>詳しく — 一本めの矢と、二本めの矢（パーリ語の経典）</summary>
+
+<p><a id="jf-vedana"></a>受（vedanā）は、快い・苦しい・どちらでもない、という感じのことです。『相応部』の「矢の経」は、教えを聞いた人も、聞いていない人も、同じようにこの三つを感じる、と始まります。</p>
+<p>違うのは、そのあとです。教えを聞いていない人は、体の苦しい感じに触れると、嘆き、取り乱し、それに抗います。一本めの矢のあとに、二本めの矢を受けるようなものだ、といいます。教えを聞いた人は、一本めの矢だけを受けます。感じなくなるのではなく、体の感じは残っています。</p>
+<p>『自説経』には、バーヒヤという人への短い教えがあります。見られたものには、ただ見られたものだけが、聞かれたものには、ただ聞かれたものだけがあるように、と修めなさい、という教えです。「ただ」と訳した所は、「〜だけ」を表す matta という語です。</p>
+<p>どちらの経も、苦しみの終わりへ向かう修行の話として説かれています。このページは、その目的ごと借りてはいません。</p>
+</details>
+
+<details class="acc"><summary>詳しく — 注意を向けなくても、感じている（ジェンドリン）</summary>
+
+<p><a id="jf-gendlin"></a>ジェンドリンは、1964 年の論文で、experiencing（体験の過程）を、体で感じられている、具体的な流れとしました。そのうえで、感じに直に注意を向けることを、別の名で分けています。直に注意を向けているときも、向けていないときも、私たちは気づいていて、感じている、といいます。</p>
+<p>言葉が見つからないとき、人はそれを「これ」と呼びます。「これ」は、何も言い表さず、ただ指す言葉だ、とジェンドリンは書いています。さらに、注意を向けることは、それだけでもう、言葉や記号にすることの一種と見たほうがよい、とも述べました。</p>
+</details>
+
+<details class="acc"><summary>詳しく — 感じないようにする動きの、反対側で（ヘイズたち）</summary>
+
+<p><a id="jf-hayes"></a>ヘイズたちは、心理療法の一つ ACT の論文で、体験の回避という言葉を使いました。心の中に生じるものの形や頻度を、そのために害が出るときでさえ、変えようとすることです。</p>
+<p>その代わりになるものとして、受容が置かれます。例に挙げられているのは、不安のある人が、不安を、一つの感じとして、守りなしに十分に感じることです。ここでの感じることは、気づきながら自分から抱きとめる受容の一部として書かれています。ACT の受容は「<a href="acceptance.html#ac-act">受容とは</a>」にあります。</p>
+</details>
+
+</div></details><details class="sec" id="ただ感じるという言い方はどこから来たか" open><summary><h2 class="sec-h2">「ただ感じる」という言い方は、どこから来たか</h2></summary><div class="secbody">
+
+
+<p>「ただ感じる」は、二つのふつうの言葉をつないだ言い方です。</p>
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>語</th>
+<th>もとの意味</th>
+<th>今の意味</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="語">ただ</td>
+<td data-label="もとの意味">「直（ただ）」と同じ語源</td>
+<td data-label="今の意味">そのことだけをするさま。それよりほかにない、と限るさま</td>
+</tr>
+<tr>
+<td data-label="語">感じる</td>
+<td data-label="もとの意味">「感ずる」から。古い用例は、心が強く動かされること</td>
+<td data-label="今の意味">刺激で体に感覚が起きること。心にある気持ちを持つこと</td>
+</tr>
+<tr>
+<td data-label="語">受（じゅ）</td>
+<td data-label="もとの意味">仏教の語 vedanā の訳</td>
+<td data-label="今の意味">外からの印象を受け入れ、快・不快や苦楽を感じる心の働き</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>「感ずる」の古い用例には、10 世紀の『宇津保物語』の、心を打たれるという意味のものが挙がっています。「痛みを感じる」のように、気持ちや感覚を「感じる」と言う用例は、辞書では明治の 1885 年ごろからのものが挙がっています。</p>
+<details class="acc"><summary>詳しく — 「感じる」の、ほかの意味</summary>
+
+<ul>
+<li>前世の行いの報いが現れること、病気にかかることも、「感ずる」と言いました。</li>
+<li>感心して、ほめることも指しました。</li>
+<li>計測器が反応することにも使います。</li>
+</ul>
+<p>このページの「感じる」は、体の感覚と、心の気持ちの両方を指しています。</p>
+</details>
+
+</div></details><details class="sec" id="なぜただ感じるが切り出されたのか" open><summary><h2 class="sec-h2">なぜ、「ただ感じる」が切り出されたのか</h2></summary><div class="secbody">
+
+
+<p><a id="jf-why"></a>感じることは、近くにありすぎて、すぐ別のものに置き換わります。論の書き手たちは、それぞれの場面で、抜け落ちたものを拾おうとしていました。</p>
+<ul>
+<li><strong>言葉に置き換わる</strong>：ジェンドリンは、外の出来事と論理の意味ばかりが重んじられ、体の内側の感じがあることに、気づきにくくなっているようだ、と書きました。</li>
+<li><strong>判断に置き換わる</strong>：西田は、ふつう経験と言っているものにも、じつは何かの考えが交じっている、と書きました。</li>
+<li><strong>抑える動きに置き換わる</strong>：ヘイズたちは、嫌な気持ちが、言葉で予測され、評価され、避けられるようになる、と書きました。</li>
+</ul>
+<p>このサイトの中では、もう一つわけがあります。気づくこと、受け容れること、感情を消化することを「どうやって？」とたどると、どれも、まず感じている所に行き当たるように見えます。けれども、その所を受け持つページがありませんでした。</p>
+</div></details><details class="sec" id="ただ感じるの陰に隠れる細かな事柄" open><summary><h2 class="sec-h2">「ただ感じる」の陰に隠れる細かな事柄</h2></summary><div class="secbody">
+
+
+<h3 id="似ているものとの違い"><span class="toc-sec"></span>似ているものとの違い</h3>
+<p>違いの列は、つながったページの説明をもとに、Claude が一旦置いたものです。</p>
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>似ているもの</th>
+<th>どこが違うか</th>
+<th>もっと詳しく</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="似ているもの">感覚・内受容</td>
+<td data-label="どこが違うか">体の変化を受け取る働きの名。ただ感じるは、受け取ったものに何も足さないでいること</td>
+<td data-label="もっと詳しく"><a href="inseparable-abilities.html#ia-feeling">感情と、身体の内側の感覚</a></td>
+</tr>
+<tr>
+<td data-label="似ているもの">感情</td>
+<td data-label="どこが違うか">悲しみ・怒りのような、湧いてくるものの側の名。名前が分からない重さも、感じることはできる</td>
+<td data-label="もっと詳しく"><a href="emotion.html">感情とは</a></td>
+</tr>
+<tr>
+<td data-label="似ているもの">気づくこと</td>
+<td data-label="どこが違うか">「あ、いま苛立っている」と分かること。感じているだけのときは、まだそう言えないこともある</td>
+<td data-label="もっと詳しく"><a href="metacognition.html">メタ認知とは</a></td>
+</tr>
+<tr>
+<td data-label="似ているもの">共感</td>
+<td data-label="どこが違うか">相手の気持ちに向かう。ただ感じるは、誰の気持ちかを、まだ分けていない</td>
+<td data-label="もっと詳しく"><a href="empathy.html">共感とは</a></td>
+</tr>
+<tr>
+<td data-label="似ているもの">受け容れること</td>
+<td data-label="どこが違うか">起きた現実を、感情でも受け容れること。感じたら、必ずそうなるわけではない</td>
+<td data-label="もっと詳しく"><a href="acceptance.html">受容とは</a></td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<h3 id="感じることとのみ込まれることと感じないこと"><span class="toc-sec"></span>感じることと、のみ込まれることと、感じないこと</h3>
+<p>「ただ感じる」は、両側にあるものと取り違えられやすいのかもしれません。たとえば、会議で自分の案が退けられたとします。</p>
+<ul>
+<li><strong>感じないでいる</strong>：「別に気にしていない」と言って、すぐ次の仕事に向かう。胸の重さには触れない。</li>
+<li><strong>のみ込まれる</strong>：腹が立ったまま、きつい返信を送る。感じてはいるが、「あの人が悪い」という判断と、やり返す動きも一緒に進んでいる。</li>
+<li><strong>ただ感じる</strong>：胸が重く、顔が熱い。それが、そのままある。</li>
+</ul>
+<p>三つは、行ったり来たりします。感じないでいることが、その場を守っていることもあります。感じないようにする動きは「<a href="defense-mechanisms.html">心理的防衛機制とは</a>」で見ています。</p>
+<details class="acc"><summary>注 — 感じにくいとき</summary>
+
+<p>感じようとしても、感じられないこともあります。このページの定義は、そのわけを見分けるものではなく、感じるように勧めるものでもありません。</p>
+</details>
+
+<h3 id="純粋経験とどこが違うか"><span class="toc-sec"></span>純粋経験と、どこが違うか</h3>
+<p><a id="jf-pure"></a>いちばん近く見えるのは、西田の純粋経験です。判断が加わる前、という所が重なります。違って見える所もあります。</p>
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>見る所</th>
+<th>純粋経験（西田）</th>
+<th>ただ感じる（一旦の定義）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="見る所">判断</td>
+<td data-label="純粋経験（西田）">まだ加わっていない</td>
+<td data-label="ただ感じる（一旦の定義）">加えない。湧いてきたら、それも感じられているものに入る</td>
+</tr>
+<tr>
+<td data-label="見る所">感じている私</td>
+<td data-label="純粋経験（西田）">まだ、主も客もない</td>
+<td data-label="ただ感じる（一旦の定義）">まだ確かめていない。無いとまでは言わない</td>
+</tr>
+<tr>
+<td data-label="見る所">範囲</td>
+<td data-label="純粋経験（西田）">記憶・考えること・意志も含む、すべての心の現れ</td>
+<td data-label="ただ感じる（一旦の定義）">体の感覚・感情・浮かんでくる思い</td>
+</tr>
+<tr>
+<td data-label="見る所">何のための語か</td>
+<td data-label="純粋経験（西田）">知識や実在を考える、哲学の出発点</td>
+<td data-label="ただ感じる（一旦の定義）">ふだんの経験の、小さな一か所の名</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>西田は、純粋経験を区別の無い混沌とは見ていません。経験は、自分で区別の相を備えている、と書いています。くわしくは「<a href="nondual.html#nd-nishida">不二（非二元）とは</a>」と「<a href="ldd-viewpoints.html#ldd-pure-experience">純粋経験の段</a>」にあります。</p>
+</div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
+
+
+<div class="cp-stage-tools">
+<a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
+</div>
+
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+
+<p>当てはめは、保留にしています。湧いてくる感じは、場に立つ波のように見えます。けれども、感じている私と、感じられるものとを、まだ分けていない所は、波が見分けられる前の場のほうに近くも見えます。どちらから見るかは、まだ判断がついていません。</p>
+</div></details><details class="sec" id="このサイトの中でただ感じるは何を指すか" open><summary><h2 class="sec-h2">このサイトの中で、「ただ感じる」は何を指すか</h2></summary><div class="secbody">
+
+
+<p><a id="jf-site"></a>「ただ感じる」は、三つのページに、それぞれの一部として出てきます。</p>
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>ページ</th>
+<th>そこでの置き所</th>
+<th>感じたあと</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="ページ"><a href="emotional-processing-mine.html#epm-1">感情処理のプロセス（私の場合）</a></td>
+<td data-label="そこでの置き所">感情が湧く前の、心をそろえる段</td>
+<td data-label="感じたあと">在ることを確かめる</td>
+</tr>
+<tr>
+<td data-label="ページ"><a href="shikan.html#立った-1-を心で指さす">止観とは</a></td>
+<td data-label="そこでの置き所">音や映像のような感覚的な刺激の受け止め方</td>
+<td data-label="感じたあと">感じている私がいることを確認し、指さす</td>
+</tr>
+<tr>
+<td data-label="ページ"><a href="acceptance-names.html#acn-needs">受容と呼ばれるものを、深さで読み替える</a></td>
+<td data-label="そこでの置き所">成熟した受容に要るものの一つ</td>
+<td data-label="感じたあと">感じることを通って、腹に落ちていく</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<h3 id="どこまでが感じるでどこからが指さすか"><span class="toc-sec"></span>どこまでが「感じる」で、どこからが「指さす」か</h3>
+<p><a id="jf-shikan"></a>瞑想のとき、何を感じているのか。pjdhiro は、ブログにこう書いています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の体験：</strong>足裏が床に触れる感覚、呼吸とともに動く内臓、顔に触れる空気、浮かぶ思考や感情――これらをただ感じ、「それが在る」という事実を確認します。雑念が生じた場合も、それを受け入れた上で再び意識を元に戻します。</p>
+</blockquote>
+<p>一つの文の中に、感じることと、確認することが続いています。このページは、「ただ感じ」までを受け持ち、「確認します」からを止観の側に置きます。この切り方は、Claude の仮の読みです。</p>
+<p>同じ並びは、経典にもあります。『中部』の「念処経」は、快い感じを感じているとき、「快い感じを、私は感じている」と知る、と説きます。感じることと、感じていると知ることが、一つの文に並んでいます。ジェンドリンも、感じられていることと、それに直に注意を向けることを、分けて呼びました。</p>
+<p>分けてはみましたが、二つは別々の作業ではないのでしょう。指さすあいだも、感じることは続いています。確かめたことで、感じがはっきりすることもありそうです。</p>
+<h3 id="片方だけのとき"><span class="toc-sec"></span>片方だけのとき</h3>
+<p>感じることと指さすことを分けておくと、片方だけのときが見えてきます。たとえば、次の二つです。</p>
+<ul>
+<li><strong>感じているが、指さしていない</strong>：朝から肩に力が入っている。夕方に人から言われて、ずっと苛立っていたと分かる。</li>
+<li><strong>指さしているが、感じていない</strong>：「私は悲しんでいるはずだ」と言える。けれども、悲しさは来ていない。</li>
+</ul>
+<p>このサイトが、成熟した受容に、感じることと指さすことの両方を要るものとして並べているのは、この違いがあるからだと読めます。</p>
+</div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
+<p>他の単語は、<a href="mind-state-words.html">心の状態で言葉はどう誤解されるのか</a>で見られます。</p>
+</div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+
+
+<ul>
+<li>「ただ感じる」は、することなのか、気づいたらそうなっていることなのか。</li>
+<li>ただ感じようとすることは、もう、何かを変えようとすることなのか。</li>
+<li>指さす前の感じを、あとから確かめることはできるのか。</li>
+<li>分からないまま持っておくこと（「<a href="holding.html">抱持とは</a>」）も、たどっていくと、ただ感じる所に着くのか。</li>
+</ul>
+</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+<p>このサイトの三つのページに出てくる「感じる」から始め、Claude が、近い所を書いた哲学・仏教・心理学の原典を読んでまとめました。論ごとの目的は違うので、同じものだとは言っていません。一旦の定義、似ているものとの違い、止観との切れ目は、Claude の仮の置き方です。</p>
+</div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+<ul>
+<li>pjdhiro「瞑想」（2025-01-12）。引いた言葉は「<a href="emotional-processing-mine.html#epm-1">感情処理のプロセス（私の場合）</a>」にあるもの</li>
+<li>西田幾多郎『善の研究』（弘道館、1911）第一編第一章「純粋経験」。<a href="https://www.aozora.gr.jp/cards/000182/files/946_74853.html">青空文庫の本文</a>（底本は岩波文庫）。引いた所：章の第一段落（「我がこれを感じている」・「未だ主もなく客もない」）、第二段落（すべての精神現象）、章の後半（「経験は自ら差別相を具えた者でなければならぬ」）</li>
+<li>James, W. (1890). <em>The Principles of Psychology</em>, Vol. 1, Chapter VIII. <a href="http://psychclassics.yorku.ca/James/Principles/prin8.htm">Classics in the History of Psychology の本文</a>。引いた所：pp.221–222（「knowledge of acquaintance」と「knowledge-about」、「The words feeling and thought give voice to the antithesis」）</li>
+<li>『相応部』36.6「矢の経（Sallasutta）」。<a href="https://suttacentral.net/sn36.6/pli/ms">SuttaCentral の本文</a>（パーリ語はマハーサンギーティ版、英訳は Bhikkhu Sujato）。引いた所：1.1–1.14（三つの受と二本の矢）・2.1–3.7（一本の矢）</li>
+<li>『自説経』1.10「バーヒヤ経（Bāhiyasutta）」。<a href="https://suttacentral.net/ud1.10/pli/ms">SuttaCentral の本文</a>（同じ版と訳）。引いた所：8.2（「diṭṭhe diṭṭhamattaṁ bhavissati, sute sutamattaṁ bhavissati」）・8.10</li>
+<li>『中部』10「念処経（Satipaṭṭhānasutta）」の受の段。<a href="https://suttacentral.net/mn10/pli/ms">SuttaCentral の本文</a>（同じ版と訳）。引いた所：32.2（「sukhaṁ vā vedanaṁ vedayamāno ‘sukhaṁ vedanaṁ vedayāmī’ti pajānāti」）</li>
+<li>Gendlin, E. T. (1964). A theory of personality change. In P. Worchel &amp; D. Byrne (Eds.), <em>Personality Change</em>. New York: John Wiley &amp; Sons. <a href="https://web.archive.org/web/20151217124606/http://www.focusing.org/personality_change.html">著者の研究所のサイトにあった本文</a>（Internet Archive の記録）。引いた所：定義の 1（Experiencing）・2（The direct referent）・3（Implicit）・8（Direct reference in psychotherapy）</li>
+<li>Hayes, S. C., Luoma, J. B., Bond, F. W., Masuda, A., &amp; Lillis, J. (2006). Acceptance and commitment therapy: Model, processes and outcomes. <em>Behaviour Research and Therapy</em>, 44(1), 1–25. <a href="https://doi.org/10.1016/j.brat.2005.06.006">DOI 10.1016/j.brat.2005.06.006</a>。読んだ写し：<a href="https://hdl.handle.net/20.500.14694/13122">ジョージア州立大学の機関リポジトリの著者稿</a>。引いた所：著者稿の p.7（体験の回避と、受容の例）</li>
+<li>コトバンク「<a href="https://kotobank.jp/word/%E6%84%9F%E3%81%9A%E3%82%8B-470370">感ずる</a>」「<a href="https://kotobank.jp/word/%E6%84%9F%E3%81%98%E3%82%8B-470269">感じる</a>」「<a href="https://kotobank.jp/word/%E5%94%AF-429919">唯</a>」「<a href="https://kotobank.jp/word/%E5%8F%97-76666">受</a>」（デジタル大辞泉・精選版 日本国語大辞典）</li>
+</ul>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="shikan.html">止観とは</a> ・
+                <a href="acceptance-names.html">受容と呼ばれるものを、深さで読み替える</a> ・
+                <a href="emotional-processing-mine.html">感情処理のプロセス（私の場合）</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
