@@ -6,7 +6,7 @@
 <p>このページは、pjdhiro の問いに Claude がほかのページと出典をたどって答え、人間関係のスキルという概念を解説しています。</p>
 <p>問い：人間関係のスキル（人と付き合い、関わり合うときに要る力）は、何と呼ばれてきて、なぜ重要なのでしょうか。</p>
 <p>今のところの答え：社会的知能・情動知能などの名で呼ばれてきた力で、一旦、言葉と情報が関係と感情の通り道を通って相手に届き、適切で信頼に値すると受け取られるようにする力と置き、通り道の四つの段のどこでも届き方が変わるので、重要だと見ます。</p>
-<p>骨格：ほかの言い方と語の来歴から始め、語が切り出されたわけと陰に隠れる技能を見て、通り道の四つの段の定義、創造の5段階、なぜ重要かの五つの理由、発達の段階による受け取られ方を経て、まだ答えの無い問いで終えます。</p>
+<p>骨格：通り道の四つの段の定義から始め、ほかの言い方と語の来歴、語が切り出されたわけと陰に隠れる技能を見て、創造の5段階、なぜ重要かの五つの理由、発達の段階による受け取られ方を経て、まだ答えの無い問いで終えます。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -18,6 +18,7 @@
 </div>
 
 <!--UML:class 人間関係のスキル-->
+<!--UML:distinct 人と関わる力 | 同じ所を指すが、中身は全部は一致しない-->
 
 <!--FIGURE:what-is-interpersonal-skills-definition-->
 
@@ -31,6 +32,28 @@
 
 人間関係のスキルに入るページの並びは、目次「[人間関係のスキルのガイド](interpersonal-skills.html)」にあります。
 
+## 人間関係のスキルを、一旦どう定義するか
+
+<!--CP:definition-->
+<!--OPEN-->
+
+<a id="iw-definition"></a>このページは、人間関係のスキルを一旦、言葉と情報が関係と感情の通り道を通って相手に届き、相手から適切で信頼に値すると受け取られるようにする力と置きます。中身は、その通り道の段ごとに働く動機・知識・技能です。通り道には、次の四つの段があります。
+
+1. **関係が内容を枠づける**：同じ言葉も、二人の関係と、そこで動く感情を通して受け取られる。
+2. **受け取る人が読む**：心の守りの動きや、発達の段階・おそれによって、読み方が変わる。
+3. **相手と場が判定する**：伝わったか、ふさわしかったかを決めるのは、自分でなく相手と場。自分の判定と相手の判定はずれる。
+4. **信頼が生まれる**：適切で信頼に値すると受け取られることが重なって信頼が生まれ、知識もそれに乗って運ばれる。
+
+<!--UML:attr 中身 | 段ごとに働く動機・知識・技能-->
+<!--UML:attr 通り道の段 | 枠づけ・読み・判定・信頼の四つ-->
+
+四つの段は、Claude が外の研究とこのサイトのページから組んだ並びです。段 1 は、コミュニケーションには内容と関係の二つの側面があり、関係が内容を枠づける、というワツラウィックらの見方から取りました。段 2 は、このサイトの「[心理的防衛機制とは](defense-mechanisms.html)」と「[自我の発達段階とは](developmental-stages.html)」から置きました。
+
+中身を動機・知識・技能と置くことと、段 3 と段 4 は、スピッツバーグの見方をもとにしました。コミュニケーションの有能さは、その場にふさわしく、望んだ結果になったと受け取られる度合いだ、という見方です。スピッツバーグは、自分も相手もこの判定をし、望んだ結果になったかは自分が、ふさわしかったかは相手がいちばんよく判定できるだろう、と推測しています。場は、判定を左右する条件に置いています。段 3 で、伝わったかどうかまで相手と場が決めると書いたのは、このページの置き方です。段 4 のもとは、対人関係の葛藤の研究では、信頼のような関係の結果が、この判定を介して生まれる、という記述です。
+
+定義にある「言葉と情報」と「関係と感情」の二つは、リッジョがコミュニケーションの技能を、感情・非言語の領域と、言葉・社会の領域の二つで見たことと、向きが近く見えます。切り方は、同じではありません。
+<!--UML:assoc 自我の発達段階 | 受け取る人の読み方を変えうる-->
+
 ## 人間関係のスキルは、どう呼ばれてきたか
 
 <!--CP:sayings-->
@@ -43,7 +66,10 @@
 - 関係のスキル・協働：学校と職場の枠組みが、学んで育てる技能として付けた名です。CASEL の社会的な気づきと関係のスキル、OECD の協働と他者と関わること、があります（「[技能と性格の特性として：学校と職場の枠組み](interpersonal-abilities.html#技能と性格の特性として学校と職場の枠組み)」）。
 <!--UML:genset 言い方 | 社会的知能・対人的知能・情動知能・関係のスキル・協働・このサイトの一旦の定義 | このサイトの一旦の定義-->
 
+これらの定義を[一旦の定義](#iw-definition)と比べると、違う所があります。ソーンダイクの社会的知能は、人を理解するだけでなく、人を扱う側を含みます。心理学者のキールストロムとキャンターは、社会的な認知の多くには感情があまり関わらない、と書いています。二人は、情動知能と社会的知能は同じものではないとして、ヘビへの恐怖症には、とくに社会的な所は無い、という例も挙げています。この一旦の定義は、関係と感情の通り道を最初の段に置いている点で、二人の見る社会的知能と向きが違います。CASEL の関係のスキルは、はっきり伝えることを中身に挙げます。この一旦の定義は、伝えたかどうかより、届いたかどうかを相手と場が判定する側から見ています。それぞれの原典は「[人と関わる力は、どう研究されてきたか](interpersonal-abilities.html)」にあります。
+
 ソフトスキルと非認知能力は、ほかの言い方でなく、より広い名です。テストで測る頭の能力の外にあるものを呼び直した名で、やり抜く力のような、人と関わらない構えも含みます。人間関係のスキルは、その中の、人と関わる側に当たります（「[ソフトスキル・非認知能力とは](soft-skills.html)」）。
+<!--UML:general ソフトスキル・非認知能力 | その中の、人と関わる側-->
 
 ## 人間関係のスキルという語は、どこから来たか
 
@@ -55,10 +81,11 @@
 これより前の例があるかは、まだ分かりません。リピットの論文が載った雑誌では、1937 年の創刊からこの号までを文字で検索しましたが、前の例は見つかりませんでした。ほかの雑誌や本は、調べきれていません。
 
 同じころ、産業の研究でも、人と関わることが技能として語られました。工場で働く人の研究で知られるメイヨーは、1945 年の本で、技能を二つに分けました。物を扱う技術的技能（technical skill）と、社会的技能（social skill）です。社会的技能は、人から伝えられることを受け取り、その態度や考えに応じて、共通の仕事に気持ちよく加われるようにする力、とされました。
+<!--UML:distinct 技術的技能 | 物を扱う技能（メイヨー）-->
 
 日本へは、メイヨーたちの人間関係論が、第二次世界大戦後の 1940 年代の後半から紹介され、従業員を管理する手法として使われた、と経営学の高橋哲也はまとめています。
 
-1960 年代の北米では、治療・教育・研修の場で、人の成長と、人間関係のスキル（interpersonal skills）を伸ばすことが勧められました。コミュニケーションの研究者のフィアルコフとピンチェフスキーは、今のコミュニケーションのスキルという考えの元を、この時代の流れにたどっています。今の一旦の定義の段 1 に引いたワツラウィックらの論も、二人の論文が取り上げる、同じ時代のパロアルトのグループの仕事です。二人によれば、このグループは、コミュニケーションを一人が持つ技能でなく、関わり合う人たちの作る仕組みとして見ていました。
+1960 年代の北米では、治療・教育・研修の場で、人の成長と、人間関係のスキル（interpersonal skills）を伸ばすことが勧められました。コミュニケーションの研究者のフィアルコフとピンチェフスキーは、今のコミュニケーションのスキルという考えの元を、この時代の流れにたどっています。[一旦の定義](#iw-definition)の段 1 で引いたワツラウィックらの論も、二人の論文が取り上げる、同じ時代のパロアルトのグループの仕事です。二人によれば、このグループは、コミュニケーションを、関わり合う人たちの作る仕組みとして見ていました。一人が持つ技能として見る今の考えとは、違う見方です。ただし、二人は、技能の考えへ移る芽は、理論と実践のあいだの緊張として、グループ自身の仕事の中にもあった、とも書いています。
 
 ## なぜ、この語が切り出されたのか
 
@@ -90,24 +117,10 @@
 挨拶のように決まりのはっきりしたものと、自分の内を見ることとでは、性質が違います。ベアードは、基本の作法なら測れそうだが、自分の内を見ることのような技能を測るのは、きわめて難しいだろう、と書いています。人に見えるふるまいだけを数えると、見えにくい側が落ちるのかもしれません。
 
 <!--UML:constraint 人に見えるふるまいだけを指すとは読まない-->
+<!--UML:attr 細かな技能 | 挨拶から集まりのまとめまで、六つの群-->
 
 技能には、向きの違いもあります。メイヨーの社会的技能は、受け取ることから始まります。このページの一旦の定義は、相手に届くことの側から書いていますが、相手の言うことを受け取らなければ、届いたかどうかも分かりません。
-
-## 人間関係のスキルを、一旦どう定義するか
-
-<!--CP:definition-->
-<!--OPEN-->
-
-<a id="iw-definition"></a>このページは、人間関係のスキルを一旦、言葉と情報が関係と感情の通り道を通って相手に届き、相手から適切で信頼に値すると受け取られるようにする力と置きます。中身は、その通り道の段ごとに働く動機・知識・技能です。通り道には、次の四つの段があります。
-
-1. **関係が内容を枠づける**：同じ言葉も、二人の関係と、そこで動く感情を通して受け取られる。
-2. **受け取る人が読む**：心の守りの動きや、発達の段階・おそれによって、読み方が変わる。
-3. **相手と場が判定する**：伝わったか、ふさわしかったかを決めるのは、自分でなく相手と場。自分の判定と相手の判定はずれる。
-4. **信頼が生まれる**：適切で信頼に値すると受け取られることが重なって信頼が生まれ、知識もそれに乗って運ばれる。
-
-四つの段は、Claude が外の研究とこのサイトのページから組んだ並びです。段 1 は、コミュニケーションには内容と関係の二つの側面があり、関係が内容を枠づける、というワツラウィックらの見方から取りました。段 2 は、このサイトの「[心理的防衛機制とは](defense-mechanisms.html)」と「[自我の発達段階とは](developmental-stages.html)」から置きました。段 3 と段 4 は、スピッツバーグの見方から取りました。対人コミュニケーションの有能さは、相手と場が下す適切さと効果の判定で、対人関係の葛藤の研究では、信頼のような関係の結果は、その判定を介して生まれる、という見方です。定義にある「言葉と情報」と「関係と感情」の二つは、リッジョが対人の働きを、感情・非言語の領域と、言葉・社会の領域の二つで見たことと、向きが近く見えます。切り方は、同じではありません。
-
-外の定義と比べると、違う所があります。ソーンダイクの社会的知能は、人を理解するだけでなく、人を扱う側を含みます。キールストロムとキャンターは、社会的な認知の多くには感情があまり関わらない、と書いています。二人は、情動知能と社会的知能は同じものではないとして、ヘビへの恐怖症には、とくに社会的な所は無い、という例も挙げています。この一旦の定義は、関係と感情の通り道を最初の段に置いている点で、二人の見る社会的知能と向きが違います。CASEL の関係のスキルは、はっきり伝えることを中身に挙げます。この一旦の定義は、伝えたかどうかより、届いたかどうかを相手と場が判定する側から見ています。それぞれの原典は「[人と関わる力は、どう研究されてきたか](interpersonal-abilities.html)」にあります。
+<!--UML:attr 向き | 相手に届くことと、受け取ること-->
 
 ## 創造の5段階にあてはめると
 
@@ -140,12 +153,14 @@
 <strong>pjdhiro の見方：</strong>コミュニケーションには大きく二つの側面があります。耳や目で捉える、言葉や情報の側面と、心の反応を通じて感じ取る、感情の側面です。
 
 二つは並んで動いています（「[感情処理とは](emotional-processing.html#ep-two)」）。処理しきれない感情は、溜まったり、投影や行動化のような形で漏れたりします（同じページの「[出力と、処理しきれないもの](emotional-processing.html#処理しきれないもの)」）。
+<!--UML:assoc 感情処理 | 言葉や情報と並んで動く感情の側面-->
 
 #### 心の守りの動きが、情報の受け取り方を変える
 
 心には、不安や苦痛から自分を守る動き（防衛）があります。この動きの多くは不随意で、使っている本人には見えにくいものです。抑制のように、意識して脇に置く動きもあります。守り方には、現実を大きく歪める水準から、歪めずに受け取る水準までの並びがあります（「[心理的防衛機制とは](defense-mechanisms.html)」）。
 
 守りの動きが現実の受け取り方を歪めることがあるなら、情報のやりとりにも出るのかもしれません。情報が届くか、歪まずに受け取られるかは、送る人と受け取る人の心の状態に左右される、とこのページは読みます。人間関係は、情報を処理するときの足場でもあるのかもしれません。
+<!--UML:assoc 心理的防衛機制 | 情報の受け取り方を左右する-->
 
 #### 同じ言葉が、受け取る人によって違って届く
 
@@ -154,10 +169,12 @@
 #### 知識は、人への信頼に乗って運ばれる
 
 知識を受け取った人は、全部を自分で確かめて使っているわけではありません。専門家や上の人が分かっているはずだと信じて、使っています。このサイトは、知識が人から人へ伝わるときに、受け取る人が伝える人を信じ、伝える人がその信頼に値する、という関係を、知への信頼と呼んでいます（「[知への信頼とは](knowledge-trust.html#kt-definition)」）。
+<!--UML:assoc 知への信頼 | 知識が、人への信頼に乗って運ばれる-->
 
 #### 信頼と安心は、分けて書けるが、切り離せないのかもしれない
 
 信頼と安心は、期待・受容・信仰・理想化・依存・愛着のような、近い心の動きと並べて見ることができます。並べると、信頼と安心は分けて書けますが、切り離せないのかもしれません（「[信頼とは](trust.html#信頼と安心はどんな輪郭に見えるか)」）。社会心理学者の山岸俊男と山岸みどりは、信頼と安心を分けたうえで、信頼は、互いを縛り合う関係から人が外へ出ていくのを助ける、と考えました（同じページ）。信頼と安心をどう育てるかは、人がどこまで新しい関係へ出ていけるかにも関わるのかもしれません。
+<!--UML:assoc 信頼 | 受け取られることが重なって生まれる-->
 
 ## 発達の段階によって、どう受け取られうるか
 
@@ -186,10 +203,10 @@
 
 <details><summary>出典</summary>
 
-出典：段 1 の内容と関係の二つの側面は Watzlawick, Beavin & Jackson (1967) *Pragmatics of Human Communication*（Norton。書籍で DOI は無い。[Internet Archive の図書館の写し](https://archive.org/details/pragmaticsofhum000watz)・貸出の限られた写しを全文検索で読んだ）の §2.34、p.54「Every communication has a content and a relationship aspect such that the latter classifies the former」。段 3 と段 4 は Spitzberg ([2013](https://doi.org/10.4081/jphr.2013.e23))（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4147740/)。頁は無く e23）の要旨「Communication competence is defined as an impression of appropriateness and effectiveness」と、本文の「positive relational outcomes such as trust … are mediated by the impression of competence」。二つの領域は Riggio ([2024](https://doi.org/10.52499/2024007))（[発行元 NACA の PDF](https://naca.org/asset/B3814F0F%2D1870%2D48CD%2DBF628E50D03EA8C1)）の p.68「These same communication skills operate in two domains: the emotional/nonverbal domain, and the verbal/social domain」。英文の訳は Claude。
+出典：段 1 の内容と関係の二つの側面は Watzlawick, Beavin & Jackson (1967) *Pragmatics of Human Communication*（Norton。書籍で DOI は無い。[Internet Archive の図書館の写し](https://archive.org/details/pragmaticsofhum000watz)・貸出の限られた写しを全文検索で読んだ）の §2.34、p.54「Every communication has a content and a relationship aspect such that the latter classifies the former」。段 3 と段 4 は Spitzberg ([2013](https://doi.org/10.4081/jphr.2013.e23))（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4147740/)。頁は無く e23）の要旨「Communication competence is defined as an impression of appropriateness and effectiveness」と、本文の「positive relational outcomes such as trust … are mediated by the impression of competence」。自分と相手のどちらがよく判定できるかの推測は、本文の「a communicator is the best judge of his or her own effectiveness, and the other communicators in that context are the best judge(s) of that person’s appropriateness」。二つの領域は Riggio ([2024](https://doi.org/10.52499/2024007))（[発行元 NACA の PDF](https://naca.org/asset/B3814F0F%2D1870%2D48CD%2DBF628E50D03EA8C1)）の p.68「These same communication skills operate in two domains: the emotional/nonverbal domain, and the verbal/social domain」。英文の訳は Claude。
 
 出典：interpersonal skills の早い例は [Lippitt, R. (1943)](https://doi.org/10.2307/2785182) "The Psychodrama in Leadership Training" *Sociometry* 6(3), 286–292（[Internet Archive の号の全文](https://archive.org/details/sim_social-psychology-quarterly_1943-08_6_3)で本文照合済）。「interpersonal relationship skills」「to practice new styles in interpersonal skills」と、実生活では「playing the game of life "for keeps"」になることは p.286、役を演じて試す方法を勧めるのは p.287。翌年の例は [Zander, A., & Lippitt, R. (1944)](https://doi.org/10.2307/2785406) "Reality-Practice as Educational Method" *Sociometry* 7(2), 129（[Internet Archive の号の全文](https://archive.org/details/sim_social-psychology-quarterly_1944-05_7_2)で本文照合済）の「the teaching of attitudes and interpersonal skills」は p.131。
 
-出典：語の来歴のメイヨーの段と、切り出されたわけは Mayo, E. (1945) *The Social Problems of an Industrial Civilization*（Harvard Business School。書籍で DOI は無い。[Internet Archive の全文](https://archive.org/details/socialproblemsof00mayo)で本文照合済）。社会的技能の定義「a capacity to receive communications from others, and to respond to the attitudes and ideas of others in such fashion as to promote congenial participation in a common task」と、社会的技能が「the art of provoking, and receiving, communications from others」から始まることは p.13、徒弟が仲間と「get on with」することも覚えたことと、大学がそれを補っていないことは p.14。日本への紹介は[高橋哲也（2023）「日本における人間関係論の展開─1950 年代を中心に─」](https://www.eco.nihon-u.ac.jp/research/business/publication/annals45/45_3.pdf)『産業経営研究』45（日本大学の PDF で本文照合済）の p.15。1960 年代の北米とパロアルトのグループは [Fialkoff & Pinchevski (2023)](https://ijoc.org/index.php/ijoc/article/download/19608/4010) From system to skill: Palo Alto Group’s contested legacy of communication. *International Journal of Communication* 17, 541–559（発行元の PDF で本文照合済）の pp.541–543。六つの群は [Baird (1983)](https://files.eric.ed.gov/fulltext/ED237519.pdf) *Attempts at defining interpersonal competencies*（ETS RR-83-15。ERIC の PDF で本文照合済）の pp.24–26。
+出典：語の来歴のメイヨーの段と、切り出されたわけは Mayo, E. (1945) *The Social Problems of an Industrial Civilization*（Harvard Business School。書籍で DOI は無い。[Internet Archive の全文](https://archive.org/details/socialproblemsof00mayo)で本文照合済）。社会的技能の定義「a capacity to receive communications from others, and to respond to the attitudes and ideas of others in such fashion as to promote congenial participation in a common task」と、社会的技能が「the art of provoking, and receiving, communications from others」から始まることは p.13、徒弟が仲間と「get on with」することも覚えたことと、大学がそれを補っていないことは p.14。日本への紹介は[高橋哲也（2023）「日本における人間関係論の展開─1950 年代を中心に─」](https://www.eco.nihon-u.ac.jp/research/business/publication/annals45/45_3.pdf)『産業経営研究』45（日本大学の PDF で本文照合済）の p.15。1960 年代の北米とパロアルトのグループは [Fialkoff & Pinchevski (2023)](https://ijoc.org/index.php/ijoc/article/download/19608/4010) From system to skill: Palo Alto Group’s contested legacy of communication. *International Journal of Communication* 17, 541–559（発行元の PDF で本文照合済）の pp.541–543（理論と実践のあいだの緊張は要旨と p.543）。六つの群は [Baird (1983)](https://files.eric.ed.gov/fulltext/ED237519.pdf) *Attempts at defining interpersonal competencies*（ETS RR-83-15。ERIC の PDF で本文照合済）の pp.24–26。
 
 </details>
