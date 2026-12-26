@@ -47,7 +47,7 @@
 <text class="uml-link__name" x="125.0" y="249.0" font-size="18" text-anchor="middle" fill="#0f172a">Falling</text>
 <path transform="translate(210 224) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="235.0" font-size="15" text-anchor="start" fill="#334155">もう起きている所が近い</text>
+<text x="238" y="235.0" font-size="15" text-anchor="start" fill="#334155">渦を、そのまま感じている所</text>
 <polyline points="230,242.0 476,242.0 555.9,242.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <rect x="20" y="280" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="309.0" font-size="18" text-anchor="middle" fill="#0f172a">内受容</text>

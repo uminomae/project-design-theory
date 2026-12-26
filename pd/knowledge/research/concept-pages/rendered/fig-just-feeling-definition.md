@@ -17,7 +17,7 @@
 <p class="fig-title"><b>ただ感じるのクラス図</b> <a class="info-i" href="#fig-just-feeling-definition-props" aria-label="ただ感じるのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-just-feeling-definition" data-zoom data-zoom-title="ただ感じるのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 840" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「ただ感じる」のクラスがあります。性質は、「感じるもの」（体の感覚・感情・浮かんでくる思い）、「足さないもの」（名前・良し悪しの判断・変えようとすること）、「感じている私」（まだ確かめていない）です。下位の組「近い所を何と呼ぶか」に、「純粋経験（西田）」「じかに知ること（ジェームズ）」「受（パーリ語の経典）」「感じられている過程（ジェンドリン）」「守りなしに感じること（ヘイズたち）」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「止観」（感じたものを、確かめ、指さす）、「受容」（深い受容は、感じることを通る）、「感情処理」（はじめの段で、心をそろえる）、「Falling」（もう起きている所が近い）へ伸びます。区別の線が、「内受容」（体の内側の変化を感じる働きの名）、「感情」（湧いてくるものの側の名）、「共感」（相手の気持ちに向かう）へ伸びます。満たす約束の interface は、「創造の5段階」です。段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める三つの制約の注があります：「何も感じない、静かな心と読まない」「感情のままに動くことと読まない」「西田の純粋経験と、同じものと読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 840" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「ただ感じる」のクラスがあります。性質は、「感じるもの」（体の感覚・感情・浮かんでくる思い）、「足さないもの」（名前・良し悪しの判断・変えようとすること）、「感じている私」（まだ確かめていない）です。下位の組「近い所を何と呼ぶか」に、「純粋経験（西田）」「じかに知ること（ジェームズ）」「受（パーリ語の経典）」「感じられている過程（ジェンドリン）」「守りなしに感じること（ヘイズたち）」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「止観」（感じたものを、確かめ、指さす）、「受容」（深い受容は、感じることを通る）、「感情処理」（はじめの段で、心をそろえる）、「Falling」（渦を、そのまま感じている所）へ伸びます。区別の線が、「内受容」（体の内側の変化を感じる働きの名）、「感情」（湧いてくるものの側の名）、「共感」（相手の気持ちに向かう）へ伸びます。満たす約束の interface は、「創造の5段階」です。段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める三つの制約の注があります：「何も感じない、静かな心と読まない」「感情のままに動くことと読まない」「西田の純粋経験と、同じものと読まない」。">
 <rect width="1440" height="840" fill="#ffffff"/>
 <rect x="555.9" y="127.0" width="568.2" height="246" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="171.0" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">ただ感じる</text>
@@ -65,7 +65,7 @@
 <text class="uml-link__name" x="125.0" y="249.0" font-size="18" text-anchor="middle" fill="#0f172a">Falling</text>
 <path transform="translate(210 224) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="235.0" font-size="15" text-anchor="start" fill="#334155">もう起きている所が近い</text>
+<text x="238" y="235.0" font-size="15" text-anchor="start" fill="#334155">渦を、そのまま感じている所</text>
 <polyline points="230,242.0 476,242.0 555.9,242.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <rect x="20" y="280" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="309.0" font-size="18" text-anchor="middle" fill="#0f172a">内受容</text>
