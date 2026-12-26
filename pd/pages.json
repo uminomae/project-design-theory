@@ -2661,7 +2661,7 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.007",
+   "version": "1.008",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -3267,30 +3267,33 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.009",
+   "version": "1.010",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
     "https://uminomae.github.io/project-design-theory/reader/acceptance.html",
+    "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/compassion.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
-    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotion.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-contagion.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/fear-stages-use.html",
+    "https://uminomae.github.io/project-design-theory/reader/forgiveness-salvation.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding.html",
     "https://uminomae.github.io/project-design-theory/reader/interpretation.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-practice.html",
     "https://uminomae.github.io/project-design-theory/reader/loss-first.html",
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
-    "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html",
     "https://uminomae.github.io/project-design-theory/reader/self-acceptance.html",
     "https://uminomae.github.io/project-design-theory/reader/self-other-boundary.html",
     "https://uminomae.github.io/project-design-theory/reader/shikan.html",
     "https://uminomae.github.io/project-design-theory/reader/signal.html",
+    "https://uminomae.github.io/project-design-theory/reader/unconscious.html",
     "https://uminomae.github.io/project-design-theory/reader/value.html"
    ]
   },
@@ -3304,7 +3307,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.080",
+   "version": "1.081",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -3333,6 +3336,8 @@
     "https://uminomae.github.io/project-design-theory/reader/emotional-contagion.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing-mine.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
+    "https://uminomae.github.io/project-design-theory/reader/forgiveness-salvation.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding.html",
     "https://uminomae.github.io/project-design-theory/reader/information-processing.html",
     "https://uminomae.github.io/project-design-theory/reader/inseparable-abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-abilities.html",
@@ -3348,6 +3353,7 @@
     "https://uminomae.github.io/project-design-theory/reader/self-acceptance.html",
     "https://uminomae.github.io/project-design-theory/reader/self-other-boundary.html",
     "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/signal.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html",
     "https://uminomae.github.io/project-design-theory/reader/symbolic-processing.html",
     "https://uminomae.github.io/project-design-theory/reader/value.html"
@@ -7962,7 +7968,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.291",
+   "version": "1.292",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
@@ -8002,6 +8008,7 @@
     "https://uminomae.github.io/project-design-theory/reader/self-other-boundary.html",
     "https://uminomae.github.io/project-design-theory/reader/self-stage-circle.html",
     "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-uml.html",
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
     "https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html",
     "https://uminomae.github.io/project-design-theory/reader/to-james.html",
@@ -8973,7 +8980,6 @@
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
-    "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-love.html",
     "https://uminomae.github.io/project-design-theory/reader/heart-sutra.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html",

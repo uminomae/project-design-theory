@@ -9,11 +9,11 @@
 <p>骨格：入力から出力までの一旦の定義を先に置き、研究での使われ方と語の来歴、似た語との違い、層に積まれた処理へ進み、そのあとで、このサイトでの使い方を見ます。</p>
 </div>
 
-湧いた感情を受け止めて渡すまでに何をするかは、やり方の目次のページに分けています。
+湧いた感情を受け止めて渡すまでの構造と、人のする行動がそのどこに当たるかは、もう一つのページで見ます。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="emotional-processing-mine.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理のプロセス</span><span class="reader-linkcard__sub">湧いた感情を受け止めて渡すまでの六つの段に沿った、やり方の目次（🚧 工事中）。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing-mine.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理のプロセス</span><span class="reader-linkcard__sub">湧いた感情を受け止めて渡すまでを、構造の順序で見る（🚧 工事中）。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing-mine.html</span></span>
 </a>
 </div>
 
@@ -241,34 +241,39 @@
 <!--CP:in-this-site-->
 <!--OPEN-->
 
-<a id="ep-site-definition"></a>ここからは、このサイトでの使い方です。流れと六つの要素は、pjdhiro の整理です。
+<a id="ep-site-definition"></a>ここからは、このサイトでの使い方です。流れとその要素は、pjdhiro の整理です。
 
 <strong>pjdhiro の見方：</strong>感情処理とは、感情を受け止め、整理や消化する、繰り返しのプロセスです。
 
 受け取ってから出すまでを一つの流れと見る所は、上で置いた一般の定義と同じです。違いは、入力に、人から移ってくる感情（情動伝染）を置くことと、出力に、解釈と慈悲を置くことです。
 
-<a id="ep-flow-table"></a>pjdhiro は、感情処理の流れを、入力・処理・出力の三つに分けています。瞑想は、入力の前に置く準備です。
+<a id="ep-flow-table"></a>pjdhiro は、感情処理の流れを、入力・処理・出力の三つに分けています。枠の中には、起きることをまとめたくくりがあります。
 
 <div class="tablefit">
 
-| 流れ | 要素 | pjdhiro が添えた言葉 | 詳しく見る先 |
+| 枠 | くくり | 要素 | 詳しく見る先 |
 |---|---|---|---|
-| 入力の前 | 瞑想 | 感情処理を始めるための準備。心をそろえ直し、内側を静かに見つめる | [止観とは](shikan.html) |
-| 入力 | 情動伝染 | 外の環境や人との関わりから、感情の刺激を受け取る。内では、自分の体の反応や違和感を手がかりに、感情や思考を意識のうちで捉える | [情動伝染とは](emotional-contagion.html)・[共感とは](empathy.html#気持ちがうつる情動伝染) |
-| 処理 | 感情メタ認知・心理的境界・価値・受容 | メタ認知を使って、感情を観て、自分の反応を外から見る。心理的境界を意識して、人の感情と自分の感情を分ける | [メタ認知とは](metacognition.html)・[自他境界とは](self-other-boundary.html)・[価値とは](value.html)・[受容とは](acceptance.html) |
-| 出力 | 解釈・慈悲 | 処理した後の感情を出す。処理しきれないものは、溜まったり、漏れたり（投影・行動化など）する | [解釈とは](interpretation.html)・[慈悲とは](compassion.html)・[心理的防衛機制とは](defense-mechanisms.html) |
+| 入力 | 整える・気づく | 心をそろえ直し、自分の体の反応や違和感を手がかりに、感情や思考を意識のうちで捉える | [止観とは](shikan.html)・[信号とは](signal.html) |
+| 入力 | 相手から受け取る | 情動伝染。外の環境や人との関わりから、感情の刺激を受け取る | [情動伝染とは](emotional-contagion.html)・[共感とは](empathy.html#気持ちがうつる情動伝染) |
+| 処理 | 分けて、知る（分離） | 感情メタ認知・心理的境界。感情を観て、自分の反応を外から見る。人の感情と自分の感情を分ける | [メタ認知とは](metacognition.html)・[自他境界とは](self-other-boundary.html) |
+| 処理 | 受け容れて、抱える（包摂） | 受容。感情を否定せず、それが在ることを受け入れる | [受容とは](acceptance.html)・[抱持とは](holding.html) |
+| 処理 | 消化する | 価値。込み入った心の動きから、価値を感じ取る | [価値とは](value.html)・[赦しと救いとは](forgiveness-salvation.html) |
+| 出力 | 渡す | 解釈・慈悲。処理した後の感情を出す | [解釈とは](interpretation.html)・[慈悲とは](compassion.html) |
+| 出力 | 溜まる、漏れる | 処理しきれないものが、溜まったり、漏れたり（投影・行動化など）する | [心理的防衛機制とは](defense-mechanisms.html) |
 
 </div>
 
-段ごとに、受けるもの・すること・渡すものを、短く書きます。何をするかから探すときは、六つの段に沿った目次「[感情処理のプロセス](emotional-processing-mine.html)」があります。詳しい話は、段ごとの「詳しく見る先」にあります。
+表は、起きることの構造です。何をしてそこを通るかは、人によって違います。止観は行動の一つで、止めて整え、湧くものに気づき、観て「ソレ」と指さして分ける、と三つのくくりを通ります。構造の順序と行動の当たり方は、「[感情処理のプロセス](emotional-processing-mine.html#epm-actions)」で見ます。
 
-<details class="ps-sub" id="瞑想" open><summary>瞑想：整える、そろえ直す、在る</summary>
+ここからは、要素ごとに、受けるものと、起きることと、渡すものを、短く書きます。詳しい話は「詳しく見る先」にあります。
 
-瞑想は、入力の前に置く、感情処理を始めるための準備の作業だ、と pjdhiro は見ています。散らばった意識を整え、心を 0 にそろえて、自分の感情に気づく土台を作ります。次の段に渡すのは、わずかな感情の変化にも気づける、静かな状態です。大事なのは、正しい形にこだわることよりも、「感じる」とは何かに気づくことだ、と pjdhiro は見ています。<!--出どころ:発言 2025-01-12-->
+<details class="ps-sub" id="瞑想" open><summary>止観：整える、気づく、在る</summary>
 
-瞑想を止観として説明したページは「[止観とは](shikan.html)」です。
+止観は、心を静め、湧いたものをありのままに観ることです。瞑想は、その一つに入ります。散らばった意識を整え、心を 0 にそろえると、わずかな感情の変化にも気づける、静かな状態になります。大事なのは、正しい形にこだわることよりも、「感じる」とは何かに気づくことだ、と pjdhiro は見ています。<!--出どころ:発言 2025-01-12-->
 
-<!--UML:part 止観 | 瞑想の段-->
+止観は、このあとの感情メタ認知にも続きます。湧いたものを観て、心で「ソレ」と指さすことが、分けることに当たります。詳しくは「[止観とは](shikan.html)」にあります。
+
+<!--UML:assoc 止観 | 整えて気づく行動-->
 
 </details>
 
@@ -403,7 +408,7 @@ pjdhiro は、プロジェクトの実務を、物の条件に合わせる環境
 
 <a id="ep-practice"></a>何をするかと、pjdhiro が実際にどうしているかは、二つのページに分けて置いています。
 
-- 湧いた感情を受け止めて渡すまでの、やり方の目次：「[感情処理のプロセス](emotional-processing-mine.html)」（🚧 工事中）
+- 湧いた感情を受け止めて渡すまでの構造と、行動の当たり方：「[感情処理のプロセス](emotional-processing-mine.html)」（🚧 工事中）
 - 自分や相手の心のいまを見る（この論に基づく、現場の一事例）：「[心の現状分析手法（私の場合）](psyche-asis.html)」。短くまとめたものは「[心の現状分析手法（まとめ）](psyche-asis-summary.html)」
 
 </details>
@@ -434,7 +439,8 @@ pjdhiro は、プロジェクトの実務を、物の条件に合わせる環境
 <!--OPEN-->
 
 - 広く曖昧に置いた定義は、これからどう狭まっていくのか。
-- 入力・処理・出力の枠には、いま置いている段のほかに、何が入るのか。
+- 入力・処理・出力のくくりの中には、何が入るのか。
+- 止観のほかに、どんな行動が、構造のどこを通るのか。
 - どこまで収まれば、感情処理が済んだと言えるのか。
 - 周りに迷惑をかけながら進む処理と、処理しきれずに漏れたものは、どこで分かれるのか。
 - 記号情報処理と感情処理は、どこで分けられ、どこで分けられないのか。

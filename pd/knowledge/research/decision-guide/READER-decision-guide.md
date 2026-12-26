@@ -40,9 +40,9 @@
 
 | すること | やり方 | もっと知る |
 |---|---|---|
-| そろえる | [感情処理のプロセス 段 1](emotional-processing-mine.html#epm-1) | 静かな海面のたとえは「[止観とは](shikan.html#sk-pjdhiro)」 |
-| 気づく | [感情処理のプロセス 段 2](emotional-processing-mine.html#epm-2) | 人から移る感情は「[情動伝染とは](emotional-contagion.html)」、受け取る信号は「[信号とは](signal.html)」 |
-| 分ける | [感情処理のプロセス 段 3](emotional-processing-mine.html#epm-3) | 「[メタ認知とは](metacognition.html)」と「[自他境界とは](self-other-boundary.html)」 |
+| そろえる | [感情処理のプロセス：整える](emotional-processing-mine.html#epm-1) | 静かな海面のたとえは「[止観とは](shikan.html#sk-pjdhiro)」 |
+| 気づく | [感情処理のプロセス：気づく](emotional-processing-mine.html#epm-2) | 人から移る感情は「[情動伝染とは](emotional-contagion.html)」、受け取る信号は「[信号とは](signal.html)」 |
+| 分ける | [感情処理のプロセス：分けて、知る](emotional-processing-mine.html#epm-3) | 「[メタ認知とは](metacognition.html)」と「[自他境界とは](self-other-boundary.html)」 |
 
 </div>
 

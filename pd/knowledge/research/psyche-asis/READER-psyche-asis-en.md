@@ -401,7 +401,7 @@ The page also says that acceptance, inclusion and empathy often seem to work bet
 |---|---|
 | The present state of a person's mind | This page |
 | The technique of initializing the observer's mind itself | [What is shikan](shikan.html) (in Japanese) |
-| A guide to the practices for receiving, digesting and passing on emotions that arise | [The process of emotional processing](emotional-processing-mine.html) (in Japanese) |
+| The structure of receiving, digesting and passing on emotions that arise | [The process of emotional processing](emotional-processing-mine.html) (in Japanese) |
 | What the term emotional processing means | [What is emotional processing](emotional-processing.html) (in Japanese) |
 | A way of thinking driven by the lack or discomfort felt in the body | [Kesson-driven thinking](../ks/) (in Japanese) |
 | Other pages that fill the space between | The guide [Interpersonal skills](interpersonal-skills.html) (in Japanese) |
