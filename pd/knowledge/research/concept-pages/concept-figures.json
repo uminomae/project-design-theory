@@ -2735,6 +2735,26 @@
       "zoom_title": "理解負債への手当てを、操作として描いた図"
     },
     {
+      "id": "ai-ojt-falling",
+      "page": "ai-ojt",
+      "anchor": "7 章の、いちばん上に置いているものの段の後",
+      "purpose": "能力の土壌を探して、Falling に近いものを取り出している途中の姿を見せる",
+      "prompt": null,
+      "inputs": [
+        "pd/scripts/uml_model.py のクラス 144",
+        "「要る」「助け」の線の試しのデータ"
+      ],
+      "status": "live",
+      "image": "../assets/img/falling-map-2026-12-27.webp",
+      "alt": "UML全体図の画面、2026 年 12 月 27 日の時点。真ん中に Falling、そのすぐ外に Love と呼びたいものがある。次の、いちばん下の層に、ただ感じる、情動伝染、感情、不安、共感、受容、信頼、慈悲、価値、美、シャドー、無意識などが並ぶ。外へ行くほど、構想や自己実現、止観や感情処理、思考や推論のような、することの側になる。",
+      "caption": null,
+      "reading": null,
+      "made_with": "UML全体図のページの画面を写した、その日の記録。描き直さない",
+      "updated": "2026-12-27",
+      "stale_when": "その日の記録なので、古くならない。新しい図に替えるときは、別の日付の画像を足す",
+      "zoom_title": "UML全体図（2026 年 12 月 27 日の時点）"
+    },
+    {
       "id": "ai-ojt-uml",
       "page": "ai-ojt",
       "anchor": "READER-ai-ojt.md の UML の印の近く（ページに開いて置く）",
