@@ -199,7 +199,11 @@ The example of pure experience is the instant of seeing a color or hearing a sou
 
 The book has four parts, in the order of pure experience, reality, the good, and religion. The second and third parts were written first. In the preface Nishida advises those reading for the first time to skip the first part.
 
-🚧 pjdhiro's impression is under construction. On pure experience, pjdhiro says the following in the philosophy chapter of "What I Want to Call Love-Driven Development".
+This is the impression from reading pure experience side by side with "just feeling" on this site.
+
+<strong>pjdhiro's impression (translated by Claude):</strong> Apart from the mention of subject and object, I feel that they point to the same thing.
+
+In the philosophy chapter of "What I Want to Call Love-Driven Development", pjdhiro says the following, side by side with James.
 
 <strong>pjdhiro's question (translated by Claude):</strong> James's unity of subject and object and Kitaro Nishida's look to me as if they are saying the same thing.
 
@@ -221,7 +225,7 @@ This is a novel Kafka left unfinished. Kafka's friend Max Brod published it from
 
 K., who claims to be a land surveyor, arrives on a snowy night at the village below the castle. The telephone from the castle at first says that there is no trace of a land surveyor, and soon after says that this was a mistake (pp. 7–8). The village head says that K. has been accepted as a land surveyor, but that no land surveyor is needed (p. 113). Who K. is, is not decided just by K. claiming it.
 
-🚧 pjdhiro's impression is under construction.
+<strong>pjdhiro's impression (translated by Claude):</strong> It was useful for analyzing the present situation.
 
 Bibliography: Kafka, F. (1926). *Das Schloß*. München: Kurt Wolff. Claude read it in "[Das Schloß](https://de.wikisource.org/wiki/Das_Schlo%C3%9F)" at the German Wikisource. The page numbers are those of the first edition.
 
