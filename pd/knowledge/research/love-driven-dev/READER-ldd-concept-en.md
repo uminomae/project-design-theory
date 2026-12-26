@@ -9,7 +9,7 @@ date: 2026-12-23
 <p>This page explains the concept of Love-Driven Development. Claude has put together pjdhiro's view and checked it against sources.</p>
 <p>Question: What does Love-Driven Development look at in a project, and what does it try to do?</p>
 <p>Answer for now: It is pjdhiro's naive first-hand theory. It looks one step further back for why goals, motivation and visions arise, and tries to analyze the phenomena happening there and to cope with them.</p>
-<p>Outline: The page starts from where the name came from and why the term was cut out, and goes on to how it differs from the names of methods, the fine points beneath the name, a provisional definition, and two sides of it: the stages of checking and fixing, and growth rings.</p>
+<p>Outline: The page places a provisional definition first, looks at where the name came from, why the term was cut out, how it differs from the names of methods, and the fine points beneath the name, and goes on to two sides of it: the stages of checking and fixing, and growth rings.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -34,6 +34,32 @@ date: 2026-12-23
 </div>
 
 </details>
+
+## How Love-Driven Development is provisionally defined
+
+<!--OPEN-->
+
+<a id="ldd-definition"></a>What is Love-Driven Development? This page begins with a provisional definition. The chapters that follow see that the term was cut out to look at a "something" behind purpose and motivation, that it does not take the form of a procedure, and that it does not fit into any single one of structure, viewpoint, principle and process.
+
+<a id="ldd-answer"></a>**Love-Driven Development is pjdhiro's naive first-hand theory: it looks one step further back for why goals, motivation and visions arise, and tries to analyze the phenomena happening there and to cope with them. What moves them is placed, provisionally, as what pjdhiro wants to call Love.**
+
+Love-Driven Development does not limit Love to romantic love, and for now places it in two aspects: the aspect of a force by which people and things feel drawn, and the aspect of a property of the field that people are in. pjdhiro sees both as right, and each as one aspect, like what each of the people who touched the elephant said in [the parable of the blind men and the elephant](ldd-drivers-en.html#ldd-blind-elephant) (people who cannot see touch different parts of an elephant, and each says it is a different creature). The driving sources (what moves a project) that management studies has looked at were things of a size people can see with their eyes and talk about in words, like markets, goals, motivation and the entrepreneur's mind. What I want to call Love is what moves those from behind them.
+
+<details><summary>More — what moves behind, before a vision is put into words</summary>
+
+Something begins to be born while there is not yet a vision put into words or a shared intention. Within one person, in a group of people, and in the flow of society, such movements happen before a vision is put into words.
+
+The chapter "[What aspects does what I want to call Love have?](ldd-love-en.html#ldd-love-faces)" of "What I Want to Call Love" looks at these two aspects alongside other aspects.
+
+</details>
+
+"[The answer of the second half](love-driven-dev-en.html#ldd-development-answer)" of the original reader places it this way: what moves the whole of what is called development may be the gap, the lack, between what I want to call Love and oneself.
+
+This definition does not settle what the name Love-Driven Development points to. About what has been looked for, pjdhiro puts it as follows.
+
+<strong>pjdhiro's view (translated by Claude):</strong> Maybe I was looking for two things: the "method" of decision-making and judgment, and a source like truth (or the driving source of that existence).
+
+🚧 Under construction: a definition that bundles what I want to call Love and the gap between it and oneself (the lack) into one will be written. The questions not yet settled are listed in the chapter "[Open questions](#ldc-open)".
 
 ## Where did the term Love-Driven Development come from?
 
@@ -194,32 +220,6 @@ Answering "It is Love" conveys almost nothing. What lies before a vision cannot 
 <a id="ldd-gravity-written"></a>There is a precedent for describing what cannot be seen: physics. No one has seen gravity itself. Even so, it has been inferred that a falling apple and the orbiting moon follow the same law, and, from how the glowing gas on the outskirts of galaxies rotates, that there is mass not visible in light. Gravity has been described by how the things it moves move. In the image of a black hole (published in 2019), the center itself does not appear either. What appears is a dark shadow and the ring of light that rims it. Where the center is can be told from the surrounding light.
 
 </details>
-
-## How Love-Driven Development is provisionally defined
-
-<!--OPEN-->
-
-<a id="ldd-definition"></a>Then what is Love-Driven Development? The chapters so far saw that the term was cut out to look at a "something" behind purpose and motivation, that it does not take the form of a procedure, and that it does not fit into any single one of structure, viewpoint, principle and process.
-
-<a id="ldd-answer"></a>**Love-Driven Development is pjdhiro's naive first-hand theory: it looks one step further back for why goals, motivation and visions arise, and tries to analyze the phenomena happening there and to cope with them. What moves them is placed, provisionally, as what pjdhiro wants to call Love.**
-
-Love-Driven Development does not limit Love to romantic love, and for now places it in two aspects: the aspect of a force by which people and things feel drawn, and the aspect of a property of the field that people are in. pjdhiro sees both as right, and each as one aspect, like what each of the people who touched the elephant said in [the parable of the blind men and the elephant](ldd-drivers-en.html#ldd-blind-elephant) (people who cannot see touch different parts of an elephant, and each says it is a different creature). The driving sources management studies has looked at were things of a size people can see with their eyes and talk about in words, like markets, goals, motivation and the entrepreneur's mind. What I want to call Love is what moves those from behind them.
-
-<details><summary>More — what moves behind, before a vision is put into words</summary>
-
-Something begins to be born while there is not yet a vision put into words or a shared intention. Within one person, in a group of people, and in the flow of society, such movements happen before a vision is put into words.
-
-The chapter "[What aspects does what I want to call Love have?](ldd-love-en.html#ldd-love-faces)" of "What I Want to Call Love" looks at these two aspects alongside other aspects.
-
-</details>
-
-"[The answer of the second half](love-driven-dev-en.html#ldd-development-answer)" of the original reader places it this way: what moves the whole of what is called development may be the gap, the lack, between what I want to call Love and oneself.
-
-This definition does not settle what the name Love-Driven Development points to. About what has been looked for, pjdhiro puts it as follows.
-
-<strong>pjdhiro's view (translated by Claude):</strong> Maybe I was looking for two things: the "method" of decision-making and judgment, and a source like truth (or the driving source of that existence).
-
-🚧 Under construction: a definition that bundles what I want to call Love and the gap between it and oneself (the lack) into one will be written. The questions not yet settled are listed in the chapter "[Open questions](#ldc-open)".
 
 ## Checking and fixing, and self-renewal
 

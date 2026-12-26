@@ -9,7 +9,7 @@ date: 2026-12-23
 <p>This page explains the concept of what I want to call Love. Claude has put together pjdhiro's view.</p>
 <p>Question: What is what I want to call Love?</p>
 <p>Answer for now: It includes feelings such as falling in love or fondness, and is what moves them.</p>
-<p>Outline: The page starts from why this way of saying it was cut out, looks at what it is not, places a provisional definition, looks at it from several aspects, lines up analogies, and goes on to its being the driving source of projects.</p>
+<p>Outline: The page places a provisional definition first, sees why this way of saying it was cut out and what it is not, looks at it from several aspects, lines up analogies, and goes on to its being the driving source of projects.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -19,6 +19,16 @@ date: 2026-12-23
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>The narrowest way of cutting out Love is as a feeling, such as falling in love or fondness. What pjdhiro wants to call Love includes those feelings, and is what moves them.</p>
 </div>
+
+## How is what I want to call Love provisionally defined?
+
+<!--OPEN-->
+
+How can what I want to call Love be defined for now? The chapters that follow see that the same single word seems to be applied to various aspects, and that it is not limited to what feels good.
+
+The narrowest way of cutting out Love is as a feeling, such as falling in love or fondness. What pjdhiro wants to call Love includes those feelings, and is what moves them. pjdhiro is not confident enough to state flatly that this is Love, and that is why this site writes "what I want to call Love".
+
+Seeing this as the driving source (what moves a project), the name that points to this driving source together with the structures and processes it gives rise to is [Love-Driven Development](ldd-concept-en.html#ldd-definition).
 
 ## Where did the wording "what I want to call Love" come from?
 
@@ -51,16 +61,6 @@ In the summer of 1932, the physicist Einstein, in a project of the League of Nat
 <a id="ldd-love-not"></a><strong>pjdhiro's view (translated by Claude):</strong> Probably something like a desire for power or domination is in the driving source. Whether that is Love is a very important question, and my guess is that it is one aspect of Love. I think sad things like war happen because of something I want to call Love.
 
 What I want to call Love is not limited to the emotions of romance or liking; emotion is its most easily perceived aspect. Nor does it include only what feels good. It may not even be something to which the yardsticks of good and bad, or rational or not, apply (this hypothesis is left as a question in "[Open questions](#ldd-love-good-evil)"). People are inside it, and they themselves are part of it, so it does not seem to be something one can point to from outside, take out and look at.
-
-## How is what I want to call Love provisionally defined?
-
-<!--OPEN-->
-
-So far, this page has seen that the same single word seems to be applied to various aspects, and that it is not limited to what feels good. Then how can what I want to call Love be defined for now?
-
-The narrowest way of cutting out Love is as a feeling, such as falling in love or fondness. What pjdhiro wants to call Love includes those feelings, and is what moves them. pjdhiro is not confident enough to state flatly that this is Love, and that is why this site writes "what I want to call Love".
-
-Seeing this as the driving source, the name that points to this driving source together with the structures and processes it gives rise to is [Love-Driven Development](ldd-concept-en.html#ldd-definition).
 
 ## What aspects does what I want to call Love have?
 

@@ -58,7 +58,7 @@
     <meta name="twitter:description" content="Love と呼びたいものとは何でしょうか。恋や好意のような感情も含めて、それらを動かしているものです。このページは、この言い方が切り出されたわけと、権力欲や支配欲も含めて何でないか、一旦の定義、どういう面を持つか、たとえると何か、プロジェクトの駆動源とのつながりを見ます。「Love駆動開発と呼びたいもの β」から、Love と呼びたいものの章を分けた概念ページ（一部は工事中）。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-23">
-    <meta property="article:modified_time" content="2026-12-23">
+    <meta property="article:modified_time" content="2026-12-26">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -87,7 +87,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "Love と呼びたいもの", "description": "恋や好意のような感情も含めて、それらを動かしているもの。", "url": "https://uminomae.github.io/project-design-theory/reader/ldd-love.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-23",
-          "dateModified": "2026-12-23",
+          "dateModified": "2026-12-26",
           "creativeWorkStatus": "Draft",
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "引用した見方の言葉"},
@@ -117,14 +117,14 @@
         <div class="reader-wrap">
             <div class="draft-banner">
                 <!-- 頭の注意書き：四行の決まりは docs/rules/writing.md §6-8（2026-12-04） -->
-                <b>この記事は AI（Claude Opus 5.6）が調査し、執筆しています。</b>最終更新：2026-12-23<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、執筆しています。</b>最終更新：2026-12-26<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/love-driven-dev/READER-ldd-love.md">GitHub の原稿</a><br>
                 注記：読み物「Love駆動開発と呼びたいもの β」から、Love と呼びたいものの章を移して、概念ページに組み直したものです。語の来歴・創造の5段階は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>Love駆動開発：Love と呼びたいもの <span class="reader-version" data-reader-version="1.014" title="版。直すたびに 0.001 上がります">ver. 1.014</span></h1>
+                <h1>Love駆動開発：Love と呼びたいもの <span class="reader-version" data-reader-version="1.015" title="版。直すたびに 0.001 上がります">ver. 1.015</span></h1>
                 <p class="reader-subtitle">感情も含めて、それらを動かしているもの</p>
             </header>
             <article class="reader-article prose-block">
@@ -132,7 +132,7 @@
 <p>このページは、pjdhiro の見方を Claude がまとめ、Love と呼びたいものという概念を解説しています。</p>
 <p>問い：Love と呼びたいものとは、何でしょうか。</p>
 <p>今のところの答え：恋や好意のような感情も含めて、それらを動かしているものです。</p>
-<p>骨格：この言い方が切り出されたわけから始め、何でないかを見て、一旦の定義を置き、いくつかの面から見て、たとえを並べ、それがプロジェクトの駆動源であることへ進みます。</p>
+<p>骨格：一旦の定義を先に置き、この言い方が切り出されたわけと、何でないかを見て、いくつかの面から見て、たとえを並べ、それがプロジェクトの駆動源であることへ進みます。</p>
 </div>
 
 <p class="reader-summary__title" id="overview">概要</p>
@@ -149,10 +149,10 @@
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
 <li>クラス：「Love と呼びたいもの」</li>
-<li>性質（属性）：「言葉の当て方」「入りうるもの」「指すもの」「中心・場・渦」「つながり」「物差し」「たとえ」「働き」</li>
+<li>性質（属性）：「指すもの」「言葉の当て方」「入りうるもの」「中心・場・渦」「つながり」「物差し」「たとえ」「働き」</li>
 <li>つながり（関連）：「Love駆動開発」</li>
 <li>区別するもの：「Love」</li>
-<li>制約：「良いと感じられるものだけが入ると読まない」「外から指さして、取り出して眺められるものと読まない」「Love と呼びたいものを、恋や好意の感情に限ると読まない」「どのたとえも一面で、どれか一つに決めない」</li>
+<li>制約：「Love と呼びたいものを、恋や好意の感情に限ると読まない」「良いと感じられるものだけが入ると読まない」「外から指さして、取り出して眺められるものと読まない」「どのたとえも一面で、どれか一つに決めない」</li>
 <li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
 <li>読み取り元：ページに置いた class の印</li>
 <li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
@@ -172,20 +172,20 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#なぜlove-と呼びたいものという言い方が切り出されたのか" aria-label="性質「言葉の当て方」の章へ"><title>性質「言葉の当て方」の章へ</title>
+<a class="uml-link" href="#love-と呼びたいものを一旦どう定義するか" aria-label="性質「指すもの」の章へ"><title>性質「指すもの」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 言葉の当て方 = 同じ一つの言葉が、</text>
-<text class="uml-link__name" x="558.0" y="243" font-size="19" text-anchor="start" fill="#0f172a">いろいろな面に当てられているのかもしれない</text>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 指すもの = 恋や好意のような感情も含めて、</text>
+<text class="uml-link__name" x="558.0" y="243" font-size="19" text-anchor="start" fill="#0f172a">それらを動かしているもの</text>
+</a>
+<a class="uml-link" href="#なぜlove-と呼びたいものという言い方が切り出されたのか" aria-label="性質「言葉の当て方」の章へ"><title>性質「言葉の当て方」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="265" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 言葉の当て方 = 同じ一つの言葉が、</text>
+<text class="uml-link__name" x="558.0" y="323" font-size="19" text-anchor="start" fill="#0f172a">いろいろな面に当てられているのかもしれない</text>
 </a>
 <a class="uml-link" href="#love-と呼びたいものは何でないか" aria-label="性質「入りうるもの」の章へ"><title>性質「入りうるもの」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="265" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 入りうるもの = 権力欲や支配欲のようなものも、</text>
-<text class="uml-link__name" x="558.0" y="323" font-size="19" text-anchor="start" fill="#0f172a">一面かもしれない</text>
-</a>
-<a class="uml-link" href="#love-と呼びたいものを一旦どう定義するか" aria-label="性質「指すもの」の章へ"><title>性質「指すもの」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="345" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="379" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 指すもの = 恋や好意のような感情も含めて、</text>
-<text class="uml-link__name" x="558.0" y="403" font-size="19" text-anchor="start" fill="#0f172a">それらを動かしているもの</text>
+<text class="uml-link__name" x="558.0" y="379" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 入りうるもの = 権力欲や支配欲のようなものも、</text>
+<text class="uml-link__name" x="558.0" y="403" font-size="19" text-anchor="start" fill="#0f172a">一面かもしれない</text>
 </a>
 <a class="uml-link" href="#中心と場と渦を生む姿" aria-label="性質「中心・場・渦」の章へ"><title>性質「中心・場・渦」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="425" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
@@ -238,9 +238,9 @@
 </a>
 <polyline points="1140.0,134 1155.0,134 1155.0,128 1179.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,128 L1179.0,136.0 L1179.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <path class="uml-link__edge" d="M20 884H1408L1420 896V1036H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 884V896H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="918" font-size="17" text-anchor="start" fill="#0f172a">{良いと感じられるものだけが入ると読まない}</text>
-<text x="36" y="950" font-size="17" text-anchor="start" fill="#0f172a">{外から指さして、取り出して眺められるものと読まない}</text>
-<text x="36" y="982" font-size="17" text-anchor="start" fill="#0f172a">{Love と呼びたいものを、恋や好意の感情に限ると読まない}</text>
+<text x="36" y="918" font-size="17" text-anchor="start" fill="#0f172a">{Love と呼びたいものを、恋や好意の感情に限ると読まない}</text>
+<text x="36" y="950" font-size="17" text-anchor="start" fill="#0f172a">{良いと感じられるものだけが入ると読まない}</text>
+<text x="36" y="982" font-size="17" text-anchor="start" fill="#0f172a">{外から指さして、取り出して眺められるものと読まない}</text>
 <text x="36" y="1014" font-size="17" text-anchor="start" fill="#0f172a">{どのたとえも一面で、どれか一つに決めない}</text>
 <polyline points="1140.0,784 1432,784 1432,960.0 1420,960.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
@@ -248,7 +248,13 @@
 </figure>
 
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
-<details class="sec" id="love-と呼びたいものという言い方はどこから来たか" open><summary><h2 class="sec-h2">Love と呼びたいもの、という言い方は、どこから来たか</h2></summary><div class="secbody">
+<details class="sec" id="love-と呼びたいものを一旦どう定義するか" open><summary><h2 class="sec-h2">Love と呼びたいものを、一旦どう定義するか</h2></summary><div class="secbody">
+
+
+<p>Love と呼びたいものを、一旦どう定義できるでしょうか。同じ一つの言葉がいろいろな面に当てられているらしいことと、良いと感じられるものだけに限れないことは、このあとの章で見ます。</p>
+<p>Love のいちばん狭い切り取り方は、恋や好意のような感情です。pjdhiro が Love と呼びたいのは、その感情も含めて、それらを動かしているものです。pjdhiro には、これを Love と言い切るほどの自信はなく、このサイトが「Love と呼びたいもの」と書くのは、そのためです。</p>
+<p>これを駆動源（プロジェクトを動かしているもの）と見て、この駆動源と、それが生む構造やプロセスをまとめて指す名前が、<a href="ldd-concept.html#ldd-definition">Love駆動開発</a>です。</p>
+</div></details><details class="sec" id="love-と呼びたいものという言い方はどこから来たか" open><summary><h2 class="sec-h2">Love と呼びたいもの、という言い方は、どこから来たか</h2></summary><div class="secbody">
 
 
 <p>🚧 工事中です。</p>
@@ -271,12 +277,6 @@
 <p><a id="ldd-love-not"></a><strong>pjdhiro の見方：</strong>おそらく権力欲や支配欲のようなものが駆動源にある。それはLoveなのか？というのはかなり重要な問いで、私の予想ではそれはLoveの一面です。戦争のような悲しいことが起きるのはLoveと呼びたい何かのせいなんだと思います。</p>
 </blockquote>
 <p>Love と呼びたいものは、恋愛や好意の感情に限らず、感情は、そのうちのいちばん認知しやすい一面です。良いと感じられるものだけが入るのでもありません。善い・悪い、合理的かどうか、という物差しが当たるものでもないのかもしれません（この仮説は、「<a href="#ldd-love-good-evil">保持論点</a>」に、問いのまま置いています）。人はその中にいて、自分もその一部なので、外から指さして、取り出して眺められるものでもなさそうです。</p>
-</div></details><details class="sec" id="love-と呼びたいものを一旦どう定義するか" open><summary><h2 class="sec-h2">Love と呼びたいものを、一旦どう定義するか</h2></summary><div class="secbody">
-
-
-<p>ここまでで、同じ一つの言葉がいろいろな面に当てられているらしいことと、良いと感じられるものだけに限れないことを見ました。では、Love と呼びたいものを、一旦どう定義できるでしょうか。</p>
-<p>Love のいちばん狭い切り取り方は、恋や好意のような感情です。pjdhiro が Love と呼びたいのは、その感情も含めて、それらを動かしているものです。pjdhiro には、これを Love と言い切るほどの自信はなく、このサイトが「Love と呼びたいもの」と書くのは、そのためです。</p>
-<p>これを駆動源と見て、この駆動源と、それが生む構造やプロセスをまとめて指す名前が、<a href="ldd-concept.html#ldd-definition">Love駆動開発</a>です。</p>
 </div></details><details class="sec" id="love-と呼びたいものはどういう面を持つか" open><summary><h2 class="sec-h2">Love と呼びたいものは、どういう面を持つか</h2></summary><div class="secbody">
 
 

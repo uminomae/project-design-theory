@@ -57,7 +57,7 @@
     <meta name="twitter:description" content="Love駆動開発とは何でしょうか。目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論です。動かしているものを、仮に Love と呼びたいものと置いています。このページは、語の来歴と切り出されたわけ、テスト駆動開発のような手法の名前との違い、一旦の定義、確かめて直す行程と年輪の二つの側面を見ます。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-20">
-    <meta property="article:modified_time" content="2026-12-25">
+    <meta property="article:modified_time" content="2026-12-26">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -86,7 +86,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "Love駆動開発", "alternateName": "Love-Driven Development", "description": "Love駆動開発は、目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論です。動かしているものを、仮に Love と呼びたいものと置いています。", "url": "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-20",
-          "dateModified": "2026-12-25",
+          "dateModified": "2026-12-26",
           "creativeWorkStatus": "Published",
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "Love駆動開発の名を付けた本人。今のところの定義の見方"},
@@ -116,14 +116,14 @@
         <div class="reader-wrap">
             <div class="draft-banner">
                 <!-- 頭の注意書き：四行の決まりは docs/rules/writing.md §6-8（2026-12-04） -->
-                <b>この記事は AI（Claude Opus 5.6 ほか）が調査し、執筆しています。</b>最終更新：2026-12-25<br>
+                <b>この記事は AI（Claude Opus 5.6 ほか）が調査し、執筆しています。</b>最終更新：2026-12-26<br>
                 最終レビュー：Claude Fable 5.2・2026-12-25・<a href="https://github.com/uminomae/project-design-theory/blob/0286e5c92b45669ea036ccef0af231c4dcba3b63/pd/knowledge/research/love-driven-dev/READER-ldd-concept.md">ver. 1.026</a>。そのあとに更新があります。<br>
                 状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/love-driven-dev/READER-ldd-concept.md">GitHub の原稿</a><br>
                 注記：読み物「Love駆動開発と呼びたいもの β」から、Love駆動開発という語の定義に関わる章を移して作ったページです。束ねた定義・創造の5段階・段階の受け取られ方は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>Love駆動開発の定義 <span class="reader-version" data-reader-version="1.029" title="版。直すたびに 0.001 上がります">ver. 1.029</span></h1>
+                <h1>Love駆動開発の定義 <span class="reader-version" data-reader-version="1.030" title="版。直すたびに 0.001 上がります">ver. 1.030</span></h1>
                 <p class="reader-subtitle">何を駆動源と見て、何を指す名前か</p>
             </header>
             <article class="reader-article prose-block">
@@ -131,7 +131,7 @@
 <p>このページは、pjdhiro の見方を Claude が出典と照らしてまとめ、Love駆動開発という概念を解説しています。</p>
 <p>問い：Love駆動開発とは、プロジェクトの何を見て、何をしようとするものなのでしょうか。</p>
 <p>今のところの答え：目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論です。</p>
-<p>骨格：名前の来歴と、この語が切り出されたわけから始め、手法の名前との違い、名前の下の細かな事柄、一旦の定義、確かめて直す行程と年輪の二つの側面へと進みます。</p>
+<p>骨格：一旦の定義を先に置き、名前の来歴と、この語が切り出されたわけ、手法の名前との違い、名前の下の細かな事柄を見て、確かめて直す行程と年輪の二つの側面へと進みます。</p>
 </div>
 
 <p class="reader-summary__title" id="overview">概要</p>
@@ -149,9 +149,9 @@
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
 <li>クラス：「Love駆動開発」</li>
-<li>性質（属性）：「問い」「四つの探究」「駆動源」「二つの面」「自己刷新」「視点」</li>
+<li>性質（属性）：「駆動源」「二つの面」「問い」「四つの探究」「自己刷新」「視点」</li>
 <li>つながり（関連）：「心理的安全性」</li>
-<li>制約：「Love駆動開発を、手順の名前と読まない」「構造・視点・原理・プロセスのどれか一つに収めて読まない」「Love と呼びたいものを、恋愛や好意の感情に限ると読まない」</li>
+<li>制約：「Love と呼びたいものを、恋愛や好意の感情に限ると読まない」「Love駆動開発を、手順の名前と読まない」「構造・視点・原理・プロセスのどれか一つに収めて読まない」</li>
 <li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
 <li>読み取り元：ページに置いた class の印</li>
 <li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
@@ -171,24 +171,24 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#なぜlove駆動開発という語が切り出されたのか" aria-label="性質「問い」の章へ"><title>性質「問い」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 問い = 目的や意欲が、なぜ発生するのか</text>
-</a>
-<a class="uml-link" href="#love駆動開発の陰に隠れる細かな事柄" aria-label="性質「四つの探究」の章へ"><title>性質「四つの探究」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="241" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">四つの探究 = 創造とは・意識とは・欠損駆動思考・愛は、</text>
-<text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">重力に似ていないか</text>
-</a>
 <a class="uml-link" href="#love駆動開発を一旦どう定義するか" aria-label="性質「駆動源」の章へ"><title>性質「駆動源」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="321" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 駆動源 = Love と呼びたいもの。</text>
-<text class="uml-link__name" x="558.0" y="379" font-size="19" text-anchor="start" fill="#0f172a">目標や意欲の背後で、それらを動かしているもの</text>
+<rect class="uml-link__hit" x="546.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 駆動源 = Love と呼びたいもの。</text>
+<text class="uml-link__name" x="558.0" y="243" font-size="19" text-anchor="start" fill="#0f172a">目標や意欲の背後で、それらを動かしているもの</text>
 </a>
 <a class="uml-link" href="#love駆動開発を一旦どう定義するか" aria-label="性質「二つの面」の章へ"><title>性質「二つの面」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="265" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 二つの面 = 引き寄せられるように感じる力・</text>
+<text class="uml-link__name" x="558.0" y="323" font-size="19" text-anchor="start" fill="#0f172a">人がその中にいる場の性質</text>
+</a>
+<a class="uml-link" href="#なぜlove駆動開発という語が切り出されたのか" aria-label="性質「問い」の章へ"><title>性質「問い」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="345" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="379" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 問い = 目的や意欲が、なぜ発生するのか</text>
+</a>
+<a class="uml-link" href="#love駆動開発の陰に隠れる細かな事柄" aria-label="性質「四つの探究」の章へ"><title>性質「四つの探究」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="401" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="435" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 二つの面 = 引き寄せられるように感じる力・</text>
-<text class="uml-link__name" x="558.0" y="459" font-size="19" text-anchor="start" fill="#0f172a">人がその中にいる場の性質</text>
+<text class="uml-link__name" x="558.0" y="435" font-size="19" text-anchor="start" fill="#0f172a">四つの探究 = 創造とは・意識とは・欠損駆動思考・愛は、</text>
+<text class="uml-link__name" x="558.0" y="459" font-size="19" text-anchor="start" fill="#0f172a">重力に似ていないか</text>
 </a>
 <a class="uml-link" href="#確かめて直す行程と自己刷新" aria-label="性質「自己刷新」の章へ"><title>性質「自己刷新」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="481" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
@@ -217,9 +217,9 @@
 </a>
 <polyline points="1140.0,154 1169.0,154 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <path class="uml-link__edge" d="M20 700H1408L1420 712V820H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 700V712H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="734" font-size="17" text-anchor="start" fill="#0f172a">{Love駆動開発を、手順の名前と読まない}</text>
-<text x="36" y="766" font-size="17" text-anchor="start" fill="#0f172a">{構造・視点・原理・プロセスのどれか一つに収めて読まない}</text>
-<text x="36" y="798" font-size="17" text-anchor="start" fill="#0f172a">{Love と呼びたいものを、恋愛や好意の感情に限ると読まない}</text>
+<text x="36" y="734" font-size="17" text-anchor="start" fill="#0f172a">{Love と呼びたいものを、恋愛や好意の感情に限ると読まない}</text>
+<text x="36" y="766" font-size="17" text-anchor="start" fill="#0f172a">{Love駆動開発を、手順の名前と読まない}</text>
+<text x="36" y="798" font-size="17" text-anchor="start" fill="#0f172a">{構造・視点・原理・プロセスのどれか一つに収めて読まない}</text>
 <polyline points="1140.0,600 1432,600 1432,760.0 1420,760.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>Love駆動開発を一つのクラスとして見る（ページの印から描いた図）</figcaption>
@@ -256,7 +256,25 @@
 </details>
 
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
-<details class="sec" id="love駆動開発という語はどこから来たか" open><summary><h2 class="sec-h2">Love駆動開発という語は、どこから来たか</h2></summary><div class="secbody">
+<details class="sec" id="love駆動開発を一旦どう定義するか" open><summary><h2 class="sec-h2">Love駆動開発を、一旦どう定義するか</h2></summary><div class="secbody">
+
+
+<p><a id="ldd-definition"></a>Love駆動開発とは、何でしょうか。はじめに、一旦の定義を置きます。この語が、目的や意欲の背後にある「何か」を見るために切り出されたこと、手順の形をとらないこと、構造・視点・原理・プロセスのどれか一つには収まらないことは、このあとの章で見ます。</p>
+<p><a id="ldd-answer"></a><strong>Love駆動開発は、目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論です。動かしているものを、仮に Love と呼びたいものと置いています。</strong></p>
+<p>Love駆動開発は、Love を、恋愛に限らず、ひとまず二つの面で置きます。人や物事が引き寄せられるように感じる力の面と、人がその中にいる場の性質の面です。pjdhiro は、両方とも合っていて、<a href="blind-men-elephant.html">群盲象のたとえ</a>（目の見えない人たちが象の別々の所に触れ、それぞれ違う生き物だと言う話）で、象に触れた人たちがそれぞれ言ったことのように、どちらも一面だと見ています。経営学が見てきた駆動源（プロジェクトを動かしているもの）は、市場や目標や意欲や起業家の心のように、人が目で見て言葉で話せる大きさのものでした。Love と呼びたいものは、その背後で、それらを動かしているものです。</p>
+<details class="acc"><summary>詳しく — 構想が言葉になる前から、背後で動いているもの</summary>
+
+<p>言葉になった構想や共通の意図がまだ無いのに、何かが生まれ始める。一人の中でも、人の集まりでも、社会の流れの中でも、そうした動きは、構想が言葉になるより前から起きています。</p>
+<p>この二つの面は、「Love駆動開発：Love と呼びたいもの」の章「<a href="ldd-love.html#ldd-love-faces">Love と呼びたいものは、どういう面を持つか</a>」で、ほかの面と並べています。</p>
+</details>
+
+<p>元の読み物の「<a href="love-driven-dev.html#ldd-development-answer">後半の答え</a>」は、開発と呼ばれるものの全体を動かしているのは、Love と呼びたいものと自分とのギャップ、欠けなのかもしれない、と置いています。</p>
+<p>この定義は、Love駆動開発という名前が何を指すのかまでは決めていません。何を探してきたかについて、pjdhiro は、次のように置いています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>意思決定や判断の"方法"と、真理のような発生源（または、その存在の駆動源）の二つを探していたのかもしれない。</p>
+</blockquote>
+<p>🚧 工事中：Love と呼びたいものと、それと自分とのギャップ（欠け）を一つに束ねた定義は、これから書きます。まだ決まっていない問いは、「<a href="#ldc-open">保持論点</a>」の章に並べています。</p>
+</div></details><details class="sec" id="love駆動開発という語はどこから来たか" open><summary><h2 class="sec-h2">Love駆動開発という語は、どこから来たか</h2></summary><div class="secbody">
 
 
 <p>Love駆動開発という名前は、何度も遭遇した出来事に、あとから付けたものです。名前のほうが先にあり、その名前で呼びたいものが何かを、そのあとで探ってきました。</p>
@@ -378,24 +396,6 @@
 <p><a id="ldd-gravity-written"></a>見えないものを書いてきた前例は、物理にあります。重力そのものを見た人はいません。それでも、落ちるりんごと回る月が同じ法則に従うことや、銀河の外側で光るガスの回り方から光では見えない質量があることが、推し量られてきました。重力は、それに動かされているものの動き方で書かれてきました。ブラックホールの画像（2019 年公表）にも、中心そのものは写っていません。写っているのは、暗い影と、それを縁取る光の輪です。中心がどこにあるかは、まわりの光で分かります。</p>
 </details>
 
-</div></details><details class="sec" id="love駆動開発を一旦どう定義するか" open><summary><h2 class="sec-h2">Love駆動開発を、一旦どう定義するか</h2></summary><div class="secbody">
-
-
-<p><a id="ldd-definition"></a>では、Love駆動開発とは、何でしょうか。ここまでの章で、この語が、目的や意欲の背後にある「何か」を見るために切り出されたこと、手順の形をとらないこと、構造・視点・原理・プロセスのどれか一つには収まらないことを見ました。</p>
-<p><a id="ldd-answer"></a><strong>Love駆動開発は、目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論です。動かしているものを、仮に Love と呼びたいものと置いています。</strong></p>
-<p>Love駆動開発は、Love を、恋愛に限らず、ひとまず二つの面で置きます。人や物事が引き寄せられるように感じる力の面と、人がその中にいる場の性質の面です。pjdhiro は、両方とも合っていて、<a href="blind-men-elephant.html">群盲象のたとえ</a>（目の見えない人たちが象の別々の所に触れ、それぞれ違う生き物だと言う話）で、象に触れた人たちがそれぞれ言ったことのように、どちらも一面だと見ています。経営学が見てきた駆動源は、市場や目標や意欲や起業家の心のように、人が目で見て言葉で話せる大きさのものでした。Love と呼びたいものは、その背後で、それらを動かしているものです。</p>
-<details class="acc"><summary>詳しく — 構想が言葉になる前から、背後で動いているもの</summary>
-
-<p>言葉になった構想や共通の意図がまだ無いのに、何かが生まれ始める。一人の中でも、人の集まりでも、社会の流れの中でも、そうした動きは、構想が言葉になるより前から起きています。</p>
-<p>この二つの面は、「Love駆動開発：Love と呼びたいもの」の章「<a href="ldd-love.html#ldd-love-faces">Love と呼びたいものは、どういう面を持つか</a>」で、ほかの面と並べています。</p>
-</details>
-
-<p>元の読み物の「<a href="love-driven-dev.html#ldd-development-answer">後半の答え</a>」は、開発と呼ばれるものの全体を動かしているのは、Love と呼びたいものと自分とのギャップ、欠けなのかもしれない、と置いています。</p>
-<p>この定義は、Love駆動開発という名前が何を指すのかまでは決めていません。何を探してきたかについて、pjdhiro は、次のように置いています。</p>
-<blockquote class="reader-callout reader-request">
-<p><strong>pjdhiro の見方：</strong>意思決定や判断の"方法"と、真理のような発生源（または、その存在の駆動源）の二つを探していたのかもしれない。</p>
-</blockquote>
-<p>🚧 工事中：Love と呼びたいものと、それと自分とのギャップ（欠け）を一つに束ねた定義は、これから書きます。まだ決まっていない問いは、「<a href="#ldc-open">保持論点</a>」の章に並べています。</p>
 </div></details><details class="sec" id="確かめて直す行程と自己刷新" open><summary><h2 class="sec-h2">確かめて直す行程と、自己刷新</h2></summary><div class="secbody">
 
 
