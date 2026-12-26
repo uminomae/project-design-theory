@@ -552,7 +552,7 @@ export const TRANSLATIONS = {
     "shelfItem.value": "価値とは",
     "shelfItem.acceptance": "受容とは（🚧 工事中）",
     "shelfItem.selfAcceptance": "自己受容とは（🚧 工事中）",
-    "shelfItem.stateLoop": "状態の輪とは（🚧 工事中）",
+    "shelfItem.stateLoop": "心の状態遷移（🚧 工事中）",
     "shelfItem.psycheAsisLoop": "心の現状は、どう動くのか（🚧 工事中）",
     "shelfItem.acceptanceNames": "受容と呼ばれるものを、深さで読み替える（🚧 工事中）",
     "shelfItem.interpretation": "解釈とは",

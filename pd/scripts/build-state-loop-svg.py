@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""概念ページ「状態の輪とは」の図（pd/assets/img/concept-state-loop-*.svg）を作る。
+"""概念ページ「心の状態遷移」の図（pd/assets/img/concept-state-loop-*.svg）を作る。
 
     python3 pd/scripts/build-state-loop-svg.py
 

@@ -1168,7 +1168,7 @@
     },
     {
       "id": "state-loop",
-      "title": "状態の輪とは",
+      "title": "心の状態遷移",
       "type": "concept",
       "src": "pd/knowledge/research/state-loop/READER-state-loop.md",
       "html": "pd/reader/state-loop.html",

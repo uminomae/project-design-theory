@@ -1,8 +1,8 @@
-<details id="fig-state-loop-definition-props" data-peek hidden><summary>状態の輪のクラス図のプロパティ</summary>
+<details id="fig-state-loop-definition-props" data-peek hidden><summary>心の状態遷移のクラス図のプロパティ</summary>
 
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
-- クラス：「状態の輪」
+- クラス：「心の状態遷移」
 - 性質（属性）：「状態」「分かれ道」「場」「遅い層」
 - つながり（関連）：「共感」「抱持」「心理的防衛機制」
 - 区別するもの：「創造の5段階」
@@ -13,32 +13,32 @@
 
 </details>
 
-<p class="fig-title"><b>状態の輪のクラス図</b> <a class="info-i" href="#fig-state-loop-definition-props" aria-label="状態の輪のクラス図のプロパティ"></a></p>
+<p class="fig-title"><b>心の状態遷移のクラス図</b> <a class="info-i" href="#fig-state-loop-definition-props" aria-label="心の状態遷移のクラス図のプロパティ"></a></p>
 
-<figure class="glow-card reader-figure concept-figure" id="fig-state-loop-definition" data-zoom data-zoom-title="状態の輪のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 600" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「状態の輪」のクラスがあります。性質は、「状態」（回る・揺れる・守る・抱える・変わる）、「分かれ道」（揺れたあと、抱えるか、守るか）、「場」（ほかの人の輪と、時間・お金・体・情報）、「遅い層」（何が脅威に見え、どう守るか）です。つながりの線が、「共感」（移った揺れを、抱えるか、行動で流すか）、「抱持」（揺れたまま、問いとして持つ）、「心理的防衛機制」（守っている状態で、起きていること）へ伸びます。区別の線が、「創造の5段階」（数が同じだけで、別の切り方）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「人の状態を言い当てる表と読まない」「守りを悪い状態と読まない」。">
+<figure class="glow-card reader-figure concept-figure" id="fig-state-loop-definition" data-zoom data-zoom-title="心の状態遷移のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 600" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「心の状態遷移」のクラスがあります。性質は、「状態」（回る・揺れる・守る・抱える・変わる）、「分かれ道」（揺れたあと、抱えるか、守るか）、「場」（ほかの人の輪と、時間・お金・体・情報）、「遅い層」（何が脅威に見え、どう守るか）です。つながりの線が、「共感」（移った揺れを、抱えるか、行動で流すか）、「抱持」（揺れたまま、問いとして持つ）、「心理的防衛機制」（守っている状態で、起きていること）へ伸びます。区別の線が、「創造の5段階」（数が同じだけで、別の切り方）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「人の状態を言い当てる表と読まない」「守りを悪い状態と読まない」。">
 <rect width="1440" height="600" fill="#ffffff"/>
 <rect x="622.4" y="110" width="435.2" height="302" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">状態の輪</text>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">心の状態遷移</text>
 <rect x="622.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="697.4" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
 <text x="697.4" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
 <polyline points="697.4,70 697.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M689.4,94.0 L697.4,110 L705.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="707.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="622.4" y1="178" x2="1057.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#状態の輪を一旦どう定義するか" aria-label="性質「状態」の章へ"><title>性質「状態」の章へ</title>
+<a class="uml-link" href="#五つの状態" aria-label="性質「状態」の章へ"><title>性質「状態」の章へ</title>
 <rect class="uml-link__hit" x="628.4" y="185" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="640.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">状態 = 回る・揺れる・守る・抱える・変わる</text>
 </a>
-<a class="uml-link" href="#状態の輪を一旦どう定義するか" aria-label="性質「分かれ道」の章へ"><title>性質「分かれ道」の章へ</title>
+<a class="uml-link" href="#心の状態遷移を一旦どう定義するか" aria-label="性質「分かれ道」の章へ"><title>性質「分かれ道」の章へ</title>
 <rect class="uml-link__hit" x="628.4" y="241" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="640.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">分かれ道 = 揺れたあと、抱えるか、守るか</text>
 </a>
-<a class="uml-link" href="#状態の輪を一旦どう定義するか" aria-label="性質「場」の章へ"><title>性質「場」の章へ</title>
+<a class="uml-link" href="#心の状態遷移を一旦どう定義するか" aria-label="性質「場」の章へ"><title>性質「場」の章へ</title>
 <rect class="uml-link__hit" x="628.4" y="297" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="640.4" y="331" font-size="19" text-anchor="start" fill="#0f172a">場 = ほかの人の輪と、時間・お金・体・情報</text>
 </a>
-<a class="uml-link" href="#状態の輪を一旦どう定義するか" aria-label="性質「遅い層」の章へ"><title>性質「遅い層」の章へ</title>
+<a class="uml-link" href="#心の状態遷移を一旦どう定義するか" aria-label="性質「遅い層」の章へ"><title>性質「遅い層」の章へ</title>
 <rect class="uml-link__hit" x="628.4" y="353" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="640.4" y="387" font-size="19" text-anchor="start" fill="#0f172a">遅い層 = 何が脅威に見え、どう守るか</text>
 </a>
@@ -85,5 +85,5 @@
 <text x="36" y="558" font-size="17" text-anchor="start" fill="#0f172a">{守りを悪い状態と読まない}</text>
 <polyline points="1057.6,392 1432,392 1432,536.0 1420,536.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
-<figcaption>状態の輪を、一つのクラスとして見る（ページの印から描いた図）</figcaption>
+<figcaption>心の状態遷移を、一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

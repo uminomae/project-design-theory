@@ -2123,7 +2123,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 状態の輪とは（自作ライブラリ・下書き・題は仮）。人やチームの動きを、行き来する五つの状態で見る（2026-12-27）
+        # 心の状態遷移（自作ライブラリ・下書き）。人やチームの動きを、行き来する五つの状態で見る（2026-12-27）
         ROOT / "knowledge/research/state-loop/READER-state-loop.md",
         ROOT / "scripts/reader-state-loop-template.html",
         ROOT / "reader/state-loop.html",
