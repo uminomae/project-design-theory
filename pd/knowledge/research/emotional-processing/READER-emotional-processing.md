@@ -1,6 +1,6 @@
 # 感情処理とは
 
-<!--組み立ての決まり：記号情報処理とはと感情処理とは（symbolic-processing・emotional-processing）は対の概念ページで、構造を似たものにそろえる。どちらも入力から出力までの総論のガイドで、ファサードの関数のような位置付け：各段から各論の概念ページ（モジュール）を呼び出し、各論はここに書かない。一事例のページ（心の現状分析手法）は、分析する段での実装例として案内する。片方の章立てを変えたら、もう片方も見る（stance.md 1-4・decisions.md の両ページの行。2026-12-12。2026-12-20 に、対を情報処理とはから記号情報処理とはへ組み替えた。二つを包む広い意味の情報処理は情報処理とはが受け持つ） 2026-12-23 に、一般の概念の説明と、pjdhiro の事例（emotional-processing-mine）を分けた。定義の章はpjdhiro の「変換の流れ」を芯に、研究の記述と合わせた一般の定義を持ち、pjdhiro の定義・流れの表（#ep-flow-table）・六つの要素の段は、章「このサイトの中で」が持つ。章題とアンカーは変えていない-->
+<!--組み立ての決まり：記号情報処理とはと感情処理とは（symbolic-processing・emotional-processing）は対の概念ページで、構造を似たものにそろえる。どちらも入力から出力までの総論のガイドで、ファサードの関数のような位置付け：各段から各論の概念ページ（モジュール）を呼び出し、各論はここに書かない。一事例のページ（心の現状分析手法）は、分析する段での実装例として案内する。片方の章立てを変えたら、もう片方も見る（stance.md 1-4・decisions.md の両ページの行。2026-12-12。2026-12-20 に、対を情報処理とはから記号情報処理とはへ組み替えた。二つを包む広い意味の情報処理は情報処理とはが受け持つ） 2026-12-23 に、一般の概念の説明と、六つの段のページ（emotional-processing-mine）を分けた。2026-12-26 に、向こうを pjdhiro の論を一般論として書くページに改め、段ごとの説明をそちらへ集めた。ここの段は一文とリンクだけにする。定義の章はpjdhiro の「変換の流れ」を芯に、研究の記述と合わせた一般の定義を持ち、pjdhiro の定義・流れの表（#ep-flow-table）・六つの要素の段は、章「このサイトの中で」が持つ。章題とアンカーは変えていない-->
 
 <div class="reader-lead glow-card" id="ep-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いに Claude が研究を調べて答え、感情処理という概念を解説し、このサイトでの使い方を分けて紹介しています。</p>
@@ -9,11 +9,11 @@
 <p>骨格：入力から出力までの一旦の定義を先に置き、研究での使われ方と語の来歴、似た語との違い、層に積まれた処理へ進み、そのあとで、このサイトでの使い方を見ます。</p>
 </div>
 
-pjdhiro が湧いた感情を実際にどう受け止めているかは、事例のページに分けています。
+湧いた感情を受け止めて渡すまでに何をするかは、pjdhiro の論として、別のページに分けています。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="emotional-processing-mine.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理のプロセス（私の場合）</span><span class="reader-linkcard__sub">湧いたものを受け止めて、消化し、渡すまでの、一つの事例（🚧 工事中）。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing-mine.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理のプロセス</span><span class="reader-linkcard__sub">湧いた感情を受け止めて渡すまでの六つの段。pjdhiro の論（🚧 工事中）。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing-mine.html</span></span>
 </a>
 </div>
 
@@ -146,7 +146,7 @@ pjdhiro が湧いた感情を実際にどう受け止めているかは、事例
 
 <details class="ps-sub" id="ep-site" open><summary>このサイトでいう感情処理</summary>
 
-このサイトでいう感情処理は、pjdhiro が 2025 年の初めに、自分のブログで使い始めた言い方です。感情を受け取ってから外へ出すまでを、一つの流れとして指します。食事と排泄にたとえた説明と、感情を粒に見立てた「感情子」の話は、事例のページの「[たとえると、食事と排泄のよう](emotional-processing-mine.html#epm-metaphor)」にあります。
+このサイトでいう感情処理は、pjdhiro が 2025 年の初めに、自分のブログで使い始めた言い方です。感情を受け取ってから外へ出すまでを、一つの流れとして指します。食事と排泄にたとえた説明と、感情を粒に見立てた「感情子」の話は、「感情処理のプロセス」の「[たとえると、食事と排泄のよう](emotional-processing-mine.html#epm-metaphor)」にあります。
 
 </details>
 
@@ -260,13 +260,11 @@ pjdhiro が湧いた感情を実際にどう受け止めているかは、事例
 
 </div>
 
-段ごとに、受けるもの・すること・渡すものを、短く書きます。詳しい話は、段ごとの「詳しく見る先」にあります。
+段ごとに、することを一文で置きます。中身は「[感情処理のプロセス](emotional-processing-mine.html)」に集めています。
 
 <details class="ps-sub" id="瞑想" open><summary>瞑想：整える、そろえ直す、在る</summary>
 
-瞑想は、入力の前に置く、感情処理を始めるための準備の作業だ、と pjdhiro は見ています。散らばった意識を整え、心を 0 にそろえて、自分の感情に気づく土台を作ります。次の段に渡すのは、わずかな感情の変化にも気づける、静かな状態です。
-
-瞑想を止観として説明したページは「[止観とは](shikan.html)」です。
+入力の前に、心をそろえて、自分の感情に気づく土台を作ります。詳しくは「[感情処理のプロセス：心をそろえる](emotional-processing-mine.html#epm-1)」にあります。
 
 <!--UML:part 止観 | 瞑想の段-->
 
@@ -274,11 +272,7 @@ pjdhiro が湧いた感情を実際にどう受け止めているかは、事例
 
 <details class="ps-sub" id="情動伝染" open><summary>情動伝染：つながる、取り入れる、分け合う</summary>
 
-情動伝染は、ある人の感情が、自然に、多くは意識の外で、別の人に移ることです。pjdhiro は、これをコミュニケーションの最初の入り口と見ています。受けるのは、外の環境や人からの感情の刺激です。次の段に渡すのは、自分の中に湧いた感情や、体の反応です。pjdhiro がこの語にたどり着いた体験は、事例のページの「[人の感情が移ってきたときに働く](emotional-processing-mine.html#epm-when)」にあります。
-
-<strong>pjdhiro の見方：</strong>重要なのは、「情動伝染」という言葉の厳密な定義そのものではありません。まずは、感情のやり取りが実際に起きていることに気づくことが大切です。
-
-研究の中で情動伝染がどう定義されてきたかは、「共感とは」の「[気持ちがうつる、情動伝染](empathy.html#気持ちがうつる情動伝染)」にあります。この段の語の中身は「[情動伝染とは](emotional-contagion.html)」にあります。
+外の環境や人から感情の刺激を受け、湧いたことに気づきます。詳しくは「[感情処理のプロセス：湧いたものに気づく](emotional-processing-mine.html#epm-2)」にあります。
 
 <!--UML:part 情動伝染 | 入力の段-->
 
@@ -286,15 +280,13 @@ pjdhiro が湧いた感情を実際にどう受け止めているかは、事例
 
 <details class="ps-sub" id="感情メタ認知" open><summary>感情メタ認知：気づく、知る、心の中を分ける</summary>
 
-感情メタ認知は、自分の感情を、外から観察するように意識することです。受けた感情を外から捉え、その意味や背景を知ることで、それに合った応じ方ができるようになる、と pjdhiro は見ています。
-
 <div id="ep-labeling" data-peek-title="感情処理とは：感情メタ認知の段から">
 
-心の中を分けることの一つに、いま感じている感情に、言葉で名前を付けることがあります。心理学は、これを感情のラベリングと呼び、どこまで細かく見分けられるかを、感情の粒度と呼んで調べてきました。研究の話は、「メタ認知とは」の「[感情に名前を付ける、どこまで細かく見分ける](metacognition.html#mc-labeling)」にあります。
+自分の感情を、外から観察するように意識します。感情に名前を付けることの研究は、「メタ認知とは」の「[感情に名前を付ける、どこまで細かく見分ける](metacognition.html#mc-labeling)」にあります。
 
 </div>
 
-メタ認知という語が研究でどう定義されてきたかは「[メタ認知とは](metacognition.html)」に、心の中の動きを一つずつ指さしていく pjdhiro の実践は「[止観とは](shikan.html)」にあります。
+詳しくは「[感情処理のプロセス：指さして、分ける](emotional-processing-mine.html#epm-3)」にあります。
 
 <!--UML:part メタ認知 | 感情メタ認知の段-->
 
@@ -302,15 +294,13 @@ pjdhiro が湧いた感情を実際にどう受け止めているかは、事例
 
 <details class="ps-sub" id="心理的境界" open><summary>心理的境界：自分と人を分ける</summary>
 
-心理的境界は、自分の感情と人の感情を区別する力です。人の感情とのあいだに、ほどよい距離を保つことで、状況を見て分けることができる、と pjdhiro は見ています。
-
 <div id="ep-bowen" data-peek-title="感情処理とは：心理的境界の段から">
 
-自分と人を分けたうえで、つながり続ける形に近いものを、家族の心理学は「自己の分化」と呼んできました。研究の話は、「自他境界とは」の「[つながりながら分かれる、自己の分化](self-other-boundary.html#sb-bowen)」にあります。
+自分の感情と人の感情を区別します。つながりながら分かれることの研究は、「自他境界とは」の「[つながりながら分かれる、自己の分化](self-other-boundary.html#sb-bowen)」にあります。
 
 </div>
 
-自分と人の感情が分かれていない所から分けていくこと、分けたうえで分け合うことは「[自他境界とは](self-other-boundary.html)」にあります。人の感情を自分のもののように感じながら、それに巻き込まれない、という共感の見方は、「共感とは」の「[「かのように」を保つ、共感的理解](empathy.html#かのようにを保つ共感的理解)」にあります。
+詳しくは「[感情処理のプロセス：指さして、分ける](emotional-processing-mine.html#epm-3)」にあります。
 
 <!--UML:part 自他境界 | 心理的境界の段-->
 
@@ -318,9 +308,7 @@ pjdhiro が湧いた感情を実際にどう受け止めているかは、事例
 
 <details class="ps-sub" id="価値" open><summary>価値：生まれる、見出す、分かる</summary>
 
-人は、自分と人の、いろいろな感情や、善悪・好き嫌いのような込み入った心の動きから、「価値」を感じ取る、と pjdhiro は見ています。この価値は、レーダーチャートのように、多くの次元の釣り合いとしてあり、それを定義し、評価することが大事だ、とも見ています。
-
-この段の語の中身は「[価値とは](value.html)」にあります。
+いろいろな感情や、善悪・好き嫌いのような込み入った心の動きから、価値を感じ取ります。詳しくは「[感情処理のプロセス：価値を感じ取る](emotional-processing-mine.html#epm-4)」にあります。
 
 <!--UML:part 価値 | 処理の段-->
 
@@ -328,9 +316,7 @@ pjdhiro が湧いた感情を実際にどう受け止めているかは、事例
 
 <details class="ps-sub" id="受容" open><summary>受容：許す、在る、分け合う</summary>
 
-この段では、感情を否定せず、その感情があることを受け入れます。それが、起きた現実を感情でも受け容れることへの道になります。受容には、諦念や忍耐に似た面もあるが、感情と共にいることで心が穏やかになり、信頼や自信を築く土台にもなる、と pjdhiro は見ています。
-
-この段の語の中身は「[受容とは](acceptance.html)」にあります。自分を受け容れることは「[自己受容とは](self-acceptance.html)」に、死の受容や諦めなど、受容と呼ばれるものを深さで見分ける読み方は「[受容と呼ばれるものを、深さで読み替える](acceptance-names.html)」にあります。
+感情を否定せず、その感情があることを受け入れます。詳しくは「[感情処理のプロセス：受け容れて、消化する](emotional-processing-mine.html#epm-5)」にあります。
 
 <!--UML:part 受容 | 処理の段-->
 
@@ -338,14 +324,12 @@ pjdhiro が湧いた感情を実際にどう受け止めているかは、事例
 
 <details class="ps-sub" id="処理しきれないもの" open><summary>出力と、処理しきれないもの</summary>
 
-処理した感情は、外へ出ていきます。pjdhiro は、その出力を、解釈と慈悲の二つの語で書いています。二つの語の中身は「[解釈とは](interpretation.html)」（🚧 工事中）と「[慈悲とは](compassion.html)」にあります。
+処理した感情を、解釈と慈悲として外へ出します。詳しくは「[感情処理のプロセス：渡す](emotional-processing-mine.html#epm-6)」にあります。
+
+処理しきれないものは、溜まったり、投影や行動化のような形で漏れたりします。詳しくは「[感情処理のプロセス：処理しきれなかったとき](emotional-processing-mine.html#epm-left)」に、防衛の種類は「[心理的防衛機制とは](defense-mechanisms.html)」にあります。
 
 <!--UML:part 解釈 | 出力の段-->
 <!--UML:part 慈悲 | 出力の段-->
-
-処理しきれないものは、溜まったり、投影や行動化のような形で漏れたりします。
-
-投影や行動化は、心理学で防衛（不安や苦痛から心を守る動き）と呼ばれてきたものの名前です。防衛の種類と、それが周りの人にどう現れるかは「[心理的防衛機制とは](defense-mechanisms.html)」に、何が脅威に見えるかが自我の発達段階ごとにどう違うと書かれてきたかは「[自我の発達段階とは](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる)」にあります。
 
 </details>
 
@@ -385,12 +369,12 @@ pjdhiro は、プロジェクトの実務を、物の条件に合わせる環境
 
 </details>
 
-<details class="ps-sub" id="ep-example" open><summary>事例：pjdhiro の場合</summary>
+<details class="ps-sub" id="ep-example" open><summary>やり方と、pjdhiro の事例</summary>
 
-<a id="ep-practice"></a>pjdhiro が実際にどうしているかは、二つの事例のページに分けて置いています。
+<a id="ep-practice"></a>何をするかと、pjdhiro が実際にどうしているかは、二つのページに分けて置いています。
 
-- 湧いた感情を受け止めて、消化し、渡すまで：「[感情処理のプロセス（私の場合）](emotional-processing-mine.html)」（🚧 工事中）
-- 自分や相手の心のいまを見る：「[心の現状分析手法（私の場合）](psyche-asis.html)」。短くまとめたものは「[心の現状分析手法（まとめ）](psyche-asis-summary.html)」
+- 湧いた感情を受け止めて、消化し、渡すまで（pjdhiro の論）：「[感情処理のプロセス](emotional-processing-mine.html)」（🚧 工事中）
+- 自分や相手の心のいまを見る（pjdhiro の事例）：「[心の現状分析手法（私の場合）](psyche-asis.html)」。短くまとめたものは「[心の現状分析手法（まとめ）](psyche-asis-summary.html)」
 
 </details>
 

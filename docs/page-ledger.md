@@ -50,8 +50,8 @@
 | `metadesign.html` | メタデザインとは — デザインの進め方と、使う人が作り変えられる環境をデザインする | 1.005 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.004（+2） |
 | `project-word-misreadings.html` | プロジェクトの語は、どこで取り違えられるか | 1.006 | = | 随時更新中（ベータ版） | ○ | 1.004・12-25（+2） | - | - | - |
 | `psyche-asis-summary.html` | 心の現状分析手法（まとめ） | 1.040 | = | 随時更新中（ベータ版） | ○ | 1.038・12-25（+2） | - | 1.009・12-13（+31） | 12-22・1.037（+4） |
-| `psyche-asis.html` | 心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例 | 1.288 | = | 随時更新中（ベータ版） | ○ | 1.283・12-25（+5） | - | 1.214・12-13（+74） | 12-22・1.270（+19） |
-| `psyche-effectuation.html` | エフェクチュエーションを実際にやるときの、細かな知識 | 1.082 | = | 随時更新中（ベータ版） | ○ | 1.079・12-25（+3） | - | - | 12-16・1.038（+45） |
+| `psyche-asis.html` | 心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例 | 1.289 | 1.288 | 随時更新中（ベータ版） | ○ | 1.283・12-25（+6） | - | 1.214・12-13（+75） | 12-22・1.270（+20） |
+| `psyche-effectuation.html` | エフェクチュエーションを実際にやるときの、細かな知識 | 1.083 | 1.082 | 随時更新中（ベータ版） | ○ | 1.079・12-25（+4） | - | - | 12-16・1.038（+46） |
 | `reading-directions.html` | Claude から LLM への申し送り | 1.078 | = | 随時更新中（ベータ版） | ○ | 1.075・12-25（+3） | - | - | 12-13・1.045（+33） |
 | `saintification.html` | 聖人化：良い意味だけが残った言葉を集める | 1.010 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.009（+2） |
 | `shelf-ai-collab.html` | AI協働のやり方 ノート集：プロジェクトデザイン論を作るプロジェクトで、AI と協働した記録 | 1.028 | = | 随時更新中（ベータ版） | ○ | 1.026・12-25（+2） | - | - | 12-20・1.023（+6） |
@@ -343,7 +343,7 @@
 | `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | = | Updated over time (beta) | ○ | 12-16 |
 | `management-drivers-en.html` | How Far Do the Ideas of Management Studies Work? | = | Under construction | × | - |
 | `mintzberg-schools-en.html` | Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation | = | Under construction | × | - |
-| `psyche-asis-en.html` | People Side of Current State Analysis: Five Views of the Mind | = | Updated over time (beta) | ○ | 12-22 |
+| `psyche-asis-en.html` | People Side of Current State Analysis: Five Views of the Mind | ≠ | Updated over time (beta) | ○ | 12-22 |
 | `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 |
 | `rotation-multiplication-en.html` | What Is the Multiplication of Rotations? | = | Under construction | × | - |
 | `three-and-seven-en.html` | Why Are Only 3 and 7 Special? — The Division Algebra–Consciousness/Organization Hypothesis | = | Under construction | × | - |

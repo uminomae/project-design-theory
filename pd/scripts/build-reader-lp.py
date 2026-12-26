@@ -1233,7 +1233,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 感情処理のプロセス（私の場合）。やり方のページ（proc・工事中・#282・2026-12-23）
+        # 感情処理のプロセス。やり方のページ（proc・工事中・#282・2026-12-23）
         ROOT / "knowledge/research/emotional-processing-mine/READER-emotional-processing-mine.md",
         ROOT / "scripts/reader-emotional-processing-mine-template.html",
         ROOT / "reader/emotional-processing-mine.html",
