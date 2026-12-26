@@ -39,7 +39,7 @@ HOW = {
     "derive": "正本の原稿と雛形から作る", "run": "触る・動かすコードを読み込む", "draw": "ページだけの図のコードを読み込む",
     "redirect": "今までの URL から送る", "package": "ナレッジタイプが目次のページ",
     "entry": "HOME・このサイトについて・用語集・概論・心の現状分析手法のまとめ（＋llms.txt）", "measure": "スクリーナー",
-    "pick": "カードや升目を絞り込む", "import": "小窓で呼ぶ側", "depend": "概念ページの台帳", "en": "<code>-en</code>",
+    "pick": "カードや升目を絞り込む", "import": "小窓で呼ぶ側", "depend": "ほかのページが語の意味を頼る概念ページ", "en": "<code>-en</code>",
     "tr": "<code>translations/</code>", "refine": "<code>-hs</code>・<code>-summary</code>"}
 MARKS = ("class", "operations", "interface", "tests", "results", "instances")  # 論の概念の UML の印（設計書 §8.1）
 # component の図の矢：(から, へ): (線, 数の字の x, y, 寄せ)。箱の位置は READER-site-c4.md の SVG にある
