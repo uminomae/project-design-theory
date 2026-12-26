@@ -385,10 +385,7 @@ Claude が読めるのは、切り取ったあとのページです。切り取�
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/kousou.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">構想とは</span><span class="reader-linkcard__sub">3 章で見た一枚。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/kousou.html</span></span>
-</a>
-<a class="reader-linkcard glow-link" href="../reader/acceptance-names.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">受容と呼ばれるものを、深さで読み替える</span><span class="reader-linkcard__sub">7 章の、組み直した一枚。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/acceptance-names.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">構想とは</span><span class="reader-linkcard__sub">一筆書きで取り出した、丸の一つ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/kousou.html</span></span>
 </a>
 </div>
 
