@@ -116,7 +116,8 @@ def en_version(name: str, commit: str) -> str | None:
     except subprocess.CalledProcessError:
         return None
     m = _EN_VERSION.search(text)
-    return m.group(1) if m else None
+    # 題の横に版を出していない英語版は、commit の番号で指す（2026-12-26）
+    return m.group(1) if m else commit[:9]
 
 
 def render_en(name: str, data: dict | None = None) -> str:

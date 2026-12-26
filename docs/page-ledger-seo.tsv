@@ -127,3 +127,4 @@ pd/reader/asis-tobe-loops.html	2026-12-26	1.029	01aced1e3b80da7855a794b2ab448def
 pd/reader/decision-guide.html	2026-12-26	1.006	01aced1e3b80da7855a794b2ab448defe2d8dd73	題に副題・説明文・og・共有画像をそろえ、noindex を外した
 pd/reader/saintification.html	2026-12-26	1.009	1f4bb22577d941f3067db1703dee9d37a01487f5	題の頭に聖人化・説明文・og・共有画像をそろえ、noindex を外した
 pd/reader/creation-framework-en.html	2026-12-26	-	4becc6d46f4b897c81603fcac1268a682bb3a41d	英語の題・説明文・og・共有画像・hreflang をそろえて noindex を外し、main に出した（4becc6d46）。Search Console でインデックス登録をリクエストし、受け付けられた
+pd/reader/creation-framework-use-en.html	2026-12-26	-	f728f3efb731c9447d230fdf5e8e6190850d05ac	英語の題・説明文・og・共有画像・hreflang をそろえて noindex を外し、main に出した（f728f3efb）。Search Console でインデックス登録をリクエストし、受け付けられた

@@ -2700,6 +2700,24 @@
         "base": "f85f986ae9d15f2a00cd0550f7cbf97f4bef71d1",
         "base_version": "1.020"
       }
+    ],
+    "creation-framework-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-26",
+        "commit": "f728f3efb731c9447d230fdf5e8e6190850d05ac",
+        "version": "f728f3efb",
+        "model": "ChatGPT (GPT-6.2 Astra)"
+      }
+    ],
+    "creation-framework-use-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-26",
+        "commit": "f728f3efb731c9447d230fdf5e8e6190850d05ac",
+        "version": "f728f3efb",
+        "model": "ChatGPT (GPT-6.2 Astra)"
+      }
     ]
   },
   "en_parts": {
