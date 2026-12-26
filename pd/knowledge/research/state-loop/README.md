@@ -1,0 +1,8 @@
+# 状態の輪とは
+
+正本は `READER-state-loop.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-state-loop-template.html`）→ `pd/reader/state-loop.html`。種類は自作ライブラリ。下書き（noindex）。題は仮。
+
+- 図のもとは `../class-model/state_whole.json`。図は `python3 pd/scripts/build-state-loop-svg.py` で作る。
+- 五つの状態と、題材への当てはめは Claude の案。場をほかの人の輪と見ることは、決めた見方（2026-12-27）。
+- 出どころは、サイトの中のページ。引いた文が本文にあるかは `../class-model/state_whole.py` が照らす。
+- 創造の5段階とは対応させない。

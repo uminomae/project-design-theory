@@ -511,6 +511,90 @@
       "zoom_title": "UMLのクラス図"
     },
     {
+      "id": "state-loop-definition",
+      "page": "state-loop",
+      "anchor": "READER-state-loop.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "状態の輪が何かを、一枚で見せる（今の答えと一旦の定義に合わせる）",
+      "prompt": null,
+      "inputs": [
+        "READER-state-loop.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-state-loop-definition.svg",
+      "alt": "中央に「状態の輪」のクラスがあります。性質は、「状態」（回る・揺れる・守る・抱える・変わる）、「分かれ道」（揺れたあと、抱えるか、守るか）、「場」（ほかの人の輪と、時間・お金・体・情報）、「遅い層」（何が脅威に見え、どう守るか）です。つながりの線が、「共感」（移った揺れを、抱えるか、行動で流すか）、「抱持」（揺れたまま、問いとして持つ）、「心理的防衛機制」（守っている状態で、起きていること）へ伸びます。区別の線が、「創造の5段階」（数が同じだけで、別の切り方）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「人の状態を言い当てる表と読まない」「守りを悪い状態と読まない」。",
+      "caption": "状態の輪を、一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-27",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "状態の輪のクラス図"
+    },
+    {
+      "id": "state-loop-five",
+      "page": "state-loop",
+      "anchor": "章「状態の輪を、一旦どう定義するか」の五つの状態の表の後",
+      "purpose": "揺れたあとが分かれ道で、支えがあれば抱え、足りなければ守りに向かうこと",
+      "prompt": "揺れたあとが分かれ道で、支えがあれば抱え、足りなければ守りに向かうこと。形・字・色は pd/scripts/build-state-loop-svg.py が持つ。良し悪しを感じさせる色分けをしない。",
+      "inputs": [
+        "READER-state-loop.md",
+        "class-model/state_whole.json"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-state-loop-five.svg",
+      "alt": "五つの状態の図。「回っている」から、ずれが届くと「揺れている」へ。支えがあると「抱えている」へ、支えが足りないと「守っている」へ向かう。「守っている」は、ほどけると「揺れている」へ戻る。「抱えている」は、圧が強いと「守っている」へ、少しずつ落ちると「変わっている」へ。「変わっている」は、ふつうになって「回っている」へ戻る。",
+      "caption": "五つの状態と、その間の道",
+      "reading": null,
+      "made_with": "pd/scripts/build-state-loop-svg.py",
+      "updated": "2026-12-27",
+      "stale_when": "五つの状態か、その間の道を直したとき",
+      "inline": true,
+      "zoom_title": "五つの状態と、その間の道"
+    },
+    {
+      "id": "state-loop-whole",
+      "page": "state-loop",
+      "anchor": "同じ章の「詳しく — ほかにも道がある」の畳み",
+      "purpose": "五つの状態の輪が、場と遅い層に包まれていること",
+      "prompt": "五つの状態の輪が、場と遅い層に包まれていること。形・字・色は pd/scripts/build-state-loop-svg.py が持つ。良し悪しを感じさせる色分けをしない。",
+      "inputs": [
+        "READER-state-loop.md",
+        "class-model/state_whole.json"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-state-loop-whole.svg",
+      "alt": "全体の図。五つの状態の間に十五の道がある。小さな図の六つの道に加えて、引かれて自分から揺れに行く道、笑ってほどける道、気づくともう落ちている道、気づかないまま守る道などがある。まわりを、人・関係・環境・仕事からなる場が囲み、下に、育ち・守っている穴・残してきたもの・耐性からなる遅い層がある。",
+      "caption": "場と遅い層に包まれた、全体の図",
+      "reading": null,
+      "made_with": "pd/scripts/build-state-loop-svg.py",
+      "updated": "2026-12-27",
+      "stale_when": "五つの状態か、その間の道を直したとき",
+      "inline": true,
+      "zoom_title": "場と遅い層に包まれた、全体の図"
+    },
+    {
+      "id": "state-loop-between",
+      "page": "state-loop",
+      "anchor": "章「人と人では、何が起きているか」",
+      "purpose": "そばの人が揺れを抱えられれば支えになり、守りに回れば圧になること",
+      "prompt": "そばの人が揺れを抱えられれば支えになり、守りに回れば圧になること。形・字・色は pd/scripts/build-state-loop-svg.py が持つ。良し悪しを感じさせる色分けをしない。",
+      "inputs": [
+        "READER-state-loop.md",
+        "class-model/state_whole.json"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-state-loop-between.svg",
+      "alt": "二人の図。左に「いま揺れている人」、右に「そばにいる人」。どちらにも、揺れている・抱えている・守っている、の三つの状態がある。左の揺れが右へ移る。右が抱えていれば、左が抱えることの支えになる。右が守っていれば、左を守りへ向かわせる圧になる。",
+      "caption": "二人の状態が、互いを動かす",
+      "reading": null,
+      "made_with": "pd/scripts/build-state-loop-svg.py",
+      "updated": "2026-12-27",
+      "stale_when": "五つの状態か、その間の道を直したとき",
+      "inline": true,
+      "zoom_title": "二人の状態が、互いを動かす"
+    },
+    {
       "id": "shape-of-debt-definition",
       "page": "shape-of-debt",
       "anchor": "READER-shape-of-debt.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",

@@ -657,6 +657,9 @@
   "reader/stages-defense.html": [
    "interface"
   ],
+  "reader/state-loop.html": [
+   "class"
+  ],
   "reader/structural-similarity.html": [
    "class"
   ],

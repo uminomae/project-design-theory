@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/state-loop.html を直接編集しないでください。
+  正本:   knowledge/research/state-loop/READER-state-loop.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「状態の輪とは」のページです。人やチームの動きを、回る・揺れる・守る・抱える・変わる、の五つの状態を行き来する輪として見ます。揺れたあと、抱えていられるか守りに向かうかに、そばにいる人の状態、時間、お金、体がどう効くかも書いています。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="own-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
+    <title>状態の輪とは | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/state-loop.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="人やチームの動きを、回る・揺れる・守る・抱える・変わる、の五つの状態を行き来する輪として見ます。揺れたあと、抱えていられるか守りに向かうかに、そばにいる人の状態、時間、お金、体がどう効くかも書いています。">
+    <meta property="og:title" content="状態の輪とは">
+    <meta property="og:description" content="人やチームの動きを、回る・揺れる・守る・抱える・変わる、の五つの状態を行き来する輪として見ます。揺れたあと、抱えていられるか守りに向かうかに、そばにいる人の状態、時間、お金、体がどう効くかも書いています。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/state-loop.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="状態の輪とは">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-27">
+    <meta property="article:modified_time" content="2026-12-27">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "状態の輪とは",
+          "description": "人やチームの動きを、回る・揺れる・守る・抱える・変わる、の五つの状態を行き来する輪として見ます。揺れたあと、抱えていられるか守りに向かうかに、そばにいる人の状態、時間、お金、体がどう効くかも書いています。",
+          "keywords": "状態の輪, 状態遷移, 心理的防衛, 抱持, 受容, 概念ページ, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/state-loop.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/state-loop.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "状態の輪", "url": "https://uminomae.github.io/project-design-theory/reader/state-loop.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "ja",
+          "datePublished": "2026-12-27",
+          "dateModified": "2026-12-27",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "状態の輪"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「状態の輪とは」のページです。人やチームの動きを、回る・揺れる・守る・抱える・変わる、の五つの状態を行き来する輪として見ます。揺れたあと、抱えていられるか守りに向かうかに、そばにいる人の状態、時間、お金、体がどう効くかも書いています。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2026-12-27<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/state-loop/READER-state-loop.md">GitHub の原稿</a><br>
+                注記：下書きです。題は仮です。五つの状態の分け方と、題材への当てはめは、まだ見直しの途中です。
+            </div>
+            <header class="reader-hero">
+                <h1>状態の輪とは <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">揺れて、守り、抱えて、変わるまで</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="sl-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude がサイトの中の説明をつなぎ、状態の輪という見方を解説しています。</p>
+<p>問い：人やチームは、なぜ同じことに、開くときと閉じるときがあるのでしょうか。</p>
+<p>今のところの答え：いまの状態が違うから、と見ます。どちらへ動くかには、そばにいる人の状態も効きます。</p>
+<p>骨格：指摘を受けた場面から始め、五つの状態、人と人、一人と集団、時間やお金の順に、見る範囲を広げます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>同じ人が、同じような指摘を、受け止められる日と、はね返す日があります。何が違うのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>人の動きを、五つの状態を行き来する輪として見ます。いつもどおり回っている、揺れている、守っている、抱えている、変わっている、の五つです。</p>
+<p>揺れたあと、支えがあれば抱えていられます。足りなければ、守りに向かいます。支えの一部は、そばにいる人が、いまどの状態にいるかから来ます。</p>
+<p>この輪は、次に何が起きるかを言い当てるものではありません。移りうる道と、まだ分からない所を、一緒に見渡すための図です。</p>
+</div>
+
+<details id="fig-state-loop-definition-props" data-peek hidden><summary>状態の輪のクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
+<li>クラス：「状態の輪」</li>
+<li>性質（属性）：「状態」「分かれ道」「場」「遅い層」</li>
+<li>つながり（関連）：「共感」「抱持」「心理的防衛機制」</li>
+<li>区別するもの：「創造の5段階」</li>
+<li>制約：「人の状態を言い当てる表と読まない」「守りを悪い状態と読まない」</li>
+<li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>状態の輪のクラス図</b> <a class="info-i" href="#fig-state-loop-definition-props" aria-label="状態の輪のクラス図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-state-loop-definition" data-zoom data-zoom-title="状態の輪のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 600" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「状態の輪」のクラスがあります。性質は、「状態」（回る・揺れる・守る・抱える・変わる）、「分かれ道」（揺れたあと、抱えるか、守るか）、「場」（ほかの人の輪と、時間・お金・体・情報）、「遅い層」（何が脅威に見え、どう守るか）です。つながりの線が、「共感」（移った揺れを、抱えるか、行動で流すか）、「抱持」（揺れたまま、問いとして持つ）、「心理的防衛機制」（守っている状態で、起きていること）へ伸びます。区別の線が、「創造の5段階」（数が同じだけで、別の切り方）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「人の状態を言い当てる表と読まない」「守りを悪い状態と読まない」。">
+<rect width="1440" height="600" fill="#ffffff"/>
+<rect x="622.4" y="110" width="435.2" height="302" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">状態の輪</text>
+<rect x="622.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="697.4" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="697.4" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="697.4,70 697.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M689.4,94.0 L697.4,110 L705.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="707.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="622.4" y1="178" x2="1057.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#状態の輪を一旦どう定義するか" aria-label="性質「状態」の章へ"><title>性質「状態」の章へ</title>
+<rect class="uml-link__hit" x="628.4" y="185" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="640.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">状態 = 回る・揺れる・守る・抱える・変わる</text>
+</a>
+<a class="uml-link" href="#状態の輪を一旦どう定義するか" aria-label="性質「分かれ道」の章へ"><title>性質「分かれ道」の章へ</title>
+<rect class="uml-link__hit" x="628.4" y="241" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="640.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">分かれ道 = 揺れたあと、抱えるか、守るか</text>
+</a>
+<a class="uml-link" href="#状態の輪を一旦どう定義するか" aria-label="性質「場」の章へ"><title>性質「場」の章へ</title>
+<rect class="uml-link__hit" x="628.4" y="297" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="640.4" y="331" font-size="19" text-anchor="start" fill="#0f172a">場 = ほかの人の輪と、時間・お金・体・情報</text>
+</a>
+<a class="uml-link" href="#状態の輪を一旦どう定義するか" aria-label="性質「遅い層」の章へ"><title>性質「遅い層」の章へ</title>
+<rect class="uml-link__hit" x="628.4" y="353" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="640.4" y="387" font-size="19" text-anchor="start" fill="#0f172a">遅い層 = 何が脅威に見え、どう守るか</text>
+</a>
+<a class="uml-link" href="empathy.html" aria-label="共感のページへ"><title>共感のページへ</title>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">共感</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="59.0" font-size="12" text-anchor="start" fill="#334155">移った揺れを、抱えるか、行動で流すか</text>
+<polyline points="230,66.0 476,66.0 622.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="holding.html" aria-label="抱持のページへ"><title>抱持のページへ</title>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">抱持</text>
+<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">揺れたまま、問いとして持つ</text>
+<polyline points="230,150.0 476,150.0 622.4,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="defense-mechanisms.html" aria-label="心理的防衛機制のページへ"><title>心理的防衛機制のページへ</title>
+<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
+<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="227.0" font-size="14" text-anchor="start" fill="#334155">守っている状態で、起きていること</text>
+<polyline points="230,234.0 476,234.0 622.4,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="../cs/reader/five-stages.html" aria-label="創造の5段階のページへ"><title>創造の5段階のページへ</title>
+<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+<path transform="translate(210 296) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="256" y="311.0" font-size="12" text-anchor="start" fill="#334155">«区別» 数が同じだけで、別の切り方</text>
+<polyline points="622.4,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
+<path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>
+</a>
+<polyline points="1057.6,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+</a>
+<polyline points="1057.6,154 1144,154 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 492H1408L1420 504V580H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 492V504H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="526" font-size="17" text-anchor="start" fill="#0f172a">{人の状態を言い当てる表と読まない}</text>
+<text x="36" y="558" font-size="17" text-anchor="start" fill="#0f172a">{守りを悪い状態と読まない}</text>
+<polyline points="1057.6,392 1432,392 1432,536.0 1420,536.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>状態の輪を、一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
+
+<details class="acc"><summary>要点 — 定義・このページの視点・効く条件</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>中身</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="項目">このページの定義</td>
+<td data-label="中身">人やチームの動きを、五つの状態を行き来する輪として見る見方</td>
+</tr>
+<tr>
+<td data-label="項目">このページの視点</td>
+<td data-label="中身">人の性格や能力でなく、いまの状態と、まわりの場を見る</td>
+</tr>
+<tr>
+<td data-label="項目">効く条件</td>
+<td data-label="中身">相手や自分の反応が、いつもと違うと気づいたとき。人を判定するためには使わない</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="状態の輪を一旦どう定義するか" open><summary><h2 class="sec-h2">状態の輪を、一旦どう定義するか</h2></summary><div class="secbody">
+
+
+<h3 id="一つの場面から">一つの場面から</h3>
+<p>たとえば、締切が近い会議で、進め方に無理があると指摘された人がいます。その人は、すぐに理由を並べて言い返しました。</p>
+<p>次の週、別の会議で似た指摘を受けました。今度は「少し考えたい」と言い、数日後に進め方を変えました。</p>
+<p>同じ人で、似た指摘です。違ったのは、そのときの状態かもしれません。</p>
+<h3 id="五つの状態">五つの状態</h3>
+<p>場面から、動きだけを取り出します。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>状態</th><th>どうなっているか</th><th>場面では</th></tr></thead><tbody>
+<tr><td data-label="状態">回っている</td><td data-label="どうなっているか">いつものやり方で動いている</td><td data-label="場面では">決めた進め方で進めている</td></tr>
+<tr><td data-label="状態">揺れている</td><td data-label="どうなっているか">ずれや感情が、表に出ている</td><td data-label="場面では">指摘を受けて、どきっとする</td></tr>
+<tr><td data-label="状態">守っている</td><td data-label="どうなっているか">揺れないように、閉じている</td><td data-label="場面では">理由を並べて、言い返す</td></tr>
+<tr><td data-label="状態">抱えている</td><td data-label="どうなっているか">答えにせず、揺れたままいる</td><td data-label="場面では">「少し考えたい」と言う</td></tr>
+<tr><td data-label="状態">変わっている</td><td data-label="どうなっているか">腹に落ちて、形が変わっている</td><td data-label="場面では">進め方を変える</td></tr>
+</tbody></table></div></div></div>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-state-loop-five" data-zoom data-zoom-title="五つの状態と、その間の道">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" role="img" aria-label="五つの状態と、その間の道" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif"><defs><marker id="sl-five-334155" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs><path d="M172,56 H384" fill="none" stroke="#334155" stroke-width="2.6" marker-end="url(#sl-five-334155)"/><text x="278" y="44" text-anchor="middle" font-size="17" fill="#334155">ずれが届く</text><path d="M400,102 L336,166" fill="none" stroke="#334155" stroke-width="2.6" marker-end="url(#sl-five-334155)"/><text x="352" y="128" text-anchor="end" font-size="17" fill="#334155">支えがある</text><path d="M442,102 V296" fill="none" stroke="#334155" stroke-width="2.6" marker-end="url(#sl-five-334155)"/><text x="434" y="192" text-anchor="end" font-size="17" fill="#334155">支えが</text><text x="434" y="212" text-anchor="end" font-size="17" fill="#334155">足りない</text><path d="M508,298 V104" fill="none" stroke="#334155" stroke-width="2.6" marker-end="url(#sl-five-334155)"/><text x="518" y="206" text-anchor="start" font-size="17" fill="#334155">ほどける</text><path d="M336,234 L400,296" fill="none" stroke="#334155" stroke-width="2.6" marker-end="url(#sl-five-334155)"/><text x="356" y="284" text-anchor="end" font-size="17" fill="#334155">圧が強い</text><path d="M224,234 L160,296" fill="none" stroke="#334155" stroke-width="2.6" marker-end="url(#sl-five-334155)"/><text x="206" y="282" text-anchor="start" font-size="17" fill="#334155">少しずつ</text><text x="206" y="302" text-anchor="start" font-size="17" fill="#334155">落ちる</text><path d="M94,298 V104" fill="none" stroke="#334155" stroke-width="2.6" marker-end="url(#sl-five-334155)"/><text x="104" y="196" text-anchor="start" font-size="17" fill="#334155">ふつうに</text><text x="104" y="216" text-anchor="start" font-size="17" fill="#334155">なる</text><rect x="20" y="40" width="150" height="60" rx="14" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><text x="95" y="77" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">回っている</text><rect x="390" y="40" width="150" height="60" rx="14" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><text x="465" y="77" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">揺れている</text><rect x="205" y="170" width="150" height="60" rx="14" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><text x="280" y="207" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">抱えている</text><rect x="390" y="300" width="150" height="60" rx="14" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><text x="465" y="337" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">守っている</text><rect x="20" y="300" width="150" height="60" rx="14" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><text x="95" y="337" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">変わっている</text></svg>
+<figcaption>五つの状態と、その間の道</figcaption>
+</figure>
+
+<p>分かれ道は、揺れたあとにあります。支えがあれば抱えていられ、足りなければ守りに向かいます。抱えているうちに、少しずつ腹に落ちていきます。いつ落ちるかは、決められません。</p>
+<p>守っているのは、悪い状態ではありません。「<a href="defense-mechanisms.html">心理的防衛機制とは</a>」では、守りを、病気の印でなく、対処の反応として見ています。守りがほどけると、また揺れます。変わる前には、もう一度揺れる所を通ることが多いのかもしれません。</p>
+<div class="reader-lead" id="sl-definition"><span class="reader-lead__label">一旦の定義</span>
+<p>状態の輪は、人やチームの動きを、回る・揺れる・守る・抱える・変わる、の五つの状態を行き来する輪として見る見方です。</p>
+</div>
+
+<p>箱は、はっきりした区切りではなく目印です。行きつ戻りつし、二つの間にいることもあります。</p>
+<details class="acc"><summary>詳しく — ほかにも道がある（全体の図）</summary>
+
+<p>苦しい揺れだけではありません。好奇心に引かれて、自分から揺れに行くことがあります。揺れたあと、笑ってほどけることもあります。恋に落ちるときのように、気づくともう変わっていることもあります。</p>
+<figure class="glow-card reader-figure concept-figure" id="fig-state-loop-whole" data-zoom data-zoom-title="場と遅い層に包まれた、全体の図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 800" role="img" aria-label="場と遅い層に包まれた、五つの状態の全体の図" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif"><defs><marker id="sl-whole-2e3a6e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e3a6e"/></marker><marker id="sl-whole-4d5a6b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4d5a6b"/></marker><marker id="sl-whole-6a4c9c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6a4c9c"/></marker><marker id="sl-whole-6d6396" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6d6396"/></marker><marker id="sl-whole-8a7040" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a7040"/></marker></defs><rect x="8" y="44" width="1024" height="600" rx="34" fill="#f6faf4" stroke="#7a9a6b" stroke-width="2"/><text x="34" y="74" text-anchor="start" font-size="15" font-weight="700" fill="#3f6430" paint-order="stroke" stroke="#fff" stroke-width="4">場　人・関係・環境・仕事</text><path d="M30,456 H1010" stroke="#8d99a8" stroke-width="1.5" stroke-dasharray="3 7"/><text x="1006" y="448" text-anchor="end" font-size="12.5" font-weight="400" fill="#4d5a6b" paint-order="stroke" stroke="#fff" stroke-width="4">気づいている</text><text x="1006" y="474" text-anchor="end" font-size="12.5" font-weight="400" fill="#4d5a6b" paint-order="stroke" stroke="#fff" stroke-width="4">気づいていない</text><text x="520" y="112" text-anchor="middle" font-size="15" font-weight="700" fill="#6a4c9c" paint-order="stroke" stroke="#fff" stroke-width="4">恐れが止め、欠けが引く</text><path d="M640,107 H800" stroke="#6a4c9c" stroke-width="3" marker-end="url(#sl-whole-6a4c9c)"/><path d="M400,107 H240" stroke="#6a4c9c" stroke-width="3" marker-end="url(#sl-whole-6a4c9c)"/><text x="812" y="112" text-anchor="start" font-size="12.5" font-weight="400" fill="#6a4c9c" paint-order="stroke" stroke="#fff" stroke-width="4">変わるほうへ</text><text x="228" y="112" text-anchor="end" font-size="12.5" font-weight="400" fill="#6a4c9c" paint-order="stroke" stroke="#fff" stroke-width="4">守るほうへ</text><path d="M80,398 c-6,40 56,40 50,4" fill="none" stroke="#4d5a6b" stroke-width="2.2" marker-end="url(#sl-whole-4d5a6b)"/><path d="M170,330 C174,262 236,216 326,212" fill="none" stroke="#2e3a6e" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#sl-whole-2e3a6e)"/><path d="M105,330 C108,200 200,184 326,186" fill="none" stroke="#2e3a6e" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#sl-whole-2e3a6e)"/><path d="M345,238 C342,292 280,304 226,327" fill="none" stroke="#2e3a6e" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#sl-whole-2e3a6e)"/><path d="M190,398 C220,500 320,536 436,536" fill="none" stroke="#8a7040" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#sl-whole-8a7040)"/><path d="M480,568 c-6,40 56,40 50,4" fill="none" stroke="#4d5a6b" stroke-width="2.2" marker-end="url(#sl-whole-4d5a6b)"/><path d="M470,500 C440,420 412,330 410,242" fill="none" stroke="#2e3a6e" stroke-width="2.2" marker-end="url(#sl-whole-2e3a6e)"/><path d="M450,238 C462,320 490,420 510,496" fill="none" stroke="#8a7040" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#sl-whole-8a7040)"/><path d="M500,204 H606" fill="none" stroke="#2e3a6e" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#sl-whole-2e3a6e)"/><path d="M680,238 C670,340 620,430 566,496" fill="none" stroke="#8a7040" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#sl-whole-8a7040)"/><path d="M780,204 C850,210 885,260 888,326" fill="none" stroke="#2e3a6e" stroke-width="2.2" marker-end="url(#sl-whole-2e3a6e)"/><path d="M230,350 H796" fill="none" stroke="#2e3a6e" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#sl-whole-2e3a6e)"/><path d="M800,376 H234" fill="none" stroke="#2e3a6e" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#sl-whole-2e3a6e)"/><path d="M840,330 C800,290 600,300 484,242" fill="none" stroke="#2e3a6e" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#sl-whole-2e3a6e)"/><path d="M900,398 C880,500 760,536 614,536" fill="none" stroke="#8a7040" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#sl-whole-8a7040)"/><text x="60" y="446" text-anchor="start" font-size="13" font-weight="400" fill="#4d5a6b" paint-order="stroke" stroke="#fff" stroke-width="4">小さいずれは、</text><text x="60" y="463" text-anchor="start" font-size="13" font-weight="400" fill="#4d5a6b" paint-order="stroke" stroke="#fff" stroke-width="4">気づかずに直す</text><text x="208" y="272" text-anchor="start" font-size="13" font-weight="400" fill="#2e3a6e" paint-order="stroke" stroke="#fff" stroke-width="4">大きいずれが、</text><text x="208" y="289" text-anchor="start" font-size="13" font-weight="400" fill="#2e3a6e" paint-order="stroke" stroke="#fff" stroke-width="4">門を越えて届く</text><text x="100" y="176" text-anchor="start" font-size="13" font-weight="400" fill="#2e3a6e" paint-order="stroke" stroke="#fff" stroke-width="4">引かれて、</text><text x="100" y="193" text-anchor="start" font-size="13" font-weight="400" fill="#2e3a6e" paint-order="stroke" stroke="#fff" stroke-width="4">自分から行く</text><text x="340" y="284" text-anchor="start" font-size="13" font-weight="400" fill="#2e3a6e" paint-order="stroke" stroke="#fff" stroke-width="4">笑って、</text><text x="340" y="301" text-anchor="start" font-size="13" font-weight="400" fill="#2e3a6e" paint-order="stroke" stroke="#fff" stroke-width="4">ほどける</text><text x="262" y="534" text-anchor="end" font-size="13" font-weight="400" fill="#8a7040" paint-order="stroke" stroke="#fff" stroke-width="4">気づかないまま、</text><text x="262" y="551" text-anchor="end" font-size="13" font-weight="400" fill="#8a7040" paint-order="stroke" stroke="#fff" stroke-width="4">守る</text><text x="560" y="600" text-anchor="start" font-size="13" font-weight="400" fill="#4d5a6b" paint-order="stroke" stroke="#fff" stroke-width="4">圧が強いと、固まる</text><text x="414" y="398" text-anchor="end" font-size="13" font-weight="400" fill="#2e3a6e" paint-order="stroke" stroke="#fff" stroke-width="4">はがれる・</text><text x="414" y="415" text-anchor="end" font-size="13" font-weight="400" fill="#2e3a6e" paint-order="stroke" stroke="#fff" stroke-width="4">ほどける</text><text x="484" y="300" text-anchor="start" font-size="13" font-weight="400" fill="#8a7040" paint-order="stroke" stroke="#fff" stroke-width="4">支えが</text><text x="484" y="317" text-anchor="start" font-size="13" font-weight="400" fill="#8a7040" paint-order="stroke" stroke="#fff" stroke-width="4">足りない</text><text x="553" y="190" text-anchor="middle" font-size="13" font-weight="400" fill="#2e3a6e" paint-order="stroke" stroke="#fff" stroke-width="4">支えがある</text><text x="652" y="420" text-anchor="start" font-size="13" font-weight="400" fill="#8a7040" paint-order="stroke" stroke="#fff" stroke-width="4">圧が耐性を</text><text x="652" y="437" text-anchor="start" font-size="13" font-weight="400" fill="#8a7040" paint-order="stroke" stroke="#fff" stroke-width="4">超える</text><text x="872" y="222" text-anchor="start" font-size="13" font-weight="400" fill="#2e3a6e" paint-order="stroke" stroke="#fff" stroke-width="4">少しずつ落ちる</text><text x="872" y="239" text-anchor="start" font-size="13" font-weight="400" fill="#2e3a6e" paint-order="stroke" stroke="#fff" stroke-width="4">（いつかは</text><text x="872" y="256" text-anchor="start" font-size="13" font-weight="400" fill="#2e3a6e" paint-order="stroke" stroke="#fff" stroke-width="4">決められない）</text><text x="325" y="342" text-anchor="middle" font-size="13" font-weight="400" fill="#2e3a6e" paint-order="stroke" stroke="#fff" stroke-width="4">気づくと、もう落ちている</text><text x="325" y="368" text-anchor="middle" font-size="13" font-weight="400" fill="#2e3a6e" paint-order="stroke" stroke="#fff" stroke-width="4">それが、ふつうになる</text><text x="720" y="288" text-anchor="middle" font-size="13" font-weight="400" fill="#2e3a6e" paint-order="stroke" stroke="#fff" stroke-width="4">次のものが見えて、また揺れる</text><text x="830" y="520" text-anchor="start" font-size="13" font-weight="400" fill="#8a7040" paint-order="stroke" stroke="#fff" stroke-width="4">強い圧で、</text><text x="830" y="537" text-anchor="start" font-size="13" font-weight="400" fill="#8a7040" paint-order="stroke" stroke="#fff" stroke-width="4">手前に戻る</text><rect x="60" y="330" width="170" height="68" rx="14" fill="#ffffff" stroke="#1b2430" stroke-width="1.6"/><text x="145" y="370" text-anchor="middle" font-size="16" font-weight="700" fill="#1b2430">回っている</text><rect x="330" y="170" width="170" height="68" rx="14" fill="#ffffff" stroke="#1b2430" stroke-width="1.6"/><text x="415" y="210" text-anchor="middle" font-size="16" font-weight="700" fill="#1b2430">揺れている</text><rect x="440" y="500" width="170" height="68" rx="14" fill="#ffffff" stroke="#1b2430" stroke-width="1.6"/><text x="525" y="540" text-anchor="middle" font-size="16" font-weight="700" fill="#1b2430">守っている</text><rect x="610" y="170" width="170" height="68" rx="14" fill="#ffffff" stroke="#1b2430" stroke-width="1.6"/><text x="695" y="210" text-anchor="middle" font-size="16" font-weight="700" fill="#1b2430">抱えている</text><rect x="800" y="330" width="170" height="68" rx="14" fill="#ffffff" stroke="#1b2430" stroke-width="1.6"/><text x="885" y="370" text-anchor="middle" font-size="16" font-weight="700" fill="#1b2430">変わっている</text><text x="34" y="630" text-anchor="start" font-size="13" font-weight="400" fill="#3f6430" paint-order="stroke" stroke="#fff" stroke-width="4">場から：圧、支え、知らせ。　場へ：したことが戻り、次のずれになる。</text><rect x="8" y="700" width="1024" height="84" rx="20" fill="#eceaf4" stroke="#6d6396" stroke-width="2"/><text x="34" y="730" text-anchor="start" font-size="15" font-weight="700" fill="#463d6e" paint-order="stroke" stroke="#fff" stroke-width="4">遅い層　育ち・守っている穴・残してきたもの・耐性</text><text x="34" y="760" text-anchor="start" font-size="13" font-weight="400" fill="#463d6e" paint-order="stroke" stroke="#fff" stroke-width="4">年の単位で、ゆっくり動く。上の輪が何度も回るうちに、少しずつ変わる。</text><path d="M400,696 V650" stroke="#6d6396" stroke-width="2.5" marker-end="url(#sl-whole-6d6396)"/><path d="M700,648 V694" stroke="#6d6396" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#sl-whole-6d6396)"/><text x="388" y="678" text-anchor="end" font-size="13" font-weight="400" fill="#463d6e" paint-order="stroke" stroke="#fff" stroke-width="4">何が脅威に見え、どう守るかを決める</text><text x="714" y="678" text-anchor="start" font-size="13" font-weight="400" fill="#463d6e" paint-order="stroke" stroke="#fff" stroke-width="4">輪が回るうちに、変わる</text></svg>
+<figcaption>場と遅い層に包まれた、全体の図</figcaption>
+</figure>
+
+<p>図の破線は、サイトの中の説明が一つの場面について書いていることを、Claude が全体の動きに広げた所です。矢印は「移りうる」という意味で、必ず移るとは言っていません。</p>
+<p>図の下の「遅い層」は、年の単位で動くものです。何が脅威に見え、どう心を守るかは、<a href="developmental-stages.html">自我の発達段階</a>によって違うと書かれています。</p>
+</details>
+
+</div></details><details class="sec" id="人と人では何が起きているか" open><summary><h2 class="sec-h2">人と人では、何が起きているか</h2></summary><div class="secbody">
+
+
+<p>支えは、どこから来るのでしょうか。</p>
+<p>友人の打ち明け話を聞いていて、聞く側にも強い不安が湧くことがあります。そのあとの動きを、「<a href="empathy.html#名前ごとに聞く人の側で起きていること">共感とは</a>」は分けて見ています。不安に押されて、すぐに助言を重ねることがあります。不安を抱えたまま、聞き続けることもあります。</p>
+<p>これを輪で見ると、次のようになります。</p>
+<figure class="glow-card reader-figure concept-figure" id="fig-state-loop-between" data-zoom data-zoom-title="二人の状態が、互いを動かす">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 392" role="img" aria-label="二人の状態が、互いを動かす" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif"><defs><marker id="sl-between-0f172a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><marker id="sl-between-2e3a6e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e3a6e"/></marker><marker id="sl-between-334155" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="sl-between-8a7040" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a7040"/></marker></defs><rect x="10" y="10" width="200" height="370" rx="22" fill="none" stroke="#94a3b8" stroke-width="2"/><text x="110" y="46" text-anchor="middle" font-size="17" fill="#0f172a">いま揺れている人</text><path d="M125,130 V181" fill="none" stroke="#334155" stroke-width="2.6" marker-end="url(#sl-between-334155)"/><path d="M50,104 C16,120 16,310 47,330" fill="none" stroke="#334155" stroke-width="2.6" marker-end="url(#sl-between-334155)"/><rect x="50" y="70" width="150" height="60" rx="14" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><text x="125" y="107" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">揺れている</text><rect x="50" y="185" width="150" height="60" rx="14" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><text x="125" y="222" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">抱えている</text><rect x="50" y="300" width="150" height="60" rx="14" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><text x="125" y="337" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">守っている</text><rect x="390" y="10" width="200" height="370" rx="22" fill="none" stroke="#94a3b8" stroke-width="2"/><text x="490" y="46" text-anchor="middle" font-size="17" fill="#0f172a">そばにいる人</text><path d="M475,130 V181" fill="none" stroke="#334155" stroke-width="2.6" marker-end="url(#sl-between-334155)"/><path d="M550,104 C584,120 584,310 553,330" fill="none" stroke="#334155" stroke-width="2.6" marker-end="url(#sl-between-334155)"/><rect x="400" y="70" width="150" height="60" rx="14" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><text x="475" y="107" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">揺れている</text><rect x="400" y="185" width="150" height="60" rx="14" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><text x="475" y="222" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">抱えている</text><rect x="400" y="300" width="150" height="60" rx="14" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><text x="475" y="337" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">守っている</text><path d="M204,100 H396" fill="none" stroke="#0f172a" stroke-width="2.6" stroke-dasharray="7 5" marker-end="url(#sl-between-0f172a)"/><text x="300" y="88" text-anchor="middle" font-size="17" fill="#0f172a">揺れが移る</text><path d="M396,215 H204" fill="none" stroke="#2e3a6e" stroke-width="2.6" marker-end="url(#sl-between-2e3a6e)"/><text x="300" y="203" text-anchor="middle" font-size="17" fill="#2e3a6e">支えになる</text><path d="M396,330 H204" fill="none" stroke="#8a7040" stroke-width="2.6" marker-end="url(#sl-between-8a7040)"/><text x="300" y="318" text-anchor="middle" font-size="17" fill="#8a7040">圧になる</text></svg>
+<figcaption>二人の状態が、互いを動かす</figcaption>
+</figure>
+
+<p>相手の揺れが、こちらに移ります。こちらが抱えていられれば、相手の支えになります。守りに回って急がせると、相手には圧になります。</p>
+<p>そう見ると、場は、人を外から囲む入れ物だけではなくなります。<strong>場は、ほかの人の輪でできています。</strong></p>
+<p>相手に変わってほしいとき、先に見る所も変わります。相手を動かす前に、自分がいま、揺れを抱えていられるかを見ます。</p>
+<h3 id="一人と集団">一人と集団</h3>
+<p>チームや組織にも、五つを当ててみます。</p>
+<ul>
+<li><strong>揺れている：</strong> 会議で、張りつめたものが生まれます。笑いで<a href="meeting.html">ほどけていく</a>こともあります。</li>
+<li><strong>守っている：</strong> 気まずさを避ける決まりやふるまいが続きます。経営学者のアージリスは、これを<a href="psychological-safety.html#優しくすること厳しさが無いことという受け取り方">組織の防衛</a>として書いています。原因を見つけて減らすことも、妨げられます。</li>
+<li><strong>変わっている：</strong> 今の水準がほどけ、<a href="psychological-safety.html#1947-年-レヴィンの変化の三つの段">新しい水準</a>へ移ります。</li>
+</ul>
+<p>一人が不安を口に出すと、場が動くことがあります。場が気まずさを避けていると、一人の口は閉じます。</p>
+<p>ただ、集団を、大きな一人の人のように見てよいかは、決まっていません。起業家・組織・社会は同じ形がくり返す、という<a href="nonaka-complement.html">pjdhiro の仮説</a>があります。個人と集団は、似ているのでなく補い合う関係だ、という<a href="society-stages.html">論</a>もあります。</p>
+<h3 id="時間お金体情報">時間・お金・体・情報</h3>
+<p>人のほかに、物も効きます。物が、状態をじかに決めるわけではなさそうです。揺れの大きさ、抱えていられるか、閉じるかに効きます。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>物</th><th>どこに効くか</th><th>手がかり</th></tr></thead><tbody>
+<tr><td data-label="物">期待を裏切る知らせ</td><td data-label="どこに効くか">揺れが始まる</td><td data-label="手がかり"><a href="psychological-safety.html#1995-年-シャインが振り返ったレヴィン">心理的安全性とは</a></td></tr>
+<tr><td data-label="物">空腹</td><td data-label="どこに効くか">揺れが大きくなり、相手のせいに見えることがある</td><td data-label="手がかり"><a href="survival-trust-signals.html">生存と信頼の信号とは</a></td></tr>
+<tr><td data-label="物">失ってよい分を、先に決めたお金</td><td data-label="どこに効くか">外れても次を試せて、抱えていられる</td><td data-label="手がかり"><a href="effectuation.html">エフェクチュエーション</a></td></tr>
+<tr><td data-label="物">余裕の時間</td><td data-label="どこに効くか">そばにいて、支えられる</td><td data-label="手がかり"><a href="nonaka-complement.html">野中の論を読むページ</a></td></tr>
+<tr><td data-label="物">近づく締切</td><td data-label="どこに効くか">チームが閉じ、議論を開き直しにくくなる、という説明がある</td><td data-label="手がかり"><a href="psychological-safety.html#心理的安全性の段階">心理的安全性とは</a></td></tr>
+<tr><td data-label="物">食事と休息</td><td data-label="どこに効くか">守りがほどける側に働く</td><td data-label="手がかり"><a href="defense-mechanisms.html">心理的防衛機制とは</a></td></tr>
+</tbody></table></div></div></div>
+
+<p>同じ物でも、何の印に見えるかで効き方が変わります。お金は、生き延びるための条件にも、人との間での位置の印にもなります。</p>
+<p>効く所を状態に当てたのは、このページの読みです。はじめの場面でも、言い返した日は締切が近い日でした。</p>
+</div></details><details class="sec" id="状態の輪という見方はどこから来たか" open><summary><h2 class="sec-h2">状態の輪という見方は、どこから来たか</h2></summary><div class="secbody">
+
+
+<p>「状態の輪」は、このサイトの言い方です。題は、まだ仮です。</p>
+<p>このサイトには、別々のページに、似た動きが書かれていました。守りと不安、受容、やり方の見直し、後に回した差です。それを一枚に重ねたものが、この輪です。</p>
+<p>いまの状態によって、同じ出来事への応じ方が変わる、という書き方は、プログラムの設計にもあります。状態ごとにふるまいを分けて書く、ステートパターンと呼ばれる型です。</p>
+</div></details><details class="sec" id="なぜ状態の輪という見方が要ったのか" open><summary><h2 class="sec-h2">なぜ、状態の輪という見方が要ったのか</h2></summary><div class="secbody">
+
+
+<p>別々に見ていると、つながりを見落とします。</p>
+<p>進め方が合わないと分かっても、直せないことがあります。やり方の話だけを見れば、手がかりが足りないように見えます。守りの話を重ねると、手がかりは届いていて、受け取れない状態にいるのかもしれない、と見えてきます。</p>
+<p>プロジェクトは、進めながら作り直していくものです。作り直しが止まるとき、やり方と、人の状態と、場を、一緒に見るために、この見方を置きました。</p>
+</div></details><details class="sec" id="状態の輪の陰に隠れる細かな事柄" open><summary><h2 class="sec-h2">状態の輪の陰に隠れる細かな事柄</h2></summary><div class="secbody">
+
+
+<h3 id="同じ輪に何が入るか">同じ輪に、何が入るか</h3>
+<p>題材を当ててみたものです。似ていると見ているだけで、同じ法則だとは言っていません。書かれていない所は「空」のまま残しました。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>題材</th><th>揺れている</th><th>守っている</th><th>抱えている</th><th>変わっている</th></tr></thead><tbody>
+<tr><td data-label="題材"><a href="acceptance-names.html#現実逃避から腹に落ちるまで">受容</a></td><td data-label="揺れている">悔しさや悲しみを感じる</td><td data-label="守っている">否認する、見ないようにする</td><td data-label="抱えている">感じながら、指さしている</td><td data-label="変わっている">腹に落ちている</td></tr>
+<tr><td data-label="題材"><a href="asis-tobe-loops.html#いつ方法のほうを見直すか">やり方の見直し</a></td><td data-label="揺れている">しっくりこない</td><td data-label="守っている">合わないまま進む</td><td data-label="抱えている">違和感を、問いのまま持つ</td><td data-label="変わっている">やり方を見直して、直す</td></tr>
+<tr><td data-label="題材"><a href="trust.html">期待が裏切られたとき</a></td><td data-label="揺れている">絶望する</td><td data-label="守っている">他責する</td><td data-label="抱えている">空</td><td data-label="変わっている">受容する</td></tr>
+<tr><td data-label="題材"><a href="debt-shapes.html">後に回した差</a></td><td data-label="揺れている">圧のかかる場面で、表に出る</td><td data-label="守っている">後に回す</td><td data-label="抱えている">空</td><td data-label="変わっている">手間をかけて、作り直す</td></tr>
+<tr><td data-label="題材"><a href="falling.html">恋に落ちる</a></td><td data-label="揺れている">空</td><td data-label="守っている">空</td><td data-label="抱えている">空</td><td data-label="変わっている">気づくと、恋をしている</td></tr>
+</tbody></table></div></div></div>
+
+<h3 id="取り違えやすいこと">取り違えやすいこと</h3>
+<ul>
+<li><strong>外から見て、状態は決められません。</strong> 認めているように見えて、守っていることがあります（「<a href="acceptance-names.html#謝っているように見えて守っているとき">受容を、深さで読み替える</a>」）。</li>
+<li><strong>抱えているのが、いつも良いわけではありません。</strong> 圧が耐えられる分を超えていれば、守ることや離れることが、要る場合もあります。</li>
+<li><strong>使うと減る、入れ物の図としては読みません。</strong> 意志の力を、使うと減る一つの資源と見る説は、23 の研究室の追試で、<a href="thinking-dispositions.html">効果があるとしてもゼロに近い</a>と報告されました。</li>
+</ul>
+</div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
+
+
+<div class="cp-stage-tools">
+<a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
+</div>
+
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+
+<p>当てはめは、保留にしています。五つという数は同じでも、二つは別の切り方です。創造の五つの段（場・波・縁・渦・束）は同時に走ることもあり、状態の移り変わりとしては描いていません。</p>
+</div></details><details class="sec" id="このサイトの中で状態の輪はどこで使えるか" open><summary><h2 class="sec-h2">このサイトの中で、状態の輪はどこで使えるか</h2></summary><div class="secbody">
+
+
+<p>自分の場面で試すなら、次の三つを問えます。</p>
+<ol type="1">
+<li>自分は、いまどのあたりにいそうか。一つに決めず、二つ以上挙げます。</li>
+<li>そばにいる人は、揺れを抱えていられそうか。時間や休みは足りているか。</li>
+<li>次に起きうることのうち、確かめられるのは何か。</li>
+</ol>
+<p>AI に相談するときも、同じ問いを渡せます。そのときは、「状態を一つに決めつけない」「書かれていない道を作らない」と添えます。</p>
+</div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
+<p>他の単語は、<a href="mind-state-words.html">心の状態で言葉はどう誤解されるのか</a>で見られます。</p>
+</div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+
+
+<ul>
+<li>いつ、抱えている所から、変わる所へ移るのでしょうか。</li>
+<li>三人より多い所で、揺れはどう移るのでしょうか。</li>
+<li>力や立場の差があるとき、支えと圧はどう変わるのでしょうか。</li>
+<li>集団の文化や決まりは、どう変わるのでしょうか。</li>
+</ul>
+</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+<p>このページは、pjdhiro の依頼で、Claude が書きました（2026-12-27）。サイトの中のページから、状態が移る記述を集め、一枚の図に重ねました。五つの状態の分け方、題材への当てはめ、はじめの会議の場面は、Claude の案です。</p>
+</div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+<p>このページは、新しい外の出典を引いていません。引いた論の原典は、リンク先の各ページの出典にあります。</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="defense-mechanisms.html">心理的防衛機制とは</a> ・
+                <a href="holding.html">抱持とは</a> ・
+                <a href="acceptance-names.html">受容と呼ばれるものを、深さで読み替える</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
