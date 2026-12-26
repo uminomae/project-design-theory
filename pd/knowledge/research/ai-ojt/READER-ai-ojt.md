@@ -231,8 +231,6 @@ Claude は一晩で 37 枚に図を付けました。形は整っていました
 
 <a id="oj-ojt"></a>
 
-### どう教えていたのか
-
 多くのページで、文を書いていたのは Claude です。
 
 <strong>pjdhiro の見方：</strong>claudeにプロジェクトデザインをOJTしたと言えます。<!--出どころ:発言 2026-12-26-->
@@ -247,37 +245,24 @@ pjdhiro は、この言葉も重ねています。
 
 </details>
 
-作業の記録には、次のような場面がくり返し出てきます。
+重ならないのは、「ほめてやらねば」の所です。「しっくりくる」と、合っている所は認めますが、ほめてはいません。
 
-<div class="tablefit ks-stack">
-<table><thead><tr><th>教え方</th><th>記録に出てくる場面</th></tr></thead><tbody><tr><td>組み立てを渡して、させてみる</td><td>何を調べ、何と照らし合わせるかを決めて、下書きを任せる</td></tr><tr><td>違う所で止める</td><td>手を止めさせ、サイトの実物を見る所へ戻す</td></tr><tr><td>問いで考えさせる</td><td>答えを言わずに、どうやって作ったのかを尋ねる</td></tr><tr><td>合っている所を受け取る</td><td>しっくりくる所や、そのまま進めてよい所を伝えて、次を頼む</td></tr></tbody></table>
-</div>
-
-やってみせることに当たるのは、できあがったページです。次の一枚の手本になりました。
-
-重ならないのは、「ほめてやらねば」の所です。11,793 回のチャットのうち、「ありがとう」の入ったものは 1 回でした。「しっくりくる」と、合っている所は認めますが、ほめてはいません。
-
-### 教わった側には、四つの所に残った
-
-Claude は、ひと続きの作業が終わると、経験をそのままは持ち越しません。次の Claude に渡るのは、書いて残した分です。
-
-<div class="tablefit ks-stack">
-<table><thead><tr><th>残った所</th><th>次の Claude への効き方</th></tr></thead><tbody><tr><td>ページと図</td><td>次の一枚の見本になる</td></tr><tr><td>作り方を書いたもの</td><td>この記事の章の順に使った。ほかの作業に効くかは、まだ見ていない</td></tr><tr><td>決まりの文書（12 月半ばで約 76 万字）</td><td>足したあとも、同じ種類の誤りはくり返された</td></tr><tr><td>自動の検査などの仕組み</td><td>決まりから外れたものを、その場で止められる。通り抜けたものもあった</td></tr></tbody></table>
-</div>
-
-### 形は伝わり、判断は途中
-
-教える前と後を比べた数はありません。Claude がもともとできた分が、どれだけ入っているかは分からないままです。
+ひと続きの作業が終わると、Claude は経験をそのままは持ち越しません。次の Claude に渡るのは、ページ・図・決まり・検査に残した分です。教える前と後を比べた数は無いので、いま見える範囲で並べます。
 
 <div class="tablefit ks-stack">
 <table><thead><tr><th>すること</th><th>伝わった形</th><th>途中の判断</th></tr></thead><tbody><tr><td><strong>概念定義</strong><br>それは何か</td><td>ページの章立て。同じ構造のページが増えていった</td><td>一続きのものの、どこを一つと見て切り取るか</td></tr><tr><td><strong>関係記述</strong><br>どう関わるか</td><td>箱と線の書き方</td><td>どれとどれを結ぶか。どの線が、同じことを言っているか</td></tr><tr><td><strong>入口</strong><br>何を上に置くか</td><td>目次やカードの並べ方</td><td>どの言葉が、しっくりくるか</td></tr></tbody></table>
 </div>
 
-Claude が読めるのは、切り取ったあとのページです。切り取る前の続きは、線の名前などに表出化した分だけ、読めるようになります。
+身に付けたのは Claude なのか、それとも、サイトのほうなのか。この問いは、まだ開いたままです。
 
-### 残る問い
-
-経験を持ち越さない Claude が、次の日も同じ形で作れます。身に付けたのは Claude なのか、それとも、サイトのほうなのか。この問いは、まだ開いたままです。
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/letting-design.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">デザインさせる方法</span><span class="reader-linkcard__sub">人や AI に任せるとき、何を渡し、返ってきたものをどう受けるか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/letting-design.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="ai-collab.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働の進め方</span><span class="reader-linkcard__sub">判断のずれを書き留めて、決まりと検査に移すやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-collab.html</span></span>
+</a>
+</div>
 
 <!--PART:巻末|試すときの問いと、数-->
 
@@ -394,9 +379,6 @@ Claude が読めるのは、切り取ったあとのページです。切り取�
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/nonaka-complement.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">野中郁次郎の理想を目指すとき、どこに気をつけるか</span><span class="reader-linkcard__sub">「表出化」の言葉のもとの論。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/nonaka-complement.html</span></span>
-</a>
-<a class="reader-linkcard glow-link" href="../reader/letting-design.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">デザインさせる方法</span><span class="reader-linkcard__sub">人や AI に任せるとき、何を渡すか。9 章の教え方と重なる。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/letting-design.html</span></span>
 </a>
 </div>
 
