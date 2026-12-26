@@ -937,6 +937,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 創造の現状分析フレームワークの使い方：情報のデザインパターン（やり方・工事中・noindex・ほかのページからリンクしない・2026-12-26）
+        ROOT / "knowledge/research/creation-framework-patterns/READER-creation-framework-patterns.md",
+        ROOT / "scripts/reader-creation-framework-patterns-template.html",
+        ROOT / "reader/creation-framework-patterns.html",
+        "flow",
+    ),
+    (
         # プロジェクトデザインの方法のデザイン（目次・工事中・noindex・2026-12-25）
         ROOT / "knowledge/research/design-rules/READER-design-rules.md",
         ROOT / "scripts/reader-design-rules-template.html",

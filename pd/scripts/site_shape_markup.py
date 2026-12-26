@@ -12,8 +12,12 @@ import json
 import os
 import posixpath
 import re
+import sys
 from collections import Counter
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from unlinked_pages import UNLINKED  # noqa: E402
 
 REPO = Path(__file__).resolve().parents[2]
 KINDS = (("目次", "map"), ("やり方", "proc"), ("標準ライブラリ", "std-lib"), ("自作ライブラリ", "own-lib"),
@@ -281,6 +285,9 @@ def uml_pages(mark, kind):
             continue
         if f == "reader/site-uml.html":
             out.append("このページ（下の「使う標準の印」）")
+            continue
+        if name in UNLINKED:
+            out.append(esc(p["title"]))
             continue
         at = f"#fig-{name}-uml" if f'id="fig-{name}-uml"' in p["src"] else ""
         out.append(f'<a href="{posixpath.relpath(f, "reader")}{at}">{esc(p["title"])}</a>')

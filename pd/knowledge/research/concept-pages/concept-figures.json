@@ -3974,6 +3974,27 @@
       "zoom_title": "ファサードを使うときの図"
     },
     {
+      "id": "creation-framework-patterns-uml",
+      "page": "creation-framework-patterns",
+      "anchor": "READER-creation-framework-patterns.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-creation-framework-patterns.md の UML の印と、章「手順」の番号の節"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-creation-framework-patterns.svg",
+      "alt": "行う人は、設計する人。情報のデザインパターンのクラスの箱の中に、五つの操作を順に行う流れを描いた図。範囲を決めると、困っている一か所が次へ渡る。縁を書くと、縁の一文が渡る。表を引くと、近いパターンが渡り、ほかの候補は残しておく。渦で確かめると、一つとして働く形が渡る。気づきを置くと、次の縁になる。一つの困りごとを見るたびに、一巡する。",
+      "caption": "五つの手順で、何が次へ渡り、何を脇に残すか（印と章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_practice_marks.py（正本 md の印と章から作る）",
+      "updated": "2026-12-27",
+      "stale_when": "印・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "困りごとからパターンを探すときの図"
+    },
+    {
       "id": "asis-tobe-loops-definition",
       "page": "asis-tobe-loops",
       "anchor": "READER-asis-tobe-loops.md の巻末「このページについて」の畳み",

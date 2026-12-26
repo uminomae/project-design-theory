@@ -14,7 +14,9 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO / "scripts"))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from page_marks import meta, page_is_en  # noqa: E402
+from unlinked_pages import UNLINKED  # noqa: E402
 
 # 型の並びと元の型（DESIGN-page-kinds.md §6）。ここに無い型の印があれば止める
 TYPES = (
@@ -107,6 +109,12 @@ def link(rel):
     return os.path.relpath(rel, HERE)
 
 
+def page_cell(nm, rel):
+    if Path(rel).stem in UNLINKED:  # 表には名だけを書く
+        return f"<code>{html.escape(nm)}</code>"
+    return f'<a href="{link(rel)}">{html.escape(nm)}</a>'
+
+
 def count_table(ps):
     n = {t: 0 for t, _ in TYPES}
     for _, t, _ in ps:
@@ -127,7 +135,7 @@ def all_table(ps):
         if not rows:
             continue
         body = "".join(
-            f'<tr><td><a href="{link(rel)}">{html.escape(nm)}</a></td><td>{html.escape(note)}</td></tr>'
+            f'<tr><td>{page_cell(nm, rel)}</td><td>{html.escape(note)}</td></tr>'
             for nm, rel, note in rows
         )
         out.append(

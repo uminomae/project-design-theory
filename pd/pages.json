@@ -2441,6 +2441,20 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/creation-framework-patterns.html",
+   "path": "pd/reader/creation-framework-patterns.html",
+   "title": "創造の現状分析フレームワークの使い方：情報のデザインパターン | Project Design",
+   "lang": "ja",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdPractice",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [],
+   "calls": []
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/creation-framework-use-en.html",
    "path": "pd/reader/creation-framework-use-en.html",
    "title": "How to Use the Current State Analysis Framework for Creation: Seeing What Is Happening Now, and Where, in Three Steps | Project Design",
