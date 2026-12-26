@@ -6928,6 +6928,7 @@
     "https://uminomae.github.io/project-design-theory/reader/wef-2027-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html",
+    "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html",
     "https://uminomae.github.io/project-design-theory/reader/witness-and-code.html",
     "https://uminomae.github.io/project-design-theory/reader/witness.html"
    ]
@@ -10867,7 +10868,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.001",
+   "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html"
