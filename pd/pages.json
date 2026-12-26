@@ -2010,12 +2010,12 @@
    "path": "pd/reader/compassion.html",
    "title": "慈悲とは | Project Design",
    "lang": "ja",
-   "knowledgeType": "own-lib",
+   "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.011",
+   "version": "1.012",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html"
@@ -2025,7 +2025,10 @@
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/love-history.html",
-    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html"
+    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-acceptance.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-other-boundary.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-realization.html"
    ]
   },
   {
@@ -3199,7 +3202,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.075",
+   "version": "1.076",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -3290,7 +3293,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.069",
+   "version": "1.070",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -3308,6 +3311,7 @@
     "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
+    "https://uminomae.github.io/project-design-theory/reader/compassion.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-contagion.html",
@@ -3596,7 +3600,7 @@
    "authorship": "claude-request",
    "ditaType": "glossgroup",
    "status": "draft",
-   "version": "1.060",
+   "version": "1.061",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -6189,7 +6193,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdSurvey",
    "status": "draft",
-   "version": "1.060",
+   "version": "1.061",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs-en.html",
@@ -6197,6 +6201,7 @@
     "https://uminomae.github.io/project-design-theory/reader/shelf-love.html"
    ],
    "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/compassion.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-love.html",
     "https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html",
     "https://uminomae.github.io/project-design-theory/reader/trust.html",

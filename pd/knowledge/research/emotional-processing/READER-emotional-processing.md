@@ -338,7 +338,7 @@ pjdhiro が湧いた感情を実際にどう受け止めているかは、事例
 
 <details class="ps-sub" id="処理しきれないもの" open><summary>出力と、処理しきれないもの</summary>
 
-処理した感情は、外へ出ていきます。pjdhiro は、その出力を、解釈と慈悲の二つの語で書いています。二つの語の中身は「[解釈とは](interpretation.html)」と「[慈悲とは](compassion.html)」に置きますが、どちらも 🚧 工事中です。
+処理した感情は、外へ出ていきます。pjdhiro は、その出力を、解釈と慈悲の二つの語で書いています。二つの語の中身は「[解釈とは](interpretation.html)」（🚧 工事中）と「[慈悲とは](compassion.html)」にあります。
 
 <!--UML:part 解釈 | 出力の段-->
 <!--UML:part 慈悲 | 出力の段-->

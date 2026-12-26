@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="uml-system" viewBox="0 0 1622 4699" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="20" y="40.0" font-size="28" font-weight="bold" fill="#0f172a">「進め方のデザイン」から、サイト全体へのつながりの地図</text>
-<text x="20" y="74.0" font-size="17" fill="#334155">このサイトの読み物 251 枚のうち、このページからリンクをたどって、249 枚に届く。つながりは全部で 1973 組あり、線はいちばん近い道だけを描いている。UML の図ではない。</text>
+<text x="20" y="74.0" font-size="17" fill="#334155">このサイトの読み物 251 枚のうち、このページからリンクをたどって、249 枚に届く。つながりは全部で 1976 組あり、線はいちばん近い道だけを描いている。UML の図ではない。</text>
 <rect x="20" y="96" width="18" height="14" rx="3" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
 <text x="44" y="108.0" font-size="14" fill="#334155">標準ライブラリ</text>
 <rect x="166.0" y="96" width="18" height="14" rx="3" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
@@ -1034,7 +1034,7 @@
 <text class="uml-link__name" x="687" y="3644.7" font-size="13" fill="#0f172a">メタデザインとは</text>
 </a>
 <a class="uml-link" href="compassion.html" aria-label="「慈悲とは」のページへ"><title>「慈悲とは」のページへ</title>
-<rect x="1340" y="3652.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.1"/>
+<rect x="1340" y="3652.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
 <text class="uml-link__name" x="1347" y="3665.7" font-size="13" fill="#0f172a">慈悲とは</text>
 </a>
 <a class="uml-link" href="emotional-contagion.html" aria-label="「情動伝染とは」のページへ"><title>「情動伝染とは」のページへ</title>
@@ -1057,7 +1057,7 @@
 <rect x="1340" y="3757.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
 <text class="uml-link__name" x="1347" y="3770.7" font-size="13" fill="#0f172a">記号情報処理とは</text>
 </a>
-<path d="M1272,3713.5 C1306,3713.5 1306,3661.0 1340,3661.0" fill="none" stroke="#b45309" stroke-width="1.5"/>
+<path d="M1272,3713.5 C1306,3713.5 1306,3661.0 1340,3661.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
 <path d="M1272,3713.5 C1306,3713.5 1306,3682.0 1340,3682.0" fill="none" stroke="#b45309" stroke-width="1.5"/>
 <path d="M1272,3713.5 C1306,3713.5 1306,3703.0 1340,3703.0" fill="none" stroke="#7c3aed" stroke-width="1.5"/>
 <path d="M1272,3713.5 C1306,3713.5 1306,3724.0 1340,3724.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
