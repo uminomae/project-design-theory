@@ -2395,6 +2395,34 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/creation-framework-en.html",
+   "path": "pd/reader/creation-framework-en.html",
+   "title": "Current State Analysis Framework for Creation: Seeing What Is Taking Shape in Five Words | Project Design",
+   "lang": "en",
+   "knowledgeType": "own-lib",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdTerm",
+   "status": "beta",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/cs/reader/five-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/conflict.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
+    "https://uminomae.github.io/project-design-theory/reader/creative-thinking-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/heart-sutra.html",
+    "https://uminomae.github.io/project-design-theory/reader/julia-potential.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-creation-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ninja-mind.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
    "path": "pd/reader/creation-framework-use.html",
    "title": "創造の現状分析フレームワーク（やり方） — 物事のいまどこで何が起きているかを、三つの手順で見る | プロジェクトデザイン",
@@ -2425,7 +2453,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "beta",
-   "version": "1.037",
+   "version": "1.038",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",

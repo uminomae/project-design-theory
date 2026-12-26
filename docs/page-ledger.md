@@ -36,7 +36,7 @@
 | `asis-tobe-loops.html` | プロジェクトデザインフローの作り方 — デザインの方法を、どう作り、いつ見直すか | 1.029 | 1.027 | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.029（+1） |
 | `business-words.html` | Love駆動開発：事業の言葉は、どこで誤解されるか | 1.043 | 1.042 | 随時更新中（ベータ版） | ○ | 1.039・12-25（+4） | - | - | 12-16・1.010（+33） |
 | `creation-framework-use.html` | 創造の現状分析フレームワーク（やり方） — 物事のいまどこで何が起きているかを、三つの手順で見る | 1.029 | = | 随時更新中（ベータ版） | ○ | 1.026・12-25（+3） | - | - | 12-22・1.010（+20） |
-| `creation-framework.html` | 創造の現状分析フレームワークとは — 物事が生まれる動きを、五つの語で見る枠 | 1.037 | = | 随時更新中（ベータ版） | ○ | 1.033・12-25（+4） | - | - | 12-22・1.006（+32） |
+| `creation-framework.html` | 創造の現状分析フレームワークとは — 物事が生まれる動きを、五つの語で見る枠 | 1.038 | 1.037 | 随時更新中（ベータ版） | ○ | 1.033・12-25（+5） | - | - | 12-22・1.006（+33） |
 | `decision-guide.html` | 意思決定のやり方 — 決める前から決めたあとまでの、六つの動き | 1.006 | 1.004 | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.006（+1） |
 | `ldd-concept.html` | Love駆動開発の定義 — 何を駆動源と見て、何を指す名前か | 1.030 | 1.029 | 随時更新中（ベータ版） | ○ | 1.026・12-25（+4） | - | - | 12-21・1.002（+29） |
 | `ldd-creation.html` | Love駆動開発：創造は、どんな形をしているのか | 1.031 | = | 随時更新中（ベータ版） | ○ | 1.027・12-25（+4） | - | - | 12-16・1.008（+23） |
@@ -321,6 +321,7 @@
 | ページ | 題 | main | 状態 | 検索 | SEO |
 |---|---|---|---|---|---|
 | `business-words-en.html` | Love-Driven Development: Where are the words of business misunderstood? | = | Updated over time (beta) | ○ | 12-16 |
+| `creation-framework-en.html` | Current State Analysis Framework for Creation: Seeing What Is Taking Shape in Five Words | - | Updated over time (beta) | ○ | - |
 | `creative-thinking-en.html` | What Is Creative Thinking? | = | Updated over time (beta) | ○ | 12-14 |
 | `gravity-love-en.html` | Isn't love like gravity? — A center that does not move, where nothing is, that cannot be seen from itself, and yet turns everything | = | Under construction | × | - |
 | `influences-psychology-en.html` | Psychology That Influenced pjdhiro | = | Under construction | × | - |

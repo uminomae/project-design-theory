@@ -1076,7 +1076,23 @@
      "label": "今の答え",
      "text": "pjdhiro は、場・波・縁・渦・束という五つの語を、物事を見るために使っています。目の前の物事を五つの語で見て、いま揺らぎが立っているのか、ぶつかり合っているのか、まとまりかけているのかを捉えます。 五つの語の中身は、「創造とは」が置く創造の五段階と同じです。「創造とは」には、創造には段階がある、という仮説と、その検証があります。このページでは、同じ五つの語を、現場で物事を見るために使います。使い方は二つですが、語は同じです。 このフレームワークは、プロジェクトデザインのフローの作業のうち、「現状を分析する」で使います。現状の分析は、実行してフィードバックを受けるたびにやり直すので、このフレームワークもそのたびに使います。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Current State Analysis Framework for Creation",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Suppose that in a meeting two proposals collide: one adds people to go faster, the other narrows the scope of what is made. When things come into being in this way, what words help us see where the movement is now, and what is happening there?"
+     },
+     {
+      "label": "Current answer",
+      "text": "pjdhiro uses five words, field, wave, edge, vortex and bundle, to look at things. With these five words, you look at what is in front of you and grasp whether a fluctuation is rising now, whether things are colliding, or whether they are starting to come together. The content of the five words is the same as the five stages of creation set out in “What Is Creation”. “What Is Creation” holds the hypothesis that creation has stages, and the testing of it. This page uses the same five words to look at things on the ground. There are two uses, but the words are the same. In the flow of project design (in Japanese), this framework is used in the step “Analyze the current state”. The current state is analyzed again each time you act and receive feedback, so this framework is used again each time too."
+     },
+     {
+      "text": "Where to use it. In an As-Is/To-Be analysis, this framework is used on the As-Is side. SWOT sorts strengths, weaknesses, opportunities and threats, and a gap analysis compares the current state with a desired one. This framework looks at where a movement is now: still calm, starting to differ, colliding, coming together, or settling into a form that lasts. More than one of these can be going on at once. In work meant to create new value, such as starting a business, it may help you see what is taking shape now. It does not measure value."
+     }
+    ]
+   }
   },
   "reader/creative-thinking.html": {
    "title": "創造的思考とは",
@@ -3894,7 +3910,7 @@
     },
     {
      "label": "今の答え",
-     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 310 枚のうち 308 枚）。そのページだけの部品を持つのは 33 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
+     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 311 枚のうち 309 枚）。そのページだけの部品を持つのは 33 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
     }
    ]
   },
@@ -4001,7 +4017,7 @@
     },
     {
      "label": "今の答え",
-     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。ページをまたぐ論の流れは、一枚の活動図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 310 枚のうち 305 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、図に使う «区別»・«つながり»・«読み» と、記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
+     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。ページをまたぐ論の流れは、一枚の活動図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 311 枚のうち 306 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、図に使う «区別»・«つながり»・«読み» と、記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
     }
    ]
   },

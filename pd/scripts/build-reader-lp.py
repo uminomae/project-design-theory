@@ -1939,6 +1939,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 創造の現状分析フレームワークとはの英語版（2026-12-26・Claude の訳・検索に出す）
+        ROOT / "knowledge/research/creation-framework/READER-creation-framework-en.md",
+        ROOT / "scripts/reader-creation-framework-en-template.html",
+        ROOT / "reader/creation-framework-en.html",
+        "flow",
+    ),
+    (
         # 創造の現状分析フレームワーク（やり方）（工事中）。スケールを決め、五つの語に当て、気づきを置く
         # やり方のページ（proc）。枠の定義は creation-framework.html（2026-12-21）
         ROOT / "knowledge/research/creation-framework-use/READER-creation-framework-use.md",

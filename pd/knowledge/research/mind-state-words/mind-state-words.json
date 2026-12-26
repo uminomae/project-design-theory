@@ -1193,7 +1193,8 @@
       "source": "cg2013",
       "page": "34",
       "heading": null,
-      "label": "はっきりした指示を好む"
+      "label": "はっきりした指示を好む",
+      "label_en": "Clear instructions preferred"
     },
     {
       "id": "conf-uncert",
@@ -1220,7 +1221,8 @@
       "source": "cg2013",
       "page": "38",
       "heading": null,
-      "label": "手順を磨き、効率を上げる"
+      "label": "手順を磨き、効率を上げる",
+      "label_en": "Refining procedures, raising efficiency"
     },
     {
       "id": "ach-control",
@@ -1229,7 +1231,8 @@
       "source": "cg2013",
       "page": "48",
       "heading": null,
-      "label": "統制できる度合いを高く見る"
+      "label": "統制できる度合いを高く見る",
+      "label_en": "A high estimate of what can be controlled"
     },
     {
       "id": "ach-oth-6",
@@ -1283,7 +1286,8 @@
       "source": "cg2013",
       "page": "64",
       "heading": null,
-      "label": "統制できることの限界"
+      "label": "統制できることの限界",
+      "label_en": "The limits of what can be controlled"
     },
     {
       "id": "st-paradox",
@@ -1679,7 +1683,8 @@
       "source": "cg2013",
       "page": "50",
       "heading": null,
-      "label": "知識と測定と予測で統制する"
+      "label": "知識と測定と予測で統制する",
+      "label_en": "Control through knowledge, measurement and prediction"
     },
     {
       "id": "pl-problem",
@@ -1688,7 +1693,8 @@
       "source": "cg2013",
       "page": "56",
       "heading": null,
-      "label": "何を問題とするかを見定める"
+      "label": "何を問題とするかを見定める",
+      "label_en": "Finding out what the problem is"
     },
     {
       "id": "pl-idealist",
@@ -1787,7 +1793,8 @@
       "source": "cg2013",
       "page": "77–78",
       "heading": null,
-      "label": "全体を包む地図を作る"
+      "label": "全体を包む地図を作る",
+      "label_en": "Making maps that take in the whole"
     },
     {
       "id": "ca-sowhat",
@@ -1814,7 +1821,8 @@
       "source": "cg2013",
       "page": "83",
       "heading": null,
-      "label": "建てたそばから崩す"
+      "label": "建てたそばから崩す",
+      "label_en": "Taking apart what was just built"
     },
     {
       "id": "ca-dispensable",
@@ -1877,7 +1885,8 @@
       "source": "cg2013",
       "page": "88",
       "heading": null,
-      "label": "源に区別は無い"
+      "label": "源に区別は無い",
+      "label_en": "No distinctions at the source"
     },
     {
       "id": "un-lifework",
@@ -5115,6 +5124,100 @@
       "word": "creation-framework",
       "stage": "unitive",
       "text": "この枠の五つの語は、人と通じ合うために要る名として受け取られるのかもしれない。名を付ける前の所には、分けるものが無いとも見ているのかもしれない",
+      "basis": {
+        "items": [
+          "un-names"
+        ]
+      }
+    },
+    {
+      "id": "creation-framework-en-self-protective",
+      "word": "creation-framework-en",
+      "stage": "self-protective",
+      "text": "This framework may be received as one of the rules to pick up when using it brings a gain, or when not using it would bring trouble",
+      "basis": {
+        "items": [
+          "sp-rules"
+        ]
+      }
+    },
+    {
+      "id": "creation-framework-en-conformist",
+      "word": "creation-framework-en",
+      "stage": "conformist",
+      "text": "This framework may be received as a set of rules for correctly fitting things into one of the five. The person may want to be told clearly which stage applies",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-instr"
+        ]
+      }
+    },
+    {
+      "id": "creation-framework-en-expert",
+      "word": "creation-framework-en",
+      "stage": "expert",
+      "text": "This framework may be received as a procedure of analysis, whose way of applying the words is to be properly set and refined. If the person already has their own way of analyzing, a framework that does not match it may look like an incorrect way",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-eff"
+        ]
+      }
+    },
+    {
+      "id": "creation-framework-en-achiever",
+      "word": "creation-framework-en",
+      "stage": "achiever",
+      "text": "This framework may be received as a tool for measuring the present stage, predicting the next one, and moving the result in the desired direction",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-control"
+        ]
+      }
+    },
+    {
+      "id": "creation-framework-en-pluralist",
+      "word": "creation-framework-en",
+      "stage": "pluralist",
+      "text": "This framework may be received as one of many ways of seeing, none of which can be called more certain than the others. Before applying it, the person may ask again what is being seen as the problem in the first place",
+      "basis": {
+        "items": [
+          "pl-rules",
+          "pl-problem"
+        ]
+      }
+    },
+    {
+      "id": "creation-framework-en-strategist",
+      "word": "creation-framework-en",
+      "stage": "strategist",
+      "text": "This framework may be received as a way of seeing to be used while comparing it with other frameworks and making out where it fits and where it does not. That seeing the present does not mean being able to steer what comes next may also be expected from the start",
+      "basis": {
+        "items": [
+          "st-rules",
+          "st-limits"
+        ]
+      }
+    },
+    {
+      "id": "creation-framework-en-construct-aware",
+      "word": "creation-framework-en",
+      "stage": "construct-aware",
+      "text": "To people of the construct-aware form, it may be received as one of the maps used to see the whole of things, known to be made by people. To people of the ego-aware form, it may be received as something to be taken apart as soon as it is applied",
+      "basis": {
+        "items": [
+          "ca-maps",
+          "ca-dismantle"
+        ]
+      }
+    },
+    {
+      "id": "creation-framework-en-unitive",
+      "word": "creation-framework-en",
+      "stage": "unitive",
+      "text": "The five words of this framework may be received as names needed for communicating with people. The person may also see that, before names are given, there is nothing to divide",
       "basis": {
         "items": [
           "un-names"
@@ -9108,6 +9211,57 @@
         {
           "stage": "unitive",
           "reading": "creation-framework-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "creation-framework-en",
+      "page": "creation-framework-en",
+      "lang": "en",
+      "term": "current state analysis framework for creation",
+      "title": "“Current state analysis framework for creation”: how it might be received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How this framework might be received (inference)"
+      },
+      "notes": [
+        "The basis column is chosen from the statements in Cook-Greuter (2013) for each stage, those on rules and rightness and on control and uncertainty. The inference column is Claude's inference, from the basis in the same row, of what a frame for looking at things might be received as when it is handed over by someone else. The author did not write about how frameworks are received. Within one stage, too, there can be several ways of receiving it. There is no row for the Impulsive stage, because no statement could be chosen that connects to receiving a framework. She writes that the descriptions of the last two stages (Construct-aware and Unitive) are more tentative than those up to Strategist, because few people score there and the descriptions rest on sentence completion tests (p.74).",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>What are developmental stages?</a>”, in Japanese). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "creation-framework-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "creation-framework-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "creation-framework-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "creation-framework-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "creation-framework-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "creation-framework-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "creation-framework-en-construct-aware",
+          "label": "Construct-aware / Ego-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "creation-framework-en-unitive"
         }
       ],
       "kind": "test"

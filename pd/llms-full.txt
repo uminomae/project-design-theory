@@ -367,6 +367,11 @@ URL: https://uminomae.github.io/project-design-theory/reader/psyche-effectuation
 
 A guide (a map of pages) that asks what fine-grained knowledge runs short when one actually tries to act along effectuation (Sarasvathy's account, written from the outside, of how expert entrepreneurs decide). For each of the five principles it breaks down the questions one would face, gives the general knowledge briefly (with the kind of professional to ask), and points to the pages of this site that give a method or an explanation; it also covers the motives the principles leave outside, and when to move to predicting and planning; where the site has nothing yet, it says under construction. Claims about the original papers are checked against their pages, and where the papers are said not to cover something, this is limited to the passages read. The site's pages are thickest on the decider's inside (what moves one, how much of the mind one can afford to lose, the other person's mind, the mind when surprised). pjdhiro's views are marked as such. Not a correct procedure for success; Japanese only.
 
+#### Current State Analysis Framework for Creation: Seeing What Is Taking Shape in Five Words
+URL: https://uminomae.github.io/project-design-theory/reader/creation-framework-en.html
+
+The English edition of 「創造の現状分析フレームワークとは」. A framework for current state (as-is) analysis that looks at what is in front of you with five words — field, wave, edge, vortex and bundle — to see what is happening now, and where. It puts into words a feeling, "like a vortex between the waves", that pjdhiro has used for 25 years. Defines the five words and the points to check when applying them, the nesting of scales, nine analogies applied by Claude (from fertilization to the midpoint of a team), how the framework might be received by stage of development, and cautions for use. In English only, the overview adds where to use it: the As-Is side of an As-Is/To-Be analysis, next to SWOT and gap analysis. It does not measure value and does not predict what comes next. Status: updated over time (beta). Written and translated by Claude. Japanese original: https://uminomae.github.io/project-design-theory/reader/creation-framework.html — 「創造の現状分析フレームワークとは」.
+
 #### What Is Creative Thinking?
 URL: https://uminomae.github.io/project-design-theory/reader/creative-thinking-en.html
 
