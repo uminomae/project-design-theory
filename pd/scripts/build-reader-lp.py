@@ -1954,6 +1954,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 創造の現状分析フレームワーク（やり方）の英語版（工事中・2026-12-26・Claude の訳）
+        ROOT / "knowledge/research/creation-framework-use/READER-creation-framework-use-en.md",
+        ROOT / "scripts/reader-creation-framework-use-en-template.html",
+        ROOT / "reader/creation-framework-use-en.html",
+        "flow",
+    ),
+    (
         # 洞察とは（工事中）。洞察という語を定義する標準ライブラリの概念ページ。これまでの言われ方を原典で並べ、
         # このサイトの使い方（言葉にし得ない所を指し示すやり方）を仮の定義として置く（#271・2026-12-18）
         ROOT / "knowledge/research/insight/READER-insight.md",

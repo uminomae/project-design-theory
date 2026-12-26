@@ -14,11 +14,11 @@ date: 2026-12-26
 <p>Outline: The page starts with the definition and the five words, goes through analogies from different fields, and ends with how the framework might be received and the cautions for use.</p>
 </div>
 
-If you were looking for how to use the framework on something in front of you, there is a separate how-to page (in Japanese).
+If you were looking for how to use the framework on something in front of you, there is a separate how-to page.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="creation-framework-use.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Current State Analysis Framework for Creation: how to use it (in Japanese)</span><span class="reader-linkcard__sub">Set the scale, map what you see to the five words, and set down the insight. Three steps, with an example of two proposals colliding in a meeting.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/creation-framework-use.html</span></span>
+<a class="reader-linkcard glow-link" href="creation-framework-use-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">How to Use the Current State Analysis Framework for Creation</span><span class="reader-linkcard__sub">Set the scale, map what you see to the five words, and set down the insight. Three steps, with an example of two proposals colliding in a meeting.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/creation-framework-use-en.html</span></span>
 </a>
 </div>
 
@@ -165,7 +165,7 @@ One analogy leaves the edge empty. In quantum field theory, Claude looked for a 
 
 </details>
 
-An example that follows the steps is on the how-to page, “[Current State Analysis Framework for Creation: how to use it](creation-framework-use.html#cfu-walk)” (in Japanese).
+An example that follows the steps is on the how-to page, “[How to Use the Current State Analysis Framework for Creation](creation-framework-use-en.html#cfu-walk)”.
 
 ### <span class="toc-sec"></span><a id="cf-fertilization"></a>1. Fertilization: a sperm and an egg meet and fuse
 
@@ -422,7 +422,7 @@ In the five stages, a fluctuation is where a wave rises in the field. (The defin
 - [People Side of Current State Analysis](psyche-asis-en.html): applies the edge stage to the part of a relationship between two people that involves intimacy or closeness
 - [Love-Driven Development](ldd-creation-en.html): describes the shape of development in the five words
 
-How to actually look with the framework is on the how-to page, “[Current State Analysis Framework for Creation: how to use it](creation-framework-use.html)” (in Japanese).
+How to actually look with the framework is on the how-to page, “[How to Use the Current State Analysis Framework for Creation](creation-framework-use-en.html)”.
 
 ## How might it be received, depending on the stage of development?
 
@@ -442,7 +442,7 @@ The next table sets side by side, one row per stage, what the developmental rese
 
 The misreading of the framework as a tool for predicting what will happen next is close to the Achiever row of this table. It cannot be said to happen only to people at that stage.
 
-How the steps might be read when the framework is used, and where they can be used with that reading as it is, are on the how-to page (“[How this method is read, depending on the stage](creation-framework-use.html#cfu-stages)”, in Japanese).
+How the steps might be read when the framework is used, and where they can be used with that reading as it is, are on the how-to page (“[How this method might be read, depending on the reader's stage of development](creation-framework-use-en.html#cfu-stages)”).
 
 <details><summary>Sources</summary>
 

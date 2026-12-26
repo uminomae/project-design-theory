@@ -2410,7 +2410,7 @@
     "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/cs/reader/five-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/conflict.html",
-    "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework-use-en.html",
     "https://uminomae.github.io/project-design-theory/reader/creative-thinking-en.html",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
@@ -2423,6 +2423,24 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/creation-framework-use-en.html",
+   "path": "pd/reader/creation-framework-use-en.html",
+   "title": "How to Use the Current State Analysis Framework for Creation: Seeing What Is Happening Now, and Where, in Three Steps | Project Design",
+   "lang": "en",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
    "path": "pd/reader/creation-framework-use.html",
    "title": "創造の現状分析フレームワーク（やり方） — 物事のいまどこで何が起きているかを、三つの手順で見る | プロジェクトデザイン",
@@ -2432,7 +2450,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.029",
+   "version": "1.030",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-situation-analysis.html"

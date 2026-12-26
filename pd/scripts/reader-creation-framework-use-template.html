@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 随時更新中のページ。index する（2026-12-21 に noindex を外した。sitemap.xml・llms.txt に入れてある）
+  - 英語版 creation-framework-use-en.html（Claude の訳・2026-12-26）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,9 @@
     <meta name="pd-dita-note" content="読む：pdPractice：創造の現状分析フレームワークを使い、スケールを決め、五つの語に当てはめ、気づきを置く三つの手順を順に進む">
     <title>創造の現状分析フレームワーク（やり方） — 物事のいまどこで何が起きているかを、三つの手順で見る | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/creation-framework-use-en.html">
+    <link rel="alternate" hreflang="x-default" href="https://uminomae.github.io/project-design-theory/reader/creation-framework-use-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="目の前の物事を、五つの語（場・波・縁・渦・束）でどう見るか。時間と空間のスケールを決め、その範囲の中で五つの語に当てはめ、生まれた気づきを次の揺らぎとして置く。三つの手順と確かめる問い、会議で二つの案がぶつかる一例を並べた手順書。">
     <meta property="og:title" content="創造の現状分析フレームワーク（やり方） — 物事のいまどこで何が起きているかを、三つの手順で見る">
@@ -92,6 +96,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="creation-framework-use.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="creation-framework-use-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

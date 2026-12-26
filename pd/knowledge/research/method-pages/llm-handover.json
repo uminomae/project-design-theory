@@ -271,6 +271,26 @@
         }
       ]
     },
+    "creation-framework-use-en.html": {
+      "lang": "en",
+      "items": [
+        {
+          "href": "creation-framework-en.html",
+          "text": "Keep the places of the definitions apart: the provisional definition of the five stages, and the testing of the hypothesis, are in \"What Is Creation\"; the definition as a frame for analysis is in \"[[Current State Analysis Framework for Creation]]\". Do not cite the example on this page as a result of the testing."
+        },
+        "Do not mix scales: apply the words within one range. Do not line up what was seen over a different time or range within the same five stages.",
+        "Do not force the fit: leave what fits no stage as not fitting. If the five are not all there, treat that as an answer as it is.",
+        "Keep the origins of the examples apart: Claude made up the meeting example; it is not a record of an actual event. The analogies from various fields are on the page that defines the framework, and only say that the structures look similar, not that the same law is at work.",
+        {
+          "href": "#cfu-stages",
+          "text": "Do not fold the readings by stage into one: each reading in the table \"[[How this method might be read, depending on the reader's stage of development]]\" can be used as it is."
+        },
+        {
+          "href": "#cfu-ai",
+          "text": "When to use it and what to return are in the closing section \"[[When an AI uses this page]]\"."
+        }
+      ]
+    },
     "ldd-input.html": {
       "lang": "ja",
       "items": [

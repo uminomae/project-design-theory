@@ -1059,7 +1059,20 @@
      "label": "今の答え",
      "text": "五つの段は、さまざまなスケールで入れ子になって起きる、と pjdhiro は見ています。一つの物事の中にも、もっと短い時間や狭い範囲の五つの段があります。そこで、時間と空間のどのスケールで見るかを先に決めます。その範囲の中で、物事を五つの語の定義に当てはめます。違うスケールで見えたものは混ぜずに、別の範囲として扱います。生まれた気づきは、次の問いとして書き留めます。その問いが、次の揺らぎ（場に波が立つ所）になります。 枠そのものの定義は「創造の現状分析フレームワークとは」にあります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "How to Use the Current State Analysis Framework for Creation",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "How can you look at what is in front of you with five words, field, wave, edge, vortex and bundle, so that you see what is happening now, and where?"
+     },
+     {
+      "label": "Current answer",
+      "text": "pjdhiro sees the five stages as nested: they happen at various scales, one inside another. Within one thing, too, there are five stages over a shorter time or in a narrower range. So you first set the scale of time and space at which you look. Within that range, you map what you see to the definitions of the five words. What is seen at a different scale is not mixed in, but treated as a separate range. You take the insight that arises, and write it down as the next question. That question becomes the next fluctuation (where a wave rises in the field). The definition of the framework itself, and where it is used in an As-Is/To-Be analysis, are on the page “Current State Analysis Framework for Creation”."
+     }
+    ]
+   }
   },
   "reader/creation-framework.html": {
    "title": "創造の現状分析フレームワークとは",
@@ -3910,7 +3923,7 @@
     },
     {
      "label": "今の答え",
-     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 311 枚のうち 309 枚）。そのページだけの部品を持つのは 33 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
+     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 312 枚のうち 310 枚）。そのページだけの部品を持つのは 33 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
     }
    ]
   },
@@ -4017,7 +4030,7 @@
     },
     {
      "label": "今の答え",
-     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。ページをまたぐ論の流れは、一枚の活動図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 311 枚のうち 306 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、図に使う «区別»・«つながり»・«読み» と、記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
+     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。ページをまたぐ論の流れは、一枚の活動図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 312 枚のうち 307 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、図に使う «区別»・«つながり»・«読み» と、記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
     }
    ]
   },
