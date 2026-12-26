@@ -7,7 +7,7 @@ date: 2026-12-26
 # Current State Analysis Framework for Creation
 
 <div class="reader-lead glow-card" id="cf-gist"><span class="reader-lead__label">In short</span>
-<p>The current state analysis framework for creation is a way of looking at the current state: with five words, it sees what is happening now, and where. It is an attempt to put into words a feeling, “like a vortex between the waves”, that pjdhiro, the author of this site, has used for 25 years. It is also a framework for <a href="creative-thinking-en.html">creative thinking</a>. It is one case of pjdhiro's practice, and is not limited to creative work.</p> <!--出どころ:発言 2026-12-21-->
+<p>The current state analysis framework for creation is a way of looking at the current state: with five words, you look at what is happening now, and where. It is an attempt to put into words a feeling, “like a vortex between the waves”, that pjdhiro, the author of this site, has used for 25 years. It is also a framework for <a href="creative-thinking-en.html">creative thinking</a>. It is one case of pjdhiro's practice, and is not limited to creative work.</p> <!--出どころ:発言 2026-12-21-->
 <p>On this page, Claude sums up the framework of thinking that pjdhiro uses to look at things, checking it against the records of “What Is Creation”, and explains it as the current state analysis framework for creation.</p>
 <p>Question: What words help us look at the movement by which things come into being?</p>
 <p>Answer for now: Look at what is in front of you with five words, field, wave, edge, vortex and bundle, and grasp what is happening now.</p>
@@ -141,7 +141,7 @@ Part 1 looked at the five words and at points that are easy to misread. Part 2 l
 
 One analogy leaves the edge empty. In quantum field theory, Claude looked for a place where two opposites face each other, and has not found one yet. What Claude sees as similar is that one particle appears out of the vibration of a field.
 
-“Where it does not come together”, added to an analogy, describes a case that ends without forming a whole. Not every analogy has one.
+“Where it does not come together”, added to an analogy, describes a case that ends without forming a whole, or in which the whole is not counted or not seen as one. Not every analogy has one.
 
 <div class="tablefit cols-3 ks-stack">
 
@@ -197,7 +197,7 @@ Original sources: [Inoue et al. (2005)](https://doi.org/10.1038/nature03362), [B
 <details><summary>Seen in the five words — field, wave, edge, vortex, bundle</summary>
 
 - Field: 「是諸法空相」. All things are, in their way of being, empty.
-- Wave: the five aggregates (五蘊) of 「照見五蘊皆空」. Body and mind are seen as divided into form, sensation, perception, volition and consciousness. The sutra names pairs, birth and death, stained and pure, increase and decrease, in 「不生不滅、不垢不淨、不增不減」, and negates every one of them. Claude sees a wave in this way of naming pairs.
+- Wave: the five aggregates (五蘊) of 「照見五蘊皆空」. Body and mind are seen as divided into form, sensation, perception, volition and consciousness. The sutra names pairs, arising and ceasing, stained and pure, increasing and decreasing, in 「不生不滅、不垢不淨、不增不減」, and negates every one of them. Claude sees a wave in this way of naming pairs.
 - Edge: 「色不異空、空不異色」. Form and emptiness, two different things, meet as they are said not to differ from each other.
 - Vortex: 「色即是空、空即是色」 (form is emptiness, emptiness is form). The two remain distinguishable, yet are spoken of as if they were one.
 - Bundle: from 「心無罣礙」 to the mantra. The sutra speaks of a mind without hindrance, and at the end gives the mantra. That wisdom remains as a way of being without hindrance is Claude's reading.
@@ -213,7 +213,7 @@ Original source: 『般若波羅蜜多心經』, translated into Chinese by Xuan
 <figure class="glow-card reader-figure" data-zoom data-zoom-title="Kobayashi Eitaku, Izanagi and Izanami (c. 1885)"><img src="../assets/img/kobayashi-izanagi-izanami.jpg" alt="Two deities standing on clouds. The male deity lowers a long spear into the sea below, and the female deity watches beside him. Below is a sea with waves" width="592" height="1307" loading="lazy" style="max-width:min(100%,280px);height:auto;display:block;margin:0 auto"><figcaption>Kobayashi Eitaku, <i>Izanagi and Izanami</i> (c. 1885). They lower the spear from the Floating Bridge of Heaven and stir the brine (<a href="https://commons.wikimedia.org/wiki/File:Kobayashi_Izanami_and_Izanagi.jpg">Wikimedia Commons</a>, public domain).</figcaption></figure>
 
 - Range looked at: heaven and earth, and the land born there. It is a story of the age of the gods.
-- Where it does not come together: the first time they go around, the female deity speaks first. The two unite and bear children, but the leech-child (水蛭子) is set adrift in a reed boat, and Awashima (淡嶋), born next, is not counted among their children either. The two ask the heavenly deities, who consult a divination, and then go around again.
+- Where it does not come together: the first time they go around, the female deity speaks first. The two unite and bear children, but the leech-child (水蛭子) is set adrift in a reed boat, and Awashima (淡嶋), born next, is not counted among their children either. The heavenly deities, asked by the two, perform a divination and tell them to say it again, and the two go around the pillar once more.
 
 <details><summary>Seen in the five words — field, wave, edge, vortex, bundle</summary>
 
@@ -248,7 +248,7 @@ In the original, 「互為其根」 comes just before 「分陰分陽」. Betwee
 
 **In theories of thought: Janusian thinking**
 
-The psychiatrist Rothenberg gave the name “Janusian thinking” to the capacity to conceive and use two or more opposite ideas, concepts or images at the same time, and discussed how it works in the creative process. Among Eastern examples he names yin and yang. He also cautions, however, that the existence of a finished concept is not evidence that it was born from this kind of thinking.
+The psychiatrist Rothenberg gave the name “Janusian thinking” to the capacity to conceive and use two or more opposite ideas, concepts or images at the same time, and discussed how it works in the creative process. Among Eastern examples he names yin and yang. He also cautions, however, that the mere existence of a finished concept does not prove that it was born from this kind of thinking.
 
 Original sources: Zhou Dunyi, *Taijitu shuo* (read in the [text on Wikisource](https://zh.wikisource.org/wiki/太極圖說)); [Rothenberg (1971)](https://doi.org/10.1001/archpsyc.1971.01750090001001) ([copy](http://nrs.harvard.edu/urn-3:HUL.InstRepos:30203400))
 
@@ -304,7 +304,7 @@ Original sources: [David Tong's lecture notes “Quantum Field Theory” (Univer
 
 ### <span class="toc-sec"></span><a id="cf-julia"></a>7. Julia sets: repeating one formula on the plane of complex numbers
 
-<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/-V8HnG9XB2g" title="Video: Folding a Circle into a Julia Set #2 (Karl Sims, YouTube)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Video: “<a href="https://www.youtube.com/watch?v=-V8HnG9XB2g">Folding a Circle into a Julia Set #2</a>” (Karl Sims, YouTube). Folding a circle again and again with the inverse formula <code>z = ±√(z − c)</code> gives the shape of a Julia set. The two answers of the square root, <code>+</code> and <code>−</code>, fold the shape by laying two copies together (<a href="https://www.karlsims.com/julia.html">the author's explanation</a>)</figcaption></figure>
+<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/-V8HnG9XB2g" title="Video: Folding a Circle into a Julia Set #2 (Karl Sims, YouTube)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Video: “<a href="https://www.youtube.com/watch?v=-V8HnG9XB2g">Folding a Circle into a Julia Set #2</a>” (Karl Sims, YouTube). Folding a circle again and again with the inverse formula <code>z = ±√(z − c)</code> gives the shape of a Julia set. The two answers of the square root, <code>+</code> and <code>−</code>, fold the shape by laying two copies together. In this video, <code>c</code> changes at each step; below, one <code>c</code> is kept fixed (<a href="https://www.karlsims.com/julia.html">the author's explanation</a>)</figcaption></figure>
 
 - Range looked at: on the plane of complex numbers, fix one `c`, and repeat squaring the value and adding `c`.
 - Where it does not come together: values that start outside the set of starting points whose values do not fly far away (the filled Julia set) fly far away and do not remain in the shape.
@@ -317,7 +317,7 @@ Original sources: [David Tong's lecture notes “Quantum Field Theory” (Univer
 - Vortex: for some `c`, the values iterated forward from 0 turn as they approach one point.
 - Bundle: going back from one point on the border and gathering all the points that appear, points appear in every part of the border and draw its shape. Starting from a point away from the border, some points may remain that do not approach the border. With `c = −1` and starting from `0`, `0` appears again every two steps back.
 
-The wave and the bundle are repetition in the direction of going back through the values, and the vortex is repetition in the direction of iterating the values forward. It was Claude who put two operations in different directions into one sequence. The formula and the figures can be tried out on “[The entrepreneur's recurrence relation, and Julia sets](julia-potential.html#jp-vortex)” (in Japanese).
+What is similar in the vortex is the way the values turn. Claude has not found which two become one whole here. The wave and the bundle are repetition in the direction of going back through the values, and the vortex is repetition in the direction of iterating the values forward. It was Claude who put two operations in different directions into one sequence. The formula and the figures can be tried out on “[The entrepreneur's recurrence relation, and Julia sets](julia-potential.html#jp-vortex)” (in Japanese).
 
 Original source: [Milnor (1990)](https://arxiv.org/abs/math/9201272) (Theorem 3.9: the points reached by going back from one point on the border appear in every part of the border)
 
@@ -334,9 +334,9 @@ Original source: [Milnor (1990)](https://arxiv.org/abs/math/9201272) (Theorem 3.
 
 - Field: Prigogine explains that, below the critical value, small flows that depart from the average state may arise but are damped and disappear.
 - Wave: once the temperature gradient exceeds a certain value, some fluctuations grow.
-- Edge: buoyancy contends with the viscosity and heat conduction that hold it back (Rayleigh's model). The layer Bénard experimented on was a thin layer with an open upper surface, and its conditions differ from this model. Once the value is exceeded, of the many patterns of disturbance, the one that grows fastest becomes dominant.
+- Edge: buoyancy contends with the viscosity and heat conduction that hold it back (Rayleigh's model). The layer Bénard experimented on was a thin layer with an open upper surface, and its conditions differ from this model. Once the value is exceeded, if the initial disturbances are small enough, the pattern of disturbance that grows fastest becomes dominant.
 - Vortex: the grown fluctuation becomes an order sustained by the exchange of energy with the outside, and the layer divides into cells.
-- Bundle: scattered polygons slowly approach a network of regular hexagons (a tendency reported in Bénard's experiments).
+- Bundle: a network of irregular polygons slowly approaches one of regular hexagons, as long as the conditions are kept uniform and constant (a tendency reported in Bénard's experiments).
 
 This application is copied from the description in “[What shape does creation take?](ldd-creation-en.html#creation-proceeds-through-field-wave-edge-vortex-and-bundle)”.
 
@@ -351,15 +351,15 @@ Original sources: [Prigogine (1977)](https://www.nobelprize.org/uploads/2018/06/
 
 <details><summary>Seen in the five words — field, wave, edge, vortex, bundle</summary>
 
-- Field: the team moves ahead by inertia, within the framework set at the first meeting (the first phase).
-- Wave: the midpoint of the calendar to the deadline arrives. The deadline and demands from outside face the initial framework.
-- Edge: at the midpoint, the teams drop old patterns, re-engage with people outside (in most cases the side that commissioned the work), and adopt new perspectives. In teams that had conflict in the first phase, collaboration rose at the midpoint meeting.
+- Field: the team moves ahead by inertia, on the approach and assumptions set at the first meeting (the first phase).
+- Wave: the midpoint of the calendar to the deadline arrives. The deadline and demands from outside face that initial approach.
+- Edge: at the midpoint, the teams drop old patterns, re-engage with people outside (seven of the eight teams; in most cases with the side that commissioned the work), and adopt new perspectives. In teams that had conflict in the first phase, collaboration rose at the midpoint meeting.
 - Vortex: the teams that finished their task agreed on a new plan at the midpoint meeting.
 - Bundle: with that plan the team enters a second phase of inertia, and moves on to the deadline.
 
-The original rejects the model in which teams pass through a fixed series of stages in order. In every team, the turn came around the midpoint of the calendar. Gersick sees what set it off in the members' awareness of time and deadlines, rather than in how much of the work was done. Some teams had no conflict at the start.
+The first four teams Gersick observed did not fit the model in which teams pass through a fixed series of stages in order. Gersick writes that the study was designed to generate new theory, not to test existing theory. In every team, the turn came around the midpoint of the calendar. Gersick sees what set it off in the members' awareness of time and deadlines, rather than in how much of the work was done. Some teams had no conflict at the start.
 
-Original source: [Gersick (1988)](https://doi.org/10.2307/256496) ([copy](https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Dynamics/Gersick_1988_Time_and_transition.pdf); pp. 9, 10, 16, 18, 27–28)
+Original source: [Gersick (1988)](https://doi.org/10.2307/256496) ([copy](https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Dynamics/Gersick_1988_Time_and_transition.pdf); pp. 9, 10, 12, 16, 18, 27–28)
 
 </details>
 
@@ -456,10 +456,10 @@ Source: [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://
 
 <a id="cf-caution"></a>Here are four things to be careful about when using the framework.
 
-- **Do not read it as a theory**: McGinnis and Ostrom use the word framework separately from theories, which posit causal relations ([McGinnis & Ostrom, 2014](https://doi.org/10.5751/ES-06387-190230)). The framework method in qualitative research recommends having an “other” code, so that data that do not fit are not overlooked ([Gale et al., 2013](https://doi.org/10.1186/1471-2288-13-117)). In this framework too, what does not fit the five words is left as not fitting.
+- **Do not read it as a theory**: McGinnis and Ostrom use the word framework separately from theories, which posit causal relations ([McGinnis & Ostrom, 2014](https://doi.org/10.5751/ES-06387-190230)). The framework method in qualitative research recommends having an “other” code under each category, so that data that do not fit are not overlooked ([Gale et al., 2013](https://doi.org/10.1186/1471-2288-13-117)). In this framework too, what does not fit the five words is left as not fitting.
 - **Choose the name by the purpose**: when the five words are used for the purpose of analysis, call it the current state analysis framework for creation. When speaking of the very shape in which things come into being, call it the structure of creation or the stages of creation.
 - **Do not mix it with the testing of the hypothesis**: the hypothesis that creation has stages is still being tested in “[What Is Creation](../cs/?lang=en)”. This framework is in use for looking at things without waiting for the result of that testing. That it can be used as a frame cannot be read as proof that the hypothesis has been confirmed. <!--出どころ:発言 2026-12-21-->
-- **Do not mistake it for things close to it**: “[People Side of Current State Analysis](psyche-asis-en.html)” is also called a framework for current state analysis, but it uses several existing theories as parts and connects them in a flow. The four stages of [creative thinking](creative-thinking-en.html) ([Wallas, 1926](https://archive.org/details/theartofthought)) look at the span from the birth of one idea to its being verified. The things looked at with the five words are not limited to human thought.
+- **Do not mistake it for things close to it**: “[People Side of Current State Analysis](psyche-asis-en.html)” is also called a framework for current state analysis, but it uses several existing theories as parts and connects them in a flow. The four stages of [creative thinking](creative-thinking-en.html) ([Wallas, 1926](https://archive.org/details/theartofthought)) look at how a person works on one problem, from preparation until an idea comes and is verified. The things looked at with the five words are not limited to human thought.
 
 <!--PART:Appendix-->
 

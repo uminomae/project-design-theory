@@ -1075,7 +1075,7 @@
       "page": "25",
       "heading": null,
       "label": "目先の得か罰を避けるために守る",
-      "label_en": "Rules kept for gain or safety"
+      "label_en": "Rules mostly followed for immediate advantage or to avoid punishment"
     },
     {
       "id": "conf-rules",
@@ -1125,7 +1125,7 @@
       "page": "53",
       "heading": null,
       "label": "どの見方も等しい",
-      "label_en": "All views count the same"
+      "label_en": "All views seem equally valid"
     },
     {
       "id": "pl-distrust",
@@ -5145,7 +5145,7 @@
       "id": "creation-framework-en-conformist",
       "word": "creation-framework-en",
       "stage": "conformist",
-      "text": "This framework may be received as a set of rules for correctly fitting things into one of the five. The person may want to be told clearly which stage applies",
+      "text": "This framework may be received as a set of rules for correctly fitting things into one of the five. The person may want to be told clearly which of the five words applies",
       "basis": {
         "items": [
           "conf-rules",
@@ -5169,7 +5169,7 @@
       "id": "creation-framework-en-achiever",
       "word": "creation-framework-en",
       "stage": "achiever",
-      "text": "This framework may be received as a tool for measuring the present stage, predicting the next one, and moving the result in the desired direction",
+      "text": "This framework may be received as a tool for measuring which stage of creation things are at now, predicting the next one, and moving the result in the desired direction",
       "basis": {
         "items": [
           "ach-measure",
@@ -5181,7 +5181,7 @@
       "id": "creation-framework-en-pluralist",
       "word": "creation-framework-en",
       "stage": "pluralist",
-      "text": "This framework may be received as one of many ways of seeing, none of which can be called more certain than the others. Before applying it, the person may ask again what is being seen as the problem in the first place",
+      "text": "This framework may be received as one of many ways of seeing, and one that cannot be called more certain than other frameworks. Before applying it, the person may ask again what is being seen as the problem in the first place",
       "basis": {
         "items": [
           "pl-rules",
@@ -7319,7 +7319,7 @@
           "stage": "pluralist",
           "label": "Pluralist",
           "reading": "The meeting example, and the analogies from physics, religion, myth, life, mathematics, fluids and teams on the page that defines the framework, are read side by side as ways of seeing that all hold equally",
-          "use": "They can be used as examples for comparing, when looking with the same five words, where each field is similar and where it does not fit"
+          "use": "They can be used as examples for comparing, when looking with the same five words, what is similar and what does not fit in the examples from each discipline"
         },
         {
           "stage": "strategist",

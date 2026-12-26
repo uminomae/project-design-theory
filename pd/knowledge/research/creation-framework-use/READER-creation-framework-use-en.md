@@ -18,11 +18,11 @@ date: 2026-12-26
 <p class="reader-lead"><span class="reader-lead__label">Question</span>How can you look at what is in front of you with five words, field, wave, edge, vortex and bundle, so that you see what is happening now, and where?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>pjdhiro sees the five stages as nested: they happen at various scales, one inside another. Within one thing, too, there are five stages over a shorter time or in a narrower range. So you first set the scale of time and space at which you look. Within that range, you map what you see to the definitions of the five words. What is seen at a different scale is not mixed in, but treated as a separate range. You take the insight that arises, and write it down as the next question. That question becomes the next fluctuation (where a wave rises in the field).</p> <!--出どころ:発言 2026-12-21-->
+<p>pjdhiro sees the five stages as nested: they happen at various scales, one inside another. In this view, there are five stages within one thing, too, over a shorter time or in a narrower range. So you first set the scale of time and space at which you look. Within that range, you map what you see to the definitions of the five words. What is seen at a different scale is not mixed in, but treated as a separate range. You take the insight that arises, and write it down as the next question. That question becomes the next fluctuation (where a wave rises in the field).</p> <!--出どころ:発言 2026-12-21-->
 <p>The definition of the framework itself, and where it is used in an As-Is/To-Be analysis, are on the page “<a href="creation-framework-en.html">Current State Analysis Framework for Creation</a>”.</p>
 </div>
 
-<figure class="glow-card reader-figure" data-zoom data-zoom-title="The three steps"><img src="../assets/img/creation-framework-use-steps-en.svg" alt="A figure of the three steps. One: set the scale of time and space, and so the range to look at. Two: within that range, map what you see to the five words, field, wave, edge, vortex and bundle. What fits no stage is left as not fitting. Three: take the insight that arises, and set it down as the next fluctuation. What is seen at a different scale is not mixed in, but looked at as a separate range." width="1200" height="520" loading="lazy" style="max-width:100%;height:auto"><figcaption>The three steps. You set the range to look at, map what you see to the five words within it, and set down the insight.</figcaption></figure>
+<figure class="glow-card reader-figure" data-zoom data-zoom-title="The three steps"><img src="../assets/img/creation-framework-use-steps-en.svg" alt="A figure of the three steps. One: set the scale of time and space, and so the range to look at. Two: within that range, map what you see to the five words, field, wave, edge, vortex and bundle. What fits no stage is left as not fitting. Three: take the insight that arises, and set it down as the next fluctuation. What is seen at a different scale is not mixed in, but looked at as a separate range." width="1200" height="520" loading="lazy" style="max-width:100%;height:auto"><figcaption>The three steps. You set the range to look at, map what you see to the five words within it, and set down the insight. The five words do not always appear in this order. They may overlap, and some may not appear. An insight can arise from any of them.</figcaption></figure>
 
 ## Why use the Current State Analysis Framework for Creation?
 
@@ -58,7 +58,7 @@ The five stages do not always proceed in order. They may also be happening at th
 Ask yourself these six questions. The first five are one for each of the five words. The last one asks whether scales have been mixed.
 
 - Field: Is it a stable state, like the sea before waves rise? If you stop the movement for a moment, what looks stable?
-- Wave: Have differences arisen in the field, and are they rising as a sway? Has the situation changed, and have the differences parted to face each other?
+- Wave: Have differences arisen in the field, and are they rising as a sway? Has the situation changed, and are the differences parting and facing each other?
 - Edge: Where is the border at which different things meet and collide? Are new relations or rules arising there?
 - Vortex: Is it rising as one whole? Do the two remain distinguishable, yet it is as if they were one?
 - Bundle: Have vortices affected one another and gathered into a new form that remains? Has it become the next field?
@@ -110,8 +110,8 @@ The view that insight is a vortex opens from <a href="creation-framework-en.html
 | Wave | One person voices a sense that something is off: “If we go on this way, won't we miss the deadline?” People divide into those who think the team will make it and those who think it will not. |
 | Edge | They come to agree that the deadline is at risk, but two proposals collide over how to deal with it. One adds people to go faster. The other narrows the scope of what is made. |
 | Vortex | One proposal comes into view: narrow the scope to the features needed by the deadline, and add people only for finishing those features. Adding people and narrowing the scope remain distinguishable, and have become one proposal. |
-| Bundle | That proposal was written into the next plan, and remained as a new form. Whether it becomes the premise of the next regular meeting (the next field), and whether it affects other vortices, cannot be seen yet. This is left as something not known. |
-| What does not fit | One person did not speak until the end. Which stage that silence belongs to cannot be decided from the minutes. It is left as not fitting. |
+| Bundle | Not known yet. That proposal was written into the next plan. Whether it becomes the premise of the next regular meeting (the next field), and whether it and other vortices affect one another, cannot be seen within this range, so it is not called a bundle here. |
+| What does not fit | One person said nothing throughout the meeting. Which stage that silence belongs to cannot be decided from the minutes. It is left as not fitting. |
 
 </div>
 
@@ -122,7 +122,7 @@ The view that insight is a vortex opens from <a href="creation-framework-en.html
 | What to set down | In this meeting |
 |---|---|
 | Insight | In the minutes, after the sense that something was off was voiced, two proposals appeared, and a new proposal arose. The first difference that can be traced in the minutes is this remark. |
-| The next fluctuation | The insight becomes the next question: at the next regular meeting, what would make it easier to voice a sense that something is off? When you look at the next meeting, you take that meeting as a new range, and look with this question in mind. |
+| The next fluctuation | The insight becomes the next question: at the next regular meeting, where does the first difference appear, and how do the others take it when it is voiced? When you look at the next meeting, you take that meeting as a new range, and look with this question in mind. |
 
 </div>
 
@@ -130,7 +130,7 @@ The view that insight is a vortex opens from <a href="creation-framework-en.html
 
 <!--OPEN-->
 
-<a id="cfu-stages"></a>This table sets out, for each developmental stage, how this method might be read, and what can be used with that reading as it is. The names of the stages follow the table in “<a href="developmental-stages.html#発達の段階は一般にどう分けられているか">What are developmental stages?</a>” (in Japanese). The two columns on the right are Claude's inference. The reading at any stage can be used as it is.
+<a id="cfu-stages"></a>This table sets out, for each stage of the reader's ego development (not a stage of the work being looked at), how this method might be read, and what can be used with that reading as it is. The names of the stages follow the table in “<a href="developmental-stages.html#発達の段階は一般にどう分けられているか">What are developmental stages?</a>” (in Japanese). The two columns on the right are Claude's inference. The reading at any stage can be used as it is.
 
 <div class="tablefit cols-3">
 
