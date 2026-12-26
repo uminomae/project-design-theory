@@ -10,4 +10,4 @@
 - 外れの条件：そろった時に何も加わらないと分かったら、独立させずに `mind-in-thinking` へ戻す。
 - 五つの面と創造を直に結ぶ研究は、まだ本文で確かめていない。足す時は本文で確かめてから。
 - 語の使われ方（創造的心理・創造心理）を調べ、一般の語として使われてきたと分かったら、種類を標準ライブラリに変えるかを見直す。
-- 探索の記録：`EXPLORE-interest.md`（面白さ）・`EXPLORE-switch.md`（迎える時から選ぶ時へ）・`EXPLORE-critic.md`（厳しい声）・`EXPLORE-open.md`（四つの節は一本の軸でつながるか。つながらなかった）・`EXPLORE-return.md`（面白さへ戻る時）・`EXPLORE-outside.md`（支えの輪に入れない時・支えを受け取れない時）・`EXPLORE-reading.md`（本へ向かうのは支えか守りか。分けにくかった）・`EXPLORE-listen.md`（教えると聴くは、いつ届くか）・`EXPLORE-stage.md`（支えの受け取り方と発達段階。創る場面の研究は空振り）。合わない材料と、読めなかったものはここに置く。
+- 探索の記録：`EXPLORE-interest.md`（面白さ）・`EXPLORE-switch.md`（迎える時から選ぶ時へ）・`EXPLORE-critic.md`（厳しい声）・`EXPLORE-open.md`（四つの節は一本の軸でつながるか。つながらなかった）・`EXPLORE-return.md`（面白さへ戻る時）・`EXPLORE-outside.md`（支えの輪に入れない時・支えを受け取れない時）・`EXPLORE-reading.md`（本へ向かうのは支えか守りか。分けにくかった）・`EXPLORE-listen.md`（教えると聴くは、いつ届くか）・`EXPLORE-stage.md`（支えの受け取り方と発達段階。創る場面の研究は空振り）・`EXPLORE-accepted.md`（受け入れられている、と感じるのは何によるか。創る出来を比べた実験は見つからず）。合わない材料と、読めなかったものはここに置く。

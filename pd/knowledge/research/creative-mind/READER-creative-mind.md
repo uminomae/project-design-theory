@@ -539,6 +539,25 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 
 </details>
 
+#### <a id="cm-accepted"></a>「受け入れられている」と感じるのは、何によるか
+
+手がかりの一つは、うまくいかない時にも関わりが残ると思えることかもしれません（見立て）。出来が悪くても受け入れてくれる仲間のことを書いた子どもは、三週間あとに低い成績を受け取った時、恥や弱さの感じが弱めでした。
+
+褒められることや居心地の良さは、同じようには働かない時があります。
+
+- **褒められる**：「君は最高」と褒められた子どもは、そのあと負けると、恥を感じやすくなりました。自信の低い子で、とくに強く出ています。
+- **居心地が良い**：学生の話し合いで、同じ顔ぶれの組は居心地が良くなりました。案は、顔ぶれを入れ替えた組のほうが多く出ています。
+
+受け入れの感じを変えて、創る出来を比べた実験は、見つけていません。
+
+<details><summary>詳しく — 受け入れと居心地の、実験の数と限り</summary>
+
+仲間のことを書いた子どもの、その後の成績には差が出ていません。話し合いの案は、同じ顔ぶれの組が平均 23、入れ替えた組が 28 でした。新しい人からの刺激もあるので、居心地のせいとは言えません。
+
+別の実験では、「批判してもよい」と伝えた組の案が、何も伝えない組より多く出ました。「批判しないで」と伝えた組とは、はっきりした差がありません。
+
+</details>
+
 届き方は、言葉の中身だけでは決まらないようです。届ける側にも、事情があります。
 
 ### <span class="toc-sec"></span>支える側は、だれに支えられるか
@@ -590,6 +609,10 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 - Sierksma, J., & Brummelman, E. (2025). ["Here, Let Me Do It for You": Psychological Consequences of Receiving Direct and Indirect Help in Childhood](https://pmc.ncbi.nlm.nih.gov/articles/PMC12379839/). *Child Development*, 96(5), 1660–1674. [DOI 10.1111/cdev.14259](https://doi.org/10.1111/cdev.14259)。引いた所：三つの実験をまとめた分析、研究 2 の考察、限界
 - Cross, J. W.（編）. [*George Eliot's Life, as Related in Her Letters and Journals*, vol. 1](https://archive.org/details/georgeeliotslife01elioiala)。引いた所：1857 年 2 月 4 日の手紙（p.309）と、同じ年の 10 月の日記（pp.336–337）。要約は Claude
 - Kegan, R., Broderick, M., Drago-Severson, E., Helsing, D., Popp, N., & Portnow, K. (2001). [*Toward a New Pluralism in ABE/ESOL Classrooms*](https://www.govinfo.gov/content/pkg/ERIC-ED465014/pdf/ERIC-ED465014.pdf). NCSALL Reports #19。引いた所：pp.306, 313, 318（頁の下に番号が二つあり、目次と合うほうの番号）
+- Brummelman, E., et al. (2014). [Unconditional regard buffers children's negative self-feelings](https://dspace.library.uu.nl/bitstream/handle/1874/379991/Unconditional.pdf?sequence=1). *Pediatrics*, 134(6), 1119–1126. [DOI 10.1542/peds.2013-3698](https://doi.org/10.1542/peds.2013-3698)。オランダの 11〜15 歳、247 人
+- Brummelman, E., et al. (2014). [On feeding those hungry for praise](https://pure.uva.nl/ws/files/22394371/On_feeding_those_hungry_for_praise.pdf). *Journal of Experimental Psychology: General*, 143(1), 9–14. [DOI 10.1037/a0031917](https://doi.org/10.1037/a0031917)。引いた所：研究 2（8〜13 歳、313 人）
+- Nemeth, C. J., & Ormiston, M. (2007). [Creative idea generation: Harmony versus stimulation](https://web.archive.org/web/20230701132014/https://escholarship.org/content/qt72b658w9/qt72b658w9.pdf)（著者の原稿。Wayback の写し）. *European Journal of Social Psychology*, 37(3), 524–535. [DOI 10.1002/ejsp.373](https://doi.org/10.1002/ejsp.373)。米国の女子学生 41 組
+- Nemeth, C. J., et al. (2004). [The liberating role of conflict in group creativity](https://web.archive.org/web/20220131005806/https://escholarship.org/content/qt4k70n7v8/qt4k70n7v8.pdf)（著者の原稿。Wayback の写し）. *European Journal of Social Psychology*, 34(4), 365–374. [DOI 10.1002/ejsp.210](https://doi.org/10.1002/ejsp.210)。引いた所：話し合いの案の数
 
 </details>
 
@@ -665,6 +688,7 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 - 本や道具や、顔の見えない読み手からの支えは、創り続ける力になるのか。守りになっている時を、本人は見分けられるのか（「[本へ向かうのは](#cm-reading)」）。
 - 無力だと見られていると感じさせずに届く支えは、創る時にも働くのか。
 - 助言が届くのは、自分で求めたからか、受け入れられていると感じるからか（「[教えるのと聴くのは](#cm-teach)」）。
+- 「違う」と言われても受け入れられていると感じられるのは、付き合いの長さによるのか、言われ方によるのか（「[受け入れられていると感じるのは](#cm-accepted)」）。
 
 ## このページの作り方
 
