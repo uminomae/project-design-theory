@@ -8,3 +8,4 @@
 - 創造の5段階とは対応させない。
 - 図の例はメロス一人。場面は、青空文庫の原文で確かめたもの。状態への当てはめは Claude の読み。
 - この図に至る協働の進み方の記録は `../class-model/RECORD-collaboration.md`。
+- 心の現状分析手法へのつなぎ方の案は `ADAPT-psyche-asis.md`。
