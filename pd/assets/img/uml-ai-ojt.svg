@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 621" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="330" y="190" width="840" height="391" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750.0" y="226" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">ファサードパターンのやり方</text>
+<line x1="330" y1="242" x2="1170" y2="242" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#1-それが何かを分かる--役に立てるためでない重力への好奇心" aria-label="「1　それが何かを分かる」の章へ"><title>「1　それが何かを分かる」の章へ</title>
+<rect class="uml-link__hit" x="337" y="246" width="826" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="346" y="273" font-size="18" fill="#0f172a">1　それが何かを分かる(重力への好奇心)</text>
+</a>
+<a class="uml-link" href="#2-コントラストを強める--love-は重力のようだで要る言葉が浮き出た" aria-label="「2　コントラストを強める」の章へ"><title>「2　コントラストを強める」の章へ</title>
+<rect class="uml-link__hit" x="337" y="293" width="826" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="346" y="320" font-size="18" fill="#0f172a">2　コントラストを強める(駆動源という視点)</text>
+</a>
+<a class="uml-link" href="#3-指し示す--丸一つがファイル一つでクラス一つ" aria-label="「3　指し示す」の章へ"><title>「3　指し示す」の章へ</title>
+<rect class="uml-link__hit" x="337" y="340" width="826" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="346" y="367" font-size="18" fill="#0f172a">3　指し示す(一続きのもの)</text>
+</a>
+<a class="uml-link" href="#4-つなぐ--簡単な推敲のはずだった-uml" aria-label="「4　つなぐ」の章へ"><title>「4　つなぐ」の章へ</title>
+<rect class="uml-link__hit" x="337" y="387" width="826" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="346" y="414" font-size="18" fill="#0f172a">4　つなぐ(関係のある丸どうし)</text>
+</a>
+<a class="uml-link" href="#5-名付ける--線に名前が付くと文になる" aria-label="「5　名付ける」の章へ"><title>「5　名付ける」の章へ</title>
+<rect class="uml-link__hit" x="337" y="434" width="826" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="346" y="461" font-size="18" fill="#0f172a">5　名付ける(線の一本ずつ)</text>
+</a>
+<a class="uml-link" href="#6-くり返す--似た線を一つの名前に寄せる" aria-label="「6　くり返す」の章へ"><title>「6　くり返す」の章へ</title>
+<rect class="uml-link__hit" x="337" y="481" width="826" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="346" y="508" font-size="18" fill="#0f172a">6　くり返す(似た名前の線)</text>
+</a>
+<a class="uml-link" href="#7-持ち上げる--home-とナビもファサード" aria-label="「7　持ち上げる」の章へ"><title>「7　持ち上げる」の章へ</title>
+<rect class="uml-link__hit" x="337" y="528" width="826" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="346" y="555" font-size="18" fill="#0f172a">7　持ち上げる(入口の言葉)</text>
+</a>
+<g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="750.0" cy="24" r="11"/><path d="M750.0,35 V64 M730.0,46 H770.0 M750.0,64 L735.0,86 M750.0,64 L765.0,86"/></g>
+<text x="750.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">pjdhiro</text>
+<path d="M750.0,120 V188 M744.0,177 L750.0,188 L756.0,177" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<text x="764.0" y="161.0" font-size="15" fill="#0f766e">行う</text>
+</svg>

@@ -60,7 +60,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -306,6 +306,11 @@
   <url>
     <loc>https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html</loc>
     <lastmod>2026-12-25</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/ai-collab/ai-ojt.html</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -655,7 +660,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/glossary.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -805,6 +810,16 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/judgment-ai-era.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/judgment.html</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.5</priority>
   </url>
@@ -1005,7 +1020,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/method-stages.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1200,7 +1215,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/shelf-ai-society.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1640,12 +1655,12 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/llms.txt</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/llms-full.txt</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>

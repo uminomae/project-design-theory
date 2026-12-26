@@ -2735,6 +2735,27 @@
       "zoom_title": "理解負債への手当てを、操作として描いた図"
     },
     {
+      "id": "ai-ojt-uml",
+      "page": "ai-ojt",
+      "anchor": "READER-ai-ojt.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-ai-ojt.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-ai-ojt.svg",
+      "alt": "ファサードパターンのやり方を、一つのクラスとして描いた図。行う人は pjdhiro。操作は順に七つ：それが何かを分かる、コントラストを強める、指し示す、つなぐ、名付ける、くり返す、持ち上げる。",
+      "caption": "七つの手順と、向ける先（印と章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_practice_marks.py（正本 md の印と章から作る）",
+      "updated": "2026-12-27",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "ファサードパターンのやり方を、一つのクラスとして描いた図"
+    },
+    {
       "id": "vibe-to-code-uml",
       "page": "vibe-to-code",
       "anchor": "READER-vibe-to-code.md の UML の印の近く（段 6・ページに開いて置く）",
