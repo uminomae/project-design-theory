@@ -555,7 +555,7 @@
     {
       "id": "state-loop-melos",
       "page": "state-loop",
-      "anchor": "章「物語の人物は、どう動いているか」のメロスの節",
+      "anchor": "章「状態の輪を、一旦どう定義するか」の「メロスで、図をたどる」",
       "purpose": "メロスが、守りから水と待つ友をきっかけに戻り、走る理由が変わったこと",
       "prompt": "メロスが、守りから水と待つ友をきっかけに戻り、走る理由が変わったこと。形・字・色は pd/scripts/build-state-loop-svg.py が持つ。",
       "inputs": [
