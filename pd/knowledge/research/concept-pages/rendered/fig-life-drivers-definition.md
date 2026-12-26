@@ -15,7 +15,7 @@
 <p class="fig-title"><b>人生の駆動源のクラス図</b> <a class="info-i" href="#fig-life-drivers-definition-props" aria-label="人生の駆動源のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-life-drivers-definition" data-zoom data-zoom-title="人生の駆動源のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1108" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「人生の駆動源」のクラスがあります。性質は、「北極星の所」（多くの視点が届かない一点を置く）、「駆動源の名」（散って残らない側にも付く）、「愛の名」（一人の論者の中でも一つの所に収まらない）、「二つの見方」（五つの所と、場・揺らぎ・渦）です。下位の組「視点」に、「愛として」「意志として」「承認として」「死として」「退屈として」「好奇心として」「帰ることとして」「力として」「在り続けようとすることとして」「友愛として」「対立や揺らぎそのものとして」「欲求と快として」「結ぶことと分けることとして」「生み続けることとして」「怒りとして」「気概として」「自由として」「遊びとして」が並びます。つながりの線が、「起業家の漸化式」（五つの所は、第五部の像から来ている）、「Love」（話す人ごとの愛の書き方（『饗宴』の段））、「愛と重力の類似」（Love と呼びたいものを重力にたとえた）、「Love駆動開発」（全てをコントロールできないところで、何もしないのでなく対処する）、「自己実現」（並べる予定の視点（自己実現・成ることとして））へ伸びます。読み違えを止める二つの制約の注があります：「どれか一つの視点を、正しいと読まない」「五つの所への当てはめを、論者たちがこの五つで書いたと読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1108" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「人生の駆動源」のクラスがあります。性質は、「北極星の所」（多くの視点が届かない一点を置く）、「駆動源の名」（散って残らない側にも付く）、「愛の名」（一人の論者の中でも一つの所に収まらない）、「二つの見方」（五つの所と、場・揺らぎ・渦）です。下位の組「視点」に、「愛として」「意志として」「承認として」「死として」「退屈として」「好奇心として」「帰ることとして」「力として」「在り続けようとすることとして」「友愛として」「対立や揺らぎそのものとして」「欲求と快として」「結ぶことと分けることとして」「生み続けることとして」「怒りとして」「気概として」「自由として」「遊びとして」が並びます。つながりの線が、「起業家の漸化式」（人・北極星・愛・駆動源・宇宙の場という五つの所を、ここの像から取った）、「Love」（話す人ごとの愛の書き方（『饗宴』の段））、「愛と重力の類似」（Love と呼びたいものを重力にたとえた）、「Love駆動開発」（全てをコントロールできないところで、何もしないのでなく対処する）、「自己実現」（駆動源を、自己実現や成ることとして見る視点（まだ書いていない））へ伸びます。読み違えを止める二つの制約の注があります：「どれか一つの視点を、正しいと読まない」「五つの所への当てはめを、論者たちがこの五つで書いたと読まない」。">
 <rect width="1440" height="1108" fill="#ffffff"/>
 <rect x="593.9" y="110" width="492.2" height="302" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">人生の駆動源</text>
@@ -37,7 +37,8 @@
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">起業家の漸化式</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="59.0" font-size="13" text-anchor="start" fill="#334155">五つの所は、第五部の像から来ている</text>
+<text x="238" y="46.0" font-size="11" text-anchor="start" fill="#334155">人・北極星・愛・駆動源・宇宙の場という五つ</text>
+<text x="238" y="59.0" font-size="11" text-anchor="start" fill="#334155">の所を、ここの像から取った</text>
 <polyline points="230,66.0 476,66.0 593.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="love-history.html" aria-label="Loveのページへ"><title>Loveのページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -66,8 +67,8 @@
 <text class="uml-link__name" x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">自己実現</text>
 <path transform="translate(210 380) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="380.0" font-size="13" text-anchor="start" fill="#334155">並べる予定の視点（自己実現・</text>
-<text x="238" y="395.0" font-size="13" text-anchor="start" fill="#334155">成ることとして）</text>
+<text x="238" y="380.0" font-size="13" text-anchor="start" fill="#334155">駆動源を、自己実現や成ることとして</text>
+<text x="238" y="395.0" font-size="13" text-anchor="start" fill="#334155">見る視点（まだ書いていない）</text>
 <polyline points="230,402.0 476,402.0 593.9,398" fill="none" stroke="#c2410c" stroke-width="2"/>
 <polyline points="840,476 840.0,428.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,412 L848.0,428.0 L832.0,428.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="468" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 視点</text>

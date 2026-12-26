@@ -1749,6 +1749,13 @@ PAGES = [
         "flow",
     ),
     (
+        # ページの関連性を見る（2026-12-26・図だけのページ。図は src/ui/page-relations.js、データは scripts/uml_relations.py）
+        ROOT / "knowledge/research/site-about/READER-page-relations.md",
+        ROOT / "scripts/reader-page-relations-template.html",
+        ROOT / "reader/page-relations.html",
+        "flow",
+    ),
+    (
         # C4 で見る（2026-12-16。「このサイトのページの種類」の子。四つの見方の一つ）
         ROOT / "knowledge/research/site-about/READER-site-c4.md",
         ROOT / "scripts/reader-site-c4-template.html",
@@ -2913,6 +2920,10 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     # C4 と UML の数・図・一覧（site-c4・site-uml）は、公開の HTML から組む（2026-12-23）
     import site_shape_markup
     body_md = site_shape_markup.expand(body_md)
+    # ページどうしの関連の図（page-relations）の一覧と読み方は、印から作った JSON から入れる（2026-12-26）
+    import uml_relations
+    body_md, pr_files = uml_relations.expand(body_md)
+    date_paths += [str(p) for p in pr_files]
     # 魔導書・ゲームワールドモデルの名前に読み替えた図は、元の図と原稿の辞書から組む（2026-12-23）
     if "<!-- grimoire-figure" in body_md:
         import importlib
@@ -3405,6 +3416,8 @@ GLOSSARY_OUT = ROOT / "reader/glossary.html"
 def main() -> None:
     # おまけの魔導書の図は、ナレッジタイプの図を辞書の表で置き換えて作る。図の直しに追うため、先に作り直す（2026-12-17）
     subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "build-grimoire-figure.py")], check=True)
+    # ページどうしの関連の図の JSON は、印が変わっていれば作り直す。図だけのページの一覧がこれを読む（2026-12-26）
+    subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "uml_relations.py")], check=True)
     for src, tpl, out, style in PAGES:
         if out == GLOSSARY_OUT:
             continue

@@ -39,8 +39,8 @@
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="45.0" font-size="12" text-anchor="start" fill="#334155">ずれを知らせる物差しの段で、pjdhiro</text>
-<text x="238" y="59.0" font-size="12" text-anchor="start" fill="#334155">のワームホールのたとえに添える</text>
+<text x="238" y="45.0" font-size="12" text-anchor="start" fill="#334155">pjdhiro が、他者との接続のようなもの</text>
+<text x="238" y="59.0" font-size="12" text-anchor="start" fill="#334155">をワームホールにたとえた所に添える</text>
 <polyline points="230,66.0 476,66.0 576.8,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <path class="uml-link__edge" d="M20 492H1408L1420 504V676H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 492V504H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="526" font-size="17" text-anchor="start" fill="#0f172a">{星がつぶれてできるブラックホールにも現れると読まない}</text>

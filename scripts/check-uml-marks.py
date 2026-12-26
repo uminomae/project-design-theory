@@ -49,6 +49,8 @@
 
 16. 図の箱のリンク（§8.11・2026-12-25）：やり方・アダプタ・テストコード・記録の図に、箱のリンクが一つも無ければ止める。
    公開のページに置いた図のリンク（a.uml-link）の行き先のページと、章の id が、実際にあるか。
+17. ページの関連の図（2026-12-26）：図のデータ（pd/src/content/page-relations.json）が今の関連の印と合い、手で直されていないか。
+   図だけのページ（reader/page-relations.html）の静的な一覧が、同じデータから作ったものか。
 
 見るのは uml_pages.files() の原稿（pd/knowledge/ の下の READER-*.md は、まだ add していない新しいものも）。
 """
@@ -66,6 +68,7 @@ sys.path.insert(0, str(PD / "scripts"))
 import svg_text_fit  # noqa: E402
 import uml_class_marks  # noqa: E402
 import uml_practice_marks  # noqa: E402
+import uml_relations  # noqa: E402
 import uml_form_marks  # noqa: E402
 import uml_model  # noqa: E402
 import uml_pages  # noqa: E402
@@ -345,6 +348,9 @@ def main():
         if gone:
             errs.append(f"concept-figures.json：{page}-uml の alt に、印と表の名が無い：{'・'.join(gone)}")
 
+    old = uml_relations.behind()
+    if old:
+        errs.append(f"ページの関連の図：{old}")
     errs += ["論の幹：" + e for e in uml_trunk.problems(uml_trunk.load())]
 
     scope, lack = scope_notes(classes, marked)
