@@ -134,7 +134,7 @@
 | `forgiveness-salvation.html` | 赦しと救いとは | 1.039 | = | 工事中 | × | 1.004・12-02（+35） | 1.004→1.014・12-14（+25） | - | - |
 | `fundamental-theorem-of-algebra-analogy.html` | 代数学の基本定理から、構造の類似を考える | 1.032 | = | 工事中 | × | 1.006・12-02（+26） | 1.006→1.014・12-14（+18） | - | - |
 | `fundamental-theorem-of-algebra.html` | 代数学の基本定理とは | 1.031 | = | 工事中 | × | 1.005・12-02（+26） | 1.005→1.029・12-21（+2） | - | - |
-| `glossary.html` | 用語集 | 1.066 | 1.068 | 工事中 | × | - | - | - | - |
+| `glossary.html` | 用語集 | 1.066 | 1.072 | 工事中 | × | - | - | - | - |
 | `good-self-destruction.html` | 良いの自滅 | 1.032 | = | 工事中 | × | 1.004・12-02（+28） | 1.004→1.013・12-14（+19） | - | - |
 | `gravity-well.html` | 重力の井戸とは | 1.056 | = | 工事中 | × | 1.053・12-25（+3） | 1.016→1.024・12-14（+32） | - | - |
 | `guide-charter.html` | 総務省の「プロジェクト憲章の作成」に接続する — 四つのワークから、このサイトのページへ | 1.001 | = | 工事中 | × | - | - | - | - |
@@ -216,7 +216,7 @@
 | `project-pattern-state.html` | プロジェクトのデザインパターン：ステート | 1.007 | - | 工事中 | × | - | - | - | - |
 | `project.html` | プロジェクトとは | 1.029 | = | 工事中 | × | 1.005・12-12（+24） | - | - | - |
 | `protected-holes.html` | 恐れの種類とは | 1.053 | = | 工事中 | × | 1.050・12-25（+3） | - | - | - |
-| `psyche-asis-loop.html` | 心の現状は、どう動くのか | 1.007 | 1.005 | 工事中 | × | - | - | - | - |
+| `psyche-asis-loop.html` | 心の現状は、どう動くのか | 1.008 | 1.005 | 工事中 | × | - | - | - | - |
 | `psychological-safety-interpersonal.html` | 心理的安全性を、人間関係のスキルの四つの段で読む | 1.008 | = | 工事中 | × | - | - | - | - |
 | `psychological-safety.html` | 心理的安全性とは | 1.084 | = | 随時更新中（ベータ版） | × | 1.077・12-23（+7） | 1.028→1.060・12-21（+24） | - | 11-14 |
 | `psychological-well-being.html` | 心理的ウェルビーイングとは | 1.037 | = | 工事中 | × | 1.004・12-03（+33） | - | - | - |
@@ -266,7 +266,7 @@
 | `talent-management.html` | 人材管理と、このサイトの読み物 | 1.027 | = | 工事中 | × | - | - | - | - |
 | `theory-frame.html` | プロジェクトデザイン論の枠 | 1.007 | = | 工事中 | × | - | - | - | - |
 | `thinking-dispositions.html` | 能力とは：思考を動かす構えと体力 | 1.035 | = | 工事中 | × | 1.004・12-02（+31） | 1.004→1.034・12-21（+1） | - | - |
-| `thinking.html` | 思考とは | 1.076 | = | 工事中 | × | 1.072・12-21（+4） | - | - | - |
+| `thinking.html` | 思考とは | 1.076 | 1.078 | 工事中 | × | 1.072・12-21（+4） | - | - | - |
 | `three-and-seven.html` | なぜ 3 と 7 だけが特別なのか — 可除代数‑意識/組織仮説（読み物） | 1.056 | = | 工事中 | × | 1.019・12-01（+37） | 1.019→1.033・12-14（+23） | - | - |
 | `three-axes.html` | 三つの軸で照らすとは | 1.020 | = | 工事中 | × | - | - | - | - |
 | `time.html` | 時間とは | 1.021 | = | 工事中 | × | - | - | - | - |
@@ -327,7 +327,7 @@
 | ページ | 題 | main | 状態 | 検索 | SEO |
 |---|---|---|---|---|---|
 | `business-words-en.html` | Love-Driven Development: Where are the words of business misunderstood? | = | Updated over time (beta) | ○ | 12-16 |
-| `creation-framework-en.html` | Current State Analysis Framework for Creation: Seeing What Is Taking Shape in Five Words | = | Updated over time (beta) | ○ | 12-26 |
+| `creation-framework-en.html` | Current State Analysis Framework for Creation: Seeing What Is Taking Shape in Five Words | ≠ | Updated over time (beta) | ○ | 12-26 |
 | `creation-framework-use-en.html` | How to Use the Current State Analysis Framework for Creation: Seeing What Is Happening Now, and Where, in Three Steps | = | Updated over time (beta) | ○ | 12-26 |
 | `creative-thinking-en.html` | What Is Creative Thinking? | = | Updated over time (beta) | ○ | 12-14 |
 | `gravity-love-en.html` | Isn't love like gravity? — A center that does not move, where nothing is, that cannot be seen from itself, and yet turns everything | = | Under construction | × | - |
