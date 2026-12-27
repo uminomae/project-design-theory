@@ -552,6 +552,9 @@
   "reader/project-pattern-facade.html": [
    "operations"
   ],
+  "reader/project-pattern-state.html": [
+   "operations"
+  ],
   "reader/project-word-misreadings.html": [
    "tests"
   ],

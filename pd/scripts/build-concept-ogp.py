@@ -17,6 +17,7 @@ PD = Path(__file__).resolve().parents[1]
 # ページの名: (大きく置く語, 図の svg)
 PAGES = {
     "project-pattern-facade": ("ファサード", "uml-project-pattern-facade"),
+    "project-pattern-state": ("ステート", "uml-project-pattern-state"),
     "project-pattern-adapter": ("アダプター", "uml-project-pattern-adapter"),
     "blind-men-elephant": ("群盲象を評す", "concept-blind-men-elephant-definition"),
     "structural-similarity": ("構造類似", "concept-structural-similarity-definition"),
