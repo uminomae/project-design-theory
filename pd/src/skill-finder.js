@@ -19,7 +19,7 @@
         find: "Search", ph: "e.g. estimate", skill: "Skill", judge: "Judgment", view: "View", all: "All", sort: "Order", rise: "Growth by 2032", core: "Core in 2027",
         riseHow: "The number is the share of employers who expect the use of the skill to increase by 2032, minus the share who expect it to decrease. The rank is among the 34 skills of the report. A missing rank is a skill not on this page.",
         coreHow: "The number is the share of employers who consider the skill core in 2027. The rank is among the 34 skills of the report. A missing rank is a skill not on this page.",
-        rank: "No. {n}", pick: "{r}. {s} ({v})",
+        rank: "No. {n}", rest: "Show the other {n} skills",
         yes: "Yes", near: "Candidate", "case": "Case", cards: "Cards", table: "Table",
         count: "{n} of {all}", reset: "Clear", copy: "Copy the link to this view", copied: "Copied",
         empty: "No page matches.", label: "Narrow down the pages", missing: "Not here yet: ", more: "Show the other {n}", open: " (", close: ")"
@@ -27,7 +27,7 @@
         find: "語で探す", ph: "例：見積もり", skill: "スキル", judge: "判定", view: "見え方", all: "すべて", sort: "並び", rise: "2032 年までに伸びる順", core: "2027 年の中核の順",
         riseHow: "数は、2032 年までに使われ方が増えると見込む雇用主の割合から、減ると見込む割合を引いた差です。順位は報告の 34 のスキルの中のもので、抜けている順位は、このページに載せていないスキルです。",
         coreHow: "数は、2027 年に中核と考える雇用主の割合です。順位は報告の 34 のスキルの中のもので、抜けている順位は、このページに載せていないスキルです。",
-        rank: "{n} 位", pick: "{r} {s}（{v}）",
+        rank: "{n} 位", rest: "残りの {n} のスキルも見る",
         yes: "確か", near: "候補", "case": "事例", cards: "カード", table: "表",
         count: "{all} 件のうち {n} 件", reset: "絞り込みを外す", copy: "この状態のリンクをコピー", copied: "コピーしました",
         empty: "当てはまるページがありません。", label: "読むページを絞り込む", missing: "まだ無いもの：", more: "残りの {n} 件を見る", open: "（", close: "）"
@@ -134,15 +134,14 @@
         s.chip = b;
         chips.push({ b: b, key: "skill", value: s.id });
     });
-    // 狭い幅では、16 のボタンが画面を埋めて結果が見えないので、選ぶ欄に替える（出し分けは CSS）
-    var pickRow = el("label", "ac-sort sf-skill-pick");
-    pickRow.appendChild(el("span", "ac-label", T.skill));
-    var sel = el("select");
-    sel.add(new Option(T.all, ""));
-    skills.forEach(function (s) { s.opt = new Option(s.label, s.id); });
-    sel.addEventListener("change", function () { set({ skill: sel.value }, true); });
-    pickRow.appendChild(sel);
-    form.appendChild(pickRow);
+    // 狭い幅では、16 のボタンが画面を埋めるので、上位の五つと選んだものだけを出し、残りはこのボタンで開く（出し分けは CSS）
+    ranking.classList.add("is-folded");
+    var rest = button("ac-textbtn sf-ranks-more", T.rest.replace("{n}", skills.length - 5), function () {
+        ranking.classList.remove("is-folded");
+        rest.hidden = true;
+        ranking.children[5].focus({ preventScroll: true });
+    });
+    ranking.after(rest);
     var how = el("p", "sf-how");
     form.appendChild(how);
     chipRow("judge", T.judge, [["", T.all], ["yes", T.yes], ["near", T.near], ["case", T["case"]]]);
@@ -195,7 +194,7 @@
     var empty = el("p", "ac-empty", T.empty);
     [form, about, list, more, empty].forEach(function (n) { box.before(n); });
 
-    // 並びを、選んだ順位にそろえる（ボタン・選ぶ欄・カード・表）
+    // 並びを、選んだ順位にそろえる（ボタン・カード・表）
     var sorted = null;
     function arrange() {
         var key = state.sort || "rise";
@@ -209,9 +208,7 @@
             s.valueEl.textContent = value;
             s.barEl.style.width = d.value + "%";
             s.chip.classList.toggle("is-first", d.rank === 1);
-            s.opt.text = T.pick.replace("{r}", rank).replace("{s}", s.label).replace("{v}", value);
             ranking.appendChild(s.chip);
-            sel.add(s.opt);
             table.tBodies[0].appendChild(s.tr);
             cards.forEach(function (c) {
                 if (seen.indexOf(c) < 0 && c.hits.some(function (h) { return h.skill === s; })) seen.push(c);
@@ -282,7 +279,6 @@
         more.textContent = T.more.replace("{n}", held);
         empty.hidden = n > 0;
         chips.forEach(function (c) { c.b.setAttribute("aria-pressed", String(state[c.key] === c.value)); });
-        sel.value = state.skill;
         if (q.value !== state.q) q.value = state.q;
         count.textContent = T.count.replace("{n}", n).replace("{all}", total);
         reset.hidden = !active;
