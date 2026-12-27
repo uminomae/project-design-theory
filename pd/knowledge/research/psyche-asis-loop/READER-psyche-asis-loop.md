@@ -16,7 +16,7 @@
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（私の場合）</span><span class="reader-linkcard__sub">人や自分の心のいまを、五つの見方で見る、pjdhiro のやり方</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="state-loop.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態遷移（工事中）</span><span class="reader-linkcard__sub">回る・揺れる・守る・抱える・変わる、の五つの状態を行き来する輪</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-loop.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態遷移（工事中）</span><span class="reader-linkcard__sub">いつも通り・揺れる・守る・抱える・変わる、の五つの状態を行き来する輪</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-loop.html</span></span>
 </a>
 </div>
 
@@ -59,7 +59,7 @@
 
 | コマ | 状態 | 圧 | 耐性 | 守りたい穴 | 守り方 |
 |---|---|---|---|---|---|
-| 歌って歩く | 回っている | 急がなくてよい、と見えている | 余裕がある | 正直で、名誉を守る人でいること | 表に出ていない |
+| 歌って歩く | いつも通り | 急がなくてよい、と見えている | 余裕がある | 正直で、名誉を守る人でいること | 表に出ていない |
 | 橋の前で泣く | 揺れている | 川は荒れ、時間が減っていく | 泣いて、神に頼めている | 同じ | まだ閉じていない |
 | 投げ出す | 守っている | 日が傾き、友の命がかかっている | 疲れ切って、動けない | 裏切り者と見られること | 精一杯やった、と言い訳を並べる |
 | 夢から覚める | 揺れている | 日没まで、まだ間がある、と見えている | 眠りと水で、体が戻りはじめる | 同じ | ほどけかけている |
