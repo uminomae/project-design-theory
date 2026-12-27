@@ -43,7 +43,7 @@
 <rect class="uml-link__hit" x="607" y="293" width="626" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="616" y="320" font-size="18" fill="#0f172a">2　コントラストを強める(駆動源という視点)</text>
 </a>
-<a class="uml-link" href="#3-指し示す--丸一つがファイル一つでクラス一つ" aria-label="「3　指し示す」の章へ"><title>「3　指し示す」の章へ</title>
+<a class="uml-link" href="#3-指し示す--一筆書きで切り取った丸一つがクラス一つ" aria-label="「3　指し示す」の章へ"><title>「3　指し示す」の章へ</title>
 <rect class="uml-link__hit" x="607" y="340" width="626" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="616" y="367" font-size="18" fill="#0f172a">3　指し示す(一続きのもの)</text>
 </a>
