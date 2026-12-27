@@ -212,8 +212,8 @@ export const TRANSLATIONS = {
     "overview.make.cap": "上のフローそのものを、どう作るかの流れです。コントラストを強めるのは、言葉にするときのことです。共感や協働のように、人と関わる場面では、渦に巻き込まれるように、渦中で経験することのほうが重要になると、pjdhiro は見ています。",
     "overview.make.readTitle": "「デザインフローの作り方」の図の読み方",
     "overview.make.read1": "赤い箱は、作る人のすることです。",
-    "overview.make.read2": "赤い線は、くり返す道です。名付けたら、指し示す所へ戻ります。くり返すうちに、指し示すものと線が変わります。",
-    "overview.make.read3": "金の点線は、指し示せない・つなげない・しっくりこないと気づいて、戻る道です。",
+    "overview.make.read2": "赤い線は、くり返す道です。名付けたら、指し示す所へ戻ります。一つを上に置いたら、つなぐ所へ戻り、残りを上のものにつなぎます。",
+    "overview.make.read3": "金の点線は、指し示せない・つなげない・収まらない・しっくりこないと気づいて、戻る道です。",
     "overview.make.read4": "順番どおりに一度で進む記録ではなく、見取り図です。",
     "overview.make.read5": "手順の芯は pjdhiro の見方で、一枚の流れに描いたのは Claude です。",
     /* /figure-notes:ja */
@@ -746,8 +746,8 @@ export const TRANSLATIONS = {
     "overview.make.cap": "This is how the flow above is itself made. Raising the contrast is for putting things into words. In pjdhiro's view, when you are with other people, as in empathy or collaboration, being drawn into the vortex and experiencing it from within matters more.",
     "overview.make.readTitle": "How to read “How to make a design flow”",
     "overview.make.read1": "The red boxes are what the maker does.",
-    "overview.make.read2": "The red line is the loop: after naming, go back to pointing out. As you repeat, what you point out and the lines change.",
-    "overview.make.read3": "The dashed gold lines lead back when you notice that something cannot be pointed out or connected, or that the result does not feel right.",
+    "overview.make.read2": "The red lines are the loops. After naming, go back to pointing out. After putting one thing on top, go back to connecting, and connect the rest to it.",
+    "overview.make.read3": "The dashed gold lines lead back when you notice that something cannot be pointed out, cannot be connected or does not fit, or that the result does not feel right.",
     "overview.make.read4": "This is a sketch map, not a record of steps taken once in order.",
     "overview.make.read5": "The core of the steps is pjdhiro's view; Claude drew it as a single flow.",
     /* /figure-notes:en */
