@@ -58,7 +58,7 @@
 | `stage-descriptions.html` | クック＝グロイターの段階の記述 | 1.009 | = | 随時更新中（ベータ版） | ○ | 1.007・12-25（+2） | - | - | - |
 | `susumekata.html` | プロジェクトデザイン論の入口 — 概論 | 1.174 | = | 随時更新中（ベータ版） | ○ | 1.166・12-25（+8） | - | - | 12-13・1.134（+40） |
 | `vibe-to-code.html` | Vibe to Code と並べて見る、pjdhiro のやり方 | 1.042 | = | 随時更新中（ベータ版） | ○ | 1.039・12-25（+3） | - | - | 12-13・1.015（+27） |
-| `wef-2027-skills.html` | 2032 年に求められるスキルと、このサイトの読み物 — 『仕事の未来レポート2027』の 16 を、伸びる順に | 1.055 | 1.045 | 随時更新中（ベータ版） | ○ | - | - | - | 12-14・1.003（+52） |
+| `wef-2027-skills.html` | 2032 年に求められるスキルと、このサイトの読み物 — 『仕事の未来レポート2027』の 16 を、伸びる順に | 1.055 | 1.045 | 随時更新中（ベータ版） | ○ | - | - | - | 12-28・1.055 |
 | `what-is-interpersonal-skills.html` | 人間関係のスキルとは | 1.032 | 1.031 | 随時更新中（ベータ版） | ○ | 1.021・12-25（+11） | - | - | - |
 | `what-is-project-design.html` | プロジェクトデザインとは — 語の使われ方と、一つの定義 | 1.014 | = | 随時更新中（ベータ版） | ○ | 1.010・12-25（+4） | - | - | 12-20・1.004（+11） |
 
@@ -354,7 +354,7 @@
 | `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 |
 | `rotation-multiplication-en.html` | What Is the Multiplication of Rotations? | = | Under construction | × | - |
 | `three-and-seven-en.html` | Why Are Only 3 and 7 Special? — The Division Algebra–Consciousness/Organization Hypothesis | = | Under construction | × | - |
-| `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site: 16 Skills from the Future of Jobs Report 2027 | ≠ | Updated over time (beta) | ○ | 12-14 |
+| `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site: 16 Skills from the Future of Jobs Report 2027 | ≠ | Updated over time (beta) | ○ | 12-28 |
 | `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | ≠ | Updated over time (beta) | ○ | 12-16 |
 | `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | ≠ | Updated over time (beta) | ○ | 12-14 |
 | `ai-kabeuchi-self-en.html` | An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | ≠ | Updated over time (beta) | ○ | 12-14 |
