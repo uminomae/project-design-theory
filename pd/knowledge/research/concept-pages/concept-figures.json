@@ -3416,8 +3416,8 @@
       ],
       "status": "live",
       "image": "../assets/img/uml-requirements-help.svg",
-      "alt": "«interface» 要件定義のどこに役立つかの図。操作は四つ：構想：何のために作るか・心：望みを聞き、話し合う・進め方を作る・見直す・このサイトで続けて読む所。ISO/IEC/IEEE 29148（JIS X 0166）・SWEBOK・IREB CPRE・BABOK・PMI の実践ガイド・共通フレーム・IPA の手引き・デジタル庁 DS-100 の八つが、それぞれ点線と白い三角で、この約束を満たす。",
-      "caption": "八つの標準と手引きに同じ問いを当てる約束と、それを満たす標準（表から描いた図）",
+      "alt": "«interface» 要件定義のどこに役立つかの図。操作は四つ：構想：何のために作るか・心：望みを聞き、話し合う・進め方を作る・見直す・このサイトで続けて読む所。ISO/IEC/IEEE 29148（JIS X 0166）・SWEBOK・IREB CPRE・BABOK・PMI の実践ガイド・共通フレーム・IPA の17ヶ条・IPA の手引き・デジタル庁 DS-100 の九つが、それぞれ点線と白い三角で、この約束を満たす。",
+      "caption": "九つの標準と手引きに同じ問いを当てる約束と、それを満たす標準（表から描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
       "updated": "2026-12-27",
@@ -3425,6 +3425,27 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "要件定義の標準とこのサイトをつなぐ図"
+    },
+    {
+      "id": "service-design-12-uml",
+      "page": "service-design-12",
+      "anchor": "READER-service-design-12.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-service-design-12.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-service-design-12.svg",
+      "alt": "«interface» サービス設計12箇条を、実際にやるの図。操作は三つ：条が求めること・手が止まりうる所・このサイトで続けて読む所。第1条から第12条までの十二の条が、それぞれ点線と白い三角で、この約束を満たす。",
+      "caption": "十二の条に同じ問いを当てる約束と、それを満たす条（表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-27",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "サービス設計12箇条とこのサイトをつなぐ図"
     },
     {
       "id": "empathy-interpersonal-uml",

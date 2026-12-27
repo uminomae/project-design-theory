@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/service-design-12.html を直接編集しないでください。
+  正本:   knowledge/research/service-design-12/READER-service-design-12.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「サービス設計12箇条で、このサイトはどこに役立つか」のページです（工事中）。デジタル庁の「サービス設計12箇条」という外の指針を、このサイトのページに条ごとにつなぐ。条の要点と、実践ガイドブック DS-120 の進め方は、原典の本文を読んで言い直したもの。どのページを当てるかは Claude の読みで、12箇条を定めた側の見解ではない。第6条と第7条は、当たるページが薄い。
+  使いどき：12箇条に沿ってサービスを設計していて、ある条の所で手が止まったとき。条の正確な文言が要るときは、出典の原典を使う。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="adapter">
+    <meta name="pd-dita-type" content="concept">
+    <meta name="pd-dita-note" content="読む：サービス設計12箇条の一条ずつに、このサイトのつなぎ先と境目を並べる説明。読み手が何かを行う形ではない">
+    <meta name="pd-adapts-hub" content="サービス設計12箇条を、実際にやる">
+    <meta name="pd-adapts-members" content="第1条 利用者のニーズから出発する | 第2条 事実を詳細に把握する | 第3条 エンドツーエンドで考える | 第4条 全ての関係者に気を配る | 第5条 サービスはシンプルにする | 第6条 デジタル技術を徹底的に活用する | 第7条 利用者の日常体験に溶け込む | 第8条 自分で作りすぎない | 第9条 オープンにサービスを作る | 第10条 何度も繰り返す | 第11条 一遍にやらず、一貫してやる | 第12条 情報システムではなくサービスを作る | reader/guide-ds120.html | reader/requirements-help.html | reader/project-pattern-adapter.html">
+    <meta name="pd-adapts-ground" content="same-object | 12箇条とこのサイトは、人に向けた何かを人と作っていく同じ仕事を見ている。条は何を大切にするかを、このサイトはそれをやろうとする人の心の動き・構想の組み立て・任せ方を見ている、と読む">
+    <title>サービス設計12箇条で、このサイトはどこに役立つか | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/service-design-12.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="デジタル庁の「サービス設計12箇条」の一条ずつに、このサイトのページを当てるアダプタ。条が求めること、政府の実践ガイドブック（DS-120）が示す進め方、やろうとして手が止まりうる所、続けて読めるページ、政府の手引きに任せる境目を、条ごとに並べる。第6条（デジタル技術）と第7条（日常体験）には、当たるページがわずかしかないことも書く。ほかの外の指針をこのサイトにつなぐときの形も置く。">
+    <meta property="og:title" content="サービス設計12箇条で、このサイトはどこに役立つか">
+    <meta property="og:description" content="デジタル庁の「サービス設計12箇条」の一条ずつに、このサイトのページを当てるアダプタ。条が求めること、政府の実践ガイドブック（DS-120）が示す進め方、やろうとして手が止まりうる所、続けて読めるページ、政府の手引きに任せる境目を、条ごとに並べる。第6条（デジタル技術）と第7条（日常体験）には、当たるページがわずかしかないことも書く。ほかの外の指針をこのサイトにつなぐときの形も置く。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/service-design-12.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="サービス設計12箇条で、このサイトはどこに役立つか">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-27">
+    <meta property="article:modified_time" content="2026-12-27">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "サービス設計12箇条で、このサイトはどこに役立つか",
+          "description": "デジタル庁の「サービス設計12箇条」の一条ずつに、このサイトのページを当てるアダプタ。条が求めること、政府の実践ガイドブック（DS-120）が示す進め方、やろうとして手が止まりうる所、続けて読めるページ、政府の手引きに任せる境目を、条ごとに並べる。第6条（デジタル技術）と第7条（日常体験）には、当たるページがわずかしかないことも書く。ほかの外の指針をこのサイトにつなぐときの形も置く。",
+          "keywords": "サービス設計12箇条, サービスデザイン, デジタル庁, DS-100, DS-120, 行政サービス, アダプタ, プロジェクトデザイン, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/service-design-12.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/service-design-12.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-27",
+          "dateModified": "2026-12-27",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "サービス設計12箇条"}, {"@type": "Thing", "name": "プロジェクトデザイン"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。問いを出した"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「サービス設計12箇条で、このサイトはどこに役立つか」のページです（工事中）。デジタル庁の「サービス設計12箇条」の一条ずつに、このサイトのページを当てるアダプタ。条が求めること、政府の実践ガイドブック（DS-120）が示す進め方、やろうとして手が止まりうる所、続けて読めるページ、政府の手引きに任せる境目を、条ごとに並べる。第6条（デジタル技術）と第7条（日常体験）には、当たるページがわずかしかないことも書く。ほかの外の指針をこのサイトにつなぐときの形も置く。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2026-12-27<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/service-design-12/READER-service-design-12.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>サービス設計12箇条で、このサイトはどこに役立つか <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">一条ずつ、続けて読めるページを当てる</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="sd-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が、デジタル庁の「サービス設計12箇条」とこのサイトをつなぎ、条ごとに、続けて読めるページを当てています。</p>
+<p>問い：12箇条を実際にやろうとして手が止まったとき、このサイトのどこが役立つのでしょうか。</p>
+<p>今のところの答え：十の条には、心の動きや構想、任せ方のページを当てられます。デジタル技術と日常の接点の二つの条は、わずかしか当てられません。</p>
+<p>骨格：12箇条が何かを見て、条の表を置き、一条ずつつなぎ、当たらない所と、ほかの指針に使うときの形を置きます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>サービス設計12箇条は、行政サービスを作る人に向けた十二の心得です。どれも短い言葉で、向かう先を示しています。それを実際にやろうとして手が止まったとき、このサイトのどこが役立つのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>12箇条は、何を大切にするかを示します。政府の実践ガイドブックは、それをどう進めるかを、事例を添えて書いています。相手が身構えることや、始めた企画への思い入れにも触れています。</p>
+<p>このサイトが続きを書けるのは、そこで人の心に何が起きているか、構想がどう組み立てられるか、人に任せるときに何を渡すか、です。第6条と第7条には、当てられるページがわずかしかありません。</p>
+</div>
+
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>「条が求めること」は、原典の要点を短く言い直したものです。正確な文言が要るときは、出典の原典を開いてください。</li><li>「このサイトで続けて読む所」は、Claude の読みで当てたものです。12箇条を定めた側が、このサイトを勧めているわけではありません。</li><li>第6条と第7条は、当てられるページが薄いままにしてあります。埋めるために、遠いページを当てないでください。</li><li>12箇条は、行政サービスのための指針です。民間の事業に使うときは、条の前提が合うかを確かめてください。</li></ul></details>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="サービス設計12箇条とは何か" open><summary><h2 class="sec-h2">サービス設計12箇条とは何か</h2></summary><div class="secbody">
+
+
+<p><a id="sd-what"></a>サービス設計12箇条は、日本の政府が、利用者を中心にした行政サービスを作るためのノウハウとしてまとめたものです。今は、デジタル庁の「デジタル・ガバメント推進標準ガイドライン」（DS-100）の、サービス・業務企画の章に載っています。要件定義より前の段で、心構えと視点として置かれています。</p>
+<p>2021 年の「情報システムの整備及び管理の基本的な方針」は、12箇条の前に、変えるのを妨げる「意識の壁」を挙げています。利用者の視点が欠けていること。今のやり方は変えられないと考えること。慣習に、気づかないまま従うことです。12箇条は、この壁を取り払うことと合わせて示されています。</p>
+<h3 id="十二の条はどうつながっているか">十二の条は、どうつながっているか</h3>
+<p>2018 年の『サービスデザイン実践ガイドブック（β版）』は、十二の条の関係を一枚の図にしています。図から、条を四つの組に読めます。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>組</th>
+<th>条</th>
+<th>図に添えられた説明の要点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="組">利用者を知る</td>
+<td data-label="条">第1条・第2条・第3条</td>
+<td data-label="図に添えられた説明の要点">ニーズを満たすために事実を詳しく押さえ、それをもとに、利用者の体験を端から端まで見えるようにする</td>
+</tr>
+<tr>
+<td data-label="組">中身を考える</td>
+<td data-label="条">第5条・第7条</td>
+<td data-label="図に添えられた説明の要点">サービスの中身を検討するときに気をつける</td>
+</tr>
+<tr>
+<td data-label="組">変えていく</td>
+<td data-label="条">第6条・第8条・第9条・第10条</td>
+<td data-label="図に添えられた説明の要点">サービスと業務を改革するときに気をつける</td>
+</tr>
+<tr>
+<td data-label="組">全体を通す</td>
+<td data-label="条">第4条・第11条・第12条</td>
+<td data-label="図に添えられた説明の要点">初めから終わりまで気をつける</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>組の名は、このページが付けたものです。十二の条は、一から順に片づける手順ではないようです。第4条・第11条・第12条は、ほかの条のどれをやっているときにも関わります。</p>
+</div></details><details class="sec" id="条ごとのつなぎ先の一覧" open><summary><h2 class="sec-h2">条ごとの、つなぎ先の一覧</h2></summary><div class="secbody">
+
+
+<p><a id="sd-table"></a>十二の条に、同じ三つのことを尋ねます。条は何を求めているか。やろうとすると、どこで手が止まりうるか。そのとき、このサイトのどこを開けるか、です。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>条</th>
+<th>条が求めること</th>
+<th>手が止まりうる所</th>
+<th>このサイトで続けて読む所</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="条">第1条 利用者のニーズから出発する</td>
+<td data-label="条が求めること">利用者の立場に立ち、課題を見つける</td>
+<td data-label="手が止まりうる所">相手の立場に立ったつもりで、自分の見方を当てている</td>
+<td data-label="このサイトで続けて読む所"><a href="empathy.html#em-tom">共感とは</a><br><a href="emotion.html">感情とは</a></td>
+</tr>
+<tr>
+<td data-label="条">第2条 事実を詳細に把握する</td>
+<td data-label="条が求めること">思い込みで設計せず、現場の事実を細かく見る</td>
+<td data-label="手が止まりうる所">現場の人が、本当のことを言いにくい</td>
+<td data-label="このサイトで続けて読む所"><a href="psychological-safety.html">心理的安全性とは</a><br><a href="hypothesis-thinking.html#ht-dewey">仮説思考とは</a></td>
+</tr>
+<tr>
+<td data-label="条">第3条 エンドツーエンドで考える</td>
+<td data-label="条が求めること">必要が生じてから終わったあとまでを、一続きで見る</td>
+<td data-label="手が止まりうる所">担当ごとに、見えている所と言葉が違う</td>
+<td data-label="このサイトで続けて読む所"><a href="blind-men-elephant.html">群盲象を評すとは</a><br><a href="project-pattern-adapter.html">アダプター</a></td>
+</tr>
+<tr>
+<td data-label="条">第4条 全ての関係者に気を配る</td>
+<td data-label="条が求めること">関わる人みなへの影響を調べ、互いの益を目指す</td>
+<td data-label="手が止まりうる所">誰かの得が、別の誰かの失うものになる</td>
+<td data-label="このサイトで続けて読む所"><a href="loss-first.html">何が失われないかを先に伝える</a><br><a href="negotiation.html#ng-link">交渉とは</a></td>
+</tr>
+<tr>
+<td data-label="条">第5条 サービスはシンプルにする</td>
+<td data-label="条が求めること">初めての人が、自分の力で最後までできる</td>
+<td data-label="手が止まりうる所">何を前に出し、何を奥に置くかを決めきれない</td>
+<td data-label="このサイトで続けて読む所"><a href="project-pattern-facade.html#ppf-steps">ファサード</a></td>
+</tr>
+<tr>
+<td data-label="条">第6条 デジタル技術を徹底的に活用する</td>
+<td data-label="条が求めること">新しい技術も考えに入れ、便益を高める</td>
+<td data-label="手が止まりうる所">技術の出した答えを、確かめずに受け取る</td>
+<td data-label="このサイトで続けて読む所"><a href="cognitive-surrender.html">認知の降伏とは</a>（一部だけ）</td>
+</tr>
+<tr>
+<td data-label="条">第7条 利用者の日常体験に溶け込む</td>
+<td data-label="条が求めること">ふだん使うサービスと一緒に届ける</td>
+<td data-label="手が止まりうる所">慣れたやり方が変わることを、つらく感じる人がいる</td>
+<td data-label="このサイトで続けて読む所"><a href="loss-first.html">何が失われないかを先に伝える</a>（一部だけ）</td>
+</tr>
+<tr>
+<td data-label="条">第8条 自分で作りすぎない</td>
+<td data-label="条が求めること">あるものを使い、自分で作る必要も問い直す</td>
+<td data-label="手が止まりうる所">任せることと、丸投げすることの境が見えない</td>
+<td data-label="このサイトで続けて読む所"><a href="letting-design.html#lt-differ">デザインさせる方法</a></td>
+</tr>
+<tr>
+<td data-label="条">第9条 オープンにサービスを作る</td>
+<td data-label="条が求めること">利用者や関係者を巻き込み、経緯を公開する</td>
+<td data-label="手が止まりうる所">立場の違う人が集まり、意見がまとまらない</td>
+<td data-label="このサイトで続けて読む所"><a href="boundary-objects.html">境界物の論文</a><br><a href="meeting.html#mt-link">会議とは</a></td>
+</tr>
+<tr>
+<td data-label="条">第10条 何度も繰り返す</td>
+<td data-label="条が求めること">試し、意見を受けて、直し続ける</td>
+<td data-label="手が止まりうる所">直すことが、過去の誤りを認めることに見える</td>
+<td data-label="このサイトで続けて読む所"><a href="asis-tobe-loops.html#atl-when">プロジェクトデザインフローの作り方</a><br><a href="decision-stopping.html">いつ止めて、決めて、見直すか</a></td>
+</tr>
+<tr>
+<td data-label="条">第11条 一遍にやらず、一貫してやる</td>
+<td data-label="条が求めること">ビジョンを明らかにし、段階に分けて進める</td>
+<td data-label="手が止まりうる所">何を一貫させ、何を変えてよいかが決まらない</td>
+<td data-label="このサイトで続けて読む所"><a href="kousou.html">構想とは</a><br><a href="plan.html">計画とは</a></td>
+</tr>
+<tr>
+<td data-label="条">第12条 情報システムではなくサービスを作る</td>
+<td data-label="条が求めること">利用者の便益を先に考え、システムにこだわらない</td>
+<td data-label="手が止まりうる所">作ること自体が、いつのまにか目的になる</td>
+<td data-label="このサイトで続けて読む所"><a href="value.html#ldd-value">価値とは</a><br><a href="method-design.html">プロジェクトの進め方をデザインする</a></td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details id="fig-service-design-12-uml-props" data-peek hidden><summary>サービス設計12箇条とこのサイトをつなぐ図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（«interface» と、それを満たす Realization）</li>
+<li>ページの種類（ナレッジタイプ）：アダプタ（adapter）</li>
+<li>約束（«interface»）の名：「サービス設計12箇条を、実際にやる」</li>
+<li>操作：「条が求めること」「手が止まりうる所」「このサイトで続けて読む所」</li>
+<li>約束を満たすもの：「第1条 利用者のニーズから出発する」「第2条 事実を詳細に把握する」「第3条 エンドツーエンドで考える」「第4条 全ての関係者に気を配る」「第5条 サービスはシンプルにする」「第6条 デジタル技術を徹底的に活用する」「第7条 利用者の日常体験に溶け込む」「第8条 自分で作りすぎない」「第9条 オープンにサービスを作る」「第10条 何度も繰り返す」「第11条 一遍にやらず、一貫してやる」「第12条 情報システムではなくサービスを作る」</li>
+<li>読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>サービス設計12箇条とこのサイトをつなぐ図</b> <a class="info-i" href="#fig-service-design-12-uml-props" aria-label="サービス設計12箇条とこのサイトをつなぐ図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-service-design-12-uml" data-zoom data-zoom-title="サービス設計12箇条とこのサイトをつなぐ図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 794" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» サービス設計12箇条を、実際にやるの図。操作は三つ：条が求めること・手が止まりうる所・このサイトで続けて読む所。第1条から第12条までの十二の条が、それぞれ点線と白い三角で、この約束を満たす。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<a class="uml-link" href="#条ごとのつなぎ先の一覧" aria-label="約束「サービス設計12箇条を、実際にやる」の章へ"><title>約束「サービス設計12箇条を、実際にやる」の章へ</title>
+<rect x="380" y="20" width="440" height="184" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
+<text class="uml-link__name" x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">サービス設計12箇条を、実際にやる</text>
+<line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
+<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">条が求めること()</text>
+<text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">手が止まりうる所()</text>
+<text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">このサイトで続けて読む所()</text>
+</a>
+<path d="M600.0,220 L600.0,702.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<path d="M540.0,302.0 L600.0,302.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#第1条-利用者のニーズから出発する" aria-label="「第1条 利用者のニーズから出発する」の章へ"><title>「第1条 利用者のニーズから出発する」の章へ</title>
+<rect x="97.60000000000002" y="274" width="442.4" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="318.8" y="309" font-size="18" text-anchor="middle" fill="#0f172a">第1条 利用者のニーズから出発する</text>
+</a>
+<path d="M660.0,302.0 L600.0,302.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#第2条-事実を詳細に把握する" aria-label="「第2条 事実を詳細に把握する」の章へ"><title>「第2条 事実を詳細に把握する」の章へ</title>
+<rect x="660.0" y="274" width="442.4" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="881.2" y="309" font-size="18" text-anchor="middle" fill="#0f172a">第2条 事実を詳細に把握する</text>
+</a>
+<path d="M540.0,382.0 L600.0,382.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#第3条-エンドツーエンドで考える" aria-label="「第3条 エンドツーエンドで考える」の章へ"><title>「第3条 エンドツーエンドで考える」の章へ</title>
+<rect x="97.60000000000002" y="354" width="442.4" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="318.8" y="389" font-size="18" text-anchor="middle" fill="#0f172a">第3条 エンドツーエンドで考える</text>
+</a>
+<path d="M660.0,382.0 L600.0,382.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#第4条-全ての関係者に気を配る" aria-label="「第4条 全ての関係者に気を配る」の章へ"><title>「第4条 全ての関係者に気を配る」の章へ</title>
+<rect x="660.0" y="354" width="442.4" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="881.2" y="389" font-size="18" text-anchor="middle" fill="#0f172a">第4条 全ての関係者に気を配る</text>
+</a>
+<path d="M540.0,462.0 L600.0,462.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#第5条-サービスはシンプルにする" aria-label="「第5条 サービスはシンプルにする」の章へ"><title>「第5条 サービスはシンプルにする」の章へ</title>
+<rect x="97.60000000000002" y="434" width="442.4" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="318.8" y="469" font-size="18" text-anchor="middle" fill="#0f172a">第5条 サービスはシンプルにする</text>
+</a>
+<path d="M660.0,462.0 L600.0,462.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#第6条-デジタル技術を徹底的に活用する" aria-label="「第6条 デジタル技術を徹底的に活用する」の章へ"><title>「第6条 デジタル技術を徹底的に活用する」の章へ</title>
+<rect x="660.0" y="434" width="442.4" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="881.2" y="469" font-size="18" text-anchor="middle" fill="#0f172a">第6条 デジタル技術を徹底的に活用する</text>
+</a>
+<path d="M540.0,542.0 L600.0,542.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#第7条-利用者の日常体験に溶け込む" aria-label="「第7条 利用者の日常体験に溶け込む」の章へ"><title>「第7条 利用者の日常体験に溶け込む」の章へ</title>
+<rect x="97.60000000000002" y="514" width="442.4" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="318.8" y="549" font-size="18" text-anchor="middle" fill="#0f172a">第7条 利用者の日常体験に溶け込む</text>
+</a>
+<path d="M660.0,542.0 L600.0,542.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#第8条-自分で作りすぎない" aria-label="「第8条 自分で作りすぎない」の章へ"><title>「第8条 自分で作りすぎない」の章へ</title>
+<rect x="660.0" y="514" width="442.4" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="881.2" y="549" font-size="18" text-anchor="middle" fill="#0f172a">第8条 自分で作りすぎない</text>
+</a>
+<path d="M540.0,622.0 L600.0,622.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#第9条-オープンにサービスを作る" aria-label="「第9条 オープンにサービスを作る」の章へ"><title>「第9条 オープンにサービスを作る」の章へ</title>
+<rect x="97.60000000000002" y="594" width="442.4" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="318.8" y="629" font-size="18" text-anchor="middle" fill="#0f172a">第9条 オープンにサービスを作る</text>
+</a>
+<path d="M660.0,622.0 L600.0,622.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#第10条-何度も繰り返す" aria-label="「第10条 何度も繰り返す」の章へ"><title>「第10条 何度も繰り返す」の章へ</title>
+<rect x="660.0" y="594" width="442.4" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="881.2" y="629" font-size="18" text-anchor="middle" fill="#0f172a">第10条 何度も繰り返す</text>
+</a>
+<path d="M540.0,702.0 L600.0,702.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#第11条-一遍にやらず一貫してやる" aria-label="「第11条 一遍にやらず、一貫してやる」の章へ"><title>「第11条 一遍にやらず、一貫してやる」の章へ</title>
+<rect x="97.60000000000002" y="674" width="442.4" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="318.8" y="709" font-size="18" text-anchor="middle" fill="#0f172a">第11条 一遍にやらず、一貫してやる</text>
+</a>
+<path d="M660.0,702.0 L600.0,702.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#第12条-情報システムではなくサービスを作る" aria-label="「第12条 情報システムではなくサービスを作る」の章へ"><title>「第12条 情報システムではなくサービスを作る」の章へ</title>
+<rect x="660.0" y="674" width="442.4" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="881.2" y="709" font-size="18" text-anchor="middle" fill="#0f172a">第12条 情報システムではなくサービスを作る</text>
+</a>
+<path d="M590.0,220 L600.0,204 L610.0,220 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="600.0" y="774" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、それぞれの見方の章</text>
+</svg>
+<figcaption>十二の条に同じ問いを当てる約束と、それを満たす条（表から描いた図）</figcaption>
+</figure>
+
+<p>条の名は、DS-100（2026 年 6 月改定）のものです。「手が止まりうる所」には、政府の手引きが書いているものと、Claude が足したものが混ざっています。どちらなのかは、条ごとの節で書き分けます。</p>
+<details class="acc"><summary>注 — 条の文言の違い</summary>
+
+<p>第6条は、2018 年のガイドブックの本文、2020 年の実行計画、2021 年の基本的な方針では「デジタル技術を活用し、サービスの価値を高める」です。DS-100 と DS-110 では「デジタル技術を徹底的に活用する」になっています。第12条は、2018 年のガイドブックでは「システムではなくサービスを作る」でした。</p>
+</details>
+
+</div></details><details class="sec" id="一条ずつつなぐ" open><summary><h2 class="sec-h2">一条ずつ、つなぐ</h2></summary><div class="secbody">
+
+
+<h3 id="第1条-利用者のニーズから出発する">第1条 利用者のニーズから出発する</h3>
+<ul>
+<li><strong>条が求めること</strong>：提供する側でなく、利用者の立場で何が要るかを考えます。いろいろな利用者を思い描き、それぞれの立場から検討します。サービスを提供する職員も、利用者に数えます。</li>
+<li><strong>手引きが示す進め方</strong>：実践ガイドブック（DS-120）は、まず、利用者の顔が何人分思い浮かぶかを自分に尋ねるところから始めます。利用者を種類に分け、調べたことから、典型になる人物像（ペルソナ）を組み立てます。できた人物像は、利用者とじかに接している人に見てもらい、離れていれば直します。</li>
+</ul>
+<p><a id="sd-1"></a>それでも、人物像を作ったあとに、難しさが残りえます。たとえば、窓口に来た人が書類の前で黙っているとき、作る側には「書き方が分からない」と見えるかもしれません。本人は、前に叱られたことを思い出しているのかもしれません。推し量ることと、相手の気持ちを感じることは、別の働きです。</p>
+<p>「<a href="empathy.html#em-tom">共感とは</a>」は、相手の心を推し量ること、気持ちがうつること、相手のために感じることを、呼び分けています。自分がいまどれをしているのかを見分けると、ニーズの欄に書いたものが、相手の言葉なのか、自分の推測なのかを分けやすくなります。気持ちそのものが何からできているかは、「<a href="emotion.html">感情とは</a>」にあります。</p>
+<p><strong>境目</strong>：利用者の調べ方と、人物像の作り方の手順は、DS-120 に任せます。</p>
+<h3 id="第2条-事実を詳細に把握する">第2条 事実を詳細に把握する</h3>
+<ul>
+<li><strong>条が求めること</strong>：思い込みや仮説でサービスを設計せず、現場で何が起きているかを、細かく一つ一つつかみます。課題を見えるようにし、因果関係を整理します。</li>
+<li><strong>手引きが示す進め方</strong>：DS-120 は、まず現場に行くよう書いています。平均や合計でなく、ばらつきを見ます。業務をよく知る人ほど、調べるまでもなく説明できてしまうことにも、注意を促しています。</li>
+</ul>
+<p><a id="sd-2"></a>DS-120 は、聞かれる側の気持ちにも触れています。現場の担当者は、余計なことを言って宿題をもらいたくない、責任を追及されたくない、と身構えることがある、という指摘です。犯人捜しではないと伝え、答えやすい場を整えるよう勧めています。</p>
+<p>身構えの奥で何が起きているかは、「<a href="psychological-safety.html">心理的安全性とは</a>」が続きになります。誤りを認めると、力が無いように見られ、体面を失う危険がある。だから人は言うのを控えやすい、というエドモンドソンの論文を読んでいます。「何でも言ってください」と宣言すれば足りる、という受け取り方のずれも扱っています。</p>
+<p>もう一つは、仮説の置き方です。条は、仮説だけで設計することを戒めています。仮説を立てること自体は、このサイトの「<a href="hypothesis-thinking.html#ht-dewey">仮説思考とは</a>」で読んだデューイの五つの段にも入っています。デューイの並びでは、困りごとを感じ、どこにあるかを見定めることが、解き方を思いつく前に来ます。見定める前に答えが浮かんだら、それを仮のものとして脇に置き、現場を見てから戻る、という使い方ができそうです（このページの読み）。</p>
+<p><strong>境目</strong>：実績のデータの集め方と分析の手順は、DS-120 に任せます。現状のどの面を見る手法があるかは、「<a href="situation-analysis.html">プロジェクトの現状を、どう分析するか</a>」に並べています。</p>
+<h3 id="第3条-エンドツーエンドで考える">第3条 エンドツーエンドで考える</h3>
+<ul>
+<li><strong>条が求めること</strong>：一つの手続きだけを切り取らず、利用者に必要が生じたときから、サービスを受けたあとまでを、一続きで考えます。ほかの役所や民間のサービスも含めます。</li>
+<li><strong>手引きが示す進め方</strong>：DS-120 は、利用者の行動を時間に沿って並べる、ジャーニーマップを勧めています。行動だけでなく、困った・腹が立ったといった気持ちも書き込みます。組織をまたぐ所では、関係する職員と会って話すことを重ね、方向が合ってきてから会議を開く、という順を挙げています。</li>
+</ul>
+<p><a id="sd-3"></a>端から端まで見ようとすると、それぞれの担当が、自分の持ち場から見た姿を語ります。たとえば引っ越しの手続きは、窓口には届け出の件数に、システムの担当にはデータの受け渡しに見えます。利用者には、休みを取って回る一日です。「<a href="blind-men-elephant.html">群盲象を評すとは</a>」は、同じ一つのものに別々の所から触れると、答えが違ってくることを扱います。どの答えも一部で、合わせて初めて一続きに近づきます。</p>
+<p>言葉が合わないときは、「<a href="project-pattern-adapter.html#ppa-steps">プロジェクトのデザインパターン：アダプター</a>」が、片方の言葉に寄せずに、間に対応の表を置くやり方を書いています。会議の前に一人ずつ話しておくことは、「<a href="nemawashi.html#nw-link">根回しとは</a>」が続きになります。</p>
+<p><strong>境目</strong>：ジャーニーマップの描き方は、DS-120 と、2018 年のガイドブックに任せます。</p>
+<h3 id="第4条-全ての関係者に気を配る">第4条 全ての関係者に気を配る</h3>
+<ul>
+<li><strong>条が求めること</strong>：利用者だけでなく、全ての関係者にどんな影響があるかを調べ、互いに益のある形を目指します。デジタル機器を使えない人も、便益を受けられるようにします。</li>
+<li><strong>手引きが示す進め方</strong>：DS-120 は、マークシートの受付をやめて電子申請に替えたら、マークシートへの自動出力を作っていた事業者の手間が、かえって増えた例を載せています。発言力の強い人の一言に左右されず、調べた結果から決めるようにも書いています。</li>
+</ul>
+<p><a id="sd-4"></a>互いに益のある形を探すには、相手が何を守りたいのかを知る必要があります。便利になる、という説明だけでは、失うものがある人には届きにくいことがあります。「<a href="loss-first.html">何が失われないかを先に伝える</a>」は、相手のおそれに気づく手がかりと、残るものを先に伝える考え方を書いています。マークシートの例なら、「今の出力はいつまで使えるか」が先に来ます（Claude が作った例です）。</p>
+<p>要求がぶつかったら、「<a href="negotiation.html#ng-link">交渉とは</a>」が、要求の下にある望みを言葉にする道を書いています。「マークシートを残してほしい」という要求の下には、「二度打ちを避けたい」という望みがあるのかもしれません。望みが見えると、ほかの応え方も探せます。</p>
+<p><strong>境目</strong>：関係者の洗い出しと、障害のある人などへの配慮の要件は、DS-120 とアクセシビリティの指針に任せます。みなに益のある形が、いつも見つかるとは限りません。</p>
+<h3 id="第5条-サービスはシンプルにする">第5条 サービスはシンプルにする</h3>
+<ul>
+<li><strong>条が求めること</strong>：初めての人や、IT に詳しくない人でも、込み入った説明書に頼らず、自分の力で最後まで使えるようにします。役所が出す情報も、利用者に求める情報も、本当に要るものに絞ります。</li>
+<li><strong>手引きが示す進め方</strong>：DS-120 は、今ある制度を残したまま新しいやり方を足すと、屋根の上に屋根を重ねる形になりやすい、と書いています。利用者に求める手間が最小か、役所からの情報が多すぎないかを見直します。</li>
+</ul>
+<p><a id="sd-5"></a>絞ろうとすると、どれも要るように見えて手が止まることがあります。「<a href="project-pattern-facade.html#ppf-steps">プロジェクトのデザインパターン：ファサード</a>」は、込み入ったものの手前に、分かりやすい窓口を一つ置くやり方です。大事なものが見分けられるようにコントラストを強め、線で結び、線の集まる所から入口の言葉を見つけます。</p>
+<p>このやり方では、中身は消えずに奥に残り、慣れた人がじかに開く道も閉じません。初めての人への入口と、詳しい人の近道を、両方置く考え方です。第4条の、全ての関係者に気を配ることとも重なります。</p>
+<p><strong>境目</strong>：ファサードは、入口を分かりやすくするやり方です。奥にある制度や手続きを減らすことは、別の仕事として残ります。DS-120 が求めているのは、その見直しまで含みます。</p>
+<h3 id="第6条-デジタル技術を徹底的に活用する">第6条 デジタル技術を徹底的に活用する</h3>
+<ul>
+<li><strong>条が求めること</strong>：サービスに一貫してデジタル技術を使い、利用者の便益を高めます。新しい技術も積極的に検討します。情報の安全とプライバシーを守ることも、サービスの価値を高める手段と見ます。</li>
+<li><strong>手引きが示す進め方</strong>：DS-120 は、人手での見回りや目での点検などを、センサーや AI で行えないかを見直すよう勧めています。同じ節の近くで、目的がはっきりしないまま AI を入れれば何とかなる、という進め方では、効果が得にくいとも書いています。</li>
+</ul>
+<p><a id="sd-6"></a>このサイトは、技術の選び方や作り方を書いていません。当てられるのは、技術を使う人の側の一点です。</p>
+<p>「<a href="cognitive-surrender.html">認知の降伏とは</a>」は、AI の答えを、確かめないまま自分の考えの代わりにしてしまう傾向を扱っています。点検や審査に AI を入れるとき、人が確かめる段をどう残すかを考える手がかりになります。</p>
+<p><strong>境目</strong>：技術の選定・情報セキュリティ・プライバシーの設計は、政府の別の指針や専門の資料に当たる必要があります。</p>
+<h3 id="第7条-利用者の日常体験に溶け込む">第7条 利用者の日常体験に溶け込む</h3>
+<ul>
+<li><strong>条が求めること</strong>：ふだんからよく使われている民間のサービスなどと一緒に、行政サービスが届くようにします。</li>
+<li><strong>手引きが示す進め方</strong>：DS-120 は、企業がふだん使う労務や会計のソフトから、そのまま電子申請ができるようにした e-Gov の例を挙げています。</li>
+</ul>
+<p><a id="sd-7"></a>このサイトには、日常の接点をどう設計するかを書いたページが、見当たりません。当てられるのは、脇の一点だけです。</p>
+<p>ふだんのやり方が変わるとき、便利になる人のほかに、慣れた手順を失う人もいます。「<a href="loss-first.html">何が失われないかを先に伝える</a>」は、変わらずに残るものを先に伝える、という考え方を書いています。移り変わりの知らせ方を考えるときの、手がかりの一つになります。</p>
+<p><strong>境目</strong>：接点の選び方、外部のサービスとのつなぎ方、利用のデータの読み方は、このサイトでは足りません。</p>
+<h3 id="第8条-自分で作りすぎない">第8条 自分で作りすぎない</h3>
+<ul>
+<li><strong>条が求めること</strong>：一から自分で作らず、今あるシステムや民間のサービスを使うことを考えます。役所が作る必要があるのかも問い直します。過剰な機能や独自の技術を避け、ほかと分け合えるものにします。</li>
+<li><strong>手引きが示す進め方</strong>：DS-120 は、この条のすぐあとに「外部に丸投げしない」という項を置いています。作業を委託しても、方針を立て、進みを管理し、始まったあとも改善を続けるのは、プロジェクトを進める組織自身だ、という内容です。</li>
+</ul>
+<p><a id="sd-8"></a>作りすぎないことと、丸投げしないことの間には、任せ方をデザインする仕事があります。「<a href="letting-design.html#lt-steps">デザインさせる方法</a>」は、その手順を書いています。<a href="letting-design.html#lt-1">任せる所と自分で持つ所を分け</a>、狙いと範囲を渡し、相手に合う細かさでやり方を渡します。いつ見直すかの手がかりも渡します。</p>
+<p>返ってきたものが思ったとおりでないとき、自分で引き取って直したくなります。そのページは、<a href="letting-design.html#lt-5">引き取らずに見て</a>、渡し方のほうを直す、という順を置いています。委託の仕様書や打ち合わせを見直すときに、続けて読める所です。</p>
+<p><strong>境目</strong>：そのページの事例は、AI に任せた一つの記録から取ったものです。契約・調達・検収の決まりは、DS-100 と DS-120 の調達の章に任せます。</p>
+<h3 id="第9条-オープンにサービスを作る">第9条 オープンにサービスを作る</h3>
+<ul>
+<li><strong>条が求めること</strong>：設計のときに、利用者や関係者を巻き込み、意見を取り入れます。検討の経緯、決めた理由、始まったあとの状況を、できるだけ公開します。</li>
+<li><strong>手引きが示す進め方</strong>：DS-120 は、案の段階で公開して意見を募ること、立場の違う人を集めたワークショップを開くことを挙げています。前もって基礎の情報を見せておくと、意見を整理しやすいとも書いています。</li>
+</ul>
+<p><a id="sd-9"></a>立場の違う人が集まると、意見はまとまらないかもしれません。「<a href="boundary-objects.html">境界物の論文</a>」は、博物館を例に、合意が無くても協働は進んだ、と報告した研究を読んでいます。みなが同じ意味で使っていなくても、同じ地図や記録を囲んで働くことはできます。ジャーニーマップや業務の流れ図も、そういう物として働くかもしれません（このページの読み）。</p>
+<p>公開の場で、何が言葉になり、何がならないかは、「<a href="meeting.html#mt-link">会議とは</a>」が続きになります。決めることが参加した人の間に張りを生むという、ベイルズの見方を引いています。</p>
+<p><strong>境目</strong>：意見の公募の手続きと、公開してよい情報の判断は、法令と政府の指針に任せます。</p>
+<h3 id="第10条-何度も繰り返す">第10条 何度も繰り返す</h3>
+<ul>
+<li><strong>条が求めること</strong>：試しに提供し、利用者や関係者の意見を受けて見直すことを、何度も繰り返します。始まったあとも、改善を続けます。</li>
+<li><strong>手引きが示す進め方</strong>：DS-120 は、はじめから百点を狙わず「60点を目指す」ことを目安に挙げています。残った所をまた六割直す、を重ねていく考え方です。一部の地域で先に始めた例も載せています。</li>
+</ul>
+<p><a id="sd-10"></a>DS-120 は、繰り返しを妨げるものも名指ししています。行政は間違えない、という「無謬性」の前提です。この前提に立つと、直すことが過去の誤りを認めることになり、直せなくなる、と書いています。</p>
+<p>誤りを認めることの怖さは、第2条で挙げた「<a href="psychological-safety.html">心理的安全性とは</a>」と重なります。直すことを責めの話にしない一つの手は、見直す時と条件を、始める前に決めておくことです。「<a href="decision-stopping.html#動的適応政策経路では">いつ止めて、決めて、見直すか</a>」は、次の策へ移る条件を前もって決めておく、水管理の計画の例を載せています。</p>
+<p>サービスを直しても良くならないときは、直し方のほうが合っていないのかもしれません。「<a href="asis-tobe-loops.html#atl-when">プロジェクトデザインフローの作り方</a>」は、進め方そのものをいつ疑うかを扱っています。</p>
+<p><strong>境目</strong>：改善の指標の立て方と、運営中の見守りは、DS-120 の運営の章に任せます。</p>
+<h3 id="第11条-一遍にやらず一貫してやる">第11条 一遍にやらず、一貫してやる</h3>
+<ul>
+<li><strong>条が求めること</strong>：難しいプロジェクトほど、一度に全部をやろうとしません。はじめにビジョンを明らかにし、優先順位と実現できるかを考えて、段階に分けて進めます。成功も失敗も軌道修正も積み重ね、一貫して取り組みます。</li>
+<li><strong>手引きが示す進め方</strong>：DS-120 は、企画の途中で見えなかった課題が明らかになれば、目標や方針も見直すよう書いています。担当者が替わるときは、決まったことだけでなく、経緯と、なぜこのプロジェクトを進めるのかという「熱い想い」も引き継ぐよう勧めています。</li>
+</ul>
+<p><a id="sd-11"></a>段階に分けて直していくと、何を一貫させるのかが問われます。手順や機能は変わります。それでも残るものを、条はビジョンと呼んでいます。「<a href="kousou.html">構想とは</a>」は、これからすることの像が湧き、言葉や形に組み立てられていくまでを見ています。ビジョンの欄に書く言葉が出てこないときに、手前へ戻って考えられます。</p>
+<p>はじめの計画にこだわってしまうときは、「<a href="plan.html#計画には心のくせが絡む">計画とは</a>」が続きになります。見積もりが甘くなりやすいわけや、自分で選んだ策がうまくいかないときに人がどう振る舞いやすいかを、研究から読んでいます。計画を持ちながら変えていく進め方は、「<a href="agile.html#ag-details">アジャイルとは</a>」にあります。</p>
+<p><strong>境目</strong>：予算と年度の区切り、段階ごとの計画書の書き方は、DS-100 と DS-120 に任せます。</p>
+<h3 id="第12条-情報システムではなくサービスを作る">第12条 情報システムではなくサービスを作る</h3>
+<ul>
+<li><strong>条が求めること</strong>：利用者が得る便益を第一に考え、手段であるシステム化にこだわりません。要るなら人手のサービスも組み合わせます。</li>
+<li><strong>手引きが示す進め方</strong>：DS-120 は、「システムを作ることが目的化する」状態を挙げています。企画がまとまりかけたら、一度クールダウンして見直すことも勧めています。企画を作る人は、思い入れが強くなり、力みの入った案になりやすいためです。</li>
+</ul>
+<p><a id="sd-12"></a>便益を第一に、と言っても、何が便益なのかは、作る側だけでは決まりません。「<a href="value.html#ldd-value">価値とは</a>」は、価値は受け取る人の意識で生まれる、という pjdhiro の見方を置いています。同じ画面でも、受け取る人によって、助かったと感じることも、突き放されたと感じることもありえます。作ったものでなく、受け取った人に何が起きたかを見る、という第12条の向きと重なります。</p>
+<p>このサイトで言うプロジェクトデザインは、作るものだけでなく、進め方もデザインの対象にします。システムを作るかどうかを決める前の所は、「<a href="method-design.html">プロジェクトの進め方をデザインする</a>」と「<a href="what-is-project-design.html#pjd-definition">プロジェクトデザインとは</a>」が続きになります。</p>
+<p><strong>境目</strong>：便益を金額や時間で測る方法と、費用対効果の計算は、DS-120 に任せます。</p>
+</div></details><details class="sec" id="並べて見えること" open><summary><h2 class="sec-h2">並べて見えること</h2></summary><div class="secbody">
+
+
+<p><a id="sd-found"></a>十二の条を並べると、このサイトが当たる所には、三つの偏りがあります。</p>
+<ul>
+<li><strong>条をやろうとする人の心</strong>：第2条の身構え、第4条の失うもの、第10条の誤りを認める怖さ、第12条の思い入れです。どれも、DS-120 が短く触れています。このサイトは、その中で何が起きているかを長く書いています。</li>
+<li><strong>始まりの像</strong>：第11条のビジョンと、第12条の便益です。</li>
+<li><strong>人と人の間に置くもの</strong>：第3条の対応の表、第5条の入口、第8条の渡し方、第9条の共に使う地図です。</li>
+</ul>
+<p>逆に、技術・接点・測り方・手続きは、どの条でもほとんど当たりません。12箇条の全体は、この二つが両方そろって初めて動くもののようです。このサイトだけで12箇条を実行することはできません。</p>
+<p>このサイトのページを使うとサービス設計がうまくいく、と確かめた記録もありません。</p>
+</div></details><details class="sec" id="ほかの指針に当てるときの形" open><summary><h2 class="sec-h2">ほかの指針に当てるときの形</h2></summary><div class="secbody">
+
+
+<p><a id="sd-form"></a>このページは、このサイトの外にある指針を、このサイトにつなぐときの見本も兼ねています。ほかの指針に当てるときは、次の順で組めます。</p>
+<ol type="1">
+<li><strong>原典を手元に置く</strong>：本文を読めるものを選び、いつの版かを書き留めます。本文に当たれないものは、名前と入口だけにします。</li>
+<li><strong>指針の区切りをそのまま行にする</strong>：条・章・段の名と順を変えません。指針を知っている人が、自分の知っている所から入れます。</li>
+<li><strong>同じ問いを、どの行にも当てる</strong>：このページでは、求めること・手が止まりうる所・続けて読む所の三つです。</li>
+<li><strong>指針が既に書いていることを、先に書く</strong>：手引きが心の側に触れていれば、そう書きます。このサイトだけが気づいたことのようには書きません。</li>
+<li><strong>境目を、行ごとに置く</strong>：指針に任せる所を一文で書きます。</li>
+<li><strong>薄い行を、薄いまま見せる</strong>：当たるページが無ければ、無いと書きます。</li>
+</ol>
+<p>間に置く表がどう働くかは、「<a href="project-pattern-adapter.html">プロジェクトのデザインパターン：アダプター</a>」にあります。</p>
+</div></details><details class="sec" id="保持論点"><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+<ul>
+<li>第6条と第7条に当たるページは、このサイトに要るのか。それとも、外に任せたままでよいのか。</li>
+<li>12箇条は、行政サービスのために書かれている。民間の事業や、一人で進めるプロジェクトでは、どの条の意味が変わるのか。</li>
+<li>条を知っていることと、条のとおりに動けることの間には、何があるのか。</li>
+</ul>
+</div></details><details class="sec" id="このページについて"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+<p><a id="sd-method"></a>条ごとに当てるという形は、pjdhiro の依頼から始まりました。条の要点と手引きの内容は、Claude が政府の公開の文書の本文を読んで、短く言い直したものです。「手が止まりうる所」のうち、第2条・第8条・第10条・第12条は DS-120 に書かれています。第4条は、DS-120 の事例からこのページが読み取りました。第1条・第3条・第5条・第6条・第7条・第9条・第11条は、Claude が足しました。どのページを当てるかも、Claude の読みです。</p>
+<p>同じ DS-120 を、作業の段（Step）ごとにこのサイトへつなぐ目次は、「<a href="guide-ds120.html">デジタル庁の DS-120 に接続する</a>」にあります。要件定義の標準ごとのつなぎ先は、「<a href="requirements-help.html">このサイトは、要件定義のどこに役立つか</a>」で並べています。</p>
+</div></details><details class="sec" id="出典" open><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+
+
+<p><a id="sd-sources"></a>どれも、公開の PDF の本文を読んで確かめました。頁は、断りが無ければ PDF の通し番号です。</p>
+<ul>
+<li>デジタル庁（2026）『デジタル・ガバメント推進標準ガイドライン』DS-100（2026 年 6 月改定）。十二の条の名 pp.49–50（刷りの頁）。<a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/54d8725e/20260715_resources_standard_guidelines_guideline_01.pdf">公式の PDF</a></li>
+<li>デジタル庁（2026）『デジタル・ガバメント推進標準ガイドライン解説書』DS-110（2026-06-12 改定）。12箇条の節 pp.97–98。<a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/50952dae/20260715_resources_standard_guidelines_guideline_03.pdf">公式の PDF</a></li>
+<li>デジタル庁（2026）『デジタル・ガバメント推進標準ガイドライン実践ガイドブック』DS-120（2026-06-12 改定）。サービス・業務企画の章 pp.131–183。条ごとの頁は、第1条 pp.138–143、第2条 pp.146–153、第3条 pp.143–145・168、第4条 pp.166–167、第5条 pp.174–175、第6条 pp.175–176、第7条 p.167、第8条 pp.176–177、第9条 pp.173–174、第10条 pp.178–180、第11条 p.178、第12条 pp.174–176。引き継ぎ p.128。<a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/0af5ce68/20260715_resources_standard_guidelines_guideline_05.pdf">公式の PDF</a></li>
+<li>デジタル大臣決定（2021）『情報システムの整備及び管理の基本的な方針』（2021 年 12 月 24 日）。意識の壁と、条ごとの説明 pp.7–8。<a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/06ecbaa1-128e-4435-856d-591adb3369ea/20211224_development_management_02.pdf">公式の PDF</a></li>
+<li>閣議決定（2020）『デジタル・ガバメント実行計画』（2020 年 12 月 25 日）。2.1 節「『サービス設計 12 箇条』に基づくサービスデザイン思考の導入・展開」。<a href="https://web.archive.org/web/2022/https://cio.go.jp/sites/default/files/uploads/documents/2020_dg_all.pdf">Wayback の記録</a></li>
+<li>内閣官房 情報通信技術（IT）総合戦略室（2018）『サービスデザイン実践ガイドブック（β版）』（2018 年 3 月 19 日）。条ごとの説明 pp.9–12、条の関係の図 p.13。<a href="https://web.archive.org/web/20191216130637/https://cio.go.jp/sites/default/files/uploads/documents/guidebook_servicedesign.pdf">Wayback の記録</a></li>
+</ul>
+</div></details>
+            </article>
+            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-org.html">経営学と金融を見るページ</a><a class="reader-trail__prev" rel="prev" href="requirements-help.html">← 前へ：このサイトは、要件定義のどこに役立つか</a><a class="reader-trail__next" rel="next" href="leadership.html">次へ：リーダーシップとは →</a></p></nav>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="guide-ds120.html">デジタル庁の DS-120 に接続する</a> ・
+                <a href="requirements-help.html">このサイトは、要件定義のどこに役立つか</a> ・
+                <a href="method-design.html">プロジェクトの進め方をデザインする</a> ・
+                <a href="design-rules.html">プロジェクトデザインの方法のデザイン</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

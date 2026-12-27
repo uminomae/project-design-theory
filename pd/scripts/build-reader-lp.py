@@ -1537,6 +1537,13 @@ PAGES = [
         "flow",
     ),
     (
+        # サービス設計12箇条で、このサイトはどこに役立つか（工事中・アダプタ）。外の指針を条ごとにこのサイトへつなぐ（2026-12-27）
+        ROOT / "knowledge/research/service-design-12/READER-service-design-12.md",
+        ROOT / "scripts/reader-service-design-12-template.html",
+        ROOT / "reader/service-design-12.html",
+        "flow",
+    ),
+    (
         # プロジェクトのガイドは、心の側をどこまで書いているか（工事中・アダプタ）。七つのガイドの言葉と「心理的安全性とは」をつなぐ（2026-12-24・#291）
         ROOT / "knowledge/research/guides-mind/READER-guides-mind.md",
         ROOT / "scripts/reader-guides-mind-template.html",
