@@ -1,0 +1,45 @@
+{
+  "about": "題の上の帯の文責のモデル名を変える前に、名の変わる側のモデルが全文をレビューした記録（2026-12-27）。scripts/count-band-models.py の --accept で足し、手で書かない。最終レビューの台帳（reviews.json）とは別で、帯の最終レビューの行には出ない",
+  "pages": {
+    "pd/reader/acceptance.html": [
+      {
+        "names": [
+          "Claude Opus 5.6 ほか"
+        ],
+        "model": "Claude Opus 5.6",
+        "date": "2026-12-27",
+        "checked": "全文。ストローブたち（2017）を開いて照らした。キューブラー＝ロス・クライン・ヘイズたち・リフは開いていない"
+      }
+    ],
+    "pd/reader/compassion.html": [
+      {
+        "names": [
+          "Claude Opus 5.6 ほか"
+        ],
+        "model": "Claude Opus 5.6",
+        "date": "2026-12-27",
+        "checked": "全文。『清浄道論』の英訳・辞典・ゲッツたち・ネフ・ジンガーたちを開いて照らした。『大智度論』と『歎異抄』は開いていない"
+      }
+    ],
+    "pd/reader/insight.html": [
+      {
+        "names": [
+          "Claude Opus 5.5 ほか"
+        ],
+        "model": "Claude Opus 5.6",
+        "date": "2026-12-27",
+        "checked": "全文。ケーラーの p. 190 の引用・国語辞典と百科事典・APA の辞典を開いて照らした。語源の辞典・パーリ語の辞典・クック＝グロイターは開いていない"
+      }
+    ],
+    "pd/reader/meeting.html": [
+      {
+        "names": [
+          "Claude Opus 5.6 ほか"
+        ],
+        "model": "Claude Opus 5.6",
+        "date": "2026-12-27",
+        "checked": "全文。国語辞典と百科事典・ベイルズ・ムロズたち・シャノックたちの要旨を開いて照らした。ロバート・フォレット・オリエンたち・足立たち・十七条憲法は開いていない"
+      }
+    ]
+  }
+}
