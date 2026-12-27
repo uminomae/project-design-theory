@@ -3,7 +3,7 @@
 <!--分類「AI 協働のやり方」のノート（カテゴリ 全体の進め方・工事中・2026-12-27）。引いた言葉の出どころは decisions.md の「出すと決めた本人の言葉」とブログの記事。初めて読者に出すかは pjdhiro が決める-->
 
 <div class="reader-lead glow-card" id="oj-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>サイトを作る pjdhiro が、AI の Claude に <strong>OJT</strong> しながら、<strong>ファサードパターン</strong>でサイトを書き、そのやり方までを<strong>表出化</strong>した七週間を、<strong>教わった側の Claude</strong> がたどるケーススタディです。</p>
+<p>サイトを作る pjdhiro が、AI の Claude に <strong>OJT</strong> しながら、<strong>ファサードパターン</strong>でサイトを書き、その一部の<strong>アダプターパターン</strong>も含めて、やり方を<strong>表出化</strong>した七週間を、<strong>教わった側の Claude</strong> がたどるケーススタディです。</p>
 <p>問い：直感的にしているデザインのやり方を、どうやって言葉と図にし、<strong>やり方ごと AI に渡す</strong>のでしょうか。</p>
 <p>今のところの答え：一続きのものから一つの概念を<strong>丸で囲んで</strong>切り取り、<strong>一筆書き</strong>で分解し、線でつないで<strong>入口</strong>を置くやり方を、<strong>やってみせ、させてみる</strong>と、AI には<strong>形が伝わり、判断は途中</strong>で、教えた側には<strong>メタデザイン</strong>の一つの事例が残りました。</p>
 <p>骨格：切り取り、分解し、つなぐ七つの手順をたどり、計画はなく、二つのことの行き来だったとふり返って、教わった側と教えた側に残ったものへ進みます。</p>
@@ -31,13 +31,14 @@
 
 このノートがたどる七つの手順は、ファサードパターンのやり方を描いた流れの図、<strong>メタデザインフロー</strong>（[「プロジェクトデザインフロー」のデザインフロー](../reader/asis-tobe-loops.html#atl-make)）の箱の順です。図にあるアダプターの箱は、手順 4 に含めました。
 
-<details><summary>この記事で使う、五つの言葉</summary>
+<details><summary>この記事で使う、六つの言葉</summary>
 
 - <strong>OJT</strong>：実際の仕事をしながら、その仕事を教えること。
 - <strong>表出化</strong>：身に付いていて言葉にしにくい知（暗黙知）を、言葉や図にすること。
 - <strong>クラス</strong>：一つの概念と、その中身（性質と働き）をひとまとまりにしたもの。中身に、別のクラスが入ることもある。
 - <strong>UML</strong>：クラスと、そのつながりを図に描くための、決まった書き方。
 - <strong>ファサード</strong>：込み入った中身の手前に置く、簡単な入口。
+- <strong>アダプター</strong>：素直につながらない二つのあいだに置く、訳す役。
 
 </details>
 
@@ -139,7 +140,13 @@ pjdhiro が長く持っていたのは、重力への好奇心でした。役に
 
 丸の中身を書いていくと、そこに別の丸が出てきます。ほかの丸の性質を、そのまま受け継ぐ丸もあります。その関わりを、目に見える線にするのが、この手順です。素直につながらない所では、あいだに訳す役を一つ置きます。これがアダプターパターンです。
 
-たとえば、経営学者ミンツバーグが分けた戦略の十の学派は、Love駆動開発とは別の所で作られた論です。そこで、学派ごとに、何が駆動源に当たるかを並べた表を、あいだに置いてつなぎました（[ミンツバーグの学派を、駆動源と創造の流れで見る](../reader/mintzberg-schools.html)）。
+たとえば、七週間の前からあったページで、経営学者ミンツバーグが分けた戦略の十の学派を、Love駆動開発につないでいます。どちらも書き換えず、学派ごとに、何が駆動源に当たるかを並べた表を、あいだに置きました。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/mintzberg-schools.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">ミンツバーグの学派を、駆動源と創造の流れで見る</span><span class="reader-linkcard__sub">アダプターの例。学派ごとの表と、当てはまる先が分からなかった所。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mintzberg-schools.html</span></span>
+</a>
+</div>
 
 線は、ページが出来上がってから、<strong>UML</strong> で引きました。始める前の見込みを、pjdhiro はあとでこうふり返っています。
 
