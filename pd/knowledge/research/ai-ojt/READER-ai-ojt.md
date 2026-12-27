@@ -81,7 +81,7 @@
 <p>何のための入口かを決めて、重要なことが周りから浮き出て見えるようにします。</p>
 </div>
 
-決まったのは、何が人やプロジェクトを動かしているのか、という視点です。このサイトでは、それを「<strong>駆動源</strong>」と呼びます。視点が決まると、説明の要る言葉が浮き出てきます。どう気づいたのかは、pjdhiro が blog に書いています。
+重力への好奇心から、「Love は重力のようだ」という気づきが生まれました。そこで決まったのが、何が人やプロジェクトを動かしているのか、という視点です。このサイトでは、それを「<strong>駆動源</strong>」と呼びます。視点が決まると、説明の要る言葉が浮き出てきます。どう気づいたのかは、pjdhiro が blog に書いています。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="https://uminomae.github.io/project-design-theory/blog/posts/2026-12-24-one-stroke-42days.html">
@@ -100,7 +100,7 @@
 <p>重要なことを一つずつ取り出し、それは何かを言って、丸を付けます。一つの丸には、一つのことを入れます。</p>
 </div>
 
-先にあったのは、<strong>一続きのもの</strong>です。pjdhiro は、そこから切り取るように、概念を一つずつ取り出しました。「<strong>一筆書き</strong>」と呼んでいるのは、この感覚です。
+先にあったのは、<strong>一続きのもの</strong>です。pjdhiro は、浮き出てきた言葉を、そこから切り取るように、一つずつ概念として取り出しました。「<strong>一筆書き</strong>」と呼んでいるのは、この感覚です。
 
 <details id="oj-fig-cut" data-peek hidden><summary>図の読み方：一筆書きで切り取っていった丸</summary>
 
@@ -143,7 +143,7 @@
 <p>関係のある丸どうしを、線で結びます。</p>
 </div>
 
-線は、ページが出来上がってから、<strong>UML</strong> で引きました。始める前の見込みは、こうでした。
+丸を並べただけでは、どう関わるかは見えません。線は、ページが出来上がってから、<strong>UML</strong> で引きました。始める前の見込みは、こうでした。
 
 <strong>pjdhiro の見込み：</strong>オブジェクト指向でコンテンツを整理するだけの簡単な推敲だと思ってました。<!--出どころ:発言 2026-12-23-->
 
@@ -171,7 +171,7 @@ Claude は一晩で 37 枚に図を付けました。形は整っていました
 <p>線の一本ずつに、関係の名前を書きます。丸・線・丸を続けて読むと、一つの文になります。</p>
 </div>
 
-たとえば、次の線があります。
+引いた線に名前を付けると、たとえば次のように読めます。
 
 <div class="tablefit ks-stack">
 <table><thead><tr><th>丸</th><th>線の名前</th><th>丸</th></tr></thead><tbody><tr><td>構想</td><td>駆動源が分かるまで分からない</td><td>Love駆動開発</td></tr><tr><td>不安</td><td>守りの境目に置かれる</td><td>防衛</td></tr><tr><td>防衛</td><td>処理しきれないものが漏れる</td><td>感情処理</td></tr></tbody></table>
@@ -190,7 +190,7 @@ Claude は一晩で 37 枚に図を付けました。形は整っていました
 <p>指し示す、つなぐ、名付けるを、もう一度回します。似た名前の線が続くときは、まだ指し示していないものを探します。</p>
 </div>
 
-何枚ものページから、少しずつ違う言葉で、同じ所へ線が伸びていました。言っていることは同じだったので、一つの名前に寄せました。
+名前が付くと、似た線が見つかります。何枚ものページから、少しずつ違う言葉で、同じ所へ線が伸びていました。言っていることは同じだったので、一つの名前に寄せました。
 
 <details id="oj-fig-merge" data-peek hidden><summary>図の読み方：似た線を、一つの名前に寄せる</summary>
 
@@ -202,7 +202,7 @@ Claude は一晩で 37 枚に図を付けました。形は整っていました
 
 <figure class="glow-card reader-figure" data-zoom data-zoom-title="似た線を、一つの名前に寄せる"><p class="fig-title"><b>似た線を、一つの名前に寄せる</b> <a class="info-i" href="#oj-fig-merge" aria-label="図「似た線を、一つの名前に寄せる」の読み方"></a></p><svg xmlns="http://www.w3.org/2000/svg" class="fig-compact fig-w30" viewBox="0 0 450 480" role="img" aria-label="直す前は、四つの丸から自我の発達段階へ、似た言葉の線が一本ずつ伸びていた。直したあとは、四つの丸が、段階の受け取られ方という一つの名前へつながる"><text x="10" y="18" font-size="13" font-weight="700" fill="var(--ink)">直す前</text><g stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"><path d="M58 50H306L372 119"/><path d="M58 96H306L372 119"/><path d="M58 142H306L372 119"/><path d="M58 188H306L372 119"/></g><ellipse cx="58" cy="50" rx="48" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="58" y="55" text-anchor="middle" font-size="13" fill="var(--ink)">構想</text><text x="116" y="44" font-size="12" fill="var(--ink)">時間の見え方で届き方が変わる</text><ellipse cx="58" cy="96" rx="48" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="58" y="101" text-anchor="middle" font-size="13" fill="var(--ink)">計画</text><text x="116" y="90" font-size="12" fill="var(--ink)">段階で違って聞こえる</text><ellipse cx="58" cy="142" rx="48" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="58" y="147" text-anchor="middle" font-size="13" fill="var(--ink)">プロジェクト</text><text x="116" y="136" font-size="12" fill="var(--ink)">語が段階で違って受け取られる</text><ellipse cx="58" cy="188" rx="48" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="58" y="193" text-anchor="middle" font-size="13" fill="var(--ink)">プロマネ</text><text x="116" y="182" font-size="12" fill="var(--ink)">語の受け取られ方が違う</text><ellipse cx="385" cy="119" rx="60" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="385" y="124" text-anchor="middle" font-size="13" fill="var(--ink)">自我の発達段階</text><text x="10" y="258" font-size="13" font-weight="700" fill="var(--ink)">直したあと</text><g stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"><path d="M58 290H220L330 359"/><path d="M58 336H220L330 359"/><path d="M58 382H220L330 359"/><path d="M58 428H220L330 359"/></g><ellipse cx="58" cy="290" rx="48" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="58" y="295" text-anchor="middle" font-size="13" fill="var(--ink)">構想</text><ellipse cx="58" cy="336" rx="48" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="58" y="341" text-anchor="middle" font-size="13" fill="var(--ink)">計画</text><ellipse cx="58" cy="382" rx="48" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="58" y="387" text-anchor="middle" font-size="13" fill="var(--ink)">プロジェクト</text><ellipse cx="58" cy="428" rx="48" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="58" y="433" text-anchor="middle" font-size="13" fill="var(--ink)">プロマネ</text><ellipse cx="345" cy="359" rx="82" ry="18" style="fill:var(--white);stroke:var(--coral)" stroke-width="1.5"/><text x="345" y="364" text-anchor="middle" font-size="13" fill="var(--ink)">段階の受け取られ方</text></svg></figure>
 
-くり返しは、線を増やすだけでなく、減らしもします。
+くり返しは、線を増やすだけでなく、減らしもします。そうして、線の集まる丸も見えてきます。
 
 ## 7　持ち上げる — いま、能力の土壌を探している
 
@@ -230,7 +230,7 @@ Claude は一晩で 37 枚に図を付けました。形は整っていました
 
 <!--FIGURE:ai-ojt-falling-->
 
-線の数だけでは決まりません。しっくりくるかを pjdhiro が見ながら、置くものを替えています。
+12 月 24 日に数えたとき、線がいちばん多く集まっていたのは、Love駆動開発でした。けれども、線の数だけでは決まりません。しっくりくるかを pjdhiro が見ながら、置くものを替えています。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/falling.html">
