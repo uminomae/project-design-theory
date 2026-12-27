@@ -284,7 +284,7 @@ Claude は、12 月 17 日に一枚で試し、その日のうちに 37 枚へ�
 
 作りながら、作り方のほうも形になっていきました。ジャンルで言えば、<strong>デザイン方法のデザイン方法</strong>、つまりメタデザインの、一つの事例です。
 
-書けたのは、アダプターパターンを含む、ファサードパターンのやり方までです。どのデザイン方法も、この手順で作れるとは言えません。ステートパターンは、いま試している途中で、同じ手順になるかは分かりません。ほかのプロジェクトでも同じように作れるかも、まだ確かめていません。
+書けたのは、アダプターパターンを含む、ファサードパターンのやり方までです。どのデザイン方法も、この手順で作れるとは言えません。ステートパターンは、心の状態遷移を題材に試している途中で、下書きのページができた所です。同じ手順になるかは、まだ分かりません。ほかのプロジェクトでも同じように作れるかも、まだ確かめていません。
 
 作り方の図と、作り方に使うものの目次は、次の二つのページにあります。
 
@@ -329,11 +329,16 @@ Claude は、12 月 17 日に一枚で試し、その日のうちに 37 枚へ�
 <table><thead><tr><th>すること</th><th>伝わった形</th><th>途中の判断</th></tr></thead><tbody><tr><td><strong>概念定義</strong><br>それは何か</td><td>ページの章立て。同じ構造のページが増えていった</td><td>一続きのものの、どこを一つと見て切り取るか</td></tr><tr><td><strong>関係記述</strong><br>どう関わるか</td><td>箱と線の書き方</td><td>どれとどれを結ぶか。どの線が、同じことを言っているか</td></tr><tr><td><strong>行き来</strong><br>くり返す・持ち上げる</td><td>目次やカードの並べ方</td><td>どれを上に置くと、しっくりくるか</td></tr></tbody></table>
 </div>
 
+途中の判断も、決まりにできた分は次へ渡ります。いまは「どれとどれを結ぶか」を、ページを作るときにも、レビューのときにも使える<strong>接続のルール</strong>にしようとしています。
+
 教えた側の pjdhiro には、Love駆動開発から分かれて、つながった概念のページと、作り方の事例が残りました。次の一手は、人や AI に<strong>デザインさせる方法</strong>と、ステートパターンなど、ほかのデザインパターンです。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/letting-design.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">デザインさせる方法</span><span class="reader-linkcard__sub">人や AI に任せるとき、何を渡し、返ってきたものをどう受けるか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/letting-design.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="../reader/state-loop.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態遷移</span><span class="reader-linkcard__sub">ステートパターンを試している、下書きのページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-loop.html</span></span>
 </a>
 </div>
 
