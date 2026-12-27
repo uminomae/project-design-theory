@@ -11,8 +11,8 @@
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「サービス設計12箇条で、このサイトはどこに役立つか」のページです（工事中）。デジタル庁の「サービス設計12箇条」という外の指針を、このサイトの知識に条ごとにつなぐ。条文のゴールを分け、配慮する・調べる・検討することを、このサイトのやり方と概念につなぐ表を置く。条の要点と、実践ガイドブック DS-120 の進め方は、原典の本文を読んで言い直したもの。することの洗い出しと、つなぎ先の選び方は Claude の読みで、12箇条を定めた側の見解ではない。条ごとの畳みにある、段階ごとの聞こえ方は、段階の記述からの Claude の推測で、利用者を段階で判定するためのものではない。技術の選定・接点の設計・契約は扱わない。
-  使いどき：12箇条に沿ってサービスを設計していて、ある条の所で手が止まったとき。条の正確な文言が要るときは、出典の原典を使う。
+この文書は「サービス設計12箇条で、このサイトはどこに役立つか」のページです（工事中）。デジタル庁の「サービス設計12箇条」という外の指針を、一条ずつ、このサイトの言葉に読み替える。読み替えは Claude の読みで、12箇条を定めた側の見解ではない。条の中身と成り立ちは「サービス設計12箇条とは」、第1条の手順は「サービス設計12箇条の第1条を、実際にやる」が持つ。第2条から第12条の表は作りかけ。技術の選定・接点の設計・契約は扱わない。
+  使いどき：12箇条に沿ってサービスを設計していて、ある条がこのサイトのどのページにつながるかを知りたいとき。
   文責は Claude。
   ============================================================================
 -->
@@ -37,17 +37,17 @@
     <meta name="pd-page-status" content="draft">
     <meta name="pd-knowledge-type" content="adapter">
     <meta name="pd-dita-type" content="concept">
-    <meta name="pd-dita-note" content="読む：サービス設計12箇条の一条ずつに、このサイトのつなぎ先と境目を並べる説明。読み手が何かを行う形ではない">
-    <meta name="pd-adapts-hub" content="サービス設計12箇条を、実際にやる">
-    <meta name="pd-adapts-members" content="第1条 利用者のニーズから出発する | 第2条 事実を詳細に把握する | 第3条 エンドツーエンドで考える | 第4条 全ての関係者に気を配る | 第5条 サービスはシンプルにする | 第6条 デジタル技術を徹底的に活用する | 第7条 利用者の日常体験に溶け込む | 第8条 自分で作りすぎない | 第9条 オープンにサービスを作る | 第10条 何度も繰り返す | 第11条 一遍にやらず、一貫してやる | 第12条 情報システムではなくサービスを作る | reader/guide-ds120.html | reader/requirements-help.html | reader/project-pattern-adapter.html">
+    <meta name="pd-dita-note" content="読む：サービス設計12箇条の一条ずつを、このサイトの言葉で読み替えて並べる説明。読み手が何かを行う形ではない">
+    <meta name="pd-adapts-hub" content="12箇条を、このサイトの言葉で読む">
+    <meta name="pd-adapts-members" content="第1条 利用者のニーズから出発する | 第2条 事実を詳細に把握する | 第3条 エンドツーエンドで考える | 第4条 全ての関係者に気を配る | 第5条 サービスはシンプルにする | 第6条 デジタル技術を徹底的に活用する | 第7条 利用者の日常体験に溶け込む | 第8条 自分で作りすぎない | 第9条 オープンにサービスを作る | 第10条 何度も繰り返す | 第11条 一遍にやらず、一貫してやる | 第12条 情報システムではなくサービスを作る | reader/what-is-service-design-12.html | reader/service-design-12-1.html | reader/guide-ds120.html | reader/requirements-help.html | reader/project-pattern-adapter.html">
     <meta name="pd-adapts-ground" content="same-object | 12箇条とこのサイトは、人に向けた何かを人と作っていく同じ仕事を見ている。条は何を大切にするかを、このサイトは受け取る人ごとの聞こえ方の違い・やろうとする人の心の動き・構想の組み立て・任せ方を見ている、と読む">
     <title>サービス設計12箇条で、このサイトはどこに役立つか | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/service-design-12.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
-    <meta name="description" content="デジタル庁の「サービス設計12箇条」の条を、このサイトのやり方と概念につなぐガイド。条文のゴールごとに、配慮する・調べる・検討することと、使うやり方と概念、手に入るものを表で並べる。手が止まった所からも引ける。政府の実践ガイドブック（DS-120）が示す進め方と、同じ一言が自我の発達段階によってどう違って聞こえそうかは、条ごとの畳みに置く。ほかの外の指針をこのサイトにつなぐときの形も置く。">
+    <meta name="description" content="デジタル庁の「サービス設計12箇条」を、一条ずつ、このサイトの言葉に読み替えるアダプタ。読み替えのもとになったページと、条を実際にやるときに開く所を、一つの表に並べる。条をまたいで見えることと、このサイトでは扱わない所も置く。">
     <meta property="og:title" content="サービス設計12箇条で、このサイトはどこに役立つか">
-    <meta property="og:description" content="デジタル庁の「サービス設計12箇条」の条を、このサイトのやり方と概念につなぐガイド。条文のゴールごとに、配慮する・調べる・検討することと、使うやり方と概念、手に入るものを表で並べる。手が止まった所からも引ける。政府の実践ガイドブック（DS-120）が示す進め方と、同じ一言が自我の発達段階によってどう違って聞こえそうかは、条ごとの畳みに置く。ほかの外の指針をこのサイトにつなぐときの形も置く。">
+    <meta property="og:description" content="デジタル庁の「サービス設計12箇条」を、一条ずつ、このサイトの言葉に読み替えるアダプタ。読み替えのもとになったページと、条を実際にやるときに開く所を、一つの表に並べる。条をまたいで見えることと、このサイトでは扱わない所も置く。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/service-design-12.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
@@ -69,8 +69,8 @@
         {
           "@type": "Article",
           "headline": "サービス設計12箇条で、このサイトはどこに役立つか",
-          "description": "デジタル庁の「サービス設計12箇条」の条を、このサイトのやり方と概念につなぐガイド。条文のゴールごとに、配慮する・調べる・検討することと、使うやり方と概念、手に入るものを表で並べる。手が止まった所からも引ける。政府の実践ガイドブック（DS-120）が示す進め方と、同じ一言が自我の発達段階によってどう違って聞こえそうかは、条ごとの畳みに置く。ほかの外の指針をこのサイトにつなぐときの形も置く。",
-          "keywords": "サービス設計12箇条, サービスデザイン, デジタル庁, DS-100, DS-120, 行政サービス, アダプタ, プロジェクトデザイン, プロジェクトデザイン論",
+          "description": "デジタル庁の「サービス設計12箇条」を、一条ずつ、このサイトの言葉に読み替えるアダプタ。読み替えのもとになったページと、条を実際にやるときに開く所を、一つの表に並べる。条をまたいで見えることと、このサイトでは扱わない所も置く。",
+          "keywords": "サービス設計12箇条, サービスデザイン, デジタル庁, 行政サービス, プロジェクトデザイン, プロジェクトデザイン論, DS-100, DS-120, アダプタ",
           "url": "https://uminomae.github.io/project-design-theory/reader/service-design-12.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/service-design-12.html",
           "inLanguage": "ja",
@@ -94,7 +94,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「サービス設計12箇条で、このサイトはどこに役立つか」のページです（工事中）。デジタル庁の「サービス設計12箇条」の条を、このサイトのやり方と概念につなぐガイド。条文のゴールごとに、配慮する・調べる・検討することと、使うやり方と概念、手に入るものを表で並べる。手が止まった所からも引ける。政府の実践ガイドブック（DS-120）が示す進め方と、同じ一言が自我の発達段階によってどう違って聞こえそうかは、条ごとの畳みに置く。ほかの外の指針をこのサイトにつなぐときの形も置く。</p>
+        <p>これは「サービス設計12箇条で、このサイトはどこに役立つか」のページです（工事中）。デジタル庁の「サービス設計12箇条」を、一条ずつ、このサイトの言葉に読み替えるアダプタ。読み替えのもとになったページと、条を実際にやるときに開く所を、一つの表に並べる。条をまたいで見えることと、このサイトでは扱わない所も置く。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -107,13 +107,15 @@
             </div>
             <header class="reader-hero">
                 <h1>サービス設計12箇条で、このサイトはどこに役立つか</h1>
-                <p class="reader-subtitle">条文のゴールから、使うやり方と概念へ</p>
+                <p class="reader-subtitle">十二の条を、このサイトの言葉で読む</p>
             </header>
             <article class="reader-article prose-block">
 <!--BODY-->
             </article>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="what-is-service-design-12.html">サービス設計12箇条とは</a> ・
+                <a href="service-design-12-1.html">サービス設計12箇条の第1条を、実際にやる</a> ・
                 <a href="guide-ds120.html">デジタル庁の DS-120 に接続する</a> ・
                 <a href="requirements-help.html">このサイトは、要件定義のどこに役立つか</a> ・
                 <a href="method-design.html">プロジェクトの進め方をデザインする</a> ・

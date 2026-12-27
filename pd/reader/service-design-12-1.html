@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/service-design-12-1.html を直接編集しないでください。
+  正本:   knowledge/research/service-design-12/READER-service-design-12-1.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「サービス設計12箇条の第1条を、実際にやる」のページです（工事中）。第1条「利用者のニーズから出発する」を、五つの手順と窓口の一場面の例で書くやり方のページ。手順と場面は Claude の案と作った例。段階ごとの聞こえ方は推測で、人を段階で判定するためのものではない。
+  使いどき：第1条に沿って利用者を理解しようとして、何から手を付けるかに迷ったとき。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-dita-type" content="pdPractice">
+    <meta name="pd-dita-note" content="読む：pdPractice：第1条を五つの手順に分け、手順ごとに確かめる問いと、次へ渡すものと、例を並べる">
+    <title>サービス設計12箇条の第1条を、実際にやる | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/service-design-12-1.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="サービス設計12箇条の第1条「利用者のニーズから出発する」を、五つの手順にする。自分の感じを分けてから相手に寄り、失いたくないものと聞こえ方で利用者像を分け、要求の下の望みを聞き、困りごとに名前を付け、失われないものから伝えて直す。窓口の一場面の例を通す。">
+    <meta property="og:title" content="サービス設計12箇条の第1条を、実際にやる">
+    <meta property="og:description" content="サービス設計12箇条の第1条「利用者のニーズから出発する」を、五つの手順にする。自分の感じを分けてから相手に寄り、失いたくないものと聞こえ方で利用者像を分け、要求の下の望みを聞き、困りごとに名前を付け、失われないものから伝えて直す。窓口の一場面の例を通す。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/service-design-12-1.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="サービス設計12箇条の第1条を、実際にやる">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-28">
+    <meta property="article:modified_time" content="2026-12-28">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "サービス設計12箇条の第1条を、実際にやる",
+          "description": "サービス設計12箇条の第1条「利用者のニーズから出発する」を、五つの手順にする。自分の感じを分けてから相手に寄り、失いたくないものと聞こえ方で利用者像を分け、要求の下の望みを聞き、困りごとに名前を付け、失われないものから伝えて直す。窓口の一場面の例を通す。",
+          "keywords": "サービス設計12箇条, サービスデザイン, デジタル庁, 行政サービス, プロジェクトデザイン, プロジェクトデザイン論, 利用者理解, ニーズ, ペルソナ",
+          "url": "https://uminomae.github.io/project-design-theory/reader/service-design-12-1.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/service-design-12-1.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-28",
+          "dateModified": "2026-12-28",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "サービス設計12箇条"}, {"@type": "Thing", "name": "利用者のニーズ"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。問いを出した"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「サービス設計12箇条の第1条を、実際にやる」のページです（工事中）。サービス設計12箇条の第1条「利用者のニーズから出発する」を、五つの手順にする。自分の感じを分けてから相手に寄り、失いたくないものと聞こえ方で利用者像を分け、要求の下の望みを聞き、困りごとに名前を付け、失われないものから伝えて直す。窓口の一場面の例を通す。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2026-12-28<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/service-design-12/READER-service-design-12-1.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>サービス設計12箇条の第1条を、実際にやる <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">利用者のニーズから出発する、五つの手順</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="sd1-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が、サービス設計12箇条の第1条を、このサイトのやり方と概念を使う手順にしています。</p>
+<p>問い：「利用者のニーズから出発する」は、何をすればできるのでしょうか。</p>
+<p>今のところの答え：自分の感じを脇に分けることから始め、恐れと聞こえ方の違いを見て、重なった困りごとに名前を付けます。</p>
+<p>骨格：五つの手順を窓口の例と一緒にたどり、使う前の注意へ進みます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>第1条は「利用者のニーズから出発する」です。サービスを作る人は、何から手を付ければよいのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>第1条の説明を五つのゴールに分け、それぞれを一つの手順にしました。下の表で全体を見て、要る所から開いてください。</p>
+</div>
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>第1条のゴール</th>
+<th>すること</th>
+<th>手に入るもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="第1条のゴール">1 利用者の視点に立つ</td>
+<td data-label="すること"><a href="#sd1-1">自分の感じを分けて、寄る</a></td>
+<td data-label="手に入るもの">自分の感じと分けた、相手の感じの書き留め</td>
+</tr>
+<tr>
+<td data-label="第1条のゴール">2 いろいろな利用者像を思い描く</td>
+<td data-label="すること"><a href="#sd1-2">恐れと聞こえ方で分ける</a></td>
+<td data-label="手に入るもの">恐れと聞こえ方まで入った利用者像</td>
+</tr>
+<tr>
+<td data-label="第1条のゴール">3 何が必要かを考える</td>
+<td data-label="すること"><a href="#sd1-3">要求の下の望みを聞く</a></td>
+<td data-label="手に入るもの">利用者像ごとの、望みの一文</td>
+</tr>
+<tr>
+<td data-label="第1条のゴール">4 課題を浮き彫りにする</td>
+<td data-label="すること"><a href="#sd1-4">内と外に分けて名付ける</a></td>
+<td data-label="手に入るもの">名前の付いた課題</td>
+</tr>
+<tr>
+<td data-label="第1条のゴール">5 サービスの向上につなげる</td>
+<td data-label="すること"><a href="#sd1-5">失われないものから直す</a></td>
+<td data-label="手に入るもの">直した手続きと案内、見直す条件</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details id="fig-service-design-12-1-uml-props" data-peek hidden><summary>第1条を実際にやる手順の図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラスの箱の中に、操作を順に行う流れ（アクティビティ図）を描いたもの</li>
+<li>ページの種類（ナレッジタイプ）：やり方（proc）</li>
+<li>クラス：「サービス設計12箇条」</li>
+<li>操作：「1. 自分の感じを分けて、寄る」「2. 恐れと聞こえ方で分ける」「3. 要求の下の望みを聞く」「4. 内と外に分けて名付ける」「5. 失われないものから直す」</li>
+<li>行う人：「サービスを作る人」</li>
+<li>順に渡すもの：「相手の感じの書き留め」→「恐れと聞こえ方まで入った利用者像」→「望みの一文」→「名前の付いた課題」→「直した手続きと案内、見直す条件」。戻る線：［別の困りごと］なら 1 へ、［見直す条件に当たった］なら 4 へ</li>
+<li>読み取り元：operations の印と、章・表</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>第1条を実際にやる手順の図</b> <a class="info-i" href="#fig-service-design-12-1-uml-props" aria-label="第1条を実際にやる手順の図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-service-design-12-1-uml" data-zoom data-zoom-title="第1条を実際にやる手順の図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 510" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="サービス設計12箇条の箱の中に、第1条の五つの手順が順に並ぶ図。自分の感じを分けて寄る・恐れと聞こえ方で分ける・要求の下の望みを聞く・内と外に分けて名付ける・失われないものから直す。行う人は、サービスを作る人。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(0 130)">
+<rect x="20" y="16" width="1460" height="348" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="what-is-service-design-12.html" aria-label="「サービス設計12箇条」のページへ"><title>「サービス設計12箇条」のページへ</title>
+<rect class="uml-link__hit" x="26" y="19" width="1448" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="750.0" y="50" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">サービス設計12箇条</text>
+<path transform="translate(1456 22) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<line x1="20" y1="68" x2="1480" y2="68" stroke="#334155" stroke-width="2"/>
+<circle cx="68" cy="236" r="13" fill="#0f172a"/>
+<path d="M81.0,236 H113.0 M104.0,230 L113.0,236 L104.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M115.0,236 L132.0,219 L149.0,236 L132.0,253 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<path d="M149.0,236 H173.0 M164.0,230 L173.0,236 L164.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#1-自分の感じを分けて寄る--利用者の視点に立つ" aria-label="「1. 自分の感じを分けて、寄る」の章へ"><title>「1. 自分の感じを分けて、寄る」の章へ</title>
+<rect x="175.0" y="190.0" width="100.7" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="225.4" y="213.7" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">1.</text>
+<text class="uml-link__name" x="225.4" y="228.0" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">自分の感じを分</text>
+<text class="uml-link__name" x="225.4" y="242.3" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">けて、寄る()</text>
+<text x="225.4" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
+</a>
+<path d="M275.7,236 H299.7 M290.7,230 L299.7,236 L290.7,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="301.7" y="204.0" width="65.5" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="334.5" y="225.7" font-size="11" text-anchor="middle" fill="#0f172a">相手の感</text>
+<text x="334.5" y="240.0" font-size="11" text-anchor="middle" fill="#0f172a">じの書き</text>
+<text x="334.5" y="254.3" font-size="11" text-anchor="middle" fill="#0f172a">留め</text>
+<path d="M367.2,236 H391.2 M382.2,230 L391.2,236 L382.2,242" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#2-恐れと聞こえ方で分ける--いろいろな利用者像を思い描く" aria-label="「2. 恐れと聞こえ方で分ける」の章へ"><title>「2. 恐れと聞こえ方で分ける」の章へ</title>
+<rect x="393.2" y="190.0" width="100.7" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="443.6" y="213.7" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">2.</text>
+<text class="uml-link__name" x="443.6" y="228.0" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">恐れと聞こえ方</text>
+<text class="uml-link__name" x="443.6" y="242.3" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">で分ける()</text>
+<text x="443.6" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
+</a>
+<path d="M493.9,236 H517.9 M508.9,230 L517.9,236 L508.9,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="519.9" y="204.0" width="65.5" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="552.7" y="218.5" font-size="11" text-anchor="middle" fill="#0f172a">恐れと聞</text>
+<text x="552.7" y="232.8" font-size="11" text-anchor="middle" fill="#0f172a">こえ方ま</text>
+<text x="552.7" y="247.1" font-size="11" text-anchor="middle" fill="#0f172a">で入った</text>
+<text x="552.7" y="261.4" font-size="11" text-anchor="middle" fill="#0f172a">利用者像</text>
+<path d="M585.4,236 H609.4 M600.4,230 L609.4,236 L600.4,242" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#3-要求の下の望みを聞く--何が必要かを考える" aria-label="「3. 要求の下の望みを聞く」の章へ"><title>「3. 要求の下の望みを聞く」の章へ</title>
+<rect x="611.4" y="190.0" width="100.7" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="661.8" y="213.7" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">3.</text>
+<text class="uml-link__name" x="661.8" y="228.0" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">要求の下の望み</text>
+<text class="uml-link__name" x="661.8" y="242.3" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">を聞く()</text>
+<text x="661.8" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
+</a>
+<path d="M712.1,236 H736.1 M727.1,230 L736.1,236 L727.1,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="738.1" y="204.0" width="65.5" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="770.9" y="231.4" font-size="16" text-anchor="middle" fill="#0f172a">望みの</text>
+<text x="770.9" y="252.2" font-size="16" text-anchor="middle" fill="#0f172a">一文</text>
+<path d="M803.6,236 H827.6 M818.6,230 L827.6,236 L818.6,242" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M829.6,236 L846.6,219 L863.6,236 L846.6,253 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<path d="M863.6,236 H887.6 M878.6,230 L887.6,236 L878.6,242" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#4-内と外に分けて名付ける--課題を浮き彫りにする" aria-label="「4. 内と外に分けて名付ける」の章へ"><title>「4. 内と外に分けて名付ける」の章へ</title>
+<rect x="889.6" y="190.0" width="100.7" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="940.0" y="213.7" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">4.</text>
+<text class="uml-link__name" x="940.0" y="228.0" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">内と外に分けて</text>
+<text class="uml-link__name" x="940.0" y="242.3" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">名付ける()</text>
+<text x="940.0" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
+</a>
+<path d="M990.3,236 H1014.3 M1005.3,230 L1014.3,236 L1005.3,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="1016.3" y="204.0" width="65.5" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="1049.1" y="232.5" font-size="12" text-anchor="middle" fill="#0f172a">名前の付</text>
+<text x="1049.1" y="248.1" font-size="12" text-anchor="middle" fill="#0f172a">いた課題</text>
+<path d="M1081.8,236 H1105.8 M1096.8,230 L1105.8,236 L1096.8,242" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#5-失われないものから直す--サービスの向上につなげる" aria-label="「5. 失われないものから直す」の章へ"><title>「5. 失われないものから直す」の章へ</title>
+<rect x="1107.8" y="190.0" width="100.7" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="1158.2" y="213.7" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">5.</text>
+<text class="uml-link__name" x="1158.2" y="228.0" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">失われないもの</text>
+<text class="uml-link__name" x="1158.2" y="242.3" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">から直す()</text>
+<text x="1158.2" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
+</a>
+<path d="M1208.5,236 H1232.5 M1223.5,230 L1232.5,236 L1223.5,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="1234.5" y="204.0" width="65.5" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="1267.3" y="218.5" font-size="11" text-anchor="middle" fill="#0f172a">直した手</text>
+<text x="1267.3" y="232.8" font-size="11" text-anchor="middle" fill="#0f172a">続きと案</text>
+<text x="1267.3" y="247.1" font-size="11" text-anchor="middle" fill="#0f172a">内、</text>
+<text x="1267.3" y="261.4" font-size="11" text-anchor="middle" fill="#0f172a">見直す条件</text>
+<path d="M1300.0,236 H1324.0 M1315.0,230 L1324.0,236 L1315.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M1326.0,236 L1343.0,219 L1360.0,236 L1343.0,253 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><text x="1362.0" y="224" font-size="16" fill="#334155">[else]</text>
+<path d="M1360.0,236 H1411.0 M1402.0,230 L1411.0,236 L1402.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<circle cx="1428.0" cy="236" r="15" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="1428.0" cy="236" r="9" fill="#0f172a"/>
+<path d="M1343.0,219 V122 H132.0 V217 M126.0,206 L132.0,217 L138.0,206" fill="none" stroke="#c2410c" stroke-width="2"/><text x="737.5" y="110" font-size="18" text-anchor="middle" fill="#c2410c">[別の困りごと]</text>
+<path d="M1343.0,253 V336 H846.6 V255 M840.6,266 L846.6,255 L852.6,266" fill="none" stroke="#1d4ed8" stroke-width="2"/><text x="1094.8" y="324" font-size="18" text-anchor="middle" fill="#1d4ed8">[見直す条件に当たった]</text>
+</g>
+<g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="750.0" cy="24" r="11"/><path d="M750.0,35 V64 M730.0,46 H770.0 M750.0,64 L735.0,86 M750.0,64 L765.0,86"/></g>
+<text x="750.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">サービスを作る人</text>
+<path d="M750.0,120 V144 M744.0,133 L750.0,144 L756.0,133" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<text x="764.0" y="139.0" font-size="15" fill="#0f766e">行う</text>
+</svg>
+<figcaption>第1条の五つの手順と、つながるページ（手順の節から描いた図）</figcaption>
+</figure>
+
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>五つのゴールは、2020 年の実行計画の説明を Claude が分けて言い直したものです。手順は Claude の案で、このとおりに進めるとうまくいくかは確かめていません。</li><li>場面と、出てくる人の言葉は、Claude が作った例です。利用者の実際の望みの根拠に使わないでください。</li><li>段階ごとの「どう聞こえそうか」は、原典の段階の記述からの Claude の推測です。利用者や職員を段階に当てはめて判定するために使わないでください。</li></ul></details>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="例に使う場面" open><summary><h2 class="sec-h2">例に使う場面</h2></summary><div class="secbody">
+
+
+<p><a id="sd1-scene"></a>どの手順の例も、次の一つの場面で通します。場面も、出てくる言葉も、Claude が作りました。</p>
+<blockquote class="reader-callout">
+<p>来月から、申請はオンラインでできます。ご不明な点は、窓口でお尋ねください。</p>
+</blockquote>
+<p>役所がこの案内を貼った日、七十代の人が窓口に来て、「紙は、もうもらえないのか」と少し強い声で言いました。</p>
+</div></details><details class="sec" id="利用者のニーズから出発する手順" open><summary><h2 class="sec-h2">利用者のニーズから出発する手順</h2></summary><div class="secbody">
+
+
+<p><a id="sd1-steps"></a>番号は、読むための順です。慣れた人の中では、強い声を聞いた一瞬に重なって起きているのかもしれません。直したあとで見直す条件に当たったら、四つめの名付けへ戻ります。別の困りごとが見えたら、一つめから始めます。</p>
+<h3 id="1-自分の感じを分けて寄る--利用者の視点に立つ">1　自分の感じを分けて、寄る — 利用者の視点に立つ</h3>
+<p><a id="sd1-1"></a>はじめに、<a href="psyche-asis.html#pa-zero">見る側の心を静めて</a>、自分の感じを名指します。次に、<a href="psyche-asis.html#溶け込み戻って分けて見る">相手の側へ溶け込み、戻って、分けて見ます</a>。分け目の考え方は「<a href="self-other-boundary.html#分けて分け合う">自他境界とは</a>」にあります。</p>
+<p>確かめる問い：</p>
+<ul>
+<li>自分は、いま何を感じ、何を守りたいのか</li>
+<li>湧いた感じは、自分のものか、相手のものか</li>
+</ul>
+<details class="acc"><summary>例 — 窓口では（1）</summary>
+
+<p>「視点に立て」と言われて、すぐ相手の気持ちを想像すると、自分の気持ちを相手の中に見てしまうことがあります。先に、自分の側を見ます。</p>
+<p>強い声を聞いた職員には、<span class="onomatopoeia">〈むっ〉</span>とした感じが湧くかもしれません。後ろに列ができていて、急いでもいます。止観は、心の動きを静めて、あるがままを観ることです。湧いたものを、直そうとせず、「むっとしている」「急いでいる」と一つずつ指さします。これが、自分の側の基準になります。</p>
+<p>次に、相手の側へ寄ります。pjdhiro は、境を薄くして溶け込み、あとで戻って分けます。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro のやり方：</strong>他者といるときに、その時だけイレギュラーなものが湧いたら、自分の内側から湧いたのか、他者から侵入されたものかを一度疑うようにしています。もちろん、それを確かめることはできません。</p>
+</blockquote>
+<p>いつもの自分には無い<span class="onomatopoeia">〈ぽつん〉</span>とした心細さが混ざっていたなら、それは相手から来たものかもしれません。「怒っている人」に見えていた人が、「心細い人かもしれない」に変わります。確かめられないので、仮のまま書き留めます。</p>
+<p>人の気持ちがうつってくる感じが、よく分からない人もいます。その場合は、<a href="empathy.html#相手の心を推し量る心の理論と視点取得">考えて推し量る道</a>があります。二つめの手順の表は、そのためにも使えます。</p>
+</details>
+
+<h3 id="2-恐れと聞こえ方で分ける--いろいろな利用者像を思い描く">2　恐れと聞こえ方で分ける — いろいろな利用者像を思い描く</h3>
+<p><a id="sd1-2"></a>年齢や暮らし方が同じ人を、<a href="protected-holes.html#恐れの種類を一旦どう定義するか">何を失いたくないか</a>で分けます。<a href="psyche-asis.html#pa-81">性格と発達にも照らし合わせます</a>。職員も、利用者に入れます。</p>
+<p>確かめる問い：</p>
+<ul>
+<li>属性の同じ人が、何を失いたくないかで、どう分かれるか</li>
+<li>同じ案内が、人によってどう聞こえるか</li>
+</ul>
+<p>同じ案内を、段階ごとにも読み直します。何が脅威に見えるかが、<a href="developmental-stages.html#ds-threat">自我の発達段階</a>によって変わるからです。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>根拠にした原典の記述</th>
+<th>案内がどう聞こえそうか（推測）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段階">自己保護（2/3）</td>
+<td data-label="根拠にした原典の記述">知られるほどつけこまれる（p.26）、支配され、操られ、だまされる（p.27）</td>
+<td data-label="案内がどう聞こえそうか（推測）">尋ねたら、何を知られ、何を求められるのかを先に見るかもしれない。窓口で困っていると言わずに帰ることもありそう</td>
+</tr>
+<tr>
+<td data-label="段階">順応（3）</td>
+<td data-label="根拠にした原典の記述">はっきりした指示を好む、人に認められることにかかる値打ち（p.34）</td>
+<td data-label="案内がどう聞こえそうか（推測）">「できます」だけでは、どちらでするのが正しいのかが決まらないかもしれない。皆はどうしているかを知りたくなりそう</td>
+</tr>
+<tr>
+<td data-label="段階">専門家（3/4）</td>
+<td data-label="根拠にした原典の記述">細部に目が向く（p.37）、弱みを見せない（p.40）</td>
+<td data-label="案内がどう聞こえそうか（推測）">手順の抜けや、言葉の不正確さが目に付くかもしれない。分からないときも、「分からない」でなく「書き方が悪い」と言いそう</td>
+</tr>
+<tr>
+<td data-label="段階">達成者（4）</td>
+<td data-label="根拠にした原典の記述">計画的に進め、見直す（p.42）、前進と統制を失う（p.50）</td>
+<td data-label="案内がどう聞こえそうか（推測）">何分で済み、いつ結果が出るかを読み取ろうとするかもしれない。見通しが書いていないと、進めにくいと感じそう</td>
+</tr>
+<tr>
+<td data-label="段階">多元（4/5）</td>
+<td data-label="根拠にした原典の記述">違いそのものが関心の中心、序列を抑圧と見る（p.59）</td>
+<td data-label="案内がどう聞こえそうか（推測）">オンラインを使えない人はどうなるのか、誰がこの形に決めたのかが気になるかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">戦略家（5）</td>
+<td data-label="根拠にした原典の記述">幅広い人を包む（p.62）、逆説と解けない問いを抱える（p.71）</td>
+<td data-label="案内がどう聞こえそうか（推測）">早く済む人と、置いていかれる人を、両方見るかもしれない。作った側の事情も合わせて考えそう</td>
+</tr>
+<tr>
+<td data-label="段階">構成への気づき（5/6）</td>
+<td data-label="根拠にした原典の記述">良い・悪いを判断する癖（pp.80–81）、理解してくれる人はいない（p.85）</td>
+<td data-label="案内がどう聞こえそうか（推測）">「ご不明な点」という区切りも、作った側が引いたものだと見えるかもしれない。そう言っても伝わらないと思い、黙っていそう</td>
+</tr>
+<tr>
+<td data-label="段階">ユニティブ（6）</td>
+<td data-label="根拠にした原典の記述">目標に執着しない、超然として見える（p.88）</td>
+<td data-label="案内がどう聞こえそうか（推測）">変わることを、急いで良い・悪いに分けずに受け取るかもしれない。関心が無いように見えることもありそう</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>「これがふつうだ」と感じる行があれば、案内を書いた自分の受け取り方に近いのかもしれません。ほかの行が、思い描けていなかった利用者像になります。</p>
+<details class="acc"><summary>注 — 段階の表の限り</summary>
+
+<p>段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>自我の発達段階とは</a>」）。人を段階で分けるための表でもありません。聞こえ方は、原典の段階の記述からの Claude の推測です。</p>
+</details>
+
+<details class="acc"><summary>例 — 窓口では（2）</summary>
+
+<p>「七十代・一人暮らし・スマートフォンあり」と書いても、なぜ強い声になったのかは出てきません。属性の同じ人でも、失いたくないものは違います。心が無意識に守ろうとする弱い所を、このサイトでは<a href="protected-holes.html#恐れの種類を一旦どう定義するか">守りたい穴</a>と呼んでいます。候補を、一つに決めずに並べます。</p>
+<ul>
+<li>できないと感じること：自分で済ませてきたことが、済ませられなくなる</li>
+<li>恥をかくこと：分からない姿を、後ろに並ぶ人に見られる</li>
+<li>つながりが切れること：窓口の人と話す機会が、無くなる</li>
+</ul>
+<p>職員も利用者です。新しい画面を説明する人には、答えられずに責められるおそれがあるかもしれません。その人が身構えると、相手の心細さは目に入りにくくなります。</p>
+<p>ここで並べたものは、人に貼る札ではありません。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>分析の精度は詰めません。医師ではないので、目的が違います。</p>
+</blockquote>
+<p>どれが当たりかを決めずに、候補の全部に応えられる聞き方と直し方を探します。</p>
+</details>
+
+<h3 id="3-要求の下の望みを聞く--何が必要かを考える">3　要求の下の望みを聞く — 何が必要かを考える</h3>
+<p><a id="sd1-3"></a>口に出た言葉を<a href="negotiation.html#ng-details">要求と望みに分け</a>、<a href="defense-mechanisms.html#聞き返す聞き方は抵抗を呼びにくい">聞き返して</a>、望みのほうを確かめます。</p>
+<p>確かめる問い：</p>
+<ul>
+<li>口に出た要求の下に、どんな望みがあるか</li>
+<li>言えずにいることは何か</li>
+</ul>
+<details class="acc"><summary>例 — 窓口では（3）</summary>
+
+<p>出てきた言葉は「紙がほしい」です。これは要求で、その下に望みがあるかもしれません。「紙は廃止です」と返せば要求で終わり、「では紙を残します」と返しても、望みは分からないままです。</p>
+<p>候補が三つあるので、どれにも障らない聞き方をします。「なぜオンラインではだめなのですか」は、できないことを責める問いに聞こえるかもしれません。「紙だと、どんなところが助かりますか」と尋ね、返ってきた言葉を、そのまま返します。</p>
+<p>「前に画面でやったら、途中で消えてね」「途中で、消えたんですね」「聞く人もいなくて、最初からやり直した」</p>
+<p>望みが見えてきました。紙そのものよりも、<strong>間違えたときに、一人にならず、その場で直せること</strong>です。同じことを、別の利用者像の人にも聞きます。夜に入力する会社員は「電話がつながらない時間に止まると、翌日まで進めない」と言い、職員は「途中の画面が見えないので、電話では助けられない」と言いました。</p>
+</details>
+
+<h3 id="4-内と外に分けて名付ける--課題を浮き彫りにする">4　内と外に分けて名付ける — 課題を浮き彫りにする</h3>
+<p><a id="sd1-4"></a>困りごとを、<a href="psyche-asis.html#穴圧耐性">その人の内のことと、環境の側のこと</a>に分けます。ほかの人の困りごとと重なる所を<a href="project-pattern-facade.html#4-名付ける--線に関係の名前を付ける">丸で囲み、線で結び、名付けます</a>。</p>
+<p>確かめる問い：</p>
+<ul>
+<li>困りごとは、内と外の何が重なって起きたか</li>
+<li>ほかの人の困りごとと、どこでつながるか</li>
+</ul>
+<details class="acc"><summary>例 — 窓口では（4）</summary>
+
+<p>聞いた話を、人の内側のことと、環境の側のことに分けます。<a href="psyche-asis.html#穴圧耐性">穴・圧・耐性</a>の三つを使います。</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>七十代の人</th>
+<th>夜に入力する会社員</th>
+<th>職員</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="">穴（守りたい弱い所）</td>
+<td data-label="七十代の人">できない自分を見られる</td>
+<td data-label="夜に入力する会社員">約束の日に遅れる</td>
+<td data-label="職員">答えられずに責められる</td>
+</tr>
+<tr>
+<td data-label="">圧（外からの負荷）</td>
+<td data-label="七十代の人">後ろの列、消える画面</td>
+<td data-label="夜に入力する会社員">締切、つながらない電話</td>
+<td data-label="職員">長い列、見えない相手の画面</td>
+</tr>
+<tr>
+<td data-label="">耐性（持ちこたえる力）を下げるもの</td>
+<td data-label="七十代の人">前に一人でやり直した経験</td>
+<td data-label="夜に入力する会社員">一日働いたあとの疲れ</td>
+<td data-label="職員">相談できる人が、その場にいない</td>
+</tr>
+</tbody>
+</table></div>
+<p>三人の穴は、ばらばらです。圧の行を横に読むと、線がつながります。三人とも、同じ所で止まっています。その所を丸で囲み、名前を付けます。</p>
+<p>「デジタルが苦手な人への対応」と名付けると、直す先は、その人になります。「<strong>途中で止まると、一人になる</strong>」と名付けると、直す先は、手続きの途中になります。会社員も職員も、同じ名前の中に入ります。名前の付け方で、次に作るものが変わります。</p>
+</details>
+
+<h3 id="5-失われないものから直す--サービスの向上につなげる">5　失われないものから直す — サービスの向上につなげる</h3>
+<p><a id="sd1-5"></a>課題が消えた姿を<a href="kousou.html">構想し</a>、作るものを決めます。案内は<a href="loss-first.html">失われないもの</a>から書き、<a href="asis-tobe-loops.html#atl-when">やり方を見直す条件</a>も決めておきます。</p>
+<p>確かめる問い：</p>
+<ul>
+<li>変えると、誰が何を失うか</li>
+<li>外れたら、どこへ戻るか</li>
+</ul>
+<details class="acc"><summary>例 — 窓口では（5）</summary>
+
+<p>課題が消えた姿を、一文で<a href="kousou.html">構想</a>します。「途中で止まっても、そこから誰かと一緒に続けられる」。ここから、作るものの候補が出てきます。途中まで保存できること。止まった画面に、受付の番号が出ること。その番号で、窓口でも電話でも、職員が同じ画面を開けること。</p>
+<p>作る前に、変えることで誰が何を失うかを見ます。二つめの手順で並べた恐れが、ここで働きます。案内は、<a href="loss-first.html">失われないもの</a>から書きます。</p>
+<blockquote class="reader-callout">
+<p>窓口は、これまでどおり開いています。紙の申請もできます。来月からは、オンラインでも申請できます。途中で止まったら、画面の番号を窓口か電話でお知らせください。続きから、一緒に進めます。</p>
+</blockquote>
+<p>直した案内を、二つめの手順の表にもう一度当てます。はっきりした指示がほしい人は、することが分かるでしょうか。裏を探す人には、番号を伝えると何を知られるのかを、書き足すほうがよいかもしれません。</p>
+<p>最後に、見直す条件を決めます。「途中で止まった」という問い合わせが、直したあとも続いたら、画面の文言をまた直す前に、四つめの手順の<a href="asis-tobe-loops.html#atl-when">名付けまで戻ります</a>。課題の名前が、外れていたのかもしれません。</p>
+</details>
+
+</div></details><details class="sec" id="使う前に" open><summary><h2 class="sec-h2">使う前に</h2></summary><div class="secbody">
+
+
+<p><a id="sd1-before"></a></p>
+<ul>
+<li><strong>聞ける相手が要る</strong>：三つめの手順は、使う人に聞けることを前提にしています。聞けないうちに書いた望みは、仮のものです。</li>
+<li><strong>溶け込むのが合わない人もいる</strong>：人の気持ちがうつってくる感じが分からない人や、うつりすぎてつらい人は、一つめの手順を、<a href="empathy.html#相手の心を推し量る心の理論と視点取得">考えて推し量る道</a>で進められます。</li>
+<li><strong>人に貼る札にしない</strong>：利用者像は、聞き方と直し方を広げるための仮の像です。</li>
+<li><strong>手引きに任せる所</strong>：利用者の種類と人数の調べ方、典型になる人物像（ペルソナ）の作り方は、政府の実践ガイドブック（DS-120）にあります。</li>
+</ul>
+</div></details><details class="sec" id="保持論点"><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+<ul>
+<li>利用者に直に聞けない立場の人は、どこから始められるのか。</li>
+<li>利用者像を増やすほど決めにくくなるとき、どこで止めるのか。</li>
+</ul>
+</div></details><details class="sec" id="このページについて"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+<p><a id="sd1-method"></a>五つのゴールは、第1条の説明を Claude が分けて言い直したものです。手順は、このサイトのページから Claude が選んで組みました。pjdhiro が第1条をこう解釈すると、確かめたものではありません。十二の条の中での位置は「<a href="service-design-12.html">サービス設計12箇条で、このサイトはどこに役立つか</a>」に、条の成り立ちは「<a href="what-is-service-design-12.html">サービス設計12箇条とは</a>」にあります。</p>
+</div></details><details class="sec" id="出典" open><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+
+
+<p><a id="sd1-sources"></a></p>
+<ul>
+<li>閣議決定（2020）『デジタル・ガバメント実行計画』（2020 年 12 月 25 日）。2.1 節「『サービス設計 12 箇条』に基づくサービスデザイン思考の導入・展開」。<a href="https://web.archive.org/web/2022/https://cio.go.jp/sites/default/files/uploads/documents/2020_dg_all.pdf">Wayback の記録</a></li>
+<li>デジタル庁（2026）『デジタル・ガバメント推進標準ガイドライン実践ガイドブック』DS-120（2026-06-12 改定）。サービス・業務企画の章 pp.131–183。条ごとの頁は、第1条 pp.138–143、第2条 pp.146–153、第3条 pp.143–145・168、第4条 pp.166–167、第5条 pp.174–175、第6条 pp.175–176、第7条 p.167、第8条 pp.176–177、第9条 pp.173–174、第10条 pp.178–180、第11条 p.178、第12条 pp.174–176。引き継ぎ p.128。<a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/0af5ce68/20260715_resources_standard_guidelines_guideline_05.pdf">公式の PDF</a></li>
+<li>Cook-Greuter, S. R. (2013) <em>Nine Levels of Increasing Embrace in Ego Development</em>。条ごとの、聞こえ方の表の根拠。頁は論文の刷りの頁で、表の中に示した。<a href="https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf">Wayback の写し</a></li>
+</ul>
+</div></details>
+            </article>
+            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-org.html">経営学と金融を見るページ</a><a class="reader-trail__prev" rel="prev" href="service-design-12.html">← 前へ：サービス設計12箇条で、このサイトはどこに役立つか</a><a class="reader-trail__next" rel="next" href="what-is-service-design-12.html">次へ：サービス設計12箇条とは →</a></p></nav>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="service-design-12.html">サービス設計12箇条で、このサイトはどこに役立つか</a> ・
+                <a href="what-is-service-design-12.html">サービス設計12箇条とは</a> ・
+                <a href="guide-ds120.html">デジタル庁の DS-120 に接続する</a> ・
+                <a href="requirements-help.html">このサイトは、要件定義のどこに役立つか</a> ・
+                <a href="method-design.html">プロジェクトの進め方をデザインする</a> ・
+                <a href="design-rules.html">プロジェクトデザインの方法のデザイン</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

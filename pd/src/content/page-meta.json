@@ -630,6 +630,9 @@
   "reader/self-stage-circle.html": [
    "class"
   ],
+  "reader/service-design-12-1.html": [
+   "operations"
+  ],
   "reader/service-design-12.html": [
    "interface"
   ],
@@ -760,6 +763,9 @@
    "class"
   ],
   "reader/what-is-project-design.html": [
+   "class"
+  ],
+  "reader/what-is-service-design-12.html": [
    "class"
   ],
   "reader/witness-and-code.html": [
