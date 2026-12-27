@@ -7,18 +7,18 @@ import { prepare } from './uml-overview.js';
 
 const TEXT = {
   ja: {
-    word: '言葉', hint: '例：信頼', often: 'つながりの多い言葉', hits: '当てはまる言葉', rest: 'ほかに当てはまる言葉', all: '全体を見る', stop: '回転を止める', turn: '回転させる',
+    word: '言葉', hint: '例：信頼', often: 'つながりの多い言葉', hits: '当てはまる言葉', rest: 'ほかに当てはまる言葉', clear: '選んだ言葉を消す', stop: '回転を止める', turn: '回転させる',
     lead: '図の中の言葉を押すか、上の欄に言葉を入れます。', inner: 'Falling（引かれてなってしまうこと）に近い言葉ほど、内側に置いています。',
     none: 'この言葉の名のページは、見つかりませんでした。本文の中までは、「サイト内を探す」で引けます。', find: 'サイト内を探す',
-    open: (n) => `「${n}」のページを開く`, near: 'つながる言葉', apart: 'この言葉は、まだ図の中の言葉とつながっていません。', more: 'つながりの中身を、UML全体図で見る',
+    open: (n) => `「${n}」のページを開く`, go: 'ページを開く', near: 'つながる言葉', apart: 'この言葉は、まだ図の中の言葉とつながっていません。', more: 'つながりの中身を、UML全体図で見る',
     ball: '言葉のつながりの、三次元の図。指かマウス、矢印キーで回せます。中身は、上の言葉の欄からも読めます',
     kind: (k) => k,
   },
   en: {
-    word: 'Word', hint: 'e.g. 信頼', often: 'Most connected words', hits: 'Matching words', rest: 'Other matching words', all: 'Show all', stop: 'Stop rotating', turn: 'Rotate',
+    word: 'Word', hint: 'e.g. 信頼', often: 'Most connected words', hits: 'Matching words', rest: 'Other matching words', clear: 'Clear the chosen word', stop: 'Stop rotating', turn: 'Rotate',
     lead: 'Press a word in the map, or type one in the box above. The words and their pages are in Japanese.', inner: 'Words closer to Falling (what we are drawn into) sit further inside.',
     none: 'No page is named with this word. “Search this site” also looks inside the text.', find: 'Search this site',
-    open: (n) => `Open the page “${n}”`, near: 'Connected words', apart: 'This word is not yet connected to the words in the map.', more: 'See what each connection means (UML overview map)',
+    open: (n) => `Open the page “${n}”`, go: 'Open the page', near: 'Connected words', apart: 'This word is not yet connected to the words in the map.', more: 'See what each connection means (UML overview map)',
     ball: 'A three-dimensional map of connected words. Rotate it with a finger, a mouse or the arrow keys. The same words can be reached from the word box above',
     kind: (k) => ({ 一般的な概念: 'General concept', このサイトの言葉: 'Word of this site', 一般的ではない他者の論: 'Less common theory by others', 'やり方・手順': 'Method' })[k],
   },
@@ -42,19 +42,17 @@ export async function mountWords(place, lang) {
   input.type = 'search';
   input.autocomplete = 'off';
   input.enterKeyHint = 'search';
-  const all = button('hw-all', '', () => { input.value = ''; pick(''); input.focus({ preventScroll: true }); });
-  const hits = el('div', 'hw-hits'), info = el('div', 'pr-info hw-info'), kinds = el('p', 'pr-kinds');
+  /* 消す印は、いつも出しておく。押すと、選んだ言葉と欄の字を消して、図の全体に戻る */
+  const clear = button('hw-clear', '❌', () => { input.value = ''; pick(''); showHits(); });
+  const hits = el('div', 'hw-hits'), info = el('div', 'pr-info hw-info'), kinds = el('p', 'pr-kinds'), tag = el('p', 'hw-tag'); // tag：狭い画面で、図の上端に重ねる、選んだ言葉とページへの入口
   hits.setAttribute('aria-live', 'polite');
   info.setAttribute('aria-live', 'polite');
   const middle = view.layers[0].classes.length === 1 ? view.layers[0].classes[0].class : '';
-  const ball = drawBall({ center: middle, ball: { shells: a.shells }, links: a.links, nodes: base.nodes.filter((n) => a.ball[n.name]).map((n) => ({ name: n.name, type: n.type, ball: a.ball[n.name] })) }, (name) => { input.value = name; pick(name); reveal(); }, () => {});
+  const ball = drawBall({ center: middle, ball: { shells: a.shells }, links: a.links, nodes: base.nodes.filter((n) => a.ball[n.name]).map((n) => ({ name: n.name, type: n.type, ball: a.ball[n.name] })) }, (name) => { input.value = name; pick(name); }, () => {});
   const spin = button('hw-spin', '', () => { turning = !turning; ball.turn(turning); spin.textContent = turning ? t.stop : t.turn; });
 
-  const go = (name) => { const b = button('pr-go', name, () => { input.value = name; pick(name); info.querySelector('.pr-info__title').focus({ preventScroll: true }); reveal(); }); b.lang = 'ja'; return b; };
+  const go = (name) => { const b = button('pr-go', name, () => { const inside = info.contains(b); input.value = name; pick(name); if (inside) info.querySelector('.pr-info__title').focus({ preventScroll: true }); }); b.lang = 'ja'; return b; };
   const list = (title, words) => [el('p', 'hw-head', title), el('div', 'hw-words', ...words.map(go))];
-
-  /* 選んだあと、説明が画面の外なら、見える所まで動かす（狭い画面では、説明が図の下にあるため） */
-  const reveal = () => { if (chosen) info.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); };
 
   /* 欄の字に当てはまる言葉：名が同じ → 名の頭 → 名の中 → 添える文の中。同じ順のものは、つながりの多いものから */
   function found(q) {
@@ -70,7 +68,8 @@ export async function mountWords(place, lang) {
   }
   function show() {
     const n = at[chosen];
-    all.hidden = !chosen && !input.value;
+    tag.replaceChildren(...(at[chosen] ? [el('b', '', chosen), pageLink(t.go, at[chosen].path)] : []));
+    tag.hidden = !at[chosen];
     if (!n) { info.replaceChildren(el('p', '', t.lead), el('p', '', t.inner)); return; }
     const title = el('p', 'pr-info__title', n.name), say = el('p', '', says[n.name] || ''), open = pageLink(t.open(n.name), n.path), more = pageLink(t.more, 'reader/uml-overview.html');
     title.tabIndex = -1;
@@ -81,33 +80,35 @@ export async function mountWords(place, lang) {
     info.replaceChildren(title, el('p', '', el('small', '', t.kind(n.type))), say, el('p', '', open), ...(mates.length ? [...list(t.near, mates), el('p', 'hw-more', more)] : [el('p', '', t.apart)]));
     info.scrollTop = 0;
   }
+  /* 押しても画面を動かさない：自動で送らず、図より上の高さも変えない（当てはまる言葉は、打ったときと消したときだけ変わる） */
   function pick(name) {
     chosen = at[name] ? name : '';
     const spot = inBall(chosen);
     ball.select(spot, new Set(spot ? [...near[chosen], ...near[spot]].map(inBall).filter(Boolean) : []));
-    showHits();
     show();
   }
   /* 名がちょうど同じになったら選ぶ。まだ途中のときは、図をそのままにして、当てはまる言葉だけを出す */
   input.addEventListener('input', () => {
     const q = plain(input.value), same = names.find((n) => plain(n) === q);
     if (same || chosen) pick(same || '');
-    else { showHits(); show(); }
+    showHits();
+    show();
   });
   input.addEventListener('keydown', (e) => {
     if (e.key !== 'Enter' || e.isComposing) return;
     e.preventDefault();
     const [first] = plain(input.value) ? found(plain(input.value)) : [];
-    if (first) { input.value = first; pick(first); input.blur(); reveal(); }
+    if (first) { input.value = first; pick(first); input.blur(); }
   });
 
-  const root = el('div', 'pr is-ready hw', el('div', 'hw-top', label, all), hits,
-    el('div', 'pr-see', el('div', 'pr-see__fig', ball.canvas, el('div', 'hw-foot', kinds, spin)), info));
+  const root = el('div', 'pr is-ready hw', el('div', 'hw-top', label, clear), hits,
+    el('div', 'pr-see', el('div', 'pr-see__fig', ball.canvas, tag, el('div', 'hw-foot', kinds, spin)), info));
   function speak(next) {
     t = TEXT[next] || TEXT.ja;
     word.textContent = t.word;
     input.placeholder = t.hint;
-    all.textContent = t.all;
+    clear.setAttribute('aria-label', t.clear);
+    clear.title = t.clear;
     spin.textContent = turning ? t.stop : t.turn;
     ball.canvas.setAttribute('aria-label', t.ball);
     kinds.replaceChildren(...KINDS.map(([name, key, sign]) => el('span', '', el('b', `pr-c-${key}`, sign), ` ${t.kind(name)}`)));
