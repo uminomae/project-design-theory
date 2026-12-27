@@ -6,11 +6,11 @@
 <text class="uml-link__name" x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">現状から目標・成果まで、心はどう動いたか</text>
 <line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
 <text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">現状（As-Is）()</text>
-<text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">目標・成果（To-Be）と、着いた所()</text>
-<text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">する()</text>
-<text x="398" y="224" font-size="18" text-anchor="start" fill="#0f172a">なってしまう()</text>
-<text x="398" y="260" font-size="18" text-anchor="start" fill="#0f172a">変わったもの()</text>
-<text x="398" y="296" font-size="18" text-anchor="start" fill="#0f172a">囚われ()</text>
+<text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">目標・成果（To-Be）()</text>
+<text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">能動()</text>
+<text x="398" y="224" font-size="18" text-anchor="start" fill="#0f172a">Falling（なってしまう）()</text>
+<text x="398" y="260" font-size="18" text-anchor="start" fill="#0f172a">恐れ()</text>
+<text x="398" y="296" font-size="18" text-anchor="start" fill="#0f172a">囚われがゆるんだ所()</text>
 </a>
 <path d="M358.33333333333337,442 L600.0,328" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
 <a class="uml-link" href="#走れメロス" aria-label="「『走れメロス』」の章へ"><title>「『走れメロス』」の章へ</title>

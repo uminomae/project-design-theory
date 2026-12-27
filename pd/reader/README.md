@@ -204,7 +204,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `boundary-objects-ai.html` | `knowledge/research/boundary-objects-ai/READER-boundary-objects-ai.md`（境界物の論を、AI と働く場に当てる・アダプタ・2026-12-20・工事中・noindex。博物館・研究機関と企業〔Hummel ほか 2024〕・Wikipedia〔Gauthier & Sawchuk 2018〕・人と AI エージェントのチーム〔Liu 2026〕・このサイトを同じ欄で並べる） |
 | `shape-of-debt.html` | `knowledge/research/shape-of-debt/READER-shape-of-debt.md`（負債の形とは・自作ライブラリ・2026-12-24・工事中・noindex。五つの負債への当てはめは `debt-shapes.html`） | flow |
 | `state-loop.html` | `knowledge/research/state-loop/READER-state-loop.md`（心の状態遷移とは・自作ライブラリ・2026-12-27・下書き・noindex。図は `scripts/build-state-loop-svg.py`） | flow |
-| `psyche-asis-loop.html` | `knowledge/research/psyche-asis-loop/READER-psyche-asis-loop.md`（現状分析を、心の状態遷移につなぐ・アダプタ・2026-12-27・下書き・noindex。図は `scripts/build-project-pattern-state-svg.py`） | flow |
+| `psyche-asis-loop.html` | `knowledge/research/psyche-asis-loop/READER-psyche-asis-loop.md`（現状分析を、心の状態遷移につなぐ・アダプタ・2026-12-27・下書き・noindex。図と表は `scripts/build-state-core-svg.py`） | flow |
 | `state-loop-guide.html` | `knowledge/research/reader-shelves/READER-state-loop-guide.md`（心の状態遷移の案内・目次・2026-12-27・工事中・noindex。上の二枚と `project-pattern-state.html` への入口） | flow |
 | `project-pattern-adapter.html` | `knowledge/research/project-pattern-adapter/READER-project-pattern-adapter.md`（プロジェクトのデザインパターン：アダプター・やり方・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `project-pattern-facade.html` | `knowledge/research/project-pattern-facade/READER-project-pattern-facade.md`（プロジェクトのデザインパターン：ファサード・やり方・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |

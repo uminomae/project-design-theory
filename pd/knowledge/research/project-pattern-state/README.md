@@ -1,11 +1,11 @@
 # プロジェクトのデザインパターン：ステート
 
 - 正本：`READER-project-pattern-state.md`（`pd/reader/project-pattern-state.html`・工事中・noindex・題は仮）
-- 図：`pd/scripts/build-project-pattern-state-svg.py`。「する」「なってしまう」の二段の図は、中身を `CORE` に事例ごとに置き、広い版と狭い版を同じ関数で描く。事例を足すときは、ここに一つ足す
+- 図：`pd/scripts/build-project-pattern-state-svg.py`。物語の事例の図は `psyche-asis-loop` の側にあり、`pd/scripts/build-state-core-svg.py` が描く
 - 段階の表：`mind-state-words.json` の `method-project-pattern-state`
 - 材料：`../class-model/STATE-parts.md`・`../class-model/RECORD-collaboration.md`
 
-状態の名前は「いつも通り・揺れる・守る・抱える・変わる」（2026-12-27 に一つめの名を決めた）。`state-loop` で名前が替わったら、本文・表・図（`STATES`・`cards`・`CORE`）を合わせる。
+状態の名前は「いつも通り・揺れる・守る・抱える・変わる」（2026-12-27 に一つめの名を決めた）。`state-loop` で名前が替わったら、本文・表・図（`cards` と、`psyche-asis-loop/state-core.json`）を合わせる。
 
 ## 四枚の役目（2026-12-27 に分け直した）
 
