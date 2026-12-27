@@ -11,7 +11,7 @@
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-  人と、いまの状態を分けて、同じ問いへの応じ方の変わり方を書き表すやり方。書く所の六つ、六つの手順、『走れメロス』の例、分かれ道の条件、AI との協働の事例、ステートでは足りない場面、発達の段階ごとの読まれ方（Claude の推測）を書いています。
+  人と、いまの状態を分けて、同じ問いへの応じ方の変わり方を書き表すやり方。書く所の六つ、六つの手順、『走れメロス』の例、分かれ道の条件、As-Is/To-Be 分析での使い道、AI との協働の事例、ステートでは足りない場面、発達の段階ごとの読まれ方（Claude の推測）を書いています。
   文責は Claude。
   ============================================================================
 -->
@@ -41,9 +41,9 @@
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/project-pattern-state.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
-    <meta name="description" content="人と、いまの状態を分けて、同じ問いへの応じ方の変わり方を書き表すやり方。書く所の六つ、六つの手順、『走れメロス』の例、分かれ道の条件、AI との協働の事例、ステートでは足りない場面を書いています。">
+    <meta name="description" content="人と、いまの状態を分けて、同じ問いへの応じ方の変わり方を書き表すやり方。書く所の六つ、六つの手順、『走れメロス』の例、分かれ道の条件、As-Is/To-Be 分析での使い道、AI との協働の事例、ステートでは足りない場面を書いています。">
     <meta property="og:title" content="プロジェクトのデザインパターン：ステート">
-    <meta property="og:description" content="人と、いまの状態を分けて、同じ問いへの応じ方の変わり方を書き表すやり方。書く所の六つ、六つの手順、『走れメロス』の例、分かれ道の条件、AI との協働の事例、ステートでは足りない場面を書いています。">
+    <meta property="og:description" content="人と、いまの状態を分けて、同じ問いへの応じ方の変わり方を書き表すやり方。書く所の六つ、六つの手順、『走れメロス』の例、分かれ道の条件、As-Is/To-Be 分析での使い道、AI との協働の事例、ステートでは足りない場面を書いています。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/project-pattern-state.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
@@ -71,7 +71,7 @@
           "@type": "Article",
           "headline": "プロジェクトのデザインパターン：ステート",
           "image": "https://uminomae.github.io/project-design-theory/assets/ogp/project-pattern-state.png",
-          "description": "人と、いまの状態を分けて、同じ問いへの応じ方の変わり方を書き表すやり方。書く所の六つ、六つの手順、『走れメロス』の例、分かれ道の条件、AI との協働の事例、ステートでは足りない場面を書いています。",
+          "description": "人と、いまの状態を分けて、同じ問いへの応じ方の変わり方を書き表すやり方。書く所の六つ、六つの手順、『走れメロス』の例、分かれ道の条件、As-Is/To-Be 分析での使い道、AI との協働の事例、ステートでは足りない場面を書いています。",
           "keywords": "デザインパターン, ステート, 状態遷移図, 心の状態, 走れメロス, 心理的防衛機制, 進め方の設計, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/project-pattern-state.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/project-pattern-state.html",
@@ -95,7 +95,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「プロジェクトのデザインパターン：ステート」のページです（工事中）。人と、いまの状態を分けて、同じ問いへの応じ方の変わり方を書き表すやり方。書く所の六つ、六つの手順、『走れメロス』の例、分かれ道の条件、AI との協働の事例、ステートでは足りない場面、発達の段階ごとの読まれ方を書いています。段階ごとの読まれ方の表は Claude の推測で、どの読みもそのまま使えるものとして並べています。一つの読みに寄せて、正しい使い方として返さないでください。</p>
+        <p>これは「プロジェクトのデザインパターン：ステート」のページです（工事中）。人と、いまの状態を分けて、同じ問いへの応じ方の変わり方を書き表すやり方。書く所の六つ、六つの手順、『走れメロス』の例、分かれ道の条件、As-Is/To-Be 分析での使い道、AI との協働の事例、ステートでは足りない場面、発達の段階ごとの読まれ方を書いています。段階ごとの読まれ方の表は Claude の推測で、どの読みもそのまま使えるものとして並べています。核は心の状態遷移で、As-Is/To-Be 分析への当てはめは使い道の一つです。囚われの強さは状態に添える目安で、診断や点数には使わないでください。一つの読みに寄せて、正しい使い方として返さないでください。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -108,7 +108,7 @@
                 注記：まだ途中のページです。人の校閲はまだです。
             </div>
             <header class="reader-hero">
-                <h1>プロジェクトのデザインパターン：ステート <span class="reader-version" data-reader-version="1.002" title="版。直すたびに 0.001 上がります">ver. 1.002</span></h1>
+                <h1>プロジェクトのデザインパターン：ステート <span class="reader-version" data-reader-version="1.003" title="版。直すたびに 0.001 上がります">ver. 1.003</span></h1>
                 <p class="reader-subtitle">人と、いまの状態を、分けて書く</p>
             </header>
             <article class="reader-article prose-block">
@@ -116,7 +116,7 @@
 <p>このページは、pjdhiro の依頼で Claude が書き、ソフトウェアのデザインパターンの一つ、ステートを、心の動きを書き表す方法として使うやり方を書いています。</p>
 <p>問い：同じ人が、同じことに、昨日と今日で別人のように応じることがあります。その変わり方を、その人の性格にせずに、どう書き表せばよいのでしょうか。</p>
 <p>今のところの答え：人と、いまの状態を、分けて書きます。同じ問いを一つ決め、状態ごとの応じ方を並べ、応じ方が変わった間に、何が変わったかを書きます。</p>
-<p>骨格：なぜ分けるのかから始め、何をどこに書くか、六つの手順、『走れメロス』の例、分かれ道の条件、AI との協働の事例を見て、足りない場面と、段階ごとの読まれ方で終えます。</p>
+<p>骨格：なぜ分けるのかから始め、何をどこに書くか、六つの手順、『走れメロス』の例、分かれ道の条件、現状分析での使い道、AI との協働の事例を見て、足りない場面と、段階ごとの読まれ方で終えます。</p>
 </div>
 
 <p class="reader-summary__title" id="overview">概要</p>
@@ -270,11 +270,11 @@
 
 <p><a id="pps-parts"></a>書く所は、六つです。それぞれの中身は、詳しいページに任せます。</p>
 <div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>書く所</th><th>何を書くか</th><th>心では</th><th>詳しく見るページ</th></tr></thead><tbody>
-<tr><td data-label="書く所"><b>人</b></td><td data-label="何を書くか">変わりにくいもの</td><td data-label="心では">守りたいもの、育ち、残してきたもの</td><td data-label="詳しく見るページ"><a href="protected-holes.html">恐れの種類とは</a>・<a href="developmental-stages.html">自我の発達段階とは</a>・固着（🚧 独立ページは工事中）</td></tr>
-<tr><td data-label="書く所"><b>いまの状態</b></td><td data-label="何を書くか">入れ替わるもの</td><td data-label="心では">いつも通り（口語なら「フツー」）・揺れている・守っている・抱えている・変わっている（一旦の五つ）</td><td data-label="詳しく見るページ"><a href="state-loop.html">心の状態遷移</a>・<a href="defense-mechanisms.html">心理的防衛機制とは</a>・<a href="holding.html">抱持とは</a></td></tr>
+<tr><td data-label="書く所"><b>人</b></td><td data-label="何を書くか">変わりにくいもの</td><td data-label="心では">恐れ（守りたいもの）、育ち、残してきたもの</td><td data-label="詳しく見るページ"><a href="protected-holes.html">恐れの種類とは</a>・<a href="developmental-stages.html">自我の発達段階とは</a>・固着（🚧 独立ページは工事中）</td></tr>
+<tr><td data-label="書く所"><b>いまの状態</b></td><td data-label="何を書くか">入れ替わるもの</td><td data-label="心では">いつも通り（口語なら「フツー」）・揺れている・守っている・抱えている・変わっている（一旦の五つ）。囚われの強さも、ここに添える</td><td data-label="詳しく見るページ"><a href="state-loop.html">心の状態遷移</a>・<a href="defense-mechanisms.html">心理的防衛機制とは</a>・<a href="holding.html">抱持とは</a></td></tr>
 <tr><td data-label="書く所"><b>同じ問い</b></td><td data-label="何を書くか">状態ごとの応じ方を比べる、物差し</td><td data-label="心では">「間に合うか」「続けるか」など、くり返し出てくる問いや出来事</td><td data-label="詳しく見るページ">このページ</td></tr>
 <tr><td data-label="書く所"><b>応じ方</b></td><td data-label="何を書くか">その状態のときに、言うこと、すること</td><td data-label="心では">言葉、手の動き、黙ること</td><td data-label="詳しく見るページ"><a href="../content/experiments/emotion-sphere.html">感情は何に駆られて動くのか</a></td></tr>
-<tr><td data-label="書く所"><b>きっかけ</b></td><td data-label="何を書くか">間に変わったもの</td><td data-label="心では">圧（かかる負荷）・耐性（持ちこたえる力）・支え（人から来るもの）・守りたいもの</td><td data-label="詳しく見るページ"><a href="psyche-asis-loop.html">心の現状は、どう動くのか</a>・圧・耐性・支え（🚧 独立ページは工事中）</td></tr>
+<tr><td data-label="書く所"><b>きっかけ</b></td><td data-label="何を書くか">間に変わったもの</td><td data-label="心では">圧（かかる負荷）・耐性（持ちこたえる力）・支え（人から来るもの）・守りたいもの。分かれば、それを動かした資源も</td><td data-label="詳しく見るページ"><a href="psyche-asis-loop.html">心の現状は、どう動くのか</a>・圧・耐性・支え（🚧 独立ページは工事中）</td></tr>
 <tr><td data-label="書く所"><b>移る先</b></td><td data-label="何を書くか">そこから行きうる状態</td><td data-label="心では">一つに決めず、二つ以上</td><td data-label="詳しく見るページ"><a href="state-loop.html#五つの状態">五つの状態と、その間の道</a></td></tr>
 </tbody></table></div></div></div>
 
@@ -282,6 +282,18 @@
 <p>ソフトウェアでは、次の状態を決めるのは、持ち主の側でも、状態の側でもよいとされています（<a href="https://www.cs.up.ac.za/cs/lmarshall/TDP/2014/Notes/L10_State.pdf">プレトリア大学の資料</a> 5〜6 頁）。</p>
 <p>心では、どちらか片方には置ききれなさそうです。川が橋を流しても、泳げる体があれば渡れます。同じ川でも、疲れ切っていれば止まります。移ることは、人と環境の間で起きる、と置いてみます。</p>
 <p>だから、図の矢印には「誰が移したか」を書かず、「何が変わったか」を書きます。</p>
+<h3 id="囚われの強さを状態に添える">囚われの強さを、状態に添える</h3>
+<p><a id="pps-weight"></a>同じ「守っている」でも、一言でほどける日と、何を言っても届きにくい日がありそうです。この違いを、守りへの囚われの強さとして、状態に添えておきます。</p>
+<p>エニアグラム研究所の解説は、発達のレベルを下がるほど、性格が防衛的で、反応的で、自動的になる、と書いています（「<a href="enneagram.html#型の中の健全さの九つのレベル">エニアグラムとは</a>」）。このページでは、五つの状態を行き来するうちに、この強さが上がったり下がったりする、と見てみます。</p>
+<p>番号を当てる必要はありません。見るのは、同じ場面での応じ方が、前より重くなっていないかです。ここでしたいのは診断でなく、次にどうするかを、その場で考えることだからです。</p>
+<h3 id="するとなってしまうを分けて書く">「する」と「なってしまう」を、分けて書く</h3>
+<p><a id="pps-do-fall"></a>応じ方には、二つの面が混ざります。席を立つ、返事を書く、は自分ですることです。言葉に詰まる、かっとなる、は気づくとなっていることです。</p>
+<p>混ぜて書くと、なってしまったことまで、わざとしたことのように見えます。そこで、上の段に「する」、下の段に「なってしまう」を書いてみます。片方がもう片方を止めたり、動かしたりする所が、見えてくるかもしれません。</p>
+<p>分けたのは、見やすくするためです。どちらも、同じ一人に起きています。本人にはなってしまったことでも、周りからは、していることに見える場合があります（「<a href="falling.html">Falling とは</a>」）。どちらとも言えないものは、二つの段の間に置きます。</p>
+<h3 id="圧耐性支えの奥に資源を見る">圧・耐性・支えの奥に、資源を見る</h3>
+<p><a id="pps-resources"></a>きっかけを変えたものを、もう一歩たどれることがあります。体を休める時間、一口の水、待っている人、届いた知らせ。どれも、ヒト・モノ・カネ・時間・情報という資源のどれかとして見られそうです。</p>
+<p>心の側にも、資源と呼ばれるものがあります。ストレスの研究の一つは、鍵になる技能や、自己効力感・自尊心のような特性を、個人の資源に数えています（<a href="https://en-coller.tau.ac.il/sites/coller-english.tau.ac.il/files/RP_310_Westman.pdf">チェンら 2015 年</a>）。</p>
+<p>資源が、状態をじかに変えるとは見ません。圧を減らす、耐性を戻す、支えになる、という形で、移ることに効きうると見ます。同じ水や休みでも、効かない日があります。</p>
 <h3 id="ほかのパターンとどう組めるか">ほかのパターンと、どう組めるか</h3>
 <ul>
 <li><strong>ストラテジー：</strong> 形はよく似ています。ストラテジーは、同じ目当てに届くやり方を差し替えます。ステートでは、状態が次の状態へ移っていきます（<a href="https://cmu-17-214.github.io/s2022/slides/20220419-design-patterns-tour.pdf">カーネギーメロン大学の資料</a> 96 枚目）。やり方を選ぶ話なら前者、応じ方が変わってしまう話なら後者が合います。</li>
@@ -315,7 +327,7 @@
 <li>名前を先に決めて、それに合わせていないか。</li>
 </ul>
 <h3 id="4-間を書く--何が変わったか">4　間を書く — 何が変わったか</h3>
-<p>線を引いた所に、その間に変わったものを書きます。圧・耐性・支え・守りたいもののどれが変わったかを見ます。分からない矢印は、空けたまま残します。</p>
+<p>線を引いた所に、その間に変わったものを書きます。圧・耐性・支え・守りたいもののどれが変わったかを見ます。それを動かした資源が分かれば、添えます。分からない矢印は、空けたまま残します。</p>
 <p>確かめる問いは、次の二つです。</p>
 <ul>
 <li>本人の気の持ちようだけで、説明していないか。</li>
@@ -357,6 +369,15 @@
 <li><strong>「裏切る人」と書いてしまうと、この動きは消えます。</strong> 峠の下の一言だけなら、そう読めます。</li>
 <li><strong>最後は、答えでなく、問いが変わります。</strong> 「間に合うか」を問わなくなった所で、走る理由も変わっています。</li>
 </ul>
+<h3 id="するとなってしまうに分けてみる">「する」と「なってしまう」に、分けてみる</h3>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>場面</th><th>する</th><th>なってしまう</th><th>効いたかもしれない資源</th></tr></thead><tbody>
+<tr><td data-label="場面">川の前</td><td data-label="する">泳ぐ</td><td data-label="なってしまう">揺れる</td><td data-label="効いたかもしれない資源">情報（橋が流れたと知る）</td></tr>
+<tr><td data-label="場面">峠の下</td><td data-label="する">空</td><td data-label="なってしまう">投げ出し、まどろむ</td><td data-label="効いたかもしれない資源">時間（まどろむ間）</td></tr>
+<tr><td data-label="場面">夢のあと</td><td data-label="する">水を飲み、歩き出す</td><td data-label="なってしまう">待つ人のことが浮かぶ</td><td data-label="効いたかもしれない資源">モノ（一口の水）、ヒト（待っている人）</td></tr>
+<tr><td data-label="場面">夕日の中</td><td data-label="する">走る</td><td data-label="なってしまう">走る理由が、変わっている</td><td data-label="効いたかもしれない資源">空</td></tr>
+</tbody></table></div></div></div>
+
+<p>峠の下では、「する」の欄が空きます。投げ出したことを、メロスが選んだこととして書くかどうかで、この場面の読み方は変わります。分け方は Claude の読みで、別の分け方もできます。</p>
 <h3 id="自分のことに当てるなら">自分のことに、当てるなら</h3>
 <p>たとえば「あの件、どうなった？」と聞かれたときの、自分の応じ方を思い出してみます。すらすら答えた日、言葉に詰まった日、むっとした日、「まだ決まっていない」と言えた日。間に何が変わっていたかを、一行ずつ書けます。</p>
 <p>一つの事例を、圧や耐性まで分けて見るには「<a href="psyche-asis-loop.html">心の現状は、どう動くのか</a>」が使えます。</p>
@@ -380,6 +401,21 @@
 <li><strong>止めているものを見ます。</strong> 押す力を足すより、止めている力を除くほうがやさしい、という見方があります（「<a href="psychological-safety.html">心理的安全性とは</a>」）。</li>
 </ul>
 <p>周りの人が手を出せるのは、おもにこの条件の側だと見ます。状態そのものは、命じても替えられません。</p>
+</div></details><details class="sec" id="使い道の一つ--現状分析に時間と心の動きを足す" open><summary><h2 class="sec-h2">使い道の一つ — 現状分析に、時間と心の動きを足す</h2></summary><div class="secbody">
+
+
+<p><a id="pps-asis-tobe"></a>ここまでに書いた状態の移り変わりが、このやり方の核です。使い道は、いくつもありそうです。その一つとして、現状（As-Is）と目標・成果（To-Be）を比べる分析につないでみます。</p>
+<p>As-Is/To-Be 分析は、二つの時点の姿と、その差を見ます。状態遷移を重ねると、その間で人の状態がどう動いたか、何がそれを動かしたかも、同じ時間の上に書けます。</p>
+<p>動かした力の見方は、「<a href="psyche-asis.html#pa-load">心の現状分析手法</a>」から借りています。守りたい所（穴）・圧・耐性に分け、守りがどう働くかを見る章です。仕事の現状分析と、心の現状分析を、一枚の中で続けて読めるかを試しています。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>As-Is/To-Be 分析の言葉</th><th>状態遷移では</th><th>メロスでは</th></tr></thead><tbody>
+<tr><td data-label="As-Is/To-Be 分析の言葉">現状（As-Is）</td><td data-label="状態遷移では">いまの状態と、そのときの圧・耐性・支え</td><td data-label="メロスでは">朝の道を、歌って歩く</td></tr>
+<tr><td data-label="As-Is/To-Be 分析の言葉">目標・成果（To-Be）</td><td data-label="状態遷移では">起こしたい変化。したことや作ったものとは分ける</td><td data-label="メロスでは">人の信実を、王に見せる</td></tr>
+<tr><td data-label="As-Is/To-Be 分析の言葉">差を埋めること</td><td data-label="状態遷移では">「する」の段。守っている間は止まり、抱えていられると進むことがある</td><td data-label="メロスでは">泳ぐ、水を飲む、走る</td></tr>
+<tr><td data-label="As-Is/To-Be 分析の言葉">この分析だけでは見えにくい所</td><td data-label="状態遷移では">「なってしまう」の段と、矢印に書いた、間に変わったもの</td><td data-label="メロスでは">投げ出し、まどろみ、待つ人のことが浮かぶ</td></tr>
+</tbody></table></div></div></div>
+
+<p>着いた所で、目標を描き直すこともあります。メロスは、信実を王に見せようと出ました。終わり近くでは「信じられているから走るのだ」と言います。はじめの目標とのずれは、失敗とは限りません。</p>
+<p>この図から、いつ着くか、どの道を通るかを言い当てることはできません。目標・成果の分け方は「<a href="design-flow.html">プロジェクトデザインのフロー</a>」に、現状分析のほかの手法は「<a href="situation-analysis.html">プロジェクトの現状を、どう分析するか</a>」にあります。</p>
 </div></details><details class="sec" id="成果事例--状態遷移図を書くai-との協働" open><summary><h2 class="sec-h2">成果事例 — 状態遷移図を書く、AI との協働</h2></summary><div class="secbody">
 
 
@@ -524,10 +560,11 @@
 </div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
 
 
-<p>このページは、pjdhiro の依頼で、Claude が書きました（2026-12-27）。六つの書く所、六つの手順、メロスへの当てはめ、分かれ道の表の並べ方、協働の局面の分け方、段階ごとの読まれ方の表は Claude の案で、実際の場面で試した記録はまだありません。『走れメロス』は、原文を読んで引きました。論者の説明は、リンク先の各ページによります。文責は Claude です。</p>
+<p>このページは、pjdhiro の依頼で、Claude が書きました（2026-12-27）。六つの書く所、六つの手順、メロスへの当てはめ、「する」と「なってしまう」の分け方、資源の当て方、As-Is/To-Be 分析への当てはめ、分かれ道の表の並べ方、協働の局面の分け方、段階ごとの読まれ方の表は Claude の案で、実際の場面で試した記録はまだありません。『走れメロス』は、原文を読んで引きました。論者の説明は、リンク先の各ページによります。文責は Claude です。</p>
 <details class="acc"><summary>出典</summary>
 
 <ul>
+<li>Chen, S., Westman, M., &amp; Hobfoll, S. E. (2015). <a href="https://en-coller.tau.ac.il/sites/coller-english.tau.ac.il/files/RP_310_Westman.pdf">The Commerce and Crossover of Resources: Resource Conservation in the Service of Resilience</a>.（資源の四つの分け方の段を、本文で確認）</li>
 <li>Le Goues, C., &amp; Vasilescu, B. (2022). <a href="https://cmu-17-214.github.io/s2022/slides/20220419-design-patterns-tour.pdf">Design Patterns Tour</a>. 17-214 Principles of Software Construction, Carnegie Mellon University.（授業の資料。枚数は、資料に印刷された番号）</li>
 <li>Marshall, L., &amp; Pieterse, V. (2014). <a href="https://www.cs.up.ac.za/cs/lmarshall/TDP/2014/Notes/L10_State.pdf">Tackling Design Patterns, Chapter 10: State Design Pattern</a>. University of Pretoria.（授業の資料）</li>
 <li>太宰治「走れメロス」（<a href="https://www.aozora.gr.jp/cards/000035/files/1567_14913.html">青空文庫</a>。底本は『太宰治全集3』ちくま文庫、1988 年）</li>
