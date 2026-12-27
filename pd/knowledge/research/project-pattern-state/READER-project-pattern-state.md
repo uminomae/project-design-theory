@@ -100,7 +100,7 @@
 
 <!--UML:flow 時がたち、応じ方がまた変わった | 切れ目が見つからない | 2-->
 
-<a id="pps-steps"></a>手順を行うのは、心の動きを書き表す人です。はじめは、自分のことか、物語の人物で試すと、進めやすくなります。前の手順でできたものを、次の手順で使います。書き終えた例は「[心の現状は、どう動くのか](psyche-asis-loop.html)」（工事中）で、二つの物語を見られます。
+<a id="pps-steps"></a>手順を行うのは、心の動きを書き表す人です。はじめは、自分のことか、物語の人物で試すと、進めやすくなります。前の手順でできたものを、次の手順で使います。書き終えた例は「[現状分析を、心の状態遷移につなぐ](psyche-asis-loop.html)」（工事中）で、二つの物語を見られます。
 
 自分のことなら、たとえば「あの件、どうなった？」と聞かれたときの応じ方を思い出してみます。すらすら答えた日、言葉に詰まった日、むっとした日、「まだ決まっていない」と言えた日。間に何が変わっていたかを、一行ずつ書けます。
 
@@ -212,7 +212,7 @@
 
 仕事の流れそのものを書くには、別の方法があります（「[心の状態遷移の案内](state-loop-guide.html#プロジェクトの側へ)」）。このやり方が足せそうなのは、同じ工程の中で、人の応じ方が変わる所です。工程が「確認待ち」のままでも、待っている人の状態は動いています。
 
-箱に分けたのは、見えるようにするためです。もとは、一続きの動きです。五つの状態の意味は「[心の状態遷移とは](state-loop.html)」に、書き終えた例は「[心の現状は、どう動くのか](psyche-asis-loop.html)」にあります。
+箱に分けたのは、見えるようにするためです。もとは、一続きの動きです。五つの状態の意味は「[心の状態遷移とは](state-loop.html)」に、書き終えた例は「[現状分析を、心の状態遷移につなぐ](psyche-asis-loop.html)」にあります。
 
 ## 段階によって、このやり方はどう読まれるか
 
@@ -244,7 +244,7 @@
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態遷移とは</span><span class="reader-linkcard__sub">人やチームの動きを、行き来する五つの状態で見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-loop.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="psyche-asis-loop.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状は、どう動くのか</span><span class="reader-linkcard__sub">『走れメロス』と『葬送のフリーレン』の動きを、同じ列でたどる。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">現状分析を、心の状態遷移につなぐ</span><span class="reader-linkcard__sub">『走れメロス』と『葬送のフリーレン』の動きを、同じ列でたどる。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="project-pattern-adapter.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトのデザインパターン：アダプター</span><span class="reader-linkcard__sub">言葉や見方の違う人や知識を、どちらも書き換えずにつなぐやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html</span></span>
