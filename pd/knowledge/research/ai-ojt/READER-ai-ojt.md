@@ -5,8 +5,8 @@
 <div class="reader-lead glow-card" id="oj-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>サイトを作る pjdhiro が、AI の Claude に <strong>OJT</strong> しながら<strong>ファサードパターンのやり方</strong>を<strong>表出化</strong>した七週間を、<strong>AI とのナレッジマネジメント</strong>のケーススタディとして、<strong>教わった側の Claude</strong> がたどっています。</p>
 <p>問い：自分の中にある知識を、どうやって書き出し、つなぎ、<strong>その作り方ごと AI に渡す</strong>のでしょうか。</p>
-<p>今のところの答え：<strong>一筆書き</strong>のように、一続きのものから<strong>言葉を丸で囲んで</strong>切り取り、中身を分解して<strong>線でつなぎ</strong>、手前に<strong>入口</strong>を置くやり方を、<strong>やってみせ、させてみる</strong>と、AI には<strong>形が伝わり、判断は途中</strong>で、教えた側には<strong>メタデザイン</strong>の事例が残りました。</p>
-<p>骨格：七つの手順を順にたどり、二つのことの行き来だったとふり返って、教わった側と教えた側に残ったものへ進みます。</p>
+<p>今のところの答え：一続きのものから、一つの概念を<strong>丸で囲んで</strong>切り取り、その中身を<strong>一筆書き</strong>で分解して<strong>線でつなぎ</strong>、手前に<strong>入口</strong>を置くやり方を、<strong>やってみせ、させてみる</strong>と、AI には<strong>形が伝わり、判断は途中</strong>で、教えた側には<strong>メタデザイン</strong>の事例が残りました。</p>
+<p>骨格：切り取り、分解し、つなぐ七つの手順をたどり、計画はなく、二つのことの行き来だったとふり返って、教わった側と教えた側に残ったものへ進みます。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -16,7 +16,7 @@
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-<p>この七週間の成果は、<strong>ファサードパターンのやり方</strong>です。pjdhiro が直感的にしていたことを、プロジェクトの進め方を考えるこのサイトを AI の Claude と作るなかで、言葉と図に<strong>表出化</strong>しました。はじめに Love駆動開発という一つの概念を切り取り、その中身を分解して書き、線でつないでいきました。手順は七つに分かれますが、していたのは、「それは何か」と「どう関わるか」の行き来です。</p>
+<p>この七週間の成果は、<strong>ファサードパターンのやり方</strong>です。pjdhiro が直感的にしていたことを、プロジェクトの進め方を考えるこのサイトを AI の Claude と作るなかで、言葉と図に<strong>表出化</strong>しました。はじめに、何が人やプロジェクトを動かしているのかを見る「Love駆動開発」を一つの概念として切り取り、その中身を分解して書き、線でつないでいきました。手順は七つに分かれますが、していたのは、「それは何か」と「どう関わるか」の行き来です。</p>
 <p>ふり返ってみると、<strong>AI への OJT</strong> でした。ページの章立てや図の描き方のような形は、構造と見本を渡せば、Claude が続けて作れるようになりました。どこを一つと見て切り取り、どれとどれを結ぶかという判断は、まだ途中で、人が一枚ずつ確かめています。</p>
 <p>教えた側の pjdhiro には、つながった概念のページと、作り方の事例が残りました。次の一手は、人や AI に<strong>デザインさせる方法</strong>と、ほかのデザインパターンです。</p>
 </div>
@@ -30,7 +30,7 @@
 - <strong>OJT</strong>：実際の仕事をしながら、その仕事を教えること。
 - <strong>ナレッジマネジメント</strong>：知識を書き出し、つなぎ、ほかの人も使えるようにすること。
 - <strong>表出化</strong>：身に付いていて言葉にしにくい知（暗黙知）を、言葉や図にすること。
-- <strong>クラス</strong>：一つの概念と、その中身をひとまとまりにしたもの。
+- <strong>クラス</strong>：一つの概念と、その中身（性質と働き）をひとまとまりにしたもの。中身に、別のクラスが入ることもある。
 - <strong>UML</strong>：クラスと、そのつながりを図に描くための、決まった書き方。
 - <strong>ファサード</strong>：込み入った中身の手前に置く、簡単な入口。
 - <strong>メタデザイン</strong>：デザインの方法そのものを、デザインすること。
@@ -333,7 +333,7 @@ Claude は一晩で 37 枚に図を付けました。形は整っていました
 <a id="oj-try"></a>
 
 <div class="tablefit ks-stack">
-<table><thead><tr><th>手順</th><th>自分の知識に聞くこと</th></tr></thead><tbody><tr><td>1 分かる</td><td>役に立つかを決めずに、長く持っている問いは何か</td></tr><tr><td>2 コントラスト</td><td>何の視点を決めると、要る言葉が浮き出るか</td></tr><tr><td>3 指し示す</td><td>どの丸にも、同じように書いていることは何か</td></tr><tr><td>4 つなぐ</td><td>形だけ整って、つながっていない線は、どれか</td></tr><tr><td>5 名付ける</td><td>丸・線・丸を続けて読むと、文になるか</td></tr><tr><td>6 くり返す</td><td>似た言葉の線は、同じことを言っていないか</td></tr><tr><td>7 持ち上げる</td><td>基礎になる言葉から並べると、順が見えるか</td></tr></tbody></table>
+<table><thead><tr><th>手順</th><th>自分の知識に聞くこと</th></tr></thead><tbody><tr><td>1 分かる</td><td>役に立つかを決めずに、長く持っている問いは何か</td></tr><tr><td>2 コントラスト</td><td>どの視点から見ると、一つの概念として切り取れるか</td></tr><tr><td>3 指し示す</td><td>その概念の中身を書くのに、どの言葉が要るか</td></tr><tr><td>4 つなぐ</td><td>丸の中身に、別の丸が出てきていないか</td></tr><tr><td>5 名付ける</td><td>丸・線・丸を続けて読むと、文になるか</td></tr><tr><td>6 くり返す</td><td>似た言葉の線は、同じことを言っていないか</td></tr><tr><td>7 持ち上げる</td><td>基礎になる言葉から並べると、順が見えるか</td></tr></tbody></table>
 </div>
 
 ## この使い方が働く条件
@@ -350,7 +350,7 @@ Claude は一晩で 37 枚に図を付けました。形は整っていました
 - <strong>あとからたどれる記録</strong>：していたことをふり返って、名前と図にできた。
 
 <div class="tablefit ks-stack">
-<table><thead><tr><th>道具</th><th>このやり方での役</th></tr></thead><tbody><tr><td>Claude Code</td><td>切り取った言葉を、ページ・図・決まりの文書にし、直しを受ける</td></tr><tr><td>git</td><td>一枚ごとの直しを記録する。何が先にできて、名前がいつ付いたかを、あとでたどれる</td></tr><tr><td>検査のプログラム</td><td>決めた書き方から外れたページを知らせる。形は見られるが、しっくりくるかは、人が見る</td></tr></tbody></table>
+<table><thead><tr><th>道具</th><th>このやり方での役</th></tr></thead><tbody><tr><td>Claude Code</td><td>切り取った概念と、分解した中身を、ページ・図・決まりの文書にし、直しを受ける</td></tr><tr><td>git</td><td>一枚ごとの直しを記録する。何が先にできて、名前がいつ付いたかを、あとでたどれる</td></tr><tr><td>検査のプログラム</td><td>決めた書き方から外れたページを知らせる。形は見られるが、しっくりくるかは、人が見る</td></tr></tbody></table>
 </div>
 
 ## 数で見る七週間 — 49 日、11,793 回のチャット
@@ -395,7 +395,7 @@ Claude は一晩で 37 枚に図を付けました。形は整っていました
 
 #### いつ使うか
 
-- 自分がよく使う言葉を、一つずつページや図に書き出したいとき
+- 自分の中心にある概念を一つ切り取り、その中身をページや図に書き出したいとき
 - 書き出したものが増えて、初めての人の入口を作りたいとき
 
 #### 一つに丸めない
@@ -432,8 +432,11 @@ Claude は一晩で 37 枚に図を付けました。形は整っていました
 ### やってみた実物
 
 <div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/love-driven-dev.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β</span><span class="reader-linkcard__sub">はじめに切り取った概念。何に駆られてプロジェクトを行うのか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
+</a>
 <a class="reader-linkcard glow-link" href="../reader/kousou.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">構想とは</span><span class="reader-linkcard__sub">一筆書きで取り出した、丸の一つ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/kousou.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">構想とは</span><span class="reader-linkcard__sub">Love駆動開発を分解して取り出した、丸の一つ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/kousou.html</span></span>
 </a>
 </div>
 
