@@ -375,7 +375,13 @@ Claude は、12 月 17 日に一枚で試し、その日のうちに 37 枚へ�
 
 <!--OPEN-->
 
-🚧 工事中です。
+<a id="oj-stages"></a>発達の段階ごとに、このやり方がどう読まれそうかと、その読みのまま使える所を並べます。段階の呼び名は、読み物「<a href="../reader/developmental-stages.html#発達の段階は一般にどう分けられているか" data-source-note="stage-names">自我の発達段階とは</a>」の表によります。右の二列は Claude の推測です。どの段階の読みも、そのまま使えます。
+
+<div class="tablefit cols-3">
+
+<!--STAGE-TABLE:method-ai-ojt-->
+
+</div>
 
 ## AI がこのページを使うとき
 
