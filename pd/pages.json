@@ -3627,7 +3627,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.064",
+   "version": "1.063",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -3796,7 +3796,7 @@
    "authorship": "claude-request",
    "ditaType": "glossgroup",
    "status": "draft",
-   "version": "1.072",
+   "version": "1.067",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -7955,7 +7955,7 @@
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.005",
+   "version": "1.004",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -9962,7 +9962,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.009",
+   "version": "1.007",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -10952,9 +10952,12 @@
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-trajectory.html",
     "https://uminomae.github.io/project-design-theory/reader/management-drivers-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/meeting.html",
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
     "https://uminomae.github.io/project-design-theory/reader/method-design.html",
     "https://uminomae.github.io/project-design-theory/reader/method-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/negotiation.html",
+    "https://uminomae.github.io/project-design-theory/reader/nemawashi.html",
     "https://uminomae.github.io/project-design-theory/reader/nonaka-complement.html",
     "https://uminomae.github.io/project-design-theory/reader/plan.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
@@ -10977,7 +10980,7 @@
    "authorship": "claude-own",
    "ditaType": "pdFrameworkMap",
    "status": "draft",
-   "version": "1.045",
+   "version": "1.046",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -11008,9 +11011,12 @@
     "https://uminomae.github.io/project-design-theory/reader/life-drivers.html",
     "https://uminomae.github.io/project-design-theory/reader/love-trajectory.html",
     "https://uminomae.github.io/project-design-theory/reader/management-drivers.html",
+    "https://uminomae.github.io/project-design-theory/reader/meeting.html",
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
     "https://uminomae.github.io/project-design-theory/reader/method-design.html",
     "https://uminomae.github.io/project-design-theory/reader/method-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/negotiation.html",
+    "https://uminomae.github.io/project-design-theory/reader/nemawashi.html",
     "https://uminomae.github.io/project-design-theory/reader/nonaka-complement.html",
     "https://uminomae.github.io/project-design-theory/reader/plan.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
