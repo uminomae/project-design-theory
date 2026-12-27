@@ -63,11 +63,11 @@
 
 <div><div class="tablefit ks-stack"><table><thead><tr><th>書く所</th><th>何を書くか</th><th>心では</th><th>詳しく見るページ</th></tr></thead><tbody>
 <tr><td><b>人</b></td><td>変わりにくいもの</td><td>恐れ（守りたいもの）、育ち、残してきたもの</td><td><a href="protected-holes.html">恐れの種類とは</a>・<a href="developmental-stages.html">自我の発達段階とは</a>・固着（🚧 独立ページは工事中）</td></tr>
-<tr><td><b>いまの状態</b></td><td>入れ替わるもの</td><td>いつも通り（口語なら「フツー」）・揺れている・守っている・抱えている・変わっている（一旦の五つ）。囚われの強さも、ここに添える</td><td><a href="state-loop.html">心の状態遷移とは</a>・<a href="defense-mechanisms.html">心理的防衛機制とは</a>・<a href="holding.html">抱持とは</a></td></tr>
+<tr><td><b>いまの状態</b></td><td>入れ替わるもの</td><td>どの恐れが、どのくらいの囚われの強さで出ているか。名前は、いつも通り（口語なら「フツー」）・揺れている・守っている・抱えている。囚われがゆるんでいく動きは、「変わっている」と矢印に書く</td><td><a href="state-loop.html">心の状態遷移とは</a>・<a href="defense-mechanisms.html">心理的防衛機制とは</a>・<a href="holding.html">抱持とは</a></td></tr>
 <tr><td><b>同じ問い</b></td><td>状態ごとの応じ方を比べる、物差し</td><td>「間に合うか」「続けるか」など、くり返し出てくる問いや出来事</td><td>このページ</td></tr>
 <tr><td><b>応じ方</b></td><td>その状態のときに、言うこと、すること</td><td>言葉、手の動き、黙ること</td><td><a href="../content/experiments/emotion-sphere.html">感情は何に駆られて動くのか</a></td></tr>
 <tr><td><b>きっかけ</b></td><td>間に変わったもの</td><td>圧（かかる負荷）・耐性（持ちこたえる力）・支え（人から来るもの）・守りたいもの・引かれること・気づくこと。分かれば、それを動かした資源も</td><td><a href="state-loop.html#sl-causes">何が、状態を動かすのか</a></td></tr>
-<tr><td><b>移る先</b></td><td>そこから行きうる状態</td><td>一つに決めず、二つ以上</td><td><a href="state-loop.html#五つの状態">五つの状態と、その間の道</a></td></tr>
+<tr><td><b>移る先</b></td><td>そこから行きうる状態</td><td>一つに決めず、二つ以上</td><td><a href="state-loop.html#五つの状態">状態の名前と、その間の道</a></td></tr>
 </tbody></table></div></div>
 
 ### 移ることは、人にも環境にも置ききれない
@@ -80,7 +80,7 @@
 
 ### 添えて書くと、見えやすくなるもの
 
-余裕があれば、次の三つも添えます。意味は「[心の状態遷移とは](state-loop.html)」（工事中）にまとめています。
+状態には、囚われの強さが含まれます。余裕があれば、あとの二つも添えます。意味は「[心の状態遷移とは](state-loop.html)」（工事中）にまとめています。
 
 - **囚われの強さ：** 同じ「守っている」でも、一言でほどける日と、届きにくい日があります。守りたいものごとに、前より重いか軽いかを書きます（「[囚われの強さ](state-loop.html#sl-weight)」）。
 - **「する」と「なってしまう」：** 応じ方を、自分ですることと、気づくとなっていることの、二つの段に分けます（「[分けて見る](state-loop.html#sl-do-fall)」）。
@@ -212,7 +212,7 @@
 
 仕事の流れそのものを書くには、別の方法があります（「[心の状態遷移の案内](state-loop-guide.html#プロジェクトの側へ)」）。このやり方が足せそうなのは、同じ工程の中で、人の応じ方が変わる所です。工程が「確認待ち」のままでも、待っている人の状態は動いています。
 
-箱に分けたのは、見えるようにするためです。もとは、一続きの動きです。五つの状態の意味は「[心の状態遷移とは](state-loop.html)」に、書き終えた例は「[現状分析を、心の状態遷移につなぐ](psyche-asis-loop.html)」にあります。
+箱に分けたのは、見えるようにするためです。もとは、一続きの動きです。状態の意味は「[心の状態遷移とは](state-loop.html)」に、書き終えた例は「[現状分析を、心の状態遷移につなぐ](psyche-asis-loop.html)」にあります。
 
 ## 段階によって、このやり方はどう読まれるか
 
@@ -241,7 +241,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="state-loop.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態遷移とは</span><span class="reader-linkcard__sub">人やチームの動きを、行き来する五つの状態で見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-loop.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態遷移とは</span><span class="reader-linkcard__sub">どの恐れが、どのくらいの囚われの強さで出ているか。その移り変わりを見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-loop.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="psyche-asis-loop.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">現状分析を、心の状態遷移につなぐ</span><span class="reader-linkcard__sub">『走れメロス』と『葬送のフリーレン』の動きを、同じ列でたどる。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html</span></span>

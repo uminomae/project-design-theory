@@ -27,7 +27,7 @@
 | 人 | 守りたい穴 | ある：`protected-holes` | — |
 | 人 | 自我の発達段階 | ある：`developmental-stages` | — |
 | 人 | 固着 | 無い | `developmental-stages` の本文 |
-| いまの状態 | 五つの状態の組 | ある：`state-loop` | — |
+| いまの状態 | 状態の定義と、名前の組 | ある：`state-loop` | — |
 | いまの状態 | 守っている | ある：`defense-mechanisms` | — |
 | いまの状態 | 揺れている | 近いものがある：`anxiety` | `state-loop` |
 | いまの状態 | 抱えている | ある：`holding` | — |
