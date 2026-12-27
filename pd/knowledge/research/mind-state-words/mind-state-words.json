@@ -7763,6 +7763,94 @@
           ]
         }
       ]
+    },
+    "method-service-design-12": {
+      "about": "サービス設計12箇条の第1条で、一枚の案内文が段階ごとにどう聞こえそうか。案内文は Claude が作った例。根拠は原典の記述、聞こえ方は Claude の推測。まとめのページには出さない",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "根拠にした原典の記述",
+          "type": "items",
+          "key": "basis"
+        },
+        {
+          "head": "案内がどう聞こえそうか（推測）",
+          "type": "text",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "basis": [
+            "sp-oth-2",
+            "sp-preocc"
+          ],
+          "reading": "尋ねたら、何を知られ、何を求められるのかを先に見るかもしれない。窓口で困っていると言わずに帰ることもありそう"
+        },
+        {
+          "stage": "conformist",
+          "basis": [
+            "conf-instr",
+            "conf-oth-4"
+          ],
+          "reading": "「できます」だけでは、どちらでするのが正しいのかが決まらないかもしれない。皆はどうしているかを知りたくなりそう"
+        },
+        {
+          "stage": "expert",
+          "basis": [
+            "ex-detail",
+            "ex-oth-4"
+          ],
+          "reading": "手順の抜けや、言葉の不正確さが目に付くかもしれない。分からないときも、「分からない」でなく「書き方が悪い」と言いそう"
+        },
+        {
+          "stage": "achiever",
+          "basis": [
+            "tm-ach-2",
+            "ach-fear-2"
+          ],
+          "reading": "何分で済み、いつ結果が出るかを読み取ろうとするかもしれない。見通しが書いていないと、進めにくいと感じそう"
+        },
+        {
+          "stage": "pluralist",
+          "basis": [
+            "pl-diff",
+            "pl-rules-2"
+          ],
+          "reading": "オンラインを使えない人はどうなるのか、誰がこの形に決めたのかが気になるかもしれない"
+        },
+        {
+          "stage": "strategist",
+          "basis": [
+            "st-oth-1",
+            "st-paradox"
+          ],
+          "reading": "早く済む人と、置いていかれる人を、両方見るかもしれない。作った側の事情も合わせて考えそう"
+        },
+        {
+          "stage": "construct-aware",
+          "basis": [
+            "ca-rules",
+            "ca-main"
+          ],
+          "reading": "「ご不明な点」という区切りも、作った側が引いたものだと見えるかもしれない。そう言っても伝わらないと思い、黙っていそう"
+        },
+        {
+          "stage": "unitive",
+          "basis": [
+            "un-goal",
+            "un-aloof"
+          ],
+          "reading": "変わることを、急いで良い・悪いに分けずに受け取るかもしれない。関心が無いように見えることもありそう"
+        }
+      ]
     }
   },
   "features": {
