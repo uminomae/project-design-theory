@@ -3499,6 +3499,8 @@ def _mask_meta(s: str) -> str:
     s = re.sub(r'<nav class="reader-trail".*?</nav>\n?', "", s, flags=re.S)
     # 題の下の絵（mark_og_image）も、head の og:image の写しなので日付を進めない
     s = re.sub(rf'<figure class="{OG_FIGURE_CLASS}">.*?</figure>\n', "", s, flags=re.S)
+    # 共有の絵の meta も中身でない（絵を足した・描き直しただけでは日付を進めない・2026-12-27）
+    s = re.sub(r'[ \t]*<meta (?:property="og:image[^"]*"|name="twitter:(?:card|image)") [^>]*>\n', "", s)
     s = re.sub(r' <span class="reader-version" [^>]*>[^<]*</span>', "", s)
     s = _VERSION_RE.sub(lambda m: (m.group(1) or m.group(3)) + "\x01" + (m.group(2) or m.group(4)), s)
     return _REVIEW_RE.sub(lambda m: m.group(1) + "\x01" + m.group(2), s)
