@@ -56,7 +56,7 @@
 <rect class="uml-link__hit" x="571.4" y="577" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="583.4" y="611" font-size="19" text-anchor="start" fill="#0f172a">見立て = 波動と愛は同じ法則に従うのでは</text>
 </a>
-<a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
+<a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>

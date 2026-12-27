@@ -382,10 +382,10 @@
    "results"
   ],
   "reader/ldd-concept-en.html": [
-   "class"
+   "define"
   ],
   "reader/ldd-concept.html": [
-   "class"
+   "define"
   ],
   "reader/ldd-creation-en.html": [
    "class"
@@ -455,6 +455,12 @@
   ],
   "reader/loss-first.html": [
    "operations"
+  ],
+  "reader/love-driven-dev-en.html": [
+   "class"
+  ],
+  "reader/love-driven-dev.html": [
+   "class"
   ],
   "reader/love-history.html": [
    "class"

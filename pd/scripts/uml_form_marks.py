@@ -628,7 +628,7 @@ def draw_page(md, page=None):
     箱はリンクで包む（uml_class_marks.links・places・2026-12-25）。page（ページの名）は、別のページへの道の起点"""
     import uml_class_marks
     uml_class_marks.check_near(md)
-    if "<!--UML:class " in md:
+    if "<!--UML:class " in md or "<!--UML:define " in md:
         return uml_class_marks.render(md, page)
     if "<!--UML:operations " in md:
         import uml_practice_marks
@@ -660,11 +660,11 @@ def props(md, ktype=None):
     check_kind = f"ページの種類（ナレッジタイプ）：{KIND_NAMES.get(ktype, ktype)}（{ktype}）" if ktype else None
     import uml_class_marks
     uml_class_marks.check_near(md)
-    if "<!--UML:class " in md:
+    if "<!--UML:class " in md or "<!--UML:define " in md:
         c = uml_class_marks.parse(md)
         out = ["図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）",
                check_kind or "ページの種類（ナレッジタイプ）：概念ページ（class の印）",
-               f"クラス：「{c['class']}」"]
+               f"クラス：「{c['class']}」" + ("（このページは、このクラスの「定義」の中身を書く）" if c["define"] else "")]
         if c["general"]:
             out.append("何の一種か（汎化）：" + _q(g if isinstance(g, str) else g[0] for g in c["general"]))
         if c.get("individual"):
@@ -691,7 +691,7 @@ def props(md, ktype=None):
             out.append("実例：" + _q(i if isinstance(i, str) else i[0] for i in c["instance"]))
         if c.get("interfaces"):
             out.append("満たす約束（«interface»）：" + _q(i[0] for i in c["interfaces"]))
-        src = "ページに置いた class の印"
+        src = "ページに置いた " + ("define" if c["define"] else "class") + " の印"
     elif "<!--UML:operations " in md:
         import uml_practice_marks
         p = uml_practice_marks.parse(md)

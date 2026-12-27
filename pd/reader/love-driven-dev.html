@@ -58,9 +58,9 @@
     <meta name="pd-knowledge-place" content="src">
     <meta name="pd-knowledge-authorship" content="pjdhiro-view">
     <meta name="pd-page-status" content="beta">
-    <meta name="pd-knowledge-type" content="map">
+    <meta name="pd-knowledge-type" content="own-lib">
     <meta name="pd-dita-type" content="pdGuideMap">
-    <meta name="pd-dita-note" content="読む：章ごとに、問いと短い答えと、本文のあるページへの案内を並べ、巻末の表「ほかのページとの受け持ち」で行き先と種類を示す目次が主。内側の topic：pdPractice（AI がこのページを使うとき）・glossgroup（このページの言葉）">
+    <meta name="pd-dita-note" content="読む：章ごとに、問いと短い答えと、本文のあるページへの案内を並べ、巻末の表「ほかのページとの受け持ち」で行き先と種類を示す案内が主。クラス Love駆動開発を形にするページを兼ねる（試し・設計書 §8.5「入口と定義が分かれたクラス」）。内側の topic：pdPractice（AI がこのページを使うとき）・glossgroup（このページの言葉）">
     <meta name="pd-page-subject" content="pjdhiro-method">
     <title>Love駆動開発と呼びたいもの β | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html">
@@ -85,7 +85,7 @@
     <meta property="og:locale" content="ja_JP">
     <meta property="og:locale:alternate" content="en_US">
     <meta property="article:published_time" content="2026-11-03">
-    <meta property="article:modified_time" content="2026-12-26">
+    <meta property="article:modified_time" content="2026-12-28">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -113,7 +113,7 @@
           "image": "https://uminomae.github.io/project-design-theory/assets/ogp/love-driven-dev-dark.jpg",
           "inLanguage": "ja",
           "datePublished": "2026-11-03",
-          "dateModified": "2026-12-26",
+          "dateModified": "2026-12-28",
           "creativeWorkStatus": "Published",
           "workTranslation": {"@type": "Article", "headline": "What I Want to Call Love-Driven Development β", "inLanguage": "en", "url": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html"},
           "about": [
@@ -176,13 +176,13 @@
         <div class="reader-wrap" id="ldd-read">
             <div class="draft-banner">
                 <!-- 頭の注意書き：四行の決まりは docs/rules/writing.md §6-8（2026-12-04） -->
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、執筆しています。</b>最終更新：2026-12-26<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、執筆しています。</b>最終更新：2026-12-28<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-04・<a href="https://github.com/uminomae/project-design-theory/blob/8c9dcbaed7f15312d9c657a4e838fcd80a0e7125/pd/knowledge/research/love-driven-dev/READER-love-driven-dev.md">ver. 1.289</a>。そのあとに更新があります。<br>
                 状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/love-driven-dev/READER-love-driven-dev.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>Love駆動開発と呼びたいもの β <span class="ldd-version" data-reader-version="1.452" title="版。直すたびに 0.001 上がります">ver. 1.452</span></h1>
+                <h1>Love駆動開発と呼びたいもの β <span class="ldd-version" data-reader-version="1.453" title="版。直すたびに 0.001 上がります">ver. 1.453</span></h1>
                 <p class="reader-subtitle ldd-subtitle"><span class="ldd-phrase">何に駆られて</span><span class="ldd-phrase">プロジェクトを行うのか？</span><br><span class="ldd-phrase">なぜ、</span><span class="ldd-phrase">過去とは違うものに</span><span class="ldd-phrase">なろうとするのか？</span></p>
                 <p class="reader-subtitle ldd-subtitle-note">この読み物は、この二つの素朴な問いへの、pjdhiro なりの回答です。</p>
                 <!-- このページについて：冒頭なので、README と pjdhiro の言葉から Aha になりそうなことだけを置く。作り方は ai-collab.html に任せる（このページからは指さない）（pjdhiro 2026-11-25、2026-11-26） -->
@@ -780,6 +780,145 @@
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発の定義：Love駆動開発を、一旦どう定義するか</span><span class="reader-linkcard__sub">Love駆動開発の一旦の定義と、それが何を探してきたのか。二つの答えを束ねた定義は工事中。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-concept.html#ldd-definition</span></span>
 </a>
 </div>
+
+<details id="fig-love-driven-dev-definition-props" data-peek hidden><summary>Love駆動開発のクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
+<li>クラス：「Love駆動開発」</li>
+<li>性質（属性）：「定義」</li>
+<li>つながり（関連）：「Love」「創造の形」「愛と重力の類似」「心と物理の構造の重なり」「生存と信頼の信号」「欠け」「価値」「無意識」「信頼や愛の感じの発生源」「心理的防衛機制」「自我の発達段階」「信頼」「Love と呼びたいもの」「Love駆動開発を見る五つの視点」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>Love駆動開発のクラス図</b> <a class="info-i" href="#fig-love-driven-dev-definition-props" aria-label="Love駆動開発のクラス図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-love-driven-dev-definition" data-zoom data-zoom-title="Love駆動開発のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 930" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「Love駆動開発」のクラスがあります。性質は、「定義」（目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論）です。つながりの線が、「Love」（広い範囲のものを指してきた言葉。駆動源の仮の名に借りる）、「創造の形」（物事が生まれるときに進む形）、「愛と重力の類似」（見えない駆動源を、重力に重ねて見る）、「心と物理の構造の重なり」（心で感じることと物理の形が、どこまで同じ構造か）、「生存と信頼の信号」（人が世界から大事なものとして拾う、二つの方向）、「欠け」（信号と考えがずれたときに感じ、人が動き出すもと）、「価値」（受け取る人の意識で生まれる）、「無意識」（本人に見えないところで働く心）、「信頼や愛の感じの発生源」（信頼や愛の感じが、どこから来るか）、「心理的防衛機制」（心が不安や苦痛から自分を守る動き）、「自我の発達段階」（何が脅威に見えるかが、段階で変わる）、「信頼」（Love と呼ばれる感情に似ていると見立てる）、「Love と呼びたいもの」（駆動源）、「Love駆動開発を見る五つの視点」（教育・計算機科学・哲学・禅・数学から見る）へ伸びます。">
+<rect width="1440" height="930" fill="#ffffff"/>
+<rect x="540.0" y="369.0" width="600" height="182" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="413.0" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">Love駆動開発</text>
+<rect x="540.0" y="283.0" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="615.0" y="300.0" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="615.0" y="320.0" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="615.0,329.0 615.0,369.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,353.0 L615.0,369.0 L623.0,353.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="625.0" y="353.0" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="540.0" y1="437.0" x2="1140.0" y2="437.0" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#love駆動開発と呼びたいものとは" aria-label="性質「定義」の章へ"><title>性質「定義」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="444.0" width="588" height="102" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="478.0" font-size="19" text-anchor="start" fill="#0f172a">定義 = 目標や意欲や構想がなぜ生まれるのかをもう一段探し、</text>
+<text class="uml-link__name" x="558.0" y="502.0" font-size="19" text-anchor="start" fill="#0f172a">そこで起きている現象を分析し、対処しようとする、pjdhiro</text>
+<text class="uml-link__name" x="558.0" y="526.0" font-size="19" text-anchor="start" fill="#0f172a">の素朴体験論</text>
+</a>
+<a class="uml-link" href="love-history.html" aria-label="Loveのページへ"><title>Loveのページへ</title>
+<rect x="20" y="40" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="69.0" font-size="18" text-anchor="middle" fill="#0f172a">Love</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="40.0" font-size="13" text-anchor="start" fill="#334155">広い範囲のものを指してきた言葉。</text>
+<text x="238" y="55.0" font-size="13" text-anchor="start" fill="#334155">駆動源の仮の名に借りる</text>
+<polyline points="230,62.0 476,62.0 540.0,383.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="ldd-creation.html" aria-label="創造の形のページへ"><title>創造の形のページへ</title>
+<rect x="20" y="100" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="129.0" font-size="18" text-anchor="middle" fill="#0f172a">創造の形</text>
+<path transform="translate(210 104) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="115.0" font-size="15" text-anchor="start" fill="#334155">物事が生まれるときに進む形</text>
+<polyline points="230,122.0 476,122.0 540.0,383.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="gravity-love.html" aria-label="愛と重力の類似のページへ"><title>愛と重力の類似のページへ</title>
+<rect x="20" y="160" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="189.0" font-size="18" text-anchor="middle" fill="#0f172a">愛と重力の類似</text>
+<path transform="translate(210 164) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="175.0" font-size="13" text-anchor="start" fill="#334155">見えない駆動源を、重力に重ねて見る</text>
+<polyline points="230,182.0 476,182.0 540.0,383.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="ldd-physics.html" aria-label="心と物理の構造の重なりのページへ"><title>心と物理の構造の重なりのページへ</title>
+<rect x="20" y="220" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="249.0" font-size="14" text-anchor="middle" fill="#0f172a">心と物理の構造の重なり</text>
+<path transform="translate(210 224) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="220.0" font-size="13" text-anchor="start" fill="#334155">心で感じることと物理の形が、</text>
+<text x="238" y="235.0" font-size="13" text-anchor="start" fill="#334155">どこまで同じ構造か</text>
+<polyline points="230,242.0 476,242.0 540.0,383.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="survival-trust-signals.html" aria-label="生存と信頼の信号のページへ"><title>生存と信頼の信号のページへ</title>
+<rect x="20" y="280" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="309.0" font-size="18" text-anchor="middle" fill="#0f172a">生存と信頼の信号</text>
+<path transform="translate(210 284) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="280.0" font-size="13" text-anchor="start" fill="#334155">人が世界から大事なものとして拾う、</text>
+<text x="238" y="295.0" font-size="13" text-anchor="start" fill="#334155">二つの方向</text>
+<polyline points="230,302.0 476,302.0 540.0,383.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="lack.html" aria-label="欠けのページへ"><title>欠けのページへ</title>
+<rect x="20" y="340" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="369.0" font-size="18" text-anchor="middle" fill="#0f172a">欠け</text>
+<path transform="translate(210 344) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="340.0" font-size="13" text-anchor="start" fill="#334155">信号と考えがずれたときに感じ、</text>
+<text x="238" y="355.0" font-size="13" text-anchor="start" fill="#334155">人が動き出すもと</text>
+<polyline points="230,362.0 476,362.0 540.0,383.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="value.html" aria-label="価値のページへ"><title>価値のページへ</title>
+<rect x="20" y="400" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="429.0" font-size="18" text-anchor="middle" fill="#0f172a">価値</text>
+<path transform="translate(210 404) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="415.0" font-size="15" text-anchor="start" fill="#334155">受け取る人の意識で生まれる</text>
+<polyline points="230,422.0 476,422.0 540.0,422.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="unconscious.html" aria-label="無意識のページへ"><title>無意識のページへ</title>
+<rect x="20" y="460" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="489.0" font-size="18" text-anchor="middle" fill="#0f172a">無意識</text>
+<path transform="translate(210 464) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="475.0" font-size="15" text-anchor="start" fill="#334155">本人に見えないところで働く心</text>
+<polyline points="230,482.0 476,482.0 540.0,482.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="ldd-unconscious.html" aria-label="信頼や愛の感じの発生源のページへ"><title>信頼や愛の感じの発生源のページへ</title>
+<rect x="20" y="520" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="549.0" font-size="14" text-anchor="middle" fill="#0f172a">信頼や愛の感じの発生源</text>
+<path transform="translate(210 524) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="535.0" font-size="14" text-anchor="start" fill="#334155">信頼や愛の感じが、どこから来るか</text>
+<polyline points="230,542.0 476,542.0 540.0,537.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="defense-mechanisms.html" aria-label="心理的防衛機制のページへ"><title>心理的防衛機制のページへ</title>
+<rect x="20" y="580" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="609.0" font-size="18" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
+<path transform="translate(210 584) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="595.0" font-size="14" text-anchor="start" fill="#334155">心が不安や苦痛から自分を守る動き</text>
+<polyline points="230,602.0 476,602.0 540.0,537.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
+<rect x="20" y="640" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="669.0" font-size="18" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
+<path transform="translate(210 644) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="655.0" font-size="13" text-anchor="start" fill="#334155">何が脅威に見えるかが、段階で変わる</text>
+<polyline points="230,662.0 476,662.0 540.0,537.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="trust.html" aria-label="信頼のページへ"><title>信頼のページへ</title>
+<rect x="20" y="700" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="729.0" font-size="18" text-anchor="middle" fill="#0f172a">信頼</text>
+<path transform="translate(210 704) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="715.0" font-size="11" text-anchor="start" fill="#334155">Love と呼ばれる感情に似ていると見立てる</text>
+<polyline points="230,722.0 476,722.0 540.0,537.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="ldd-love.html" aria-label="Love と呼びたいもののページへ"><title>Love と呼びたいもののページへ</title>
+<rect x="20" y="760" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="789.0" font-size="16" text-anchor="middle" fill="#0f172a">Love と呼びたいもの</text>
+<path transform="translate(210 764) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="775.0" font-size="15" text-anchor="start" fill="#334155">駆動源</text>
+<polyline points="230,782.0 476,782.0 540.0,537.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="ldd-viewpoints.html" aria-label="Love駆動開発を見る五つの視点のページへ"><title>Love駆動開発を見る五つの視点のページへ</title>
+<rect x="20" y="820" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="839.0" font-size="14" text-anchor="middle" fill="#0f172a">Love駆動開発を見る五つ</text>
+<text class="uml-link__name" x="125.0" y="856.0" font-size="14" text-anchor="middle" fill="#0f172a">の視点</text>
+<path transform="translate(210 824) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="835.0" font-size="11" text-anchor="start" fill="#334155">教育・計算機科学・哲学・禅・数学から見る</text>
+<polyline points="230,842.0 476,842.0 540.0,537.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+</svg>
+<figcaption>Love駆動開発を一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
 
 <script type="application/json" class="moved-anchors">{"cp-five-stages-fig": "ldd-concept.html#cp-five-stages-fig", "fig-ldd-concept-definition": "ldd-concept.html#fig-ldd-concept-definition", "fig-ldd-concept-definition-props": "ldd-concept.html#fig-ldd-concept-definition-props", "ldc-before": "ldd-concept.html#ldc-before", "ldc-gist": "ldd-concept.html#ldc-gist", "ldc-open": "ldd-concept.html#ldc-open", "ldd-answer": "ldd-concept.html#ldd-answer", "ldd-dots": "ldd-concept.html#ldd-dots", "ldd-finger": "ldd-concept.html#ldd-finger", "ldd-four": "ldd-concept.html#ldd-four", "ldd-four-sides": "ldd-concept.html#ldd-four-sides", "ldd-gravity-written": "ldd-concept.html#ldd-gravity-written", "ldd-method": "ldd-concept.html#ldd-method", "ldd-name": "ldd-concept.html#ldd-name", "ldd-overlap": "ldd-concept.html#ldd-overlap", "ldd-self-creation": "ldd-concept.html#ldd-self-creation", "ldd-tree-rings": "ldd-concept.html#ldd-tree-rings", "ldd-what": "ldd-concept.html#ldd-what", "ldd-wilber": "ldd-concept.html#ldd-wilber", "ldd-wilber-eros-agape": "ldd-concept.html#ldd-wilber-eros-agape", "love駆動開発という語はどこから来たか": "ldd-concept.html#love駆動開発という語はどこから来たか", "love駆動開発の陰に隠れる細かな事柄": "ldd-concept.html#love駆動開発の陰に隠れる細かな事柄", "love駆動開発を一旦どう定義するか": "ldd-concept.html#love駆動開発を一旦どう定義するか", "このページの作り方": "ldd-concept.html#このページの作り方", "なぜlove駆動開発という語が切り出されたのか": "ldd-concept.html#なぜlove駆動開発という語が切り出されたのか", "プロジェクトデザインの中でlove駆動開発は何を指すか": "ldd-concept.html#プロジェクトデザインの中でlove駆動開発は何を指すか", "今ここを見ることで全体を見る": "ldd-concept.html#今ここを見ることで全体を見る", "保持論点": "ldd-concept.html#保持論点", "出典": "ldd-concept.html#出典", "創造の5段階": "ldd-concept.html#創造の5段階", "構想が言葉になる前から動き始めているもの": "ldd-concept.html#構想が言葉になる前から動き始めているもの", "発達の段階によってどう受け取られうるか": "ldd-concept.html#発達の段階によってどう受け取られうるか"}</script>
 

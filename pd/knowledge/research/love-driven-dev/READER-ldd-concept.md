@@ -21,7 +21,7 @@ date: 2026-12-20
 <p>手順の形はとりません。名前が何を指すのかを含む三つの問いは、まだ決まっていません（「<a href="#ldc-open">保持論点</a>」の章）。</p>
 </div>
 
-<!--UML:class Love駆動開発-->
+<!--UML:define Love駆動開発-->
 
 <!--FIGURE:ldd-concept-definition-->
 

@@ -3007,6 +3007,27 @@
       "zoom_title": "影響を受けた論の図"
     },
     {
+      "id": "love-driven-dev-definition",
+      "page": "love-driven-dev",
+      "anchor": "READER-love-driven-dev.md の章「Love駆動開発と呼びたいものとは」の終わり",
+      "purpose": "Love駆動開発を一つのクラスとして、章が案内するクラスへの線で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-love-driven-dev.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-love-driven-dev-definition.svg",
+      "alt": "中央に「Love駆動開発」のクラスがあります。性質は、「定義」（目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論）です。つながりの線が、「Love」（広い範囲のものを指してきた言葉。駆動源の仮の名に借りる）、「創造の形」（物事が生まれるときに進む形）、「愛と重力の類似」（見えない駆動源を、重力に重ねて見る）、「心と物理の構造の重なり」（心で感じることと物理の形が、どこまで同じ構造か）、「生存と信頼の信号」（人が世界から大事なものとして拾う、二つの方向）、「欠け」（信号と考えがずれたときに感じ、人が動き出すもと）、「価値」（受け取る人の意識で生まれる）、「無意識」（本人に見えないところで働く心）、「信頼や愛の感じの発生源」（信頼や愛の感じが、どこから来るか）、「心理的防衛機制」（心が不安や苦痛から自分を守る動き）、「自我の発達段階」（何が脅威に見えるかが、段階で変わる）、「信頼」（Love と呼ばれる感情に似ていると見立てる）、「Love と呼びたいもの」（駆動源）、「Love駆動開発を見る五つの視点」（教育・計算機科学・哲学・禅・数学から見る）へ伸びます。",
+      "caption": "Love駆動開発を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-28",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "Love駆動開発のクラス図"
+    },
+    {
       "id": "ldd-concept-definition",
       "page": "ldd-concept",
       "anchor": "READER-ldd-concept.md の章「Love駆動開発と呼びたいものとは」の、前半と後半の答えの置き場を書いた段のすぐ後（読み物から 2026-12-20 に移した）",

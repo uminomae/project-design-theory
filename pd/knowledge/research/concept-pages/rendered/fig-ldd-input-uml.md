@@ -264,7 +264,7 @@
 <path d="M600,1216.5 C490,1216.5 502,2211.0 442,2211.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
 <path d="M600,1216.5 C490,1216.5 502,2265.0 442,2265.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
 <rect x="600" y="1188.5" width="640" height="109" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="ldd-concept.html" aria-label="「Love駆動開発」のページへ"><title>「Love駆動開発」のページへ</title>
+<a class="uml-link" href="love-driven-dev.html" aria-label="「Love駆動開発」のページへ"><title>「Love駆動開発」のページへ</title>
 <rect class="uml-link__hit" x="604" y="1191.5" width="632" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="920.0" y="1224.5" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">Love駆動開発</text>
 <path transform="translate(1218 1193.5) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>

@@ -5,6 +5,8 @@
 
 - <!--UML:class 名前-->：このページが形にする Class（«manifest»）。ページに一つ。
   抽象（| abstract）は付けない（設計書 §8.5 の「種類と形」・2026-12-18）。
+- <!--UML:define 名前-->（試し・2026-12-28）：このページは、ほかのページが形にするクラスの、章「定義」の中身を書く。class の代わりに置く。
+  このページの性質・関連・制約は、そのクラスのものとして読む（設計書 §8.5「入口と定義が分かれたクラス」）。
 - <!--UML:general 一般の語 | 読み-->：Generalization。この Class は、何の一種か。
 - <!--UML:individual 型 | 読み-->：このページの物は、型の一つ（実例）（試し・網とモデルの二つの層・2026-12-19）。
   一つの経典・一つの本のように、個体がはっきりしたものに置く。general とは並べない。
@@ -51,7 +53,7 @@ MARK = re.compile(r"<!--UML:([a-z]+) (.*?)-->")
 NEAR = re.compile(r"<!--\s*uml\s*[:：]\s*[^\s>]*", re.I)
 STRICT_HEAD = re.compile(r"<!--UML:[a-z]+ ")
 # 種類ごとの、| で区切る欄の数の最小と最大（設計書 §8.5 の印の一覧。scripts/check-uml-marks.py もここを引く）
-FIELDS = {"class": (1, 1), "general": (1, 2), "individual": (1, 2), "attr": (2, 3), "assoc": (1, 2), "distinct": (1, 2),
+FIELDS = {"class": (1, 1), "define": (1, 1), "general": (1, 2), "individual": (1, 2), "attr": (2, 3), "assoc": (1, 2), "distinct": (1, 2),
           "part": (1, 2),  # 全体と部分（試し 8・§8.5）
           "constraint": (1, 1), "genset": (2, 3), "instance": (2, 3), "sides": (2, 2),
           "operations": (1, 5), "on": (1, 2),  # やり方のページの印（§8.6。二つ目の欄と on は試し 6・三つ目の欄は試し 9・四つ目の欄は試し 10・五つ目の欄は試し 13）
@@ -93,7 +95,7 @@ def check_near(md):
 
 def parse(md):
     check_near(md)
-    m = {"class": None, "general": [], "individual": [], "attr": [], "part": [], "assoc": [], "distinct": [], "constraint": [], "genset": [], "genset_none": None, "instance": [], "sides": []}
+    m = {"class": None, "define": False, "general": [], "individual": [], "attr": [], "part": [], "assoc": [], "distinct": [], "constraint": [], "genset": [], "genset_none": None, "instance": [], "sides": []}
     for kind, body in MARK.findall(md):
         if kind not in m or kind not in FIELDS:
             raise ValueError(f"<!--UML:{kind} …--> は知らない印")
@@ -101,10 +103,10 @@ def parse(md):
         lo = FIELDS[kind][0]
         if len(parts) < lo or not all(parts[:lo]):
             raise ValueError(f"<!--UML:{kind} {body.strip()[:40]}--> の欄が足りない（| で区切る欄が {lo} つは要る）")
-        if kind == "class":
+        if kind in ("class", "define"):
             if m["class"]:
-                raise ValueError("<!--UML:class …--> がページに二つある")
-            m["class"] = parts[0]
+                raise ValueError("<!--UML:class …--> か <!--UML:define …--> がページに二つある")
+            m["class"], m["define"] = parts[0], kind == "define"
         elif kind == "constraint":
             m["constraint"].append(parts[0])
         elif kind == "attr":
@@ -121,7 +123,7 @@ def parse(md):
             m[kind].append((parts[0], parts[1] if len(parts) > 1 else ""))
     m["interfaces"] = [(ja, state(md, cid)) for cid, ja in INTERFACES if f"<!--CP:{cid}-->" in md]
     if not m["class"]:
-        raise ValueError("<!--UML:class …--> が無い")
+        raise ValueError("<!--UML:class …-->（か <!--UML:define …-->）が無い")
     if m["genset_none"] and m["genset"]:
         raise ValueError("genset の「該当無し」と、下位の組を、同じページに並べない")
     if len(m["sides"]) > 1 or (m["sides"] and (m["individual"] or not (m["part"] or m["assoc"]))):
@@ -421,7 +423,7 @@ def links(md, page):
                         out["sub"][sub] = "#" + t
                     else:
                         out["miss"].append(sub)
-    c = re.search(r"<!--UML:class (.*?)-->", md)
+    c = re.search(r"<!--UML:(?:class|define) (.*?)-->", md)
     for w, _ in wholes(c.group(1).strip()) if c else []:
         if here and idx.get(w):
             out["page"][w] = rel_url(here, idx[w])
