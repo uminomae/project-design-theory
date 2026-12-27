@@ -21,9 +21,9 @@
 <text class="uml-link__name" x="820.0" y="309" font-size="18" text-anchor="middle" fill="#0f172a">期待外れの受容</text>
 </a>
 <path d="M540.0,382.0 L600.0,382.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<a class="uml-link" href="#葬送の受容" aria-label="「葬送の受容」の章へ"><title>「葬送の受容」の章へ</title>
+<a class="uml-link" href="#喪の受容" aria-label="「喪の受容」の章へ"><title>「喪の受容」の章へ</title>
 <rect x="220.0" y="354" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="380.0" y="389" font-size="18" text-anchor="middle" fill="#0f172a">葬送の受容</text>
+<text class="uml-link__name" x="380.0" y="389" font-size="18" text-anchor="middle" fill="#0f172a">喪の受容</text>
 </a>
 <path d="M660.0,382.0 L600.0,382.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
 <a class="uml-link" href="#act-の受容" aria-label="「ACT の受容」の章へ"><title>「ACT の受容」の章へ</title>

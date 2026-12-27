@@ -4,7 +4,7 @@
 - ページの種類（ナレッジタイプ）：アダプタ（adapter）
 - 約束（«interface»）の名：「その受容は、深さのどこに当たるか」
 - 操作：「もとの使われ方」「深さのどこに当たるか」「当てるときの条件」
-- 約束を満たすもの：「死の受容」「期待外れの受容」「葬送の受容」「ACT の受容」「リフの自己受容」「諦め」
+- 約束を満たすもの：「死の受容」「期待外れの受容」「喪の受容」「ACT の受容」「リフの自己受容」「諦め」
 - 読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -13,7 +13,7 @@
 <p class="fig-title"><b>受容の読み替えの図</b> <a class="info-i" href="#fig-acceptance-names-uml-props" aria-label="受容の読み替えの図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-acceptance-names-uml" data-zoom data-zoom-title="受容の読み替えの図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 554" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» その受容は、深さのどこに当たるか、の図。操作は三つ：もとの使われ方・深さのどこに当たるか・当てるときの条件。六つの言葉（死の受容、期待外れの受容、葬送の受容、ACT の受容、リフの自己受容、諦め）が、点線と白い三角で、この約束を満たす。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 554" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» その受容は、深さのどこに当たるか、の図。操作は三つ：もとの使われ方・深さのどこに当たるか・当てるときの条件。六つの言葉（死の受容、期待外れの受容、喪の受容、ACT の受容、リフの自己受容、諦め）が、点線と白い三角で、この約束を満たす。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <a class="uml-link" href="#六つの言葉をグラデーションに合わせる" aria-label="約束「その受容は、深さのどこに当たるか」の章へ"><title>約束「その受容は、深さのどこに当たるか」の章へ</title>
 <rect x="380" y="20" width="440" height="184" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -36,9 +36,9 @@
 <text class="uml-link__name" x="820.0" y="309" font-size="18" text-anchor="middle" fill="#0f172a">期待外れの受容</text>
 </a>
 <path d="M540.0,382.0 L600.0,382.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<a class="uml-link" href="#葬送の受容" aria-label="「葬送の受容」の章へ"><title>「葬送の受容」の章へ</title>
+<a class="uml-link" href="#喪の受容" aria-label="「喪の受容」の章へ"><title>「喪の受容」の章へ</title>
 <rect x="220.0" y="354" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="380.0" y="389" font-size="18" text-anchor="middle" fill="#0f172a">葬送の受容</text>
+<text class="uml-link__name" x="380.0" y="389" font-size="18" text-anchor="middle" fill="#0f172a">喪の受容</text>
 </a>
 <path d="M660.0,382.0 L600.0,382.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
 <a class="uml-link" href="#act-の受容" aria-label="「ACT の受容」の章へ"><title>「ACT の受容」の章へ</title>
