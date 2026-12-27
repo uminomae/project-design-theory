@@ -171,8 +171,8 @@
 
 <aside id="pps-listen-1" class="reader-listening glow-card" aria-labelledby="pps-listen-1-title">
   <h3 id="pps-listen-1-title" class="reader-listening__title">あわせて聴きたい</h3>
-  <p>長い時間をかけて、動いていく心</p>
-  <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/7FeEiAWqWScpMFnlLSUvX2" title="Spotifyで聴く milet「Anytime Anywhere」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+  <p>あとから、わけを知りたくなる気持ち</p>
+  <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/4LjIQmt1t6NjpM0tpttzjo" title="Spotifyで聴く YOASOBI「勇者」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
 </aside>
 
 <details><summary>ネタバレあり — アニメの第 1・2 話を見た人へ</summary>
