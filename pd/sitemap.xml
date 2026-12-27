@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://uminomae.github.io/project-design-theory/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://uminomae.github.io/project-design-theory/assets/ogp/design-flow.png</image:loc>
@@ -660,7 +660,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/glossary.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -835,7 +835,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/kaken-map.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1170,12 +1170,12 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/requirements-definition.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/requirements-help.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1206,6 +1206,11 @@
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/self-stage-circle.html</loc>
     <lastmod>2026-12-25</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/service-design-12-1.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1245,7 +1250,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/shelf-org.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1305,22 +1310,22 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/site-game-world.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/site-grimoire.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/site-knowledge-type.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/site-multiview.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1476,6 +1481,11 @@
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/vulnerability.html</loc>
     <lastmod>2026-12-24</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/what-is-service-design-12.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
