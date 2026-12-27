@@ -21,18 +21,16 @@
 <rect class="uml-link__hit" x="599.9" y="297" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="611.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">育て方 = 種まき・育ち・まき直し</text>
 </a>
-<a class="uml-link" href="method-design.html" aria-label="プロジェクトの進め方をデザインするのページへ"><title>プロジェクトの進め方をデザインするのページへ</title>
+<a class="uml-link" href="method-design.html" aria-label="進め方のデザインのページへ"><title>進め方のデザインのページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="63.0" font-size="14" text-anchor="middle" fill="#0f172a">プロジェクトの進め方を</text>
-<text class="uml-link__name" x="125.0" y="80.0" font-size="14" text-anchor="middle" fill="#0f172a">デザインする</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">進め方のデザイン</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">進め方を対象にする所が似る</text>
 <polyline points="230,66.0 476,66.0 593.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="asis-tobe-loops.html" aria-label="プロジェクトデザインフローの作り方のページへ"><title>プロジェクトデザインフローの作り方のページへ</title>
+<a class="uml-link" href="asis-tobe-loops.html" aria-label="デザインフローの作り方のページへ"><title>デザインフローの作り方のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="147.0" font-size="14" text-anchor="middle" fill="#0f172a">プロジェクトデザインフ</text>
-<text class="uml-link__name" x="125.0" y="164.0" font-size="14" text-anchor="middle" fill="#0f172a">ローの作り方</text>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="14" text-anchor="middle" fill="#0f172a">デザインフローの作り方</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">進め方の作り方まで問う</text>

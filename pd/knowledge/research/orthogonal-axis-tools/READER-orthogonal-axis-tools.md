@@ -26,6 +26,7 @@
 <!--UML:constraint 位置と運動量の対を、直交と読まない（シンプレクティックの対）-->
 
 i を掛けると 90 度回ること、−1 を掛けると 180 度回ることのおさらいは、読み物「[回転の掛け算とは](rotation-multiplication.html)」と「[角度とは](angle-rotation.html)」にあります。
+<!--UML:assoc 回転の掛け算 | i を掛けると、直角の向きへ回る-->
 
 ## 問いの始まり：「自然」の名を聞いて
 
@@ -421,3 +422,4 @@ for (const b of [2, Math.E, 10, 1 / Math.E]) {
 <a id="oa-more"></a>e が単位円の上でなぜこれほど働くのかを、禅の円から探す読み物は「[オイラーの等式が、たたんだもの](euler-unfolded.html)」です。この問いは、その結びの章「[禅の円に戻る](euler-unfolded.html#eo-circle)」で立ちました。
 
 e<sup>iθ</sup> が円の上を回る点であることは独立ページ「[オイラーの式とは](euler-formula.html)」に、−1 と i の回る掛け算は読み物「[回転の掛け算とは](rotation-multiplication.html)」にあります。複素数が関わるほかの数学は、目次「[複素平面とは](complex-plane.html)」に並べています。
+<!--UML:assoc オイラーの式 | e と i で、円の上を回る点を書く-->
