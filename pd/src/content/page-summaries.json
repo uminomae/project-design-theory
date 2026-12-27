@@ -252,6 +252,10 @@
   },
   "ai-collab/ai-ojt.html": {
    "title": "AI に OJT：一筆書きから、ファサードパターンのやり方を表出化した七週間のケーススタディ",
+   "image": "assets/ogp/ai-ojt.png",
+   "alt": "題「AI に OJT」と、橙の丸から始まる一本の橙の線が、青い五つの丸を順に通って「入口」の箱へ着く図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",

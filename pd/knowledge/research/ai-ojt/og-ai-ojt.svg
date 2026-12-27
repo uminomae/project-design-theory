@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif" text-anchor="middle">
+<rect width="1200" height="630" fill="#fbfaf7"/>
+<text x="600" y="130" font-size="50" font-weight="700" fill="#1f2a44">AI に OJT</text>
+<text x="600" y="182" font-size="24" font-weight="400" fill="#5b6475">一筆書きから、ファサードパターンのやり方を表出化した七週間のケーススタディ</text>
+<path d="M229 385 L449 430" stroke="#3b6fc4" stroke-width="2" fill="none"/>
+<path d="M344 290 L564 300" stroke="#3b6fc4" stroke-width="2" fill="none"/>
+<path d="M449 430 L669 455" stroke="#3b6fc4" stroke-width="2" fill="none"/>
+<path d="M564 300 L779 330" stroke="#3b6fc4" stroke-width="2" fill="none"/>
+<path d="M229 385 C248 369 307 282 344 290 C381 298 412 428 449 430 C486 432 527 296 564 300 C601 304 633 450 669 455 C705 460 761 351 779 330 C815 385 830 385 866 385" fill="none" stroke="#c26a00" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M864 376 L880 385 L864 394 Z" fill="#c26a00"/>
+<circle cx="229" cy="385" r="40" fill="#fff4e6" stroke="#c26a00" stroke-width="3"/>
+<circle cx="344" cy="290" r="28" fill="#e8eef8" stroke="#3b6fc4" stroke-width="2"/>
+<circle cx="449" cy="430" r="28" fill="#e8eef8" stroke="#3b6fc4" stroke-width="2"/>
+<circle cx="564" cy="300" r="28" fill="#e8eef8" stroke="#3b6fc4" stroke-width="2"/>
+<circle cx="669" cy="455" r="28" fill="#e8eef8" stroke="#3b6fc4" stroke-width="2"/>
+<circle cx="779" cy="330" r="28" fill="#e8eef8" stroke="#3b6fc4" stroke-width="2"/>
+<rect x="881" y="340" width="130" height="90" rx="12" fill="#e8eef8" stroke="#3b6fc4" stroke-width="3"/><text x="946" y="395" font-size="28" font-weight="600" fill="#1f2a44">入口</text>
+<text x="600" y="590" font-size="22" font-weight="400" fill="#5b6475">Project Design - pjdhiro</text>
+</svg>
