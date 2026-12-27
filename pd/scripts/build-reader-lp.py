@@ -2130,7 +2130,14 @@ PAGES = [
         "flow",
     ),
     (
-        # 心の状態遷移（自作ライブラリ・下書き）。人やチームの動きを、行き来する五つの状態で見る（2026-12-27）
+        # 心の状態遷移の案内（目次・工事中・題は仮）。三枚への入口（2026-12-27）
+        ROOT / "knowledge/research/reader-shelves/READER-state-loop-guide.md",
+        ROOT / "scripts/reader-state-loop-guide-template.html",
+        ROOT / "reader/state-loop-guide.html",
+        "flow",
+    ),
+    (
+        # 心の状態遷移とは（自作ライブラリ・下書き）。人やチームの動きを、行き来する五つの状態で見る（2026-12-27）
         ROOT / "knowledge/research/state-loop/READER-state-loop.md",
         ROOT / "scripts/reader-state-loop-template.html",
         ROOT / "reader/state-loop.html",

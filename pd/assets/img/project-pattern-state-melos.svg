@@ -10,27 +10,27 @@
 <circle cx="507" cy="102" r="13" fill="#ffffff" stroke="#8a7040" stroke-width="2.5"/>
 <circle cx="590" cy="121" r="13" fill="#ffffff" stroke="#8a7040" stroke-width="2.5"/>
 <text x="12" y="134" font-size="19" fill="#8a7040" text-anchor="start">地平線</text>
-<text x="12" y="212" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">いつも通り</text>
-<path d="M140,205 H632" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 5"/>
-<text x="12" y="267" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">揺れている</text>
-<path d="M140,260 H632" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="12" y="432" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">いつも通り</text>
+<path d="M140,425 H632" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="12" y="377" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">揺れている</text>
+<path d="M140,370 H632" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 5"/>
 <text x="12" y="322" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">守っている</text>
 <path d="M140,315 H632" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 5"/>
-<text x="12" y="377" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">抱えている</text>
-<path d="M140,370 H632" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 5"/>
-<text x="12" y="432" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">変わっている</text>
-<path d="M140,425 H632" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 5"/>
-<path d="M185,212 L246,252" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#pps-melos)"/>
-<path d="M268,267 L329,307" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#pps-melos)"/>
-<path d="M351,308 L412,268" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#pps-melos)"/>
-<path d="M431,270 L499,359" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#pps-melos)"/>
-<path d="M517,377 L578,417" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#pps-melos)"/>
-<circle cx="175" cy="205" r="10" fill="#2e3a6e"/>
-<circle cx="258" cy="260" r="10" fill="#2e3a6e"/>
+<text x="12" y="267" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">抱えている</text>
+<path d="M140,260 H632" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="12" y="212" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">変わっている</text>
+<path d="M140,205 H632" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 5"/>
+<path d="M185,418 L246,378" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#pps-melos)"/>
+<path d="M268,363 L329,323" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#pps-melos)"/>
+<path d="M351,322 L412,362" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#pps-melos)"/>
+<path d="M431,360 L499,271" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#pps-melos)"/>
+<path d="M517,253 L578,213" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#pps-melos)"/>
+<circle cx="175" cy="425" r="10" fill="#2e3a6e"/>
+<circle cx="258" cy="370" r="10" fill="#2e3a6e"/>
 <circle cx="341" cy="315" r="10" fill="#2e3a6e"/>
-<circle cx="424" cy="260" r="10" fill="#2e3a6e"/>
-<circle cx="507" cy="370" r="10" fill="#2e3a6e"/>
-<circle cx="590" cy="425" r="10" fill="#2e3a6e"/>
+<circle cx="424" cy="370" r="10" fill="#2e3a6e"/>
+<circle cx="507" cy="260" r="10" fill="#2e3a6e"/>
+<circle cx="590" cy="205" r="10" fill="#2e3a6e"/>
 <text x="175" y="474" font-size="19" fill="#334155" text-anchor="middle">朝の道</text>
 <text x="258" y="474" font-size="19" fill="#334155" text-anchor="middle">川の前</text>
 <text x="341" y="474" font-size="19" fill="#334155" text-anchor="middle">峠の下</text>

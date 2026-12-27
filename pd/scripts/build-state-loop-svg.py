@@ -47,34 +47,8 @@ def five():
          arrow("M336,234 L400,296"), label(356, 284, ["圧が強い"], "end"),
          arrow("M224,234 L160,296"), label(206, 282, ["少しずつ", "落ちる"]),
          arrow("M94,298 V104"), label(104, 196, ["ふつうに", "なる"]),
-         box(20, 40, "回っている"), box(390, 40, "揺れている"), box(205, 170, "抱えている"), box(390, 300, "守っている"), box(20, 300, "変わっている")]
+         box(20, 40, "いつも通り"), box(390, 40, "揺れている"), box(205, 170, "抱えている"), box(390, 300, "守っている"), box(20, 300, "変わっている")]
     write("five", 600, 380, "五つの状態と、その間の道", "".join(p))
-
-
-def melos():
-    """『走れメロス』のメロスが通った道だけを、five() と同じ置き方で描く。"""
-    p = [arrow("M172,56 H384"), label(278, 26, ["① 橋が流され、", "山賊に遭う"], "middle"),
-         arrow("M400,102 L336,166"), label(352, 118, ["④ 待つ友を", "思う"], "end"),
-         arrow("M442,102 V296"), label(434, 192, ["② 力", "尽きる"], "end"),
-         arrow("M508,298 V104"), label(518, 196, ["③ 水を", "一口飲む"]),
-         arrow("M224,234 L160,296"), label(206, 270, ["⑤ 信じられて", "いるから走る"]),
-         box(20, 40, "回っている"), box(390, 40, "揺れている"), box(205, 170, "抱えている"), box(390, 300, "守っている"), box(20, 300, "変わっている")]
-    write("melos", 600, 380, "メロスが通った道", "".join(p))
-
-
-def case():
-    """一つの事例の動き：箱が、その時の現状。矢印が、次のコマまでに変わったもの（ページ psyche-asis-loop）。"""
-    def frame(x, y, state, *scenes):
-        h = 44 + 26 * len(scenes)
-        return box(x, y, "", 160, h) + "".join(label(x + 80, y + 30 + k * 26, [f'<tspan font-weight="700" fill="{INK}">{c}</tspan>'], "middle") for k, c in enumerate(scenes)) + label(x + 80, y + h - 14, [state], "middle", GOLD)
-    p = [arrow("M182,65 H414"), label(298, 53, ["① 圧がかかる"], "middle"),
-         arrow("M424,120 L362,196"), label(372, 140, ["④ 信じる友が", "支えになる"], "end"),
-         arrow("M476,120 V348"), label(466, 300, ["② 圧が耐性", "を超える"], "end"),
-         arrow("M546,350 V122"), label(556, 230, ["③ 耐性が", "戻る"]),
-         arrow("M240,272 L172,348"), label(188, 290, ["⑤ 守るものが", "変わる"], "end"),
-         frame(20, 30, "回っている", "歌って歩く"), frame(418, 20, "揺れている", "橋の前で泣く", "夢から覚める"), frame(219, 200, "抱えている", "つらいまま走る"),
-         frame(418, 352, "守っている", "投げ出す"), frame(20, 352, "変わっている", "友に打ち明ける")]
-    write("case", 640, 440, "一つの事例の動き", "".join(p))
 
 
 def between():
@@ -101,13 +75,12 @@ def whole():
     for a, b in {sw.BLUE: NAVY, sw.RED: GOLD, "#fbeeea": "#ffffff", "#e9f4e4": "#ffffff", "#fff8e0": "#ffffff", "#eef4fb": "#ffffff"}.items():
         body = body.replace(a, b)
     body = re.sub(r'<path [^>]*>', lambda m: m.group(0).replace("url(#b)", "url(#M" + re.search(r'stroke="#([0-9a-f]{6})"', m.group(0)).group(1) + ")"), body)
+    body = body.replace("回っている", "いつも通り")
     write("whole", sw.W, sw.H, "場と遅い層に包まれた、五つの状態の全体の図", body)
 
 
 if __name__ == "__main__":
     five()
-    melos()
-    case()
     between()
     whole()
-    print("concept-state-loop-five・melos・case・between・whole を書いた")
+    print("concept-state-loop-five・between・whole を書いた")

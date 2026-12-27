@@ -4,7 +4,7 @@
   python3 -I pd/scripts/build-project-pattern-state-svg.py          描き直す
   python3 -I pd/scripts/build-project-pattern-state-svg.py --check  今の SVG と食い違えば 1
 
-正本：pd/knowledge/research/project-pattern-state/READER-project-pattern-state.md。場面と状態（SCENES）は、正本のメロスの表と
+使う所：idea は project-pattern-state、melos と二段の図は psyche-asis-loop（正本は pd/knowledge/research/psyche-asis-loop/READER-psyche-asis-loop.md）。場面と状態（SCENES）は、正本のメロスの表と
 同じ語にする。どちらかを直したら、もう片方も直す。色で状態の良し悪しを付けない。幅 640 で字は 19 以上。
 二段の図（CORE）の語は、正本の「する」と「なってしまう」の表・フリーレンの表と同じにする。広い版は幅 860 で字は 16 以上、狭い版は幅 430 で字は 13 以上。
 """
@@ -58,7 +58,7 @@ def idea():
 def melos():
     """日は沈む一方なのに、応じ方は一度戻る"""
     xs = [175 + 83 * i for i in range(6)]
-    ys = [205 + 55 * i for i in range(5)]
+    ys = [425 - 55 * i for i in range(5)]  # 折れ線が右肩上がりになるように、いつも通りを下に置く
     b = [text(12, 34, "日", 20, GOLD, True, "start"), path("M140,128 H632", GOLD, 2)]
     for i, x in enumerate(xs):
         b.append(f'<circle cx="{x}" cy="{26 + 19 * i}" r="13" fill="{WHITE}" stroke="{GOLD}" stroke-width="2.5"/>')
