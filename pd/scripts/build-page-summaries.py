@@ -9,7 +9,7 @@
 - 字だけを取り、HTML は持ち込まない。概要の段は切らずに全部取る（2026-12-22・#253。小窓の中でスクロールして読む）。description は 320 字で切る。
 - 英語版（同じ場所の -en.html）があれば、その題と概要（Overview）を en に持つ（2026-12-22・#253）。
 - 画像（2026-12-10）：小窓を目で見て分かるように、行き先のページの画像を一枚だけ image（サイトの根からの道）と alt（分かれば縦横の画素 w・h）で持つ。
-  1. そのページが自分の og:image を持っていれば、それ（サイト共通の既定の og 画像 home.jpg は使わない）。alt は og:image:alt、無ければ題。
+  1. そのページが自分の og:image を持っていれば、それ（サイト共通の既定の og 画像 home.jpg と、概念ページのクラスの箱 assets/ogp/concept/ は使わない）。alt は og:image:alt、無ければ題。
   2. 持っていなければ、頭（本文の始めから最初の章の手前まで）にある主な解説の図（hidden でない figure の中の静止画の img）。alt はその img の alt。
   3. どちらも無ければ持たない（小窓は文だけのまま）。図を見せるページ（design-flow.js の FIGURE_PAGES）も、小窓の側で画像を出さない。
 使うところ：pd/src/ui/design-flow.js の図のリンク（モーダル）。ほかのページのモーダルも、この JSON を引けばよい。
@@ -32,6 +32,7 @@ OUT = PD / "src/content/page-summaries.json"
 MAX_BLOCK = 320  # description で代えるときだけの上限
 SITE_URL = "https://uminomae.github.io/project-design-theory/"
 DEFAULT_OG = {"assets/ogp/home.jpg"}  # サイト共通の既定の og 画像（HOME のもの）は、ほかのページの小窓に出さない
+CONCEPT_OG = "assets/ogp/concept/"  # 概念ページのクラスの箱（concept_ogp.py）。小窓の題と同じ字なので出さない（2026-12-27）
 STILL = re.compile(r"\.(?:png|jpe?g|webp|avif|svg)$", re.I)
 
 # 兄弟の探究の頭（サイトの根からの道 → ファイル）
@@ -133,7 +134,7 @@ def image_of(path: Path, src: str, title: str) -> dict:
     og = meta_property(src, "og:image")
     if og.startswith(SITE_URL):
         rel = og[len(SITE_URL):]
-        if rel not in DEFAULT_OG and STILL.search(rel) and site_file(rel).exists():
+        if rel not in DEFAULT_OG and not rel.startswith(CONCEPT_OG) and STILL.search(rel) and site_file(rel).exists():
             return sized({"image": rel, "alt": meta_property(src, "og:image:alt") or title},
                          meta_property(src, "og:image:width"), meta_property(src, "og:image:height"))
     start = src.find("<article")

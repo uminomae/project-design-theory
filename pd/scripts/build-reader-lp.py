@@ -3260,6 +3260,9 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     # いちばん多いモデル。ほかのモデルか名の無い trailer があれば「ほか」）。いま作る commit は数えられないので、一つ遅れることがある
     if "<!--MODEL-->" in page:
         page = band_models().fill(page, OUT.resolve().relative_to(ROOT.parent).as_posix())
+    # 標準ライブラリの概念ページの共有画像は、UML の印から作って head に入れる（scripts/concept_ogp.py・2026-12-27）
+    import concept_ogp
+    page = concept_ogp.head(page, SRC.read_text(encoding="utf-8"), OUT.stem)
     # リンクのカードの絵は、行き先の og:image に揃える（scripts/linkcard_thumbs.py・2026-12-11）
     import linkcard_thumbs
     page = linkcard_thumbs.fill(page, OUT)
@@ -3547,7 +3550,13 @@ _VERSION_RE = re.compile(r'(data-reader-version=")[^"]*(")|(>ver\. )[0-9.]+(</sp
 _REVIEW_RE = re.compile(r"(最終レビュー：).*?(<br>)")
 
 
+# 共有画像の印と、行き先に揃えるカードの絵も、中身に数えない（2026-12-27）
+_SHARE_RE = re.compile(r'[ \t]*<meta (?:property="og:image[^"]*"|name="twitter:(?:image|card)")[^>]*>\n'
+                       r'|<img class="reader-linkcard__thumb"[^>]*>\n?|[ \t]*"image": "[^"]*/assets/ogp/[^"]*",\n')
+
+
 def _mask_meta(s: str) -> str:
+    s = _SHARE_RE.sub("", s)
     # 並びの案内（mark_trail）は中身でないので、変わっても日付を進めない
     s = re.sub(r'<nav class="reader-trail".*?</nav>\n?', "", s, flags=re.S)
     # 題の下の絵（mark_og_image）も、head の og:image の写しなので日付を進めない
