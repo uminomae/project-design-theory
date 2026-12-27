@@ -1,4 +1,4 @@
-<details class="msw-word" data-yomi="いしき" data-updated="2026-12-27" data-page="24" data-page-title="意識の定義" data-rows="8" data-basis="19"><summary><span class="msw-head">「意識」の受け取られ方<span class="msw-meta">意識の定義・8 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="いしき" data-updated="2026-12-26" data-page="24" data-page-title="意識の定義" data-rows="8" data-basis="19"><summary><span class="msw-head">「意識」の受け取られ方<span class="msw-meta">意識の定義・8 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-consciousness" data-peek-title="「意識」の受け取られ方">
 
@@ -33,7 +33,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="かいぎ" data-updated="2026-12-27" data-page="19" data-page-title="会議とは" data-rows="8" data-basis="21"><summary><span class="msw-head">「会議」の受け取られ方<span class="msw-meta">会議とは・8 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="かいぎ" data-updated="2026-12-26" data-page="19" data-page-title="会議とは" data-rows="8" data-basis="21"><summary><span class="msw-head">「会議」の受け取られ方<span class="msw-meta">会議とは・8 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-meeting" data-peek-title="「会議」の受け取られ方">
 
@@ -68,7 +68,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="かっとう" data-updated="2026-12-27" data-page="18" data-page-title="葛藤とは" data-rows="8" data-basis="18"><summary><span class="msw-head">「葛藤」の受け取られ方<span class="msw-meta">葛藤とは・8 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="かっとう" data-updated="2026-12-26" data-page="18" data-page-title="葛藤とは" data-rows="8" data-basis="18"><summary><span class="msw-head">「葛藤」の受け取られ方<span class="msw-meta">葛藤とは・8 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-conflict" data-peek-title="「葛藤」の受け取られ方">
 
@@ -103,7 +103,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="かんじょう" data-updated="2026-12-27" data-page="11" data-page-title="感情とは" data-rows="8" data-basis="17"><summary><span class="msw-head">「感情」の受け取られ方<span class="msw-meta">感情とは・8 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="かんじょう" data-updated="2026-12-26" data-page="11" data-page-title="感情とは" data-rows="8" data-basis="17"><summary><span class="msw-head">「感情」の受け取られ方<span class="msw-meta">感情とは・8 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-emotion" data-peek-title="「感情」の受け取られ方">
 
@@ -138,7 +138,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="きょうかん" data-updated="2026-12-27" data-page="9" data-page-title="共感とは" data-rows="8" data-basis="37"><summary><span class="msw-head">「共感」の受け取られ方<span class="msw-meta">共感とは・8 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="きょうかん" data-updated="2026-12-26" data-page="9" data-page-title="共感とは" data-rows="8" data-basis="37"><summary><span class="msw-head">「共感」の受け取られ方<span class="msw-meta">共感とは・8 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-empathy" data-peek-title="「共感」の受け取られ方">
 
@@ -173,7 +173,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="ぐんもうぞうをひょうす" data-updated="2026-12-27" data-page="28" data-page-title="群盲象を評すとは" data-rows="8" data-basis="15"><summary><span class="msw-head">「群盲象を評す」の受け取られ方<span class="msw-meta">群盲象を評すとは・8 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="ぐんもうぞうをひょうす" data-updated="2026-12-26" data-page="28" data-page-title="群盲象を評すとは" data-rows="8" data-basis="15"><summary><span class="msw-head">「群盲象を評す」の受け取られ方<span class="msw-meta">群盲象を評すとは・8 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-blind-men-elephant" data-peek-title="「群盲象を評す」の受け取られ方">
 
@@ -206,7 +206,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="けいかく" data-updated="2026-12-27" data-page="5" data-page-title="計画とは" data-rows="8" data-basis="13"><summary><span class="msw-head">「計画」の受け取られ方<span class="msw-meta">計画とは・8 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="けいかく" data-updated="2026-12-26" data-page="5" data-page-title="計画とは" data-rows="8" data-basis="13"><summary><span class="msw-head">「計画」の受け取られ方<span class="msw-meta">計画とは・8 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-susumekata-plan" data-peek-title="「計画」の受け取られ方">
 
@@ -237,7 +237,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="こうしょう" data-updated="2026-12-27" data-page="20" data-page-title="交渉とは" data-rows="8" data-basis="17"><summary><span class="msw-head">「交渉」の受け取られ方<span class="msw-meta">交渉とは・8 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="こうしょう" data-updated="2026-12-26" data-page="20" data-page-title="交渉とは" data-rows="8" data-basis="17"><summary><span class="msw-head">「交渉」の受け取られ方<span class="msw-meta">交渉とは・8 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-negotiation" data-peek-title="「交渉」の受け取られ方">
 
@@ -272,7 +272,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="こうそう" data-updated="2026-12-27" data-page="0" data-page-title="構想とは" data-rows="7" data-basis="25"><summary><span class="msw-head">「構想」の受け取られ方<span class="msw-meta">構想とは・7 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="こうそう" data-updated="2026-12-26" data-page="0" data-page-title="構想とは" data-rows="7" data-basis="25"><summary><span class="msw-head">「構想」の受け取られ方<span class="msw-meta">構想とは・7 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-kousou" data-peek-title="「構想」の受け取られ方">
 
@@ -304,7 +304,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="こうぞうるいじ" data-updated="2026-12-27" data-page="27" data-page-title="構造類似とは" data-rows="8" data-basis="16"><summary><span class="msw-head">「構造類似」の受け取られ方<span class="msw-meta">構造類似とは・8 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="こうぞうるいじ" data-updated="2026-12-26" data-page="27" data-page-title="構造類似とは" data-rows="8" data-basis="16"><summary><span class="msw-head">「構造類似」の受け取られ方<span class="msw-meta">構造類似とは・8 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-structural-similarity" data-peek-title="「構造類似」の受け取られ方">
 
@@ -337,7 +337,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="こころとからだのあいだ" data-updated="2026-12-27" data-page="22" data-page-title="心と身体の間の仮説" data-rows="8" data-basis="16"><summary><span class="msw-head">「心と身体の間」の受け取られ方<span class="msw-meta">心と身体の間の仮説・8 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="こころとからだのあいだ" data-updated="2026-12-26" data-page="22" data-page-title="心と身体の間の仮説" data-rows="8" data-basis="16"><summary><span class="msw-head">「心と身体の間」の受け取られ方<span class="msw-meta">心と身体の間の仮説・8 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-mind-body-between" data-peek-title="「心と身体の間」の受け取られ方">
 
@@ -372,7 +372,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="しさくやるーる" data-updated="2026-12-27" data-page="10" data-page-title="心理的安全性とは" data-rows="7" data-basis="27"><summary><span class="msw-head">「心理的安全性を高めよう」が、施策やルールになりやすい形<span class="msw-meta">心理的安全性とは・7 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="しさくやるーる" data-updated="2026-12-26" data-page="10" data-page-title="心理的安全性とは" data-rows="7" data-basis="27"><summary><span class="msw-head">「心理的安全性を高めよう」が、施策やルールになりやすい形<span class="msw-meta">心理的安全性とは・7 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-psychological-safety-policy" data-peek-title="「心理的安全性を高めよう」が、施策やルールになりやすい形">
 
@@ -402,7 +402,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="しんらい" data-updated="2026-12-27" data-page="13" data-page-title="信頼とは" data-rows="9" data-basis="21"><summary><span class="msw-head">「信頼」の受け取られ方<span class="msw-meta">信頼とは・9 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="しんらい" data-updated="2026-12-26" data-page="13" data-page-title="信頼とは" data-rows="9" data-basis="21"><summary><span class="msw-head">「信頼」の受け取られ方<span class="msw-meta">信頼とは・9 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-trust" data-peek-title="「信頼」の受け取られ方">
 
@@ -440,7 +440,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="しんりてきあんぜんせいをたかめよう" data-updated="2026-12-27" data-page="10" data-page-title="心理的安全性とは" data-rows="7" data-basis="20"><summary><span class="msw-head">「心理的安全性を高めよう」の聞こえ方<span class="msw-meta">心理的安全性とは・7 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="しんりてきあんぜんせいをたかめよう" data-updated="2026-12-26" data-page="10" data-page-title="心理的安全性とは" data-rows="7" data-basis="20"><summary><span class="msw-head">「心理的安全性を高めよう」の聞こえ方<span class="msw-meta">心理的安全性とは・7 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-psychological-safety" data-peek-title="「心理的安全性を高めよう」の聞こえ方">
 
@@ -472,44 +472,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="すすめかたからみなおそう" data-updated="2026-12-27" data-page="2" data-page-title="プロジェクトデザイン概論" data-rows="8" data-basis="15"><summary><span class="msw-head">「進め方から見直そう」の受け取られ方<span class="msw-meta">プロジェクトデザイン概論・8 段階・最終更新 2026-12-27</span></span></summary>
-
-<div id="msw-word-susumekata-minaoshi" data-peek-title="「進め方から見直そう」の受け取られ方">
-
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="susumekata.html">プロジェクトデザイン概論</a>」</p>
-
-根拠は、「<a href="mind-state-words.html#msw-word-susumekata" data-peek-remote>「プロジェクトデザイン」の受け取られ方</a>」の表の、同じ段階の行の記述です。
-
-<div class="tablefit ks-stack">
-
-| 段階 | 説明し直しても届かないわけと、聞けるようになるもの（推測） |
-|---|---|
-| 自己保護 | <ul class="cell-list"><li>説明し直しても届かないわけ：説明が丁寧なほど、裏があるように聞こえる</li><li>何が失われないと分かれば、聞けるか：自分の取り分と立場</li></ul> |
-| 順応 | <ul class="cell-list"><li>説明し直しても届かないわけ：定義を説明されても、輪を乱すことに変わりはない</li><li>何が失われないと分かれば、聞けるか：この集団の一員でいること</li></ul> |
-| 専門家 | <ul class="cell-list"><li>説明し直しても届かないわけ：理屈で説明されるほど、腕を否定されたように聞こえる</li><li>何が失われないと分かれば、聞けるか：これまでの腕と仕事の確かさ</li></ul> |
-| 達成者 | <ul class="cell-list"><li>説明し直しても届かないわけ：進め方の理論より、早く着くかどうかが知りたい</li><li>何が失われないと分かれば、聞けるか：前に進むことと、舵を握っていること</li></ul> |
-| 多元 | <ul class="cell-list"><li>説明し直しても届かないわけ：決め方が見えないと、賛成も反対もしにくい</li><li>何が失われないと分かれば、聞けるか：皆の声が聞かれ、押しつけにならないこと</li></ul> |
-| 戦略家 | <ul class="cell-list"><li>説明し直しても届かないわけ：通じやすいが、自分の見立てに皆を合わせてしまうことがある</li><li>何が失われないと分かれば、聞けるか：それぞれの見立てが、自分の枠に入れられないこと</li></ul> |
-| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list"><li>説明し直しても届かないわけ：その見方を言葉にしても、伝わりにくい</li><li>何が失われないと分かれば、聞けるか：そう見ていることが、置いていかれないこと</li></ul> |
-| ユニティブ | <ul class="cell-list"><li>説明し直しても届かないわけ：見直しを急がないので、急ぐ人には、関わっていないように見えることがある</li><li>何が失われないと分かれば、聞けるか：原典が主な不安を挙げていないので、推測していない</li></ul> |
-
-</div>
-
-次の段階の行は、その表の同じ行と違う記述も根拠にしています。
-
-- ユニティブ：自分と他人：超然として見える（p.88）。統制と不確かさ：目標に執着しない（p.88）
-
-<details class="msw-notes"><summary>この表について</summary>
-
-根拠は、「プロジェクトデザイン」の受け取られ方の表と同じ、クック＝グロイター（2013 年）が段階ごとに書いた不安・おそれで、同じ記述を二度並べないよう、根拠の列を省いています。「進め方から見直そう」がどう聞こえうるかは、その表の推測の列にあたります。この表の推測の列は、同じ段階の根拠からこのページが推測したもので、説明し直しても届かないわけと、何が失われないと分かれば聞けるか、の二つを一つの欄に並べています。ユニティブは、原典が主な不安を挙げていないので、ほかの面の記述を根拠にしています。
-
-</details>
-
-</div>
-
-</details>
-
-<details class="msw-word" data-yomi="せいか" data-updated="2026-12-27" data-page="3" data-page-title="プロジェクトとは" data-rows="8" data-basis="12"><summary><span class="msw-head">「成果」の受け取られ方<span class="msw-meta">プロジェクトとは・8 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="せいか" data-updated="2026-12-26" data-page="3" data-page-title="プロジェクトとは" data-rows="8" data-basis="12"><summary><span class="msw-head">「成果」の受け取られ方<span class="msw-meta">プロジェクトとは・8 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-susumekata-outcome" data-peek-title="「成果」の受け取られ方">
 
@@ -540,7 +503,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="そうぞう" data-updated="2026-12-27" data-page="23" data-page-title="創造の定義" data-rows="8" data-basis="15"><summary><span class="msw-head">「創造」の受け取られ方<span class="msw-meta">創造の定義・8 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="そうぞう" data-updated="2026-12-26" data-page="23" data-page-title="創造の定義" data-rows="8" data-basis="15"><summary><span class="msw-head">「創造」の受け取られ方<span class="msw-meta">創造の定義・8 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-creation-definition" data-peek-title="「創造」の受け取られ方">
 
@@ -575,7 +538,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="そうぞうのげんじょうぶんせきふれーむわーく" data-updated="2026-12-27" data-page="16" data-page-title="創造の現状分析フレームワークとは" data-rows="8" data-basis="14"><summary><span class="msw-head">「創造の現状分析フレームワーク」の受け取られ方<span class="msw-meta">創造の現状分析フレームワークとは・8 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="そうぞうのげんじょうぶんせきふれーむわーく" data-updated="2026-12-26" data-page="16" data-page-title="創造の現状分析フレームワークとは" data-rows="8" data-basis="14"><summary><span class="msw-head">「創造の現状分析フレームワーク」の受け取られ方<span class="msw-meta">創造の現状分析フレームワークとは・8 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-creation-framework" data-peek-title="「創造の現状分析フレームワーク」の受け取られ方">
 
@@ -606,7 +569,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="でざいん" data-updated="2026-12-27" data-page="6" data-page-title="デザインとは" data-rows="8" data-basis="64"><summary><span class="msw-head">「デザイン」の受け取られ方<span class="msw-meta">デザインとは・8 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="でざいん" data-updated="2026-12-26" data-page="6" data-page-title="デザインとは" data-rows="8" data-basis="64"><summary><span class="msw-head">「デザイン」の受け取られ方<span class="msw-meta">デザインとは・8 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-susumekata-design" data-peek-title="「デザイン」の受け取られ方">
 
@@ -637,37 +600,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="でざいんぱたーん" data-updated="2026-12-27" data-page="26" data-page-title="デザインパターンとは" data-rows="7" data-basis="15"><summary><span class="msw-head">「デザインパターン」の受け取られ方<span class="msw-meta">デザインパターンとは・7 段階・最終更新 2026-12-27</span></span></summary>
-
-<div id="msw-word-design-patterns" data-peek-title="「デザインパターン」の受け取られ方">
-
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="design-patterns.html">デザインパターンとは</a>」（概念ページ）</p>
-
-<div class="tablefit ks-stack">
-
-| 段階 | 根拠にした原典の記述（番号と見出し） | 「デザインパターン」の受け取られ方（推測） |
-|---|---|---|
-| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-1">1 分かれば思うように動かせる</a>（p.25）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-rules">11 目先の得か罰を避けるために守る</a>（p.25）</li></ul> | <ul class="cell-list"><li>名前を知っている人が、その場で優位に立つための言葉に聞こえるのかもしれない</li><li>使うのは、目の前の得になるときか、使わないと責められるときになりそう</li></ul> |
-| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-rules">15 規則を問わずに従う</a>（p.32）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-instr">18 はっきりした指示を好む</a>（p.34）</li></ul> | <ul class="cell-list"><li>「23 の正しい型があり、そのとおりに作る」という決まりとして受け取られ、どれを使うかの指示を待つのかもしれない</li><li>みんなが使っていることが、使う理由になりそう</li></ul> |
-| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-3">7 意見を足して上に立つ</a>（p.38）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-auth">17 専門の知識で際立つ</a>（p.37）</li></ul> | <ul class="cell-list"><li>身に付けて完璧に使いこなす技として受け取られるのかもしれない</li><li>どれだけ知っているか、定義どおりに書けているかで、人の設計を測ることも起こりそう</li></ul> |
-| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-result">10 良い結果で報われる</a>（p.45）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-tm-ach-2">14 計画的に進め、見直す</a>（p.42）</li></ul> | <ul class="cell-list"><li>速く、直しやすく作るための道具として受け取られるのかもしれない</li><li>目標に合うものを選び、効き目を成果で確かめそう</li></ul> |
-| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules">15 どの見方も等しい</a>（p.53）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-problem">19 何を問題とするかを見定める</a>（p.56）</li></ul> | <ul class="cell-list"><li>数ある見方の一つとして受け取られるのかもしれない</li><li>誰が何を「問題」と呼んだのかを先に問い、23 の一覧が正しいかどうかは決めにくくなりそう</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">21 いくつもの見方を比べてまとめる</a>（p.66）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">24 頼り合う二つの価値</a>（pp.66–67）</li></ul> | <ul class="cell-list"><li>良い所と困る所を比べ、場面に合うかを見極めるための言葉として受け取られるのかもしれない</li><li>使わないことも、選べるものの一つになりそう</li></ul> |
-| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a>（p.73）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-uncert">16 行き渡った分からなさ</a>（p.76）</li></ul> | <ul class="cell-list"><li>名前を付けて区切ったこと自体が、人の作った枠として見えるのかもしれない</li><li>役に立つと知りながら、その区切りも問い直しそう</li></ul> |
-
-</div>
-
-<details class="msw-notes"><summary>この表について</summary>
-
-根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、規則や正しさ・人の見方・感情・先の見通し・統制の記述を拾い、番号と見出しで並べたものです。見出しは Claude が付けました。原典は、デザインパターンという語の受け取られ方を書いていません。著者は、構成への気づきの段階の記述は、当たる人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと断っています（p.74）。推測の列は、同じ行の根拠を「デザインパターン」の語に当てた Claude の推測です。一つの段階の中にも、いくつもの受け取り方がありえます。
-
-</details>
-
-</div>
-
-</details>
-
-<details class="msw-word" data-yomi="ないはつてきどうき" data-updated="2026-12-27" data-page="25" data-page-title="内発的動機の誤解を、欠けの駆動で解く" data-rows="6" data-basis="12"><summary><span class="msw-head">「内発的動機」の受け取られ方<span class="msw-meta">内発的動機の誤解を、欠けの駆動で解く・6 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="ないはつてきどうき" data-updated="2026-12-26" data-page="25" data-page-title="内発的動機の誤解を、欠けの駆動で解く" data-rows="6" data-basis="12"><summary><span class="msw-head">「内発的動機」の受け取られ方<span class="msw-meta">内発的動機の誤解を、欠けの駆動で解く・6 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-intrinsic-motivation" data-peek-title="「内発的動機」の受け取られ方">
 
@@ -698,7 +631,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="にんげんかんけいのすきる" data-updated="2026-12-27" data-page="17" data-page-title="人間関係のスキルとは" data-rows="8" data-basis="21"><summary><span class="msw-head">「人間関係のスキル」の受け取られ方<span class="msw-meta">人間関係のスキルとは・8 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="にんげんかんけいのすきる" data-updated="2026-12-26" data-page="17" data-page-title="人間関係のスキルとは" data-rows="8" data-basis="21"><summary><span class="msw-head">「人間関係のスキル」の受け取られ方<span class="msw-meta">人間関係のスキルとは・8 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-interpersonal-skills" data-peek-title="「人間関係のスキル」の受け取られ方">
 
@@ -733,7 +666,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="ねまわし" data-updated="2026-12-27" data-page="21" data-page-title="根回しとは" data-rows="8" data-basis="18"><summary><span class="msw-head">「根回し」の受け取られ方<span class="msw-meta">根回しとは・8 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="ねまわし" data-updated="2026-12-26" data-page="21" data-page-title="根回しとは" data-rows="8" data-basis="18"><summary><span class="msw-head">「根回し」の受け取られ方<span class="msw-meta">根回しとは・8 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-nemawashi" data-peek-title="「根回し」の受け取られ方">
 
@@ -768,7 +701,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="ふぉーりんぐ" data-updated="2026-12-27" data-page="12" data-page-title="Falling とは" data-rows="8" data-basis="12"><summary><span class="msw-head">「Falling（引かれてなってしまうこと）」の受け取られ方<span class="msw-meta">Falling とは・8 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="ふぉーりんぐ" data-updated="2026-12-26" data-page="12" data-page-title="Falling とは" data-rows="8" data-basis="12"><summary><span class="msw-head">「Falling（引かれてなってしまうこと）」の受け取られ方<span class="msw-meta">Falling とは・8 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-falling" data-peek-title="「Falling（引かれてなってしまうこと）」の受け取られ方">
 
@@ -799,7 +732,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="ふさい" data-updated="2026-12-27" data-page="7" data-page-title="負債とは" data-rows="7" data-basis="12"><summary><span class="msw-head">「負債」の受け取られ方<span class="msw-meta">負債とは・7 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="ふさい" data-updated="2026-12-26" data-page="7" data-page-title="負債とは" data-rows="7" data-basis="12"><summary><span class="msw-head">「負債」の受け取られ方<span class="msw-meta">負債とは・7 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-comprehension-debt" data-peek-title="「負債」の受け取られ方">
 
@@ -829,7 +762,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="ぷろじぇくと" data-updated="2026-12-27" data-page="3" data-page-title="プロジェクトとは" data-rows="8" data-basis="9"><summary><span class="msw-head">「プロジェクト」の受け取られ方<span class="msw-meta">プロジェクトとは・8 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="ぷろじぇくと" data-updated="2026-12-26" data-page="3" data-page-title="プロジェクトとは" data-rows="8" data-basis="9"><summary><span class="msw-head">「プロジェクト」の受け取られ方<span class="msw-meta">プロジェクトとは・8 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-susumekata-project" data-peek-title="「プロジェクト」の受け取られ方">
 
@@ -860,7 +793,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="ぷろじぇくとでざいん" data-updated="2026-12-27" data-page="1" data-page-title="プロジェクトデザインとは" data-rows="8" data-basis="15"><summary><span class="msw-head">「プロジェクトデザイン」の受け取られ方<span class="msw-meta">プロジェクトデザインとは・8 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="ぷろじぇくとでざいん" data-updated="2026-12-26" data-page="1" data-page-title="プロジェクトデザインとは" data-rows="8" data-basis="15"><summary><span class="msw-head">「プロジェクトデザイン」の受け取られ方<span class="msw-meta">プロジェクトデザインとは・8 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-susumekata" data-peek-title="「プロジェクトデザイン」の受け取られ方">
 
@@ -893,7 +826,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="ぷろじぇくとまねじめんと" data-updated="2026-12-27" data-page="4" data-page-title="プロジェクトマネジメントとは" data-rows="8" data-basis="10"><summary><span class="msw-head">「プロジェクトマネジメント」の受け取られ方<span class="msw-meta">プロジェクトマネジメントとは・8 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="ぷろじぇくとまねじめんと" data-updated="2026-12-26" data-page="4" data-page-title="プロジェクトマネジメントとは" data-rows="8" data-basis="10"><summary><span class="msw-head">「プロジェクトマネジメント」の受け取られ方<span class="msw-meta">プロジェクトマネジメントとは・8 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-susumekata-pm" data-peek-title="「プロジェクトマネジメント」の受け取られ方">
 
@@ -924,7 +857,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="まかせる" data-updated="2026-12-27" data-page="30" data-page-title="デザインさせる方法" data-rows="7" data-basis="14"><summary><span class="msw-head">「任せる」の受け取られ方<span class="msw-meta">デザインさせる方法・7 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="まかせる" data-updated="2026-12-26" data-page="30" data-page-title="デザインさせる方法" data-rows="7" data-basis="14"><summary><span class="msw-head">「任せる」の受け取られ方<span class="msw-meta">デザインさせる方法・7 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-letting-design" data-peek-title="「任せる」の受け取られ方">
 
@@ -954,7 +887,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="めたでざいん" data-updated="2026-12-27" data-page="29" data-page-title="メタデザインとは" data-rows="7" data-basis="16"><summary><span class="msw-head">「メタデザイン」の受け取られ方<span class="msw-meta">メタデザインとは・7 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="めたでざいん" data-updated="2026-12-26" data-page="29" data-page-title="メタデザインとは" data-rows="7" data-basis="16"><summary><span class="msw-head">「メタデザイン」の受け取られ方<span class="msw-meta">メタデザインとは・7 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-metadesign" data-peek-title="「メタデザイン」の受け取られ方">
 
@@ -984,7 +917,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="らぶ" data-updated="2026-12-27" data-page="14" data-page-title="Love駆動開発と呼びたいもの β" data-rows="9" data-basis="26"><summary><span class="msw-head">「Love」の受け取られ方<span class="msw-meta">Love駆動開発と呼びたいもの β・9 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="らぶ" data-updated="2026-12-26" data-page="14" data-page-title="Love駆動開発と呼びたいもの β" data-rows="9" data-basis="26"><summary><span class="msw-head">「Love」の受け取られ方<span class="msw-meta">Love駆動開発と呼びたいもの β・9 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-love" data-peek-title="「Love」の受け取られ方">
 
@@ -1022,7 +955,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="りかいふさい" data-updated="2026-12-27" data-page="8" data-page-title="理解負債とは" data-rows="7" data-basis="9"><summary><span class="msw-head">「理解負債」の語の受け取られ方<span class="msw-meta">理解負債とは・7 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="りかいふさい" data-updated="2026-12-26" data-page="8" data-page-title="理解負債とは" data-rows="7" data-basis="9"><summary><span class="msw-head">「理解負債」の語の受け取られ方<span class="msw-meta">理解負債とは・7 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-comprehension-debt-term" data-peek-title="「理解負債」の語の受け取られ方">
 
@@ -1052,7 +985,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="りーだーしっぷ" data-updated="2026-12-27" data-page="15" data-page-title="リーダーシップとは" data-rows="7" data-basis="17"><summary><span class="msw-head">「リーダーシップ」の受け取られ方<span class="msw-meta">リーダーシップとは・7 段階・最終更新 2026-12-27</span></span></summary>
+<details class="msw-word" data-yomi="りーだーしっぷ" data-updated="2026-12-26" data-page="15" data-page-title="リーダーシップとは" data-rows="7" data-basis="17"><summary><span class="msw-head">「リーダーシップ」の受け取られ方<span class="msw-meta">リーダーシップとは・7 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-leadership" data-peek-title="「リーダーシップ」の受け取られ方">
 
@@ -1075,6 +1008,73 @@
 <details class="msw-notes"><summary>この表について</summary>
 
 根拠の列は、クック＝グロイター（2013 年）の段階ごとの記述のうち、率いる人やリーダーシップの語を使った所（面は「組織」）と、人への関わり方や決め方のうち率いることに近い所を、面の名を添えて並べたものです。自己保護の段階の記述（pp.24–27）には、率いる人やリーダーシップの語が出てこないので、人への関わり方だけを入れています。推測の列は、同じ行の根拠から、リーダーシップの語がどう受け取られうるかを推測した Claude の推測です。研究者が「リーダーシップ」という語の受け取られ方について書いたものではありません。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="すすめかたからみなおそう" data-updated="2026-12-25" data-page="2" data-page-title="プロジェクトデザイン概論" data-rows="8" data-basis="15"><summary><span class="msw-head">「進め方から見直そう」の受け取られ方<span class="msw-meta">プロジェクトデザイン概論・8 段階・最終更新 2026-12-25</span></span></summary>
+
+<div id="msw-word-susumekata-minaoshi" data-peek-title="「進め方から見直そう」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="susumekata.html">プロジェクトデザイン概論</a>」</p>
+
+根拠は、「<a href="mind-state-words.html#msw-word-susumekata" data-peek-remote>「プロジェクトデザイン」の受け取られ方</a>」の表の、同じ段階の行の記述です。
+
+<div class="tablefit ks-stack">
+
+| 段階 | 説明し直しても届かないわけと、聞けるようになるもの（推測） |
+|---|---|
+| 自己保護 | <ul class="cell-list"><li>説明し直しても届かないわけ：説明が丁寧なほど、裏があるように聞こえる</li><li>何が失われないと分かれば、聞けるか：自分の取り分と立場</li></ul> |
+| 順応 | <ul class="cell-list"><li>説明し直しても届かないわけ：定義を説明されても、輪を乱すことに変わりはない</li><li>何が失われないと分かれば、聞けるか：この集団の一員でいること</li></ul> |
+| 専門家 | <ul class="cell-list"><li>説明し直しても届かないわけ：理屈で説明されるほど、腕を否定されたように聞こえる</li><li>何が失われないと分かれば、聞けるか：これまでの腕と仕事の確かさ</li></ul> |
+| 達成者 | <ul class="cell-list"><li>説明し直しても届かないわけ：進め方の理論より、早く着くかどうかが知りたい</li><li>何が失われないと分かれば、聞けるか：前に進むことと、舵を握っていること</li></ul> |
+| 多元 | <ul class="cell-list"><li>説明し直しても届かないわけ：決め方が見えないと、賛成も反対もしにくい</li><li>何が失われないと分かれば、聞けるか：皆の声が聞かれ、押しつけにならないこと</li></ul> |
+| 戦略家 | <ul class="cell-list"><li>説明し直しても届かないわけ：通じやすいが、自分の見立てに皆を合わせてしまうことがある</li><li>何が失われないと分かれば、聞けるか：それぞれの見立てが、自分の枠に入れられないこと</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list"><li>説明し直しても届かないわけ：その見方を言葉にしても、伝わりにくい</li><li>何が失われないと分かれば、聞けるか：そう見ていることが、置いていかれないこと</li></ul> |
+| ユニティブ | <ul class="cell-list"><li>説明し直しても届かないわけ：見直しを急がないので、急ぐ人には、関わっていないように見えることがある</li><li>何が失われないと分かれば、聞けるか：原典が主な不安を挙げていないので、推測していない</li></ul> |
+
+</div>
+
+次の段階の行は、その表の同じ行と違う記述も根拠にしています。
+
+- ユニティブ：自分と他人：超然として見える（p.88）。統制と不確かさ：目標に執着しない（p.88）
+
+<details class="msw-notes"><summary>この表について</summary>
+
+根拠は、「プロジェクトデザイン」の受け取られ方の表と同じ、クック＝グロイター（2013 年）が段階ごとに書いた不安・おそれで、同じ記述を二度並べないよう、根拠の列を省いています。「進め方から見直そう」がどう聞こえうるかは、その表の推測の列にあたります。この表の推測の列は、同じ段階の根拠からこのページが推測したもので、説明し直しても届かないわけと、何が失われないと分かれば聞けるか、の二つを一つの欄に並べています。ユニティブは、原典が主な不安を挙げていないので、ほかの面の記述を根拠にしています。
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="でざいんぱたーん" data-updated="2026-12-25" data-page="26" data-page-title="デザインパターンとは" data-rows="7" data-basis="15"><summary><span class="msw-head">「デザインパターン」の受け取られ方<span class="msw-meta">デザインパターンとは・7 段階・最終更新 2026-12-25</span></span></summary>
+
+<div id="msw-word-design-patterns" data-peek-title="「デザインパターン」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="design-patterns.html">デザインパターンとは</a>」（概念ページ）</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 「デザインパターン」の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-1">1 分かれば思うように動かせる</a>（p.25）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-rules">11 目先の得か罰を避けるために守る</a>（p.25）</li></ul> | <ul class="cell-list"><li>名前を知っている人が、その場で優位に立つための言葉に聞こえるのかもしれない</li><li>使うのは、目の前の得になるときか、使わないと責められるときになりそう</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-rules">15 規則を問わずに従う</a>（p.32）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-instr">18 はっきりした指示を好む</a>（p.34）</li></ul> | <ul class="cell-list"><li>「23 の正しい型があり、そのとおりに作る」という決まりとして受け取られ、どれを使うかの指示を待つのかもしれない</li><li>みんなが使っていることが、使う理由になりそう</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-3">7 意見を足して上に立つ</a>（p.38）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-auth">17 専門の知識で際立つ</a>（p.37）</li></ul> | <ul class="cell-list"><li>身に付けて完璧に使いこなす技として受け取られるのかもしれない</li><li>どれだけ知っているか、定義どおりに書けているかで、人の設計を測ることも起こりそう</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-result">10 良い結果で報われる</a>（p.45）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-tm-ach-2">14 計画的に進め、見直す</a>（p.42）</li></ul> | <ul class="cell-list"><li>速く、直しやすく作るための道具として受け取られるのかもしれない</li><li>目標に合うものを選び、効き目を成果で確かめそう</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules">15 どの見方も等しい</a>（p.53）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-problem">19 何を問題とするかを見定める</a>（p.56）</li></ul> | <ul class="cell-list"><li>数ある見方の一つとして受け取られるのかもしれない</li><li>誰が何を「問題」と呼んだのかを先に問い、23 の一覧が正しいかどうかは決めにくくなりそう</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">21 いくつもの見方を比べてまとめる</a>（p.66）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">24 頼り合う二つの価値</a>（pp.66–67）</li></ul> | <ul class="cell-list"><li>良い所と困る所を比べ、場面に合うかを見極めるための言葉として受け取られるのかもしれない</li><li>使わないことも、選べるものの一つになりそう</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a>（p.73）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-uncert">16 行き渡った分からなさ</a>（p.76）</li></ul> | <ul class="cell-list"><li>名前を付けて区切ったこと自体が、人の作った枠として見えるのかもしれない</li><li>役に立つと知りながら、その区切りも問い直しそう</li></ul> |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、規則や正しさ・人の見方・感情・先の見通し・統制の記述を拾い、番号と見出しで並べたものです。見出しは Claude が付けました。原典は、デザインパターンという語の受け取られ方を書いていません。著者は、構成への気づきの段階の記述は、当たる人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと断っています（p.74）。推測の列は、同じ行の根拠を「デザインパターン」の語に当てた Claude の推測です。一つの段階の中にも、いくつもの受け取り方がありえます。
 
 </details>
 
