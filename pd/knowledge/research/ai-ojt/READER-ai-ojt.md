@@ -23,7 +23,7 @@
 
 <p class="reader-lead"><span class="reader-lead__label">注意</span>一つのサイトの一事例です。pjdhiro の名前を添えた引用の枠が本人の言葉で、地の文は Claude が書いています。章の順は手順の順で、実際の作業は行ったり来たりしながら進みました。出来事を手順に当てたのは、Claude の読みです。</p>
 
-初めからあったのは、入口のあるサイトの姿と、構造と決まりを与えて管理する構想でした。12 月の終わりに七週間をふり返り、直感的にしていたことを流れの図に描いたのが、<strong>メタデザインフロー</strong>です。章は、その順に並べます。最後の「持ち上げる」は、いまもしているところです。
+初めからあったのは、入口のあるサイトの姿と、構造と決まりを与えて管理する構想でした。12 月の終わりに七週間をふり返り、直感的にしていたことを流れの図に描いたのが、<strong>メタデザインフロー</strong>です。章は、その順に並べます。1・2 章で Love駆動開発という一つの概念を切り取り、3 章から、その中身を分解して書いていきます。最後の「持ち上げる」は、いまもしているところです。
 
 <details><summary>この記事で使う、七つの言葉</summary>
 
@@ -70,7 +70,7 @@
 </a>
 </div>
 
-## 2　コントラストを強める — 「Love は重力のようだ」で、要る言葉が浮き出た
+## 2　コントラストを強める — 「Love は重力のようだ」で、Love駆動開発を切り取った
 
 <!--OPEN-->
 <a id="oj-contrast"></a>
@@ -81,7 +81,9 @@
 <p>何のための入口かを決めて、重要なことが周りから浮き出て見えるようにします。</p>
 </div>
 
-重力への好奇心から、「Love は重力のようだ」という気づきが生まれました。そこで決まったのが、何が人やプロジェクトを動かしているのか、という視点です。このサイトでは、それを「<strong>駆動源</strong>」と呼びます。視点が決まると、説明の要る言葉が浮き出てきます。どう気づいたのかは、pjdhiro が blog に書いています。
+重力への好奇心から、「Love は重力のようだ」という気づきが生まれました。そこで決まったのが、何が人やプロジェクトを動かしているのか、という視点です。このサイトでは、それを「<strong>駆動源</strong>」と呼びます。この視点で一つに切り取った概念が、<strong>Love駆動開発</strong>です。説明しようとすると、要る言葉が浮き出てきます。
+
+どう気づいたのかは、pjdhiro が blog に書いています。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="https://uminomae.github.io/project-design-theory/blog/posts/2026-12-24-one-stroke-42days.html">
@@ -89,7 +91,7 @@
 </a>
 </div>
 
-## 3　指し示す — 一筆書きで切り取った丸一つが、クラス一つ
+## 3　指し示す — Love駆動開発というクラスの中身を、一筆書きで書く
 
 <!--OPEN-->
 <a id="oj-point"></a>
@@ -100,7 +102,9 @@
 <p>重要なことを一つずつ取り出し、それは何かを言って、丸を付けます。一つの丸には、一つのことを入れます。</p>
 </div>
 
-先にあったのは、<strong>一続きのもの</strong>です。pjdhiro は、浮き出てきた言葉を、そこから切り取るように、一つずつ概念として取り出しました。「<strong>一筆書き</strong>」と呼んでいるのは、この感覚です。
+次は、切り取った Love駆動開発の中身です。pjdhiro は、一つの<strong>クラス</strong>に、性質（プロパティ）や働き（メソッド）を書いていくように、Love駆動開発を分解していきました。浮き出てきた言葉を、一つずつ概念として取り出します。
+
+もとが<strong>一続きのもの</strong>なので、切り取っていく順も、一本の線でたどれます。「<strong>一筆書き</strong>」と呼んでいるのは、この感覚です。
 
 <details id="oj-fig-cut" data-peek hidden><summary>図の読み方：一筆書きで切り取っていった丸</summary>
 
@@ -112,7 +116,7 @@
 
 <figure class="glow-card reader-figure" data-zoom data-zoom-title="一筆書きで切り取っていった丸"><p class="fig-title"><b>一筆書きで切り取っていった丸</b> <a class="info-i" href="#oj-fig-cut" aria-label="図「一筆書きで切り取っていった丸」の読み方"></a></p><svg xmlns="http://www.w3.org/2000/svg" class="fig-compact fig-w30" viewBox="0 0 450 510" role="img" aria-label="概念を丸で囲んで平面に並べ、一筆書きの順にたどった図"><g stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.8" fill="none"></g><path d="M118 46C138 44 197 34 236 36C275 38 324 44 352 58C380 72 408 104 404 122C400 140 329 149 330 166C331 183 397 200 408 222C419 244 409 279 394 300C379 321 317 329 318 346C319 363 398 381 400 400C402 419 362 445 330 458C298 471 246 480 206 478C166 476 120 462 92 446C64 430 37 402 38 380C39 358 99 339 100 316C101 293 48 269 42 240C36 211 62 157 66 140" fill="none" style="stroke:var(--coral)" stroke-width="2.5" stroke-dasharray="7 5"/><ellipse cx="118" cy="46" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="118" y="51" text-anchor="middle" font-size="13.5" fill="var(--ink)">安心</text><ellipse cx="236" cy="36" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="236" y="41" text-anchor="middle" font-size="13.5" fill="var(--ink)">不安</text><ellipse cx="352" cy="58" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="352" y="63" text-anchor="middle" font-size="13.5" fill="var(--ink)">防衛</text><ellipse cx="404" cy="122" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="404" y="127" text-anchor="middle" font-size="13.5" fill="var(--ink)">思考</text><ellipse cx="330" cy="166" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="330" y="171" text-anchor="middle" font-size="13.5" fill="var(--ink)">推論</text><ellipse cx="408" cy="222" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="408" y="227" text-anchor="middle" font-size="13.5" fill="var(--ink)">止観</text><ellipse cx="394" cy="300" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="394" y="305" text-anchor="middle" font-size="13.5" fill="var(--ink)">構想</text><ellipse cx="318" cy="346" rx="38" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="318" y="351" text-anchor="middle" font-size="13.5" fill="var(--ink)">デザイン</text><ellipse cx="400" cy="400" rx="38" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="400" y="405" text-anchor="middle" font-size="13.5" fill="var(--ink)">感情処理</text><ellipse cx="330" cy="458" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="330" y="463" text-anchor="middle" font-size="13.5" fill="var(--ink)">感情</text><ellipse cx="206" cy="478" rx="52" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="206" y="483" text-anchor="middle" font-size="13.5" fill="var(--ink)">プロジェクト</text><ellipse cx="92" cy="446" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="92" y="451" text-anchor="middle" font-size="13.5" fill="var(--ink)">計画</text><ellipse cx="38" cy="380" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="38" y="385" text-anchor="middle" font-size="13.5" fill="var(--ink)">負債</text><ellipse cx="100" cy="316" rx="45" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="100" y="321" text-anchor="middle" font-size="13.5" fill="var(--ink)">知への信頼</text><ellipse cx="42" cy="240" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="42" y="245" text-anchor="middle" font-size="13.5" fill="var(--ink)">抱持</text><ellipse cx="66" cy="140" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="66" y="145" text-anchor="middle" font-size="13.5" fill="var(--ink)">信頼</text><ellipse cx="208" cy="250" rx="62" ry="27" style="fill:var(--white);stroke:var(--coral)" stroke-width="2.5"/><text x="208" y="255" text-anchor="middle" font-size="15" fill="var(--ink)">Love駆動開発</text></svg></figure>
 
-丸の一つが、HTML のファイル一つです。設計の言葉では、一つの<strong>クラス</strong>に当たります。Claude に渡したのは、丸の中に何を書くかという<strong>ページの構造</strong>で、これがクラスのプロパティです。どの丸も同じ種類の中身を持っていれば、数が増えても管理できます。
+取り出した概念も、それぞれが一つのクラスになります。丸の一つが、HTML のファイル一つです。Claude に渡したのは、丸の中に何を書くかという<strong>ページの構造</strong>で、これが丸の一つ一つのプロパティです。どの丸も同じ種類の中身を持っていれば、数が増えても管理できます。
 
 <details><summary>頼み方の例 — 最初の一枚</summary>
 
@@ -143,7 +147,7 @@
 <p>関係のある丸どうしを、線で結びます。</p>
 </div>
 
-丸を並べただけでは、どう関わるかは見えません。線は、ページが出来上がってから、<strong>UML</strong> で引きました。始める前の見込みは、こうでした。
+分けた丸を並べただけでは、どう関わるかは見えません。線は、ページが出来上がってから、<strong>UML</strong> で引きました。始める前の見込みは、こうでした。
 
 <strong>pjdhiro の見込み：</strong>オブジェクト指向でコンテンツを整理するだけの簡単な推敲だと思ってました。<!--出どころ:発言 2026-12-23-->
 
@@ -230,7 +234,7 @@ Claude は一晩で 37 枚に図を付けました。形は整っていました
 
 <!--FIGURE:ai-ojt-falling-->
 
-12 月 24 日に数えたとき、線がいちばん多く集まっていたのは、Love駆動開発でした。けれども、線の数だけでは決まりません。しっくりくるかを pjdhiro が見ながら、置くものを替えています。
+12 月 24 日に数えたとき、線がいちばん多く集まっていたのは、分解のもとにした Love駆動開発でした。けれども、線の数だけでは決まりません。しっくりくるかを pjdhiro が見ながら、置くものを替えています。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/falling.html">
