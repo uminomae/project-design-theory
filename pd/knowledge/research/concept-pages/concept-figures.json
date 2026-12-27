@@ -1768,6 +1768,27 @@
       "zoom_title": "アジャイルのクラス図"
     },
     {
+      "id": "requirements-definition-definition",
+      "page": "requirements-definition",
+      "anchor": "READER-requirements-definition.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "要件定義を一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-requirements-definition.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-requirements-definition-definition.svg",
+      "alt": "中央に「要件定義」のクラスがあります。性質は、決めること（作るものが何を満たせばよいか）・入力（関わる人の望みと必要）・出力（合意できる形に書き表した要件）・共通する仕事（引き出す・分析する・書く・確かめる・管理する）・書くものの区分です。下位の組「言い方」に、辞典の説明・国際規格・知識体系・資格・日本の公的な手引き・このサイトの一旦の定義が並びます（このサイトの一旦の定義を強めて描きます）。つながりの線が、アジャイル・プロジェクトデザイン・プロジェクトマネジメント・計画へ伸びます。区別の線が、要望と設計へ伸びます。",
+      "caption": "要件定義を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-27",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "要件定義のクラス図"
+    },
+    {
       "id": "creative-thinking-definition",
       "page": "creative-thinking",
       "anchor": "READER-creative-thinking.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",

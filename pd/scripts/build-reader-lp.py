@@ -1993,6 +1993,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 要件定義とは（標準ライブラリ・工事中）。世間の標準を同じ項目で並べ、プロジェクトデザインとの重なりを見る（2026-12-27）
+        ROOT / "knowledge/research/requirements-definition/READER-requirements-definition.md",
+        ROOT / "scripts/reader-requirements-definition-template.html",
+        ROOT / "reader/requirements-definition.html",
+        "flow",
+    ),
+    (
         # 抱持とは（工事中）。違和感を問いとして抱え保つこと（欠損駆動思考の言葉）を定義する概念ページ。
         # 欠損駆動思考の入口・信号の層と Love駆動開発に散っていた説明を一つにまとめた（2026-12-11）
         ROOT / "knowledge/research/holding/READER-holding.md",
