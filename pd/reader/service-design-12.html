@@ -11,7 +11,7 @@
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「サービス設計12箇条で、このサイトはどこに役立つか」のページです（工事中）。デジタル庁の「サービス設計12箇条」という外の指針を、このサイトの知識に条ごとにつなぐ。条文の一語から始めの一手までを、五つ以内の知識でなぞる。条の要点と、実践ガイドブック DS-120 の進め方は、原典の本文を読んで言い直したもの。知識の選び方と結び方は Claude の読みで、12箇条を定めた側の見解ではない。条ごとの表の聞こえ方は、段階の記述からの Claude の推測で、利用者を段階で判定するためのものではない。技術の選定・接点の設計・契約は扱わない。
+この文書は「サービス設計12箇条で、このサイトはどこに役立つか」のページです（工事中）。デジタル庁の「サービス設計12箇条」という外の指針を、このサイトの知識に条ごとにつなぐ。条文のゴールを分け、配慮する・調べる・検討することを、このサイトのやり方と概念につなぐ表を置く。条の要点と、実践ガイドブック DS-120 の進め方は、原典の本文を読んで言い直したもの。することの洗い出しと、つなぎ先の選び方は Claude の読みで、12箇条を定めた側の見解ではない。条ごとの畳みにある、段階ごとの聞こえ方は、段階の記述からの Claude の推測で、利用者を段階で判定するためのものではない。技術の選定・接点の設計・契約は扱わない。
   使いどき：12箇条に沿ってサービスを設計していて、ある条の所で手が止まったとき。条の正確な文言が要るときは、出典の原典を使う。
   文責は Claude。
   ============================================================================
@@ -45,9 +45,9 @@
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/service-design-12.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
-    <meta name="description" content="デジタル庁の「サービス設計12箇条」の一条ずつを、このサイトの知識でなぞるアダプタ。条が求めること、政府の実践ガイドブック（DS-120）が示す進め方、やろうとして手が止まりうる所、条文の一語から五つ以内の知識を通って行き着く始めの一手、政府の手引きに任せる境目を、条ごとに並べる。どの条でも、同じ一言が自我の発達段階によってどう違って聞こえそうかを表で見せる。ほかの外の指針をこのサイトにつなぐときの形も置く。">
+    <meta name="description" content="デジタル庁の「サービス設計12箇条」の条を、このサイトのやり方と概念につなぐガイド。条文のゴールごとに、配慮する・調べる・検討することと、使うやり方と概念、手に入るものを表で並べる。手が止まった所からも引ける。政府の実践ガイドブック（DS-120）が示す進め方と、同じ一言が自我の発達段階によってどう違って聞こえそうかは、条ごとの畳みに置く。ほかの外の指針をこのサイトにつなぐときの形も置く。">
     <meta property="og:title" content="サービス設計12箇条で、このサイトはどこに役立つか">
-    <meta property="og:description" content="デジタル庁の「サービス設計12箇条」の一条ずつを、このサイトの知識でなぞるアダプタ。条が求めること、政府の実践ガイドブック（DS-120）が示す進め方、やろうとして手が止まりうる所、条文の一語から五つ以内の知識を通って行き着く始めの一手、政府の手引きに任せる境目を、条ごとに並べる。どの条でも、同じ一言が自我の発達段階によってどう違って聞こえそうかを表で見せる。ほかの外の指針をこのサイトにつなぐときの形も置く。">
+    <meta property="og:description" content="デジタル庁の「サービス設計12箇条」の条を、このサイトのやり方と概念につなぐガイド。条文のゴールごとに、配慮する・調べる・検討することと、使うやり方と概念、手に入るものを表で並べる。手が止まった所からも引ける。政府の実践ガイドブック（DS-120）が示す進め方と、同じ一言が自我の発達段階によってどう違って聞こえそうかは、条ごとの畳みに置く。ほかの外の指針をこのサイトにつなぐときの形も置く。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/service-design-12.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
@@ -55,7 +55,7 @@
     <meta name="twitter:title" content="サービス設計12箇条で、このサイトはどこに役立つか">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-27">
-    <meta property="article:modified_time" content="2026-12-27">
+    <meta property="article:modified_time" content="2026-12-28">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -69,13 +69,13 @@
         {
           "@type": "Article",
           "headline": "サービス設計12箇条で、このサイトはどこに役立つか",
-          "description": "デジタル庁の「サービス設計12箇条」の一条ずつを、このサイトの知識でなぞるアダプタ。条が求めること、政府の実践ガイドブック（DS-120）が示す進め方、やろうとして手が止まりうる所、条文の一語から五つ以内の知識を通って行き着く始めの一手、政府の手引きに任せる境目を、条ごとに並べる。どの条でも、同じ一言が自我の発達段階によってどう違って聞こえそうかを表で見せる。ほかの外の指針をこのサイトにつなぐときの形も置く。",
+          "description": "デジタル庁の「サービス設計12箇条」の条を、このサイトのやり方と概念につなぐガイド。条文のゴールごとに、配慮する・調べる・検討することと、使うやり方と概念、手に入るものを表で並べる。手が止まった所からも引ける。政府の実践ガイドブック（DS-120）が示す進め方と、同じ一言が自我の発達段階によってどう違って聞こえそうかは、条ごとの畳みに置く。ほかの外の指針をこのサイトにつなぐときの形も置く。",
           "keywords": "サービス設計12箇条, サービスデザイン, デジタル庁, DS-100, DS-120, 行政サービス, アダプタ, プロジェクトデザイン, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/service-design-12.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/service-design-12.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-27",
-          "dateModified": "2026-12-27",
+          "dateModified": "2026-12-28",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "サービス設計12箇条"}, {"@type": "Thing", "name": "プロジェクトデザイン"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -94,27 +94,27 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「サービス設計12箇条で、このサイトはどこに役立つか」のページです（工事中）。デジタル庁の「サービス設計12箇条」の一条ずつを、このサイトの知識でなぞるアダプタ。条が求めること、政府の実践ガイドブック（DS-120）が示す進め方、やろうとして手が止まりうる所、条文の一語から五つ以内の知識を通って行き着く始めの一手、政府の手引きに任せる境目を、条ごとに並べる。どの条でも、同じ一言が自我の発達段階によってどう違って聞こえそうかを表で見せる。ほかの外の指針をこのサイトにつなぐときの形も置く。</p>
+        <p>これは「サービス設計12箇条で、このサイトはどこに役立つか」のページです（工事中）。デジタル庁の「サービス設計12箇条」の条を、このサイトのやり方と概念につなぐガイド。条文のゴールごとに、配慮する・調べる・検討することと、使うやり方と概念、手に入るものを表で並べる。手が止まった所からも引ける。政府の実践ガイドブック（DS-120）が示す進め方と、同じ一言が自我の発達段階によってどう違って聞こえそうかは、条ごとの畳みに置く。ほかの外の指針をこのサイトにつなぐときの形も置く。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-27<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-28<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/service-design-12/READER-service-design-12.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>サービス設計12箇条で、このサイトはどこに役立つか <span class="reader-version" data-reader-version="1.004" title="版。直すたびに 0.001 上がります">ver. 1.004</span></h1>
-                <p class="reader-subtitle">条文の一語から、はじめの一手まで</p>
+                <h1>サービス設計12箇条で、このサイトはどこに役立つか <span class="reader-version" data-reader-version="1.005" title="版。直すたびに 0.001 上がります">ver. 1.005</span></h1>
+                <p class="reader-subtitle">条文のゴールから、使うやり方と概念へ</p>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="sd-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>このページは、pjdhiro の依頼で Claude が、デジタル庁の「サービス設計12箇条」とこのサイトをつなぎ、一条ずつ、条文の一語から解き方までを、五つ以内の知識でなぞっています。</p>
-<p>問い：12箇条を実際にやろうとして手が止まったとき、このサイトの知識は、どう働くのでしょうか。</p>
-<p>今のところの答え：条文の中の引っかかる一語から始めて、名前の付いた線で知識を結んでいくと、どの条にも、次の日に試せる一手が見つかりそうです。条をまたいで見ると、失うことのおそれと、同じ言葉の受け取り方の違いが、何度も出てきます。技術の選び方や契約は、政府の手引きに任せます。</p>
-<p>骨格：12箇条が何かを見て、条の表を置き、一条ずつなぞり、十二本の線をまとめて眺め、ほかの指針に使うときの形を置きます。</p>
+<p>このページは、pjdhiro の依頼で Claude が、デジタル庁の「サービス設計12箇条」とこのサイトをつなぎ、条ごとに、することと使うやり方を表にしています。</p>
+<p>問い：12箇条のゴールへ行くには、何に配慮し、何を調べ、何を検討すればよいのでしょうか。</p>
+<p>今のところの答え：条文のゴールを小さく分けると、条文に書かれていない「間のこと」が見え、その多くは、このサイトのやり方と概念につなげられそうです。</p>
+<p>骨格：12箇条が何かを見て、止まった所から引く一覧、条ごとの表、全体を並べて見えることへ進みます。</p>
 </div>
 
 <p class="reader-summary__title" id="overview">概要</p>
@@ -122,21 +122,22 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>サービス設計12箇条は、行政サービスを作る人に向けた十二の心得です。どれも短い言葉で、向かう先を示しています。それを実際にやろうとして手が止まったとき、このサイトのどこが役立つのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-<p>12箇条は、何を大切にするかを示します。政府の実践ガイドブックは、それをどう進めるかを、事例を添えて書いています。相手が身構えることや、始めた企画への思い入れにも触れています。</p>
-<p>このページは、条文を読んだときに引っかかる一語を取り出し、そこから、このサイトの知識を五つまで、一筆でなぞるようにつなぎます。行き着く先には、次の日に試せる一手を置きました。</p>
-<p>どの条にも、窓口や会議で言いそうな一言を一つ挙げ、<a href="developmental-stages.html#同じ言葉が段階で違って受け取られる">自我の発達段階</a>ごとにどう違って聞こえそうかを、表に並べています。相手の気持ちが自分にうつるような経験が少ない人も、文字だけで見比べられます。</p>
+<p>12箇条は着く所を、政府の実践ガイドブックは進め方を示しています。このページの表は、その間を埋めます。一つの行が、ゴール、すること、使うやり方と概念、手に入るものの順に並びます。</p>
+<p>急ぐときは、一覧で「手が止まりうる所」の近い行を探してください。一つの条を通してやるときは、その条の表を上から下へ進んでください。</p>
+<p>技術の選び方、契約、便益の測り方は、政府の手引きに任せます。</p>
 </div>
 
-<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>「条が求めること」は、原典の要点を短く言い直したものです。正確な文言が要るときは、出典の原典を開いてください。</li><li>「一筆で通る所」と、知識を結ぶ線の名前は、Claude の読みです。12箇条を定めた側がこのサイトを勧めているわけではなく、pjdhiro がどの条もこう解釈すると確かめたものでもありません。</li><li>条ごとの表の「どう聞こえそうか」は、原典の段階の記述からの Claude の推測です。利用者や職員を段階に当てはめて判定するために使わないでください。</li><li>第6条は技術を使う人の側だけを、第7条は溶け込む側の人に起きることだけをなぞっています。技術の選定や接点の設計の答えとして使わないでください。</li><li>「はじめの一手」は、効き目を確かめていない案です。</li><li>12箇条は、行政サービスのための指針です。民間の事業に使うときは、条の前提が合うかを確かめてください。</li></ul></details>
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>表の「条文のゴール」は、原典の説明を分けて、短く言い直したものです。正確な文言が要るときは、出典の原典を開いてください。</li><li>「配慮する・調べる・検討すること」と、つなぎ先の選び方は、Claude の読みです。12箇条を定めた側がこのサイトを勧めているわけではなく、pjdhiro がどの条もこう解釈すると確かめたものでもありません。</li><li>段階ごとの「どう聞こえそうか」は、原典の段階の記述からの Claude の推測です。利用者や職員を段階に当てはめて判定するために使わないでください。</li><li>第6条は技術を使う人の側だけを、第7条は溶け込まれる側の人に起きることだけを扱っています。技術の選定や接点の設計の答えとして使わないでください。</li><li>表のとおりに進めるとうまくいくかは、確かめていません。</li><li>12箇条は、行政サービスのための指針です。民間の事業に使うときは、条の前提が合うかを確かめてください。</li></ul></details>
 
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
 <details class="sec" id="サービス設計12箇条とは何か" open><summary><h2 class="sec-h2">サービス設計12箇条とは何か</h2></summary><div class="secbody">
 
 
 <p><a id="sd-what"></a>サービス設計12箇条は、日本の政府が、利用者を中心にした行政サービスを作るためのノウハウとしてまとめたものです。今は、デジタル庁の「デジタル・ガバメント推進標準ガイドライン」（DS-100）の、サービス・業務企画の章に載っています。要件定義より前の段で、心構えと視点として置かれています。</p>
+<details class="acc"><summary>詳しく — 12箇条の前に置かれた「意識の壁」と、条の四つの組</summary>
+
 <p>2021 年の「情報システムの整備及び管理の基本的な方針」は、12箇条の前に、変えるのを妨げる「意識の壁」を挙げています。利用者の視点が欠けていること。今のやり方は変えられないと考えること。慣習に、気づかないまま従うことです。12箇条は、この壁を取り払うことと合わせて示されています。</p>
-<h3 id="十二の条はどうつながっているか">十二の条は、どうつながっているか</h3>
-<p>2018 年の『サービスデザイン実践ガイドブック（β版）』は、十二の条の関係を一枚の図にしています。図から、条を四つの組に読めます。</p>
+<p>2018 年の『サービスデザイン実践ガイドブック（β版）』は、条の関係を一枚の図にしています。図から、条を四つの組に読めます。組の名は、このページが付けました。</p>
 <div class="tablefit ks-stack">
 
 <div class="tablewrap"><table>
@@ -172,94 +173,96 @@
 </table></div>
 </div>
 
-<p>組の名は、このページが付けたものです。十二の条は、一から順に片づける手順ではないようです。第4条・第11条・第12条は、ほかの条のどれをやっているときにも関わります。</p>
-</div></details><details class="sec" id="条ごとのつなぎ先の一覧" open><summary><h2 class="sec-h2">条ごとの、つなぎ先の一覧</h2></summary><div class="secbody">
+</details>
+
+<p>十二の条は、一から順に片づける手順ではないようです。第4条・第11条・第12条は、ほかの条のどれをやっているときにも関わります。</p>
+</div></details><details class="sec" id="止まった所から引く一覧" open><summary><h2 class="sec-h2">止まった所から引く一覧</h2></summary><div class="secbody">
 
 
-<p><a id="sd-table"></a>十二の条に、同じ三つのことを尋ねます。条は何を求めているか。やろうとすると、どこで手が止まりうるか。そのとき、どの知識を通って進むか、です。線の名前と、行き着く一手は、条ごとの節にあります。</p>
+<p><a id="sd-table"></a>止まっている所の近い行を探すと、まず開く一枚が分かります。</p>
 <div class="tablefit ks-stack">
 
 <div class="tablewrap"><table>
 <thead>
 <tr>
 <th>条</th>
-<th>条が求めること</th>
 <th>手が止まりうる所</th>
-<th>一筆で通る所</th>
+<th>まず開くページ</th>
+<th>全部を通すとき</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td data-label="条">第1条 利用者のニーズから出発する</td>
-<td data-label="条が求めること">利用者の立場に立ち、課題を見つける</td>
 <td data-label="手が止まりうる所">自分の受け取り方を、ほかの人にも当てはめている</td>
-<td data-label="一筆で通る所"><a href="psyche-asis.html#pa-zero">見る側を初期化する</a> → <a href="psyche-asis.html#溶け込み戻って分けて見る">溶け込み、戻って、分ける</a> → <a href="protected-holes.html#恐れの種類を一旦どう定義するか">恐れ</a>と<a href="developmental-stages.html#ds-threat">段階</a>に照らす → <a href="negotiation.html#ng-details">要求と望みを分ける</a> → <a href="psyche-asis.html#穴圧耐性">内と外に分ける</a> → <a href="project-pattern-facade.html#4-名付ける--線に関係の名前を付ける">名付ける</a> → <a href="loss-first.html">失われないものから伝える</a></td>
+<td data-label="まず開くページ"><a href="psyche-asis.html#pa-81">性格と発達に照らし合わせる</a></td>
+<td data-label="全部を通すとき"><a href="#sd-1-table">第1条の表</a></td>
 </tr>
 <tr>
 <td data-label="条">第2条 事実を詳細に把握する</td>
-<td data-label="条が求めること">思い込みで設計せず、現場の事実を細かく見る</td>
 <td data-label="手が止まりうる所">現場の人が、本当のことを言いにくい</td>
-<td data-label="一筆で通る所"><a href="lack.html#ldd-kesson">消防の隊長</a> → <a href="knowledge-trust.html#認知の研究では頼っていることが見えにくいとされた">説明を書いてみる</a> → <a href="vulnerability-questions.html#vk-questions">責められない場</a> → <a href="defense-mechanisms.html#聞き返す聞き方は抵抗を呼びにくい">聞き返す</a> → <a href="psyche-asis.html#穴圧耐性">穴・圧・耐性</a></td>
+<td data-label="まず開くページ"><a href="vulnerability-questions.html#vk-questions">責められない場かを問う</a></td>
+<td data-label="全部を通すとき"><a href="#sd-2-table">第2条の表</a></td>
 </tr>
 <tr>
 <td data-label="条">第3条 エンドツーエンドで考える</td>
-<td data-label="条が求めること">必要が生じてから終わったあとまでを、一続きで見る</td>
 <td data-label="手が止まりうる所">担当ごとに、見えている所と言葉が違う</td>
-<td data-label="一筆で通る所"><a href="creation-framework-use.html#cfu-scale">時間と空間のスケール</a> → <a href="ldd-viewpoints.html#システムは作る組織の形を写す">コンウェイの観察</a> → <a href="project-pattern-facade.html#5-くり返す--三つをもう一度回す">ファサードの「くり返す」</a> → <a href="knowledge-boundaries.html#カーライルは知識の境目をどう分けたか">知識の三つの境目</a> → <a href="comprehension-debt.html#払ったのは決める場から遠い人が多い">遠い人の負担</a></td>
+<td data-label="まず開くページ"><a href="project-pattern-adapter.html#ppa-steps">間に対応の表を置く</a></td>
+<td data-label="全部を通すとき"><a href="#sd-3-table">第3条の表</a></td>
 </tr>
 <tr>
 <td data-label="条">第4条 全ての関係者に気を配る</td>
-<td data-label="条が求めること">関わる人みなへの影響を調べ、互いの益を目指す</td>
 <td data-label="手が止まりうる所">誰かの得が、別の誰かの失うものになる</td>
-<td data-label="一筆で通る所"><a href="nonaka-complement-hs.html#nh-words">誰にとっての善か</a> → <a href="loss-first.html">何が失われないか</a> → <a href="nemawashi.html#nw-link">根回し</a> → <a href="negotiation.html#ng-sayings">フォレットの図書館</a> → <a href="holding.html#ho-support">抱持</a></td>
+<td data-label="まず開くページ"><a href="loss-first.html">何が失われないかを先に伝える</a></td>
+<td data-label="全部を通すとき"><a href="#sd-4-table">第4条の表</a></td>
 </tr>
 <tr>
 <td data-label="条">第5条 サービスはシンプルにする</td>
-<td data-label="条が求めること">初めての人が、自分の力で最後までできる</td>
 <td data-label="手が止まりうる所">何を前に出し、何を奥に置くかを決めきれない</td>
-<td data-label="一筆で通る所"><a href="project-pattern-facade.html#1-コントラストを強める--ノイズを減らし周囲との差を出す">コントラスト</a> → <a href="ldd-input.html#デザインはどこに関わるか">ベックの路線図</a> → <a href="decision-circle.html#dci-turn">決めることの円</a> → <a href="creation-framework-patterns.html#情報の整理の例--引き継ぎの資料に入口を付ける">手前の一枚</a> → <a href="shape-of-debt.html#一つの例から">後に回した決定</a></td>
+<td data-label="まず開くページ"><a href="project-pattern-facade.html#1-コントラストを強める--ノイズを減らし周囲との差を出す">コントラストを強める</a></td>
+<td data-label="全部を通すとき"><a href="#sd-5-table">第5条の表</a></td>
 </tr>
 <tr>
 <td data-label="条">第6条 デジタル技術を徹底的に活用する</td>
-<td data-label="条が求めること">新しい技術も考えに入れ、便益を高める</td>
 <td data-label="手が止まりうる所">技術の出した答えを、確かめずに受け取る</td>
-<td data-label="一筆で通る所"><a href="production-apparatus.html#工場の電化の四十年">工場の電化</a> → <a href="../ai-collab/ai-comprehension-debt.html#2-コアで返し周辺で借りる">コアと周辺</a> → <a href="cognitive-surrender.html#cs-offload">認知の降伏</a> → <a href="../ai-collab/ai-kabeuchi.html#kb-closure">答えを求める心</a> → <a href="trust.html#人と機械の研究では信頼を合わせるものとして書かれた">実力に合わせた信頼</a></td>
+<td data-label="まず開くページ"><a href="trust.html#人と機械の研究では信頼を合わせるものとして書かれた">実力に合わせて信頼する</a></td>
+<td data-label="全部を通すとき"><a href="#sd-6-table">第6条の表</a></td>
 </tr>
 <tr>
 <td data-label="条">第7条 利用者の日常体験に溶け込む</td>
-<td data-label="条が求めること">ふだん使うサービスと一緒に届ける</td>
 <td data-label="手が止まりうる所">慣れたやり方が変わることを、つらく感じる人がいる</td>
-<td data-label="一筆で通る所"><a href="inseparable-abilities.html#ia-tacit">杖の先</a> → <a href="anxiety.html#解離のあとの制御と学ぶ不安">「できる」という感じ</a> → <a href="nemawashi.html#nw-origin">木の根回し</a> → <a href="project-pattern-facade.html#じかに行く道は閉じない">じかに行く道</a> → <a href="anshin.html#安心は守りをほどくのか固めるのか">安心の二つの向き</a></td>
+<td data-label="まず開くページ"><a href="nemawashi.html#nw-origin">動かす前に、新しい根を出させる</a></td>
+<td data-label="全部を通すとき"><a href="#sd-7-table">第7条の表</a></td>
 </tr>
 <tr>
 <td data-label="条">第8条 自分で作りすぎない</td>
-<td data-label="条が求めること">あるものを使い、自分で作る必要も問い直す</td>
 <td data-label="手が止まりうる所">任せることと、丸投げすることの境が見えない</td>
-<td data-label="一筆で通る所"><a href="effectuation.html#ef-2001">料理人の二つの組み方</a> → <a href="structural-similarity.html#ss-vs-elephant">同じ象か、似た形か</a> → <a href="letting-design.html#lt-2">任せる前の三つの言葉</a> → <a href="knowledge-trust.html#kt-shadow">誰が知っているか</a> → <a href="metadesign.html#メタデザインの陰に隠れる細かな事柄">作りきらない</a></td>
+<td data-label="まず開くページ"><a href="letting-design.html#lt-2">狙いと範囲を渡す</a></td>
+<td data-label="全部を通すとき"><a href="#sd-8-table">第8条の表</a></td>
 </tr>
 <tr>
 <td data-label="条">第9条 オープンにサービスを作る</td>
-<td data-label="条が求めること">利用者や関係者を巻き込み、経緯を公開する</td>
 <td data-label="手が止まりうる所">立場の違う人が集まり、意見がまとまらない</td>
-<td data-label="一筆で通る所"><a href="psychological-safety.html#何でも言ってくださいと宣言すれば作れるという受け取り方">宣言と、試せる場</a> → <a href="blind-men-elephant.html#be-five">触れた所を聞く</a> → <a href="boundary-objects.html#合意が無くても協働は成り立つ">同じ物を囲む</a> → <a href="three-and-seven.html#膠着の相手は人数ではなく分断線">分断線</a> → <a href="method-stages.html#決め方">決め方を先に決める</a></td>
+<td data-label="まず開くページ"><a href="method-stages.html#決め方">決め方を先に決める</a></td>
+<td data-label="全部を通すとき"><a href="#sd-9-table">第9条の表</a></td>
 </tr>
 <tr>
 <td data-label="条">第10条 何度も繰り返す</td>
-<td data-label="条が求めること">試し、意見を受けて、直し続ける</td>
 <td data-label="手が止まりうる所">直すことが、過去の誤りを認めることに見える</td>
-<td data-label="一筆で通る所"><a href="forgiveness-salvation.html#罪悪感は謝罪へ向かい恥は避ける反応を生む">恥と罪悪感</a> → <a href="no-road-ahead.html#nr-fail">分かれ道へ戻る</a> → <a href="decision-stopping.html#動的適応政策経路では">引き金</a> → <a href="comprehension-debt.html#全部を理解する前でも害は減らせた">脚気と高木</a> → <a href="asis-tobe-loops.html#atl-when">方法を見直す手がかり</a></td>
+<td data-label="まず開くページ"><a href="decision-stopping.html#動的適応政策経路では">見直しの引き金を先に決める</a></td>
+<td data-label="全部を通すとき"><a href="#sd-10-table">第10条の表</a></td>
 </tr>
 <tr>
 <td data-label="条">第11条 一遍にやらず、一貫してやる</td>
-<td data-label="条が求めること">ビジョンを明らかにし、段階に分けて進める</td>
 <td data-label="手が止まりうる所">何を一貫させ、何を変えてよいかが決まらない</td>
-<td data-label="一筆で通る所"><a href="trust.html#ldd-expect">ストックデール</a> → <a href="ldd-input.html#ldd-design-field">デザインルール</a> → <a href="what-is-project-design.html#pjd-definition">作り直しの約束</a> → <a href="mintzberg-schools.html#プランニング">計画と、落ちるもの</a> → <a href="comprehension-debt-term.html#cdt-naur">そばで働く</a></td>
+<td data-label="まず開くページ"><a href="ldd-input.html#ldd-design-field">変えない決まりを先に置く（デザインルール）</a></td>
+<td data-label="全部を通すとき"><a href="#sd-11-table">第11条の表</a></td>
 </tr>
 <tr>
 <td data-label="条">第12条 情報システムではなくサービスを作る</td>
-<td data-label="条が求めること">利用者の便益を先に考え、システムにこだわらない</td>
 <td data-label="手が止まりうる所">作ること自体が、いつのまにか目的になる</td>
-<td data-label="一筆で通る所"><a href="ldd-creation.html#ldd-vortex">渦と海</a> → <a href="value.html#ldd-value">受け取る人の意識</a> → <a href="survival-trust-signals.html#as-entangled">追っていたつもりのもの</a> → <a href="good-self-destruction.html#望む未来を快く空想する人ほど達成が低い">北極星と現実</a> → <a href="psyche-asis.html#止観とは">私欲と心の曇り</a></td>
+<td data-label="まず開くページ"><a href="psyche-asis.html#pa-zero">止観で、見る側を初期化する</a></td>
+<td data-label="全部を通すとき"><a href="#sd-12-table">第12条の表</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -271,7 +274,7 @@
 <li>図の種類：UML のクラス図（«interface» と、それを満たす Realization）</li>
 <li>ページの種類（ナレッジタイプ）：アダプタ（adapter）</li>
 <li>約束（«interface»）の名：「サービス設計12箇条を、実際にやる」</li>
-<li>操作：「条が求めること」「手が止まりうる所」「一筆で通る所」</li>
+<li>操作：「手が止まりうる所」「まず開くページ」「全部を通すとき」</li>
 <li>約束を満たすもの：「第1条 利用者のニーズから出発する」「第2条 事実を詳細に把握する」「第3条 エンドツーエンドで考える」「第4条 全ての関係者に気を配る」「第5条 サービスはシンプルにする」「第6条 デジタル技術を徹底的に活用する」「第7条 利用者の日常体験に溶け込む」「第8条 自分で作りすぎない」「第9条 オープンにサービスを作る」「第10条 何度も繰り返す」「第11条 一遍にやらず、一貫してやる」「第12条 情報システムではなくサービスを作る」</li>
 <li>読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し</li>
 <li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
@@ -283,14 +286,14 @@
 <figure class="glow-card reader-figure concept-figure" id="fig-service-design-12-uml" data-zoom data-zoom-title="サービス設計12箇条とこのサイトをつなぐ図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 794" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» サービス設計12箇条を、実際にやるの図。操作は三つ：条が求めること・手が止まりうる所・このサイトで続けて読む所。第1条から第12条までの十二の条が、それぞれ点線と白い三角で、この約束を満たす。">
 <rect width="100%" height="100%" fill="#ffffff"/>
-<a class="uml-link" href="#条ごとのつなぎ先の一覧" aria-label="約束「サービス設計12箇条を、実際にやる」の章へ"><title>約束「サービス設計12箇条を、実際にやる」の章へ</title>
+<a class="uml-link" href="#止まった所から引く一覧" aria-label="約束「サービス設計12箇条を、実際にやる」の章へ"><title>約束「サービス設計12箇条を、実際にやる」の章へ</title>
 <rect x="380" y="20" width="440" height="184" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
 <text class="uml-link__name" x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">サービス設計12箇条を、実際にやる</text>
 <line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
-<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">条が求めること()</text>
-<text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">手が止まりうる所()</text>
-<text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">一筆で通る所()</text>
+<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">手が止まりうる所()</text>
+<text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">まず開くページ()</text>
+<text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">全部を通すとき()</text>
 </a>
 <path d="M600.0,220 L600.0,702.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
 <path d="M540.0,302.0 L600.0,302.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
@@ -359,32 +362,25 @@
 <figcaption>十二の条に同じ問いを当てる約束と、それを満たす条（表から描いた図）</figcaption>
 </figure>
 
-<p>条の名は、DS-100（2026 年 6 月改定）のものです。「手が止まりうる所」には、政府の手引きが書いているものと、Claude が足したものが混ざっています。どちらなのかは、条ごとの節で書き分けます。</p>
 <details class="acc"><summary>注 — 条の文言の違い</summary>
 
-<p>第6条は、2018 年のガイドブックの本文、2020 年の実行計画、2021 年の基本的な方針では「デジタル技術を活用し、サービスの価値を高める」です。DS-100 と DS-110 では「デジタル技術を徹底的に活用する」になっています。第12条は、2018 年のガイドブックでは「システムではなくサービスを作る」でした。</p>
+<p>条の名は、DS-100（2026 年 6 月改定）のものです。第6条は、2018 年のガイドブックの本文、2020 年の実行計画、2021 年の基本的な方針では「デジタル技術を活用し、サービスの価値を高める」です。DS-100 と DS-110 では「デジタル技術を徹底的に活用する」になっています。第12条は、2018 年のガイドブックでは「システムではなくサービスを作る」でした。</p>
 </details>
 
-</div></details><details class="sec" id="一条ずつ一筆でなぞる" open><summary><h2 class="sec-h2">一条ずつ、一筆でなぞる</h2></summary><div class="secbody">
+</div></details><details class="sec" id="条ごとの表" open><summary><h2 class="sec-h2">条ごとの表</h2></summary><div class="secbody">
 
 
-<p><a id="sd-stroke"></a>ここからは、条文を一つ読んだときに、何が浮き出て見え、どの知識が働いて、解き方まで行き着くのかを、一条ずつなぞります。第2条から後では、使う知識を、一つの条に五つまでにしました。このサイトのページを全部見渡して、条に合うものを選んでいます。</p>
-<p>実際には、見えることも、つながることも、解き方が浮かぶことも、一瞬のうちに重なって起きます。番号と順は、文章にするために付けたものです。第2条から後の「一筆でなぞると」の行では、知識から知識へ渡る線にも、短い名前を付けました。線の名前が、なぜ次へ渡るのかを言っています。</p>
-<p>つなぎ方は、このサイトに残っている pjdhiro の見方とやり方から、Claude が組んだ読みです。pjdhiro がどの条もこう解釈すると、確かめたものではありません。線で結んで中身を指し示すやり方は、「<a href="project-pattern-facade.html#ppf-steps">プロジェクトのデザインパターン：ファサード</a>」にあります。</p>
-<p>第1条は、条文のゴールを分け、条文に書いていない配慮・調べること・検討することを洗い出して、一つの場面で最後まで通す形に書き直しました。ほかの条も、この形に直していきます。</p>
-<p>どの条にも、同じ一言が段階ごとにどう聞こえそうかの表を付けました。一言は、どれも Claude が作った例です。</p>
+<p><a id="sd-stroke"></a>どの表も、右端の「手に入るもの」を持って、次の行へ進みます。行の順は、読むために付けたものです。慣れた人の中では、一瞬に重なって起きているのかもしれません。</p>
+<p>場面を最後まで通す例は、第1条の畳みにあります。ほかの条の例は、🚧 工事中です。</p>
 <details class="acc"><summary>注 — 段階の表の限り</summary>
 
-<p>段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>自我の発達段階とは</a>」）。人を段階で分けるための表でもありません。根拠の欄は、クック＝グロイターの論文の頁への案内で、聞こえ方の欄は Claude の推測です。衝動の段階は、表に入れていません。言葉が届かないわけは、段階のほかにもあります。障害、使う言語、使える時間や機器の違いは、別に調べる必要があります。</p>
+<p>段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>自我の発達段階とは</a>」）。人を段階で分けるための表でもありません。例の一言は、どれも Claude が作りました。根拠の欄は、クック＝グロイターの論文の頁への案内で、聞こえ方の欄は Claude の推測です。衝動の段階は、表に入れていません。言葉が届かないわけは、段階のほかにもあります。障害、使う言語、使える時間や機器の違いは、別に調べる必要があります。</p>
 </details>
 
 <h3 id="第1条-利用者のニーズから出発する">第1条 利用者のニーズから出発する</h3>
-<ul>
-<li><strong>条文が置いているゴール</strong>：<a href="#sd-sources">2020年の実行計画と2021年の方針</a>の説明を五つに分けると、次のようになります。提供する側の視点を離れ、利用者の視点に立つ。いろいろな利用者像を思い描く（サービスを提供する職員も含む）。何が必要かを考える。分析して、抱えている課題や問題を浮き彫りにする。サービスの向上につなげる。</li>
-<li><strong>手引きが示す進め方</strong>：実践ガイドブック（DS-120）は、利用者の種類と人数の調べ方、典型になる人物像（ペルソナ）の作り方を書いています。属性のほかに、考え方や暮らし方も人物像に足すよう書いています。</li>
-</ul>
-<p><a id="sd-1"></a>条文は、着く所を示しています。手引きは、誰を、何人、どう分けるかを教えてくれます。まだ書かれていないのは、その間のことです。立場を離れるには、自分の何に気をつけるのか。考え方や気持ちは、何を見れば分かるのか。集まった声から、課題をどう取り出すのか。</p>
-<p>次の表は、五つのゴールの一つずつに、要る配慮・調べること・検討することを洗い出し、このサイトのやり方と概念をつないだものです。右端の「手に入るもの」を持って、次の行へ進みます。</p>
+<p><a id="sd-1"></a>条文は、着く所を示しています。この表は、そこまでの間を埋めます。立場を離れる準備、気持ちの違いの見方、集まった声から課題を取り出す手順です。</p>
+<div id="sd-1-table" data-peek data-peek-title="第1条の表"></div>
+
 <div class="tablefit ks-stack">
 
 <div class="tablewrap"><table>
@@ -431,7 +427,12 @@
 </table></div>
 </div>
 
-<p>一つの場面で、五つを通してみます。場面も、出てくる言葉も、Claude が作った例です。</p>
+<details class="acc"><summary>詳しく — 窓口の一場面で、表を上から下まで通す</summary>
+
+<h4 id="手引きが示す進め方">手引きが示す進め方</h4>
+<p>実践ガイドブック（DS-120）は、利用者の種類と人数の調べ方、典型になる人物像（ペルソナ）の作り方を書いています。属性のほかに、考え方や暮らし方も人物像に足すよう書いています。</p>
+<h4 id="場面">場面</h4>
+<p>一つの場面で、表の五つの行を通してみます。場面も、出てくる言葉も、Claude が作った例です。</p>
 <blockquote class="reader-callout">
 <p>来月から、申請はオンラインでできます。ご不明な点は、窓口でお尋ねください。</p>
 </blockquote>
@@ -564,19 +565,66 @@
 <p>最後に、見直す条件を決めます。「途中で止まった」という問い合わせが、直したあとも続いたら、画面の文言をまた直す前に、四つめの段の<a href="asis-tobe-loops.html#atl-when">名付けまで戻ります</a>。課題の名前が、外れていたのかもしれません。</p>
 <h4 id="第1条を通ると手に残るもの">第1条を通ると、手に残るもの</h4>
 <p>職員の<span class="onomatopoeia">〈むっ〉</span>から始めて、手続きの途中を直す案まで来ました。五つの段は、順に書きましたが、慣れた人の中では、強い声を聞いた一瞬に重なって起きているのかもしれません。段に分けておくと、どこを飛ばしたかを、あとから確かめられます。</p>
-<p><strong>境目</strong>：利用者の種類と人数の調べ方、人物像の組み立て方は、DS-120 に任せます。この節が足したのは、立場を離れる準備と、恐れと聞こえ方の見方と、課題の名付け方です。例の人の望みは作ったものなので、実際の望みは、聞いて確かめます。事実の集め方は第2条、手続きの前後は第3条につながります。</p>
+<h4 id="手引きに任せる所">手引きに任せる所</h4>
+<p>利用者の種類と人数の調べ方、人物像の組み立て方は、DS-120 に任せます。この節が足したのは、立場を離れる準備と、恐れと聞こえ方の見方と、課題の名付け方です。例の人の望みは作ったものなので、実際の望みは、聞いて確かめます。事実の集め方は第2条、手続きの前後は第3条につながります。</p>
+</details>
+
 <h3 id="第2条-事実を詳細に把握する">第2条 事実を詳細に把握する</h3>
-<ul>
-<li><strong>条が求めること</strong>：思い込みや仮説でサービスを設計せず、現場で何が起きているかを、細かく一つ一つつかみます。課題を見えるようにし、因果関係を整理します。</li>
-<li><strong>手引きが示す進め方</strong>：DS-120 は、まず現場に行くよう書いています。平均や合計でなく、ばらつきを見ます。業務をよく知る人ほど、調べるまでもなく説明できてしまうことにも、注意を促しています。聞かれる側が、宿題をもらいたくない、責任を追及されたくないと身構えることにも触れています。</li>
-<li><strong>一筆でなぞると</strong>：「思い込み」→〔持っている地図の外は 0 に見える〕→ 消防の隊長 →〔地図の穴を、自分で見つける〕→ 説明を書いてみる →〔穴を埋める人が、口を閉じる〕→ 責められない場 →〔場は、聞き方で変わる〕→ 聞き返す →〔出てきた事実を、人のせいにしない形に並べる〕→ 穴・圧・耐性 → <strong>作業を横で見て、事実を三つの欄に置く</strong></li>
-</ul>
-<p><a id="sd-2"></a>「思い込みで設計しない」と言われて、自分の思い込みに気づける人は、あまりいなさそうです。思い込みは、本人には事実に見えているからです。</p>
-<p>「<a href="lack.html#ldd-kesson">欠けとは</a>」には、消防の隊長の話があります。部屋が異様に熱く、異様に静かなことに気づき、わけの分からないまま隊を家から出しました。そのあと、床が抜けます。火元は地下でした。隊長の頭の中の家の地図には、地下の火がありません。地図の上では 0 でも、熱さと静けさが、合わない感じとして届いていました。現場に行くことの値打ちは、知りたいことの答えを集めるほかに、手持ちの地図に載っていないものに体で触れることにもありそうです。</p>
-<p>地図の穴は、行く前にも探せます。人は、仕組みについて、実際より深く分かっていると感じやすく、説明を書かせると自分の評価が下がった、という<a href="knowledge-trust.html#認知の研究では頼っていることが見えにくいとされた">研究</a>があります。よく知っている業務ほど、手順を紙に書いてみます。筆が止まった所が、現場で見る所になります。</p>
-<p>穴を埋められるのは、毎日その作業をしている人です。その人が口を閉じると、事実は手に入りません。脆弱性を見つめるときの<a href="vulnerability-questions.html#vk-questions">六つの問い</a>の最後は、責められない場か、です。責められる場では、脆弱性は隠れます。事実が見つからないときは、調べ方のほかに、聞く側が何を背負って見えているかも見直します。</p>
-<p>「責めません」と言うだけでは、場は変わりにくいようです。手を付けられるのは、聞き方です。飲酒の面接を比べた<a href="defense-mechanisms.html#聞き返す聞き方は抵抗を呼びにくい">研究</a>では、変わる必要を説く型に比べて、本人の見方を聞き返す型のほうが、抵抗の言葉がおよそ半分でした（飲酒の減り方の全体には、型の差は出ていません）。身構えは、相手の性格だけで決まらず、聞く側の型に応じて動きます。</p>
-<p>たとえば聞き取りで、担当の人に次のように尋ねたとします。</p>
+<p><a id="sd-2"></a>事実をつかむ前に、つかむ人の思い込みと、話す人の身構えがあります。この表は、そこから始めて、誰かのせいにしない因果の整理まで進みます。</p>
+<div id="sd-2-table" data-peek data-peek-title="第2条の表"></div>
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>条文のゴール</th>
+<th>配慮する・調べる・検討すること</th>
+<th>使うやり方と概念</th>
+<th>手に入るもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="条文のゴール">1 思い込みのまま設計しない</td>
+<td data-label="配慮する・調べる・検討すること">よく知っているつもりの業務を、手順まで説明できるか。説明は、どこで止まるか。合わない感じが、どこに残るか</td>
+<td data-label="使うやり方と概念"><a href="knowledge-trust.html#認知の研究では頼っていることが見えにくいとされた">説明を書いてみる</a>・<a href="psyche-asis.html#pa-zero">止観で、見る側を初期化する</a>。概念：<a href="lack.html#ldd-kesson">欠け</a></td>
+<td data-label="手に入るもの">「まだ分かっていない所」の一覧</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">2 現場で起きていることを、細かくつかむ</td>
+<td data-label="配慮する・調べる・検討すること">一つの作業を見るのか、一日や一か月を見るのか。担当の人は、何を言うと責められると感じるか</td>
+<td data-label="使うやり方と概念"><a href="creation-framework-use.html#cfu-scale">時間と空間のスケールを決める</a>・<a href="vulnerability-questions.html#vk-questions">責められない場かを問う</a>・<a href="defense-mechanisms.html#聞き返す聞き方は抵抗を呼びにくい">聞き返す</a>。概念：<a href="psychological-safety.html">心理的安全性</a></td>
+<td data-label="手に入るもの">起きたことと、聞いた人の解釈とを分けた書き留め</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">3 課題を見えるようにする</td>
+<td data-label="配慮する・調べる・検討すること">出来事どうしは、どこでつながるか。まだ見ていない面（組織・人の心・作業の流れなど）はどこか</td>
+<td data-label="使うやり方と概念"><a href="project-pattern-facade.html#4-名付ける--線に関係の名前を付ける">線で結び、名付ける</a>・<a href="situation-analysis.html#手法を何を見るかで分ける">現状分析の手法を、見る所で分ける</a></td>
+<td data-label="手に入るもの">出来事を線で結んだ一枚と、見ていない面の一覧</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">4 因果関係を整理する</td>
+<td data-label="配慮する・調べる・検討すること">起きたことを、担当の人柄のせいにしていないか。どんな負荷が重なると起きるか。先に進むために、何を後に回してきたか</td>
+<td data-label="使うやり方と概念"><a href="psyche-asis.html#穴圧耐性">内部要因と外部要因に分ける</a>。概念：<a href="shape-of-debt.html#例から形だけを取り出す">負債の形</a></td>
+<td data-label="手に入るもの">確かめた線と、推測の線を分けた、仮の因果の図</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">5 サービスの検討に反映する</td>
+<td data-label="配慮する・調べる・検討すること">その数字は、どの線を確かめるためのものか。どんな数字が出たら、見立てを捨てるか</td>
+<td data-label="使うやり方と概念"><a href="hypothesis-thinking.html#ht-dewey">仮説を立てて、確かめる</a>。概念：<a href="good-self-destruction.html#gs-target">測る数を追いすぎる危うさ</a></td>
+<td data-label="手に入るもの">検討に渡せる事実と、まだ確かめていない見立て</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 第2条の手引きの進め方と、「今の作業で、困っていることを教えてください」の聞こえ方</summary>
+
+<h4 id="手引きが示す進め方-1">手引きが示す進め方</h4>
+<p>DS-120 は、まず現場に行くよう書いています。平均や合計でなく、ばらつきを見ます。業務をよく知る人ほど、調べるまでもなく説明できてしまうことにも、注意を促しています。聞かれる側が、宿題をもらいたくない、責任を追及されたくないと身構えることにも触れています。</p>
+<h4 id="同じ一言は段階ごとにどう聞こえそうか">同じ一言は、段階ごとにどう聞こえそうか</h4>
+<p>二行めで話を聞く前に、同じ問いがどう聞こえそうかを見ておく表です。</p>
 <blockquote class="reader-callout">
 <p>今の作業で、困っていることを教えてください。</p>
 </blockquote>
@@ -635,22 +683,67 @@
 </table></div>
 </div>
 
-<p>「特にありません」も、手順の説明も、件数の報告も、どれもその人なりの答えです。同じ問いを配って集計すると、この違いが消えてしまいます。</p>
-<p>集まった事実は、並べ方によって、人柄の話に見えてきます。<a href="psyche-asis.html#穴圧耐性">心の現状分析手法</a>は、守りたい弱い所（穴）、外からかかる負荷（圧）、持ちこたえる力（耐性）の三つに分けて見ます。「担当が入力を間違える」という事実なら、締切の日に件数が集まること（圧）と、確かめる相手がいないこと（耐性の側）が並びます。因果が、誰かのせいから、力の組み合わせに置き換わります。</p>
-<p><strong>はじめの一手</strong>：自分で手順を書き、止まった所を持って、作業を横で見せてもらいます。書き留めるときは、人の名を主語にせず、起きたことを主語にします。</p>
 <p>近い言葉では、「何でも言ってください」の聞こえ方も表にしています（<a href="mind-state-words.html#msw-word-psychological-safety" data-peek-remote>「心理的安全性を高めよう」の聞こえ方</a>）。</p>
-<p><strong>境目</strong>：実績のデータの集め方と分析の手順は、DS-120 に任せます。現状のどの面を見る手法があるかは、「<a href="situation-analysis.html">プロジェクトの現状を、どう分析するか</a>」に並べています。</p>
+<h4 id="手引きに任せる所-1">手引きに任せる所</h4>
+<p>実績のデータの集め方と分析の手順は、DS-120 に任せます。現状のどの面を見る手法があるかは、「<a href="situation-analysis.html">プロジェクトの現状を、どう分析するか</a>」に並べています。</p>
+</details>
+
 <h3 id="第3条-エンドツーエンドで考える">第3条 エンドツーエンドで考える</h3>
-<ul>
-<li><strong>条が求めること</strong>：一つの手続きだけを切り取らず、利用者に必要が生じたときから、サービスを受けたあとまでを、一続きで考えます。ほかの役所や民間のサービスも含めます。</li>
-<li><strong>手引きが示す進め方</strong>：DS-120 は、利用者の行動を時間に沿って並べる、ジャーニーマップを勧めています。行動だけでなく、困った・腹が立ったといった気持ちも書き込みます。組織をまたぐ所では、関係する職員と会って話すことを重ね、方向が合ってきてから会議を開く、という順を挙げています。</li>
-<li><strong>一筆でなぞると</strong>：「端」→〔端は、誰かが決めている〕→ 時間と空間のスケール →〔切れ目は、作る側の形から来る〕→ コンウェイの観察 →〔切れた所に線を引き、名前を付ける〕→ ファサードの「くり返す」→〔線がつながらないわけを分ける〕→ 知識の三つの境目 →〔切れたままだと、誰が払うか〕→ 遠い人の負担 → <strong>切れ目ごとに、線の名前と、払っている人を書く</strong></li>
-</ul>
-<p><a id="sd-3"></a>「エンドツーエンド」で浮き出て見えるのは、「エンド」のほうです。始まりと終わりは、初めからそこにあるわけではなく、誰かが引いた線です。</p>
-<p>引っ越しなら、窓口にとっての始まりは届け出の日です。住む人にとっては、転勤を告げられた日や、親の具合が悪くなった日かもしれません（Claude が作った例です）。<a href="creation-framework-use.html#cfu-scale">創造の現状分析フレームワーク</a>は、時間と空間のどのスケールで見るかを、はじめに決めるところから始めます。決めないまま見ると、違うスケールで見えたものが、一つの絵の中で混ざります。</p>
-<p>スケールを広げると、途中に切れ目が見えてきます。切れ目は、利用者の側から見ると理由の分からない所にあります。プログラマのコンウェイは、システムを設計する組織は、その組織の意思の通い方の形を写した設計を作る、と<a href="ldd-viewpoints.html#システムは作る組織の形を写す">書いています</a>。画面が三つに分かれているのは、課が三つあるからかもしれません。切れ目を責めても、課の形が残っていれば、また同じ所で切れます。</p>
-<p>切れた所には、線を引いて、名前を付けてみます。<a href="project-pattern-facade.html#5-くり返す--三つをもう一度回す">ファサード</a>の手順では、同じ名前の線が何本も続くとき、その名前の中に、まだ指し示していない大事なものが隠れているかもしれない、と見ます。どの課との間にも「本人が書き写す」という線が続くなら、「書き写し」が、分担表に載っていなかった一つの仕事として現れます。</p>
-<p>線を引こうとしても、つながらないことがあります。カーライルは、知識の境目を、言葉・意味・利害の<a href="knowledge-boundaries.html#カーライルは知識の境目をどう分けたか">三つ</a>に分けました。言葉が違うだけなら、対応の表で足ります。意味が違うなら、訳す人が要ります。利害が違うなら、どちらかが今の形を変えることになります。用語をそろえる会議を重ねても進まないときは、三つめに立っているのかもしれません。</p>
+<p><a id="sd-3"></a>始まりと終わりは、見る人が決めています。この表は、範囲を広げ、切れ目をつなぎ、そこで手間を払っている人を見つけます。</p>
+<div id="sd-3-table" data-peek data-peek-title="第3条の表"></div>
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>条文のゴール</th>
+<th>配慮する・調べる・検討すること</th>
+<th>使うやり方と概念</th>
+<th>手に入るもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="条文のゴール">1 手続きだけを切り取らない</td>
+<td data-label="配慮する・調べる・検討すること">いま見ている範囲は、誰が、何のために引いたか。画面や窓口の分かれ方は、担当の分かれ方を写していないか</td>
+<td data-label="使うやり方と概念"><a href="creation-framework-use.html#cfu-scale">時間と空間のスケールを決める</a>。概念：<a href="ldd-viewpoints.html#システムは作る組織の形を写す">作る組織の形が、システムに写る</a></td>
+<td data-label="手に入るもの">いまの範囲と、広げて見る範囲</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">2 必要が生じたときから考える</td>
+<td data-label="配慮する・調べる・検討すること">手続きの前に、その人に何が起きたか。そのとき、心はどんな状態だったか</td>
+<td data-label="使うやり方と概念"><a href="psyche-asis.html#溶け込み戻って分けて見る">溶け込み、戻って、分けて見る</a>。概念：<a href="state-loop.html#五つの状態">心の状態遷移</a></td>
+<td data-label="手に入るもの">始まりの出来事と、そのときの心の様子</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">3 提供したあとまで見る</td>
+<td data-label="配慮する・調べる・検討すること">手続きが済んだあと、その人の困りごとは終わったか。残った手間は、誰に移ったか</td>
+<td data-label="使うやり方と概念"><a href="decision-guide.html#dg-6">動いたあとを、また受ける</a>。概念：<a href="comprehension-debt.html#払ったのは決める場から遠い人が多い">決める場から遠い人が払う</a></td>
+<td data-label="手に入るもの">終わったあとに残る手間と、払っている人</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">4 ほかの機関や民間のサービスも含める</td>
+<td data-label="配慮する・調べる・検討すること">つながらないのは、言葉が違うからか、意味が違うからか、利害が違うからか</td>
+<td data-label="使うやり方と概念"><a href="project-pattern-adapter.html#ppa-steps">間に対応の表を置く</a>。概念：<a href="knowledge-boundaries.html#カーライルは知識の境目をどう分けたか">知識の三つの境目</a>・<a href="boundary-objects.html#境界物とはどんな物か">境界物</a></td>
+<td data-label="手に入るもの">切れ目ごとの、対応の表と、当たらない所</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">5 行動の全体を、一連の流れとして見る</td>
+<td data-label="配慮する・調べる・検討すること">同じ名前の線（書き写す・待つなど）が、何度も出ていないか。その線の下に、まだ名前の無い仕事が隠れていないか</td>
+<td data-label="使うやり方と概念"><a href="project-pattern-facade.html#5-くり返す--三つをもう一度回す">つなぐ線を、くり返し見直す</a>。概念：<a href="shape-of-debt.html#例から形だけを取り出す">負債の形</a></td>
+<td data-label="手に入るもの">始まりから終わりまでの一枚と、直す切れ目</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 第3条の手引きの進め方と、「ご担当の前と後ろの工程も、一緒に見せてください」の聞こえ方</summary>
+
+<h4 id="手引きが示す進め方-2">手引きが示す進め方</h4>
+<p>DS-120 は、利用者の行動を時間に沿って並べる、ジャーニーマップを勧めています。行動だけでなく、困った・腹が立ったといった気持ちも書き込みます。組織をまたぐ所では、関係する職員と会って話すことを重ね、方向が合ってきてから会議を開く、という順を挙げています。</p>
+<h4 id="同じ一言は段階ごとにどう聞こえそうか-1">同じ一言は、段階ごとにどう聞こえそうか</h4>
+<p>四行めで、ほかの担当の人に声をかける前に見ておく表です。</p>
 <blockquote class="reader-callout">
 <p>ご担当の前と後ろの工程も、一緒に見せてください。</p>
 </blockquote>
@@ -709,22 +802,60 @@
 </table></div>
 </div>
 
-<p>つなぐ相談を持ちかけただけで、これだけ違うことが起きそうです。持ち場を守る人を、協力しない人と見る前に、何を取られると聞こえたのかを尋ねられます。</p>
-<p>切れ目をそのままにすると、手間は消えずに、どこかへ移ります。理解負債の調べでは、害が出るまでが長いものほど、払う人は、<a href="comprehension-debt.html#払ったのは決める場から遠い人が多い">決める場から遠い人</a>になっていました。端まで見る理由の一つは、払っているのに、声の届かない人を見つけることにありそうです。</p>
-<p><strong>はじめの一手</strong>：一人の利用者の一日を、窓口の外まで時間に沿って書きます。切れ目ごとに、線の名前と、その手間を払っている人を書き添えます。</p>
-<p><strong>境目</strong>：ジャーニーマップの描き方は、DS-120 と、2018 年のガイドブックに任せます。</p>
+<h4 id="手引きに任せる所-2">手引きに任せる所</h4>
+<p>ジャーニーマップの描き方は、DS-120 と、2018 年のガイドブックに任せます。</p>
+</details>
+
 <h3 id="第4条-全ての関係者に気を配る">第4条 全ての関係者に気を配る</h3>
-<ul>
-<li><strong>条が求めること</strong>：利用者だけでなく、全ての関係者にどんな影響があるかを調べ、互いに益のある形を目指します。デジタル機器を使えない人も、便益を受けられるようにします。</li>
-<li><strong>手引きが示す進め方</strong>：DS-120 は、マークシートの受付をやめて電子申請に替えたら、マークシートへの自動出力を作っていた事業者の手間が、かえって増えた例を載せています。発言力の強い人の一言に左右されず、調べた結果から決めるようにも書いています。</li>
-<li><strong>一筆でなぞると</strong>：「全ての」→〔包む前に、分ける〕→ 誰にとっての善か →〔分けると、失う人が見える〕→ 何が失われないか →〔会議の前に、一人ずつ聞く〕→ 根回し →〔要求の下に、もう一つの窓を探す〕→ フォレットの図書館 →〔見つからないとき〕→ 抱持 → <strong>得る人と失う人を一枚に書き、残るものから伝える</strong></li>
-</ul>
-<p><a id="sd-4"></a>「全ての」は、包む言葉です。包む言葉を先に置くと、中で何がぶつかっているかが見えにくくなります。</p>
-<p>野中郁次郎の「共通善」を読んだ<a href="nonaka-complement-hs.html#nh-words">ページ</a>は、それは誰にとっての善なのか、という線引きを足しています。pjdhiro は、分けることの要る理由を、こう話しています。</p>
-<blockquote class="reader-callout reader-request">
-<p><strong>pjdhiro の見方：</strong>分離せずに曖昧なままだと、ぎりぎり嘘は言っていない、的なことが起きるのです。</p>
-</blockquote>
-<p>「みなさんに便利になります」は、うそではありません。マークシートの出力を作ってきた事業者には、当てはまらなかっただけです。</p>
+<p><a id="sd-4"></a>「全ての」と言っても、呼ばれていない人は見えません。この表は、外れている人を見つけ、失うものを聞き、解けない所は解けないまま残します。</p>
+<div id="sd-4-table" data-peek data-peek-title="第4条の表"></div>
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>条文のゴール</th>
+<th>配慮する・調べる・検討すること</th>
+<th>使うやり方と概念</th>
+<th>手に入るもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="条文のゴール">1 全ての関係者に目を向ける</td>
+<td data-label="配慮する・調べる・検討すること">「みなさん」と言ったとき、誰が外れているか。まだ誰も触れていない面はどこか</td>
+<td data-label="使うやり方と概念"><a href="blind-men-elephant.html#be-five">どこに触れたのかを聞き合う</a>。概念：<a href="nonaka-complement-hs.html#nh-words">誰にとっての善か</a></td>
+<td data-label="手に入るもの">会議に呼ばれていない人まで入った、関係者の一覧</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">2 どんな影響が出るかを分析する</td>
+<td data-label="配慮する・調べる・検討すること">誰が、何を得て、何を失うか。大勢の前では言えないことは何か</td>
+<td data-label="使うやり方と概念"><a href="nemawashi.html#nw-link">決める前に、一人ずつ聞く</a>・<a href="defense-mechanisms.html#聞き返す聞き方は抵抗を呼びにくい">聞き返す</a>。概念：<a href="protected-holes.html#恐れの種類を一旦どう定義するか">恐れの種類</a></td>
+<td data-label="手に入るもの">関係者ごとの、得るもの・失うもの・残るもの</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">3 互いに益のある形を目指す</td>
+<td data-label="配慮する・調べる・検討すること">ぶつかっている要求の下に、両立する望みは無いか。見つからないとき、誰が黙って引き受けることになるか</td>
+<td data-label="使うやり方と概念"><a href="negotiation.html#ng-details">要求と望みを分ける</a>・<a href="negotiation.html#ng-sayings">二つとも満たす解き方を探す</a>。概念：<a href="holding.html#ho-support">抱持</a></td>
+<td data-label="手に入るもの">両立する案と、「まだ解けていない」と書いた一覧</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">4 デジタル機器を使えない人にも便益を届ける</td>
+<td data-label="配慮する・調べる・検討すること">使えないわけは何か。代わりの人が使うとき、本人の「自分でできる」という感じは残るか</td>
+<td data-label="使うやり方と概念"><a href="loss-first.html">何が失われないかを先に伝える</a>・<a href="project-pattern-facade.html#じかに行く道は閉じない">じかに行く道を閉じない</a>。概念：<a href="anxiety.html#解離のあとの制御と学ぶ不安">学ぶ不安</a></td>
+<td data-label="手に入るもの">画面に触れなくても便益に届く道と、案内の言葉</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 第4条の手引きの進め方と、「みなさんにとって、良い形にします」の聞こえ方</summary>
+
+<h4 id="手引きが示す進め方-3">手引きが示す進め方</h4>
+<p>DS-120 は、マークシートの受付をやめて電子申請に替えたら、マークシートへの自動出力を作っていた事業者の手間が、かえって増えた例を載せています。発言力の強い人の一言に左右されず、調べた結果から決めるようにも書いています。</p>
+<h4 id="同じ一言は段階ごとにどう聞こえそうか-2">同じ一言は、段階ごとにどう聞こえそうか</h4>
+<p>二行めで、話し合いに誘う前に見ておく表です。</p>
 <blockquote class="reader-callout">
 <p>みなさんにとって、良い形にします。</p>
 </blockquote>
@@ -783,26 +914,61 @@
 </table></div>
 </div>
 
-<p>得る人と失う人に分けてみると、失う人への最初の一言が変わります。「<a href="loss-first.html">何が失われないかを先に伝える</a>」は、同じ語に、それぞれが守りたいものを重ねて聞く、と読んでいます。言い直す前に、残るものを先に伝えます。マークシートの例なら、「今の出力は、いつまで使えます」が先に来ます（Claude が作った例です）。</p>
-<p>何を失うかは、大勢の会議では出てきにくいものです。会議の前に一人ずつ訪ねることは、<a href="nemawashi.html#nw-link">根回し</a>と呼ばれてきました。説き伏せて回ることにもなりうるので、自分を確かめる物差しを一つ持ちます。聞いて回ったあとに、案が一度も変わっていないなら、受け止めたのか、説き伏せたのかを見直します。</p>
-<p>それでも要求はぶつかります。フォレットの<a href="negotiation.html#ng-sayings">図書館の例</a>では、一人は窓を開けたく、もう一人は閉めておきたいと思っていました。二人は、誰もいない隣の部屋の窓を開けます。欲しかったのは新しい空気で、避けたかったのは直に当たる風でした。半分だけ開けて分け合うのとは、別の解き方です。</p>
-<p>隣の部屋が、いつもあるとは限りません。見つからないときに「みなさんに良い形」と言ってしまうと、失う人の側だけが、黙って引き受けることになります。<a href="holding.html#ho-support">抱持</a>は、答えの出ないものを、問いのまま持っておくことです。「この方たちの手間は、まだ解けていません」と書いて残すと、次の段で開けられます。</p>
-<p><strong>はじめの一手</strong>：関係者を並べた表に、「失うもの」と「残るもの」の列を足します。空いた欄のある人から訪ねます。</p>
 <p>話し合いに誘う言葉の聞こえ方も、表にしています（<a href="mind-state-words.html#msw-word-negotiation" data-peek-remote>「交渉」の受け取られ方</a>）。</p>
-<p><strong>境目</strong>：関係者の洗い出しと、障害のある人などへの配慮の要件は、DS-120 とアクセシビリティの指針に任せます。</p>
+<h4 id="手引きに任せる所-3">手引きに任せる所</h4>
+<p>関係者の洗い出しと、障害のある人などへの配慮の要件は、DS-120 とアクセシビリティの指針に任せます。</p>
+</details>
+
 <h3 id="第5条-サービスはシンプルにする">第5条 サービスはシンプルにする</h3>
-<ul>
-<li><strong>条が求めること</strong>：初めての人や、IT に詳しくない人でも、込み入った説明書に頼らず、自分の力で最後まで使えるようにします。役所が出す情報も、利用者に求める情報も、本当に要るものに絞ります。</li>
-<li><strong>手引きが示す進め方</strong>：DS-120 は、今ある制度を残したまま新しいやり方を足すと、屋根の上に屋根を重ねる形になりやすい、と書いています。利用者に求める手間が最小か、役所からの情報が多すぎないかを見直します。</li>
-<li><strong>一筆でなぞると</strong>：「本当に要るもの」→〔誰に要るかで、濃さが変わる〕→ コントラスト →〔残すものを決めると、捨てるものが決まる〕→ ベックの路線図 →〔捨てる量は、違和感で分かる〕→ 決めることの円 →〔捨てずに、奥へ置く〕→ 手前の一枚 →〔決めずに並べたものは、あとで返ってくる〕→ 後に回した決定 → <strong>「誰が、何を始めるための入口か」を一行で書いてから、削る</strong></li>
-</ul>
-<p><a id="sd-5"></a>絞ろうとすると、どれも要るように見えてきます。<span class="onomatopoeia">〈うーん〉</span>と手が止まるのは、決める力が足りないからとは限りません。「要る」に、誰にとって、が付いていないと、どれも同じ濃さに見えるからです。</p>
-<p><a href="project-pattern-facade.html#1-コントラストを強める--ノイズを減らし周囲との差を出す">ファサード</a>の一つめの手順は、コントラストを強めることです。はじめに、誰が、何を始めるための入口かを決めて、紙に書きます。それが背景になって、要るものと、脇へよけるものの差が出ます。</p>
-<p>差が出ると、捨てるものも決まります。1931 年にハリー・ベックがまとめた<a href="ldd-input.html#デザインはどこに関わるか">ロンドンの地下鉄の路線図</a>は、駅の位置も距離も、地上のとおりではありません。どこで乗り換えられるかが一目で分かることを残し、地理の正確さを手放しました。地下鉄の会社は、はじめ、急進的すぎるとして退けています。シンプルにすることは、大切にされてきた何かを手放すことでもあるので、社内で抵抗が起きても不思議はありません。</p>
-<p>捨ててよい量を、どう知ればよいでしょうか。<a href="decision-circle.html#dci-turn">決めることを円で見る仮の案</a>では、違和感を、いま決めたら捨てることになる量の知らせと読みます。削ろうとして<span class="onomatopoeia">〈もやっ〉</span>とするなら、見る向きを変えてから、もう一度見ます。申請する人の側から見て要らない欄も、審査する人の側から見ると、問い合わせの電話を減らしているのかもしれません。</p>
-<blockquote class="reader-callout reader-request">
-<p><strong>pjdhiro の見方：</strong>軸を選んで回せるなら回す、回せない時に問いとして抱持するしかない。</p>
-</blockquote>
+<p><a id="sd-5"></a>「必要なもの」は、誰にとってかを決めないと絞れません。この表は、入口を一つ決めてから、手前に置く・奥に置く・やめる、を分けます。</p>
+<div id="sd-5-table" data-peek data-peek-title="第5条の表"></div>
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>条文のゴール</th>
+<th>配慮する・調べる・検討すること</th>
+<th>使うやり方と概念</th>
+<th>手に入るもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="条文のゴール">1 容易に理解できる</td>
+<td data-label="配慮する・調べる・検討すること">誰が、何を始めるための入口か。同じ説明が、人によってどう聞こえるか</td>
+<td data-label="使うやり方と概念"><a href="project-pattern-facade.html#1-コントラストを強める--ノイズを減らし周囲との差を出す">コントラストを強める</a>・<a href="project-pattern-facade.html#ppf-sheet">入口の一枚を書く</a>。概念：<a href="developmental-stages.html#ds-threat">自我の発達段階</a></td>
+<td data-label="手に入るもの">「誰が、何を始めるためか」の一行と、手前に置く言葉</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">2 容易に利用できる</td>
+<td data-label="配慮する・調べる・検討すること">どこで手が止まるか。止まった所に、作る側が決めきれずに残した選択が無いか</td>
+<td data-label="使うやり方と概念"><a href="creation-framework-patterns.html#2-縁を書く--ぶつかっている二つを一文にする">ぶつかっている二つを、一文にする</a>。概念：<a href="shape-of-debt.html#例から形だけを取り出す">負債の形</a></td>
+<td data-label="手に入るもの">手が止まる所と、作る側が先に決めること</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">3 初めての人が、自力で終えられる</td>
+<td data-label="配慮する・調べる・検討すること">間違えたとき、自分のせいだと感じないか。説明なしで、次へ進めるか</td>
+<td data-label="使うやり方と概念"><a href="project-pattern-adapter.html#5-小さく通す--一件だけ試して表を直す">一件だけ試して、直す</a>。概念：<a href="anxiety.html#解離のあとの制御と学ぶ不安">学ぶ不安</a></td>
+<td data-label="手に入るもの">初めての人が迷った所と、直した言葉</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">4 出す情報も求める情報も、必要なものに限る</td>
+<td data-label="配慮する・調べる・検討すること">消すと、誰が、どの場面で困るか。消すことに残る違和感は、何を知らせているか</td>
+<td data-label="使うやり方と概念"><a href="ldd-input.html#デザインはどこに関わるか">残すものを決めて、手放すものを選ぶ</a>・<a href="creation-framework-patterns.html#情報の整理の例--引き継ぎの資料に入口を付ける">中身を残し、手前に入口を付ける</a>。概念：<a href="decision-circle.html#dci-turn">決めることを、円で見る仮の案</a></td>
+<td data-label="手に入るもの">手前に置く・奥に置く・やめる、の三つの一覧</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 第5条の手引きの進め方と、「分かりやすくするため、説明を半分にしました」の聞こえ方</summary>
+
+<h4 id="手引きが示す進め方-4">手引きが示す進め方</h4>
+<p>DS-120 は、今ある制度を残したまま新しいやり方を足すと、屋根の上に屋根を重ねる形になりやすい、と書いています。利用者に求める手間が最小か、役所からの情報が多すぎないかを見直します。</p>
+<h4 id="同じ一言は段階ごとにどう聞こえそうか-3">同じ一言は、段階ごとにどう聞こえそうか</h4>
+<p>一行めで言葉を選んだあと、受け取られ方を確かめる表です。</p>
 <blockquote class="reader-callout">
 <p>分かりやすくするため、説明を半分にしました。</p>
 </blockquote>
@@ -861,21 +1027,60 @@
 </table></div>
 </div>
 
-<p>半分にして助かる人と、消えた半分に頼っていた人が、同じ案内を読みます。両方に応える手の一つは、消さずに奥へ置くことです。<a href="creation-framework-patterns.html#情報の整理の例--引き継ぎの資料に入口を付ける">引き継ぎの資料の例</a>では、五十ほどの資料をそのまま残し、手前に、三つの言葉を並べた一枚を置きます。慣れた人は、今までどおり中をじかに開けます。</p>
-<p>ただし、入口は中身を減らしません。古い手続きと新しい手続きを並べて、「どちらでも選べます」とすると、手前は親切に見えます。<a href="shape-of-debt.html#一つの例から">優れた二人を同じ職に置いた会社の例</a>では、どちらが決めるのかを後に回したことが、やがて部下の迷いと、増える会議になって返ってきました。屋根の上の屋根も、どちらをやめるかを決めなかった跡かもしれません。</p>
-<p><strong>はじめの一手</strong>：「誰が、何を始めるための入口か」を一行で書きます。その一行に照らして、手前に置く・奥に置く・やめる、の三つに分けます。「やめる」が空なら、後に回した決定が無いかを尋ねます。</p>
-<p><strong>境目</strong>：制度や手続きそのものをやめるには、根拠になる法令と、決める権限の話が要ります。DS-120 が求めているのは、その見直しまで含みます。</p>
+<h4 id="手引きに任せる所-4">手引きに任せる所</h4>
+<p>制度や手続きそのものをやめるには、根拠になる法令と、決める権限の話が要ります。DS-120 が求めているのは、その見直しまで含みます。</p>
+</details>
+
 <h3 id="第6条-デジタル技術を徹底的に活用する">第6条 デジタル技術を徹底的に活用する</h3>
-<ul>
-<li><strong>条が求めること</strong>：サービスに一貫してデジタル技術を使い、利用者の便益を高めます。新しい技術も積極的に検討します。情報の安全とプライバシーを守ることも、サービスの価値を高める手段と見ます。</li>
-<li><strong>手引きが示す進め方</strong>：DS-120 は、人手での見回りや目での点検などを、センサーや AI で行えないかを見直すよう勧めています。同じ節の近くで、目的がはっきりしないまま AI を入れれば何とかなる、という進め方では、効果が得にくいとも書いています。</li>
-<li><strong>一筆でなぞると</strong>：「徹底的に」→〔足すだけでは、徹底にならない〕→ 工場の電化 →〔組み替えるなら、人の持ち場を決める〕→ コアと周辺 →〔任せた所で、人の頭が止まる〕→ 認知の降伏 →〔止まるのは、すっきりしたいから〕→ 答えを求める心 →〔使う・使わないの間を探す〕→ 実力に合わせた信頼 → <strong>AI が外れたときに、誰が、どうやって気づくかを先に書く</strong></li>
-</ul>
-<p><a id="sd-6"></a>「徹底的に」は、量の言葉に聞こえます。たくさん入れれば徹底したことになりそうです。</p>
-<p>歴史には、そうならなかった例があります。<a href="production-apparatus.html#工場の電化の四十年">工場の電化</a>が生産性の伸びに表れたのは、最初の発電所から四十年ほどあとでした。その間、長く主流だったのは、蒸気の時代の軸とベルトを残したまま、電動機を足す使い方です。建物も働き方も古い装置に合わせたままでは、新しい装置の力は表に出てこない、と読めます。紙の申請書の並びのまま画面にして、裏で職員が印刷している窓口は、これに似ています（重ねたのは、このページの読みです）。</p>
-<p>組み替えるなら、人の持ち場を決め直すことになります。このサイトを AI と作ったときは、<a href="../ai-collab/ai-comprehension-debt.html#2-コアで返し周辺で借りる">コアを自分で書き、周辺を AI に任せました</a>。一つの事例で、行政の仕事に同じ分け方が合うとは言えません。使えそうなのは、「どこまで AI にさせるか」の前に、「どこは人が分かっていなければならないか」を決める順です。</p>
-<p>任せた所では、人の頭が止まりやすくなります。ショウとネイヴは、道具に任せても自分の推論が働いていることと、答えを確かめずに自分の推論の代わりに受け取ることを分け、後のほうを<a href="cognitive-surrender.html#cs-offload">認知の降伏</a>と呼びました。二人の実験では、AI が誤った答えを返した試行の 73.2% で、参加者がその誤りに従いました。「最後は人が確認します」と書いてあっても、確認する人の推論が止まっていれば、確認は形だけになります。</p>
-<p>止まるのは、怠けているからとは限りません。答えが出ないままでいるのは落ち着かず、人は<a href="../ai-collab/ai-kabeuchi.html#kb-closure">はっきりした答えを早くつかみたくなる</a>ことがあります。<span class="onomatopoeia">〈すっきり〉</span>したことと、解けたことは、似た感じがします。件数に追われている人には、なおさらかもしれません。</p>
+<p><a id="sd-6"></a>技術を入れると、使う人の側にも変化が起きます。この表は、便益を受ける人、失ってよい量、人が持つ手順、守るものを、順に決めます。</p>
+<div id="sd-6-table" data-peek data-peek-title="第6条の表"></div>
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>条文のゴール</th>
+<th>配慮する・調べる・検討すること</th>
+<th>使うやり方と概念</th>
+<th>手に入るもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="条文のゴール">1 技術を使って、便益を高める</td>
+<td data-label="配慮する・調べる・検討すること">その技術で、誰の一日の、どこが変わるか。途中で紙や手作業に戻る所はどこか</td>
+<td data-label="使うやり方と概念"><a href="creation-framework-use.html#cfu-scale">時間と空間のスケールを決める</a>。概念：<a href="value.html#ldd-value">価値は、受け取る人の意識で生まれる</a></td>
+<td data-label="手に入るもの">便益を受ける人と、変わる場面の一文</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">2 新しい技術を検討する</td>
+<td data-label="配慮する・調べる・検討すること">外れたとき、何を失うか。どこまでなら失ってよいか。答えを確かめずに受け取っていないか</td>
+<td data-label="使うやり方と概念"><a href="psyche-effectuation.html#pe-loss">失ってよい量を先に決める</a>。概念：<a href="cognitive-surrender.html#cs-offload">認知の降伏</a>・<a href="trust.html#人と機械の研究では信頼を合わせるものとして書かれた">実力に合わせた信頼</a></td>
+<td data-label="手に入るもの">試す範囲と、当たった例・外れた例の記録</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">3 業務を見直して、デジタルへ移す</td>
+<td data-label="配慮する・調べる・検討すること">今の手順を、そのまま画面に写していないか。人が分かっていなければならない所はどこか</td>
+<td data-label="使うやり方と概念"><a href="situation-analysis.html#今の姿とありたい姿を並べる">今の姿と、ありたい姿を並べる</a>・<a href="letting-design.html#lt-1">任せる所と、自分で持つ所を分ける</a>。概念：<a href="production-apparatus.html#工場の電化の四十年">工場の電化の四十年</a></td>
+<td data-label="手に入るもの">やめる手順・移す手順・人が持つ手順</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">4 安全とプライバシーを、価値の手段として組み込む</td>
+<td data-label="配慮する・調べる・検討すること">守ることで、誰の、何を守るのか。どこで壊れうるか。守っていることは、利用者にどう伝わるか</td>
+<td data-label="使うやり方と概念"><a href="vulnerability-questions.html#vk-questions">壊れ方から全体を見る、六つの問い</a>。概念：<a href="anshin.html#安心は守りをほどくのか固めるのか">安心の二つの向き</a></td>
+<td data-label="手に入るもの">守るものと、専門の人に確かめる問い</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 第6条の手引きの進め方と、「AI が確認しました」の聞こえ方</summary>
+
+<h4 id="手引きが示す進め方-5">手引きが示す進め方</h4>
+<p>DS-120 は、人手での見回りや目での点検などを、センサーや AI で行えないかを見直すよう勧めています。同じ節の近くで、目的がはっきりしないまま AI を入れれば何とかなる、という進め方では、効果が得にくいとも書いています。</p>
+<h4 id="同じ一言は段階ごとにどう聞こえそうか-4">同じ一言は、段階ごとにどう聞こえそうか</h4>
+<p>二行めで、技術の出した答えを人に渡す前に見ておく表です。</p>
 <blockquote class="reader-callout">
 <p>AI が確認しました。問題はありません。</p>
 </blockquote>
@@ -934,18 +1139,60 @@
 </table></div>
 </div>
 
-<p>疑いすぎて使わない人と、頼りすぎて見ない人が、同じ職場にいます。人と機械の研究は、信頼を、多すぎも少なすぎもしないように、<a href="trust.html#人と機械の研究では信頼を合わせるものとして書かれた">相手の実力に合わせていくもの</a>として書いてきました。合わせるには、当たった例だけでなく、外れた例を、使う人が知っている必要があります。</p>
-<p><strong>はじめの一手</strong>：新しい技術を選ぶ前に、「これが外れたとき、誰が、何を見て気づくか」を一行で書きます。書けない所は、人の持ち場に残します。</p>
-<p><strong>境目</strong>：どの技術を選ぶか、情報セキュリティとプライバシーをどう設計するかは、このサイトには書いていません。政府の別の指針や、専門の資料に当たる必要があります。</p>
+<h4 id="手引きに任せる所-5">手引きに任せる所</h4>
+<p>どの技術を選ぶか、情報セキュリティとプライバシーをどう設計するかは、このサイトには書いていません。政府の別の指針や、専門の資料に当たる必要があります。</p>
+</details>
+
 <h3 id="第7条-利用者の日常体験に溶け込む">第7条 利用者の日常体験に溶け込む</h3>
-<ul>
-<li><strong>条が求めること</strong>：ふだんからよく使われている民間のサービスなどと一緒に、行政サービスが届くようにします。</li>
-<li><strong>手引きが示す進め方</strong>：DS-120 は、企業がふだん使う労務や会計のソフトから、そのまま電子申請ができるようにした e-Gov の例を挙げています。</li>
-<li><strong>一筆でなぞると</strong>：「溶け込む」→〔溶け込んだものは、見えなくなる〕→ 杖の先 →〔取り替えると、体の一部を失う〕→「できる」という感じ →〔だから、動かす前に根を出させる〕→ 木の根回し →〔古い道は、しばらく開けておく〕→ じかに行く道 →〔残した道が、足場か、守りかを見る〕→ 安心の二つの向き → <strong>変える日の前に、小さく触れる機会を置く</strong></li>
-</ul>
-<p><a id="sd-7"></a>「溶け込む」は、広めることとは違う言葉です。溶け込んだものは、使っている人の目に入らなくなります。</p>
-<p>ポランニーは、知ることの話の中で、杖の例を挙げています。<a href="inseparable-abilities.html#ia-tacit">杖を使い慣れた人</a>は、手のひらに当たる杖でなく、杖の先が物に触れるのを感じます。道具は、体の側に取り込まれています。e-Gov の例で、会社の人がふだんの会計ソフトから申請するとき、感じているのは役所のシステムでなく、自分の仕事の続きなのかもしれません。</p>
-<p>ここから、変えることのつらさも見えてきます。長く通った窓口や、書き慣れた用紙も、その人には杖になっています。シャインは、学ぶ不安を下げる条件の第一に、新しいことを学んでも、自分が誰であるかや、<a href="anxiety.html#解離のあとの制御と学ぶ不安">できるという感覚</a>を失わずにいられると感じられることを置きました。「簡単です」という説明は、簡単なことができなくなった、と聞こえることがあります。</p>
+<p><a id="sd-7"></a>溶け込むと、慣れたやり方が変わる人がいます。この表は、気持ちの負担まで数え、変える前に小さく試せる機会を作ります。</p>
+<div id="sd-7-table" data-peek data-peek-title="第7条の表"></div>
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>条文のゴール</th>
+<th>配慮する・調べる・検討すること</th>
+<th>使うやり方と概念</th>
+<th>手に入るもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="条文のゴール">1 利用にかかる費用を下げる</td>
+<td data-label="配慮する・調べる・検討すること">お金と時間のほかに、覚え直すことや、できない自分に会うことが、負担になっていないか</td>
+<td data-label="使うやり方と概念"><a href="psyche-asis.html#穴圧耐性">内部要因と外部要因に分ける</a>。概念：<a href="anxiety.html#解離のあとの制御と学ぶ不安">学ぶ不安</a></td>
+<td data-label="手に入るもの">気持ちの負担まで入れた、費用の一覧</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">2 より多くの場面で届ける</td>
+<td data-label="配慮する・調べる・検討すること">その人は、一日のどこで、何をしているときに、この用事を思い出すか</td>
+<td data-label="使うやり方と概念"><a href="creation-framework-use.html#cfu-scale">時間と空間のスケールを決める</a>・<a href="psyche-asis.html#溶け込み戻って分けて見る">溶け込み、戻って、分けて見る</a></td>
+<td data-label="手に入るもの">用事が生まれる場面の一覧</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">3 民間のサービスと融け合わせる</td>
+<td data-label="配慮する・調べる・検討すること">役所の言葉は、相手のサービスの、どの言葉に当たるか。当たらない所はどこか。その食い違いで、誰が困るか</td>
+<td data-label="使うやり方と概念"><a href="project-pattern-adapter.html#ppa-steps">間に対応の表を置く</a>。概念：<a href="boundary-objects.html#境界物とはどんな物か">境界物</a></td>
+<td data-label="手に入るもの">言葉の対応の表と、当たらない所</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">4 ふだん接するものと一緒に提供する</td>
+<td data-label="配慮する・調べる・検討すること">慣れた道具は、その人の一部になっていないか。変える前に、小さく触れる機会はあるか。元の道は、いつまで残るか</td>
+<td data-label="使うやり方と概念"><a href="loss-first.html">何が失われないかを先に伝える</a>・<a href="nemawashi.html#nw-origin">動かす前に、新しい根を出させる</a>・<a href="project-pattern-facade.html#じかに行く道は閉じない">じかに行く道を閉じない</a>。概念：<a href="inseparable-abilities.html#ia-tacit">暗黙知</a></td>
+<td data-label="手に入るもの">前もって試せる機会と、残す道の案内</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 第7条の手引きの進め方と、「いつものアプリから、手続きできるようになります」の聞こえ方</summary>
+
+<h4 id="手引きが示す進め方-6">手引きが示す進め方</h4>
+<p>DS-120 は、企業がふだん使う労務や会計のソフトから、そのまま電子申請ができるようにした e-Gov の例を挙げています。</p>
+<h4 id="同じ一言は段階ごとにどう聞こえそうか-5">同じ一言は、段階ごとにどう聞こえそうか</h4>
+<p>四行めで、変わることを知らせる前に見ておく表です。</p>
 <blockquote class="reader-callout">
 <p>いつものアプリから、手続きできるようになります。</p>
 </blockquote>
@@ -1004,20 +1251,66 @@
 </table></div>
 </div>
 
-<p>木を植え替えるときは、移す数か月から数年前に根の周りを掘り、根もとの近くに<a href="nemawashi.html#nw-origin">新しい細い根</a>を出させておきます。サービスの切り替えでも、当日の説明を厚くするより前に、できることがありそうです。古い窓口で、職員と一緒に一度だけ画面に触れてみる。その一回が、細い根の一本になるかもしれません。</p>
-<p>根が出るまでは、古い道も開けておきます。ファサードの考え方では、手前に入口を作っても、<a href="project-pattern-facade.html#じかに行く道は閉じない">中へじかに行く道は閉じません</a>。迷って古い道へ戻った人は、新しい道のどこが分かりにくいかを教えてくれます。</p>
-<p>道を残すことは、向き合わずに済む守りにもなりえます。<a href="anshin.html#安心は守りをほどくのか固めるのか">安心</a>には、試しに出るための足場と、出ないための囲いの、二つの向きがあります。残した窓口で、新しいやり方に触れる機会があるかどうかが、見分ける手がかりになりそうです。</p>
-<p><strong>はじめの一手</strong>：切り替えの日より前に、慣れた場所で、一度だけ試せる機会を置きます。やめる日を先に告げるのでなく、まだ使える日を先に伝えます。</p>
-<p><strong>境目</strong>：どの接点を選ぶか、外部のサービスとどうつなぐか、利用のデータをどう読むかは、このサイトでは足りません。ここでなぞったのは、溶け込む側の人に起きることだけです。</p>
+<h4 id="手引きに任せる所-6">手引きに任せる所</h4>
+<p>どの接点を選ぶか、外部のサービスとどうつなぐか、利用のデータをどう読むかは、このサイトでは足りません。この表が扱うのは、溶け込まれる側の人に起きることだけです。</p>
+</details>
+
 <h3 id="第8条-自分で作りすぎない">第8条 自分で作りすぎない</h3>
-<ul>
-<li><strong>条が求めること</strong>：一から自分で作らず、今あるシステムや民間のサービスを使うことを考えます。役所が作る必要があるのかも問い直します。過剰な機能や独自の技術を避け、ほかと分け合えるものにします。</li>
-<li><strong>手引きが示す進め方</strong>：DS-120 は、この条のすぐあとに「外部に丸投げしない」という項を置いています。作業を委託しても、方針を立て、進みを管理し、始まったあとも改善を続けるのは、プロジェクトを進める組織自身だ、という内容です。</li>
-<li><strong>一筆でなぞると</strong>：「自分で」→〔棚を先に見る〕→ 料理人の二つの組み方 →〔棚の物は、自分の課題に合うか〕→ 同じ象か、似た形か →〔借りる所と持つ所を分ける〕→ 任せる前の三つの言葉 →〔中身を持たなくても、道筋は持つ〕→ 誰が知っているか →〔手放しても、責任は移らない〕→ 作りきらない → <strong>渡す三つと、手元に残す一つを書く</strong></li>
-</ul>
-<p><a id="sd-8"></a>この条は、我慢の話に聞こえることがあります。本当は作りたいけれど、ある物で済ませる、という読み方です。</p>
-<p>サラスバシーの<a href="effectuation.html#ef-2001">料理人の例</a>は、別の読み方を見せます。一人の料理人は、献立を決めてから材料を買いに行きます。もう一人は、台所の棚を見て、できそうな献立を思い描きます。二人目は、手を抜いているのではなく、棚から献立を思いつく力を使っています。「作るか、使うか」を決める前に、棚に何があるかを見に行くと、作ろうとしていた物のほうが変わることがあります。</p>
-<p>棚の物が、自分の課題に合うとは限りません。よその自治体でうまくいった仕組みは、同じ課題を解いた物でしょうか。形が似ているだけの、別の課題を解いた物でしょうか。「<a href="structural-similarity.html#ss-vs-elephant">構造類似とは</a>」の見分ける問いは、これらは同じものの話をしているのか、です。別のものなら、似ている所より先に、違う所を確かめます。</p>
+<p><a id="sd-8"></a>作らないと決めても、作りたい気持ちと、任せたあとの責任は残ります。この表は、あるものを見る所から、渡すものを言葉にする所まで進みます。</p>
+<div id="sd-8-table" data-peek data-peek-title="第8条の表"></div>
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>条文のゴール</th>
+<th>配慮する・調べる・検討すること</th>
+<th>使うやり方と概念</th>
+<th>手に入るもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="条文のゴール">1 今あるものを使う</td>
+<td data-label="配慮する・調べる・検討すること">手元と周りに、何があるか。よその仕組みは、どんな状況の中でうまくいったか。自分の課題と、どこが違うか</td>
+<td data-label="使うやり方と概念"><a href="effectuation.html#ef-2001">手元にあるものから始める</a>・<a href="ldd-input.html#ldd-use">やり方が生まれた場を確かめる</a>。概念：<a href="structural-similarity.html#ss-vs-elephant">構造類似</a></td>
+<td data-label="手に入るもの">使えそうなものと、合わない所の一覧</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">2 自分で作る必要があるかを問う</td>
+<td data-label="配慮する・調べる・検討すること">実現したい状態は何か。作りたい気持ちは、誰の望みから来ているか</td>
+<td data-label="使うやり方と概念"><a href="psyche-asis.html#pa-zero">止観で、見る側を初期化する</a>。概念：<a href="kousou.html">構想</a>・<a href="survival-trust-signals.html#as-entangled">追っていたつもりのもの</a></td>
+<td data-label="手に入るもの">「作る・使う・作らない」と、そのわけ</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">3 民間のサービスに任せる</td>
+<td data-label="配慮する・調べる・検討すること">何のためか、どこまで変えてよいか、どこから相談か。中身が分からなくなったら、誰に聞くか</td>
+<td data-label="使うやり方と概念"><a href="letting-design.html#lt-1">任せる所と、自分で持つ所を分ける</a>・<a href="letting-design.html#lt-2">狙いと範囲を渡す</a>。概念：<a href="knowledge-trust.html#kt-shadow">誰が何を知っているか</a></td>
+<td data-label="手に入るもの">渡すものの紙と、手元に残す道筋</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">4 過剰な機能を避ける</td>
+<td data-label="配慮する・調べる・検討すること">その機能は、誰の、どんなおそれから足したくなったか。作らずに残すと、使う人が自分で足せるか</td>
+<td data-label="使うやり方と概念"><a href="project-pattern-facade.html#1-コントラストを強める--ノイズを減らし周囲との差を出す">コントラストを強める</a>。概念：<a href="protected-holes.html#恐れの種類を一旦どう定義するか">恐れの種類</a>・<a href="metadesign.html#md-ser">作りきらずに育てる</a></td>
+<td data-label="手に入るもの">足さない機能と、あとから足せる余地</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">5 ほかと共有できるものにする</td>
+<td data-label="配慮する・調べる・検討すること">ほかの組織は、説明なしで使えるか。何をそろえれば、残りを自由に変えられるか</td>
+<td data-label="使うやり方と概念"><a href="project-pattern-adapter.html#5-小さく通す--一件だけ試して表を直す">一件だけ試して、直す</a>。概念：<a href="ldd-input.html#ldd-design-field">デザインルール</a></td>
+<td data-label="手に入るもの">そろえる決まりと、変えてよい所</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 第8条の手引きの進め方と、「新しく作らず、今ある仕組みを使ってください」の聞こえ方</summary>
+
+<h4 id="手引きが示す進め方-7">手引きが示す進め方</h4>
+<p>DS-120 は、この条のすぐあとに「外部に丸投げしない」という項を置いています。作業を委託しても、方針を立て、進みを管理し、始まったあとも改善を続けるのは、プロジェクトを進める組織自身だ、という内容です。</p>
+<h4 id="同じ一言は段階ごとにどう聞こえそうか-6">同じ一言は、段階ごとにどう聞こえそうか</h4>
+<p>二行めで、作らないと決めたことを伝える前に見ておく表です。</p>
 <blockquote class="reader-callout">
 <p>新しく作らず、今ある仕組みを使ってください。</p>
 </blockquote>
@@ -1076,21 +1369,61 @@
 </table></div>
 </div>
 
-<p>腕のある人が作りたがるのは、わがままだけではなさそうです。腕を使えることが、その人の支えになっているのかもしれません。その腕は、借りる物の選び方や、つなぎ目の設計に向けられます。</p>
-<p>借りると決めたら、<a href="letting-design.html#lt-2">渡すものを言葉にします</a>。何のためにするのか、どこまで変えてよいのか、どこからは相談してほしいのか、の三つです。丸投げとの境は、渡した作業の量よりも、この三つを自分の言葉で書けたかどうかに表れそうです。</p>
-<p>作業を渡すと、中身の知識も外へ出ていきます。全部を手元に持つことはできません。ウェグナーは、相手を知識の置き場として知っていれば、中身を持たなくても届くこと、<a href="knowledge-trust.html#kt-shadow">誰が何を受け持つかの道筋</a>が決まっていないと情報が落ちうることを書いています。手元に残すのは、中身の全部でなく、「これは、あの人に聞けば分かる」という道筋です。担当者が替わって道筋が切れたとき、任せていたものは、丸投げに変わります。</p>
-<p>最後に、手放さないものが一つ残ります。使う人が作り変えられるようにすることは、<a href="metadesign.html#メタデザインの陰に隠れる細かな事柄">よいデザインの責任を使う人に渡すこと</a>ではない、とフィッシャーとジャカルディは書いています。委託でも、同じことが言えそうです。</p>
-<p><strong>はじめの一手</strong>：仕様書の前に、一枚の紙に四行を書きます。何のためか。どこまで変えてよいか。どこから相談か。分からなくなったら誰に聞くか。</p>
 <p>「任せます」の一言の聞こえ方も、表にしています（<a href="mind-state-words.html#msw-word-letting-design" data-peek-remote>「任せる」の受け取られ方</a>）。返ってきたものの受け方は、「<a href="letting-design.html#lt-5">デザインさせる方法</a>」が続きになります。</p>
-<p><strong>境目</strong>：契約・調達・検収の決まりは、DS-100 と DS-120 の調達の章に任せます。</p>
+<h4 id="手引きに任せる所-7">手引きに任せる所</h4>
+<p>契約・調達・検収の決まりは、DS-100 と DS-120 の調達の章に任せます。</p>
+</details>
+
 <h3 id="第9条-オープンにサービスを作る">第9条 オープンにサービスを作る</h3>
-<ul>
-<li><strong>条が求めること</strong>：設計のときに、利用者や関係者を巻き込み、意見を取り入れます。検討の経緯、決めた理由、始まったあとの状況を、できるだけ公開します。</li>
-<li><strong>手引きが示す進め方</strong>：DS-120 は、案の段階で公開して意見を募ること、立場の違う人を集めたワークショップを開くことを挙げています。前もって基礎の情報を見せておくと、意見を整理しやすいとも書いています。</li>
-<li><strong>一筆でなぞると</strong>：「オープン」→〔開けたと言っても、開かない〕→ 宣言と、試せる場 →〔声が出ると、食い違う〕→ 触れた所を聞く →〔そろわないまま、進める〕→ 同じ物を囲む →〔割れるのは、線が一本のとき〕→ 分断線 →〔最後に、誰が決めるか〕→ 決め方を先に決める → <strong>意見を募る紙に、決め方と、まだ迷っている所を書く</strong></li>
-</ul>
-<p><a id="sd-9"></a>「オープン」には、戸を開けておけば人が入ってくる、という絵が付いてきます。意見を募って、一件も来ないことがあります。</p>
-<p>「<a href="psychological-safety.html#何でも言ってくださいと宣言すれば作れるという受け取り方">何でも言ってください</a>」という宣言だけでは、言える場になりにくいようです。シャインが挙げた手立ては、集団で取り組むこと、誤りが恐れられずに受け入れられる練習の場、手に負える大きさに分けること、そばでの助けなどでした。どれも、実際に試せる形をしています。公開の募集なら、完成に近い案を見せて「ご意見を」と尋ねるより、迷っている二つの案を見せて「どちらが困りますか」と尋ねるほうが、手を出しやすいかもしれません（Claude が作った例です）。</p>
+<p><a id="sd-9"></a>開けておくだけでは、人は来ないかもしれません。この表は、言いにくさを減らし、食い違いを並べ、決め方と悪い知らせの出し方まで決めます。</p>
+<div id="sd-9-table" data-peek data-peek-title="第9条の表"></div>
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>条文のゴール</th>
+<th>配慮する・調べる・検討すること</th>
+<th>使うやり方と概念</th>
+<th>手に入るもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="条文のゴール">1 利用者や関係者を巻き込む</td>
+<td data-label="配慮する・調べる・検討すること">来ていないのは誰か。来た人は、何を言うと困ると感じるか。手を出せる大きさの問いになっているか</td>
+<td data-label="使うやり方と概念"><a href="method-stages.html#不安への手当て">不安への手当てを、進め方に入れる</a>・<a href="nemawashi.html#nw-link">決める前に、一人ずつ聞く</a>。概念：<a href="psychological-safety.html#何でも言ってくださいと宣言すれば作れるという受け取り方">心理的安全性</a></td>
+<td data-label="手に入るもの">声をかける人の一覧と、答えやすい問い</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">2 意見を取り入れる</td>
+<td data-label="配慮する・調べる・検討すること">食い違いは、触れた所の違いから来ていないか。対立の線が、一本だけになっていないか。最後に、誰が決めるか</td>
+<td data-label="使うやり方と概念"><a href="blind-men-elephant.html#be-five">どこに触れたのかを聞き合う</a>・<a href="method-stages.html#決め方">決め方を先に決める</a>。概念：<a href="boundary-objects.html#合意が無くても協働は成り立つ">境界物</a>・<a href="three-and-seven.html#膠着の相手は人数ではなく分断線">分断線</a></td>
+<td data-label="手に入るもの">意見と、触れた場面を並べた表と、決め方</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">3 経緯と、決めた理由を公開する</td>
+<td data-label="配慮する・調べる・検討すること">選ばなかった案は何か。決めたあとも、残っている違和感は何か</td>
+<td data-label="使うやり方と概念"><a href="decision-guide.html#dg-4">残る違和感を見てから、決める</a>。概念：<a href="holding.html#ho-support">抱持</a></td>
+<td data-label="手に入るもの">選んだ案・選ばなかった案・まだ迷っている所の記録</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">4 始まったあとの状況を公開する</td>
+<td data-label="配慮する・調べる・検討すること">悪い数字を出すと、誰が責められると感じるか。その数字を追ううちに、見えなくなるものは何か</td>
+<td data-label="使うやり方と概念"><a href="method-design.html#進み具合を何で測るか">進み具合を、何で測るかを決める</a>。概念：<a href="forgiveness-salvation.html#罪悪感は謝罪へ向かい恥は避ける反応を生む">恥と罪悪感</a>・<a href="good-self-destruction.html#gs-target">測る数を追いすぎる危うさ</a></td>
+<td data-label="手に入るもの">公開する数字と、その数字では見えないこと</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 第9条の手引きの進め方と、「検討の途中を公開します」の聞こえ方</summary>
+
+<h4 id="手引きが示す進め方-8">手引きが示す進め方</h4>
+<p>DS-120 は、案の段階で公開して意見を募ること、立場の違う人を集めたワークショップを開くことを挙げています。前もって基礎の情報を見せておくと、意見を整理しやすいとも書いています。</p>
+<h4 id="同じ一言は段階ごとにどう聞こえそうか-7">同じ一言は、段階ごとにどう聞こえそうか</h4>
+<p>一行めで、意見を募る言葉を出す前に見ておく表です。</p>
 <blockquote class="reader-callout">
 <p>検討の途中を公開します。ご意見をお寄せください。</p>
 </blockquote>
@@ -1149,21 +1482,61 @@
 </table></div>
 </div>
 
-<p>声が出ると、食い違います。そこで「どれが正しいか」と進むと、争いになります。<a href="blind-men-elephant.html#be-five">群盲象を評す</a>の話を先へ進める手は、どこに触れたのかを聞き合うことです。「反対です」には、「どの場面で困りましたか」と返します。答えの違いが、触れた所の違いとして並び始めます。</p>
-<p>並べても、一つにまとまらないことはあります。<a href="boundary-objects.html#合意が無くても協働は成り立つ">博物館の協働</a>を調べたスターとグリーズマーは、合意は、協働にも、仕事をやり遂げることにも、欠かせないものではない、としました。立場の違う人が一緒に作った記録や地図には、決着のつかない争いの跡も残ります。経緯の公開も、きれいにまとめた議事録より、意見の割れた所が分かるもののほうが、次の人の役に立つかもしれません。</p>
-<p>それでも二つに割れて動かなくなるときは、人数より、線の引かれ方を見ます。「<a href="three-and-seven.html#膠着の相手は人数ではなく分断線">なぜ 3 と 7 だけが特別なのか</a>」は、対立の線が一本だけくっきり通ると二つの陣営に割れ、線が何本も交わっていると割れにくい、と書いています。「賛成と反対」で席を分けず、「子育て中の人」「窓口の人」「夜しか来られない人」のように、別の線を足して組みます。</p>
-<p>どの声も等しく大切にすると、誰も決めなくなることがあります。段階から<a href="method-stages.html#決め方">進め方の部品</a>を組むページは、期限・最後に誰が決めるか・合意できないときの手順を、中身を話す前に決めておく案を挙げています。あとから「初めから決まっていた」と言われるのを防ぐのも、結論より先に公開された決め方です。</p>
-<p><strong>はじめの一手</strong>：意見を募る紙に、三つを書きます。いま迷っていること。いつ、誰が、何を見て決めるか。もう変えられないこと。</p>
 <p>会議という言葉の聞こえ方も、表にしています（<a href="mind-state-words.html#msw-word-meeting" data-peek-remote>「会議」の受け取られ方</a>）。</p>
-<p><strong>境目</strong>：意見の公募の手続きと、公開してよい情報の判断は、法令と政府の指針に任せます。</p>
+<h4 id="手引きに任せる所-8">手引きに任せる所</h4>
+<p>意見の公募の手続きと、公開してよい情報の判断は、法令と政府の指針に任せます。</p>
+</details>
+
 <h3 id="第10条-何度も繰り返す">第10条 何度も繰り返す</h3>
-<ul>
-<li><strong>条が求めること</strong>：試しに提供し、利用者や関係者の意見を受けて見直すことを、何度も繰り返します。始まったあとも、改善を続けます。</li>
-<li><strong>手引きが示す進め方</strong>：DS-120 は、はじめから百点を狙わず「60点を目指す」ことを目安に挙げています。残った所をまた六割直す、を重ねていく考え方です。行政は間違えない、という「無謬性」の前提に立つと、直すことが過去の誤りを認めることになり、直せなくなる、とも書いています。</li>
-<li><strong>一筆でなぞると</strong>：「繰り返す」→〔直すと、誤りを認めることになる〕→ 恥と罪悪感 →〔行いの側へ置くと、歩みになる〕→ 分かれ道へ戻る →〔戻る時を、先に約束する〕→ 引き金 →〔全部分かる前でも、始められる〕→ 脚気と高木 →〔同じずれが続いたら、直し方を疑う〕→ 方法を見直す手がかり → <strong>出す日に、見直す条件を一緒に公表する</strong></li>
-</ul>
-<p><a id="sd-10"></a>繰り返せばよいことは、たいていの人が知っています。それでも手が止まるのは、二回目の一歩が、一回目の否定に見えるからです。</p>
-<p>ホールとフィンチャムは、<a href="forgiveness-salvation.html#罪悪感は謝罪へ向かい恥は避ける反応を生む">罪悪感と恥</a>を分けました。罪悪感は自分の行いに焦点があり、償いへ向かわせます。恥は自分そのものに焦点があり、避ける反応を生むことが多い、とされます。「前の様式のこの欄が合わなかった」は、行いの話です。「行政が間違えた」は、自分そのものの話になります。同じ直しでも、どちらで言うかによって、動けたり、固まったりしそうです（組織に当てたのは、このページの読みです）。</p>
+<p><a id="sd-10"></a>二回目の一歩は、一回目の否定に見えることがあります。この表は、見直す条件を先に決め、意見を行いの話として受け取り、直し方そのものも疑います。</p>
+<div id="sd-10-table" data-peek data-peek-title="第10条の表"></div>
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>条文のゴール</th>
+<th>配慮する・調べる・検討すること</th>
+<th>使うやり方と概念</th>
+<th>手に入るもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="条文のゴール">1 試しにやってみる</td>
+<td data-label="配慮する・調べる・検討すること">どこまでなら、外れてもよいか。試してはいけない所はどこか</td>
+<td data-label="使うやり方と概念"><a href="psyche-effectuation.html#pe-loss">失ってよい量を先に決める</a>・<a href="decision-stopping.html#動的適応政策経路では">見直しの引き金を先に決める</a></td>
+<td data-label="手に入るもの">試す範囲と、見直す条件</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">2 意見を受けて見直す</td>
+<td data-label="配慮する・調べる・検討すること">厳しい意見を聞いたとき、自分に何が湧くか。意見は、行いに向いているか、人に向いて聞こえているか</td>
+<td data-label="使うやり方と概念"><a href="emotional-processing-mine.html#epm-steps">気づいて、分けて、受け容れる</a>・<a href="defense-mechanisms.html#聞き返す聞き方は抵抗を呼びにくい">聞き返す</a>。概念：<a href="forgiveness-salvation.html#罪悪感は謝罪へ向かい恥は避ける反応を生む">恥と罪悪感</a></td>
+<td data-label="手に入るもの">行いの言葉に直した、見直しの一覧</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">3 何度も繰り返して、品質を高める</td>
+<td data-label="配慮する・調べる・検討すること">同じずれが、直してもまた出ていないか。前の直しは、書き残してあるか</td>
+<td data-label="使うやり方と概念"><a href="asis-tobe-loops.html#atl-when">方法を見直す手がかり</a>・<a href="no-road-ahead.html#nr-fail">分かれ道へ戻る</a></td>
+<td data-label="手に入るもの">直した記録と、方法のほうを疑う所</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">4 始まったあとも改善を続ける</td>
+<td data-label="配慮する・調べる・検討すること">誰が、いつ、何を見るか。慣れてしまって、気づかなくなったことは何か</td>
+<td data-label="使うやり方と概念"><a href="design-flow.html">流れの輪を、もう一度回す</a>。概念：<a href="good-self-destruction.html#gs-keep">今の良さを守り続ける危うさ</a></td>
+<td data-label="手に入るもの">見直す日と、見る人と、見るもの</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 第10条の手引きの進め方と、「前回の形を見直します」の聞こえ方</summary>
+
+<h4 id="手引きが示す進め方-9">手引きが示す進め方</h4>
+<p>DS-120 は、はじめから百点を狙わず「60点を目指す」ことを目安に挙げています。残った所をまた六割直す、を重ねていく考え方です。行政は間違えない、という「無謬性」の前提に立つと、直すことが過去の誤りを認めることになり、直せなくなる、とも書いています。</p>
+<h4 id="同じ一言は段階ごとにどう聞こえそうか-8">同じ一言は、段階ごとにどう聞こえそうか</h4>
+<p>二行めで、見直すことを知らせる前に見ておく表です。</p>
 <blockquote class="reader-callout">
 <p>前回の形を見直します。</p>
 </blockquote>
@@ -1222,20 +1595,60 @@
 </table></div>
 </div>
 
-<p>行いの側に置くと、戻ることの意味が変わります。「<a href="no-road-ahead.html#nr-fail">時間の向き - 僕の前に道はない</a>」は、外れて分かれ道へ戻る人を描いています。位置は前と同じでも、経験だけが増えています。失敗は、位置を失わずに経験を足す一歩、と読めるかもしれません。60 点で出すことは、残りの 40 点を落としたことにはならず、どこが 40 点なのかを知りに行くことになります。</p>
-<p>戻る時を、うまくいかなくなってから決めようとすると、もう言い出しにくくなっています。水管理の計画では、次の策を始める条件を<a href="decision-stopping.html#動的適応政策経路では">引き金</a>と呼び、動く前に決めておきます。「問い合わせが月に何件を超えたら、この欄を見直す」と出す日に書いておけば、見直しは、誤りの告白よりも、約束を果たすことに近づきます。</p>
-<p>全部が分かるまで出せない、という声もあがります。海軍の高木兼寛は、脚気の原因をたんぱく質の不足と考えていて、ビタミン B1 のことは<a href="comprehension-debt.html#全部を理解する前でも害は減らせた">まだ知りませんでした</a>。それでも、比べて確かめることで、害を減らせました。足りないまま始めてよいのは、比べて確かめる用意があるときだ、とも読めます。</p>
-<p>繰り返しているのに良くならないことも、あります。同じずれが、直してもまた出るなら、見る所は、直し方でなく<a href="asis-tobe-loops.html#atl-when">方法のほう</a>です。画面の文言を三回直しても同じ問い合わせが来るなら、直す所は、文言の外にあるのかもしれません。</p>
-<p><strong>はじめの一手</strong>：出す日の知らせに、見直す条件と日を添えます。直した記録は、人の名でなく、起きたことで書きます。</p>
-<p><strong>境目</strong>：改善の指標の立て方と、運営中の見守りは、DS-120 の運営の章に任せます。人の安全や権利に関わる所を、60 点で出してよいかは、別に判断が要ります。</p>
+<h4 id="手引きに任せる所-9">手引きに任せる所</h4>
+<p>改善の指標の立て方と、運営中の見守りは、DS-120 の運営の章に任せます。人の安全や権利に関わる所を、60 点で出してよいかは、別に判断が要ります。</p>
+</details>
+
 <h3 id="第11条-一遍にやらず一貫してやる">第11条 一遍にやらず、一貫してやる</h3>
-<ul>
-<li><strong>条が求めること</strong>：難しいプロジェクトほど、一度に全部をやろうとしません。はじめにビジョンを明らかにし、優先順位と実現できるかを考えて、段階に分けて進めます。成功も失敗も軌道修正も積み重ね、一貫して取り組みます。</li>
-<li><strong>手引きが示す進め方</strong>：DS-120 は、企画の途中で見えなかった課題が明らかになれば、目標や方針も見直すよう書いています。担当者が替わるときは、決まったことだけでなく、経緯と、なぜこのプロジェクトを進めるのかという「熱い想い」も引き継ぐよう勧めています。</li>
-<li><strong>一筆でなぞると</strong>：「一貫」→〔貫くものと、変えるものを分ける〕→ ストックデール →〔貫くものを、短い決まりにする〕→ デザインルール →〔変えるほうにも、約束を付ける〕→ 作り直しの約束 →〔計画に写すと、但し書きが落ちる〕→ 計画と、落ちるもの →〔落ちたものは、人が持っている〕→ そばで働く → <strong>「変えないこと」を三行にし、引き継ぎに、一緒に働く日を入れる</strong></li>
-</ul>
-<p><a id="sd-11"></a>目標も方針も見直してよく、それでいて一貫していなさい、とこの条は言っています。逆を向いた二つが、一つの文に入っています。</p>
-<p>捕虜になった海軍のストックデールは、収容所を生き延びられなかったのは誰かと聞かれて、楽観していた人たちだと答えました。クリスマスまでには出られると期待し、外れるたびに、次の日付へ期待をかけ直した人たちです。自身は、最後には出られるという信念を手放さず、<a href="trust.html#ldd-expect">今の厳しい現実を直視し続けた</a>、と言います。貫いたのは行き着く先への信念で、手放したのは日付でした。同じページで pjdhiro は、期待は裏切られてからがキックオフだと思う、と話しています。第一段階が予定どおりにいかなかった日が、一貫しているかを試される日なのかもしれません。</p>
+<p><a id="sd-11"></a>分けて進めることと、貫くことは、逆を向いて見えます。この表は、変えないことと、変えてよいことを分け、担当が替わっても渡せる形にします。</p>
+<div id="sd-11-table" data-peek data-peek-title="第11条の表"></div>
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>条文のゴール</th>
+<th>配慮する・調べる・検討すること</th>
+<th>使うやり方と概念</th>
+<th>手に入るもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="条文のゴール">1 ビジョンを明確にする</td>
+<td data-label="配慮する・調べる・検討すること">何に引かれて、始めようとしているか。ビジョンの言葉は、人によってどう聞こえるか</td>
+<td data-label="使うやり方と概念"><a href="project-pattern-facade.html#6-持ち上げる--しっくりくるものを上に置く">しっくりくるものを、上に置く</a>。概念：<a href="kousou.html">構想</a>・<a href="lack.html#ldd-kesson">欠け</a></td>
+<td data-label="手に入るもの">ビジョンの一文と、それが要るわけ</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">2 優先順位を考えて、段階に分ける</td>
+<td data-label="配慮する・調べる・検討すること">何を先に得て、何を後に回すか。後に回した分は、誰が払うか</td>
+<td data-label="使うやり方と概念"><a href="method-stages.html#区切りの長さ">区切りの長さを決める</a>・<a href="method-stages.html#計画の置き方">計画の置き方を決める</a>。概念：<a href="shape-of-debt.html#例から形だけを取り出す">負債の形</a></td>
+<td data-label="手に入るもの">段階の区切りと、後に回したものの一覧</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">3 軌道修正を積み重ねる</td>
+<td data-label="配慮する・調べる・検討すること">予定が外れたとき、期待と信頼のどちらが崩れたか。どの分かれ道まで戻るか</td>
+<td data-label="使うやり方と概念"><a href="no-road-ahead.html#nr-fail">分かれ道へ戻る</a>・<a href="decision-stopping.html#動的適応政策経路では">見直しの引き金を先に決める</a>。概念：<a href="trust.html#ldd-expect">期待と信頼の違い</a></td>
+<td data-label="手に入るもの">変えた日と、変えた理由の記録</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">4 一貫して取り組む</td>
+<td data-label="配慮する・調べる・検討すること">担当が替わっても変えないことは何か。書いた計画から、こぼれ落ちたものは何か</td>
+<td data-label="使うやり方と概念"><a href="letting-design.html#lt-4">見直す手がかりまで渡す</a>。概念：<a href="ldd-input.html#ldd-design-field">デザインルール</a>・<a href="comprehension-debt-term.html#cdt-naur">人に結びついた理論</a></td>
+<td data-label="手に入るもの">変えない決まりと、一緒に働く引き継ぎの日</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 第11条の手引きの進め方と、「今年度は、第一段階としてここまで行います」の聞こえ方</summary>
+
+<h4 id="手引きが示す進め方-10">手引きが示す進め方</h4>
+<p>DS-120 は、企画の途中で見えなかった課題が明らかになれば、目標や方針も見直すよう書いています。担当者が替わるときは、決まったことだけでなく、経緯と、なぜこのプロジェクトを進めるのかという「熱い想い」も引き継ぐよう勧めています。</p>
+<h4 id="同じ一言は段階ごとにどう聞こえそうか-9">同じ一言は、段階ごとにどう聞こえそうか</h4>
+<p>二行めで、第一段階の範囲を知らせる前に見ておく表です。</p>
 <blockquote class="reader-callout">
 <p>今年度は、第一段階としてここまで行います。</p>
 </blockquote>
@@ -1294,31 +1707,61 @@
 </table></div>
 </div>
 
-<p>「ここまで」が、約束に聞こえる人も、言い訳に聞こえる人もいそうです。何を貫くのかを、別に言っておく必要があります。</p>
-<p>貫くものは、少ないほうが持ち運べます。コンピューターの設計で言う<a href="ldd-input.html#ldd-design-field">デザインルール</a>は、前もって決めた一組の決まりです。それに従っている限り、ほかの部分から見えなくてよい所は、自由に変えられます。「同じことを二度書かせない」が決まりなら、画面も業者も段階の順番も、変えてかまいません。変えてよい所を広げているのは、変えない三行のほうです。</p>
-<p>変えるほうにも、約束が要ります。「<a href="what-is-project-design.html#pjd-definition">プロジェクトデザインとは</a>」は、進み具合を何で確かめ、外れたときに誰がどう決め直すかも、デザインの対象に入れています。ページの定義にも、いつまでの版で、いつ書き換えたかの表が付いています。黙って変えると、ぶれたように見えます。変えた日と理由が残っていれば、変えたことも、一続きの中に入ります。</p>
-<p>それでも、落ちるものがあります。ミンツバーグは、戦略を細かな計画に写すとき、<a href="mintzberg-schools.html#プランニング">ニュアンスや但し書き</a>が失われやすい、と書いています。「熱い想い」が引き継ぎで冷めるのは、受け取る人の熱意が足りないからとは限りません。写した紙に、初めから載っていなかったのかもしれません。</p>
-<p>ナウアは、プログラムを書くことを、理論を作ることとして見ました。<a href="comprehension-debt-term.html#cdt-naur">理論</a>は文書を超えていて、人に結びついています。想いも、これに近いものだとすると、渡し方は、資料を厚くすることのほかにもあります。前の人と次の人が、同じ相談を一緒に受ける日を何日か重ねることです（ここは、このページの読みです）。</p>
-<p><strong>はじめの一手</strong>：「担当が替わっても変えないこと」を三行で書きます。一つずつに、なぜそう決めたかの出来事を添えます。引き継ぎの日程に、二人で利用者に会う日を入れます。</p>
 <p>ビジョンも計画も、聞く人によって違うものになりそうです（<a href="mind-state-words.html#msw-word-kousou" data-peek-remote>「構想」の受け取られ方</a>、<a href="mind-state-words.html#msw-word-susumekata-plan" data-peek-remote>「計画」の受け取られ方</a>）。</p>
-<p><strong>境目</strong>：予算と年度の区切り、段階ごとの計画書の書き方は、DS-100 と DS-120 に任せます。</p>
+<h4 id="手引きに任せる所-10">手引きに任せる所</h4>
+<p>予算と年度の区切り、段階ごとの計画書の書き方は、DS-100 と DS-120 に任せます。</p>
+</details>
+
 <h3 id="第12条-情報システムではなくサービスを作る">第12条 情報システムではなくサービスを作る</h3>
-<ul>
-<li><strong>条が求めること</strong>：利用者が得る便益を第一に考え、手段であるシステム化にこだわりません。要るなら人手のサービスも組み合わせます。</li>
-<li><strong>手引きが示す進め方</strong>：DS-120 は、「システムを作ることが目的化する」状態を挙げています。企画がまとまりかけたら、一度クールダウンして見直すことも勧めています。企画を作る人は、思い入れが強くなり、力みの入った案になりやすいためです。</li>
-<li><strong>一筆でなぞると</strong>：「ではなく」→〔二つは、一続きでもある〕→ 渦と海 →〔便益は、海の側で湧く〕→ 受け取る人の意識 →〔それなのに、作るほうへ引かれる〕→ 追っていたつもりのもの →〔引く力は、消さずに使う〕→ 北極星と現実 →〔力みを、指させるようにする〕→ 私欲と心の曇り → <strong>完成の日に、使う人の一日がどう変わったかを見に行く</strong></li>
-</ul>
-<p><a id="sd-12"></a>この条は「ではなく」で、二つを分けています。分けたので、取り違えに気づけます。分けたままにすると、システムを作る人は、サービスに関わらない人のように見えてきます。</p>
-<p>pjdhiro は、<a href="ldd-creation.html#ldd-vortex">渦と海</a>のたとえで、見えるものと、それを生むものの関わりを話しています。</p>
-<blockquote class="reader-callout reader-request">
-<p><strong>pjdhiro の見方：</strong>海で言うならば、海の渦は視覚的には切り分けられますが、渦が渦になりたい原因を持つのではなく、海が波を生み出すからです。</p>
-</blockquote>
-<p>システムは、目に見えて、指させて、納品できます。渦のほうです。それを動かしているのは、困って探しに来る人の暮らしと、応える職員の毎日です。システムとサービスは、分けて見えても、渦と海のように続いています（このページの読みです）。</p>
-<p>便益も、海の側で生まれます。「<a href="value.html#ldd-value">価値とは</a>」に、短い言葉があります。</p>
-<blockquote class="reader-callout reader-request">
-<p><strong>pjdhiro の見方：</strong>価値は顧客の意識で生まれる。その前段の信号によって。</p>
-</blockquote>
-<p>同じ画面から、助かったと感じる人も、突き放されたと感じる人も出てきます。仕様書に「便益」と書いても、便益はまだ生まれていません。</p>
+<p><a id="sd-12"></a>作ることは、いつのまにか目的になります。この表は、便益を受け取る人から始め、作りたい気持ちを見分け、人の手の置き場を決めます。</p>
+<div id="sd-12-table" data-peek data-peek-title="第12条の表"></div>
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>条文のゴール</th>
+<th>配慮する・調べる・検討すること</th>
+<th>使うやり方と概念</th>
+<th>手に入るもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="条文のゴール">1 便益を第一に考える</td>
+<td data-label="配慮する・調べる・検討すること">便益は、誰の、どの場面で感じられるか。便益を受け取れないのは、どんなときか</td>
+<td data-label="使うやり方と概念"><a href="psyche-asis.html#溶け込み戻って分けて見る">溶け込み、戻って、分けて見る</a>。概念：<a href="value.html#ldd-value">価値は、受け取る人の意識で生まれる</a></td>
+<td data-label="手に入るもの">便益を受け取る人と場面の一文</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">2 システム化にこだわらない</td>
+<td data-label="配慮する・調べる・検討すること">作りたい気持ちに、別の望みが混ざっていないか。作らないとしたら、同じ便益にどう届くか</td>
+<td data-label="使うやり方と概念"><a href="psyche-asis.html#pa-zero">止観で、見る側を初期化する</a>。概念：<a href="survival-trust-signals.html#as-entangled">追っていたつもりのもの</a>・<a href="ldd-creation.html#ldd-vortex">渦と海</a></td>
+<td data-label="手に入るもの">外せる機能と、作らない案</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">3 人手のサービスを組み合わせる</td>
+<td data-label="配慮する・調べる・検討すること">画面では受け止めきれないものは何か。その役を担う人は、誰に支えられるか</td>
+<td data-label="使うやり方と概念"><a href="letting-design.html#lt-1">任せる所と、自分で持つ所を分ける</a>。概念：<a href="empathy.html#相手の心を推し量る心の理論と視点取得">考えて推し量る共感と、うつる共感</a>・<a href="holding.html#ho-support">抱持</a></td>
+<td data-label="手に入るもの">画面の持ち場・人の持ち場と、人を支える手立て</td>
+</tr>
+<tr>
+<td data-label="条文のゴール">4 最良のサービスを届ける</td>
+<td data-label="配慮する・調べる・検討すること">何をもって最良とするか。一つの物差しだけで、決めていないか。使う人の一日は、どう変わったか</td>
+<td data-label="使うやり方と概念"><a href="decision-guide.html#dg-3">多くの軸の価値に当てる</a>・<a href="asis-tobe-loops.html#atl-when">方法を見直す手がかり</a>。概念：<a href="good-self-destruction.html#gs-target">測る数を追いすぎる危うさ</a></td>
+<td data-label="手に入るもの">変わったことの書き留めと、次に見直す所</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 第12条の手引きの進め方と、「新しいシステムが完成しました」の聞こえ方</summary>
+
+<h4 id="手引きが示す進め方-11">手引きが示す進め方</h4>
+<p>DS-120 は、「システムを作ることが目的化する」状態を挙げています。企画がまとまりかけたら、一度クールダウンして見直すことも勧めています。企画を作る人は、思い入れが強くなり、力みの入った案になりやすいためです。</p>
+<h4 id="同じ一言は段階ごとにどう聞こえそうか-10">同じ一言は、段階ごとにどう聞こえそうか</h4>
+<p>一行めで、完成を知らせる前に見ておく表です。</p>
 <blockquote class="reader-callout">
 <p>新しいシステムが完成しました。</p>
 </blockquote>
@@ -1377,53 +1820,44 @@
 </table></div>
 </div>
 
-<p>頭で分かっていても、作るほうへ<span class="onomatopoeia">〈ぐいぐい〉</span>引かれます。「<a href="survival-trust-signals.html#as-entangled">生存と信頼の信号とは</a>」に、お金を追っていたつもりが、実は、負けると惨めだから、人との間での自分の位置を気にしていた、という pjdhiro の例があります。追っているつもりのものと、気にしているものが、違うことがあります。「良いシステムにしたい」の中に、「よその市に負けたくない」や「反対した人を見返したい」が混ざっているかもしれません。悪いことだと責めなくても、混ざっていると分かれば足ります。</p>
-<p>思い入れを捨てればよい、とも言えません。引く力が無ければ、難しい仕事は続かないからです。望む未来を快く空想する人ほど達成が低かった、という研究を聞いて、pjdhiro は、<a href="good-self-destruction.html#望む未来を快く空想する人ほど達成が低い">強い北極星の引力と、現実直視</a>のギャップに耐えることを挙げました。同じ研究の流れは、望む未来のあとに、立ちはだかる現実を並べて思い描くやり方を調べています。企画の一枚目が利用者の笑顔なら、二枚目には、その人が使わない日のわけを書きます。</p>
-<p>DS-120 の言うクールダウンは、日を置くことです。日を置いたら、何を見ればよいでしょうか。<a href="psyche-asis.html#止観とは">止観</a>の章に、手がかりがあります。</p>
-<blockquote class="reader-callout reader-request">
-<p><strong>pjdhiro の見方：</strong>私欲も指させると、心の曇りが分かります。その欲という曇りを取り除けると、可能になる問題解決の方法があります。</p>
-</blockquote>
-<p>企画書を読み返して、力の入った一行を指さします。それは利用者の一日のどこを変えるのか、と尋ねます。答えが出ない一行に、力みがあるのかもしれません。その行を外すと、人が電話を一本かけるだけで済む、という解き方が見えてくることもあります。</p>
-<p><strong>はじめの一手</strong>：完成の日の予定に、式典のほかに、使う人のそばに立つ一時間を入れます。何が作られたかでなく、その人の一日で何が変わったかを書き留めます。</p>
-<p>ここで心を静めて人のそばに立つと、第1条の入口に戻っています。</p>
 <p>「成果」という言葉の聞こえ方も、表にしています（<a href="mind-state-words.html#msw-word-susumekata-outcome" data-peek-remote>「成果」の受け取られ方</a>）。システムを作るかどうかを決める前の所は、「<a href="method-design.html">プロジェクトの進め方をデザインする</a>」が続きになります。</p>
-<p><strong>境目</strong>：便益を金額や時間で測る方法と、費用対効果の計算は、DS-120 に任せます。</p>
+<h4 id="手引きに任せる所-11">手引きに任せる所</h4>
+<p>便益を金額や時間で測る方法と、費用対効果の計算は、DS-120 に任せます。</p>
+</details>
+
 </div></details><details class="sec" id="並べて見えること" open><summary><h2 class="sec-h2">並べて見えること</h2></summary><div class="secbody">
 
 
-<p><a id="sd-found"></a>十二の条を分けてなぞったあとで、もう一度まとめて眺めます。条をまたいで、同じ線が何度か通っていました。</p>
+<p><a id="sd-found"></a>十二の表を並べると、条をまたいで、同じことを何度か尋ねていました。</p>
 <ul>
-<li><strong>失うことのおそれ</strong>：第2条の担当者は、責められることをおそれます。第4条の関係者は取り分を、第7条の利用者は「できる」という感じを、第10条の行政は面目を失うことをおそれます。四つとも、説明を足す前に、何が失われないかを伝えると、動きやすくなりそうです。</li>
-<li><strong>見える渦と、生んでいる海</strong>：第3条では、画面の切れ目が組織の形から来ていました。第5条では、捨てるものは、誰の入口かで決まりました。第6条では、装置の力は、働き方を組み替えてから表に出ました。第12条では、便益は受け取る人の側で生まれました。見えている物を直す前に、それを生んでいるほうを見に行きます。</li>
-<li><strong>渡しても、残すもの</strong>：第8条では道筋を、第9条では決め方を、第11条では変えない三行を、手元に残しました。どれも、全部を持とうとせず、全部を手放しもしない形です。</li>
-<li><strong>受け取り方の違い</strong>：どの条の一言も、段階によって違って聞こえそうでした。はじめの三つの線は、どれも、この違いの上に乗っています。</li>
+<li><strong>失うことのおそれ</strong>：責められること（第2条）、「できる」という感じを失うこと（第7条）、誤りを認めること（第10条）。説明を足す前に、失われないものを伝える行が出てきます。</li>
+<li><strong>自分の側を先に見る</strong>：利用者の視点に立つとき（第1条）も、作るかどうかを決めるとき（第8条・第12条）も、見る側の心を静める所から始まります。</li>
+<li><strong>渡しても、残すもの</strong>：誰に聞けば分かるか（第8条）、誰が決めるか（第9条）、変えない決まり（第11条）は、手元に残ります。</li>
+<li><strong>同じ言葉の、違う聞こえ方</strong>：どの条の一言も、自我の発達段階によって違って聞こえそうでした。</li>
 </ul>
-<p>第12条の終わりは、第1条の始まりにつながりました。自分を静めて人のそばに立ち、見えたものを形にし、形への思い入れを静めて、また人のそばに立ちます。十二の条は、一回りする一つの動きを、十二の所で切り取ったものとして読めるかもしれません。この読みは Claude のもので、12箇条を定めた側がそう書いているわけではありません。</p>
-<p>足りないものも、並べると見えます。技術の選び方、接点の作り方、便益の測り方、契約と手続きは、どの条でも、政府の手引きやほかの資料に任せました。このサイトだけで12箇条を実行することはできません。このサイトのページを使うとサービス設計がうまくいく、と確かめた記録もありません。</p>
-</div></details><details class="sec" id="ほかの指針に当てるときの形" open><summary><h2 class="sec-h2">ほかの指針に当てるときの形</h2></summary><div class="secbody">
-
-
-<p><a id="sd-form"></a>このページは、このサイトの外にある指針を、このサイトにつなぐときの見本も兼ねています。ほかの指針に当てるときは、次の順で組めます。</p>
+<p>第12条の終わりで使う人の一日を見に行くと、第1条の入口に戻っています。十二の条は、一回りする一つの動きを、十二の所で切り取ったものとして読めるかもしれません。これは Claude の読みです。</p>
+<p>足りないものもあります。技術の選び方、接点の作り方、便益の測り方、契約と手続きは、このサイトだけでは進められません。</p>
+</div></details><details class="sec" id="ほかの指針に当てるときの形"><summary><h2 class="sec-h2">ほかの指針に当てるときの形</h2></summary><div class="secbody">
+<p><a id="sd-form"></a>このサイトの外にある指針をつなぐとき、このページを見本に使えます。次の順で組みます。</p>
 <ol type="1">
 <li><strong>原典を手元に置く</strong>：本文を読めるものを選び、いつの版かを書き留めます。本文に当たれないものは、名前と入口だけにします。</li>
-<li><strong>指針の区切りをそのまま行にする</strong>：条・章・段の名と順を変えません。指針を知っている人が、自分の知っている所から入れます。</li>
-<li><strong>指針が既に書いていることを、先に書く</strong>：手引きが心の側に触れていれば、そう書きます。このサイトだけが気づいたことのようには書きません。</li>
-<li><strong>条文の中の、引っかかる一語を指さす</strong>：全体を要約する前に、手が止まりそうな一語を選びます。</li>
-<li><strong>一語から着地まで、五つ以内の知識で結ぶ</strong>：サイトの全部のページを見渡してから選びます。線にも名前を付けます。名前の付かない線は、まだつながっていません。</li>
-<li><strong>同じ一言の聞こえ方を、表で並べる</strong>：「共感が大切」と書いたページへ送るだけでは、読む人の見方は変わりにくいようです。違いを、その場で見比べられるようにします。</li>
-<li><strong>はじめの一手で終える</strong>：読んだ人が、次の日にできることを一つ書きます。</li>
-<li><strong>境目を、行ごとに置く</strong>：指針に任せる所を一文で書きます。当たる知識が無ければ、無いと書きます。</li>
+<li><strong>指針の区切りを、そのまま見出しにする</strong>：条や章の名と順を変えません。指針を知っている人が、知っている所から入れます。</li>
+<li><strong>ゴールを小さく分ける</strong>：一つの条を、三つから五つのゴールに分け、表の行にします。</li>
+<li><strong>書かれていないことを、問いで書く</strong>：ゴールへ行くために、配慮する・調べる・検討することを並べます。指針や手引きが既に書いていることは、先にそう書きます。</li>
+<li><strong>やり方につなぎ、概念で支える</strong>：手を動かすページを先に置きます。当たるページが無ければ、無いと書きます。</li>
+<li><strong>手に入るものを書く</strong>：それを持って次の行へ進めるかを確かめます。</li>
+<li><strong>細部と境目を畳む</strong>：同じ一言の聞こえ方の表、例、指針に任せる所は、行のあとの畳みに入れます。</li>
 </ol>
 <p>間に置く表がどう働くかは、「<a href="project-pattern-adapter.html">プロジェクトのデザインパターン：アダプター</a>」にあります。</p>
 </div></details><details class="sec" id="保持論点"><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
 <ul>
-<li>条文から知識へ引いた線のうち、どれが、ほかの指針でも同じように引けるのか。</li>
+<li>条の表の行のうち、どれが、ほかの指針でも同じように使えるのか。</li>
 <li>12箇条は、行政サービスのために書かれている。民間の事業や、一人で進めるプロジェクトでは、どの条の意味が変わるのか。</li>
 <li>条を知っていることと、条のとおりに動けることの間には、何があるのか。</li>
 </ul>
 </div></details><details class="sec" id="このページについて"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
-<p><a id="sd-method"></a>条の要点と手引きの内容は、Claude が政府の公開の文書の本文を読んで、短く言い直したものです。「手が止まりうる所」のうち、第2条・第8条・第10条・第12条は DS-120 に書かれています。第4条は、DS-120 の事例からこのページが読み取りました。第1条・第3条・第5条・第6条・第7条・第9条・第11条は、Claude が足しました。</p>
-<p>一筆の線は、次のように作りました。はじめに、このサイトの公開ページの題・概要・見出しと、ページに引かれた pjdhiro の言葉を通して読み、条ごとに候補を挙げました。次に、候補のページの本文を開き、条の一語から着地まで続くものを、五つまで選びました。どれを選び、どう結ぶかは、Claude の読みです。はじめの一手の効き目は、確かめていません。</p>
+<p><a id="sd-method"></a>「条文のゴール」は、2020 年の実行計画と 2021 年の方針にある条ごとの説明を、Claude が分けて言い直したものです。手引きの進め方は、DS-120 の本文を読んで短くしました。「手が止まりうる所」のうち、第2条・第8条・第10条・第12条は DS-120 に書かれています。第4条は、DS-120 の事例からこのページが読み取りました。残りは、Claude が足しました。</p>
+<p>「配慮する・調べる・検討すること」は、Claude が洗い出しました。このサイトの公開ページの題・概要・見出しを見渡し、つなぐ先の本文を開いて選んでいます。pjdhiro がどの条もこう解釈すると、確かめたものではありません。</p>
 <p>同じ DS-120 を、作業の段（Step）ごとにこのサイトへつなぐ目次は、「<a href="guide-ds120.html">デジタル庁の DS-120 に接続する</a>」にあります。要件定義の標準ごとのつなぎ先は、「<a href="requirements-help.html">このサイトは、要件定義のどこに役立つか</a>」で並べています。</p>
 </div></details><details class="sec" id="出典" open><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
 
