@@ -5,7 +5,7 @@
 - 段階の表：`mind-state-words.json` の `method-project-pattern-state`
 - 材料：`../class-model/STATE-parts.md`・`../class-model/RECORD-collaboration.md`
 
-状態の名前「回っている」は仮。替わったときは、本文・表・二枚の図（`STATES`・`cards`）を合わせる。
+状態の名前は「いつも通り・揺れる・守る・抱える・変わる」（2026-12-27 に一つめの名を決めた）。`state-loop` で名前が替わったら、本文・表・二枚の図（`STATES`・`cards`）を合わせる。
 
 はじめは、盛り込めるものをこの一枚に盛り込む。ほかのページとの重複は、後で整理する。
 

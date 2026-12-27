@@ -10,7 +10,7 @@
 <circle cx="507" cy="102" r="13" fill="#ffffff" stroke="#8a7040" stroke-width="2.5"/>
 <circle cx="590" cy="121" r="13" fill="#ffffff" stroke="#8a7040" stroke-width="2.5"/>
 <text x="12" y="134" font-size="19" fill="#8a7040" text-anchor="start">地平線</text>
-<text x="12" y="212" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">回っている</text>
+<text x="12" y="212" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">いつも通り</text>
 <path d="M140,205 H632" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 5"/>
 <text x="12" y="267" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">揺れている</text>
 <path d="M140,260 H632" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 5"/>

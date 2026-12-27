@@ -13,7 +13,7 @@ from pathlib import Path
 OUT = Path(__file__).resolve().parents[1] / "assets/img"
 INK, MID, MUTE, GOLD, NAVY, WHITE = "#0f172a", "#334155", "#94a3b8", "#8a7040", "#2e3a6e", "#ffffff"
 FONT = "Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif"
-STATES = ["回っている", "揺れている", "守っている", "抱えている", "変わっている"]
+STATES = ["いつも通り", "揺れている", "守っている", "抱えている", "変わっている"]
 SCENES = [("朝の道", 0), ("川の前", 1), ("峠の下", 2), ("夢のあと", 1), ("夕日の中", 3), ("刑場", 4)]
 
 
@@ -44,7 +44,7 @@ def idea():
     b = [text(320, 32, "同じ問い「間に合うか」", 22, INK, True), path("M320,44 V80", arrow="pps-idea"),
          rect(170, 86, 300, 134, NAVY, 2.5), text(320, 120, "メロス（人は同じ）", 22, NAVY, True),
          rect(200, 140, 240, 58, GOLD, 2, "7 5"), text(320, 176, "いまの状態", 20, GOLD)]
-    cards = [(110, "回っている", ["「ゆっくり", "歩こう」"]), (320, "守っている", ["「おくれて", "行くだろう」"]), (530, "抱えている", ["「まだ陽は", "沈まぬ」"])]
+    cards = [(110, "いつも通り", ["「ゆっくり", "歩こう」"]), (320, "守っている", ["「おくれて", "行くだろう」"]), (530, "抱えている", ["「まだ陽は", "沈まぬ」"])]
     for x, state, words in cards:
         b.append(path(f"M320,200 C320,250 {x},240 {x},282", GOLD, 2, "7 5"))
         b.append(rect(x - 95, 284, 190, 128, INK))

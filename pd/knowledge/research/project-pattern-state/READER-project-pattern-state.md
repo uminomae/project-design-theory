@@ -21,7 +21,7 @@
 </div>
 <!--UML:operations ステート | 心の動きを書き表す人 | このページ-->
 
-<figure class="glow-card reader-figure" data-zoom data-zoom-title="人と、いまの状態を分ける"><img class="fig-compact fig-w30" src="../assets/img/project-pattern-state-idea.svg" alt="同じ問い「間に合うか」が、メロスに届く。メロスの中には、いまの状態を入れる枠が一つある。枠には、回っている・守っている・抱えている、などの状態のどれかが入る。回っているときは「ゆっくり歩こう」、守っているときは「おくれて行くだろう」、抱えているときは「まだ陽は沈まぬ」と応じる。" width="640" height="470" loading="lazy"><figcaption>人は同じまま、枠に入る状態が入れ替わります。同じ問いへの応じ方が、状態ごとに変わります。</figcaption></figure>
+<figure class="glow-card reader-figure" data-zoom data-zoom-title="人と、いまの状態を分ける"><img class="fig-compact fig-w30" src="../assets/img/project-pattern-state-idea.svg" alt="同じ問い「間に合うか」が、メロスに届く。メロスの中には、いまの状態を入れる枠が一つある。枠には、いつも通り・守っている・抱えている、などの状態のどれかが入る。いつも通りのときは「ゆっくり歩こう」、守っているときは「おくれて行くだろう」、抱えているときは「まだ陽は沈まぬ」と応じる。" width="640" height="470" loading="lazy"><figcaption>人は同じまま、枠に入る状態が入れ替わります。同じ問いへの応じ方が、状態ごとに変わります。</figcaption></figure>
 
 <!--FIGURE:project-pattern-state-uml-->
 
@@ -63,7 +63,7 @@
 
 <div><div class="tablefit ks-stack"><table><thead><tr><th>書く所</th><th>何を書くか</th><th>心では</th><th>詳しく見るページ</th></tr></thead><tbody>
 <tr><td><b>人</b></td><td>変わりにくいもの</td><td>守りたいもの、育ち、残してきたもの</td><td><a href="protected-holes.html">恐れの種類とは</a>・<a href="developmental-stages.html">自我の発達段階とは</a>・固着（🚧 独立ページは工事中）</td></tr>
-<tr><td><b>いまの状態</b></td><td>入れ替わるもの</td><td>回っている・揺れている・守っている・抱えている・変わっている（一旦の五つ）</td><td><a href="state-loop.html">心の状態遷移</a>・<a href="defense-mechanisms.html">心理的防衛機制とは</a>・<a href="holding.html">抱持とは</a></td></tr>
+<tr><td><b>いまの状態</b></td><td>入れ替わるもの</td><td>いつも通り（口語なら「フツー」）・揺れている・守っている・抱えている・変わっている（一旦の五つ）</td><td><a href="state-loop.html">心の状態遷移</a>・<a href="defense-mechanisms.html">心理的防衛機制とは</a>・<a href="holding.html">抱持とは</a></td></tr>
 <tr><td><b>同じ問い</b></td><td>状態ごとの応じ方を比べる、物差し</td><td>「間に合うか」「続けるか」など、くり返し出てくる問いや出来事</td><td>このページ</td></tr>
 <tr><td><b>応じ方</b></td><td>その状態のときに、言うこと、すること</td><td>言葉、手の動き、黙ること</td><td><a href="../content/experiments/emotion-sphere.html">感情は何に駆られて動くのか</a></td></tr>
 <tr><td><b>きっかけ</b></td><td>間に変わったもの</td><td>圧（かかる負荷）・耐性（持ちこたえる力）・支え（人から来るもの）・守りたいもの</td><td><a href="psyche-asis-loop.html">心の現状は、どう動くのか</a>・圧・耐性・支え（🚧 独立ページは工事中）</td></tr>
@@ -166,10 +166,10 @@
 
 <a id="pps-melos"></a>太宰治『走れメロス』のメロスは、日没までに戻らなければ、身代わりの友が殺されます。道の途中で、「間に合うか」という問いに、何度も応じます。
 
-<figure class="glow-card reader-figure" data-zoom data-zoom-title="日は沈む一方で、応じ方は一度戻る"><img class="fig-compact fig-w30" src="../assets/img/project-pattern-state-melos.svg" alt="上の段では、朝から刑場まで、日が沈んでいく。下の段では、メロスの状態が、回っている、揺れている、守っている、揺れている、抱えている、変わっている、の順に移る。日は沈む一方で、状態は守っている所から揺れている所へ、一度戻っている。" width="640" height="500" loading="lazy"><figcaption>日は沈む一方です。応じ方は、途中で一度、揺れている所へ戻ります。上下の並びに、良し悪しはありません。</figcaption></figure>
+<figure class="glow-card reader-figure" data-zoom data-zoom-title="日は沈む一方で、応じ方は一度戻る"><img class="fig-compact fig-w30" src="../assets/img/project-pattern-state-melos.svg" alt="上の段では、朝から刑場まで、日が沈んでいく。下の段では、メロスの状態が、いつも通り、揺れている、守っている、揺れている、抱えている、変わっている、の順に移る。日は沈む一方で、状態は守っている所から揺れている所へ、一度戻っている。" width="640" height="500" loading="lazy"><figcaption>日は沈む一方です。応じ方は、途中で一度、揺れている所へ戻ります。上下の並びに、良し悪しはありません。</figcaption></figure>
 
 <div><div class="tablefit ks-stack"><table><thead><tr><th>場面</th><th>「間に合うか」への応じ方（原文）</th><th>いまの状態</th><th>次までに変わったもの</th></tr></thead><tbody>
-<tr><td>朝の道</td><td>「そんなに急ぐ必要も無い。ゆっくり歩こう」</td><td>回っている〈すいすい〉</td><td>川が、橋を流していた</td></tr>
+<tr><td>朝の道</td><td>「そんなに急ぐ必要も無い。ゆっくり歩こう」</td><td>いつも通り〈すいすい〉</td><td>川が、橋を流していた</td></tr>
 <tr><td>川の前</td><td>「王城に行き着くことが出来なかったら、あの佳い友達が、私のために死ぬのです」</td><td>揺れている〈ぐらぐら〉</td><td>川と山賊と峠で、力が尽きた</td></tr>
 <tr><td>峠の下</td><td>「私は、おくれて行くだろう」</td><td>守っている〈ぴしゃり〉</td><td>まどろみと、一口の水</td></tr>
 <tr><td>夢のあと</td><td>「日没までには、まだ間がある」</td><td>揺れている〈ぐらぐら〉</td><td>待っている人を、思い出した</td></tr>
