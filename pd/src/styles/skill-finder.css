@@ -1,6 +1,33 @@
 /* skill-finder.css — スキルから読むページを引く表（reader/wef-2027-skills.html・-en.html）の、カード（2026-12-27）。
    絞り込みの操作は article-cards.css の .ac-*、札は entry-filter.css の .ef-tag を使う。動きは pd/src/skill-finder.js。色と字は tokens.css の変数だけ（DESIGN-RULES §0a）。 */
-body.reader-flow .sf-controls { scroll-margin-top: 6rem; }
+body.reader-flow .sf-controls { scroll-margin-top: 6rem; grid-template-columns: minmax(0, 1fr); }
+body.reader-flow .sf-controls > * { min-width: 0; }
+/* スキルのボタン：順位・名・数と、下の縁の棒。上から下へ、二列で順位の順に並べる */
+body.reader-flow .sf-ranks {
+    display: grid;
+    grid-template-rows: repeat(8, auto);
+    grid-template-columns: 1fr 1fr;
+    grid-auto-flow: column;
+    gap: 0.35rem 0.6rem;
+    flex: 1 1 100%;
+}
+body.reader-flow .ac-chip.sf-rank {
+    position: relative;
+    display: flex;
+    align-items: baseline;
+    gap: 0.5em;
+    overflow: hidden;
+    padding: 0.3rem 0.7rem 0.5rem;
+    border-radius: 8px;
+    text-align: left;
+}
+body.reader-flow .sf-rank__no { flex: none; min-width: 2.9em; font-variant-numeric: tabular-nums; }
+body.reader-flow .sf-rank__name { flex: 1 1 auto; }
+body.reader-flow .sf-rank__num { flex: none; font-variant-numeric: tabular-nums; }
+body.reader-flow .sf-rank__bar { position: absolute; left: 0; bottom: 0; height: 4px; background: var(--navy); border-radius: 0 2px 2px 0; }
+body.reader-flow .sf-rank[aria-pressed="true"] .sf-rank__bar { background: var(--white); }
+body.reader-flow .sf-rank.is-first { border: 2px solid var(--gold); font-weight: 700; }
+body.reader-flow .reader-article .sf-how { margin: 0; font-family: var(--sans); font-size: 0.78rem; line-height: 1.7; color: var(--mid); }
 body.reader-flow .sf-skill-pick { display: none; }
 body.reader-flow .sf-skill-pick select { max-width: 100%; }
 @media (max-width: 600px) {
