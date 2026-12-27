@@ -213,37 +213,49 @@ Claude は、12 月 17 日に一枚で試し、その日のうちに 37 枚へ�
 
 くり返しは、線を増やすだけでなく、減らしもします。そうして、線の集まる丸も見えてきます。
 
-## 7　持ち上げる — いま、土壌から順が見えるかを試している
+## 7　持ち上げる — しっくりくるものを上に置き、残りをぶら下げる
 
 <!--OPEN-->
 <a id="oj-lift"></a>
 
-<!--UML:on 土壌のような基礎の概念-->
+<!--UML:on 線が集まる概念-->
 
 <div class="reader-lead glow-card"><span class="reader-lead__label">手順 7</span>
-<p>線が集まる丸を手がかりに、しっくりくるものを起点に置き、残りをそこからつなぎます。起点の近くに並んだ言葉が、入口になります。</p>
+<p>線が集まる丸を手がかりに、しっくりくるものを上に置き、残りをその下にぶら下げます。上に並んだ言葉が、入口になります。</p>
 </div>
 
-この手順は、いま試行錯誤しているところです。
+やり方は、次の五つです。
 
-まず、Love駆動開発から出た線が、ほかの概念へつながりました。
+1. <strong>探す</strong>：線が多く集まっている丸を見つける。
+2. <strong>選ぶ</strong>：その中から、しっくりくるものを上に置く。線の数だけでは決めない。
+3. <strong>ぶら下げる</strong>：残りの丸を、いちばん関係の深いものの下に置く。
+4. <strong>残す</strong>：上下の形に収まらない横の線は、消さずにリンクにする。
+5. <strong>確かめる</strong>：上の言葉だけを読んで、初めての人が行き先を選べるかを見る。迷う所があれば、前の手順へ戻る。
 
-次に試しているのは、基礎になる概念のほうから、順が見えるかどうかです。能力のうち、ほかの能力を下で支える<strong>土壌のようなもの</strong>から並べると、つながりの順が見えるでしょうか。見えないなら、どうすればいいでしょうか。
+このサイトで上に来たのは、はじめに切り取った<strong>Love駆動開発</strong>でした。UML の線がいちばん多く集まり、12 月 27 日の図では、30 の概念とじかにつながっています。
 
-次の図は、その試しの一つです。土壌に近いものとして、<strong>Falling</strong>（引かれて、なってしまうこと）を、真ん中の起点に置いています。
+<details id="oj-fig-lift" data-peek hidden><summary>図の読み方：Love駆動開発を、上に置く</summary>
 
-<details id="oj-map-howto" data-peek hidden><summary>UML全体図の読み方</summary>
-
-- **箱と小さな印**：サイトの概念とやり方のページ。真ん中が Falling。
-- **真ん中からの近さ**：内側ほど Falling に近く、外へ行くほど、自分からすることの側になる。ほかを下で支える順では、真ん中がいちばん下に当たる。
-- **線**：青は関連、赤は要るもの、緑は助けになるもの。
-- **日付**：12 月 27 日の画面。置き場所は、いまも替わっている。
+- **下の丸**：じかにつながる 30 の概念のうち、四つ。
+- **実線**：上に置いたものから、下にぶら下げたものへの線。
+- **点線**：下のものどうしを結ぶ、横の線。言葉は、UML の線に付いている名前。
 
 </details>
 
-<!--FIGURE:ai-ojt-falling-->
+<figure class="glow-card reader-figure" data-zoom data-zoom-title="Love駆動開発を、上に置く"><p class="fig-title"><b>Love駆動開発を、上に置く</b> <a class="info-i" href="#oj-fig-lift" aria-label="図「Love駆動開発を、上に置く」の読み方"></a></p><svg xmlns="http://www.w3.org/2000/svg" class="fig-compact fig-w30" viewBox="0 0 450 224" role="img" aria-label="Love駆動開発が上にあり、信頼、心理的安全性、感情処理、止観の四つが、その下にぶら下がる。下の四つどうしを結ぶ三本の点線には、チームと二人のあいだ、思ったことを言えるか、整えて気づく行動、という名前が付いている"><g stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"><path d="M225 32L54 128"/><path d="M225 32L168 128"/><path d="M225 32L282 128"/><path d="M225 32L396 128"/></g><g stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" stroke-dasharray="5 4" fill="none"><path d="M54 146Q111 196 156 146"/><path d="M180 146Q225 232 270 146"/><path d="M294 146Q339 196 396 146"/></g><ellipse cx="225" cy="32" rx="64" ry="18" style="fill:var(--white);stroke:var(--coral)" stroke-width="1.5"/><text x="225" y="37" text-anchor="middle" font-size="13" fill="var(--ink)">Love駆動開発</text><ellipse cx="54" cy="128" rx="50" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="54" y="133" text-anchor="middle" font-size="13" fill="var(--ink)">信頼</text><ellipse cx="168" cy="128" rx="50" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="168" y="133" text-anchor="middle" font-size="13" fill="var(--ink)">心理的安全性</text><ellipse cx="282" cy="128" rx="50" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="282" y="133" text-anchor="middle" font-size="13" fill="var(--ink)">感情処理</text><ellipse cx="396" cy="128" rx="50" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="396" y="133" text-anchor="middle" font-size="13" fill="var(--ink)">止観</text><text x="92" y="192" text-anchor="middle" font-size="12" fill="var(--ink)">チームと二人のあいだ</text><text x="225" y="212" text-anchor="middle" font-size="12" fill="var(--ink)">思ったことを言えるか</text><text x="350" y="192" text-anchor="middle" font-size="12" fill="var(--ink)">整えて気づく行動</text></svg></figure>
 
-しっくりくるかを pjdhiro が見ながら、起点と並べ方を替えています。
+ページの形も変わりました。Love駆動開発は、はじめは一枚の長い読み物でした。いまは、ほとんどの章の本文が別のページに分かれ、元のページには、章の題と短い案内、行き先へのリンクが残っています。長い読み物が、入口になりました。
+
+まだの所もあります。Love駆動開発から線をたどっても届かないものが、20 あります。初めての人が、章の題だけで行き先を選べるかを確かめた記録も、まだありません。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/project-pattern-facade.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトのデザインパターン：ファサード</span><span class="reader-linkcard__sub">持ち上げるときに確かめる問いと、夏祭りの引き継ぎの例、入口の一枚の書き方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-pattern-facade.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="../reader/love-driven-dev.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β</span><span class="reader-linkcard__sub">持ち上げたあとの、入口のページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
+</a>
+</div>
 
 <!--PART:第二部|ふり返ると、メタデザインの一つの事例になっていた-->
 
@@ -263,7 +275,7 @@ Claude は、12 月 17 日に一枚で試し、その日のうちに 37 枚へ�
 - <strong>概念定義：</strong>それは何か、何を持つかを決める。手順では「指し示す」まで。
 - <strong>関係記述：</strong>二つがどう関わるかを、線と言葉で書く。手順では「つなぐ」と「名付ける」。アダプターパターンも、ここに入る。
 
-二つは、ひと続きです。何を持つかを書いていくと、別の概念が出てきます。その概念とどう関わるかを書こうとすると、それは何かへ戻ります。残りの「くり返す」と「持ち上げる」は、この行き来です。概念定義と関係記述ができると、ファサードパターンができます。
+二つは、ひと続きです。何を持つかを書いていくと、別の概念が出てきます。その概念とどう関わるかを書こうとすると、それは何かへ戻ります。「くり返す」は、この行き来です。概念定義と関係記述ができると、「持ち上げる」ものが見えて、ファサードパターンができます。
 
 作りながら、作り方のほうも形になっていきました。ジャンルで言えば、<strong>デザイン方法のデザイン方法</strong>、つまりメタデザインの、一つの事例です。
 
@@ -309,7 +321,7 @@ Claude は、12 月 17 日に一枚で試し、その日のうちに 37 枚へ�
 ひと続きの作業が終わると、Claude は経験をそのままは持ち越しません。次の Claude に渡るのは、ページ・図・決まり・検査に残した分です。教える前と後を比べた数は無いので、いま見える範囲で並べます。
 
 <div class="tablefit ks-stack">
-<table><thead><tr><th>すること</th><th>伝わった形</th><th>途中の判断</th></tr></thead><tbody><tr><td><strong>概念定義</strong><br>それは何か</td><td>ページの章立て。同じ構造のページが増えていった</td><td>一続きのものの、どこを一つと見て切り取るか</td></tr><tr><td><strong>関係記述</strong><br>どう関わるか</td><td>箱と線の書き方</td><td>どれとどれを結ぶか。どの線が、同じことを言っているか</td></tr><tr><td><strong>行き来</strong><br>くり返す・持ち上げる</td><td>目次やカードの並べ方</td><td>どこから並べると、順が見えるか。どれがしっくりくるか</td></tr></tbody></table>
+<table><thead><tr><th>すること</th><th>伝わった形</th><th>途中の判断</th></tr></thead><tbody><tr><td><strong>概念定義</strong><br>それは何か</td><td>ページの章立て。同じ構造のページが増えていった</td><td>一続きのものの、どこを一つと見て切り取るか</td></tr><tr><td><strong>関係記述</strong><br>どう関わるか</td><td>箱と線の書き方</td><td>どれとどれを結ぶか。どの線が、同じことを言っているか</td></tr><tr><td><strong>行き来</strong><br>くり返す・持ち上げる</td><td>目次やカードの並べ方</td><td>どれを上に置くと、しっくりくるか</td></tr></tbody></table>
 </div>
 
 教えた側の pjdhiro には、Love駆動開発から分かれて、つながった概念のページと、作り方の事例が残りました。次の一手は、人や AI に<strong>デザインさせる方法</strong>と、ステートパターンなど、ほかのデザインパターンです。
@@ -319,6 +331,8 @@ Claude は、12 月 17 日に一枚で試し、その日のうちに 37 枚へ�
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">デザインさせる方法</span><span class="reader-linkcard__sub">人や AI に任せるとき、何を渡し、返ってきたものをどう受けるか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/letting-design.html</span></span>
 </a>
 </div>
+
+Love駆動開発とは別に、もう一つ試していることがあります。能力のうち、ほかの能力を下で支える<strong>土壌のようなもの</strong>を、UML の線から導けるかという問いです。上下の層になるようには、まだうまくつながっていません。
 
 身に付けたのは Claude なのか、それとも、サイトのほうなのか。この問いは、まだ開いたままです。
 
@@ -331,7 +345,7 @@ Claude は、12 月 17 日に一枚で試し、その日のうちに 37 枚へ�
 <a id="oj-try"></a>
 
 <div class="tablefit ks-stack">
-<table><thead><tr><th>手順</th><th>自分の知識に聞くこと</th></tr></thead><tbody><tr><td>1 分かる</td><td>役に立つかを決めずに、長く持っている問いは何か</td></tr><tr><td>2 コントラスト</td><td>どの視点から見ると、一つの概念として切り取れるか</td></tr><tr><td>3 指し示す</td><td>その概念の中身を書くのに、どの言葉が要るか</td></tr><tr><td>4 つなぐ</td><td>丸の中身に、別の丸が出てきていないか</td></tr><tr><td>5 名付ける</td><td>丸・線・丸を続けて読むと、文になるか</td></tr><tr><td>6 くり返す</td><td>似た言葉の線は、同じことを言っていないか</td></tr><tr><td>7 持ち上げる</td><td>基礎になる言葉から並べると、順が見えるか</td></tr></tbody></table>
+<table><thead><tr><th>手順</th><th>自分の知識に聞くこと</th></tr></thead><tbody><tr><td>1 分かる</td><td>役に立つかを決めずに、長く持っている問いは何か</td></tr><tr><td>2 コントラスト</td><td>どの視点から見ると、一つの概念として切り取れるか</td></tr><tr><td>3 指し示す</td><td>その概念の中身を書くのに、どの言葉が要るか</td></tr><tr><td>4 つなぐ</td><td>丸の中身に、別の丸が出てきていないか</td></tr><tr><td>5 名付ける</td><td>丸・線・丸を続けて読むと、文になるか</td></tr><tr><td>6 くり返す</td><td>似た言葉の線は、同じことを言っていないか</td></tr><tr><td>7 持ち上げる</td><td>線が集まる言葉のうち、上に置いてしっくりくるのはどれか</td></tr></tbody></table>
 </div>
 
 ## この使い方が働く条件
@@ -465,9 +479,6 @@ AI協働の進め方の全体と、ほかのノートは、次のページにあ
 </a>
 <a class="reader-linkcard glow-link" href="../reader/gravity-love.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">愛は、重力に似ていないか</span><span class="reader-linkcard__sub">重力への好奇心から生まれた、七週間より少し前の読み物。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/gravity-love.html</span></span>
-</a>
-<a class="reader-linkcard glow-link" href="../reader/falling.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Falling とは</span><span class="reader-linkcard__sub">いま、起点に置いて試している概念。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/falling.html</span></span>
 </a>
 </div>
 
