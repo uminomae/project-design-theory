@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""「プロジェクトのデザインパターン：ステート」の図を二枚描く。
+"""「プロジェクトのデザインパターン：ステート」の図を描く（二枚と、「する」「なってしまう」の二段の図を、二つの事例で広い版・狭い版の四枚）。
 
   python3 -I pd/scripts/build-project-pattern-state-svg.py          描き直す
   python3 -I pd/scripts/build-project-pattern-state-svg.py --check  今の SVG と食い違えば 1
 
 正本：pd/knowledge/research/project-pattern-state/READER-project-pattern-state.md。場面と状態（SCENES）は、正本のメロスの表と
 同じ語にする。どちらかを直したら、もう片方も直す。色で状態の良し悪しを付けない。幅 640 で字は 19 以上。
+二段の図（CORE）の語は、正本の「する」と「なってしまう」の表・フリーレンの表と同じにする。広い版は幅 860 で字は 16 以上、狭い版は幅 430 で字は 13 以上。
 """
 import sys
 from pathlib import Path
@@ -74,9 +75,107 @@ def melos():
     return svg("melos", 640, 500, "日は沈む一方で、応じ方は一度戻る", b)
 
 
+# 二段の図。does：（すること, ギャップの埋まり 0〜1, 破線にするか）。moves：（原因, 出来事, 移り方）。
+# hold：守りたいものごとの、囚われの強さ 0〜1。goals：（列, 目標・成果, 着き方）。links：（u か d, 元の列, 先の列, 添え書き）。
+CORE = {
+    "melos-two": dict(
+        title="メロス：する、なってしまう、囚われの強さ",
+        times=["朝の道", "川の前", "峠の下", "夢のあと", "夕日の中", "刑場"],
+        states=["いつも通り", "揺れている", "守っている", "揺れている", "抱えている", "変わっている"],
+        does=[("歩く", .05, 0), ("泳ぐ", .35, 0), ("止まる", .2, 1), ("水を飲む", .38, 0), ("走る", .72, 0), ("着く", .6, 0)],
+        moves=[("圧", "橋が流される", "一気に"), ("圧が耐性を超える", "力が尽きる", "一気に"), ("耐性が戻る", "眠りと、一口の水", "気づくと"),
+               ("気づくこと・支え", "待つ人を思い出す", "気づくと"), ("引かれること", "大きいもののため", "気づくと")],
+        goals=[(5, "信実を見せる", "ずれ")], hold=[[.25, .4, .9, .65, .45, .15]],
+        links=[("d", 1, 1, ""), ("u", 2, 2, ""), ("u", 4, 4, ""), ("u", 5, 5, "")]),
+    "frieren-two": dict(
+        title="フリーレン：する、なってしまう、囚われの強さ",
+        times=["旅の前", "10 年の旅", "50 年後", "葬儀のあと", "弟子との旅"],
+        states=["守っている", "いつも通り", "揺れている", "抱えている", "変わっている"],
+        does=[("断る", .05, 1), ("旅をする", .88, 0), ("見送る", .2, 0), ("旅に出る", .35, 0), ("誘う", .58, 0)],
+        moves=[("引かれること・支え", "ヒンメルに誘われる", ""), ("圧", "先立たれる", "気づくと"), ("気づくこと", "知ろうとしなかった", "気づくと"),
+               ("支え", "弟子を託される", "")],
+        goals=[(1, "魔王を倒す", "届く"), (4, "人間を知る", "まだ途中")], hold=[[.85, .15, .15, .15, .15], [.62, .62, .5, .4, .28]],
+        links=[("u", 0, 0, ""), ("d", 1, 2, "おくれて来る"), ("u", 3, 3, ""), ("u", 4, 4, "")]),
+}
+NUM = "①②③④⑤"
+RUST, PALE = "#a04a2a", "#eef2f7"
+
+
+def core(name, narrow):
+    """上の段に「する」、下の段に「なってしまう」、その下に囚われの強さ。横は場面の順"""
+    c = CORE[name]
+    n, w = len(c["states"]), 430 if narrow else 860
+    left, right = (42, 42) if narrow else (74, 74)
+    step = (w - left - right) / (n - 1)
+    xs = [round(left + step * i) for i in range(n)]
+    f, small = (14, 13) if narrow else (17, 16)
+    pw, ph = (min(66, int(step) - 9), 40) if narrow else (108, 34)
+    key = f"{name}{'-n' if narrow else ''}"
+    top = lambda v: round(250 - v * 118)
+    low = lambda v: round((424 if narrow else 444) + v * 104)
+    sy, end = 330, (548 if narrow else 568)
+    b = [f'<rect x="0" y="282" width="{w}" height="{end - 282}" fill="{PALE}"/>']
+    b.append(text(8, 20, "する　上ほど、ギャップが埋まる", f, INK, True, "start"))
+    for col, goal, how in c["goals"]:
+        bw, y = (106 if narrow else 184), top(c["does"][col][1]) - ph // 2
+        bx = min(xs[col], w - bw / 2 - 4)
+        b.append(f'<rect x="{bx - bw / 2:.0f}" y="34" width="{bw}" height="50" rx="8" fill="{WHITE}" stroke="{MID}" stroke-width="2" stroke-dasharray="6 5"/>')
+        b += [text(round(bx), 55, "目標・成果" if narrow else "目標・成果（To-Be）", small, INK, True), text(round(bx), 76, goal, small, MID)]
+        b.append(path(f"M{xs[col]},86 V{y - 3}", RUST if how != "届く" else MID, 2.5, "", f"pps-{key}{'-r' if how != '届く' else ''}"))
+        b.append(text(xs[col] - 8, round((86 + y) / 2) + 5, how, small, RUST if how != "届く" else MID, True, "end"))
+    b.append(path("M" + " L".join(f"{x},{top(d[1])}" for x, d in zip(xs, c["does"])), NAVY, 4))
+    for kind, a, z, note in c["links"]:
+        if kind == "u":
+            b.append(path(f"M{xs[a]},{sy - ph // 2} V{top(c['does'][z][1]) + ph // 2 + 3}", MID, 2, "", f"pps-{key}"))
+        else:
+            y = top(c["does"][a][1]) + ph // 2
+            b.append(path(f"M{xs[a]},{y} L{xs[z]},{sy - ph // 2 - 3}", MID, 2, "6 5", f"pps-{key}"))
+            if note:
+                b.append(text(round((xs[a] + xs[z]) / 2) - 14, round((y + sy) / 2) + 16, note, small, MID, True, "end"))
+
+    def pill(x, y, s, stroke, rx, dash=""):
+        d = f' stroke-dasharray="{dash}"' if dash else ""
+        out = [f'<rect x="{x - pw / 2:.0f}" y="{y - ph // 2}" width="{pw}" height="{ph}" rx="{rx}" fill="{WHITE}" stroke="{stroke}" stroke-width="2.5"{d}/>']
+        if narrow and len(s) > 3:
+            k = len(s) - 2
+            return out + [text(x, y - 3, s[:k], 13, INK, True), text(x, y + 13, s[k:], 13, INK, True)]
+        return out + [text(x, y + 6, s, f if narrow else 16, INK, True)]
+
+    for x, (s, v, dash) in zip(xs, c["does"]):
+        b += pill(x, top(v), s, MID if dash else NAVY, 8, "6 5" if dash else "")
+    b.append(text(6, top(c["does"][0][1]) - ph // 2 - 8, "現状" if narrow else "現状（As-Is）", small, INK, True, "start"))
+    for i, (cause, what, how) in enumerate(c["moves"]):
+        width = {"一気に": 6, "気づくと": 2.5}.get(how, 2.5)
+        b.append(path(f"M{xs[i] + pw / 2:.0f},{sy} H{xs[i + 1] - pw / 2 - (3 if how != '一気に' else 5):.0f}", RUST, width, "5 4" if how == "気づくと" else "", f"pps-{key}-r"))
+        mx = round((xs[i] + xs[i + 1]) / 2)
+        if narrow:
+            b.append(text(mx, sy + 38, NUM[i], 15, RUST, True))
+        else:
+            b += [text(mx, sy + 40, NUM[i] + cause, 16, RUST, True), text(mx, sy + 61, what, 16, MID)]
+    for x, s in zip(xs, c["states"]):
+        b += pill(x, sy, s, RUST, 17)
+    lx = xs[0] + 10 if any(k == "u" and a == 0 for k, a, *_ in c["links"]) else 8  # 一列めの矢印をよける
+    b.append(text(lx, 302, "なってしまう", f if not narrow else 13, INK, True, "start"))
+    b.append(text(8, 396 if narrow else 424, "囚われ　下ほど強い" if narrow else "囚われの強さ　下ほど強い", f, INK, True, "start"))
+    for k, vals in enumerate(c["hold"]):
+        b.append(path("M" + " L".join(f"{x},{low(v)}" for x, v in zip(xs, vals)), (RUST, NAVY)[k], 3.5, ("", "9 5")[k]))
+        for x, v in zip(xs, vals):
+            b.append(f'<circle cx="{x}" cy="{low(v)}" r="6" fill="{RUST}"/>' if k == 0 else f'<rect x="{x - 6}" y="{low(v) - 6}" width="12" height="12" fill="{NAVY}"/>')
+    b.append(path(f"M4,{end} H{w - 6}", MID, 2, "", f"pps-{key}"))
+    b += [text(x, end + 22, s, 13 if narrow else 16, MID) for x, s in zip(xs, c["times"])]
+    out = svg(key, w, end + 34, c["title"], b)
+    # 矢じりは、線の太さで大きさが変わらない形にして、錆色の版を足す
+    m = lambda i, col: (f'<marker id="pps-{i}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">'
+                        f'<path d="M0,0 L10,5 L0,10 z" fill="{col}"/></marker>')
+    return out[:out.index("<defs>")] + "<defs>" + m(key, MID) + m(key + "-r", RUST) + out[out.index("</defs>"):]
+
+
 if __name__ == "__main__":
+    JOBS = [("idea", idea), ("melos", melos)]
+    for key in CORE:
+        JOBS += [(key, lambda k=key: core(k, False)), (key + "-narrow", lambda k=key: core(k, True))]
     bad = []
-    for name, draw in (("idea", idea), ("melos", melos)):
+    for name, draw in JOBS:
         f, s = OUT / f"project-pattern-state-{name}.svg", draw()
         if "--check" in sys.argv:
             if not f.exists() or f.read_text(encoding="utf-8") != s:
@@ -86,4 +185,4 @@ if __name__ == "__main__":
     if bad:
         print("正本と食い違う：" + "・".join(bad))
         sys.exit(1)
-    print("ステートの図は合っている" if "--check" in sys.argv else "ステートの図を二枚書いた")
+    print("ステートの図は合っている" if "--check" in sys.argv else "ステートの図を書いた")
