@@ -8,9 +8,11 @@
 図は本文にもあり、縮めると字が読めないため。雛形の head の og:image の行も、この道具が書く。
 
 使い方：python3 -I pd/scripts/build-concept-ogp.py [ページの名 …]（省くと全部。rsvg-convert が要る）
-ページを足すとき：PAGES に一行足し、雛形に og:image・twitter:image を書く。図を描き直したら、回し直す。
+ページを足すとき：概念ページは名を付けて回すだけ。やり方のページなどは PAGES に一行足し、雛形に og:image・twitter:image を書く。図を描き直したら、回し直す。
+絵を新しく足したときは、build-reader-lp.py を二度回す（一度目では、行き先より先に組まれたページのカードが絵を拾えない）。
 """
 import html
+import json
 import re
 import subprocess
 import sys
@@ -22,18 +24,18 @@ PD = Path(__file__).resolve().parents[1]
 PAGES = {
     "project-pattern-facade": ("ファサード", "uml-project-pattern-facade"),
     "project-pattern-adapter": ("アダプター", "uml-project-pattern-adapter"),
-    "blind-men-elephant": ("群盲象を評す", "concept-blind-men-elephant-definition"),
-    "structural-similarity": ("構造類似", "concept-structural-similarity-definition"),
-    "three-axes": ("三つの軸で照らす", "concept-three-axes-definition"),
-    "design-patterns": ("デザインパターン", "concept-design-patterns-definition"),
-    "metadesign": ("メタデザイン", "concept-metadesign-definition"),
     "metadesign-names": ("名前で読み分ける", "uml-metadesign-names"),
     "saintification": ("聖人化", "uml-saintification"),
     "decision-guide": ("意思決定のやり方", "uml-decision-guide"),
-    "uml": ("UML", "concept-uml-definition"),
 }
-# 語と定義の箱だけで作る概念ページ（ページの名＝台帳 concept-pages.json の id。語は題から取る）
-BOX_PAGES = ["trust", "anxiety", "unconscious", "metacognition", "julia-set"]
+# 語と定義の箱だけで作る概念ページ：台帳 concept-pages.json の concept のうち、次の二つを除いた全部（語は題から取る）
+OWN_PICTURE = {"debt", "enneagram", "creation-framework", "emotional-processing", "gravity-well"}  # クラス図でない自分の絵があるか、ほかのページの絵を借りている
+NOT_YET = {"interpretation"}  # 定義の箱が工事中。書けたら外す
+BOX_PAGES = [
+    p["id"]
+    for p in json.loads((PD / "knowledge/research/concept-pages/concept-pages.json").read_text(encoding="utf-8"))["pages"]
+    if p["type"] == "concept" and p["html"] and p["id"] not in OWN_PICTURE | NOT_YET
+]
 BOX_LINES = 5  # 箱に置く行の上限。入らない性質は「ほか N つ」とまとめる
 BOX_SIZE = 34  # 箱の字の大きさの下限。これで一行に入らなければ二行に折る
 BOX = (40, 190, 1120, 420)  # 図を収める枠（x・y・幅・高さ）
