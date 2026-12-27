@@ -6,13 +6,13 @@
 <rect x="672" y="34" width="184" height="50" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/>
 <text x="764" y="55" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">目標・成果（To-Be）</text>
 <text x="764" y="76" font-size="16" fill="#334155" text-anchor="middle">信実を見せる</text>
-<path d="M786,86 V159" fill="none" stroke="#a04a2a" stroke-width="2.5" marker-end="url(#pps-melos-two-r)"/>
-<text x="778" y="129" font-size="16" fill="#a04a2a" text-anchor="end" font-weight="700">ずれ</text>
-<path d="M74,244 L216,209 L359,226 L501,205 L644,165 L786,179" fill="none" stroke="#2e3a6e" stroke-width="4"/>
+<path d="M786,86 V138" fill="none" stroke="#a04a2a" stroke-width="2.5" marker-end="url(#pps-melos-two-r)"/>
+<text x="778" y="119" font-size="16" fill="#a04a2a" text-anchor="end" font-weight="700">一度は投げ出した</text>
+<path d="M74,244 L216,209 L359,226 L501,205 L644,174 L786,158" fill="none" stroke="#2e3a6e" stroke-width="4"/>
 <path d="M216,226 L216,310" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#pps-melos-two)"/>
 <path d="M359,313 V246" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#pps-melos-two)"/>
-<path d="M644,313 V185" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#pps-melos-two)"/>
-<path d="M786,313 V199" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#pps-melos-two)"/>
+<path d="M644,313 V194" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#pps-melos-two)"/>
+<path d="M786,313 V178" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#pps-melos-two)"/>
 <rect x="20" y="227" width="108" height="34" rx="8" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
 <text x="74" y="250" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">歩く</text>
 <rect x="162" y="192" width="108" height="34" rx="8" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
@@ -21,10 +21,10 @@
 <text x="359" y="232" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">止まる</text>
 <rect x="447" y="188" width="108" height="34" rx="8" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
 <text x="501" y="211" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">水を飲む</text>
-<rect x="590" y="148" width="108" height="34" rx="8" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
-<text x="644" y="171" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">走る</text>
-<rect x="732" y="162" width="108" height="34" rx="8" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
-<text x="786" y="185" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">着く</text>
+<rect x="590" y="157" width="108" height="34" rx="8" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<text x="644" y="180" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">走る</text>
+<rect x="732" y="141" width="108" height="34" rx="8" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<text x="786" y="164" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">着く</text>
 <text x="6" y="219" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">現状（As-Is）</text>
 <path d="M128,330 H157" fill="none" stroke="#a04a2a" stroke-width="6" marker-end="url(#pps-melos-two-r)"/>
 <text x="145" y="370" font-size="16" fill="#a04a2a" text-anchor="middle" font-weight="700">①圧</text>
