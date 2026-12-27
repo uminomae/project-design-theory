@@ -5,7 +5,7 @@
 - 確かめる約束：「段階での受け取られ方」
 - 使う前の制約：「受け取られ方は推測で、人の段階を決めるためのものではない」
 - 使うときの条件：2 件
-- 確かめる場合：「「構想」」「「プロジェクトデザイン」」「「進め方から見直そう」」「「プロジェクト」」「「成果」」「「プロジェクトマネジメント」」「「計画」」「「デザイン」」「「負債」」「理解が追いつかない差の扱われ方」「「理解負債」の語」「「共感」」「「心理的安全性を高めよう」の聞こえ方」「「心理的安全性を高めよう」が、施策やルールになりやすい形」「「感情」」「区切りの長さの組み方」「計画の置き方の組み方」「決まりの示し方の組み方」「決め方の組み方」「不安への手当ての組み方」「振り返りの組み方」「「Falling」」「「恐れの種類」」「「信頼」」「「Love」」「「知への信頼」」「「思考」」「「空」」「「リーダーシップ」」「「創造の現状分析フレームワーク」」「「人間関係のスキル」」「「葛藤」」「「会議」」「「交渉」」「「根回し」」「「心と身体の間」」「「創造」」「「意識」」「「内発的動機」」「「デザインパターン」」「「構造類似」」「「群盲象を評す」」「「メタデザイン」」「「任せる」」
+- 確かめる場合：「「構想」」「「プロジェクトデザイン」」「「進め方から見直そう」」「「プロジェクト」」「「成果」」「「プロジェクトマネジメント」」「「計画」」「「デザイン」」「「負債」」「理解が追いつかない差の扱われ方」「「理解負債」の語」「「共感」」「「心理的安全性を高めよう」の聞こえ方」「「心理的安全性を高めよう」が、施策やルールになりやすい形」「「感情」」「区切りの長さの組み方」「計画の置き方の組み方」「決まりの示し方の組み方」「決め方の組み方」「不安への手当ての組み方」「振り返りの組み方」「「Falling」」「「恐れの種類」」「「信頼」」「「Love」」「「知への信頼」」「「思考」」「「思考は心理の影響を受ける」」「「空」」「「リーダーシップ」」「「創造の現状分析フレームワーク」」「「人間関係のスキル」」「「葛藤」」「「会議」」「「交渉」」「「根回し」」「「心と身体の間」」「「創造」」「「意識」」「「内発的動機」」「「デザインパターン」」「「構造類似」」「「群盲象を評す」」「「メタデザイン」」「「任せる」」
 - 読み取り元：tests の印の一文（制約）・正本の JSON の項目（場合。一つずつが、目次のページが畳んで並べるテストコード）
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -14,7 +14,7 @@
 <p class="fig-title"><b>段階での受け取られ方の図</b> <a class="info-i" href="#fig-mind-state-words-uml-props" aria-label="段階での受け取られ方の図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-mind-state-words-uml" data-zoom data-zoom-title="段階での受け取られ方の図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1830" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="段階での受け取られ方を、言葉ごとに確かめる図。使う前の制約は、受け取られ方は推測で、人の段階を決めるためのものではないこと。見るものは二つ：根拠にした原典の記述・受け取られ方（推測）。確かめる場合は、言葉ごとの表の一つずつ。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1867" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="段階での受け取られ方を、言葉ごとに確かめる図。使う前の制約は、受け取られ方は推測で、人の段階を決めるためのものではないこと。見るものは二つ：根拠にした原典の記述・受け取られ方（推測）。確かめる場合は、言葉ごとの表の一つずつ。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <a class="uml-link" href="#言葉ごとの受け取られ方" aria-label="使う前の制約を書いた章へ"><title>使う前の制約を書いた章へ</title>
 <path class="uml-link__edge" d="M20,20 H546 L560,34 V96 H20 Z M546,20 V34 H560" fill="#fffbea" stroke="#334155" stroke-width="1.6"/>
@@ -33,8 +33,8 @@
 </a>
 <path d="M560,146 H600 V78 H640" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
 <path d="M910.0,96 V126" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
-<path class="uml-link__edge" d="M640,126 H1166 L1180,140 V1806 H640 Z M1166,126 V140 H1180" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
-<text x="658" y="154" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">確かめる場合 44</text>
+<path class="uml-link__edge" d="M640,126 H1166 L1180,140 V1843 H640 Z M1166,126 V140 H1180" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<text x="658" y="154" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">確かめる場合 45</text>
 <text x="1156" y="154" font-size="13" text-anchor="end" fill="#64748b">正本の JSON の項目から</text>
 <a class="uml-link" href="#msw-word-kousou" aria-label="「「構想」」の項目へ"><title>「「構想」」の項目へ</title>
 <rect class="uml-link__hit" x="650.0" y="160" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
@@ -144,73 +144,77 @@
 <rect class="uml-link__hit" x="650.0" y="1122" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="658.0" y="1146" font-size="15" text-anchor="start" fill="#0f172a">・「思考」</text>
 </a>
-<a class="uml-link" href="heart-sutra.html" aria-label="「「空」」のページへ"><title>「「空」」のページへ</title>
+<a class="uml-link" href="mind-in-thinking.html" aria-label="「「思考は心理の影響を受ける」」のページへ"><title>「「思考は心理の影響を受ける」」のページへ</title>
 <rect class="uml-link__hit" x="650.0" y="1159" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="658.0" y="1183" font-size="15" text-anchor="start" fill="#0f172a">・「空」</text>
+<text class="uml-link__name" x="658.0" y="1183" font-size="15" text-anchor="start" fill="#0f172a">・「思考は心理の影響を受ける」</text>
+</a>
+<a class="uml-link" href="heart-sutra.html" aria-label="「「空」」のページへ"><title>「「空」」のページへ</title>
+<rect class="uml-link__hit" x="650.0" y="1196" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="1220" font-size="15" text-anchor="start" fill="#0f172a">・「空」</text>
 </a>
 <a class="uml-link" href="#msw-word-leadership" aria-label="「「リーダーシップ」」の項目へ"><title>「「リーダーシップ」」の項目へ</title>
-<rect class="uml-link__hit" x="650.0" y="1196" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="658.0" y="1220" font-size="15" text-anchor="start" fill="#0f172a">・「リーダーシップ」</text>
+<rect class="uml-link__hit" x="650.0" y="1233" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="1257" font-size="15" text-anchor="start" fill="#0f172a">・「リーダーシップ」</text>
 </a>
 <a class="uml-link" href="#msw-word-creation-framework" aria-label="「「創造の現状分析フレームワーク」」の項目へ"><title>「「創造の現状分析フレームワーク」」の項目へ</title>
-<rect class="uml-link__hit" x="650.0" y="1233" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="658.0" y="1257" font-size="15" text-anchor="start" fill="#0f172a">・「創造の現状分析フレームワーク」</text>
+<rect class="uml-link__hit" x="650.0" y="1270" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="1294" font-size="15" text-anchor="start" fill="#0f172a">・「創造の現状分析フレームワーク」</text>
 </a>
 <a class="uml-link" href="#msw-word-interpersonal-skills" aria-label="「「人間関係のスキル」」の項目へ"><title>「「人間関係のスキル」」の項目へ</title>
-<rect class="uml-link__hit" x="650.0" y="1270" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="658.0" y="1294" font-size="15" text-anchor="start" fill="#0f172a">・「人間関係のスキル」</text>
+<rect class="uml-link__hit" x="650.0" y="1307" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="1331" font-size="15" text-anchor="start" fill="#0f172a">・「人間関係のスキル」</text>
 </a>
 <a class="uml-link" href="#msw-word-conflict" aria-label="「「葛藤」」の項目へ"><title>「「葛藤」」の項目へ</title>
-<rect class="uml-link__hit" x="650.0" y="1307" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="658.0" y="1331" font-size="15" text-anchor="start" fill="#0f172a">・「葛藤」</text>
+<rect class="uml-link__hit" x="650.0" y="1344" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="1368" font-size="15" text-anchor="start" fill="#0f172a">・「葛藤」</text>
 </a>
 <a class="uml-link" href="#msw-word-meeting" aria-label="「「会議」」の項目へ"><title>「「会議」」の項目へ</title>
-<rect class="uml-link__hit" x="650.0" y="1344" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="658.0" y="1368" font-size="15" text-anchor="start" fill="#0f172a">・「会議」</text>
+<rect class="uml-link__hit" x="650.0" y="1381" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="1405" font-size="15" text-anchor="start" fill="#0f172a">・「会議」</text>
 </a>
 <a class="uml-link" href="#msw-word-negotiation" aria-label="「「交渉」」の項目へ"><title>「「交渉」」の項目へ</title>
-<rect class="uml-link__hit" x="650.0" y="1381" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="658.0" y="1405" font-size="15" text-anchor="start" fill="#0f172a">・「交渉」</text>
+<rect class="uml-link__hit" x="650.0" y="1418" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="1442" font-size="15" text-anchor="start" fill="#0f172a">・「交渉」</text>
 </a>
 <a class="uml-link" href="#msw-word-nemawashi" aria-label="「「根回し」」の項目へ"><title>「「根回し」」の項目へ</title>
-<rect class="uml-link__hit" x="650.0" y="1418" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="658.0" y="1442" font-size="15" text-anchor="start" fill="#0f172a">・「根回し」</text>
+<rect class="uml-link__hit" x="650.0" y="1455" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="1479" font-size="15" text-anchor="start" fill="#0f172a">・「根回し」</text>
 </a>
 <a class="uml-link" href="#msw-word-mind-body-between" aria-label="「「心と身体の間」」の項目へ"><title>「「心と身体の間」」の項目へ</title>
-<rect class="uml-link__hit" x="650.0" y="1455" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="658.0" y="1479" font-size="15" text-anchor="start" fill="#0f172a">・「心と身体の間」</text>
+<rect class="uml-link__hit" x="650.0" y="1492" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="1516" font-size="15" text-anchor="start" fill="#0f172a">・「心と身体の間」</text>
 </a>
 <a class="uml-link" href="#msw-word-creation-definition" aria-label="「「創造」」の項目へ"><title>「「創造」」の項目へ</title>
-<rect class="uml-link__hit" x="650.0" y="1492" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="658.0" y="1516" font-size="15" text-anchor="start" fill="#0f172a">・「創造」</text>
+<rect class="uml-link__hit" x="650.0" y="1529" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="1553" font-size="15" text-anchor="start" fill="#0f172a">・「創造」</text>
 </a>
 <a class="uml-link" href="#msw-word-consciousness" aria-label="「「意識」」の項目へ"><title>「「意識」」の項目へ</title>
-<rect class="uml-link__hit" x="650.0" y="1529" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="658.0" y="1553" font-size="15" text-anchor="start" fill="#0f172a">・「意識」</text>
+<rect class="uml-link__hit" x="650.0" y="1566" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="1590" font-size="15" text-anchor="start" fill="#0f172a">・「意識」</text>
 </a>
 <a class="uml-link" href="#msw-word-intrinsic-motivation" aria-label="「「内発的動機」」の項目へ"><title>「「内発的動機」」の項目へ</title>
-<rect class="uml-link__hit" x="650.0" y="1566" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="658.0" y="1590" font-size="15" text-anchor="start" fill="#0f172a">・「内発的動機」</text>
+<rect class="uml-link__hit" x="650.0" y="1603" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="1627" font-size="15" text-anchor="start" fill="#0f172a">・「内発的動機」</text>
 </a>
 <a class="uml-link" href="#msw-word-design-patterns" aria-label="「「デザインパターン」」の項目へ"><title>「「デザインパターン」」の項目へ</title>
-<rect class="uml-link__hit" x="650.0" y="1603" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="658.0" y="1627" font-size="15" text-anchor="start" fill="#0f172a">・「デザインパターン」</text>
+<rect class="uml-link__hit" x="650.0" y="1640" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="1664" font-size="15" text-anchor="start" fill="#0f172a">・「デザインパターン」</text>
 </a>
 <a class="uml-link" href="#msw-word-structural-similarity" aria-label="「「構造類似」」の項目へ"><title>「「構造類似」」の項目へ</title>
-<rect class="uml-link__hit" x="650.0" y="1640" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="658.0" y="1664" font-size="15" text-anchor="start" fill="#0f172a">・「構造類似」</text>
+<rect class="uml-link__hit" x="650.0" y="1677" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="1701" font-size="15" text-anchor="start" fill="#0f172a">・「構造類似」</text>
 </a>
 <a class="uml-link" href="#msw-word-blind-men-elephant" aria-label="「「群盲象を評す」」の項目へ"><title>「「群盲象を評す」」の項目へ</title>
-<rect class="uml-link__hit" x="650.0" y="1677" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="658.0" y="1701" font-size="15" text-anchor="start" fill="#0f172a">・「群盲象を評す」</text>
+<rect class="uml-link__hit" x="650.0" y="1714" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="1738" font-size="15" text-anchor="start" fill="#0f172a">・「群盲象を評す」</text>
 </a>
 <a class="uml-link" href="#msw-word-metadesign" aria-label="「「メタデザイン」」の項目へ"><title>「「メタデザイン」」の項目へ</title>
-<rect class="uml-link__hit" x="650.0" y="1714" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="658.0" y="1738" font-size="15" text-anchor="start" fill="#0f172a">・「メタデザイン」</text>
+<rect class="uml-link__hit" x="650.0" y="1751" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="1775" font-size="15" text-anchor="start" fill="#0f172a">・「メタデザイン」</text>
 </a>
 <a class="uml-link" href="#msw-word-letting-design" aria-label="「「任せる」」の項目へ"><title>「「任せる」」の項目へ</title>
-<rect class="uml-link__hit" x="650.0" y="1751" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="658.0" y="1775" font-size="15" text-anchor="start" fill="#0f172a">・「任せる」</text>
+<rect class="uml-link__hit" x="650.0" y="1788" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="1812" font-size="15" text-anchor="start" fill="#0f172a">・「任せる」</text>
 </a>
 </svg>
 <figcaption>使う前の制約・見るもの・確かめる場合（印と JSON の項目から描いた図）</figcaption>

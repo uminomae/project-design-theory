@@ -228,6 +228,10 @@ body:not(.reader-flow) .draft-banner a { color: var(--navy); text-decoration: un
     height: auto;
 }
 
+/* 題の下の絵：head の og:image を「ざっくりいうと」の後に見せる。組み立て（build-reader-lp.py の mark_og_image）が置く（2026-12-27） */
+.reader-og { margin: 1.5rem 0; }
+.reader-og img { display: block; width: 100%; height: auto; border-radius: 8px; }
+
 /* 小さな図（棒や数の少ないグラフ）：幅いっぱいに広げず、26rem までにして真ん中に置く。図の svg・img に付ける（このサイトの歩み・2026-12-20。意思決定・負債・理解負債・野中の図も） */
 svg.fig-compact,
 img.fig-compact {

@@ -13,7 +13,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="wef-2027-skills.html#wf-table">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">2032 年に求められるスキルと、このサイトの読み物：16 のスキルと、当たるページ</span><span class="reader-linkcard__sub">報告が挙げるスキル 16 に、このサイトのページを当てた表。人材管理の行は「候補」で、このページはその中身を四つの働きに分けて見直します。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/wef-2027-skills.html#wf-table</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">2032 年に求められるスキルと、このサイトの読み物：伸ばしたいスキルは、どのページで読めるか</span><span class="reader-linkcard__sub">報告が挙げるスキル 16 に、このサイトのページを当てた表。人材管理の行は「候補」で、このページはその中身を四つの働きに分けて見直します。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/wef-2027-skills.html#wf-table</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="competency-frameworks.html#cf-method">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">公的な能力の枠組みで測った、このサイトの範囲：物差し</span><span class="reader-linkcard__sub">国・国際機関・団体が出した能力の枠組みに、このサイトのページを当てた結果。このページの物差しは、ここから借りています。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/competency-frameworks.html#cf-method</span></span>

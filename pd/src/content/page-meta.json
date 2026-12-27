@@ -186,6 +186,9 @@
   "reader/creation-framework.html": [
    "class"
   ],
+  "reader/creative-mind.html": [
+   "class"
+  ],
   "reader/creative-thinking-en.html": [
    "class"
   ],
@@ -507,6 +510,9 @@
   "reader/middle-voice.html": [
    "class"
   ],
+  "reader/mind-in-thinking.html": [
+   "class"
+  ],
   "reader/mind-state-words.html": [
    "tests"
   ],
@@ -572,6 +578,9 @@
   ],
   "reader/psyche-asis-en.html": [
    "operations"
+  ],
+  "reader/psyche-asis-loop.html": [
+   "interface"
   ],
   "reader/psyche-asis-summary.html": [
    "operations"
@@ -671,6 +680,9 @@
   ],
   "reader/stages-defense.html": [
    "interface"
+  ],
+  "reader/state-loop.html": [
+   "class"
   ],
   "reader/structural-similarity.html": [
    "class"

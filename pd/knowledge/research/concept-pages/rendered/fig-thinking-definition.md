@@ -4,7 +4,7 @@
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「思考」
 - 性質（属性）：「定義の群」「多く出る働き」「場所の言い方」「芯の候補」「幅」
-- つながり（関連）：「創造的思考」「推論」「感情処理」
+- つながり（関連）：「創造的思考」「推論」「感情処理」「思考への心理の影響」
 - 区別するもの：「思う」
 - 制約：「二十の全部に共通する芯と読まない」
 - 下位の組（言い方）：「魂の中の対話と知」「意識のすべて」「比べて結び、判断する」「頭の中の表象と問題解決」「根拠に照らす」「体と頭の外」「一つずつ意図して進める」「このサイトの一旦の定義」
@@ -17,7 +17,7 @@
 <p class="fig-title"><b>思考のクラス図</b> <a class="info-i" href="#fig-thinking-definition-props" aria-label="思考のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-thinking-definition" data-zoom data-zoom-title="思考のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 804" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に Class「思考」（定義の群・多く出る働き・場所の言い方・芯の候補・幅）があり、下位の分け方として七つの群とこのサイトの一旦の定義（強めて描く）が並びます。「思う」との区別の線、創造的思考・推論・感情処理とのつながりの線、満たす約束の interface（段階の受け取られ方）への実現の線、創造の5段階（保留）の状態を書いた注釈、一つの制約の注があります。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 804" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に Class「思考」（定義の群・多く出る働き・場所の言い方・芯の候補・幅）があり、下位の分け方として七つの群とこのサイトの一旦の定義（強めて描く）が並びます。「思う」との区別の線、創造的思考・推論・感情処理・思考への心理の影響とのつながりの線、満たす約束の interface（段階の受け取られ方）への実現の線、創造の5段階（保留）の状態を書いた注釈、一つの制約の注があります。">
 <rect width="1440" height="804" fill="#ffffff"/>
 <rect x="612.9" y="110" width="454.2" height="358" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">思考</text>
@@ -68,10 +68,17 @@
 </a>
 <text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">同じ処理の段の、心の側</text>
 <polyline points="230,234.0 476,234.0 612.9,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="mind-in-thinking.html" aria-label="思考への心理の影響のページへ"><title>思考への心理の影響のページへ</title>
 <rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">思う</text>
-<text x="256" y="311.0" font-size="15" text-anchor="start" fill="#334155">«区別» 情や感覚・瞬間の判断</text>
-<polyline points="612.9,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="325.0" font-size="18" text-anchor="middle" fill="#0f172a">思考への心理の影響</text>
+<path transform="translate(210 296) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="311.0" font-size="13" text-anchor="start" fill="#334155">考えが、体や心の状態から受けるもの</text>
+<polyline points="230,318.0 476,318.0 612.9,318.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<rect x="20" y="376" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">思う</text>
+<text x="256" y="395.0" font-size="15" text-anchor="start" fill="#334155">«区別» 情や感覚・瞬間の判断</text>
+<polyline points="612.9,402.0 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>

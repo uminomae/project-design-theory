@@ -232,9 +232,9 @@ Claude は、12 月 17 日に一枚で試し、その日のうちに 37 枚へ�
 
 収まらなかった例は、能力のページです。はじめは「思考とは」を案内役にして、推論などをその下に並べていました。定義を確かめると、思考は、頭脳の能力と同じ意味ではありませんでした。そこで「頭脳の能力とされてきたもの」という括りを立て、「思考とは」をその下へ移しました。
 
-サイトの全体で上に置いたのは、はじめに切り取った<strong>Love駆動開発</strong>です。あとから数えると、UML の線もいちばん多く集まっていました。12 月 28 日の図では、30 の概念とじかにつながり、線をたどれば、ほかの 145 の概念とやり方のうち 136 に届きます。
+サイトの全体で上に置いたのは、はじめに切り取った<strong>Love駆動開発</strong>です。あとから数えると、UML の線もいちばん多く集まっていました。12 月 28 日の「UML全体図」では、30 の概念とじかにつながっています。
 
-サイトには、Love駆動開発を記述するために一筆書きで書いたものとは、別のクラスもあります。このサイトの作りの解説や、AI 協働のやり方などです。線の届いていない 9 のうち、8 はそれらです。
+サイトには、Love駆動開発を記述するために一筆書きで書いたものとは、別のクラスもあります。このサイトの作りの解説や、AI 協働のやり方などです。いまは、Love駆動開発とはつながっていません。
 
 <details id="oj-fig-lift" data-peek hidden><summary>図の読み方：Love駆動開発を、上に置く</summary>
 
@@ -246,9 +246,9 @@ Claude は、12 月 17 日に一枚で試し、その日のうちに 37 枚へ�
 
 <figure class="glow-card reader-figure" data-zoom data-zoom-title="Love駆動開発を、上に置く"><p class="fig-title"><b>Love駆動開発を、上に置く</b> <a class="info-i" href="#oj-fig-lift" aria-label="図「Love駆動開発を、上に置く」の読み方"></a></p><svg xmlns="http://www.w3.org/2000/svg" class="fig-compact fig-w30" viewBox="0 0 450 224" role="img" aria-label="Love駆動開発が上にあり、信頼、心理的安全性、感情処理、止観の四つが、その下にぶら下がる。下の四つどうしを結ぶ三本の点線には、チームと二人のあいだ、思ったことを言えるか、整えて気づく行動、という名前が付いている"><g stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"><path d="M225 32L54 128"/><path d="M225 32L168 128"/><path d="M225 32L282 128"/><path d="M225 32L396 128"/></g><g stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" stroke-dasharray="5 4" fill="none"><path d="M54 146Q111 196 156 146"/><path d="M180 146Q225 232 270 146"/><path d="M294 146Q339 196 396 146"/></g><ellipse cx="225" cy="32" rx="64" ry="18" style="fill:var(--white);stroke:var(--coral)" stroke-width="1.5"/><text x="225" y="37" text-anchor="middle" font-size="13" fill="var(--ink)">Love駆動開発</text><ellipse cx="54" cy="128" rx="50" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="54" y="133" text-anchor="middle" font-size="13" fill="var(--ink)">信頼</text><ellipse cx="168" cy="128" rx="50" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="168" y="133" text-anchor="middle" font-size="13" fill="var(--ink)">心理的安全性</text><ellipse cx="282" cy="128" rx="50" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="282" y="133" text-anchor="middle" font-size="13" fill="var(--ink)">感情処理</text><ellipse cx="396" cy="128" rx="50" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="396" y="133" text-anchor="middle" font-size="13" fill="var(--ink)">止観</text><text x="92" y="192" text-anchor="middle" font-size="12" fill="var(--ink)">チームと二人のあいだ</text><text x="225" y="212" text-anchor="middle" font-size="12" fill="var(--ink)">思ったことを言えるか</text><text x="350" y="192" text-anchor="middle" font-size="12" fill="var(--ink)">整えて気づく行動</text></svg></figure>
 
-ページの形も変わりました。Love駆動開発は、はじめは一枚の長い読み物でした。いまは、ほとんどの章の本文が別のページに分かれ、元のページには、章の題と短い案内、行き先へのリンクが残っています。長い読み物が、入口になりました。
+ページの形も変わりました。Love駆動開発は、はじめは一枚の長い読み物でした。いまは、ほとんどの章の本文が別のページに分かれ、元のページには、章の題と短い案内、行き先へのリンクが残っています。長い読み物が、入口になりました。HOME の「言葉から探す」にも、線でつないだ図を置きました。言葉を選ぶと、つながる言葉とページへ進めます。
 
-まだの所もあります。初めての人が、章の題だけで行き先を選べるかは、確かめていません。
+まだの所もあります。どの概念とどの概念をつなぐかは、そのつど本文を読んで決めてきました。だれが当てても同じ線になるような<strong>接続のルール</strong>は、いま作っているところです。図の線も、それに合わせて変わります。初めての人が、章の題だけで行き先を選べるかも、確かめていません。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/project-pattern-facade.html">
@@ -256,6 +256,9 @@ Claude は、12 月 17 日に一枚で試し、その日のうちに 37 枚へ�
 </a>
 <a class="reader-linkcard glow-link" href="../reader/love-driven-dev.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β</span><span class="reader-linkcard__sub">持ち上げたあとの、入口のページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="../reader/uml-overview.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">UML全体図</span><span class="reader-linkcard__sub">概念とやり方のページを、線でつないだ一枚の図。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/uml-overview.html</span></span>
 </a>
 </div>
 

@@ -210,9 +210,9 @@ export function mountLinkcardSummaries(root = document) {
         button.setAttribute('aria-label', ui.buttonLabel(name));
         button.setAttribute('aria-haspopup', 'dialog');
         button.addEventListener('click', () => {
-            /* 図のカード（data-page-relations）は、字の概要の代わりに、図の小窓を開く */
-            if (card.hasAttribute('data-page-relations')) {
-                import('../page-relations.js').then((m) => m.openRelations(card, button));
+            /* 図のカード（data-uml-overview-peek）は、字の概要の代わりに、図の小窓を開く */
+            if (card.hasAttribute('data-uml-overview-peek')) {
+                import('./uml-overview.js').then((m) => m.openDialog(button)).catch((error) => { console.error(error); location.href = card.href; });
                 return;
             }
             openPageSummary({ href: card.getAttribute('href'), opener: button, title: name })

@@ -68,6 +68,15 @@
     text-underline-offset: 0.2em;
 }
 
+/* 章「言葉から探す」：図が入る前から場所を取り、下の章が動かないようにする（2026-12-27） */
+.content-section--words .overview-text {
+    margin-bottom: 1.5rem;
+}
+
+.home-words {
+    min-height: 860px;
+}
+
 /* === Grid === */
 .grid {
     display: grid;

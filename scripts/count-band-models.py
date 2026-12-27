@@ -14,16 +14,23 @@
   語の頭の大小をそろえて数える（claude opus 5.5 も Opus 5.5）。モデルの名でない語（Claude Code など）は名の無い trailer と同じに扱う。
 - git が失敗したら止める。数えたページが 0 なら、照らしも生成の fill() も止める（黙って「記録はありません」で埋めない。2026-12-18）。
 - ほかのモデルや、モデルの名が無い trailer（Claude <…>）の commit もあれば「ほか」（英語版は and others）。
+- 数えた名が今の帯と違っても、すぐには変えない（2026-12-27）。帯の名は文責なので、名の変わる側のモデルがページの全文を
+  レビューし、直しを入れてから --accept で台帳（pd/content/byline-reviews.json）に足す。それまでは今の名のまま「レビュー待ち」と知らせる。
+  絵や部品の行のような機械的な commit で数が動いても、読んでいないモデルの名は出ない。
 - 一つも無ければ「Claude。モデルの記録はありません」（英語版は Claude; no record of the model）。
 
 使い方：
   python3 scripts/count-band-models.py          食い違いの数だけ知らせる（止めない）
   python3 scripts/count-band-models.py --list   食い違うページと、数えた内訳も出す
+  python3 scripts/count-band-models.py --accept <ページの html の、根からの道> --model "Opus 5.6" --checked "何を確かめたか"
+                                                全文をレビューしたあとに足す。足したら帯を作る道具を回し直す
   python3 scripts/count-band-models.py --fix    手書きの帯のページ（page_marks.BAND_HANDWRITTEN）を直す。
                                                  生成のページは、帯を作る道具を回し直すよう案内する（雛形には <!--MODEL--> しか無い）
 """
 import collections
+import datetime
 import glob
+import json
 import os
 import re
 import subprocess
@@ -36,6 +43,8 @@ from page_marks import BAND_HANDWRITTEN, BAND_RE, SOURCE_RE, band_is_en  # noqa:
 TRAILER = re.compile(r"^Co-Authored-By:\s*Claude(?:\s+([^<]+?))?\s*<", re.I | re.M)
 # モデルの名の形（.githooks/commit-msg と同じ）：系列の名と版。括弧書きは normalize() が外す
 MODEL_NAME = re.compile(r"^(Fable|Opus|Sonnet|Haiku)(?: \d+(?:\.\d+)*)?$")
+LEDGER = os.path.join(REPO, "pd/content/byline-reviews.json")  # 名を変える前のレビューの台帳
+NO_RECORD = ("Claude。モデルの記録はありません", "Claude; no record of the model")
 JA = re.compile(r"AI（([^）]*)）")
 EN = re.compile(r"AI \(([^)]*)\)")
 
@@ -129,6 +138,56 @@ def expected(models, unnamed, en):
     return f"Claude {top}" + (" ほか" if others else "")
 
 
+def ledger():
+    with open(LEDGER, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def current_name(rel, en):
+    """今のページの帯に出ているモデル名。ページか帯が無ければ None。"""
+    try:
+        with open(os.path.join(REPO, rel), encoding="utf-8") as f:
+            page = f.read()
+    except FileNotFoundError:
+        return None
+    for b in BAND_RE.finditer(page):
+        if band_is_en(b.group(1)) == en:
+            m = (EN if en else JA).search(b.group(1))
+            return m.group(1) if m else None
+    return None
+
+
+def settled(rel, now, want):
+    """帯に出す名。名が変わるときは、レビューの台帳のいちばん新しい行が want を認めていれば want、無ければ今の名のまま。"""
+    if now is None or now == want or now in NO_RECORD or "<!--" in now:
+        return want
+    rows_ = ledger()["pages"].get(rel, [])
+    return want if rows_ and want in rows_[-1]["names"] else now
+
+
+def accept(rel, model, note):
+    """rel を model が全文レビューした、と台帳に足す。note は、何を確かめたか。"""
+    found = [r for r in rows() if r[0] == rel]
+    if not found:
+        sys.exit(f"ERROR: {rel} は、帯のある公開のページに無い")
+    name = normalize(model)
+    models, wants = found[0][3], sorted({r[2] for r in found})
+    if not name:
+        sys.exit(f"ERROR: モデルの名の形でない：{model}（例：Opus 5.6）")
+    if name not in models:
+        sys.exit(f"ERROR: {name} は、このページの commit の記録に無い（{dict(models)}）")
+    top = sorted(models.items(), key=lambda x: (-x[1], x[0]))[0][0]
+    changes_top = any(f"Claude {top}" != re.sub(r"( ほか| and others)$", "", r[1]) for r in found)
+    if changes_top and name != top:
+        sys.exit(f"ERROR: いちばん多いモデルが {top} に変わるので、レビューは {top} が行う")
+    data = ledger()
+    data["pages"].setdefault(rel, []).append({"names": wants, "model": f"Claude {name}", "date": datetime.date.today().isoformat(), "checked": note})
+    data["pages"] = dict(sorted(data["pages"].items()))
+    with open(LEDGER, "w", encoding="utf-8") as f:
+        f.write(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+    print(f"足した：{rel}（{'・'.join(wants)}）。帯を作る道具を回し直す")
+
+
 def fill(page_html, rel_out):
     """生成の途中の頁の帯にある <!--MODEL--> を、数えた名で埋める（段 E・2026-12-18）。
 
@@ -141,7 +200,8 @@ def fill(page_html, rel_out):
         en = "AI (<!--MODEL-->)" in band
         srcs = [x for x in SOURCE_RE.findall(band) if os.path.exists(os.path.join(REPO, x))]
         models, unnamed = tally(srcs + templates(rel_out))
-        return band.replace("<!--MODEL-->", expected(models, unnamed, en))
+        name = settled(rel_out, current_name(rel_out, en), expected(models, unnamed, en))
+        return band.replace("<!--MODEL-->", name)
     if not touched():
         sys.exit("ERROR: commit の履歴から、触れたファイルが一つも読めない。帯のモデル名を埋めずに止める（count-band-models.py）")
     return BAND_RE.sub(one, page_html)
@@ -190,6 +250,11 @@ GENERATOR = {
 
 
 def main():
+    if "--accept" in sys.argv:
+        a = sys.argv
+        if any(k not in a or a[-1] == k for k in ("--accept", "--model", "--checked")):
+            sys.exit('使い方: --accept <ページの html の、根からの道> --model "Opus 5.6" --checked "何を確かめたか"')
+        return accept(*(a[a.index(k) + 1] for k in ("--accept", "--model", "--checked")))
     bad = []
     n = 0
     for rel, now, want, models, unnamed, paths in rows():
@@ -198,16 +263,22 @@ def main():
             bad.append((rel, now, want, models, unnamed, paths))
     if n == 0:
         sys.exit("ERROR: 帯のある公開のページが一つも数えられない。照らさずに止める（count-band-models.py）")
-    print(f"知らせ（帯の文責のモデル名・§10.1。止めない。生成のページは帯を作る道具を回し直す・手書きの帯は --fix）：{n} ページのうち、数えた名と帯が食い違う {len(bad)}")
+    wait = [x for x in bad if settled(x[0], x[1], x[2]) != x[2]]
+    print(f"知らせ（帯の文責のモデル名・§10.1。止めない）：{n} ページのうち、名を変える前のレビュー待ち {len(wait)}・"
+          f"作り直せばそろう {len(bad) - len(wait)}（生成のページは帯を作る道具を回し直す・手書きの帯は --fix）")
     if "--list" in sys.argv:
         for rel, now, want, models, unnamed, paths in bad:
-            print(f"  {rel}：帯「{now}」・数えた名「{want}」（{dict(models)}・名の無い commit {unnamed}・{', '.join(paths)}）")
+            state = "レビュー待ち" if settled(rel, now, want) != want else "作り直す"
+            print(f"  {state} {rel}：帯「{now}」・数えた名「{want}」（{dict(models)}・名の無い commit {unnamed}・{', '.join(paths)}）")
     if "--fix" in sys.argv:
         tools = set()
         for rel, now, want, models, unnamed, paths in bad:
             if rel not in BAND_HANDWRITTEN:
                 # 生成のページの雛形・原稿には <!--MODEL--> しか無い。帯を作る道具を回せば、数えた名で埋まる
                 tools.add(GENERATOR.get(rel.split("/")[0], "帯を作る道具"))
+                continue
+            if settled(rel, now, want) != want:
+                print(f"  レビュー待ちなので変えない：{rel}（{now} → {want}）")
                 continue
             f = os.path.join(REPO, rel)
             s = open(f, encoding="utf-8").read()

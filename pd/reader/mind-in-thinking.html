@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/mind-in-thinking.html を直接編集しないでください。
+  正本:   knowledge/research/mind-in-thinking/READER-mind-in-thinking.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「思考は心理の影響を受けるのか」のページです。思考が、体の状態・感情・心の守り・性格・発達の段階・信頼から受ける影響を一枚で見渡す、pjdhiro の見方をまとめた概念ページ（工事中）。考えの何が変わるか、助けになる面、影響に気づく道を並べ、心理と思考のつなぎ方を書き溜める。
+  本人の言葉は、どれもほかのページに出ているもの。六つの所の分け方は Claude の整理。研究の細かな条件と反論は、リンク先のページにある。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-view">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="own-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
+    <title>思考は心理の影響を受けるのか | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/mind-in-thinking.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="思考が、体の状態・感情・心の守り・性格・発達の段階・信頼から受ける影響を一枚で見渡す、pjdhiro の見方をまとめた概念ページ（工事中）。考えの何が変わるか、助けになる面、影響に気づく道を並べ、心理と思考のつなぎ方を書き溜める。">
+    <meta property="og:title" content="思考は心理の影響を受けるのか">
+    <meta property="og:description" content="思考が、体の状態・感情・心の守り・性格・発達の段階・信頼から受ける影響を一枚で見渡す、pjdhiro の見方をまとめた概念ページ（工事中）。考えの何が変わるか、助けになる面、影響に気づく道を並べ、心理と思考のつなぎ方を書き溜める。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/mind-in-thinking.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/mind-in-thinking.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="思考は心理の影響を受けるのか：変わるもの = 考えの広さ・向き・受け取り方">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/mind-in-thinking.png">
+    <meta name="twitter:title" content="思考は心理の影響を受けるのか">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-24">
+    <meta property="article:modified_time" content="2026-12-27">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "思考は心理の影響を受けるのか",
+          "description": "思考が、体の状態・感情・心の守り・性格・発達の段階・信頼から受ける影響を一枚で見渡す、pjdhiro の見方をまとめた概念ページ（工事中）。考えの何が変わるか、助けになる面、影響に気づく道を並べ、心理と思考のつなぎ方を書き溜める。",
+          "keywords": "思考, 心理, 感情, 防衛機制, 性格, 自我の発達段階, 信頼, 気質, 概念ページ, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/mind-in-thinking.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/mind-in-thinking.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "思考は心理の影響を受けるのか", "url": "https://uminomae.github.io/project-design-theory/reader/mind-in-thinking.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "ja",
+          "datePublished": "2026-12-24",
+          "dateModified": "2026-12-27",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "思考は心理の影響を受けるのか"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「思考は心理の影響を受けるのか」のページです。思考が、体の状態・感情・心の守り・性格・発達の段階・信頼から受ける影響を一枚で見渡す、pjdhiro の見方をまとめた概念ページ（工事中）。考えの何が変わるか、助けになる面、影響に気づく道を並べ、心理と思考のつなぎ方を書き溜める。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-27<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/mind-in-thinking/READER-mind-in-thinking.md">GitHub の原稿</a><br>
+                注記：まだ中途半端なページです。題は仮です。「心理と思考を、どうつなぐか」は書き溜めの途中です。
+            </div>
+            <header class="reader-hero">
+                <h1>思考は心理の影響を受けるのか <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">考えは、心の影響を、どこから、どのように受けるのか</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="mt-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の見方を Claude がまとめ、思考が心理からどんな影響を受けるのかを、一枚で見渡せるように解説しています。</p>
+<p>問い：考えは、心の影響を、どこから、どのように受けるのでしょうか。</p>
+<p>今のところの答え：体の状態、感情、心の守り、性格、発達の段階、信頼から入り込み、考えの広さや向きや受け取り方を変えるようです。</p>
+<p>骨格：思考が心の上で動くという見方から始め、入り込む所を一つずつ見て、助けになる面と気づく道へ進みます。後半で、心理と思考のつなぎ方を見ます。</p>
+</div>
+
+<figure class="reader-og"><img src="../assets/ogp/mind-in-thinking.png" width="1200" height="630" alt="思考は心理の影響を受けるのか：変わるもの = 考えの広さ・向き・受け取り方" decoding="async"></figure>
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>知識は、人から人へ、信頼という心の側に乗って運ばれます（「<a href="knowledge-trust.html#kt-knot">知への信頼とは</a>」）。では、その知識を使う思考は、心とどうつながっているのでしょうか。同じ人が同じことを考えても、おなかがすいている日と、落ち着いている日では、違う答えが出ることがあります。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>このサイトは、思考を、体や心の信号の上で動くものとして見ています。思考に届くのは、信号や感情が処理された結果で、その途中は本人に見えにくいようです。考えることそのものが、心を守るために使われることもあります。</p>
+<p>影響は、妨げになるだけではありません。選ぶものを絞り、考えの始まりにもなります。影響を無くすより、気づくことのほうに、できることがありそうです。</p>
+</div>
+
+<details id="fig-mind-in-thinking-definition-props" data-peek hidden><summary>思考への心理の影響のクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
+<li>クラス：「思考への心理の影響」</li>
+<li>性質（属性）：「変わるもの」</li>
+<li>つながり（関連）：「感情処理」「生存と信頼の信号」「意思決定」「心理的防衛機制」「性格」「自我の発達段階」「信頼」「メタ認知」「知への信頼」「思考」「創造的思考」「創造的心理」</li>
+<li>制約：「影響を受けることを、間違うことと読まない」「状態が、考えの答えを一つに決めると読まない」「読み替えの表を、人の心を言い当てるものと読まない」</li>
+<li>下位の組（入り込む所）：「体の状態」「感情」「心の守り」「性格」「発達の段階」「信頼」</li>
+<li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>思考への心理の影響のクラス図</b> <a class="info-i" href="#fig-mind-in-thinking-definition-props" aria-label="思考への心理の影響のクラス図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-mind-in-thinking-definition" data-zoom data-zoom-title="思考への心理の影響のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1140" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「思考への心理の影響」のクラスがあります。性質は、「変わるもの」（考えの広さ・向き・受け取り方）です。下位の組「入り込む所」に、「体の状態」「感情」「心の守り」「性格」「発達の段階」「信頼」が並びます。つながりの線が、「感情処理」（思考は、感情が処理された結果の上で動く）、「生存と信頼の信号」（体の内側の信号が、相手の見え方に入り込む）、「意思決定」（感情に結びついた信号が、選択肢を絞るという仮説）、「心理的防衛機制」（考えることが、守るために使われる）、「性格」（思い込みの枠が、出来事を読む濾し器になる）、「自我の発達段階」（何を考えの対象にできるかが変わる）、「信頼」（何を確かめずに受け取るかに関わる）、「メタ認知」（自分がどんな状態で考えているかを見る）、「知への信頼」（知識を信頼が運ぶ、という見方から問いを立てた）、「思考」（考えが、どんな心の上で動くかを見る）、「創造的思考」（創造的思考も、同じ影響を受ける）、「創造的心理」（新しいものが生まれる時の、心の側）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める三つの制約の注があります：「影響を受けることを、間違うことと読まない」「状態が、考えの答えを一つに決めると読まない」「読み替えの表を、人の心を言い当てるものと読まない」。">
+<rect width="1440" height="1140" fill="#ffffff"/>
+<rect x="622.4" y="333.0" width="435.2" height="134" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="377.0" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">思考への心理の影響</text>
+<rect x="622.4" y="247.0" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="697.4" y="264.0" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="697.4" y="284.0" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="697.4,293.0 697.4,333.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M689.4,317.0 L697.4,333.0 L705.4,317.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="707.4" y="317.0" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="622.4" y1="401.0" x2="1057.6" y2="401.0" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#思考が心理の影響を受けることを一旦どう定義するか" aria-label="性質「変わるもの」の章へ"><title>性質「変わるもの」の章へ</title>
+<rect class="uml-link__hit" x="628.4" y="408.0" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="640.4" y="442.0" font-size="19" text-anchor="start" fill="#0f172a">変わるもの = 考えの広さ・向き・受け取り方</text>
+</a>
+<a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
+<rect x="20" y="40" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="69.0" font-size="18" text-anchor="middle" fill="#0f172a">感情処理</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="55.0" font-size="12" text-anchor="start" fill="#334155">思考は、感情が処理された結果の上で動く</text>
+<polyline points="230,62.0 476,62.0 622.4,347.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="survival-trust-signals.html" aria-label="生存と信頼の信号のページへ"><title>生存と信頼の信号のページへ</title>
+<rect x="20" y="100" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="129.0" font-size="18" text-anchor="middle" fill="#0f172a">生存と信頼の信号</text>
+<path transform="translate(210 104) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="115.0" font-size="11" text-anchor="start" fill="#334155">体の内側の信号が、相手の見え方に入り込む</text>
+<polyline points="230,122.0 476,122.0 622.4,347.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="decision-making.html" aria-label="意思決定のページへ"><title>意思決定のページへ</title>
+<rect x="20" y="160" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="189.0" font-size="18" text-anchor="middle" fill="#0f172a">意思決定</text>
+<path transform="translate(210 164) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="160.0" font-size="13" text-anchor="start" fill="#334155">感情に結びついた信号が、</text>
+<text x="238" y="175.0" font-size="13" text-anchor="start" fill="#334155">選択肢を絞るという仮説</text>
+<polyline points="230,182.0 476,182.0 622.4,347.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="defense-mechanisms.html" aria-label="心理的防衛機制のページへ"><title>心理的防衛機制のページへ</title>
+<rect x="20" y="220" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="249.0" font-size="18" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
+<path transform="translate(210 224) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="235.0" font-size="14" text-anchor="start" fill="#334155">考えることが、守るために使われる</text>
+<polyline points="230,242.0 476,242.0 622.4,347.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="personality.html" aria-label="性格のページへ"><title>性格のページへ</title>
+<rect x="20" y="280" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="309.0" font-size="18" text-anchor="middle" fill="#0f172a">性格</text>
+<path transform="translate(210 284) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="295.0" font-size="11" text-anchor="start" fill="#334155">思い込みの枠が、出来事を読む濾し器になる</text>
+<polyline points="230,302.0 476,302.0 622.4,347.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
+<rect x="20" y="340" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="369.0" font-size="18" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
+<path transform="translate(210 344) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="355.0" font-size="14" text-anchor="start" fill="#334155">何を考えの対象にできるかが変わる</text>
+<polyline points="230,362.0 476,362.0 622.4,362.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="trust.html" aria-label="信頼のページへ"><title>信頼のページへ</title>
+<rect x="20" y="400" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="429.0" font-size="18" text-anchor="middle" fill="#0f172a">信頼</text>
+<path transform="translate(210 404) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="415.0" font-size="14" text-anchor="start" fill="#334155">何を確かめずに受け取るかに関わる</text>
+<polyline points="230,422.0 476,422.0 622.4,422.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="metacognition.html" aria-label="メタ認知のページへ"><title>メタ認知のページへ</title>
+<rect x="20" y="460" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="489.0" font-size="18" text-anchor="middle" fill="#0f172a">メタ認知</text>
+<path transform="translate(210 464) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="475.0" font-size="12" text-anchor="start" fill="#334155">自分がどんな状態で考えているかを見る</text>
+<polyline points="230,482.0 476,482.0 622.4,453.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="knowledge-trust.html" aria-label="知への信頼のページへ"><title>知への信頼のページへ</title>
+<rect x="20" y="520" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="549.0" font-size="18" text-anchor="middle" fill="#0f172a">知への信頼</text>
+<path transform="translate(210 524) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="520.0" font-size="13" text-anchor="start" fill="#334155">知識を信頼が運ぶ、という見方から問</text>
+<text x="238" y="535.0" font-size="13" text-anchor="start" fill="#334155">いを立てた</text>
+<polyline points="230,542.0 476,542.0 622.4,453.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="thinking.html" aria-label="思考のページへ"><title>思考のページへ</title>
+<rect x="20" y="580" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="609.0" font-size="18" text-anchor="middle" fill="#0f172a">思考</text>
+<path transform="translate(210 584) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="595.0" font-size="13" text-anchor="start" fill="#334155">考えが、どんな心の上で動くかを見る</text>
+<polyline points="230,602.0 476,602.0 622.4,453.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="creative-thinking.html" aria-label="創造的思考のページへ"><title>創造的思考のページへ</title>
+<rect x="20" y="640" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="669.0" font-size="18" text-anchor="middle" fill="#0f172a">創造的思考</text>
+<path transform="translate(210 644) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="655.0" font-size="15" text-anchor="start" fill="#334155">創造的思考も、同じ影響を受ける</text>
+<polyline points="230,662.0 476,662.0 622.4,453.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="creative-mind.html" aria-label="創造的心理のページへ"><title>創造的心理のページへ</title>
+<rect x="20" y="700" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="729.0" font-size="18" text-anchor="middle" fill="#0f172a">創造的心理</text>
+<path transform="translate(210 704) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="715.0" font-size="14" text-anchor="start" fill="#334155">新しいものが生まれる時の、心の側</text>
+<polyline points="230,722.0 476,722.0 622.4,453.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
+<rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+</a>
+<polyline points="1057.6,357.0 1130,357.0 1130,68 1154.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,68 L1154.0,76.0 L1154.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<rect x="1170" y="120" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+</a>
+<polyline points="1057.6,357.0 1130,357.0 1130,148 1154.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,148 L1154.0,156.0 L1154.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<polyline points="840,776 840.0,483.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,467.0 L848.0,483.0 L832.0,483.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="768" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 入り込む所</text>
+<line x1="12" y1="776" x2="1275.0" y2="776" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="776" x2="405.0" y2="810" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#体の状態考えられる広さが変わる" aria-label="「体の状態」の章へ"><title>「体の状態」の章へ</title>
+<rect x="275.0" y="810" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="845" font-size="17" text-anchor="middle" fill="#0f172a">体の状態</text>
+</a>
+<line x1="695.0" y1="776" x2="695.0" y2="810" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#感情選ぶものが絞られる" aria-label="「感情」の章へ"><title>「感情」の章へ</title>
+<rect x="565.0" y="810" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="845" font-size="17" text-anchor="middle" fill="#0f172a">感情</text>
+</a>
+<line x1="985.0" y1="776" x2="985.0" y2="810" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#心の守り考えることが守ることになる" aria-label="「心の守り」の章へ"><title>「心の守り」の章へ</title>
+<rect x="855.0" y="810" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="845" font-size="17" text-anchor="middle" fill="#0f172a">心の守り</text>
+</a>
+<line x1="1275.0" y1="776" x2="1275.0" y2="810" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#性格いつもの読み方ができている" aria-label="「性格」の章へ"><title>「性格」の章へ</title>
+<rect x="1145.0" y="810" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="845" font-size="17" text-anchor="middle" fill="#0f172a">性格</text>
+</a>
+<line x1="12" y1="876" x2="985.0" y2="876" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="776" x2="12" y2="876" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="876" x2="695.0" y2="910" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#発達の段階考えの対象にできるものが変わる" aria-label="「発達の段階」の章へ"><title>「発達の段階」の章へ</title>
+<rect x="565.0" y="910" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="945" font-size="17" text-anchor="middle" fill="#0f172a">発達の段階</text>
+</a>
+<line x1="985.0" y1="876" x2="985.0" y2="910" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#信頼確かめるかどうかが変わる" aria-label="「信頼」の章へ"><title>「信頼」の章へ</title>
+<rect x="855.0" y="910" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="945" font-size="17" text-anchor="middle" fill="#0f172a">信頼</text>
+</a>
+<path class="uml-link__edge" d="M20 1000H1408L1420 1012V1120H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 1000V1012H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="1034" font-size="17" text-anchor="start" fill="#0f172a">{影響を受けることを、間違うことと読まない}</text>
+<text x="36" y="1066" font-size="17" text-anchor="start" fill="#0f172a">{状態が、考えの答えを一つに決めると読まない}</text>
+<text x="36" y="1098" font-size="17" text-anchor="start" fill="#0f172a">{読み替えの表を、人の心を言い当てるものと読まない}</text>
+<polyline points="1057.6,447.0 1432,447.0 1432,1060.0 1420,1060.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>思考への心理の影響を一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
+
+<details class="acc"><summary>要点 — 定義・このページの視点・固さ</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>中身</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="項目">このページの定義</td>
+<td data-label="中身">考えの広さ・向き・受け取り方が、考える人の体や心の状態によって変わること</td>
+</tr>
+<tr>
+<td data-label="項目">このページの視点</td>
+<td data-label="中身">考えの中身の正しさより、その考えがどんな状態から出てきたかを見ます</td>
+</tr>
+<tr>
+<td data-label="項目">固さ</td>
+<td data-label="中身">層として見るのは pjdhiro の見方です。入り込む所の分け方と、変わるものとの組み合わせは Claude の整理です。一つ一つの研究の固さは、章ごとに書きます</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="思考は心の上で動いている" open><summary><h2 class="sec-h2">思考は、心の上で動いている</h2></summary><div class="secbody">
+
+
+<p><a id="mt-layers"></a>考えようと決めたときには、もう気分があり、気になっていることがあります。pjdhiro は、心の働きを、縦に積み上がり、同時に動いている層としても見ています。</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>層</th>
+<th>思考から見ると</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="層">思考・言葉・知識</td>
+<td data-label="思考から見ると">自分で考えている、と感じられる所</td>
+</tr>
+<tr>
+<td data-label="層">感情や認知の処理</td>
+<td data-label="思考から見ると">気分や気がかりとして、結果だけが届く</td>
+</tr>
+<tr>
+<td data-label="層">体や心の信号</td>
+<td data-label="思考から見ると">ふだんは気づかない</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>下の層から届くものが変われば、考えも変わります。この見方の元になったたとえと、その限りは、「<a href="emotional-processing.html#ep-layers">感情処理とは</a>」にあります。</p>
+</div></details><details class="sec" id="考えにどこから入り込むか" open><summary><h2 class="sec-h2">考えに、どこから入り込むか</h2></summary><div class="secbody">
+
+
+<p><a id="mt-entrances"></a>このサイトのページに書かれてきたことを集めると、少なくとも六つの所が見えます。体に近い所から、人との間へ、と並べました。</p>
+<div class="tablefit">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>入り込む所</th>
+<th>考えの何が変わるか</th>
+<th>くわしいページ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="入り込む所">体の状態</td>
+<td data-label="考えの何が変わるか">考えられる広さ。相手の見え方</td>
+<td data-label="くわしいページ"><a href="thinking-dispositions.html#td-body">思考を動かす構えと体力</a>・<a href="survival-trust-signals.html#ldd-body">生存と信頼の信号とは</a></td>
+</tr>
+<tr>
+<td data-label="入り込む所">感情</td>
+<td data-label="考えの何が変わるか">何を選ぶか。何を選ばずに済ませるか</td>
+<td data-label="くわしいページ"><a href="decision-making.html#dm-emotion">意思決定とは</a></td>
+</tr>
+<tr>
+<td data-label="入り込む所">心の守り</td>
+<td data-label="考えの何が変わるか">何のために考えるか</td>
+<td data-label="くわしいページ"><a href="defense-mechanisms.html">心理的防衛機制とは</a></td>
+</tr>
+<tr>
+<td data-label="入り込む所">性格</td>
+<td data-label="考えの何が変わるか">出来事の、いつもの読み方</td>
+<td data-label="くわしいページ"><a href="personality.html#pe-defense-view">性格とは</a></td>
+</tr>
+<tr>
+<td data-label="入り込む所">発達の段階</td>
+<td data-label="考えの何が変わるか">何を考えの対象にできるか。言葉の受け取り方</td>
+<td data-label="くわしいページ"><a href="developmental-stages.html">自我の発達段階とは</a>・<a href="mind-state-words.html">心の状態で言葉はどう誤解されるのか</a></td>
+</tr>
+<tr>
+<td data-label="入り込む所">信頼</td>
+<td data-label="考えの何が変わるか">何を確かめ、何を確かめずに受け取るか</td>
+<td data-label="くわしいページ"><a href="trust.html#ldd-discern">信頼とは</a>・<a href="knowledge-trust.html">知への信頼とは</a></td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>六つは、一つの場面で重なることもありそうです。ここに無い所も、まだあるかもしれません。</p>
+<h3 id="体の状態考えられる広さが変わる">体の状態：考えられる広さが変わる</h3>
+<p>五時間以上食べずに嫌な目にあった学生は、食事をしてきた学生より、相手を「決めつける人」と評しました。先に自分の気持ちに目を向けていた学生では、この差は出ていません。著者たちが、予備的な結果だとしている実験です。神経科学者のアーンステンは、自分では何とかできないと感じる急なストレスは、軽くても、考えや行動を調整する脳の場所の働きを大きく失わせうる、と書いています。行動は、身についた反応の側へ切り替わるといいます。昔の実験では、自分で何とかできると感じていた人は、多くの場合、働きが落ちませんでした。</p>
+<h3 id="感情選ぶものが絞られる">感情：選ぶものが絞られる</h3>
+<p>脳のある場所を損ねた人たちは、知能も言葉も保たれているのに、暮らしの中での決め方と感情が損なわれていました。神経科学者のダマシオは、感情に結びついた体の信号が選択肢を絞るのを助ける、という仮説を立てました。支えとされた実験には、強い反論が出ています。</p>
+<h3 id="心の守り考えることが守ることになる">心の守り：考えることが、守ることになる</h3>
+<p>手の届かなかった葡萄を、狐は「まだ熟れていない」と言いました。筋は通っていますが、がっかりした気持ちから出てきた考えです。心が不安や苦痛から自分を守る動きは、防衛機制と呼ばれます。もっともらしいわけを付ける合理化も、感情から考えのほうへ退く知性化も、外からは、よく考えている姿に見えることがあります。</p>
+<h3 id="性格いつもの読み方ができている">性格：いつもの読み方ができている</h3>
+<p>スキーマ療法という心理療法の見方では、幼いころの経験から思い込みの枠ができることがあり、それが、世界を解釈する濾し器として働きます。たとえば、返事が遅い時に、忙しいのだろうと読む人も、嫌われたと読む人もいます（例は Claude）。</p>
+<h3 id="発達の段階考えの対象にできるものが変わる">発達の段階：考えの対象にできるものが変わる</h3>
+<p>心理学者のクック＝グロイターは、発達の段階が、何に気づけるかを左右し、それによって、何を言葉にし、動かせるかも左右する、と書いています。</p>
+<p>野中郁次郎の知識創造の論文に、心の守りや発達の段階を指す語が無いことを確かめたとき、pjdhiro はこう言いました。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>致命的に差がつくのは、自我の発達段階と防衛機制で、受け止め方も解釈も真逆になる。</p>
+</blockquote>
+<p>（「<a href="nonaka-complement.html#nk-mind">野中郁次郎の理想を目指すとき、どこに気をつけるか</a>」から一部）</p>
+<p>段階の上下は、優劣ではありません。</p>
+<h3 id="信頼確かめるかどうかが変わる">信頼：確かめるかどうかが変わる</h3>
+<p>人は、誰かを信頼して受け取ったものを、考えの材料にしています。知識も、信頼に乗って運ばれてきます（「<a href="knowledge-trust.html">知への信頼とは</a>」）。</p>
+<p>pjdhiro は、他者から見たら信頼とは呼べないようなものでも、本人には信頼と感じられてしまう、と見ています（「<a href="trust.html#ldd-discern">信頼とは</a>」）。確かめずに受け取ってよい相手かどうかの判断にも、心の状態が入り込んでいることになります。</p>
+</div></details><details class="sec" id="影響は妨げになるだけではない" open><summary><h2 class="sec-h2">影響は、妨げになるだけではない</h2></summary><div class="secbody">
+
+
+<p><a id="mt-help"></a>では、心を抜いて、冷静に考えればよいのでしょうか。同じ影響が、考えを助ける姿も書かれてきました。</p>
+<ul>
+<li><strong>選択肢を絞る</strong>：ダマシオの仮説では、感情に結びついた信号が無いと、どの選択肢もほぼ等しく見え、決めるのが遅くなり、誤りやすくなります。</li>
+<li><strong>考えを選び出す</strong>：数学者のポアンカレは、無意識が作る組み合わせのうち、美の感覚に触れるものだけが意識に上がってくる、という仮説を置きました（「<a href="creative-thinking.html#ct-incubation">創造的思考とは</a>」）。</li>
+<li><strong>言葉の手前で知らせる</strong>：哲学者のジェンドリンは、「何か違う」という体の感じから、新しい言葉を作っていく方法を書きました（「<a href="inseparable-abilities.html#ia-felt">能力とは：思考・心理・身体知が分けられないところ</a>」）。</li>
+</ul>
+<p>助けになる感じと、曇らせる感じを、感じている最中に見分けられるとは限りません。胸騒ぎが、危険を知らせていることも、昔の恐れをなぞっていることもあります。それでも、心理をすべて抜けば考えが良くなる、とは言えないようです。</p>
+</div></details><details class="sec" id="影響に気づくことはできるか" open><summary><h2 class="sec-h2">影響に、気づくことはできるか</h2></summary><div class="secbody">
+
+
+<p><a id="mt-notice"></a>空腹の実験には、続きがあります。嫌な目にあう前に、自分の気持ちに目を向けていた学生では、空腹による差が出ませんでした。考えの側から、心へ目を向けることもできるようです。</p>
+<p>pjdhiro は、心が育つために大切なことを、二つ挙げています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>認知行動療法や止観やメタ認知のような心に指差しするような能動的なことと、共感や信頼関係のような防衛を解くような状況にあることの 2 点が精神成長に大切だと思っています。その二つだけで良いと思うほどに。</p>
+</blockquote>
+<p>（「<a href="defense-mechanisms.html#ldd-holding">心理的防衛機制とは</a>」から一部）</p>
+<p>考えることに置くと、次のようになりそうです（置いたのは Claude）。</p>
+<ul>
+<li><strong>指さす</strong>：いま自分がどんな状態で考えているのかを見る（「<a href="metacognition.html">メタ認知とは</a>」）。</li>
+<li><strong>守りが要らない状況にいる</strong>：安心できる相手や場があると、考えを守りに使わずに済むのかもしれません（「<a href="psychological-safety.html">心理的安全性とは</a>」）。</li>
+</ul>
+<p>守りの動きは、使っている本人には気づきにくいものです。一人で指さすだけでは、届きにくい所もありそうです。</p>
+</div></details><details class="sec" id="思考と心理のつながりはこれまでどう言われてきたか" open><summary><h2 class="sec-h2">思考と心理のつながりは、これまでどう言われてきたか</h2></summary><div class="secbody">
+
+
+<p><a id="mt-sayings"></a>心理学者で哲学者のジェームズは、1907 年に、哲学の歴史は、かなりの所まで人間の気質のぶつかり合いだ、と書きました。哲学者は自分の気質を理由に挙げませんが、どんな客観的な前提よりも、気質のほうが強い偏りを与えている、といいます。</p>
+<p>哲学者のパースは、1893 年に、愛が進化を進めるという自分の説に、熱い好みを持っていると打ち明けました。その感情は、いくらか重みのある論拠だとしながら、熱は一面的な見方を生みうるので、読者も自分も用心したほうがよい、とも書いています。</p>
+<p>どちらも、考えが心から来ているから間違いだ、とは言っていません。感情と認知のどちらが先かという争いは、「<a href="human-information-processing.html">人の情報処理の語を、意識とはの地図で読む</a>」にあります。</p>
+</div></details><details class="sec" id="思考は心理の影響を受けるのかという問いはどこから来たか" open><summary><h2 class="sec-h2">「思考は心理の影響を受けるのか」という問いは、どこから来たか</h2></summary><div class="secbody">
+
+
+<p><a id="mt-origin"></a>きっかけは、「<a href="knowledge-trust.html#kt-knot">知への信頼とは</a>」のページです。知識は、記号を扱う情報処理の側にあります。けれども、人から人へは、信頼という心の側に乗って運ばれます。</p>
+<p>知識が心の側に乗って運ばれるなら、その知識を使う思考は、心とどうつながっているのでしょうか。思考と心理をつないで見るために、この問いを立てました。</p>
+</div></details><details class="sec" id="なぜ思考への影響だけを切り出したのか" open><summary><h2 class="sec-h2">なぜ、思考への影響だけを切り出したのか</h2></summary><div class="secbody">
+
+
+<p><a id="mt-why"></a>「心と身体の間の仮説」を描いたわけを、pjdhiro はこう言っています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の言葉：</strong>思考や情報や知識を考えるときも、そうでない時も、心理が関係する。ソレは身体が関係する。心と身体の間がどうなっているかがわからないと、論理が切り分けられない。</p>
+</blockquote>
+<p>（「<a href="consciousness-hypothesis.html#ch-why">心と身体の間の仮説</a>」）</p>
+<p>この見方は、いくつものページに少しずつ書かれていました。並べると、考えが心の上で動いているという一つのことを、違う所から見ています。</p>
+</div></details><details class="sec" id="思考への影響の陰に隠れる細かな事柄" open><summary><h2 class="sec-h2">思考への影響の、陰に隠れる細かな事柄</h2></summary><div class="secbody">
+
+
+<p><a id="mt-shadow"></a>「影響を受ける」という言い方の下には、取り違えやすい所があります。</p>
+<ul>
+<li><strong>影響を受けることと、決まってしまうこと</strong>：状態が、考えの答えを一つに決めるわけではありません。同じ空腹でも、気持ちに目を向けていた学生には差が出ませんでした。</li>
+<li><strong>一時の影響と、長く続く影響</strong>：空腹や眠気は、その日のうちに変わります。性格や発達の段階は、長い時間をかけて変わります。</li>
+<li><strong>考えに集中できないことと、考えが守りに使われること</strong>：前のほうは本人にも分かります。後のほうは、よく考えられたと感じることもあり、気づきにくいのかもしれません。</li>
+</ul>
+</div></details><details class="sec" id="思考が心理の影響を受けることを一旦どう定義するか" open><summary><h2 class="sec-h2">思考が心理の影響を受けることを、一旦どう定義するか</h2></summary><div class="secbody">
+
+
+<p><a id="mt-definition"></a><strong>思考が心理の影響を受けるとは、考えの広さ・向き・受け取り方が、考える人の体や心の状態によって変わることです。</strong></p>
+<p>ここでいう心理には、感情のほかに、心の守り、性格、自我の発達の段階、人への信頼を入れます。体の状態も、心理を通して考えに届くものとして、一緒に見ます。</p>
+<p>分けて書きますが、切り離せるという意味ではありません。創造的思考を、思考・心理・感覚の視点ごとに分けていく話をしていたとき、pjdhiro はこう言っています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>感覚と心理と思考はセットで☯️（陰陽）だと思うから、分けづらい。</p>
+</blockquote>
+<p>（「<a href="inseparable-abilities.html">能力とは：思考・心理・身体知が分けられないところ</a>」）</p>
+</div></details><details class="sec" id="心理と思考をどうつなぐか" open><summary><h2 class="sec-h2">心理と思考を、どうつなぐか</h2></summary><div class="secbody">
+
+
+<p><a id="mt-adapter"></a>「考えが浅い」と言われた人が、本当は不安で考えられずにいるのかもしれません。心理の言葉と思考の言葉を読み替えられると、考えを直そうとする前に、心の側を見ることができます。</p>
+<p>この章の読み替えと当てはめは、Claude の試みです。</p>
+<h3 id="心理から思考へ考えの姿から心の側を見る">心理から思考へ：考えの姿から、心の側を見る</h3>
+<div class="tablefit cols-4 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>心の側で起きていること</th>
+<th>思考の側に出る姿</th>
+<th>思考だけで見ると</th>
+<th>つなぐ問い</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="心の側で起きていること">疲れや空腹や、追い込まれた感じがある</td>
+<td data-label="思考の側に出る姿">身についた反応に戻る。相手が悪く見える</td>
+<td data-label="思考だけで見ると">考える力が足りない</td>
+<td data-label="つなぐ問い">いま、体はどんな状態か</td>
+</tr>
+<tr>
+<td data-label="心の側で起きていること">がっかりや不安から、自分を守っている</td>
+<td data-label="思考の側に出る姿">筋の通ったわけが、すぐに出てくる</td>
+<td data-label="思考だけで見ると">よく考えられている</td>
+<td data-label="つなぐ問い">この考えは、何から守っているのか</td>
+</tr>
+<tr>
+<td data-label="心の側で起きていること">決まらないことが、落ち着かない</td>
+<td data-label="思考の側に出る姿">早く答えを一つに決める</td>
+<td data-label="思考だけで見ると">判断が速い</td>
+<td data-label="つなぐ問い">決めたいのは、決める時だからか、落ち着きたいからか</td>
+</tr>
+<tr>
+<td data-label="心の側で起きていること">支えがあり、決まらないままでいられる</td>
+<td data-label="思考の側に出る姿">問いを開いたまま、いくつもの見方を並べる</td>
+<td data-label="思考だけで見ると">決められない</td>
+<td data-label="つなぐ問い">何が支えになっているのか</td>
+</tr>
+<tr>
+<td data-label="心の側で起きていること">外から判定されると感じている</td>
+<td data-label="思考の側に出る姿">案が出てこない</td>
+<td data-label="思考だけで見ると">案が無い</td>
+<td data-label="つなぐ問い">誰に判定されると感じているのか</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>同じ姿が、違う状態から出ていることもあります。表は、人を言い当てるためでなく、自分や場に問いを一つ足すためのものです。</p>
+<p>最後の行には、実験の手がかりがあります。専門の人に評価されると聞いてコラージュを作った人は、技術の出来は変わらないのに、創造性の点が低くなりました。</p>
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>Amabile, T. M., et al. (1984). <a href="https://files.eric.ed.gov/fulltext/ED256095.pdf">Social Influences on Creativity: Evaluation, Coaction, and Surveillance</a>. ERIC ED256095。引いた所：研究 2 の方法と結果。1990 年に同じ題の論文が <em>Creativity Research Journal</em>, 3, 6–21 に出ています（論文のほうは未読）</li>
+</ul>
+</details>
+
+<h3 id="思考から心理へ考えることが心の側を動かす">思考から心理へ：考えることが、心の側を動かす</h3>
+<p><a id="mt-back"></a><strong>考える形や、見る場所を変えると、気分も動くようです。</strong> 古くはエピクテトスが、物事が人を乱すのではなく、物事について持つ考えが乱すのだ、と書きました。</p>
+<div class="tablefit cols-4 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>考えの側ですること</th>
+<th>心の側で起きうること</th>
+<th>逆に働きうる時</th>
+<th>つなぐ問い</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="考えの側ですること">案を広げる</td>
+<td data-label="心の側で起きうること">気分が明るいほうへ動く</td>
+<td data-label="逆に働きうる時">決める時が来ているのに、広げ続ける（見立て）</td>
+<td data-label="つなぐ問い">いまは、広げる時か、絞る時か</td>
+</tr>
+<tr>
+<td data-label="考えの側ですること">「なぜ」と問う</td>
+<td data-label="心の側で起きうること">離れた所から見ると、意味を捉え直し、つらさが小さくなる</td>
+<td data-label="逆に働きうる時">出来事の中に戻って、同じ所をたどり続ける</td>
+<td data-label="つなぐ問い">どこから、自分を見ているか</td>
+</tr>
+<tr>
+<td data-label="考えの側ですること">気持ちに名前を付ける</td>
+<td data-label="心の側で起きうること">気持ちを、外から見られるようになる（「<a href="metacognition.html#mc-labeling">メタ認知とは</a>」）</td>
+<td data-label="逆に働きうる時">名前を付けてすぐに、変えようとする</td>
+<td data-label="つなぐ問い">名前を付けて、急いでいないか</td>
+</tr>
+<tr>
+<td data-label="考えの側ですること">別の見方を探す</td>
+<td data-label="心の側で起きうること">気持ちが和らぐ</td>
+<td data-label="逆に働きうる時">都合の悪いことを、見ないで済ませる（見立て）</td>
+<td data-label="つなぐ問い">楽になったのは、見えるものが増えたからか、見なくて済んだからか</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>「見立て」と書いた所のほかは、実験の手がかりがあります。多くは、短い時間の気分を見たものです。</p>
+<p>別の見方を探すことは、新しい考えを生むことと近い力を使うようです。物の使い道を多く思いつく人ほど、腹の立つ場面の別の見方も多く思いつきました。独創性とのつながりは、見られませんでした。</p>
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>Epictetus. <a href="http://classics.mit.edu/Epictetus/epicench.html"><em>The Enchiridion</em></a>（E. Carter 訳）。引いた所：第 5 章</li>
+<li>Akbari Chermahini, S., &amp; Hommel, B. (2012). Creative mood swings: divergent and convergent thinking affect mood in opposite ways. <em>Psychological Research</em>, 76(5), 634–640. <a href="https://doi.org/10.1007/s00426-011-0358-z">DOI 10.1007/s00426-011-0358-z</a>。大学生 84 人。引いた所：方法、結果、考察</li>
+<li>Kross, E., &amp; Ayduk, O. (2011). Making Meaning out of Negative Experiences by Self-Distancing. <em>Current Directions in Psychological Science</em>, 20(3), 187–191. <a href="https://doi.org/10.1177/0963721411408883">DOI 10.1177/0963721411408883</a>。引いた所：pp.187–188。確かめたのは怒りと悲しみで、ほかの感情に広がるかは、これからの研究だと書いています</li>
+<li>Nook, E. C., Satpute, A. B., &amp; Ochsner, K. N. (2021). Emotion Naming Impedes Both Cognitive Reappraisal and Mindful Acceptance Strategies of Emotion Regulation. <em>Affective Science</em>, 2, 187–198. <a href="https://doi.org/10.1007/s42761-021-00036-y">DOI 10.1007/s42761-021-00036-y</a>。引いた所：実験 1・2 の結果、全体の考察</li>
+<li>Fink, A., et al. (2017). Creative ways to well-being: Reappraisal inventiveness in the context of anger-evoking situations. <em>Cognitive, Affective, &amp; Behavioral Neuroscience</em>, 17, 94–105. <a href="https://doi.org/10.3758/s13415-016-0465-9">DOI 10.3758/s13415-016-0465-9</a>。引いた所：表 2 とその前の段（多く思いつく数どうしの相関は .60）。女子大学生 81 人</li>
+</ul>
+</details>
+
+<h3 id="輪の入口追い込まれている時どこから入れるか">輪の入口：追い込まれている時、どこから入れるか</h3>
+<p><a id="mt-loop"></a><strong>追い込まれている時は、考えのほかに、体や人の支えという入口もありそうです</strong>（見立て）。 心の状態が考えを変え、その考えが次の心の状態を変えます。ところが、いちばん考えで心を動かしたい時に、その考えが働きにくくなることがあります。</p>
+<p>氷水に腕を入れた人たちでは、前の日に練習した、怖さを和らげる考え方が効きませんでした。ぬるい水の人たちでは効いています。ただし、あとの実験の結果はそろっていません。人前で話すなどの急なストレスのあとに、嫌な写真の見方を変えてもらった実験が二つあります。</p>
+<ul>
+<li>一つでは、始めの 20 分は差がなく、次の 20 分で、うまくいきにくくなりました（50 人）。著者たちは、疲れのためかもしれないと書いています。</li>
+<li>もう一つでは、男性だけ、かえってうまくいきました（118 人。うち男性 40 人）。</li>
+</ul>
+<div class="tablefit cols-4 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>入口</th>
+<th>手がかり</th>
+<th>入りやすい所</th>
+<th>入りにくい時</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="入口">考え</td>
+<td data-label="手がかり">「私は」の代わりに自分の名前で考えると、揺さぶられる脳の反応が小さくなった</td>
+<td data-label="入りやすい所">一人で、すぐに始められる</td>
+<td data-label="入りにくい時">追い込まれて、考えの広さが狭まっている</td>
+</tr>
+<tr>
+<td data-label="入口">体</td>
+<td data-label="手がかり">一日五分の呼吸の練習をひと月続けると、不安が下がった。一割の人は、嫌な感じがあったと答えた</td>
+<td data-label="入りやすい所">考えがまとまらなくても始められる</td>
+<td data-label="入りにくい時">体の感じに注意を向けると、かえって不安になる</td>
+</tr>
+<tr>
+<td data-label="入口">人の支え</td>
+<td data-label="手がかり">コーンとスバラの論では、手を握ってもらうような支えがあると、がんばって抑えなくても、脅かしへの脳の反応が弱まる</td>
+<td data-label="入りやすい所">自分の力が残っていなくても届く</td>
+<td data-label="入りにくい時">頼れる人がいない。相手が、判定する人に見える</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>考えと体の実験は、追い込まれている最中に試したものではありません。三つを比べた実験も、見つけていません。</p>
+<p>入口は、出口とは限りません。困りごとが続いているなら、状況を変えることも要ります。眠れない、食べられないといった日が続く時は、一人で入口を探すより、医師や相談の窓口に頼ってください。</p>
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>Raio, C. M., Orederu, T. A., Palazzolo, L., Shurick, A. A., &amp; Phelps, E. A. (2013). Cognitive emotion regulation fails the stress test. <em>PNAS</em>, 110(37), 15139–15144. <a href="https://doi.org/10.1073/pnas.1305706110">DOI 10.1073/pnas.1305706110</a>。分析は 80 人（うち氷水 36 人）。怖さは、皮膚の電気の反応で測っています</li>
+<li>Wessa, M., Sandner, M., Rimpel, J., &amp; Schönfelder, S. (2024). <a href="https://repository.publisso.de/resource/frl:6489429/data">The influence of acute stress exposure on cognitive reappraisal: a psychophysiological study</a>. <em>Stress</em>, 27(1), 2329663. <a href="https://doi.org/10.1080/10253890.2024.2329663">DOI 10.1080/10253890.2024.2329663</a>。引いた所：方法、結果 3.2、考察、限界。対照の組が後半に上達したことも、差に入っています</li>
+<li>Langer, K., Hagedorn, B., Stock, L.-M., Otto, T., Wolf, O. T., &amp; Jentsch, V. L. (2020). Acute stress improves the effectivity of cognitive emotion regulation in men. <em>Scientific Reports</em>, 10, 11571. <a href="https://doi.org/10.1038/s41598-020-68137-5">DOI 10.1038/s41598-020-68137-5</a>。引いた所：方法、結果、考察</li>
+<li>Moser, J. S., et al. (2017). Third-person self-talk facilitates emotion regulation without engaging cognitive control: Converging evidence from ERP and fMRI. <em>Scientific Reports</em>, 7, 4519. <a href="https://doi.org/10.1038/s41598-017-04047-3">DOI 10.1038/s41598-017-04047-3</a>。引いた所：考察、方法</li>
+<li>Balban, M. Y., et al. (2023). Brief structured respiration practices enhance mood and reduce physiological arousal. <em>Cell Reports Medicine</em>, 4(1), 100895. <a href="https://doi.org/10.1016/j.xcrm.2022.100895">DOI 10.1016/j.xcrm.2022.100895</a>。108 人。引いた所：結果、限界の節</li>
+<li>Coan, J. A., &amp; Sbarra, D. A. (2015). Social Baseline Theory: The Social Regulation of Risk and Effort. <em>Current Opinion in Psychology</em>, 1, 87–91. <a href="https://doi.org/10.1016/j.copsyc.2014.12.021">DOI 10.1016/j.copsyc.2014.12.021</a>。著者たち自身の論のまとめ</li>
+</ul>
+</details>
+
+<p>人の支えは、そばにいる人のほか、心の中の人や、会ったことのない人からも来るようです。くわしくは「<a href="creative-mind.html#cm-support">創造的心理とは</a>」に並べました。</p>
+</div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
+
+
+<div class="cp-stage-tools">
+<a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
+</div>
+
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+
+<p><a id="mt-five"></a>決断が揺らいだ事例を一つ、五段に並べてみます。芥川龍之介の「羅生門」です。一人で迷っていた下人（げにん）に、老婆が揺らぎを与えます。五段への当てはめは Claude の見立てです。</p>
+<p>仕事を失った下人が、雨の夕方、門の下で迷っています。飢え死にするか、盗人になるか。この問いは、話の終わりまで変わりません。変わるのは、下人の気持ちと、答えです。</p>
+<ul>
+<li><strong>場</strong>（安定した海のような状態）：考えは、何度も同じ所を回っています。生きるには盗人になるしかない、という所までは来ています。けれども、そうだと認める「勇気が出ずにいた」と書かれています。</li>
+<li><strong>波</strong>（場に差が生まれて揺れること）：門の上で、死人の髪を抜く老婆を見ます。その姿が、下人を揺らします。恐怖が消えていき、悪を憎む気持ちが強まります。この時に聞かれたら、迷わず飢え死にを選んだだろう、と作者は書きます。なぜ髪を抜くのかは、まだ分かっていません。老婆を取り押さえると、憎しみは冷め、満足に変わります。</li>
+<li><strong>縁</strong>（異質なものが出会い、ぶつかる境目）：老婆が、こうしなければ飢え死にするのだから仕方がない、と言います。その理屈が、下人の迷いとぶつかります。</li>
+<li><strong>渦</strong>（二つが見分けられるのに、一つであるかのようにまとまること）：聞いているうちに、下人に「ある勇気」が生まれます。さっきとは反対の向きの勇気です。飢え死には、もう考えることもできません。老婆の理屈と、下人の勇気が、一つになって動いています。</li>
+<li><strong>束</strong>（渦が残す新しい形）：下人は、老婆と同じ理屈を口にして、老婆の着物を剥ぎ取ります。迷いは消え、盗人になった下人が残ります。</li>
+</ul>
+<p><strong>この事例から言えるのは、老婆の与えた揺らぎが、下人の決断に影響したことです。</strong> 下人は、一人で考えている間、同じ所を回っていました。初めは死人の髪を抜く姿が、次は「仕方がない」という言葉が、下人を揺らしました。老婆は、自分のした事の言い訳をしただけです。</p>
+<p>「心理が思考を動かした」と言うには、ここに解釈を一つ挟みます。読み方は、少なくとも二つあります。</p>
+<ul>
+<li><strong>気持ちが、考えを動かした</strong>：下人は、なぜ髪を抜くのかを知らないまま、許せない悪だと決めています。理由より先に、憎む気持ちが答えを決めていた、と読めます。</li>
+<li><strong>新しい理由が、考えを動かした</strong>：老婆の言葉で、下人は「仕方がない」という理屈を手に入れました。それを自分に当てて、決め直した、と読めます。</li>
+</ul>
+<p>初めの揺らぎは一つめで、次の揺らぎは二つめでも読めます。このページの問いに近いのは、一つめの読みです（見立て）。</p>
+<p>段は、この順に一つずつ進むとは限りません。縁と渦は、ほとんど同時に起きます。また、これは作者が書いた物語です。人の考えがいつもこう動く、という証拠にはなりません。</p>
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>芥川龍之介（1915）<a href="https://www.aozora.gr.jp/cards/000879/files/127_15260.html">羅生門</a>。『帝国文学』1915 年 11 月号（青空文庫の写しで確認。底本は『芥川龍之介全集 1』ちくま文庫、1986 年）</li>
+</ul>
+</details>
+
+</div></details><details class="sec" id="このサイトの中でどこに関わるか" open><summary><h2 class="sec-h2">このサイトの中で、どこに関わるか</h2></summary><div class="secbody">
+
+
+<p><a id="mt-site"></a>このページは、思考を扱うページと、心を扱うページの間にあります。</p>
+<ul>
+<li>「<a href="knowledge-trust.html">知への信頼とは</a>」は、知識が人から人へ、信頼に乗って運ばれることを見ます。このページは、一人の中で、考えと心がどうつながるかを見ます。</li>
+<li>「<a href="thinking.html">思考とは</a>」は、考えるという語が何を指してきたかを並べます。</li>
+<li>「<a href="creative-thinking.html">創造的思考とは</a>」は、新しい考えを生む力の定義を並べます。創造的思考も、ここで見た影響を受けます。</li>
+<li>「<a href="creative-mind.html">創造的心理とは</a>」は、新しいものが生まれる時の、心の側を見ます。このページは、創造に限らず、心と考えの間を見ます。</li>
+<li>「<a href="interpretation.html">解釈とは</a>」と「<a href="cognitive-surrender.html">認知の降伏とは</a>」は、受け取ることの側から、同じ所に触れています。</li>
+</ul>
+</div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
+
+
+<p>「思考は心理の影響を受ける」と聞いて、自分のことだと思う人も、ほかの人のことだと思う人もいそうです。責められたと感じる人もいるかもしれません。受け取る人の発達の段階によって、どう違って聞こえるかを推測しました。根拠にしたクック＝グロイターの記述と、行ごとに一対で並べます。</p>
+<div id="mt-stages" data-peek-title="「思考は心理の影響を受ける」の受け取られ方">
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>根拠にした原典の記述（番号と見出し）</th>
+<th>「思考は心理の影響を受ける」の受け取られ方（推測）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段階">自己保護</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-1">1 分かれば思うように動かせる</a>（p.25）・<a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>（p.26）</li></ul></td>
+<td data-label="「思考は心理の影響を受ける」の受け取られ方（推測）"><ul class="cell-list"><li>考えの裏を読まれている、と聞こえるのかもしれない</li><li>相手の心が分かれば、相手の考えも動かせる、という手立てに見えることもあるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">順応</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-feedback">5 講評は批判として受け取る</a>（p.31）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-emo-1">10 否定的な気持ちを打ち消す</a>（p.33）</li></ul></td>
+<td data-label="「思考は心理の影響を受ける」の受け取られ方（推測）"><ul class="cell-list"><li>考えに良くない気持ちが混じっている、と注意されたように聞こえるのかもしれない</li><li>自分のことより、ほかの人によくあることとして受け取られるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">専門家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-crit">6 批判は人の全体への叱責</a>（p.37）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-3">12 極端に理屈に寄る</a>（pp.38–39）</li></ul></td>
+<td data-label="「思考は心理の影響を受ける」の受け取られ方（推測）"><ul class="cell-list"><li>影響を受けるのは、理屈で考えていない人のほうだ、と受け取られるのかもしれない</li><li>自分に向けられると、考えの正しさをまるごと疑われたように聞こえるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">達成者</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-emo-1">9 合わない気持ちを探る</a>（p.44）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control">20 統制できる度合いを高く見る</a>（p.48）</li></ul></td>
+<td data-label="「思考は心理の影響を受ける」の受け取られ方（推測）"><ul class="cell-list"><li>知っておけば整えられるものとして受け取られるのかもしれない</li><li>自分の気持ちを探り、影響を減らして、良い結果につなげようとするのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">多元</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-2">11 気持ちと考えと体の感覚</a>（p.57）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules">15 どの見方も等しい</a>（p.53）</li></ul></td>
+<td data-label="「思考は心理の影響を受ける」の受け取られ方（推測）"><ul class="cell-list"><li>自分の体験に近い、うなずける話として受け取られるのかもしれない</li><li>どの考えもその人の心と体から出たものなので、どれが確かかは決められない、と受け取られることもあるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">戦略家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-2">15 強い気持ちは手がかり</a>（p.69）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-body-1">16 感覚と感情に感じ入る</a>（p.69）</li></ul></td>
+<td data-label="「思考は心理の影響を受ける」の受け取られ方（推測）">強い気持ちが何を知らせているのかを見て、筋道立てた考えと一緒に使うこととして受け取られるのかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">構成への気づき（Construct-aware／Ego-aware）</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-emo-1">10 考えや気持ちの移ろい</a>（p.80）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-uncert">16 行き渡った分からなさ</a>（p.76）</li></ul></td>
+<td data-label="「思考は心理の影響を受ける」の受け取られ方（推測）"><ul class="cell-list"><li>考えも気持ちも、移ろいながら同じ型をくり返すものに見えるのかもしれない</li><li>思考と心理を分ける言葉のほうが、問い直されることもあるのかもしれない</li></ul></td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 「思考は心理の影響を受ける」の受け取られ方の表について</summary>
+
+<p>根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、気持ちの扱い、批判の受け取り方、確かさの見方に触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠を、この言い方に当てた Claude の推測です。一つの段階の中にも、いくつもの受け取り方がありえます。</p>
+<p>著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。</p>
+<p>段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。</p>
+<p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>
+</details>
+
+<p>他の単語は、<a href="mind-state-words.html">心の状態で言葉はどう誤解されるのか</a>で見られます。</p>
+</div>
+
+<p>この言い方は、相手の考えを退ける言葉にもなります。「それは不安だからそう考えるのだ」と言われると、考えの中身は聞いてもらえません。まず自分の考えに向けて使うほうが、届きやすそうです（見立て）。</p>
+</div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+
+
+<ul>
+<li>助けになる感じと、曇らせる感じは、どう見分けられるのか。</li>
+<li>よく考えられたと感じるとき、その考えが守りに使われていないと、どう分かるのか。</li>
+<li>考えの側から、下の層にどこまで働きかけられるのか。</li>
+</ul>
+</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+<p>このサイトの日本語のページから、心理が思考に入り込む所を書いた章を Claude が探し、並べました。六つの所の分け方と、心理と思考をつなぐ表は、Claude の整理です。「見立て」と書いた所も、Claude のものです。pjdhiro の言葉は、どれもほかのページに出ているものです。</p>
+<p>研究は、要点だけを置きました。ジェームズの文は、このページのために原文で読みました。</p>
+</div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>Peirce, C. S. (1893). <a href="https://en.wikisource.org/wiki/Evolutionary_Love">Evolutionary Love</a>. <em>The Monist</em>, 3, 176–200。引いた所：熱い好みを打ち明ける段（Wikisource の写しで確認）</li>
+<li>James, W. (1907). <a href="https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_70/March_1907/A_Defence_of_Pragmatism:_Its_Mediating_Office_I">A Defence of Pragmatism: Its Mediating Office</a>. <em>Popular Science Monthly</em>, 70（3 月号）。引いた所：哲学の歴史と気質の段（Wikisource の写しで確認）</li>
+<li>Poincaré, H. (1914). <a href="https://archive.org/details/cu31924012248179"><em>Science and Method</em></a>（F. Maitland 訳。原著は 1908 年）。引いた所：第一巻第三章</li>
+<li>Damasio, A. R. (1996). The somatic marker hypothesis and the possible functions of the prefrontal cortex. <em>Philosophical Transactions of the Royal Society B</em>, 351, 1413–1420. <a href="https://doi.org/10.1098/rstb.1996.0125">DOI 10.1098/rstb.1996.0125</a>。反論と応答の書誌は「<a href="decision-making.html#dm-emotion">意思決定とは</a>」</li>
+<li>Arnsten, A. F. T. (2009). Stress signalling pathways that impair prefrontal cortex structure and function. <em>Nature Reviews Neuroscience</em>, 10(6), 410–422. <a href="https://doi.org/10.1038/nrn2648">DOI 10.1038/nrn2648</a>。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2907136/">著者の原稿</a>で読みました。人と動物の研究をまとめた総説です。引いた所：要旨、原稿の pp.2–3、Box 1</li>
+<li>Vaillant, G. E. (2011). Involuntary coping mechanisms: a psychodynamic perspective. <em>Dialogues in Clinical Neuroscience</em>, 13(3), 366–370. <a href="https://doi.org/10.31887/DCNS.2011.13.2/gvaillant">DOI 10.31887/DCNS.2011.13.2/gvaillant</a>。引いた所：p.366</li>
+<li>Cook-Greuter, S. R. (2013). <a href="https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf">Nine Levels of Increasing Embrace in Ego Development</a>。引いた所：p.3</li>
+<li>Dadomo, H., et al. (2016). Schema Therapy for Emotional Dysregulation: Theoretical Implication and Clinical Applications. <em>Frontiers in Psychology</em>, 7, 1987. <a href="https://doi.org/10.3389/fpsyg.2016.01987">DOI 10.3389/fpsyg.2016.01987</a></li>
+<li>MacCormack, J. K., &amp; Lindquist, K. A. (2019). Feeling hangry? When hunger is conceptualized as emotion. <em>Emotion</em>, 19(2), 301–319. <a href="https://doi.org/10.1037/emo0000422">DOI 10.1037/emo0000422</a>。引いた所：Study 3</li>
+<li>イソップ「狐と葡萄」とジェンドリンの書誌は、「<a href="defense-mechanisms.html">心理的防衛機制とは</a>」と「<a href="inseparable-abilities.html#ia-felt">能力とは：思考・心理・身体知が分けられないところ</a>」にあります</li>
+</ul>
+</details>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="site-architecture.html">このサイトのページの種類</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

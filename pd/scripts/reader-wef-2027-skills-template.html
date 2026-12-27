@@ -7,13 +7,13 @@
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 英語版 wef-2027-skills-en.html（Claude の訳・2026-12-14）と hreflang で結ぶ（英語版は検索に出す・2026-12-14）。直したら、同じ作業で英語版も合わせる
   - WEF『仕事の未来レポート2027』のスキル 16 に、このサイトのページを当てた案内（2026-12-14。置き場・物差し・範囲・題は pjdhiro がボタンで選んだ）
-  - 工事中のあいだは noindex。検索に出すかは pjdhiro が決める。外すときは、sitemap.xml・llms.txt に入れる
+  - 2026-12-28 に noindex を外し、随時更新中にした（pjdhiro が決めた）。sitemap.xml・llms.txt・llms-full.txt に置く
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-  この文書は「2032 年に求められるスキルと、このサイトの読み物」です。世界経済フォーラム『仕事の未来レポート2027』が挙げるスキル 16（報告の英語の名前のとおり）に、このサイトのページを当てた案内です。物差しは「公的な能力の枠組みで測った、このサイトの範囲」から借り、事例の分け方を足したもの（確か・候補・事例・当たらない）。当て方は Claude の読みで、根拠はページの本文の一文です。報告は雇用主の見込みで、この表は、サイトが能力を育てる効き目を示すものではありません。
+  この文書は「2032 年に求められるスキルと、このサイトの読み物」（随時更新中・ベータ版）です。世界経済フォーラム『仕事の未来レポート2027』が挙げるスキル 16（報告の英語の名前のとおり）に、このサイトのページを当てた案内です。物差しは「公的な能力の枠組みで測った、このサイトの範囲」から借り、事例の分け方を足したもの（確か・候補・事例・当たらない）。当て方は Claude の読みで、根拠はページの本文の一文です。報告は雇用主の見込みで、この表は、サイトが能力を育てる効き目を示すものではありません。
   文責は Claude。
   ============================================================================
 -->
@@ -35,25 +35,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="pd-knowledge-place" content="docs">
     <meta name="pd-knowledge-authorship" content="claude-own">
-    <meta name="pd-page-status" content="draft">
+    <meta name="pd-page-status" content="beta">
     <meta name="pd-knowledge-type" content="log">
     <meta name="pd-dita-type" content="pdFrameworkMap">
-    <meta name="pd-dita-note" content="読む：WEF の 16 のスキルに、ページを確か・候補の判定つきで当てる。「物差し」「16 のスキルと、当たるページ」を持つ">
-    <meta name="robots" content="noindex">
-    <title>2032 年に求められるスキルと、このサイトの読み物 | Project Design</title>
+    <meta name="pd-dita-note" content="読む：WEF の 16 のスキルに、ページを確か・候補の判定つきで当てる。「スキルとページを、どう当てたか」「伸ばしたいスキルは、どのページで読めるか」を持つ">
+    <title>2032 年に求められるスキルと、このサイトの読み物 — 『仕事の未来レポート2027』の 16 を、伸びる順に | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/wef-2027-skills.html">
     <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/wef-2027-skills.html">
     <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/wef-2027-skills-en.html">
     <link rel="alternate" hreflang="x-default" href="https://uminomae.github.io/project-design-theory/reader/wef-2027-skills-en.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="description" content="世界経済フォーラム『仕事の未来レポート2027』（2026 年 12 月）が挙げる、2032 年に求められるスキル 16 に、このサイトのページを当てた案内。2027 年の中核の上位十・2032 年までに伸びる上位十・2032 年の中核の区画を合わせた 16 のうち、確か 12・候補 4 で、事例だけと当たらないは無い。AI リテラシー・創造的思考・分析的思考とシステム思考・共感と傾聴・自己認識・レジリエンス・リーダーシップなどは主題にする節があり、顧客サービスと奉仕の志向・サイバーセキュリティとネットワーク・人材管理・ビジネスの倫理とガバナンスは、近くを扱う節だけ。スキルごとに根拠の一文を添えた。測ったのは範囲で、読むとスキルが身につくかは確かめていない。">
-    <meta property="og:title" content="2032 年に求められるスキルと、このサイトの読み物">
-    <meta property="og:description" content="世界経済フォーラム『仕事の未来レポート2027』（2026 年 12 月）が挙げる、2032 年に求められるスキル 16 に、このサイトのページを当てた案内。2027 年の中核の上位十・2032 年までに伸びる上位十・2032 年の中核の区画を合わせた 16 のうち、確か 12・候補 4 で、事例だけと当たらないは無い。AI リテラシー・創造的思考・分析的思考とシステム思考・共感と傾聴・自己認識・レジリエンス・リーダーシップなどは主題にする節があり、顧客サービスと奉仕の志向・サイバーセキュリティとネットワーク・人材管理・ビジネスの倫理とガバナンスは、近くを扱う節だけ。スキルごとに根拠の一文を添えた。測ったのは範囲で、読むとスキルが身につくかは確かめていない。">
+    <meta name="description" content="これから求められるスキルは何で、どこで読めるのか。世界経済フォーラム『仕事の未来レポート2027』が挙げる 16 のスキル（AI リテラシー、サイバーセキュリティ、創造的思考など）を、2032 年までに伸びる順に並べ、スキルごとに、このサイトで読むページと、まだ無いものを引けるようにした案内。">
+    <meta property="og:title" content="2032 年に求められるスキルと、このサイトの読み物 — 『仕事の未来レポート2027』の 16 を、伸びる順に">
+    <meta property="og:description" content="これから求められるスキルは何で、どこで読めるのか。世界経済フォーラム『仕事の未来レポート2027』が挙げる 16 のスキル（AI リテラシー、サイバーセキュリティ、創造的思考など）を、2032 年までに伸びる順に並べ、スキルごとに、このサイトで読むページと、まだ無いものを引けるようにした案内。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/wef-2027-skills.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="2032 年に求められるスキルと、このサイトの読み物">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/wef-2027-skills.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="2032 年に求められるスキル：伸びる順の上位五つ。1 位 AI リテラシー +77 から 5 位 機敏さ・柔軟性・レジリエンス +57 まで">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/wef-2027-skills.png">
+    <meta name="twitter:title" content="2032 年に求められるスキルと、このサイトの読み物 — 『仕事の未来レポート2027』の 16 を、伸びる順に">
+    <meta name="twitter:description" content="これから求められるスキルは何で、どこで読めるのか。世界経済フォーラム『仕事の未来レポート2027』が挙げる 16 のスキル（AI リテラシー、サイバーセキュリティ、創造的思考など）を、2032 年までに伸びる順に並べ、スキルごとに、このサイトで読むページと、まだ無いものを引けるようにした案内。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-14">
     <meta property="article:modified_time" content="<!--UPDATED-->">
@@ -63,21 +68,26 @@
     <link rel="stylesheet" href="../src/style.css">
     <link rel="stylesheet" href="../src/styles/reader.css">
     <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <link rel="stylesheet" href="../src/styles/article-cards.css">
+    <link rel="stylesheet" href="../src/styles/entry-filter.css">
+    <link rel="stylesheet" href="../src/styles/skill-finder.css">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "Article",
+          "@type": "CollectionPage",
           "headline": "2032 年に求められるスキルと、このサイトの読み物",
-          "description": "世界経済フォーラム『仕事の未来レポート2027』（2026 年 12 月）が挙げる、2032 年に求められるスキル 16 に、このサイトのページを当てた案内。2027 年の中核の上位十・2032 年までに伸びる上位十・2032 年の中核の区画を合わせた 16 のうち、確か 12・候補 4 で、事例だけと当たらないは無い。AI リテラシー・創造的思考・分析的思考とシステム思考・共感と傾聴・自己認識・レジリエンス・リーダーシップなどは主題にする節があり、顧客サービスと奉仕の志向・サイバーセキュリティとネットワーク・人材管理・ビジネスの倫理とガバナンスは、近くを扱う節だけ。スキルごとに根拠の一文を添えた。測ったのは範囲で、読むとスキルが身につくかは確かめていない。",
+          "image": "https://uminomae.github.io/project-design-theory/assets/ogp/wef-2027-skills.png",
+          "description": "これから求められるスキルは何で、どこで読めるのか。世界経済フォーラム『仕事の未来レポート2027』が挙げる 16 のスキル（AI リテラシー、サイバーセキュリティ、創造的思考など）を、2032 年までに伸びる順に並べ、スキルごとに、このサイトで読むページと、まだ無いものを引けるようにした案内。",
           "keywords": "仕事の未来レポート2027, Future of Jobs Report 2027, 世界経済フォーラム, WEF, 2032 年の中核スキル, AI リテラシー, 創造的思考, 分析的思考, レジリエンス, 共感, 自己認識, 照合, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/wef-2027-skills.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/wef-2027-skills.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-14",
           "dateModified": "<!--UPDATED-->",
-                    "about": [{"@type": "Thing", "name": "2032 年に求められるスキルと、このサイトの読み物"}],
+          "creativeWorkStatus": "Published",
+                    "about": [{"@type": "Thing", "name": "仕事の未来レポート2027"}, {"@type": "Thing", "name": "2032 年に求められるスキル"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方と問いの言葉"},
           "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
@@ -94,7 +104,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「2032 年に求められるスキルと、このサイトの読み物」です。世界経済フォーラム『仕事の未来レポート2027』（2026 年 12 月）が挙げる、2032 年に求められるスキル 16 に、このサイトのページを当てた案内。2027 年の中核の上位十・2032 年までに伸びる上位十・2032 年の中核の区画を合わせた 16 のうち、確か 12・候補 4 で、事例だけと当たらないは無い。AI リテラシー・創造的思考・分析的思考とシステム思考・共感と傾聴・自己認識・レジリエンス・リーダーシップなどは主題にする節があり、顧客サービスと奉仕の志向・サイバーセキュリティとネットワーク・人材管理・ビジネスの倫理とガバナンスは、近くを扱う節だけ。スキルごとに根拠の一文を添えた。測ったのは範囲で、読むとスキルが身につくかは確かめていない。</p>
+        <p>これは「2032 年に求められるスキルと、このサイトの読み物」（随時更新中・ベータ版）です。世界経済フォーラム『仕事の未来レポート2027』（2026 年 12 月）が挙げる、2032 年に求められるスキル 16 に、このサイトのページを当てた案内。2027 年の中核の上位十・2032 年までに伸びる上位十・2032 年の中核の区画を合わせた 16 のうち、確か 12・候補 4 で、事例だけと当たらないは無い。AI リテラシー・創造的思考・分析的思考とシステム思考・共感と傾聴・自己認識・レジリエンス・リーダーシップなどは主題にする節があり、顧客サービスと奉仕の志向・サイバーセキュリティとネットワーク・人材管理・ビジネスの倫理とガバナンスは、近くを扱う節だけ。スキルごとに、読むページ・まだ無いもの・根拠の一文を並べた。測ったのは範囲で、読むとスキルが身につくかは確かめていない。スキルで絞った一覧は、URL に ?skill= と、報告の英語の名前を小文字とハイフンにした語を付けると開ける（例：wef-2027-skills.html?skill=ai-literacy）。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -120,7 +130,9 @@
         </div>
     </div>
     <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/skill-finder.js" defer></script>
     <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
     <script type="module" src="../src/reader-menu.js"></script>
 </body>
 </html>
