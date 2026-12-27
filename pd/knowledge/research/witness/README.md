@@ -236,6 +236,22 @@
 
 - 「意識」は、考えたり決めたりする働きの意味で、見られるものの側に置いた。ウィルバーは目撃者を consciousness・awareness とも書く（1-2）ので、語の使い方が食い違う所として、ページの注に断った。
 - Falling がどのクラスのメソッドに当たるかは決めていない。だれから見た言い方かを先に添える、とだけ書いた。
+- メインループを身体の側に置く読みもある。外から見るか、内から見るかで変わるので、候補のまま置く。
+
+### 目撃者をクラスで書いた先の例（2026-12-28 に検索）
+
+| 例 | 照合の状態 | 書き方 |
+|---|---|---|
+| Antaḥkaraṇa-Net（https://huggingface.co/deepakdsoni/antahkarana-v1 。GitHub は deepaksatna/antahkarana、2026-06-07 作成、MIT） | コードの本文を読んだ（`chittakit/witness.py` の全文、`antahkarana.py` の使う所、`RESULTS.md` の部品の表、設計の文書の §4.7・§12） | `class WitnessMonitor`。属性 `probe`・`reference`、メソッド `imprint`・`drift`。`Antahkarana` が `self.witness` として持つ。「We do NOT build "pure awareness"」「functional shadow」と断る。「tracks drift; doesn't affect learning (a safety log)」 |
+| Sakshi（https://github.com/bionicbutterfly13/sakshi 。0.14.0、2026-05-19） | README・`docs/architecture.md`・`docs/positioning.md` の冒頭を読み、クラスの名を一覧した | 目撃者という名のクラスは無い。「Witness pattern」と呼ぶ。README には「steers cognition without doing the cognition itself」とあり、舵取りはするので、行為しない、とは言い切れない |
+| OntoBM（Karunananda ほか 2015） | 本文照合済（`../witness-and-code/SURVEY-B-meditation-computation.md` の 3） | 心のはたらきの分類（三つの大きな区分から）を OWL で書く。論文は「class」とは書いていないので、クラスに近い書き方として載せた。目撃者は置いていない |
+
+載せなかったもの：
+
+- Blaha 2002「A Classical Probabilistic Computer Model of Consciousness」（https://arxiv.org/abs/physics/0201051 ）。意識を、クラスとオブジェクトで書けると言う。目撃者は出てこない（読んだのは要旨と、オブジェクト指向を述べた節）。
+- Max Kaido「Advaita: Recursive Self-Inquiry and the Observer Paradox」（https://kaido.team/docs/cyber-yoga/advaita-recursive-self-inquiry/ ）。目撃者を計算の語で論じるが、クラスでは書いていない。
+- 「Brahman as JSON」（PhilArchive KARBAJ）と、オブジェクト指向をアートマンに当てた Medium の記事：403 で本文を開けていない。未照合。
+- conscio 4.6.2（PyPI）：README の図に Witness の名があるだけで、その名のクラスは無い。
 
 ## 4. 未確認の一覧
 

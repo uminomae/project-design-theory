@@ -109,7 +109,7 @@
                 注記：まだ途中のページです。
             </div>
             <header class="reader-hero">
-                <h1>目撃者とは <span class="reader-version" data-reader-version="1.029" title="版。直すたびに 0.001 上がります">ver. 1.029</span></h1>
+                <h1>目撃者とは <span class="reader-version" data-reader-version="1.030" title="版。直すたびに 0.001 上がります">ver. 1.030</span></h1>
                 <p class="reader-subtitle">見ている何かは、どう言われてきたか</p>
             </header>
             <article class="reader-article prose-block">
@@ -308,10 +308,59 @@
 <p>同じ動きでも、だれから見るかで言い方が変わります。たとえば、怒って声を荒げたことは、周りの人には、その人がしたことに見えます。本人には、なってしまったことに感じられるかもしれません。目撃者の側からは、怒りも、声を荒げたことも、見えているものの一つです。</p>
 <p>引かれてなってしまうこと（<a href="falling.html">Falling</a>）や、すること・されることをクラスに書くときも、だれから見た言い方かを先に添えると、周りから見たその人と、目撃者とが混ざりにくくなります。</p>
 <p>目撃者は、クラスの一つではないのかもしれません。プログラムには、クラスのほかに、始まりの所（<code>main()</code>）や、動いているあいだ回り続ける所（メインループ）があります。目撃者は、箱の一つよりも、こちらの側に当たるのかもしれません。どの箱にも入らず、箱の中身が移り変わるあいだも続いている、という所が似ています。ただ、メインループは箱を呼び出して動かします。行為しないとされる目撃者に、そこまで当てはまるかは分かりません。</p>
+<p><a id="wt-body-loop"></a>pjdhiro は、目撃者は身体のクラスが持つメインループのことかもしれず、それはどこから見るかによる、と見ています。外から見ると、眠っているあいだも回り続けているのは身体なので、ループは身体の側にあるように見えます。内から見ると、体の感じも見えているものの一つで、見ている側がどの箱にあるかは確かめられません。どちらの見方が合うかは、決めずに置きます。</p>
 <p>クラスに書いた目撃者は、読めるので、もう見られるものになっています。この箱に書けるのは、目撃者について言えることまでです。見る働きを部品として書くと出てくる問いは、「<a href="witness-and-code.html#wc-define">自己は計算機科学で記述するとどうなるのか</a>」にあります。</p>
 <details class="acc"><summary>注 — このクラスは、暫定です</summary>
 
 <p>この表は、このページの定義と、下の章に並べた原典から、Claude が組んだ暫定の整理です。どれかの伝統の書き方ではありません。目撃者を自己と同じとするかも、伝統によって違います。ここで言う意識は、考えたり決めたりする心の働きのことです。ウィルバーは、目撃者を「気づき」とも呼ぶので、意識という語を見る側に使う書き方もあります。</p>
+</details>
+
+<h3 id="目撃者をクラスで書いた先の例">目撃者をクラスで書いた先の例</h3>
+<p><a id="wt-class-precedents"></a>目撃者や心をクラスで書いた例は、先にもあります。上の表と比べられるように、コードや論文の本文を開いて確かめた三つを並べます。</p>
+<div class="tablefit cols-3 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>例</th>
+<th>クラスでの書き方</th>
+<th>目撃者の置き場所</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="例">Antaḥkaraṇa-Net（2026、公開のコード）</td>
+<td data-label="クラスでの書き方"><code>WitnessMonitor</code> というクラス。持つものは、決まった入力（<code>probe</code>）と、それに対する初めの反応の控え（<code>reference</code>）。することは、控えを取る <code>imprint</code> と、今の反応が控えからどれだけずれたかを測る <code>drift</code></td>
+<td data-label="目撃者の置き場所">心の全体を書いたクラス <code>Antahkarana</code> が、部品の一つとして持つ。ずれを記録するだけで、学習には影響しない</td>
+</tr>
+<tr>
+<td data-label="例">Sakshi（2026、公開のコード）</td>
+<td data-label="クラスでの書き方">目撃者という名の一つのクラスは無い。見張りや記録をする多くのクラスの集まりを「Witness pattern」と呼ぶ</td>
+<td data-label="目撃者の置き場所">見られるプログラムの隣。考えることや計画は、見られる側に残す。ただし、見張りの結果で舵を取る（steers）とも書く</td>
+</tr>
+<tr>
+<td data-label="例">OntoBM（Karunananda ほか 2015、論文）</td>
+<td data-label="クラスでの書き方">アビダンマの 52 の心のはたらきを、三つの大きな区分から枝分かれする分類として、オントロジー（概念の分類と関係を書く形式）の言語 OWL で書く。プログラムのクラスに近い書き方</td>
+<td data-label="目撃者の置き場所">置いていない。模型を使う研究者が、模型の外にいる</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p><a id="wt-class-monitor"></a><code>WitnessMonitor</code> は、トゥリーヤ（目覚め・夢・深い眠りに続く、第四と呼ばれるもの）を手がかりに書かれています。作った人は、純粋な気づきを作るのではない、と断り、作るのは働きの影（functional shadow）だとしています。</p>
+<p>二つのコードは、見る側と、考えたり学んだりする側を分けています。行為しないとされるサーンキヤの目撃者と、この所が似ています。ただ、Sakshi は舵も取るので、行為しないとまでは言えません。また、どちらも、見た結果を控えや記録に残します。<code>WitnessMonitor</code> は、控えと測り方をクラスの中に持つので、目撃者そのものも、読めるもの、見られるものになっています。このページの表が、持つものを「見られない」だけにし、「見る」をメソッドと書けるかを開いたままにしているのとは、ここが違います。</p>
+<details class="acc"><summary>注 — 探した範囲</summary>
+
+<p>2026 年 12 月 28 日に、英語と日本語で検索して見つかったものです。ほかにもあるかもしれません。二つのコードは個人が公開しているもので、査読を受けた論文ではありません。人の目撃者を説明するためでなく、AI やプログラムを見張るために書かれています。違いを述べた段は、Claude の整理です。目撃者をどのクラスにも入れず、<code>main()</code> やメインループの側に置いた例は、この検索では見つかりませんでした。</p>
+</details>
+
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>Antaḥkaraṇa-Net：<a href="https://huggingface.co/deepakdsoni/antahkarana-v1/blob/main/chittakit/witness.py">chittakit/witness.py</a>・<a href="https://huggingface.co/deepakdsoni/antahkarana-v1/blob/main/chittakit/antahkarana.py">chittakit/antahkarana.py</a>・<a href="https://huggingface.co/deepakdsoni/antahkarana-v1/blob/main/RESULTS.md">RESULTS.md</a>（学習に影響しない、の記述）。</li>
+<li>Sakshi：<a href="https://github.com/bionicbutterfly13/sakshi">README</a>・<a href="https://github.com/bionicbutterfly13/sakshi/blob/HEAD/docs/architecture.md">docs/architecture.md</a>（節「Witness Pattern」）。</li>
+<li>Karunananda, A. S., Goldin, P. R., Rzevski, G., Fernando, S., &amp; Fernando, H. R. (2015). <a href="https://www.witpress.com/Secure/ejournals/papers/DNE100304f.pdf">On computing the behavior of the mind from an eastern philosophical perspective</a>. <em>International Journal of Design &amp; Nature and Ecodynamics</em>, 10(3), 224–232（pp.224・228–230）。</li>
+</ul>
 </details>
 
 </div></details><details class="sec" id="目撃者はこれまでどう言われてきたか" open><summary><h2 class="sec-h2">目撃者は、これまでどう言われてきたか</h2></summary><div class="secbody">
@@ -459,6 +508,7 @@
 <li>ウィルバーの目撃者を、pjdhiro はどう読んできたのか。</li>
 <li>目撃者は状態か、状態でないのか。ウィルバー自身の書き方に、両方がある。</li>
 <li>心の状態遷移をプログラムにたとえて書くとき、目撃者は、クラスの一つなのか、<code>main()</code> やメインループの側なのか。どちらでもないのか。</li>
+<li>メインループの側だとしたら、それは身体が持つループなのか。外から見たときと、内から見たときで、答えは変わるのか。</li>
 <li>クラスとして書くなら、「見る」は、目撃者のメソッドと書けるのか。</li>
 </ul>
 </div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">

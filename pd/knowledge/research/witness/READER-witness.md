@@ -75,11 +75,45 @@
 
 目撃者は、クラスの一つではないのかもしれません。プログラムには、クラスのほかに、始まりの所（`main()`）や、動いているあいだ回り続ける所（メインループ）があります。目撃者は、箱の一つよりも、こちらの側に当たるのかもしれません。どの箱にも入らず、箱の中身が移り変わるあいだも続いている、という所が似ています。ただ、メインループは箱を呼び出して動かします。行為しないとされる目撃者に、そこまで当てはまるかは分かりません。
 
+<a id="wt-body-loop"></a>pjdhiro は、目撃者は身体のクラスが持つメインループのことかもしれず、それはどこから見るかによる、と見ています。<!--出どころ:発言 2026-12-28-->外から見ると、眠っているあいだも回り続けているのは身体なので、ループは身体の側にあるように見えます。内から見ると、体の感じも見えているものの一つで、見ている側がどの箱にあるかは確かめられません。どちらの見方が合うかは、決めずに置きます。
+
 クラスに書いた目撃者は、読めるので、もう見られるものになっています。この箱に書けるのは、目撃者について言えることまでです。見る働きを部品として書くと出てくる問いは、「[自己は計算機科学で記述するとどうなるのか](witness-and-code.html#wc-define)」にあります。
 
 <details><summary>注 — このクラスは、暫定です</summary>
 
 この表は、このページの定義と、下の章に並べた原典から、Claude が組んだ暫定の整理です。どれかの伝統の書き方ではありません。目撃者を自己と同じとするかも、伝統によって違います。ここで言う意識は、考えたり決めたりする心の働きのことです。ウィルバーは、目撃者を「気づき」とも呼ぶので、意識という語を見る側に使う書き方もあります。
+
+</details>
+
+### 目撃者をクラスで書いた先の例
+
+<a id="wt-class-precedents"></a>目撃者や心をクラスで書いた例は、先にもあります。上の表と比べられるように、コードや論文の本文を開いて確かめた三つを並べます。
+
+<div class="tablefit cols-3 ks-stack">
+
+| 例 | クラスでの書き方 | 目撃者の置き場所 |
+|---|---|---|
+| Antaḥkaraṇa-Net（2026、公開のコード） | `WitnessMonitor` というクラス。持つものは、決まった入力（`probe`）と、それに対する初めの反応の控え（`reference`）。することは、控えを取る `imprint` と、今の反応が控えからどれだけずれたかを測る `drift` | 心の全体を書いたクラス `Antahkarana` が、部品の一つとして持つ。ずれを記録するだけで、学習には影響しない |
+| Sakshi（2026、公開のコード） | 目撃者という名の一つのクラスは無い。見張りや記録をする多くのクラスの集まりを「Witness pattern」と呼ぶ | 見られるプログラムの隣。考えることや計画は、見られる側に残す。ただし、見張りの結果で舵を取る（steers）とも書く |
+| OntoBM（Karunananda ほか 2015、論文） | アビダンマの 52 の心のはたらきを、三つの大きな区分から枝分かれする分類として、オントロジー（概念の分類と関係を書く形式）の言語 OWL で書く。プログラムのクラスに近い書き方 | 置いていない。模型を使う研究者が、模型の外にいる |
+
+</div>
+
+<a id="wt-class-monitor"></a>`WitnessMonitor` は、トゥリーヤ（目覚め・夢・深い眠りに続く、第四と呼ばれるもの）を手がかりに書かれています。作った人は、純粋な気づきを作るのではない、と断り、作るのは働きの影（functional shadow）だとしています。
+
+二つのコードは、見る側と、考えたり学んだりする側を分けています。行為しないとされるサーンキヤの目撃者と、この所が似ています。ただ、Sakshi は舵も取るので、行為しないとまでは言えません。また、どちらも、見た結果を控えや記録に残します。`WitnessMonitor` は、控えと測り方をクラスの中に持つので、目撃者そのものも、読めるもの、見られるものになっています。このページの表が、持つものを「見られない」だけにし、「見る」をメソッドと書けるかを開いたままにしているのとは、ここが違います。
+
+<details><summary>注 — 探した範囲</summary>
+
+2026 年 12 月 28 日に、英語と日本語で検索して見つかったものです。ほかにもあるかもしれません。二つのコードは個人が公開しているもので、査読を受けた論文ではありません。人の目撃者を説明するためでなく、AI やプログラムを見張るために書かれています。違いを述べた段は、Claude の整理です。目撃者をどのクラスにも入れず、`main()` やメインループの側に置いた例は、この検索では見つかりませんでした。
+
+</details>
+
+<details><summary>出典</summary>
+
+- Antaḥkaraṇa-Net：[chittakit/witness.py](https://huggingface.co/deepakdsoni/antahkarana-v1/blob/main/chittakit/witness.py)・[chittakit/antahkarana.py](https://huggingface.co/deepakdsoni/antahkarana-v1/blob/main/chittakit/antahkarana.py)・[RESULTS.md](https://huggingface.co/deepakdsoni/antahkarana-v1/blob/main/RESULTS.md)（学習に影響しない、の記述）。
+- Sakshi：[README](https://github.com/bionicbutterfly13/sakshi)・[docs/architecture.md](https://github.com/bionicbutterfly13/sakshi/blob/HEAD/docs/architecture.md)（節「Witness Pattern」）。
+- Karunananda, A. S., Goldin, P. R., Rzevski, G., Fernando, S., & Fernando, H. R. (2015). [On computing the behavior of the mind from an eastern philosophical perspective](https://www.witpress.com/Secure/ejournals/papers/DNE100304f.pdf). *International Journal of Design & Nature and Ecodynamics*, 10(3), 224–232（pp.224・228–230）。
 
 </details>
 
@@ -261,6 +295,7 @@
 - ウィルバーの目撃者を、pjdhiro はどう読んできたのか。
 - 目撃者は状態か、状態でないのか。ウィルバー自身の書き方に、両方がある。
 - 心の状態遷移をプログラムにたとえて書くとき、目撃者は、クラスの一つなのか、`main()` やメインループの側なのか。どちらでもないのか。
+- メインループの側だとしたら、それは身体が持つループなのか。外から見たときと、内から見たときで、答えは変わるのか。
 - クラスとして書くなら、「見る」は、目撃者のメソッドと書けるのか。
 
 ## このページの作り方
