@@ -171,7 +171,7 @@
 
 <aside id="pps-listen-1" class="reader-listening glow-card" aria-labelledby="pps-listen-1-title">
   <h3 id="pps-listen-1-title" class="reader-listening__title">あわせて聴きたい</h3>
-  <p>あとから、わけを知りたくなる気持ち</p>
+  <p>あとから、わけを知りたくなる気持ち。自惚れとお節介の達成の後の悲しみの受容。</p>
   <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/4LjIQmt1t6NjpM0tpttzjo" title="Spotifyで聴く YOASOBI「勇者」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
 </aside>
 
