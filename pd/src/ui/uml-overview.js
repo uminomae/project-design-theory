@@ -1,8 +1,8 @@
-// uml-overview.js — 「UML全体図」（reader/uml-overview.html）の図を描く（2026-12-27）。
+// uml-overview.js — 「UML全体図」（reader/uml-overview.html）の図を描く（2026-12-27）。ほかのページの小窓（openDialog）も、同じ図を使う。
 // 並べ方は ../content/uml-overview.json（手で直す）。クラスと関連の線は page-relations.json（UML の印から自動で作る）。
 // views の一つが「並べ替える」ボタン一つになる。並べ方の計算は uml-overview-layout.js、三次元と点の形は uml-overview-parts.js の部品を使う。
 import { KINDS, KIND, load, el, svg, button, pageLink, shape, drawBall } from './uml-overview-parts.js';
-import { arrange, rows, BOX } from './uml-overview-layout.js';
+import { arrange, rows, settle, BOX } from './uml-overview-layout.js';
 
 const LINES = [['関連', 'rel', '関連（ページの UML の印）'], ['要る', 'need', '要る（試し。矢の先が、要るもの）'], ['助け', 'help', '助け（試し。矢の先が、助けるもの）']];
 const LINE = Object.fromEntries(LINES.map(([kind, key]) => [kind, key]));
@@ -69,7 +69,8 @@ function drawFlat(view, a, at, pick) {
 }
 
 /** 一つの並べ方の、図と説明の一組 */
-function build(view, base, first, start) {
+function build(given, base, first, start) {
+  const view = settle(given, base), auto = !!view.auto;
   const a = arrange(view, base);
   const at = Object.fromEntries(base.nodes.map((n) => [n.name, n]));
   const notes = Object.fromEntries(view.layers.flatMap((l) => l.classes.map((c) => [c.class, c])));
@@ -106,11 +107,11 @@ function build(view, base, first, start) {
     info.replaceChildren();
     info.scrollTop = 0;
     const n = at[chosen];
-    if (!n) { info.append(el('p', '', view.lead), el('p', '', '箱か名前を押すと、置いた根拠の文と、つながる相手が、ここに出ます。')); return; }
+    if (!n) { info.append(el('p', '', view.lead), el('p', '', auto ? '名前を押すと、つながる相手と、どう関わるかの文が、ここに出ます。' : '箱か名前を押すと、置いた根拠の文と、つながる相手が、ここに出ます。')); return; }
     const title = el('p', 'pr-info__title', n.name);
     title.tabIndex = -1;
     const layer = view.layers[a.layerOf[chosen]], c = notes[chosen];
-    const where = layer ? `層は「${layer.name}」。` : a.step[chosen] ? `層の外。線を ${a.step[chosen]} 本たどると、層の中に届きます。` : '層の外。層の中へ届く線がありません。';
+    const where = auto ? (layer ? 'まんなか。' : a.step[chosen] ? `まんなかから、線を ${a.step[chosen]} 本たどると届きます。` : 'まんなかから届く線がありません。') : layer ? `層は「${layer.name}」。` : a.step[chosen] ? `層の外。線を ${a.step[chosen]} 本たどると、層の中に届きます。` : '層の外。層の中へ届く線がありません。';
     info.append(title, el('p', '', `${n.type}。${where} `, pageLink('ページを開く', n.path)));
     if (c?.quote) info.append(el('p', '', `「${c.quote}」`, ' ', el('small', '', '（', pageLink(`${c.from || chosen}のページ`, at[c.from || chosen].path), '）')));
     if (c?.note) info.append(el('p', '', c.note));
@@ -150,8 +151,8 @@ function build(view, base, first, start) {
   set.setAttribute('aria-label', '見せ方');
   const names = (list, why) => el('ul', why ? '' : 'pr-names', ...list.map((k) => el('li', '', pageLink(k, at[k].path), why ? `：${why[k]}` : '')));
   const undecided = Object.keys(wait).filter((k) => at[k]);
-  const outside = el('details', 'pr-outside', el('summary', '', `迷って層に入れていないもの（${undecided.length}）と、線の届かないもの（${a.apart.length}）`),
-    el('p', 'pr-info__head', '迷って層に入れていないもの'), names(undecided, wait), el('p', 'pr-info__head', '層の中へ届く線の無いもの'), names(a.apart));
+  const outside = el('details', 'pr-outside', el('summary', '', auto ? `まんなかから線の届かないもの（${a.apart.length}）` : `迷って層に入れていないもの（${undecided.length}）と、線の届かないもの（${a.apart.length}）`),
+    ...(auto ? [] : [el('p', 'pr-info__head', '迷って層に入れていないもの'), names(undecided, wait), el('p', 'pr-info__head', '層の中へ届く線の無いもの')]), names(a.apart));
   root.append(el('div', 'pr-tools', set, el('label', '', '選ぶ ', select), clear, tools2, tools3),
     el('p', 'pr-kinds', ...KINDS.map(([name, key, sign]) => el('span', '', el('b', `pr-c-${key}`, sign), ` ${name}`))),
     el('div', 'pr-see', el('div', 'pr-see__fig', view2, view3), info), outside, el('p', 'pr-small', `この並べ方を作った日：${view.date}`));
@@ -162,15 +163,22 @@ function build(view, base, first, start) {
   return root;
 }
 
-async function mount(place) {
-  const link = el('link');
-  link.rel = 'stylesheet';
-  link.href = new URL('../styles/uml-overview.css', import.meta.url);
-  const styled = new Promise((done, fail) => { link.onload = done; link.onerror = () => fail(new Error('uml-overview.css')); });
-  document.head.append(link);
-  /* 手で直す JSON なので、いつも新しいものを読む */
-  const [base, d] = await Promise.all([load(), fetch(new URL('../content/uml-overview.json', import.meta.url), { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(`uml-overview.json: ${r.status}`); return r.json(); }), styled]);
-  const ask = new URLSearchParams(location.search);
+let ready = null;
+/** 見た目と二つの JSON を読む。並べ方は手で直す JSON なので、いつも新しいものを読む */
+function prepare() {
+  ready ||= Promise.all([load(), fetch(new URL('../content/uml-overview.json', import.meta.url), { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(`uml-overview.json: ${r.status}`); return r.json(); }), new Promise((done, fail) => {
+    const link = el('link');
+    link.rel = 'stylesheet';
+    link.href = new URL('../styles/uml-overview.css', import.meta.url);
+    link.onload = done;
+    link.onerror = () => { link.remove(); fail(new Error('uml-overview.css')); };
+    document.head.append(link);
+  })]).catch((error) => { ready = null; throw error; });
+  return ready;
+}
+
+/** 並べ方のボタンと図の一組。画面に置いてから start を呼ぶ */
+function whole(base, d) {
   const root = el('div', 'pr is-ready'), stage = el('div', '');
   const buttons = d.views.map((v) => button('', v.button, () => open(v)));
   let now = null;
@@ -185,9 +193,61 @@ async function mount(place) {
   group.setAttribute('role', 'group');
   group.setAttribute('aria-label', '並べ方');
   root.append(group, stage);
-  place.replaceWith(root);
-  open(d.views.find((v) => v.id === ask.get('view')) || d.views[0], ask.get('select') || '');
+  return { root, start: (id, first) => open(d.views.find((v) => v.id === id) || d.views[0], first || '') };
+}
+
+/** 図だけのページ：静的な一覧を、図に置き換える */
+async function mountPage(place) {
+  const [base, d] = await prepare();
+  const ask = new URLSearchParams(location.search), fig = whole(base, d);
+  place.replaceWith(fig.root);
+  fig.start(ask.get('view'), ask.get('select'));
+}
+
+let dialog = null, opener = null;
+/** ほかのページ：リンクカードの「概要」（page-summary.js）から、図を小窓で開く。from は押したボタンで、閉じたら戻る所 */
+export async function openDialog(from) {
+  const [base, d] = await prepare();
+  if (!dialog) {
+    dialog = el('dialog', 'peek uml-overview-dialog');
+    dialog.setAttribute('aria-labelledby', 'uml-overview-title');
+    const title = el('p', 'peek__title', 'UML全体図 ');
+    title.id = 'uml-overview-title';
+    const close = button('peek__close', '×', () => dialog.close());
+    close.setAttribute('aria-label', '閉じる');
+    const more = pageLink('図だけのページを開く', 'reader/uml-overview.html');
+    more.className = 'peek__go';
+    /* 図の読み方は、小窓の中で開け閉めする */
+    const reading = el('div', 'uo-reading', ...d.views.flatMap((v) => [el('p', '', el('b', '', v.button)), el('ul', '', ...v.reading.map((t) => el('li', '', t)))]));
+    reading.id = 'uml-overview-dialog-reading';
+    reading.hidden = true;
+    const info = el('a', 'info-i');
+    info.tabIndex = 0; // href を付けると、ページの中のリンクとして扱われ、URL が変わる
+    info.setAttribute('role', 'button');
+    const flip = () => { reading.hidden = !reading.hidden; info.setAttribute('aria-expanded', !reading.hidden); };
+    info.addEventListener('click', flip);
+    info.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); } });
+    info.setAttribute('aria-label', 'この図の読み方について');
+    info.setAttribute('aria-controls', reading.id);
+    info.setAttribute('aria-expanded', 'false');
+    title.append(info);
+    dialog.append(el('div', 'peek__head', title, close), reading, el('div', 'peek__body'), el('div', 'peek__foot', more));
+    dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
+    dialog.addEventListener('close', () => {
+      dialog.querySelector('.peek__body').replaceChildren();
+      opener?.focus({ preventScroll: true });
+    });
+    (document.querySelector('.reader-article') || document.body).append(dialog);
+  }
+  if (dialog.open) return;
+  opener = from;
+  const fig = whole(base, d), body = dialog.querySelector('.peek__body');
+  body.replaceChildren(fig.root);
+  dialog.showModal();
+  fig.start();
+  body.scrollTop = 0;
+  dialog.querySelector('.peek__close').focus();
 }
 
 const place = document.querySelector('[data-uml-overview]');
-if (place) mount(place).catch((error) => console.error(error));
+if (place) mountPage(place).catch((error) => console.error(error));

@@ -82,6 +82,45 @@ function spread(items, gap) {
   }
 }
 
+/** 線だけで決める並べ方（auto: "lines"）の、まんなか。いちばん大きい網の中で、ほかの全部へたどる本数の合計が、いちばん小さいクラス。
+    同じなら、いちばん遠い相手までの本数、じかにつながる相手の数（多いほう）、名の順で決める */
+function middle(base) {
+  const near = {};
+  base.links.forEach((l) => { (near[l.a] ||= new Set()).add(l.b); (near[l.b] ||= new Set()).add(l.a); });
+  const key = (s) => {
+    const far = { [s]: 0 }, line = [s];
+    for (const x of line) near[x].forEach((y) => { if (!(y in far)) { far[y] = far[x] + 1; line.push(y); } });
+    const all = Object.values(far);
+    return [-all.length, all.reduce((p, q) => p + q, 0), Math.max(...all), -near[s].size];
+  };
+  return Object.keys(near).sort().map((n) => [n, key(n)]).reduce((p, q) => {
+    const i = p[1].findIndex((v, k) => v !== q[1][k]);
+    return i >= 0 && q[1][i] < p[1][i] ? q : p;
+  })[0];
+}
+
+/** 並べ方の定義をそろえる。auto の並べ方は、まんなかだけを層にし、ほかは線をたどる本数の輪に任せる */
+export const settle = (view, base) => (view.auto ? { ...view, layers: [{ name: 'まんなか', color: '#eef2f7', strong: true, classes: [{ class: middle(base) }] }] } : view);
+
+/** auto の輪の中の並び：まんなか以外の線の回り道が短くなるように、席を入れ替える */
+function seatRings(waves, near) {
+  const next = random(7), order = waves.map((w) => w.names.slice()), seat = {}, of = {};
+  order.forEach((names, i) => names.forEach((n, k) => { seat[n] = k; of[n] = i; }));
+  const angle = (n) => TAU * seat[n] / order[of[n]].length - Math.PI / 2;
+  const cost = (n) => [...near[n]].reduce((sum, m) => (m in of ? sum + Math.abs(Math.atan2(Math.sin(angle(n) - angle(m)), Math.cos(angle(n) - angle(m)))) * Math.max(waves[of[n]].radius, waves[of[m]].radius) : sum), 0);
+  const all = order.flat(), TRIES = 120000;
+  for (let t = 0; t < TRIES; t += 1) {
+    const a = all[Math.floor(next() * all.length)], names = order[of[a]], b = names[Math.floor(next() * names.length)];
+    if (a === b) continue;
+    const swap = () => { [names[seat[a]], names[seat[b]]] = [b, a]; [seat[a], seat[b]] = [seat[b], seat[a]]; };
+    const was = cost(a) + cost(b);
+    swap();
+    const now = cost(a) + cost(b);
+    if (now > was && next() >= Math.exp((was - now) / (600 * (1 - t / TRIES) ** 2 + 1))) swap();
+  }
+  return Object.fromEntries(all.map((n) => [n, angle(n)]));
+}
+
 export function arrange(view, base) {
   const known = new Set(base.nodes.map((n) => n.name)), inside = Object.fromEntries((view.include || []).map((x) => [x.class, x.in]));
   const as = (n) => inside[n] || n;
@@ -106,7 +145,7 @@ export function arrange(view, base) {
   const inner = links.filter((l) => l.a in layerOf && l.b in layerOf);
   const at = placeRings(layers, radii, inner.map((l) => [l.a, l.b]), labels);
 
-  /* 外の名：線を何本たどれば届くか。三本より先は、いちばん外の輪へまとめる */
+  /* 外の名：線を何本たどれば届くか。三本より先は、いちばん外の輪へまとめる（auto の並べ方では、まとめない） */
   const step = Object.fromEntries(Object.keys(layerOf).map((n) => [n, 0])), parent = {}, outer = {}, rings = [];
   for (let wave = Object.keys(layerOf), k = 1; wave.length; k += 1) {
     const got = [];
@@ -114,8 +153,17 @@ export function arrange(view, base) {
     wave = got;
   }
   const place = (n) => at[n] || polar(1, outer[n].angle);
-  [1, 2, 3].forEach((k) => {
-    const names = Object.keys(step).filter((n) => Math.min(step[n], 3) === k);
+  const top = view.auto ? Math.max(...Object.values(step)) : 3, ringOf = (n) => Math.min(step[n], top);
+  if (view.auto) {
+    const waves = [];
+    for (let k = 1; k <= top; k += 1) {
+      const names = Object.keys(step).filter((n) => step[n] === k).sort();
+      waves.push({ names, radius: Math.max((waves.at(-1)?.radius || edge - 120) + 215, names.length * 44 / TAU) });
+    }
+    const angles = seatRings(waves, near);
+    waves.forEach(({ names, radius }) => { rings.push(radius); names.forEach((n) => { outer[n] = { angle: angles[n], radius, rows: rows(n, 10) }; }); });
+  } else [1, 2, 3].forEach((k) => {
+    const names = Object.keys(step).filter((n) => ringOf(n) === k);
     if (!names.length) return;
     const radius = edge + 60 + (k - 1) * 195;
     rings.push(radius);
@@ -157,9 +205,9 @@ export function arrange(view, base) {
   });
 
   /* 三次元：平面と同じ層を、球の殻に。つながる相手の向きへ寄せ、同じ殻の中では離す */
-  const shells = [...radii.map((r) => r / radii.at(-1) * 590), ...rings.map((_, i) => 600 + 400 * (i + 1) / rings.length)];
+  const shells = [...radii.map((r) => r / (radii.at(-1) || 1) * 590), ...rings.map((_, i) => (view.auto ? 1000 * ((i + 1) / rings.length) ** 0.7 : 600 + 400 * (i + 1) / rings.length))];
   const ball = {}, names = Object.keys(step), next = random(3);
-  const shell = (n) => (n in layerOf ? layerOf[n] : radii.length + Math.min(step[n], 3) - 1);
+  const shell = (n) => (n in layerOf ? layerOf[n] : radii.length + ringOf(n) - 1);
   names.forEach((n) => { const z = next() * 2 - 1, a = next() * TAU, s = Math.sqrt(1 - z * z); ball[n] = [s * Math.cos(a), s * Math.sin(a), z]; });
   for (let k = 0; k < 90; k += 1) {
     names.forEach((n) => {

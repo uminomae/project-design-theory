@@ -7,6 +7,7 @@
 図を描くのは src/ui/uml-overview.js。ここの expand() は、JavaScript の無い画面と LLM が読む一覧を、同じ JSON からページに入れる。
 名の誤りと二重は検査で止める。引用は、本文が書き直されると合わなくなるので、知らせるだけにする。
 """
+import collections
 import hashlib
 import html
 import json
@@ -25,13 +26,17 @@ def load():
 
 
 def seal():
-    return hashlib.sha256(DATA.read_bytes()).hexdigest()[:16]
+    return hashlib.sha256(DATA.read_bytes() + CLASSES.read_bytes()).hexdigest()[:16]
 
 
 def wrong(d, at):
     """止める誤り"""
     out = []
     for v in d["views"]:
+        if v.get("auto"):  # 関連の線だけから計算する並べ方
+            out += [f'{v["id"]}：auto は "lines" だけ'] if v["auto"] != "lines" else []
+            out += [f'{v["id"]}：auto の並べ方に「{k}」は書けない' for k in ("layers", "include", "lines", "undecided") if k in v]
+            continue
         names = [c["class"] for x in v["layers"] for c in x["classes"]]
         boxes = set(names)
         put = names + [x["class"] for x in v.get("include", [])] + [x["class"] for x in v.get("undecided", [])]
@@ -51,11 +56,30 @@ def missing(d):
     plain = lambda s: re.sub(r"\]\([^)]*\)", "]", re.sub(r"(?s)<!--.*?-->|<[^>]+>|\*\*", "", s))
     out = []
     for v in d["views"]:
-        for c in (c for x in v["layers"] for c in x["classes"] if c.get("quote")):
+        for c in (c for x in v.get("layers", []) for c in x["classes"] if c.get("quote")):
             k = m["classes"].get(c.get("from") or c["class"])
             if not k or c["quote"] not in plain(Path(md[k["slug"]]).read_text(encoding="utf-8")):
                 out.append(f'{v["id"]}：「{c["class"]}」の引用が、ページの文に見つからない：{c["quote"]}')
     return out
+
+
+def steps():
+    """関連の線だけの並べ方の、輪ごとのクラスと、線の届かないクラス。まんなかの決まりは src/ui/uml-overview-layout.js の middle と同じ"""
+    d, near = json.loads(CLASSES.read_text(encoding="utf-8")), collections.defaultdict(set)
+    for x in d["links"]:
+        near[x["a"]].add(x["b"])
+        near[x["b"]].add(x["a"])
+
+    def reach(s):
+        far, q = {s: 0}, [s]
+        for x in q:
+            for y in sorted(near[x]):
+                if y not in far:
+                    far[y] = far[x] + 1
+                    q.append(y)
+        return far
+    far = min((-len(f), sum(f.values()), max(f.values()), -len(near[s]), s, f) for s, f in ((s, reach(s)) for s in sorted(near)))[5]
+    return [sorted(c for c in far if far[c] == k) for k in range(max(far.values()) + 1)], [n["name"] for n in d["nodes"] if n["name"] not in far]
 
 
 def expand(body):
@@ -68,6 +92,12 @@ def expand(body):
     out = [f'<div class="pr" data-uml-overview data-seal="{seal()}"><p>図は、JavaScript の動く画面で出ます。下は、並べ方ごとの、図に置いたクラスの一覧です。</p>']
     for v in d["views"]:
         out.append(f'<p><b>{e(v["button"])}</b>（{e(v["date"])}）：{e(v["lead"])}</p>')
+        if v.get("auto"):
+            rings, apart = steps()
+            for k, names in enumerate(rings):
+                out.append(f'<details><summary>{f"まんなかから {k} 本先" if k else "まんなか"}（{len(names)}）</summary><ul>' + "".join(f"<li>{link(n)}</li>" for n in names) + "</ul></details>")
+            out.append(f'<details><summary>まんなかから線の届かないもの（{len(apart)}）</summary><ul>' + "".join(f"<li>{link(n)}</li>" for n in apart) + "</ul></details>")
+            continue
         inn = {}
         for x in v.get("include", []):
             inn.setdefault(x["in"], []).append(x["class"])
@@ -77,8 +107,8 @@ def expand(body):
             out.append(f'<details><summary>{e(x["name"])}（{len(x["classes"])}）</summary><ul>' + "".join(map(item, x["classes"])) + "</ul></details>")
         if v.get("undecided"):
             out.append(f'<details><summary>迷って、まだ置いていないもの（{len(v["undecided"])}）</summary><ul>' + "".join(f'<li>{link(x["class"])}：{e(x["why"])}</li>' for x in v["undecided"]) + "</ul></details>")
-    reading = "".join(f"<li>{e(t)}</li>" for v in d["views"] for t in v["reading"])
-    return body.replace("<!--UML-OVERVIEW:figure-->", "".join(out) + "</div>").replace("<!--UML-OVERVIEW:reading-->", f"<ul>{reading}</ul>"), [DATA]
+    reading = "".join(f'<p><b>{e(v["button"])}</b></p><ul>' + "".join(f"<li>{e(t)}</li>" for t in v["reading"]) + "</ul>" for v in d["views"])
+    return body.replace("<!--UML-OVERVIEW:figure-->", "".join(out) + "</div>").replace("<!--UML-OVERVIEW:reading-->", reading), [DATA]
 
 
 def behind():

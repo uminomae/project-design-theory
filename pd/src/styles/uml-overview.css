@@ -62,6 +62,7 @@
 .pr-see .uo-flat { height: auto; aspect-ratio: 1; }
 .uo-disc { stroke: #64748b; stroke-opacity: 0.35; }
 .uo-layer { font-size: 19px; font-weight: 700; fill: #5b3b0c; stroke: #ffffff; stroke-opacity: 0.85; stroke-width: 5; paint-order: stroke; pointer-events: none; }
+.uo-flat .pr-node text { stroke: var(--pr-bg); stroke-width: 4; stroke-linejoin: round; paint-order: stroke; } /* 線が名の上を通っても読めるように */
 .uo-box { fill: var(--pr-bg); stroke: var(--pr-sub); stroke-width: 1.4; }
 .uo-box.is-strong { stroke: #92600a; stroke-width: 2.6; }
 .pr-node:hover .uo-box { stroke: var(--pr-hot); stroke-width: 3; }
@@ -76,3 +77,8 @@
 .uo-flat.is-on .pr-node.is-me .uo-box { stroke: var(--pr-hot); stroke-width: 4; }
 .uo-key { display: inline-block; width: 26px; vertical-align: middle; border-top: 3px solid var(--uo-rel); }
 .uo-key--need { border-color: var(--uo-need); } .uo-key--help { border-color: var(--uo-help); }
+/* 小窓：図を見るので、ふつうの小窓より広く取る */
+body.reader-flow .reader-article dialog.peek.uml-overview-dialog { width: min(1280px, calc(100% - 24px)); max-height: min(94vh, 94dvh); }
+dialog.uml-overview-dialog :is(.pr-flat, .pr-ball) { height: min(100cqw, max(300px, calc(94dvh - 270px))); aspect-ratio: auto; }
+html:has(dialog.uml-overview-dialog[open]) { overflow: hidden; }
+.uo-reading { padding: 8px 20px; border-bottom: 1px solid var(--glass-border-soft); max-height: 40vh; overflow-y: auto; }

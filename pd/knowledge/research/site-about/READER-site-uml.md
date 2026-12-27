@@ -57,7 +57,7 @@
 概念ページとやり方のページには、ほかのページとどう関わるかを、「関連」の印で書いています。この印を線にして、クラスを一枚の図に並べたのが、下の「UML全体図」です。並べ方の輪と球の殻は UML の書き方に無いので、UML の図には数えていません。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="uml-overview.html">
+<a class="reader-linkcard glow-link" href="uml-overview.html" data-uml-overview-peek>
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">UML全体図</span><span class="reader-linkcard__sub">同じクラスを、見方ごとに並べ替えた図で見ます（工事中）</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/uml-overview.html</span></span>
 </a>
 </div>
