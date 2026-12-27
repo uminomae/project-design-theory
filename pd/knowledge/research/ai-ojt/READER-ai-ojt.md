@@ -19,14 +19,12 @@
 <p>この七週間の成果は、<strong>ファサードパターンのやり方</strong>です。pjdhiro が直感的にしていたことを、プロジェクトの進め方を考えるこのサイトを AI の Claude と作るなかで、言葉と図に<strong>表出化</strong>しました。</p>
 <p>はじめに、何が人やプロジェクトを動かしているのかを見る「Love駆動開発」を一つの概念として切り取り、その中身を分解して書き、線でつないでいきました。手順は七つに分かれますが、していたのは、「それは何か」と「どう関わるか」の行き来です。</p>
 <p>ふり返ってみると、<strong>AI への OJT</strong> でした。ページの章立てや図の描き方のような形は、構造と見本を渡せば、Claude が続けて作れるようになりました。どこを一つと見て切り取り、どれとどれを結ぶかという判断は、まだ途中で、人が一枚ずつ確かめています。</p>
-<p>教えた側の pjdhiro には、つながった概念のページと、作り方の事例が残りました。次の一手は、人や AI に<strong>デザインさせる方法</strong>と、ほかのデザインパターンです。</p>
+<p>教えた側の pjdhiro には、つながった概念のページと、作り方の事例が残りました。</p>
 </div>
 
 <p class="reader-lead"><span class="reader-lead__label">注意</span>一つのサイトの一事例です。pjdhiro の名前を添えた引用の枠が本人の言葉で、地の文は Claude が書いています。章の順は手順の順で、実際の作業は行ったり来たりしながら進みました。出来事を手順に当てたのは、Claude の読みです。</p>
 
-初めからあったのは、入口のあるサイトの姿と、構造と決まりを与えて管理する構想でした。12 月の終わりに七週間をふり返り、直感的にしていたことを流れの図に描いたのが、<strong>メタデザインフロー</strong>です。
-
-章は、その順に並べます。1・2 章で一つの概念を切り取り、3〜6 章で分解してつなぎます。7 章の「持ち上げる」は、土壌のような基礎の概念から順が見えるかを、いま試しているところです。
+初めからあったのは、入口のあるサイトの姿と、構造と決まりを与えて管理する構想でした。12 月の終わりに七週間をふり返り、直感的にしていたことを流れの図に描いたのが、<strong>メタデザインフロー</strong>（<a href="../reader/asis-tobe-loops.html#atl-make">「プロジェクトデザインフロー」のデザインフロー</a>）です。七つの手順は、その図の箱の順です。
 
 <details><summary>この記事で使う、七つの言葉</summary>
 
@@ -40,7 +38,7 @@
 
 </details>
 
-手順ごとの詳しいやり方と小さな例は、「ファサード」のページにあります。
+手順 2〜7 の詳しいやり方と小さな例は、「ファサード」のページに、六つの手順として書いています。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/project-pattern-facade.html">
@@ -65,7 +63,7 @@
 <p>指し示す相手と、つなぐ相手が何かを知ります。すっかり分かってから始めるのではなく、作りながら、分かっていない所へ戻ります。</p>
 </div>
 
-長く持っていた問いは、重力でした。役に立てるために調べていたのではありません。それが、このサイトの中心にある Love駆動開発につながります。
+pjdhiro が長く持っていたのは、重力への好奇心でした。役に立てるために調べていたのではありません。それが、このサイトの中心にある Love駆動開発につながります。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/gravity-love.html">
@@ -119,7 +117,7 @@
 
 <figure class="glow-card reader-figure" data-zoom data-zoom-title="一筆書きで切り取っていった丸"><p class="fig-title"><b>一筆書きで切り取っていった丸</b> <a class="info-i" href="#oj-fig-cut" aria-label="図「一筆書きで切り取っていった丸」の読み方"></a></p><svg xmlns="http://www.w3.org/2000/svg" class="fig-compact fig-w30" viewBox="0 0 450 510" role="img" aria-label="概念を丸で囲んで平面に並べ、一筆書きの順にたどった図"><g stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.8" fill="none"></g><path d="M118 46C138 44 197 34 236 36C275 38 324 44 352 58C380 72 408 104 404 122C400 140 329 149 330 166C331 183 397 200 408 222C419 244 409 279 394 300C379 321 317 329 318 346C319 363 398 381 400 400C402 419 362 445 330 458C298 471 246 480 206 478C166 476 120 462 92 446C64 430 37 402 38 380C39 358 99 339 100 316C101 293 48 269 42 240C36 211 62 157 66 140" fill="none" style="stroke:var(--coral)" stroke-width="2.5" stroke-dasharray="7 5"/><ellipse cx="118" cy="46" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="118" y="51" text-anchor="middle" font-size="13.5" fill="var(--ink)">安心</text><ellipse cx="236" cy="36" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="236" y="41" text-anchor="middle" font-size="13.5" fill="var(--ink)">不安</text><ellipse cx="352" cy="58" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="352" y="63" text-anchor="middle" font-size="13.5" fill="var(--ink)">防衛</text><ellipse cx="404" cy="122" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="404" y="127" text-anchor="middle" font-size="13.5" fill="var(--ink)">思考</text><ellipse cx="330" cy="166" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="330" y="171" text-anchor="middle" font-size="13.5" fill="var(--ink)">推論</text><ellipse cx="408" cy="222" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="408" y="227" text-anchor="middle" font-size="13.5" fill="var(--ink)">止観</text><ellipse cx="394" cy="300" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="394" y="305" text-anchor="middle" font-size="13.5" fill="var(--ink)">構想</text><ellipse cx="318" cy="346" rx="38" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="318" y="351" text-anchor="middle" font-size="13.5" fill="var(--ink)">デザイン</text><ellipse cx="400" cy="400" rx="38" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="400" y="405" text-anchor="middle" font-size="13.5" fill="var(--ink)">感情処理</text><ellipse cx="330" cy="458" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="330" y="463" text-anchor="middle" font-size="13.5" fill="var(--ink)">感情</text><ellipse cx="206" cy="478" rx="52" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="206" y="483" text-anchor="middle" font-size="13.5" fill="var(--ink)">プロジェクト</text><ellipse cx="92" cy="446" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="92" y="451" text-anchor="middle" font-size="13.5" fill="var(--ink)">計画</text><ellipse cx="38" cy="380" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="38" y="385" text-anchor="middle" font-size="13.5" fill="var(--ink)">負債</text><ellipse cx="100" cy="316" rx="45" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="100" y="321" text-anchor="middle" font-size="13.5" fill="var(--ink)">知への信頼</text><ellipse cx="42" cy="240" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="42" y="245" text-anchor="middle" font-size="13.5" fill="var(--ink)">抱持</text><ellipse cx="66" cy="140" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="66" y="145" text-anchor="middle" font-size="13.5" fill="var(--ink)">信頼</text><ellipse cx="208" cy="250" rx="62" ry="27" style="fill:var(--white);stroke:var(--coral)" stroke-width="2.5"/><text x="208" y="255" text-anchor="middle" font-size="15" fill="var(--ink)">Love駆動開発</text></svg></figure>
 
-取り出した概念も、それぞれが一つのクラスになります。丸の一つが、HTML のファイル一つです。Claude に渡したのは、丸の中に何を書くかという<strong>ページの構造</strong>で、これが丸の一つ一つのプロパティです。どの丸も同じ種類の中身を持っていれば、数が増えても管理できます。
+取り出した概念も、それぞれが一つのクラスになります。丸の一つが、HTML のファイル一つです。Claude に渡したのは、丸の中に何を書くかという<strong>ページの構造</strong>です。どの丸も同じ種類の中身を持っていれば、数が増えても管理できます。
 
 <details><summary>頼み方の例 — 最初の一枚</summary>
 
@@ -152,11 +150,11 @@
 
 丸の中身を書いていくと、そこに別の丸が出てきます。ほかの丸の性質を、そのまま受け継ぐ丸もあります。その関わりを、目に見える線にするのが、この手順です。
 
-線は、ページが出来上がってから、<strong>UML</strong> で引きました。始める前の見込みは、こうでした。
+線は、ページが出来上がってから、<strong>UML</strong> で引きました。始める前の見込みを、pjdhiro はあとでこうふり返っています。
 
-<strong>pjdhiro の見込み：</strong>オブジェクト指向でコンテンツを整理するだけの簡単な推敲だと思ってました。<!--出どころ:発言 2026-12-23-->
+<strong>pjdhiro の振り返り：</strong>オブジェクト指向でコンテンツを整理するだけの簡単な推敲だと思ってました。<!--出どころ:発言 2026-12-23-->
 
-Claude は一晩で 37 枚に図を付けました。形は整っていました。
+Claude は、12 月 17 日に一枚で試し、その日のうちに 37 枚へ図を付けました。形は整っていました。
 
 けれども、翌日に全部のページの線を集めると、「これは、あれの一種」を表す線 18 本のうち、サイトの概念どうしを結んでいたのは 3 本でした。どれとどれを結ぶかという判断は、伝わっていませんでした。
 
@@ -182,7 +180,7 @@ Claude は一晩で 37 枚に図を付けました。形は整っていました
 <p>線の一本ずつに、関係の名前を書きます。丸・線・丸を続けて読むと、一つの文になります。</p>
 </div>
 
-線の名前は、丸の中に出てきた別の丸が、そこでどう関わっているかを言葉にしたものです。たとえば、次のように読めます。
+線の名前は、丸の中に出てきた別の丸が、そこでどう関わっているかを言葉にしたものです。たとえば、一行めは「構想は、Love駆動開発の駆動源が分かるまで分からない」と読めます。
 
 <div class="tablefit ks-stack">
 <table><thead><tr><th>丸</th><th>線の名前</th><th>丸</th></tr></thead><tbody><tr><td>構想</td><td>駆動源が分かるまで分からない</td><td>Love駆動開発</td></tr><tr><td>不安</td><td>守りの境目に置かれる</td><td>防衛</td></tr><tr><td>防衛</td><td>処理しきれないものが漏れる</td><td>感情処理</td></tr></tbody></table>
@@ -234,7 +232,7 @@ Claude は一晩で 37 枚に図を付けました。形は整っていました
 
 次に試しているのは、基礎になる概念のほうから、順が見えるかどうかです。能力のうち、ほかの能力を下で支える<strong>土壌のようなもの</strong>から並べると、つながりの順が見えるでしょうか。見えないなら、どうすればいいでしょうか。
 
-次の図は、その試しの一つです。土壌に近いものとして、<strong>Falling</strong>（引かれて、なってしまうこと）に近いものを、起点に置いています。
+次の図は、その試しの一つです。土壌に近いものとして、<strong>Falling</strong>（引かれて、なってしまうこと）を、真ん中の起点に置いています。
 
 <details id="oj-map-howto" data-peek hidden><summary>UML全体図の読み方</summary>
 
@@ -251,7 +249,7 @@ Claude は一晩で 37 枚に図を付けました。形は整っていました
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/falling.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Falling とは</span><span class="reader-linkcard__sub">いま、起点に置いて試しているものの手がかり。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/falling.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Falling とは</span><span class="reader-linkcard__sub">いま、起点に置いて試している概念。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/falling.html</span></span>
 </a>
 </div>
 
@@ -262,7 +260,7 @@ Claude は一晩で 37 枚に図を付けました。形は整っていました
 <!--OPEN-->
 <a id="oj-made"></a>
 
-七つめの手順は、まだ途中です。では、七つの手順は、どこから来たのでしょうか。
+七つの手順は、作業のあとから描いたものです。
 
 サイトの HOME には、プロジェクトデザインの進め方を描いた流れの図があります。12 月 25 日、pjdhiro は、その図について Claude に尋ねました。
 
@@ -279,7 +277,7 @@ Claude は一晩で 37 枚に図を付けました。形は整っていました
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/asis-tobe-loops.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインフローの作り方</span><span class="reader-linkcard__sub">メタデザインフローの図と、二つの詳しい説明、HOME の図の箱が抜けていた話。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインフローの作り方</span><span class="reader-linkcard__sub">メタデザインフロー（「プロジェクトデザインフロー」のデザインフロー）の図と、二つの詳しい説明、HOME の図の箱が抜けていた話。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html</span></span>
 </a>
 </div>
 
@@ -312,7 +310,7 @@ Claude は一晩で 37 枚に図を付けました。形は整っていました
 ひと続きの作業が終わると、Claude は経験をそのままは持ち越しません。次の Claude に渡るのは、ページ・図・決まり・検査に残した分です。教える前と後を比べた数は無いので、いま見える範囲で並べます。
 
 <div class="tablefit ks-stack">
-<table><thead><tr><th>すること</th><th>伝わった形</th><th>途中の判断</th></tr></thead><tbody><tr><td><strong>概念定義</strong><br>それは何か</td><td>ページの章立て。同じ構造のページが増えていった</td><td>一続きのものの、どこを一つと見て切り取るか</td></tr><tr><td><strong>関係記述</strong><br>どう関わるか</td><td>箱と線の書き方</td><td>どれとどれを結ぶか。どの線が、同じことを言っているか</td></tr><tr><td><strong>持ち上げる</strong><br>何を起点に置くか</td><td>目次やカードの並べ方</td><td>どこから並べると、順が見えるか。どれがしっくりくるか</td></tr></tbody></table>
+<table><thead><tr><th>すること</th><th>伝わった形</th><th>途中の判断</th></tr></thead><tbody><tr><td><strong>概念定義</strong><br>それは何か</td><td>ページの章立て。同じ構造のページが増えていった</td><td>一続きのものの、どこを一つと見て切り取るか</td></tr><tr><td><strong>関係記述</strong><br>どう関わるか</td><td>箱と線の書き方</td><td>どれとどれを結ぶか。どの線が、同じことを言っているか</td></tr><tr><td><strong>行き来</strong><br>くり返す・持ち上げる</td><td>目次やカードの並べ方</td><td>どこから並べると、順が見えるか。どれがしっくりくるか</td></tr></tbody></table>
 </div>
 
 教えた側の pjdhiro には、Love駆動開発から分かれて、つながった概念のページと、作り方の事例が残りました。次の一手は、人や AI に<strong>デザインさせる方法</strong>と、ほかのデザインパターンです。
@@ -366,7 +364,7 @@ Claude は一晩で 37 枚に図を付けました。形は整っていました
 
 <a id="oj-numbers"></a>
 
-2026 年 11 月 7 日から 12 月 25 日までの 49 日を、セッションの記録と git から数えました。チャットは一日の平均で 241 回です。
+2026 年 11 月 7 日から 12 月 25 日までの 49 日を、セッションの記録と git から数えました。pjdhiro のチャットは 11,793 回で、一日の平均は 241 回です。
 
 <div class="tablefit ks-stack">
 <table><thead><tr><th>割合</th><th>何の割合か</th><th>もとの数</th></tr></thead><tbody><tr><td><strong>56%</strong></td><td>Claude が先頭に置いた案を、そのまま選んだ</td><td>2,772 回のうち 1,550 回</td></tr><tr><td><strong>12%</strong></td><td>もう一つの案を選んだ</td><td>337 回</td></tr><tr><td><strong>32%</strong></td><td>案を選ばず、自分の言葉で返した</td><td>885 回</td></tr><tr><td><strong>37%</strong></td><td>pjdhiro のチャットのうち、10 字以内</td><td>11,661 回のうち 4,315 回</td></tr><tr><td><strong>4%</strong></td><td>チャットの字数のうち、pjdhiro が書いた分</td><td>約 52 万字。Claude は約 1,112 万字</td></tr><tr><td><strong>36%</strong></td><td>git の直しのうち、ページと決まりの両方に一度に触れたもの</td><td>6,123 件のうち 2,187 件</td></tr><tr><td><strong>98%</strong></td><td>Claude が読み書きした量のうち、前に読んだものの読み直し</td><td>約 513 億トークンのうち 約 501 億</td></tr></tbody></table>
@@ -447,7 +445,7 @@ Claude は一晩で 37 枚に図を付けました。形は整っていました
 </a>
 </div>
 
-### 言葉のもとと、次の一手
+### 言葉のもと
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/nonaka-complement.html">
