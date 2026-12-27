@@ -6,21 +6,18 @@
 <p>On this page Claude, on its own, matches this site's pages to the 16 skills named in the World Economic Forum's <i>Future of Jobs Report 2027</i>, so that you can start from a skill you want to build and find the pages to read.</p>
 <p>Question: Where on this site can you read about the skills that the report says will be needed from now on?</p>
 <p>Answer for now: 12 of the skills have pages devoted to them. Most are about why the ability fails to work, or where it develops; ways of practicing are fewer.</p>
-<p>Outline: The page starts with a list for finding pages from the 16 skills, and goes on to what is well covered and what is missing, the report and the matching, and what has not been measured yet.</p>
+<p>Outline: The center of the page is a list for finding pages from the 16 skills. After it comes what is well covered and what is missing. The report and the matching are explained in closed chapters.</p>
 </div>
-
-The results of measuring this site against other public competency frameworks (Japan's Fundamental Competencies for Working Persons, the OECD's social and emotional skills, and others) are on a separate page, "[The scope of this site, measured by public competency frameworks](competency-frameworks.html)" (in Japanese). It matches pages of this site to the items of 11 competency frameworks issued by governments, international organizations and associations. This page borrows its measure from there.
 
 <p class="reader-summary__title">Overview</p>
 
 <p class="reader-lead"><span class="reader-lead__label">Question</span>Where on this site can you read about the skills that the <i>Future of Jobs Report 2027</i> says will be needed from now on?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>The report gives three rankings: the top ten core skills in 2027, the top ten skills growing by 2032, and the zone of core skills in 2032. Together they make 16 skills. Pages on this site cover 12 of them: Yes 12, Candidate 4, and no Case only or None.</p>
-<p>The four marked Candidate, with only pages on something near them, are customer service and service orientation, cybersecurity and networks, talent management, and business ethics and governance. The pages to read, and what is not here yet, can be looked up skill by skill in "<a href="#wf-table">Which pages cover the skill you want to build?</a>" below.</p>
+<p>Of the 16 skills the report lists, 12 have pages devoted to them. The other four (customer service and service orientation, cybersecurity and networks, talent management, and business ethics and governance) have only pages on something near them.</p>
 </div>
 
-<p class="reader-lead"><span class="reader-lead__label">Note</span>The report gives employers' expectations. It does not measure how easily each person can change jobs, or how well learning materials work. This page, too, measures only whether there is a page that covers each skill (scope).</p>
+<p class="reader-lead"><span class="reader-lead__label">Note</span>The report gives employers' expectations. Which pages match is Claude's reading, and what was measured is only whether there is a page that covers each skill. How well the pages work as learning material was not measured.</p>
 
 ## Which pages cover the skill you want to build?
 
@@ -187,19 +184,18 @@ For each skill, one sentence, or part of one, is quoted from the text of the mat
 - **Little**: ways of practicing.
 - **Missing**: techniques for analyzing data, ways of protecting information systems, quality standards and inspection, hiring and evaluation, mechanisms for overseeing companies, and dealing with customers.
 
-<details><summary>Ways of dividing skills in the age of AI, and other pages</summary>
+<details><summary>Ways of dividing skills in the age of AI, and other competency frameworks (on other pages)</summary>
 
 The differences between the report's rankings and this site's view are on other pages.
 
 - "[Newly noticed abilities](emerging-abilities.html#ea-wef)" (in Japanese): reads this report's growing and declining skills side by side with the names given in other research.
 - "[Love-Driven Development: Arranging the Input](ldd-input-en.html#ldd-skills2030)": the six skills where the zone of core skills in 2032 overlaps with the chapters of Love-Driven Development.
 - "[Which skills make the difference in the age of AI?](capacity-after-ai.html)" (in Japanese): looks at what makes the difference after AI, through the amounts of body, thinking and mind.
+- "[The scope of this site, measured by public competency frameworks](competency-frameworks.html)" (in Japanese): matches pages of this site to the items of 11 frameworks, such as Japan's Fundamental Competencies for Working Persons and the OECD's social and emotional skills.
 
 </details>
 
 ## What skills did the report list?
-
-<!--OPEN-->
 
 <a id="wf-report"></a>The World Economic Forum publishes a report called *Future of Jobs* every few years. The 2027 edition came out on 3 December 2026. It is a survey that asked more than 1,500 employers in 55 economies and 28 industries about their expectations for 2027 to 2032.
 
@@ -229,8 +225,6 @@ Sources: World Economic Forum (2026) [*Future of Jobs Report 2027*](https://www.
 
 ## How were skills matched to pages?
 
-<!--OPEN-->
-
 <a id="wf-method"></a>The measure is borrowed from "[The scope of this site, measured by public competency frameworks](competency-frameworks.html#cf-method)" (in Japanese), with a category for cases added. For each skill, whether there is a page that covers it is sorted into four.
 
 - **Yes**: a section of a page has as its main topic how to think about the skill, how to train it, or how to use it. It need not cover every aspect; the missing aspects are written in the "Not here yet" column of the table.
@@ -249,8 +243,6 @@ On 2026-12-27, all 16 skills were searched again across all current public pages
 </details>
 
 ## What has not been measured yet?
-
-<!--OPEN-->
 
 <a id="wf-next"></a>This page measured only whether there is a page that covers each skill (scope). The following two have not been measured yet.
 

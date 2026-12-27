@@ -4930,11 +4930,11 @@
     },
     {
      "label": "今の答え",
-     "text": "報告の三つの並び（2027 年の中核の上位十・2032 年までに伸びる上位十・2032 年の中核の区画）を合わせた 16 のスキルのうち、扱うページがあるのは 12 です。確か 12・候補 4 で、事例だけと当たらないは、ありませんでした。 近くを扱うページだけの「候補」は、顧客サービスと奉仕の志向・サイバーセキュリティとネットワーク・人材管理・ビジネスの倫理とガバナンスの四つです。読むページと、まだ無いものは、下の「伸ばしたいスキルは、どのページで読めるか」で、スキルごとに引けます。"
+     "text": "報告が挙げる 16 のスキルのうち、主題にしたページがあるのは 12 です。残る四つ（顧客サービスと奉仕の志向・サイバーセキュリティとネットワーク・人材管理・ビジネスの倫理とガバナンス）には、近くを扱うページだけがあります。"
     },
     {
      "label": "注意",
-     "text": "報告は雇用主の見込みで、一人ひとりの転職のしやすさや、教材の効き目を測ったものではありません。このページが測ったのも、扱うページがあるか（範囲）だけです。"
+     "text": "報告は雇用主の見込みです。どのページを当てるかは Claude の読みで、測ったのは、扱うページがあるかだけです。教材の効き目は測っていません。"
     }
    ],
    "en": {
@@ -4946,11 +4946,11 @@
      },
      {
       "label": "Current answer",
-      "text": "The report gives three rankings: the top ten core skills in 2027, the top ten skills growing by 2032, and the zone of core skills in 2032. Together they make 16 skills. Pages on this site cover 12 of them: Yes 12, Candidate 4, and no Case only or None. The four marked Candidate, with only pages on something near them, are customer service and service orientation, cybersecurity and networks, talent management, and business ethics and governance. The pages to read, and what is not here yet, can be looked up skill by skill in \"Which pages cover the skill you want to build?\" below."
+      "text": "Of the 16 skills the report lists, 12 have pages devoted to them. The other four (customer service and service orientation, cybersecurity and networks, talent management, and business ethics and governance) have only pages on something near them."
      },
      {
       "label": "Note",
-      "text": "The report gives employers' expectations. It does not measure how easily each person can change jobs, or how well learning materials work. This page, too, measures only whether there is a page that covers each skill (scope)."
+      "text": "The report gives employers' expectations. Which pages match is Claude's reading, and what was measured is only whether there is a page that covers each skill. How well the pages work as learning material was not measured."
      }
     ]
    }
