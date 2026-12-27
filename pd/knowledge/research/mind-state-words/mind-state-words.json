@@ -7851,6 +7851,974 @@
           "reading": "変わることを、急いで良い・悪いに分けずに受け取るかもしれない。関心が無いように見えることもありそう"
         }
       ]
+    },
+    "method-service-design-12-02": {
+      "about": "サービス設計12箇条の第2条で、「今の作業で、困っていることを教えてください。」が段階ごとにどう聞こえそうか。一言は Claude が作った例。根拠は原典の記述、聞こえ方は Claude の推測。まとめのページには出さない",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "根拠にした原典の記述",
+          "type": "items",
+          "key": "basis"
+        },
+        {
+          "head": "この一言がどう聞こえそうか（推測）",
+          "type": "text",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "basis": [
+            "sp-oth-2",
+            "sp-def"
+          ],
+          "reading": "言えば自分のせいにされる、と先に読むかもしれない。よその課や前の担当の話から出てきそう"
+        },
+        {
+          "stage": "conformist",
+          "basis": [
+            "conf-emo-1",
+            "conf-boat"
+          ],
+          "reading": "「特にありません」と答えそう。困っていると言うことが、職場への不満に聞こえないかを気にするかもしれない"
+        },
+        {
+          "stage": "expert",
+          "basis": [
+            "ex-noq",
+            "ex-oth-4"
+          ],
+          "reading": "困りごとより、正しい手順の説明が返ってきそう。自分のことでなく「周りが手順を守らない」と話すかもしれない"
+        },
+        {
+          "stage": "achiever",
+          "basis": [
+            "ach-measure",
+            "ach-trust"
+          ],
+          "reading": "件数や時間を添えて、改善の案まで話すかもしれない。数に出ない困りごとは、後回しになりそう"
+        },
+        {
+          "stage": "pluralist",
+          "basis": [
+            "pl-problem",
+            "pl-oth-2"
+          ],
+          "reading": "誰にとっての困りごとかを、聞き返すかもしれない。窓口の人と利用者とで話が違う、と言いそう"
+        },
+        {
+          "stage": "strategist",
+          "basis": [
+            "st-history",
+            "st-oth-5"
+          ],
+          "reading": "なぜその作業ができたのかから話すかもしれない。困りごとが、別の所を守っていることにも触れそう"
+        },
+        {
+          "stage": "construct-aware",
+          "basis": [
+            "ca-maps",
+            "ca-oth-1"
+          ],
+          "reading": "「困りごと」と名付けたときに、何がそこから外れるかを気にするかもしれない"
+        },
+        {
+          "stage": "unitive",
+          "basis": [
+            "un-self-1",
+            "un-conflict"
+          ],
+          "reading": "困っていることも、回っていることも、評さずにそのまま話すかもしれない"
+        }
+      ]
+    },
+    "method-service-design-12-03": {
+      "about": "サービス設計12箇条の第3条で、「ご担当の前と後ろの工程も、一緒に見せてください。」が段階ごとにどう聞こえそうか。一言は Claude が作った例。根拠は原典の記述、聞こえ方は Claude の推測。まとめのページには出さない",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "根拠にした原典の記述",
+          "type": "items",
+          "key": "basis"
+        },
+        {
+          "head": "この一言がどう聞こえそうか（推測）",
+          "type": "text",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "basis": [
+            "sp-preocc",
+            "sp-oth-2"
+          ],
+          "reading": "持ち場を取られる、粗を探される、と聞くかもしれない。見せるものを選びそう"
+        },
+        {
+          "stage": "conformist",
+          "basis": [
+            "conf-lead",
+            "conf-rules-2"
+          ],
+          "reading": "上の了解があるかを、先に確かめそう。よその課の仕事に口を出すことを、ためらうかもしれない"
+        },
+        {
+          "stage": "expert",
+          "basis": [
+            "ex-oth-1",
+            "ex-rules"
+          ],
+          "reading": "自分の工程は正しく終わっている、と示したくなるかもしれない。ほかの工程の不備は、よく見えそう"
+        },
+        {
+          "stage": "achiever",
+          "basis": [
+            "tm-ach-2",
+            "ach-frame"
+          ],
+          "reading": "全体にかかる時間と、詰まっている所を探し始めるかもしれない。短くすることが先に立ちそう"
+        },
+        {
+          "stage": "pluralist",
+          "basis": [
+            "pl-process",
+            "pl-oth-2"
+          ],
+          "reading": "工程の順よりも、そこにいる人どうしの関係が気になるかもしれない"
+        },
+        {
+          "stage": "strategist",
+          "basis": [
+            "st-self-1",
+            "st-stake"
+          ],
+          "reading": "まだ呼ばれていない人がいないかを見そう。前と後ろが互いを作っている、と読むかもしれない"
+        },
+        {
+          "stage": "construct-aware",
+          "basis": [
+            "tm-ca",
+            "ca-maps"
+          ],
+          "reading": "どこを始まりと呼び、どこを終わりと呼ぶのかを、問い直すかもしれない"
+        },
+        {
+          "stage": "unitive",
+          "basis": [
+            "un-time",
+            "un-grain"
+          ],
+          "reading": "一枚の届け出の中に、その人の暮らしの全体を見るかもしれない"
+        }
+      ]
+    },
+    "method-service-design-12-04": {
+      "about": "サービス設計12箇条の第4条で、「みなさんにとって、良い形にします。」が段階ごとにどう聞こえそうか。一言は Claude が作った例。根拠は原典の記述、聞こえ方は Claude の推測。まとめのページには出さない",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "根拠にした原典の記述",
+          "type": "items",
+          "key": "basis"
+        },
+        {
+          "head": "この一言がどう聞こえそうか（推測）",
+          "type": "text",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "basis": [
+            "sp-trust",
+            "sp-preocc"
+          ],
+          "reading": "「それで、自分は何を取られるのか」と考えるかもしれない。良い話ほど、裏を探しそう"
+        },
+        {
+          "stage": "conformist",
+          "basis": [
+            "conf-oth-1",
+            "conf-main"
+          ],
+          "reading": "「みなさん」に自分たちが入っていれば、安心しそう。入っていないと感じると、言い出せないまま離れるかもしれない"
+        },
+        {
+          "stage": "expert",
+          "basis": [
+            "ex-oth-1",
+            "ex-oth-6"
+          ],
+          "reading": "誰が、何を基準に「良い」と決めたのかを問いそう。ひとまとめにされることを嫌うかもしれない"
+        },
+        {
+          "stage": "achiever",
+          "basis": [
+            "ach-ideal",
+            "ach-control-2"
+          ],
+          "reading": "良い形は決められる、と受け取りそう。反対する人にも、説明すれば分かってもらえると考えるかもしれない"
+        },
+        {
+          "stage": "pluralist",
+          "basis": [
+            "pl-rules-2",
+            "pl-diff"
+          ],
+          "reading": "「みなさん」の一語で、誰の声が消えるのかが気になるかもしれない"
+        },
+        {
+          "stage": "strategist",
+          "basis": [
+            "st-oth-2",
+            "st-design"
+          ],
+          "reading": "良くなる所と損なわれる所が、同じ一人の中にもある、と見るかもしれない"
+        },
+        {
+          "stage": "construct-aware",
+          "basis": [
+            "ca-rules",
+            "ca-shadow"
+          ],
+          "reading": "良くしようとする側が、何を望んでいるのかにも目を向けるかもしれない"
+        },
+        {
+          "stage": "unitive",
+          "basis": [
+            "un-oth-1",
+            "un-names"
+          ],
+          "reading": "「みなさん」と「こちら」の境に、こだわらないかもしれない"
+        }
+      ]
+    },
+    "method-service-design-12-05": {
+      "about": "サービス設計12箇条の第5条で、「分かりやすくするため、説明を半分にしました。」が段階ごとにどう聞こえそうか。一言は Claude が作った例。根拠は原典の記述、聞こえ方は Claude の推測。まとめのページには出さない",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "根拠にした原典の記述",
+          "type": "items",
+          "key": "basis"
+        },
+        {
+          "head": "この一言がどう聞こえそうか（推測）",
+          "type": "text",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "basis": [
+            "sp-preocc",
+            "sp-rules"
+          ],
+          "reading": "不利なことを隠した、と読むかもしれない。あとで損をしないかを確かめそう"
+        },
+        {
+          "stage": "conformist",
+          "basis": [
+            "conf-instr",
+            "tm-conf-2"
+          ],
+          "reading": "することが一つに決まっていれば、助かりそう。消えた説明の中に決まりがあったのでは、と心配するかもしれない"
+        },
+        {
+          "stage": "expert",
+          "basis": [
+            "ex-detail",
+            "ex-auth"
+          ],
+          "reading": "例外が抜けたことに、まず気づきそう。詳しい版はどこか、と聞くかもしれない"
+        },
+        {
+          "stage": "achiever",
+          "basis": [
+            "ach-result",
+            "ach-urgent"
+          ],
+          "reading": "早く済むので、よい直しだと見そう。削った所で手戻りが出ることには、あとで気づくかもしれない"
+        },
+        {
+          "stage": "pluralist",
+          "basis": [
+            "pl-diff",
+            "pl-problem"
+          ],
+          "reading": "誰にとって分かりやすいのかを問うかもしれない。消えた説明に頼っていた人を思い浮かべそう"
+        },
+        {
+          "stage": "strategist",
+          "basis": [
+            "st-paradox",
+            "st-intangible"
+          ],
+          "reading": "入口の簡単さと、奥の込み入り方を、両方残せないかを考えるかもしれない"
+        },
+        {
+          "stage": "construct-aware",
+          "basis": [
+            "ca-maps",
+            "ca-dismantle"
+          ],
+          "reading": "簡単にした言葉が、また別の見え方を固めてしまうことに、目が向くかもしれない"
+        },
+        {
+          "stage": "unitive",
+          "basis": [
+            "un-names",
+            "un-goal"
+          ],
+          "reading": "足すことにも、減らすことにも、こだわらずに見るかもしれない"
+        }
+      ]
+    },
+    "method-service-design-12-06": {
+      "about": "サービス設計12箇条の第6条で、「AI が確認しました。問題はありません。」が段階ごとにどう聞こえそうか。一言は Claude が作った例。根拠は原典の記述、聞こえ方は Claude の推測。まとめのページには出さない",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "根拠にした原典の記述",
+          "type": "items",
+          "key": "basis"
+        },
+        {
+          "head": "この一言がどう聞こえそうか（推測）",
+          "type": "text",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "basis": [
+            "sp-oth-2",
+            "sp-causal"
+          ],
+          "reading": "見張られている、と感じるかもしれない。間違っていたら AI のせいだ、と言いそう"
+        },
+        {
+          "stage": "conformist",
+          "basis": [
+            "conf-rules",
+            "conf-boat"
+          ],
+          "reading": "正式な確認が済んだ、と受け取りそう。おかしいと感じても、言い出しにくいかもしれない"
+        },
+        {
+          "stage": "expert",
+          "basis": [
+            "ex-auth",
+            "ex-rules"
+          ],
+          "reading": "どういう基準で確かめたのかを問いそう。自分の目のほうが確かだ、と退けるかもしれない"
+        },
+        {
+          "stage": "achiever",
+          "basis": [
+            "ach-measure",
+            "ach-urgent"
+          ],
+          "reading": "どのくらい当たるのかを、数で知りたくなりそう。当たる割合が高ければ、先へ進めるかもしれない"
+        },
+        {
+          "stage": "pluralist",
+          "basis": [
+            "pl-distrust",
+            "pl-rules-2"
+          ],
+          "reading": "誰の作った物差しで「問題ない」と言っているのかを、疑うかもしれない"
+        },
+        {
+          "stage": "strategist",
+          "basis": [
+            "st-limits",
+            "st-lead-2"
+          ],
+          "reading": "任せてよい所と、人が引き受ける所を分けそう。外れたときに誰が困るかから、考えるかもしれない"
+        },
+        {
+          "stage": "construct-aware",
+          "basis": [
+            "ca-uncert",
+            "ca-rules"
+          ],
+          "reading": "「問題はない」と言い切れることのほうを、不思議に思うかもしれない"
+        },
+        {
+          "stage": "unitive",
+          "basis": [
+            "un-self-1",
+            "un-goal"
+          ],
+          "reading": "答えに寄りかからず、目の前の一件を、そのまま見直すかもしれない"
+        }
+      ]
+    },
+    "method-service-design-12-07": {
+      "about": "サービス設計12箇条の第7条で、「いつものアプリから、手続きできるようになります。」が段階ごとにどう聞こえそうか。一言は Claude が作った例。根拠は原典の記述、聞こえ方は Claude の推測。まとめのページには出さない",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "根拠にした原典の記述",
+          "type": "items",
+          "key": "basis"
+        },
+        {
+          "head": "この一言がどう聞こえそうか（推測）",
+          "type": "text",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "basis": [
+            "sp-oth-2",
+            "sp-preocc"
+          ],
+          "reading": "ふだんの使い方まで役所に知られる、と聞くかもしれない"
+        },
+        {
+          "stage": "conformist",
+          "basis": [
+            "conf-main",
+            "conf-model"
+          ],
+          "reading": "周りが使い始めたら、自分も使いそう。窓口に行く人が減ると、行きにくく感じるかもしれない"
+        },
+        {
+          "stage": "expert",
+          "basis": [
+            "ex-eff",
+            "ex-noq"
+          ],
+          "reading": "身につけた自分のやり方のほうが確かだ、と感じるかもしれない。新しい画面の粗が目に付きそう"
+        },
+        {
+          "stage": "achiever",
+          "basis": [
+            "ach-urgent",
+            "ach-result"
+          ],
+          "reading": "手間が減るなら、すぐに移りそう。移らない人のわけは、見えにくいかもしれない"
+        },
+        {
+          "stage": "pluralist",
+          "basis": [
+            "pl-self-1",
+            "pl-diff"
+          ],
+          "reading": "そのアプリを使わないと決めた人や、使えない人のことを考えるかもしれない"
+        },
+        {
+          "stage": "strategist",
+          "basis": [
+            "st-history",
+            "st-oth-7"
+          ],
+          "reading": "便利さと引き換えに、暮らしのどこが変わるのかを、長い目で見るかもしれない"
+        },
+        {
+          "stage": "construct-aware",
+          "basis": [
+            "ca-rules",
+            "tm-ca"
+          ],
+          "reading": "「いつもの」が、いつから「いつもの」になったのかに目が向くかもしれない"
+        },
+        {
+          "stage": "unitive",
+          "basis": [
+            "un-oth-1",
+            "un-goal"
+          ],
+          "reading": "窓口でも画面でも、その時に合うほうを使うかもしれない"
+        }
+      ]
+    },
+    "method-service-design-12-08": {
+      "about": "サービス設計12箇条の第8条で、「新しく作らず、今ある仕組みを使ってください。」が段階ごとにどう聞こえそうか。一言は Claude が作った例。根拠は原典の記述、聞こえ方は Claude の推測。まとめのページには出さない",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "根拠にした原典の記述",
+          "type": "items",
+          "key": "basis"
+        },
+        {
+          "head": "この一言がどう聞こえそうか（推測）",
+          "type": "text",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "basis": [
+            "sp-preocc",
+            "sp-dep"
+          ],
+          "reading": "予算を出したくない口実だ、と聞くかもしれない。誰が得をする話なのかを探しそう"
+        },
+        {
+          "stage": "conformist",
+          "basis": [
+            "conf-rules",
+            "conf-rules-2"
+          ],
+          "reading": "よそも使っていると聞けば、安心しそう。自分たちのやり方と違う所は、言い出さずに困るかもしれない"
+        },
+        {
+          "stage": "expert",
+          "basis": [
+            "ex-delegate",
+            "ex-solo"
+          ],
+          "reading": "腕を使わせてもらえない、と感じるかもしれない。今あるものの欠点を挙げて、作るほうがよいと言いそう"
+        },
+        {
+          "stage": "achiever",
+          "basis": [
+            "ach-control",
+            "ach-rules"
+          ],
+          "reading": "早く済むなら、賛成しそう。合わない所は、理由を付けて手を入れるかもしれない"
+        },
+        {
+          "stage": "pluralist",
+          "basis": [
+            "pl-room",
+            "pl-self-1"
+          ],
+          "reading": "その仕組みが、誰の仕事の形を当たり前にしているのかを見るかもしれない"
+        },
+        {
+          "stage": "strategist",
+          "basis": [
+            "st-design",
+            "st-creative"
+          ],
+          "reading": "借りる所と作る所を、組み合わせて考えそう。あとで抜けられるかも見るかもしれない"
+        },
+        {
+          "stage": "construct-aware",
+          "basis": [
+            "ca-dismantle",
+            "ca-dispensable"
+          ],
+          "reading": "その仕組みが要らなくなる時まで、思い浮かべるかもしれない"
+        },
+        {
+          "stage": "unitive",
+          "basis": [
+            "un-goal",
+            "un-catalyst"
+          ],
+          "reading": "誰が作ったかにこだわらず、働けばそれでよいと見るかもしれない"
+        }
+      ]
+    },
+    "method-service-design-12-09": {
+      "about": "サービス設計12箇条の第9条で、「検討の途中を公開します。ご意見をお寄せください。」が段階ごとにどう聞こえそうか。一言は Claude が作った例。根拠は原典の記述、聞こえ方は Claude の推測。まとめのページには出さない",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "根拠にした原典の記述",
+          "type": "items",
+          "key": "basis"
+        },
+        {
+          "head": "この一言がどう聞こえそうか（推測）",
+          "type": "text",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "basis": [
+            "sp-oth-3",
+            "sp-oth-2"
+          ],
+          "reading": "意見を出せば、名前を覚えられると警戒するかもしれない。もう決まっていると見て、黙ることもありそう"
+        },
+        {
+          "stage": "conformist",
+          "basis": [
+            "conf-feedback",
+            "conf-boat"
+          ],
+          "reading": "意見が批判に聞こえないかと、控えるかもしれない。公開する側なら、途中を見せることをためらいそう"
+        },
+        {
+          "stage": "expert",
+          "basis": [
+            "ex-oth-3",
+            "ex-oth-2"
+          ],
+          "reading": "誤りを細かく指摘しそう。公開する側なら、詳しくない人の意見に応じるのを負担に感じるかもしれない"
+        },
+        {
+          "stage": "achiever",
+          "basis": [
+            "ach-trust",
+            "ach-oth-2"
+          ],
+          "reading": "目標に役立つ意見を選んで、取り入れそう。外れた意見には、早く区切りを付けたくなるかもしれない"
+        },
+        {
+          "stage": "pluralist",
+          "basis": [
+            "pl-rules",
+            "pl-text"
+          ],
+          "reading": "どの声も等しく扱おうとするかもしれない。まとめる人がいなくなることもありそう"
+        },
+        {
+          "stage": "strategist",
+          "basis": [
+            "st-rules",
+            "st-stake"
+          ],
+          "reading": "声を出さない人に、別の聞き方を用意しそう。最後に決めることは、引き受けるかもしれない"
+        },
+        {
+          "stage": "construct-aware",
+          "basis": [
+            "ca-oth-4",
+            "ca-rules"
+          ],
+          "reading": "迷っていることも、そのまま見せるかもしれない"
+        },
+        {
+          "stage": "unitive",
+          "basis": [
+            "un-conflict",
+            "un-oth-3"
+          ],
+          "reading": "ぶつかる声も、急いでまとめずに置いておくかもしれない"
+        }
+      ]
+    },
+    "method-service-design-12-10": {
+      "about": "サービス設計12箇条の第10条で、「前回の形を見直します。」が段階ごとにどう聞こえそうか。一言は Claude が作った例。根拠は原典の記述、聞こえ方は Claude の推測。まとめのページには出さない",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "根拠にした原典の記述",
+          "type": "items",
+          "key": "basis"
+        },
+        {
+          "head": "この一言がどう聞こえそうか（推測）",
+          "type": "text",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "basis": [
+            "sp-causal",
+            "sp-def"
+          ],
+          "reading": "誰かの責任が問われる、と聞くかもしれない。自分のせいではない、という話から始まりそう"
+        },
+        {
+          "stage": "conformist",
+          "basis": [
+            "conf-main-2",
+            "conf-feedback"
+          ],
+          "reading": "決めた人の顔をつぶすのでは、と気をもむかもしれない。言い出した人が、浮いて見えることもありそう"
+        },
+        {
+          "stage": "expert",
+          "basis": [
+            "ex-crit",
+            "ex-main-3"
+          ],
+          "reading": "自分の仕事の否定に聞こえるかもしれない。前の形が正しかったわけを、詳しく説明しそう"
+        },
+        {
+          "stage": "achiever",
+          "basis": [
+            "tm-ach-2",
+            "ach-dep"
+          ],
+          "reading": "次の目標へ進むためなら、受け入れそう。果たせなかったことでは、自分を責めるかもしれない"
+        },
+        {
+          "stage": "pluralist",
+          "basis": [
+            "tm-pl",
+            "pl-process"
+          ],
+          "reading": "見直しの結論より、誰と、どう見直すのかを気にするかもしれない"
+        },
+        {
+          "stage": "strategist",
+          "basis": [
+            "st-limits",
+            "st-oth-2"
+          ],
+          "reading": "前の判断にも、その時のわけがあったと見そう。続けることと変えることを、並べて考えるかもしれない"
+        },
+        {
+          "stage": "construct-aware",
+          "basis": [
+            "ca-seeds",
+            "ca-dismantle"
+          ],
+          "reading": "今度の形も、いずれ崩すものとして作るかもしれない"
+        },
+        {
+          "stage": "unitive",
+          "basis": [
+            "un-goal",
+            "un-time"
+          ],
+          "reading": "前回も今回も、一続きのものとして見るかもしれない"
+        }
+      ]
+    },
+    "method-service-design-12-11": {
+      "about": "サービス設計12箇条の第11条で、「今年度は、第一段階としてここまで行います。」が段階ごとにどう聞こえそうか。一言は Claude が作った例。根拠は原典の記述、聞こえ方は Claude の推測。まとめのページには出さない",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "根拠にした原典の記述",
+          "type": "items",
+          "key": "basis"
+        },
+        {
+          "head": "この一言がどう聞こえそうか（推測）",
+          "type": "text",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "basis": [
+            "tm-sp",
+            "sp-dep"
+          ],
+          "reading": "「ここまで」は、やらないための言い訳に聞こえるかもしれない。いま手に入るものだけを数えそう"
+        },
+        {
+          "stage": "conformist",
+          "basis": [
+            "conf-lead",
+            "conf-instr"
+          ],
+          "reading": "範囲が決まっていることに、安心しそう。あとで範囲が変わると、約束が破られたと感じるかもしれない"
+        },
+        {
+          "stage": "expert",
+          "basis": [
+            "tm-ex",
+            "ex-right"
+          ],
+          "reading": "第一段階の出来を、完全なものにしたくなるかもしれない。先の段階との食い違いは、後回しになりそう"
+        },
+        {
+          "stage": "achiever",
+          "basis": [
+            "tm-ach",
+            "ach-fear-2"
+          ],
+          "reading": "五年先までの線を描いて、今の位置を測りそう。遅れると、焦りが出るかもしれない"
+        },
+        {
+          "stage": "pluralist",
+          "basis": [
+            "tm-pl",
+            "pl-idealist"
+          ],
+          "reading": "第二段階は、その時になってみないと分からない、と見るかもしれない。難しさのほうは見落としそう"
+        },
+        {
+          "stage": "strategist",
+          "basis": [
+            "tm-st",
+            "st-wise"
+          ],
+          "reading": "何のための第一段階かを聞きそう。担当が替わっても残るものを探すかもしれない"
+        },
+        {
+          "stage": "construct-aware",
+          "basis": [
+            "tm-ca",
+            "ca-futile"
+          ],
+          "reading": "段階に分けたこと自体を、仮の物差しとして扱うかもしれない"
+        },
+        {
+          "stage": "unitive",
+          "basis": [
+            "un-lifework",
+            "un-goal"
+          ],
+          "reading": "終わりの形にこだわらず、今の一段に力を注ぐかもしれない"
+        }
+      ]
+    },
+    "method-service-design-12-12": {
+      "about": "サービス設計12箇条の第12条で、「新しいシステムが完成しました。」が段階ごとにどう聞こえそうか。一言は Claude が作った例。根拠は原典の記述、聞こえ方は Claude の推測。まとめのページには出さない",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "根拠にした原典の記述",
+          "type": "items",
+          "key": "basis"
+        },
+        {
+          "head": "この一言がどう聞こえそうか（推測）",
+          "type": "text",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "basis": [
+            "sp-things",
+            "sp-dep"
+          ],
+          "reading": "自分に何の得があるのかを見そう。作った側の手柄の話に聞こえるかもしれない"
+        },
+        {
+          "stage": "conformist",
+          "basis": [
+            "conf-lead",
+            "conf-appear"
+          ],
+          "reading": "使うのが決まりなら、使いそう。合わないと感じても、口には出さないかもしれない"
+        },
+        {
+          "stage": "expert",
+          "basis": [
+            "ex-eff",
+            "ex-oth-2"
+          ],
+          "reading": "作りの良し悪しを評しそう。作った側なら、出来を認められないことに傷つくかもしれない"
+        },
+        {
+          "stage": "achiever",
+          "basis": [
+            "ach-result",
+            "ach-measure"
+          ],
+          "reading": "何がどれだけ良くなったのかを、数で聞きそう。完成を、成果そのものと見ることもあるかもしれない"
+        },
+        {
+          "stage": "pluralist",
+          "basis": [
+            "pl-process",
+            "pl-diff"
+          ],
+          "reading": "「完成」の一語に引っかかるかもしれない。使う人の声が、これからも入るのかを気にしそう"
+        },
+        {
+          "stage": "strategist",
+          "basis": [
+            "st-lead",
+            "st-recipient"
+          ],
+          "reading": "使う人の暮らしがどう変わったかを見ようとするかもしれない。受け手の求めを軽く見ていないかは、見直す所になりそう"
+        },
+        {
+          "stage": "construct-aware",
+          "basis": [
+            "ca-dispensable",
+            "ca-seeds"
+          ],
+          "reading": "要らなくなる日のことまで、考えるかもしれない"
+        },
+        {
+          "stage": "unitive",
+          "basis": [
+            "un-names",
+            "un-goal"
+          ],
+          "reading": "システムとサービスを、分けて見ないかもしれない"
+        }
+      ]
     }
   },
   "features": {
