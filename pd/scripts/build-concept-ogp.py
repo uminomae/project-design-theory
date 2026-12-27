@@ -29,7 +29,7 @@ PAGES = {
     "decision-guide": ("意思決定のやり方", "uml-decision-guide"),
 }
 # 語と定義の箱だけで作る概念ページ：台帳 concept-pages.json の concept のうち、次の二つを除いた全部（語は題から取る）
-OWN_PICTURE = {"debt", "enneagram", "creation-framework", "emotional-processing", "gravity-well"}  # クラス図でない自分の絵があるか、ほかのページの絵を借りている
+OWN_PICTURE = {"creation-framework", "emotional-processing", "gravity-well"}  # 自作ライブラリで、自分の図か、ほかのページの絵を使うもの。標準・外部ライブラリは入れない
 NOT_YET = {"interpretation"}  # 定義の箱が工事中。書けたら外す
 BOX_PAGES = [
     p["id"]
