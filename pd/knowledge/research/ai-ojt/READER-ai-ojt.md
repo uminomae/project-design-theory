@@ -274,11 +274,11 @@ Claude は一晩で 37 枚に図を付けました。形は整っていました
 
 <a id="oj-ojt"></a>
 
-多くのページで、文を書いていたのは Claude です。
+この二つのくり返しを、pjdhiro は Claude と一緒にしていました。多くのページで、文を書いたのは Claude です。
 
 <strong>pjdhiro の見方：</strong>claudeにプロジェクトデザインをOJTしたと言えます。<!--出どころ:発言 2026-12-26-->
 
-pjdhiro は、この言葉も重ねています。
+どう教えていたのかに、pjdhiro はこの言葉も重ねています。
 
 <blockquote class="reader-callout"><p>やってみせ　言って聞かせて　させてみて　ほめてやらねば　人は動かじ</p><p>山本五十六の言葉として伝わる</p></blockquote>
 
@@ -288,20 +288,27 @@ pjdhiro は、この言葉も重ねています。
 
 </details>
 
+できたページを見本に渡し、構造と決まりを言葉で伝え、一枚ずつ作らせて、直してきました。
+
 重ならないのは、「ほめてやらねば」の所です。「しっくりくる」と、合っている所は認めますが、ほめてはいません。
 
 ひと続きの作業が終わると、Claude は経験をそのままは持ち越しません。次の Claude に渡るのは、ページ・図・決まり・検査に残した分です。教える前と後を比べた数は無いので、いま見える範囲で並べます。
 
 <div class="tablefit ks-stack">
-<table><thead><tr><th>すること</th><th>伝わった形</th><th>途中の判断</th></tr></thead><tbody><tr><td><strong>概念定義</strong><br>それは何か</td><td>ページの章立て。同じ構造のページが増えていった</td><td>一続きのものの、どこを一つと見て切り取るか</td></tr><tr><td><strong>関係記述</strong><br>どう関わるか</td><td>箱と線の書き方</td><td>どれとどれを結ぶか。どの線が、同じことを言っているか</td></tr><tr><td><strong>入口</strong><br>何を上に置くか</td><td>目次やカードの並べ方</td><td>どの言葉が、しっくりくるか</td></tr></tbody></table>
+<table><thead><tr><th>すること</th><th>伝わった形</th><th>途中の判断</th></tr></thead><tbody><tr><td><strong>概念定義</strong><br>それは何か</td><td>ページの章立て。同じ構造のページが増えていった</td><td>一続きのものの、どこを一つと見て切り取るか</td></tr><tr><td><strong>関係記述</strong><br>どう関わるか</td><td>箱と線の書き方</td><td>どれとどれを結ぶか。どの線が、同じことを言っているか</td></tr><tr><td><strong>持ち上げる</strong><br>何を上に置くか</td><td>目次やカードの並べ方</td><td>どの言葉が、しっくりくるか</td></tr></tbody></table>
 </div>
 
-身に付けたのは Claude なのか、それとも、サイトのほうなのか。この問いは、まだ開いたままです。
+教えた側の pjdhiro には、つながった概念のページと、作り方の事例が残りました。次の一手は、人や AI に<strong>デザインさせる方法</strong>です。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/letting-design.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">デザインさせる方法</span><span class="reader-linkcard__sub">人や AI に任せるとき、何を渡し、返ってきたものをどう受けるか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/letting-design.html</span></span>
 </a>
+</div>
+
+身に付けたのは Claude なのか、それとも、サイトのほうなのか。この問いは、まだ開いたままです。
+
+<div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-collab.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働の進め方</span><span class="reader-linkcard__sub">判断のずれを書き留めて、決まりと検査に移すやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-collab.html</span></span>
 </a>
