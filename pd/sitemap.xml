@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://uminomae.github.io/project-design-theory/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://uminomae.github.io/project-design-theory/assets/ogp/design-flow.png</image:loc>
@@ -946,6 +946,11 @@
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/life-drivers.html</loc>
     <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/listening-mind.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>

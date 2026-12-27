@@ -200,10 +200,10 @@
   /* 小窓で開くか：data-peek の付いた跳び先か、段落の頭の印 */
   function peekable(el) { return !REMOTE_ONLY && el && (el.hasAttribute('data-peek') || isLeadMark(el)); }
 
-  /* 小窓で開くリンクに印（点の下線）を付ける */
+  /* 小窓で開くリンクに印（淡い地と窓の印。DESIGN-RULES §13）を付ける */
   Array.prototype.forEach.call(document.querySelectorAll('a[href^="#"]'), function (a) {
     var el = targetOf(a);
-    if (peekable(el) && !a.closest('#toc')) a.classList.add('peek-link');
+    if (peekable(el) && !a.closest('#toc')) { a.classList.add('peek-link'); a.setAttribute('aria-haspopup', 'dialog'); }
   });
 
   /* 呼び出しの棚：data-peek-dock="<ボタンの字>" が付いた説明は、右下（目次のボタンの上）にボタンを置き、
@@ -300,7 +300,10 @@
       /* 畳み（段階の特徴の段階ごとなど）を小窓で開いたときは、開いて見せる（2026-12-11・まとめのページの根拠の列） */
       if (k.tagName === 'DETAILS') k.open = true;
       /* 本文に出さない説明（hidden の <details>。図の読み方など）は、畳みの枠と題を外して中身だけを見せる。題は小窓の頭にある（2026-12-25） */
-      if (el.hidden && k.tagName === 'DETAILS' && titleEl.textContent) {
+      /* 題を渡されていない畳みは、畳みの題を小窓の題にし、同じく中身だけを見せる（小さなやり方の呼び出し・2026-12-28） */
+      var bare = k.tagName === 'DETAILS' && !titleEl.textContent && k.querySelector(':scope > summary');
+      if (bare) titleEl.textContent = bare.textContent.trim().replace(/^詳しく\s*[—–-]\s*/, '');
+      if (k.tagName === 'DETAILS' && titleEl.textContent && (el.hidden || bare)) {
         var plain = document.createElement('div');
         Array.prototype.slice.call(k.children).forEach(function (c) { if (c.tagName !== 'SUMMARY') plain.appendChild(c); });
         k = plain;
@@ -308,6 +311,9 @@
       Array.prototype.forEach.call(k.querySelectorAll('[id]'), function (x) { x.removeAttribute('id'); });
       /* 写した先のページの中のリンク（#…）は、そのページへのリンクに直す */
       Array.prototype.forEach.call(k.querySelectorAll('a[href^="#"]'), function (x) {
+        /* 跳び先が小窓で開く説明（data-peek）なら、写しの中からも、ページを移らずに小窓で開く（2026-12-28） */
+        var to = doc.getElementById(decodeURIComponent(x.getAttribute('href').slice(1)));
+        if (to && to.hasAttribute('data-peek')) { x.setAttribute('data-peek-remote', ''); x.classList.add('peek-link'); x.setAttribute('aria-haspopup', 'dialog'); }
         x.setAttribute('href', url.pathname.split('/').pop() + x.getAttribute('href'));
       });
       bodyEl.appendChild(k);
@@ -321,6 +327,7 @@
   }
   Array.prototype.forEach.call(document.querySelectorAll('a[data-peek-remote]'), function (a) {
     a.classList.add('peek-link');
+    a.setAttribute('aria-haspopup', 'dialog');
   });
 
   /* 1d. ?peek=跳び先 で開いたら、読み込んだあとに同じ小窓を開く。ほかのサイトのページは読まない */

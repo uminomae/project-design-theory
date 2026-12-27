@@ -1558,6 +1558,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 話を聞いているあいだ、自分の心をどう保つか（工事中・やり方）。小さなやり方（#lm-<id>）を、ほかのページから小窓（data-peek-remote）で呼ぶ（2026-12-28）
+        ROOT / "knowledge/research/listening-mind/READER-listening-mind.md",
+        ROOT / "scripts/reader-listening-mind-template.html",
+        ROOT / "reader/listening-mind.html",
+        "flow",
+    ),
+    (
         # サービス設計12箇条の第1条を、実際にやる（工事中・やり方）。働きごとに分けた手順と窓口の例（2026-12-28）
         ROOT / "knowledge/research/service-design-12/READER-service-design-12-1.md",
         ROOT / "scripts/reader-service-design-12-1-template.html",

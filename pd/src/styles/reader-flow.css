@@ -549,7 +549,34 @@ body.reader-flow .reader-article a[href]:not([href^="#"]):not(.reader-linkcard):
 /* ===== 小窓と戻るボタン（src/reader-peek.js・2026-11-20・pjdhiro「ページ内は戻ってこれないリンクが多いので読み続けるのがしんどい」） =====
    小窓：跳び先に data-peek が付いた説明を、跳ばずにその場で開く。<dialog> を .reader-article の中に置くので、本文の字・畳み・コードの形がそのまま効く。
    戻るボタン：ほかのページ内リンクで跳んだら左下に出す（右下は目次のボタン）。 */
-body.reader-flow .reader-article a.peek-link { text-decoration-style: dotted; text-underline-offset: 3px; }
+/* その場で小窓を開くリンク（2026-12-28）：ページが移るリンク（下線と紙の印）と一目で見分けられるよう、下線を外し、淡い地と窓の印にする。
+   クラスは JS（reader-peek.js・source-note.js）が付けるので、JS の無い画面では、実際に移るリンクの形のまま。図の箱（.uml-link）と i（.info-i）は自分の形を持つので外す */
+body.reader-flow .reader-article a.peek-link:not(.uml-link):not(.info-i):not(.reader-linkcard) {
+    --link-mark: var(--link-mark-peek);
+    padding: 0.12em 0.4em;
+    border-radius: 6px;
+    background-color: color-mix(in srgb, currentColor 9%, transparent);
+    text-decoration: none;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+    word-break: auto-phrase; /* 折り返すとき、終わりの一字だけが次の行に残らないように */
+}
+/* 表の中は行が詰まっているので、折り返した上下の地が重ならないようにする */
+body.reader-flow .reader-article td a.peek-link:not(.uml-link):not(.info-i):not(.reader-linkcard) { padding-block: 0; }
+/* 小さなやり方の早見の表（一列目が小窓の呼び出し）：名が細かく折れないよう、一列目を広く取る */
+@media (min-width: 601px) {
+    body.reader-flow .reader-article .tablefit.uml-ops:has(td:first-child > a.peek-link) :is(th, td):first-child { width: 32%; }
+}
+/* 小窓の中の、段の頭のラベル（.ps-sub の写し）。写しは中身だけなので、小窓の側で同じ形にする */
+body.reader-flow .reader-article .peek__body p > strong:first-child:has(+ br) { font-family: var(--sans); font-weight: 500; color: var(--navy); letter-spacing: 0.04em; }
+body.reader-flow .reader-article a.peek-link:not(.uml-link):not(.info-i):not(.reader-linkcard):hover { background-color: color-mix(in srgb, currentColor 18%, transparent); }
+body.reader-flow .reader-article a.peek-link:not(.uml-link):not(.info-i):not(.reader-linkcard)::after {
+    content: "\00a0";
+    padding-left: 0.75em;
+    background-color: currentColor;
+    -webkit-mask: var(--link-mark) right 55% / 0.85em 0.85em no-repeat;
+    mask: var(--link-mark) right 55% / 0.85em 0.85em no-repeat;
+}
 html.peek-open { overflow: hidden; }
 body.reader-flow .reader-article dialog.peek {
     width: min(720px, calc(100% - 32px));
