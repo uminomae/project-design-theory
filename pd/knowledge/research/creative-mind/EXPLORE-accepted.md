@@ -10,6 +10,7 @@
 - 人を褒める言葉（「君はすごい」）は、受け入れと同じには働かないことがある。子どもの実験では、そのあと負けた時の恥が強まった。
 - 受け入れの感じは、失敗や別の見方への構えをゆるめることがある。成績や創造の出来を上げたという結果は、読んだ範囲では出ていない。
 - 仲の良さや居心地の良さは、受け入れと同じとは限らない。居心地の良い固定の組で、案が少なかった実験がある。
+- 「居心地」は輪郭のゆるい語なので、実験が測ったものを言う時だけに使う。受け入れの感じに近い語としては「安心」を軸に置く。安心は、相手が自分に要るものを分かっていて、そのために動く気があると思えること、と見る手がかりがある（Reis ほか 2017）。
 - 「違う」と言われることは、受け入れられないこととは別に起こりうる。ただし、間柄が浅い時は重なりやすいかもしれない。
 - 受け入れの感じを直に変えて、創造の出来を測った実験は、見つけていない。上の並びは、別々の研究を Claude がつないだもの。
 
@@ -97,6 +98,8 @@
 
 **合わない所（同じ総説）。** 欠点を分かられると、関係への不安が増す時もある。引かれている研究では、自分の低い見方と合う否定的な指摘を受けると、付き合いの短い人は、相手からの好意と親しさを低く感じた。付き合いの長い人では、そうならなかった。「違う」が受け入れの中で届くには、それまでの時間が要るのかもしれない（見立て）。どれも恋人や夫婦などの研究で、創る場面ではない。
 
+**安心・信頼の二つの部品（同じ総説の、信頼の節）。** 相手が自分に要るものを分かっていて、そのために動く気もあると思える時、人は安全で安心だと感じ、信頼する、とまとめられている。分かってもらうことは信頼に要るが、それだけでは足りない。この見方なら、緊張していても安心はありうる（見立て）。安心が創造の出来を上げるかは、この総説からは言えない。居心地や安心の形が発達段階で違うかを確かめた材料も、読んだ範囲には無い。
+
 **批判してよいと言われた組（Nemeth ほか 2004、著者稿）。** 米国 52 組と、フランス 39 組。「互いの案を議論し、批判もしてよい」と伝えた組は、特に何も伝えない組より、話し合いの案が多かった（両国を合わせて 23.1 対 17.9）。「批判しないで」の組は 21.2 で、批判してよい組とのはっきりした差は無い。一人あたりの案の合計では、批判してよい組が上だった（p<.04）。測ったのは案の数で、質ではない。受け入れの感じも測っていない。批判を先に「してよいこと」と決めたので、人への攻撃に聞こえにくかった、という読みはできるが、確かめられていない（見立て）。
 
 **書いたものを見せる教室（Myhill ほか 2023）。** 英国の小中学生の 16 の集まりに、二回ずつ話を聞いた。先生が自分の書く悩みを見せたり、読みながら感情を見せたりすると、安心した、と話す子がいた。一方で、自信の無い子の中には、見せることが怖く、悪く判定されるのがとても怖い、と話す子もいた。助け合う場にしても、友だちの上手さと比べて落ち込む子はいた。仲間からの感想は、甘すぎて役に立たないとも言われている。
@@ -131,7 +134,7 @@
 | Goncalo, J. A., & Duguid, M. M. (2012). Follow the crowd in a new direction. *OBHDP*, 118(1), 14–23. [DOI](https://doi.org/10.1016/j.obhdp.2011.12.004) | 方法・結果・考察の前半 | 著者稿。[Wayback の写し](https://web.archive.org/web/20240416145335/https://ecommons.cornell.edu/server/api/core/bitstreams/ea91333c-8aac-43db-a786-1ddbff433592/content)（元はコーネル大学の置き場） |
 | Kempf, A., Benedek, M., & Schiavio, A. (2024). An observation of a negative effect of social cohesion on creativity in musical improvisation. *Scientific Reports*, 14, 2922. [DOI](https://doi.org/10.1038/s41598-024-52350-7) | 方法・結果・限界 | OA（Europe PMC の全文） |
 | Wouters, S., Thomaes, S., Colpin, H., Luyckx, K., & Verschueren, K. (2018). How does conditional regard impact well-being and eagerness to learn? *Psychologica Belgica*, 58(1), 105–114. [DOI](https://doi.org/10.5334/pb.401) | 本文 | OA（Europe PMC の全文） |
-| Reis, H. T., Lemay, E. P., & Finkenauer, C. (2017). Toward understanding understanding. *Social and Personality Psychology Compass*, 11(3), e12308. [DOI](https://doi.org/10.1111/spc3.12308) | 分かることと認めることの区別・分かられたくない時・利点の終わりの節 | [ユトレヒト大学の置き場](https://dspace.library.uu.nl/handle/1874/360946) |
+| Reis, H. T., Lemay, E. P., & Finkenauer, C. (2017). Toward understanding understanding. *Social and Personality Psychology Compass*, 11(3), e12308. [DOI](https://doi.org/10.1111/spc3.12308) | 分かることと認めることの区別・信頼の節・分かられたくない時・利点の終わりの節 | [ユトレヒト大学の置き場](https://dspace.library.uu.nl/handle/1874/360946) |
 | Myhill, D., Cremin, T., & Oliver, L. (2023). The impact of a changed writing environment on students' motivation to write. *Frontiers in Psychology*, 14, 1212940. [DOI](https://doi.org/10.3389/fpsyg.2023.1212940) | 要旨と、自信・見せること・仲間の感想に触れた段 | OA（Europe PMC の全文） |
 
 ### 要旨だけ・読めなかったもの
@@ -149,8 +152,7 @@
 
 ## pjdhiro に残した問い（掘っていない）
 
-- 創っている時の「受け入れられている」は、人から受け入れられることを指すのか。作品や、自分の中の声から受け入れられることも含むのか。
-- 居心地の良さと、受け入れられている感じを、同じ言葉で書いてよいか。
+- 自分を受け入れることが難しい人は、本や道具などの物とのやりとりから、受け入れる力を育てられるのか。前に人から受け入れられた経験は、そこにどう関わるのか。直に確かめた研究は、まだ探していない。手がかりは、下書きの `#cm-outside`（ソル・フアナと、ウィニコットの移行対象）。
 
 ## 差し込み案
 
@@ -159,7 +161,7 @@
 ```markdown
 <a id="cm-accepted"></a>**「受け入れられている」と感じるのは、何によるか。** 手がかりの一つは、うまくいかない時にも関わりが残ることかもしれません（見立て）。出来が悪くても受け入れてくれる仲間のことを書いた中学生くらいの子は、三週間あとに低い成績を受け取った時、恥や弱さの感じが弱めでした。その後の成績には、差が出ていません。別の実験で「君は最高」と人を褒められた子は、そのあと負けた時、恥を強く感じました。
 
-**居心地が良ければ、案は増えるか。** 学生の話し合いでは、同じ顔ぶれの組は居心地が良くなりましたが、案は、顔ぶれを入れ替えた組のほうが多く出ました（平均 23 と 28）。新しい人からの刺激もあるので、居心地のせいとは言えません。別の実験では、「批判してもよい」と伝えた組の案は、何も伝えない組より多く出ました。受け入れることと、同じ意見でいることは、分けて考えられそうです（見立て）。受け入れの感じを変えて、創る出来を比べた実験は、見つけていません。
+**安心は、居心地の良さと同じか。** 親しい間柄の研究をまとめた総説は、相手が自分に要るものを分かっていて、そのために動く気もあると思える時、人は安心する、と書いています。それなら、緊張していても、安心はありえます（見立て）。学生の話し合いの実験では、同じ顔ぶれの組は居心地が良くなりましたが、案は、入れ替えた組のほうが多く出ました（平均 23 と 28）。新しい人からの刺激もあるので、居心地のせいとは言えません。別の実験では、「批判してもよい」と伝えた組の案は、何も伝えない組より多く出ました。「違う」と言われることと安心は、両立しうるのかもしれません（見立て）。受け入れの感じを変えて、創る出来を比べた実験は、見つけていません。
 ```
 
 出典の行（支えの章の「出典」の畳みへ）：
@@ -167,6 +169,7 @@
 ```markdown
 - Brummelman, E., et al. (2014). [Unconditional regard buffers children's negative self-feelings](https://dspace.library.uu.nl/bitstream/handle/1874/379991/Unconditional.pdf?sequence=1). *Pediatrics*, 134(6), 1119–1126. [DOI 10.1542/peds.2013-3698](https://doi.org/10.1542/peds.2013-3698)。オランダの 11〜15 歳、247 人
 - Brummelman, E., et al. (2014). [On feeding those hungry for praise](https://pure.uva.nl/ws/files/22394371/On_feeding_those_hungry_for_praise.pdf). *Journal of Experimental Psychology: General*, 143(1), 9–14. [DOI 10.1037/a0031917](https://doi.org/10.1037/a0031917)。引いた所：研究 2（8〜13 歳、313 人）
+- Reis, H. T., Lemay, E. P., & Finkenauer, C. (2017). [Toward understanding understanding](https://dspace.library.uu.nl/handle/1874/360946). *Social and Personality Psychology Compass*, 11(3), e12308. [DOI 10.1111/spc3.12308](https://doi.org/10.1111/spc3.12308)。引いた所：信頼の節
 - Nemeth, C. J., & Ormiston, M. (2007). Creative idea generation: Harmony versus stimulation. *European Journal of Social Psychology*, 37(3), 524–535. [DOI 10.1002/ejsp.373](https://doi.org/10.1002/ejsp.373)。読んだのは著者稿。米国の女子学生 41 組
 - Nemeth, C. J., et al. (2004). The liberating role of conflict in group creativity. *European Journal of Social Psychology*, 34(4), 365–374. [DOI 10.1002/ejsp.210](https://doi.org/10.1002/ejsp.210)。読んだのは著者稿。「批判しないで」と伝えた組とは、話し合いの案の数にはっきりした差がありません
 ```
@@ -175,4 +178,5 @@
 
 ```markdown
 - 「違う」と言われても受け入れられていると感じられるのは、付き合いの長さによるのか、言われ方によるのか（「[「受け入れられている」と感じるのは](#cm-accepted)」）。
+- 自分を受け入れることが難しい人は、本や道具とのやりとりから、その力を育てられるのか。前に人から受け入れられた経験は、どう関わるのか（「[支えの輪に入れない時は](#cm-outside)」）。
 ```
