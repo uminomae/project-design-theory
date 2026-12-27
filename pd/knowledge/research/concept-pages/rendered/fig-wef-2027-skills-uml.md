@@ -4,8 +4,8 @@
 - ページの種類（ナレッジタイプ）：記録（log）
 - 確かめた約束：「2032 年に求められるスキル」
 - 読むときの制約：「測ったのは扱うページがあるか（範囲）だけで、教材の効き目ではない」
-- 見たもの：4 件
-- 確かめた場合：「AI literacy（AI リテラシー）」「AI, automation and data application（AI・自動化・データの活用）」「Agility, flexibility and resilience（機敏さ・柔軟性・レジリエンス）」「Analytical and systems thinking（分析的思考とシステム思考）」「Creative thinking（創造的思考）」「Leadership and social influence（リーダーシップと社会的影響力）」「Curiosity and lifelong learning（好奇心と生涯学習）」「Collaboration（協働）」「Technological literacy（技術のリテラシー）」「Customer service and service orientation（顧客サービスと奉仕の志向）」「Cybersecurity and networks（サイバーセキュリティとネットワーク）」「Quality and risk management（品質とリスクの管理）」「Talent management（人材管理）」「Business ethics and governance（ビジネスの倫理とガバナンス）」「Motivation and self-awareness（動機付けと自己認識）」「Active listening and empathy（積極的傾聴と共感）」
+- 見たもの：2 件
+- 確かめた場合：「AI リテラシー（AI literacy）」「AI・自動化・データの活用（AI, automation and data application）」「機敏さ・柔軟性・レジリエンス（Agility, flexibility and resilience）」「分析的思考とシステム思考（Analytical and systems thinking）」「創造的思考（Creative thinking）」「リーダーシップと社会的影響力（Leadership and social influence）」「好奇心と生涯学習（Curiosity and lifelong learning）」「協働（Collaboration）」「技術のリテラシー（Technological literacy）」「顧客サービスと奉仕の志向（Customer service and service orientation）」「サイバーセキュリティとネットワーク（Cybersecurity and networks）」「品質とリスクの管理（Quality and risk management）」「人材管理（Talent management）」「ビジネスの倫理とガバナンス（Business ethics and governance）」「動機付けと自己認識（Motivation and self-awareness）」「積極的傾聴と共感（Active listening and empathy）」
 - 読み取り元：results の印の一文（制約）・印のあとの表の 2 列目からの見出し（条件）・表の 1 列目（場合）
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -27,12 +27,10 @@
 <text x="910.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
 <text x="910.0" y="76" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">2032 年に求められるスキル</text>
 <a class="uml-link" href="#16-のスキルと当たるページ" aria-label="見るもの・条件を書いた章へ"><title>見るもの・条件を書いた章へ</title>
-<path class="uml-link__edge" d="M20,126 H546 L560,140 V296 H20 Z M546,126 V140 H560" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<path class="uml-link__edge" d="M20,126 H546 L560,140 V236 H20 Z M546,126 V140 H560" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
 <text class="uml-link__name" x="38" y="154" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">問いごとに見るもの（表の列）</text>
-<text x="38" y="184" font-size="15" text-anchor="start" fill="#0f172a">・判定と深さ</text>
-<text x="38" y="214" font-size="15" text-anchor="start" fill="#0f172a">・当たるページ</text>
-<text x="38" y="244" font-size="15" text-anchor="start" fill="#0f172a">・根拠（ページの本文から）</text>
-<text x="38" y="274" font-size="15" text-anchor="start" fill="#0f172a">・注</text>
+<text x="38" y="184" font-size="15" text-anchor="start" fill="#0f172a">・読むページ</text>
+<text x="38" y="214" font-size="15" text-anchor="start" fill="#0f172a">・まだ無いもの</text>
 </a>
 <path d="M560,146 H600 V78 H640" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
 <path d="M910.0,96 V126" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
@@ -40,22 +38,22 @@
 <path class="uml-link__edge" d="M640,126 H1166 L1180,140 V626 H640 Z M1166,126 V140 H1180" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
 <text class="uml-link__name" x="658" y="154" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">確かめた場合 16</text>
 <text x="1156" y="154" font-size="13" text-anchor="end" fill="#64748b">ページの表から</text>
-<text x="658.0" y="184" font-size="15" text-anchor="start" fill="#0f172a">・AI literacy（AI リテラシー）</text>
-<text x="658.0" y="212" font-size="13" text-anchor="start" fill="#0f172a">・AI, automation and data application（AI・自動化・データの活用）</text>
-<text x="658.0" y="240" font-size="12" text-anchor="start" fill="#0f172a">・Agility, flexibility and resilience（機敏さ・柔軟性・レジリエンス）</text>
-<text x="658.0" y="268" font-size="14" text-anchor="start" fill="#0f172a">・Analytical and systems thinking（分析的思考とシステム思考）</text>
-<text x="658.0" y="296" font-size="15" text-anchor="start" fill="#0f172a">・Creative thinking（創造的思考）</text>
-<text x="658.0" y="324" font-size="13" text-anchor="start" fill="#0f172a">・Leadership and social influence（リーダーシップと社会的影響力）</text>
-<text x="658.0" y="352" font-size="15" text-anchor="start" fill="#0f172a">・Curiosity and lifelong learning（好奇心と生涯学習）</text>
-<text x="658.0" y="380" font-size="15" text-anchor="start" fill="#0f172a">・Collaboration（協働）</text>
-<text x="658.0" y="408" font-size="15" text-anchor="start" fill="#0f172a">・Technological literacy（技術のリテラシー）</text>
-<text x="658.0" y="436" font-size="12" text-anchor="start" fill="#0f172a">・Customer service and service orientation（顧客サービスと奉仕の志向）</text>
-<text x="658.0" y="464" font-size="13" text-anchor="start" fill="#0f172a">・Cybersecurity and networks（サイバーセキュリティとネットワーク）</text>
-<text x="658.0" y="492" font-size="15" text-anchor="start" fill="#0f172a">・Quality and risk management（品質とリスクの管理）</text>
-<text x="658.0" y="520" font-size="15" text-anchor="start" fill="#0f172a">・Talent management（人材管理）</text>
-<text x="658.0" y="548" font-size="13" text-anchor="start" fill="#0f172a">・Business ethics and governance（ビジネスの倫理とガバナンス）</text>
-<text x="658.0" y="576" font-size="15" text-anchor="start" fill="#0f172a">・Motivation and self-awareness（動機付けと自己認識）</text>
-<text x="658.0" y="604" font-size="15" text-anchor="start" fill="#0f172a">・Active listening and empathy（積極的傾聴と共感）</text>
+<text x="658.0" y="184" font-size="15" text-anchor="start" fill="#0f172a">・AI リテラシー（AI literacy）</text>
+<text x="658.0" y="212" font-size="13" text-anchor="start" fill="#0f172a">・AI・自動化・データの活用（AI, automation and data application）</text>
+<text x="658.0" y="240" font-size="12" text-anchor="start" fill="#0f172a">・機敏さ・柔軟性・レジリエンス（Agility, flexibility and resilience）</text>
+<text x="658.0" y="268" font-size="14" text-anchor="start" fill="#0f172a">・分析的思考とシステム思考（Analytical and systems thinking）</text>
+<text x="658.0" y="296" font-size="15" text-anchor="start" fill="#0f172a">・創造的思考（Creative thinking）</text>
+<text x="658.0" y="324" font-size="13" text-anchor="start" fill="#0f172a">・リーダーシップと社会的影響力（Leadership and social influence）</text>
+<text x="658.0" y="352" font-size="15" text-anchor="start" fill="#0f172a">・好奇心と生涯学習（Curiosity and lifelong learning）</text>
+<text x="658.0" y="380" font-size="15" text-anchor="start" fill="#0f172a">・協働（Collaboration）</text>
+<text x="658.0" y="408" font-size="15" text-anchor="start" fill="#0f172a">・技術のリテラシー（Technological literacy）</text>
+<text x="658.0" y="436" font-size="12" text-anchor="start" fill="#0f172a">・顧客サービスと奉仕の志向（Customer service and service orientation）</text>
+<text x="658.0" y="464" font-size="13" text-anchor="start" fill="#0f172a">・サイバーセキュリティとネットワーク（Cybersecurity and networks）</text>
+<text x="658.0" y="492" font-size="15" text-anchor="start" fill="#0f172a">・品質とリスクの管理（Quality and risk management）</text>
+<text x="658.0" y="520" font-size="15" text-anchor="start" fill="#0f172a">・人材管理（Talent management）</text>
+<text x="658.0" y="548" font-size="13" text-anchor="start" fill="#0f172a">・ビジネスの倫理とガバナンス（Business ethics and governance）</text>
+<text x="658.0" y="576" font-size="15" text-anchor="start" fill="#0f172a">・動機付けと自己認識（Motivation and self-awareness）</text>
+<text x="658.0" y="604" font-size="15" text-anchor="start" fill="#0f172a">・積極的傾聴と共感（Active listening and empathy）</text>
 </a>
 </svg>
 <figcaption>読むときの制約・見るもの・確かめた場合（ページの表から描いた図）</figcaption>
