@@ -103,13 +103,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>世界経済フォーラムの報告が挙げるスキルに、このサイトのページを当てた案内です。当て方と根拠の選び方は AI（Claude Opus 5.5 ほか）の読みです。</b>最終更新：2026-12-27<br>
+                <b>世界経済フォーラムの報告が挙げるスキルに、このサイトのページを当てた案内です。当て方と根拠の選び方は AI（Claude Opus 5.6 ほか）の読みです。</b>最終更新：2026-12-27<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/wef-2027/READER-wef-2027-skills.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>2032 年に求められるスキルと、このサイトの読み物 <span class="reader-version" data-reader-version="1.052" title="版。直すたびに 0.001 上がります">ver. 1.052</span></h1>
+                <h1>2032 年に求められるスキルと、このサイトの読み物 <span class="reader-version" data-reader-version="1.053" title="版。直すたびに 0.001 上がります">ver. 1.053</span></h1>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="wf-gist"><span class="reader-lead__label">ざっくりいうと</span>
@@ -382,11 +382,56 @@
 <li><strong>2032 年までに伸びる上位十</strong>：「増える」から「減る」を引いた差の順。上位四つは技術のスキルで、一番は AI リテラシー（増えると見込む雇用主 82%）。</li>
 <li><strong>2032 年の中核の区画</strong>：今の中核の割合も、伸びの差も、すべてのスキルの中央値より高い区画（図 3.13 の右上）。図の点の大きさは、そのスキルを中核に挙げた雇用主のうち、雇い入れるのが難しいと答えた割合です。</li>
 </ul>
-<figure class="wf-chart" id="wf-fig-core"><iframe src="https://public.tableau.com/views/FoJ27-CoreSkills/Macrotrends?:embed=y&amp;:showVizHome=n&amp;:device=phone" title="報告の図 3.3：2027 年の中核のスキル（世界経済フォーラム・英語）" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><figcaption>図 3.3「2027 年の中核のスキル」。棒の長さは、そのスキルを中核と考える雇用主の割合です。世界経済フォーラムが Tableau Public で公開している図を、そのまま埋め込んでいます（英語）。出るまでに 20 秒ほどかかることがあります。元の図：<a href="https://www.weforum.org/publications/the-future-of-jobs-report-2027/3-skills-outlook">報告の第 3 章</a>・<a href="https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf#page=37">PDF の p.37</a></figcaption></figure>
+<figure class="wf-chart glow-card" id="wf-fig-core">
+<p class="wf-chart__title">2027 年に、中核と考える雇用主の割合</p>
+<ol class="wf-bars">
+<li><span class="wf-bars__name">AI リテラシー</span><span class="wf-bars__num">53%</span><span class="wf-bars__track" aria-hidden="true"><i class="is-core" style="width:53%"></i></span></li>
+<li><span class="wf-bars__name">AI・自動化・データの活用</span><span class="wf-bars__num">52%</span><span class="wf-bars__track" aria-hidden="true"><i class="is-core" style="width:52%"></i></span></li>
+<li><span class="wf-bars__name">機敏さ・柔軟性・レジリエンス</span><span class="wf-bars__num">46%</span><span class="wf-bars__track" aria-hidden="true"><i class="is-core" style="width:46%"></i></span></li>
+<li><span class="wf-bars__name">分析的思考とシステム思考</span><span class="wf-bars__num">45%</span><span class="wf-bars__track" aria-hidden="true"><i class="is-core" style="width:45%"></i></span></li>
+<li><span class="wf-bars__name">創造的思考</span><span class="wf-bars__num">42%</span><span class="wf-bars__track" aria-hidden="true"><i class="is-core" style="width:42%"></i></span></li>
+<li><span class="wf-bars__name">リーダーシップと社会的影響力</span><span class="wf-bars__num">39%</span><span class="wf-bars__track" aria-hidden="true"><i class="is-core" style="width:39%"></i></span></li>
+<li><span class="wf-bars__name">好奇心と生涯学習</span><span class="wf-bars__num">39%</span><span class="wf-bars__track" aria-hidden="true"><i class="is-core" style="width:39%"></i></span></li>
+<li><span class="wf-bars__name">協働</span><span class="wf-bars__num">39%</span><span class="wf-bars__track" aria-hidden="true"><i class="is-core" style="width:39%"></i></span></li>
+<li><span class="wf-bars__name">技術のリテラシー</span><span class="wf-bars__num">33%</span><span class="wf-bars__track" aria-hidden="true"><i class="is-core" style="width:33%"></i></span></li>
+<li><span class="wf-bars__name">顧客サービスと奉仕の志向</span><span class="wf-bars__num">31%</span><span class="wf-bars__track" aria-hidden="true"><i class="is-core" style="width:31%"></i></span></li>
+<li class="wf-bars__cut">ここまでが、報告の上位十</li>
+<li><span class="wf-bars__name">動機付けと自己認識</span><span class="wf-bars__num">30%</span><span class="wf-bars__track" aria-hidden="true"><i class="is-core" style="width:30%"></i></span></li>
+<li><span class="wf-bars__name">積極的傾聴と共感</span><span class="wf-bars__num">30%</span><span class="wf-bars__track" aria-hidden="true"><i class="is-core" style="width:30%"></i></span></li>
+<li><span class="wf-bars__name">人材管理</span><span class="wf-bars__num">29%</span><span class="wf-bars__track" aria-hidden="true"><i class="is-core" style="width:29%"></i></span></li>
+<li><span class="wf-bars__name">ビジネスの倫理とガバナンス</span><span class="wf-bars__num">29%</span><span class="wf-bars__track" aria-hidden="true"><i class="is-core" style="width:29%"></i></span></li>
+<li><span class="wf-bars__name">サイバーセキュリティとネットワーク</span><span class="wf-bars__num">27%</span><span class="wf-bars__track" aria-hidden="true"><i class="is-core" style="width:27%"></i></span></li>
+<li><span class="wf-bars__name">品質とリスクの管理</span><span class="wf-bars__num">26%</span><span class="wf-bars__track" aria-hidden="true"><i class="is-core" style="width:26%"></i></span></li>
+</ol>
+<figcaption>報告の 34 のスキルのうち、このページの 16 を、割合の順に並べました。報告の数をもとに、Claude が日本語で描きました。元の図（英語）：<a href="https://public.tableau.com/views/FoJ27-CoreSkills/Macrotrends">世界経済フォーラムの公開している図</a>・<a href="https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf#page=37">報告の PDF の p.37（図 3.3）</a></figcaption>
+</figure>
 
-<figure class="wf-chart wf-chart--wide" id="wf-fig-rise"><div class="wf-chart__scroll"><iframe src="https://public.tableau.com/views/FoJ27-SkillsOnRise/Macrotrends?:embed=y&amp;:showVizHome=n" title="報告の図 3.6：2032 年までに伸びるスキル（世界経済フォーラム・英語）" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>図 3.6「2032 年までに伸びるスキル」。棒は左から、使われ方が減る・変わらない・増えると見込む雇用主の割合です。上から、「増える」から「減る」を引いた差の順に並びます。埋め込みの元は、図 3.3 と同じです。狭い画面では、図を横に動かして見られます。元の図：<a href="https://www.weforum.org/publications/the-future-of-jobs-report-2027/3-skills-outlook">報告の第 3 章</a>・<a href="https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf#page=43">PDF の p.43</a></figcaption></figure>
+<figure class="wf-chart glow-card" id="wf-fig-rise">
+<p class="wf-chart__title">2032 年までに、使われ方が増えると見込む雇用主の割合</p>
+<p class="wf-chart__key"><span><i class="is-down"></i>減る</span><span><i class="is-same"></i>変わらない</span><span><i class="is-up"></i>増える（棒の中の数は %）</span></p>
+<ol class="wf-bars">
+<li><span class="wf-bars__name">AI リテラシー</span><span class="wf-bars__num">差 77</span><span class="wf-bars__track" role="img" aria-label="減る 5%・変わらない 13%・増える 82%"><i class="is-down" style="flex-grow:5">5</i><i class="is-same" style="flex-grow:13">13</i><i class="is-up" style="flex-grow:82">82</i></span></li>
+<li><span class="wf-bars__name">AI・自動化・データの活用</span><span class="wf-bars__num">差 75</span><span class="wf-bars__track" role="img" aria-label="減る 5%・変わらない 15%・増える 80%"><i class="is-down" style="flex-grow:5">5</i><i class="is-same" style="flex-grow:15">15</i><i class="is-up" style="flex-grow:80">80</i></span></li>
+<li><span class="wf-bars__name">サイバーセキュリティとネットワーク</span><span class="wf-bars__num">差 63</span><span class="wf-bars__track" role="img" aria-label="減る 6%・変わらない 26%・増える 68%"><i class="is-down" style="flex-grow:6">6</i><i class="is-same" style="flex-grow:26">26</i><i class="is-up" style="flex-grow:68">68</i></span></li>
+<li><span class="wf-bars__name">技術のリテラシー</span><span class="wf-bars__num">差 58</span><span class="wf-bars__track" role="img" aria-label="減る 6%・変わらない 30%・増える 64%"><i class="is-down" style="flex-grow:6">6</i><i class="is-same" style="flex-grow:30">30</i><i class="is-up" style="flex-grow:64">64</i></span></li>
+<li><span class="wf-bars__name">機敏さ・柔軟性・レジリエンス</span><span class="wf-bars__num">差 57</span><span class="wf-bars__track" role="img" aria-label="減る 5%・変わらない 32%・増える 63%"><i class="is-down" style="flex-grow:5">5</i><i class="is-same" style="flex-grow:32">32</i><i class="is-up" style="flex-grow:63">63</i></span></li>
+<li><span class="wf-bars__name">創造的思考</span><span class="wf-bars__num">差 55</span><span class="wf-bars__track" role="img" aria-label="減る 7%・変わらない 31%・増える 62%"><i class="is-down" style="flex-grow:7">7</i><i class="is-same" style="flex-grow:31">31</i><i class="is-up" style="flex-grow:62">62</i></span></li>
+<li><span class="wf-bars__name">分析的思考とシステム思考</span><span class="wf-bars__num">差 53</span><span class="wf-bars__track" role="img" aria-label="減る 6%・変わらない 35%・増える 59%"><i class="is-down" style="flex-grow:6">6</i><i class="is-same" style="flex-grow:35">35</i><i class="is-up" style="flex-grow:59">59</i></span></li>
+<li><span class="wf-bars__name">好奇心と生涯学習</span><span class="wf-bars__num">差 50</span><span class="wf-bars__track" role="img" aria-label="減る 7%・変わらない 36%・増える 57%"><i class="is-down" style="flex-grow:7">7</i><i class="is-same" style="flex-grow:36">36</i><i class="is-up" style="flex-grow:57">57</i></span></li>
+<li><span class="wf-bars__name">リーダーシップと社会的影響力</span><span class="wf-bars__num">差 49</span><span class="wf-bars__track" role="img" aria-label="減る 5%・変わらない 41%・増える 54%"><i class="is-down" style="flex-grow:5">5</i><i class="is-same" style="flex-grow:41">41</i><i class="is-up" style="flex-grow:54">54</i></span></li>
+<li><span class="wf-bars__name">協働</span><span class="wf-bars__num">差 44</span><span class="wf-bars__track" role="img" aria-label="減る 7%・変わらない 42%・増える 51%"><i class="is-down" style="flex-grow:7">7</i><i class="is-same" style="flex-grow:42">42</i><i class="is-up" style="flex-grow:51">51</i></span></li>
+<li class="wf-bars__cut">ここまでが、報告の上位十</li>
+<li><span class="wf-bars__name">人材管理</span><span class="wf-bars__num">差 42</span><span class="wf-bars__track" role="img" aria-label="減る 6%・変わらない 45%・増える 49%"><i class="is-down" style="flex-grow:6">6</i><i class="is-same" style="flex-grow:45">45</i><i class="is-up" style="flex-grow:49">49</i></span></li>
+<li><span class="wf-bars__name">品質とリスクの管理</span><span class="wf-bars__num">差 41</span><span class="wf-bars__track" role="img" aria-label="減る 5%・変わらない 48%・増える 47%"><i class="is-down" style="flex-grow:5">5</i><i class="is-same" style="flex-grow:48">48</i><i class="is-up" style="flex-grow:47">47</i></span></li>
+<li><span class="wf-bars__name">動機付けと自己認識</span><span class="wf-bars__num">差 40</span><span class="wf-bars__track" role="img" aria-label="減る 6%・変わらない 48%・増える 46%"><i class="is-down" style="flex-grow:6">6</i><i class="is-same" style="flex-grow:48">48</i><i class="is-up" style="flex-grow:46">46</i></span></li>
+<li><span class="wf-bars__name">ビジネスの倫理とガバナンス</span><span class="wf-bars__num">差 38</span><span class="wf-bars__track" role="img" aria-label="減る 5%・変わらない 52%・増える 43%"><i class="is-down" style="flex-grow:5">5</i><i class="is-same" style="flex-grow:52">52</i><i class="is-up" style="flex-grow:43">43</i></span></li>
+<li><span class="wf-bars__name">積極的傾聴と共感</span><span class="wf-bars__num">差 38</span><span class="wf-bars__track" role="img" aria-label="減る 6%・変わらない 51%・増える 44%"><i class="is-down" style="flex-grow:6">6</i><i class="is-same" style="flex-grow:51">51</i><i class="is-up" style="flex-grow:44">44</i></span></li>
+<li><span class="wf-bars__name">顧客サービスと奉仕の志向</span><span class="wf-bars__num">差 35</span><span class="wf-bars__track" role="img" aria-label="減る 12%・変わらない 41%・増える 47%"><i class="is-down" style="flex-grow:12">12</i><i class="is-same" style="flex-grow:41">41</i><i class="is-up" style="flex-grow:47">47</i></span></li>
+</ol>
+<figcaption>同じ 16 を、「増える」から「減る」を引いた差の順に並べました。差は報告の数のとおりで、丸めのため、棒の中の数の引き算と 1 ずれることがあります。報告の数をもとに、Claude が日本語で描きました。元の図（英語）：<a href="https://public.tableau.com/views/FoJ27-SkillsOnRise/Macrotrends">世界経済フォーラムの公開している図</a>・<a href="https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf#page=43">報告の PDF の p.43（図 3.6）</a></figcaption>
+</figure>
 
-<p>図 3.13「2032 年の中核のスキル」には、公式の埋め込みがありません。<a href="https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf#page=53">PDF の p.53</a> で見られます。</p>
+<p>図 3.13「2032 年の中核のスキル」は、<a href="https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf#page=53">報告の PDF の p.53</a> で見られます。</p>
 <p>このページは、三つの並びを合わせた 16 のスキルを載せます。</p>
 <p>スキルは、世界経済フォーラムの Global Skills Taxonomy から選ばれ、五つの領域に分けられています。AI・データ・デジタルのスキル、人を中心にしたスキル、ものづくりのスキル、エネルギーと資源の移行のスキル、事業と経営のスキルです。</p>
 <p>報告は、そのうち「人を中心にしたスキル（Human-centric skills）」を、協働・批判的思考・感情の知能・創造性・倫理的な推論のような、人ならではの力の集まりとして説明しています。</p>
