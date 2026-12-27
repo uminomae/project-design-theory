@@ -3473,8 +3473,8 @@ def main() -> None:
             build(src, tpl, out, style)
     # 正本が HTML のページの UML の図を、今の印から描き直す（2026-12-24）
     subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "uml_pages.py")], check=True)
-    # 読み物を作り直したら、ページの概要（モーダル）とサイト内検索の索引も作り直す。新しいページはここで自動で入る（2026-12-10）
-    for script in ("build-page-summaries.py", "build-search-index.py"):
+    # 読み物を作り直したら、ページの概要（モーダル）とサイト内検索の索引、HOME の「言葉から探す」の文も作り直す。新しいページはここで自動で入る（2026-12-10）
+    for script in ("build-page-summaries.py", "build-search-index.py", "build-home-words.py"):
         subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / script)], check=True)
     # ページの部品表（pd/pages.json）と印の値の schema も作り直す（2026-12-18）
     subprocess.run([sys.executable, "-I", str(ROOT.parent / "scripts" / "build-pages-json.py")], check=True)

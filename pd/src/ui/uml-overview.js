@@ -170,7 +170,7 @@ function build(given, base, first, start) {
 
 let ready = null;
 /** 見た目と二つの JSON を読む。並べ方は手で直す JSON なので、いつも新しいものを読む */
-function prepare() {
+export function prepare() {
   ready ||= Promise.all([load(), fetch(new URL('../content/uml-overview.json', import.meta.url), { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(`uml-overview.json: ${r.status}`); return r.json(); }), new Promise((done, fail) => {
     const link = el('link');
     link.rel = 'stylesheet';

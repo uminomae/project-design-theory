@@ -82,3 +82,20 @@ body.reader-flow .reader-article dialog.peek.uml-overview-dialog { width: min(12
 dialog.uml-overview-dialog :is(.pr-flat, .pr-ball) { height: min(100cqw, max(300px, calc(94dvh - 270px))); aspect-ratio: auto; }
 html:has(dialog.uml-overview-dialog[open]) { overflow: hidden; }
 .uo-reading { padding: 8px 20px; border-bottom: 1px solid var(--glass-border-soft); max-height: 40vh; overflow-y: auto; }
+/* HOME の章「言葉から探す」（src/ui/home-words.js）：言葉の欄・当てはまる言葉・図・説明だけ */
+.hw-top { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; }
+.hw-label { display: flex; flex: 1 1 260px; max-width: 480px; align-items: center; gap: 10px; font-weight: 700; }
+.hw-label > span { flex: none; }
+.hw-input { flex: 1; min-width: 0; min-height: 48px; padding: 8px 14px; font: inherit; font-weight: 400; font-size: 1.05rem; color: var(--pr-ink); border: 1px solid #64748b; border-radius: 10px; background: var(--white); }
+.hw-input:focus-visible, .hw button:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; }
+.hw-all, .hw-spin { font: inherit; min-height: 44px; padding: 6px 14px; color: var(--navy); border: 1px solid var(--glass-border-faint); border-radius: 99px; background: var(--white); cursor: pointer; }
+.hw-hits { margin: 14px 0 16px; }
+.pr.is-ready .hw-head { margin: 0 0 6px; font-weight: 700; }
+.hw-words { display: flex; flex-wrap: wrap; gap: 8px; }
+.hw .pr-go { min-height: 44px; padding: 4px 12px; }
+.hw .pr-ball { height: auto; aspect-ratio: 1; max-height: 80vh; touch-action: pan-y; } /* 縦になぞるとページが動き、横になぞると図が回る */
+.hw-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px; margin-top: 8px; }
+.pr.is-ready .hw-foot p { margin: 0; }
+.hw-info { font-size: 1rem; scroll-margin: 96px 0; }
+.hw .hw-info a { color: var(--navy); text-decoration: underline; text-underline-offset: 0.2em; }
+.pr.is-ready .hw-more { margin-top: 14px; }
