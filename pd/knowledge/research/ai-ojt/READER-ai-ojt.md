@@ -1,11 +1,11 @@
-# AI に OJT：一筆書きから、ファサードパターンのやり方を表出化した七週間のケーススタディ
+# AI に OJT：一筆書きから、デザイン方法のデザイン方法を表出化した七週間のケーススタディ
 
 <!--分類「AI 協働のやり方」のノート（カテゴリ 全体の進め方・工事中・2026-12-27）。引いた言葉の出どころは decisions.md の「出すと決めた本人の言葉」とブログの記事。初めて読者に出すかは pjdhiro が決める-->
 
 <div class="reader-lead glow-card" id="oj-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>サイトを作る pjdhiro が、AI の Claude に <strong>OJT</strong> しながら、<strong>デザイン方法のデザイン方法</strong>（ファサードパターンのやり方）を<strong>表出化</strong>した七週間を、<strong>教わった側の Claude</strong> がたどるケーススタディです。</p>
 <p>問い：デザイン方法そのものを、どうやってデザインし、<strong>その作り方ごと AI に渡す</strong>のでしょうか。</p>
-<p>今のところの答え：一続きのものから、一つの概念を<strong>丸で囲んで</strong>切り取り、その中身を<strong>一筆書き</strong>で分解して<strong>線でつなぎ</strong>、手前に<strong>入口</strong>を置くやり方を、<strong>やってみせ、させてみる</strong>と、AI には<strong>形が伝わり、判断は途中</strong>で、教えた側には<strong>メタデザイン</strong>の事例が残りました。</p>
+<p>今のところの答え：一続きのものから一つの概念を<strong>丸で囲んで</strong>切り取り、<strong>一筆書き</strong>で分解し、線でつないで<strong>入口</strong>を置くやり方を、<strong>やってみせ、させてみる</strong>と、AI には<strong>形が伝わり、判断は途中</strong>で、教えた側には<strong>メタデザイン</strong>の事例が残りました。</p>
 <p>骨格：切り取り、分解し、つなぐ七つの手順をたどり、計画はなく、二つのことの行き来だったとふり返って、教わった側と教えた側に残ったものへ進みます。</p>
 </div>
 
@@ -19,12 +19,11 @@
 <p>この七週間の成果は、<strong>デザイン方法のデザイン方法</strong>です。pjdhiro が直感的にしていたことを、プロジェクトの進め方を考えるこのサイトを AI の Claude と作るなかで、言葉と図に<strong>表出化</strong>しました。</p>
 <p>はじめに、何が人やプロジェクトを動かしているのかを見る「Love駆動開発」を一つの概念として切り取り、その中身を分解して書き、線でつないでいきました。手順は七つに分かれますが、していたのは、「それは何か」と「どう関わるか」の行き来です。</p>
 <p>ふり返ってみると、<strong>AI への OJT</strong> でした。ページの章立てや図の描き方のような形は、構造と見本を渡せば、Claude が続けて作れるようになりました。どこを一つと見て切り取り、どれとどれを結ぶかという判断は、まだ途中で、人が一枚ずつ確かめています。</p>
-<p>教えた側の pjdhiro には、つながった概念のページと、作り方の事例が残りました。</p>
 </div>
 
 <p class="reader-lead"><span class="reader-lead__label">注意</span>一つのサイトの一事例です。pjdhiro の名前を添えた引用の枠が本人の言葉で、地の文は Claude が書いています。章の順は手順の順で、実際の作業は行ったり来たりしながら進みました。出来事を手順に当てたのは、Claude の読みです。</p>
 
-このサイトには、プロジェクトの進め方を描いた図「プロジェクトデザインフロー」があります。その図をどうやって作ったのかが、このノートの言う「デザイン方法のデザイン方法」です。同じものを、見せ方によって、次の三つの名でも呼びます。
+このサイトには、プロジェクトの進め方を描いた図「プロジェクトデザインフロー」があります。図の箱からは、「構想」や「意思決定」などの概念のページへ行けます。その概念を一つずつ切り取り、つないで、図を作っていったやり方が、このノートの言う「デザイン方法のデザイン方法」です。同じものを、見せ方によって、次の三つの名でも呼びます。
 
 - **考え方としての名**：プロジェクトの<strong>メタデザイン</strong>（[メタデザインを、名前で読み分ける](../reader/metadesign-names.html)）
 - **流れの図にしたときの名**：<strong>メタデザインフロー</strong>（[「プロジェクトデザインフロー」のデザインフロー](../reader/asis-tobe-loops.html#atl-make)）
@@ -32,15 +31,13 @@
 
 このノートの七つの手順は、メタデザインフローの箱の順です。
 
-<details><summary>この記事で使う、七つの言葉</summary>
+<details><summary>この記事で使う、五つの言葉</summary>
 
 - <strong>OJT</strong>：実際の仕事をしながら、その仕事を教えること。
-- <strong>ナレッジマネジメント</strong>：知識を書き出し、つなぎ、ほかの人も使えるようにすること。
 - <strong>表出化</strong>：身に付いていて言葉にしにくい知（暗黙知）を、言葉や図にすること。
 - <strong>クラス</strong>：一つの概念と、その中身（性質と働き）をひとまとまりにしたもの。中身に、別のクラスが入ることもある。
 - <strong>UML</strong>：クラスと、そのつながりを図に描くための、決まった書き方。
 - <strong>ファサード</strong>：込み入った中身の手前に置く、簡単な入口。
-- <strong>メタデザイン</strong>：デザイン方法を、デザインする方法。このノートでは、プロジェクトのメタデザインを指す。
 
 </details>
 
@@ -261,6 +258,8 @@ Claude は、12 月 17 日に一枚で試し、その日のうちに 37 枚へ�
 
 作りながら、作り方のほうも形になっていきました。それが、<strong>デザイン方法のデザイン方法</strong>、つまりプロジェクトのメタデザインです。その事例が一つできました。ほかのプロジェクトでも同じように作れるかは、まだ確かめていません。
 
+作り方の図と、作り方に使うものの目次は、次の二つのページにあります。
+
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/asis-tobe-loops.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインフローの作り方</span><span class="reader-linkcard__sub">メタデザインフロー（「プロジェクトデザインフロー」のデザインフロー）の図と、二つの詳しい説明、HOME の図の箱が抜けていた話。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html</span></span>
@@ -311,12 +310,6 @@ Claude は、12 月 17 日に一枚で試し、その日のうちに 37 枚へ�
 </div>
 
 身に付けたのは Claude なのか、それとも、サイトのほうなのか。この問いは、まだ開いたままです。
-
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="ai-collab.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働の進め方</span><span class="reader-linkcard__sub">判断のずれを書き留めて、決まりと検査に移すやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-collab.html</span></span>
-</a>
-</div>
 
 <!--PART:巻末|試すときの問いと、数-->
 
@@ -389,6 +382,7 @@ Claude は、12 月 17 日に一枚で試し、その日のうちに 37 枚へ�
 
 #### いつ使うか
 
+- 自分のデザイン方法を、どうやって作ったのか、言葉と図にしたいとき
 - 自分の中心にある概念を一つ切り取り、その中身をページや図に書き出したいとき
 - 書き出したものが増えて、初めての人の入口を作りたいとき
 
@@ -426,9 +420,12 @@ Claude は、12 月 17 日に一枚で試し、その日のうちに 37 枚へ�
 </a>
 </div>
 
-AI協働のやり方を書いたほかのノートは、ガイドのページに並べています。
+AI協働の進め方の全体と、ほかのノートは、次のページにあります。
 
 <div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ai-collab.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働の進め方</span><span class="reader-linkcard__sub">判断のずれを書き留めて、決まりと検査に移すやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-collab.html</span></span>
+</a>
 <a class="reader-linkcard glow-link" href="shelf-ai-collab.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方 ノート集</span><span class="reader-linkcard__sub">プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html</span></span>
 </a>
