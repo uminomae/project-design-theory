@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://uminomae.github.io/project-design-theory/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://uminomae.github.io/project-design-theory/assets/ogp/design-flow.png</image:loc>
@@ -1066,11 +1066,6 @@
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/orthogonal-axis-tools.html</loc>
     <lastmod>2026-12-23</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://uminomae.github.io/project-design-theory/reader/page-relations.html</loc>
-    <lastmod>2026-12-27</lastmod>
     <priority>0.5</priority>
   </url>
   <url>

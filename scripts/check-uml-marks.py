@@ -49,8 +49,7 @@
 
 16. 図の箱のリンク（§8.11・2026-12-25）：やり方・アダプタ・テストコード・記録の図に、箱のリンクが一つも無ければ止める。
    公開のページに置いた図のリンク（a.uml-link）の行き先のページと、章の id が、実際にあるか。
-17. ページの関連の図（2026-12-26）：図のデータ（pd/src/content/page-relations.json）が今の関連の印と合い、手で直されていないか。
-   図だけのページ（reader/page-relations.html）の静的な一覧が、同じデータから作ったものか。
+17. UML全体図の、クラスと関連の線（2026-12-26）：データ（pd/src/content/page-relations.json）が今の関連の印と合い、手で直されていないか。
 18. UML全体図（2026-12-27）：手で直す並べ方の JSON（pd/src/content/uml-overview.json）のクラスの名が合い、二度出ていないか。
    ページ（reader/uml-overview.html）の静的な一覧が、同じ JSON から作ったものか。引用が本文に無いときは、知らせるだけ。
 
@@ -353,7 +352,7 @@ def main():
 
     old = uml_relations.behind()
     if old:
-        errs.append(f"ページの関連の図：{old}")
+        errs.append(f"クラスと関連の線：{old}")
     old = uml_overview.behind()
     if old:
         errs.append(f"UML全体図：{old}")

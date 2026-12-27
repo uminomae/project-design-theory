@@ -1758,13 +1758,6 @@ PAGES = [
         "flow",
     ),
     (
-        # ページの関連性を見る（2026-12-26・図だけのページ。図は src/ui/page-relations.js、データは scripts/uml_relations.py）
-        ROOT / "knowledge/research/site-about/READER-page-relations.md",
-        ROOT / "scripts/reader-page-relations-template.html",
-        ROOT / "reader/page-relations.html",
-        "flow",
-    ),
-    (
         # UML全体図（2026-12-27・図だけのページ。並べ方は src/content/uml-overview.json を手で直す。図は src/ui/uml-overview.js）
         ROOT / "knowledge/research/site-about/READER-uml-overview.md",
         ROOT / "scripts/reader-uml-overview-template.html",
@@ -2957,10 +2950,6 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     # C4 と UML の数・図・一覧（site-c4・site-uml）は、公開の HTML から組む（2026-12-23）
     import site_shape_markup
     body_md = site_shape_markup.expand(body_md)
-    # ページどうしの関連の図（page-relations）の一覧と読み方は、印から作った JSON から入れる（2026-12-26）
-    import uml_relations
-    body_md, pr_files = uml_relations.expand(body_md)
-    date_paths += [str(p) for p in pr_files]
     # UML全体図の一覧と読み方は、手で直す並べ方の JSON から入れる（2026-12-27）
     import uml_overview
     body_md, uo_files = uml_overview.expand(body_md)
@@ -3457,7 +3446,7 @@ GLOSSARY_OUT = ROOT / "reader/glossary.html"
 def main() -> None:
     # おまけの魔導書の図は、ナレッジタイプの図を辞書の表で置き換えて作る。図の直しに追うため、先に作り直す（2026-12-17）
     subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "build-grimoire-figure.py")], check=True)
-    # ページどうしの関連の図の JSON は、印が変わっていれば作り直す。図だけのページの一覧がこれを読む（2026-12-26）
+    # クラスと関連の線の JSON は、印が変わっていれば作り直す。UML全体図がこれを読む（2026-12-26）
     subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "uml_relations.py")], check=True)
     for src, tpl, out, style in PAGES:
         if out == GLOSSARY_OUT:

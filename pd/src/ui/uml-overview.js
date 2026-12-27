@@ -1,7 +1,7 @@
 // uml-overview.js — 「UML全体図」（reader/uml-overview.html）の図を描く（2026-12-27）。
 // 並べ方は ../content/uml-overview.json（手で直す）。クラスと関連の線は page-relations.json（UML の印から自動で作る）。
-// views の一つが「並べ替える」ボタン一つになる。並べ方の計算は uml-overview-layout.js、三次元は page-relations.js の部品を使う。
-import { KINDS, KIND, load, el, svg, button, pageLink, shape, drawBall } from './page-relations.js';
+// views の一つが「並べ替える」ボタン一つになる。並べ方の計算は uml-overview-layout.js、三次元と点の形は uml-overview-parts.js の部品を使う。
+import { KINDS, KIND, load, el, svg, button, pageLink, shape, drawBall } from './uml-overview-parts.js';
 import { arrange, rows, BOX } from './uml-overview-layout.js';
 
 const LINES = [['関連', 'rel', '関連（ページの UML の印）'], ['要る', 'need', '要る（試し。矢の先が、要るもの）'], ['助け', 'help', '助け（試し。矢の先が、助けるもの）']];
@@ -166,9 +166,10 @@ async function mount(place) {
   const link = el('link');
   link.rel = 'stylesheet';
   link.href = new URL('../styles/uml-overview.css', import.meta.url);
+  const styled = new Promise((done, fail) => { link.onload = done; link.onerror = () => fail(new Error('uml-overview.css')); });
   document.head.append(link);
   /* 手で直す JSON なので、いつも新しいものを読む */
-  const [base, d] = await Promise.all([load(), fetch(new URL('../content/uml-overview.json', import.meta.url), { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(`uml-overview.json: ${r.status}`); return r.json(); })]);
+  const [base, d] = await Promise.all([load(), fetch(new URL('../content/uml-overview.json', import.meta.url), { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(`uml-overview.json: ${r.status}`); return r.json(); }), styled]);
   const ask = new URLSearchParams(location.search);
   const root = el('div', 'pr is-ready'), stage = el('div', '');
   const buttons = d.views.map((v) => button('', v.button, () => open(v)));
