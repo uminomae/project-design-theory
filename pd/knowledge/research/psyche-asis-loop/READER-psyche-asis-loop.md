@@ -169,6 +169,12 @@
 
 <a id="pps-frieren"></a>メロスの一件は、一日の話でした。何十年にもわたる動きも、同じ五つで描けるでしょうか。山田鐘人（原作）・アベツカサ（作画）の漫画『葬送のフリーレン』に当ててみました。アニメの第 1 話と第 2 話を見た人に向けて書いたので、筋の説明はありません。
 
+<aside id="pps-listen-1" class="reader-listening glow-card" aria-labelledby="pps-listen-1-title">
+  <h3 id="pps-listen-1-title" class="reader-listening__title">あわせて聴きたい</h3>
+  <p>長い時間をかけて、動いていく心</p>
+  <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/7FeEiAWqWScpMFnlLSUvX2" title="Spotifyで聴く milet「Anytime Anywhere」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+</aside>
+
 <details><summary>ネタバレあり — アニメの第 1・2 話を見た人へ</summary>
 
 <figure class="glow-card reader-figure" id="pps-frieren-one" data-zoom data-zoom-title="フリーレンの心の状態遷移（年の単位）"><p class="fig-title"><b>フリーレンの心の状態遷移（年の単位）</b> <a class="info-i" href="#pps-two-reading" aria-label="この図の読み方について"></a></p><img class="fig-wide" src="../assets/img/state-core-frieren.svg" alt="左下が現状、右上が目標・成果。丸が状態、まっすぐな矢印が能動、破線の矢印が Falling。旅の終わりからはいつも通り。葬儀で揺れている。ハイターの家へ来る途中から、家での数年は抱えている。ハイターの解釈を受け容れて、囚われがゆるみ、フェルンとの旅でまたいつも通りになる。目標は、空から「人間を知る」へ変わる。" width="1280" height="720" loading="lazy"><img class="fig-narrow" src="../assets/img/state-core-frieren-narrow.svg" alt="左下が現状、右上が目標・成果。丸が状態、まっすぐな矢印が能動、破線の矢印が Falling。旅の終わりからはいつも通り。葬儀で揺れている。ハイターの家へ来る途中から、家での数年は抱えている。ハイターの解釈を受け容れて、囚われがゆるみ、フェルンとの旅でまたいつも通りになる。目標は、空から「人間を知る」へ変わる。" width="430" height="1010" loading="lazy"><figcaption>はじめと終わりは、同じ「いつも通り」です。違うのは、囚われの強さと、支えを活用しているかです。</figcaption></figure>
