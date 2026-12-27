@@ -6,7 +6,7 @@
 <p>On this page Claude, on its own, matches this site's pages to the 16 skills named in the World Economic Forum's <i>Future of Jobs Report 2027</i>, so that you can start from a skill you want to build and find the pages to read.</p>
 <p>Question: Where on this site can you read about the skills that the report says will be needed from now on?</p>
 <p>Answer for now: 12 of the skills have pages devoted to them. Most are about why the ability fails to work, or where it develops; ways of practicing are fewer.</p>
-<p>Outline: The page starts with a table of the 16 skills and the pages to read, and goes on to what the list shows, the report and the measure, and what has not been measured yet.</p>
+<p>Outline: The page starts with a list for finding pages from the 16 skills, and goes on to what is well covered and what is missing, the report and the matching, and what has not been measured yet.</p>
 </div>
 
 The results of measuring this site against other public competency frameworks (Japan's Fundamental Competencies for Working Persons, the OECD's social and emotional skills, and others) are on a separate page, "[The scope of this site, measured by public competency frameworks](competency-frameworks.html)" (in Japanese). It matches pages of this site to the items of 11 competency frameworks issued by governments, international organizations and associations. This page borrows its measure from there.
@@ -17,18 +17,32 @@ The results of measuring this site against other public competency frameworks (J
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>The report gives three rankings: the top ten core skills in 2027, the top ten skills growing by 2032, and the zone of core skills in 2032. Together they make 16 skills. Pages on this site cover 12 of them: Yes 12, Candidate 4, and no Case only or None.</p>
-<p>The four marked Candidate, with only pages on something near them, are customer service and service orientation, cybersecurity and networks, talent management, and business ethics and governance. The pages to read, and what is not here yet, can be looked up skill by skill in the table "[The 16 skills, and the pages that cover them](#wf-table)" below.</p>
+<p>The four marked Candidate, with only pages on something near them, are customer service and service orientation, cybersecurity and networks, talent management, and business ethics and governance. The pages to read, and what is not here yet, can be looked up skill by skill in "[Which pages cover the skill you want to build?](#wf-table)" below.</p>
 </div>
 
 <p class="reader-lead"><span class="reader-lead__label">Note</span>The report gives employers' expectations. It does not measure how easily each person can change jobs, or how well learning materials work. This page, too, measures only whether there is a page that covers each skill (scope).</p>
 
-## The 16 skills, and the pages that cover them
+## Which pages cover the skill you want to build?
 
 <!--OPEN-->
 
-<a id="wf-table"></a>Under each skill's name are the judgment and its position in the report. "Yes" means there is a section whose main topic is how to think about the skill, how to train it, or how to use it; "Candidate" means there are only sections on something near it. Within a Yes skill, pages that only deal with something near it are marked (Candidate), and records of the author using the skill are marked (Case).
+<a id="wf-table"></a>For each of the 16 skills the report lists, these are the pages to read on this site. The mark on the right opens how to read the judgments (Yes, Candidate, Case) and the position in the report. <a class="info-i" href="#wf-table-how" aria-label="How to read the judgments and the position in the report"></a>
 
-For the position, "Core" is the share of employers who consider the skill core in 2027, "Top-10 growth" means the skill is in the top ten skills growing by 2032, and "Core 2032" means it is in the zone of core skills in 2032.
+<details id="wf-table-how" data-peek hidden><summary>How to read the judgments and the position in the report</summary>
+
+The judgment is how far this site's pages cover the skill.
+
+- **Yes**: there is a section whose main topic is how to think about the skill, how to train it, or how to use it.
+- **Candidate**: there is a section on something near it.
+- **Case**: a record of the author using the skill.
+
+The position is where the report places the skill.
+
+- **Core 53% and so on**: the share of employers who consider the skill core in 2027.
+- **Top-10 growth**: in the top ten skills growing by 2032.
+- **Core 2032**: in the zone where both the current core share and the growth are above the median of all skills.
+
+</details>
 
 <div class="tablefit cols-3 ks-stack wf-skills">
 
@@ -55,7 +69,7 @@ For the position, "Core" is the share of employers who consider the skill core i
 
 <details><summary>Judgments, and one sentence of evidence each</summary>
 
-For each skill, one sentence, or part of one, is quoted from the text of the matched section. "Explanation" and "questions and tasks" next to the judgment are the depth of treatment. How they are sorted is in "[The measure](#wf-method)". Quotes from pages that have no English edition are Claude's translations.
+For each skill, one sentence, or part of one, is quoted from the text of the matched section. "Explanation" and "questions and tasks" next to the judgment are the depth of treatment. How they are sorted is in "[How were skills matched to pages?](#wf-method)". Quotes from pages that have no English edition are Claude's translations.
 
 **AI literacy** (Yes · explanation)
 
@@ -163,7 +177,7 @@ For each skill, one sentence, or part of one, is quoted from the text of the mat
 
 </details>
 
-## What the list shows
+## What is well covered, and what is missing?
 
 <!--OPEN-->
 
@@ -195,7 +209,11 @@ The survey asks two things about each of 34 skills. Do you consider the skill co
 - **Top ten skills growing by 2032**: ranked by the share expecting an increase minus the share expecting a decrease. The top four are technical skills, and first is AI literacy (82% of employers expect an increase).
 - **Zone of core skills in 2032**: the zone where both the current core share and the net growth are above the median of all skills (the upper right of Figure 3.13). The size of each dot in the figure is the share of employers, among those who named the skill as core, who said it is hard to hire for.
 
-This page lists the 16 skills that make up the three rankings together. The skills are chosen from the World Economic Forum's Global Skills Taxonomy and divided into five domains: AI, data and digital skills; human-centric skills; skills for making things; skills for the energy and resource transition; and business and management skills. Of these, the report describes "Human-centric skills" as a group of distinctly human capacities, such as collaboration, critical thinking, emotional intelligence, creativity and ethical reasoning.
+This page lists the 16 skills that make up the three rankings together.
+
+The skills are chosen from the World Economic Forum's Global Skills Taxonomy and divided into five domains: AI, data and digital skills; human-centric skills; skills for making things; skills for the energy and resource transition; and business and management skills.
+
+Of these, the report describes "Human-centric skills" as a group of distinctly human capacities, such as collaboration, critical thinking, emotional intelligence, creativity and ethical reasoning.
 
 <details><summary>Sources, and notes on how to read them</summary>
 
@@ -209,7 +227,7 @@ Sources: World Economic Forum (2026) [*Future of Jobs Report 2027*](https://www.
 
 </details>
 
-## The measure
+## How were skills matched to pages?
 
 <!--OPEN-->
 
@@ -222,9 +240,15 @@ Sources: World Economic Forum (2026) [*Future of Jobs Report 2027*](https://www.
 
 The depth of treatment is also sorted into two. **Explanation** means the section only explains. **Questions and tasks** means the section has questions that readers check by using the skill.
 
-The matching is Claude's reading. Because the report gives no definition sentences for the skills, the matching is to the working that the name points to. On 2026-12-27, all 16 skills were searched again across all current public pages (236). Apart from the searcher, a reader that was not given the earlier judgments read the cited sections row by row, and where the two judgments differed, the lower one was taken. Both the searcher and the reader are Claude (in other contexts); this is not an independent check by people. The evidence is wording quoted from the text of the page.
+The matching is Claude's reading. Because the report gives no definition sentences for the skills, the matching is to the working that the name points to. The evidence is wording quoted from the text of the page. Both the searcher and the reader are Claude (in other contexts); this is not an independent check by people.
 
-## What has not been measured yet
+<details><summary>In detail: how the search and the check were done</summary>
+
+On 2026-12-27, all 16 skills were searched again across all current public pages (236). Apart from the searcher, a reader that was not given the earlier judgments read the cited sections row by row, and where the two judgments differed, the lower one was taken.
+
+</details>
+
+## What has not been measured yet?
 
 <!--OPEN-->
 

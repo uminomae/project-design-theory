@@ -38,7 +38,7 @@
     <meta name="pd-page-status" content="beta">
     <meta name="pd-knowledge-type" content="log">
     <meta name="pd-dita-type" content="pdFrameworkMap">
-    <meta name="pd-dita-note" content="読む：WEF の 16 のスキルに、ページを確か・候補の判定つきで当てる。「物差し」「16 のスキルと、当たるページ」を持つ">
+    <meta name="pd-dita-note" content="読む：WEF の 16 のスキルに、ページを確か・候補の判定つきで当てる。「スキルとページを、どう当てたか」「伸ばしたいスキルは、どのページで読めるか」を持つ">
     <title>Skills Required in 2032, and the Readers of This Site | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/wef-2027-skills-en.html">
     <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/wef-2027-skills.html">
@@ -62,6 +62,9 @@
     <link rel="stylesheet" href="../src/style.css">
     <link rel="stylesheet" href="../src/styles/reader.css">
     <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <link rel="stylesheet" href="../src/styles/article-cards.css">
+    <link rel="stylesheet" href="../src/styles/entry-filter.css">
+    <link rel="stylesheet" href="../src/styles/skill-finder.css">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -118,7 +121,7 @@
 <p>On this page Claude, on its own, matches this site's pages to the 16 skills named in the World Economic Forum's <i>Future of Jobs Report 2027</i>, so that you can start from a skill you want to build and find the pages to read.</p>
 <p>Question: Where on this site can you read about the skills that the report says will be needed from now on?</p>
 <p>Answer for now: 12 of the skills have pages devoted to them. Most are about why the ability fails to work, or where it develops; ways of practicing are fewer.</p>
-<p>Outline: The page starts with a table of the 16 skills and the pages to read, and goes on to what the list shows, the report and the measure, and what has not been measured yet.</p>
+<p>Outline: The page starts with a list for finding pages from the 16 skills, and goes on to what is well covered and what is missing, the report and the matching, and what has not been measured yet.</p>
 </div>
 
 <p>The results of measuring this site against other public competency frameworks (Japan's Fundamental Competencies for Working Persons, the OECD's social and emotional skills, and others) are on a separate page, "<a href="competency-frameworks.html">The scope of this site, measured by public competency frameworks</a>" (in Japanese). It matches pages of this site to the items of 11 competency frameworks issued by governments, international organizations and associations. This page borrows its measure from there.</p>
@@ -128,17 +131,32 @@
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>The report gives three rankings: the top ten core skills in 2027, the top ten skills growing by 2032, and the zone of core skills in 2032. Together they make 16 skills. Pages on this site cover 12 of them: Yes 12, Candidate 4, and no Case only or None.</p>
-<p>The four marked Candidate, with only pages on something near them, are customer service and service orientation, cybersecurity and networks, talent management, and business ethics and governance. The pages to read, and what is not here yet, can be looked up skill by skill in the table "[The 16 skills, and the pages that cover them](#wf-table)" below.</p>
+<p>The four marked Candidate, with only pages on something near them, are customer service and service orientation, cybersecurity and networks, talent management, and business ethics and governance. The pages to read, and what is not here yet, can be looked up skill by skill in "[Which pages cover the skill you want to build?](#wf-table)" below.</p>
 </div>
 
 <p class="reader-lead"><span class="reader-lead__label">Note</span>The report gives employers' expectations. It does not measure how easily each person can change jobs, or how well learning materials work. This page, too, measures only whether there is a page that covers each skill (scope).</p>
 
 <div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
-<details class="sec" id="the-16-skills-and-the-pages-that-cover-them" open><summary><h2 class="sec-h2">The 16 skills, and the pages that cover them</h2></summary><div class="secbody">
+<details class="sec" id="which-pages-cover-the-skill-you-want-to-build" open><summary><h2 class="sec-h2">Which pages cover the skill you want to build?</h2></summary><div class="secbody">
 
 
-<p><a id="wf-table"></a>Under each skill's name are the judgment and its position in the report. "Yes" means there is a section whose main topic is how to think about the skill, how to train it, or how to use it; "Candidate" means there are only sections on something near it. Within a Yes skill, pages that only deal with something near it are marked (Candidate), and records of the author using the skill are marked (Case).</p>
-<p>For the position, "Core" is the share of employers who consider the skill core in 2027, "Top-10 growth" means the skill is in the top ten skills growing by 2032, and "Core 2032" means it is in the zone of core skills in 2032.</p>
+<p><a id="wf-table"></a>For each of the 16 skills the report lists, these are the pages to read on this site. The mark on the right opens how to read the judgments (Yes, Candidate, Case) and the position in the report. <a class="info-i" href="#wf-table-how" aria-label="How to read the judgments and the position in the report"></a></p>
+<details id="wf-table-how" data-peek hidden><summary>How to read the judgments and the position in the report</summary>
+
+<p>The judgment is how far this site's pages cover the skill.</p>
+<ul>
+<li><strong>Yes</strong>: there is a section whose main topic is how to think about the skill, how to train it, or how to use it.</li>
+<li><strong>Candidate</strong>: there is a section on something near it.</li>
+<li><strong>Case</strong>: a record of the author using the skill.</li>
+</ul>
+<p>The position is where the report places the skill.</p>
+<ul>
+<li><strong>Core 53% and so on</strong>: the share of employers who consider the skill core in 2027.</li>
+<li><strong>Top-10 growth</strong>: in the top ten skills growing by 2032.</li>
+<li><strong>Core 2032</strong>: in the zone where both the current core share and the growth are above the median of all skills.</li>
+</ul>
+</details>
+
 <div class="tablefit cols-3 ks-stack wf-skills">
 
 <div class="tablewrap"><table>
@@ -236,7 +254,7 @@
 
 <details class="acc"><summary>Judgments, and one sentence of evidence each</summary>
 
-<p>For each skill, one sentence, or part of one, is quoted from the text of the matched section. "Explanation" and "questions and tasks" next to the judgment are the depth of treatment. How they are sorted is in "<a href="#wf-method">The measure</a>". Quotes from pages that have no English edition are Claude's translations.</p>
+<p>For each skill, one sentence, or part of one, is quoted from the text of the matched section. "Explanation" and "questions and tasks" next to the judgment are the depth of treatment. How they are sorted is in "<a href="#wf-method">How were skills matched to pages?</a>". Quotes from pages that have no English edition are Claude's translations.</p>
 <p><strong>AI literacy</strong> (Yes · explanation)</p>
 <ul>
 <li>Yes: <a href="../ai-collab/ai-kabeuchi-en.html#why-does-it-make-mistakes">Using AI sparring for research</a> "Guessing scores higher: under the way models are trained and evaluated, guessing with a plausible answer scores higher than saying "I don't know.""</li>
@@ -343,7 +361,7 @@
 </ul>
 </details>
 
-</div></details><details class="sec" id="what-the-list-shows" open><summary><h2 class="sec-h2">What the list shows</h2></summary><div class="secbody">
+</div></details><details class="sec" id="what-is-well-covered-and-what-is-missing" open><summary><h2 class="sec-h2">What is well covered, and what is missing?</h2></summary><div class="secbody">
 
 
 <p><a id="wf-findings"></a>Lining up the matched pages shows what can be read about well on this site, what there is little of, and what is missing.</p>
@@ -372,7 +390,9 @@
 <li><strong>Top ten skills growing by 2032</strong>: ranked by the share expecting an increase minus the share expecting a decrease. The top four are technical skills, and first is AI literacy (82% of employers expect an increase).</li>
 <li><strong>Zone of core skills in 2032</strong>: the zone where both the current core share and the net growth are above the median of all skills (the upper right of Figure 3.13). The size of each dot in the figure is the share of employers, among those who named the skill as core, who said it is hard to hire for.</li>
 </ul>
-<p>This page lists the 16 skills that make up the three rankings together. The skills are chosen from the World Economic Forum's Global Skills Taxonomy and divided into five domains: AI, data and digital skills; human-centric skills; skills for making things; skills for the energy and resource transition; and business and management skills. Of these, the report describes "Human-centric skills" as a group of distinctly human capacities, such as collaboration, critical thinking, emotional intelligence, creativity and ethical reasoning.</p>
+<p>This page lists the 16 skills that make up the three rankings together.</p>
+<p>The skills are chosen from the World Economic Forum's Global Skills Taxonomy and divided into five domains: AI, data and digital skills; human-centric skills; skills for making things; skills for the energy and resource transition; and business and management skills.</p>
+<p>Of these, the report describes "Human-centric skills" as a group of distinctly human capacities, such as collaboration, critical thinking, emotional intelligence, creativity and ethical reasoning.</p>
 <details class="acc"><summary>Sources, and notes on how to read them</summary>
 
 <ul>
@@ -385,7 +405,7 @@
 <p>Sources: World Economic Forum (2026) <a href="https://www.weforum.org/publications/the-future-of-jobs-report-2027/"><em>Future of Jobs Report 2027</em></a> (December 2026; full text checked against <a href="https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf">the report PDF</a>; scale of the survey p.6, the five domains and the description of "Human-centric skills" Box 3.1, p.34, the 34 skills and the core skills of 2027 p.36, Figure 3.3 p.37, increases and decreases in use p.43, Figure 3.6, the core skills of 2032 p.53, Figure 3.13; <a href="https://www.weforum.org/publications/the-future-of-jobs-report-2027/3-skills-outlook">Chapter 3</a> of the web version)</p>
 </details>
 
-</div></details><details class="sec" id="the-measure" open><summary><h2 class="sec-h2">The measure</h2></summary><div class="secbody">
+</div></details><details class="sec" id="how-were-skills-matched-to-pages" open><summary><h2 class="sec-h2">How were skills matched to pages?</h2></summary><div class="secbody">
 
 
 <p><a id="wf-method"></a>The measure is borrowed from "<a href="competency-frameworks.html#cf-method">The scope of this site, measured by public competency frameworks</a>" (in Japanese), with a category for cases added. For each skill, whether there is a page that covers it is sorted into four.</p>
@@ -396,8 +416,13 @@
 <li><strong>None</strong>: there is no section whose main topic is how to think about, train or use the skill. Cases where the word only appears in one sentence are also put here. None of the 16 skills has this judgment now.</li>
 </ul>
 <p>The depth of treatment is also sorted into two. <strong>Explanation</strong> means the section only explains. <strong>Questions and tasks</strong> means the section has questions that readers check by using the skill.</p>
-<p>The matching is Claude's reading. Because the report gives no definition sentences for the skills, the matching is to the working that the name points to. On 2026-12-27, all 16 skills were searched again across all current public pages (236). Apart from the searcher, a reader that was not given the earlier judgments read the cited sections row by row, and where the two judgments differed, the lower one was taken. Both the searcher and the reader are Claude (in other contexts); this is not an independent check by people. The evidence is wording quoted from the text of the page.</p>
-</div></details><details class="sec" id="what-has-not-been-measured-yet" open><summary><h2 class="sec-h2">What has not been measured yet</h2></summary><div class="secbody">
+<p>The matching is Claude's reading. Because the report gives no definition sentences for the skills, the matching is to the working that the name points to. The evidence is wording quoted from the text of the page. Both the searcher and the reader are Claude (in other contexts); this is not an independent check by people.</p>
+<details class="acc"><summary>In detail: how the search and the check were done</summary>
+
+<p>On 2026-12-27, all 16 skills were searched again across all current public pages (236). Apart from the searcher, a reader that was not given the earlier judgments read the cited sections row by row, and where the two judgments differed, the lower one was taken.</p>
+</details>
+
+</div></details><details class="sec" id="what-has-not-been-measured-yet" open><summary><h2 class="sec-h2">What has not been measured yet?</h2></summary><div class="secbody">
 
 
 <p><a id="wf-next"></a>This page measured only whether there is a page that covers each skill (scope). The following two have not been measured yet.</p>
@@ -418,7 +443,9 @@
         </div>
     </div>
     <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/skill-finder.js" defer></script>
     <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
     <script type="module" src="../src/reader-menu.js"></script>
 </body>
 </html>

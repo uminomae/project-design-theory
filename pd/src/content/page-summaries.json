@@ -4230,7 +4230,7 @@
     },
     {
      "label": "今の答え",
-     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 321 枚のうち 316 枚）。そのページだけの部品を持つのは 36 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
+     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 319 枚のうち 314 枚）。そのページだけの部品を持つのは 38 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
     }
    ]
   },
@@ -4930,7 +4930,7 @@
     },
     {
      "label": "今の答え",
-     "text": "報告の三つの並び（2027 年の中核の上位十・2032 年までに伸びる上位十・2032 年の中核の区画）を合わせた 16 のスキルのうち、扱うページがあるのは 12 です。確か 12・候補 4 で、事例だけと当たらないは、ありませんでした。 近くを扱うページだけの「候補」は、顧客サービスと奉仕の志向・サイバーセキュリティとネットワーク・人材管理・ビジネスの倫理とガバナンスの四つです。読むページと、まだ無いものは、下の「[16 のスキルと、当たるページ](#wf-table)」の表で、スキルごとに引けます。"
+     "text": "報告の三つの並び（2027 年の中核の上位十・2032 年までに伸びる上位十・2032 年の中核の区画）を合わせた 16 のスキルのうち、扱うページがあるのは 12 です。確か 12・候補 4 で、事例だけと当たらないは、ありませんでした。 近くを扱うページだけの「候補」は、顧客サービスと奉仕の志向・サイバーセキュリティとネットワーク・人材管理・ビジネスの倫理とガバナンスの四つです。読むページと、まだ無いものは、下の「[伸ばしたいスキルは、どのページで読めるか](#wf-table)」で、スキルごとに引けます。"
     },
     {
      "label": "注意",
@@ -4946,7 +4946,7 @@
      },
      {
       "label": "Current answer",
-      "text": "The report gives three rankings: the top ten core skills in 2027, the top ten skills growing by 2032, and the zone of core skills in 2032. Together they make 16 skills. Pages on this site cover 12 of them: Yes 12, Candidate 4, and no Case only or None. The four marked Candidate, with only pages on something near them, are customer service and service orientation, cybersecurity and networks, talent management, and business ethics and governance. The pages to read, and what is not here yet, can be looked up skill by skill in the table \"[The 16 skills, and the pages that cover them](#wf-table)\" below."
+      "text": "The report gives three rankings: the top ten core skills in 2027, the top ten skills growing by 2032, and the zone of core skills in 2032. Together they make 16 skills. Pages on this site cover 12 of them: Yes 12, Candidate 4, and no Case only or None. The four marked Candidate, with only pages on something near them, are customer service and service orientation, cybersecurity and networks, talent management, and business ethics and governance. The pages to read, and what is not here yet, can be looked up skill by skill in \"[Which pages cover the skill you want to build?](#wf-table)\" below."
      },
      {
       "label": "Note",

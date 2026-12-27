@@ -1,0 +1,39 @@
+/* skill-finder.css — スキルから読むページを引く表（reader/wef-2027-skills.html・-en.html）の、カード（2026-12-27）。
+   絞り込みの操作は article-cards.css の .ac-*、札は entry-filter.css の .ef-tag を使う。動きは pd/src/skill-finder.js。色と字は tokens.css の変数だけ（DESIGN-RULES §0a）。 */
+body.reader-flow .sf-controls { scroll-margin-top: 6rem; }
+body.reader-flow .sf-skill-pick { display: none; }
+body.reader-flow .sf-skill-pick select { max-width: 100%; }
+@media (max-width: 600px) {
+    body.reader-flow .sf-skill-chips { display: none; }
+    body.reader-flow .sf-skill-pick { display: flex; }
+    body.reader-flow .sf-skill-pick select { flex: 1 1 12em; min-width: 0; }
+}
+body.reader-flow .wf-skills[hidden],
+body.reader-flow .wf-skills tr[hidden],
+body.reader-flow .sf-about[hidden],
+body.reader-flow .reader-article ul.sf-cards[hidden] { display: none; }
+body.reader-flow .reader-article ul.sf-cards > li.sf-card {
+    padding: 0.9rem 1rem 1rem;
+    background: var(--glass-bg-strong);
+    border: 1px solid var(--glass-border-soft);
+    border-radius: 10px;
+    box-shadow: var(--glass-shadow);
+}
+body.reader-flow .reader-article .sf-card p { margin: 0; }
+body.reader-flow .reader-article .sf-card .sf-tags { margin: 0 0 0.5rem; }
+body.reader-flow .sf-card .ef-tag { text-align: left; }
+body.reader-flow .reader-article .sf-card .sf-desc {
+    margin-top: 0.4rem;
+    font-size: 0.95rem;
+    line-height: 1.75;
+}
+body.reader-flow .sf-note { font-size: 0.8rem; color: var(--mid); }
+body.reader-flow .sf-about {
+    margin: 0 0 1rem;
+    padding: 0.2rem 1rem;
+    border-left: 3px solid var(--gold);
+}
+body.reader-flow .reader-article .sf-about p { margin: 0.2rem 0; line-height: 1.75; }
+body.reader-flow .sf-about__name { font-weight: 500; }
+body.reader-flow .sf-about__place { font-size: 0.85rem; color: var(--mid); }
+body.reader-flow .sf-more { display: block; margin: 0 0 1.5rem; }
