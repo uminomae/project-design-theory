@@ -2737,7 +2737,7 @@
     {
       "id": "ai-ojt-falling",
       "page": "ai-ojt",
-      "anchor": "7 章の、いちばん上に置いているものの段の後",
+      "anchor": "7 章の、起点に置いて試しているものの段の後",
       "purpose": "能力の土壌を探して、Falling に近いものを取り出している途中の姿を見せる",
       "prompt": null,
       "inputs": [

@@ -6,7 +6,7 @@
 - 操作：「1　それが何かを分かる」「2　コントラストを強める」「3　指し示す」「4　つなぐ」「5　名付ける」「6　くり返す」「7　持ち上げる」
 - クラスを形にするページ：このページ（概念ページは無い）
 - 操作の並び：章の並び。行う順番ではない
-- 行う人：「pjdhiro」。向ける相手：「重力への好奇心」・「駆動源という視点」・「一続きのもの」・「関係のある丸どうし」・「線の一本ずつ」・「似た名前の線」・「探しているものに近い丸」
+- 行う人：「pjdhiro」。向ける相手：「重力への好奇心」・「駆動源という視点」・「一続きのもの」・「関係のある丸どうし」・「線の一本ずつ」・「似た名前の線」・「土壌のような基礎の概念」
 - 読み取り元：operations の印と、章・表
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -59,9 +59,9 @@
 <rect class="uml-link__hit" x="607" y="481" width="626" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="616" y="508" font-size="18" fill="#0f172a">6　くり返す(似た名前の線)</text>
 </a>
-<a class="uml-link" href="#7-持ち上げる--いま能力の土壌を探している" aria-label="「7　持ち上げる」の章へ"><title>「7　持ち上げる」の章へ</title>
+<a class="uml-link" href="#7-持ち上げる--いま土壌から順が見えるかを試している" aria-label="「7　持ち上げる」の章へ"><title>「7　持ち上げる」の章へ</title>
 <rect class="uml-link__hit" x="607" y="528" width="626" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="616" y="555" font-size="18" fill="#0f172a">7　持ち上げる(探しているものに近い丸)</text>
+<text class="uml-link__name" x="616" y="555" font-size="18" fill="#0f172a">7　持ち上げる(土壌のような基礎の概念)</text>
 </a>
 <g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="920.0" cy="24" r="11"/><path d="M920.0,35 V64 M900.0,46 H940.0 M920.0,64 L905.0,86 M920.0,64 L935.0,86"/></g>
 <text x="920.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">pjdhiro</text>

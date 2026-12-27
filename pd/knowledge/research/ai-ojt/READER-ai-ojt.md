@@ -23,7 +23,7 @@
 
 <p class="reader-lead"><span class="reader-lead__label">注意</span>一つのサイトの一事例です。pjdhiro の名前を添えた引用の枠が本人の言葉で、地の文は Claude が書いています。章の順は手順の順で、実際の作業は行ったり来たりしながら進みました。出来事を手順に当てたのは、Claude の読みです。</p>
 
-初めからあったのは、入口のあるサイトの姿と、構造と決まりを与えて管理する構想でした。12 月の終わりに七週間をふり返り、直感的にしていたことを流れの図に描いたのが、<strong>メタデザインフロー</strong>です。章は、その順に並べます。1・2 章で Love駆動開発という一つの概念を切り取り、3 章から、その中身を分解して書いていきます。最後の「持ち上げる」は、いまもしているところです。
+初めからあったのは、入口のあるサイトの姿と、構造と決まりを与えて管理する構想でした。12 月の終わりに七週間をふり返り、直感的にしていたことを流れの図に描いたのが、<strong>メタデザインフロー</strong>です。章は、その順に並べます。1・2 章で Love駆動開発という一つの概念を切り取り、3 章から、その中身を分解して書いていきます。最後の「持ち上げる」は、いま試行錯誤しているところです。
 
 <details><summary>この記事で使う、七つの言葉</summary>
 
@@ -210,22 +210,24 @@ Claude は一晩で 37 枚に図を付けました。形は整っていました
 
 くり返しは、線を増やすだけでなく、減らしもします。そうして、線の集まる丸も見えてきます。
 
-## 7　持ち上げる — いま、能力の土壌を探している
+## 7　持ち上げる — いま、土壌から順が見えるかを試している
 
 <!--OPEN-->
 <a id="oj-lift"></a>
 
-<!--UML:on 探しているものに近い丸-->
+<!--UML:on 土壌のような基礎の概念-->
 
 <div class="reader-lead glow-card"><span class="reader-lead__label">手順 7</span>
 <p>線が集まる丸を手がかりに、しっくりくるものを上に置き、残りをその下につなぎます。上に並んだ言葉が、入口になります。</p>
 </div>
 
-この手順は、いま進めているところです。
+この手順は、いま試行錯誤しているところです。
 
-はじめに切り取ったのは、Love駆動開発でした。分解して、つないでみると、線がいちばん多く集まったのも、そこです（12 月 24 日の時点）。けれども、何を上に置くかは、線の数だけでは決まりません。
+まず、Love駆動開発から出た線が、ほかの概念へつながりました。
 
-いま探しているのは、能力のうち、ほかの能力を下で支える<strong>土壌のようなもの</strong>です。つないだ概念を見渡して、それに近いものを上へ持ってきます。12 月 27 日の時点でいちばん上に置いているのは、<strong>Falling</strong>（引かれて、なってしまうこと）に近いものです。
+次に試しているのは、基礎になる概念のほうから、順が見えるかどうかです。能力のうち、ほかの能力を下で支える<strong>土壌のようなもの</strong>から並べると、つながりの順が見えるでしょうか。見えないなら、どうすればいいでしょうか。
+
+次の図は、その試しの一つです。土壌に近いものとして、<strong>Falling</strong>（引かれて、なってしまうこと）に近いものを、起点に置いています。
 
 <details id="oj-map-howto" data-peek hidden><summary>UML全体図の読み方</summary>
 
@@ -238,11 +240,11 @@ Claude は一晩で 37 枚に図を付けました。形は整っていました
 
 <!--FIGURE:ai-ojt-falling-->
 
-しっくりくるかを pjdhiro が見ながら、置くものを替えています。
+しっくりくるかを pjdhiro が見ながら、起点と並べ方を替えています。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/falling.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Falling とは</span><span class="reader-linkcard__sub">いま、いちばん上に置いているものの手がかり。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/falling.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Falling とは</span><span class="reader-linkcard__sub">いま、起点に置いて試しているものの手がかり。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/falling.html</span></span>
 </a>
 </div>
 
@@ -303,7 +305,7 @@ Claude は一晩で 37 枚に図を付けました。形は整っていました
 ひと続きの作業が終わると、Claude は経験をそのままは持ち越しません。次の Claude に渡るのは、ページ・図・決まり・検査に残した分です。教える前と後を比べた数は無いので、いま見える範囲で並べます。
 
 <div class="tablefit ks-stack">
-<table><thead><tr><th>すること</th><th>伝わった形</th><th>途中の判断</th></tr></thead><tbody><tr><td><strong>概念定義</strong><br>それは何か</td><td>ページの章立て。同じ構造のページが増えていった</td><td>一続きのものの、どこを一つと見て切り取るか</td></tr><tr><td><strong>関係記述</strong><br>どう関わるか</td><td>箱と線の書き方</td><td>どれとどれを結ぶか。どの線が、同じことを言っているか</td></tr><tr><td><strong>持ち上げる</strong><br>何を上に置くか</td><td>目次やカードの並べ方</td><td>線の数では決まらないとき、どれがしっくりくるか</td></tr></tbody></table>
+<table><thead><tr><th>すること</th><th>伝わった形</th><th>途中の判断</th></tr></thead><tbody><tr><td><strong>概念定義</strong><br>それは何か</td><td>ページの章立て。同じ構造のページが増えていった</td><td>一続きのものの、どこを一つと見て切り取るか</td></tr><tr><td><strong>関係記述</strong><br>どう関わるか</td><td>箱と線の書き方</td><td>どれとどれを結ぶか。どの線が、同じことを言っているか</td></tr><tr><td><strong>持ち上げる</strong><br>何を上に置くか</td><td>目次やカードの並べ方</td><td>どこから並べると、順が見えるか。どれがしっくりくるか</td></tr></tbody></table>
 </div>
 
 教えた側の pjdhiro には、Love駆動開発から分かれて、つながった概念のページと、作り方の事例が残りました。次の一手は、人や AI に<strong>デザインさせる方法</strong>と、ほかのデザインパターンです。
@@ -331,7 +333,7 @@ Claude は一晩で 37 枚に図を付けました。形は整っていました
 <a id="oj-try"></a>
 
 <div class="tablefit ks-stack">
-<table><thead><tr><th>手順</th><th>自分の知識に聞くこと</th></tr></thead><tbody><tr><td>1 分かる</td><td>役に立つかを決めずに、長く持っている問いは何か</td></tr><tr><td>2 コントラスト</td><td>何の視点を決めると、要る言葉が浮き出るか</td></tr><tr><td>3 指し示す</td><td>どの丸にも、同じように書いていることは何か</td></tr><tr><td>4 つなぐ</td><td>形だけ整って、つながっていない線は、どれか</td></tr><tr><td>5 名付ける</td><td>丸・線・丸を続けて読むと、文になるか</td></tr><tr><td>6 くり返す</td><td>似た言葉の線は、同じことを言っていないか</td></tr><tr><td>7 持ち上げる</td><td>何を探しているか。それに近いものは、どれか</td></tr></tbody></table>
+<table><thead><tr><th>手順</th><th>自分の知識に聞くこと</th></tr></thead><tbody><tr><td>1 分かる</td><td>役に立つかを決めずに、長く持っている問いは何か</td></tr><tr><td>2 コントラスト</td><td>何の視点を決めると、要る言葉が浮き出るか</td></tr><tr><td>3 指し示す</td><td>どの丸にも、同じように書いていることは何か</td></tr><tr><td>4 つなぐ</td><td>形だけ整って、つながっていない線は、どれか</td></tr><tr><td>5 名付ける</td><td>丸・線・丸を続けて読むと、文になるか</td></tr><tr><td>6 くり返す</td><td>似た言葉の線は、同じことを言っていないか</td></tr><tr><td>7 持ち上げる</td><td>基礎になる言葉から並べると、順が見えるか</td></tr></tbody></table>
 </div>
 
 ## この使い方が働く条件
