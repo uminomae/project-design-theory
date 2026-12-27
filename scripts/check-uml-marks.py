@@ -52,7 +52,8 @@
 17. UML全体図の、クラスと関連の線（2026-12-26）：データ（pd/src/content/page-relations.json）が今の関連の印と合い、手で直されていないか。
 18. UML全体図（2026-12-27）：手で直す並べ方の JSON（pd/src/content/uml-overview.json）のクラスの名が合い、二度出ていないか。
    ページ（reader/uml-overview.html）の静的な一覧が、同じ JSON から作ったものか。引用が本文に無いときは、知らせるだけ。
-19. HOME の章「言葉から探す」の文（2026-12-27）：データ（pd/src/content/home-words.json）が今のページと合い、文の無い言葉が無いか。
+19. HOME の章「言葉から探す」の文（2026-12-27）：データ（pd/src/content/home-words.json）が今のページと合い、文の無い言葉と、
+   ひらがなの読み（pd/src/content/word-readings.json）の無い言葉が無いか。
 
 見るのは uml_pages.files() の原稿（pd/knowledge/ の下の READER-*.md は、まだ add していない新しいものも）。
 """
