@@ -23,7 +23,7 @@ Falling の説明は、次の文から取り、言い換えない。
 
 ## 置いているもの
 
-- 概念ページの部品（`pd/knowledge/research/concept-pages/concept-page-format.json`）の順に章を並べ、部品の見出しの直後に `<!--CP:…-->` を置いた。研究の語でないので、「これまでどう言われてきたか」は「該当無し」。五段階で見る章は、当てはめを保留にした。
+- 概念ページの部品（`pd/knowledge/research/concept-pages/concept-page-format.json`）の順に章を並べ、部品の見出しの直後に `<!--CP:…-->` を置いた。研究の語でないので、「これまでどう言われてきたか」には研究を挙げず、「落ちる」と言うふだんの言い方を国語辞典から並べる（2026-12-26）。選ぶのは、本人がいつの間にかそうなることを言うもの。五段階で見る章は、当てはめを保留にした。
 - 段階の受け取られ方の表は `mind-state-words.json` の `falling`（`<!--WORD-TABLE:falling-->`）。
 - 図を入れる所は `<!--FIGURE:falling-faces-->`（頼む文は `concept-figures.json`。status は none）。
 - 一旦の定義のあとに、それを図で示した「能動・受動と Falling を、自他と認知の円に置く（試し）」（`self-stage-circle.html`）のカードを残し、終わりの「関連」に Love駆動開発のカードを置く。概論・HOME へはこのページから張らず、向こうからこのページへ張る（`stance.md` 1-4）。

@@ -46,6 +46,9 @@ export function shape(kind, x, y, r) {
 }
 
 /* ---------- 三次元 ---------- */
+/* 何もしなくても、カメラがゆっくり回り、わずかに上下する。さわっているあいだと、点を指しているあいだは止まり、離すと静かに動き出す。
+   画面の外と、隠れているときは描かない。動きを減らす設定（prefers-reduced-motion）では、始めは止めておく */
+const ROUND = 110000, SWAY = 0.16, SWAY_TIME = 38000, REST = 1200, FADE = 450; // 一周・上下の幅・上下の周期・さわったあとの間・名の出入り（ミリ秒）
 export function drawBall(d, pick, say) {
   const canvas = el('canvas', 'pr-ball');
   canvas.tabIndex = 0;
@@ -56,7 +59,7 @@ export function drawBall(d, pick, say) {
   const TOP = d.ball.shells.at(-1);
   const at = Object.fromEntries(d.nodes.filter((n) => n.ball).map((n) => [n.name, n]));
   const lines = d.links.filter((l) => at[l.a] && at[l.b]);
-  let yaw = 0, tilt = 0, zoom = 1, chosen = '', near = new Set(), W = 0, H = 0, scale = 1, queued = 0, fly = 0, seen = [], color = null, mouse = null, over = '';
+  let yaw = 0, tilt = 0, zoom = 1, chosen = '', near = new Set(), W = 0, H = 0, scale = 1, queued = 0, fly = 0, seen = [], dirty = true, pace = 0, clock = 0, last = 0, rest = 0, pointed = 0, shownNow = false, turning = !matchMedia('(prefers-reduced-motion: reduce)').matches, color = null, mouse = null, over = '';
   const limit = (v, a) => Math.max(-a, Math.min(a, v));
 
   function colors() {
@@ -86,8 +89,9 @@ export function drawBall(d, pick, say) {
     over = k;
     return changed;
   }
-  function draw() {
-    queued = 0;
+  let kept = {}; /* 出ている名：濃さと、置いた側。回っても名がちらつかないように、前と同じ所を先に使う */
+  function draw(dt = 1e4) {
+    dirty = false;
     const dpr = devicePixelRatio || 1;
     W = canvas.clientWidth;
     H = canvas.clientHeight;
@@ -134,23 +138,29 @@ export function drawBall(d, pick, say) {
     });
     /* 名：手前から順に置き、もう置いた名に当たるものは出さない。選んだものと、まんなかを先に置く */
     const size = W < 600 ? 12 : 13, font = (k) => `${k === chosen || k === d.center ? '700 ' : ''}${size}px "Noto Sans JP","Hiragino Sans",Meiryo,sans-serif`;
-    const put = [];
-    names.filter(lit).sort((p, q) => (q === chosen) - (p === chosen) || (q === d.center) - (p === d.center) || pos[q].depth - pos[p].depth).forEach((k) => {
+    const put = [], near3 = (k) => pos[k].depth + (kept[k]?.on ? 260 : 0);
+    names.filter(lit).sort((p, q) => (q === chosen) - (p === chosen) || (q === d.center) - (p === d.center) || near3(q) - near3(p)).forEach((k) => {
       const p = pos[k];
       if (p.x < 0 || p.x > W || p.y < 0 || p.y > H) return;
       cx.font = font(k);
       const w = cx.measureText(k).width, h = size + 2;
       const free = [[p.x + 8, p.y - h / 2], [p.x - w - 8, p.y - h / 2], [p.x - w / 2, p.y + 8], [p.x - w / 2, p.y - h - 8]]
-        .map(([x, y]) => [Math.max(4, Math.min(W - w - 4, x)), y])
+        .map(([x, y], side) => [Math.max(4, Math.min(W - w - 4, x)), y, side])
+        .sort((a, b) => (b[2] === kept[k]?.side) - (a[2] === kept[k]?.side))
         .find(([x, y]) => !(x < p.x + 5 && p.x - 5 < x + w && y < p.y + 5 && p.y - 5 < y + h)
           && !put.some((c) => x < c.x + c.w + 2 && c.x < x + w + 2 && y < c.y + h && c.y < y + h));
       if (!free) return;
-      put.push({ k, x: free[0], y: free[1], w, depth: p.depth });
+      put.push({ k, x: free[0], y: free[1], w, depth: p.depth, side: free[2] });
       seen.push([k, free[0], free[1], w, h, p.depth + 3000]);
     });
-    put.sort((p, q) => p.depth - q.depth).forEach(({ k, x, y, depth }) => {
+    const next = {};
+    put.forEach((c) => { next[c.k] = { on: true, side: c.side, dx: c.x - pos[c.k].x, dy: c.y - pos[c.k].y, a: Math.min(1, (kept[c.k]?.a || 0) + dt / FADE) }; });
+    Object.entries(kept).forEach(([k, c]) => { if (!next[k] && lit(k) && c.a > dt / FADE) next[k] = { ...c, on: false, a: c.a - dt / FADE }; });
+    kept = next;
+    const words = Object.entries(kept).map(([k, c]) => ({ k, x: pos[k].x + c.dx, y: pos[k].y + c.dy, depth: pos[k].depth, a: c.a }));
+    words.sort((p, q) => p.depth - q.depth).forEach(({ k, x, y, depth, a }) => {
       cx.font = font(k);
-      cx.globalAlpha = chosen ? 1 : 0.55 + 0.45 * fade(depth);
+      cx.globalAlpha = a * (chosen ? 1 : 0.55 + 0.45 * fade(depth));
       cx.lineWidth = 3;
       cx.lineJoin = 'round';
       cx.strokeStyle = color.bg;
@@ -169,11 +179,32 @@ export function drawBall(d, pick, say) {
     }
     const hidden = names.filter(lit).length - put.length;
     say(chosen && !at[chosen] ? `「${chosen}」は、まんなかから届かないので、三次元にはありません。`
-      : `出ている名 ${put.length}${hidden ? `・出ていない名 ${hidden}（回すか、大きくすると出ます）` : ''}`);
+      : turning ? 'ゆっくり回っています。指かマウスでも回せます。' : `出ている名 ${put.length}${hidden ? `・出ていない名 ${hidden}（回すか、大きくすると出ます）` : ''}`);
   }
-  const redraw = () => { if (!queued) queued = requestAnimationFrame(draw); };
+  function frame(now) {
+    queued = 0;
+    if (!canvas.isConnected || !canvas.clientWidth) { last = 0; return; }
+    const dt = last ? Math.min(60, now - last) : 16;
+    last = now;
+    const go = turning && shownNow && !fly && !fingers.size && now > rest && !(over && now - pointed < 2500);
+    pace += ((go ? 1 : 0) - pace) * Math.min(1, dt / 700);
+    if (pace > 0.002) {
+      yaw -= 2 * Math.PI * dt * pace / ROUND;
+      tilt = limit(tilt + SWAY * 2 * Math.PI / SWAY_TIME * Math.cos(2 * Math.PI * clock / SWAY_TIME) * dt * pace, 1.55);
+      clock += dt * pace;
+      dirty = true;
+    }
+    if (!fly && (dirty || Object.values(kept).some((c) => (c.on ? c.a < 1 : c.a > 0)))) draw(dt);
+    if (shownNow && (turning || pace > 0.002 || Object.values(kept).some((c) => (c.on ? c.a < 1 : true)))) queued = requestAnimationFrame(frame);
+    else last = 0;
+  }
+  const wake = () => { if (!queued) queued = requestAnimationFrame(frame); };
+  const redraw = () => { dirty = true; wake(); };
+  const touched = () => { rest = performance.now() + REST; };
   function face(k) {
     cancelAnimationFrame(fly);
+    fly = 0;
+    touched();
     const p = at[k] && at[k].ball;
     if (!p || k === d.center) { redraw(); return; }
     const y0 = yaw, t0 = tilt, a = Math.atan2(p[0], p[2]), t1 = Math.asin(p[1] / Math.hypot(...p)) * 0.7;
@@ -184,7 +215,8 @@ export function drawBall(d, pick, say) {
       yaw = y0 + da * e;
       tilt = t0 + (t1 - t0) * e;
       draw();
-      if (u < 1) fly = requestAnimationFrame(tick);
+      fly = u < 1 ? requestAnimationFrame(tick) : 0;
+      if (!fly) { touched(); redraw(); }
     };
     tick(start);
   }
@@ -193,6 +225,7 @@ export function drawBall(d, pick, say) {
   let moved = 0, span = 0;
   canvas.addEventListener('pointerdown', (e) => {
     cancelAnimationFrame(fly);
+    fly = pace = 0;
     canvas.setPointerCapture(e.pointerId);
     fingers.set(e.pointerId, [e.offsetX, e.offsetY]);
     if (fingers.size === 1) moved = 0;
@@ -202,6 +235,7 @@ export function drawBall(d, pick, say) {
     const o = fingers.get(e.pointerId);
     if (!o) {
       mouse = e.pointerType === 'touch' ? null : [e.offsetX, e.offsetY];
+      pointed = performance.now();
       if (hover()) redraw();
       return;
     }
@@ -223,6 +257,8 @@ export function drawBall(d, pick, say) {
   const lift = (e) => {
     const one = fingers.size === 1;
     fingers.delete(e.pointerId);
+    touched();
+    wake();
     span = 0;
     if (!one || moved > 6 || e.type !== 'pointerup') return;
     pick(hitAt(e.offsetX, e.offsetY));
@@ -236,6 +272,7 @@ export function drawBall(d, pick, say) {
     setZoom(zoom * Math.exp(-e.deltaY * 0.004));
   }, { passive: false });
   canvas.addEventListener('keydown', (e) => {
+    touched();
     const m = { ArrowLeft: [0.15, 0], ArrowRight: [-0.15, 0], ArrowUp: [0, 0.15], ArrowDown: [0, -0.15] }[e.key];
     if (m) {
       e.preventDefault();
@@ -246,10 +283,12 @@ export function drawBall(d, pick, say) {
     else if (e.key === '-') setZoom(zoom / 1.25);
   });
   new ResizeObserver(redraw).observe(canvas);
+  new IntersectionObserver(([e]) => { shownNow = e.isIntersecting; if (shownNow) redraw(); }).observe(canvas);
   return {
     canvas,
     select(name, hits) { chosen = name; near = hits; if (canvas.clientWidth) face(name); else redraw(); },
     zoom: (k) => setZoom(zoom * k),
-    home() { cancelAnimationFrame(fly); yaw = tilt = 0; zoom = 1; redraw(); },
+    turn(on) { turning = on; redraw(); },
+    home() { cancelAnimationFrame(fly); fly = clock = 0; touched(); yaw = tilt = 0; zoom = 1; redraw(); },
   };
 }

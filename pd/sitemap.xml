@@ -205,7 +205,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/psyche-asis.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -650,7 +650,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/glossary.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1119,6 +1119,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.5</priority>
@@ -1316,6 +1321,11 @@
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/stages-screener.html</loc>
     <lastmod>2026-12-23</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/state-loop.html</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1635,12 +1645,12 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/llms.txt</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/llms-full.txt</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>

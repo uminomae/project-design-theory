@@ -511,6 +511,152 @@
       "zoom_title": "UMLのクラス図"
     },
     {
+      "id": "state-loop-definition",
+      "page": "state-loop",
+      "anchor": "READER-state-loop.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "心の状態遷移が何かを、一枚で見せる（今の答えと一旦の定義に合わせる）",
+      "prompt": null,
+      "inputs": [
+        "READER-state-loop.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-state-loop-definition.svg",
+      "alt": "中央に「心の状態遷移」のクラスがあります。性質は、「状態」（回る・揺れる・守る・抱える・変わる）、「分かれ道」（揺れたあと、抱えるか、守るか）、「場」（ほかの人の輪と、時間・お金・体・情報）、「遅い層」（何が脅威に見え、どう守るか）です。つながりの線が、「共感」（移った揺れを、抱えるか、行動で流すか）、「抱持」（揺れたまま、問いとして持つ）、「心理的防衛機制」（守っている状態で、起きていること）へ伸びます。区別の線が、「創造の5段階」（数が同じだけで、別の切り方）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「人の状態を言い当てる表と読まない」「守りを悪い状態と読まない」。",
+      "caption": "心の状態遷移を、一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-27",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "心の状態遷移のクラス図"
+    },
+    {
+      "id": "state-loop-five",
+      "page": "state-loop",
+      "anchor": "章「心の状態遷移を、一旦どう定義するか」の五つの状態の表の後",
+      "purpose": "揺れたあとが分かれ道で、支えがあれば抱え、足りなければ守りに向かうこと",
+      "prompt": "揺れたあとが分かれ道で、支えがあれば抱え、足りなければ守りに向かうこと。形・字・色は pd/scripts/build-state-loop-svg.py が持つ。良し悪しを感じさせる色分けをしない。",
+      "inputs": [
+        "READER-state-loop.md",
+        "class-model/state_whole.json"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-state-loop-five.svg",
+      "alt": "五つの状態の図。「回っている」から、ずれが届くと「揺れている」へ。支えがあると「抱えている」へ、支えが足りないと「守っている」へ向かう。「守っている」は、ほどけると「揺れている」へ戻る。「抱えている」は、圧が強いと「守っている」へ、少しずつ落ちると「変わっている」へ。「変わっている」は、ふつうになって「回っている」へ戻る。",
+      "caption": "五つの状態と、その間の道",
+      "reading": null,
+      "made_with": "pd/scripts/build-state-loop-svg.py",
+      "updated": "2026-12-27",
+      "stale_when": "五つの状態か、その間の道を直したとき",
+      "inline": true,
+      "zoom_title": "五つの状態と、その間の道"
+    },
+    {
+      "id": "state-loop-melos",
+      "page": "state-loop",
+      "anchor": "章「心の状態遷移を、一旦どう定義するか」の「メロスで、図をたどる」",
+      "purpose": "メロスが、守りから水と待つ友をきっかけに戻り、走る理由が変わったこと",
+      "prompt": "メロスが、守りから水と待つ友をきっかけに戻り、走る理由が変わったこと。形・字・色は pd/scripts/build-state-loop-svg.py が持つ。",
+      "inputs": [
+        "READER-state-loop.md",
+        "太宰治「走れメロス」（青空文庫）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-state-loop-melos.svg",
+      "alt": "『走れメロス』のメロスが通った道の図。①回っている所から、橋が流され山賊に遭って揺れている所へ。②力尽きて、守っている所へ。③水を一口飲んで、揺れている所へ戻る。④待つ友を思って、抱えている所へ。⑤信じられているから走る、と理由が変わり、変わっている所へ。",
+      "caption": "メロスが通った道",
+      "reading": null,
+      "made_with": "pd/scripts/build-state-loop-svg.py",
+      "updated": "2026-12-27",
+      "stale_when": "五つの状態か、その間の道を直したとき",
+      "inline": true,
+      "zoom_title": "メロスが通った道"
+    },
+    {
+      "id": "state-loop-whole",
+      "page": "state-loop",
+      "anchor": "同じ章の「詳しく — ほかにも道がある」の畳み",
+      "purpose": "五つの状態の輪が、場と遅い層に包まれていること",
+      "prompt": "五つの状態の輪が、場と遅い層に包まれていること。形・字・色は pd/scripts/build-state-loop-svg.py が持つ。良し悪しを感じさせる色分けをしない。",
+      "inputs": [
+        "READER-state-loop.md",
+        "class-model/state_whole.json"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-state-loop-whole.svg",
+      "alt": "全体の図。五つの状態の間に十五の道がある。小さな図の六つの道に加えて、引かれて自分から揺れに行く道、笑ってほどける道、気づくともう落ちている道、気づかないまま守る道などがある。まわりを、人・関係・環境・仕事からなる場が囲み、下に、育ち・守っている穴・残してきたもの・耐性からなる遅い層がある。",
+      "caption": "場と遅い層に包まれた、全体の図",
+      "reading": null,
+      "made_with": "pd/scripts/build-state-loop-svg.py",
+      "updated": "2026-12-27",
+      "stale_when": "五つの状態か、その間の道を直したとき",
+      "inline": true,
+      "zoom_title": "場と遅い層に包まれた、全体の図"
+    },
+    {
+      "id": "state-loop-between",
+      "page": "state-loop",
+      "anchor": "章「人と人では、何が起きているか」",
+      "purpose": "そばの人が揺れを抱えられれば支えになり、守りに回れば圧になること",
+      "prompt": "そばの人が揺れを抱えられれば支えになり、守りに回れば圧になること。形・字・色は pd/scripts/build-state-loop-svg.py が持つ。良し悪しを感じさせる色分けをしない。",
+      "inputs": [
+        "READER-state-loop.md",
+        "class-model/state_whole.json"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-state-loop-between.svg",
+      "alt": "二人の図。左に「いま揺れている人」、右に「そばにいる人」。どちらにも、揺れている・抱えている・守っている、の三つの状態がある。左の揺れが右へ移る。右が抱えていれば、左が抱えることの支えになる。右が守っていれば、左を守りへ向かわせる圧になる。",
+      "caption": "二人の状態が、互いを動かす",
+      "reading": null,
+      "made_with": "pd/scripts/build-state-loop-svg.py",
+      "updated": "2026-12-27",
+      "stale_when": "五つの状態か、その間の道を直したとき",
+      "inline": true,
+      "zoom_title": "二人の状態が、互いを動かす"
+    },
+    {
+      "id": "psyche-asis-loop-case",
+      "page": "psyche-asis-loop",
+      "anchor": "章「一つの事例を、動かして見る」",
+      "purpose": "一つの事例の現状が、何が変わって次の現状へ動いたか",
+      "prompt": "箱に場面と状態、矢印に手法で見えるものの変化を書く。形・字・色は pd/scripts/build-state-loop-svg.py が持つ。良し悪しを感じさせる色分けをしない。",
+      "inputs": [
+        "READER-psyche-asis-loop.md"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-state-loop-case.svg",
+      "alt": "メロスの一件を六つのコマでつないだ状態遷移図。箱は、その時の場面と状態。①圧がかかり、「歌って歩く（回っている）」から「橋の前で泣く（揺れている）」へ。②圧が耐性を超え、「投げ出す（守っている）」へ。③耐性が戻り、「夢から覚める（揺れている）」へ。④信じる友が支えになり、「つらいまま走る（抱えている）」へ。⑤守るものが変わり、「友に打ち明ける（変わっている）」へ。",
+      "caption": "メロスの一件の動き。箱が、その時の現状。矢印が、次までに変わったもの",
+      "reading": null,
+      "made_with": "pd/scripts/build-state-loop-svg.py",
+      "updated": "2026-12-27",
+      "stale_when": "コマか、コマの間で変わるものを直したとき",
+      "inline": true,
+      "zoom_title": "一つの事例の動き"
+    },
+    {
+      "id": "psyche-asis-loop-uml",
+      "page": "psyche-asis-loop",
+      "anchor": "READER-psyche-asis-loop.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-psyche-asis-loop.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-psyche-asis-loop.svg",
+      "alt": "«interface» その時の心の現状は、どうなっているか、の図。操作は五つ：状態・圧・耐性・守りたい穴・守り方。六つのコマ（歌って歩く、橋の前で泣く、投げ出す、夢から覚める、つらいまま走る、友に打ち明ける）が、点線と白い三角で、この約束を満たす。",
+      "caption": "その時の心の現状を答える約束と、六つのコマ（表と章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-27",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "六つのコマの図"
+    },
+    {
       "id": "shape-of-debt-definition",
       "page": "shape-of-debt",
       "anchor": "READER-shape-of-debt.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",

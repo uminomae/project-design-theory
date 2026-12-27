@@ -2123,6 +2123,20 @@ PAGES = [
         "flow",
     ),
     (
+        # 心の状態遷移（自作ライブラリ・下書き）。人やチームの動きを、行き来する五つの状態で見る（2026-12-27）
+        ROOT / "knowledge/research/state-loop/READER-state-loop.md",
+        ROOT / "scripts/reader-state-loop-template.html",
+        ROOT / "reader/state-loop.html",
+        "flow",
+    ),
+    (
+        # 心の現状は、どう動くのか（アダプタ・下書き・題は仮。2026-12-27）
+        ROOT / "knowledge/research/psyche-asis-loop/READER-psyche-asis-loop.md",
+        ROOT / "scripts/reader-psyche-asis-loop-template.html",
+        ROOT / "reader/psyche-asis-loop.html",
+        "flow",
+    ),
+    (
         # ただ感じるとは（標準ライブラリ・工事中の下書き）。感じることを、指さすことの手前で切り出す（2026-12-26）
         ROOT / "knowledge/research/just-feeling/READER-just-feeling.md",
         ROOT / "scripts/reader-just-feeling-template.html",

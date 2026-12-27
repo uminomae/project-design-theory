@@ -564,6 +564,9 @@
   "reader/psyche-asis-en.html": [
    "operations"
   ],
+  "reader/psyche-asis-loop.html": [
+   "interface"
+  ],
   "reader/psyche-asis-summary.html": [
    "operations"
   ],
@@ -662,6 +665,9 @@
   ],
   "reader/stages-defense.html": [
    "interface"
+  ],
+  "reader/state-loop.html": [
+   "class"
   ],
   "reader/structural-similarity.html": [
    "class"

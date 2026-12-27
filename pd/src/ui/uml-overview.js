@@ -68,6 +68,8 @@ function drawFlat(view, a, at, pick) {
   };
 }
 
+let turning = !matchMedia('(prefers-reduced-motion: reduce)').matches; // 三次元の図を、自動で回すか。並べ方を替えても引き継ぐ
+
 /** 一つの並べ方の、図と説明の一組 */
 function build(given, base, first, start) {
   const view = settle(given, base), auto = !!view.auto;
@@ -134,7 +136,10 @@ function build(given, base, first, start) {
   const plus = button('', '＋', () => ball.zoom(1.3)), minus = button('', '−', () => ball.zoom(1 / 1.3));
   plus.setAttribute('aria-label', '大きくする');
   minus.setAttribute('aria-label', '小さくする');
-  const tools2 = el('span', 'pr-tools__set', big), tools3 = el('span', 'pr-tools__set', plus, minus, button('', '向きを戻す', () => ball.home()));
+  const spin = button('', '', () => { turning = !turning; showSpin(); });
+  const showSpin = () => { spin.textContent = turning ? '回転を止める' : '回転させる'; ball.turn(turning); };
+  showSpin();
+  const tools2 = el('span', 'pr-tools__set', big), tools3 = el('span', 'pr-tools__set', spin, plus, minus, button('', '向きを戻す', () => ball.home()));
   const legend = el('p', 'pr-kinds', ...LINES.filter(([k]) => a.links.some((l) => l.kind === k)).map(([, key, text]) => el('span', '', el('i', `uo-key uo-key--${key}`), ` ${text}`)));
   const view2 = el('div', '', flat.box, legend), view3 = el('div', '', ball.canvas, count);
   const looks = [button('', '平面', () => look(false)), button('', '三次元', () => look(true))];
