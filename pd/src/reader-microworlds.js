@@ -3,6 +3,10 @@
 // 依存ライブラリなし（vanilla）。各ウィジェットは <div data-microworld="..."> にマウントされる。
 // 数理核（Cayley–Dickson 乗算・八元数の合成則・16元数の零因子）は node で機械検証済み（RR-011/§4）。
 
+// 英語版の読み物（<html lang="en">）では図の言葉も英語にする（2026-12-25・three-and-seven の英語版で使う四つの図）
+const EN = (document.documentElement.lang || "").slice(0, 2) === "en";
+const tr = (ja, en) => (EN ? en : ja);
+
 // ---- palette: tokens.css の確立色のみを使う（新色ハードコード禁止 §0a-4）----
 const cssVar = (name, fallback) => {
     try {
@@ -115,11 +119,11 @@ function mountComplexRotation(host) {
     const inAng = 33;    // 入力点の初期角（度）
 
     const slInput = slider(row, {
-        label: '掛ける回転', min: 0, max: 360, value: theta,
+        label: tr('掛ける回転', 'Rotation to multiply by'), min: 0, max: 360, value: theta,
         onInput: v => { theta = v; draw(); },
     });
-    button(row, '× i（90°）', () => { theta = (theta + 90) % 360; slInput.value = theta; draw(); });
-    button(row, 'リセット', () => { theta = 0; slInput.value = theta; draw(); });
+    button(row, tr('× i（90°）', '× i (90°)'), () => { theta = (theta + 90) % 360; slInput.value = theta; draw(); });
+    button(row, tr('リセット', 'Reset'), () => { theta = 0; slInput.value = theta; draw(); });
 
     function draw() {
         const { ctx, W, H } = view;
@@ -142,11 +146,15 @@ function mountComplexRotation(host) {
         ctx.strokeStyle = P.gold; ctx.lineWidth = 2;
         ctx.beginPath(); ctx.arc(cx, cy, R * 0.55, -rad(outAng), -rad(inAng), theta < 0); ctx.stroke();
         // 入力ベクトル（navy）
-        drawVec(ctx, cx, cy, pt(inAng), P.navy, '入力');
+        drawVec(ctx, cx, cy, pt(inAng), P.navy, tr('入力', 'input'));
         // 出力ベクトル（coral）
-        drawVec(ctx, cx, cy, pt(outAng), P.coral, '掛けた後');
-        st.innerHTML = '掛ける回転 <b>' + Math.round(theta) + '°</b> ／ 大きさは <b>1 のまま</b>（回るだけ、増えも減りもしない）。'
-            + (theta % 90 === 0 && theta !== 0 ? ' ＝ 「× i」を ' + (theta / 90) + ' 回。' : '');
+        drawVec(ctx, cx, cy, pt(outAng), P.coral, tr('掛けた後', 'after ×'));
+        const quarter = theta % 90 === 0 && theta !== 0;
+        st.innerHTML = EN
+            ? 'Rotation to multiply by: <b>' + Math.round(theta) + '°</b> / the size <b>stays 1</b> (it only turns, neither increasing nor decreasing).'
+                + (quarter ? ' = “× i” ' + (theta / 90) + (theta === 90 ? ' time.' : ' times.') : '')
+            : '掛ける回転 <b>' + Math.round(theta) + '°</b> ／ 大きさは <b>1 のまま</b>（回るだけ、増えも減りもしない）。'
+                + (quarter ? ' ＝ 「× i」を ' + (theta / 90) + ' 回。' : '');
     }
     function drawVec(ctx, cx, cy, [x, y], color, label) {
         ctx.strokeStyle = color; ctx.fillStyle = color; ctx.lineWidth = 2.5;
@@ -155,7 +163,7 @@ function mountComplexRotation(host) {
         ctx.font = '12px sans-serif'; ctx.textAlign = 'center';
         ctx.fillText(label, x + (x > cx ? 6 : -6) * 0, y + (y > cy ? 16 : -10));
     }
-    view.canvas.setAttribute('aria-label', '複素数の掛け算＝回転。掛けても大きさは変わらず向きだけ回る。');
+    view.canvas.setAttribute('aria-label', tr('複素数の掛け算＝回転。掛けても大きさは変わらず向きだけ回る。', 'Multiplication of complex numbers = rotation. Multiplying does not change the size; only the direction turns.'));
     view.onResize = draw;
     draw();
 }
@@ -184,12 +192,12 @@ function mountQuaternionOrder(host) {
     // 立方体: 6面（頂点インデックス・法線・色・ラベル）
     const V = [[-1, -1, -1], [1, -1, -1], [1, 1, -1], [-1, 1, -1], [-1, -1, 1], [1, -1, 1], [1, 1, 1], [-1, 1, 1]];
     const faces = [
-        { idx: [4, 5, 6, 7], n: [0, 0, 1], c: P.navy, t: '前' },
-        { idx: [1, 0, 3, 2], n: [0, 0, -1], c: P.mute, t: '後' },
-        { idx: [3, 2, 6, 7], n: [0, 1, 0], c: P.gold, t: '上' },
-        { idx: [0, 1, 5, 4], n: [0, -1, 0], c: P.mid, t: '下' },
-        { idx: [1, 2, 6, 5], n: [1, 0, 0], c: P.coral, t: '右' },
-        { idx: [0, 4, 7, 3], n: [-1, 0, 0], c: P.ink, t: '左' },
+        { idx: [4, 5, 6, 7], n: [0, 0, 1], c: P.navy, t: tr('前', 'Front') },
+        { idx: [1, 0, 3, 2], n: [0, 0, -1], c: P.mute, t: tr('後', 'Back') },
+        { idx: [3, 2, 6, 7], n: [0, 1, 0], c: P.gold, t: tr('上', 'Top') },
+        { idx: [0, 1, 5, 4], n: [0, -1, 0], c: P.mid, t: tr('下', 'Bottom') },
+        { idx: [1, 2, 6, 5], n: [1, 0, 0], c: P.coral, t: tr('右', 'Right') },
+        { idx: [0, 4, 7, 3], n: [-1, 0, 0], c: P.ink, t: tr('左', 'Left') },
     ];
     const Vview = mat3mul(rotX(-22), rotY(28)); // 3面が見える固定視点
     // 各立方体: 完了済み向き M0、実行中ステップ列
@@ -197,12 +205,12 @@ function mountQuaternionOrder(host) {
     let left, right, playing = false, raf = 0;
     reset();
 
-    button(row, '▶ 同時に回す', () => { if (!playing) { reset(); play(); } });
-    button(row, 'リセット', () => { cancelAnimationFrame(raf); playing = false; reset(); draw(); setStatus(); });
+    button(row, tr('▶ 同時に回す', '▶ Turn both at once'), () => { if (!playing) { reset(); play(); } });
+    button(row, tr('リセット', 'Reset'), () => { cancelAnimationFrame(raf); playing = false; reset(); draw(); setStatus(); });
 
     function reset() {
-        left = makeCube([{ f: rotX, d: 90, name: '前へ90°' }, { f: rotY, d: 90, name: '右へ90°' }], '① 前 → 右');
-        right = makeCube([{ f: rotY, d: 90, name: '右へ90°' }, { f: rotX, d: 90, name: '前へ90°' }], '② 右 → 前');
+        left = makeCube([{ f: rotX, d: 90, name: '前へ90°' }, { f: rotY, d: 90, name: '右へ90°' }], tr('① 前 → 右', '① forward → right'));
+        right = makeCube([{ f: rotY, d: 90, name: '右へ90°' }, { f: rotX, d: 90, name: '前へ90°' }], tr('② 右 → 前', '② right → forward'));
     }
     function curMat(cube) {
         if (cube.i >= cube.steps.length) return cube.M0;
@@ -250,7 +258,7 @@ function mountQuaternionOrder(host) {
             // ラベル（面中心）
             const cxp = f.idx.reduce((s, k) => s + pv[k][0], 0) / 4;
             const cyp = f.idx.reduce((s, k) => s + pv[k][1], 0) / 4;
-            ctx.fillStyle = '#fff'; ctx.font = '600 15px sans-serif';
+            ctx.fillStyle = '#fff'; ctx.font = tr('600 15px sans-serif', '600 11px sans-serif');
             ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
             ctx.fillText(f.t, cxp, cyp);
         });
@@ -269,15 +277,18 @@ function mountQuaternionOrder(host) {
     }
     function setStatus(finished) {
         if (finished) {
-            st.innerHTML = '同じ2つの回転を、順序だけ変えました。<b>手前に来る面が違います</b>——順序が効く。'
-                + '三次元の回転に、順序が効くことの例です。';
+            st.innerHTML = tr('同じ2つの回転を、順序だけ変えました。<b>手前に来る面が違います</b>——順序が効く。'
+                + '三次元の回転に、順序が効くことの例です。',
+                'The same 2 rotations, with only the order changed. <b>The face that comes to the front is different</b>: the order matters. '
+                + 'This is an example of how the order matters in three-dimensional rotation.');
         } else if (playing) {
-            st.textContent = '回転中…（左は 前→右、右は 右→前）';
+            st.textContent = tr('回転中…（左は 前→右、右は 右→前）', 'Turning… (left: forward → right; right: right → forward)');
         } else {
-            st.innerHTML = '「▶ 同時に回す」を押すと、左右が同じ2回転を<b>逆の順序</b>で行います。';
+            st.innerHTML = tr('「▶ 同時に回す」を押すと、左右が同じ2回転を<b>逆の順序</b>で行います。',
+                'Press “▶ Turn both at once”, and the left and right make the same 2 rotations in <b>opposite orders</b>.');
         }
     }
-    view.canvas.setAttribute('aria-label', '2つの立方体を同じ2つの90°回転で、順序を変えて回す。最終の向きが違う。');
+    view.canvas.setAttribute('aria-label', tr('2つの立方体を同じ2つの90°回転で、順序を変えて回す。最終の向きが違う。', 'Two cubes are turned by the same two 90° rotations in different orders. Their final orientations differ.'));
     view.onResize = draw;
     draw(); setStatus();
 }
@@ -317,8 +328,8 @@ function mountZeroDivisor(host) {
     const st = status(host);
     const wbtns = {};
     Object.keys(worlds).forEach(k => { wbtns[k] = button(wrow, k, () => { key = k; t = 0; sl.value = 0; markWorld(); draw(); }); });
-    const sl = slider(row, { label: 'y を、相手に近づける', min: 0, max: 100, value: 0, onInput: v => { t = v / 100; draw(); } });
-    button(row, 'リセット', () => { t = 0; sl.value = 0; draw(); });
+    const sl = slider(row, { label: tr('y を、相手に近づける', 'Bring y closer to the partner'), min: 0, max: 100, value: 0, onInput: v => { t = v / 100; draw(); } });
+    button(row, tr('リセット', 'Reset'), () => { t = 0; sl.value = 0; draw(); });
     function markWorld() { Object.entries(wbtns).forEach(([k, b]) => b.classList.toggle('is-on', k === key)); }
 
     function ratioAt(w, tt) {
@@ -350,22 +361,28 @@ function mountZeroDivisor(host) {
         ctx.strokeStyle = r < 0.02 ? P.coral : P.mute; ctx.lineWidth = 2;
         ctx.beginPath(); ctx.moveTo(ax + rr, py); ctx.lineTo(bx - rr, py); ctx.stroke();
         ctx.fillStyle = P.mid; ctx.font = '12px sans-serif';
-        ctx.fillText('x・y とも非ゼロ（|x|=' + _norm(w.x).toFixed(2) + '、|y|>0）', W * 0.5, py + 32);
+        ctx.fillText(tr('x・y とも非ゼロ（|x|=', 'both x and y are non-zero (|x|=') + _norm(w.x).toFixed(2) + tr('、|y|>0）', ', |y|>0)'), W * 0.5, py + 32);
 
         const composition = w.dim <= 8;
         if (composition) {
-            st.innerHTML = '<b>' + key + '</b>：向きをどう近づけても、比は <b>1.00 のまま</b>。'
-                + '非ゼロ×非ゼロは<b>絶対にゼロになりません</b>——だから割り戻せます（割れる世界）。';
+            st.innerHTML = '<b>' + key + '</b>' + tr('：向きをどう近づけても、比は <b>1.00 のまま</b>。'
+                + '非ゼロ×非ゼロは<b>絶対にゼロになりません</b>——だから割り戻せます（割れる世界）。',
+                ': However close the directions are brought, the ratio <b>stays 1.00</b>. '
+                + 'Non-zero × non-zero <b>never becomes zero</b>, so one can divide back (a world that can be divided).');
         } else if (r < 1e-9) {
-            st.innerHTML = '<b>' + key + '</b>：二人とも非ゼロなのに、積が <b>ゼロ</b>になりました。'
-                + '結果のゼロからは元を割り戻せません——<b>零因子</b>（割れない世界）。';
+            st.innerHTML = '<b>' + key + '</b>' + tr('：二人とも非ゼロなのに、積が <b>ゼロ</b>になりました。'
+                + '結果のゼロからは元を割り戻せません——<b>零因子</b>（割れない世界）。',
+                ': Although both are non-zero, the product has become <b>zero</b>. '
+                + 'From the result, zero, one cannot divide back to what was there before: <b>zero divisors</b> (a world that cannot be divided).');
         } else {
-            st.innerHTML = '<b>' + key + '</b>：<code>y</code> を零因子の相手に近づけると、比が下がっていきます。'
-                + 'スライダーを右端まで動かすと…（8 を超えた数の世界だけで起きます）';
+            st.innerHTML = '<b>' + key + '</b>' + tr('：<code>y</code> を零因子の相手に近づけると、比が下がっていきます。'
+                + 'スライダーを右端まで動かすと…（8 を超えた数の世界だけで起きます）',
+                ': As <code>y</code> is brought closer to its zero-divisor partner, the ratio goes down. '
+                + 'Move the slider all the way to the right, and… (this happens only in worlds of number beyond 8)');
         }
     }
     markWorld();
-    view.canvas.setAttribute('aria-label', 'ℂ・ℍ・𝕆 では非ゼロの積はゼロにならないが、16元数では零因子が現れる。');
+    view.canvas.setAttribute('aria-label', tr('ℂ・ℍ・𝕆 では非ゼロの積はゼロにならないが、16元数では零因子が現れる。', 'In ℂ, ℍ and 𝕆 the product of non-zeros does not become zero, but in the 16-dimensional numbers zero divisors appear.'));
     view.onResize = draw;
     draw();
 }
@@ -397,8 +414,8 @@ function mountFanoHome(host) {
     const SUB = ['e₁', 'e₂', 'e₃', 'e₄', 'e₅', 'e₆', 'e₇'];
     let sel = -1; // 選択中の点（-1 = なし）
 
-    button(row, '次の点へ', () => { sel = (sel + 1) % 7; draw(); });
-    button(row, '選択解除', () => { sel = -1; draw(); });
+    button(row, tr('次の点へ', 'Next point'), () => { sel = (sel + 1) % 7; draw(); });
+    button(row, tr('選択解除', 'Clear selection'), () => { sel = -1; draw(); });
 
     function xy(i) {
         const s = view.W / 680;
@@ -445,11 +462,15 @@ function mountFanoHome(host) {
             ctx.globalAlpha = 1;
         }
         if (sel < 0) {
-            st.innerHTML = '点に触れる（タップ）か「次の点へ」で、一人を選んでください。その人が入る<b>3つの三つ組</b>が光ります。';
+            st.innerHTML = tr('点に触れる（タップ）か「次の点へ」で、一人を選んでください。その人が入る<b>3つの三つ組</b>が光ります。',
+                'Touch (tap) a point or press “Next point” to choose one person. The <b>3 triples</b> that person is in light up.');
         } else {
-            const partners = homesOf(sel).map(L => '(' + L.m.filter(i => i !== sel).sort((a, b) => a - b).map(i => SUB[i]).join(',') + ')').join('・');
-            st.innerHTML = '<b>' + SUB[sel] + '</b> のホーム三つ組は ' + partners + ' — <b>ちょうど3つ</b>。'
-                + (sel === 6 ? ' 中心の e₇ も、他の点と同じ扱いです。' : ' どの点を選んでも、必ず3つです。');
+            const partners = homesOf(sel).map(L => '(' + L.m.filter(i => i !== sel).sort((a, b) => a - b).map(i => SUB[i]).join(',') + ')').join(tr('・', ', '));
+            st.innerHTML = EN
+                ? 'The home triples of <b>' + SUB[sel] + '</b> are those with ' + partners + ': <b>exactly 3</b>.'
+                    + (sel === 6 ? ' The e₇ at the center is treated the same as the other points.' : ' Whichever point you choose, there are always 3.')
+                : '<b>' + SUB[sel] + '</b> のホーム三つ組は ' + partners + ' — <b>ちょうど3つ</b>。'
+                    + (sel === 6 ? ' 中心の e₇ も、他の点と同じ扱いです。' : ' どの点を選んでも、必ず3つです。');
         }
     }
     function pick(ev) {
@@ -472,7 +493,7 @@ function mountFanoHome(host) {
         const i = pick(ev);
         if (i !== sel) { sel = i; draw(); }
     });
-    view.canvas.setAttribute('aria-label', 'ファノ平面。どの点もちょうど3本の線に入っている。点を選ぶとその3本が強調される。');
+    view.canvas.setAttribute('aria-label', tr('ファノ平面。どの点もちょうど3本の線に入っている。点を選ぶとその3本が強調される。', 'The Fano plane. Every point is on exactly 3 lines. Choose a point and those 3 lines are highlighted.'));
     view.onResize = draw;
     draw();
 }
@@ -664,7 +685,7 @@ function mountTurnArrow(host, cfg) {
         anim = { from, to, t0: performance.now() };
         requestAnimationFrame(tick);
     });
-    button(row, '最初に戻す', () => { anim = null; count = 0; ang = 0; draw(); });
+    button(row, tr('最初に戻す', 'Back to the start'), () => { anim = null; count = 0; ang = 0; draw(); });
 
     function tick(now) {
         if (!anim) return;
@@ -719,14 +740,20 @@ function mountTurnArrow(host, cfg) {
     draw();
 }
 const signed = v => (v < 0 ? '−' + (-v) : String(v));
+const times = n => (n === 1 ? 'once' : n === 2 ? 'twice' : n + ' times');
 function mountNegRotation(host) {
     mountTurnArrow(host, {
         start: 3, step: 180, range: 4, btn: '× (−1)',
-        status: n => n === 0
+        status: n => EN
+            ? (n === 0
+                ? 'The number is now <b>3</b>. Press “× (−1)” and the arrow turns around 0.'
+                : '3 has been multiplied by −1 <b>' + times(n) + '</b>. The number is now <b>' + signed(n % 2 ? -3 : 3) + '</b>. The arrow has turned <b>'
+                  + (n * 180) + ' degrees</b>, and its length from 0 is still 3.')
+            : n === 0
             ? 'いまの数は <b>3</b> です。「× (−1)」を押すと、矢印が 0 を中心に回ります。'
             : '3 に −1 を <b>' + n + '</b> 回掛けました。いまの数は <b>' + signed(n % 2 ? -3 : 3) + '</b> です。回した角度は <b>'
               + (n * 180) + ' 度</b>で、0 からの長さは 3 のままです。',
-        aria: '数直線の上の矢印。−1 を掛けると、矢印が 0 を中心に 180 度回って反対を向く。長さは変わらない。',
+        aria: tr('数直線の上の矢印。−1 を掛けると、矢印が 0 を中心に 180 度回って反対を向く。長さは変わらない。', 'An arrow on the number line. Multiplying by −1 turns the arrow 180 degrees around 0 so that it points the opposite way. Its length does not change.'),
     });
 }
 function mountIRotation(host) {
@@ -735,13 +762,19 @@ function mountIRotation(host) {
         start: 1, step: 90, range: 2, btn: '× i',
         tipLabel: n => (n % 2 ? VAL[n % 4] : ''),
         status: n => {
+            if (EN) {
+                if (n === 0) return 'The number is now <b>1</b>. Press “× i” and the arrow turns 90 degrees around 0.';
+                return '1 has been multiplied by i <b>' + times(n) + '</b>. The number is now <b>' + VAL[n % 4] + '</b>, '
+                    + (n % 2 ? 'outside the number line' : 'back on the number line') + '. The arrow has turned <b>' + (n * 90) + ' degrees</b>.'
+                    + (n === 2 ? ' (Multiplying by i twice gives −1.)' : '');
+            }
             if (n === 0) return 'いまの数は <b>1</b> です。「× i」を押すと、矢印が 0 を中心に 90 度回ります。';
             const v = VAL[n % 4];
             const where = n % 2 ? '数直線の外にあります。' : '数直線の上に戻りました。';
             return '1 に i を <b>' + n + '</b> 回掛けました。いまの数は <b>' + v + '</b> で、' + where
                 + '回した角度は <b>' + (n * 90) + ' 度</b>です。' + (n === 2 ? '（i を 2 回掛けると −1）' : '');
         },
-        aria: '数直線の上の矢印。i を掛けると、矢印が 0 を中心に 90 度ずつ回る。1 回で数直線の外（0 の真上）、2 回で −1 に着く。',
+        aria: tr('数直線の上の矢印。i を掛けると、矢印が 0 を中心に 90 度ずつ回る。1 回で数直線の外（0 の真上）、2 回で −1 に着く。', 'An arrow on the number line. Each multiplication by i turns the arrow 90 degrees around 0. Once takes it outside the number line (straight above 0), and twice takes it to −1.'),
     });
 }
 
@@ -768,7 +801,7 @@ function mountComplexPlane(host) {
         anim = { r: Math.hypot(a, b), from: Math.atan2(b, a), t0: performance.now(), to };
         requestAnimationFrame(tick);
     });
-    button(row, '最初に戻す', () => { anim = null; a = 2; b = 1; draw(); });
+    button(row, tr('最初に戻す', 'Back to the start'), () => { anim = null; a = 2; b = 1; draw(); });
 
     function tick(now) {
         if (!anim) return;
@@ -829,8 +862,8 @@ function mountComplexPlane(host) {
             ctx.textAlign = 'right'; ctx.fillText(numText(0, n), cx - 6, cy - n * unit + 4);
         }
         ctx.font = '12px sans-serif'; ctx.fillStyle = P.navy;
-        ctx.textAlign = 'right'; ctx.fillText('実軸', cx + unit * (N + 0.5), cy - 8);
-        ctx.textAlign = 'left'; ctx.fillText('虚軸', cx + 8, cy - unit * (N + 0.3));
+        ctx.textAlign = 'right'; ctx.fillText(tr('実軸', 'Real axis'), cx + unit * (N + 0.5), cy + tr(-8, 30));
+        ctx.textAlign = 'left'; ctx.fillText(tr('虚軸', 'Imaginary axis'), cx + 8, cy - unit * (N + 0.3));
 
         // 点の位置（回転中は角度で、止まっているときは整数の値で）
         let px, py;
@@ -854,11 +887,14 @@ function mountComplexPlane(host) {
         ctx.fillStyle = P.ink; ctx.beginPath(); ctx.arc(cx, cy, 3, 0, Math.PI * 2); ctx.fill();
 
         if (angle == null) {
-            st.innerHTML = '横（実軸）の値は <b>' + signed(a) + '</b>、縦（虚軸）の値は <b>' + signed(b) + '</b> です。この点の数は <b>'
+            st.innerHTML = EN
+                ? 'The horizontal value (real axis) is <b>' + signed(a) + '</b> and the vertical value (imaginary axis) is <b>' + signed(b)
+                    + '</b>. The number of this point is <b>' + numText(a, b) + '</b>. Press anywhere on the plane and the point moves to the nearest grid point.'
+                : '横（実軸）の値は <b>' + signed(a) + '</b>、縦（虚軸）の値は <b>' + signed(b) + '</b> です。この点の数は <b>'
                 + numText(a, b) + '</b> です。平面のどこかを押すと、点が、その近くの格子点へ移ります。';
         }
     }
-    view.canvas.setAttribute('aria-label', '実軸（横）と虚軸（縦）の平面。点を置くと、横と縦の値とその点の数が出る。× i で点が 0 を中心に 90 度回る。');
+    view.canvas.setAttribute('aria-label', tr('実軸（横）と虚軸（縦）の平面。点を置くと、横と縦の値とその点の数が出る。× i で点が 0 を中心に 90 度回る。', 'The plane of the real axis (horizontal) and the imaginary axis (vertical). Placing a point shows its horizontal and vertical values and the number of the point. × i turns the point 90 degrees around 0.'));
     view.onResize = () => draw();
     draw();
 }
@@ -875,7 +911,7 @@ function mountMapMountain(host) {
     const row = controls(host);
     const st = status(host);
     let h = 3000;   // 山の高さ（m）
-    slider(row, { label: '山の高さ', min: 500, max: 4000, step: 500, value: h, onInput: v => { h = v; draw(); } });
+    slider(row, { label: tr('山の高さ', 'Height of the mountain'), min: 500, max: 4000, step: 500, value: h, onInput: v => { h = v; draw(); } });
 
     function draw() {
         const { ctx, W, H } = view;
@@ -888,17 +924,17 @@ function mountMapMountain(host) {
         const ground = H * 0.44, top = H * 0.10;
         const peak = ground - h * (ground - top) / 4000;
         ctx.font = '12px sans-serif'; ctx.textAlign = 'left';
-        ctx.fillStyle = P.mid; ctx.fillText('横から見た山', xl, top - 12 > 10 ? top - 12 : 12);
+        ctx.fillStyle = P.mid; ctx.fillText(tr('横から見た山', 'The mountain from the side'), xl, top - 12 > 10 ? top - 12 : 12);
         ctx.strokeStyle = P.mid; ctx.lineWidth = 1.2;
         ctx.beginPath(); ctx.moveTo(xl, ground); ctx.lineTo(xr, ground); ctx.stroke();
         ctx.fillStyle = P.navy; ctx.strokeStyle = P.navy;
         ctx.beginPath(); ctx.moveTo(px - R, ground); ctx.lineTo(px, peak); ctx.lineTo(px + R, ground); ctx.closePath();
         ctx.globalAlpha = 0.12; ctx.fill(); ctx.globalAlpha = 1; ctx.stroke();
         ctx.fillStyle = P.coral; ctx.textAlign = 'center';
-        ctx.fillText('高さ ' + h + ' m', px, peak - 8);
+        ctx.fillText(tr('高さ ', 'Height ') + h + ' m', px, peak - 8);
         // ---- 下: 上から見た山（地図）----
         const my = H * 0.74, y0 = H * 0.54, y1 = H * 0.94;
-        ctx.fillStyle = P.mid; ctx.textAlign = 'left'; ctx.fillText('上から見た山（地図）', xl, y0 - 6);
+        ctx.fillStyle = P.mid; ctx.textAlign = 'left'; ctx.fillText(tr('上から見た山（地図）', 'The mountain from above (a map)'), xl, y0 - 6);
         ctx.strokeStyle = P.line; ctx.lineWidth = 1;
         for (let km = -6; km <= 6; km += 2) {
             const gx = kmToX(km);
@@ -909,8 +945,8 @@ function mountMapMountain(host) {
             ctx.beginPath(); ctx.moveTo(xl, gy); ctx.lineTo(xr, gy); ctx.stroke();
         }
         ctx.fillStyle = P.navy; ctx.font = '11px sans-serif';
-        ctx.textAlign = 'right'; ctx.fillText('東', xr, y1 + 13);
-        ctx.textAlign = 'left'; ctx.fillText('西', xl, y1 + 13);
+        ctx.textAlign = 'right'; ctx.fillText(tr('東', 'E'), xr, y1 + 13);
+        ctx.textAlign = 'left'; ctx.fillText(tr('西', 'W'), xl, y1 + 13);
         // すそ（円）と、山頂からすそへの尾根
         ctx.strokeStyle = P.navy; ctx.fillStyle = P.navy; ctx.lineWidth = 1.2;
         ctx.beginPath(); ctx.arc(px, my, R, 0, Math.PI * 2);
@@ -926,11 +962,13 @@ function mountMapMountain(host) {
         ctx.fillStyle = P.coral;
         ctx.beginPath(); ctx.arc(px, my, 4.5, 0, Math.PI * 2); ctx.fill();
         ctx.font = '12px sans-serif'; ctx.textAlign = 'center';
-        ctx.fillText('高さはわからない', px, my + R + 15 < y1 ? my + R + 15 : y1 - 4);
+        ctx.fillText(tr('高さはわからない', 'Height cannot be known'), px, my + R + 15 < y1 ? my + R + 15 : y1 - 4);
 
-        st.innerHTML = '横から見ると、山の高さは <b>' + h + ' m</b> です。上から見た図は、山をどの高さにしても同じで、高さはわかりません。';
+        st.innerHTML = EN
+            ? 'Seen from the side, the height of the mountain is <b>' + h + ' m</b>. The view from above is the same whatever the height, and the height cannot be known from it.'
+            : '横から見ると、山の高さは <b>' + h + ' m</b> です。上から見た図は、山をどの高さにしても同じで、高さはわかりません。';
     }
-    view.canvas.setAttribute('aria-label', '上は横から見た山、下は上から見た山（地図）。山の高さを変えると横から見た図は変わるが、上から見た図は変わらず、高さはわからない。');
+    view.canvas.setAttribute('aria-label', tr('上は横から見た山、下は上から見た山（地図）。山の高さを変えると横から見た図は変わるが、上から見た図は変わらず、高さはわからない。', 'Above, the mountain seen from the side; below, the mountain seen from above (a map). Changing the height changes the view from the side, but the view from above does not change, and the height cannot be known from it.'));
     view.onResize = draw;
     draw();
 }
@@ -947,8 +985,8 @@ function mountProjectToReal(host) {
     const st = status(host);
     const L = 3;
     let deg = 30;
-    const sl = slider(row, { label: '矢印の角度', min: 0, max: 90, step: 1, value: deg, onInput: v => { deg = v; draw(); } });
-    button(row, '真上（90 度）', () => { deg = 90; sl.value = 90; draw(); });
+    const sl = slider(row, { label: tr('矢印の角度', 'Angle of the arrow'), min: 0, max: 90, step: 1, value: deg, onInput: v => { deg = v; draw(); } });
+    button(row, tr('真上（90 度）', 'Straight up (90 degrees)'), () => { deg = 90; sl.value = 90; draw(); });
 
     function draw() {
         const { ctx, W, H } = view;
@@ -966,8 +1004,8 @@ function mountProjectToReal(host) {
             ctx.textAlign = 'right'; ctx.fillText(n === 1 ? 'i' : n + 'i', cx - 6, cy - n * unit + 4); ctx.textAlign = 'center';
         }
         ctx.font = '12px sans-serif'; ctx.fillStyle = P.navy;
-        ctx.textAlign = 'right'; ctx.fillText('実軸', cx + unit * 3.6, cy - 8);
-        ctx.textAlign = 'left'; ctx.fillText('虚軸', cx + 8, cy - unit * 3.2);
+        ctx.textAlign = 'right'; ctx.fillText(tr('実軸', 'Real axis'), cx + unit * 3.6, cy - 8);
+        ctx.textAlign = 'left'; ctx.fillText(tr('虚軸', 'Imaginary axis'), cx + 8, Math.max(14, cy - unit * 3.2));
         const r = deg * Math.PI / 180;
         const a = L * Math.cos(r), b = L * Math.sin(r);
         const x = cx + a * unit, y = cy - b * unit;
@@ -987,10 +1025,10 @@ function mountProjectToReal(host) {
         ctx.fillStyle = P.ink; ctx.beginPath(); ctx.arc(cx, cy, 3, 0, Math.PI * 2); ctx.fill();
 
         const fmt = v => (Math.abs(v) < 0.05 ? '0' : v.toFixed(1));
-        st.innerHTML = '実軸の上で測った値は 3 × cos ' + deg + ' 度 ' + (deg === 0 || deg === 60 || deg === 90 ? '=' : '≈') + ' <b>' + fmt(a) + '</b> です。'
-            + (deg === 90 ? '矢印は虚軸の上の 3i で、cos 90 度 = 0 です。' : '');
+        st.innerHTML = tr('実軸の上で測った値は 3 × cos ', 'Measured on the real axis, the value is 3 × cos ') + deg + tr(' 度 ', '° ') + (deg === 0 || deg === 60 || deg === 90 ? '=' : '≈') + ' <b>' + fmt(a) + tr('</b> です。', '</b>.')
+            + (deg === 90 ? tr('矢印は虚軸の上の 3i で、cos 90 度 = 0 です。', ' The arrow is 3i on the imaginary axis, and cos 90° = 0.') : '');
     }
-    view.canvas.setAttribute('aria-label', '長さ 3 の矢印を実軸から虚軸の向きへ起こす。実軸の上で測った値は小さくなり、真上の 90 度で 0 になる。');
+    view.canvas.setAttribute('aria-label', tr('長さ 3 の矢印を実軸から虚軸の向きへ起こす。実軸の上で測った値は小さくなり、真上の 90 度で 0 になる。', 'An arrow of length 3 is raised from the real axis toward the imaginary axis. The value measured on the real axis gets smaller and becomes 0 at 90 degrees, straight up.'));
     view.onResize = draw;
     draw();
 }

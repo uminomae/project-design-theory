@@ -24,6 +24,7 @@
 | `ninja/` | 個別テーマ外の作業メモ・補助資料 |
 | `stages-screener/` | 自我発達ステージ簡易スクリーナー（STAGES の定義を借りた 16問×5択・pd#131）。README が正本 |
 | `psychological-safety/` | 「心理的安全性とは」（pd#151）。調べの一巡目＝`SURVEY-00-first-pass.md`（原典照合の状態と主張の段の印つき） |
+| `guides-mind/` | 「プロジェクトのガイドは、心の側をどこまで書いているか」（2026-12-24・アダプタ・工事中・noindex・#291）。正本は `READER-guides-mind.md`（`pd/reader/guides-mind.html`）。調べの記録は `SURVEY-guides-mind-20261224.md` |
 | `anxiety/` | 「不安とは」（#135）。正本 `READER-anxiety.md`、新田信也の不安の定義の照合の記録は `README.md` |
 | `forgiveness-salvation/` | 「赦しと救いとは」（付箋帳 i20261118234114cox）。正本 `READER-forgiveness-salvation.md`、照合の状態と張り先の決めは `README.md`。調べの記録は `love-driven-dev/SURVEY-forgiveness-salvation-20261119.md` |
 | `anshin/` | 「安心とは」。正本 `READER-anshin.md`、安心の語が指してきたものの照合の記録は `SURVEY-01-what-anshin-points-to.md` |
@@ -49,6 +50,7 @@
 | `knowledge-trust/` | 「知への信頼とは」（副題「知識は、人への信頼に乗って流れる」・2026-12-08・工事中・noindex・題は仮）。正本は `READER-knowledge-trust.md`（`pd/reader/knowledge-trust.html`）。知識が人から人へ伝わるときに、受け取る人が伝える人を信じ、伝える人がその信頼に値する、という関係を定義する概念ページ。原典の照合の記録は `SOURCES-knowledge-trust.md`（Hardwig 1985・1991、Fonagy & Allison 2014、Rozenblit & Keil 2002、Sloman ら 2021、Wegner 1987） |
 | `cognitive-surrender/` | 「認知の降伏とは」（副題「AI の出力を、確かめないまま受け取ること」・2026-12-08・工事中・noindex）。正本は `READER-cognitive-surrender.md`（`pd/reader/cognitive-surrender.html`）。AI の出力に判断と努力と責任を委ね、確かめないまま受け取る傾向（Shaw & Nave 2026）を定義する概念ページ。理解負債の読み物の第十一章の畳み「AI の出力を確かめられるか」の中身（オスマニの任せ方の帯・キーガンの主体と客体の借り方・ショウとネイヴの実験・鏡としての出力）と出典を移した。読み物には一文とリンクだけを残した |
 | `holding/` | 「抱持とは」（副題「違和感を、問いのまま持ち続けること」・2026-12-11・工事中・noindex）。正本は `READER-holding.md`（`pd/reader/holding.html`）。違和感を、反射的に処理せず、問いとして抱え保つこと。定義は欠損駆動思考の正本のまま。欠損駆動思考と Love駆動開発に散っていた説明を一つにまとめた |
+| `unconscious/` | 「無意識とは」（副題「意識に上らずに動いている側」・2026-12-25・工事中・noindex）。正本は `READER-unconscious.md`（`pd/reader/unconscious.html`）。Love駆動開発の第四部の章を分けた概念ページ。フロイト（1915 年）とユング（1917 年）の言い方を並べ、夢の体験と研究を置く |
 | `shadow/` | 「シャドーとは」（副題「意識が見ていない、心のもう一方の側」・2026-12-13・工事中・noindex）。正本は `READER-shadow.md`（`pd/reader/shadow.html`）。ユングの語、影（シャドー）を、パブリックドメインの英訳とクック＝グロイター（2013）で読めたところだけで置く。周りの節にペルソナとアニマ・アニムス |
 | `leadership/` | 「リーダーシップとは」（副題「集団の内から、人に働きかけること」・2026-12-14・工事中・noindex）。正本は `READER-leadership.md`（`pd/reader/leadership.html`）。リーダーシップの語を、権利の切れた本と無料で読める論文で読めたところだけで置く。社会的影響力は、集団や組織の内と外に向く影響で分けて置く。照合の記録は `SOURCES-leadership.md` |
 | `effectuation/` | 「エフェクチュエーションとは」（副題「手元の手段から始めて、作れる結果を選ぶこと」・2026-12-14・工事中・noindex）。正本は `READER-effectuation.md`（`pd/reader/effectuation.html`）。エフェクチュエーションの語を、サラスバシーと共同研究者の論文で本文を読めたところだけで置く。心の現状分析手法と重ねた読みは `psyche-effectuation/` のノート。照合の記録は `SOURCES-effectuation.md` |
@@ -60,6 +62,7 @@
 | `lack/` | 「欠けとは」（2026-12-23・工事中・noindex・#277）。正本は `READER-lack.md`（`pd/reader/lack.html`）。Love駆動開発の第三部の章「信号と考えがずれると、欠けを感じる」と第六部の畳みを移した自作ライブラリの概念ページ。欠損の定義の正本は `ks/knowledge/schema/core-definitions.md` |
 | `agile/` | 「アジャイルとは」（副題「アジャイルとスクラムは、どこから来たか」・2026-12-18・工事中・noindex）。正本は `READER-agile.md`（`pd/reader/agile.html`）。アジャイルという語を定義する標準ライブラリの概念ページ。これまでの言われ方を原典で並べ、スクラムの名が竹内・野中 1986 の論文から受け継がれた経緯をたどる。原典の写しは本体の `.cache/raw/agile/`（git の外） |
 | `c4-model/`・`uml/`・`dita/`・`knowledge-type/` | 「C4 モデルとは」「UML とは」「DITA とは」「ナレッジタイプとは」（2026-12-17・工事中・noindex）。正本は各フォルダの `READER-*.md`（`pd/reader/c4-model.html`・`uml.html`・`dita.html`・`knowledge-type.html`）。「このサイトのページの種類」（`site-about/READER-site-architecture.md`）の四つの見方の、見方そのものを定義する概念ページ。このサイトへの当てはめは `site-about/READER-site-*.md`。C4・UML・DITA は標準ライブラリ、ナレッジタイプはこのサイトが立てた語なので自作ライブラリ。UML は仕様の本文（PDF）で照らせていない所を工事中にした |
+| `design-patterns/` | 「デザインパターンとは」（2026-12-24・工事中・noindex・外部ライブラリ）。正本は `READER-design-patterns.md`（`pd/reader/design-patterns.html`）。このサイトへの当てはめは `site-about/READER-site-design-patterns.md` |
 | `information-processing/` | 「情報処理とは」（副題「感情処理と並んで動く、記号の処理系」・2026-12-10・工事中・noindex・骨組みだけ）。正本は `READER-information-processing.md`（`pd/reader/information-processing.html`）。感情処理とはと対になる、情報処理を定義する概念ページ。部品の見出しと印だけを置いた。型の解説は `information-processing-patterns/` が受け持つ |
 | `information-processing-patterns/` | 「情報処理のデザインパターン」（副題「記号の面から、処理の型を並べる」・2026-12-10・工事中・noindex・骨組みだけ）。正本は `READER-information-processing-patterns.md`（`pd/reader/information-processing-patterns.html`）。情報処理の型を、このサイトの情報処理・ソフトウェアのデザインパターン・認知科学の記号処理の三つの読み方を同じ重さで並べて解説する読み物。章は型ごと（仮） |
 | `enneagram/` | 「エニアグラムとは」（副題「九つの型と根の恐れ、研究の評価、健全さのレベル」・2026-12-10・工事中・noindex）。正本は `READER-enneagram.md`（`pd/reader/enneagram.html`）。「性格とは」の第二部・第三部（エニアグラムの型・研究・パーソナリティ障害との似かた・健全さのレベル）を概念ページに分けた |
@@ -80,6 +83,7 @@
 | `nonaka-complement/` | 野中郁次郎の知識創造を Love駆動開発で補う独立の読み物（#183）。骨格の案 `PLAN-reader-20261121.md`、組み直しの計画 `PLAN-rebuild-20261121.md`、カードの出どころの扱いは `README.md`。材料は `nonaka-five-words/`・`nonaka-papers/` |
 | `nondual/` | 「不二（非二元）とは」（最初の題は「見分けられるのに、切り離せないもの」、次に「非二元とは」「不二・非二元とは」）。非二元さを表したものを分野ごとに集め、随時追記していくページ。正本 `READER-nondual.md`、読んだ原典と照合の状態・追記の決まり・載せなかった候補は `README.md` |
 | `decision-making/` | 「意思決定とは」（#176）。正本 `READER-decision-making.md`、読んだ原典と照合の状態・載せなかったもの・残したことは `README.md`、原典ごとの照合は `SURVEY-01`〜`06` |
+| `decision-stopping/` | 「いつ止めて、決めて、見直すか」（2026-12-25・アダプタ・工事中・noindex・#293）。正本は `READER-decision-stopping.md`（`pd/reader/decision-stopping.html`）。問いのもとは `decision-guide/` |
 | `via-vulnerability/` | 「脆弱性から、全体を知る」。正本 `READER-via-vulnerability.md`、一般化の下書き `DRAFT-knowing-through-vulnerability-20261117.md`。照合の記録は `love-driven-dev/SURVEY-self-via-vulnerability-20261117.md` |
 | `empathy/` | 「共感とは」（#151）。正本 `READER-empathy.md`、読んだ原典と照合の状態・本文の「共感」の使い分けの一覧は `README.md`、原典ごとの照合は `SURVEY-01-classics.md`・`SURVEY-02-psychology.md` |
 | `vibe-to-code/` | Sato「Vibe to Code」（Jxiv 5731・2026。生成 AI と対話してデザインの意図を言葉にする過程を、熟練のデザイナー 5 人で観た探索的な質的研究）を読んだ記録。読み物の正本は `READER-vibe-to-code.md`（`pd/reader/vibe-to-code.html`・「Vibe to Code と並べて見る、pjdhiro のやり方」・工事中・noindex・リンク元は未定）。書誌・照合の状態・方法と見つけたことの頁つきの控えは `README.md` |
@@ -91,4 +95,16 @@
 | `developmental-stages/` | 「発達段階とは」の調査ノート（pd#152）。段階ごとの不安・防衛・組織。pd#151 の足場 |
 | `intrinsic-motivation/` | 内発的動機が前提にしている人の像（pd#154）。調べの一巡目＝`SURVEY-00-first-pass.md`（Ryan & Deci 2000・Cook-Greuter 2013 の自己保護の段は本文照合） |
 | `boundary-objects-ai/` | 「境界物の論を、AI と働く場に当てる」（2026-12-20・アダプタ・工事中・noindex）。正本は `READER-boundary-objects-ai.md`（`pd/reader/boundary-objects-ai.html`） |
+| `shape-of-debt/` | 「負債の形とは」（2026-12-24・自作ライブラリ・工事中・noindex）。正本は `READER-shape-of-debt.md`（`pd/reader/shape-of-debt.html`）。五つの負債への当てはめは `debt-shapes/` |
+| `project-pattern-adapter/` | 「プロジェクトのデザインパターン：アダプター」（2026-12-24・やり方・工事中・noindex）。正本は `READER-project-pattern-adapter.md`（`pd/reader/project-pattern-adapter.html`）。デザインパターンの定義は `design-patterns/`、このサイトでの使われ方は `site-about/` |
+| `project-pattern-facade/` | 「プロジェクトのデザインパターン：ファサード」（2026-12-24・やり方・工事中・noindex）。正本は `READER-project-pattern-facade.md`（`pd/reader/project-pattern-facade.html`）。対になるやり方は `project-pattern-adapter/`、デザインパターンの定義は `design-patterns/` |
+| `creation-framework-patterns/` | 「創造の現状分析フレームワークの使い方：情報のデザインパターン」（2026-12-26・題は仮・やり方・工事中・noindex・ほかのページからリンクしない）。正本は `READER-creation-framework-patterns.md`（`pd/reader/creation-framework-patterns.html`）。縁（何と何がぶつかっているか）から GoF の 23 のパターンを引く |
+| `asis-tobe-loops/` | 「プロジェクトデザインフローの作り方」（はじめの題は「As-Is から To-Be への途中で、ずれに気づいたら」・2026-12-24・自作ライブラリ・随時更新中）。正本は `READER-asis-tobe-loops.md`（`pd/reader/asis-tobe-loops.html`）。As-Is/To-Be 分析そのものの説明と来歴は `flow-patterns/READER-situation-analysis.md` |
+| `design-words/` | 「デザインルールとかデザインパターンとか、言葉をどう使い分けるの？」（2026-12-25・工事中・noindex）。言葉の意味と、選ぶときの決まりの正本は `design-words.json`、文の正本は `READER-design-words.md`（`pd/reader/design-words.html`） |
+| `design-rules/` | 「プロジェクトデザインの方法のデザイン」（2026-12-25・目次・工事中・noindex）。正本は `READER-design-rules.md`（`pd/reader/design-rules.html`）。三段のループ図の 3 に当たるやり方を集める目次。図の正本は `asis-tobe-loops/` と `pd/src/content/design-flow-make.json` |
+| `what-to-use-when/` | 「こんなときは」（2026-12-26・目次・工事中・noindex）。正本は `READER-what-to-use-when.md`（`pd/reader/what-to-use-when.html`）。困りごとから、このサイトのやり方と見方のページを逆引きする目次 |
+| `metadesign/` | 「メタデザインとは」（副題「デザインの進め方や環境を、デザインする」・2026-12-26・随時更新中・標準ライブラリ）。正本は `READER-metadesign.md`（`pd/reader/metadesign.html`）。読めた原典と、載せなかった原典のわけは `README.md` |
+| `metadesign-names/` | 「メタデザインを、名前で読み分ける」（2026-12-26・随時更新中・アダプタ）。正本は `READER-metadesign-names.md`（`pd/reader/metadesign-names.html`）。用語の付け方の決まりは `README.md` |
+| `letting-design/` | 「デザインさせる方法」（2026-12-26・やり方・工事中・noindex）。正本は `READER-letting-design.md`（`pd/reader/letting-design.html`） |
+| `similar-guides/` | 「プロジェクトを設計する人のためのガイド」（2026-12-24・目次・工事中・noindex・#285）。正本は `READER-project-guides.md`（`pd/reader/project-guides.html`）。ガイドごとの目次から当たるページへつなぐ「〜に接続する」は `READER-guide-*.md`（Essence・Disciplined Agile・ICB4・Praxis・PM²・DS-120・プロジェクト憲章の作成の七枚。`pd/reader/guide-*.html`）。調べの記録は `SURVEY-similar-guides-20261224.md` |
 | `debt-shapes/` | 「負債の形を、技術・経営・心・理解に当てる」（2026-12-20・アダプタ・工事中・noindex）。正本は `READER-debt-shapes.md`（`pd/reader/debt-shapes.html`） |

@@ -299,6 +299,12 @@
       k.hidden = false;
       /* 畳み（段階の特徴の段階ごとなど）を小窓で開いたときは、開いて見せる（2026-12-11・まとめのページの根拠の列） */
       if (k.tagName === 'DETAILS') k.open = true;
+      /* 本文に出さない説明（hidden の <details>。図の読み方など）は、畳みの枠と題を外して中身だけを見せる。題は小窓の頭にある（2026-12-25） */
+      if (el.hidden && k.tagName === 'DETAILS' && titleEl.textContent) {
+        var plain = document.createElement('div');
+        Array.prototype.slice.call(k.children).forEach(function (c) { if (c.tagName !== 'SUMMARY') plain.appendChild(c); });
+        k = plain;
+      }
       Array.prototype.forEach.call(k.querySelectorAll('[id]'), function (x) { x.removeAttribute('id'); });
       /* 写した先のページの中のリンク（#…）は、そのページへのリンクに直す */
       Array.prototype.forEach.call(k.querySelectorAll('a[href^="#"]'), function (x) {
@@ -320,7 +326,17 @@
   /* 1d. ?peek=跳び先 で開いたら、読み込んだあとに同じ小窓を開く。ほかのサイトのページは読まない */
   (function () {
     var k = new URLSearchParams(location.search).get('peek');
-    if (!k) return;
+    if (!k) {
+      /* 本文に出さない説明（図の読み方など）を #id で指して来たら、呼ぶ印の所まで送り、その小窓を開く。隠れているので、送る先が無いため（2026-12-25） */
+      var id = '';
+      try { id = decodeURIComponent(location.hash.slice(1)); } catch (e) { return; }
+      var hid = id && document.getElementById(id);
+      if (!hid || !hid.hidden || !peekable(hid)) return;
+      var mk = Array.prototype.filter.call(document.querySelectorAll('a.info-i'), function (x) { return x.getAttribute('href') === '#' + id; })[0] || null;
+      if (mk) mk.scrollIntoView({ block: 'center' });
+      openPeek(hid, mk);
+      return;
+    }
     if (k.charAt(0) === '#') {
       var el = document.getElementById(k.slice(1));
       if (peekable(el)) openPeek(el, null);

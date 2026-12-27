@@ -30,7 +30,7 @@ Words of the mind such as psychological safety and GRIT are often written about,
 
 Where does vision come from?
 
-The order often shown as the way to run a business is to first research the market and draw up a vision, and then start moving. There is research that looked at how experienced entrepreneurs proceed. Dew, Sarasvathy and colleagues gave 27 entrepreneurs, who had founded several companies and had more than 15 years of experience, and 37 students at a business school (MBA), the same task of starting a business with a new product, and asked them to think aloud. Many of the entrepreneurs rejected methods of market research such as questionnaires. Those who said they did not believe the market forecast figures written in the task were 15 of the 27 entrepreneurs and 2 of the 37 students. One entrepreneur, answering the task, said that instead of research such as questionnaires, he would first go and sell, making the selling itself the market research, even before the machine existed.
+The order often shown as the way to run a business is to first research the market and draw up a vision, and then start moving. There is research that looked at how experienced entrepreneurs proceed. Dew, Sarasvathy and colleagues gave 27 entrepreneurs, who had founded a company, stayed with it for more than ten years and taken it to a public offering, and 37 students at a business school (MBA), the same task of starting a business with a new product, and asked them to think aloud. Many of the entrepreneurs rejected methods of market research such as questionnaires. Those who said they did not believe the market forecast figures written in the task were 15 of the 27 entrepreneurs and 2 of the 37 students. One entrepreneur, answering the task, said that instead of research such as questionnaires, he would first go and sell, making the selling itself the market research, even before the machine existed.
 
 The view this study rests on is called effectuation (it is also placed in the table of "[What has management studies seen as the driving source?](ldd-drivers-en.html#ldd-management)"). It is the view of starting from the means at hand and producing new ends. Dew and colleagues compare it to the difference between a cook who makes a dish by following a recipe and a cook who imagines what dishes can be made from the ingredients at hand, and see the thinking of experienced entrepreneurs as the latter form.
 
@@ -38,7 +38,9 @@ pjdhiro says something close to this form in self-introductions.
 
 <div id="ldd-kousou-faces">
 
-<a id="ldd-housekeeper"></a><strong>pjdhiro's experience (translated by Claude):</strong> When I introduce myself, I often say that I'm good at the kind of things a housekeeper does. I think there is an image of people who lead projects as strong people who have a vision of the future, have a conception and a plan for getting there, and have forecasts and convictions that pierce through uncertainty, and I'm not that kind of person, so please don't misunderstand. Against uncertainty, it may be a simple process of just doing (going to the site + judging and adapting) recursively.
+<a id="ldd-housekeeper"></a><strong>pjdhiro's experience (translated by Claude):</strong> When I introduce myself, I often say that I'm good at the kind of things a housekeeper does. I think there is an image of people who lead projects as strong people who have a vision of the future, have a conception and a plan for getting there, and have forecasts and convictions that pierce through uncertainty, and I'm not that kind of person, so please don't misunderstand. Against uncertainty, it may be a simple process of just doing (going to the site + judging and adapting) as a post-order recursion.
+
+A post-order recursion goes ahead first and puts things together on the way back. The formula and an example are in [About this site (in Japanese)](about.html#ab-pjdhiro).
 
 A housekeeper puts together what can be done from the ingredients and tools in the house they visit and from how life is going there that day. This can be read as the work of the cook who imagines what dishes can be made from the ingredients at hand. The way of proceeding by repeatedly going to the site, judging and adapting also overlaps with what one entrepreneur in the study by Dew and colleagues said: first go and sell, making the selling itself the market research. It is one aspect: a vision may also take shape at the end of moving. About where vision comes from, pjdhiro also lines up other aspects.
 
@@ -91,13 +93,13 @@ Sources: The study of the task given to entrepreneurs and MBA students: [Dew, Re
 
 <!--OPEN-->
 
-Then where else, besides vision, can this view be used?
+Then where else, besides vision, can the view of Love-Driven Development be used?
 
 When Google's people operations department studied more than 180 teams inside the company, the people doing the analysis expected to find the combination of individual traits and skills that makes an excellent team. The result was different: how members interact, how they structure their work and how they view their contributions were more strongly related to the team's results than who is on the team, and what stood out far above the rest was psychological safety. That term, psychological safety, is now sometimes received in workplaces as if it were a quality inside each individual. It can be read that a way of receiving that sees the goodness of a team as a combination of what lies inside each individual shows both in the researchers' initial expectation and in how the term came to be received once it spread.
 
 <a id="ldd-words"></a><strong>pjdhiro's view (translated by Claude):</strong> I feel that the misunderstandings likely to arise around management buzzwords about the mind could be explained by differences in viewpoint. I think that is a use of Love-Driven Development.
 
-Words about the mind, such as psychological safety, GRIT, intrinsic motivation and negative capability, are often used in management settings. Many are written on the theory side as matters of groups and relationships, yet in the field they tend to be received as abilities, qualities or states inside the person, things to be cultivated, measured or drawn out. From the side this page has been looking from, reassurance, perseverance and motivation are all names given to vortices that field and fluctuation produce, with feet both inside people and between people. Each word works as it is in situations that suit it, and misunderstanding arises at differences in viewpoint.
+Words about the mind, such as psychological safety, GRIT, intrinsic motivation and negative capability, are often used in management settings. Many are written on the theory side as matters of groups and relationships, yet in the field they tend to be received as abilities, qualities or states inside the person, things to be cultivated, measured or drawn out. In the view of Love-Driven Development, reassurance, perseverance and motivation are all names given to vortices that field and fluctuation produce, with feet both inside people and between people. Each word works as it is in situations that suit it, and misunderstanding arises at differences in viewpoint.
 
 <details><summary>More — word by word (definition, common misunderstandings, interpretation from the viewpoint of Love-Driven Development, conditions under which it works)</summary>
 
@@ -199,7 +201,7 @@ Sources: (in Japanese) *Seisenban Nihon kokugo daijiten*, ["わび【侘・詫�
 
 </div>
 
-Then where does intrinsic motivation well up from? The theory does not ask that; it treats it as a tendency acquired in evolution, and studies the conditions that draw it out and sustain it and the conditions that weaken it. This reader has looked one step further there. The view is that people, within the distortion of the field we want to call Love, feel in the body the gap between Love and me as a lack, and are moved by that lack (the chapter "[That is the driving source of projects](ldd-love-en.html#ldd-conclusion)"). In this view, being moved by the interest of the activity itself is also a name given to one of the vortices that this driving produces. pjdhiro sees the same driving as drifting toward results, toward money, fame or power, or toward things that do not turn into money, such as knowledge ([the viewpoint added on the entrepreneur's mind](ldd-drivers-en.html#ldd-drift)). The misunderstanding of intrinsic motivation can be read as lying in taking out from all of this only the ideal direction of growing and learning.
+Then where does intrinsic motivation well up from? The theory does not ask that; it treats it as a tendency acquired in evolution, and studies the conditions that draw it out and sustain it and the conditions that weaken it. The view of Love-Driven Development has looked one step further there. The view is that people, within the distortion of the field we want to call Love, feel in the body the gap between Love and me as a lack, and are moved by that lack (the chapter "[That is the driving source of projects](ldd-love-en.html#ldd-conclusion)"). In this view, being moved by the interest of the activity itself is also a name given to one of the vortices that this driving produces. pjdhiro sees the same driving as drifting toward results, toward money, fame or power, or toward things that do not turn into money, such as knowledge ([the viewpoint added on the entrepreneur's mind](ldd-drivers-en.html#ldd-drift)). The misunderstanding of intrinsic motivation can be read as lying in taking out from all of this only the ideal direction of growing and learning.
 
 <details><summary>More — one aspect of an ideal state, and a psychological state</summary>
 
@@ -219,13 +221,13 @@ The theory also describes ways of moving that, even though driven from within, a
 
 <!--REF:Psychology-->
 
-Sources: [Ryan & Deci (2000)](https://doi.org/10.1037/0003-066X.55.1.68) *American Psychologist* 55(1):68 (positive potential pp.69–70, introjection p.73; the full text was checked on the page "[What is intrinsic motivation?](intrinsic-motivation.html)" (in Japanese)). pjdhiro's two remarks are also placed on that page.
+Sources: [Ryan & Deci (2000)](https://doi.org/10.1037/0003-066X.55.1.68) *American Psychologist* 55(1):68 (positive potential pp.69–70, introjection p.73; the full text was checked on the page "[What is intrinsic motivation?](intrinsic-motivation-en.html)"). pjdhiro's two remarks are also placed on that page.
 
 </details>
 
 </details>
 
-To read the theory of intrinsic motivation, you can go from [What is intrinsic motivation?](intrinsic-motivation.html) (in Japanese) to the paper of Ryan and Deci. The theory of stages can be followed from [What are developmental stages?](developmental-stages.html) (in Japanese).
+To read the theory of intrinsic motivation, you can go from [What is intrinsic motivation?](intrinsic-motivation-en.html) to the paper of Ryan and Deci. The theory of stages can be followed from [What are developmental stages?](developmental-stages.html) (in Japanese).
 
 <a id="ldd-negative-capability"></a>
 
@@ -275,6 +277,8 @@ All three look like two things in opposition. What differs is where, and what co
 </details>
 
 ### Entrepreneurship
+
+🚧 Under construction
 
 <div class="tablefit cols-2">
 

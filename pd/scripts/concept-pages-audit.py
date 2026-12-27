@@ -12,6 +12,7 @@
 食い違いとして見るもの：words の語が mind-state-words.json に無い・その語の page がこのページでない・md の WORD-TABLE の語が
 words に無い・<!--FIGURE:id--> が concept-figures.json に無いか別のページの図・override の部品や値が様式に無い。
 必ず置くかは部品の required で決め、required_by_kind があれば、ページのナレッジタイプ（html の pd-knowledge-type）の値で上書きする（自作ライブラリの「これまでどう言われてきたか」は要るときだけ。設計書 DESIGN-page-kinds.md §8.5・2026-12-17）。
+定義の置き場：一旦の定義の章が、本論のほかの部品より前にあるかを見て、前に無いページを知らせる（concept-pages.md §3・2026-12-26。止めない）。
 """
 import json
 import re
@@ -62,6 +63,21 @@ def detect(md, part):
     return "no"
 
 
+def before_definition(md, parts):
+    """一旦の定義より前に置かれている、本論の部品の名（CP の印で見る）。定義は、印が無ければ、冒頭の札か見出しの所で拾う。拾えなければ None"""
+    d = next(p for p in parts if p["id"] == "definition")
+    m = re.search(r"<!--CP:definition-->", md)
+    if not m:
+        rx = [r'reader-lead__label">' + re.escape(x) + r"</span>" for x in d["detect"].get("label", [])]
+        rx += [r"^#{2,3} .*(?:" + x + ")" for x in d["detect"].get("heading", [])]
+        found = [f for f in (re.search(x, md, re.M) for x in rx) if f]
+        if not found:
+            return None
+        m = min(found, key=lambda f: f.start())
+    ids = re.findall(r"<!--CP:([a-z0-9-]+)-->", md[: m.start()])
+    return [p["ja"] for p in parts if p["section"] == "body" and p["id"] in ids]
+
+
 def _kind(pg):
     """ページのナレッジタイプ（公開の html の pd-knowledge-type）。部品の required_by_kind で、必ず置くかを種類ごとに変える"""
     if not pg.get("html"):
@@ -79,7 +95,7 @@ def audit():
     part_ids = {p["id"] for p in parts}
     word_page = {w["id"]: w["page"] for w in words["words"]}
     fig_page = {f["id"]: f.get("page") for f in figs["figures"]}
-    rows, stale, problems = [], [], []
+    rows, stale, problems, late = [], [], [], []
     for pg in data["pages"]:
         pid = pg["id"]
         for k, v in pg.get("override", {}).items():
@@ -111,6 +127,9 @@ def audit():
                 problems.append(f"{pid}：md の FIGURE:{f} が concept-figures.json に無い")
             elif fig_page[f] != pid:
                 problems.append(f"{pid}：md の FIGURE:{f} は {fig_page[f]} のページの図")
+        front = before_definition(md, parts)
+        if front:
+            late.append((pg["title"], front))
         eff = {k: pg.get("override", {}).get(k, {}).get("value", v) for k, v in auto.items()}
         kind = _kind(pg)
         if kind is None and pg.get("html"):
@@ -119,7 +138,16 @@ def audit():
         missing = [p["ja"] for p in must if eff[p["id"]] == "no"]
         partial = [p["ja"] for p in must if eff[p["id"]] == "partial"]
         rows.append((pg["title"], missing, partial))
-    return data, rows, stale, problems
+    # 穴の表にまだ足していないページ（Love駆動開発の子のページなど）も、定義の章の印を持てば順だけは見る
+    known = {pg["src"] for pg in data["pages"]}
+    for src in sorted((PD / "knowledge/research").glob("**/READER-*.md")):
+        md = src.read_text(encoding="utf-8")
+        if str(src.relative_to(ROOT)) in known or "<!--CP:definition-->" not in md:
+            continue
+        front = before_definition(md, parts)
+        if front:
+            late.append((f"{src.name}（穴の表に無いページ）", front))
+    return data, rows, stale, problems, late
 
 
 def _dump(data):
@@ -151,7 +179,7 @@ def _dump(data):
 
 
 def main():
-    data, rows, stale, problems = audit()
+    data, rows, stale, problems, late = audit()
     holes = sum(len(m) for _, m, _ in rows)
     parts_n = sum(len(p) for _, _, p in rows)
     if "--write" in sys.argv:
@@ -163,7 +191,7 @@ def main():
         stale = []
     if "--count" in sys.argv:
         print(f"必ず置く部品の穴 {holes} か所・部分的 {parts_n} か所（{len(rows)} ページ）。"
-              f"auto が古いページ {len(stale)}・食い違い {len(problems)}"
+              f"定義が本論の頭に無いページ {len(late)}・auto が古いページ {len(stale)}・食い違い {len(problems)}"
               + ("（auto の作り直し：python3 -I pd/scripts/concept-pages-audit.py --write）" if stale else ""))
         return 0
     if "--write" not in sys.argv:
@@ -171,6 +199,8 @@ def main():
             if missing or partial:
                 print(f"{title}：無い {len(missing)}（{'・'.join(missing)}）" + (f"／部分的 {'・'.join(partial)}" if partial else ""))
         print(f"\n必ず置く部品の穴 {holes} か所・部分的 {parts_n} か所（{len(rows)} ページ）")
+    for title, front in late:
+        print(f"定義が本論の頭に無い：{title}（前にある章：{'・'.join(front)}）")
     if stale:
         print(f"auto が古いページ：{'・'.join(stale)}（--write で作り直す）")
     for p in problems:

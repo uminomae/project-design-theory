@@ -19,6 +19,7 @@ SOURCE_HEAD = re.compile(r"(?:正本|Source)\s*[:：]")
 # ここに足すときは、手書きにするわけを設計書に書く
 BAND_HANDWRITTEN = {
     "pd/reader/gravity-love.html",                 # 初版から手書きの読み物。図は canvas
+    "pd/reader/gravity-love-en.html",              # その英語版
     "pd/content/experiments/emotion-sphere.html",  # 3D の試作。html が原稿
     "ks/connection-stability.html",                # 日英が一枚の html
     "ks/signal-layers.html",                       # 同上

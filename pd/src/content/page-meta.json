@@ -81,6 +81,9 @@
   "ai-collab/site-history.html": [
    "instances"
   ],
+  "reader/acceptance-names.html": [
+   "interface"
+  ],
   "reader/acceptance.html": [
    "class"
   ],
@@ -99,7 +102,13 @@
   "reader/anxiety.html": [
    "class"
   ],
+  "reader/asis-tobe-loops.html": [
+   "class"
+  ],
   "reader/beauty.html": [
+   "class"
+  ],
+  "reader/blind-men-elephant.html": [
    "class"
   ],
   "reader/boundary-objects-ai.html": [
@@ -156,6 +165,15 @@
   "reader/creation-definition.html": [
    "class"
   ],
+  "reader/creation-framework-en.html": [
+   "class"
+  ],
+  "reader/creation-framework-patterns.html": [
+   "operations"
+  ],
+  "reader/creation-framework-use-en.html": [
+   "operations"
+  ],
   "reader/creation-framework-use.html": [
    "operations"
   ],
@@ -177,10 +195,22 @@
   "reader/debt.html": [
    "class"
   ],
+  "reader/decision-circle.html": [
+   "class"
+  ],
+  "reader/decision-guide.html": [
+   "operations"
+  ],
   "reader/decision-making.html": [
    "class"
   ],
+  "reader/decision-stopping.html": [
+   "interface"
+  ],
   "reader/defense-mechanisms.html": [
+   "class"
+  ],
+  "reader/design-patterns.html": [
    "class"
   ],
   "reader/design.html": [
@@ -261,6 +291,9 @@
   "reader/gravity-well.html": [
    "class"
   ],
+  "reader/guides-mind.html": [
+   "interface"
+  ],
   "reader/heart-sutra.html": [
    "class"
   ],
@@ -273,10 +306,10 @@
   "reader/hypothesis-thinking.html": [
    "class"
   ],
-  "reader/influences-management.html": [
+  "reader/influences-en.html": [
    "instances"
   ],
-  "reader/influences-psychology.html": [
+  "reader/influences.html": [
    "instances"
   ],
   "reader/information-processing-patterns.html": [
@@ -303,6 +336,9 @@
   "reader/interpretation.html": [
    "class"
   ],
+  "reader/intrinsic-motivation-en.html": [
+   "class"
+  ],
   "reader/intrinsic-motivation-misreadings.html": [
    "interface"
   ],
@@ -316,6 +352,9 @@
    "class"
   ],
   "reader/julia-set.html": [
+   "class"
+  ],
+  "reader/just-feeling.html": [
    "class"
   ],
   "reader/kaken-map.html": [
@@ -405,6 +444,9 @@
   "reader/leadership.html": [
    "class"
   ],
+  "reader/letting-design.html": [
+   "operations"
+  ],
   "reader/life-drivers.html": [
    "class"
   ],
@@ -423,6 +465,9 @@
   "reader/man.html": [
    "interface"
   ],
+  "reader/management-drivers-en.html": [
+   "tests"
+  ],
   "reader/management-drivers.html": [
    "tests"
   ],
@@ -433,6 +478,12 @@
    "class"
   ],
   "reader/metacognition.html": [
+   "class"
+  ],
+  "reader/metadesign-names.html": [
+   "interface"
+  ],
+  "reader/metadesign.html": [
    "class"
   ],
   "reader/method-conditions.html": [
@@ -455,6 +506,9 @@
   ],
   "reader/mind-state-words.html": [
    "tests"
+  ],
+  "reader/mintzberg-schools-en.html": [
+   "interface"
   ],
   "reader/mintzberg-schools.html": [
    "interface"
@@ -498,6 +552,12 @@
   "reader/project-management.html": [
    "class"
   ],
+  "reader/project-pattern-adapter.html": [
+   "operations"
+  ],
+  "reader/project-pattern-facade.html": [
+   "operations"
+  ],
   "reader/project-word-misreadings.html": [
    "tests"
   ],
@@ -509,6 +569,9 @@
   ],
   "reader/psyche-asis-en.html": [
    "operations"
+  ],
+  "reader/psyche-asis-loop.html": [
+   "interface"
   ],
   "reader/psyche-asis-summary.html": [
    "operations"
@@ -540,7 +603,16 @@
   "reader/reasoning.html": [
    "class"
   ],
+  "reader/rotation-multiplication-en.html": [
+   "class"
+  ],
   "reader/rotation-multiplication.html": [
+   "class"
+  ],
+  "reader/saintification.html": [
+   "interface"
+  ],
+  "reader/self-acceptance.html": [
    "class"
   ],
   "reader/self-other-boundary.html": [
@@ -555,6 +627,9 @@
   "reader/shadow.html": [
    "class"
   ],
+  "reader/shape-of-debt.html": [
+   "class"
+  ],
   "reader/shikan.html": [
    "class"
   ],
@@ -562,6 +637,9 @@
    "class"
   ],
   "reader/site-c4.html": [
+   "interface"
+  ],
+  "reader/site-design-patterns.html": [
    "interface"
   ],
   "reader/site-dita.html": [
@@ -593,6 +671,12 @@
   ],
   "reader/stages-defense.html": [
    "interface"
+  ],
+  "reader/state-loop.html": [
+   "class"
+  ],
+  "reader/structural-similarity.html": [
+   "class"
   ],
   "reader/subtraction-kinds.html": [
    "class"
@@ -631,6 +715,9 @@
    "class"
   ],
   "reader/uml.html": [
+   "class"
+  ],
+  "reader/unconscious.html": [
    "class"
   ],
   "reader/unmeasured-abilities.html": [

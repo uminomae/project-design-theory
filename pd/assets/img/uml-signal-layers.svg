@@ -1,27 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 426" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 498" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <rect width="100%" height="100%" fill="#ffffff"/>
-<path d="M20,20 H546 L560,34 V96 H20 Z M546,20 V34 H560" fill="#fffbea" stroke="#334155" stroke-width="1.6"/>
+<a class="uml-link" href="#sl-each" aria-label="読むときの制約を書いた章へ"><title>読むときの制約を書いた章へ</title>
+<path class="uml-link__edge" d="M20,20 H546 L560,34 V96 H20 Z M546,20 V34 H560" fill="#fffbea" stroke="#334155" stroke-width="1.6"/>
+<text class="uml-link__name" x="290.0" y="82" font-size="14" text-anchor="middle" fill="#64748b">読むときの制約</text>
 <text x="290.0" y="52" font-size="14" text-anchor="middle" fill="#0f172a">{どれかを選ぶためでなく、何でないかを切り取る視点として使う}</text>
-<text x="290.0" y="82" font-size="14" text-anchor="middle" fill="#64748b">読むときの制約</text>
+</a>
 <path d="M560,58 H640" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
 <rect x="640" y="20" width="540" height="76" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="910.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
 <text x="910.0" y="76" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">五つの系に当てた八つの見方</text>
-<path d="M20,126 H546 L560,140 V236 H20 Z M546,126 V140 H560" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
-<text x="38" y="154" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">問いごとに見るもの（表の列）</text>
+<a class="uml-link" href="#sl-each" aria-label="見るもの・条件を書いた章へ"><title>見るもの・条件を書いた章へ</title>
+<path class="uml-link__edge" d="M20,126 H546 L560,140 V236 H20 Z M546,126 V140 H560" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<text class="uml-link__name" x="38" y="154" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">問いごとに見るもの（表の列）</text>
 <text x="38" y="184" font-size="15" text-anchor="start" fill="#0f172a">・当たる系</text>
 <text x="38" y="214" font-size="15" text-anchor="start" fill="#0f172a">・こぼれるもの</text>
+</a>
 <path d="M560,146 H600 V78 H640" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
-<path d="M640,126 H1166 L1180,140 V402 H640 Z M1166,126 V140 H1180" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
 <path d="M910.0,96 V126" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path class="uml-link__edge" d="M640,126 H1166 L1180,140 V474 H640 Z M1166,126 V140 H1180" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
 <text x="658" y="154" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">確かめた場合 8</text>
 <text x="1156" y="154" font-size="13" text-anchor="end" fill="#64748b">ページの表から</text>
-<text x="658.0" y="184" font-size="15" text-anchor="start" fill="#0f172a">・1 信号は、予測と誤差があるときに立つ</text>
-<text x="658.0" y="212" font-size="15" text-anchor="start" fill="#0f172a">・2 気づきと抱持は別</text>
-<text x="658.0" y="240" font-size="15" text-anchor="start" fill="#0f172a">・3 「無い」の報告に、持てなかった場合が混ざる</text>
-<text x="658.0" y="268" font-size="15" text-anchor="start" fill="#0f172a">・4 ゼロにする理由は、体の側と心の側</text>
-<text x="658.0" y="296" font-size="15" text-anchor="start" fill="#0f172a">・5 ゼロの場所で湧く信号を「何？」と思う</text>
-<text x="658.0" y="324" font-size="15" text-anchor="start" fill="#0f172a">・6 判断の手前で、感じてしまう</text>
-<text x="658.0" y="352" font-size="15" text-anchor="start" fill="#0f172a">・7 欠けは、落ちていく方向</text>
-<text x="658.0" y="380" font-size="15" text-anchor="start" fill="#0f172a">・8 ずれの基準は、多種類ある</text>
+<a class="uml-link" href="#sl-h1" aria-label="「1 信号は、予測と誤差があるときに立つ」の項目へ"><title>「1 信号は、予測と誤差があるときに立つ」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="160" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="184" font-size="15" text-anchor="start" fill="#0f172a">・1 信号は、予測と誤差があるときに立つ</text>
+</a>
+<a class="uml-link" href="#sl-h2" aria-label="「2 気づきと抱持は別」の項目へ"><title>「2 気づきと抱持は別」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="197" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="221" font-size="15" text-anchor="start" fill="#0f172a">・2 気づきと抱持は別</text>
+</a>
+<a class="uml-link" href="#sl-h3" aria-label="「3 「無い」の報告に、持てなかった場合が混ざる」の項目へ"><title>「3 「無い」の報告に、持てなかった場合が混ざる」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="234" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="258" font-size="15" text-anchor="start" fill="#0f172a">・3 「無い」の報告に、持てなかった場合が混ざる</text>
+</a>
+<a class="uml-link" href="#sl-h4" aria-label="「4 ゼロにする理由は、体の側と心の側」の項目へ"><title>「4 ゼロにする理由は、体の側と心の側」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="271" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="295" font-size="15" text-anchor="start" fill="#0f172a">・4 ゼロにする理由は、体の側と心の側</text>
+</a>
+<a class="uml-link" href="#sl-h5" aria-label="「5 ゼロの場所で湧く信号を「何？」と思う」の項目へ"><title>「5 ゼロの場所で湧く信号を「何？」と思う」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="308" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="332" font-size="15" text-anchor="start" fill="#0f172a">・5 ゼロの場所で湧く信号を「何？」と思う</text>
+</a>
+<a class="uml-link" href="#sl-h6" aria-label="「6 判断の手前で、感じてしまう」の項目へ"><title>「6 判断の手前で、感じてしまう」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="345" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="369" font-size="15" text-anchor="start" fill="#0f172a">・6 判断の手前で、感じてしまう</text>
+</a>
+<a class="uml-link" href="#sl-h7" aria-label="「7 欠けは、落ちていく方向」の項目へ"><title>「7 欠けは、落ちていく方向」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="382" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="406" font-size="15" text-anchor="start" fill="#0f172a">・7 欠けは、落ちていく方向</text>
+</a>
+<a class="uml-link" href="#sl-h8" aria-label="「8 ずれの基準は、多種類ある」の項目へ"><title>「8 ずれの基準は、多種類ある」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="419" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="443" font-size="15" text-anchor="start" fill="#0f172a">・8 ずれの基準は、多種類ある</text>
+</a>
 </svg>

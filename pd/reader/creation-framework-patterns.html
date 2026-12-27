@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/creation-framework-patterns.html を直接編集しないでください。
+  正本:   knowledge/research/creation-framework-patterns/READER-creation-framework-patterns.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  設計で困ったときに、いま何と何がぶつかっているかを五つの語（場・波・縁・渦・束）で見て、合いそうなデザインパターンを探すやり方。五つの手順と二つの例、GoF の 23 のパターンを困りごとから引く表を置いています。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-dita-type" content="pdPractice">
+    <meta name="pd-dita-note" content="読む：pdPractice：設計の困りごとに合うデザインパターンを探すため、見る範囲を決める・縁を一文で書く・表を引く・渦で確かめる・気づきを置く、の五つの手順を順に進む">
+    <title>創造の現状分析フレームワークの使い方：情報のデザインパターン | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/creation-framework-patterns.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="設計で困ったときに、いま何と何がぶつかっているかを五つの語（場・波・縁・渦・束）で見て、合いそうなデザインパターンを探すやり方。五つの手順と二つの例、GoF の 23 のパターンを困りごとから引く表を置いています。">
+    <meta property="og:title" content="創造の現状分析フレームワークの使い方：情報のデザインパターン">
+    <meta property="og:description" content="設計で困ったときに、いま何と何がぶつかっているかを五つの語（場・波・縁・渦・束）で見て、合いそうなデザインパターンを探すやり方。五つの手順と二つの例、GoF の 23 のパターンを困りごとから引く表を置いています。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/creation-framework-patterns.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/home.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="プロジェクトデザイン">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/home.jpg">
+    <meta name="twitter:title" content="創造の現状分析フレームワークの使い方：情報のデザインパターン">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-26">
+    <meta property="article:modified_time" content="2026-12-27">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "創造の現状分析フレームワークの使い方：情報のデザインパターン",
+          "image": "https://uminomae.github.io/project-design-theory/assets/ogp/home.jpg",
+          "description": "設計で困ったときに、いま何と何がぶつかっているかを五つの語（場・波・縁・渦・束）で見て、合いそうなデザインパターンを探すやり方。五つの手順と二つの例、GoF の 23 のパターンを困りごとから引く表を置いています。",
+          "keywords": "創造の現状分析フレームワーク, デザインパターン, GoF, 縁, 渦, 情報の設計, 進め方の設計, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/creation-framework-patterns.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/creation-framework-patterns.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-26",
+          "dateModified": "2026-12-27",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "デザインパターン"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「創造の現状分析フレームワークの使い方：情報のデザインパターン」のページです（工事中）。設計で困ったときに、いま何と何がぶつかっているかを五つの語（場・波・縁・渦・束）で見て、合いそうなデザインパターンを探すやり方。五つの手順と二つの例、GoF の 23 のパターンを困りごとから引く表を置いています。23 のパターンへの当てはめと例は Claude のものです。創造の五段階の仮説が確かめられた証としては読めません。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2026-12-27<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/creation-framework-patterns/READER-creation-framework-patterns.md">GitHub の原稿</a><br>
+                注記：まだ途中のページです。人の校閲はまだです。
+            </div>
+            <header class="reader-hero">
+                <h1>創造の現状分析フレームワークの使い方：情報のデザインパターン <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">何と何がぶつかっているかから、パターンを探す</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="cfp-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が書き、創造の現状分析フレームワークを、デザインパターンを用いる設計の道具として使うやり方を書いています。</p>
+<p>問い：設計で困ったとき、たくさんあるデザインパターンの中から、合いそうなものをどう探せばよいのでしょうか。</p>
+<p>今のところの答え：いま何と何がぶつかっているかを一文で書き、その一文に近いパターンを引きます。</p>
+<p>骨格：五つの語を短く見てから、探す手順と二つの例、23 のパターンを引く表へ進み、最後に、この枠とパターンの似た所を見ます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>デザインパターンは、くり返し出会う設計の問題と、その解き方の組に、名前を付けたものです。名前を覚えていても、目の前の困りごとにどれが合うかは、名前からは分かりません。困りごとの側から、パターンを探すには、どうすればよいのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>創造の現状分析フレームワークは、物事が生まれる動きを、場・波・縁・渦・束の五つの語で見る、pjdhiro の思考の枠組みです。このうちの縁は、異質なものが出会い、ぶつかる境目を指します。</p>
+<p>設計で困っている所には、「変えたい、けれど、変えたくない」のような、ぶつかりがあります。それを縁として一文で書くと、パターンを探す手がかりになります。</p>
+<p>見つけたパターンが合うかどうかは、渦で確かめます。ぶつかった二つが、見分けられるまま、一つとして働くかを見ます。</p>
+<p>ガンマたち四人がまとめた 23 のパターンは、プログラムの設計のためのものです。このページでは、資料や目次のような情報の整理にも、同じ見方を当ててみます。</p>
+</div>
+
+<details id="fig-creation-framework-patterns-uml-props" data-peek hidden><summary>困りごとからパターンを探すときの図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラスの箱の中に、操作を順に行う流れ（アクティビティ図）を描いたもの</li>
+<li>ページの種類（ナレッジタイプ）：やり方（proc）</li>
+<li>クラス：「情報のデザインパターン」</li>
+<li>操作：「1. 範囲を決める」「2. 縁を書く」「3. 表を引く」「4. 渦で確かめる」「5. 気づきを置く」</li>
+<li>クラスを形にするページ：このページ（概念ページは無い）</li>
+<li>行う人：「設計する人」</li>
+<li>順に渡すもの：「困っている一か所」→「縁の一文」→「近いパターン」→「一つとして働く形」→「次の縁」。一巡：一つの困りごとを見るたびに、一巡する</li>
+<li>脇に置くもの：「ほかの候補」（残しておく）</li>
+<li>読み取り元：operations の印と、章・表</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>困りごとからパターンを探すときの図</b> <a class="info-i" href="#fig-creation-framework-patterns-uml-props" aria-label="困りごとからパターンを探すときの図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-creation-framework-patterns-uml" data-zoom data-zoom-title="困りごとからパターンを探すときの図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 610" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="行う人は、設計する人。情報のデザインパターンのクラスの箱の中に、五つの操作を順に行う流れを描いた図。範囲を決めると、困っている一か所が次へ渡る。縁を書くと、縁の一文が渡る。表を引くと、近いパターンが渡り、ほかの候補は残しておく。渦で確かめると、一つとして働く形が渡る。気づきを置くと、次の縁になる。一つの困りごとを見るたびに、一巡する。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(0 130)">
+<rect x="20" y="16" width="1460" height="448" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750.0" y="50" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">情報のデザインパターン</text>
+<line x1="20" y1="68" x2="1480" y2="68" stroke="#334155" stroke-width="2"/>
+<circle cx="68" cy="236" r="13" fill="#0f172a"/>
+<path d="M81.0,236 H113.0 M104.0,230 L113.0,236 L104.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M115.0,236 L132.0,219 L149.0,236 L132.0,253 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<path d="M149.0,236 H173.0 M164.0,230 L173.0,236 L164.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#1-範囲を決める--いま困っている一か所に絞る" aria-label="「1. 範囲を決める」の章へ"><title>「1. 範囲を決める」の章へ</title>
+<rect x="175.0" y="190.0" width="108.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="229.0" y="220.5" font-size="12" text-anchor="middle" fill="#0f172a" font-weight="bold">1.</text>
+<text class="uml-link__name" x="229.0" y="236.1" font-size="12" text-anchor="middle" fill="#0f172a" font-weight="bold">範囲を決める()</text>
+<text x="229.0" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 1</text>
+</a>
+<path d="M283.0,236 H307.0 M298.0,230 L307.0,236 L298.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="309.0" y="204.0" width="70.2" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="344.1" y="232.2" font-size="13" text-anchor="middle" fill="#0f172a">困ってい</text>
+<text x="344.1" y="249.1" font-size="13" text-anchor="middle" fill="#0f172a">る一か所</text>
+<path d="M379.2,236 H403.2 M394.2,230 L403.2,236 L394.2,242" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#2-縁を書く--ぶつかっている二つを一文にする" aria-label="「2. 縁を書く」の章へ"><title>「2. 縁を書く」の章へ</title>
+<rect x="405.2" y="190.0" width="108.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="459.2" y="219.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">2.</text>
+<text class="uml-link__name" x="459.2" y="241.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">縁を書く()</text>
+<text x="459.2" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 1</text>
+</a>
+<path d="M513.2,236 H537.2 M528.2,230 L537.2,236 L528.2,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="539.2" y="204.0" width="70.2" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="574.3" y="230.8" font-size="18" text-anchor="middle" fill="#0f172a">縁の一</text>
+<text x="574.3" y="254.2" font-size="18" text-anchor="middle" fill="#0f172a">文</text>
+<path d="M609.4,236 H633.4 M624.4,230 L633.4,236 L624.4,242" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#3-表を引く--近い行を探す" aria-label="「3. 表を引く」の章へ"><title>「3. 表を引く」の章へ</title>
+<rect x="635.4" y="190.0" width="108.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="689.4" y="219.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3.</text>
+<text class="uml-link__name" x="689.4" y="241.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">表を引く()</text>
+<text x="689.4" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 1</text>
+</a>
+<path d="M689.4,282.0 V328.0 M683.4,318.0 L689.4,328.0 L695.4,318.0" fill="none" stroke="#334155" stroke-width="2"/><rect x="625.4" y="330.0" width="128.0" height="72" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="689.4" y="358.5" font-size="18" text-anchor="middle" fill="#0f172a">ほかの候補</text>
+<text x="689.4" y="386.8" font-size="16" text-anchor="middle" fill="#64748b">残しておく</text>
+<path d="M743.4,236 H767.4 M758.4,230 L767.4,236 L758.4,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="769.4" y="204.0" width="70.2" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="804.5" y="230.8" font-size="18" text-anchor="middle" fill="#0f172a">近いパ</text>
+<text x="804.5" y="254.2" font-size="18" text-anchor="middle" fill="#0f172a">ターン</text>
+<path d="M839.6,236 H863.6 M854.6,230 L863.6,236 L854.6,242" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#4-渦で確かめる--二つが残ったまま一つとして働くか" aria-label="「4. 渦で確かめる」の章へ"><title>「4. 渦で確かめる」の章へ</title>
+<rect x="865.6" y="190.0" width="108.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="919.6" y="220.5" font-size="12" text-anchor="middle" fill="#0f172a" font-weight="bold">4.</text>
+<text class="uml-link__name" x="919.6" y="236.1" font-size="12" text-anchor="middle" fill="#0f172a" font-weight="bold">渦で確かめる()</text>
+<text x="919.6" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
+</a>
+<path d="M973.6,236 H997.6 M988.6,230 L997.6,236 L988.6,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="999.6" y="204.0" width="70.2" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="1034.7" y="232.2" font-size="13" text-anchor="middle" fill="#0f172a">一つとし</text>
+<text x="1034.7" y="249.1" font-size="13" text-anchor="middle" fill="#0f172a">て働く形</text>
+<path d="M1069.8,236 H1093.8 M1084.8,230 L1093.8,236 L1084.8,242" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#5-気づきを置く--次の縁を書いておく" aria-label="「5. 気づきを置く」の章へ"><title>「5. 気づきを置く」の章へ</title>
+<rect x="1095.8" y="190.0" width="108.0" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="1149.8" y="220.5" font-size="12" text-anchor="middle" fill="#0f172a" font-weight="bold">5.</text>
+<text class="uml-link__name" x="1149.8" y="236.1" font-size="12" text-anchor="middle" fill="#0f172a" font-weight="bold">気づきを置く()</text>
+<text x="1149.8" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 1</text>
+</a>
+<path d="M1203.8,236 H1227.8 M1218.8,230 L1227.8,236 L1218.8,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="1229.8" y="204.0" width="70.2" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="1264.9" y="242.5" font-size="18" text-anchor="middle" fill="#0f172a">次の縁</text>
+<path d="M1300.0,236 H1324.0 M1315.0,230 L1324.0,236 L1315.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M1326.0,236 L1343.0,219 L1360.0,236 L1343.0,253 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><text x="1362.0" y="224" font-size="16" fill="#334155">[else]</text>
+<path d="M1360.0,236 H1411.0 M1402.0,230 L1411.0,236 L1402.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<circle cx="1428.0" cy="236" r="15" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="1428.0" cy="236" r="9" fill="#0f172a"/>
+<path d="M1343.0,219 V122 H132.0 V217 M126.0,206 L132.0,217 L138.0,206" fill="none" stroke="#c2410c" stroke-width="2"/><text x="737.5" y="110" font-size="18" text-anchor="middle" fill="#c2410c">[一つの困りごとを見るたびに、一巡する]</text>
+</g>
+<g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="750.0" cy="24" r="11"/><path d="M750.0,35 V64 M730.0,46 H770.0 M750.0,64 L735.0,86 M750.0,64 L765.0,86"/></g>
+<text x="750.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">設計する人</text>
+<path d="M750.0,120 V144 M744.0,133 L750.0,144 L756.0,133" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<text x="764.0" y="139.0" font-size="15" fill="#0f766e">行う</text>
+</svg>
+<figcaption>五つの手順で、何が次へ渡り、何を脇に残すか（印と章から描いた図）</figcaption>
+</figure>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="五つの語を設計で使う" open><summary><h2 class="sec-h2">五つの語を、設計で使う</h2></summary><div class="secbody">
+
+
+<p><a id="cfp-words"></a>五つの語の意味と、設計で見る所を並べます。設計で見る所は、Claude が書きました。</p>
+<div class="tablefit cols-3 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>語</th>
+<th>意味</th>
+<th>設計で見る所</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="語">場</td>
+<td data-label="意味">波が立つ前の、安定した海のような状態</td>
+<td data-label="設計で見る所">いま、困らずに動いている形</td>
+</tr>
+<tr>
+<td data-label="語">波</td>
+<td data-label="意味">場の中に差が生まれ、揺れとして立ち上がる</td>
+<td data-label="設計で見る所">何が変わったか、変えたくなったか</td>
+</tr>
+<tr>
+<td data-label="語">縁</td>
+<td data-label="意味">異質なものが出会い、ぶつかる境目</td>
+<td data-label="設計で見る所">何と何が、両方とも譲れないか</td>
+</tr>
+<tr>
+<td data-label="語">渦</td>
+<td data-label="意味">ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう</td>
+<td data-label="設計で見る所">二つが残ったまま、どう一つとして働くか</td>
+</tr>
+<tr>
+<td data-label="語">束</td>
+<td data-label="意味">新しい形として残る集まり。それがまた次の場になる</td>
+<td data-label="設計で見る所">何が残り、次にどんな困りごとを生みそうか</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>五つの段は、段階を踏んでいるようにも、同時に起きているようにも見えます。順番に進むとも、全部が同時並行だとも言い切れません。設計でも、場から書き始める必要はありません。縁が先に見えたら、縁から書きます。</p>
+</div></details><details class="sec" id="縁からパターンを探す手順" open><summary><h2 class="sec-h2">縁から、パターンを探す手順</h2></summary><div class="secbody">
+
+
+<p><a id="cfp-steps"></a>手順を行うのは、設計する人です。困っている所が一つ見えていれば、始められます。一つの困りごとを見るたびに、一巡します。</p>
+<h3 id="1-範囲を決める--いま困っている一か所に絞る">1　範囲を決める — いま困っている一か所に絞る</h3>
+<p>全体を一度に見ず、いま困っている一か所に絞ります。</p>
+<p>確かめる問いは、次の一つです。</p>
+<ul>
+<li>いま、どこで手が止まっているか。</li>
+</ul>
+<h3 id="2-縁を書く--ぶつかっている二つを一文にする">2　縁を書く — ぶつかっている二つを、一文にする</h3>
+<p>五つの語に当てはめ、「〜したい。けれど、〜は変えたくない」のように、ぶつかっている二つを並べます。</p>
+<p>確かめる問いは、次の一つです。</p>
+<ul>
+<li>二つは、どちらも本当に譲れないものか。</li>
+</ul>
+<h3 id="3-表を引く--近い行を探す">3　表を引く — 近い行を探す</h3>
+<p><a href="#cfp-table">23 のパターンの表</a>の左の列から、書いた一文に近い行を探します。近い行がいくつかあれば、一つを選び、ほかの候補も残しておきます。</p>
+<p>確かめる問いは、次の一つです。</p>
+<ul>
+<li>言い回しでなく、ぶつかり方が近いか。</li>
+</ul>
+<h3 id="4-渦で確かめる--二つが残ったまま一つとして働くか">4　渦で確かめる — 二つが残ったまま、一つとして働くか</h3>
+<p>選んだパターンを、困っている所に当ててみます。</p>
+<p>確かめる問いは、次の二つです。</p>
+<ul>
+<li>二つが見分けられるまま、一つとして働くか。</li>
+<li>片方を消すだけで済まないか。済むなら、パターンは要らないのかもしれません。</li>
+</ul>
+<h3 id="5-気づきを置く--次の縁を書いておく">5　気づきを置く — 次の縁を書いておく</h3>
+<p>出来た形は束になり、次の場になります。</p>
+<p>確かめる問いは、次の一つです。</p>
+<ul>
+<li>その形は、次にどんな縁を生みそうか。</li>
+</ul>
+<h3 id="縁を先に見るわけ">縁を先に見るわけ</h3>
+<p>ガンマは <a href="https://www.artima.com/articles/how-to-use-design-patterns">2005 年の記事</a>で、はじめからパターンを入れるのでなく、問題が分かってきてから使うことを勧めています。縁を先に見る順番は、この勧めと同じ向きです。</p>
+<h3 id="プログラムの例--支払いの会社を替える">プログラムの例 — 支払いの会社を替える</h3>
+<p>Claude が作った例です。</p>
+<ul>
+<li>場：注文の画面から、いまの会社の支払いの仕組みを呼んでいて、動いています。</li>
+<li>波：別の会社に替えることになりました。新しい仕組みは、呼び方が違います。</li>
+<li>縁：注文の画面が求める呼び方と、新しい仕組みの呼び方が、合いません。どちらも書き換えたくありません。</li>
+<li>渦：間に一つ置いて、呼び方を変えます。二つは違うまま、一つの支払いとして働きます。表の Adapter の行です。</li>
+<li>束：間に置いた形が残り、次に会社を替えるときの出発点になります。会社を二つ同時に使うことになれば、そこにまた新しい縁が生まれます。</li>
+</ul>
+<p>至らない形もあります。注文の画面のあちこちに「新しい会社なら」という分かれ道を書き足すと、動きはしますが、二つの呼び方はぶつかったまま残ります。</p>
+<h3 id="情報の整理の例--引き継ぎの資料に入口を付ける">情報の整理の例 — 引き継ぎの資料に、入口を付ける</h3>
+<p>これも、Claude が作った例です。</p>
+<ul>
+<li>場：仕事の資料が五十ほどあり、慣れた人は、どれがどこにあるかを知っています。</li>
+<li>波：新しい人が入ります。</li>
+<li>縁：資料は、込み入ったまま残しておきたい。けれど、新しい人は、簡単に始めたい。</li>
+<li>渦：資料はそのまま残し、手前に、三つの言葉を並べた一枚の目次を置きます。慣れた人は、今までどおり資料をじかに開けます。表の Facade の行です。</li>
+<li>束：目次が、仕事を見渡す新しい形として残ります。資料が増えると、目次と中身がずれる、という次の縁が生まれそうです。</li>
+</ul>
+<p>至らない形は、資料を短い一冊に書き直して、元を捨てることです。簡単にはなりますが、込み入った中身のほうが消えます。</p>
+</div></details><details class="sec" id="23-のパターンを縁から引く" open><summary><h2 class="sec-h2">23 のパターンを、縁から引く</h2></summary><div class="secbody">
+
+
+<p><a id="cfp-table"></a>ガンマたち四人がまとめた 23 のパターンを、縁と渦に当てました。当てたのは Claude です。原典は、五つの語で書いていません。</p>
+<h3 id="作る--物をどう作るか">作る — 物をどう作るか</h3>
+<div class="tablefit cols-3 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>何と何がぶつかるか（縁）</th>
+<th>パターン</th>
+<th>二つが残ったまま、どう一つになるか（渦）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="何と何がぶつかるか（縁）">組になる部品をそろえたい。けれど、どの組を使うかは決め打ちしたくない</td>
+<td data-label="パターン">Abstract Factory</td>
+<td data-label="二つが残ったまま、どう一つになるか（渦）">作るときの口は一つのまま、部品の組をまるごと差し替えられる</td>
+</tr>
+<tr>
+<td data-label="何と何がぶつかるか（縁）">組み立ての手順は同じにしたい。けれど、出来上がりは変えたい</td>
+<td data-label="パターン">Builder</td>
+<td data-label="二つが残ったまま、どう一つになるか（渦）">一つの手順から、違う姿の物が出来る</td>
+</tr>
+<tr>
+<td data-label="何と何がぶつかるか（縁）">共通の流れの中で、物を作る。けれど、何を作るかは、そこでは決められない</td>
+<td data-label="パターン">Factory Method</td>
+<td data-label="二つが残ったまま、どう一つになるか（渦）">流れは上位に、何を作るかの判断は下位に置き、一続きに動く</td>
+</tr>
+<tr>
+<td data-label="何と何がぶつかるか（縁）">同じ物がほしい。けれど、少しずつ変えたい</td>
+<td data-label="パターン">Prototype</td>
+<td data-label="二つが残ったまま、どう一つになるか（渦）">見本を写し、写したものに手を加える</td>
+</tr>
+<tr>
+<td data-label="何と何がぶつかるか（縁）">どこからでも使いたい。けれど、二つあっては困る</td>
+<td data-label="パターン">Singleton</td>
+<td data-label="二つが残ったまま、どう一つになるか（渦）">一つだけ作り、みんながそれを使う（渦に当てにくい。表の後の注）</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<h3 id="組み立てる--物をどう組み合わせるか">組み立てる — 物をどう組み合わせるか</h3>
+<div class="tablefit cols-3 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>何と何がぶつかるか（縁）</th>
+<th>パターン</th>
+<th>二つが残ったまま、どう一つになるか（渦）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="何と何がぶつかるか（縁）">手元の部品の口と、求められる口が合わない</td>
+<td data-label="パターン">Adapter</td>
+<td data-label="二つが残ったまま、どう一つになるか（渦）">どちらも書き換えず、間の一つが口を変える</td>
+</tr>
+<tr>
+<td data-label="何と何がぶつかるか（縁）">使う側から見た形も、中の作り方も、それぞれに変えたい</td>
+<td data-label="パターン">Bridge</td>
+<td data-label="二つが残ったまま、どう一つになるか（渦）">二つを分けたままつなぎ、別々に変えながら、一つとして動かす</td>
+</tr>
+<tr>
+<td data-label="何と何がぶつかるか（縁）">一つの物と、物の集まりは違う。けれど、同じように扱いたい</td>
+<td data-label="パターン">Composite</td>
+<td data-label="二つが残ったまま、どう一つになるか（渦）">部分と全体の区別は残り、扱い方は一つになる</td>
+</tr>
+<tr>
+<td data-label="何と何がぶつかるか（縁）">機能を足したい。けれど、元の物は変えたくない</td>
+<td data-label="パターン">Decorator</td>
+<td data-label="二つが残ったまま、どう一つになるか（渦）">元の物を外から包み、包んだ全体を、元と同じように使う</td>
+</tr>
+<tr>
+<td data-label="何と何がぶつかるか（縁）">中身は込み入っている。けれど、簡単に使いたい</td>
+<td data-label="パターン">Facade</td>
+<td data-label="二つが残ったまま、どう一つになるか（渦）">中身はそのまま残り、手前に一つの入口が付く</td>
+</tr>
+<tr>
+<td data-label="何と何がぶつかるか（縁）">細かな物がたくさん要る。けれど、一つずつ持つと重すぎる</td>
+<td data-label="パターン">Flyweight</td>
+<td data-label="二つが残ったまま、どう一つになるか（渦）">共通の所はみんなで使い、場所ごとに違う所は、使うときに渡す</td>
+</tr>
+<tr>
+<td data-label="何と何がぶつかるか（縁）">本物を使いたい。けれど、遠い、重い、誰にでもは使わせられない</td>
+<td data-label="パターン">Proxy</td>
+<td data-label="二つが残ったまま、どう一つになるか（渦）">代わりの物が本物と同じ口で立ち、要るときに本物へつなぐ</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<h3 id="振る舞う--物どうしがどう働き合うか">振る舞う — 物どうしが、どう働き合うか</h3>
+<div class="tablefit cols-3 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>何と何がぶつかるか（縁）</th>
+<th>パターン</th>
+<th>二つが残ったまま、どう一つになるか（渦）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="何と何がぶつかるか（縁）">頼みたい。けれど、誰が受け持てるかは、頼む側には分からない</td>
+<td data-label="パターン">Chain of Responsibility</td>
+<td data-label="二つが残ったまま、どう一つになるか（渦）">頼みごとを順に渡し、受け持てる相手の所で止まる</td>
+</tr>
+<tr>
+<td data-label="何と何がぶつかるか（縁）">頼む側と、実行する側を、直につなぎたくない</td>
+<td data-label="パターン">Command</td>
+<td data-label="二つが残ったまま、どう一つになるか（渦）">頼みごとが一つの物になり、二つの間で溜めたり、記録したりできる</td>
+</tr>
+<tr>
+<td data-label="何と何がぶつかるか（縁）">人が書く短い文と、機械を動かす手順は、形が違う</td>
+<td data-label="パターン">Interpreter</td>
+<td data-label="二つが残ったまま、どう一つになるか（渦）">文法を決め、書いた文を、そのまま読み解いて動かす</td>
+</tr>
+<tr>
+<td data-label="何と何がぶつかるか（縁）">中の物を順に見たい。けれど、中の作りは見せたくない</td>
+<td data-label="パターン">Iterator</td>
+<td data-label="二つが残ったまま、どう一つになるか（渦）">たどる役を別に置き、作りを知らないまま、順に受け取る</td>
+</tr>
+<tr>
+<td data-label="何と何がぶつかるか（縁）">互いにやりとりが要る。けれど、直につなぐと絡まる</td>
+<td data-label="パターン">Mediator</td>
+<td data-label="二つが残ったまま、どう一つになるか（渦）">それぞれは別のまま、やりとりを一つの仲立ちに集める</td>
+</tr>
+<tr>
+<td data-label="何と何がぶつかるか（縁）">前の状態に戻したい。けれど、中の状態は見せたくない</td>
+<td data-label="パターン">Memento</td>
+<td data-label="二つが残ったまま、どう一つになるか（渦）">状態を、中を見せないまま預け、後で戻す</td>
+</tr>
+<tr>
+<td data-label="何と何がぶつかるか（縁）">一つが変わったら、ほかもそろえたい。けれど、互いの中身には立ち入らせたくない</td>
+<td data-label="パターン">Observer</td>
+<td data-label="二つが残ったまま、どう一つになるか（渦）">変わったことを知らせ、それぞれが自分で合わせる</td>
+</tr>
+<tr>
+<td data-label="何と何がぶつかるか（縁）">同じ一つの物なのに、状態によって振る舞いが違う</td>
+<td data-label="パターン">State</td>
+<td data-label="二つが残ったまま、どう一つになるか（渦）">振る舞いを状態ごとに分け、外からは一つの物のまま使う</td>
+</tr>
+<tr>
+<td data-label="何と何がぶつかるか（縁）">目的は同じ。けれど、やり方は取り替えたい</td>
+<td data-label="パターン">Strategy</td>
+<td data-label="二つが残ったまま、どう一つになるか（渦）">やり方を部品にし、使う側はそのままで差し替える</td>
+</tr>
+<tr>
+<td data-label="何と何がぶつかるか（縁）">手順の骨組みは変えない。けれど、一部の段は場合ごとに違う</td>
+<td data-label="パターン">Template Method</td>
+<td data-label="二つが残ったまま、どう一つになるか（渦）">骨組みの中に空きを残し、違う段だけを下位が埋める</td>
+</tr>
+<tr>
+<td data-label="何と何がぶつかるか（縁）">新しい操作を足していきたい。けれど、要素の作りは変えたくない</td>
+<td data-label="パターン">Visitor</td>
+<td data-label="二つが残ったまま、どう一つになるか（渦）">操作を別にまとめ、要素を回って働かせる</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>注 — どこまで言えるか</summary>
+
+<ul>
+<li>縁は、どの行にも書けました。パターンは、もともと設計の困りごとへの答えなので、書けて当たり前だとも言えます。五つの語が正しい証にはなりません。</li>
+<li>渦に当てにくいのは、Singleton です。一つしか作らないので、「二つが見分けられるのに、一つであるかのよう」という形が、はっきりしません。</li>
+<li>パターンのねらいは、四人の <a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">1993 年の論文</a>の付録の一覧と、カーネギーメロン大学の<a href="https://cmu-17-214.github.io/s2022/slides/20220419-design-patterns-tour.pdf">授業資料</a>で確かめました。1993 年の論文では、Facade は Glue、Decorator は Wrapper、Singleton は Solitaire、Visitor は Walker という名です。</li>
+<li>23 を全部使う必要はありません。ガンマは、全部を使おうとすることを、よくない使い方として挙げています（2005 年の記事）。</li>
+</ul>
+</details>
+
+</div></details><details class="sec" id="この枠とパターンの似た所" open><summary><h2 class="sec-h2">この枠と、パターンの似た所</h2></summary><div class="secbody">
+
+
+<p><a id="cfp-alike"></a>この枠の作りにも、パターンと似て見える所があります。枠をどう使うかの手がかりとして、四つ挙げます。パターンを使って作ったものではありません。</p>
+<div class="tablefit cols-3 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>似て見えるパターン</th>
+<th>設計で、どう使えるか</th>
+<th>添えること</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="似て見えるパターン">Facade</td>
+<td data-label="設計で、どう使えるか">込み入った物事を、五つの語を入口にして見始められる</td>
+<td data-label="添えること">Facade の典型的な例ではありません。そのように使ってみる、という見方です</td>
+</tr>
+<tr>
+<td data-label="似て見えるパターン">State</td>
+<td data-label="設計で、どう使えるか">いまどの段に見えるかで、立てる問いを変えられる</td>
+<td data-label="添えること">State の図で描けるのは、段階を踏んでいるように見える側です。五つの段は、同時に起きているようにも見えます</td>
+</tr>
+<tr>
+<td data-label="似て見えるパターン">Composite</td>
+<td data-label="設計で、どう使えるか">設計の全体も、部分も、同じ五つの語で見られる</td>
+<td data-label="添えること">一度に見る範囲は、一つに決めます</td>
+</tr>
+<tr>
+<td data-label="似て見えるパターン">Template Method</td>
+<td data-label="設計で、どう使えるか">手順の骨組みは決まっていて、中身は設計ごとに埋める</td>
+<td data-label="添えること">五つの語が、いつも順番に現れるとは限りません</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+
+
+<ul>
+<li>縁がどのパターンにも書けることは、この見方が設計に合うからなのか。それとも、困りごとなら何でも縁と書けてしまうからなのか。</li>
+<li>縁の一文が同じでも、合うパターンが違うことがある。何が、それを分けるのか。</li>
+<li>23 のほかに、情報の整理のほうから見つかるパターンはあるのか。</li>
+</ul>
+</div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+
+
+<p>このページは、pjdhiro の依頼で、Claude が書きました（2026-12-26）。五つの語は pjdhiro のもので、語の意味は、創造の五段階の暫定の定義から写しました。この枠を設計の道具として使う見方は pjdhiro によるものです。手順の書き方、二つの例、23 のパターンへの当てはめは Claude が書いたもので、実際の設計で試した記録はまだありません。文責は Claude です。</p>
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>Gamma, E., Helm, R., Johnson, R., &amp; Vlissides, J. (1993). <a href="https://doi.org/10.1007/3-540-47910-4_21">Design Patterns: Abstraction and Reuse of Object-Oriented Design</a>. <em>ECOOP ’93</em>, LNCS 707, 406–431.（<a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">大学の授業のページの写し</a>で読みました）</li>
+<li>Le Goues, C., &amp; Vasilescu, B. (2022). <a href="https://cmu-17-214.github.io/s2022/slides/20220419-design-patterns-tour.pdf">A Quick Tour of all 23 GoF Design Patterns</a>. カーネギーメロン大学の授業資料。</li>
+<li>Venners, B. (2005). <a href="https://www.artima.com/articles/how-to-use-design-patterns">How to Use Design Patterns: A Conversation with Erich Gamma, Part I</a>. Artima.</li>
+</ul>
+</details>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

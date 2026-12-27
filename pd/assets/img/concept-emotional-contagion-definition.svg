@@ -34,7 +34,8 @@
 <text class="uml-link__name" x="125.0" y="215.0" font-size="20" text-anchor="middle" fill="#0f172a">共感</text>
 <path transform="translate(210 186.0) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="201.0" font-size="15" text-anchor="start" fill="#334155">研究での定義を置く節</text>
+<text x="238" y="186.0" font-size="13" text-anchor="start" fill="#334155">情動伝染が研究でどう定義されてきた</text>
+<text x="238" y="201.0" font-size="13" text-anchor="start" fill="#334155">かも、そこで扱う</text>
 <polyline points="230,208.0 476,208.0 540.0,208.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1195.0 40H1408.0L1420.0 52V84H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>

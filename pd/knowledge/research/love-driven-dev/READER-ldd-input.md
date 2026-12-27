@@ -127,7 +127,7 @@ pjdhiro は、[言語や記号や数値は一面の切り取りで、場の渦�
 
 <!--REF:哲学-->
 
-出典：Dewey (1910) *[How We Think](https://www.gutenberg.org/ebooks/37423)*, Chapter I（Project Gutenberg にあるパブリックドメインの D. C. Heath 1910 年の版で本文照合済。第 1 章の第 1 節と第 4 節）／Seibt (2022) "[Process Philosophy](https://plato.stanford.edu/entries/process-philosophy/)", *Stanford Encyclopedia of Philosophy*（公開の項で本文照合済。冒頭の節）／Adcock, Wells & Lawson (2026) "[What is Systems Thinking?](https://sebokwiki.org/wiki/Systems_Thinking_Overview)", *SEBoK*（公開の項の 2026-10-17 の版（版の番号 79415）で本文照合済。節 Thoughts on Systems Thinking。項は同じ月に「Systems Thinking Overview」と改題・改稿され、今の版にこの節は無い。センゲの言い方は Senge 2006, pp.68–69 からの、この項の引用）／IDEO "[Design thinking](https://designthinking.ideo.com/)"（IDEO が公開している頁で本文照合済）／Baldwin & Clark (2000) "[More Than the Sum of Its Parts: The Impact of Modularity on the Computer Industry](https://www.library.hbs.edu/working-knowledge/more-than-the-sum-of-its-parts-the-impact-of-modularity-on-the-computer-industry)", *HBS Working Knowledge*, 2000-09-25（二人の本『Design Rules, Vol. 1』を紹介した対談。HBS が公開している頁で本文照合済。本そのものは読めていない）
+出典：Dewey (1910) *[How We Think](https://www.gutenberg.org/ebooks/37423)*, Chapter I（Project Gutenberg にあるパブリックドメインの D. C. Heath 1910 年の版で本文照合済。第 1 章の第 1 節と第 4 節）／Seibt (2022) "[Process Philosophy](https://plato.stanford.edu/entries/process-philosophy/)", *Stanford Encyclopedia of Philosophy*（公開の項で本文照合済。冒頭の節）／Adcock, Wells & Lawson (2026) "[What is Systems Thinking?](https://sebokwiki.org/wiki/Systems_Thinking_Overview)", *SEBoK*（公開の項の 2026-10-17 の版（版の番号 79415）で本文照合済。節 Thoughts on Systems Thinking。項は同じ月に「Systems Thinking Overview」と改題・改稿され、今の版にこの節は無い。センゲの言い方は Senge 2006, pp.68–69 からの、この項の引用）／IDEO "[Design thinking](https://designthinking.ideo.com/)"（IDEO が公開している頁で本文照合済）／Baldwin & Clark (2000) "[More Than the Sum of Its Parts: The Impact of Modularity on the Computer Industry](https://www.library.hbs.edu/working-knowledge/more-than-the-sum-of-its-parts-the-impact-of-modularity-on-the-computer-industry)", *HBS Working Knowledge*, 2000-09-25（二人の本『Design Rules, Vol. 1』を紹介した対談。HBS が公開している頁で本文照合済）。
 
 </details>
 
@@ -449,9 +449,9 @@ Love駆動開発の章に限らず、報告のスキル 16 のそれぞれに、
 
 ### 段階によって、このやり方はどう読まれるか
 
-<a id="ldd-reading-stages"></a>発達の段階ごとに、このやり方がどう読まれそうかと、その読みのまま使える所を並べます。段階の呼び名は、読み物「<a href="developmental-stages.html#発達の段階は一般にどう分けられているか" data-source-note="stage-names">自我の発達段階とは</a>」の表によります。中の二列は Claude の推測です。どの段階の読みも、そのまま使えます。
+<a id="ldd-reading-stages"></a>発達の段階ごとに、このやり方がどう読まれそうかと、その読みのまま使える所を並べます。段階の呼び名は、読み物「<a href="developmental-stages.html#発達の段階は一般にどう分けられているか" data-source-note="stage-names">自我の発達段階とは</a>」の表によります。右の二列は Claude の推測です。どの段階の読みも、そのまま使えます。
 
-<!--中の二列は Claude の下書きで、pjdhiro がこのままでよいとした（2026-12-17）-->
+<!--右の二列は Claude の下書きで、pjdhiro がこのままでよいとした（2026-12-17）-->
 <div class="tablefit cols-3">
 
 <!--STAGE-TABLE:method-ldd-input-->

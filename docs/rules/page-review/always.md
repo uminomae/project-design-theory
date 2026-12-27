@@ -15,6 +15,7 @@
 | 1-7 | check.sh の「pd：src の JavaScript の構文」 | `pd/src` の文（`site-data.mjs` の各国語の文など）を足したとき。英語の一重引用符（gorilla's）が文字列を閉じるとモジュールごと読めなくなる。HOME の画面では気づきにくいので、確かめ用サーバーで言語の切り替えも押す |
 | 1-8 | `scripts/publish-check.sh --all` | 手元だけの語を足したとき・書庫を入れたとき |
 | 1-9 | `bash scripts/public-page-review.sh` の「直し残し」（`scripts/check-leftovers.py`） | 題・章題・中身を直したのに、前の言い方がほかのページや案内に残る・LLM 向けの所が前のまま。知らせるだけなので、開いて直すか残すかを決める |
+| 1-10 | 同じ `public-page-review.sh` の「HOME の棚と目次のずれ」（`scripts/check-home-toc.py`。全部を見るときは `--all`） | HOME の棚で親の下に並ぶページが、親のページ（目次）の本文に無い・HOME から外したのに目次に残る。触った組だけを出す。わざと並べていないものもあるので止めない |
 
 ## 2. 載せてはいけないもの
 

@@ -5,6 +5,28 @@ status: chapters of Part 8 of the English Love-Driven Development page, moved wi
 date: 2026-12-13
 ---
 
+<div class="reader-lead glow-card" id="ldv-gist"><span class="reader-lead__label">In short</span>
+<p>This page looks at the view of Love-Driven Development from the side of five fields. Claude has put together pjdhiro's view and set it beside the original sources.</p>
+<p>Question: Seen from other fields, where does the view of Love-Driven Development look close, and where does it look different?</p>
+<p>Answer for now: From all five, what looks close is turning first to relations and the field, before the finished form. Differences are starting to show as well.</p>
+<p>Outline: The page goes through education, computer science, philosophy, Zen and mathematics, and in each chapter sets that field's ideas beside this view.</p>
+</div>
+
+<p class="reader-summary__title">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>Love-Driven Development is a view that tries to look one step further back for why goals and motivation arise. Seen from education, computer science, philosophy, Zen and mathematics, where does this view look close, and where does it look different?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>The closeness and the differences are all Claude's readings. Looking alike does not count as grounds for this view.</p>
+<ul>
+<li>Education: methods of learning from one another work on the form of relations in the classroom before the content taught.</li>
+<li>Computer science: a finished system has been seen as copying how the people who make it communicate.</li>
+<li>Philosophy: there are currents that do not cut knowing off from doing, and currents that do not first divide the knower from the known. Each current also has places that look different.</li>
+<li>Zen: the words saying that two things, though divided and named, are not apart look close. Organizing the teachings and setting them side by side is not written yet.</li>
+<li>Mathematics: in a repeated formula, a boundary appears without being drawn first. The difference is that the fixed number in the formula receives nothing from the moving point. In this view, field and vortex affect each other.</li>
+</ul>
+</div>
+
 This page is the chapters "Seen from education", "Seen from computer science", "Seen from philosophy", "Seen from Zen", "Seen from mathematics" of Part 8 of the reader below, "What I Want to Call Love-Driven Development β", moved to a separate page. The surrounding context can be read on the original page.
 
 <div class="reader-linkcards">
@@ -125,7 +147,7 @@ In 2016, Colfer and Baldwin brought together 142 studies. Among studies describi
 
 Many of the four forms have until now been hard to build because the work was heavy. There are experiments in which tasks were finished faster with AI assistance. What they measured was the time taken for the task as a whole, but the work of reading and understanding and the work of writing and rewriting might also be lowered with AI.
 
-- One shared field: even if everyone sees the same thing, if the words and assumptions differ by department, it cannot be read. The open collaborative projects in the fold above were also mostly software, and working directly on the code in progress required the knowledge to read and understand it. In a study that brought AI assistance into a customer support desk, those who improved most were the less experienced people. The authors read this as AI perhaps spreading the hard-to-put-into-words knowledge of skilled people to new people. If AI rephrases and summarizes, the range of people who can understand the work in progress might widen to beyond the specialty.
+- One shared field: even if everyone sees the same thing, if the words and assumptions differ by department, it cannot be read. Open collaborative projects such as open source were also mostly software, and working directly on the code in progress required the knowledge to read and understand it. In a study that brought AI assistance into a customer support desk, those who improved most were the less experienced people. The authors read this as AI perhaps spreading the hard-to-put-into-words knowledge of skilled people to new people. If AI rephrases and summarizes, the range of people who can understand the work in progress might widen to beyond the specialty.
 - Parts that are born and come apart, and seams that can be decided again: making parts and throwing them away, and changing the way of connecting and rewriting both sides, take the work of writing code. There is an experiment in which programmers using AI assistance finished the same task much faster. If the work of rewriting goes down, there is less reason to keep things in a form that cannot be moved once decided.
 - Records for learning, and notices visible to everyone: for everyone to learn what happened takes the work of reading and summarizing many records. Here too, AI seems able to lower the work of reading.
 
@@ -287,7 +309,7 @@ Neither of them writes of pure experience as something that originally has no di
 
 There are differences, too. James did not set the world on a single foundation, and took the transitions that connect one experience to another as real in themselves. Nishida saw the universe as the activity of a single reality, and took opposition and unity as two sides of the same thing.
 
-Laid over this page's image, Nishida's single reality looks close to the field, including the sea and the wind behind the vortex. James sets no foundation behind, so at that point he moves away. Also, James treats purity as a relative term, and writes that words and distinctions come to be fitted to the flow little by little. Laid over this page's image, James's pure experience is closer to the flow to which no name has yet been fitted, and the shapes that have taken a name and hardened are on the side cut out from it. Whether to fit pure experience to the vortex or to the flow is not settled as one even between the two of them.
+Laid over this page's image, Nishida's single reality looks close to the field, including the sea and the wind behind the vortex. James sets no foundation behind, so at that point he moves away. Also, James treats purity as a relative term, and writes that words and distinctions come to be fitted to the flow little by little. Laid over this page's image, James's pure experience is closer to the flow to which no name has yet been fitted, and the shapes that have taken a name and hardened are on the side cut out from it. Whether to fit pure experience to the vortex, to the field behind it, or to the flow before any name is fitted is not settled as one from the way the two of them write, either.
 
 At the end of *An Inquiry into the Good*, Nishida also sees love as the unity of subject and object. To love a thing is to cast off the self and become one with the other; to love a flower is to become one with the flower, he writes. And he continues that to know a thing, one must love it.
 
@@ -403,7 +425,7 @@ Chapter 1 of the *Laozi* begins: the way that can be told is not the constant wa
 
 The phrase "forcing a name on it" looks close to this page's view that people fit names to vortices of a size they can easily recognize. The fish trap and the fish is an image pointing the same way as [the finger pointing at the moon](ldd-concept-en.html#ldd-finger). Stating that there is a distinction and then calling it the transformation of things looks like a way of writing that does not let not-two be read as melting into one. Dwelling on the side of the distinction is this page's reading. The story of the cook Ding can be read not as a story of procedure but as one of a stance acquired through long repetition.
 
-Chapter 48 of the *Laozi* says that those who learn increase day by day, and those who practise the way decrease day by day, and that decreasing and decreasing again, one reaches non-action (*wuwei*). It goes on: through non-action, nothing is left undone. It is a way of speaking that does not mean doing nothing, but that where one does not act, there is nothing that is not done. pjdhiro sees this as letting go of contrivance and control and riding on opportunities like fluctuations of the field, and says that Peirce and he himself are saying the same thing.
+Chapter 48 of the *Laozi* says that those who learn increase day by day, and those who practise the way decrease day by day, and that decreasing and decreasing again, one reaches non-action (*wuwei*). It goes on: through non-action, nothing is left undone. It is a way of speaking that does not mean doing nothing, but that where one does not act, there is nothing that is not done. pjdhiro sees this as letting go of contrivance and control and riding on opportunities like fluctuations of the field, and says that Peirce and he himself are saying the same thing (Peirce's side can be read on "[Peirce's creative love, and abduction](peirce-love-abduction.html)" (in Japanese)).
 
 #### What comes up again and again in the three
 
@@ -487,13 +509,15 @@ Sources: Kuoan, *Shiniu tu song* [Verses on the Ten Oxherding Pictures] (with th
 
 <!--OPEN-->
 
-<a id="ldd-math"></a>Seen from the viewpoint of mathematics, how does the view of this reader look? Where, in the first place, was the shape that remains after something is repeated? If one goes back one step from the shape that remained, is the way it came decided as one? And is the driving source in the depths of what remained, turning without diverging? pjdhiro sees that these questions need the square root (root) of mathematics, which writes down the single step of going back one step.
+<a id="ldd-math"></a>Seen from the viewpoint of mathematics, how does the view of this reader look?
 
 Mathematics gives the impression that when you put a number into a formula, the answer is decided as one. There were mathematicians who studied how a point moves when the same formula is applied again and again. In France, Fatou and Julia studied this problem deeply after the interruption caused by the First World War. Julia, after being badly wounded in the war, received the Grand Prize in mathematics of the Paris Academy of Sciences in 1918 for this research.
 
-The simplest example is repeated squaring. Squaring 0.9 gives 0.81, squaring again gives about 0.66, and repeating it, it comes closer to 0. Starting from 1.1, it grows to 1.21, then about 1.46, and becomes endlessly large. Only 1 stays 1 however many times it is squared. The same thing happens with complex numbers. When a complex number is squared, its distance from the origin is squared and the angle of its direction is doubled (that multiplying complex numbers becomes a rotation is on the prerequisite page "[The multiplication of rotation](rotation-multiplication.html)" (in Japanese)). So points whose distance from the origin is less than 1 go to 0, points whose distance is greater than 1 go endlessly far away, and only the points on the circle of radius 1 remain on the circle. The set of boundary points, like these, where the destinations part when one repeats, is called the Julia set. For repeated squaring, the Julia set is the circle of radius 1. Radius 1 is written nowhere in the formula. Radius 1 appears on the boundary as the result of repeating.
+The simplest example is repeated squaring. Squaring 0.9 gives 0.81, squaring again gives about 0.66, and repeating it, it comes closer to 0. Starting from 1.1, it grows to 1.21, then about 1.46, and becomes endlessly large. Only 1 stays 1 however many times it is squared. The same thing happens with complex numbers. When a complex number is squared, its distance from the origin is squared and the angle of its direction is doubled (that multiplying complex numbers becomes a rotation is on the prerequisite page "[What is the multiplication of rotations?](rotation-multiplication-en.html)"). So points whose distance from the origin is less than 1 go to 0, points whose distance is greater than 1 go endlessly far away, and only the points on the circle of radius 1 remain on the circle. The set of boundary points, like these, where the destinations part when one repeats, is called the Julia set. For repeated squaring, the Julia set is the circle of radius 1. Radius 1 is written nowhere in the formula. Radius 1 appears on the boundary as the result of repeating.
 
-<a id="ldd-julia"></a>In another reader, "[What is decision-making?](decision-making.html#dm-circle)" (in Japanese), a provisional idea of seeing decision-making with a circle of radius 1 and two axes is placed as a chapter under construction. There, the question was left of where people come to know the radius 1 of the circle. About the way of seeing when thinking about this question, pjdhiro says the following.
+Seen this way, three questions arise. Where, in the first place, was the shape that remains after something is repeated? If one goes back one step from the shape that remained, is the way it came decided as one? And is the driving source in the depths of what remained, turning without diverging? pjdhiro sees that these questions need the square root (root) of mathematics, which writes down the single step of going back one step.
+
+<a id="ldd-julia"></a>In another reader, "[Seeing the act of deciding with a circle and two axes (Provisional Idea 1)](decision-circle.html)" (in Japanese), a provisional idea of seeing decision-making with a circle of radius 1 and two axes is placed as a page under construction. There, the question was left of where people come to know the radius 1 of the circle. About the way of seeing when thinking about this question, pjdhiro says the following.
 
 <strong>pjdhiro's view (translated by Claude):</strong> When I think about this question, I end up thinking from the viewpoint of "what remains through diverging". It is not that I have found an answer. Like the Mandelbrot set, where, in the first place, was what fits within a radius like r=1? I wonder whether going back up the recurrence relation, as a metaphor for before and after diverging, might give a hint.
 

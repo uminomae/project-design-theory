@@ -63,7 +63,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D10-clini
 **要旨**：抗体を作る細胞は多くのクローンからなり、抗原は合うクローンを選んで増やす、という説です。Burnet は 1957 年の短い論文で示し、1959 年の講義録で詳しく論じました。抗体の遺伝子が体細胞で組み換わることは、穂積と利根川が 1976 年に、κ 鎖の V と C の遺伝子について示しました。
 
 **一次情報**：
-- Burnet, F. M. (1959). *The Clonal Selection Theory of Acquired Immunity*. Cambridge University Press. 台帳に行がある。archive.org `clonalselectiont00burn`（https://archive.org/details/clonalselectiont00burn）。手元の PDF で pp.49–62 と p.34 を読んだ。
+- Burnet, F. M. (1959). *The Clonal Selection Theory of Acquired Immunity*. Cambridge University Press. 台帳に行がある。archive.org `clonalselectiont00burn`（https://archive.org/details/clonalselectiont00burn ）。手元の PDF で pp.49–62 と p.34 を読んだ。
 - Tonegawa, S. (1987). Somatic generation of immune diversity（ノーベル講演）。台帳に行がある。手元の PDF で pp.381–386・pp.393–394・pp.400–401 と文献表を読み、全文を 10 の 11 乗の数の書き方で検索した。
 
 **照合の状態**：提唱の短い論文 Burnet（1957）は無料で読める写しが見つからず、書誌だけを確かめたので、同じ著者の 1959 年の講義録で代替しています。本文照合済（Burnet 1959、Tonegawa 1987）。体細胞での組み換えを示した Hozumi & Tonegawa（1976。講演の文献 16）と、報告が引く総説 Tonegawa（1983）は、要旨（Europe PMC）までしか読めていない要旨照合済なので、同じ著者のノーベル講演（1987）で代わりにしています。

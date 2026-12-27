@@ -347,6 +347,19 @@ body.reader-flow .reader-article .tablefit.cols-3 th:first-child,
 body.reader-flow .reader-article .tablefit.cols-3 td:first-child { width: 32%; }
 body.reader-flow .reader-article .tablefit.cols-3 th:nth-child(2),
 body.reader-flow .reader-article .tablefit.cols-3 td:nth-child(2) { width: 30%; }
+/* 事例を並べる表（名とねらい・事例・違う所）：真ん中の列を広く取り、行の高さを詰める（2026-12-24） */
+@media (min-width: 601px) {
+    body.reader-flow .reader-article .tablefit.cases th:first-child { width: 27%; }
+    body.reader-flow .reader-article .tablefit.cases th:nth-child(2) { width: 51%; }
+    body.reader-flow .reader-article .tablefit.years th:first-child { width: 32%; }
+    /* パターン × 三つの視点（四列） */
+    body.reader-flow .reader-article .tablefit.cases.four th:first-child { width: 23%; }
+    body.reader-flow .reader-article .tablefit.cases.four th:nth-child(2) { width: 25%; }
+    body.reader-flow .reader-article .tablefit.cases.four th:nth-child(3) { width: 30%; }
+    /* 三列目に文が入る表（デザインパターンとは）：三列目も広く取る */
+    body.reader-flow .reader-article .tablefit.cases.even th:first-child { width: 22%; }
+    body.reader-flow .reader-article .tablefit.cases.even th:nth-child(2) { width: 43%; }
+}
 body.reader-flow .reader-article .tablefit.cols-4 th:first-child,
 body.reader-flow .reader-article .tablefit.cols-4 td:first-child { width: 22%; }
 body.reader-flow .reader-article .tablefit.cols-4 th:nth-child(2),
@@ -457,6 +470,11 @@ body.reader-flow .reader-article details.acc h5 + p { margin-top: 2px; }
 /* 二列の項目表（概念ごとの 出どころ／考え方／よく効く場面／届かないところ。pjdhiro 2026-11-04 #20「２列三行がいい」） */
 body.reader-flow .reader-article .tablefit.cols-2 th:first-child,
 body.reader-flow .reader-article .tablefit.cols-2 td:first-child { width: 28%; color: var(--mute); }
+/* 英語のページ：大文字で始まる語（Interpretation など）はブラウザがハイフンで折らないので、狭い幅では左の列に一語が入る幅を取る */
+@media (max-width: 600px) {
+    html[lang="en"] body.reader-flow .reader-article .tablefit.cols-2 th:first-child,
+    html[lang="en"] body.reader-flow .reader-article .tablefit.cols-2 td:first-child { width: 38%; }
+}
 body.reader-flow .reader-article details.acc .tablefit.cols-2 .tablewrap { margin: 6px 0 14px; }
 
 /* ===== 章と章のあいだの転回点（正本 MD の <!--TURN-->。章を閉じていても見える。#20） ===== */
@@ -605,6 +623,8 @@ body.reader-flow .reader-article .cp-stage-tools { display: flex; flex-wrap: wra
 body.reader-flow .reader-article a.cp-stage-tools__btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid var(--glass-border-faint); background: var(--glass-bg-faint); color: var(--navy); border-radius: 99px; text-decoration: none; font-weight: 500; }
 body.reader-flow .reader-article a.cp-stage-tools__btn:hover { color: var(--gold); }
 body.reader-flow .reader-article a.cp-stage-tools__btn:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+/* UML全体図：図だけのページは、図が読めるよう読書の欄を広げる（2026-12-27） */
+body.reader-flow.uml-overview-page .reader-wrap { max-width: 1280px; }
 body.reader-flow .jump-back {
     position: fixed;
     left: 16px;
@@ -907,14 +927,14 @@ ul.cell-list li { margin: 0 0 .2em; }
 .fig-zoom-modal__many > svg { display: block; flex: 1 1 22rem; max-width: 40rem; height: auto; }
 @media (max-width: 700px) { .fig-zoom-modal__body > img, .fig-zoom-modal__body > svg { width: max(600px, calc((100dvh - 5rem) * var(--fz-ar, 1.24))); } }
 /* クラス図の箱と性質の行は押せるリンク。スマホの拡大では 1 単位 1px 以上（図の幅 1440 を 1440px）で出し、いちばん低い箱（高さ 44）も 44px を下回らない（DESIGN-RULES のタッチターゲット・2026-12-19。図の幅が広がったので 2026-12-23 に 1080px から直した） */
-@media (max-width: 700px) { .fig-zoom-modal__body > svg:has(a.uml-link) { width: max(1440px, calc((100dvh - 5rem) * var(--fz-ar, 1.24))); } }
+@media (max-width: 700px) { .fig-zoom-modal__body > svg:not(.uml-system):has(a.uml-link) { width: max(1440px, calc((100dvh - 5rem) * var(--fz-ar, 1.24))); } }
 /* つながりの全部をたどるフル版の図（uml_system_map.py）：縦に長いので、画面の高さに縮めず、字の読める幅で開いて送る（2026-12-23） */
 .fig-zoom-modal__body > svg.uml-system { width: max(100%, 1700px); margin: 0; }
 /* 低い横向き（スマートフォンを横にしたとき）は、幅いっぱいに出して縦に送る。高さに合わせると字が 3 分の 1 ほどに縮み読めないため。
    クラス図は上と同じく 1440px を下回らない（HOME の流れの図の拡大と同じ決まり・2026-12-22） */
 @media (orientation: landscape) and (max-height: 500px) {
     .fig-zoom-modal__body > img, .fig-zoom-modal__body > svg { width: 100%; }
-    .fig-zoom-modal__body > svg:has(a.uml-link) { width: max(1440px, 100%); }
+    .fig-zoom-modal__body > svg:not(.uml-system):has(a.uml-link) { width: max(1440px, 100%); }
 }
 
 /* 箇条書きにした図の添え書きは左にそろえる（真ん中寄せの箇条は読みにくい・2026-12-12） */
@@ -953,5 +973,6 @@ body.reader-flow .ah-ref__kind {
     font-style: italic;
     font-weight: 600;
 }
+body.reader-flow .reader-article a.info-i[href]:not(.reader-linkcard):not(.ac-card)::after { content: none; }  /* 読み方をほかのページから呼ぶ i にも、行き先の紙の印を重ねない（2026-12-25） */
 .reader-article a.info-i:hover,
 .reader-article a.info-i:focus-visible { color: var(--text, inherit); border-color: currentColor; }

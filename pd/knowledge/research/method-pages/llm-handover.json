@@ -260,7 +260,7 @@
         },
         "スケールを混ぜない：一つの範囲の中で当てはめます。違う時間や範囲で見えたものを、同じ五つの段の中に並べないでください。",
         "当てはめすぎない：どの段にも収まらない所は、収まらないまま残します。五つがそろわないことも、そのまま答えとして扱ってください。",
-        "例の出どころを分ける：会議の一例は Claude が作った例で、実際の出来事の記録ではありません。さまざまな分野のたとえは概念ページにあり、構造が似ていると見ているだけで、同じ法則だとは言っていません。",
+        "例の出どころを分ける：『ブレーメンの音楽隊』の例は、物語の筋を Claude が五つの語に当てはめたもので、この物語の解釈の定説ではありません。さまざまな分野のたとえは概念ページにあり、構造が似ていると見ているだけで、同じ法則だとは言っていません。",
         {
           "href": "#cfu-stages",
           "text": "段階ごとの読みを一つに丸めない：「[[段階によって、このやり方はどう読まれるか]]」の表の読みは、どれもそのまま使える読みです。"
@@ -268,6 +268,26 @@
         {
           "href": "#cfu-ai",
           "text": "いつ使うか・何を返すかは、巻末の節「[[AI がこのページを使うとき]]」にあります。"
+        }
+      ]
+    },
+    "creation-framework-use-en.html": {
+      "lang": "en",
+      "items": [
+        {
+          "href": "creation-framework-en.html",
+          "text": "Keep the places of the definitions apart: the provisional definition of the five stages, and the testing of the hypothesis, are in \"What Is Creation\"; the definition as a frame for analysis is in \"[[Current State Analysis Framework for Creation]]\". Do not cite the example on this page as a result of the testing."
+        },
+        "Do not mix scales: apply the words within one range. Do not line up what was seen over a different time or range within the same five stages.",
+        "Do not force the fit: leave what fits no stage as not fitting. If the five are not all there, treat that as an answer as it is.",
+        "Keep the origins of the examples apart: in the example of The Bremen Town Musicians, Claude applied the five words to the plot of the story; it is not an established interpretation of the story. The analogies from various fields are on the page that defines the framework, and only say that the structures look similar, not that the same law is at work.",
+        {
+          "href": "#cfu-stages",
+          "text": "Do not fold the readings by stage into one: each reading in the table \"[[How this method might be read, depending on the reader's stage of development]]\" can be used as it is."
+        },
+        {
+          "href": "#cfu-ai",
+          "text": "When to use it and what to return are in the closing section \"[[When an AI uses this page]]\"."
         }
       ]
     },
@@ -304,9 +324,9 @@
     "emotional-processing-mine.html": {
       "lang": "ja",
       "items": [
-        "一事例として読む：pjdhiro 一人の事例です。一般の法則や、治療・診断の手引きとして読まないでください。",
-        "工事中の段を補わない：段 4（価値）・段 5（消化）・段 6（渡す）には、まだ書かれていない所があります。推測で埋めないでください。",
-        "本人の言葉と Claude の説明を分ける：「pjdhiro の体験：」などのカードが本人の言葉で、ほかの文は Claude の説明です。",
+        "構造として読む：書いてあるのは、行動の手順でなく、構造の順序です。どの行動で通るかは、人によって違います。要素の解説は「感情処理とは」と各概念ページにあります。流れは pjdhiro の論で、研究の通説や、治療・診断の手引きとして読まないでください。本人の事例は「心の現状分析手法（私の場合）」にあります。",
+        "工事中の所を補わない：消化すること・渡すこと・溜まることには、まだ書かれていない所があります。推測で埋めないでください。",
+        "本人の言葉と Claude の説明を分ける：「pjdhiro の見方：」などのカードが本人の言葉で、ほかの文は Claude の説明です。",
         {
           "text": "段階ごとの読みを一つに丸めない：「[[発達の段階によって、このやり方はどう読まれるか]]」は工事中です。書かれるまで、一つの読みを正しい読みとして補わないでください。",
           "href": "#epm-stages"

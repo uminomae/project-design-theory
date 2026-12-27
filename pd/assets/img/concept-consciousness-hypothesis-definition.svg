@@ -33,7 +33,8 @@
 <text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">情動伝染</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="143.0" font-size="13" text-anchor="start" fill="#334155">図 3・図 8 が、起き方の仮説を描く</text>
+<text x="238" y="128.0" font-size="13" text-anchor="start" fill="#334155">相手から受けるもので自己がどう変わ</text>
+<text x="238" y="143.0" font-size="13" text-anchor="start" fill="#334155">るかを、仮説の図で描く</text>
 <polyline points="230,150.0 476,150.0 631.9,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="survival-trust-signals.html" aria-label="生存と信頼の信号のページへ"><title>生存と信頼の信号のページへ</title>
 <rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>

@@ -80,8 +80,8 @@
 <figcaption>仮説の図：思考の下で動く層と、外に出る態度</figcaption></figure>
 
 - **いちばん上の層**：創造的思考の力を測る PISA の試験が見ている所です。
-- **下の二つの層**：このページが見る所です。羨望という守りの話（「[創造的心理は、何を守っているのか](#cm-guard)」）は、まん中の層に当たります。
-- **右の態度**：心の状態が外に出た所です（「[態度に表れると](#cm-attitude)」）。
+- **下の二つの層**：このページが見る所です。羨望という守りの話は、まん中の層に当たります。
+- **右の態度**：心の状態が外に出た所です。
 
 左の三つの層は pjdhiro の見方で、「[感情処理とは](emotional-processing.html#ep-layers)」にあります。態度の置き方と、層ごとの書き添えは Claude のものです。<!--出どころ:発言 2026-12-11-->
 
@@ -123,7 +123,7 @@
 - **状態と、人の種類**：同じ人が、入ったり出たりする状態として見ています。
 - **心の状態と、出来上がるもの**：この状態なら良いものが生まれる、とは言っていません。
 - **落ち着きと、不安の無さ**：不安があっても、持ちこたえられることを指します。
-- **守りがあることと、創れないこと**：守りが、作ることへ流れる時もあります（「[創造的心理は、何を守っているのか](#cm-guard)」）。
+- **守りがあることと、創れないこと**：守りが、作ることへ流れる時もあります。
 
 <!--UML:constraint 創造的な人と、そうでない人を分ける語と読まない-->
 <!--UML:constraint この状態なら良いものが生まれると読まない-->
@@ -393,7 +393,7 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 
 ### <span class="toc-sec"></span>自分にも創れると思える
 
-前の章の羨望が、作るほうへ流れる面です。「自分は、変われるか」に、「はい」と答えられる時とも言えます（「[向きを分けそうな、二つの問い](#cm-turn)」）。哲学者の三木清は、嫉妬からは何も作られない、自信は自分で物を作ることから生まれる、と書きました。
+前の章の羨望が、作るほうへ流れる面です。「自分は、変われるか」に、「はい」と答えられる時とも言えます。哲学者の三木清は、嫉妬からは何も作られない、自信は自分で物を作ることから生まれる、と書きました。
 
 <details><summary>出典</summary>
 
@@ -410,8 +410,7 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 | 一つの見方 | もう一つの見方 |
 |---|---|
 | 足りなさから創る。フロイトは、空想を動かすのは満たされない願いだと書いた | 満ちた所から創る。プラトンの『ティマイオス』では、世界の作り手は善く、妬みが無いから創る |
-| 安心が、創造を支える | 新しい考えは人を脅かし、それに持ちこたえた時に両方が育つ。ビオンの見方として紹介されている |
-| 支えられた経験が、先にある | 一人で進んだあとに、似た人が見つかる |
+| 安心が、創造を支える。ロジャーズは、受け入れられ、外から評価されない安心を、創造の生じやすい条件に置いた | 新しい考えは人を脅かし、それに持ちこたえた時に両方が育つ。ビオンの見方として紹介されている |
 
 </div>
 
@@ -419,6 +418,7 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 
 - Freud, S. (1908). [Der Dichter und das Phantasieren](https://www.gutenberg.org/ebooks/28863)
 - Plato. [*Timaeus*](https://classics.mit.edu/Plato/timaeus.html)（B. Jowett 訳）
+- Rogers, C. R. (1954). Toward a Theory of Creativity（[1970 年の論集への再録の写し](https://gwern.net/doc/psychology/writing/1970-vernon-creativity.pdf)で読みました）。引いた所：p.147
 - 青柳寛之「[ビオンにおける Container/Contained 論の変遷](https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/c9c88ae7-9f94-4bc9-8766-c12a78368f34/content)」『京都大学教育学部紀要』43。引いた所：pp.122–124
 
 </details>
@@ -506,11 +506,10 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 
 #### <a id="cm-refuse"></a>支えを受け取れない時は
 
-三つの所から見られそうです（並べたのは Claude）。
+二つの所から見られそうです（並べたのは Claude）。
 
 - **どう聞こえるか。** 発達心理学者のクック＝グロイターの記述では、批判は、ある段階では人そのものへの叱責に聞こえ、別の段階では役立つ情報になります（「[発達段階とは](developmental-stages.html#段階ごとに同じ言葉の意味はどう違うか)」）。
 - **だれから、何を受け取るか。** 自分よりできる同僚に仕事を手伝ってもらう場面を読むと、立場が脅かされる感じが強まり、それが羨みとつながっていました。愚痴を聴いてもらう場面では、強まっていません。創造は測っていない実験です。
-- **要らないと感じるか。** ウィニコットは、世話が当てにならないと、考える働きが母に取って代わり、母を要らなくすることがある、と書きました。
 
 受け取らないことが、いつも守りとは限りません。相手が本当に見下している時は、断るほうが理にかなっています。創る場面で、入れない時と受け取れない時を比べた研究は、見つけていません。
 
@@ -543,12 +542,15 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 
 手がかりの一つは、うまくいかない時にも関わりが残ると思えることかもしれません（見立て）。出来が悪くても受け入れてくれる仲間のことを書いた子どもは、三週間あとに低い成績を受け取った時、恥や弱さの感じが弱めでした。
 
-褒められることや居心地の良さは、同じようには働かない時があります。
+褒められることは、同じようには働かない時があります。「君は最高」と褒められた子どもは、そのあと負けると、恥を感じやすくなりました。自信の低い子で、とくに強く出ています。
 
-- **褒められる**：「君は最高」と褒められた子どもは、そのあと負けると、恥を感じやすくなりました。自信の低い子で、とくに強く出ています。
-- **居心地が良い**：学生の話し合いで、同じ顔ぶれの組は居心地が良くなりました。案は、顔ぶれを入れ替えた組のほうが多く出ています。
+受け入れられている感じに近いのは、居心地の良さより、安心かもしれません（見立て）。親しい間柄の研究をまとめた総説は、相手が自分に要るものを分かっていて、そのために動く気もあると思える時、人は安心する、と書いています。それなら、緊張していても、安心はありえます（見立て）。
 
-受け入れの感じを変えて、創る出来を比べた実験は、見つけていません。
+ロジャーズは、今の状態によらず値打ちのある人として受け入れられると、人は安心を感じ、見せかけが要らなくなり、創造へ向かう、と書きました。心理療法の経験からの論です。
+
+居心地の良さは、案の数と逆を向いた時があります。学生の話し合いで、同じ顔ぶれの組は居心地が良くなりましたが、案は、顔ぶれを入れ替えた組のほうが多く出ました。受け入れの感じを変えて、創る出来を比べた実験は、見つけていません。
+
+自分で自分を受け入れることは、「[自己受容とは](self-acceptance.html)」で見ています。
 
 <details><summary>詳しく — 受け入れと居心地の、実験の数と限り</summary>
 
@@ -562,7 +564,7 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 
 付き合いの長さだけでは、決まらないようです。米国の恋人と夫婦、176 組の調査があります。恋人は、良く評価してくれる相手ほど親密だと答えました。夫婦では、自分で思うとおりに見てくれる相手のほうが親密で、自己評価の低い人でも同じです。この違いは、付き合いの長さでは説明できませんでした。
 
-二次創作の書き手への聞き取りでは、信頼のできた友人になら、「うまくいっていない」と正直に言いやすいと話した人がいます。書き手のほうも、相手がどういうつもりで言っているかを知っています。長い付き合いも、[添えられた一言](#cm-rank)も、「違う」の意図を読む手がかりになるのかもしれません（見立て）。
+二次創作の書き手への聞き取りでは、信頼のできた友人になら、「うまくいっていない」と正直に言いやすいと話した人がいます。書き手のほうも、相手がどういうつもりで言っているかを知っています。長い付き合いも、先生の直しに添えられた一言も、「違う」の意図を読む手がかりになるのかもしれません（見立て）。
 
 親密なら受け入れられている、とも限りません。先の調査では、相手を低く評価した配偶者は、人としても低く見がちでした。
 
@@ -583,7 +585,7 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 
 赤ん坊の泣き声が聞こえていないように見えた、若い母がいました。話を聴いてもらううちに、自分の悲しみを思い出して泣き、赤ん坊を抱き上げるようになります。少ない事例から立てられた仮説です。会社でかわるがわる聴く研修では、燃え尽きの点が下がりました。親しくなったことの働きとは、分けきれていません。
 
-支えは、一人の人の中で終わらず、人から人へ巡るものに見えます。考えに詰まった時の問いは、「いま、心の中の誰の前で考えているのか」と置けそうです。責める声が止まらずつらい時は、一人で戦うより、聴いてくれる人のいる所へ行くほうが、軽い入口になりそうです。
+支えは、一人の人の中で終わらず、人から人へ巡るものに見えます。考えに詰まった時の問いは、「いま、心の中の誰の前で考えているのか」と置けそうです。責める声が止まらずつらい時は、一人で戦うより、聴いてくれる人のいる所へ行くほうが、軽い入口になりそうです（見立て）。
 
 <details><summary>出典</summary>
 
@@ -609,7 +611,6 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 - Kim, S. H., Vincent, L. C., & Goncalo, J. A. (2013). [Outside Advantage: Can Social Rejection Fuel Creative Thought?](https://web.archive.org/web/20191115113323/http://digitalcommons.ilr.cornell.edu:80/cgi/viewcontent.cgi?article=1622&context=articles)（著者の原稿。大学に置かれた版の、Wayback の写し）. *Journal of Experimental Psychology: General*, 142(3), 605–611. [DOI 10.1037/a0029728](https://doi.org/10.1037/a0029728)。引いた所：実験 2
 - Girme, Y. U., et al. (2015). ["All or Nothing": Attachment Avoidance and the Curvilinear Effects of Partner Support](https://web.archive.org/web/20241202163926/https://socialinteractionlab.psych.umn.edu/sites/socialinteractionlab.psych.umn.edu/files/files/2015/2015/Girme%2520et%2520al%2520%2528JPSP%252C%25202015%2529.pdf)（著者の研究室に置かれた版の、Wayback の写し）. *Journal of Personality and Social Psychology*, 108(3), 450–475. [DOI 10.1037/a0038866](https://doi.org/10.1037/a0038866)。引いた所：四つの調査をまとめた分析と、全体の考察
 - Winnicott, D. W. (1951). [Transitional Objects and Transitional Phenomena](https://hegel1313.law.columbia.edu/files/2026/05/winnicott_transitional_objects_and_transitional_phenomena.pdf)（1958 年の論文集の章。大学の授業用の写し）。引いた所：p.237
-- Winnicott, D. W. (1949). [Mind and its Relation to the Psyche-Soma](https://doi.org/10.1111/j.2044-8341.1954.tb00864.x)（リンクは 1954 年の雑誌の版）。読んだのは 1958 年の論文集の章で、上げた人と権利の分からない写しです。引いた所：論文集の pp.246–247
 - Tai, K., Lin, K. J., Lam, C. K., & Liu, W. (2023). [Biting the Hand That Feeds](https://ira.lib.polyu.edu.hk/bitstream/10397/94878/1/Tai_Biting_Hand_Feeds.pdf)（著者の原稿。大学の公開リポジトリ）. *Journal of Applied Psychology*, 108(1), 27–52. [DOI 10.1037/apl0000580](https://doi.org/10.1037/apl0000580)。引いた所：研究 3A
 - Rousseau, J.-J. [*Les Confessions*, Livre IX](https://fr.wikisource.org/wiki/Les_Confessions_(Rousseau)/Livre_IX)（フランス語の原文・Wikisource）。要約は Claude
 - Proust, M. Journées de lecture. [*Pastiches et mélanges*](https://fr.wikisource.org/wiki/Pastiches_et_M%C3%A9langes/Texte_entier)（フランス語の原文・Wikisource。1921 年の版）。要約は Claude
@@ -619,6 +620,8 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 - Kegan, R., Broderick, M., Drago-Severson, E., Helsing, D., Popp, N., & Portnow, K. (2001). [*Toward a New Pluralism in ABE/ESOL Classrooms*](https://www.govinfo.gov/content/pkg/ERIC-ED465014/pdf/ERIC-ED465014.pdf). NCSALL Reports #19。引いた所：pp.306, 313, 318（頁の下に番号が二つあり、目次と合うほうの番号）
 - Brummelman, E., et al. (2014). [Unconditional regard buffers children's negative self-feelings](https://dspace.library.uu.nl/bitstream/handle/1874/379991/Unconditional.pdf?sequence=1). *Pediatrics*, 134(6), 1119–1126. [DOI 10.1542/peds.2013-3698](https://doi.org/10.1542/peds.2013-3698)。オランダの 11〜15 歳、247 人
 - Brummelman, E., et al. (2014). [On feeding those hungry for praise](https://pure.uva.nl/ws/files/22394371/On_feeding_those_hungry_for_praise.pdf). *Journal of Experimental Psychology: General*, 143(1), 9–14. [DOI 10.1037/a0031917](https://doi.org/10.1037/a0031917)。引いた所：研究 2（8〜13 歳、313 人）
+- Reis, H. T., Lemay, E. P., & Finkenauer, C. (2017). [Toward understanding understanding](https://dspace.library.uu.nl/handle/1874/360946). *Social and Personality Psychology Compass*, 11(3), e12308. [DOI 10.1111/spc3.12308](https://doi.org/10.1111/spc3.12308)。引いた所：信頼の節
+- Rogers, C. R. (1954). Toward a Theory of Creativity（[1970 年の論集への再録の写し](https://gwern.net/doc/psychology/writing/1970-vernon-creativity.pdf)で読みました）。引いた所：p.147
 - Nemeth, C. J., & Ormiston, M. (2007). [Creative idea generation: Harmony versus stimulation](https://web.archive.org/web/20230701132014/https://escholarship.org/content/qt72b658w9/qt72b658w9.pdf)（著者の原稿。Wayback の写し）. *European Journal of Social Psychology*, 37(3), 524–535. [DOI 10.1002/ejsp.373](https://doi.org/10.1002/ejsp.373)。米国の女子学生 41 組
 - Nemeth, C. J., et al. (2004). [The liberating role of conflict in group creativity](https://web.archive.org/web/20220131005806/https://escholarship.org/content/qt4k70n7v8/qt4k70n7v8.pdf)（著者の原稿。Wayback の写し）. *European Journal of Social Psychology*, 34(4), 365–374. [DOI 10.1002/ejsp.210](https://doi.org/10.1002/ejsp.210)。引いた所：話し合いの案の数
 - Swann, W. B., Jr., De La Ronde, C., & Hixon, J. G. (1994). [Authenticity and Positivity Strivings in Marriage and Courtship](https://web.archive.org/web/20201028151804/https://labs.la.utexas.edu/swann/files/2016/03/swAPSMC94.PDF)（著者の研究室の頁。Wayback の写し）. *Journal of Personality and Social Psychology*, 66(5), 857–869. [DOI 10.1037/0022-3514.66.5.857](https://doi.org/10.1037/0022-3514.66.5.857)。引いた所：結果と付録 B
@@ -698,13 +701,14 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 - 本や道具や、顔の見えない読み手からの支えは、創り続ける力になるのか。守りになっている時を、本人は見分けられるのか（「[本へ向かうのは](#cm-reading)」）。
 - 無力だと見られていると感じさせずに届く支えは、創る時にも働くのか。
 - 助言が届くのは、自分で求めたからか、受け入れられていると感じるからか（「[教えるのと聴くのは](#cm-teach)」）。
+- 自分を受け入れることが難しい人は、本や道具とのやりとりから、その力を育てられるのか。前に人から受け入れられた経験は、どう関わるのか（「[自己受容とは](self-acceptance.html)」・「[支えの輪に入れない時は](#cm-outside)」）。
 - 「違う」の意図が読めれば、付き合いが浅くても、受け入れられていると感じられるのか（「[「違う」と言われても](#cm-disagree)」）。
 
 ## このページの作り方
 
 <!--CP:how-made-->
 
-精神分析・心理学・教育の論と、創った人の言葉を Claude が読み、重なる所を五つの面に分けました。分け方、面の名、創造の5段階への当てはめは Claude のものです。「見立て」と書いた所も、Claude のものです。羨望を守りと見る仮説は pjdhiro のもので、四つの段・出方・二つの問いの表に並べたのは Claude です。支えを受け取れない時を、移行対象・発達段階・羨望・考える働きによる守りから見る案も pjdhiro のもので、手がかりを探して並べたのは Claude です。引いた pjdhiro の言葉は、どれもほかのページに出ているものです。
+精神分析・心理学・教育の論と、創った人の言葉を Claude が読み、重なる所を五つの面に分けました。分け方、面の名、創造の5段階への当てはめは Claude のものです。「見立て」と書いた所も、Claude のものです。羨望を守りと見る仮説は pjdhiro のもので、四つの段・出方・二つの問いの表に並べたのは Claude です。支えを受け取れない時を、移行対象・発達段階・羨望から見る案も pjdhiro のもので、手がかりを探して並べたのは Claude です。引いた pjdhiro の言葉は、どれもほかのページに出ているものです。
 
 ## 出典
 

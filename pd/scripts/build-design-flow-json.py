@@ -20,6 +20,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+# 図の説明文（読み上げ用の説明も）の正本は一つの JSON（2026-12-25）
+NOTES = json.loads((ROOT / "src/content/figure-notes.json").read_text(encoding="utf-8"))
 FLOWS = [
     (ROOT / "knowledge/research/home-flow-map/DESIGN-FLOW.md", ROOT / "src/content/design-flow.json"),
     (ROOT / "knowledge/research/home-flow-map/NAIVE-FLOW.md", ROOT / "src/content/design-flow-naive.json"),
@@ -28,14 +30,14 @@ FLOWS = [
 ABOUT = ("デザインフローの図。正本は pd/knowledge/research/home-flow-map/{md} で、この JSON は "
          "pd/scripts/build-design-flow-json.py が作る（手で直さない）。描くのは pd/src/ui/design-flow.js。"
          "呼び方：<div data-design-flow{attr}></div> と <script type=\"module\" src=\"(site root)/src/ui/design-flow.js\"></script>。"
-         "href はサイトの根（pd/）から見た行き先。q は小窓に出す pjdhiro の言葉、ql はその札。")
+         "href はサイトの根（pd/）から見た行き先。hrefEn は英語の画面の行き先で、英語版（-en.html）があるページだけに付く。q は小窓に出す pjdhiro の言葉、ql はその札。")
 
 # 表の列の名 → JSON の鍵。数の列は int にする。
 SHAPE_COLS = {"形": "t", "役": "role", "x": "x", "y": "y", "w": "w", "h": "h", "rx": "rx", "cx": "cx", "cy": "cy", "r": "r"}
 ARROW_COLS = {"道筋": "d", "太さ": "w", "注": "_"}
 TEXT_COLS = {"x": "x", "xEn": "xEn", "y": "y", "字": "s", "英字": "sEn", "太さ": "w", "寄せ": "a", "淡さ": "o",
              "役": "role", "行き先": "href", "日本語": "ja", "英語": "en", "見出し": "ql", "言葉": "q", "鍵": "key"}
-TEXT_ORDER = ["x", "xEn", "y", "s", "sEn", "w", "a", "o", "role", "key", "href", "ja", "en", "ql", "q"]
+TEXT_ORDER = ["x", "xEn", "y", "s", "sEn", "w", "a", "o", "role", "key", "href", "hrefEn", "ja", "en", "ql", "q"]
 SHAPE_ORDER = ["t", "role", "x", "y", "w", "h", "rx", "cx", "cy", "r"]
 ARROW_ORDER = ["d", "w", "_"]
 NUM = {"x", "y", "w", "h", "rx", "cx", "cy", "r", "xEn", "s", "sEn"}
@@ -71,6 +73,16 @@ def section(text, name):
     return m.group(1)
 
 
+def href_en(href):
+    """英語版のページがあれば、その行き先を返す。節の id が英語版に無ければ、ページの頭へ"""
+    page, _, frag = href.partition("#")
+    en = ROOT / (page[:-len(".html")] + "-en.html")
+    if not page.endswith(".html") or page.endswith("-en.html") or not en.is_file():
+        return None
+    has = frag and f'id="{frag}"' in en.read_text(encoding="utf-8")
+    return en.relative_to(ROOT).as_posix() + (f"#{frag}" if has else "")
+
+
 def conv(row, cols, order, numeric_w):
     item = {}
     for col, key in cols.items():
@@ -85,6 +97,8 @@ def conv(row, cols, order, numeric_w):
         elif key == "o":
             v = float(v)
         item[key] = v
+    if "href" in item and href_en(item["href"]):
+        item["hrefEn"] = href_en(item["href"])
     return {k: item[k] for k in order if k in item}
 
 
@@ -105,7 +119,7 @@ def build(md):
         "viewBox": base["viewBox"] if base else [num(v) for v in meta["viewBox"].split()],
         "minWidth": base["minWidth"] if base else num(meta["minWidth"]),
         "title": {"ja": meta["題（日本語）"], "en": meta["題（英語）"]},
-        "desc": {"ja": meta["説明（日本語）"], "en": meta["説明（英語）"]},
+        "desc": NOTES["naive" if "NAIVE" in md.name else "flow"]["desc"],
         "shapes": [], "arrows": [], "texts": [],
     }
     if "下地の淡さ" in meta:
@@ -170,10 +184,10 @@ def main():
         json.loads(out)
         if "--check" in sys.argv:
             if not out_path.exists() or out_path.read_text(encoding="utf-8") != out:
-                print(f"{out_path.name} が正本の {md.name} と食い違う：python3 -I pd/scripts/build-design-flow-json.py で作り直す")
+                print(f"{out_path.name} が正本の {md.name}・figure-notes.json と食い違う：python3 -I pd/scripts/build-design-flow-json.py で作り直す")
                 bad = True
             else:
-                print(f"OK: {out_path.name} は {md.name} と合う")
+                print(f"OK: {out_path.name} は {md.name}・figure-notes.json と合う")
             continue
         out_path.write_text(out, encoding="utf-8")
         print(f"WROTE: {out_path.relative_to(ROOT.parent)}（形 {len(data['shapes'])}・矢印 {len(data['arrows'])}・文字 {len(data['texts'])}）")

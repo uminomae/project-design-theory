@@ -1,4 +1,4 @@
-<!-- ja-source-sha: 7e885ec75b6921f4 -->
+<!-- ja-source-sha: ef8e7de2722782e1 -->
 # Five Stages of Creation — English copy of the current definition
 
 This file is the English translation of the part of `five-stages.md` that appears on the "Current Definition" page. The Japanese file is the source. `python3 cs/scripts/build-five-stages.py` builds `cs/reader/five-stages-en.html` from the text below the line. When the Japanese source changes, the build stops and prints a new hash: translate the changed part again and put that hash on the first line.
@@ -53,7 +53,7 @@ A bundle has two sides, and both hold. One is the side that remains as a product
 
 ### Sentences for all five stages
 
-- The five stages do not always proceed in order. They run at the same time and enter into one another.
+- The five stages look like steps taken one after another, and they also look as if they happen at the same time. It cannot be said that they go in order, nor that they all run in parallel.
 - Edge and Vortex happen almost at the same time. Because of this the field sways, and afterwards it becomes a new stability. Even when it seems to happen in an instant, it began when the field started to sway.
 - It can also end without reaching integration. One side may win and it ends there, or it may return to the field while still swaying and wait for the next opposition.
 
@@ -67,7 +67,7 @@ A bundle has two sides, and both hold. One is the side that remains as a product
 
 ### Easy misreadings
 
-- It is easy to read the five stages as one road walked in a fixed order. The five stages do not always proceed in order. They run at the same time and enter into one another.
+- It is easy to read the five stages as one road walked in a fixed order. It is also easy to read them, the other way round, as all running in parallel. The five stages look like steps taken one after another, and they also look as if they happen at the same time; neither can be said for certain.
 - It is easy to read the borders between stages as sharp lines. Just as Edge and Vortex happen almost at the same time, the stages overlap.
 - It is easy to read Edge as any kind of relating. Edge is the border where unlike things meet and collide, and where new relations and laws arise.
 - It is easy to read the "integration" of the Vortex as things mixing until the difference disappears. Integration here means that the two that collided become inseparable while staying distinguishable.

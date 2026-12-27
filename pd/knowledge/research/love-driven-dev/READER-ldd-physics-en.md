@@ -37,7 +37,7 @@ The two chapters of Part 2 borrowed shapes from physics: the [gravity well](grav
 - Awareness, with measuring: while measuring, the measuring side and the measured side are written together as one.
 - Creation, with the fluctuation of the field: a named vortex cannot be cut off from the field.
 
-Each is a shape in which something unseen decides a movement that is seen.
+The driving source and kesson are shapes in which something unseen decides a movement that is seen. Awareness and creation are shapes in which what has been separated and named cannot, from the start, be cut apart.
 
 <details><summary>More — the four explorations and the shapes of physics</summary>
 
@@ -49,7 +49,7 @@ This is where it overlaps with the shape of kesson-driven thinking: a value that
 
 **Awareness and observation.** In the quantum world, measuring can change the state of what is measured. For example, measuring position precisely disturbs momentum. In models of measurement, during measurement the object being measured and a small part of the apparatus (the probe) are taken together as one system, and its change over time is written. After the measurement, only the probe side is measured and read off on the scale. The model writes only this far; it does not write that the observing side and the observed side become inseparable. This page sees this form, writing the two together during measurement, as an analogy overlapping with where metacognition, dividing oneself, ends up.
 
-**Creation and the fluctuations of the field.** In quantum field theory, particles appear as one of the ways a field vibrates (an excitation). Separately, as a matter of fluids, in superfluid helium the flow around a vortex (circulation) appears only in fixed units. In fluids, there are examples where the vortex itself appears as a form that cannot be cut off from the fluid. Both overlap with the shape of creation in which a named vortex cannot be taken out of the field.
+**Creation and the fluctuations of the field.** In quantum field theory, particles appear as one of the ways a field vibrates (an excitation). Separately, as a matter of fluids, in superfluid helium the flow around a vortex (circulation) appears only in fixed units. This page reads this as an example of a vortex that cannot be cut off from the fluid. Both overlap with the shape of creation in which a named vortex cannot be taken out of the field.
 
 <details><summary>Sources</summary>
 
@@ -63,7 +63,7 @@ Sources: Born (1954) Nobel lecture "The statistical interpretation of quantum me
 
 ### Do the wave motion of matter and love follow the same laws?
 
-They can be borrowed because there is one estimate beneath them.
+Behind borrowing the shapes of physics lies one estimate of pjdhiro's.
 
 <strong>pjdhiro's estimate (translated by Claude):</strong> Abstractly, and essentially, my estimate is: don't the wave motion that makes up matter and love in the broad sense follow the same laws of physics? To give an analogy, the wave motion of gravity and elementary particles may be happening in the human body too, and so on. It's a fantasy, though.
 
@@ -81,7 +81,7 @@ In this reader's words: the body receives the magnitude of the value itself, and
 
 <!--REF:Nerves and emotion-->
 
-Sources: [Barrett (2017)](https://doi.org/10.1093/scan/nsw154) "The theory of constructed emotion: an active inference account of interoception and categorization", *Social Cognitive and Affective Neuroscience* 12(1):1 (full text checked against the full text at [PMC5390700](https://pmc.ncbi.nlm.nih.gov/articles/PMC5390700/); the passage on constructing emotions by categorizing sensations with concepts in the section "The computational architecture of the brain is a conceptual system plus pattern generators", the passage that the same sensation can have many causes in footnote 14 on p.7).
+Sources: [Barrett (2017)](https://doi.org/10.1093/scan/nsw154) "The theory of constructed emotion: an active inference account of interoception and categorization", *Social Cognitive and Affective Neuroscience* 12(1):1–23 (full text checked against the full text at [PMC5390700](https://pmc.ncbi.nlm.nih.gov/articles/PMC5390700/); the passage on constructing emotions by categorizing sensations with concepts in the section "The computational architecture of the brain is a conceptual system plus pattern generators", the passage that the same sensation can have many causes in footnote 14 on p.7).
 
 </details>
 

@@ -234,6 +234,53 @@
     }
 }
 
+/* === 図の読み方の小窓（HOME の図の i・2026-12-25）。dialog の働きで開く（src/ui/figure-reading.js） === */
+.fig-reading {
+    width: calc(100% - 3rem);
+    max-width: 560px;
+    max-height: 80vh;
+    margin: auto;
+    padding: 0;
+    overflow-y: auto;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    border-radius: 10px;
+    background: var(--white);
+    color: var(--mid);
+    box-shadow: var(--glass-shadow-modal);
+}
+
+.fig-reading::backdrop {
+    background: rgba(255, 255, 255, 0.6);
+}
+
+.fig-reading__inner {
+    padding: 1.75rem;
+}
+
+.fig-reading .howto-modal__header {
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.fig-reading .modal__close {
+    flex: none;
+}
+
+.fig-reading__list {
+    margin: 0;
+    padding-left: 1.3rem;
+    font-family: var(--sans);
+    font-size: 0.95rem;
+    font-weight: 300;
+    line-height: 1.8;
+}
+
+.fig-reading__list a {
+    color: var(--ink);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+
 /* === How-to Modal === */
 .modal__panel--howto {
     max-width: 720px;

@@ -16,15 +16,16 @@
   var links = [].slice.call(document.querySelectorAll('a[data-import]'));
   if (!links.length) return;
 
+  var en = document.documentElement.lang === 'en';
   var host = document.querySelector('.reader-article') || document.body;
   var dlg = document.createElement('dialog');
   dlg.className = 'peek';
   dlg.setAttribute('aria-labelledby', 'import-title');
   dlg.innerHTML =
     '<div class="peek__head"><p class="peek__title" id="import-title"></p>' +
-    '<button type="button" class="peek__close" aria-label="閉じる">×</button></div>' +
+    '<button type="button" class="peek__close" aria-label="' + (en ? 'Close' : '閉じる') + '">×</button></div>' +
     '<div class="peek__body"></div>' +
-    '<div class="peek__foot"><a class="peek__go" href="#">ページへ移る →</a></div>';
+    '<div class="peek__foot"><a class="peek__go" href="#">' + (en ? 'Go to the page →' : 'ページへ移る →') + '</a></div>';
   host.appendChild(dlg);
   var titleEl = dlg.querySelector('.peek__title');
   var bodyEl = dlg.querySelector('.peek__body');

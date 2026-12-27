@@ -259,6 +259,28 @@ svg.fig-pair-main { flex: 2 1 20rem; max-width: 26rem; }
     margin: 0.4rem auto 0;
 }
 
+/* 深さの帯：手前から深い所までを、色の帯の並びで一目で見せる。二つの組（手前・本体）に分け、600px 以下では縦に積む（受容の深さ・2026-12-26） */
+.reader-depth { display: grid; grid-template-columns: 2fr 3fr; gap: 0.5rem; }
+.reader-depth__label { font-family: var(--sans); font-size: 0.8rem; line-height: 1.6; color: var(--mid); margin-bottom: 0.4rem; }
+.reader-depth__side { display: flex; flex-direction: column; justify-content: flex-end; min-width: 0; }
+.reader-depth__row { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); flex: 1; }
+.reader-depth__step { display: flex; flex-direction: column; justify-content: space-between; gap: 1.2rem; min-height: 9.5rem; padding: 0.9rem 0.55rem; font-family: var(--sans); color: var(--white); }
+.reader-figure .reader-depth .reader-depth__step,
+.reader-figure .reader-depth .reader-depth__step span { text-shadow: none; } /* 暗い帯の上では、札の光が字のにじみに見える */
+.reader-depth__name { font-size: 0.84rem; font-weight: 500; line-height: 1.5; }
+.reader-depth__words { font-size: 0.8rem; line-height: 1.7; word-break: auto-phrase; }
+.reader-depth__step--1 { background: var(--ink); }
+.reader-depth__step--2 { background: color-mix(in srgb, var(--navy) 60%, var(--coral)); }
+.reader-depth__step--3 { background: var(--coral); }
+.reader-depth__step--4 { background: color-mix(in srgb, color-mix(in srgb, var(--coral) 55%, var(--gold)) 60%, var(--white)); color: var(--ink); }
+.reader-depth__step--5 { background: color-mix(in srgb, var(--gold) 35%, var(--white)); color: var(--ink); }
+@media (max-width: 600px) {
+    .reader-depth { grid-template-columns: 1fr; gap: 1rem; }
+    .reader-depth__row { grid-auto-flow: row; }
+    .reader-depth__step { min-height: 0; gap: 0.2rem; padding: 0.7rem 0.9rem; }
+    .reader-depth__name { font-size: 0.95rem; }
+}
+
 /* 同じ図の、広い幅の版と狭い幅の版。600px 以下では縦長の版に替える（Love駆動開発の as-is/to-be の図・2026-11-17） */
 .reader-figure .fig-narrow { display: none; }
 @media (max-width: 600px) {
@@ -377,6 +399,10 @@ svg.fig-pair-main { flex: 2 1 20rem; max-width: 26rem; }
     content: "閉じる";
 }
 
+/* 英語版（<html lang="en">）では、ラベルの言葉も英語にする */
+:where(html[lang="en"]) .reader-article summary::after { content: "More"; }
+:where(html[lang="en"]) .reader-article details[open] > summary::after { content: "Close"; }
+
 .reader-article details[open] {
     padding-bottom: 1rem;
 }
@@ -413,6 +439,9 @@ svg.fig-pair-main { flex: 2 1 20rem; max-width: 26rem; }
 .reader-article details.pd-column[open] > summary::after {
     content: "閉じる";
 }
+
+:where(html[lang="en"]) .reader-article details.pd-column > summary::after { content: "Aside"; }
+:where(html[lang="en"]) .reader-article details.pd-column[open] > summary::after { content: "Close"; }
 
 /* ⓘ 補足（論と無関係な操作説明・出典など）: 寄り道よりさらに一段控えめにしまう。
  * 背景・枠・影なし、小さな文字、▶ の代わりに丸囲みの i（2026-11-01 pjdhiro 指示・#15・DESIGN-RULES §9a）。 */
@@ -603,9 +632,9 @@ svg.fig-pair-main { flex: 2 1 20rem; max-width: 26rem; }
     font-size: 0.95rem;
     color: var(--mute);
 }
-/* ページの出発点になる依頼・問いの引用は本文と同じ濃さで読ませる（通常の引用は --mute・#15） */
-.reader-article blockquote.reader-request p,
-.reader-hero blockquote.reader-request p {
+/* 枠（.reader-callout）に載せた引用は、本文と同じ濃さで読ませる。--mute は白い枠の上で比 2.56 しかなく読みにくい（2026-12-24）。枠の無い引用（全訳の原文など）は --mute のまま */
+.reader-article blockquote.reader-callout p,
+.reader-hero blockquote.reader-callout p {
     color: var(--mid);
 }
 
@@ -711,7 +740,12 @@ svg.fig-pair-main { flex: 2 1 20rem; max-width: 26rem; }
 
 /* 解説の details は「詳しく」ラベルでなく「答え合わせ」に */
 .reader-article details.quiz-explain > summary::after { content: "答え合わせ"; }
+:where(html[lang="en"]) .reader-article details.quiz-explain > summary::after { content: "Check"; }
 .reader-article details.quiz-explain[open] > summary::after { content: "閉じる"; }
+:where(html[lang="en"]) .reader-article details.quiz-explain[open] > summary::after { content: "Close"; }
+
+/* 英語のページの表：狭い升で長い語が字の途中で割れるとき、ハイフンを付けて折る（点検の表 5-35） */
+@media (max-width: 600px) { html[lang="en"] .reader-article :is(td, th) { hyphens: auto; } }
 
 .reader-footer {
     max-width: 760px;
@@ -1091,7 +1125,7 @@ svg.fig-pair-main { flex: 2 1 20rem; max-width: 26rem; }
 
 /* === リンクカード（repo のメインページへの目立つ導線・ブログカード型） ===
    サムネイル 1.91:1（OGP と同比率・assets/thumbs/{repo}.jpg）＋タイトル＋サブタイトル。ページ幅で一枚ずつ。
-   寸法は Zenn 等の一般的なリンクカードに合わせる：常に横並び・サムネイルは固定幅（PC 200px／スマホ 112px）。
+   寸法は Zenn 等の一般的なリンクカードに合わせる：広い幅は横並び・サムネイルは固定幅 200px。640px 以下は、画像を上に幅いっぱいで積む（HOME のカードと同じ）。
    タップ対象なので .glow-link を付ける（DESIGN-RULES §2）。 */
 .reader-linkcards {
     display: grid;
@@ -1193,17 +1227,13 @@ svg.fig-pair-main { flex: 2 1 20rem; max-width: 26rem; }
     outline-offset: 2px;
 }
 
-@media (max-width: 480px) {
-    .reader-article a.reader-linkcard { gap: 0.75rem; padding: 0.6rem; }
-    .reader-linkcard__thumb { width: 112px; }
-    .reader-linkcard__title { font-size: 1rem; }
-    .reader-linkcard__sub {
-        font-size: 0.85rem;
-        line-height: 1.6;
-        display: -webkit-box;
-        -webkit-line-clamp: 2;
-        -webkit-box-orient: vertical;
-        overflow: hidden;
+/* 狭い幅では横に並べず、画像を上に幅いっぱいで置き、題と説明を下に積む（HOME の .repo-card--thumb と同じ形・2026-12-25） */
+@media (max-width: 640px) {
+    .reader-article a.reader-linkcard {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.9rem;
     }
+    .reader-linkcard__thumb { width: 100%; }
     .reader-linkcard__url { display: none; }
 }

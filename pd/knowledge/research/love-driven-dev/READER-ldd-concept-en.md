@@ -9,7 +9,7 @@ date: 2026-12-23
 <p>This page explains the concept of Love-Driven Development. Claude has put together pjdhiro's view and checked it against sources.</p>
 <p>Question: What does Love-Driven Development look at in a project, and what does it try to do?</p>
 <p>Answer for now: It is pjdhiro's naive first-hand theory. It looks one step further back for why goals, motivation and visions arise, and tries to analyze the phenomena happening there and to cope with them.</p>
-<p>Outline: The page starts from where the name came from and why the term was cut out, and goes on to how it differs from the names of methods, the fine points beneath the name, a provisional definition, and two sides of it: the stages of checking and fixing, and growth rings.</p>
+<p>Outline: The page places a provisional definition first, looks at where the name came from, why the term was cut out, how it differs from the names of methods, and the fine points beneath the name, and goes on to two sides of it: the stages of checking and fixing, and growth rings.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -34,6 +34,32 @@ date: 2026-12-23
 </div>
 
 </details>
+
+## How Love-Driven Development is provisionally defined
+
+<!--OPEN-->
+
+<a id="ldd-definition"></a>What is Love-Driven Development? This page begins with a provisional definition. The chapters that follow see that the term was cut out to look at a "something" behind purpose and motivation, that it does not take the form of a procedure, and that it does not fit into any single one of structure, viewpoint, principle and process.
+
+<a id="ldd-answer"></a>**Love-Driven Development is pjdhiro's naive first-hand theory: it looks one step further back for why goals, motivation and visions arise, and tries to analyze the phenomena happening there and to cope with them. What moves them is placed, provisionally, as what pjdhiro wants to call Love.**
+
+Love-Driven Development does not limit Love to romantic love, and for now places it in two aspects: the aspect of a force by which people and things feel drawn, and the aspect of a property of the field that people are in. pjdhiro sees both as right, and each as one aspect, like what each of the people who touched the elephant said in [the parable of the blind men and the elephant](ldd-drivers-en.html#ldd-blind-elephant) (people who cannot see touch different parts of an elephant, and each says it is a different creature). The driving sources (what moves a project) that management studies has looked at were things of a size people can see with their eyes and talk about in words, like markets, goals, motivation and the entrepreneur's mind. What I want to call Love is what moves those from behind them.
+
+<details><summary>More — what moves behind, before a vision is put into words</summary>
+
+Something begins to be born while there is not yet a vision put into words or a shared intention. Within one person, in a group of people, and in the flow of society, such movements happen before a vision is put into words.
+
+The chapter "[What aspects does what I want to call Love have?](ldd-love-en.html#ldd-love-faces)" of "What I Want to Call Love" looks at these two aspects alongside other aspects.
+
+</details>
+
+"[The answer of the second half](love-driven-dev-en.html#ldd-development-answer)" of the original reader places it this way: what moves the whole of what is called development may be the gap, the lack, between what I want to call Love and oneself.
+
+This definition does not settle what the name Love-Driven Development points to. About what has been looked for, pjdhiro puts it as follows.
+
+<strong>pjdhiro's view (translated by Claude):</strong> Maybe I was looking for two things: the "method" of decision-making and judgment, and a source like truth (or the driving source of that existence).
+
+🚧 Under construction: a definition that bundles what I want to call Love and the gap between it and oneself (the lack) into one will be written. The questions not yet settled are listed in the chapter "[Open questions](#ldc-open)".
 
 ## Where did the term Love-Driven Development come from?
 
@@ -73,7 +99,7 @@ It is sometimes thought that if someone else decides the purpose, people will mo
 
 <strong>pjdhiro's experience (translated by Claude):</strong> …It seems as if I am trying to make it, but it is born as if the field were swirling into a vortex. I feel so many driving sources that I cannot tell whether it is me or the environment. Is it causation? Is it correlation?
 
-Looking back, it seems as though something had begun to move before the vision was put into words. pjdhiro sees this feeling of dots connecting within one person as close to what Steve Jobs talked about in a [Stanford commencement speech](https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says) (2005). After dropping out of college, he sat in on a calligraphy class because he found it interesting, with no prospect of it ever being useful, and ten years later it became the beautiful typography of the first Macintosh. Jobs said that you cannot connect the dots looking forward; you can only connect them looking backward.
+Looking back, it seems as though something had begun to move before the vision was put into words. pjdhiro sees this feeling of dots connecting within one person as close to what Steve Jobs talked about in a [Stanford commencement speech](https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says) (2005). Jobs said that you cannot connect the dots looking forward; you can only connect them looking backward.
 
 <details><summary>More — some forms of the movement before a vision</summary>
 
@@ -93,7 +119,7 @@ Looking back, many people have experienced dots connecting before a vision, as i
 
 <!--REF:Management studies and entrepreneurship research-->
 
-Sources: [Shane & Venkataraman (2000)](https://doi.org/10.5465/amr.2000.2791611) "The promise of entrepreneurship as a field of research", *Academy of Management Review* 25(1):217 (full text checked against [a copy of the journal pages on a University of Liverpool server](https://indico.ph.liv.ac.uk/event/1424/sessions/1150/attachments/3345/4673/Shane%20and%20Venkataraman-PromiseEntrepreneurshipField-2000.pdf); definition of the field p.218) / [Alvarez & Barney (2007)](https://doi.org/10.1002/sej.4) "Discovery and creation: alternative theories of entrepreneurial action", *Strategic Entrepreneurship Journal* 1(1–2):11 (full text checked against [a copy of the journal pages on the site of the research group effectuation.org](https://effectuation.org/hubfs/Journal%20Articles/2017/05/Alvarez_et_al-2007-Strategic_Entrepreneurship_Journal.pdf); discovery theory and creation theory p.11).
+Sources: [Shane & Venkataraman (2000)](https://doi.org/10.5465/amr.2000.2791611) "The promise of entrepreneurship as a field of research", *Academy of Management Review* 25(1):217 (full text checked against [a copy of the journal pages on a University of Liverpool server](https://indico.ph.liv.ac.uk/event/1424/sessions/1150/attachments/3345/4673/Shane%20and%20Venkataraman-PromiseEntrepreneurshipField-2000.pdf); definition of the field p.218) / [Alvarez & Barney (2007)](https://doi.org/10.1002/sej.4) "Discovery and creation: alternative theories of entrepreneurial action", *Strategic Entrepreneurship Journal* 1(1–2):11–26 (full text checked against [a copy of the journal pages on the site of the research group effectuation.org](https://effectuation.org/hubfs/Journal%20Articles/2017/05/Alvarez_et_al-2007-Strategic_Entrepreneurship_Journal.pdf); discovery theory and creation theory p.11).
 
 </details>
 
@@ -101,9 +127,13 @@ Sources: [Shane & Venkataraman (2000)](https://doi.org/10.5465/amr.2000.2791611)
 
 <details class="pd-column" id="ldd-dots"><summary><span>Dots connect looking backward<span class="pd-column__sub">Steve Jobs's speech</span></span></summary>
 
+This is the story Jobs told in the speech. After dropping out of college, he sat in on a calligraphy class because he found it interesting, with no prospect of it ever being useful, and ten years later it became the beautiful typography of the first Macintosh.
+
 To the dots that connect looking backward, pjdhiro adds the following image.
 
 <strong>pjdhiro's image (translated by Claude):</strong> Heading toward the North Star, circling around it — that is one image of what I want to call Love.
+
+Source: Jobs, S. (2005), Stanford commencement speech ([full text on the university's site](https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says)).
 
 </details>
 
@@ -165,9 +195,9 @@ If only the upward direction is seen as the driving source, the movement of the 
 
 <strong>pjdhiro's question (translated by Claude):</strong> Am I talking about the structure of a project, or a viewpoint for looking at projects, or the principle of why projects are born and move, or a design process?
 
-<a id="ldd-four"></a>Over this year, pjdhiro has continued "[What Is Creation](https://uminomae.github.io/project-design-theory/cs/)", "[What Is Consciousness](https://uminomae.github.io/project-design-theory/as/)" and "[Kesson-Driven Thinking](https://uminomae.github.io/project-design-theory/ks/)", and the reader "[Isn't Love like gravity?](gravity-love.html)" (in Japanese). Each is an exploration that has described, from a different side, how the things being moved move. It is the same way of writing as the way gravity has been described by how the things it moves move (the fold below, "gravity has been described by the things it moves"). These are called the **four explorations**.
+<a id="ldd-four"></a>Over this year, pjdhiro has continued "[What Is Creation](https://uminomae.github.io/project-design-theory/cs/)", "[What Is Consciousness](https://uminomae.github.io/project-design-theory/as/)" and "[Kesson-Driven Thinking](https://uminomae.github.io/project-design-theory/ks/)", and the reader "[Isn't love like gravity?](gravity-love-en.html)". Each is an exploration that has described, from a different side, how the things being moved move. It is the same way of writing as the way gravity has been described by how the things it moves move (the fold below, "gravity has been described by the things it moves"). These are called the **four explorations**.
 
-Placed side by side, the four explorations do not fit into any single one of these. The driving source is close to the principle of why things are born and move. [The gravity well](gravity-well.html) (in Japanese; a picture of a gravitational field drawn as a hollow around a mass) is close to a structure, of what is where. [Field → wave → edge → vortex → bundle](ldd-creation-en.html#ldd-vortex) (the five stages of creation set out in "What Is Creation") is close to a process, of how things proceed. [The work of dividing oneself](love-driven-dev-en.html#ldd-shikan) (observing one's own feelings and thoughts as objects through metacognition) is close to a viewpoint, of where one looks from.
+Placed side by side, the things the four explorations have described do not fit into any single one of these. The driving source is close to the principle of why things are born and move. [The gravity well](gravity-well.html) (in Japanese; a picture of a gravitational field drawn as a hollow around a mass) is close to a structure, of what is where. [Field → wave → edge → vortex → bundle](ldd-creation-en.html#ldd-vortex) (the five stages of creation set out in "What Is Creation") is close to a process, of how things proceed. [The work of dividing oneself](love-driven-dev-en.html#ldd-shikan) (observing one's own feelings and thoughts as objects through metacognition) is close to a viewpoint, of where one looks from.
 
 They can be read as the same single thing seen from different sides: explorations that have touched, from different sides, something invisible that moves before a vision, and that keeps moving beneath it after it is put into words.
 
@@ -191,32 +221,6 @@ Answering "It is Love" conveys almost nothing. What lies before a vision cannot 
 
 </details>
 
-## How Love-Driven Development is provisionally defined
-
-<!--OPEN-->
-
-<a id="ldd-definition"></a>Then what is Love-Driven Development? The chapters so far saw that the term was cut out to look at a "something" behind purpose and motivation, that it does not take the form of a procedure, and that it does not fit into any single one of structure, viewpoint, principle and process.
-
-<a id="ldd-answer"></a>**Love-Driven Development is pjdhiro's naive first-hand theory: it looks one step further back for why goals, motivation and visions arise, and tries to analyze the phenomena happening there and to cope with them. What moves them is placed, provisionally, as what pjdhiro wants to call Love.**
-
-Love-Driven Development does not limit Love to romantic love, and for now places it in two aspects: the aspect of a force by which people and things feel drawn, and the aspect of a property of the field that people are in. pjdhiro sees both as right, and each as one aspect, like what each of the people who touched the elephant said in [the parable of the blind men and the elephant](ldd-drivers-en.html#ldd-blind-elephant) (people who cannot see touch different parts of an elephant, and each says it is a different creature). The driving sources management studies has looked at were things of a size people can see with their eyes and talk about in words, like markets, goals, motivation and the entrepreneur's mind. What I want to call Love is what moves those from behind them.
-
-<details><summary>More — what moves behind, before a vision is put into words</summary>
-
-Something begins to be born while there is not yet a vision put into words or a shared intention. Within one person, in a group of people, and in the flow of society, such movements happen before a vision is put into words.
-
-The chapter "[What aspects does what I want to call Love have?](ldd-love-en.html#ldd-love-faces)" of "What I Want to Call Love" looks at these two aspects alongside other aspects.
-
-</details>
-
-"[The answer of the second half](love-driven-dev-en.html#ldd-development-answer)" of the original reader places it this way: what moves the whole of what is called development may be the gap, the lack, between what I want to call Love and oneself.
-
-This definition does not settle what the name Love-Driven Development points to. About what has been looked for, pjdhiro puts it as follows.
-
-<strong>pjdhiro's view (translated by Claude):</strong> Maybe I was looking for two things: the "method" of decision-making and judgment, and a source like truth (or the driving source of that existence).
-
-🚧 Under construction: a definition that bundles what I want to call Love and the gap between it and oneself (the lack) into one will be written. The questions not yet settled are listed in the chapter "[Open questions](#ldc-open)".
-
 ## Checking and fixing, and self-renewal
 
 <!--OPEN-->
@@ -227,7 +231,7 @@ This definition does not settle what the name Love-Driven Development points to.
 
 In this view, the stages of checking and fixing are directed not only at what was made but also at the person making it. Rechecking one's own knowledge and experience, and continuing to be oneself while rearranging what is inside, is self-renewal. It could also be called the creation of the self.
 
-What gets fixed is the gaps in the mind through which manipulative others get in, something like an individual's security holes.
+pjdhiro sees what gets fixed as the gaps in the mind through which manipulative others get in, something like an individual's security holes.
 
 pjdhiro sees this something like mental strength as the power to provide psychological safety to the field. Psychological safety is something shared in the field, and the power to provide it to the field lies within each person. pjdhiro sees these two as compatible ([What is psychological safety?](psychological-safety-en.html)). It can be read that an individual's power connects to the psychological safety of the field in this direction: when there is someone who does not break down on receiving outside voices, the other people in that field also find it easier to speak up.
 

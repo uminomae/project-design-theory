@@ -21,6 +21,8 @@
 - <!--UML:genset 該当無し | わけ-->：並べる言い方が無い標準ライブラリのページに、わけを添えて置く（2026-12-24）。
   図では、下位の組の代わりに、クラスに付く注釈で「言い方の組：該当無し（わけ）」と描く。ほかの genset の印と並べない。
 - <!--UML:instance 名 | 枠=値・枠=値 | 種類-->：InstanceSpecification。この Class の実例。図では下の段に、名に下線を引いて並べる。
+- <!--UML:sides 箱の側の題 | 左の列の側の題-->：一般の定義と、このサイトでの使い方が、一枚の図に並ぶときに置く。図では、クラスの箱の上に
+  一つ目の題を書き、左の列のうち部分と関連を薄い枠で囲んで二つ目の題を付ける。枠は見る人への区切りで、UML の要素ではない（2026-12-25）。
 - 部品の印 <!--CP:five-stages--> と <!--CP:stage-reception--> があれば、サイト共通の二つの «interface» を実現する、と描く。
   印のすぐ下が「🚧」なら工事中、「該当無し」なら該当無し、最初の文が保留を言うなら保留と、箱の下に添える（実現の線は、どれでも描く）。
 
@@ -51,10 +53,10 @@ STRICT_HEAD = re.compile(r"<!--UML:[a-z]+ ")
 # 種類ごとの、| で区切る欄の数の最小と最大（設計書 §8.5 の印の一覧。scripts/check-uml-marks.py もここを引く）
 FIELDS = {"class": (1, 1), "general": (1, 2), "individual": (1, 2), "attr": (2, 3), "assoc": (1, 2), "distinct": (1, 2),
           "part": (1, 2),  # 全体と部分（試し 8・§8.5）
-          "constraint": (1, 1), "genset": (2, 3), "instance": (2, 3),
+          "constraint": (1, 1), "genset": (2, 3), "instance": (2, 3), "sides": (2, 2),
           "operations": (1, 5), "on": (1, 2),  # やり方のページの印（§8.6。二つ目の欄と on は試し 6・三つ目の欄は試し 9・四つ目の欄は試し 10・五つ目の欄は試し 13）
-          "system": (1, 1), "nolink": (2, 2),  # つながりの全部をたどるフル版の図と、リンクしない語（試し 14・§8.6）
-          "flow": (1, 1), "out": (1, 3),  # やり方のページの動き（試し 7）
+          "system": (1, 1), "nolink": (2, 2), "frame": (1, 1),  # つながりの全部をたどるフル版の図と、リンクしない語（試し 14・§8.6）
+          "flow": (1, 3), "out": (1, 3),  # やり方のページの動き（試し 7）
           "interface": (1, 1), "tests": (1, 2), "results": (2, 2), "instances": (1, 4), "slot": (1, 1), "until": (1, 1)}  # アダプタ・テストコード・記録（§8.7）
 NO_GENSET = "該当無し"  # genset の一つ目の欄がこの語なら、並べる言い方が無い。二つ目の欄は、そのわけ
 INTERFACES = [("five-stages", "創造の5段階"), ("stage-reception", "段階の受け取られ方")]
@@ -91,7 +93,7 @@ def check_near(md):
 
 def parse(md):
     check_near(md)
-    m = {"class": None, "general": [], "individual": [], "attr": [], "part": [], "assoc": [], "distinct": [], "constraint": [], "genset": [], "genset_none": None, "instance": []}
+    m = {"class": None, "general": [], "individual": [], "attr": [], "part": [], "assoc": [], "distinct": [], "constraint": [], "genset": [], "genset_none": None, "instance": [], "sides": []}
     for kind, body in MARK.findall(md):
         if kind not in m or kind not in FIELDS:
             raise ValueError(f"<!--UML:{kind} …--> は知らない印")
@@ -122,6 +124,8 @@ def parse(md):
         raise ValueError("<!--UML:class …--> が無い")
     if m["genset_none"] and m["genset"]:
         raise ValueError("genset の「該当無し」と、下位の組を、同じページに並べない")
+    if len(m["sides"]) > 1 or (m["sides"] and (m["individual"] or not (m["part"] or m["assoc"]))):
+        raise ValueError("<!--UML:sides …--> は、部分か関連の印があるページに一つだけ置く（individual とは並べない）")
     if len(m["individual"]) > 1:
         raise ValueError("<!--UML:individual …--> がページに二つある")
     if m["individual"] and m["general"]:
@@ -309,6 +313,74 @@ def names_in(n, title):
     return name_rank(n, title) is not None
 
 
+class Chapters:
+    """図の箱から、同じページの章へ飛ぶ行き先を引く（やり方・アダプタ・テストコード・記録の図・2026-12-25）。
+    章の id は sections() と同じもの。題は、頭の番号・リンク・強調を外して照らす"""
+
+    def __init__(self, md):
+        self.secs = [(i, self.norm(t), k) for i, t, k in sections(md)]
+        self.lines = md.splitlines()
+
+    @staticmethod
+    def norm(t):
+        return re.sub(r"^[0-9]+　", "", plain_title(re.sub(r"\s*\{#[^{}]+\}$", "", t))).strip()
+
+    def line(self, mark):
+        """印（文字列）のある行の番号"""
+        return next((i for i, ln in enumerate(self.lines) if mark in ln), 0)
+
+    def at(self, i):
+        """i 行目を持つ章。冒頭（どの章よりも前）なら None"""
+        h = [k for j, _, k in self.secs if j < i]
+        return "#" + h[-1] if h else None
+
+    def holds(self, text, start=0):
+        """start 行目からあとで、text を含む最初の行の章。無ければ None"""
+        i = next((j for j, ln in enumerate(self.lines) if j >= start and text in ln), None)
+        return None if i is None else self.at(i)
+
+    def named(self, title, start=0, heads=()):
+        """start 行目からあとで、題が title そのものか、title に heads のどれかが続く章 (行, 行き先)。無ければ (start, None)"""
+        t = self.norm(title)
+        ok = lambda x: x == t or any(x.startswith(t + h) for h in heads)
+        return next(((j, "#" + k) for j, x, k in self.secs if j >= start and ok(x)), (start, None))
+
+
+def here_url(page):
+    """ページの公開の URL。/ を含まない名は reader/ を先に、無ければ同じ名のページが一つだけならそれ（AI 協働の棚など）"""
+    _, url_of = page_index()
+    sp = site_path(page)
+    same = [u for k, u in url_of.items() if posixpath.basename(k) == posixpath.basename(sp)]
+    return url_of.get(sp) or (same[0] if len(same) == 1 else None)
+
+
+@functools.lru_cache(maxsize=1)
+def _interface_index():
+    import uml_pages
+    out = {}
+    for p in uml_pages.files():
+        m = re.search(r"<!--UML:interface (.+?)-->", uml_pages.text_of(p))
+        if m:
+            out.setdefault(m[1].strip(), []).append(uml_pages.slug_of(p))
+    return out
+
+
+def interface_page(name, page):
+    """約束の名を置いたアダプタのページへの道。二枚以上か、無ければ None"""
+    at = _interface_index().get(name, [])
+    return page_rel(page, here_url(at[0])) if len(at) == 1 else None
+
+
+def class_page(name, page):
+    """クラスの名を形にするページへの道。自分自身か、無ければ None"""
+    return page_rel(page, page_index()[0].get(name))
+
+
+def page_rel(page, url):
+    here = here_url(page) if page else None
+    return rel_url(here, url) if here and url and url != here else None
+
+
 def links(md, page):
     """箱ごとの行き先。{"page": {名: href}, "attr": {名: #id}, "sub": {名: #id}, "iface": {名: #id}, "miss": [名…]}"""
     idx, url_of = page_index()
@@ -366,12 +438,21 @@ def links(md, page):
     return out
 
 
+LONG = 10  # 名に続く字は、この字数から青くしない（箱の中が青ばかりになるため・2026-12-25）
+
+
+def blue(text, n, name=1):
+    """青くする字の番号の並び。名（name 番目）はいつも。それに続く n 行の字 text は、LONG 字より短いときだけ"""
+    return [name, *range(name + 1, name + 1 + n)] if len(text) < LONG else [name]
+
+
 def wrap(href, label, parts, name=1):
-    """箱を <a> で包む。label は読み上げと hover の題（<title>）。parts の name 番目の text（名の行）に、リンクの字の色の印を付ける（下線は実例の書き方なので使わない）"""
+    """箱を <a> で包む。label は読み上げと hover の題（<title>）。parts の name 番目（いくつかあれば並び）の text に、リンクの字の色の印を付ける（下線は実例の書き方なので使わない）"""
     if not href:
         return parts
     parts = list(parts)
-    parts[name] = parts[name].replace("<text ", '<text class="uml-link__name" ', 1)
+    for n in (name,) if isinstance(name, int) else name:
+        parts[n] = parts[n].replace("<text ", '<text class="uml-link__name" ', 1)
     return [f'<a class="uml-link" href="{esc(href)}" aria-label="{esc(label)}"><title>{esc(label)}</title>'] + parts + ["</a>"]
 
 
@@ -556,7 +637,10 @@ def draw(m, L=None):
     ly = 40
     if ind and (m["assoc"] or m["distinct"]):
         out.append(text(20, 26, "網の層：語と概念のつながり", 15, anchor="start", fill=MID))
-    if m["part"] and not ind:
+    if m["sides"]:
+        out.append(text(cx + cw / 2, top - 10, m["sides"][0][0], 15, anchor="end", weight="700", fill=NAVY))
+        out.append(text(20, 26, m["sides"][0][1], 15, anchor="start", weight="700", fill=NAVY))
+    elif m["part"] and not ind:
         out.append(text(20, 26, f"{m['class']}の部分", 15, anchor="start", fill=MID))
     left = [(n, v, "part") for n, v in m["part"]] + [(n, f"{v}として持つ" if v else "部分として持つ", "whole") for n, v in whole] + [(n, v, "assoc") for n, v in m["assoc"]] + [(n, v, "distinct") for n, v in m["distinct"]]
     tight = len(left) > 5  # 多いときは箱を詰める
@@ -573,6 +657,9 @@ def draw(m, L=None):
         out.append(f'<polyline points="{sx},{min(mids + [py])} {sx},{max(mids + [py])}" fill="none" stroke="{HUE["part"]}" stroke-width="2"/>'
                    f'<polyline points="{sx},{py} {edge - 24},{py}" fill="none" stroke="{HUE["part"]}" stroke-width="2"/>'
                    f'<path d="M{edge},{py} L{edge - 12},{py - 8} L{edge - 24},{py} L{edge - 12},{py + 8} Z" fill="#ffffff" stroke="{HUE["part"]}" stroke-width="2"/>')
+    if m["sides"]:  # 部分と関連の箱だけを囲む。区別の相手は、枠の外に置く
+        k_in = len(m["part"]) + len(whole) + len(m["assoc"])
+        out.append(f'<rect x="8" y="{ly - 7}" width="{bx1 - 3}" height="{step * k_in - (step - bh) + 14}" rx="8" fill="none" stroke="{MUTE}" stroke-width="2"/>')
     for n, v, k in left:
         tag = "«区別» " if k == "distinct" else "«つながり» " if k == "assoc" and ind else ""
         sub, nh, my, room = tag + v, L["page"].get(n), ly + bh / 2, stub - bx1 - 14

@@ -54,7 +54,8 @@
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">駆動源を起業家の心に置く行</text>
+<text x="238" y="44.0" font-size="13" text-anchor="start" fill="#334155">駆動源を起業家の心に置く考え方とし</text>
+<text x="238" y="59.0" font-size="13" text-anchor="start" fill="#334155">て、表に並べる</text>
 <polyline points="230,66.0 476,66.0 641.4,204" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="julia-potential.html" aria-label="起業家の漸化式のページへ"><title>起業家の漸化式のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>

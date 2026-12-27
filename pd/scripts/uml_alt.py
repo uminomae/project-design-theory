@@ -47,6 +47,8 @@ def alt(m):
         out.append(f"言い方の組は該当無しで、注釈にわけを書いています（{m['genset_none']}）")
     if m["assoc"]:
         out.append(f"つながりの線が、{noted(m['assoc'])}へ伸びます")
+    if m["sides"]:
+        out.append(f"クラスの箱には「{m['sides'][0][0]}」、部分とつながりの箱を囲む枠には「{m['sides'][0][1]}」の題が付きます")
     if m["distinct"]:
         out.append(f"区別の線が、{noted(m['distinct'])}へ伸びます")
     if m["instance"]:

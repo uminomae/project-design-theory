@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# worktree の枝を develop に揃える。セッションの始めと、確かめ済みの一件を develop へ取り込む直前に回す。
+# worktree の枝を develop に揃える。セッションの始めと、区切るときに develop へ取り込む直前に回す。
 # fetch・早送り（または枝の commit を develop の先へ載せ直す）・結果の確かめを一つにまとめる。
 #
 #   bash scripts/sync-develop.sh
@@ -134,5 +134,6 @@ if [ "$old" != "$now" ]; then
   fi
 fi
 say "揃った。"
-say "決まり（2026-12-19・docs/rules/git.md）：確かめはこの worktree の確かめ用サーバー（preview_start の site・空き番号）で見て、報告にその URL を付ける。"
-say "  develop へは、確かめた一件だけを「取り込みの手順」で一度に入れる（commit のたびに早送りしない）。"
+say "確かめ用 URL（止まらず、番号も変わらない。立てなくてよい）：http://localhost:3001/w/$(basename "$(git rev-parse --show-toplevel)")/"
+say "決まり（docs/rules/git.md）：確かめはこの URL で見て、報告にも、この下のページの URL を付ける。3010 からの番号は出さない。"
+say "  develop へは、pjdhiro がセッションを区切ると言ったときに、許可を得て一度で入れる。それまでは枝に commit し、許可も聞かない。"

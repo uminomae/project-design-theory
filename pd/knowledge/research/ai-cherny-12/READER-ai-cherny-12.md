@@ -36,7 +36,7 @@ Boris Cherny は、Anthropic で Claude Code を作った人です。2026 年 12
 
 <!--FIGURE:ai-cherny-12-uml-->
 
-この記事は、項目を四つに分けて照らします。<a class="info-i" href="#bc-material" aria-label="照らす repo について"></a>
+この記事は、項目を四つに分けて照らし、真似した三つは 6 章にまとめます。<a class="info-i" href="#bc-material" aria-label="照らす repo について"></a>
 
 <details id="bc-material" data-peek hidden><summary>照らす repo</summary>
 
@@ -88,7 +88,7 @@ Cherny は、Claude が判断を誤ったときは、何の文脈があればも
 
 出典：GitHub の[設計仕様](https://github.com/uminomae/project-design-theory/blob/main/docs/DESIGN-INTENT.md)・[公開の点検の文書](https://github.com/uminomae/project-design-theory/blob/main/docs/PUBLISH-CHECK.md)
 
-違うのは量です。Cherny が挙げる文書は三つですが、この repo の規約は、2026 年 12 月 15 日の時点で約 76 万字ありました。文脈を足すことは、もうしていて、減らすことのほうが課題でした。
+違うのは量です。Cherny が挙げるのは三種類の原則です。この repo の規約は、2026 年 12 月 15 日の時点で約 76 万字ありました。文脈を足すことは、もうしていて、減らすことのほうが課題でした。
 
 ## 5　レビューと理解：読まない差分を、どう分かるか
 
@@ -118,7 +118,7 @@ Cherny は、レビューと承認の多くを Claude が行う、と書きま�
 </a>
 </div>
 
-承認は、真似しませんでした。新しいページを初めて読者に出すかと、言葉がしっくりくるかは、pjdhiro が決めます。チームの記事も、作るかどうかの判断と、結果への責任は、人に残しています。
+承認は、真似しませんでした。新しいページを初めて読者に出すかと、言葉がしっくりくるかは、pjdhiro が決めます。チームの記事も、作るかどうかの判断、危うい所と手本になる組み立てのレビュー、結果への責任などを人に残し、エージェントの承認は人の承認に数えない、と書いています。
 
 最適化は、当たる事例がありません。検査の時間やページの読み込みに、数の目標を置いていないからです。
 
@@ -134,11 +134,11 @@ Cherny は、レビューと承認の多くを Claude が行う、と書きま�
 
 直したページを画面で開いて確かめる手順（skill の verify）は、前からありました。それでも、題を直したのに、ほかのページに前の題が残る、という誤りが続いていました。画面では、直したページしか見ないからです。
 
-そこで、commit の前に、直し残しの候補を知らせる検査を足しました。外した題や章題がほかのページに残っている所と、中身が大きく変わったのに AI 向けの要約が前のままの所を出します。過去の直しに当てると、実際にあった直し残しを二件とも拾いました。
+そこで、commit の前に、直し残しの候補を知らせる検査を足しました。外した題や章題がほかのページに残っている所と、中身が大きく変わったのに AI 向けの要約が前のままの所を出します。過去の直し残しの記録から五件を選んで当て直すと、拾ったのは二件でした。外した題がほかのページに残っていたものと、中身を大きく変えたのに要約が前のままだったものです。写し元から写した語の残り、英語版への案内の残り、要約の一部だけを直したものは、拾いませんでした。
 
 <details><summary>詳しく — 誤りの数と、検査の試し</summary>
 
-生成や置き換えのあとの確かめ漏れとして記録した誤りは、12 月 1 日からの 15 日では 0 件、12 月 16 日からの約 7 日では 10 件でした。このうち 5 件が、直し残しの形です。二つの期間は、作業の中身と記録の仕方が違うので、増えたわけまでは言えません。
+生成や置き換えのあとの確かめ漏れとして記録した誤りは、12 月 1 日からの 15 日では 0 件、12 月 16 日からの約 7 日では 10 件でした。このうち 5 件が、直し残しの形です（上で当て直した五件とは、選び方が違います）。二つの期間は、作業の中身と記録の仕方が違うので、増えたわけまでは言えません。
 
 検査は、12 月 16 日から 24 日までの、読み物に触れた 727 の commit に当てました。知らせが出たのは 71 です。このうち、本当の直し残しがいくつかは数えていません。検査は候補を知らせるだけで、commit を止めません。
 
@@ -166,7 +166,7 @@ Cherny は、古いモデルには一歩ずつ指示が要ったが、今は目�
 
 12 項目に、結果を付けると、次のようになります。
 
-<div class="tablewrap"><table><tr><th>項目</th><th>この repo の今</th><th>結果</th></tr><tr><td data-label="項目">1　Projects</td><td data-label="この repo の今">セッションを並べ、pjdhiro が行き来する</td><td data-label="結果">形が違う</td></tr><tr><td data-label="項目">2　クラウド</td><td data-label="この repo の今">手元で動かす。手元だけの材料がある</td><td data-label="結果">真似しない</td></tr><tr><td data-label="項目">3　auto mode</td><td data-label="この repo の今">この記事のセッションで使う。禁じる操作は設定で止める</td><td data-label="結果">もうある</td></tr><tr><td data-label="項目">4　確かめる手段</td><td data-label="この repo の今">画面の確かめに、直し残しの検査を足した</td><td data-label="結果">真似した</td></tr><tr><td data-label="項目">5　定期の作業</td><td data-label="この repo の今">読むだけの週の見回りを足した</td><td data-label="結果">真似した</td></tr><tr><td data-label="項目">6　頼み方</td><td data-label="この repo の今">点検の表を、当たる所だけ読む形に分けた</td><td data-label="結果">真似した</td></tr><tr><td data-label="項目">7　道具と文脈</td><td data-label="この repo の今">判断の基準と経緯を repo に書き、Claude が読む</td><td data-label="結果">もうある</td></tr><tr><td data-label="項目">8　原則の文書</td><td data-label="この repo の今">設計仕様・公開の点検・見方の台帳がある</td><td data-label="結果">もうある</td></tr><tr><td data-label="項目">9　レビューと承認</td><td data-label="この repo の今">レビューは Claude も行い、承認は人が行う</td><td data-label="結果">承認は真似しない</td></tr><tr><td data-label="項目">10　最適化</td><td data-label="この repo の今">数の目標を置いていない</td><td data-label="結果">当たらない</td></tr><tr><td data-label="項目">11　説明の成果物</td><td data-label="この repo の今">図で見せるページがある。動画は無い</td><td data-label="結果">もうある</td></tr><tr><td data-label="項目">12　難しすぎること</td><td data-label="この repo の今">大きく頼むことはある。試し直す記録は無い</td><td data-label="結果">一部だけ</td></tr></table></div>
+<div class="tablewrap"><table><tr><th>項目</th><th>この repo の今</th><th>結果</th></tr><tr><td data-label="項目">1　Projects</td><td data-label="この repo の今">セッションを並べ、pjdhiro が行き来する</td><td data-label="結果">形が違う</td></tr><tr><td data-label="項目">2　クラウド</td><td data-label="この repo の今">手元で動かす。手元だけの材料がある</td><td data-label="結果">真似しない</td></tr><tr><td data-label="項目">3　auto mode</td><td data-label="この repo の今">この記事のセッションで使う。禁じる操作は設定で止める</td><td data-label="結果">もうある</td></tr><tr><td data-label="項目">4　確かめる手段</td><td data-label="この repo の今">画面の確かめに、直し残しの検査を足した</td><td data-label="結果">真似した</td></tr><tr><td data-label="項目">5　定期の作業</td><td data-label="この repo の今">読むだけの週の見回りを足した</td><td data-label="結果">真似した</td></tr><tr><td data-label="項目">6　頼み方</td><td data-label="この repo の今">点検の表を、当たる所だけ読む形に分けた</td><td data-label="結果">真似した</td></tr><tr><td data-label="項目">7　道具と文脈</td><td data-label="この repo の今">判断の基準と経緯を repo に書き、Claude が読む</td><td data-label="結果">一部だけ</td></tr><tr><td data-label="項目">8　原則の文書</td><td data-label="この repo の今">設計仕様・公開の点検・見方の台帳がある</td><td data-label="結果">もうある</td></tr><tr><td data-label="項目">9　レビューと承認</td><td data-label="この repo の今">レビューは Claude も行い、承認は人が行う</td><td data-label="結果">承認は真似しない</td></tr><tr><td data-label="項目">10　最適化</td><td data-label="この repo の今">数の目標を置いていない</td><td data-label="結果">当たらない</td></tr><tr><td data-label="項目">11　説明の成果物</td><td data-label="この repo の今">図で見せるページがある。動画は無い</td><td data-label="結果">一部だけ</td></tr><tr><td data-label="項目">12　難しすぎること</td><td data-label="この repo の今">大きく頼むことはある。試し直す記録は無い</td><td data-label="結果">一部だけ</td></tr></table></div>
 
 作った人の使い方から、一人の repo がそのまま写せたものは、多くありませんでした。役立ったのは、項目を順に当てて、自分の所に足りないものを見つけることでした。
 
@@ -188,7 +188,7 @@ Cherny は、古いモデルには一歩ずつ指示が要ったが、今は目�
 
 <!--OPEN-->
 
-<a id="bc-stages"></a>発達の段階ごとに、このやり方がどう読まれそうかと、その読みのまま使える所を並べます。段階の呼び名は、読み物「<a href="../reader/developmental-stages.html#発達の段階は一般にどう分けられているか" data-source-note="stage-names">自我の発達段階とは</a>」の表によります。中の二列は Claude の推測です。どの段階の読みも、そのまま使えます。
+<a id="bc-stages"></a>発達の段階ごとに、このやり方がどう読まれそうかと、その読みのまま使える所を並べます。段階の呼び名は、読み物「<a href="../reader/developmental-stages.html#発達の段階は一般にどう分けられているか" data-source-note="stage-names">自我の発達段階とは</a>」の表によります。右の二列は Claude の推測です。どの段階の読みも、そのまま使えます。
 
 <div class="tablefit cols-3">
 

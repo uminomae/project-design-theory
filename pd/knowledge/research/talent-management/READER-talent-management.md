@@ -13,7 +13,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="wef-2027-skills.html#wf-table">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">2032 年に求められるスキルと、このサイトの読み物：16 のスキルと、当たるページ</span><span class="reader-linkcard__sub">報告が挙げるスキル 16 に、このサイトのページを当てた表。人材管理の行は「当たらない」で、このページはその中身を四つの働きに分けて見直します。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/wef-2027-skills.html#wf-table</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">2032 年に求められるスキルと、このサイトの読み物：16 のスキルと、当たるページ</span><span class="reader-linkcard__sub">報告が挙げるスキル 16 に、このサイトのページを当てた表。人材管理の行は「候補」で、このページはその中身を四つの働きに分けて見直します。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/wef-2027-skills.html#wf-table</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="competency-frameworks.html#cf-method">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">公的な能力の枠組みで測った、このサイトの範囲：物差し</span><span class="reader-linkcard__sub">国・国際機関・団体が出した能力の枠組みに、このサイトのページを当てた結果。このページの物差しは、ここから借りています。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/competency-frameworks.html#cf-method</span></span>
@@ -26,7 +26,7 @@
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 <p>O*NET の定義を四つの働きに分けると、三つに、その働きの芯を主題にした節があります。育てるは「心理的安全性とは」、動機づけるは「内発的動機とは」、仕事を指揮するは「メンバーの自我の発達段階から、進め方をデザインする」です。人を見極めるは、人の力を測るときの歪みや、段階と働きぶりを結んだ研究に触れる節があるだけで、候補にとどまります。</p>
-<p>世界経済フォーラムのスキルの表は、人材管理を一つのスキルのまま見て、その全体を主題にする節を探しました。報告がスキルの定義を載せていないためです。そこでは「当たらない」でした。このページは、O*NET の定義を借りて働きごとに分け、当て直しました。判定の単位が違うので、二つの結果は食い違いません。採用・評価・配置の手順や、人事の制度を説明するページは、見つけた範囲ではありません。</p>
+<p>世界経済フォーラムのスキルの表は、人材管理を一つのスキルのまま見て、その全体を主題にする節を探しました。報告がスキルの定義を載せていないためです。そこでは「候補」でした。このページは、O*NET の定義を借りて働きごとに分け、当て直しました。判定の単位が違うので、二つの結果は食い違いません。採用・評価・配置の手順や、人事の制度を説明するページは、見つけた範囲ではありません。</p>
 </div>
 
 <details><summary>要点 — 語の定義・このページの視点・効く条件</summary>

@@ -24,26 +24,40 @@
 <text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">Love駆動開発の見方では()</text>
 <path d="M600.0,220 L600.0,542.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
 <path d="M540.0,302.0 L600.0,302.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#誤解-1-成長に向かう良い動きだけが内発的動機" aria-label="「誤解 1　成長に向かう良い動きだけが、内発的動機」の章へ"><title>「誤解 1　成長に向かう良い動きだけが、内発的動機」の章へ</title>
 <rect x="48.39999999999998" y="274" width="491.6" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="294.2" y="309" font-size="18" text-anchor="middle" fill="#0f172a">誤解 1　成長に向かう良い動きだけが、内発的動機</text>
+<text class="uml-link__name" x="294.2" y="309" font-size="18" text-anchor="middle" fill="#0f172a">誤解 1　成長に向かう良い動きだけが、内発的動機</text>
+</a>
 <path d="M660.0,302.0 L600.0,302.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#誤解-2-楽しそうに打ち込んでいれば内発的動機" aria-label="「誤解 2　楽しそうに打ち込んでいれば、内発的動機」の章へ"><title>「誤解 2　楽しそうに打ち込んでいれば、内発的動機」の章へ</title>
 <rect x="660.0" y="274" width="491.6" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="905.8" y="309" font-size="18" text-anchor="middle" fill="#0f172a">誤解 2　楽しそうに打ち込んでいれば、内発的動機</text>
+<text class="uml-link__name" x="905.8" y="309" font-size="18" text-anchor="middle" fill="#0f172a">誤解 2　楽しそうに打ち込んでいれば、内発的動機</text>
+</a>
 <path d="M540.0,382.0 L600.0,382.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#誤解-3-長く続けば本物すぐ終われば偽物" aria-label="「誤解 3　長く続けば本物、すぐ終われば偽物」の章へ"><title>「誤解 3　長く続けば本物、すぐ終われば偽物」の章へ</title>
 <rect x="48.39999999999998" y="354" width="491.6" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="294.2" y="389" font-size="18" text-anchor="middle" fill="#0f172a">誤解 3　長く続けば本物、すぐ終われば偽物</text>
+<text class="uml-link__name" x="294.2" y="389" font-size="18" text-anchor="middle" fill="#0f172a">誤解 3　長く続けば本物、すぐ終われば偽物</text>
+</a>
 <path d="M660.0,382.0 L600.0,382.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#誤解-4-何もしないのは動機が無いこと" aria-label="「誤解 4　何もしないのは、動機が無いこと」の章へ"><title>「誤解 4　何もしないのは、動機が無いこと」の章へ</title>
 <rect x="660.0" y="354" width="491.6" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="905.8" y="389" font-size="18" text-anchor="middle" fill="#0f172a">誤解 4　何もしないのは、動機が無いこと</text>
+<text class="uml-link__name" x="905.8" y="389" font-size="18" text-anchor="middle" fill="#0f172a">誤解 4　何もしないのは、動機が無いこと</text>
+</a>
 <path d="M540.0,462.0 L600.0,462.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#誤解-5-内発的動機は人に備わった性格や資質" aria-label="「誤解 5　内発的動機は、人に備わった性格や資質」の章へ"><title>「誤解 5　内発的動機は、人に備わった性格や資質」の章へ</title>
 <rect x="48.39999999999998" y="434" width="491.6" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="294.2" y="469" font-size="18" text-anchor="middle" fill="#0f172a">誤解 5　内発的動機は、人に備わった性格や資質</text>
+<text class="uml-link__name" x="294.2" y="469" font-size="18" text-anchor="middle" fill="#0f172a">誤解 5　内発的動機は、人に備わった性格や資質</text>
+</a>
 <path d="M660.0,462.0 L600.0,462.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#誤解-6-内発か外発かどちらか一方に決まる" aria-label="「誤解 6　内発か外発か、どちらか一方に決まる」の章へ"><title>「誤解 6　内発か外発か、どちらか一方に決まる」の章へ</title>
 <rect x="660.0" y="434" width="491.6" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="905.8" y="469" font-size="18" text-anchor="middle" fill="#0f172a">誤解 6　内発か外発か、どちらか一方に決まる</text>
+<text class="uml-link__name" x="905.8" y="469" font-size="18" text-anchor="middle" fill="#0f172a">誤解 6　内発か外発か、どちらか一方に決まる</text>
+</a>
 <path d="M540.0,542.0 L600.0,542.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#誤解-7-外から条件を整えれば引き出せる" aria-label="「誤解 7　外から条件を整えれば、引き出せる」の章へ"><title>「誤解 7　外から条件を整えれば、引き出せる」の章へ</title>
 <rect x="48.39999999999998" y="514" width="491.6" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="294.2" y="549" font-size="18" text-anchor="middle" fill="#0f172a">誤解 7　外から条件を整えれば、引き出せる</text>
+<text class="uml-link__name" x="294.2" y="549" font-size="18" text-anchor="middle" fill="#0f172a">誤解 7　外から条件を整えれば、引き出せる</text>
+</a>
 <path d="M590.0,220 L600.0,204 L610.0,220 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
 <text x="600.0" y="614" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、それぞれの見方の章</text>
 </svg>

@@ -12,7 +12,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="creation-framework-use.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">創造の現状分析フレームワーク（やり方）</span><span class="reader-linkcard__sub">スケールを決め、五つの語に当てはめ、気づきを置く。三つの手順と、会議で二つの案がぶつかる一例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/creation-framework-use.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">創造の現状分析フレームワーク（やり方）</span><span class="reader-linkcard__sub">スケールを決め、五つの語に当てはめ、気づきを置く。三つの手順と、『ブレーメンの音楽隊』でたどる一例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/creation-framework-use.html</span></span>
 </a>
 </div>
 
@@ -68,7 +68,7 @@
 
 <a id="cf-words"></a>五つの語は、pjdhiro の体感から来たもので、「創造とは」が 30 の分野を調べる前からありました。定義は、「創造とは」の暫定の定義から写しました（「[創造の五段階](../cs/reader/five-stages.html)」）。
 
-<figure class="glow-card reader-figure" data-zoom data-zoom-title="創造の五段階 — 構造とプロセス（Ver.1.3）"><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の五段階：構造とプロセス（Five Stages of Creation）。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。五つの段は、順に進むとは限らない。同時に走り、入り込み合う。" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3。「創造とは」の図）</figcaption></figure>
+<figure class="glow-card reader-figure" data-zoom data-zoom-title="創造の五段階 — 構造とプロセス（Ver.1.3）"><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の五段階：構造とプロセス（Five Stages of Creation）。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3。「創造とは」の図）</figcaption></figure>
 
 見極める点の多くは、同じページから取りました。縁の「何と何が向かい合い、ぶつかっているか」の問い、渦の「渦巻く形」、束の「解散」の所は、そのページには無く、このページで足したものです。
 
@@ -76,8 +76,8 @@
 
 | 語 | 定義 | 当てはめるときに見極める点 |
 |---|---|---|
-| 場 | 波が立つ前の、安定した海のような状態 | 場の「無」は、何もないことではありません。動きを一瞬止めて見たときの安定で、認知しづらいことを指します |
-| 波 | 場の中に差が生まれ、揺れとして立ち上がる。差が分かれて向かい合う | 回転は、渦だけのものではありません。波を含めて、どの段にも見られます |
+| 場 | 波が立つ前の、安定した海のような状態。理屈の上での出発点 | 場の「無」は、何もないことではありません。動きを一瞬止めて見たときの安定で、認知しづらいことを指します |
+| 波 | 場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う | 回転は、渦だけのものではありません。波を含めて、どの段にも見られます |
 | 縁 | 異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる | 何と何が向かい合い、ぶつかっているかを問います。「ぶつかる」には、相反する二つが向かい合うことも含みます。ぶつかる相手は、良いものだけではありません。何かと関わること一般は、縁ではありません。対立や衝突を通らずに新しいものが生まれる形は、この五段階には似ていません |
 | 渦 | ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう | 混ざって区別が消えるのは、渦ではありません。二つは見分けられるまま、切り離せなくなります。渦巻く形が見えただけでは、渦に当てはめません |
 | 束 | 渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる | 段の数が五つそろっても、最後が解散で終わるなら、束ではありません。束は、形が残って次の場になります |
@@ -92,7 +92,7 @@
 
 <aside id="cf-listen-1" class="reader-listening glow-card" aria-labelledby="cf-listen-1-title">
   <h3 id="cf-listen-1-title" class="reader-listening__title">あわせて聴きたい</h3>
-  <p>二つが合わさって、一つになる</p>
+  <p>二つが見分けられるのに、一つであるかのよう</p>
   <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/0AiRpK3u9OeM37Wsdkk8eJ" title="Spotifyで聴く AKINO「創聖のアクエリオン」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
 </aside>
 
@@ -112,7 +112,7 @@
 | こう読まれやすい | 実際は |
 |---|---|
 | この先に何が起きるかを予測する道具 | いまどこで何が起きているかを見るための語です |
-| 場から束へ、決まった順に進む道 | 五つの段は、順に進むとは限りません。同時に走り、入り込み合います |
+| 場から束へ、決まった順に進む道。または、全部が同時並行で進むもの | 五つの段は、段階を踏んでいるようにも、同時に起きているようにも見えます。順番に進むとも、全部が同時並行だとも言い切れません。 |
 | 何にでも当てはまるので、正しい枠 | 当てはまることは、枠が正しい証ではありません。当てはまらない所を探すために、30 の分野の調べがあります |
 
 </div>
@@ -142,11 +142,11 @@
 
 <!--OPEN-->
 
-<a id="cf-range"></a>細胞から思考、組織まで、九つのたとえを並べます。原典は五つの段で書いていません。五つの語に当てはめたのは Claude です。五つの段が読めるものだけを候補にしたので、当てはまらない物事は、ここには出てきません。
+<a id="cf-range"></a>細胞から思考、組織まで、九つのたとえを並べます。原典は五つの段で書いていません。五つの語に当てはめたのは Claude です。五つの語との対応を探せるものだけを候補にしたので、当てはまらない物事は、ここには出てきません。
 
 縁を空けたままのたとえが、一つあります。場の量子論では、相反する二つが向かい合う所を探しましたが、まだ見つかっていません。似ていると見ているのは、場のゆれから、一つの粒子が現れる所です。
 
-それぞれのたとえに添えた「至らない形」は、まとまりに至らずに終わる形です。書いていないたとえもあります。
+それぞれのたとえに添えた「至らない形」は、まとまりに至らずに終わる形や、まとまりとして数えられない・見えない形です。書いていないたとえもあります。
 
 <div class="tablefit cols-3 ks-stack">
 
@@ -166,7 +166,7 @@
 
 <details><summary>詳しく — たとえの集め方</summary>
 
-「[創造とは](../cs/?modal=domains)」は、30 の分野の論ごとに、何と何が向かい合い（対立）、どうぶつかり（衝突）、どうまとまったか（統合・新たな安定。または至らなかった形）を記録しています。論ごとに、どのスケールの話か（論の微細さ）も書いてあります。その記録と、このサイトのほかのページから、五つの段が読めるものを Claude が候補に挙げ、pjdhiro が選びました。
+「[創造とは](../cs/?modal=domains)」は、30 の分野の論ごとに、何と何が向かい合い（対立）、どうぶつかり（衝突）、どうまとまったか（統合・新たな安定。または至らなかった形）を記録しています。論ごとに、どのスケールの話か（論の微細さ）も書いてあります。その記録と、このサイトのほかのページから、五つの語との対応を探せるものを Claude が候補に挙げ、pjdhiro が選びました。
 
 </details>
 
@@ -177,7 +177,7 @@
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/_5OvgQW6FG4" title="動画「Fertilization」（Nucleus Medical Media・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=_5OvgQW6FG4">Fertilization</a>」（Nucleus Medical Media・YouTube）。ヒトの受精を、細胞の大きさで描いたアニメーションです。5 分 42 秒で、日本語の字幕があります</figcaption></figure>
 
 - 見る範囲：ヒトの精子が卵へ向かい、一つの精子と一つの卵が融け合って、卵の膜が変わるまで。
-- 至らない形：マウスでは、Izumo を欠く精子は、透明帯を抜けて卵に届いても、卵と融け合えません。Juno を欠く卵も、ふつうの精子と融け合いません。
+- 至らない形：マウスでは、精子の表面のたんぱく質 Izumo1（はじめは Izumo と呼ばれました）を欠く精子は、透明帯を抜けて卵に届いても、卵と融け合えません。Juno を欠く卵も、ふつうの精子と融け合いません。
 
 <details><summary>五つの語で見ると — 場・波・縁・渦・束</summary>
 
@@ -185,7 +185,7 @@
 - 波：約 3 億の精子が膣に入り、子宮頸部・子宮・卵管へと向かいます。多くは途中で死に、卵に着くのは数十ほどです。
 - 縁：精子は放射冠を抜け、透明帯の受容体に付きます。精子の頭にある先体から酵素が出て、精子は透明帯に潜り込み、卵の膜に付きます。マウスでは、精子の表面のたんぱく質 Izumo1 と、卵の表面のたんぱく質 Juno が、互いを認め合うことが分かっています。
 - 渦：精子と卵の膜が融け合い、卵が精子を中へ引き込みます。二つの細胞は一つの細胞（接合体）になりますが、その中で、精子と卵の遺伝物質は混ざらず、それぞれ 23 本の染色体を持つ二つの前核として見分けられます。二つの前核は、互いに近づきます。マウスでは、このあとの最初の分裂でも、母方と父方のゲノムは分かれたままです。
-- 束：膜が融け合ったあと、卵の膜が変わり、ほかの精子が付けなくなります。透明帯も固まります。マウスでは、融け合ったあと、卵の膜から Juno が速やかに消えます。著者らは、これを、ほかの精子と融け合うのを膜が防ぐ仕組みの候補と見ています。
+- 束：動画は、膜が融け合ったあと、卵の膜が変わってほかの精子が付けなくなり、透明帯も固まる様子を描いています。マウスの論文では、融け合ったあと、卵の膜から Juno が速やかに消えます。著者らは、これを、ほかの精子と融け合うのを膜が防ぐ仕組みの候補と見ています。
 
 流れは動画のナレーションに沿い、Izumo1 と Juno の所と、最初の分裂の所は、マウスの論文によります。
 
@@ -224,7 +224,7 @@
 
 - 場：「國稚如浮脂而久羅下那州多陀用弊流之時」。国はまだ若く、浮いた脂のように、くらげのように漂っています。
 - 波：独りで現れては身を隠す神々のあとに、男と女の対の神が続いて現れ、伊耶那岐と伊耶那美に至ります。
-- 縁：二柱の神は、互いの身の成り立ちを問い合います。女神の身には「成々不成合處」（成り合わない所）が、男神の身には「成々而（成）餘處」（成り余る所）があります。二柱は、天の御柱を右と左から廻って出会います。
+- 縁：男神の伊耶那岐が女神の伊耶那美に、身の成り立ちを問います。伊耶那美が答え、伊耶那岐も自分の身を語ります。女神の身には「成々不成合處」（成り合わない所）が、男神の身には「成々而（成）餘處」（成り余る所）があります。二柱は、天の御柱を右と左から廻って出会います。
 - 渦：「御合」。廻り直したあと、二柱は交わり、島を生みます。二柱が二つのまま一つになる、と読むのは Claude の読みです。
 - 束：淡路島から始まる八つの島が先に生まれ、まとめて「大八嶋國」と呼ばれます。さらに六つの島が生まれ、国を生み終えると、続いて神々が生まれます。
 
@@ -253,7 +253,7 @@
 
 **思考の論では — ヤヌス的思考**
 
-精神科医のローゼンバーグは、相反する二つ以上の考えや概念やイメージを、同時に思い描いて用いる力を「ヤヌス的思考」（Janusian thinking）と呼び、創造の過程でのその働きを論じました。東洋の例には、陰と陽を挙げています。ただし、できあがった概念があることは、それがこの思考から生まれた証拠にはならない、とも断っています。
+精神科医のローゼンバーグは、相反する二つ以上の考えや概念やイメージを、同時に思い描いて用いる力を「ヤヌス的思考」（Janusian thinking）と呼び、創造の過程でのその働きを論じました。東洋の例には、陰と陽を挙げています。ただし、できあがった概念があることは、それだけでは、この思考から生まれた証明にならない、とも断っています。
 
 原典：周敦頤『太極図説』（[Wikisource の本文](https://zh.wikisource.org/wiki/太極圖說)で読んだ）・[Rothenberg（1971）](https://doi.org/10.1001/archpsyc.1971.01750090001001)（[写し](http://nrs.harvard.edu/urn-3:HUL.InstRepos:30203400)）
 
@@ -289,7 +289,7 @@
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/FBeALt3rxEA" title="動画「Quantum Field Theory」（Fermilab・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=FBeALt3rxEA">Quantum Field Theory</a>」（Fermilab・YouTube）。フェルミ国立加速器研究所の物理学者 Don Lincoln が、粒子を場の波として見る見方を 5 分半で話しています</figcaption></figure>
 
 - 見る範囲：空間いっぱいに広がった電子の場。
-- 至らない形：スピン 1/2 の場を、スピン 0 の場と同じやり方で量子化すると、エネルギーに底がなくなり、理論が成り立ちません。
+- この説明が成り立つ条件：スピン 1/2 の場は、スピン 0 の場とは違うやり方で量子化します。同じやり方では、エネルギーに底がなくなり、理論が成り立ちません。
 
 <details><summary>五つの語で見ると — 場・波・縁・渦・束</summary>
 
@@ -309,7 +309,7 @@
 
 ### <span class="toc-sec"></span><a id="cf-julia"></a>7　ジュリア集合 — 一つの式をくり返す、複素数の平面
 
-<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/-V8HnG9XB2g" title="動画「Folding a Circle into a Julia Set #2」（Karl Sims・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=-V8HnG9XB2g">Folding a Circle into a Julia Set #2</a>」（Karl Sims・YouTube）。円を、逆の式 <code>z = ±√(z − c)</code> で何度も折りたたむと、ジュリア集合の形になります。平方根の <code>+</code> と <code>−</code> の二つの答えが、形を二つ重ねて折りたたみます（<a href="https://www.karlsims.com/julia.html">作者の解説</a>）</figcaption></figure>
+<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/-V8HnG9XB2g" title="動画「Folding a Circle into a Julia Set #2」（Karl Sims・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=-V8HnG9XB2g">Folding a Circle into a Julia Set #2</a>」（Karl Sims・YouTube）。円を、逆の式 <code>z = ±√(z − c)</code> で何度も折りたたむと、ジュリア集合の形になります。平方根の <code>+</code> と <code>−</code> の二つの答えが、形を二つ重ねて折りたたみます。この動画では、くり返すたびに <code>c</code> を変えています。下の説明では、<code>c</code> を一つに決めます（<a href="https://www.karlsims.com/julia.html">作者の解説</a>）</figcaption></figure>
 
 - 見る範囲：複素数の平面の上で、一つの `c` を決め、値を二乗して `c` を足す、をくり返します。
 - 至らない形：値が遠くへ飛ばない出発点の集まり（充填ジュリア集合）の外から出発した値は、遠くへ飛んでいき、形に残りません。
@@ -322,7 +322,9 @@
 - 渦：0 から前へ打った値は、`c` によっては、回りながら一点へ寄っていきます。
 - 束：境目の一点から遡り、現れた点をすべて集めると、境目のどの部分にも点が現れ、境目の形を描きます。境目から離れた点から始めると、境目に寄らない点が残ることがあります。`c = −1` で `0` から始めると、二回遡るたびに、`0` がまた現れます。
 
-波と束は、値を遡る向きのくり返しで、渦は、値を前へ打つ向きのくり返しです。向きの違う二つの操作を一つの並びに置いたのは Claude です。式と図は、「[起業家の漸化式と、ジュリア集合](julia-potential.html#jp-vortex)」で動かせます。
+渦で似ているのは、値の回り方です。どの二つが一つのまとまりになるかは、このたとえでは見つかっていません。波と束は、値を遡る向きのくり返しで、渦は、値を前へ打つ向きのくり返しです。向きの違う二つの操作を一つの並びに置いたのは Claude です。式と図は、「[起業家の漸化式と、ジュリア集合](julia-potential.html#jp-vortex)」で動かせます。
+
+原典：[Milnor（1990）](https://arxiv.org/abs/math/9201272)（定理 3.9。境目の一点から遡った点が、境目のどの部分にも現れること）
 
 </details>
 
@@ -337,11 +339,11 @@
 
 - 場：Prigogine は、分かれ目の値より下では、平均の状態から外れる小さな流れが起きても、減衰して消える、と説明しています。
 - 波：温度の勾配がある値を越えると、一部のゆらぎが育ちます。
-- 縁：浮力と、それを抑える粘性・熱伝導が競り合います（Rayleigh の模型）。ベナールが実験した層は、上の面が開いた薄い層で、この模型とは条件が違い、表面張力の温度による違いも効きます。越えたあとは、いくつもの乱れの型のうち、いちばん速く育つ型が優勢になります。
+- 縁：浮力と、それを抑える粘性・熱伝導が競り合います（Rayleigh の模型）。ベナールが実験した層は、上の面が開いた薄い層で、この模型とは条件が違います。越えたあとは、初めの乱れが十分に小さければ、いちばん速く育つ乱れの型が優勢になります。
 - 渦：育ったゆらぎが、外とのエネルギーのやりとりで支えられた秩序になり、層が細胞に分かれます。
-- 束：ばらばらの多角形が、ゆっくり正六角形の網に近づいていきます（ベナールの実験で報告された傾向）。
+- 束：形のふぞろいな多角形の網が、条件を一様で一定に保つあいだ、ゆっくり正六角形の網に近づいていきます（ベナールの実験で報告された傾向）。
 
-この当てはめは、「[創造は、どんな形をしているのか](ldd-creation.html#創造は場波縁渦束と進む)」の記述から写しました。物理学の記録の論 8 と、複雑系科学の記録の論 1 にも入っています。
+この当てはめは、「[創造は、どんな形をしているのか](ldd-creation.html#創造は場波縁渦束と進む)」の記述から写しました。
 
 原典：[Prigogine（1977）](https://www.nobelprize.org/uploads/2018/06/prigogine-lecture.pdf)・[Rayleigh（1916）](https://doi.org/10.1080/14786441608635602)・[Bénard（1901）](https://archive.org/details/lestourbillonsce00bena)
 
@@ -356,13 +358,13 @@
 
 - 場：初回の会合で決まった枠組みのまま、チームは慣性で進みます（第一の局面）。
 - 波：締切までの暦の中間点が来ます。期限と外からの要求が、初めの枠組みと向かい合います。
-- 縁：中間点で、チームは古い型を捨て、外の人と関わり直し（多くは、仕事を頼んだ側です）、新しい見方を取り入れます。第一の局面で対立があったチームでは、中間点の会合で協働が高まりました。
+- 縁：中間点で、チームは古い型を捨て、外の人と関わり直し（八つのうち七つのチーム。多くは、仕事を頼んだ側です）、新しい見方を取り入れます。第一の局面で対立があったチームでは、中間点の会合で協働が高まりました。
 - 渦：課題を仕上げたチームは、中間点の会合で、新しい計画に合意しました。
 - 束：チームは、その計画で第二の慣性の局面に入り、締切まで進みます。
 
-原典は、チームが決まった段階を順に通る、という型を退けています。転換が起きたのは、どのチームも、暦の中間点のころでした。Gersick は、そのきっかけを、仕事がどれだけ済んだかよりも、成員が時間と締切を意識したことに見ています。初めに揉め事の無かったチームもあります。
+先に観察した四つのチームは、チームが決まった段階を順に通る、という型に合いませんでした。Gersick は、この研究を、既存の理論を試すためでなく、新しい理論を作るためのものだと書いています。転換が起きたのは、どのチームも、暦の中間点のころでした。Gersick は、そのきっかけを、仕事がどれだけ済んだかよりも、成員が時間と締切を意識したことに見ています。初めに揉め事の無かったチームもあります。
 
-原典：[Gersick（1988）](https://doi.org/10.2307/256496)（[写し](https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Dynamics/Gersick_1988_Time_and_transition.pdf)。p.9・p.10・p.16・p.18・pp.27–28）
+原典：[Gersick（1988）](https://doi.org/10.2307/256496)（[写し](https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Dynamics/Gersick_1988_Time_and_transition.pdf)。p.9・p.10・p.12・p.16・p.18・pp.27–28）
 
 </details>
 
@@ -405,7 +407,7 @@
 
 <a id="cf-five-stages"></a>この枠で物事を見ること自体も、五つの段で見られます。pjdhiro は、この枠を、気づきという渦を生むものだと見ています。目の前の物事を五つの語で見ると、いまどこで何が起きているかへの気づきが生まれます。その気づきは揺らぎとなって、次の渦を生みます。次の渦を生むことが、この枠の狙いです。 <!--出どころ:発言 2026-12-21-->
 
-揺らぎは、五つの段では、場に波が立つ所にあたります（「[創造とは](../cs/reader/five-stages.html)」の定義は、場に揺らぎ、波が立つ、と書いています）。
+揺らぎは、五つの段では、場に波が立つ所にあたります（「[創造とは](../cs/reader/five-stages.html)」の定義は、波を「場の中に差が生まれ、揺れとして立ち上がる」と書き、五つ全体に添える文で「始まりは場が揺らいだときにある」と書いています）。
 
 </div>
 
@@ -419,7 +421,7 @@
 <a id="cf-in-site"></a>このサイトでは、この枠を、次の所で使っています。
 
 - [創造とは](../cs/)：30 の分野の論を、五つの語に当てはめて並べ、似た形が報告されているかを見ています
-- 概念ページの章「創造の5段階にあてはめると」：一つの概念を、五つの語で見ています（例：[創造的思考とは](creative-thinking.html)）
+- 概念ページの章「創造の5段階にあてはめると」：一つの概念を、五つの語で見ています（例：[葛藤とは](conflict.html#創造の5段階)）
 - [心の現状分析手法](psyche-asis.html)：二人の関係が親しさや近さを伴う所を、縁の段に当てはめて見ています
 - [Love駆動開発](ldd-creation.html)：開発の形を、五つの語で書いています
 <!--UML:assoc 心の現状分析手法 | 関係を縁の段に当てはめる-->
@@ -467,10 +469,10 @@
 
 <a id="cf-caution"></a>使うときに気をつけることを、四つ挙げます。
 
-- **理論として読まない**：McGinnis と Ostrom は、フレームワークを、因果の関係を置く理論とは分けて使っています（[McGinnis & Ostrom, 2014](https://doi.org/10.5751/ES-06387-190230)）。質的研究のフレームワーク法は、合わないデータを見落とさないように「その他」の札を設けることを勧めています（[Gale et al., 2013](https://doi.org/10.1186/1471-2288-13-117)）。この枠でも、五つの語に収まらない所は、収まらないまま残します。
+- **理論として読まない**：McGinnis と Ostrom は、フレームワークを、因果の関係を置く理論とは分けて使っています（[McGinnis & Ostrom, 2014](https://doi.org/10.5751/ES-06387-190230)）。質的研究のフレームワーク法は、合わないデータを見落とさないように分類ごとに「その他」の札を設けることを勧めています（[Gale et al., 2013](https://doi.org/10.1186/1471-2288-13-117)）。この枠でも、五つの語に収まらない所は、収まらないまま残します。
 - **呼び名を、目的で分ける**：分析を目的として五つの語を使うときは、創造の現状分析フレームワークと呼びます。物事が生まれる形そのものを言うときは、創造の構造や創造の段階と呼びます。
 - **仮説の検証と混ぜない**：創造には段階がある、という仮説は、「[創造とは](../cs/)」が検証している途中です。この枠は、検証の結果を待たずに、物事を見るのに使っているものです。枠として使えることを、仮説が確かめられた証としては読めません。 <!--出どころ:発言 2026-12-21-->
-- **近いものと取り違えない**：「[心の現状分析手法](psyche-asis.html)」も現状分析のフレームワークと呼びますが、既存の論をいくつか部品として使い、流れでつないだものです。[創造的思考](creative-thinking.html)の四つの段（[Wallas, 1926](https://archive.org/details/theartofthought)）が見るのは、一つの考えができあがるまでです。五つの語が見る物事は、人の思考に限りません。
+- **近いものと取り違えない**：「[心の現状分析手法](psyche-asis.html)」も現状分析のフレームワークと呼びますが、既存の論をいくつか部品として使い、流れでつないだものです。[創造的思考](creative-thinking.html)の四つの段（[Wallas, 1926](https://archive.org/details/theartofthought)）が見るのは、一人の人が一つの問題に取り組み、準備をしてから、考えが生まれ、それを確かめるまでです。五つの語が見る物事は、人の思考に限りません。
 <!--UML:distinct 創造的思考 | 人の思考の段か、物事が生まれる動きを見る語か-->
 
 <!--PART:巻末-->
@@ -502,12 +504,13 @@
 
 さまざまな分野のたとえの原典（それぞれのたとえの終わりにも置いています）：
 
-- 場の量子論：Tong, D. (2006–2007). *Quantum Field Theory*（University of Cambridge の講義ノート）。2 章 2.1・2.4 節・4 章 4.1 節・5 章 5.1〜5.3 節。[講義ノート](https://davidtong.org/teaching/quantum-field-theory/)。スピンが自転でない所は、同 *Topics in Quantum Mechanics* の 4 章 4.2.3 節（[講義ノート](https://davidtong.org/teaching/topics-in-quantum-mechanics/)）
+- 受精：Inoue, N., Ikawa, M., Isotani, A., & Okabe, M. (2005). *Nature*, 434, 234–238. [doi:10.1038/nature03362](https://doi.org/10.1038/nature03362)・Bianchi, E., Doe, B., Goulding, D., & Wright, G. J. (2014). *Nature*, 508, 483–487. [doi:10.1038/nature13203](https://doi.org/10.1038/nature13203)・Reichmann, J., et al. (2018). *Science*, 361(6398), 189–193. [doi:10.1126/science.aar7462](https://doi.org/10.1126/science.aar7462)
 - 般若心経：『般若波羅蜜多心經』玄奘訳。大正蔵 8 巻 No.251、848 頁。[SAT 大蔵経テキストデータベース](https://21dzk.l.u-tokyo.ac.jp/SAT2018/T0251.html)
 - 国生み：『古事記』上巻。[Wikisource の本文](https://zh.wikisource.org/wiki/古事記/上卷)
 - ☯︎（太極図）：周敦頤『太極図説』。[Wikisource の本文](https://zh.wikisource.org/wiki/太極圖說)・Rothenberg, A. (1971). The process of Janusian thinking in creativity. *Archives of General Psychiatry*, 24(3), 195–205. [doi:10.1001/archpsyc.1971.01750090001001](https://doi.org/10.1001/archpsyc.1971.01750090001001)
 - ヘーゲルのアウフヘーベン：Hegel, G. W. F. (1807). *Phänomenologie des Geistes*, Vorrede. [Lasson 編・1907 年の版](https://archive.org/details/phnomenologied00hege)・[Baillie 訳・1910 年](https://archive.org/details/cu31924097557171)・Hegel, G. W. F. (1812). *Wissenschaft der Logik*, Bd. 1. [初版の走査](https://archive.org/details/wissenschaftderl01hege)
-- 受精：Inoue, N., Ikawa, M., Isotani, A., & Okabe, M. (2005). *Nature*, 434, 234–238. [doi:10.1038/nature03362](https://doi.org/10.1038/nature03362)・Bianchi, E., Doe, B., Goulding, D., & Wright, G. J. (2014). *Nature*, 508, 483–487. [doi:10.1038/nature13203](https://doi.org/10.1038/nature13203)・Reichmann, J., et al. (2018). *Science*, 361(6398), 189–193. [doi:10.1126/science.aar7462](https://doi.org/10.1126/science.aar7462)
+- 場の量子論：Tong, D. (2006–2007). *Quantum Field Theory*（University of Cambridge の講義ノート）。2 章 2.1・2.4 節・4 章 4.1 節・5 章 5.1〜5.3 節。[講義ノート](https://davidtong.org/teaching/quantum-field-theory/)。スピンが自転でない所は、同 *Topics in Quantum Mechanics* の 4 章 4.2.3 節（[講義ノート](https://davidtong.org/teaching/topics-in-quantum-mechanics/)）
+- ジュリア集合：Milnor, J. (1990). *Dynamics in One Complex Variable: Introductory Lectures*. 定理 3.9。[arXiv:math/9201272](https://arxiv.org/abs/math/9201272)。動画の作り方は、[Karl Sims の解説](https://www.karlsims.com/julia.html)
 - ベナール対流：[Prigogine (1977)](https://www.nobelprize.org/uploads/2018/06/prigogine-lecture.pdf)・[Rayleigh (1916)](https://doi.org/10.1080/14786441608635602)・[Bénard (1901)](https://archive.org/details/lestourbillonsce00bena)
 - チームの中間点：Gersick, C. J. G. (1988). Time and transition in work teams. *Academy of Management Journal*, 31(1), 9–41. [doi:10.2307/256496](https://doi.org/10.2307/256496)
 - 萬川集海：国立公文書館デジタルアーカイブ。[冊 2](https://www.digital.archives.go.jp/img/4465135)

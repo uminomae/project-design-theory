@@ -160,11 +160,11 @@
     },
     {
      "label": "今の答え",
-     "text": "理解負債は、どこで借りて進み、どこで返すかを、全体のつり合いで見ます。 このサイトでは、論のコアは pjdhiro が自分で書いて理解を返し、周辺は AI に任せて借りたまま進んでいます。 返す力は、AI を導く決まりと仕組み（ハーネス）で増やし、返せない分は工事中にしたり、AI だけが読む層に置いたりしています。"
+     "text": "理解負債は、どこで借りて進み、どこで返すかを、全体のつり合いで見ます。 このサイトでは、論のコアは pjdhiro が自分で書いて理解を返し、周辺は AI に任せて借りたまま進んでいます。 返す力は、AI を導く決まりと仕組み（ハーネス）で増やし、返せない分は工事中にしたり、AI だけが読む層（機械向けの要約など）に置いたりしています。"
     },
     {
      "label": "注意",
-     "text": "pjdhiro の実践の一事例です。負債の形での読み直しは、Claude の読みです。引用のカードが pjdhiro の言葉で、ほかの文は Claude が書いています。"
+     "text": "pjdhiro の実践の一事例です。負債の形での読み直しは、Claude の読みです。引用のカードが pjdhiro の言葉です。本人の見方をまとめた文は、文末で本人の見方だと分かるように書き、ほかの文は Claude が書いています。"
     }
    ]
   },
@@ -181,7 +181,7 @@
     },
     {
      "label": "今の答え",
-     "text": "pjdhiro のやり方では、AI に自分を分析させるより、自分の判断の仕方を AI が読める文書に書き、AI にその判断を先に予想させます。 返ってきた予想は、当たり外れで扱います。AI の最初の読みは多くの人の読みに近いので、外れた所は、本人が多くの人の読みから離れている所の目印になります。外れた所は書き留めます。 AI の言葉は、本人の言葉と分けておきます。採るか落とすか、自分をどう読むかを決めるのは本人です。"
+     "text": "pjdhiro のやり方では、AI に自分を分析させるより、自分の判断の仕方を AI が読める文書に書き、AI にその判断を先に予想させます。 返ってきた予想は、当たり外れで扱います。AI の最初の読みは多くの人の読みに近い、と pjdhiro は見ています。そう見ると、外れた所は、本人が多くの人の読みから離れている所の目印になりえます。外れた所は書き留めます。 AI の言葉は、本人の言葉と分けておきます。採るか落とすか、自分をどう読むかを決めるのは本人です。"
     },
     {
      "label": "注意",
@@ -200,7 +200,7 @@
      },
      {
       "label": "Current answer",
-      "text": "In pjdhiro's way of working, rather than having the AI analyze you, you write your own way of judging into a document the AI can read, and have the AI predict your judgment first. The predictions that come back are treated as hits and misses. Because the AI's first reading is close to most people's first reading, where it misses marks where the person departs from most people's reading. The misses are written down. The AI's words are kept apart from the person's words. What to keep or drop, and how to read yourself, are decided by the person."
+      "text": "In pjdhiro's way of working, rather than having the AI analyze you, you write your own way of judging into a document the AI can read, and have the AI predict your judgment first. The predictions that come back are treated as hits and misses. pjdhiro sees the AI's first reading as close to most people's reading. Seen that way, where it misses can mark where the person departs from most people's reading. The misses are written down. The AI's words are kept apart from the person's words. What to keep or drop, and how to read yourself, are decided by the person."
      },
      {
       "label": "Note",
@@ -222,7 +222,7 @@
     },
     {
      "label": "今の答え",
-     "text": "pjdhiro は、AI と多くの分野の論を集め、一つずつを象の一面として並べます。どれも間違えてはいないが、どれもどこか間違えている、という見方です。 並べた面を重ねると、全体の形の芯はここではないか、と指せる所が出てくることがあります。AI に洞察を促せないかと試行錯誤している、今のやり方です。 一つずつの面の外れた所は、そのままにせず、二つの手を打ちます。 原典に当たって削る。 判断のずれを書き留めて、AI が毎回読む指示に入れる。同じずれを、次からくり返しにくくするためです。 pjdhiro は、Claude の書くことが、たとえ 6 割ほどしか当たっていなくても、発散思考（考えを広げる段）の足場として働く、と見ています。一つの答えで決めず、ほかの面と重ねて見るので、外れた所があっても足場にできる、という見方です。"
+     "text": "pjdhiro は、AI との壁打ちで多くの分野の論を集め、AI の答えも論も、一つずつを象の一面として並べます。どれも間違えてはいないが、どれもどこか間違えている、という見方です。 並べた面を重ねると、全体の形の芯はここではないか、と指せる所が出てくることがあります。AI に洞察を促せないかと試行錯誤している、今のやり方です。 一つずつの面の外れた所は、そのままにせず、二つの手を打ちます。 原典に当たって削る。 判断のずれを書き留めて、AI が毎回読む指示に入れる。同じずれを、次からくり返しにくくするためです。 pjdhiro は、Claude の書くことが、たとえ 6 割ほどしか当たっていなくても、発散思考（考えを広げる段）の足場として働く、と見ています。一つの答えで決めず、ほかの面と重ねて見るので、外れた所があっても足場にできる、という見方です。"
     },
     {
      "label": "注意",
@@ -241,7 +241,7 @@
      },
      {
       "label": "Current answer",
-      "text": "pjdhiro gathers theories from many fields with AI and lines each one up as one side of the elephant. The view is that none of them is wrong, yet each is wrong somewhere. When the sides that have been lined up are layered, places sometimes come out where one can point and ask whether the core of the whole shape might be here. It is the current way of working out, by trial and error, whether AI can be prompted toward insight. Where each side misses is not left as it is. Two moves are made. Cut it back against the original sources. Write down the gaps in judgment and put them into the instructions the AI reads every time, so that the same gap is less likely to recur. pjdhiro expects that even if what Claude writes is only about 60 percent right, it works as scaffolding for divergent thinking (the stage of widening one's thinking). The view is that because no decision rests on one answer, and each is seen layered with the other sides, it can be used as scaffolding even where it misses."
+      "text": "Using AI as a sounding board, pjdhiro gathers theories from many fields, and lines up the AI's answers and the theories alike, each as one side of the elephant. The view is that none of them is wrong, yet each is wrong somewhere. When the sides that have been lined up are layered, places sometimes come out where one can point and ask whether the core of the whole shape might be here. It is the current way of working out, by trial and error, whether AI can be prompted toward insight. Where each side misses is not left as it is. Two moves are made. Cut it back against the original sources. Write down the gaps in judgment and put them into the instructions the AI reads every time, so that the same gap is less likely to recur. pjdhiro expects that even if what Claude writes is only about 60 percent right, it works as scaffolding for divergent thinking (the stage of widening one's thinking). The view is that because no decision rests on one answer, and each is seen layered with the other sides, it can be used as scaffolding even where it misses."
      },
      {
       "label": "Note",
@@ -268,7 +268,7 @@
      "text": "やりとりは日本語の文章で進みます。作るものの中心は論の文章と図で、Claude が書くコードは、ページを組み、書いたものを確かめる側にあります。"
     },
     {
-     "text": "論は、経営学・心理学・社会学などの論文を読み、視点の足場として引いて書いています。ノートが主に書いているのは、問いの立て方・論文の置き方・判断のずれの扱いと、作る速さに理解が追いつかない差（理解負債）の持ち方です。AI 壁打ちの二本は、同じやり方を、調べもの一般と自己分析に当てた一例です。"
+     "text": "論は、経営学・心理学・社会学などの論文を読み、視点の足場として引いて書いています。ノートが主に書いているのは、問いの立て方・論文の置き方・判断のずれの扱いと、作る速さに理解が追いつかない差（理解負債）の持ち方です。ほかに、作業の量と出来事のログと、外の見立てに照らしたテストがあります。AI 壁打ちの二本は、同じやり方を、調べもの一般と自己分析に当てた一例です。"
     },
     {
      "text": "ノートは、そのつど最新の状態に書き直していきます。全体の進め方は、「AI協働の進め方」にまとめています。"
@@ -288,7 +288,7 @@
       "text": "The exchanges go on in written Japanese. What is made is mainly the text and figures of the theory; the code Claude writes sits on the side that assembles the pages and checks what has been written."
      },
      {
-      "text": "The theory is written by reading papers from management, psychology, sociology and other fields, and citing them as scaffolding for viewpoints. What the notes mainly describe is how questions are put, where papers are placed, how gaps in judgment are handled, and how to carry the gap that opens when understanding cannot keep up with the speed of making (comprehension debt). The two notes on AI as a sounding board are examples of the same practice applied to research in general and to self-analysis."
+      "text": "The theory is written by reading papers from management, psychology, sociology and other fields, and citing them as scaffolding for viewpoints. What the notes mainly describe is how questions are put, where papers are placed, how gaps in judgment are handled, and how to carry the gap that opens when understanding cannot keep up with the speed of making (comprehension debt). There are also logs of the amount of work and of events, and tests against outside assessments. The two notes on AI as a sounding board are examples of the same practice applied to research in general and to self-analysis."
      },
      {
       "text": "Each note is kept up to date. The overall approach is in \"How the collaboration with AI proceeds\"."
@@ -389,6 +389,24 @@
    "overview": [
     {
      "text": "2026-12-22、note の募集「#AIで広がった2026」に記事を出した。記事の形と、元になった Gemini の作業（図を言葉のように使う往復・静止画から three.js へ）を、note の記事が無くなっても分かるように残す。"
+    }
+   ],
+   "from": "description"
+  },
+  "blog/posts/2026-12-24-one-stroke-42days.html": {
+   "title": "一筆書き的に42日間書いたものを、オブジェクト指向っぽく繋いでみた",
+   "overview": [
+    {
+     "text": "42日間で書いた概念のページを、UML の書き方で繋いで、整理しはじめました。"
+    }
+   ],
+   "from": "description"
+  },
+  "blog/posts/2026-12-25-am-i-thinking.html": {
+   "title": "私は、考えて決めているのか",
+   "overview": [
+    {
+     "text": "意思決定を言語化してみました。思考よりも、精神の力動と読んだ方が近いかもしれません。"
     }
    ],
    "from": "description"
@@ -521,7 +539,7 @@
      "text": "人が「できる」ことは、頭のほかに、心や身体のどこまでを含むのでしょうか。テストで測られてきたのは、そのうちのどれだけなのでしょうか。"
     },
     {
-     "text": "このページは、能力にまつわるモジュールの並びです。頭の能力とされてきたもの（「考える」働きと、その人による差として測られてきた知能）は、能力の一部です。能力の名前には、ほかに、心の構えや身体の力、人と関わる力もあります。それぞれのページは、単独で読めます。まだ書いていないページは、題と問いだけを工事中で置いています。"
+     "text": "このページは、能力にまつわるモジュールの並びです。頭の能力とされてきたもの（「考える」働きと、その人による差として測られてきた知能）は、能力の一部です。能力の名前には、ほかに、心の構えや身体の力、人と関わる力もあります。それぞれのページは、単独で読めます。まだ書いていないページは、リンクを付けずに、題と問いだけを置いています。"
     }
    ]
   },
@@ -530,7 +548,20 @@
    "overview": [
     {
      "label": "このページ",
-     "text": "このサイトが何を書いているサイトか、どこから読むとよいかの道案内です。このサイトが何か・途中でどう使えるか・どう作っているかと、読む前の注意、このサイトを外の物差しで測った結果、AI に読ませて使う入口と、お問い合わせの入口を、ここにまとめています。"
+     "text": "このサイトが何を書いているサイトか、どこから読むとよいかの道案内です。このサイトが何か・作っている pjdhiro はどんな人か・途中でどう使えるか・どう作っているかと、読む前の注意、このサイトを外の物差しで測った結果、AI に読ませて使う入口と、お問い合わせの入口を、ここにまとめています。"
+    }
+   ]
+  },
+  "reader/acceptance-names.html": {
+   "title": "受容と呼ばれるものを、深さで読み替える",
+   "overview": [
+    {
+     "label": "問い",
+     "text": "「受容」と呼ばれてきたものを、一つの見方で読むと、どうなるでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "起きたことを認めるだけなら、感情は追いついていなくてもできます。その先に、悔しさや悲しみを感じる所があり、さらに深く、言い聞かせなくてもそうなっている所があります。 この幅に合わせると、同じ「受容」でも、着いた所を指すもの、そこへ向かう道を指すもの、どこかまでは言っていないものがある、と読めます。"
     }
    ]
   },
@@ -539,11 +570,11 @@
    "overview": [
     {
      "label": "問い",
-     "text": "このサイトで、感情処理の段として受容と呼ぶものは、何を指すのでしょうか。"
+     "text": "「受容」という言葉は、何を指しているのでしょうか。"
     },
     {
      "label": "今の答え",
-     "text": "感情を否定せず、その感情があることを受け入れることです。pjdhiro は、これを感情処理の処理の段に置いています。（一旦の定義）"
+     "text": "受け入れることを指しますが、受け入れるものは、死、感情、自分の悪い面など、論ごとに違います（これまでの言われ方）。このサイトは、起きた現実を、頭だけでなく、感情でも受け容れること、と一旦置いています。（一旦の定義）"
     }
    ]
   },
@@ -585,7 +616,7 @@
     },
     {
      "label": "今の答え",
-     "text": "1980 年代から、類推は、ものの見た目でなく、ものどうしの関係を重ねる働きとして研究されてきました。ゲントナーは、関係が高い次元の関係でつながった系ほど写されやすい、と見ました。ホリオークらは、何を重ねるかには、構造のほかに意味の近さと目的も効くとしました。ホフスタッターらは、何を似ていると見るかを決める知覚の側に目を向けました。実験では、離れた領域の例は、使えば役に立つのに、自分からは思い出されにくいことが繰り返し示されています。答えに使える例を二つ比べると、ヒントなしで答えを出す人が増え、著者たちは、共通の構造が取り出されて思い出されやすくなったと見ています。関係を見る力は、子どもの育ちの中で強まります。遠い類推の答えを作った組では、近い類推の答えを作った組より、すぐあとの課題で関係を見る答えが多くなりました。仮説が生まれるところでは、類推は、確かめる前の推測を出す働きとして置かれています。マクスウェルやケプラーの例があり、研究室の会議の観察では、仮説を立てる類推は、近すぎず遠すぎない領域から多く取られていました。 類推は、ものでなく関係を重ねる：ゲントナーの構造写像の論です。 何を重ねるかは、構造だけでは決まらない：多重の制約の論と、知覚の側からの見方です。 離れた例は、思い出されにくい：問題を解く実験と、二つの例を比べる効き目です。 関係を見る力は、育ち、構えで変わる：発達・課題の成分・構えの実験と、人の認知の特徴としての見方です。 類推は、仮説をどこで生むか：マクスウェル・ケプラーと、研究室の会議の観察です。 重ねる働きは、考えることのどこにでも入り込む：問いへの答えと、ほかのページへのつながりです。"
+     "text": "1980 年代から、類推は、ものの見た目でなく、ものどうしの関係を重ねる働きとして研究されてきました。ゲントナーは、関係が高い次元の関係でつながった系ほど写されやすい、と見ました。ホリオークらは、何を重ねるかには、構造のほかに意味の近さと目的も効くとしました。ホフスタッターらは、何を似ていると見るかを決める知覚の側に目を向けました。実験では、離れた領域の例は、使えば役に立つのに、自分からは思い出されにくいことが繰り返し示されています。答えに使える例を二つ比べると、ヒントなしで答えを出す人が増え、著者たちは、共通の構造が取り出されて思い出されやすくなったと見ています。関係を見る力は、子どもの育ちの中で強まります。遠い類推の答えを作った組では、近い類推の答えを作った組より、すぐあとの課題で関係を見る答えが多くなりました。仮説が生まれるところでは、類推は、確かめる前の推測を出す働きとして置かれています。マクスウェルやケプラーの例があり、研究室の会議の観察では、仮説を立てる類推は、近すぎず遠すぎない領域から多く取られていました。 類推・アナロジーは、何を指してきた語か：語の来歴と、表面と構造の両方にまたがる広さです。 類推は、ものでなく関係を重ねる：ゲントナーの構造写像の論です。 何を重ねるかは、構造だけでは決まらない：多重の制約の論と、知覚の側からの見方です。 離れた例は、思い出されにくい：問題を解く実験と、二つの例を比べる効き目です。 関係を見る力は、育ち、構えで変わる：発達・課題の成分・構えの実験と、人の認知の特徴としての見方です。 類推は、仮説をどこで生むか：マクスウェル・ケプラーと、研究室の会議の観察です。 重ねる働きは、考えることのどこにでも入り込む：問いへの答えと、ほかのページへのつながりです。"
     },
     {
      "label": "注意",
@@ -650,6 +681,26 @@
     }
    ]
   },
+  "reader/asis-tobe-loops.html": {
+   "title": "プロジェクトデザインフローの作り方",
+   "image": "assets/ogp/design-flow-make.png",
+   "alt": "デザインフローの作り方の流れの図。左に大きく、指し示す・つなぐ・名付ける、の三つの言葉",
+   "w": 1200,
+   "h": 630,
+   "overview": [
+    {
+     "text": "このページは、プロジェクトデザインフローの作り方を扱います。ここから先は、短く「デザインフローの作り方」と呼びます。このサイトの三種類のデザインのうち、いちばん上の 3（デザインフローの作り方）に当たります。"
+    },
+    {
+     "label": "問い",
+     "text": "このサイトの HOME には、プロジェクトデザインの流れを描いた「デザインフロー」の図があります。では、この図そのものは、どうやって作ったのでしょうか。作り方のほうを変えるとは、何を変えることなのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "することは、概念定義（それは何か、何を持つか）と、関係記述（二つがどう関わるか）の二つにまとまります。二つをくり返すと、線が集まる所が見えてきます。それを手がかりに、しっくりくるものを上に置きます。指し示せない所やつなげない所に当たったら、それが何かを分かる所へ戻ります。何を指し示し、どうつなぐかを変えると、できるデザインフローが変わります。"
+    }
+   ]
+  },
   "reader/beauty.html": {
    "title": "美とは",
    "overview": [
@@ -666,6 +717,23 @@
     {
      "label": "今の答え",
      "text": "美しさが物にあるか見る人にあるかは、古くからの問いです。ヒュームは、美は眺める心の中にだけある、という見方を紹介したうえで、それでも趣味には基準がある、と論じました。数学者たちがいちばん美しいとした式はオイラーの等式で、式を美しいと感じる度合いに応じて働く脳の所は、絵や音楽の美と同じ所でした。その働きは、式を理解した度合いでは説明できませんでした。美の感覚は、新しい考えを選び、引き寄せるものとしても書かれてきました。愛を語るソネットと、日本の寂びは、どちらも一つの性質で言い当てる形をとらず、否定や、相反するものの引き合いで語られています。三つの美に共通するものは、まだ見立ての段階です。"
+    }
+   ]
+  },
+  "reader/blind-men-elephant.html": {
+   "title": "群盲象を評すとは",
+   "image": "assets/ogp/blind-men-elephant.png",
+   "alt": "群盲象を評すのクラス図。形は、一つの対象に、いくつもの見方",
+   "w": 1200,
+   "h": 630,
+   "overview": [
+    {
+     "label": "問い",
+     "text": "一つのものについて、人によって答えが違うことがあります。その違いは、誰かの誤りなのでしょうか。それとも、触れた所の違いなのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "群盲象を評すは、一頭の象の別々の所に触れた人たちが、違う答えを言い合う話です。このページは、これを「一つの対象に、いくつもの見方がある」形として読み、x → y₁, y₂, … , yₙ と書きます。x が象、y が一人ずつの答えです。 この形で読めるのは、みなが同じ x に触れているときです。対象が別々なのに形だけが似ているときは、「構造類似」のほうの話になります。"
     }
    ]
   },
@@ -833,11 +901,11 @@
    "overview": [
     {
      "label": "問い",
-     "text": "このサイトで、感情処理の出力として慈悲と呼ぶものは、何を指すのでしょうか。"
+     "text": "「慈悲」という言葉は、何を指しているのでしょうか。仏教で言われてきた慈悲と、心理学が compassion（思いやり）と呼ぶものは、どこが重なり、どこが違うのでしょうか。"
     },
     {
      "label": "今の答え",
-     "text": "pjdhiro は、感情処理の出力を、解釈と慈悲の二つの語で書いています。慈悲はその一つです。何を渡すかの一旦の定義は、工事中です。（一旦の定義）"
+     "text": "どちらも、苦しみに心を動かされ、それを和らげようとする所で重なります。仏教の論書は、苦を抜くことに、楽を与えることを並べ、すべての生きものへ広げようとします（これまでの言われ方）。心理学には、助けたいと思わせる感情と見る論や、自分にも向けられると見る論があります。このサイトは、両方にまたがる形で、一旦の定義を置いています。（一旦の定義）"
     }
    ]
   },
@@ -853,7 +921,7 @@
     },
     {
      "label": "今の答え",
-     "text": "主に照らす二つの枠組みで見ると、このサイトが説明しているのは、創造すること・粘り強さ・共感・信頼・感情やストレスの調え方などの、心と考えることの力と、人に働きかけること・人と力を合わせることです（項目 29 のうち 17）。説明の多くは、その力が何かを定義と研究の分け方で解説するもの（9）と、その力がどこから湧くかを、古典やこのサイトの見方で解説するもの（3）です。どうすればよいかのやり方まで書いているのは、不安や感情を押さえ込まずに観て受け容れる調え方と、相手の言うことを言い換えて返す聞き方、二人で一つのプログラムを書くペアプログラミングなど（5）です。調え方は一つにまとめて書いていますが、原典の項目ごとに、向く相手は違います（ストレスの発生源、怒りやいらだち など）。読む人が試せる練習の問いは、ものの見方の広さスクリーナーの自己点検だけです。計画を立てる・伝える・情況をつかむ・楽観・達成への意欲・違う見方を受け入れることは、主題として説明する節は無いものの、その力がなぜ・どこから身につくか、できない人はなぜできないかに触れる節があります（候補 7。多くは、自我の発達段階と心理学の研究の節）。規律・責任・人付き合い・自己主張・自信は、当たる節がありません（5）。"
+     "text": "主に照らす二つの枠組みで見ると、このサイトが説明しているのは、創造すること・粘り強さ・共感・信頼・感情やストレスの調え方などの、心と考えることの力と、人に働きかけること・人と力を合わせることです（項目 29 のうち 17）。説明の多くは、その力が何かを定義と研究の分け方で解説するもの（9）と、その力がどこから湧くかを、古典やこのサイトの見方で解説するもの（3）です。どうすればよいかのやり方まで書いているのは、不安や感情を押さえ込まずに観て受け容れる調え方と、相手の言うことを言い換えて返す聞き方、二人で一つのプログラムを書くペアプログラミングなど（5）です。調え方は一つにまとめて書いていますが、原典の項目ごとに、向く相手は違います（ストレスの発生源、怒りやいらだち など）。読む人が試せる練習の問いは、ものの見方の広さスクリーナーの自己点検だけです。計画を立てる・伝える・情況をつかむ・活力・楽観・達成への意欲・違う見方を受け入れることは、主題として説明する節は無いものの、その力がなぜ・どこから身につくか、できない人はなぜできないかに触れる節があります（候補 7。多くは、自我の発達段階と心理学の研究の節）。規律・責任・人付き合い・自己主張・自信は、当たる節がありません（5）。"
     },
     {
      "text": "数は、良し悪しを測る点数ではありません。このサイトが、どの力に、どこまで届いているかを示すものです。"
@@ -884,7 +952,7 @@
     },
     {
      "label": "今の答え",
-     "text": "理解負債は、コードを作る速さに、人がそれを理解する速さが追いつかないときに積もる差の名前です。確かめられたいちばん早い使い方は、エイミー・コーの 2017 年の論文です。AI が生むコードに当てた早い使い方は、ジェイソン・ゴーマンの 2025 年 9 月の記事です。オスマニは、システムにあるコードの量と、人が本当に理解している量との差、と定義しています。語を使ったゴーマンは、差そのものは新しくなく、新しいのは規模だ、と書いています。近い差を認知の負債と呼ぶ M.-A. ストーリーは、新しいのは差が積もる速さだ、と書いています。四十年前のナウアの論文にも、文書に写せない理論として、同じ差の一つの面が書かれていたと読めます。"
+     "text": "理解負債は、コードを作る速さに、人がそれを理解する速さが追いつかないときに積もる差の名前です。確かめられたいちばん早い使い方は、エイミー・コーの 2017 年の論文で、技術者の頭の中の実装の像と、実際の振る舞いのずれを指しています。AI が生むコードに当てた早い使い方は、ジェイソン・ゴーマンの 2025 年 9 月の記事です。オスマニは、システムにあるコードの量と、人が本当に理解している量との差、と定義しています。語を使ったゴーマンは、差そのものは新しくなく、新しいのは規模だ、と書いています。近い差を認知の負債と呼ぶ M.-A. ストーリーは、新しいのは差が積もる速さと見つけにくさだ、と書いています。四十年前のナウアの論文にも、文書に写せない理論として、同じ差の一つの面が書かれていたと読めます。"
     }
    ]
   },
@@ -976,6 +1044,19 @@
     }
    ]
   },
+  "reader/creation-framework-patterns.html": {
+   "title": "創造の現状分析フレームワークの使い方：情報のデザインパターン",
+   "overview": [
+    {
+     "label": "問い",
+     "text": "デザインパターンは、くり返し出会う設計の問題と、その解き方の組に、名前を付けたものです。名前を覚えていても、目の前の困りごとにどれが合うかは、名前からは分かりません。困りごとの側から、パターンを探すには、どうすればよいのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "創造の現状分析フレームワークは、物事が生まれる動きを、場・波・縁・渦・束の五つの語で見る、pjdhiro の思考の枠組みです。このうちの縁は、異質なものが出会い、ぶつかる境目を指します。 設計で困っている所には、「変えたい、けれど、変えたくない」のような、ぶつかりがあります。それを縁として一文で書くと、パターンを探す手がかりになります。 見つけたパターンが合うかどうかは、渦で確かめます。ぶつかった二つが、見分けられるまま、一つとして働くかを見ます。 ガンマたち四人がまとめた 23 のパターンは、プログラムの設計のためのものです。このページでは、資料や目次のような情報の整理にも、同じ見方を当ててみます。"
+    }
+   ]
+  },
   "reader/creation-framework-use.html": {
    "title": "創造の現状分析フレームワーク（やり方）",
    "image": "assets/ogp/creation-framework-use.jpg",
@@ -989,9 +1070,22 @@
     },
     {
      "label": "今の答え",
-     "text": "五つの段は、さまざまなスケールで入れ子になって起きる、と pjdhiro は見ています。一つの物事の中にも、もっと短い時間や狭い範囲の五つの段があります。そこで、時間と空間のどのスケールで見るかを先に決めます。その範囲の中で、物事を五つの語の定義に当てはめます。違うスケールで見えたものは混ぜずに、別の範囲として扱います。生まれた気づきは、次の問いとして書き留めます。その問いが、次の揺らぎ（場に波が立つ所）になります。 枠そのものの定義は「創造の現状分析フレームワークとは」にあります。"
+     "text": "五つの段は、さまざまなスケールで入れ子になって起きる、と pjdhiro は見ています。一つの物事の中にも、もっと短い時間や狭い範囲の五つの段がある、という見方です。そこで、時間と空間のどのスケールで見るかを先に決めます。その範囲の中で、物事を五つの語の定義に当てはめます。違うスケールで見えたものは混ぜずに、別の範囲として扱います。生まれた気づきは、次の問いとして書き留めます。その問いが、次の揺らぎ（場に波が立つ所）になります。 枠そのものの定義は「創造の現状分析フレームワークとは」にあります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "How to Use the Current State Analysis Framework for Creation",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "How can you look at what is in front of you with five words, field, wave, edge, vortex and bundle, so that you see what is happening now, and where?"
+     },
+     {
+      "label": "Current answer",
+      "text": "pjdhiro sees the five stages as nested: they happen at various scales, one inside another. In this view, there are five stages within one thing, too, over a shorter time or in a narrower range. So you first set the scale of time and space at which you look. Within that range, you map what you see to the definitions of the five words. What is seen at a different scale is not mixed in, but treated as a separate range. You take the insight that arises, and write it down as the next question. That question becomes the next fluctuation (where a wave rises in the field). The definition of the framework itself, and where it is used in an As-Is/To-Be analysis, are on the page “Current State Analysis Framework for Creation”."
+     }
+    ]
+   }
   },
   "reader/creation-framework.html": {
    "title": "創造の現状分析フレームワークとは",
@@ -1008,7 +1102,23 @@
      "label": "今の答え",
      "text": "pjdhiro は、場・波・縁・渦・束という五つの語を、物事を見るために使っています。目の前の物事を五つの語で見て、いま揺らぎが立っているのか、ぶつかり合っているのか、まとまりかけているのかを捉えます。 五つの語の中身は、「創造とは」が置く創造の五段階と同じです。「創造とは」には、創造には段階がある、という仮説と、その検証があります。このページでは、同じ五つの語を、現場で物事を見るために使います。使い方は二つですが、語は同じです。 このフレームワークは、プロジェクトデザインのフローの作業のうち、「現状を分析する」で使います。現状の分析は、実行してフィードバックを受けるたびにやり直すので、このフレームワークもそのたびに使います。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Current State Analysis Framework for Creation",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Suppose that in a meeting two proposals collide: one adds people to go faster, the other narrows the scope of what is made. When things come into being in this way, what words help us see where the movement is now, and what is happening there?"
+     },
+     {
+      "label": "Current answer",
+      "text": "pjdhiro uses five words, field, wave, edge, vortex and bundle, to look at things. With these five words, you look at what is in front of you and grasp whether a fluctuation is rising now, whether things are colliding, or whether they are starting to come together. The content of the five words is the same as the five stages of creation set out in “What Is Creation”. “What Is Creation” holds the hypothesis that creation has stages, and the testing of it. This page uses the same five words to look at things on the ground. There are two uses, but the words are the same. In the flow of project design (in Japanese), this framework is used in the step “Analyze the current state”. The current state is analyzed again each time you act and receive feedback, so this framework is used again each time too."
+     },
+     {
+      "text": "Where to use it. In an As-Is/To-Be analysis, this framework is used on the As-Is side. SWOT sorts strengths, weaknesses, opportunities and threats, and a gap analysis compares the current state with a desired one. This framework looks at where a movement is now: still calm, starting to differ, colliding, coming together, or settling into a form that lasts. More than one of these can be going on at once. In work meant to create new value, such as starting a business, it may help you see what is taking shape now. It does not measure value."
+     }
+    ]
+   }
   },
   "reader/creative-mind.html": {
    "title": "創造的心理とは",
@@ -1079,6 +1189,36 @@
     }
    ]
   },
+  "reader/decision-circle.html": {
+   "title": "決めることを、円と二つの軸で見る（仮案１）",
+   "overview": [
+    {
+     "label": "問い",
+     "text": "決めるときの違和感は、何を知らせているのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "仮案１では、人に見えているものを円の横軸に落ちた影、見えていないものを縦の成分とたとえます。決めると、影が残り、縦の成分は捨てられます。違和感は、捨てることになる量を知らせている、と置いてみます。 意思決定という語の意味と研究は「意思決定とは」にあります。"
+    }
+   ]
+  },
+  "reader/decision-guide.html": {
+   "title": "意思決定のやり方",
+   "image": "assets/ogp/decision-guide.png",
+   "alt": "意思決定のやり方の流れの図。そろえる所から、決めて動いたあとまでの六つの動き",
+   "w": 1200,
+   "h": 630,
+   "overview": [
+    {
+     "label": "問い",
+     "text": "一つのことを決めるとき、どの順で、何をするのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "はじめに、自分をそろえ、波が立ったことに気づき、それを分けます。受け取った言葉と相手を見て、多軸の価値に当て、残る違和感を見ます。そのあとで決め、動いて、また受けます。 意思決定という語が何を指すかは「意思決定とは」にあります。"
+    }
+   ]
+  },
   "reader/decision-making.html": {
    "title": "意思決定とは",
    "overview": [
@@ -1089,6 +1229,19 @@
     {
      "label": "今の答え",
      "text": "意思決定は、辞書では、選択肢から一つを選ぶことです。研究は、人が実際にどう決めているか、組織の中で何が起きているかを調べるうちに、見る範囲を、選ぶ一瞬からその前と後へ、そして体・組織・状況のほうへ広げてきました。後から出た論も、前の論を捨ててはおらず、測るための物差しや、考えの出発点として残しています。人は、選択肢を全部は知らないまま十分によいところで止め、言い表し方や近道の判断に左右され、慣れた場では比べずに状況の型を見分けて決めている、と報告されてきました。感情と体の信号が決め方を助けるという仮説もあります。組織の決定は、一人の選択としてだけでなく、手順や駆け引きや、問題と解の流れの合流からも出てきます。"
+    }
+   ]
+  },
+  "reader/decision-stopping.html": {
+   "title": "いつ止めて、決めて、見直すか",
+   "overview": [
+    {
+     "label": "問い",
+     "text": "決めるとき、いつ見るのを止め、いつ決めたと言い、いつ見直すのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "見るのを止める所には、求める水準に届いたとき、状況の型を見分けたとき、制約が全部外れたとき、という答えがあります。決めたと言える所と、見直す所にも、論ごとの答えがあります。 違和感をいつまで持つかは、五つとも空きです。このサイトでは、状況によって変わり、正解の無い所と見ています。"
     }
    ]
   },
@@ -1113,7 +1266,7 @@
      "text": "今の答えの終わりに出た、人格の重さと型を、一枚に並べた表を見ます。精神分析の流れの研究者たちは、人格の病理を、重さの水準と、その上に現れる型に分けて並べてきました。次の表は、その一つです。"
     },
     {
-     "text": "同じ自己愛性が、三つの水準に挙がっています。同じ型が、軽くも重くも現れる、という並べ方です。表は、クラーキン、カリゴール、ソウィスロの 2020 年の論文の表（Table 1）をもとに、このページが縮めて訳したものです。表の並べ方は、カーンバーグの対象関係論のモデルから来ています。"
+     "text": "同じ自己愛性が、三つの水準に挙がっています。同じ型が、軽くも重くも現れる、という並べ方です。水準と型の並びは、クラーキン、カリゴール、ソウィスロの 2020 年の論文（Table 1）によります。様子の列は、論文を読んだ Claude が自分の文で書いた要約で、訳ではありません。並べ方は、カーンバーグの対象関係論のモデルから来ています。"
     }
    ]
   },
@@ -1126,10 +1279,67 @@
    "overview": [
     {
      "label": "このページ",
-     "text": "このサイトの全体を、一枚の流れの図にまとめたページです。自分（頭・心・身体）から、作業（現状を分析する・構想する・設計する・実行する）を通って、外部・環境へ出る流れです。上に駆動源があります。緑のラベルはサイトのページで、押すと開きます。図の下の畳みでは、同じ流れを、Web サーバーのたとえ（平面図）で示し、その次に、自他と認知の円にじかに重ねて示します。"
+     "text": "このサイトの全体を、一枚の流れの図にまとめたページです。自分（頭・心・身体）から、作業（現状を分析する・構想する・設計する・実行する）を通って、外部・環境へ出る流れです。緑のラベルはサイトのページで、押すと開きます。図の下の畳みでは、同じ流れを、Web サーバーのたとえ（平面図）で示し、その次に、自他と認知の円にじかに重ねて示します。"
     },
     {
      "text": "pjdhiro は、上の図を、横を自分と環境で分けただけの図と見ています。横の軸に沿った度合いも、縦の軸も決めていません。同じ流れを、より細かく描いた図を、下の畳みに置いています。"
+    }
+   ]
+  },
+  "reader/design-patterns.html": {
+   "title": "デザインパターンとは",
+   "image": "assets/ogp/design-patterns.png",
+   "alt": "デザインパターンのクラス図。中身は、場面・問題・解き方・結果",
+   "w": 1200,
+   "h": 630,
+   "overview": [
+    {
+     "label": "問い",
+     "text": "デザインパターンとは、何に名前を付けたものなのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "設計をしていると、よく似た問題に何度も出会います。うまくいった解き方を、どんな場面で使えて、使うと何が起きるかと一緒に書き、短い名前を付けたものが、デザインパターンです。 名前があると、長い説明をしなくても、設計の考えを人に伝えられます。この考えは、建物や町の設計で始まり、1987 年にソフトウェアで試され、1994 年の四人の本で広まりました。"
+    }
+   ]
+  },
+  "reader/design-rules.html": {
+   "title": "プロジェクトデザインの方法のデザイン",
+   "overview": [
+    {
+     "text": "この目次は、プロジェクトデザインの方法を、作るときと作り直すときに使うものを集めています。このサイトの三種類のデザインのうち、いちばん上の 3（デザインフローの作り方）に当たります。"
+    },
+    {
+     "text": "図の読み方と、三段の見分け方は「プロジェクトデザインフローの作り方」にあります。"
+    },
+    {
+     "label": "問い",
+     "text": "プロジェクトを、どう構想し、どう設計するか。その方法そのものは、どうやって作り、どう作り直せばよいのでしょうか。"
+    },
+    {
+     "text": "ここに並ぶのは、プロジェクトをデザインする方法の、そのまた作り方に関わるページです。約束、名前の付いた解き方、ものの見方、記録と、種類はまちまちです。まとめて一つの名では呼ばず、それぞれに合う言葉を使います（選び方は、小窓の「似た言葉の使い分け」）。一つずつ、単独で読めます。"
+    },
+    {
+     "text": "どの管理手法を選び、どう組み合わせるかを探していた方には、「プロジェクトの進め方をデザインする」があります。"
+    },
+    {
+     "text": "困りごとから、使えるやり方を探していた方には、「こんなときは」があります。"
+    },
+    {
+     "text": "デザインの進め方のデザインを指す語、メタデザインの意味を探していた方には、「メタデザインとは」があります。"
+    }
+   ]
+  },
+  "reader/design-words.html": {
+   "title": "デザインルールとかデザインパターンとか、言葉をどう使い分けるの？",
+   "overview": [
+    {
+     "label": "問い",
+     "text": "デザインルール、デザインパターン、デザイン理論。似て見えるこれらの言葉を、どう使い分ければよいのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "一つの総称に決めず、いま指しているものに合う言葉を、その都度選びます。もとの分野では、指すものの大きさが違います。約束ごとを指す言葉、名前の付いた解き方を指す言葉、裏付けまでそろった知識を指す言葉があります。デザインの知識は、それらを広く含むように見えます。"
     }
    ]
   },
@@ -1168,7 +1378,7 @@
     },
     {
      "label": "今の答え",
-     "text": "成人の発達の研究は、段階を、何を対象として見られ、何の中から見ているかの違いとして書いてきました（オファロン・クック＝グロイター）。自分をどこまで対象として見られるかという点で、段階はメタ認知とはで見ている、自分の考えや感情を対象として見る働きと同じ所を指している、と見られます。同じ言葉が人によって違って届くわけの一つは、受け取る人のこの段階の違いにありそうです。pjdhiro は、段階を、扱える細部と複雑さが人によって違う情報処理系のようなもので、ゼロの位置や大まかな動きは同じものになりそう、と見ています。"
+     "text": "成人の発達の研究は、段階を、何を対象として見られ、何の中から見ているかの違いとして書いてきました（オファロン・クック＝グロイター）。自分をどこまで対象として見られるかという点で、段階はメタ認知とはで見ている、自分の考えや感情を対象として見る働きと重なる、と読めます（Claude の読み）。同じ言葉が人によって違って届くわけの一つは、受け取る人のこの段階の違いにありそうです。pjdhiro は、段階を、扱える細部と複雑さが人によって違う情報処理系のようなもので、ゼロの位置や大まかな動きは同じものになりそう、と見ています。"
     }
    ]
   },
@@ -1284,17 +1494,17 @@
    ]
   },
   "reader/emotional-processing-mine.html": {
-   "title": "感情処理のプロセス（私の場合）",
+   "title": "感情処理のプロセス",
    "image": "assets/ogp/emotional-processing.png",
-   "alt": "感情処理のプロセス（私の場合）",
+   "alt": "感情処理のプロセス",
    "overview": [
     {
      "label": "問い",
-     "text": "感情が湧いたとき、pjdhiro はそれをどう受け止め、どう消化しているのでしょうか。"
+     "text": "湧いた感情を受け止めて渡すまでに、心の中では、どんなことが、どんな順序で起きているのでしょうか。"
     },
     {
      "label": "今の答え",
-     "text": "pjdhiro は、ふだんから、ただ感じて、心をそろえています。感情が湧いたら、それに気づき、心で指さして、自分のものか、人から来たものかを分けます。そこから価値を感じ取り、人から移ってきたものも、自分のもののように消化します。処理したあとの感情は、解釈と慈悲として渡します。 感情処理という語が何を指すかは「感情処理とは」にあります。自分や相手の心のいまをどう見るかは「心の現状分析手法（私の場合）」にあり、このページは、見たあとの消化と、渡すことまでを通して書きます。"
+     "text": "pjdhiro の論では、入力で、整え、気づき、相手から受け取ります。処理で、分けて知り、受け容れて抱え、消化します。出力で、渡します。処理しきれないものは、溜まったり漏れたりします。 これは構造の順序で、行動の手順とは別に見ます。同じ所を、止観で通る人も、ほかの行動で通る人もいるからです。 このページは「感情処理とは」と二つで一組です。向こうに語の定義と、流れの要素の解説を置いています。この論に基づく現場の一事例が、「心の現状分析手法（私の場合）」です。"
     }
    ]
   },
@@ -1324,7 +1534,7 @@
     },
     {
      "label": "今の答え",
-     "text": "「共感とは」は、共感を、相手の気持ちを見たり思い描いたりして、相手と同じ形の気持ちを持ち、それが相手から来たと分かっている状態、と一旦置いています。相手の気持ちを感じ取る側から書かれた定義です。人間関係のスキルの通り道では、届ける側も受け取る側も、相手の気持ちを感じ取ります。 当たり方は、段によって違います。はじめの段には、表情や声や姿勢を通って気持ちがうつる、情動伝染が当たります。受け取る人が読む段には、相手の心の状態を推し量る心の理論と視点取得と、段階ごとに共感がどう受け取られうるかの表が当たります。相手と場が判定する段には、同じ出来事に同じ語が違う意味で当てられる、誤解の章が当たります。 空いているのは、信頼の段です。「共感とは」には、信頼の語が出てきません。共感が信頼にどうつながるのかは、このページでなく「共感とは」の側で育てる問いとして置きます。"
+     "text": "「共感とは」は、共感を、相手の気持ちを見たり思い描いたりして、相手と同じ形の気持ちを持ち、それが相手から来たと分かっている状態、と一旦置いています。相手の気持ちを感じ取る側から書かれた定義です。人間関係のスキルのやりとりでは、届ける側も受け取る側も、相手の気持ちを感じ取ります。 当たり方は、段によって違います。はじめの段には、表情や声や姿勢を通って気持ちがうつる、情動伝染が当たります。受け取る人が読む段には、相手の心の状態を推し量る心の理論と視点取得と、段階ごとに共感がどう受け取られうるかの表が当たります。相手が判定する段には、同じ出来事に同じ語が違う意味で当てられる、誤解の章が当たります。 空いているのは、信頼の段です。「共感とは」には、信頼の語が出てきません。共感が信頼にどうつながるのかは、このページでなく「共感とは」の側で育てる問いとして置きます。"
     }
    ]
   },
@@ -1372,7 +1582,7 @@
     },
     {
      "label": "今の答え",
-     "text": "エニアグラムは、人の性格を九つの型で描く類型です。研究のレビューは、どの型も「強み」と「囚われ」で言い表せ、囚われは感情の痛みから自分を守る防衛の仕組みだ、という説明を引いています。そのためレビューは、エニアグラムを、精神分析の流れを汲む、性格構造と成長の理論に近いと見ています。リソとハドソンは、型の中に健全さの九つのレベルを置きました。パーソナリティ障害の型と対応させる見方はナランホのころからあり、数で調べた研究もわずかにあります。ただし、対応は一対一ではなく、研究の証拠はまだらと評価されています。"
+     "text": "エニアグラムは、人の性格を九つの型で描く類型です。どの型にも、根の恐れと根の願いがあり、強みと「囚われ」があります。エニアグラム研究所は、囚われを、自分の本質とのつながりを失った痛みに、感情の面で対処するやり方だと説明しています。リソとハドソンは、型の中に健全さの九つのレベルを置きました。パーソナリティ障害の型と対応させる見方はナランホのころからあり、数で調べた研究もあります。ただし、対応は一対一ではなく、確かめた研究はまだ少ないです。"
     }
    ]
   },
@@ -1553,7 +1763,7 @@
      "text": "このサイトの概念ページで定義している語を、一つの並びにしたページです。語ごとに、概念ページの「一旦の定義」を置きます。定義がページの頭にある語は、その一文目を引きます。定義が章にある語は、その章へのリンクを置きます。くわしい定義と、その語がこれまでどう言われてきたかは、それぞれの概念ページにあります。"
     },
     {
-     "text": "いまは 79 語のうち 51 語に、一旦の定義があります。まだ無い語は「🚧 工事中」としています。"
+     "text": "いまは 88 語のうち 62 語に、一旦の定義があります。まだ無い語は「🚧 工事中」としています。"
     }
    ]
   },
@@ -1589,15 +1799,34 @@
      "text": "太陽と、ほかの星々を動かす愛 l'amor che move il sole e l'altre stelle — ダンテ『神曲』天国篇 第33歌 145行（原文と解説）"
     },
     {
-     "text": "この読み物の問いは、「愛は、重力に似ていないか」です。重力の法則で愛を説明するのではありません。二つの現象の形、つまり構造が似ているかを問います。"
-    },
-    {
-     "text": "重力の井戸の中心は、動かず、自分からは見えないのに、周りのすべてを回しています。愛も、そうではないか。ふつうは動いているものが動かしていると見るので、どちらも動かすものとしては数えられにくい存在です。"
+     "text": "重力の法則で愛を説明するのではありません。二つの現象の形、つまり構造が似ているかを問います。ふつうは動いているものが動かしていると見るので、井戸の中心も愛も、動かすものとしては数えられにくい存在です。"
     },
     {
      "text": "そもそも、周りを動かす駆動源としての力とは何か。創造とは でも、これはまだ問いのままです。この読み物は、その駆動源を探す試みの一つです。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Isn't love like gravity?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Isn't love like gravity? As a center that does not move, that has nothing there, that cannot be seen from itself, and yet turns everything around it, are the two shapes similar?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The center of a gravity well does not move and cannot be seen from itself, and yet it turns everything around it. This reader asks whether love is like that too, and looks at where the two structures are similar. It then places the hypothesis that behind a manager's deciding and moving things there may be a layer in which being there itself works as the source. It gives no conclusion and goes on widening the question."
+     },
+     {
+      "text": "The love that moves the sun and the other stars l'amor che move il sole e l'altre stelle — Dante, Divine Comedy, Paradiso, Canto 33, line 145 (original text and commentary)"
+     },
+     {
+      "text": "This reader does not explain love by the law of gravity. It asks whether the shapes of the two phenomena, that is, their structures, are similar. Usually one sees what is moving as what does the moving, so neither the center of the well nor love is readily counted among the things that move others."
+     },
+     {
+      "text": "In the first place, what is power as a driving source, which moves what is around it? In What Is Creation, too, this is still a question. This reader is one of the attempts to look for that driving source."
+     }
+    ]
+   }
   },
   "reader/gravity-well.html": {
    "title": "重力の井戸とは",
@@ -1613,6 +1842,75 @@
     {
      "label": "今の答え",
      "text": "重力の井戸は、質量のまわりの重力場を、くぼみの深さ（重力ポテンシャル）として立体に描いた模式図です。実際の空間が、下へへこんでいるわけではありません。井戸の中心には、動かないのに周りを回している、何もないかのように見える、自分からは見えない、という三つの性質があります。重力も、直接は見えないまま、動かされているものの動き方で書かれてきました。Love駆動開発は、この形を借りて、見えない駆動源を考えます。中心に愛を置くのはたとえで、Love と重力が同じ法則に従うかは、確かめる手前に置いています。"
+    }
+   ]
+  },
+  "reader/guide-charter.html": {
+   "title": "総務省の「プロジェクト憲章の作成」に接続する",
+   "overview": [
+    {
+     "text": "ユーザー向けガイドの項目のうち、人の心に関わるものを挙げます。ワークの手順と時間配分は、ガイドに任せます。ほかのガイドは「プロジェクトを設計する人のためのガイド」に並べています。"
+    }
+   ]
+  },
+  "reader/guide-da.html": {
+   "title": "PMI の Disciplined Agile に接続する",
+   "overview": [
+    {
+     "text": "読めた二頁（約束と目標の一覧）のうち、人の心に関わる項目だけを挙げます。ほかの項目は Disciplined Agile に任せます。ほかのガイドは「プロジェクトを設計する人のためのガイド」に並べています。"
+    }
+   ]
+  },
+  "reader/guide-ds120.html": {
+   "title": "デジタル庁の DS-120 に接続する",
+   "overview": [
+    {
+     "text": "第3編の Step のうち、人の心に関わるものだけを挙げます。費用・調達・品質などの Step は DS-120 に任せます。ほかのガイドは「プロジェクトを設計する人のためのガイド」に並べています。"
+    }
+   ]
+  },
+  "reader/guide-essence.html": {
+   "title": "OMG の Essence に接続する",
+   "overview": [
+    {
+     "text": "Essence の節のうち、人の心に関わるものだけを挙げます。ほかの節は Essence に任せます。ほかのガイドは「プロジェクトを設計する人のためのガイド」に並べています。"
+    }
+   ]
+  },
+  "reader/guide-icb4.html": {
+   "title": "IPMA の ICB4 に接続する",
+   "overview": [
+    {
+     "text": "ICB4 の 29 の要素のうち、人の心に関わるものだけを挙げます。ほかの要素は ICB4 に任せます。ほかのガイドは「プロジェクトを設計する人のためのガイド」に並べています。"
+    }
+   ]
+  },
+  "reader/guide-pm2.html": {
+   "title": "欧州委員会の PM² に接続する",
+   "overview": [
+    {
+     "text": "PM² の概要の版の節のうち、人の心に関わるものだけを挙げます。ほかの節と、詳しい PM² ガイドの本体は、PM² に任せます。ほかのガイドは「プロジェクトを設計する人のためのガイド」に並べています。"
+    }
+   ]
+  },
+  "reader/guide-praxis.html": {
+   "title": "Praxis Framework に接続する",
+   "overview": [
+    {
+     "text": "読んだ八つの頁を挙げます。Praxis の項目には番号が無いので、名から元の頁へ進めます。ほかの項目は Praxis に任せます。ほかのガイドは「プロジェクトを設計する人のためのガイド」に並べています。"
+    }
+   ]
+  },
+  "reader/guides-mind.html": {
+   "title": "プロジェクトのガイドは、心の側をどこまで書いているか",
+   "overview": [
+    {
+     "label": "問い",
+     "text": "プロジェクトの進め方のガイドには、「心理的安全性」や「信頼」「対立への恐れ」のような言葉が出てきます。その言葉は、名前だけ置かれているのでしょうか。意味や、振る舞い方や、なぜそうなるのかまで書かれているのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "読んだのは、Disciplined Agile・ICB4・Praxis Framework・Essence・PM²・DS-120・「プロジェクト憲章の作成」の七つです。書かれた深さは、ガイドごとに違いました。Disciplined Agile は、心理的安全性を短く定義し、育てる手立てを挙げています。ICB4 は、この語を使わずに、意見を言える場の条件と、行動の指標を書いています。Praxis は、変革の頁に語を一度置き、恐れや弱みを、対立やチームのつまずきの因として書いています。Essence は、チームが着いた状態を確かめる項目に、信頼と率直さを置いています。PM² は、終わりに気持ちの区切りを支えることを、終結の段階の目的に入れています。DS-120 は、聞き取りの場面で、人が何を避けたくて話しにくくなるかを書いています。「プロジェクト憲章の作成」は、期待と価値観を話し合う手順を持っています。 「心理的安全性とは」の読みとは、罰せられないことだけで終わらせない所や、信頼を土台に置く所が合います。心の守りがどう働くか、心理的安全性が途中でどう揺れるか、同じ呼びかけが人によってどう違って聞こえるかは、読んだ範囲では見当たりませんでした。"
     }
    ]
   },
@@ -1690,21 +1988,21 @@
     }
    ]
   },
-  "reader/influences-management.html": {
-   "title": "影響を受けた経営学",
+  "reader/influences.html": {
+   "title": "影響を受けた論",
    "overview": [
     {
-     "text": "pjdhiro が影響を受けてきた経営学の本を、一冊ずつ紹介します。読んだ版と、pjdhiro の印象を並べます。同じ道をなぞるように学びたい人は、上から順に読んでいくことができます。🚧 本の短い説明と印象は工事中です。"
+     "text": "pjdhiro が影響を受けてきた論と本を、一つずつカードにして紹介します。同じ道をなぞるように学びたい人は、上から順に読んでいくことができます。🚧 短い説明と印象は、一部が工事中です。"
     }
-   ]
-  },
-  "reader/influences-psychology.html": {
-   "title": "影響を受けた心理学",
-   "overview": [
-    {
-     "text": "pjdhiro が影響を受けてきた心理学の論を、一人ずつ紹介します。学者の名前と、pjdhiro の印象を並べます。同じ道をなぞるように学びたい人は、上から順に読んでいくことができます。🚧 論の短い説明は工事中です。"
-    }
-   ]
+   ],
+   "en": {
+    "title": "Theories and Books That Influenced pjdhiro",
+    "overview": [
+     {
+      "text": "This page introduces the theories and books that have influenced pjdhiro, one card each. Those who want to learn by following the same path can read in order from the top. 🚧 Some of the short explanations and impressions are under construction."
+     }
+    ]
+   }
   },
   "reader/information-processing-patterns.html": {
    "title": "情報処理のデザインパターン",
@@ -1714,8 +2012,8 @@
      "text": "情報処理には、どんな型があり、記号の面から見ると、それぞれは何をしているのでしょうか。"
     },
     {
-     "label": "今の答え",
-     "text": "今は、記号の面からの読み方を三つ、同じ重さで並べています。このサイトの情報処理（解読・解釈・符号化）、ソフトウェアのデザインパターン、認知科学の記号処理です。"
+     "label": "今ある手がかり",
+     "text": "今は、記号の面からの読み方を三つ、同じ重さで並べています。このサイトの記号情報処理（解読・解釈・符号化）、ソフトウェアのデザインパターン、認知科学の記号処理です。"
     }
    ]
   },
@@ -1813,7 +2111,7 @@
     },
     {
      "label": "今の答え",
-     "text": "人と関わる力は、百年ほどのあいだに、少なくとも四つの見方で研究されてきました。一つ目は、頭の知能の一つとしてです。1920 年に心理学者のソーンダイクが社会的知能を知能の一つとして置きましたが、テストで測ると、言葉や一般の知能と分けにくい結果が多く出ました。二つ目は、感情を読んで使う知能としてです。1990 年に情動知能が、社会的知能の一部として定められました。三つ目は、技能と性格の特性としてです。学校と職場の枠組みが、共感・関係を築く力・協力のような名前を付けました。四つ目は、一人でなく集まりの性質としてです。2010 年には、集まりの成績に共通して現れる因子が報告され、2021 年の分析し直しでは、それを最も強く予測したのは集まりの協働の過程でした。人間関係のスキルの一旦の定義の、通り道の四つの段（関係が内容を枠づける・受け取る人が読む・相手と場が判定する・信頼が生まれる）で読み直すと、はじめの二つの段には、どの見方も触れていました。相手と場が判定する段は、情動知能に近い記述があるだけでした。信頼の段では、OECD が、人を信じる度合いを一人ずつ測っていました。信頼に値することを、その語で力として書いた原典は、このページで読んだ範囲には見当たりませんでした。 頭の知能の一つとして：社会的知能：名付けと、測る試みの百年です。 感情を読んで使う知能として：情動知能：社会的知能の一部として定められました。 比べる量でなく、持っている知識として：知能の語の、もう一つの意味からの見方です。 技能と性格の特性として：学校と職場の枠組み：社会情動的学習と、性格の特性の枠組みです。 一人の力から、集まりの性質へ：集団の知能と、場の話です。 相手の心を推し量る働き：心の理論・視点取得・共感のページへの道案内です。 並べて見えること：四つの見方を、人間関係のスキルの四つの問いで読み直します。"
+     "text": "人と関わる力は、百年ほどのあいだに、少なくとも四つの見方で研究されてきました。一つ目は、頭の知能の一つとしてです。1920 年に心理学者のソーンダイクが社会的知能を知能の一つとして置きましたが、テストで測ると、言葉や一般の知能と分けにくい結果が多く出ました。二つ目は、感情を読んで使う知能としてです。1990 年に情動知能が、社会的知能の一部として定められました。三つ目は、技能と性格の特性としてです。学校と職場の枠組みが、共感・関係を築く力・協力のような名前を付けました。四つ目は、一人でなく集まりの性質としてです。2010 年には、集まりの成績に共通して現れる因子が報告され、2021 年の分析し直しでは、それを最も強く予測したのは集まりの協働の過程でした。人間関係のスキルの一旦の定義の四つの段（関係が内容を枠づける・受け取る人が読む・相手が、関係と時間の中で判定する・信頼が生まれる）で読み直すと、はじめの二つの段には、どの見方も触れていました。相手が判定する段は、情動知能に近い記述があるだけでした。信頼の段では、OECD が、人を信じる度合いを一人ずつ測っていました。信頼に値することを、その語で力として書いた原典は、このページで読んだ範囲には見当たりませんでした。 頭の知能の一つとして：社会的知能：名付けと、測る試みの百年です。 感情を読んで使う知能として：情動知能：社会的知能の一部として定められました。 比べる量でなく、持っている知識として：知能の語の、もう一つの意味からの見方です。 技能と性格の特性として：学校と職場の枠組み：社会情動的学習と、性格の特性の枠組みです。 一人の力から、集まりの性質へ：集団の知能と、場の話です。 相手の心を推し量る働き：心の理論・視点取得・共感のページへの道案内です。 並べて見えること：四つの見方を、人間関係のスキルの四つの問いで読み直します。"
     }
    ]
   },
@@ -1821,9 +2119,10 @@
    "title": "人間関係のスキルのガイド",
    "overview": [
     {
-     "text": "人間関係のスキルは、一般の語です。外の研究が社会的知能・情動知能・関係のスキル・集団の知能のような別々の名で測ってきたものをまとめて指すときは、このサイトでは人と関わる力と呼びます。二つは同じ所を指しますが、中身は全部は一致しません。人と関わる力の研究の並びは、章「力として名づけ、測ること」から読めます。"
+     "text": "人間関係のスキル（人と付き合い、関わり合うときに要る力）を扱うページの目次。概念ページ「人間関係のスキルとは」が挙げる、なぜ重要かの例（話が通じないときの感情の側面・心の守り・言葉の届き方・知識と信頼・信頼と安心）で括り、それぞれを扱うページへ案内する。"
     }
-   ]
+   ],
+   "from": "description"
   },
   "reader/interpretation.html": {
    "title": "解釈とは",
@@ -1859,7 +2158,7 @@
      "text": "内発的動機の定義と、このサイトでの読みは、内発的動機とはに置いています。"
     },
     {
-     "text": "七つの誤解を、同じ三つの見出しで並べます。"
+     "text": "七つの誤解を、足場になる理論の言葉・原典に書かれていること・Love駆動開発の見方の三つで並べます。"
     },
     {
      "text": "この表は、このページが章ごとの中身を一行に縮めて組んだもので、どの論の分け方でもありません。表の右の列は、このサイトの読みです。引いた論のどれも、欠けの駆動を書いてはいません。"
@@ -1875,9 +2174,22 @@
     },
     {
      "label": "今の答え",
-     "text": "多くの言い方は、切り離せる結果のためでなく、活動そのものに向かう動き、という所で重なります。自己決定理論を組み立てたライアンとデシは、内発的動機を、ある活動を、その活動に備わる満足のためにすること、と定義しました。 違いが出るのは、何を単位に言うかです。課題の面白さで言うか、人が得る満足で言うか。人に生まれつき備わった傾向としても、人と課題の間にあるものとしても書かれてきました。クルグランスキーらは、手段と目的がどれだけ一つに感じられるかの度合いで言い直しました。内発か外発かで分けるより、別々の駆動を見るほうが扱いやすいかもしれない、と書く総説もあります。 このサイトは、内発的動機を一旦、次のように置きます。内発的動機は、活動そのものの面白さや満足に動かされることで、欠けに動かされる駆動が生む渦の一つに当てた名前です。"
+     "text": "多くの言い方は、切り離せる結果のためでなく、活動そのものに向かう動き、という所で重なります。自己決定理論を組み立てたライアンとデシは、内発的動機を、ある活動を、その活動に備わる満足のためにすること、と定義しました。 違いが出るのは、何を単位に言うかです。課題の面白さ、人が得る満足、生まれつきの傾向、人と課題の結び目、手段と目的の結びつき、別々の駆動、と分かれます（言い方の表）。 このサイトは、内発的動機を一旦、次のように置きます。内発的動機は、活動そのものの面白さや満足に動かされることで、欠けに動かされる駆動が生む渦の一つに当てた名前です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Intrinsic Motivation?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What is intrinsic motivation? How has it been spoken of in research? How does this site read it?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Many of the definitions overlap in being a movement toward the activity itself, not for the sake of a separable consequence. Ryan and Deci, who built self-determination theory, defined intrinsic motivation as doing an activity for its inherent satisfactions. The difference appears in what is taken as the unit: how interesting the task is, the satisfaction the person obtains, an inherent tendency, the nexus between a person and a task, the bond of means and end, or separate drives (see the table of definitions). This site, for now, places intrinsic motivation as follows. Intrinsic motivation is being moved by the interest or satisfaction of the activity itself, and it is a name given to one of the vortices born from the drive moved by lack."
+     }
+    ]
+   }
   },
   "reader/julia-potential-hs.html": {
    "title": "起業家の進み方と、ジュリア集合の式",
@@ -1943,6 +2255,19 @@
     {
      "label": "今の答え",
      "text": "ここで z と c は複素数で、平面の上の点として描けます。ジュリア集合は、式をくり返したときに、まわりのふるまいが荒れる点の集まりです（Milnor の講義録、p.3-1）。式が z → z² + c のときは、くり返しても遠くへ行かない点の集まりの縁です（p.17-1）。 この式の一歩は、ほとんどの点で、0 をはさんで反対側にある二つの点を、一つの点へ送ります（二対一の折り返し）。0 だけは、反対側の点が自分自身なので、一つで送られます。この 0 を臨界点と呼び、そのとき送られる先の c を臨界値と呼びます。複素平面の中の臨界点は 0 だけです。臨界点 0 の行き先で、形がひとつながりになるか、粉（カントール集合）に分かれるかが決まります（p.17-2、Douady と Hubbard、p.289）。 別の式をくり返す計算でも、式をくり返した一部が、円板のような領域を、それを閉じた縁ごと含む円板のような領域へ、ちょうど二対一で写すなら、その所の動き方は、ゆがめて写し替えると z² + c に重なります（Douady と Hubbard、p.294・p.296）。これは一つの写像についての結果です。そうした写像を一つの数で並べたもの（族）を考え、その数を選ぶ平面を地図と呼ぶと、その地図に、マンデルブロ集合の写しが現れる例があり、Douady と Hubbard は、それがしばしば起きると書いています（p.292）。一枚の写しになるかは、族の条件によります（p.328）。"
+    }
+   ]
+  },
+  "reader/just-feeling.html": {
+   "title": "ただ感じるとは",
+   "overview": [
+    {
+     "label": "問い",
+     "text": "足の裏が床に触れています。胸のあたりが、少し重いかもしれません。それを「ただ感じる」とは、何をしていることなのでしょうか。気づくことや、受け容れることとは、どこが違うのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "感じは、名前が付く前から、もう感じられています。それを「悲しみだ」と名付けたり、良い悪いを決めたり、消そうとしたりせずに、感じているままでいる。このページは、そこを「ただ感じる」と呼びます（一旦の定義）。 哲学・仏教・心理学の論は、それぞれ違う目的で、近い所を書いてきました（これまでの言われ方）。感じていることを確かめ、指さすのは、その次の動きとして、止観の側に置きます。二つは続いていて、切り離せません（止観との切れ目）。"
     }
    ]
   },
@@ -2025,11 +2350,11 @@
    "overview": [
     {
      "label": "問い",
-     "text": "構想という言葉は、誰にとっても同じものを指しているのでしょうか。"
+     "text": "構想とは、何でしょうか。その言葉は、誰にとっても同じものを指しているのでしょうか。"
     },
     {
      "label": "今の答え",
-     "text": "同じ構想の語でも、聞く人ごとに、同じものの違う面を指しているのかもしれない、というのが今の答えです。成人の発達の段階の論は、先の時間の扱い方が段階で違うと書いていて、構想の語も、ある人には向かう先の道筋として、別の人には人が組み立てた物語として届くのかもしれません。このページは、構想をひとまず「これからすることの中身と道筋を、先に組み立てて思い描くこと、またその像」と置きます。構想が何なのかは、その手前で働く駆動源（このサイトでは「Love と呼びたいもの」）が分かるまで分からないのではないか、と pjdhiro は見ています。"
+     "text": "構想は、湧いてくるもので、海の渦にたとえたくなるものだ、と pjdhiro は見ています。湧いたものを言葉や形に組み立てると、人に話せる構想になります。このページは、構想をひとまず「これからすることの像が湧いてきて、それを言葉や形に組み立てていくこと、またその像」と置きます。同じ構想の語でも、聞く人ごとに、違う面を指しているのかもしれません。成人の発達の段階の論は、先の時間の扱い方が段階で違うと書いていて、構想の語も、ある人には向かう先の道筋として、別の人には人が組み立てた物語として届くのかもしれません。構想がどこから、なぜ湧くのかは、その手前で働く駆動源（このサイトでは「Love と呼びたいもの」）が分かるまで分からないのではないか、とも pjdhiro は見ています。"
     }
    ]
   },
@@ -2108,7 +2433,7 @@
    "alt": "Love駆動開発：創造は、どんな形をしているのか",
    "overview": [
     {
-     "text": "創造の五段階（場・波・縁・渦・束）の概要と海のたとえ、30 の学問領域で似た形が報告されている五つの事例（物理の散逸構造・生化学の有性生殖と化学振動・心理学・恋愛・経営学のイノベーションと組織の進化）を五段階に並べたもの、芸術の事例（『古事記』の国生み）。「Love駆動開発と呼びたいもの β」の第二部の章を分けたページ。"
+     "text": "創造の五段階（場・波・縁・渦・束）の概要と海のたとえ、30 の学問領域で似た形が報告されている五つの事例（物理の散逸構造・生化学の受精と化学振動・心理学・恋愛・経営学のイノベーションと組織の進化）を五段階に並べたもの、芸術の事例（『古事記』の国生み）。「Love駆動開発と呼びたいもの β」の第二部の章を分けたページ。"
     }
    ],
    "from": "description",
@@ -2295,12 +2620,12 @@
    }
   },
   "reader/ldd-unconscious.html": {
-   "title": "Love駆動開発：無意識とは",
+   "title": "Love駆動開発：信頼や愛の感じは、どこから来るのか",
    "image": "assets/ogp/love-driven-dev-dark.jpg",
-   "alt": "Love駆動開発：無意識とは",
+   "alt": "Love駆動開発：信頼や愛の感じは、どこから来るのか",
    "overview": [
     {
-     "text": "人の心は、本人が思っているとおりにできているのか。『ジキル博士とハイド氏』から始め、人の心理は自分が思っているようにはできていない、という pjdhiro の見方と、無意識についての心理学の言葉を見る。続けて、信頼や愛の感じがどこから来るのかを、フロイトの転移、クラインの対象関係、ユングの元型で見る。「Love駆動開発と呼びたいもの β」の第四部の二つの章を分けたページ。"
+     "text": "信頼や愛の感じは、目の前の相手を見て、そのつど生まれているのか。言葉の分からない舞台の俳優に恋をしたベルリオーズの話から始め、感じのいくらかが、本人の意識していない型から来るという論を、フロイトの転移、クラインの対象関係、ユングの元型で見る。「Love駆動開発と呼びたいもの β」の第四部の章を分けたページ。"
     }
    ],
    "from": "description",
@@ -2320,18 +2645,32 @@
    "alt": "Love駆動開発：五つの視点で見る",
    "overview": [
     {
-     "text": "教育（学び手どうしが教え合い学び合うピア・ラーニング）・計算機科学（コンウェイの法則・ペアプログラミングとモブプログラミング）・哲学（プラグマティズム・純粋経験・実存主義・東洋の古典）・禅・数学（ジュリア集合の漸化式）の五つの視点から、Love駆動開発と呼びたいものの見方を見る。「Love駆動開発と呼びたいもの β」の第八部の五つの章を分けたページ。"
+     "label": "問い",
+     "text": "Love駆動開発は、目標や意欲がなぜ生まれるのかを、もう一段探そうとする見方です。この見方を、教育・計算機科学・哲学・禅・数学の側から見ると、どこが近く、どこが違って見えるのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "近さと違いは、どれも Claude の読みです。似ていることは、この見方の論拠にはなりません。 教育：学び合いの手法は、教える中身より先に、教室の関わり合いの形に手を入れています。 計算機科学：できあがるシステムは、それを作る人たちの意思の通い方を写す、と見られてきました。 哲学：知ることを行いから切り離さない流れや、知る私と知られる物を先に分けない流れがあります。流れごとに、違って見える所もあります。 禅：二つに分けて名前を付けても離れてはいない、という言葉が近く見えます。教えを整理して並べるところは、まだ書いていません。 数学：くり返しの式では、境目が、先に引かれずに現れます。違うのは、式の決まった数が、動く点から何も受け取らない所です。この見方では、場と渦は互いに関わり合います。"
+    },
+    {
+     "text": "このページは、次の読み物「Love駆動開発と呼びたいもの β」の第八部の章「教育の視点で見る」「計算機科学の視点で見る」「哲学の視点で見る」「禅の視点で見る」「数学の視点で見る」を、別のページに分けたものです。前後の文脈は、元のページで読めます。"
     }
    ],
-   "from": "description",
    "en": {
     "title": "Love-Driven Development: Seen from five viewpoints",
     "overview": [
      {
-      "text": "The view of what I want to call Love-Driven Development, seen from five viewpoints: education (peer learning), computer science (Conway's law, pair and mob programming), philosophy (pragmatism, pure experience, existentialism, the Eastern classics), Zen, and mathematics (the recurrence of the Julia set). Five chapters…"
+      "label": "Question",
+      "text": "Love-Driven Development is a view that tries to look one step further back for why goals and motivation arise. Seen from education, computer science, philosophy, Zen and mathematics, where does this view look close, and where does it look different?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The closeness and the differences are all Claude's readings. Looking alike does not count as grounds for this view. Education: methods of learning from one another work on the form of relations in the classroom before the content taught. Computer science: a finished system has been seen as copying how the people who make it communicate. Philosophy: there are currents that do not cut knowing off from doing, and currents that do not first divide the knower from the known. Each current also has places that look different. Zen: the words saying that two things, though divided and named, are not apart look close. Organizing the teachings and setting them side by side is not written yet. Mathematics: in a repeated formula, a boundary appears without being drawn first. The difference is that the fixed number in the formula receives nothing from the moving point. In this view, field and vortex affect each other."
+     },
+     {
+      "text": "This page is the chapters \"Seen from education\", \"Seen from computer science\", \"Seen from philosophy\", \"Seen from Zen\", \"Seen from mathematics\" of Part 8 of the reader below, \"What I Want to Call Love-Driven Development β\", moved to a separate page. The surrounding context can be read on the original page."
      }
-    ],
-    "from": "description"
+    ]
    }
   },
   "reader/leadership.html": {
@@ -2344,6 +2683,19 @@
     {
      "label": "今の答え",
      "text": "このページが本文を読めた原典では、リーダーシップを、率いる人ひとりの性質としてより、率いる人と集団のあいだで働くものとして書く言い方が目立ちます。フォレットは、率いる人は集団の内からしか率いられず、その力は集団を統合する力だ、と書きました（1918 年）。三隅二不二は、集団の目標の達成に向けて集団を動かす「集団状況的機能」と定め、目標の達成と集団の維持の二つの働きに分けました（1965 年）。 影響の向きで見ると、ここに並べた原典の多くは、集団や組織の内に向く影響を書いています。外に向く影響の章は、🚧 工事中です。"
+    }
+   ]
+  },
+  "reader/letting-design.html": {
+   "title": "デザインさせる方法",
+   "overview": [
+    {
+     "label": "問い",
+     "text": "自分でデザインするのでなく、部下や仲間や AI にデザインしてもらうとき、何を渡せばよいのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "任せる所と自分で持つ所を分け、狙いと範囲を渡します。やり方は、受け取る相手に合わせた細かさで渡します。いつやり方を見直すかの手がかりも渡しておくと、任せた人がいつもその場にいなくても、相手が気づけることが増えます。返ってきたものを受けて、渡し方のほうも直します。"
     }
    ]
   },
@@ -2532,12 +2884,25 @@
      "text": "七つの区分に並べた 21 の考え方は、どれも合う場面では効く、とこのページでは見立てます。一つの考え方を、どの場面でも効く正解として扱うと、効かない場面で取り違えが起きます。たとえば株主価値の最大化は、資源を集めて配る判断を一つの物差しで決めるときに効き、広げて、利益の数字が企業の働きのすべてを映していると見なすと、信頼や意欲のように数に表れにくいものが判断から抜けます。"
     },
     {
-     "text": "経営学の考え方は、合う場面ではよく効きます。一つの考え方を、どの場面でも効く正解として扱うと、効かない場面で取り違えが起きます。"
-    },
-    {
-     "text": "「Love駆動開発：経営学は、何を駆動源と見てきたか」では、代表的な考え方を、駆動源の違いで七行の表に並べました。このページでは、その考え方を一つずつ取り出して、よく効く場面と、どの場面でも効く正解として広げたときに起きやすい取り違えを、短い表で見ます。"
+     "text": "「Love駆動開発：経営学は、何を駆動源と見てきたか」では、代表的な考え方を、駆動源の違いで七行の表に並べました。このページでは、その考え方を一つずつ取り出して、よく効く場面と、どの場面でも効く正解として広げたときに起きやすい取り違えを、区分ごとの表で見ます。表の分け方と、二つの列の中身は、Claude による整理です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "How Far Do the Ideas of Management Studies Work?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "In what situations does each of the representative ways of thinking in management studies work well, and what is easily misread when it is spread as the right answer that works in every situation?"
+     },
+     {
+      "label": "Current answer",
+      "text": "This page's assessment is that each of the 21 ways of thinking lined up in the seven divisions works in situations that suit it. When one way of thinking is treated as the right answer that works in every situation, misreadings arise in the situations where it does not work. For example, shareholder value maximization works when decisions about gathering and allocating resources are made with a single yardstick; when it is spread, and the profit figures are taken to reflect all of a company's workings, things that do not easily show up in numbers, such as trust and motivation, drop out of the decision."
+     },
+     {
+      "text": "\"Love-Driven Development: What Has Management Studies Seen as the Driving Source?\" lined up representative ways of thinking in a table of seven rows, by the difference in driving source. This page takes those ways of thinking out one at a time and looks, in one table for each division, at the situations where each works well and at the misreadings likely to arise when it is spread as the right answer that works in every situation. The way the tables are divided, and the content of the two columns, are Claude's arrangement."
+     }
+    ]
+   }
   },
   "reader/material-checklist.html": {
    "title": "教材としての評価チェックシート",
@@ -2581,6 +2946,43 @@
     {
      "label": "今の答え",
      "text": "自己の対象化と他者視点取得は、見分けられますが、切り離されてはいない、とこのページは読みます。メタ認知の芯は、自分が考えていること・感じていることを、考えの対象として見ることにあります。他者視点取得は、相手の立場に身を置いて、相手から見える物事を見る働きで、自己の対象化とは別の働きです。それでも二つは混ざりやすく、育つ道すじでは、相手の目を通って自分が見えるようになります。だから、他者の視点を取ることは、まだ自分を対象にできない段階の人には、自分を見る入口になります。いくつもの視点がすでに見えている人には、同じことが、今いるところにとどまる理由にもなりえます。"
+    }
+   ]
+  },
+  "reader/metadesign-names.html": {
+   "title": "メタデザインを、名前で読み分ける",
+   "image": "assets/ogp/metadesign-names.png",
+   "alt": "メタデザインを名前で読み分ける図",
+   "w": 1200,
+   "h": 630,
+   "overview": [
+    {
+     "label": "問い",
+     "text": "「メタデザイン」と言うとき、どのメタデザインの話をしているのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "このサイトでは、〇〇のメタデザイン＝〇〇の、デザイン方法のデザイン方法、という意味で使います。デザイン方法とは、「それは、どうやってデザインするのか」と問われたときの答えになるものです。デザインフローやガントチャートが、これに入ります。 ほかの論では、人がデザインに加われるようにすることや、技術が人の知覚を形作っていくことも、メタデザインと呼びます。それぞれに、別の名前を付けて分けます。"
+    },
+    {
+     "text": "用語は、読み分けるためにこのサイトで作ったもので、論を書いた人たちの言葉ではありません。どれが正しいかを決めるものでもなく、一つの仕事に、いくつもの名前が当たることもあります。もとの使い方は「メタデザインとは」で解説しています。ここから先は、それをこのサイトで使うために、何をどう調整したかです。"
+    }
+   ]
+  },
+  "reader/metadesign.html": {
+   "title": "メタデザインとは",
+   "image": "assets/ogp/metadesign.png",
+   "alt": "メタデザインのクラス図。中身は、一旦の定義、これまでの言われ方、隣の語",
+   "w": 1200,
+   "h": 630,
+   "overview": [
+    {
+     "label": "問い",
+     "text": "メタデザイン（metadesign / meta-design）という語は、何を指してきたのでしょうか。このサイトの扱う「プロジェクトデザインの方法のデザイン」とは、どこが重なり、どこが違うのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "この語は、一つの決まった手法の名にはなっていません。読んだ原典では、おもに二つのことを指しています。一つは、デザインの進め方そのものをデザインすることです。もう一つは、使う人が、使いながら自分で作り変えていける環境をデザインすることです。フィッシャーとジャカルディの 2006 年の論文は、この二つを一つの枠組みの中に置いています。 このサイトと重なるのは、おもに一つめです。二つめの、使う人が作り手になれる環境は、このサイトの「プロジェクトデザインの方法のデザイン」では主題にしていません。"
     }
    ]
   },
@@ -2632,7 +3034,7 @@
     },
     {
      "label": "今の答え",
-     "text": "手法を出した論文や、手法を調べた論文の多くは、その手法が向く場の条件を書いています。その条件には、要求の変わりやすさ・規模・高い確かさが要るかのような外の環境と並んで、知識と技能・計画への向き・同じ場所で協働するかのような人の側の条件も入っています（経験のあるチームかどうかを挙げる報告もあります）。また、いくつかの論文は、一つの手法で通すより、組み合わせることを勧めています。そこで、このページは、進め方を一つの型で選ばない案を置きます。区切りの長さ・計画の置き方・決まりの示し方・決め方・不安への手当て・振り返りの六つの進め方の部品に分け、メンバーの様子に合わせて部品ごとに組みます。条件に人の側が入っているので、メンバーの様子を読む手がかりに、成人の発達の研究が段階ごとに書いた記述を当てる余地があります。このページは、主にクック＝グロイター（2013 年、出版前の版）の記述を使い、一か所だけテリー・オファロン（2020 年）の記述を足します。段階を管理のふるまいや組織の段階と結んだ研究（ルークとトーバートなど）は前からありますが、このページで読んだ範囲では、メンバーの段階に合わせて進め方の部品を組む手順を書いた論文は、見当たりませんでした。このページは、その手順の案を置きます。実際に組むときは、要求の変わりやすさなど、環境の条件を先に確かめます。環境の見立てと人の見立ての合わせ方にも案を置きましたが、確かめてはいません。"
+     "text": "手法を出した論文や、手法を調べた論文の多くは、その手法が向く場の条件を書いています。その条件には、要求の変わりやすさ・規模・高い確かさが要るかのような外の環境と並んで、知識と技能・計画への向き・同じ場所で協働するかのような人の側の条件も入っています（経験のあるチームかどうかを挙げる報告もあります）。また、いくつかの論文は、一つの手法で通すより、組み合わせることを勧めています。そこで、このページは、進め方を一つの型で選ばない案を置きます。区切りの長さ・計画の置き方・決まりの示し方・決め方・不安への手当て・振り返りの六つの進め方の部品に分け、メンバーの様子に合わせて部品ごとに組みます。条件に人の側が入っているので、メンバーの様子を読む手がかりに、成人の発達の研究が段階ごとに書いた記述を当てる余地があります。このページは、主にクック＝グロイター（2013 年、出版前の版）の記述を使い、一か所だけテリー・オファロン（2020 年）の記述を足します。段階を、組織や率い方と結んだ論は、前からあります。ルークとトーバートの論文、ラルーの本『ティール組織』、率い方を相手の段階に合わせることを説いたグレイヴズの講演などです（「段階と組織を結んできた研究」）。このページは、六つの部品ごとに組む手順の案を置きます。実際に組むときは、要求の変わりやすさなど、環境の条件を先に確かめます。環境の見立てと人の見立ての合わせ方にも案を置きましたが、確かめてはいません。"
     }
    ]
   },
@@ -2679,6 +3081,10 @@
      "text": "このサイトの読み物は、その源の一つを、受け取る人の心の状態に見ています。何をおそれ、何を失いたくないと感じているかで、同じ言葉の届き方が変わるのかもしれません。"
     },
     {
+     "label": "今の答え",
+     "text": "言葉ごとの表を段階ごとに読み比べると、同じ段階では、多くの言葉が、その段階が失いたくないものに引き寄せて受け取られるのかもしれません。たとえば「[信頼](#msw-word-trust)」「[会議](#msw-word-meeting)」「[理解負債](#msw-word-comprehension-debt)」の三つの表では、順応の行は仲間でいることへ、専門家の行は腕や基準の確かさへ、達成者の行は目標や先の見込みへ寄っています。どの行も、原典の段階の記述からの推測です。"
+    },
+    {
      "text": "原典の記述段階の特徴（面ごと）言葉の表の根拠受け取られ方（推測）"
     }
    ]
@@ -2706,13 +3112,44 @@
      "text": "一つめのスライスは駆動源です。その学派が見ている動きを、何が生んでいるかを見ます。まだわからないものは「わからない」と書きます。"
     },
     {
-     "text": "二つめのスライスは、「創造とは」の創造の五段階です。「創造とは」は、場を、波が立つ前の、安定した海のような状態、波を、差が生まれて揺れとして立ち上がり、分かれて向かい合うこと、縁を、異質なものが出会い、ぶつかる境目、渦を、二つが見分けられるのに一つであるかのようにまとまること、束を、新しい形として残る集まりで、それがまた次の場になるもの、と置いています。表の「波 → 渦」のような矢印は、その学派がどこからどこまでを見ているかを表します。「束の中」は出来上がった形の中だけを、「束 → 次の場」は出来上がった形が次の創造の条件になるところまでを見ている、という意味です。"
+     "text": "二つめのスライスは、「創造とは」の創造の五段階です。「創造とは」は、五つを次のように置いています。"
     },
     {
      "label": "今の答え",
      "text": "このページの並べ方では、十の学派が、場から束まで創造の流れに沿って並びます。最後のコンフィギュレーションは、束がほどけて次の束になるひと回りを見ています。駆動源が「わからない」のは、コグニティブとコンフィギュレーションの二つです。一方で、どこから何を見ているかで並べると、アントレプレナーとコグニティブのように、学派どうしが重なります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "How do Mintzberg's ten schools, which divided up how strategy is formed, look when two slices, the driving source and the flow of creation, are laid over them?"
+     },
+     {
+      "text": "The management scholar Henry Mintzberg divided the theories of how strategy is formed into ten schools. According to Mintzberg's own retrospective of 1993, a long paper bringing together the ten schools was published in 1990, and there was also a plan to make a book with a chapter for each school, but many of the chapters remained unwritten. For some of the schools, papers corresponding to them remain."
+     },
+     {
+      "text": "The later book Strategy Safari (1998) places Saxe's poem \"The Blind Men and the Elephant\" at its opening. In the poem, people who cannot see each touch a part of an elephant and try to say what the elephant is. The authors write that strategy formation is the elephant and that those who discuss it are the blind people."
+     },
+     {
+      "text": "pjdhiro's view (translated by Claude): The blind men and the elephant. That's about where, and how, one is slicing."
+     },
+     {
+      "text": "Each of the ten schools is also one slice. This page lays two slices over them from the side of What I Want to Call Love-Driven Development. Love-Driven Development is an attempt to approach what is moving people and things through the cut called the driving source. It places that driving source as something one wants to call Love."
+     },
+     {
+      "text": "The first slice is the driving source. It looks at what gives rise to the movement that the school is looking at. What is not yet known is written \"Not known\"."
+     },
+     {
+      "text": "The second slice is the five stages of creation of \"What Is Creation\". \"What Is Creation\" places the five as follows."
+     },
+     {
+      "label": "Current answer",
+      "text": "In this page's way of lining them up, the ten schools line up along the flow of creation, from field to bundle. The last, configuration, looks at one full round in which a bundle comes undone and becomes the next bundle. The two whose driving source is \"Not known\" are the cognitive and the configuration schools. On the other hand, when they are lined up by what they look at and from where, schools overlap, as the entrepreneurial and the cognitive do."
+     }
+    ]
+   }
   },
   "reader/negative-capability.html": {
    "title": "ネガティブ・ケイパビリティとは",
@@ -2868,7 +3305,7 @@
     },
     {
      "label": "今の答え",
-     "text": "Claude の読みでは、パースの創造的な愛は、力んでも育たないこと、形になる前から引き寄せられること、対立するものを抱くこと、愛と欠けを一つの動きに置くことが、Love と呼びたいものに近く、善い向きを持つか、宇宙論として論じるか、三つに分けて見分けるかが違います。アブダクションは、驚くような事実から、それを説明する仮説へ遡る推論で、パースは 1908 年の論文で、それを探究の第一段階に置きました。pjdhiro は、パースの著作を読まないまま、自分を観察して Love駆動開発に来ており、似ているという仮説を、論よりも、価値観や気質や性格の側に置いています。本文は、はじめにパースの二つの論と Love駆動開発に同じ四つの問いを当てた表を置いて、Love と呼びたいものにつなぎ、pjdhiro の見方を並べます。続けて、愛の論とアブダクションの論を原典から読み、最後に違うところを並べます。"
+     "text": "Claude の読みでは、パースの創造的な愛は、力んでも育たないこと、形になる前から引き寄せられること、対立するものを抱くこと、愛と欠けを一つの動きに置くことが、Love と呼びたいものに近く、善い向きを持つか、宇宙論として論じるか、三つに分けて見分けるかが違います。アブダクションは、驚くような事実から、それを説明する仮説へ遡る推論で、パースは 1908 年の論文で、それを探究の第一段階に置きました。pjdhiro は、パースの著作を読まないまま、自分を観察して Love駆動開発に来ており、似ているという仮説を、論よりも、価値観や気質や性格の側に置いています。本文は、二つの論と Love駆動開発に同じ問いを当てた表から始め、二つの論を原典で読み、違うところを並べます。"
     }
    ]
   },
@@ -2877,7 +3314,7 @@
    "overview": [
     {
      "label": "問い",
-     "text": "人は、なぜ似た場面で、似たように振る舞うのでしょうか。"
+     "text": "性格とは、何を指す言葉で、どう分けられてきたのでしょうか。"
     },
     {
      "text": "pjdhiro は、性格を次のように見ています。"
@@ -2900,7 +3337,7 @@
     },
     {
      "label": "今の答え",
-     "text": "辞書は、計画を、ある事を行うために、あらかじめ方法や順序などを考えること、またその考えの内容、と書いています。事典は、目標と、そこへ届く主な手段や段階とを組み合わせたもの、と書いています。経営の戦略を研究したミンツバーグは、議論のための狭い定義として、計画を、過程をはっきりした段階に分けて形式化した手続き、と書いています。計画が外れるわけには、環境の変動を予測できないことや、目標や手段について関係者の合意ができていないことが挙げられてきました。社会の計画の問題は、はっきりと定義できない「厄介な」問題だ、とも書かれています。計画どおりに進まないことは、人と機械のやりとり・組織の戦略・建築の設計・ソフトウェアの開発・プロジェクトの研究で、それぞれに書かれてきました。このページは、それを受けて、計画を次のように一旦定義します。"
+     "text": "辞書は、計画を、ある事を行うために、あらかじめ方法や順序などを考えること、またその考えの内容、と書いています。事典は、目標と、そこへ届く主な手段や段階とを組み合わせたもの、と書いています。経営の戦略を研究したミンツバーグは、議論のための狭い定義として、計画を、過程をはっきりした段階に分けて形式化した手続き、と書いています。計画が外れるわけには、環境の変動を予測できないことや、目標や手段について関係者の合意ができていないことが挙げられてきました。社会の計画の問題は、はっきりと定義できない「厄介な」問題だ、とも書かれています。心理学は、計画の見積もりが甘くなりやすいことを示してきました。計画どおりに進まないことは、人と機械のやりとり・組織の戦略・建築の設計・ソフトウェアの開発・プロジェクトの研究で、それぞれに書かれてきました。このページは、それを受けて、計画を次のように一旦定義します。"
     },
     {
      "label": "一旦の定義",
@@ -2921,6 +3358,19 @@
     }
    ]
   },
+  "reader/project-guides.html": {
+   "title": "プロジェクトを設計する人のためのガイド",
+   "overview": [
+    {
+     "label": "問い",
+     "text": "プロジェクトの進め方を組み立てる人が使えるガイドは、このサイトのほかに何があるのでしょうか。それぞれは、このサイトと何が重なり、何が違うのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "本文を読めたガイドを七つ並べました。進め方をプロジェクトに合わせて選び、途中で直すことは、多くのガイドが書いています。人の感情や関係に目を向けることも、いくつかのガイドにあります。どちらも、このサイトと重なる所です。 このサイトは、ほかのガイドを補うものとして置いています。選択肢の一覧・体制と様式・能力の指標・状態を確かめる項目などは、ほかのガイドが持っています。このサイトは、大人の心の発達の段階についての記述をよりどころに、進め方の部品を組む案を置き、感情や防衛のページへつなげています。"
+    }
+   ]
+  },
   "reader/project-management.html": {
    "title": "プロジェクトマネジメントとは",
    "overview": [
@@ -2935,6 +3385,40 @@
     {
      "label": "一旦の定義",
      "text": "プロジェクトマネジメントとは、期限のある取り組みに、知識と技法と人の力を当てて、合意した目的と条件のもとで成果を得る営みです。"
+    }
+   ]
+  },
+  "reader/project-pattern-adapter.html": {
+   "title": "プロジェクトのデザインパターン：アダプター",
+   "image": "assets/ogp/project-pattern-adapter.png",
+   "alt": "アダプターの五つの手順と、手順ごとに渡るものの図",
+   "w": 1200,
+   "h": 630,
+   "overview": [
+    {
+     "label": "問い",
+     "text": "プロジェクトには、言葉や見方の違う人が集まります。別の分野の知識を借りたいこともあります。どちらも書き換えずにつなぐには、何を設計すればよいのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "ソフトウェアの設計には、口の形が違うものの間に部品を一つ入れて、両方をそのまま使えるようにする方法があります。アダプターと呼ばれるデザインパターンです。 プロジェクトでは、この部品に当たるものとして、対応の表を置けます。片方の言葉が、もう片方の何に当たるかを書いた表です。 表を支えているのは、二つの見方です。両側が、同じ一つのものを違う所から見ているなら、群盲象を評す、の形です。別々のものの間で、つながり方が重なって見えるなら、構造類似の形です。どちらでもなければ、表は作れません。 つながっても、出てきた答えが正しいとは限りません。当たらない所を挙げ、小さく通して確かめるところまでが、このやり方です。"
+    }
+   ]
+  },
+  "reader/project-pattern-facade.html": {
+   "title": "プロジェクトのデザインパターン：ファサード",
+   "image": "assets/ogp/project-pattern-facade.png",
+   "alt": "ファサードの六つの手順（コントラストを強める・指し示す・つなぐ・名付ける・くり返す・持ち上げる）と、手順ごとに渡るものの図",
+   "w": 1200,
+   "h": 630,
+   "overview": [
+    {
+     "label": "問い",
+     "text": "プロジェクトの中では、たくさんのことが絡み合っています。新しく入った人や、別の部署の人は、どこから見ればよいか分かりません。中を全部知らない人にも始められるようにするには、どんな入口を作り、どう書き表し、どう中身とつなげばよいのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "ソフトウェアの設計には、込み入った中身の手前に、簡単な窓口を一つ置く方法があります。ファサードと呼ばれるデザインパターンです。 プロジェクトでは、この窓口に当たるものとして、いくつかの言葉を並べた目次を置けます。入口の言葉は、初めに決めるのではなく、中のことを線で結んでいくうちに見つかります。線が集まる所を手がかりに、しっくりくるものを選びます。 見つかった言葉を上に置き、残りをその下にぶら下げると、ツリーになります。ツリーに入りきらない横の線は、消さずにリンクとして残します。 入口があっても、中へじかに行く道は閉じません。使った人が迷った所は、言い直す所、結び直す所を教えてくれます。"
     }
    ]
   },
@@ -2981,6 +3465,19 @@
     }
    ]
   },
+  "reader/psyche-asis-loop.html": {
+   "title": "心の現状は、どう動くのか",
+   "overview": [
+    {
+     "label": "問い",
+     "text": "心の現状を分析すると、いまの状態が見えます。では、その状態は、何が変わると、どう動くのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "圧が耐性を超えると、守りに入りやすくなります。耐性が戻ると、守りがほどけはじめます。人が支えになると、つらいまま持ちこたえられることがあります。守りたいものが変わると、守り方そのものが要らなくなることもあります。 これは『走れメロス』の一件から読み取った見方で、いつ動くかまでは言えません。 図では、その時の現状を箱に、次までに変わったものを矢印に書きます。一つの事例を後からたどるときにも、この先に移りうる道を考えるときにも使えます。"
+    }
+   ]
+  },
   "reader/psyche-asis-summary.html": {
    "title": "心の現状分析手法（まとめ）",
    "image": "assets/ogp/psyche-asis.png",
@@ -2989,7 +3486,7 @@
    "h": 630,
    "overview": [
     {
-     "text": "心の現状分析手法の、入口かつまとめのページ。人の心の、いまの状態を、五つの見方（初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する）を、関数のようにつないで同時に回す、pjdhiro の心の現状分析のフレームワークを、コンパクトにまとめた。起業家や経営者、それを支えるコンサルタントが As-Is/To-Be 分析で今の姿を見るとき、関わる人と自分の心のいまを見るのに使う、pjdhiro の実践の一事例。詳しくは解説のページへ。"
+     "text": "心の現状分析手法の、入口かつまとめのページ。人の心のいまの状態を、五つの見方（初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する）を関数のようにつないで同時に回して見る、pjdhiro の手法の図と表をまとめた。起業家や経営者、それを支えるコンサルタントが As-Is/To-Be 分析で今の姿を見るとき、関わる人と自分の心のいまを見るのに使う、pjdhiro の実践の一事例。詳しくは解説のページへ。"
     }
    ],
    "from": "description"
@@ -3053,7 +3550,7 @@
     },
     {
      "label": "今の答え",
-     "text": "エフェクチュエーションの原則は、何をするかは言いますが、いつ・誰と・どうやってまで書いた手順ではありません。手元にあるものから始めると言われても、手元に何があるかをどう数えるかは書いていません。失ってよい分だけ賭けると言われても、その額をどう決めるかは書いていません。その知識が無い人は、原則のとおりにはやれません。足りなくなるのは、この所です。 そのうち、状況分析の型、資金の計画、契約や交渉、届け出や税のような実務は、経営学の教科書で答えられます。税理士や弁護士にも頼めます。 自分は何に動かされているか、どこまで失っても心がもつか、相手は何を望み何を怖れているか、驚いたときに心がどう動くか。こちらは、一般的な教科書では手薄です。原典は手がかりとしてその名を挙げますが、どう観るかまでは書いていません。このサイトのページの多くは、ここを扱っています。"
+     "text": "エフェクチュエーションの原則は、何をするかは言いますが、いつ・誰と・どうやってまで書いた手順ではありません。手元にあるものから始めると言われても、手元に何があるかをどう数えるかは書いていません。失ってよい分だけ賭けると言われても、自分の家計からどう出すかの手順までは書いていません。その知識が無い人は、原則のとおりにはやれません。足りなくなるのは、この所です。 そのうち、状況分析の型、資金の計画、契約や交渉、届け出や税のような実務は、経営学の教科書で答えられます。税理士や弁護士にも頼めます。 自分は何に動かされているか、どこまで失っても心がもつか、相手は何を望み何を怖れているか、驚いたときに心がどう動くか。こちらは、一般的な教科書では手薄です。原典は手がかりとしてその名を挙げますが、読んだ箇所には、どう観るかまでは書かれていません。このサイトのページの多くは、ここを扱っています。"
     },
     {
      "label": "注意",
@@ -3070,7 +3567,7 @@
     },
     {
      "label": "今の答え",
-     "text": "「心理的安全性とは」は、信頼を相手についての期待、心理的安全を自分についての感じ、と分けています。心理的安全性の焦点は、ほかの人が自分を善意に解釈してくれるかどうか、という自分の側にあります。対人関係のリスクを取って話す側から、場がどう受け取るかを見る語です。人間関係のスキルの定義では、話す側は、言葉と情報を届ける側に当たります。 当たり方は、段によって違います。はじめの段には、新しいことを学んでも、自分らしさや、できるという感覚を失わずに済む、というシャイン（1995 年）の感じが当たります。チームで共有された信念とした 1999 年の定義も、ここに並びます。受け取る人が読む段には、同じ「心理的安全性を高めよう」が自我の発達段階によって違う守りの求めとして届くかもしれない、という推測の表が当たります。相手と場が判定する段には、脅威が無いことと安全の合図があることを分けて見る章が当たります。信頼が生まれる段には、信頼との違いの章が当たります。 ただし、信頼の段では向きが逆です。1999 年の定義は、心理的安全性の確信が、互いの尊重と信頼から生まれる、と置いています。信頼は、心理的安全性の土台の側にあります。話せる場から信頼がどう育つかは、「心理的安全性とは」にはまだ章がありません。この問いは、このページでなく「心理的安全性とは」の側で育てます。"
+     "text": "「心理的安全性とは」は、信頼を相手についての期待、心理的安全を自分についての感じ、と分けています。心理的安全性の焦点は、ほかの人が自分を善意に解釈してくれるかどうか、という自分の側にあります。対人関係のリスクを取って話す側から、場がどう受け取るかを見る語です。人間関係のスキルの定義では、話す側は、言葉と情報を届ける側に当たります。 当たり方は、段によって違います。はじめの段には、新しいことを学んでも、自分らしさや、できるという感覚を失わずに済む、というシャイン（1995 年）の感じが当たります。チームで共有された信念とした 1999 年の定義も、ここに並びます。受け取る人が読む段には、同じ「心理的安全性を高めよう」が自我の発達段階によって違う守りの求めとして届くかもしれない、という推測の表が当たります。相手が判定する段には、脅威が無いことと安全の合図があることを分けて見る章が当たります。信頼が生まれる段には、信頼との違いの章が当たります。 ただし、信頼の段では向きが逆です。1999 年の定義は、心理的安全性の確信が、互いの尊重と信頼から生まれる、と置いています。信頼は、心理的安全性の土台の側にあります。話せる場から信頼がどう育つかは、「心理的安全性とは」にはまだ章がありません。この問いは、このページでなく「心理的安全性とは」の側で育てます。"
     }
    ]
   },
@@ -3165,7 +3662,7 @@
     },
     {
      "label": "今の答え",
-     "text": "読んだ論者の多くは、結論が前提から必ず出るかを、推論を分ける切れ目の一つにしています。アリストテレスは前提から「必ず出てくる」シュロギスモス（三段論法とも訳されます）を帰納から分け、パースは分析的か総合的かで分けました。カントは、まず間に立つ判断が要るかで直接と間接の推理に分け、そのあとで、結論に必然を与えるかで理性の推理と判断力の推理を分けました。いまの哲学の事典は、前提が結論を必ず支えるか、確からしくするだけかで分ける説明を、いくつかある案の一つとして紹介し、少なくとも入門向けの説明では分け方に合意は無い、と書いています。分け方が主に割れるのは、必ず出ない側です。この側は知識を広げる側とほぼ重なりますが、ぴったりとは重なりません。パースは、確からしくしか出ない演繹（袋の豆の 3 分の 2 が白いと分かっていれば、無作為に取った一握りも、おそらくおよそ 3 分の 2 が白い）も挙げています。ミルは、推論はふつう帰納と推理の二つと言われる、と紹介したうえで、その両方の基礎に、個別のことから個別のことへ進む推論を置きました。アリストテレスは『トピカ』で問答の議論をシュロギスモスと帰納に分け（『分析論前書』では、事例を尽くした帰納の結論は必ず成り立つとしています）、カントは必ず出ない側を帰納と類推に、パースは 1883 年の論文で、引くのが数えられるものか性質かで、帰納と仮説に分けました。数が二つにも三つにもなるのは、ここをどう切るかの違いです。類推の置き場はさらに割れ、帰納の一つ、あるいは完全な帰納に届かない議論（アリストテレス・ミル）、帰納と並ぶ一つ（カント）、三つの形の組み合わせ（パース）、事実についての推論すべての土台（ヒューム）と、互いに食い違います。必ず出る側にも異論があり、ミルは、三段論法の結論は前提に先に入っているという批判に、反論できないと認めました。 ここから、このページは次のように定めます（このページの読み）。推論とは、分かっていることから分かっていないことを引き出す働きです。その形を、このページでは、まず結論が前提から必ず出るかで二つに分けます。必ず出ない側は、何が似ていると当てにするかで分かれます。見ていない事例が見た事例に似ていること（帰納）、性質の合う説明が当たっていること（仮説）、似ている一つが別の一つに似ていること（類推）です。必ず出る側は前提の外へ出ず、広げる側はどれも「似ている」ことを当てにするので、どの形も、それだけでは結論を確かにしきれません。 推論は、いくつに数えられてきたか：二つ・三つの数え方と三段の分け方を、誰が、何を単位に数えたかで並べます。 四つの形を、何から何へ推論するかで並べる：このページが並べる四つの形を、何から何へ推論するかと、それだけでは何を確かにできないかで見ます。 演繹は、必ず出るが、前提の外へは出ない：アリストテレスの定義と、ミルの「論点先取ではないか」という問いです。 帰納は、未来が過去に似ることを、事例では示せない：ヒュームの問いと、パースの「引く数を増やせば直っていく」という見方です。 仮説は、性質を引くので、厳密には数えられない：パースが仮説を帰納と見分けた所です。 類推の席は、数え方で変わる：五人が類推をどこに置いたかを並べます。 分けた形は、互いの中に見つかる：問いへの答えと、ほかのページへのつながりです。"
+     "text": "読んだ論者の多くは、結論が前提から必ず出るかを、推論を分ける切れ目の一つにしています。アリストテレスは前提から「必ず出てくる」シュロギスモス（三段論法とも訳されます）を帰納から分け、パースは分析的か総合的かで分けました。カントは、まず間に立つ判断が要るかで直接と間接の推理に分け、そのあとで、結論に必然を与えるかで理性の推理と判断力の推理を分けました。いまの哲学の事典は、前提が結論を必ず支えるか、確からしくするだけかで分ける説明を、いくつかある案の一つとして紹介し、少なくとも入門向けの説明では分け方に合意は無い、と書いています。分け方が主に割れるのは、必ず出ない側です。この側は知識を広げる側とほぼ重なりますが、ぴったりとは重なりません。パースは、確からしくしか出ない演繹（袋の豆の 3 分の 2 が白いと分かっていれば、無作為に取った一握りも、おそらくおよそ 3 分の 2 が白い）も挙げています。ミルは、推論はふつう帰納と推理の二つと言われる、と紹介したうえで、その両方の基礎に、個別のことから個別のことへ進む推論を置きました。アリストテレスは『トピカ』で問答の議論をシュロギスモスと帰納に分け（『分析論前書』では、事例を尽くした帰納の結論は必ず成り立つとしています）、カントは必ず出ない側を帰納と類推に、パースは 1883 年の論文で、引くのが数えられるものか性質かで、帰納と仮説に分けました。数が二つにも三つにもなるのは、ここをどう切るかの違いです。類推の置き場はさらに割れ、帰納の一つ、あるいは完全な帰納に届かない議論（アリストテレス・ミル）、帰納と並ぶ一つ（カント）、三つの形の組み合わせ（パース）、事実についての推論すべての土台（ヒューム）と、互いに食い違います。必ず出る側にも異論があり、ミルは、三段論法の結論は前提に先に入っているという批判に、反論できないと認めました。 ここから、このページは次のように定めます（このページの読み）。推論とは、分かっていることから分かっていないことを引き出す働きです。その形を、このページでは、まず結論が前提から必ず出るかで二つに分けます。必ず出ない側は、何が似ていると当てにするかで分かれます。見ていない事例が見た事例に似ていること（帰納）、性質の合う説明が当たっていること（仮説）、似ている一つが別の一つに似ていること（類推）です。必ず出る側は前提の外へ出ず、広げる側はどれも「似ている」ことを当てにするので、どの形も、それだけでは結論を確かにしきれません。 推論は、いくつに数えられてきたか：二つ・三つの数え方と三段の分け方を、誰が、何を単位に数えたかで並べます。 四つの形を、何から何へ推論するかで並べる：このページが並べる四つの形を、何から何へ推論するかと、それだけでは何を確かにできないかで見ます。 演繹は、必ず出るが、前提の外へは出ない：アリストテレスの定義、三段論法と順に導くこととを分けて見たデカルト、ミルの「論点先取ではないか」という問いです。 帰納は、未来が過去に似ることを、事例では示せない：ヒュームの問いと、パースの「引く数を増やせば直っていく」という見方です。 仮説は、性質を引くので、厳密には数えられない：パースが仮説を帰納と見分けた所です。 類推の席は、数え方で変わる：五人が類推をどこに置いたかを並べます。 分けた形は、互いの中に見つかる：問いへの答えと、ほかのページへのつながりです。"
     }
    ]
   },
@@ -3178,10 +3675,56 @@
     },
     {
      "label": "今の答え",
-     "text": "−1 を掛けると、数直線の上の矢印は 0 を中心に 180 度回り、向きが反対になります。2 回掛けると −1 になる数を i と書くと、i を 1 回掛けることは 90 度の回転になります。i の付いた数は、もとの数直線（実軸）と直角に立つ虚軸に並び、二つの軸で平面ができます。虚軸の上の点は、実軸の上で測ると 0 と出ます。立体の回転は、i・j・k を使う四元数で計算でき、平面の回転と違って、掛ける順序で答えが変わります。"
+     "text": "−1 や i を掛けることは、数を 0 を中心に回すことになります。どれだけ回るかは、掛ける数で決まります。i の付いた数は、もとの数直線（実軸）と直角に立つ虚軸に並び、虚軸の上の点は、実軸の上で測ると 0 と出ます。"
     },
     {
      "text": "ほかの読み物に、「虚軸」や「i を掛けると 90 度回る」という言葉が出てきます。このページでは、掛け算を回転として見る見方を、数直線から順に説明します。数学 III の知識は要りません。"
+    }
+   ],
+   "en": {
+    "title": "What Is the Multiplication of Rotations?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "In what sense is multiplying a number a rotation?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Multiplying a number by −1 or by i amounts to turning it around 0. How far it turns depends on the number one multiplies by. The numbers with i are lined up on the imaginary axis, which stands at right angles to the original number line (the real axis), and a point on the imaginary axis comes out as 0 when measured on the real axis."
+     },
+     {
+      "text": "In the other readers, the words \"imaginary axis\" and \"multiplying by i turns by 90 degrees\" appear. This page explains, in order from the number line, the view that sees multiplication as rotation. No knowledge of Mathematics III (a Japanese high-school course) is needed."
+     }
+    ]
+   }
+  },
+  "reader/saintification.html": {
+   "title": "聖人化：良い意味だけが残った言葉を集める",
+   "image": "assets/ogp/saintification.png",
+   "alt": "聖人化した六つの言葉の図",
+   "w": 1200,
+   "h": 630,
+   "overview": [
+    {
+     "label": "問い",
+     "text": "内発的動機は、面白くてしている状態を指す言葉でした。それが、立派な良い動機だけを指すように受け取られることがあります。同じように、もとの意味から、良い所だけが残った言葉は、ほかにもあるのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "共感・カリスマ・情熱・創造性・起業家に、よく似た変わり方が見つかります。もとは、良し悪しを含まない働きの名前か、良いものも悪いものも含む言葉でした。いまは、どれも良いものとして語られることが多くなっています。 このサイトは、この変わり方を「聖人化」と呼びます。良い意味だけで使うと、同じ力が困ったことにも働く場面が、言葉の外に出てしまいます。"
+    }
+   ]
+  },
+  "reader/self-acceptance.html": {
+   "title": "自己受容とは",
+   "overview": [
+    {
+     "label": "問い",
+     "text": "「自己受容」という言葉は、何を指しているのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "ありのままの自分を受け入れることを指しますが、どこまでを含めるかは論ごとに違います（これまでの言われ方）。このサイトは、見かけや頭の中だけのものでなく、腹に落ちている自己受容を思い描いています（一旦の定義）。それは、このサイトが「成熟した受容」と呼ぶものと、多くの所で重なります（重なる所と、ずれる所）。"
     }
    ]
   },
@@ -3241,6 +3784,19 @@
     }
    ]
   },
+  "reader/shape-of-debt.html": {
+   "title": "負債の形とは",
+   "overview": [
+    {
+     "label": "問い",
+     "text": "負債の形とは、どんな成り行きに付けた名前なのでしょうか。それを知っていると、何に気づけるのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "先へ進むために、要る手間を後に回すことがあります。後に回した分は消えずに積もり、余裕の無い場面で表に出ます。このサイトでは、この成り行きを、負債の形と呼びます。 プログラムにも、会社にも、心にも、似た成り行きが書かれています。形を知っていると、うまく進んでいる間に、何を後に回したのかを問えます。"
+    }
+   ]
+  },
   "reader/shelf-ai-society.html": {
    "title": "AI 社会の諸問題",
    "overview": [
@@ -3285,7 +3841,7 @@
      "text": "数を、一本の数直線の上だけでなく平面の上で見ると、何が見えるでしょうか。"
     },
     {
-     "text": "このページは、数の見方と、重力のような物理の描き方を扱うモジュールの並びです。多くは、ほかの読み物を読むための前提知識や、複素平面の入口です。重力のページは、愛は、重力に似ていないかと、Love駆動開発と呼びたいものから呼んでいます。"
+     "text": "このページは、数の見方と、重力のような物理の描き方を扱うモジュールの並びです。多くは、ほかの読み物を読むための前提知識や、複素平面の入口です。重力のページは、読み物「愛は、重力に似ていないか」と「Love駆動開発と呼びたいもの」から呼んでいます。"
     },
     {
      "text": "数から問いを立てて仮説を探す読み物（なぜ 3 と 7 だけが特別なのか・オイラーの等式が、たたんだもの・代数学の基本定理から、構造の類似を考える）は、HOME の探索ログに並べています。"
@@ -3307,6 +3863,18 @@
     }
    ]
   },
+  "reader/shelf-project-patterns.html": {
+   "title": "プロジェクトのデザインパターンを見るページ",
+   "overview": [
+    {
+     "label": "問い",
+     "text": "ソフトウェアの設計で使われてきたデザインパターンを、プロジェクトの進め方を設計するときに使うと、どんなやり方になるのでしょうか。"
+    },
+    {
+     "text": "このページは、パターンを一つずつ取り上げた、やり方のページの並びです。一つずつ、単独で読めます。"
+    }
+   ]
+  },
   "reader/shelf-self.html": {
    "title": "自我を見るページ",
    "overview": [
@@ -3316,6 +3884,21 @@
     },
     {
      "text": "このページは、自我に関わるモジュールの並びです。自我がどう育つか、見る私と見られる私、自分と自分でないものの分かれ目、それを観る見方の順に並べます。一つずつ、単独で読めます。"
+    }
+   ]
+  },
+  "reader/shelf-situation-analysis.html": {
+   "title": "現状分析のやり方を見るページ",
+   "overview": [
+    {
+     "label": "問い",
+     "text": "プロジェクトのいまを見るとき、物事の動きと、関わる人の心は、どうすれば見えるのでしょうか。"
+    },
+    {
+     "text": "このページは、現状分析のやり方のページの並びです。一つずつ、単独で読めます。"
+    },
+    {
+     "text": "SWOT や PESTEL などの、ほかの手法も含めた案内は、プロジェクトの現状を、どう分析するかにあります。"
     }
    ]
   },
@@ -3370,7 +3953,7 @@
     },
     {
      "label": "読み方",
-     "text": "どの見方も、ソフトウェアの設計の描き方を借りて、このサイトを別のシステムとして読みます。このページは、四つの見方と、このサイトを、四つの設計の描き方で読むの三つの側を並べて、このサイトを三つの軸で照らす（互いに遠い三つの見方から照らし、三つが引き合う所として指すこと）ページです。どの見方で読んでも、このサイトの一面です。"
+     "text": "どの見方も、ソフトウェアの設計の描き方を借りて、このサイトを別のシステムとして読みます。このページは、四つの見方と、このサイトを、四つの設計の描き方で読むの三つの側を並べて、このサイトを三つの軸で照らす（互いに遠い三つの見方から照らし、三つが引き合う所として指すこと）ページです。どの見方で読んでも、このサイトの一面です。言葉にし得ない所を指し示すやり方そのものは、「洞察とは」で見ています。"
     },
     {
      "label": "おまけ",
@@ -3391,7 +3974,20 @@
     },
     {
      "label": "今の答え",
-     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 273 枚のうち 271 枚）。そのページだけの部品を持つのは 30 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
+     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 321 枚のうち 316 枚）。そのページだけの部品を持つのは 36 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
+    }
+   ]
+  },
+  "reader/site-design-patterns.html": {
+   "title": "このサイトで、デザインパターンはどこでどのように使われているか",
+   "overview": [
+    {
+     "label": "問い",
+     "text": "このサイトで、デザインパターンはどこでどのように使われているのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "デザインパターンは、くり返し出会う設計の問題と、その解き方の組に、名前を付けたものです。ここでは、ガンマたち四人がまとめた 23 のパターンを、このサイトに当てました。 このサイトでは、デザインパターンの話が三つ重なっています。書き手がコンテンツをどう整理するかという、ナレッジマネジメントの話。書き手がページの画面と仕組みを書く、コーディングの話。読者が、このサイトをデザインパターンの本のように引く話です。章も、この三つに分けています。 設計で名を当てているのは、目次の Facade と、一般の概念や外の論をつなぐ Adapter の二つです。ほかは、困りごとを一つずつ解いたあとで見ると、パターンと同じ形になっていたものです。 名前が分かると、このサイトの作りを、ソフトウェアで知られた形を手がかりに読めます。"
     }
    ]
   },
@@ -3404,7 +4000,7 @@
     },
     {
      "label": "今の答え",
-     "text": "語を説明するページ・原典の訳・問いを立てて探るページが多く、このサイト向けに足した型のどれにも当たらない残り（その他）は少ないです（各ページの印で数えた 266 枚のうち、語の説明の pdTerm 85 枚・原典の訳の pdTranslation 29 枚・問いの pdInquiry 23 枚、その他は concept 21 枚・task 1 枚・reference 5 枚）。 多い型は、どれも DITA の元の型から特殊化して、このサイト向けに足した十一の型の一つです（章「読み替え：DITA の型を、このサイトに当てる」）。"
+     "text": "語を説明するページ・原典の訳・同じ欄の一覧が多く、このサイト向けに足した型のどれにも当たらない残り（その他）は少ないです（各ページの印で数えた 304 枚のうち、語の説明の pdTerm 95 枚・原典の訳の pdTranslation 29 枚・一覧の pdCatalog 25 枚、その他は concept 25 枚・task 1 枚・reference 7 枚）。 多い型は、どれも DITA の元の型から特殊化して、このサイト向けに足した十一の型の一つです（章「読み替え：DITA の型を、このサイトに当てる」）。"
     }
    ]
   },
@@ -3413,7 +4009,7 @@
    "overview": [
     {
      "label": "このページ",
-     "text": "物差しは、国や国際機関が出した公的な基準です。測った結果は四つで、どれも、中身を確かめ直しながら品質を上げていく途中のものです。あわせて、公的な基準を土台にこのサイトが作った物差しを一つ置いています。"
+     "text": "物差しは、国・国際機関・団体が出した、外の基準や報告です。測った結果は四つで、どれも、中身を確かめ直しながら品質を上げていく途中のものです。あわせて、公的な基準を土台にこのサイトが作った物差しを一つ置いています。"
     },
     {
      "text": "pjdhiro は、このサイトを使う人が気にするのは、中身を客観的に評価できるかどうかだと考えています。だから、このサイトが自分で決めた基準でなく、外の基準で測ります。測るのは、件数や有無のように、数で示せるものです。どの項目や区分に当たるかは本文に照らして判定し、その判定の仕方も、それぞれのページに書いています。測った結果は、このサイトが優れていることを示すものではありません。どこまで届いていて、どこに届いていないかを示すものです。"
@@ -3459,7 +4055,7 @@
     },
     {
      "label": "今の答え",
-     "text": "多いのは語の意味を書くライブラリで、手順を書くやり方は少ないです（各ページの印で数えた pd の日本語の公開ページ 249 枚のうち、ライブラリ〔標準・自作・外部〕は 154 枚、それをつなぐアダプタは 26 枚、やり方は 15 枚）。全部の公開ページに種類が付き、どの種類にも入らないその他は 1 枚です。種類の境目の引き方が合っているかまでは、まだ確かめていません。"
+     "text": "多いのは語の意味を書くライブラリで、手順を書くやり方は少ないです（各ページの印で数えた pd の日本語の公開ページ 285 枚のうち、ライブラリ〔標準・自作・外部〕は 165 枚、それをつなぐアダプタは 33 枚、やり方は 20 枚）。全部の公開ページに種類が付き、どの種類にも入らないその他は 1 枚です。種類の境目の引き方が合っているかまでは、まだ確かめていません。"
     }
    ]
   },
@@ -3485,7 +4081,7 @@
     },
     {
      "label": "今の答え",
-     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。ページをまたぐ論の流れは、一枚の活動図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 273 枚のうち 269 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、図に使う «区別»・«つながり»・«読み» と、記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
+     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。ページをまたぐ論の流れは、一枚の活動図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 321 枚のうち 313 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、図に使う «区別»・«つながり»・«読み» と、記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
     }
    ]
   },
@@ -3545,7 +4141,7 @@
    "title": "クック＝グロイターの段階の記述",
    "overview": [
     {
-     "text": "成人の発達の研究者クック＝グロイターは、2013 年の論文で、自我の発達の段階ごとに、その段階の人が何を感じ、何をおそれ、どう振る舞いやすいかを書いています。このページは、その記述から選んだものを、段階ごと・面ごとに、番号と見出しを付けて並べた一覧です。達成者の先の時間の記述の一つだけは、オファロンの 2020 年の論文から選びました。「心の状態で言葉はどう誤解されるのか」の言葉の表は、この番号で根拠を指しています。"
+     "text": "成人の発達の研究者クック＝グロイターは、2013 年の論文で、自我の発達の段階ごとに、その段階の人が何を感じ、何をおそれ、どう振る舞いやすいかを書いています。このページは、段階ごとの特徴を Claude の文で短くまとめ、どの話が論文のどの頁にあるかを、番号と短い見出しで案内します。論文の文や訳は載せていないので、中身は原典の頁で読めます。達成者の先の時間の一つだけは、オファロンの 2020 年の論文の頁です。「心の状態で言葉はどう誤解されるのか」の言葉の表は、この番号で根拠を指しています。"
     }
    ]
   },
@@ -3582,6 +4178,36 @@
     },
     {
      "text": "こんな人に：自分のものの見方を確かめてみたい人／意味や生き方、孤独や死といった実存的な課題に向き合っている人／これまでの見方が通じなくなったと感じている人／非二元性や瞑想・内省に関心がある人"
+    }
+   ]
+  },
+  "reader/state-loop.html": {
+   "title": "心の状態遷移",
+   "overview": [
+    {
+     "label": "問い",
+     "text": "心の状態は、どう移り変わるのでしょうか。同じ人でも、同じことに開くときと閉じるときがあるのを、どう見るのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "人の動きを、五つの状態を行き来する輪として見ます。いつも通りでいる、揺れている、守っている、抱えている、変わっている、の五つです。 揺れたあと、支えがあれば抱えていられます。足りなければ、守りに向かいます。支えの一部は、そばにいる人が、いまどの状態にいるかから来ます。 この図は、次に何が起きるかを言い当てるものではありません。移りうる道と、まだ分からない所を、一緒に見渡すためのものです。"
+    }
+   ]
+  },
+  "reader/structural-similarity.html": {
+   "title": "構造類似とは",
+   "image": "assets/ogp/structural-similarity.png",
+   "alt": "構造類似のクラス図。形は、いくつもの対象に、一つの形",
+   "w": 1200,
+   "h": 630,
+   "overview": [
+    {
+     "label": "問い",
+     "text": "このサイトは、いろいろな所で「構造が似ている」と書いています。類推やアナロジーという語があるのに、なぜそう呼び分けるのでしょうか。何が似ていて、何までは言っていないのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "構造類似は、類推やアナロジーと呼ばれるもののうち、構造が似ているものを指します。色や大きさのような表面でなく、部品どうしのつながり方が、別々のもののあいだで重なって見えることです。このページは、x₁, x₂, … , xₙ → f と書きます。x が一つずつの対象、f が重なって見える形です。 同じ一つの対象を、いくつもの見方で見るときは、「群盲象を評す」のほうの話です。類推やアナロジーという語の来歴と、その研究は、「類推とは」にあります。"
     }
    ]
   },
@@ -3623,7 +4249,11 @@
     },
     {
      "label": "今の答え",
-     "text": "プロジェクトデザインは、プロジェクトを構想し、設計し、実行するだけでなく、その進め方そのものも構想し、設計する営みです。この概論が扱うデザインは、何をつくり、どう進めるかを構想し、先々まで配慮して設計する働きです。色や形などの意匠は、この探究の対象にしていません。プロジェクト・プロジェクトマネジメント・計画・デザインの語は、論者ごとに重心が違うので、このページは、定義に共通する所から、それぞれを一旦定義しています。教科書は、こうした定義と、入力と処理と出力をつないで作業を組む情報処理を、充実して扱ってきた、と pjdhiro は見ています。けれども、言葉は、定義をそろえてもすれ違います。人には、もう一つ、感情の処理系がある、とも pjdhiro は見ています。人は、失いたくないものを守る形で言葉を受け取るのかもしれません。このページは、そう読んで、終わりに、このサイトのどこに何があるかを案内しています。プロジェクトマネジメントも、予測型や適応型のような進め方を場面に合わせて選び、仕立てる、と書いています。進め方を作り直していく点で、プロジェクトデザインの主張はそれと同じです。プロジェクトデザインは、プロジェクトがうまくいくために問題になることを、どれも扱う対象と見ます。心理学が示してきた見積もりの甘さや、外れたときの振る舞いのくせも視野に入れて、経営学・構想や設計を扱うデザインの研究・心理学の間に立ちます。このサイトは、この営みを Doing（やること）・Being（起きていること）・Falling（引かれてなってしまうこと）の三つの視点で見ています。"
+     "text": "プロジェクトデザインは、プロジェクトを構想し、設計し、実行するだけでなく、その進め方そのものも構想し、設計する営みです。経営学・経営工学・デザイン学の間に立つ、と見ています。教科書は、語の定義と、入力と処理と出力をつないで作業を組む情報処理を、充実して扱ってきた、と pjdhiro は見ています。けれども、言葉は、定義をそろえてもすれ違うことがあります。人には、もう一つ、感情の処理系がある、とも pjdhiro は見ています。人は、失いたくないものを守る形で言葉を受け取るのかもしれません。"
+    },
+    {
+     "label": "一旦の定義",
+     "text": "プロジェクト・プロジェクトマネジメント・計画・デザインの語は、論者ごとに重心が違うので、このページは、定義に共通する所から、それぞれを一旦定義しています。"
     }
    ]
   },
@@ -3649,7 +4279,7 @@
     },
     {
      "label": "今の答え",
-     "text": "O*NET の定義を四つの働きに分けると、三つに、その働きの芯を主題にした節があります。育てるは「心理的安全性とは」、動機づけるは「内発的動機とは」、仕事を指揮するは「メンバーの自我の発達段階から、進め方をデザインする」です。人を見極めるは、人の力を測るときの歪みや、段階と働きぶりを結んだ研究に触れる節があるだけで、候補にとどまります。 世界経済フォーラムのスキルの表は、人材管理を一つのスキルのまま見て、その全体を主題にする節を探しました。報告がスキルの定義を載せていないためです。そこでは「当たらない」でした。このページは、O*NET の定義を借りて働きごとに分け、当て直しました。判定の単位が違うので、二つの結果は食い違いません。採用・評価・配置の手順や、人事の制度を説明するページは、見つけた範囲ではありません。"
+     "text": "O*NET の定義を四つの働きに分けると、三つに、その働きの芯を主題にした節があります。育てるは「心理的安全性とは」、動機づけるは「内発的動機とは」、仕事を指揮するは「メンバーの自我の発達段階から、進め方をデザインする」です。人を見極めるは、人の力を測るときの歪みや、段階と働きぶりを結んだ研究に触れる節があるだけで、候補にとどまります。 世界経済フォーラムのスキルの表は、人材管理を一つのスキルのまま見て、その全体を主題にする節を探しました。報告がスキルの定義を載せていないためです。そこでは「候補」でした。このページは、O*NET の定義を借りて働きごとに分け、当て直しました。判定の単位が違うので、二つの結果は食い違いません。採用・評価・配置の手順や、人事の制度を説明するページは、見つけた範囲ではありません。"
     }
    ]
   },
@@ -3711,25 +4341,16 @@
      "text": "チームは何人がいいのでしょうか。それを「回転」という数学のメガネで眺めると、なぜ 3 人と 7 人だけが特別に見えるのでしょうか。"
     },
     {
-     "text": "このページから持ち帰れること：ベストな人数は言えません。でも、人数ごとに\"効き方\"が違うことは見えてきます。3人は素早くまとまり膠着しにくい。5人は速さと多様さの折衷。7人は多様な専門をハブなしで束ねられる。人数を選ぶとは、この\"効き方\"を選ぶこと、という見方を持ち帰れます。「なぜ3人と7人が特別に見えるのか」は、たとえと数学でゆっくり追いかけます（数学が苦手でも大丈夫。たとえで進みます）。"
+     "text": "このページから持ち帰れること：ベストな人数は言えません。でも、人数ごとに\"効き方\"が違うことは見えてきます。3人は素早くまとまり膠着しにくい。5人は速さと多様さの折衷。7人は多様な専門をハブなしで束ねられる。人数を選ぶとは、この\"効き方\"を選ぶこと、という見方を持ち帰れます。数学が苦手でも、たとえをたどれば読めます。"
     },
     {
-     "text": "答え①：チームの「回転の掛け算」とは何か。 チームにおける「回転の掛け算」とは、一人ひとりの力を足して大きくすることではなく、各人の動きのタイミング（位相）をそろえて、全体を大きくすることです。会場の拍手が、一人ひとりが強く叩くからではなく、みんなのタイミングがそろうから大きくなるのと同じです。海の波も同じで、ばらばらの波は打ち消し合いますが、タイミングがそろうと一つの大きなうねりや渦になります。同じ人数、同じ力でも、そろっているかどうかで結果は変わります。「足し算ではなく掛け算」とは、この意味だと考えられます。一人ひとりを、それぞれのずれの分だけ回して、タイミングをそろえる操作が「回転」です。"
-    },
-    {
-     "text": "答え②：なぜ3人と7人なのか。 これは一つの前提を置いたうえでの話です。前提とは、人を、それぞれ一本の虚の方向（虚部）に対応させるという読み方（場を実軸・人を虚軸とみる）で、これはこの読み物が置いた仮定であって、証明された事実ではありません。"
-    },
-    {
-     "text": "その前提のもとでなら、「掛け算も割り算もきれいに閉じる（実数の上の、有限次元の）数の体系は、次元 1・2・4・8 しかない」という確定した定理から、閉じたまま成立する人数が3人と7人に絞られます。3人は、二人のやりとりの結果がちょうど三人目に収まる、いちばん小さい人数です（掛け算が成立する）。7人は、結果からいつでも元に戻せる、いちばん大きい人数です（割り算まで成立する）。"
-    },
-    {
-     "text": "答え③：どこまで言えるか（正直なところ）。 ただし「3人と7人が最適だ」とは言えません。5人や6人のチームも普通に機能します。言えるのは、「3人か7人なら、この性質を保つ配置を設計できる」という設計上の目安です。調整のコストが下がるかは、まだ確かめていません。これは証明された法則ではなく、「回転」という見方であえて見たときに出てくる、一つの仮説です。pjdhiro 自身も半信半疑で、途中まで考えたメモに近い、と言います。"
+     "text": "この読み物の本筋は、場を実軸・人を虚軸とみる読み方で、3と7を問う調査です。答えは次の三つで、検証の詳細は §7 にあります。"
     },
     {
      "text": "背景：なぜこれを考えたか。 pjdhiro は、チームを組むたびに3人だとよく回り7人を超えると重くなると感じ、同じころ、何かを作っているときの体の中に、「量」の感じ（物質の感じ）と「まとまり」の感じ（精神の感じ）の二つの手ごたえが流れているとも感じてきました。この二つが同じ形をしているのではないか、が出発点です。pjdhiro は意識をベクトル、感情をそのエネルギーのように見ており、それなら回転の数学で書けるかもしれない、と考えました（詳しくは §0）。"
     },
     {
-     "text": "加えて、末尾の 「もう一つの見方 — 偶数か奇数か」では、「3か7か」ではなく「偶数か奇数か」を、二部性という別の角度から見ます（本筋とは別のレンズです）。"
+     "text": "加えて、末尾の 「もう一つの見方 — 偶数か奇数か」では、「偶数か奇数か」を、二部性という別の角度から見ます（本筋とは別のレンズです）。"
     },
     {
      "text": "この読み物は、pjdhiro が Claude に聞いてみたことと、Claude の答えの記録です。 文は Claude が書いています。pjdhiro 本人の言葉（体験・問い・見方・感想）は「pjdhiro …：」の形で引用します。"
@@ -3740,10 +4361,44 @@
     {
      "text": "もう一つの狙いは、「回転」という一つの見方で、チーム・意識・関係という別々の対象をまとめて眺めてみることです。途中で数学の説明が続きますが、知識そのものが目的ではなく、この見方を使うための準備です。準備が済むと、同じ対象が少し違って見えてきます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Why Are Only 3 and 7 Special?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "How many people should a team have? When that is viewed through the mathematical glasses called \"rotation\", why do only 3 people and 7 people look special?"
+     },
+     {
+      "text": "What you can take away from this page: The best number cannot be stated. What does come into view is that each number of people \"works\" in a different way. Three people come together quickly and do not easily deadlock. Five is a compromise between speed and variety. Seven can bundle varied specialties without a hub. To choose the number of people is to choose this \"way of working\": that is the view you can take away. Even if mathematics is not your strong point, you can follow the page through its analogies."
+     },
+     {
+      "text": "The main thread of this reader is an inquiry that asks about 3 and 7, with the reading that sees the field as the real axis and persons as imaginary axes. The answers are the following three, and the details of the checking are in §7."
+     },
+     {
+      "text": "Background: why this was thought about. Each time pjdhiro formed a team, they felt that it runs smoothly with 3 people and becomes heavy past 7, and around the same time they also came to feel that, while making something, two kinds of felt sense flow in the body: the sense of \"quantity\" (the sense of the material) and the sense of \"coherence\" (the sense of the mental). The starting point is: don't these two have the same shape? pjdhiro sees consciousness as something like a vector and emotion as something like its energy, and thought that, if so, it might be possible to write it with the mathematics of rotation (details in §0)."
+     },
+     {
+      "text": "In addition, \"Another view: even or odd?\" near the end looks at \"even or odd\", from the different angle of bipartiteness (a lens separate from the main thread)."
+     },
+     {
+      "text": "This reader is a record of what pjdhiro asked Claude and what Claude answered. Claude writes the text. pjdhiro's own words (experience, questions, views, impressions) are quoted in the form \"pjdhiro's …:\", translated by Claude."
+     },
+     {
+      "text": "Below, this summary is checked one point at a time. The management phrase \"not addition, but multiplication\" is taken up as the multiplication of rotations, and the steps of number (ℝ→ℂ→ℍ→𝕆) are followed in order. The central question is \"why only 3 and 7?\"."
+     },
+     {
+      "text": "The other aim is to try looking at separate subjects, teams, consciousness and relationships, together through the one view called \"rotation\". Mathematical explanations continue along the way, but the knowledge itself is not the purpose; they are preparation for using this view. Once the preparation is done, the same subjects begin to look a little different."
+     }
+    ]
+   }
   },
   "reader/three-axes.html": {
    "title": "三つの軸で照らすとは",
+   "image": "assets/ogp/three-axes.png",
+   "alt": "三つの軸で照らすのクラス図。選ぶものは、互いに遠い三つの見方",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3800,7 +4455,7 @@
     },
     {
      "label": "今の答え",
-     "text": "「信頼とは」は、信頼を、信頼する側の心の構えとして書いています。人間関係のスキルの定義では、信頼するのは言葉を受け取る相手です。そのため、「信頼とは」は、受け取る人の側から四つの段に当たります。 当たり方は、段によって違います。はじめの段には、Love駆動開発の、生存と並ぶ信頼の信号の見方が当たります。受け取る人が読む段には、同じ「信頼しています」が人によって違うものを指す、という章が当たります。相手と場が判定する段には、仕組みの中の安心と、相手の人柄の判断に基づく信頼の区別が当たります。信頼が生まれる段には、一旦の定義と、定義に入れずに残した問いが当たります。 空いているのは、信頼に値する側です。相手から信頼に値すると判定されるには何が要るのかは、「信頼とは」にはまだ章がありません。この問いは、このページでなく「信頼とは」の側で育てます。"
+     "text": "「信頼とは」は、信頼を、信頼する側の心の構えとして書いています。人間関係のスキルの定義では、信頼するのは言葉を受け取る相手です。そのため、「信頼とは」は、受け取る人の側から四つの段に当たります。 当たり方は、段によって違います。はじめの段には、Love駆動開発の、生存と並ぶ信頼の信号の見方が当たります。受け取る人が読む段には、同じ「信頼しています」が人によって違うものを指す、という章が当たります。相手が判定する段には、仕組みの中の安心と、相手の人柄の判断に基づく信頼の区別が当たります。信頼が生まれる段には、一旦の定義と、定義に入れずに残した問いが当たります。 空いているのは、信頼に値する側です。相手から信頼に値すると判定されるには何が要るのかは、「信頼とは」にはまだ章がありません。この問いは、このページでなく「信頼とは」の側で育てます。"
     },
     {
      "text": "人と関わる力の研究を同じ四つの段で読んだページは「人と関わる力は、どう研究されてきたか」です。二枚を並べると、どの段が研究で埋まり、どの段が概念の側で埋まるかが見えます。"
@@ -3820,8 +4475,21 @@
     }
    ]
   },
+  "reader/uml-overview.html": {
+   "title": "UML全体図",
+   "overview": [
+    {
+     "text": "このサイトの概念とやり方のページを、UML のクラスと見て一枚の図に並べたページ。並べ方はボタンで選ぶ。平面と三次元を切り替えられ、選ぶと、置いた根拠の文と、つながる相手が出る。"
+    }
+   ],
+   "from": "description"
+  },
   "reader/uml.html": {
    "title": "UML とは",
+   "image": "assets/ogp/uml.png",
+   "alt": "UML のクラス図。描くものは、システムのモデル",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3830,6 +4498,19 @@
     {
      "label": "今の答え",
      "text": "Unified Modeling Language の略で、OMG（Object Management Group）が仕様を出している、システムをモデルとして描くための言語です。 仕様は、この言語を三つの部分で決めています。モデルの語とその組み合わせ方（抽象構文）・一つずつの語の意味（意味論）・人が読む記号と図の描き方（記法）です。目的は、ソフトウェアのシステムの分析・設計・実装や、業務の流れを描く道具を、設計する人と開発する人に渡すことです。"
+    }
+   ]
+  },
+  "reader/unconscious.html": {
+   "title": "無意識とは",
+   "overview": [
+    {
+     "label": "問い",
+     "text": "無意識とは、何を指す言葉なのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "精神分析は、心の働きのうち、意識に上らずに動いている側を、無意識と呼んできました。フロイトは、今たまたま上っていないものと、上がることを退けられたものの両方を入れています。ユングは、個人の記憶から来るものと、どの人にも共通するものに分けました。このページも、意識に上らずに動いている側、と一旦置きます。"
     }
    ]
   },
@@ -3897,7 +4578,7 @@
     },
     {
      "label": "今の答え",
-     "text": "壊れた所・し損じた所・異常な所から、ふだん見えない全体の形を知るやり方は、心理学・医学・論理学・工学に古くからあります。フロイトは、結晶は落とすと、前もって決まった割れ目の筋に沿って割れる、とたとえました。このページは、それらを、脆弱性を見つめて全体を知る手法の一つとしてまとめます。主体が、脆弱性を自分から切り分けて対象として見る、という形をとるので、自己にも、チーム・組織・システムにも使えます。弱いところを補って強くなるための手法ではなく、知るための手法です。"
+     "text": "壊れた所・し損じた所・異常な所から、ふだん見えない全体の形を知るやり方は、心理学と医学に古くからあります。工学で使われている例は、「脆弱性を見つめる問いと、使う先」にまとめました。フロイトは、結晶は落とすと、前もって決まった割れ目の筋に沿って割れる、とたとえました。このページは、それらを、脆弱性を見つめて全体を知る手法の一つとしてまとめます。主体が、脆弱性を自分から切り分けて対象として見る、という形をとるので、自己にも、チーム・組織・システムにも使えます。弱いところを補って強くなるための手法ではなく、知るための手法です。"
     }
    ]
   },
@@ -3987,7 +4668,7 @@
     },
     {
      "label": "今の答え",
-     "text": "人間関係のスキルに当たるものは、社会的知能・情動知能・関係のスキルなど、いくつもの名で呼ばれてきました。ソフトスキルは、それを含む、より広い名です。人間関係のスキルは、一般の語です。外の研究が社会的知能・情動知能・関係のスキル・集団の知能のような別々の名で測ってきたものをまとめて指すときは、このサイトでは人と関わる力と呼びます。二つは同じ所を指しますが、中身は全部は一致しません。このページは、人間関係のスキルを、言葉と情報が関係と感情の通り道を通って相手に届き、相手から適切で信頼に値すると受け取られるようにする力として一旦定義し（一旦の定義）、それが重要な理由を五つに分けて説明します。"
+     "text": "人間関係のスキルに当たるものは、社会的知能・情動知能・関係のスキルなど、いくつもの名で呼ばれてきました。ソフトスキルは、それを含む、より広い名です。人間関係のスキルは、一般の語です。外の研究が社会的知能・対人的知能・情動知能・関係のスキル・協働のような別々の名で測ってきたものをまとめて指すときは、このサイトでは人と関わる力と呼びます。二つは同じ所を指しますが、中身は全部は一致しません。このページは、人間関係のスキルを、一人ひとりが身につける、記号情報処理と感情処理の両方を扱いながら相手とやりとりする力として一旦定義します（一旦の定義）。 重要だと見るのは、コミュニケーションが、記号情報処理だけでできてはいないからです。並んで動く感情処理が、言葉や知識の伝わり方を変えます。言葉を整えるだけでは足りず、両方を扱う力が、一人ひとりに要ります。 たとえば、知識は、伝える人への信頼に乗って流れます（「知への信頼とは」）。また、同じ言葉や知識でも、受け取る人の自我の発達の段階によって受け入れ方が変わり、誤解につながるのかもしれません（「心の状態で言葉はどう誤解されるのか」）。 ほかにもあります。処理しきれない感情が行動に出て、周りの人が困ることは、その一つです（「心理的防衛機制とは」）。"
     }
    ]
   },
@@ -4000,7 +4681,25 @@
     },
     {
      "label": "今の答え",
-     "text": "プロジェクトデザインは、プロジェクトを構想し、設計し、実行するだけでなく、その進め方そのものも構想し、設計する営みです。プロジェクトマネジメントも、予測型や適応型のような進め方を場面に合わせて選び、仕立てる、と書いています。進め方を作り直していく点で、プロジェクトデザインの主張はそれと同じです。プロジェクトデザインは、プロジェクトがうまくいくために問題になることを、どれも扱う対象と見ます。心理学が示してきた見積もりの甘さや、外れたときの振る舞いのくせも視野に入れて、経営学・構想や設計を扱うデザインの研究・心理学の間に立ちます。このサイトは、この営みを Doing（やること）・Being（起きていること）・Falling（引かれてなってしまうこと）の三つの視点で見ています。"
+     "text": "プロジェクトデザインは、プロジェクトを構想し、設計し、実行するだけでなく、その進め方そのものも構想し、設計する営みです。PMI も、プロジェクトマネジメントの説明で、予測型や適応型のような進め方を場面に合わせて選び、仕立てる、と書いています。進め方を作り直していく点で、プロジェクトデザインの主張はそれと同じです。プロジェクトデザインは、プロジェクトがうまくいくために問題になることを、どれも扱う対象と見ます。心理学が示してきた見積もりの甘さや、外れたときの振る舞いのくせも視野に入れて、経営学・経営工学・デザイン学の間に立つ、と見ています。このサイトは、この営みを Doing（やること）・Being（起きていること）・Falling（引かれてなってしまうこと）の三つの視点で見ています。"
+    }
+   ]
+  },
+  "reader/what-to-use-when.html": {
+   "title": "こんなときは",
+   "overview": [
+    {
+     "label": "問い",
+     "text": "プロジェクトの途中で困ったとき、このサイトのどのページが道具になるのでしょうか。"
+    },
+    {
+     "text": "いまの困りごとに近い行を探して、行き先のページを開いてください。行き先は、やり方のページと、ものの見方のページです。行き先のページは、一つずつ、単独で読めます。"
+    },
+    {
+     "text": "二つ以上の行が当てはまるときは、近いものから開いてください。"
+    },
+    {
+     "text": "デザインの方法そのものを、作る、作り直すやり方を探していた方には、「プロジェクトデザインの方法のデザイン」があります。"
     }
    ]
   },
@@ -4026,7 +4725,7 @@
     },
     {
      "label": "今の答え",
-     "text": "目撃者は、もとはサンスクリットの sākṣin の訳語です。sākṣin は、文法家パーニニの規則では「じかに見る者」の名です。ウパニシャッドとサーンキヤでは、行為せずに見る自己の呼び名になりました。英語では 1837 年の訳に、もう「witness」と出ます。 ウィルバーの目撃者には、二つの動きがあります。一つは、「〜に気づいている、だから〜ではない」と、見えるものから自分を外していき、目撃者に休むことです。もう一つは、休んでいると、目撃者が見るものと別のものでなくなり、すべての中に消えることです。どちらの段も、ウィルバーは、今のふつうの気づきの中でもう起きていることとして書いています。"
+     "text": "目撃者は、もとはサンスクリットの sākṣin の訳語です。sākṣin は、文法家パーニニの規則では「じかに見る者」の名です。ウパニシャッドとサーンキヤでは、行為せずに見る自己の呼び名になりました。英語では 1837 年の訳に、もう「witness」と出ます。 ウィルバーの目撃者には、二つの動きがあります。一つは、「〜に気づいている、だから〜ではない」と、見えるものから自分を外していき、目撃者に休むことです。もう一つは、休んでいると、目撃者が見るものと別のものでなくなり、すべての中に消えることです。どちらの段も、ウィルバーは、今のふつうの気づきの中でもう起きていることとして書いています。 このサイトでは、pjdhiro が、見る側の私を目撃者と置いています。止観をしているのは目撃者の私で、共感しているのは目撃者以外の私だ、と分けて見ます。"
     }
    ]
   },

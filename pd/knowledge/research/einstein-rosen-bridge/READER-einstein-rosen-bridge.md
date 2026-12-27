@@ -115,4 +115,4 @@ Maldacena & Susskind（2013。[arXiv の本文](https://arxiv.org/abs/1306.0533)
 
 - 「[愛は、重力に似ていないか](gravity-love.html#gl-manager)」：4 章の「先が見えないのに、安定する」で、見るしかできない私が、頭頂の先の緒で、先の見えない何かにつながっている、という pjdhiro の像に、構造の似たものとして並べています。
 - 「[Love駆動開発：Love と呼びたいもの](ldd-love.html#ldd-love-scale)」：ずれを知らせる物差しの段で、観るものだけになったときに感じる他者との接続のようなものを、pjdhiro がワームホールにたとえた所に添えています。
-<!--UML:assoc Love駆動開発 | ずれを知らせる物差しの段で、pjdhiro のワームホールのたとえに添える-->
+<!--UML:assoc Love駆動開発 | pjdhiro が、他者との接続のようなものをワームホールにたとえた所に添える-->

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/decision-circle.html を直接編集しないでください。
+  正本:   knowledge/research/decision-circle/READER-decision-circle.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中＝noindex。もとは「意思決定とは」の巻末の章（#293・2026-12-25）
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  決めるときの違和感は、何を知らせているのか。人に見えているものを円の横軸に落ちた影、見えていないものを縦の成分とたとえ、決めると縦の成分が捨てられると置いてみる仮の案です。pjdhiro の見立てを、Claude が円と高校の数学でたとえました。
+  定義でも、確かめた法則でもありません。意思決定という語の意味と研究は decision-making.html にあります。pjdhiro 本人の言葉は「pjdhiro の答え／見方：」のカードで引用。円と式への当てはめと、外れる条件は Claude が書きました。文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-view">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="own-lib">
+    <meta name="pd-dita-type" content="pdInquiry">
+    <meta name="pd-dita-note" content="読む：pdInquiry：違和感は何を知らせているのかという問いに、円と二つの軸のたとえで仮の答えを置き、外れる条件と残る問いを並べる">
+    <meta name="robots" content="noindex">
+    <title>決めることを、円と二つの軸で見る（仮案１） | プロジェクトデザイン</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/decision-circle.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="決めるときの違和感は、何を知らせているのか。人に見えているものを円の横軸に落ちた影、見えていないものを縦の成分とたとえ、決めると縦の成分が捨てられると置いてみる仮の案です。pjdhiro の見立てを、Claude が円と高校の数学でたとえました。">
+    <meta property="og:title" content="決めることを、円と二つの軸で見る（仮案１）">
+    <meta property="og:description" content="決めるときの違和感は、何を知らせているのか。人に見えているものを円の横軸に落ちた影、見えていないものを縦の成分とたとえ、決めると縦の成分が捨てられると置いてみる仮の案です。pjdhiro の見立てを、Claude が円と高校の数学でたとえました。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/decision-circle.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="決めることを、円と二つの軸で見る（仮案１）">
+    <meta name="twitter:description" content="決めるときの違和感は、何を知らせているのか。人に見えているものを円の横軸に落ちた影、見えていないものを縦の成分とたとえ、決めると縦の成分が捨てられると置いてみる仮の案です。pjdhiro の見立てを、Claude が円と高校の数学でたとえました。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-25">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "プロジェクトデザイン", "item": "https://uminomae.github.io/project-design-theory/"},
+            {"@type": "ListItem", "position": 2, "name": "意思決定とは", "item": "https://uminomae.github.io/project-design-theory/reader/decision-making.html"},
+            {"@type": "ListItem", "position": 3, "name": "決めることを、円と二つの軸で見る（仮案１）", "item": "https://uminomae.github.io/project-design-theory/reader/decision-circle.html"}
+          ]
+        },
+        {
+          "@type": "Article",
+          "headline": "決めることを、円と二つの軸で見る（仮案１）",
+          "description": "決めるときの違和感は、何を知らせているのか。人に見えているものを円の横軸に落ちた影、見えていないものを縦の成分とたとえ、決めると縦の成分が捨てられると置いてみる仮の案です。pjdhiro の見立てを、Claude が円と高校の数学でたとえました。",
+          "keywords": "意思決定, 違和感, 複素数平面, 単位円, 抱持, Love駆動開発, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/decision-circle.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/decision-circle.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-25",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Draft",
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「決めることを、円と二つの軸で見る（仮案１）」のページです（工事中）。決めるときの違和感は、何を知らせているのか。人に見えているものを円の横軸に落ちた影、見えていないものを縦の成分とたとえ、決めると縦の成分が捨てられると置いてみる仮の案です。pjdhiro の見立てを、Claude が円と高校の数学でたとえました。認識されている側を単位円の cos θ、隠れた成分を sin θ と置きます。漸化式 z → z² + c の c を Love と呼びたいものの力と仮に置く章もあります。意思決定の定義は「意思決定とは」にあり、このページは一つの見方を仮に置いたものです。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <!-- 頭の注意書き：四行の決まりは docs/rules/writing.md §6-8（2026-12-04） -->
+                <b>この記事は AI（<!--MODEL-->）が調査し、執筆しています。</b>最終更新：<!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                <!--STATUS--><br>
+                <!--SOURCE--><br>
+                注記：仮の案のページです。意思決定の定義ではありません。
+            </div>
+            <header class="reader-hero">
+                <h1>決めることを、円と二つの軸で見る（仮案１）</h1>
+                <p class="reader-subtitle">違和感を、捨てることになる量の知らせと置いてみる</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="decision-making.html">意思決定とは</a> ・
+                <a href="holding.html">抱持とは</a> ・
+                <a href="julia-potential.html">起業家の漸化式と、ジュリア集合</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

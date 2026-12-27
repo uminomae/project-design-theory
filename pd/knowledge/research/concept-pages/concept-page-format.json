@@ -1,6 +1,6 @@
 {
   "title": "概念ページの様式",
-  "version": "2026-12-17",
+  "version": "2026-12-26",
   "about": "概念ページ（概念・言葉を定義する独立ページ）の部品の正本。部品ごとに、並ぶ順（order）・必ず置くか（required：must は必ず、when は要るときだけ）・何のためか（purpose）・機械で拾う手がかり（detect）を持つ。文の決まり（並べ方・該当無しの書き方・図の印・作る手順と穴を埋める手順）は docs/rules/concept-pages.md。ページごとの部品の有無は concept-pages.json、図の頼む文と状態は concept-figures.json。どの部品も、正本 md の見出しの直後に <!--CP:部品の id--> を置けば、detect より先にその印で拾う（印は組み立てで消え、公開の html に出ない）。detect は印の無い今のページを拾う目安で、label は reader-lead__label の文字、summary は畳みの題の頭、heading は ## と ### の見出し、marker は今ある印。#248・2026-12-07。",
   "required_meaning": {
     "must": "必ず置く（標準）。部品には四つの状態がある：中身・🚧 工事中（印のすぐ下に「🚧 工事中です。」）・保留（最初の文で保留を言い、材料を置く）・該当無し（章を外さず、印のすぐ下に「該当無し。（わけ）」）。required_by_kind があれば、ページのナレッジタイプで上書きする（設計書 DESIGN-page-kinds.md §8.5）",
@@ -9,7 +9,7 @@
   "minimum": ["gist", "question", "answer", "definition", "stage-reception", "open-questions", "sources"],
   "sections": [
     {"id": "opening", "ja": "冒頭（概要）"},
-    {"id": "body", "ja": "本論（渦の前の段階から渦へ）"},
+    {"id": "body", "ja": "本論（一旦の定義から、分けて細部へ）"},
     {"id": "figure", "ja": "図（本文の中に散らす）"},
     {"id": "end", "ja": "巻末"}
   ],
@@ -63,7 +63,14 @@
       "example": ["me-unnoticed", "thinking"]
     },
     {
-      "id": "sayings", "order": 8, "section": "body", "ja": "これまでどう言われてきたか", "required": "must",
+      "id": "definition", "order": 8, "section": "body", "ja": "一旦どう定義するか", "required": "must",
+      "purpose": "このページが置く仮の定義（最終の結論でなく、足場として）",
+      "rule": ["stance.md 2-4（一旦の定義 → まとめ → 出典の畳み）"],
+      "detect": {"label": ["一旦の定義"], "heading": ["一旦どう定義"]},
+      "example": ["design", "kousou", "plan"]
+    },
+    {
+      "id": "sayings", "order": 9, "section": "body", "ja": "これまでどう言われてきたか", "required": "must",
       "required_by_kind": {"own-lib": "when"}, "when": "自作ライブラリ（own-lib）のページでは、研究や辞書での言われ方があるときだけ",
       "purpose": "群盲象を評すように、言われ方を並べる。原文と出典は畳みに",
       "rule": ["stance.md 1-1", "stance.md 2-4（概念の定義の本文）", "DESIGN-page-kinds.md §8.5（標準・外部は必ず、自作は要るときだけ・2026-12-17）"],
@@ -71,45 +78,38 @@
       "example": ["design", "kousou"]
     },
     {
-      "id": "origin", "order": 9, "section": "body", "ja": "語はどこから来たか", "required": "must",
+      "id": "origin", "order": 10, "section": "body", "ja": "語はどこから来たか", "required": "must",
       "purpose": "語の元の意味と、移り変わり（語の来歴）",
       "detect": {"heading": ["どこから来た", "語の由来", "来歴", "もとは何を指", "誰が作った"], "summary": ["^語の由来"]},
       "example": ["design", "psychological-safety", "anshin"]
     },
     {
-      "id": "why-cut-out", "order": 10, "section": "body", "ja": "なぜ、この語が切り出されたのか", "required": "must",
+      "id": "why-cut-out", "order": 11, "section": "body", "ja": "なぜ、この語が切り出されたのか", "required": "must",
       "purpose": "渦の前の段階の一つめ。何が抜けていたので、この語が要ったのか（切り出された文脈）を書く",
       "rule": ["stance.md 1-3（独立ページでは渦の前の段階も書く・2026-12-06）"],
       "detect": {"heading": ["切り出され", "何が抜けていた", "なぜ.*要った", "名づけ"]},
       "example": ["psychological-well-being", "soft-skills", "negative-capability"]
     },
     {
-      "id": "research", "order": 11, "section": "body", "ja": "研究は、その語をどう扱ってきたか", "required": "when",
+      "id": "research", "order": 12, "section": "body", "ja": "研究は、その語をどう扱ってきたか", "required": "when",
       "when": "研究の語であるとき",
       "purpose": "研究の定義・測り方・論争",
       "detect": {"heading": ["研究は", "研究で", "心理学は", "何で測", "測る"]},
       "example": ["design", "soft-skills"]
     },
     {
-      "id": "neighbors", "order": 12, "section": "body", "ja": "隣の語と、どこが違うか", "required": "when",
+      "id": "neighbors", "order": 13, "section": "body", "ja": "隣の語と、どこが違うか", "required": "when",
       "when": "混ざりやすい語があるとき",
       "purpose": "混ざりやすい語と、どこが同じでどこが違うか。誤解の源の多くは隣の語との混ざり",
       "detect": {"heading": ["との違い", "と、どこが違", "どの言葉が", "ほかの人は.*呼ぶ", "取り違え", "と、信頼", "と信頼"]},
       "example": ["empathy", "anshin", "metacognition"]
     },
     {
-      "id": "shadow-details", "order": 13, "section": "body", "ja": "陰に隠れる細かな事柄", "required": "must",
+      "id": "shadow-details", "order": 14, "section": "body", "ja": "陰に隠れる細かな事柄", "required": "must",
       "purpose": "渦の前の段階の二つめ。人が掴みやすい大きさの語の下にある、細かな区別や事例を、分けて見る・群に分ける。下位の分け方だけでなく、取り違えやすい似たもの・言っていないこと・細かな性質も入る（UML の印では genset・distinct・constraint・attr。2026-12-17）",
       "rule": ["stance.md 1-3（独立ページでは渦の前の段階も書く・2026-12-06）"],
       "detect": {"heading": ["陰に隠れ", "分けて見る", "群に分け", "つの要素", "つの面", "種類と水準"]},
       "example": ["empathy", "thinking", "psychological-well-being"]
-    },
-    {
-      "id": "definition", "order": 14, "section": "body", "ja": "一旦どう定義するか", "required": "must",
-      "purpose": "このページが置く仮の定義（最終の結論でなく、足場として）",
-      "rule": ["stance.md 2-4（一旦の定義 → まとめ → 出典の畳み）"],
-      "detect": {"label": ["一旦の定義"], "heading": ["一旦どう定義"]},
-      "example": ["design", "kousou", "plan"]
     },
     {
       "id": "facets", "order": 15, "section": "body", "ja": "照らし合わせると、何に見えるか", "required": "when",

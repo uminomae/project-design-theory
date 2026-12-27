@@ -1,6 +1,6 @@
 # 感情処理とは
 
-<!--組み立ての決まり：記号情報処理とはと感情処理とは（symbolic-processing・emotional-processing）は対の概念ページで、構造を似たものにそろえる。どちらも入力から出力までの総論のガイドで、ファサードの関数のような位置付け：各段から各論の概念ページ（モジュール）を呼び出し、各論はここに書かない。一事例のページ（心の現状分析手法）は、分析する段での実装例として案内する。片方の章立てを変えたら、もう片方も見る（stance.md 1-4・decisions.md の両ページの行。2026-12-12。2026-12-20 に、対を情報処理とはから記号情報処理とはへ組み替えた。二つを包む広い意味の情報処理は情報処理とはが受け持つ） 2026-12-23 に、一般の概念の説明と、pjdhiro の事例（emotional-processing-mine）を分けた。定義の章はpjdhiro の「変換の流れ」を芯に、研究の記述と合わせた一般の定義を持ち、pjdhiro の定義・流れの表（#ep-flow-table）・六つの要素の段は、章「このサイトの中で」が持つ。章題とアンカーは変えていない-->
+<!--組み立ての決まり：記号情報処理とはと感情処理とは（symbolic-processing・emotional-processing）は対の概念ページで、構造を似たものにそろえる。どちらも入力から出力までの総論のガイドで、ファサードの関数のような位置付け：各段から各論の概念ページ（モジュール）を呼び出し、各論はここに書かない。一事例のページ（心の現状分析手法）は、分析する段での実装例として案内する。片方の章立てを変えたら、もう片方も見る（stance.md 1-4・decisions.md の両ページの行。2026-12-12。2026-12-20 に、対を情報処理とはから記号情報処理とはへ組み替えた。二つを包む広い意味の情報処理は情報処理とはが受け持つ） 2026-12-23 に、一般の概念の説明と、六つの段のページ（emotional-processing-mine）を分けた。2026-12-26 に、向こうを、六つの段に沿ったやり方の目次に改めた。段ごとの解説と、食事と排泄のたとえ（#ep-metaphor）は、このページが持つ。二つのページは組で吟味し、論として成立するようにする。心の現状分析手法（私の場合）は、その論に基づく現場の一事例。定義の章はpjdhiro の「変換の流れ」を芯に、研究の記述と合わせた一般の定義を持ち、pjdhiro の定義・流れの表（#ep-flow-table）・六つの要素の段は、章「このサイトの中で」が持つ。章題とアンカーは変えていない-->
 
 <div class="reader-lead glow-card" id="ep-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いに Claude が研究を調べて答え、感情処理という概念を解説し、このサイトでの使い方を分けて紹介しています。</p>
@@ -9,11 +9,11 @@
 <p>骨格：入力から出力までの一旦の定義を先に置き、研究での使われ方と語の来歴、似た語との違い、層に積まれた処理へ進み、そのあとで、このサイトでの使い方を見ます。</p>
 </div>
 
-pjdhiro が湧いた感情を実際にどう受け止めているかは、事例のページに分けています。
+湧いた感情を受け止めて渡すまでの構造と、人のする行動がそのどこに当たるかは、もう一つのページで見ます。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="emotional-processing-mine.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理のプロセス（私の場合）</span><span class="reader-linkcard__sub">湧いたものを受け止めて、消化し、渡すまでの、一つの事例（🚧 工事中）。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing-mine.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理のプロセス</span><span class="reader-linkcard__sub">湧いた感情を受け止めて渡すまでを、構造の順序で見る（🚧 工事中）。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing-mine.html</span></span>
 </a>
 </div>
 
@@ -38,13 +38,14 @@ pjdhiro が湧いた感情を実際にどう受け止めているかは、事例
 </div>
 
 <!--UML:class 感情処理-->
+<!--UML:sides 一旦の定義 | このサイトでの使い方-->
 <!--UML:attr 入力 | 出来事に触れる-->
 <!--UML:attr 処理 | 評価・体験・気づき・名づけ-->
 <!--UML:attr 出力 | 感情を表す-->
 <!--UML:attr 処理しきれないもの | 考えや行動の乱れとして残る-->
 <!--FIGURE:emotional-processing-definition-->
 
-<details><summary>要点 — 定義・このページの視点・効く条件</summary>
+<details><summary>要点 — 定義・望まれる感情処理・このサイトでの使い方・効く条件</summary>
 
 <div class="tablefit cols-2">
 
@@ -87,7 +88,7 @@ pjdhiro が湧いた感情を実際にどう受け止めているかは、事例
 
 ### 入力から出力までに起きること
 
-ベイカーたちのモデルは、感情処理を、入力から出力までの流れとして書いています（マルティーノたち 2019 の紹介による）。
+ベイカーたちのモデルは、感情処理を、入力から出力までの流れとして書いています（マルティーノたち 2019 の紹介による）。このモデルは、うまく進む形を描き、妨げられた形を「残ったとき」に置いています。
 
 <div class="tablefit cols-2" id="ep-general-flow">
 
@@ -112,7 +113,7 @@ pjdhiro が湧いた感情を実際にどう受け止めているかは、事例
 
 <details class="ps-sub" id="ep-research" open data-peek-title="研究で使われてきた感情処理（感情処理とは）"><summary>研究で使われてきた感情処理</summary>
 
-**乱れが収まっていく過程として**<br>ラックマンは 1980 年に、感情処理を、感情の乱れが吸収され、ほかの体験や行動が妨げられずに進められる所まで減っていく過程、と定義しました（マルティーノたち 2019 の引用による）。人は、出会う嫌な出来事のほとんどを、うまく処理している、ともラックマンは述べています。
+**乱れが収まっていく過程として**<br>ラックマンは 1980 年に、感情処理を、感情の乱れが吸収され、ほかの体験や行動が妨げられずに進められる所まで減っていく過程、と定義しました（マルティーノたち 2019 の引用による）。
 
 **恐怖の記憶が変わる過程として**<br>不安や恐怖の治療の研究では、フォアとコザックが 1986 年に、ラックマンの定義を、感情の反応が鎮まっていく過程として紹介しました。そのうえで、恐怖の記憶の構造に新しい情報が取り込まれて変わることとして、捉え直しています（フォアとコザック 1986、p.22）。
 
@@ -145,7 +146,7 @@ pjdhiro が湧いた感情を実際にどう受け止めているかは、事例
 
 <details class="ps-sub" id="ep-site" open><summary>このサイトでいう感情処理</summary>
 
-このサイトでいう感情処理は、pjdhiro が 2025 年の初めに、自分のブログで使い始めた言い方です。感情を受け取ってから外へ出すまでを、一つの流れとして指します。食事と排泄にたとえた説明と、感情を粒に見立てた「感情子」の話は、事例のページの「[たとえると、食事と排泄のよう](emotional-processing-mine.html#epm-metaphor)」にあります。
+このサイトでいう感情処理は、pjdhiro が 2025 年の初めに、自分のブログで使い始めた言い方です。感情を受け取ってから外へ出すまでを、一つの流れとして指します。食事と排泄にたとえた説明と、感情を粒に見立てた「感情子」の話は、下の「[たとえると、食事と排泄のよう](#ep-metaphor)」にあります。
 
 </details>
 
@@ -222,7 +223,7 @@ pjdhiro が湧いた感情を実際にどう受け止めているかは、事例
 
 <details><summary>出典</summary>
 
-出典：ITU-T Recommendation X.200 (07/1994) | ISO/IEC 7498-1:1994. *Information technology – Open Systems Interconnection – Basic Reference Model: The basic model*（[ITU-T の公開の頁](https://www.itu.int/rec/T-REC-X.200-199407-I/en)から取った PDF で本文照合済。七つの層は 6.1.2〔p.28〕、下の層がサービスを渡すことは 6.1.4・6.1.5〔p.28〕、層の中の変更がほかの層に響かないようにする原則は 6.2.1 の j）〔p.30〕、層の境をすぐ上とすぐ下とのあいだにだけ置く原則は 6.2.1 の k）〔p.30〕、アプリケーション層がただ一つの入口であることは 7.1.2.1〔p.32〕、トランスポート層が届け方の細部を引き受けることは 7.4.2.1〔p.37〕、端から端までの誤りの検出と回復は 7.4.4.1.1 の e)・f)〔p.39〕、データリンク層が物理層の誤りを見つけ、場合によっては直すことは 7.6.2.2〔p.46〕、直せない誤りを上の層に知らせることは 7.6.3.7〔p.47〕、物理層の目的は 7.7.2〔p.49〕）。Russell, J. A. ([2003](https://doi.org/10.1037/0033-295x.110.1.145)) Core affect and the psychological construction of emotion. *Psychological Review* 110(1), 145–172（[著者の大学の頁にあった版の Wayback の記録](https://web.archive.org/web/20060908060247/http://www2.bc.edu/~russeljm/publications/psyc-rev2003.pdf)で本文照合済。原因への「direct access」を持たないことは p.145、中核感情の定義は p.147 の表 1、情動のメタ経験の定義は同じ頁の表 2、メタ経験が内側をのぞいて名づけることではなく、自分の状態の分類であることは p.150、言葉の違いが、感情を分ける心の分類の文化による違いを示唆する（証明はしない）ことは p.164）。Seth, A. K. ([2013](https://doi.org/10.1016/j.tics.2013.09.007)) Interoceptive inference, emotion, and the embodied self. *Trends in Cognitive Sciences* 17(11), 565–573（[サセックス大学の機関リポジトリの版](https://sussex.figshare.com/articles/journal_contribution/23407619)〔CC BY 4.0〕で本文照合済。感情の中身が身体の変化の原因の推論で決まる、は p.567、支える証拠が間接であることは p.569）。Seth, A. K., & Friston, K. J. ([2016](https://doi.org/10.1098/rstb.2016.0007)) Active interoceptive inference and the emotional brain. *Philosophical Transactions of the Royal Society B* 371(1708), 20160007（[PMC の出版社の版](https://pmc.ncbi.nlm.nih.gov/articles/PMC5062097/)〔CC BY〕で本文照合済。見込みを「not as consciously held mental states, but as neuronally encoded probability distributions」と書くのは序）。Barrett, L. F., & Simmons, W. K. ([2015](https://doi.org/10.1038/nrn3950)) Interoceptive predictions in the brain. *Nature Reviews Neuroscience* 16(7), 419–429（[PMC の著者稿](https://pmc.ncbi.nlm.nih.gov/articles/PMC4731102/)で本文照合済。「interoceptive experience may largely reflect limbic predictions about the expected state of the body that are constrained by ascending visceral sensations」は要旨）。Diehl, M., Chui, H., Hay, E. L., Lumley, M. A., Grühn, D., & Labouvie-Vief, G. ([2014](https://doi.org/10.1037/a0033619)) Change in coping and defense mechanisms across adulthood: Longitudinal findings in a European-American sample. *Developmental Psychology* 50(2), 634–648（[PMC の著者稿](https://pmc.ncbi.nlm.nih.gov/articles/PMC3936469/)で本文照合済。知性化の増加を、感情を言葉と抽象へ退いて扱おうとする、より成熟した防衛の増加と読む所は「Discussion」）。防衛の種類と水準は「[防衛機制とは](defense-mechanisms.html)」にあります。
+出典：ITU-T Recommendation X.200 (07/1994) | ISO/IEC 7498-1:1994. *Information technology – Open Systems Interconnection – Basic Reference Model: The basic model*（[ITU-T の公開の頁](https://www.itu.int/rec/T-REC-X.200-199407-I/en)から取った PDF で本文照合済。七つの層は 6.1.2〔p.28〕、下の層がサービスを渡すことは 6.1.4・6.1.5〔p.28〕、層の中の変更がほかの層に響かないようにする原則は 6.2.1 の j）〔p.30〕、層の境をすぐ上とすぐ下とのあいだにだけ置く原則は 6.2.1 の k）〔p.30〕、アプリケーション層がただ一つの入口であることは 7.1.2.1〔p.32〕、トランスポート層が届け方の細部を引き受けることは 7.4.2.1〔p.37〕、端から端までの誤りの検出と回復は 7.4.4.1.1 の e)・f)〔p.39〕、データリンク層が物理層の誤りを見つけ、場合によっては直すことは 7.6.2.2〔p.46〕、直せない誤りを上の層に知らせることは 7.6.3.7〔p.47〕、物理層の目的は 7.7.2〔p.49〕）。Russell, J. A. ([2003](https://doi.org/10.1037/0033-295x.110.1.145)) Core affect and the psychological construction of emotion. *Psychological Review* 110(1), 145–172（[著者の大学の頁にあった版の Wayback の記録](https://web.archive.org/web/20060908060247/http://www2.bc.edu/~russeljm/publications/psyc-rev2003.pdf)で本文照合済。原因への「direct access」を持たないことは p.145、中核感情の定義は p.147 の表 1、情動のメタ経験の定義は同じ頁の表 2、メタ経験が内側をのぞいて名づけることではなく、自分の状態の分類であることは p.150）。Seth, A. K. ([2013](https://doi.org/10.1016/j.tics.2013.09.007)) Interoceptive inference, emotion, and the embodied self. *Trends in Cognitive Sciences* 17(11), 565–573（[サセックス大学の機関リポジトリの版](https://sussex.figshare.com/articles/journal_contribution/23407619)〔CC BY 4.0〕で本文照合済。感情の中身が身体の変化の原因の推論で決まる、は p.567、支える証拠が間接であることは p.569）。Seth, A. K., & Friston, K. J. ([2016](https://doi.org/10.1098/rstb.2016.0007)) Active interoceptive inference and the emotional brain. *Philosophical Transactions of the Royal Society B* 371(1708), 20160007（[PMC の出版社の版](https://pmc.ncbi.nlm.nih.gov/articles/PMC5062097/)〔CC BY〕で本文照合済。見込みを「not as consciously held mental states, but as neuronally encoded probability distributions」と書くのは序）。Barrett, L. F., & Simmons, W. K. ([2015](https://doi.org/10.1038/nrn3950)) Interoceptive predictions in the brain. *Nature Reviews Neuroscience* 16(7), 419–429（[PMC の著者稿](https://pmc.ncbi.nlm.nih.gov/articles/PMC4731102/)で本文照合済。「interoceptive experience may largely reflect limbic predictions about the expected state of the body that are constrained by ascending visceral sensations」は要旨）。Diehl, M., Chui, H., Hay, E. L., Lumley, M. A., Grühn, D., & Labouvie-Vief, G. ([2014](https://doi.org/10.1037/a0033619)) Change in coping and defense mechanisms across adulthood: Longitudinal findings in a European-American sample. *Developmental Psychology* 50(2), 634–648（[PMC の著者稿](https://pmc.ncbi.nlm.nih.gov/articles/PMC3936469/)で本文照合済。知性化の増加を、感情を言葉と抽象へ退いて扱おうとする、より成熟した防衛の増加と読む所は「Discussion」）。防衛の種類と水準は「[防衛機制とは](defense-mechanisms.html)」にあります。
 
 </details>
 
@@ -240,40 +241,45 @@ pjdhiro が湧いた感情を実際にどう受け止めているかは、事例
 <!--CP:in-this-site-->
 <!--OPEN-->
 
-<a id="ep-site-definition"></a>ここからは、このサイトでの使い方です。流れと六つの要素は、pjdhiro の整理です。
+<a id="ep-site-definition"></a>ここからは、このサイトでの使い方です。流れとその要素は、pjdhiro の整理です。
 
 <strong>pjdhiro の見方：</strong>感情処理とは、感情を受け止め、整理や消化する、繰り返しのプロセスです。
 
 受け取ってから出すまでを一つの流れと見る所は、上で置いた一般の定義と同じです。違いは、入力に、人から移ってくる感情（情動伝染）を置くことと、出力に、解釈と慈悲を置くことです。
 
-<a id="ep-flow-table"></a>pjdhiro は、感情処理の流れを、入力・処理・出力の三つに分けています。瞑想は、入力の前に置く準備です。
+<a id="ep-flow-table"></a>pjdhiro は、感情処理の流れを、入力・処理・出力の三つに分けています。枠の中には、起きることをまとめたくくりがあります。
 
 <div class="tablefit">
 
-| 流れ | 要素 | pjdhiro が添えた言葉 | 詳しく見る先 |
+| 枠 | くくり | 要素 | 詳しく見る先 |
 |---|---|---|---|
-| 入力の前 | 瞑想 | 感情処理を始めるための準備。心をそろえ直し、内側を静かに見つめる | [止観とは](shikan.html) |
-| 入力 | 情動伝染 | 外の環境や人との関わりから、感情の刺激を受け取る。内では、自分の体の反応や違和感を手がかりに、感情や思考を意識のうちで捉える | [情動伝染とは](emotional-contagion.html)・[共感とは](empathy.html#気持ちがうつる情動伝染) |
-| 処理 | 感情メタ認知・心理的境界・価値・受容 | メタ認知を使って、感情を観て、自分の反応を外から見る。心理的境界を意識して、人の感情と自分の感情を分ける | [メタ認知とは](metacognition.html)・[自他境界とは](self-other-boundary.html)・[価値とは](value.html)・[受容とは](acceptance.html) |
-| 出力 | 解釈・慈悲 | 処理した後の感情を出す。処理しきれないものは、溜まったり、漏れたり（投影・行動化など）する | [解釈とは](interpretation.html)・[慈悲とは](compassion.html)・[心理的防衛機制とは](defense-mechanisms.html) |
+| 入力 | 整える・気づく | 心をそろえ直し、自分の体の反応や違和感を手がかりに、感情や思考を意識のうちで捉える | [止観とは](shikan.html)・[信号とは](signal.html) |
+| 入力 | 相手から受け取る | 情動伝染。外の環境や人との関わりから、感情の刺激を受け取る | [情動伝染とは](emotional-contagion.html)・[共感とは](empathy.html#気持ちがうつる情動伝染) |
+| 処理 | 分けて、知る（分離） | 感情メタ認知・心理的境界。感情を観て、自分の反応を外から見る。人の感情と自分の感情を分ける | [メタ認知とは](metacognition.html)・[自他境界とは](self-other-boundary.html) |
+| 処理 | 受け容れて、抱える（包摂） | 受容。感情を否定せず、それが在ることを受け入れる | [受容とは](acceptance.html)・[抱持とは](holding.html) |
+| 処理 | 消化する | 価値。込み入った心の動きから、価値を感じ取る | [価値とは](value.html)・[赦しと救いとは](forgiveness-salvation.html) |
+| 出力 | 渡す | 解釈・慈悲。処理した後の感情を出す | [解釈とは](interpretation.html)・[慈悲とは](compassion.html) |
+| 出力 | 溜まる、漏れる | 処理しきれないものが、溜まったり、漏れたり（投影・行動化など）する | [心理的防衛機制とは](defense-mechanisms.html) |
 
 </div>
 
-段ごとに、受けるもの・すること・渡すものを、短く書きます。詳しい話は、段ごとの「詳しく見る先」にあります。
+表は、起きることの構造です。何をしてそこを通るかは、人によって違います。止観は行動の一つで、止めて整え、湧くものに気づき、観て「ソレ」と指さして分ける、と三つのくくりを通ります。構造の順序と行動の当たり方は、「[感情処理のプロセス](emotional-processing-mine.html#epm-actions)」で見ます。
 
-<details class="ps-sub" id="瞑想" open><summary>瞑想：整える、そろえ直す、在る</summary>
+ここからは、要素ごとに、受けるものと、起きることと、渡すものを、短く書きます。詳しい話は「詳しく見る先」にあります。
 
-瞑想は、入力の前に置く、感情処理を始めるための準備の作業だ、と pjdhiro は見ています。散らばった意識を整え、心を 0 にそろえて、自分の感情に気づく土台を作ります。次の段に渡すのは、わずかな感情の変化にも気づける、静かな状態です。
+<details class="ps-sub" id="瞑想" open><summary>止観：整える、気づく、在る</summary>
 
-瞑想を止観として説明したページは「[止観とは](shikan.html)」です。
+止観は、心を静め、湧いたものをありのままに観ることです。瞑想は、その一つに入ります。散らばった意識を整え、心を 0 にそろえると、わずかな感情の変化にも気づける、静かな状態になります。大事なのは、正しい形にこだわることよりも、「感じる」とは何かに気づくことだ、と pjdhiro は見ています。<!--出どころ:発言 2025-01-12-->
 
-<!--UML:part 止観 | 瞑想の段-->
+止観は、このあとの感情メタ認知にも続きます。湧いたものを観て、心で「ソレ」と指さすことが、分けることに当たります。詳しくは「[止観とは](shikan.html)」にあります。
+
+<!--UML:assoc 止観 | 整えて気づく行動-->
 
 </details>
 
 <details class="ps-sub" id="情動伝染" open><summary>情動伝染：つながる、取り入れる、分け合う</summary>
 
-情動伝染は、ある人の感情が、自然に、多くは意識の外で、別の人に移ることです。pjdhiro は、これをコミュニケーションの最初の入り口と見ています。受けるのは、外の環境や人からの感情の刺激です。次の段に渡すのは、自分の中に湧いた感情や、体の反応です。pjdhiro がこの語にたどり着いた体験は、事例のページの「[人の感情が移ってきたときに働く](emotional-processing-mine.html#epm-when)」にあります。
+情動伝染は、ある人の感情が、自然に、多くは意識の外で、別の人に移ることです。pjdhiro は、これをコミュニケーションの最初の入り口と見ています。受けるのは、外の環境や人からの感情の刺激です。次の段に渡すのは、自分の中に湧いた感情や、体の反応です。pjdhiro がこの語にたどり着いた体験は、「[心の現状分析手法（私の場合）](psyche-asis.html#pa-contagion)」にあります。
 
 <strong>pjdhiro の見方：</strong>重要なのは、「情動伝染」という言葉の厳密な定義そのものではありません。まずは、感情のやり取りが実際に起きていることに気づくことが大切です。
 
@@ -301,7 +307,7 @@ pjdhiro が湧いた感情を実際にどう受け止めているかは、事例
 
 <details class="ps-sub" id="心理的境界" open><summary>心理的境界：自分と人を分ける</summary>
 
-心理的境界は、自分の感情と人の感情を区別する力です。人の感情とのあいだに、ほどよい距離を保つことで、状況を見て分けることができる、と pjdhiro は見ています。
+心理的境界は、自分の感情と人の感情を区別する力です。人の感情とのあいだに、ほどよい距離を保つことで、状況を見て分けることができる、と pjdhiro は見ています。見分けたように思えるのは主観で、勘違いもあるかもしれない、とも見ています。<!--出どころ:発言 2026-12-23-->
 
 <div id="ep-bowen" data-peek-title="感情処理とは：心理的境界の段から">
 
@@ -327,9 +333,9 @@ pjdhiro が湧いた感情を実際にどう受け止めているかは、事例
 
 <details class="ps-sub" id="受容" open><summary>受容：許す、在る、分け合う</summary>
 
-受容は、感情を否定せず、その感情があることを受け入れることです。諦念や忍耐に似た面もあるが、感情と共にいることで心が穏やかになり、信頼や自信を築く土台にもなる、と pjdhiro は見ています。
+この段では、感情を否定せず、その感情があることを受け入れます。それが、起きた現実を感情でも受け容れることへの道になります。受容には、諦念や忍耐に似た面もあるが、感情と共にいることで心が穏やかになり、信頼や自信を築く土台にもなる、と pjdhiro は見ています。
 
-この段の語の中身は「[受容とは](acceptance.html)」にあります。
+この段の語の中身は「[受容とは](acceptance.html)」にあります。自分を受け容れることは「[自己受容とは](self-acceptance.html)」に、死の受容や諦めなど、受容と呼ばれるものを深さで見分ける読み方は「[受容と呼ばれるものを、深さで読み替える](acceptance-names.html)」にあります。
 
 <!--UML:part 受容 | 処理の段-->
 
@@ -337,7 +343,7 @@ pjdhiro が湧いた感情を実際にどう受け止めているかは、事例
 
 <details class="ps-sub" id="処理しきれないもの" open><summary>出力と、処理しきれないもの</summary>
 
-処理した感情は、外へ出ていきます。pjdhiro は、その出力を、解釈と慈悲の二つの語で書いています。二つの語の中身は「[解釈とは](interpretation.html)」と「[慈悲とは](compassion.html)」に置きますが、どちらも 🚧 工事中です。
+処理した感情は、外へ出ていきます。pjdhiro は、その出力を、解釈と慈悲の二つの語で書いています。二つの語の中身は「[解釈とは](interpretation.html)」（🚧 工事中）と「[慈悲とは](compassion.html)」にあります。
 
 <!--UML:part 解釈 | 出力の段-->
 <!--UML:part 慈悲 | 出力の段-->
@@ -345,6 +351,20 @@ pjdhiro が湧いた感情を実際にどう受け止めているかは、事例
 処理しきれないものは、溜まったり、投影や行動化のような形で漏れたりします。
 
 投影や行動化は、心理学で防衛（不安や苦痛から心を守る動き）と呼ばれてきたものの名前です。防衛の種類と、それが周りの人にどう現れるかは「[心理的防衛機制とは](defense-mechanisms.html)」に、何が脅威に見えるかが自我の発達段階ごとにどう違うと書かれてきたかは「[自我の発達段階とは](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる)」にあります。
+
+</details>
+
+<details class="ps-sub" id="ep-metaphor" open><summary>たとえると、食事と排泄のよう</summary>
+
+pjdhiro は、感情の流れや構造を、分子や電子のように、架空の粒の「感情子」として捉えています。心理学の概念や用語を使いながら、禅の価値観を通じて、内と外の調和と成長を目指す取り組みとして、この見方を使っています。<!--出どころ:発言 2025-01-14-->
+
+<strong>pjdhiro のたとえ：</strong>この流れは、生命活動における食事と排泄のように、感情を取り込み、内的に処理し、不必要なものを排出して新たなエネルギーに変える循環として例えることができます。また、計算機に例えることもできます。私自身を関数とし、環境や対象を引数として取り込むことで、内外の値を相互作用的に更新していくイメージです。 <!--出どころ:発言 2025-01-14-->
+
+この過程を探ることは、次のことにつながる、と pjdhiro は見ています。<!--出どころ:発言 2025-01-14-->
+
+- **自分**：自分を深く理解し、成長させる
+- **プロジェクトに要る概念**：共感や心理的安全性、デザイン思考や[アジャイル](agile.html)を、深く理解する
+- **当てはめられる場面**：事業や市場の開発だけでなく、人生というプロジェクトや、家族、組織のような、人が関わるあらゆる場面
 
 </details>
 
@@ -384,12 +404,12 @@ pjdhiro は、プロジェクトの実務を、物の条件に合わせる環境
 
 </details>
 
-<details class="ps-sub" id="ep-example" open><summary>事例：pjdhiro の場合</summary>
+<details class="ps-sub" id="ep-example" open><summary>やり方と、pjdhiro の事例</summary>
 
-<a id="ep-practice"></a>pjdhiro が実際にどうしているかは、二つの事例のページに分けて置いています。
+<a id="ep-practice"></a>何をするかと、pjdhiro が実際にどうしているかは、二つのページに分けて置いています。
 
-- 湧いた感情を受け止めて、消化し、渡すまで：「[感情処理のプロセス（私の場合）](emotional-processing-mine.html)」（🚧 工事中）
-- 自分や相手の心のいまを見る：「[心の現状分析手法（私の場合）](psyche-asis.html)」。短くまとめたものは「[心の現状分析手法（まとめ）](psyche-asis-summary.html)」
+- 湧いた感情を受け止めて渡すまでの構造と、行動の当たり方：「[感情処理のプロセス](emotional-processing-mine.html)」（🚧 工事中）
+- 自分や相手の心のいまを見る（この論に基づく、現場の一事例）：「[心の現状分析手法（私の場合）](psyche-asis.html)」。短くまとめたものは「[心の現状分析手法（まとめ）](psyche-asis-summary.html)」
 
 </details>
 
@@ -419,11 +439,12 @@ pjdhiro は、プロジェクトの実務を、物の条件に合わせる環境
 <!--OPEN-->
 
 - 広く曖昧に置いた定義は、これからどう狭まっていくのか。
+- 入力・処理・出力のくくりの中には、何が入るのか。
+- 止観のほかに、どんな行動が、構造のどこを通るのか。
 - どこまで収まれば、感情処理が済んだと言えるのか。
 - 周りに迷惑をかけながら進む処理と、処理しきれずに漏れたものは、どこで分かれるのか。
 - 記号情報処理と感情処理は、どこで分けられ、どこで分けられないのか。
 - 現状を分析する作業の実装例（心の現状分析手法）のほかに、設計する作業や実行する作業では、どんな処理が加わるのか。
-- 出力の慈悲は、何を渡すのか。
 
 ## このページの作り方
 

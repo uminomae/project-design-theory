@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img" aria-label="夏祭りの線の図。日程・お金・当日の判断の三つに、線が三本ずつ集まる。日程から会場へ「決まると、予約できる」。日程から許可へ「決まると、申し込める」。日程から近所へ「決まると、知らせる」。お金から協力店へ「ここから、集まる」。お金から会場へ「先に払う」。お金から係の食事へ「先に払う」。当日の判断から係の表へ「雨なら、組み替える」。当日の判断から協力店へ「雨なら、連絡する」。当日の判断から近所へ「苦情なら、応じる」。">
+<rect x="0" y="0" width="640" height="800" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<line x1="130" y1="230" x2="320" y2="80" stroke="#334155" stroke-width="2.5"/>
+<line x1="130" y1="230" x2="62" y2="52" stroke="#334155" stroke-width="2.5"/>
+<line x1="130" y1="230" x2="130" y2="445" stroke="#334155" stroke-width="2.5"/>
+<line x1="510" y1="230" x2="510" y2="445" stroke="#334155" stroke-width="2.5"/>
+<line x1="510" y1="230" x2="320" y2="80" stroke="#334155" stroke-width="2.5"/>
+<line x1="510" y1="230" x2="570" y2="58" stroke="#334155" stroke-width="2.5"/>
+<line x1="320" y1="565" x2="320" y2="762" stroke="#334155" stroke-width="2.5"/>
+<line x1="320" y1="565" x2="510" y2="445" stroke="#334155" stroke-width="2.5"/>
+<line x1="320" y1="565" x2="130" y2="445" stroke="#334155" stroke-width="2.5"/>
+<rect x="173.5" y="130.0" width="103" height="50" rx="4" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="225.0" y="150.0" font-size="19" fill="#8a7040" text-anchor="middle">決まると</text>
+<text x="225.0" y="174.0" font-size="19" fill="#8a7040" text-anchor="middle">予約できる</text>
+<rect x="44.5" y="116.0" width="103" height="50" rx="4" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="96.0" y="136.0" font-size="19" fill="#8a7040" text-anchor="middle">決まると</text>
+<text x="96.0" y="160.0" font-size="19" fill="#8a7040" text-anchor="middle">申し込める</text>
+<rect x="88.0" y="312.5" width="84" height="50" rx="4" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="130.0" y="332.5" font-size="19" fill="#8a7040" text-anchor="middle">決まると</text>
+<text x="130.0" y="356.5" font-size="19" fill="#8a7040" text-anchor="middle">知らせる</text>
+<rect x="468.0" y="312.5" width="84" height="50" rx="4" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="510.0" y="332.5" font-size="19" fill="#8a7040" text-anchor="middle">ここから</text>
+<text x="510.0" y="356.5" font-size="19" fill="#8a7040" text-anchor="middle">集まる</text>
+<rect x="373.0" y="142.0" width="84" height="26" rx="4" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="415.0" y="162.0" font-size="19" fill="#8a7040" text-anchor="middle">先に払う</text>
+<rect x="498.0" y="131.0" width="84" height="26" rx="4" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="540.0" y="151.0" font-size="19" fill="#8a7040" text-anchor="middle">先に払う</text>
+<rect x="268.5" y="646.5" width="103" height="50" rx="4" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="320.0" y="666.5" font-size="19" fill="#8a7040" text-anchor="middle">雨なら</text>
+<text x="320.0" y="690.5" font-size="19" fill="#8a7040" text-anchor="middle">組み替える</text>
+<rect x="373.0" y="480.0" width="84" height="50" rx="4" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="415.0" y="500.0" font-size="19" fill="#8a7040" text-anchor="middle">雨なら</text>
+<text x="415.0" y="524.0" font-size="19" fill="#8a7040" text-anchor="middle">連絡する</text>
+<rect x="183.0" y="480.0" width="84" height="50" rx="4" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="225.0" y="500.0" font-size="19" fill="#8a7040" text-anchor="middle">苦情なら</text>
+<text x="225.0" y="524.0" font-size="19" fill="#8a7040" text-anchor="middle">応じる</text>
+<circle cx="130" cy="230" r="56" fill="#2e3a6e" stroke="#2e3a6e" stroke-width="2.5"/>
+<text x="130" y="239" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="700">日程</text>
+<circle cx="510" cy="230" r="56" fill="#2e3a6e" stroke="#2e3a6e" stroke-width="2.5"/>
+<text x="510" y="239" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="700">お金</text>
+<circle cx="320" cy="565" r="56" fill="#2e3a6e" stroke="#2e3a6e" stroke-width="2.5"/>
+<text x="320" y="560" font-size="24" fill="#ffffff" text-anchor="middle" font-weight="700">当日の</text>
+<text x="320" y="588" font-size="24" fill="#ffffff" text-anchor="middle" font-weight="700">判断</text>
+<rect x="284" y="56" width="72" height="48" rx="24" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<text x="320" y="88" font-size="22" fill="#0f172a" text-anchor="middle">会場</text>
+<rect x="26" y="28" width="72" height="48" rx="24" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<text x="62" y="60" font-size="22" fill="#0f172a" text-anchor="middle">許可</text>
+<rect x="512" y="34" width="116" height="48" rx="24" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<text x="570" y="66" font-size="22" fill="#0f172a" text-anchor="middle">係の食事</text>
+<rect x="94" y="421" width="72" height="48" rx="24" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<text x="130" y="453" font-size="22" fill="#0f172a" text-anchor="middle">近所</text>
+<rect x="463" y="421" width="94" height="48" rx="24" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<text x="510" y="453" font-size="22" fill="#0f172a" text-anchor="middle">協力店</text>
+<rect x="273" y="738" width="94" height="48" rx="24" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<text x="320" y="770" font-size="22" fill="#0f172a" text-anchor="middle">係の表</text>
+<text x="320" y="300" font-size="22" fill="#2e3a6e" text-anchor="middle" font-weight="700">三本ずつ、</text>
+<text x="320" y="332" font-size="22" fill="#2e3a6e" text-anchor="middle" font-weight="700">線が集まる三つ</text>
+</svg>

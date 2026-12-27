@@ -24,7 +24,7 @@ AI can make mistakes, so why can an AI sounding board still be used to research 
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>pjdhiro gathers theories from many fields with AI and lines each one up as one side of the elephant. The view is that none of them is wrong, yet each is wrong somewhere.</p>
+<p>Using AI as a sounding board, pjdhiro gathers theories from many fields, and lines up the AI's answers and the theories alike, each as one side of the elephant. The view is that none of them is wrong, yet each is wrong somewhere.</p>
 <p>When the sides that have been lined up are layered, places sometimes come out where one can point and ask whether the core of the whole shape might be here. It is the current way of working out, by trial and error, whether AI can be prompted toward insight.</p>
 <p>Where each side misses is not left as it is. Two moves are made.</p>
 <ol class="reader-lead__list">
@@ -77,7 +77,7 @@ So why can an AI that makes mistakes be used for research?
 
 ### Do not derive a conclusion from one theory
 
-Each of the blind men in the parable is not wrong about the part he touched. Yet each is wrong somewhere, in saying that the whole elephant has that shape. Theories and AI answers are seen in the same way.
+Each of [the blind men in the parable](../reader/blind-men-elephant.html) (in Japanese; under construction) is not wrong about the part he touched. Yet each is wrong somewhere, in saying that the whole elephant has that shape. Theories and AI answers are seen in the same way.
 
 Seen this way, a miss in an AI's answer is not in itself a reason to throw the answer away. One does not decide on one answer; one lines it up with other sides and looks.
 
@@ -103,7 +103,7 @@ The sides to layer are chosen to be as far from one another as possible. Layerin
 
 The same view is used to split checks. This site's reviews of its readers keep three checks apart as checks that do not face the same way: matching against facts, reading without context, and the conditions under which things break down ("[A careful review of the readers](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/review.md)", in Japanese).
 
-Because several sides are layered, the point indicated is taken not to move much even when one side misses.
+Because several sides are layered, this page expects the point indicated not to move much even when one side misses (this has not been checked).
 
 The way of choosing distant sides and pointing to one point between them, likened to factor analysis in statistics, is set out on another page: "[What is shedding light from three axes?](../reader/three-axes.html)" (in Japanese).
 
@@ -138,11 +138,11 @@ In the language of LLMs, this amounts to collecting an evaluation set (eval) tha
 
 This site's repository is public, so the actual instructions can be read (in Japanese).
 
-- [CLAUDE.md](https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md): the instructions Claude reads first. They set what to read for each kind of work.
+- [CLAUDE.md](https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md): the instructions Claude reads first. They set that a short document holding the core of the rules is read every time, and that the rest is looked up where it bears on the work.
 - [pjdhiro's views and ways of judging](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md): the judgments written down that can be generalized as views.
 - [Error types Claude repeats](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/corrections.md): repeated gaps, sorted into types.
 
-Even after a gap is put into the instructions, the same gap can recur. The document of error types also records, for each type, how many times it has recurred.
+Even after a gap is put into the instructions, the same gap can recur. Recurrences are kept one by one in [a separate table](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/records/corrections-repeats.md).
 
 ### Move repeated errors into automatic checks
 
@@ -199,7 +199,7 @@ The tendency to accept an AI's answer without checking it is also looked at in t
 
 <strong>pjdhiro's view (translated by Claude):</strong> I have given up on AI not making mistakes, and I am thinking about how to make use of them. That is no different from how it is between people, or in the age of the internet and social media.<!--出どころ:decisions 2026-12-14-->
 
-One difference remains, though: an AI's misses tend to take a confident, specific form. The way on this page takes an AI's answers too, like answers from people or social media, as one side of the elephant.
+One thing to watch for, though: an AI tends to return a confident, specific answer even when it does not know. The way on this page takes an AI's answers too, like answers from people or social media, as one side of the elephant.
 
 People do not check all the knowledge they use by themselves; they take it in by trusting those who pass it on. This is looked at, together with how research has put it, in a concept page (under construction, in Japanese).
 
@@ -243,7 +243,7 @@ A reading that sets this beside how this site is made is on another page (in Jap
 
 What follows is Claude's reading of this site's material: the conditions for this stance to work.
 
-- **Use it at the widening stage**: what misses can still serve as scaffolding at the stage of widening one's thinking. Deciding what to adopt or drop, and whether to publish, is done on this site by pjdhiro (the absolute principles in [CLAUDE.md](https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md)). It is not a stance of settling the deciding stage too with hits and misses still mixed in.
+- **Use it at the widening stage**: what misses can still serve as scaffolding at the stage of widening one's thinking. Deciding what to adopt or drop, and whether to publish, is done on this site by pjdhiro (the section on what to keep (守ること) in [CLAUDE.md](https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md)). It is not a stance of settling the deciding stage too with hits and misses still mixed in.
 - **Do not just copy**: in Bastani et al. 2025<sup class="reader-ref"><a href="#kb-ref-6">[6]</a></sup>, even with an AI that solved only about half the problems correctly, the arm that got by copying answers scored lower on the exam taken without AI. Answers that include misses serve as scaffolding when they are used as material for thinking again oneself.
 - **The point indicated is one side too**: the one point indicated by layering is also one side of the elephant. If a theory against it is found, it wavers.
 - **Keep the path to the originals open**: readers can tell what misses apart only when they can follow the sources to the originals.

@@ -28,19 +28,19 @@ Gil が 2027 年に来ると書いたことを、一人と AI の repo に節ご
 
 <!--OPEN-->
 
-投資家の Elad Gil が、2026 年 12 月 18 日に、2027 年の AI の見立てを X に書きました。題は「AI 10X acceleration in 2027」です。Gil は、見立ての多くは外れるだろう、と先に断っています。
+投資家の Elad Gil が、2026 年 12 月 18 日（日本時間）に、2027 年の AI の見立てを X に書きました。題は「AI 10X acceleration in 2027」です。Gil は、見立ての多くは外れるだろう、と先に断っています。
 
-元記事：[Elad Gil「AI 10X acceleration in 2027」（X）](https://x.com/eladgil/status/2133665154470683001)
+元記事：[Elad Gil「AI 10X acceleration in 2027」（X）](https://x.com/eladgil/status/2133665154470683001)・[本人のブログの同じ文](https://blog.eladgil.com/p/ai-10x-in-2027)
 
-投稿は 26 の節でできています。節ごとの項目は次のとおりです。
+投稿は、短い節を二十余り重ねた形です。このうち、この repo に当てて読む 12 の節を並べます。ほかの節は、ロボットや製薬、投資、国ごとの関わりのような話題で、この repo に当たる事例がありません。
 
 <!--UML:results Gil の 2027 年の見立て | 先の見立ては当てるためでなく、構えを置くために読む-->
 
-<div class="tablewrap"><table><tr><th>節</th><th>書いていること</th><th>照らす章</th></tr><tr><td data-label="節">This is a special time.</td><td data-label="書いていること">今は特別な時で、見立ての多くは外れるだろう、という前置き</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Ramp into the singularity</td><td data-label="書いていること">AI の力は指数で伸び、伝わり方と広まり方は線形なので、理解の差と導入の差が開く</td><td data-label="照らす章"><a href="#ch-ramp">2 章</a></td></tr><tr><td data-label="節">Exponential Companies vs Linear Companies</td><td data-label="書いていること">技術の大きな波では、指数で伸びる会社と線形の会社が分かれ、値付けも分かれる</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">The 99%, 1%, 0.0001% of AI</td><td data-label="書いていること">AI をふつうに使う 99%、道具を急いで取り込み加速する 1%、先端の研究所の内側の 0.0001% に分かれる</td><td data-label="照らす章"><a href="#ch-1pct">3 章</a></td></tr><tr><td data-label="節">Reworking companies for the Agentic Age</td><td data-label="書いていること">工場が電力線に合わせて組み直されたように、会社も AI に合わせて流れと手順とチームを組み直す。ロードマップから評価（evals）へ移るのか</td><td data-label="照らす章"><a href="#ch-rework">4 章</a></td></tr><tr><td data-label="節">Agentic Swarms</td><td data-label="書いていること">一つのエージェントから、並んで動く群れ（swarm）が当たり前になる</td><td data-label="照らす章"><a href="#ch-swarm">5 章</a></td></tr><tr><td data-label="節">Why is AI community so terrible at PR?</td><td data-label="書いていること">swarm（群れ）という呼び名は怖く聞こえる。チームや仲間のような、よい言い方を選ぼう</td><td data-label="照らす章"><a href="#ch-swarm">5 章</a></td></tr><tr><td data-label="節">Cyber - paying for 30+ years of security debt</td><td data-label="書いていること">30 年余りに積もった安全の負債（技術的負債）を、AI による攻撃が突く。守りにも群れが要る</td><td data-label="照らす章"><a href="#ch-cyber">6 章</a></td></tr><tr><td data-label="節">Suddenly everything works - Stacking S Curves</td><td data-label="書いていること">分野が急に動くようになる。建築・計画・プロセス管理のようにシステム思考の要る分野で AI の使い方が強まり、2027 年に 10 倍になる</td><td data-label="照らす章"><a href="#ch-systems">7 章</a></td></tr><tr><td data-label="節">Agentic swarms and systems thinking</td><td data-label="書いていること">群れを手順やシステムの問いに当てる所から、面白い進みが出る</td><td data-label="照らす章"><a href="#ch-systems">7 章</a></td></tr><tr><td data-label="節">Weak & Strong RSI</td><td data-label="書いていること">モデルが次のモデルを作る再帰的な自己改善の、弱い形と強い形</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Governance of agents a big thing</td><td data-label="書いていること">会社の中でエージェントのための柵（ガードレール）を作ることが、新しい分野になる</td><td data-label="照らす章"><a href="#ch-gov">8 章</a></td></tr><tr><td data-label="節">The great convergence</td><td data-label="書いていること">関係なさそうな会社が、同じ所へ向かってぶつかる</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Give up faster in AI era</td><td data-label="書いていること">伸びなければ粘らず、早く次へ移る</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Hardware design will accelerate & HW/SW co-design</td><td data-label="書いていること">ハードとソフトを一緒に設計するようになる</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Cool stuff is happening in robotics</td><td data-label="書いていること">ロボットの分野でも動きがある</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Vertically integrated biopharma</td><td data-label="書いていること">AI で縦につながった製薬会社が大きくなる</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Claude Conjectures</td><td data-label="書いていること">書いている途中に出た話題への言及</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Advanced biohacking</td><td data-label="書いていること">個人が AI で薬を設計して取り寄せる動きが出る</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Increasing transparency</td><td data-label="書いていること">世の中がより透明になり、情報を守ることは難しく、大事になる</td><td data-label="照らす章"><a href="#ch-transparency">9 章</a></td></tr><tr><td data-label="節">Physics</td><td data-label="書いていること">物理の分野で AI が何をするかが楽しみ</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">AI Taste</td><td data-label="書いていること">AI が人に代わって道具を選ぶときの好みが三つある。AI が問いを解くやり方にも好みがある</td><td data-label="照らす章"><a href="#ch-taste">10 章</a></td></tr><tr><td data-label="節">Open Source & Open Weights</td><td data-label="書いていること">公開のモデルは先端から 2、3 四半期遅れるが、欠かせない</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Per country AI participation</td><td data-label="書いていること">国ごとに、AI にどう関わるかを考える</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">AI hedgefunds</td><td data-label="書いていること">AI で取引するヘッジファンドが来る</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Time displacement & optimism</td><td data-label="書いていること">人によって生きている時が違い、そのずれが表に出る。未来に楽観的になってよい</td><td data-label="照らす章"><a href="#ch-time">11 章</a></td></tr></table></div>
+<div class="tablewrap"><table><tr><th>節</th><th>書いていること</th><th>照らす章</th></tr><tr><td data-label="節">Ramp into the singularity</td><td data-label="書いていること">AI の力は指数で伸び、伝わり方と広まり方は線形なので、理解の差と導入の差が開く</td><td data-label="照らす章"><a href="#ch-ramp">2 章</a></td></tr><tr><td data-label="節">The 99%, 1%, 0.0001% of AI</td><td data-label="書いていること">AI をふつうに使う 99%、道具を急いで取り込み加速する 1%、先端の研究所の内側の 0.0001% に分かれる</td><td data-label="照らす章"><a href="#ch-1pct">3 章</a></td></tr><tr><td data-label="節">Reworking companies for the Agentic Age</td><td data-label="書いていること">工場が電力線に合わせて組み直されたように、会社も AI に合わせて流れと手順とチームを組み直す。ロードマップから評価（evals）へ移るのか</td><td data-label="照らす章"><a href="#ch-rework">4 章</a></td></tr><tr><td data-label="節">Agentic Swarms</td><td data-label="書いていること">一つのエージェントから、並んで動く群れ（swarm）が当たり前になる</td><td data-label="照らす章"><a href="#ch-swarm">5 章</a></td></tr><tr><td data-label="節">Why is AI community so terrible at PR?</td><td data-label="書いていること">swarm（群れ）という呼び名は怖く聞こえる。チームや仲間のような、よい言い方を選ぼう</td><td data-label="照らす章"><a href="#ch-swarm">5 章</a></td></tr><tr><td data-label="節">Cyber - paying for 30+ years of security debt</td><td data-label="書いていること">30 年余りに積もった安全の負債（技術的負債）を、AI による攻撃が突く。守りにも群れが要る</td><td data-label="照らす章"><a href="#ch-cyber">6 章</a></td></tr><tr><td data-label="節">Suddenly everything works - Stacking S Curves</td><td data-label="書いていること">分野が急に動くようになる。建築・計画・プロセス管理のようにシステム思考の要る分野で AI の使い方が強まり、2027 年に 10 倍になる</td><td data-label="照らす章"><a href="#ch-systems">7 章</a></td></tr><tr><td data-label="節">Agentic swarms and systems thinking</td><td data-label="書いていること">群れを手順やシステムの問いに当てる所から、面白い進みが出る</td><td data-label="照らす章"><a href="#ch-systems">7 章</a></td></tr><tr><td data-label="節">Governance of agents a big thing</td><td data-label="書いていること">会社の中でエージェントのための柵（ガードレール）を作ることが、新しい分野になる</td><td data-label="照らす章"><a href="#ch-gov">8 章</a></td></tr><tr><td data-label="節">Increasing transparency</td><td data-label="書いていること">世の中がより透明になり、情報を守ることは難しく、大事になる</td><td data-label="照らす章"><a href="#ch-transparency">9 章</a></td></tr><tr><td data-label="節">AI Taste</td><td data-label="書いていること">AI が人に代わって道具を選ぶときの好みが三つある。AI が問いを解くやり方にも好みがある</td><td data-label="照らす章"><a href="#ch-taste">10 章</a></td></tr><tr><td data-label="節">Time displacement & optimism</td><td data-label="書いていること">人によって生きている時が違い、そのずれが表に出る。未来に楽観的になってよい</td><td data-label="照らす章"><a href="#ch-time">11 章</a></td></tr></table></div>
 
 <!--FIGURE:ai-10x-2027-uml-->
 
-この記事は、この順に、項目をこのサイトの repo に照らしていきます。照らす章の欄が空の節は、この repo に当たる事例がありません。<a class="info-i" href="#ks-material" aria-label="照らす repo について"></a>
+この記事は、この順に、項目をこのサイトの repo に照らしていきます。<a class="info-i" href="#ks-material" aria-label="照らす repo について"></a>
 
 <details id="ks-material" data-peek hidden><summary>照らす repo</summary>
 
@@ -72,7 +72,7 @@ Gil は、この先二年で、世の中は二つに分かれる、と書きま�
 
 <details><summary>注 — 数の出どころ</summary>
 
-本流の commit は、12 月 17 日までの 42 日で 5,007 件でした（枝を合わせるだけの記録は除く）。数は、ノート「[AI 協働 42 日の記録：「プロジェクトをデザインする方法」をデザインする](ai-42days-1.html#7-ふつうの設計とどこが違ったか)」にあります。Claude が使ったトークンは、12 月 7 日から 17 日の 11 日で約 89 億でした。この数は「[このサイトの歩み：12 月 7 日から](site-history-2.html#sh2-volume)」に、使ったモデルは「[このサイトの歩み：一つにまとめてからの一か月](site-history.html#sh-volume)」にあります。
+本流の commit は、12 月 18 日までの 42 日で 5,007 件でした（枝を合わせるだけの記録は除く）。数は、ノート「[AI 協働 42 日の記録：「プロジェクトをデザインする方法」をデザインする](ai-42days-1.html#7-ふつうの設計とどこが違ったか)」にあります。Claude が使ったトークンは、12 月 7 日から 17 日の 11 日で約 89 億でした。この数は「[このサイトの歩み：12 月 7 日から](site-history-2.html#sh2-volume)」に、使ったモデルは「[このサイトの歩み：一つにまとめてからの一か月](site-history.html#sh-volume)」にあります。
 
 </details>
 
@@ -126,7 +126,7 @@ AI は、この repo でも同僚として書いていますが、作り話の�
 
 Gil は、この 30 年余りに安全をあまり気にせずに書かれたコードの負債（技術的負債）が、最新の LLM による攻撃で突かれる、と書きます。攻めが群れで速まるので、守りにも群れが要る、とも書きます。
 
-負債と呼ばれるものは、技術的負債のほかにもあります。理解負債は、AI が書いたものを理解しないまま進む危うさを指す語です。読み物「昔から積もった理解負債は、AI で清算されるのか」は、経営や組織の負債、心の負債、何世代も引き継がれてきた知識の負債まで、同じ形の負債を探っています。
+負債と呼ばれるものは、技術的負債のほかにもあります。理解負債は、作ったものに理解が追いつかない差を指す語です。読み物「昔から積もった理解負債は、AI で清算されるのか」は、経営や組織の負債、心の負債、何世代も引き継がれてきた知識の負債まで、同じ形の負債を探っています。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/comprehension-debt.html#cd-shape">
@@ -192,7 +192,7 @@ pjdhiro は、元記事の中で、この二つの節をいちばん重要と見
 
 では、AI がシステム思考で推論するようになったら、人の側には何が残るのか。この repo は、二つの見方を置いています。
 
-一つは、記号情報処理と感情処理の分け方です。記号情報処理は、概論が情報処理と呼ぶ側で、入力・処理・出力をつなぎ、作業をプロセス図のようにつなぐ働きです。概論は、ガントチャートや WBS を、こちらの側に置いています。感情を受け止め、整理し、消化するくり返しは、感情処理の側に置き、二つは依存し合うと書いています。Claude の読みでは、AI の推論は、まず記号情報処理の側を引き受けるのかもしれません。
+一つは、記号情報処理と感情処理の分け方です。記号情報処理は、概論が情報処理と呼ぶ側で、入力・処理・出力をつなぎ、作業をプロセス図のようにつなぐ働きです。概論は、ガントチャートや WBS を、こちらの側に置いています。感情を受け止め、整理し、消化するくり返しは、感情処理の側です。二つは、並行して処理しながら、たがいに依存している、と pjdhiro は見ています（「[感情処理とは](../reader/emotional-processing.html)」）。<!--出どころ:付箋 i20261208142744zzv-->Claude の読みでは、AI の推論は、まず記号情報処理の側を引き受けるのかもしれません。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/susumekata.html#コミュニケーションという分からない概念">
@@ -210,7 +210,7 @@ pjdhiro は、元記事の中で、この二つの節をいちばん重要と見
 
 元記事の項目を一つずつ、この repo に当てると、次のようになります。
 
-<div class="tablewrap"><table><tr><th>元記事の項目</th><th>この repo の事例</th><th>結果</th></tr><tr><td data-label="元記事の項目">急にモデルが動くようになった</td><td data-label="この repo の事例">いつから動くようになったかを記録した跡はありません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">分野が丸ごと切り替わる・S 字の積み重ね</td><td data-label="この repo の事例">分野や市場の単位で数えた記録はありません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">早く採り入れる 1% が勝つ</td><td data-label="この repo の事例">3 章で照らしました。</td><td data-label="結果">3 章</td></tr><tr><td data-label="元記事の項目">科学（生物学・物理・材料・ロボット）</td><td data-label="この repo の事例">扱っていません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">建築</td><td data-label="この repo の事例">物の建築は扱っていません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">計画</td><td data-label="この repo の事例">計画とは何か、なぜ外れるとされているかを、概念ページにまとめています。AI と進めたときのずれの数は、上の三つめのとおりです。</td><td data-label="結果">事例がある</td></tr><tr><td data-label="元記事の項目">プロセス管理</td><td data-label="この repo の事例">上の一つめのとおりです。どの状況ならどの組み合わせ、という確かな規則は、まだ立っていません。</td><td data-label="結果">事例がある</td></tr><tr><td data-label="元記事の項目">システム思考</td><td data-label="この repo の事例">部分どうしの関係と全体を見る考え方、という定義があります。フローの図では、下の端に全体（システム）を置いています。はね返りを描くような道具や、鍛え方の節はありません。</td><td data-label="結果">定義はある。道具は無い</td></tr><tr><td data-label="元記事の項目">AI をプロセスやシステムの問題に当てる</td><td data-label="この repo の事例">42 日の commit 5,007 件のうち 1,721 件は、一つの変更で、作るものと作り方を同時に直しています（42 日の記録のノート）。「進め方を、実行の中の気づきで直す」という論の主張は、42 日の跡で通りました。主張が外れる場面の少ない、緩いテストです。Gil の言う当て方と同じものかは、元記事に定義が無いので決まりません。</td><td data-label="結果">事例がある</td></tr><tr><td data-label="元記事の項目">10 倍になる</td><td data-label="この repo の事例">比べる前の数を持っていません。</td><td data-label="結果">測っていない</td></tr><tr><td data-label="元記事の項目">群れ</td><td data-label="この repo の事例">5 章で見たとおり、群れと呼ぶほどには自動化していません。</td><td data-label="結果">当たらない</td></tr></table></div>
+<div class="tablewrap"><table><tr><th>元記事の項目</th><th>この repo の事例</th><th>結果</th></tr><tr><td data-label="元記事の項目">急にモデルが動くようになった</td><td data-label="この repo の事例">いつから動くようになったかを記録した跡はありません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">分野が丸ごと切り替わる・S 字の積み重ね</td><td data-label="この repo の事例">分野や市場の単位で数えた記録はありません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">早く採り入れる 1% が勝つ</td><td data-label="この repo の事例">3 章で照らしました。</td><td data-label="結果">3 章</td></tr><tr><td data-label="元記事の項目">科学（生物学・物理・材料・ロボット）</td><td data-label="この repo の事例">扱っていません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">建築</td><td data-label="この repo の事例">物の建築は扱っていません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">計画</td><td data-label="この repo の事例">計画とは何か、なぜ外れるとされているかを、概念ページにまとめています。AI と進めたときのずれの数は、上の三つめのとおりです。</td><td data-label="結果">事例がある</td></tr><tr><td data-label="元記事の項目">プロセス管理</td><td data-label="この repo の事例">上の一つめのとおりです。どの状況ならどの組み合わせ、という確かな規則は、まだ立っていません。</td><td data-label="結果">事例がある</td></tr><tr><td data-label="元記事の項目">システム思考</td><td data-label="この repo の事例">部分どうしの関係と全体を見る考え方、という定義があります。フローの図では、下の端に全体（システム）を置いています。はね返りを描くような道具や、鍛え方の節はありません。</td><td data-label="結果">定義はある。道具は無い</td></tr><tr><td data-label="元記事の項目">AI をプロセスやシステムの問題に当てる</td><td data-label="この repo の事例">42 日の commit 5,007 件のうち 1,721 件は、一つの変更で、作るものと作り方を同時に直しています（42 日の記録のノート）。「進め方を、実行の中の気づきで直す」という論の主張は、11 月 30 日から 12 月 18 日までの 2,011 件で見て、通りました（807 件が、作るものと作り方を同時に直していました）。主張が外れる場面の少ない、緩いテストです。Gil の言う当て方と同じものかは、元記事に定義が無いので決まりません。</td><td data-label="結果">事例がある</td></tr><tr><td data-label="元記事の項目">10 倍になる</td><td data-label="この repo の事例">比べる前の数を持っていません。</td><td data-label="結果">測っていない</td></tr><tr><td data-label="元記事の項目">群れ</td><td data-label="この repo の事例">5 章で見たとおり、群れと呼ぶほどには自動化していません。</td><td data-label="結果">当たらない</td></tr></table></div>
 
 <details><summary>詳しく — 表の行のつながる先と、S 字の読み</summary>
 
@@ -233,12 +233,12 @@ pjdhiro は、元記事の中で、この二つの節をいちばん重要と見
 作り方を作る、という AI の当て方は、フローの図の入れ子に当たります。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/design-flow.html#作業の中の入れ子メタ">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインのフロー：作業の中の入れ子（メタ）</span><span class="reader-linkcard__sub">やり方そのものにもフィードバックする入れ子と、下の端の全体（システム）。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-flow.html#作業の中の入れ子メタ</span></span>
+<a class="reader-linkcard glow-link" href="../reader/design-flow.html#作業の中の入れ子">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインのフロー：作業の中の入れ子</span><span class="reader-linkcard__sub">やり方そのものにもフィードバックする入れ子と、下の端の全体（システム）。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-flow.html#作業の中の入れ子</span></span>
 </a>
 </div>
 
-論の主張を 42 日の跡に当てたテストでは、落ちた主張はありませんでした。
+論の五つの主張を 42 日の跡に当てたテストでは、三つが通り、落ちた主張はありませんでした。主張の多くはこの作業を見ながら書かれたので、落ちにくいテストです。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-42days-3.html#1-論の主張を42-日の跡でテストする">
@@ -332,7 +332,7 @@ Karl Schroeder の小説（2005 年）です。小説の世界では、いくつ
 
 </details>
 
-当ててみると、この repo に小さな規模で当たるのは、AI を前提にした組み立て（3 章）、作業の柵（8 章）、AI が読む入口（10 章）などです。群れと呼ぶほどの自動化（5 章）と、コードの安全の負債の攻めと守り（6 章）は当たりません。時間のずれで言えば、AI を前提に組まれていますが、新しいモデルに先に触れる側ではありません。
+当ててみると、この repo に小さな規模で当たるのは、AI を前提にした組み立て（3 章）、評価（4 章）、作業の柵（8 章）、AI が読む入口（10 章）などです。群れと呼ぶほどの自動化（5 章）と、コードの安全の負債の攻めと守り（6 章）は当たりません。時間のずれで言えば、AI を前提に組まれていますが、新しいモデルに先に触れる側ではありません。
 
 まだ分からないことも残っています。AI と速く作るほど、作ったものに理解が追いつかない差（理解負債）が増えます。それを返す力が追いついているかは、まだ測れていません。
 
@@ -425,7 +425,7 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 このページが引いた、外の投稿と、サイトのページと記録です。commit の数は、repo の git の記録から数えました。
 
-- [Elad Gil「AI 10X acceleration in 2027」（X）](https://x.com/eladgil/status/2133665154470683001)
+- [Elad Gil「AI 10X acceleration in 2027」（X）](https://x.com/eladgil/status/2133665154470683001)・[本人のブログの同じ文](https://blog.eladgil.com/p/ai-10x-in-2027)
 - [昔から積もった理解負債は、AI で清算されるのか](../reader/comprehension-debt.html)
 - [計画とは](../reader/plan.html)
 - [AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書く](ai-42days-2.html)

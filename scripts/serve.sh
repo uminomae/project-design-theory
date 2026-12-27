@@ -4,8 +4,8 @@
 # 番号の決め方：引数 → 環境変数 PORT（アプリの preview_start が空き番号を入れる）→
 #   本体の checkout なら 3001、worktree なら auto（3010 から空いている番号を取る）。
 # 本体の checkout は launchd（com.uminomae.project-design-theory）が 3001 で常駐させ、取り込み済みの全体を見る所にしている。
-# 作業は worktree ごとに、その worktree のサーバーで確かめる（docs/rules/git.md・2026-12-19）。
-# 立ったら「確かめ用 URL：…」の行が出る。報告にはその URL を付ける。
+# worktree の確かめは、その 3001 の http://localhost:3001/w/<worktree のフォルダー名>/ で見る（docs/rules/git.md・2026-12-24）。
+# worktree でこれを立てる必要はふだん無い。立てると、3001 の同じページへ送るだけのサーバーになる（3001 が止まっているときだけ、自分で配る）。
 set -u
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 if [ "$(git -C "$ROOT" rev-parse --git-dir 2>/dev/null)" = "$(git -C "$ROOT" rev-parse --git-common-dir 2>/dev/null)" ]; then

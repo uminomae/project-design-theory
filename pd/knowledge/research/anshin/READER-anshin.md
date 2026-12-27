@@ -189,7 +189,7 @@
 <!--UML:assoc 不安 | 守りの働き-->
 <!--UML:assoc 心理的安全性 | 心を守るしくみ-->
 
-出典：Winnicott (1960) *International Journal of Psycho-Analysis* 41:585–595（[同じ巻の写し](https://archive.org/details/dli.scoerat.1853theinternationaljournalofpsychoanalysisvolxll1960)で本文を確認。p.591）／[Maslow (1943)](https://doi.org/10.1037/h0054346) pp.379–380／[寺井・森田・山岸 (2003)](https://doi.org/10.14966/jssp.KJ00004224827) p.178
+出典：Winnicott (1960) *International Journal of Psycho-Analysis* 41:585–595（西ベンガル州政府の教育研究訓練評議会が走査した[同じ巻の写し](https://archive.org/details/dli.scoerat.1853theinternationaljournalofpsychoanalysisvolxll1960)で本文を確認。p.591）／[Maslow (1943)](https://doi.org/10.1037/h0054346) pp.379–380／[寺井・森田・山岸 (2003)](https://doi.org/10.14966/jssp.KJ00004224827) p.178
 
 ## 観る私を観ようとした先の、安定の感覚
 

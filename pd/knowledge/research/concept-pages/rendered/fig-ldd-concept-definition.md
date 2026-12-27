@@ -3,9 +3,9 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
 - クラス：「Love駆動開発」
-- 性質（属性）：「問い」「四つの探究」「駆動源」「二つの面」「自己刷新」「視点」
+- 性質（属性）：「駆動源」「二つの面」「問い」「四つの探究」「自己刷新」「視点」
 - つながり（関連）：「心理的安全性」
-- 制約：「Love駆動開発を、手順の名前と読まない」「構造・視点・原理・プロセスのどれか一つに収めて読まない」「Love と呼びたいものを、恋愛や好意の感情に限ると読まない」
+- 制約：「Love と呼びたいものを、恋愛や好意の感情に限ると読まない」「Love駆動開発を、手順の名前と読まない」「構造・視点・原理・プロセスのどれか一つに収めて読まない」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -25,24 +25,24 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#なぜlove駆動開発という語が切り出されたのか" aria-label="性質「問い」の章へ"><title>性質「問い」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 問い = 目的や意欲が、なぜ発生するのか</text>
-</a>
-<a class="uml-link" href="#love駆動開発の陰に隠れる細かな事柄" aria-label="性質「四つの探究」の章へ"><title>性質「四つの探究」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="241" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">四つの探究 = 創造とは・意識とは・欠損駆動思考・愛は、</text>
-<text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">重力に似ていないか</text>
-</a>
 <a class="uml-link" href="#love駆動開発を一旦どう定義するか" aria-label="性質「駆動源」の章へ"><title>性質「駆動源」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="321" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 駆動源 = Love と呼びたいもの。</text>
-<text class="uml-link__name" x="558.0" y="379" font-size="19" text-anchor="start" fill="#0f172a">目標や意欲の背後で、それらを動かしているもの</text>
+<rect class="uml-link__hit" x="546.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 駆動源 = Love と呼びたいもの。</text>
+<text class="uml-link__name" x="558.0" y="243" font-size="19" text-anchor="start" fill="#0f172a">目標や意欲の背後で、それらを動かしているもの</text>
 </a>
 <a class="uml-link" href="#love駆動開発を一旦どう定義するか" aria-label="性質「二つの面」の章へ"><title>性質「二つの面」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="265" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 二つの面 = 引き寄せられるように感じる力・</text>
+<text class="uml-link__name" x="558.0" y="323" font-size="19" text-anchor="start" fill="#0f172a">人がその中にいる場の性質</text>
+</a>
+<a class="uml-link" href="#なぜlove駆動開発という語が切り出されたのか" aria-label="性質「問い」の章へ"><title>性質「問い」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="345" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="379" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 問い = 目的や意欲が、なぜ発生するのか</text>
+</a>
+<a class="uml-link" href="#love駆動開発の陰に隠れる細かな事柄" aria-label="性質「四つの探究」の章へ"><title>性質「四つの探究」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="401" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="435" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 二つの面 = 引き寄せられるように感じる力・</text>
-<text class="uml-link__name" x="558.0" y="459" font-size="19" text-anchor="start" fill="#0f172a">人がその中にいる場の性質</text>
+<text class="uml-link__name" x="558.0" y="435" font-size="19" text-anchor="start" fill="#0f172a">四つの探究 = 創造とは・意識とは・欠損駆動思考・愛は、</text>
+<text class="uml-link__name" x="558.0" y="459" font-size="19" text-anchor="start" fill="#0f172a">重力に似ていないか</text>
 </a>
 <a class="uml-link" href="#確かめて直す行程と自己刷新" aria-label="性質「自己刷新」の章へ"><title>性質「自己刷新」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="481" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
@@ -71,9 +71,9 @@
 </a>
 <polyline points="1140.0,154 1169.0,154 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <path class="uml-link__edge" d="M20 700H1408L1420 712V820H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 700V712H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="734" font-size="17" text-anchor="start" fill="#0f172a">{Love駆動開発を、手順の名前と読まない}</text>
-<text x="36" y="766" font-size="17" text-anchor="start" fill="#0f172a">{構造・視点・原理・プロセスのどれか一つに収めて読まない}</text>
-<text x="36" y="798" font-size="17" text-anchor="start" fill="#0f172a">{Love と呼びたいものを、恋愛や好意の感情に限ると読まない}</text>
+<text x="36" y="734" font-size="17" text-anchor="start" fill="#0f172a">{Love と呼びたいものを、恋愛や好意の感情に限ると読まない}</text>
+<text x="36" y="766" font-size="17" text-anchor="start" fill="#0f172a">{Love駆動開発を、手順の名前と読まない}</text>
+<text x="36" y="798" font-size="17" text-anchor="start" fill="#0f172a">{構造・視点・原理・プロセスのどれか一つに収めて読まない}</text>
 <polyline points="1140.0,600 1432,600 1432,760.0 1420,760.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>Love駆動開発を一つのクラスとして見る（ページの印から描いた図）</figcaption>

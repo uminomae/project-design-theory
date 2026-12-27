@@ -35,7 +35,7 @@ The AI model in use, and how it has changed, are in the fold below.
 
 <details><summary>The AI model in use</summary>
 
-At present, the writing and research are asked of Claude Opus 5.5. Until April 2026, Claude Opus 4.x was used, and pjdhiro felt something off about its Japanese and its reasoning.
+At present, the writing and research are asked of Claude Opus 5.5 and 5.6. Until April 2026, Claude Opus 4.x was used, and pjdhiro felt something off about its Japanese and its reasoning.
 
 </details>
 
@@ -69,7 +69,7 @@ Sources: [Brown et al. (2020)](https://arxiv.org/abs/2005.14165) "Language Model
 
 ### Close to test cases and regression tests
 
-pjdhiro's judgments are written into test cases as the expected output, and what Claude writes is checked against them at each review. Looking at whether an error corrected before is being repeated corresponds to a regression test. In pjdhiro's words, while making a long site, one is building something like a quality test for the time of review.
+In terms of software testing, pjdhiro's judgments are written into test cases as the expected output, and what Claude writes is checked against them at each review. Looking at whether an error corrected before is being repeated corresponds to a regression test. In pjdhiro's words, while making a long site, one is building something like a quality test for the time of review.
 
 ### Moved into automatic checks
 
@@ -92,7 +92,7 @@ Of the repeated errors, those a machine can detect are moved into automatic chec
 #### When to use it
 
 - When you want to know who wrote a reader on this site, and how, before reading it
-- When you want to grasp the overall approach before reading the other articles on how to collaborate with AI
+- When you want to grasp the overall approach before reading the other notes on how to collaborate with AI
 
 #### Do not round it into one
 
@@ -115,9 +115,12 @@ Of the repeated errors, those a machine can detect are moved into automatic chec
 <a class="reader-linkcard glow-link" href="ai-kabeuchi-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole</span><span class="reader-linkcard__sub">Layering every theory as one side, the 60 percent scaffolding, how papers are placed, cutting back against the originals, and writing down the gaps.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-en.html</span></span>
 </a>
+<a class="reader-linkcard glow-link" href="ai-kabeuchi-self-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample</span><span class="reader-linkcard__sub">One case of using the AI as a reading of the average person: the AI predicts one's way of judging first, and where it misses is written down as the outline of oneself.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self-en.html</span></span>
+</a>
 </div>
 
-The other articles on how to collaborate with AI are listed on the guide page.
+The other notes on how to collaborate with AI are listed on the guide page.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab-en.html">

@@ -74,6 +74,13 @@ PAGES = [
         ROOT / "reader/three-and-seven.html",
         "flow",  # glow 型から替えた（2026-12-18・頭の部品と右の目次をほかの読み物にそろえる）
     ),
+    (
+        # なぜ 3 と 7 だけが特別なのかの英語版（2026-12-25・Claude の訳・工事中）
+        ROOT / "knowledge/research/two-axis-closure/READER-division-algebra-consciousness-organization-en.md",
+        ROOT / "scripts/reader-three-and-seven-en-template.html",
+        ROOT / "reader/three-and-seven-en.html",
+        "flow",
+    ),
     # energy-flow（エネルギーの流れ）は 2026-11-10 に reader/archive/ へしまい、生成の対象から外した（Issue #111）。
     (
         ROOT / "knowledge/research/stages-screener/READER-stages-screener.md",
@@ -104,6 +111,13 @@ PAGES = [
     ),
     (
         # Love駆動開発の章を別ページに分けた（2026-12-13）。元のページの前に作る（<!--MOVED-ANCHORS--> の表）
+        ROOT / "knowledge/research/unconscious/READER-unconscious.md",
+        ROOT / "scripts/reader-unconscious-template.html",
+        ROOT / "reader/unconscious.html",
+        "flow",
+    ),
+    (
+        # 上の章「無意識とは、何か」を概念ページに分けたあとの、残りの章のページ（2026-12-25）。unconscious.html のあとに作る
         ROOT / "knowledge/research/love-driven-dev/READER-ldd-unconscious.md",
         ROOT / "scripts/reader-ldd-unconscious-template.html",
         ROOT / "reader/ldd-unconscious.html",
@@ -236,21 +250,30 @@ PAGES = [
         "flow",
     ),
     (
-        ROOT / "knowledge/research/influences-psychology/READER-influences-psychology.md",
-        ROOT / "scripts/reader-influences-psychology-template.html",
-        ROOT / "reader/influences-psychology.html",
+        # 影響を受けた論（工事中）。心理学・経営学・哲学の三枚を一枚にまとめ、文学を足した（2026-12-26）
+        ROOT / "knowledge/research/influences/READER-influences.md",
+        ROOT / "scripts/reader-influences-template.html",
+        ROOT / "reader/influences.html",
         "flow",
     ),
     (
-        ROOT / "knowledge/research/influences-management/READER-influences-management.md",
-        ROOT / "scripts/reader-influences-management-template.html",
-        ROOT / "reader/influences-management.html",
+        # 影響を受けた論の英語版（Claude の訳・工事中）
+        ROOT / "knowledge/research/influences/READER-influences-en.md",
+        ROOT / "scripts/reader-influences-en-template.html",
+        ROOT / "reader/influences-en.html",
         "flow",
     ),
     (
         ROOT / "knowledge/research/rotation-multiplication/READER-rotation-multiplication.md",
         ROOT / "scripts/reader-rotation-multiplication-template.html",
         ROOT / "reader/rotation-multiplication.html",
+        "flow",
+    ),
+    (
+        # 回転の掛け算とはの英語版（2026-12-25・Claude の訳・工事中）
+        ROOT / "knowledge/research/rotation-multiplication/READER-rotation-multiplication-en.md",
+        ROOT / "scripts/reader-rotation-multiplication-en-template.html",
+        ROOT / "reader/rotation-multiplication-en.html",
         "flow",
     ),
     (
@@ -263,6 +286,13 @@ PAGES = [
         ROOT / "knowledge/research/intrinsic-motivation/READER-intrinsic-motivation.md",
         ROOT / "scripts/reader-intrinsic-motivation-template.html",
         ROOT / "reader/intrinsic-motivation.html",
+        "flow",
+    ),
+    (
+        # 内発的動機とはの英語版（2026-12-25・Claude の訳・工事中）
+        ROOT / "knowledge/research/intrinsic-motivation/READER-intrinsic-motivation-en.md",
+        ROOT / "scripts/reader-intrinsic-motivation-en-template.html",
+        ROOT / "reader/intrinsic-motivation-en.html",
         "flow",
     ),
     (
@@ -391,9 +421,23 @@ PAGES = [
         "flow",
     ),
     (
+        # 経営学の考え方は、どこまで効くかの英語版（2026-12-25・Claude の訳・工事中）
+        ROOT / "knowledge/research/management-drivers/READER-management-drivers-en.md",
+        ROOT / "scripts/reader-management-drivers-en-template.html",
+        ROOT / "reader/management-drivers-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/mintzberg-schools/READER-mintzberg-schools.md",
         ROOT / "scripts/reader-mintzberg-schools-template.html",
         ROOT / "reader/mintzberg-schools.html",
+        "flow",
+    ),
+    (
+        # ミンツバーグの学派を、駆動源と創造の流れで見るの英語版（2026-12-25・Claude の訳・工事中）
+        ROOT / "knowledge/research/mintzberg-schools/READER-mintzberg-schools-en.md",
+        ROOT / "scripts/reader-mintzberg-schools-en-template.html",
+        ROOT / "reader/mintzberg-schools-en.html",
         "flow",
     ),
     (
@@ -865,10 +909,67 @@ PAGES = [
         "flow",
     ),
     (
+        # 負債の形とは（自作ライブラリ・工事中・noindex・2026-12-24）。五つの負債への当てはめは debt-shapes.html
+        ROOT / "knowledge/research/shape-of-debt/READER-shape-of-debt.md",
+        ROOT / "scripts/reader-shape-of-debt-template.html",
+        ROOT / "reader/shape-of-debt.html",
+        "flow",
+    ),
+    (
         # 負債の形を、技術・経営・心・理解に当てる（アダプタ・工事中・noindex・2026-12-20）。清算のページの比べる表を移した
         ROOT / "knowledge/research/debt-shapes/READER-debt-shapes.md",
         ROOT / "scripts/reader-debt-shapes-template.html",
         ROOT / "reader/debt-shapes.html",
+        "flow",
+    ),
+    (
+        # プロジェクトのデザインパターン：アダプター（やり方・工事中・noindex・2026-12-24）
+        ROOT / "knowledge/research/project-pattern-adapter/READER-project-pattern-adapter.md",
+        ROOT / "scripts/reader-project-pattern-adapter-template.html",
+        ROOT / "reader/project-pattern-adapter.html",
+        "flow",
+    ),
+    (
+        # プロジェクトのデザインパターン：ファサード（やり方・工事中・noindex・2026-12-24）
+        ROOT / "knowledge/research/project-pattern-facade/READER-project-pattern-facade.md",
+        ROOT / "scripts/reader-project-pattern-facade-template.html",
+        ROOT / "reader/project-pattern-facade.html",
+        "flow",
+    ),
+    (
+        # 創造の現状分析フレームワークの使い方：情報のデザインパターン（やり方・工事中・noindex・ほかのページからリンクしない・2026-12-26）
+        ROOT / "knowledge/research/creation-framework-patterns/READER-creation-framework-patterns.md",
+        ROOT / "scripts/reader-creation-framework-patterns-template.html",
+        ROOT / "reader/creation-framework-patterns.html",
+        "flow",
+    ),
+    (
+        # プロジェクトデザインの方法のデザイン（目次・工事中・noindex・2026-12-25）
+        ROOT / "knowledge/research/design-rules/READER-design-rules.md",
+        ROOT / "scripts/reader-design-rules-template.html",
+        ROOT / "reader/design-rules.html",
+        "flow",
+    ),
+    (
+        # こんなときは（困りごとからやり方を逆引きする目次・工事中・noindex・2026-12-26）
+        ROOT / "knowledge/research/what-to-use-when/READER-what-to-use-when.md",
+        ROOT / "scripts/reader-what-to-use-when-template.html",
+        ROOT / "reader/what-to-use-when.html",
+        "flow",
+    ),
+    (
+        # デザインルールとかデザインパターンとか、言葉をどう使い分けるの？（工事中・noindex・2026-12-25）。
+        # 表は design-words.json から <!--DESIGN-WORDS--> に差し込む。表（#dw-table）を、ほかのページから <!--DW:id--> の印の小窓で開く
+        ROOT / "knowledge/research/design-words/READER-design-words.md",
+        ROOT / "scripts/reader-design-words-template.html",
+        ROOT / "reader/design-words.html",
+        "flow",
+    ),
+    (
+        # プロジェクトデザインフローの作り方（はじめの題は「As-Is から To-Be への途中で、ずれに気づいたら」・工事中・noindex・2026-12-24）
+        ROOT / "knowledge/research/asis-tobe-loops/READER-asis-tobe-loops.md",
+        ROOT / "scripts/reader-asis-tobe-loops-template.html",
+        ROOT / "reader/asis-tobe-loops.html",
         "flow",
     ),
     (
@@ -1034,6 +1135,62 @@ PAGES = [
         "flow",
     ),
     (
+        # プロジェクトを設計する人のためのガイド：ほかのガイドと並べる案内（目次・工事中・noindex・2026-12-24・#285）
+        ROOT / "knowledge/research/similar-guides/READER-project-guides.md",
+        ROOT / "scripts/reader-project-guides-template.html",
+        ROOT / "reader/project-guides.html",
+        "flow",
+    ),
+    (
+        # OMG の Essence に接続する：ガイドの目次から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        ROOT / "knowledge/research/similar-guides/READER-guide-essence.md",
+        ROOT / "scripts/reader-guide-essence-template.html",
+        ROOT / "reader/guide-essence.html",
+        "flow",
+    ),
+    (
+        # PMI の Disciplined Agile に接続する：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        ROOT / "knowledge/research/similar-guides/READER-guide-da.md",
+        ROOT / "scripts/reader-guide-da-template.html",
+        ROOT / "reader/guide-da.html",
+        "flow",
+    ),
+    (
+        # IPMA の ICB4 に接続する：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        ROOT / "knowledge/research/similar-guides/READER-guide-icb4.md",
+        ROOT / "scripts/reader-guide-icb4-template.html",
+        ROOT / "reader/guide-icb4.html",
+        "flow",
+    ),
+    (
+        # Praxis Framework に接続する：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        ROOT / "knowledge/research/similar-guides/READER-guide-praxis.md",
+        ROOT / "scripts/reader-guide-praxis-template.html",
+        ROOT / "reader/guide-praxis.html",
+        "flow",
+    ),
+    (
+        # 欧州委員会の PM² に接続する：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        ROOT / "knowledge/research/similar-guides/READER-guide-pm2.md",
+        ROOT / "scripts/reader-guide-pm2-template.html",
+        ROOT / "reader/guide-pm2.html",
+        "flow",
+    ),
+    (
+        # デジタル庁の DS-120 に接続する：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        ROOT / "knowledge/research/similar-guides/READER-guide-ds120.md",
+        ROOT / "scripts/reader-guide-ds120-template.html",
+        ROOT / "reader/guide-ds120.html",
+        "flow",
+    ),
+    (
+        # 総務省の「プロジェクト憲章の作成」に接続する：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        ROOT / "knowledge/research/similar-guides/READER-guide-charter.md",
+        ROOT / "scripts/reader-guide-charter-template.html",
+        ROOT / "reader/guide-charter.html",
+        "flow",
+    ),
+    (
         # 管理手法のデザインの一つめのモジュール。部品の表は mind-state-words.json の words（ms-*。summary: false）から差し込む
         ROOT / "knowledge/research/flow-patterns/READER-method-stages.md",
         ROOT / "scripts/reader-method-stages-template.html",
@@ -1085,7 +1242,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 感情処理のプロセス（私の場合）。やり方のページ（proc・工事中・#282・2026-12-23）
+        # 感情処理のプロセス。やり方のページ（proc・工事中・#282・2026-12-23）
         ROOT / "knowledge/research/emotional-processing-mine/READER-emotional-processing-mine.md",
         ROOT / "scripts/reader-emotional-processing-mine-template.html",
         ROOT / "reader/emotional-processing-mine.html",
@@ -1137,6 +1294,27 @@ PAGES = [
         ROOT / "knowledge/research/fundamental-theorem-of-algebra/READER-fundamental-theorem-of-algebra.md",
         ROOT / "scripts/reader-fundamental-theorem-of-algebra-template.html",
         ROOT / "reader/fundamental-theorem-of-algebra.html",
+        "flow",
+    ),
+    (
+        # メタデザインとは（工事中・noindex・標準ライブラリ）。この語が何を指してきたかと、このサイトの扱う範囲との重なりを見る（2026-12-26）
+        ROOT / "knowledge/research/metadesign/READER-metadesign.md",
+        ROOT / "scripts/reader-metadesign-template.html",
+        ROOT / "reader/metadesign.html",
+        "flow",
+    ),
+    (
+        # デザインさせる方法。人や AI にデザインを任せるときのやり方（proc・工事中・2026-12-26）
+        ROOT / "knowledge/research/letting-design/READER-letting-design.md",
+        ROOT / "scripts/reader-letting-design-template.html",
+        ROOT / "reader/letting-design.html",
+        "flow",
+    ),
+    (
+        # メタデザインを、名前で読み分ける（アダプタ・工事中）。一般の使われ方と、このサイトの「〇〇のメタデザイン」を用語で読み分ける（2026-12-26）
+        ROOT / "knowledge/research/metadesign-names/READER-metadesign-names.md",
+        ROOT / "scripts/reader-metadesign-names-template.html",
+        ROOT / "reader/metadesign-names.html",
         "flow",
     ),
     (
@@ -1206,6 +1384,27 @@ PAGES = [
         "flow",
     ),
     (
+        # 決めることを、円と二つの軸で見る（仮案１）。自作ライブラリ（own-lib・工事中・#293・2026-12-25）
+        ROOT / "knowledge/research/decision-circle/READER-decision-circle.md",
+        ROOT / "scripts/reader-decision-circle-template.html",
+        ROOT / "reader/decision-circle.html",
+        "flow",
+    ),
+    (
+        # 意思決定のやり方。やり方のページ（proc・工事中・#293・2026-12-25）
+        ROOT / "knowledge/research/decision-guide/READER-decision-guide.md",
+        ROOT / "scripts/reader-decision-guide-template.html",
+        ROOT / "reader/decision-guide.html",
+        "flow",
+    ),
+    (
+        # いつ止めて、決めて、見直すか。意思決定のやり方の四つの問いを、五つの論に当てる（adapter・工事中・#293・2026-12-25）
+        ROOT / "knowledge/research/decision-stopping/READER-decision-stopping.md",
+        ROOT / "scripts/reader-decision-stopping-template.html",
+        ROOT / "reader/decision-stopping.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/nonaka-complement/READER-nonaka-complement.md",
         ROOT / "scripts/reader-nonaka-complement-template.html",
         ROOT / "reader/nonaka-complement.html",
@@ -1260,6 +1459,27 @@ PAGES = [
         "flow",
     ),
     (
+        # 構造類似とは（工事中・noindex・自作ライブラリ）。類推・アナロジーのうち、表面でなく構造が似ているものだけを指す語として分ける（2026-12-24）
+        ROOT / "knowledge/research/structural-similarity/READER-structural-similarity.md",
+        ROOT / "scripts/reader-structural-similarity-template.html",
+        ROOT / "reader/structural-similarity.html",
+        "flow",
+    ),
+    (
+        # 群盲象を評すとは（工事中・noindex・標準ライブラリ）。一つの対象にいくつもの見方がある形として読み、構造類似と分ける。起こりの話は ldd-drivers のコラムから移した（2026-12-24）
+        ROOT / "knowledge/research/blind-men-elephant/READER-blind-men-elephant.md",
+        ROOT / "scripts/reader-blind-men-elephant-template.html",
+        ROOT / "reader/blind-men-elephant.html",
+        "flow",
+    ),
+    (
+        # 聖人化：良い意味だけが残った言葉を集める（アダプタ）。六つの言葉の、もとの意味と今の使われ方を並べる（2026-12-24）
+        ROOT / "knowledge/research/saintification/READER-saintification.md",
+        ROOT / "scripts/reader-saintification-template.html",
+        ROOT / "reader/saintification.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/analogy/READER-analogy.md",
         ROOT / "scripts/reader-analogy-template.html",
         ROOT / "reader/analogy.html",
@@ -1307,6 +1527,13 @@ PAGES = [
         ROOT / "knowledge/research/psychological-safety/READER-psychological-safety-interpersonal.md",
         ROOT / "scripts/reader-psychological-safety-interpersonal-template.html",
         ROOT / "reader/psychological-safety-interpersonal.html",
+        "flow",
+    ),
+    (
+        # プロジェクトのガイドは、心の側をどこまで書いているか（工事中・アダプタ）。七つのガイドの言葉と「心理的安全性とは」をつなぐ（2026-12-24・#291）
+        ROOT / "knowledge/research/guides-mind/READER-guides-mind.md",
+        ROOT / "scripts/reader-guides-mind-template.html",
+        ROOT / "reader/guides-mind.html",
         "flow",
     ),
     (
@@ -1394,6 +1621,20 @@ PAGES = [
         ROOT / "knowledge/research/reader-shelves/READER-shelf-ai-society.md",
         ROOT / "scripts/reader-shelf-ai-society-template.html",
         ROOT / "reader/shelf-ai-society.html",
+        "flow",
+    ),
+    (
+        # プロジェクトのデザインパターンのやり方を並べた棚（2026-12-24）
+        ROOT / "knowledge/research/reader-shelves/READER-shelf-project-patterns.md",
+        ROOT / "scripts/reader-shelf-project-patterns-template.html",
+        ROOT / "reader/shelf-project-patterns.html",
+        "flow",
+    ),
+    (
+        # 現状分析のやり方を並べた棚（2026-12-24）
+        ROOT / "knowledge/research/reader-shelves/READER-shelf-situation-analysis.md",
+        ROOT / "scripts/reader-shelf-situation-analysis-template.html",
+        ROOT / "reader/shelf-situation-analysis.html",
         "flow",
     ),
     (
@@ -1517,10 +1758,31 @@ PAGES = [
         "flow",
     ),
     (
+        # UML全体図（2026-12-27・図だけのページ。並べ方は src/content/uml-overview.json を手で直す。図は src/ui/uml-overview.js）
+        ROOT / "knowledge/research/site-about/READER-uml-overview.md",
+        ROOT / "scripts/reader-uml-overview-template.html",
+        ROOT / "reader/uml-overview.html",
+        "flow",
+    ),
+    (
         # C4 で見る（2026-12-16。「このサイトのページの種類」の子。四つの見方の一つ）
         ROOT / "knowledge/research/site-about/READER-site-c4.md",
         ROOT / "scripts/reader-site-c4-template.html",
         ROOT / "reader/site-c4.html",
+        "flow",
+    ),
+    (
+        # デザインパターンを、このサイトに当てる（工事中・2026-12-24。「このサイトのページの種類」の子）
+        ROOT / "knowledge/research/site-about/READER-site-design-patterns.md",
+        ROOT / "scripts/reader-site-design-patterns-template.html",
+        ROOT / "reader/site-design-patterns.html",
+        "flow",
+    ),
+    (
+        # デザインパターンとは（工事中・2026-12-24）。このサイトへの当てはめは site-design-patterns.html
+        ROOT / "knowledge/research/design-patterns/READER-design-patterns.md",
+        ROOT / "scripts/reader-design-patterns-template.html",
+        ROOT / "reader/design-patterns.html",
         "flow",
     ),
     (
@@ -1686,11 +1948,25 @@ PAGES = [
         "flow",
     ),
     (
+        # 創造の現状分析フレームワークとはの英語版（2026-12-26・Claude の訳・検索に出す）
+        ROOT / "knowledge/research/creation-framework/READER-creation-framework-en.md",
+        ROOT / "scripts/reader-creation-framework-en-template.html",
+        ROOT / "reader/creation-framework-en.html",
+        "flow",
+    ),
+    (
         # 創造の現状分析フレームワーク（やり方）（工事中）。スケールを決め、五つの語に当て、気づきを置く
         # やり方のページ（proc）。枠の定義は creation-framework.html（2026-12-21）
         ROOT / "knowledge/research/creation-framework-use/READER-creation-framework-use.md",
         ROOT / "scripts/reader-creation-framework-use-template.html",
         ROOT / "reader/creation-framework-use.html",
+        "flow",
+    ),
+    (
+        # 創造の現状分析フレームワーク（やり方）の英語版（2026-12-26・Claude の訳・検索に出す）
+        ROOT / "knowledge/research/creation-framework-use/READER-creation-framework-use-en.md",
+        ROOT / "scripts/reader-creation-framework-use-en-template.html",
+        ROOT / "reader/creation-framework-use-en.html",
         "flow",
     ),
     (
@@ -1858,6 +2134,41 @@ PAGES = [
         ROOT / "knowledge/research/acceptance/READER-acceptance.md",
         ROOT / "scripts/reader-acceptance-template.html",
         ROOT / "reader/acceptance.html",
+        "flow",
+    ),
+    (
+        # 心の状態遷移（自作ライブラリ・下書き）。人やチームの動きを、行き来する五つの状態で見る（2026-12-27）
+        ROOT / "knowledge/research/state-loop/READER-state-loop.md",
+        ROOT / "scripts/reader-state-loop-template.html",
+        ROOT / "reader/state-loop.html",
+        "flow",
+    ),
+    (
+        # 心の現状は、どう動くのか（アダプタ・下書き・題は仮。2026-12-27）
+        ROOT / "knowledge/research/psyche-asis-loop/READER-psyche-asis-loop.md",
+        ROOT / "scripts/reader-psyche-asis-loop-template.html",
+        ROOT / "reader/psyche-asis-loop.html",
+        "flow",
+    ),
+    (
+        # ただ感じるとは（標準ライブラリ・工事中の下書き）。感じることを、指さすことの手前で切り出す（2026-12-26）
+        ROOT / "knowledge/research/just-feeling/READER-just-feeling.md",
+        ROOT / "scripts/reader-just-feeling-template.html",
+        ROOT / "reader/just-feeling.html",
+        "flow",
+    ),
+    (
+        # 自己受容とは（標準ライブラリ・工事中）。見かけだけのものと、腹に落ちたものの違いを見る（2026-12-26）
+        ROOT / "knowledge/research/self-acceptance/READER-self-acceptance.md",
+        ROOT / "scripts/reader-self-acceptance-template.html",
+        ROOT / "reader/self-acceptance.html",
+        "flow",
+    ),
+    (
+        # 受容と呼ばれるものを、深さで読み替える（アダプタ・工事中）。死の受容・ACT・諦めなどを、現実逃避から腹に落ちるまでのグラデーションに合わせて読む（2026-12-25・12-26 に組み直し）
+        ROOT / "knowledge/research/acceptance-names/READER-acceptance-names.md",
+        ROOT / "scripts/reader-acceptance-names-template.html",
+        ROOT / "reader/acceptance-names.html",
         "flow",
     ),
     (
@@ -2643,6 +2954,10 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     import method_conditions_markup
     body_md, mc_files = method_conditions_markup.expand(body_md)
     date_paths += [str(p) for p in mc_files]
+    # デザインの似た言葉の表と、小窓のリンク <!--DW:id--> は、一つの JSON から差し込む（2026-12-25）
+    import design_words_markup
+    body_md, dw_files = design_words_markup.expand(body_md)
+    date_paths += [str(p) for p in dw_files]
     # まとめ（2026-12-12）：<!--SUMMARY:page:page|embed--> を、正本の <page>-summary.json から組む。図の印を出すので、概念ページの前に呼ぶ
     import summary_markup
     body_md, sm_files = summary_markup.expand(body_md)
@@ -2663,6 +2978,10 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     # C4 と UML の数・図・一覧（site-c4・site-uml）は、公開の HTML から組む（2026-12-23）
     import site_shape_markup
     body_md = site_shape_markup.expand(body_md)
+    # UML全体図の一覧と読み方は、手で直す並べ方の JSON から入れる（2026-12-27）
+    import uml_overview
+    body_md, uo_files = uml_overview.expand(body_md)
+    date_paths += [str(p) for p in uo_files]
     # 魔導書・ゲームワールドモデルの名前に読み替えた図は、元の図と原稿の辞書から組む（2026-12-23）
     if "<!-- grimoire-figure" in body_md:
         import importlib
@@ -3000,6 +3319,7 @@ HANDOVER_TEXT = {
 # 並びの案内（2026-12-16）。
 # 棚（READER-shelf-*.md）の箇条に載るページに、その棚へ戻るリンクと、同じ棚の前後のページへのリンクを置く。
 # DITA の map の入れ子から生まれる parent・previous・next のリンクに当たる。棚の箇条の順が並びの順。
+# ノート集の棚（<!--ARTICLE-CARDS--> の棚）は、箇条の代わりに ai-collab-articles.json の articles の順を読む（2026-12-24）。
 # 棚の箇条の行の頭のリンク（「- [題](x.html)」）だけを数え、文の中のリンクは数えない。置き場は本文（article）の後・footer の前
 SHELF_DIR = ROOT / "knowledge/research/reader-shelves"
 TRAIL_TEXT = {
@@ -3029,6 +3349,14 @@ def shelves() -> list:
                     continue
                 seen.add(path)
                 items.append((re.sub(r"[*_`]", "", m.group(1)), path))
+            if "<!--ARTICLE-CARDS-->" in text:
+                lang = "en" if md.stem.endswith("-en") else "ja"
+                for art in json.loads((SHELF_DIR / "ai-collab-articles.json").read_text(encoding="utf-8"))["articles"]:
+                    path = shelf_html.parent / art[lang] if lang in art else None
+                    if path and path.exists():
+                        # 題は og:title から取る（h1 には版の数が入る）。副題（「 — 」の後）は付けない
+                        og = re.search(r'<meta property="og:title" content="([^"]+)"', path.read_text(encoding="utf-8"))
+                        items.append((htmllib.unescape(og.group(1)).split(" — ")[0].strip(), path.resolve()))
             _SHELVES.append((head.group(1).strip(), shelf_html, items))
     return _SHELVES
 
@@ -3146,6 +3474,8 @@ GLOSSARY_OUT = ROOT / "reader/glossary.html"
 def main() -> None:
     # おまけの魔導書の図は、ナレッジタイプの図を辞書の表で置き換えて作る。図の直しに追うため、先に作り直す（2026-12-17）
     subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "build-grimoire-figure.py")], check=True)
+    # クラスと関連の線の JSON は、印が変わっていれば作り直す。UML全体図がこれを読む（2026-12-26）
+    subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "uml_relations.py")], check=True)
     for src, tpl, out, style in PAGES:
         if out == GLOSSARY_OUT:
             continue

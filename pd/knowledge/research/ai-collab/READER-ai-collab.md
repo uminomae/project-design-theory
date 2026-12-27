@@ -45,7 +45,7 @@ Claude は間違えることがあります。それでも今は、考えを広�
 
 <details><summary>使っている AI のモデル</summary>
 
-いまは、記述と調べを Claude Opus 5.5 に頼んでいます。2026 年 4 月までは Claude Opus 4.x を使っていて、pjdhiro はその日本語や推論に違和感を感じていました。
+いまは、記述と調べを Claude Opus 5.5 と 5.6 に頼んでいます。2026 年 4 月までは Claude Opus 4.x を使っていて、pjdhiro はその日本語や推論に違和感を感じていました。
 
 </details>
 
@@ -83,7 +83,7 @@ Claude は間違えることがあります。それでも今は、考えを広�
 
 ### テストケースと回帰テストに近い
 
-pjdhiro の判断を、期待する出力としてテストケースに書き、Claude が書いたものを、レビューのたびにそれと照らします。前に直した誤りがまたくり返されていないかを見るのが、回帰テストにあたります。pjdhiro の言い方では、長いサイトを作りながら、レビューのときの品質テストのようなものを組み立てている、ということになります。
+ソフトウェアのテストにたとえると、pjdhiro の判断を、期待する出力としてテストケースに書き、Claude が書いたものを、レビューのたびにそれと照らします。前に直した誤りがまたくり返されていないかを見るのが、回帰テストにあたります。pjdhiro の言い方では、長いサイトを作りながら、レビューのときの品質テストのようなものを組み立てている、ということになります。
 
 ### 自動の検査に移す
 
@@ -106,7 +106,7 @@ pjdhiro の判断を、期待する出力としてテストケースに書き、
 #### いつ使うか
 
 - このサイトの読み物を、誰がどう書いたものかを知ってから読みたいとき
-- AI協働のやり方を書いたほかの記事を読む前に、全体の進め方を押さえたいとき
+- AI協働のやり方を書いたほかのノートを読む前に、全体の進め方を押さえたいとき
 
 #### 一つに丸めない
 
@@ -129,6 +129,9 @@ pjdhiro の判断を、期待する出力としてテストケースに書き、
 <a class="reader-linkcard glow-link" href="ai-kabeuchi.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る</span><span class="reader-linkcard__sub">どの論も一面と見て重ねる構え・6 割の足場・論文の置き方・外れた所を原典で削り、ずれを書き留めること。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html</span></span>
 </a>
+<a class="reader-linkcard glow-link" href="ai-kabeuchi-self.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする</span><span class="reader-linkcard__sub">AI を人の平均的な読みとして使い、自分の判断の仕方を AI に先に予想させ、外れた所を自分の輪郭として書き留める一例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self.html</span></span>
+</a>
 <a class="reader-linkcard glow-link" href="../reader/love-trajectory.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">私というアプリを、読めるようにした一年</span><span class="reader-linkcard__sub">AI が膨らませたものを原典で削り、普通の言葉に直していった一年の軌跡。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory.html</span></span>
 </a>
@@ -142,7 +145,7 @@ pjdhiro のやり方を、視点の一つとして、ほかの人の研究と並
 </a>
 </div>
 
-AI協働のやり方を書いたほかの記事は、ガイドのページに並べています。
+AI協働のやり方を書いたほかのノートは、ガイドのページに並べています。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab.html">

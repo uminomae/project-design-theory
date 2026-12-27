@@ -1,5 +1,5 @@
 ---
-note: "Short English edition of READER-psyche-asis.md (condensed and translated by Claude on 2026-12-12 from the Japanese version 1.161; brought in line with the Japanese version 1.208 on 2026-12-13; on 2026-12-14 only the 81-cell table and the paragraph on the simpler version in #pa-81 were brought in line with the Japanese version 1.226, without changing the version shown on the page). It is not a full translation: it keeps the gist, the overview with its figures, the aim, the notice, the key points, the five steps with pjdhiro's comparisons, and the essentials of the closing chapter, and leaves out the listening asides, most link cards, most of the folds on ninja books and clinical research, the open questions and the notes on how the page was made (pjdhiro 2026-12-11). On 2026-12-22 the title was changed for English searchers, and the part \"Where to use it\" with an example made up by Claude was added to the overview of this English edition only. This English page is not kept in step with every change to the Japanese page. When it is updated, change the version and date in scripts/reader-psyche-asis-en-template.html. pjdhiro's words are only those already published on the Japanese page; each keeps the same source mark (出どころ) and is translated by Claude. Sources and links are the same as on the Japanese page. Links to pages that do not have an English version point to the Japanese page and say '(in Japanese)'."
+note: "Short English edition of READER-psyche-asis.md (condensed and translated by Claude on 2026-12-12 from the Japanese version 1.161; brought in line with the Japanese version 1.208 on 2026-12-13; on 2026-12-14 only the 81-cell table and the paragraph on the simpler version in #pa-81 were brought in line with the Japanese version 1.226, without changing the version shown on the page). It is not a full translation: it keeps the gist, the overview with its figures, the aim, the notice, the key points, the five steps with pjdhiro's comparisons, and the essentials of the closing chapter, and leaves out the listening asides, most link cards, most of the folds on ninja books and clinical research, the open questions and the notes on how the page was made (pjdhiro 2026-12-11). On 2026-12-22 the title was changed for English searchers, and the part \"Where to use it\" with an example made up by Claude was added to the overview of this English edition only. On 2026-12-26 one experience in #pa-merge and the rows on emotional processing in the table of roles were brought in line with the Japanese version, without changing the version shown on the page. This English page is not kept in step with every change to the Japanese page. When it is updated, change the version and date in scripts/reader-psyche-asis-en-template.html. pjdhiro's words are only those already published on the Japanese page; each keeps the same source mark (出どころ) and is translated by Claude. Sources and links are the same as on the Japanese page. Links to pages that do not have an English version point to the Japanese page and say '(in Japanese)'."
 ---
 # People Side of Current State Analysis: Five Views of the Mind
 
@@ -152,6 +152,10 @@ More: [What Is Shikan](shikan.html#sk-pjdhiro) (in Japanese).
 
 <strong>pjdhiro's view (translated by Claude):</strong> With the initialized mind, I thin the boundary between myself and the other, and feel as if fusing with them. I think it is what is called emotional contagion, mother–infant non-separation, transference, or the forming of rapport.<!--出どころ:発言 2026-12-11-->
 
+<a id="pa-contagion"></a>One thing that turned pjdhiro's attention to other people's feelings coming in was an experience at the sites of recovery work after the 2011 Great East Japan Earthquake.<!--出どころ:発言 2025-01-14-->
+
+<strong>pjdhiro's experience (translated by Claude):</strong> What struck me most were the moments when emotions entirely different from my own thoughts welled up. Those emotions came in naturally, as if flowing in from other people.<!--出どころ:発言 2025-01-14-->
+
 This step is only for looking at another person's mind. When looking at one's own mind (self-analysis), skip this step and go on to the next.
 
 - First merge, and feel from the other's side
@@ -210,9 +214,9 @@ Mimushi no jutsu (身虫の術), in the Yōnin volume of *Bansenshūkai*, is the
 
 <details><summary>In clinical research — the Enneagram and personality disorders</summary>
 
-Studies that check how the types correspond to personality disorders are still few. A review that looked at 104 independent samples rated the evidence for the reliability and validity of the ways of measuring the types as mixed (Hook and others, 2021). This page uses the Enneagram not for diagnosis, but as a frame for sharing concepts of the mind with others.
+Studies that check how the types correspond to personality disorders are still few. A review of the research concluded that the questionnaires for measuring the types are reasonably reliable, but that we should still be cautious about their validity (Sutton, 2012). This page uses the Enneagram not for diagnosis, but as a frame for sharing concepts of the mind with others.
 
-Sources: [Hook, Hall, Davis, Van Tongeren & Conner (2021)](https://doi.org/10.1002/jclp.23097) *Journal of Clinical Psychology* 77(4):865–883 (checked in the [abstract on PubMed](https://pubmed.ncbi.nlm.nih.gov/33332604/))
+Sources: [Sutton (2012)](https://repository.mmu.ac.uk/articles/journal_contribution/But_Is_It_Real_A_Review_of_Research_on_Enneagram/32436168) *Enneagram Journal* 5:5–20 (checked in the author's manuscript in the university repository, p. 10 of the manuscript)
 
 </details>
 
@@ -397,6 +401,7 @@ The page also says that acceptance, inclusion and empathy often seem to work bet
 |---|---|
 | The present state of a person's mind | This page |
 | The technique of initializing the observer's mind itself | [What is shikan](shikan.html) (in Japanese) |
-| Receiving, sorting and digesting emotions that arise | [What is emotional processing](emotional-processing.html) (in Japanese) |
+| The structure of receiving, digesting and passing on emotions that arise | [The process of emotional processing](emotional-processing-mine.html) (in Japanese) |
+| What the term emotional processing means | [What is emotional processing](emotional-processing.html) (in Japanese) |
 | A way of thinking driven by the lack or discomfort felt in the body | [Kesson-driven thinking](../ks/) (in Japanese) |
 | Other pages that fill the space between | The guide [Interpersonal skills](interpersonal-skills.html) (in Japanese) |

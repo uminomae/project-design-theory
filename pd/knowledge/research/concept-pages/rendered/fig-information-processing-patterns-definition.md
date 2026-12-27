@@ -4,7 +4,7 @@
 - ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
 - クラス：「情報処理のデザインパターン」
 - 性質（属性）：「何か」「記号の面からの読み方」
-- つながり（関連）：「感情処理」
+- つながり（関連）：「記号情報処理」
 - 区別するもの：「情報処理」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -14,7 +14,7 @@
 <p class="fig-title"><b>情報処理のデザインパターンのクラス図</b> <a class="info-i" href="#fig-information-processing-patterns-definition-props" aria-label="情報処理のデザインパターンのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-information-processing-patterns-definition" data-zoom data-zoom-title="情報処理のデザインパターンのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 370" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="情報処理のデザインパターンのクラス。性質は、何か（情報を受けて、変えて、渡すやり方に、何度も現れる型）・記号の面からの読み方（このサイトの情報処理・ソフトウェアのデザインパターン・認知科学の記号処理）。情報処理へ «区別»（語の定義は、概念ページ「情報処理とは」が受け持つ）。感情処理へ関連の線。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 370" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="情報処理のデザインパターンのクラス。性質は、何か（情報を受けて、変えて、渡すやり方に、何度も現れる型）・記号の面からの読み方（三つを同じ重さで）。情報処理へ «区別»（語の定義は、概念ページ「情報処理とは」が受け持つ）。記号情報処理へ関連の線（解読・解釈・符号化の流れ）。">
 <rect width="1440" height="370" fill="#ffffff"/>
 <rect x="546.4" y="110" width="587.2" height="190" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">情報処理のデザインパターン</text>
@@ -29,9 +29,9 @@
 <rect class="uml-link__hit" x="552.4" y="241" width="575.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="564.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">記号の面からの読み方 = 三つを同じ重さで</text>
 </a>
-<a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
+<a class="uml-link" href="symbolic-processing.html" aria-label="記号情報処理のページへ"><title>記号情報処理のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">記号情報処理</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">解読・解釈・符号化の流れ</text>

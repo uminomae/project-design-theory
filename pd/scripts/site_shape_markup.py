@@ -12,8 +12,12 @@ import json
 import os
 import posixpath
 import re
+import sys
 from collections import Counter
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from unlinked_pages import UNLINKED  # noqa: E402
 
 REPO = Path(__file__).resolve().parents[2]
 KINDS = (("目次", "map"), ("やり方", "proc"), ("標準ライブラリ", "std-lib"), ("自作ライブラリ", "own-lib"),
@@ -24,7 +28,7 @@ KIND_NAME = {v: n for n, v in KINDS}
 COMMON = {"reader-menu", "reader-app", "reader-flow", "reader-peek", "reader-import", "app"}
 RUN = {"reader-microworlds", "reader-run", "reader-quiz", "reader-gravity-love"}
 SCREEN = {"reader-screener"}
-PICK = {"article-cards", "reader-release-map"}
+PICK = {"article-cards", "entry-filter", "reader-release-map"}
 # 入口は設計書 §8.3 が決めた一覧
 ENTRY = ("index.html", "reader/about.html", "reader/glossary.html", "reader/susumekata.html", "reader/psyche-asis-summary.html")
 FACES = (("ファイル", ("derive", "run", "draw", "redirect")), ("使われ方", ("package", "entry", "measure", "pick")),
@@ -39,7 +43,7 @@ HOW = {
     "derive": "正本の原稿と雛形から作る", "run": "触る・動かすコードを読み込む", "draw": "ページだけの図のコードを読み込む",
     "redirect": "今までの URL から送る", "package": "ナレッジタイプが目次のページ",
     "entry": "HOME・このサイトについて・用語集・概論・心の現状分析手法のまとめ（＋llms.txt）", "measure": "スクリーナー",
-    "pick": "カードや升目を絞り込む", "import": "小窓で呼ぶ側", "depend": "概念ページの台帳", "en": "<code>-en</code>",
+    "pick": "カードや升目を絞り込む", "import": "小窓で呼ぶ側", "depend": "ほかのページが語の意味を頼る概念ページ", "en": "<code>-en</code>",
     "tr": "<code>translations/</code>", "refine": "<code>-hs</code>・<code>-summary</code>"}
 MARKS = ("class", "operations", "interface", "tests", "results", "instances")  # 論の概念の UML の印（設計書 §8.1）
 # component の図の矢：(から, へ): (線, 数の字の x, y, 寄せ)。箱の位置は READER-site-c4.md の SVG にある
@@ -281,6 +285,9 @@ def uml_pages(mark, kind):
             continue
         if f == "reader/site-uml.html":
             out.append("このページ（下の「使う標準の印」）")
+            continue
+        if name in UNLINKED:
+            out.append(esc(p["title"]))
             continue
         at = f"#fig-{name}-uml" if f'id="fig-{name}-uml"' in p["src"] else ""
         out.append(f'<a href="{posixpath.relpath(f, "reader")}{at}">{esc(p["title"])}</a>')

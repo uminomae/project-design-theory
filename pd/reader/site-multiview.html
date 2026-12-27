@@ -39,6 +39,7 @@
     <meta name="pd-dita-note" content="読む：pdSiteGuide：四つの見方（ナレッジタイプ・C4・UML・DITA）の答えと、並べて分かること二つ（偏りの重なりと食い違い）、四つの見方に収まらない所、pjdhiro の三つの読み（設計図書・PM への武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方の表">
     <meta name="pd-adapts-hub" content="このサイトを、四つの設計の描き方で読む">
     <meta name="pd-adapts-members" content="reader/site-knowledge-type.html | reader/site-c4.html | reader/site-uml.html | reader/site-dita.html">
+    <meta name="pd-adapts-ground" content="same-object | ナレッジタイプ・C4・UML・DITA の四つの見方が、同じこのサイトを、働き・置き場・つながり・中身の形から描いている">
     <title>このサイトを、四つの設計の描き方で読む | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/site-multiview.html">
     <link rel="icon" href="../favicon.ico">
@@ -53,7 +54,7 @@
     <meta name="twitter:title" content="このサイトを、四つの設計の描き方で読む">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-19">
-    <meta property="article:modified_time" content="2026-12-23">
+    <meta property="article:modified_time" content="2026-12-27">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -73,7 +74,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/site-multiview.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-19",
-          "dateModified": "2026-12-23",
+          "dateModified": "2026-12-27",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "このサイトのページの種類"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -97,14 +98,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-23<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-27<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/READER-site-multiview.md">GitHub の原稿</a><br>
                 注記：まだ途中のページです。
             </div>
             <header class="reader-hero">
-                <h1>このサイトを、四つの設計の描き方で読む <span class="reader-version" data-reader-version="1.017" title="版。直すたびに 0.001 上がります">ver. 1.017</span></h1>
+                <h1>このサイトを、四つの設計の描き方で読む <span class="reader-version" data-reader-version="1.018" title="版。直すたびに 0.001 上がります">ver. 1.018</span></h1>
                 <p class="reader-subtitle">四つの見方と三つの読みを並べて分かること</p>
             </header>
             <article class="reader-article prose-block">
@@ -178,23 +179,33 @@
 <figure class="glow-card reader-figure concept-figure" id="fig-site-multiview-uml" data-zoom data-zoom-title="四つの見方の約束の図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 382" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「このサイトを、四つの設計の描き方で読む」約束と、それを満たす四つの見方の図。">
 <rect width="100%" height="100%" fill="#ffffff"/>
+<a class="uml-link" href="#四つの見方はそれぞれ何と答えるか" aria-label="約束「このサイトを、四つの設計の描き方で読む」の章へ"><title>約束「このサイトを、四つの設計の描き方で読む」の章へ</title>
 <rect x="380" y="20" width="440" height="112" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
-<text x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">このサイトを、四つの設計の描き方で読む</text>
+<text class="uml-link__name" x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">このサイトを、四つの設計の描き方で読む</text>
 <line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
 <text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">このサイトで()</text>
+</a>
 <path d="M165.0,262 L600.0,148" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#ナレッジタイプ" aria-label="「ナレッジタイプ」の章へ"><title>「ナレッジタイプ」の章へ</title>
 <rect x="40.0" y="262" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="165.0" y="297" font-size="18" text-anchor="middle" fill="#0f172a">ナレッジタイプ</text>
+<text class="uml-link__name" x="165.0" y="297" font-size="18" text-anchor="middle" fill="#0f172a">ナレッジタイプ</text>
+</a>
 <path d="M455.0,262 L600.0,148" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#c4" aria-label="「C4」の章へ"><title>「C4」の章へ</title>
 <rect x="330.0" y="262" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="455.0" y="297" font-size="18" text-anchor="middle" fill="#0f172a">C4</text>
+<text class="uml-link__name" x="455.0" y="297" font-size="18" text-anchor="middle" fill="#0f172a">C4</text>
+</a>
 <path d="M745.0,262 L600.0,148" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#uml" aria-label="「UML」の章へ"><title>「UML」の章へ</title>
 <rect x="620.0" y="262" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="745.0" y="297" font-size="18" text-anchor="middle" fill="#0f172a">UML</text>
+<text class="uml-link__name" x="745.0" y="297" font-size="18" text-anchor="middle" fill="#0f172a">UML</text>
+</a>
 <path d="M1035.0,262 L600.0,148" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#dita" aria-label="「DITA」の章へ"><title>「DITA」の章へ</title>
 <rect x="910.0" y="262" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1035.0" y="297" font-size="18" text-anchor="middle" fill="#0f172a">DITA</text>
+<text class="uml-link__name" x="1035.0" y="297" font-size="18" text-anchor="middle" fill="#0f172a">DITA</text>
+</a>
 <path d="M590.0,148 L600.0,132 L610.0,148 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
 <text x="600.0" y="362" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。下の箱は、それぞれの見方の章</text>
 </svg>
@@ -223,7 +234,7 @@
 <p>一つは、偏りの重なりです。DITA で語の説明と原典の訳に当たるページは、ナレッジタイプではライブラリに入ります。DITA でこの二つが多いことは、ライブラリが多いことを、中身の形の側から見たものかもしれません。ただし、どちらの見方も、概念を説明するページか、原典の訳かを手がかりに分けています。別々に確かめた二つの証拠が、そろったわけではありません。</p>
 <p>もう一つは、見方どうしの食い違いです。アダプタは、外の論や一般の語をこのサイトの切り口へつなぐ働きで、一つの種類にまとまります。同じページを DITA で見ると、概念の説明・このサイトの案内・一覧などの、いくつもの型に分かれます。つなぐ働きは同じでも、つなぎ方を書く形はページごとに違います。</p>
 <p>一枚の中でも、同じことが起きます。DITA では主の型を一つ選びますが、中に別の型の節を持つページもあります。一枚に当てた一つの種類や型は、そのページの主な働きや形です。ほかの働きや形は、種類や型ごとの枚数には出てきません。</p>
-<p>枚数：このサイトの日本語の公開ページ 266 枚（転送などの種類の外を除く）の印から数えました。ライブラリは 159 枚です。語の説明の 85 枚は、全部がライブラリに入ります。原典の訳の 29 枚は、全部がライブラリに入ります。アダプタ 26 枚は、DITA では 7 種類の型に分かれます。中に別の型の節を持つページは 75 枚です。</p>
+<p>枚数：このサイトの日本語の公開ページ 304 枚（転送などの種類の外を除く）の印から数えました。ライブラリは 170 枚です。語の説明の 95 枚は、全部がライブラリに入ります。原典の訳の 29 枚は、全部がライブラリに入ります。アダプタ 33 枚は、DITA では 7 種類の型に分かれます。中に別の型の節を持つページは 82 枚です。</p>
 
 </div></details><details class="sec" id="四つの見方に収まらない所" open><summary><h2 class="sec-h2">四つの見方に収まらない所</h2></summary><div class="secbody">
 

@@ -11,7 +11,7 @@
 - 呼ぶ先（calls）：本文（article、無いかリンクが無ければ main、それも無ければ body）から、ほかの公開のページへのリンク。
 - 一つのファイルに全部のページが載るので、取り込み（merge）で食い違ったら、どちらかを取らずに作り直して取る。
 - 親（parents）：目次（map）のページのうち、このページを呼ぶもの。
-- 束ねる約束とつなぐもの（adapts・itemAdapters）：アダプタの head の pd-adapts-hub・pd-adapts-members と、目次の pd-adapts-items が指す JSON から（2026-12-18）。
+- 束ねる約束とつなぐもの（adapts・itemAdapters）：アダプタの head の pd-adapts-hub・pd-adapts-members・pd-adapts-ground（なぜつなげるのか・2026-12-24）と、目次の pd-adapts-items が指す JSON から（2026-12-18）。
 - ほかの一覧との役の違い：docs/page-ledger.md は作業者向けの状態の台帳、pd/llms.txt は LLM 向けの散文の案内、
   pd/src/content/search-index.json はサイト内検索の索引。
 
@@ -161,7 +161,9 @@ def schema():
             "adapts": {
                 "type": "object", "required": ["hub", "members"],
                 "properties": {"hub": {"type": "string", "description": "束ねる約束（ページの «interface» の名）"},
-                               "members": {"type": "array", "items": {"type": "string"}, "description": "約束でつなぐもの。公開のページなら URL、ほかは名。並びに向きは無い"}},
+                               "members": {"type": "array", "items": {"type": "string"}, "description": "約束でつなぐもの。公開のページなら URL、ほかは名。並びに向きは無い"},
+                               "ground": {"type": "object", "required": ["kind", "note"], "description": "<meta name=\"pd-adapts-ground\">。なぜつなげるのか。設計図書 §6",
+                                          "properties": {"kind": {"enum": ["same-object", "same-form", "frame", "same-word"]}, "note": {"type": "string"}}}},
             },
         },
         "type": "object",
@@ -194,7 +196,7 @@ def pages():
             "status": meta(s, "pd-page-status"),
             "ditaType": meta(s, "pd-dita-type"),
             "version": ver.group(1) if ver else None,
-            "_hub": meta(s, "pd-adapts-hub"), "_members": meta(s, "pd-adapts-members"), "_items": meta(s, "pd-adapts-items"),
+            "_hub": meta(s, "pd-adapts-hub"), "_members": meta(s, "pd-adapts-members"), "_items": meta(s, "pd-adapts-items"), "_ground": meta(s, "pd-adapts-ground"),
         })
         raw[u] = body_part(s)
     known = {r["url"] for r in recs}
@@ -226,11 +228,14 @@ def pages():
                 out.append(x)
         return out
     for r in recs:
-        hb, mb, it = r.pop("_hub"), r.pop("_members"), r.pop("_items")
+        hb, mb, it, gr = r.pop("_hub"), r.pop("_members"), r.pop("_items"), r.pop("_ground")
         if r["knowledgeType"] == "adapter" and not (hb and mb):
             print(f"知らせ：{r['path']}：アダプタなのに、head に pd-adapts-hub・pd-adapts-members が無い", file=sys.stderr)
         if hb or mb:
             r["adapts"] = {"hub": hb or "", "members": side(mb or "", r["path"])}
+            if gr:
+                kind, _, note = gr.partition(" | ")
+                r["adapts"]["ground"] = {"kind": kind, "note": note}
         if it:
             d = json.load(open(os.path.join(REPO, it), encoding="utf-8"))
             a = d["adapts"]

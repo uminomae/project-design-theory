@@ -27,6 +27,8 @@ KINDS = {"std-lib": ("標準ライブラリ", "#1d4ed8"), "own-lib": ("自作ラ
          "map": ("目次", "#475569")}
 
 
+from uml_class_marks import wrap  # noqa: E402
+
 def _names(pages):
     """箱に書く題。副題を落とし、落とすと同じになる題どうしは、副題を残す"""
     full = {s: re.split(r" \| ", p["title"] or s)[0].strip() for s, p in pages.items()}
@@ -160,13 +162,13 @@ def draw(md, start):
         size = min(16 if big else fs, (bw - 14) / max(em(name), 1))
         if s:
             url = pages[s]["url"] or ""  # cs・ks などのページへも、置いてある所からの道で飛ばす（2026-12-24）
-            at = url.removeprefix(BASE) if url.startswith(BASE) else f"reader/{s}.html"
-            href = posixpath.relpath(at, "reader")
-            o.append(f'<a href="{href}">')
+            dst = url.removeprefix(BASE) if url.startswith(BASE) else f"reader/{s}.html"
+            href = posixpath.relpath(dst, "reader")
+            at = len(o)
         o.append(f'<rect x="{x}" y="{yy - h / 2:.1f}" width="{bw}" height="{h}" rx="{0 if kind == "手法" else 4}" fill="{"#f0fdfa" if kind == "先" else "#ffffff"}" stroke="{color}" stroke-width="{1.8 if big else 1.1}"/>')
         text(x + 7, yy + size * 0.36, name, round(size, 1), fill="#0f172a", **({"font_weight": "bold"} if big else {}))
         if s:
-            o.append("</a>")
+            o[at:] = wrap(href, f"「{names[s]}」のページへ", o[at:])
         return yy, kind in ("操作", "先") or bool(s and (up is None or frozenset((up, s)) in uml)), color
     mids = []
     for g in groups:

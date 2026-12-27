@@ -64,7 +64,7 @@
     <meta name="twitter:description" content="AI 壁打ちを、調べることや知ることに使う一例。どの論も AI の答えも、群盲象を評すように一面と見て、遠い面を重ね、そのあいだに全体の形を指し示す。たとえ 6 割ほどしか当たっていなくても、足場になる。外れた所は原典に当たって削り、判断のずれを書き留めて AI が毎回読む指示に入れる。pjdhiro のやり方を、一事例として切り取ったページ。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-13">
-    <meta property="article:modified_time" content="2026-12-23">
+    <meta property="article:modified_time" content="2026-12-25">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -84,7 +84,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-13",
-          "dateModified": "2026-12-23",
+          "dateModified": "2026-12-25",
           "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "AI 壁打ち"}, {"@type": "Thing", "name": "群盲象を評す"}, {"@type": "Thing", "name": "AI 協働"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -113,13 +113,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、執筆しています。</b>最終更新：2026-12-23<br>
-                最終レビュー：まだ受けていません。<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、執筆しています。</b>最終更新：2026-12-25<br>
+                最終レビュー：Claude Fable 5.2・2026-12-25・<a href="https://github.com/uminomae/project-design-theory/blob/0286e5c92b45669ea036ccef0af231c4dcba3b63/pd/knowledge/research/ai-kabeuchi/READER-ai-kabeuchi.md">ver. 1.062</a>。<br>
                 状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-kabeuchi/READER-ai-kabeuchi.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る <span class="reader-version" data-reader-version="1.061" title="版。直すたびに 0.001 上がります">ver. 1.061</span></h1>
+                <h1>AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る <span class="reader-version" data-reader-version="1.062" title="版。直すたびに 0.001 上がります">ver. 1.062</span></h1>
                 <p class="reader-subtitle">AI 協働のやり方：調べること・知ることに、AI を使う</p>
             </header>
             <article class="reader-article prose-block">
@@ -145,7 +145,7 @@ AI は間違えることがあるのに、なぜ AI 壁打ちを、調べるこ�
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-<p>pjdhiro は、AI と多くの分野の論を集め、一つずつを象の一面として並べます。どれも間違えてはいないが、どれもどこか間違えている、という見方です。</p>
+<p>pjdhiro は、AI との壁打ちで多くの分野の論を集め、AI の答えも論も、一つずつを象の一面として並べます。どれも間違えてはいないが、どれもどこか間違えている、という見方です。</p>
 <p>並べた面を重ねると、全体の形の芯はここではないか、と指せる所が出てくることがあります。AI に洞察を促せないかと試行錯誤している、今のやり方です。</p>
 <p>一つずつの面の外れた所は、そのままにせず、二つの手を打ちます。</p>
 <ol class="reader-lead__list">
@@ -175,64 +175,117 @@ AI は間違えることがあるのに、なぜ AI 壁打ちを、調べるこ�
 <p class="fig-title"><b>AI 壁打ちでの調べものを、一つのクラスとして描いた図</b> <a class="info-i" href="#fig-ai-kabeuchi-uml-props" aria-label="AI 壁打ちでの調べものを、一つのクラスとして描いた図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-ai-kabeuchi-uml" data-zoom data-zoom-title="AI 壁打ちでの調べものを、一つのクラスとして描いた図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 630" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="AI 壁打ちでの調べものを、一つのクラスとして描いた図。行う人は pjdhiro。操作は順に五つ。1 どの論も、象の一面として並べる（向ける先は、論と、AI の答え）、2 重ねて、言葉にし得ない所を指し示す（並べた面）、3 原典に当たって削る（AI の書いたもの）、4 ずれを書き留め、毎回読む指示に入れる（判断のずれ）、5 くり返す誤りは、自動の検査に移す（くり返した誤り）。左に、章が案内するページが並ぶ。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 824" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="AI 壁打ちでの調べものを、一つのクラスとして描いた図。行う人は pjdhiro。操作は順に五つ。1 どの論も、象の一面として並べる（向ける先は、論と、AI の答え）、2 重ねて、言葉にし得ない所を指し示す（並べた面）、3 原典に当たって削る（AI の書いたもの）、4 ずれを書き留め、毎回読む指示に入れる（判断のずれ）、5 くり返す誤りは、自動の検査に移す（くり返した誤り）。左に、章が案内するページが並ぶ。">
 <rect width="100%" height="100%" fill="#ffffff"/>
-<text x="30" y="174" font-size="17" fill="#64748b">本文が指すページ 10 枚</text>
-<rect x="30" y="190" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="213" font-size="15" fill="#0f172a">認知の降伏とは</text>
-<rect x="30" y="230" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="245" font-size="13" fill="#0f172a">昔から積もった理解負債は、AI</text>
-<text x="40" y="260" font-size="13" fill="#0f172a">で清算されるのか</text>
-<rect x="30" y="270" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="293" font-size="15" fill="#0f172a">共感とは</text>
-<rect x="30" y="310" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="325" font-size="13" fill="#0f172a">Vibe to Code と並べて見る、pjdhiro</text>
-<text x="40" y="340" font-size="13" fill="#0f172a">のやり方</text>
-<rect x="30" y="350" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="373" font-size="15" fill="#0f172a">プロジェクトデザインとは</text>
-<rect x="30" y="390" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="413" font-size="15" fill="#0f172a">洞察とは</text>
-<rect x="30" y="430" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="453" font-size="15" fill="#0f172a">三つの軸で照らすとは</text>
-<rect x="30" y="470" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="493" font-size="15" fill="#0f172a">情報処理とは</text>
-<rect x="30" y="510" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="533" font-size="13" fill="#0f172a">私というアプリを、読めるようにした一年</text>
-<rect x="30" y="550" width="300" height="34" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="40" y="573" font-size="15" fill="#0f172a">AI協働の進め方</text>
-<path d="M600,368.5 C505,368.5 537,407.0 442,407.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
-<path d="M442,407.0 H330" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,402.0 L330,407.0 L342,412.0" fill="none" stroke="#c2410c" stroke-width="1.5"/><text x="390.0" y="402.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
-<path d="M600,368.5 C505,368.5 537,447.0 442,447.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
-<path d="M442,447.0 H330" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,442.0 L330,447.0 L342,452.0" fill="none" stroke="#c2410c" stroke-width="1.5"/><text x="390.0" y="442.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
-<path d="M600,413.5 C505,413.5 537,487.0 442,487.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/>
-<path d="M442,487.0 H330" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,482.0 L330,487.0 L342,492.0" fill="none" stroke="#15803d" stroke-width="1.5"/><text x="390.0" y="482.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
-<path d="M600,413.5 C505,413.5 537,527.0 442,527.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/>
-<path d="M442,527.0 H330" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,522.0 L330,527.0 L342,532.0" fill="none" stroke="#15803d" stroke-width="1.5"/><text x="390.0" y="522.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
-<path d="M600,323.5 C505,323.5 537,567.0 442,567.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
-<path d="M600,458.5 C505,458.5 537,567.0 442,567.0" fill="none" stroke="#a21caf" stroke-width="1.5" stroke-dasharray="6 4"/>
-<path d="M600,503.5 C505,503.5 537,567.0 442,567.0" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/>
-<path d="M442,567.0 H330" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,562.0 L330,567.0 L342,572.0" fill="none" stroke="#475569" stroke-width="1.5"/><circle cx="442" cy="567.0" r="3.5" fill="#475569"/><text x="390.0" y="562.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
-<path d="M600,274.5 C490,274.5 502,207.0 442,207.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
-<path d="M600,274.5 C490,274.5 502,247.0 442,247.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
-<path d="M600,274.5 C490,274.5 502,287.0 442,287.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
-<path d="M600,274.5 C490,274.5 502,327.0 442,327.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
-<path d="M600,274.5 C490,274.5 502,367.0 442,367.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
-<rect x="600" y="246.5" width="640" height="287" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="920.0" y="282.5" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">AI 壁打ちでの調べもの</text><line x1="600" y1="298.5" x2="1240" y2="298.5" stroke="#334155" stroke-width="2"/>
-<rect x="600" y="312.5" width="6" height="22" fill="#1d4ed8"/>
-<text x="616" y="329.5" font-size="18" fill="#0f172a">1. どの論も、象の一面として並べる(論と、AI の答え)</text>
-<rect x="600" y="357.5" width="6" height="22" fill="#c2410c"/>
-<text x="616" y="374.5" font-size="18" fill="#0f172a">2. 重ねて、言葉にし得ない所を指し示す(並べた面)</text>
-<rect x="600" y="402.5" width="6" height="22" fill="#15803d"/>
-<text x="616" y="419.5" font-size="18" fill="#0f172a">3. 原典に当たって削る(AI の書いたもの)</text>
-<rect x="600" y="447.5" width="6" height="22" fill="#a21caf"/>
-<text x="616" y="464.5" font-size="18" fill="#0f172a">4. ずれを書き留め、毎回読む指示に入れる(判断のずれ)</text>
-<rect x="600" y="492.5" width="6" height="22" fill="#0e7490"/>
-<text x="616" y="509.5" font-size="18" fill="#0f172a">5. くり返す誤りは、自動の検査に移す(くり返した誤り)</text>
+<text x="30" y="174" font-size="17" fill="#64748b">本文が指すページ 11 枚</text>
+<a class="uml-link" href="../reader/cognitive-surrender.html" aria-label="「認知の降伏とは」のページへ"><title>「認知の降伏とは」のページへ</title>
+<rect x="30" y="190" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="219" font-size="15" fill="#0f172a">認知の降伏とは</text>
+<path transform="translate(310 194) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="../reader/comprehension-debt.html" aria-label="「昔から積もった理解負債は、AI で清算されるのか」のページへ"><title>「昔から積もった理解負債は、AI で清算されるのか」のページへ</title>
+<rect x="30" y="244" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="264" font-size="13" fill="#0f172a">昔から積もった理解負債は、AI</text>
+<text class="uml-link__name" x="40" y="280" font-size="13" fill="#0f172a">で清算されるのか</text>
+<path transform="translate(310 248) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="../reader/empathy.html" aria-label="「共感とは」のページへ"><title>「共感とは」のページへ</title>
+<rect x="30" y="298" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="327" font-size="15" fill="#0f172a">共感とは</text>
+<path transform="translate(310 302) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="../reader/vibe-to-code.html" aria-label="「Vibe to Code と並べて見る、pjdhiro のやり方」のページへ"><title>「Vibe to Code と並べて見る、pjdhiro のやり方」のページへ</title>
+<rect x="30" y="352" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="372" font-size="13" fill="#0f172a">Vibe to Code と並べて見る、pjdhiro</text>
+<text class="uml-link__name" x="40" y="388" font-size="13" fill="#0f172a">のやり方</text>
+<path transform="translate(310 356) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="../reader/what-is-project-design.html" aria-label="「プロジェクトデザインとは」のページへ"><title>「プロジェクトデザインとは」のページへ</title>
+<rect x="30" y="406" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="435" font-size="15" fill="#0f172a">プロジェクトデザインとは</text>
+<path transform="translate(310 410) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="../reader/blind-men-elephant.html" aria-label="「群盲象を評すとは」のページへ"><title>「群盲象を評すとは」のページへ</title>
+<rect x="30" y="460" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="489" font-size="15" fill="#0f172a">群盲象を評すとは</text>
+<path transform="translate(310 464) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="../reader/insight.html" aria-label="「洞察とは」のページへ"><title>「洞察とは」のページへ</title>
+<rect x="30" y="514" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="543" font-size="15" fill="#0f172a">洞察とは</text>
+<path transform="translate(310 518) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="../reader/three-axes.html" aria-label="「三つの軸で照らすとは」のページへ"><title>「三つの軸で照らすとは」のページへ</title>
+<rect x="30" y="568" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="597" font-size="15" fill="#0f172a">三つの軸で照らすとは</text>
+<path transform="translate(310 572) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="../reader/information-processing.html" aria-label="「情報処理とは」のページへ"><title>「情報処理とは」のページへ</title>
+<rect x="30" y="622" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="651" font-size="15" fill="#0f172a">情報処理とは</text>
+<path transform="translate(310 626) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="../reader/love-trajectory.html" aria-label="「私というアプリを、読めるようにした一年」のページへ"><title>「私というアプリを、読めるようにした一年」のページへ</title>
+<rect x="30" y="676" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="705" font-size="13" fill="#0f172a">私というアプリを、読めるようにした一年</text>
+<path transform="translate(310 680) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="ai-collab.html" aria-label="「AI協働の進め方」のページへ"><title>「AI協働の進め方」のページへ</title>
+<rect x="30" y="730" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="759" font-size="15" fill="#0f172a">AI協働の進め方</text>
+<path transform="translate(310 734) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<path d="M600,415.5 C505,415.5 537,483.0 442,483.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,483.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,478.0 L330,483.0 L342,488.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="478.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,462.5 C505,462.5 537,537.0 442,537.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,537.0 H330" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,532.0 L330,537.0 L342,542.0" fill="none" stroke="#c2410c" stroke-width="1.5"/><text x="390.0" y="532.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,462.5 C505,462.5 537,591.0 442,591.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,591.0 H330" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,586.0 L330,591.0 L342,596.0" fill="none" stroke="#c2410c" stroke-width="1.5"/><text x="390.0" y="586.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,509.5 C505,509.5 537,645.0 442,645.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,645.0 H330" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,640.0 L330,645.0 L342,650.0" fill="none" stroke="#15803d" stroke-width="1.5"/><text x="390.0" y="640.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,509.5 C505,509.5 537,699.0 442,699.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,699.0 H330" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,694.0 L330,699.0 L342,704.0" fill="none" stroke="#15803d" stroke-width="1.5"/><text x="390.0" y="694.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,415.5 C505,415.5 537,753.0 442,753.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M600,556.5 C505,556.5 537,753.0 442,753.0" fill="none" stroke="#a21caf" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M600,603.5 C505,603.5 537,753.0 442,753.0" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,753.0 H330" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,748.0 L330,753.0 L342,758.0" fill="none" stroke="#475569" stroke-width="1.5"/><circle cx="442" cy="753.0" r="3.5" fill="#475569"/><text x="390.0" y="748.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,366.5 C490,366.5 502,213.0 442,213.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,366.5 C490,366.5 502,267.0 442,267.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,366.5 C490,366.5 502,321.0 442,321.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,366.5 C490,366.5 502,375.0 442,375.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<path d="M600,366.5 C490,366.5 502,429.0 442,429.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<rect x="600" y="338.5" width="640" height="297" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="920.0" y="374.5" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">AI 壁打ちでの調べもの</text>
+<line x1="600" y1="390.5" x2="1240" y2="390.5" stroke="#334155" stroke-width="2"/>
+<rect x="600" y="404.5" width="6" height="22" fill="#1d4ed8"/>
+<a class="uml-link" href="#どの論も象の一面として並べる" aria-label="「1. どの論も、象の一面として並べる」の章へ"><title>「1. どの論も、象の一面として並べる」の章へ</title>
+<rect class="uml-link__hit" x="607" y="394.5" width="626" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="616" y="421.5" font-size="18" fill="#0f172a">1. どの論も、象の一面として並べる(論と、AI の答え)</text>
+</a>
+<rect x="600" y="451.5" width="6" height="22" fill="#c2410c"/>
+<a class="uml-link" href="#重ねて言葉にし得ない所を指し示す" aria-label="「2. 重ねて、言葉にし得ない所を指し示す」の章へ"><title>「2. 重ねて、言葉にし得ない所を指し示す」の章へ</title>
+<rect class="uml-link__hit" x="607" y="441.5" width="626" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="616" y="468.5" font-size="18" fill="#0f172a">2. 重ねて、言葉にし得ない所を指し示す(並べた面)</text>
+</a>
+<rect x="600" y="498.5" width="6" height="22" fill="#15803d"/>
+<a class="uml-link" href="#原典に当たって削る" aria-label="「3. 原典に当たって削る」の章へ"><title>「3. 原典に当たって削る」の章へ</title>
+<rect class="uml-link__hit" x="607" y="488.5" width="626" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="616" y="515.5" font-size="18" fill="#0f172a">3. 原典に当たって削る(AI の書いたもの)</text>
+</a>
+<rect x="600" y="545.5" width="6" height="22" fill="#a21caf"/>
+<a class="uml-link" href="#ずれを書き留め毎回読む指示に入れる" aria-label="「4. ずれを書き留め、毎回読む指示に入れる」の章へ"><title>「4. ずれを書き留め、毎回読む指示に入れる」の章へ</title>
+<rect class="uml-link__hit" x="607" y="535.5" width="626" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="616" y="562.5" font-size="18" fill="#0f172a">4. ずれを書き留め、毎回読む指示に入れる(判断のずれ)</text>
+</a>
+<rect x="600" y="592.5" width="6" height="22" fill="#0e7490"/>
+<a class="uml-link" href="#くり返す誤りは自動の検査に移す" aria-label="「5. くり返す誤りは、自動の検査に移す」の章へ"><title>「5. くり返す誤りは、自動の検査に移す」の章へ</title>
+<rect class="uml-link__hit" x="607" y="582.5" width="626" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="616" y="609.5" font-size="18" fill="#0f172a">5. くり返す誤りは、自動の検査に移す(くり返した誤り)</text>
+</a>
 <g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="920.0" cy="24" r="11"/><path d="M920.0,35 V64 M900.0,46 H940.0 M920.0,64 L905.0,86 M920.0,64 L935.0,86"/></g>
 <text x="920.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">pjdhiro</text>
-<path d="M920.0,120 V244.5 M914.0,233.5 L920.0,244.5 L926.0,233.5" fill="none" stroke="#0f766e" stroke-width="1.6"/>
-<text x="934.0" y="189.25" font-size="15" fill="#0f766e">行う</text>
+<path d="M920.0,120 V336.5 M914.0,325.5 L920.0,336.5 L926.0,325.5" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<text x="934.0" y="235.25" font-size="15" fill="#0f766e">行う</text>
 </svg>
 <figcaption>五つのやり方と、向ける先（印と章から描いた図）</figcaption>
 </figure>
@@ -269,7 +322,7 @@ AI は間違えることがあるのに、なぜ AI 壁打ちを、調べるこ�
 
 <p><a id="kb-face"></a>AI と壁打ちすると、一つの問いに、いくつもの分野の論が返ってきます。このサイトは、そのどれか一つを選ばず、どれも象の一面として並べます。</p>
 <h3 id="一つの論から結論を導かない">一つの論から、結論を導かない</h3>
-<p>群盲象を評すの一人ひとりは、自分が触った所については間違えていません。それでも、象の全体をその形だと言った所で、どこか間違えています。論も AI の答えも、同じように見ます。</p>
+<p><a href="../reader/blind-men-elephant.html">群盲象を評す</a>の一人ひとりは、自分が触った所については間違えていません。それでも、象の全体をその形だと言った所で、どこか間違えています。論も AI の答えも、同じように見ます。</p>
 <p>こう見ると、AI の答えに外れた所があっても、それだけで捨てる理由にはなりません。一つの答えで決めず、ほかの面と並べて見ればよいからです。</p>
 <p>この見方で、実際に多くの分野の論を並べてみた例は、創造とはの「<a href="../cs/reader/research-history.html">調査の経緯</a>」にあります。</p>
 <h3 id="論文も視点の足場として置く">論文も、視点の足場として置く</h3>
@@ -285,10 +338,11 @@ AI は間違えることがあるのに、なぜ AI 壁打ちを、調べるこ�
 <p><a id="kb-insight"></a>一面を重ねて全体の形を見る、というのは、何をしていることなのか。重ねると、形の芯はここではないか、と指せる所が出てくることがあります。言葉にし得ない所を指し示す洞察を、AI に促せないかと試行錯誤している、今のやり方です。洞察の語がこれまでどう言われてきたかと、このサイトの仮の定義は、「<a href="../reader/insight.html">洞察とは</a>」にまとめています。</p>
 <p>重ねる面は、なるべく互いに遠いものを選びます。近い分野や同じ時代の論ばかりを重ねても、同じ向きの面が厚くなるだけで、形は浮かびにくいからです。</p>
 <p>同じ見方を、点検の分け方にも使います。このサイトの読み物のレビューでは、事実の照合・文脈を知らない読み・崩れる条件の三つを、向きの重ならない点検として分けています（「<a href="https://github.com/uminomae/project-design-theory/blob/main/docs/rules/review.md">読み物の念入りなレビュー</a>」）。</p>
-<p>いくつもの面を重ねて見るので、一つの面が外れていても、指す一点は大きくは動かない、と見ています。</p>
+<p>いくつもの面を重ねて見るので、一つの面が外れていても、指す一点は大きくは動かない、とこのページは見立てています（確かめてはいません）。</p>
 <p>遠い面を選んで、そのあいだの一点を指すやり方は、別のページにまとめています。</p>
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/three-axes.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/three-axes.png" alt="" width="1200" height="630" loading="lazy">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">三つの軸で照らすとは</span><span class="reader-linkcard__sub">互いに遠い三つの見方から照らし、引き合う所として指すやり方。統計の因子分析をたとえにしています。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/three-axes.html</span></span>
 </a>
 </div>
@@ -317,11 +371,11 @@ AI は間違えることがあるのに、なぜ AI 壁打ちを、調べるこ�
 <p>LLM の言葉で言うと、人の判断を正解とした評価セット（eval）を集め、読ませた文脈から振る舞いを変えていることになります（くわしくは「<a href="ai-collab.html#ac-eval">AI協働の進め方</a>」の評価セット）。</p>
 <p>このサイトの repo は公開なので、その指示の実物も読めます。</p>
 <ul>
-<li><a href="https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md">CLAUDE.md</a>：Claude が始めに読む指示。作業の種類ごとに、何を読むかを決めています。</li>
+<li><a href="https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md">CLAUDE.md</a>：Claude が始めに読む指示。規約の芯をまとめた短い文書を毎回読み、ほかは作業に当たる所を引く、と決めています。</li>
 <li><a href="https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md">pjdhiro の見方と判断の仕方</a>：書き留めた判断のうち、見方として一般にできるもの。</li>
 <li><a href="https://github.com/uminomae/project-design-theory/blob/main/docs/rules/corrections.md">Claude が繰り返す誤りの型</a>：くり返したずれを、型に分けたもの。</li>
 </ul>
-<p>指示に入れても、同じずれがくり返されることはあります。誤りの型の文書には、くり返した回数も型ごとに書き留めています。</p>
+<p>指示に入れても、同じずれがくり返されることはあります。くり返しは、<a href="https://github.com/uminomae/project-design-theory/blob/main/docs/rules/records/corrections-repeats.md">別の記録の表</a>に一件ずつ残しています。</p>
 <h3 id="くり返す誤りは自動の検査に移す">くり返す誤りは、自動の検査に移す</h3>
 <p><a id="kb-check"></a>くり返した誤りのうち、機械で見分けられるものは、自動の検査に移しています（「<a href="ai-collab.html">AI協働の進め方</a>」）。たとえば、読み物の出典に、原典へのリンクが付いているかを見る検査があります（<a href="https://github.com/uminomae/project-design-theory/blob/main/scripts/check-source-links.mjs">check-source-links.mjs</a>）。人が毎回目で見る所を減らし、判断の要る所にだけ目を向けるためです。</p>
 </div></details><details class="sec" id="ai-に100-の正解を求めるとき" open><summary><h2 class="sec-h2">AI に、100% の正解を求めるとき</h2></summary><div class="secbody">
@@ -360,7 +414,7 @@ AI は間違えることがあるのに、なぜ AI 壁打ちを、調べるこ�
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の見方：</strong>私は、AI が間違うことは諦めていて、それを利用する方法を考えている。それは人間同士でも、インターネットや SNS の時代と変わらない。</p>
 </blockquote>
-<p>ただ、AI の外れは、自信ありげで具体的な形をとりやすい、という違いはあります。このページのやり方は、AI の答えも、人や SNS の答えと同じく、象の一面として受け取ります。</p>
+<p>ただ、AI は、分からないときにも自信ありげで具体的な答えを返しやすい、という点には気をつけます。このページのやり方は、AI の答えも、人や SNS の答えと同じく、象の一面として受け取ります。</p>
 <p>人は、使う知識の全部を自分で確かめているわけではなく、伝えてくれる人を信じて受け取っています。このことは、概念ページ（工事中）で、研究での言われ方と並べて見ています。</p>
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/knowledge-trust.html">
@@ -371,7 +425,7 @@ AI は間違えることがあるのに、なぜ AI 壁打ちを、調べるこ�
 </div></details><details class="sec" id="ずれは自分の言葉を見直す手がかりにもなる" open><summary><h2 class="sec-h2">ずれは、自分の言葉を見直す手がかりにもなる</h2></summary><div class="secbody">
 
 
-<p><a id="kb-cue"></a>壁打ちで返ってきた答えが期待とずれたとき、それは AI の誤りとは限りません。Sato 2026「Vibe to Code」<sup class="reader-ref"><a href="#kb-ref-7">[7]</a></sup>は、熟練のデザイナーが、生成 AI に日本語で指示しながら作業する過程を調べた論文です。この論文は、ずれは必ずしも失敗ではなく、手がかりとして働きうる、と書いています。雰囲気やトーンがずれたとき、人は「自分は何を言いたかったのか」と自分の言葉を見直すことが多かった、という観察です。</p>
+<p><a id="kb-cue"></a>壁打ちで返ってきた答えが期待とずれたとき、それは AI の誤りとは限りません。Sato 2026「Vibe to Code」<sup class="reader-ref"><a href="#kb-ref-7">[7]</a></sup>は、熟練のデザイナー 5 人が、生成 AI に日本語で指示しながら作業する過程を調べた論文です。この論文は、ずれは必ずしも失敗ではなく、手がかりとして働きうる、と書いています。雰囲気やトーンがずれたとき、人は「自分は何を言いたかったのか」と自分の言葉を見直すことが多かった（10 回中 7 回）、という観察です。論文は、因果は言えない記述の傾向だと断っています。</p>
 <p>論文がほかに書いていること（AI を「確率の鏡」と呼ぶ見方と、熟練者のふるまい）は、次の畳みに置いています。</p>
 <details class="acc"><summary>論文がほかに書いていること</summary>
 
@@ -393,7 +447,7 @@ AI は間違えることがあるのに、なぜ AI 壁打ちを、調べるこ�
 <p><a id="kb-limits"></a>AI は間違えることがあるのに、なぜ調べものに使えるのか。このサイトの一例では、AI の答えを正解として受け取らず、外れを含んだ一面として重ね、そのあいだに一点を指し示してきました。外れた所は原典に当たって削り、判断のずれは書き留めて次から AI に読ませ、決めるのは人の側に残しています。</p>
 <p>ここからは、このサイトの材料から Claude が読んだ、この構えが働く条件です。</p>
 <ul>
-<li><strong>広げる段で使う</strong>：外れた所があっても足場になるのは、考えを広げる段です。採るか落とすか、公開するかを決めるのは、このサイトでは pjdhiro です（<a href="https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md">CLAUDE.md</a> の絶対原則）。決める段まで、当たり外れの混じったままで済ませる、という構えではありません。</li>
+<li><strong>広げる段で使う</strong>：外れた所があっても足場になるのは、考えを広げる段です。採るか落とすか、公開するかを決めるのは、このサイトでは pjdhiro です（<a href="https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md">CLAUDE.md</a> の「守ること」）。決める段まで、当たり外れの混じったままで済ませる、という構えではありません。</li>
 <li><strong>写して済ませない</strong>：Bastani ほか 2025<sup class="reader-ref"><a href="#kb-ref-6">[6]</a></sup> では、半分ほどしか正しく解けない AI でも、答えを写して済ませた組は、AI を外した試験の点が下がりました。外れを含む答えが足場になるのは、自分で考え直す材料として使うときです。</li>
 <li><strong>指した一点も一面</strong>：重ねて指し示した一点も、象の一面です。反する論が見つかれば、揺れます。</li>
 <li><strong>原典へ辿れるようにしておく</strong>：外れた所を読む人が見分けられるのは、出典から原典へ辿れるときです。</li>
@@ -482,6 +536,7 @@ AI は間違えることがあるのに、なぜ AI 壁打ちを、調べるこ�
 </details>
 </div></details>
             </article>
+            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-ai-collab.html">AI協働のやり方 ノート集</a><a class="reader-trail__prev" rel="prev" href="ai-collab.html">← 前へ：AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方</a><a class="reader-trail__next" rel="next" href="ai-kabeuchi-self.html">次へ：AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする →</a></p></nav>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
                 <a href="../reader/love-driven-dev.html">Love駆動開発と呼びたいもの β</a> ・

@@ -25,26 +25,40 @@
 <text x="398" y="224" font-size="18" text-anchor="start" fill="#0f172a">感情処理()</text>
 <path d="M600.0,256 L600.0,578.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
 <path d="M540.0,338.0 L600.0,338.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#認知" aria-label="「認知」の章へ"><title>「認知」の章へ</title>
 <rect x="220.0" y="310" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="380.0" y="345" font-size="18" text-anchor="middle" fill="#0f172a">認知</text>
+<text class="uml-link__name" x="380.0" y="345" font-size="18" text-anchor="middle" fill="#0f172a">認知</text>
+</a>
 <path d="M660.0,338.0 L600.0,338.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#情動と感情" aria-label="「情動と感情」の章へ"><title>「情動と感情」の章へ</title>
 <rect x="660.0" y="310" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="820.0" y="345" font-size="18" text-anchor="middle" fill="#0f172a">情動と感情</text>
+<text class="uml-link__name" x="820.0" y="345" font-size="18" text-anchor="middle" fill="#0f172a">情動と感情</text>
+</a>
 <path d="M540.0,418.0 L600.0,418.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#情動調整" aria-label="「情動調整」の章へ"><title>「情動調整」の章へ</title>
 <rect x="220.0" y="390" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="380.0" y="425" font-size="18" text-anchor="middle" fill="#0f172a">情動調整</text>
+<text class="uml-link__name" x="380.0" y="425" font-size="18" text-anchor="middle" fill="#0f172a">情動調整</text>
+</a>
 <path d="M660.0,418.0 L600.0,418.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#神経伝達内分泌" aria-label="「神経伝達・内分泌」の章へ"><title>「神経伝達・内分泌」の章へ</title>
 <rect x="660.0" y="390" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="820.0" y="425" font-size="18" text-anchor="middle" fill="#0f172a">神経伝達・内分泌</text>
+<text class="uml-link__name" x="820.0" y="425" font-size="18" text-anchor="middle" fill="#0f172a">神経伝達・内分泌</text>
+</a>
 <path d="M540.0,498.0 L600.0,498.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#免疫の働き" aria-label="「免疫の働き」の章へ"><title>「免疫の働き」の章へ</title>
 <rect x="220.0" y="470" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="380.0" y="505" font-size="18" text-anchor="middle" fill="#0f172a">免疫の働き</text>
+<text class="uml-link__name" x="380.0" y="505" font-size="18" text-anchor="middle" fill="#0f172a">免疫の働き</text>
+</a>
 <path d="M660.0,498.0 L600.0,498.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#神経の符号化" aria-label="「神経の符号化」の章へ"><title>「神経の符号化」の章へ</title>
 <rect x="660.0" y="470" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="820.0" y="505" font-size="18" text-anchor="middle" fill="#0f172a">神経の符号化</text>
+<text class="uml-link__name" x="820.0" y="505" font-size="18" text-anchor="middle" fill="#0f172a">神経の符号化</text>
+</a>
 <path d="M540.0,578.0 L600.0,578.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#内受容感覚" aria-label="「内受容感覚」の章へ"><title>「内受容感覚」の章へ</title>
 <rect x="220.0" y="550" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="380.0" y="585" font-size="18" text-anchor="middle" fill="#0f172a">内受容感覚</text>
+<text class="uml-link__name" x="380.0" y="585" font-size="18" text-anchor="middle" fill="#0f172a">内受容感覚</text>
+</a>
 <path d="M590.0,256 L600.0,240 L610.0,256 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
 <text x="600.0" y="650" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、それぞれの見方の章</text>
 </svg>

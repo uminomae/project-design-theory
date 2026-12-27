@@ -9,8 +9,14 @@
 <polyline points="716.4,70 716.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M708.4,94.0 L716.4,110 L724.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="726.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="641.4" y1="178" x2="1038.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="659.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">中身 = 持続する特徴と振る舞い</text>
-<text x="659.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">働き = 生きることへの適応の仕方</text>
+<a class="uml-link" href="#性格は持続する特徴と振る舞いのまとまり" aria-label="性質「中身」の章へ"><title>性質「中身」の章へ</title>
+<rect class="uml-link__hit" x="647.4" y="185" width="385.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="659.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">中身 = 持続する特徴と振る舞い</text>
+</a>
+<a class="uml-link" href="#性格は持続する特徴と振る舞いのまとまり" aria-label="性質「働き」の章へ"><title>性質「働き」の章へ</title>
+<rect class="uml-link__hit" x="647.4" y="241" width="385.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="659.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">働き = 生きることへの適応の仕方</text>
+</a>
 <a class="uml-link" href="#性格は持続する特徴と振る舞いのまとまり" aria-label="性質「形づくるもの」の章へ"><title>性質「形づくるもの」の章へ</title>
 <rect class="uml-link__hit" x="647.4" y="297" width="385.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="659.4" y="331" font-size="19" text-anchor="start" fill="#0f172a">形づくるもの = 遺伝・育ち・文化・経験</text>
@@ -33,6 +39,16 @@
 </a>
 <text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">型で分ける見方の一つ</text>
 <polyline points="230,234.0 476,234.0 641.4,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
+<path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
+</a>
+<polyline points="1038.6,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+</a>
+<polyline points="1038.6,154 1144,154 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <polyline points="840,392 840.0,372.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,356 L848.0,372.0 L832.0,372.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="384" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="435.0" y1="392" x2="1245.0" y2="392" stroke="#6d28d9" stroke-width="2"/>

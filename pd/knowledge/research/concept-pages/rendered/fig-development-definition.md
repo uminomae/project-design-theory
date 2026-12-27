@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「開発」
-- 性質（属性）：「辞書の語義」「指すもの」
+- 性質（属性）：「指すもの」「辞書の語義」
 - つながり（関連）：「プロジェクト」「創造」「Love駆動開発」
 - 制約：「開発を、意図して進める部分だけと読まない」
 - 下位の組（言い方）：「辞書の開発」「戦略の研究」「このサイトの一旦の定義」
@@ -26,15 +26,15 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#開発はこれまでどう言われてきたか" aria-label="性質「辞書の語義」の章へ"><title>性質「辞書の語義」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 辞書の語義 = 人が土地や資源や製品を変えてい</text>
-<text class="uml-link__name" x="558.0" y="243" font-size="19" text-anchor="start" fill="#0f172a">く行為。物事が開き始まる意味もある</text>
-</a>
 <a class="uml-link" href="#開発を一旦どう定義するか" aria-label="性質「指すもの」の章へ"><title>性質「指すもの」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 指すもの = 意図して進めるものも、</text>
+<text class="uml-link__name" x="558.0" y="243" font-size="19" text-anchor="start" fill="#0f172a">意図しないまま育つものも、変わっていくものも</text>
+</a>
+<a class="uml-link" href="#開発はこれまでどう言われてきたか" aria-label="性質「辞書の語義」の章へ"><title>性質「辞書の語義」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="265" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 指すもの = 意図して進めるものも、</text>
-<text class="uml-link__name" x="558.0" y="323" font-size="19" text-anchor="start" fill="#0f172a">意図しないまま育つものも、変わっていくものも</text>
+<text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 辞書の語義 = 人が土地や資源や製品を変えてい</text>
+<text class="uml-link__name" x="558.0" y="323" font-size="19" text-anchor="start" fill="#0f172a">く行為。物事が開き始まる意味もある</text>
 </a>
 <a class="uml-link" href="project.html" aria-label="プロジェクトのページへ"><title>プロジェクトのページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>

@@ -9,7 +9,7 @@ date: 2026-12-23
 <p>This page explains the concept of what I want to call Love. Claude has put together pjdhiro's view.</p>
 <p>Question: What is what I want to call Love?</p>
 <p>Answer for now: It includes feelings such as falling in love or fondness, and is what moves them.</p>
-<p>Outline: The page starts from why this way of saying it was cut out, looks at what it is not, places a provisional definition, looks at it from several aspects, lines up analogies, and goes on to its being the driving source of projects.</p>
+<p>Outline: The page places a provisional definition first, sees why this way of saying it was cut out and what it is not, looks at it from several aspects, lines up analogies, and goes on to its being the driving source of projects.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -19,6 +19,16 @@ date: 2026-12-23
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>The narrowest way of cutting out Love is as a feeling, such as falling in love or fondness. What pjdhiro wants to call Love includes those feelings, and is what moves them.</p>
 </div>
+
+## How is what I want to call Love provisionally defined?
+
+<!--OPEN-->
+
+How can what I want to call Love be defined for now? The chapters that follow see that the same single word seems to be applied to various aspects, and that it is not limited to what feels good.
+
+The narrowest way of cutting out Love is as a feeling, such as falling in love or fondness. What pjdhiro wants to call Love includes those feelings, and is what moves them. pjdhiro is not confident enough to state flatly that this is Love, and that is why this site writes "what I want to call Love".
+
+Seeing this as the driving source (what moves a project), the name that points to this driving source together with the structures and processes it gives rise to is [Love-Driven Development](ldd-concept-en.html#ldd-definition).
 
 ## Where did the wording "what I want to call Love" come from?
 
@@ -44,23 +54,13 @@ Perhaps the same single word is applied to various aspects. People give names to
 
 Then how much falls within those various aspects?
 
-While looking at the schools of strategy in management studies one by one by what they see as the driving source, a question arose with the school that sees strategy as born from power and maneuvering ([what Mintzberg called the political school](mintzberg-schools.html) (in Japanese); in the later co-authored book *Strategy Safari*, it is called the power school). Are people moving projects by a desire for power or domination being moved by what I want to call Love?
+While looking at the schools of strategy in management studies one by one by what they see as the driving source, a question arose with the school that sees strategy as born from power and maneuvering ([what Mintzberg called the political school](mintzberg-schools-en.html); in the later co-authored book *Strategy Safari*, it is called the power school). Are people moving projects by a desire for power or domination being moved by what I want to call Love?
 
 In the summer of 1932, the physicist Einstein, in a project of the League of Nations' institute, asked Freud, who had founded psychoanalysis, a question by letter: is there a way to free human beings from the calamity of war? In September of that year, Freud wrote his reply from Vienna. Having divided human drives into two, those that seek to unite and those that seek to destroy, he wrote that it seems that hardly ever does only one of them work alone. He also wrote that even the love drive directed at an object must borrow the drive to master it in order to obtain that object. In this letter, Freud writes of the two as separate drives.
 
 <a id="ldd-love-not"></a><strong>pjdhiro's view (translated by Claude):</strong> Probably something like a desire for power or domination is in the driving source. Whether that is Love is a very important question, and my guess is that it is one aspect of Love. I think sad things like war happen because of something I want to call Love.
 
 What I want to call Love is not limited to the emotions of romance or liking; emotion is its most easily perceived aspect. Nor does it include only what feels good. It may not even be something to which the yardsticks of good and bad, or rational or not, apply (this hypothesis is left as a question in "[Open questions](#ldd-love-good-evil)"). People are inside it, and they themselves are part of it, so it does not seem to be something one can point to from outside, take out and look at.
-
-## How is what I want to call Love provisionally defined?
-
-<!--OPEN-->
-
-So far, this page has seen that the same single word seems to be applied to various aspects, and that it is not limited to what feels good. Then how can what I want to call Love be defined for now?
-
-The narrowest way of cutting out Love is as a feeling, such as falling in love or fondness. What pjdhiro wants to call Love includes those feelings, and is what moves them. pjdhiro is not confident enough to state flatly that this is Love, and that is why this site writes "what I want to call Love".
-
-Seeing this as the driving source, the name that points to this driving source together with the structures and processes it gives rise to is [Love-Driven Development](ldd-concept-en.html#ldd-definition).
 
 ## What aspects does what I want to call Love have?
 
@@ -104,7 +104,7 @@ This page calls this sense "the stability of being connected without confirming"
 
 <details><summary>More — when stability wells up though one cannot see ahead</summary>
 
-Though one cannot see ahead, why does stability well up rather than anxiety? The sister reader "Isn't Love like gravity?" lines up three threads on why it is stability rather than anxiety ([chapter 4](gravity-love.html#gl-manager), in Japanese). What cannot be seen is not because something is missing but because one is riding on it. Stability comes not from knowing but from being connected. Not seeing ahead becomes anxiety when one sees what lies ahead as other; if one is not cut off, the unseen ahead becomes the side one belongs to. These three are an arrangement that used first-person reports as material, not a proof. In this picture, the one connected to is not seen and has not been confirmed.
+Though one cannot see ahead, why does stability well up rather than anxiety? The sister reader "Isn't love like gravity?" lines up three threads on why it is stability rather than anxiety ([chapter 4](gravity-love-en.html#gl-manager)). What cannot be seen is not because something is missing but because one is riding on it. Stability comes not from knowing but from being connected. Not seeing ahead becomes anxiety when one sees what lies ahead as other; if one is not cut off, the unseen ahead becomes the side one belongs to. These three are an arrangement that used first-person reports as material, not a proof. In this picture, the one connected to is not seen and has not been confirmed.
 
 The dividing line changes from person to person, and even within the same person from time to time, and both may be welling up within one person. At the stage of bearing the anxiety of not seeing ahead without filling it, it can be read that the signal of survival is still sounding and the signal of trust is holding it down. pjdhiro sees wondering what it would be if something welled up in a place where the signal is zero as the noticing of kesson (the chapter "[When signals and thoughts part, one feels a lack](love-driven-dev-en.html#ldd-kesson)" of the original reader). In the research looked at here, there is not yet an index for measuring from outside which is welling up and telling them apart.
 
@@ -167,7 +167,7 @@ By what logic the signal of trust wells up is not yet known. About what people c
 
 <strong>pjdhiro's estimate (translated by Claude):</strong> Maybe part of it is evaluating by similarity to the experience of reassurance. From when we were fetuses. When I do metacognition I feel that kind of stability. When only the one who observes remains, I feel something like a connection with others somewhere. Like a wormhole. Maybe the gap from that sense is used as the measure of a sense of something being off, or of good and bad. Beauty, goodness and so on.
 
-A wormhole is something considered in physics as a bridge connecting two distant places (for the physics, see "[What is the Einstein–Rosen bridge?](einstein-rosen-bridge.html)" (in Japanese); it was set beside pjdhiro's image in [chapter 4](gravity-love.html#gl-manager) of the sister reader "Isn't Love like gravity?", in Japanese).
+A wormhole is something considered in physics as a bridge connecting two distant places (for the physics, see "[What is the Einstein–Rosen bridge?](einstein-rosen-bridge.html)" (in Japanese); it was set beside pjdhiro's image in [chapter 4](gravity-love-en.html#gl-manager) of the sister reader "Isn't love like gravity?").
 
 </details>
 
@@ -221,13 +221,13 @@ People move when they feel that something is missing. That missingness is usuall
 
 ### Placing the four explorations on the picture of the gravity well
 
-<a id="ldd-summary"></a>Let us place the explorations so far on the single picture of the [gravity well](gravity-well.html) (in Japanese), the [well in the figure](love-driven-dev-en.html#ldd-well) in the chapter "What comes into view when Love is laid over gravity?". Which part of the picture, whether the shape of the hollow a mass makes, its center, or the picture as a whole, corresponds to what I want to call Love is not yet known. The [four explorations](ldd-concept-en.html#ldd-four) pjdhiro has continued over this year ("What Is Creation", "What Is Consciousness", "Kesson-Driven Thinking" and the reader "Isn't Love like gravity?") look at the same picture from different sides. pjdhiro sees oneself, standing in the hollow, as also in the picture, and that self as being among people.
+<a id="ldd-summary"></a>Let us place the explorations so far on the single picture of the [gravity well](gravity-well.html) (in Japanese), the [well in the figure](love-driven-dev-en.html#ldd-well) in the chapter "What comes into view when Love is laid over gravity?". Which part of the picture, whether the shape of the hollow a mass makes, its center, or the picture as a whole, corresponds to what I want to call Love is not yet known. The [four explorations](ldd-concept-en.html#ldd-four) pjdhiro has continued over this year ("What Is Creation", "What Is Consciousness", "Kesson-Driven Thinking" and the reader "Isn't love like gravity?") look at the same picture from different sides. pjdhiro sees oneself, standing in the hollow, as also in the picture, and that self as being among people.
 
 <div class="tablefit cols-3">
 
 | Exploration | The side it looks at | In the picture of the well |
 |---|---|---|
-| Isn't Love like gravity? | The structure of the place of zero | There is mass at the center. That mass hollows out its surroundings. What has been called attraction is seen as the shape of this hollow. The center itself looks as if nothing is there, is hard to perceive, and cannot be seen from oneself standing in the hollow |
+| Isn't love like gravity? | The structure of the place of zero | There is mass at the center. That mass hollows out its surroundings. What has been called attraction is seen as the shape of this hollow. The center itself looks as if nothing is there, is hard to perceive, and cannot be seen from oneself standing in the hollow |
 | Kesson-Driven Thinking | A logic in which 0 and a value coexist | The center is read as 0 in cognition, yet the body receives the size of the hollow |
 | What Is Consciousness | Two axes for evaluating the hollow | People may be able to evaluate the hollow only up to the two axes of survival and trust. The signal of trust wants to name the hollow Love. It is hard to ignore the signal and pursue survival alone; one ends up going on as if drawn into the hollow |
 | What Is Creation | From the hollow to a vortex arising | The hollow becomes the driving source, orbits (vortices) are born and become a form (a bundle). The driving source and its result |
@@ -240,7 +240,7 @@ People move when they feel that something is missing. That missingness is usuall
 
 Other pages that touch on what I want to call Love are these.
 
-- Isn't it like gravity? — "[Isn't Love like gravity?](gravity-love.html)" (in Japanese)
+- Isn't it like gravity? — "[Isn't love like gravity?](gravity-love-en.html)"
 - What other people have written as Love — "[What is Love?](love-history.html)" (in Japanese)
 
 ## How it may be received at different stages of development
@@ -267,7 +267,7 @@ The last three are looked at in detail, still as questions, in the folds below.
 
 <strong>pjdhiro's question (translated by Claude):</strong> The role of a manager is decision-making. But the role concerning being is not yet clarified. Could it be that being itself is the source?
 
-The sister reader "Isn't Love like gravity?" sets two views side by side on this question ([chapter 4](gravity-love.html#gl-manager), [chapter 5](gravity-love.html#gl-hypothesis), in Japanese). One is the view that the very presence of the person who decides makes the shape of the well's hollow. In the word decision-making, deciding and moving things, and the presence of the person who decides, are still contained undivided. It reads that dividing off the side of movement reveals a layer that does not move but decides the shape around it. The other is the view that that person too is one point drawn to the center and orbiting it.
+The sister reader "Isn't love like gravity?" sets two views side by side on this question ([chapter 4](gravity-love-en.html#gl-manager), [chapter 5](gravity-love-en.html#gl-hypothesis)). One is the view that the very presence of the person who decides makes the shape of the well's hollow. In the word decision-making, deciding and moving things, and the presence of the person who decides, are still contained undivided. It reads that dividing off the side of movement reveals a layer that does not move but decides the shape around it. The other is the view that that person too is one point drawn to the center and orbiting it.
 
 <strong>pjdhiro's view (translated by Claude):</strong> Even managers may be drawn by a central driving source like love.
 
@@ -288,7 +288,7 @@ The moment one divides into good and evil, rational and irrational, that itself 
 
 <details><summary>More — the question of the "between" in human, space and time</summary>
 
-At the root of the view of dividing oneself, pjdhiro places the following question ([chapter 6](gravity-love.html#gl-roots) of the sister reader "Isn't Love like gravity?", in Japanese).
+At the root of the view of dividing oneself, pjdhiro places the following question ([chapter 6](gravity-love-en.html#gl-roots) of the sister reader "Isn't love like gravity?").
 
 <strong>pjdhiro's question (translated by Claude):</strong> What if a human (*ningen*) exists in the between of person and person, and the self (*jibun*) exists where one has divided oneself? I think a question like that is at the root. The word *jibun* expresses exactly that.
 

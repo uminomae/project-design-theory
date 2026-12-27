@@ -25,7 +25,7 @@ Field (場) → Wave (波) → Edge (縁) → Vortex (渦) → Bundle (束)
 - Vortex (渦): Rises as one whole. The two remain distinguishable, yet it is as if they were one.
 - Bundle (束): Vortices affect one another and remain together as a new form. It becomes the next field.
 
-The five stages do not always proceed in order; they run at the same time and interpenetrate. The definitions are provisional, written in two layers: pjdhiro's own felt sense (the working definition above), and features other theories report ("other accounts describe cases like this"). Features found in the survey of 30 academic domains will be discussed and built in to strengthen the definition. The canonical source is `knowledge/schema/five-stages.md`.
+The five stages look like steps taken one after another, and they also look as if they happen at the same time. It cannot be said that they go in order, nor that they all run in parallel. The definitions are provisional, written in two layers: pjdhiro's own felt sense (the working definition above), and features other theories report ("other accounts describe cases like this"). Features found in the survey of 30 academic domains will be discussed and built in to strengthen the definition. The canonical source is `knowledge/schema/five-stages.md`.
 
 ### Cross-Domain Structural Similarity
 

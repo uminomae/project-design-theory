@@ -1,0 +1,68 @@
+{
+  "_about": "図の説明文の正本（この JSON を直に直す）。flow はプロジェクトデザインのフロー、make はデザインフローの作り方、naive は pjdhiro の素朴体験の図。同じ説明を、HOME（日英）と読み物に出す。直したら node pd/scripts/build-design-flow-static.mjs で図の JSON・各ページ・site-data.mjs へ写し、続けて python3 pd/scripts/build-reader-lp.py で HTML を作り直す。写した先は手で直さない（--check が止める）。desc は読み上げ用の説明（画面には出ない）、cap は図の下に見せる一文、note は読まないと取り違える注記（cap の後ろに見せる）、read は題の隣の i の小窓に出す箇条。on は出す所（home＝HOME の小窓、page＝読み物の小窓）。home の項目には en も書く。何を見せ、何を小窓に入れるかは docs/rules/decisions.md のデザインフローの作り方の行。図そのもの（箱・線・札）の正本は、flow が pd/knowledge/research/home-flow-map/DESIGN-FLOW.md、make が design-flow-make.json、naive が pd/knowledge/research/home-flow-map/NAIVE-FLOW.md。naive には添え書きも i も置かないと決めてあるので、desc だけを持つ（2026-12-10）。",
+  "flow": {
+    "desc": {
+      "ja": "プロジェクトデザインのフローの図。自分の枠では、入力・処理・出力（投入・活動・産出）の段ごとに頭・心・身体の三つの円が重なり、段から次の段へ三本の矢印が進む。外部・環境からの変化・イベントは、自分にも作業にも入る（作業へは要求として）。自分の出力は作業（現状を分析する・構想する・設計する・実行する）へ進み、そこから応答として環境へ出る。作業の中では、実行から設計へ、また現状の分析へ、フィードバック・改善の矢印が戻る。作業の中には、同じ流れが入れ子に入る（フローで、フローを直す）。上に駆動源があり、駆動源が Love の場合が Love駆動開発。環境と自分は同じ高さの枠で、あいだの下の端に、創造とはなどの全体（システム）を横断する見方を置く。円と箱は Being・状態・資源、矢印は Doing・振る舞い・変化。緑のラベルはサイトのページへのリンク。",
+      "en": "The flow of project design. Inside the self, the three circles of head, heart, and body overlap at each stage of input, processing, and output (inputs, activities, outputs), and three arrows lead from one stage to the next. Changes and events from the external environment reach both the self and the work (the work receives them as requests). The self's output goes to the work (analyze, envision, design, execute), which sends a response to the environment. Inside the work, feedback / improvement arrows return from execute to design and to analyze. The same flow nests inside the work (the flow improves the flow). Above sits the driving source; when it is Love, the whole is Love-Driven Dev. The self and the environment are frames of the same height, and at the bottom edge between them sit views that cross the whole (system), such as creation. Circles and boxes are Being / state / resource; arrows are Doing / behavior / change. Green labels link to pages on this site."
+    },
+    "cap": {
+      "ja": "自分（頭・心・身体）から、作業（現状を分析する・構想する・設計する・実行する）を通って、外部・環境へ出る流れです。緑のラベルはサイトのページで、押すと開きます。",
+      "en": "The flow runs from the self (head, heart, and body) through the work (analyze, envision, design, execute) out to the external environment. Green labels are pages on this site; click to open them."
+    },
+    "readTitle": {
+      "ja": "「プロジェクトデザインのフロー」の図の読み方",
+      "en": "How to read “The flow of project design”"
+    },
+    "read": [
+      {"on": ["home", "page"], "ja": "上にあるのは、駆動源です。駆動源が Love の場合の全体が、Love駆動開発です。", "en": "The driving source sits at the top. When it is Love, the whole is Love-Driven Dev."},
+      {"on": ["home", "page"], "ja": "円と箱は、Being・状態・資源です。矢印は、Doing・振る舞い・変化です。", "en": "Circles and boxes are Being / state / resource. Arrows are Doing / behavior / change."},
+      {"on": ["page"], "ja": "自分の枠では、入力・処理・出力（投入・活動・産出）の段ごとに、頭・心・身体の三つの円が重なっています。段から次の段へ、三本の矢印が進みます。"},
+      {"on": ["page"], "ja": "作業の中では、実行から設計へ、フィードバック・改善の矢印が戻ります。もう一本は、箱の右側を回って、現状の分析へ戻ります。"},
+      {"on": ["page"], "ja": "環境と自分のあいだの下の端には、創造とはのような、全体（システム）を横断する見方を置いています。"},
+      {"on": ["page"], "ja": "凡例の二つは、状態と、状態から状態への移り（遷移）の対として読みます。このサイトは、Being と Doing を、プログラムのクラスの変数（状態）と関数（振る舞い）のようなものと見ています。どの部品も両方を持つので、図の一か所を囲む枠にせず、凡例と色で表しています。"},
+      {"on": ["page"], "ja": "緑のラベルを押すと、まず行き先の概要が小窓で開きます。"},
+      {"on": ["home"], "ja": "詳しい読み方は、「<a href=\"./reader/design-flow.html\">プロジェクトデザインのフロー</a>」のページにあります。", "en": "For a fuller reading, see the page <a href=\"./reader/design-flow.html\">The flow of project design</a> (in Japanese)."}
+    ]
+  },
+  "make": {
+    "desc": {
+      "ja": "デザインフローの作り方の流れ。はじめに、それが何かを分かる。次に、ノイズを減らし、周囲との差を出して、コントラストを強める。言葉にするためである。そして、重要なことを一つずつ指し示して、それは何かを言い、関係を線でつなぐ。素直につながる場合と、あいだにアダプターを置き、翻訳・解釈してつなぐ場合がある。つないだら、線に関係の名前を付ける。名付けたら指し示す所へ戻り、くり返す。線が集まる所を手がかりに、しっくりくるものを上に置くと、デザインフローができる。指し示せないときと、つなげないときは、それが何かを分かる所へ戻る。できたものがしっくりこないときは、指し示す所へ戻る。",
+      "en": "How a design flow is made. First, understand what each thing is. Next, raise the contrast: cut the noise so that differences from the surroundings show; this is for putting things into words. Then point out what matters, one thing at a time, saying what each one is, and connect them with lines. Some connect directly; others need an adapter in between that translates and interprets. Then name the relation on each line, go back to pointing out, and repeat. Using the places where lines meet as a clue, put what feels right on top, and a design flow takes shape. When something cannot be pointed out or connected, go back to understanding what it is. When the result does not feel right, go back to pointing out."
+    },
+    "cap": {
+      "ja": "上のフローそのものを、どう作るかの流れです。",
+      "en": "This is how the flow above is itself made."
+    },
+    "note": {
+      "ja": "コントラストを強めるのは、言葉にするときのことです。共感や協働のように、人と関わる場面では、渦に巻き込まれるように、渦中で経験することのほうが重要になると、pjdhiro は見ています。",
+      "en": "Raising the contrast is for putting things into words. In pjdhiro's view, when you are with other people, as in empathy or collaboration, being drawn into the vortex and experiencing it from within matters more."
+    },
+    "readTitle": {
+      "ja": "「デザインフローの作り方」の図の読み方",
+      "en": "How to read “How to make a design flow”"
+    },
+    "read": [
+      {"on": ["home", "page"], "ja": "赤い箱は、作る人のすることです。", "en": "The red boxes are what the maker does."},
+      {"on": ["home", "page"], "ja": "赤い線は、くり返す道です。名付けたら、指し示す所へ戻ります。くり返すうちに、指し示すものと線が変わります。", "en": "The red line is the loop: after naming, go back to pointing out. As you repeat, what you point out and the lines change."},
+      {"on": ["home", "page"], "ja": "金の点線は、指し示せない・つなげない・しっくりこないと気づいて、戻る道です。", "en": "The dashed gold lines lead back when you notice that something cannot be pointed out or connected, or that the result does not feel right."},
+      {"on": ["page"], "ja": "「コントラストを強める」では、ノイズを減らして、指し示すものと周囲との差を出します。それは何かを言葉にするときの箱で、<a href=\"#atl-in-vortex\">いつでも強めればよい、ということではありません</a>。"},
+      {"on": ["page"], "ja": "「指し示す」では、重要なことを一つ取り出し、それは何かを言います。紙に描くときは、一つに一つずつ丸を付けます。いくつかをまとめる丸とは、別のものです。"},
+      {"on": ["page"], "ja": "つなぎ方は二通りあります。素直につながる場合と、あいだにアダプターを置き、翻訳・解釈してつなぐ場合です。"},
+      {"on": ["page"], "ja": "「持ち上げる」では、線が集まる所を手がかりに、しっくりくるものを上に置きます。線の数だけでは決まりません。"},
+      {"on": ["page"], "ja": "いちばん上の箱には、指し示す相手・つなぐ相手が何かを知ることが入ります。哲学・心理学などのページは、その一例です。何かをすっかり分かってから始めるのではなく、作りながら、分かっていない所へ戻ります。"},
+      {"on": ["page"], "ja": "指し示せないときの戻り先は「それが何かを分かる」に描いていますが、コントラストを強め直す、渦中で経験する、という道もあります。"},
+      {"on": ["page"], "ja": "つなげないときの戻り先も「それが何かを分かる」に描いていますが、無かったものを新しく指し示す、線の名前を直す、つながないまま残す、という道もあります。"},
+      {"on": ["page"], "ja": "しっくりこないときの戻り先は「指し示す」に描いていますが、何かを分かる所や、つなぐ所へ戻ることもあります。"},
+      {"on": ["home", "page"], "ja": "順番どおりに一度で進む記録ではなく、見取り図です。", "en": "This is a sketch map, not a record of steps taken once in order."},
+      {"on": ["page"], "ja": "中心が、初めから見えていることもあります。このサイトでは、Love駆動開発が先にあり、そこから要る概念をたどりました。"},
+      {"on": ["home", "page"], "ja": "手順の芯は pjdhiro の見方で、一枚の流れに描いたのは Claude です。", "en": "The core of the steps is pjdhiro's view; Claude drew it as a single flow."},
+      {"on": ["page"], "ja": "コントラストを強めることと、指し示す・つなぐに要る理解と、つなぎ方が二通りあることも、pjdhiro の見方です。戻る道を点線で描いたのは、Claude の案です。このサイトの概念のページと、pjdhiro の記事ができるまでの履歴に照らして、しっくりこないときの戻りを足しました。"}
+    ]
+  },
+  "naive": {
+    "desc": {
+      "ja": "プロジェクトデザインのフローと同じ骨格の図に、pjdhiro の見方を置いたもの。自分の枠では、入力・処理・出力の段ごとに頭・心・身体の三つの円が重なり、自分の出力は作業（現状を分析する・構想する・設計する・実行する）へ進み、そこから環境へ出る。上に駆動源がある。段のそばの金色のラベルは、公開ページのカードにある pjdhiro の言葉への入口で、押すとカードの言葉とページの概要を小窓で見せる。",
+      "en": "The same frame as the flow of project design, with pjdhiro's own views placed on it. Inside the self, head, heart, and body overlap at each stage of input, processing, and output; the self's output goes to the work (analyze, envision, design, execute), and from there to the environment. Above sits the driving source. The gold labels by each stage lead to cards of pjdhiro's words on this site; clicking one shows the card and a summary of the page."
+    }
+  }
+}

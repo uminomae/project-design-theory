@@ -45,9 +45,17 @@
 15. 論の幹（§8.10・2026-12-23）：ページをまたぐ流れのモデル（uml-trunk/trunk.json）の、根拠の章と言い回しが公開のページに
    あるか、番号と部品が欠けていないか、図と表が今のモデルから作ったものと同じか。« » の語が UML のキーワードか、
    宣言したステレオタイプ（site-about/uml-profile.json・§8.11）で、宣言した相手にだけ付いているか。
+16. 図の字（2026-12-25）：道具が描いた図の字が、箱からはみ出すか、ほかの字と重なっていないか（pd/scripts/svg_text_fit.py）。
+
+16. 図の箱のリンク（§8.11・2026-12-25）：やり方・アダプタ・テストコード・記録の図に、箱のリンクが一つも無ければ止める。
+   公開のページに置いた図のリンク（a.uml-link）の行き先のページと、章の id が、実際にあるか。
+17. UML全体図の、クラスと関連の線（2026-12-26）：データ（pd/src/content/page-relations.json）が今の関連の印と合い、手で直されていないか。
+18. UML全体図（2026-12-27）：手で直す並べ方の JSON（pd/src/content/uml-overview.json）のクラスの名が合い、二度出ていないか。
+   ページ（reader/uml-overview.html）の静的な一覧が、同じ JSON から作ったものか。引用が本文に無いときは、知らせるだけ。
 
 見るのは uml_pages.files() の原稿（pd/knowledge/ の下の READER-*.md は、まだ add していない新しいものも）。
 """
+import html
 import json
 import posixpath
 import re
@@ -58,10 +66,13 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 PD = REPO / "pd"
 sys.path.insert(0, str(PD / "scripts"))
+import svg_text_fit  # noqa: E402
 import uml_class_marks  # noqa: E402
 import uml_practice_marks  # noqa: E402
+import uml_relations  # noqa: E402
 import uml_form_marks  # noqa: E402
 import uml_model  # noqa: E402
+import uml_overview  # noqa: E402
 import uml_pages  # noqa: E402
 import uml_system_map  # noqa: E402
 import uml_trunk  # noqa: E402
@@ -126,7 +137,7 @@ def main():
             # やり方のページ：印は operations の一行だけ。章と表から操作と線を読む
             if bad:
                 continue
-            if re.search(r"<!--UML:(?!operations |on |flow |out |system |nolink )", md):
+            if re.search(r"<!--UML:(?!operations |on |flow |out |frame |system |nolink )", md):
                 errs.append(f"{rel}：operations の印のあるページに、ほかの印がある（やり方のページは表から読む）")
                 continue
             others[page] = (rel, md)
@@ -221,13 +232,15 @@ def main():
         if f"<!--FIGURE:{fid}-->" not in md:
             errs.append(f"{rel}：<!--FIGURE:{fid}--> の印が無い")
         try:
-            svg = uml_form_marks.draw_page(md, page if page in uml_pages.SPECIAL else None)
+            svg = uml_form_marks.draw_page(md, f.get("page"))
         except ValueError as e:
             errs.append(f"{rel}：印から図を描けない：{e}")
             continue
         img = PD / f["image"].removeprefix("../")
         if not img.exists() or img.read_text(encoding="utf-8") != svg:
             errs.append(f"{rel}：{img.relative_to(REPO)} が今の印と表・章から描いた図と違う。直し方：python3 pd/scripts/build-reader-lp.py")
+        if 'class="uml-link"' not in svg:
+            errs.append(f"{rel}：図 {fid} の箱に、リンクが一つも無い（§8.11）")
 
     # つながりの落ち（13）とフル版（14）
     concepts = {}
@@ -262,6 +275,8 @@ def main():
     for img in sorted((PD / "assets/img").glob("uml-*.svg")):
         if "\n\n" in img.read_text(encoding="utf-8"):
             errs.append(f"{img.relative_to(REPO)}：図の中に空の行がある（ページの中で図が切れ、文字だけになる）")
+    for img in sorted([*(PD / "assets/img").glob("uml-*.svg"), *(PD / "assets/img").glob("concept-*-definition.svg")]):
+        errs += [f"{img.relative_to(REPO)}：図の{x}（直し方は pd/scripts/svg_text_fit.py の頭）" for x in svg_text_fit.faults(img.read_text(encoding="utf-8"))]
 
     for pg in json.loads(PAGES.read_text(encoding="utf-8"))["pages"]:
         stem = Path(pg["src"]).stem.removeprefix("READER-")
@@ -335,11 +350,19 @@ def main():
         if gone:
             errs.append(f"concept-figures.json：{page}-uml の alt に、印と表の名が無い：{'・'.join(gone)}")
 
+    old = uml_relations.behind()
+    if old:
+        errs.append(f"クラスと関連の線：{old}")
+    old = uml_overview.behind()
+    if old:
+        errs.append(f"UML全体図：{old}")
+    notes += ["UML全体図：" + x for x in uml_overview.missing(uml_overview.load()[0])]
     errs += ["論の幹：" + e for e in uml_trunk.problems(uml_trunk.load())]
 
     scope, lack = scope_notes(classes, marked)
     notes += scope
     errs += lack
+    errs += dead_links()
     notes += map_notes()
 
     if errs:
@@ -421,6 +444,32 @@ def scope_notes(classes, marked):
 
 SITE = "https://uminomae.github.io/project-design-theory/"
 TOPS = ("cs", "as", "ks", "blog")
+
+
+def dead_links():
+    """公開のページに置いた図の箱のリンク（a.uml-link）のうち、行き先のファイルか章の id が無いもの（16）"""
+    ls = subprocess.run(["git", "ls-files", "--cached", "--others", "--exclude-standard", "*.html"],
+                        cwd=REPO, capture_output=True, text=True, check=True).stdout.split()
+    ids, out = {}, []
+
+    def has(p, a):
+        if p not in ids:
+            f = REPO / p
+            ids[p] = set(re.findall(r'\bid="([^"]+)"', f.read_text(encoding="utf-8"))) if f.is_file() else None
+        return ids[p] is not None and (not a or a in ids[p])
+    for x in ls:
+        if x.split("/")[0] not in ("pd",) + TOPS or x.endswith("-template.html") or not (REPO / x).is_file():
+            continue
+        h = (REPO / x).read_text(encoding="utf-8")
+        base = x.removeprefix("pd/")
+        for href in sorted(set(re.findall(r'<a class="uml-link" href="([^"]+)"', h))):
+            to, _, a = html.unescape(href).partition("#")
+            if to.startswith("http"):
+                continue
+            sp = posixpath.normpath(posixpath.join(posixpath.dirname(base), to)) + ("/" if to.endswith("/") or to in (".", "..") else "") if to else base
+            if not has(_repo_path("" if sp in (".", "./") else sp), a):
+                out.append(f"{x}：図の箱のリンク {html.unescape(href)} の行き先が無い（§8.11）")
+    return out
 
 
 def _repo_path(sp):

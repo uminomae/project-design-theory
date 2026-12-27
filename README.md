@@ -42,6 +42,7 @@ AI 向けか人向けか、dotfiles やライブラリのような置き方か�
 | `docs/DESIGN-INTENT.md` | repo 全体の設計仕様（目的・構成・配布・既知の制約・未解決の課題） |
 | `docs/LOVE-DRIVEN-DEV-SPEC.md` | Love駆動開発のパッケージ仕様（機能・入出力・依存モジュール・動作の規約） |
 | `docs/RELEASE-STAGES.md` | 目標ごとの三段階と、いまの達成度合い・段ごとのリリース文（公的な機関の基準で測るものと、指標を作る別枠） |
+| `pd/knowledge/research/site-about/DESIGN-page-kinds.md` | 設計書（ページの種類と、四つの見方〔ナレッジタイプ・C4・UML・DITA〕の決まり） |
 
 pjdhiro の言葉のニュアンスと判断の理由は、仕様書でなく `docs/rules/stance.md`にあります。
 
@@ -157,6 +158,8 @@ HOME の目次の背骨は、Falling（引かれてなってしまうこと）�
 ## 作者の作業用
 
 https://pjdhiro-shelf.pages.dev/ （非公開・ログインが要る）
+
+公開の repo に入れない記録とデータの置き場：GitHub の `uminomae/pd-session-logs`（非公開）。`session/` にセッションの記録、`analysis/` に分析用のデータを置きます。
 
 ## この repo で作業する AI へ
 
