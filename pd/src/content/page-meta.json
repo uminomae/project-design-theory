@@ -606,6 +606,9 @@
   "reader/requirements-definition.html": [
    "class"
   ],
+  "reader/requirements-help.html": [
+   "interface"
+  ],
   "reader/rotation-multiplication-en.html": [
    "class"
   ],

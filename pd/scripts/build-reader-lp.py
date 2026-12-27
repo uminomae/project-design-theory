@@ -1530,6 +1530,13 @@ PAGES = [
         "flow",
     ),
     (
+        # このサイトは、要件定義のどこに役立つか（工事中・アダプタ）。要件定義の標準と、このサイトのプロジェクトデザインをつなぐ（2026-12-27）
+        ROOT / "knowledge/research/requirements-help/READER-requirements-help.md",
+        ROOT / "scripts/reader-requirements-help-template.html",
+        ROOT / "reader/requirements-help.html",
+        "flow",
+    ),
+    (
         # プロジェクトのガイドは、心の側をどこまで書いているか（工事中・アダプタ）。七つのガイドの言葉と「心理的安全性とは」をつなぐ（2026-12-24・#291）
         ROOT / "knowledge/research/guides-mind/READER-guides-mind.md",
         ROOT / "scripts/reader-guides-mind-template.html",
