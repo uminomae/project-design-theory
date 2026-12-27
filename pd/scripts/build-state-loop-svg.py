@@ -40,15 +40,16 @@ def write(name, w, h, title, body):
 
 
 def five():
-    p = [arrow("M172,56 H384"), label(278, 44, ["ずれが届く"], "middle"),
+    """囚われがゆるむ動き（変わっている）は、箱でなく太い矢印で描く"""
+    p = [arrow("M172,56 H384"), label(278, 44, ["圧が迫る"], "middle"),
          arrow("M400,102 L336,166"), label(352, 128, ["支えがある"], "end"),
-         arrow("M442,102 V296"), label(434, 192, ["支えが", "足りない"], "end"),
-         arrow("M508,298 V104"), label(518, 206, ["ほどける"]),
-         arrow("M336,234 L400,296"), label(356, 284, ["圧が強い"], "end"),
-         arrow("M224,234 L160,296"), label(206, 282, ["少しずつ", "落ちる"]),
-         arrow("M94,298 V104"), label(104, 196, ["ふつうに", "なる"]),
-         box(20, 40, "いつも通り"), box(390, 40, "揺れている"), box(205, 170, "抱えている"), box(390, 300, "守っている"), box(20, 300, "変わっている")]
-    write("five", 600, 380, "五つの状態と、その間の道", "".join(p))
+         arrow("M442,102 V296"), label(434, 192, ["圧が耐性", "を超える"], "end"),
+         arrow("M508,298 V104"), label(518, 200, ["守りが", "ほどける"]),
+         arrow("M330,234 L396,296"), label(350, 284, ["圧が強まる"], "end"),
+         f'<path d="M236,166 L148,108" fill="none" stroke="{NAVY}" stroke-width="6" stroke-dasharray="12 6" marker-end="url(#M{NAVY[1:]})"/>',
+         f'<text x="176" y="164" text-anchor="end" font-size="20" font-weight="700" fill="{NAVY}">変わっている</text>', label(176, 188, ["囚われがゆるむ"], "end", NAVY),
+         box(20, 40, "いつも通り"), box(390, 40, "揺れている"), box(205, 170, "抱えている"), box(390, 300, "守っている")]
+    write("five", 600, 372, "状態の名前と、その間の道", "".join(p))
 
 
 def between():

@@ -16,7 +16,7 @@
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（私の場合）</span><span class="reader-linkcard__sub">人や自分の心のいまを、五つの見方で見る、pjdhiro のやり方</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="state-loop.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態遷移とは（工事中）</span><span class="reader-linkcard__sub">いつも通り・揺れる・守る・抱える・変わる、の五つの状態を行き来する輪</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-loop.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態遷移とは（工事中）</span><span class="reader-linkcard__sub">どの恐れが、どのくらいの囚われの強さで出ているか。その移り変わり</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-loop.html</span></span>
 </a>
 </div>
 
@@ -62,7 +62,7 @@
 
 - **恐れは、いつもあります。** ゼロになるのは、とてもまれだと見ます。ふだんは、防衛で守られているか、健全に処理されています。
 - **状態を分けるのは、囚われの強さと、圧の大きさです。** 圧は、耐性や支えと比べて見ます。
-- **「変わっている」は、矢印にします。** 「[心の状態遷移とは](state-loop.html)」（工事中）は、これを五つの状態の一つに数えています。ここでは、囚われがゆるんでいく動きとして描きます。着いた先は、また「いつも通り」です。
+- **「変わっている」は、矢印にします。** 囚われがゆるんでいく動きとして描きます。着いた先は、また「いつも通り」です。
 
 強い・中くらい・ゆるい、の三つは、すばやく見るための目安です。人を診断するためのものではありません。
 
