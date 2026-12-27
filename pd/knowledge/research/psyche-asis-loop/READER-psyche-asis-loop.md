@@ -158,15 +158,21 @@
 
 <details><summary>ネタバレあり — アニメの第 1・2 話を見た人へ</summary>
 
-<div><div class="tablefit ks-stack"><table><thead><tr><th>場面</th><th>する</th><th>なってしまう</th><th>次までに変わったもの</th></tr></thead><tbody>
-<tr><td>旅の終わり</td><td>10 年の旅を終える</td><td>いつも通り。人と深く関わらない守りがある</td><td>① 圧：50 年ののち、ヒンメルに先立たれる</td></tr>
-<tr><td>葬儀</td><td>見送る</td><td>涙が出る。悲しいことに、まだ気づいていない。守っている</td><td>② 気づくこと：涙から、悲しかったと気づく</td></tr>
-<tr><td>涙のあと</td><td>なぜ知ろうとしなかったのか、と口に出す</td><td>悔やむ。揺れている</td><td>③ 引かれること：人間を知りたいと思う</td></tr>
-<tr><td>旅立ち</td><td>人間を知るための旅に出る</td><td>抱えている</td><td>④ 支え：ハイターに、フェルンを託される</td></tr>
-<tr><td>弟子を連れる</td><td>フェルンを弟子にして、連れていく</td><td>変わっている。まだ途中</td><td>空</td></tr>
+<div><div class="tablefit ks-stack"><table><thead><tr><th>場面</th><th>状況</th><th>現状</th><th>能動的な適応行動</th><th>なってしまう</th><th>次までに変わったもの</th></tr></thead><tbody>
+<tr><td>旅の終わり</td><td>10 年の旅が終わる</td><td>人間を知らないまま</td><td>目的を果たして、旅を終える</td><td>いつも通り。人と深く関わらない守りがある</td><td>① 圧：50 年ののち、ヒンメルに先立たれる</td></tr>
+<tr><td>葬儀</td><td>ヒンメルに先立たれる</td><td>人間を知らないまま</td><td>見送る</td><td>涙が出る。悲しいことに、まだ気づいていない。守っている</td><td>② 気づくこと：涙から、悲しかったと気づく</td></tr>
+<tr><td>涙のあと</td><td>もう会えない</td><td>知ろうとしなかったと、気づいた</td><td>なぜ知ろうとしなかったのか、と口に出す</td><td>悔やむ。揺れている</td><td>③ 引かれること：人間を知りたいと思う</td></tr>
+<tr><td>旅立ち</td><td>空</td><td>人間を知る旅の中</td><td>旅に出る</td><td>抱えている</td><td>④ 支え：ハイターに、フェルンを託される</td></tr>
+<tr><td>弟子を連れる</td><td>ハイターに、フェルンを託される</td><td>弟子と、旅の中。まだ途中</td><td>フェルンを弟子にして、連れていく</td><td>変わっている</td><td>空</td></tr>
 </tbody></table></div></div>
 
-<figure class="glow-card reader-figure" id="pps-frieren-two" data-zoom data-zoom-title="フリーレン：する、なってしまう、囚われの強さ"><p class="fig-title"><b>フリーレン：する、なってしまう、囚われの強さ</b> <a class="info-i" href="#pps-two-reading" aria-label="この図の読み方について"></a></p><img class="fig-wide" src="../assets/img/project-pattern-state-frieren-two.svg" alt="横は場面の順。上の段の「する」は、旅を終える、見送る、口に出す、旅に出る、連れていく、の順。目標「人間を知る」は、まだ途中。下の段の「なってしまう」は、いつも通りから、①圧で、葬儀の場面の、守っている、②気づくことで揺れている、③引かれることで抱えている、④支えで変わっている、へ移る。旅をしたことが、おくれて、葬儀の涙になる。囚われの強さの線は一本で、人と深く関わらない守りが、涙のあとから少しずつゆるむ。" width="860" height="602" loading="lazy"><img class="fig-narrow" src="../assets/img/project-pattern-state-frieren-two-narrow.svg" alt="横は場面の順。上の段の「する」は、旅を終える、見送る、口に出す、旅に出る、連れていく、の順。目標「人間を知る」は、まだ途中。下の段の「なってしまう」は、いつも通りから、①圧で、葬儀の場面の、守っている、②気づくことで揺れている、③引かれることで抱えている、④支えで変わっている、へ移る。旅をしたことが、おくれて、葬儀の涙になる。囚われの強さの線は一本で、人と深く関わらない守りが、涙のあとから少しずつゆるむ。" width="430" height="582" loading="lazy"><figcaption>葬儀では、涙が先に出て、気づくのはそのあとです。囚われの線は、人と深く関わらない守りの強さです。①〜④は、上の表と同じ番号です。</figcaption></figure>
+同じ五つの場面を、三枚に分けて描きます。横の並びは、三枚とも同じです。
+
+<figure class="glow-card reader-figure" id="pps-frieren-now" data-zoom data-zoom-title="フリーレン：1. 状況・現状"><p class="fig-title"><b>1. 状況・現状</b></p><img class="fig-wide" src="../assets/img/project-pattern-state-frieren-now.svg" alt="横は場面の順。上の「状況」は、旅が終わる、先立たれる、もう会えない、空、弟子を託される。下の「現状」は、知らないまま、知らないまま、知らないと気づいた、知る旅の中、弟子と旅の中、の順に、目標・成果の「人間を知る」へ近づく。まだ途中で、差が残っている。" width="860" height="386" loading="lazy"><img class="fig-narrow" src="../assets/img/project-pattern-state-frieren-now-narrow.svg" alt="横は場面の順。上の「状況」は、旅が終わる、先立たれる、もう会えない、空、弟子を託される。下の「現状」は、知らないまま、知らないまま、知らないと気づいた、知る旅の中、弟子と旅の中、の順に、目標・成果の「人間を知る」へ近づく。まだ途中で、差が残っている。" width="430" height="386" loading="lazy"><figcaption>状況はまわりで起きたこと、現状はそのときのフリーレンのいる所です。右上の目標・成果との間が、残っている差です。</figcaption></figure>
+
+<figure class="glow-card reader-figure" id="pps-frieren-does" data-zoom data-zoom-title="フリーレン：2. 能動的な適応行動"><p class="fig-title"><b>2. 能動的な適応行動</b></p><img class="fig-wide" src="../assets/img/project-pattern-state-frieren-does.svg" alt="横は場面の順。何に応じたかと、自分でしたことの組が五つ並ぶ。目的を果たして旅を終える。先立たれて見送る。悲しみに気づいて口に出す。人間を知りたくて旅に出る。弟子を託されて連れていく。" width="860" height="230" loading="lazy"><img class="fig-narrow" src="../assets/img/project-pattern-state-frieren-does-narrow.svg" alt="横は場面の順。何に応じたかと、自分でしたことの組が五つ並ぶ。目的を果たして旅を終える。先立たれて見送る。悲しみに気づいて口に出す。人間を知りたくて旅に出る。弟子を託されて連れていく。" width="430" height="230" loading="lazy"><figcaption>上は何に応じたか、箱は自分でしたことです。葬儀までは、起きたことに応じています。そのあとは、自分の中で動いたことにも応じています。</figcaption></figure>
+
+<figure class="glow-card reader-figure" id="pps-frieren-becomes" data-zoom data-zoom-title="フリーレン：3. なってしまう"><p class="fig-title"><b>3. なってしまう</b></p><img class="fig-wide" src="../assets/img/project-pattern-state-frieren-becomes.svg" alt="横は場面の順。いつも通りから、①圧で、涙が出る「守っている」、②気づくことで、悔やむ「揺れている」、③引かれることで「抱えている」、④支えで「変わっている」へ移る。囚われの強さの線は、人と深く関わらない守りが、涙のあとから少しずつゆるむ。" width="860" height="374" loading="lazy"><img class="fig-narrow" src="../assets/img/project-pattern-state-frieren-becomes-narrow.svg" alt="横は場面の順。いつも通りから、①圧で、涙が出る「守っている」、②気づくことで、悔やむ「揺れている」、③引かれることで「抱えている」、④支えで「変わっている」へ移る。囚われの強さの線は、人と深く関わらない守りが、涙のあとから少しずつゆるむ。" width="430" height="374" loading="lazy"><figcaption>気づくと、なっていることです。①〜④は、上の表と同じ番号です。破線の矢印は、気づくと移っていた所です。囚われの線は、人と深く関わらない守りの強さです。</figcaption></figure>
 
 - **葬儀の涙は、まだ気づいていない悲しみと読みました。** 無意識では悲しいのに、意識では、そのことに気づいていません。気づくまでを「守っている」に置いたのは、悲しみがまだ意識に届いていないからです。
 - **守りは、「いつも通り」の中にもあったと読みました。** 10 年を共にしても、相手を知ろうとしなかった所です。何を恐れていたのかは、空けておきます。

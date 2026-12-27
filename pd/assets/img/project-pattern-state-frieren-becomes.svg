@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 374" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img" aria-label="フリーレン：なってしまう">
+<defs><marker id="pps-frieren-becomes" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="pps-frieren-becomes-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a04a2a"/></marker></defs>
+<rect width="860" height="374" fill="#ffffff"/>
+<rect x="0" y="0" width="860" height="340" fill="#eef2f7"/>
+<text x="8" y="22" font-size="17" fill="#0f172a" text-anchor="start" font-weight="700">なってしまう　気づくと、なっていること</text>
+<text x="252" y="56" font-size="16" fill="#334155" text-anchor="middle">涙が出る</text>
+<text x="430" y="56" font-size="16" fill="#334155" text-anchor="middle">悔やむ</text>
+<path d="M132,88 H191" fill="none" stroke="#a04a2a" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#pps-frieren-becomes-r)"/>
+<text x="163" y="136" font-size="16" fill="#a04a2a" text-anchor="middle" font-weight="700">①圧</text>
+<text x="163" y="157" font-size="16" fill="#334155" text-anchor="middle">先立たれる</text>
+<path d="M310,88 H369" fill="none" stroke="#a04a2a" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#pps-frieren-becomes-r)"/>
+<text x="341" y="136" font-size="16" fill="#a04a2a" text-anchor="middle" font-weight="700">②気づくこと</text>
+<text x="341" y="157" font-size="16" fill="#334155" text-anchor="middle">涙から気づく</text>
+<path d="M488,88 H547" fill="none" stroke="#a04a2a" stroke-width="2.5" marker-end="url(#pps-frieren-becomes-r)"/>
+<text x="519" y="136" font-size="16" fill="#a04a2a" text-anchor="middle" font-weight="700">③引かれること</text>
+<text x="519" y="157" font-size="16" fill="#334155" text-anchor="middle">人間を知りたい</text>
+<path d="M666,88 H725" fill="none" stroke="#a04a2a" stroke-width="2.5" marker-end="url(#pps-frieren-becomes-r)"/>
+<text x="697" y="136" font-size="16" fill="#a04a2a" text-anchor="middle" font-weight="700">④支え</text>
+<text x="697" y="157" font-size="16" fill="#334155" text-anchor="middle">弟子を託される</text>
+<rect x="16" y="64" width="116" height="48" rx="21" fill="#ffffff" stroke="#a04a2a" stroke-width="2.5"/>
+<text x="74" y="93" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">いつも通り</text>
+<rect x="194" y="64" width="116" height="48" rx="21" fill="#ffffff" stroke="#a04a2a" stroke-width="2.5"/>
+<text x="252" y="93" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">守っている</text>
+<rect x="372" y="64" width="116" height="48" rx="21" fill="#ffffff" stroke="#a04a2a" stroke-width="2.5"/>
+<text x="430" y="93" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">揺れている</text>
+<rect x="550" y="64" width="116" height="48" rx="21" fill="#ffffff" stroke="#a04a2a" stroke-width="2.5"/>
+<text x="608" y="93" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">抱えている</text>
+<rect x="728" y="64" width="116" height="48" rx="21" fill="#ffffff" stroke="#a04a2a" stroke-width="2.5"/>
+<text x="786" y="93" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">変わっている</text>
+<text x="8" y="212" font-size="17" fill="#0f172a" text-anchor="start" font-weight="700">囚われの強さ　下ほど強い</text>
+<path d="M74,307 L252,307 L430,289 L608,274 L786,256" fill="none" stroke="#a04a2a" stroke-width="3.5"/>
+<circle cx="74" cy="307" r="6" fill="#a04a2a"/>
+<circle cx="252" cy="307" r="6" fill="#a04a2a"/>
+<circle cx="430" cy="289" r="6" fill="#a04a2a"/>
+<circle cx="608" cy="274" r="6" fill="#a04a2a"/>
+<circle cx="786" cy="256" r="6" fill="#a04a2a"/>
+<path d="M4,340 H854" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#pps-frieren-becomes)"/>
+<text x="74" y="362" font-size="16" fill="#334155" text-anchor="middle">旅の終わり</text>
+<text x="252" y="362" font-size="16" fill="#334155" text-anchor="middle">葬儀</text>
+<text x="430" y="362" font-size="16" fill="#334155" text-anchor="middle">涙のあと</text>
+<text x="608" y="362" font-size="16" fill="#334155" text-anchor="middle">旅立ち</text>
+<text x="786" y="362" font-size="16" fill="#334155" text-anchor="middle">弟子を連れる</text>
+</svg>

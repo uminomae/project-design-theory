@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 230" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img" aria-label="フリーレン：能動的な適応行動">
+<defs><marker id="pps-frieren-does" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="pps-frieren-does-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a04a2a"/></marker></defs>
+<rect width="860" height="230" fill="#ffffff"/>
+<text x="8" y="22" font-size="17" fill="#0f172a" text-anchor="start" font-weight="700">能動的な適応行動　自分ですること</text>
+<text x="74" y="72" font-size="16" fill="#334155" text-anchor="middle">目的を果たした</text>
+<path d="M74,82 V121" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#pps-frieren-does)"/>
+<rect x="16" y="124" width="116" height="48" rx="8" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<text x="74" y="153" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">旅を終える</text>
+<text x="252" y="72" font-size="16" fill="#334155" text-anchor="middle">先立たれた</text>
+<path d="M252,82 V121" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#pps-frieren-does)"/>
+<rect x="194" y="124" width="116" height="48" rx="8" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<text x="252" y="153" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">見送る</text>
+<text x="430" y="72" font-size="16" fill="#334155" text-anchor="middle">悲しみに気づいた</text>
+<path d="M430,82 V121" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#pps-frieren-does)"/>
+<rect x="372" y="124" width="116" height="48" rx="8" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<text x="430" y="153" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">口に出す</text>
+<text x="608" y="72" font-size="16" fill="#334155" text-anchor="middle">人間を知りたい</text>
+<path d="M608,82 V121" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#pps-frieren-does)"/>
+<rect x="550" y="124" width="116" height="48" rx="8" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<text x="608" y="153" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">旅に出る</text>
+<text x="786" y="72" font-size="16" fill="#334155" text-anchor="middle">弟子を託された</text>
+<path d="M786,82 V121" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#pps-frieren-does)"/>
+<rect x="728" y="124" width="116" height="48" rx="8" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<text x="786" y="153" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">連れていく</text>
+<path d="M132,148 H191" fill="none" stroke="#2e3a6e" stroke-width="2" marker-end="url(#pps-frieren-does)"/>
+<path d="M310,148 H369" fill="none" stroke="#2e3a6e" stroke-width="2" marker-end="url(#pps-frieren-does)"/>
+<path d="M488,148 H547" fill="none" stroke="#2e3a6e" stroke-width="2" marker-end="url(#pps-frieren-does)"/>
+<path d="M666,148 H725" fill="none" stroke="#2e3a6e" stroke-width="2" marker-end="url(#pps-frieren-does)"/>
+<path d="M4,196 H854" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#pps-frieren-does)"/>
+<text x="74" y="218" font-size="16" fill="#334155" text-anchor="middle">旅の終わり</text>
+<text x="252" y="218" font-size="16" fill="#334155" text-anchor="middle">葬儀</text>
+<text x="430" y="218" font-size="16" fill="#334155" text-anchor="middle">涙のあと</text>
+<text x="608" y="218" font-size="16" fill="#334155" text-anchor="middle">旅立ち</text>
+<text x="786" y="218" font-size="16" fill="#334155" text-anchor="middle">弟子を連れる</text>
+</svg>

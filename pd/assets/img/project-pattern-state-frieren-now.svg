@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 386" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img" aria-label="フリーレン：状況・現状">
+<defs><marker id="pps-frieren-now" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="pps-frieren-now-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a04a2a"/></marker></defs>
+<rect width="860" height="386" fill="#ffffff"/>
+<rect x="0" y="0" width="860" height="104" fill="#eef2f7"/>
+<text x="8" y="22" font-size="17" fill="#0f172a" text-anchor="start" font-weight="700">状況　まわりで起きたこと</text>
+<rect x="16" y="40" width="116" height="48" rx="4" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="74" y="69" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">旅が終わる</text>
+<rect x="194" y="40" width="116" height="48" rx="4" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="252" y="69" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">先立たれる</text>
+<rect x="372" y="40" width="116" height="48" rx="4" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="430" y="69" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">もう会えない</text>
+<text x="608" y="69" font-size="16" fill="#334155" text-anchor="middle">空</text>
+<rect x="728" y="40" width="116" height="48" rx="4" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="786" y="61" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">弟子を</text>
+<text x="786" y="80" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">託される</text>
+<text x="8" y="130" font-size="17" fill="#0f172a" text-anchor="start" font-weight="700">現状（As-Is）　上ほど、目標・成果に近い</text>
+<path d="M74,316 L252,316 L430,281 L608,259 L786,233" fill="none" stroke="#2e3a6e" stroke-width="4"/>
+<rect x="16" y="292" width="116" height="48" rx="8" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<text x="74" y="321" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">知らないまま</text>
+<rect x="194" y="292" width="116" height="48" rx="8" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<text x="252" y="321" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">知らないまま</text>
+<rect x="372" y="257" width="116" height="48" rx="8" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<text x="430" y="278" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">知らないと</text>
+<text x="430" y="297" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">気づいた</text>
+<rect x="550" y="235" width="116" height="48" rx="8" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<text x="608" y="264" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">知る旅の中</text>
+<rect x="728" y="209" width="116" height="48" rx="8" fill="#ffffff" stroke="#2e3a6e" stroke-width="2.5"/>
+<text x="786" y="238" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">弟子と旅の中</text>
+<rect x="672" y="114" width="184" height="48" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="764" y="134" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">目標・成果（To-Be）</text>
+<text x="764" y="154" font-size="16" fill="#334155" text-anchor="middle">人間を知る</text>
+<path d="M786,164 V206" fill="none" stroke="#a04a2a" stroke-width="2.5" marker-end="url(#pps-frieren-now-r)"/>
+<text x="776" y="190" font-size="16" fill="#a04a2a" text-anchor="end" font-weight="700">まだ途中</text>
+<path d="M4,352 H854" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#pps-frieren-now)"/>
+<text x="74" y="374" font-size="16" fill="#334155" text-anchor="middle">旅の終わり</text>
+<text x="252" y="374" font-size="16" fill="#334155" text-anchor="middle">葬儀</text>
+<text x="430" y="374" font-size="16" fill="#334155" text-anchor="middle">涙のあと</text>
+<text x="608" y="374" font-size="16" fill="#334155" text-anchor="middle">旅立ち</text>
+<text x="786" y="374" font-size="16" fill="#334155" text-anchor="middle">弟子を連れる</text>
+</svg>
