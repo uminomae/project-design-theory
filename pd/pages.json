@@ -3627,7 +3627,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.063",
+   "version": "1.064",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -3796,7 +3796,7 @@
    "authorship": "claude-request",
    "ditaType": "glossgroup",
    "status": "draft",
-   "version": "1.067",
+   "version": "1.072",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -7955,7 +7955,7 @@
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.004",
+   "version": "1.005",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -9521,7 +9521,7 @@
    "authorship": "claude-own",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.039",
+   "version": "1.040",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html"
@@ -9962,7 +9962,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.007",
+   "version": "1.009",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -10919,7 +10919,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/wef-2027-skills-en.html",
    "path": "pd/reader/wef-2027-skills-en.html",
-   "title": "Skills Required in 2032, and the Readers of This Site | Project Design",
+   "title": "Skills Required in 2032, and the Readers of This Site: 16 Skills from the Future of Jobs Report 2027 | Project Design",
    "lang": "en",
    "knowledgeType": "log",
    "knowledgePlace": "docs",
@@ -10976,14 +10976,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/wef-2027-skills.html",
    "path": "pd/reader/wef-2027-skills.html",
-   "title": "2032 年に求められるスキルと、このサイトの読み物 | Project Design",
+   "title": "2032 年に求められるスキルと、このサイトの読み物 — 『仕事の未来レポート2027』の 16 を、伸びる順に | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "log",
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "ditaType": "pdFrameworkMap",
-   "status": "draft",
-   "version": "1.054",
+   "status": "beta",
+   "version": "1.055",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",

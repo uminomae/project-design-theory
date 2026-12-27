@@ -244,6 +244,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/wef-2027-skills.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.8</priority>
@@ -995,7 +1000,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/method-design.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1265,7 +1270,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/site-c4.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1275,12 +1280,12 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/site-dita.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/site-evaluation.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1456,11 +1461,6 @@
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/vulnerability.html</loc>
     <lastmod>2026-12-24</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://uminomae.github.io/project-design-theory/reader/wef-2027-skills.html</loc>
-    <lastmod>2026-12-27</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
