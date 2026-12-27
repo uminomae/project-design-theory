@@ -41,6 +41,14 @@
 
 雇用総数・研修の見出しの値は[主要結果](https://www.weforum.org/publications/the-future-of-jobs-report-2027/#key-findings)。[完全版 PDF](https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf) の第 II 部に、経済圏・地域・業種・業種群のプロファイルがある。個別の比べは [Data Explorer](https://www.weforum.org/publications/the-future-of-jobs-report-2027/data-explorer) も参照。
 
+## 図を載せるとき（2026-12-27 に確かめた）
+
+- 完全版 PDF は、2 頁に「All rights reserved」とあり、許可なく写すことを禁じている。図の画像を写したり、描き写したりして repo に入れない。
+- ウェブ版の第 3 章は、三つの図を、世界経済フォーラムが Tableau Public に公開した図の埋め込みで見せている：図 3.3（`FoJ27-CoreSkills`）・図 3.6（`FoJ27-SkillsOnRise`）・図 3.10（`FoJ27-HardtoHire`）。このサイトでも、この公式の図を iframe で埋め込み、元の章と PDF の頁へリンクする。
+- 幅の広い版は、本文の幅では字が重なる。図 3.3 は、URL に `:device=phone` を付けて細い版を出す。図 3.6 の細い版は、差の順でなくアルファベット順に並ぶので、版を指定せずに幅を 700px 以上にして広い版を出し（`:device=desktop` は幅が固定で、本文の幅では切れる）、狭い画面では図の中だけを横に動かす。
+- 図 3.13（2032 年の中核）には、公式の埋め込みが見当たらない。PDF の p.53 へリンクする。
+- ウェブ版の頁の終わりには、記事は CC BY-NC-ND 4.0 と利用規約に沿って再掲できる、とある。報告の図がこれに当たるかは書かれていないので、写す根拠にしない。
+
 ## 2025 年版を残すとき
 
 2025 年版（[第 3 章](https://www.weforum.org/publications/the-future-of-jobs-report-2025/3-skills-outlook)）では、当時の中核の一番が分析的思考で、伸びの一番は AI とビッグデータ。2027 年版は、AI リテラシーと AI・自動化・データの活用が、今の中核でも伸びでも上位に来た。2025 年版の分析的思考とシステム思考は 2027 年版では一つの項目になり、AI とビッグデータは AI の二つの項目に分かれ、スキルの群（表 A2 の Cognitive skills など）は New Economy Skills の五つの領域に変わった。分類の変わる項目は、同じ指標の順位や比率の変化として扱わない。報告自身が前の版と比べた数（中核のスキルの変わる割合 39% → 40%・プログラミング 17% → 13%）は、そのまま引いてよい。

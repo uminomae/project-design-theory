@@ -23,7 +23,7 @@
 
 <!--OPEN-->
 
-<a id="wf-table"></a>報告が挙げた 16 のスキルごとに、このサイトで読むページを並べました。判定（確か・候補・事例）と、報告の中の位置の読み方は、右の印から開けます。<a class="info-i" href="#wf-table-how" aria-label="判定と、報告の中の位置の読み方について"></a>
+<a id="wf-table"></a>報告が挙げた 16 のスキルごとに、このサイトで読むページを並べました。判定（確か・候補・事例）と、報告の中の位置の読み方は、右の印から開けます。<a class="info-i" href="#wf-table-how" aria-label="判定と、報告の中の位置の読み方について"></a>報告の図は「[報告は、どんなスキルを挙げたか](#wf-fig-core)」にあります。
 
 <details id="wf-table-how" data-peek hidden><summary>判定と、報告の中の位置の読み方</summary>
 
@@ -206,6 +206,12 @@
 - **2027 年の中核の上位十**：中核と考える雇用主の割合の順。一番は AI リテラシー（53%）、二番は AI・自動化・データの活用（52%）。上位十のうち七つは、技術でないスキルです。
 - **2032 年までに伸びる上位十**：「増える」から「減る」を引いた差の順。上位四つは技術のスキルで、一番は AI リテラシー（増えると見込む雇用主 82%）。
 - **2032 年の中核の区画**：今の中核の割合も、伸びの差も、すべてのスキルの中央値より高い区画（図 3.13 の右上）。図の点の大きさは、そのスキルを中核に挙げた雇用主のうち、雇い入れるのが難しいと答えた割合です。
+
+<figure class="wf-chart" id="wf-fig-core"><iframe src="https://public.tableau.com/views/FoJ27-CoreSkills/Macrotrends?:embed=y&amp;:showVizHome=n&amp;:device=phone" title="報告の図 3.3：2027 年の中核のスキル（世界経済フォーラム・英語）" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><figcaption>図 3.3「2027 年の中核のスキル」。棒の長さは、そのスキルを中核と考える雇用主の割合です。世界経済フォーラムが Tableau Public で公開している図を、そのまま埋め込んでいます（英語）。出るまでに 20 秒ほどかかることがあります。元の図：<a href="https://www.weforum.org/publications/the-future-of-jobs-report-2027/3-skills-outlook">報告の第 3 章</a>・<a href="https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf#page=37">PDF の p.37</a></figcaption></figure>
+
+<figure class="wf-chart wf-chart--wide" id="wf-fig-rise"><div class="wf-chart__scroll"><iframe src="https://public.tableau.com/views/FoJ27-SkillsOnRise/Macrotrends?:embed=y&amp;:showVizHome=n" title="報告の図 3.6：2032 年までに伸びるスキル（世界経済フォーラム・英語）" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>図 3.6「2032 年までに伸びるスキル」。棒は左から、使われ方が減る・変わらない・増えると見込む雇用主の割合です。上から、「増える」から「減る」を引いた差の順に並びます。埋め込みの元は、図 3.3 と同じです。狭い画面では、図を横に動かして見られます。元の図：<a href="https://www.weforum.org/publications/the-future-of-jobs-report-2027/3-skills-outlook">報告の第 3 章</a>・<a href="https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf#page=43">PDF の p.43</a></figcaption></figure>
+
+図 3.13「2032 年の中核のスキル」には、公式の埋め込みがありません。[PDF の p.53](https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf#page=53) で見られます。
 
 このページは、三つの並びを合わせた 16 のスキルを載せます。
 

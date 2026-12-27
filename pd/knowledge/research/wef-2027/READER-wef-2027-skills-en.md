@@ -23,7 +23,7 @@
 
 <!--OPEN-->
 
-<a id="wf-table"></a>For each of the 16 skills the report lists, these are the pages to read on this site. The mark on the right opens how to read the judgments (Yes, Candidate, Case) and the position in the report. <a class="info-i" href="#wf-table-how" aria-label="How to read the judgments and the position in the report"></a>
+<a id="wf-table"></a>For each of the 16 skills the report lists, these are the pages to read on this site. The mark on the right opens how to read the judgments (Yes, Candidate, Case) and the position in the report. <a class="info-i" href="#wf-table-how" aria-label="How to read the judgments and the position in the report"></a> The figures of the report are in "[What skills did the report list?](#wf-fig-core)".
 
 <details id="wf-table-how" data-peek hidden><summary>How to read the judgments and the position in the report</summary>
 
@@ -204,6 +204,12 @@ The survey asks two things about each of 34 skills. Do you consider the skill co
 - **Top ten core skills in 2027**: ranked by the share of employers who consider the skill core. First is AI literacy (53%), second is AI, automation and data application (52%). Seven of the top ten are non-technical skills.
 - **Top ten skills growing by 2032**: ranked by the share expecting an increase minus the share expecting a decrease. The top four are technical skills, and first is AI literacy (82% of employers expect an increase).
 - **Zone of core skills in 2032**: the zone where both the current core share and the net growth are above the median of all skills (the upper right of Figure 3.13). The size of each dot in the figure is the share of employers, among those who named the skill as core, who said it is hard to hire for.
+
+<figure class="wf-chart" id="wf-fig-core"><iframe src="https://public.tableau.com/views/FoJ27-CoreSkills/Macrotrends?:embed=y&amp;:showVizHome=n&amp;:device=phone" title="Figure 3.3 of the report: Core skills in 2027 (World Economic Forum)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><figcaption>Figure 3.3, "Core skills in 2027". The length of a bar is the share of employers who consider the skill core. This is the figure the World Economic Forum publishes on Tableau Public, embedded as it is. It can take about 20 seconds to appear. Original: <a href="https://www.weforum.org/publications/the-future-of-jobs-report-2027/3-skills-outlook">Chapter 3 of the report</a>, <a href="https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf#page=37">p.37 of the PDF</a></figcaption></figure>
+
+<figure class="wf-chart wf-chart--wide" id="wf-fig-rise"><div class="wf-chart__scroll"><iframe src="https://public.tableau.com/views/FoJ27-SkillsOnRise/Macrotrends?:embed=y&amp;:showVizHome=n" title="Figure 3.6 of the report: Skills on the rise, 2027–2032 (World Economic Forum)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Figure 3.6, "Skills on the rise, 2027–2032". From left to right, a bar shows the shares of employers who expect the use of the skill to decrease, stay the same and increase. The skills are ranked by the increase minus the decrease. It is embedded from the same source as Figure 3.3. On a narrow screen, the figure can be scrolled sideways. Original: <a href="https://www.weforum.org/publications/the-future-of-jobs-report-2027/3-skills-outlook">Chapter 3 of the report</a>, <a href="https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf#page=43">p.43 of the PDF</a></figcaption></figure>
+
+Figure 3.13, "Core skills in 2032", has no official embedded version. It is on [p.53 of the PDF](https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf#page=53).
 
 This page lists the 16 skills that make up the three rankings together.
 
