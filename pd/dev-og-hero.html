@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>題の下の絵の見本｜pd デザインシステム</title>
+    <!--
+      題の下に og:image の絵を置く所を、前と後で見比べる見本（置き場所が決まったら消す）。
+      サイトには出さない（pages.yml が pd/ の根から写すのは index.html と 404.html だけ）。3001 で見る。
+      本物のページをそのまま iframe で開き、読み込んだあとに絵を差し込む。本物のファイルは変えない。
+      一つだけを窓いっぱいに開く：?page=concept|note&pos=before|after（&crop=1 で、題の字を抜いた絵）
+    -->
+    <link rel="stylesheet" href="src/styles/tokens.css">
+    <style>
+        body { margin: 0; padding: 1.2rem; background: #fff; color: var(--ink); font-family: var(--sans); line-height: 1.7; }
+        h1 { font-size: 1.3rem; margin: 0 0 0.4rem; }
+        h2 { font-size: 1.05rem; margin: 1.6rem 0 0.5rem; }
+        .bar { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; gap: 0.5rem 1.2rem; align-items: center; padding: 0.6rem 0; background: #fff; }
+        .bar button { min-height: 44px; padding: 0 1rem; font: inherit; border: 1px solid var(--navy); border-radius: 6px; background: #fff; color: var(--navy); cursor: pointer; }
+        .bar button[aria-pressed="true"] { background: var(--navy); color: #fff; }
+        .bar label { display: flex; gap: 0.4rem; align-items: center; min-height: 44px; }
+        .row { display: flex; flex-wrap: wrap; gap: 1.2rem; }
+        .cell { flex: 0 0 auto; max-width: 100%; }
+        .cell p { margin: 0 0 0.3rem; font-size: 0.9rem; }
+        .cell a { color: var(--navy); }
+        .shot { overflow: hidden; border: 1px solid #888; }
+        .shot iframe { border: 0; transform-origin: 0 0; display: block; }
+        body.solo { padding: 0; overflow: hidden; }
+        body.solo > :not(iframe) { display: none; }
+        body.solo > iframe { display: block; width: 100vw; height: 100dvh; border: 0; }
+    </style>
+</head>
+<body>
+    <h1>題の下の絵：「ざっくりいうと」の前か、後か</h1>
+    <p>枠の中は、本物のページに絵だけを差し込んだものです。枠の下の端が、最初の画面の終わりです。枠の中は動かせます。</p>
+    <div class="bar">
+        <button type="button" data-page="concept" aria-pressed="true">概念ページ</button>
+        <button type="button" data-page="note" aria-pressed="false">ノート</button>
+        <label><input type="checkbox" id="crop"> 題の字を抜いた絵にする</label>
+    </div>
+    <h2>PC の幅（1280×800）</h2>
+    <div class="row" id="pc"></div>
+    <h2>スマホの幅（375×812）</h2>
+    <div class="row" id="sp"></div>
+    <script>
+    {
+        // cut：絵の中で、題と脚の字を除いた図の所（元の絵の y の始まりと高さ）
+        const PAGES = {
+            concept: { src: 'reader/blind-men-elephant.html', cut: [180, 430] },
+            note: { src: 'ai-collab/ai-collab.html', cut: [250, 220] },
+        };
+        const POS = { before: 'ざっくりの前', after: 'ざっくりの後' };
+        const q = new URLSearchParams(location.search);
+
+        const insert = (frame, page, pos, crop) => {
+            const doc = frame.contentDocument;
+            const gist = doc.querySelector('.reader-article > .reader-lead[id$="-gist"]');
+            const meta = p => doc.querySelector(`meta[property="og:image${p}"]`)?.content || '';
+            if (!gist || !meta('')) { frame.title = '差し込めなかった'; return; }
+            const [y, h] = crop ? PAGES[page].cut : [0, 630];
+            const fig = doc.createElement('figure');
+            fig.className = 'og-hero';
+            fig.style.cssText = 'margin:1.4rem 0;';
+            const img = doc.createElement('img');
+            img.src = new URL('assets/ogp/' + meta('').split('/').pop(), location.href).href;
+            img.alt = meta(':alt');
+            img.width = 1200; img.height = h;
+            img.fetchPriority = 'high';
+            img.style.cssText = `display:block;width:100%;height:auto;aspect-ratio:1200/${h};object-fit:cover;object-position:0 ${h === 630 ? 0 : y / (630 - h) * 100}%;border-radius:8px;`;
+            fig.append(img);
+            gist[pos](fig);
+        };
+        const make = (page, pos, crop) => {
+            const f = document.createElement('iframe');
+            f.title = POS[pos];
+            f.addEventListener('load', () => insert(f, page, pos, crop));
+            f.src = PAGES[page].src;
+            return f;
+        };
+
+        if (PAGES[q.get('page')] && POS[q.get('pos')]) {
+            document.body.classList.add('solo');
+            document.body.append(make(q.get('page'), q.get('pos'), q.get('crop') === '1'));
+        } else {
+            let page = 'concept';
+            const crop = document.getElementById('crop');
+            const draw = () => {
+                for (const [id, w, h, k] of [['pc', 1280, 800, 0.5], ['sp', 375, 812, 1]]) {
+                    document.getElementById(id).replaceChildren(...Object.keys(POS).map(pos => {
+                        const cell = document.createElement('div');
+                        cell.className = 'cell';
+                        cell.innerHTML = `<p><b>${POS[pos]}</b>　<a href="?page=${page}&pos=${pos}${crop.checked ? '&crop=1' : ''}">窓いっぱいで開く</a></p><div class="shot" style="width:${w * k}px;height:${h * k}px"></div>`;
+                        const f = make(page, pos, crop.checked);
+                        f.style.cssText = `width:${w}px;height:${h}px;transform:scale(${k})`;
+                        cell.lastChild.append(f);
+                        return cell;
+                    }));
+                }
+                for (const b of document.querySelectorAll('[data-page]')) b.setAttribute('aria-pressed', b.dataset.page === page);
+            };
+            for (const b of document.querySelectorAll('[data-page]')) b.addEventListener('click', () => { page = b.dataset.page; draw(); });
+            crop.addEventListener('change', draw);
+            draw();
+        }
+    }
+    </script>
+</body>
+</html>
