@@ -33,7 +33,7 @@ body.reader-flow .sf-ranks-more { display: none; }
 @media (max-width: 600px) {
     body.reader-flow .sf-ranks { grid-template-rows: none; grid-template-columns: minmax(0, 1fr); grid-auto-flow: row; }
     body.reader-flow .sf-ranks.is-folded > .sf-rank:nth-child(n+6):not([aria-pressed="true"]) { display: none; }
-    body.reader-flow .sf-ranks-more:not([hidden]) { display: block; }
+    body.reader-flow .sf-ranks-more { display: block; }
 }
 body.reader-flow .wf-skills[hidden],
 body.reader-flow .wf-skills tr[hidden],

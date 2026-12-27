@@ -19,7 +19,7 @@
         find: "Search", ph: "e.g. estimate", skill: "Skill", judge: "Judgment", view: "View", all: "All", sort: "Order", rise: "Growth by 2032", core: "Core in 2027",
         riseHow: "The number is the share of employers who expect the use of the skill to increase by 2032, minus the share who expect it to decrease. The rank is among the 34 skills of the report. A missing rank is a skill not on this page.",
         coreHow: "The number is the share of employers who consider the skill core in 2027. The rank is among the 34 skills of the report. A missing rank is a skill not on this page.",
-        rank: "No. {n}", rest: "Show the other {n} skills",
+        rank: "No. {n}", rest: "Show the other {n} skills", fold: "Back to the top {n}", less: "Back to the first {n}",
         yes: "Yes", near: "Candidate", "case": "Case", cards: "Cards", table: "Table",
         count: "{n} of {all}", reset: "Clear", copy: "Copy the link to this view", copied: "Copied",
         empty: "No page matches.", label: "Narrow down the pages", missing: "Not here yet: ", more: "Show the other {n}", open: " (", close: ")"
@@ -27,7 +27,7 @@
         find: "語で探す", ph: "例：見積もり", skill: "スキル", judge: "判定", view: "見え方", all: "すべて", sort: "並び", rise: "2032 年までに伸びる順", core: "2027 年の中核の順",
         riseHow: "数は、2032 年までに使われ方が増えると見込む雇用主の割合から、減ると見込む割合を引いた差です。順位は報告の 34 のスキルの中のもので、抜けている順位は、このページに載せていないスキルです。",
         coreHow: "数は、2027 年に中核と考える雇用主の割合です。順位は報告の 34 のスキルの中のもので、抜けている順位は、このページに載せていないスキルです。",
-        rank: "{n} 位", rest: "残りの {n} のスキルも見る",
+        rank: "{n} 位", rest: "残りの {n} のスキルも見る", fold: "上位の {n} つに戻す", less: "はじめの {n} 件に戻す",
         yes: "確か", near: "候補", "case": "事例", cards: "カード", table: "表",
         count: "{all} 件のうち {n} 件", reset: "絞り込みを外す", copy: "この状態のリンクをコピー", copied: "コピーしました",
         empty: "当てはまるページがありません。", label: "読むページを絞り込む", missing: "まだ無いもの：", more: "残りの {n} 件を見る", open: "（", close: "）"
@@ -134,13 +134,20 @@
         s.chip = b;
         chips.push({ b: b, key: "skill", value: s.id });
     });
-    // 狭い幅では、16 のボタンが画面を埋めるので、上位の五つと選んだものだけを出し、残りはこのボタンで開く（出し分けは CSS）
-    ranking.classList.add("is-folded");
-    var rest = button("ac-textbtn sf-ranks-more", T.rest.replace("{n}", skills.length - 5), function () {
-        ranking.classList.remove("is-folded");
-        rest.hidden = true;
-        ranking.children[5].focus({ preventScroll: true });
+    // 狭い幅では、16 のボタンが画面を埋めるので、上位の五つと選んだものだけを出し、残りはこのボタンで開き、もう一度押すと戻る（出し分けは CSS）
+    var TOP = 5;
+    var rest = button("ac-textbtn sf-ranks-more", "", function () {
+        var folded = ranking.classList.contains("is-folded");
+        fold(!folded);
+        if (folded) ranking.children[TOP].focus({ preventScroll: true });
+        else form.scrollIntoView({ block: "start" });
     });
+    function fold(on) {
+        ranking.classList.toggle("is-folded", on);
+        rest.setAttribute("aria-expanded", String(!on));
+        rest.textContent = on ? T.rest.replace("{n}", skills.length - TOP) : T.fold.replace("{n}", TOP);
+    }
+    fold(true);
     ranking.after(rest);
     var how = el("p", "sf-how");
     form.appendChild(how);
@@ -186,8 +193,9 @@
     });
     var expanded = false;
     var more = button("ac-textbtn sf-more", "", function () {
-        expanded = true;
+        expanded = !expanded;
         render();
+        if (!expanded) { form.scrollIntoView({ block: "start" }); return; }
         var next = cards[FIRST] && cards[FIRST].li.querySelector("a");
         if (next) next.focus({ preventScroll: true });
     });
@@ -275,8 +283,10 @@
         about.hidden = !one || asTable;
         list.hidden = asTable || !n;
         box.hidden = !asTable || !n;
-        more.hidden = !held;
-        more.textContent = T.more.replace("{n}", held);
+        var back = expanded && !active && !asTable && n > FIRST;
+        more.hidden = !held && !back;
+        more.setAttribute("aria-expanded", String(back));
+        more.textContent = back ? T.less.replace("{n}", FIRST) : T.more.replace("{n}", held);
         empty.hidden = n > 0;
         chips.forEach(function (c) { c.b.setAttribute("aria-pressed", String(state[c.key] === c.value)); });
         if (q.value !== state.q) q.value = state.q;
