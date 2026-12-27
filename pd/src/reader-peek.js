@@ -38,14 +38,20 @@
   var T = EN
     ? { close: 'Close', prev: 'Back to the previous window', back: 'Back to where you were', dismiss: 'Hide', go: 'Go to this section',
         src: 'Source: ', look: 'Figure: ', from: 'From: ',
-        link: 'Copy link', linkLabel: 'Copy a link that opens this window', copied: 'Copied' }
+        linkLabel: 'Copy a link that opens this window', copied: 'Copied' }
     : { close: '閉じる', prev: '一つ前の小窓へ戻る', back: '元の所へ戻る', dismiss: '隠す', go: 'この章へ移る',
         src: '参照元：', look: '図表：', from: '図表のもと：',
-        link: 'リンクをコピー', linkLabel: 'この小窓を開くリンクをコピーする', copied: 'コピーしました' };
-  /* スマートフォンの共有の画面で「リンクをコピー」に使われる鎖の印と、写した後のチェックの印。印だけでは分かりにくいので文字を添える（2026-12-06） */
+        linkLabel: 'この小窓を開くリンクをコピーする', copied: 'コピーしました' };
+  /* スマートフォンの共有の画面で「リンクをコピー」に使われる鎖の印と、写した後のチェックの印。文字は出さず、印だけにする（2026-12-27）。読み上げと、重ねたときの説明は aria-label と title が持つ */
   var ICON_LINK = '<svg class="peek__link-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg>';
   var ICON_DONE = '<svg class="peek__link-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
-  function linkFace(done) { return (done ? ICON_DONE : ICON_LINK) + '<span>' + (done ? T.copied : T.link) + '</span>'; }
+  function linkFace(done) { return done ? ICON_DONE : ICON_LINK; }
+  function linkState(done) {
+    var label = done ? T.copied : T.linkLabel;
+    linkBtn.innerHTML = linkFace(done);
+    linkBtn.setAttribute('aria-label', label);
+    linkBtn.title = label;
+  }
 
   var host = document.querySelector('.reader-article') || document.body;
 
@@ -106,7 +112,7 @@
   /* 1d. 小窓へのリンク：今開いている小窓の跳び先（'#id' か 'ページ.html#id'）を覚え、URL にして写す */
   var linkBtn = dlg.querySelector('.peek__link');
   var peekKey = null;
-  function setKey(k) { peekKey = k; linkBtn.hidden = !k; linkBtn.innerHTML = linkFace(false); }
+  function setKey(k) { peekKey = k; linkBtn.hidden = !k; linkState(false); }
   function peekUrl(k) {
     var u = new URL(location.href);
     u.hash = '';
@@ -117,8 +123,8 @@
     if (!peekKey) return;
     var url = peekUrl(peekKey);
     var done = function () {
-      linkBtn.innerHTML = linkFace(true);
-      setTimeout(function () { linkBtn.innerHTML = linkFace(false); }, 1600);
+      linkState(true);
+      setTimeout(function () { linkState(false); }, 1600);
     };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(url).then(done, function () { window.prompt(T.linkLabel, url); });
