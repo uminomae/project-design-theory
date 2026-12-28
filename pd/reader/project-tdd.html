@@ -105,7 +105,7 @@
                 注記：名前は仮です。
             </div>
             <header class="reader-hero">
-                <h1>素朴なテスト駆動開発 <span class="reader-version" data-reader-version="1.003" title="版。直すたびに 0.001 上がります">ver. 1.003</span></h1>
+                <h1>素朴なテスト駆動開発 <span class="reader-version" data-reader-version="1.004" title="版。直すたびに 0.001 上がります">ver. 1.004</span></h1>
                 <p class="reader-subtitle">決めて、確かめて、次を決める</p>
             </header>
             <article class="reader-article prose-block">
@@ -215,38 +215,35 @@
 <details class="sec" id="広い意味と狭い意味" open><summary><h2 class="sec-h2">広い意味と、狭い意味</h2></summary><div class="secbody">
 
 
-<p>テスト駆動開発を広めたケント・ベックは、一人で両方を書いています。語としての定義は「<a href="test-driven-development.html">テスト駆動開発とは</a>」にあります。</p>
-<div class="tablefit ks-stack">
+<p>テスト駆動開発を広めたケント・ベックは、一人で両方を書いています。広い言い方は、決めてから、フィードバックが返るまでの間に気づいていて、その間を操る技法、というものです。狭い言い方は、五つの手順です。だれがどう書いたかは「<a href="test-driven-development.html#tdd-sayings">テスト駆動開発は、どう言われてきたか</a>」にあります。</p>
+<p>言い方が違うと、使える所も違います。</p>
+<div class="tablefit cols-2">
 
 <div class="tablewrap"><table>
 <thead>
 <tr>
-<th>だれが</th>
-<th>どう書いたか</th>
+<th>言い方</th>
 <th>使える所</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="だれが">ベック（2002 年の教科書の序文）</td>
-<td data-label="どう書いたか">決めることとフィードバックの間に気づいていることと、その間を操る技法</td>
+<td data-label="言い方">広い言い方（ベック・2002 年）</td>
 <td data-label="使える所">プログラミングの中で、進め方を自分で加減するとき</td>
 </tr>
 <tr>
-<td data-label="だれが">ベック（2023 年の「Canon TDD」）</td>
-<td data-label="どう書いたか">確かめる場面を並べ、一つずつ自動テストにして通し、要れば整え、一覧が空になるまでくり返す</td>
+<td data-label="言い方">五つの手順（ベック・2023 年の「Canon TDD」）</td>
 <td data-label="使える所">何をすればテスト駆動開発なのかを、取り違えずに伝えるとき</td>
 </tr>
 <tr>
-<td data-label="だれが">和田卓人（2024 年の解説）</td>
-<td data-label="どう書いたか">自動テスト、開発者テスト、テストファーストは、どれも必要だが、それだけではテスト駆動開発にならない</td>
-<td data-label="使える所">似た言葉を混ぜずに話すとき</td>
+<td data-label="言い方">似た語との線引き（和田卓人・2024 年）</td>
+<td data-label="使える所">自動テストやテストファーストと、混ぜずに話すとき</td>
 </tr>
 </tbody>
 </table></div>
 </div>
 
-<p>広い側では、ベック自身が、一週間、紙の上で設計してからテストで進める場合を挙げています。それも、間に気づいて手当てしているなら、テスト駆動開発だと答えました。</p>
+<p>広い側には、一週間、紙の上で設計してからテストで進める場合も入ります。間に気づいて手当てしているからです。</p>
 <p>このページは広い側に合わせます。図や言葉には、実行できるテストを書けないからです。狭い側も、コードを書くときや、違うものを混ぜずに話すときに要るので、外しません。</p>
 <h3 id="狭い意味のテスト駆動開発">狭い意味のテスト駆動開発</h3>
 <p>確かめる場面を一覧にし、一つを自動テストにして、失敗するのを見てから本体を書きます。合否は機械がすぐに返すので、間はとても短くなります。何度でも同じ答えが返ることが、強みです。</p>
@@ -352,8 +349,8 @@
 
 
 <p><a id="ptd-testable"></a>テスト駆動開発の手順は、確かめる場面を並べる所から始まります。確かめられることが、前提になっています。その前提は、いつも成り立つのでしょうか。</p>
-<p>確かめられるかどうかには、程度があります。ソフトウェア工学では、これをテストのしやすさ（testability）と呼びます。SWEBOK は、意味を二つ挙げています。決めた範囲を試し終えることの易しさと、誤りがあるときに、テストがそれを表に出す見込みです。試し終えていても、誤りが出てこないことはあります。</p>
-<p>ソフトウェアでも、全部は試せません。テスト技術者の教材（ISTQB）は、ごく簡単な場合を除いて、すべてを試すことはできないと書いています。SWEBOK も、テストを、ふつうは無限にある動きから有限個を選んで試すものとしています。誤りがあることは示せても、無いことは示せません。</p>
+<p>確かめられるかどうかには、程度があります。ソフトウェア工学では、これをテストのしやすさ（testability）と呼びます。この分野の知識をまとめた SWEBOK は、意味を二つ挙げています。決めた範囲を試し終えることの易しさと、誤りがあるときに、テストがそれを表に出す見込みです。試し終えていても、誤りが出てこないことはあります。</p>
+<p>ソフトウェアでも、ごく簡単な場合を除いて、全部は試せません。テストが全部通っても、誤りが無いとは言えません（「<a href="test-driven-development.html#tdd-limits">全部通っても、言えないこと</a>」）。</p>
 <p>思いついた場面なら、めったに起きないものでも試せます。難しいのは、だれも思いつかなかった組み合わせです。Amazon のクラウドを作る人たちは、ある順番で故障と復旧が重なるとデータが失われうる誤りを報告しました。起こすには、短くても 35 段の手順が要ります。設計のレビューも、コードのレビューも、テストも通り抜けていました。</p>
 <h3 id="確かめられない所をどう扱うか">確かめられない所を、どう扱うか</h3>
 <div class="tablefit ks-stack">
@@ -404,7 +401,7 @@
 <p>ベックの言い方から広げた所は、二つあります。プログラミングの外へ出したことと、人の感じを合否の決め手に入れたことです。どちらも、このサイトの読み替えです。</p>
 <h3 id="何の役に立つか">何の役に立つか</h3>
 <p><a id="ptd-useful"></a>先の見えない仕事で、次の一歩を決めやすくなります。外れてもすぐ気づけるので、小さく試して、戻れます。</p>
-<p>ベックは 2002 年の序文で、テスト駆動開発を、プログラミング中の怖さを扱うやり方だと書きました。テストは、重い桶を井戸から引き上げるときの歯止めにたとえられています。通った所までは落ちないので、一息ついて次へ進めます。2023 年には、違うやり方でうまくいっているならそれでよく、手順どおりにしても褒美は無い、とも書いています。</p>
+<p>ベックも、テスト駆動開発を、プログラミング中の怖さを扱うやり方だと書いています（「<a href="test-driven-development.html#tdd-why">なぜ、この語が切り出されたのか</a>」）。2023 年には、違うやり方でうまくいっているならそれでよく、手順どおりにしても褒美は無い、とも書いています。</p>
 <p>全部が合っていると保証するものでも、守ること自体が目当てのものでもありません。役に立たない場面では、使わなくてかまいません。</p>
 <h3 id="三つがそろっているか">三つがそろっているか</h3>
 <ul>
@@ -414,7 +411,7 @@
 </ul>
 <p>三つに分けたのは Claude の整理です。</p>
 <h3 id="しっくり感は合否を決める側に立つ">しっくり感は、合否を決める側に立つ</h3>
-<p>ソフトウェアテストでは、結果が合っているかを決めるものを、テストオラクルと呼びます。ソフトウェア工学の知識をまとめた SWEBOK は、オラクルは人でも機械でもよいとし、合否を決められないときは「判定不能」になるとも書いています。</p>
+<p>ソフトウェアテストでは、結果が合っているかを判定するものを、テストオラクルと呼びます。人でも機械でもよく、判定できないこともあります（「<a href="test-driven-development.html#tdd-details">テストには何が入っているか</a>」）。</p>
 <p>しっくりくるかを見る人は、このオラクルに当たると読めます。「しっくりこないが、わけはまだ言えない」ときは、不合格と決めずに、判定不能として持っておけます。持っておき方は「<a href="decision-guide.html">意思決定のやり方</a>」にあります。</p>
 <p>しっくり感だけでは、何を確かめるかは決まりません。確かめる問いのほうは、別に置きます。</p>
 </div></details><details class="sec" id="ファサードの作り方ではどう重なるか" open><summary><h2 class="sec-h2">ファサードの作り方では、どう重なるか</h2></summary><div class="secbody">
@@ -489,7 +486,7 @@
 <p>ファサードの作り方との対応は、二つのページの文を並べて、Claude が当てました。効き目を測ったものではありません。</p>
 </div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
 <ul>
-<li>Beck, K. (2002). <em>Test-Driven Development: By Example</em>. Addison-Wesley. 序文（<a href="https://ptgmedia.pearsoncmg.com/images/9780321146533/samplepages/0321146530.pdf">出版社の見本 PDF</a>）。引いた所：p.ix（二つのルール）、p.xi（怖さを扱うこと、歯止めのたとえ）、p.xii（決めることとフィードバックの間、一週間の紙の設計、テストだけでは進められない仕事）</li>
+<li>Beck, K. (2002). <em>Test-Driven Development: By Example</em>. Addison-Wesley. 序文（<a href="https://ptgmedia.pearsoncmg.com/images/9780321146533/samplepages/0321146530.pdf">出版社の見本 PDF</a>）。引いた所：p.ix（二つのルール）、p.xi（怖さを扱うこと）、p.xii（決めることとフィードバックの間、一週間の紙の設計、テストだけでは進められない仕事）</li>
 <li>Beck, K.「<a href="https://newsletter.kentbeck.com/p/canon-tdd">Canon TDD</a>」（2023-12-11）</li>
 <li>Beck, K.「<a href="https://newsletter.kentbeck.com/p/tdd-outcomes">TDD Outcomes</a>」（2023-11-15）</li>
 <li>North, D.「<a href="https://dannorth.net/blog/introducing-bdd/">Introducing BDD</a>」（2006）</li>
@@ -498,8 +495,8 @@
 <li>Karac, I., &amp; Turhan, B. (2018). <a href="https://doi.org/10.1109/MS.2018.2801554">What Do We (Really) Know about Test-Driven Development?</a> <em>IEEE Software</em>, 35(4), 81–85。引いた所：pp.83–84（元の調査はそれぞれ別の論文で、ここでは二人のまとめで読みました）</li>
 <li>段階の書誌と頁は、「<a href="developmental-stages.html">自我の発達段階とは</a>」にあります</li>
 <li>和田卓人「<a href="https://t-wada.hatenablog.jp/entry/canon-tdd-by-kent-beck">【翻訳】テスト駆動開発の定義</a>」（2024-03-08）。引いた所：訳者の解説</li>
-<li>ISTQB (2024). <em>Certified Tester Foundation Level Syllabus</em> v4.0.1（<a href="https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf">PDF</a>）。引いた所：1.3 節（全部は試せない）、2.1.3 節（テストを先に書く開発）、4.5.3 節（受け入れテスト駆動開発）</li>
-<li>IEEE Computer Society. <em>Guide to the Software Engineering Body of Knowledge</em> v4（<a href="https://ieeecs-media.computer.org/media/education/swebok/swebok-v4.pdf">PDF</a>）。引いた所：5 章の導入（有限個を選んで試す）、1.2.7（テストオラクル）、1.2.8（テストで示せないこと）、1.2.10（テストのしやすさ）</li>
+<li>ISTQB (2024). <em>Certified Tester Foundation Level Syllabus</em> v4.0.1（<a href="https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf">PDF</a>）。引いた所：4.5.3 節（受け入れテスト駆動開発）</li>
+<li>IEEE Computer Society. <em>Guide to the Software Engineering Body of Knowledge</em> v4.0a（2026）（<a href="https://ieeecs-media.computer.org/media/education/swebok/swebok-v4.pdf">PDF</a>）。引いた所：5 章 1.2.10（テストのしやすさ）</li>
 <li>Newcombe, C., Rath, T., Zhang, F., Munteanu, B., Brooker, M., &amp; Deardeuff, M. (2014). Use of Formal Methods at Amazon Web Services（<a href="https://6826.csail.mit.edu/2019/papers/formal-methods-amazon.pdf">PDF</a>）。引いた所：「First Big Success at Amazon」の節（35 段の手順で起きる誤り）</li>
 </ul>
 </div></details>
