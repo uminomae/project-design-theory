@@ -98,13 +98,13 @@
         <div class="reader-wrap">
             <div class="draft-banner">
                 <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-28<br>
-                最終レビュー：まだ受けていません。<br>
+                最終レビュー：Claude Fable 5.2・2026-12-28・<a href="https://github.com/uminomae/project-design-theory/blob/dc1479d7b9a0c6e1b9b495aeae0d9c3a745b9f0b/pd/knowledge/research/test-driven-development/READER-test-driven-development.md">ver. 1.005</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/test-driven-development/READER-test-driven-development.md">GitHub の原稿</a><br>
                 注記：「創造の5段階にあてはめると」「段階によって、どう受け取られるか」の二章と、名前をだれが初めに使ったかは、まだ工事中です。
             </div>
             <header class="reader-hero">
-                <h1>テスト駆動開発とは <span class="reader-version" data-reader-version="1.005" title="版。直すたびに 0.001 上がります">ver. 1.005</span></h1>
+                <h1>テスト駆動開発とは <span class="reader-version" data-reader-version="1.006" title="版。直すたびに 0.001 上がります">ver. 1.006</span></h1>
                 <p class="reader-subtitle">作る前に置いたテストが、次の一歩を決める</p>
             </header>
             <article class="reader-article prose-block">
@@ -112,7 +112,7 @@
 <p>このページは、pjdhiro の依頼で Claude が教科書の序文・資格の教材・解説を調べ、テスト駆動開発という語と、そこでいうテストを解説しています。</p>
 <p>問い：テスト駆動開発とは何で、そこでいうテストは、ふつうのソフトウェアテストとどう違うのでしょうか。</p>
 <p>今のところの答え：作る前にテストを置き、その結果に導かれて、一つずつ作っていく開発のやり方です。そこでいうテストは、出来を確かめるだけでなく、次にすることを決めます。</p>
-<p>骨格：二つの語を一旦定義し、テストの種類・言われ方・来歴・切り出されたわけを見てから、似た語との違い、テスト駆動開発の種類、テストで言えないことへ進みます。</p>
+<p>骨格：二つの語を一旦定義し、言われ方・来歴・似た語との違いを見てから、テストの中身と種類、テスト駆動開発の種類、テストで言えないことへ進みます。</p>
 </div>
 
 <p class="reader-summary__title" id="overview">概要</p>
@@ -120,7 +120,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>テスト駆動開発は、何が開発を「駆動」しているのでしょうか。そこでいうテストは、ふつうのソフトウェアテストと同じものでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-<p>駆動しているのは、作る前に置いたテストです。電卓の足し算なら、作る前に「2 と 3 を入れたら 5 が出る」と決めておきます。作ったものがテストに合わなければ、合うように作ります。合えば、要る所を整えて、次のテストを選びます。</p>
+<p>駆動しているのは、作る前に置いたテストです。電卓の足し算なら、作る前に「2 と 3 を入れたら 5 が出る」と決めておきます。作ったものがテストに合わなければ、合うように作ります。合えば、要るときは書き方を整えて、次のテストを選びます。</p>
 <p>そこでいうテストは、ふつうのソフトウェアテストの一つで、期待どおりかを確かめます。違うのは、置く時と使い方です。</p>
 <p>この語の言い方には、幅があります。広めたケント・ベックも、2002 年の教科書の序文では広い技法として、2023 年の記事では五つの手順として書いています。</p>
 </div>
@@ -230,7 +230,7 @@
 <figcaption>テスト駆動開発を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
 
-<details class="acc"><summary>要点 — 定義・似た語・限り</summary>
+<details class="acc"><summary>要点 — 定義・似た語・言えないこと</summary>
 
 <div class="tablefit cols-2">
 
@@ -280,7 +280,7 @@
 <ul>
 <li><strong>整えること：</strong>引いた書き方の多くは、通ったあとに、動きを変えずに書き方を直すこと（リファクタリング）や、重複を無くすことも手順に入れています。ベックの 2023 年の手順では、要るときだけです。</li>
 <li><strong>自動で動くこと：</strong>ベックと和田卓人は、テストを、プログラムとして動く自動テストとしています。</li>
-<li><strong>紙の上の設計：</strong>一週間、紙の上で設計してから、テストで進める場合も、ベックはテスト駆動開発だと答えています。設計をしている一週間は、この一文には入りません。</li>
+<li><strong>紙の上の設計：</strong>一週間、紙の上で設計してから、テストで進めても、ベックはテスト駆動開発だと答えています。この一文が言うのは、テストで進めている間のことだけです。</li>
 </ul>
 <h3 id="テスト駆動開発でいうテストとは">テスト駆動開発でいう、テストとは</h3>
 <p><a id="tdd-test"></a>テストは広い語です。ここでは、テスト駆動開発の中での働きに限って、次のように一旦置きます。</p>
@@ -317,54 +317,10 @@
 </div>
 
 <p>結果で次が決まることは、ふつうのテストにもあります。テスト駆動開発では、それを作る前に、一つごとに行います。</p>
-<p>右の列は、テストを書いて、作っている時の働きです。通ったテストは、そのあとも残ります。次のものを作るときや、書き方を整えるときに、前に通った所が壊れていないかを確かめます。そこでは、左の列と同じ働きをします。</p>
+<p>右の列は、テストを書いてから、それに合うものを作っている間の働きです。通ったテストは、そのあとも残ります。次のものを作るときや、書き方を整えるときに、前に通った所が壊れていないかを確かめます。そこでは、左の列と同じ働きをします。</p>
 <details class="acc"><summary>注 — 表の出どころ</summary>
 
 <p>左の列は、ソフトウェア工学の知識をまとめた SWEBOK の、テストの章の導入をもとにしています。テストとは、ふつうは無限にある動きから有限個の場面を選び、動かして、期待どおりかを確かめることだとしています。一行目は、テストが開発のどの段階にも関わるという、同じ導入の説明によります。見る所の分け方は Claude の整理です。SWEBOK は、テスト駆動開発のテストも、ソフトウェアテストの中で扱っています。</p>
-</details>
-
-<h3 id="どんなテストがあるか">どんなテストがあるか</h3>
-<p><a id="tdd-test-kinds"></a>ソフトウェアのテストを、合う・合わないの基準がどこから来るかで並べます。合否を判定するもの（テストオラクル）の研究をまとめた、バーほかの論文を手がかりに、このページが組みかえた分け方です。</p>
-<div class="tablefit ks-stack">
-
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>基準の出どころ</th>
-<th>どんなテストか</th>
-<th>基準が決まるとき</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="基準の出どころ">決めごと</td>
-<td data-label="どんなテストか">仕様や条件から、期待する結果を書いておくテスト。受け入れテストも、ここに入る</td>
-<td data-label="基準が決まるとき">動かす前。作る前にも決められる</td>
-</tr>
-<tr>
-<td data-label="基準の出どころ">すでにある物</td>
-<td data-label="どんなテストか">前の版と同じに動くかを見る回帰テスト。今の動きを、そのまま写し取るテスト</td>
-<td data-label="基準が決まるとき">物ができてから</td>
-</tr>
-<tr>
-<td data-label="基準の出どころ">だれでも分かること</td>
-<td data-label="どんなテストか">途中で止まらないかなど、たいていのプログラムに言えることを見るテスト</td>
-<td data-label="基準が決まるとき">初めから</td>
-</tr>
-<tr>
-<td data-label="基準の出どころ">人の判断</td>
-<td data-label="どんなテストか">使いながら学び、次に試すことを考え、見つけたことがおかしいかを人が判断する探索的テスト</td>
-<td data-label="基準が決まるとき">見ながら</td>
-</tr>
-</tbody>
-</table></div>
-</div>
-
-<p>テスト駆動開発でいうテストは、期待する結果を先に決めておくので、多くは一行目に入ります。</p>
-<p>テストには、部品か全体かという大きさや、速さか使いやすさかという目的での分け方もあります。ここで基準の出どころを取り上げたのは、期待する結果を、物ができる前に書けるかどうかが、この違いで変わるからです。すでにある物が基準でも、直す前にテストを置くことはできます。</p>
-<details class="acc"><summary>注 — 表の出どころ</summary>
-
-<p>バーほかは研究を、仕様で決めるもの（specified）、ほかの物から引き出すもの（derived）、言わなくても分かるもの（implicit）、自動で判定するものが無い場合、の四つに分けています。四つ目を「人の判断」という出どころに読みかえたのは Claude です。一つ目も、論文では形式の決まった仕様を指しますが、ここでは人が期待する結果を書いておくテストまで広げました。論文の二つ目には、文書から基準を読み取る場合も入っています。どのテストを表のどこに置くかと、「基準が決まるとき」の列も、Claude の整理です。大きさや目的での分け方は、SWEBOK にあります。</p>
 </details>
 
 </div></details><details class="sec" id="テスト駆動開発はどう言われてきたか" open><summary><h2 class="sec-h2">テスト駆動開発は、どう言われてきたか</h2></summary><div class="secbody">
@@ -390,7 +346,7 @@
 <tr>
 <td data-label="だれが">同じ序文</td>
 <td data-label="どう書いたか">自動テストで開発を駆動する。自動テストが失敗したときだけ新しいコードを書き、重複を無くす</td>
-<td data-label="何を芯に見ているか">書いてよい時と、無くすもの</td>
+<td data-label="何を芯に見ているか">いつコードを書いてよいかと、何を無くすか</td>
 </tr>
 <tr>
 <td data-label="だれが">ベック（2023 年の「Canon TDD」）</td>
@@ -406,11 +362,12 @@
 </table></div>
 </div>
 
-<p>表の一行目は広い言い方で、二行目と三行目は、することを決めた狭い言い方です。名前の付いた種類は「<a href="#tdd-kinds">どんなテスト駆動開発があるか</a>」で見ます。</p>
+<p>表の一行目は広い言い方で、二行目と三行目は、することを決めた狭い言い方です。四行目は、導くことを芯にしています。このページの一旦の定義は、整えることを入れていない分、三行目の五つの手順より広い言い方です。三列目は Claude の読みです。</p>
+<p>和田卓人は、この名前が広まるうちに意味が薄まり、議論が噛み合わなくなったと書いています。ベックは 2023 年の記事で、違うやり方でうまくいっているなら、それでかまわないとも書いています。名前の付いた種類は「<a href="#tdd-kinds">どんなテスト駆動開発があるか</a>」で見ます。</p>
 </div></details><details class="sec" id="テスト駆動開発という語はどこから来たか" open><summary><h2 class="sec-h2">テスト駆動開発という語は、どこから来たか</h2></summary><div class="secbody">
 
 
-<p><a id="tdd-origin"></a>作る前にテストを書くことは、この名前より古くからありました。ラーマンとバシリは、反復して作るやり方の歴史をまとめています。それによると、アメリカの有人宇宙飛行のマーキュリー計画では、1960 年代の初めに、半日ほどの短い反復が使われていました。小さく足すたびに、その前にテストを計画して書いていました。</p>
+<p><a id="tdd-origin"></a>作る前にテストを書くことは、この名前より古くからありました。ラーマンとバシリは、くり返しながら少しずつ作るやり方の歴史をまとめています。始まりは 1930 年代の品質管理で、1950 年代の飛行機 X-15 の開発でも使われました。その経験を持つ人の一部が、アメリカの有人宇宙飛行のマーキュリー計画に加わります。その計画のソフトウェアでは、1960 年代の初めに、半日ほどの短い反復が使われていました。小さく足すたびに、その前にテストを計画して書いていました。</p>
 <p>ベックは、自分のしたことを「再発見」と呼んでいます。早くても 1994 年のことで、1995 年 10 月には人に見せていた、と書いています。教科書は 2002 年に出ました。題は <em>Test-Driven Development: By Example</em> です。</p>
 <p>「テスト駆動開発」という名前をだれが初めに使ったかは、🚧 工事中です。</p>
 </div></details><details class="sec" id="なぜテスト駆動開発という語が切り出されたのか" open><summary><h2 class="sec-h2">なぜ、テスト駆動開発という語が切り出されたのか</h2></summary><div class="secbody">
@@ -436,7 +393,7 @@
 <tbody>
 <tr>
 <td data-label="語">自動テスト</td>
-<td data-label="何を指すか">枠組みを使い、プログラムとして書いたテスト</td>
+<td data-label="何を指すか">テスト用の道具を使い、プログラムとして書いたテスト</td>
 <td data-label="テスト駆動開発との違い">だれが、いつ書いたものも入る。作る前に置くとは限らない</td>
 </tr>
 <tr>
@@ -458,53 +415,7 @@
 </div></details><details class="sec" id="テスト駆動開発の下に何が隠れているか" open><summary><h2 class="sec-h2">テスト駆動開発の下に、何が隠れているか</h2></summary><div class="secbody">
 
 
-<h3 id="どんなテスト駆動開発があるか">どんなテスト駆動開発があるか</h3>
-<p><a id="tdd-kinds"></a>テスト駆動開発の中や、すぐ隣には、名前の付いた進め方があります。調べて見つけたものを並べます。</p>
-<div class="tablefit cols-2">
-
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>種類</th>
-<th>ほかと違う所</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="種類">古典派</td>
-<td data-label="ほかと違う所">できるだけ本物の部品をつないで確かめる。扱いにくいときだけ、代役を使う</td>
-</tr>
-<tr>
-<td data-label="種類">モック派</td>
-<td data-label="ほかと違う所">働きを持つ相手の部品は、いつも代役（モック）に置きかえて確かめる</td>
-</tr>
-<tr>
-<td data-label="種類">受け入れテスト駆動開発（ATDD）</td>
-<td data-label="ほかと違う所">使う人・作る人・テストする人など、立場の違う人が、受け入れる条件をもとに、作る前にテストを作る</td>
-</tr>
-<tr>
-<td data-label="種類">振る舞い駆動開発（BDD）</td>
-<td data-label="ほかと違う所">望む振る舞いを、関わる人に分かる、ふだんの言葉で書く</td>
-</tr>
-<tr>
-<td data-label="種類">評価駆動開発</td>
-<td data-label="ほかと違う所">AI エージェントに、できてほしいことを測る評価を、先に作る。採点に、プログラム・AI・人を使う</td>
-</tr>
-<tr>
-<td data-label="種類">Visual TDD</td>
-<td data-label="ほかと違う所">画面の部品で、確かめる場面を先に書き、見え方が合うかは人が目で決める</td>
-</tr>
-</tbody>
-</table></div>
-</div>
-
-<p>上の五つは、何を満たせばよいかを、作る前に決めます。ただし、満たしたかを見るときに、人の判断が要ることもあります。評価駆動開発では、専門家が見て採点することがあります。Visual TDD は、合うかどうかを初めから人の判断に任せています（この見方は Claude の整理です）。</p>
-<p>基準の出どころで分けて名前を付けたものは「<a href="project-tdd.html#ptd-names">種類を軸で並べ、名前を付ける</a>」で見ます。</p>
-<details class="acc"><summary>注 — 表の出どころ</summary>
-
-<p>古典派とモック派は、ファウラーの説明によります。モック派の多くは、この呼び分けを好まないとも書いています。受け入れテスト駆動開発は、SWEBOK ではより大きなテスト駆動開発の一部で、ISTQB の教材では、振る舞い駆動開発とともに、テスト駆動開発と横に並んでいます。ファウラーは、振る舞い駆動開発を、モック派から出たものと書いています。評価駆動開発は Anthropic の記事に出てくる言葉で、記事ではテスト駆動開発の一種とは書いていません。先に評価を作る進め方が似ているので、ここに並べました。Visual TDD は、コールマンの紹介によります。</p>
-</details>
-
+<p>一つの名前の下にある、中身・種類・言えないことを、分けて見ます。</p>
 <h3 id="テストには何が入っているか">テストには何が入っているか</h3>
 <p><a id="tdd-details"></a>「テスト」の一語の下には、いくつかのものが入っています。ここでは四つに分けて見ます。電卓の足し算を作るとします。</p>
 <div class="tablefit cols-3">
@@ -544,8 +455,106 @@
 
 <p>この例では、初めの答えは「合わない」です。そこから足し算を作り、「合う」に変われば、次の場面へ進みます。今の動きを壊さないために足すテストのように、初めから「合う」こともあります。</p>
 <p>四つに分けたのは Claude の整理です。テストオラクルが人でも機械でもよいことと、決められない場合があることは、SWEBOK に拠っています。これはテスト一般の話で、テスト駆動開発では、プログラムが判定する自動テストを使う、とする書き方が多くあります。</p>
+<h3 id="どんなテストがあるか">どんなテストがあるか</h3>
+<p><a id="tdd-test-kinds"></a>ソフトウェアのテストには、いろいろな種類があります。何を見るかの違いが分かるものを並べます。</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>テスト</th>
+<th>何を見るか</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="テスト">受け入れテスト</td>
+<td data-label="何を見るか">使う人たちの受け入れる条件を満たしているか</td>
+</tr>
+<tr>
+<td data-label="テスト">回帰テスト</td>
+<td data-label="何を見るか">変えたあとも、前に通ったテストを通るか、前の版と同じに動くか</td>
+</tr>
+<tr>
+<td data-label="テスト">今の動きを写し取るテスト</td>
+<td data-label="何を見るか">実際に、いまどう動いているか</td>
+</tr>
+<tr>
+<td data-label="テスト">止まらないかを見るテスト</td>
+<td data-label="何を見るか">途中で止まらないかなど、たいていのプログラムに言えること</td>
+</tr>
+<tr>
+<td data-label="テスト">探索的テスト</td>
+<td data-label="何を見るか">使いながら学び、次に試すことを考え、見つけたことがおかしいかを、人が判断する</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p><a id="tdd-characterization"></a>今の動きを写し取るテストは、マイケル・フェザーズが紹介しています。中身のよく分からないプログラムを直す前に、正しいかどうかでなく、実際にどう動くかを書き留めます。直したあとに、動きが変わったかどうかが分かります。</p>
+<p>ベックは、出た値を期待する結果へ写すことを、間違いに挙げています。二重の確かめにならないからです。フェザーズのやり方は、ちょうどこれをします。フェザーズも、ずるのように思えると書いたうえで、動きを変えたかどうかがすぐ分かることに、値打ちがあるとしています。</p>
+<p>合うか合わないかを何で判定するかは、テストによって違います。テストオラクルの研究をまとめたバーほかの論文は、研究を四つに分けています。</p>
+<ul>
+<li>形の決まった仕様に照らすもの</li>
+<li>文書や前の版など、ほかの物から引き出すもの</li>
+<li>途中で止まらないなど、言わなくても分かるもの</li>
+<li>自動で判定するものが無く、人の手間を減らそうとするもの</li>
+</ul>
+<p>分け方は、固まったものではありません。ほかの物から引き出した基準が、時とともに仕様の基準へ移ることもある、と論文は書いています。</p>
+<p>この四つを手がかりに、テスト駆動開発の種類を分けたものは「<a href="project-tdd.html#ptd-names">種類を軸で並べ、名前を付ける</a>」で見ます。</p>
+<h3 id="どんなテスト駆動開発があるか">どんなテスト駆動開発があるか</h3>
+<p><a id="tdd-kinds"></a>テスト駆動開発の中や、すぐ隣には、名前の付いた進め方があります。見つけた範囲で並べます。</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>種類</th>
+<th>ほかと違う所</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="種類">古典派</td>
+<td data-label="ほかと違う所">できるだけ本物の部品をつないで確かめる。扱いにくいときだけ、代役（モックなど）を使う</td>
+</tr>
+<tr>
+<td data-label="種類">モック派</td>
+<td data-label="ほかと違う所">働きを持つ相手の部品は、いつも代役に置きかえて確かめる</td>
+</tr>
+<tr>
+<td data-label="種類">受け入れテスト駆動開発（ATDD）</td>
+<td data-label="ほかと違う所">使う人・作る人・テストする人など、立場の違う人が、受け入れる条件をもとに、作る前にテストを作る</td>
+</tr>
+<tr>
+<td data-label="種類">振る舞い駆動開発（BDD）</td>
+<td data-label="ほかと違う所">望む振る舞いを、関わる人に分かる、ふだんの言葉で書く</td>
+</tr>
+<tr>
+<td data-label="種類">評価駆動開発</td>
+<td data-label="ほかと違う所">AI エージェントに、できてほしいことを測る評価を、先に作る。採点に、プログラム・AI・人を使う</td>
+</tr>
+<tr>
+<td data-label="種類">Visual TDD</td>
+<td data-label="ほかと違う所">画面の部品で、確かめる場面を先に書き、見え方が合うかは人が目で決める</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>六つとも、何を満たせばよいかを、作る前に決めます。ただし、満たしたかを見るときに、人の判断が要ることもあります。評価駆動開発では、専門家が見て採点することがあります。Visual TDD では、合うかどうかを見るのを、初めから人に任せています（この見方は Claude の整理です）。</p>
+<p>受け入れテスト駆動開発のテストは、人が手で動かしてもよいと、ISTQB の教材は書いています。Visual TDD は、デザインの見本があるときの進め方として紹介されています。「コメント欄に書き込みが一つも無いとき」のような場面を先に書き出し、そのときの画面が見本に合うかを、人が目で見ます。</p>
+<details class="acc"><summary>注 — 表の出どころ</summary>
+
+<p>古典派とモック派は、ファウラーの説明によります。モック派の多くは、この呼び分けを好まないとも書いています。受け入れテスト駆動開発は、SWEBOK ではより大きなテスト駆動開発の一部で、ISTQB の教材では、振る舞い駆動開発とともに、テスト駆動開発と横に並んでいます。ファウラーは、振る舞い駆動開発を、モック派から出たものと書いています。評価駆動開発は Anthropic の記事に出てくる言葉で、記事ではテスト駆動開発の一種とは書いていません。先に評価を作る進め方が似ているので、ここに並べました。Visual TDD は、コールマンの紹介によります。場面は先にまとめて作り、一つずつ進めるかは任せています。この点は、ベックの 2023 年の手順と違います。</p>
+</details>
+
+<h3 id="何が効いているのか">何が効いているのか</h3>
+<p><a id="tdd-evidence"></a>カラチとトゥルハンは 2018 年に研究をまとめ、小さくはっきりした仕事を、短くそろった間隔で進めることのほうが、テストを書く順番より、質と生産性に良く効くと書いています。拠り所に挙げているのは、39 人の実務者を調べた研究や、仕事の書き方を変えて比べた二人の実験です。二人は、少なくとも、くり返して作るほかの進め方と比べて、テスト駆動開発がいつも良いという確かな証拠は無いとも書いています。</p>
 <h3 id="全部通っても言えないこと">全部通っても、言えないこと</h3>
 <p><a id="tdd-limits"></a>テストが全部通っても、誤りが無いとは言えません。SWEBOK は、テストで誤りがあることは示せても、無いことは示せない、というダイクストラの言葉を引いています。ISTQB の教材も、ごく簡単な場合を除いて、全部を試すことはできないと書いています。</p>
+<p>起こし直せないこともあります。ベックは、並行して動く処理の微妙な不具合は、動かして確実に起こし直すことができないと書いています。セキュリティでは、人の判断にも頼るとしています。</p>
+<p>思いつきにくい場面もあります。Amazon のクラウドを作る人たちは、故障や復旧が、ほかの処理と決まった順番で重なると、データが失われうる誤りを報告しました。設計のレビューも、コードのレビューも、テストも通り抜けていました。見つけたのは、設計を数学の形で書いて、道具で調べたときです。</p>
 <p>確かめられない所をどう扱うかは「<a href="project-tdd.html#ptd-testable">確かめられない所を、どう扱うか</a>」で見ます。</p>
 </div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
 
@@ -580,19 +589,21 @@
 
 
 <ul>
-<li>Beck, K. (2002). <em>Test-Driven Development: By Example</em>. Addison-Wesley（権利表示は 2003 年）. 序文（<a href="https://ptgmedia.pearsoncmg.com/images/9780321146533/samplepages/0321146530.pdf">出版社の見本 PDF</a>）。引いた所：p.ix（二つのルール、決定の間のフィードバック）、p.xi（怖さ、歯止めのたとえ）、p.xii（隔たりと技法、一週間の紙の設計）</li>
-<li>Beck, K.「<a href="https://newsletter.kentbeck.com/p/canon-tdd">Canon TDD</a>」（2023-12-11）。引いた所：手順、来歴の節</li>
-<li>和田卓人「<a href="https://t-wada.hatenablog.jp/entry/canon-tdd-by-kent-beck">【翻訳】テスト駆動開発の定義</a>」（2024-03-08）。引いた所：訳者の解説</li>
-<li>ISTQB (2024). <em>Certified Tester Foundation Level Syllabus</em> v4.0.1（<a href="https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf">PDF</a>）。引いた所：1.3 節（全部は試せない）、2.1.3 節（テストを先に書く開発、受け入れテスト駆動開発、振る舞い駆動開発。テストが残って、あとの変更を支えること）、4.5.3 節（立場の違う人が先に決めること）</li>
-<li>IEEE Computer Society. <em>Guide to the Software Engineering Body of Knowledge</em> v4.0a（2026）（<a href="https://ieeecs-media.computer.org/media/education/swebok/swebok-v4.pdf">PDF</a>）。引いた所：1 章の受け入れテスト駆動開発の説明、4 章 4.16（テストファースト）、5 章の導入（テストの定義）、1.1（故障と誤り）、2.2.5 と 6.1.2（テスト駆動開発のテスト）、1.2.7（テストオラクル）、2 節（大きさと目的での分け方）、1.2.8（テストで示せないこと）</li>
-<li>Larman, C., &amp; Basili, V. R. (2003). <a href="https://doi.org/10.1109/MC.2003.1204375">Iterative and Incremental Development: A Brief History</a>. <em>Computer</em>, 36(6), 47–56。引いた所：マーキュリー計画の段</li>
-<li>Barr, E. T., Harman, M., McMinn, P., Shahbaz, M., &amp; Yoo, S. (2015). <a href="https://doi.org/10.1109/TSE.2014.2372785">The Oracle Problem in Software Testing: A Survey</a>. <em>IEEE Transactions on Software Engineering</em>, 41(5), 507–525（<a href="https://earlbarr.com/publications/testoracles.pdf">著者の公開版</a>）。引いた所：4〜7 節の初め（研究の四つの分け方）、5.3 節（回帰テスト）</li>
-<li>Feathers, M.「<a href="https://michaelfeathers.silvrback.com/characterization-testing">Characterization Testing</a>」（2016-08-08）。引いた所：今の動きを写し取るテストの書き方</li>
+<li>Beck, K. (2002). <em>Test-Driven Development: By Example</em>. Addison-Wesley（権利表示は 2003 年）. 序文（<a href="https://ptgmedia.pearsoncmg.com/images/9780321146533/samplepages/0321146530.pdf">出版社の見本 PDF</a>）。引いた所：p.ix（二つのルール、決定の間のフィードバック）、p.xi（怖さ、歯止めのたとえ）、p.xii（隔たりと技法、一週間の紙の設計、起こし直せない不具合、セキュリティと人の判断）</li>
+<li>Beck, K.「<a href="https://newsletter.kentbeck.com/p/canon-tdd">Canon TDD</a>」（2023-12-11）。引いた所：冒頭、手順（出た値を写す間違いを含む）、来歴の節</li>
+<li>和田卓人「<a href="https://t-wada.hatenablog.jp/entry/canon-tdd-by-kent-beck">【翻訳】テスト駆動開発の定義</a>」（2024-03-08）。引いた所：訳者の解説（意味の希薄化、必要だが足りない三つ）</li>
+<li>ISTQB (2024). <em>Certified Tester Foundation Level Syllabus</em> v4.0.1（<a href="https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf">PDF</a>）。引いた所：1.3 節（全部は試せない）、2.1.3 節（テストを先に書く開発、受け入れテスト駆動開発、振る舞い駆動開発。テストが残って、あとの変更を支えること）、4.5.3 節（立場の違う人が先に決めること、手で動かしてもよいこと）</li>
+<li>IEEE Computer Society. <em>Guide to the Software Engineering Body of Knowledge</em> v4.0a（2026）（<a href="https://ieeecs-media.computer.org/media/education/swebok/swebok-v4.pdf">PDF</a>）。引いた所：1 章の受け入れテスト駆動開発の説明、4 章 4.16（テストファースト）、5 章の導入（テストの定義）、2.2.5 と 6.1.2（テスト駆動開発のテスト）、1.2.7（テストオラクル）、1.2.8（テストで示せないこと）</li>
+<li>Larman, C., &amp; Basili, V. R. (2003). <a href="https://doi.org/10.1109/MC.2003.1204375">Iterative and Incremental Development: A Brief History</a>. <em>Computer</em>, 36(6), 47–56。引いた所：1970 年より前の節</li>
+<li>Barr, E. T., Harman, M., McMinn, P., Shahbaz, M., &amp; Yoo, S. (2015). <a href="https://doi.org/10.1109/TSE.2014.2372785">The Oracle Problem in Software Testing: A Survey</a>. <em>IEEE Transactions on Software Engineering</em>, 41(5), 507–525（<a href="https://earlbarr.com/publications/testoracles.pdf">著者の公開版</a>）。引いた所：4〜7 節の初め（研究の四つの分け方）、5 節の初め（引き出した基準が移ること）、5.3 節（回帰テスト）</li>
+<li>Feathers, M.「<a href="https://michaelfeathers.silvrback.com/characterization-testing">Characterization Testing</a>」（2016-08-08）。引いた所：今の動きを写し取るテストの書き方、ずるのように思えることと、その値打ち</li>
 <li>Fowler, M.「<a href="https://martinfowler.com/bliki/ExploratoryTesting.html">Exploratory Testing</a>」（2019-11-18）。引いた所：探索的テストの説明</li>
 <li>Fowler, M.「<a href="https://martinfowler.com/articles/mocksArentStubs.html">Mocks Aren't Stubs</a>」。引いた所：Classical and Mockist Testing の節（二つの派、振る舞い駆動開発）</li>
 <li>North, D.「<a href="https://dannorth.net/blog/introducing-bdd/">Introducing BDD</a>」。引いた所：「テスト」を「振る舞い」と言いかえたわけ、場面の書き方</li>
 <li>Anthropic「<a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">Demystifying evals for AI agents</a>」。引いた所：評価駆動開発の勧め、三種の採点</li>
-<li>Coleman, T.「<a href="https://bbc.chromatic.com/blog/visual-test-driven-development/">Visual Test Driven Development</a>」（2017-05-04）。引いた所：Visual Testing と Visual TDD の節</li>
+<li>Coleman, T.「<a href="https://www.chromatic.com/blog/visual-test-driven-development/">Visual Test Driven Development</a>」（2017-05-04）。引いた所：Visual Testing と Visual TDD の節</li>
+<li>Karac, I., &amp; Turhan, B. (2018). <a href="https://doi.org/10.1109/MS.2018.2801554">What Do We (Really) Know about Test-Driven Development?</a> <em>IEEE Software</em>, 35(4), 81–85。引いた所：p.83（間隔と順番の比べ、39 人の研究、二人の実験）、p.84（確かな証拠が無いこと）</li>
+<li>Newcombe, C., Rath, T., Zhang, F., Munteanu, B., Brooker, M., &amp; Deardeuff, M. (2014). Use of Formal Methods at Amazon Web Services（<a href="https://6826.csail.mit.edu/2019/papers/formal-methods-amazon.pdf">PDF</a>）。引いた所：「First Big Success at Amazon」の節（通り抜けた誤り）、数学の形で設計を書く節</li>
 </ul>
 </div></details>
             </article>

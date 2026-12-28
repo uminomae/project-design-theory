@@ -375,6 +375,24 @@
         "who": "pjdhiro"
       }
     ],
+    "creation-framework-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-26",
+        "commit": "f728f3efb731c9447d230fdf5e8e6190850d05ac",
+        "version": "f728f3efb",
+        "model": "ChatGPT (GPT-6.2 Astra)"
+      }
+    ],
+    "creation-framework-use-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-26",
+        "commit": "f728f3efb731c9447d230fdf5e8e6190850d05ac",
+        "version": "f728f3efb",
+        "model": "ChatGPT (GPT-6.2 Astra)"
+      }
+    ],
     "creation-framework-use.html": [
       {
         "kind": "ai",
@@ -1901,6 +1919,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "project-tdd.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-28",
+        "commit": "dc1479d7b9a0c6e1b9b495aeae0d9c3a745b9f0b",
+        "version": "1.007",
+        "model": "Claude Fable 5.2"
+      }
+    ],
     "project-word-misreadings.html": [
       {
         "kind": "ai",
@@ -2449,6 +2476,15 @@
         "model": "Claude Fable 5.2"
       }
     ],
+    "test-driven-development.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-28",
+        "commit": "dc1479d7b9a0c6e1b9b495aeae0d9c3a745b9f0b",
+        "version": "1.005",
+        "model": "Claude Fable 5.2"
+      }
+    ],
     "thinking-dispositions.html": [
       {
         "kind": "ai",
@@ -2663,24 +2699,6 @@
         "model": "ChatGPT（GPT-6.2 Astra）",
         "base": "f85f986ae9d15f2a00cd0550f7cbf97f4bef71d1",
         "base_version": "1.020"
-      }
-    ],
-    "creation-framework-en.html": [
-      {
-        "kind": "ai",
-        "date": "2026-12-26",
-        "commit": "f728f3efb731c9447d230fdf5e8e6190850d05ac",
-        "version": "f728f3efb",
-        "model": "ChatGPT (GPT-6.2 Astra)"
-      }
-    ],
-    "creation-framework-use-en.html": [
-      {
-        "kind": "ai",
-        "date": "2026-12-26",
-        "commit": "f728f3efb731c9447d230fdf5e8e6190850d05ac",
-        "version": "f728f3efb",
-        "model": "ChatGPT (GPT-6.2 Astra)"
       }
     ]
   },
