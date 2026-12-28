@@ -13,7 +13,7 @@
 - **著者**: Clay Beckner, Janet B. Pierrehumbert, Jennifer Hay
 - **タイトル**: The Emergence of Linguistic Structure in an Online Iterated Learning Task
 - **出典**: Journal of Language Evolution, 2(2), 160-176, 2017
-- **DOI / URL**: https://academic.oup.com/jole/article/2/2/160/4080818
+- **DOI / URL**: https://academic.oup.com/jole/article/2/2/160/4080818 / オックスフォード大学の機関リポジトリの写し（CC BY）: https://ora.ox.ac.uk/objects/uuid:48356b4a-41c9-43c9-95b2-d231b197f3d5
 
 ## 2. 要旨（読んだ内容に基づく）
 
