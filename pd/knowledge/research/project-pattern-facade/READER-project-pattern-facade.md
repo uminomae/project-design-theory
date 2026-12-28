@@ -329,7 +329,7 @@ NASA の手引きは、WBS を、目的の達成に要る成果物をすべて�
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">デザインパターンとは</span><span class="reader-linkcard__sub">くり返し出会う設計の問題と、その解き方の組に、名前を付けたもの。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-patterns.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="site-design-patterns.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトで、デザインパターンはどこでどのように使われているか</span><span class="reader-linkcard__sub">23 のパターンを、コンテンツの整理・プログラム・論とやり方の三つの視点で並べた一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-design-patterns.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトを、デザインパターンにつなぐ</span><span class="reader-linkcard__sub">23 のパターンを、コンテンツの整理・プログラム・論とやり方の三つの視点で並べた一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-design-patterns.html</span></span>
 </a>
 </div>
 

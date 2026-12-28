@@ -60,10 +60,10 @@
 <text class="uml-link__name" x="668.0" y="565" font-size="19" text-anchor="start" fill="#0f172a">モデルを描く()</text>
 </a>
 <text x="20" y="26" font-size="15" text-anchor="start" fill="#334155">網の層：語と概念のつながり</text>
-<a class="uml-link" href="site-uml.html" aria-label="このサイトを、UML で読むのページへ"><title>このサイトを、UML で読むのページへ</title>
+<a class="uml-link" href="site-uml.html" aria-label="このサイトを、UML につなぐのページへ"><title>このサイトを、UML につなぐのページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="63.0" font-size="14" text-anchor="middle" fill="#0f172a">このサイトを、UML</text>
-<text class="uml-link__name" x="125.0" y="80.0" font-size="14" text-anchor="middle" fill="#0f172a">で読む</text>
+<text class="uml-link__name" x="125.0" y="80.0" font-size="14" text-anchor="middle" fill="#0f172a">につなぐ</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="256" y="44.0" font-size="13" text-anchor="start" fill="#334155">«つながり» 論の概念と、</text>

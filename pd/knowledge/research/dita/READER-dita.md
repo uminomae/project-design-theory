@@ -11,7 +11,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="site-dita.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトを、DITA で読む：一枚の中身の型</span><span class="reader-linkcard__sub">このサイトの公開ページを DITA 1.3 の型で読み、一枚ずつに主の型を当てた結果。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-dita.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトを、DITA につなぐ</span><span class="reader-linkcard__sub">このサイトの公開ページを DITA 1.3 の型で読み、一枚ずつに主の型を当てた結果。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-dita.html</span></span>
 </a>
 </div>
 
@@ -95,8 +95,8 @@
 <!--CP:in-this-site-->
 <!--OPEN-->
 
-<div><p>このサイトは、公開の HTML の一枚を、型を持つ topic をいくつか束ねて一枚に出したもの、と見て、各ページに一つ、主の型を当てています。XML に書き換えはしません。元の型から特殊化して足した型の定義と、一枚ずつのページへの当てはめは「<a href="site-dita.html">このサイトを、DITA で読む：一枚の中身の型</a>」にあります。</p></div>
-<!--UML:assoc このサイトを、DITA で読む | 一枚の中身の型を当てる-->
+<div><p>このサイトは、公開の HTML の一枚を、型を持つ topic をいくつか束ねて一枚に出したもの、と見て、各ページに一つ、主の型を当てています。XML に書き換えはしません。元の型から特殊化して足した型の定義と、一枚ずつのページへの当てはめは「<a href="site-dita.html">このサイトを、DITA につなぐ</a>」にあります。</p></div>
+<!--UML:assoc このサイトを、DITA につなぐ | 一枚の中身の型を当てる-->
 
 ## やり方
 
@@ -125,7 +125,7 @@
 
 <!--CP:how-made-->
 
-<div><p>名・作られた目的・部品は、OASIS の DITA 1.3（errata02・part3 all-inclusive）の仕様の、表の出典の欄に挙げた節の本文を開いて照らしました（2026-12-17）。型ごとの定義と型を足す決まりは、アダプタ「<a href="site-dita.html">このサイトを、DITA で読む</a>」から移し、2026-12-18 に各節の本文で照らし直しました。日本語は Claude の訳です。文責は Claude です。</p></div>
+<div><p>名・作られた目的・部品は、OASIS の DITA 1.3（errata02・part3 all-inclusive）の仕様の、表の出典の欄に挙げた節の本文を開いて照らしました（2026-12-17）。型ごとの定義と型を足す決まりは、アダプタ「<a href="site-dita.html">このサイトを、DITA につなぐ</a>」から移し、2026-12-18 に各節の本文で照らし直しました。日本語は Claude の訳です。文責は Claude です。</p></div>
 
 ## 出典
 

@@ -1,4 +1,4 @@
-# このサイトを、C4 モデルで読む：何が何に入り、どこで動くか
+# このサイトを、C4 モデルにつなぐ
 
 <div class="reader-lead glow-card" id="sc4-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、Claude が自分で、C4 モデルとこのサイトをつなぎ、C4 の段の言葉で、このサイトのページの置き場と動き方を読み替えています。</p>

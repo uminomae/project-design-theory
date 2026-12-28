@@ -123,7 +123,7 @@ date: 2026-12-23
 | 起きること | 概念 |
 |---|---|
 | 心の守りがゆるむ | [防衛は、ゆるむことがある](defense-mechanisms.html#防衛はゆるむことがある) |
-| 弱さや悪さも、在るものとして受け容れる | [受容とは](acceptance.html)・[自己受容とは](self-acceptance.html)・[受容と呼ばれるものを、深さで読み替える](acceptance-names.html) |
+| 弱さや悪さも、在るものとして受け容れる | [受容とは](acceptance.html)・[自己受容とは](self-acceptance.html)・[受容と呼ばれるものを、深さのグラデーションにつなぐ](acceptance-names.html) |
 | 分からなさや不快を、抱えたままでいる | [抱持とは](holding.html)・[不安とは](anxiety.html) |
 | 「ソレ」と指さして分けたものが、くくるように包まれて、概念になる | — |
 

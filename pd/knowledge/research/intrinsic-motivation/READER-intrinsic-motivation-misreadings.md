@@ -1,4 +1,4 @@
-# 内発的動機の誤解を、欠けの駆動で解く
+# 内発的動機の誤解を、欠けの駆動につなぐ
 
 <div class="reader-lead glow-card" id="imm-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いに、Claude が原典を調べて答え、内発的動機のよくある七つの誤解を、Love駆動開発と呼びたいものの欠けの駆動の見方で読み替えています。</p>

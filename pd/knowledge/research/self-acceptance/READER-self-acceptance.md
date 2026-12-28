@@ -1,6 +1,6 @@
 # 自己受容とは
 
-<!--組み立ての決まり：自己受容とはは、標準ライブラリの概念ページ（2026-12-26・工事中）。辞書と研究で自己受容がどう言われてきたかを一つに扱い、このサイトが思い描く自己受容（見かけや頭の中だけでなく、腹に落ちているもの）がそのどこに当たるかを見る。「〇〇な受容」の名付けは、受容と呼ばれるものを、深さで読み替える（acceptance-names）が持つ。自己実現の流れの中での置き所は、自己実現とは（self-realization）が持つ-->
+<!--組み立ての決まり：自己受容とはは、標準ライブラリの概念ページ（2026-12-26・工事中）。辞書と研究で自己受容がどう言われてきたかを一つに扱い、このサイトが思い描く自己受容（見かけや頭の中だけでなく、腹に落ちているもの）がそのどこに当たるかを見る。「〇〇な受容」の名付けは、受容と呼ばれるものを、深さのグラデーションにつなぐ（acceptance-names）が持つ。自己実現の流れの中での置き所は、自己実現とは（self-realization）が持つ-->
 
 <div class="reader-lead glow-card" id="sa-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が、自己受容という概念を解説しています。</p>
@@ -16,7 +16,7 @@
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">自己実現とは</span><span class="reader-linkcard__sub">弱さも悪さも不安も受け容れ、守りがほどけ、ありのままの自己が現実に現れる流れを見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/self-realization.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="acceptance-names.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">受容と呼ばれるものを、深さで読み替える</span><span class="reader-linkcard__sub">死の受容、期待外れの受容、ACT の受容、自己受容、諦めを、現実逃避から腹に落ちるまでのグラデーションに合わせて読む。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/acceptance-names.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">受容と呼ばれるものを、深さのグラデーションにつなぐ</span><span class="reader-linkcard__sub">死の受容、期待外れの受容、ACT の受容、自己受容、諦めを、現実逃避から腹に落ちるまでのグラデーションに合わせて読む。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/acceptance-names.html</span></span>
 </a>
 </div>
 

@@ -1275,7 +1275,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.063",
+   "version": "1.064",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities.html",
@@ -1374,14 +1374,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
    "path": "pd/reader/acceptance-names.html",
-   "title": "受容と呼ばれるものを、深さで読み替える | Project Design",
+   "title": "受容と呼ばれるものを、深さのグラデーションにつなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.012",
+   "version": "1.013",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -1484,7 +1484,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.033",
+   "version": "1.034",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-ai-society.html"
@@ -1673,7 +1673,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.048",
+   "version": "1.049",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -1728,14 +1728,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/boundary-objects-ai.html",
    "path": "pd/reader/boundary-objects-ai.html",
-   "title": "境界物の論を、AI と働く場に当てる | Project Design",
+   "title": "境界物の論を、AI と働く場につなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "ditaType": "reference",
    "status": "draft",
-   "version": "1.016",
+   "version": "1.017",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
@@ -1749,7 +1749,7 @@
     "https://uminomae.github.io/project-design-theory/reader/knowledge-trust.html"
    ],
    "adapts": {
-    "hub": "境界物の論を、AI と働く場に当てる",
+    "hub": "境界物の論を、AI と働く場につなぐ",
     "members": [
      "https://uminomae.github.io/project-design-theory/reader/boundary-objects.html",
      "博物館（スターとグリーズマー 1989）",
@@ -1774,7 +1774,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.017",
+   "version": "1.018",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/guide-icb4.html",
@@ -1812,7 +1812,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/business-design-syllabus.html",
    "path": "pd/reader/business-design-syllabus.html",
-   "title": "Love駆動開発は、事業構想の授業になるか | Project Design",
+   "title": "Love駆動開発を、事業構想の授業につなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "docs",
@@ -1904,7 +1904,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/business-words.html",
    "path": "pd/reader/business-words.html",
-   "title": "Love駆動開発：事業の言葉は、どこで誤解されるか | プロジェクトデザイン",
+   "title": "Love駆動開発：事業の言葉を、心の言葉につなぐ | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
@@ -1983,7 +1983,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdInquiry",
    "status": "draft",
-   "version": "1.040",
+   "version": "1.041",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -2187,7 +2187,7 @@
    "authorship": "claude-request",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.065",
+   "version": "1.066",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-number.html"
@@ -2371,7 +2371,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/creation-definition-five-stages.html",
    "path": "pd/reader/creation-definition-five-stages.html",
-   "title": "創造の定義と創造の5段階を、名前で読み分ける | Project Design",
+   "title": "創造の定義を、創造の5段階につなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
@@ -2651,14 +2651,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/debt-shapes.html",
    "path": "pd/reader/debt-shapes.html",
-   "title": "負債の形を、技術・経営・心・理解に当てる | Project Design",
+   "title": "技術・経営・心・理解の負債を、負債の形につなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "ditaType": "reference",
    "status": "draft",
-   "version": "1.014",
+   "version": "1.015",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/ai-society.html"
@@ -2749,7 +2749,7 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.009",
+   "version": "1.010",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
@@ -2820,14 +2820,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/decision-stopping.html",
    "path": "pd/reader/decision-stopping.html",
-   "title": "いつ止めて、決めて、見直すか | プロジェクトデザイン",
+   "title": "意思決定の五つの論を、止め時の問いにつなぐ | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "ditaType": "reference",
    "status": "draft",
-   "version": "1.004",
+   "version": "1.005",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
@@ -2968,7 +2968,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.012",
+   "version": "1.013",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
@@ -3004,7 +3004,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.013",
+   "version": "1.014",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
@@ -3126,7 +3126,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.113",
+   "version": "1.114",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -3362,7 +3362,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.012",
+   "version": "1.013",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
@@ -3456,14 +3456,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/empathy-interpersonal.html",
    "path": "pd/reader/empathy-interpersonal.html",
-   "title": "共感を、人間関係のスキルの四つの段で読む | Project Design",
+   "title": "共感を、人間関係のスキルにつなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.009",
+   "version": "1.010",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html"
@@ -3571,7 +3571,7 @@
    "authorship": "claude-request",
    "ditaType": "pdExplainer",
    "status": "draft",
-   "version": "1.042",
+   "version": "1.043",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
@@ -3674,14 +3674,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality.html",
    "path": "pd/reader/fear-stages-personality.html",
-   "title": "自我の発達段階と性格を、恐れから読む | Project Design",
+   "title": "自我の発達段階と性格を、恐れにつなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "ditaType": "pdInquiry",
    "status": "beta",
-   "version": "1.056",
+   "version": "1.057",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html"
@@ -3722,7 +3722,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.018",
+   "version": "1.019",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
@@ -4392,7 +4392,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/human-information-processing.html",
    "path": "pd/reader/human-information-processing.html",
-   "title": "人の情報処理の語を、意識とはの地図で読む | Project Design",
+   "title": "人の情報処理の語を、意識とはの地図につなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
@@ -4492,7 +4492,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.041",
+   "version": "1.042",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
@@ -4574,7 +4574,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdSurvey",
    "status": "draft",
-   "version": "1.039",
+   "version": "1.040",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -4667,14 +4667,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/interpersonal-abilities.html",
    "path": "pd/reader/interpersonal-abilities.html",
-   "title": "人と関わる力は、どう研究されてきたか | Project Design",
+   "title": "人と関わる力の研究を、人間関係のスキルにつなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
    "ditaType": "pdSurvey",
    "status": "draft",
-   "version": "1.049",
+   "version": "1.050",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -4720,7 +4720,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.066",
+   "version": "1.067",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -4820,14 +4820,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings.html",
    "path": "pd/reader/intrinsic-motivation-misreadings.html",
-   "title": "内発的動機の誤解を、欠けの駆動で解く | Project Design",
+   "title": "内発的動機の誤解を、欠けの駆動につなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.032",
+   "version": "1.033",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
@@ -4865,7 +4865,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.070",
+   "version": "1.071",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -5442,7 +5442,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "reference",
    "status": "draft",
-   "version": "1.004",
+   "version": "1.005",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
@@ -5615,7 +5615,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/ldd-development.html",
    "path": "pd/reader/ldd-development.html",
-   "title": "Love駆動開発：開発をどう見るか | プロジェクトデザイン",
+   "title": "Love駆動開発：開発という語を、この論につなぐ | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
@@ -5690,14 +5690,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/ldd-drivers.html",
    "path": "pd/reader/ldd-drivers.html",
-   "title": "Love駆動開発：経営学は、何を駆動源と見てきたか | プロジェクトデザイン",
+   "title": "Love駆動開発：経営学の駆動源を、この論につなぐ | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.007",
+   "version": "1.008",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs.html",
@@ -5771,7 +5771,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.029",
+   "version": "1.030",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/as/",
@@ -6086,7 +6086,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdInquiry",
    "status": "beta",
-   "version": "1.045",
+   "version": "1.046",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs.html",
@@ -6280,7 +6280,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.009",
+   "version": "1.010",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/guide-ds120.html",
@@ -6592,14 +6592,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/man.html",
    "path": "pd/reader/man.html",
-   "title": "数学の関数を、man の書き方で読む | Project Design",
+   "title": "数学の関数を、man の書き方につなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.042",
+   "version": "1.043",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
@@ -6652,7 +6652,7 @@
    "authorship": "claude-request",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.041",
+   "version": "1.042",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
@@ -7368,7 +7368,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools.html",
    "path": "pd/reader/mintzberg-schools.html",
-   "title": "ミンツバーグの学派を、駆動源と創造の流れで見る | Project Design",
+   "title": "ミンツバーグの学派を、駆動源と創造の流れにつなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
@@ -7651,14 +7651,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html",
    "path": "pd/reader/peirce-love-abduction.html",
-   "title": "パースの創造的な愛とアブダクションを、Love と呼びたいもので読む | Project Design",
+   "title": "パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.071",
+   "version": "1.072",
    "parents": [
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs-en.html",
@@ -7788,7 +7788,7 @@
    "authorship": "claude-request",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.011",
+   "version": "1.012",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/guide-charter.html",
@@ -7930,7 +7930,7 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.020",
+   "version": "1.021",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-project-patterns.html",
@@ -8019,7 +8019,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.056",
+   "version": "1.057",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -8232,7 +8232,7 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.085",
+   "version": "1.086",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-situation-analysis.html",
@@ -8312,14 +8312,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/psychological-safety-interpersonal.html",
    "path": "pd/reader/psychological-safety-interpersonal.html",
-   "title": "心理的安全性を、人間関係のスキルの四つの段で読む | Project Design",
+   "title": "心理的安全性を、人間関係のスキルにつなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.009",
+   "version": "1.010",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html"
@@ -8352,7 +8352,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "beta",
-   "version": "1.087",
+   "version": "1.088",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -8544,7 +8544,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/requirements-help.html",
    "path": "pd/reader/requirements-help.html",
-   "title": "このサイトは、要件定義のどこに役立つか | Project Design",
+   "title": "要件定義の標準を、このサイトにつなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
@@ -8663,7 +8663,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "reference",
    "status": "beta",
-   "version": "1.012",
+   "version": "1.013",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
@@ -8841,7 +8841,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/service-design-12.html",
    "path": "pd/reader/service-design-12.html",
-   "title": "サービス設計12箇条で、このサイトはどこに役立つか | Project Design",
+   "title": "サービス設計12箇条を、このサイトにつなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
@@ -9009,7 +9009,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.004",
+   "version": "1.005",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/ai-society.html",
@@ -9117,7 +9117,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.071",
+   "version": "1.072",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -9175,7 +9175,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.038",
+   "version": "1.039",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -9284,7 +9284,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.003",
+   "version": "1.004",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -9306,7 +9306,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.044",
+   "version": "1.045",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -9500,7 +9500,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.109",
+   "version": "1.110",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html"
@@ -9526,7 +9526,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/site-c4.html",
    "path": "pd/reader/site-c4.html",
-   "title": "このサイトを、C4 モデルで読む：何が何に入り、どこで動くか | Project Design",
+   "title": "このサイトを、C4 モデルにつなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "docs",
@@ -9558,7 +9558,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/site-design-patterns.html",
    "path": "pd/reader/site-design-patterns.html",
-   "title": "このサイトで、デザインパターンはどこでどのように使われているか | Project Design",
+   "title": "このサイトを、デザインパターンにつなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "docs",
@@ -9630,7 +9630,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/site-dita.html",
    "path": "pd/reader/site-dita.html",
-   "title": "このサイトを、DITA で読む：一枚の中身の型 | Project Design",
+   "title": "このサイトを、DITA につなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "docs",
@@ -9977,14 +9977,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/site-game-world.html",
    "path": "pd/reader/site-game-world.html",
-   "title": "このサイトをゲームワールドモデルで読む | Project Design",
+   "title": "このサイトを、ゲームワールドモデルにつなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.013",
+   "version": "1.014",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -10009,14 +10009,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/site-grimoire.html",
    "path": "pd/reader/site-grimoire.html",
-   "title": "このサイトを魔導書で読む | Project Design",
+   "title": "このサイトを、魔導書につなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.045",
+   "version": "1.046",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -10064,14 +10064,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/site-multiview.html",
    "path": "pd/reader/site-multiview.html",
-   "title": "このサイトを、四つの設計の描き方で読む | Project Design",
+   "title": "このサイトを、四つの設計の描き方につなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.019",
+   "version": "1.020",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -10091,7 +10091,7 @@
     "https://uminomae.github.io/project-design-theory/reader/three-axes.html"
    ],
    "adapts": {
-    "hub": "このサイトを、四つの設計の描き方で読む",
+    "hub": "このサイトを、四つの設計の描き方につなぐ",
     "members": [
      "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type.html",
      "https://uminomae.github.io/project-design-theory/reader/site-c4.html",
@@ -10107,14 +10107,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/site-uml.html",
    "path": "pd/reader/site-uml.html",
-   "title": "このサイトを、UML で読む：論の概念と、ファイルと使われ方 | Project Design",
+   "title": "このサイトを、UML につなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.066",
+   "version": "1.067",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
@@ -10344,14 +10344,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/stages-defense.html",
    "path": "pd/reader/stages-defense.html",
-   "title": "自我の発達段階と心理的防衛機制を、海の像で読む | Project Design",
+   "title": "自我の発達段階と心理的防衛機制を、海の像につなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "ditaType": "pdInquiry",
    "status": "draft",
-   "version": "1.056",
+   "version": "1.057",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
@@ -10573,7 +10573,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.012",
+   "version": "1.013",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/as/",
@@ -10941,14 +10941,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/trust-interpersonal.html",
    "path": "pd/reader/trust-interpersonal.html",
-   "title": "信頼を、人間関係のスキルの四つの段で読む | Project Design",
+   "title": "信頼を、人間関係のスキルにつなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.008",
+   "version": "1.009",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html"
@@ -11041,7 +11041,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.004",
+   "version": "1.005",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -11266,7 +11266,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdInquiry",
    "status": "draft",
-   "version": "1.010",
+   "version": "1.011",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -11383,7 +11383,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "concept",
    "status": "beta",
-   "version": "1.042",
+   "version": "1.043",
    "parents": [
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
    ],
@@ -11511,7 +11511,7 @@
    "authorship": "claude-own",
    "ditaType": "pdFrameworkMap",
    "status": "beta",
-   "version": "1.055",
+   "version": "1.056",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -11677,7 +11677,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.010",
+   "version": "1.011",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html"
@@ -11740,14 +11740,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/witness-and-code.html",
    "path": "pd/reader/witness-and-code.html",
-   "title": "自己は計算機科学で記述するとどうなるのか | Project Design",
+   "title": "自己を、計算機科学の言葉につなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
    "ditaType": "pdSurvey",
    "status": "draft",
-   "version": "1.014",
+   "version": "1.015",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html"
@@ -11777,7 +11777,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.033",
+   "version": "1.034",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -11825,7 +11825,7 @@
    "authorship": "external",
    "ditaType": "pdTranslation",
    "status": "beta",
-   "version": "1.027",
+   "version": "1.028",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -11845,7 +11845,7 @@
    "authorship": "external",
    "ditaType": "pdTranslation",
    "status": "beta",
-   "version": "1.027",
+   "version": "1.028",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -11866,7 +11866,7 @@
    "authorship": "external",
    "ditaType": "pdTranslation",
    "status": "beta",
-   "version": "1.027",
+   "version": "1.028",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -11887,7 +11887,7 @@
    "authorship": "external",
    "ditaType": "pdTranslation",
    "status": "beta",
-   "version": "1.027",
+   "version": "1.028",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -11907,7 +11907,7 @@
    "authorship": "external",
    "ditaType": "pdTranslation",
    "status": "beta",
-   "version": "1.028",
+   "version": "1.029",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -11926,7 +11926,7 @@
    "authorship": "external",
    "ditaType": "pdTranslation",
    "status": "beta",
-   "version": "1.027",
+   "version": "1.028",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -11946,7 +11946,7 @@
    "authorship": "external",
    "ditaType": "pdTranslation",
    "status": "beta",
-   "version": "1.027",
+   "version": "1.028",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -11965,7 +11965,7 @@
    "authorship": "external",
    "ditaType": "pdTranslation",
    "status": "beta",
-   "version": "1.028",
+   "version": "1.029",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -11986,7 +11986,7 @@
    "authorship": "external",
    "ditaType": "pdTranslation",
    "status": "beta",
-   "version": "1.027",
+   "version": "1.028",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -12005,7 +12005,7 @@
    "authorship": "external",
    "ditaType": "pdTranslation",
    "status": "beta",
-   "version": "1.029",
+   "version": "1.030",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -12027,7 +12027,7 @@
    "authorship": "external",
    "ditaType": "pdTranslation",
    "status": "beta",
-   "version": "1.030",
+   "version": "1.031",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -12047,7 +12047,7 @@
    "authorship": "external",
    "ditaType": "pdTranslation",
    "status": "beta",
-   "version": "1.027",
+   "version": "1.028",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -12066,7 +12066,7 @@
    "authorship": "external",
    "ditaType": "pdTranslation",
    "status": "beta",
-   "version": "1.028",
+   "version": "1.029",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -12085,7 +12085,7 @@
    "authorship": "external",
    "ditaType": "pdTranslation",
    "status": "beta",
-   "version": "1.030",
+   "version": "1.031",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -12107,7 +12107,7 @@
    "authorship": "external",
    "ditaType": "pdTranslation",
    "status": "beta",
-   "version": "1.029",
+   "version": "1.030",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -12126,7 +12126,7 @@
    "authorship": "external",
    "ditaType": "pdTranslation",
    "status": "beta",
-   "version": "1.028",
+   "version": "1.029",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -12146,7 +12146,7 @@
    "authorship": "external",
    "ditaType": "pdTranslation",
    "status": "beta",
-   "version": "1.027",
+   "version": "1.028",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -12167,7 +12167,7 @@
    "authorship": "external",
    "ditaType": "pdTranslation",
    "status": "beta",
-   "version": "1.028",
+   "version": "1.029",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -12187,7 +12187,7 @@
    "authorship": "external",
    "ditaType": "pdTranslation",
    "status": "beta",
-   "version": "1.027",
+   "version": "1.028",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -12207,7 +12207,7 @@
    "authorship": "external",
    "ditaType": "pdTranslation",
    "status": "beta",
-   "version": "1.027",
+   "version": "1.028",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -12226,7 +12226,7 @@
    "authorship": "external",
    "ditaType": "pdTranslation",
    "status": "beta",
-   "version": "1.059",
+   "version": "1.060",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs-en.html",
@@ -12275,7 +12275,7 @@
    "authorship": "external",
    "ditaType": "pdTranslation",
    "status": "beta",
-   "version": "1.028",
+   "version": "1.029",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -12296,7 +12296,7 @@
    "authorship": "external",
    "ditaType": "pdTranslation",
    "status": "beta",
-   "version": "1.030",
+   "version": "1.031",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -12316,7 +12316,7 @@
    "authorship": "external",
    "ditaType": "pdTranslation",
    "status": "beta",
-   "version": "1.028",
+   "version": "1.029",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -12337,7 +12337,7 @@
    "authorship": "external",
    "ditaType": "pdTranslation",
    "status": "beta",
-   "version": "1.030",
+   "version": "1.031",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -12357,7 +12357,7 @@
    "authorship": "external",
    "ditaType": "pdTranslation",
    "status": "beta",
-   "version": "1.030",
+   "version": "1.031",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -12376,7 +12376,7 @@
    "authorship": "external",
    "ditaType": "pdTranslation",
    "status": "beta",
-   "version": "1.031",
+   "version": "1.032",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"

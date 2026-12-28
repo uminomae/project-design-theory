@@ -22,7 +22,7 @@
 
 ガイドを作ることは、論の部品をそろえることでもあります。目指す先の形も、作りながら変わっていくかもしれません。
 
-このサイトは、人間の心や感情と呼ばれる所を、身体の中を流れる信号を受けて、ほかの形に変えて渡す処理として見ています（「[信号とは](signal.html)」「[情報処理とは](information-processing.html)」）。この処理には、記号情報処理と感情処理の二つの側面があります。このサイトは、とくに感情処理の側の語を、UML のクラス図の形で並べています（「[このサイトを、UML で読む](site-uml.html)」）。
+このサイトは、人間の心や感情と呼ばれる所を、身体の中を流れる信号を受けて、ほかの形に変えて渡す処理として見ています（「[信号とは](signal.html)」「[情報処理とは](information-processing.html)」）。この処理には、記号情報処理と感情処理の二つの側面があります。このサイトは、とくに感情処理の側の語を、UML のクラス図の形で並べています（「[このサイトを、UML につなぐ](site-uml.html)」）。
 
 定まったプロジェクトデザイン論はまだ無い、と見ているので、一般論と、pjdhiro 自身の場合の二つを並べて進めています。一般論の入口は「[プロジェクトデザイン概論](susumekata.html)」です。HOME は pjdhiro 自身の場合の側で、素朴な体験から出てきたものを、集めてつないだ目次です。
 
@@ -55,7 +55,7 @@ n は何番目の現場かを表します。右側には、次の現場へ進む
 
 たとえば三つ目の現場で折り返すなら、1、2、3 と進み、3、2、1 と戻りながら判断し適応します。1 つ目の現場は、2 つ目と 3 つ目で分かったことも合わせて判断することになります。戻りながらまとめるこの形が後置再帰です。
 
-後置再帰は「[起業家の漸化式と、ジュリア集合](julia-potential.html#jp-akinai)」で読めます。現場に行って判断し適応する進め方は「[事業の言葉は、どこで誤解されるか](business-words.html#ldd-housekeeper)」の構想の章で読めます。
+後置再帰は「[起業家の漸化式と、ジュリア集合](julia-potential.html#jp-akinai)」で読めます。現場に行って判断し適応する進め方は「[Love駆動開発：事業の言葉を、心の言葉につなぐ](business-words.html#ldd-housekeeper)」の構想の章で読めます。
 
 pjdhiro の見方ややり方は次のページで読めます。
 
@@ -114,7 +114,7 @@ pjdhiro の見方と判断の基準を、思考のフレーム（設定と辞書
 - [この repo を知識として使うとき](https://github.com/uminomae/project-design-theory#この-repo-を知識として使うとき)：このサイトの元の文書（repo）を、LLM にレビューや調べの知識として読ませるときの入口です。repo の文書は一度には読めないので、最初に読む芯と、問いに合わせて辿る順が書いてあります。
 - [AI に読ませる手順](../index.html?howto=)：手元の LLM（Claude・ChatGPT・Gemini など）に、このサイトを読ませて使うときのプロンプトの例です。
 - [llms.txt](../llms.txt)：AI にこのサイトの組み立てを伝えるための案内です（英語）。
-- [数学の関数を、man の書き方で読む](man.html)：数学の関数や式を、プログラムの説明書（man ページ）の形で並べたページです。
+- [数学の関数を、man の書き方につなぐ](man.html)：数学の関数や式を、プログラムの説明書（man ページ）の形で並べたページです。
 - 生の Markdown：各ページの頭の「正本：GitHub の原稿」から md を開けます。Projects や Gems にファイルとして入れるときは、`main/` のあとに repo の中のパスを続けた URL（例：`https://raw.githubusercontent.com/uminomae/project-design-theory/main/pd/knowledge/research/psyche-asis/READER-psyche-asis.md` ）で取れます。repo の組み立ては、[README](https://github.com/uminomae/project-design-theory#readme) の表にあります。
 
 ## 全体を見渡す

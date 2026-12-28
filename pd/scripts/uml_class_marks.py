@@ -704,6 +704,10 @@ def draw(m, L=None):
         nl = [n] if ns >= 14 else wrap_text(n, 14, nroom)  # 14 より小さくなる長い名は、二行に折る
         if len(nl) > 2 or (len(nl) == 2 and len(nl[1]) < 3 and ns >= 11):  # 一、二字だけ残る折り返しはしない
             nl = [n]
+            for s in (13, 12, 11):  # 一行でもはみ出す名は、二行に収まる字の大きさまで下げて折る（2026-12-28）
+                if em_width(n, ns) > nroom and len(wrap_text(n, s, nroom)) == 2:
+                    nl, ns = wrap_text(n, s, nroom), s
+                    break
         elif len(nl) == 2:
             ns = 14
         name_t = [text((20 + bx1) / 2, my + 7 + (17 * j - 10 if len(nl) == 2 else 0), t, ns) for j, t in enumerate(nl)]

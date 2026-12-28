@@ -1,4 +1,4 @@
-# 人の情報処理の語を、意識とはの地図で読む
+# 人の情報処理の語を、意識とはの地図につなぐ
 
 正本は `READER-human-information-processing.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-human-information-processing-template.html`）→ `pd/reader/human-information-processing.html`。工事中（noindex・`creativeWorkStatus: Draft`）。
 

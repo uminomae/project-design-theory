@@ -51,7 +51,7 @@ pjdhiro は、この「なろうとする」で、なってしまうという受
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ldd-drivers.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：経営学は、何を駆動源と見てきたか</span><span class="reader-linkcard__sub">優勝の翌年に崩れたチームの例と、七つの駆動源の表。Love駆動開発は、その表をどう読むのか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-drivers.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：経営学の駆動源を、この論につなぐ</span><span class="reader-linkcard__sub">優勝の翌年に崩れたチームの例と、七つの駆動源の表。Love駆動開発は、その表をどう読むのか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-drivers.html</span></span>
 </a>
 </div>
 
@@ -536,7 +536,7 @@ pjdhiro は、重力、海と波と渦、粒でできた場、臍の緒、ワー
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="peirce-love-abduction.html#pa-similar">
 <img class="reader-linkcard__thumb" src="../assets/ogp/peirce-love-abduction.png" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">パースの創造的な愛とアブダクションを、Love と呼びたいもので読む：パースと、似ているのではないか</span><span class="reader-linkcard__sub">近いところと違うところの表、原文の鍵の文、原典を読む順。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html#pa-similar</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐ：パースと、似ているのではないか</span><span class="reader-linkcard__sub">近いところと違うところの表、原文の鍵の文、原典を読む順。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html#pa-similar</span></span>
 </a>
 </div>
 
@@ -544,7 +544,7 @@ pjdhiro は、重力、海と波と渦、粒でできた場、臍の緒、ワー
 
 <!--REF:哲学-->
 
-C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200。進化の三つの様式（tychasm・anancasm・agapasm）と、前の二つを agapasm の退化した形とする文、愛の運動は円いという文を、[The Monist 第 3 巻第 2 号の原誌（Internet Archive）](https://archive.org/details/sim_monist_1893-01_3_2)と、再録の [Cohen 編『Chance, Love, and Logic』（1923・パブリックドメイン）](https://archive.org/details/chanceloveandlog00peiruoft)で本文と照らしました。直接の努力・持つ前の引き寄せ・憎しみを反対物に持たない愛の箇所と頁は、独立ページ「[パースの創造的な愛とアブダクションを、Love と呼びたいもので読む](peirce-love-abduction.html#pa-love)」に置いています。全文の日本語訳を原文と並べたページは「[パース「進化的な愛」を、日本語で読む](../translations/peirce-evolutionary-love-ja.html)」です（訳は Claude によるもので、人の校閲はまだです）。
+C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200。進化の三つの様式（tychasm・anancasm・agapasm）と、前の二つを agapasm の退化した形とする文、愛の運動は円いという文を、[The Monist 第 3 巻第 2 号の原誌（Internet Archive）](https://archive.org/details/sim_monist_1893-01_3_2)と、再録の [Cohen 編『Chance, Love, and Logic』（1923・パブリックドメイン）](https://archive.org/details/chanceloveandlog00peiruoft)で本文と照らしました。直接の努力・持つ前の引き寄せ・憎しみを反対物に持たない愛の箇所と頁は、独立ページ「[パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐ](peirce-love-abduction.html#pa-love)」に置いています。全文の日本語訳を原文と並べたページは「[パース「進化的な愛」を、日本語で読む](../translations/peirce-evolutionary-love-ja.html)」です（訳は Claude によるもので、人の校閲はまだです）。
 
 </details>
 
@@ -592,7 +592,7 @@ C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200。進�
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ldd-development.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：開発をどう見るか</span><span class="reader-linkcard__sub">事業開発は、本当に意図し、コントロールされ、意識的に可能なのか。pjdhiro の見方と、開発の広さの表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-development.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：開発という語を、この論につなぐ</span><span class="reader-linkcard__sub">事業開発は、本当に意図し、コントロールされ、意識的に可能なのか。pjdhiro の見方と、開発の広さの表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-development.html</span></span>
 </a>
 </div>
 
@@ -643,7 +643,7 @@ Love駆動開発は、手順の形をとりません。pjdhiro は、Love駆動�
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="business-words.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">事業の言葉は、どこで誤解されるか</span><span class="reader-linkcard__sub">構想・心の言葉・価値創造の三つの言葉で、受け取った言葉を確かめる使い方を見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/business-words.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：事業の言葉を、心の言葉につなぐ</span><span class="reader-linkcard__sub">構想・心の言葉・価値創造の三つの言葉で、受け取った言葉を確かめる使い方を見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/business-words.html</span></span>
 </a>
 </div>
 
@@ -940,22 +940,22 @@ Love駆動開発は、手順の形をとりません。pjdhiro は、Love駆動�
 |---|---|---|
 | プロジェクトや人を動かしている駆動源と、その見方 | このページ | 目次 |
 | Love駆動開発という語の来歴・切り出されたわけ・やり方の名前なのか・一旦の定義・確かめて直す行程と自己刷新（第一部・第七部・第八部の章を分けて、概念ページに組み直したもの） | [Love駆動開発の定義](ldd-concept.html) | 自作ライブラリ |
-| Love駆動開発の見る開発と、その広さ（第七部の章を分けたもの） | [開発をどう見るか](ldd-development.html) | アダプタ |
+| Love駆動開発の見る開発と、その広さ（第七部の章を分けたもの） | [Love駆動開発：開発という語を、この論につなぐ](ldd-development.html) | アダプタ |
 | 開発という語が、辞書や研究でどう言われてきたか（第七部の章を分けて、概念ページに組み直したもの） | [開発とは](development.html) | 標準ライブラリ |
 | 人は何で世界を切り取っているのか、生存と信頼の二つの信号（第三部の二つの章を分けたもの） | [生存と信頼の信号とは](survival-trust-signals.html) | 自作ライブラリ |
 | 誰が、いつ、何を Love と呼んだか（第一部の章を合わせたもの） | [Love とは](love-history.html) | 標準ライブラリ |
-| 経営学の考え方は、何をプロジェクトの駆動源と見てきたか、Love駆動開発はそれをどう読むか（第一部の章と、第六部の畳みを分けたもの） | [経営学は、何を駆動源と見てきたか](ldd-drivers.html) | アダプタ |
+| 経営学の考え方は、何をプロジェクトの駆動源と見てきたか、Love駆動開発はそれをどう読むか（第一部の章と、第六部の畳みを分けたもの） | [Love駆動開発：経営学の駆動源を、この論につなぐ](ldd-drivers.html) | アダプタ |
 | 何かが足りないと感じるのは、何なのか（第三部の章と、第六部の畳みを分けたもの） | [欠けとは](lack.html) | 自作ライブラリ |
 | 価値は、どこで生まれるのか（第三部の章を分けたもの） | [価値とは](value.html) | 自作ライブラリ |
 | 人の心の、いまの状態 | [心の現状分析手法](psyche-asis.html) | やり方 |
 | 壊れやすい所から、自己や組織の全体を知る | [脆弱性から、全体を知る](via-vulnerability.html) | 自作ライブラリ |
 | 見る側の心を整える技 | [止観とは](shikan.html) | 標準ライブラリ |
 | 湧いた感情を受け止め、整理し、消化すること | [感情処理とは](emotional-processing.html) | 自作ライブラリ |
-| 構想・心の言葉・価値創造の三つの言葉で、受け取った言葉を確かめる（第七部の章を分けたもの） | [事業の言葉は、どこで誤解されるか](business-words.html) | アダプタ |
+| 構想・心の言葉・価値創造の三つの言葉で、受け取った言葉を確かめる（第七部の章を分けたもの） | [Love駆動開発：事業の言葉を、心の言葉につなぐ](business-words.html) | アダプタ |
 | ほかの人の論と、どこが近く、どこが違って見えるか（巻末の章を分けたもの） | [ほかの人の論と、どこが違って見えるか](ldd-compare.html) | テストコード |
 | 教育・計算機科学・哲学・禅・数学の五つの視点から見る（第八部の五つの章を分けたもの） | [Love駆動開発：五つの視点で見る](ldd-viewpoints.html) | 自作ライブラリ |
 | Love と呼びたいものとは何か・何でないか・どういう面を持つか・プロジェクトの駆動源とのつながり（第六部の章を分けて、概念ページに組み直したもの） | [Love と呼びたいもの](ldd-love.html) | 自作ライブラリ |
-| 同じものを、パースはどう書いていたか（第六部の章を分けたもの） | [パースの創造的な愛とアブダクションを、Love と呼びたいもので読む](peirce-love-abduction.html) | アダプタ |
+| 同じものを、パースはどう書いていたか（第六部の章を分けたもの） | [パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐ](peirce-love-abduction.html) | アダプタ |
 | 受け取った言葉や数字を確かめるやり方と、その効き目・役立つ場面（第七部・第八部の章を分けたもの） | [入力を整える](ldd-input.html) | やり方 |
 | 心の鍛え方と、修行の仕方（第八部の章を分けたもの） | [鍛える・修行する](ldd-practice.html) | やり方 |
 | 信頼と安心は、似たものと、どう違うのか（第五部の章を移したもの） | [信頼とは](trust.html) | 標準ライブラリ |
@@ -1055,14 +1055,14 @@ pjdhiro が大きな理由に挙げるのは、対話で話が噛み合わず困
 - [重力の井戸とは](gravity-well.html)：このページがたとえに使う絵の説明。
 - [ものの見方の広さスクリーナー](stages-screener.html)：自分を分けていく作業を、自分で試す道具。
 - [経営学の考え方は、どこまで効くか](management-drivers.html)：第一部の表の考え方を一つずつ、よく効く場面と、正解として広げたときに起きやすい取り違えで見る。
-- [ミンツバーグの学派を、駆動源と創造の流れで見る](mintzberg-schools.html)：戦略形成の十の学派を、何を駆動源と見ているかと、創造の五段階の流れで見る。
+- [ミンツバーグの学派を、駆動源と創造の流れにつなぐ](mintzberg-schools.html)：戦略形成の十の学派を、何を駆動源と見ているかと、創造の五段階の流れで見る。
 - [心理的安全性とは](psychological-safety.html)：心理的安全性という言葉が何を指しているかを、不安の防衛と発達の段階の二つの視点で見る。
 - [回転の掛け算とは](rotation-multiplication.html)：虚軸と回転の掛け算の前提知識。
 - [心理的防衛機制とは](defense-mechanisms.html)：心が自分を守る動きを、何から守るのかと、どう守るのかで見る。
 - [性格とは](personality.html)：性格を心理学がどう言ってきたか（型で分ける見方と特性で測る見方、パーソナリティ障害の分け方）。
 - [自我の発達段階とは](developmental-stages.html)：成人の発達の段階と、段階ごとに何が脅威に見え、どう守るか。
 - [安心とは](anshin.html)：安心という言葉の来歴をたどり、後半では安心にあたる心理学の概念と比べる。
-- [パースの創造的な愛とアブダクションを、Love と呼びたいもので読む](peirce-love-abduction.html)：パースの「進化的な愛」とアブダクションの要点を見て、Loveと呼びたいものはパースのアガパズムと似ているという pjdhiro の見方を置く。
+- [パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐ](peirce-love-abduction.html)：パースの「進化的な愛」とアブダクションの要点を見て、Loveと呼びたいものはパースのアガパズムと似ているという pjdhiro の見方を置く。
 - [Love とは](love-history.html)：誰が、いつ、何を Love と呼んだかを、原典の本文に当たって並べる。
 - [内発的動機とは](intrinsic-motivation.html)：内発的動機（自己決定理論）を、理論が描く人の像から見直す。
 - [私というアプリを、読めるようにした一年](love-trajectory.html)：Love駆動開発と呼びたいものが生まれるまでの、pjdhiro の一年をたどる。

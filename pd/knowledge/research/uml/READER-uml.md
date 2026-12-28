@@ -11,7 +11,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="site-uml.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトを、UML で読む：論の概念と、ファイルと使われ方</span><span class="reader-linkcard__sub">このサイトを論の概念のモデルと読み、UML 2.5.1 の要素と標準の印を公開ページに当てた結果。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-uml.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトを、UML につなぐ</span><span class="reader-linkcard__sub">このサイトを論の概念のモデルと読み、UML 2.5.1 の要素と標準の印を公開ページに当てた結果。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-uml.html</span></span>
 </a>
 </div>
 
@@ -100,8 +100,8 @@
 <!--CP:in-this-site-->
 <!--OPEN-->
 
-<div><p>このサイトは、論の概念を UML のクラスで描いています。一つの概念が一つのクラスで、概念ページがそれを形にします。あわせて、サイトと repo を、文書を作って公開するシステムと見て、ファイルの関係・使われ方・ページどうしの関係の三つの面も描いています。repo はシステムを作る場所、公開サイトは動いているシステムです。使う人（Actor）は、読み手・LLM・pjdhiro・Claude です。使う要素と印、一枚ずつのページへの当てはめは「<a href="site-uml.html">このサイトを、UML で読む：論の概念と、ファイルと使われ方</a>」にあります。</p></div>
-<!--UML:assoc このサイトを、UML で読む | 論の概念と、ファイルと使われ方を描く-->
+<div><p>このサイトは、論の概念を UML のクラスで描いています。一つの概念が一つのクラスで、概念ページがそれを形にします。あわせて、サイトと repo を、文書を作って公開するシステムと見て、ファイルの関係・使われ方・ページどうしの関係の三つの面も描いています。repo はシステムを作る場所、公開サイトは動いているシステムです。使う人（Actor）は、読み手・LLM・pjdhiro・Claude です。使う要素と印、一枚ずつのページへの当てはめは「<a href="site-uml.html">このサイトを、UML につなぐ</a>」にあります。</p></div>
+<!--UML:assoc このサイトを、UML につなぐ | 論の概念と、ファイルと使われ方を描く-->
 
 ## やり方
 
@@ -129,7 +129,7 @@
 
 <!--CP:how-made-->
 
-<div><p>仕様の本文は、OMG が出している 2.5.1 版の PDF（OMG Document Number: formal/2017-12-05）を手元に置いて照らしました。頁は、仕様に刷られた番号です。標準の印の組は、機械で読める版（StandardProfile.xmi）でも照らしました。要素ごとの定義・拡張の考え・標準の印は、アダプタ「<a href="site-uml.html">このサイトを、UML で読む</a>」から移し、2026-12-18 に PDF の本文で一文ずつ照らし直しました。文責は Claude です。</p></div>
+<div><p>仕様の本文は、OMG が出している 2.5.1 版の PDF（OMG Document Number: formal/2017-12-05）を手元に置いて照らしました。頁は、仕様に刷られた番号です。標準の印の組は、機械で読める版（StandardProfile.xmi）でも照らしました。要素ごとの定義・拡張の考え・標準の印は、アダプタ「<a href="site-uml.html">このサイトを、UML につなぐ</a>」から移し、2026-12-18 に PDF の本文で一文ずつ照らし直しました。文責は Claude です。</p></div>
 
 ## 出典
 

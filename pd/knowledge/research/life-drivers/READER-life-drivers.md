@@ -37,7 +37,7 @@
 
 <!--OPEN-->
 
-<a id="ld-tour"></a>群盲象を評す、の話は、経営学では、ミンツバーグらの『戦略サファリ』が冒頭に置いたことで知られています。戦略の論を十の学派に分け、ガイドツアーのように一つずつ巡る本です（[ミンツバーグの学派を、駆動源と創造の流れで見る](mintzberg-schools.html)）。このページも、同じ構えで、人生の駆動源についての論を巡ります。
+<a id="ld-tour"></a>群盲象を評す、の話は、経営学では、ミンツバーグらの『戦略サファリ』が冒頭に置いたことで知られています。戦略の論を十の学派に分け、ガイドツアーのように一つずつ巡る本です（[ミンツバーグの学派を、駆動源と創造の流れにつなぐ](mintzberg-schools.html)）。このページも、同じ構えで、人生の駆動源についての論を巡ります。
 
 並べ方は、その人が駆動源を「何として」見たか、です。愛として見た人、意志として見た人、他者に認められることとして見た人、死として見た人、退屈として見た人、好奇心として見た人、帰ることとして見た人、力として見た人、在り続けようとすることとして見た人、友愛として見た人があり、対立や揺らぎそのものとして見た人も、欲求と快として見た人も、結ぶことと分けることの交替として見た人も、生み続けることとして見た本も、怒りを拍車とする声に答えた人も、怒りのもとになる気概を、理の側に立つ味方として魂の中に残した人も、自分で立てた法に従うところに自由を見た人も、二つの衝動が共にはたらくところに遊びを見た人もいます。人を動かすものを書きながら、それを何として見たかを一つの名でまだ言えない本は、「その他」に括りました。一人の人が、二つの視点で書いていることもあります。どの視点も象の一面として扱い、どれが正しいかは決めません。
 <!--UML:genset 視点 | 愛として・意志として・承認として・死として・退屈として・好奇心として・帰ることとして・力として・在り続けようとすることとして・友愛として・対立や揺らぎそのものとして・欲求と快として・結ぶことと分けることとして・生み続けることとして・怒りとして・気概として・自由として・遊びとして-->
@@ -1557,4 +1557,4 @@ MIT の Internet Classics Archive が、カーター（Elizabeth Carter）の英
 - シラー『人間の美的教育についての書簡』：英訳『Letters on the Aesthetical Education of Man』（『Aesthetical and Philosophical Essays』所収。写しに訳者の名は無い）、書簡 VI・XII・XIII・XIV・XV・XX・XXI・XXVII（[Project Gutenberg](https://www.gutenberg.org/ebooks/6798)・電子書籍 6798 番。同じ写しが [Internet Archive](https://archive.org/details/aestheticalessay06798gut) にもある）。書簡の番号は、写しの番号。
 - ヘシオドス『仕事と日』：エヴリン＝ホワイトの英訳（『Hesiod, the Homeric Hymns and Homerica』所収）、11–58・59–201・274–319・493–501 行（[Wikisource](https://en.wikisource.org/wiki/Hesiod,_the_Homeric_Hymns_and_Homerica/Works_and_Days)・1920 年の刷り）。行の番号は、同じ訳を行ごとに区切った [Perseus Digital Library](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0132) の写しの番号で、前後の行の幅で示した。
 - 偽ディオニュシオス『神秘神学』『神名論』：ロルトの英訳（SPCK・1920 年）、『神秘神学』第 1〜5 章（[Christian Classics Ethereal Library](https://ccel.org/ccel/rolt/dionysius/dionysius.v.html)）、『神名論』第 1 章 §5–7（[同](https://ccel.org/ccel/rolt/dionysius/dionysius.iv.ii.html)）・第 4 章 §1–3・7・9–17・20・30–31（[同](https://ccel.org/ccel/rolt/dionysius/dionysius.iv.v.html)）。章と節の番号は、写しの番号。同じ訳書の走査は [Internet Archive](https://archive.org/details/dionysiusareopag00pseu) にもある。
-- ミンツバーグらの『戦略サファリ』の冒頭の群盲象の詩は、[ミンツバーグの学派を、駆動源と創造の流れで見る](mintzberg-schools.html)で原典に照らしています。
+- ミンツバーグらの『戦略サファリ』の冒頭の群盲象の詩は、[ミンツバーグの学派を、駆動源と創造の流れにつなぐ](mintzberg-schools.html)で原典に照らしています。

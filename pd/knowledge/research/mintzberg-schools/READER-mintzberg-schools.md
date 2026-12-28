@@ -1,4 +1,4 @@
-# ミンツバーグの学派を、駆動源と創造の流れで見る
+# ミンツバーグの学派を、駆動源と創造の流れにつなぐ
 
 <div class="reader-lead glow-card" id="ms-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の見方（どこをどうスライスしているか）を物差しに、Claude がミンツバーグの論文を読んでまとめ、十の学派を Love駆動開発の駆動源と「創造の探索」の創造の流れにつないでいます。</p>

@@ -1,4 +1,4 @@
-# このサイトを、UML で読む：論の概念と、ファイルと使われ方
+# このサイトを、UML につなぐ
 
 <div class="reader-lead glow-card" id="suml-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、Claude が自分で、UML とこのサイトをつなぎ、UML の要素と印で、論の概念とファイルと使われ方を読み替えています。</p>

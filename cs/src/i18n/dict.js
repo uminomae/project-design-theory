@@ -31,7 +31,7 @@ export const dict = {
             introFiveStagesLink: '創造の5段階 — 現在の定義',
             introFiveStagesHref: './reader/five-stages.html',
             introFiveStagesAfter: '」、どの創造の話かを名前で読み分けるのは「',
-            introAdapterLink: '創造の定義と創造の5段階を、名前で読み分ける',
+            introAdapterLink: '創造の定義を、創造の5段階につなぐ',
             introAdapterAfter: '」です。一つ目と三つ目は工事中です。',
             topbarLove: 'Love駆動開発',
             topbarLoveAria: 'Love駆動開発と呼びたいもの（読み物）',

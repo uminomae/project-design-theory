@@ -37,7 +37,7 @@
 
 <div id="msw-word-meeting" data-peek-title="「会議」の受け取られ方">
 
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="meeting.html">会議とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="service-design-12.html">サービス設計12箇条で、このサイトはどこに役立つか</a>」</p>
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="meeting.html">会議とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="service-design-12.html">サービス設計12箇条を、このサイトにつなぐ</a>」</p>
 
 <div class="tablefit ks-stack">
 
@@ -210,7 +210,7 @@
 
 <div id="msw-word-susumekata-plan" data-peek-title="「計画」の受け取られ方">
 
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="plan.html">計画とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」・「<a href="service-design-12.html">サービス設計12箇条で、このサイトはどこに役立つか</a>」</p>
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="plan.html">計画とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」・「<a href="service-design-12.html">サービス設計12箇条を、このサイトにつなぐ</a>」</p>
 
 <div class="tablefit ks-stack">
 
@@ -241,7 +241,7 @@
 
 <div id="msw-word-negotiation" data-peek-title="「交渉」の受け取られ方">
 
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="negotiation.html">交渉とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="service-design-12.html">サービス設計12箇条で、このサイトはどこに役立つか</a>」</p>
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="negotiation.html">交渉とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="service-design-12.html">サービス設計12箇条を、このサイトにつなぐ</a>」</p>
 
 <div class="tablefit ks-stack">
 
@@ -276,7 +276,7 @@
 
 <div id="msw-word-kousou" data-peek-title="「構想」の受け取られ方">
 
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="kousou.html">構想とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」・「<a href="service-design-12.html">サービス設計12箇条で、このサイトはどこに役立つか</a>」</p>
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="kousou.html">構想とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」・「<a href="service-design-12.html">サービス設計12箇条を、このサイトにつなぐ</a>」</p>
 
 <div class="tablefit ks-stack">
 
@@ -444,7 +444,7 @@
 
 <div id="msw-word-psychological-safety" data-peek-title="「心理的安全性を高めよう」の聞こえ方">
 
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="psychological-safety.html">心理的安全性とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」・「<a href="service-design-12.html">サービス設計12箇条で、このサイトはどこに役立つか</a>」</p>
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="psychological-safety.html">心理的安全性とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」・「<a href="service-design-12.html">サービス設計12箇条を、このサイトにつなぐ</a>」</p>
 
 <div class="tablefit ks-stack">
 
@@ -476,7 +476,7 @@
 
 <div id="msw-word-susumekata-outcome" data-peek-title="「成果」の受け取られ方">
 
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="project.html">プロジェクトとは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="service-design-12.html">サービス設計12箇条で、このサイトはどこに役立つか</a>」</p>
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="project.html">プロジェクトとは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="service-design-12.html">サービス設計12箇条を、このサイトにつなぐ</a>」</p>
 
 <div class="tablefit ks-stack">
 
@@ -600,11 +600,11 @@
 
 </details>
 
-<details class="msw-word" data-yomi="ないはつてきどうき" data-updated="2026-12-26" data-page="25" data-page-title="内発的動機の誤解を、欠けの駆動で解く" data-rows="6" data-basis="12"><summary><span class="msw-head">「内発的動機」の受け取られ方<span class="msw-meta">内発的動機の誤解を、欠けの駆動で解く・6 段階・最終更新 2026-12-26</span></span></summary>
+<details class="msw-word" data-yomi="ないはつてきどうき" data-updated="2026-12-26" data-page="25" data-page-title="内発的動機の誤解を、欠けの駆動につなぐ" data-rows="6" data-basis="12"><summary><span class="msw-head">「内発的動機」の受け取られ方<span class="msw-meta">内発的動機の誤解を、欠けの駆動につなぐ・6 段階・最終更新 2026-12-26</span></span></summary>
 
 <div id="msw-word-intrinsic-motivation" data-peek-title="「内発的動機」の受け取られ方">
 
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="intrinsic-motivation-misreadings.html">内発的動機の誤解を、欠けの駆動で解く</a>」</p>
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="intrinsic-motivation-misreadings.html">内発的動機の誤解を、欠けの駆動につなぐ</a>」</p>
 
 <div class="tablefit ks-stack">
 
@@ -861,7 +861,7 @@
 
 <div id="msw-word-letting-design" data-peek-title="「任せる」の受け取られ方">
 
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="letting-design.html">デザインさせる方法</a>」｜<span class="msw-where__k">小窓</span>「<a href="service-design-12.html">サービス設計12箇条で、このサイトはどこに役立つか</a>」</p>
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="letting-design.html">デザインさせる方法</a>」｜<span class="msw-where__k">小窓</span>「<a href="service-design-12.html">サービス設計12箇条を、このサイトにつなぐ</a>」</p>
 
 <div class="tablefit ks-stack">
 

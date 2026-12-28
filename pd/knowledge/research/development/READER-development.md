@@ -117,7 +117,7 @@ date: 2026-12-23
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ldd-development.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：開発をどう見るか</span><span class="reader-linkcard__sub">事業開発は、本当に意図し、コントロールされ、意識的に可能なのか。pjdhiro の見方と、開発の広さの表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-development.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：開発という語を、この論につなぐ</span><span class="reader-linkcard__sub">事業開発は、本当に意図し、コントロールされ、意識的に可能なのか。pjdhiro の見方と、開発の広さの表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-development.html</span></span>
 </a>
 </div>
 

@@ -37,7 +37,7 @@
 | 起：これまで、こう言われてきた | [プロジェクトデザインとは](#ps-intro)・[プロジェクトとは](#ps-project)・[プロジェクトマネジメントとは](#ps-pm)・[計画とは](#ps-plan)・[デザインとは](#ps-design) | [プロジェクトデザインとは](what-is-project-design.html)・[プロジェクトとは](project.html)・[プロジェクトマネジメントとは](project-management.html)・[計画とは](plan.html)・[デザインとは](design.html)・[構想とは](kousou.html) |
 | 承：教科書は、充実している | [教科書は、充実している](#教科書は充実している) | [プロジェクトの語は、どこで取り違えられるか](project-word-misreadings.html)・[意思決定とは](decision-making.html)・[思考とは](thinking.html)・[経営学と金融の案内](shelf-org.html) |
 | 転：一方で、コミュニケーションという、よく分からない概念がある | [一方で、コミュニケーションという、よく分からない概念がある](#コミュニケーションという分からない概念)・[教科書どおりに「進め方から見直そう」と言うと](#教科書どおりに進め方から見直そうと言うと) | [自我の発達段階とは](developmental-stages.html)・[心理的防衛機制とは](defense-mechanisms.html)・[不安とは](anxiety.html)・[知識の境目とは](knowledge-boundaries.html)・[境界物とは](boundary-objects.html) |
-| 結：このサイトでは、それも扱っている | [このサイトの、どこに何があるか](#ps-matome) | [何が失われないかを先に伝える](loss-first.html)・[感情処理とは](emotional-processing.html)・[心理的安全性とは](psychological-safety.html)・[安心とは](anshin.html)・[共感とは](empathy.html)・[止観とは](shikan.html)・[人と関わる力は、どう研究されてきたか](interpersonal-abilities.html)・[Love駆動開発と呼びたいもの β](love-driven-dev.html) |
+| 結：このサイトでは、それも扱っている | [このサイトの、どこに何があるか](#ps-matome) | [何が失われないかを先に伝える](loss-first.html)・[感情処理とは](emotional-processing.html)・[心理的安全性とは](psychological-safety.html)・[安心とは](anshin.html)・[共感とは](empathy.html)・[止観とは](shikan.html)・[人と関わる力の研究を、人間関係のスキルにつなぐ](interpersonal-abilities.html)・[Love駆動開発と呼びたいもの β](love-driven-dev.html) |
 
 </div>
 
@@ -188,7 +188,7 @@
 
 発達の研究者クック＝グロイターは、ある概念が何を意味するかは、それを使う人と、その人とその概念との関わり方による、と書いています。段階によって概念との関わり方が違うこと、脅かされると今の見方を守ることは、「[自我の発達段階とは](developmental-stages.html#概念の意味は使う人による)」にあります。
 
-立場の違う人のあいだのすれ違いを、ほかの論者がどう書いてきたかは、「[知識の境目とは](knowledge-boundaries.html)」（カーライル）と「[境界物とは](boundary-objects.html)」（スターとグリーズマー）にあります。境界物の論を、AI と一緒に働く場に読み替えたものは、「[境界物の論を、AI と働く場に当てる](boundary-objects-ai.html)」にあります。計画の見積もりが甘くなりやすいことと、計画が外れたときの振る舞いのくせは、「[計画とは](plan.html#計画にも心のくせが絡む)」にあります。
+立場の違う人のあいだのすれ違いを、ほかの論者がどう書いてきたかは、「[知識の境目とは](knowledge-boundaries.html)」（カーライル）と「[境界物とは](boundary-objects.html)」（スターとグリーズマー）にあります。境界物の論を、AI と一緒に働く場に読み替えたものは、「[境界物の論を、AI と働く場につなぐ](boundary-objects-ai.html)」にあります。計画の見積もりが甘くなりやすいことと、計画が外れたときの振る舞いのくせは、「[計画とは](plan.html#計画にも心のくせが絡む)」にあります。
 
 </details>
 

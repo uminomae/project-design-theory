@@ -16,7 +16,7 @@
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理とは</span><span class="reader-linkcard__sub">感情処理が、何を受けて、何をして、何を渡すかを、入力から出力まで通して見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="acceptance-names.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">受容と呼ばれるものを、深さで読み替える</span><span class="reader-linkcard__sub">死の受容や ACT の受容などを、現実逃避から腹に落ちるまでのグラデーションに合わせて読む。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/acceptance-names.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">受容と呼ばれるものを、深さのグラデーションにつなぐ</span><span class="reader-linkcard__sub">死の受容や ACT の受容などを、現実逃避から腹に落ちるまでのグラデーションに合わせて読む。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/acceptance-names.html</span></span>
 </a>
 </div>
 
@@ -60,7 +60,7 @@
 
 **受容は、起きた現実を、頭だけでなく、感情でも受け容れることです。**<!--出どころ:発言 2026-12-26-->
 
-これは、このサイトのいまの切り取り方です。受容という語が指すものを、これで決めきるものではありません。どこまで深く受け容れているかの見方は「[受容と呼ばれるものを、深さで読み替える](acceptance-names.html)」にあります。
+これは、このサイトのいまの切り取り方です。受容という語が指すものを、これで決めきるものではありません。どこまで深く受け容れているかの見方は「[受容と呼ばれるものを、深さのグラデーションにつなぐ](acceptance-names.html)」にあります。
 
 そこへ向かう道に、感情があることを、否定せずに受け入れる動きがあります。このサイトの感情処理では、この動きを、受容の段に置いています。pjdhiro がブログ「感情処理」に書いた文がもとです。
 
@@ -87,7 +87,7 @@ pjdhiro は、受容には諦念や忍耐に似た面もあるが、感情と共
 
 <!--UML:genset 受け入れるもの | 自分の死・自分の良い面と悪い面・心の中に生じるもの-->
 
-表のあとの節では、受容という語では論じていないものの、近い動きを書いた二つ（クラインの喪の論と、新田信也の諦念）も並べます。これらを、このサイトの言葉で読み替えたものは「[受容と呼ばれるものを、深さで読み替える](acceptance-names.html)」にあります。
+表のあとの節では、受容という語では論じていないものの、近い動きを書いた二つ（クラインの喪の論と、新田信也の諦念）も並べます。これらを、このサイトの言葉で読み替えたものは「[受容と呼ばれるものを、深さのグラデーションにつなぐ](acceptance-names.html)」にあります。
 
 ### <span class="toc-sec"></span>死の受容（キューブラー＝ロス）
 
@@ -158,7 +158,7 @@ pjdhiro は、2023 年の英語の記事で、受容を、許しと結びつけ�
 
 <a id="ac-site"></a>このサイトでは、起きた現実を感情でも受け容れることを、受容と呼びます。感情処理では、そこへ向かう動きとして、感情があることを否定せずに受け入れることを、処理の段の一つに置きます。流れの中での置き所は、「感情処理とは」の段「[受容：許す、在る、分け合う](emotional-processing.html#受容)」にあります。信頼とのつながりは「[信頼とは](trust.html)」にあります。
 
-深く、腹に落ちた受容を、「成熟した受容」と呼びます。その見方と条件は「[受容と呼ばれるものを、深さで読み替える](acceptance-names.html#成熟した受容)」にあります。
+深く、腹に落ちた受容を、「成熟した受容」と呼びます。その見方と条件は「[受容と呼ばれるものを、深さのグラデーションにつなぐ](acceptance-names.html#成熟した受容)」にあります。
 
 
 ## やり方

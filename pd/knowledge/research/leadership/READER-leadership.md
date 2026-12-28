@@ -152,7 +152,7 @@
 
 <a id="ld-in-site"></a>このサイトは、率いる人の像を、計画の語への見方の違い、つまり、先を予測して計画どおりに進める型と、現場で判断して適応する型の違いとして見ています。その見方は、次のページにあります。
 
-- [事業の言葉は、どこで誤解されるか](business-words.html#ldd-housekeeper)：率いる人の像についての、pjdhiro の体験
+- [Love駆動開発：事業の言葉を、心の言葉につなぐ](business-words.html#ldd-housekeeper)：率いる人の像についての、pjdhiro の体験
 - [Claude から LLM への申し送り](reading-directions.html#rd-project)：開発と事業の言葉の、予測と適応の行
 - [プロジェクトマネジメントとは](project-management.html#進め方はどう選ぶとされているか)：予測型・適応型・組み合わせの型
 - [計画とは](plan.html#計画に従うことより変化への対応)：計画に従うことより、変化への対応
@@ -202,7 +202,7 @@
 
 <a id="ld-related"></a>リーダーシップの語は、次のページにも出てきます。
 
-- [ミンツバーグの学派を、駆動源と創造の流れで見る](mintzberg-schools.html)：戦略の形成を、環境・リーダーシップ・組織の三つの力の絡み合いとして追う論文
+- [ミンツバーグの学派を、駆動源と創造の流れにつなぐ](mintzberg-schools.html)：戦略の形成を、環境・リーダーシップ・組織の三つの力の絡み合いとして追う論文
 - [野中郁次郎の理想を目指すとき、どこに気をつけるか](nonaka-complement.html)：SECI と場とリーダーシップの論文
 - [心理的安全性とは](psychological-safety.html)：率いる人の発達の段階と組織の変容（ルークとトーバート）
 - [人間関係のスキルの案内](interpersonal-skills.html#is-leadership)：人と関わる力の一つとして

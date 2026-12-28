@@ -11,7 +11,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="site-design-patterns.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトで、デザインパターンはどこでどのように使われているか</span><span class="reader-linkcard__sub">コンテンツの整理・プログラム・論とやり方の三つの視点で、23 のパターンを当てた結果</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-design-patterns.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトを、デザインパターンにつなぐ</span><span class="reader-linkcard__sub">コンテンツの整理・プログラム・論とやり方の三つの視点で、23 のパターンを当てた結果</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-design-patterns.html</span></span>
 </a>
 </div>
 
@@ -102,7 +102,7 @@
 <div><div class="tablefit ks-stack cases even"><table><thead><tr><th>組（何を助けるか）</th><th>パターン</th><th>このサイトの例</th></tr></thead><tbody><tr><td><b>作る</b>（Creational）<br>物をどう作るか</td><td><a href="site-design-patterns.html#背景の絵骨格は共通で部品を差し替える">Abstract Factory</a>・<a href="site-design-patterns.html#builder同じ手順で違うページを組み立てる">Builder</a>・<a href="site-design-patterns.html#背景の絵骨格は共通で部品を差し替える">Factory Method</a>・<a href="site-design-patterns.html#prototype元の一節を写して手を加える">Prototype</a>・<a href="site-design-patterns.html#singleton窓を一つだけ作りみんなで使う">Singleton</a></td><td>Builder：同じ手順で、<a href="debt.html">負債とは</a>と<a href="euler-formula.html">オイラーの式とは</a>を組み立てる</td></tr><tr><td><b>組み立てる</b>（Structural）<br>物をどう組み合わせるか</td><td><a href="site-design-patterns.html#adapter一般の概念や外の論をこのサイトで扱えるようにつなぐ">Adapter</a>・<a href="site-design-patterns.html#背景の絵骨格は共通で部品を差し替える">Bridge</a>・<a href="site-design-patterns.html#composite目次も一枚のページ">Composite</a>・<a href="site-design-patterns.html#decorator出来たページに一つずつ重ねる">Decorator</a>・<a href="site-design-patterns.html#facadeたくさんのページに一つの入口を付ける">Facade</a>・<a href="site-design-patterns.html#一部だけ重なる-2">Flyweight</a>・<a href="site-design-patterns.html#proxy押したときに初めて取りに行く">Proxy</a></td><td>Adapter：<a href="mintzberg-schools.html">ミンツバーグの学派</a>のページで、外の論をこのサイトの見方につなぐ</td></tr><tr><td><b>振る舞う</b>（Behavioral）<br>物がどう働きかけ合い、受け持ちを分けるか</td><td><a href="site-design-patterns.html#chain-of-responsibility押されたリンクを受け持てる係に渡す">Chain of Responsibility</a>・<a href="site-design-patterns.html#ハーネスai-と作業するときの決まりと道具">Command</a>・<a href="site-design-patterns.html#interpreter一行の印を読み解いて図にする">Interpreter</a>・<a href="site-design-patterns.html#iterator棚に戻らずに次へ進む">Iterator</a>・<a href="site-design-patterns.html#mediator窓の開け閉めを一つの係に集める">Mediator</a>・<a href="site-design-patterns.html#memento前に開いていた窓へ戻る">Memento</a>・<a href="site-design-patterns.html#observer言語が変わったことをみんなに知らせる">Observer</a>・<a href="site-design-patterns.html#一部だけ重なる-2">State</a>・<a href="site-design-patterns.html#strategy同じサイトを読む見方をいくつか用意する">Strategy</a>・<a href="site-design-patterns.html#背景の絵骨格は共通で部品を差し替える">Template Method</a>・<a href="site-design-patterns.html#ページの印visitor-で読み方を足していく">Visitor</a></td><td>Iterator：<a href="abilities.html#能力を見る">能力の案内</a>の下などにある、「前へ・次へ」</td></tr></tbody></table></div></div>
 <!--UML:genset 何を助けるか | 作る・組み立てる・振る舞う-->
 
-一つずつのねらいは、「[このサイトで、デザインパターンはどこでどのように使われているか](site-design-patterns.html)」の一覧にあります。
+一つずつのねらいは、「[このサイトを、デザインパターンにつなぐ](site-design-patterns.html)」の一覧にあります。
 
 ### 取り違えやすいもの
 
