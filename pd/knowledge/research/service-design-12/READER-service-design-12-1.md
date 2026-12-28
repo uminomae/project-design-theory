@@ -86,7 +86,7 @@
 ### 🚧 作業が追いついていないもの
 
 - 実際の窓口で試した記録
-- 第2条から第12条の手順。第1条が終わってから取りかかります（[下書き](service-design-12.html#sd-stroke)）
+- 第2条から第12条の手順。いまは第2条を作っています（[下書き](service-design-12.html#sd-stroke)）
 
 ### 外の資料に任せるもの
 
@@ -290,7 +290,7 @@ Claude が作った例です。「書き方が分からない」と名付ける�
 
 <details class="ps-sub" id="sd1-norm"><summary>補足 — 手引きの進め方と、このページの手順</summary>
 
-手引きの進め方：利用者の種類を洗い出す → 人数をつかむ → 調査でニーズを知る → 人物像にまとめる → 利用者に直に接している人に確かめてもらう（DS-120 [PDF p.138–143](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/0af5ce68/20260715_resources_standard_guidelines_guideline_05.pdf#page=138)）。一般的な進め方は、この手引きのとおりに進むと想定しています。このページの手順は、その途中で、自分の推測に気づくために使います。このページの手順は、その途中で、自分の推測に気づくために使います。
+手引きの進め方：利用者の種類を洗い出す → 人数をつかむ → 調査でニーズを知る → 人物像にまとめる → 利用者に直に接している人に確かめてもらう（DS-120 [PDF p.138–143](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/0af5ce68/20260715_resources_standard_guidelines_guideline_05.pdf#page=138)）。一般的な進め方は、この手引きのとおりに進むと想定しています。このページの手順は、その途中で、自分の推測に気づくために使います。
 
 </details>
 
