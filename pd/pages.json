@@ -42,6 +42,7 @@
     "https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html",
     "https://uminomae.github.io/project-design-theory/ks/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
+    "https://uminomae.github.io/project-design-theory/reader/ability-as-output.html",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
     "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
     "https://uminomae.github.io/project-design-theory/reader/acceptance.html",
@@ -1271,7 +1272,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.056",
+   "version": "1.057",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities.html",
@@ -1289,6 +1290,7 @@
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/ks/",
+    "https://uminomae.github.io/project-design-theory/reader/ability-as-output.html",
     "https://uminomae.github.io/project-design-theory/reader/analogy.html",
     "https://uminomae.github.io/project-design-theory/reader/capacity-after-ai.html",
     "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities.html",
@@ -1327,6 +1329,37 @@
     "https://uminomae.github.io/project-design-theory/reader/wef-2027-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html"
    ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/reader/ability-as-output.html",
+   "path": "pd/reader/ability-as-output.html",
+   "title": "個人の能力に見えるものに、周囲の環境の力は入っていないか？ | Project Design",
+   "lang": "ja",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-question",
+   "ditaType": "concept",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/abilities.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/decision-making.html",
+    "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html"
+   ],
+   "adapts": {
+    "hub": "個人の能力に見えるものを、どう見るか",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html",
+     "https://uminomae.github.io/project-design-theory/reader/decision-making.html"
+    ],
+    "ground": {
+     "kind": "same-object",
+     "note": "辞書・事典の「能力」と、環境の力も入ったものと見る見方が、人が成果を出すという同じ出来事を、違う所から語っている"
+    }
+   }
   },
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/about.html",
@@ -6832,6 +6865,7 @@
     "https://uminomae.github.io/project-design-theory/ks/connection-stability.html",
     "https://uminomae.github.io/project-design-theory/ks/signal-layers.html",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
+    "https://uminomae.github.io/project-design-theory/reader/ability-as-output.html",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
     "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
     "https://uminomae.github.io/project-design-theory/reader/acceptance.html",
@@ -9560,6 +9594,7 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/site-history.html",
     "https://uminomae.github.io/project-design-theory/content/experiments/emotion-sphere.html",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
+    "https://uminomae.github.io/project-design-theory/reader/ability-as-output.html",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
     "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
     "https://uminomae.github.io/project-design-theory/reader/acceptance.html",
@@ -10029,6 +10064,7 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/site-history-2.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/site-history.html",
+    "https://uminomae.github.io/project-design-theory/reader/ability-as-output.html",
     "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
     "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects-ai.html",
