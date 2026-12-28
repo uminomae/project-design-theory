@@ -54,6 +54,8 @@
    ページ（reader/uml-overview.html）の静的な一覧が、同じ JSON から作ったものか。引用が本文に無いときは、知らせるだけ。
 19. HOME の章「言葉から探す」の文（2026-12-27）：データ（pd/src/content/home-words.json）が今のページと合い、文の無い言葉と、
    ひらがなの読み（pd/src/content/word-readings.json）の無い言葉が無いか。
+20. メソッドの章（§8.5「メソッドの決め方」7・2026-12-28）：op の印のあるページに、章「やり方」か「Falling」（段の並びが
+   そのままやり方のページは「作り方の流れ」）があり、メソッドの名が全部出ているか。
 
 見るのは uml_pages.files() の原稿（pd/knowledge/ の下の READER-*.md は、まだ add していない新しいものも）。
 """
@@ -89,6 +91,10 @@ KTYPE = re.compile(r'<meta name="pd-knowledge-type" content="([^"]+)"')
 # 種類ごとの、| で区切る欄の数の最小と最大（設計書 §8.5 の印の一覧）。描く道具と同じ表を引く
 FIELDS = uml_class_marks.FIELDS
 FORM = ("interface", "tests", "results", "instances")
+
+
+# メソッドの名を、段の見出しで言い換えているページ（段の並びがそのままやり方）
+OPS_ELSEWHERE = {"asis-tobe-loops"}
 
 
 def md_files():
@@ -176,6 +182,15 @@ def main():
             errs.append(f"{rel}：class の印（か define の印）が {heads} 個（ページに一つ）")
             bad = True
         marked[page] = (rel, md, bad)
+        # メソッドの章（20）
+        ops = re.findall(r"<!--UML:op ([^|]*?) *\|", md)
+        if ops:
+            sec = "\n".join(re.findall(r"^## (?:やり方|Falling|作り方の流れ)[^\n]*\n(.*?)(?=^## |\Z)", md, re.M | re.S))
+            sec = re.sub(r"<!--.*?-->", "", sec, flags=re.S)
+            if not sec:
+                errs.append(f"{rel}：メソッドの印（op）があるのに、章「やり方」（なってしまうことは「Falling」）が無い（設計書 §8.5「メソッドの決め方」7）")
+            elif gone := [o for o in ops if o not in sec and page not in OPS_ELSEWHERE]:
+                errs.append(f"{rel}：章「やり方」に、メソッドの名が無い：{'・'.join(gone)}")
         # 中身の印（§8.5・2026-12-20）：class の一行だけでは、箱一つと «manifest» の矢の空の図になる。
         # 工事中のページ（noindex で、章の見出しが 🚧 工事中）は知らせるだけ
         html = PD / "reader" / f"{page}.html"

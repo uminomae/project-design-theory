@@ -5,7 +5,7 @@
 - クラス：「UML」
 - 何の一つか（実例・モデルの層）：「モデルの言語」
 - 二つの層（試し）：真ん中の箱は一つの物（実例）。つながり・区別・読みの並びは、語と概念の網の層で、下位クラスではない
-- 性質（属性）：「描くもの」「三つの部分」「目的」「出どころ」「借りる版」「狙い」「広げ方」
+- 性質（属性）：「三つの部分」「目的」「出どころ」「借りる版」「狙い」「広げ方」
 - つながり（関連）：「このサイトを、UML で読む」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
@@ -16,46 +16,47 @@
 <p class="fig-title"><b>UMLのクラス図</b> <a class="info-i" href="#fig-uml-definition-props" aria-label="UMLのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-uml-definition" data-zoom data-zoom-title="UMLのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 676" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に、UML という一つの言語を、モデルの言語の一つ（実例）として描きます（性質：描くもの・三つの部分・目的・出どころ・借りる版・狙い・広げ方）。このサイトの「このサイトを、UML で読む」とのつながりの線があります。">
-<rect width="1440" height="676" fill="#ffffff"/>
-<rect x="650.0" y="110" width="380" height="470" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 689" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「UML」のクラスがあります。「モデルの言語」の実例として描きます。性質は、「三つの部分」（抽象構文・意味論・記法）、「目的」（分析・設計・実装の道具）、「出どころ」（Booch・OMT・OOSE）、「借りる版」（2.5.1 版）、「狙い」（道具どうしのモデルの交換）、「広げ方」（プロファイルと標準の印）です。メソッドは、「モデルを描く」（システムをモデルとして描く）です。つながりの線が、「このサイトを、UML で読む」（論の概念と、ファイルと使われ方を描く）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。">
+<rect width="1440" height="689" fill="#ffffff"/>
+<rect x="650.0" y="110" width="380" height="483" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">UML : モデルの言語</text>
 <line x1="719" y1="162" x2="961" y2="162" stroke="#0f172a" stroke-width="2"/>
 <text x="1030.0" y="100" font-size="15" text-anchor="end" fill="#2e3a6e">モデルの層：一つの物（実例）</text>
-<text x="852" y="604" font-size="15" text-anchor="start" fill="#334155">システムをモデルとして描く言語の一つ</text>
+<text x="852" y="617" font-size="15" text-anchor="start" fill="#334155">システムをモデルとして描く言語の一つ</text>
 <rect x="650.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="725.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
 <text x="725.0" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
 <polyline points="725.0,70 725.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M717.0,94.0 L725.0,110 L733.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="735.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="650.0" y1="178" x2="1030.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#uml-を一旦どう定義するか" aria-label="性質「描くもの」の章へ"><title>性質「描くもの」の章へ</title>
-<rect class="uml-link__hit" x="656.0" y="185" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="668.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">描くもの = システムのモデル</text>
-</a>
 <a class="uml-link" href="#uml-を一旦どう定義するか" aria-label="性質「三つの部分」の章へ"><title>性質「三つの部分」の章へ</title>
-<rect class="uml-link__hit" x="656.0" y="241" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="668.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">三つの部分 = 抽象構文・意味論・記法</text>
+<rect class="uml-link__hit" x="656.0" y="185" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">三つの部分 = 抽象構文・意味論・記法</text>
 </a>
 <a class="uml-link" href="#uml-を一旦どう定義するか" aria-label="性質「目的」の章へ"><title>性質「目的」の章へ</title>
-<rect class="uml-link__hit" x="656.0" y="297" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="668.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">目的 = 分析・設計・実装の道具</text>
+<rect class="uml-link__hit" x="656.0" y="241" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">目的 = 分析・設計・実装の道具</text>
 </a>
 <a class="uml-link" href="#uml-という語はどこから来たか" aria-label="性質「出どころ」の章へ"><title>性質「出どころ」の章へ</title>
-<rect class="uml-link__hit" x="656.0" y="353" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="668.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">出どころ = Booch・OMT・OOSE</text>
+<rect class="uml-link__hit" x="656.0" y="297" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">出どころ = Booch・OMT・OOSE</text>
 </a>
 <a class="uml-link" href="#uml-という語はどこから来たか" aria-label="性質「借りる版」の章へ"><title>性質「借りる版」の章へ</title>
-<rect class="uml-link__hit" x="656.0" y="409" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="668.0" y="443" font-size="19" text-anchor="start" fill="#0f172a">借りる版 = 2.5.1 版</text>
+<rect class="uml-link__hit" x="656.0" y="353" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">借りる版 = 2.5.1 版</text>
 </a>
 <a class="uml-link" href="#なぜuml-という語が切り出されたのか" aria-label="性質「狙い」の章へ"><title>性質「狙い」の章へ</title>
-<rect class="uml-link__hit" x="656.0" y="465" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="668.0" y="499" font-size="19" text-anchor="start" fill="#0f172a">狙い = 道具どうしのモデルの交換</text>
+<rect class="uml-link__hit" x="656.0" y="409" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="443" font-size="19" text-anchor="start" fill="#0f172a">狙い = 道具どうしのモデルの交換</text>
 </a>
 <a class="uml-link" href="#uml-の陰に隠れる細かな事柄" aria-label="性質「広げ方」の章へ"><title>性質「広げ方」の章へ</title>
-<rect class="uml-link__hit" x="656.0" y="521" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="668.0" y="555" font-size="19" text-anchor="start" fill="#0f172a">広げ方 = プロファイルと標準の印</text>
+<rect class="uml-link__hit" x="656.0" y="465" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="499" font-size="19" text-anchor="start" fill="#0f172a">広げ方 = プロファイルと標準の印</text>
+</a>
+<line x1="650.0" y1="524" x2="1030.0" y2="524" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#uml-を一旦どう定義するか" aria-label="メソッド「モデルを描く」の章へ"><title>メソッド「モデルを描く」の章へ</title>
+<rect class="uml-link__hit" x="656.0" y="531" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="565" font-size="19" text-anchor="start" fill="#0f172a">モデルを描く()</text>
 </a>
 <text x="20" y="26" font-size="15" text-anchor="start" fill="#334155">網の層：語と概念のつながり</text>
 <a class="uml-link" href="site-uml.html" aria-label="このサイトを、UML で読むのページへ"><title>このサイトを、UML で読むのページへ</title>

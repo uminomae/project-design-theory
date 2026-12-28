@@ -17,9 +17,9 @@
 <p class="fig-title"><b>意識のクラス図</b> <a class="info-i" href="#fig-consciousness-definition-props" aria-label="意識のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-consciousness-definition" data-zoom data-zoom-title="意識のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 608" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「意識」のクラスがあります。性質は、「指すもの」（論ごとに違う）です。下位の組「言い方」に、「感じがあること」「いま上っている中身」「推論や行為に使える状態」「目覚めの度合い」「感情」「自分であるという感じ」「主体が持つ関係」が並びます。つながりの線が、「心と身体の間の仮説」（心と身体の間で起きること）、「生存と信頼の信号」（何で世界を切り取るかの見立て）へ伸びます。区別の線が、「メタ認知」（自分の状態を見張ること）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「論ごとの「意識」を、同じものと読まない」。">
-<rect width="1440" height="608" fill="#ffffff"/>
-<rect x="650.0" y="110" width="380" height="134" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 649" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「意識」のクラスがあります。性質は、「指すもの」（論ごとに違う）です。メソッドは、「意識する」（気づいている（何を指すかは、論ごとに違う））です。下位の組「言い方」に、「感じがあること」「いま上っている中身」「推論や行為に使える状態」「目覚めの度合い」「感情」「自分であるという感じ」「主体が持つ関係」が並びます。つながりの線が、「心と身体の間の仮説」（心と身体の間で起きること）、「生存と信頼の信号」（何で世界を切り取るかの見立て）へ伸びます。区別の線が、「メタ認知」（自分の状態を見張ること）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「論ごとの「意識」を、同じものと読まない」。">
+<rect width="1440" height="649" fill="#ffffff"/>
+<rect x="650.0" y="110" width="380" height="203" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">意識</text>
 <rect x="650.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="725.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -30,6 +30,11 @@
 <a class="uml-link" href="#意識を一旦どう定義するか" aria-label="性質「指すもの」の章へ"><title>性質「指すもの」の章へ</title>
 <rect class="uml-link__hit" x="656.0" y="185" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="668.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">指すもの = 論ごとに違う</text>
+</a>
+<line x1="650.0" y1="244" x2="1030.0" y2="244" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#意識を一旦どう定義するか" aria-label="メソッド「意識する」の章へ"><title>メソッド「意識する」の章へ</title>
+<rect class="uml-link__hit" x="656.0" y="251" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="285" font-size="19" text-anchor="start" fill="#0f172a">意識する()</text>
 </a>
 <a class="uml-link" href="consciousness-hypothesis.html" aria-label="心と身体の間の仮説のページへ"><title>心と身体の間の仮説のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -51,7 +56,7 @@
 <path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="256" y="227.0" font-size="14" text-anchor="start" fill="#334155">«区別» 自分の状態を見張ること</text>
-<polyline points="650.0,230 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="650.0,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
@@ -63,49 +68,49 @@
 <text class="uml-link__name" x="1295" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1030.0,134 1130,134 1130,128 1154.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,128 L1154.0,136.0 L1154.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,308 840.0,260.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,244 L848.0,260.0 L832.0,260.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="300" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="12" y1="308" x2="1275.0" y2="308" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="308" x2="405.0" y2="342" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,349 840.0,329.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,313 L848.0,329.0 L832.0,329.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="341" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="349" x2="1275.0" y2="349" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="349" x2="405.0" y2="383" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#意識はこれまでどう言われてきたか" aria-label="「感じがあること」の章へ"><title>「感じがあること」の章へ</title>
-<rect x="275.0" y="342" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="405.0" y="377" font-size="17" text-anchor="middle" fill="#0f172a">感じがあること</text>
+<rect x="275.0" y="383" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="418" font-size="17" text-anchor="middle" fill="#0f172a">感じがあること</text>
 </a>
-<line x1="695.0" y1="308" x2="695.0" y2="342" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="349" x2="695.0" y2="383" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#意識はこれまでどう言われてきたか" aria-label="「いま上っている中身」の章へ"><title>「いま上っている中身」の章へ</title>
-<rect x="565.0" y="342" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="377" font-size="17" text-anchor="middle" fill="#0f172a">いま上っている中身</text>
+<rect x="565.0" y="383" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="418" font-size="17" text-anchor="middle" fill="#0f172a">いま上っている中身</text>
 </a>
-<line x1="985.0" y1="308" x2="985.0" y2="342" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="349" x2="985.0" y2="383" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#意識はこれまでどう言われてきたか" aria-label="「推論や行為に使える状態」の章へ"><title>「推論や行為に使える状態」の章へ</title>
-<rect x="855.0" y="342" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="377" font-size="17" text-anchor="middle" fill="#0f172a">推論や行為に使える状態</text>
+<rect x="855.0" y="383" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="418" font-size="17" text-anchor="middle" fill="#0f172a">推論や行為に使える状態</text>
 </a>
-<line x1="1275.0" y1="308" x2="1275.0" y2="342" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="349" x2="1275.0" y2="383" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#意識はこれまでどう言われてきたか" aria-label="「目覚めの度合い」の章へ"><title>「目覚めの度合い」の章へ</title>
-<rect x="1145.0" y="342" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1275.0" y="377" font-size="17" text-anchor="middle" fill="#0f172a">目覚めの度合い</text>
+<rect x="1145.0" y="383" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="418" font-size="17" text-anchor="middle" fill="#0f172a">目覚めの度合い</text>
 </a>
-<line x1="12" y1="408" x2="1130.0" y2="408" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="308" x2="12" y2="408" stroke="#6d28d9" stroke-width="2"/>
-<line x1="550.0" y1="408" x2="550.0" y2="442" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="449" x2="1130.0" y2="449" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="349" x2="12" y2="449" stroke="#6d28d9" stroke-width="2"/>
+<line x1="550.0" y1="449" x2="550.0" y2="483" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#意識はこれまでどう言われてきたか" aria-label="「感情」の章へ"><title>「感情」の章へ</title>
-<rect x="420.0" y="442" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="550.0" y="477" font-size="17" text-anchor="middle" fill="#0f172a">感情</text>
+<rect x="420.0" y="483" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="550.0" y="518" font-size="17" text-anchor="middle" fill="#0f172a">感情</text>
 </a>
-<line x1="840.0" y1="408" x2="840.0" y2="442" stroke="#6d28d9" stroke-width="2"/>
+<line x1="840.0" y1="449" x2="840.0" y2="483" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#意識はこれまでどう言われてきたか" aria-label="「自分であるという感じ」の章へ"><title>「自分であるという感じ」の章へ</title>
-<rect x="710.0" y="442" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="840.0" y="477" font-size="17" text-anchor="middle" fill="#0f172a">自分であるという感じ</text>
+<rect x="710.0" y="483" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="840.0" y="518" font-size="17" text-anchor="middle" fill="#0f172a">自分であるという感じ</text>
 </a>
-<line x1="1130.0" y1="408" x2="1130.0" y2="442" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1130.0" y1="449" x2="1130.0" y2="483" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#意識はこれまでどう言われてきたか" aria-label="「主体が持つ関係」の章へ"><title>「主体が持つ関係」の章へ</title>
-<rect x="1000.0" y="442" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1130.0" y="477" font-size="17" text-anchor="middle" fill="#0f172a">主体が持つ関係</text>
+<rect x="1000.0" y="483" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1130.0" y="518" font-size="17" text-anchor="middle" fill="#0f172a">主体が持つ関係</text>
 </a>
-<path class="uml-link__edge" d="M20 532H1408L1420 544V588H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 532V544H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="566" font-size="17" text-anchor="start" fill="#0f172a">{論ごとの「意識」を、同じものと読まない}</text>
-<polyline points="1030.0,224 1432,224 1432,560.0 1420,560.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 573H1408L1420 585V629H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 573V585H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="607" font-size="17" text-anchor="start" fill="#0f172a">{論ごとの「意識」を、同じものと読まない}</text>
+<polyline points="1030.0,293 1432,293 1432,601.0 1420,601.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>意識を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

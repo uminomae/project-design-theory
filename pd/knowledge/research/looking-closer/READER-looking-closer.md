@@ -17,7 +17,7 @@
 光の顕微鏡で細かく見るには波長の短い光を当てる必要があり、波長が短いほど相手は強く弾かれて変わります。電子には、どれだけ細かく調べても内部の構造が見つかっていません。電子を換算コンプトン波長ほどの範囲に閉じ込めようとすると、一個の粒子だけの記述では足りなくなり、外から十分なエネルギーが加われば電子と陽電子の対も生まれえます。電荷も近づくほど大きく見えます。古典と量子の境目は大きさだけでは決まらず、まわりとの関わり合いで、量子のふるまいが少しずつ薄れていくところに現れます。
 </div>
 <!--UML:class 細かく見ていくこと-->
-<!--UML:attr 見ることの働き | 細かく見るほど、当てる光で相手を強く変える-->
+<!--UML:op 細かく見る | 細かく見るほど、当てる光で相手を強く変える-->
 <!--UML:attr 底 | 電子に内部の構造が見つかっていない-->
 <!--UML:attr 古典と量子の境目 | まわりとの関わりで現れる-->
 
@@ -109,6 +109,14 @@ Sean Oh, *Quantum Mechanics and Atomic Physics*, Lecture 17「Hydrogen Atom Prob
 Zurek, W. H. (2002) "Decoherence and the Transition from Quantum to Classical—Revisited", *Los Alamos Science* 27, 2–25（1991 年の *Physics Today* の記事を改めたもの。[arXiv の写し](https://arxiv.org/abs/quant-ph/0306072)。本文照合済）：「In the absence of a crisp criterion to distinguish between quantum and classical, an identification of the classical with the macroscopic has often been tentatively accepted.」と、一トンにもなる低温のウェーバー棒を量子の調和振動子として扱う例（p.4）、「Macroscopic systems are never isolated from their environments」とツェー（1970）・ズレック（1981・1982）（p.5）、デコヒーレンスによる有効な境目（p.6）、粒子を場につないだモデルで、緩和の率 γ が平均の運動量の減少とエネルギーの損失を表し、τ<sub>R</sub> = γ<sup>−1</sup> とすること（pp.12–13）、T = 300 K・m = 1 g・Δx = 1 cm で τ<sub>D</sub>/τ<sub>R</sub> ∼ 10<sup>−40</sup>、τ<sub>D</sub> ∼ 10<sup>−23</sup> 秒、電子ではずっと長くなりうること（pp.13–14）。
 
 </details>
+
+## やり方
+
+<!--OPEN-->
+
+- **細かく見る**：細かく見るほど、当てる光で相手を強く変える。
+
+どの順で何をするかは、🚧 工事中です。
 
 ## このサイトで、この話を使っているところ
 

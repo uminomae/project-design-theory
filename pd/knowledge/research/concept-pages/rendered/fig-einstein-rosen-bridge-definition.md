@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：外部ライブラリ（ext-lib）
 - クラス：「アインシュタイン＝ローゼン橋」
-- 性質（属性）：「何か」「通れるか」「1935 年の名」「ER＝EPR」
+- 性質（属性）：「定義」「通れるか」「1935 年の名」「ER＝EPR」
 - つながり（関連）：「Love駆動開発」
 - 制約：「星がつぶれてできるブラックホールにも現れると読まない」「両側を相互作用でつないで通れる例を、因果を破れると読まない」「ER＝EPR を確かめられた物理と読まない」「ER＝EPR の「つながり」を、信号を送れる通路と読まない」「物理の外の話に重ねるたとえを、物理の主張と読まない」
 - 読み取り元：ページに置いた class の印
@@ -14,7 +14,7 @@
 <p class="fig-title"><b>アインシュタイン＝ローゼン橋のクラス図</b> <a class="info-i" href="#fig-einstein-rosen-bridge-definition-props" aria-label="アインシュタイン＝ローゼン橋のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-einstein-rosen-bridge-definition" data-zoom data-zoom-title="アインシュタイン＝ローゼン橋のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 696" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="アインシュタイン＝ローゼン橋のクラス。性質は、何か（ブラックホールの解を延ばすと現れる、二つの外側をしばらくつなぐ喉・«教科書の事実»）、通れるか（喉はすぐに閉じ、人も光の信号も渡れない・«教科書の事実»）、1935 年の名、ER＝EPR（予想）。Love駆動開発へ関連の線。制約は、星がつぶれてできるブラックホールにも現れると読まない・ER＝EPR を確かめられた物理と読まない・ER＝EPR の「つながり」を信号を送れる通路と読まない、など五つ。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 696" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「アインシュタイン＝ローゼン橋」のクラスがあります。性質は、「定義」（二つの外側をしばらくつなぐ喉）、「通れるか」（すぐ閉じ、光も渡れない）、「1935 年の名」（二枚のシートをつなぐ「橋」）、「ER＝EPR」（もつれは橋でつながるという予想）です。つながりの線が、「Love駆動開発」（pjdhiro が、他者との接続のようなものをワームホールにたとえた所に添える）へ伸びます。読み違えを止める五つの制約の注があります：「星がつぶれてできるブラックホールにも現れると読まない」「両側を相互作用でつないで通れる例を、因果を破れると読まない」「ER＝EPR を確かめられた物理と読まない」「ER＝EPR の「つながり」を、信号を送れる通路と読まない」「物理の外の話に重ねるたとえを、物理の主張と読まない」。">
 <rect width="1440" height="696" fill="#ffffff"/>
 <rect x="576.8" y="110" width="526.4000000000001" height="302" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">アインシュタイン＝ローゼン橋</text>
@@ -24,7 +24,7 @@
 <polyline points="651.8,70 651.8,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M643.8,94.0 L651.8,110 L659.8,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="661.8" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="576.8" y1="178" x2="1103.2" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="594.8" y="219" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 何か = 二つの外側をしばらくつなぐ喉</text>
+<text x="594.8" y="219" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 定義 = 二つの外側をしばらくつなぐ喉</text>
 <text x="594.8" y="275" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 通れるか = すぐ閉じ、光も渡れない</text>
 <a class="uml-link" href="#アインシュタインとローゼンは粒子を橋で描こうとした" aria-label="性質「1935 年の名」の章へ"><title>性質「1935 年の名」の章へ</title>
 <rect class="uml-link__hit" x="582.8" y="297" width="514.4000000000001" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>

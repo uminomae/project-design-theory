@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
 - クラス：「Love と呼びたいもの」
-- 性質（属性）：「指すもの」「言葉の当て方」「入りうるもの」「中心・場・渦」「つながり」「物差し」「たとえ」「働き」
+- 性質（属性）：「定義」「言葉の当て方」「入りうるもの」「中心・場・渦」「つながり」「物差し」「たとえ」「働き」
 - つながり（関連）：「Love駆動開発」
 - 区別するもの：「Love」
 - 制約：「Love と呼びたいものを、恋や好意の感情に限ると読まない」「良いと感じられるものだけが入ると読まない」「外から指さして、取り出して眺められるものと読まない」「どのたとえも一面で、どれか一つに決めない」
@@ -16,7 +16,7 @@
 <p class="fig-title"><b>Love と呼びたいもののクラス図</b> <a class="info-i" href="#fig-ldd-love-definition-props" aria-label="Love と呼びたいもののクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-ldd-love-definition" data-zoom data-zoom-title="Love と呼びたいもののクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1056" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「Love と呼びたいもの」をクラスとして描き、指すもの・言葉の当て方・入りうるもの・中心と場と渦・つながり・物差し・たとえ・働きの八つの属性と、Love との区別、Love駆動開発への線、四つの制約を添えた図。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1056" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「Love と呼びたいもの」のクラスがあります。性質は、「定義」（恋や好意のような感情も含めて、それらを動かしているもの）、「言葉の当て方」（同じ一つの言葉が、いろいろな面に当てられているのかもしれない）、「入りうるもの」（権力欲や支配欲のようなものも、一面かもしれない）、「中心・場・渦」（動かない中心・人がその中にいる場とその歪み・対立するものが出会って渦を生む姿）、「つながり」（確かめずにつながっている安定）、「物差し」（安定からのずれが、違和感や欠けとして感じられるのかもしれない）、「たとえ」（重力・海と波と渦・粒でできた場・臍の緒・ワームホール）、「働き」（自分とのギャップが欠けとして感じられ、人はその欠けに動かされるのかもしれない）です。つながりの線が、「Love駆動開発」（その駆動源）へ伸びます。区別の線が、「Love」（書かれてきた Love の広さを、出発点にする）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（工事中）は、注釈に状態を書いています。読み違えを止める四つの制約の注があります：「Love と呼びたいものを、恋や好意の感情に限ると読まない」「良いと感じられるものだけが入ると読まない」「外から指さして、取り出して眺められるものと読まない」「どのたとえも一面で、どれか一つに決めない」。">
 <rect width="1440" height="1056" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="694" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">Love と呼びたいもの</text>
@@ -26,9 +26,9 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#love-と呼びたいものを一旦どう定義するか" aria-label="性質「指すもの」の章へ"><title>性質「指すもの」の章へ</title>
+<a class="uml-link" href="#love-と呼びたいものを一旦どう定義するか" aria-label="性質「定義」の章へ"><title>性質「定義」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 指すもの = 恋や好意のような感情も含めて、</text>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 定義 = 恋や好意のような感情も含めて、</text>
 <text class="uml-link__name" x="558.0" y="243" font-size="19" text-anchor="start" fill="#0f172a">それらを動かしているもの</text>
 </a>
 <a class="uml-link" href="#なぜlove-と呼びたいものという言い方が切り出されたのか" aria-label="性質「言葉の当て方」の章へ"><title>性質「言葉の当て方」の章へ</title>

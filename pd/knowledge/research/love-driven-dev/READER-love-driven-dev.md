@@ -896,6 +896,13 @@ Love駆動開発は、手順の形をとりません。pjdhiro は、Love駆動�
 
 <!--MOVED-ANCHORS:ldd-practice.html-->
 
+## やり方
+
+<!--OPEN-->
+
+- **分析する**：プロジェクトで起きている現象と、人の心のいまを見る（創造の現状分析フレームワーク・心の現状分析手法）。やり方は、[創造の現状分析フレームワーク](creation-framework.html#やり方)・[心の現状分析手法](psyche-asis.html) にあります。
+- **対処する**：湧いた感情を受け止め（感情処理）、どうするかを決める（意思決定）。やり方は、[感情処理](emotional-processing.html#やり方)・[意思決定](decision-making.html#やり方) にあります。
+
 <!--PART:巻末-->
 
 ## AI がこのページを使うとき

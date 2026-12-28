@@ -132,7 +132,15 @@
       "example": ["design"]
     },
     {
-      "id": "stage-reception", "order": 18, "section": "body", "ja": "段階によって、どう受け取られうるか", "required": "must",
+      "id": "how-to", "order": 18, "section": "body", "ja": "やり方（なってしまうことは Falling）", "required": "when",
+      "when": "クラスにメソッドの印（op）があるとき",
+      "purpose": "クラスのすること（メソッド）の名を全部並べ、やり方か、やり方のページへの行き先を置く。まだ無ければ工事中。なってしまうことは題を Falling にし、やり方が無いことを示す",
+      "rule": ["DESIGN-page-kinds.md §8.5 メソッドの決め方 7（2026-12-28）"],
+      "detect": {"heading": ["^やり方$", "^Falling$"]},
+      "example": ["kousou", "conflict"]
+    },
+    {
+      "id": "stage-reception", "order": 19, "section": "body", "ja": "段階によって、どう受け取られうるか", "required": "must",
       "purpose": "発達段階ごとの受け取られ方。原典の段階の記述と推測を一対にした表（mind-state-words.json の一語）",
       "rule": ["stance.md 1-3（2026-12-07・#247）"],
       "detect": {"marker": ["<!--(WORD|STAGE)-TABLE:"], "heading": ["段階によって", "段階ごと"]},
@@ -140,21 +148,21 @@
       "example": ["design", "kousou"]
     },
     {
-      "id": "misreadings", "order": 19, "section": "body", "ja": "受け取り方のずれ・では、どうすればよいのか", "required": "when",
+      "id": "misreadings", "order": 20, "section": "body", "ja": "受け取り方のずれ・では、どうすればよいのか", "required": "when",
       "when": "誤解が要点の一行に収まらないとき",
       "purpose": "誤解を、なぜそう受け取られるかと一緒に一つずつ見て、そのあとの扱い方を書く",
       "detect": {"heading": ["誤解", "取り違え", "受け取り方", "どうすれば"], "summary": ["誤解"]},
       "example": ["psychological-safety", "intrinsic-motivation"]
     },
     {
-      "id": "fact-vs-metaphor", "order": 20, "section": "body", "ja": "どこまでが事実で、どこからがたとえか", "required": "when",
+      "id": "fact-vs-metaphor", "order": 21, "section": "body", "ja": "どこまでが事実で、どこからがたとえか", "required": "when",
       "when": "たとえの語（重力の井戸・負債 など）のとき",
       "purpose": "たとえや仮説の効く範囲を区切る",
       "detect": {"heading": ["事実", "たとえか", "境目"]},
       "example": ["gravity-well"]
     },
     {
-      "id": "figure-slot", "order": 21, "section": "figure", "ja": "図を入れる所と、頼む文", "required": "must",
+      "id": "figure-slot", "order": 22, "section": "figure", "ja": "図を入れる所と、頼む文", "required": "must",
       "purpose": "定義の図のほかに、図で見せたい一点がある章に図の印を置き、図を作る頼む文を concept-figures.json に置く。ほかの LLM が図だけを作り、作り直せるようにする。図そのものは後でもよい（定義の図は印から描くので、頼む文は要らない）",
       "rule": ["stance.md 1-3（2026-12-06）"],
       "detect": {"marker": ["<!--FIGURE:"]},
@@ -162,7 +170,7 @@
       "example": []
     },
     {
-      "id": "figure-reading", "order": 22, "section": "figure", "ja": "図の読み方の畳み", "required": "when",
+      "id": "figure-reading", "order": 23, "section": "figure", "ja": "図の読み方の畳み", "required": "when",
       "when": "図があるとき。ただし UML の印から描く図は除く（読み方は「このサイトを、UML で読む」のページが一か所で持つ）",
       "purpose": "図の読み方・訳・決めたところを、閉じた畳みで添える",
       "rule": ["writing.md §5-17"],
@@ -170,42 +178,42 @@
       "example": ["emotional-processing", "gravity-well"]
     },
     {
-      "id": "open-questions", "order": 23, "section": "end", "ja": "保持論点", "required": "must",
+      "id": "open-questions", "order": 24, "section": "end", "ja": "保持論点", "required": "must",
       "purpose": "分からないことを、問いの形で残す",
       "rule": ["stance.md 2-2（不快と混乱は保持論点として残す）", "stance.md 2-3（問いのまま置くものだけを残す）"],
       "detect": {"heading": ["保持論点", "まだ分からないこと"]},
       "example": ["design"]
     },
     {
-      "id": "used-where", "order": 24, "section": "end", "ja": "このサイトの、どこで使っているか", "required": "when",
+      "id": "used-where", "order": 25, "section": "end", "ja": "このサイトの、どこで使っているか", "required": "when",
       "when": "ほかのページから部品として呼ばれる語",
       "purpose": "語がサイトのどのページに出てくるか。呼ぶ側との往復を見せる",
       "detect": {"heading": ["出てくる場所", "どこで使", "関連", "つながるか"]},
       "example": ["gravity-well", "negative-capability"]
     },
     {
-      "id": "reading-order", "order": 25, "section": "end", "ja": "原典と、読む順", "required": "when",
+      "id": "reading-order", "order": 26, "section": "end", "ja": "原典と、読む順", "required": "when",
       "when": "原典が三つ以上あるとき",
       "purpose": "読者が原典へ進む道",
       "detect": {"heading": ["読む順"]},
       "example": ["metacognition", "thinking"]
     },
     {
-      "id": "how-made", "order": 26, "section": "end", "ja": "このページの作り方・出典の確かめ方", "required": "must",
+      "id": "how-made", "order": 27, "section": "end", "ja": "このページの作り方・出典の確かめ方", "required": "must",
       "purpose": "どう集め、どう照らしたかを短く書く。推測と原典の区別を読者が確かめられるようにする",
       "rule": ["stance.md 2-6（方法の説明はコンテンツとして残す）", "corrections.md 型 F（方法の説明は巻末に、淡々と）"],
       "detect": {"heading": ["作り方", "集め方", "確かめ方"], "summary": ["作り方", "集め方", "確かめ方"]},
       "example": ["soft-skills", "self-realization"]
     },
     {
-      "id": "sources", "order": 27, "section": "end", "ja": "出典", "required": "must",
+      "id": "sources", "order": 28, "section": "end", "ja": "出典", "required": "must",
       "purpose": "章ごとに原典を示す。原典へのリンクは義務（sources.md §10）",
       "rule": ["stance.md 2-6（載せた出典は読む人が確かめられるように）"],
       "detect": {"summary": ["^出典", "^詳しく"], "marker": ["<!--REF:"], "line": ["^出典："]},
       "example": ["design"]
     },
     {
-      "id": "aside", "order": 28, "section": "end", "ja": "寄り道・調査中の論", "required": "when",
+      "id": "aside", "order": 29, "section": "end", "ja": "寄り道・調査中の論", "required": "when",
       "when": "本筋から外れるが面白い話があるとき。まだ照らしていない論を名前だけ出すとき",
       "purpose": "本筋から外れる話と、照らす前の論を、本筋の外に置く",
       "detect": {"summary": ["寄り道"], "heading": ["寄り道", "調査中"]},

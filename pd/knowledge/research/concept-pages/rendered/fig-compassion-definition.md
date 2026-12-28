@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「慈悲」
-- 性質（属性）：「慈の面」「悲の面」「このサイトでの置き所」「このサイトで向かう先」「このサイトで渡すもの」
+- 性質（属性）：「このサイトでの置き所」「このサイトで向かう先」「このサイトで渡すもの」
 - この概念を部分に持つもの（集約の全体）：「感情処理」（出力の段）
 - つながり（関連）：「自他境界」
 - 区別するもの：「悲しみ」「共感」「憐れみ（pity）」
@@ -17,9 +17,9 @@
 <p class="fig-title"><b>慈悲のクラス図</b> <a class="info-i" href="#fig-compassion-definition-props" aria-label="慈悲のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-compassion-definition" data-zoom data-zoom-title="慈悲のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 748" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「慈悲」のクラスがあります。性質は、「慈の面」（楽を与える）、「悲の面」（苦を抜く）、「このサイトでの置き所」（感情処理の出力）、「このサイトで向かう先」（相手にも自分にも）、「このサイトで渡すもの」（苦しみに心を動かされ、案じる気持ち）です。下位の組「言い方」に、「『清浄道論』の悲」「『大智度論』の大慈大悲」「『歎異抄』の慈悲」「心理学の compassion」「自分への思いやり」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「自他境界」（心理学の論では、自分と相手の区別が欠かせない）へ伸びます。区別の線が、「悲しみ」（悲の近い敵。似ているが、悲の失敗とされる）、「共感」（共に感じること。相手のために感じる compassion と分けられる（ジンガーとクリメッキ））、「憐れみ（pity）」（相手を下に見る・切り離して見る）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 748" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「慈悲」のクラスがあります。性質は、「このサイトでの置き所」（感情処理の出力）、「このサイトで向かう先」（相手にも自分にも）、「このサイトで渡すもの」（苦しみに心を動かされ、案じる気持ち）です。メソッドは、「楽を与える」（慈の面として、楽を与える）、「苦を抜く」（悲の面として、苦を抜く）です。下位の組「言い方」に、「『清浄道論』の悲」「『大智度論』の大慈大悲」「『歎異抄』の慈悲」「心理学の compassion」「自分への思いやり」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「自他境界」（心理学の論では、自分と相手の区別が欠かせない）へ伸びます。区別の線が、「悲しみ」（悲の近い敵。似ているが、悲の失敗とされる）、「共感」（共に感じること。相手のために感じる compassion と分けられる（ジンガーとクリメッキ））、「憐れみ（pity）」（相手を下に見る・切り離して見る）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。">
 <rect width="1440" height="748" fill="#ffffff"/>
-<rect x="546.4" y="110" width="587.2" height="358" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect x="546.4" y="110" width="587.2" height="371" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">慈悲</text>
 <rect x="546.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="621.4" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -27,25 +27,26 @@
 <polyline points="621.4,70 621.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M613.4,94.0 L621.4,110 L629.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="631.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="546.4" y1="178" x2="1133.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#慈悲を一旦どう定義するか" aria-label="性質「慈の面」の章へ"><title>性質「慈の面」の章へ</title>
-<rect class="uml-link__hit" x="552.4" y="185" width="575.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="564.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">慈の面 = 楽を与える</text>
-</a>
-<a class="uml-link" href="#慈悲を一旦どう定義するか" aria-label="性質「悲の面」の章へ"><title>性質「悲の面」の章へ</title>
-<rect class="uml-link__hit" x="552.4" y="241" width="575.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="564.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">悲の面 = 苦を抜く</text>
-</a>
 <a class="uml-link" href="#慈悲を一旦どう定義するか" aria-label="性質「このサイトでの置き所」の章へ"><title>性質「このサイトでの置き所」の章へ</title>
-<rect class="uml-link__hit" x="552.4" y="297" width="575.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="564.4" y="331" font-size="19" text-anchor="start" fill="#0f172a">このサイトでの置き所 = 感情処理の出力</text>
+<rect class="uml-link__hit" x="552.4" y="185" width="575.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="564.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">このサイトでの置き所 = 感情処理の出力</text>
 </a>
 <a class="uml-link" href="#慈悲を一旦どう定義するか" aria-label="性質「このサイトで向かう先」の章へ"><title>性質「このサイトで向かう先」の章へ</title>
-<rect class="uml-link__hit" x="552.4" y="353" width="575.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="564.4" y="387" font-size="19" text-anchor="start" fill="#0f172a">このサイトで向かう先 = 相手にも自分にも</text>
+<rect class="uml-link__hit" x="552.4" y="241" width="575.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="564.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">このサイトで向かう先 = 相手にも自分にも</text>
 </a>
 <a class="uml-link" href="#慈悲を一旦どう定義するか" aria-label="性質「このサイトで渡すもの」の章へ"><title>性質「このサイトで渡すもの」の章へ</title>
-<rect class="uml-link__hit" x="552.4" y="409" width="575.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="564.4" y="443" font-size="19" text-anchor="start" fill="#0f172a">このサイトで渡すもの = 苦しみに心を動かされ、案じる気持ち</text>
+<rect class="uml-link__hit" x="552.4" y="297" width="575.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="564.4" y="331" font-size="19" text-anchor="start" fill="#0f172a">このサイトで渡すもの = 苦しみに心を動かされ、案じる気持ち</text>
+</a>
+<line x1="546.4" y1="356" x2="1133.6" y2="356" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#慈悲を一旦どう定義するか" aria-label="メソッド「楽を与える」の章へ"><title>メソッド「楽を与える」の章へ</title>
+<rect class="uml-link__hit" x="552.4" y="363" width="575.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="564.4" y="397" font-size="19" text-anchor="start" fill="#0f172a">楽を与える()</text>
+</a>
+<a class="uml-link" href="#慈悲を一旦どう定義するか" aria-label="メソッド「苦を抜く」の章へ"><title>メソッド「苦を抜く」の章へ</title>
+<rect class="uml-link__hit" x="552.4" y="419" width="575.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="564.4" y="453" font-size="19" text-anchor="start" fill="#0f172a">苦を抜く()</text>
 </a>
 <a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
 <rect x="20" y="98.0" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -79,7 +80,7 @@
 <rect x="20" y="434.0" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="467.0" font-size="20" text-anchor="middle" fill="#0f172a">憐れみ（pity）</text>
 <text x="256" y="453.0" font-size="11" text-anchor="start" fill="#334155">«区別» 相手を下に見る・切り離して見る</text>
-<polyline points="546.4,454 476,460.0 230,460.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,452.0 L230,460.0 L246.0,468.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="546.4,460.0 476,460.0 230,460.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,452.0 L230,460.0 L246.0,468.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1188.6 40H1408.0L1420.0 52V84H1188.6Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1303.6" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
@@ -90,7 +91,7 @@
 <text class="uml-link__name" x="1303.6" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
 </a>
 <polyline points="1133.6,154 1162.6,154 1162.6,122 1188.6,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<polyline points="840,534.0 840.0,484.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,468 L848.0,484.0 L832.0,484.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,534.0 840.0,497.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,481 L848.0,497.0 L832.0,497.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="526.0" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="534.0" x2="1275.0" y2="534.0" stroke="#6d28d9" stroke-width="2"/>
 <line x1="405.0" y1="534.0" x2="405.0" y2="568.0" stroke="#6d28d9" stroke-width="2"/>

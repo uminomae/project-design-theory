@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「自他境界」
-- 性質（属性）：「中身」「分けられない状態」「育ち」「分ける動き」「相手の安心」
+- 性質（属性）：「定義」「分けられない状態」「育ち」「相手の安心」
 - この概念を部分に持つもの（集約の全体）：「感情処理」（心理的境界の段）
 - つながり（関連）：「情動伝染」「共感」
 - 区別するもの：「メタ認知」「personal boundaries」
@@ -17,9 +17,9 @@
 <p class="fig-title"><b>自他境界のクラス図</b> <a class="info-i" href="#fig-self-other-boundary-definition-props" aria-label="自他境界のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-self-other-boundary-definition" data-zoom data-zoom-title="自他境界のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 798" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に自他境界の箱（中身・分けられない状態・育ち・分ける動き・相手の安心）があり、下に言い方の下位（自他の区別・自己の分化・心理的境界を強める）と、境界と相手の安心の四つの組み合わせ、横に感情メタ認知・personal boundaries との区別、情動伝染・共感への関連、感情処理の部分（心理的境界の段）であること、三つの制約の注が付きます。">
-<rect width="1440" height="798" fill="#ffffff"/>
-<rect x="565.4" y="110" width="549.2" height="358" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 837" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「自他境界」のクラスがあります。性質は、「定義」（自分と人の感情を区別する）、「分けられない状態」（自他未分離）、「育ち」（子どものあいだに育つ）、「相手の安心」（安心溶解・侵入溶解・分離不安・自立的安心）です。メソッドは、「内と外を分ける」（境界の内と外を分ける）、「分け合う」（分けたうえで、互いに分かち合う）です。下位の組「言い方」に、「自他の区別」「自己の分化」「心理的境界（pjdhiro）」が並びます。つながりの線が、「情動伝染」（重なると共感や価値判断が起きる）、「共感」（自他の区別が条件の一つ）へ伸びます。区別の線が、「メタ認知」（感情に向けたメタ認知の段。自分の心の中を見分ける）、「personal boundaries」（人と引く線を広く指す）へ伸びます。読み違えを止める三つの制約の注があります：「心理学で一つに決まった用語と読まない」「分けることを、離れることと読まない」「図の相手の安心を、愛着の型と読まない」。">
+<rect width="1440" height="837" fill="#ffffff"/>
+<rect x="565.4" y="110" width="549.2" height="427" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">自他境界</text>
 <rect x="565.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="640.4" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -27,19 +27,24 @@
 <polyline points="640.4,70 640.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M632.4,94.0 L640.4,110 L648.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="650.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="565.4" y1="178" x2="1114.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="583.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">中身 = 自分と人の感情を区別する</text>
+<text x="583.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">定義 = 自分と人の感情を区別する</text>
 <text x="583.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">分けられない状態 = 自他未分離</text>
 <a class="uml-link" href="#自他の区別は育つものとして書かれている" aria-label="性質「育ち」の章へ"><title>性質「育ち」の章へ</title>
 <rect class="uml-link__hit" x="571.4" y="297" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="583.4" y="331" font-size="19" text-anchor="start" fill="#0f172a">育ち = 子どものあいだに育つ</text>
 </a>
-<a class="uml-link" href="#分けて分け合う" aria-label="性質「分ける動き」の章へ"><title>性質「分ける動き」の章へ</title>
-<rect class="uml-link__hit" x="571.4" y="353" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="583.4" y="387" font-size="19" text-anchor="start" fill="#0f172a">分ける動き = 内と外を分け、分け合う</text>
-</a>
 <a class="uml-link" href="#境界の融け具合と相手の安心" aria-label="性質「相手の安心」の章へ"><title>性質「相手の安心」の章へ</title>
-<rect class="uml-link__hit" x="571.4" y="409" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="583.4" y="443" font-size="19" text-anchor="start" fill="#0f172a">相手の安心 = 安心溶解・侵入溶解・分離不安・自立的安心</text>
+<rect class="uml-link__hit" x="571.4" y="353" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="583.4" y="387" font-size="19" text-anchor="start" fill="#0f172a">相手の安心 = 安心溶解・侵入溶解・分離不安・自立的安心</text>
+</a>
+<line x1="565.4" y1="412" x2="1114.6" y2="412" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#分けて分け合う" aria-label="メソッド「内と外を分ける」の章へ"><title>メソッド「内と外を分ける」の章へ</title>
+<rect class="uml-link__hit" x="571.4" y="419" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="583.4" y="453" font-size="19" text-anchor="start" fill="#0f172a">内と外を分ける()</text>
+</a>
+<a class="uml-link" href="#分けて分け合う" aria-label="メソッド「分け合う」の章へ"><title>メソッド「分け合う」の章へ</title>
+<rect class="uml-link__hit" x="571.4" y="475" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="583.4" y="509" font-size="19" text-anchor="start" fill="#0f172a">分け合う()</text>
 </a>
 <a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
 <rect x="20" y="98.0" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -73,30 +78,30 @@
 <rect x="20" y="434.0" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="467.0" font-size="17" text-anchor="middle" fill="#0f172a">personal boundaries</text>
 <text x="256" y="453.0" font-size="15" text-anchor="start" fill="#334155">«区別» 人と引く線を広く指す</text>
-<polyline points="565.4,454 476,460.0 230,460.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,452.0 L230,460.0 L246.0,468.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<polyline points="840,534.0 840.0,484.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,468 L848.0,484.0 L832.0,484.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="526.0" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="570.0" y1="534.0" x2="1110.0" y2="534.0" stroke="#6d28d9" stroke-width="2"/>
-<line x1="570.0" y1="534.0" x2="570.0" y2="568.0" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="565.4,460.0 476,460.0 230,460.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,452.0 L230,460.0 L246.0,468.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="840,573 840.0,553.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,537 L848.0,553.0 L832.0,553.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="565" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="570.0" y1="573" x2="1110.0" y2="573" stroke="#6d28d9" stroke-width="2"/>
+<line x1="570.0" y1="573" x2="570.0" y2="607" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#自他の区別は育つものとして書かれている" aria-label="「自他の区別」の章へ"><title>「自他の区別」の章へ</title>
-<rect x="450.0" y="568.0" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="570.0" y="603.0" font-size="17" text-anchor="middle" fill="#0f172a">自他の区別</text>
+<rect x="450.0" y="607" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="570.0" y="642" font-size="17" text-anchor="middle" fill="#0f172a">自他の区別</text>
 </a>
-<line x1="840.0" y1="534.0" x2="840.0" y2="568.0" stroke="#6d28d9" stroke-width="2"/>
+<line x1="840.0" y1="573" x2="840.0" y2="607" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#分けて分け合う" aria-label="「自己の分化」の章へ"><title>「自己の分化」の章へ</title>
-<rect x="720.0" y="568.0" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="840.0" y="603.0" font-size="17" text-anchor="middle" fill="#0f172a">自己の分化</text>
+<rect x="720.0" y="607" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="840.0" y="642" font-size="17" text-anchor="middle" fill="#0f172a">自己の分化</text>
 </a>
-<line x1="1110.0" y1="534.0" x2="1110.0" y2="568.0" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1110.0" y1="573" x2="1110.0" y2="607" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#分けて分け合う" aria-label="「心理的境界（pjdhiro）」の章へ"><title>「心理的境界（pjdhiro）」の章へ</title>
-<rect x="990.0" y="568.0" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1110.0" y="603.0" font-size="17" text-anchor="middle" fill="#0f172a">心理的境界（pjdhiro）</text>
+<rect x="990.0" y="607" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1110.0" y="642" font-size="17" text-anchor="middle" fill="#0f172a">心理的境界（pjdhiro）</text>
 </a>
-<path class="uml-link__edge" d="M20 658.0H1408L1420 670.0V778.0H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 658.0V670.0H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="692.0" font-size="17" text-anchor="start" fill="#0f172a">{心理学で一つに決まった用語と読まない}</text>
-<text x="36" y="724.0" font-size="17" text-anchor="start" fill="#0f172a">{分けることを、離れることと読まない}</text>
-<text x="36" y="756.0" font-size="17" text-anchor="start" fill="#0f172a">{図の相手の安心を、愛着の型と読まない}</text>
-<polyline points="1114.6,448 1432,448 1432,718.0 1420,718.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 697H1408L1420 709V817H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 697V709H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="731" font-size="17" text-anchor="start" fill="#0f172a">{心理学で一つに決まった用語と読まない}</text>
+<text x="36" y="763" font-size="17" text-anchor="start" fill="#0f172a">{分けることを、離れることと読まない}</text>
+<text x="36" y="795" font-size="17" text-anchor="start" fill="#0f172a">{図の相手の安心を、愛着の型と読まない}</text>
+<polyline points="1114.6,517 1432,517 1432,757.0 1420,757.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>自他境界を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

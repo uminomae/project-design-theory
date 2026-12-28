@@ -9,7 +9,7 @@
 <polyline points="621.4,70 621.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M613.4,94.0 L621.4,110 L629.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="631.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="546.4" y1="178" x2="1133.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="564.4" y="208" font-size="19" text-anchor="start" fill="#0f172a">何か = 能力が、ある場面で実際に働くかどうかを左右するもの</text>
+<text x="564.4" y="208" font-size="19" text-anchor="start" fill="#0f172a">定義 = 能力が、ある場面で実際に働くかどうかを左右するもの</text>
 <a class="uml-link" href="soft-skills.html" aria-label="ソフトスキル・非認知能力のページへ"><title>ソフトスキル・非認知能力のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="63.0" font-size="14" text-anchor="middle" fill="#0f172a">ソフトスキル・</text>
