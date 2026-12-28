@@ -6,7 +6,7 @@
 <p>このページは、pjdhiro の依頼で Claude が教科書の序文・資格の教材・解説を調べ、テスト駆動開発という語と、そこでいうテストを解説しています。</p>
 <p>問い：テスト駆動開発とは何で、そこでいうテストは、ふつうのソフトウェアテストとどう違うのでしょうか。</p>
 <p>今のところの答え：作る前にテストを置き、その結果に導かれて、一つずつ作っていく開発のやり方です。そこでいうテストは、出来を確かめるだけでなく、次にすることを決めます。</p>
-<p>骨格：二つの語を一旦定義し、言われ方・来歴・似た語との違いを見てから、テストの中身と種類、テスト駆動開発の種類とその分け方、テストで言えないことへ進みます。</p>
+<p>骨格：二つの語を一旦定義し、言われ方・来歴・似た語との違いを見てから、テストの中身と種類、テスト駆動開発の種類とその分け方、テストで言えないことへ進みます。終わりに、やり方を一つと、外部のやり方への案内を置きます。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -14,7 +14,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>テスト駆動開発は、何が開発を「駆動」しているのでしょうか。そこでいうテストは、ふつうのソフトウェアテストと同じものでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-<p>この語が言うのは、作る前に置いたテストが、開発を駆動する、ということです。電卓の足し算なら、作る前に「2 と 3 を入れたら 5 が出る」と決めておきます。作ったものがテストに合わなければ、合うように作ります。合えば、次のテストを選びます。その前に、動きは変えずに、プログラムの書き方を整えることもあります。</p>
+<p>この語が言うのは、作る前に置いたテストが、開発を駆動する、ということです。電卓の足し算なら、作る前に「2 と 3 を入れたら 5 が出る」と決めておきます。作ったものがテストに合わなければ、合うように作ります。合えば、動きは変えずに、プログラムの書き方を整えることもあります。そのあと、次のテストを選びます。</p>
 <p>そこでいうテストは、ふつうのソフトウェアテストの一つで、期待どおりかを確かめます。違うのは、置く時と使い方です。作る前に置き、その答えで、次にすることを決めます。</p>
 <p>この語の言い方には、幅があります。広めたケント・ベックの 2002 年の教科書の序文には、広い言い方と、二つのルールの両方があります。2023 年の記事では、五つの手順として書いています。テスト駆動開発の種類を、このサイトでどう呼び分けるかは、「<a href="project-tdd.html">テスト駆動開発を、素朴なテスト駆動開発につなぐ</a>」で見ます。</p>
 </div>
@@ -455,7 +455,9 @@
 <!--CP:howto-->
 <!--OPEN-->
 
-<a id="tdd-howto"></a>テスト駆動開発のやり方は、いくつもあります。ここには、その一つとして、LLM と対話しながら作る場合のやり方を短く置きます。どうなれば合っているかを先に書けないときに、人の判断をテストにして進めます。この進め方を、このサイトで何と呼ぶかは「[どれが当たるか](project-tdd.html#ptd-scope)」で見ます。文は Claude の案です。
+<a id="tdd-howto"></a>テスト駆動開発のやり方は、いくつもあります。ここには、その一つとして、LLM と対話しながら作るときのやり方を置きます。言葉や図のように、どうなれば合っているかを先に書けないものを作るときに使います。
+
+合っているかは、人が見て決めます。このページの「[テストとは](#tdd-test)」の定義では、人の判断はテストに入りません。このサイトでは、これもテストと見て、「[素朴なテスト駆動開発](project-tdd.html#ptd-scope)」と呼び分けています。手順の文は Claude の案です。
 
 <!--UML:op LLM と、見て確かめながら作る-->
 
@@ -464,11 +466,11 @@
 ほかのやり方は、外部のページに詳しく書かれています。知りたいことに合わせて選べます。
 
 - <strong>基本の手順を、日本語で読みたい：</strong>和田卓人「[【翻訳】テスト駆動開発の定義](https://t-wada.hatenablog.jp/entry/canon-tdd-by-kent-beck)」。ケント・ベックの五つの手順の訳と、訳者の解説です。
-- <strong>進め方を、教科書で読みたい：</strong>ショアとウォーデン「[Test-Driven Development](https://www.jamesshore.com/v2/books/aoad2/test-driven_development)」（英語）。著者が公開している、本の一章です。
+- <strong>進め方を、教科書で読みたい：</strong>ショアとウォーデン「[Test-Driven Development](https://www.jamesshore.com/v2/books/aoad2/test-driven_development)」（英語）。著者が公開している、本の中の一項目です。五つの手順と、例があります。
 - <strong>もう動いているプログラムに、テストを足したい：</strong>フェザーズ「[Characterization Testing](https://michaelfeathers.silvrback.com/characterization-testing)」（英語）。今の動きを写し取るテストの書き方です。
 - <strong>場面の言葉で、テストを書きたい：</strong>ノース「[Introducing BDD](https://dannorth.net/blog/introducing-bdd/)」（英語）。「テスト」を「振る舞い」と言いかえたわけと、場面の書き方です。
 - <strong>画面の見た目を確かめたい：</strong>コールマン「[Visual Test Driven Development](https://www.chromatic.com/blog/visual-test-driven-development/)」（英語）。場面を先に書き出し、画面が見本に合うかを目で見る進め方です。
-- <strong>AI エージェントの出来を確かめたい：</strong>Anthropic「[Demystifying evals for AI agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)」（英語）。評価を先に作る開発の勧めと、三種の採点です。
+- <strong>AI エージェントの出来を確かめたい：</strong>Anthropic「[Demystifying evals for AI agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)」（英語）。評価を作る段取りと、三種の採点です。
 
 ## 保持論点
 
@@ -499,7 +501,7 @@
 - Feathers, M.「[Characterization Testing](https://michaelfeathers.silvrback.com/characterization-testing)」（2016-08-08）。引いた所：今の動きを写し取るテストの書き方、ずるのように思えることと、その値打ち
 - Martin, R. C.「[The Cycles of TDD](https://blog.cleancoder.com/uncle-bob/2014/12/17/TheCyclesOfTDD.html)」（2014-12-17）。引いた所：三つの法則
 - Martin, R. C.「[REPL Driven Design](https://blog.cleancoder.com/uncle-bob/2020/05/27/ReplDrivenDesign.html)」（2020-05-27）。引いた所：本番のデータで試す進め方、テスト駆動開発との比べ
-- Shore, J., & Warden, S. *The Art of Agile Development*（第 2 版）の「[Test-Driven Development](https://www.jamesshore.com/v2/books/aoad2/test-driven_development)」の章（著者の公開版）。引いた所：進め方の段、予想と比べること、試しに作って探ってから作り直すこと
+- Shore, J., & Warden, S. *The Art of Agile Development*（第 2 版）の「[Test-Driven Development](https://www.jamesshore.com/v2/books/aoad2/test-driven_development)」の項目（著者の公開版）。引いた所：進め方の段、予想と比べること、試しに作って探ってから作り直すこと
 - Hansson, D. H.「[TDD is dead. Long live testing.](https://dhh.dk/2014/tdd-is-dead-long-live-testing.html)」（2014-04-23）。引いた所：先に書くことを退けるわけ、残すテスト
 - Hansson, D. H.「[Test-induced design damage](https://dhh.dk/2014/test-induced-design-damage.html)」（2014-04-29）。引いた所：設計を明快さで見ること、設計とテストのどちらが導くか、テストを足す時期
 - Shubin, I.「[Visual Test-Driven Development For Responsive Interface Design](https://www.smashingmagazine.com/2015/04/visual-test-driven-development-responsive-interface-design/)」（2015-04-07）。引いた所：下描きを描いてテストを書く段
