@@ -575,9 +575,11 @@ pjdhiro は、三つの軸を、次のひと続きの流れとして読んでい
 
 <strong>pjdhiro の例：</strong>弱さが知られることの恐れは、恥不安として予期・警戒され、実際に恥を感じた時には、死を選ぶほどの強い感情になるかもしれません。<!--出どころ:発言 2026-12-10-->
 
+恐れを守ろうとする囚われが、強まったりゆるんだりすると、心の状態は移っていきます。何が変わると、どこへ移りうるのかは、次のページで見ています。
+
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="trust.html#ldd-emotion">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">信頼とは：信頼は、感情の中で、どこにあるのか</span><span class="reader-linkcard__sub">悪と弱を、防衛したいものと見る pjdhiro の言葉</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/trust.html#ldd-emotion</span></span>
+<a class="reader-linkcard glow-link" href="state-loop.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態遷移とは（工事中）</span><span class="reader-linkcard__sub">力の釣り合いが変わり、前と違う応じ方になること</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-loop.html</span></span>
 </a>
 </div>
 
@@ -609,12 +611,6 @@ pjdhiro は、心をこのように仕様と処理に分けると、一つの塊
 
 <strong>pjdhiro の見方：</strong>悪と弱は防衛したいもの。これは新田信也から。不健全な防衛ではなく、健全な感情処理として、ゆるしと救いも。ゆるしとは感謝と謝罪。これも新田信也がヒント。
 
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="trust.html#信頼は感情の中でどこにあるのか">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">信頼とは：信頼は、感情の中で、どこにあるのか</span><span class="reader-linkcard__sub">二つのスイッチと、プルチックの感情の輪を詳しく</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/trust.html#信頼は感情の中でどこにあるのか</span></span>
-</a>
-</div>
-
 </details>
 
 ### ただし、記号で分けるだけでは足りない
@@ -626,7 +622,11 @@ pjdhiro は、次のように見ています。<!--出どころ:発言 2026-12-1
 - 思考も、身体や心の信号が先に処理された、その上で動いています。通信の <a href="emotional-processing.html#ep-layers">OSI 参照モデル</a>にたとえるなら、思考はアプリケーション層で、物理層に近い信号の処理の影響を受けます<!--出どころ:発言 2026-12-11-->
 - 文字や知識だけでどうにかしようとしても、下の層は変わらない場合があります。知性化という防衛は、その一つの例です<!--出どころ:発言 2026-12-11-->
 
-モデルにした心のいまが、何が変わるとどう動くのかは、「[現状分析を、心の状態遷移につなぐ](psyche-asis-loop.html)」（工事中）で、『走れメロス』の一件を例にたどっています。
+モデルにした心のいまが、何が変わるとどう動くのかは、次の三つのページ（どれも工事中）で続けて見られます。
+
+- **力動という言葉の意味：** 「[力動とは](psyche-dynamics.html)」
+- **心の状態と、それが移ること：** 「[心の状態遷移とは](state-loop.html)」
+- **場面に当てて、次の動きを考えるやり方：** 「[心の動きを、状態の移り変わりで見る（私の場合）](psyche-asis-loop.html)」。『走れメロス』の一場面を例にしています
 
 <aside id="pa-listen-6" class="reader-listening glow-card" aria-labelledby="pa-listen-6-title">
   <h3 id="pa-listen-6-title" class="reader-listening__title">あわせて聴きたい</h3>
@@ -840,7 +840,7 @@ AI のプロジェクトの指示の欄（システムの指示）に貼ると�
 | 見たいこと | ページ |
 |---|---|
 | 人の心の、いまの状態 | このページ |
-| 見た状態が、このあとどう動きうるか | [現状分析を、心の状態遷移につなぐ](psyche-asis-loop.html)（工事中） |
+| 見た状態が、このあとどう動きうるか | [心の動きを、状態の移り変わりで見る（私の場合）](psyche-asis-loop.html)（工事中） |
 | 見る側の心を初期化する技そのもの | [止観とは](shikan.html) |
 | 湧いた感情を受け止めて渡すまでの、構造の順序 | [感情処理のプロセス](emotional-processing-mine.html) |
 | 感情処理という語の定義と、段ごとの解説 | [感情処理とは](emotional-processing.html) |

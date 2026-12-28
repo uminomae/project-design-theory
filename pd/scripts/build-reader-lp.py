@@ -2193,10 +2193,17 @@ PAGES = [
         "flow",
     ),
     (
-        # 現状分析を、心の状態遷移につなぐ（アダプタ・下書き。2026-12-27）
+        # 心の動きを、状態の移り変わりで見る（私の場合）（やり方・下書き。2026-12-27。2026-12-28 にアダプタから変えた）
         ROOT / "knowledge/research/psyche-asis-loop/READER-psyche-asis-loop.md",
         ROOT / "scripts/reader-psyche-asis-loop-template.html",
         ROOT / "reader/psyche-asis-loop.html",
+        "flow",
+    ),
+    (
+        # 力動とは（標準ライブラリ・工事中）。いくつもの力のせめぎ合いとして心を見る言葉の意味だけを持つ（2026-12-28）
+        ROOT / "knowledge/research/psyche-dynamics/READER-psyche-dynamics.md",
+        ROOT / "scripts/reader-psyche-dynamics-template.html",
+        ROOT / "reader/psyche-dynamics.html",
         "flow",
     ),
     (

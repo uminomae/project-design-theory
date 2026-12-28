@@ -574,13 +574,16 @@
    "operations"
   ],
   "reader/psyche-asis-loop.html": [
-   "interface"
+   "operations"
   ],
   "reader/psyche-asis-summary.html": [
    "operations"
   ],
   "reader/psyche-asis.html": [
    "operations"
+  ],
+  "reader/psyche-dynamics.html": [
+   "class"
   ],
   "reader/psyche-effectuation.html": [
    "operations"
