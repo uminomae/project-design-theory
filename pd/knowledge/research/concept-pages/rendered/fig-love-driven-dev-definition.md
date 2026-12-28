@@ -3,8 +3,8 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
 - クラス：「Love駆動開発」
-- 性質（属性）：「定義」
-- つながり（関連）：「Love」「創造の形」「愛と重力の類似」「心と物理の構造の重なり」「生存と信頼の信号」「欠け」「価値」「無意識」「信頼や愛の感じの発生源」「心理的防衛機制」「自我の発達段階」「信頼」「Love と呼びたいもの」「Love駆動開発を見る五つの視点」
+- 性質（属性）：「定義」「分析」「対処」
+- つながり（関連）：「Love」「創造の形」「愛と重力の類似」「心と物理の構造の重なり」「生存と信頼の信号」「欠け」「価値」「無意識」「信頼や愛の感じの発生源」「心理的防衛機制」「自我の発達段階」「信頼」「Love と呼びたいもの」「創造の現状分析フレームワーク」「感情処理」「意思決定」「Love駆動開発を見る五つの視点」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -13,21 +13,29 @@
 <p class="fig-title"><b>Love駆動開発のクラス図</b> <a class="info-i" href="#fig-love-driven-dev-definition-props" aria-label="Love駆動開発のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-love-driven-dev-definition" data-zoom data-zoom-title="Love駆動開発のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 930" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「Love駆動開発」のクラスがあります。性質は、「定義」（目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論）です。つながりの線が、「Love」（広い範囲のものを指してきた言葉。駆動源の仮の名に借りる）、「創造の形」（物事が生まれるときに進む形）、「愛と重力の類似」（見えない駆動源を、重力に重ねて見る）、「心と物理の構造の重なり」（心で感じることと物理の形が、どこまで同じ構造か）、「生存と信頼の信号」（人が世界から大事なものとして拾う、二つの方向）、「欠け」（信号と考えがずれたときに感じ、人が動き出すもと）、「価値」（受け取る人の意識で生まれる）、「無意識」（本人に見えないところで働く心）、「信頼や愛の感じの発生源」（信頼や愛の感じが、どこから来るか）、「心理的防衛機制」（心が不安や苦痛から自分を守る動き）、「自我の発達段階」（何が脅威に見えるかが、段階で変わる）、「信頼」（Love と呼ばれる感情に似ていると見立てる）、「Love と呼びたいもの」（駆動源）、「Love駆動開発を見る五つの視点」（教育・計算機科学・哲学・禅・数学から見る）へ伸びます。">
-<rect width="1440" height="930" fill="#ffffff"/>
-<rect x="540.0" y="369.0" width="600" height="182" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="840" y="413.0" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">Love駆動開発</text>
-<rect x="540.0" y="283.0" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="615.0" y="300.0" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
-<text x="615.0" y="320.0" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="615.0,329.0 615.0,369.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,353.0 L615.0,369.0 L623.0,353.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="625.0" y="353.0" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="540.0" y1="437.0" x2="1140.0" y2="437.0" stroke="#2e3a6e" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1110" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「Love駆動開発」のクラスがあります。性質は、「定義」（目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論）・「分析」（プロジェクトで起きている現象を見る）・「対処」（湧いた感情を受け止め、どうするかを決める）です。つながりの線が、「Love」（広い範囲のものを指してきた言葉。駆動源の仮の名に借りる）、「創造の形」（物事が生まれるときに進む形）、「愛と重力の類似」（見えない駆動源を、重力に重ねて見る）、「心と物理の構造の重なり」（心で感じることと物理の形が、どこまで同じ構造か）、「生存と信頼の信号」（人が世界から大事なものとして拾う、二つの方向）、「欠け」（信号と考えがずれたときに感じ、人が動き出すもと）、「価値」（受け取る人の意識で生まれる）、「無意識」（本人に見えないところで働く心）、「信頼や愛の感じの発生源」（信頼や愛の感じが、どこから来るか）、「心理的防衛機制」（心が不安や苦痛から自分を守る動き）、「自我の発達段階」（何が脅威に見えるかが、段階で変わる）、「信頼」（Love と呼ばれる感情に似ていると見立てる）、「Love と呼びたいもの」（駆動源）、「創造の現状分析フレームワーク」（起きている現象の分析に使う枠）、「感情処理」（対処のうち、湧いた感情を受け止める側）、「意思決定」（対処のうち、どうするかを決める側）、「Love駆動開発を見る五つの視点」（教育・計算機科学・哲学・禅・数学から見る）へ伸びます。">
+<rect width="1440" height="1110" fill="#ffffff"/>
+<rect x="540.0" y="403.0" width="600" height="294" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="447.0" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">Love駆動開発</text>
+<rect x="540.0" y="317.0" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="615.0" y="334.0" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="615.0" y="354.0" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="615.0,363.0 615.0,403.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,387.0 L615.0,403.0 L623.0,387.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="625.0" y="387.0" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="540.0" y1="471.0" x2="1140.0" y2="471.0" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#love駆動開発と呼びたいものとは" aria-label="性質「定義」の章へ"><title>性質「定義」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="444.0" width="588" height="102" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="478.0" font-size="19" text-anchor="start" fill="#0f172a">定義 = 目標や意欲や構想がなぜ生まれるのかをもう一段探し、</text>
-<text class="uml-link__name" x="558.0" y="502.0" font-size="19" text-anchor="start" fill="#0f172a">そこで起きている現象を分析し、対処しようとする、pjdhiro</text>
-<text class="uml-link__name" x="558.0" y="526.0" font-size="19" text-anchor="start" fill="#0f172a">の素朴体験論</text>
+<rect class="uml-link__hit" x="546.0" y="478.0" width="588" height="102" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="512.0" font-size="19" text-anchor="start" fill="#0f172a">定義 = 目標や意欲や構想がなぜ生まれるのかをもう一段探し、</text>
+<text class="uml-link__name" x="558.0" y="536.0" font-size="19" text-anchor="start" fill="#0f172a">そこで起きている現象を分析し、対処しようとする、pjdhiro</text>
+<text class="uml-link__name" x="558.0" y="560.0" font-size="19" text-anchor="start" fill="#0f172a">の素朴体験論</text>
+</a>
+<a class="uml-link" href="#love駆動開発と呼びたいものとは" aria-label="性質「分析」の章へ"><title>性質「分析」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="582.0" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="616.0" font-size="19" text-anchor="start" fill="#0f172a">分析 = プロジェクトで起きている現象を見る</text>
+</a>
+<a class="uml-link" href="#love駆動開発と呼びたいものとは" aria-label="性質「対処」の章へ"><title>性質「対処」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="638.0" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="672.0" font-size="19" text-anchor="start" fill="#0f172a">対処 = 湧いた感情を受け止め、どうするかを決める</text>
 </a>
 <a class="uml-link" href="love-history.html" aria-label="Loveのページへ"><title>Loveのページへ</title>
 <rect x="20" y="40" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -36,21 +44,21 @@
 </a>
 <text x="238" y="40.0" font-size="13" text-anchor="start" fill="#334155">広い範囲のものを指してきた言葉。</text>
 <text x="238" y="55.0" font-size="13" text-anchor="start" fill="#334155">駆動源の仮の名に借りる</text>
-<polyline points="230,62.0 476,62.0 540.0,383.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="230,62.0 476,62.0 540.0,417.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="ldd-creation.html" aria-label="創造の形のページへ"><title>創造の形のページへ</title>
 <rect x="20" y="100" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="129.0" font-size="18" text-anchor="middle" fill="#0f172a">創造の形</text>
 <path transform="translate(210 104) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="115.0" font-size="15" text-anchor="start" fill="#334155">物事が生まれるときに進む形</text>
-<polyline points="230,122.0 476,122.0 540.0,383.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="230,122.0 476,122.0 540.0,417.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="gravity-love.html" aria-label="愛と重力の類似のページへ"><title>愛と重力の類似のページへ</title>
 <rect x="20" y="160" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="189.0" font-size="18" text-anchor="middle" fill="#0f172a">愛と重力の類似</text>
 <path transform="translate(210 164) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="175.0" font-size="13" text-anchor="start" fill="#334155">見えない駆動源を、重力に重ねて見る</text>
-<polyline points="230,182.0 476,182.0 540.0,383.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="230,182.0 476,182.0 540.0,417.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="ldd-physics.html" aria-label="心と物理の構造の重なりのページへ"><title>心と物理の構造の重なりのページへ</title>
 <rect x="20" y="220" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="249.0" font-size="14" text-anchor="middle" fill="#0f172a">心と物理の構造の重なり</text>
@@ -58,7 +66,7 @@
 </a>
 <text x="238" y="220.0" font-size="13" text-anchor="start" fill="#334155">心で感じることと物理の形が、</text>
 <text x="238" y="235.0" font-size="13" text-anchor="start" fill="#334155">どこまで同じ構造か</text>
-<polyline points="230,242.0 476,242.0 540.0,383.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="230,242.0 476,242.0 540.0,417.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="survival-trust-signals.html" aria-label="生存と信頼の信号のページへ"><title>生存と信頼の信号のページへ</title>
 <rect x="20" y="280" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="309.0" font-size="18" text-anchor="middle" fill="#0f172a">生存と信頼の信号</text>
@@ -66,7 +74,7 @@
 </a>
 <text x="238" y="280.0" font-size="13" text-anchor="start" fill="#334155">人が世界から大事なものとして拾う、</text>
 <text x="238" y="295.0" font-size="13" text-anchor="start" fill="#334155">二つの方向</text>
-<polyline points="230,302.0 476,302.0 540.0,383.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="230,302.0 476,302.0 540.0,417.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="lack.html" aria-label="欠けのページへ"><title>欠けのページへ</title>
 <rect x="20" y="340" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="369.0" font-size="18" text-anchor="middle" fill="#0f172a">欠け</text>
@@ -74,7 +82,7 @@
 </a>
 <text x="238" y="340.0" font-size="13" text-anchor="start" fill="#334155">信号と考えがずれたときに感じ、</text>
 <text x="238" y="355.0" font-size="13" text-anchor="start" fill="#334155">人が動き出すもと</text>
-<polyline points="230,362.0 476,362.0 540.0,383.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="230,362.0 476,362.0 540.0,417.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="value.html" aria-label="価値のページへ"><title>価値のページへ</title>
 <rect x="20" y="400" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="429.0" font-size="18" text-anchor="middle" fill="#0f172a">価値</text>
@@ -95,43 +103,65 @@
 <path transform="translate(210 524) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="535.0" font-size="14" text-anchor="start" fill="#334155">信頼や愛の感じが、どこから来るか</text>
-<polyline points="230,542.0 476,542.0 540.0,537.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="230,542.0 476,542.0 540.0,542.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="defense-mechanisms.html" aria-label="心理的防衛機制のページへ"><title>心理的防衛機制のページへ</title>
 <rect x="20" y="580" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="609.0" font-size="18" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
 <path transform="translate(210 584) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="595.0" font-size="14" text-anchor="start" fill="#334155">心が不安や苦痛から自分を守る動き</text>
-<polyline points="230,602.0 476,602.0 540.0,537.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="230,602.0 476,602.0 540.0,602.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
 <rect x="20" y="640" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="669.0" font-size="18" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
 <path transform="translate(210 644) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="655.0" font-size="13" text-anchor="start" fill="#334155">何が脅威に見えるかが、段階で変わる</text>
-<polyline points="230,662.0 476,662.0 540.0,537.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="230,662.0 476,662.0 540.0,662.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="trust.html" aria-label="信頼のページへ"><title>信頼のページへ</title>
 <rect x="20" y="700" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="729.0" font-size="18" text-anchor="middle" fill="#0f172a">信頼</text>
 <path transform="translate(210 704) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="715.0" font-size="11" text-anchor="start" fill="#334155">Love と呼ばれる感情に似ていると見立てる</text>
-<polyline points="230,722.0 476,722.0 540.0,537.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="230,722.0 476,722.0 540.0,683.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="ldd-love.html" aria-label="Love と呼びたいもののページへ"><title>Love と呼びたいもののページへ</title>
 <rect x="20" y="760" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="789.0" font-size="16" text-anchor="middle" fill="#0f172a">Love と呼びたいもの</text>
 <path transform="translate(210 764) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="775.0" font-size="15" text-anchor="start" fill="#334155">駆動源</text>
-<polyline points="230,782.0 476,782.0 540.0,537.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="ldd-viewpoints.html" aria-label="Love駆動開発を見る五つの視点のページへ"><title>Love駆動開発を見る五つの視点のページへ</title>
+<polyline points="230,782.0 476,782.0 540.0,683.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="creation-framework.html" aria-label="創造の現状分析フレームワークのページへ"><title>創造の現状分析フレームワークのページへ</title>
 <rect x="20" y="820" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="839.0" font-size="14" text-anchor="middle" fill="#0f172a">Love駆動開発を見る五つ</text>
-<text class="uml-link__name" x="125.0" y="856.0" font-size="14" text-anchor="middle" fill="#0f172a">の視点</text>
+<text class="uml-link__name" x="125.0" y="839.0" font-size="14" text-anchor="middle" fill="#0f172a">創造の現状分析フレーム</text>
+<text class="uml-link__name" x="125.0" y="856.0" font-size="14" text-anchor="middle" fill="#0f172a">ワーク</text>
 <path transform="translate(210 824) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="835.0" font-size="11" text-anchor="start" fill="#334155">教育・計算機科学・哲学・禅・数学から見る</text>
-<polyline points="230,842.0 476,842.0 540.0,537.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="238" y="835.0" font-size="15" text-anchor="start" fill="#334155">起きている現象の分析に使う枠</text>
+<polyline points="230,842.0 476,842.0 540.0,683.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
+<rect x="20" y="880" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="909.0" font-size="18" text-anchor="middle" fill="#0f172a">感情処理</text>
+<path transform="translate(210 884) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="895.0" font-size="12" text-anchor="start" fill="#334155">対処のうち、湧いた感情を受け止める側</text>
+<polyline points="230,902.0 476,902.0 540.0,683.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="decision-making.html" aria-label="意思決定のページへ"><title>意思決定のページへ</title>
+<rect x="20" y="940" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="969.0" font-size="18" text-anchor="middle" fill="#0f172a">意思決定</text>
+<path transform="translate(210 944) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="955.0" font-size="14" text-anchor="start" fill="#334155">対処のうち、どうするかを決める側</text>
+<polyline points="230,962.0 476,962.0 540.0,683.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="ldd-viewpoints.html" aria-label="Love駆動開発を見る五つの視点のページへ"><title>Love駆動開発を見る五つの視点のページへ</title>
+<rect x="20" y="1000" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="1019.0" font-size="14" text-anchor="middle" fill="#0f172a">Love駆動開発を見る五つ</text>
+<text class="uml-link__name" x="125.0" y="1036.0" font-size="14" text-anchor="middle" fill="#0f172a">の視点</text>
+<path transform="translate(210 1004) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="1015.0" font-size="11" text-anchor="start" fill="#334155">教育・計算機科学・哲学・禅・数学から見る</text>
+<polyline points="230,1022.0 476,1022.0 540.0,683.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 </svg>
 <figcaption>Love駆動開発を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
