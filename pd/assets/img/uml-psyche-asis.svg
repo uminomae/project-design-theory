@@ -125,9 +125,9 @@
 <text class="uml-link__name" x="616" y="643.5" font-size="18" fill="#0f172a">4. 現象を内部要因と外部要因に分ける(現象)</text>
 </a>
 <rect x="600" y="673.5" width="6" height="22" fill="#0e7490"/>
-<a class="uml-link" href="#pjdhiro-は三つの軸でモデル化する--力動" aria-label="「5. 三つの軸でモデル化する」の章へ"><title>「5. 三つの軸でモデル化する」の章へ</title>
+<a class="uml-link" href="#pjdhiro-は力動で見る--三つの軸" aria-label="「5. 力動で見る」の章へ"><title>「5. 力動で見る」の章へ</title>
 <rect class="uml-link__hit" x="607" y="663.5" width="626" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="616" y="690.5" font-size="18" fill="#0f172a">5. 三つの軸でモデル化する(心の動き)</text>
+<text class="uml-link__name" x="616" y="690.5" font-size="18" fill="#0f172a">5. 力動で見る(心の動き)</text>
 </a>
 <g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="920.0" cy="24" r="11"/><path d="M920.0,35 V64 M900.0,46 H940.0 M920.0,64 L905.0,86 M920.0,64 L935.0,86"/></g>
 <text x="920.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">分析する人</text>

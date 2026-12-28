@@ -196,11 +196,11 @@ What finally decides whether to keep or drop something is the person's own sense
 
 ("[A Year of Making the App Called Me Readable](../reader/love-trajectory.html#lt-name)", in Japanese)
 
-The views written out are also trained by first applying them to oneself. pjdhiro has written out, on one page, a way of seeing the present state of one's own mind or of the person in front of you, as five views (initializing through shikan, merging into the other, matching, splitting into factors, modeling). The page also holds pjdhiro's view that the way to train this is to actually implement it, and that one way is to debug and refactor oneself. The page also says that what can be fixed is part of what one has become able to see as an object.
+The views written out are also trained by first applying them to oneself. pjdhiro has written out, on one page, a way of seeing the present state of one's own mind or of the person in front of you, as five views (initializing through shikan, merging into the other, matching, splitting into factors, looking at the dynamics). The page also holds pjdhiro's view that the way to train this is to actually implement it, and that one way is to debug and refactor oneself. The page also says that what can be fixed is part of what one has become able to see as an object.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/psyche-asis-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">People Side of Current State Analysis: Five Views of the Mind</span><span class="reader-linkcard__sub">Initializing, merging, matching, splitting into factors, modeling. pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">People Side of Current State Analysis: Five Views of the Mind</span><span class="reader-linkcard__sub">Initializing, merging, matching, splitting into factors, looking at the dynamics. pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
 </a>
 </div>
 
