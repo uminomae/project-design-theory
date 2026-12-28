@@ -217,7 +217,7 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 🚧 工事中です。
 
-## このページの作り方
+## このページについて
 
 <!--CP:how-made-->
 <!--OPEN-->
