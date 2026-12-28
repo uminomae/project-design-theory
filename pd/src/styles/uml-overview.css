@@ -107,3 +107,6 @@ html:has(dialog.uml-overview-dialog[open]) { overflow: hidden; }
 @container (min-width: 860px) { .pr.is-ready .hw-tag { display: none; } }
 .hw .hw-info a { color: var(--navy); text-decoration: underline; text-underline-offset: 0.2em; }
 .pr.is-ready .hw-more { margin-top: 14px; }
+/* 読み物の本文への埋め込み（src/ui/uml-overview-embed.js）：三次元の図と、選んだ言葉の一行だけ */
+.pr.is-ready .uo-embed__tag { min-height: 44px; margin: 8px 0 0; }
+.uo-embed__tag a { color: var(--navy); text-decoration: underline; text-underline-offset: 0.2em; }
