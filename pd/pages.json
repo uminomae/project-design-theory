@@ -2557,10 +2557,11 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.017",
+   "version": "1.018",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
+    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
    ],
    "calls": [
@@ -2578,6 +2579,7 @@
     "https://uminomae.github.io/project-design-theory/reader/nonaka-complement.html",
     "https://uminomae.github.io/project-design-theory/reader/personality.html",
     "https://uminomae.github.io/project-design-theory/reader/self-acceptance.html",
+    "https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html",
     "https://uminomae.github.io/project-design-theory/reader/trust.html"
    ]
   },
@@ -7281,6 +7283,7 @@
     "https://uminomae.github.io/project-design-theory/reader/consciousness.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-definition.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-framework.html",
+    "https://uminomae.github.io/project-design-theory/reader/creative-mind.html",
     "https://uminomae.github.io/project-design-theory/reader/debt.html",
     "https://uminomae.github.io/project-design-theory/reader/design-patterns.html",
     "https://uminomae.github.io/project-design-theory/reader/design.html",

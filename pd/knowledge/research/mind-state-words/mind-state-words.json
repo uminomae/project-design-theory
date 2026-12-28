@@ -6631,6 +6631,99 @@
         ]
       },
       "example": "手順書を渡しながら、「合わなければ捨ててください」と添える"
+    },
+    {
+      "id": "creative-mind-self-protective",
+      "word": "creative-mind",
+      "stage": "self-protective",
+      "text": "弱みを人に知られること、あとで見返りを求められることに聞こえるのかもしれない。待っている間に出し抜かれる、と構えることも起こりそう",
+      "basis": {
+        "items": [
+          "sp-oth-2",
+          "sp-preocc"
+        ]
+      },
+      "example": "途中の案は見せずに、「まだ何もない」とだけ答える"
+    },
+    {
+      "id": "creative-mind-conformist",
+      "word": "creative-mind",
+      "stage": "conformist",
+      "text": "周りに受け入れられていれば創れる、という話に聞こえるのかもしれない。急いで決めなくてよいと言われると、どうすればよいのかを教えてほしくなりそう",
+      "basis": {
+        "items": [
+          "conf-oth-4",
+          "conf-instr"
+        ]
+      },
+      "example": "「いつまで待てばよいですか」と、上の人に聞く"
+    },
+    {
+      "id": "creative-mind-expert",
+      "word": "creative-mind",
+      "stage": "expert",
+      "text": "決めずにいることは、答えを知らないと認めることに聞こえるのかもしれない。支えが要るのは、まだ腕の足りない人だ、と受け取られることも起こりそう",
+      "basis": {
+        "items": [
+          "ex-main-3",
+          "ex-oth-4",
+          "ex-solo"
+        ]
+      },
+      "example": "「案はもうできています。あとは直すだけです」と答える"
+    },
+    {
+      "id": "creative-mind-achiever",
+      "word": "creative-mind",
+      "stage": "achiever",
+      "text": "良い結果を出すために、整えられる状態として受け取られるのかもしれない。待つ時間は、前へ進んでいない時間に感じられることも起こりそう",
+      "basis": {
+        "items": [
+          "ach-control",
+          "ach-result",
+          "ach-fear-2"
+        ]
+      },
+      "example": "「決めない時間」を予定表に入れて、終わりの時刻も決める"
+    },
+    {
+      "id": "creative-mind-pluralist",
+      "word": "creative-mind",
+      "stage": "pluralist",
+      "text": "出来上がるものより、その間に感じていることのほうに、心が動くのかもしれない。出てきたものをどれも等しく迎えて、選ぶ所で手が止まることも起こりそう",
+      "basis": {
+        "items": [
+          "pl-process",
+          "pl-rules"
+        ]
+      },
+      "example": "浮かんだ案を全部残して、どれか一つには決めない"
+    },
+    {
+      "id": "creative-mind-strategist",
+      "word": "creative-mind",
+      "stage": "strategist",
+      "text": "決まらなさを、初めからあるものとして抱えておくこととして受け取られるのかもしれない。ほかの人もそうなれるように助けようとして、相手の歩みの遅さがもどかしくなることも起こりそう",
+      "basis": {
+        "items": [
+          "st-paradox",
+          "st-oth-3"
+        ]
+      },
+      "example": "若い人に「まだ決めなくていい」と何度も声をかけて、変わらないことに気をもむ"
+    },
+    {
+      "id": "creative-mind-construct-aware",
+      "word": "creative-mind",
+      "stage": "construct-aware",
+      "text": "決まらなさは、つらさにも、生きる力の源にもなるものとして受け取られるのかもしれない。「創造的」と「心理」を分けた言葉のほうを、人が引いた線として見ることもありそう",
+      "basis": {
+        "items": [
+          "ca-uncert",
+          "tm-ca"
+        ]
+      },
+      "example": "「その言葉が無かったら、何が見えるだろう」と返す"
     }
   ],
   "tables": {
@@ -11317,6 +11410,57 @@
         {
           "stage": "construct-aware",
           "reading": "letting-design-construct-aware",
+          "label": "構成への気づき（Construct-aware／Ego-aware）"
+        }
+      ],
+      "kind": "test",
+      "compact": true
+    },
+    {
+      "id": "creative-mind",
+      "page": "creative-mind",
+      "lang": "ja",
+      "term": "創造的心理",
+      "yomi": "そうぞうてきしんり",
+      "title": "「創造的心理」の受け取られ方",
+      "summary": false,
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「創造的心理」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、弱みや評価の受け取り方、不確かさや統制、おそれの記述を拾い、見出しと頁で並べたものです。見出しは Claude が付けました。原典は、創造的心理という語の受け取られ方を書いていません。推測の列は、同じ行の根拠を、このページの定義に当てた Claude の推測です。例も、作ったものです。一つの段階の中にも、いくつもの受け取り方がありえます。",
+        "著者は、構成への気づきの段階の記述は、当たる人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと断っています（p.74）。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでも、だれが創れるかを分けるものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "creative-mind-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "creative-mind-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "creative-mind-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "creative-mind-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "creative-mind-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "creative-mind-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "creative-mind-construct-aware",
           "label": "構成への気づき（Construct-aware／Ego-aware）"
         }
       ],
