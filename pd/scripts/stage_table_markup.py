@@ -568,7 +568,7 @@ def peek_link(wid, data):
 def peeks_md(ids, data):
     """WORD-PEEKS：言葉の表を小窓で開くリンクの箇条と、まとめのページへのリンク"""
     out = [f"- {peek_link(i, data)}" for i in ids.split(",") if i]
-    out += ["", '同じ形の表は、ほかの言葉の分も「<a href="mind-state-words.html">心の状態で言葉はどう誤解されるのか</a>」に'
+    out += ["", '同じ形の表は、ほかの言葉の分も「<a href="mind-state-words.html">心の状態で誤解される言葉の案内</a>」に'
             "まとめていて、最終更新の日付や五十音の順などで並べ替えて見られます。"]
     return "\n".join(out)
 
@@ -591,7 +591,7 @@ def _keep(name, text, used):
 # 段階の受け取られ方の章から、まとめのページ（一覧）へ飛ぶ一文（2026-12-10・pjdhiro「一覧を見たいときにすぐ飛べるように」）。
 # 章ごとに一度だけ、章の最後の言葉の表のすぐ後に置く。表の無い章（工事中）は、<!--CP:stage-reception--> を手がかりに章の終わりに置く。
 # 一覧に出る言葉なら、その言葉の畳み（#msw-word-<id>）へ張る。写し（rendered/word-<id>.md）には入れない（日付を進めない）。
-LIST_LINK = "他の単語は、[心の状態で言葉はどう誤解されるのか](mind-state-words.html{anchor})で見られます。"
+LIST_LINK = "他の単語は、[心の状態で誤解される言葉の案内](mind-state-words.html{anchor})で見られます。"
 LIST_MARK = re.compile(r"<!--MSW-LIST-LINK:([a-z0-9-]*)-->")
 STAGE_CP = "<!--CP:stage-reception-->"
 STAGE_HEADS = ("受け取られ", "段階によって", "段階ごと")

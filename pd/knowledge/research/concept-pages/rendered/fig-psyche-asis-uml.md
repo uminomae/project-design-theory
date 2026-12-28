@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（クラスの操作と、操作が頼るページ）
 - ページの種類（ナレッジタイプ）：やり方（proc）
 - クラス：「心の現状分析手法」
-- 操作：「1. 見る側の心を初期化する」「2. 相手に溶け込む」「3. 出来事を、性格と発達に照らし合わせる」「4. 現象を内部要因と外部要因に分ける」「5. 三つの軸でモデル化する」
+- 操作：「1. 見る側の心を初期化する」「2. 相手に溶け込む」「3. 出来事を、性格と発達に照らし合わせる」「4. 現象を内部要因と外部要因に分ける」「5. 力動で見る」
 - クラスを形にするページ：このページ（概念ページは無い）
 - 行う人：「分析する人」。向ける相手：「見る側の心」・「相手」・「発言や行動などの出来事」・「現象」・「心の動き」
 - 読み取り元：operations の印と、章・表
@@ -14,7 +14,7 @@
 <p class="fig-title"><b>心の現状分析手法を、一つのクラスとして描いた図</b> <a class="info-i" href="#fig-psyche-asis-uml-props" aria-label="心の現状分析手法を、一つのクラスとして描いた図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-psyche-asis-uml" data-zoom data-zoom-title="心の現状分析手法を、一つのクラスとして描いた図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 986" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="心の現状分析手法を一つのクラスとして描いた図。行う人は、分析する人。操作は五つで、便宜上、順に番号を付ける。1 見る側の心を初期化する（向ける先は、見る側の心）、2 相手に溶け込む（相手）、3 出来事を性格と発達に照らし合わせる（発言や行動などの出来事）、4 現象を内部要因と外部要因に分ける（現象）、5 三つの軸でモデル化する（心の動き）。左に、それぞれの章が案内するページが並ぶ。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 986" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="心の現状分析手法を一つのクラスとして描いた図。行う人は、分析する人。操作は五つで、便宜上、順に番号を付ける。1 見る側の心を初期化する（向ける先は、見る側の心）、2 相手に溶け込む（相手）、3 出来事を性格と発達に照らし合わせる（発言や行動などの出来事）、4 現象を内部要因と外部要因に分ける（現象）、5 力動で見る（心の動き）。左に、それぞれの章が案内するページが並ぶ。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="30" y="174" font-size="17" fill="#64748b">各章が案内するページ 14 枚</text>
 <a class="uml-link" href="metacognition.html" aria-label="「メタ認知とは」のページへ"><title>「メタ認知とは」のページへ</title>
@@ -67,9 +67,9 @@
 <text class="uml-link__name" x="40" y="705" font-size="15" fill="#0f172a">心理的防衛機制とは</text>
 <path transform="translate(310 680) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="mind-state-words.html" aria-label="「心の状態で言葉はどう誤解されるのか」のページへ"><title>「心の状態で言葉はどう誤解されるのか」のページへ</title>
+<a class="uml-link" href="mind-state-words.html" aria-label="「心の状態で誤解される言葉の案内」のページへ"><title>「心の状態で誤解される言葉の案内」のページへ</title>
 <rect x="30" y="730" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text class="uml-link__name" x="40" y="759" font-size="15" fill="#0f172a">心の状態で言葉はどう誤解されるのか</text>
+<text class="uml-link__name" x="40" y="759" font-size="15" fill="#0f172a">心の状態で誤解される言葉の案内</text>
 <path transform="translate(310 734) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <a class="uml-link" href="anxiety.html" aria-label="「不安とは」のページへ"><title>「不安とは」のページへ</title>
@@ -141,9 +141,9 @@
 <text class="uml-link__name" x="616" y="643.5" font-size="18" fill="#0f172a">4. 現象を内部要因と外部要因に分ける(現象)</text>
 </a>
 <rect x="600" y="673.5" width="6" height="22" fill="#0e7490"/>
-<a class="uml-link" href="#pjdhiro-は三つの軸でモデル化する--力動" aria-label="「5. 三つの軸でモデル化する」の章へ"><title>「5. 三つの軸でモデル化する」の章へ</title>
+<a class="uml-link" href="#pjdhiro-は力動で見る--三つの軸" aria-label="「5. 力動で見る」の章へ"><title>「5. 力動で見る」の章へ</title>
 <rect class="uml-link__hit" x="607" y="663.5" width="626" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="616" y="690.5" font-size="18" fill="#0f172a">5. 三つの軸でモデル化する(心の動き)</text>
+<text class="uml-link__name" x="616" y="690.5" font-size="18" fill="#0f172a">5. 力動で見る(心の動き)</text>
 </a>
 <g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="920.0" cy="24" r="11"/><path d="M920.0,35 V64 M900.0,46 H940.0 M920.0,64 L905.0,86 M920.0,64 L935.0,86"/></g>
 <text x="920.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">分析する人</text>

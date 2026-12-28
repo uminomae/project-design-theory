@@ -201,7 +201,7 @@
 このサイトでは、類推やアナロジーと呼ばれるもののうち、構造が似ているものだけを「[構造類似](structural-similarity.html)」と呼び分けています。一つの対象をいくつもの見方で見る「[群盲象を評す](blind-men-elephant.html)」とも分けて、三つの違いを「[群盲象を評す・類推と、どう違うか](structural-similarity.html#ss-facets)」で並べています。
 <!--UML:assoc 構造類似 | 類推・アナロジーのうち、構造が似ているもの-->
 
-推論の形の分け方は「[推論とは](reasoning.html)」に、頭の能力がどう分けられ、測られてきたかは「[頭脳の能力とされてきたもの](cognitive-abilities.html)」にあります。仮説を立てる思考は「[仮説思考とは](hypothesis-thinking.html)」と「[パースの創造的な愛とアブダクションを、Love と呼びたいもので読む](peirce-love-abduction.html)」に、新しい考えを生み、確かめ、よくしていく力の全体は「[創造的思考とは](creative-thinking.html)」にあります。類推は、推論の形の一つとして「[推論とは](reasoning.html)」の下に、推論は「[思考とは](thinking.html)」の下に置いています。
+推論の形の分け方は「[推論とは](reasoning.html)」に、頭の能力がどう分けられ、測られてきたかは「[頭脳の能力の案内](cognitive-abilities.html)」にあります。仮説を立てる思考は「[仮説思考とは](hypothesis-thinking.html)」と「[パースの創造的な愛とアブダクションを、Love と呼びたいもので読む](peirce-love-abduction.html)」に、新しい考えを生み、確かめ、よくしていく力の全体は「[創造的思考とは](creative-thinking.html)」にあります。類推は、推論の形の一つとして「[推論とは](reasoning.html)」の下に、推論は「[思考とは](thinking.html)」の下に置いています。
 <!--UML:assoc 推論 | 類推を、推論の形の一つとしてその下に置く-->
 <!--UML:assoc 仮説思考 | 仮説を立てる思考-->
 <!--UML:assoc 創造的思考 | 新しい考えを生み、確かめ、よくしていく力の全体-->

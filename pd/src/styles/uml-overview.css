@@ -29,6 +29,7 @@
 .pr-see { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px 20px; align-items: start; }
 .pr-flat { overflow: auto; height: min(100cqw, 86vh); border: 1px solid var(--glass-border-faint); border-radius: 8px; background: var(--pr-bg); }
 .pr-flat svg { display: block; width: 100%; height: 100%; max-width: none; margin: auto; fill: currentColor; }
+@media (hover: none) { .uo-hint { display: none; } } /* キーボードの無い画面では出さない */
 .pr-flat.is-big svg { width: 2100px; height: 2100px; }
 .pr-ring { fill: none; stroke: currentColor; stroke-opacity: 0.2; }
 .pr-line { fill: none; stroke: currentColor; stroke-width: 1.5; stroke-opacity: 0.34; }

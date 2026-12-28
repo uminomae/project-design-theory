@@ -1,4 +1,4 @@
-# 自我を見るページ
+# 自我の案内
 
 <div class="reader-lead glow-card" id="sslf-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が、自我に関わるページを集めて並べ、どこから読むかを案内しています。</p>
@@ -11,7 +11,7 @@
 
 このページは、自我に関わるモジュールの並びです。自我がどう育つか、見る私と見られる私、自分と自分でないものの分かれ目、それを観る見方の順に並べます。一つずつ、単独で読めます。
 
-ほかの並びは、[心の動きを見るページ](shelf-mind.html)・[能力とは](abilities.html)・[Love と駆動源を見るページ](shelf-love.html)・[数と回転を見るページ](shelf-number.html)・[経営学と金融を見るページ](shelf-org.html)・[AI 社会の諸問題](shelf-ai-society.html)・[原典を日本語で読む](shelf-translations.html)です。
+ほかの並びは、[心の動きの案内](shelf-mind.html)・[能力の案内](abilities.html)・[Love と駆動源の案内](shelf-love.html)・[数と回転の案内](shelf-number.html)・[経営学と金融の案内](shelf-org.html)・[AI 社会の諸問題の案内](shelf-ai-society.html)・[原典の日本語訳の案内](shelf-translations.html)です。
 
 ## 自我が育つ道すじ
 

@@ -1,6 +1,6 @@
 # knowledge/raw manifest
 
-**更新日**: 2026-12-23
+**更新日**: 2026-12-25
 **起点**: cs#205, cs#207, cs#214, cs#215, cs#220
 
 原典は source 単位で追跡する。**完了条件は D01-D30 の全領域で source 行が実データに置き換わること**。
@@ -11,13 +11,13 @@
 
 ## 集計
 
-2026-12-24（#233）に、下の表の行から数え直した。その前に数えたのは 2026-11-10（#111）。
+2026-12-25（#233）に、下の表の行から数え直した。その前に数えたのは 2026-11-10（#111）。
 
 - 台帳の行: 893本（30 分野。類似論文 `[similar-papers]` 143本を含む。類似論文を除くと 750本で、どの分野も 15本以上）
 - `raw-confirmed`（原典の本文の写しを手元に保存した）: 335本
-- `url-verified`（OA の URL で本文を開けることを確かめた）: 258本
-- **原典の本文に届いたもの**: 593本（raw-confirmed 335 + url-verified 258）
-- `citation-only`（書誌だけ）: 184本
+- `url-verified`（OA の URL で本文を開けることを確かめた）: 260本
+- **原典の本文に届いたもの**: 595本（raw-confirmed 335 + url-verified 260）
+- `citation-only`（書誌だけ）: 182本
 - `blocked-access`（取得を試して、取れなかった）: 116本
   - うち `[no-oa]`（書籍・規格書ほか、OA の版が無い）: 53本
   - うち `[phase-1-exhausted]`（論文。有料の壁で取れなかった）: 20本
@@ -635,12 +635,12 @@
 | D20-S01 | D20 | `citation-only` | Hart, H.L.A. (1961). *The Concept of Law*. Clarendon Press. | — | `evidence/evidence-D20-law-politics.md` | OA: https://archive.org/details/conceptoflaw00hart (IA) [cs#226-screen 2026-04-24] primary/secondary rules は束段階中心、場・波・縁・渦の構造類似薄 → citation-only |
 | D20-S02 | D20 | `citation-only` | Easton, D. (1965). *A Systems Analysis of Political Life*. Wiley. | — | `evidence/evidence-D20-law-politics.md` | OA: https://archive.org/details/systemsanalysiso00east (IA borrow-only) [cs#226-screen 2026-04-25] 取得経路 6 件全失敗: archive.org 1965 書籍 access-restricted、OCR text gz "Item not available"、Easton 1969 APSR (Leiden mirror) bot blocked、Cambridge core HTTP 500、Easton 1957 World Politics oa_status=closed、unpaywall/OpenAlex 代替なし。D20 は既に 8 source-notes (D20-S03 Ostrom 1990 / S04 Sieyes / S06 IDEA / S07 UNCITRAL / S08 Singapore / S13 Holling 1973 / S14 Folke 2005 / S16 Friston 2013) で 5段階構造類似カバー済、Easton 系統論は D20-S13/S14 の adaptive governance 系統で機能的代替 → citation-only 降格 |
 | D20-S03 | D20 | `raw-confirmed` | Ostrom, E. (1990). *Governing the Commons*. CUP. | `knowledge/raw/D20_ostrom_1990_governing-the-commons.pdf` | `evidence/evidence-D20-law-politics.md` | Internet Archive open item `Governing_the_Commons.pdf` で HTTP 200 application/pdf。実 PDF を保存。利用者が上げた資料 `governingthecommons`（2020）・`governing-the-commons`（2025）の PDF と MD5 が一致（図書館の走査ではない。上げた人と権利は未確認。evidence では未照合。#73 2026-11-09） |
-| D20-S04 | D20 | `url-verified` | Sieyès, E. J. (1789). *What Is the Third Estate?* | — | `evidence/evidence-D20-law-politics.md` | OA: https://archive.org/download/questcequeletie00sieygoog/questcequeletie00sieygoog.pdf (IA, HTTP 200 PDF confirmed) |
+| D20-S04 | D20 | `url-verified` | Sieyès, E. J. (1789). *Qu'est-ce que le Tiers État?*（読んだのは 1822 年の新版。英題 *What Is the Third Estate?*） | — | `evidence/evidence-D20-law-politics.md` | OA: https://archive.org/download/questcequeletie00sieygoog/questcequeletie00sieygoog.pdf (IA, HTTP 200 PDF confirmed) |
 | D20-S05 | D20 | `blocked-access` | Schmitt, C. (1928). *Verfassungslehre*. Duncker & Humblot. | — | `evidence/evidence-D20-law-politics.md` | [no-oa] 書籍。OA版なし |
 | D20-S06 | D20 | `raw-confirmed` | International IDEA (2011), A Practical Guide to Constitution Building | `knowledge/raw/D20_idea_2011_practical-guide-constitution-building.pdf` | `evidence/evidence-D20-law-politics.md` | International IDEA official PDF route で実 PDF を保存 |
 | D20-S07 | D20 | `raw-confirmed` | UNCITRAL (2021). Mediation Rules. | `knowledge/raw/D20_uncitral_2021_mediation-rules.pdf` | `evidence/evidence-D20-law-politics.md` | uncitral.un.org 公式 (手動DL) |
 | D20-S08 | D20 | `raw-confirmed` | United Nations (2018). Singapore Convention on Mediation. | `knowledge/raw/D20_singapore-convention_2018_mediation.pdf` | `evidence/evidence-D20-law-politics.md` | uncitral.un.org 公式 (手動DL) |
-| D20-S09 | D20 | `citation-only` | Krasner, S.D. (1982). Structural Causes and Regime Consequences. *IO* 36(2), 185-205. | — | `evidence/evidence-D20-law-politics.md` | DOI: 10.1017/S0020818300018920。OA: https://pos-graduacao.uepb.edu.br/ppgri/files/2016/02/Krasner-Structural-Causes-and-Regime-Consequencies-Regime-as-Intervening-Variables.pdf [cs#226-screen 2026-04-24] regime 概念（束段階）一点集中、他段階中程度。D20-S10 Keohane 1984 も同系列で重複 → citation-only。2026-11-08（#73）：uepb の写しは 502 を返した。ポルトガル語訳は D20-S17 |
+| D20-S09 | D20 | `url-verified` | Krasner, S.D. (1982). Structural Causes and Regime Consequences. *IO* 36(2), 185-205. | — | `evidence/evidence-D20-law-politics.md` | DOI: 10.1017/S0020818300018920。OA: https://pos-graduacao.uepb.edu.br/ppgri/files/2016/02/Krasner-Structural-Causes-and-Regime-Consequencies-Regime-as-Intervening-Variables.pdf [cs#226-screen 2026-04-24] regime 概念（束段階）一点集中、他段階中程度。D20-S10 Keohane 1984 も同系列で重複 → citation-only。2026-11-08（#73）：uepb の写しは 502 を返した。ポルトガル語訳は D20-S17。2026-12-25（#233）：uepb の写しが開き、英語の誌面で本文を照合した |
 | D20-S10 | D20 | `citation-only` | Keohane, R.O. (1984). *After Hegemony*. Princeton UP. | — | `evidence/evidence-D20-law-politics.md` | OA: https://archive.org/details/afterhegemonycoo00keoh (IA) [cs#226-screen 2026-04-24] 国際協調理論（束寄り）、D20-S11 Ostrom 2008 Polycentric (Tier1 精読) が多階層論として上位互換 → citation-only |
 | D20-S11 | D20 | `citation-only` | Ostrom (2008). Polycentric Systems. SSRN. | — | `evidence/evidence-D20-law-politics.md` | [similar-papers] new. Stage 1-5: ポリセントリック・ガバナンス。OA: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1304697 [cs#226-screen 2026-04-25] SSRN 直接 Cloudflare 403、wayback 2017-2025 全 capture が login interstitial 302 で PDF 実体取得不能。Indiana U / unpaywall / OpenAlex / S2 でも代替 OA 未発見。同 polycentric テーマは D20-S03 Ostrom 1990 *Governing the Commons*（精読済み・raw-confirmed）が design principles を含む権威版でカバー、D20-S14 Folke 2005（精読済み・raw-confirmed）が multilevel polycentric adaptive governance を補完 → citation-only 降格 |
 | D20-S13 | D20 | `raw-confirmed` | Holling (1973). Resilience and Stability of Ecological Systems. *Ann. Rev. Ecol. Syst.* 4. | `knowledge/raw/D12_holling_1973_resilience-stability.pdf` | `evidence/evidence-D20-law-politics.md` | [similar-papers] new. Stage 1-4 (D20視点で 1場・5束 強). 同 PDF を D12-S03 で生態学視点既読、D20-S13 で法・政治視点（adaptive governance / polycentric 制度設計の源流）として再精読。OA: http://pure.iiasa.ac.at/id/eprint/26/1/RP-73-003.pdf |
@@ -650,7 +650,7 @@
 | D20-S17 | D20 | `url-verified` | Krasner, S. D. (2012). Causas estruturais e consequências dos regimes internacionais: regimes como variáveis intervenientes. *Revista de Sociologia e Política* 20(42), 93–110（1982 年の論文の訳。訳者 D. Guimarães・F. Guimarães・G. B. de Lacerda） | — | `evidence/evidence-D20-law-politics.md` | https://www.redalyc.org/pdf/238/23823143008.pdf （Redalyc の OA。ライセンスは未確認）。url-verified（訳）。#73 の照合で足した（2026-11-08） |
 | D20-S18 | D20 | `blocked-access` | Teitel, R. G. (2003). Transitional justice genealogy. *Harvard Human Rights Journal* 16, 69–94 | — | `evidence/evidence-D20-law-politics.md` | https://digitalcommons.nyls.edu/cgi/viewcontent.cgi?article=1339&context=fac_articles_chapters （機関リポジトリ。自動取得を確かめる画面を返すので、ブラウザでの保存が要る）。blocked-access。#73 の照合で足した（2026-11-08） |
 | D20-S19 | D20 | `url-verified` | ICTJ. What is Transitional Justice?（ウェブページ。日付なし） | — | `evidence/evidence-D20-law-politics.md` | https://www.ictj.org/what-transitional-justice。url-verified。#73 の照合で足した（2026-11-08） |
-| D20-S20 | D20 | `citation-only` | UNCITRAL (2021). *UNCITRAL Notes on Mediation*（報告の「異なる段階で成功裏に利用可能」の出どころの見込み） | — | `evidence/evidence-D20-law-politics.md` | 取得先を探していない。citation-only。#73 の照合で足した（2026-11-08） |
+| D20-S20 | D20 | `url-verified` | UNCITRAL (2021). *UNCITRAL Notes on Mediation*（報告の「異なる段階で成功裏に利用可能」の出どころ。第 16 段落、p.6） | — | `evidence/evidence-D20-law-politics.md` | OA: https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/mediation_notes.pdf 。#73 の照合で足した（2026-11-08）。2026-12-25（#233）に開いて本文を照合した |
 | D20-S21 | D20 | `citation-only` | Rawls, J. (1971). *A Theory of Justice*. Harvard University Press | — | `evidence/evidence-D20-law-politics.md` | 本文 OA なし。citation-only。#73 の照合で足した（2026-11-08） |
 | D20-S22 | D20 | `citation-only` | Habermas, J. (1992). *Faktizität und Geltung*. Suhrkamp（英訳 1996, MIT Press） | — | `evidence/evidence-D20-law-politics.md` | 本文 OA なし。citation-only。#73 の照合で足した（2026-11-08） |
 | D20-S23 | D20 | `citation-only` | Kingdon, J. W. (1984). *Agendas, Alternatives, and Public Policies*. Little, Brown | — | `evidence/evidence-D20-law-politics.md` | 本文 OA なし。citation-only。#73 の照合で足した（2026-11-08） |

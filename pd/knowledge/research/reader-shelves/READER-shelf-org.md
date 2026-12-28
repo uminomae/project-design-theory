@@ -1,4 +1,4 @@
-# 経営学と金融を見るページ
+# 経営学と金融の案内
 
 <div class="reader-lead glow-card" id="sorg-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が、プロジェクトの語の定義と、経営学と金融の見方を扱うページを集めて並べ、どこから読むかを案内しています。</p>
@@ -13,7 +13,7 @@
 
 チームの大きさを数で見る読み物（なぜ 3 と 7 だけが特別なのか）は、HOME の[探索ログ](../index.html#questions)に並べています。
 
-ほかの並びは、[心の動きを見るページ](shelf-mind.html)・[自我を見るページ](shelf-self.html)・[能力とは](abilities.html)・[Love と駆動源を見るページ](shelf-love.html)・[数と回転を見るページ](shelf-number.html)・[AI 社会の諸問題](shelf-ai-society.html)・[原典を日本語で読む](shelf-translations.html)です。
+ほかの並びは、[心の動きの案内](shelf-mind.html)・[自我の案内](shelf-self.html)・[能力の案内](abilities.html)・[Love と駆動源の案内](shelf-love.html)・[数と回転の案内](shelf-number.html)・[AI 社会の諸問題の案内](shelf-ai-society.html)・[原典の日本語訳の案内](shelf-translations.html)です。
 
 ## プロジェクトの語
 

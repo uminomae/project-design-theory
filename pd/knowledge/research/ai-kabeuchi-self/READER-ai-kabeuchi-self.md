@@ -216,11 +216,11 @@ Claude が驚いたのは、まだ解けていない問いが、片づけるも�
 
 （「[私というアプリを、読めるようにした一年](../reader/love-trajectory.html#lt-name)」）
 
-書き出した見方も、まず自分に当てて鍛えています。pjdhiro は、自分や目の前の人の心のいまを見るやり方を、五つの見方（初期化する[止観](../reader/shikan.html)・溶け込む・照らし合わせる・要因に分ける・モデル化する）として、一つのページに書き出しています。そのページには、このやり方を鍛えるには実際に実装してみるのがよく、その一つが、自分をデバッグする・リファクタリングすることだ、という pjdhiro の見方も置いています。そのページは、直せるのは、対象として見られるようになった所の一部だ、とも書いています。
+書き出した見方も、まず自分に当てて鍛えています。pjdhiro は、自分や目の前の人の心のいまを見るやり方を、五つの見方（初期化する[止観](../reader/shikan.html)・溶け込む・照らし合わせる・要因に分ける・力動で見る）として、一つのページに書き出しています。そのページには、このやり方を鍛えるには実際に実装してみるのがよく、その一つが、自分をデバッグする・リファクタリングすることだ、という pjdhiro の見方も置いています。そのページは、直せるのは、対象として見られるようになった所の一部だ、とも書いています。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/psyche-asis.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（私の場合）</span><span class="reader-linkcard__sub">初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する。自分や目の前の人の心のいまを見る、pjdhiro のやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（私の場合）</span><span class="reader-linkcard__sub">初期化する・溶け込む・照らし合わせる・要因に分ける・力動で見る。自分や目の前の人の心のいまを見る、pjdhiro のやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
 </a>
 </div>
 
@@ -332,6 +332,6 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab.html?cat=ai-kabeuchi">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方 ノート集</span><span class="reader-linkcard__sub">プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの一覧。カテゴリで絞り、語で探し、並べ替えられます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html?cat=ai-kabeuchi</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方の案内</span><span class="reader-linkcard__sub">プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの一覧。カテゴリで絞り、語で探し、並べ替えられます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html?cat=ai-kabeuchi</span></span>
 </a>
 </div>
