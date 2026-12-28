@@ -76,7 +76,7 @@ struct 手がかり {                          // 「何を返すか」の節の
 | 2 溶け込む | empathy・self-other-boundary・falling・ninja-mind | 性質（入力・処理）に近い |
 | 3 照らし合わせる | enneagram・developmental-stages・personality・defense-mechanisms・fear-stages-use・mind-state-words | クラスが持つものでなく、照らすときに渡す表（引数・参照）に近い |
 | 4 要因に分ける（穴・圧・耐性） | developmental-stages・mind-state-words・ninja-mind | 穴と耐性は相手の側の状態、圧は環境。どれも感情処理の性質ではなく、見る先の性質 |
-| 5 モデル化する（力動） | defense-mechanisms・trust・anxiety・emotional-processing | 三つの軸のモデルは、返す仮説の形 |
+| 5 力動で見る | defense-mechanisms・trust・anxiety・emotional-processing | 三つの軸のモデルは、返す仮説の形 |
 
 ### 破れた所
 

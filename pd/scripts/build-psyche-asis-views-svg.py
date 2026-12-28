@@ -31,14 +31,14 @@ BANDS = [
     ("1", 352, "in", "proc"),    # 初期化する：基準に整え、入ってくる変化と処理をそこからのずれとして見る
     ("4", 376, "proc", "proc"),  # 要因に分ける：分析の芯
     ("3", 400, "proc", "out"),   # 照らし合わせる：処理から出力まで
-    ("5", 424, "proc", "out"),   # モデル化する：処理から出力まで
+    ("5", 424, "proc", "out"),   # 力動で見る：処理から出力まで
 ]
 
 T = {
     "ja": {
         "title": "心の現状分析手法の五つの見方を、デザインフローの骨格に置いた図",
         "desc": ("自分の枠の中で、入力・処理・出力の頭・心・身体の円の右に、見方ごとの縦の帯が並ぶ。1 初期化するは入力から処理まで、"
-                 "4 要因に分けるは処理、3 照らし合わせると 5 モデル化するは処理から出力までにかかる。2 溶け込むは、自分と外部・環境の境の、"
+                 "4 要因に分けるは処理、3 照らし合わせると 5 力動で見るは処理から出力までにかかる。2 溶け込むは、自分と外部・環境の境の、"
                  "入力の矢印の上にあり、相手は環境の側にいる。見方の帯から作業の箱の「現状を分析する」へ太い矢印が向かう。"
                  "構想する〜実行するを点線で囲み、その右に対処（対処の章）を添える。対処は出力の手前の、作業にかかる。"),
         "heading": "この図は、プロジェクトデザインのフローの上で、このページがどこに当たるかを示します",
@@ -51,7 +51,7 @@ T = {
             ("2", "溶け込む — 自他の境を薄くする（相手を見るときだけ）"),
             ("3", "照らし合わせる — エニアグラム・自我の発達段階"),
             ("4", "要因に分ける — 穴・耐性（内）／圧（外）"),
-            ("5", "モデル化する — 力動の三つの軸"),
+            ("5", "力動で見る — 三つの軸"),
         ],
         "legend_note": ["自分の心を見るとき（自己分析）は、2 を外した四つ。"],
         "hold": ["抱持が要る", "わからなさに耐える"],
@@ -60,7 +60,7 @@ T = {
     "en": {
         "title": "The five views of the method, placed on the skeleton of the design flow",
         "desc": ("Inside the Self frame, vertical bands stand to the right of the head-heart-body circles for input, processing and output. "
-                 "1 initialize covers input to processing, 4 split into factors covers processing, and 3 match and 5 model cover processing to output. "
+                 "1 initialize covers input to processing, 4 split into factors covers processing, and 3 match and 5 look at the dynamics cover processing to output. "
                  "2 merge sits on the input arrow at the border between the Self and the environment, where the other person is. "
                  "A thick arrow runs from the bands to Analyze in the work box. A dashed line around Envision to Execute is marked Responses "
                  "(related links): responses apply to the work, before the output."),
@@ -74,7 +74,7 @@ T = {
             ("2", "Merge — thin the self–other border (only for another person)"),
             ("3", "Match — Enneagram, developmental stages"),
             ("4", "Split into factors — holes, tolerance (inner) / pressure (outer)"),
-            ("5", "Model — the three axes of dynamics"),
+            ("5", "Look at the dynamics — three axes"),
         ],
         "legend_note": ["To look at your own mind, use the four without 2."],
         "hold": ["Holding:", "bear not knowing"],
