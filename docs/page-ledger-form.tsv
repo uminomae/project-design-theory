@@ -1,0 +1,6 @@
+# 形式だけのレビュー（様式・文章量・表記と部品）を回した記録。中身のレビュー（pd/content/reviews.json）とは別で、帯の「最終レビュー」は進めない。列：ページ（repo の根からの道）・日付・版（英語版と入口は -）・commit・メモ。新しい行を下に足す（scripts/page-ledger.py form）
+pd/reader/psychological-well-being.html	2026-12-28	1.043	df567697dee31249567f43c041f758db6205f3fc	最初の束
+pd/reader/project-management.html	2026-12-28	1.037	df567697dee31249567f43c041f758db6205f3fc	最初の束
+pd/reader/emotion-history.html	2026-12-28	1.027	df567697dee31249567f43c041f758db6205f3fc	最初の束
+pd/reader/situation-analysis.html	2026-12-28	1.033	df567697dee31249567f43c041f758db6205f3fc	最初の束
+pd/reader/production-apparatus.html	2026-12-28	1.045	df567697dee31249567f43c041f758db6205f3fc	最初の束
