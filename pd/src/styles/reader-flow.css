@@ -979,9 +979,10 @@ body.reader-flow .ah-ref__kind {
     font-weight: 600;
 }
 body.reader-flow .reader-article a.info-i[href]:not(.reader-linkcard):not(.ac-card)::after { content: none; }  /* 読み方をほかのページから呼ぶ i にも、行き先の紙の印を重ねない（2026-12-25） */
-/* プロパティの印（試し・2026-12-28）：段落の下と章題の隣に置く、丸囲みの札。文の中には入れない。
+/* プロパティの印（試し・2026-12-28）：段落の下は丸囲みの札、章題の隣は i。文の中には入れない。
    リンク（紺と下線）と混ざらないよう、色は金にし、下線を引かない。字は CSS で描く（目次と検索の本文に混ざらない） */
-.reader-article p.uml-props { margin: -0.8rem 0 0.9rem; line-height: 1; }
+.reader-article p.uml-props { display: flex; align-items: center; gap: 0.6em; margin: -0.8rem 0 0.9rem; line-height: 1.5; }
+.reader-article .uml-props__names { color: var(--mid); font-family: var(--sans); font-size: 0.75rem; }
 body.reader-flow .reader-article a.uml-prop {
     display: inline-flex;
     align-items: center;
@@ -1005,6 +1006,6 @@ body.reader-flow .reader-article a.uml-prop::before {
 }
 body.reader-flow .reader-article a.uml-prop:hover::before,
 body.reader-flow .reader-article a.uml-prop:focus-visible::before { background: var(--gold); border-color: var(--gold); color: var(--white); }
-body.reader-flow details.sec > summary > a.uml-prop { margin-left: 0.8em; vertical-align: 0.15em; }
+.reader-article a.info-i.uml-props-i { flex: none; margin-left: 0.6em; color: var(--gold); border-color: var(--gold); }
 .reader-article a.info-i:hover,
 .reader-article a.info-i:focus-visible { color: var(--text, inherit); border-color: currentColor; }
