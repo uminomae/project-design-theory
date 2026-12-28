@@ -27,3 +27,5 @@
 間に置く表がどう働くかは、「[プロジェクトのデザインパターン：アダプター](../../../reader/project-pattern-adapter.html)」にあります。
 
 第1条の論の骨組み・固さ・次に決めることは、`NOTE-article-1.md` に置く（2026-12-28）。
+
+条のページを書く前に、DS-120 の当たる節を、手元の写し `pd/knowledge/raw/digital-agency-2026-ds120-md/`（本体の checkout だけにあり、git に入らない。入口は `README.md`、12箇条のある企画の章は `04-ch04.md`）で通して読む（2026-12-28）。
