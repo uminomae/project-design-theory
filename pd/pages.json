@@ -1905,7 +1905,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "glossgroup",
    "status": "beta",
-   "version": "1.044",
+   "version": "1.045",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
@@ -3356,7 +3356,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.010",
+   "version": "1.011",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
@@ -4016,7 +4016,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.056",
+   "version": "1.057",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -4039,14 +4039,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/guide-charter.html",
    "path": "pd/reader/guide-charter.html",
-   "title": "総務省の「プロジェクト憲章の作成」に接続する — 四つのワークから、このサイトのページへ | プロジェクトデザイン",
+   "title": "「プロジェクト憲章の作成」から引く、このサイトの案内 — 総務省の実践ガイドの四つのワークごとに、読むページを並べる | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.001",
+   "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/project-guides.html"
@@ -4069,14 +4069,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/guide-da.html",
    "path": "pd/reader/guide-da.html",
-   "title": "PMI の Disciplined Agile に接続する — 約束と目標の一覧から、このサイトのページへ | プロジェクトデザイン",
+   "title": "Disciplined Agile から引く、このサイトの案内 — PMI の約束と目標ごとに、読むページを並べる | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.002",
+   "version": "1.003",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/project-guides.html"
@@ -4099,14 +4099,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/guide-ds120.html",
    "path": "pd/reader/guide-ds120.html",
-   "title": "デジタル庁の DS-120 に接続する — 実践ガイドブックの Step から、このサイトのページへ | プロジェクトデザイン",
+   "title": "DS-120 から引く、このサイトの案内 — デジタル庁の実践ガイドブックの Step ごとに、読むページを並べる | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.003",
+   "version": "1.004",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/project-guides.html"
@@ -4135,14 +4135,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/guide-essence.html",
    "path": "pd/reader/guide-essence.html",
-   "title": "OMG の Essence に接続する — Essence 1.2 の目次から、このサイトのページへ | プロジェクトデザイン",
+   "title": "Essence から引く、このサイトの案内 — OMG の規格 Essence 1.2 の節ごとに、読むページを並べる | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.003",
+   "version": "1.004",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/project-guides.html"
@@ -4171,14 +4171,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/guide-icb4.html",
    "path": "pd/reader/guide-icb4.html",
-   "title": "IPMA の ICB4 に接続する — 能力の要素の番号から、このサイトのページへ | プロジェクトデザイン",
+   "title": "ICB4 から引く、このサイトの案内 — IPMA の能力の要素ごとに、読むページを並べる | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.001",
+   "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/project-guides.html"
@@ -4212,14 +4212,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/guide-pm2.html",
    "path": "pd/reader/guide-pm2.html",
-   "title": "欧州委員会の PM² に接続する — PM² 概要の目次から、このサイトのページへ | プロジェクトデザイン",
+   "title": "PM² から引く、このサイトの案内 — 欧州委員会の PM² 概要の節ごとに、読むページを並べる | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.001",
+   "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/project-guides.html"
@@ -4243,14 +4243,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/guide-praxis.html",
    "path": "pd/reader/guide-praxis.html",
-   "title": "Praxis Framework に接続する — 人に関わる項目から、このサイトのページへ | プロジェクトデザイン",
+   "title": "Praxis Framework から引く、このサイトの案内 — 人に関わる項目ごとに、読むページを並べる | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.001",
+   "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/project-guides.html"
@@ -4916,7 +4916,7 @@
    "authorship": "claude-request",
    "ditaType": "pdInquiry",
    "status": "draft",
-   "version": "1.214",
+   "version": "1.215",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
@@ -5597,7 +5597,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.007",
+   "version": "1.008",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs.html",
@@ -5672,7 +5672,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.006",
+   "version": "1.007",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs.html",
@@ -5746,7 +5746,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.027",
+   "version": "1.028",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/as/",
@@ -5956,7 +5956,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.008",
+   "version": "1.009",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs.html",
@@ -6365,7 +6365,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdCatalog",
    "status": "beta",
-   "version": "1.032",
+   "version": "1.033",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
@@ -7722,7 +7722,7 @@
    "authorship": "claude-request",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.009",
+   "version": "1.010",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/guide-charter.html",
@@ -8469,7 +8469,7 @@
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.005",
+   "version": "1.006",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/project-guides.html",
@@ -8734,7 +8734,7 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.003",
+   "version": "1.004",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html"
@@ -8773,7 +8773,7 @@
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.008",
+   "version": "1.009",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/guide-ds120.html",
@@ -10283,7 +10283,7 @@
    "authorship": "claude-request",
    "ditaType": "task",
    "status": "draft",
-   "version": "1.040",
+   "version": "1.041",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
@@ -11511,7 +11511,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.002",
+   "version": "1.003",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",

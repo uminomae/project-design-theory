@@ -1,4 +1,4 @@
-# PMI の Disciplined Agile に接続する
+# Disciplined Agile から引く、このサイトの案内
 
 <!--ガイドの項目を引き口にして、このサイトの当たるページへつなぐ目次（2026-12-24・#285）。目次なので自分では論じない（DESIGN-page-kinds.md §目次）。形は READER-guide-essence.md と同じ。項目と頁は原本で照らした-->
 

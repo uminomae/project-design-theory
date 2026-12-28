@@ -544,9 +544,9 @@
 <rect x="680" y="2082.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
 <text class="uml-link__name" x="687" y="2095.7" font-size="13" fill="#0f172a">プロジェクトとは</text>
 </a>
-<a class="uml-link" href="guide-praxis.html" aria-label="「Praxis Framework に接続する」のページへ"><title>「Praxis Framework に接続する」のページへ</title>
+<a class="uml-link" href="guide-praxis.html" aria-label="「Praxis Framework から引く、このサイトの案内」のページへ"><title>「Praxis Framework から引く、このサイトの案内」のページへ</title>
 <rect x="1010" y="2103.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
-<text class="uml-link__name" x="1017" y="2116.7" font-size="13" fill="#0f172a">Praxis Framework に接続する</text>
+<text class="uml-link__name" x="1017" y="2115.8" font-size="10.7" fill="#0f172a">Praxis Framework から引く、このサイトの案内</text>
 </a>
 <path d="M942,2112.0 C976,2112.0 976,2112.0 1010,2112.0" fill="none" stroke="#475569" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
 <a class="uml-link" href="project-guides.html" aria-label="「プロジェクトを設計する人のためのガイド」のページへ"><title>「プロジェクトを設計する人のためのガイド」のページへ</title>
@@ -970,9 +970,9 @@
 <rect x="680" y="3468.8" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
 <text class="uml-link__name" x="687" y="3481.9" font-size="13" fill="#0f172a">プロジェクトデザインの方法のデザイン</text>
 </a>
-<a class="uml-link" href="guide-charter.html" aria-label="「総務省の「プロジェクト憲章の作成」に接続する」のページへ"><title>「総務省の「プロジェクト憲章の作成」に接続する」のページへ</title>
+<a class="uml-link" href="guide-charter.html" aria-label="「「プロジェクト憲章の作成」から引く、このサイトの案内」のページへ"><title>「「プロジェクト憲章の作成」から引く、このサイトの案内」のページへ</title>
 <rect x="680" y="3526.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
-<text class="uml-link__name" x="687" y="3539.1" font-size="11.3" fill="#0f172a">総務省の「プロジェクト憲章の作成」に接続する</text>
+<text class="uml-link__name" x="687" y="3538.4" font-size="9.5" fill="#0f172a">「プロジェクト憲章の作成」から引く、このサイトの案内</text>
 </a>
 <a class="uml-link" href="personality.html" aria-label="「性格とは」のページへ"><title>「性格とは」のページへ</title>
 <rect x="1010" y="3547.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
@@ -984,25 +984,25 @@
 </a>
 <path d="M942,3566.5 C976,3566.5 976,3556.0 1010,3556.0" fill="none" stroke="#1d4ed8" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
 <path d="M942,3566.5 C976,3566.5 976,3577.0 1010,3577.0" fill="none" stroke="#0891b2" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<a class="uml-link" href="guide-da.html" aria-label="「PMI の Disciplined Agile に接続する」のページへ"><title>「PMI の Disciplined Agile に接続する」のページへ</title>
+<a class="uml-link" href="guide-da.html" aria-label="「Disciplined Agile から引く、このサイトの案内」のページへ"><title>「Disciplined Agile から引く、このサイトの案内」のページへ</title>
 <rect x="680" y="3558.0" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
-<text class="uml-link__name" x="687" y="3571.0" font-size="12.5" fill="#0f172a">PMI の Disciplined Agile に接続する</text>
+<text class="uml-link__name" x="687" y="3570.3" font-size="10.4" fill="#0f172a">Disciplined Agile から引く、このサイトの案内</text>
 </a>
-<a class="uml-link" href="guide-ds120.html" aria-label="「デジタル庁の DS-120 に接続する」のページへ"><title>「デジタル庁の DS-120 に接続する」のページへ</title>
+<a class="uml-link" href="guide-ds120.html" aria-label="「DS-120 から引く、このサイトの案内」のページへ"><title>「DS-120 から引く、このサイトの案内」のページへ</title>
 <rect x="680" y="3589.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
-<text class="uml-link__name" x="687" y="3602.7" font-size="13" fill="#0f172a">デジタル庁の DS-120 に接続する</text>
+<text class="uml-link__name" x="687" y="3602.7" font-size="13" fill="#0f172a">DS-120 から引く、このサイトの案内</text>
 </a>
-<a class="uml-link" href="guide-essence.html" aria-label="「OMG の Essence に接続する」のページへ"><title>「OMG の Essence に接続する」のページへ</title>
+<a class="uml-link" href="guide-essence.html" aria-label="「Essence から引く、このサイトの案内」のページへ"><title>「Essence から引く、このサイトの案内」のページへ</title>
 <rect x="680" y="3610.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
-<text class="uml-link__name" x="687" y="3623.7" font-size="13" fill="#0f172a">OMG の Essence に接続する</text>
+<text class="uml-link__name" x="687" y="3623.7" font-size="13" fill="#0f172a">Essence から引く、このサイトの案内</text>
 </a>
-<a class="uml-link" href="guide-icb4.html" aria-label="「IPMA の ICB4 に接続する」のページへ"><title>「IPMA の ICB4 に接続する」のページへ</title>
+<a class="uml-link" href="guide-icb4.html" aria-label="「ICB4 から引く、このサイトの案内」のページへ"><title>「ICB4 から引く、このサイトの案内」のページへ</title>
 <rect x="680" y="3631.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
-<text class="uml-link__name" x="687" y="3644.7" font-size="13" fill="#0f172a">IPMA の ICB4 に接続する</text>
+<text class="uml-link__name" x="687" y="3644.7" font-size="13" fill="#0f172a">ICB4 から引く、このサイトの案内</text>
 </a>
-<a class="uml-link" href="guide-pm2.html" aria-label="「欧州委員会の PM² に接続する」のページへ"><title>「欧州委員会の PM² に接続する」のページへ</title>
+<a class="uml-link" href="guide-pm2.html" aria-label="「PM² から引く、このサイトの案内」のページへ"><title>「PM² から引く、このサイトの案内」のページへ</title>
 <rect x="680" y="3652.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
-<text class="uml-link__name" x="687" y="3665.7" font-size="13" fill="#0f172a">欧州委員会の PM² に接続する</text>
+<text class="uml-link__name" x="687" y="3665.7" font-size="13" fill="#0f172a">PM² から引く、このサイトの案内</text>
 </a>
 <a class="uml-link" href="metadesign.html" aria-label="「メタデザインとは」のページへ"><title>「メタデザインとは」のページへ</title>
 <rect x="680" y="3673.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>

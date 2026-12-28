@@ -1149,49 +1149,49 @@ PAGES = [
         "flow",
     ),
     (
-        # OMG の Essence に接続する：ガイドの目次から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        # Essence から引く、このサイトの案内：ガイドの目次から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
         ROOT / "knowledge/research/similar-guides/READER-guide-essence.md",
         ROOT / "scripts/reader-guide-essence-template.html",
         ROOT / "reader/guide-essence.html",
         "flow",
     ),
     (
-        # PMI の Disciplined Agile に接続する：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        # Disciplined Agile から引く、このサイトの案内：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
         ROOT / "knowledge/research/similar-guides/READER-guide-da.md",
         ROOT / "scripts/reader-guide-da-template.html",
         ROOT / "reader/guide-da.html",
         "flow",
     ),
     (
-        # IPMA の ICB4 に接続する：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        # ICB4 から引く、このサイトの案内：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
         ROOT / "knowledge/research/similar-guides/READER-guide-icb4.md",
         ROOT / "scripts/reader-guide-icb4-template.html",
         ROOT / "reader/guide-icb4.html",
         "flow",
     ),
     (
-        # Praxis Framework に接続する：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        # Praxis Framework から引く、このサイトの案内：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
         ROOT / "knowledge/research/similar-guides/READER-guide-praxis.md",
         ROOT / "scripts/reader-guide-praxis-template.html",
         ROOT / "reader/guide-praxis.html",
         "flow",
     ),
     (
-        # 欧州委員会の PM² に接続する：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        # PM² から引く、このサイトの案内：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
         ROOT / "knowledge/research/similar-guides/READER-guide-pm2.md",
         ROOT / "scripts/reader-guide-pm2-template.html",
         ROOT / "reader/guide-pm2.html",
         "flow",
     ),
     (
-        # デジタル庁の DS-120 に接続する：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        # DS-120 から引く、このサイトの案内：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
         ROOT / "knowledge/research/similar-guides/READER-guide-ds120.md",
         ROOT / "scripts/reader-guide-ds120-template.html",
         ROOT / "reader/guide-ds120.html",
         "flow",
     ),
     (
-        # 総務省の「プロジェクト憲章の作成」に接続する：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        # 「プロジェクト憲章の作成」から引く、このサイトの案内：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
         ROOT / "knowledge/research/similar-guides/READER-guide-charter.md",
         ROOT / "scripts/reader-guide-charter-template.html",
         ROOT / "reader/guide-charter.html",
