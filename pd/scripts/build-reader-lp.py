@@ -788,6 +788,13 @@ PAGES = [
         "flow",
     ),
     (
+        # AI 壁打ちで作る（AI協働のやり方のノート・LLM との対話的な作業での素朴なテスト駆動開発・題は案・工事中・noindex・2026-12-28）
+        ROOT / "knowledge/research/ai-kabeuchi-make/READER-ai-kabeuchi-make.md",
+        ROOT / "scripts/reader-ai-kabeuchi-make-template.html",
+        ROOT / "ai-collab/ai-kabeuchi-make.html",
+        "flow",
+    ),
+    (
         # 英語版（Claude の訳・2026-12-14）。日本語版を直したら、同じ作業で合わせる
         ROOT / "knowledge/research/ai-kabeuchi-self/READER-ai-kabeuchi-self-en.md",
         ROOT / "scripts/reader-ai-kabeuchi-self-en-template.html",
