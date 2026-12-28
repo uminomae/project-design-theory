@@ -8,7 +8,7 @@ date: 2026-12-26
 
 <div class="reader-lead glow-card" id="inf-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, at pjdhiro's request, lines up in one place the theories and books that have influenced pjdhiro, with short explanations and pjdhiro's words.</p>
-<p>Outline: The page starts from psychology and goes on to management, philosophy and literature. It can be narrowed down by field, by word, and by whether there are words of pjdhiro's.</p>
+<p>Outline: The page starts from psychology and goes on to management, philosophy and literature, and it can be narrowed down by field, by word, and by whether there are words of pjdhiro's.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>

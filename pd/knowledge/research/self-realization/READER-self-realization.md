@@ -106,6 +106,13 @@
 
 </details>
 
+## なぜ、自己実現という語が切り出されたのか
+
+<!--CP:why-cut-out-->
+<!--OPEN-->
+
+🚧 工事中です。
+
 ## 弱さも悪さも、受け容れる
 
 <a id="sr-accept"></a>pjdhiro の見方の一つめの部分は、弱さも悪さも受け容れることです。自分の悪いところまで受け容れる、と聞くと、開き直りや甘えのように聞こえるかもしれません。けれど、自己実現を論じてきた人たちの中には、まさにそこを大事な所に置いた人がいます。
@@ -280,6 +287,13 @@ ACT は、受容はそれ自体が目的ではなく、自分の大事にして�
 出典：[Bradley (1876)](https://archive.org/details/ethicalstudies00bradgoog)（本文照合済。上の章と同じ写し。p.73 に「You can not be a whole, unless you join a whole.」）。[Green (1883)](https://archive.org/details/prolegomenatoe00greeuoft)（本文照合済。上の章と同じ写し。§176, pp.182–183 に「the impulse which becomes the source, according to the direction it takes, both of vice and of virtue」と、悪徳を自らを損なう探し方として書く段）。
 
 </details>
+
+## プロジェクトデザインの中で、自己実現は何を指すか
+
+<!--CP:in-this-site-->
+<!--OPEN-->
+
+🚧 工事中です。
 
 ## やり方
 

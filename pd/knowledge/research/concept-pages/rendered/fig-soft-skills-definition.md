@@ -25,9 +25,18 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">指し方 = テストで測られないと考えられているもの（残りの側）</text>
-<text x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">測り方 = 質問紙・評定・ふるまいの記録</text>
-<text x="558.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">混ざり方 = 課題ごとに頭の力・やる気と混ざる</text>
+<a class="uml-link" href="#ソフトスキル非認知能力を一旦どう定義するか" aria-label="性質「指し方」の章へ"><title>性質「指し方」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">指し方 = テストで測られないと考えられているもの（残りの側）</text>
+</a>
+<a class="uml-link" href="#ソフトスキル非認知能力を一旦どう定義するか" aria-label="性質「測り方」の章へ"><title>性質「測り方」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="241" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">測り方 = 質問紙・評定・ふるまいの記録</text>
+</a>
+<a class="uml-link" href="#ソフトスキル非認知能力を一旦どう定義するか" aria-label="性質「混ざり方」の章へ"><title>性質「混ざり方」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="297" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">混ざり方 = 課題ごとに頭の力・やる気と混ざる</text>
+</a>
 <a class="uml-link" href="#非認知はテストで測らないものという呼び名" aria-label="性質「変わりうるか」の章へ"><title>性質「変わりうるか」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="353" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">変わりうるか = 一生のあいだに変わりうる</text>
@@ -66,7 +75,7 @@
 <text x="852" y="496" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="504" x2="1275.0" y2="504" stroke="#6d28d9" stroke-width="2"/>
 <line x1="405.0" y1="504" x2="405.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#非認知はテストで測らないものという呼び名" aria-label="「ソフトスキル」の章へ"><title>「ソフトスキル」の章へ</title>
+<a class="uml-link" href="#ソフトスキル非認知能力を一旦どう定義するか" aria-label="「ソフトスキル」の章へ"><title>「ソフトスキル」の章へ</title>
 <rect x="275.0" y="538" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="405.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">ソフトスキル</text>
 </a>

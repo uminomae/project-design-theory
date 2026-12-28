@@ -58,20 +58,6 @@ pjdhiro は、性格を次のように見ています。
 
 </details>
 
-## 性格という語は、どこから来たか
-
-<!--CP:origin-->
-<!--OPEN-->
-
-🚧 工事中
-
-## なぜ、性格という語が切り出されたのか
-
-<!--CP:why-cut-out-->
-<!--OPEN-->
-
-🚧 工事中
-
 ## 型で分けるか、特性の強さで測るか
 
 <!--CP:sayings-->
@@ -107,6 +93,20 @@ pjdhiro は、性格を次のように見ています。
 出典：DSM-5 の十の型＝[Alexander & Schnipke (2020)](https://doi.org/10.1176/appi.ajp-rj.2020.150301) *The American Journal of Psychiatry Residents' Journal* 15(3):2–5（[Wayback に残る出版社の PDF の写し](https://web.archive.org/web/20210416115858/https://psychiatryonline.org/doi/pdf/10.1176/appi.ajp-rj.2020.150301)で確認。p.4）／DSM-5 の代わりの案のモデル＝[Clarkin, Caligor & Sowislo (2020)](https://doi.org/10.1159/000508353) *Psychopathology* 53(3–4):141–148（[PMC7949219](https://pmc.ncbi.nlm.nih.gov/articles/PMC7949219/) の本文で確認。節「General Criteria for the Diagnosis of Personality Disorder」の基準 A・B、節「Dimensional Approach versus Categorical Approach」の六つの型、節「Definition of Personality Disorder」の中等度の障害）／ICD-11＝[Bach et al. (2022)](https://doi.org/10.1186/s40479-022-00182-0) *Borderline Personality Disorder and Emotion Dysregulation* 9:12（[PMC8973542](https://pmc.ncbi.nlm.nih.gov/articles/PMC8973542/) の本文で確認。ICD-11 の模型を述べた節）／[Samuel & Widiger (2008)](https://doi.org/10.1016/j.cpr.2008.07.002) *Clinical Psychology Review* 28(8):1326–1342（[PMC2614445](https://pmc.ncbi.nlm.nih.gov/articles/PMC2614445/) の本文で確認。要旨・結果の節「Independent Effect Size Calculations」・考察の節「Instrumentation」・結論。境界性の目安は Table 3 の説明）
 
 </details>
+
+## 性格という語は、どこから来たか
+
+<!--CP:origin-->
+<!--OPEN-->
+
+🚧 工事中
+
+## なぜ、性格という語が切り出されたのか
+
+<!--CP:why-cut-out-->
+<!--OPEN-->
+
+🚧 工事中
 
 ## 恐れと、それへの備えから、性格を分ける見方
 

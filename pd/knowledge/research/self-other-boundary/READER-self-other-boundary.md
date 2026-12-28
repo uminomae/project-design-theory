@@ -25,6 +25,12 @@
 <p class="reader-lead"><span class="reader-lead__label">注意</span>「自他境界」「心理的境界」は、このページでは pjdhiro の言葉として使います。心理学で一つに決まった用語ではありません。研究の語（自他の区別など）は、近い所を書いた別の語として並べます。英語で書かれた pjdhiro の文の訳と、図の読みは Claude によります。</p>
 <!--UML:constraint 心理学で一つに決まった用語と読まない-->
 
+<details><summary>要点 — 定義・このページの視点・効く条件</summary>
+
+🚧 工事中です。
+
+</details>
+
 ## 自他境界とは
 
 <!--OPEN-->
@@ -42,6 +48,20 @@ pjdhiro は、これより前の 2023 年に、英語のブログで境界のこ
 
 pjdhiro は、のちの対話では、同じものを「自他境界」とも呼んでいます。英語では、personal boundaries と呼ばれることもあります。ただし、英語の personal boundaries は、人との関わりの中で自分が引く線を広く指す語で、ここで言う感情の境界より広い範囲を含みます。
 <!--UML:distinct personal boundaries | 人と引く線を広く指す-->
+
+## 自他境界という語は、どこから来たか
+
+<!--CP:origin-->
+<!--OPEN-->
+
+🚧 工事中です。
+
+## なぜ、自他境界という語が切り出されたのか
+
+<!--CP:why-cut-out-->
+<!--OPEN-->
+
+🚧 工事中です。
 
 ## 自他未分離から、分けていく
 
@@ -238,3 +258,10 @@ pjdhiro がここで書いているのは、人の感情を感じなくなった
 pjdhiro のブログの「感情処理」（2025-01-14）と、その下の心理的境界・情動伝染・瞑想・感情メタ認知のページ、感情メタ認知のページにある図「私の感情メタ認知（v1.4）」。2025 年のページの pjdhiro の言葉は、趣旨を変えずに、表記だけを直しています。2023 年の英語のブログ「[About Personal Boundaries: Discussion & Guide](https://pjdhiro.blogspot.com/2023/10/about-personal-boundaries-discussion.html)」と「[Self-Identity: An Angle from Boundaries](https://pjdhiro.blogspot.com/2023/10/self-identity-angle-from-boundaries.html)」は、Claude が訳して要約しています。
 
 </details>
+
+## このページについて
+
+<!--CP:how-made-->
+<!--OPEN-->
+
+🚧 工事中です。
