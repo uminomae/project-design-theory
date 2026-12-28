@@ -391,10 +391,8 @@
     jobs.forEach(function (j) {
       var u = new URL(j.href, location.href), id = decodeURIComponent(u.hash.slice(1));
       u.hash = '';
-      /* #overview は、そのページの概要の絵（page-summary.js と同じもの） */
-      var pic = id === 'overview' ? import('./ui/page-summary.js').then(function (m) { return m.summaryImage(u.href); }) : null;
-      Promise.all([loadDoc(u.href), pic]).then(function (got) {
-        var doc = got[0], el = got[1] || doc.getElementById(id);
+      loadDoc(u.href).then(function (doc) {
+        var el = doc.getElementById(id);
         if (!el || !j.at.parentNode) return;
         var c = document.importNode(el, true), f = document.createElement('div'), h = document.createElement('p'), s = document.createElement('strong');
         relink(c, doc, u);
@@ -405,7 +403,7 @@
         f.appendChild(c);
         var from = document.createElement('p'), l = document.createElement('a');
         from.className = 'peek__look-from';
-        l.href = u.pathname.split('/').pop() + (got[1] ? '' : '#' + id);
+        l.href = u.pathname.split('/').pop() + '#' + id;
         l.textContent = pageTitle(doc);
         from.appendChild(document.createTextNode(T.from));
         from.appendChild(l);

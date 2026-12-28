@@ -68,7 +68,7 @@
 <path d="M471.5,564 H508.5 M499.5,558 L508.5,564 L499.5,570" fill="none" stroke="#334155" stroke-width="2"/>
 <circle cx="525.5" cy="564" r="15" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="525.5" cy="564" r="9" fill="#0f172a"/>
 <path d="M454.5,581 V668 H44 V200 H65.0 M56.0,194 L65.0,200 L56.0,206" fill="none" stroke="#c2410c" stroke-width="2"/>
-<text x="249.2" y="656" font-size="18" text-anchor="middle" fill="#c2410c">[知らない人や、違う困りごとが出た]</text>
+<text x="249.2" y="656" font-size="18" text-anchor="middle" fill="#c2410c">[違うと言われた、知らない人が出た]</text>
 </g>
 <g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="450.0" cy="24" r="11"/><path d="M450.0,35 V64 M430.0,46 H470.0 M450.0,64 L435.0,86 M450.0,64 L465.0,86"/></g>
 <text x="450.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">サービスを作る人</text>

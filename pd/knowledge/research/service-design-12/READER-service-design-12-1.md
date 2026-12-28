@@ -9,7 +9,7 @@
 <p>このページは、pjdhiro の依頼で Claude が、サービス設計12箇条の第1条を、このサイトの知見を使って実際にやる形にしています。</p>
 <p>問い：「利用者のニーズから出発する」は、何をすればできるのでしょうか。</p>
 <p>今のところの答え：提供者の視点に立っている自分に気づき、利用者の側に立ってみます。そこで見えた推測を、一つに決めずに、調べることに変えます。</p>
-<p>骨格：第1条の原文から言葉を取り出し、五つの手順につなぎます。手順を押すと、やり方が小窓で開きます。</p>
+<p>骨格：第1条の原文から言葉を取り出し、<a href="#sd1-steps">五つの手順</a>につなぎます。手順を押すと、やり方が小窓で開きます。</p>
 </div>
 
 <div class="reader-linkcards">
@@ -50,10 +50,10 @@
 |---|---|---|---|
 | 「提供者の視点ではなく、利用者の視点に立って」 | 提供する側は、提供者の視点に立ちがち | [1　自分の側に気づき、利用者の側に立つ](#sd1-1) | <!--HOWTO:shikan.notice--><br><!--HOWTO:metacognition.name--><br><!--S12:guess--><br><!--HOWTO:empathy.imagine|利用者の場面に、身を置いて想像する--> |
 | 「何が必要なのかを考える」 | 推測でなく、調査で知る | [2　知っていることと、推測を分ける](#sd1-2) | [手引きの二つの問い](#sd1-w-face)<br><!--S12:source--><br><!--HOWTO:blind-men-elephant.lineup--> |
-| 同じ「何が必要なのかを考える」 | 現場、本人、記録を調べると、推測とは違う困りごとが見えることがある | [4　推測を、ありうることに広げて、見に行く](#sd1-4) | <!--HOWTO:hypothesis-thinking.place--><br><!--S12:widen--><br>[見に行く先と、行き方](#sd1-w-go)<br><!--HOWTO:negotiation.under--><br><!--HOWTO:self-other-boundary.whose--><br>[「特に無い」のわけ](#sd1-stages)<br><a href="listening-mind.html#lm-ease" data-peek-remote>守らなくてよい所をつくる</a><br><!--HOWTO:holding.unknown--><br><a href="listening-mind.html#lm-pull" data-peek-remote>うれしく聞いた話と、早く済ませたかった話を比べる</a><br><!--S12:revise--> |
-| 「それぞれの利用者像を想定し、様々な立場から検討する」「職員も重要な利用者として考える」 | 利用者の種類を、漏れなくつかむ | [3　まだ入れていない利用者を足す](#sd1-3) | [利用者に数える人](#sd1-w-users)<br>[見に行く先と、行き方](#sd1-w-go)<br><!--S12:missing--> |
+| 「それぞれの利用者像を想定し、様々な立場から検討する」「職員も重要な利用者として考える」 | 利用者の種類を、漏れなくつかむ | [3　まだ入れていない利用者を足す](#sd1-3) | [利用者に数える人](#sd1-w-users)<br>[見に行く先と、調べ方の資料](#sd1-w-go)<br><!--S12:missing--> |
+| もう一度「何が必要なのかを考える」 | 現場、本人、記録を調べると、推測とは違う困りごとが見えることがある | [4　推測を、ありうることに広げて、見に行く](#sd1-4) | <!--HOWTO:hypothesis-thinking.place--><br><!--S12:widen--><br>[見に行く先と、調べ方の資料](#sd1-w-go)<br><!--HOWTO:negotiation.under--><br><!--HOWTO:self-other-boundary.whose--><br>[「特に無い」のわけ](#sd1-stages)<br><a href="listening-mind.html#lm-ease" data-peek-remote>守らなくてよい所をつくる</a><br><!--HOWTO:holding.unknown--><br><a href="listening-mind.html#lm-pull" data-peek-remote>うれしく聞いた話と、早く済ませたかった話を比べる</a><br><!--S12:revise--> |
 | 「ニーズを把握するだけでなく、分析によって利用者が抱える課題・問題を浮き彫りにし」 | 利用者の姿を具体的にし、実際と合うかを確かめる | [5　課題に名前を付けて、確かめてもらう](#sd1-5) | <!--S12:name--><br><!--S12:whom--> |
-| 「サービスの向上につなげる」 | 分かったことをもとに、企画の案を考える | [次の検討に渡す](#sd1-end) | — |
+| 「サービスの向上につなげる」 | 分かったことをもとに、企画の案を考える | [企画の案を考える検討に渡す](#sd1-end) | — |
 
 </div>
 
@@ -78,7 +78,7 @@
 
 - 利用者の種類と人数：DS-120 [PDF p.139–141](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/0af5ce68/20260715_resources_standard_guidelines_guideline_05.pdf#page=139)
 - 人物像（ペルソナ）の作り方：DS-120 [PDF p.142–143](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/0af5ce68/20260715_resources_standard_guidelines_guideline_05.pdf#page=142)
-- インタビューとアンケートの進め方：[見に行く先と、行き方](#sd1-w-go)にまとめた、英国政府や総務省統計局の資料
+- インタビューとアンケートの進め方：[見に行く先と、調べ方の資料](#sd1-w-go)にまとめた、英国政府や総務省統計局の資料
 - 個人情報：個人情報保護委員会「[法令・ガイドライン等](https://www.ppc.go.jp/personalinfo/legal/)」
 
 ## 手順
@@ -87,11 +87,11 @@
 
 <!--UML:operations サービス設計12箇条 | サービスを作る人-->
 
-<!--UML:flow 知らない人や、違う困りごとが出た-->
+<!--UML:flow 違うと言われた、知らない人が出た-->
 
 <!--FIGURE:service-design-12-1-uml-->
 
-<a id="sd1-steps"></a>押すと、やり方が小窓で開きます。5 まで進んで、知らなかった利用者や、思っていたのと違う困りごとが出ていたら、1 へ戻って見直します。出ていなければ、次の検討に渡します。
+<a id="sd1-steps"></a>押すと、やり方が小窓で開きます。5 で確かめてもらって、違うと言われた所や、知らなかった利用者が出たら、1 へ戻って見直します。出なければ、企画の案を考える検討に渡します。
 
 ### 1　自分の側に気づき、利用者の側に立つ
 
@@ -99,7 +99,7 @@
 
 <p class="reader-lead"><a id="sd1-1" data-peek="section"></a><span class="reader-lead__label">原文から</span>「提供者の視点ではなく、利用者の視点に立って」</p>
 
-<p class="reader-lead"><span class="reader-lead__label">いつ</span>案を早く進めたい、説明したい、もう分かった、と感じたとき。</p>
+<p class="reader-lead"><span class="reader-lead__label">いつ</span>案を話し合う前。それから、早く進めたい、説明したい、もう分かった、と感じたとき。</p>
 
 #### すること
 
@@ -124,7 +124,7 @@
 
 1. [手引きの二つの問いに答える](#sd1-w-face)
 2. <!--S12:source|1 の推測も入れて、出どころを添えて分ける-->
-3. <!--HOWTO:blind-men-elephant.lineup|作る人どうしで食い違う答えを、並べる-->
+3. <!--HOWTO:blind-men-elephant.lineup|作る人どうしで答えが食い違ったら、並べる-->
 
 #### 手に残るもの
 
@@ -141,8 +141,8 @@
 #### すること
 
 1. [手引きが挙げている人と、見比べる](#sd1-w-users)
-2. [現場や記録から、洗い出す](#sd1-w-go)
-3. <!--S12:missing-->
+2. [手元のマニュアルや記録から、洗い出す](#sd1-w-go)（現場へは 4 で行きます）
+3. <!--S12:missing|足した人に「まだ聞いていない」と書き、だれに聞けば分かるかを添える-->
 
 #### 手に残るもの
 
@@ -160,17 +160,20 @@
 
 **行く前**
 
-1. <!--HOWTO:hypothesis-thinking.place|2 の推測の一覧から一つ選び、仮説として置く-->
+1. <!--HOWTO:hypothesis-thinking.place|2 の推測から一つ選び、「もし〜なら、何が見えるはずか」を書く-->
 2. <!--S12:widen-->
 
 **見に行って、話を聞くあいだ**（行く前に読んでおきます）
 
-1. [3 で印を付けた人も入れて、使っている場、本人、記録を見に行く](#sd1-w-go)
-2. <!--HOWTO:negotiation.under-->
-3. <!--HOWTO:self-other-boundary.whose-->
-4. [「特に無い」のわけを、表から借りる](#sd1-stages)
-5. <a href="listening-mind.html#lm-ease" data-peek-remote>相手が身構えたら、守らなくてよい所をつくる</a>
-6. <!--HOWTO:holding.unknown-->
+1. [3 で印を付けた人も入れて、使っている場、本人、記録を見に行き、見聞きしたことを書き留める](#sd1-w-go)
+
+次の五つは、そうなったときに使います。
+
+- <!--HOWTO:negotiation.under|要求が出たら、その下にある望みを尋ねる-->
+- <!--HOWTO:self-other-boundary.whose|ふだんと違う感じが湧いたら、自分のものか、相手のものかを分ける-->
+- [「特に無い」と返ってきたら、ありうるわけを表から借りる](#sd1-stages)
+- <a href="listening-mind.html#lm-ease" data-peek-remote>相手が身構えたら、守らなくてよい所をつくる</a>
+- <!--HOWTO:holding.unknown|何が問題か分からなくなったら、分からないまま置く-->
 
 **戻ったあと**
 
@@ -179,7 +182,7 @@
 
 #### 手に残るもの
 
-ありうることの種類と、どのくらいありそうかの見立て。いくつも残っていて、かまいません。
+見聞きしたことの書き留めと、ありうることの種類、どのくらいありそうかの見立て。ありうることは、いくつも残っていて、かまいません。
 
 [4 の解説](#sd1-x4)
 
@@ -191,7 +194,7 @@
 
 #### すること
 
-1. <!--S12:name-->
+1. <!--S12:name|4 の書き留めをつないで、課題に仮の名前を付ける-->
 2. <!--S12:whom-->
 3. 利用者と、利用者に直に接している人に見せて、実際と違う所を直してもらう
 
@@ -201,7 +204,7 @@
 
 [5 の解説](#sd1-x5)
 
-### 次の検討に渡す
+### 企画の案を考える検討に渡す
 
 <p class="reader-lead"><a id="sd1-end" data-peek="section"></a><span class="reader-lead__label">原文から</span>「サービスの向上につなげる」</p>
 
@@ -252,7 +255,7 @@
 
 <details class="ps-sub" id="sd1-x5" data-peek><summary>5 の解説 — 名前で、直す先が変わる</summary>
 
-「書き方が分からない」と名付けると、直す先は利用者になります。「聞かないと分からない書類」と名付けると、書類のほうになります。
+Claude が作った例です。「書き方が分からない」と名付けると、直す先は利用者になります。「聞かないと分からない書類」と名付けると、書類のほうになります。
 
 確かめる問い：名前のもとになったのは、調べたことか、推測か。
 
@@ -278,7 +281,7 @@
 
 <details class="ps-sub" id="sd1-stages" data-peek><summary>「特に無い」のわけ</summary>
 
-[自我の発達段階](developmental-stages.html#同じ言葉が段階で違って受け取られる)ごとに、「何が必要ですか」と聞かれて「特に無い」と返したわけを、ありうるものとして並べました。すぐに「これだろう」と思った行のほかにも、ありうるものを探すために使います。相手がどの段階かを決めるためには使いません。段階の上下は、優劣ではありません。右の列は、原典の段階の記述からの Claude の推測です。
+[自我の発達段階](developmental-stages.html#同じ言葉が段階で違って受け取られる)ごとに、「何が必要ですか」と聞かれて「特に無い」と返したわけを、ありうるものとして並べました。すぐに「これだろう」と思った行のほかにも、ありうるものを探すために使います。相手がどの段階かを決めるためには使いません。段階の上下は、優劣ではありません。段階の名前が分からなければ、右の列だけを読めます。右の列は、原典の段階の記述からの Claude の推測です。
 
 <div class="tablefit ks-stack">
 
@@ -299,13 +302,13 @@
 1. 担当している業務の利用者の顔が、何人浮かぶか
 2. そのうちの一人のことを、どこまで知っているか
 
-作る側の人が、それぞれ答えます。
+手引きは、読む人に問いかけています（DS-120 PDF p.138）。このページでは、作る側の人がそれぞれ答えて、比べます。
 
 </details>
 
 <details class="ps-sub" id="sd1-w-users" data-peek><summary>利用者に数える人</summary>
 
-本人が直に使う場合のほかに、手引きは次のような人と、種類の分け方を挙げています。
+本人が直に使う場合のほかに、手引きは次のような人と、種類の分け方を挙げています（DS-120 PDF p.138–141）。「自分からは声を上げない人」は、手引きがニーズの調べ方の所で触れている人です。
 
 <div class="tablefit ks-stack">
 
@@ -322,7 +325,7 @@
 
 </details>
 
-<details class="ps-sub" id="sd1-w-go" data-peek><summary>見に行く先と、行き方</summary>
+<details class="ps-sub" id="sd1-w-go" data-peek><summary>見に行く先と、調べ方の資料</summary>
 
 手引きは、どんな利用者がいるかをつかむ方法として、次のようなものを挙げています（DS-120 PDF p.140）。
 
@@ -333,10 +336,11 @@
 
 人物像を作るために集める情報としては、インタビューやアンケートのほかに、ウェブの検索、公開されている調査のデータ、システムの記録も挙げています（PDF p.142）。
 
-行き方は、次の資料に任せます。
+調べ方は、次の資料に任せます。
 
 - インタビュー：英国政府（英語）の[進め方](https://www.gov.uk/service-manual/user-research/using-in-depth-interviews)と[協力者の集め方](https://www.gov.uk/service-manual/user-research/find-user-research-participants)
-- アンケートの人数：総務省統計局「[標本誤差の計算](https://www.stat.go.jp/dstart/point/seminar/02/2-1-3.html)」、DS-120 [PDF p.170–171](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/0af5ce68/20260715_resources_standard_guidelines_guideline_05.pdf#page=170)
+- アンケートの人数：総務省統計局「[標本誤差の計算](https://www.stat.go.jp/dstart/point/seminar/02/2-1-3.html)」
+- アンケートの相手の、偏らない選び方（特徴の違うグループに分けて調べる）：DS-120 [PDF p.170–171](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/0af5ce68/20260715_resources_standard_guidelines_guideline_05.pdf#page=170)
 
 </details>
 
