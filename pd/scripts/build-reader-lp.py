@@ -2998,7 +2998,7 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     import summary_markup
     body_md, sm_files = summary_markup.expand(body_md)
     date_paths += [str(p) for p in sm_files]
-    # 性質とつながりの印を、段落の下と章題の隣に見せる（試し・2026-12-28。印は消さないので、図を描く前に呼ぶ）
+    # 性質の印を、段落の下と章題の隣に見せる（試し・2026-12-28。印は消さないので、図を描く前に呼ぶ）
     import uml_visible_marks
     body_md = uml_visible_marks.expand(body_md, OUT.stem)
     # 概念ページ（#248）：部品の印 <!--CP:…--> は消し、図の印 <!--FIGURE:id--> は concept-figures.json の live の図だけを差し込む

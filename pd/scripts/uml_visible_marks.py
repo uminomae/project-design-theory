@@ -1,4 +1,4 @@
-"""UML の印のうち、性質（attr）とつながりを、ページの見た目に出す（試し・2026-12-28）。
+"""UML の印のうち、性質（attr）を、ページの見た目に出す（試し・2026-12-28）。
 
 決まりは設計書 DESIGN-page-kinds.md §8.5「プロパティの決め方」、部品は docs/DESIGN-RULES.md §16「プロパティの印」。
 - 段落の下：印の並びのすぐ後に、丸囲みの札「プロパティ」を一つ置き、脇に名を書く（p.uml-props）。押すと、その段落の名と中身が小窓で開く。
@@ -11,26 +11,21 @@ import re
 PAGES = {"boundary-objects"}  # 当てるページ。見た目が決まるまで、一枚ずつ足す
 
 RUN = re.compile(r"(?:^<!--UML:.*?-->[ \t]*\n?)+", re.M)
-MARK = re.compile(r"<!--UML:(attr|assoc|part|distinct) (.*?)-->")
-LINK = {"assoc", "part", "distinct"}
+MARK = re.compile(r"<!--UML:attr (.*?)-->")
 
 
 def marks(text):
-    """（種類, 名か相手, 中身）の並び"""
+    """性質（attr）の（名, 中身）の並び。ほかのクラスへの線はプロパティでないので入れない"""
     out = []
-    for kind, body in MARK.findall(text):
-        name, _, rest = (x.strip() for x in body.partition("|"))
-        out.append((kind, name, rest.split("|")[0].strip()))
+    for body in MARK.findall(text):
+        name, _, rest = (html.escape(x.strip(), quote=False) for x in body.partition("|"))
+        out.append((name, rest.split("|")[0].strip()))
     return out
-
-
-def label(kind, name):
-    return html.escape(("→ " if kind in LINK else "") + name, quote=False)
 
 
 def window(pid, title, found):
     """小窓の中身（読むのは reader-peek.js の data-peek）"""
-    items = "\n".join(f"- {label(k, n)}" + (f"：{html.escape(v, quote=False)}" if v else "") for k, n, v in found)
+    items = "\n".join(f"- {n}" + (f"：{v}" if v else "") for n, v in found)
     return f'<details id="{pid}" data-peek hidden><summary>{title}</summary>\n\n{items}\n\n</details>'
 
 
@@ -40,8 +35,8 @@ def badge(pid, title):
 
 
 def row(pid, title, found):
-    """段落の下の行：札と、その脇に名（つながりは → と相手）"""
-    names = "・".join(label(k, n) for k, n, _ in found)
+    """段落の下の行：札と、その脇に名"""
+    names = "・".join(n for n, _ in found)
     return f'<p class="uml-props">{badge(pid, title)}<span class="uml-props__names">{names}</span></p>'
 
 
