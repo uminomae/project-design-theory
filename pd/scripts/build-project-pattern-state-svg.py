@@ -41,13 +41,13 @@ def idea():
     b = [text(320, 32, "同じ問い「間に合うか」", 22, INK, True), path("M320,44 V80", arrow="pps-idea"),
          rect(170, 86, 300, 134, NAVY, 2.5), text(320, 120, "メロス（人は同じ）", 22, NAVY, True),
          rect(200, 140, 240, 58, GOLD, 2, "7 5"), text(320, 176, "いまの状態", 20, GOLD)]
-    cards = [(110, "いつも通り", ["「ゆっくり", "歩こう」"]), (320, "守っている", ["「おくれて", "行くだろう」"]), (530, "抱えている", ["「まだ陽は", "沈まぬ」"])]
+    cards = [(190, "いつも通り", ["「ゆっくり", "歩こう」"]), (450, "守っている", ["「おくれて", "行くだろう」"])]
     for x, state, words in cards:
         b.append(path(f"M320,200 C320,250 {x},240 {x},282", GOLD, 2, "7 5"))
         b.append(rect(x - 95, 284, 190, 128, INK))
         b.append(text(x, 318, state, 21, INK, True))
         b += [text(x, 354 + 30 * i, s, 20, MID) for i, s in enumerate(words)]
-    b.append(text(320, 448, "枠に入るのは、このどれか（ほかの状態もある）", 19, MID))
+    b.append(text(320, 448, "ほかの状態が入ることもある", 19, MID))
     return svg("idea", 640, 470, "人と、いまの状態を分ける", b)
 
 
