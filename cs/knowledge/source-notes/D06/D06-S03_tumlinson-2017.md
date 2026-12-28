@@ -27,7 +27,7 @@
 
 ### 主張 1: CGM は銀河進化の 4 大問題の共通舞台である
 
-> "The CGM is a source for a galaxy's star-forming fuel, the venue for galactic feedback and recycling, and the key regulator of the galactic gas supply." (p.1)
+> "The CGM is a source for a galaxy's star-forming fuel, the venue for galactic feedback and recycling, and perhaps the key regulator of the galactic gas supply." (p.1)
 
 著者らは CGM を、星形成の維持・クエンチング・バリオン不足・金属の行方という 4 つの銀河進化の主要問題すべてが交差する場所として位置づけている。これら 4 問題のいずれも、CGM を通じたガスの流れ（降着・流出・リサイクル）なしには解決できないと主張する。
 

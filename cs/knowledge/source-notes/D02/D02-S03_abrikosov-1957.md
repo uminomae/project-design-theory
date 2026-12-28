@@ -34,13 +34,13 @@ Ginzburg-Landau パラメータ kappa の値により超伝導体を二群に分
 
 > "Thus |Psi|^2 has the symmetry of a square lattice." (p. 1177)
 
-転移点近傍で秩序パラメータ Psi は周期関数の形をとり、自由エネルギーを最小化する構造として正方格子（N=1 の場合）が得られた。beta の最小値は beta = 1.18 と数値計算で求められた。脚注（pp.1177–1178）は、三角格子も調べたが beta = 1.32 と正方格子より大きい（不利）と書く。（2026-11-10・#111：前は「三角格子（beta = 1.16）がさらに有利」と書いていた。1.16 は後の計算の値で、この論文の値ではない。原典の脚注「this lattice corresponds to a larger value of β, namely β = 1.32」で確かめた）
+転移点近傍で秩序パラメータ Psi は周期関数の形をとり、自由エネルギーを最小化する構造として正方格子（N=1 の場合）が得られた。beta の最小値は beta = 1.18 と数値計算で求められた。脚注（p.1177）は、三角格子も調べたが beta = 1.32 と正方格子より大きい（不利）と書く。（2026-11-10・#111：前は「三角格子（beta = 1.16）がさらに有利」と書いていた。1.16 は後の計算の値で、この論文の値ではない。原典の脚注「this lattice corresponds to a larger value of β, namely β = 1.32」で確かめた）
 
 ### 主張 3: 混合状態と磁束フィラメント（渦糸）の形成
 
 > "Let us call this the mixed state." (p. 1177)
 
-> "This pattern reminds one of the distribution of vortex filaments, as proposed by Onsager and Feynman." (p. 1178)
+> "This pattern reminds one of the distribution of superfluidity in helium II by the creation of vortex filaments, as proposed by Onsager and Feynman." (p. 1178)
 
 常伝導でも超伝導でもない「混合状態」の存在を提唱した。磁場侵入の微視的構造として、超伝導秩序パラメータが中心でゼロになり位相が 2pi 変化する渦糸フィラメントのパターンを示し、これが Onsager-Feynman のヘリウム II における渦糸と類似していることを指摘した。
 
@@ -50,13 +50,13 @@ Ginzburg-Landau パラメータ kappa の値により超伝導体を二群に分
 
 > "B = 2 pi n / kappa." (p. 1179)
 
-渦糸が形成され始める下部臨界磁場 H_c1 を導出した。磁束は個々のフィラメントに量子化され、磁気誘導 B はフィラメント密度 n に比例する。
+渦糸が形成され始める下部臨界磁場 H_c1 を導出した。この式は、相転移が二次だという仮定の下で成り立つ、と書く（p.1179）。磁束は個々のフィラメントに量子化され、磁気誘導 B はフィラメント密度 n に比例する。
 
 ### 主張 5: 正方格子から三角格子への転移
 
 > "one sees clearly that for sufficiently small B there should be a transition to the triangular modification." (p. 1180)
 
-> "The value of H_0 at the transition point is determined by setting the free energy equal to F_1 - 2H_0 B, and is H_1' = H_c1 + 0.0394/kappa." (p. 1180)
+> "The value of H_0 at the transition point is determined by setting the free energy for a given field strength equal to F_1 - 2H_0 B, and is H_1' = H_c1 + 0.0394/kappa." (p. 1180)
 
 磁場強度により渦糸格子の対称性が変化し、低磁場では三角格子が、それ以上の磁場では正方格子が安定であることを自由エネルギーの比較から示した。
 
@@ -78,11 +78,11 @@ Ginzburg-Landau の現象論的超伝導方程式（式 (2), (3)）を出発点�
 
 | 段階 | 対応候補 | 強度 | 原文引用 |
 |------|---------|------|---------|
-| 1 場 (Field) | 超伝導凝縮体（一様な秩序パラメータ Psi の状態） | 弱 | "the superconductivity is maintained at fields greater than H_cm at which equilibrium could exist between the normal and the superconducting states" (p. 1175) |
+| 1 場 (Field) | 超伝導凝縮体（一様な秩序パラメータ Psi の状態） | 弱 | "the superconductivity is maintained at fields greater than H_cm at which equilibrium could exist between the normal and superconducting states" (p. 1175) |
 | 2 波 (Wave) | 秩序パラメータの空間的揺らぎ・周期構造の出現 | 弱 | "it is natural to pick Psi in the form Psi = sum C_n e^{ikny} psi_n(x)" (p. 1175) |
 | 3 縁 (Relation) | なし | なし | |
-| 4 渦 (Vortex) | 磁束渦糸（vortex filament）の形成 | 強 | "This pattern reminds one of the distribution of vortex filaments, as proposed by Onsager and Feynman." (p. 1178) |
-| 5 束 (Bundle) | 渦糸格子（正方・三角格子としての集団構造） | 弱 | "the structure of the field penetration... is periodic with the symmetry of a square lattice" (p. 1177) |
+| 4 渦 (Vortex) | 磁束渦糸（vortex filament）の形成 | 強 | "This pattern reminds one of the distribution of superfluidity in helium II by the creation of vortex filaments, as proposed by Onsager and Feynman." (p. 1178) |
+| 5 束 (Bundle) | 渦糸格子（正方・三角格子としての集団構造） | 弱 | "In a plane perpendicular to the field direction, the structure is periodic with the symmetry of a square lattice." (p. 1177) |
 
 **判定基準**:
 - **強**: 著者が直接その概念・構造を論じており、5段階の定義と明確に対応する

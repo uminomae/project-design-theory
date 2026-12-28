@@ -47,7 +47,7 @@ Holling はこの2概念の混同が生態学における理論的・実践的�
 
 ### 主張 5: レジリエンス・ベースの管理は不確実性の受容を重視する
 
-> "A management approach based on resilience, on the other hand, would emphasize the need to keep options open, the need to view events in a regional rather than a local context, and the need to emphasize heterogeneity. Flowing from this would be not the presumption of sufficient knowledge, but the recognition of our ignorance." (p.21)
+> "A management approach based on resilience, on the other hand, would emphasize the need to keep options open, the need to view events in a regional rather than a local context, and the need to emphasize heterogeneity. Flowing from this would be not the presumption of sufficient knowledge, but the recognition of our ignorance; […]" (p.21)
 
 安定性志向の管理が予測可能性と均質性を前提とするのに対し、レジリエンス志向の管理は無知の認識と多様性の維持を基盤とする。
 
@@ -60,7 +60,7 @@ Holling はこの2概念の混同が生態学における理論的・実践的�
 | 段階 | 対応候補 | 強度 | 原文引用 |
 |------|---------|------|---------|
 | 1 場 (Field) | なし | なし | --- |
-| 2 波 (Wave) | 平衡周辺の変動・揺れ; 安定性の定義における振動 | 弱 | "the degree of fluctuation around specific states is the result" (p.17) |
+| 2 波 (Wave) | 平衡周辺の変動・揺れ; 安定性の定義における振動 | 弱 | "the degree of fluctuation around specific states the result" (p.17) |
 | 3 縁 (Relation) | 引き寄せ領域の境界; 逃避閾値・絶滅閾値という境界概念 | 強 | "I designate the region within which stability occurs as the domain of attraction, and the line that contains this domain as the boundary of the attraction domain." (p.3) |
 | 4 渦 (Vortex) | 引き寄せ領域内でのスパイラル的収束; ポテンシャル場のボウル比喩での渦状軌跡 | 弱 | "all possible trajectories in the phase plane spiral into an equilibrium" (p.3); "the bowl the basin of attraction would be determined by both the cyclic behavior and the configuration of forces" (p.20) |
 | 5 束 (Bundle) | なし | なし | --- |

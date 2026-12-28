@@ -42,19 +42,19 @@ Table II (p.10) は 25 近いネットワークについて頂点数 n、辺数 
 
 > "The small-world effect has obvious implications for the dynamics of processes taking place on networks. For example, if one considers the spread of information, or indeed anything else, across a network, the small-world effect implies that that spread will be fast on most real-world networks. If it takes only six steps for a rumor to spread from any person to any other, for instance, then the rumor will spread much faster than if it takes a hundred steps, or a million. This affects the number of 'hops' a packet must make to get from one computer to another on the Internet, the number of legs of a journey for an air or train traveler, the time it takes for a disease to spread throughout a population, and so forth." (Sec. III.A, p.11)
 
-> "'small-world effect' has thus taken on a more precise meaning: networks are said to show the small-world effect if the value of ℓ scales logarithmically or slower with network size for fixed mean degree. Logarithmic scaling can be proven for a variety of network models" (Sec. III.A, p.11)
+> "'small-world effect' has thus taken on a more precise meaning: networks are said to show the small-world effect if the value of ℓ scales logarithmically or slower with network size for fixed mean degree. Logarithmic scaling can be proved for a variety of network models" (Sec. III.A, p.11)
 
 Sec. III.A は small-world effect を定量的に定義し、Watts-Strogatz の beta 模型や Barabási-Albert の成長モデル等で解析的に導出されることを述べる (p.11)。
 
 ### 主張 4: Clustering（推移律）は実ネットワークの普遍的性質である
 
-> "A clear deviation from the behavior of the random graph can be seen in the property of network transitivity, sometimes also called clustering, although the latter term also has another meaning in the study of networks. In many networks it is found that if vertex A is connected to vertex B and vertex B to vertex C, then there is a heightened probability that vertex A will also be connected to vertex C. In the language of social networks, the friend of your friend is likely also to be your friend." (Sec. III.B, p.11)
+> "A clear deviation from the behavior of the random graph can be seen in the property of network transitivity, sometimes also called clustering, although the latter term also has another meaning in the study of networks (see Sec. III.G) and so can be confusing. In many networks it is found that if vertex A is connected to vertex B and vertex B to vertex C, then there is a heightened probability that vertex A will also be connected to vertex C. In the language of social networks, the friend of your friend is likely also to be your friend." (Sec. III.B, p.11)
 
 clustering coefficient C は「三角形数 × 3 / 接続三項数」として定義され (Eq.3, p.11)、real networks で一貫して高い値を示す（ランダムグラフの予測値より数桁大きい）。Watts-Strogatz はこの特性を small-world effect と整合させる最初の解析モデルを提示したと位置付ける。
 
 ### 主張 5: Scale-free degree distribution がスケールフリー網の特徴である
 
-> "Networks with power-law degree distributions have been the focus of a great deal of attention in the literature (13, 23, 38, 70, 355). They are sometimes referred to as scale-free networks (38), although it is only their degree distribution that is scale-free; one can and usually does find other ways in which they are not scale-free. The earliest published example of a network that is probably scale-free is perhaps the network of citations of scientific papers — Price (313, 314) found that the number of citations has a power-law degree distribution." (Sec. III.C.1, p.13)
+> "Networks with power-law degree distributions have been the focus of a great deal of attention in the literature [13, 120, 387]. They are sometimes referred to as scale-free networks [32], although it is only their degree distributions that are scale-free; one can and usually does have scales present in other network properties. The earliest published example of a scale-free network is probably Price's network of citations between scientific papers [343]" (Sec. III.C.1, p.13)
 
 Fig.6 (p.14) は (a) 数学者共著網、(b) Web 引用、(c) WWW、(d) Internet AS level、(e) 電力網、(f) S. cerevisiae タンパク相互作用網の 6 つの累積次数分布を重ね、うち (a)-(d) がべき乗則分布、(e) が指数分布、(f) が power-law と exponential cutoff の切り替えを示すことを視覚化する (p.14)。これは scale-free の普遍性と限界を同時に示す図である。
 
@@ -62,21 +62,23 @@ Fig.6 (p.14) は (a) 数学者共著網、(b) Web 引用、(c) WWW、(d) Interne
 
 > "Related to degree distributions is the property of resilience of networks to the removal of their vertices ... There are also a variety of different ways in which vertices can be removed and different networks show varying degrees of resilience to these also. [...] Network resilience is of particular importance in epidemiology, where 'removal' of vertices in a contact network might correspond for example to vaccination of individuals against a disease. Because vaccination not only prevents the vaccinated individuals from catching the disease but may also destroy paths between other individuals by which the disease might have spread, it can have a wider reaching effect than one might at first think" (Sec. III.D, p.15)
 
-> "Albert et al. expressed their results in terms of failure or sabotage of network nodes. They suggest that, the Internet (and the Web) they suggest, is highly resilient against random failure of vertices in the network, but highly vulnerable to deliberate attack on its highest-degree vertices." (Sec. III.D, p.15)
+> "Albert et al. expressed their results in terms of failure or sabotage of network nodes. The Internet (and the Web) they suggest, is highly resilient against the random failure of vertices in the network, but highly vulnerable to deliberate attack on its highest-degree vertices." (Sec. III.D, p.15)
 
 Fig.7 (p.15) は Internet AS level グラフに対し、(i) ランダム除去（青四角）では平均距離がほぼ変わらないが、(ii) 高次数ターゲット除去（赤丸）では少数除去で急激に平均距離が発散する様子を示し、「随機故障に強く、狙い撃ち攻撃に弱い」というスケールフリー網の核心的性質を可視化する (p.15)。
 
 ### 主張 7: Mixing patterns（assortative/disassortative）がネットワークの組織原理を区別する
 
-> "Delving a little deeper into the statistics of network structure, one can ask about which vertices pair up with which others. In most kinds of networks there are at least a few different types of vertices, and the probability of connection between vertices often depends on types. [...] In social networks this kind of selective linking is called assortative mixing or homophily and has been widely studied, as it has also in epidemiology." (Sec. III.E, p.16)
+> "Delving a little deeper into the statistics of network structure, one can ask about which vertices pair up with which others. In most kinds of networks there are at least a few different types of vertices, and the probabilities of connection between vertices often depends on types. [...] In social networks this kind of selective linking is called assortative mixing or homophily and has been widely studied, as it has also in epidemiology." (Sec. III.E, p.16)
 
-> "An alternative assortativity coefficient that makes these problems is defined by [...] r = (Tr e − ||e²||) / (1 − ||e²||) ... The Internet in fact is found to be disassortative, with r = −0.189, a situation we call disassortative by vertex. Newman (313, 318) calculated the measurement still further by a single number by calculating the Pearson correlation coefficient of the degrees at either end of an edge. This gives a single number that should be positive for assortatively mixed networks and negative for disassortative ones." (Sec. III.F, p.17)
+> "An alternative assortativity coefficient that remedies these problems is defined by [318] r = (Tr e − ||e²||) / (1 − ||e²||)" (Sec. III.E, Eq.17, p.17)
+
+> "For the Internet in fact it is found to decrease with k, a situation we call disassortativity. Newman [314, 318] reduced the measurement still further to a single number by calculating the Pearson correlation coefficient of the degrees at either ends of an edge. This gives a single number that should be positive for assortatively mixed networks and negative for disassortative ones." (Sec. III.F, p.17)
 
 Table II の r 列は social networks（映画俳優 +0.208, 物理学者共著 +0.363 等）と technological / biological networks（Internet −0.189, 代謝網 −0.240 等）の r 符号の対比を示し、「社会ネットは assortative、技術・生物ネットは disassortative」という組織原理の対比を提示する (p.10)。
 
 ### 主張 8: Community structure（群集構造）は多くの実網に共通する
 
-> "It is widely assumed (368, 369) that most social networks show 'community structure,' i.e., groups of vertices that have a high density of edges within them, with a lower density of edges between groups. It is a matter of common experience that people do divide into groups along lines of interest, occupation, age, and so forth, and the phenomenon of assortativity discussed in Sec. III.F certainly suggests that this might be the case." (Sec. III.G, p.17)
+> "It is widely assumed [363, 409] that most social networks show 'community structure,' i.e., groups of vertices that have a high density of edges within them, with a lower density of edges between groups. It is a matter of common experience that people do divide into groups along lines of interest, occupation, age, and so forth, and the phenomenon of assortativity discussed in Sec. III.E certainly suggests that this might be the case." (Sec. III.G, p.17)
 
 Moody (292) の米国学校友情網 (Fig.8, p.18) は中学高校の時間的切れ目と人種的境界に沿って明確な group 分離を示し、community structure の典型例となる。群集構造の抽出アルゴリズムとしては hierarchical clustering (Sec. III.G, p.18-19) と edge betweenness-based method (Newman-Girvan) が言及される。
 
@@ -95,7 +97,7 @@ Moody (292) の米国学校友情網 (Fig.8, p.18) は中学高校の時間的�
 | 段階 | 対応候補 | 強度 | 原文引用 |
 |------|---------|------|---------|
 | 1 場 (Field) | 「頂点と辺からなる網」というメタ概念自体が、要素と関係が存在する「場」の数理構造である | 弱 | "A network is a set of items, which we will call vertices or sometimes nodes, with connections between them, called edges" (Sec. I, p.2) |
-| 2 波 (Wave) | resilience の議論で「動的プロセス（情報・疫病・故障）がネットワーク上を伝播する波」として扱う側面はある | 弱 | "the spread of information, or indeed anything else, across a network [...] will be fast on most real-world networks" (Sec. III.A, p.11); "epidemiological processes, network failure, models displaying phase transitions, and dynamical systems like random Boolean networks and cellular automata" (Sec. VIII TOC, p.1) |
+| 2 波 (Wave) | resilience の議論で「動的プロセス（情報・疫病・故障）がネットワーク上を伝播する波」として扱う側面はある | 弱 | "the spread of information, or indeed anything else, across a network [...] will be fast on most real-world networks" (Sec. III.A, p.11); "epidemic processes, network failure, models displaying phase transitions, and dynamical systems like random Boolean networks and cellular automata" (Sec. I.C, p.4) |
 | 3 縁 (Relation) | 辺（edge）が関係そのものであり、mixing patterns や assortativity は「誰と誰が結ぶか」の統計的規則を記述する。これは Stage 3（縁）に強対応 | 強 | "Delving a little deeper into the statistics of network structure, one can ask about which vertices pair up with which others." (Sec. III.E, p.16); assortativity coefficient r の社会ネット +正 vs 技術・生物ネット −負 の対比 (Table II, p.10) |
 | 4 渦 (Vortex) | Community structure（高密度の辺で束ねられた群）は、縁からまとまり（渦）が立ち上がる過程に対応する | 強 | "'community structure,' i.e., groups of vertices that have a high density of edges within them, with a lower density of edges between groups. It is a matter of common experience that people do divide into groups along lines of interest, occupation, age, and so forth" (Sec. III.G, p.17); Moody 学校友情網の race/age 分離 (Fig.8, p.18) |
 | 5 束 (Bundle) | Scale-free network と preferential attachment モデルは、少数のハブが多数の接続を集約して「束ね」る構造を持つ。また本 review 自体が 4 カテゴリの real-world network を統一的枠組で束ねる活動でもある | 強 | "Networks with power-law degree distributions have been the focus of a great deal of attention [...] scale-free networks" (Sec. III.C.1, p.13); Table II (p.10) の 25 ネットワーク横並び比較 |

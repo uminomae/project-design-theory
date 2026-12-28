@@ -180,6 +180,9 @@
   "reader/creation-framework.html": [
    "class"
   ],
+  "reader/creative-mind.html": [
+   "class"
+  ],
   "reader/creative-thinking-en.html": [
    "class"
   ],
@@ -498,6 +501,9 @@
   "reader/middle-voice.html": [
    "class"
   ],
+  "reader/mind-in-thinking.html": [
+   "class"
+  ],
   "reader/mind-state-words.html": [
    "tests"
   ],
@@ -600,6 +606,12 @@
   "reader/reasoning.html": [
    "class"
   ],
+  "reader/requirements-definition.html": [
+   "class"
+  ],
+  "reader/requirements-help.html": [
+   "interface"
+  ],
   "reader/rotation-multiplication-en.html": [
    "class"
   ],
@@ -620,6 +632,12 @@
   ],
   "reader/self-stage-circle.html": [
    "class"
+  ],
+  "reader/service-design-12-1.html": [
+   "operations"
+  ],
+  "reader/service-design-12.html": [
+   "interface"
   ],
   "reader/shadow.html": [
    "class"
@@ -748,6 +766,9 @@
    "class"
   ],
   "reader/what-is-project-design.html": [
+   "class"
+  ],
+  "reader/what-is-service-design-12.html": [
    "class"
   ],
   "reader/witness-and-code.html": [

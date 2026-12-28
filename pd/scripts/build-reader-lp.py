@@ -1537,6 +1537,34 @@ PAGES = [
         "flow",
     ),
     (
+        # このサイトは、要件定義のどこに役立つか（工事中・アダプタ）。要件定義の標準と、このサイトのプロジェクトデザインをつなぐ（2026-12-27）
+        ROOT / "knowledge/research/requirements-help/READER-requirements-help.md",
+        ROOT / "scripts/reader-requirements-help-template.html",
+        ROOT / "reader/requirements-help.html",
+        "flow",
+    ),
+    (
+        # サービス設計12箇条で、このサイトはどこに役立つか（工事中・アダプタ）。外の指針を条ごとにこのサイトへつなぐ（2026-12-27）
+        ROOT / "knowledge/research/service-design-12/READER-service-design-12.md",
+        ROOT / "scripts/reader-service-design-12-template.html",
+        ROOT / "reader/service-design-12.html",
+        "flow",
+    ),
+    (
+        # サービス設計12箇条とは（工事中・外部ライブラリ）。条の中身と成り立ち（2026-12-28）
+        ROOT / "knowledge/research/service-design-12/READER-what-is-service-design-12.md",
+        ROOT / "scripts/reader-what-is-service-design-12-template.html",
+        ROOT / "reader/what-is-service-design-12.html",
+        "flow",
+    ),
+    (
+        # サービス設計12箇条の第1条を、実際にやる（工事中・やり方）。働きごとに分けた手順と窓口の例（2026-12-28）
+        ROOT / "knowledge/research/service-design-12/READER-service-design-12-1.md",
+        ROOT / "scripts/reader-service-design-12-1-template.html",
+        ROOT / "reader/service-design-12-1.html",
+        "flow",
+    ),
+    (
         # プロジェクトのガイドは、心の側をどこまで書いているか（工事中・アダプタ）。七つのガイドの言葉と「心理的安全性とは」をつなぐ（2026-12-24・#291）
         ROOT / "knowledge/research/guides-mind/READER-guides-mind.md",
         ROOT / "scripts/reader-guides-mind-template.html",
@@ -1765,10 +1793,10 @@ PAGES = [
         "flow",
     ),
     (
-        # ページの関連性を見る（2026-12-26・図だけのページ。図は src/ui/page-relations.js、データは scripts/uml_relations.py）
-        ROOT / "knowledge/research/site-about/READER-page-relations.md",
-        ROOT / "scripts/reader-page-relations-template.html",
-        ROOT / "reader/page-relations.html",
+        # UML全体図（2026-12-27・図だけのページ。並べ方は src/content/uml-overview.json を手で直す。図は src/ui/uml-overview.js）
+        ROOT / "knowledge/research/site-about/READER-uml-overview.md",
+        ROOT / "scripts/reader-uml-overview-template.html",
+        ROOT / "reader/uml-overview.html",
         "flow",
     ),
     (
@@ -2000,6 +2028,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 要件定義とは（標準ライブラリ・工事中）。世間の標準を同じ項目で並べ、プロジェクトデザインとの重なりを見る（2026-12-27）
+        ROOT / "knowledge/research/requirements-definition/READER-requirements-definition.md",
+        ROOT / "scripts/reader-requirements-definition-template.html",
+        ROOT / "reader/requirements-definition.html",
+        "flow",
+    ),
+    (
         # 抱持とは（工事中）。違和感を問いとして抱え保つこと（欠損駆動思考の言葉）を定義する概念ページ。
         # 欠損駆動思考の入口・信号の層と Love駆動開発に散っていた説明を一つにまとめた（2026-12-11）
         ROOT / "knowledge/research/holding/READER-holding.md",
@@ -2059,6 +2094,20 @@ PAGES = [
         ROOT / "knowledge/research/consciousness/READER-consciousness.md",
         ROOT / "scripts/reader-consciousness-template.html",
         ROOT / "reader/consciousness.html",
+        "flow",
+    ),
+    (
+        # 思考は心理の影響を受けるのか（工事中）。散らばっていた、心理が思考に入り込む所を一枚で見渡す自作ライブラリの概念ページ（2026-12-24）
+        ROOT / "knowledge/research/mind-in-thinking/READER-mind-in-thinking.md",
+        ROOT / "scripts/reader-mind-in-thinking-template.html",
+        ROOT / "reader/mind-in-thinking.html",
+        "flow",
+    ),
+    (
+        # 創造的心理とは（工事中）。新しいものが生まれるまでの間の心の状態を見る自作ライブラリの概念ページ（2026-12-25）
+        ROOT / "knowledge/research/creative-mind/READER-creative-mind.md",
+        ROOT / "scripts/reader-creative-mind-template.html",
+        ROOT / "reader/creative-mind.html",
         "flow",
     ),
     (
@@ -2982,10 +3031,10 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     # C4 と UML の数・図・一覧（site-c4・site-uml）は、公開の HTML から組む（2026-12-23）
     import site_shape_markup
     body_md = site_shape_markup.expand(body_md)
-    # ページどうしの関連の図（page-relations）の一覧と読み方は、印から作った JSON から入れる（2026-12-26）
-    import uml_relations
-    body_md, pr_files = uml_relations.expand(body_md)
-    date_paths += [str(p) for p in pr_files]
+    # UML全体図の一覧と読み方は、手で直す並べ方の JSON から入れる（2026-12-27）
+    import uml_overview
+    body_md, uo_files = uml_overview.expand(body_md)
+    date_paths += [str(p) for p in uo_files]
     # 魔導書・ゲームワールドモデルの名前に読み替えた図は、元の図と原稿の辞書から組む（2026-12-23）
     if "<!-- grimoire-figure" in body_md:
         import importlib
@@ -3144,6 +3193,8 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     page = page.replace("<!--BODY-->", html).replace("<!--UPDATED-->", UPDATED_MARK)
     page = mark_overview(page, STYLE)
     page = mark_overview_end(page)
+    # 題の下の絵（og:image）を、「ざっくりいうと」の後に置く（2026-12-27）
+    page = mark_og_image(page, OUT)
     page = mark_llm_handover(page, OUT.name)
     page = mark_trail(page, OUT)
     # 概念ページの創造の5段階の章（concept_pages_markup の図）は、reader-peek.js の図の小窓で開く。
@@ -3306,6 +3357,60 @@ def mark_overview_end(page: str) -> str:
     return page[:at] + sep + page[at:]
 
 
+# 題の下の絵（2026-12-27）。head の og:image の絵を、「ざっくりいうと」の後・概要の前に置く。
+# 対象は、概念ページ（台帳 concept-pages.json の concept と、その英語版）と、AI 協働のノート（ai-collab/）。
+# 絵の名がページの名と違うもの（ほかのページの絵を借りているもの）は、別の題が出るので置かない。
+# 決まりの正本は設計書 DESIGN-page-kinds.md §6「題の下の絵」。雛形と正本 MD に手で書かない
+CONCEPT_PAGES_JSON = ROOT / "knowledge/research/concept-pages/concept-pages.json"
+OG_FIGURE_CLASS = "reader-og"
+_CONCEPT_STEMS: "set | None" = None
+
+
+def shows_og_image(out: Path) -> bool:
+    """題の下に絵を置く種類のページか。"""
+    global _CONCEPT_STEMS
+    if out.parent.name == "ai-collab":
+        return True
+    if _CONCEPT_STEMS is None:
+        pages = json.loads(CONCEPT_PAGES_JSON.read_text(encoding="utf-8"))["pages"]
+        _CONCEPT_STEMS = {Path(p["html"]).stem for p in pages if p["type"] == "concept" and p["html"]}
+    return out.parent.name == "reader" and out.stem.removesuffix("-en") in _CONCEPT_STEMS
+
+
+def mark_og_image(page: str, out: Path) -> str:
+    """og:image の絵を、「ざっくりいうと」の後・概要の前に一つ置く。絵か枠の無いページは何もしない。"""
+    if f'class="{OG_FIGURE_CLASS}"' in page or not shows_og_image(out):
+        return page
+
+    def og(prop: str) -> str:
+        m = re.search(rf'<meta property="og:image{prop}" content="([^"]*)"', page)
+        return m.group(1) if m else ""
+
+    name = og("").rsplit("/", 1)[-1]
+    gist = re.search(r'<div class="reader-lead glow-card" id="[^"]+-gist"', page)
+    if not gist or Path(name).stem != out.stem:
+        return page
+    if not (ROOT / "assets/ogp" / name).is_file() or not all(map(og, (":width", ":height", ":alt"))):
+        sys.exit(f"ERROR: og:image の絵か、幅・高さ・alt の meta が無い（{out.name}）")
+    # 枠の終わり。枠のすぐ下に別のページへの案内があるページは、案内の後（概要の見出しの前）に置く
+    depth = 0
+    for m in re.finditer(r"<div\b|</div>", page[gist.start():]):
+        depth += -1 if m.group() == "</div>" else 1
+        if depth == 0:
+            at = gist.start() + m.end()
+            break
+    else:
+        sys.exit(f"ERROR: 「ざっくりいうと」の枠が閉じていない（{out.name}）")
+    overview = page.find('<p class="reader-summary__title"', at)
+    if overview >= 0:
+        at = overview
+    else:
+        at += len(page[at:]) - len(page[at:].lstrip())
+    fig = (f'<figure class="{OG_FIGURE_CLASS}"><img src="../assets/ogp/{name}" width="{og(":width")}"'
+           f' height="{og(":height")}" alt="{og(":alt")}" decoding="async"></figure>\n')
+    return page[:at] + fig + page[at:]
+
+
 # やり方の紹介のページの「LLM への申し送り事項」（docs/rules/structure.md の「やり方の紹介のページ」・2026-12-13）。
 # 雛形の head に目印 <meta name="pd-page-subject" content="pjdhiro-method"> があるページにだけ、
 # 概要のすぐ後・本文の前に入れ物を一つ組む。中身の正本は llm-handover.json（鍵は生成物のファイル名）。
@@ -3445,6 +3550,12 @@ _REVIEW_RE = re.compile(r"(最終レビュー：).*?(<br>)")
 def _mask_meta(s: str) -> str:
     # 並びの案内（mark_trail）は中身でないので、変わっても日付を進めない
     s = re.sub(r'<nav class="reader-trail".*?</nav>\n?', "", s, flags=re.S)
+    # 題の下の絵（mark_og_image）も、head の og:image の写しなので日付を進めない
+    s = re.sub(rf'<figure class="{OG_FIGURE_CLASS}">.*?</figure>\n', "", s, flags=re.S)
+    # リンクのカードの絵は、行き先の og:image の写し（linkcard_thumbs.py）
+    s = re.sub(r'<img class="reader-linkcard__thumb"[^>]*>\n', "", s)
+    # 共有の絵の meta も中身でない（絵を足した・描き直しただけでは日付を進めない・2026-12-27）
+    s = re.sub(r'[ \t]*<meta (?:property="og:image[^"]*"|name="twitter:(?:card|image)") [^>]*>\n', "", s)
     s = re.sub(r' <span class="reader-version" [^>]*>[^<]*</span>', "", s)
     s = _VERSION_RE.sub(lambda m: (m.group(1) or m.group(3)) + "\x01" + (m.group(2) or m.group(4)), s)
     return _REVIEW_RE.sub(lambda m: m.group(1) + "\x01" + m.group(2), s)
@@ -3478,7 +3589,7 @@ GLOSSARY_OUT = ROOT / "reader/glossary.html"
 def main() -> None:
     # おまけの魔導書の図は、ナレッジタイプの図を辞書の表で置き換えて作る。図の直しに追うため、先に作り直す（2026-12-17）
     subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "build-grimoire-figure.py")], check=True)
-    # ページどうしの関連の図の JSON は、印が変わっていれば作り直す。図だけのページの一覧がこれを読む（2026-12-26）
+    # クラスと関連の線の JSON は、印が変わっていれば作り直す。UML全体図がこれを読む（2026-12-26）
     subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "uml_relations.py")], check=True)
     for src, tpl, out, style in PAGES:
         if out == GLOSSARY_OUT:
@@ -3491,8 +3602,8 @@ def main() -> None:
             build(src, tpl, out, style)
     # 正本が HTML のページの UML の図を、今の印から描き直す（2026-12-24）
     subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "uml_pages.py")], check=True)
-    # 読み物を作り直したら、ページの概要（モーダル）とサイト内検索の索引も作り直す。新しいページはここで自動で入る（2026-12-10）
-    for script in ("build-page-summaries.py", "build-search-index.py"):
+    # 読み物を作り直したら、ページの概要（モーダル）とサイト内検索の索引、HOME の「言葉から探す」の文も作り直す。新しいページはここで自動で入る（2026-12-10）
+    for script in ("build-page-summaries.py", "build-search-index.py", "build-home-words.py"):
         subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / script)], check=True)
     # ページの部品表（pd/pages.json）と印の値の schema も作り直す（2026-12-18）
     subprocess.run([sys.executable, "-I", str(ROOT.parent / "scripts" / "build-pages-json.py")], check=True)

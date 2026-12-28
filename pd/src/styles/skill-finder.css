@@ -1,0 +1,102 @@
+/* skill-finder.css — スキルから読むページを引く表（reader/wef-2027-skills.html・-en.html）の、カード（2026-12-27）。
+   絞り込みの操作は article-cards.css の .ac-*、札は entry-filter.css の .ef-tag を使う。動きは pd/src/skill-finder.js。色と字は tokens.css の変数だけ（DESIGN-RULES §0a）。 */
+body.reader-flow .sf-controls { scroll-margin-top: 6rem; grid-template-columns: minmax(0, 1fr); }
+body.reader-flow .sf-controls > * { min-width: 0; }
+/* スキルのボタン：順位・名・数と、地に敷いた棒（数の大きさ）。上から下へ、二列で順位の順に並べる */
+body.reader-flow .sf-ranks {
+    display: grid;
+    grid-template-rows: repeat(8, auto);
+    grid-template-columns: 1fr 1fr;
+    grid-auto-flow: column;
+    gap: 0.35rem 0.6rem;
+    flex: 1 1 100%;
+}
+body.reader-flow .ac-chip.sf-rank {
+    position: relative;
+    display: flex;
+    align-items: baseline;
+    gap: 0.5em;
+    overflow: hidden;
+    isolation: isolate;
+    padding: 0.4rem 0.7rem;
+    border-radius: 8px;
+    text-align: left;
+}
+body.reader-flow .sf-rank__no { flex: none; min-width: 2.9em; font-variant-numeric: tabular-nums; }
+body.reader-flow .sf-rank__name { flex: 1 1 auto; }
+body.reader-flow .sf-rank__num { flex: none; font-variant-numeric: tabular-nums; }
+body.reader-flow .sf-rank__bar { position: absolute; z-index: -1; left: 0; top: 0; bottom: 0; background: color-mix(in srgb, var(--navy) 20%, var(--white)); border-radius: 0 4px 4px 0; }
+body.reader-flow .sf-rank[aria-pressed="true"] .sf-rank__bar { background: color-mix(in srgb, var(--navy) 75%, var(--white)); }
+body.reader-flow .sf-rank.is-first { border: 2px solid var(--gold); font-weight: 700; }
+body.reader-flow .reader-article .sf-how { margin: 0; font-family: var(--sans); font-size: 0.78rem; line-height: 1.7; color: var(--mid); }
+body.reader-flow .sf-ranks-more { display: none; }
+@media (max-width: 600px) {
+    body.reader-flow .sf-ranks { grid-template-rows: none; grid-template-columns: minmax(0, 1fr); grid-auto-flow: row; }
+    body.reader-flow .sf-ranks.is-folded > .sf-rank:nth-child(n+6):not([aria-pressed="true"]) { display: none; }
+    body.reader-flow .sf-ranks-more { display: block; }
+}
+body.reader-flow .wf-skills[hidden],
+body.reader-flow .wf-skills tr[hidden],
+body.reader-flow .sf-about[hidden],
+body.reader-flow .reader-article ul.sf-cards[hidden] { display: none; }
+body.reader-flow .reader-article ul.sf-cards > li.sf-card {
+    padding: 0.9rem 1rem 1rem;
+    background: var(--glass-bg-strong);
+    border: 1px solid var(--glass-border-soft);
+    border-radius: 10px;
+    box-shadow: var(--glass-shadow);
+}
+body.reader-flow .reader-article .sf-card p { margin: 0; }
+body.reader-flow .reader-article .sf-card .sf-tags { margin: 0 0 0.5rem; }
+body.reader-flow .sf-card .ef-tag { text-align: left; }
+body.reader-flow .reader-article .sf-card .sf-desc {
+    margin-top: 0.4rem;
+    font-size: 0.95rem;
+    line-height: 1.75;
+}
+body.reader-flow .sf-note { font-size: 0.8rem; color: var(--mid); }
+body.reader-flow .sf-about {
+    margin: 0 0 1rem;
+    padding: 0.2rem 1rem;
+    border-left: 3px solid var(--gold);
+}
+body.reader-flow .reader-article .sf-about p { margin: 0.2rem 0; line-height: 1.75; }
+body.reader-flow .sf-about__name { font-weight: 500; }
+body.reader-flow .sf-about__place { font-size: 0.85rem; color: var(--mid); }
+body.reader-flow .sf-more { display: block; margin: 0 0 1.5rem; }
+/* 英語版：報告の公式の図の埋め込み（Tableau Public）。図 3.3 は、広い版の字が重なるので :device=phone の細い版。図 3.6 は、細い版の並びが順位でないので、版を指定せず 700px 以上の幅で広い版を出し、狭い画面では横に動かす（--wide）。高さは版に合わせた */
+body.reader-flow .reader-article .wf-chart { margin: 1.5rem 0; }
+body.reader-flow .wf-chart iframe {
+    display: block;
+    width: 100%;
+    height: 790px;
+    border: 1px solid var(--glass-border-soft);
+    border-radius: 10px;
+    background: var(--glass-bg-strong);
+}
+body.reader-flow .wf-chart figcaption { margin-top: 0.5rem; font-size: 0.85rem; line-height: 1.75; text-align: left; }
+body.reader-flow .wf-chart__scroll { overflow-x: auto; }
+body.reader-flow .wf-chart--wide iframe { min-width: 700px; height: 1000px; }
+/* 日本語版：報告の数から描いた棒の図（2026-12-27）。画像でなく HTML なので、字は幅が変わっても同じ大きさ */
+body.reader-flow .reader-article figure.wf-chart.glow-card { padding: 1.1rem 1.1rem 1rem; }
+body.reader-flow .reader-article .wf-chart__title { margin: 0 0 0.8rem; font-weight: 500; line-height: 1.6; }
+body.reader-flow .reader-article .wf-chart__key { display: flex; flex-wrap: wrap; gap: 0.2rem 1rem; margin: 0 0 0.8rem; font-family: var(--sans); font-size: 0.8rem; line-height: 1.6; }
+body.reader-flow .wf-chart__key i { display: inline-block; width: 0.8em; height: 0.8em; margin-right: 0.35em; border-radius: 2px; vertical-align: -0.05em; }
+body.reader-flow .reader-article ol.wf-bars { margin: 0; padding: 0; list-style: none; font-family: var(--sans); }
+body.reader-flow .reader-article ol.wf-bars > li { display: grid; grid-template-columns: 17.5em 1fr 3.6em; gap: 0 0.7rem; align-items: center; margin: 0; padding: 0.2rem 0; font-size: 0.85rem; line-height: 1.5; }
+body.reader-flow .reader-article ol.wf-bars > li::before { content: none; }
+body.reader-flow .wf-bars__num { order: 3; text-align: right; font-variant-numeric: tabular-nums; }
+body.reader-flow .wf-bars__track { display: flex; gap: 2px; order: 2; height: 1.25rem; }
+body.reader-flow .wf-bars__track i { flex-basis: 0; min-width: 0; font-size: 0.72rem; font-style: normal; line-height: 1.25rem; text-align: center; text-shadow: none; border-radius: 2px; }
+body.reader-flow .wf-bars__track .is-core { flex: none; border-radius: 0 4px 4px 0; }
+body.reader-flow .wf-chart .is-core,
+body.reader-flow .wf-chart .is-up { background: var(--navy); color: var(--white); }
+body.reader-flow .wf-chart .is-same { background: color-mix(in srgb, var(--mute) 40%, var(--white)); color: var(--ink); }
+body.reader-flow .wf-chart .is-down { background: var(--coral); color: var(--white); }
+body.reader-flow .reader-article ol.wf-bars > li.wf-bars__cut { display: block; margin: 0.3rem 0 0.4rem; padding: 0.15rem 0 0; border-top: 1px solid var(--gold); font-size: 0.75rem; text-align: right; }
+@media (max-width: 600px) {
+    body.reader-flow .reader-article ol.wf-bars > li { grid-template-columns: 1fr auto; padding: 0.3rem 0; }
+    body.reader-flow .wf-bars__num { order: 1; }
+    body.reader-flow .wf-bars__name { order: 0; }
+    body.reader-flow .wf-bars__track { grid-column: 1 / -1; }
+}

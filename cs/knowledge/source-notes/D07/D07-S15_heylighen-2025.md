@@ -87,7 +87,7 @@
 | 1 場 (Field) | 連結前の独立部品群＝集合体（aggregate）。自由に相互作用しうる可能空間 | 強 | "When they are independent, i.e., not coupled, then the components form an aggregate rather than a system. An example of an aggregate is sand [...]" (p.5) |
 | 2 波 (Wave) | ランダム変異・衝突による構成探索、正フィードバックで増幅される「整列の波」が系を掃く | 強 | "an accelerating 'wave' of alignment will tend to sweep through all the atoms in the material, starting from the initial local alignment, until alignment becomes global" (p.8) |
 | 3 縁 (Relation) | 入出力が dependable に連結し制約が生じる瞬間／安定構成が選択される閾値 | 強 | "A whole is formed when components become coupled, i.e., when inputs and outputs become connected in a dependable manner [...] the interactions between the different components are not arbitrary but constrained." (pp.5-6) |
-| 4 渦 (Vortex) | アトラクタとして立ち上がる創発的全体（分子・磁区・化学組織）。自己維持する個 | 強 | "the system will typically end up in an attractor [...] it can no longer leave that attractor. The further trajectory of the system is now restricted to remain within the attractor." (p.7) |
+| 4 渦 (Vortex) | アトラクタとして立ち上がる創発的全体（分子・磁区・化学組織）。自己維持する個 | 強 | "This trajectory will typically end up in an attractor [...] it can no longer leave that attractor. The further trajectory of the system is now restricted to remain within the attractor." (p.7) |
 | 5 束 (Bundle) | 下方因果として残る emergent law＝再利用される制約（遺伝コード・文法・規範＝frozen accident） | 強 | "This feature is called downward causation. It is as if the whole, in a 'top-down' manner, tells its parts how they should behave." (p.12); "the specific code used by life is traditionally considered as a 'frozen accident'" (p.12) |
 
 **判定基準**:

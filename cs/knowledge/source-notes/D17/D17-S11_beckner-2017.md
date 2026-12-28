@@ -29,7 +29,7 @@
 
 ### 主張 2: 意味次元によって構造化の速度が異なる
 
-> "Shape dimension significantly outperformed color and number" (Results, Table 5)
+> "within-category similarity for shape outstrips the within-category similarity for color and number. There is indeed a significant effect for the shape dimension, compared with other dimensions on the same generation" (Results, Table 5 の前の段)
 
 形状次元は色や数の次元に比べて著しく速く構成性を獲得した（generation:dimension(shape) の交互作用係数 0.009, p<0.001）。これは学習者が特定の意味タイプを優先的に構造化する認知バイアスを持つことを示唆する。
 

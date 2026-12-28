@@ -45,7 +45,7 @@
 
 > "The deviation from full randomness, and thus, the ability to reduce errors, is conveniently measured by the redundancy: R = 1 − S_I/S_{I,max} = 1 − S_I/ln n." (p.6)
 
-> "σ_I = (1/2)Σ(wᵢⱼpⱼ − wⱼᵢpᵢ) ln(wᵢⱼpⱼ/wⱼᵢpᵢ) ≥ 0 [...] σ_I measures, therefore, the distance between equilibrium and nonequilibrium [...]" (p.7)
+> "σ_I = (1/2)Σ(wᵢⱼpⱼ − wⱼᵢpᵢ) ln(wᵢⱼpⱼ/wⱼᵢpᵢ) ≥ 0 [...] σ_I measures, therefore the distance between equilibrium and nonequilibrium [...]" (p.7)
 
 外部強制がない場合は等分配 pᵢ = 1/n で Shannon エントロピーは最大（完全ランダム）。冗長度 R は完全ランダムからの逸脱＝誤り削減能力を測る。情報エントロピー生成 σ_I（≥0）は古典的不可逆熱力学のエントロピー生成と同型の双線形構造を持ち、平衡からの距離を測る。
 

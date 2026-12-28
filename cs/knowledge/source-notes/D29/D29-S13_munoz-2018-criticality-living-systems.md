@@ -33,9 +33,9 @@
 
 Sec. II.A (Scale-invariance and power laws, p.4) で Munoz は、臨界点における物理量分布が P(x) ∝ x^{-α} のべき乗則となり、「特徴的スケール」を持たないという基本事実を導入する。さらに Sec. II.B (Criticality in equilibrium systems and beyond, p.4-5) で、平衡磁性系の磁化や感受率の発散、相関長の発散、自己相似性といった臨界現象の標準像を述べる。
 
-> "Distributions with power law tails appear in countless scenarios, including the statistics of earthquakes, solar flares, epidemic outbreaks, stock fluctuations, [...] meteorites, [...] city sizes. [...] A number of commonly-observed statistical patterns of natural-world data —such as Zipf's law— ... Distributions with power law tails appear in countless scenarios..." (Sec. II.A, p.4)
+> "Distributions with power-law tails appear in countless scenarios, including the statistics of earthquakes, solar flares, epidemic outbreaks, etc. [...] They are also a common theme in biology" (Sec. II.A, p.4)
 
-ただし Munoz は、「べき乗則の発見それ自体が臨界性の証拠ではない」とも明言する。より厳格な実験設計と統計検定により、基礎的な動的スケーリング仮説の検証が必要だと主張する (Sec. II, p.4)。
+ただし Munoz は、べき乗則の妥当性と意味をめぐる争いが長く続いてきたと書く。データへのべき乗則の当てはめの質が近年見直され、スケール不変の主張の多くが統計的な有意性を欠くと分かり、より厳しい統計検定が欠かせなくなった、と述べる（Clauset et al. 2009 を引く。Sec. II.A, p.4）。
 
 ### 主張 3: 非平衡相転移（contact process, directed percolation）が生物系モデルの基礎となる
 
@@ -49,15 +49,17 @@ Sec. II.C (Non-equilibrium phase transitions: an example, p.5-6) で contact pro
 
 Sec. II.D (Self-organization to criticality, p.7) で SOC を導入。Bak-Tang-Wiesenfeld sandpile 以降の展開として、Munoz は
 
-> "If the actual dynamical rules operating (on a suitable scale) are dissipative, but with an external input of 'stress' (sandgrains) accumulates at a slow timescale at the sites of a (two-dimensional) lattice [...] the resulting dynamics is analogous to SOC but occurs when the dynamics is non-conservative and/or when the separation of timescales is not perfect ..." (Sec. II.D, p.7)
+> "In the sandpile model a type of “stress” or “energy” (sandgrains) accumulates at a slow timescale at the sites of a (two-dimensional) lattice, and when the accumulated stress overcomes a local instability threshold, it is instantaneously redistributed among nearest neighbor sites" (Sec. II.D, p.7)
 
-と述べ、conservative dynamics 条件と separation of timescales 条件の緩和が「self-organization to criticality (SOC)」と「self-organized quasi-criticality (SOqC)」を生むことを説明する (Sec. II.D, p.8; Fig.3, p.8)。
+> "Self-organized quasi-criticality is analogous to SOC but occurs when the dynamics is non-conservative and/or when the separation of timescales is not perfect (relevant for biological problems)." (Sec. II.D, p.7)
+
+と述べ、砂山モデルの SOC と、保存則や時間スケールの分離が完全でないときの変種「self-organized quasi-criticality (SOqC)」を説明する (Sec. II.D, p.7; Fig.3, p.8)。
 
 ### 主張 5: 脳神経活動における neuronal avalanches は臨界性の最も顕著な経験的証拠である
 
 Sec. IV.A.2 (The edge of activity propagation: avalanches, p.12) で Beggs-Plenz (2003) 以降の成果を扱う。
 
-> "In a remarkable breakthrough, Beggs and Plenz (2003) succeeded at revealing the internal spatio-temporal organization of the above-mentioned outbursts of neural activity. They analyzed neuronal cultures as well as acute slices of rat cortex, and recorded spontaneous local field potentials (LFP) —which provide coarse-grained measurements of electrochemical activity— at different locations and times. Local events of activity are defined as (negative) peaks of the LFP signals, which are indicative of local populations spiking (Beggs and Plenz 2003). [...] An avalanche sizes (i.e. number of local events each one involves) and durations were found to be distributed as power-laws with exponent τ ≈ 3/2 and α ≈ 2, respectively, with cut-offs that increase with system size in a scale-invariant way (i.e. the distributions obey finite-size scaling)." (Sec. IV.A.2, p.12)
+> "In a remarkable breakthrough, Beggs and Plenz (2003) succeeded at resolving the internal spatio temporal organization of the above-mentioned outbursts of neuronal activity. They analyzed mature cultures as well as acute slices of rat cortex, and recorded spontaneous local field potentials (LFP) [...] The avalanche sizes (i.e. number of local events each one includes) and durations were found to be distributed as power-laws with exponents τ ≈ 3/2 and α ≈ 2, respectively, with cut-offs that increase with system size in a scale-invariant way" (Sec. IV.A.2, p.12)
 
 これらの指数は主張 3 で述べた directed percolation / branching process の臨界値と一致する。Munoz は、この一致が脳活動が critical branching point 近傍で動作していることの強い経験的示唆であると論じる (Sec. IV.A.2, p.12)。
 
@@ -65,7 +67,7 @@ Sec. IV.A.2 (The edge of activity propagation: avalanches, p.12) で Beggs-Plenz
 
 Sec. IV.B (Gene regulatory networks, p.17) は Kauffman 流の Boolean ネットワークで、connectivity K が秩序相・無秩序相を分ける臨界値 K_c = 2（入力重み依存）を持つことを扱い、gene perturbation（knockdown, damage spreading）実験と avalanche 分布の整合を述べる (Sec. IV.B.1-2, p.17-18)。Sec. IV.D (Collective motion, p.20-21) では Vicsek モデルと自然な鳥群（"natural flocks"）の Ballerini-Cavagna 系列の実証を扱い、
 
-> "Flocks of birds, [...] long-range self-sustained correlations may be a common feature of self-organized groups needing to achieve large-scale coordination" (Sec. IV.D.1, p.21)
+> "experimentally measured correlations –both in orientation and speed fluctuations– were found to grow with flock size in large flocks, suggesting that a correlation length much larger than the interaction range, could be a common trait of self-organized groups needing to achieve large-scale coordination (Cavagna et al., 2010)." (Sec. IV.D.1, p.21)
 
 と要約する。昆虫群（midge swarms）については Attanasi-Cavagna (2014) 系列の finite-size scaling 解析で「near critical」状態が報告されていることを引用する (Sec. IV.D.2, p.21)。
 
@@ -73,9 +75,9 @@ Sec. IV.B (Gene regulatory networks, p.17) は Kauffman 流の Boolean ネット
 
 > "Some pieces of evidence are quite remarkable, while in some other cases empirical data are limited, incomplete, or not fully convincing. More stringent experimental set-ups and theoretical analyses are certainly needed to fully clarify the picture. In any case, the time seems ripe for bridging the gap between this theoretical conjecture and its empirical validation." (Abstract, p.1)
 
-> "The hypothesis that living systems may operate in the vicinity of critical points, with concomitant scale invariance, has long inspired scientists. From a theoretical viewpoint this conjecture is certainly appealing, as it suggests an overarching mechanism exploited by biological systems to derive important functional benefits susceptible to be selected in their strive to survive and proliferate. [...] Critically, living systems are inherently, and necessarily, out-of-equilibrium and open systems. [...] Throughout this essay we focused *dynamical* aspects of criticality, meaning that in most of the discussed examples it is assumed —either directly or indirectly— that there is an underlying dynamical process at work, and that such a process —susceptible to be mathematically modeled— operates in the vicinity of a continuous phase transition, at the borderline between two alternative regimes." (Sec. V Discussion, p.22)
+> "The hypothesis that living systems may operate in the vicinity of critical points, with concomitant scale-invariance, has long inspired scientists. From a theoretical viewpoint this conjecture is certainly appealing, as it suggests an overarching mechanism exploited by biological systems to derive important functional benefits essential in their strive to survive and proliferate. [...] Throughout this essay we focused *dynamical* aspects of criticality, meaning that in most of the discussed examples it is assumed —either directly or indirectly— that there is an underlying dynamical process at work, and that such a process —susceptible to be mathematically modeled— operates in the vicinity of a continuous phase transition, at the borderline between two alternative regimes." (Sec. V Discussion, p.22)
 
-Munoz は総括として、生物系の本質的非平衡性・開放系性・階層性を強調し、現存の證拠はなおあいまいで理論・実験双方の発展が必要だと結論する (Sec. V, p.22-23)。
+Munoz は総括として、主な例（神経系・遺伝子調節網・集団運動）について、実験の証拠と数理の理論・模型がぴたりと合う、十分に説得的な証明は今のところ無い（"smoking gun" はまだ無い）と書き、より大きな系・より正確な測定・あいまいさの少ない解析が要ると述べる (Sec. V, p.22)。
 
 ## 4. 方法論
 
@@ -92,10 +94,10 @@ Munoz は総括として、生物系の本質的非平衡性・開放系性・�
 | 段階 | 対応候補 | 強度 | 原文引用 |
 |------|---------|------|---------|
 | 1 場 (Field) | 「秩序相と無秩序相の境界」という位相空間上の「場」として臨界点を定義する立場は、創造以前の可能性の場の概念と類比される | 強 | "some biological systems [...] may extract important functional benefits from operating at the edge of instability, halfway between order and disorder" (Abstract, p.1) |
-| 2 波 (Wave) | contact process の avalanche と "critical slowing down" は、活性状態の揺らぎが減衰・発散する動的特性であり、Stage 2 の揺らぎ生成に対応する | 強 | "the time required for the system to return to the quiescent state. [...] these distributions coincide with those of the Galton-Watson unbiased branching process" (Sec. II.C, p.6); Beggs-Plenz (2003) avalanche 指数 τ≈3/2 (Sec. IV.A.2, p.12) |
-| 3 縁 (Relation) | 「ネットワーク接続性 K と活性伝播の臨界条件」は、個別要素間の縁の強度・構造が相転移を駆動する論点である | 強 | Kauffman Boolean networks の critical connectivity K_c = 2 (Sec. IV.B.1, p.17-18); 鳥群の long-range self-sustained correlations (Sec. IV.D.1, p.21) |
-| 4 渦 (Vortex) | 自己組織化臨界性（SOC）は、外部調整なしにシステムが臨界状態へ引き込まれる「渦」の生成機構として読める | 強 | SOC の feedback 機構 "dissipative [...] with an external input of 'stress' [...] accumulates at a slow timescale [...] the dynamics is self-organized critical" (Sec. II.D, p.7; Fig.3, p.8) |
-| 5 束 (Bundle) | 神経活動・鳥群・遺伝子発現などの多様な生物系を「臨界性」という一つの統一原理で束ね直す総説自体が Stage 5 に対応。Munoz の提案する「universal organizing strategy」はまさに束ね | 強 | "this hypothesis is very suggestive as it proposes that criticality could constitute a general and common organizing strategy in biology stemming from the physics of phase transitions" (Abstract, p.1); "a way to rely upon very diverse forms of intrinsic scale invariance [...] as a template upon which further layers of complexity can rest." (Sec. I, p.2) |
+| 2 波 (Wave) | contact process の avalanche と "critical slowing down" は、活性状態の揺らぎが減衰・発散する動的特性であり、Stage 2 の揺らぎ生成に対応する | 強 | "the time required to return to the quiescent state, i.e. the avalanche-durations T are distributed as power laws [...] These mean-field exponents coincide with those of the (Galton-Watson) unbiased branching process" (Sec. II.C, p.6); Beggs-Plenz (2003) avalanche 指数 τ≈3/2 (Sec. IV.A.2, p.12) |
+| 3 縁 (Relation) | 「ネットワーク接続性 K と活性伝播の臨界条件」は、個別要素間の縁の強度・構造が相転移を駆動する論点である | 強 | Kauffman Boolean networks の critical connectivity K_c = 2 (Sec. IV.B.1, p.17-18); 鳥群の "long-range scale-invariant correlations" (Sec. IV.D.1, p.21) |
+| 4 渦 (Vortex) | 自己組織化臨界性（SOC）は、外部調整なしにシステムが臨界状態へ引き込まれる「渦」の生成機構として読める | 強 | SOC の feedback 機構 "a type of “stress” or “energy” (sandgrains) accumulates at a slow timescale [...] the system becomes critical without any apparent need for fine tuning" (Sec. II.D, p.7; Fig.3, p.8) |
+| 5 束 (Bundle) | 神経活動・鳥群・遺伝子発現などの多様な生物系を「臨界性」という一つの統一原理で束ね直す総説自体が Stage 5 に対応。Munoz の提案する"general and common organizing strategy"はまさに束ね | 強 | "this hypothesis is very suggestive as it proposes that criticality could constitute a general and common organizing strategy in biology stemming from the physics of phase transitions" (Abstract, p.1); "select for it as a template upon which further layers of complexity can rest." (Abstract, p.1) |
 
 **判定基準**:
 - **強**: 著者が直接その概念・構造を論じており、5段階の定義と明確に対応する

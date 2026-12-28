@@ -698,6 +698,34 @@
       }
     },
     {
+      "id": "requirements-definition",
+      "title": "要件定義とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/requirements-definition/READER-requirements-definition.md",
+      "html": "pd/reader/requirements-definition.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "yes", "shadow-details": "yes", "facets": "yes", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "five-stages": {"value": "partial", "note": "当てはめは保留（2026-12-27）"},
+        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-27）"}
+      }
+    },
+    {
+      "id": "what-is-service-design-12",
+      "title": "サービス設計12箇条とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/service-design-12/READER-what-is-service-design-12.md",
+      "html": "pd/reader/what-is-service-design-12.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "yes", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "five-stages": {"value": "partial", "note": "当てはめは保留（2026-12-28）"},
+        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"}
+      }
+    },
+    {
       "id": "shadow",
       "title": "シャドーとは",
       "type": "concept",
@@ -775,6 +803,28 @@
       "words": ["creation-definition"],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "yes", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {}
+    },
+    {
+      "id": "mind-in-thinking",
+      "title": "思考は心理の影響を受けるのか",
+      "type": "concept",
+      "src": "pd/knowledge/research/mind-in-thinking/READER-mind-in-thinking.md",
+      "html": "pd/reader/mind-in-thinking.html",
+      "words": ["mind-in-thinking"],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {}
+    },
+    {
+      "id": "creative-mind",
+      "title": "創造的心理とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/creative-mind/READER-creative-mind.md",
+      "html": "pd/reader/creative-mind.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "yes", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {}
     },
     {

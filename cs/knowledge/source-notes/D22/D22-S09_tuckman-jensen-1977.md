@@ -109,5 +109,5 @@ Zurcher 7 段階 → forming(orientation)/storming(catharsis)/norming(focus,acti
 
 ## 2026-11-08 の照合（#73）
 
-- 1965 年の要旨は「50 articles」（p.384）。以前の「55 篇」を直した。
+- 1965 年の要旨は「50 articles」（p.384）。以前の「55 篇」を直した。1977 年の写しの本文は「fifty-five articles」と書く（写し p.1）。
 - このノートが読んだ OA の写し（faculty.wiu.edu）は 6 頁に打ち直したもので、誌面の頁番号が無い。上の (p.420) などの頁は確かめられていない。照合の記録は `cs/evidence/evidence-D22-business-management.md`。

@@ -215,6 +215,8 @@ page	creation-definition	10020 01010	reader/creation-definition.html	創造・�
 page	creation-definition-five-stages	-	reader/creation-definition-five-stages.html	一般の創造の定義と、創造の5段階を、自作の用語で読み分けるアダプタ（工事中・読者に出すと決まってから区分を当てる）
 page	consciousness	01010	reader/consciousness.html	意識の概念の分け方（Block・Seth・Metzinger ほか。Claude の読み・2026-12-22）
 page	consciousness-hypothesis	-	reader/consciousness-hypothesis.html	意識の働きの仮説を図で並べる概念（工事中のため、区分は中身が入ってから当てる）
+page	mind-in-thinking	-	reader/mind-in-thinking.html	思考が心理から受ける影響を一枚で見渡す概念（工事中のため、区分は中身が入ってから当てる）
+page	creative-mind	-	reader/creative-mind.html	新しいものが生まれる時の心の状態の概念（工事中のため、区分は中身が入ってから当てる）
 page	survival-trust-signals	-	reader/survival-trust-signals.html	世界の切り取り方を生存と信頼の二つの値で見る概念（工事中のため、区分は中身が入ってから当てる）
 page	lack	-	reader/lack.html	何が足りないのかを言えないまま感じる欠けの概念（工事中のため、区分は中身が入ってから当てる）
 page	julia-set	12020	reader/julia-set.html	複素力学系：ジュリア集合の定義・臨界点・別の式に現れるマンデルブロ集合の写し（Claude の読み・2026-12-22）
@@ -225,6 +227,11 @@ page	three-axes	-	reader/three-axes.html	互いに遠い三つの見方から照
 page	insight	-	reader/insight.html	洞察という語を定義する標準ライブラリの概念（工事中のため、区分は中身が入ってから当てる）
 page	insight-en	-	reader/insight-en.html	英語版（区分は日本語版に合わせる）
 page	agile	-	reader/agile.html	アジャイルという語を定義する標準ライブラリの概念（工事中のため、区分は中身が入ってから当てる）
+page	requirements-definition	-	reader/requirements-definition.html	要件定義という語を定義する標準ライブラリの概念（工事中のため、区分は中身が入ってから当てる）
+page	requirements-help	-	reader/requirements-help.html	要件定義の標準とこのサイトをつなぐアダプタ（工事中のため、区分は中身が決まってから当てる）
+page	service-design-12	-	reader/service-design-12.html	サービス設計12箇条とこのサイトをつなぐアダプタ（工事中のため、区分は中身が決まってから当てる）
+page	service-design-12-1	-	reader/service-design-12-1.html	やり方のページ（主に扱う小区分は置かない）
+page	what-is-service-design-12	-	reader/what-is-service-design-12.html	サービス設計12箇条を解説する外部ライブラリの概念（工事中のため、区分は中身が決まってから当てる）
 page	shadow	-	reader/shadow.html	ユングの語、影（シャドー）を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	unconscious	-	reader/unconscious.html	無意識という語を定義する標準ライブラリの概念（工事中のため、区分は中身が入ってから当てる）
 page	leadership	-	reader/leadership.html	リーダーシップの語を定義する概念（工事中のため、区分は中身が入ってから当てる）
@@ -282,7 +289,7 @@ page	site-architecture	-	reader/site-architecture.html	公開ページの種類�
 page	site-knowledge-type	-	reader/site-knowledge-type.html	ナレッジタイプ：ページをコードの部品にたとえる（「このサイトのページの種類」の子）
 page	site-dita	-	reader/site-dita.html	このサイトを、DITA で読む：一枚の中身の型（「このサイトのページの種類」の子）
 page	site-uml	-	reader/site-uml.html	このサイトを、UML で読む：論の概念と、ファイルと使われ方（「このサイトのページの種類」の子）
-page	page-relations	-	reader/page-relations.html	ページの関連性を見る（「このサイトを、UML で読む」の子・図だけのページ・工事中）
+page	uml-overview	-	reader/uml-overview.html	UML全体図（「このサイトを、UML で読む」の子・図だけのページ・並べ方をボタンで選ぶ・工事中）
 page	site-c4	-	reader/site-c4.html	このサイトを、C4 モデルで読む：何が何に入り、どこで動くか（「このサイトのページの種類」の子）
 page	site-grimoire	-	reader/site-grimoire.html	このサイトを魔導書で読む（「このサイトのページの種類」の子）
 page	site-game-world	-	reader/site-game-world.html	このサイトをゲームワールドモデルで読む（「このサイトのページの種類」の子）

@@ -18,21 +18,21 @@
 
 ## 2. 要旨（読んだ内容に基づく）
 
-本論文は、霊長類のドーパミンニューロンが報酬予測誤差（prediction error）を符号化しているという電気生理学的証拠と、TD（temporal difference）学習モデルによる計算論的枠組みを統合的に提示する。ドーパミンニューロンは予測されていない報酬に対して活性化し、予測通りの報酬には反応せず、予測された報酬が得られないと抑制されるという三様式の応答を示す。著者らはこれらのパターンがTD学習アルゴリズムの誤差項と定量的に一致することを示し、ドーパミン信号が報酬予測の更新と適応的行動選択を駆動する教師信号として機能するという仮説を提唱する。
+本論文は、霊長類のドーパミンニューロンが報酬予測誤差（prediction error）を符号化しているという電気生理学的証拠と、TD（temporal difference）学習モデルによる計算論的枠組みを統合的に提示する。ドーパミンニューロンは予測されていない報酬に対して活性化し、予測通りの報酬には反応せず、予測された報酬が得られないと抑制されるという三様式の応答を示す。著者らはこれらのパターンがTD学習アルゴリズムの誤差項と合うことを示し、ドーパミン信号が報酬予測の更新と適応的行動選択を駆動する教師信号として機能するという仮説を提唱する。
 
 ## 3. 主要主張（原文引用付き）
 
 ### 主張 1: ドーパミンニューロンは報酬予測誤差を符号化する
 
-> "the phasic activation of dopaminergic neurons in the ventral tegmental area (VTA) and substantia nigra ... these neurons code a prediction error signal that ... measures the degree to which the current sensory state differs from the last sensory state" (p.1595)
+> "their outputs appear to code for a deviation or error between the actual reward received and predictions of the time and magnitude of reward" (p.1594)
 
-ドーパミンニューロンの位相的応答は報酬そのものではなく、予測と実際の報酬との差分（予測誤差）を表現している。
+ドーパミンニューロンの位相的応答は報酬そのものではなく、予測と実際の報酬との差分（予測誤差）を表現している。モデルは、これらのニューロンへの入力が、いまの感覚の状態が直前の状態とどれだけ違うかを測る surprise signal の形で届く、という仮説を表す（p.1596）。
 
 ### 主張 2: TD学習モデルがドーパミン応答パターンを再現する
 
-> "the TD model also accounts for changes in dopaminergic activity if the time of the reward is changed" (p.1595)
+> "The model also accounts for changes in dopaminergic activity if the time of the reward is changed" (p.1596)
 
-TD学習の誤差項 delta(t) = r(t) + gamma * V(t+1) - V(t) がドーパミンニューロンの三様式の応答パターン（活性化・無反応・抑制）を定量的に再現する。
+TD学習の誤差項 delta(t) = r(t) + gamma * V(t+1) - V(t) がドーパミンニューロンの三様式の応答パターン（活性化・無反応・抑制）を再現する、と著者らは書く（モデルの予測誤差の信号が、学習のあいだの実際のドーパミンニューロンの活動と合う。p.1596）。
 
 ### 主張 3: 条件刺激への応答転移とblocking現象
 
@@ -42,9 +42,9 @@ TD学習の誤差項 delta(t) = r(t) + gamma * V(t+1) - V(t) がドーパミン�
 
 ### 主張 4: 価値面による行動選択の構成
 
-> "a useful map of the quality of different directions in the arena. This sort of 'value surface' for the arena when the creature is positioned" (p.1597)
+> "endow this simple “creature” with a useful map of the quality of different directions in the arena" (p.1597)
 
-TD予測に基づく価値関数が環境中の「価値面（value surface）」を構成し、報酬最大化のための行動方針を導く。ハチの採餌行動シミュレーションでこの概念を実証している。
+TD予測に基づく価値関数が環境中の「価値面（value surface）」を構成し、報酬最大化のための行動方針を導く。三色のブロックを置いた場を動く単純な「生き物」のモデル（Fig. 4）で、この考えを示している。
 
 ## 4. 方法論
 
@@ -52,7 +52,7 @@ TD予測に基づく価値関数が環境中の「価値面（value surface）�
 
 1. **電気生理学的データ**: 霊長類（サル）のVTA・黒質のドーパミンニューロンからの単一ニューロン記録。古典的条件づけ課題における報酬予測誤差応答の記録
 2. **計算論的モデル**: Rescorla-Wagner則およびTD学習アルゴリズム。感覚入力のタップ付き遅延線表現を用い、連続時間での予測誤差を定式化
-3. **シミュレーション**: ハチの採餌行動モデル（Fig. 4）。3色の花からなる環境での報酬量学習をTD差分学習で実装し、最適行動戦略の獲得を示す
+3. **シミュレーション**: 三色のブロック（報酬の量が色で違う）を置いた場を動く「生き物」のモデル（Fig. 4）。色ごとの重みを TD 学習で得て、場の各方向の価値の地図（value surface）を作る。ハチの採餌は先行の研究として引かれる
 
 ## 5. 5段階との対応候補
 
@@ -60,7 +60,7 @@ TD予測に基づく価値関数が環境中の「価値面（value surface）�
 |------|---------|------|---------|
 | 1 場 (Field) | なし | なし | - |
 | 2 波 (Wave) | 予測誤差信号の位相的揺らぎ | 弱 | "dopamine neurons respond with short, phasic activations when monkeys are presented with various appetitive stimuli" (p.1594) |
-| 3 縁 (Relation) | 条件刺激と報酬の時間的境界での予測更新 | 弱 | "the phasic activation of dopamine neurons should place plasticity only to the onset of light" (p.1594) |
+| 3 縁 (Relation) | 条件刺激と報酬の時間的境界での予測更新 | 弱 | "the dopamine neurons should respond phasically only to the onset of light 1" (p.1596) |
 | 4 渦 (Vortex) | なし | なし | - |
 | 5 束 (Bundle) | 価値面による行動方針の集約 | 弱 | "a useful map of the quality of different directions in the arena" (p.1597) |
 

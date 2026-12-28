@@ -7,6 +7,7 @@ import { KNOWLEDGE_ENTRIES, MENU_ITEMS, SHADER_PATHS, TRANSLATIONS } from './con
 import { getSearchParams } from './lib/query-state.js';
 import { bindFigureReadings } from './ui/figure-reading.js';
 import { createHomeToc } from './ui/home-toc.js';
+import { bindHomeWords } from './ui/home-words-entry.js';
 import { createHeroGallery } from './ui/hero-gallery.js';
 import { runHeroIntro } from './ui/hero-intro.js';
 import { createI18n, detectLang } from './ui/i18n.js';
@@ -52,11 +53,13 @@ const slideViewer = createSlideViewer({
 });
 
 let modalRouter;
+const speakHomeWords = bindHomeWords(document.querySelector('[data-home-words]'));
 
 const i18n = createI18n({
     langButtons: dom.langButtons,
     translations: TRANSLATIONS,
     onLanguageChange: async (lang) => {
+        speakHomeWords(lang);
         if (modalRouter) {
             await modalRouter.handleLanguageChange(lang);
         }

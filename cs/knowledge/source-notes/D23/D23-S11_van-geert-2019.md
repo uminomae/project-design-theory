@@ -50,7 +50,7 @@ Aristotle の四原因（質料・形相・作用・目的）が近代では作�
 
 > "directionality is what you get in self-organizing processes: they follow a path towards attractor states … this looks like an inherent sort of directionality or teleology. However, this final destination or telos is the emerging result of the underlying complex dynamics."
 
-発達段階＝自己持続的**アトラクタ状態**、段階間移行＝**準安定（metastability）**での切替、急変＝**臨界**。不可逆性は Prigogine の散逸構造（平衡から遠い系）に由来し、エネルギー散逸が増すほど逆行経路の確率が天文学的に下がる。方向性・目的論は外から与えられるのでなく動力学から**創発する telos** である。
+発達段階は、自己持続的な**アトラクタ状態**という一般の概念を当てはめたものに近い。段階間移行＝**準安定（metastability）**での切替、急変＝**臨界**。不可逆性は Prigogine の散逸構造（平衡から遠い系）に由来し、エネルギー散逸が増すほど逆行経路の確率が天文学的に下がる。方向性・目的論は外から与えられるのでなく動力学から**創発する telos** である。
 
 ### 主張 5: 実体オントロジーから過程オントロジーへ／個別事例の過程研究
 

@@ -13,7 +13,7 @@
 - **著者**: Andy Clark, David Chalmers
 - **タイトル**: The Extended Mind
 - **出典**: *Analysis*, Vol. 58, No. 1 (January 1998), pp. 7-19. Oxford University Press on behalf of The Analysis Committee
-- **DOI / URL**: https://doi.org/10.1093/analys/58.1.7 / JSTOR Stable URL: https://www.jstor.org/stable/3328150 / OA mirror: https://www.alice.id.tue.nl/references/clark-chalmers-1998.pdf
+- **DOI / URL**: https://doi.org/10.1093/analys/58.1.7 / JSTOR Stable URL: https://www.jstor.org/stable/3328150 / 大学の頁に置かれた JSTOR の写し（表紙に JSTOR の利用条件がある）: https://www.alice.id.tue.nl/references/clark-chalmers-1998.pdf
 
 ## 2. 要旨（読んだ内容に基づく）
 
@@ -71,7 +71,7 @@ Alzheimer 患者 Otto がノートを常時参照して行動を組織化する�
 |------|---------|------|---------|
 | 1 場 (Field) | なし | なし | 未分化な潜在状態に該当する議論はない。著者の関心は統合済みの認知システムの境界確定にある |
 | 2 波 (Wave) | 環境と脳を往復するアクション系列（反復的な epistemic action）| 弱 | "rearrangement of tiles on my tray... is not part of action; it is part of *thought*." (p.10) — 反復・循環は示されるが、リズム/振動としての記述は限定的 |
-| 3 縁 (Relation) | カップルド・システム — 脳と環境の能動的で信頼可能な結合 | 強 | "the human organism is linked with an external entity in a two-way interaction, creating a *coupled system* that can be seen as a cognitive system in its own right. All the components in the system play an active causal role, and they jointly govern behaviour in the same sort of way that cognition usually does." (p.8-9) |
+| 3 縁 (Relation) | カップルド・システム — 脳と環境の能動的で信頼可能な結合 | 強 | "the human organism is linked with an external entity in a two-way interaction, creating a *coupled system* that can be seen as a cognitive system in its own right. All the components in the system play an active causal role, and they jointly govern behaviour in the same sort of way that cognition usually does." (p.8) |
 | 4 渦 (Vortex) | 拡張された認知システム全体が一個の準単位として機能する状態 | 弱 | "Otto's case is similar to a standard case of (non-occurrent) belief" (p.14) — 脳+ノートが一個の信念保持主体として扱われる構造。ただし「立ち上がり」としての個体化過程は著者の関心外 |
 | 5 束 (Bundle) | なし | なし | 複数の拡張認知体が方向性を持って集合する議論はない |
 
@@ -87,7 +87,7 @@ Alzheimer 患者 Otto がノートを常時参照して行動を組織化する�
 - 本論文は 1998 年の短い概念論文（13 ページ）であり、後の議論（Adams & Aizawa 批判、情報処理基準の精緻化、4E cognition の展開）は含まれない
 - 部分読解：p.15 まで読み、p.16-19 の末尾節（結論と社会的含意）は未読。ただし §1-4 で中核論証は完結している
 - 著者は認知と意識を区別し（p.10）、拡張は認知側に限定すると示唆。意識の拡張問題（Clark 2008 以降で展開）は本論では扱わない
-- JSTOR スキャンを経由した OA ミラーのため、字下げ・脚注番号は概ね再現されているがレイアウト細部に不確実性あり
+- 大学の頁に置かれた JSTOR のスキャンの写しのため、字下げ・脚注番号は概ね再現されているがレイアウト細部に不確実性あり
 
 ## 7. 未読解セクション（部分読解の場合）
 

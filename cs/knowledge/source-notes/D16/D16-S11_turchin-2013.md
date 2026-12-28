@@ -29,13 +29,13 @@
 
 ### 主張 2: 軍事技術のステップ境界からの拡散が大規模社会の出現パターンを規定する
 
-> "Our hypothesis is that the diffusion of horse-related military technologies from the steppe-zone interface to the rest of Afroeurasia results in a characteristic spatiotemporal pattern of spread of intense forms of warfare, leading to macrostate forms of political organization." (p.16388)
+> "Our hypothesis is that the diffusion of horse-related military technologies from the steppe-sown interface to the rest of Afroeurasia results in a characteristic spatiotemporal pattern of spread of intense forms of warfare, leading to macrostate forms of political organization." (p.16388)
 
 馬・戦車・騎兵といった軍事革新がステップ地帯との境界から農耕地帯へ拡散し、集団間競争の強度を高めることで、ultrasociality 形質を持つ大規模政体の形成を促進した。
 
 ### 主張 3: モデルの予測力はステップ効果と軍事技術拡散に依存する
 
-> Table 1 (p.16388): Full model R² = 0.65 overall; removing the steppe effect (MilTech seeded randomly) reduces R² to 0.17; removing the elevation effect reduces R² to 0.48.
+Table 1（p.16388）の全体の R² は、全部を入れたモデルで 0.65、ステップの効果を外す（MilTech を無作為に置く）と 0.17、標高の効果を外すと 0.48、MilTech が ethnocide に効かないとすると 0.16。
 
 ステップ効果を除去するとモデルの説明力が劇的に低下する（0.65→0.17）ことから、軍事技術の空間的拡散パターンが大規模社会の地理的分布を説明する上で不可欠であることを示した。
 
@@ -54,9 +54,9 @@
 | 段階 | 対応候補 | 強度 | 原文引用 |
 |------|---------|------|---------|
 | 1 場 (Field) | 農耕セルの初期状態: ultrasociality なし、小規模コミュニティが散在 | 弱 | "At the beginning of the simulation, all polities start with just one cell." (p.16388) |
-| 2 波 (Wave) | ステップ境界からの MilTech 拡散と戦争強度の波及 | 強 | "the diffusion of horse-related military technologies from the steppe-zone interface to the rest of Afroeurasia results in a characteristic spatiotemporal pattern of spread of intense forms of warfare" (p.16388) |
-| 3 縁 (Relation) | ステップと農耕地帯の境界（ecological boundary）が変革の起点 | 強 | "the most important aspect of this factor was that the location of its initial development was on the ecological boundary of the Eurasian steppe" (p.16388) |
-| 4 渦 (Vortex) | ultrasociality 形質の蓄積による大規模政体（macrostate）の自己組織化的形成 | 弱 | "Ultrasociality traits change by evolution... polities with more ultrasociality traits tend to be larger" (p.16388) |
+| 2 波 (Wave) | ステップ境界からの MilTech 拡散と戦争強度の波及 | 強 | "the diffusion of horse-related military technologies from the steppe-sown interface to the rest of Afroeurasia results in a characteristic spatiotemporal pattern of spread of intense forms of warfare" (p.16388) |
+| 3 縁 (Relation) | ステップと農耕地帯の境界（ecological boundary）が変革の起点 | 強 | "the most important aspect of this factor was that the location of its initial development was on the ecological boundary of the Eurasian steppe" (pp.16387–16388) |
+| 4 渦 (Vortex) | ultrasociality 形質の蓄積による大規模政体（macrostate）の自己組織化的形成 | 弱 | "polities with more ultrasociality traits have a greater chance of defeating polities with fewer such traits and spreading their traits via ethnocide" (p.16389) |
 | 5 束 (Bundle) | 軍事技術・ultrasociality・地理的条件の束が帝国形成パターンを決定 | 弱 | "These three variables predict 42% of the variance in these models." (p.16386) — 複数因子の収束的作用 |
 
 **注記**: Stage 2-3 はモデルの中核メカニズム（MilTech 拡散とステップ境界）に直接対応する。Stage 1, 4, 5 は構造的類似にとどまり、著者の意図する文脈とは異なる読みである。manifest ヒント "Stage 1-5" は過大評価の可能性あり。

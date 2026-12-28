@@ -74,7 +74,7 @@ Pierson の central contribution。経済では market mechanism (efficient comp
 Exit option の欠如が lock-in を強化。政策・憲法的ルールの reversibility は市場商品より遥かに低い。
 
 #### 5-c. Political authority and power asymmetries
-> "Increasing returns processes can transform a situation of relatively balanced conflict, in which one set of actors must openly impose its preferences on another set ('the first face of power'), into one in which power relations become so uneven that anticipated reactions ('the second face of power') and ideological manipulation ('the third face') make open political conflict unnecessary."
+> "Increasing returns processes can transform a situation of relatively balanced conflict, in which one set of actors must openly impose its preferences on another set (“the first face of power”), into one in which power relations become so uneven that anticipated reactions (“the second face of power”) and ideological manipulation (“the third face”) make open political conflict unnecessary."
 
 権力の非対称性自体が positive feedback 過程に服する。
 

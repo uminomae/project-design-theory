@@ -35,15 +35,15 @@
 
 ### 主張 3: 孵化と洞察は創造プロセスの中核的段階である
 
-> "Incubation occurs -- a time of solitude and relaxation where idea associations take place at a subconscious level." (本文)
+> "incubation occurs [...]. This is a time of solitude and relaxation, where idea associations take place at a subconscious level (Carson, 1999)." (先行研究の整理, p.2)
 
-> "Illumination or insight (Eureka!) emerges with an idea, image or solution after previous thought-processes." (本文)
+> "The individual then experiences an illumination or insight (Eureka!) with the emergence of an idea, an image or a solution (Wallas, 1926; Carson, 1999). Boden (2004) noted that illumination or insight needs previous thought-processes." (先行研究の整理, p.2)
 
 孵化（意識的努力を離れた無意識レベルでの連想処理）と洞察（突然のひらめき）は、Wallas (1926) 以来の古典的モデルから一貫して確認される中核的段階である。
 
 ### 主張 4: 芸術的創造プロセスは個人的現象として研究される
 
-> "the artistic creative process as an individual phenomenon" (Methods)
+> "the artistic creative process as an individual phenomenon" (Introduction, p.1)
 
 本研究は芸術的創造プロセスを集団的・社会的プロセスとしてではなく、個人の内的プロセスとして位置づけて分析している。
 
@@ -55,10 +55,10 @@
 
 | 段階 | 対応候補 | 強度 | 原文引用 |
 |------|---------|------|---------|
-| 1 場 (Field) | 孵化（incubation）段階における無意識的処理は、未分化な状態での「漂い」と構造的類似がある | 弱 | "Incubation occurs -- a time of solitude and relaxation where idea associations take place at a subconscious level." |
+| 1 場 (Field) | 孵化（incubation）段階における無意識的処理は、未分化な状態での「漂い」と構造的類似がある | 弱 | "incubation occurs [...]. This is a time of solitude and relaxation, where idea associations take place at a subconscious level (Carson, 1999)." (p.2) |
 | 2 波 (Wave) | 問題選定・準備段階での情報収集と問題の定義は、場の中に差異が生まれるプロセスと解釈できる | 弱 | "The creative process is defined as a succession of thoughts and actions leading to original and appropriate productions." (Abstract) |
 | 3 縁 (Relation) | なし | なし | -- |
-| 4 渦 (Vortex) | 洞察（illumination/insight）段階は、まとまりとしての「立ち上がり」に対応する可能性がある | 弱 | "Illumination or insight (Eureka!) emerges with an idea, image or solution after previous thought-processes." |
+| 4 渦 (Vortex) | 洞察（illumination/insight）段階は、まとまりとしての「立ち上がり」に対応する可能性がある | 弱 | "The individual then experiences an illumination or insight (Eureka!) with the emergence of an idea, an image or a solution (Wallas, 1926; Carson, 1999). Boden (2004) noted that illumination or insight needs previous thought-processes." (p.2) |
 | 5 束 (Bundle) | 検証・制作・評価の段階は、方向づけられた構造化のプロセスとして「束」と構造的類似がある | 弱 | -- (直接対応する単一引用なし。段階の継起全体から推察) |
 
 **注記**: 本研究は Wallas モデルの系譜に連なる段階モデルを芸術文脈で検討したものであり、5段階モデルとは前提も粒度も異なる。Botella らの段階は認知心理学的な「思考プロセスの時系列的区分」であり、5段階モデルの「構造的変容の段階」とは性質が異なる。上記の対応はいずれも表面的な類似にとどまる。

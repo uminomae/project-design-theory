@@ -29,7 +29,7 @@
 
 ### 主張 2: 全モデル共通の前提 — 早期種は自らの再定着を不能にするよう環境を改変する
 
-> "Thus in all models, early occupants modify the environment so that it is unsuitable for further recruitment of these early-succession species. Where the models differ is in the mechanisms that determine how new species appear later in the sequence." (p.1121)
+> "Thus in all models, early occupants modify the environment so that it is unsuitable for further recruitment of these early-succession species. Where the models differ is in the mechanisms that determine how new species appear later in the sequence." (p.1122)
 
 遷移の駆動力は「早期種が場を変える」点に共通し、分岐は「後続種の定着様式」にある。
 
@@ -41,7 +41,7 @@
 
 ### 主張 4: Inhibition モデルでは、後続種は在来種の「死」によってのみ入る — 競争でなく外的攪乱が駆動
 
-> "In contrast to the first model, the third holds that once earlier colonists secure the space and/or other resources, they inhibit the invasion of subsequent colonists or suppress the growth of those already present. The latter invade or grow only when the dominating residents are damaged or killed, thus releasing resources." (p.1123)
+> "In contrast to the first model, the third holds that once earlier colonists secure the space and/or other resources, they inhibit the invasion of subsequent colonists or suppress the growth of those already present. The latter invade or grow only when the dominating residents are damaged or killed, thus releasing resources (steps C and D)." (p.1123)
 
 > "In model 3, however, this cannot happen; the early species are killed by local disturbances caused by physical extremes or natural enemies such as herbivores, parasites, or pathogens." (p.1124)
 
@@ -53,7 +53,7 @@ Facilitation/Tolerance では早期種は後続種との競争で死ぬが、Inh
 
 これに対し:
 
-> "All or most of these predicted characteristics are not findings but deductions from the concept that the mature community is in fact in a steady state that is maintained by internal feedback control mechanisms. ... since the embryology analogy is unsupported, and since there is no evidence that so-called mature communities are internally controlled in a steady state, such characteristics cannot be deduced from them." (p.1136 付近)
+> "All or most of these predicted characteristics are not findings but deductions from the concept that the mature community is in fact in a steady state that is maintained by internal feedback control mechanisms. ... since the embryology analogy is unsupported, and since there is no evidence that so-called mature communities are internally controlled in a steady state, such characteristics cannot be deduced from them." (p.1137)
 
 成熟群集の諸特性は「内部制御」の結果ではなく、単に「時間経過」の帰結である場合が多い、と批判。
 
@@ -66,7 +66,7 @@ Facilitation/Tolerance では早期種は後続種との競争で死ぬが、Inh
 ## 4. 方法論
 
 - **理論的総説 + 検証可能モデルの提示**: 既存文献（Clements 1916 以降）をレビューし、対立仮説を 3 つの "testable models" として演繹的に定式化。各モデルが要求する観察・実験条件を明示
-- **証拠の批判的吟味**: 各モデルについて field experiment / 観察証拠を逐一検討。Facilitation の野外実験的検証は乏しいこと、Inhibition を支持する観察（海洋付着群集、サンゴ礁の staghorn coral 等）を提示
+- **証拠の批判的吟味**: 各モデルについて field experiment / 観察証拠を逐一検討。Facilitation の野外実験的検証は乏しいこと、Inhibition を支持する観察（海洋付着群集 等）を提示
 - **反証可能性の重視**: 「モデルに合わせて観察する」のでなく、各モデルが排他的に予測する事象（例: 後続種が早期種なしに定着できるか）を識別する設計を推奨
 - **新規一次データなし**: 著者自身の新規実験はなく、既存研究（Connell 自身の coral 研究を含む）の統合と再解釈
 
@@ -77,7 +77,7 @@ Facilitation/Tolerance では早期種は後続種との競争で死ぬが、Inh
 | 1 場 (Field) | 「攪乱で開いた相対的に大きな空間」が遷移の場。succession の定義そのもの | 強 | "Succession refers to the changes observed in an ecological community following a perturbation that opens up a relatively large space." (p.1119) |
 | 2 波 (Wave) | 種の逐次的侵入・置換の系列（sequence of species）= 時間的な集団的うねり。Inhibition では攪乱が波を駆動 | 中 | "the mechanisms which determine the changes during succession" (p.1119) |
 | 3 縁 (Relation) | 種間相互作用（facilitation / competition / inhibition）= 遷移を決める関係機構。本論文の中核 | 強 | "the biological interaction regarded as being of overriding importance is competition" (p.1120); 3 機構はすべて種間の関係様式 |
-| 4 渦 (Vortex) | Inhibition の自己永続的優占（在来種が空間を保持し続ける自己駆動構造） | 中 | "colonies of 'staghorn' corals that have grown up over all neighbors and now hold the space against invaders" (p.1137) |
+| 4 渦 (Vortex) | Inhibition の自己永続的優占（在来種が空間を保持し続ける自己駆動構造） | 中 | "colonies of 'staghorn' corals that have grown up over all neighbors and now hold the space against invaders" (p.1137。原典では The Tolerance Model 2 の節に置かれた例) |
 | 5 束 (Bundle) | 極相群集＝統合された安定終点。**ただし著者はこの「統合」像を目的論的類比として批判** | 中（批判付き） | "the community is a highly integrated, well-adjusted set of species" を引用しつつ "based solely on the analogy, not ... on evidence" と否定 (p.1136) |
 
 **判定基準の適用**:

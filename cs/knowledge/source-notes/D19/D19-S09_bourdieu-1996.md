@@ -41,7 +41,7 @@
 
 ### 主張 4: フレデリックの不決定性は社会空間における構造的位置の表現である
 
-> "Frédéric does not manage to invest himself in one or another of the roles of the games of art or money that the social world proposes. Rejecting from as an illusion unanimously approved and shared, whose form *par excellence* is the novelistic illusion in its most extreme form... he takes refuge in true illusion" (p.13)
+> "Frédéric does not manage to invest himself in one or another of the games of art or money that the social world proposes. Rejecting the *illusio* as an illusion unanimously approved and shared, hence as an *illusion of reality*, he takes refuge in true *illusion*, declared as such, whose form *par excellence* is the novelistic illusion in its most extreme forms" (p.13)
 
 『感情教育』の主人公フレデリックが芸術にも金銭にも身を投じられない状態は、ブルジョワジーとボヘミアの境界に位置する「不決定の地点」を占める者の構造的表現であり、フローベール自身の社会的位置を映し出している。
 

@@ -56,7 +56,7 @@ Figure 1 は 7 分子 {a,b,c,d,e,f,g}、4 反応 {r1,r2,r3,r4}、food set F={a,b
 >
 > "Our computational results in [37] indicate that only a linear growth in catalytic activity (with system size) is necessary for RAF sets to appear with high likelihood in Kauffman's binary polymer model. This was subsequently verified analytically [39]. The level of catalysis necessary for RAF sets to occur in our simulations is between 1 and 2 reactions per molecule (on average), a number which is (bio)chemically quite realistic, especially for proteins [53–55]. This is in stark contrast to the exponential growth required in Kauffman's original argument, and therefore re-instates his claim that in 'sufficiently complex chemical reaction systems' autocatalytic sets will arise almost inevitably." (§3)
 
-Kauffman 1986/1993 は触媒活性の exponential growth が必要と誤って主張し、Lifson 1997 [29] に批判された。著者らは **線形成長で十分** と証明し、Kauffman 主張を救い出した。この reversal が本論文の理論的核心。
+Kauffman 1986/1993 は触媒活性の exponential growth が必要と誤って主張し、Lifson 1997 [29] に批判された。著者らは、自分たちの模擬実験が Kauffman の二元ポリマーの模型で **線形成長で足りる** ことを示し、後に解析でも確かめられた（[39]）と書き、これが Kauffman の主張を取り戻すと述べる。この reversal が本論文の理論的核心。
 
 ### 主張 5: RAF set は autocatalytic cycle / hypercycle / Chemoton を一般化する
 
@@ -76,7 +76,7 @@ Eigen-Schuster hypercycle (1977)、Gánti Chemoton (1997)、Rosen (M,R) system�
 >
 > And thirdly, the RAF approach does not directly address the problem of heredity in prebiotic systems, and the role of natural selection." (§3)
 
-RAF は (1) 動力学 / 化学量論、(2) 区画化 (membrane containment)、(3) 遺伝 / 自然選択 の 3 要素を扱わない。これらは別アプローチ（lipid world [56]、Martin-Russel の alkaline vents [35,36]）と統合が必要。
+RAF は (1) 動力学 / 化学量論、(2) 区画化 (membrane containment)、(3) 遺伝 / 自然選択（「直接には」扱わない）の、少なくとも 3 要素を扱わない。これらは別アプローチ（lipid world [56]、Martin-Russel の alkaline vents [35,36]）と統合が必要。
 
 ### 主張 7: 反応論的拡張で RAF は生化学的現実性を獲得
 

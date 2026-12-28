@@ -32,7 +32,7 @@
 
 ### 主張 2: 発達の駆動因は「保守的×進歩的」の弁証法（同化/調節 = ZPD）
 
-> "The fifth and probably most important point that has been directly adopted from Piaget's and Vygotsky's theories … states that there exists a fundamental dialectic between a primarily subject- and a primarily object-driven force, which constitutes the motor behind the developmental process." (p.639)
+> "The fifth and probably most important point has been directly adopted from Piaget's and Vygotsky's theories. It states that there exists a fundamental dialectic between a primarily subject- and a primarily object-driven force, which constitutes the motor behind the developmental process." (p.639)
 
 Piaget の同化-調節、Vygotsky の現実的発達-最近接発達領域、情報処理論の規則-情報、Thelen & Smith の進行中の行為-環境の可能性を、すべて同型の弁証法的緊張として束ねる。
 
@@ -40,7 +40,7 @@ Piaget の同化-調節、Vygotsky の現実的発達-最近接発達領域、�
 
 ### 主張 3: 「現実水準」と「潜在水準（ZPD＝アトラクタ）」の二点で重みが最大成長する
 
-> "Let me now focus on the second aspect, the potential level. The potential level has no mysterious status. It is simply a developmental level corresponding with a set of contents (skills, rules, etc.) in the array that is most sensitive to the effect of experience brought about by the activated content … this array of sensitivity to instruction is basically what Vygotsky intended with his ZPD concept." (p.642)
+> "Let us now focus on the second aspect, the potential level. The potential level has no mysterious status. It is simply a developmental level corresponding with a set of contents (skills, rules, etc.) in the array that is most sensitive to the effect of experience brought about by the activated content c_i (this array of sensitivity to instruction is basically what Vygotsky intended with his ZPD concept [...])." (p.642)
 
 感受性が最大になる位置（潜在水準）は、新奇性選好と熟知性選好の二指数関数の交点として定式化され（Equations 4-5）、教育・ZPD によって発達的に前進しうる。重みは「現実水準」と「潜在水準」の二箇所で最も速く増える。
 
@@ -56,7 +56,7 @@ Piaget の同化-調節、Vygotsky の現実的発達-最近接発達領域、�
 
 ### 主張 5: 段階数（3〜5）と段階長のべき乗則はモデルから創発する（フラクタル的）
 
-> "It just tells us that, given the dynamics of this kind of process, we should expect three to six major shifts and many small, (quasi-)continuous changes." (p.655)
+> "It just tells us that, given the dynamics of this kind of process, we should expect two to six major shifts and many small, (quasi-)continuous changes." (p.655)
 
 > "The logarithmic plot of the average length of the stages … approximates a straight line, which shows that the increase of the stage or phase duration is governed by a power function." (p.655)
 
@@ -89,10 +89,10 @@ Piaget の同化-調節、Vygotsky の現実的発達-最近接発達領域、�
 
 | 段階 | 対応候補 | 強度 | 原文引用・根拠 |
 |------|---------|------|---------|
-| 1 場 (Field) | 発達ハイパースペース／発達距離次元上の内容配列 `I`：構造が立ち上がる前の、すべての可能な行為・経験が距離で並ぶ潜勢的基底。重みが付与される前の「漂う」配列。 | 中 | "we can represent a developing system at time t as an ordered one-dimensional array of cells, I(c1, c2, ... cn, ...)" (p.639) / 多次元ハイパースペース（p.639, p.647）。配列＝場の数理化だが、本論の焦点は配列上の動態であり「未分化の海」そのものの記述は薄い |
+| 1 場 (Field) | 発達ハイパースペース／発達距離次元上の内容配列 `I`：構造が立ち上がる前の、すべての可能な行為・経験が距離で並ぶ潜勢的基底。重みが付与される前の「漂う」配列。 | 中 | "we can represent a developing subject at time t as an ordered one-dimensional array of cells, I(c1, c2, ... cn, ...)" (p.639) / 多次元ハイパースペース（p.639, p.647）。配列＝場の数理化だが、本論の焦点は配列上の動態であり「未分化の海」そのものの記述は薄い |
 | 2 波 (Wave) | 重みベクトルの揺らぎ・移行期の二峰性・段階区間のべき乗則（スケール不変＝フラクタル）。確率的活性化が生む変動と振動。 | 強 | "the model's output levels … suddenly jump … This process repeats itself" (p.652) / "temporary bimodality is a natural outcome of the stage shifts" (p.657) / "The logarithmic plot of the average length of the stages … power function … fractal" (p.655)。Siegler の「波（waves）」を明示的に再現（Figure 12, p.663）。揺れ・対立・分離が段階を駆動する点で「波」と高い一致 |
 | 3 縁 (Relation) | 内部（主体）と外部（環境）の弁証法的緊張＝同化/調節・ZPD。準安定（metastability）が移行を生む境界。内容間の支持/競合の相互作用。 | 強 | "there exists a fundamental dialectic between a primarily subject- and a primarily object-driven force, which constitutes the motor behind the developmental process" (p.639) / 潜在水準＝ZPD は「内と外の関係」が発達を動かす場（p.642）。準安定・移行が境界で起きる（Figures 4-5）。「縁＝境界・関係・準安定」と構造的に一致 |
-| 4 渦 (Vortex) | 保守×進歩の緊張から特徴的パターン（段階・戦略・スキル）が**創発的特性**として立ち上がる自己組織化。アトラクタ（段階）への個体化。 | 強 | "order, discontinuities, and new forms emerge precisely through the complex interactions of these heterogeneous forces … Developmental order comes about as a result of self-organization" (p.635, Thelen & Smith 引用) / "These principles concern interactions between conservative and progressive forces … The resulting phenomena concern … emergent properties" (p.666)。段階＝アトラクタへの収束は「渦の個体化・立ち上がり」と同型 |
+| 4 渦 (Vortex) | 保守×進歩の緊張から特徴的パターン（段階・戦略・スキル）が**創発的特性**として立ち上がる自己組織化。アトラクタ（段階）への個体化。 | 強 | "order, discontinuities, and new forms emerge precisely from the complex interactions of many heterogeneous forces" (p.635。Thelen & Smith 1994, p.37 の引用) / "Developmental order comes about as a result of self-organization." (p.635) / "These principles concern interactions between conservative and progressive forces … The resulting phenomena concern … emergent properties" (p.666)。段階＝アトラクタへの収束は「渦の個体化・立ち上がり」と同型 |
 | 5 束 (Bundle) | 段階の方向性（より進んだ水準への前進）。複数の戦略・スキルが配列上に共存・束化する band 構造（Figure 11 の bands 1-4）。 | 弱 | "development takes the form of bands of co-occurring levels" (Figure 11, p.662) は「束（方向を持つ集合）」に近いが、これは単一個体内の戦略共存であり、「複数の渦が影響し合って構造として残る集まり」という束の社会的・集合的中核とはずれる。方向性は前進として一貫するが、本論は単一発達系の軌道に閉じ、集合体形成は射程外 |
 
 **判定基準**:

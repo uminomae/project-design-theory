@@ -46,15 +46,15 @@ Feature extraction は pitch height, pitch chroma, timbre, intensity, roughness 
 
 > "After auditory features have been extracted, the acoustic information enters the auditory sensory memory, and a stage in which auditory Gestalten (e.g. representations comprising several perceptual elements) are formed (Figure 1). Operations of auditory sensory memory are at least partly reflected in the mismatch negativity (MMN) [19]." (p.579)
 
-> "The formation of auditory Gestalten entails processes of melodic, rhythmic, timbral and spatial grouping, that is, a considerable part of the auditory scene analysis and auditory stream segregation [26,27]. Grouping of acoustic events usually follows Gestalt principles such as similarity, proximity and continuity." (p.579)
+> "The formation of auditory Gestalten entails processes of melodic, rhythmic, timbral and spatial grouping, that is, a considerable part of the auditory scene analysis and auditory stream segregation [26,27]. Grouping of acoustic events follows Gestalt principles such as similarity, proximity and continuity." (p.579)
 
 MMN は音楽処理の最初のフェーズで検出され、「予期違反」の最も早期の神経指標である。Gestalt 原理（類似性・近接性・連続性）が音楽文脈でも機能する。
 
 ### 主張 4: 音楽的 syntactic processing は言語と部分的に重なる — ERAN と BA 44/45
 
-> "STG appears to be interconnected with fronto-opercular cortex [78], which has been implicated in syntactic processing during language comprehension [79]. Activations of inferior frontolateral cortex (BA44), often along with vPMC, have been reported in a variety of functional imaging studies in auditory processing using MMN-like paradigms with music stimuli, rhythmic stimuli, auditory oddball paradigms, pitch discrimination tasks and serial prediction tasks, underlining the importance of these areas for the sequencing of structural information, the recognition of structure, and the prediction of sequential information [80]." (p.580, Box 1)
+> "The anterior portion of the STG appears to be interconnected with fronto-opercular cortex [78], and has been implicated in syntactic processing during language comprehension [79]. Activations of inferior frontolateral cortex (BA44), often along with vlPMC, have been reported in a variety of functional imaging studies on auditory processing using musical stimuli, linguistic stimuli, auditory oddball paradigms, pitch discrimination tasks and serial prediction tasks, underlining the importance of these structures for the sequencing of structural information, the recognition of structure, and the prediction of sequential information [80]." (p.580, Box 1)
 
-> "These results demonstrate that musical information can prime representations of meaningful concepts, and that music can have a systematic influence on the semantic processing of words. This indicates that music is capable of conveying meaning information, and that the priming effects on the semantic processing of words can be identical for music and language stimuli. Notably, the musical primes used were unfamiliar to the subjects, so the results cannot be attributed to semantic priming via a suggestive title or other prior knowledge of the stimuli." (p.581, Box 2)
+> "These results demonstrate that musical information can prime representations of meaningful concepts, and that music can have a systematic influence on the semantic processing of words. This indicates that music is capable of conveying meaning information, and that the priming effects on the semantic processing of words can be identical for music and language. Notably, the musical pieces used were unfamiliar to the subjects, so the results cannot be attributed to semantic priming via a suggestive title or other prior knowledge of the semantic connotations of the piece." (p.581, Box 2)
 
 ERAN（early right anterior negativity、180–400 ms）は音楽の和声的逸脱に対する自動的反応で、Broca 野近傍（BA 44, vPMC）と同じ領野を使う。N400 の誘発実験は音楽が意味情報を担えることを示す（Koelsch et al. 2004 et al.）。
 
@@ -70,7 +70,7 @@ ERAN（early right anterior negativity、180–400 ms）は音楽の和声的逸
 
 > "One of the most intriguing findings in music psychology research is that even individuals without formal musical training show sophisticated abilities to acquire knowledge about musical syntax, and to understand (and enjoy) music. This finding strongly supports the notion that musicality is a natural ability of the human brain." (p.582, Music and language)
 
-> "Interestingly, it appears that human musical abilities are important for the acquisition and the processing of language: infants acquire such information about word and phrase boundaries (possibly even about word meaning) through different types of prosodic cues (i.e. the musical class of language, such as speech melody, metre, rhythm and timbre) [2]. Moreover, tonal languages rely on a meticulous decoding of pitch relations between phonemes, and non-tonal languages also require an accurate analysis of speech prosody to decode syntactic and meaning of speech. The assumption of an intimate connection between music and speech is corroborated by the findings of overlapping and shared neural resources for music and language processing in both adults and children [36,62–65] (see also Boxes 1 and 2)." (p.582)
+> "Interestingly, it appears that human musical abilities are important for the acquisition and the processing of language: infants acquire much information about word and phrase boundaries (possibly even about word meaning) through different types of prosodic cues (i.e. the musical cues of language, such as speech melody, metre, rhythm and timbre) [2]. Moreover, tonal languages rely on a meticulous decoding of pitch relations between phonemes, and non-tonal languages also require an accurate analysis of speech prosody to decode structure and meaning of speech. The assumption of an intimate connection between music and speech is corroborated by the findings of overlapping and shared neural resources for music and language processing in both adults and children [36,62–65] (see also Boxes 1 and 2)." (p.582)
 
 音楽的能力は言語獲得の前提条件の一つであり、両者の処理資源は共有されているが、完全には同一ではない。
 
@@ -88,7 +88,7 @@ ERAN（early right anterior negativity、180–400 ms）は音楽の和声的逸
 | 1 場 (Field) | 音響の連続入力 — cochlea → brainstem での未分化な初期処理 | 弱 | "Acoustic information is translated into neural activity in the cochlea" (p.578) |
 | 2 波 (Wave) | Feature extraction — pitch, timbre, intensity 等への分解、および聴覚皮質での Gestalt 形成に伴う MMN 振動 | 強 | "different neural response properties for pitch, timbre, roughness, intensity and interaural disparities" (p.578) |
 | 3 縁 (Relation) | Syntactic processing（ERAN）と Meaning（N400）— 音楽的単位間の関係と言語との接続 | 強 | "musical information can prime representations of meaningful concepts, and that music can have a systematic influence on the semantic processing of words" (p.581) |
-| 4 渦 (Vortex) | Structural reanalysis（LPC/P600）と Emotion induction — 統合的音楽認知の立ち上がりと「個としての音楽体験」 | 中 | "a stage in which auditory Gestalten ... are formed" (p.579); "music-evoked feelings are accompanied by changes in the activity of the autonomic nervous system" (p.582) |
+| 4 渦 (Vortex) | Structural reanalysis（LPC/P600）と Emotion induction — 統合的音楽認知の立ち上がりと「個としての音楽体験」 | 中 | "a stage in which auditory Gestalten ... are formed" (p.579); "vitalization entails activity of the autonomic nervous system (i.e. regulation of sympathetic and parasympathetic activity) along with the cognitive integration of musical and non-musical information" (p.581) |
 | 5 束 (Bundle) | Vitalization と Meaning の統合 — 自律神経系・免疫系・運動系・意味処理が束ねられた身体全体の応答 | 弱 | "Vitalizing processes can, in turn, have an influence on processes within the immune system" (p.582) |
 
 **判定の根拠**:
@@ -105,7 +105,7 @@ ERAN（early right anterior negativity、180–400 ms）は音楽の和声的逸
 - **モデルの仮説性**: 著者ら自身が「model ... presented in this paper aims to identify aspects of music perception that need future research」(p.582) と認めているように、モジュール分割と神経局在は継続研究によって検証・修正される必要がある
 - **脳領域の局在**: ERAN の発生源が BA 44 近傍とされるが、fMRI 研究によって正確な局在は論文発表後も議論が続いている。2005 年時点の知見であることに留意
 - **文化的普遍性の射程**: 論文は主に西洋調性音楽の ERP 研究に基づく。非西洋音楽（maqam、raga、gamelan 等）への一般化は議論されていない
-- **音楽の定義**: 論文は「音楽とは何か」という根源的問いに踏み込まない。結論部で "whether there is a universal musical structure ... which are culturally determined" (p.582, Box 3) を未解決問題として列挙
+- **音楽の定義**: 論文は「音楽とは何か」という根源的問いに踏み込まない。結論部で "Which of such properties have a universal meaning, and which are culturally determined?" (p.582, Box 3) を未解決問題として列挙
 - **免疫系への効果**: salivary IgA 増加の引用研究（pp.582, refs. 49–51）は小規模サンプルで、効果量・再現性については追加検討が必要
 
 ## 7. 未読解セクション
