@@ -92,6 +92,6 @@ def check(req, rep):
 a = sys.argv[1:]
 opt = lambda k, v: a[a.index(k) + 1] if k in a else v
 if a[:1] == ["build"] and len(a) == 4: build(*a[1:])
-elif a[:1] == ["ask"] and len(a) >= 3: ask(a[1], a[2], "--send" in a, opt("--model", "gpt-6.2-astra"), opt("--effort", "high"))
+elif a[:1] == ["ask"] and len(a) >= 3: ask(a[1], a[2], "--send" in a, opt("--model", "gpt-6.2-sol"), opt("--effort", "high"))
 elif a[:1] == ["check"] and len(a) == 3: sys.exit(1 if check(*a[1:]) else 0)
 else: sys.exit(__doc__)
