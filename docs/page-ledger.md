@@ -96,7 +96,7 @@
 | `comprehension-debt.html` | 昔から積もった理解負債は、AI で清算されるのか | 1.272 | 1.271 | 工事中 | × | 1.014・12-02（+258） | - | 1.263・12-23（+9） | - |
 | `conflict.html` | 葛藤とは | 1.011 | 1.012 | 工事中 | × | - | - | - | - |
 | `consciousness-hypothesis.html` | 心と身体の間の仮説 | 1.016 | 1.017 | 工事中 | × | - | - | - | - |
-| `consciousness.html` | 意識の定義 | 1.012 | 1.013 | 工事中 | × | - | - | - | - |
+| `consciousness.html` | 意識の定義 | 1.013 | = | 工事中 | × | - | - | - | - |
 | `creation-definition-five-stages.html` | 創造の定義と創造の5段階を、名前で読み分ける | 1.007 | 1.006 | 工事中 | × | - | - | - | - |
 | `creation-definition.html` | 創造の定義 | 1.009 | 1.008 | 工事中 | × | - | - | - | - |
 | `creation-framework-patterns.html` | 創造の現状分析フレームワークの使い方：情報のデザインパターン | 1.001 | 1.002 | 工事中 | × | - | - | - | - |
