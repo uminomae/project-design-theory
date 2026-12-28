@@ -161,7 +161,7 @@ For each skill, one sentence, or part of one, is quoted from the text of the mat
 
 **Motivation and self-awareness** (Yes · explanation)
 
-- Yes: [What is metacognition?](metacognition.html#メタ認知は自分の中にあるものを対象にすること) (in Japanese) "What pjdhiro calls making the self an object, developmental research has written in the words subject and object."
+- Yes: [What is metacognition?](metacognition.html#メタ認知は自分の中にあるものを対象にすること) (in Japanese) "Developmental research, as this page reads it, has written of a movement close to what pjdhiro calls making the self an object in the words subject and object."
 - Yes: [What is intrinsic motivation?](intrinsic-motivation-en.html#events-from-outside-both-weaken-and-strengthen-it) "The research began from the finding that extrinsic rewards can undermine intrinsic motivation"
 - Yes: [What is emotion?](emotion.html#自分の感情をどこまで対象として見られるか--発達の段階) (in Japanese) "Whether one can see one's own emotions as an object, a little apart from oneself (making the self an object, a working also called metacognition), is one of these."
 - Yes: [What I want to call Love-Driven Development β](love-driven-dev-en.html#how-does-one-train-it-how-does-one-practice) "Wegner and colleagues wrote that trying to hold down a thought may itself produce preoccupation with that thought."
