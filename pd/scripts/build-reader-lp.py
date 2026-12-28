@@ -3407,29 +3407,17 @@ def mark_overview_end(page: str) -> str:
     return page[:at] + sep + page[at:]
 
 
-# 題の下の絵（2026-12-27）。head の og:image の絵を、「ざっくりいうと」の後・概要の前に置く。
-# 対象は、概念ページ（台帳 concept-pages.json の concept と、その英語版）と、AI 協働のノート（ai-collab/）。
+# 題の下の絵（2026-12-27・全部の種類に広げたのは 2026-12-28）。head の og:image の絵を、「ざっくりいうと」の後・概要の前に置く。
 # 絵の名がページの名と違うもの（ほかのページの絵を借りているもの）は、別の題が出るので置かない。
 # 決まりの正本は設計書 DESIGN-page-kinds.md §6「題の下の絵」。雛形と正本 MD に手で書かない
-CONCEPT_PAGES_JSON = ROOT / "knowledge/research/concept-pages/concept-pages.json"
 OG_FIGURE_CLASS = "reader-og"
-_CONCEPT_STEMS: "set | None" = None
-
-
-def shows_og_image(out: Path) -> bool:
-    """題の下に絵を置く種類のページか。"""
-    global _CONCEPT_STEMS
-    if out.parent.name == "ai-collab":
-        return True
-    if _CONCEPT_STEMS is None:
-        pages = json.loads(CONCEPT_PAGES_JSON.read_text(encoding="utf-8"))["pages"]
-        _CONCEPT_STEMS = {Path(p["html"]).stem for p in pages if p["type"] == "concept" and p["html"]}
-    return out.parent.name == "reader" and out.stem.removesuffix("-en") in _CONCEPT_STEMS
+OG_OWN_NAME = {"love-driven-dev": "love-driven-dev-dark"}  # 絵の名がページの名と違うが、そのページのために描いた絵
 
 
 def mark_og_image(page: str, out: Path) -> str:
-    """og:image の絵を、「ざっくりいうと」の後・概要の前に一つ置く。絵か枠の無いページは何もしない。"""
-    if f'class="{OG_FIGURE_CLASS}"' in page or not shows_og_image(out):
+    """og:image の絵を、「ざっくりいうと」の後・概要の前に一つ置く。枠が無ければ概要の前、概要も無ければ本文の仕切りの前。
+    自分の絵の無いページと、置く所の無いページは何もしない。"""
+    if f'class="{OG_FIGURE_CLASS}"' in page:
         return page
 
     def og(prop: str) -> str:
@@ -3438,23 +3426,24 @@ def mark_og_image(page: str, out: Path) -> str:
 
     name = og("").rsplit("/", 1)[-1]
     gist = re.search(r'<div class="reader-lead glow-card" id="[^"]+-gist"', page)
-    if not gist or Path(name).stem != out.stem:
+    overview = page.find('<p class="reader-summary__title"', gist.start() if gist else 0)
+    if overview < 0 and not gist:
+        overview = page.find(f'<div class="{OVERVIEW_END_CLASS}"')
+    if not name or Path(name).stem != OG_OWN_NAME.get(out.stem, out.stem) or (overview < 0 and not gist):
         return page
     if not (ROOT / "assets/ogp" / name).is_file() or not all(map(og, (":width", ":height", ":alt"))):
         sys.exit(f"ERROR: og:image の絵か、幅・高さ・alt の meta が無い（{out.name}）")
-    # 枠の終わり。枠のすぐ下に別のページへの案内があるページは、案内の後（概要の見出しの前）に置く
-    depth = 0
-    for m in re.finditer(r"<div\b|</div>", page[gist.start():]):
-        depth += -1 if m.group() == "</div>" else 1
-        if depth == 0:
-            at = gist.start() + m.end()
-            break
-    else:
-        sys.exit(f"ERROR: 「ざっくりいうと」の枠が閉じていない（{out.name}）")
-    overview = page.find('<p class="reader-summary__title"', at)
-    if overview >= 0:
-        at = overview
-    else:
+    # 枠のすぐ下に別のページへの案内があるページは、案内の後（概要の見出しの前）に置く
+    at = overview
+    if at < 0:  # 概要の見出しが無いページは、枠の終わりのすぐ後
+        depth = 0
+        for m in re.finditer(r"<div\b|</div>", page[gist.start():]):
+            depth += -1 if m.group() == "</div>" else 1
+            if depth == 0:
+                at = gist.start() + m.end()
+                break
+        else:
+            sys.exit(f"ERROR: 「ざっくりいうと」の枠が閉じていない（{out.name}）")
         at += len(page[at:]) - len(page[at:].lstrip())
     fig = (f'<figure class="{OG_FIGURE_CLASS}"><img src="../assets/ogp/{name}" width="{og(":width")}"'
            f' height="{og(":height")}" alt="{og(":alt")}" decoding="async"></figure>\n')
