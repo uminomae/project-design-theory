@@ -3,9 +3,9 @@
 - 図の種類：UML のクラスの箱の中に、操作を順に行う流れ（アクティビティ図）を描いたもの
 - ページの種類（ナレッジタイプ）：やり方（proc）
 - クラス：「サービス設計12箇条」
-- 操作：「1. 知っていることと、推測を分ける」「2. まだ入れていない利用者を足す」「3. 推測を、調べる問いに変えて、見に行く」「4. 課題に名前を付けて、確かめてもらう」
+- 操作：「1. 知っていることと、推測を分ける」「2. まだ入れていない利用者を足す」「3. 推測を、ありうることに広げて、見に行く」「4. 課題に名前を付けて、確かめてもらう」
 - 行う人：「サービスを作る人」
-- 順に渡すもの：「推測の一覧」→「利用者の一覧」→「調べて分かったこと」→「名前の付いた課題」。一巡：知らない人や、違う困りごとが出た
+- 順に渡すもの：「推測の一覧」→「利用者の一覧」→「ありうることの幅」→「名前の付いた課題」。一巡：知らない人や、違う困りごとが出た
 - 読み取り元：operations の印と、章・表
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -14,7 +14,7 @@
 <p class="fig-title"><b>第1条を実際にやる手順の図</b> <a class="info-i" href="#fig-service-design-12-1-uml-props" aria-label="第1条を実際にやる手順の図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-service-design-12-1-uml" data-zoom data-zoom-title="第1条を実際にやる手順の図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 480" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="サービス設計12箇条の箱の中に、第1条の手順が順に並ぶ図。知っていることと、推測を分ける・まだ入れていない利用者を足す・推測を、調べる問いに変えて、見に行く・課題に名前を付けて、確かめてもらう。知らない人や、違う困りごとが出たら、一つめに戻る。行う人は、サービスを作る人。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 480" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="サービス設計12箇条の箱の中に、第1条の手順が順に並ぶ図。知っていることと、推測を分ける・まだ入れていない利用者を足す・推測を、ありうることに広げて、見に行く・課題に名前を付けて、確かめてもらう。知らない人や、違う困りごとが出たら、一つめに戻る。行う人は、サービスを作る人。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <g transform="translate(0 130)">
 <rect x="20" y="16" width="1460" height="318" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -50,17 +50,17 @@
 <text x="678.1" y="230.8" font-size="18" text-anchor="middle" fill="#0f172a">利用者の</text>
 <text x="678.1" y="254.2" font-size="18" text-anchor="middle" fill="#0f172a">一覧</text>
 <path d="M724.5,236 H748.5 M739.5,230 L748.5,236 L739.5,242" fill="none" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="#3-推測を調べる問いに変えて見に行く" aria-label="「3. 推測を、調べる問いに変えて、見に行く」の章へ"><title>「3. 推測を、調べる問いに変えて、見に行く」の章へ</title>
+<a class="uml-link" href="#3-推測をありうることに広げて見に行く" aria-label="「3. 推測を、ありうることに広げて、見に行く」の章へ"><title>「3. 推測を、ありうることに広げて、見に行く」の章へ</title>
 <rect x="750.5" y="190.0" width="142.9" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
 <text class="uml-link__name" x="821.9" y="213.7" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">3. 推測を、</text>
-<text class="uml-link__name" x="821.9" y="228.0" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">調べる問いに変えて、</text>
+<text class="uml-link__name" x="821.9" y="228.0" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">ありうることに広げて、</text>
 <text class="uml-link__name" x="821.9" y="242.3" font-size="11" text-anchor="middle" fill="#0f172a" font-weight="bold">見に行く()</text>
 <text x="821.9" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
 </a>
 <path d="M893.4,236 H917.4 M908.4,230 L917.4,236 L908.4,242" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="919.4" y="204.0" width="92.9" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
-<text x="965.8" y="231.7" font-size="15" text-anchor="middle" fill="#0f172a">調べて分か</text>
-<text x="965.8" y="251.2" font-size="15" text-anchor="middle" fill="#0f172a">ったこと</text>
+<text x="965.8" y="230.8" font-size="18" text-anchor="middle" fill="#0f172a">ありうる</text>
+<text x="965.8" y="254.2" font-size="18" text-anchor="middle" fill="#0f172a">ことの幅</text>
 <path d="M1012.2,236 H1036.2 M1027.2,230 L1036.2,236 L1027.2,242" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#4-課題に名前を付けて確かめてもらう" aria-label="「4. 課題に名前を付けて、確かめてもらう」の章へ"><title>「4. 課題に名前を付けて、確かめてもらう」の章へ</title>
 <rect x="1038.2" y="190.0" width="142.9" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
