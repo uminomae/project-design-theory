@@ -9,7 +9,6 @@
 - つながり（関連）：「自他境界」
 - 区別するもの：「悲しみ」「共感」「憐れみ（pity）」
 - 下位の組（言い方）：「『清浄道論』の悲」「『大智度論』の大慈大悲」「『歎異抄』の慈悲」「心理学の compassion」「自分への思いやり」「このサイトの一旦の定義」
-- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -18,7 +17,7 @@
 <p class="fig-title"><b>慈悲のクラス図</b> <a class="info-i" href="#fig-compassion-definition-props" aria-label="慈悲のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-compassion-definition" data-zoom data-zoom-title="慈悲のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 748" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「慈悲」のクラスがあります。性質は、「このサイトでの置き所」（感情処理の出力）、「このサイトで向かう先」（相手にも自分にも）、「このサイトで渡すもの」（苦しみに心を動かされ、案じる気持ち）です。メソッドは、「楽を与える」（慈の面として、楽を与える）、「苦を抜く」（悲の面として、苦を抜く）です。下位の組「言い方」に、「『清浄道論』の悲」「『大智度論』の大慈大悲」「『歎異抄』の慈悲」「心理学の compassion」「自分への思いやり」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「自他境界」（心理学の論では、自分と相手の区別が欠かせない）へ伸びます。区別の線が、「悲しみ」（悲の近い敵。似ているが、悲の失敗とされる）、「共感」（共に感じること。相手のために感じる compassion と分けられる（ジンガーとクリメッキ））、「憐れみ（pity）」（相手を下に見る・切り離して見る）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 748" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「慈悲」のクラスがあります。性質は、「このサイトでの置き所」（感情処理の出力）、「このサイトで向かう先」（相手にも自分にも）、「このサイトで渡すもの」（苦しみに心を動かされ、案じる気持ち）です。メソッドは、「楽を与える」（慈の面として、楽を与える）、「苦を抜く」（悲の面として、苦を抜く）です。下位の組「言い方」に、「『清浄道論』の悲」「『大智度論』の大慈大悲」「『歎異抄』の慈悲」「心理学の compassion」「自分への思いやり」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「自他境界」（心理学の論では、自分と相手の区別が欠かせない）へ伸びます。区別の線が、「悲しみ」（悲の近い敵。似ているが、悲の失敗とされる）、「共感」（共に感じること。相手のために感じる compassion と分けられる（ジンガーとクリメッキ））、「憐れみ（pity）」（相手を下に見る・切り離して見る）へ伸びます。">
 <rect width="1440" height="748" fill="#ffffff"/>
 <rect x="546.4" y="110" width="587.2" height="371" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">慈悲</text>
@@ -82,16 +81,6 @@
 <text x="125.0" y="467.0" font-size="20" text-anchor="middle" fill="#0f172a">憐れみ（pity）</text>
 <text x="256" y="453.0" font-size="11" text-anchor="start" fill="#334155">«区別» 相手を下に見る・切り離して見る</text>
 <polyline points="546.4,460.0 476,460.0 230,460.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,452.0 L230,460.0 L246.0,468.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1188.6 40H1408.0L1420.0 52V84H1188.6Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1303.6" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
-</a>
-<polyline points="1133.6,154 1162.6,154 1162.6,62 1188.6,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1188.6 100H1408.0L1420.0 112V144H1188.6Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 100V112H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1303.6" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
-</a>
-<polyline points="1133.6,154 1162.6,154 1162.6,122 1188.6,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <polyline points="840,534.0 840.0,497.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,481 L848.0,497.0 L832.0,497.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="526.0" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="534.0" x2="1275.0" y2="534.0" stroke="#6d28d9" stroke-width="2"/>

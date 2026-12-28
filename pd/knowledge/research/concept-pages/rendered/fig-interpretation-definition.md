@@ -7,7 +7,6 @@
 - メソッド：「解釈する」
 - この概念を部分に持つもの（集約の全体）：「感情処理」（出力の段）
 - つながり（関連）：「記号情報処理」
-- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -16,7 +15,7 @@
 <p class="fig-title"><b>解釈のクラス図</b> <a class="info-i" href="#fig-interpretation-definition-props" aria-label="解釈のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-interpretation-definition" data-zoom data-zoom-title="解釈のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 383" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「解釈」のクラスがあります。性質は、「渡すもの」（🚧 工事中）です。メソッドは、「解釈する」（感情処理の出力の一つとして渡す）です。つながりの線が、「記号情報処理」（記号の側にも解釈の段がある）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 383" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「解釈」のクラスがあります。性質は、「渡すもの」（🚧 工事中）です。メソッドは、「解釈する」（感情処理の出力の一つとして渡す）です。つながりの線が、「記号情報処理」（記号の側にも解釈の段がある）へ伸びます。">
 <rect width="1440" height="383" fill="#ffffff"/>
 <rect x="650.0" y="110" width="380" height="203" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">解釈</text>
@@ -49,16 +48,6 @@
 </a>
 <text x="238" y="201.0" font-size="15" text-anchor="start" fill="#334155">記号の側にも解釈の段がある</text>
 <polyline points="230,208.0 476,208.0 650.0,208.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
-</a>
-<polyline points="1030.0,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
-</a>
-<polyline points="1030.0,154 1144,154 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>解釈を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

@@ -26,11 +26,6 @@
 <text class="uml-link__name" x="1059.1" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>
 </a>
 <polyline points="884.1,154 913.1,154 913.1,62 939.1,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M939.1 100H1168.0L1180.0 112V144H939.1Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1168.0 100V112H1180.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1059.1" y="128" font-size="14" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
-</a>
-<polyline points="884.1,154 913.1,154 913.1,122 939.1,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <polyline points="600,392 600.0,372.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M600,356 L608.0,372.0 L592.0,372.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="612" y="384" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 何のせめぎ合いと見るか</text>
 <line x1="12" y1="392" x2="1035.0" y2="392" stroke="#6d28d9" stroke-width="2"/>

@@ -202,13 +202,6 @@
 - [意思決定とは](decision-making.html)：熟練した直観が、どんな環境で育つか
 - [心理的安全性とは](psychological-safety.html)：安全が足りないと、知らせがどう受け取られるか
 
-## 発達の段階によって、どう受け取られうるか
-
-<!--CP:stage-reception-->
-<!--OPEN-->
-
-🚧 工事中です。
-
 ## 保持論点
 
 <!--CP:open-questions-->

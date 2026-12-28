@@ -78,11 +78,6 @@
 <text class="uml-link__name" x="1299.1" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
 <polyline points="1124.1,134 1139.1,134 1139.1,68 1163.1,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1179.1,68 L1163.1,76.0 L1163.1,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1179.1 120H1408.0L1420.0 132V164H1179.1Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 120V132H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1299.1" y="148" font-size="14" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
-</a>
-<polyline points="1124.1,154 1153.1,154 1153.1,142 1179.1,142" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <polyline points="840,476 840.0,441.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,425 L848.0,441.0 L832.0,441.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="468" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 近い所を何と呼ぶか</text>
 <line x1="12" y1="476" x2="1275.0" y2="476" stroke="#6d28d9" stroke-width="2"/>

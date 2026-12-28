@@ -6,7 +6,6 @@
 - 性質（属性）：「駆動源」「二つの面」「問い」「四つの探究」「自己刷新」「視点」
 - つながり（関連）：「心理的安全性」
 - 制約：「Love と呼びたいものを、恋愛や好意の感情に限ると読まない」「Love駆動開発を、手順の名前と読まない」「構造・視点・原理・プロセスのどれか一つに収めて読まない」
-- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた define の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -15,7 +14,7 @@
 <p class="fig-title"><b>Love駆動開発のクラス図</b> <a class="info-i" href="#fig-ldd-concept-definition-props" aria-label="Love駆動開発のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-ldd-concept-definition" data-zoom data-zoom-title="Love駆動開発のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 840" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「Love駆動開発」をクラスとして描き、問い・四つの探究・駆動源（Love と呼びたいもの。目標や意欲の背後で、それらを動かしているもの）・二つの面・自己刷新・視点の六つの属性と、心理的安全性への線、創造の5段階（工事中）と段階の受け取られ方（工事中）の状態を書いた注釈、三つの制約を添えた図。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 840" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「Love駆動開発」をクラスとして描き、問い・四つの探究・駆動源（Love と呼びたいもの。目標や意欲の背後で、それらを動かしているもの）・二つの面・自己刷新・視点の六つの属性と、心理的安全性への線、三つの制約を添えた図。">
 <rect width="1440" height="840" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="510" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">Love駆動開発</text>
@@ -60,16 +59,6 @@
 </a>
 <text x="238" y="59.0" font-size="14" text-anchor="start" fill="#334155">一人ひとりの内の力が場に提供する</text>
 <polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 40H1408.0L1420.0 52V84H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
-</a>
-<polyline points="1140.0,154 1169.0,154 1169.0,62 1195.0,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 100H1408.0L1420.0 112V144H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 100V112H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
-</a>
-<polyline points="1140.0,154 1169.0,154 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <path class="uml-link__edge" d="M20 700H1408L1420 712V820H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 700V712H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="734" font-size="17" text-anchor="start" fill="#0f172a">{Love と呼びたいものを、恋愛や好意の感情に限ると読まない}</text>
 <text x="36" y="766" font-size="17" text-anchor="start" fill="#0f172a">{Love駆動開発を、手順の名前と読まない}</text>

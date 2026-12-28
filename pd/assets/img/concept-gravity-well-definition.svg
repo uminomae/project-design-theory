@@ -30,8 +30,7 @@
 <text class="uml-link__name" x="558.0" y="491" font-size="19" text-anchor="start" fill="#0f172a">い</text>
 </a>
 <polyline points="840,190 840.0,106.0" fill="none" stroke="#1d4ed8" stroke-width="2"/><path d="M840,90 L848.0,106.0 L832.0,106.0 Z" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
-<text x="856" y="138" font-size="16" text-anchor="start" fill="#1d4ed8">重力のはたらきを、すり鉢のようなく</text>
-<text x="856" y="158" font-size="16" text-anchor="start" fill="#1d4ed8">ぼみとして描いた絵</text>
+<text x="856" y="148" font-size="16" text-anchor="start" fill="#1d4ed8">重力のはたらきを、すり鉢のようなくぼみとして描いた絵</text>
 <a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
@@ -50,16 +49,6 @@
 <text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">ブラックホール</text>
 <text x="256" y="227.0" font-size="15" text-anchor="start" fill="#334155">«区別» ほかの中心</text>
 <polyline points="540.0,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 40H1408.0L1420.0 52V84H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
-</a>
-<polyline points="1140.0,234 1169.0,234 1169.0,62 1195.0,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 100H1408.0L1420.0 112V144H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 100V112H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
-</a>
-<polyline points="1140.0,234 1169.0,234 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <text x="490.0" y="572" font-size="16" text-anchor="start" fill="#334155">実例</text>
 <rect x="490.0" y="586" width="330" height="112" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="655.0" y="618" font-size="19" text-anchor="middle" fill="#0f172a">図A 重力 : 重力の井戸</text>

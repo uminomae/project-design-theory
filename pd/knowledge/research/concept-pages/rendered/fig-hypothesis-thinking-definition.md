@@ -9,7 +9,6 @@
 - 区別するもの：「創る人の駆動源」
 - 制約：「生み出す推論か、確かめる方法か、仕事の進め方かの、どれか一つに決まっていると読まない」
 - 下位の組（言い方）：「ヒューウェル」「パース」「デューイ」「哲学百科事典」「心理学辞典」「日本の事典」「内田和成」「人事の用語集」
-- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -18,7 +17,7 @@
 <p class="fig-title"><b>仮説思考のクラス図</b> <a class="info-i" href="#fig-hypothesis-thinking-definition-props" aria-label="仮説思考のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-hypothesis-thinking-definition" data-zoom data-zoom-title="仮説思考のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 705" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「仮説思考」のクラスがあります。性質は、「駆動源の面」（論ごとに違う七つの面）です。メソッドは、「説明を先に立てる」（まだ確かめていない説明を手がかりにして、考え進める）、「推測を、仮説として置く」です。下位の組「言い方」に、「ヒューウェル」「パース」「デューイ」「哲学百科事典」「心理学辞典」「日本の事典」「内田和成」「人事の用語集」が並びます。つながりの線が、「創造的思考」（「生む」段に当たる）、「Love駆動開発」（駆動源を Love と見る見立て）へ伸びます。区別の線が、「創る人の駆動源」（創る人を動かす）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「生み出す推論か、確かめる方法か、仕事の進め方かの、どれか一つに決まっていると読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 705" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「仮説思考」のクラスがあります。性質は、「駆動源の面」（論ごとに違う七つの面）です。メソッドは、「説明を先に立てる」（まだ確かめていない説明を手がかりにして、考え進める）、「推測を、仮説として置く」です。下位の組「言い方」に、「ヒューウェル」「パース」「デューイ」「哲学百科事典」「心理学辞典」「日本の事典」「内田和成」「人事の用語集」が並びます。つながりの線が、「創造的思考」（「生む」段に当たる）、「Love駆動開発」（駆動源を Love と見る見立て）へ伸びます。区別の線が、「創る人の駆動源」（創る人を動かす）へ伸びます。読み違えを止める一つの制約の注があります：「生み出す推論か、確かめる方法か、仕事の進め方かの、どれか一つに決まっていると読まない」。">
 <rect width="1440" height="705" fill="#ffffff"/>
 <rect x="650.0" y="110" width="380" height="259" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">仮説思考</text>
@@ -59,16 +58,6 @@
 <text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">創る人の駆動源</text>
 <text x="256" y="227.0" font-size="15" text-anchor="start" fill="#334155">«区別» 創る人を動かす</text>
 <polyline points="650.0,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
-</a>
-<polyline points="1030.0,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
-</a>
-<polyline points="1030.0,154 1144,154 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <polyline points="840,405 840.0,385.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,369 L848.0,385.0 L832.0,385.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="397" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="405" x2="1275.0" y2="405" stroke="#6d28d9" stroke-width="2"/>

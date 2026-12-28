@@ -7,7 +7,7 @@
 - 部分（集約。部分は、それだけでも成り立つ）：「持ちこたえる」「支えられたまま遊ぶ」「決めずに迎える」「一人でも、一人ではない」「自分にも創れると思える」
 - つながり（関連）：「創造的思考」「思考への心理の影響」「心理的防衛機制」「信頼」「抱持」「ネガティブ・ケイパビリティ」「Falling」
 - 制約：「創造的な人と、そうでない人を分ける語と読まない」「この状態なら良いものが生まれると読まない」「守りの無い、開ききった心と読まない」
-- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
+- 満たす約束（«interface»）：「創造の5段階」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -16,7 +16,7 @@
 <p class="fig-title"><b>創造的心理のクラス図</b> <a class="info-i" href="#fig-creative-mind-definition-props" aria-label="創造的心理のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-creative-mind-definition" data-zoom data-zoom-title="創造的心理のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 960" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「創造的心理」のクラスがあります。性質は、「種類」（入ったり出たりする、心の状態）です。部分として、「持ちこたえる」（分からなさや欠けを、急いで埋めない）、「支えられたまま遊ぶ」（戻れる所に支えられて、出ていける）、「決めずに迎える」（自分のものとも、そうでないとも決めない）、「一人でも、一人ではない」（心の中の人や、創っているものとつながる）、「自分にも創れると思える」（羨みが、作るほうへ向く）がつながります。つながりの線が、「創造的思考」（新しい案を生む、考えの側）、「思考への心理の影響」（心の状態が考えを変えることの、創造の時の姿）、「心理的防衛機制」（羨望という守りが、作ることへ流れる）、「信頼」（心の中の信頼できる人が、支えになる）、「抱持」（違和感を、問いのまま持ち続ける所が近い）、「ネガティブ・ケイパビリティ」（分からなさに持ちこたえる所が近い）、「Falling」（作っているのか、生まれているのか分からない体験）へ伸びます。満たす約束の interface は、「創造の5段階」です。段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める三つの制約の注があります：「創造的な人と、そうでない人を分ける語と読まない」「この状態なら良いものが生まれると読まない」「守りの無い、開ききった心と読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 960" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「創造的心理」のクラスがあります。性質は、「種類」（入ったり出たりする、心の状態）です。部分として、「持ちこたえる」（分からなさや欠けを、急いで埋めない）、「支えられたまま遊ぶ」（戻れる所に支えられて、出ていける）、「決めずに迎える」（自分のものとも、そうでないとも決めない）、「一人でも、一人ではない」（心の中の人や、創っているものとつながる）、「自分にも創れると思える」（羨みが、作るほうへ向く）がつながります。つながりの線が、「創造的思考」（新しい案を生む、考えの側）、「思考への心理の影響」（心の状態が考えを変えることの、創造の時の姿）、「心理的防衛機制」（羨望という守りが、作ることへ流れる）、「信頼」（心の中の信頼できる人が、支えになる）、「抱持」（違和感を、問いのまま持ち続ける所が近い）、「ネガティブ・ケイパビリティ」（分からなさに持ちこたえる所が近い）、「Falling」（作っているのか、生まれているのか分からない体験）へ伸びます。満たす約束の interface は、「創造の5段階」です。読み違えを止める三つの制約の注があります：「創造的な人と、そうでない人を分ける語と読まない」「この状態なら良いものが生まれると読まない」「守りの無い、開ききった心と読まない」。">
 <rect width="1440" height="960" fill="#ffffff"/>
 <rect x="650.0" y="333.0" width="380" height="134" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="377.0" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">創造的心理</text>
@@ -109,11 +109,6 @@
 <text class="uml-link__name" x="1295" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
 <polyline points="1030.0,357.0 1130,357.0 1130,68 1154.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,68 L1154.0,76.0 L1154.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1170 120H1408L1420 132V164H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 120V132H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="148" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
-</a>
-<polyline points="1030.0,377.0 1144,377.0 1144,142 1170,142" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <path class="uml-link__edge" d="M20 820H1408L1420 832V940H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 820V832H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="854" font-size="17" text-anchor="start" fill="#0f172a">{創造的な人と、そうでない人を分ける語と読まない}</text>
 <text x="36" y="886" font-size="17" text-anchor="start" fill="#0f172a">{この状態なら良いものが生まれると読まない}</text>

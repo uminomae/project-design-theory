@@ -267,13 +267,6 @@ Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discove
 
 <!--PART:第三部|このサイトの中で-->
 
-## 創造の5段階にあてはめると
-
-<!--CP:five-stages-->
-<!--OPEN-->
-
-🚧 工事中です。
-
 ## Love駆動開発が、関わりそうなこと
 
 <!--CP:in-this-site-->
@@ -308,13 +301,6 @@ Love駆動開発は、プロジェクトを動かしているものを「Love �
 <!--UML:op 推測を、仮説として置く-->
 
 <!--HOWTO-ITEM:hypothesis-thinking.place-->
-
-## 発達の段階によって、どう受け取られうるか
-
-<!--CP:stage-reception-->
-<!--OPEN-->
-
-🚧 工事中です。
 
 <!--PART:巻末-->
 

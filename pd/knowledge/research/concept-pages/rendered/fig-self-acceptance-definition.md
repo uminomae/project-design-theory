@@ -10,7 +10,6 @@
 - 区別するもの：「自尊心」
 - 制約：「自信があることを、自己受容と読まない」
 - 下位の組（自己受容を何と見るか）：「気づきがひとまとまりになること」「低い評価を認めること」「良い面も悪い面も認めること」「姿勢や過程」
-- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -19,7 +18,7 @@
 <p class="fig-title"><b>自己受容のクラス図</b> <a class="info-i" href="#fig-self-acceptance-definition-props" aria-label="自己受容のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-self-acceptance-definition" data-zoom data-zoom-title="自己受容のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 709" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「自己受容」のクラスがあります。性質は、「受け入れるもの」（良い面も悪い面も含めた、ありのままの自分）、「このサイトが思い描くもの」（見かけや頭の中だけでなく、腹に落ちている）、「不安（成熟した受容として定義するとき）」（出ても、共にいられる）です。メソッドは、「自分を受け容れる」（良い面も悪い面も含めて、ありのままの自分を受け入れる）です。下位の組「自己受容を何と見るか」に、「気づきがひとまとまりになること」「低い評価を認めること」「良い面も悪い面も認めること」「姿勢や過程」が並びます。つながりの線が、「受容」（自分に向く受容）、「自己実現」（最初の位置に置かれる）へ伸びます。区別の線が、「自尊心」（自分を高く評価すること）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「自信があることを、自己受容と読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 709" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「自己受容」のクラスがあります。性質は、「受け入れるもの」（良い面も悪い面も含めた、ありのままの自分）、「このサイトが思い描くもの」（見かけや頭の中だけでなく、腹に落ちている）、「不安（成熟した受容として定義するとき）」（出ても、共にいられる）です。メソッドは、「自分を受け容れる」（良い面も悪い面も含めて、ありのままの自分を受け入れる）です。下位の組「自己受容を何と見るか」に、「気づきがひとまとまりになること」「低い評価を認めること」「良い面も悪い面も認めること」「姿勢や過程」が並びます。つながりの線が、「受容」（自分に向く受容）、「自己実現」（最初の位置に置かれる）へ伸びます。区別の線が、「自尊心」（自分を高く評価すること）へ伸びます。読み違えを止める一つの制約の注があります：「自信があることを、自己受容と読まない」。">
 <rect width="1440" height="709" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="363" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">自己受容</text>
@@ -73,16 +72,6 @@
 <text x="125.0" y="383.0" font-size="20" text-anchor="middle" fill="#0f172a">自尊心</text>
 <text x="256" y="369.0" font-size="14" text-anchor="start" fill="#334155">«区別» 自分を高く評価すること</text>
 <polyline points="540.0,376.0 476,376.0 230,376.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,368.0 L230,376.0 L246.0,384.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 40H1408.0L1420.0 52V84H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
-</a>
-<polyline points="1140.0,154 1169.0,154 1169.0,62 1195.0,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 100H1408.0L1420.0 112V144H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 100V112H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
-</a>
-<polyline points="1140.0,154 1169.0,154 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <polyline points="840,509 840.0,489.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,473 L848.0,489.0 L832.0,489.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="501" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 自己受容を何と見るか</text>
 <line x1="435.0" y1="509" x2="1245.0" y2="509" stroke="#6d28d9" stroke-width="2"/>

@@ -6,7 +6,6 @@
 - 性質（属性）：「名づけ」「定義」「手を伸ばさない」「つくるもの」「持つ人の例」
 - つながり（関連）：「内発的動機」「変化に適応する力」
 - 制約：「定義文に我慢や努力の語はない」「満ち足りか抑えるかを決めて読まない」
-- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -56,16 +55,6 @@
 <text x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">変化に適応する力</text>
 <text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">P21 の枠組みで探した語</text>
 <polyline points="230,150.0 476,150.0 565.4,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
-</a>
-<polyline points="1114.6,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
-</a>
-<polyline points="1114.6,154 1144,154 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <path class="uml-link__edge" d="M20 548H1408L1420 560V636H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 548V560H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="582" font-size="17" text-anchor="start" fill="#0f172a">{定義文に我慢や努力の語はない}</text>
 <text x="36" y="614" font-size="17" text-anchor="start" fill="#0f172a">{満ち足りか抑えるかを決めて読まない}</text>

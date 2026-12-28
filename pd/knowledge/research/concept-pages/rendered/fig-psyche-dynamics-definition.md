@@ -6,7 +6,7 @@
 - 性質（属性）：「力」「関わり方」「表に出るもの」
 - 制約：「力を、量って確かめたものと読まない」「止める力を、悪い力と読まない」
 - 下位の組（何のせめぎ合いと見るか）：「いくつもの傾向（フロイト）」「衝動と守り（A. フロイト）」「変化と釣り合い（ヴァイラント）」「葛藤と守り（ペリーたち）」「このサイトの一旦の定義」
-- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
+- 満たす約束（«interface»）：「創造の5段階」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -15,7 +15,7 @@
 <p class="fig-title"><b>力動のクラス図</b> <a class="info-i" href="#fig-psyche-dynamics-definition-props" aria-label="力動のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-psyche-dynamics-definition" data-zoom data-zoom-title="力動のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 724" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「力動」のクラスがあります。性質は、「力」（何かへ向かう力と、それを止める力。二つとは限らない）、「関わり方」（一緒に働くことも、逆らい合うこともある）、「表に出るもの」（気持ち・言葉・ふるまい・言いまちがい）です。下位の組「何のせめぎ合いと見るか」に、「いくつもの傾向（フロイト）」「衝動と守り（A. フロイト）」「変化と釣り合い（ヴァイラント）」「葛藤と守り（ペリーたち）」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「力を、量って確かめたものと読まない」「止める力を、悪い力と読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 724" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「力動」のクラスがあります。性質は、「力」（何かへ向かう力と、それを止める力。二つとは限らない）、「関わり方」（一緒に働くことも、逆らい合うこともある）、「表に出るもの」（気持ち・言葉・ふるまい・言いまちがい）です。下位の組「何のせめぎ合いと見るか」に、「いくつもの傾向（フロイト）」「衝動と守り（A. フロイト）」「変化と釣り合い（ヴァイラント）」「葛藤と守り（ペリーたち）」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「力を、量って確かめたものと読まない」「止める力を、悪い力と読まない」。">
 <rect width="1200" height="724" fill="#ffffff"/>
 <rect x="315.9" y="110" width="568.2" height="246" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">力動</text>
@@ -42,11 +42,6 @@
 <text class="uml-link__name" x="1059.1" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>
 </a>
 <polyline points="884.1,154 913.1,154 913.1,62 939.1,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M939.1 100H1168.0L1180.0 112V144H939.1Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1168.0 100V112H1180.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1059.1" y="128" font-size="14" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
-</a>
-<polyline points="884.1,154 913.1,154 913.1,122 939.1,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <polyline points="600,392 600.0,372.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M600,356 L608.0,372.0 L592.0,372.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="612" y="384" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 何のせめぎ合いと見るか</text>
 <line x1="12" y1="392" x2="1035.0" y2="392" stroke="#6d28d9" stroke-width="2"/>

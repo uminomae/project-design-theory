@@ -8,7 +8,7 @@
 - つながり（関連）：「共感」「抱持」「心理的防衛機制」
 - 区別するもの：「創造の5段階」
 - 制約：「人の状態を言い当てる表と読まない」「守りを悪い状態と読まない」
-- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
+- 満たす約束（«interface»）：「創造の5段階」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -17,7 +17,7 @@
 <p class="fig-title"><b>心の状態遷移のクラス図</b> <a class="info-i" href="#fig-state-loop-definition-props" aria-label="心の状態遷移のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-state-loop-definition" data-zoom data-zoom-title="心の状態遷移のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 893" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「心の状態遷移」のクラスがあります。性質は、「状態」（どの恐れが、どのくらいの囚われの強さで出ているか）、「見分けるもの」（恐れと囚われを芯に、耐性・圧・支えも合わせる）、「移ること」（力の釣り合いが変わり、前と違う応じ方になる）、「動かすもの」（圧・耐性・支え）、「目印」（いつも通り・揺れている・守っている・抱えている）、「変わっている」（囚われがゆるんでいく動き）、「分かれ道」（揺れたあと、抱えるか、守るか）、「場」（ほかの人の状態と、時間・お金・体・情報）です。メソッドは、「遷移する」（力の釣り合いが変わって、前と違う応じ方になる）です。つながりの線が、「共感」（移った揺れを、抱えるか、行動で流すか）、「抱持」（揺れたまま、問いとして持つ）、「心理的防衛機制」（守っている状態で、起きていること）へ伸びます。区別の線が、「創造の5段階」（数が同じだけで、別の切り方）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「人の状態を言い当てる表と読まない」「守りを悪い状態と読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 893" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「心の状態遷移」のクラスがあります。性質は、「状態」（どの恐れが、どのくらいの囚われの強さで出ているか）、「見分けるもの」（恐れと囚われを芯に、耐性・圧・支えも合わせる）、「移ること」（力の釣り合いが変わり、前と違う応じ方になる）、「動かすもの」（圧・耐性・支え）、「目印」（いつも通り・揺れている・守っている・抱えている）、「変わっている」（囚われがゆるんでいく動き）、「分かれ道」（揺れたあと、抱えるか、守るか）、「場」（ほかの人の状態と、時間・お金・体・情報）です。メソッドは、「遷移する」（力の釣り合いが変わって、前と違う応じ方になる）です。つながりの線が、「共感」（移った揺れを、抱えるか、行動で流すか）、「抱持」（揺れたまま、問いとして持つ）、「心理的防衛機制」（守っている状態で、起きていること）へ伸びます。区別の線が、「創造の5段階」（数が同じだけで、別の切り方）へ伸びます。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「人の状態を言い当てる表と読まない」「守りを悪い状態と読まない」。">
 <rect width="1440" height="893" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="595" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">心の状態遷移</text>
@@ -97,11 +97,6 @@
 <text class="uml-link__name" x="1307.0" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>
 </a>
 <polyline points="1140.0,154 1169.0,154 1169.0,62 1195.0,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 100H1408.0L1420.0 112V144H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 100V112H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
-</a>
-<polyline points="1140.0,154 1169.0,154 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <path class="uml-link__edge" d="M20 785H1408L1420 797V873H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 785V797H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="819" font-size="17" text-anchor="start" fill="#0f172a">{人の状態を言い当てる表と読まない}</text>
 <text x="36" y="851" font-size="17" text-anchor="start" fill="#0f172a">{守りを悪い状態と読まない}</text>
