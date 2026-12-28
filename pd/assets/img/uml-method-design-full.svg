@@ -179,9 +179,9 @@
 <rect x="680" y="832.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#0f766e" stroke-width="1.1"/>
 <text class="uml-link__name" x="687" y="844.6" font-size="9.9" fill="#0f172a">メンバーの自我の発達段階から、進め方をデザインする</text>
 </a>
-<a class="uml-link" href="theory-frame.html" aria-label="「プロジェクトデザイン論の枠」のページへ"><title>「プロジェクトデザイン論の枠」のページへ</title>
+<a class="uml-link" href="theory-frame.html" aria-label="「プロジェクトデザインの枠」のページへ"><title>「プロジェクトデザインの枠」のページへ</title>
 <rect x="1340" y="895.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.1"/>
-<text class="uml-link__name" x="1347" y="908.7" font-size="13" fill="#0f172a">プロジェクトデザイン論の枠</text>
+<text class="uml-link__name" x="1347" y="908.7" font-size="13" fill="#0f172a">プロジェクトデザインの枠</text>
 </a>
 <path d="M1272,904.0 C1306,904.0 1306,904.0 1340,904.0" fill="none" stroke="#b45309" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
 <a class="uml-link" href="susumekata.html" aria-label="「プロジェクトデザイン論の入口」のページへ"><title>「プロジェクトデザイン論の入口」のページへ</title>
