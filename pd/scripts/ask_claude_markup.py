@@ -8,7 +8,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 MARK = re.compile(r"<!--ASK-CLAUDE:([\w.-]+) \| ([^>\n]+?)-->")
-# claude.ai に渡す URL の長さの目安（仮）。約 9,700 字のリンクで頼む文が届いた（2026-12-28）。claude.ai の側の上限は、まだ確かめていない
+# claude.ai に渡す URL の長さの目安（仮）。約 11,700 字のリンクで、頼む文が終わりまで届いた（2026-12-28）。claude.ai の側の上限は、まだ確かめていない
 URL_MAX = 12000
 
 
