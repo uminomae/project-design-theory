@@ -170,6 +170,17 @@
 
 <!--WORD-TABLE:negotiation-->
 
+## やり方
+
+<!--CP:howto-->
+<!--OPEN-->
+
+やり方だけを短く置きます。わけは、このページのほかの章にあります。文は、このページの中身から Claude が切り出した案です。
+
+<!--UML:op 要求の下にある望みを尋ねる-->
+
+<!--HOWTO-ITEM:negotiation.under-->
+
 ## 保持論点
 
 <!--CP:open-questions-->

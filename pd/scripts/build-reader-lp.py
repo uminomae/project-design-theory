@@ -3039,6 +3039,10 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     import service12_lib_markup
     body_md, s12_files = service12_lib_markup.expand(body_md)
     date_paths += [str(p) for p in s12_files]
+    # 概念ページのやり方（<!--HOWTO:id-->）は、一つの JSON から差し込む（2026-12-28）
+    import howto_lib_markup
+    body_md, ht_files = howto_lib_markup.expand(body_md)
+    date_paths += [str(p) for p in ht_files]
     # まとめ（2026-12-12）：<!--SUMMARY:page:page|embed--> を、正本の <page>-summary.json から組む。図の印を出すので、概念ページの前に呼ぶ
     import summary_markup
     body_md, sm_files = summary_markup.expand(body_md)
