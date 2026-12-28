@@ -194,7 +194,7 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方の案内</span><span class="reader-linkcard__sub">プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方の目次</span><span class="reader-linkcard__sub">プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html</span></span>
 </a>
 </div>
 
@@ -204,7 +204,7 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 このページが引いた、サイトのページと記録です。数は、repo の git の記録と、規約・台帳から数えました。
 
-- [プロジェクトデザインのフローの案内 — 自分から、作業を通って環境へ出る流れ](../reader/design-flow.html)
+- [プロジェクトデザインのフローの目次 — 自分から、作業を通って環境へ出る流れ](../reader/design-flow.html)
 - [Love駆動開発と呼びたいもの β](../reader/love-driven-dev.html)
 - [このサイトを、UML につなぐ](../reader/site-uml.html)
 - [エフェクチュエーションを実際にやるときの、細かな知識](../reader/psyche-effectuation.html)

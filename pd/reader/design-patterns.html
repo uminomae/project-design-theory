@@ -56,7 +56,7 @@
     <meta name="twitter:title" content="デザインパターンとは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-24">
-    <meta property="article:modified_time" content="2026-12-28">
+    <meta property="article:modified_time" content="2026-12-29">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -78,7 +78,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "デザインパターン", "url": "https://uminomae.github.io/project-design-theory/reader/design-patterns.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-24",
-          "dateModified": "2026-12-28",
+          "dateModified": "2026-12-29",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "デザインパターン"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -102,14 +102,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-28<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/design-patterns/READER-design-patterns.md">GitHub の原稿</a><br>
                 注記：まだ途中のページです。人の校閲はまだです。
             </div>
             <header class="reader-hero">
-                <h1>デザインパターンとは <span class="reader-version" data-reader-version="1.013" title="版。直すたびに 0.001 上がります">ver. 1.013</span></h1>
+                <h1>デザインパターンとは <span class="reader-version" data-reader-version="1.014" title="版。直すたびに 0.001 上がります">ver. 1.014</span></h1>
                 <p class="reader-subtitle">設計の問題と、解き方の組に付けた名前</p>
             </header>
             <article class="reader-article prose-block">
@@ -275,7 +275,7 @@
 <p>このサイトでは、デザインパターンを、くり返し出会う設計の問題と、その解き方の組に、名前を付けて、人に渡せる形にしたものと一旦定義します。</p>
 <p>1993 年の論文で、ガンマたち四人は、<a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">パターンの大切な部分を三つ</a>挙げました（2〜3 頁）。物の組み合わせ方を抽象的に書いたもの、それが解く設計の問題、使ったときの結果です。名前は、設計の言葉の一部になるので、良い名前が欠かせないと書いています（4 頁）。</p>
 <p>このサイトにある例で見ると、次のようになります。</p>
-<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>部分</th><th>例：<a href="site-design-patterns.html#proxy押したときに初めて取りに行く">Proxy</a></th></tr></thead><tbody><tr><td data-label="部分">場面</td><td data-label="例：Proxy"><a href="mind-state-words.html#言葉ごとの受け取られ方">心の状態で誤解される言葉の案内</a>のように、ほかのページの一節を見せるリンクが、たくさんある</td></tr><tr><td data-label="部分">問題</td><td data-label="例：Proxy">全部を先に読み込むと、ページが重くなる</td></tr><tr><td data-label="部分">解き方</td><td data-label="例：Proxy">代わりのものを置き、押されたときに<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/src/reader-peek.js#L272-L281">取りに行く</a></td></tr><tr><td data-label="部分">結果</td><td data-label="例：Proxy">最初は軽い。押したあとに、読み込みを待つ</td></tr></tbody></table></div></div></div>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>部分</th><th>例：<a href="site-design-patterns.html#proxy押したときに初めて取りに行く">Proxy</a></th></tr></thead><tbody><tr><td data-label="部分">場面</td><td data-label="例：Proxy"><a href="mind-state-words.html#言葉ごとの受け取られ方">心の状態で誤解される言葉の目次</a>のように、ほかのページの一節を見せるリンクが、たくさんある</td></tr><tr><td data-label="部分">問題</td><td data-label="例：Proxy">全部を先に読み込むと、ページが重くなる</td></tr><tr><td data-label="部分">解き方</td><td data-label="例：Proxy">代わりのものを置き、押されたときに<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/src/reader-peek.js#L272-L281">取りに行く</a></td></tr><tr><td data-label="部分">結果</td><td data-label="例：Proxy">最初は軽い。押したあとに、読み込みを待つ</td></tr></tbody></table></div></div></div>
 
 </div></details><details class="sec" id="デザインパターンはどう言われてきたか" open><summary><h2 class="sec-h2">デザインパターンは、どう言われてきたか</h2></summary><div class="secbody">
 
@@ -302,7 +302,7 @@
 
 
 <h3 id="23-のパターンの三つの組">23 のパターンの、三つの組</h3>
-<div><div class="tablefit ks-stack cases even"><div class="tablewrap"><table><thead><tr><th>組（何を助けるか）</th><th>パターン</th><th>このサイトの例</th></tr></thead><tbody><tr><td data-label="組（何を助けるか）"><b>作る</b>（Creational）<br>物をどう作るか</td><td data-label="パターン"><a href="site-design-patterns.html#背景の絵骨格は共通で部品を差し替える">Abstract Factory</a>・<a href="site-design-patterns.html#builder同じ手順で違うページを組み立てる">Builder</a>・<a href="site-design-patterns.html#背景の絵骨格は共通で部品を差し替える">Factory Method</a>・<a href="site-design-patterns.html#prototype元の一節を写して手を加える">Prototype</a>・<a href="site-design-patterns.html#singleton窓を一つだけ作りみんなで使う">Singleton</a></td><td data-label="このサイトの例">Builder：同じ手順で、<a href="debt.html">負債とは</a>と<a href="euler-formula.html">オイラーの式とは</a>を組み立てる</td></tr><tr><td data-label="組（何を助けるか）"><b>組み立てる</b>（Structural）<br>物をどう組み合わせるか</td><td data-label="パターン"><a href="site-design-patterns.html#adapter一般の概念や外の論をこのサイトで扱えるようにつなぐ">Adapter</a>・<a href="site-design-patterns.html#背景の絵骨格は共通で部品を差し替える">Bridge</a>・<a href="site-design-patterns.html#composite目次も一枚のページ">Composite</a>・<a href="site-design-patterns.html#decorator出来たページに一つずつ重ねる">Decorator</a>・<a href="site-design-patterns.html#facadeたくさんのページに一つの入口を付ける">Facade</a>・<a href="site-design-patterns.html#一部だけ重なる-2">Flyweight</a>・<a href="site-design-patterns.html#proxy押したときに初めて取りに行く">Proxy</a></td><td data-label="このサイトの例">Adapter：<a href="mintzberg-schools.html">ミンツバーグの学派</a>のページで、外の論をこのサイトの見方につなぐ</td></tr><tr><td data-label="組（何を助けるか）"><b>振る舞う</b>（Behavioral）<br>物がどう働きかけ合い、受け持ちを分けるか</td><td data-label="パターン"><a href="site-design-patterns.html#chain-of-responsibility押されたリンクを受け持てる係に渡す">Chain of Responsibility</a>・<a href="site-design-patterns.html#ハーネスai-と作業するときの決まりと道具">Command</a>・<a href="site-design-patterns.html#interpreter一行の印を読み解いて図にする">Interpreter</a>・<a href="site-design-patterns.html#iterator棚に戻らずに次へ進む">Iterator</a>・<a href="site-design-patterns.html#mediator窓の開け閉めを一つの係に集める">Mediator</a>・<a href="site-design-patterns.html#memento前に開いていた窓へ戻る">Memento</a>・<a href="site-design-patterns.html#observer言語が変わったことをみんなに知らせる">Observer</a>・<a href="site-design-patterns.html#一部だけ重なる-2">State</a>・<a href="site-design-patterns.html#strategy同じサイトを読む見方をいくつか用意する">Strategy</a>・<a href="site-design-patterns.html#背景の絵骨格は共通で部品を差し替える">Template Method</a>・<a href="site-design-patterns.html#ページの印visitor-で読み方を足していく">Visitor</a></td><td data-label="このサイトの例">Iterator：<a href="abilities.html#能力を見る">能力の案内</a>の下などにある、「前へ・次へ」</td></tr></tbody></table></div></div></div>
+<div><div class="tablefit ks-stack cases even"><div class="tablewrap"><table><thead><tr><th>組（何を助けるか）</th><th>パターン</th><th>このサイトの例</th></tr></thead><tbody><tr><td data-label="組（何を助けるか）"><b>作る</b>（Creational）<br>物をどう作るか</td><td data-label="パターン"><a href="site-design-patterns.html#背景の絵骨格は共通で部品を差し替える">Abstract Factory</a>・<a href="site-design-patterns.html#builder同じ手順で違うページを組み立てる">Builder</a>・<a href="site-design-patterns.html#背景の絵骨格は共通で部品を差し替える">Factory Method</a>・<a href="site-design-patterns.html#prototype元の一節を写して手を加える">Prototype</a>・<a href="site-design-patterns.html#singleton窓を一つだけ作りみんなで使う">Singleton</a></td><td data-label="このサイトの例">Builder：同じ手順で、<a href="debt.html">負債とは</a>と<a href="euler-formula.html">オイラーの式とは</a>を組み立てる</td></tr><tr><td data-label="組（何を助けるか）"><b>組み立てる</b>（Structural）<br>物をどう組み合わせるか</td><td data-label="パターン"><a href="site-design-patterns.html#adapter一般の概念や外の論をこのサイトで扱えるようにつなぐ">Adapter</a>・<a href="site-design-patterns.html#背景の絵骨格は共通で部品を差し替える">Bridge</a>・<a href="site-design-patterns.html#composite目次も一枚のページ">Composite</a>・<a href="site-design-patterns.html#decorator出来たページに一つずつ重ねる">Decorator</a>・<a href="site-design-patterns.html#facadeたくさんのページに一つの入口を付ける">Facade</a>・<a href="site-design-patterns.html#一部だけ重なる-2">Flyweight</a>・<a href="site-design-patterns.html#proxy押したときに初めて取りに行く">Proxy</a></td><td data-label="このサイトの例">Adapter：<a href="mintzberg-schools.html">ミンツバーグの学派</a>のページで、外の論をこのサイトの見方につなぐ</td></tr><tr><td data-label="組（何を助けるか）"><b>振る舞う</b>（Behavioral）<br>物がどう働きかけ合い、受け持ちを分けるか</td><td data-label="パターン"><a href="site-design-patterns.html#chain-of-responsibility押されたリンクを受け持てる係に渡す">Chain of Responsibility</a>・<a href="site-design-patterns.html#ハーネスai-と作業するときの決まりと道具">Command</a>・<a href="site-design-patterns.html#interpreter一行の印を読み解いて図にする">Interpreter</a>・<a href="site-design-patterns.html#iterator棚に戻らずに次へ進む">Iterator</a>・<a href="site-design-patterns.html#mediator窓の開け閉めを一つの係に集める">Mediator</a>・<a href="site-design-patterns.html#memento前に開いていた窓へ戻る">Memento</a>・<a href="site-design-patterns.html#observer言語が変わったことをみんなに知らせる">Observer</a>・<a href="site-design-patterns.html#一部だけ重なる-2">State</a>・<a href="site-design-patterns.html#strategy同じサイトを読む見方をいくつか用意する">Strategy</a>・<a href="site-design-patterns.html#背景の絵骨格は共通で部品を差し替える">Template Method</a>・<a href="site-design-patterns.html#ページの印visitor-で読み方を足していく">Visitor</a></td><td data-label="このサイトの例">Iterator：<a href="abilities.html#能力を見る">能力の目次</a>の下などにある、「前へ・次へ」</td></tr></tbody></table></div></div></div>
 
 <p>一つずつのねらいは、「<a href="site-design-patterns.html">このサイトを、デザインパターンにつなぐ</a>」の一覧にあります。</p>
 <h3 id="取り違えやすいもの">取り違えやすいもの</h3>
@@ -407,7 +407,7 @@
 <p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>
 </details>
 
-<p>他の単語は、<a href="mind-state-words.html#msw-word-design-patterns">心の状態で誤解される言葉の案内</a>で見られます。</p>
+<p>他の単語は、<a href="mind-state-words.html#msw-word-design-patterns">心の状態で誤解される言葉の目次</a>で見られます。</p>
 </div>
 
 <p>パターンは、設計の考えを伝え合うための共通の言葉として作られました。同じ名前を使っていても、守る決まりとして聞く人と、選ぶ道具として聞く人がいれば、話はすれ違うのかもしれません。</p>
@@ -443,7 +443,7 @@
             </article>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
-                <a href="site-architecture.html">ページの種類の案内</a> ・
+                <a href="site-architecture.html">ページの種類の目次</a> ・
                 <a href="site-design-patterns.html">このサイトを、デザインパターンにつなぐ</a> ・
                 <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
             </footer>

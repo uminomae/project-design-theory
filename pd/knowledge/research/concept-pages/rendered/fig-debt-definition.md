@@ -4,7 +4,7 @@
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「負債」
 - 性質（属性）：「当事者」「約束」「線を引く所」「取り分」
-- つながり（関連）：「理解負債」「間にある概念の案内」
+- つながり（関連）：「理解負債」「間にある概念の目次」
 - 区別するもの：「証拠金の借り入れ」
 - 制約：「貸すと信じるの語のつながりを、同じ形の証と読まない」「たとえの負債の貸し手を、契約の上の貸し手と読まない」
 - 下位の組（言い方）：「会計の目」「金融の目」「ソフトウェアのたとえ」「このサイトの一旦の定義」
@@ -17,7 +17,7 @@
 <p class="fig-title"><b>負債のクラス図</b> <a class="info-i" href="#fig-debt-definition-props" aria-label="負債のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-debt-definition" data-zoom data-zoom-title="負債のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 680" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「負債」のクラスがあります。性質は、「当事者」（貸し手と借り手）、「約束」（先に受け取り、あとで決まった額を渡す）、「線を引く所」（不確かな先の価値の幅）、「取り分」（貸し手は上限まで、株主は床から上）です。下位の組「言い方」に、「会計の目」「金融の目」「ソフトウェアのたとえ」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「理解負債」（負債の語を借りた名）、「間にある概念の案内」（会計と金融の間に立つ）へ伸びます。区別の線が、「証拠金の借り入れ」（足りない分を負う人が違う）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「貸すと信じるの語のつながりを、同じ形の証と読まない」「たとえの負債の貸し手を、契約の上の貸し手と読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 680" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「負債」のクラスがあります。性質は、「当事者」（貸し手と借り手）、「約束」（先に受け取り、あとで決まった額を渡す）、「線を引く所」（不確かな先の価値の幅）、「取り分」（貸し手は上限まで、株主は床から上）です。下位の組「言い方」に、「会計の目」「金融の目」「ソフトウェアのたとえ」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「理解負債」（負債の語を借りた名）、「間にある概念の目次」（会計と金融の間に立つ）へ伸びます。区別の線が、「証拠金の借り入れ」（足りない分を負う人が違う）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「貸すと信じるの語のつながりを、同じ形の証と読まない」「たとえの負債の貸し手を、契約の上の貸し手と読まない」。">
 <rect width="1440" height="680" fill="#ffffff"/>
 <rect x="612.9" y="110" width="454.2" height="302" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">負債</text>
@@ -50,9 +50,9 @@
 </a>
 <text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">負債の語を借りた名</text>
 <polyline points="230,66.0 476,66.0 612.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="knowledge-map.html" aria-label="間にある概念の案内のページへ"><title>間にある概念の案内のページへ</title>
+<a class="uml-link" href="knowledge-map.html" aria-label="間にある概念の目次のページへ"><title>間にある概念の目次のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="18" text-anchor="middle" fill="#0f172a">間にある概念の案内</text>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="18" text-anchor="middle" fill="#0f172a">間にある概念の目次</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">会計と金融の間に立つ</text>

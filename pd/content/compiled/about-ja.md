@@ -8,4 +8,4 @@
 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-04・版 <a href="https://github.com/uminomae/project-design-theory/blob/2a673df73de6ff511de1b8416db57d1fa7ef7c65/pd/index.html">2a673df7</a>。そのあとに更新があります。
 
 
-<a href="/project-design-theory/reader/about.html">このサイトの案内（道案内のページ）</a>
+<a href="/project-design-theory/reader/about.html">このサイトの目次（道案内のページ）</a>

@@ -10,10 +10,10 @@
 
 サイトは https://uminomae.github.io/project-design-theory/ です。HOME は、二つの読み物を入口にしています。
 
-- [プロジェクトデザイン論の案内](https://uminomae.github.io/project-design-theory/reader/susumekata.html)（随時更新中・ベータ版）：プロジェクトデザインとはなにか、から入る概論です。プロジェクト・プロジェクトマネジメント・計画・デザインの語を一旦定義し、言葉がすれ違うわけを考えたあと、このサイトのどこに何があるかを案内します。
+- [プロジェクトデザイン論の目次](https://uminomae.github.io/project-design-theory/reader/susumekata.html)（随時更新中・ベータ版）：プロジェクトデザインとはなにか、から入る概論です。プロジェクト・プロジェクトマネジメント・計画・デザインの語を一旦定義し、言葉がすれ違うわけを考えたあと、このサイトのどこに何があるかを案内します。
 - [Love駆動開発と呼びたいもの β](https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html)：何に駆られてプロジェクトを行うのか、から入る読み物です。人やプロジェクトを動かしているもの（駆動源）が何かを探します。プロジェクトデザイン論の中では、pjdhiro のやり方の事例にあたります。
 
-サイトの使い方と作り方は、「[このサイトの案内](https://uminomae.github.io/project-design-theory/reader/about.html)」のページにまとめています。
+サイトの使い方と作り方は、「[このサイトの目次](https://uminomae.github.io/project-design-theory/reader/about.html)」のページにまとめています。
 
 ## この repo の狙い
 
@@ -71,7 +71,7 @@ git clone --depth 1 https://github.com/uminomae/project-design-theory
 
 - 芯：`docs/rules/stance.md`（pjdhiro の見方と判断の仕方・[raw](https://raw.githubusercontent.com/uminomae/project-design-theory/main/docs/rules/stance.md)）と `docs/rules/corrections.md`（LLM が繰り返しやすい読み違い・[raw](https://raw.githubusercontent.com/uminomae/project-design-theory/main/docs/rules/corrections.md)）。四つの探究に共通です。
 - 読む前の案内：読み物「[Claude から LLM への申し送り](https://uminomae.github.io/project-design-theory/reader/reading-directions.html)」（正本 `pd/knowledge/research/reading-directions/READER-reading-directions.md`）。このサイトの文章が、LLM が最初に取りやすい読み（一般的な見方）を一つの面として残したまま、別の面を足している所を、Claude があとから読む LLM への申し送りとして一覧にしたもの。冒頭の概要に、足している面の五つの向きの表がある。
-- プロジェクトデザインとは何かから入るとき：読み物「[プロジェクトデザイン論の案内](https://uminomae.github.io/project-design-theory/reader/susumekata.html)」と、その正本 `pd/knowledge/research/susumekata/READER-susumekata.md`。
+- プロジェクトデザインとは何かから入るとき：読み物「[プロジェクトデザイン論の目次](https://uminomae.github.io/project-design-theory/reader/susumekata.html)」と、その正本 `pd/knowledge/research/susumekata/READER-susumekata.md`。
 - Love駆動開発から入るとき：読み物「[Love駆動開発と呼びたいもの β](https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html)」と、その正本 `pd/knowledge/research/love-driven-dev/READER-love-driven-dev.md`。読み方と頼む文の雛形は次の節「Love駆動開発の視点でレビューに使うとき」。
 - プロジェクトデザイン論（`pd/`）：読み物は `pd/reader/`、その調べは `pd/knowledge/research/`。一覧は [llms.txt](https://uminomae.github.io/project-design-theory/llms.txt)。
 - 創造の探索（`cs/`）：30 の学問領域の調べが `cs/evidence/`。入口は `cs/README.md` と [cs/llms.txt](https://uminomae.github.io/project-design-theory/cs/llms.txt)。

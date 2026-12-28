@@ -1,6 +1,6 @@
 # このサイトを、ゲームワールドモデルにつなぐ
 
-<!-- 工事中（2026-12-19）。reader/site-game-world.html に組み立てる（noindex）。種類はアダプタ（adapter）。「ページの種類の案内」の章を、言葉を変えずに移した。図の向きの語（「上の」）だけ、元のページの名に替えた。 -->
+<!-- 工事中（2026-12-19）。reader/site-game-world.html に組み立てる（noindex）。種類はアダプタ（adapter）。「ページの種類の目次」の章を、言葉を変えずに移した。図の向きの語（「上の」）だけ、元のページの名に替えた。 -->
 
 <div class="reader-lead glow-card" id="site-game-world-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、Claude が自分で、pjdhiro の言うゲームワールドモデルとこのサイトのページの種類をつなぎ、種類の名をこの世界の設定資料の名に読み替えています。</p>
@@ -63,4 +63,4 @@ pjdhiro は、このリポジトリを、ゲームワールドモデルとも読
 
 <!--OPEN-->
 
-このページは、「[ページの種類の案内](site-architecture.html)」から、おまけの章「ゲームワールドモデルで読む」を言葉を変えずに移したものです（2026-12-19）。図は、「ナレッジタイプ：ページをコードの部品にたとえる」の図から道具（pd/scripts/build-grimoire-figure.py）が作ります。文責は Claude です。
+このページは、「[ページの種類の目次](site-architecture.html)」から、おまけの章「ゲームワールドモデルで読む」を言葉を変えずに移したものです（2026-12-19）。図は、「ナレッジタイプ：ページをコードの部品にたとえる」の図から道具（pd/scripts/build-grimoire-figure.py）が作ります。文責は Claude です。

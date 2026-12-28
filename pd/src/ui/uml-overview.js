@@ -1,4 +1,4 @@
-// uml-overview.js — 「UML 全体図の案内」（reader/uml-overview.html）の図を描く（2026-12-27）。ほかのページの小窓（openDialog）も、同じ図を使う。
+// uml-overview.js — 「UML 全体図の目次」（reader/uml-overview.html）の図を描く（2026-12-27）。ほかのページの小窓（openDialog）も、同じ図を使う。
 // 並べ方は ../content/uml-overview.json（手で直す）。クラスと関連の線は page-relations.json（UML の印から自動で作る）。
 // views の一つが「並べ替える」ボタン一つになる。並べ方の計算は uml-overview-layout.js、三次元と点の形は uml-overview-parts.js の部品を使う。
 import { KINDS, KIND, load, el, svg, button, pageLink, shape, drawBall } from './uml-overview-parts.js';

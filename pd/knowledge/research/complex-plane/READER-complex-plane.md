@@ -1,4 +1,4 @@
-# 複素平面の案内
+# 複素平面の目次
 
 <div class="reader-lead glow-card" id="cp-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が、複素数が関わる数学の法則を分野で絞らずに十七並べ、法則ごとに、人の意識やプロジェクトの駆動源に仮に当てて考えるページへ案内しています。</p>

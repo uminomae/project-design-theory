@@ -70,7 +70,7 @@
 | 感情 | 何を選ぶか。何を選ばずに済ませるか | [意思決定とは](decision-making.html#dm-emotion) |
 | 心の守り | 何のために考えるか | [心理的防衛機制とは](defense-mechanisms.html) |
 | 性格 | 出来事の、いつもの読み方 | [性格とは](personality.html#pe-defense-view) |
-| 発達の段階 | 何を考えの対象にできるか。言葉の受け取り方 | [自我の発達段階とは](developmental-stages.html)・[心の状態で誤解される言葉の案内](mind-state-words.html) |
+| 発達の段階 | 何を考えの対象にできるか。言葉の受け取り方 | [自我の発達段階とは](developmental-stages.html)・[心の状態で誤解される言葉の目次](mind-state-words.html) |
 | 信頼 | 何を確かめ、何を確かめずに受け取るか | [信頼とは](trust.html#ldd-discern)・[知への信頼とは](knowledge-trust.html) |
 
 </div>

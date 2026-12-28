@@ -13,4 +13,4 @@ description: "このサイトは、プロジェクトデザイン論を作り続
 
 ---
 
-<a href="/project-design-theory/reader/about.html">このサイトの案内（道案内のページ）</a>
+<a href="/project-design-theory/reader/about.html">このサイトの目次（道案内のページ）</a>

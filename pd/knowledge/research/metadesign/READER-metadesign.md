@@ -179,7 +179,7 @@
 <!--CP:in-this-site-->
 <!--OPEN-->
 
-<a id="md-in-site"></a>このサイトは、「[プロジェクトデザインの方法の案内](design-rules.html)」を扱っています。メタデザインと並べてみると、似ている所があります。
+<a id="md-in-site"></a>このサイトは、「[プロジェクトデザインの方法の目次](design-rules.html)」を扱っています。メタデザインと並べてみると、似ている所があります。
 
 <div class="tablefit cols-2">
 

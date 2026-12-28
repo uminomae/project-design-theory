@@ -1032,7 +1032,7 @@ pjdhiro が大きな理由に挙げるのは、対話で話が噛み合わず困
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="love-driven-dev-refs.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発の出典の案内</span><span class="reader-linkcard__sub">各章に置いた出典を、分野ごとに集めた一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev-refs.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発の出典の目次</span><span class="reader-linkcard__sub">各章に置いた出典を、分野ごとに集めた一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev-refs.html</span></span>
 </a>
 </div>
 

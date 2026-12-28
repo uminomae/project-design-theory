@@ -5,14 +5,14 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
-  - ページの種類の案内（2026-12-14。公開ページの種類と関係を平面図と表で示し、本・事例報告・IT の三つのたとえを畳みに置く。2026-12-15 に「サイトのアーキテクチャ」から置き直した）
+  - ページの種類の目次（2026-12-14。公開ページの種類と関係を平面図と表で示し、本・事例報告・IT の三つのたとえを畳みに置く。2026-12-15 に「サイトのアーキテクチャ」から置き直した）
   - 工事中は noindex（llms.txt・llms-full.txt では工事中の節に並ぶ）。外すときは、sitemap.xml に入れ、llms の検索に出す節へ移す
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-  この文書は「ページの種類の案内」です。このサイトのページを四つの見方で描いたページへの目次です。図と数は、それぞれの見方のページにあります。
+  この文書は「ページの種類の目次」です。このサイトのページを四つの見方で描いたページへの目次です。図と数は、それぞれの見方のページにあります。
   文責は Claude。
   ============================================================================
 -->
@@ -39,17 +39,17 @@
     <meta name="pd-dita-type" content="pdSiteGuide">
     <meta name="pd-dita-note" content="読む：このサイトそのものを四つの見方・二つのたとえ・まとめで読むページへ案内する目次。見方ごとに一文と、当てはめのページ・概念ページへのリンクを置く">
     <meta name="robots" content="noindex">
-    <title>ページの種類の案内 | Project Design</title>
+    <title>ページの種類の目次 | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/site-architecture.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="このサイトのページは、どんな部品で、どう組み合わさっているか。四つの見方（ナレッジタイプ・C4・UML・DITA）で描いたページと、魔導書・ゲームワールドモデルで読み替えたページ、並べて読むまとめのページへの目次。">
-    <meta property="og:title" content="ページの種類の案内">
+    <meta property="og:title" content="ページの種類の目次">
     <meta property="og:description" content="このサイトのページは、どんな部品で、どう組み合わさっているか。四つの見方（ナレッジタイプ・C4・UML・DITA）で描いたページと、魔導書・ゲームワールドモデルで読み替えたページ、並べて読むまとめのページへの目次。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/site-architecture.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="ページの種類の案内">
+    <meta name="twitter:title" content="ページの種類の目次">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-14">
     <meta property="article:modified_time" content="<!--UPDATED-->">
@@ -65,7 +65,7 @@
       "@graph": [
         {
           "@type": "Article",
-          "headline": "ページの種類の案内",
+          "headline": "ページの種類の目次",
           "description": "このサイトのページは、どんな部品で、どう組み合わさっているか。四つの見方（ナレッジタイプ・C4・UML・DITA）で描いたページと、魔導書・ゲームワールドモデルで読み替えたページ、並べて読むまとめのページへの目次。",
           "keywords": "ページの種類, 役, ライブラリ, C4 モデル, UML, DITA, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/site-architecture.html",
@@ -73,7 +73,7 @@
           "inLanguage": "ja",
           "datePublished": "2026-12-14",
           "dateModified": "<!--UPDATED-->",
-                    "about": [{"@type": "Thing", "name": "ページの種類の案内"}],
+                    "about": [{"@type": "Thing", "name": "ページの種類の目次"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "サイトの作り手。見方を立て、採否を判定する"},
           "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
@@ -90,7 +90,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「ページの種類の案内」です。このサイトのページは、どんな部品で、どう組み合わさっているか。四つの見方（ナレッジタイプ・C4・UML・DITA）で描いたページと、魔導書・ゲームワールドモデルで読み替えたページ、並べて読むまとめのページへの目次。文責は Claude。</p>
+        <p>これは「ページの種類の目次」です。このサイトのページは、どんな部品で、どう組み合わさっているか。四つの見方（ナレッジタイプ・C4・UML・DITA）で描いたページと、魔導書・ゲームワールドモデルで読み替えたページ、並べて読むまとめのページへの目次。文責は Claude。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -102,14 +102,14 @@
                 <!--SOURCE-->
             </div>
             <header class="reader-hero">
-                <h1>ページの種類の案内</h1>
+                <h1>ページの種類の目次</h1>
             </header>
             <article class="reader-article prose-block">
 <!--BODY-->
             </article>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
-                <a href="about.html">このサイトの案内</a> ・
+                <a href="about.html">このサイトの目次</a> ・
                 <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
             </footer>
         </div>

@@ -139,6 +139,6 @@ pjdhiro は、Falling と Doing の違いを、問いの形で置いています
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">クック＝グロイターの段階の記述</span><span class="reader-linkcard__sub">この図と同じクック＝グロイター 2013 の記述を、衝動の段階（2）から先について、段階ごとの短い要約と、面ごとの見出しと頁で案内するページ</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/stage-descriptions.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="mind-state-words.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で誤解される言葉の案内</span><span class="reader-linkcard__sub">その記述を根拠に、言葉ごとの受け取られ方を段階ごとに並べた表</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で誤解される言葉の目次</span><span class="reader-linkcard__sub">その記述を根拠に、言葉ごとの受け取られ方を段階ごとに並べた表</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html</span></span>
 </a>
 </div>

@@ -11,7 +11,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="susumekata.html#ps-plan">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の案内 — 概論：計画とは</span><span class="reader-linkcard__sub">計画という語の、プロジェクトデザインの中での置き場。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#ps-plan</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の目次 — 概論：計画とは</span><span class="reader-linkcard__sub">計画という語の、プロジェクトデザインの中での置き場。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#ps-plan</span></span>
 </a>
 </div>
 
@@ -102,7 +102,7 @@
 
 <a id="計画にも心のくせが絡む"></a><a id="ps-psychology"></a>心理学は、計画の見積もりが甘くなりやすいこと、そのわけ、そして計画が外れたときに人がどう振る舞いやすいかを示してきました。
 
-[プロジェクトデザイン論の案内](susumekata.html)では、デザインを、先々まで多くの面から配慮する働きと見ています。先を見積もる心の働きも、その一部に入ります。
+[プロジェクトデザイン論の目次](susumekata.html)では、デザインを、先々まで多くの面から配慮する働きと見ています。先を見積もる心の働きも、その一部に入ります。
 
 ### 見積もりは、なぜ甘くなるのか
 
@@ -244,7 +244,7 @@
 <!--CP:stage-reception-->
 <!--OPEN-->
 
-同じ「計画」の語も、受け取る人の発達の段階によって、違うものに聞こえるのかもしれません。ここからは、このページの推測です。推測の根拠にした、発達の研究者クック＝グロイターの記述と、行ごとに一対で並べます。段階ごとの特徴の全体は「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」に、同じ言葉が段階で違って受け取られる、という見方がプロジェクトの話にどう関わるかは「[プロジェクトデザイン論の案内](susumekata.html#ps-words)」の章「プロジェクトの言葉は、なぜすれ違うのか」にあります。
+同じ「計画」の語も、受け取る人の発達の段階によって、違うものに聞こえるのかもしれません。ここからは、このページの推測です。推測の根拠にした、発達の研究者クック＝グロイターの記述と、行ごとに一対で並べます。段階ごとの特徴の全体は「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」に、同じ言葉が段階で違って受け取られる、という見方がプロジェクトの話にどう関わるかは「[プロジェクトデザイン論の目次](susumekata.html#ps-words)」の章「プロジェクトの言葉は、なぜすれ違うのか」にあります。
 
 <div id="pl-stages" data-peek-title="「計画」の受け取られ方">
 

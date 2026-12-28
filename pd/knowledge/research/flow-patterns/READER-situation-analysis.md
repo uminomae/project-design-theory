@@ -1,4 +1,4 @@
-# プロジェクトの現状分析の案内
+# プロジェクトの現状分析の目次
 
 <div class="reader-lead glow-card" id="sa-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いに Claude が手法の原典を調べて答え、現状分析の手法を、何を見るかで分けて並べています。</p>
