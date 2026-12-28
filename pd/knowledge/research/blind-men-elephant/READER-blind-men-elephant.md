@@ -120,7 +120,7 @@ x は対象、y は一人ずつの答えや論です。矢印は、どちらか�
 
 <a id="be-vs-similarity"></a>似た働きに見えるものに、構造類似があります。違いは、対象が一つか、いくつもあるかです。
 
-<div class="tablefit cols-3">
+<div class="tablefit cols-3" id="be-one-or-many">
 
 | | 群盲象を評す | [構造類似](structural-similarity.html) |
 |---|---|---|

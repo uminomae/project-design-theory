@@ -836,7 +836,7 @@ pjdhiro の「全く同じ状態になってしまう」に近い原典の言葉
 
 原典には、これらを一つの表に並べたものは見つかっていません。次の表は、Claude が原典を並べて置いたものです。
 
-<div class="tablefit cols-3">
+<div class="tablefit cols-3" id="em-direction">
 
 | 名前 | 何が、どちらへ動くか | そのあと、どうなるか |
 |---|---|---|

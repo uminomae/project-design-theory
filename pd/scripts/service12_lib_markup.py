@@ -12,6 +12,8 @@ import json
 import re
 from pathlib import Path
 
+import howto_lib_markup  # 助けになる図表への行（look）は同じ形
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "knowledge/research/pjdhiro-service12-lib/pjdhiro-service12-lib.json"
 ARTICLES = ROOT / "knowledge/research/service-design-12"
@@ -65,7 +67,7 @@ def index(data):
 def item(i):
     do = "".join(f"<li>{_rich(x)}</li>" for x in i["do"])
     return (f'<div id="s12-{i["id"]}" data-peek-title="{_e(i["name"])}"><p><strong>呼ぶとき</strong><br>{_rich(i["when"])}</p>'
-            f"<p><strong>すること</strong><br></p><ul>{do}</ul><p><strong>手に残るもの</strong><br>{_rich(i['keep'])}</p>"
+            f"<p><strong>すること</strong><br></p><ul>{do}</ul><p><strong>手に残るもの</strong><br>{_rich(i['keep'])}</p>{howto_lib_markup.look(i)}"
             f'<p><strong>もとにした見方</strong><br>{_rich(i["basis"])}</p></div>')
 
 

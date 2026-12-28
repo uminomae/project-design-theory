@@ -646,6 +646,20 @@ body.reader-flow .reader-article .peek__body img { max-width: 100%; height: auto
 body.reader-flow .reader-article .peek__foot { display: flex; justify-content: flex-end; padding: 8px 12px; border-top: 1px solid var(--glass-border-soft); }
 body.reader-flow .reader-article .peek__foot[hidden] { display: none; }
 body.reader-flow .reader-article .peek__go { min-height: 44px; padding: 0 16px; border: 1px solid var(--glass-border-faint); background: var(--glass-bg-faint); color: var(--navy); border-radius: 99px; font-size: 0.9rem; cursor: pointer; }
+body.reader-flow .reader-article :is(.peek__go, .peek__page)[hidden] { display: none; }
+/* 参照元（ほかのページのものを写した小窓の終わりに、もとのページの題と概要）と、写した図表のもと（2026-12-28） */
+body.reader-flow .reader-article .peek__src { margin-top: 20px; padding-top: 12px; border-top: 1px solid var(--glass-border-soft); }
+body.reader-flow .reader-article .peek__src p { margin: 0 0 6px; }
+body.reader-flow .reader-article .peek__src-label { font-size: 0.8rem; color: var(--gold); letter-spacing: 0.1em; }
+body.reader-flow .reader-article .peek__src-title { font-family: var(--sans); font-weight: 500; color: var(--navy); }
+body.reader-flow .reader-article .peek__src-text { font-size: 0.9rem; }
+body.reader-flow .reader-article .peek__from { flex: 1; align-self: center; min-width: 0; font-size: 0.85rem; line-height: 1.5; color: var(--navy); }
+body.reader-flow .reader-article .peek__from[hidden] { display: none; }
+body.reader-flow .reader-article .peek__page { flex: none; }
+body.reader-flow .reader-article .peek__look p > strong:first-child { font-family: var(--sans); font-weight: 500; color: var(--navy); letter-spacing: 0.04em; }
+body.reader-flow .reader-article .peek__look figure { margin: 0 0 8px; padding: 8px; }
+body.reader-flow .reader-article .peek__look figure img { display: block; width: auto; max-width: 100%; max-height: 62vh; margin: 0 auto; }
+body.reader-flow .reader-article .peek__look-from { font-size: 0.85rem; }
 body.reader-flow .reader-article .peek__body pre { max-width: 100%; overflow-x: auto; }
 /* ほかのページに一か所だけ書いた中身を小窓で呼ぶリンク（reader-import.js・2026-11-26・人類の man） */
 body.reader-flow .reader-article a.peek__go { display: inline-flex; align-items: center; text-decoration: none; }

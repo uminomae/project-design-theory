@@ -37,8 +37,10 @@
   var REMOTE_ONLY = !!(document.currentScript && document.currentScript.getAttribute('data-peek-mode') === 'remote');
   var T = EN
     ? { close: 'Close', prev: 'Back to the previous window', back: 'Back to where you were', dismiss: 'Hide', go: 'Go to this section',
+        src: 'Source', page: 'Open the page', look: 'Figure: ', from: 'From: ',
         link: 'Copy link', linkLabel: 'Copy a link that opens this window', copied: 'Copied' }
     : { close: '閉じる', prev: '一つ前の小窓へ戻る', back: '元の所へ戻る', dismiss: '隠す', go: 'この章へ移る',
+        src: '参照元', page: 'ページを移動して読む', look: '図表：', from: '図表のもと：',
         link: 'リンクをコピー', linkLabel: 'この小窓を開くリンクをコピーする', copied: 'コピーしました' };
   /* スマートフォンの共有の画面で「リンクをコピー」に使われる鎖の印と、写した後のチェックの印。印だけでは分かりにくいので文字を添える（2026-12-06） */
   var ICON_LINK = '<svg class="peek__link-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg>';
@@ -63,12 +65,24 @@
     '<button type="button" class="peek__link" hidden aria-label="' + T.linkLabel + '" title="' + T.linkLabel + '">' + linkFace(false) + '</button>' +
     '<button type="button" class="peek__close" aria-label="' + T.close + '">×</button></div>' +
     '<div class="peek__body"></div>' +
-    '<div class="peek__foot" hidden><button type="button" class="peek__go">' + T.go + ' →</button></div>';
+    '<div class="peek__foot" hidden><button type="button" class="peek__go">' + T.go + ' →</button><span class="peek__from" hidden></span><a class="peek__go peek__page" hidden>' + T.page + '</a></div>';
   host.appendChild(dlg);
   var titleEl = dlg.querySelector('.peek__title');
   var bodyEl = dlg.querySelector('.peek__body');
   var footEl = dlg.querySelector('.peek__foot');
   var opener = null, leadTarget = null;
+  /* 小窓の下の帯：ページの中の段なら「この章へ移る」、ほかのページのものなら「ページを移動して読む」（2026-12-28） */
+  var goBtn = dlg.querySelector('button.peek__go'), pageBtn = dlg.querySelector('.peek__page'), fromEl = dlg.querySelector('.peek__from');
+  var pageName = '';
+  function setPage(href, name) {
+    fromEl.textContent = href ? T.src + (EN ? ': ' : '：') + (name || '') : '';
+    fromEl.hidden = !href;
+    if (href) pageBtn.setAttribute('href', href); else pageBtn.removeAttribute('href');
+    pageBtn.hidden = !href;
+    pageName = name || '';
+    goBtn.hidden = !!href;
+    footEl.hidden = !href && !leadTarget;
+  }
 
   /* 1d. 小窓へのリンク：今開いている小窓の跳び先（'#id' か 'ページ.html#id'）を覚え、URL にして写す */
   var linkBtn = dlg.querySelector('.peek__link');
@@ -101,7 +115,7 @@
     if (!dlg.open) trail = [];
     else if (moved) trail = [];
     else {
-      var s = { title: titleEl.textContent, key: peekKey, lead: leadTarget, foot: footEl.hidden, top: bodyEl.scrollTop, frag: document.createDocumentFragment() };
+      var s = { title: titleEl.textContent, key: peekKey, lead: leadTarget, page: pageBtn.getAttribute('href'), name: pageName, top: bodyEl.scrollTop, frag: document.createDocumentFragment() };
       while (bodyEl.firstChild) s.frag.appendChild(bodyEl.firstChild);
       trail.push(s);
     }
@@ -114,7 +128,7 @@
     setKey(s.key);
     titleEl.textContent = s.title;
     leadTarget = s.lead;
-    footEl.hidden = s.foot;
+    setPage(s.page, s.name);
     bodyEl.innerHTML = '';
     bodyEl.appendChild(s.frag);
     bodyEl.scrollTop = s.top;
@@ -195,7 +209,7 @@
     setKey(el.id ? '#' + el.id : null);
     bodyEl.innerHTML = '';
     leadTarget = isLeadMark(el) ? el : null;
-    footEl.hidden = !leadTarget;
+    setPage(null);
     if (el.tagName === 'FIGURE') {
       var t = el.getAttribute('data-peek-title') || (el.querySelector('.jp-fig__title') || {}).textContent || '';
       titleEl.textContent = t.trim();
@@ -311,18 +325,99 @@
      （pjdhiro 2026-12-02：まとめは汎用的なものを一つ、modal で）。題は data-peek-title か、跳び先の
      data-peek-title。読めないとき・跳び先が無いときは、ふつうのリンクとしてそのページへ移る。 */
   var remoteCache = {};
-  function openRemote(a, from) {
-    var url = new URL(a.getAttribute('href'), location.href);
-    var id = decodeURIComponent(url.hash.slice(1));
-    url.hash = '';
-    var key = url.href;
+  function loadDoc(key) {
     if (!remoteCache[key]) {
       remoteCache[key] = fetch(key).then(function (r) {
         if (!r.ok) throw new Error(String(r.status));
         return r.text();
       }).then(function (t) { return new DOMParser().parseFromString(t, 'text/html'); });
     }
-    remoteCache[key].then(function (doc) {
+    return remoteCache[key];
+  }
+
+  /* 写したものから id を外し、写した先のページの中のリンク（#…）を、そのページへのリンクに直す */
+  function relink(k, doc, url) {
+    k.removeAttribute('id');
+    Array.prototype.forEach.call(k.querySelectorAll('[id]'), function (x) { x.removeAttribute('id'); });
+    Array.prototype.forEach.call(k.querySelectorAll('a[href^="#"]'), function (x) {
+      /* 跳び先が小窓で開く説明（data-peek）なら、写しの中からも、ページを移らずに小窓で開く（2026-12-28） */
+      var to = doc.getElementById(decodeURIComponent(x.getAttribute('href').slice(1)));
+      if (to && to.hasAttribute('data-peek')) { x.setAttribute('data-peek-remote', ''); x.classList.add('peek-link'); x.setAttribute('aria-haspopup', 'dialog'); }
+      x.setAttribute('href', url.pathname.split('/').pop() + x.getAttribute('href'));
+    });
+  }
+
+  function pageTitle(doc) {
+    var h = doc.querySelector('h1');
+    if (!h) return doc.title;
+    h = h.cloneNode(true);
+    Array.prototype.forEach.call(h.querySelectorAll('.reader-version'), function (x) { x.remove(); });
+    return h.textContent.trim();
+  }
+
+  /* 参照元（2026-12-28）：ほかのページのものを写した小窓の終わりに、そのページの題と概要を置く。概要は、もとのページの
+     「ざっくりいうと」の、何のページかと、今のところの答え（無ければ meta の説明）を読む。写しを手で持たない */
+  function addSource(doc, url) {
+    if (url.pathname === location.pathname) return;
+    var box = document.createElement('div');
+    box.className = 'peek__src';
+    var add = function (cls, text) { var p = document.createElement('p'); p.className = cls; p.textContent = text; box.appendChild(p); };
+    add('peek__src-label', T.src);
+    add('peek__src-title', pageTitle(doc));
+    var ps = Array.prototype.map.call(doc.querySelectorAll('.reader-lead[id$="-gist"] > p'), function (p) { return p.textContent.trim(); });
+    var ans = ps.filter(function (s, n) { return n > 0 && /^(今のところの答え|Answer for now)/.test(s); })[0];
+    var meta = doc.querySelector('meta[name="description"]');
+    if (!ps.length && meta) ps = [meta.getAttribute('content')];
+    if (ps[0]) add('peek__src-text', ps[0]);
+    if (ans) add('peek__src-text', ans);
+    bodyEl.appendChild(box);
+    setPage(url.pathname.split('/').pop(), pageTitle(doc));
+  }
+
+  /* 図表（2026-12-28）：やり方を助ける図や表が、このサイトのどこかにあれば、小窓の中に写して見せる。
+     行き先は、中身の中のリンク <a data-peek-look href="ページ.html#id"> か、呼ぶリンクの data-peek-look="ページ.html#id"。
+     読めないときは、中身の中のリンクはそのまま残す（押せば小窓で開く） */
+  function fillLooks(root, a) {
+    var jobs = Array.prototype.map.call(root.querySelectorAll('a[data-peek-look]'), function (x) {
+      return { href: x.getAttribute('href'), title: x.getAttribute('data-peek-title') || '', at: x.closest('p') || x };
+    });
+    var own = a && a.getAttribute('data-peek-look');
+    if (own) {
+      var hold = document.createElement('p');
+      root.appendChild(hold);
+      jobs.push({ href: own, title: '', at: hold });
+    }
+    jobs.forEach(function (j) {
+      var u = new URL(j.href, location.href), id = decodeURIComponent(u.hash.slice(1));
+      u.hash = '';
+      loadDoc(u.href).then(function (doc) {
+        var el = doc.getElementById(id);
+        if (!el || !j.at.parentNode) return;
+        var c = document.importNode(el, true), f = document.createElement('div'), h = document.createElement('p'), s = document.createElement('strong');
+        relink(c, doc, u);
+        f.className = 'peek__look';
+        s.textContent = T.look + (j.title || c.getAttribute('data-zoom-title') || '');
+        h.appendChild(s);
+        f.appendChild(h);
+        f.appendChild(c);
+        var from = document.createElement('p'), l = document.createElement('a');
+        from.className = 'peek__look-from';
+        l.href = u.pathname.split('/').pop() + '#' + id;
+        l.textContent = pageTitle(doc);
+        from.appendChild(document.createTextNode(T.from));
+        from.appendChild(l);
+        f.appendChild(from);
+        j.at.parentNode.replaceChild(f, j.at);
+      }).catch(function () { delete remoteCache[u.href]; if (own && j.at.parentNode && !j.at.firstChild) j.at.remove(); });
+    });
+  }
+
+  function openRemote(a, from) {
+    var url = new URL(a.getAttribute('href'), location.href);
+    var id = decodeURIComponent(url.hash.slice(1));
+    url.hash = '';
+    var key = url.href;
+    loadDoc(key).then(function (doc) {
       var el = id && doc.getElementById(id);
       if (!el) { location.href = a.href; return; }
       keepPrev();
@@ -330,7 +425,7 @@
       setKey(a.getAttribute('href'));
       bodyEl.innerHTML = '';
       leadTarget = null;
-      footEl.hidden = true;
+      setPage(null);
       titleEl.textContent = a.getAttribute('data-peek-title') || el.getAttribute('data-peek-title') || '';
       var k;
       if (/^H[2-6]$/.test(el.tagName)) {
@@ -363,15 +458,10 @@
         Array.prototype.slice.call(k.children).forEach(function (c) { if (c.tagName !== 'SUMMARY') plain.appendChild(c); });
         k = plain;
       }
-      Array.prototype.forEach.call(k.querySelectorAll('[id]'), function (x) { x.removeAttribute('id'); });
-      /* 写した先のページの中のリンク（#…）は、そのページへのリンクに直す */
-      Array.prototype.forEach.call(k.querySelectorAll('a[href^="#"]'), function (x) {
-        /* 跳び先が小窓で開く説明（data-peek）なら、写しの中からも、ページを移らずに小窓で開く（2026-12-28） */
-        var to = doc.getElementById(decodeURIComponent(x.getAttribute('href').slice(1)));
-        if (to && to.hasAttribute('data-peek')) { x.setAttribute('data-peek-remote', ''); x.classList.add('peek-link'); x.setAttribute('aria-haspopup', 'dialog'); }
-        x.setAttribute('href', url.pathname.split('/').pop() + x.getAttribute('href'));
-      });
+      relink(k, doc, url);
       bodyEl.appendChild(k);
+      fillLooks(bodyEl, a);
+      addSource(doc, url);
       opener = from;
       if (typeof dlg.showModal === 'function') { if (!dlg.open) dlg.showModal(); } else dlg.setAttribute('open', '');
       document.documentElement.classList.add('peek-open');

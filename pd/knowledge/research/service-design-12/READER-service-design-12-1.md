@@ -178,9 +178,9 @@
 
 #### すること
 
-1. <a href="project-pattern-facade.html#3-つなぐ--関係のあるものを線で結ぶ" data-peek-remote>関係のあるものを、線で結ぶ</a>
-2. <a href="project-pattern-facade.html#4-名付ける--線に関係の名前を付ける" data-peek-remote>線に、関係の名前を付ける</a>
-3. <a href="project-pattern-facade.html#6-持ち上げる--しっくりくるものを上に置く" data-peek-remote>しっくりくるものを、上に置く</a>
+1. <a href="project-pattern-facade.html#3-つなぐ--関係のあるものを線で結ぶ" data-peek-remote data-peek-look="project-pattern-facade.html#ppf-six">関係のあるものを、線で結ぶ</a>
+2. <a href="project-pattern-facade.html#4-名付ける--線に関係の名前を付ける" data-peek-remote data-peek-look="project-pattern-facade.html#ppf-six">線に、関係の名前を付ける</a>
+3. <a href="project-pattern-facade.html#6-持ち上げる--しっくりくるものを上に置く" data-peek-remote data-peek-look="project-pattern-facade.html#ppf-six">しっくりくるものを、上に置く</a>
 4. <!--S12:whom-->
 5. 利用者と、利用者に直に接している人に見せて、実際と違う所を直してもらう
 

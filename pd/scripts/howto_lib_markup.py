@@ -26,6 +26,18 @@ def _list(i, tag):
     return f"<{tag}>" + "".join(f"<li>{_e(x)}</li>" for x in i["do"]) + f"</{tag}>"
 
 
+def look(i):
+    """助けになる図表への行。小窓の中では、reader-peek.js がもとの図表に置き換える（data-peek-look）"""
+    if not i.get("look"):
+        return ""
+    page, tid = i["look"]["to"].split(".html#")
+    src = ROOT / f"knowledge/research/{page}/READER-{page}.md"
+    n = src.read_text(encoding="utf-8").count(f'id="{tid}"') if src.exists() else 0
+    if n != 1:
+        raise SystemExit(f"HOWTO：look の行き先 {i['look']['to']} の id が、原稿に {n} 個ある（一つだけ要る）")
+    return f'<p><a href="{i["look"]["to"]}" data-peek-remote data-peek-look data-peek-title="{_e(i["look"]["title"])}">図表：{_e(i["look"]["title"])}</a></p>'
+
+
 def expand(md):
     """印を置き換える。戻り値は (md, 日付を取るファイルの並び)。リンクだけのページは、JSON の日付を取らない。"""
     if "<!--HOWTO" not in md:
@@ -53,7 +65,7 @@ def expand(md):
             return _list(i, "ul")
         if kind == "-ITEM":
             return (f'<details class="ps-sub" id="howto-{name}" data-peek><summary>{_e(i["name"])}</summary>{_list(i, "ol")}'
-                    f'<p><strong>手に残るもの</strong><br>{_e(i["keep"])}</p></details>')
+                    f'<p><strong>手に残るもの</strong><br>{_e(i["keep"])}</p>{look(i)}</details>')
         return f'<a href="{page}.html#howto-{name}" data-peek-remote>{_e(label or i["name"])}</a>'
 
     return MARK.sub(rep, md), [DATA] if any(k for k, *_ in marks) else []
