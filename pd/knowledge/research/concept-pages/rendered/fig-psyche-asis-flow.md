@@ -1,5 +1,5 @@
 <figure class="glow-card reader-figure concept-figure" id="fig-psyche-asis-flow" data-zoom data-zoom-title="心の現状分析手法の五つの見方どうしの関係">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family='"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif' role="group" aria-label="心の現状分析手法の図。番号の箱は、それぞれの見方の解説の章へのリンク。縦は心の層で、下から身体や心の信号・感情や認知の処理・思考や言葉。横は左が自分（見る側）、右が相手（見る先）で、あいだに境の点線がある。自分の側の左に、1 初期化する（止観。見る側の心を落ち着いた基準に整え、そのずれとして変化を見る。まず観る、が土台）の縦の帯があり、身体や心の信号と感情や認知の処理にかかり、思考や言葉へ少しはみ出す。思考や言葉の層には、左から 5 モデル化する（力動の三つの軸に単純化する。悪と弱・防衛と制御・自と他）、4 要因に分ける（現象を内と外に分けて推測する。内は穴・耐性、外は圧）、3 照らし合わせる（言葉や行動を、エニアグラムの型とレベルに照らす。型＝どの穴を守るか）が並ぶ。3 の型から 4 の穴へ矢印、4 と 5 のあいだに「＝」。3 から相手の思考や言葉の層の「相手の言葉や行動（見えるもの）」へ「3 で見る」の矢印、4 から相手の感情や認知の処理の層の「相手の心で起きていること（穴 → 防衛と制御 → 自と他）」へ「4 で見る」の点線。2 溶け込むは自分の信号の層にあり、境をまたいで相手の信号へ溶け込み、戻る弧に「戻れること → 耐性」と添える（相手を見るときだけ。境を薄くして溶け込み、戻って、分けて見る）。右端の外部（状況・出来事）から圧の矢印がかかる。下に、五つの見方は手順ではなく重ねて使い、自分の心を見るときは 2 を外した四つ、対処は対処の章へ、と書く。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family='"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif' role="group" aria-label="心の現状分析手法の図。番号の箱は、それぞれの見方の解説の章へのリンク。縦は心の層で、下から身体や心の信号・感情や認知の処理・思考や言葉。横は左が自分（見る側）、右が相手（見る先）で、あいだに境の点線がある。自分の側の左に、1 初期化する（止観。見る側の心を落ち着いた基準に整え、そのずれとして変化を見る。まず観る、が土台）の縦の帯があり、身体や心の信号と感情や認知の処理にかかり、思考や言葉へ少しはみ出す。思考や言葉の層には、左から 5 力動で見る（心の動きを、三つの軸に単純化する。悪と弱・防衛と制御・自と他）、4 要因に分ける（現象を内と外に分けて推測する。内は穴・耐性、外は圧）、3 照らし合わせる（言葉や行動を、エニアグラムの型とレベルに照らす。型＝どの穴を守るか）が並ぶ。3 の型から 4 の穴へ矢印、4 と 5 のあいだに「＝」。3 から相手の思考や言葉の層の「相手の言葉や行動（見えるもの）」へ「3 で見る」の矢印、4 から相手の感情や認知の処理の層の「相手の心で起きていること（穴 → 防衛と制御 → 自と他）」へ「4 で見る」の点線。2 溶け込むは自分の信号の層にあり、境をまたいで相手の信号へ溶け込み、戻る弧に「戻れること → 耐性」と添える（相手を見るときだけ。境を薄くして溶け込み、戻って、分けて見る）。右端の外部（状況・出来事）から圧の矢印がかかる。下に、五つの見方は手順ではなく重ねて使い、自分の心を見るときは 2 を外した四つ、対処は対処の章へ、と書く。">
 <defs><marker id="a-1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1f2937"/></marker><marker id="s-1f2937" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#1f2937"/></marker><marker id="a-2e3a6e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2e3a6e"/></marker><marker id="s-2e3a6e" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#2e3a6e"/></marker><marker id="a-b0367a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b0367a"/></marker><marker id="s-b0367a" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#b0367a"/></marker><marker id="a-c9692c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c9692c"/></marker><marker id="s-c9692c" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#c9692c"/></marker></defs>
 <style>.paf-link{cursor:pointer}.paf-link:hover rect,.paf-link:focus rect{fill-opacity:.2}.paf-link:hover text,.paf-link:focus text{text-decoration:underline}</style>
 <rect width="1200" height="630" fill="#ffffff"/>
@@ -33,13 +33,13 @@
 <text x="212" y="414" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">変化を見る</text>
 <text x="212" y="434" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">まず観る ― 土台</text>
 </a>
-<a class="paf-link" href="psyche-asis.html#pa-axes"><title>モデル化する：解説の章へ</title>
+<a class="paf-link" href="psyche-asis.html#pa-axes"><title>力動で見る：解説の章へ</title>
 <rect x="200" y="128" width="150" height="118" rx="10" fill="#2e3a6e" fill-opacity=".07" stroke="#2e3a6e" stroke-width="1.6"/>
 <circle cx="218" cy="148" r="11" fill="#2e3a6e"/>
 <text x="218" y="153" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
-<text x="236" y="154" font-size="16" font-weight="700" fill="#2e3a6e" text-anchor="start">モデル化する</text>
-<text x="212" y="176" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">力動の三つの軸に</text>
-<text x="212" y="195" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">単純化する</text>
+<text x="236" y="154" font-size="16" font-weight="700" fill="#2e3a6e" text-anchor="start">力動で見る</text>
+<text x="212" y="176" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">心の動きを見る</text>
+<text x="212" y="195" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">（三つの軸）</text>
 <text x="212" y="214" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">悪と弱・防衛と</text>
 <text x="212" y="233" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">制御・自と他</text>
 </a>
@@ -105,6 +105,6 @@
 
 <details open><summary>図の解説</summary>
 
-<ul><li>縦は心の層です。下から、身体や心の信号、感情や認知の処理、思考や言葉と並びます。横は、左が自分（見る側）、右が相手（見る先）です。</li><li><a href="psyche-asis.html#pa-zero">1 初期化する</a>（止観）は、自分の側の縦の帯です。見る側の心を落ち着いた基準に整え、そこからのずれとして変化を見ます。ほかの四つの土台です。</li><li><a href="psyche-asis.html#pa-merge">2 溶け込む</a>は、相手を見るときだけ使います。境を薄くして相手に溶け込み、戻ってから分けて見ます。戻れることは、耐性の一つです。</li><li><a href="psyche-asis.html#pa-81">3 照らし合わせる</a>は、相手の言葉や行動のように見えるものを、発達段階や性格の守りたい穴に照らします。</li><li><a href="psyche-asis.html#pa-load">4 要因に分ける</a>は、相手の心で起きている見えないこと（守りたい穴 → 防衛と制御 → 自と他）を推測します。推測は、内（守りたい穴・耐性）と外（圧）に分けて行います。</li><li><a href="psyche-asis.html#pa-axes">5 モデル化する</a>は、推測したものを、力動の三つの軸（悪と弱・防衛と制御・自と他）に単純化します。</li><li>五つは手順ではなく、重ねて使います。自分の心を見るときは、2 を外した四つで見ます。このとき、見る先も自分です。</li></ul>
+<ul><li>縦は心の層です。下から、身体や心の信号、感情や認知の処理、思考や言葉と並びます。横は、左が自分（見る側）、右が相手（見る先）です。</li><li><a href="psyche-asis.html#pa-zero">1 初期化する</a>（止観）は、自分の側の縦の帯です。見る側の心を落ち着いた基準に整え、そこからのずれとして変化を見ます。ほかの四つの土台です。</li><li><a href="psyche-asis.html#pa-merge">2 溶け込む</a>は、相手を見るときだけ使います。境を薄くして相手に溶け込み、戻ってから分けて見ます。戻れることは、耐性の一つです。</li><li><a href="psyche-asis.html#pa-81">3 照らし合わせる</a>は、相手の言葉や行動のように見えるものを、発達段階や性格の守りたい穴に照らします。</li><li><a href="psyche-asis.html#pa-load">4 要因に分ける</a>は、相手の心で起きている見えないこと（守りたい穴 → 防衛と制御 → 自と他）を推測します。推測は、内（守りたい穴・耐性）と外（圧）に分けて行います。</li><li><a href="psyche-asis.html#pa-axes">5 力動で見る</a>は、推測したものがどう動くかを、三つの軸（悪と弱・防衛と制御・自と他）に単純化します。</li><li>五つは手順ではなく、重ねて使います。自分の心を見るときは、2 を外した四つで見ます。このとき、見る先も自分です。</li></ul>
 
 </details>
