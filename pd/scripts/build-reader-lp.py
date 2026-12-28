@@ -937,7 +937,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 素朴なテスト駆動開発（アダプタ・題は仮・工事中・noindex・2026-12-28）
+        # テスト駆動開発を、広義のテスト駆動開発につなぐ（アダプタ・題は仮・工事中・noindex・2026-12-28）
         ROOT / "knowledge/research/project-tdd/READER-project-tdd.md",
         ROOT / "scripts/reader-project-tdd-template.html",
         ROOT / "reader/project-tdd.html",

@@ -11,7 +11,7 @@
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「素朴なテスト駆動開発」のページです。ソフトウェアのテスト駆動開発を、広い意味で受けて、プロジェクトデザインの言葉に読み替えるページ（工事中）。決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方を、素朴なテスト駆動開発と呼ぶ。自動テストを先に書く狭い意味も残し、広い言い方と手順の歴史、手順に書くとこぼれるもの、ファサードの作り方との重なりと違い、呼べない所を並べる。名前は仮で、ソフトウェア開発で決まった用語ではない。つなぎ方と段階の表の推測は Claude。
+この文書は「テスト駆動開発を、広義のテスト駆動開発につなぐ」のページです。「テスト駆動開発」を、このサイトの「広義のテスト駆動開発」につなぐページ（工事中）。広義とは、決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方。作る前にテストがあるか、合うかを見分けるのがプログラムか人かで境界線を引き、狭義・受け入れ・問いが先・素朴の四つに名前を付けて並べる。狭義と受け入れは、合うかを決めるものが作る前に書いてある。問いが先は、確かめる問いだけが先にある。素朴は、書いたテストが先に無く、しっくり感で見分ける。素朴は広義の一種で、広義の言い換えではない。受け入れテスト駆動開発は業界で使われる名前、ほかの三つはこのサイトの仮の名前。どの種類をほかのページのどこへつなぐかは、まだ決めていない。境界線と分け方は Claude の案。
   文責は Claude。
   ============================================================================
 -->
@@ -36,22 +36,28 @@
     <meta name="pd-page-status" content="draft">
     <meta name="pd-knowledge-type" content="adapter">
     <meta name="pd-dita-type" content="concept">
-    <meta name="pd-dita-note" content="読む：テスト駆動開発の広い意味を、進め方の作り方に当てて並べる説明。読み手が手順を行う形ではない">
-    <meta name="pd-adapts-hub" content="決めて、確かめて、次を決める">
-    <meta name="pd-adapts-members" content="狭い意味のテスト駆動開発 | 受け入れテスト駆動開発 | reader/project-pattern-facade.html">
-    <meta name="pd-adapts-ground" content="same-form | 決めてから、それでよかったかが返り、それで次を決める輪が、自動テストで進める開発にも、入口の言葉を見つける作り方にもある">
-    <title>素朴なテスト駆動開発 | Project Design</title>
+    <meta name="pd-dita-note" content="読む：テスト駆動開発の種類を見分ける境界線と、種類ごとの名前の説明。読み手が手順を行う形ではない">
+    <meta name="pd-adapts-hub" content="広義のテスト駆動開発">
+    <meta name="pd-adapts-members" content="reader/test-driven-development.html | 受け入れテスト駆動開発 | 問いが先のテスト駆動開発 | 素朴なテスト駆動開発">
+    <meta name="pd-adapts-ground" content="same-word | テスト駆動開発という一つの語が、テストが先にあるものにも、先に無いものにも使われうるので、境界線を引いて名前で読み分ける">
+    <title>テスト駆動開発を、広義のテスト駆動開発につなぐ | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/project-tdd.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
-    <meta name="description" content="ソフトウェアのテスト駆動開発を、広い意味で受けて、プロジェクトデザインの言葉に読み替えるページ（工事中）。決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方を、素朴なテスト駆動開発と呼ぶ。自動テストを先に書く狭い意味も残し、広い言い方と手順の歴史、手順に書くとこぼれるもの、ファサードの作り方との重なりと違い、呼べない所を並べる。名前は仮で、ソフトウェア開発で決まった用語ではない。">
-    <meta property="og:title" content="素朴なテスト駆動開発">
-    <meta property="og:description" content="ソフトウェアのテスト駆動開発を、広い意味で受けて、プロジェクトデザインの言葉に読み替えるページ（工事中）。決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方を、素朴なテスト駆動開発と呼ぶ。自動テストを先に書く狭い意味も残し、広い言い方と手順の歴史、手順に書くとこぼれるもの、ファサードの作り方との重なりと違い、呼べない所を並べる。名前は仮で、ソフトウェア開発で決まった用語ではない。">
+    <meta name="description" content="「テスト駆動開発」を、このサイトの「広義のテスト駆動開発」につなぐページ（工事中）。広義とは、決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方。作る前にテストがあるか、合うかを見分けるのがプログラムか人かで境界線を引き、狭義・受け入れ・問いが先・素朴の四つに名前を付けて並べる。">
+    <meta property="og:title" content="テスト駆動開発を、広義のテスト駆動開発につなぐ">
+    <meta property="og:description" content="「テスト駆動開発」を、このサイトの「広義のテスト駆動開発」につなぐページ（工事中）。広義とは、決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方。作る前にテストがあるか、合うかを見分けるのがプログラムか人かで境界線を引き、狭義・受け入れ・問いが先・素朴の四つに名前を付けて並べる。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/project-tdd.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="素朴なテスト駆動開発">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/project-tdd.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="広義のテスト駆動開発と、四つの種類の図">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/project-tdd.png">
+    <meta name="twitter:title" content="テスト駆動開発を、広義のテスト駆動開発につなぐ">
+    <meta name="twitter:description" content="「テスト駆動開発」を、このサイトの「広義のテスト駆動開発」につなぐページ（工事中）。広義とは、決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方。作る前にテストがあるか、合うかを見分けるのがプログラムか人かで境界線を引き、狭義・受け入れ・問いが先・素朴の四つに名前を付けて並べる。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-28">
     <meta property="article:modified_time" content="<!--UPDATED-->">
@@ -67,9 +73,9 @@
       "@graph": [
         {
           "@type": "Article",
-          "headline": "素朴なテスト駆動開発",
-          "description": "ソフトウェアのテスト駆動開発を、広い意味で受けて、プロジェクトデザインの言葉に読み替えるページ（工事中）。決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方を、素朴なテスト駆動開発と呼ぶ。自動テストを先に書く狭い意味も残し、広い言い方と手順の歴史、手順に書くとこぼれるもの、ファサードの作り方との重なりと違い、呼べない所を並べる。名前は仮で、ソフトウェア開発で決まった用語ではない。",
-          "keywords": "テスト駆動開発, TDD, テストオラクル, 受け入れテスト駆動開発, ファサード, しっくり感, 対象化, 発達段階, アダプタ, プロジェクトデザイン論",
+          "headline": "テスト駆動開発を、広義のテスト駆動開発につなぐ",
+          "description": "「テスト駆動開発」を、このサイトの「広義のテスト駆動開発」につなぐページ（工事中）。広義とは、決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方。作る前にテストがあるか、合うかを見分けるのがプログラムか人かで境界線を引き、狭義・受け入れ・問いが先・素朴の四つに名前を付けて並べる。",
+          "keywords": "テスト駆動開発, TDD, 広義のテスト駆動開発, 狭義のテスト駆動開発, 受け入れテスト駆動開発, テストオラクル, しっくり感, アダプタ, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/project-tdd.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/project-tdd.html",
           "inLanguage": "ja",
@@ -92,7 +98,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「素朴なテスト駆動開発」のページです。ソフトウェアのテスト駆動開発を、広い意味で受けて、プロジェクトデザインの言葉に読み替えるページ（工事中）。決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方を、素朴なテスト駆動開発と呼ぶ。自動テストを先に書く狭い意味も残し、広い言い方と手順の歴史、手順に書くとこぼれるもの、ファサードの作り方との重なりと違い、呼べない所を並べる。名前は仮で、ソフトウェア開発で決まった用語ではない。</p>
+        <p>これは「テスト駆動開発を、広義のテスト駆動開発につなぐ」のページです。「テスト駆動開発」を、このサイトの「広義のテスト駆動開発」につなぐページ（工事中）。広義とは、決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方。作る前にテストがあるか、合うかを見分けるのがプログラムか人かで境界線を引き、狭義・受け入れ・問いが先・素朴の四つに名前を付けて並べる。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -102,18 +108,18 @@
                 <!--LAST-REVIEW--><br>
                 <!--STATUS--><br>
                 <!--SOURCE--><br>
-                注記：名前は仮です。
+                注記：工事中です。種類の名前は仮です。
             </div>
             <header class="reader-hero">
-                <h1>素朴なテスト駆動開発</h1>
-                <p class="reader-subtitle">決めて、確かめて、次を決める</p>
+                <h1>テスト駆動開発を、広義のテスト駆動開発につなぐ</h1>
+                <p class="reader-subtitle">テストが先にあるかで見分け、種類ごとに名前を付ける</p>
             </header>
             <article class="reader-article prose-block">
 <!--BODY-->
             </article>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
-                <a href="project-pattern-facade.html">プロジェクトのデザインパターン：ファサード</a> ・
+                <a href="test-driven-development.html">テスト駆動開発とは</a> ・
                 <a href="asis-tobe-loops.html">プロジェクトデザインフローの作り方</a> ・
                 <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
             </footer>

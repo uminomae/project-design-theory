@@ -26,6 +26,7 @@ PAGES = {
     "project-pattern-adapter": ("アダプター", "uml-project-pattern-adapter"),
     "metadesign-names": ("名前で読み分ける", "uml-metadesign-names"),
     "saintification": ("聖人化", "uml-saintification"),
+    "project-tdd": ("広義のテスト駆動開発", "uml-project-tdd"),
     "decision-guide": ("意思決定のやり方", "uml-decision-guide"),
 }
 # 語と定義の箱だけで作る概念ページ：台帳 concept-pages.json の concept のうち、次の二つを除いた全部（語は題から取る）

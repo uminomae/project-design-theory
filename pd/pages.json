@@ -2992,7 +2992,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.013",
+   "version": "1.014",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
@@ -7850,38 +7850,36 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/project-tdd.html",
    "path": "pd/reader/project-tdd.html",
-   "title": "素朴なテスト駆動開発 | Project Design",
+   "title": "テスト駆動開発を、広義のテスト駆動開発につなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.004",
+   "version": "1.005",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html"
    ],
    "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/agile.html",
     "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
     "https://uminomae.github.io/project-design-theory/reader/decision-guide.html",
-    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
-    "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html",
-    "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
-    "https://uminomae.github.io/project-design-theory/reader/mind-in-thinking.html",
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html",
     "https://uminomae.github.io/project-design-theory/reader/test-driven-development.html"
    ],
    "adapts": {
-    "hub": "決めて、確かめて、次を決める",
+    "hub": "広義のテスト駆動開発",
     "members": [
-     "狭い意味のテスト駆動開発",
+     "https://uminomae.github.io/project-design-theory/reader/test-driven-development.html",
      "受け入れテスト駆動開発",
-     "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html"
+     "問いが先のテスト駆動開発",
+     "素朴なテスト駆動開発"
     ],
     "ground": {
-     "kind": "same-form",
-     "note": "決めてから、それでよかったかが返り、それで次を決める輪が、自動テストで進める開発にも、入口の言葉を見つける作り方にもある"
+     "kind": "same-word",
+     "note": "テスト駆動開発という一つの語が、テストが先にあるものにも、先に無いものにも使われうるので、境界線を引いて名前で読み分ける"
     }
    }
   },
@@ -10547,7 +10545,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.002",
+   "version": "1.003",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",

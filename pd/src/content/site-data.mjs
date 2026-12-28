@@ -467,7 +467,7 @@ export const TRANSLATIONS = {
     "shelfItem.shelfSituationAnalysis": "現状分析のやり方を見るページ",
     "shelfItem.shelfProjectPatterns": "プロジェクトのデザインパターンを見るページ",
     "shelfItem.projectPatternAdapter": "プロジェクトのデザインパターン：アダプター",
-    "shelfItem.projectTdd": "素朴なテスト駆動開発（🚧 工事中）",
+    "shelfItem.projectTdd": "テスト駆動開発を、広義のテスト駆動開発につなぐ（🚧 工事中）",
     "shelfItem.projectPatternFacade": "プロジェクトのデザインパターン：ファサード",
     "shelfItem.designRules": "プロジェクトデザインの方法のデザイン",
     "shelfItem.whatToUseWhen": "こんなときは（🚧 工事中）",
