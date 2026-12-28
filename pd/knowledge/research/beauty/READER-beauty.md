@@ -42,6 +42,13 @@
 
 <!--PART:第一部|美は、どこにあるか-->
 
+## 美を、一旦どう定義するか
+
+<!--CP:definition-->
+<!--OPEN-->
+
+🚧 工事中です。
+
 ## 美は、物にあるのか、見る人にあるのか
 
 <!--OPEN-->
@@ -76,6 +83,20 @@
 出典：Hume, D. (1757) "Of the Standard of Taste", *Four Dissertations*, pp.203–240（パブリックドメイン。[1757 年の初版の Wikisource の翻刻](https://en.wikisource.org/wiki/Four_Dissertations/Of_the_Standard_of_Taste)で本文照合済。pp.208–209・229）。訳は Claude。
 
 </details>
+
+## 美という語は、どこから来たか
+
+<!--CP:origin-->
+<!--OPEN-->
+
+🚧 工事中です。
+
+## なぜ、美という語が切り出されたのか
+
+<!--CP:why-cut-out-->
+<!--OPEN-->
+
+🚧 工事中です。
 
 ## 数学者が、いちばん美しいと呼んできた式
 
@@ -267,6 +288,20 @@ Aquilina, M. (2011) "'Let me (not) read you': Countersigning Shakespeare's Sonne
 <!--UML:assoc Love駆動開発 | 何でないかで語る・引き寄せる力-->
 
 pjdhiro の言う原点 0 と、これらの見立てがどう関わるかは、まだ見ていません。
+
+## 創造の5段階にあてはめると
+
+<!--CP:five-stages-->
+<!--OPEN-->
+
+🚧 工事中です。
+
+## 発達の段階によって、どう受け取られうるか
+
+<!--CP:stage-reception-->
+<!--OPEN-->
+
+🚧 工事中です。
 
 <!--PART:巻末-->
 

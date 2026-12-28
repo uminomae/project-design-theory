@@ -71,7 +71,8 @@
         "definition": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "in-this-site": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "how-made": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
-        "why-cut-out": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+        "why-cut-out": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"}
       }
     },
     {
@@ -86,7 +87,13 @@
       "override": {
         "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "shadow-details": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
-        "in-this-site": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+        "in-this-site": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "summary": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "open-questions": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "how-made": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"}
       }
     },
     {
@@ -185,7 +192,14 @@
       "override": {
         "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "origin": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
-        "in-this-site": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+        "in-this-site": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "summary": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "definition": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "open-questions": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "how-made": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"}
       }
     },
     {
@@ -257,7 +271,11 @@
         "origin": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "shadow-details": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "definition": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
-        "how-made": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+        "how-made": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "in-this-site": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"}
       }
     },
     {
@@ -316,7 +334,11 @@
         "origin": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "definition": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
-        "in-this-site": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+        "in-this-site": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "how-made": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"}
       }
     },
     {
@@ -408,7 +430,6 @@
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "yes", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
         "origin": {"value": "partial", "note": "pjdhiro が使い始めた来歴だけ。語の来歴（研究の語との関係）はまだ（2026-12-12）"},
-        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-12。情報処理とはと同じ作りに組み直した）"},
         "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-12。情報処理とはと同じ作りに組み直した）"},
         "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-12。情報処理とはと同じ作りに組み直した）"}
       }
@@ -457,7 +478,12 @@
         "summary": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
-        "in-this-site": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+        "in-this-site": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "definition": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"}
       }
     },
     {
@@ -522,7 +548,11 @@
         "origin": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "definition": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
-        "in-this-site": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+        "in-this-site": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "how-made": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"}
       }
     },
     {
@@ -538,7 +568,12 @@
         "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "definition": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
-        "in-this-site": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+        "in-this-site": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "summary": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "open-questions": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "how-made": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"}
       }
     },
     {
@@ -555,7 +590,11 @@
         "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "definition": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "in-this-site": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
-        "stage-reception": {"value": "yes", "note": "段階の論そのものが主題。WORD-TABLE は無い"}
+        "stage-reception": {"value": "yes", "note": "段階の論そのものが主題。WORD-TABLE は無い"},
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
+        "how-made": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"}
       }
     },
     {
@@ -736,8 +775,7 @@
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "yes", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
         "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-13）"},
-        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-13）"},
-        "stage-reception": {"value": "no", "note": "原典の記述の表はあるが、受け取られ方の推測は「🚧 工事中」（2026-12-13）"}
+        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-13）"}
       }
     },
     {
@@ -921,18 +959,12 @@
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
-        "answer": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-16）"},
         "summary": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-16）"},
-        "sayings": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-16）"},
-        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-16）"},
         "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-16）"},
-        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-16）"},
         "definition": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-16）"},
         "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-16）"},
         "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-16）"},
-        "open-questions": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-16）"},
-        "how-made": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-16）"},
-        "sources": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-16）"}
+        "open-questions": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-16）"}
       }
     },
     {
@@ -1036,9 +1068,7 @@
       "override": {
         "misreadings": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-10）"},
         "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-10）"},
-        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-10）"},
-        "how-made": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-10）"},
-        "sources": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-10）"}
+        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-10）"}
       }
     },
     {
@@ -1210,7 +1240,6 @@
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
         "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
-        "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
         "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
         "sayings": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
         "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"}

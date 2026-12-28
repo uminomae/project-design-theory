@@ -7,6 +7,7 @@
 - つながり（関連）：「美駆動思考」「Love駆動開発」
 - 区別するもの：「理解」
 - 下位の組（三つの美）：「数式の美」「理論の美」「寂び」
+- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -25,9 +26,18 @@
 <polyline points="687.9,70 687.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M679.9,94.0 L687.9,110 L695.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="697.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="612.9" y1="178" x2="1067.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="630.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">ありか = 物か、見る人か（古い問い）</text>
-<text x="630.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">脳の働き = 絵や音楽の美と同じ所</text>
-<text x="630.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">考えへの働き = 新しい考えを選び、引き寄せる</text>
+<a class="uml-link" href="#美を一旦どう定義するか" aria-label="性質「ありか」の章へ"><title>性質「ありか」の章へ</title>
+<rect class="uml-link__hit" x="618.9" y="185" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="630.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">ありか = 物か、見る人か（古い問い）</text>
+</a>
+<a class="uml-link" href="#美を一旦どう定義するか" aria-label="性質「脳の働き」の章へ"><title>性質「脳の働き」の章へ</title>
+<rect class="uml-link__hit" x="618.9" y="241" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="630.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">脳の働き = 絵や音楽の美と同じ所</text>
+</a>
+<a class="uml-link" href="#美を一旦どう定義するか" aria-label="性質「考えへの働き」の章へ"><title>性質「考えへの働き」の章へ</title>
+<rect class="uml-link__hit" x="618.9" y="297" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="630.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">考えへの働き = 新しい考えを選び、引き寄せる</text>
+</a>
 <a class="uml-link" href="#美は物にあるのか見る人にあるのか" aria-label="性質「基準」の章へ"><title>性質「基準」の章へ</title>
 <rect class="uml-link__hit" x="618.9" y="353" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="630.9" y="387" font-size="19" text-anchor="start" fill="#0f172a">基準 = 批評家たちの一致した評決</text>
@@ -51,6 +61,16 @@
 <text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">理解</text>
 <text x="256" y="227.0" font-size="15" text-anchor="start" fill="#334155">«区別» 理解の度合いと別</text>
 <polyline points="612.9,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
+<path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
+</a>
+<polyline points="1067.1,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+</a>
+<polyline points="1067.1,154 1144,154 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <polyline points="840,504 840.0,484.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,468 L848.0,484.0 L832.0,484.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="496" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 三つの美</text>
 <line x1="570.0" y1="504" x2="1110.0" y2="504" stroke="#6d28d9" stroke-width="2"/>
