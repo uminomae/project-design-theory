@@ -5066,25 +5066,25 @@
       "zoom_title": "受容の読み替えの図"
     },
     {
-      "id": "ability-as-output-uml",
-      "page": "ability-as-output",
-      "anchor": "READER-ability-as-output.md の UML の印の近く（段 6・ページに開いて置く）",
-      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "id": "surrounding-power-definition",
+      "page": "surrounding-power",
+      "anchor": "READER-surrounding-power.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "「周囲の力」が何かを、一枚で見せる（今の答えと一旦の定義に合わせる）",
       "prompt": null,
       "inputs": [
-        "READER-ability-as-output.md の UML の印と表・章"
+        "READER-surrounding-power.md の UML の印（<!--UML:…-->）"
       ],
       "status": "live",
-      "image": "../assets/img/uml-ability-as-output.svg",
-      "alt": "«interface» 個人の能力に見えるものを、どう見るか、の図。操作は三つ：力はどこにあるか・周囲の環境は何をするか・成果が落ちたとき、何を見るか。二つの見方（辞書と事典の能力、環境の力も入った能力）が、点線と白い三角で、この約束を満たす。",
-      "caption": "個人の能力に見えるものをどう見るかを答える約束と、二つの見方（表と章から描いた図）",
+      "image": "../assets/img/concept-surrounding-power-definition.svg",
+      "alt": "中央に「周囲の力」のクラスがあります。性質は、「来る所」（仲間・職場・役など、本人の周囲）と「見え方」（外からは、個人の能力に見える）です。「能力」（辞書と事典では、その人の中にある力）と区別する線が伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める制約の注が一つあります：「環境がすべてだ、と読まない」。",
+      "caption": "「周囲の力」を、「能力」と見分ける（ページの印から描いた図）",
       "reading": null,
-      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
-      "updated": "2026-12-27",
-      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-28",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
       "inline": true,
       "from_uml": true,
-      "zoom_title": "能力の二つの見方の図"
+      "zoom_title": "周囲の力のクラス図"
     }
   ]
 }

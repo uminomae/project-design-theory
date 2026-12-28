@@ -1,8 +1,9 @@
-# 個人の能力を、周囲の環境の力につなぐ
+# 「周囲の力」とは
 
-正本は `READER-ability-as-output.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-ability-as-output-template.html`）→ `pd/reader/ability-as-output.html`。種類はアダプタ。題はアダプタの決まりの形（つなぐ元＝個人の能力、つなぐ先＝周囲の環境の力）。工事中（noindex）。
+正本は `READER-surrounding-power.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-surrounding-power-template.html`）→ `pd/reader/surrounding-power.html`。種類は自作ライブラリ（概念ページ）。工事中（noindex）。
 
-- 言うのは一点だけ：個人の能力に見えるもののうち、周囲の環境の力もあるかもしれない。能動性・大元の自分の側・五段階は扱わない。
+- はじめはアダプタの下書きだった（2026-12-27）。一点に絞ったときにつなぐ先が無くなり、見方を一つ立てるページになっていたので、概念ページに組み直した（2026-12-28）。「能力」を「周囲の力」につなぐアダプタは、この概念を使って読み替えたいページが出てきたときに作る。
+- 言うのは一点だけ：個人の能力に見えるもののうち、周囲の環境の力もあるかもしれない。能動性・大元の自分の側は扱わない。
 - 辞書と事典の「能力」の説明と出典は、「能力とは」（`../reader-shelves/READER-abilities.md`）の冒頭が持つ。ここには一、二文とリンクだけを置く。
 - 事典は、環境が能力を育て、能力が成果に表れる条件にもなると書く。常識の側を「周りを見ていない」と書かない。
 - 証券アナリストの研究は、著者（Groysberg・Lee）へのインタビューの全文で引く。人数・期間の数は、インタビューに無いので書かない。移籍で成績が落ちる研究（Groysberg・Lee・Nanda 2008）は要旨しか読めていないので、本文に載せない。
