@@ -18,7 +18,7 @@
 <p class="fig-title"><b>メタ認知のクラス図</b> <a class="info-i" href="#fig-metacognition-definition-props" aria-label="メタ認知のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-metacognition-definition" data-zoom data-zoom-title="メタ認知のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 714" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「メタ認知」のクラスがあります。性質は、「動き」（中から見ていたものが対象になる）、「効く範囲」（他者の視点を取ることは段階で成長にも停滞にもなりうる（pjdhiro の見方））です。メソッドは、「自分の考えや感情を対象として見る」（考えていること・感じていることを、考えの対象にする）、「気持ちに、名前を付ける」です。下位の組「言い方」に、「フラベル」「キーガンの主体と客体」「止観の指さし」が並びます。つながりの線が、「自我の発達段階」（何を対象にできるかが段階で違う）、「止観」（心で指さしていく）へ伸びます。区別の線が、「他者視点取得」（相手から見える物事を見る）へ伸びます。読み違えを止める三つの制約の注があります：「誰にとっても成長になる力と読まない」「他者の視点を、自分を指さす代わりと読まない」「周りの目に留まることを、メタ認知と読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 714" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「メタ認知」のクラスがあります。性質は、「動き」（中から見ていたものが対象になる）、「効く範囲」（他者の視点を取ることは段階で成長にも停滞にもなりうる（pjdhiro の見方））です。メソッドは、「自分の考えや感情を対象として見る」（止観をやり方にして、考えていること・感じていることを、考えの対象にする）、「気持ちに、名前を付ける」です。下位の組「言い方」に、「フラベル」「キーガンの主体と客体」「止観の指さし」が並びます。つながりの線が、「自我の発達段階」（何を対象にできるかが段階で違う）、「止観」（心で指さしていく）へ伸びます。区別の線が、「他者視点取得」（相手から見える物事を見る）へ伸びます。読み違えを止める三つの制約の注があります：「誰にとっても成長になる力と読まない」「他者の視点を、自分を指さす代わりと読まない」「周りの目に留まることを、メタ認知と読まない」。">
 <rect width="1440" height="714" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="273" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">メタ認知</text>

@@ -5,7 +5,8 @@
   （reader-peek.js の data-peek-remote）で開くリンクになる。JSON に無い id なら、組み立てを止める。
 - 印 <!--HOWTO-ITEM:id--> は、もとのページの章「やり方」に置く一件の中身（<details id="howto-<名>">）。
   クラスの印（UML:class）を持つページでは、同じ名の <!--UML:op 名--> を一緒に置く（クラス図の操作の区画になる）。
-- 印 <!--HOWTO-DO:id--> は、することの箇条だけ。束ねるページ（listening-mind）が、同じ中身を写さずに出すため。
+- 印 <!--HOWTO-DO:id--> は、することの箇条だけ。束ねるページ（listening-mind）や、よその章「やり方」が、同じ中身を写さずに埋め込むため。
+- JSON の "steps": true は、順に進む手順。もとのページで開いて見せ、HOWTO-DO でも番号で出す（ほかは畳み・点の箇条）。
 """
 import html
 import json
@@ -63,9 +64,9 @@ def expand(md):
         kind, page, name, label = m.groups()
         i = data[f"{page}.{name}"]
         if kind == "-DO":
-            return _list(i, "ul")
+            return _list(i, "ol" if i.get("steps") else "ul")
         if kind == "-ITEM":
-            return (f'<details class="ps-sub" id="howto-{name}" data-peek><summary>{_e(i["name"])}</summary>{_list(i, "ol")}'
+            return (f'<details class="ps-sub" id="howto-{name}" data-peek{" open" if i.get("steps") else ""}><summary>{_e(i["name"])}</summary>{_list(i, "ol")}'
                     f'<p><strong>手に残るもの</strong><br>{_e(i["keep"])}</p>{look(i)}</details>')
         return f'<a href="{page}.html#howto-{name}" data-peek-remote>{_e(label or i["name"])}</a>'
 

@@ -17,9 +17,9 @@
 <p class="fig-title"><b>止観のクラス図</b> <a class="info-i" href="#fig-shikan-definition-props" aria-label="止観のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-shikan-definition" data-zoom data-zoom-title="止観のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 673" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「止観」のクラスがあります。性質は、「修め方」（二つを一組に、離さず）、「天台の三つ」（漸次止観・不定止観・円頓止観）です。メソッドは、「心の動きを静める」（止として、心の動きを静める）、「ありのままに観る」（観として、ありのままに観る）、「いつもの自分との、ずれに気づく」です。下位の組「言い方」に、「経典」「天台（智顗）」「禅」「pjdhiro の止観」が並びます。つながりの線が、「Love駆動開発」（修行の一つめの側に置く）、「般若心経」（照らして観る言い方）へ伸びます。区別の線が、「脱中心化」（観る側へ一歩移る形が近い）へ伸びます。読み違えを止める一つの制約の注があります：「0 を、心を完全に無にすることと読まない」。">
-<rect width="1440" height="673" fill="#ffffff"/>
-<rect x="622.4" y="110" width="435.2" height="327" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 717" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「止観」のクラスがあります。性質は、「修め方」（二つを一組に、離さず）、「天台の三つ」（漸次止観・不定止観・円頓止観）です。メソッドは、「心の動きを静める」、「ありのままに観る」、「いつもの自分との、ずれに気づく」です。下位の組「言い方」に、「経典」「天台（智顗）」「禅」「pjdhiro の止観」が並びます。つながりの線が、「Love駆動開発」（修行の一つめの側に置く）、「般若心経」（照らして観る言い方）へ伸びます。区別の線が、「脱中心化」（観る側へ一歩移る形が近い）へ伸びます。読み違えを止める一つの制約の注があります：「0 を、心を完全に無にすることと読まない」。">
+<rect width="1440" height="717" fill="#ffffff"/>
+<rect x="622.4" y="110" width="435.2" height="371" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">止観</text>
 <rect x="622.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="697.4" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -33,11 +33,17 @@
 <text class="uml-link__name" x="640.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">天台の三つ = 漸次止観・不定止観・円頓止観</text>
 </a>
 <line x1="622.4" y1="300" x2="1057.6" y2="300" stroke="#2e3a6e" stroke-width="2"/>
-<text x="640.4" y="330" font-size="19" text-anchor="start" fill="#0f172a">心の動きを静める()</text>
-<text x="640.4" y="364" font-size="19" text-anchor="start" fill="#0f172a">ありのままに観る()</text>
+<a class="uml-link" href="#やり方" aria-label="メソッド「心の動きを静める」の章へ"><title>メソッド「心の動きを静める」の章へ</title>
+<rect class="uml-link__hit" x="628.4" y="307" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="640.4" y="341" font-size="19" text-anchor="start" fill="#0f172a">心の動きを静める()</text>
+</a>
+<a class="uml-link" href="#やり方" aria-label="メソッド「ありのままに観る」の章へ"><title>メソッド「ありのままに観る」の章へ</title>
+<rect class="uml-link__hit" x="628.4" y="363" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="640.4" y="397" font-size="19" text-anchor="start" fill="#0f172a">ありのままに観る()</text>
+</a>
 <a class="uml-link" href="#やり方" aria-label="メソッド「いつもの自分との、ずれに気づく」の章へ"><title>メソッド「いつもの自分との、ずれに気づく」の章へ</title>
-<rect class="uml-link__hit" x="628.4" y="375" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="640.4" y="409" font-size="19" text-anchor="start" fill="#0f172a">いつもの自分との、ずれに気づく()</text>
+<rect class="uml-link__hit" x="628.4" y="419" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="640.4" y="453" font-size="19" text-anchor="start" fill="#0f172a">いつもの自分との、ずれに気づく()</text>
 </a>
 <a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -57,32 +63,32 @@
 <text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">脱中心化</text>
 <text x="256" y="227.0" font-size="13" text-anchor="start" fill="#334155">«区別» 観る側へ一歩移る形が近い</text>
 <polyline points="622.4,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<polyline points="840,473 840.0,453.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,437 L848.0,453.0 L832.0,453.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="465" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="435.0" y1="473" x2="1245.0" y2="473" stroke="#6d28d9" stroke-width="2"/>
-<line x1="435.0" y1="473" x2="435.0" y2="507" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,517 840.0,497.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,481 L848.0,497.0 L832.0,497.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="509" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="435.0" y1="517" x2="1245.0" y2="517" stroke="#6d28d9" stroke-width="2"/>
+<line x1="435.0" y1="517" x2="435.0" y2="551" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#経典は止と観を二つで一組に説いた" aria-label="「経典」の章へ"><title>「経典」の章へ</title>
-<rect x="315.0" y="507" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="435.0" y="542" font-size="17" text-anchor="middle" fill="#0f172a">経典</text>
+<rect x="315.0" y="551" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="435.0" y="586" font-size="17" text-anchor="middle" fill="#0f172a">経典</text>
 </a>
-<line x1="705.0" y1="473" x2="705.0" y2="507" stroke="#6d28d9" stroke-width="2"/>
+<line x1="705.0" y1="517" x2="705.0" y2="551" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#pjdhiro-の止観は0-にそろえて-1-を見に行く" aria-label="「天台（智顗）」の章へ"><title>「天台（智顗）」の章へ</title>
-<rect x="585.0" y="507" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="705.0" y="542" font-size="17" text-anchor="middle" fill="#0f172a">天台（智顗）</text>
+<rect x="585.0" y="551" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="705.0" y="586" font-size="17" text-anchor="middle" fill="#0f172a">天台（智顗）</text>
 </a>
-<line x1="975.0" y1="473" x2="975.0" y2="507" stroke="#6d28d9" stroke-width="2"/>
+<line x1="975.0" y1="517" x2="975.0" y2="551" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#禅も静めることと観ることを分けない" aria-label="「禅」の章へ"><title>「禅」の章へ</title>
-<rect x="855.0" y="507" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="975.0" y="542" font-size="17" text-anchor="middle" fill="#0f172a">禅</text>
+<rect x="855.0" y="551" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="975.0" y="586" font-size="17" text-anchor="middle" fill="#0f172a">禅</text>
 </a>
-<line x1="1245.0" y1="473" x2="1245.0" y2="507" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1245.0" y1="517" x2="1245.0" y2="551" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#pjdhiro-の止観は0-にそろえて-1-を見に行く" aria-label="「pjdhiro の止観」の章へ"><title>「pjdhiro の止観」の章へ</title>
-<rect x="1125.0" y="507" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1245.0" y="542" font-size="17" text-anchor="middle" fill="#0f172a">pjdhiro の止観</text>
+<rect x="1125.0" y="551" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1245.0" y="586" font-size="17" text-anchor="middle" fill="#0f172a">pjdhiro の止観</text>
 </a>
-<path class="uml-link__edge" d="M20 597H1408L1420 609V653H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 597V609H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="631" font-size="17" text-anchor="start" fill="#0f172a">{0 を、心を完全に無にすることと読まない}</text>
-<polyline points="1057.6,417 1432,417 1432,625.0 1420,625.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 641H1408L1420 653V697H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 641V653H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="675" font-size="17" text-anchor="start" fill="#0f172a">{0 を、心を完全に無にすることと読まない}</text>
+<polyline points="1057.6,461 1432,461 1432,669.0 1420,669.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>止観を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
