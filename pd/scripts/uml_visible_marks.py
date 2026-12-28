@@ -1,6 +1,6 @@
 """UML の印のうち、性質（attr）とつながりを、ページの見た目に出す（試し・2026-12-28）。
 
-決まりは設計書 DESIGN-page-kinds.md §8.5「線の引き方」の 7、部品は docs/DESIGN-RULES.md §16「プロパティの印」。
+決まりは設計書 DESIGN-page-kinds.md §8.5「プロパティの決め方」、部品は docs/DESIGN-RULES.md §16「プロパティの印」。
 - 段落の下：印の並びのすぐ後に、丸囲みの札「プロパティ」を一つ置き、脇に名を書く（p.uml-props）。押すと、その段落の名と中身が小窓で開く。
 - 章：印のある章の終わりに小窓の中身を置く。章題の隣の i は、章を畳むとき（build-reader-lp.py の fold_sections）に heading_mark が付ける。
 印そのものは消さない（図を描くのに要る。消すのは concept_pages_markup.py）。印を足す・外すことはしない。
