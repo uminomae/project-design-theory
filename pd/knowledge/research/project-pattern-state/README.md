@@ -2,6 +2,7 @@
 
 - 正本：`READER-project-pattern-state.md`（`pd/reader/project-pattern-state.html`・工事中・noindex・題は仮）
 - 図：`pd/scripts/build-project-pattern-state-svg.py`。物語の事例の図は `psyche-asis-loop` の側にあり、`pd/scripts/build-state-core-svg.py` が描く
+- Claude に渡す文：`ask-state.txt`（ボタンと全文の畳みは `pd/scripts/ask_claude_markup.py` が組む）。もとの手順は `docs/tools/state-judge-prompt.md`
 - 段階の表：`mind-state-words.json` の `method-project-pattern-state`
 - 材料：`../class-model/STATE-parts.md`・`../class-model/RECORD-collaboration.md`
 

@@ -2962,6 +2962,10 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     import summary_markup
     body_md, sm_files = summary_markup.expand(body_md)
     date_paths += [str(p) for p in sm_files]
+    # 頼む文の入った claude.ai を開くボタン <!--ASK-CLAUDE:ファイル | 字--> は、同じフォルダーの .txt から組む（2026-12-28）
+    import ask_claude_markup
+    body_md, ak_files = ask_claude_markup.expand(body_md, SRC)
+    date_paths += [str(p) for p in ak_files]
     # 概念ページ（#248）：部品の印 <!--CP:…--> は消し、図の印 <!--FIGURE:id--> は concept-figures.json の live の図だけを差し込む
     import concept_pages_markup
     # 図のプロパティのページの種類の欄は、雛形の head のナレッジタイプの印から出す（2026-12-18）
