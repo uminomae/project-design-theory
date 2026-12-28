@@ -27,6 +27,7 @@
 {"name":"シャドー","type":"一般的ではない他者の論","path":"reader/shadow.html"},
 {"name":"ジュリア集合","type":"一般的ではない他者の論","path":"reader/julia-set.html"},
 {"name":"ソフトスキル・非認知能力","type":"一般的な概念","path":"reader/soft-skills.html"},
+{"name":"テスト駆動開発","type":"一般的な概念","path":"reader/test-driven-development.html"},
 {"name":"デザイン","type":"一般的な概念","path":"reader/design.html"},
 {"name":"デザインパターン","type":"一般的ではない他者の論","path":"reader/design-patterns.html"},
 {"name":"デザインフローの作り方","type":"このサイトの言葉","path":"reader/asis-tobe-loops.html"},

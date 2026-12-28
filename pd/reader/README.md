@@ -132,6 +132,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `insight-en.html` | `knowledge/research/insight/READER-insight-en.md`（洞察とはの英語版・Claude の訳・2026-12-18・工事中・noindex。日本語版を直したら同じ作業で合わせる） |
 | `agile.html` | `knowledge/research/agile/READER-agile.md`（アジャイルとは・副題「アジャイルとスクラムは、どこから来たか」・2026-12-18・工事中・noindex。標準ライブラリの概念ページ。プロジェクト手法の適用条件・進め方のデザイン・計画とはから指す。HOME の棚は「プロジェクトの進め方をデザインする」の組の次。ひな形 `scripts/reader-agile-template.html`） | flow |
 | `requirements-definition.html` | `knowledge/research/requirements-definition/READER-requirements-definition.md`（要件定義とは・副題「世間の標準は、何を決めているか」・2026-12-27・工事中・noindex。標準ライブラリの概念ページ） |
+| `test-driven-development.html` | `knowledge/research/test-driven-development/READER-test-driven-development.md`（テスト駆動開発とは・副題「作る前に置いたテストが、次の一歩を決める」・2026-12-28・工事中・noindex。標準ライブラリの概念ページ） |
 | `requirements-help.html` | `knowledge/research/requirements-help/READER-requirements-help.md`（このサイトは、要件定義のどこに役立つか・2026-12-27・工事中・noindex・アダプタ。標準ごとに、プロジェクトデザインとの境目とつなぎ先を並べる） |
 | `service-design-12.html` | `knowledge/research/service-design-12/READER-service-design-12.md`（サービス設計12箇条で、このサイトはどこに役立つか・2026-12-27・工事中・noindex・アダプタ。外の指針を条ごとにこのサイトへつなぐ） |
 | `what-is-service-design-12.html` | `knowledge/research/service-design-12/READER-what-is-service-design-12.md`（サービス設計12箇条とは・2026-12-28・工事中・noindex・外部ライブラリの概念ページ） |

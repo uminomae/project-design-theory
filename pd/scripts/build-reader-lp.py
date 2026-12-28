@@ -2035,6 +2035,13 @@ PAGES = [
         "flow",
     ),
     (
+        # テスト駆動開発とは（標準ライブラリ・工事中）。その文脈でのテストの定義も同じページに置く（2026-12-28）
+        ROOT / "knowledge/research/test-driven-development/READER-test-driven-development.md",
+        ROOT / "scripts/reader-test-driven-development-template.html",
+        ROOT / "reader/test-driven-development.html",
+        "flow",
+    ),
+    (
         # 抱持とは（工事中）。違和感を問いとして抱え保つこと（欠損駆動思考の言葉）を定義する概念ページ。
         # 欠損駆動思考の入口・信号の層と Love駆動開発に散っていた説明を一つにまとめた（2026-12-11）
         ROOT / "knowledge/research/holding/READER-holding.md",

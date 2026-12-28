@@ -1789,6 +1789,27 @@
       "zoom_title": "要件定義のクラス図"
     },
     {
+      "id": "test-driven-development-definition",
+      "page": "test-driven-development",
+      "anchor": "READER-test-driven-development.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "テスト駆動開発を一つのクラスとして、性質・下位・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-test-driven-development.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-test-driven-development-definition.svg",
+      "alt": "中央に「テスト駆動開発」のクラスがあります。上に、開発が一般の語として置かれます。性質は、先に置くもの（どうなれば合っているかを書いたテスト）と、進み方（一つずつ。結果が返ってから、次を決める）です。下位の組「言い方」に、ベックの二つの言い方・五つの手順・ISTQB の説明・このサイトの一旦の定義が並びます。区別に、テストファーストとソフトウェアテストがあります。",
+      "caption": "テスト駆動開発を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-28",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "テスト駆動開発のクラス図"
+    },
+    {
       "id": "creative-thinking-definition",
       "page": "creative-thinking",
       "anchor": "READER-creative-thinking.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
