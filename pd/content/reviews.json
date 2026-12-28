@@ -375,6 +375,24 @@
         "who": "pjdhiro"
       }
     ],
+    "creation-framework-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-26",
+        "commit": "f728f3efb731c9447d230fdf5e8e6190850d05ac",
+        "version": "f728f3efb",
+        "model": "ChatGPT (GPT-6.2 Astra)"
+      }
+    ],
+    "creation-framework-use-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-26",
+        "commit": "f728f3efb731c9447d230fdf5e8e6190850d05ac",
+        "version": "f728f3efb",
+        "model": "ChatGPT (GPT-6.2 Astra)"
+      }
+    ],
     "creation-framework-use.html": [
       {
         "kind": "ai",
@@ -1944,6 +1962,15 @@
         "model": "Claude Fable 5.2"
       }
     ],
+    "psyche-asis-loop.html": [
+      {
+        "kind": "shikkuri",
+        "date": "2026-12-28",
+        "commit": "ab286c05dcbead2cc11a61b1c0ce9ff03d838d63",
+        "version": "1.022",
+        "who": "pjdhiro"
+      }
+    ],
     "psyche-asis-summary.html": [
       {
         "kind": "shikkuri",
@@ -2663,24 +2690,6 @@
         "model": "ChatGPT（GPT-6.2 Astra）",
         "base": "f85f986ae9d15f2a00cd0550f7cbf97f4bef71d1",
         "base_version": "1.020"
-      }
-    ],
-    "creation-framework-en.html": [
-      {
-        "kind": "ai",
-        "date": "2026-12-26",
-        "commit": "f728f3efb731c9447d230fdf5e8e6190850d05ac",
-        "version": "f728f3efb",
-        "model": "ChatGPT (GPT-6.2 Astra)"
-      }
-    ],
-    "creation-framework-use-en.html": [
-      {
-        "kind": "ai",
-        "date": "2026-12-26",
-        "commit": "f728f3efb731c9447d230fdf5e8e6190850d05ac",
-        "version": "f728f3efb",
-        "model": "ChatGPT (GPT-6.2 Astra)"
       }
     ]
   },
