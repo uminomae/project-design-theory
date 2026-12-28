@@ -199,7 +199,7 @@ export const TRANSLATIONS = {
     "overview.p1":
       "プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営みです。ここでいうデザインは、見た目の形でなく、構想し、先々まで配慮する働きです。",
     "overview.p2":
-      'このサイトでは、対象・射程・領域で枠を決め（<a href="./reader/theory-frame.html">プロジェクトデザイン論の枠</a>）、その中の動きをプロジェクトデザインのフローの図にまとめています。',
+      'このサイトでは、対象・射程・領域で枠を決め（<a href="./reader/theory-frame.html">プロジェクトデザインの枠</a>）、その中の動きをプロジェクトデザインのフローの図にまとめています。',
     "overview.p3":
       "プロジェクトデザイナーやプロジェクトマネージャー、事業責任者、チームリーダー、方法論の研究者など、プロジェクトの進め方そのものをどう設計するかに関心がある人に向けたサイトです。",
     "overview.flow.title": "プロジェクトデザインのフロー",
@@ -223,8 +223,8 @@ export const TRANSLATIONS = {
     "repo.gairon": "プロジェクトデザイン概論",
     "repo.gaironDesc":
       "プロジェクト・プロジェクトマネジメント・計画・デザインの語を一旦定義し、言葉がすれ違うわけを考えたあと、このサイトのどこに何があるかを案内する概論",
-    "repo.frame": "プロジェクトデザイン論の枠",
-    "repo.frameDesc": "対象・射程・領域と、やることを見る行動原理・環境適応・コミュニケーション。この論がどこまでを扱うかの枠",
+    "repo.frame": "プロジェクトデザインの枠",
+    "repo.frameDesc": "対象・射程・領域と、やることを見る行動原理・環境適応・コミュニケーション。プロジェクトデザインがどこまでを扱うかの枠",
     "section.doing.title": "やること - Doing",
     "section.doing.body": "私には、やることが、こう見えています。経営学は、解くべき問題が見えたあとの進め方に、多くの知見を積んできました。私が足せるのは、その手前かもしれません。生存と信頼の見込み（意識とはで見る二つの信号）と経験がずれたときに湧く欠けや違和感を、すぐに解かずに問いのまま持っておくと（欠損駆動思考）、そこから構想や計画が始まります。進め方そのものも、そうして進めながら構想し直せるのではないか、と思います。",
     "doing.communication.caseDesc":
@@ -740,7 +740,7 @@ export const TRANSLATIONS = {
     "overview.p1":
       "The work of envisioning, designing and, while proceeding, remaking both the shape of a project and its way of proceeding itself. Design here means not visible form but the work of envisioning and caring for what lies ahead.",
     "overview.p2":
-      'On this site, we set the frame with the objects, scope, and domain (see <a href="./reader/theory-frame.html">the frame of the project design theory</a>, in Japanese), and draw the movement within it in the figure of the flow of project design.',
+      'On this site, we set the frame with the objects, scope, and domain (see <a href="./reader/theory-frame.html">the frame of project design</a>, in Japanese), and draw the movement within it in the figure of the flow of project design.',
     "overview.p3":
       "This site is for people interested in how to design the way a project is run: project designers, project managers, business owners, team leads, and researchers of methodology.",
     "overview.flow.title": "The flow of project design",
@@ -764,8 +764,8 @@ export const TRANSLATIONS = {
     "repo.gairon": "Introduction to Project Design",
     "repo.gaironDesc":
       "Gives working definitions of the terms project, project management, plan and design, considers why these words are taken differently, then points to what is where on this site (in Japanese)",
-    "repo.frame": "The frame of the project design theory (in Japanese)",
-    "repo.frameDesc": "Objects, scope and domain, and the principles of action, environmental adaptation and communication for looking at what we do: the frame of what this theory covers",
+    "repo.frame": "The frame of project design (in Japanese)",
+    "repo.frameDesc": "Objects, scope and domain, and the principles of action, environmental adaptation and communication for looking at what we do: the frame of what project design covers",
     "section.doing.title": "What We Do - Doing",
     "section.doing.body": "To me, doing looks like this. Management studies have built up much knowledge on how to proceed once the problem to solve is in view. What I can add may lie before that. When the outlook for survival and trust (the two signals explored in What Is Consciousness) drifts from what I actually experience, a sense of lack or unease arises. If I hold it as a question instead of resolving it at once (Kesson-Driven Thinking), envisioning and planning begin from there. I think the way of proceeding itself can also be re-envisioned in this way, while proceeding.",
     "doing.communication.caseDesc":
