@@ -4478,27 +4478,6 @@
       "zoom_title": "理解負債の持ち方の図"
     },
     {
-      "id": "ai-kabeuchi-make-uml",
-      "page": "ai-kabeuchi-make",
-      "anchor": "READER-ai-kabeuchi-make.md の章「三つの手順」の頭（ページに開いて置く）",
-      "purpose": "決める・見せる・書き残すの三つの手順を、一枚に見せる",
-      "prompt": null,
-      "inputs": [
-        "READER-ai-kabeuchi-make.md の UML の印と章"
-      ],
-      "status": "live",
-      "image": "../assets/img/uml-ai-kabeuchi-make.svg",
-      "alt": "AI 壁打ちで作るやり方の図。行うのは、作る人。手順は三つで、それぞれに向ける先がある：決める（見る所）・見せる（LLM の案）・書き残す（問いと判定）。",
-      "caption": "作る人が、三つの手順で、何に向けて動くか（印から描いた図）",
-      "reading": null,
-      "made_with": "pd/scripts/uml_practice_marks.py（正本 md の印から作る）",
-      "updated": "2026-12-28",
-      "stale_when": "印・章を直したとき（組み立てのたびに描き直す）",
-      "inline": true,
-      "from_uml": true,
-      "zoom_title": "三つの手順の図"
-    },
-    {
       "id": "ai-kabeuchi-self-uml",
       "page": "ai-kabeuchi-self",
       "anchor": "READER-ai-kabeuchi-self.md の概要の注意のすぐ後（ページに開いて置く）",
