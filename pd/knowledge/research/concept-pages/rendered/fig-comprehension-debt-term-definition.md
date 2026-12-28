@@ -9,7 +9,7 @@
 - 区別するもの：「認知の負債」
 - 制約：「AI が生んだ新しい差と読まない」「コーと 2025 年の使い方を、つながると読まない」
 - 下位の組（言い方）：「コー（2017）」「ゴーマン（2025）」「オスマニ（2026）」
-- 満たす約束（«interface»）：「段階の受け取られ方」
+- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -18,7 +18,7 @@
 <p class="fig-title"><b>理解負債のクラス図</b> <a class="info-i" href="#fig-comprehension-debt-term-definition-props" aria-label="理解負債のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-comprehension-debt-term-definition" data-zoom data-zoom-title="理解負債のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 872" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「理解負債」のクラスがあります。一般の語「負債」の下位に立ちます。性質は、「差」（作る速さと理解する速さ）、「早い使い方」（コー（2017））、「AI への当て方」（ゴーマン（2025））、「時間で言う」（変える前に理解する余分な時間）、「新しいもの」（規模と、差が積もる速さ）、「量で言う」（コードの量と理解の量の差）です。下位の組「言い方」に、「コー（2017）」「ゴーマン（2025）」「オスマニ（2026）」が並びます。つながりの線が、「システムの理論」（ナウア 1985 の一つの面）、「理解負債の清算」（ソフトウェアの外の同じ差）へ伸びます。区別の線が、「認知の負債」（チームの共有の理解の削れ）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「AI が生んだ新しい差と読まない」「コーと 2025 年の使い方を、つながると読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 872" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「理解負債」のクラスがあります。一般の語「負債」の下位に立ちます。性質は、「差」（作る速さと理解する速さ）、「早い使い方」（コー（2017））、「AI への当て方」（ゴーマン（2025））、「時間で言う」（変える前に理解する余分な時間）、「新しいもの」（規模と、差が積もる速さ）、「量で言う」（コードの量と理解の量の差）です。下位の組「言い方」に、「コー（2017）」「ゴーマン（2025）」「オスマニ（2026）」が並びます。つながりの線が、「システムの理論」（ナウア 1985 の一つの面）、「理解負債の清算」（ソフトウェアの外の同じ差）へ伸びます。区別の線が、「認知の負債」（チームの共有の理解の削れ）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（工事中）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「AI が生んだ新しい差と読まない」「コーと 2025 年の使い方を、つながると読まない」。">
 <rect width="1440" height="872" fill="#ffffff"/>
 <a class="uml-link" href="debt.html" aria-label="負債のページへ"><title>負債のページへ</title>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -75,12 +75,17 @@
 <text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">認知の負債</text>
 <text x="256" y="227.0" font-size="13" text-anchor="start" fill="#334155">«区別» チームの共有の理解の削れ</text>
 <polyline points="584.4,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<a class="uml-link" href="#段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text class="uml-link__name" x="1295" y="85" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
+<path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
 </a>
-<polyline points="1095.6,214 1130,214 1130,68 1154.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,68 L1154.0,76.0 L1154.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<polyline points="1095.6,234 1144,234 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<a class="uml-link" href="#段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<rect x="1170" y="100" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="122" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+</a>
+<polyline points="1095.6,214 1130,214 1130,128 1154.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,128 L1154.0,136.0 L1154.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <polyline points="840,640 840.0,620.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,604 L848.0,620.0 L832.0,620.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="632" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="570.0" y1="640" x2="1110.0" y2="640" stroke="#6d28d9" stroke-width="2"/>

@@ -289,6 +289,20 @@ Aquilina, M. (2011) "'Let me (not) read you': Countersigning Shakespeare's Sonne
 
 pjdhiro の言う原点 0 と、これらの見立てがどう関わるかは、まだ見ていません。
 
+## 創造の5段階にあてはめると
+
+<!--CP:five-stages-->
+<!--OPEN-->
+
+🚧 工事中です。
+
+## 発達の段階によって、どう受け取られうるか
+
+<!--CP:stage-reception-->
+<!--OPEN-->
+
+🚧 工事中です。
+
 <!--PART:巻末-->
 
 ## 原典と、読む順

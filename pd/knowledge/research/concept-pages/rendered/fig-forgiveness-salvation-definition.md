@@ -9,6 +9,7 @@
 - 区別するもの：「和解」
 - 制約：「謝罪と感謝を、一つの伝統の組と読まない」
 - 下位の組（言い方）：「新約」「アウグスティヌス」「ルター」「キェルケゴール」「パーリ経典とマイモニデス」「『歎異抄』」「ホールとフィンチャム」「新田信也」
+- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -56,6 +57,16 @@
 <text x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">和解</text>
 <text x="256" y="143.0" font-size="15" text-anchor="start" fill="#334155">«区別» あいだの和解</text>
 <polyline points="622.4,150.0 476,150.0 230,150.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
+<path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
+</a>
+<polyline points="1057.6,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+</a>
+<polyline points="1057.6,154 1144,154 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <polyline points="840,495 840.0,475.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,459 L848.0,475.0 L832.0,475.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="487" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="495" x2="1275.0" y2="495" stroke="#6d28d9" stroke-width="2"/>

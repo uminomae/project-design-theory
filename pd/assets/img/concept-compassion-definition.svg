@@ -63,6 +63,16 @@
 <text x="125.0" y="467.0" font-size="20" text-anchor="middle" fill="#0f172a">憐れみ（pity）</text>
 <text x="256" y="453.0" font-size="11" text-anchor="start" fill="#334155">«区別» 相手を下に見る・切り離して見る</text>
 <polyline points="546.4,460.0 476,460.0 230,460.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,452.0 L230,460.0 L246.0,468.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
+<path class="uml-link__edge" d="M1188.6 40H1408.0L1420.0 52V84H1188.6Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1303.6" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
+</a>
+<polyline points="1133.6,154 1162.6,154 1162.6,62 1188.6,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<path class="uml-link__edge" d="M1188.6 100H1408.0L1420.0 112V144H1188.6Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 100V112H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1303.6" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+</a>
+<polyline points="1133.6,154 1162.6,154 1162.6,122 1188.6,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <polyline points="840,534.0 840.0,497.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,481 L848.0,497.0 L832.0,497.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="526.0" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="534.0" x2="1275.0" y2="534.0" stroke="#6d28d9" stroke-width="2"/>

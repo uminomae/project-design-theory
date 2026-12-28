@@ -7,7 +7,7 @@
 - つながり（関連）：「Love駆動開発」
 - 区別するもの：「Love」
 - 制約：「Love と呼びたいものを、恋や好意の感情に限ると読まない」「良いと感じられるものだけが入ると読まない」「外から指さして、取り出して眺められるものと読まない」「どのたとえも一面で、どれか一つに決めない」
-- 満たす約束（«interface»）：「段階の受け取られ方」
+- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -16,7 +16,7 @@
 <p class="fig-title"><b>Love と呼びたいもののクラス図</b> <a class="info-i" href="#fig-ldd-love-definition-props" aria-label="Love と呼びたいもののクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-ldd-love-definition" data-zoom data-zoom-title="Love と呼びたいもののクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1056" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「Love と呼びたいもの」のクラスがあります。性質は、「定義」（恋や好意のような感情も含めて、それらを動かしているもの）、「言葉の当て方」（同じ一つの言葉が、いろいろな面に当てられているのかもしれない）、「入りうるもの」（権力欲や支配欲のようなものも、一面かもしれない）、「中心・場・渦」（動かない中心・人がその中にいる場とその歪み・対立するものが出会って渦を生む姿）、「つながり」（確かめずにつながっている安定）、「物差し」（安定からのずれが、違和感や欠けとして感じられるのかもしれない）、「たとえ」（重力・海と波と渦・粒でできた場・臍の緒・ワームホール）、「働き」（自分とのギャップが欠けとして感じられ、人はその欠けに動かされるのかもしれない）です。つながりの線が、「Love駆動開発」（その駆動源）へ伸びます。区別の線が、「Love」（書かれてきた Love の広さを、出発点にする）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。読み違えを止める四つの制約の注があります：「Love と呼びたいものを、恋や好意の感情に限ると読まない」「良いと感じられるものだけが入ると読まない」「外から指さして、取り出して眺められるものと読まない」「どのたとえも一面で、どれか一つに決めない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1056" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「Love と呼びたいもの」のクラスがあります。性質は、「定義」（恋や好意のような感情も含めて、それらを動かしているもの）、「言葉の当て方」（同じ一つの言葉が、いろいろな面に当てられているのかもしれない）、「入りうるもの」（権力欲や支配欲のようなものも、一面かもしれない）、「中心・場・渦」（動かない中心・人がその中にいる場とその歪み・対立するものが出会って渦を生む姿）、「つながり」（確かめずにつながっている安定）、「物差し」（安定からのずれが、違和感や欠けとして感じられるのかもしれない）、「たとえ」（重力・海と波と渦・粒でできた場・臍の緒・ワームホール）、「働き」（自分とのギャップが欠けとして感じられ、人はその欠けに動かされるのかもしれない）です。つながりの線が、「Love駆動開発」（その駆動源）へ伸びます。区別の線が、「Love」（書かれてきた Love の広さを、出発点にする）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（工事中）は、注釈に状態を書いています。読み違えを止める四つの制約の注があります：「Love と呼びたいものを、恋や好意の感情に限ると読まない」「良いと感じられるものだけが入ると読まない」「外から指さして、取り出して眺められるものと読まない」「どのたとえも一面で、どれか一つに決めない」。">
 <rect width="1440" height="1056" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="694" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">Love と呼びたいもの</text>
@@ -80,12 +80,17 @@
 <text x="256" y="128.0" font-size="13" text-anchor="start" fill="#334155">«区別» 書かれてきた Love</text>
 <text x="256" y="143.0" font-size="13" text-anchor="start" fill="#334155">の広さを、出発点にする</text>
 <polyline points="540.0,150.0 476,150.0 230,150.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<rect x="1195.0" y="40" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1307.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text class="uml-link__name" x="1307.0" y="85" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
+<path class="uml-link__edge" d="M1195.0 40H1408.0L1420.0 52V84H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1307.0" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
 </a>
-<polyline points="1140.0,134 1155.0,134 1155.0,68 1179.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,68 L1179.0,76.0 L1179.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<polyline points="1140.0,154 1169.0,154 1169.0,62 1195.0,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<rect x="1195.0" y="100" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1307.0" y="122" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1307.0" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+</a>
+<polyline points="1140.0,134 1155.0,134 1155.0,128 1179.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,128 L1179.0,136.0 L1179.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <path class="uml-link__edge" d="M20 884H1408L1420 896V1036H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 884V896H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="918" font-size="17" text-anchor="start" fill="#0f172a">{Love と呼びたいものを、恋や好意の感情に限ると読まない}</text>
 <text x="36" y="950" font-size="17" text-anchor="start" fill="#0f172a">{良いと感じられるものだけが入ると読まない}</text>

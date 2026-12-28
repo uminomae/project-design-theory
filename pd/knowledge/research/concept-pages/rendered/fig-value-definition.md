@@ -6,7 +6,7 @@
 - 性質（属性）：「感じ取る元」「形」「生まれる所」
 - この概念を部分に持つもの（集約の全体）：「感情処理」（処理の段）
 - つながり（関連）：「Love と呼びたいもの」「情動伝染」
-- 満たす約束（«interface»）：「創造の5段階」
+- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -15,7 +15,7 @@
 <p class="fig-title"><b>価値のクラス図</b> <a class="info-i" href="#fig-value-definition-props" aria-label="価値のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-value-definition" data-zoom data-zoom-title="価値のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 474" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「価値」のクラスがあります。性質は、「感じ取る元」（自分と人の感情や、善悪・好き嫌いのような込み入った心の動き）、「形」（多くの次元の釣り合い（レーダーチャートのように））、「生まれる所」（受け取る人の意識）です。つながりの線が、「Love と呼びたいもの」（構造が似ているのかもしれない）、「情動伝染」（価値の判断に効く）へ伸びます。満たす約束の interface は、「創造の5段階」です。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 474" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「価値」のクラスがあります。性質は、「感じ取る元」（自分と人の感情や、善悪・好き嫌いのような込み入った心の動き）、「形」（多くの次元の釣り合い（レーダーチャートのように））、「生まれる所」（受け取る人の意識）です。つながりの線が、「Love と呼びたいもの」（構造が似ているのかもしれない）、「情動伝染」（価値の判断に効く）へ伸びます。満たす約束の interface は、「創造の5段階」です。段階の受け取られ方（工事中）は、注釈に状態を書いています。">
 <rect width="1440" height="474" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="294" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">価値</text>
@@ -66,6 +66,11 @@
 <text class="uml-link__name" x="1307.0" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
 <polyline points="1140.0,134 1155.0,134 1155.0,68 1179.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,68 L1179.0,76.0 L1179.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<path class="uml-link__edge" d="M1195.0 120H1408.0L1420.0 132V164H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 120V132H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1307.0" y="148" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+</a>
+<polyline points="1140.0,154 1169.0,154 1169.0,142 1195.0,142" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>価値を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

@@ -9,7 +9,7 @@
 - つながり（関連）：「自我の発達段階」「パーソナリティ障害」
 - 制約：「過程の記号と人格の型の体系を、同じものと読まない」「型の証拠を、確かめ済みと読まない」「障害の型と一対一に対応すると読まない」「健全さのレベルを、発達段階と読まない」
 - 下位の組（言い方）：「グルジエフ」「イチャーソ」「ナランホ」「パーマー」「エニアグラム研究所」「アレクサンダーとシュニプケ」「このサイトの一旦の定義」
-- 満たす約束（«interface»）：「創造の5段階」
+- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -18,7 +18,7 @@
 <p class="fig-title"><b>エニアグラムのクラス図</b> <a class="info-i" href="#fig-enneagram-definition-props" aria-label="エニアグラムのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-enneagram-definition" data-zoom data-zoom-title="エニアグラムのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 993" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「エニアグラム」のクラスがあります。一般の語「性格の類型」の下位に立ちます。性質は、「型ごとの中身」（強みと囚われ）、「囚われ」（痛みに対処するやり方）、「型の中」（健全さの九つのレベル）、「型ごとの根」（根の恐れと根の願い）です。メソッドは、「性格を描く」（性格を九つの型で描く）です。下位の組「言い方」に、「グルジエフ」「イチャーソ」「ナランホ」「パーマー」「エニアグラム研究所」「アレクサンダーとシュニプケ」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「自我の発達段階」（自我を意味の枠組みと見る）、「パーソナリティ障害」（不健全なときの型が似る）へ伸びます。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める四つの制約の注があります：「過程の記号と人格の型の体系を、同じものと読まない」「型の証拠を、確かめ済みと読まない」「障害の型と一対一に対応すると読まない」「健全さのレベルを、発達段階と読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 993" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「エニアグラム」のクラスがあります。一般の語「性格の類型」の下位に立ちます。性質は、「型ごとの中身」（強みと囚われ）、「囚われ」（痛みに対処するやり方）、「型の中」（健全さの九つのレベル）、「型ごとの根」（根の恐れと根の願い）です。メソッドは、「性格を描く」（性格を九つの型で描く）です。下位の組「言い方」に、「グルジエフ」「イチャーソ」「ナランホ」「パーマー」「エニアグラム研究所」「アレクサンダーとシュニプケ」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「自我の発達段階」（自我を意味の枠組みと見る）、「パーソナリティ障害」（不健全なときの型が似る）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める四つの制約の注があります：「過程の記号と人格の型の体系を、同じものと読まない」「型の証拠を、確かめ済みと読まない」「障害の型と一対一に対応すると読まない」「健全さのレベルを、発達段階と読まない」。">
 <rect width="1440" height="993" fill="#ffffff"/>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="840" y="68" font-size="22" text-anchor="middle" fill="#0f172a">性格の類型</text>
@@ -70,6 +70,11 @@
 <text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>
 </a>
 <polyline points="1030.0,234 1144,234 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<a class="uml-link" href="#段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+</a>
+<polyline points="1030.0,234 1144,234 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <polyline points="840,597 840.0,577.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,561 L848.0,577.0 L832.0,577.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="589" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="597" x2="1275.0" y2="597" stroke="#6d28d9" stroke-width="2"/>

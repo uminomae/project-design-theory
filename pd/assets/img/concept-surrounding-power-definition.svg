@@ -33,6 +33,11 @@
 <text class="uml-link__name" x="1307.0" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>
 </a>
 <polyline points="1140.0,154 1169.0,154 1169.0,62 1195.0,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<path class="uml-link__edge" d="M1195.0 100H1408.0L1420.0 112V144H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 100V112H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1307.0" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+</a>
+<polyline points="1140.0,154 1169.0,154 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <path class="uml-link__edge" d="M20 460H1408L1420 472V516H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 460V472H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="494" font-size="17" text-anchor="start" fill="#0f172a">{環境がすべてだ、と読まない}</text>
 <polyline points="1140.0,360 1432,360 1432,488.0 1420,488.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>

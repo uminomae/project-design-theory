@@ -1,4 +1,4 @@
-<details class="msw-word" data-yomi="いしき" data-updated="2026-12-26" data-page="24" data-page-title="意識の定義" data-rows="8" data-basis="19"><summary><span class="msw-head">「意識」の受け取られ方<span class="msw-meta">意識の定義・8 段階・最終更新 2026-12-26</span></span></summary>
+<details class="msw-word" data-yomi="いしき" data-updated="2026-12-29" data-page="24" data-page-title="意識の定義" data-rows="8" data-basis="19"><summary><span class="msw-head">「意識」の受け取られ方<span class="msw-meta">意識の定義・8 段階・最終更新 2026-12-29</span></span></summary>
 
 <div id="msw-word-consciousness" data-peek-title="「意識」の受け取られ方">
 
@@ -13,9 +13,9 @@
 | 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-self-1">2 自分を対象として見始める</a>（p.35）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-3">12 極端に理屈に寄る</a>（pp.38–39）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）</li></ul> | <ul class="cell-list"><li>意識は、正しい説明が一つある、専門の問題として受け取られるのかもしれない</li><li>自分の内を見ることより、どの説が正しいかに目が向くのかもしれない</li></ul> |
 | 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-self-1">4 自分の内を省みる</a>（p.45）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-society">19 社会は統制でき、良くできる</a>（p.47）</li></ul> | <ul class="cell-list"><li>意識は、自分を振り返り、良くしていくための力として受け取られるのかもしれない</li><li>何が分かっていないかより、どう使えるかが問われるのかもしれない</li></ul> |
 | 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-self-1">1 文化を見る側へ移る</a>（p.55）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-self-2">2 自分の信じることを吟味する</a>（p.55）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-1">10 今ここの体験・感覚を頼る</a>（p.56）</li></ul> | <ul class="cell-list"><li>意識は、人と文化によって違って現れる、その人の体験として受け取られるのかもしれない</li><li>一つの定義に決めることは、ほかの体験を落とすことに見えるのかもしれない</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-self-1">4 広がった気づき</a>（p.64）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">21 いくつもの見方を比べてまとめる</a>（p.66）</li></ul> | <ul class="cell-list"><li>意識は、自分と人と場の動きに、いくつもの道で気づいていくこととして受け取られるのかもしれない</li><li>論ごとの違いは、選んで一つにするより、比べてまとめる材料に見えるのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-self-1">4 広がった気づき</a>（p.64）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">23 いくつもの見方を比べてまとめる</a>（p.66）</li></ul> | <ul class="cell-list"><li>意識は、自分と人と場の動きに、いくつもの道で気づいていくこととして受け取られるのかもしれない</li><li>論ごとの違いは、選んで一つにするより、比べてまとめる材料に見えるのかもしれない</li></ul> |
 | 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-self-1">3 考えや気持ちの行き来を見届ける</a>（p.82）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a>（pp.80–81）</li></ul> | <ul class="cell-list"><li>意識という語も、見ている自分も、人が作った区切りとして見えるのかもしれない</li><li>語で言い当てようとするほど、見届けていた経験から離れると感じるのかもしれない</li></ul> |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-self-1">1 とらわれずに見届ける</a>（pp.86–87）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-names">12 源に区別は無い</a>（p.88）</li></ul> | <ul class="cell-list"><li>意識は、誰かが持っているものというより、来るものを見届けている、その開かれた場のこととして受け取られるのかもしれない</li><li>名を付ける要りようは認めたまま、名の無い所も含めて見るのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-self-1">1 とらわれずに見届ける</a>（pp.86–87）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-names">13 源に区別は無い</a>（p.88）</li></ul> | <ul class="cell-list"><li>意識は、誰かが持っているものというより、来るものを見届けている、その開かれた場のこととして受け取られるのかもしれない</li><li>名を付ける要りようは認めたまま、名の無い所も含めて見るのかもしれない</li></ul> |
 
 </div>
 
@@ -33,7 +33,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="かいぎ" data-updated="2026-12-26" data-page="19" data-page-title="会議とは" data-rows="8" data-basis="21"><summary><span class="msw-head">「会議」の受け取られ方<span class="msw-meta">会議とは・8 段階・最終更新 2026-12-26</span></span></summary>
+<details class="msw-word" data-yomi="かいぎ" data-updated="2026-12-29" data-page="19" data-page-title="会議とは" data-rows="8" data-basis="21"><summary><span class="msw-head">「会議」の受け取られ方<span class="msw-meta">会議とは・8 段階・最終更新 2026-12-29</span></span></summary>
 
 <div id="msw-word-meeting" data-peek-title="「会議」の受け取られ方">
 
@@ -48,9 +48,9 @@
 | 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-crit">6 批判は人の全体への叱責</a>（p.37）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-3">7 意見を足して上に立つ</a>（p.38）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）</li></ul> | <ul class="cell-list"><li>会議は、正しいやり方を示す場として受け取られるのかもしれない</li><li>相手の話を聞いてから自分の意見を足し、出した案への指摘は、自分の全体への叱責に聞こえるのかもしれない</li></ul> |
 | 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-oth-2">7 気持ちや動機を目標に生かす</a>（p.49）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-urgent">16 時間が過ぎていく切迫</a>（p.47）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-society">19 社会は統制でき、良くできる</a>（p.47）</li></ul> | <ul class="cell-list"><li>会議は、目標に向けて決めるための場として受け取られるのかもしれない</li><li>人の気持ちにも関心を向けるが、決まらずに終わる会議は、時間が過ぎていくものに見えるのかもしれない</li></ul> |
 | 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-process">4 成果から過程と関係へ</a>（p.57）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">26 誰も先に立って決めなくなる</a>（p.59）</li></ul> | <ul class="cell-list"><li>会議は、どの声にも場を作るためのものとして受け取られるのかもしれない</li><li>結論よりも進み方と関係に関心が向き、誰も先に立って決めなくなることもあるのかもしれない</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-2">15 強い気持ちは手がかり</a>（p.69）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">21 いくつもの見方を比べてまとめる</a>（p.66）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-stake">35 誰を関わらせるかを選ぶ</a>（p.66）</li></ul> | <ul class="cell-list"><li>会議は、誰の声が要るかを選びながら、違う見方を比べてまとめる場として受け取られるのかもしれない</li><li>強い気持ちが出たときは、見るべきものの手がかりとして扱うのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-2">16 強い気持ちは手がかり</a>（p.69）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">23 いくつもの見方を比べてまとめる</a>（p.66）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-stake">37 誰を関わらせるかを選ぶ</a>（p.66）</li></ul> | <ul class="cell-list"><li>会議は、誰の声が要るかを選びながら、違う見方を比べてまとめる場として受け取られるのかもしれない</li><li>強い気持ちが出たときは、見るべきものの手がかりとして扱うのかもしれない</li></ul> |
 | 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a>（p.73）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a>（pp.80–81）</li></ul> | <ul class="cell-list"><li>会議で決めた目的や区切りも、人が作ったものだと気づきながら、そこにいるのかもしれない</li><li>すぐに良い・悪いを決めたくなる自分の癖にも、気づくのかもしれない</li></ul> |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-goal">13 目標に執着しない</a>（p.88）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-conflict">14 ぶつかり合いを見届ける</a>（p.88）</li></ul> | 会議は、決まることも決まらないことも、過度に張りつめずに見届ける場として受け取られるのかもしれない |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-goal">14 目標に執着しない</a>（p.88）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-conflict">15 ぶつかり合いを見届ける</a>（p.88）</li></ul> | 会議は、決まることも決まらないことも、過度に張りつめずに見届ける場として受け取られるのかもしれない |
 
 </div>
 
@@ -68,7 +68,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="かっとう" data-updated="2026-12-26" data-page="18" data-page-title="葛藤とは" data-rows="8" data-basis="18"><summary><span class="msw-head">「葛藤」の受け取られ方<span class="msw-meta">葛藤とは・8 段階・最終更新 2026-12-26</span></span></summary>
+<details class="msw-word" data-yomi="かっとう" data-updated="2026-12-29" data-page="18" data-page-title="葛藤とは" data-rows="8" data-basis="18"><summary><span class="msw-head">「葛藤」の受け取られ方<span class="msw-meta">葛藤とは・8 段階・最終更新 2026-12-29</span></span></summary>
 
 <div id="msw-word-conflict" data-peek-title="「葛藤」の受け取られ方">
 
@@ -83,9 +83,9 @@
 | 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-crit">6 批判は人の全体への叱責</a>（p.37）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）</li></ul> | <ul class="cell-list"><li>葛藤は、どちらが正しいかを決める問題として受け取られるのかもしれない</li><li>自分の考えへの反対は、自分の全体を責められたように聞こえるのかもしれない</li></ul> |
 | 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-trust">1 フィードバックを聞ける</a>（p.43）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-society">19 社会は統制でき、良くできる</a>（p.47）</li></ul> | <ul class="cell-list"><li>葛藤は、目標に届くまでに解く問題の一つとして受け取られるのかもしれない</li><li>反対の意見も聞けるが、決まらないまま置いておくことは、選びにくいのかもしれない</li></ul> |
 | 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-diff">7 違いそのものが関心の中心</a>（p.59）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">26 誰も先に立って決めなくなる</a>（p.59）</li></ul> | <ul class="cell-list"><li>葛藤は、違いが表に現れたものとして、それ自体に関心が向くのかもしれない</li><li>どの声にも場を作るうちに、誰も決められなくなることもあるのかもしれない</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-7">12 相手の自律を認める</a>（p.71）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">24 頼り合う二つの価値</a>（pp.66–67）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-paradox">25 逆説と解けない問いを抱える</a>（p.71）</li></ul> | <ul class="cell-list"><li>葛藤は、頼り合う二つの価値の間にいつもある張りとして受け取られるのかもしれない</li><li>急いで片方に決めず、相手なりの解き方にも任せるのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-7">12 相手の自律を認める</a>（p.71）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">26 頼り合う二つの価値</a>（pp.66–67）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-paradox">27 逆説と解けない問いを抱える</a>（p.71）</li></ul> | <ul class="cell-list"><li>葛藤は、頼り合う二つの価値の間にいつもある張りとして受け取られるのかもしれない</li><li>急いで片方に決めず、相手なりの解き方にも任せるのかもしれない</li></ul> |
 | 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-oth-2">2 分かってくれる人はほとんどいない</a>（p.82）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a>（pp.80–81）</li></ul> | <ul class="cell-list"><li>葛藤と名付けて、良い・悪いを決めたくなる自分の癖のほうに、先に気づくのかもしれない</li><li>相手の解き方を、限界も見ながら受け容れるのかもしれない</li></ul> |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-conflict">14 ぶつかり合いを見届ける</a>（p.88）</li></ul> | 葛藤は、解いたり打ち消したりしなくてもよい、在ることの一部として見届けられるのかもしれない |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-conflict">15 ぶつかり合いを見届ける</a>（p.88）</li></ul> | 葛藤は、解いたり打ち消したりしなくてもよい、在ることの一部として見届けられるのかもしれない |
 
 </div>
 
@@ -103,7 +103,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="かんじょう" data-updated="2026-12-26" data-page="11" data-page-title="感情とは" data-rows="8" data-basis="17"><summary><span class="msw-head">「感情」の受け取られ方<span class="msw-meta">感情とは・8 段階・最終更新 2026-12-26</span></span></summary>
+<details class="msw-word" data-yomi="かんじょう" data-updated="2026-12-29" data-page="11" data-page-title="感情とは" data-rows="8" data-basis="17"><summary><span class="msw-head">「感情」の受け取られ方<span class="msw-meta">感情とは・8 段階・最終更新 2026-12-29</span></span></summary>
 
 <div id="msw-word-emotion" data-peek-title="「感情」の受け取られ方">
 
@@ -118,9 +118,9 @@
 | 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-2">11 抑えた気持ちに気づく課題</a>（p.37）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-3">12 極端に理屈に寄る</a>（pp.38–39）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-1">13 「〜すべき」と恥や罪悪感</a>（p.39）</li></ul> | <ul class="cell-list"><li>「感情」は、理屈と並べると扱いにくいもの、理屈で片づけるものとして受け取られるのかもしれない</li><li>決まりに背いたときの恥や罪悪感も、気持ちとしてより、正しいか間違っているかの話に置き換えられやすいのかもしれない</li></ul> |
 | 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-emo-1">9 合わない気持ちを探る</a>（p.44）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-emo-2">11 細かく分けた気持ち</a>（p.49）</li></ul> | <ul class="cell-list"><li>「感情」は、自分を知り、自分や人の動機を理解するための手がかりとして受け取られるのかもしれない</li><li>見かけの下にある気持ちを探り、細かく名づけて扱える対象になり、合わない気持ちも、すぐ打ち消すより、探ってみるものになるのかもしれない</li></ul> |
 | 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-1">10 今ここの体験・感覚を頼る</a>（p.56）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-2">11 気持ちと考えと体の感覚</a>（p.57）</li></ul> | <ul class="cell-list"><li>「感情」は、考えより確かな、今ここの体験として受け取られるのかもしれない</li><li>体の感覚や考えと分けられず、体じゅうに広がるものとして受け取られ、「感じること」そのものに値打ちがあるように見えるのかもしれない</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-1">14 両価的な気持ちは自然</a>（p.67）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-2">15 強い気持ちは手がかり</a>（p.69）</li></ul> | <ul class="cell-list"><li>「感情」は、両価的なものも含めて自然なもの、自分と人の中で起きていることを知らせる信号として受け取られるのかもしれない</li><li>強い感情も追い払うものでなく、見るべきものの手がかりとして扱われ、似た感情の細かな違いが意味を持つのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-1">14 両価的な気持ちは自然</a>（p.67）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-2">16 強い気持ちは手がかり</a>（p.69）</li></ul> | <ul class="cell-list"><li>「感情」は、両価的なものも含めて自然なもの、自分と人の中で起きていることを知らせる信号として受け取られるのかもしれない</li><li>強い感情も追い払うものでなく、見るべきものの手がかりとして扱われ、似た感情の細かな違いが意味を持つのかもしれない</li></ul> |
 | 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-emo-1">10 考えや気持ちの移ろい</a>（p.80）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-emo-2">12 感情の確かさを問い直す</a>（p.83）</li></ul> | <ul class="cell-list"><li>「感情」は、感じたそばから、その確かさを問い直すものとして受け取られるのかもしれない</li><li>移ろいやすく、同じ型をくり返す心の働きの一つとして、少し離れた所から見られるものになるのかもしれない</li></ul> |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a>（p.87）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-uni-emo-2">8 境の無い所に境を作る</a>（p.88）</li></ul> | <ul class="cell-list"><li>「感情」という語も、ほかの言葉と同じく、境の無い所に人が引いた区切りとして受け取られるのかもしれない</li><li>属する感じと別である感じのような、ぶつかり合いそうな気持ちも、一緒に在るものとして受け取られるのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a>（p.87）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-uni-emo-2">9 境の無い所に境を作る</a>（p.88）</li></ul> | <ul class="cell-list"><li>「感情」という語も、ほかの言葉と同じく、境の無い所に人が引いた区切りとして受け取られるのかもしれない</li><li>属する感じと別である感じのような、ぶつかり合いそうな気持ちも、一緒に在るものとして受け取られるのかもしれない</li></ul> |
 
 </div>
 
@@ -138,7 +138,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="きょうかん" data-updated="2026-12-26" data-page="9" data-page-title="共感とは" data-rows="8" data-basis="37"><summary><span class="msw-head">「共感」の受け取られ方<span class="msw-meta">共感とは・8 段階・最終更新 2026-12-26</span></span></summary>
+<details class="msw-word" data-yomi="きょうかん" data-updated="2026-12-29" data-page="9" data-page-title="共感とは" data-rows="8" data-basis="37"><summary><span class="msw-head">「共感」の受け取られ方<span class="msw-meta">共感とは・8 段階・最終更新 2026-12-29</span></span></summary>
 
 <div id="msw-word-empathy" data-peek-title="「共感」の受け取られ方">
 
@@ -155,7 +155,7 @@
 | 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-2">3 場面によって違うふるまい</a>（p.57）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-3">5 裁くことが少なくなる</a>（p.58）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-5">8 共感し、受け容れる力が増す</a>（p.60）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-1">10 今ここの体験・感覚を頼る</a>（p.56）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-2">11 気持ちと考えと体の感覚</a>（p.57）</li></ul> | <ul class="cell-list"><li>共感は、それぞれの人の見方を、その人の側から感じ取り、違いを裁かずに受け容れることとして受け取られるのかもしれない</li><li>体で感じ取ることも、共感に入るのかもしれない</li><li>声を上げられなかった人の声が聞かれる場面には、とくに心が動くのかもしれない</li><li>評価や上下づけは、共感が欠けているしるしに見えることがあり、見方の違う近しい人には、共感してほしいのにされない、という痛みが生まれるのかもしれない</li></ul> |
 | 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-1">1 幅広い人を包む</a>（p.62）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-2">2 加害者でも被害者でもありうる</a>（p.63）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-3">5 人が育つのを助けたい</a>（p.65）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-4">6 強い気持ちを分かち合う</a>（p.68）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-5">7 それぞれの人生の劇の役者</a>（p.69）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-6">10 原理に立った怒り</a>（p.70）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-7">12 相手の自律を認める</a>（p.71）</li></ul> | <ul class="cell-list"><li>共感は、自分と相手の良い面も難しい面も受け容れたうえで、相手の人生の劇に心を動かされることとして掴まれるのかもしれない</li><li>相手の育ちを助けたい思い、不正への怒り、同じ原理を持つ人への共鳴が、どれも共感の源になりうる</li><li>一方で、相手が自分の見込みどおりに育たないとき、共感は苛立ちに変わることもあるのかもしれない</li><li>批判してくれる人がいることも、共感と並んで、互いが育つのに要るものとして見られるのかもしれない</li></ul> |
 | 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-oth-1">1 すぐ裁く癖を妨げと感じる</a>（p.81）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-oth-2">2 分かってくれる人はほとんどいない</a>（p.82）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-oth-3">4 深く共感的に共にいる</a>（p.83）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-oth-4">6 弱さを見せてつながる</a>（p.84）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-oth-5">8 傷を負った癒し手</a>（p.85）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-emo-2">12 感情の確かさを問い直す</a>（p.83）</li></ul> | <ul class="cell-list"><li>共感は、相手を分かりきることではなく、分かりきれないと知ったまま、相手が意味をつくる過程のそばにいることとして受け取られるのかもしれない</li><li>自分の傷や弱さを知っていることが、人の痛みに心が動く源になるのかもしれない</li><li>共感されたいのにされない孤独を知っていることも、共感の深さと結びつくのかもしれない</li><li>湧いた共感そのものも、感じたそばから確かかと問われ、「共感」の語も人の作った区切りの一つとして見られるのかもしれない</li></ul> |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a>（p.87）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-2">3 求めない濃い関係</a>（p.88）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-3">6 生きるもの全てとつながる</a>（p.89）</li></ul> | <ul class="cell-list"><li>共感は、自分と相手を分けてから近づくことというより、つながりと、別であることが、張りつめずに同時にある所に湧くものとして掴まれるのかもしれない</li><li>共に生きてもがくものとしての共感は、人に限らず、生きるもの全てに向くのかもしれない</li><li>どの段階の「共感」も、その所から見れば筋が通ったものとして、相手に変わることを求めずに見届けられるのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a>（p.87）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-2">4 求めない濃い関係</a>（p.88）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-3">7 生きるもの全てとつながる</a>（p.89）</li></ul> | <ul class="cell-list"><li>共感は、自分と相手を分けてから近づくことというより、つながりと、別であることが、張りつめずに同時にある所に湧くものとして掴まれるのかもしれない</li><li>共に生きてもがくものとしての共感は、人に限らず、生きるもの全てに向くのかもしれない</li><li>どの段階の「共感」も、その所から見れば筋が通ったものとして、相手に変わることを求めずに見届けられるのかもしれない</li></ul> |
 
 </div>
 
@@ -173,7 +173,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="ぐんもうぞうをひょうす" data-updated="2026-12-26" data-page="28" data-page-title="群盲象を評すとは" data-rows="8" data-basis="15"><summary><span class="msw-head">「群盲象を評す」の受け取られ方<span class="msw-meta">群盲象を評すとは・8 段階・最終更新 2026-12-26</span></span></summary>
+<details class="msw-word" data-yomi="ぐんもうぞうをひょうす" data-updated="2026-12-29" data-page="28" data-page-title="群盲象を評すとは" data-rows="8" data-basis="15"><summary><span class="msw-head">「群盲象を評す」の受け取られ方<span class="msw-meta">群盲象を評すとは・8 段階・最終更新 2026-12-29</span></span></summary>
 
 <div id="msw-word-blind-men-elephant" data-peek-title="「群盲象を評す」の受け取られ方">
 
@@ -188,9 +188,9 @@
 | 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-solo">9 一人で成果を出したい</a>（p.38）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）</li></ul> | <ul class="cell-list"><li>一部しか見ていないのは、ほかの人のほうだと受け取られるのかもしれない</li><li>自分の答えも、数ある答えの一つだという所は、聞き落とされやすいのかもしれない</li></ul> |
 | 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-trust">1 フィードバックを聞ける</a>（p.43）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-society">19 社会は統制でき、良くできる</a>（p.47）</li></ul> | <ul class="cell-list"><li>人の答えも聞いて集めれば、象の全体が分かる、という進め方として受け取られるのかもしれない</li><li>まだ誰も触れていない所が残る、という話は、飲み込みにくいのかもしれない</li></ul> |
 | 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules">15 どの見方も等しい</a>（p.53）</li></ul> | <ul class="cell-list"><li>どの答えも等しく正しい、という話として受け取られるのかもしれない</li><li>どの声にも場を作るうちに、答えを比べて選ぶことは、ためらわれるのかもしれない</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">21 いくつもの見方を比べてまとめる</a>（p.66）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-paradox">25 逆説と解けない問いを抱える</a>（p.71）</li></ul> | <ul class="cell-list"><li>触れた所の違いを比べてまとめ、どれを使うかを見極めるための見方として受け取られるのかもしれない</li><li>まとめたあとにも食い違いが残ることを、見積もりに入れておくのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">23 いくつもの見方を比べてまとめる</a>（p.66）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-paradox">27 逆説と解けない問いを抱える</a>（p.71）</li></ul> | <ul class="cell-list"><li>触れた所の違いを比べてまとめ、どれを使うかを見極めるための見方として受け取られるのかもしれない</li><li>まとめたあとにも食い違いが残ることを、見積もりに入れておくのかもしれない</li></ul> |
 | 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a>（p.73）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-uncert">16 行き渡った分からなさ</a>（p.76）</li></ul> | <ul class="cell-list"><li>一頭の象がいる、という置き方のほうも、人が作ったものとして問い直されるのかもしれない</li><li>自分の答えも、確かだと思えたところから疑い始めるのかもしれない</li></ul> |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-conflict">14 ぶつかり合いを見届ける</a>（p.88）</li></ul> | 違う答えがぶつかっていることを、解いたり打ち消したりせずに、見届けるだけでよいこととして受け取られるのかもしれない |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-conflict">15 ぶつかり合いを見届ける</a>（p.88）</li></ul> | 違う答えがぶつかっていることを、解いたり打ち消したりせずに、見届けるだけでよいこととして受け取られるのかもしれない |
 
 </div>
 
@@ -206,7 +206,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="けいかく" data-updated="2026-12-26" data-page="5" data-page-title="計画とは" data-rows="8" data-basis="13"><summary><span class="msw-head">「計画」の受け取られ方<span class="msw-meta">計画とは・8 段階・最終更新 2026-12-26</span></span></summary>
+<details class="msw-word" data-yomi="けいかく" data-updated="2026-12-29" data-page="5" data-page-title="計画とは" data-rows="8" data-basis="13"><summary><span class="msw-head">「計画」の受け取られ方<span class="msw-meta">計画とは・8 段階・最終更新 2026-12-29</span></span></summary>
 
 <div id="msw-word-susumekata-plan" data-peek-title="「計画」の受け取られ方">
 
@@ -221,9 +221,9 @@
 | 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-def">23 知性化・合理化・言い逃れ</a>（p.39）</li></ul> | <ul class="cell-list"><li>正確に書かれた手続き、と受け取るかもしれない</li><li>外れは、書き方の不備か、守らなかった人の問題として説明されるかもしれない</li></ul> |
 | 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control">20 統制できる度合いを高く見る</a>（p.48）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-fear">24 依存と服従へ引き戻される</a>（p.50）</li></ul> | <ul class="cell-list"><li>未来は予想できる、という前提に立ちやすいかもしれない</li><li>人の作った計画に従うことは、引き戻しに感じられるかもしれない</li></ul> |
 | 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-tm-pl">14 未来は本当には知りえない</a>（p.61）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-def">27 皮肉と虚無</a>（p.58）</li></ul> | <ul class="cell-list"><li>みんなの声を合わせた仮の合意、と受け取るかもしれない</li><li>極端には、どうせ計画など、と虚無に向かうかもしれない</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-paradox">25 逆説と解けない問いを抱える</a>（p.71）</li></ul> | 外れることも込みで立てる仮説、と受け取るかもしれない |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-paradox">27 逆説と解けない問いを抱える</a>（p.71）</li></ul> | 外れることも込みで立てる仮説、と受け取るかもしれない |
 | 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-main">21 理解してくれる人はいない</a>（p.85）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-def">24 昇華・ユーモア・括弧に入れる</a>（p.84）</li></ul> | <ul class="cell-list"><li>要るときに使う物語として、括弧に入れて持つかもしれない</li><li>そう見ていることを、周りに伝えにくいかもしれない</li></ul> |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-goal">13 目標に執着しない</a>（p.88）</li></ul> | 縛るものでなく、要るところで動くための目安、と受け取るかもしれない |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-goal">14 目標に執着しない</a>（p.88）</li></ul> | 縛るものでなく、要るところで動くための目安、と受け取るかもしれない |
 
 </div>
 
@@ -237,7 +237,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="こうしょう" data-updated="2026-12-26" data-page="20" data-page-title="交渉とは" data-rows="8" data-basis="17"><summary><span class="msw-head">「交渉」の受け取られ方<span class="msw-meta">交渉とは・8 段階・最終更新 2026-12-26</span></span></summary>
+<details class="msw-word" data-yomi="こうしょう" data-updated="2026-12-29" data-page="20" data-page-title="交渉とは" data-rows="8" data-basis="17"><summary><span class="msw-head">「交渉」の受け取られ方<span class="msw-meta">交渉とは・8 段階・最終更新 2026-12-29</span></span></summary>
 
 <div id="msw-word-negotiation" data-peek-title="「交渉」の受け取られ方">
 
@@ -252,9 +252,9 @@
 | 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main-4">22 強い構えで打ち消す</a>（p.40）</li></ul> | <ul class="cell-list"><li>交渉は、自分の案の正しさを通すこととして受け取られるのかもしれない</li><li>譲ることは、知らないことや弱さを認めることに感じられるのかもしれない</li></ul> |
 | 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-oth-2">7 気持ちや動機を目標に生かす</a>（p.49）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-result">10 良い結果で報われる</a>（p.45）</li></ul> | <ul class="cell-list"><li>交渉は、目標に届くための手段の一つとして受け取られるのかもしれない</li><li>相手の気持ちや動機に関心を持ち、それを目標に生かせないかと考えるのかもしれない</li></ul> |
 | 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-diff">7 違いそのものが関心の中心</a>（p.59）</li></ul> | <ul class="cell-list"><li>交渉は、違う見方が出会うこととして受け取られるのかもしれない</li><li>違いをまとめて脇へ置くことや、自分の見方を押しつけることには、ためらいがあるのかもしれない</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-7">12 相手の自律を認める</a>（p.71）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">24 頼り合う二つの価値</a>（pp.66–67）</li></ul> | <ul class="cell-list"><li>交渉は、対立しながら頼り合う二つの価値を、どちらも手放さずに扱うこととして受け取られるのかもしれない</li><li>相手なりの解き方も認めるのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-7">12 相手の自律を認める</a>（p.71）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">26 頼り合う二つの価値</a>（pp.66–67）</li></ul> | <ul class="cell-list"><li>交渉は、対立しながら頼り合う二つの価値を、どちらも手放さずに扱うこととして受け取られるのかもしれない</li><li>相手なりの解き方も認めるのかもしれない</li></ul> |
 | 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-oth-2">2 分かってくれる人はほとんどいない</a>（p.82）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a>（pp.80–81）</li></ul> | <ul class="cell-list"><li>どちらの言い分も、その人なりに作られた意味として見えるのかもしれない</li><li>相手の言い分を、限界も見ながら受け容れるのかもしれない</li></ul> |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a>（p.87）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-goal">13 目標に執着しない</a>（p.88）</li></ul> | <ul class="cell-list"><li>交渉は、取り決めにとらわれずに、要る所では、まっすぐに言うこととして受け取られるのかもしれない</li><li>相手に、今と違う人であることは求めないのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a>（p.87）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-goal">14 目標に執着しない</a>（p.88）</li></ul> | <ul class="cell-list"><li>交渉は、取り決めにとらわれずに、要る所では、まっすぐに言うこととして受け取られるのかもしれない</li><li>相手に、今と違う人であることは求めないのかもしれない</li></ul> |
 
 </div>
 
@@ -272,7 +272,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="こうそう" data-updated="2026-12-26" data-page="0" data-page-title="構想とは" data-rows="7" data-basis="25"><summary><span class="msw-head">「構想」の受け取られ方<span class="msw-meta">構想とは・7 段階・最終更新 2026-12-26</span></span></summary>
+<details class="msw-word" data-yomi="こうそう" data-updated="2026-12-29" data-page="0" data-page-title="構想とは" data-rows="7" data-basis="25"><summary><span class="msw-head">「構想」の受け取られ方<span class="msw-meta">構想とは・7 段階・最終更新 2026-12-29</span></span></summary>
 
 <div id="msw-word-kousou" data-peek-title="「構想」の受け取られ方">
 
@@ -287,7 +287,7 @@
 | 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-tm-ex">14 直線の時間で捉え始める</a>（pp.36–37）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main">19 自分の特別さを失う</a>（p.40）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main-2">20 群れへ引き戻される</a>（p.40）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main-3">21 確かさを失う</a>（p.40）</li></ul> | <ul class="cell-list"><li>構想は、自分の腕と正しさで描く筋として掴まれるのかもしれない</li><li>ほかの人の構想と並べられると、その確かさをおびやかすものに見えるのかもしれない</li></ul> |
 | 達成者（オファロンの STAGES の段階の番号で 3.5 のあたり） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-tm-ach-3">12 思い描いた目標と着いた現実</a>（pp.29–30）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-tm-ach">13 5〜10 年の幅で思い描く</a>（p.41）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-tm-ach-2">14 計画的に進め、見直す</a>（p.42）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-dep">23 理想を果たせなかった罪悪感</a>（p.50）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-fear">24 依存と服従へ引き戻される</a>（p.50）</li></ul> | <ul class="cell-list"><li>辞書の意味の構想（内容と実現の方法の骨組み）が、いちばん自然に使える語になるのかもしれない</li><li>自分の手で進めている、という統制の感じを守る像として掴まれ、像を現実と取り違えているあいだは、そのおそれに触れずに済むのかもしれない</li></ul> |
 | 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-tm-pl">14 未来は本当には知りえない</a>（p.61）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-dep-a">22 達成者の競争へ吸い戻される</a>（p.58）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">26 誰も先に立って決めなくなる</a>（p.59）</li></ul> | <ul class="cell-list"><li>像は、知りえない先についての仮のものになる</li><li>構想を立てることそのものが、競争へ戻る動きとして避けられることもあるのかもしれない</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-tm-st">19 大きな目的に動かされる</a>（p.64）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main">28 可能性を果たせない</a>（p.72）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main-3">30 普遍的な原理に沿って生きられない</a>（p.72）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main-4">31 勇気を失う</a>（p.72）</li></ul> | <ul class="cell-list"><li>未来は知りえないと見たうえで、像をもう一度持つ形と読める</li><li>大きな構想は、原理に沿って生きていることを確かめる像として掴まれるのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-tm-st">21 大きな目的に動かされる</a>（p.64）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main">30 可能性を果たせない</a>（p.72）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main-3">32 普遍的な原理に沿って生きられない</a>（p.72）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main-4">33 勇気を失う</a>（p.72）</li></ul> | <ul class="cell-list"><li>未来は知りえないと見たうえで、像をもう一度持つ形と読める</li><li>大きな構想は、原理に沿って生きていることを確かめる像として掴まれるのかもしれない</li></ul> |
 | 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a>（p.73）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-main">21 理解してくれる人はいない</a>（p.85）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-main-2">22 そのおそれ自体が傲慢か</a>（p.85）</li></ul> | <ul class="cell-list"><li>構想を、人が作った物語として見る</li><li>そう見ていることが、人と通じ合えないおそれに結びつくのかもしれない</li></ul> |
 
 </div>
@@ -304,7 +304,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="こうぞうるいじ" data-updated="2026-12-26" data-page="27" data-page-title="構造類似とは" data-rows="8" data-basis="16"><summary><span class="msw-head">「構造類似」の受け取られ方<span class="msw-meta">構造類似とは・8 段階・最終更新 2026-12-26</span></span></summary>
+<details class="msw-word" data-yomi="こうぞうるいじ" data-updated="2026-12-29" data-page="27" data-page-title="構造類似とは" data-rows="8" data-basis="16"><summary><span class="msw-head">「構造類似」の受け取られ方<span class="msw-meta">構造類似とは・8 段階・最終更新 2026-12-29</span></span></summary>
 
 <div id="msw-word-structural-similarity" data-peek-title="「構造類似」の受け取られ方">
 
@@ -319,9 +319,9 @@
 | 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-detail">24 細部に目が向く</a>（p.37）</li></ul> | <ul class="cell-list"><li>自分の専門の基準で、対応が正しいかを確かめるものとして受け取られるのかもしれない</li><li>細部の違いが一つ見つかると、似ているという話の全体が退けられるのかもしれない</li></ul> |
 | 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-result">10 良い結果で報われる</a>（p.45）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-measure">22 知識と測定と予測で統制する</a>（p.50）</li></ul> | <ul class="cell-list"><li>ほかの分野で効いたやり方を、自分の目標に移すための手がかりとして受け取られるのかもしれない</li><li>どれだけ似ているかを測れば、結果も予測できると見るのかもしれない</li></ul> |
 | 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-diff">7 違いそのものが関心の中心</a>（p.59）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules">15 どの見方も等しい</a>（p.53）</li></ul> | <ul class="cell-list"><li>どこから見るかで変わる、見え方の一つとして受け取られるのかもしれない</li><li>似ている所をまとめるより、まとめると見えなくなる違いのほうに、関心が向くのかもしれない</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-self-1">4 広がった気づき</a>（p.64）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">21 いくつもの見方を比べてまとめる</a>（p.66）</li></ul> | <ul class="cell-list"><li>別々の出来事の下に、同じ型が時間をかけて現れる、という話として受け取られるのかもしれない</li><li>いくつもの見方を比べ、どこまで似ていると言ってよいかを見極めようとするのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-self-1">4 広がった気づき</a>（p.64）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">23 いくつもの見方を比べてまとめる</a>（p.66）</li></ul> | <ul class="cell-list"><li>別々の出来事の下に、同じ型が時間をかけて現れる、という話として受け取られるのかもしれない</li><li>いくつもの見方を比べ、どこまで似ていると言ってよいかを見極めようとするのかもしれない</li></ul> |
 | 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-sowhat">9 「それで？」</a>（p.78）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-maps">17 全体を包む地図を作る</a>（pp.77–78）</li></ul> | <ul class="cell-list"><li>重なって見える形も、人が作ったものとして受け取られるのかもしれない</li><li>そうと知りながら大きな見取りを作り、それが日々の暮らしにどう役立つのかを問い返すのかもしれない</li></ul> |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-grain">10 一粒の砂に世界を見る</a>（p.87）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-names">12 源に区別は無い</a>（p.88）</li></ul> | <ul class="cell-list"><li>一つのものの限りのある姿と、ほかのものにも通う意味とを、同時に見ることとして受け取られるのかもしれない</li><li>似ていると言うことも、違うと言うことも、通じ合うために要る区別と見るのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-grain">11 一粒の砂に世界を見る</a>（p.87）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-names">13 源に区別は無い</a>（p.88）</li></ul> | <ul class="cell-list"><li>一つのものの限りのある姿と、ほかのものにも通う意味とを、同時に見ることとして受け取られるのかもしれない</li><li>似ていると言うことも、違うと言うことも、通じ合うために要る区別と見るのかもしれない</li></ul> |
 
 </div>
 
@@ -337,7 +337,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="こころとからだのあいだ" data-updated="2026-12-26" data-page="22" data-page-title="心と身体の間の仮説" data-rows="8" data-basis="16"><summary><span class="msw-head">「心と身体の間」の受け取られ方<span class="msw-meta">心と身体の間の仮説・8 段階・最終更新 2026-12-26</span></span></summary>
+<details class="msw-word" data-yomi="こころとからだのあいだ" data-updated="2026-12-29" data-page="22" data-page-title="心と身体の間の仮説" data-rows="8" data-basis="16"><summary><span class="msw-head">「心と身体の間」の受け取られ方<span class="msw-meta">心と身体の間の仮説・8 段階・最終更新 2026-12-29</span></span></summary>
 
 <div id="msw-word-mind-body-between" data-peek-title="「心と身体の間」の受け取られ方">
 
@@ -352,9 +352,9 @@
 | 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-3">7 意見を足して上に立つ</a>（p.38）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-3">12 極端に理屈に寄る</a>（pp.38–39）</li></ul> | <ul class="cell-list"><li>体は体、気持ちは気持ちと分けて、どの仕組みの説明が正しいかの話として受け取られるのかもしれない</li><li>図は、自分の専門の基準で正しいかを確かめる相手に見えるのかもしれない</li></ul> |
 | 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-emo-2">11 細かく分けた気持ち</a>（p.49）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-measure">22 知識と測定と予測で統制する</a>（p.50）</li></ul> | <ul class="cell-list"><li>測って確かめられる、原因と結果のつながりとして受け取られるのかもしれない</li><li>仕組みが分かれば、体調や気持ちを整えて目標に生かせるもの、に見えるのかもしれない</li></ul> |
 | 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-2">11 気持ちと考えと体の感覚</a>（p.57）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-body-1">12 体と心のつながり</a>（p.57）</li></ul> | <ul class="cell-list"><li>説明される仕組みより、今ここで感じられるつながりとして受け取られるのかもしれない</li><li>気持ちと考えと体の感覚が影響し合う、という自分の体験に近く、部品に分けた図は、分けすぎに見えるのかもしれない</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-2">15 強い気持ちは手がかり</a>（p.69）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-body-1">16 感覚と感情に感じ入る</a>（p.69）</li></ul> | <ul class="cell-list"><li>感じることと、筋道立てて考えることの、両方から近づくものとして受け取られるのかもしれない</li><li>図は、強い気持ちが何を知らせているのかを見る、手がかりの一つになるのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-2">16 強い気持ちは手がかり</a>（p.69）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-body-1">17 感覚と感情に感じ入る</a>（p.69）</li></ul> | <ul class="cell-list"><li>感じることと、筋道立てて考えることの、両方から近づくものとして受け取られるのかもしれない</li><li>図は、強い気持ちが何を知らせているのかを見る、手がかりの一つになるのかもしれない</li></ul> |
 | 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-body-1">11 体の状態も知の源</a>（p.81）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-dismantle">18 建てたそばから崩す</a>（p.83）</li></ul> | <ul class="cell-list"><li>体の状態は、考えと同じくらい頼りになる知らせとして受け取られるのかもしれない</li><li>一方で、心と身体に分ける言葉も、間を描いた図も、人が組み立てたものに見え、描いたそばから崩したくなるのかもしれない</li></ul> |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-uni-emo-2">8 境の無い所に境を作る</a>（p.88）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-names">12 源に区別は無い</a>（p.88）</li></ul> | <ul class="cell-list"><li>「心」も「身体」も「間」も、境の無い所に人が引いた区切りとして受け取られるのかもしれない</li><li>区切りは、通じ合うために要るものとして、そのまま使われるのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-uni-emo-2">9 境の無い所に境を作る</a>（p.88）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-names">13 源に区別は無い</a>（p.88）</li></ul> | <ul class="cell-list"><li>「心」も「身体」も「間」も、境の無い所に人が引いた区切りとして受け取られるのかもしれない</li><li>区切りは、通じ合うために要るものとして、そのまま使われるのかもしれない</li></ul> |
 
 </div>
 
@@ -372,7 +372,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="しさくやるーる" data-updated="2026-12-26" data-page="10" data-page-title="心理的安全性とは" data-rows="7" data-basis="27"><summary><span class="msw-head">「心理的安全性を高めよう」が、施策やルールになりやすい形<span class="msw-meta">心理的安全性とは・7 段階・最終更新 2026-12-26</span></span></summary>
+<details class="msw-word" data-yomi="しさくやるーる" data-updated="2026-12-29" data-page="10" data-page-title="心理的安全性とは" data-rows="7" data-basis="27"><summary><span class="msw-head">「心理的安全性を高めよう」が、施策やルールになりやすい形<span class="msw-meta">心理的安全性とは・7 段階・最終更新 2026-12-29</span></span></summary>
 
 <div id="msw-word-psychological-safety-policy" data-peek-title="「心理的安全性を高めよう」が、施策やルールになりやすい形">
 
@@ -387,7 +387,7 @@
 | 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main">19 自分の特別さを失う</a>（p.40）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-def">23 知性化・合理化・言い逃れ</a>（p.39）</li></ul> | <ul class="cell-list"><li>一つの正しい手順やチェックリストとしての施策</li><li>手順どおりかで評価する</li></ul> |
 | 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-rules">17 理由を添えて規則を曲げる</a>（pp.48–49）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-fear">24 依存と服従へ引き戻される</a>（p.50）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-fear-2">25 前進と統制を失う</a>（p.50）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-def">26 知性化・合理化・影の抑え込み</a>（p.49）</li></ul> | <ul class="cell-list"><li>成果を上げるための指標としての施策</li><li>数値の目標を置いて高める</li></ul> |
 | 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules">15 どの見方も等しい</a>（p.53）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-box">20 慣習の枠へ引き戻される</a>（p.53）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-parts">21 自分の中の違う部分</a>（p.58）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">26 誰も先に立って決めなくなる</a>（p.59）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-def">27 皮肉と虚無</a>（p.58）</li></ul> | <ul class="cell-list"><li>全員の声を等しく聞く場づくり</li><li>どの見方も等しく見るので、施策の良し悪しを評価する拠り所を置きにくい</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">21 いくつもの見方を比べてまとめる</a>（p.66）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main">28 可能性を果たせない</a>（p.72）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main-3">30 普遍的な原理に沿って生きられない</a>（p.72）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-def">32 抑制・利他・ユーモア</a>（p.72）</li></ul> | <ul class="cell-list"><li>場面に合わせて形を変える施策</li><li>異論を、決めるための材料にする仕組み</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">23 いくつもの見方を比べてまとめる</a>（p.66）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main">30 可能性を果たせない</a>（p.72）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main-3">32 普遍的な原理に沿って生きられない</a>（p.72）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-def">34 抑制・利他・ユーモア</a>（p.72）</li></ul> | <ul class="cell-list"><li>場面に合わせて形を変える施策</li><li>異論を、決めるための材料にする仕組み</li></ul> |
 | 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a>（pp.80–81）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-main">21 理解してくれる人はいない</a>（p.85）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-def">24 昇華・ユーモア・括弧に入れる</a>（p.84）</li></ul> | <ul class="cell-list"><li>正解を置かない施策</li><li>言葉にしにくいものを残す余地</li></ul> |
 
 </div>
@@ -402,7 +402,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="しんらい" data-updated="2026-12-26" data-page="13" data-page-title="信頼とは" data-rows="9" data-basis="21"><summary><span class="msw-head">「信頼」の受け取られ方<span class="msw-meta">信頼とは・9 段階・最終更新 2026-12-26</span></span></summary>
+<details class="msw-word" data-yomi="しんらい" data-updated="2026-12-29" data-page="13" data-page-title="信頼とは" data-rows="9" data-basis="21"><summary><span class="msw-head">「信頼」の受け取られ方<span class="msw-meta">信頼とは・9 段階・最終更新 2026-12-29</span></span></summary>
 
 <div id="msw-word-trust" data-peek-title="「信頼」の受け取られ方">
 
@@ -418,9 +418,9 @@
 | 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-1">1 自分の考えと基準に見合うか</a>（p.35）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-2">4 批判に傷つく</a>（p.37）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-4">10 弱みを見せない</a>（p.40）</li></ul> | <ul class="cell-list"><li>信頼は、相手の知識や腕前が、自分の考えと基準に見合うかで決まるものとして受け取られるのかもしれない</li><li>自分を認めてくれる仲間は頼りにしても、弱みを見せて相手に預けることは、自分の確かさを失うことに見えるのかもしれない</li></ul> |
 | 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-trust">1 フィードバックを聞ける</a>（p.43）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-oth-6">6 本当に人に任せられる</a>（p.48）</li></ul> | <ul class="cell-list"><li>信頼は、先の結果についての見込みとして受け取られるのかもしれない</li><li>人には、やり方が自分と違ってもよい仕事をすると見込んで任せること、自分には、努力や学びで良くしていけると見込むことが、信頼と呼ばれるのかもしれない</li></ul> |
 | 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-1">10 今ここの体験・感覚を頼る</a>（p.56）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-distrust">16 常識と理屈を信頼しにくい</a>（p.55）</li></ul> | <ul class="cell-list"><li>信頼は、人や決まりに預けるものより、今ここの自分の体験や感じ方に向くものとして受け取られるのかもしれない</li><li>世の常識や、理屈で組んだ正しさは、信頼しにくいものに見えるのかもしれない</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-4">6 強い気持ちを分かち合う</a>（p.68）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-trust-next">13 次の世代をどう信頼するか</a>（p.71）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-trust-emo">17 ふたたび確かさを持つ</a>（p.69）</li></ul> | <ul class="cell-list"><li>信頼は、皮肉や疑いが強まった時期のあとで、もう一度、人と自分に向けられるものとして受け取られるのかもしれない</li><li>思いやってくれる人だけでなく、批判してくれる人も、信頼して自分を開く相手に入るのかもしれない</li><li>退く時期が近づくと、次の世代に任せて力を抜けるか、という形で、信頼が問いになるのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-4">6 強い気持ちを分かち合う</a>（p.68）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-trust-next">13 次の世代をどう信頼するか</a>（p.71）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-trust-emo">18 ふたたび確かさを持つ</a>（p.69）</li></ul> | <ul class="cell-list"><li>信頼は、皮肉や疑いが強まった時期のあとで、もう一度、人と自分に向けられるものとして受け取られるのかもしれない</li><li>思いやってくれる人だけでなく、批判してくれる人も、信頼して自分を開く相手に入るのかもしれない</li><li>退く時期が近づくと、次の世代に任せて力を抜けるか、という形で、信頼が問いになるのかもしれない</li></ul> |
 | 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-oth-2">2 分かってくれる人はほとんどいない</a>（p.82）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-oth-4">6 弱さを見せてつながる</a>（p.84）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-uncert">16 行き渡った分からなさ</a>（p.76）</li></ul> | <ul class="cell-list"><li>信頼も、確かだと思えたことの一つとして問い直されるのかもしれない</li><li>相手を全部分かれるとは思わないまま、弱さを見せてつながることが、信頼に近いものとして受け取られるのかもしれない</li></ul> |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a>（p.87）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-3">6 生きるもの全てとつながる</a>（p.89）</li></ul> | <ul class="cell-list"><li>信頼は、相手を変えようとせず、違いのまま尊ぶことに近いものとして受け取られるのかもしれない</li><li>確かめてから預けるものというより、別の存在でありながらつながっている、という感じの中に置かれるのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a>（p.87）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-3">7 生きるもの全てとつながる</a>（p.89）</li></ul> | <ul class="cell-list"><li>信頼は、相手を変えようとせず、違いのまま尊ぶことに近いものとして受け取られるのかもしれない</li><li>確かめてから預けるものというより、別の存在でありながらつながっている、という感じの中に置かれるのかもしれない</li></ul> |
 
 </div>
 
@@ -440,7 +440,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="しんりてきあんぜんせいをたかめよう" data-updated="2026-12-26" data-page="10" data-page-title="心理的安全性とは" data-rows="7" data-basis="20"><summary><span class="msw-head">「心理的安全性を高めよう」の聞こえ方<span class="msw-meta">心理的安全性とは・7 段階・最終更新 2026-12-26</span></span></summary>
+<details class="msw-word" data-yomi="しんりてきあんぜんせいをたかめよう" data-updated="2026-12-29" data-page="10" data-page-title="心理的安全性とは" data-rows="7" data-basis="20"><summary><span class="msw-head">「心理的安全性を高めよう」の聞こえ方<span class="msw-meta">心理的安全性とは・7 段階・最終更新 2026-12-29</span></span></summary>
 
 <div id="msw-word-psychological-safety" data-peek-title="「心理的安全性を高めよう」の聞こえ方">
 
@@ -455,7 +455,7 @@
 | 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main">19 自分の特別さを失う</a>（p.40）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-def">23 知性化・合理化・言い逃れ</a>（p.39）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-org">25 専門職の一部がなじむ段階</a>（p.39）</li></ul> | <ul class="cell-list"><li>自分の専門や判断を否定されないこと</li><li>分かっていない人に口を出されないこと</li></ul> |
 | 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-fear">24 依存と服従へ引き戻される</a>（p.50）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-fear-2">25 前進と統制を失う</a>（p.50）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-def">26 知性化・合理化・影の抑え込み</a>（p.49）</li></ul> | <ul class="cell-list"><li>成果に口を出されないこと</li><li>成果を上げるために高める手段</li></ul> |
 | 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-box">20 慣習の枠へ引き戻される</a>（p.53）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-parts">21 自分の中の違う部分</a>（p.58）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-def">27 皮肉と虚無</a>（p.58）</li></ul> | <ul class="cell-list"><li>一つの正解を押しつけられないこと</li><li>上からの「高めよう」という号令そのものが、押しつけに聞こえることもある</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main">28 可能性を果たせない</a>（p.72）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main-3">30 普遍的な原理に沿って生きられない</a>（p.72）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-def">32 抑制・利他・ユーモア</a>（p.72）</li></ul> | 異論や失敗を、学びと変化の材料として出し合えること |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main">30 可能性を果たせない</a>（p.72）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main-3">32 普遍的な原理に沿って生きられない</a>（p.72）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-def">34 抑制・利他・ユーモア</a>（p.72）</li></ul> | 異論や失敗を、学びと変化の材料として出し合えること |
 | 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-main">21 理解してくれる人はいない</a>（p.85）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-def">24 昇華・ユーモア・括弧に入れる</a>（p.84）</li></ul> | 言葉にしきれないことも、決めつけずに受け止め合えること |
 
 </div>
@@ -472,7 +472,42 @@
 
 </details>
 
-<details class="msw-word" data-yomi="せいか" data-updated="2026-12-26" data-page="3" data-page-title="プロジェクトとは" data-rows="8" data-basis="12"><summary><span class="msw-head">「成果」の受け取られ方<span class="msw-meta">プロジェクトとは・8 段階・最終更新 2026-12-26</span></span></summary>
+<details class="msw-word" data-yomi="じゅよう" data-updated="2026-12-29" data-page="31" data-page-title="受容とは" data-rows="8" data-basis="21"><summary><span class="msw-head">「受容」の受け取られ方<span class="msw-meta">受容とは・8 段階・最終更新 2026-12-29</span></span></summary>
+
+<div id="msw-word-acceptance" data-peek-title="「受容」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="acceptance.html">受容とは</a>」（概念ページ）</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 受容の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>（p.26）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-def">16 人のせいにする・投影</a>（p.27）</li></ul> | <ul class="cell-list"><li>受容は、負けを認めることのように受け取られるのかもしれない</li><li>起きた悪いことは誰かのせいに見え、受け入れれば、つけこまれると感じられるのかもしれない</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-emo-1">10 否定的な気持ちを打ち消す</a>（p.33）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-boat">14 波風を立てない</a>（p.31）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-rules">15 規則を問わずに従う</a>（p.32）</li></ul> | <ul class="cell-list"><li>受容は、波風を立てずに、決まったことに従うこととして受け取られるのかもしれない</li><li>嫌だと感じる気持ちは抑えられ、本人にも、もう受け容れたように感じられるのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-2">11 抑えた気持ちに気づく課題</a>（p.37）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-3">12 極端に理屈に寄る</a>（pp.38–39）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-def">23 知性化・合理化・言い逃れ</a>（p.39）</li></ul> | <ul class="cell-list"><li>受容は、わけが分かって納得することとして受け取られるのかもしれない</li><li>理屈で説明がつくと、残っている悔しさには気づきにくいのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-urgent">16 時間が過ぎていく切迫</a>（p.47）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-society">19 社会は統制でき、良くできる</a>（p.47）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-dep">23 理想を果たせなかった罪悪感</a>（p.50）</li></ul> | <ul class="cell-list"><li>受容は、できることが残っているのに諦めることのように受け取られるのかもしれない</li><li>受け容れるとしても、次へ進むために早く済ませたいことになり、済まない自分を責めるのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-3">5 裁くことが少なくなる</a>（p.58）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-5">8 共感し、受け容れる力が増す</a>（p.60）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-1">10 今ここの体験・感覚を頼る</a>（p.56）</li></ul> | <ul class="cell-list"><li>受容は、いま感じていることを、裁かずにそのまま感じることとして受け取られるのかもしれない</li><li>どの人の感じ方も受け容れようとして、自分の嫌だという気持ちを言い出しにくくなることもあるのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-3">15 苦しい気持ちに耐えやすくなる</a>（p.68）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-4">19 ありのままの全部の受け容れは、まだ途中</a>（p.70）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">25 統制できることの限界</a>（p.64）</li></ul> | <ul class="cell-list"><li>受容は、思いどおりにできないことがあると知ったうえで、良い面も困った面も引き受けることとして受け取られるのかもしれない</li><li>その分、受け容れられる自分になることが、また一つの目標になるのかもしれない</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-self-1">3 考えや気持ちの行き来を見届ける</a>（p.82）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a>（pp.80–81）</li></ul> | <ul class="cell-list"><li>「受け容れた」と言ったそばから、そう決めたがる自分の癖に気づくのかもしれない</li><li>受け容れたかどうかを決めずに、気持ちの行き来を見届けることのほうへ、関心が向くのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-self-2">3 自分も、変えようとせずに受け容れる</a>（pp.87–88）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-conflict">15 ぶつかり合いを見届ける</a>（p.88）</li></ul> | 受容は、これからすることではなく、起きていることを、解いたり打ち消したりせずに見届けている、いまのありようとして受け取られるのかもしれない |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「受容」という語の受け取られ方を推測したものです。
+
+戦略家とユニティブの行は、受け容れることをじかに述べた記述も根拠にしています。戦略家の段階について、原典は、ありのままをすべて受け容れることは、まだこの段階の構えの一部ではない、と断っています（p.70）。ほかの行には、感情の扱い・守り方・規則との関わり方などの記述を使いました。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。
+
+推測の列は、同じ行の根拠を受容に当てた Claude の推測です。原典にこの形の表はありません。
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="せいか" data-updated="2026-12-29" data-page="3" data-page-title="プロジェクトとは" data-rows="8" data-basis="12"><summary><span class="msw-head">「成果」の受け取られ方<span class="msw-meta">プロジェクトとは・8 段階・最終更新 2026-12-29</span></span></summary>
 
 <div id="msw-word-susumekata-outcome" data-peek-title="「成果」の受け取られ方">
 
@@ -487,9 +522,9 @@
 | 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-right">16 物事を正しくする</a>（p.37）</li></ul> | 使われるかどうかより、出来の確かさと品質で測るかもしれない |
 | 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-fear-2">25 前進と統制を失う</a>（p.50）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-def">26 知性化・合理化・影の抑え込み</a>（p.49）</li></ul> | <ul class="cell-list"><li>達成した目標と数字で測るかもしれない</li><li>届かなかった所は、見ないでおかれるかもしれない</li></ul> |
 | 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-dep-a">22 達成者の競争へ吸い戻される</a>（p.58）</li></ul> | <ul class="cell-list"><li>結果より、関わった人それぞれにとっての意味で見るかもしれない</li><li>数字だけの成果は、競争への引き戻しに見えるかもしれない</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-history">18 歴史の視野と一生の見通し</a>（pp.62–63）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-def">32 抑制・利他・ユーモア</a>（p.72）</li></ul> | <ul class="cell-list"><li>長い目で見た変化で見るかもしれない</li><li>果たせなかったことを、肯定的に捉え直すかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-history">20 歴史の視野と一生の見通し</a>（pp.62–63）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-def">34 抑制・利他・ユーモア</a>（p.72）</li></ul> | <ul class="cell-list"><li>長い目で見た変化で見るかもしれない</li><li>果たせなかったことを、肯定的に捉え直すかもしれない</li></ul> |
 | 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-seeds">14 分からない種をまく</a>（p.84）</li></ul> | <ul class="cell-list"><li>誰が何を成果と呼ぶか、という語りの一つと見るかもしれない</li><li>芽が出るか分からないものも成果に含めるかもしれない</li></ul> |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-goal">13 目標に執着しない</a>（p.88）</li></ul> | 届くことに執着せず、要るところで動いた結果として受け取るかもしれない |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-goal">14 目標に執着しない</a>（p.88）</li></ul> | 届くことに執着せず、要るところで動いた結果として受け取るかもしれない |
 
 </div>
 
@@ -503,7 +538,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="そうぞう" data-updated="2026-12-26" data-page="23" data-page-title="創造の定義" data-rows="8" data-basis="15"><summary><span class="msw-head">「創造」の受け取られ方<span class="msw-meta">創造の定義・8 段階・最終更新 2026-12-26</span></span></summary>
+<details class="msw-word" data-yomi="そうぞう" data-updated="2026-12-29" data-page="23" data-page-title="創造の定義" data-rows="8" data-basis="15"><summary><span class="msw-head">「創造」の受け取られ方<span class="msw-meta">創造の定義・8 段階・最終更新 2026-12-29</span></span></summary>
 
 <div id="msw-word-creation-definition" data-peek-title="「創造」の受け取られ方">
 
@@ -518,9 +553,9 @@
 | 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-auth">17 専門の知識で際立つ</a>（p.37）</li></ul> | <ul class="cell-list"><li>創造は、専門の腕を磨いて、人には作れないものを仕上げることとして受け取られるのかもしれない</li><li>自分のやり方と違う作り方は、出来の悪いものに見えるのかもしれない</li></ul> |
 | 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-society">19 社会は統制でき、良くできる</a>（p.47）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-measure">22 知識と測定と予測で統制する</a>（p.50）</li></ul> | <ul class="cell-list"><li>創造は、社会や仕事を良くする成果を生む力として受け取られるのかもしれない</li><li>どれだけ創造的かを測り、伸ばせるものと見るのかもしれない</li></ul> |
 | 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules">15 どの見方も等しい</a>（p.53）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-problem">19 何を問題とするかを見定める</a>（p.56）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-room">28 余地と時間があれば価値を持ち込む</a>（p.57）</li></ul> | <ul class="cell-list"><li>個人主義の形の人には、自分でいられる余地の中で、自由に試し、遊ぶように探ることとして受け取られるのかもしれない</li><li>どの作品が優れているかを決めることには、ためらいがあるのかもしれない</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-creative">22 枠の外で考える</a>（p.69）</li></ul> | 創造は、慣習のやり方も退けずに考えに入れながら、枠の外から、長い先の問題をまとまった形で解いていくこととして受け取られるのかもしれない |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-creative">24 枠の外で考える</a>（p.69）</li></ul> | 創造は、慣習のやり方も退けずに考えに入れながら、枠の外から、長い先の問題をまとまった形で解いていくこととして受け取られるのかもしれない |
 | 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-maps">17 全体を包む地図を作る</a>（pp.77–78）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-dismantle">18 建てたそばから崩す</a>（p.83）</li></ul> | <ul class="cell-list"><li>構成に気づく形の人には、意味は作られたものと知りながら、全体を包むものを献身をもって作ることとして受け取られるのかもしれない</li><li>自我に気づく形の人には、作ったそばから崩れていく動きとして受け取られるのかもしれない</li></ul> |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-self-1">1 とらわれずに見届ける</a>（pp.86–87）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-names">12 源に区別は無い</a>（p.88）</li></ul> | <ul class="cell-list"><li>創造は、来るものにとらわれずに波長を合わせ、現れてくるものを見届けることとして受け取られるのかもしれない</li><li>作ったものに名を付けることも、通じ合うために要ると見ているのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-self-1">1 とらわれずに見届ける</a>（pp.86–87）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-names">13 源に区別は無い</a>（p.88）</li></ul> | <ul class="cell-list"><li>創造は、来るものにとらわれずに波長を合わせ、現れてくるものを見届けることとして受け取られるのかもしれない</li><li>作ったものに名を付けることも、通じ合うために要ると見ているのかもしれない</li></ul> |
 
 </div>
 
@@ -538,7 +573,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="そうぞうのげんじょうぶんせきふれーむわーく" data-updated="2026-12-26" data-page="16" data-page-title="創造の現状分析フレームワークとは" data-rows="8" data-basis="14"><summary><span class="msw-head">「創造の現状分析フレームワーク」の受け取られ方<span class="msw-meta">創造の現状分析フレームワークとは・8 段階・最終更新 2026-12-26</span></span></summary>
+<details class="msw-word" data-yomi="そうぞうのげんじょうぶんせきふれーむわーく" data-updated="2026-12-29" data-page="16" data-page-title="創造の現状分析フレームワークとは" data-rows="8" data-basis="14"><summary><span class="msw-head">「創造の現状分析フレームワーク」の受け取られ方<span class="msw-meta">創造の現状分析フレームワークとは・8 段階・最終更新 2026-12-29</span></span></summary>
 
 <div id="msw-word-creation-framework" data-peek-title="「創造の現状分析フレームワーク」の受け取られ方">
 
@@ -553,9 +588,9 @@
 | 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-eff">18 手順を磨き、効率を上げる</a>（p.38）</li></ul> | <ul class="cell-list"><li>この枠は、当てはめ方をきちんと定めて磨いていく分析の手順として受け取られるのかもしれない</li><li>自分の分析のやり方が既にあれば、それと合わない枠は、正しくないやり方に見えるのかもしれない</li></ul> |
 | 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control">20 統制できる度合いを高く見る</a>（p.48）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-measure">22 知識と測定と予測で統制する</a>（p.50）</li></ul> | この枠は、いまの段を測って次の段を予測し、結果を思う向きへ動かすための道具として受け取られるのかもしれない |
 | 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules">15 どの見方も等しい</a>（p.53）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-problem">19 何を問題とするかを見定める</a>（p.56）</li></ul> | <ul class="cell-list"><li>この枠は、いくつもある見方の一つで、ほかの枠より確かだとは言えないものとして受け取られるのかもしれない</li><li>当てはめる前に、そもそも何を問題と見るのかを問い直すのかもしれない</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">21 いくつもの見方を比べてまとめる</a>（p.66）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">23 統制できることの限界</a>（p.64）</li></ul> | <ul class="cell-list"><li>この枠は、ほかの枠と比べて、合う所と合わない所を見極めながら使う見方として受け取られるのかもしれない</li><li>いまが見えても、先まで思いどおりにはできないことも、初めから見込まれているのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">23 いくつもの見方を比べてまとめる</a>（p.66）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">25 統制できることの限界</a>（p.64）</li></ul> | <ul class="cell-list"><li>この枠は、ほかの枠と比べて、合う所と合わない所を見極めながら使う見方として受け取られるのかもしれない</li><li>いまが見えても、先まで思いどおりにはできないことも、初めから見込まれているのかもしれない</li></ul> |
 | 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-maps">17 全体を包む地図を作る</a>（pp.77–78）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-dismantle">18 建てたそばから崩す</a>（p.83）</li></ul> | <ul class="cell-list"><li>構成に気づく形の人には、人が作ったものと知りながら、物事の全体を見るために使う地図の一つとして受け取られるのかもしれない</li><li>自我に気づく形の人には、当てはめたそばから崩していくものとして受け取られるのかもしれない</li></ul> |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-names">12 源に区別は無い</a>（p.88）</li></ul> | <ul class="cell-list"><li>この枠の五つの語は、人と通じ合うために要る名として受け取られるのかもしれない</li><li>名を付ける前の所には、分けるものが無いとも見ているのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-names">13 源に区別は無い</a>（p.88）</li></ul> | <ul class="cell-list"><li>この枠の五つの語は、人と通じ合うために要る名として受け取られるのかもしれない</li><li>名を付ける前の所には、分けるものが無いとも見ているのかもしれない</li></ul> |
 
 </div>
 
@@ -569,7 +604,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="でざいん" data-updated="2026-12-26" data-page="6" data-page-title="デザインとは" data-rows="8" data-basis="64"><summary><span class="msw-head">「デザイン」の受け取られ方<span class="msw-meta">デザインとは・8 段階・最終更新 2026-12-26</span></span></summary>
+<details class="msw-word" data-yomi="でざいん" data-updated="2026-12-29" data-page="6" data-page-title="デザインとは" data-rows="8" data-basis="64"><summary><span class="msw-head">「デザイン」の受け取られ方<span class="msw-meta">デザインとは・8 段階・最終更新 2026-12-29</span></span></summary>
 
 <div id="msw-word-susumekata-design" data-peek-title="「デザイン」の受け取られ方">
 
@@ -584,15 +619,339 @@
 | 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-crit">6 批判は人の全体への叱責</a>（p.37）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-solo">9 一人で成果を出したい</a>（p.38）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-auth">17 専門の知識で際立つ</a>（p.37）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main">19 自分の特別さを失う</a>（p.40）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-detail">24 細部に目が向く</a>（p.37）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-noq">26 「私のするとおりにすれば大丈夫」</a>（p.39）</li></ul> | <ul class="cell-list"><li>デザインは、専門の腕と新しい知識で、細部まで正しく仕上げることとして受け取られるのかもしれない</li><li>「まあまあ」では済ませたくなく、自分のやり方が唯一正しく見えるので、学位や権威や文献を後ろ盾にして守りたくなる</li><li>案への批判は、腕だけでなく自分の全体への叱責に響きうる</li><li>一人で仕上げたく、ほかの人と一緒に決めることには抵抗が出るのかもしれない</li><li>根本の問いを抜きにして明快に決められる手応えがある一方、管理職に上がった人には、全体の狙いから優先順位を付けることが見えにくいことがある</li><li>専門の外からの「デザインから考えよう」は、自分の特別さをおびやかす口出しに聞こえるかもしれない</li></ul> |
 | 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-result">10 良い結果で報われる</a>（p.45）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-tm-ach">13 5〜10 年の幅で思い描く</a>（p.41）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-tm-ach-2">14 計画的に進め、見直す</a>（p.42）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-ideal">15 自分の立場が皆に最善</a>（p.42）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-urgent">16 時間が過ぎていく切迫</a>（p.47）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-frame">18 問題の立て方そのもの</a>（p.42）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-society">19 社会は統制でき、良くできる</a>（p.47）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-measure">22 知識と測定と予測で統制する</a>（p.50）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-fear-2">25 前進と統制を失う</a>（p.50）</li></ul> | <ul class="cell-list"><li>デザインは、一つの形では受け取られないのかもしれない</li><li>5 年から 10 年先を思い描いて計画し、進めながら見直す働きとして、いちばんなじむのかもしれない</li><li>理想の未来へ世の中を良くする仕事として熱を持って打ち込み、社会を良くする自分の立場が皆にとって最善だと確信しやすく、その確信が自分の案にも及ぶのかもしれない</li><li>測ることと予測することを統制の当然の手段にするので、測れない価値を扱うデザインには戸惑うのかもしれない</li><li>時間に追われる焦りと、長く残るものを遺したい思いも動く</li><li>成果が見えて報われることで自分を確かめるので、芽が出るか分からない種をまく構想は、まだ物足りないのかもしれない</li><li>何を問題とするかの立て方を問い始める人もいる一方で、前進と統制を失うおそれが、立ち止まって目標を問い直すことを遠回りに見せることもあるのかもしれない</li></ul> |
 | 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-process">4 成果から過程と関係へ</a>（p.57）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-diff">7 違いそのものが関心の中心</a>（p.59）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-dreamer">9 夢を見るだけの人と見られる</a>（p.61）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-idealist">13 困難を見落とす</a>（p.57）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-problem">19 何を問題とするかを見定める</a>（p.56）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-dep-b">23 決まりきった仕事の暮らし</a>（p.58）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">26 誰も先に立って決めなくなる</a>（p.59）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-room">28 余地と時間があれば価値を持ち込む</a>（p.57）</li></ul> | <ul class="cell-list"><li>デザインは、解く問題より先に、何を「その」問題とするかを見定めることとして受け取られ、前向きな形では、遊び心のある探索として面白く感じられるのかもしれない</li><li>関心は成果から過程と関係へ移るので、みんなで意味を作っていく過程として受け取りやすく、個人主義の現れ方では、自由に試す余地と時間があれば、新しい見方を持ち込める</li><li>一方で、発見に夢中になって、先々の困難への配慮が抜けることもある</li><li>違いを一つの目標へまとめるより、違いそのものを大事にしたいので、全員の声を等しく扱う場では、誰も決めなくなることがある</li><li>自分を表し創ることを許さない決まりきった仕事への恐れもあり、達成を急ぐ場では、構想を語る人が実行しない夢想家と見られることもあるのかもしれない</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-recipient">9 受け手の求めを軽んじうる</a>（p.69）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-tm-st">19 大きな目的に動かされる</a>（p.64）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-wise">20 時代と地域を越えて賢く決める</a>（p.70）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-creative">22 枠の外で考える</a>（p.69）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">23 統制できることの限界</a>（p.64）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">24 頼り合う二つの価値</a>（pp.66–67）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-paradox">25 逆説と解けない問いを抱える</a>（p.71）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-intangible">34 複数の物差しで測る</a>（p.65）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-stake">35 誰を関わらせるかを選ぶ</a>（p.66）</li></ul> | <ul class="cell-list"><li>デザインは、ありうるものの像と大きな目的に動かされ、長い先の大きな問題に、まとまった新しい解き方を探す働きとして受け取られるのかもしれない</li><li>枠の外で考えつつ、慣習のやり方も退けずに組み込む</li><li>対立しながら頼り合う二つの価値の、どちらの良さも生かし、悪い面を小さくするのがよいデザインだ、と見る</li><li>自分の時代と地域を越えて役立つ決定を、挑戦であり義務とも感じ、意思決定を担う立場にあれば、誰を決定に加えるかを選ぶことも自分の役と引き受ける</li><li>経営に当たる人では、目に見えない成果まで測りに入れたくなる</li><li>逆説と解けない問いを抱え、統制の限界も知っているが、人や組織を育てようとする熱が、受け手の求めと力を見落とさせることもあるのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-recipient">9 受け手の求めを軽んじうる</a>（p.69）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-tm-st">21 大きな目的に動かされる</a>（p.64）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-wise">22 時代と地域を越えて賢く決める</a>（p.70）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-creative">24 枠の外で考える</a>（p.69）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">25 統制できることの限界</a>（p.64）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">26 頼り合う二つの価値</a>（pp.66–67）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-paradox">27 逆説と解けない問いを抱える</a>（p.71）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-intangible">36 複数の物差しで測る</a>（p.65）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-stake">37 誰を関わらせるかを選ぶ</a>（p.66）</li></ul> | <ul class="cell-list"><li>デザインは、ありうるものの像と大きな目的に動かされ、長い先の大きな問題に、まとまった新しい解き方を探す働きとして受け取られるのかもしれない</li><li>枠の外で考えつつ、慣習のやり方も退けずに組み込む</li><li>対立しながら頼り合う二つの価値の、どちらの良さも生かし、悪い面を小さくするのがよいデザインだ、と見る</li><li>自分の時代と地域を越えて役立つ決定を、挑戦であり義務とも感じ、意思決定を担う立場にあれば、誰を決定に加えるかを選ぶことも自分の役と引き受ける</li><li>経営に当たる人では、目に見えない成果まで測りに入れたくなる</li><li>逆説と解けない問いを抱え、統制の限界も知っているが、人や組織を育てようとする熱が、受け手の求めと力を見落とさせることもあるのかもしれない</li></ul> |
 | 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-shadow">7 変革者の根の影</a>（p.84）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-sowhat">9 「それで？」</a>（p.78）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a>（p.73）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-seeds">14 分からない種をまく</a>（p.84）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-uncert">16 行き渡った分からなさ</a>（p.76）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-maps">17 全体を包む地図を作る</a>（pp.77–78）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-dismantle">18 建てたそばから崩す</a>（p.83）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-futile">19 地図で描くことの虚しさ</a>（p.78）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-dispensable">25 自分が要らなくなるとき</a>（p.83）</li></ul> | <ul class="cell-list"><li>デザインは、一つの形では受け取られないのかもしれない</li><li>目的も直線の時間も人の作った構成物だと気づき、確かだと思えたことを問い直しているので、計画や地図は、仮に作るものとして受け取られうる</li><li>それでも、構成に気づく形の人には、すべてを包む地図や理論を作ることへの打ち込みがあり、意味を求める人には、複雑な設計に「それが暮らしに何の役に立つのか」と問う声も湧く</li><li>地図をどれだけ細かくしても届かないと分かりながら、それまで使ってきた理性の手段では越えられない苦しさを抱える人もいる</li><li>自我に気づく形の人は、組み立てたそばから崩す</li><li>触媒の役を担う人は、自分が要らなくなる組織を作れたときに手応えを感じ、芽が出るか分からない種をまくことも仕事の一部と見る</li><li>人や組織を「あるべき姿」へ変えようとする望みに、前の段階の変革者の影を見て、身を引く人もいるのかもしれない</li></ul> |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a>（p.87）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-aloof">4 超然として見える</a>（p.88）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-catalyst">5 人の生の触媒</a>（p.88）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-lifework">7 かけがえのない一生の仕事</a>（p.89）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-drop">9 営みの池の一滴</a>（p.88）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-grain">10 一粒の砂に世界を見る</a>（p.87）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-names">12 源に区別は無い</a>（p.88）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-goal">13 目標に執着しない</a>（p.88）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-conflict">14 ぶつかり合いを見届ける</a>（p.88）</li></ul> | <ul class="cell-list"><li>デザインは、作る物の具体で限りのある姿と、その永く象徴的な意味とを、同時に見る働きとして受け取られるのかもしれない</li><li>一生の仕事を、自分の表れであり人類と分かち合う営みの一部として大事にしつつ、どんな成果も続いていく営みの一滴と知っている</li><li>結果に執着しないことが、要る所での直接で力のある行為を許す</li><li>ぶつかり合う求めは、解ききることも打ち消すことも要らず、見届けるものになる</li><li>区切って名づけることは、要る道具として使いながら、根では仮のものと見る</li><li>人を作り替える相手として扱わず、在り方そのものが周りの生を形づくる触媒になることがある</li><li>一方で、目標に十分に関わっていない、と周りから見えることもあるのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a>（p.87）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-aloof">5 超然として見える</a>（p.88）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-catalyst">6 人の生の触媒</a>（p.88）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-lifework">8 かけがえのない一生の仕事</a>（p.89）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-drop">10 営みの池の一滴</a>（p.88）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-grain">11 一粒の砂に世界を見る</a>（p.87）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-names">13 源に区別は無い</a>（p.88）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-goal">14 目標に執着しない</a>（p.88）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-conflict">15 ぶつかり合いを見届ける</a>（p.88）</li></ul> | <ul class="cell-list"><li>デザインは、作る物の具体で限りのある姿と、その永く象徴的な意味とを、同時に見る働きとして受け取られるのかもしれない</li><li>一生の仕事を、自分の表れであり人類と分かち合う営みの一部として大事にしつつ、どんな成果も続いていく営みの一滴と知っている</li><li>結果に執着しないことが、要る所での直接で力のある行為を許す</li><li>ぶつかり合う求めは、解ききることも打ち消すことも要らず、見届けるものになる</li><li>区切って名づけることは、要る道具として使いながら、根では仮のものと見る</li><li>人を作り替える相手として扱わず、在り方そのものが周りの生を形づくる触媒になることがある</li><li>一方で、目標に十分に関わっていない、と周りから見えることもあるのかもしれない</li></ul> |
 
 </div>
 
 <details class="msw-notes"><summary>この表について</summary>
 
 根拠の列は、クック＝グロイター（2013 年）の段階ごとの節から、デザインとデザインの仕事のまわりで気持ちが動く理由になりうる記述（何を作るか・誰が決めるか・どこまで先を見るか・人の意見・見た目 など）を拾い、面の名を添えて並べたものです。原典は、デザインの語が段階ごとにどう受け取られるかを書いてはいません。推測の列は、同じ行の根拠からこのページが推測したものです。一つの段階を一つの像にまとめず、いくつもの受け取り方を並べています。原典が一部の人に限って書いた記述は、その限りを記述の文に書いています。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="にんげんかんけいのすきる" data-updated="2026-12-29" data-page="17" data-page-title="人間関係のスキルとは" data-rows="8" data-basis="21"><summary><span class="msw-head">「人間関係のスキル」の受け取られ方<span class="msw-meta">人間関係のスキルとは・8 段階・最終更新 2026-12-29</span></span></summary>
+
+<div id="msw-word-interpersonal-skills" data-peek-title="「人間関係のスキル」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="what-is-interpersonal-skills.html">人間関係のスキルとは</a>」（概念ページ）</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 人間関係のスキルの受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-1">1 分かれば思うように動かせる</a>（p.25）・<a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>（p.26）</li></ul> | <ul class="cell-list"><li>人間関係のスキルは、相手が何を求めているかを読んで、思うように動かす手立てとして受け取られるのかもしれない</li><li>自分の側を知られないことも、その手立てに入るのかもしれない</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-iskill">3 人間関係の基本のスキル</a>（p.30）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-oth-3">7 期待されるふるまいで見る</a>（p.33）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-boat">14 波風を立てない</a>（p.31）</li></ul> | <ul class="cell-list"><li>人間関係のスキルは、分け合い、守り合い、感じよくふるまって、仲間に受け入れられることとして受け取られるのかもしれない</li><li>波風を立てないことが、うまくやれているしるしになるのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-solo">9 一人で成果を出したい</a>（p.38）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-eff">18 手順を磨き、効率を上げる</a>（p.38）</li></ul> | <ul class="cell-list"><li>人間関係のスキルは、専門の腕前と比べて、二の次のものに見えるのかもしれない</li><li>学ぶなら、正しいやり方のある手順として磨こうとするのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-oth-2">7 気持ちや動機を目標に生かす</a>（p.49）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-oth-5">8 「どんな感じですか」</a>（p.50）</li></ul> | <ul class="cell-list"><li>人間関係のスキルは、人の気持ちや動機を知って、目標に届くために生かす力として受け取られるのかもしれない</li><li>相手の話を、自分の解釈を足さずに聞くことも、その中に入るのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-2">3 場面によって違うふるまい</a>（p.57）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-process">4 成果から過程と関係へ</a>（p.57）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）</li></ul> | <ul class="cell-list"><li>人間関係のスキルという言い方は、人との関わりを、場面を問わず使える技のように扱う言葉に聞こえるのかもしれない</li><li>大切なのは、どの声にも場があることと、関わりの過程のほうだと感じるのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-iskill">3 専門を高めるスキル</a>（p.64）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-3">5 人が育つのを助けたい</a>（p.65）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-recipient">9 受け手の求めを軽んじうる</a>（p.69）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-iskill-risk">11 抑えの無いときの危うさ</a>（pp.70–71）</li></ul> | <ul class="cell-list"><li>人間関係のスキルは、経験から身につき、ほかの力を高めるものとして受け取られるのかもしれない</li><li>人が育つのを助けるために使う一方で、相手の求めと力を軽んじてしまう危うさは、本人から見えにくいのかもしれない</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-oth-3">4 深く共感的に共にいる</a>（p.83）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-iskill">5 磨かれたスキルと洞察</a>（p.83）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-oth-4">6 弱さを見せてつながる</a>（p.84）</li></ul> | <ul class="cell-list"><li>人間関係のスキルは、相手の複雑さに気づき、共にいることの中で働くものとして受け取られるのかもしれない</li><li>スキルを使っても、相手の経験を全部は分からない、という感じが残るのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a>（p.87）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-2">4 求めない濃い関係</a>（p.88）</li></ul> | <ul class="cell-list"><li>人間関係のスキルは、身につけて使う技としては、あまり意識されないのかもしれない</li><li>相手に今と違う人であることを求めずに関わることが、先にあるのかもしれない</li></ul> |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+クック＝グロイター（2013 年）は、人間関係のスキル（interpersonal skills）の語を、順応、戦略家、構成への気づきの段階の説明で使っています。この表は、その記述と、ほかの段階の、人との関わり方の記述を根拠に、「人間関係のスキル」という語の受け取られ方を推測したものです。
+
+自己保護、専門家、達成者、多元、ユニティブの段階の説明には、この語は出てきません。この五つの行は、人との関わり方などの記述を根拠にしました。根拠の列の頭にある面の名（自分と他人・規則や正しさ など）が、どの特徴を根拠にしたかを示します。
+
+推測の列は、同じ行の根拠を人間関係のスキルに当てた Claude の推測です。原典にこの形の表はありません。
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="ねまわし" data-updated="2026-12-29" data-page="21" data-page-title="根回しとは" data-rows="8" data-basis="18"><summary><span class="msw-head">「根回し」の受け取られ方<span class="msw-meta">根回しとは・8 段階・最終更新 2026-12-29</span></span></summary>
+
+<div id="msw-word-nemawashi" data-peek-title="「根回し」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="nemawashi.html">根回しとは</a>」（概念ページ）</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 根回しの受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-3">5 味方か敵か</a>（p.27）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a>（p.27）</li></ul> | <ul class="cell-list"><li>根回しは、自分の知らない所で進む企みとして受け取られるのかもしれない</li><li>自分が行うときは、味方を増やして先に手を打つこととして掴まれるのかもしれない</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-oth-4">8 人に認められることにかかる値打ち</a>（p.34）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-boat">14 波風を立てない</a>（p.31）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-main">21 属せない・追い出される</a>（p.34）</li></ul> | <ul class="cell-list"><li>根回しは、皆の前で波風を立てないための心配りとして受け取られるのかもしれない</li><li>自分だけ聞いていなかったと分かると、仲間から外されたように感じるのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-3">7 意見を足して上に立つ</a>（p.38）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-solo">9 一人で成果を出したい</a>（p.38）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）</li></ul> | <ul class="cell-list"><li>根回しは、正しい案なら要らない、回り道の手間として受け取られるのかもしれない</li><li>行うときも、相手の話を聞くより、自分の案の正しさを説くことになりやすいのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-tm-ach-2">14 計画的に進め、見直す</a>（p.42）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control-2">21 皆のために一方的に決める</a>（pp.48–49）</li></ul> | <ul class="cell-list"><li>根回しは、目標に早く届くための段取りとして受け取られるのかもしれない</li><li>皆のためと考えて進めたことが、ほかの人には、一方的に決めたように見えることもあるのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules-2">17 序列を抑圧と見る</a>（p.59）</li></ul> | <ul class="cell-list"><li>根回しは、表に出ない所で力が働くこととして、疑いの目で受け取られるのかもしれない</li><li>一方で、一人ずつの声を先に聞くことには、値打ちを見るのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">26 頼り合う二つの価値</a>（pp.66–67）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-stake">37 誰を関わらせるかを選ぶ</a>（p.66）</li></ul> | <ul class="cell-list"><li>根回しは、決める前に、誰の意見が要るかを選んで聞くこととして受け取られるのかもしれない</li><li>早くまとめることと、違う声を残すことの、両方に気を配るのかもしれない</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-shadow">7 変革者の根の影</a>（p.84）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a>（pp.80–81）</li></ul> | 相手のためと思って話して回る自分の中に、相手に変わってほしい望みがあることにも、気づくのかもしれない |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-2">4 求めない濃い関係</a>（p.88）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-goal">14 目標に執着しない</a>（p.88）</li></ul> | 根回しは、まとめようと力まずに、一人ひとりと会っておくこととして受け取られるのかもしれない |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「根回し」という語の受け取られ方を推測したものです。
+
+戦略家の行は、決める前に誰の意見を聞くかをじかに述べた記述を根拠にしています。ほかの行には、人との関わり方・守り方・決め方などの記述を使いました。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。
+
+推測の列は、同じ行の根拠を根回しに当てた Claude の推測です。原典にこの形の表はありません。
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="ふぉーりんぐ" data-updated="2026-12-29" data-page="12" data-page-title="Falling とは" data-rows="8" data-basis="12"><summary><span class="msw-head">「Falling（引かれてなってしまうこと）」の受け取られ方<span class="msw-meta">Falling とは・8 段階・最終更新 2026-12-29</span></span></summary>
+
+<div id="msw-word-falling" data-peek-title="「Falling（引かれてなってしまうこと）」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="falling.html">Falling とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 「Falling」の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a>（p.27）</li></ul> | 何かに引かれてなってしまう、という言い方は、人に操られること、だまされることに聞こえるかもしれない |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-rules">15 規則を問わずに従う</a>（p.32）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-uncert">19 不確かさは意識に上らない</a>（p.31）</li></ul> | <ul class="cell-list"><li>本人には起きたことのようで、周りにはしたことに見える、という分けきれない言い方は、捉えにくいかもしれない</li><li>引かれてなってしまうことを、良いか悪いかのどちらかに分けて受け取るかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-3">12 極端に理屈に寄る</a>（pp.38–39）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）</li></ul> | <ul class="cell-list"><li>手順の外で起きることなので、正しいやり方から外れたものに見えるかもしれない</li><li>理屈で説明しなおして受け取るかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control">20 統制できる度合いを高く見る</a>（p.48）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-fear-2">25 前進と統制を失う</a>（p.50）</li></ul> | <ul class="cell-list"><li>自分で選んでしたこととして受け取るかもしれない</li><li>統制の外で起きる動きとして、前へ進むことを乱すものに見えるかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-1">10 今ここの体験・感覚を頼る</a>（p.56）</li></ul> | することより、在ることと感じることの側の言葉として、なじみやすく聞こえるかもしれない |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">25 統制できることの限界</a>（p.64）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-paradox">27 逆説と解けない問いを抱える</a>（p.71）</li></ul> | 自分が統制しきれない動きとして受け取り、起きていることでも、していることでもある、という逆説を、そのまま抱えるかもしれない |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a>（p.73）</li></ul> | 「Being」「Doing」という分け方や「なってしまう」という言い方そのものも、人が作った枠として問い直すかもしれない |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a>（p.87）</li></ul> | 引かれてつながることと、自分が別であることを、張りつめずに一緒に経験するもの、と受け取るかもしれない |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた記述（おそれ・規則や正しさ・統制と不確かさ・感情・先の時間・自分と他人）のうち、同じ行の推測の元にしたものです。括弧の中の面の分け方は、このサイトが付けました。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。推測の列は、同じ行の根拠からこのページが推測したものです。一つの段階の中にも、いくつもの受け取り方がありえます。
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="ふさい" data-updated="2026-12-29" data-page="7" data-page-title="負債とは" data-rows="7" data-basis="12"><summary><span class="msw-head">「負債」の受け取られ方<span class="msw-meta">負債とは・7 段階・最終更新 2026-12-29</span></span></summary>
+
+<div id="msw-word-comprehension-debt" data-peek-title="「負債」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="debt.html">負債とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="comprehension-debt.html">昔から積もった理解負債は、AI で清算されるのか</a>」</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 負債の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-main">13 滅ぼされる・隷属させられる</a>（p.27）</li></ul> | <ul class="cell-list"><li>借りることは、相手に握られることとして感じられるのかもしれない</li><li>借りるなら、目の前で得るための手立てとして</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-main">21 属せない・追い出される</a>（p.34）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-main-2">22 大事な人に認められない</a>（p.34）</li></ul> | 返さないことが、仲間から外れることとして、まず負の面で受け取られるのかもしれない |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main">19 自分の特別さを失う</a>（p.40）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main-3">21 確かさを失う</a>（p.40）</li></ul> | 負債は、自分の腕の正しさに付いた傷として、直すべき誤りに見えるのかもしれない |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-dep">23 理想を果たせなかった罪悪感</a>（p.50）</li></ul> | <ul class="cell-list"><li>目標に届くための梃子として、正の面が先に見えるのかもしれない</li><li>同時に、統制を失うおそれから、返す計画で縛ろうとするのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-dep-a">22 達成者の競争へ吸い戻される</a>（p.58）</li></ul> | 誰が負い、誰が払うのかという関係として、借りる側と貸す側の両方から見えるのかもしれない |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main">30 可能性を果たせない</a>（p.72）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main-3">32 普遍的な原理に沿って生きられない</a>（p.72）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main-4">33 勇気を失う</a>（p.72）</li></ul> | 返す面と進む面を両方持ったまま、どの負債をどれだけ負うかを選ぶ形として見えるのかもしれない |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a>（p.73）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-main">21 理解してくれる人はいない</a>（p.85）</li></ul> | 負債という語そのものを、借金のたとえから名が渡ってきた、人が作った言葉として見るのかもしれない |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた不安・おそれを短く並べたものです。構成への気づきの行には、目的や時間まで人が作ったものだと気づく、という記述も入れています。推測の列は、同じ行の根拠から、負債の語のどちらの面が先に見えそうかを推測した Claude の推測です。クック＝グロイターは、不安やおそれを、段階によって「主な不安」「抑うつ」「おそれ」と違う見出しで書いています。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="ぷろじぇくと" data-updated="2026-12-29" data-page="3" data-page-title="プロジェクトとは" data-rows="8" data-basis="9"><summary><span class="msw-head">「プロジェクト」の受け取られ方<span class="msw-meta">プロジェクトとは・8 段階・最終更新 2026-12-29</span></span></summary>
+
+<div id="msw-word-susumekata-project" data-peek-title="「プロジェクト」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="project.html">プロジェクトとは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 「プロジェクト」の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-rules">11 目先の得か罰を避けるために守る</a>（p.25）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a>（p.27）</li></ul> | <ul class="cell-list"><li>誰かが自分を使うための枠に見えるかもしれない</li><li>取り分があれば乗り、無ければ距離を置くかもしれない</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-main">21 属せない・追い出される</a>（p.34）</li></ul> | <ul class="cell-list"><li>自分の属するチームそのもの、として受け取るかもしれない</li><li>終わりは、居場所がなくなることに感じられるかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main">19 自分の特別さを失う</a>（p.40）</li></ul> | 自分の腕を示す場、として受け取るかもしれない |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control">20 統制できる度合いを高く見る</a>（p.48）</li></ul> | <ul class="cell-list"><li>目標に向かう取り組み</li><li>先は読めて、見通しどおりに運べるもの、と受け取るかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-process">4 成果から過程と関係へ</a>（p.57）</li></ul> | 人が関わり合う過程の場、として受け取るかもしれない |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-history">20 歴史の視野と一生の見通し</a>（pp.62–63）</li></ul> | 大きな流れの中の一つの試み、として受け取るかもしれない |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-uncert">16 行き渡った分からなさ</a>（p.76）</li></ul> | 区切り方しだいで現れるもの、として受け取るかもしれない |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-time">12 過去と未来を含む瞬間</a>（p.89）</li></ul> | 過去と未来を含む、いまの営みの一つ、と受け取るかもしれない |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた記述（不安・おそれ・先の時間・規則や正しさ・統制と不確かさ・自分と他人・防衛）のうち、同じ行の推測の元にしたものです。括弧の中の面の分け方は、このサイトが付けました。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。推測の列は、同じ行の根拠からこのページが推測したものです。一つの段階の中にも、いくつもの受け取り方がありえます。ユニティブは、原典が主な不安を挙げていないので、ほかの面の記述を入れています。
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="ぷろじぇくとでざいん" data-updated="2026-12-29" data-page="1" data-page-title="プロジェクトデザインとは" data-rows="8" data-basis="15"><summary><span class="msw-head">「プロジェクトデザイン」の受け取られ方<span class="msw-meta">プロジェクトデザインとは・8 段階・最終更新 2026-12-29</span></span></summary>
+
+<div id="msw-word-susumekata" data-peek-title="「プロジェクトデザイン」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="what-is-project-design.html">プロジェクトデザインとは</a>」｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 進め方の見え方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-main">13 滅ぼされる・隷属させられる</a>（p.27）・<a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a>（p.27）</li></ul> | <ul class="cell-list"><li>駆け引き</li><li>見直しは、つけこまれる隙</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-main">21 属せない・追い出される</a>（p.34）</li></ul> | 「ここでのやり方」から外れること。 |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main">19 自分の特別さを失う</a>（p.40）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main-3">21 確かさを失う</a>（p.40）</li></ul> | <ul class="cell-list"><li>手順を磨く技術</li><li>別案は、自分のやり方を崩すもの</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-fear-2">25 前進と統制を失う</a>（p.50）</li></ul> | 目標に効率よく届き、進行を管理するための戦略。 |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-dep-a">22 達成者の競争へ吸い戻される</a>（p.58）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">26 誰も先に立って決めなくなる</a>（p.59）</li></ul> | 進め方を問い直すことには共感できるが、決めることが押しつけに見える。 |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main">30 可能性を果たせない</a>（p.72）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main-3">32 普遍的な原理に沿って生きられない</a>（p.72）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main-4">33 勇気を失う</a>（p.72）</li></ul> | <ul class="cell-list"><li>場に応じて見直し続ける構え</li><li>ただし、他の人を自分の枠に入れることも</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a>（p.73）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-main">21 理解してくれる人はいない</a>（p.85）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-main-2">22 そのおそれ自体が傲慢か</a>（p.85）</li></ul> | <ul class="cell-list"><li>人がつくる物語</li><li>種をまくように案を置くことも、決めることから距離を置くことも</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a>（p.87）</li></ul> | <ul class="cell-list"><li>起きていることを見守りながら見直す</li><li>急ぐ人には、何もしていないように見える</li></ul> |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「<a href="developmental-stages.html#同じ言葉が段階で違って受け取られる" data-peek-remote>発達段階とは</a>」の章「同じ言葉が、段階で違って受け取られる」）。この表は、その仮説を、進め方を選び直すことに当てたものです。
+
+根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた不安・おそれです。原典は、段階によって「主な不安」「抑うつ」「おそれ」と違う見出しで書いていますが、このページでは、不安・おそれを分けずに、一つの列で扱います。構成への気づきの行には、目的や時間まで人が作ったものだと気づく、という記述も入れています。ユニティブは、原典が主な不安を挙げていないので、ほかの面の記述を入れています（このページのほかの表も同じです）。推測の列は、同じ行の根拠からこのページが推測したものです。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="ぷろじぇくとまねじめんと" data-updated="2026-12-29" data-page="4" data-page-title="プロジェクトマネジメントとは" data-rows="8" data-basis="10"><summary><span class="msw-head">「プロジェクトマネジメント」の受け取られ方<span class="msw-meta">プロジェクトマネジメントとは・8 段階・最終更新 2026-12-29</span></span></summary>
+
+<div id="msw-word-susumekata-pm" data-peek-title="「プロジェクトマネジメント」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="project-management.html">プロジェクトマネジメントとは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 「プロジェクトマネジメント」の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a>（p.27）</li></ul> | 見張られ、縛られることに見えるかもしれない |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-instr">18 はっきりした指示を好む</a>（p.34）</li></ul> | はっきり指示してくれる人の役目、と受け取るかもしれない |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-eff">18 手順を磨き、効率を上げる</a>（p.38）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-def">23 知性化・合理化・言い逃れ</a>（p.39）</li></ul> | <ul class="cell-list"><li>正しい手順と技法の体系、と受け取るかもしれない</li><li>うまくいかないのは、手順を守らない人のせいに見えるかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-fear-2">25 前進と統制を失う</a>（p.50）</li></ul> | 進行を管理し、目標に届かせる仕組み、と受け取るかもしれない |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">26 誰も先に立って決めなくなる</a>（p.59）</li></ul> | 統制する役目に居心地の悪さを感じ、決めることを避けるかもしれない |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">25 統制できることの限界</a>（p.64）</li></ul> | 状況に合わせて仕立てる営み、と受け取るかもしれない |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-def">24 昇華・ユーモア・括弧に入れる</a>（p.84）</li></ul> | <ul class="cell-list"><li>人が作った枠の一つ</li><li>括弧に入れて使うかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-aloof">5 超然として見える</a>（p.88）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-goal">14 目標に執着しない</a>（p.88）</li></ul> | <ul class="cell-list"><li>急がずに見守り、要るところで手を入れる営み、と受け取るかもしれない</li><li>周りからは、とくに専門家・達成者の段階の人からは、人々に共通する目標や関心に十分に関わっていないように見えるかもしれない</li></ul> |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた記述（不安・おそれ・先の時間・規則や正しさ・統制と不確かさ・自分と他人・防衛）のうち、同じ行の推測の元にしたものです。括弧の中の面の分け方は、このサイトが付けました。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。推測の列は、同じ行の根拠からこのページが推測したものです。一つの段階の中にも、いくつもの受け取り方がありえます。ユニティブは、原典が主な不安を挙げていないので、ほかの面の記述を入れています。
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="らぶ" data-updated="2026-12-29" data-page="14" data-page-title="Love駆動開発と呼びたいもの β" data-rows="9" data-basis="26"><summary><span class="msw-head">「Love」の受け取られ方<span class="msw-meta">Love駆動開発と呼びたいもの β・9 段階・最終更新 2026-12-29</span></span></summary>
+
+<div id="msw-word-love" data-peek-title="「Love」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">小窓</span>「<a href="ldd-love.html">Love駆動開発：Love と呼びたいもの</a>」・「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | Love の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-1">1 分かれば思うように動かせる</a>（p.25）・<a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>（p.26）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a>（p.27）</li></ul> | <ul class="cell-list"><li>Love は、相手に自分の望みを握られ、つけこまれる入口のように受け取られるのかもしれない</li><li>愛を向けられても、操ろうとしているのではないか、と警戒されるのかもしれない</li></ul> |
+| 規則志向（自己保護と順応のあいだ） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-ro-trust">1 決まりに従えば守られる</a>（p.28）</li></ul> | Love は、決まりを守っていれば受け入れられ、守ってもらえることとして受け取られるのかもしれない |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-oth-1">2 集団の一員の頼り合い</a>（p.30）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-oth-3">7 期待されるふるまいで見る</a>（p.33）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-love-ex">9 愛する人の世話に喜ぶ</a>（p.35）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-main-2">22 大事な人に認められない</a>（p.34）</li></ul> | <ul class="cell-list"><li>Love は、仲間の中で分け合い、守り合い、頼り合うこととして受け取られるのかもしれない</li><li>大事な人に認められないこと、見捨てられることへのおそれと裏表になり、相手の期待に応えるふるまいで示すものと見られるのかもしれない</li><li>愛する人の世話をすること自体に喜びを見いだすもの、としても受け取られるのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-5">3 自分の望みを言い表し始める</a>（p.36）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-6">5 特別であるから受け入れられたい</a>（p.37）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main">19 自分の特別さを失う</a>（p.40）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main-2">20 群れへ引き戻される</a>（p.40）</li></ul> | <ul class="cell-list"><li>Love は、皆と同じ一人としてでなく、人と違う特別な自分のまま受け入れられることとして受け取られるのかもしれない</li><li>つながりは求めても、相手に合わせて近づきすぎると、見つけたばかりの自分が人の群れに呑み込まれるように感じ、一歩引いた所に立ち続けるのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-oth-4">5 忠誠は信念や理想に向く</a>（p.46）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-oth-2">7 気持ちや動機を目標に生かす</a>（p.49）</li></ul> | <ul class="cell-list"><li>Love は、相手を、自分の求めとは別の一人として尊び、気持ちと考えを表し合うこととして受け取られるのかもしれない</li><li>同じ志や理想を分け合うことと結びつけて見られるのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-love">18 力のある立場と愛</a>（p.95）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-dep-d">25 慣習を越えて育つ悩み</a>（p.58）</li></ul> | <ul class="cell-list"><li>Love は、平等と並ぶ最も深い価値で、すべてを癒やすものとして受け取られるのかもしれない</li><li>その分、力のある立場に就くことは、Love に背くことのように見えるのかもしれない</li><li>一方で、親しい関係では、近しい人にも自分のようになってほしいと願い、張りつめが生まれることがあるのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-4">6 強い気持ちを分かち合う</a>（p.68）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-love">8 在ることとしての愛</a>（p.69）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-loved">29 もう必要とされない</a>（p.71）</li></ul> | <ul class="cell-list"><li>Love は、相手を自分のものにせず、違う一人として尊ぶこととして受け取られるのかもしれない</li><li>思いやってくれる人だけでなく、批判してくれる人との関わりも、自分を磨く関わりとして大切にされるのかもしれない</li><li>退く年が近づくと、思っていたほど愛され、敬われているか、が問いになることもあるのかもしれない</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-oth-4">6 弱さを見せてつながる</a>（p.84）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-oth-5">8 傷を負った癒し手</a>（p.85）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-emo-2">12 感情の確かさを問い直す</a>（p.83）</li></ul> | <ul class="cell-list"><li>Love も、感じたそばから、その確かさが問い直されるのかもしれない</li><li>相手を全部分かれるとは思わないまま、弱さを見せてつながることや、誇りでなく傷を負った癒し手として差し出すことが、Love に近いものとして受け取られるのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a>（p.87）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-2">4 求めない濃い関係</a>（p.88）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-3">7 生きるもの全てとつながる</a>（p.89）</li></ul> | <ul class="cell-list"><li>Love は、相手を変えようとせず、違いのまま尊び、相手に求めない濃い関わりとして受け取られるのかもしれない</li><li>人に限らず、生き延びようともがく生きるもの全てに向くものとして感じられるのかもしれない</li></ul> |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+クック＝グロイター（2013 年）は、力・フィードバック・時間・愛・誠実さ・真理のような、ほとんどどの概念との関わり方も、発達につれて変わると書いています（p.10）。この表は、その見方を Love（愛）の語に当て、段階の記述を根拠に、受け取られ方を推測したものです。
+
+段階の説明の中で愛（love）の語が出てくるのは、多元（すべてを癒やすものとしての愛。注の p.95）と戦略家（相手を自分のものにしない愛・思っていたほど愛され、敬われていない感じ）です。多元の段階の、親しい関係（intimate relationships）と近しい人（loved ones）の記述も根拠にしました。順応の段階では、例に挙げた人物が愛する人の世話を喜ぶ、という一文も根拠にしました（p.35）。原典はその人物がこの段階に典型でない面も持つと添えているので、根拠の列にもその断りを書いています。ほかの段階の行は、その段階の、自分と他人の関わり方や感情の扱いの記述を根拠にしました。根拠の列の頭にある面の名（自分と他人・不安・おそれ など）が、どの特徴を根拠にしたかを示します。
+
+推測の列は、同じ行の根拠を Love の語に当てた Claude の推測です。原典にこの形の表はありません。表が見るのは、Love の語が読む人にどう受け取られうるかで、Love駆動開発が「Love と呼びたいもの」と書くものの定義ではありません。
+
+規則志向は、原典が自己保護と順応のあいだに置く段階です。段階の特徴では、その記述を順応の段階に入れています。
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="りかいふさい" data-updated="2026-12-29" data-page="8" data-page-title="理解負債とは" data-rows="7" data-basis="9"><summary><span class="msw-head">「理解負債」の語の受け取られ方<span class="msw-meta">理解負債とは・7 段階・最終更新 2026-12-29</span></span></summary>
+
+<div id="msw-word-comprehension-debt-term" data-peek-title="「理解負債」の語の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="comprehension-debt-term.html">理解負債とは</a>」（概念ページ）</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 「理解負債」の語の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-rules">11 目先の得か罰を避けるために守る</a>（p.25）</li></ul> | 理解負債の語は、罰を避けるために聞いておく注意として受け取られ、自分の得に関わるときだけ気にかけるものになるのかもしれない |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-rules">15 規則を問わずに従う</a>（p.32）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-instr">18 はっきりした指示を好む</a>（p.34）</li></ul> | 「理解しないまま使ってはいけない」という決まりとして、正しいか間違いかで受け取られ、どうすればよいかの指示を待つのかもしれない |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）</li></ul> | 手順（読み直し・試験・文書）を完璧にすれば無くせる欠陥として、自分のやり方の正しさで測る語に受け取られるのかもしれない |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control">20 統制できる度合いを高く見る</a>（p.48）</li></ul> | 測って統制できる指標や危険として受け取られ、どこまで管理できるかを高く見積もるのかもしれない |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules">15 どの見方も等しい</a>（p.53）</li></ul> | 誰の理解を基準にするかで変わる語として受け取られ、何を負債と呼ぶかを決めにくいものになるのかもしれない |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">25 統制できることの限界</a>（p.64）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-paradox">27 逆説と解けない問いを抱える</a>（p.71）</li></ul> | 統制しきれない限りと、無くしきれない逆説を含んだ見方として受け取られ、どの差を抱え、どの差を返すかを見極める道具になるのかもしれない |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-uncert">16 行き渡った分からなさ</a>（p.76）</li></ul> | 理解の量を測って差を言えるという、語の前提そのものも問い直す対象として受け取られるのかもしれない |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた記述のうち、規則や正しさと、統制と不確かさの記述から、同じ行の推測の元にしたものです。括弧の中の面の分け方は、このサイトが付けました。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。推測の列は、同じ行の根拠から、理解負債という名の付いた問題を人から聞いたときに、それが何として受け取られそうかを、このページが推測したものです。一つの段階の中にも、いくつもの受け取り方がありえます。
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="りーだーしっぷ" data-updated="2026-12-29" data-page="15" data-page-title="リーダーシップとは" data-rows="7" data-basis="17"><summary><span class="msw-head">「リーダーシップ」の受け取られ方<span class="msw-meta">リーダーシップとは・7 段階・最終更新 2026-12-29</span></span></summary>
+
+<div id="msw-word-leadership" data-peek-title="「リーダーシップ」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="leadership.html">リーダーシップとは</a>」（概念ページ）</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | リーダーシップの受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-1">1 分かれば思うように動かせる</a>（p.25）・<a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-3">5 味方か敵か</a>（p.27）</li></ul> | リーダーシップは、相手の求めを知って人を思うように動かす力として、あるいは味方を束ねて敵に向かう力として受け取られるのかもしれない |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-instr">18 はっきりした指示を好む</a>（p.34）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-lead">25 上からの導きを期待する</a>（p.31）</li></ul> | リーダーシップは、自分が持つものより、上の人や率いる人が持ち、導きを与えてくれるものとして受け取られるのかもしれない |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-3">7 意見を足して上に立つ</a>（p.38）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-lead">27 実際的なリーダーシップの型</a>（p.39）</li></ul> | リーダーシップは、腕の確かな人が正しいやり方を示し、人をその基準に従わせることとして受け取られるのかもしれない |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control-2">21 皆のために一方的に決める</a>（pp.48–49）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-lead">27 要るなら率いる立場に就く</a>（p.46）</li></ul> | <ul class="cell-list"><li>リーダーシップは、目標に届くために、要るときに引き受ける役として受け取られるのかもしれない</li><li>皆のために決めることを、その役の中身と見るのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-love">18 力のある立場と愛</a>（p.95）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">26 誰も先に立って決めなくなる</a>（p.59）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-lead">29 率いる人として掴みにくい</a>（p.61）</li></ul> | リーダーシップは、平等と一人ひとりの声を重んじる価値とぶつかる、上に立つ力として、ためらいとともに受け取られるのかもしれない |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-3">5 人が育つのを助けたい</a>（p.65）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-lead">35 仕える・預かるリーダーシップ</a>（p.64）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-lead-2">38 知ったうえで決める</a>（p.66）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-lead-3">39 カリスマを持つ道徳的なリーダー</a>（pp.70–71）</li></ul> | <ul class="cell-list"><li>リーダーシップは、人が育つのを助け、より大きなシステムとこれからの世代に仕える働きとして受け取られるのかもしれない</li><li>どの声を選んで決めるかも、その働きに入るのかもしれない</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-seeds">14 分からない種をまく</a>（p.84）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-lead">26 新しい組織か、一人で</a>（p.83）</li></ul> | <ul class="cell-list"><li>リーダーシップは、決まった組織の役より、自分が人類への寄与と思う仕事の一つの形として受け取られるのかもしれない</li><li>済めば離れる役として</li></ul> |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+根拠の列は、クック＝グロイター（2013 年）の段階ごとの記述のうち、率いる人やリーダーシップの語を使った所（面は「組織」）と、人への関わり方や決め方のうち率いることに近い所を、面の名を添えて並べたものです。自己保護の段階の記述（pp.24–27）には、率いる人やリーダーシップの語が出てこないので、人への関わり方だけを入れています。推測の列は、同じ行の根拠から、リーダーシップの語がどう受け取られうるかを推測した Claude の推測です。研究者が「リーダーシップ」という語の受け取られ方について書いたものではありません。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
 
 </details>
 
@@ -624,232 +983,6 @@
 根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、人をどう見るか、正しさをどう分けるかに触れた所を拾い、番号と見出しで並べたものです。見出しは Claude が付けました。原典にこの形の表はありません。推測の列は、同じ行の根拠を「内発的動機」の語に当てた Claude の推測です。
 
 原典は、段階ごとに「内発的動機」という語がどう受け取られるかを書いたものではありません。
-
-</details>
-
-</div>
-
-</details>
-
-<details class="msw-word" data-yomi="にんげんかんけいのすきる" data-updated="2026-12-26" data-page="17" data-page-title="人間関係のスキルとは" data-rows="8" data-basis="21"><summary><span class="msw-head">「人間関係のスキル」の受け取られ方<span class="msw-meta">人間関係のスキルとは・8 段階・最終更新 2026-12-26</span></span></summary>
-
-<div id="msw-word-interpersonal-skills" data-peek-title="「人間関係のスキル」の受け取られ方">
-
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="what-is-interpersonal-skills.html">人間関係のスキルとは</a>」（概念ページ）</p>
-
-<div class="tablefit ks-stack">
-
-| 段階 | 根拠にした原典の記述（番号と見出し） | 人間関係のスキルの受け取られ方（推測） |
-|---|---|---|
-| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-1">1 分かれば思うように動かせる</a>（p.25）・<a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>（p.26）</li></ul> | <ul class="cell-list"><li>人間関係のスキルは、相手が何を求めているかを読んで、思うように動かす手立てとして受け取られるのかもしれない</li><li>自分の側を知られないことも、その手立てに入るのかもしれない</li></ul> |
-| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-iskill">3 人間関係の基本のスキル</a>（p.30）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-oth-3">7 期待されるふるまいで見る</a>（p.33）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-boat">14 波風を立てない</a>（p.31）</li></ul> | <ul class="cell-list"><li>人間関係のスキルは、分け合い、守り合い、感じよくふるまって、仲間に受け入れられることとして受け取られるのかもしれない</li><li>波風を立てないことが、うまくやれているしるしになるのかもしれない</li></ul> |
-| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-solo">9 一人で成果を出したい</a>（p.38）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-eff">18 手順を磨き、効率を上げる</a>（p.38）</li></ul> | <ul class="cell-list"><li>人間関係のスキルは、専門の腕前と比べて、二の次のものに見えるのかもしれない</li><li>学ぶなら、正しいやり方のある手順として磨こうとするのかもしれない</li></ul> |
-| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-oth-2">7 気持ちや動機を目標に生かす</a>（p.49）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-oth-5">8 「どんな感じですか」</a>（p.50）</li></ul> | <ul class="cell-list"><li>人間関係のスキルは、人の気持ちや動機を知って、目標に届くために生かす力として受け取られるのかもしれない</li><li>相手の話を、自分の解釈を足さずに聞くことも、その中に入るのかもしれない</li></ul> |
-| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-2">3 場面によって違うふるまい</a>（p.57）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-process">4 成果から過程と関係へ</a>（p.57）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）</li></ul> | <ul class="cell-list"><li>人間関係のスキルという言い方は、人との関わりを、場面を問わず使える技のように扱う言葉に聞こえるのかもしれない</li><li>大切なのは、どの声にも場があることと、関わりの過程のほうだと感じるのかもしれない</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-iskill">3 専門を高めるスキル</a>（p.64）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-3">5 人が育つのを助けたい</a>（p.65）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-recipient">9 受け手の求めを軽んじうる</a>（p.69）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-iskill-risk">11 抑えの無いときの危うさ</a>（pp.70–71）</li></ul> | <ul class="cell-list"><li>人間関係のスキルは、経験から身につき、ほかの力を高めるものとして受け取られるのかもしれない</li><li>人が育つのを助けるために使う一方で、相手の求めと力を軽んじてしまう危うさは、本人から見えにくいのかもしれない</li></ul> |
-| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-oth-3">4 深く共感的に共にいる</a>（p.83）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-iskill">5 磨かれたスキルと洞察</a>（p.83）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-oth-4">6 弱さを見せてつながる</a>（p.84）</li></ul> | <ul class="cell-list"><li>人間関係のスキルは、相手の複雑さに気づき、共にいることの中で働くものとして受け取られるのかもしれない</li><li>スキルを使っても、相手の経験を全部は分からない、という感じが残るのかもしれない</li></ul> |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a>（p.87）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-2">3 求めない濃い関係</a>（p.88）</li></ul> | <ul class="cell-list"><li>人間関係のスキルは、身につけて使う技としては、あまり意識されないのかもしれない</li><li>相手に今と違う人であることを求めずに関わることが、先にあるのかもしれない</li></ul> |
-
-</div>
-
-<details class="msw-notes"><summary>この表について</summary>
-
-クック＝グロイター（2013 年）は、人間関係のスキル（interpersonal skills）の語を、順応、戦略家、構成への気づきの段階の説明で使っています。この表は、その記述と、ほかの段階の、人との関わり方の記述を根拠に、「人間関係のスキル」という語の受け取られ方を推測したものです。
-
-自己保護、専門家、達成者、多元、ユニティブの段階の説明には、この語は出てきません。この五つの行は、人との関わり方などの記述を根拠にしました。根拠の列の頭にある面の名（自分と他人・規則や正しさ など）が、どの特徴を根拠にしたかを示します。
-
-推測の列は、同じ行の根拠を人間関係のスキルに当てた Claude の推測です。原典にこの形の表はありません。
-
-</details>
-
-</div>
-
-</details>
-
-<details class="msw-word" data-yomi="ねまわし" data-updated="2026-12-26" data-page="21" data-page-title="根回しとは" data-rows="8" data-basis="18"><summary><span class="msw-head">「根回し」の受け取られ方<span class="msw-meta">根回しとは・8 段階・最終更新 2026-12-26</span></span></summary>
-
-<div id="msw-word-nemawashi" data-peek-title="「根回し」の受け取られ方">
-
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="nemawashi.html">根回しとは</a>」（概念ページ）</p>
-
-<div class="tablefit ks-stack">
-
-| 段階 | 根拠にした原典の記述（番号と見出し） | 根回しの受け取られ方（推測） |
-|---|---|---|
-| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-3">5 味方か敵か</a>（p.27）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a>（p.27）</li></ul> | <ul class="cell-list"><li>根回しは、自分の知らない所で進む企みとして受け取られるのかもしれない</li><li>自分が行うときは、味方を増やして先に手を打つこととして掴まれるのかもしれない</li></ul> |
-| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-oth-4">8 人に認められることにかかる値打ち</a>（p.34）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-boat">14 波風を立てない</a>（p.31）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-main">21 属せない・追い出される</a>（p.34）</li></ul> | <ul class="cell-list"><li>根回しは、皆の前で波風を立てないための心配りとして受け取られるのかもしれない</li><li>自分だけ聞いていなかったと分かると、仲間から外されたように感じるのかもしれない</li></ul> |
-| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-3">7 意見を足して上に立つ</a>（p.38）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-solo">9 一人で成果を出したい</a>（p.38）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）</li></ul> | <ul class="cell-list"><li>根回しは、正しい案なら要らない、回り道の手間として受け取られるのかもしれない</li><li>行うときも、相手の話を聞くより、自分の案の正しさを説くことになりやすいのかもしれない</li></ul> |
-| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-tm-ach-2">14 計画的に進め、見直す</a>（p.42）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control-2">21 皆のために一方的に決める</a>（pp.48–49）</li></ul> | <ul class="cell-list"><li>根回しは、目標に早く届くための段取りとして受け取られるのかもしれない</li><li>皆のためと考えて進めたことが、ほかの人には、一方的に決めたように見えることもあるのかもしれない</li></ul> |
-| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules-2">17 序列を抑圧と見る</a>（p.59）</li></ul> | <ul class="cell-list"><li>根回しは、表に出ない所で力が働くこととして、疑いの目で受け取られるのかもしれない</li><li>一方で、一人ずつの声を先に聞くことには、値打ちを見るのかもしれない</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">24 頼り合う二つの価値</a>（pp.66–67）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-stake">35 誰を関わらせるかを選ぶ</a>（p.66）</li></ul> | <ul class="cell-list"><li>根回しは、決める前に、誰の意見が要るかを選んで聞くこととして受け取られるのかもしれない</li><li>早くまとめることと、違う声を残すことの、両方に気を配るのかもしれない</li></ul> |
-| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-shadow">7 変革者の根の影</a>（p.84）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a>（pp.80–81）</li></ul> | 相手のためと思って話して回る自分の中に、相手に変わってほしい望みがあることにも、気づくのかもしれない |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-2">3 求めない濃い関係</a>（p.88）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-goal">13 目標に執着しない</a>（p.88）</li></ul> | 根回しは、まとめようと力まずに、一人ひとりと会っておくこととして受け取られるのかもしれない |
-
-</div>
-
-<details class="msw-notes"><summary>この表について</summary>
-
-この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「根回し」という語の受け取られ方を推測したものです。
-
-戦略家の行は、決める前に誰の意見を聞くかをじかに述べた記述を根拠にしています。ほかの行には、人との関わり方・守り方・決め方などの記述を使いました。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。
-
-推測の列は、同じ行の根拠を根回しに当てた Claude の推測です。原典にこの形の表はありません。
-
-</details>
-
-</div>
-
-</details>
-
-<details class="msw-word" data-yomi="ふぉーりんぐ" data-updated="2026-12-26" data-page="12" data-page-title="Falling とは" data-rows="8" data-basis="12"><summary><span class="msw-head">「Falling（引かれてなってしまうこと）」の受け取られ方<span class="msw-meta">Falling とは・8 段階・最終更新 2026-12-26</span></span></summary>
-
-<div id="msw-word-falling" data-peek-title="「Falling（引かれてなってしまうこと）」の受け取られ方">
-
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="falling.html">Falling とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
-
-<div class="tablefit ks-stack">
-
-| 段階 | 根拠にした原典の記述（番号と見出し） | 「Falling」の受け取られ方（推測） |
-|---|---|---|
-| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a>（p.27）</li></ul> | 何かに引かれてなってしまう、という言い方は、人に操られること、だまされることに聞こえるかもしれない |
-| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-rules">15 規則を問わずに従う</a>（p.32）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-uncert">19 不確かさは意識に上らない</a>（p.31）</li></ul> | <ul class="cell-list"><li>本人には起きたことのようで、周りにはしたことに見える、という分けきれない言い方は、捉えにくいかもしれない</li><li>引かれてなってしまうことを、良いか悪いかのどちらかに分けて受け取るかもしれない</li></ul> |
-| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-3">12 極端に理屈に寄る</a>（pp.38–39）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）</li></ul> | <ul class="cell-list"><li>手順の外で起きることなので、正しいやり方から外れたものに見えるかもしれない</li><li>理屈で説明しなおして受け取るかもしれない</li></ul> |
-| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control">20 統制できる度合いを高く見る</a>（p.48）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-fear-2">25 前進と統制を失う</a>（p.50）</li></ul> | <ul class="cell-list"><li>自分で選んでしたこととして受け取るかもしれない</li><li>統制の外で起きる動きとして、前へ進むことを乱すものに見えるかもしれない</li></ul> |
-| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-1">10 今ここの体験・感覚を頼る</a>（p.56）</li></ul> | することより、在ることと感じることの側の言葉として、なじみやすく聞こえるかもしれない |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">23 統制できることの限界</a>（p.64）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-paradox">25 逆説と解けない問いを抱える</a>（p.71）</li></ul> | 自分が統制しきれない動きとして受け取り、起きていることでも、していることでもある、という逆説を、そのまま抱えるかもしれない |
-| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a>（p.73）</li></ul> | 「Being」「Doing」という分け方や「なってしまう」という言い方そのものも、人が作った枠として問い直すかもしれない |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a>（p.87）</li></ul> | 引かれてつながることと、自分が別であることを、張りつめずに一緒に経験するもの、と受け取るかもしれない |
-
-</div>
-
-<details class="msw-notes"><summary>この表について</summary>
-
-根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた記述（おそれ・規則や正しさ・統制と不確かさ・感情・先の時間・自分と他人）のうち、同じ行の推測の元にしたものです。括弧の中の面の分け方は、このサイトが付けました。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。推測の列は、同じ行の根拠からこのページが推測したものです。一つの段階の中にも、いくつもの受け取り方がありえます。
-
-</details>
-
-</div>
-
-</details>
-
-<details class="msw-word" data-yomi="ふさい" data-updated="2026-12-26" data-page="7" data-page-title="負債とは" data-rows="7" data-basis="12"><summary><span class="msw-head">「負債」の受け取られ方<span class="msw-meta">負債とは・7 段階・最終更新 2026-12-26</span></span></summary>
-
-<div id="msw-word-comprehension-debt" data-peek-title="「負債」の受け取られ方">
-
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="debt.html">負債とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="comprehension-debt.html">昔から積もった理解負債は、AI で清算されるのか</a>」</p>
-
-<div class="tablefit ks-stack">
-
-| 段階 | 根拠にした原典の記述（番号と見出し） | 負債の受け取られ方（推測） |
-|---|---|---|
-| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-main">13 滅ぼされる・隷属させられる</a>（p.27）</li></ul> | <ul class="cell-list"><li>借りることは、相手に握られることとして感じられるのかもしれない</li><li>借りるなら、目の前で得るための手立てとして</li></ul> |
-| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-main">21 属せない・追い出される</a>（p.34）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-main-2">22 大事な人に認められない</a>（p.34）</li></ul> | 返さないことが、仲間から外れることとして、まず負の面で受け取られるのかもしれない |
-| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main">19 自分の特別さを失う</a>（p.40）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main-3">21 確かさを失う</a>（p.40）</li></ul> | 負債は、自分の腕の正しさに付いた傷として、直すべき誤りに見えるのかもしれない |
-| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-dep">23 理想を果たせなかった罪悪感</a>（p.50）</li></ul> | <ul class="cell-list"><li>目標に届くための梃子として、正の面が先に見えるのかもしれない</li><li>同時に、統制を失うおそれから、返す計画で縛ろうとするのかもしれない</li></ul> |
-| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-dep-a">22 達成者の競争へ吸い戻される</a>（p.58）</li></ul> | 誰が負い、誰が払うのかという関係として、借りる側と貸す側の両方から見えるのかもしれない |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main">28 可能性を果たせない</a>（p.72）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main-3">30 普遍的な原理に沿って生きられない</a>（p.72）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main-4">31 勇気を失う</a>（p.72）</li></ul> | 返す面と進む面を両方持ったまま、どの負債をどれだけ負うかを選ぶ形として見えるのかもしれない |
-| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a>（p.73）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-main">21 理解してくれる人はいない</a>（p.85）</li></ul> | 負債という語そのものを、借金のたとえから名が渡ってきた、人が作った言葉として見るのかもしれない |
-
-</div>
-
-<details class="msw-notes"><summary>この表について</summary>
-
-根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた不安・おそれを短く並べたものです。構成への気づきの行には、目的や時間まで人が作ったものだと気づく、という記述も入れています。推測の列は、同じ行の根拠から、負債の語のどちらの面が先に見えそうかを推測した Claude の推測です。クック＝グロイターは、不安やおそれを、段階によって「主な不安」「抑うつ」「おそれ」と違う見出しで書いています。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
-
-</details>
-
-</div>
-
-</details>
-
-<details class="msw-word" data-yomi="ぷろじぇくと" data-updated="2026-12-26" data-page="3" data-page-title="プロジェクトとは" data-rows="8" data-basis="9"><summary><span class="msw-head">「プロジェクト」の受け取られ方<span class="msw-meta">プロジェクトとは・8 段階・最終更新 2026-12-26</span></span></summary>
-
-<div id="msw-word-susumekata-project" data-peek-title="「プロジェクト」の受け取られ方">
-
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="project.html">プロジェクトとは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
-
-<div class="tablefit ks-stack">
-
-| 段階 | 根拠にした原典の記述（番号と見出し） | 「プロジェクト」の受け取られ方（推測） |
-|---|---|---|
-| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-rules">11 目先の得か罰を避けるために守る</a>（p.25）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a>（p.27）</li></ul> | <ul class="cell-list"><li>誰かが自分を使うための枠に見えるかもしれない</li><li>取り分があれば乗り、無ければ距離を置くかもしれない</li></ul> |
-| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-main">21 属せない・追い出される</a>（p.34）</li></ul> | <ul class="cell-list"><li>自分の属するチームそのもの、として受け取るかもしれない</li><li>終わりは、居場所がなくなることに感じられるかもしれない</li></ul> |
-| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main">19 自分の特別さを失う</a>（p.40）</li></ul> | 自分の腕を示す場、として受け取るかもしれない |
-| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control">20 統制できる度合いを高く見る</a>（p.48）</li></ul> | <ul class="cell-list"><li>目標に向かう取り組み</li><li>先は読めて、見通しどおりに運べるもの、と受け取るかもしれない</li></ul> |
-| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-process">4 成果から過程と関係へ</a>（p.57）</li></ul> | 人が関わり合う過程の場、として受け取るかもしれない |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-history">18 歴史の視野と一生の見通し</a>（pp.62–63）</li></ul> | 大きな流れの中の一つの試み、として受け取るかもしれない |
-| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-uncert">16 行き渡った分からなさ</a>（p.76）</li></ul> | 区切り方しだいで現れるもの、として受け取るかもしれない |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-time">11 過去と未来を含む瞬間</a>（p.89）</li></ul> | 過去と未来を含む、いまの営みの一つ、と受け取るかもしれない |
-
-</div>
-
-<details class="msw-notes"><summary>この表について</summary>
-
-根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた記述（不安・おそれ・先の時間・規則や正しさ・統制と不確かさ・自分と他人・防衛）のうち、同じ行の推測の元にしたものです。括弧の中の面の分け方は、このサイトが付けました。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。推測の列は、同じ行の根拠からこのページが推測したものです。一つの段階の中にも、いくつもの受け取り方がありえます。ユニティブは、原典が主な不安を挙げていないので、ほかの面の記述を入れています。
-
-</details>
-
-</div>
-
-</details>
-
-<details class="msw-word" data-yomi="ぷろじぇくとでざいん" data-updated="2026-12-26" data-page="1" data-page-title="プロジェクトデザインとは" data-rows="8" data-basis="15"><summary><span class="msw-head">「プロジェクトデザイン」の受け取られ方<span class="msw-meta">プロジェクトデザインとは・8 段階・最終更新 2026-12-26</span></span></summary>
-
-<div id="msw-word-susumekata" data-peek-title="「プロジェクトデザイン」の受け取られ方">
-
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="what-is-project-design.html">プロジェクトデザインとは</a>」｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
-
-<div class="tablefit ks-stack">
-
-| 段階 | 根拠にした原典の記述（番号と見出し） | 進め方の見え方（推測） |
-|---|---|---|
-| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-main">13 滅ぼされる・隷属させられる</a>（p.27）・<a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a>（p.27）</li></ul> | <ul class="cell-list"><li>駆け引き</li><li>見直しは、つけこまれる隙</li></ul> |
-| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-main">21 属せない・追い出される</a>（p.34）</li></ul> | 「ここでのやり方」から外れること。 |
-| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main">19 自分の特別さを失う</a>（p.40）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main-3">21 確かさを失う</a>（p.40）</li></ul> | <ul class="cell-list"><li>手順を磨く技術</li><li>別案は、自分のやり方を崩すもの</li></ul> |
-| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-fear-2">25 前進と統制を失う</a>（p.50）</li></ul> | 目標に効率よく届き、進行を管理するための戦略。 |
-| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-dep-a">22 達成者の競争へ吸い戻される</a>（p.58）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">26 誰も先に立って決めなくなる</a>（p.59）</li></ul> | 進め方を問い直すことには共感できるが、決めることが押しつけに見える。 |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main">28 可能性を果たせない</a>（p.72）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main-3">30 普遍的な原理に沿って生きられない</a>（p.72）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main-4">31 勇気を失う</a>（p.72）</li></ul> | <ul class="cell-list"><li>場に応じて見直し続ける構え</li><li>ただし、他の人を自分の枠に入れることも</li></ul> |
-| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a>（p.73）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-main">21 理解してくれる人はいない</a>（p.85）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-main-2">22 そのおそれ自体が傲慢か</a>（p.85）</li></ul> | <ul class="cell-list"><li>人がつくる物語</li><li>種をまくように案を置くことも、決めることから距離を置くことも</li></ul> |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a>（p.87）</li></ul> | <ul class="cell-list"><li>起きていることを見守りながら見直す</li><li>急ぐ人には、何もしていないように見える</li></ul> |
-
-</div>
-
-<details class="msw-notes"><summary>この表について</summary>
-
-同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「<a href="developmental-stages.html#同じ言葉が段階で違って受け取られる" data-peek-remote>発達段階とは</a>」の章「同じ言葉が、段階で違って受け取られる」）。この表は、その仮説を、進め方を選び直すことに当てたものです。
-
-根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた不安・おそれです。原典は、段階によって「主な不安」「抑うつ」「おそれ」と違う見出しで書いていますが、このページでは、不安・おそれを分けずに、一つの列で扱います。構成への気づきの行には、目的や時間まで人が作ったものだと気づく、という記述も入れています。ユニティブは、原典が主な不安を挙げていないので、ほかの面の記述を入れています（このページのほかの表も同じです）。推測の列は、同じ行の根拠からこのページが推測したものです。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
-
-</details>
-
-</div>
-
-</details>
-
-<details class="msw-word" data-yomi="ぷろじぇくとまねじめんと" data-updated="2026-12-26" data-page="4" data-page-title="プロジェクトマネジメントとは" data-rows="8" data-basis="10"><summary><span class="msw-head">「プロジェクトマネジメント」の受け取られ方<span class="msw-meta">プロジェクトマネジメントとは・8 段階・最終更新 2026-12-26</span></span></summary>
-
-<div id="msw-word-susumekata-pm" data-peek-title="「プロジェクトマネジメント」の受け取られ方">
-
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="project-management.html">プロジェクトマネジメントとは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
-
-<div class="tablefit ks-stack">
-
-| 段階 | 根拠にした原典の記述（番号と見出し） | 「プロジェクトマネジメント」の受け取られ方（推測） |
-|---|---|---|
-| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a>（p.27）</li></ul> | 見張られ、縛られることに見えるかもしれない |
-| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-instr">18 はっきりした指示を好む</a>（p.34）</li></ul> | はっきり指示してくれる人の役目、と受け取るかもしれない |
-| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-eff">18 手順を磨き、効率を上げる</a>（p.38）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-def">23 知性化・合理化・言い逃れ</a>（p.39）</li></ul> | <ul class="cell-list"><li>正しい手順と技法の体系、と受け取るかもしれない</li><li>うまくいかないのは、手順を守らない人のせいに見えるかもしれない</li></ul> |
-| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-fear-2">25 前進と統制を失う</a>（p.50）</li></ul> | 進行を管理し、目標に届かせる仕組み、と受け取るかもしれない |
-| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">26 誰も先に立って決めなくなる</a>（p.59）</li></ul> | 統制する役目に居心地の悪さを感じ、決めることを避けるかもしれない |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">23 統制できることの限界</a>（p.64）</li></ul> | 状況に合わせて仕立てる営み、と受け取るかもしれない |
-| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-def">24 昇華・ユーモア・括弧に入れる</a>（p.84）</li></ul> | <ul class="cell-list"><li>人が作った枠の一つ</li><li>括弧に入れて使うかもしれない</li></ul> |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-aloof">4 超然として見える</a>（p.88）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-goal">13 目標に執着しない</a>（p.88）</li></ul> | <ul class="cell-list"><li>急がずに見守り、要るところで手を入れる営み、と受け取るかもしれない</li><li>周りからは、とくに専門家・達成者の段階の人からは、人々に共通する目標や関心に十分に関わっていないように見えるかもしれない</li></ul> |
-
-</div>
-
-<details class="msw-notes"><summary>この表について</summary>
-
-根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた記述（不安・おそれ・先の時間・規則や正しさ・統制と不確かさ・自分と他人・防衛）のうち、同じ行の推測の元にしたものです。括弧の中の面の分け方は、このサイトが付けました。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。推測の列は、同じ行の根拠からこのページが推測したものです。一つの段階の中にも、いくつもの受け取り方がありえます。ユニティブは、原典が主な不安を挙げていないので、ほかの面の記述を入れています。
 
 </details>
 
@@ -902,7 +1035,7 @@
 | 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-delegate">8 任せても、自分のやり方を求める</a>（p.38）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）</li></ul> | <ul class="cell-list"><li>正しいやり方を、さらに磨き上げることとして受け取られるのかもしれない</li><li>人が作り変えた所は、崩されたように見えて、自分で直してしまいそう</li></ul> |
 | 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-oth-6">6 本当に人に任せられる</a>（p.48）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-frame">18 問題の立て方そのもの</a>（p.42）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control">20 統制できる度合いを高く見る</a>（p.48）</li></ul> | <ul class="cell-list"><li>成果のために、進め方のほうも見直すこととして、なじみやすいのかもしれない</li><li>自分と違うやり方で進む人にも任せられる一方で、どう使われるかまで見通せると思うことも起こりそう</li></ul> |
 | 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-process">4 成果から過程と関係へ</a>（p.57）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">26 誰も先に立って決めなくなる</a>（p.59）</li></ul> | <ul class="cell-list"><li>できた物より、みんなが作る過程に加わることのほうに、心が動くのかもしれない</li><li>全員の声を等しく聞こうとして、だれも決めなくなることも起こりそう</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-recipient">9 受け手の求めを軽んじうる</a>（p.69）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-7">12 相手の自律を認める</a>（p.71）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">23 統制できることの限界</a>（p.64）</li></ul> | <ul class="cell-list"><li>相手が自分の解き方を見つけられるように、環境を整えることとして受け取られるのかもしれない</li><li>よかれと思うあまり、作り手になりたくない人の求めを見落とすことも起こりそう</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-recipient">9 受け手の求めを軽んじうる</a>（p.69）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-7">12 相手の自律を認める</a>（p.71）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">25 統制できることの限界</a>（p.64）</li></ul> | <ul class="cell-list"><li>相手が自分の解き方を見つけられるように、環境を整えることとして受け取られるのかもしれない</li><li>よかれと思うあまり、作り手になりたくない人の求めを見落とすことも起こりそう</li></ul> |
 | 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a>（p.73）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-dispensable">25 自分が要らなくなるとき</a>（p.83）</li></ul> | <ul class="cell-list"><li>自分がいなくても作り変えられていくことに、手応えを感じるのかもしれない</li><li>「メタ」と「デザイン」を分けた線も、人が引いたものとして見えそう</li></ul> |
 
 </div>
@@ -910,104 +1043,6 @@
 <details class="msw-notes"><summary>この表について</summary>
 
 根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、規則や正しさ・人に任せること・指示の受け取り方・統制の記述を拾い、番号と見出しで並べたものです。見出しは Claude が付けました。原典は、メタデザインという語の受け取られ方を書いていません。著者は、構成への気づきの段階の記述は、当たる人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと断っています（p.74）。推測の列は、同じ行の根拠を「メタデザイン」の語に当てた Claude の推測です。例は、上の章の一覧表の場面で考えた、作ったものです。一つの段階の中にも、いくつもの受け取り方がありえます。
-
-</details>
-
-</div>
-
-</details>
-
-<details class="msw-word" data-yomi="らぶ" data-updated="2026-12-26" data-page="14" data-page-title="Love駆動開発と呼びたいもの β" data-rows="9" data-basis="26"><summary><span class="msw-head">「Love」の受け取られ方<span class="msw-meta">Love駆動開発と呼びたいもの β・9 段階・最終更新 2026-12-26</span></span></summary>
-
-<div id="msw-word-love" data-peek-title="「Love」の受け取られ方">
-
-<p class="msw-where"><span class="msw-where__k">小窓</span>「<a href="ldd-love.html">Love駆動開発：Love と呼びたいもの</a>」・「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
-
-<div class="tablefit ks-stack">
-
-| 段階 | 根拠にした原典の記述（番号と見出し） | Love の受け取られ方（推測） |
-|---|---|---|
-| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-1">1 分かれば思うように動かせる</a>（p.25）・<a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>（p.26）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a>（p.27）</li></ul> | <ul class="cell-list"><li>Love は、相手に自分の望みを握られ、つけこまれる入口のように受け取られるのかもしれない</li><li>愛を向けられても、操ろうとしているのではないか、と警戒されるのかもしれない</li></ul> |
-| 規則志向（自己保護と順応のあいだ） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-ro-trust">1 決まりに従えば守られる</a>（p.28）</li></ul> | Love は、決まりを守っていれば受け入れられ、守ってもらえることとして受け取られるのかもしれない |
-| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-oth-1">2 集団の一員の頼り合い</a>（p.30）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-oth-3">7 期待されるふるまいで見る</a>（p.33）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-love-ex">9 愛する人の世話に喜ぶ</a>（p.35）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-main-2">22 大事な人に認められない</a>（p.34）</li></ul> | <ul class="cell-list"><li>Love は、仲間の中で分け合い、守り合い、頼り合うこととして受け取られるのかもしれない</li><li>大事な人に認められないこと、見捨てられることへのおそれと裏表になり、相手の期待に応えるふるまいで示すものと見られるのかもしれない</li><li>愛する人の世話をすること自体に喜びを見いだすもの、としても受け取られるのかもしれない</li></ul> |
-| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-5">3 自分の望みを言い表し始める</a>（p.36）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-6">5 特別であるから受け入れられたい</a>（p.37）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main">19 自分の特別さを失う</a>（p.40）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main-2">20 群れへ引き戻される</a>（p.40）</li></ul> | <ul class="cell-list"><li>Love は、皆と同じ一人としてでなく、人と違う特別な自分のまま受け入れられることとして受け取られるのかもしれない</li><li>つながりは求めても、相手に合わせて近づきすぎると、見つけたばかりの自分が人の群れに呑み込まれるように感じ、一歩引いた所に立ち続けるのかもしれない</li></ul> |
-| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-oth-4">5 忠誠は信念や理想に向く</a>（p.46）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-oth-2">7 気持ちや動機を目標に生かす</a>（p.49）</li></ul> | <ul class="cell-list"><li>Love は、相手を、自分の求めとは別の一人として尊び、気持ちと考えを表し合うこととして受け取られるのかもしれない</li><li>同じ志や理想を分け合うことと結びつけて見られるのかもしれない</li></ul> |
-| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-love">18 力のある立場と愛</a>（p.95）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-dep-d">25 慣習を越えて育つ悩み</a>（p.58）</li></ul> | <ul class="cell-list"><li>Love は、平等と並ぶ最も深い価値で、すべてを癒やすものとして受け取られるのかもしれない</li><li>その分、力のある立場に就くことは、Love に背くことのように見えるのかもしれない</li><li>一方で、親しい関係では、近しい人にも自分のようになってほしいと願い、張りつめが生まれることがあるのかもしれない</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-4">6 強い気持ちを分かち合う</a>（p.68）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-love">8 在ることとしての愛</a>（p.69）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-loved">27 もう必要とされない</a>（p.71）</li></ul> | <ul class="cell-list"><li>Love は、相手を自分のものにせず、違う一人として尊ぶこととして受け取られるのかもしれない</li><li>思いやってくれる人だけでなく、批判してくれる人との関わりも、自分を磨く関わりとして大切にされるのかもしれない</li><li>退く年が近づくと、思っていたほど愛され、敬われているか、が問いになることもあるのかもしれない</li></ul> |
-| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-oth-4">6 弱さを見せてつながる</a>（p.84）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-oth-5">8 傷を負った癒し手</a>（p.85）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-emo-2">12 感情の確かさを問い直す</a>（p.83）</li></ul> | <ul class="cell-list"><li>Love も、感じたそばから、その確かさが問い直されるのかもしれない</li><li>相手を全部分かれるとは思わないまま、弱さを見せてつながることや、誇りでなく傷を負った癒し手として差し出すことが、Love に近いものとして受け取られるのかもしれない</li></ul> |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a>（p.87）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-2">3 求めない濃い関係</a>（p.88）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-3">6 生きるもの全てとつながる</a>（p.89）</li></ul> | <ul class="cell-list"><li>Love は、相手を変えようとせず、違いのまま尊び、相手に求めない濃い関わりとして受け取られるのかもしれない</li><li>人に限らず、生き延びようともがく生きるもの全てに向くものとして感じられるのかもしれない</li></ul> |
-
-</div>
-
-<details class="msw-notes"><summary>この表について</summary>
-
-クック＝グロイター（2013 年）は、力・フィードバック・時間・愛・誠実さ・真理のような、ほとんどどの概念との関わり方も、発達につれて変わると書いています（p.10）。この表は、その見方を Love（愛）の語に当て、段階の記述を根拠に、受け取られ方を推測したものです。
-
-段階の説明の中で愛（love）の語が出てくるのは、多元（すべてを癒やすものとしての愛。注の p.95）と戦略家（相手を自分のものにしない愛・思っていたほど愛され、敬われていない感じ）です。多元の段階の、親しい関係（intimate relationships）と近しい人（loved ones）の記述も根拠にしました。順応の段階では、例に挙げた人物が愛する人の世話を喜ぶ、という一文も根拠にしました（p.35）。原典はその人物がこの段階に典型でない面も持つと添えているので、根拠の列にもその断りを書いています。ほかの段階の行は、その段階の、自分と他人の関わり方や感情の扱いの記述を根拠にしました。根拠の列の頭にある面の名（自分と他人・不安・おそれ など）が、どの特徴を根拠にしたかを示します。
-
-推測の列は、同じ行の根拠を Love の語に当てた Claude の推測です。原典にこの形の表はありません。表が見るのは、Love の語が読む人にどう受け取られうるかで、Love駆動開発が「Love と呼びたいもの」と書くものの定義ではありません。
-
-規則志向は、原典が自己保護と順応のあいだに置く段階です。段階の特徴では、その記述を順応の段階に入れています。
-
-</details>
-
-</div>
-
-</details>
-
-<details class="msw-word" data-yomi="りかいふさい" data-updated="2026-12-26" data-page="8" data-page-title="理解負債とは" data-rows="7" data-basis="9"><summary><span class="msw-head">「理解負債」の語の受け取られ方<span class="msw-meta">理解負債とは・7 段階・最終更新 2026-12-26</span></span></summary>
-
-<div id="msw-word-comprehension-debt-term" data-peek-title="「理解負債」の語の受け取られ方">
-
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="comprehension-debt-term.html">理解負債とは</a>」（概念ページ）</p>
-
-<div class="tablefit ks-stack">
-
-| 段階 | 根拠にした原典の記述（番号と見出し） | 「理解負債」の語の受け取られ方（推測） |
-|---|---|---|
-| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-rules">11 目先の得か罰を避けるために守る</a>（p.25）</li></ul> | 理解負債の語は、罰を避けるために聞いておく注意として受け取られ、自分の得に関わるときだけ気にかけるものになるのかもしれない |
-| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-rules">15 規則を問わずに従う</a>（p.32）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-instr">18 はっきりした指示を好む</a>（p.34）</li></ul> | 「理解しないまま使ってはいけない」という決まりとして、正しいか間違いかで受け取られ、どうすればよいかの指示を待つのかもしれない |
-| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）</li></ul> | 手順（読み直し・試験・文書）を完璧にすれば無くせる欠陥として、自分のやり方の正しさで測る語に受け取られるのかもしれない |
-| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control">20 統制できる度合いを高く見る</a>（p.48）</li></ul> | 測って統制できる指標や危険として受け取られ、どこまで管理できるかを高く見積もるのかもしれない |
-| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules">15 どの見方も等しい</a>（p.53）</li></ul> | 誰の理解を基準にするかで変わる語として受け取られ、何を負債と呼ぶかを決めにくいものになるのかもしれない |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">23 統制できることの限界</a>（p.64）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-paradox">25 逆説と解けない問いを抱える</a>（p.71）</li></ul> | 統制しきれない限りと、無くしきれない逆説を含んだ見方として受け取られ、どの差を抱え、どの差を返すかを見極める道具になるのかもしれない |
-| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-uncert">16 行き渡った分からなさ</a>（p.76）</li></ul> | 理解の量を測って差を言えるという、語の前提そのものも問い直す対象として受け取られるのかもしれない |
-
-</div>
-
-<details class="msw-notes"><summary>この表について</summary>
-
-根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた記述のうち、規則や正しさと、統制と不確かさの記述から、同じ行の推測の元にしたものです。括弧の中の面の分け方は、このサイトが付けました。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。推測の列は、同じ行の根拠から、理解負債という名の付いた問題を人から聞いたときに、それが何として受け取られそうかを、このページが推測したものです。一つの段階の中にも、いくつもの受け取り方がありえます。
-
-</details>
-
-</div>
-
-</details>
-
-<details class="msw-word" data-yomi="りーだーしっぷ" data-updated="2026-12-26" data-page="15" data-page-title="リーダーシップとは" data-rows="7" data-basis="17"><summary><span class="msw-head">「リーダーシップ」の受け取られ方<span class="msw-meta">リーダーシップとは・7 段階・最終更新 2026-12-26</span></span></summary>
-
-<div id="msw-word-leadership" data-peek-title="「リーダーシップ」の受け取られ方">
-
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="leadership.html">リーダーシップとは</a>」（概念ページ）</p>
-
-<div class="tablefit ks-stack">
-
-| 段階 | 根拠にした原典の記述（番号と見出し） | リーダーシップの受け取られ方（推測） |
-|---|---|---|
-| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-1">1 分かれば思うように動かせる</a>（p.25）・<a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-3">5 味方か敵か</a>（p.27）</li></ul> | リーダーシップは、相手の求めを知って人を思うように動かす力として、あるいは味方を束ねて敵に向かう力として受け取られるのかもしれない |
-| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-instr">18 はっきりした指示を好む</a>（p.34）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-lead">25 上からの導きを期待する</a>（p.31）</li></ul> | リーダーシップは、自分が持つものより、上の人や率いる人が持ち、導きを与えてくれるものとして受け取られるのかもしれない |
-| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-3">7 意見を足して上に立つ</a>（p.38）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-lead">27 実際的なリーダーシップの型</a>（p.39）</li></ul> | リーダーシップは、腕の確かな人が正しいやり方を示し、人をその基準に従わせることとして受け取られるのかもしれない |
-| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control-2">21 皆のために一方的に決める</a>（pp.48–49）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-lead">27 要るなら率いる立場に就く</a>（p.46）</li></ul> | <ul class="cell-list"><li>リーダーシップは、目標に届くために、要るときに引き受ける役として受け取られるのかもしれない</li><li>皆のために決めることを、その役の中身と見るのかもしれない</li></ul> |
-| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-love">18 力のある立場と愛</a>（p.95）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">26 誰も先に立って決めなくなる</a>（p.59）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-lead">29 率いる人として掴みにくい</a>（p.61）</li></ul> | リーダーシップは、平等と一人ひとりの声を重んじる価値とぶつかる、上に立つ力として、ためらいとともに受け取られるのかもしれない |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-3">5 人が育つのを助けたい</a>（p.65）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-lead">33 仕える・預かるリーダーシップ</a>（p.64）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-lead-2">36 知ったうえで決める</a>（p.66）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-lead-3">37 カリスマを持つ道徳的なリーダー</a>（pp.70–71）</li></ul> | <ul class="cell-list"><li>リーダーシップは、人が育つのを助け、より大きなシステムとこれからの世代に仕える働きとして受け取られるのかもしれない</li><li>どの声を選んで決めるかも、その働きに入るのかもしれない</li></ul> |
-| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-seeds">14 分からない種をまく</a>（p.84）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-lead">26 新しい組織か、一人で</a>（p.83）</li></ul> | <ul class="cell-list"><li>リーダーシップは、決まった組織の役より、自分が人類への寄与と思う仕事の一つの形として受け取られるのかもしれない</li><li>済めば離れる役として</li></ul> |
-
-</div>
-
-<details class="msw-notes"><summary>この表について</summary>
-
-根拠の列は、クック＝グロイター（2013 年）の段階ごとの記述のうち、率いる人やリーダーシップの語を使った所（面は「組織」）と、人への関わり方や決め方のうち率いることに近い所を、面の名を添えて並べたものです。自己保護の段階の記述（pp.24–27）には、率いる人やリーダーシップの語が出てこないので、人への関わり方だけを入れています。推測の列は、同じ行の根拠から、リーダーシップの語がどう受け取られうるかを推測した Claude の推測です。研究者が「リーダーシップ」という語の受け取られ方について書いたものではありません。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
 
 </details>
 
@@ -1067,7 +1102,7 @@
 | 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-3">7 意見を足して上に立つ</a>（p.38）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-auth">17 専門の知識で際立つ</a>（p.37）</li></ul> | <ul class="cell-list"><li>身に付けて完璧に使いこなす技として受け取られるのかもしれない</li><li>どれだけ知っているか、定義どおりに書けているかで、人の設計を測ることも起こりそう</li></ul> |
 | 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-result">10 良い結果で報われる</a>（p.45）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-tm-ach-2">14 計画的に進め、見直す</a>（p.42）</li></ul> | <ul class="cell-list"><li>速く、直しやすく作るための道具として受け取られるのかもしれない</li><li>目標に合うものを選び、効き目を成果で確かめそう</li></ul> |
 | 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules">15 どの見方も等しい</a>（p.53）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-problem">19 何を問題とするかを見定める</a>（p.56）</li></ul> | <ul class="cell-list"><li>数ある見方の一つとして受け取られるのかもしれない</li><li>誰が何を「問題」と呼んだのかを先に問い、23 の一覧が正しいかどうかは決めにくくなりそう</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">21 いくつもの見方を比べてまとめる</a>（p.66）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">24 頼り合う二つの価値</a>（pp.66–67）</li></ul> | <ul class="cell-list"><li>良い所と困る所を比べ、場面に合うかを見極めるための言葉として受け取られるのかもしれない</li><li>使わないことも、選べるものの一つになりそう</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">23 いくつもの見方を比べてまとめる</a>（p.66）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">26 頼り合う二つの価値</a>（pp.66–67）</li></ul> | <ul class="cell-list"><li>良い所と困る所を比べ、場面に合うかを見極めるための言葉として受け取られるのかもしれない</li><li>使わないことも、選べるものの一つになりそう</li></ul> |
 | 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a>（p.73）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-uncert">16 行き渡った分からなさ</a>（p.76）</li></ul> | <ul class="cell-list"><li>名前を付けて区切ったこと自体が、人の作った枠として見えるのかもしれない</li><li>役に立つと知りながら、その区切りも問い直しそう</li></ul> |
 
 </div>

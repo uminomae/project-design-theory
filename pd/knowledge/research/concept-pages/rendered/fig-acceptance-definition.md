@@ -7,6 +7,7 @@
 - メソッド：「受容する」
 - この概念を部分に持つもの（集約の全体）：「感情処理」（処理の段）
 - 下位の組（受け入れるもの）：「自分の死」「自分の良い面と悪い面」「心の中に生じるもの」
+- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -15,7 +16,7 @@
 <p class="fig-title"><b>受容のクラス図</b> <a class="info-i" href="#fig-acceptance-definition-props" aria-label="受容のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-acceptance-definition" data-zoom data-zoom-title="受容のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 631" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「受容」のクラスがあります。性質は、「受け入れるもの」（論ごとに違う）、「このサイトの一旦の定義」（起きた現実を、感情でも受け容れる）、「似た面」（諦念や忍耐）、「効き」（心が穏やかになり、信頼や自信を築く土台になる）です。メソッドは、「受容する」（感情処理の段として、感情があることを、否定せずに受け入れる）です。下位の組「受け入れるもの」に、「自分の死」「自分の良い面と悪い面」「心の中に生じるもの」が並びます。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 631" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「受容」のクラスがあります。性質は、「受け入れるもの」（論ごとに違う）、「このサイトの一旦の定義」（起きた現実を、感情でも受け容れる）、「似た面」（諦念や忍耐）、「効き」（心が穏やかになり、信頼や自信を築く土台になる）です。メソッドは、「受容する」（感情処理の段として、感情があることを、否定せずに受け入れる）です。下位の組「受け入れるもの」に、「自分の死」「自分の良い面と悪い面」「心の中に生じるもの」が並びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。">
 <rect width="1440" height="631" fill="#ffffff"/>
 <rect x="546.4" y="110" width="587.2" height="371" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">受容</text>
@@ -53,6 +54,18 @@
 </a>
 <text x="256" y="117.0" font-size="15" text-anchor="start" fill="#334155">処理の段として持つ</text>
 <polyline points="254,124.0 476,124.0 546.4,124.0" fill="none" stroke="#15803d" stroke-width="2"/><path d="M230,124.0 L242,116.0 L254,124.0 L242,132.0 Z" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
+<rect x="1188.6" y="40" width="231.4000000000001" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1303.6" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1303.6" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+</a>
+<polyline points="1133.6,134 1148.6,134 1148.6,68 1172.6,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1188.6,68 L1172.6,76.0 L1172.6,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<rect x="1188.6" y="120" width="231.4000000000001" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1303.6" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1303.6" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+</a>
+<polyline points="1133.6,134 1148.6,134 1148.6,148 1172.6,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1188.6,148 L1172.6,156.0 L1172.6,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <polyline points="840,517 840.0,497.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,481 L848.0,497.0 L832.0,497.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="509" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 受け入れるもの</text>
 <line x1="570.0" y1="517" x2="1110.0" y2="517" stroke="#6d28d9" stroke-width="2"/>

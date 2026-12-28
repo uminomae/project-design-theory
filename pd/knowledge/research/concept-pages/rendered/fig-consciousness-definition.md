@@ -9,7 +9,7 @@
 - 区別するもの：「メタ認知」
 - 制約：「論ごとの「意識」を、同じものと読まない」
 - 下位の組（言い方）：「感じがあること」「いま上っている中身」「推論や行為に使える状態」「目覚めの度合い」「感情」「自分であるという感じ」「主体が持つ関係」
-- 満たす約束（«interface»）：「段階の受け取られ方」
+- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -18,7 +18,7 @@
 <p class="fig-title"><b>意識のクラス図</b> <a class="info-i" href="#fig-consciousness-definition-props" aria-label="意識のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-consciousness-definition" data-zoom data-zoom-title="意識のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 705" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「意識」のクラスがあります。性質は、「指すもの」（論ごとに違う）です。メソッドは、「意識を向ける」（自分の考えや感じ、自分の状態を、内から見る）、「意識する」（気づいている（何を指すかは、論ごとに違う））です。下位の組「言い方」に、「感じがあること」「いま上っている中身」「推論や行為に使える状態」「目覚めの度合い」「感情」「自分であるという感じ」「主体が持つ関係」が並びます。つながりの線が、「心と身体の間の仮説」（心と身体の間で起きること）、「生存と信頼の信号」（何で世界を切り取るかの見立て）へ伸びます。区別の線が、「メタ認知」（自分の状態を見張ること）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「論ごとの「意識」を、同じものと読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 705" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「意識」のクラスがあります。性質は、「指すもの」（論ごとに違う）です。メソッドは、「意識を向ける」（自分の考えや感じ、自分の状態を、内から見る）、「意識する」（気づいている（何を指すかは、論ごとに違う））です。下位の組「言い方」に、「感じがあること」「いま上っている中身」「推論や行為に使える状態」「目覚めの度合い」「感情」「自分であるという感じ」「主体が持つ関係」が並びます。つながりの線が、「心と身体の間の仮説」（心と身体の間で起きること）、「生存と信頼の信号」（何で世界を切り取るかの見立て）へ伸びます。区別の線が、「メタ認知」（自分の状態を見張ること）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「論ごとの「意識」を、同じものと読まない」。">
 <rect width="1440" height="705" fill="#ffffff"/>
 <rect x="650.0" y="110" width="380" height="259" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">意識</text>
@@ -62,12 +62,17 @@
 </a>
 <text x="256" y="227.0" font-size="14" text-anchor="start" fill="#334155">«区別» 自分の状態を見張ること</text>
 <polyline points="650.0,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text class="uml-link__name" x="1295" y="85" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
+<path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
 </a>
-<polyline points="1030.0,134 1130,134 1130,68 1154.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,68 L1154.0,76.0 L1154.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<polyline points="1030.0,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<rect x="1170" y="100" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="122" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+</a>
+<polyline points="1030.0,134 1130,134 1130,128 1154.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,128 L1154.0,136.0 L1154.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <polyline points="840,405 840.0,385.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,369 L848.0,385.0 L832.0,385.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="397" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="405" x2="1275.0" y2="405" stroke="#6d28d9" stroke-width="2"/>

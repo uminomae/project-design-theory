@@ -57,7 +57,7 @@
     <meta name="twitter:description" content="Love駆動開発とは何でしょうか。目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論です。動かしているものを、仮に Love と呼びたいものと置いています。このページは、語の来歴と切り出されたわけ、テスト駆動開発のような手法の名前との違い、一旦の定義、確かめて直す行程と年輪の二つの側面を見ます。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-20">
-    <meta property="article:modified_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2026-12-28">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -86,7 +86,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "Love駆動開発", "alternateName": "Love-Driven Development", "description": "Love駆動開発は、目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論です。動かしているものを、仮に Love と呼びたいものと置いています。", "url": "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-20",
-          "dateModified": "2026-12-29",
+          "dateModified": "2026-12-28",
           "creativeWorkStatus": "Published",
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "Love駆動開発の名を付けた本人。今のところの定義の見方"},
@@ -116,14 +116,14 @@
         <div class="reader-wrap">
             <div class="draft-banner">
                 <!-- 頭の注意書き：四行の決まりは docs/rules/writing.md §6-8（2026-12-04） -->
-                <b>この記事は AI（Claude Opus 5.6 ほか）が調査し、執筆しています。</b>最終更新：2026-12-29<br>
+                <b>この記事は AI（Claude Opus 5.6 ほか）が調査し、執筆しています。</b>最終更新：2026-12-28<br>
                 最終レビュー：Claude Fable 5.2・2026-12-25・<a href="https://github.com/uminomae/project-design-theory/blob/0286e5c92b45669ea036ccef0af231c4dcba3b63/pd/knowledge/research/love-driven-dev/READER-ldd-concept.md">ver. 1.026</a>。そのあとに更新があります。<br>
                 状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/love-driven-dev/READER-ldd-concept.md">GitHub の原稿</a><br>
                 注記：読み物「Love駆動開発と呼びたいもの β」から、Love駆動開発という語の定義に関わる章を移して作ったページです。束ねた定義・創造の5段階・段階の受け取られ方は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>Love駆動開発の定義 <span class="reader-version" data-reader-version="1.034" title="版。直すたびに 0.001 上がります">ver. 1.034</span></h1>
+                <h1>Love駆動開発の定義 <span class="reader-version" data-reader-version="1.035" title="版。直すたびに 0.001 上がります">ver. 1.035</span></h1>
                 <p class="reader-subtitle">何を駆動源と見て、何を指す名前か</p>
             </header>
             <article class="reader-article prose-block">
@@ -152,6 +152,7 @@
 <li>性質（属性）：「駆動源」「二つの面」「問い」「四つの探究」「自己刷新」「視点」</li>
 <li>つながり（関連）：「心理的安全性」</li>
 <li>制約：「Love と呼びたいものを、恋愛や好意の感情に限ると読まない」「Love駆動開発を、手順の名前と読まない」「構造・視点・原理・プロセスのどれか一つに収めて読まない」</li>
+<li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
 <li>読み取り元：ページに置いた define の印</li>
 <li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
 </ul>
@@ -160,7 +161,7 @@
 <p class="fig-title"><b>Love駆動開発のクラス図</b> <a class="info-i" href="#fig-ldd-concept-definition-props" aria-label="Love駆動開発のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-ldd-concept-definition" data-zoom data-zoom-title="Love駆動開発のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 840" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「Love駆動開発」をクラスとして描き、問い・四つの探究・駆動源（Love と呼びたいもの。目標や意欲の背後で、それらを動かしているもの）・二つの面・自己刷新・視点の六つの属性と、心理的安全性への線、三つの制約を添えた図。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 840" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「Love駆動開発」をクラスとして描き、問い・四つの探究・駆動源（Love と呼びたいもの。目標や意欲の背後で、それらを動かしているもの）・二つの面・自己刷新・視点の六つの属性と、心理的安全性への線、創造の5段階（工事中）と段階の受け取られ方（工事中）の状態を書いた注釈、三つの制約を添えた図。">
 <rect width="1440" height="840" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="510" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">Love駆動開発</text>
@@ -205,6 +206,16 @@
 </a>
 <text x="238" y="59.0" font-size="14" text-anchor="start" fill="#334155">一人ひとりの内の力が場に提供する</text>
 <polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
+<path class="uml-link__edge" d="M1195.0 40H1408.0L1420.0 52V84H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1307.0" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
+</a>
+<polyline points="1140.0,154 1169.0,154 1169.0,62 1195.0,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<path class="uml-link__edge" d="M1195.0 100H1408.0L1420.0 112V144H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 100V112H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1307.0" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+</a>
+<polyline points="1140.0,154 1169.0,154 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <path class="uml-link__edge" d="M20 700H1408L1420 712V820H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 700V712H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="734" font-size="17" text-anchor="start" fill="#0f172a">{Love と呼びたいものを、恋愛や好意の感情に限ると読まない}</text>
 <text x="36" y="766" font-size="17" text-anchor="start" fill="#0f172a">{Love駆動開発を、手順の名前と読まない}</text>
@@ -430,12 +441,27 @@
 </blockquote>
 <p>この逆説は、木の年輪にたとえると、一枚の絵で見えます。切り株の断面は、今の木を切った一枚の面です。その面に、木がその高さまで育ってから今年までの年が、輪になって並んでいます。あまり育たなかった年の細い輪も、よく育った年の太い輪も、同じ面の中にあります。空から森を見下ろすのも、全体を見る一つのやり方です。年輪は、それとは別に、今の断面を見ることで、過去から今までの全体を見るやり方です。</p>
 <p>Love駆動開発の見方も、年輪に近い形をしています。今ここに見えている渦（一つの出来事や、一つの気持ち）には、その下の場の揺らぎと、それまでの関わり合いが写っています。ただ、年輪に写るのは一本の木の時間で、森の全体ではありません。教育・計算機科学・哲学・禅・数学の視点（「<a href="ldd-viewpoints.html">Love駆動開発：五つの視点で見る</a>」）も、それぞれ一枚の断面として、この見方を見ていきます。</p>
+</div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
+
+
+<div class="cp-stage-tools">
+<a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
+</div>
+
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造の探索</a></figcaption></figure>
+
+<p>🚧 工事中です。</p>
 </div></details><details class="sec" id="プロジェクトデザインの中でlove駆動開発は何を指すか" open><summary><h2 class="sec-h2">プロジェクトデザインの中で、Love駆動開発は何を指すか</h2></summary><div class="secbody">
 
 
 <p>このサイトでは、Love駆動開発を、読み物「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」で、部ごとにたどっています。</p>
 <p>駆動源が、プロジェクトの流れのどこに入るかは、「<a href="susumekata.html#ps-flow" data-peek-remote data-peek-title="プロジェクトデザインのフロー">プロジェクトデザインのフロー</a>」の図の上の箱に描いています（押すと小窓で開きます）。</p>
 <p>教育・計算機科学・哲学・禅・数学の視点からは、「<a href="ldd-viewpoints.html">Love駆動開発：五つの視点で見る</a>」で見ています。</p>
+</div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
+<p>他の単語は、<a href="mind-state-words.html">心の状態で誤解される言葉の案内</a>で見られます。</p>
 </div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
 
 
