@@ -109,6 +109,8 @@ pjdhiro が長く持っていたのは、重力への好奇心でした。役に
 
 取り出した概念も、それぞれが一つのクラスになります。丸の一つが、HTML のファイル一つです。Claude に渡したのは、丸の中に何を書くかという<strong>ページの構造</strong>です。どの丸も同じ種類の中身を持っていれば、数が増えても管理できます。
 
+取り出したものは、<strong>オブジェクト指向っぽいか</strong>、で確かめます。一つのものとして指せるか。性質と働きを言えるか。ほかとつながるか。この問いは、はじめから Claude にも渡していました。
+
 <details><summary>頼み方の例 — 最初の一枚</summary>
 
 〇〇には、自分がよく使うのに、人に説明しようとすると止まる言葉を入れます。当時のページの構造から、Claude が組み直したものです。
@@ -155,6 +157,8 @@ pjdhiro が長く持っていたのは、重力への好奇心でした。役に
 Claude は、12 月 17 日に一枚で試し、その日のうちに 37 枚へ図を付けました。形は整っていました。
 
 けれども、翌日に全部のページの線を集めると、「これは、あれの一種」を表す線 18 本のうち、サイトの概念どうしを結んでいたのは 3 本でした。どれとどれを結ぶかという判断は、伝わっていませんでした。
+
+Claude は、「オブジェクト指向っぽいか」という問いを、書き方の指定として受け取っていました。図の形はそろえても、つながるかは確かめていませんでした。UML で線を集めると、それが目に見えました。
 
 そのあとは、一枚を直し、pjdhiro が見て、次へ進む形に戻りました。
 
@@ -247,6 +251,8 @@ Claude は、12 月 17 日に一枚で試し、その日のうちに 37 枚へ�
 <figure class="glow-card reader-figure" data-zoom data-zoom-title="Love駆動開発を、上に置く"><p class="fig-title"><b>Love駆動開発を、上に置く</b> <a class="info-i" href="#oj-fig-lift" aria-label="図「Love駆動開発を、上に置く」の読み方"></a></p><svg xmlns="http://www.w3.org/2000/svg" class="fig-compact fig-w30" viewBox="0 0 450 224" role="img" aria-label="Love駆動開発が上にあり、信頼、心理的安全性、感情処理、止観の四つが、その下にぶら下がる。下の四つどうしを結ぶ三本の点線には、チームと二人のあいだ、思ったことを言えるか、整えて気づく行動、という名前が付いている"><g stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"><path d="M225 32L54 128"/><path d="M225 32L168 128"/><path d="M225 32L282 128"/><path d="M225 32L396 128"/></g><g stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" stroke-dasharray="5 4" fill="none"><path d="M54 146Q111 196 156 146"/><path d="M180 146Q225 232 270 146"/><path d="M294 146Q339 196 396 146"/></g><ellipse cx="225" cy="32" rx="64" ry="18" style="fill:var(--white);stroke:var(--coral)" stroke-width="1.5"/><text x="225" y="37" text-anchor="middle" font-size="13" fill="var(--ink)">Love駆動開発</text><ellipse cx="54" cy="128" rx="50" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="54" y="133" text-anchor="middle" font-size="13" fill="var(--ink)">信頼</text><ellipse cx="168" cy="128" rx="50" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="168" y="133" text-anchor="middle" font-size="13" fill="var(--ink)">心理的安全性</text><ellipse cx="282" cy="128" rx="50" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="282" y="133" text-anchor="middle" font-size="13" fill="var(--ink)">感情処理</text><ellipse cx="396" cy="128" rx="50" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="396" y="133" text-anchor="middle" font-size="13" fill="var(--ink)">止観</text><text x="92" y="192" text-anchor="middle" font-size="12" fill="var(--ink)">チームと二人のあいだ</text><text x="225" y="212" text-anchor="middle" font-size="12" fill="var(--ink)">思ったことを言えるか</text><text x="350" y="192" text-anchor="middle" font-size="12" fill="var(--ink)">整えて気づく行動</text></svg></figure>
 
 ページの形も変わりました。Love駆動開発は、はじめは一枚の長い読み物でした。いまは、ほとんどの章の本文が別のページに分かれ、元のページには、章の題と短い案内、行き先へのリンクが残っています。長い読み物が、入口になりました。HOME の「言葉から探す」にも、線でつないだ図を置きました。言葉を選ぶと、つながる言葉とページへ進めます。
+
+いまは、UML を<strong>テスト</strong>のように使っています。線が切れている所や、つながるはずのない線を見つけて、中身か決まりを直します。
 
 線の引き方にも、決まりができ始めました。それまでは、どれとどれをつなぐかを、そのつど本文を読んで決めていました。いま試している<strong>接続のルール</strong>では、入口の章をもとにします。
 
