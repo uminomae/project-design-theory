@@ -1,4 +1,4 @@
-<!-- ja-source-sha: ef8e7de2722782e1 -->
+<!-- ja-source-sha: 8c2c1e46dccbd676 -->
 # Five Stages of Creation — English copy of the current definition
 
 This file is the English translation of the part of `five-stages.md` that appears on the "Current Definition" page. The Japanese file is the source. `python3 cs/scripts/build-five-stages.py` builds `cs/reader/five-stages-en.html` from the text below the line. When the Japanese source changes, the build stops and prints a new hash: translate the changed part again and put that hash on the first line.
@@ -69,7 +69,7 @@ A bundle has two sides, and both hold. One is the side that remains as a product
 
 - It is easy to read the five stages as one road walked in a fixed order. It is also easy to read them, the other way round, as all running in parallel. The five stages look like steps taken one after another, and they also look as if they happen at the same time; neither can be said for certain.
 - It is easy to read the borders between stages as sharp lines. Just as Edge and Vortex happen almost at the same time, the stages overlap.
-- It is easy to read Edge as any kind of relating. Edge is the border where unlike things meet and collide, and where new relations and laws arise.
+- It is easy to read Edge as any kind of relating. Edge is the border where different things meet and collide, and where new relations and rules arise.
 - It is easy to read the "integration" of the Vortex as things mixing until the difference disappears. Integration here means that the two that collided become inseparable while staying distinguishable.
 - It is easy to read the Bundle as the goal to reach. A bundle becomes a new stability and then the next field.
 - It is easy to read the step from Bundle to Field either as a closed loop back to the same field, or as a spiral that always moves forward. A bundle becomes a new stability and then the next field, so the five stages form a loop. The view that it never returns to the same place (a spiral) is among the Layer 2 candidates.
@@ -120,7 +120,7 @@ Features reported in the survey of 30 fields, to be discussed alongside Layer 1.
 
 ### All five stages
 
-- Each stage has its own forms of not reaching the next (confidence of hypothesis 4, "failure modes built in": high, 13 + 11 fields)
+- Each stage has its own forms of not arriving (confidence of hypothesis 4, "failure modes built in": high, 13 + 11 fields)
 
 ## Version record
 
@@ -131,3 +131,5 @@ Features reported in the survey of 30 fields, to be discussed alongside Layer 1.
 | 2026-11-30 | Seven more easy misreadings brought in from the earlier guide's "common misreadings", making ten. |
 | 2026-12-23 | A note added to Edge: "collide" also covers two opposites facing each other. The one-sentence definition is unchanged. |
 | 2026-12-24 | "What is called creation" added to Layer 1. A note added to Edge: "collide" is itself a metaphor. The one-sentence definitions are unchanged. |
+| 2026-12-26 | The sentence saying that the five stages "run at the same time and enter into one another" replaced: they look like steps taken one after another, and they also look as if they happen at the same time. The one-sentence definitions are unchanged. |
+| 2026-12-28 | The date of the aggregate that Layer 2 draws on corrected from April to March 2026. |

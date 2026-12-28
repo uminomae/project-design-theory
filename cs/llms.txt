@@ -11,7 +11,7 @@ The survey reads theories from 30 fields in the original and sets them side by s
 - **Primary Language**: Japanese (日本語), with English summaries
 - **Site URL**: https://uminomae.github.io/project-design-theory/cs/
 - **Sitemap**: https://uminomae.github.io/project-design-theory/cs/sitemap.xml (every public page, including those not shown in search engines)
-- **Topics**: Creativity, Five-Stage Model, Structural Patterns, Cross-Domain Analysis, Negative Capability
+- **Topics**: Creativity, Five-Stage Model, Structural Patterns, Cross-Domain Analysis
 
 ## Core Concepts
 
@@ -29,7 +29,7 @@ The five stages look like steps taken one after another, and they also look as i
 
 ### Cross-Domain Structural Similarity
 
-The project investigates whether the structure of creation — not just the content — follows common patterns across radically different fields, from neuroscience to musicology, from mathematics to performing arts.
+The survey looks for theories that describe a structure similar to the five stages, in fields from neuroscience to musicology and from mathematics to performing arts, and sets them side by side. It looks at structural similarity; it does not claim that the same law holds across fields. How many theories in each field are not similar has not been surveyed, so the number of theories listed is not a share of the field.
 
 ## 30 Research Domains
 
@@ -42,31 +42,31 @@ Each domain's record opens in a window at `/project-design-theory/cs/?domain=D{n
 | D03 | 化学 | chemistry |
 | D04 | 進化生物学 | evolutionary-biology |
 | D05 | 地球科学 | earth-science |
-| D06 | 天文学 | astronomy |
-| D07 | 工学情報 | engineering |
+| D06 | 天文学・宇宙物理学 | astronomy |
+| D07 | 工学・情報科学 | engineering |
 | D08 | 神経科学 | neuroscience |
 | D09 | 生命科学 | life-sciences |
-| D10 | 臨床免疫 | clinical-medicine |
+| D10 | 臨床医学・免疫 | clinical-medicine |
 | D11 | 薬学 | pharmacy |
-| D12 | 農学生態 | agriculture-ecology |
+| D12 | 農学・生態学 | agriculture |
 | D13 | 哲学 | philosophy |
 | D14 | 心理学 | psychology |
 | D15 | 美学 | aesthetics |
 | D16 | 歴史学 | history |
 | D17 | 言語学 | linguistics |
 | D18 | 社会学 | sociology |
-| D19 | 文芸学 | literary-studies |
+| D19 | 文学・文芸学 | literary-studies |
 | D20 | 法学・政治学 | law-politics |
 | D21 | 経済学 | economics |
 | D22 | 経営学 | business-management |
-| D23 | 発達心理 | developmental-psychology |
-| D24 | 宗教学 | religious-studies |
-| D25 | 人類学 | anthropology |
+| D23 | 発達心理学 | developmental-psychology |
+| D24 | 宗教学・神秘主義 | religion |
+| D25 | 人類学・民族学 | anthropology |
 | D26 | 音楽学 | musicology |
-| D27 | 建築 | architecture-design |
+| D27 | 建築・デザイン学 | architecture |
 | D28 | 舞台芸術 | performing-arts |
-| D29 | 複雑系 | complexity-science |
-| D30 | 伝統知 | traditional-knowledge |
+| D29 | 複雑系科学 | complexity-science |
+| D30 | 伝統知・技芸 | traditional-knowledge |
 
 ## Site Structure
 
@@ -123,7 +123,7 @@ Each domain's record opens in a window at `/project-design-theory/cs/?domain=D{n
 
 ## Research Methodology
 
-Each of the 30 domains is reviewed one at a time. For about ten theories per domain, the original text by the proposer (or by an author of the same theory) is located and read, and the claims made about the theory are checked against that text. Each record lists what was read, where it was read, and the verification status of each source. Theories whose original text could not be read are kept apart from the main table and are not counted. The records are written by Claude (AI) and may contain errors.
+Each of the 30 domains is reviewed one at a time. For about ten theories per domain, the original text by the proposer (or by an author of the same theory) is located and read, and the claims made about the theory are checked against that text. Each record lists what was read, where it was read, and the verification status of each source. Since 2026-12-03, theories whose original text could not be read have been removed from the records, so the number of theories listed differs from domain to domain. The records are written by Claude (AI) and may contain errors.
 
 ## Related Projects
 

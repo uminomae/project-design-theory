@@ -82,7 +82,7 @@ CHROME = {
             '    正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/cs/knowledge/schema/five-stages.md">GitHub の原稿</a>'
         ),
         "L1-INTRO": "この層は、pjdhiro の体感から書いた暫定の定義です。段ごとに、太字の一文が定義で、その下が補いです。",
-        "L2-NOTE": "ここに並べた候補は、各分野の論を原典で照らし直す前の報告を、分野を横断して集計したもの（2026 年 4 月）から拾いました。括弧の中の分野の数と信頼度は、その集計の数をそのまま写したもので、まだ確かめていません。原典で照らし直した分野の記録で数え直してから、一つずつ論じます。「仮説」は、その集計から立てた五つの仮説のことで、数字はその番号です。",
+        "L2-NOTE": "ここに並べた候補は、各分野の論を原典で照らし直す前の報告を、分野を横断して集計したもの（2026 年 3 月）から拾いました。括弧の中の分野の数と信頼度は、その集計の数をそのまま写したもので、まだ確かめていません。原典で照らし直した分野の記録で数え直してから、一つずつ論じます。「仮説」は、その集計から立てた五つの仮説のことで、数字はその番号です。",
         "footer": '定義は、30 の分野の調べで見つかる特徴を論じ、組み込んで補強していきます。<br><a href="../index.html">創造とは</a> ・ <a href="../sources.html">原典の台帳</a>',
     },
     "en": {
@@ -112,7 +112,7 @@ CHROME = {
             '    Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/cs/knowledge/schema/five-stages.en.md">the English manuscript on GitHub</a>'
         ),
         "L1-INTRO": "This layer is the provisional definition written from pjdhiro's felt sense. For each stage, the sentence in bold is the definition, and the text below it adds to it.",
-        "L2-NOTE": "The candidates listed here were taken from an aggregate (April 2026) of reports across fields, made before the theories in each field were re-checked against their original sources. The numbers of fields and the confidence levels in parentheses are copied from that aggregate as they are, and have not yet been checked. They will be recounted from the re-checked records of each field, and then discussed one by one. \"Hypothesis\" refers to the five hypotheses drawn from that aggregate; the number is its index.",
+        "L2-NOTE": "The candidates listed here were taken from an aggregate (March 2026) of reports across fields, made before the theories in each field were re-checked against their original sources. The numbers of fields and the confidence levels in parentheses are copied from that aggregate as they are, and have not yet been checked. They will be recounted from the re-checked records of each field, and then discussed one by one. \"Hypothesis\" refers to the five hypotheses drawn from that aggregate; the number is its index.",
         "footer": 'The definition is strengthened by discussing and building in the features found in the survey of 30 fields.<br><a href="../index.html?lang=en">What Is Creation</a> · <a href="../sources.html">Source ledger</a>',
     },
 }
