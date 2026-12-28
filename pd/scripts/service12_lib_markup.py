@@ -3,7 +3,7 @@
 - 正本：knowledge/research/pjdhiro-service12-lib/pjdhiro-service12-lib.json（ここだけを直す）
 - 印 <!--S12:id--> と <!--S12:id|見せる字--> は、どの読み物の原稿にも書ける。解説のページ（service12-lib.html）の
   その一件を、小窓（reader-peek.js の data-peek-remote）で開くリンクになる。JSON に無い id なら、組み立てを止める。
-- 解説のページだけの印：<!--S12-INDEX--> は早見の表、<!--S12-ITEM:id--> は一件の中身（<div id="s12-<id>">）。
+- 解説のページだけの印：<!--S12-INDEX--> は早見の表、<!--S12-ITEM:id--> は一件の中身（小窓に写る <div id="s12-<id>"> と、写らない「もとにした見方」の畳み）。
   JSON の全件が、ページに一度ずつ、見出しの名と同じ名で並んでいるかを見る。違えば止める。
 - 「使っている条」は、条のページの原稿（READER-service-design-12-<番号>.md）の印から数える。手で書かない。
 """
@@ -65,10 +65,12 @@ def index(data):
 
 
 def item(i):
+    """小窓に写るのは <div id> の中だけ。することと手に残るものに絞り、もとにした見方と図は外の畳みに置く"""
+    tag = "ol" if i.get("ordered", True) else "ul"
     do = "".join(f"<li>{_rich(x)}</li>" for x in i["do"])
-    return (f'<div id="s12-{i["id"]}" data-peek-title="{_e(i["name"])}"><p><strong>呼ぶとき</strong><br>{_rich(i["when"])}</p>'
-            f"<p><strong>すること</strong><br></p><ul>{do}</ul><p><strong>手に残るもの</strong><br>{_rich(i['keep'])}</p>"
-            f'<p><strong>もとにした見方</strong><br>{_rich(i["basis"])}</p>{howto_lib_markup.look(i)}</div>')
+    return (f'<div id="s12-{i["id"]}" data-peek-title="{_e(i["name"])}"><{tag}>{do}</{tag}>'
+            f"<p><strong>手に残るもの</strong><br>{_rich(i['keep'])}</p></div>"
+            f'<details class="ps-sub"><summary>もとにした見方</summary><p>{_rich(i["basis"])}</p>{howto_lib_markup.look(i)}</details>')
 
 
 def expand(md):
