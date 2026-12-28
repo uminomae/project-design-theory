@@ -318,6 +318,17 @@ Love駆動開発は、プロジェクトを動かしているものを「Love �
 
 </div>
 
+## やり方
+
+<!--CP:howto-->
+<!--OPEN-->
+
+やり方だけを短く置きます。わけは、このページのほかの章にあります。文は、このページの中身から Claude が切り出した案です。
+
+<!--UML:op 推測を、仮説として置く-->
+
+<!--HOWTO-ITEM:hypothesis-thinking.place-->
+
 ## 保持論点
 
 <!--CP:open-questions-->

@@ -1,5 +1,6 @@
 {"_about":"生成物。手で直さない。python3 -I pd/scripts/uml_relations.py が、正本 md の UML の関連の印から作る。読むのは src/ui/uml-overview.js",
 "nodes":[
+{"name":"12箇条の小さなやり方","type":"やり方・手順","path":"reader/service12-lib.html"},
 {"name":"AI の時代に差になるスキル","type":"このサイトの言葉","path":"reader/capacity-after-ai.html"},
 {"name":"AI 壁打ちでの自己分析","type":"やり方・手順","path":"ai-collab/ai-kabeuchi-self.html"},
 {"name":"AI 壁打ちでの調べもの","type":"やり方・手順","path":"ai-collab/ai-kabeuchi.html"},
@@ -57,6 +58,7 @@
 {"name":"信号","type":"一般的な概念","path":"reader/signal.html"},
 {"name":"信頼","type":"一般的な概念","path":"reader/trust.html"},
 {"name":"信頼や愛の感じの発生源","type":"一般的な概念","path":"reader/ldd-unconscious.html"},
+{"name":"個人の能力と思われている周囲の力","type":"このサイトの言葉","path":"reader/surrounding-power.html"},
 {"name":"共感","type":"一般的な概念","path":"reader/empathy.html"},
 {"name":"内発的動機","type":"一般的な概念","path":"reader/intrinsic-motivation.html"},
 {"name":"創造","type":"一般的な概念","path":"reader/creation-definition.html"},
@@ -127,6 +129,7 @@
 {"name":"細かく見ていくこと","type":"このサイトの言葉","path":"reader/looking-closer.html"},
 {"name":"美","type":"一般的な概念","path":"reader/beauty.html"},
 {"name":"群盲象を評す","type":"一般的な概念","path":"reader/blind-men-elephant.html"},
+{"name":"聞く側の心の保ち方","type":"やり方・手順","path":"reader/listening-mind.html"},
 {"name":"脆弱性","type":"一般的な概念","path":"reader/vulnerability.html"},
 {"name":"脆弱性から全体を知る手法","type":"このサイトの言葉","path":"reader/via-vulnerability.html"},
 {"name":"自他と認知の円","type":"このサイトの言葉","path":"reader/self-stage-circle.html"},

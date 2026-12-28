@@ -11,6 +11,7 @@
 - 動き（試し 7・2026-12-23。印のあるページだけに効く）：章「## 手順」に <!--UML:flow 一巡の言い方-->、番号の節ごとに
   <!--UML:out 次へ渡すもの--> か <!--UML:out 次へ渡すもの | 脇に置くもの | その扱い--> を置く。クラスの箱の中に、
   操作を順に行う流れ（Activity）を描く。流れは操作の中身なので、別の図にしない。語は本文にあるものを使う。
+  手順が四つ以上なら、二つごとに次の段へ折り返す（脇に置くものか、途中へ戻る線があるページは、今までどおり横一列・2026-12-28）。
   始めでなく途中の手順へも戻るページは、flow に二つの欄を足す：<!--UML:flow 1 へ戻る条件 | 途中へ戻る条件 | 戻る手順の番号-->（2026-12-24）。
 - 章（## の見出し）のうち、目印の表を持つものが一つの操作。名は見出しの「 — 」の前。表の行（問い）が操作の中身。
   目印は、表を包む div の class「uml-ops」（例：<div class="tablefit ks-stack uml-ops">）。目印の無い表
@@ -311,6 +312,22 @@ def _two_lines(t, fs, room):
     return [t[:cut].rstrip(), t[cut:].strip()]
 
 
+def box_words(o, t, x, w, cy, fs, **k):
+    """箱の幅 w に収まるように、字を小さくするか折って、o に足す"""
+    room = w - 16
+    while fs > 15 and _em(t) * fs > room and _em(t) * 15 <= room:
+        fs -= 1  # 少し小さくすれば一行に収まるなら、折らない
+    ls = [t] if _em(t) * fs <= room else _two_lines(t, fs, room)
+    while fs > 11 and max(_em(s) for s in ls) * fs > room:
+        fs -= 1
+        ls = [t] if _em(t) * fs <= room else _two_lines(t, fs, room)
+    while _em(ls[-1]) * fs > w:  # いちばん小さくしても、二行では箱からはみ出す長い名は、行を足して折る
+        ls[-1:] = _two_lines(ls[-1], fs, room)
+    at = "".join(f' {a.replace("_", "-")}="{v}"' for a, v in k.items())
+    for j, s in enumerate(ls):
+        o.append(f'<text x="{x + w / 2:.1f}" y="{cy + fs * 0.36 + (j - (len(ls) - 1) / 2) * fs * 1.3:.1f}" font-size="{fs}" text-anchor="middle"{at}>{html.escape(s)}</text>')
+
+
 def draw_flow(m, L):
     """クラスの箱の中に、操作を順に行う流れ（Activity）を描く（試し 7）。角の丸い箱が操作、角のある箱が渡すもの・脇に置くもの。
     矢はどれも実線（UML 2.5.1 §15.2.4）。一巡は、終わりの前の分岐から、始めの前の合流へ戻す（ひし形・§15.3.4）。
@@ -330,19 +347,7 @@ def draw_flow(m, L):
                 [f'<rect class="uml-link__hit" x="26" y="19" width="{W - 52}" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>', title, page_mark(W - 44, 22)]) if L["class"] else [title]),
          f'<line x1="20" y1="68" x2="{W - 20}" y2="68" stroke="#334155" stroke-width="2"/>']
 
-    def words(t, x, w, cy, fs, **k):
-        room = w - 16
-        while fs > 15 and _em(t) * fs > room and _em(t) * 15 <= room:
-            fs -= 1  # 少し小さくすれば一行に収まるなら、折らない
-        ls = [t] if _em(t) * fs <= room else _two_lines(t, fs, room)
-        while fs > 11 and max(_em(s) for s in ls) * fs > room:
-            fs -= 1
-            ls = [t] if _em(t) * fs <= room else _two_lines(t, fs, room)
-        while _em(ls[-1]) * fs > w:  # いちばん小さくしても、二行では箱からはみ出す長い名は、行を足して折る
-            ls[-1:] = _two_lines(ls[-1], fs, room)
-        at = "".join(f' {a.replace("_", "-")}="{v}"' for a, v in k.items())
-        for j, s in enumerate(ls):
-            o.append(f'<text x="{x + w / 2:.1f}" y="{cy + fs * 0.36 + (j - (len(ls) - 1) / 2) * fs * 1.3:.1f}" font-size="{fs}" text-anchor="middle"{at}>{e(s)}</text>')
+    words = lambda *a, **k: box_words(o, *a, **k)
 
     def arrow(x1, x2):
         o.append(f'<path d="M{x1:.1f},{y} H{x2 - 2:.1f} M{x2 - 11:.1f},{y - 6} L{x2 - 2:.1f},{y} L{x2 - 11:.1f},{y + 6}" fill="none" stroke="#334155" stroke-width="2"/>')
@@ -403,6 +408,69 @@ def draw_flow(m, L):
     # 空の行を入れない。ページの中に置いた図が、空の行の所で切れて文字だけになる（試し 12）
     return "\n".join(x for x in o if x) + "\n"
 
+ROW = 2  # 折り返す図の、一段に並べる手順の数
+
+
+def draw_flow_rows(m, L):
+    """動きを、手順二つごとに次の段へ折り返して描く（2026-12-28）。横に並べるほど、同じ幅に収めた字が小さくなるため。
+    部品と意味は draw_flow と同じ（アクティビティ図の並べる向きは、UML では決まっていない）。一巡の線は、箱の下と左を回して始めの合流へ戻す"""
+    e, navy, teal, red, ink = html.escape, "#2e3a6e", "#0f766e", "#c2410c", "#334155"
+    W, y0, pitch, ah, oh, gap, left = 900, 200, 182, 118, 64, 22, 84
+    ops, last = m["ops"], (len(m["ops"]) - 1) // ROW
+    aw = (W - 40 - 130 - left - 17 - 2 * ROW * gap) / (ROW * 1.55)
+    ow, ylast = aw * 0.55, y0 + last * pitch
+    low = ylast + 104
+    H, up = low + 42, 130 if m["who"] else 0
+    title = f'<text x="{W / 2}" y="50" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">{e(m["class"])}</text>'
+    o = [f'<rect x="20" y="16" width="{W - 40}" height="{H - 32}" fill="#ffffff" stroke="{ink}" stroke-width="2"/>',
+         *(wrap(L["class"], f"「{m['class']}」のページへ",
+                [f'<rect class="uml-link__hit" x="26" y="19" width="{W - 52}" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>', title, page_mark(W - 44, 22)]) if L["class"] else [title]),
+         f'<line x1="20" y1="68" x2="{W - 20}" y2="68" stroke="{ink}" stroke-width="2"/>']
+    dia = lambda c, y: f'<path d="M{c - 17:.1f},{y} L{c:.1f},{y - 17} L{c + 17:.1f},{y} L{c:.1f},{y + 17} Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>'
+
+    def arrow(path, x, y, color=ink):
+        """path の線を引き、(x, y) に右向きの矢じりを付ける"""
+        o.append(f'<path d="{path} H{x - 2:.1f} M{x - 11:.1f},{y - 6} L{x - 2:.1f},{y} L{x - 11:.1f},{y + 6}" fill="none" stroke="{color}" stroke-width="2"/>')
+    o.append(f'<circle cx="{left}" cy="{y0 - 78}" r="13" fill="#0f172a"/>'
+             f'<path d="M{left},{y0 - 65} V{y0 - 19} M{left - 6},{y0 - 28} L{left},{y0 - 19} L{left + 6},{y0 - 28}" fill="none" stroke="{ink}" stroke-width="2"/>' + dia(left, y0))
+    x = left + 17
+    for i, (name, k, _) in enumerate(ops):
+        y = y0 + i // ROW * pitch
+        start = f"M{x:.1f},{y}"
+        if i and i % ROW == 0:  # 前の段の右端から、段のあいだを通って、次の段の左端へ
+            start, x = f"M{x:.1f},{y - pitch} H{x + gap:.1f} V{y - pitch / 2} H{left} V{y}", left + 17
+        arrow(start, x + gap, y)
+        x += gap
+        at = len(o)
+        o.append(f'<rect x="{x:.1f}" y="{y - ah / 2}" width="{aw:.1f}" height="{ah}" rx="22" fill="#f8fafc" stroke="{navy}" stroke-width="2.2"/>')
+        fs = 17  # 手順の名は、字を小さくせずに行を足す。三行に収まらない長い名だけ、小さくする
+        while len(ls := fold(name + "()", fs, aw - 12)) > 3 and fs > 12:
+            fs -= 1
+        o += [f'<text x="{x + aw / 2:.1f}" y="{y - (13 if k else 0) + fs * 0.36 + (j - (len(ls) - 1) / 2) * fs * 1.3:.1f}" font-size="{fs}" text-anchor="middle" fill="#0f172a" font-weight="bold">{e(s)}</text>'
+              for j, s in enumerate(ls)]
+        end = len(o)
+        if k:
+            box_words(o, f"問い {k}", x, aw, y + 42, 16, fill="#64748b")
+        o[at:] = wrap(L["ops"].get(name), f"「{name}」の章へ", o[at:], name=range(1, end - at))
+        x += aw
+        arrow(f"M{x:.1f},{y}", x + gap, y)
+        x += gap
+        o.append(f'<rect x="{x:.1f}" y="{y - oh / 2}" width="{ow:.1f}" height="{oh}" fill="#f0fdfa" stroke="{teal}" stroke-width="1.8"/>')
+        box_words(o, m["out"][name][0], x, ow, y, 18, fill="#0f172a")
+        x += ow
+    y = ylast
+    arrow(f"M{x:.1f},{y}", x + gap, y)
+    fork = x + gap + 17  # 分岐：一巡するか、終わるか
+    o.append(dia(fork, y) + f'<text x="{fork + 15:.1f}" y="{y - 14}" font-size="16" fill="{ink}">[else]</text>')
+    arrow(f"M{fork + 17:.1f},{y}", fork + 56, y)
+    o.append(f'<circle cx="{fork + 71:.1f}" cy="{y}" r="15" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="{fork + 71:.1f}" cy="{y}" r="9" fill="#0f172a"/>')
+    arrow(f"M{fork:.1f},{y + 17} V{low} H44 V{y0}", left - 17, y0, red)
+    o.append(f'<text x="{(fork + 44) / 2:.1f}" y="{low - 12}" font-size="18" text-anchor="middle" fill="{red}">[{e(m["flow"])}]</text>')
+    if up:
+        o = [f'<g transform="translate(0 {up})">'] + o + ["</g>"] + people(m, 20, W - 40, 16 + up)
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H + up}" font-family="{FONT}" role="img">', '<rect width="100%" height="100%" fill="#ffffff"/>'] + o + ["</svg>"]
+    return "\n".join(x for x in o if x) + "\n"
+
 
 def paint(pages, ink):
     """行き先のページに色を当てる。左右の両方にあるページは同じ色のまま、ほかは続きの色を、上下の箱と重ならないように取る"""
@@ -446,7 +514,8 @@ def draw(m, L=None):
     操作からは関連を引けない（UML 2.5.1 §11.5.4）ので、依存（破線の矢・§7.7.4）で書く。向ける相手は、操作の引数（§9.6.4）にする（2026-12-23）"""
     L = L or {"ops": {}, "pages": {}, "class": None}
     if m["flow"]:
-        return draw_flow(m, L)
+        rows = len(m["ops"]) > ROW + 1 and not m["back"] and not any(a for _, a, _ in m["out"].values())
+        return draw_flow_rows(m, L) if rows else draw_flow(m, L)
     e = html.escape
     def order(kind):
         pages = {p for _, _, ln in m["ops"] for p in ln[kind]}

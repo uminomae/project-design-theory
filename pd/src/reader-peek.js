@@ -18,6 +18,9 @@
  *    （図・畳み・見出しの手前まで）を小窓で見せる。題は、その段の章の題。小窓の下の「この章へ移る」で跳べる
  *    （2026-11-21・付箋 i202611210239561it「ページ内リンクでスクロールされないようにmodalにしてます。
  *    他のmodalもこのようにすべきではないか？」。本文中のページ内リンクを、どれも、まず小窓で開く形にそろえた）。
+ *    印に data-peek="section" を付けると、数段でなく、その節の全部（次の同じ段の見出しの手前まで。小見出し・表・箇条を含む）を、
+ *    節の題で見せる（2026-12-28。やり方を見ている間は、移動もスクロールもさせずに読めるようにする）。
+ * 1e. 小窓の中のリンクで次の小窓を開いたときは、題の左の「←」で、一つ前の小窓へ戻れる（2026-12-28）。
  * 1d. 小窓へのリンク：小窓の題の横の「リンク」ボタンで、その小窓を開いた形のページの URL（?peek=跳び先）を写す。
  *    その URL を開くと、ページを読み込んだあとに同じ小窓を開く（2026-12-05・構想とはの「心の状態で誤解される言葉の案内」の小窓）。
  * 2. 戻るボタン：それ以外のページ内リンク（目次を除く）で跳んだら、左下に「元の所へ戻る」を出す。
@@ -33,9 +36,11 @@
      ページ内リンクの跳び方（章の頭の小窓・戻るボタン・棚）はそのページのままにし、data-peek-remote のリンクだけを小窓で開く */
   var REMOTE_ONLY = !!(document.currentScript && document.currentScript.getAttribute('data-peek-mode') === 'remote');
   var T = EN
-    ? { close: 'Close', back: 'Back to where you were', dismiss: 'Hide', go: 'Go to this section',
+    ? { close: 'Close', prev: 'Back to the previous window', back: 'Back to where you were', dismiss: 'Hide', go: 'Go to this section',
+        src: 'Source: ', look: 'Figure: ', from: 'From: ',
         link: 'Copy link', linkLabel: 'Copy a link that opens this window', copied: 'Copied' }
-    : { close: '閉じる', back: '元の所へ戻る', dismiss: '隠す', go: 'この章へ移る',
+    : { close: '閉じる', prev: '一つ前の小窓へ戻る', back: '元の所へ戻る', dismiss: '隠す', go: 'この章へ移る',
+        src: '参照元：', look: '図表：', from: '図表のもと：',
         link: 'リンクをコピー', linkLabel: 'この小窓を開くリンクをコピーする', copied: 'コピーしました' };
   /* スマートフォンの共有の画面で「リンクをコピー」に使われる鎖の印と、写した後のチェックの印。印だけでは分かりにくいので文字を添える（2026-12-06） */
   var ICON_LINK = '<svg class="peek__link-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg>';
@@ -55,16 +60,48 @@
   dlg.className = 'peek';
   dlg.setAttribute('aria-labelledby', 'peek-title');
   dlg.innerHTML =
-    '<div class="peek__head"><p class="peek__title" id="peek-title"></p>' +
+    '<div class="peek__head"><button type="button" class="peek__prev" hidden aria-label="' + T.prev + '" title="' + T.prev + '">←</button>' +
+    '<p class="peek__title" id="peek-title"></p>' +
     '<button type="button" class="peek__link" hidden aria-label="' + T.linkLabel + '" title="' + T.linkLabel + '">' + linkFace(false) + '</button>' +
     '<button type="button" class="peek__close" aria-label="' + T.close + '">×</button></div>' +
     '<div class="peek__body"></div>' +
-    '<div class="peek__foot" hidden><button type="button" class="peek__go">' + T.go + ' →</button></div>';
+    '<div class="peek__foot" hidden><button type="button" class="peek__go">' + T.go + ' →</button><p class="peek__src" hidden>' + T.src + '<a></a></p></div>';
   host.appendChild(dlg);
   var titleEl = dlg.querySelector('.peek__title');
   var bodyEl = dlg.querySelector('.peek__body');
   var footEl = dlg.querySelector('.peek__foot');
   var opener = null, leadTarget = null;
+  /* 小窓の下の帯：ページの中の段なら「この章へ移る」、ほかのページのものなら参照元（2026-12-28）。
+     参照元を押すと、そのページの概要を小窓で重ねて開く。ページへ移るボタンは、その概要の小窓にある（src/ui/page-summary.js） */
+  var goBtn = dlg.querySelector('.peek__go'), srcEl = dlg.querySelector('.peek__src'), srcLink = srcEl.querySelector('a');
+  function setSource(href, name) {
+    srcLink.textContent = href ? name : '';
+    if (href) srcLink.setAttribute('href', href); else srcLink.removeAttribute('href');
+    if (href) markPages(srcEl);
+    srcEl.hidden = !href;
+    goBtn.hidden = !!href;
+    footEl.hidden = !href && !leadTarget;
+  }
+
+  /* 小窓の中の、ほかのページへのリンクは、ページを移らずに、そのページの概要を小窓で開く（2026-12-28） */
+  function siteHtml(a) {
+    var u;
+    try { u = new URL(a.getAttribute('href'), location.href); } catch (e) { return false; }
+    return u.origin === location.origin && /\.html$/.test(u.pathname) && u.pathname !== location.pathname;
+  }
+  function markPages(root) {
+    Array.prototype.forEach.call(root.querySelectorAll('a[href]:not([data-peek-remote])'), function (a) {
+      if (a.closest('svg') || a.target === '_blank' || !siteHtml(a)) return;
+      a.setAttribute('data-peek-page', '');
+      a.classList.add('peek-link');
+      a.setAttribute('aria-haspopup', 'dialog');
+    });
+  }
+  function openPage(a) {
+    import('./ui/page-summary.js').then(function (m) {
+      return m.openPageSummary({ href: a.href, opener: a, title: a.textContent.trim() });
+    }).catch(function () { location.href = a.href; });
+  }
 
   /* 1d. 小窓へのリンク：今開いている小窓の跳び先（'#id' か 'ページ.html#id'）を覚え、URL にして写す */
   var linkBtn = dlg.querySelector('.peek__link');
@@ -90,6 +127,34 @@
     }
   });
 
+  /* 1e. 小窓の中から次の小窓を開くとき、今の中身を覚えておき、「←」で戻す。図を移して見せている小窓は覚えない（図は元の場所へ返すため） */
+  var prevBtn = dlg.querySelector('.peek__prev');
+  var trail = [];
+  function keepPrev() {
+    if (!dlg.open) trail = [];
+    else if (moved) trail = [];
+    else {
+      var s = { title: titleEl.textContent, key: peekKey, lead: leadTarget, src: srcLink.getAttribute('href'), name: srcLink.textContent, top: bodyEl.scrollTop, frag: document.createDocumentFragment() };
+      while (bodyEl.firstChild) s.frag.appendChild(bodyEl.firstChild);
+      trail.push(s);
+    }
+    prevBtn.hidden = !trail.length;
+  }
+  prevBtn.addEventListener('click', function () {
+    var s = trail.pop();
+    if (!s) return;
+    restoreMoved();
+    setKey(s.key);
+    titleEl.textContent = s.title;
+    leadTarget = s.lead;
+    setSource(s.src, s.name);
+    bodyEl.innerHTML = '';
+    bodyEl.appendChild(s.frag);
+    bodyEl.scrollTop = s.top;
+    prevBtn.hidden = !trail.length;
+    dlg.querySelector(trail.length ? '.peek__prev' : '.peek__close').focus();
+  });
+
   /* 段落の頭の印（中身の無い <a id>）か */
   function isLeadMark(el) {
     return el && el.tagName === 'A' && !el.hasAttribute('href') && !el.textContent.trim() &&
@@ -97,6 +162,7 @@
   }
   /* 印の段落から、図・畳み・見出しの手前まで（多くて四段）。題は、その段の章の題 */
   function collectLead(el) {
+    if (el.getAttribute('data-peek') === 'section') return collectSection(el);
     var sec = el.closest('details.sec');
     var sum = sec && sec.querySelector(':scope > summary');
     var nodes = [], n = el.parentElement;
@@ -113,6 +179,15 @@
         function (x) { return x.textContent.trim(); }).join(' ');
     }
     return { title: title, nodes: nodes };
+  }
+
+  /* 印のある節の全部：印の前の見出しを題にし、同じ段か上の段の見出しの手前まで */
+  function collectSection(el) {
+    var n = el.parentElement, h = n, nodes = [];
+    while (h && !/^H[2-6]$/.test(h.tagName)) h = h.previousElementSibling;
+    var lv = h ? +h.tagName.charAt(1) : 2;
+    while (n && !(/^H[1-6]$/.test(n.tagName) && +n.tagName.charAt(1) <= lv)) { nodes.push(n); n = n.nextElementSibling; }
+    return { title: h ? h.textContent.trim() : '', nodes: nodes };
   }
 
   function isSubhead(n) {
@@ -148,11 +223,12 @@
   }
 
   function openPeek(el, a) {
+    keepPrev();
     restoreMoved();
     setKey(el.id ? '#' + el.id : null);
     bodyEl.innerHTML = '';
     leadTarget = isLeadMark(el) ? el : null;
-    footEl.hidden = !leadTarget;
+    setSource(null);
     if (el.tagName === 'FIGURE') {
       var t = el.getAttribute('data-peek-title') || (el.querySelector('.jp-fig__title') || {}).textContent || '';
       titleEl.textContent = t.trim();
@@ -178,6 +254,7 @@
       Array.prototype.forEach.call(k.querySelectorAll ? k.querySelectorAll('[id]') : [], function (x) { x.removeAttribute('id'); });
       bodyEl.appendChild(k);
     });
+    markPages(bodyEl);
     opener = a;
     if (typeof dlg.showModal === 'function') dlg.showModal(); else dlg.setAttribute('open', '');
     document.documentElement.classList.add('peek-open');
@@ -200,10 +277,10 @@
   /* 小窓で開くか：data-peek の付いた跳び先か、段落の頭の印 */
   function peekable(el) { return !REMOTE_ONLY && el && (el.hasAttribute('data-peek') || isLeadMark(el)); }
 
-  /* 小窓で開くリンクに印（点の下線）を付ける */
+  /* 小窓で開くリンクに印（淡い地と窓の印。DESIGN-RULES §13）を付ける */
   Array.prototype.forEach.call(document.querySelectorAll('a[href^="#"]'), function (a) {
     var el = targetOf(a);
-    if (peekable(el) && !a.closest('#toc')) a.classList.add('peek-link');
+    if (peekable(el) && !a.closest('#toc')) { a.classList.add('peek-link'); a.setAttribute('aria-haspopup', 'dialog'); }
   });
 
   /* 呼び出しの棚：data-peek-dock="<ボタンの字>" が付いた説明は、右下（目次のボタンの上）にボタンを置き、
@@ -268,27 +345,102 @@
      （pjdhiro 2026-12-02：まとめは汎用的なものを一つ、modal で）。題は data-peek-title か、跳び先の
      data-peek-title。読めないとき・跳び先が無いときは、ふつうのリンクとしてそのページへ移る。 */
   var remoteCache = {};
-  function openRemote(a, from) {
-    var url = new URL(a.getAttribute('href'), location.href);
-    var id = decodeURIComponent(url.hash.slice(1));
-    url.hash = '';
-    var key = url.href;
+  function loadDoc(key) {
     if (!remoteCache[key]) {
       remoteCache[key] = fetch(key).then(function (r) {
         if (!r.ok) throw new Error(String(r.status));
         return r.text();
       }).then(function (t) { return new DOMParser().parseFromString(t, 'text/html'); });
     }
-    remoteCache[key].then(function (doc) {
+    return remoteCache[key];
+  }
+
+  /* 写したものから id を外し、写した先のページの中のリンク（#…）を、そのページへのリンクに直す */
+  function relink(k, doc, url) {
+    k.removeAttribute('id');
+    Array.prototype.forEach.call(k.querySelectorAll('[id]'), function (x) { x.removeAttribute('id'); });
+    Array.prototype.forEach.call(k.querySelectorAll('a[href^="#"]'), function (x) {
+      /* 跳び先が小窓で開く説明（data-peek）なら、写しの中からも、ページを移らずに小窓で開く（2026-12-28） */
+      var to = doc.getElementById(decodeURIComponent(x.getAttribute('href').slice(1)));
+      if (to && to.hasAttribute('data-peek')) { x.setAttribute('data-peek-remote', ''); x.classList.add('peek-link'); x.setAttribute('aria-haspopup', 'dialog'); }
+      x.setAttribute('href', url.pathname.split('/').pop() + x.getAttribute('href'));
+    });
+  }
+
+  function pageTitle(doc) {
+    var h = doc.querySelector('h1');
+    if (!h) return doc.title;
+    h = h.cloneNode(true);
+    Array.prototype.forEach.call(h.querySelectorAll('.reader-version'), function (x) { x.remove(); });
+    return h.textContent.trim();
+  }
+
+  /* 図表（2026-12-28）：やり方を助ける図や表が、このサイトのどこかにあれば、小窓の中に写して見せる。
+     行き先は、中身の中のリンク <a data-peek-look href="ページ.html#id"> か、呼ぶリンクの data-peek-look="ページ.html#id"。
+     読めないときは、中身の中のリンクはそのまま残す（押せば小窓で開く） */
+  function fillLooks(root, a) {
+    var jobs = Array.prototype.map.call(root.querySelectorAll('a[data-peek-look]'), function (x) {
+      return { href: x.getAttribute('href'), title: x.getAttribute('data-peek-title') || '', at: x.closest('p') || x };
+    });
+    var own = a && a.getAttribute('data-peek-look');
+    if (own) {
+      var hold = document.createElement('p');
+      root.appendChild(hold);
+      jobs.push({ href: own, title: '', at: hold });
+    }
+    jobs.forEach(function (j) {
+      var u = new URL(j.href, location.href), id = decodeURIComponent(u.hash.slice(1));
+      u.hash = '';
+      loadDoc(u.href).then(function (doc) {
+        var el = doc.getElementById(id);
+        if (!el || !j.at.parentNode) return;
+        var c = document.importNode(el, true), f = document.createElement('div'), h = document.createElement('p'), s = document.createElement('strong');
+        relink(c, doc, u);
+        f.className = 'peek__look';
+        s.textContent = T.look + (j.title || c.getAttribute('data-zoom-title') || '');
+        h.appendChild(s);
+        f.appendChild(h);
+        f.appendChild(c);
+        var from = document.createElement('p'), l = document.createElement('a');
+        from.className = 'peek__look-from';
+        l.href = u.pathname.split('/').pop() + '#' + id;
+        l.textContent = pageTitle(doc);
+        from.appendChild(document.createTextNode(T.from));
+        from.appendChild(l);
+        f.appendChild(from);
+        j.at.parentNode.replaceChild(f, j.at);
+        markPages(f);
+      }).catch(function () { delete remoteCache[u.href]; if (own && j.at.parentNode && !j.at.firstChild) j.at.remove(); });
+    });
+  }
+
+  function openRemote(a, from) {
+    var url = new URL(a.getAttribute('href'), location.href);
+    var id = decodeURIComponent(url.hash.slice(1));
+    url.hash = '';
+    var key = url.href;
+    loadDoc(key).then(function (doc) {
       var el = id && doc.getElementById(id);
       if (!el) { location.href = a.href; return; }
+      keepPrev();
       restoreMoved();
       setKey(a.getAttribute('href'));
       bodyEl.innerHTML = '';
       leadTarget = null;
-      footEl.hidden = true;
+      setSource(null);
       titleEl.textContent = a.getAttribute('data-peek-title') || el.getAttribute('data-peek-title') || '';
-      var k = document.importNode(el, true);
+      var k;
+      if (/^H[2-6]$/.test(el.tagName)) {
+        /* 跳び先が見出しなら、その節だけ（同じ段か上の段の見出しの手前まで）を写し、見出しを題にする（2026-12-28） */
+        var lv = +el.tagName.charAt(1), sib = el.nextElementSibling;
+        k = document.createElement('div');
+        while (sib && !(/^H[1-6]$/.test(sib.tagName) && +sib.tagName.charAt(1) <= lv)) {
+          /* 章の終わりの「あわせて聴きたい」は、節の中身ではないので写さない */
+          if (!sib.classList.contains('reader-listening')) k.appendChild(document.importNode(sib, true));
+          sib = sib.nextElementSibling;
+        }
+        if (!titleEl.textContent) titleEl.textContent = el.textContent.trim();
+      } else k = document.importNode(el, true);
       /* data-peek-mark="<id>"：写した中の、その id の所に印を付け、開いたらそこまで送る。
          周りも読めるよう、指した所を含む一段上を開き、読む人が番号で探せるようにする（2026-12-11・段階の特徴の記述） */
       var markId = a.getAttribute('data-peek-mark');
@@ -300,17 +452,19 @@
       /* 畳み（段階の特徴の段階ごとなど）を小窓で開いたときは、開いて見せる（2026-12-11・まとめのページの根拠の列） */
       if (k.tagName === 'DETAILS') k.open = true;
       /* 本文に出さない説明（hidden の <details>。図の読み方など）は、畳みの枠と題を外して中身だけを見せる。題は小窓の頭にある（2026-12-25） */
-      if (el.hidden && k.tagName === 'DETAILS' && titleEl.textContent) {
+      /* 題を渡されていない畳みは、畳みの題を小窓の題にし、同じく中身だけを見せる（小さなやり方の呼び出し・2026-12-28） */
+      var bare = k.tagName === 'DETAILS' && !titleEl.textContent && k.querySelector(':scope > summary');
+      if (bare) titleEl.textContent = bare.textContent.trim().replace(/^詳しく\s*[—–-]\s*/, '');
+      if (k.tagName === 'DETAILS' && titleEl.textContent && (el.hidden || bare)) {
         var plain = document.createElement('div');
         Array.prototype.slice.call(k.children).forEach(function (c) { if (c.tagName !== 'SUMMARY') plain.appendChild(c); });
         k = plain;
       }
-      Array.prototype.forEach.call(k.querySelectorAll('[id]'), function (x) { x.removeAttribute('id'); });
-      /* 写した先のページの中のリンク（#…）は、そのページへのリンクに直す */
-      Array.prototype.forEach.call(k.querySelectorAll('a[href^="#"]'), function (x) {
-        x.setAttribute('href', url.pathname.split('/').pop() + x.getAttribute('href'));
-      });
+      relink(k, doc, url);
       bodyEl.appendChild(k);
+      fillLooks(bodyEl, a);
+      markPages(bodyEl);
+      if (url.pathname !== location.pathname) setSource(url.pathname.split('/').pop(), pageTitle(doc));
       opener = from;
       if (typeof dlg.showModal === 'function') { if (!dlg.open) dlg.showModal(); } else dlg.setAttribute('open', '');
       document.documentElement.classList.add('peek-open');
@@ -321,6 +475,7 @@
   }
   Array.prototype.forEach.call(document.querySelectorAll('a[data-peek-remote]'), function (a) {
     a.classList.add('peek-link');
+    a.setAttribute('aria-haspopup', 'dialog');
   });
 
   /* 1d. ?peek=跳び先 で開いたら、読み込んだあとに同じ小窓を開く。ほかのサイトのページは読まない */
@@ -395,6 +550,13 @@
   var skipNext = false;
   document.addEventListener('click', function (e) {
     if (skipNext) { skipNext = false; return; }
+    var pa = e.target.closest ? e.target.closest('a[data-peek-page]') : null;
+    if (pa && !(e.metaKey || e.ctrlKey || e.shiftKey)) {
+      e.preventDefault();
+      e.stopPropagation();
+      openPage(pa);
+      return;
+    }
     var ra = e.target.closest ? e.target.closest('a[data-peek-remote]') : null;
     if (ra && !(e.metaKey || e.ctrlKey || e.shiftKey)) {
       e.preventDefault();

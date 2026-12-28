@@ -450,6 +450,9 @@
   "reader/life-drivers.html": [
    "class"
   ],
+  "reader/listening-mind.html": [
+   "operations"
+  ],
   "reader/looking-closer.html": [
    "class"
   ],
@@ -642,6 +645,9 @@
   "reader/service-design-12.html": [
    "interface"
   ],
+  "reader/service12-lib.html": [
+   "operations"
+  ],
   "reader/shadow.html": [
    "class"
   ],
@@ -697,6 +703,9 @@
    "class"
   ],
   "reader/subtraction-kinds.html": [
+   "class"
+  ],
+  "reader/surrounding-power.html": [
    "class"
   ],
   "reader/survival-trust-signals.html": [

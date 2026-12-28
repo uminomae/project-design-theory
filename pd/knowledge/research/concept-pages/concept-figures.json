@@ -3417,8 +3417,8 @@
       ],
       "status": "live",
       "image": "../assets/img/uml-service-design-12-1.svg",
-      "alt": "サービス設計12箇条の箱の中に、第1条の手順が順に並ぶ図。寄って聞き、戻って分ける・読みを一つに決めない・作りたい気持ちを確かめる・線で結び、名付けて、見せる。名前が直るか、新しい一件が出たら、一つめに戻る。行う人は、サービスを作る人。",
-      "caption": "第1条の手順と、つながるページ（手順の節から描いた図）",
+      "alt": "サービス設計12箇条の箱の中に、第1条の手順が順に並ぶ図。知っていることと、推測を分ける・まだ入れていない利用者を足す・推測を、ありうることに広げて、見に行く・課題に名前を付けて、確かめてもらう。知らない人や、違う困りごとが出たら、一つめに戻る。行う人は、サービスを作る人。",
+      "caption": "第1条の手順。5 のあとは、企画の案を考える検討に渡します（手順の節から描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
       "updated": "2026-12-28",
@@ -4289,6 +4289,48 @@
       "zoom_title": "デザインフローの作り方のクラス図"
     },
     {
+      "id": "listening-mind-uml",
+      "page": "listening-mind",
+      "anchor": "READER-listening-mind.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-listening-mind.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-listening-mind.svg",
+      "alt": "話を聞く人が行う三つの操作の図。自分の心を見る・相手とのあいだで・聞いたあとで。それぞれに、小さなやり方を使う場面が並び、考え方を書いたページへ線がつながる。",
+      "caption": "小さなやり方を使う場面と、考え方のページ（表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_practice_marks.py（正本 md の印と表から作る）",
+      "updated": "2026-12-28",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "話を聞くあいだの、小さなやり方の図"
+    },
+    {
+      "id": "service12-lib-uml",
+      "page": "service12-lib",
+      "anchor": "READER-service12-lib.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-service12-lib.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-service12-lib.svg",
+      "alt": "サービスを作る人が、要るときに一つずつ呼ぶ四つの操作の図。出どころを添えて推測を分ける・まだ聞いていない人を足す・ありうることを並べる・線で結んで名前を付ける。それぞれに、向ける相手が括弧で添えてある。",
+      "caption": "小さなやり方と、それを向ける相手（見出しから描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_practice_marks.py（正本 md の印と表から作る）",
+      "updated": "2026-12-28",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "12箇条の、小さなやり方の図"
+    },
+    {
       "id": "loss-first-uml",
       "page": "loss-first",
       "anchor": "READER-loss-first.md の UML の印の近く（ページに開いて置く）",
@@ -5085,6 +5127,27 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "受容の読み替えの図"
+    },
+    {
+      "id": "surrounding-power-definition",
+      "page": "surrounding-power",
+      "anchor": "READER-surrounding-power.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "「周囲の力」が何かを、一枚で見せる（今の答えと一旦の定義に合わせる）",
+      "prompt": null,
+      "inputs": [
+        "READER-surrounding-power.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-surrounding-power-definition.svg",
+      "alt": "中央に「個人の能力と思われている周囲の力」のクラスがあります。性質は、「出どころ」（仲間・職場・役など、本人の周囲）、「思われている能力」（成績を出す力・素直さ・物知りさなど）、「見え方への影響」（いまある能力がよく見える・実際より高く見える）です。「能力」（辞書と事典では、その人の中にある力）と区別する線が伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める制約の注が一つあります：「環境がすべてだ、と読まない」。",
+      "caption": "「周囲の力」を、「能力」と見分ける（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-28",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "個人の能力と思われている周囲の力のクラス図"
     }
   ]
 }
