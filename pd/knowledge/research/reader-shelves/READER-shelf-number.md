@@ -1,4 +1,4 @@
-# 数と回転を見るページ
+# 数と回転の案内
 
 <div class="reader-lead glow-card" id="snb-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が、数の見方と、重力のような物理の描き方を扱うページを集めて並べ、どこから読むかを案内しています。</p>
@@ -13,13 +13,13 @@
 
 数から問いを立てて仮説を探す読み物（なぜ 3 と 7 だけが特別なのか・オイラーの等式が、たたんだもの・代数学の基本定理から、構造の類似を考える）は、HOME の[探索ログ](../index.html#questions)に並べています。
 
-ほかの並びは、[心の動きを見るページ](shelf-mind.html)・[自我を見るページ](shelf-self.html)・[能力とは](abilities.html)・[Love と駆動源を見るページ](shelf-love.html)・[経営学と金融を見るページ](shelf-org.html)・[AI 社会の諸問題](shelf-ai-society.html)・[原典を日本語で読む](shelf-translations.html)です。
+ほかの並びは、[心の動きの案内](shelf-mind.html)・[自我の案内](shelf-self.html)・[能力の案内](abilities.html)・[Love と駆動源の案内](shelf-love.html)・[経営学と金融の案内](shelf-org.html)・[AI 社会の諸問題の案内](shelf-ai-society.html)・[原典の日本語訳の案内](shelf-translations.html)です。
 
 ## 複素平面と回転
 
 <!--OPEN-->
 
-- [複素平面とは](complex-plane.html)（工事中）：複素数が関わる数学の法則を、分野で絞らずに並べた目次です。一つずつ独立したページにしていきます。
+- [複素平面の案内](complex-plane.html)（工事中）：複素数が関わる数学の法則を、分野で絞らずに並べた目次です。一つずつ独立したページにしていきます。
     - [回転の掛け算とは](rotation-multiplication.html)（工事中）：数に −1 を掛けると向きが反対になり、i を掛けると 90 度回る、を順に説明する前提知識です。
     - [角度とは](angle-rotation.html)（工事中）：三角比・三角関数・弧度法・複素数を、回った量としての角度で読み直します。
     - [オイラーの式とは](euler-formula.html)（工事中）：1 から始めて、平面で 0 からの距離が 1 で角度が 30 度の数を掛け続けると、大きくならずに 30 度ずつ回り続けることから、オイラーの式を中学の数学の言葉で読みます。

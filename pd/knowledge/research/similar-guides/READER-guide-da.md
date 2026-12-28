@@ -9,7 +9,7 @@
 
 <p class="reader-summary__title">概要</p>
 
-読めた二頁（約束と目標の一覧）のうち、人の心に関わる項目だけを挙げます。ほかの項目は Disciplined Agile に任せます。ほかのガイドは「[プロジェクトを設計する人のためのガイド](project-guides.html)」に並べています。
+読めた二頁（約束と目標の一覧）のうち、人の心に関わる項目だけを挙げます。ほかの項目は Disciplined Agile に任せます。ほかのガイドは「[プロジェクトのガイドの案内](project-guides.html)」に並べています。
 
 ## 項目ごとのつなぎ先
 
@@ -22,7 +22,7 @@
 | 領域 | Disciplined Agile の項目 | このサイトで読むページ |
 |---|---|---|
 | 約束 | **1**<br>心理的安全性をつくり、多様性を受け入れる | [心理的安全性とは](psychological-safety.html)<br>[性格とは](personality.html) |
-| 約束 | **3**<br>進んで協力する | [人間関係のスキルのガイド](interpersonal-skills.html) |
+| 約束 | **3**<br>進んで協力する | [人間関係のスキルの案内](interpersonal-skills.html) |
 | 約束 | **4**<br>仕事と流れを見えるようにする | [進み具合を、何で測るか](method-design.html#進み具合を何で測るか) |
 | 約束 | **6**<br>抱える量を、こなせる範囲に収める | [心理的ウェルビーイングとは](psychological-well-being.html) |
 | 約束 | **7**<br>続けて良くする | [振り返り](method-stages.html#振り返り) |

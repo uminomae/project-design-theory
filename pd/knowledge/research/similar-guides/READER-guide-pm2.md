@@ -9,7 +9,7 @@
 
 <p class="reader-summary__title">概要</p>
 
-PM² の概要の版の節のうち、人の心に関わるものだけを挙げます。ほかの節と、詳しい PM² ガイドの本体は、PM² に任せます。ほかのガイドは「[プロジェクトを設計する人のためのガイド](project-guides.html)」に並べています。
+PM² の概要の版の節のうち、人の心に関わるものだけを挙げます。ほかの節と、詳しい PM² ガイドの本体は、PM² に任せます。ほかのガイドは「[プロジェクトのガイドの案内](project-guides.html)」に並べています。
 
 ## 項目ごとのつなぎ先
 
@@ -25,7 +25,7 @@ PM² の概要の版の節のうち、人の心に関わるものだけを挙げ
 | 2 プロジェクト | **2.5**<br>アジャイルなマネジメント（p.9） | [アジャイルとは](agile.html) |
 | 3 PM² の全体 | **3.5**<br>心構え（p.17） | [メタ認知とは](metacognition.html)<br>[振り返り](method-stages.html#振り返り) |
 | 3 PM² の全体 | **3.6**<br>仕立て（p.19） | [プロジェクトの進め方をデザインする](method-design.html)<br>[プロジェクト手法の適用条件](method-conditions.html) |
-| 4 フェーズ | **4.1**<br>立ち上げ（p.21） | [構想とは](kousou.html)<br>[プロジェクトの現状を、どう分析するか](situation-analysis.html) |
+| 4 フェーズ | **4.1**<br>立ち上げ（p.21） | [構想とは](kousou.html)<br>[プロジェクトの現状分析の案内](situation-analysis.html) |
 | 4 フェーズ | **4.2**<br>計画（p.24） | [計画とは](plan.html)<br>[関わる人と、どう合意するか](method-design.html#関わる人とどう合意するか) |
 | 4 フェーズ | **4.4**<br>終結（p.33） | [感情処理とは](emotional-processing.html)<br>[振り返り](method-stages.html#振り返り) |
 | 5 監視・コントロール | **5**<br>全体（p.37） | [進み具合を、何で測るか](method-design.html#進み具合を何で測るか) |

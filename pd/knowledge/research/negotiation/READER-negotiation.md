@@ -1,6 +1,6 @@
 # 交渉とは
 
-<!-- 工事中（noindex）。2026-12-20 に枠を置き、2026-12-24 に中身を書いた。reader/negotiation.html に組み立てる。種類は標準ライブラリ（std-lib）。目次「人間関係のスキルのガイド」から呼ばれる。見本は「葛藤とは」。 -->
+<!-- 工事中（noindex）。2026-12-20 に枠を置き、2026-12-24 に中身を書いた。reader/negotiation.html に組み立てる。種類は標準ライブラリ（std-lib）。目次「人間関係のスキルの案内」から呼ばれる。見本は「葛藤とは」。 -->
 
 <div class="reader-lead glow-card" id="negotiation-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いを受けて Claude が、交渉という概念を原典から調べて解説しています。</p>
@@ -158,7 +158,7 @@
 
 <a id="ng-site"></a>このサイトでは、交渉を、人間関係のスキルの一つの場面として取り上げています。
 
-- **感情を処理するしくみとして**：「[人間関係のスキルのガイド](interpersonal-skills.html#is-conflict)」は、交渉を、[会議](meeting.html)・[根回し](nemawashi.html)・[葛藤](conflict.html)と並べています。四つを、組織が感情を処理するしくみとして読めないか、という見立てによる並びです。
+- **感情を処理するしくみとして**：「[人間関係のスキルの案内](interpersonal-skills.html#is-conflict)」は、交渉を、[会議](meeting.html)・[根回し](nemawashi.html)・[葛藤](conflict.html)と並べています。四つを、組織が感情を処理するしくみとして読めないか、という見立てによる並びです。
 - **感情を受け止める流れとのつながり**：「[感情処理とは](emotional-processing.html)」は、感情を受け止め、整理し、消化する流れを見ています。このページの三つめの面は、その流れが二人の間で進む場合にあたります。
 
 ## 発達の段階によって、どう受け取られうるか

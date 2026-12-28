@@ -492,7 +492,7 @@ pjdhiro は、こうした広まり方を、誰かの誤りとしてだけは見
 
 pjdhiro にとって、成人の発達の理論は、そのすれ違いを人と分け合うための言葉でもありました。
 
-このサイトの読み物は、一つの語を取り上げるとき、この見方をその語に当てています。構想の語は「[構想とは](kousou.html#自我の発達段階ごとに構想はどう受け取られうるか)」に、心理的安全性の呼びかけは「[心理的安全性とは](psychological-safety.html#ps-stage-table)」の第一部の表に、内発的動機は「[内発的動機とは](intrinsic-motivation.html)」に、事業の言葉は Love駆動開発と呼びたいものの「[事業の言葉は、どこで誤解されるか](business-words.html#ldd-words)」の章にあります。他の単語は、[心の状態で言葉はどう誤解されるのか](mind-state-words.html)で見られます。
+このサイトの読み物は、一つの語を取り上げるとき、この見方をその語に当てています。構想の語は「[構想とは](kousou.html#自我の発達段階ごとに構想はどう受け取られうるか)」に、心理的安全性の呼びかけは「[心理的安全性とは](psychological-safety.html#ps-stage-table)」の第一部の表に、内発的動機は「[内発的動機とは](intrinsic-motivation.html)」に、事業の言葉は Love駆動開発と呼びたいものの「[事業の言葉は、どこで誤解されるか](business-words.html#ldd-words)」の章にあります。他の単語は、[心の状態で誤解される言葉の案内](mind-state-words.html)で見られます。
 
 <!--REF:発達-->
 

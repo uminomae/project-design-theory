@@ -9,7 +9,7 @@
 
 <p class="reader-summary__title">概要</p>
 
-ICB4 の 29 の要素のうち、人の心に関わるものだけを挙げます。ほかの要素は ICB4 に任せます。ほかのガイドは「[プロジェクトを設計する人のためのガイド](project-guides.html)」に並べています。
+ICB4 の 29 の要素のうち、人の心に関わるものだけを挙げます。ほかの要素は ICB4 に任せます。ほかのガイドは「[プロジェクトのガイドの案内](project-guides.html)」に並べています。
 
 ## 項目ごとのつなぎ先
 
@@ -25,7 +25,7 @@ ICB4 の 29 の要素のうち、人の心に関わるものだけを挙げま�
 | 4.3 文脈 | **4.3.5**<br>文化と価値観（p.61） | [境界物とは](boundary-objects.html)<br>[プロジェクトのデザインパターン：アダプター](project-pattern-adapter.html) |
 | 4.4 人 | **4.4.1**<br>自己の省察と自己管理（p.66） | [メタ認知とは](metacognition.html)<br>[感情処理とは](emotional-processing.html) |
 | 4.4 人 | **4.4.2**<br>誠実さと頼れること（p.70） | [信頼とは](trust.html) |
-| 4.4 人 | **4.4.3**<br>伝え合い（p.73） | [心の状態で言葉はどう誤解されるのか](mind-state-words.html)<br>[何が失われないかを先に伝える](loss-first.html) |
+| 4.4 人 | **4.4.3**<br>伝え合い（p.73） | [心の状態で誤解される言葉の案内](mind-state-words.html)<br>[何が失われないかを先に伝える](loss-first.html) |
 | 4.4 人 | **4.4.4**<br>関係と関わり（p.77） | [共感とは](empathy.html)<br>[心理的安全性とは](psychological-safety.html) |
 | 4.4 人 | **4.4.5**<br>率いること（p.81） | [リーダーシップとは](leadership.html)<br>[意思決定とは](decision-making.html) |
 | 4.4 人 | **4.4.6**<br>チームワーク（p.85） | [人材管理と、このサイトの読み物](talent-management.html)<br>[振り返り](method-stages.html#振り返り) |

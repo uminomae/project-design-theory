@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """読み物の共有画像（og:image・1200×630）を、ページの種類ごとの決まった形で描く（2026-12-28）。
 
-決まりの正本は docs/rules/writing.md §6 の 9。形は四つ：概念ページはクラスの箱、map は分かれる線、やり方は番号のある一本の線、
-アダプタは間の部品。ai-collab/ のノートは、ここでなく docs/rules/ai-collab.md §4-1。
+決まりの正本は docs/rules/writing.md §6 の 9。形は六つ：概念ページはクラスの箱、map は分かれる線、やり方は番号のある一本の線、
+アダプタは間の部品、テストは確かめる項目の並び、読み物の自作ライブラリは一か所の拡大、記録は足あと。ai-collab/ のノートは、ここでなく docs/rules/ai-collab.md §4-1。
 build-reader-lp.py が、ページを組むたびに head() を呼ぶ。雛形に og:image が書いてあるページは、専用の画像を持つものとして触らない。
 画像に入れる字は、UML の印（概念ページ）か、題・副題・手順の数（ほか）から取る。字が変わったときだけ描き直す（rsvg-convert が要る）。
 描いた字は knowledge/research/site-about/share-ogp.json に控える。どれも手で書かない。
@@ -31,7 +31,12 @@ NAVY, NAVY_SOFT, NAVY_FACE = "#2e3a6e", "#b9c0da", "#eef0f7"
 GOLD, GOLD_SOFT, GOLD_FACE = "#8a7040", "#dccba3", "#faf3e2"
 CORAL, CORAL_SOFT, CORAL_FACE = "#b04050", "#e6bcc2", "#fcf0f1"
 GREY_FACE = "#f0f2f5"
-ALT = {"map": "二つの群を、分かれる線がつなぐ図", "proc": "二つの群を、一本の線が渡る図", "adapter": "形の違う二つの口を、間の部品がつなぐ図"}
+GREEN, GREEN_SOFT, GREEN_FACE = "#3f7355", "#b5d0bf", "#eef6f0"
+TEAL, TEAL_SOFT, TEAL_FACE = "#2f7484", "#acd0d8", "#ebf5f7"
+VIOLET, VIOLET_SOFT, VIOLET_FACE = "#6a5488", "#cfc3e0", "#f5f1fa"
+ALT = {"map": "二つの群を、分かれる線がつなぐ図", "proc": "二つの群を、一本の線が渡る図", "adapter": "形の違う二つの口を、間の部品がつなぐ図",
+       "test": "確かめる項目が、一本の線に並ぶ図", "own-lib": "等高線の一か所を、拡大して見る図",
+       "log": "二つの群を、足あとが渡っていく図"}
 em, esc = uml_class_marks.ems, html.escape
 
 
@@ -161,6 +166,41 @@ def draw_adapter() -> str:
         f'<path d="M530 360h150v40h-34v60h34v40H530v-35a35 35 0 0 0 0-70z" fill="{INK}" stroke="{INK}" {part}/>'])
 
 
+def two_hills(color: str) -> str:
+    return hills(color, 210, 440, [230, 185, 140, 95, 50], .6, 1.25) + hills(color, 1000, 400, [270, 220, 170, 120, 70, 30], 2.1, 1.1)
+
+
+def draw_test() -> str:
+    """確かめる項目が、線に並ぶ。最後の一つは、まだ確かめていない。"""
+    out = [two_hills(GREEN_SOFT), line("M-20 430H1220", GREEN, 6)]
+    for x in (250, 480, 710, 940):
+        out.append(f'<rect x="{x - 48}" y="382" width="96" height="96" rx="8" fill="{WHITE}" stroke="{GREEN}" stroke-width="7"/>')
+        if x < 940:
+            out.append(f'<path d="M{x - 24} 431l17 18 32-38" fill="none" stroke="{GREEN}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>')
+    return "".join(out)
+
+
+def draw_reading() -> str:
+    """等高線の一か所を、拡大して見る。"""
+    ring = 'cx="720" cy="415" r="135"'
+    return "".join([
+        two_hills(TEAL_SOFT), f'<clipPath id="lens"><circle {ring}/></clipPath><circle {ring} fill="{WHITE}"/>',
+        f'<g clip-path="url(#lens)">{hills(TEAL, 730, 420, [330, 270, 215, 165, 115, 70, 30], 2.1, 1.1)}</g>',
+        f'<circle {ring} fill="none" stroke="{TEAL}" stroke-width="8"/>',
+        f'<path d="M816 511l86 80" stroke="{TEAL}" stroke-width="16" stroke-linecap="round"/>'])
+
+
+def draw_log() -> str:
+    """歩いてきた足あとが、二つの群を渡る。"""
+    out = [two_hills(VIOLET_SOFT)]
+    for i in range(11):
+        turn = i / 10 * math.pi * 1.3
+        x, y = 110 + i * 98, 470 - 70 * math.sin(turn) + (24 if i % 2 else -24)
+        out.append(f'<g transform="translate({x} {y:.0f}) rotate({78 - 20 * math.cos(turn):.0f})" fill="{VIOLET}">'
+                   '<ellipse cx="0" cy="-12" rx="13" ry="20"/><ellipse cx="1" cy="21" rx="9" ry="11"/></g>')
+    return "".join(out)
+
+
 def draw_concept(name: str, attrs: "list[str]") -> str:
     """クラスの箱。上の段に概念名、下の段に性質の名。"""
     x, y, w, h, head, room = 130, 45, 940, 505, 220, 850
@@ -186,9 +226,10 @@ def svg(page: str, word: list) -> str:
         face, body = WHITE, draw_concept(*rest)
     else:
         title, sub, steps = rest
-        face = {"map": GOLD_FACE, "proc": CORAL_FACE, "adapter": GREY_FACE}[kind]
+        face = {"map": GOLD_FACE, "proc": CORAL_FACE, "adapter": GREY_FACE, "test": GREEN_FACE, "own-lib": TEAL_FACE, "log": VIOLET_FACE}[kind]
         text, bottom, right = heading(page, title, sub, face)
-        body = {"map": lambda: draw_map(bottom, right), "proc": lambda: draw_proc(bottom, steps), "adapter": draw_adapter}[kind]() + text
+        body = {"map": lambda: draw_map(bottom, right), "proc": lambda: draw_proc(bottom, steps), "adapter": draw_adapter,
+                "test": draw_test, "own-lib": draw_reading, "log": draw_log}[kind]() + text
     return ('<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" '
             f'font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, sans-serif"><rect width="1200" height="630" fill="{face}"/>{body}</svg>')
 
@@ -225,9 +266,11 @@ def word_of(page_html: str, md: str, page: str) -> "list | None":
         m = uml_class_marks.parse(md)
         attrs = [a[0] for a in m["attr"][:3]]
         return ["concept", m["class"], attrs] if m["class"] and attrs else None  # 定義の箱が工事中なら、まだ描かない
-    kind = re.search(r'<meta name="pd-knowledge-type" content="(map|proc|adapter)">', page_html)
+    kind = re.search(r'<meta name="pd-knowledge-type" content="(map|proc|adapter|test|own-lib|log)">', page_html)
     if not kind or not title:
         return None
+    if kind.group(1) == "own-lib" and re.search(r"とは( — |$)|の定義( — |$)", title.group(1)):
+        return None  # 概念ページの台帳に入るまで描かない
     main, _, sub = html.unescape(title.group(1)).partition(" — ")
     if not sub:
         m = re.search(r'<p class="reader-subtitle">(.*?)</p>', page_html, re.S)
