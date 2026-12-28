@@ -135,7 +135,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `requirements-help.html` | `knowledge/research/requirements-help/READER-requirements-help.md`（このサイトは、要件定義のどこに役立つか・2026-12-27・工事中・noindex・アダプタ。標準ごとに、プロジェクトデザインとの境目とつなぎ先を並べる） |
 | `service-design-12.html` | `knowledge/research/service-design-12/READER-service-design-12.md`（サービス設計12箇条で、このサイトはどこに役立つか・2026-12-27・工事中・noindex・アダプタ。外の指針を条ごとにこのサイトへつなぐ） |
 | `what-is-service-design-12.html` | `knowledge/research/service-design-12/READER-what-is-service-design-12.md`（サービス設計12箇条とは・2026-12-28・工事中・noindex・外部ライブラリの概念ページ） |
-| `service-design-12-1.html` | `knowledge/research/service-design-12/READER-service-design-12-1.md`（サービス設計12箇条の第1条を、実際にやる・2026-12-28・工事中・noindex・やり方。第1条の言葉を働きごとに分けた手順と、窓口の例） |
+| `service-design-12-1.html` | `knowledge/research/service-design-12/READER-service-design-12-1.md`（サービス設計12箇条の第1条を、実際にやる・2026-12-28・工事中・noindex・やり方。第1条の言葉を働きごとに分けた手順） |
 | `listening-mind.html` | `knowledge/research/listening-mind/READER-listening-mind.md`（話を聞いているあいだ、自分の心をどう保つか・2026-12-28・工事中・noindex・やり方。小さなやり方 `#lm-<名>` を、ほかのページから小窓で呼ぶ） |
 | `c4-model.html`・`uml.html`・`dita.html`・`knowledge-type.html` | `knowledge/research/{c4-model,uml,dita,knowledge-type}/READER-*.md`（C4 モデルとは・UML とは・DITA とは・ナレッジタイプとは・2026-12-17・工事中・noindex。四つの見方の概念ページ。目次は site-architecture.html、当てはめは site-*.html。HOME の棚「ページの種類の案内」の子に、当てはめの次に置く。ひな形 `scripts/reader-*-template.html`） | flow |
 | `design-patterns.html`・`site-design-patterns.html` | `knowledge/research/design-patterns/READER-design-patterns.md`・`knowledge/research/site-about/READER-site-design-patterns.md`（デザインパターンとは・このサイトで、デザインパターンはどこでどのように使われているか・2026-12-24・工事中・noindex。HOME の棚「ページの種類の案内」の子） | flow |
