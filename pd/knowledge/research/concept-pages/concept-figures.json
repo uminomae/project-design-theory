@@ -605,15 +605,15 @@
       ],
       "status": "live",
       "image": "../assets/img/uml-psyche-asis-loop.svg",
-      "alt": "«interface» 現状から目標・成果まで、心はどう動いたか、の図。操作は六つ：現状（As-Is）、目標・成果（To-Be）、能動、Falling（なってしまう）、恐れ、囚われがゆるんだ所。『走れメロス』と『葬送のフリーレン』の二つの事例が、点線と白い三角で、この約束を満たす。",
-      "caption": "一つの約束と、それを満たす二つの事例（表と章から描いた図）",
+      "alt": "«interface» 手法で見たものを、五つの値で受け取る、の図。見る所は二つ：何を見るか、手法の、どこで見るか。恐れ・囚われ・耐性・圧・支えの五つが、点線と白い三角で、この約束を満たす。",
+      "caption": "一つの約束と、それを満たす五つの値（表から描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
       "updated": "2026-12-27",
       "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
       "inline": true,
       "from_uml": true,
-      "zoom_title": "二つの事例の図"
+      "zoom_title": "五つの値の図"
     },
     {
       "id": "shape-of-debt-definition",

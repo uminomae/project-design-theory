@@ -7,6 +7,6 @@
 - 状態の名前と、道の分け方と、題材への当てはめは Claude の案。場をほかの人の輪と見ることは、決めた見方（2026-12-27）。
 - 出どころは、サイトの中のページ。引いた文が本文にあるかは `../class-model/state_whole.py` が照らす。
 - 創造の5段階とは対応させない。
-- 物語の事例は `psyche-asis-loop` に移した。ここの例は、身近な一言への応じ方だけ。
+- 物語の事例は `project-pattern-state` にある（2026-12-28 に移した）。五つの値で状態を見分ける表（CORE の印の間）は `../project-pattern-state/state-core.json` が正本で、`pd/scripts/build-state-core-svg.py` が書く。ここの例は、身近な一言への応じ方だけ。
 - この図に至る協働の進み方の記録は `../class-model/RECORD-collaboration.md`。
 - 心の現状分析手法へのつなぎ方の案は `ADAPT-psyche-asis.md`。
