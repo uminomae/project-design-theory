@@ -78,6 +78,7 @@ import uml_model  # noqa: E402
 import uml_overview  # noqa: E402
 home_words = importlib.import_module("build-home-words")  # noqa: E402
 import uml_pages  # noqa: E402
+import uml_refs  # noqa: E402
 import uml_system_map  # noqa: E402
 import uml_trunk  # noqa: E402
 
@@ -318,6 +319,11 @@ def main():
             for n, v in uml_class_marks.parse(md)["assoc"]:
                 if v.endswith(("ページ", "読み物")) or "元の読み物" in v:
                     errs.append(f"{rel}：関連（assoc）「{n}」の読み「{v}」が、ページの案内になっている（概念どうしがどう関わるかを書く）")
+    # 接続の印（関連の三つ目の欄・2026-12-28・§8.5）：名指しした所が実際にあり、もう一方のクラスを参照している
+    linked = [(rel, c["class"], to, ref) for rel, md, bad in marked.values() if not bad for c in [uml_class_marks.parse(md)] for to, ref in c["refs"]]
+    if linked:
+        site = uml_refs.site()
+        errs += [f"{rel}：関連（assoc）「{to}」の接続の印：{why}" for rel, me, to, ref in linked for why in [uml_refs.fault(site, me, to, ref)] if why]
     # 部分の側から全体へ、関連などを重ねて置かない（部分の側の図の線は、全体の側の part の印から道具が引く）
     for _, (rel, md, bad) in marked.items():
         if not bad:

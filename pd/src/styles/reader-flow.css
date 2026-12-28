@@ -1006,6 +1006,9 @@ body.reader-flow .reader-article a.uml-prop::before {
 }
 body.reader-flow .reader-article a.uml-prop:hover::before,
 body.reader-flow .reader-article a.uml-prop:focus-visible::before { background: var(--gold); border-color: var(--gold); color: var(--white); }
+/* 接続の印（2026-12-28）：どのプロパティか手順が、どのクラスとつながるか。プロパティの札と混ざらないよう、色を分け、角を丸めすぎない */
+.reader-article .uml-joint { display: inline-flex; flex: none; color: var(--mid); font-family: var(--sans); font-size: 0.65rem; font-weight: 500; line-height: 1; white-space: nowrap; }
+.reader-article .uml-joint::before { content: "接続"; padding: 3px 8px; border: 1px solid currentColor; border-radius: 4px; letter-spacing: 0.04em; }
 .reader-article a.info-i.uml-props-i { flex: none; margin-left: 0.6em; color: var(--gold); border-color: var(--gold); }
 .reader-article a.info-i:hover,
 .reader-article a.info-i:focus-visible { color: var(--text, inherit); border-color: currentColor; }
