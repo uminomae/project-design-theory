@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 527" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 621" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <rect width="100%" height="100%" fill="#ffffff"/>
-<rect x="330" y="190" width="840" height="297" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="330" y="190" width="840" height="391" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="750.0" y="226" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">12箇条の小さなやり方</text>
 <line x1="330" y1="242" x2="1170" y2="242" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#気持ちから推測に気づく" aria-label="「気持ちから、推測に気づく」の章へ"><title>「気持ちから、推測に気づく」の章へ</title>
@@ -19,9 +19,17 @@
 <rect class="uml-link__hit" x="337" y="387" width="826" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="346" y="414" font-size="18" fill="#0f172a">ありうることを並べる(一つに決めかけた答え)</text>
 </a>
-<a class="uml-link" href="#名前を替えて直す先の違いを見る" aria-label="「名前を替えて、直す先の違いを見る」の章へ"><title>「名前を替えて、直す先の違いを見る」の章へ</title>
+<a class="uml-link" href="#見たことでありうることを書き直す" aria-label="「見たことで、ありうることを書き直す」の章へ"><title>「見たことで、ありうることを書き直す」の章へ</title>
 <rect class="uml-link__hit" x="337" y="434" width="826" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="346" y="461" font-size="18" fill="#0f172a">名前を替えて、直す先の違いを見る(課題に付けた名前)</text>
+<text class="uml-link__name" x="346" y="461" font-size="18" fill="#0f172a">見たことで、ありうることを書き直す(並べておいた、ありうること)</text>
+</a>
+<a class="uml-link" href="#見聞きしたことをつないで課題に仮の名前を付ける" aria-label="「見聞きしたことをつないで、課題に仮の名前を付ける」の章へ"><title>「見聞きしたことをつないで、課題に仮の名前を付ける」の章へ</title>
+<rect class="uml-link__hit" x="337" y="481" width="826" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="346" y="508" font-size="18" fill="#0f172a">見聞きしたことをつないで、課題に仮の名前を付ける(調べて分かったこと)</text>
+</a>
+<a class="uml-link" href="#名前を替えて直す先の違いを見る" aria-label="「名前を替えて、直す先の違いを見る」の章へ"><title>「名前を替えて、直す先の違いを見る」の章へ</title>
+<rect class="uml-link__hit" x="337" y="528" width="826" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="346" y="555" font-size="18" fill="#0f172a">名前を替えて、直す先の違いを見る(課題に付けた名前)</text>
 </a>
 <g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="750.0" cy="24" r="11"/><path d="M750.0,35 V64 M730.0,46 H770.0 M750.0,64 L735.0,86 M750.0,64 L765.0,86"/></g>
 <text x="750.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">サービスを作る人</text>

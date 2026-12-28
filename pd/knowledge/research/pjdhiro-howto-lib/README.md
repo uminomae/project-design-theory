@@ -4,7 +4,7 @@
 
 | もの | 役 |
 |---|---|
-| `pjdhiro-howto-lib.json` | 正本。一件に、名前・すること・手に残るもの・助けになる図表（look。このサイトにもうある図表の行き先。無ければ書かない） |
+| `pjdhiro-howto-lib.json` | 正本。一件に、名前・すること・手に残るもの・助けになる図表（look。やり方の箇条そのものを目で見せる図表が、このサイトにもうあるときだけ。`#overview` は、そのページの概要の絵） |
 | `pd/scripts/howto_lib_markup.py` | 組む道具。印の書き方は、この頭に書いてある |
 
 - **呼ぶ**：`<!--HOWTO:shikan.notice-->`。見せる字を変えるときは `<!--HOWTO:shikan.notice|字-->`。

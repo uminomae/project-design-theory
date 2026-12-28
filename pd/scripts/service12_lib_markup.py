@@ -67,8 +67,8 @@ def index(data):
 def item(i):
     do = "".join(f"<li>{_rich(x)}</li>" for x in i["do"])
     return (f'<div id="s12-{i["id"]}" data-peek-title="{_e(i["name"])}"><p><strong>呼ぶとき</strong><br>{_rich(i["when"])}</p>'
-            f"<p><strong>すること</strong><br></p><ul>{do}</ul><p><strong>手に残るもの</strong><br>{_rich(i['keep'])}</p>{howto_lib_markup.look(i)}"
-            f'<p><strong>もとにした見方</strong><br>{_rich(i["basis"])}</p></div>')
+            f"<p><strong>すること</strong><br></p><ul>{do}</ul><p><strong>手に残るもの</strong><br>{_rich(i['keep'])}</p>"
+            f'<p><strong>もとにした見方</strong><br>{_rich(i["basis"])}</p>{howto_lib_markup.look(i)}</div>')
 
 
 def expand(md):

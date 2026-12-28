@@ -31,6 +31,8 @@ def look(i):
     if not i.get("look"):
         return ""
     page, tid = i["look"]["to"].split(".html#")
+    if tid == "overview":  # そのページの概要の絵（page-summaries.json の image）。小窓の外では、概要へのふつうのリンク
+        return f'<p><a href="{i["look"]["to"]}" data-peek-look data-peek-title="{_e(i["look"]["title"])}">図表：{_e(i["look"]["title"])}</a></p>'
     src = ROOT / f"knowledge/research/{page}/READER-{page}.md"
     n = src.read_text(encoding="utf-8").count(f'id="{tid}"') if src.exists() else 0
     if n != 1:

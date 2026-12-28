@@ -56,6 +56,18 @@ export function loadPageSummaries() {
     return summaryPromise;
 }
 
+// そのページの概要の絵を <img> で返す。無ければ null（やり方の小窓 reader-peek.js の図表が使う）
+export async function summaryImage(href) {
+    const page = (await loadPageSummaries()).pages[keyOf(href)];
+    if (!page?.image) return null;
+    const img = document.createElement('img');
+    img.src = new URL(page.image, SITE_ROOT).href;
+    img.alt = page.alt || page.title;
+    if (page.w && page.h) { img.width = page.w; img.height = page.h; }
+    img.style.cssText = 'display:block;width:100%;height:auto';
+    return img;
+}
+
 export function currentLang() {
     return (document.documentElement.lang || '').slice(0, 2) === 'en' ? 'en' : 'ja';
 }

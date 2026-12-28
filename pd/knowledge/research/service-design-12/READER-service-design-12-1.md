@@ -1,7 +1,7 @@
 # サービス設計12箇条の第1条を、実際にやる
 
 <!-- 工事中（2026-12-28・同じ日に組み直した）。reader/service-design-12-1.html に組み立てる（noindex）。種類はやり方（proc）。足場は DS-120 の第1条に当たる所（PDF の通し番号 pp.138–143）。
-章の受け持ち：「第1条とは」＝分ける前の原文 → 原文の言葉を取り出した対応の表。表があるので、一文の定義は置かない（ページ内の案内）。原文は 2020 年の実行計画の文のままで、手を入れない。手順の各節は、取り出した原文の言葉で始める。「このサイトに無いもの」＝射程の中で未解明・未着手のもの（🚧 工事中）と、射程を超えて外に知識があるもの（行き先の案内とリンク）。閉じた章にし、節に分けて短い箇条だけにする。リンクは本文を開いて確かめたものだけ。まだ解けていない問いはここに置き、巻末に保持論点の章を作らない。「手順」＝することの流れと、手に残るものだけ。一行に、することを一つと、やり方を開くリンク。行のリンクは、どれもやり方（することの箇条）を開く。概念の説明へは送らない。やり方は、もとの概念ページの章「やり方」に置き（正本は ../pjdhiro-howto-lib/）、どの概念にも置けないものだけを ../pjdhiro-service12-lib/ に作る。「手順の解説」＝わけ・手引きの例・確かめる問い（番号ごとの畳み）。「場面と見方をつなぐ表」＝アダプタ。「手引きにある問いと一覧」＝DS-120 の問い、利用者に数える人の表、見に行く先（行き方の外の資料もここに一か所）。対応の表の「使うやり方」には、手順で呼ぶやり方を全部載せる。会っている間のやり方は、手順 4 の「話を聞くあいだ」に置く。概念の解説や対応の表を、手順の章に書かない。アダプタは、ほかの条でも使うと分かったら独立ページにする。
+章の受け持ち：「第1条とは」＝分ける前の原文 → 原文の言葉を取り出した対応の表。表があるので、一文の定義は置かない（ページ内の案内）。原文は 2020 年の実行計画の文のままで、手を入れない。手順の各節は、取り出した原文の言葉で始める。「このサイトに無いもの」＝射程の中で未解明・未着手のもの（🚧 工事中）と、射程を超えて外に知識があるもの（行き先の案内とリンク）。閉じた章にし、節に分けて短い箇条だけにする。リンクは本文を開いて確かめたものだけ。まだ解けていない問いはここに置き、巻末に保持論点の章を作らない。「手順」＝することの流れと、手に残るものだけ。一行に、することを一つと、やり方を開くリンク。行のリンクは、どれもやり方（することの箇条）を開く。概念の説明へは送らない。やり方は、もとの概念ページの章「やり方」に置き（正本は ../pjdhiro-howto-lib/）、どの概念にも置けないものだけを ../pjdhiro-service12-lib/ に作る。「手順の解説」＝わけ・手引きの例・確かめる問い（番号ごとの畳み）。「場面と見方をつなぐ表」＝アダプタ。「手引きにある問いと一覧」＝DS-120 の問い、利用者に数える人の表、見に行く先（行き方の外の資料もここに一か所）。対応の表の「使うやり方」には、手順で呼ぶやり方を全部載せる。会っている間のやり方は、手順 4 の「話を聞くあいだ」に置く。手順の行には、前の手順で手に残ったものの名を入れる。小窓の図表は、やり方の箇条そのものを目で見せるときだけ付ける。概念の解説や対応の表を、手順の章に書かない。アダプタは、ほかの条でも使うと分かったら独立ページにする。
 大原則：手順を読んでいる間は、ページを移らせず、スクロールもさせない。手順の章と対応の表のリンクは、どれも小窓で開くものだけにする（同じページの節は <a id data-peek="section">、畳みは data-peek、小さなやり方は S12 の印、ほかのページは data-peek-remote）。概念ページへ移るリンクは、手順の章に置かない。
 芯は一つ：提供者の視点に立っている自分に気づき、推測を、一つに決めずに、調べることに変える。調べるのは、当たりか外れかでなく、可能性の種類と幅。条文か DS-120 のどの文に応えるかを言えるものだけを置く。恐れの表・穴と圧と耐性の用語は、地の文に置かない。作った例の場面も置かない（手引きの例は、手引きの例と書いて使う）。条文の言い直しは READER-what-is-service-design-12.md の #wsd-article-1 が持つ。条をまたぐ小さなやり方は ../pjdhiro-service12-lib/ が、見る側の心の保ち方は listening-mind が、十二の条の読み替えは READER-service-design-12.md が持つ -->
 
@@ -48,11 +48,11 @@
 
 | 原文から取り出した言葉 | 手引きが言っていること | すること | 使うやり方 |
 |---|---|---|---|
-| 「提供者の視点ではなく、利用者の視点に立って」 | 提供する側は、提供者の視点に立ちがち | [自分の側に気づき、利用者の側に立つ](#sd1-1) | <!--HOWTO:shikan.notice--><br><!--HOWTO:metacognition.name--><br><!--HOWTO:psyche-asis.factors--><br><!--S12:guess--><br><a href="listening-mind.html#lm-return" data-peek-remote>利用者の側へ寄って、自分の側へ戻る</a> |
-| 「何が必要なのかを考える」 | 推測でなく、調査で知る | [知っていることと、推測を分ける](#sd1-2) | [手引きの二つの問い](#sd1-w-face)<br><!--S12:source--><br><!--HOWTO:blind-men-elephant.lineup--> |
-| 同じ「何が必要なのかを考える」 | 現場、本人、記録を調べると、推測とは違う困りごとが見えることがある | [推測を、ありうることに広げて、見に行く](#sd1-4) | <!--HOWTO:hypothesis-thinking.place--><br><!--S12:widen--><br>[見に行く先と、行き方](#sd1-w-go)<br><!--HOWTO:negotiation.under--><br><!--HOWTO:self-other-boundary.whose--><br>[「特に無い」のわけ](#sd1-stages)<br><!--HOWTO:holding.unknown--><br><a href="listening-mind.html#lm-pull" data-peek-remote>うれしく聞いた話と、早く済ませたかった話を比べる</a> |
-| 「それぞれの利用者像を想定し、様々な立場から検討する」「職員も重要な利用者として考える」 | 利用者の種類を、漏れなくつかむ | [まだ入れていない利用者を足す](#sd1-3) | [利用者に数える人](#sd1-w-users)<br><!--S12:missing--> |
-| 「ニーズを把握するだけでなく、分析によって利用者が抱える課題・問題を浮き彫りにし」 | 利用者の姿を具体的にし、実際と合うかを確かめる | [課題に名前を付けて、確かめてもらう](#sd1-5) | <a href="project-pattern-facade.html#3-つなぐ--関係のあるものを線で結ぶ" data-peek-remote data-peek-look="project-pattern-facade.html#ppf-six">関係のあるものを、線で結ぶ</a><br><a href="project-pattern-facade.html#4-名付ける--線に関係の名前を付ける" data-peek-remote data-peek-look="project-pattern-facade.html#ppf-six">線に、関係の名前を付ける</a><br><a href="project-pattern-facade.html#6-持ち上げる--しっくりくるものを上に置く" data-peek-remote data-peek-look="project-pattern-facade.html#ppf-six">しっくりくるものを、上に置く</a><br><!--S12:whom--> |
+| 「提供者の視点ではなく、利用者の視点に立って」 | 提供する側は、提供者の視点に立ちがち | [1　自分の側に気づき、利用者の側に立つ](#sd1-1) | <!--HOWTO:shikan.notice--><br><!--HOWTO:metacognition.name--><br><!--S12:guess--><br><!--HOWTO:empathy.imagine|利用者の場面に、身を置いて想像する--> |
+| 「何が必要なのかを考える」 | 推測でなく、調査で知る | [2　知っていることと、推測を分ける](#sd1-2) | [手引きの二つの問い](#sd1-w-face)<br><!--S12:source--><br><!--HOWTO:blind-men-elephant.lineup--> |
+| 同じ「何が必要なのかを考える」 | 現場、本人、記録を調べると、推測とは違う困りごとが見えることがある | [4　推測を、ありうることに広げて、見に行く](#sd1-4) | <!--HOWTO:hypothesis-thinking.place--><br><!--S12:widen--><br>[見に行く先と、行き方](#sd1-w-go)<br><!--HOWTO:negotiation.under--><br><!--HOWTO:self-other-boundary.whose--><br>[「特に無い」のわけ](#sd1-stages)<br><a href="listening-mind.html#lm-ease" data-peek-remote>守らなくてよい所をつくる</a><br><!--HOWTO:holding.unknown--><br><a href="listening-mind.html#lm-pull" data-peek-remote>うれしく聞いた話と、早く済ませたかった話を比べる</a><br><!--S12:revise--> |
+| 「それぞれの利用者像を想定し、様々な立場から検討する」「職員も重要な利用者として考える」 | 利用者の種類を、漏れなくつかむ | [3　まだ入れていない利用者を足す](#sd1-3) | [利用者に数える人](#sd1-w-users)<br>[見に行く先と、行き方](#sd1-w-go)<br><!--S12:missing--> |
+| 「ニーズを把握するだけでなく、分析によって利用者が抱える課題・問題を浮き彫りにし」 | 利用者の姿を具体的にし、実際と合うかを確かめる | [5　課題に名前を付けて、確かめてもらう](#sd1-5) | <!--S12:name--><br><!--S12:whom--> |
 | 「サービスの向上につなげる」 | 分かったことをもとに、企画の案を考える | [次の検討に渡す](#sd1-end) | — |
 
 </div>
@@ -99,13 +99,14 @@
 
 <p class="reader-lead"><a id="sd1-1" data-peek="section"></a><span class="reader-lead__label">原文から</span>「提供者の視点ではなく、利用者の視点に立って」</p>
 
+<p class="reader-lead"><span class="reader-lead__label">いつ</span>案を早く進めたい、説明したい、もう分かった、と感じたとき。</p>
+
 #### すること
 
 1. <!--HOWTO:shikan.notice-->
 2. <!--HOWTO:metacognition.name-->
-3. <!--HOWTO:psyche-asis.factors-->
-4. <!--S12:guess-->
-5. <a href="listening-mind.html#lm-return" data-peek-remote>利用者の側へ寄って、自分の側へ戻る</a>
+3. <!--S12:guess-->
+4. <!--HOWTO:empathy.imagine|利用者の場面に、身を置いて想像する-->
 
 #### 手に残るもの
 
@@ -122,8 +123,8 @@
 #### すること
 
 1. [手引きの二つの問いに答える](#sd1-w-face)
-2. <!--S12:source-->
-3. <!--HOWTO:blind-men-elephant.lineup-->
+2. <!--S12:source|1 の推測も入れて、出どころを添えて分ける-->
+3. <!--HOWTO:blind-men-elephant.lineup|作る人どうしで食い違う答えを、並べる-->
 
 #### 手に残るもの
 
@@ -140,7 +141,8 @@
 #### すること
 
 1. [手引きが挙げている人と、見比べる](#sd1-w-users)
-2. <!--S12:missing-->
+2. [現場や記録から、洗い出す](#sd1-w-go)
+3. <!--S12:missing-->
 
 #### 手に残るもの
 
@@ -158,21 +160,22 @@
 
 **行く前**
 
-1. <!--HOWTO:hypothesis-thinking.place-->
+1. <!--HOWTO:hypothesis-thinking.place|2 の推測の一覧から一つ選び、仮説として置く-->
 2. <!--S12:widen-->
 
-**見に行って、話を聞くあいだ**
+**見に行って、話を聞くあいだ**（行く前に読んでおきます）
 
-1. [使っている場、本人、記録を見に行く](#sd1-w-go)
+1. [3 で印を付けた人も入れて、使っている場、本人、記録を見に行く](#sd1-w-go)
 2. <!--HOWTO:negotiation.under-->
 3. <!--HOWTO:self-other-boundary.whose-->
 4. [「特に無い」のわけを、表から借りる](#sd1-stages)
-5. <!--HOWTO:holding.unknown-->
+5. <a href="listening-mind.html#lm-ease" data-peek-remote>相手が身構えたら、守らなくてよい所をつくる</a>
+6. <!--HOWTO:holding.unknown-->
 
 **戻ったあと**
 
 1. <a href="listening-mind.html#lm-pull" data-peek-remote>うれしく聞いた話と、早く済ませたかった話を比べる</a>
-2. <!--S12:widen|並べておいたことを、書き直す-->
+2. <!--S12:revise-->
 
 #### 手に残るもの
 
@@ -188,11 +191,9 @@
 
 #### すること
 
-1. <a href="project-pattern-facade.html#3-つなぐ--関係のあるものを線で結ぶ" data-peek-remote data-peek-look="project-pattern-facade.html#ppf-six">関係のあるものを、線で結ぶ</a>
-2. <a href="project-pattern-facade.html#4-名付ける--線に関係の名前を付ける" data-peek-remote data-peek-look="project-pattern-facade.html#ppf-six">線に、関係の名前を付ける</a>
-3. <a href="project-pattern-facade.html#6-持ち上げる--しっくりくるものを上に置く" data-peek-remote data-peek-look="project-pattern-facade.html#ppf-six">しっくりくるものを、上に置く</a>
-4. <!--S12:whom-->
-5. 利用者と、利用者に直に接している人に見せて、実際と違う所を直してもらう
+1. <!--S12:name-->
+2. <!--S12:whom-->
+3. 利用者と、利用者に直に接している人に見せて、実際と違う所を直してもらう
 
 #### 手に残るもの
 
@@ -323,12 +324,14 @@
 
 <details class="ps-sub" id="sd1-w-go" data-peek><summary>見に行く先と、行き方</summary>
 
-手引きは、利用者を知るための調べ方として、次のようなものを挙げています（DS-120 PDF p.140）。
+手引きは、どんな利用者がいるかをつかむ方法として、次のようなものを挙げています（DS-120 PDF p.140）。
 
 - いまのサービスを使っている現場を、観察する
 - 業務のマニュアルや手順書を見る
 - 業務のデータや、システムの記録を分析する
 - 利用者に、インタビューやアンケートをする
+
+人物像を作るために集める情報としては、インタビューやアンケートのほかに、ウェブの検索、公開されている調査のデータ、システムの記録も挙げています（PDF p.142）。
 
 行き方は、次の資料に任せます。
 
