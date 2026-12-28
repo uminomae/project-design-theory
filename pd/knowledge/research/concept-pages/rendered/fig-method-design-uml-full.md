@@ -427,9 +427,9 @@
 <rect x="1010" y="1835.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1.1"/>
 <text class="uml-link__name" x="1017" y="1847.9" font-size="10.8" fill="#0f172a">自我の発達段階と心理的防衛機制を、海の像で読む</text>
 </a>
-<a class="uml-link" href="state-loop.html" aria-label="「心の状態遷移」のページへ"><title>「心の状態遷移」のページへ</title>
+<a class="uml-link" href="state-loop.html" aria-label="「心の状態遷移とは」のページへ"><title>「心の状態遷移とは」のページへ</title>
 <rect x="1010" y="1856.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.1"/>
-<text class="uml-link__name" x="1017" y="1869.7" font-size="13" fill="#0f172a">心の状態遷移</text>
+<text class="uml-link__name" x="1017" y="1869.7" font-size="13" fill="#0f172a">心の状態遷移とは</text>
 </a>
 <a class="uml-link" href="thinking-dispositions.html" aria-label="「能力とは：思考を動かす構えと体力」のページへ"><title>「能力とは：思考を動かす構えと体力」のページへ</title>
 <rect x="1010" y="1877.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
@@ -568,9 +568,9 @@
 <rect x="680" y="2103.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
 <text class="uml-link__name" x="687" y="2116.7" font-size="13" fill="#0f172a">プロジェクトを設計する人のためのガイド</text>
 </a>
-<a class="uml-link" href="psyche-asis-loop.html" aria-label="「心の現状は、どう動くのか」のページへ"><title>「心の現状は、どう動くのか」のページへ</title>
+<a class="uml-link" href="psyche-asis-loop.html" aria-label="「現状分析を、心の状態遷移につなぐ」のページへ"><title>「現状分析を、心の状態遷移につなぐ」のページへ</title>
 <rect x="1010" y="2124.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1.1"/>
-<text class="uml-link__name" x="1017" y="2137.7" font-size="13" fill="#0f172a">心の現状は、どう動くのか</text>
+<text class="uml-link__name" x="1017" y="2137.7" font-size="13" fill="#0f172a">現状分析を、心の状態遷移につなぐ</text>
 </a>
 <path d="M942,2133.0 C976,2133.0 976,2133.0 1010,2133.0" fill="none" stroke="#7c3aed" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
 <a class="uml-link" href="situation-analysis.html" aria-label="「プロジェクトの現状を、どう分析するか」のページへ"><title>「プロジェクトの現状を、どう分析するか」のページへ</title>
