@@ -7,7 +7,7 @@
 - 二つの層（試し）：真ん中の箱は一つの物（実例）。つながり・区別・読みの並びは、語と概念の網の層で、下位クラスではない
 - 性質（属性）：「三つの部分」「目的」「出どころ」「借りる版」「狙い」「広げ方」
 - メソッド：「モデルを描く」
-- つながり（関連）：「このサイトを、UML で読む」
+- つながり（関連）：「このサイトを、UML につなぐ」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -17,7 +17,7 @@
 <p class="fig-title"><b>UMLのクラス図</b> <a class="info-i" href="#fig-uml-definition-props" aria-label="UMLのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-uml-definition" data-zoom data-zoom-title="UMLのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 689" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「UML」のクラスがあります。「モデルの言語」の実例として描きます。性質は、「三つの部分」（抽象構文・意味論・記法）、「目的」（分析・設計・実装の道具）、「出どころ」（Booch・OMT・OOSE）、「借りる版」（2.5.1 版）、「狙い」（道具どうしのモデルの交換）、「広げ方」（プロファイルと標準の印）です。メソッドは、「モデルを描く」（システムをモデルとして描く）です。つながりの線が、「このサイトを、UML で読む」（論の概念と、ファイルと使われ方を描く）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 689" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「UML」のクラスがあります。「モデルの言語」の実例として描きます。性質は、「三つの部分」（抽象構文・意味論・記法）、「目的」（分析・設計・実装の道具）、「出どころ」（Booch・OMT・OOSE）、「借りる版」（2.5.1 版）、「狙い」（道具どうしのモデルの交換）、「広げ方」（プロファイルと標準の印）です。メソッドは、「モデルを描く」（システムをモデルとして描く）です。つながりの線が、「このサイトを、UML につなぐ」（論の概念と、ファイルと使われ方を描く）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。">
 <rect width="1440" height="689" fill="#ffffff"/>
 <rect x="650.0" y="110" width="380" height="483" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">UML : モデルの言語</text>

@@ -7,7 +7,7 @@
 - 二つの層（試し）：真ん中の箱は一つの物（実例）。つながり・区別・読みの並びは、語と概念の網の層で、下位クラスではない
 - 性質（属性）：「段の分け方」「記号」「狙い」「補う図」「勧めること」
 - メソッド：「図を描く」
-- つながり（関連）：「このサイトを、C4 モデルで読む」
+- つながり（関連）：「このサイトを、C4 モデルにつなぐ」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -17,7 +17,7 @@
 <p class="fig-title"><b>C4 モデルのクラス図</b> <a class="info-i" href="#fig-c4-model-definition-props" aria-label="C4 モデルのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-c4-model-definition" data-zoom data-zoom-title="C4 モデルのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 633" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「C4 モデル」のクラスがあります。「設計の図の描き方」の実例として描きます。性質は、「段の分け方」（system・container・component・code）、「記号」（決まった記号を求めない）、「狙い」（設計の図の成熟の度合いを上げる）、「補う図」（landscape・dynamic・deployment）、「勧めること」（題と凡例・要素の型・技術を書く）です。メソッドは、「図を描く」（段ごとに図を描く）です。つながりの線が、「このサイトを、C4 モデルで読む」（LLM に入れる repo を描く）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 633" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「C4 モデル」のクラスがあります。「設計の図の描き方」の実例として描きます。性質は、「段の分け方」（system・container・component・code）、「記号」（決まった記号を求めない）、「狙い」（設計の図の成熟の度合いを上げる）、「補う図」（landscape・dynamic・deployment）、「勧めること」（題と凡例・要素の型・技術を書く）です。メソッドは、「図を描く」（段ごとに図を描く）です。つながりの線が、「このサイトを、C4 モデルにつなぐ」（LLM に入れる repo を描く）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。">
 <rect width="1440" height="633" fill="#ffffff"/>
 <rect x="567.3" y="110" width="545.4" height="427" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">C4 モデル : 設計の図の描き方</text>

@@ -28,7 +28,7 @@
 <polyline points="697.4,70 697.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M689.4,94.0 L697.4,110 L705.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="707.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="622.4" y1="178" x2="1057.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#伝統の二つの層は赦しと救いの対とほぼ重なる" aria-label="性質「救い」の章へ"><title>性質「救い」の章へ</title>
+<a class="uml-link" href="#なぜ赦しと救いという語が切り出されたのか" aria-label="性質「救い」の章へ"><title>性質「救い」の章へ</title>
 <rect class="uml-link__hit" x="628.4" y="185" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="640.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">救い = 残る弱りが癒されていく</text>
 </a>
@@ -57,6 +57,16 @@
 <text x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">和解</text>
 <text x="256" y="143.0" font-size="15" text-anchor="start" fill="#334155">«区別» あいだの和解</text>
 <polyline points="622.4,150.0 476,150.0 230,150.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
+<path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
+</a>
+<polyline points="1057.6,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+</a>
+<polyline points="1057.6,154 1144,154 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <polyline points="840,495 840.0,475.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,459 L848.0,475.0 L832.0,475.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="487" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="495" x2="1275.0" y2="495" stroke="#6d28d9" stroke-width="2"/>
