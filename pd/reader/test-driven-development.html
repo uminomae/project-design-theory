@@ -97,14 +97,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2026-12-28<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-28<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/test-driven-development/READER-test-driven-development.md">GitHub の原稿</a><br>
                 注記：「創造の5段階にあてはめると」「段階によって、どう受け取られるか」の二章と、名前をだれが初めに使ったかは、まだ工事中です。
             </div>
             <header class="reader-hero">
-                <h1>テスト駆動開発とは <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <h1>テスト駆動開発とは <span class="reader-version" data-reader-version="1.002" title="版。直すたびに 0.001 上がります">ver. 1.002</span></h1>
                 <p class="reader-subtitle">作る前に置いたテストが、次の一歩を決める</p>
             </header>
             <article class="reader-article prose-block">
@@ -299,17 +299,17 @@
 <tbody>
 <tr>
 <td data-label="見る所">いつ置くか</td>
-<td data-label="ふつうのソフトウェアテスト">作る前から後まで、いつでも</td>
+<td data-label="ふつうのソフトウェアテスト">開発のどの段階でも</td>
 <td data-label="テスト駆動開発でいうテスト">作る前</td>
 </tr>
 <tr>
 <td data-label="見る所">何のためか</td>
 <td data-label="ふつうのソフトウェアテスト">期待どおりに動くかを確かめる</td>
-<td data-label="テスト駆動開発でいうテスト">次に作るものを決める</td>
+<td data-label="テスト駆動開発でいうテスト">期待どおりかを確かめ、その答えで、次にすることを決める</td>
 </tr>
 <tr>
 <td data-label="見る所">合わないとは</td>
-<td data-label="ふつうのソフトウェアテスト">誤りが見つかった</td>
+<td data-label="ふつうのソフトウェアテスト">期待どおりに動かない所が見つかった</td>
 <td data-label="テスト駆動開発でいうテスト">まだ作っていないか、作り直す所が分かった</td>
 </tr>
 <tr>
@@ -324,7 +324,7 @@
 <p>右の列は、テストを書いて、作っている時の働きです。通ったテストは、そのあとも残ります。次のものを作るときや、書き方を整えるときに、前に通った所が壊れていないかを確かめます。そこでは、左の列と同じ働きをします。</p>
 <details class="acc"><summary>注 — 表の出どころ</summary>
 
-<p>左の列は、ソフトウェア工学の知識をまとめた SWEBOK の、テストの章の導入をもとにしています。テストとは、ふつうは無限にある動きから有限個の場面を選び、動かして、期待どおりかを確かめることだとしています。一行目は、テストが開発のどの段階にも関わるという、同じ導入の説明によります。見る所の分け方は Claude の整理です。SWEBOK は、テスト駆動開発のテストも、ソフトウェアテストの中で扱っています。結果で次が決まることは、ふつうのテストにもあります。「誤りが見つかった」は短くした言い方で、テストで見えるのは期待どおりに動かないことです。そのもとになった誤りは、そこから探します。</p>
+<p>左の列は、ソフトウェア工学の知識をまとめた SWEBOK の、テストの章の導入をもとにしています。テストとは、ふつうは無限にある動きから有限個の場面を選び、動かして、期待どおりかを確かめることだとしています。一行目は、テストが開発のどの段階にも関わるという、同じ導入の説明によります。見る所の分け方は Claude の整理です。SWEBOK は、テスト駆動開発のテストも、ソフトウェアテストの中で扱っています。結果で次が決まることは、ふつうのテストにもあります。テストで見えるのは、期待どおりに動かないことです。そのもとになった誤りは、そこから探します。</p>
 </details>
 
 </div></details><details class="sec" id="テスト駆動開発はどう言われてきたか" open><summary><h2 class="sec-h2">テスト駆動開発は、どう言われてきたか</h2></summary><div class="secbody">
