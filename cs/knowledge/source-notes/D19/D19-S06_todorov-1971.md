@@ -25,35 +25,35 @@
 
 > "this story includes five indispensable elements—1) the situation of equilibrium at the beginning 2) the breakdown of the situation by the kidnapping of the boy 3) the girl's recognition of the loss of equilibrium 4) the successful search for the boy 5) the re-establishment of the initial equilibrium, the return to the father's house." (p.39)
 
-Propp の『白鳥雁（The Swan-geese）』分析から、均衡→破綻→認知→探索→均衡の再建という5要素を抽出。「これらのいずれを省いても物語はその同一性を失う」とし、このサイクルが物語の定義の一部であるとする。
+Propp の『The Swan-geese』分析から、均衡→破綻→認知→探索→均衡の再建という5要素を抽出。「これらのいずれを省いても物語はその同一性を失う」とし、このサイクルが物語の定義の一部であるとする。
 
 ### 主張 2: 5要素は反復と反転の関係（変換）で結ばれる
 
-> "It is obvious that the first element repeats the fifth (the state of equilibrium); and that the third is the inversion of one and five. In addition, the second and the fourth are symmetrical and inverse." (p.42)
+> "It is obvious that the first element repeats the fifth (the state of equilibrium); and that the third is the inversion of one and five. In addition, the second and the fourth are symmetrical and inverse." (p.39)
 
 第1と第5は均衡状態の反復、第3はその反転、第2と第4は対称的かつ逆方向。要素間関係は単なる継起ではなく「変換」である。
 
 ### 主張 3: 物語の2原理——継起と変換
 
-> "it is not true that the only relationship between the units is one of succession; we can say that the relationship of the units must also be one of transformation. Here we have the two principles of narrative." (p.42)
+> "it is not true that the only relationship between the units is one of succession; we can say that the relationship of the units must also be one of transformation. Here we have the two principles of narrative." (p.39)
 
 継起のみでは物語にならない。変換（変形関係）が加わってはじめて物語が成立する。両原理が物語を定義する。
 
 ### 主張 4: 物語と描写は時間性の質によって区別される
 
-> "the opposition of narrative and description on the two kinds of temporality that they [evoke]" (p.42 付近)
+> "the opposition of narrative and description on the two kinds of temporality that they display" (p.39)
 
 描写（description）も時間内にあるが、その時間は性質が異なる。物語の時間は出来事の継起＋変換の時間である。
 
 ### 主張 5: 変換の基本型は否定（対立・矛盾への変形）
 
-> "the changing of one term into an opposite or contradictory one. To simplify matters, let us call this negation. Levi-Strauss and Greimas have put great emphasis on this transformation" (p.42)
+> "the changing of one term into an opposite or contradictory one. To simplify matters, let us call this negation. Levi-Strauss and Greimas have put great emphasis on this transformation" (p.39)
 
 変換の特権的な型は「否定（negation）」——ある項がその対立項・矛盾項へと変わること。ただしこれが唯一の変換ではなく、様態的（modal）・意図的（intentional）変換等も存在する。
 
 ## 4. 方法論
 
-構造主義的物語論（ナラトロジー）。Boccaccio『デカメロン』や Propp が分析した民話（『白鳥雁』）を題材に、物語を構成する不可欠要素を抽出し、要素間の関係（継起・変換）を形式的に分析する。Propp の機能分析、Lévi-Strauss・Greimas の変換概念、Bremond の選択肢分析を批判的に統合し、物語の2原理という一般理論を演繹する。実証研究ではなく理論的・分析的アプローチ。
+構造主義的物語論（ナラトロジー）。Boccaccio『デカメロン』や Propp が分析した民話（『The Swan-geese』）を題材に、物語を構成する不可欠要素を抽出し、要素間の関係（継起・変換）を形式的に分析する。Propp の機能分析、Lévi-Strauss・Greimas の変換概念、Bremond の選択肢分析を批判的に統合し、物語の2原理という一般理論を演繹する。実証研究ではなく理論的・分析的アプローチ。
 
 ## 5. 5段階との対応候補
 

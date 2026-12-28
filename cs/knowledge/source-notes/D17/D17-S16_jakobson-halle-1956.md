@@ -34,7 +34,7 @@
 
 > "Any linguistic sign involves two modes of arrangement. 1) Combination. Any sign is made up of constituent signs and/or occurs only in combination with other signs. ... Hence any actual grouping of linguistic units binds them into a superior unit: combination and contexture are two faces of the same operation. 2) Selection. A selection between alternatives implies the possibility of substituting one for the other, equivalent to the former in one respect and different from it in another. Actually, selection and substitution are two faces of the same operation." (p.60, §II)
 
-> "F. de Saussure states that the former ['in presentia': combination] is based on two or several terms jointly present in an actual series, whereas the latter ['in absentia': selection] connects terms in absentia as members of a virtual mnemonic series." (p.61, §II)
+> "F. de Saussure states that the former [combination] 'is in presentia: it is based on two or several terms jointly present in an actual series,' whereas the latter [selection] 'connects terms in absentia as members of a virtual mnemonic series'." (p.61, §II)
 
 ソシュールの syntagmatic / associative 対を継承し、これを選択（substitution）と結合（contexture）の二操作として再定式化する。全ての言語的発話はこの二つの操作の産物である。
 
@@ -42,7 +42,7 @@
 
 > "We distinguish two basic types of aphasia – depending on whether the major deficiency lies in selection and substitution, with relative stability of combination and contexture; or conversely, in combination and contexture, with relative retention of normal selection and substitution." (p.63, §III, Similarity Disorder 冒頭)
 
-> "Thus the word knife was changed from a free form, capable of occurring alone, into a bound form. ... such aphasics of this type tend to supplant the contextual variants of one word by different terms, each of them specific for the given environment." (p.65, §III)
+> "some aphasics of this type tend to supplant the contextual variants of one word by different terms, each of them specific for the given environment. [...] the word knife was changed from a free form, capable of occurring alone, into a bound form." (p.65, §III)
 
 類似性障害（選択軸の崩壊）の患者は、文脈から切り離された語を理解できず、隣接性にのみ依存する。逆に接触性障害（結合軸の崩壊）の患者は、文を構成できず、単独語に退行する（§IV, p.71-75 — 未引用）。この対称性は、言語の二操作モデルの経験的証拠となる。
 

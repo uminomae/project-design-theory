@@ -61,7 +61,7 @@ grammatical proficiency g(t) を exponential learning process でモデル化。
 
 > "Also casting doubt on the effect of hormones is our finding that girls do not show a decline in learning ability before boys do, despite their earlier age of puberty... Likewise, the critical period cannot be explained by documented developmental changes in working memory, episodic memory, reasoning ability, processing speed, or social cognition (Hakuta et al., 2003; Hartshorne & Germine, 2015; Klindt, Devaine, & Daunizeau, 2017; Morgan-Short & Ullman, 2012; Newport, 1988)." (p.12)
 
-thinking 能力や memory 能力の時間的発達と critical period の 17.4 歳ピンポイント減衰が一致しないことを、供給データと既存文献から確認。"any prior specific hypothesis that we know of" が 17.4 歳を予測できない、と強く述べる。
+thinking 能力や memory 能力の時間的発達と critical period の 17.4 歳ピンポイント減衰が一致しないことを、供給データと既存文献から確認。減衰が子ども期に始まると見る説明、つまり "every prior specific hypothesis that we know of" (pp.12–13) が、この結果と合わない、と強く述べる。
 
 ### 主張 7: Native speaker ですら asymptotic 到達には 30 年かかる
 
@@ -84,10 +84,10 @@ D17 は「言語の発生」領域。本論文の主題は **個体における�
 
 | 段階 | 対応候補 | 強度 | 原文引用 |
 |------|---------|------|---------|
-| 1 場 (Field) | Birth to 17.4 歳の "plateau" 期間。neural/cognitive plasticity の window。Lenneberg 以来の "window" 概念 | 強 | "grammar-learning ability is preserved almost to the crux of adulthood (17.4 years old) and then declines steadily" (Abstract); "a plateau followed by a continuous decline" (p.12) |
+| 1 場 (Field) | Birth to 17.4 歳の "plateau" 期間。neural/cognitive plasticity の window。Lenneberg 以来の "window" 概念 | 強 | "grammar-learning ability [...] is preserved almost to the crux of adulthood (17.4 years old) and then declines steadily" (Abstract); "a plateau followed by a continuous decline" (p.12) |
 | 2 波 (Wave) | L2 exposure の到来と syntax 習得の伝播過程。exponential learning process | 中 | "modeled syntax acquisition as a simple exponential learning process: g(t) = 1 - e^(-∫Erdt)" (p.6, Eq. 1) |
 | 3 縁 (Relation) | L1 と L2 の接触関係。immersion vs non-immersion の環境差が learning rate に与える効果 | 中 | "we modeled a possible developmental change in the learning rate r as a piecewise function" (p.6); 3 群（monolingual / immersion / non-immersion）比較 |
-| 4 渦 (Vortex) | 17.4 歳で learning rate が急落する "sigmoidal decay" の不連続。場の終了と新しい構造の立ち上がり | 中-強 | "the best-fitting model (R² = 0.89) involved a rate change beginning at 17.4 years" (p.7); "a sharply defined critical period" (p.1); Fig. 4E |
+| 4 渦 (Vortex) | 17.4 歳で learning rate が急落する "sigmoidal decay" の不連続。場の終了と新しい構造の立ち上がり | 中-強 | "the best-fitting model (R² = 0.89) involved a rate change beginning at 17.4 years" (p.7); "a sharply-defined critical period" (p.1); Fig. 4E |
 | 5 束 (Bundle) | なし。本論文は 個人レベル の学習軌跡を扱い、集合的「束」を論じていない | なし | -- |
 
 **判定基準**:

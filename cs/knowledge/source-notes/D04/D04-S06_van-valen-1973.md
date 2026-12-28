@@ -17,11 +17,11 @@
 
 ## 2. 要旨（読んだ内容に基づく）
 
-Van Valen は 25,000 を超える化石分類群（subtaxa）の survivorship curve（生存曲線）を対数縦軸でプロットし、ほぼ全ての群で曲線がほぼ直線になることを示した。これは「ある均質な分類群について、絶滅確率がその分類群の年齢に依存せず、確率的に一定」であることを意味する。著者はこれを「絶滅の法則（the Law of Extinction）」と呼び、進化生物学における「法則」と呼べる経験的規則性として提示する。さらにこの法則を説明する仮説として「Red Queen の仮説」を提唱する。これは生物の有効環境（effective environment）が常に劣化しており、各種は他種との相互作用（捕食・寄生・競争）の中で絶え間なく適応進化を続けてもなお、現状のフィットネスを維持するに留まる、という非マルコフ的で zero-sum game に類した動学を主張するものである。仮説は、相利共生がまれであること、分子進化速度がほぼ一定であることなど、いくつかの観察された現象を統一的に説明する。
+Van Valen は 25,000 を超える化石分類群（subtaxa）の survivorship curve（生存曲線）を対数縦軸でプロットし、ほぼ全ての群で曲線がほぼ直線になることを示した。これは「ある均質な分類群について、絶滅確率がその分類群の年齢にほぼ依存せず、確率的に一定」であることを意味する。著者はこれを「絶滅の法則（the Law of Extinction）」と呼び、進化生物学における「法則」と呼べる経験的規則性として提示する。さらにこの法則を説明する仮説として「Red Queen の仮説」を提唱する。これは生物の有効環境（effective environment）が常に劣化しており、各種は他種との相互作用（捕食・寄生・競争）の中で絶え間なく適応進化を続けてもなお、現状のフィットネスを維持するに留まる、という非マルコフ的で zero-sum game に類した動学を主張するものである。仮説は、相利共生がまれであること、分子進化速度がほぼ一定であることなど、いくつかの観察された現象を統一的に説明する。
 
 ## 3. 主要主張（原文引用付き）
 
-### 主張 1: 絶滅の法則 — 群ごとに絶滅率は年齢に依存せず一定
+### 主張 1: 絶滅の法則 — 群ごとに絶滅率は年齢にほぼ依存せず一定
 
 > "All groups for which data exist go extinct at a rate that is constant for a given group. When this is recast in ecological form (the effective environment of any homogeneous group of organisms deteriorates at a stochastically constant rate), no definite exceptions exist although a few are possible." (p.1, Abstract)
 
@@ -37,7 +37,7 @@ Van Valen は 25,000 を超える化石分類群（subtaxa）の survivorship cu
 
 ### 主張 3: 絶滅率の単位「macarthur (ma)」の導入
 
-> "I propose a general unit of rates for phenomena which can be treated as discrete. A macarthur (ma) is the rate at which the probability of an event per 500 years is 0.5. … With respect to extinction, one macarthur (Ω) is the rate of extinction giving a half-life of 500 years." (p.12)
+> "I propose a general unit of rates for phenomena which can be treated as discrete. A macarthur (ma) is the rate at which the probability of an event per 500 years is 0.5. … With respect to extinction, one macarthur is the rate of extinction (Ω) giving a half-life of 500 years." (p.12)
 
 著者は離散現象（絶滅・起源・分子置換）の比較に共通の単位 macarthur を導入し、Robert MacArthur に献名する（注 19 で MacArthur が定数絶滅の発見の二週間後に 42 歳で亡くなったことに触れている、p.23）。
 
@@ -47,7 +47,7 @@ Van Valen は 25,000 を超える化石分類群（subtaxa）の survivorship cu
 
 > "We can consider the situation in terms of an ensemble of mutually incompatible optima. It is selectively advantageous for a prey or host (including plants) to decrease its probability of being eaten or parasitized. It is often selectively advantageous for a predator or parasite species, … to increase its expected rate of capture of food. It is selectively advantageous for a competitor for resources in short supply … both to increase its own effect on its competitors and to decrease the effect of its competitors on itself." (p.17)
 
-> "Most species will be able to recoup their loss, more or less while it occurs, but in doing so they jointly produce another disadvantage v for the average species. This process of successive overlapping decrements of v may continue indefinitely. Species at least locally new may replace those for which the level of environmental deterioration has been too great." (p.17)
+> "Most species will be able to recoup their loss, more or less while it occurs, but in doing so they jointly produce another disadvantage of v for the average species. This process of successive overlapping decrements of v may continue indefinitely. Species at least locally new may replace those for which the rate of environmental deterioration has been too great." (p.17)
 
 種は他種の応答により常に「損失を取り戻すために走り続ける」状態に置かれ、それでもなお全体としては環境劣化が進行する、という非マルコフ的動学を著者は方程式 (2) `φ ≡ dF/dt = m(w−v)` で定式化する（p.17）。
 
@@ -99,7 +99,7 @@ Red Queen は、King-Jukes (1969) の「非ダーウィン的進化」で問題�
 
 - 本稿の射程は「化石記録に残る絶滅分類群の survivorship 統計」と「それを説明する選択動学的仮説」に限定される。
 - 著者は明示的に **Red Queen は「law of extinction の十分条件的な説明」であって、個体レベルの絶滅メカニズムから演繹的に導出されたものではない** と注記する：「The Red Queen's Hypothesis is a sufficient explanation of the law of extinction but not one that is yet derivable with confidence from lower-level knowledge of the causes of individual extinctions and the nature of species interactions. There may be other sufficient explanations" (p.19)。創造論への接続を考える際にも、Red Queen を「証明された機構」として扱うのは過剰である。
-- mutualism を「進化的にはほぼ無視できる」とする評価（p.21）は著者自身が "She does not consider other cases where mutualism is so great that the mutualists function as an evolutionary unit, as with lichens and perhaps chloroplasts. She considers the usual contrary view to be a result of wishful thinking, the imposition of human values on nonhuman processes." と断言的に書いており、現代の symbiogenesis / holobiont 研究との緊張関係がある。
+- mutualism を「進化的にはほぼ無視できる」とする評価（p.21）は著者自身が "although she does not consider other cases where mutualism is so great that the mutualists function as an evolutionary unit, as with lichens and perhaps chloroplasts. She considers the usual contrary view to be a result of wishful thinking, the imposition of human values on nonhuman processes." と断言的に書いており、現代の symbiogenesis / holobiont 研究との緊張関係がある。
 - Macarthur 単位 (ma) は本稿独自の提案で、その後の文献での採用は限定的。引用時には注釈が要る。
 - pp.26-30 は References 部分中心のため未読。本文の論理は pp.1-25 で完結している。
 

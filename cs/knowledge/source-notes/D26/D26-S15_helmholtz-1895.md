@@ -17,13 +17,13 @@
 
 ## 2. 要旨（読んだ内容に基づく）
 
-Helmholtz は、音楽理論を抽象的数理 (Pythagoras 的整数比) からではなく、**生理音響学 (physiological acoustics)** — 耳・聴覚神経が振動をどう感覚として分析するか — から基礎づけることを目指す。中核命題: **consonance (協和)** は整数比を数学的に美しいからでも文化的規約でもなく、**beat (うなり) の不在** と **combination tone (結合音)** の構造から生理的に説明できる現象である。楽音と雑音の区別は振動の周期性 (periodicity) に還元され、楽音の 3 特性 — loudness (振幅), pitch (周波数), quality/timbre (倍音成分) — を定量化する。Part II は協和・不協和の生理学的分析、Part III は音楽理論への応用 (scale 構成、調性)。Ellis 訳者序は、この著作が「Pythagoras 以来哲学者と音楽家を困惑させてきた問題」 — なぜ単純比 (2:1, 3:2, 4:3, 5:4) が協和を生むのか — を beat 分析と結合音理論で解いたと評価する。Helmholtz は「音楽は純粋感覚と他のいかなる美術よりも密接に結びつく」と論じ、聴覚の生理を美学の基礎層に置く。
+Helmholtz は、音楽理論を抽象的数理 (Pythagoras 的整数比) からではなく、**生理音響学 (physiological acoustics)** — 耳・聴覚神経が振動をどう感覚として分析するか — から基礎づけることを目指す。中核命題: **consonance (協和)** は整数比を数学的に美しいからでも文化的規約でもなく、**beat (うなり) の不在** と **combination tone (結合音)** の構造から生理的に説明できる現象である。楽音と雑音の区別は振動の周期性 (periodicity) に還元され、楽音の 3 特性 — loudness (振幅), pitch (周波数), quality/timbre (倍音成分) — を定量化する。Part II は協和・不協和の生理学的分析、Part III は音楽理論への応用 (scale 構成、調性)。Helmholtz は第二部の振り返り (Chap. XII, p.229) で、Pythagoras が約 2500 年前に出した謎「なぜ協和は小さな整数の比で決まるのか」は、耳が複合音を振り子の振動に分解し、乱れなく続く神経の興奮だけを調和と感じる、という発見で解かれたと書く。序 (p.2) では、音楽はほかのどの芸術よりも純粋な感覚と近くつながると論じ、聴覚の生理を美学の基礎層に置く。
 
 ## 3. 主要主張（原文引用付き）
 
 ### 主張 1: 楽音と雑音は振動の周期性によって区別される
 
-> "The sensation of a musical tone is due to a rapid periodic motion of the sonorous body; the sensation of a noise to non-periodic motions."
+> "The sensation of a musical tone is due to a rapid periodic motion of the sonorous body; the sensation of a noise to non-periodic motions." (Part I, Chap. I, p.8)
 
 この区別は事後的な認知判断でなく、生理学的な刺激特性に還元される。後年の聴覚生理学・音響学の礎。
 
@@ -33,21 +33,21 @@ Helmholtz は、音楽理論を抽象的数理 (Pythagoras 的整数比) から�
 
 ### 主張 3: 音楽理論は感覚の生理に基礎づけられるべきである
 
-> "music stands in a much closer connection with pure sensation than any of the other fine arts."
+> "Music stands in a much closer connection with pure sensation than any of the other arts." (Introduction, p.2)
 
 Helmholtz は音楽を「sensory foundation が compositional rule より fundamental」と位置づける。これは美学的 formalism (数学的整数比が美の本質) への反論であり、後年の psycho-acoustics (Stumpf, Révész), music cognition (Krumhansl, Meyer) へ向かう系譜の起点。
 
 ### 主張 4: 協和問題は beat 分析と combination tone で生理学的に解ける
 
-> "explaining why simple ratios (2:1, 3:2, 4:3, 5:4) produce consonance through beat analysis and combinational tone theory, solving questions 'perplexed philosophers and musicians from the time of Pythagoras.'"
+> "The enigma which, about 2500 years ago, Pythagoras proposed to science [...] 'Why is consonance determined by the ratios of small whole numbers?' has been solved by the discovery that the ear resolves all complex sounds into pendular oscillations" (Chap. XII, p.229)
 
 2 つの音が鳴るとき、倍音同士が近接すると beat (差周波数による音量振動) が発生し、これが ear に「roughness (粗さ)」として感じられる。単純比の 2 音は倍音が重なるため beat が少なく「協和」と感じられる。これが Pythagoras 問題 (なぜ 2:1 と 3:2 が協和的か) への生理学的回答。
 
 ### 主張 5: 本書は 3 部構成で、物理 → 感覚 → 音楽応用と段階的に進む
 
-> "The work systematically progresses from physical phenomena (Part I) through sensory disturbances (Part II) to musical applications (Part III), deliberately accommodating both scientific and musical readership."
+目次では、Part I が「On the Composition of Vibrations」(pp.7–151)、Part II が「On the Interruptions of Harmony」(pp.152–233)、Part III が「The Relationship of Musical Tones」(pp.234–371)。Helmholtz は序で、第一部を "essentially physical and physiological" と書く (Introduction, p.4)。
 
-Helmholtz は natural science (Part I) と music theory (Part III) の橋渡しを physiology/psychology (Part II) に置く。この 3 層構成 自体が「感覚による現象の媒介」という近代科学の哲学的 commitment を表現する。
+第一部が振動の合成・部分音・音色、第二部が結合音・うなり・協和と不協和、第三部が音階と調性という並びで、物理と生理の調べから音楽理論へ進む。
 
 ## 4. 方法論
 
@@ -60,7 +60,7 @@ experimental physiology + 数理音響学 + 音楽理論の統合。Helmholtz �
 | 1 場 (Field) | 音響場 (振動する空気と聴覚器官が結合した物理-生理空間) | 中 | "rapid periodic motion of the sonorous body" + 聴覚器官による受容 |
 | 2 波 (Wave) | 楽音そのものが波 (periodic vibration)。倍音の superposition | 非常に強 | "periodic motion"; 倍音組成としての quality |
 | 3 縁 (Relation) | 倍音同士の近接 (beat) — 境界での相互作用 | 強 | "beats" として定式化された協和/不協和の生理メカニズム |
-| 4 渦 (Vortex) | combination tone (差音・和音) の発生 — 2 音の interaction から第 3 の音が創発 | 強 | "combinational tone theory" |
+| 4 渦 (Vortex) | combination tone (差音・和音) の発生 — 2 音の interaction から第 3 の音が創発 | 強 | 第二部 Chap. VII の題 "Combinational Tones" (pp.152–159) |
 | 5 束 (Bundle) | 楽音の 3 特性 (loudness/pitch/quality) の束、および scale の構造化 | 中 | Part III 音楽理論への応用 (精読外) |
 
 **判定基準についての注記**:

@@ -33,7 +33,7 @@ Langton は「計算 (computation) はどのような物理的条件で自発的
 
 ### 主張 2: CA rule space は λ パラメータで 1 次元的に parametrize でき、λ は quiescent 状態への bias として定義される
 
-> "λ is defined as follows. We pick an arbitrary state s ∈ Σ, and call it the *quiescent* state s_q. Let there be n transitions to this special quiescent state in a transition function Δ. Let the remaining K^N - n transitions in Δ be filled by picking randomly and uniformly over the other K - 1 states in Σ - s_q. Then λ = (K^N - n) / K^N." (§2.1, p. 6)
+> "The λ parameter is defined as follows. We pick an arbitrary state s ∈ Σ, and call it the *quiescent* state s_q. Let there be n transitions to this special quiescent state in a transition function Δ. Let the remaining K^N - n transitions in Δ be filled by picking randomly and uniformly over the other K - 1 states in Σ - s_q. Then λ = (K^N - n) / K^N." (§2.1, p. 6)
 
 λ = 0 は全遷移が s_q に行く最大均質 rule、λ = 1 - 1/K は全状態が等確率に現れる最大不均質 rule。この間の rule を二法 (random-table method, table-walk-through method) で生成し、dynamics の平均的振る舞いを追跡する。
 

@@ -29,7 +29,7 @@
 
 ### 主張 2: 臨界分岐過程が皮質ネットワークの活動伝播を支配している
 
-> "σ = 1.04 ± 0.19 for avalanches starting with a single electrode, and σ = 0.90 ± 0.19 for avalanches starting with more than one electrode (~90,000 avalanches measured)" (Results)
+> "σ = 1.04 ± 0.19 for avalanches starting with a single electrode, and σ = 0.90 ± 0.19 for avalanches starting with more than one electrode (Fig. 7C) (~90,000 avalanches measured; […])" (Results, p.11174)
 
 分岐パラメータ sigma の直接測定値が臨界値 1 に近いことが、約9万回の雪崩計測から示された。シャッフルデータでは sigma が約 0.7 に低下しており、これが真の時間的構造を反映していることが確認された。
 

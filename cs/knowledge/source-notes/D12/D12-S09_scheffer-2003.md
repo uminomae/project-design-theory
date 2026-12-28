@@ -44,13 +44,13 @@
 
 ### 主張 4: ヒステリシス——前進と後退のスイッチ点が異なる
 
-> "the forward and backward switches is known as hysteresis." (p.650)
+> "The difference between forward and backward switches is known as hysteresis." (p.650)
 
 条件が分岐点（F2 等）に達すると「カタストロフィック転換」が起き、元の状態に戻すには条件を逆方向に大きく変えねばならない（ヒステリシス）。状態と条件の関係はなめらかにも不連続にもなりうる。
 
 ### 主張 5: 判定には観測だけでなく実験とモデルが不可欠
 
-> "field observations can provide hints of alternative stable states, [but] experiments and models are essential" (p.648, Abstract)
+> "although, field observations can provide hints of alternative stable states, experiments and models are essential for a good diagnosis" (p.648, Abstract)
 
 野外観測は代替安定状態の手がかりを与えるが、確証には実験とモデルが不可欠。判定戦略は砂漠化・湖沼学・海洋学・気候学で収束しつつある。
 

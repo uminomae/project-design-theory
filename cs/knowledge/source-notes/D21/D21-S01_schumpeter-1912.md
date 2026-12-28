@@ -35,7 +35,7 @@ Schumpeterは発展を経済システムが自ら生み出す変化に限定す�
 
 ### 主張 3: 新結合の遂行が発展の形式と内容である
 
-> "Unser Mann der Tat entzieht einen Teil der Gueter, die in der statischen Wirtschaft, von der wir ausgehen, den statischen Verwendungen, denen sie bisher regelmaessig dienten oder fuer die sie produziert wurden, und verwendet sie anders. Das ist es, was wir unter der Durchsetzung neuer Kombinationen verstehen." (p.158)
+> "Unser Mann der Tat entzieht einen Teil der Gueter, die in der statischen Wirtschaft, von der wir ausgehen, vorhanden sind, den statischen Verwendungen, denen sie bisher regelmaessig dienten oder fuer die sie produziert wurden, und verwendet sie anders. Das ist es, was wir unter der Durchsetzung neuer Kombinationen verstehen." (p.158)
 
 発展の本質は「新結合」すなわち既存の生産手段を従来の用途から引き抜いて新たに組み合わせることにある。具体的には:新しい財の生産、新しい生産方法、新市場の開拓、新しい組織形態(トラスト等)、新しい供給源の獲得が含まれる(p.159)。
 
@@ -47,7 +47,7 @@ Schumpeterは発展を経済システムが自ら生み出す変化に限定す�
 
 ### 主張 5: 企業者の動機は快楽主義では説明できない -- 創造の喜びと行動への衝動
 
-> "Freude am schoepferischen Gestalten einerseits und 'Notwendigkeit der Betaetigung' andererseits." (p.141)
+> "'Freude am schoepferischen Gestalten' einerseits und 'Notwendigkeit der Betaetigung' andererseits." (p.141)
 
 > "Es besteht vielmehr ein Impuls zu stetem Vordringen, ohne jede angebbare Grenze. Er hoert nur auf, wenn die Kraft seines Traegers erschoepft ist oder wenn aeussere Hindernisse sich als unueberwindlich erweisen, niemals infolge satter Befriedigung." (p.146)
 
@@ -62,7 +62,7 @@ Schumpeterの方法は理論経済学に基づく演繹的・概念的分析で�
 | 段階 | 対応候補 | 強度 | 原文引用 |
 |------|---------|------|---------|
 | 1 場 (Field) | 静態的循環 (Kreislauf) -- 変化なく均衡が維持される未分化な経済状態 | 弱 | "Seit sie existiert, schildert die theoretische Oekonomie im Wesen einen stetigen in sich zurueckkehrenden und sich gleichbleibenden Strom des Wirtschaftslebens." (p.101) |
-| 2 波 (Wave) | 行動への衝動 (Tatenlust) と新しい欲求・視野の拡大の出現 -- 静態的均衡を破る「揺れ」としての不満・衝動 | 弱 | "Das Auftreten staerker Wuensche, die Erweiterung des wirtschaftlichen Gesichtskreises muss ploetzlich und in grossem Masse wirksam werden, wenn es zu mehr als bloss anpassender Veraenderung der Wirtschaftsweise in unserm Sinne, also zu wirtschaftlicher Entwicklung fuehren soll." (p.155) |
+| 2 波 (Wave) | 行動への衝動 (Tatenlust) と新しい欲求・視野の拡大の出現 -- 静態的均衡を破る「揺れ」としての不満・衝動 | 弱 | "Das Auftreten starker Wuensche, die Erweiterung des wirtschaftlichen Gesichtskreises muss ploetzlich und in grossem Masse wirksam werden, wenn es zu mehr als bloss anpassender Veraenderung der Wirtschaftsweise in unserm Sinne, also zu wirtschaftlicher Entwicklung fuehren soll." (p.155) |
 | 3 縁 (Relation) | 社会的抵抗 -- 新しい行動と既存秩序の「境界」における摩擦と反応 | 弱 | "Jedes abweichende Verhalten eines Gliedes der sozialen Gemeinschaft begegnet der Missbilligung der uebrigen Glieder." (p.118) |
 | 4 渦 (Vortex) | 企業者 (Unternehmer) -- 個として立ち上がり、新結合を遂行する存在 | 強 | "Unsre Behauptung ist also, dass ein Unternehmer derjenige ist, der neue Kombinationen durchsetzt [...] Der Unternehmer ist unser Mann der Tat auf wirtschaftlichem Gebiete." (p.172) |
 | 5 束 (Bundle) | なし | なし | 第2章の範囲では、複数の企業者や新結合が集合して構造的方向性を形成するという議論は見られない。この主題は第6章（経済危機論）や第7章（全体像）で扱われている可能性がある。 |

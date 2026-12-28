@@ -76,7 +76,7 @@ Waddington は、Drosophila melanogaster の野生型 Edinburgh 系統に対し�
 | 1 場 (Field) | カナリゼーションされた発生系（緩衝された安定状態） | 弱 | "the development of the wild type of an animal is normally more or less efficiently canalised; that is to say it is buffered" (pp.124-125) |
 | 2 波 (Wave) | 環境ストレスによる閾値超越（温度ショックが安定状態を揺るがす） | 弱 | "when pupae of a wild Edinburgh strain, S/WS, were given a temperature shock (4 hours at 40 C.) at 17 to 23 hours after puparium formation, a fair number of crossveinless wings developed, although none appeared under normal conditions" (p.118) |
 | 3 縁 (Relation) | なし | なし | |
-| 4 渦 (Vortex) | 遺伝的同化による新しい安定形質の確立 | 弱 | "the crossveinless character appeared in the normal environment which did not involve such a temperature treatment. It has here become a hereditary character as contrasted with an acquired one" (p.123) |
+| 4 渦 (Vortex) | 遺伝的同化による新しい安定形質の確立 | 弱 | "the crossveinless character appeared in the normal environment which did not involve such a temperature treatment. It has become a hereditary character as contrasted with an acquired one" (p.123) |
 | 5 束 (Bundle) | なし | なし | |
 
 **判定基準に基づく注記**:

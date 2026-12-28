@@ -35,7 +35,7 @@
 
 ### 主張 3: 双対多項式の構成による復元の十分条件
 
-> "to show that f-sharp is unique and is equal to f, it suffices to find a trigonometric polynomial P whose Fourier transform is supported in Omega -- and which matches sgn(f) on supp(f), and has magnitude strictly less than 1 elsewhere." (p.12)
+> "to show that f-sharp is unique and is equal to f, it suffices to find a trigonometric polynomial P whose Fourier transform is supported in Omega [...] and which matches sgn(f) on supp(f), and has magnitude strictly less than 1 elsewhere." (p.12)
 
 復元の成功を保証するために、周波数領域でOmegaにサポートを持ち、信号のサポート上で符号関数に一致し、サポート外で絶対値が1未満となる三角多項式（双対多項式）の存在を示す戦略を用いている。
 
@@ -70,7 +70,7 @@ N=512の数値実験において、理論的な条件よりも緩い条件で高
 | 段階 | 対応候補 | 強度 | 原文引用 |
 |------|---------|------|---------|
 | 1 場 (Field) | なし | なし | --- |
-| 2 波 (Wave) | フーリエ変換による時間-周波数の双対性 | 弱 | "our results are connected to the so-called uncertainty principles which say that it is difficult to localize a signal f both in time and frequency at the same time" (p.9) |
+| 2 波 (Wave) | フーリエ変換による時間-周波数の双対性 | 弱 | "From a certain point of view, our results are connected to the so-called uncertainty principles [...] which say that it is difficult to localize a signal f ∈ C^N both in time and frequency at the same time" (p.9) |
 | 3 縁 (Relation) | スパース性と観測数の境界条件 | 弱 | "|T| <= alpha(M) * (log N)^{-1} * tau*N" (p.7) -- サポートサイズと観測数の境界が復元の成否を分ける |
 | 4 渦 (Vortex) | なし | なし | --- |
 | 5 束 (Bundle) | なし | なし | --- |

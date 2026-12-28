@@ -21,37 +21,39 @@ Schumpeter は、資本主義を「静的な価格競争の均衡」として扱
 
 ## 3. 主要主張（原文引用付き）
 
-> **注記（2026-11-08・#73 の照合）**：主張 2〜5 の「原文引用」四つ（"perpetual disruption…"・"monopolistic gains … incentivize…"・"The entrepreneur's drive…"・"He distinguishes between static monopoly…"）は、同じ Internet Archive の資料の OCR の文字（`_djvu.txt`）で探しても原典に無い。シュンペーターを三人称で語る文で、WebFetch の要約を引用の形で写したものと見られる。原典の第 7 章の鍵の文は「incessantly revolutionizes the economic structure from within, incessantly destroying the old one, incessantly creating a new one」（p.83）と「perennial gale of creative destruction」（p.84）。主張 1 の二つの引用は断片で、原典の文とは照らしていない。主張の中身そのもの（創造的破壊・一時的独占・企業家）は第 7〜8 章の論旨と大きく食い違わないが、下の引用を原典の文として使わないこと。原典で読んだ箇所は `cs/evidence/evidence-D21-economics.md` の 1 節にある。
-
 ### 主張 1: 資本主義は静的均衡でなく、不断に自己を革命する evolutionary process である
 
-> "incessant revolutionizing" through new commodities, production methods, and commercial opportunities.
+> "The essential point to grasp is that in dealing with capitalism we are dealing with an evolutionary process." (p.82)
 
-> "The opening up of new markets, foreign or domestic, and the organizational development...illustrate the same process of industrial mutation" that constantly transforms economic structures.
+> "The opening up of new markets, foreign or domestic, and the organizational development [...] illustrate the same process of industrial mutation—if I may use that biological term—that incessantly revolutionizes the economic structure from within, incessantly destroying the old one, incessantly creating a new one." (p.83)
 
 伝統的 neoclassical economics の「所与のデータの下での最適化」という枠組みでは資本主義の本質を捉えられない。Schumpeter は代わりに「evolutionary economics」を要請する。
 
 ### 主張 2: 資本主義の中核は "perennial gale of creative destruction" である
 
-> "Schumpeter ... experiencing perpetual disruption, which he famously characterizes as a 'perennial gale of creative destruction.'"
+> "This process of Creative Destruction is the essential fact about capitalism." (p.83)
 
-この concept が本書最も有名な contribution で、後年 (Chapter VII) で industrial mutation という表現と並置される。創造と破壊は対立するのでなく、同じ過程の表裏一体の側面として扱われる。
+> "It must be seen in its role in the perennial gale of creative destruction; it cannot be understood irrespective of it or, in fact, on the hypothesis that there is a perennial lull." (p.84)
+
+この concept が本書最も有名な contribution で、同じ第 7 章で industrial mutation という表現と並べられる。創造と破壊は対立するのでなく、同じ過程の表裏一体の側面として扱われる。
 
 ### 主張 3: 革新による一時的 monopoly は資本主義の病理ではなく incentive structure である
 
-> "Schumpeter argues that monopolistic gains from new methods or products actually incentivize the continuous innovation that characterizes capitalism, rather than stifling it."
+> "Thus it is true that there is or may be an element of genuine monopoly gain in those entrepreneurial profits which are the prizes offered by capitalist society to the successful innovator." (p.102)
 
-伝統的 competition 理論は static monopoly (価格固定で出力制限) を問題視するが、Schumpeter はこれと dynamic competition (革新を通じて既存 firm を脅かす) を峻別。革新による monopoly profit は研究開発への投資を誘引する必要的 reward。
+伝統的 competition 理論は static monopoly (価格固定で出力制限) を問題視するが、Schumpeter はこれと dynamic competition (革新を通じて既存 firm を脅かす) を峻別。革新による利潤に含まれうる独占の利得は、成功した革新者に資本主義の社会が出す賞の一部として置かれ、その量・移ろいやすさ・過程の中での働きから別の類のものとされる (p.102)。
 
 ### 主張 4: Entrepreneur こそが資本主義の真の駆動因である
 
-> "The entrepreneur's drive to accumulate capital and invest in new methods constitutes capitalism's true competitive mechanism."
+> "The fundamental impulse that sets and keeps the capitalist engine in motion comes from the new consumers' goods, the new methods of production or transportation, the new markets, the new forms of industrial organization that capitalist enterprise creates." (p.83)
+
+第 7 章のこの文は、駆動因を「capitalist enterprise」が作る新しいものに置いていて、entrepreneur の語は使っていない。
 
 経済学の homo economicus が最適化者であるのに対し、Schumpeter の entrepreneur は「新結合 (new combination) を実行する者」であり、市場均衡を内側から破壊する存在。本書の先行書 *Theory of Economic Development* (1911/1934) で既に定式化された概念を受け継ぐ。
 
 ### 主張 5: Static monopoly と dynamic competition の区別
 
-> "He distinguishes between static monopoly—which restricts output—and dynamic competition where firms constantly threaten established positions through superior innovations."
+> "[...] it is not that kind of competition which counts but the competition from the new commodity, the new technology, the new source of supply, the new type of organization [...]—competition which commands a decisive cost or quality advantage and which strikes not at the margins of the profits and the outputs of the existing firms but at their foundations and their very lives." (p.84)
 
 この区別は現代の competition policy (antitrust) への重大な示唆。Amazon/Google のような巨大 tech firm への規制議論でも 2010 年代以降 Schumpeter 的視点が再浮上する。
 
@@ -63,10 +65,10 @@ Schumpeter は、資本主義を「静的な価格競争の均衡」として扱
 
 | 段階 | 対応候補 | 強度 | 原文引用 |
 |------|---------|------|---------|
-| 1 場 (Field) | 資本主義のマクロ経済空間 (market + institution + technology space) | 中 | "economic structures" (Ch VII) |
-| 2 波 (Wave) | "incessant revolutionizing" の周期的波動、景気循環 | 強 | "incessant revolutionizing" |
-| 3 縁 (Relation) | 新旧技術・新旧 firm の境界 (competitive frontier) | 強 | "firms constantly threaten established positions through superior innovations" |
-| 4 渦 (Vortex) | creative destruction の螺旋的過程 (破壊と創造が絡み合う回転) | 非常に強 | "perennial gale of creative destruction" |
+| 1 場 (Field) | 資本主義のマクロ経済空間 (market + institution + technology space) | 中 | "the economic structure" (p.83) |
+| 2 波 (Wave) | 経済の構造を内側から絶えず革命する過程 (incessantly revolutionizes) の周期的波動、景気循環 | 強 | "incessantly revolutionizes the economic structure from within" (p.83) |
+| 3 縁 (Relation) | 新旧技術・新旧 firm の境界 (competitive frontier) | 強 | "strikes not at the margins of the profits and the outputs of the existing firms but at their foundations and their very lives" (p.84) |
+| 4 渦 (Vortex) | creative destruction の螺旋的過程 (破壊と創造が絡み合う回転) | 非常に強 | "perennial gale of creative destruction" (p.84) |
 | 5 束 (Bundle) | entrepreneur による「新結合」— 新技術・市場・組織・原料・労働の束 | 非常に強 | entrepreneur が new combination を実行する、という Schumpeter の中核概念 |
 
 **判定基準についての注記**:
@@ -83,6 +85,7 @@ Schumpeter は、資本主義を「静的な価格競争の均衡」として扱
 - Schumpeter の creative destruction は主に technological innovation に focus し、social-political innovation (民主主義の革新、制度改革) への応用は弱い。
 - entrepreneur を lone hero として描く傾向は、現代の team-based innovation, open innovation, collective creativity との整合性に課題を残す (D22-S02 Nonaka 1996, D22-S10 Gersick 1988 等と対比)。
 - "monopoly は innovation incentive として必要" という主張は、現代の tech giant (Amazon, Google, Meta) の market power 議論で再浮上するが、Schumpeter 自身は scale の threshold について具体的 guidance を残さない。
+- 引用の頁は Internet Archive の資料（表紙の裏に SECOND EDITION とある版）の頁。初版の頁と同じかは確かめていない。
 - 本 source-note は Part II Chapter VII-VIII が中心で、Part III (Socialism) と Part IV (Democracy) の精読を欠く。
 
 ## 7. 未読解セクション（部分読解の場合）

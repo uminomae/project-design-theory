@@ -12,7 +12,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D22-busin
 
 この記録の文責は Claude にあります。ここで扱う原典を、pjdhiro は読んでいません。記録の中に pjdhiro の言葉が出てくるときは、Claude の要約を読んだ感想です。
 
-経営学の論の多くは、組織や集まりが、それまでの安定を崩す出来事にぶつかり、それを取り込んで新しい形に落ち着く過程を書いています。野中らは、暗黙知と形式知、秩序とカオスのような相反する組を挙げ、揺らぎがもたらす「breakdown」と危機感を、知識が生まれる条件に数えています。Tuckman は、小集団が対人の対立を経て規範をつくる順を書き、Gersick は、締切の中間点で古いやり方を捨てる転換を書いています。March は、探索と活用のどちらかに偏ると、未熟な案が散らばるか、最適でない安定に閉じ込められると書いています。Weick の Mann Gulch の分析は、意味と役割が一緒に崩れて統合に至らなかった例と、火で火から逃げるという逆向きの手で生き延びた例を、同じ出来事の中に並べています。一方、デザイン思考とエフェクチュエーションは、衝突をそれほど前に出さずに書いています。
+経営学の論の多くは、組織や集まりが、それまでの安定を崩す出来事にぶつかり、それを取り込んで新しい形に落ち着く過程を書いています。野中らは、暗黙知と形式知、秩序とカオスのような相反して見える組を挙げ、揺らぎがもたらす「breakdown」と危機感を、知識が生まれる条件に数えています。Tuckman は、小集団が対人の対立を経て規範をつくる順を書き、Gersick は、締切の中間点で古いやり方を捨てる転換を書いています。March は、探索と活用のどちらかに偏ると、未熟な案が散らばるか、最適でない安定に閉じ込められると書いています。Weick の Mann Gulch の分析は、意味と役割が一緒に崩れて統合に至らなかった例と、火で火から逃げるという逆向きの手で生き延びた例を、同じ出来事の中に並べています。一方、エフェクチュエーションは、衝突をそれほど前に出さずに書いています。デザイン思考は、失敗を過程に含めますが、衝突がなぜ欠かせないかは論じていません。
 
 この分野には、2026-03-18 に LLM が生成した旧報告（「30 領域調査報告」の経営学の日本語版・英語版・プレゼン版）がありました。原典と合わない所が見つかったので、2026-11-10 に公開をやめ、この記録に置き換えました。この記録は、旧報告が取り上げた論を、原典の本文で確かめ直したものです。旧報告のどの記述が変わったかは、論ごとの節の「旧報告から変わったこと」に書きました。
 
@@ -37,15 +37,15 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D22-busin
 | 論 | 対立 | 衝突 | 統合／新たな安定、または統合に至らずにどう終わったか | 論の微細さ | 照合の状態 |
 |---|---|---|---|---|---|
 | 1. 野中ら：組織的知識創造（1996・2000） | 暗黙知と形式知。秩序とカオス、個と他など、相反して見える組 | 外からの変化や上からの難題（揺らぎ）が入り、ルーチン・習慣・認知の枠組みが「breakdown」し、危機感が生まれる | 対話で概念が生まれ、正当化を経て原型になる。原型は他の部署や階層へ移り、次のサイクルを始める。至らない形として、集団思考と過去の成功への過剰適応が挙がる（1996）。2000 年の論文は、完全な無秩序に落ちることを挙げる | 組織とプロジェクトの単位。数か月から数年 | 本文照合済（1996・2000。2000 は博物館の研究計画のサイトの写し） |
-| 2. デザイン思考（d.school 2010・Brown 2008） | 利用者の望み・技術の実現性・事業の成り立ち。問題の中の、ときに矛盾する面 | 試作をテストし、早く安く失敗する。問題の枠づけそのものが誤っていたと分かることもある | 二者択一でなく、矛盾する面を見たうえで新しい解をつくる。実装に至る。至らない形は、読んだ範囲に書かれていない | プロジェクトの単位。週から月 | 本文照合済 |
-| 3. Tuckman（1965）・Tuckman & Jensen（1977） | 集団の中の対人の問題。課題の要求と、それへの情緒的な反発 | 対人の問題をめぐる対立と二極化（storming） | 抵抗が乗り越えられ、まとまりの感覚・新しい基準・新しい役割が生まれる（norming）。役割が柔軟になり課題に力が向く（performing）。1977 年に解散（adjourning）を足した。至らない形として、看護学生の集団では集団内の対立がほとんど見られなかったという報告がある（1977。未照合の写しで読んだ） | 小集団。数週から数か月 | 本文照合済（1965）・未照合（上げた人の分からない写しで読んだ。1977 は大学の教員の置き場の打ち直し） |
-| 4. Gersick（1988） | 初回の会合で決まった枠組みと、期限・外部の要求 | 暦の中間点で、古い型を捨て、外の相手と関わり直す | 第一局面で揉めたチームほど、中間点の会合が協働の山になり、合意した計画で第二局面の慣性に入る。至らない形として、中間点でも意見が割れたままの一チームは、リーダーが集団を解散し、案を一人で決めた | プロジェクトチーム。数日から数か月 | 本文照合済 |
+| 2. デザイン思考（d.school 2010・Brown 2008） | 利用者の望み・技術の実現性・事業の成り立ち。問題の中の、ときに矛盾する面 | 試作をテストし、早く安く失敗する。問題の枠づけそのものが誤っていたと分かることもある | 二者択一を生む分析に頼るだけでなく、ときに矛盾する面も見たうえで新しい解をつくる。実装に至る。至らない形は、読んだ範囲に書かれていない | プロジェクトの単位。週から月 | 本文照合済 |
+| 3. Tuckman（1965）・Tuckman & Jensen（1977） | 集団の中の対人の問題。課題の要求と、それへの情緒的な反発（療法・訓練の集団の課題で目立つ） | 対人の問題をめぐる対立と二極化（storming） | 抵抗が乗り越えられ、まとまりの感覚・新しい基準・新しい役割が生まれる（norming）。役割が柔軟になり課題に力が向く（performing）。1977 年に解散（adjourning）を足した。至らない形として、看護学生の集団では集団内の対立がほとんど見られなかったという報告がある（1977。未照合の写しで読んだ） | 小集団。数時間の実験集団から一年ほどの療法集団まで | 本文照合済（1965）・未照合（上げた人の分からない写しで読んだ。1977 は大学の教員の置き場の打ち直し） |
+| 4. Gersick（1988） | 初回の会合で決まった枠組みと、期限・外部の要求 | 暦の中間点で、古い型を捨て、外の相手と関わり直す | 課題をやり遂げたチームは、第一局面でどれだけ言い争ったかにかかわらず、中間点で計画に合意し、その計画で第二局面の慣性に入る。第一局面で揉めたチームでは、中間点の会合が協働の山になった。至らない形として、中間点でも意見が割れたままの一チームは、リーダーが集団を解散し、案を一人で決めた | プロジェクトチーム。数日から数か月 | 本文照合済 |
 | 5. March（1991） | 探索（新しい可能性）と活用（既知の確かさ） | 短期と長期、個人の知と組織の知の利得がぶつかる。組織のコードは、コードから外れた人からしか学べない | 学びの遅い人や人の入れ替わりが多様さを保ち、コードの知が上がる。至らない形は二つ。探索だけだと未熟な案が多すぎて散る。活用だけだと最適でない安定した均衡に閉じ込められる | 組織学習のモデル（シミュレーション） | 本文照合済 |
-| 6. Weick（1993）Mann Gulch | 消防隊の役割の体系と意味の枠組み。その枠に合わない火事の展開 | 意味と、意味を立て直す手段が一緒に崩れる（cosmology episode）。「道具を捨てろ」に従えない | 統合に至らない形として、役割構造が解体し、パニックの中で 13 人が亡くなった。生き延びた形として、隊長は唯一の逃げ道の真ん中に見える場所で火を放ち（escape fire）、その焼け跡に伏せた。二人は小集団を崩さずに尾根の割れ目を抜けた。分かれ目として、即興・頭の中の役割体系・知恵の態度・敬意ある相互作用の四つが挙がる | 十数人の小集団。数十分 | 本文照合済（再録版） |
-| 7. Sarasvathy（2001）エフェクチュエーション | 予測の論理（causation）と制御の論理（effectuation）。ただし著者は、二つが同時に重なって働くと書く | 予期せぬ偶然を活かす。衝突は前には出ていない | 手持ちの手段と、関わる人の約束から、企業や市場がつくられる。至らない形は、読んだ範囲に書かれていない | 起業家の意思決定。個人から市場まで | 本文照合済（画像の写し） |
+| 6. Weick（1993）Mann Gulch | 消防隊の役割の体系と意味の枠組み。その枠に合わない火事の展開 | 意味と、意味を立て直す手段が一緒に崩れる（cosmology episode）。「道具を捨てろ」と言われると、自分たちは何者かという問いになる。焼け跡に伏せろという命令には誰も従わなかった | 統合に至らない形として、役割構造が解体し、パニックの中で 13 人が亡くなった。生き延びた形として、隊長は、隊員に見えている唯一の逃げ道の真ん中に見える場所で火を放ち（escape fire）、その焼け跡に伏せた。二人は小集団を崩さずに尾根の割れ目を抜けた。崩れにくくする見込みのある源として、即興・頭の中の役割体系・知恵の態度・敬意ある相互作用の四つが提案される | 十数人の小集団。数十分 | 本文照合済（再録版） |
+| 7. Sarasvathy（2001）エフェクチュエーション | 予測の論理（causation）と制御の論理（effectuation）。ただし著者は、二つが同時に重なって働きうると書く | 予期せぬ偶然を活かす。衝突は前には出ていない | 手持ちの手段と、関わる人の約束から、企業や市場がつくられる。失敗は、避けるのでなく扱うものとして書かれ、causation に比べて、失敗するなら早く、または少ない投資で失敗する、という命題が置かれる。企業や市場がつくられずに終わる過程は、読んだ範囲に書かれていない | 起業家の意思決定。個人から市場まで | 本文照合済（画像の写し） |
 | 8. Scharmer：U 理論（著者側の要約版 2007） | 過去のパターン（downloading）と、出現しつつある未来 | 下る側の内なる敵（判断・冷笑・恐れの声）。底で、要らないものを手放す閾値 | 手放したあとに、来るものを迎え入れる（presencing）。結晶化・試作を経て実践になる。至らない形として、上る側の三つの敵（反射的な行動・行動しない分析・源につながらない話）が挙がる | 個人・チーム・社会。会話から社会変革まで | 本文照合済（要約版のみ） |
 
-ここまでで見えたことを、見立てとして書きます。本文で確かめられた八つの論のうち、六つ（野中・デザイン思考・Tuckman・Gersick・March・Weick）は、安定を崩す出来事や外れたものを過程の中に置き、それとのぶつかりを経て新しい形に至る書き方をしています。統合に至らない形も、四つの論（野中・Gersick・March・Weick）が原典の中に書いています。Gersick の「解散して一人で決めた」、March の「散る」と「閉じ込められる」、Weick の「解体」は、並べ方の三つ（統合・片方の勝利・そのほかの至らない形）のどれに当たるかを見る材料になりそうです。一方、Tuckman の第三段階は調和を重んじて課題の対立を避けると書かれ、エフェクチュエーションは衝突を前に出していません。
+ここまでで見えたことを、見立てとして書きます。本文で確かめられた八つの論のうち、五つ（野中・デザイン思考・Tuckman・Gersick・March）は、安定を崩す出来事や外れたものを過程の中に置き、それとのぶつかりを経て新しい形に至る書き方をしています。Weick は、役割と意味が一緒に崩れて 13 人が亡くなった過程と、崩れにくくする四つの源の提案を書いています。Scharmer は、判断・冷笑・恐れの声を敵として置きますが、取り込むのか退けるのかは要約版から読み分けられません。統合に至らない形も、四つの論（野中・Gersick・March・Weick）が原典の中に書いています。表では、Scharmer の上る側の三つの敵と、Tuckman & Jensen（1977。未照合の写し）の報告も、至らない形として並べました。Gersick の「解散して一人で決めた」、March の「散る」と「閉じ込められる」、Weick の「解体」は、並べ方の三つ（統合・片方の勝利・そのほかの至らない形）のどれに当たるかを見る材料になりそうです。一方、Tuckman の第三段階は調和を重んじて課題の対立を避けると書かれ、課題への情緒的な反発は、知的で非個人的な課題ではずっと見えにくいとも書かれています。Gersick には、先に対立なしに成果を出し始めたチームもあります。エフェクチュエーションは衝突を前に出していません。
 
 ## 論ごとの節
 
@@ -55,7 +55,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D22-busin
 
 **一次情報**：
 
-- Nonaka, I., Umemoto, K. & Senoo, D. (1996). From information processing to knowledge creation: A paradigm shift in business management. *Technology in Society* 18(2), 203–218. DOI 10.1016/0160-791X(96)00001-2。台帳に行がある。OA の写し http://www.sietmanagement.fr/wp-content/uploads/2016/04/nonaka-1996.pdf 。出版社（Elsevier）の誌面の写しで、置き場は教科書『Systèmes d'information et Management』の付属サイト（発行の責任者はモンペリエ大学の名誉教授で教科書の共著者、連絡先は同じ大学の研究所。2026-11-09 にサイトの法定表示で確かめた）。権利は未確認。教員の教育用の置き場の写しとして扱う（調べ方の計画と規約「規約で決めたこと」文学・文芸学・人類学・民族学の行）。読んだ頁：pp.205–216。
+- Nonaka, I., Umemoto, K. & Senoo, D. (1996). From information processing to knowledge creation: A paradigm shift in business management. *Technology in Society* 18(2), 203–218. DOI 10.1016/0160-791X(96)00001-2。台帳に行がある。OA の写し http://www.sietmanagement.fr/wp-content/uploads/2016/04/nonaka-1996.pdf 。出版社（Elsevier）の誌面の写しで、置き場は教科書『Systèmes d'information et Management』の付属サイト（発行の責任者はモンペリエ大学の名誉教授で教科書の共著者、連絡先は同じ大学の研究所。2026-11-09 にサイトの法定表示で確かめた）。権利は未確認。教員の教育用の置き場の写しとして扱う（調べ方の計画と規約「規約で決めたこと」文学・文芸学・人類学・民族学の行）。2026-12-28 に開いて確かめた（16 頁。1 頁目に誌名・巻号・pp.203–218）。読んだ頁：pp.205–216。
 - Nonaka, I., Toyama, R. & Konno, N. (2000). SECI, Ba and leadership: a unified model of dynamic knowledge creation. *Long Range Planning* 33(1), 5–34. DOI 10.1016/S0024-6301(99)00115-6。台帳に行がある。はじめは、利用者が編集する wiki（pbworks の個人の wiki、Agile Consortium）に置かれた写し https://agileconsortium.pbworks.com/f/Nonaka_etal_2000_SECI.pdf で読んだ。2026-11-09 に、ノルウェー技術博物館の研究計画「Tingenes metode」のサイトの文献の一覧に置かれた出版社（Elsevier）の誌面 https://tingene.tekniskmuseum.no/images/PDF/Litteratur_MK/SECI_Ba_and_Leadership_a_Unified_Model.pdf （30 面、頁の頭に誌名と頁）を取り、下の語が同じ頁（p.7・p.14・pp.26–27）にあることを確かめた。公的な機関のサイトに置かれた写しは、匿名の個人の写しと違い、本文照合済として採る（pjdhiro 2026-11-09。調べ方の規約 §3）。権利は未確認。読んだ頁：p.7・pp.13–14・pp.26–28。
 - 書誌は二本とも Crossref と PDF の表紙で一致した。
 
@@ -63,15 +63,15 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D22-busin
 
 **原典に書いてあること**：
 
-- 5 フェーズは 1996 年の論文の p.213〜215 にある。「暗黙知の共有」から始まり（p.213）、概念の創出（p.213）、正当化（p.214）、原型（archetype）づくり（p.214）、知識の cross-leveling（p.215）へ進む。p.214 の図 4 の出典は「Nonaka & Takeuchi (1995), p.84」。
+- 5 フェーズは 1996 年の論文の p.213〜215 にある。たいてい「暗黙知の共有」から始まり（p.213）、概念の創出（p.213）、正当化（p.214）、原型（archetype）づくり（p.214）、知識の cross-leveling（p.215）へ進む。p.214 の図 4 の出典は「Nonaka & Takeuchi (1995), p.84」。
 - cross-leveling は、原型になった概念が、階層の上下や部署の境を越えて移り、「thereby starting new cycles of knowledge creation」（p.215）。
 - 揺らぎは「a change that is hard to predict」で、それが入ると、組織の人は「a "breakdown" of routines, habits, or cognitive frameworks」と、続く混乱に向き合い、危機感が生まれる（1996 p.211）。この秩序がカオスから生まれる現象を創造的カオスと呼ぶ（p.212）。
 - 2000 年の論文は、知識は「two seemingly antithetical concepts」（秩序とカオス、暗黙と形式、自己と他者など）を通る螺旋（spiral）の中でつくられ、それを導く鍵は「dialectical thinking, which transcends and synthesises such contradictions」と書く（p.7）。
-- 創造的カオスは、リーダーが難しい目標を出して危機感を呼ぶ意図的なカオスで、人はルーチンの崩れを経験する。リーダーは、組織が「complete disorder」に落ちないように導く（2000 pp.26–27）。プリウスの開発では、燃費 50% 改善の案を経営陣が退けて 100% を求め、チームが混乱した末にハイブリッド車を開発した（p.27）。
+- 創造的カオスは、リーダーが難しい目標やあいまいなビジョンを出して危機感を呼ぶ意図的なカオスで、人はルーチンの崩れを経験する。リーダーが、組織が「complete disorder」に落ちないように導くことが大事だと書く（2000 pp.26–27）。プリウスの開発では、燃費 50% 改善の案を経営陣が退けて 100% を求め、チームが混乱した末にハイブリッド車を開発した（p.27）。
 - 日本型の知識創造は「group think」と「overadaptation to the past success」に陥りうる（1996 pp.215–216）。
 - ba は「originally proposed by the Japanese philosopher Kitaro Nishida and was further developed by Shimizu」とされ、「a shared context in which knowledge is shared, created and utilised」と定義される（2000 p.14）。1996 年の論文は、共同化の起点を相互作用の「field」と書く（p.205）。
 
-**対立・衝突・統合の読み**：原典は、相反する組（対立）、揺らぎによるルーチンの崩れと危機感（衝突）、弁証法的な総合（統合）、原型と cross-leveling（新たな安定）を、どれも本文で書いています（弁証法的な総合は 2000 年の論文 p.7）。衝突は過程の外の阻害ではなく、知識創造の条件に数えられています。至らない形も、集団思考・過去の成功への過剰適応（1996）と、完全な無秩序（2000）として書かれています。ここまでは原典に書いてあることで、これを5段階のどこに当てるかは Claude の読み替えになるので、定義が決まるまで保留します。
+**対立・衝突・統合の読み**：原典は、相反して見える組（対立）、揺らぎによるルーチンの崩れと危機感（衝突）、弁証法的な総合（統合）、原型と cross-leveling（新たな安定）を、どれも本文で書いています（弁証法的な総合は 2000 年の論文 p.7）。衝突は過程の外の阻害ではなく、知識創造の条件に数えられています。至らない形も、集団思考・過去の成功への過剰適応（1996）と、完全な無秩序（2000）として書かれています。ここまでは原典に書いてあることで、これを5段階のどこに当てるかは Claude の読み替えになるので、定義が決まるまで保留します。
 
 **旧報告から変わったこと**：
 
@@ -90,19 +90,19 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D22-busin
 
 **一次情報**：
 
-- Hasso Plattner Institute of Design at Stanford (2010). *An Introduction to Design Thinking: Process Guide*. 台帳に行がある。手元の PDF（6 頁）。読んだ頁：pp.1–6。
+- Hasso Plattner Institute of Design at Stanford (2010). *An Introduction to Design Thinking: Process Guide*. 台帳に行がある。読者が開けるのは http://web.stanford.edu/~mshanks/MichaelShanks/files/509554.pdf （発行元のスタンフォード大学の教員の頁に置かれた写し。6 頁。2026-12-28 にブラウザで開け、表紙の題と発行元の名を確かめた。2026-12-25 の調べで、手元の PDF と SHA-1 が一致）です。権利は未確認。手元の PDF（6 頁）で読みました。発行年は PDF の面に無く、2010 はファイルの作成日（2010-11）から取った年です。読んだ頁：pp.1–6。
 - Brown, T. (2008). Design thinking. *Harvard Business Review* 86(6), 84–92（抜き刷り R0806E）。台帳に行がある。手元の PDF は抜き刷りで、readings.design（上げた人の分からない読み物の一覧のサイト）の写しとバイト単位で同じ。確かめ先は、著者が率いた IDEO のサイトに置かれていた誌面（pp.84–92。Wayback の記録 2008-12-02、http://www.ideo.com/images/uploads/news/pdfs/IDEO_HBR_Design_Thinking_08.pdf ）に差し替えた。著者の側の写しとして扱う（調べ方の規約 §5-8。権利は未確認）。下の頁は誌面の頁で、括弧に抜き刷りの頁を添える。読んだ頁：誌面の pp.86–88（抜き刷りの pp.2–4）。
-- Akiike, A. & Ichikohji, T. (2021). What are the requirements for design thinking articles? *Annals of Business Administrative Science* 20(6), 197–209. DOI 10.7880/abas.0210930a。台帳に行がある。手元の PDF。経営学の雑誌でデザイン思考がどう研究されてきたかのレビューで、要旨は、近年の実証研究が Brown（2009）と Martin（2009）に拠り、利用者中心と実験を論じている、とまとめる（p.197）。5段階との対応には使っていない。
+- Akiike, A. & Ichikohji, T. (2021). What are the requirements for design thinking articles? *Annals of Business Administrative Science* 20(6), 197–209. DOI 10.7880/abas.0210930a。台帳に行がある。手元の PDF。主要な経営学の雑誌でデザイン思考がどう研究されてきたかのレビューで、要旨は、いちばん新しい実証研究が Brown（2009）と Martin（2009）に拠り、実践と道具とともに、利用者中心と実験を論じている、とまとめる（p.197）。5段階との対応には使っていない。
 
 **照合の状態**：本文照合済（Brown は 2026-11-09 に、著者の側の写しの誌面で語を確かめ直した）。
 
 **原典に書いてあること**：
 
-- Brown は、優れたデザイン思考者の特徴に「integrative thinking」を挙げ、二者択一の分析に頼るだけでなく、「the salient—and sometimes contradictory—aspects of a confounding problem」を見て、今ある案を越える新しい解をつくる、と書く（誌面 p.87、抜き刷り p.3）。
-- Brown は、デザインの過程を「a system of spaces rather than a predefined series of orderly steps」と書き、初めての人には「chaotic」に感じられる、とも書く（誌面 p.88、抜き刷り p.4）。
+- Brown は、デザイン思考者に見られる特徴の一つに「integrative thinking」を挙げ、二者択一の分析に頼るだけでなく、「the salient—and sometimes contradictory—aspects of a confounding problem」を見て、今ある案を越える新しい解をつくる、と書く（誌面 p.87、抜き刷り p.3）。
+- Brown は、デザインの過程を、たとえとして「a system of spaces rather than a predefined series of orderly steps」と書き、初めての人には「chaotic」に感じられることがある、とも書く（誌面 p.88、抜き刷り p.4）。
 - d.school のガイドは、試作の目的の一つに「To fail quickly and cheaply」を挙げ（p.5）、テストで、問題の枠づけそのものを誤っていたと分かることがある、と書く（p.6）。五つのモードは簡単のため線形に並べたが、いろいろな順で使える（p.6）。
 
-**対立・衝突・統合の読み**：Brown は矛盾する面を見て新しい解をつくることを書き、d.school は失敗とテストでの枠づけの崩れを過程に含めています。衝突は過程の中に置かれていますが、どちらの文書も手引きなので、衝突がなぜ欠かせないかまでは論じていません。統合に至らない形（実装に至らずに終わる形）は、読んだ範囲に書かれていません。
+**対立・衝突・統合の読み**：Brown は、ときに矛盾する面を見て新しい解をつくることを書き、d.school は失敗とテストでの枠づけの崩れを過程に含めています。衝突は過程の中に置かれていますが、どちらの文書も手引きなので、衝突がなぜ欠かせないかまでは論じていません。統合に至らない形（実装に至らずに終わる形）は、読んだ範囲に書かれていません。
 
 **旧報告から変わったこと**：
 
@@ -118,8 +118,8 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D22-busin
 
 **一次情報**：
 
-- Tuckman, B. W. (1965). Developmental sequence in small groups. *Psychological Bulletin* 63(6), 384–399. DOI 10.1037/h0022100。台帳に行がある。OA の写し https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Dynamics/Tuckman_1965_Developmental_sequence_in_small_groups.pdf 。読んだ頁：p.384・p.386・p.396。
-- Tuckman, B. W. & Jensen, M. A. C. (1977). Stages of small-group development revisited. *Group & Organization Studies* 2(4), 419–427. DOI 10.1177/105960117700200404。台帳に行がある。写し http://faculty.wiu.edu/P-Schlag/articles/Stages_of_Small_Group_Development.pdf 。この写しは 6 頁に打ち直したもので、誌面の頁番号が無い。以下の頁は写しの頁。読んだ頁：写しの pp.1–5。置き場は西イリノイ大学の教員の頁の、読み物を並べた置き場（2010 年に置かれた。新聞記事や授業の宿題の雛形と同じ所）で、この写しをどの授業で使ったかを示す頁は見つからなかった（2026-11-09。Wayback の記録 2015 年の一覧で確かめた）。授業との関わりの分からない打ち直しなので、本文照合済にしない（調べ方の計画と規約「規約で決めたこと」文学・文芸学の行）。原典を探す道具では OA の写しが見つからなかった。
+- Tuckman, B. W. (1965). Developmental sequence in small groups. *Psychological Bulletin* 63(6), 384–399. DOI 10.1037/h0022100。台帳に行がある。OA の写し https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Dynamics/Tuckman_1965_Developmental_sequence_in_small_groups.pdf 。読んだ頁：p.384・p.385・p.386・pp.396–398。
+- Tuckman, B. W. & Jensen, M. A. C. (1977). Stages of small-group development revisited. *Group & Organization Studies* 2(4), 419–427. DOI 10.1177/105960117700200404。台帳に行がある。写し http://faculty.wiu.edu/P-Schlag/articles/Stages_of_Small_Group_Development.pdf 。この写しは 6 頁に打ち直したもので、誌面の頁番号が無い。以下の頁は写しの頁。読んだ頁：写しの pp.1–5。置き場は西イリノイ大学の教員の頁の、読み物を並べた置き場（2010 年に置かれた。新聞記事や授業の宿題の雛形と同じ所）で、この写しをどの授業で使ったかを示す頁は見つからなかった（2026-11-09。Wayback の記録 2015 年の一覧で確かめた）。授業との関わりの分からない打ち直しなので、本文照合済にしない（調べ方の計画と規約「規約で決めたこと」文学・文芸学の行）。原典を探す道具では OA の写しが見つからなかった。2026-12-28 に開いて確かめた（6 頁）。
 - 書誌は二本とも Crossref と PDF の表紙で一致した。
 
 **照合の状態**：1965 は本文照合済（授業用の写し）。1977 は未照合（上げた人の分からない写しで読んだ。上の打ち直し）。2026-11-09 の一巡で、本文照合済から改めた。
@@ -130,7 +130,10 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D22-busin
 - 第二の段階は「conflict and polarization around interpersonal issues」で特徴づけられ、storming と呼べる（p.396）。
 - 「Resistance is overcome in the third stage」で、まとまりの感覚が育ち、新しい基準と役割が生まれる。これが norming（p.396）。第四の段階では、対人の構造が課題の道具になる。これが performing（p.396）。
 - 一方、第三段階の別の記述は「Harmony is of maximum importance, and task conflicts are avoided to insure harmony」（p.386）。
-- 1977 年の見直しでは、22 の研究のうち仮説を直接確かめたのは一つ（Runkel ら 1971）だけ（写し p.1・p.2）。看護学生の集団では集団内の対立がほとんど見られず、storming が「for the most part been eliminated」という報告がある（写し p.3）。モデルは「forming, storming, norming, performing, and adjourning」となった（写し p.5）。
+- 第二の段階の、課題への情緒的な反発は、療法と訓練の集団の課題でいちばん目立ち、「impersonal, intellectual tasks」に取り組む集団では「considerably less visible」（p.386）。実験室の課題では「the stage of emotionality is absent」（pp.397–398）。
+- 反発は「pose a threat to further development」で、次の段階は「Such emotionality, if overcome」に続くものとして書かれる（p.396）。
+- 集団の長さは、訓練集団が約 3 週から 6 か月、療法集団が 3 か月以上で、実験集団は短い（p.385）。数時間の実験集団も、一年の療法集団と大筋で同じ道筋をたどった（p.397）。
+- 1977 年の見直しでは、22 の研究のうち仮説を直接確かめようとしたのは一つ（Runkel ら 1971）だけ（写し p.1・p.2）。看護学生の集団を追った二つの研究を挙げる。Lacoursiere（1974）の集団では集団内の対立が見られず、怒りは病院や職員に向いた。Spitz & Sadock（1973）の三つの段階については、storming が「for the most part been eliminated」と著者らが書く（写し p.3）。モデルは「forming, storming, norming, performing, and adjourning」となった（写し p.5）。
 
 **対立・衝突・統合の読み**：1965 年のモデルは、対人の対立（衝突）を経て抵抗が乗り越えられ、新しい基準が生まれる（統合）と書きます。衝突は過程の中にあります。ただし、統合の段階は調和を重んじ課題の対立を避けるとも書かれ、1977 年の見直し（未照合の写しで読みました）には、対立の段階が見られない集団の報告があります。adjourning は集団の解散で、何が次に残るかは書かれていません。
 
@@ -143,24 +146,25 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D22-busin
 | 日本語版 101 行・プレゼン版 45・56 行 Adjourning を束として読む | 言い過ぎ | 中 | 原典の adjourning は集団の解散と分離の問題（写し p.5）。日本語版 は「原典を超える解釈が必要」、英語版 は「自然に読める」、プレゼン版 は「高整合」と、版で強さが違う |
 | 日本語版 101 行「前半4段階の対応は…最も直観的かつ忠実」 | 言い過ぎ | 中 | 1977 年の見直しで、直接の検証は一つだけ、対立の段階が見られない集団の報告がある（写し pp.1–3）。合わないところとして書く |
 | 日本語版 97 行「1977年に Adjourning を追加」の主語が Tuckman 一人 | 帰属違い | 低 | Tuckman & Jensen の共著 |
-| 精読ノートの Tuckman 1965 と Tuckman & Jensen 1977 のノート | 取り違え | 高 | 「Tuckman 1965」は四つの語が 1965 年に無いとするが p.396 にある。「Tuckman & Jensen 1977」は「55 篇」とするが要旨は 50（p.384） |
+| 精読ノートの Tuckman 1965 と Tuckman & Jensen 1977 のノート | 取り違え | 高 | 「Tuckman 1965」は四つの語が 1965 年に無いとするが p.396 にある。「Tuckman & Jensen 1977」は「55 篇」とする。1977 年の写しは「fifty-five articles」と書くが（写し p.1）、1965 年の要旨は 50（p.384） |
 
 ### 4. Gersick（1988）：時間と転換（断続平衡）
 
 **要旨**：八つのチームの全期間を観察し、チームは決まった段階を順に通るのでなく、初回の会合で決まった枠組みのまま慣性で進み、締切までの暦の中間点で急に転換し、その計画で第二の慣性の局面に入る、と書いた。
 
-**一次情報**：Gersick, C. J. G. (1988). Time and transition in work teams: Toward a new model of group development. *Academy of Management Journal* 31(1), 9–41. DOI 10.2307/256496。台帳に行がある。OA の写し https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Dynamics/Gersick_1988_Time_and_transition.pdf 。読んだ頁：p.9・p.10・p.16・p.18・pp.27–28・p.30。書誌は PDF の表紙と一致した。Crossref の題は「TIME AN TRANSITION」と綴りが崩れているが、同じ論文を指す。
+**一次情報**：Gersick, C. J. G. (1988). Time and transition in work teams: Toward a new model of group development. *Academy of Management Journal* 31(1), 9–41. DOI 10.2307/256496。台帳に行がある。OA の写し https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Dynamics/Gersick_1988_Time_and_transition.pdf 。読んだ頁：p.9・p.10・p.16・p.18・pp.27–28・p.30・p.36。書誌は PDF の表紙と一致した。Crossref の題は「TIME AN TRANSITION」と綴りが崩れているが、同じ論文を指す。
 
 **照合の状態**：本文照合済。
 
 **原典に書いてあること**：
 
-- 研究の出発点は、チームが「a universal series of stages」を少しずつ通って仕事を進めたのではなかった、という予想外の発見（p.9）。Tuckman の型は、理論上どの集団にも同じ系列だった（p.10）。
+- 研究の出発点は、いくつかのプロジェクト集団が「a universal series of stages」を少しずつ通って仕事を進めたのではなかった、という予想外の発見（p.9）。Tuckman の型は、理論上どの集団にも同じ系列だった（p.10）。
 - 中間点の転換で、チームは「dropped old patterns, reengaged with outside supervisors, adopted new perspectives」（p.16）。
 - ある一チームには、初めの storming が無かった（p.18）。
-- 第一局面で揉めたチームほど、中間点の会合は協働の山になった。中間点でも意見が割れていた一チームでは、リーダーが集団を解散し、案を一人で選び、仕事を別の人の手に移した（p.28）。このチーム G は、中間点で前触れなく解散した唯一のチームだった（p.27）。
+- 課題をやり遂げたチームは、第一局面でどれだけ言い争ったかにかかわらず、中間点で計画に合意した。第一局面で揉めたチームでは、中間点の会合は協働の山になった。中間点でも意見が割れていた一チームでは、リーダーが集団を解散し、案を一人で選び、仕事を別の人の手に移した（p.28）。このチーム G は中間点で前触れなく解散し、期限への切迫を口にする型に合わなかった唯一のチームだった（p.27）。
 - 仕事の変わり方は全体として「tended to be dialectical」で、速く始めたチームは中間点で立ち止まって見直し、ゆっくり始めたチームは中間点で動き出した（p.28）。
-- 第二局面では、先に対立なしに成果を出し始めたチームもあれば、転換のあとに内部の対立に戻ったチームもあった（p.30）。
+- 第二局面では、先に対立なしに成果を出し始めたチームもあれば、転換のあとに内部の対立に戻ったチームもあった。どのチームでも、転換の仕事は課題の問題を解くことに向き、チーム内のやりとりの問題を解くことには向かなかった（p.30）。
+- 著者は、この研究は仮説を立てるもので確かめるものではなく、型は「expressly provisional」で、分析は一人で行ったと断る。当てはまるのは、仕事の進め方を変える余地があり、時間の限りに向き合う集団だけのはずだとも書く（p.36）。
 
 **対立・衝突・統合の読み**：原典は、古い枠組みと期限の圧力のぶつかりを中間点の転換として書き、そこで古い型を捨てて新しい計画に至る形を書いています。転換の時期の分かれ目は暦の中間点という時間の閾値で、内容の熟し方ではありません。統合に至らない形として、意見が割れたままのチームが解散し、リーダーが一人で決めた例があります。これは片方の勝利、または分裂の例として並べられそうです。一方、対立なしに進んだチームもあり、衝突がいつも欠かせない形とは書かれていません。
 
@@ -199,24 +203,24 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D22-busin
 
 ### 6. Weick：センスメイキングと Mann Gulch（1993）
 
-**要旨**：1949 年の Mann Gulch の森林火災で、降下した消防隊などのうち 13 人が亡くなった（再録版 p.2）。Weick は、Maclean の記録をもとに、この出来事を、最小限の組織で役割構造と意味づけが互いに崩れていく過程として分析し、崩れにくくする四つの源を挙げた。
+**要旨**：1949 年の Mann Gulch の森林火災で、降下した消防隊などのうち 13 人が亡くなった（再録版 p.2）。Weick は、Maclean の記録をもとに、この出来事を、最小限の組織で役割構造と意味づけが互いに崩れていく過程として分析し、崩れにくくする見込みのある四つの源を提案した。
 
 **一次情報**：
 
-- Weick, K. E. (1993). The collapse of sensemaking in organizations: The Mann Gulch disaster. *Administrative Science Quarterly* 38(4), 628–652. DOI 10.2307/2393339。台帳に行は無い。ALNAP の再録版 https://alnap.org/documents/12477/The_Collapse_of_Sensemaking_in_Organizations_The_Mann_Gulch.pdf 。この再録版には誌面の頁番号が無いので、以下の頁は再録版の PDF の頁。読んだ頁：pp.1–2・pp.6–12。書誌は Crossref と再録版の冒頭の注で一致した。
+- Weick, K. E. (1993). The collapse of sensemaking in organizations: The Mann Gulch disaster. *Administrative Science Quarterly* 38(4), 628–652. DOI 10.2307/2393339。台帳に行は無い。ALNAP の再録版 https://alnap.org/documents/12477/The_Collapse_of_Sensemaking_in_Organizations_The_Mann_Gulch.pdf 。この再録版には誌面の頁番号が無いので、以下の頁は再録版の PDF の頁。読んだ頁：pp.1–2・pp.6–13。書誌は Crossref と再録版の冒頭の注で一致した。
 
 **照合の状態**：1993 は本文照合済（再録版）。
 
 **原典に書いてあること**：
 
-- 要旨は、この出来事を「interactive disintegration of role structure and sensemaking in a minimal organization」として分析し、崩れを防ぐ源として、即興、頭の中の役割体系（virtual role systems）、知恵の態度、敬意ある相互作用を挙げる（p.1）。
+- 要旨は、この出来事を「interactive disintegration of role structure and sensemaking in a minimal organization」として分析し、崩れを防ぐ見込みのある源（Four potential sources of resilience）として、即興、頭の中の役割体系（virtual role systems）、知恵の態度、敬意ある相互作用を提案する（p.1）。
 - cosmology episode は Weick（1985）の語で、人が、世界はもう合理的で秩序立った系ではないと突然深く感じるときに起きる。「both the sense of what is occurring and the means to rebuild that sense collapse together」（p.6）。
-- 隊長 Dodge の「Drop your tools」に、隊員は従えなかった。道具を捨てたら自分たちは何者か、という問いになる（p.7）。隊長は唯一の逃げ道の真ん中に見える場所で火を放った（p.7）。
-- 集団が解体してパニックが起きた。生き延びた三人のうち二人は、二人の小集団を崩さずに、尾根の割れ目を抜けた。Dodge は集団のことを考え続け、自分の放った火の焼け跡に伏せて助かった（p.9・p.2）。
+- 隊長 Dodge が「Drop your tools」と言うと、道具を捨てたら自分たちは何者か、という問いになる（p.7）。隊長は、隊員に見えている唯一の逃げ道の真ん中に見える場所で火を放った（p.7）。焼け跡に伏せろという命令には「No one did」（p.2）。その命令は、正当な命令としてでなく、気がふれた人のうわごととして聞かれた（p.9）。
+- 集団が解体してパニックが起きた。生き延びた三人のうち二人は、二人の小集団を崩さずに、尾根の割れ目を抜けた。Dodge は集団のことを考え続け、自分の放った火の焼け跡に伏せて助かった（pp.9–10・p.2）。
 - escape fire は、火に向き直り、火に穴を開けて通り抜け、火が当たる場所を自分で選ぶ手だった（p.11）。
-- 知恵は、知っていることを確かだと思いすぎず、疑いすぎもしない態度で、過信も過剰な用心も、好奇心と開かれた感知を壊す（p.12）。
+- 知恵は、知っていることを確かだと思いすぎず、疑いすぎもしない態度で、過信も過剰な用心も、好奇心と開かれた感知を壊しうる（pp.12–13）。
 
-**対立・衝突・統合の読み**：原典は、役割と意味の枠組みが、それに合わない火事の展開とぶつかり、どちらも崩れた過程を書いています。多くの隊員にとっては、統合に至らずに解体した例になります。同じ出来事の中で、隊長は、敵である火を逃げる手段として取り込む手で生き延びました。これは「良いこと以外のものを過程の中に取り込む」形の、はっきりした一例として読めそうです。ただし、隊長の火を、ほかの隊員は意味づけられませんでした（p.2・p.7）。分かれ目として原典が挙げるのは、即興・頭の中の役割体系・知恵の態度・敬意ある相互作用の四つです。
+**対立・衝突・統合の読み**：原典は、役割と意味の枠組みが、それに合わない火事の展開とぶつかり、どちらも崩れた過程を書いています。多くの隊員にとっては、統合に至らずに解体した例になります。同じ出来事の中で、隊長は、敵である火を逃げる手段として取り込む手で生き延びました。これは「良いこと以外のものを過程の中に取り込む」形の、はっきりした一例として読めそうです。ただし、隊長の火を、ほかの隊員は意味づけられませんでした（p.2・p.7・p.9）。原典は、崩れにくくする見込みのある源として、即興・頭の中の役割体系・知恵の態度・敬意ある相互作用の四つを提案しています（p.1）。生き延びたことに直に結びつけて書くのは、隊長の即興と、二人が離れなかったことです（p.13）。
 
 **旧報告から変わったこと**：
 
@@ -230,26 +234,29 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D22-busin
 
 **要旨**：企業や市場のような人工物がどうつくられるかを説明するには、目標を所与として手段を選ぶ causation のほかに、手段を所与として、その手段でつくれる効果の中から選ぶ effectuation が要る。causation は予測の論理、effectuation は制御の論理に立つ。
 
-**一次情報**：Sarasvathy, S. D. (2001). Causation and effectuation: Toward a theoretical shift from economic inevitability to entrepreneurial contingency. *Academy of Management Review* 26(2), 243–263. DOI 10.2307/259121。台帳に行は無い。effectuation.org が置く写し https://effectuation.org/hubfs/Journal%20Articles/2016/06/amr01-inevitability-to-contingency-1.pdf 。この写しは画像だけで文字の層が無いので、頁を画像で読んだ。読んだ頁：p.243・p.245・pp.250–252。書誌は Crossref と表紙で一致した。Sarasvathy（2008）の書籍は開けていない。
+**一次情報**：Sarasvathy, S. D. (2001). Causation and effectuation: Toward a theoretical shift from economic inevitability to entrepreneurial contingency. *Academy of Management Review* 26(2), 243–263. DOI 10.2307/259121。台帳に行は無い。effectuation.org が置く写し https://effectuation.org/hubfs/Journal%20Articles/2016/06/amr01-inevitability-to-contingency-1.pdf 。この写しは画像だけで文字の層が無いので、頁を画像で読んだ。読んだ頁：p.243・p.245・pp.250–252・pp.259–260。書誌は Crossref と表紙で一致した。Sarasvathy（2008）の書籍は開けていない。
 
 **照合の状態**：2001 は本文照合済。
 
 **原典に書いてあること**：
 
-- 「Both causation and effectuation are integral parts of human reasoning that can occur simultaneously, overlapping and intertwining over different contexts」。この論文で二つを二分法として並べるのは、説明を分かりやすくするためだと書く（p.245）。
+- 「Both causation and effectuation are integral parts of human reasoning that can occur simultaneously, overlapping and intertwining over different contexts of decisions and actions」。この論文で二つを二分法として並べるのは、説明を分かりやすくするためだと書く（p.245）。
 - effectuation の過程は、人の意思決定では causation より一般的で広く見られるかもしれない、と推測し、たいていの夜、たいていの人は、台所の戸棚にあるもので夕食をつくる、という例を挙げる（p.250）。
 - リスクと不確実性の区別は Knight（1921）に拠る（p.250）。
 - 表 1 は二つの過程を対比し、effectuation の結果を「New markets created through alliances and other cooperative strategies」と書く（p.251）。
-- effectuation の原則は四つ。期待収益でなく許容できる損失、競争分析でなく戦略的な提携、既存の知識の活用でなく偶然の活用、予測でなく予測できない未来の制御（p.252）。
+- effectuation の「rudimentary theory」の芯として、原則が四つ挙がる。期待収益でなく許容できる損失、競争分析でなく戦略的な提携、既存の知識の活用でなく偶然の活用、予測でなく予測できない未来の制御（p.252）。
+- 成功と失敗は 0 か 1 かの変数ではない。規範の面があるとすれば、失敗を避けることよりも失敗の「management」に関わるはずだと書き、その中身は今後の実証に残す（p.259）。
+- 命題 1 は、effectuation でつくられた創業前やごく初期の企業は、causation でつくられた企業に比べて「if they fail, will fail early and/or at lower levels of investment」と書く。命題は、今後の実証の土台として置かれている（p.259・p.260）。
+- 新しい市場を開いた試みは、利害関係者（顧客も投資家も）の認識と期待を「changing (not fulfilling)」することを伴った（p.260）。
 
-**対立・衝突・統合の読み**：原典は、二つの論理を対立としてでなく、同時に重なって働くものとして書いています。偶然を活かすことは過程に含まれていますが、嫌なことや悪いこととぶつかることが欠かせない形にはなっていません。読んだ頁（p.243・p.245・pp.250–252）には、統合に至らない形（企業や市場がつくられずに終わる形）も書かれていません。似ているかどうかの芯（対立や衝突が欠かせないこと）から見ると、この論は、ほかの論より弱い一面になりそうです。
+**対立・衝突・統合の読み**：原典は、二つの論理を、説明のために二分法として並べますが、対立としてでなく、同時に重なって働きうるものとして書いています。偶然を活かすことは過程に含まれていますが、嫌なことや悪いこととぶつかることが欠かせない形にはなっていません。失敗は、避けるのでなく扱うものとして書かれ、causation に比べて、失敗するなら早く、または少ない投資で失敗する、という命題が置かれています（p.259・p.260）。読んだ頁（p.243・p.245・pp.250–252・pp.259–260）には、企業や市場がつくられずに終わる過程そのものは書かれていません。似ているかどうかの芯（対立や衝突が欠かせないこと）から見ると、この論は、ほかの論より弱い一面になりそうです。
 
 **旧報告から変わったこと**：
 
 | 旧報告の記述 | 判定 | 重さ | 中身 |
 |---|---|---|---|
 | 日本語版 145 行「5つの原則——Bird-in-hand…Crazy quilt…Lemonade…Pilot-in-the-plane——を提示しました」（Sarasvathy 2001, 2008） | 帰属違い | 高 | 2001 年の論文の原則は四つで、名前も違う（p.252）。五つの名は 2008 年の書籍か後の文献から来たらしいが、未照合。英語版 155 行も同じ |
-| 日本語版 149 行「因果論理/エフェクチュエーションの対比は、束（固着した構造の運用）と場…の対比と構造的に対応」 | 取り違え（出典と逆向き） | 高 | 原典は、二つが同時に重なって働くと書く（p.245）。二つの論理を5段階の両端に分けて置き、因果論理を「固着」と呼ぶのは、善悪の判断を持ち込んだ二分（型 B） |
+| 日本語版 149 行「因果論理/エフェクチュエーションの対比は、束（固着した構造の運用）と場…の対比と構造的に対応」 | 取り違え（出典と逆向き） | 高 | 原典は、二つが同時に重なって働きうると書く（p.245）。二つの論理を5段階の両端に分けて置き、因果論理を「固着」と呼ぶのは、善悪の判断を持ち込んだ二分（型 B） |
 | 日本語版 149 行「渦→束はエフェクチュエーション理論の射程外…因果論理の領域に移行」 | 取り違え | 中 | 原典は、effectuation で企業や新しい市場がつくられると書く（p.243・p.251）。英語版 157 行は渦と束にも当てていて、版で食い違う |
 | 日本語版 147・149・185 行 Crazy quilt は「縁の三条件を全て満たす最も精密な記述の一つ」、表で「強い対応」 | 言い過ぎ | 中 | 「三条件」は five-stages-guide に無い。Crazy quilt の名は 2001 年の論文に無い |
 | 日本語版 145 行「Knight（1921）の…不確実性を理論的基盤」 | 一致 | ― | p.250 |
@@ -258,7 +265,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D22-busin
 
 **要旨**：社会の場の質を変える過程を U 字で書く。過去のパターンを繰り返すところから、見る・感じ取るを経て底に下り、手放したあとに来るものを迎え入れ（presencing）、結晶化・試作・実践へ上る。
 
-**一次情報**：Scharmer, C. O. (2007). *Addressing the Blind Spot of Our Time: An executive summary of the new book by Otto Scharmer, Theory U: Leading from the Future as It Emerges*. Presencing Institute（著者側の要約版。原本は theoryU.com で配布）。はじめに読んだのは、コーチの指導者の養成講座（Coaching Supervision Academy の UK15 期・第 1 単元）の資料の置き場の写し https://csasupervisors.c1448228.myzen.co.uk/files/uk15/mod1/theory-u-exec-summary.pdf （2013 年に作り直された版で、文字の層が崩れている）。2026-11-09 に、著者の研究所のサイトに置かれていた同じ要約版（Wayback の記録 2011-01-03、http://presencing.com/docs/publications/execsums/Theory_U_Exec_Summary.pdf 。2007 年 9 月の版、21 面）を取り、下の頁の語が同じ頁にあることを確かめた。著者のサイト（ottoscharmer.com、Wayback の記録 2021-04-06）にも同じ組版の版がある。確かめ先は著者の側の写しとする（調べ方の規約 §5-8）。読んだ頁：要約版の p.7・pp.11–12・p.18。書籍（2007）は開けていない。
+**一次情報**：Scharmer, C. O. (2007). *Addressing the Blind Spot of Our Time: An executive summary of the new book by Otto Scharmer, Theory U: Leading from the Future as It Emerges*. Presencing Institute（著者側の要約版。原本は theoryU.com で配布）。はじめに読んだのは、コーチの指導者の養成講座（Coaching Supervision Academy の UK15 期・第 1 単元）の資料の置き場の写し https://csasupervisors.c1448228.myzen.co.uk/files/uk15/mod1/theory-u-exec-summary.pdf （2013 年に作り直された版で、文字の層が崩れている）。2026-11-09 に、著者の研究所のサイトに置かれていた同じ要約版（Wayback の記録 2011-01-03、http://presencing.com/docs/publications/execsums/Theory_U_Exec_Summary.pdf 。2007 年 9 月の版、21 面）を取り、下の頁の語が同じ頁にあることを確かめた。著者のサイト（ottoscharmer.com、Wayback の記録 2021-04-06）にも同じ組版の版がある。確かめ先は著者の側の写しとする（調べ方の規約 §5-8）。読んだ頁：要約版の p.7・p.9・pp.11–12・p.19。書籍（2007）は開けていない。
 
 **照合の状態**：要約版は本文照合済（著者の研究所のサイトの写し）。
 
@@ -267,15 +274,17 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D22-busin
 - U の底で、人や集団は「a threshold that requires a "letting go" of everything that is not essential」に来る（p.7）。
 - 下る側の内なる敵は、判断の声（VOJ）・冷笑の声（VOC）・恐れの声（VOF）。上る側の敵は、即興も気づきも無い反射的な行動、行動する意志の無い終わらない省察、源と行動につながらないおしゃべり（p.11）。
 - 図 4 の七つの能力は、holding the space・observing・sensing・presencing・crystallizing・prototyping・performing（p.12）。
-- 著者紹介は、Scharmer が『Presence』（2005）を Peter Senge・Joseph Jaworski・Betty Sue Flowers と共著したと書く（p.18）。
+- 著者紹介は、Scharmer が『Presence』（2005）を Peter Senge・Joseph Jaworski・Betty Sue Flowers と共著したと書く（p.19）。
+- 判断の声を保留するとは「shutting down (or embracing and changing) the habit of judging based on past experience」（p.9）。U の左側を下ることは「opening up and dealing with the resistance of thought, emotion, and will」（p.11）。
+- 七つの能力が無ければ「the U process cannot be realized」（p.12）。
 
-**対立・衝突・統合の読み**：要約版は、過去のパターンと出現しつつある未来の対立、判断・冷笑・恐れとのぶつかり、底の閾値での手放しを書いています。至らない形も上る側の三つの敵として書かれています。ただし、U 理論は実践の手引きとして書かれていて、恐れや冷笑は乗り越える相手として置かれています。それらを取り込んで進むのか、退けて進むのかは、要約版からは読み分けられません。
+**対立・衝突・統合の読み**：要約版は、過去のパターンと出現しつつある未来の対立、判断・冷笑・恐れとのぶつかり、底の閾値での手放しを書いています。要約版は、下る側の三つの声と上る側の三つを、同じ「敵」として対で書きます（p.11）。上る側の三つを至らない形に当てるのは Claude の読みです。要約版が直に書くのは、七つの能力が無ければ U の過程は実現できない、という文です（p.12）。下る側は、思考・感情・意志の抵抗を扱うことだと書かれています（p.11）。判断の声については、裁く習慣を止めることと、受け入れて変えることの二つの言い方が並びます（p.9）。冷笑と恐れの声を取り込んで進むのか、退けて進むのかは、要約版からは読み分けられません。
 
 **旧報告から変わったこと**：
 
 | 旧報告の記述 | 判定 | 重さ | 中身 |
 |---|---|---|---|
-| 日本語版 161・165 行「シャーマーはセンゲの弟子」 | 未判定 | 中 | 確かめられたのは『Presence』の共著（要約版 p.18）まで。師弟の典拠は退避版の主張だけ。影響関係は共著として書く |
+| 日本語版 161・165 行「シャーマーはセンゲの弟子」 | 未判定 | 中 | 確かめられたのは『Presence』の共著（要約版 p.19）まで。師弟の典拠は退避版の主張だけ。影響関係は共著として書く |
 | 日本語版 161 行 七段階を「Downloading→Seeing→Sensing→Presencing→…」とする | 取り違え（未照合を含む） | 低 | 要約版の七つは holding the space から始まり、downloading は含まない（p.12）。書籍の図は未照合 |
 | 日本語版 161 行「3つの敵」 | 一致 | ― | p.11。上る側の三つの敵は書かれていない |
 | 日本語版 163・165 行 Presencing を場、Seeing/Sensing を波に当てる | 未判定 | 中 | U の左半分を右半分より後の段に置き、163 行の「右半分が場→束と方向が一致」と食い違う。定義が決まってから見直す |
