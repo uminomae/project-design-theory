@@ -27,13 +27,13 @@
 
 ### 主張 1: 音楽は人間の社会的 well-being を促進する核心的経験である
 
-> "Music is a core human experience and generative process that reflects cognitive capabilities" (Abstract)
+> "Music is a core human experience and generative processes reflect cognitive capabilities." (Abstract)
 
 著者は音楽を単なる娯楽ではなく、認知能力を反映し社会的 well-being に不可欠な経験として位置づける。
 
 ### 主張 2: 音楽は統語的言語に先行して進化した可能性がある
 
-> "humans probably sang before we spoke in syntactically guided sentences" (Background)
+> "we probably sang before we spoke in syntactically guided sentences" (Background)
 
 言語の統語的構造の発達以前に、音楽的コミュニケーションが存在した可能性を示唆する。
 
@@ -51,7 +51,7 @@
 
 ### 主張 5: ドーパミンは音楽感性の中心的組織者である
 
-> "Dopamine... a central organizer of drives and rewards and is tied to music sensibilities" (Dopamine & Neural Circuits)
+> "Dopamine is a central organizer of drives and rewards and is tied to music sensibilities imagined, acted, and expected" (Dopamine & Neural Circuits)
 
 ドーパミン系が動機づけ・報酬・音楽的感受性を統合的に組織化する。
 

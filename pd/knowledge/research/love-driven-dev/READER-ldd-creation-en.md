@@ -18,13 +18,13 @@ This page is the chapter "What shape does creation take?" of Part 2 of the reade
 
 <!--OPEN-->
 
-pjdhiro says of the outcomes of design and envisioning, "It seems as if I am trying to make it, yet it is born as if the field were swirling into a vortex" (translated by Claude). Looking only at what has been completed, the movement around it that gave birth to it cannot be seen. Then, through what kind of flow do things come into being? One of the explorations, "What Is Creation", writes about that flow. Love-Driven Development uses this shape of creation as a basis, through the later chapters.
+pjdhiro says of the outcomes of design and envisioning, "It seems as if I am trying to make it, yet it is born as if the field were swirling into a vortex" (translated by Claude). Looking only at what has been completed, the movement around it that gave birth to it cannot be seen. Then, through what kind of flow do things come into being? One of the explorations, "Exploring Creation", writes about that flow. Love-Driven Development uses this shape of creation as a basis, through the later chapters.
 
 ### <span class="toc-sec"></span>Creation proceeds through field, wave, edge, vortex and bundle
 
-"What Is Creation" holds that creation proceeds field → wave → edge → vortex → bundle. Summed up briefly, its top page's explanation of the five stages is this: the field is a stable, sea-like state before waves rise. The wave is the situation changing, and differences splitting and facing each other. The edge is the border where heterogeneous things meet and collide. The vortex is gathering as if one, while the two can still be told apart. The bundle is a gathering that remains as a new form, and it becomes the next field again. It also writes that this definition is provisional, and will be reinforced by building in features found in the research.
+"Exploring Creation" holds that creation proceeds field → wave → edge → vortex → bundle. Summed up briefly, its top page's explanation of the five stages is this: the field is a stable, sea-like state before waves rise. The wave is the situation changing, and differences splitting and facing each other. The edge is the border where heterogeneous things meet and collide. The vortex is gathering as if one, while the two can still be told apart. The bundle is a gathering that remains as a new form, and it becomes the next field again. It also writes that this definition is provisional, and will be reinforced by building in features found in the research.
 
-pjdhiro also rephrases the five stages with an image of the sea. In the sequence sea → wave → trough between waves → vortex → ocean current, the field is the sea, the wave is the wave, the edge is the trough between waves, the vortex is the vortex, and the bundle is the ocean current (the "sea analogy" column of the [table of the five stages](https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html) in "What Is Creation", in Japanese).
+pjdhiro also rephrases the five stages with an image of the sea. In the sequence sea → wave → trough between waves → vortex → ocean current, the field is the sea, the wave is the wave, the edge is the trough between waves, the vortex is the vortex, and the bundle is the ocean current (the "sea analogy" column of the [table of the five stages](https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html) in "Exploring Creation", in Japanese).
 
 ### <span class="toc-sec"></span>Many domains have phenomena that can be read alongside this shape
 
@@ -39,7 +39,7 @@ Phenomena that can be read alongside this shape are in the records of [30 academ
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="https://uminomae.github.io/project-design-theory/cs/">
 <img class="reader-linkcard__thumb" src="../assets/thumbs/creation-space.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Creation (in Japanese)</span><span class="reader-linkcard__sub">Exploring the five stages of creation (field → wave → edge → vortex → bundle) across 30 academic domains.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/cs</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Exploring Creation (in Japanese)</span><span class="reader-linkcard__sub">Exploring the five stages of creation (field → wave → edge → vortex → bundle) across 30 academic domains.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/cs</span></span>
 </a>
 </div>
 
@@ -66,7 +66,7 @@ The records of the other domains also list theories arranged in the same columns
 
 <details><summary>More — the original sources, and the records for each field</summary>
 
-These are the original sources of the five cases, and the records for each field that read them. The content of the theories, and the reading of whether they resemble the five stages, are in the records. The list of records for the 30 fields opens in the window of [What Is Creation](https://uminomae.github.io/project-design-theory/cs/?modal=domains) (in Japanese). pjdhiro chose the five fields and themes, and Claude chose which theories to take up. All the original sources were checked against their full text.
+These are the original sources of the five cases, and the records for each field that read them. The content of the theories, and the reading of whether they resemble the five stages, are in the records. The list of records for the 30 fields opens in the window of [Exploring Creation](https://uminomae.github.io/project-design-theory/cs/?modal=domains) (in Japanese). pjdhiro chose the five fields and themes, and Claude chose which theories to take up. All the original sources were checked against their full text.
 
 - Physics (dissipative structures): [Prigogine (1977)](https://www.nobelprize.org/uploads/2018/06/prigogine-lecture.pdf), [Rayleigh (1916)](https://doi.org/10.1080/14786441608635602), [Bénard (1901)](https://archive.org/details/lestourbillonsce00bena). Theory 8 in [the physics record](https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/evidence-D02-physics.md), theory 1 in [the complexity science record](https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/evidence-D29-complexity-science.md) (in Japanese).
 - Life science (fertilization): [Reichmann et al. (2018)](https://doi.org/10.1126/science.aar7462).
@@ -84,7 +84,7 @@ Under art, myth is also included: the story in the first volume of the *Kojiki* 
 
 ### <span class="toc-sec"></span>Where is the driving source?
 
-Yet what "What Is Creation" asks about is the structure and process of how things come into being. What produces the waves until something swirls into a vortex — that is, the driving source — is not asked there.
+Yet what "Exploring Creation" asks about is the structure and process of how things come into being. What produces the waves until something swirls into a vortex — that is, the driving source — is not asked there.
 
 Then how do the vortices that can be seen and have names relate to the waves and the field beneath them? pjdhiro sees words and symbols as one-sided cuttings that point to vortices of the field, and sees vortices as continuous with waves, and waves with the field. It is not that a vortex has a cause for wanting to become a vortex; the sea produces the waves (the fold "[Words are names for the vortices seen between the waves](#ldd-vortex)"). Try reading the consciousness, trust, value and vision that appear later as names given to vortices between the waves. What Love-Driven Development tries to see is what gives rise to those waves.
 

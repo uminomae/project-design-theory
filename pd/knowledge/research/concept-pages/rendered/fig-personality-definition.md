@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「性格」
-- 性質（属性）：「中身」「働き」「形づくるもの」
+- 性質（属性）：「定義」「働き」「形づくるもの」
 - つながり（関連）：「心理的防衛機制」「パーソナリティ障害」「エニアグラム」
 - 制約：「四つの見方を、同じ組み立てと読まない」「障害の型と一対一に対応すると読まない」
 - 下位の組（言い方）：「型で分ける」「特性で測る」「恐れと備えで分ける」「pjdhiro の見方」
@@ -16,7 +16,7 @@
 <p class="fig-title"><b>性格のクラス図</b> <a class="info-i" href="#fig-personality-definition-props" aria-label="性格のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-personality-definition" data-zoom data-zoom-title="性格のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 624" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に性格の箱（中身・働き・形づくるもの）があり、下に言い方の下位（型で分ける・特性で測る・恐れと備えで分ける・pjdhiro の見方）、横に心理的防衛機制・パーソナリティ障害・エニアグラムへの関連と、二つの制約の注が付きます。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 624" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「性格」のクラスがあります。性質は、「定義」（持続する特徴と振る舞い）、「働き」（生きることへの適応の仕方）、「形づくるもの」（遺伝・育ち・文化・経験）です。下位の組「言い方」に、「型で分ける」「特性で測る」「恐れと備えで分ける」「pjdhiro の見方」が並びます。つながりの線が、「心理的防衛機制」（防衛の傾向とも言える）、「パーソナリティ障害」（型から重さと特性へ）、「エニアグラム」（型で分ける見方の一つ）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「四つの見方を、同じ組み立てと読まない」「障害の型と一対一に対応すると読まない」。">
 <rect width="1440" height="624" fill="#ffffff"/>
 <rect x="641.4" y="110" width="397.2" height="246" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">性格</text>
@@ -26,9 +26,9 @@
 <polyline points="716.4,70 716.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M708.4,94.0 L716.4,110 L724.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="726.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="641.4" y1="178" x2="1038.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#性格は持続する特徴と振る舞いのまとまり" aria-label="性質「中身」の章へ"><title>性質「中身」の章へ</title>
+<a class="uml-link" href="#性格は持続する特徴と振る舞いのまとまり" aria-label="性質「定義」の章へ"><title>性質「定義」の章へ</title>
 <rect class="uml-link__hit" x="647.4" y="185" width="385.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="659.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">中身 = 持続する特徴と振る舞い</text>
+<text class="uml-link__name" x="659.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">定義 = 持続する特徴と振る舞い</text>
 </a>
 <a class="uml-link" href="#性格は持続する特徴と振る舞いのまとまり" aria-label="性質「働き」の章へ"><title>性質「働き」の章へ</title>
 <rect class="uml-link__hit" x="647.4" y="241" width="385.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>

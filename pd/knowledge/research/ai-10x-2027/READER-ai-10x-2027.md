@@ -108,7 +108,7 @@ Gil は、この一年で、一つのエージェントを動かす形から、�
 
 この repo は、群れと呼ぶほどには自動化できていない、と pjdhiro は見ています。いくつかの Claude のセッションを並行して動かしている程度で、エージェントの数も少ない、という見方です。<!--出どころ:発言 2026-12-20-->
 
-群れに任せたい作業はあります。たとえば、「創造とは」の 30 の分野の調べは、自動で回したい作業です。けれども、トークンが持たない、と pjdhiro は見ています。サブスクの予算の範囲では、自動で回し続けることはできません。<!--出どころ:発言 2026-12-20-->
+群れに任せたい作業はあります。たとえば、「創造の探索」の 30 の分野の調べは、自動で回したい作業です。けれども、トークンが持たない、と pjdhiro は見ています。サブスクの予算の範囲では、自動で回し続けることはできません。<!--出どころ:発言 2026-12-20-->
 
 並べたセッションの管理が大変なので、pjdhiro は、作業の画面の横に置く指示のページを、アーティファクト（Claude が作るページ）で設けました。付箋を並べたような、バックログや TODO リストのようなページです。pjdhiro が付箋に指示を書き、指揮役のセッションがそれを読んで、ほかのセッションに作業を出し、進み具合と返事を付箋に返します。どの作業を出すか、出来上がりを採るかは、pjdhiro が決めます。
 
@@ -178,7 +178,7 @@ pjdhiro は、元記事の中で、この二つの節をいちばん重要と見
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/about.html#ai-に読ませて使う">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトについて：AI に読ませて使う</span><span class="reader-linkcard__sub">サイトと原稿を AI に読み込ませ、見方と判断の基準を推論の前提に使う入口。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/about.html#ai-に読ませて使う</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトの案内：AI に読ませて使う</span><span class="reader-linkcard__sub">サイトと原稿を AI に読み込ませ、見方と判断の基準を推論の前提に使う入口。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/about.html#ai-に読ませて使う</span></span>
 </a>
 </div>
 
@@ -196,7 +196,7 @@ pjdhiro は、元記事の中で、この二つの節をいちばん重要と見
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/susumekata.html#コミュニケーションという分からない概念">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の入口 — 概論：一方で、コミュニケーションという、よく分からない概念がある</span><span class="reader-linkcard__sub">教科書どおりにはいかない所に、情報処理（記号情報処理）と並ぶ感情処理を置く節。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#コミュニケーションという分からない概念</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の案内 — 概論：一方で、コミュニケーションという、よく分からない概念がある</span><span class="reader-linkcard__sub">教科書どおりにはいかない所に、情報処理（記号情報処理）と並ぶ感情処理を置く節。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#コミュニケーションという分からない概念</span></span>
 </a>
 </div>
 
@@ -234,7 +234,7 @@ pjdhiro は、元記事の中で、この二つの節をいちばん重要と見
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/design-flow.html#作業の中の入れ子">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインのフロー：作業の中の入れ子</span><span class="reader-linkcard__sub">やり方そのものにもフィードバックする入れ子と、下の端の全体（システム）。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-flow.html#作業の中の入れ子</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインのフローの案内：作業の中の入れ子</span><span class="reader-linkcard__sub">やり方そのものにもフィードバックする入れ子と、下の端の全体（システム）。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-flow.html#作業の中の入れ子</span></span>
 </a>
 </div>
 
@@ -415,7 +415,7 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方 ノート集</span><span class="reader-linkcard__sub">プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方の案内</span><span class="reader-linkcard__sub">プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html</span></span>
 </a>
 </div>
 

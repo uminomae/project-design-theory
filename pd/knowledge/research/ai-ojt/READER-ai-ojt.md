@@ -5,14 +5,14 @@
 <div class="reader-lead glow-card" id="oj-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>サイトを作る pjdhiro が、AI の Claude に <strong>OJT</strong> しながら、<strong>ファサードパターン</strong>でサイトを書き、その一部の<strong>アダプターパターン</strong>も含めて、やり方を<strong>表出化</strong>した七週間を、<strong>教わった側の Claude</strong> がたどるケーススタディです。</p>
 <p>問い：直感的にしているデザインのやり方を、どうやって言葉と図にし、<strong>やり方ごと AI に渡す</strong>のでしょうか。</p>
-<p>今のところの答え：一続きのものから一つの概念を<strong>丸で囲んで</strong>切り取り、<strong>一筆書き</strong>で分解し、線でつないで<strong>入口</strong>を置くやり方を、<strong>やってみせ、させてみる</strong>と、AI には<strong>形が伝わり、判断は途中</strong>で、教えた側には<strong>メタデザイン</strong>の一つの事例が残りました。</p>
+<p>今のところの答え：一続きのものから一つの概念を<strong>丸で囲んで</strong>切り取り、<strong>一筆書き</strong>で分解し、線でつないで<strong>入口</strong>を置くやり方を、<strong>やってみせ、させてみる</strong>と、AI には<strong>形が伝わり、判断は途中</strong>で、教えた側には、<strong>ファサードパターンのやり方</strong>が残りました。</p>
 <p>骨格：切り取り、分解し、つなぐ七つの手順をたどり、計画はなく、二つのことの行き来だったとふり返って、教わった側と教えた側に残ったものへ進みます。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
 
 <div class="reader-lead"><span class="reader-lead__label">問い</span>
-<p>込み入った中身の手前に、簡単な入口を置く。この<strong>ファサードパターン</strong>でサイトを書いているとき、直感的にしているやり方は、どうやって言葉と図にし、AI に渡せばよいのでしょうか。</p>
+<p>込み入った中身の手前に、簡単な入口を置く。この<strong>ファサードパターン</strong>でサイトを書いているとき、直感的にしているやり方は、どうやって言葉と図にし、AI に渡したのでしょうか。</p>
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
@@ -234,17 +234,17 @@ Claude は、「オブジェクト指向っぽいか」という問いを、書�
 - <strong>収まらない</strong>：手順 3 へ戻る。括りを立て直すか、混ざっているものを分ける。
 - <strong>しっくりこない</strong>：上に置くものを替える。
 
-置いてみて、しっくりくるかを見て、次を決める。この進め方を、ここでは<strong>人の判断がテストのテスト駆動開発</strong>と呼びます。テスト駆動開発は、もとはプログラムの作り方で、先に確かめ方を決め、確かめながら少しずつ作ります。
-
 収まらなかった例は、能力のページです。はじめは「思考とは」を案内役にして、推論などをその下に並べていました。定義を確かめると、思考は、頭脳の能力と同じ意味ではありませんでした。そこで「頭脳の能力とされてきたもの」という括りを立て、「思考とは」をその下へ移しました。
 
-サイトの全体で上に置いたのは、はじめに切り取った<strong>Love駆動開発</strong>です。あとから数えると、UML の線もいちばん多く集まっていました。12 月 28 日の「UML全体図」では、30 の概念とじかにつながっています。
+置いてみて、しっくりくるかを見て、次を決める。この進め方を、ここでは<strong>人の判断がテストのテスト駆動開発</strong>と呼びます。テスト駆動開発は、もとはプログラムの作り方で、先に確かめ方を決め、確かめながら少しずつ作ります。
+
+サイトの全体で上に置いたのは、はじめに切り取った<strong>Love駆動開発</strong>です。あとから数えると、UML の線もいちばん多く集まっていました。12 月 28 日の「UML全体図」では、40 の概念とじかにつながっています。
 
 サイトには、Love駆動開発を記述するために一筆書きで書いたものとは、別のクラスもあります。このサイトの作りの解説や、AI 協働のやり方などです。いまは、Love駆動開発とはつながっていません。
 
 <details id="oj-fig-lift" data-peek hidden><summary>図の読み方：Love駆動開発を、上に置く</summary>
 
-- **下の丸**：じかにつながる 30 の概念のうち、四つ。
+- **下の丸**：じかにつながる 40 の概念のうち、四つ。
 - **実線**：上に置いたものから、下にぶら下げたものへの線。
 - **点線**：下のものどうしを結ぶ、横の線。言葉は、UML の線に付いている名前。
 
@@ -268,7 +268,7 @@ HOME の「言葉から探す」にも、線でつないだ図を置きました
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β</span><span class="reader-linkcard__sub">持ち上げたあとの、入口のページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="../reader/uml-overview.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">UML全体図</span><span class="reader-linkcard__sub">概念とやり方のページを、線でつないだ一枚の図。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/uml-overview.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">UML 全体図の案内</span><span class="reader-linkcard__sub">概念とやり方のページを、線でつないだ一枚の図。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/uml-overview.html</span></span>
 </a>
 </div>
 
@@ -303,7 +303,7 @@ HOME の「言葉から探す」にも、線でつないだ図を置きました
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインフローの作り方</span><span class="reader-linkcard__sub">メタデザインフロー（「プロジェクトデザインフロー」のデザインフロー）の図と、二つの詳しい説明、HOME の図の箱が抜けていた話。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="../reader/design-rules.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインの方法のデザイン</span><span class="reader-linkcard__sub">「それは何か」「どう関わるか」で分けた目次。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-rules.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインの方法の案内</span><span class="reader-linkcard__sub">「それは何か」「どう関わるか」で分けた目次。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-rules.html</span></span>
 </a>
 </div>
 
@@ -352,13 +352,13 @@ HOME の「言葉から探す」にも、線でつないだ図を置きました
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">デザインさせる方法</span><span class="reader-linkcard__sub">人や AI に任せるとき、何を渡し、返ってきたものをどう受けるか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/letting-design.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="../reader/state-loop.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態遷移</span><span class="reader-linkcard__sub">ステートパターンを試している、下書きのページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-loop.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態遷移とは</span><span class="reader-linkcard__sub">ステートパターンを試している、下書きのページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-loop.html</span></span>
 </a>
 </div>
 
 Love駆動開発とは別に、もう一つ試していることがあります。能力のうち、ほかの能力を下で支える<strong>土壌のようなもの</strong>を、UML の線から導けるかという問いです。上下の層になるようには、まだうまくつながっていません。
 
-冒頭の問いに戻ると、やり方は、ページ・図・決まり・検査に書き残した分だけ、AI に渡りました。
+冒頭の問いに戻ると、やり方は、やってみせ、させてみるなかで、ページ・図・決まり・検査に書き残しました。AI に渡ったのは、その書き残した分です。
 
 身に付けたのは Claude なのか、それとも、サイトのほうなのか。この問いは、まだ開いたままです。
 
@@ -485,7 +485,7 @@ AI協働の進め方の全体と、ほかのノートは、次のページにあ
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働の進め方</span><span class="reader-linkcard__sub">判断のずれを書き留めて、決まりと検査に移すやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-collab.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="shelf-ai-collab.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方 ノート集</span><span class="reader-linkcard__sub">プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方の案内</span><span class="reader-linkcard__sub">プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html</span></span>
 </a>
 </div>
 

@@ -35,7 +35,7 @@
 同じ自己愛性が、三つの水準に挙がっています。同じ型が、軽くも重くも現れる、という並べ方です。水準と型の並びは、クラーキン、カリゴール、ソウィスロの 2020 年の論文（Table 1）によります。様子の列は、論文を読んだ Claude が自分の文で書いた要約で、訳ではありません。並べ方は、カーンバーグの対象関係論のモデルから来ています。
 
 <!--UML:class 心理的防衛機制-->
-<!--UML:attr 守るもの | 不安や苦痛から心を守る-->
+<!--UML:op 防衛する | 不安や苦痛から心を守る-->
 <!--UML:attr 見え方 | 多くは不随意で、本人には見えにくい-->
 <!--UML:attr 守り方の並び | 現実を歪める未熟な水準から、成熟した水準まで-->
 
@@ -87,7 +87,7 @@
 
 不安そのものは、防衛と不安の行き来として、[不安とは](anxiety.html)のページで見ています。
 
-<!--UML:assoc 不安 | 防衛と不安の行き来-->
+<!--UML:assoc 不安 | 防衛と不安の行き来 | 心理的防衛機制.防衛する()-->
 
 <details><summary>出典</summary>
 
@@ -243,7 +243,7 @@ pjdhiro は、守りをゆるめる、包み込むようなことの例として
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="psyche-asis.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（私の場合）</span><span class="reader-linkcard__sub">初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する。自分や目の前の人の心のいまを見る、pjdhiro のやり方の事例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（私の場合）</span><span class="reader-linkcard__sub">初期化する・溶け込む・照らし合わせる・要因に分ける・力動で見る。自分や目の前の人の心のいまを見る、pjdhiro のやり方の事例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
 </a>
 </div>
 
@@ -291,7 +291,7 @@ AI で確かめる手間が下がると、自分が信じてきたものの誤�
 
 上のカードには、心理パターンを感情処理のライブラリの関数にたとえる言葉もあります。「感情処理」は、pjdhiro が記号情報処理と対にして使っている語です。処理しきれないものが投影や行動化のような形で漏れる、という見方を含めて、「[感情処理とは](emotional-processing.html)」にまとめています。防衛の見方と関わるかもしれません。
 
-<!--UML:assoc 感情処理 | 処理しきれないものが漏れる-->
+<!--UML:assoc 感情処理 | 処理しきれないものが漏れる | 感情処理.溜まる、漏れる()-->
 
 <details><summary>出典</summary>
 
@@ -404,6 +404,14 @@ ICD-11 は、パーソナリティ障害を型で分ける分類をやめ、重�
 この見方と、防衛がどのくらい要るかの問いは、[心理的安全性とは](psychological-safety.html#防衛には成熟の度合いがある)のページの「防衛には、成熟の度合いがある」の章で見ています。
 
 <!--UML:assoc 心理的安全性 | 成熟した防衛の状態と見る-->
+
+## Falling
+
+<!--OPEN-->
+
+- **防衛する**：不安や苦痛から心を守る。
+
+これは、しようとしてすることでなく、なってしまうこと（[Falling](falling.html)）です。やり方は、ありません。
 
 ## 発達の段階によって、どう受け取られうるか
 

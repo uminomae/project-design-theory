@@ -13,24 +13,24 @@ date: 2026-12-13
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β</span><span class="reader-linkcard__sub">何に駆られてプロジェクトを行うのか。なぜ、過去とは違うものになろうとするのか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
 </a>
 </div>
-<!--UML:assoc Love駆動開発 | 四つの探究の一つ「創造とは」が描く流れ-->
+<!--UML:assoc Love駆動開発 | 四つの探究の一つ「創造の探索」が描く流れ | Love駆動開発.開発の言葉を、場から切り離さずに、どう確かめるか()-->
 
 ## 創造は、どんな形をしているのか
 
 <!--OPEN-->
 
-pjdhiro は、デザインや構想の成果について「私が作ろうとしているようで、場が渦を巻くように生まれてくる」と話しています。できあがったものだけを見ていると、それを生んだまわりの動きは見えません。では、物事は、どんな流れを通って生まれてくるのでしょうか。その流れを書いているのが、探究の一つ「創造とは」です。Love駆動開発は、創造のこの形を、あとの章まで基礎として使います。
+pjdhiro は、デザインや構想の成果について「私が作ろうとしているようで、場が渦を巻くように生まれてくる」と話しています。できあがったものだけを見ていると、それを生んだまわりの動きは見えません。では、物事は、どんな流れを通って生まれてくるのでしょうか。その流れを書いているのが、探究の一つ「創造の探索」です。Love駆動開発は、創造のこの形を、あとの章まで基礎として使います。
 
 ### <span class="toc-sec"></span>創造は、場・波・縁・渦・束と進む
 
-「創造とは」は、創造が、場 → 波 → 縁 → 渦 → 束 と進むと置いています。「創造とは」のトップページの五段階の説明を短くまとめると、場は、波が立つ前の、安定した海のような状態です。波は、状況が変わり、差が分かれて向かい合うこと。縁は、異質なものが出会い、ぶつかる境目。渦は、二つが見分けられるのに一つであるかのようにまとまること。束は、新しい形として残る集まりで、それがまた次の場になります。この定義は暫定で、調べで見つかる特徴を組み込んで補強していく、とも書いています。
+「創造の探索」は、創造が、場 → 波 → 縁 → 渦 → 束 と進むと置いています。「創造の探索」のトップページの五段階の説明を短くまとめると、場は、波が立つ前の、安定した海のような状態です。波は、状況が変わり、差が分かれて向かい合うこと。縁は、異質なものが出会い、ぶつかる境目。渦は、二つが見分けられるのに一つであるかのようにまとまること。束は、新しい形として残る集まりで、それがまた次の場になります。この定義は暫定で、調べで見つかる特徴を組み込んで補強していく、とも書いています。
 <!--UML:class 創造の形-->
 <!--UML:attr 段 | 場 → 波 → 縁 → 渦 → 束-->
 <!--UML:attr 定義の置き方 | 暫定。補強していく-->
 
 <!--FIGURE:ldd-creation-definition-->
 
-pjdhiro は、五段階を海のたとえでも言い換えています。海 → 波 → 波間 → 渦 → 海流 の並びで、場は海、波は波、縁は波間、渦は渦、束は海流にあたります（「創造とは」の[五段階の表](https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html)の「海のたとえ」の列）。
+pjdhiro は、五段階を海のたとえでも言い換えています。海 → 波 → 波間 → 渦 → 海流 の並びで、場は海、波は波、縁は波間、渦は渦、束は海流にあたります（「創造の探索」の[五段階の表](https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html)の「海のたとえ」の列）。
 <!--UML:attr 海のたとえ | 海 → 波 → 波間 → 渦 → 海流 | たとえ-->
 
 ### <span class="toc-sec"></span>この形に並べて読める現象が、多くの領域にある
@@ -47,7 +47,7 @@ pjdhiro は、五段階を海のたとえでも言い換えています。海 �
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="https://uminomae.github.io/project-design-theory/cs/">
 <img class="reader-linkcard__thumb" src="../assets/thumbs/creation-space.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">創造とは</span><span class="reader-linkcard__sub">創造の5段階（場→波→縁→渦→束）を 30 の学問領域から探る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/cs</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">創造の探索</span><span class="reader-linkcard__sub">創造の5段階（場→波→縁→渦→束）を 30 の学問領域から探る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/cs</span></span>
 </a>
 </div>
 
@@ -76,7 +76,7 @@ pjdhiro は、この創造の形を、大海と波の像にいちばん近いと
 
 <details><summary>詳しく — 原典と、分野ごとの記録</summary>
 
-五つのまとまりの原典と、それを読んだ分野ごとの記録です。論の中身と、五段階に似ているかの読みは、記録の側にあります。30 の領域の記録の一覧は、[創造とは](https://uminomae.github.io/project-design-theory/cs/?modal=domains)の窓で開けます。五つの領域とテーマは pjdhiro が選び、どの論を取り上げるかは Claude が選びました。原典は、どれも本文に当たって確かめています。
+五つのまとまりの原典と、それを読んだ分野ごとの記録です。論の中身と、五段階に似ているかの読みは、記録の側にあります。30 の領域の記録の一覧は、[創造の探索](https://uminomae.github.io/project-design-theory/cs/?modal=domains)の窓で開けます。五つの領域とテーマは pjdhiro が選び、どの論を取り上げるかは Claude が選びました。原典は、どれも本文に当たって確かめています。
 
 - 物理学（散逸構造）：[Prigogine（1977）](https://www.nobelprize.org/uploads/2018/06/prigogine-lecture.pdf)・[Rayleigh（1916）](https://doi.org/10.1080/14786441608635602)・[Bénard（1901）](https://archive.org/details/lestourbillonsce00bena)。[物理学の記録](https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/evidence-D02-physics.md)の論 8、[複雑系科学の記録](https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/evidence-D29-complexity-science.md)の論 1。
 - 生命科学（受精）：[Reichmann ら（2018）](https://doi.org/10.1126/science.aar7462)。
@@ -94,7 +94,7 @@ pjdhiro は、この創造の形を、大海と波の像にいちばん近いと
 
 ### <span class="toc-sec"></span>駆動源は、どこにあるのか
 
-ただ、「創造とは」が問うているのは、物事が生まれるときの構造と過程です。何が渦を巻くまでの波を生み出しているのか、つまり駆動源は、そこでは問われていません。
+ただ、「創造の探索」が問うているのは、物事が生まれるときの構造と過程です。何が渦を巻くまでの波を生み出しているのか、つまり駆動源は、そこでは問われていません。
 <!--UML:attr 問わないこと | 波を生むもの（駆動源）-->
 
 では、目に見えて名前の付いた渦と、その下の波や場とは、どういう関係なのでしょうか。pjdhiro は、言葉や記号は場の渦を指す一面の切り取りで、渦は波と、波は場とひと続きだと見ています。渦が渦になりたい原因を持つのではなく、海が波を生み出すのだ、と（畳み「[言葉は、波間に見えた渦の名前](#ldd-vortex)」）。この先に出てくる意識も、信頼も、価値も、構想も、波間の渦に当てた名前として読んでみてください。Love駆動開発が見ようとしているのは、その波を生んでいるもののほうです。

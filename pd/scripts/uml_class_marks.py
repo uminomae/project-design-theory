@@ -5,12 +5,16 @@
 
 - <!--UML:class 名前-->：このページが形にする Class（«manifest»）。ページに一つ。
   抽象（| abstract）は付けない（設計書 §8.5 の「種類と形」・2026-12-18）。
+- <!--UML:define 名前-->（試し・2026-12-28）：このページは、ほかのページが形にするクラスの、章「定義」の中身を書く。class の代わりに置く。
+  このページの性質・関連・制約は、そのクラスのものとして読む（設計書 §8.5「入口と定義が分かれたクラス」）。
 - <!--UML:general 一般の語 | 読み-->：Generalization。この Class は、何の一種か。
 - <!--UML:individual 型 | 読み-->：このページの物は、型の一つ（実例）（試し・網とモデルの二つの層・2026-12-19）。
   一つの経典・一つの本のように、個体がはっきりしたものに置く。general とは並べない。
   図では、真ん中の箱を「名 : 型」に下線を引いた実例（モデルの層）にし、属性を「枠 = 値」で書く。
   下位の組（genset）は、実例の下位クラスにはできないので、網の層の「読みの並び」として、三角の無い点線でつなぐ。
 - <!--UML:attr 名 | 中身 | 種類-->：属性。種類（任意）は «» に入れて添える（たとえば、教科書の事実・模式図の約束・たとえ）。
+- <!--UML:op 名 | 中身-->：操作（メソッド・2026-12-28）。クラスのすること。名は「〜する」。図では、性質の下の段に「名()」と書く。中身は図に書かない。
+  中身の無い <!--UML:op 名--> は、やり方の正本 pjdhiro-howto-lib.json の一件（名は JSON と同じ。howto_lib_markup.py が見る）。
 - <!--UML:assoc 相手 | 中身-->：Association。サイトの論の、ほかの Class とのつながり。
 - <!--UML:part 相手 | 読み-->：全体と部分（集約）。全体の側のページにだけ置く。部分の側の図には、道具がこの印を逆から引いて、
   全体の箱とひし形を描く（wholes()・2026-12-23）。部分の側に関連の印を重ねて置かない。
@@ -51,7 +55,7 @@ MARK = re.compile(r"<!--UML:([a-z]+) (.*?)-->")
 NEAR = re.compile(r"<!--\s*uml\s*[:：]\s*[^\s>]*", re.I)
 STRICT_HEAD = re.compile(r"<!--UML:[a-z]+ ")
 # 種類ごとの、| で区切る欄の数の最小と最大（設計書 §8.5 の印の一覧。scripts/check-uml-marks.py もここを引く）
-FIELDS = {"class": (1, 1), "general": (1, 2), "individual": (1, 2), "attr": (2, 3), "assoc": (1, 2), "distinct": (1, 2),
+FIELDS = {"class": (1, 1), "define": (1, 1), "general": (1, 2), "individual": (1, 2), "attr": (2, 3), "op": (1, 2), "assoc": (1, 3), "distinct": (1, 2),
           "part": (1, 2),  # 全体と部分（試し 8・§8.5）
           "constraint": (1, 1), "genset": (2, 3), "instance": (2, 3), "sides": (2, 2),
           "operations": (1, 5), "on": (1, 2),  # やり方のページの印（§8.6。二つ目の欄と on は試し 6・三つ目の欄は試し 9・四つ目の欄は試し 10・五つ目の欄は試し 13）
@@ -93,7 +97,8 @@ def check_near(md):
 
 def parse(md):
     check_near(md)
-    m = {"class": None, "general": [], "individual": [], "attr": [], "part": [], "assoc": [], "distinct": [], "constraint": [], "genset": [], "genset_none": None, "instance": [], "sides": []}
+    m = {"class": None, "define": False, "general": [], "individual": [], "attr": [], "op": [], "part": [], "assoc": [], "distinct": [], "constraint": [], "genset": [], "genset_none": None, "instance": [], "sides": []}
+    refs = []  # 接続の印（関連の三つ目の欄・§8.5）：（相手, 参照している所の名）。確かめるのは uml_refs.py
     for kind, body in MARK.findall(md):
         if kind not in m or kind not in FIELDS:
             raise ValueError(f"<!--UML:{kind} …--> は知らない印")
@@ -101,10 +106,10 @@ def parse(md):
         lo = FIELDS[kind][0]
         if len(parts) < lo or not all(parts[:lo]):
             raise ValueError(f"<!--UML:{kind} {body.strip()[:40]}--> の欄が足りない（| で区切る欄が {lo} つは要る）")
-        if kind == "class":
+        if kind in ("class", "define"):
             if m["class"]:
-                raise ValueError("<!--UML:class …--> がページに二つある")
-            m["class"] = parts[0]
+                raise ValueError("<!--UML:class …--> か <!--UML:define …--> がページに二つある")
+            m["class"], m["define"] = parts[0], kind == "define"
         elif kind == "constraint":
             m["constraint"].append(parts[0])
         elif kind == "attr":
@@ -119,9 +124,12 @@ def parse(md):
             m["genset"].append((parts[0], [x.strip() for x in parts[1].split("・")], parts[2] if len(parts) > 2 else ""))
         else:
             m[kind].append((parts[0], parts[1] if len(parts) > 1 else ""))
+            if kind == "assoc" and len(parts) > 2:
+                refs.append((parts[0], parts[2]))
+    m["refs"] = refs
     m["interfaces"] = [(ja, state(md, cid)) for cid, ja in INTERFACES if f"<!--CP:{cid}-->" in md]
     if not m["class"]:
-        raise ValueError("<!--UML:class …--> が無い")
+        raise ValueError("<!--UML:class …-->（か <!--UML:define …-->）が無い")
     if m["genset_none"] and m["genset"]:
         raise ValueError("genset の「該当無し」と、下位の組を、同じページに並べない")
     if len(m["sides"]) > 1 or (m["sides"] and (m["individual"] or not (m["part"] or m["assoc"]))):
@@ -398,7 +406,7 @@ def links(md, page):
 
     # 冒頭の性質の印で、題に名を含む章も無いものは、定義の章（部品の印 definition の章）へ
     defn = next((sec_at(i) for i, ln in enumerate(lines) if "<!--CP:definition-->" in ln), None)
-    out = {"page": {}, "attr": {}, "sub": {}, "iface": {}, "miss": []}
+    out = {"page": {}, "attr": {}, "op": {}, "sub": {}, "iface": {}, "miss": []}
     for i, ln in enumerate(lines):
         for kind, body in MARK.findall(ln):
             parts = [x.strip() for x in body.split("|")]
@@ -408,10 +416,10 @@ def links(md, page):
                     out["page"][parts[0]] = rel_url(here, u)
                 elif u != here or not here:
                     out["miss"].append(parts[0])
-            elif kind == "attr":
+            elif kind in ("attr", "op"):
                 t = sec_at(i) or sec_named(parts[0]) or defn
                 if t:
-                    out["attr"][parts[0]] = "#" + t
+                    out[kind][parts[0]] = "#" + t
                 else:
                     out["miss"].append(parts[0])
             elif kind == "genset" and parts[0] != NO_GENSET:
@@ -421,7 +429,7 @@ def links(md, page):
                         out["sub"][sub] = "#" + t
                     else:
                         out["miss"].append(sub)
-    c = re.search(r"<!--UML:class (.*?)-->", md)
+    c = re.search(r"<!--UML:(?:class|define) (.*?)-->", md)
     for w, _ in wholes(c.group(1).strip()) if c else []:
         if here and idx.get(w):
             out["page"][w] = rel_url(here, idx[w])
@@ -551,7 +559,7 @@ def line(pts, marker=None, dash=None, stroke=MID):
 
 def draw(m, L=None):
     """L は links() の行き先（無ければ、箱を包まない）"""
-    L = L or {"page": {}, "attr": {}, "sub": {}, "iface": {}}
+    L = L or {"page": {}, "attr": {}, "op": {}, "sub": {}, "iface": {}}
     # 左につながりの列がある図は、線のそばに読みを書く分だけ、真ん中と右を SH ずらす（読みは、箱の中でなく線のそばに置く・§8.11）
     SH = 240 if m["part"] or m["assoc"] or m["distinct"] or wholes(m["class"]) else 0
     W = 1200 + SH
@@ -575,7 +583,7 @@ def draw(m, L=None):
     ap = 56 if any(L["attr"].get(a) for a, _, _ in attrs) else 34
     # 性質は「名 = 中身」。「：」の後ろは型と読まれる（UML 2.5.1 §9.5.4）。記述の種類（ステレオタイプ）は名の前に置く（§12.3.4）
     row_of = lambda a, v, k: (f"«{k}» " if k else "") + (f"{a} = {v}" if v else a)
-    longest = max([len(m["class"]) * 26 + 36] + [em_width(row_of(*x), 19) + 40 for x in attrs])
+    longest = max([len(m["class"]) * 26 + 36] + [em_width(row_of(*x), 19) + 40 for x in attrs] + [em_width(n + "()", 19) + 40 for n, _ in m["op"]])
     cw = min(max(380, longest), 600)
     # 性質の行は、箱（幅 600 まで）に収まらなければ折り返す。行が増えた分（一行 24）だけ、その性質の段を高くする
     ind = m["individual"][0] if m["individual"] else None
@@ -585,6 +593,12 @@ def draw(m, L=None):
         rows_txt.append(wrap_text(row_of(a, v, k), 19, cw - 32))
     row_h = [ap + LH * (len(t) - 1) for t in rows_txt]
     ch = 78 + (sum(row_h) if attrs else ap)
+    # 操作の区画（2026-12-28）：性質の下に線を引いて、やり方の名を並べる
+    LO = L.get("op", {})
+    op_txt = [wrap_text(o + "()", 19, cw - 32) for o, _ in m["op"]]
+    op_h = [(56 if LO.get(o) else 34) + LH * (len(t) - 1) for (o, _), t in zip(m["op"], op_txt)]
+    attr_bot = ch
+    ch += 13 + sum(op_h) if m["op"] else 0
     whole = wholes(m["class"])
     nleft = len(whole) + len(m["part"]) + len(m["assoc"]) + len(m["distinct"])
     if nleft > 5:  # 左の列が長いときは、クラスの箱を列の中ほどへ下げて、線を広げる
@@ -622,6 +636,18 @@ def draw(m, L=None):
             row.insert(0, f'<rect class="uml-link__hit" x="{cx - cw / 2 + 6}" y="{y0 - 6}" width="{cw - 12}" height="{row_h[i] - 2}" rx="4" fill="#ffffff" fill-opacity="0"/>')
         out += wrap(ah, f"性質「{a}」の章へ", row, name=1 if ah else 0)
         y0 += row_h[i]
+    if m["op"]:
+        oy = top + attr_bot
+        out.append(f'<line x1="{cx - cw / 2}" y1="{oy}" x2="{cx + cw / 2}" y2="{oy}" stroke="{NAVY}" stroke-width="2"/>')
+        oy += 13
+        for (o, _), t, h in zip(m["op"], op_txt, op_h):
+            oh = LO.get(o)
+            row = [text(cx - cw / 2 + 18, oy + (h - LH * (len(t) - 1)) // 2 + LH * j, x, 19, anchor="start") for j, x in enumerate(t)]
+            if oh:
+                row[1:] = [r.replace("<text ", '<text class="uml-link__name" ', 1) for r in row[1:]]
+                row.insert(0, f'<rect class="uml-link__hit" x="{cx - cw / 2 + 6}" y="{oy - 6}" width="{cw - 12}" height="{h - 2}" rx="4" fill="#ffffff" fill-opacity="0"/>')
+            out += wrap(oh, f"メソッド「{o}」の章へ", row, name=1 if oh else 0)
+            oy += h
     if m["general"]:
         out.append(line([(cx, top), (cx, gy)], marker="tri", stroke=HUE["general"]))
         # 読みの文は矢印の右に置く。右の実現の線に届くなら、その手前で折り返す

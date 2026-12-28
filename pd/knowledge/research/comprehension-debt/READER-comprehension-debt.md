@@ -91,7 +91,7 @@
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">理解負債とは：理解負債は、新しい差なのか</span><span class="reader-linkcard__sub">二人の書いたものと出典、語の出どころ、ほかの人の呼び方を見る概念ページ</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html#cdt-scale</span></span>
 </a>
 </div>
-<!--UML:assoc 理解負債 | 新しい差なのか-->
+<!--UML:assoc 理解負債 | 新しい差なのか | 理解負債の清算.問い-->
 
 ### コードの外にも、同じ形の差はあるのか
 
@@ -114,7 +114,7 @@
 - 残る面：決まった日に決まった額を返す約束が残る。その負担は、進んだあとで見える
 
 参考：「[負債とは](debt.html)」の「[負債を、一旦どう定義するか](debt.html#db-definition)」「[会計の目と、金融の目の間](debt.html#db-two-eyes)」「[今と、先の間](debt.html#db-now-later)」
-<!--UML:assoc 負債 | 一旦の定義・会計の目と金融の目の間・今と先の間-->
+<!--UML:assoc 負債 | 一旦の定義・会計の目と金融の目の間・今と先の間 | 理解負債の清算.清算する()-->
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="debt.html">
@@ -1213,6 +1213,8 @@ pjdhiro は、その清算は、神は死んだ、のようなことが起きる
 </div>
 
 三つの向きを清算の語でまとめ、三つめに pjdhiro の見方を置き、その材料にニーチェの記述を当てたのは、このページの読みです。
+
+<!--UML:op 清算する | 負債を返して終えるか、畳んで引き取らせるか、土台ごと替わる-->
 <!--UML:genset 清算の向き | 返して終える・畳んで引き取らせる・土台ごと替わる-->
 
 #### 今は、創造の五段階のどこにいるのか
@@ -1383,6 +1385,14 @@ AI が理解負債を生むだけでなく、その解決にも使えるなら�
 </details>
 
 <p class="reader-lead"><span class="reader-lead__label">この章の答え</span>同じことは、今回も起きるのかもしれません。使う速さが理解を追い越し、害が出てから止めたり、埋まらないまま使い続けたりする形です。違うのは、古い記録と今の説明を照らし合わせる手間が小さくなり、これまで見過ごされてきた差が見つかりやすくなることです。ただ、過去の例では、差が見つかっても、人が動いてやり方や決まりを変えるまで、そのまま続いていました。今回も、現場で確かめ直すことと、外からの歯止めが要りそうです。</p>
+
+## やり方
+
+<!--OPEN-->
+
+- **清算する**：負債を返して終えるか、畳んで引き取らせるか、土台ごと替わる。
+
+どの順で何をするかは、🚧 工事中です。
 
 <!--PART:結び-->
 

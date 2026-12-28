@@ -16,7 +16,7 @@
 <p class="fig-title"><b>不安のクラス図</b> <a class="info-i" href="#fig-anxiety-definition-props" aria-label="不安のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-anxiety-definition" data-zoom data-zoom-title="不安のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 840" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に不安の箱（湧く所・向ける先・書かれ方）があり、下に言い方の下位（新田・フロイト・メイ・キルケゴール・森田・ボウルビィ・脳と行動の研究）、横に恐怖との区別と、解離（新田）・心理的防衛機制・心理的安全性・自我の発達段階への関連、三つの制約の注が付きます。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 840" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「不安」のクラスがあります。性質は、「湧く所」（支えてきたものが揺らぐ所）、「向ける先」（定まらない）、「書かれ方」（消すより、備えや育ちの側）です。下位の組「言い方」に、「新田」「フロイト」「メイ」「キルケゴール」「森田」「ボウルビィ」「脳と行動の研究」が並びます。つながりの線が、「解離（新田）」（不安こそ解離）、「心理的防衛機制」（守りの境目に置かれる）、「心理的安全性」（無い状態は不安の防衛）、「自我の発達段階」（段階で主な不安が違う）へ伸びます。区別の線が、「恐怖」（向ける相手が定まる）へ伸びます。読み違えを止める三つの制約の注があります：「新田の解離を、教科書の解離と読まない」「不安の全部を、大事な感情と読まない」「脱中心化や止観を、防衛を止める手と読まない」。">
 <rect width="1440" height="840" fill="#ffffff"/>
 <rect x="650.0" y="110" width="380" height="180" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">不安</text>

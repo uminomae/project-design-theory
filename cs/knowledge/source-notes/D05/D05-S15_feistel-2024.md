@@ -46,7 +46,7 @@
 
 ### 主張 4: 第2種運動論的相転移とパーコレーション（臨界点 c=1）
 
-> "When studying the transition-region lamp laser, we shall find that the laser shows features of a second-order phase transition (Haken 1977). [...] In the vicinity of the transition point [...] microscopic fluctuations grow to macroscopic amplitudes due to the weakness of restoring forces (mathematically, real parts of Lyapunov coefficients). This behaviour is universal for transitions of the second kind." (p.7)
+> "'When studying the transition-region lamp laser, we shall find that the laser shows features of a second-order phase transition' (Haken 1977 [...], p. 225). [...] In the vicinity of the transition point, otherwise, microscopic fluctuations grow to macroscopic amplitudes due to the weakness of restoring forces (mathematically, disappearing real parts of Lyapunov coefficients). This behaviour is universal for transitions of the second kind" (p.7。一文目は Feistel が引く Haken 1977 の言葉)
 
 > "Below the critical point, c = 1, the graph consists of finite clusters only. Beyond the transition, the graph includes a 'giant' (infinite) component and, therefore, has a different symmetry." (p.8, Eq.2-5: c = K/N coordination number)
 

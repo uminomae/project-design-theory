@@ -1,4 +1,4 @@
-// uml-overview.js — 「UML全体図」（reader/uml-overview.html）の図を描く（2026-12-27）。ほかのページの小窓（openDialog）も、同じ図を使う。
+// uml-overview.js — 「UML 全体図の案内」（reader/uml-overview.html）の図を描く（2026-12-27）。ほかのページの小窓（openDialog）も、同じ図を使う。
 // 並べ方は ../content/uml-overview.json（手で直す）。クラスと関連の線は page-relations.json（UML の印から自動で作る）。
 // views の一つが「並べ替える」ボタン一つになる。並べ方の計算は uml-overview-layout.js、三次元と点の形は uml-overview-parts.js の部品を使う。
 import { KINDS, KIND, load, el, svg, button, pageLink, shape, drawBall } from './uml-overview-parts.js';
@@ -7,7 +7,57 @@ import { arrange, rows, settle, BOX } from './uml-overview-layout.js';
 const LINES = [['関連', 'rel', '関連（ページの UML の印）'], ['要る', 'need', '要る（試し。矢の先が、要るもの）'], ['助け', 'help', '助け（試し。矢の先が、助けるもの）']];
 const LINE = Object.fromEntries(LINES.map(([kind, key]) => [kind, key]));
 
-function drawFlat(view, a, at, pick) {
+/** 平面の図：重ねた所で、スペースを押したままスクロールすると、指している所を中心に大きさが変わる。
+   スペースだけを押して離したときは、選んでいるボタンや箱を、いつものとおり押したことにする */
+function spaceZoom(box, root, changed) {
+  let held = false, used = false;
+  const down = (e) => {
+    if (e.key !== ' ' || e.target.closest?.('input, textarea')) return;
+    e.preventDefault(); // ページが下へ送られないように
+    e.stopPropagation();
+    if (!held) used = false;
+    held = true;
+  };
+  const up = (e) => {
+    if (e.key !== ' ' || !held) return;
+    e.preventDefault();
+    e.stopPropagation();
+    held = false;
+    if (!used) e.target.closest?.('button, summary, [role="button"]')?.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true }));
+  };
+  const blur = () => { held = false; };
+  const leave = () => {
+    held = false;
+    removeEventListener('keydown', down, true);
+    removeEventListener('keyup', up, true);
+    removeEventListener('blur', blur);
+  };
+  box.addEventListener('pointerenter', () => {
+    addEventListener('keydown', down, true);
+    addEventListener('keyup', up, true);
+    addEventListener('blur', blur);
+  });
+  box.addEventListener('pointerleave', leave);
+  box.addEventListener('wheel', (e) => {
+    if (!held) return;
+    e.preventDefault();
+    used = true;
+    const r = root.getBoundingClientRect(), side = Math.min(r.width, r.height), fit = Math.min(box.clientWidth, box.clientHeight);
+    const fx = (e.clientX - r.left - (r.width - side) / 2) / side, fy = (e.clientY - r.top - (r.height - side) / 2) / side;
+    const step = (e.deltaY || e.deltaX) * [1, 16, 400][e.deltaMode]; // Shift などで横に送られる環境もある
+    const next = Math.min(Math.max(fit * 6, 3000), side * Math.exp(-Math.max(-100, Math.min(100, step)) * 0.004));
+    const on = next > fit;
+    changed(on);
+    root.style.width = root.style.height = on ? `${next}px` : '';
+    if (!on) return;
+    const n = root.getBoundingClientRect();
+    box.scrollLeft += n.left + fx * next - e.clientX;
+    box.scrollTop += n.top + fy * next - e.clientY;
+  }, { passive: false });
+  return leave;
+}
+
+function drawFlat(view, a, at, pick, zoomed) {
   const h = a.half;
   const root = svg('svg', { viewBox: `${-h} ${-h} ${2 * h} ${2 * h}`, role: 'group', 'aria-label': `UML全体図。${view.button.replace(/並べ替える$/, '並べた')}平面の図` });
   const defs = svg('defs', {});
@@ -47,7 +97,9 @@ function drawFlat(view, a, at, pick) {
   });
 
   view.layers.forEach((l, i) => { if (a.radii[i]) root.append(svg('text', { class: 'uo-layer', x: 0, y: 17 - a.rims[i], 'text-anchor': 'middle' }, l.name)); });
+  (view.hubs || []).forEach((c) => { const [x, y] = a.at[c.class]; root.append(svg('text', { class: 'uo-layer', x, y: y + BOX.h / 2 + 24, 'text-anchor': 'middle' }, c.side)); });
   const box = el('div', 'pr-flat uo-flat', root);
+  const leave = spaceZoom(box, root, (on) => { box.classList.toggle('is-big', on); zoomed(on); });
   const center = (g) => {
     const r = g.getBoundingClientRect(), b = box.getBoundingClientRect();
     box.scrollLeft += (r.left + r.right - b.left - b.right) / 2;
@@ -55,6 +107,7 @@ function drawFlat(view, a, at, pick) {
   };
   return {
     box,
+    leave,
     select(name, near) {
       box.classList.toggle('is-on', !!name);
       Object.entries(nodes).forEach(([k, g]) => { g.classList.toggle('is-hit', !!name && (k === name || near.has(k))); g.classList.toggle('is-me', k === name); });
@@ -63,6 +116,7 @@ function drawFlat(view, a, at, pick) {
     },
     size(on, name) {
       box.classList.toggle('is-big', on);
+      root.style.width = root.style.height = '';
       if (on) center(nodes[name] || root.querySelector('.uo-disc:last-of-type'));
     },
   };
@@ -72,7 +126,7 @@ let turning = !matchMedia('(prefers-reduced-motion: reduce)').matches; // 三次
 
 /** 一つの並べ方の、図と説明の一組 */
 function build(given, base, first, start) {
-  const view = settle(given, base), auto = !!view.auto;
+  const view = settle(given, base), auto = !!view.auto, core = view.hubs ? '二つの入口' : 'まんなか';
   const a = arrange(view, base);
   const at = Object.fromEntries(base.nodes.map((n) => [n.name, n]));
   const notes = Object.fromEntries(view.layers.flatMap((l) => l.classes.map((c) => [c.class, c])));
@@ -92,9 +146,9 @@ function build(given, base, first, start) {
   const clear = button('', '選択を外す', () => { pick(''); select.focus(); });
   const go = (name) => button('pr-go', name, () => { pick(name); info.querySelector('.pr-info__title').focus(); });
 
-  const flat = drawFlat(view, a, at, pick);
+  const flat = drawFlat(view, a, at, pick, (on) => big.setAttribute('aria-pressed', on));
   const middle = view.layers[0].classes.length === 1 ? view.layers[0].classes[0].class : '';
-  const ball = drawBall({ center: middle, ball: { shells: a.shells }, links: a.links, nodes: base.nodes.filter((n) => a.ball[n.name]).map((n) => ({ name: n.name, type: n.type, ball: a.ball[n.name] })) }, pick, (t) => { count.textContent = t; });
+  const ball = drawBall({ center: middle, core, ball: { shells: a.shells }, links: a.links, nodes: base.nodes.filter((n) => a.ball[n.name]).map((n) => ({ name: n.name, type: n.type, ball: a.ball[n.name] })) }, pick, (t) => { count.textContent = t; });
 
   function pick(name) {
     name = a.inside[name] || name;
@@ -113,7 +167,8 @@ function build(given, base, first, start) {
     const title = el('p', 'pr-info__title', n.name);
     title.tabIndex = -1;
     const layer = view.layers[a.layerOf[chosen]], c = notes[chosen];
-    const where = auto ? (layer ? 'まんなか。' : a.step[chosen] ? `まんなかから、線を ${a.step[chosen]} 本たどると届きます。` : 'まんなかから届く線がありません。') : layer ? `層は「${layer.name}」。` : a.step[chosen] ? `層の外。線を ${a.step[chosen]} 本たどると、層の中に届きます。` : '層の外。層の中へ届く線がありません。';
+    const paths = (view.hubs || []).map((x, i) => (chosen in a.far[i] && x.class !== chosen ? `${x.class}から線を ${a.far[i][chosen]} 本` : '')).filter(Boolean).join('、');
+    const where = auto ? (layer ? (view.hubs ? `二つの入口の一つ（${c.side}）。${paths ? `${paths}たどると届きます。` : ''}` : 'まんなか。') : !a.step[chosen] ? `${core}から届く線がありません。` : view.hubs ? `${paths}たどると届きます。` : `まんなかから、線を ${a.step[chosen]} 本たどると届きます。`) : layer ? `層は「${layer.name}」。` : a.step[chosen] ? `層の外。線を ${a.step[chosen]} 本たどると、層の中に届きます。` : '層の外。層の中へ届く線がありません。';
     info.append(title, el('p', '', `${n.type}。${where} `, pageLink('ページを開く', n.path)));
     if (c?.quote) info.append(el('p', '', `「${c.quote}」`, ' ', el('small', '', '（', pageLink(`${c.from || chosen}のページ`, at[c.from || chosen].path), '）')));
     if (c?.note) info.append(el('p', '', c.note));
@@ -139,7 +194,7 @@ function build(given, base, first, start) {
   const spin = button('', '', () => { turning = !turning; showSpin(); });
   const showSpin = () => { spin.textContent = turning ? '回転を止める' : '回転させる'; ball.turn(turning); };
   showSpin();
-  const tools2 = el('span', 'pr-tools__set', big), tools3 = el('span', 'pr-tools__set', spin, plus, minus, button('', '向きを戻す', () => ball.home()));
+  const tools2 = el('span', 'pr-tools__set', big, el('span', 'pr-small uo-hint', 'スペース＋スクロールでもできます')), tools3 = el('span', 'pr-tools__set', spin, plus, minus, button('', '向きを戻す', () => ball.home()));
   const legend = el('p', 'pr-kinds', ...LINES.filter(([k]) => a.links.some((l) => l.kind === k)).map(([, key, text]) => el('span', '', el('i', `uo-key uo-key--${key}`), ` ${text}`)));
   const view2 = el('div', '', flat.box, legend), view3 = el('div', '', ball.canvas, count);
   const looks = [button('', '平面', () => look(false)), button('', '三次元', () => look(true))];
@@ -156,7 +211,7 @@ function build(given, base, first, start) {
   set.setAttribute('aria-label', '見せ方');
   const names = (list, why) => el('ul', why ? '' : 'pr-names', ...list.map((k) => el('li', '', pageLink(k, at[k].path), why ? `：${why[k]}` : '')));
   const undecided = Object.keys(wait).filter((k) => at[k]);
-  const outside = el('details', 'pr-outside', el('summary', '', auto ? `まんなかから線の届かないもの（${a.apart.length}）` : `迷って層に入れていないもの（${undecided.length}）と、線の届かないもの（${a.apart.length}）`),
+  const outside = el('details', 'pr-outside', el('summary', '', auto ? `${core}から線の届かないもの（${a.apart.length}）` : `迷って層に入れていないもの（${undecided.length}）と、線の届かないもの（${a.apart.length}）`),
     ...(auto ? [] : [el('p', 'pr-info__head', '迷って層に入れていないもの'), names(undecided, wait), el('p', 'pr-info__head', '層の中へ届く線の無いもの')]), names(a.apart));
   root.append(el('div', 'pr-tools', set, el('label', '', '選ぶ ', select), clear, tools2, tools3),
     el('p', 'pr-kinds', ...KINDS.map(([name, key, sign]) => el('span', '', el('b', `pr-c-${key}`, sign), ` ${name}`))),
@@ -165,6 +220,7 @@ function build(given, base, first, start) {
   pick(first || '');
   root.start = () => { if (root.clientWidth < 700) size(true); };
   root.chosen = () => chosen;
+  root.leave = flat.leave;
   return root;
 }
 
@@ -190,6 +246,7 @@ function whole(base, d) {
   function open(v, first) {
     d.views.forEach((x, i) => buttons[i].setAttribute('aria-pressed', x === v));
     const next = build(v, base, first ?? now?.chosen(), now?.three);
+    now?.leave(); // 前の図が見ていたキーを放す
     stage.replaceChildren(next);
     now = next;
     next.start();
@@ -198,7 +255,7 @@ function whole(base, d) {
   group.setAttribute('role', 'group');
   group.setAttribute('aria-label', '並べ方');
   root.append(group, stage);
-  return { root, start: (id, first) => open(d.views.find((v) => v.id === id) || d.views[0], first || '') };
+  return { root, leave: () => now?.leave(), start: (id, first) => open(d.views.find((v) => v.id === id) || d.views[0], first || '') };
 }
 
 /** 図だけのページ：静的な一覧を、図に置き換える */
@@ -239,6 +296,7 @@ export async function openDialog(from) {
     dialog.append(el('div', 'peek__head', title, close), reading, el('div', 'peek__body'), el('div', 'peek__foot', more));
     dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
     dialog.addEventListener('close', () => {
+      dialog.fig?.leave();
       dialog.querySelector('.peek__body').replaceChildren();
       opener?.focus({ preventScroll: true });
     });
@@ -247,6 +305,7 @@ export async function openDialog(from) {
   if (dialog.open) return;
   opener = from;
   const fig = whole(base, d), body = dialog.querySelector('.peek__body');
+  dialog.fig = fig;
   body.replaceChildren(fig.root);
   dialog.showModal();
   fig.start();

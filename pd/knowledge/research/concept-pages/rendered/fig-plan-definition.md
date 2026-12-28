@@ -4,6 +4,7 @@
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「計画」
 - 性質（属性）：「時」「考えるもの」「二つの面」「外れるわけ」「あてにするもの」
+- メソッド：「計画する」
 - つながり（関連）：「デザイン」「設計」「変化への対応」
 - 区別するもの：「創発的戦略」
 - 制約：「形式化した手続きだけを計画と読まない」「従来の方法を捨てよと読まない」
@@ -17,9 +18,9 @@
 <p class="fig-title"><b>計画のクラス図</b> <a class="info-i" href="#fig-plan-definition-props" aria-label="計画のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-plan-definition" data-zoom data-zoom-title="計画のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 736" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「計画」の箱に、時・考えるもの・二つの面・外れるわけ・あてにするものの属性があり、言い方の下位（辞書・事典・ミンツバーグの狭い定義・このサイトの一旦の定義）に分かれます。創発的戦略との区別の線、デザイン・設計・変化への対応へのつながり、約束「段階の受け取られ方」への実現の線、形式化した手続きだけ・従来の方法を捨てる、と読まない二つの制約の注が付きます。">
-<rect width="1440" height="736" fill="#ffffff"/>
-<rect x="612.9" y="110" width="454.2" height="358" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 783" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「計画」のクラスがあります。性質は、「時」（行う前に考えておく）、「考えるもの」（目指すものと、手段や順序）、「二つの面」（考えることと、その中身）、「外れるわけ」（変動の予測・合意の欠けなど）、「あてにするもの」（その場で足りない所を埋める）です。メソッドは、「計画する」（行う前に、目指すものと、そこへ向かう手段や順序を考えておく）です。下位の組「言い方」に、「辞書」「事典」「ミンツバーグの狭い定義」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「デザイン」（厄介な問題が受け継がれた）、「設計」（意図が途中で育つ）、「変化への対応」（計画に従うより価値を置く）へ伸びます。区別の線が、「創発的戦略」（行いの型で形になる）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「形式化した手続きだけを計画と読まない」「従来の方法を捨てよと読まない」。">
+<rect width="1440" height="783" fill="#ffffff"/>
+<rect x="612.9" y="110" width="454.2" height="405" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">計画</text>
 <rect x="612.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="687.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -38,6 +39,8 @@
 <rect class="uml-link__hit" x="618.9" y="409" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="630.9" y="443" font-size="19" text-anchor="start" fill="#0f172a">あてにするもの = その場で足りない所を埋める</text>
 </a>
+<line x1="612.9" y1="468" x2="1067.1" y2="468" stroke="#2e3a6e" stroke-width="2"/>
+<text x="630.9" y="498" font-size="19" text-anchor="start" fill="#0f172a">計画する()</text>
 <a class="uml-link" href="design.html" aria-label="デザインのページへ"><title>デザインのページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">デザイン</text>
@@ -63,33 +66,33 @@
 <text class="uml-link__name" x="1295" y="85" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1067.1,134 1130,134 1130,68 1154.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,68 L1154.0,76.0 L1154.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,504 840.0,484.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,468 L848.0,484.0 L832.0,484.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="496" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="435.0" y1="504" x2="1245.0" y2="504" stroke="#6d28d9" stroke-width="2"/>
-<line x1="435.0" y1="504" x2="435.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,551 840.0,531.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,515 L848.0,531.0 L832.0,531.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="543" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="435.0" y1="551" x2="1245.0" y2="551" stroke="#6d28d9" stroke-width="2"/>
+<line x1="435.0" y1="551" x2="435.0" y2="585" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#何を計画と呼ぶか" aria-label="「辞書」の章へ"><title>「辞書」の章へ</title>
-<rect x="315.0" y="538" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="435.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">辞書</text>
+<rect x="315.0" y="585" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="435.0" y="620" font-size="17" text-anchor="middle" fill="#0f172a">辞書</text>
 </a>
-<line x1="705.0" y1="504" x2="705.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
+<line x1="705.0" y1="551" x2="705.0" y2="585" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#何を計画と呼ぶか" aria-label="「事典」の章へ"><title>「事典」の章へ</title>
-<rect x="585.0" y="538" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="705.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">事典</text>
+<rect x="585.0" y="585" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="705.0" y="620" font-size="17" text-anchor="middle" fill="#0f172a">事典</text>
 </a>
-<line x1="975.0" y1="504" x2="975.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
+<line x1="975.0" y1="551" x2="975.0" y2="585" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#何を計画と呼ぶか" aria-label="「ミンツバーグの狭い定義」の章へ"><title>「ミンツバーグの狭い定義」の章へ</title>
-<rect x="855.0" y="538" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="975.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">ミンツバーグの狭い定義</text>
+<rect x="855.0" y="585" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="975.0" y="620" font-size="17" text-anchor="middle" fill="#0f172a">ミンツバーグの狭い定義</text>
 </a>
-<line x1="1245.0" y1="504" x2="1245.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1245.0" y1="551" x2="1245.0" y2="585" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#何を計画と呼ぶか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="1125.0" y="538" width="240" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="1245.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="1125.0" y="585" width="240" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="1245.0" y="620" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<path class="uml-link__edge" d="M20 628H1408L1420 640V716H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 628V640H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="662" font-size="17" text-anchor="start" fill="#0f172a">{形式化した手続きだけを計画と読まない}</text>
-<text x="36" y="694" font-size="17" text-anchor="start" fill="#0f172a">{従来の方法を捨てよと読まない}</text>
-<polyline points="1067.1,448 1432,448 1432,672.0 1420,672.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 675H1408L1420 687V763H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 675V687H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="709" font-size="17" text-anchor="start" fill="#0f172a">{形式化した手続きだけを計画と読まない}</text>
+<text x="36" y="741" font-size="17" text-anchor="start" fill="#0f172a">{従来の方法を捨てよと読まない}</text>
+<polyline points="1067.1,495 1432,495 1432,719.0 1420,719.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>計画を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

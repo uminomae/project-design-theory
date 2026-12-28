@@ -83,7 +83,7 @@
 |------|---------|------|---------|
 | 1 場 (Field) | 農業が均一に分散した「フィーチャレス平原」の初期状態——まだ製造業集積が形成されていない中立的な場——が「漂う」状態に対応 | 中 | "one might idealize the distribution of this first stratum by imagining it uniformly spread across a featureless plain" (p.5) |
 | 2 波 (Wave) | 輸送費が臨界値を下回ったときの循環的因果の発火——小さな初期差が増幅される揺れ——が「分離・対立」に対応 | 強 | "small changes in the parameters of the economy may have large effects on its qualitative behavior... the process will feed on itself" (p.7) |
-| 3 縁 (Relation) | 「位相境界（phase boundary）」——収束と分岐を分ける臨界曲線——が縁（境界・関係が生まれる場所）に強く対応 | 強 | "the parameters define a sort of 'phase boundary'; the geography of economies that lie on one side of that boundary will evolve in a fundamentally different way from that of economies that lie on the other side" (p.3) |
+| 3 縁 (Relation) | 「位相境界（phase boundary）」——収束と分岐を分ける臨界曲線——が縁（境界・関係が生まれる場所）に強く対応 | 強 | "These parameters define a sort of 'phase boundary'; the geography of economies that lie on one side of that boundary will evolve in a fundamentally different way from that of economies that lie on the other side" (p.3) |
 | 4 渦 (Vortex) | 製造業が一地域に集中した長期均衡（regional divergence equilibrium）——自己組織的に一つのまとまりとして立ち上がる——が渦に対応 | 強 | "When ν<1... regional divergence is the long-run equilibrium" (p.18) |
 | 5 束 (Bundle) | 多地域の中心都市ネットワーク（中心地＋後背地の階層的構造）——複数の渦が影響し合い方向性のある構造として残る——が束に対応 | 弱 | "one metropolis in region 1, but a second one in region 4. Each of these metropolises has a 'hinterland' of two rural regions" (p.23) |
 

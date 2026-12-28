@@ -165,7 +165,7 @@ The stage while you are not working on it does not always bear fruit. Poincaré,
 
 </div>
 
-The insight research is Knoblich et al. (1999). The paper opens with "Experience is both a help and a hindrance", and sets up the hypothesis that an impasse is broken by a change in how the problem is seen. It notes that it is not claiming that loosening the constraints on a solution to widen the options is something done on purpose, and proposes that it is one of the mind's responses to a run of failures (pp.1534–1535). This paper is read in the psychology record of "What Is Creation".
+The insight research is Knoblich et al. (1999). The paper opens with "Experience is both a help and a hindrance", and sets up the hypothesis that an impasse is broken by a change in how the problem is seen. It notes that it is not claiming that loosening the constraints on a solution to widen the options is something done on purpose, and proposes that it is one of the mind's responses to a run of failures (pp.1534–1535). This paper is read in the psychology record of "Exploring Creation".
 
 Riso and Hudson write that, on the healthy side of the same type, inspiration can be sustained only by continuing to go beyond self-consciousness within the act of creating itself. Their way of putting it is that stepping back from the moment of creation to reflect loses the lack of self-consciousness that inspiration needs (pp.144–145). The descriptions of Enneagram types are descriptions from a book that portrays personality types, not experimental research. What kind of typology the Enneagram is is gathered in "[What Is the Enneagram?](enneagram.html)" (in Japanese).
 
@@ -179,7 +179,7 @@ Wallas (1926) *The Art of Thought*. Jonathan Cape (full text checked against [th
 
 Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin (Chapter 6, Type Four. Full text checked against an e-book. It can be read free through [Internet Archive's lending](https://archive.org/details/personalitytypes0000riso). Page numbers follow the print-page markers embedded in the e-book, rechecked against the Internet Archive scan of the print edition. pp.144–145, 149–150, 158). Paraphrases in the text are Claude's.
 
-Knoblich, Ohlsson, Haider & Rhenius ([1999](https://doi.org/10.1037/0278-7393.25.6.1534)) "Constraint relaxation and chunk decomposition in insight problem solving", *Journal of Experimental Psychology: Learning, Memory, and Cognition* 25(6):1534–1555 (full text checked against [the public PDF at the University of Cologne](https://www.kognition.uni-koeln.de/literature/Knoblich_etal_1999.pdf). The check was made for the psychology record of "[What Is Creation](https://uminomae.github.io/project-design-theory/cs/)" (in Japanese)).
+Knoblich, Ohlsson, Haider & Rhenius ([1999](https://doi.org/10.1037/0278-7393.25.6.1534)) "Constraint relaxation and chunk decomposition in insight problem solving", *Journal of Experimental Psychology: Learning, Memory, and Cognition* 25(6):1534–1555 (full text checked against [the public PDF at the University of Cologne](https://www.kognition.uni-koeln.de/literature/Knoblich_etal_1999.pdf). The check was made for the psychology record of "[Exploring Creation](https://uminomae.github.io/project-design-theory/cs/)" (in Japanese)).
 
 </details>
 

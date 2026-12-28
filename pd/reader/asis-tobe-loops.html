@@ -108,7 +108,7 @@
                 注記：随時追記中です。人の校閲はまだです。
             </div>
             <header class="reader-hero">
-                <h1>プロジェクトデザインフローの作り方 <span class="reader-version" data-reader-version="1.032" title="版。直すたびに 0.001 上がります">ver. 1.032</span></h1>
+                <h1>プロジェクトデザインフローの作り方 <span class="reader-version" data-reader-version="1.033" title="版。直すたびに 0.001 上がります">ver. 1.033</span></h1>
                 <p class="reader-subtitle">指し示す・つなぐ・名付けるを、くり返す</p>
             </header>
             <article class="reader-article prose-block">
@@ -346,7 +346,7 @@
 
 <p>ロジカルシンキングの行は、pjdhiro が、初心者に向けて、誤解を恐れずに大づかみに言った定義によります。推論の厳密な分け方は「<a href="reasoning.html">推論とは</a>」にあります。</p>
 <p>pjdhiro は、実用では what? と why? で十分で、理由のほかの関係記述まで必要になるのがデザインだ、と見ています。ほかの関係には、たとえば「〜の一種」や「〜の部分」、アダプターのような翻訳があります。</p>
-<p>pjdhiro は、UML・オブジェクト指向・モジュール化・プロセス思考を、どれも群盲象を評すような一面だと見ています。そのうえで、自分のやり方で作り、それらを確かめ方の一つとして使いました。どれもが指し示していたのは、概念定義と関係記述だった、というのが、やってみたあとの pjdhiro の結論です。</p>
+<p>pjdhiro は、UML・オブジェクト指向・モジュール化・プロセス思考を、どれも<a href="blind-men-elephant.html">群盲象を評す</a>ような一面だと見ています。そのうえで、自分のやり方で作り、それらを確かめ方の一つとして使いました。どれもが指し示していたのは、概念定義と関係記述だった、というのが、やってみたあとの pjdhiro の結論です。</p>
 <h3 id="2プロジェクトデザインフローとの違い">2（プロジェクトデザインフロー）との違い</h3>
 <p>2（プロジェクトデザインフロー）の形は、一つに決まっていません。流れの図でも、手順書でも、部品どうしの決まりを書いたものでもかまいません。どの形で書いても、要るのは、それが何かと、どう関わるかだからです。その二つを書くのが、3（デザインフローの作り方）です。</p>
 <p>概念定義と関係記述が変わると、できるデザインフローが変わります。たとえば、心の働きを分かって指し示すと、デザインフローに「自分（頭・心・身体）」が入ります。分からないまま指し示すと、作業の箱だけのデザインフローになるかもしれません。これは Claude が置いた例です。</p>
@@ -406,12 +406,15 @@
 </div></details><details class="sec" id="関連するページ"><summary><h2 class="sec-h2">関連するページ</h2></summary><div class="secbody">
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="design-rules.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインの方法のデザイン</span><span class="reader-linkcard__sub">方法を作るときと、作り直すときに使うものを集めた目次。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-rules.html</span></span>
+<img class="reader-linkcard__thumb" src="../assets/ogp/design-rules.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインの方法の案内</span><span class="reader-linkcard__sub">方法を作るときと、作り直すときに使うものを集めた目次。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-rules.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="situation-analysis.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトの現状を、どう分析するか</span><span class="reader-linkcard__sub">As-Is/To-Be 分析を含む、現状を分析する手法の一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/situation-analysis.html</span></span>
+<img class="reader-linkcard__thumb" src="../assets/ogp/situation-analysis.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトの現状分析の案内</span><span class="reader-linkcard__sub">As-Is/To-Be 分析を含む、現状を分析する手法の一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/situation-analysis.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="method-design.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/method-design.png" alt="" width="1200" height="630" loading="lazy">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトの進め方をデザインする</span><span class="reader-linkcard__sub">作るものと並べて、進め方そのものをデザインするやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/method-design.html</span></span>
 </a>
 </div>
@@ -435,8 +438,9 @@
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
 <li>クラス：「デザインフローの作り方」</li>
-<li>性質（属性）：「概念定義」「関係記述」「できるための条件」</li>
-<li>つながり（関連）：「アダプター」「ファサード」「止観」</li>
+<li>性質（属性）：「できるための条件」</li>
+<li>メソッド：「概念を定義する」「関係を記述する」</li>
+<li>つながり（関連）：「アダプター」「ファサード」「止観」「群盲象を評す」</li>
 <li>区別するもの：「フローで、フローを直すこと」</li>
 <li>制約：「いつでもコントラストを強めればよい、とは読まない」「順番どおりに、一度で進むとは読まない」</li>
 <li>読み取り元：ページに置いた class の印</li>
@@ -447,9 +451,9 @@
 <p class="fig-title"><b>デザインフローの作り方のクラス図</b> <a class="info-i" href="#fig-asis-tobe-loops-definition-props" aria-label="デザインフローの作り方のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-asis-tobe-loops-definition" data-zoom data-zoom-title="デザインフローの作り方のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 568" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「デザインフローの作り方」のクラスがあります。性質は、「概念定義」（それは何か、何を持つか）、「関係記述」（二つが、どう関わるか）、「できるための条件」（指し示すには、それが何か。つなぐには、二つの細かな理解）です。つながりの線が、「アダプター」（素直につながらない二つの、あいだに置く）、「ファサード」（指し示す・つなぐ・名付けるをくり返す、手順のほう）、「止観」（心で指さすことが、指し示すことと重なる）へ伸びます。区別の線が、「フローで、フローを直すこと」（作り方はそのまま。2.1 の輪）へ伸びます。読み違えを止める二つの制約の注があります：「いつでもコントラストを強めればよい、とは読まない」「順番どおりに、一度で進むとは読まない」。">
-<rect width="1440" height="568" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="270" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 628" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「デザインフローの作り方」のクラスがあります。性質は、「できるための条件」（指し示すには、それが何か。つなぐには、二つの細かな理解）です。メソッドは、「概念を定義する」（それは何か、何を持つかを書く）、「関係を記述する」（二つが、どう関わるかを書く）です。つながりの線が、「アダプター」（素直につながらない二つの、あいだに置く）、「ファサード」（指し示す・つなぐ・名付けるをくり返す、手順のほう）、「止観」（心で指さすことが、指し示すことと重なる）、「群盲象を評す」（同様の手法の見方）へ伸びます。区別の線が、「フローで、フローを直すこと」（作り方はそのまま。2.1 の輪）へ伸びます。読み違えを止める二つの制約の注があります：「いつでもコントラストを強めればよい、とは読まない」「順番どおりに、一度で進むとは読まない」。">
+<rect width="1440" height="628" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="283" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">デザインフローの作り方</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -457,18 +461,19 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#概念定義と関係記述" aria-label="性質「概念定義」の章へ"><title>性質「概念定義」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">概念定義 = それは何か、何を持つか</text>
-</a>
-<a class="uml-link" href="#概念定義と関係記述" aria-label="性質「関係記述」の章へ"><title>性質「関係記述」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="241" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">関係記述 = 二つが、どう関わるか</text>
-</a>
 <a class="uml-link" href="#できるための条件" aria-label="性質「できるための条件」の章へ"><title>性質「できるための条件」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="297" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">できるための条件 = 指し示すには、それが何か。つなぐには、</text>
-<text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">二つの細かな理解</text>
+<rect class="uml-link__hit" x="546.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">できるための条件 = 指し示すには、それが何か。つなぐには、</text>
+<text class="uml-link__name" x="558.0" y="243" font-size="19" text-anchor="start" fill="#0f172a">二つの細かな理解</text>
+</a>
+<line x1="540.0" y1="268" x2="1140.0" y2="268" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#概念定義と関係記述" aria-label="メソッド「概念を定義する」の章へ"><title>メソッド「概念を定義する」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="275" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="309" font-size="19" text-anchor="start" fill="#0f172a">概念を定義する()</text>
+</a>
+<a class="uml-link" href="#概念定義と関係記述" aria-label="メソッド「関係を記述する」の章へ"><title>メソッド「関係を記述する」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="331" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="365" font-size="19" text-anchor="start" fill="#0f172a">関係を記述する()</text>
 </a>
 <a class="uml-link" href="project-pattern-adapter.html" aria-label="アダプターのページへ"><title>アダプターのページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -492,14 +497,21 @@
 </a>
 <text x="238" y="227.0" font-size="12" text-anchor="start" fill="#334155">心で指さすことが、指し示すことと重なる</text>
 <polyline points="230,234.0 476,234.0 540.0,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="blind-men-elephant.html" aria-label="群盲象を評すのページへ"><title>群盲象を評すのページへ</title>
 <rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="325.0" font-size="14" text-anchor="middle" fill="#0f172a">フローで、フローを直すこと</text>
-<text x="256" y="311.0" font-size="12" text-anchor="start" fill="#334155">«区別» 作り方はそのまま。2.1 の輪</text>
-<polyline points="540.0,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<path class="uml-link__edge" d="M20 460H1408L1420 472V548H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 460V472H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="494" font-size="17" text-anchor="start" fill="#0f172a">{いつでもコントラストを強めればよい、とは読まない}</text>
-<text x="36" y="526" font-size="17" text-anchor="start" fill="#0f172a">{順番どおりに、一度で進むとは読まない}</text>
-<polyline points="1140.0,360 1432,360 1432,504.0 1420,504.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<text class="uml-link__name" x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">群盲象を評す</text>
+<path transform="translate(210 296) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="311.0" font-size="15" text-anchor="start" fill="#334155">同様の手法の見方</text>
+<polyline points="230,318.0 476,318.0 540.0,318.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<rect x="20" y="376" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="409.0" font-size="14" text-anchor="middle" fill="#0f172a">フローで、フローを直すこと</text>
+<text x="256" y="395.0" font-size="12" text-anchor="start" fill="#334155">«区別» 作り方はそのまま。2.1 の輪</text>
+<polyline points="540.0,379 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<path class="uml-link__edge" d="M20 520H1408L1420 532V608H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 520V532H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="554" font-size="17" text-anchor="start" fill="#0f172a">{いつでもコントラストを強めればよい、とは読まない}</text>
+<text x="36" y="586" font-size="17" text-anchor="start" fill="#0f172a">{順番どおりに、一度で進むとは読まない}</text>
+<polyline points="1140.0,373 1432,373 1432,564.0 1420,564.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>作り方の要素を、一つのクラスの性質とつながりとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -508,14 +520,14 @@
 
 <details class="acc"><summary>出典</summary>
 
-<p>As-Is/To-Be 分析の来歴の出典は、「<a href="situation-analysis.html#sa-asis-tobe">プロジェクトの現状を、どう分析するか</a>」にあります。</p>
+<p>As-Is/To-Be 分析の来歴の出典は、「<a href="situation-analysis.html#sa-asis-tobe">プロジェクトの現状分析の案内</a>」にあります。</p>
 </details>
 </div></details>
             </article>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
                 <a href="method-design.html">プロジェクトの進め方をデザインする</a> ・
-                <a href="situation-analysis.html">プロジェクトの現状を、どう分析するか</a> ・
+                <a href="situation-analysis.html">プロジェクトの現状分析の案内</a> ・
                 <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
             </footer>
         </div>

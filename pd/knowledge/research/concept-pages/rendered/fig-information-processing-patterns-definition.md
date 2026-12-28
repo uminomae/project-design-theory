@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
 - クラス：「情報処理のデザインパターン」
-- 性質（属性）：「何か」「記号の面からの読み方」
+- 性質（属性）：「定義」「記号の面からの読み方」
 - つながり（関連）：「記号情報処理」
 - 区別するもの：「情報処理」
 - 読み取り元：ページに置いた class の印
@@ -14,7 +14,7 @@
 <p class="fig-title"><b>情報処理のデザインパターンのクラス図</b> <a class="info-i" href="#fig-information-processing-patterns-definition-props" aria-label="情報処理のデザインパターンのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-information-processing-patterns-definition" data-zoom data-zoom-title="情報処理のデザインパターンのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 370" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="情報処理のデザインパターンのクラス。性質は、何か（情報を受けて、変えて、渡すやり方に、何度も現れる型）・記号の面からの読み方（三つを同じ重さで）。情報処理へ «区別»（語の定義は、概念ページ「情報処理とは」が受け持つ）。記号情報処理へ関連の線（解読・解釈・符号化の流れ）。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 370" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「情報処理のデザインパターン」のクラスがあります。性質は、「定義」（情報を受けて、変えて、渡すやり方に、何度も現れる型）、「記号の面からの読み方」（三つを同じ重さで）です。つながりの線が、「記号情報処理」（解読・解釈・符号化の流れ）へ伸びます。区別の線が、「情報処理」（語の定義は、概念ページ「情報処理とは」が受け持つ）へ伸びます。">
 <rect width="1440" height="370" fill="#ffffff"/>
 <rect x="546.4" y="110" width="587.2" height="190" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">情報処理のデザインパターン</text>
@@ -24,7 +24,7 @@
 <polyline points="621.4,70 621.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M613.4,94.0 L621.4,110 L629.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="631.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="546.4" y1="178" x2="1133.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="564.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">何か = 情報を受けて、変えて、渡すやり方に、何度も現れる型</text>
+<text x="564.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">定義 = 情報を受けて、変えて、渡すやり方に、何度も現れる型</text>
 <a class="uml-link" href="#記号の面から見るとは" aria-label="性質「記号の面からの読み方」の章へ"><title>性質「記号の面からの読み方」の章へ</title>
 <rect class="uml-link__hit" x="552.4" y="241" width="575.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="564.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">記号の面からの読み方 = 三つを同じ重さで</text>

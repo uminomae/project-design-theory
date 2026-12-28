@@ -17,7 +17,7 @@
 
 ## 2. 要旨（読んだ内容に基づく）
 
-Underhill は、神秘主義 (mysticism) を「人間精神の先天的傾向であり、超越的秩序との完全な調和への渇望」と定義する。彼女は mysticism を occultism や magic から峻別し、文化・時代を超えて persist する一貫した人間類型 — 感覚的経験に満足せず絶対的真実を精神的手段で追求する人々 — の体系的研究として提示する。現実認識の根本問題として、感覚印象は外部実在の symbolic representation にすぎず、実在そのものを伝えない。この限界ゆえに、Naturalism (感覚世界を実在と認める) / Idealism (美しいが使えない理論を構築する) / Skepticism (意識を超えた何かを知り得ないと結論する) の 3 つの哲学的立場はいずれも人間の絶対者への渇望を満たさない。mystics はこれに対し、直接交感 (direct communion) による transcendent reality との合一を主張する。Underhill は非合理的な 3 門 (religion, beauty, suffering) を提示し、vitalism (Bergson, Eucken, Driesch) の dynamic reality 観を mystical experience と並行するものとして引き合いに出す。mystical development は段階的 (awakening / purgation / illumination / dark night / union) に進み、多様な伝統で「substantial unanimity」を示す。
+Underhill は、神秘主義 (mysticism) を「人間精神の先天的傾向であり、超越的秩序との完全な調和への渇望」と定義する。彼女は mysticism を occultism や magic から峻別し、文化・時代を超えて persist する一貫した人間類型 — 感覚的経験に満足せず絶対的真実を精神的手段で追求する人々 — の体系的研究として提示する。現実認識の根本問題として、感覚印象は外部実在の symbolic representation にすぎず、実在そのものを伝えない。この限界ゆえに、Naturalism (感覚世界を実在と認める) / Idealism (美しいが使えない理論を構築する) / Skepticism (意識を超えた何かを知り得ないと結論する) の 3 つの哲学的立場はいずれも人間の絶対者への渇望を満たさない。mystics はこれに対し、直接交感 (direct communion) による transcendent reality との合一を主張する。Underhill は絶対へ出ていく三つの道 (religion, pain, beauty) を提示し、vitalism (Bergson, Eucken, Driesch) の dynamic reality 観を mystical experience と並行するものとして引き合いに出す。mystical development は段階的 (awakening / purgation / illumination / dark night / union) に進み、多様な伝統で大筋の一致を示す。
 
 ## 3. 主要主張（原文引用付き）
 
@@ -33,25 +33,27 @@ Underhill は、神秘主義 (mysticism) を「人間精神の先天的傾向で
 
 Underhill は哲学的 Naturalism / Idealism / Skepticism が全て失敗すると論じ、mystics の直接 communion のみが「絶対実在の存在を立て、かつその実在と知り、最終的に到達する可能性を示す」と主張する。
 
-### 主張 3: Reality への非合理的な 3 つの門は religion, beauty, suffering である
+### 主張 3: Reality への 3 つの門は religion, pain, beauty である
 
-> Underhill identifies three non-rational gateways to the Real: **religion**, **beauty**, and **suffering**. Each offers authentic contact with dimensions beyond sensory perception. Beauty particularly reveals spiritual reality "sensuously," as when encountering natural grandeur produces inexplicable ecstasy.
+Underhill は、哲学の行き止まりの代わりに、ある型の心が絶対へ出ていく三つの狭い道を見分けてきたと書く。"In religion, in pain, in beauty, and the ecstasy of artistic satisfaction [...] these persons insist that they recognize at any rate the fringe of the real." (p.24) 美については Hegel の言葉 "[Beauty] is merely the Spiritual making itself known sensuously" を引く (p.24)。
 
 このうち beauty は mysticism を aesthetics と橋渡しし、D15/D19 (美学・創造・物語) とも接続する。
 
 ### 主張 4: Vitalism は mysticism と形式的に並行する — Reality は dynamic becoming である
 
-> Eucken particularly develops a "spiritual vitalism" where "man is the meeting-point of various stages of Reality," capable of attaining genuine contact with independent spiritual dimensions through transformed consciousness.
+Underhill は Eucken の論を spiritual vitalism（Eucken 自身の呼び名は Activistic Philosophy）と呼び、こうまとめる (pp.39-40)。"Reality, says Eucken, is an independent spiritual world, unconditioned by the apparent world of sense." 人は "the meeting point of various stages of Reality" で、感覚の世界の縛りを超えて "re-born" し、より高い意識の水準へ移らなければならない。
 
 Bergson の élan vital, Eucken の spiritual vitalism, Driesch の Entelechie といった 20 世紀初頭の vitalism と mysticism は、「実在は静止した存在 (being) ではなく生成 (becoming)」という点で構造的に重なる。
 
 ### 主張 5: authentic mysticism は experimental な生の過程であり、理論ではない
 
-> authentic mysticism involves: Genuine life process, not mere intellectual speculation; Transformation of consciousness enabling direct perception; Progressive movement toward union with absolute reality; Experiential validation rather than theoretical proof.
+> "True mysticism is active and practical, not passive and theoretical. It is an organic life-process, a something which the whole self does; not something as to which its intellect holds an opinion." (p.96)
 
-mysticism は「experimental science」として validation を lived experience に置く。これは科学的実証主義とは異なるが、観察と変容の連鎖という意味で方法論的厳密性をもつと Underhill は主張する。
+これは、James の四つの印の代わりに Underhill が置く四つの目印の一つ目。残りの三つは、目当てが超越的で霊的であること、一者が愛の対象であること、一者との生きた合一が Mystic Way という心理の過程で得られること (p.96)。
 
-### 主張 6: mystical development は段階的で、文化-時代を超えて substantial unanimity を示す
+Underhill は神秘家たちの言葉として "Ours is an experimental science. We can but communicate our system, never its result." (p.28) を置く。確かめは、論でなく生きた経験の側にある。
+
+### 主張 6: mystical development は段階的で、文化・時代を超えて重なる
 
 awakening / purgation / illumination / dark night / union の 5 段階モデル (本書 Part II) は、キリスト教、仏教、スーフィズム、ヒンドゥイズム、プラトン主義を横断して reproducible な発達系列として観察される。このアプローチ自体が comparative phenomenology として先駆的。
 

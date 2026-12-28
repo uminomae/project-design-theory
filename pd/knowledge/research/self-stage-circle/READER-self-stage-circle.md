@@ -74,7 +74,7 @@ pjdhiro は、Falling と Doing の違いを、問いの形で置いています
 </a>
 </div>
 <!--UML:assoc 自我の発達段階 | 段階ごとの見え方を、ボタンで切り替える-->
-<!--UML:assoc Falling | 円の上から自己へ向かう線-->
+<!--UML:assoc Falling | 円の上から自己へ向かう線 | 自他と認知の円.置くもの-->
 
 段階の記述は、クック＝グロイター（2013 年）から取っています（出典は「図のデータ」の章の終わり）。著者は、5/6 と 6 は当てはまる人が少なく、文章完成法の答えから組み立てたので、自律的（5）までより記述が暫定的だとしています（p.74）。
 
@@ -139,6 +139,6 @@ pjdhiro は、Falling と Doing の違いを、問いの形で置いています
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">クック＝グロイターの段階の記述</span><span class="reader-linkcard__sub">この図と同じクック＝グロイター 2013 の記述を、衝動の段階（2）から先について、段階ごとの短い要約と、面ごとの見出しと頁で案内するページ</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/stage-descriptions.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="mind-state-words.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で言葉はどう誤解されるのか</span><span class="reader-linkcard__sub">その記述を根拠に、言葉ごとの受け取られ方を段階ごとに並べた表</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で誤解される言葉の案内</span><span class="reader-linkcard__sub">その記述を根拠に、言葉ごとの受け取られ方を段階ごとに並べた表</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html</span></span>
 </a>
 </div>

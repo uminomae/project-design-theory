@@ -89,16 +89,19 @@ def collect():
                "url": mp.get("url"), "title": (mp.get("title") or "").split(" | ")[0] or None,
                "knowledgeType": mp.get("knowledgeType"), "form": []}
         try:
-            if "<!--UML:class " in md:
+            if "<!--UML:class " in md or "<!--UML:define " in md:
                 c = uml_class_marks.parse(md)
-                rec["form"].append("class")
-                rec["class"] = {
+                # define：ほかのページが形にするクラスの、定義の中身を書くページ（設計書 §8.5・試し・2026-12-28）
+                form = "define" if c["define"] else "class"
+                rec["form"].append(form)
+                rec[form] = {
                     "name": c["class"],
                     "general": [{"to": a, "label": b} for a, b in c["general"]],
                     "individual": [{"to": a, "label": b} for a, b in c["individual"]],
                     "attr": [{"name": a, "body": b, "stereo": t} for a, b, t in c["attr"]],
+                    **({"op": [{"name": a, "body": b} for a, b in c["op"]]} if c["op"] else {}),
                     "part": [{"to": a, "label": b} for a, b in c["part"]],
-                    "assoc": [{"to": a, "label": b} for a, b in c["assoc"]],
+                    "assoc": [{"to": a, "label": b, **({"ref": dict(c["refs"])[a]} if a in dict(c["refs"]) else {})} for a, b in c["assoc"]],
                     "distinct": [{"to": a, "label": b} for a, b in c["distinct"]],
                     "constraint": c["constraint"],
                     "genset": [{"name": a, "subs": b, "strong": t} for a, b, t in c["genset"]],
@@ -156,7 +159,7 @@ def collect():
 
     by_slug = {r["slug"]: r for r in pages}
     for r in pages:
-        c = r.get("class")
+        c = r.get("class") or r.get("define")
         if c:
             for g in c["general"]:
                 add("general", c["name"], g["to"], g["label"], r["slug"])
@@ -242,7 +245,7 @@ def collect():
                   "toPagePath は、クラスに合わない名が、サイトのページの題（「とは」と副題を除く）に一字ずつ合うか、書いたページのリンクの字の頭に合うときの、そのページ。"
                   "why は、関連と区別の行き先がクラスに合わない理由（WHY の三つ）。",
         "counts": {"pages": len(pages), "classes": len(classes),
-                   "byForm": {f: sum(f in r["form"] for r in pages) for f in ("class", "operations", "interface", "tests", "results", "instances")},
+                   "byForm": {f: sum(f in r["form"] for r in pages) for f in ("class", "define", "operations", "interface", "tests", "results", "instances")},
                    "why": {k: {w: sum(e["kind"] == k and e.get("why") == w for e in edges) for w in WHY} for k in ("part", "assoc", "distinct")},
                    "byEdge": {k: sum(e["kind"] == k for e in edges) for k in sorted({e["kind"] for e in edges})}},
         "classes": classes,

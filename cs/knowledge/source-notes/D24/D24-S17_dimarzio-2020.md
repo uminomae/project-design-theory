@@ -64,7 +64,7 @@ CBS のテレビドキュメンタリー 2 エピソードの質的分析（映�
 | 段階 | 対応候補 | 強度 | 原文引用 |
 |------|---------|------|---------|
 | 1 場 (Field) | なし | なし | - |
-| 2 波 (Wave) | 宗教的回心における既存の価値観との葛藤（信仰と家族の対立）。脱プログラミング過程での内的分裂 | 弱 | "On the other hand, reason shows it the delusion of overrating worldly things, while faith teaches that what alone can satisfy its cravings" -- これは原典ではない。本論文では直接的な対立構造の記述として: "religious conversion is a fundamental and unifying aspect of the person" vs 親による脱プログラミングの強制 (p.62) |
+| 2 波 (Wave) | 宗教的回心における既存の価値観との葛藤（信仰と家族の対立）。脱プログラミング過程での内的分裂 | 弱 | "religious conversion is a fundamental and unifying aspect of the person" (p.62) と、親による脱プログラミングの強制との対立 |
 | 3 縁 (Relation) | コミュニティ内の情緒的絆が回心の主要因であるという知見は、境界・関係の段階に構造的に近い | 弱 | "the greater strength of the emotional ties developed with members already affiliated, compared to those already existing with people outside the group" (p.64) |
 | 4 渦 (Vortex) | なし | なし | - |
 | 5 束 (Bundle) | なし | なし | - |

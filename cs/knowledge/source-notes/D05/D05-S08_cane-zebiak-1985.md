@@ -41,7 +41,7 @@
 
 ### 主張 4: モデルはENSOの不規則な再発間隔を再現する
 
-> "Our intent is to reproduce the salient features of the ENSO cycle with as simple a model as the essential physics will allow, not to simulate it precisely. We formulate a nonlinear model for the perturbations about a basic state derived from monthly mean climatologies of SST, surface winds, and thermocline depth" (p.1085)
+> "Our intent is to reproduce the salient features of the ENSO cycle with as simple a model as the essential physics will allow, not to simulate it precisely. We formulate a nonlinear model for the perturbations about a basic state derived from monthly mean climatologies of SST, surface winds, and thermocline depths" (p.1085)
 
 最小限の物理過程からなるモデルが、3-4年間隔で不規則に発生するENSOイベントの時間パターンや空間構造を再現した。
 
@@ -59,7 +59,7 @@
 
 | 段階 | 対応候補 | 強度 | 原文引用 |
 |------|---------|------|---------|
-| 1 場 (Field) | 熱帯太平洋の平均気候状態（基本場） | 弱 | "perturbations about a basic state derived from monthly mean climatologies of SST, surface winds, and thermocline depth" (p.1) |
+| 1 場 (Field) | 熱帯太平洋の平均気候状態（基本場） | 弱 | "perturbations about a basic state derived from monthly mean climatologies of SST, surface winds, and thermocline depths" (p.1085) |
 | 2 波 (Wave) | 赤道ケルビン波・ロスビー波による海洋力学 | 強 | "the gravest mode oceanic Kelvin wave" (p.2, Fig. 3 caption); 海洋の浅水方程式モデルが波動力学を記述 |
 | 3 縁 (Relation) | 大気海洋の正のフィードバック（Bjerknesフィードバック） | 強 | "Warm events result from a positive feedback between anomalies in the atmosphere and the ocean" (p.1-2) |
 | 4 渦 (Vortex) | なし | なし | ENSOは渦構造ではなく、波動と結合フィードバックの現象として記述されている |

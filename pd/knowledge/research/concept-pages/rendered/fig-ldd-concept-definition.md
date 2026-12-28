@@ -2,12 +2,12 @@
 
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
-- クラス：「Love駆動開発」
+- クラス：「Love駆動開発」（このページは、このクラスの「定義」の中身を書く）
 - 性質（属性）：「駆動源」「二つの面」「問い」「四つの探究」「自己刷新」「視点」
 - つながり（関連）：「心理的安全性」
 - 制約：「Love と呼びたいものを、恋愛や好意の感情に限ると読まない」「Love駆動開発を、手順の名前と読まない」「構造・視点・原理・プロセスのどれか一つに収めて読まない」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
-- 読み取り元：ページに置いた class の印
+- 読み取り元：ページに置いた define の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
 </details>
@@ -41,7 +41,7 @@
 </a>
 <a class="uml-link" href="#love駆動開発の陰に隠れる細かな事柄" aria-label="性質「四つの探究」の章へ"><title>性質「四つの探究」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="401" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="435" font-size="19" text-anchor="start" fill="#0f172a">四つの探究 = 創造とは・意識とは・欠損駆動思考・愛は、</text>
+<text class="uml-link__name" x="558.0" y="435" font-size="19" text-anchor="start" fill="#0f172a">四つの探究 = 創造の探索・意識とは・欠損駆動思考・愛は、</text>
 <text class="uml-link__name" x="558.0" y="459" font-size="19" text-anchor="start" fill="#0f172a">重力に似ていないか</text>
 </a>
 <a class="uml-link" href="#確かめて直す行程と自己刷新" aria-label="性質「自己刷新」の章へ"><title>性質「自己刷新」の章へ</title>

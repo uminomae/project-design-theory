@@ -38,7 +38,7 @@ import review_log  # noqa: E402
 # 読み物のほかに台帳に載せる入口
 ENTRANCES = [
     ("pd/index.html", "HOME"),
-    ("cs/index.html", "創造とは"),
+    ("cs/index.html", "創造の探索"),
     ("ks/index.html", "欠損駆動思考"),
     ("as/index.html", "意識とは"),
 ]

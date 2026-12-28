@@ -8,7 +8,7 @@ date: 2026-12-26
 
 <div class="reader-lead glow-card" id="cf-gist"><span class="reader-lead__label">In short</span>
 <p>The current state analysis framework for creation is a way of looking at the current state: with five words, you look at what is happening now, and where. It is an attempt to put into words a feeling, “like a vortex between the waves”, that pjdhiro, the author of this site, has used for 25 years. It is also a framework for <a href="creative-thinking-en.html">creative thinking</a>. It is one case of pjdhiro's practice, and is not limited to creative work.</p> <!--出どころ:発言 2026-12-21-->
-<p>On this page, Claude sums up the framework of thinking that pjdhiro uses to look at things, checking it against the records of “What Is Creation”, and explains it as the current state analysis framework for creation.</p>
+<p>On this page, Claude sums up the framework of thinking that pjdhiro uses to look at things, checking it against the records of “Exploring Creation”, and explains it as the current state analysis framework for creation.</p>
 <p>Question: What words help us look at the movement by which things come into being?</p>
 <p>Answer for now: Look at what is in front of you with five words, field, wave, edge, vortex and bundle, and grasp what is happening now.</p>
 <p>Outline: The page starts with the definition and the five words, goes through analogies from different fields, and ends with how the framework might be received and the cautions for use.</p>
@@ -28,7 +28,7 @@ If you were looking for how to use the framework on something in front of you, t
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>pjdhiro uses five words, field, wave, edge, vortex and bundle, to look at things. With these five words, you look at what is in front of you and grasp whether a fluctuation is rising now, whether things are colliding, or whether they are starting to come together.</p>
-<p>The content of the five words is the same as the five stages of creation set out in “<a href="../cs/?lang=en">What Is Creation</a>”. “What Is Creation” holds the hypothesis that creation has stages, and the testing of it. This page uses the same five words to look at things on the ground. There are two uses, but the words are the same.</p>
+<p>The content of the five words is the same as the five stages of creation set out in “<a href="../cs/?lang=en">Exploring Creation</a>”. “Exploring Creation” holds the hypothesis that creation has stages, and the testing of it. This page uses the same five words to look at things on the ground. There are two uses, but the words are the same.</p>
 <p>In <a href="design-flow.html">the flow of project design</a> (in Japanese), this framework is used in the step “Analyze the current state”. The current state is analyzed again each time you act and receive feedback, so this framework is used again each time too.</p>
 </div>
 
@@ -65,9 +65,9 @@ If you were looking for how to use the framework on something in front of you, t
 
 <div id="cf-words-doc">
 
-<a id="cf-words"></a>The five words come from pjdhiro's bodily sense, and were there before “What Is Creation” looked into 30 fields. The definitions are copied from the provisional definition in “What Is Creation” (“[Five Stages of Creation](../cs/reader/five-stages-en.html)”).
+<a id="cf-words"></a>The five words come from pjdhiro's bodily sense, and were there before “Exploring Creation” looked into 30 fields. The definitions are copied from the provisional definition in “Exploring Creation” (“[Five Stages of Creation](../cs/reader/five-stages-en.html)”).
 
-<figure class="glow-card reader-figure" data-zoom data-zoom-title="Five Stages of Creation: Structure and Process (Ver.1.3)"><img src="../assets/img/creation-five-stages-v1-3-en.jpg" alt="Five Stages of Creation: Structure and Process. Field: a stable state, like the sea before waves rise; a starting point in theory. Wave: differences arise in the field and rise as a sway; the situation changes, and the differences part and face each other. Edge: the border where different things meet and collide; new relations and rules arise there. Vortex: rises as one whole; the two remain distinguishable, yet it is as if they were one. Bundle: vortices affect one another and remain together as a new form; it becomes the next field. The table below gives the structure and process of each stage: field, nothing (hard to perceive) and drifting; wave, sway, opposition and separation; edge, border, relation and meeting, collision; vortex, individual, rising and embracing; bundle, direction and gathering. The five stages look like steps taken one after another, and they also look as if they happen at the same time." width="2048" height="1152" loading="lazy"><figcaption>Five Stages of Creation: Structure and Process (Ver.1.3; the figure of “What Is Creation”, with its labels translated by Claude)</figcaption></figure>
+<figure class="glow-card reader-figure" data-zoom data-zoom-title="Five Stages of Creation: Structure and Process (Ver.1.3)"><img src="../assets/img/creation-five-stages-v1-3-en.jpg" alt="Five Stages of Creation: Structure and Process. Field: a stable state, like the sea before waves rise; a starting point in theory. Wave: differences arise in the field and rise as a sway; the situation changes, and the differences part and face each other. Edge: the border where different things meet and collide; new relations and rules arise there. Vortex: rises as one whole; the two remain distinguishable, yet it is as if they were one. Bundle: vortices affect one another and remain together as a new form; it becomes the next field. The table below gives the structure and process of each stage: field, nothing (hard to perceive) and drifting; wave, sway, opposition and separation; edge, border, relation and meeting, collision; vortex, individual, rising and embracing; bundle, direction and gathering. The five stages look like steps taken one after another, and they also look as if they happen at the same time." width="2048" height="1152" loading="lazy"><figcaption>Five Stages of Creation: Structure and Process (Ver.1.3; the figure of “Exploring Creation”, with its labels translated by Claude)</figcaption></figure>
 
 Most of the points for telling the words apart are taken from the same page. Three are not on that page and were added here: the question “what faces what, and collides with it” for the edge, the remark on a swirling shape for the vortex, and the remark on breaking up for the bundle.
 
@@ -161,7 +161,7 @@ One analogy leaves the edge empty. In quantum field theory, Claude looked for a 
 
 <details><summary>More — how the analogies were gathered</summary>
 
-“[What Is Creation](../cs/?lang=en&modal=domains)” records, for each theory in 30 fields, what faces what (opposition), how they collide (collision), and how they come together (integration and new stability, or a form that did not reach it). For each theory it also notes the scale it speaks about (how fine-grained the theory is). From those records and from other pages of this site, Claude proposed candidates for which a match with the five words could be looked for, and pjdhiro chose among them.
+“[Exploring Creation](../cs/?lang=en&modal=domains)” records, for each theory in 30 fields, what faces what (opposition), how they collide (collision), and how they come together (integration and new stability, or a form that did not reach it). For each theory it also notes the scale it speaks about (how fine-grained the theory is). From those records and from other pages of this site, Claude proposed candidates for which a match with the five words could be looked for, and pjdhiro chose among them.
 
 </details>
 
@@ -401,13 +401,13 @@ Original source: *Bansenshūkai*, booklet 2, [frame 23](https://www.digital.arch
 <a class="cp-stage-tools__btn" href="#cf-five-stages-fig">Figure of the five stages of creation</a>
 </div>
 
-<figure class="glow-card reader-figure" id="cf-five-stages-fig" data-peek data-peek-title="The five stages of creation" hidden><img src="../assets/img/creation-five-stages-v1-3-en.jpg" alt="Five Stages of Creation: Structure and Process. The same figure as in the section “The five words, and how to tell which one fits”: field, wave, edge, vortex and bundle, with a table of the structure and process of each stage." width="2048" height="1152" loading="lazy"><figcaption>Five Stages of Creation: Structure and Process (Ver.1.3)<br><a href="../cs/?lang=en">What Is Creation</a></figcaption></figure>
+<figure class="glow-card reader-figure" id="cf-five-stages-fig" data-peek data-peek-title="The five stages of creation" hidden><img src="../assets/img/creation-five-stages-v1-3-en.jpg" alt="Five Stages of Creation: Structure and Process. The same figure as in the section “The five words, and how to tell which one fits”: field, wave, edge, vortex and bundle, with a table of the structure and process of each stage." width="2048" height="1152" loading="lazy"><figcaption>Five Stages of Creation: Structure and Process (Ver.1.3)<br><a href="../cs/?lang=en">Exploring Creation</a></figcaption></figure>
 
 <div id="cf-five-stages-doc">
 
 <a id="cf-five-stages"></a>Looking at things with this framework can itself be seen in five stages. pjdhiro sees this framework as something that gives rise to a vortex called insight. When you look at what is in front of you with the five words, an insight arises into what is happening now, and where. That insight becomes a fluctuation, and gives rise to the next vortex. Giving rise to the next vortex is the aim of this framework. <!--出どころ:発言 2026-12-21-->
 
-In the five stages, a fluctuation is where a wave rises in the field. (The definition in “[What Is Creation](../cs/reader/five-stages-en.html)” writes of the wave, “Differences arise in the field and rise as a sway”, and a sentence added for all five stages writes that “it began when the field started to sway”.)
+In the five stages, a fluctuation is where a wave rises in the field. (The definition in “[Exploring Creation](../cs/reader/five-stages-en.html)” writes of the wave, “Differences arise in the field and rise as a sway”, and a sentence added for all five stages writes that “it began when the field started to sway”.)
 
 </div>
 
@@ -417,7 +417,7 @@ In the five stages, a fluctuation is where a wave rises in the field. (The defin
 
 <a id="cf-in-site"></a>This site uses this framework in the following places.
 
-- [What Is Creation](../cs/?lang=en): applies the five words to theories from 30 fields, lines them up, and looks at whether similar shapes are reported
+- [Exploring Creation](../cs/?lang=en): applies the five words to theories from 30 fields, lines them up, and looks at whether similar shapes are reported
 - The chapter “Applied to the five stages of creation” on the concept pages: looks at one concept with the five words (for example, [What is conflict?](conflict.html#創造の5段階), in Japanese)
 - [People Side of Current State Analysis](psyche-asis-en.html): applies the edge stage to the part of a relationship between two people that involves intimacy or closeness
 - [Love-Driven Development](ldd-creation-en.html): describes the shape of development in the five words
@@ -458,7 +458,7 @@ Source: [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://
 
 - **Do not read it as a theory**: McGinnis and Ostrom use the word framework separately from theories, which posit causal relations ([McGinnis & Ostrom, 2014](https://doi.org/10.5751/ES-06387-190230)). The framework method in qualitative research recommends having an “other” code under each category, so that data that do not fit are not overlooked ([Gale et al., 2013](https://doi.org/10.1186/1471-2288-13-117)). In this framework too, what does not fit the five words is left as not fitting.
 - **Choose the name by the purpose**: when the five words are used for the purpose of analysis, call it the current state analysis framework for creation. When speaking of the very shape in which things come into being, call it the structure of creation or the stages of creation.
-- **Do not mix it with the testing of the hypothesis**: the hypothesis that creation has stages is still being tested in “[What Is Creation](../cs/?lang=en)”. This framework is in use for looking at things without waiting for the result of that testing. That it can be used as a frame cannot be read as proof that the hypothesis has been confirmed. <!--出どころ:発言 2026-12-21-->
+- **Do not mix it with the testing of the hypothesis**: the hypothesis that creation has stages is still being tested in “[Exploring Creation](../cs/?lang=en)”. This framework is in use for looking at things without waiting for the result of that testing. That it can be used as a frame cannot be read as proof that the hypothesis has been confirmed. <!--出どころ:発言 2026-12-21-->
 - **Do not mistake it for things close to it**: “[People Side of Current State Analysis](psyche-asis-en.html)” is also called a framework for current state analysis, but it uses several existing theories as parts and connects them in a flow. The four stages of [creative thinking](creative-thinking-en.html) ([Wallas, 1926](https://archive.org/details/theartofthought)) look at how a person works on one problem, from preparation until an idea comes and is verified. The things looked at with the five words are not limited to human thought.
 
 <!--PART:Appendix-->

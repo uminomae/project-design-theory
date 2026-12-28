@@ -35,7 +35,7 @@
 
 ### 主張 3: 多くの「べき乗則」は他の分布でもよく説明される
 
-> "some of the data sets are indeed consistent with power-law distributions, but...some are marginal cases for which the power law is a possible candidate distribution, but is not strongly supported by the data." (p.17, Section V)
+> "some of the data sets are indeed consistent with power-law distributions, some are not, and some are marginal cases for which the power law is a possible candidate distribution, but is not strongly supported by the data." (p.17, Section V)
 
 24データセットの分析で、一部はべき乗則と整合するが、対数正規や裾切れべき乗則がより良いフィットを示すケースも多い。
 

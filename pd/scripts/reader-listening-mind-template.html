@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/listening-mind.html を直接編集しないでください。
+  正本:   knowledge/research/listening-mind/READER-listening-mind.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「話を聞いているあいだ、自分の心をどう保つか」のページです（工事中）。話を聞く人の心の保ち方を、一つずつ取り出して使える小さなやり方に分けたページ。分け方は Claude の案。相手の気持ちや段階を判定するためのものではない。
+  使いどき：人の話を聞くときに、焦り・もらい泣き・言い返したさなどをどう扱うかに迷ったとき。ほかのやり方のページから、一つだけを呼び出すとき。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-dita-type" content="pdPractice">
+    <meta name="pd-dita-note" content="読む：pdPractice：小さなやり方ごとに、呼ぶとき・すること・手に残るもの・もとにした見方を並べる">
+    <title>話を聞いているあいだ、自分の心をどう保つか | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/listening-mind.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="人の話を聞いているあいだ、自分の心の中で起きることをどう扱うか。いつもの静けさからずれを見る、だれのものかを一度疑う、寄って戻る、分からないまま一緒にいる、など、一つずつ取り出して使える小さなやり方に分けて並べる。">
+    <meta property="og:title" content="話を聞いているあいだ、自分の心をどう保つか">
+    <meta property="og:description" content="人の話を聞いているあいだ、自分の心の中で起きることをどう扱うか。いつもの静けさからずれを見る、だれのものかを一度疑う、寄って戻る、分からないまま一緒にいる、など、一つずつ取り出して使える小さなやり方に分けて並べる。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/listening-mind.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="話を聞いているあいだ、自分の心をどう保つか">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-28">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "話を聞いているあいだ、自分の心をどう保つか",
+          "description": "人の話を聞いているあいだ、自分の心の中で起きることをどう扱うか。いつもの静けさからずれを見る、だれのものかを一度疑う、寄って戻る、分からないまま一緒にいる、など、一つずつ取り出して使える小さなやり方に分けて並べる。",
+          "keywords": "傾聴, 聞き方, 自分の心, 共感, 情動伝染, 自他境界, 抱持, プロジェクトデザイン, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/listening-mind.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/listening-mind.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-28",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "傾聴"}, {"@type": "Thing", "name": "共感"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。問いを出した"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「話を聞いているあいだ、自分の心をどう保つか」のページです（工事中）。人の話を聞いているあいだ、自分の心の中で起きることをどう扱うか。いつもの静けさからずれを見る、だれのものかを一度疑う、寄って戻る、分からないまま一緒にいる、など、一つずつ取り出して使える小さなやり方に分けて並べる。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（<!--MODEL-->）が調査し、判断し、執筆しています。</b>最終更新：<!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                <!--STATUS--><br>
+                <!--SOURCE-->
+            </div>
+            <header class="reader-hero">
+                <h1>話を聞いているあいだ、自分の心をどう保つか</h1>
+                <p class="reader-subtitle">一つずつ取り出して使える、小さなやり方</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="psyche-asis.html">心の現状分析手法（私の場合）</a> ・
+                <a href="emotional-processing-mine.html">感情処理のプロセス</a> ・
+                <a href="empathy.html">共感とは</a> ・
+                <a href="loss-first.html">何が失われないかを先に伝える</a> ・
+                <a href="service-design-12-1.html">サービス設計12箇条の第1条を、実際にやる</a> ・
+                <a href="interpersonal-skills.html">人間関係のスキル</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

@@ -11,7 +11,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="susumekata.html#ps-project">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の入口 — 概論：プロジェクトとは</span><span class="reader-linkcard__sub">プロジェクトという語の、プロジェクトデザインの中での置き場。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#ps-project</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の案内 — 概論：プロジェクトとは</span><span class="reader-linkcard__sub">プロジェクトという語の、プロジェクトデザインの中での置き場。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#ps-project</span></span>
 </a>
 </div>
 
@@ -99,7 +99,7 @@ AXELOS は、プロジェクトマネジメントの手法 PRINCE2 の資格を�
 
 一旦の定義の「独自の成果とその先の価値」は、成果の置き方の幅を指しています。
 
-**作るもの**<br>PMI は、一般向けの頁の定義の文で、生み出す製品・サービス・成果を書いています。
+**作るもの**<br>PMI は、一般向けの頁の定義の文で、生み出す製品・サービス・成果を書いています。作るものが何を満たせばよいかを決めていく仕事は、「[要件定義とは](requirements-definition.html)」で見ています。
 
 **それで起きることと、得られるもの**<br>APM は、目的を、アウトプット（作ったもの）だけでなく、アウトカムやベネフィットでも表せる、と書いています。
 
@@ -160,7 +160,7 @@ PMI は、プロジェクトの例に、ゲームの開発、建物の建設、�
 <!--CP:stage-reception-->
 <!--OPEN-->
 
-同じ「プロジェクト」や「成果」の語も、受け取る人の発達の段階によって、違うものに聞こえるのかもしれません。ここからは、このページの推測です。推測の根拠にした、発達の研究者クック＝グロイターの記述と、行ごとに一対で並べます。段階ごとの特徴の全体は「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」に、同じ言葉が段階で違って受け取られる、という見方がプロジェクトの話にどう関わるかは「[プロジェクトデザイン概論](susumekata.html#ps-words)」の章「プロジェクトの言葉は、なぜすれ違うのか」にあります。
+同じ「プロジェクト」や「成果」の語も、受け取る人の発達の段階によって、違うものに聞こえるのかもしれません。ここからは、このページの推測です。推測の根拠にした、発達の研究者クック＝グロイターの記述と、行ごとに一対で並べます。段階ごとの特徴の全体は「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」に、同じ言葉が段階で違って受け取られる、という見方がプロジェクトの話にどう関わるかは「[プロジェクトデザイン論の案内](susumekata.html#ps-words)」の章「プロジェクトの言葉は、なぜすれ違うのか」にあります。
 
 <details class="ps-sub" open><summary>プロジェクト</summary>
 

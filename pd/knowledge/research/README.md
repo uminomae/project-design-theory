@@ -61,6 +61,10 @@
 | `development/` | 「開発とは」（2026-12-23・工事中・noindex・#277）。正本は `READER-development.md`（`pd/reader/development.html`）。開発という語を定義する標準ライブラリの概念ページ。Love駆動開発での見方は `love-driven-dev/READER-ldd-development.md`（アダプタ） |
 | `lack/` | 「欠けとは」（2026-12-23・工事中・noindex・#277）。正本は `READER-lack.md`（`pd/reader/lack.html`）。Love駆動開発の第三部の章「信号と考えがずれると、欠けを感じる」と第六部の畳みを移した自作ライブラリの概念ページ。欠損の定義の正本は `ks/knowledge/schema/core-definitions.md` |
 | `agile/` | 「アジャイルとは」（副題「アジャイルとスクラムは、どこから来たか」・2026-12-18・工事中・noindex）。正本は `READER-agile.md`（`pd/reader/agile.html`）。アジャイルという語を定義する標準ライブラリの概念ページ。これまでの言われ方を原典で並べ、スクラムの名が竹内・野中 1986 の論文から受け継がれた経緯をたどる。原典の写しは本体の `.cache/raw/agile/`（git の外） |
+| `requirements-definition/` | 「要件定義とは」（副題「世間の標準は、何を決めているか」・2026-12-27・工事中・noindex）。正本は `READER-requirements-definition.md`（`pd/reader/requirements-definition.html`）。世間の標準を同じ項目で並べる標準ライブラリの概念ページ。 |
+| `requirements-help/` | 「このサイトは、要件定義のどこに役立つか」（2026-12-27・アダプタ・工事中・noindex）。正本は `READER-requirements-help.md`（`pd/reader/requirements-help.html`）。標準の中身は `requirements-definition/` が持つ。 |
+| `service-design-12/` | サービス設計12箇条の三枚（2026-12-28 に分けた・工事中・noindex）：概念ページ「サービス設計12箇条とは」、アダプタ「サービス設計12箇条で、このサイトはどこに役立つか」、やり方「サービス設計12箇条の第1条を、実際にやる」。正本と分け方は同じ置き場の `README.md`。DS-120 の Step ごとの目次は `similar-guides/` が持つ。 |
+| `kousou-guide/` | 「構想のやり方」（2026-12-28・やり方・工事中・noindex）。正本は `READER-kousou-guide.md`（`pd/reader/kousou-guide.html`）。概念ページ「構想とは」のメソッド「構想する」の手順を持つ。 |
 | `c4-model/`・`uml/`・`dita/`・`knowledge-type/` | 「C4 モデルとは」「UML とは」「DITA とは」「ナレッジタイプとは」（2026-12-17・工事中・noindex）。正本は各フォルダの `READER-*.md`（`pd/reader/c4-model.html`・`uml.html`・`dita.html`・`knowledge-type.html`）。「このサイトのページの種類」（`site-about/READER-site-architecture.md`）の四つの見方の、見方そのものを定義する概念ページ。このサイトへの当てはめは `site-about/READER-site-*.md`。C4・UML・DITA は標準ライブラリ、ナレッジタイプはこのサイトが立てた語なので自作ライブラリ。UML は仕様の本文（PDF）で照らせていない所を工事中にした |
 | `design-patterns/` | 「デザインパターンとは」（2026-12-24・工事中・noindex・外部ライブラリ）。正本は `READER-design-patterns.md`（`pd/reader/design-patterns.html`）。このサイトへの当てはめは `site-about/READER-site-design-patterns.md` |
 | `information-processing/` | 「情報処理とは」（副題「感情処理と並んで動く、記号の処理系」・2026-12-10・工事中・noindex・骨組みだけ）。正本は `READER-information-processing.md`（`pd/reader/information-processing.html`）。感情処理とはと対になる、情報処理を定義する概念ページ。部品の見出しと印だけを置いた。型の解説は `information-processing-patterns/` が受け持つ |
@@ -98,6 +102,7 @@
 | `shape-of-debt/` | 「負債の形とは」（2026-12-24・自作ライブラリ・工事中・noindex）。正本は `READER-shape-of-debt.md`（`pd/reader/shape-of-debt.html`）。五つの負債への当てはめは `debt-shapes/` |
 | `project-pattern-adapter/` | 「プロジェクトのデザインパターン：アダプター」（2026-12-24・やり方・工事中・noindex）。正本は `READER-project-pattern-adapter.md`（`pd/reader/project-pattern-adapter.html`）。デザインパターンの定義は `design-patterns/`、このサイトでの使われ方は `site-about/` |
 | `project-pattern-facade/` | 「プロジェクトのデザインパターン：ファサード」（2026-12-24・やり方・工事中・noindex）。正本は `READER-project-pattern-facade.md`（`pd/reader/project-pattern-facade.html`）。対になるやり方は `project-pattern-adapter/`、デザインパターンの定義は `design-patterns/` |
+| `project-pattern-state/` | 「プロジェクトのデザインパターン：ステート」（2026-12-27・やり方・工事中・noindex・題は仮）。正本は `READER-project-pattern-state.md`（`pd/reader/project-pattern-state.html`）。四枚の役目の分け方と、独立ページに分けるものの一覧は `README.md` |
 | `creation-framework-patterns/` | 「創造の現状分析フレームワークの使い方：情報のデザインパターン」（2026-12-26・題は仮・やり方・工事中・noindex・ほかのページからリンクしない）。正本は `READER-creation-framework-patterns.md`（`pd/reader/creation-framework-patterns.html`）。縁（何と何がぶつかっているか）から GoF の 23 のパターンを引く |
 | `asis-tobe-loops/` | 「プロジェクトデザインフローの作り方」（はじめの題は「As-Is から To-Be への途中で、ずれに気づいたら」・2026-12-24・自作ライブラリ・随時更新中）。正本は `READER-asis-tobe-loops.md`（`pd/reader/asis-tobe-loops.html`）。As-Is/To-Be 分析そのものの説明と来歴は `flow-patterns/READER-situation-analysis.md` |
 | `design-words/` | 「デザインルールとかデザインパターンとか、言葉をどう使い分けるの？」（2026-12-25・工事中・noindex）。言葉の意味と、選ぶときの決まりの正本は `design-words.json`、文の正本は `READER-design-words.md`（`pd/reader/design-words.html`） |
@@ -106,5 +111,5 @@
 | `metadesign/` | 「メタデザインとは」（副題「デザインの進め方や環境を、デザインする」・2026-12-26・随時更新中・標準ライブラリ）。正本は `READER-metadesign.md`（`pd/reader/metadesign.html`）。読めた原典と、載せなかった原典のわけは `README.md` |
 | `metadesign-names/` | 「メタデザインを、名前で読み分ける」（2026-12-26・随時更新中・アダプタ）。正本は `READER-metadesign-names.md`（`pd/reader/metadesign-names.html`）。用語の付け方の決まりは `README.md` |
 | `letting-design/` | 「デザインさせる方法」（2026-12-26・やり方・工事中・noindex）。正本は `READER-letting-design.md`（`pd/reader/letting-design.html`） |
-| `similar-guides/` | 「プロジェクトを設計する人のためのガイド」（2026-12-24・目次・工事中・noindex・#285）。正本は `READER-project-guides.md`（`pd/reader/project-guides.html`）。ガイドごとの目次から当たるページへつなぐ「〜に接続する」は `READER-guide-*.md`（Essence・Disciplined Agile・ICB4・Praxis・PM²・DS-120・プロジェクト憲章の作成の七枚。`pd/reader/guide-*.html`）。調べの記録は `SURVEY-similar-guides-20261224.md` |
+| `similar-guides/` | 「プロジェクトを設計する人のためのガイド」（2026-12-24・目次・工事中・noindex・#285）。正本は `READER-project-guides.md`（`pd/reader/project-guides.html`）。ガイドごとの目次から当たるページへつなぐ「〜から引く、このサイトの案内」は `READER-guide-*.md`（Essence・Disciplined Agile・ICB4・Praxis・PM²・DS-120・プロジェクト憲章の作成の七枚。`pd/reader/guide-*.html`）。調べの記録は `SURVEY-similar-guides-20261224.md` |
 | `debt-shapes/` | 「負債の形を、技術・経営・心・理解に当てる」（2026-12-20・アダプタ・工事中・noindex）。正本は `READER-debt-shapes.md`（`pd/reader/debt-shapes.html`） |

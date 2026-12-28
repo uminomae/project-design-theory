@@ -11,7 +11,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="susumekata.html#ps-plan">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の入口 — 概論：計画とは</span><span class="reader-linkcard__sub">計画という語の、プロジェクトデザインの中での置き場。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#ps-plan</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の案内 — 概論：計画とは</span><span class="reader-linkcard__sub">計画という語の、プロジェクトデザインの中での置き場。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#ps-plan</span></span>
 </a>
 </div>
 
@@ -28,6 +28,7 @@
 <!--UML:attr 時 | 行う前に考えておく-->
 <!--UML:attr 考えるもの | 目指すものと、手段や順序-->
 <!--UML:attr 二つの面 | 考えることと、その中身-->
+<!--UML:op 計画する | 行う前に、目指すものと、そこへ向かう手段や順序を考えておく-->
 <!--UML:constraint 形式化した手続きだけを計画と読まない-->
 
 <!--FIGURE:plan-definition-->
@@ -89,7 +90,7 @@
 <p class="ps-def-head"><strong>リッテルとウェバー（1973）</strong>：社会の計画（政策）の問題は、本質的に「厄介な（wicked）」問題である。</p>
 
 原文は "Planning problems are inherently wicked." です。この考え方は、デザインの研究に受け継がれました（「[デザインとは](design.html#デザインの研究はデザインをどう扱ってきたか)」）。
-<!--UML:assoc デザイン | 厄介な問題が受け継がれた-->
+<!--UML:assoc デザイン | 厄介な問題が受け継がれた | デザイン.二つの意味-->
 
 出典：Rittel & Webber (1973) "Dilemmas in a General Theory of Planning", *Policy Sciences* 4(2):155–169（[DOI 10.1007/BF01405730](https://doi.org/10.1007/BF01405730)。誌面の前の版である、カリフォルニア大学バークレー校 IURD Working Paper 194〔1972〕の [Wayback の記録](https://web.archive.org/web/20260815003023/https://escholarship.org/content/qt01v4t1c9/qt01v4t1c9.pdf)で本文を確認。p.10）。
 
@@ -101,7 +102,7 @@
 
 <a id="計画にも心のくせが絡む"></a><a id="ps-psychology"></a>心理学は、計画の見積もりが甘くなりやすいこと、そのわけ、そして計画が外れたときに人がどう振る舞いやすいかを示してきました。
 
-[プロジェクトデザイン概論](susumekata.html)では、デザインを、先々まで多くの面から配慮する働きと見ています。先を見積もる心の働きも、その一部に入ります。
+[プロジェクトデザイン論の案内](susumekata.html)では、デザインを、先々まで多くの面から配慮する働きと見ています。先を見積もる心の働きも、その一部に入ります。
 
 ### 見積もりは、なぜ甘くなるのか
 
@@ -178,7 +179,7 @@
 
 <details class="ps-sub" id="計画に従うことより変化への対応"><summary>計画に従うことより、変化への対応（ソフトウェアの開発）</summary>
 
-アジャイルソフトウェア開発宣言（2001 年）は、計画に従うことに価値を認めながら、変化への対応により価値を置きました。原則には、開発の後の段階でも要求の変更を受け入れることと、チームが定期的に、どうすればもっとうまく働けるかを振り返り、自分たちのやり方を調整することが入っています。宣言が生まれた経緯は、概念ページ「[アジャイルとは](agile.html)」で見ています。
+アジャイルソフトウェア開発宣言（2001 年）は、計画に従うことに価値を認めながら、変化への対応により価値を置きました。原則には、開発の後の段階でも要求の変更を受け入れることと、チームが定期的に、どうすればもっとうまく働けるかを振り返り、自分たちのやり方を調整することが入っています。宣言が生まれた経緯は、概念ページ「[アジャイルとは](agile.html)」で見ています。先に決めきれない要件を標準がどう扱っているかは、「[要件定義とは](requirements-definition.html)」にあります。
 
 </details>
 <!--UML:assoc 変化への対応 | 計画に従うより価値を置く-->
@@ -230,12 +231,20 @@
 
 </details>
 
+## やり方
+
+<!--OPEN-->
+
+- **計画する**：行う前に、目指すものと、そこへ向かう手段や順序を考えておく。
+
+どの順で何をするかは、🚧 工事中です。
+
 ## 段階によって、どう受け取られうるか
 
 <!--CP:stage-reception-->
 <!--OPEN-->
 
-同じ「計画」の語も、受け取る人の発達の段階によって、違うものに聞こえるのかもしれません。ここからは、このページの推測です。推測の根拠にした、発達の研究者クック＝グロイターの記述と、行ごとに一対で並べます。段階ごとの特徴の全体は「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」に、同じ言葉が段階で違って受け取られる、という見方がプロジェクトの話にどう関わるかは「[プロジェクトデザイン概論](susumekata.html#ps-words)」の章「プロジェクトの言葉は、なぜすれ違うのか」にあります。
+同じ「計画」の語も、受け取る人の発達の段階によって、違うものに聞こえるのかもしれません。ここからは、このページの推測です。推測の根拠にした、発達の研究者クック＝グロイターの記述と、行ごとに一対で並べます。段階ごとの特徴の全体は「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」に、同じ言葉が段階で違って受け取られる、という見方がプロジェクトの話にどう関わるかは「[プロジェクトデザイン論の案内](susumekata.html#ps-words)」の章「プロジェクトの言葉は、なぜすれ違うのか」にあります。
 
 <div id="pl-stages" data-peek-title="「計画」の受け取られ方">
 

@@ -13,7 +13,7 @@
 - **著者**: Hasso Plattner Institute of Design at Stanford (d.school)
 - **タイトル**: An Introduction to Design Thinking PROCESS GUIDE
 - **出典**: Stanford d.school (教育用ガイド)
-- **DOI / URL**: N/A (教育資料)
+- **DOI / URL**: DOI は無い（教育資料）。読者が開ける写し：http://web.stanford.edu/~mshanks/MichaelShanks/files/509554.pdf （スタンフォード大学の教員の頁。手元の PDF と SHA-1 が一致。発行年は PDF の面に無く、2010 はファイルの作成日から）
 
 ## 2. 要旨（読んだ内容に基づく）
 

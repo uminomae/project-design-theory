@@ -178,7 +178,7 @@ export function drawBall(d, pick, say) {
       cx.stroke();
     }
     const hidden = names.filter(lit).length - put.length;
-    say(chosen && !at[chosen] ? `「${chosen}」は、まんなかから届かないので、三次元にはありません。`
+    say(chosen && !at[chosen] ? `「${chosen}」は、${d.core}から届かないので、三次元にはありません。`
       : turning ? 'ゆっくり回っています。指かマウスでも回せます。' : `出ている名 ${put.length}${hidden ? `・出ていない名 ${hidden}（回すか、大きくすると出ます）` : ''}`);
   }
   function frame(now) {

@@ -1,15 +1,15 @@
-# 創造とは / What Is Creation (Full Reference)
+# 創造の探索 / Exploring Creation (Full Reference)
 
 > 軽量版: [llms.txt](https://uminomae.github.io/project-design-theory/cs/llms.txt)（公開ページの一覧つき）
 > このファイルは正本 MD（raw）への索引。読み物として整形された公開ページは下の「Published Pages」から。
 
 ## Project Summary
 
-「創造とは」を探索するプロジェクト。「創造の5段階モデル」は、場（Field）→ 波（Wave）→ 縁（Edge）→ 渦（Vortex）→ 束（Bundle）の五つの段で、物事が生まれるときの構造と過程を書く、暫定の定義です。pjdhiro の体感から来た仮説で、30 の分野を調べる前からありました。
+「創造の探索」を探索するプロジェクト。「創造の5段階モデル」は、場（Field）→ 波（Wave）→ 縁（Edge）→ 渦（Vortex）→ 束（Bundle）の五つの段で、物事が生まれるときの構造と過程を書く、暫定の定義です。pjdhiro の体感から来た仮説で、30 の分野を調べる前からありました。
 
 調べでは、30 の分野の論を原典で読んで並べ、見つかった特徴を論じて、定義に組み込んでいきます。新しい形に至らずに終わる形（片方が勝つ・固まる・消える）も並べています。
 
-詳細: [Project Charter](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/PROJECT.md)
+2026 年 3 月時点の憲章（五段階の表は今の定義と違う）: [Project Charter](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/PROJECT.md)
 
 ## Published Pages（公開ページ）
 
@@ -34,14 +34,14 @@
 
 | ファイル | 内容 |
 |---|---|
-| [five-stages-guide.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/knowledge/five-stages-guide.md) | 5段階モデルの解説。§2 は正本の第 1 層の写し、§3〜§5 は今までの版の解説（見直す予定）。今の定義は下の five-stages.md (schema) |
+| [five-stages-guide.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/knowledge/five-stages-guide.md) | 5段階モデルの解説。§2 は正本の第 1 層の写し、§3・§5 は今までの版の解説（見直す予定。§4 は正本へ寄せた）。今の定義は下の five-stages.md (schema) |
 | [glossary.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/knowledge/glossary.md) | 用語集。5段階モデルと関連概念の定義 |
 | [five-stages.md (schema)](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/knowledge/schema/five-stages.md) | 5段階の定義テーブル・各段階の詳細・対応概念 |
 | [academic-domains.md (schema)](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/knowledge/schema/academic-domains.md) | D01-D30 全学問領域マスターリスト |
 
 ## Evidence: 30 Domain Reports
 
-30の学術領域それぞれの構造類似調査データ。各ファイルには候補理論、5段階との対応分析、調査ラベルが含まれる。
+30 分野それぞれの、論ごとの照合の記録。各ファイルには、読み方、一面の表（何と何が対立し、どう衝突し、どう統合されたか、または至らずにどう終わったか）、論ごとの節（照合の状態と、旧報告から変わったこと）が含まれる。
 
 | D# | 領域 | レポート |
 |---|---|---|
@@ -50,11 +50,11 @@
 | D03 | 化学 | [evidence-D03-chemistry.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D03-chemistry.md) |
 | D04 | 進化生物学 | [evidence-D04-evolutionary-biology.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D04-evolutionary-biology.md) |
 | D05 | 地球科学 | [evidence-D05-earth-science.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D05-earth-science.md) |
-| D06 | 天文学 | [evidence-D06-astronomy.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D06-astronomy.md) |
+| D06 | 天文学・宇宙物理学 | [evidence-D06-astronomy.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D06-astronomy.md) |
 | D07 | 工学・情報科学 | [evidence-D07-engineering.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D07-engineering.md) |
 | D08 | 神経科学 | [evidence-D08-neuroscience.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D08-neuroscience.md) |
 | D09 | 生命科学 | [evidence-D09-life-sciences.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D09-life-sciences.md) |
-| D10 | 臨床医学・免疫学 | [evidence-D10-clinical-medicine.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D10-clinical-medicine.md) |
+| D10 | 臨床医学・免疫 | [evidence-D10-clinical-medicine.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D10-clinical-medicine.md) |
 | D11 | 薬学 | [evidence-D11-pharmacy.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D11-pharmacy.md) |
 | D12 | 農学・生態学 | [evidence-D12-agriculture.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D12-agriculture.md) |
 | D13 | 哲学 | [evidence-D13-philosophy.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D13-philosophy.md) |
@@ -63,18 +63,18 @@
 | D16 | 歴史学 | [evidence-D16-history.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D16-history.md) |
 | D17 | 言語学 | [evidence-D17-linguistics.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D17-linguistics.md) |
 | D18 | 社会学 | [evidence-D18-sociology.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D18-sociology.md) |
-| D19 | 文学 | [evidence-D19-literary-studies.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D19-literary-studies.md) |
+| D19 | 文学・文芸学 | [evidence-D19-literary-studies.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D19-literary-studies.md) |
 | D20 | 法学・政治学 | [evidence-D20-law-politics.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D20-law-politics.md) |
 | D21 | 経済学 | [evidence-D21-economics.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D21-economics.md) |
 | D22 | 経営学 | [evidence-D22-business-management.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D22-business-management.md) |
 | D23 | 発達心理学 | [evidence-D23-developmental-psychology.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D23-developmental-psychology.md) |
-| D24 | 宗教学 | [evidence-D24-religion.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D24-religion.md) |
-| D25 | 人類学 | [evidence-D25-anthropology.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D25-anthropology.md) |
+| D24 | 宗教学・神秘主義 | [evidence-D24-religion.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D24-religion.md) |
+| D25 | 人類学・民族学 | [evidence-D25-anthropology.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D25-anthropology.md) |
 | D26 | 音楽学 | [evidence-D26-musicology.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D26-musicology.md) |
 | D27 | 建築・デザイン学 | [evidence-D27-architecture.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D27-architecture.md) |
 | D28 | 舞台芸術 | [evidence-D28-performing-arts.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D28-performing-arts.md) |
 | D29 | 複雑系科学 | [evidence-D29-complexity-science.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D29-complexity-science.md) |
-| D30 | 伝統知 | [evidence-D30-traditional-knowledge.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D30-traditional-knowledge.md) |
+| D30 | 伝統知・技芸 | [evidence-D30-traditional-knowledge.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/evidence-D30-traditional-knowledge.md) |
 
 ## Deep Research Sources
 
@@ -86,7 +86,7 @@
 ### 1. 5段階モデルで自分の領域を分析する
 
 1. 公開ページ「[創造の5段階 — 現在の定義](https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html)」か、正本 `knowledge/schema/five-stages.md` で、今の定義を読む
-2. 自分の専門に近い領域のレポート（上記30領域）を読み、構造類似の探し方を確認する
+2. 自分の専門に近い領域のレポート（上記30領域）を読み、論ごとに、何と何が対立し、どうぶつかり、何が残ったかの見方を確認する
 3. 自分の領域で「場→波→縁→渦→束」に対応するプロセスを探す
 
 ### 2. ナレッジベースとして LLM に読ませる
@@ -99,7 +99,7 @@ LLM のプロジェクト知識として使う場合:
 ### 3. 調査方法論を参考にする
 
 30領域を横断調査するプロセス自体が公開されている:
-- [PROJECT.md §3](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/PROJECT.md) に調査方法の変遷と改善の記録がある
+- [PROJECT.md §3](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/PROJECT.md) に、2026 年 3 月までの調査方法の変遷と改善の記録がある
 - 今の調べ方（分野ごとに、論の原典の本文を読んで照合する）は [全体レビューの計画](https://github.com/uminomae/project-design-theory/blob/main/docs/cs-review/README.md) に書いてある
 
 ## Related Projects
@@ -120,6 +120,6 @@ LLM のプロジェクト知識として使う場合:
 These pages are public drafts under construction. They carry noindex so that search engines do not list them, but LLMs may read them. Their content is not settled and may change. The pages in the sections above are the ones offered to search engines.
 工事中（下書き）の公開ページです。検索エンジンには出さないため noindex を付けていますが、LLM は読んでかまいません。中身は固まっておらず、変わることがあります。上の節に並べたページが、検索に出しているページです。
 
-- [創造の駆動源は何？（工事中）](https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html) — 創造は、何に動かされて起きるのか。「創造とは」の五段階が書く形の次に、創造の駆動源を、心理・思考・感覚という人の内面の面から見る読み物です。工事中です。
+- [創造の駆動源は何？（工事中）](https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html) — 創造は、何に動かされて起きるのか。「創造の探索」の五段階が書く形の次に、創造の駆動源を、心理・思考・感覚という人の内面の面から見る読み物です。工事中です。
 - [波間の渦 — 宇宙は「モノ」でできているか、「流れ」でできているか](https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html) — 「宇宙は海の渦のような現象でできている」という直観を、物理学と思想史のどこまでが支えるのかを確かめる読み物。実証・解釈・推測を混ぜずに刻む。
 <!-- draft-pages:end -->

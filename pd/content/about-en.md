@@ -1,9 +1,9 @@
 ---
 title: "About this site"
-description: "This site is where the Project Design theory keeps being built. HOME is the contents of something like a textbook of that theory. Most of the writing was done by Claude (Anthropic's AI), researching questions that pjdhiro asked."
+description: "This site is where the Project Design theory keeps being built. HOME belongs to pjdhiro's own case: a table of contents that gathers and connects what came out of plain experience. The general account starts from the Introduction to Project Design. Most of the writing was done by Claude (Anthropic's AI), researching questions that pjdhiro asked."
 ---
 
-This site is where the Project Design theory keeps being built. HOME is the contents of something like a textbook of that theory.
+This site is where the Project Design theory keeps being built. HOME belongs to pjdhiro's own case: a table of contents that gathers and connects what came out of plain experience. The general account starts from the Introduction to Project Design.
 
 Even before the theory is finished, it can be used in two ways. For readers, as a reference book in which you can follow overviews to standalone pages and sources to the originals. For AI, as settings and a dictionary that load pjdhiro's ways of seeing and criteria for judgment (close to dotfiles).
 

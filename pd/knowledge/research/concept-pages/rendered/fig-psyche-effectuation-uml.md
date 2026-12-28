@@ -137,9 +137,9 @@
 <text class="uml-link__name" x="40" y="1461" font-size="15" fill="#0f172a">自他境界とは</text>
 <path transform="translate(310 1436) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="situation-analysis.html" aria-label="「プロジェクトの現状を、どう分析するか」のページへ"><title>「プロジェクトの現状を、どう分析するか」のページへ</title>
+<a class="uml-link" href="situation-analysis.html" aria-label="「プロジェクトの現状分析の案内」のページへ"><title>「プロジェクトの現状分析の案内」のページへ</title>
 <rect x="30" y="1486" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text class="uml-link__name" x="40" y="1515" font-size="13" fill="#0f172a">プロジェクトの現状を、どう分析するか</text>
+<text class="uml-link__name" x="40" y="1515" font-size="15" fill="#0f172a">プロジェクトの現状分析の案内</text>
 <path transform="translate(310 1490) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <a class="uml-link" href="soft-skills.html" aria-label="「ソフトスキル・非認知能力とは」のページへ"><title>「ソフトスキル・非認知能力とは」のページへ</title>
@@ -147,9 +147,9 @@
 <text class="uml-link__name" x="40" y="1569" font-size="15" fill="#0f172a">ソフトスキル・非認知能力とは</text>
 <path transform="translate(310 1544) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="susumekata.html" aria-label="「プロジェクトデザイン論の入口 — 概論」のページへ"><title>「プロジェクトデザイン論の入口 — 概論」のページへ</title>
+<a class="uml-link" href="susumekata.html" aria-label="「プロジェクトデザイン論の案内 — 概論」のページへ"><title>「プロジェクトデザイン論の案内 — 概論」のページへ</title>
 <rect x="30" y="1594" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text class="uml-link__name" x="40" y="1623" font-size="13" fill="#0f172a">プロジェクトデザイン論の入口 — 概論</text>
+<text class="uml-link__name" x="40" y="1623" font-size="13" fill="#0f172a">プロジェクトデザイン論の案内 — 概論</text>
 <path transform="translate(310 1598) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <a class="uml-link" href="thinking-dispositions.html" aria-label="「能力とは」のページへ"><title>「能力とは」のページへ</title>
@@ -198,9 +198,9 @@
 <text class="uml-link__name" x="1180" y="543" font-size="15" fill="#0f172a">止観とは</text>
 <path transform="translate(1450 518) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="situation-analysis.html" aria-label="「プロジェクトの現状を、どう分析するか」のページへ"><title>「プロジェクトの現状を、どう分析するか」のページへ</title>
+<a class="uml-link" href="situation-analysis.html" aria-label="「プロジェクトの現状分析の案内」のページへ"><title>「プロジェクトの現状分析の案内」のページへ</title>
 <rect x="1170" y="568" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text class="uml-link__name" x="1180" y="597" font-size="13" fill="#0f172a">プロジェクトの現状を、どう分析するか</text>
+<text class="uml-link__name" x="1180" y="597" font-size="15" fill="#0f172a">プロジェクトの現状分析の案内</text>
 <path transform="translate(1450 572) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <a class="uml-link" href="vulnerability-questions.html" aria-label="「脆弱性を見つめる問いと、使う先」のページへ"><title>「脆弱性を見つめる問いと、使う先」のページへ</title>

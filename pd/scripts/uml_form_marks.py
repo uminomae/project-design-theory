@@ -60,8 +60,9 @@ def html_table(text):
 # 行ごとに、このサイトの側の読みを書いた列。この列があれば、表の行そのものが実現の中身で、見方ごとの章は求めない
 # （外の枠をこのサイトに当てる向きのアダプタ。C4・UML・DITA の三枚・2026-12-17。
 #  授業の回に読み物を当てる表も同じ形。事業構想の授業の案・2026-12-24。
+#  手法で見た所から値を受け取る表も同じ形。現状分析を心の状態遷移につなぐページ・2026-12-28。
 #  元の箱を、たとえの名前に置き換える辞書の表も同じ形。魔導書・ゲームワールドモデルの二枚・2026-12-19）
-SITE_COLS = ("このサイトで", "① コンテンツの整理", "元の型", "魔導書での名前", "ゲームワールドモデルでの名前", "読み物の対応")
+SITE_COLS = ("このサイトで", "① コンテンツの整理", "元の型", "魔導書での名前", "ゲームワールドモデルでの名前", "読み物の対応", "手法の、どこで見るか")
 
 
 # 項目のテストコード（2026-12-24。12-18 からはアダプタ）：md のページでなく JSON の一項目に持ち、目次のページが畳んで並べるもの。
@@ -628,7 +629,7 @@ def draw_page(md, page=None):
     箱はリンクで包む（uml_class_marks.links・places・2026-12-25）。page（ページの名）は、別のページへの道の起点"""
     import uml_class_marks
     uml_class_marks.check_near(md)
-    if "<!--UML:class " in md:
+    if "<!--UML:class " in md or "<!--UML:define " in md:
         return uml_class_marks.render(md, page)
     if "<!--UML:operations " in md:
         import uml_practice_marks
@@ -660,11 +661,11 @@ def props(md, ktype=None):
     check_kind = f"ページの種類（ナレッジタイプ）：{KIND_NAMES.get(ktype, ktype)}（{ktype}）" if ktype else None
     import uml_class_marks
     uml_class_marks.check_near(md)
-    if "<!--UML:class " in md:
+    if "<!--UML:class " in md or "<!--UML:define " in md:
         c = uml_class_marks.parse(md)
         out = ["図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）",
                check_kind or "ページの種類（ナレッジタイプ）：概念ページ（class の印）",
-               f"クラス：「{c['class']}」"]
+               f"クラス：「{c['class']}」" + ("（このページは、このクラスの「定義」の中身を書く）" if c["define"] else "")]
         if c["general"]:
             out.append("何の一種か（汎化）：" + _q(g if isinstance(g, str) else g[0] for g in c["general"]))
         if c.get("individual"):
@@ -672,6 +673,8 @@ def props(md, ktype=None):
             out.append("二つの層（試し）：真ん中の箱は一つの物（実例）。つながり・区別・読みの並びは、語と概念の網の層で、下位クラスではない")
         if c["attr"]:
             out.append("性質（属性）：" + _q(a[0] for a in c["attr"]))
+        if c["op"]:
+            out.append("メソッド：" + _q(n for n, _ in c["op"]))
         if c["part"]:
             out.append("部分（集約。部分は、それだけでも成り立つ）：" + _q(a[0] for a in c["part"]))
         whole = uml_class_marks.wholes(c["class"])
@@ -691,7 +694,7 @@ def props(md, ktype=None):
             out.append("実例：" + _q(i if isinstance(i, str) else i[0] for i in c["instance"]))
         if c.get("interfaces"):
             out.append("満たす約束（«interface»）：" + _q(i[0] for i in c["interfaces"]))
-        src = "ページに置いた class の印"
+        src = "ページに置いた " + ("define" if c["define"] else "class") + " の印"
     elif "<!--UML:operations " in md:
         import uml_practice_marks
         p = uml_practice_marks.parse(md)

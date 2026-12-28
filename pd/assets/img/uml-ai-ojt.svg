@@ -17,9 +17,9 @@
 <text class="uml-link__name" x="40" y="327" font-size="15" fill="#0f172a">プロジェクトのデザインパターン</text>
 <path transform="translate(310 302) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="../reader/uml-overview.html" aria-label="「UML全体図」のページへ"><title>「UML全体図」のページへ</title>
+<a class="uml-link" href="../reader/uml-overview.html" aria-label="「UML 全体図の案内」のページへ"><title>「UML 全体図の案内」のページへ</title>
 <rect x="30" y="352" width="300" height="46" fill="#f8fafc" stroke="#a21caf" stroke-width="1.6"/>
-<text class="uml-link__name" x="40" y="381" font-size="15" fill="#0f172a">UML全体図</text>
+<text class="uml-link__name" x="40" y="381" font-size="15" fill="#0f172a">UML 全体図の案内</text>
 <path transform="translate(310 356) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <path d="M600,408 C505,408 537,213.0 442,213.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>

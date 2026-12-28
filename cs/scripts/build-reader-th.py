@@ -157,13 +157,13 @@ def json_ld(page: dict, slug: str, noindex: bool, published: str) -> str:
         "dateModified": "@@UPDATED@@",
         "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
         "contributor": {"@type": "Person", "name": "pjdhiro", "description": "問いを出した。帰属を付けて書いた見方"},
-        "isPartOf": {"@type": "WebSite", "name": "創造とは", "url": SITE_URL},
+        "isPartOf": {"@type": "WebSite", "name": "創造の探索", "url": SITE_URL},
     }
     if published:
         article["datePublished"] = published
     data = {"@context": "https://schema.org", "@graph": [
         {"@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "創造とは", "item": SITE_URL},
+            {"@type": "ListItem", "position": 1, "name": "創造の探索", "item": SITE_URL},
             {"@type": "ListItem", "position": 2, "name": str(page["title"]), "item": url},
         ]},
         article,

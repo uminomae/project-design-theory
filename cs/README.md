@@ -1,4 +1,4 @@
-# 創造とは — creation-space
+# 創造の探索 — creation-space
 
 **What is Creativity? Exploring creative processes across 30 academic domains.**
 

@@ -7,6 +7,8 @@ date: 2026-11-09
 
 # Love駆動開発と呼びたいもの β
 
+<!--UML:class Love駆動開発-->
+
 <!--PART:第一部|問いと、これまでの見方-->
 
 ## 何がプロジェクトを動かしているのか
@@ -63,6 +65,8 @@ pjdhiro は、この「なろうとする」で、なってしまうという受
 
 Love駆動開発の駆動源は、Love と呼びたいものです。Love は、恋愛に限らず、人や物事が引き寄せられるように感じる力の面と、人がその中にいる場の性質の面の、二つの面でひとまず置きます。
 
+<!--UML:attr 駆動源 | Love と呼びたいもの。仮の名に Love を借りる-->
+
 この章の本文は、別のページに分けました。
 
 <div class="reader-linkcards">
@@ -77,6 +81,7 @@ Love駆動開発の駆動源は、Love と呼びたいものです。Love は、
 ## Love という言葉は、何を指してきたか
 
 <!--OPEN-->
+<!--UML:assoc Love | 広い範囲のものを指してきた言葉。駆動源の仮の名に借りる | Love駆動開発.駆動源-->
 
 <a id="ldd-love-history"></a>「愛」や「Love」は、まず恋愛の気持ちとして読まれることの多い言葉です。では、これまで、誰が何を Love と呼んできたのでしょうか。
 
@@ -115,8 +120,9 @@ Love と呼びたいものは、目では見えません。第二部では、見
 ## 創造は、どんな形をしているのか
 
 <!--OPEN-->
+<!--UML:assoc 創造の形 | 物事が生まれるときに進む形 | Love駆動開発.開発の言葉を、場から切り離さずに、どう確かめるか()-->
 
-「創造とは」は、創造が、場 → 波 → 縁 → 渦 → 束 と進むと置いています。
+「創造の探索」は、創造が、場 → 波 → 縁 → 渦 → 束 と進むと置いています。
 
 この章の本文は、別のページに分けました。
 
@@ -132,6 +138,7 @@ Love と呼びたいものは、目では見えません。第二部では、見
 ## Love を重力に重ねると、何が見えてくるのか
 
 <!--OPEN-->
+<!--UML:assoc 愛と重力の類似 | 見えない駆動源を、重力に重ねて見る-->
 
 <a id="ldd-well"></a><a id="ldd-center"></a><a id="ldd-shikan"></a>創造の形では、場が揺らいで波が立ち、波間に渦が巻きます。では、その場と、渦を巻かせる駆動源は、何に似ているのでしょうか。pjdhiro には、重力が近いように感じられました。
 
@@ -149,6 +156,7 @@ Love と呼びたいものは、目では見えません。第二部では、見
 ## 物理と、構造はどこまで似ているか
 
 <!--OPEN-->
+<!--UML:assoc 心と物理の構造の重なり | 心で感じることと物理の形が、どこまで同じ構造か-->
 
 <a id="ldd-physics"></a>この章の問いは、心で感じていることと、物理が描く形とが、どこまで同じ構造をしているか、です。たとえに、熱さを置きます。サウナに入ると、肌が熱いと感じます。熱い、という感じは一つです。十九世紀の後半の物理は、気体の温度を、目に見えない無数の分子の、動きのエネルギーの平均と結びつけて説明しました。一つの感じの下で、無数の分子の動きが起きていたことになります。
 
@@ -184,6 +192,7 @@ Love と呼びたいものは、目では見えません。第二部では、見
 ## 人は、生存と信頼の信号で世界を切り取る
 
 <!--OPEN-->
+<!--UML:assoc 生存と信頼の信号 | 人が世界から大事なものとして拾う、二つの方向-->
 
 <a id="ldd-signals-why"></a>人は、世界から何を大事なものとして受け取っているのでしょうか。生き延びるための条件だけでしょうか。
 
@@ -226,6 +235,7 @@ Love と呼びたいものは、目では見えません。第二部では、見
 ## 信号と考えがずれると、欠けを感じる
 
 <!--OPEN-->
+<!--UML:assoc 欠け | 信号と考えがずれたときに感じ、人が動き出すもと-->
 
 <a id="ldd-kesson-why"></a>人は、何かが足りない、合わない、と内側から感じることがあります。その欠けは、どんなときに感じられるのでしょうか。
 
@@ -247,6 +257,7 @@ Love と呼びたいものは、目では見えません。第二部では、見
 ## 価値は、受け取る人の意識で生まれる
 
 <!--OPEN-->
+<!--UML:assoc 価値 | 受け取る人の意識で生まれる | Love駆動開発.どう鍛えるのか、どう修行するのか()-->
 
 <a id="ldd-value-why"></a>pjdhiro は、この探究で、少なくとも「価値創造とは何か」には答えられると考えていました。では、価値は、どこで生まれるのでしょうか。
 
@@ -291,6 +302,7 @@ Love と呼びたいものは、目では見えません。第二部では、見
 ## 無意識とは、何か
 
 <!--OPEN-->
+<!--UML:assoc 無意識 | 本人に見えないところで働く心-->
 
 人の心は、本人が思っているとおりにできているのでしょうか。小説『ジキル博士とハイド氏』のいちばん大事な場面は、作者のスティーヴンソンが起きて考えたものではなく、眠っているあいだに見た夢の中にありました。書いた本人にも見えないところで、心は働いているのかもしれません。
 
@@ -308,6 +320,7 @@ Love と呼びたいものは、目では見えません。第二部では、見
 ## 信頼や愛の感じは、どこから来るのか
 
 <!--OPEN-->
+<!--UML:assoc 信頼や愛の感じの発生源 | 信頼や愛の感じが、どこから来るか-->
 
 <a id="ldd-source-why"></a>人は、ある人を信頼したり、好きになったりします。その感じは、目の前の相手を見て、そのつど生まれているのでしょうか。
 
@@ -327,6 +340,7 @@ Love と呼びたいものは、目では見えません。第二部では、見
 ## 心は、自分を守るしくみを持っている
 
 <!--OPEN-->
+<!--UML:assoc 心理的防衛機制 | 心が不安や苦痛から自分を守る動き | Love駆動開発.どう鍛えるのか、どう修行するのか()-->
 
 <a id="ldd-defense-why"></a>期待が裏切られたあと、人は絶望したり、他責したり、受容したりします（「信頼とは」の「[期待と信頼は、どう違うのか](trust.html#ldd-expect)」の章で、pjdhiro の言葉として見ます）。どの動きが出るかは、何で決まるのでしょうか。
 
@@ -363,6 +377,7 @@ Love と呼びたいものは、目では見えません。第二部では、見
 ## 発達の段階で、何が脅威に見えるかが変わる
 
 <!--OPEN-->
+<!--UML:assoc 自我の発達段階 | 何が脅威に見えるかが、段階で変わる | Love駆動開発.開発の言葉を、場から切り離さずに、どう確かめるか()-->
 
 <a id="ldd-stages-why"></a>前の章までで、心は自分を守る動きを持ち、その守りは状況によってゆるむことを見ました。では、同じ出来事が、ある人には脅威に見え、別の人にはそう見えないのは、なぜでしょうか。
 
@@ -411,6 +426,7 @@ Love と呼びたいものは、目では見えません。第二部では、見
 ## 信頼と安心は、似たものと、どう違うのか
 
 <!--OPEN-->
+<!--UML:assoc 信頼 | Love と呼ばれる感情に似ていると見立てる-->
 
 <a id="ldd-trust-guide"></a>信頼と、それに似た感じ（期待・受容・信仰・理想化・安心・依存・愛着）との違いは、概念ページ「[信頼とは](trust.html)」の第二部で、心理学の四つの視点（自己実現・心理防衛機制・母子関係の理論・感情の分類）ごとに見ています。同じページの第一部では、信頼という語が、哲学・社会学・心理学・組織論・経済学などで、どう定義されてきたかを並べています。
 
@@ -439,6 +455,7 @@ Love と呼びたいものは、目では見えません。第二部では、見
 ## Love と呼びたいものとは
 
 <!--OPEN-->
+<!--UML:assoc Love と呼びたいもの | 駆動源 | Love駆動開発.駆動源-->
 
 <a id="ldd-love"></a>この読み物が Love と呼びたいものとは、何でしょうか。
 
@@ -734,10 +751,19 @@ Love駆動開発は、手順の形をとりません。pjdhiro は、Love駆動�
 ## Love駆動開発と呼びたいものとは
 
 <!--OPEN-->
+<!--UML:attr 定義 | 目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論-->
+<!--UML:op 分析する | プロジェクトで起きている現象と、人の心のいまを見る（創造の現状分析フレームワーク・心の現状分析手法）-->
+<!--UML:op 対処する | 湧いた感情を受け止め（感情処理）、どうするかを決める（意思決定）-->
+<!--UML:assoc 創造の現状分析フレームワーク | 起きている現象の分析に使う枠 | Love駆動開発.分析する()-->
+<!--UML:assoc 心の現状分析手法 | 心のいまを見る、pjdhiro の場合のやり方 | Love駆動開発.分析する()-->
+<!--UML:assoc 感情処理 | 対処のうち、湧いた感情を受け止める側 | Love駆動開発.対処する()-->
+<!--UML:assoc 意思決定 | 対処のうち、どうするかを決める側 | Love駆動開発.対処する()-->
 
 <a id="ldd-definition"></a>では、Love駆動開発と呼びたいものとは、何でしょうか。
 
 一旦の定義では、Love駆動開発は、目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論です。動かしているものを、仮に Love と呼びたいものと置いています。
+
+分析に使う枠は「[創造の現状分析フレームワークとは](creation-framework.html)」に、人の心のいまを pjdhiro がどう見ているかは「[心の現状分析手法（私の場合）](psyche-asis.html)」にあります。対処には、湧いた感情を受け止める側（「[感情処理とは](emotional-processing.html)」）と、どうするかを決める側（「[意思決定とは](decision-making.html)」）があります。
 
 🚧 前半の答えと後半の答えを束ねた定義は、まだ書いていません。
 
@@ -750,11 +776,14 @@ Love駆動開発は、手順の形をとりません。pjdhiro は、Love駆動�
 </a>
 </div>
 
+<!--FIGURE:love-driven-dev-definition-->
+
 <!--MOVED-ANCHORS:ldd-concept.html-->
 
 ## 教育の視点で見る
 
 <!--OPEN-->
+<!--UML:assoc Love駆動開発を見る五つの視点 | 教育・計算機科学・哲学・禅・数学から見る-->
 
 <a id="ldd-education"></a>教育の視点から、この読み物の見方を見ると、どう見えるでしょうか。
 
@@ -867,6 +896,13 @@ Love駆動開発は、手順の形をとりません。pjdhiro は、Love駆動�
 
 <!--MOVED-ANCHORS:ldd-practice.html-->
 
+## やり方
+
+<!--OPEN-->
+
+- **分析する**：プロジェクトで起きている現象と、人の心のいまを見る（創造の現状分析フレームワーク・心の現状分析手法）。やり方は、[創造の現状分析フレームワーク](creation-framework.html#やり方)・[心の現状分析手法](psyche-asis.html) にあります。
+- **対処する**：湧いた感情を受け止め（感情処理）、どうするかを決める（意思決定）。やり方は、[感情処理](emotional-processing.html#やり方)・[意思決定](decision-making.html#やり方) にあります。
+
 <!--PART:巻末-->
 
 ## AI がこのページを使うとき
@@ -943,9 +979,9 @@ Love駆動開発は、手順の形をとりません。pjdhiro は、Love駆動�
 - <span id="term-ldd">**Love駆動開発**</span>：目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論（[初出](ldd-concept.html#ldd-answer)）。
 - <span id="term-overlap">**円の重なり**</span>：言葉にできないものを、まわりの現象と言葉の積み重ねで示す書き方。一つ一つの探究や言葉を円と見ると、すべての円に共通する重なり（ベン図の AND）が、Love と呼びたいもののある場所を示します。ブラックホールの画像で、光の輪が中心の場所を示すのと同じ形です（[初出](ldd-concept.html#ldd-overlap)）。
 - <span id="term-finger">**指月**</span>：月を指し示す指は、月そのものではない、という仏教のたとえ。明快に表現するほど一面的に誤解される、という配慮から、このページの言葉や仮説は Love と呼びたいものそのものではなく、それを指す指として置いています（[初出](ldd-concept.html#ldd-finger)）。
-- <span id="term-four">**四つの探究**</span>：「創造とは」「意識とは」「欠損駆動思考」と、読み物「愛は、重力に似ていないか」。このページが部品として呼び出す、pjdhiro のこの一年の探究です（[初出](ldd-concept.html#ldd-four)）。
+- <span id="term-four">**四つの探究**</span>：「創造の探索」「意識とは」「欠損駆動思考」と、読み物「愛は、重力に似ていないか」。このページが部品として呼び出す、pjdhiro のこの一年の探究です（[初出](ldd-concept.html#ldd-four)）。
 - <span id="term-well">**重力の井戸**</span>：重力場を、質量のまわりのすり鉢のようなくぼみ（重力ポテンシャルの深さ）として描いた絵。絵の中では、中心は動かず、何もないかのように見え、自分からは見えません。くわしくは[重力の井戸とは](gravity-well.html)（[初出](#ldd-well)）。
-- <span id="term-five">**場 → 波 → 縁 → 渦 → 束**</span>：「創造とは」が置く、創造の五つの段階。場が現れ、波が立ち、異なるものが縁で出会い、渦として結びつき、束として新しい形になります（[初出](ldd-creation.html#ldd-vortex)）。
+- <span id="term-five">**場 → 波 → 縁 → 渦 → 束**</span>：「創造の探索」が置く、創造の五つの段階。場が現れ、波が立ち、異なるものが縁で出会い、渦として結びつき、束として新しい形になります（[初出](ldd-creation.html#ldd-vortex)）。
 - <span id="term-field">**場**</span>：渦が巻く、その下に広がっているもの。創造の五段階の場も、物理の場も、同じ言葉で呼びます。同じものだと言うためではなく、物理の場から似た形を借りて見るためです（[初出](ldd-creation.html#ldd-field)）。
 - <span id="term-vortex">**波間の渦**</span>：言葉や記号で切り取れるのは、人が認知できた大きさの世界、海の波間に見えた渦のほう、というたとえ。渦は波と、波は海とひと続きです（[初出](ldd-creation.html#ldd-field)）。
 - <span id="term-signals">**生存と信頼の信号**</span>：人が世界を切り取る二つの方向。概念ページ「[生存と信頼の信号とは](survival-trust-signals.html)」で説明しています。生き延びられるかどうか（生存）と、つながっていられるかどうか（信頼）です（[初出](#ldd-signals-why)）。
@@ -996,7 +1032,7 @@ pjdhiro が大きな理由に挙げるのは、対話で話が噛み合わず困
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="love-driven-dev-refs.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの：出典と参照</span><span class="reader-linkcard__sub">各章に置いた出典を、分野ごとに集めた一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev-refs.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発の出典の案内</span><span class="reader-linkcard__sub">各章に置いた出典を、分野ごとに集めた一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev-refs.html</span></span>
 </a>
 </div>
 
@@ -1008,7 +1044,7 @@ pjdhiro が大きな理由に挙げるのは、対話で話が噛み合わず困
 
 ### 部品にしている四つの探究
 
-- [創造とは](https://uminomae.github.io/project-design-theory/cs/)：[30 の学問領域](https://uminomae.github.io/project-design-theory/cs/?modal=domains)の調査から、創造の5段階を先行研究と比べている探究。[五段階の表](https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html)。姉妹読み物「[波間の渦](https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html)」。
+- [創造の探索](https://uminomae.github.io/project-design-theory/cs/)：[30 の学問領域](https://uminomae.github.io/project-design-theory/cs/?modal=domains)の調査から、創造の5段階を先行研究と比べている探究。[五段階の表](https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html)。姉妹読み物「[波間の渦](https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html)」。
 - [意識とは](https://uminomae.github.io/project-design-theory/as/)：生存と信頼の信号の足場にしている知見を、神経現象学と心理学の原典で確かめている探究。
 - [欠損駆動思考](https://uminomae.github.io/project-design-theory/ks/)：欠損と抱持の調査。
 - [愛は、重力に似ていないか](gravity-love.html)：駆動源の仮説の一次情報。経営者の役割とは、に仮説的に答える。

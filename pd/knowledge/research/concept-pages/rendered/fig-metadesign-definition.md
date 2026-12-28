@@ -3,7 +3,8 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「メタデザイン」
-- 性質（属性）：「何か」「前提」「育て方」
+- 性質（属性）：「前提」「育て方」
+- メソッド：「デザインの進め方をデザインする」
 - つながり（関連）：「進め方のデザイン」「デザインフローの作り方」「デザイン」
 - 区別するもの：「利用者中心のデザイン」「参加型デザイン」
 - 制約：「一つの決まった手法の名と読まない」「作りきらないことを、手を抜くことと読まない」「このサイトの方法と、同じことをしていると読まない」
@@ -17,27 +18,28 @@
 <p class="fig-title"><b>メタデザインのクラス図</b> <a class="info-i" href="#fig-metadesign-definition-props" aria-label="メタデザインのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-metadesign-definition" data-zoom data-zoom-title="メタデザインのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 740" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「メタデザイン」のクラスがあります。性質は、「何か」（デザインの進め方や環境をデザインすること）、「前提」（作る時に、使い方を予想しきれない）、「育て方」（種まき・育ち・まき直し）です。下位の組「言い方」に、「過程のデザイン」「使う人が作れる環境のデザイン」「技術への警戒」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「進め方のデザイン」（進め方を対象にする所が似る）、「デザインフローの作り方」（進め方の作り方まで問う）、「デザイン」（もとの語）へ伸びます。区別の線が、「利用者中心のデザイン」（おもに作る時に、使う人のことを考える）、「参加型デザイン」（おもに作る時に、使う人が加わる）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める三つの制約の注があります：「一つの決まった手法の名と読まない」「作りきらないことを、手を抜くことと読まない」「このサイトの方法と、同じことをしていると読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 740" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「メタデザイン」のクラスがあります。性質は、「前提」（作る時に、使い方を予想しきれない）、「育て方」（種まき・育ち・まき直し）です。メソッドは、「デザインの進め方をデザインする」（進め方や環境を、デザインの対象にする）です。下位の組「言い方」に、「過程のデザイン」「使う人が作れる環境のデザイン」「技術への警戒」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「進め方のデザイン」（進め方を対象にする所が似る）、「デザインフローの作り方」（進め方の作り方まで問う）、「デザイン」（もとの語）へ伸びます。区別の線が、「利用者中心のデザイン」（おもに作る時に、使う人のことを考える）、「参加型デザイン」（おもに作る時に、使う人が加わる）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める三つの制約の注があります：「一つの決まった手法の名と読まない」「作りきらないことを、手を抜くことと読まない」「このサイトの方法と、同じことをしていると読まない」。">
 <rect width="1440" height="740" fill="#ffffff"/>
-<rect x="593.9" y="110" width="492.2" height="246" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect x="631.9" y="110" width="416.2" height="259" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">メタデザイン</text>
-<rect x="593.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="668.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
-<text x="668.9" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="668.9,70 668.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M660.9,94.0 L668.9,110 L676.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="678.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="593.9" y1="178" x2="1086.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#メタデザインを一旦どう定義するか" aria-label="性質「何か」の章へ"><title>性質「何か」の章へ</title>
-<rect class="uml-link__hit" x="599.9" y="185" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="611.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">何か = デザインの進め方や環境をデザインすること</text>
-</a>
+<rect x="631.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="706.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="706.9" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="706.9,70 706.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M698.9,94.0 L706.9,110 L714.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="716.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="631.9" y1="178" x2="1048.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#なぜメタデザインという語が切り出されたのか" aria-label="性質「前提」の章へ"><title>性質「前提」の章へ</title>
-<rect class="uml-link__hit" x="599.9" y="241" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="611.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">前提 = 作る時に、使い方を予想しきれない</text>
+<rect class="uml-link__hit" x="637.9" y="185" width="404.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="649.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">前提 = 作る時に、使い方を予想しきれない</text>
 </a>
 <a class="uml-link" href="#作りきらずにどう育てるのか" aria-label="性質「育て方」の章へ"><title>性質「育て方」の章へ</title>
-<rect class="uml-link__hit" x="599.9" y="297" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="611.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">育て方 = 種まき・育ち・まき直し</text>
+<rect class="uml-link__hit" x="637.9" y="241" width="404.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="649.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">育て方 = 種まき・育ち・まき直し</text>
+</a>
+<line x1="631.9" y1="300" x2="1048.1" y2="300" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#メタデザインを一旦どう定義するか" aria-label="メソッド「デザインの進め方をデザインする」の章へ"><title>メソッド「デザインの進め方をデザインする」の章へ</title>
+<rect class="uml-link__hit" x="637.9" y="307" width="404.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="649.9" y="341" font-size="19" text-anchor="start" fill="#0f172a">デザインの進め方をデザインする()</text>
 </a>
 <a class="uml-link" href="method-design.html" aria-label="進め方のデザインのページへ"><title>進め方のデザインのページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -45,43 +47,43 @@
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">進め方を対象にする所が似る</text>
-<polyline points="230,66.0 476,66.0 593.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="230,66.0 476,66.0 631.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="asis-tobe-loops.html" aria-label="デザインフローの作り方のページへ"><title>デザインフローの作り方のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="157.0" font-size="14" text-anchor="middle" fill="#0f172a">デザインフローの作り方</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">進め方の作り方まで問う</text>
-<polyline points="230,150.0 476,150.0 593.9,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="230,150.0 476,150.0 631.9,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="design.html" aria-label="デザインのページへ"><title>デザインのページへ</title>
 <rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">デザイン</text>
 <path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">もとの語</text>
-<polyline points="230,234.0 476,234.0 593.9,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="230,234.0 476,234.0 631.9,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="325.0" font-size="19" text-anchor="middle" fill="#0f172a">利用者中心のデザイン</text>
 <text x="256" y="296.0" font-size="13" text-anchor="start" fill="#334155">«区別» おもに作る時に、</text>
 <text x="256" y="311.0" font-size="13" text-anchor="start" fill="#334155">使う人のことを考える</text>
-<polyline points="593.9,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="631.9,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <rect x="20" y="376" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">参加型デザイン</text>
 <text x="256" y="395.0" font-size="11" text-anchor="start" fill="#334155">«区別» おもに作る時に、使う人が加わる</text>
-<polyline points="593.9,342 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="631.9,355 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text class="uml-link__name" x="1295" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="1086.1,134 1130,134 1130,68 1154.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,68 L1154.0,76.0 L1154.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<polyline points="1048.1,134 1130,134 1130,68 1154.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,68 L1154.0,76.0 L1154.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
 <rect x="1170" y="120" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1295" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text class="uml-link__name" x="1295" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1086.1,134 1130,134 1130,148 1154.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,148 L1154.0,156.0 L1154.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,476 840.0,372.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,356 L848.0,372.0 L832.0,372.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="1048.1,134 1130,134 1130,148 1154.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,148 L1154.0,156.0 L1154.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<polyline points="840,476 840.0,385.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,369 L848.0,385.0 L832.0,385.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="468" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="435.0" y1="476" x2="1245.0" y2="476" stroke="#6d28d9" stroke-width="2"/>
 <line x1="435.0" y1="476" x2="435.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
@@ -108,7 +110,7 @@
 <text x="36" y="634" font-size="17" text-anchor="start" fill="#0f172a">{一つの決まった手法の名と読まない}</text>
 <text x="36" y="666" font-size="17" text-anchor="start" fill="#0f172a">{作りきらないことを、手を抜くことと読まない}</text>
 <text x="36" y="698" font-size="17" text-anchor="start" fill="#0f172a">{このサイトの方法と、同じことをしていると読まない}</text>
-<polyline points="1086.1,336 1432,336 1432,660.0 1420,660.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1048.1,349 1432,349 1432,660.0 1420,660.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>メタデザインを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

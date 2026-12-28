@@ -221,7 +221,7 @@ People move when they feel that something is missing. That missingness is usuall
 
 ### Placing the four explorations on the picture of the gravity well
 
-<a id="ldd-summary"></a>Let us place the explorations so far on the single picture of the [gravity well](gravity-well.html) (in Japanese), the [well in the figure](love-driven-dev-en.html#ldd-well) in the chapter "What comes into view when Love is laid over gravity?". Which part of the picture, whether the shape of the hollow a mass makes, its center, or the picture as a whole, corresponds to what I want to call Love is not yet known. The [four explorations](ldd-concept-en.html#ldd-four) pjdhiro has continued over this year ("What Is Creation", "What Is Consciousness", "Kesson-Driven Thinking" and the reader "Isn't love like gravity?") look at the same picture from different sides. pjdhiro sees oneself, standing in the hollow, as also in the picture, and that self as being among people.
+<a id="ldd-summary"></a>Let us place the explorations so far on the single picture of the [gravity well](gravity-well.html) (in Japanese), the [well in the figure](love-driven-dev-en.html#ldd-well) in the chapter "What comes into view when Love is laid over gravity?". Which part of the picture, whether the shape of the hollow a mass makes, its center, or the picture as a whole, corresponds to what I want to call Love is not yet known. The [four explorations](ldd-concept-en.html#ldd-four) pjdhiro has continued over this year ("Exploring Creation", "What Is Consciousness", "Kesson-Driven Thinking" and the reader "Isn't love like gravity?") look at the same picture from different sides. pjdhiro sees oneself, standing in the hollow, as also in the picture, and that self as being among people.
 
 <div class="tablefit cols-3">
 
@@ -230,7 +230,7 @@ People move when they feel that something is missing. That missingness is usuall
 | Isn't love like gravity? | The structure of the place of zero | There is mass at the center. That mass hollows out its surroundings. What has been called attraction is seen as the shape of this hollow. The center itself looks as if nothing is there, is hard to perceive, and cannot be seen from oneself standing in the hollow |
 | Kesson-Driven Thinking | A logic in which 0 and a value coexist | The center is read as 0 in cognition, yet the body receives the size of the hollow |
 | What Is Consciousness | Two axes for evaluating the hollow | People may be able to evaluate the hollow only up to the two axes of survival and trust. The signal of trust wants to name the hollow Love. It is hard to ignore the signal and pursue survival alone; one ends up going on as if drawn into the hollow |
-| What Is Creation | From the hollow to a vortex arising | The hollow becomes the driving source, orbits (vortices) are born and become a form (a bundle). The driving source and its result |
+| Exploring Creation | From the hollow to a vortex arising | The hollow becomes the driving source, orbits (vortices) are born and become a form (a bundle). The driving source and its result |
 | The ideas of management studies (those lined up in "[What has management studies seen as the driving source?](ldd-drivers-en.html#ldd-management)") | Descriptions of what is orbiting | The people, intentions, plans, decisions and actions orbiting around |
 | Vision | | Where in this picture it is placed is not yet known (the section on vision in the chapter "[Where are the words of business misunderstood?](business-words-en.html#ldd-vision)") |
 
