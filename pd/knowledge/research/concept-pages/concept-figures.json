@@ -3449,6 +3449,27 @@
       "zoom_title": "第1条を実際にやる手順の図"
     },
     {
+      "id": "service-design-12-2-uml",
+      "page": "service-design-12-2",
+      "anchor": "READER-service-design-12-2.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-service-design-12-2.md の UML の印と、章「手順」の番号の節"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-service-design-12-2.svg",
+      "alt": "サービス設計12箇条の箱の中に、第2条の手順が順に並ぶ図。もう説明がついている所に気づく・現場で、一件ずつ見る・平均に隠れた一件を、数字で探す・課題を見えるようにし、原因をたどる。違うと言われた所や、推測の線が残ったら、一つめに戻る。行う人は、サービスを作る人。",
+      "caption": "第2条の手順。4 のあとは、サービスの検討に渡します（手順の節から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-28",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "第2条を実際にやる手順の図"
+    },
+    {
       "id": "kousou-guide-uml",
       "page": "kousou-guide",
       "anchor": "READER-kousou-guide.md の UML の印の近く（ページに開いて置く）",

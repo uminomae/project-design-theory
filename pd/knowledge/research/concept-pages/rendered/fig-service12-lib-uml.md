@@ -3,10 +3,10 @@
 - 図の種類：UML のクラス図（クラスの操作と、操作が頼るページ）
 - ページの種類（ナレッジタイプ）：やり方（proc）
 - クラス：「12箇条の小さなやり方」
-- 操作：「気持ちから、推測に気づく」「出どころを添えて、推測を分ける」「まだ聞いていない人を足す」「ありうることを並べる」「見たことで、ありうることを書き直す」「見聞きしたことをつないで、課題に仮の名前を付ける」「名前を替えて、直す先の違いを見る」
+- 操作：「気持ちから、推測に気づく」「出どころを添えて、推測を分ける」「まだ聞いていない人を足す」「ありうることを並べる」「見たことで、ありうることを書き直す」「見聞きしたことをつないで、課題に仮の名前を付ける」「名前を替えて、直す先の違いを見る」「起きたことと、解釈を分けて書く」「平均に隠れた一件を探す」「確かめた線と、推測の線を分ける」
 - クラスを形にするページ：このページ（概念ページは無い）
 - 操作の並び：章の並び。行う順番ではない
-- 行う人：「サービスを作る人」。向ける相手：「いま湧いている気持ち」・「分かっているつもりのこと」・「関わる人の一覧」・「一つに決めかけた答え」・「並べておいた、ありうること」・「調べて分かったこと」・「課題に付けた名前」
+- 行う人：「サービスを作る人」。向ける相手：「いま湧いている気持ち」・「分かっているつもりのこと」・「関わる人の一覧」・「一つに決めかけた答え」・「並べておいた、ありうること」・「調べて分かったこと」・「課題に付けた名前」・「見たり聞いたりしたこと」・「平均や合計の数字」・「原因と結果の線」
 - 読み取り元：operations の印と、章・表
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -15,9 +15,9 @@
 <p class="fig-title"><b>12箇条の、小さなやり方の図</b> <a class="info-i" href="#fig-service12-lib-uml-props" aria-label="12箇条の、小さなやり方の図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-service12-lib-uml" data-zoom data-zoom-title="12箇条の、小さなやり方の図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 621" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="サービスを作る人が、要るときに一つずつ呼ぶ四つの操作の図。出どころを添えて推測を分ける・まだ聞いていない人を足す・ありうることを並べる・線で結んで名前を付ける。それぞれに、向ける相手が括弧で添えてある。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 762" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="サービスを作る人が、要るときに一つずつ呼ぶ四つの操作の図。出どころを添えて推測を分ける・まだ聞いていない人を足す・ありうることを並べる・線で結んで名前を付ける。それぞれに、向ける相手が括弧で添えてある。">
 <rect width="100%" height="100%" fill="#ffffff"/>
-<rect x="330" y="190" width="840" height="391" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="330" y="190" width="840" height="532" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="750.0" y="226" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">12箇条の小さなやり方</text>
 <line x1="330" y1="242" x2="1170" y2="242" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#気持ちから推測に気づく" aria-label="「気持ちから、推測に気づく」の章へ"><title>「気持ちから、推測に気づく」の章へ</title>
@@ -47,6 +47,18 @@
 <a class="uml-link" href="#名前を替えて直す先の違いを見る" aria-label="「名前を替えて、直す先の違いを見る」の章へ"><title>「名前を替えて、直す先の違いを見る」の章へ</title>
 <rect class="uml-link__hit" x="337" y="528" width="826" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="346" y="555" font-size="18" fill="#0f172a">名前を替えて、直す先の違いを見る(課題に付けた名前)</text>
+</a>
+<a class="uml-link" href="#起きたことと解釈を分けて書く" aria-label="「起きたことと、解釈を分けて書く」の章へ"><title>「起きたことと、解釈を分けて書く」の章へ</title>
+<rect class="uml-link__hit" x="337" y="575" width="826" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="346" y="602" font-size="18" fill="#0f172a">起きたことと、解釈を分けて書く(見たり聞いたりしたこと)</text>
+</a>
+<a class="uml-link" href="#平均に隠れた一件を探す" aria-label="「平均に隠れた一件を探す」の章へ"><title>「平均に隠れた一件を探す」の章へ</title>
+<rect class="uml-link__hit" x="337" y="622" width="826" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="346" y="649" font-size="18" fill="#0f172a">平均に隠れた一件を探す(平均や合計の数字)</text>
+</a>
+<a class="uml-link" href="#確かめた線と推測の線を分ける" aria-label="「確かめた線と、推測の線を分ける」の章へ"><title>「確かめた線と、推測の線を分ける」の章へ</title>
+<rect class="uml-link__hit" x="337" y="669" width="826" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="346" y="696" font-size="18" fill="#0f172a">確かめた線と、推測の線を分ける(原因と結果の線)</text>
 </a>
 <g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="750.0" cy="24" r="11"/><path d="M750.0,35 V64 M730.0,46 H770.0 M750.0,64 L735.0,86 M750.0,64 L765.0,86"/></g>
 <text x="750.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">サービスを作る人</text>

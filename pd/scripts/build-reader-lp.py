@@ -1586,6 +1586,13 @@ PAGES = [
         "flow",
     ),
     (
+        # サービス設計12箇条の第2条を、実際にやる（工事中・やり方）。もう説明がついている自分に気づき、一件ずつ見る手順（2026-12-28）
+        ROOT / "knowledge/research/service-design-12/READER-service-design-12-2.md",
+        ROOT / "scripts/reader-service-design-12-2-template.html",
+        ROOT / "reader/service-design-12-2.html",
+        "flow",
+    ),
+    (
         # プロジェクトのガイドは、心の側をどこまで書いているか（工事中・アダプタ）。七つのガイドの言葉と「心理的安全性とは」をつなぐ（2026-12-24・#291）
         ROOT / "knowledge/research/guides-mind/READER-guides-mind.md",
         ROOT / "scripts/reader-guides-mind-template.html",
