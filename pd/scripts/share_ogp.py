@@ -42,8 +42,9 @@ em, esc = uml_class_marks.ems, html.escape
 
 # ---- 字 ----
 
-def fold(s: str, room: float) -> "list[str] | None":
-    """幅 room（字の数）に入らなければ二行に折る。句読点・括弧・助詞の後ろを先に選ぶ。二行にも入らなければ None。"""
+def fold(s: str, room: float, split: bool = True) -> "list[str] | None":
+    """幅 room（字の数）に入らなければ二行に折る。句読点・括弧・助詞の後ろを先に選ぶ。二行にも入らなければ None。
+    split が偽なら、カタカナの語の途中でしか折れないときも None。"""
     if em(s) <= room:
         return [s]
 
@@ -54,7 +55,7 @@ def fold(s: str, room: float) -> "list[str] | None":
         return c.isascii() and c != " "
     ok = [i for i in range(1, len(s)) if em(s[:i]) <= room and em(s[i:]) <= room
           and s[i] not in "、。）」：・ーをにはがのとで" and not (word(s[i - 1]) and word(s[i]))]
-    ok = [i for i in ok if not (kata(s[i - 1]) and kata(s[i]))] or ok
+    ok = [i for i in ok if not (kata(s[i - 1]) and kata(s[i]))] or (ok if split else [])
     if not ok:
         return None
 
@@ -67,8 +68,9 @@ def fold(s: str, room: float) -> "list[str] | None":
 
 def heading(page: str, title: str, sub: str, face: str) -> "tuple[str, float, float]":
     """左上の題と副題と脚。戻り値は、絵・字の下の端・字の右の端。"""
-    for size in (64, 58, 52, 46, 40):
-        lines = fold(title, 1040 / size)
+    # 語の途中で折るより、字を小さくするほうを先に選ぶ
+    for size, split in [(z, False) for z in (64, 58, 52, 46, 40)] + [(z, True) for z in (64, 58, 52, 46, 40)]:
+        lines = fold(title, 1040 / size, split)
         if lines:
             break
     else:
