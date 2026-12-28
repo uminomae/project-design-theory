@@ -132,7 +132,7 @@ export const TRANSLATIONS = {
     "menu.projectDesignHome": "PROJECT DESIGN HOME",
     "menu.wiki": "WIKI",
     "menu.kesson": "欠損駆動思考",
-    "menu.creation": "創造とは",
+    "menu.creation": "創造の探索",
     "menu.awareness": "意識とは",
     "menu.readings": "読み物",
     "menu.loveDrivenDev": "Love駆動開発と呼びたいもの β",
@@ -236,7 +236,7 @@ export const TRANSLATIONS = {
     "section.being.title": "起きていること - Being",
     "section.being.body":
       "私には、プロジェクトで起きていることが、こう見えています。波が立つ前の安定した海のような場に、差が生まれて波が立ち、異質なものが縁で出会ってぶつかり、渦としてひとつのまとまりが立ち上がり、束として新しい形が残ります。そう見えるのは、私が、生き延びられるか（生存）と、つながっていられるか（信頼）の二つの信号で世界を切り取っているからではないか、と思います。意識も、そうして切り取られた渦の一つかもしれません。",
-    "repo.creationModel": "創造とは",
+    "repo.creationModel": "創造の探索",
     "repo.creationModelDesc":
       "物事が生まれるとき、どんな構造と過程をたどるのか。いくつもの分野の論を並べ、段に分けて書く探究",
     "repo.awarenessModel": "意識とは",
@@ -285,7 +285,7 @@ export const TRANSLATIONS = {
     "log.threeSeven.href": "./reader/three-and-seven.html",
     "log.waveVortex.q": "宇宙は「モノ」でできているか、「流れ」でできているか。",
     "log.waveVortex.a": "「宇宙は海の渦のような現象でできている」という直観を、物理学と思想史のどこまでが支えるかを、実証・解釈・推測に分けて確かめている。",
-    "log.waveVortex.t": "波間の渦（創造とは）",
+    "log.waveVortex.t": "波間の渦（創造の探索）",
     "doing.sub.environment": "経営学と金融",
     "doing.sub.abilities": "能力とは",
     "doing.sub.emotional": "心の動き",
@@ -649,7 +649,7 @@ export const TRANSLATIONS = {
     "howto.map.colContent": "コンテンツ概要",
     "howto.map.pd":
       "Falling（引かれてなってしまうこと）・Being（起きていること）・Doing（やること）を包含するプロジェクトの構想・設計・実行の理論",
-    "howto.map.cs.title": "創造とは",
+    "howto.map.cs.title": "創造の探索",
     "howto.map.cs":
       "物事が生まれるとき、どんな構造と過程をたどるのか。いくつもの分野の論を並べ、段に分けて書く探究",
     "howto.map.as.title": "意識とは",

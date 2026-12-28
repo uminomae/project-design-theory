@@ -55,7 +55,7 @@
     <meta name="twitter:title" content="このサイトを、DITA で読む：一枚の中身の型">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-16">
-    <meta property="article:modified_time" content="2026-12-25">
+    <meta property="article:modified_time" content="2026-12-28">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -75,7 +75,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/site-dita.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-16",
-          "dateModified": "2026-12-25",
+          "dateModified": "2026-12-28",
                     "about": [{"@type": "Thing", "name": "このサイトを、DITA で読む：一枚の中身の型"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "サイトの作り手。見方を立て、採否を判定する"},
@@ -99,13 +99,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>図と表は AI（Claude Opus 5.5 ほか）が書いています。</b>最終更新：2026-12-25<br>
+                <b>図と表は AI（Claude Opus 5.5 ほか）が書いています。</b>最終更新：2026-12-28<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/READER-site-dita.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>このサイトを、DITA で読む：一枚の中身の型 <span class="reader-version" data-reader-version="1.039" title="版。直すたびに 0.001 上がります">ver. 1.039</span></h1>
+                <h1>このサイトを、DITA で読む：一枚の中身の型 <span class="reader-version" data-reader-version="1.040" title="版。直すたびに 0.001 上がります">ver. 1.040</span></h1>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="sdita-gist"><span class="reader-lead__label">ざっくりいうと</span>
@@ -166,7 +166,7 @@
 <h3 id="足した型">足した型</h3>
 <div><p>元の型から特殊化して、このサイト向けに次の十一の型を足しました。</p></div>
 
-<div><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>型</th><th>元の型</th><th>定義</th><th>持つ部分（元の型の中の場所）</th><th>見本</th></tr><tr><td data-label="型"><code>pdGuideMap</code></td><td data-label="元の型">map</td><td data-label="定義">案内の文を持つ目次。ページを並べて、どこへ進むかを案内する</td><td data-label="持つ部分（元の型の中の場所）">案内の文（概要の concept を @chunk で一枚に入れる）・棚の見出し（topichead）・ページへの項（topicref）</td><td data-label="見本">HOME</td></tr><tr><td data-label="型"><code>pdSiteGuide</code></td><td data-label="元の型">map</td><td data-label="定義">このサイトそのものの説明と案内</td><td data-label="持つ部分（元の型の中の場所）">説明の段（concept）・案内の段（topichead と topicref）。外の物差しでこのサイトを説明するページは、物差しの説明（concept）と一枚ごとの当てはめ（reference）を内側の topic に持つ</td><td data-label="見本">このサイトについて</td></tr><tr><td data-label="型"><code>pdTerm</code></td><td data-label="元の型">concept</td><td data-label="定義">一つの語を、このサイトでの意味で説明する概念ページ</td><td data-label="持つ部分（元の型の中の場所）">使われ方・語の由来・一旦の定義・照らし合わせ・事実とたとえ・保持論点。一行の定義は、「一旦の定義」の節を glossentry と読む</td><td data-label="見本">負債とは</td></tr><tr><td data-label="型"><code>pdInquiry</code></td><td data-label="元の型">concept</td><td data-label="定義">問いを立て、仮説を組み直しながら探る読み物</td><td data-label="持つ部分（元の型の中の場所）">問い・仮説・組み直し・仮説の一覧。部ごとに入れ子の topic にする（型は concept のまま）</td><td data-label="見本">ジュリア</td></tr><tr><td data-label="型"><code>pdPractice</code></td><td data-label="元の型">general task</td><td data-label="定義">やり方のページ。一つの場面で当てうるやり方を、順を決めずに書く</td><td data-label="持つ部分（元の型の中の場所）">場面（context）・見方ややり方（steps-informal と節）・次へ（postreq）</td><td data-label="見本">心の現状分析手法</td></tr><tr><td data-label="型"><code>pdTranslation</code></td><td data-label="元の型">reference</td><td data-label="定義">原典の段ごとの原文と訳の対と、訳注</td><td data-label="持つ部分（元の型の中の場所）">段ごとの原文と訳の対（@xml:lang で分ける）・脚注。本人の解釈は別の concept にして一枚に入れる</td><td data-label="見本">パースの訳</td></tr><tr><td data-label="型"><code>pdRecord</code></td><td data-label="元の型">concept</td><td data-label="定義">起きたことや調べの経緯を、時の順にたどる記録</td><td data-label="持つ部分（元の型の中の場所）">時期ごとの節（section）・ふり返り</td><td data-label="見本">私というアプリを、読めるようにした一年</td></tr><tr><td data-label="型"><code>pdSurvey</code></td><td data-label="元の型">concept</td><td data-label="定義">研究の見方を二つ以上の章に分けて並べ、並べて見えることをまとめる調べ</td><td data-label="持つ部分（元の型の中の場所）">見方ごとの章（section）・並べて見えること・原典と、読む順</td><td data-label="見本">能力とは：思考を動かす構えと体力</td></tr><tr><td data-label="型"><code>pdExplainer</code></td><td data-label="元の型">concept</td><td data-label="定義">数学・物理の考えを、段を追って理解のために説明し、このサイトでの使い所を添える</td><td data-label="持つ部分（元の型の中の場所）">段ごとの説明（section と例 example）・このサイトで使っているところ</td><td data-label="見本">オイラーの式とは</td></tr><tr><td data-label="型"><code>pdCatalog</code></td><td data-label="元の型">reference</td><td data-label="定義">同じ欄を持つ項を並べた一覧。授業の案も含む</td><td data-label="持つ部分（元の型の中の場所）">一覧の表（table）・並べ方の説明</td><td data-label="見本">創造とは — 原典の台帳</td></tr><tr><td data-label="型"><code>pdFrameworkMap</code></td><td data-label="元の型">reference</td><td data-label="定義">外の物差し（能力の枠組み・研究の分類）に、このサイトのページを当てた対応表</td><td data-label="持つ部分（元の型の中の場所）">物差しの説明・項目とページの対応表（table）・当て方</td><td data-label="見本">公的な能力の枠組みで測った、このサイトの範囲</td></tr></table></div></div></div>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>型</th><th>元の型</th><th>定義</th><th>持つ部分（元の型の中の場所）</th><th>見本</th></tr><tr><td data-label="型"><code>pdGuideMap</code></td><td data-label="元の型">map</td><td data-label="定義">案内の文を持つ目次。ページを並べて、どこへ進むかを案内する</td><td data-label="持つ部分（元の型の中の場所）">案内の文（概要の concept を @chunk で一枚に入れる）・棚の見出し（topichead）・ページへの項（topicref）</td><td data-label="見本">HOME</td></tr><tr><td data-label="型"><code>pdSiteGuide</code></td><td data-label="元の型">map</td><td data-label="定義">このサイトそのものの説明と案内</td><td data-label="持つ部分（元の型の中の場所）">説明の段（concept）・案内の段（topichead と topicref）。外の物差しでこのサイトを説明するページは、物差しの説明（concept）と一枚ごとの当てはめ（reference）を内側の topic に持つ</td><td data-label="見本">このサイトについて</td></tr><tr><td data-label="型"><code>pdTerm</code></td><td data-label="元の型">concept</td><td data-label="定義">一つの語を、このサイトでの意味で説明する概念ページ</td><td data-label="持つ部分（元の型の中の場所）">使われ方・語の由来・一旦の定義・照らし合わせ・事実とたとえ・保持論点。一行の定義は、「一旦の定義」の節を glossentry と読む</td><td data-label="見本">負債とは</td></tr><tr><td data-label="型"><code>pdInquiry</code></td><td data-label="元の型">concept</td><td data-label="定義">問いを立て、仮説を組み直しながら探る読み物</td><td data-label="持つ部分（元の型の中の場所）">問い・仮説・組み直し・仮説の一覧。部ごとに入れ子の topic にする（型は concept のまま）</td><td data-label="見本">ジュリア</td></tr><tr><td data-label="型"><code>pdPractice</code></td><td data-label="元の型">general task</td><td data-label="定義">やり方のページ。一つの場面で当てうるやり方を、順を決めずに書く</td><td data-label="持つ部分（元の型の中の場所）">場面（context）・見方ややり方（steps-informal と節）・次へ（postreq）</td><td data-label="見本">心の現状分析手法</td></tr><tr><td data-label="型"><code>pdTranslation</code></td><td data-label="元の型">reference</td><td data-label="定義">原典の段ごとの原文と訳の対と、訳注</td><td data-label="持つ部分（元の型の中の場所）">段ごとの原文と訳の対（@xml:lang で分ける）・脚注。本人の解釈は別の concept にして一枚に入れる</td><td data-label="見本">パースの訳</td></tr><tr><td data-label="型"><code>pdRecord</code></td><td data-label="元の型">concept</td><td data-label="定義">起きたことや調べの経緯を、時の順にたどる記録</td><td data-label="持つ部分（元の型の中の場所）">時期ごとの節（section）・ふり返り</td><td data-label="見本">私というアプリを、読めるようにした一年</td></tr><tr><td data-label="型"><code>pdSurvey</code></td><td data-label="元の型">concept</td><td data-label="定義">研究の見方を二つ以上の章に分けて並べ、並べて見えることをまとめる調べ</td><td data-label="持つ部分（元の型の中の場所）">見方ごとの章（section）・並べて見えること・原典と、読む順</td><td data-label="見本">能力とは：思考を動かす構えと体力</td></tr><tr><td data-label="型"><code>pdExplainer</code></td><td data-label="元の型">concept</td><td data-label="定義">数学・物理の考えを、段を追って理解のために説明し、このサイトでの使い所を添える</td><td data-label="持つ部分（元の型の中の場所）">段ごとの説明（section と例 example）・このサイトで使っているところ</td><td data-label="見本">オイラーの式とは</td></tr><tr><td data-label="型"><code>pdCatalog</code></td><td data-label="元の型">reference</td><td data-label="定義">同じ欄を持つ項を並べた一覧。授業の案も含む</td><td data-label="持つ部分（元の型の中の場所）">一覧の表（table）・並べ方の説明</td><td data-label="見本">創造の探索 — 原典の台帳</td></tr><tr><td data-label="型"><code>pdFrameworkMap</code></td><td data-label="元の型">reference</td><td data-label="定義">外の物差し（能力の枠組み・研究の分類）に、このサイトのページを当てた対応表</td><td data-label="持つ部分（元の型の中の場所）">物差しの説明・項目とページの対応表（table）・当て方</td><td data-label="見本">公的な能力の枠組みで測った、このサイトの範囲</td></tr></table></div></div></div>
 
 <details id="fig-site-dita-uml-props" data-peek hidden><summary>十一の型の図のプロパティ</summary>
 

@@ -137,7 +137,7 @@ pjdhiro は、「考えて決める」行動の軸と直角に、存在の軸が
 
 </div>
 
-同じ章を、創造を何が動かすかの面から読んだところは、創造とはの読み物「[創造の駆動源は何？](https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html#cd-self-search)」にあります。エニアグラムがどんな分類かは「エニアグラムとは」にまとめています。
+同じ章を、創造を何が動かすかの面から読んだところは、創造の探索の読み物「[創造の駆動源は何？](https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html#cd-self-search)」にあります。エニアグラムがどんな分類かは「エニアグラムとは」にまとめています。
 
 </details>
 

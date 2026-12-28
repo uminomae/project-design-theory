@@ -2,7 +2,7 @@
   "_about": "図の説明文の正本（この JSON を直に直す）。flow はプロジェクトデザインのフロー、make はデザインフローの作り方、naive は pjdhiro の素朴体験の図。同じ説明を、HOME（日英）と読み物に出す。直したら node pd/scripts/build-design-flow-static.mjs で図の JSON・各ページ・site-data.mjs へ写し、続けて python3 pd/scripts/build-reader-lp.py で HTML を作り直す。写した先は手で直さない（--check が止める）。desc は読み上げ用の説明（画面には出ない）、cap は図の下に見せる一文、note は読まないと取り違える注記（cap の後ろに見せる）、read は題の隣の i の小窓に出す箇条。on は出す所（home＝HOME の小窓、page＝読み物の小窓）。home の項目には en も書く。何を見せ、何を小窓に入れるかは docs/rules/decisions.md のデザインフローの作り方の行。図そのもの（箱・線・札）の正本は、flow が pd/knowledge/research/home-flow-map/DESIGN-FLOW.md、make が design-flow-make.json、naive が pd/knowledge/research/home-flow-map/NAIVE-FLOW.md。naive には添え書きも i も置かないと決めてあるので、desc だけを持つ（2026-12-10）。",
   "flow": {
     "desc": {
-      "ja": "プロジェクトデザインのフローの図。自分の枠では、入力・処理・出力（投入・活動・産出）の段ごとに頭・心・身体の三つの円が重なり、段から次の段へ三本の矢印が進む。外部・環境からの変化・イベントは、自分にも作業にも入る（作業へは要求として）。自分の出力は作業（現状を分析する・構想する・設計する・実行する）へ進み、そこから応答として環境へ出る。作業の中では、実行から設計へ、また現状の分析へ、フィードバック・改善の矢印が戻る。作業の中には、同じ流れが入れ子に入る（フローで、フローを直す）。上に駆動源があり、駆動源が Love の場合が Love駆動開発。環境と自分は同じ高さの枠で、あいだの下の端に、創造とはなどの全体（システム）を横断する見方を置く。円と箱は Being・状態・資源、矢印は Doing・振る舞い・変化。緑のラベルはサイトのページへのリンク。",
+      "ja": "プロジェクトデザインのフローの図。自分の枠では、入力・処理・出力（投入・活動・産出）の段ごとに頭・心・身体の三つの円が重なり、段から次の段へ三本の矢印が進む。外部・環境からの変化・イベントは、自分にも作業にも入る（作業へは要求として）。自分の出力は作業（現状を分析する・構想する・設計する・実行する）へ進み、そこから応答として環境へ出る。作業の中では、実行から設計へ、また現状の分析へ、フィードバック・改善の矢印が戻る。作業の中には、同じ流れが入れ子に入る（フローで、フローを直す）。上に駆動源があり、駆動源が Love の場合が Love駆動開発。環境と自分は同じ高さの枠で、あいだの下の端に、創造の探索などの全体（システム）を横断する見方を置く。円と箱は Being・状態・資源、矢印は Doing・振る舞い・変化。緑のラベルはサイトのページへのリンク。",
       "en": "The flow of project design. Inside the self, the three circles of head, heart, and body overlap at each stage of input, processing, and output (inputs, activities, outputs), and three arrows lead from one stage to the next. Changes and events from the external environment reach both the self and the work (the work receives them as requests). The self's output goes to the work (analyze, envision, design, execute), which sends a response to the environment. Inside the work, feedback / improvement arrows return from execute to design and to analyze. The same flow nests inside the work (the flow improves the flow). Above sits the driving source; when it is Love, the whole is Love-Driven Dev. The self and the environment are frames of the same height, and at the bottom edge between them sit views that cross the whole (system), such as creation. Circles and boxes are Being / state / resource; arrows are Doing / behavior / change. Green labels link to pages on this site."
     },
     "cap": {
@@ -18,7 +18,7 @@
       {"on": ["home", "page"], "ja": "円と箱は、Being・状態・資源です。矢印は、Doing・振る舞い・変化です。", "en": "Circles and boxes are Being / state / resource. Arrows are Doing / behavior / change."},
       {"on": ["page"], "ja": "自分の枠では、入力・処理・出力（投入・活動・産出）の段ごとに、頭・心・身体の三つの円が重なっています。段から次の段へ、三本の矢印が進みます。"},
       {"on": ["page"], "ja": "作業の中では、実行から設計へ、フィードバック・改善の矢印が戻ります。もう一本は、箱の右側を回って、現状の分析へ戻ります。"},
-      {"on": ["page"], "ja": "環境と自分のあいだの下の端には、創造とはのような、全体（システム）を横断する見方を置いています。"},
+      {"on": ["page"], "ja": "環境と自分のあいだの下の端には、創造の探索のような、全体（システム）を横断する見方を置いています。"},
       {"on": ["page"], "ja": "凡例の二つは、状態と、状態から状態への移り（遷移）の対として読みます。このサイトは、Being と Doing を、プログラムのクラスの変数（状態）と関数（振る舞い）のようなものと見ています。どの部品も両方を持つので、図の一か所を囲む枠にせず、凡例と色で表しています。"},
       {"on": ["page"], "ja": "緑のラベルを押すと、まず行き先の概要が小窓で開きます。"},
       {"on": ["home"], "ja": "詳しい読み方は、「<a href=\"./reader/design-flow.html\">プロジェクトデザインのフロー</a>」のページにあります。", "en": "For a fuller reading, see the page <a href=\"./reader/design-flow.html\">The flow of project design</a> (in Japanese)."}

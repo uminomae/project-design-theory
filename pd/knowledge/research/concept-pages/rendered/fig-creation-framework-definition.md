@@ -16,7 +16,7 @@
 <p class="fig-title"><b>創造の現状分析フレームワークのクラス図</b> <a class="info-i" href="#fig-creation-framework-definition-props" aria-label="創造の現状分析フレームワークのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-creation-framework-definition" data-zoom data-zoom-title="創造の現状分析フレームワークのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 656" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「創造の現状分析フレームワーク」のクラスがあります。性質は、「見る語」（場・波・縁・渦・束）、「使う所」（目の前の物事を見る・論を並べて比べる・概念を段に当てはめる）、「持たないもの」（段階の仮説の検証（「創造とは」が持つ））、「生むもの」（気づきという渦（揺らぎとなり、次の渦を生む））です。つながりの線が、「創造の5段階」（同じ語の、仮説としての使い方）、「心の現状分析手法」（関係を縁の段に当てはめる）、「Love駆動開発」（開発の形を五つの語で書く）へ伸びます。区別の線が、「創造的思考」（人の思考の段か、物事が生まれる動きを見る語か）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める三つの制約の注があります：「枠を、先を予測する道具と読まない」「何にでも当てはまることを、正しさの証と読まない」「違うスケールの五つの段を、一つの範囲で混ぜて読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 656" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「創造の現状分析フレームワーク」のクラスがあります。性質は、「見る語」（場・波・縁・渦・束）、「使う所」（目の前の物事を見る・論を並べて比べる・概念を段に当てはめる）、「持たないもの」（段階の仮説の検証（「創造の探索」が持つ））、「生むもの」（気づきという渦（揺らぎとなり、次の渦を生む））です。つながりの線が、「創造の5段階」（同じ語の、仮説としての使い方）、「心の現状分析手法」（関係を縁の段に当てはめる）、「Love駆動開発」（開発の形を五つの語で書く）へ伸びます。区別の線が、「創造的思考」（人の思考の段か、物事が生まれる動きを見る語か）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める三つの制約の注があります：「枠を、先を予測する道具と読まない」「何にでも当てはまることを、正しさの証と読まない」「違うスケールの五つの段を、一つの範囲で混ぜて読まない」。">
 <rect width="1440" height="656" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="326" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">創造の現状分析フレームワーク</text>
@@ -37,7 +37,7 @@
 </a>
 <a class="uml-link" href="#創造の現状分析フレームワークを一旦どう定義するか" aria-label="性質「持たないもの」の章へ"><title>性質「持たないもの」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="321" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">持たないもの = 段階の仮説の検証（「創造とは」が持つ）</text>
+<text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">持たないもの = 段階の仮説の検証（「創造の探索」が持つ）</text>
 </a>
 <a class="uml-link" href="#創造の5段階" aria-label="性質「生むもの」の章へ"><title>性質「生むもの」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="377" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>

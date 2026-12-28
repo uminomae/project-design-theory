@@ -466,7 +466,7 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 
 </div>
 
-マン渓谷の火事では、隊長は、逃げ道の真ん中に見える場所で火を放ち、その焼け跡に伏せて助かりました（ワイク 1993、再録 pp.7・9）。ワイクのこの事例の読みは、[創造とはの経営学の記録](https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/evidence-D22-business-management.md)にもまとめています。
+マン渓谷の火事では、隊長は、逃げ道の真ん中に見える場所で火を放ち、その焼け跡に伏せて助かりました（ワイク 1993、再録 pp.7・9）。ワイクのこの事例の読みは、[創造の探索の経営学の記録](https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/evidence-D22-business-management.md)にもまとめています。
 
 </details>
 

@@ -120,7 +120,7 @@ Love と呼びたいものは、目では見えません。第二部では、見
 <!--OPEN-->
 <!--UML:assoc 創造の形 | 物事が生まれるときに進む形-->
 
-「創造とは」は、創造が、場 → 波 → 縁 → 渦 → 束 と進むと置いています。
+「創造の探索」は、創造が、場 → 波 → 縁 → 渦 → 束 と進むと置いています。
 
 この章の本文は、別のページに分けました。
 
@@ -962,9 +962,9 @@ Love駆動開発は、手順の形をとりません。pjdhiro は、Love駆動�
 - <span id="term-ldd">**Love駆動開発**</span>：目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論（[初出](ldd-concept.html#ldd-answer)）。
 - <span id="term-overlap">**円の重なり**</span>：言葉にできないものを、まわりの現象と言葉の積み重ねで示す書き方。一つ一つの探究や言葉を円と見ると、すべての円に共通する重なり（ベン図の AND）が、Love と呼びたいもののある場所を示します。ブラックホールの画像で、光の輪が中心の場所を示すのと同じ形です（[初出](ldd-concept.html#ldd-overlap)）。
 - <span id="term-finger">**指月**</span>：月を指し示す指は、月そのものではない、という仏教のたとえ。明快に表現するほど一面的に誤解される、という配慮から、このページの言葉や仮説は Love と呼びたいものそのものではなく、それを指す指として置いています（[初出](ldd-concept.html#ldd-finger)）。
-- <span id="term-four">**四つの探究**</span>：「創造とは」「意識とは」「欠損駆動思考」と、読み物「愛は、重力に似ていないか」。このページが部品として呼び出す、pjdhiro のこの一年の探究です（[初出](ldd-concept.html#ldd-four)）。
+- <span id="term-four">**四つの探究**</span>：「創造の探索」「意識とは」「欠損駆動思考」と、読み物「愛は、重力に似ていないか」。このページが部品として呼び出す、pjdhiro のこの一年の探究です（[初出](ldd-concept.html#ldd-four)）。
 - <span id="term-well">**重力の井戸**</span>：重力場を、質量のまわりのすり鉢のようなくぼみ（重力ポテンシャルの深さ）として描いた絵。絵の中では、中心は動かず、何もないかのように見え、自分からは見えません。くわしくは[重力の井戸とは](gravity-well.html)（[初出](#ldd-well)）。
-- <span id="term-five">**場 → 波 → 縁 → 渦 → 束**</span>：「創造とは」が置く、創造の五つの段階。場が現れ、波が立ち、異なるものが縁で出会い、渦として結びつき、束として新しい形になります（[初出](ldd-creation.html#ldd-vortex)）。
+- <span id="term-five">**場 → 波 → 縁 → 渦 → 束**</span>：「創造の探索」が置く、創造の五つの段階。場が現れ、波が立ち、異なるものが縁で出会い、渦として結びつき、束として新しい形になります（[初出](ldd-creation.html#ldd-vortex)）。
 - <span id="term-field">**場**</span>：渦が巻く、その下に広がっているもの。創造の五段階の場も、物理の場も、同じ言葉で呼びます。同じものだと言うためではなく、物理の場から似た形を借りて見るためです（[初出](ldd-creation.html#ldd-field)）。
 - <span id="term-vortex">**波間の渦**</span>：言葉や記号で切り取れるのは、人が認知できた大きさの世界、海の波間に見えた渦のほう、というたとえ。渦は波と、波は海とひと続きです（[初出](ldd-creation.html#ldd-field)）。
 - <span id="term-signals">**生存と信頼の信号**</span>：人が世界を切り取る二つの方向。概念ページ「[生存と信頼の信号とは](survival-trust-signals.html)」で説明しています。生き延びられるかどうか（生存）と、つながっていられるかどうか（信頼）です（[初出](#ldd-signals-why)）。
@@ -1027,7 +1027,7 @@ pjdhiro が大きな理由に挙げるのは、対話で話が噛み合わず困
 
 ### 部品にしている四つの探究
 
-- [創造とは](https://uminomae.github.io/project-design-theory/cs/)：[30 の学問領域](https://uminomae.github.io/project-design-theory/cs/?modal=domains)の調査から、創造の5段階を先行研究と比べている探究。[五段階の表](https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html)。姉妹読み物「[波間の渦](https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html)」。
+- [創造の探索](https://uminomae.github.io/project-design-theory/cs/)：[30 の学問領域](https://uminomae.github.io/project-design-theory/cs/?modal=domains)の調査から、創造の5段階を先行研究と比べている探究。[五段階の表](https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html)。姉妹読み物「[波間の渦](https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html)」。
 - [意識とは](https://uminomae.github.io/project-design-theory/as/)：生存と信頼の信号の足場にしている知見を、神経現象学と心理学の原典で確かめている探究。
 - [欠損駆動思考](https://uminomae.github.io/project-design-theory/ks/)：欠損と抱持の調査。
 - [愛は、重力に似ていないか](gravity-love.html)：駆動源の仮説の一次情報。経営者の役割とは、に仮説的に答える。

@@ -156,7 +156,7 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Falling とは↗ | Falling↗ | reader/falling.html | 723 | 98 |  | 10 |  |  |  |  |  |  |
 | 全体（システム） | The whole (system) |  | 792 | 624 |  | 10 |  |  | end | 0.85 |  |  |
-| 創造とは（cs）↗ | Creation (cs)↗ | cs/ | 792 | 639 |  | 11 |  |  | end |  |  |  |
+| 創造の探索（cs）↗ | Creation (cs)↗ | cs/ | 792 | 639 |  | 11 |  |  | end |  |  |  |
 | 数と回転を見るページ↗ | Numbers and rotation↗ | reader/shelf-number.html | 792 | 653 |  | 10 |  |  | end |  |  |  |
 
 ### 凡例

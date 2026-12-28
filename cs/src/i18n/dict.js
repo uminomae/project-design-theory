@@ -1,8 +1,8 @@
 export const dict = {
     ja: {
         page: {
-            documentTitle: '創造とは — 物事が生まれるとき、どんな構造と過程をたどるのか | pjdhiro',
-            title: '創造とは',
+            documentTitle: '創造の探索 — 物事が生まれるとき、どんな構造と過程をたどるのか | pjdhiro',
+            title: '創造の探索',
             sceneFallbackMessage: '3D 背景の初期化に失敗したため、コンテンツ表示のみで継続しています。',
             mainMenuAria: 'メインメニュー',
             toggleMenuAria: 'メニューを切り替え',
@@ -14,7 +14,7 @@ export const dict = {
                 modelSection: '創造を、五つの段に分けて書いています。定義は暫定です。',
                 reportsSection: '30 の分野の記録です。分野ごとに、論を原典で確かめ直しています。',
             },
-            topbarMainTitle: '創造とは',
+            topbarMainTitle: '創造の探索',
             introQuestion: '物事が生まれるとき、どんな構造と過程をたどるのか。',
             introBody: '数学から伝統知まで、30 の分野の論を原典で読み、何と何が対立し、どうぶつかり、どう包まれ、何が残ったかを並べています。多くの論が、対立やぶつかり合いを経て新しい形が生まれる過程を書いていました。新しい形に至らずに終わる形（片方が勝つ・固まる・消える）も、同じ論の中に書かれていました。どの論も一面で、並べていくと、五つの段（場・波・縁・渦・束）の形が少しずつ見えてきます。',
             introReaderBefore: '読み物「',

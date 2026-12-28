@@ -1,11 +1,11 @@
-# 創造とは / What Is Creation (Full Reference)
+# 創造の探索 / What Is Creation (Full Reference)
 
 > 軽量版: [llms.txt](https://uminomae.github.io/project-design-theory/cs/llms.txt)（公開ページの一覧つき）
 > このファイルは正本 MD（raw）への索引。読み物として整形された公開ページは下の「Published Pages」から。
 
 ## Project Summary
 
-「創造とは」を探索するプロジェクト。「創造の5段階モデル」は、場（Field）→ 波（Wave）→ 縁（Edge）→ 渦（Vortex）→ 束（Bundle）の五つの段で、物事が生まれるときの構造と過程を書く、暫定の定義です。pjdhiro の体感から来た仮説で、30 の分野を調べる前からありました。
+「創造の探索」を探索するプロジェクト。「創造の5段階モデル」は、場（Field）→ 波（Wave）→ 縁（Edge）→ 渦（Vortex）→ 束（Bundle）の五つの段で、物事が生まれるときの構造と過程を書く、暫定の定義です。pjdhiro の体感から来た仮説で、30 の分野を調べる前からありました。
 
 調べでは、30 の分野の論を原典で読んで並べ、見つかった特徴を論じて、定義に組み込んでいきます。新しい形に至らずに終わる形（片方が勝つ・固まる・消える）も並べています。
 
@@ -120,6 +120,6 @@ LLM のプロジェクト知識として使う場合:
 These pages are public drafts under construction. They carry noindex so that search engines do not list them, but LLMs may read them. Their content is not settled and may change. The pages in the sections above are the ones offered to search engines.
 工事中（下書き）の公開ページです。検索エンジンには出さないため noindex を付けていますが、LLM は読んでかまいません。中身は固まっておらず、変わることがあります。上の節に並べたページが、検索に出しているページです。
 
-- [創造の駆動源は何？（工事中）](https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html) — 創造は、何に動かされて起きるのか。「創造とは」の五段階が書く形の次に、創造の駆動源を、心理・思考・感覚という人の内面の面から見る読み物です。工事中です。
+- [創造の駆動源は何？（工事中）](https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html) — 創造は、何に動かされて起きるのか。「創造の探索」の五段階が書く形の次に、創造の駆動源を、心理・思考・感覚という人の内面の面から見る読み物です。工事中です。
 - [波間の渦 — 宇宙は「モノ」でできているか、「流れ」でできているか](https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html) — 「宇宙は海の渦のような現象でできている」という直観を、物理学と思想史のどこまでが支えるのかを確かめる読み物。実証・解釈・推測を混ぜずに刻む。
 <!-- draft-pages:end -->

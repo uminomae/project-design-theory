@@ -179,7 +179,7 @@ PISA の説明は、この二つを分けています。考えを広げる思考
 
 </div>
 
-洞察の研究は、Knoblich ら（1999）です。論文は「Experience is both a help and a hindrance」で始まり、行き詰まりは問題の見方が変わることで破られる、という仮説を立てます。解の制約を緩めて選択肢を広げることを、わざと行うものだと主張しているのではない、と断り、失敗が続くことへの心の応えの一つだ、と提案しています（pp.1534–1535）。この論文は、「創造とは」の心理学の記録で読んでいます。
+洞察の研究は、Knoblich ら（1999）です。論文は「Experience is both a help and a hindrance」で始まり、行き詰まりは問題の見方が変わることで破られる、という仮説を立てます。解の制約を緩めて選択肢を広げることを、わざと行うものだと主張しているのではない、と断り、失敗が続くことへの心の応えの一つだ、と提案しています（pp.1534–1535）。この論文は、「創造の探索」の心理学の記録で読んでいます。
 
 リソとハドソンは、同じ型の健全な側では、霊感は、創る行いそのものの中で、自意識を越え続けることでしか保てない、と書いています。創造の瞬間から退いて振り返ると、霊感に要る自意識の無さを失う、という書き方です（pp.144–145）。エニアグラムの型の記述は、性格の型を描いた本の記述で、実験の研究ではありません。エニアグラムがどんな分類かは「[エニアグラムとは](enneagram.html)」にまとめています。
 
@@ -193,7 +193,7 @@ Wallas (1926) *The Art of Thought*. Jonathan Cape（[クレアモント神学校
 
 Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin（第 6 章 Type Four。電子書籍で本文照合済。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso)で読める。頁は、電子書籍に埋められた印刷版の頁の印で書き、Internet Archive の印刷版の走査で照らし直した。pp.144–145・149–150・158）。訳は Claude。
 
-Knoblich, Ohlsson, Haider & Rhenius ([1999](https://doi.org/10.1037/0278-7393.25.6.1534)) "Constraint relaxation and chunk decomposition in insight problem solving", *Journal of Experimental Psychology: Learning, Memory, and Cognition* 25(6):1534–1555（[ケルン大学の公開 PDF](https://www.kognition.uni-koeln.de/literature/Knoblich_etal_1999.pdf) で本文照合済。照合は「[創造とは](https://uminomae.github.io/project-design-theory/cs/)」の心理学の記録のときのもの）。
+Knoblich, Ohlsson, Haider & Rhenius ([1999](https://doi.org/10.1037/0278-7393.25.6.1534)) "Constraint relaxation and chunk decomposition in insight problem solving", *Journal of Experimental Psychology: Learning, Memory, and Cognition* 25(6):1534–1555（[ケルン大学の公開 PDF](https://www.kognition.uni-koeln.de/literature/Knoblich_etal_1999.pdf) で本文照合済。照合は「[創造の探索](https://uminomae.github.io/project-design-theory/cs/)」の心理学の記録のときのもの）。
 
 </details>
 

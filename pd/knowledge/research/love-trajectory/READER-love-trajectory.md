@@ -52,7 +52,7 @@ Love駆動開発という名前は、何度も遭遇した出来事に、あと�
 
 ### 駆動源を探していた
 
-創造の五段階に似た現象が分野を越えて多いことから、「創造とは」は似ているものを [30 の学問領域](https://uminomae.github.io/project-design-theory/cs/?modal=domains)で調べてきました。駆動源を探す流れで、創造の形を海と波にたとえ（[創造は、どんな形をしているのか](ldd-creation.html)）、その背後で動かしているものをイメージしようとしたとき、無、ゼロ、空という語を当てるとかえって混乱し、目と素朴な感覚でつかめる形を探していました。
+創造の五段階に似た現象が分野を越えて多いことから、「創造の探索」は似ているものを [30 の学問領域](https://uminomae.github.io/project-design-theory/cs/?modal=domains)で調べてきました。駆動源を探す流れで、創造の形を海と波にたとえ（[創造は、どんな形をしているのか](ldd-creation.html)）、その背後で動かしているものをイメージしようとしたとき、無、ゼロ、空という語を当てるとかえって混乱し、目と素朴な感覚でつかめる形を探していました。
 
 そこで pjdhiro が頼んだのが、太陽のような中心に愛という概念を置いた、宇宙の模式図でした。この依頼から、[重力の井戸](gravity-well.html)の絵と、読み物「[愛は、重力に似ていないか](gravity-love.html)」が生まれました。
 
@@ -160,7 +160,7 @@ Love駆動開発という名前は、何度も遭遇した出来事に、あと�
 
 <strong>pjdhiro の振り返り：</strong>私がしてきたプロジェクトのやり方をモジュールに切り分けるリファクタリングのような、可読性を高めたり、構造をシンプルにしたり、相互の接続を明確にしたり。それが創造や意識といった切り分けになっていった。欠損駆動思考は上手く書けなくてあっちこっちいったり描き直したり。全く同じ振る舞いを記述したかったのに全然違うものを作っちゃった。そんな紆余曲折ですね。
 
-一つの作業場が、「[創造とは](https://uminomae.github.io/project-design-theory/cs/)」「[意識とは](https://uminomae.github.io/project-design-theory/as/)」「[欠損駆動思考](https://uminomae.github.io/project-design-theory/ks/)」「[プロジェクトデザイン論](https://uminomae.github.io/project-design-theory/)」などに分かれました。分けると、それぞれの持ち場と、つながり方が見えてきます。3 月には、pjdhiro が途中で方針を確かめ、手順のずれを指摘しながら、AI が 10 時間ほど調べから公開までの作業を続け、創造に似た形を 30 の学問領域で調べた報告が公開されました。
+一つの作業場が、「[創造の探索](https://uminomae.github.io/project-design-theory/cs/)」「[意識とは](https://uminomae.github.io/project-design-theory/as/)」「[欠損駆動思考](https://uminomae.github.io/project-design-theory/ks/)」「[プロジェクトデザイン論](https://uminomae.github.io/project-design-theory/)」などに分かれました。分けると、それぞれの持ち場と、つながり方が見えてきます。3 月には、pjdhiro が途中で方針を確かめ、手順のずれを指摘しながら、AI が 10 時間ほど調べから公開までの作業を続け、創造に似た形を 30 の学問領域で調べた報告が公開されました。
 
 <details><summary>詳しく — 2026 年 3 月の跡</summary>
 
