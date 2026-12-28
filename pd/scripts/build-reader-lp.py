@@ -1565,6 +1565,13 @@ PAGES = [
         "flow",
     ),
     (
+        # サービス設計12箇条で使う、小さなやり方（工事中・やり方）。中身は pjdhiro-service12-lib.json から差し込む。条のページは <!--S12:id--> で小窓に呼ぶ（2026-12-28）
+        ROOT / "knowledge/research/pjdhiro-service12-lib/READER-service12-lib.md",
+        ROOT / "scripts/reader-service12-lib-template.html",
+        ROOT / "reader/service12-lib.html",
+        "flow",
+    ),
+    (
         # サービス設計12箇条の第1条を、実際にやる（工事中・やり方）。条文の言葉を働きごとに分けた手順（2026-12-28）
         ROOT / "knowledge/research/service-design-12/READER-service-design-12-1.md",
         ROOT / "scripts/reader-service-design-12-1-template.html",
@@ -3028,6 +3035,10 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     import design_words_markup
     body_md, dw_files = design_words_markup.expand(body_md)
     date_paths += [str(p) for p in dw_files]
+    # サービス設計12箇条の小さなやり方（<!--S12:id-->）は、一つの JSON から差し込む（2026-12-28）
+    import service12_lib_markup
+    body_md, s12_files = service12_lib_markup.expand(body_md)
+    date_paths += [str(p) for p in s12_files]
     # まとめ（2026-12-12）：<!--SUMMARY:page:page|embed--> を、正本の <page>-summary.json から組む。図の印を出すので、概念ページの前に呼ぶ
     import summary_markup
     body_md, sm_files = summary_markup.expand(body_md)

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 480" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="330" y="190" width="840" height="250" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750.0" y="226" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">12箇条の小さなやり方</text>
+<line x1="330" y1="242" x2="1170" y2="242" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#出どころを添えて推測を分ける" aria-label="「出どころを添えて、推測を分ける」の章へ"><title>「出どころを添えて、推測を分ける」の章へ</title>
+<rect class="uml-link__hit" x="337" y="246" width="826" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="346" y="273" font-size="18" fill="#0f172a">出どころを添えて、推測を分ける(分かっているつもりのこと)</text>
+</a>
+<a class="uml-link" href="#まだ聞いていない人を足す" aria-label="「まだ聞いていない人を足す」の章へ"><title>「まだ聞いていない人を足す」の章へ</title>
+<rect class="uml-link__hit" x="337" y="293" width="826" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="346" y="320" font-size="18" fill="#0f172a">まだ聞いていない人を足す(関わる人の一覧)</text>
+</a>
+<a class="uml-link" href="#ありうることを並べる" aria-label="「ありうることを並べる」の章へ"><title>「ありうることを並べる」の章へ</title>
+<rect class="uml-link__hit" x="337" y="340" width="826" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="346" y="367" font-size="18" fill="#0f172a">ありうることを並べる(一つに決めかけた答え)</text>
+</a>
+<a class="uml-link" href="#線で結んで名前を付ける" aria-label="「線で結んで、名前を付ける」の章へ"><title>「線で結んで、名前を付ける」の章へ</title>
+<rect class="uml-link__hit" x="337" y="387" width="826" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="346" y="414" font-size="18" fill="#0f172a">線で結んで、名前を付ける(調べて分かったこと)</text>
+</a>
+<g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="750.0" cy="24" r="11"/><path d="M750.0,35 V64 M730.0,46 H770.0 M750.0,64 L735.0,86 M750.0,64 L765.0,86"/></g>
+<text x="750.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">サービスを作る人</text>
+<path d="M750.0,120 V188 M744.0,177 L750.0,188 L756.0,177" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<text x="764.0" y="161.0" font-size="15" fill="#0f766e">行う</text>
+</svg>

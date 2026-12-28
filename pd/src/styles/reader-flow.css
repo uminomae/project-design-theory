@@ -622,6 +622,9 @@ body.reader-flow .reader-article .peek__link {
 }
 body.reader-flow .reader-article .peek__link-icon { flex: none; }
 body.reader-flow .reader-article .peek__link[hidden] { display: none; }
+body.reader-flow .reader-article .peek__prev[hidden] { display: none; }
+body.reader-flow .reader-article .peek__prev { flex: none; margin-left: -12px; }
+body.reader-flow .reader-article .peek__prev,
 body.reader-flow .reader-article .peek__close,
 body.reader-flow .jump-back button {
     min-width: 44px;
@@ -724,6 +727,9 @@ body.reader-flow .peek-dock.peek-dock--in-toc {
 body.reader-flow .peek-dock--in-toc .peek-dock__btn { box-shadow: none; }
 @media (max-width: 600px) {
     body.reader-flow .reader-article .peek__head { padding-left: 16px; }
+    /* 狭い幅では、題の場所を空けるため、写すボタンは印だけにする（名は aria-label にある・2026-12-28） */
+    body.reader-flow .reader-article .peek__link { min-width: 44px; min-height: 44px; padding: 0; justify-content: center; }
+    body.reader-flow .reader-article .peek__link span { display: none; }
     body.reader-flow .reader-article .peek__body { padding: 4px 16px 14px; }
 }
 

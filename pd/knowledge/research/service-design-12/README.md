@@ -9,7 +9,8 @@
 | `READER-service-design-12-1.md` | `pd/reader/service-design-12-1.html` | やり方 | 第1条を、どうやるか |
 
 - 第2条〜第12条の表は、アダプタの終わりの章に作りかけとして置く。手順と例がそろった条から、一枚のやり方のページにする。種類は中身を見て決める。
-- 条をまたいで要るやり方は、小さなやり方として別のページに置き、条のページから小窓（`data-peek-remote`）で呼ぶ。はじめの一枚は `../listening-mind/READER-listening-mind.md`。
+- 条をまたいで要るやり方は、小さなやり方として別のページに置き、条のページから小窓（`data-peek-remote`）で呼ぶ。はじめの一枚は `../listening-mind/READER-listening-mind.md`。 12箇条の条どうしで共通のものは `../pjdhiro-service12-lib/` の JSON に置き、印 `<!--S12:id-->` で呼ぶ。
+- 条のページの章立て：条の一文の定義と対応の表・手順・アダプタ・クラス。手順の章のリンクは、どれも小窓で開く。
 - 原典の PDF は repo に入れない。
 
 ## ほかの指針に当てるときの形

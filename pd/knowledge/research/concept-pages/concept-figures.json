@@ -4310,6 +4310,27 @@
       "zoom_title": "話を聞くあいだの、小さなやり方の図"
     },
     {
+      "id": "service12-lib-uml",
+      "page": "service12-lib",
+      "anchor": "READER-service12-lib.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-service12-lib.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-service12-lib.svg",
+      "alt": "サービスを作る人が、要るときに一つずつ呼ぶ四つの操作の図。出どころを添えて推測を分ける・まだ聞いていない人を足す・ありうることを並べる・線で結んで名前を付ける。それぞれに、向ける相手が括弧で添えてある。",
+      "caption": "四つの小さなやり方と、それを向ける相手（見出しから描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_practice_marks.py（正本 md の印と表から作る）",
+      "updated": "2026-12-28",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "12箇条の、小さなやり方の図"
+    },
+    {
       "id": "loss-first-uml",
       "page": "loss-first",
       "anchor": "READER-loss-first.md の UML の印の近く（ページに開いて置く）",

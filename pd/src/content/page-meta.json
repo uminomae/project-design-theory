@@ -645,6 +645,9 @@
   "reader/service-design-12.html": [
    "interface"
   ],
+  "reader/service12-lib.html": [
+   "operations"
+  ],
   "reader/shadow.html": [
    "class"
   ],

@@ -1,5 +1,6 @@
 {"_about":"生成物。手で直さない。python3 -I pd/scripts/uml_relations.py が、正本 md の UML の関連の印から作る。読むのは src/ui/uml-overview.js",
 "nodes":[
+{"name":"12箇条の小さなやり方","type":"やり方・手順","path":"reader/service12-lib.html"},
 {"name":"AI の時代に差になるスキル","type":"このサイトの言葉","path":"reader/capacity-after-ai.html"},
 {"name":"AI 壁打ちでの自己分析","type":"やり方・手順","path":"ai-collab/ai-kabeuchi-self.html"},
 {"name":"AI 壁打ちでの調べもの","type":"やり方・手順","path":"ai-collab/ai-kabeuchi.html"},
