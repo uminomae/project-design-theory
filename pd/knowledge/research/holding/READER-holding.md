@@ -17,7 +17,7 @@
 </div>
 <!--UML:class 抱持-->
 <!--UML:general 欠損駆動思考の働き | その働きの一つ-->
-<!--UML:attr 違和感 | 反射的に処理せず、問いとして保つ-->
+<!--UML:op 抱持する | 違和感を、反射的に処理せず、問いとして保つ-->
 <!--UML:attr 支え | 環境や関係と精神性-->
 
 <!--FIGURE:holding-definition-->

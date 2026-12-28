@@ -17,9 +17,9 @@
 <p class="fig-title"><b>プロジェクトマネジメントのクラス図</b> <a class="info-i" href="#fig-project-management-definition-props" aria-label="プロジェクトマネジメントのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-project-management-definition" data-zoom data-zoom-title="プロジェクトマネジメントのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 892" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「プロジェクトマネジメント」のクラスがあります。性質は、「対象」（期限のある取り組み）、「当てるもの」（知識と技法と人の力）、「届く先」（合意した目的と条件のもとの成果）、「見ていく面」（時間・費用・範囲・品質など）、「進め方」（プロジェクトに合わせて選び、仕立てる）、「進め方の型」（予測型・適応型・組み合わせ）です。下位の組「言い方」に、「PMI」「APM」「AXELOS」「P2M」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「プロジェクトデザイン概論」（全体の中の語の置き場）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。区別の線が、「日々のマネジメント」（成果物と期間が限られる）へ伸びます。読み違えを止める二つの制約の注があります：「どこにでも通じる最善の型と読まない」「仕立てを、好きな所だけ選ぶと読まない」。">
-<rect width="1440" height="892" fill="#ffffff"/>
-<rect x="603.4" y="110" width="473.2" height="414" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 939" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「プロジェクトマネジメント」のクラスがあります。性質は、「対象」（期限のある取り組み）、「当てるもの」（知識と技法と人の力）、「届く先」（合意した目的と条件のもとの成果）、「見ていく面」（時間・費用・範囲・品質など）、「進め方」（プロジェクトに合わせて選び、仕立てる）、「進め方の型」（予測型・適応型・組み合わせ）です。メソッドは、「マネジメントする」（知識と技法と人の力を当てて、合意した目的と条件のもとで成果を得る）です。下位の組「言い方」に、「PMI」「APM」「AXELOS」「P2M」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「プロジェクトデザイン概論」（全体の中の語の置き場）へ伸びます。区別の線が、「日々のマネジメント」（成果物と期間が限られる）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「どこにでも通じる最善の型と読まない」「仕立てを、好きな所だけ選ぶと読まない」。">
+<rect width="1440" height="939" fill="#ffffff"/>
+<rect x="603.4" y="110" width="473.2" height="461" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">プロジェクトマネジメント</text>
 <rect x="603.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="678.4" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -42,6 +42,8 @@
 <rect class="uml-link__hit" x="609.4" y="465" width="461.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="621.4" y="499" font-size="19" text-anchor="start" fill="#0f172a">進め方の型 = 予測型・適応型・組み合わせ</text>
 </a>
+<line x1="603.4" y1="524" x2="1076.6" y2="524" stroke="#2e3a6e" stroke-width="2"/>
+<text x="621.4" y="554" font-size="19" text-anchor="start" fill="#0f172a">マネジメントする()</text>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="73.0" font-size="16" text-anchor="middle" fill="#0f172a">プロジェクトデザイン概論</text>
 <text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">全体の中の語の置き場</text>
@@ -56,40 +58,40 @@
 <text class="uml-link__name" x="1295" y="85" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1076.6,134 1130,134 1130,68 1154.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,68 L1154.0,76.0 L1154.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,560 840.0,540.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,524 L848.0,540.0 L832.0,540.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="552" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="12" y1="560" x2="1275.0" y2="560" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="560" x2="405.0" y2="594" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,607 840.0,587.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,571 L848.0,587.0 L832.0,587.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="599" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="607" x2="1275.0" y2="607" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="607" x2="405.0" y2="641" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#何に届くことを目指すのか" aria-label="「PMI」の章へ"><title>「PMI」の章へ</title>
-<rect x="275.0" y="594" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="405.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">PMI</text>
+<rect x="275.0" y="641" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="676" font-size="17" text-anchor="middle" fill="#0f172a">PMI</text>
 </a>
-<line x1="695.0" y1="560" x2="695.0" y2="594" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="607" x2="695.0" y2="641" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#何に届くことを目指すのか" aria-label="「APM」の章へ"><title>「APM」の章へ</title>
-<rect x="565.0" y="594" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">APM</text>
+<rect x="565.0" y="641" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="676" font-size="17" text-anchor="middle" fill="#0f172a">APM</text>
 </a>
-<line x1="985.0" y1="560" x2="985.0" y2="594" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="607" x2="985.0" y2="641" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#何に届くことを目指すのか" aria-label="「AXELOS」の章へ"><title>「AXELOS」の章へ</title>
-<rect x="855.0" y="594" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">AXELOS</text>
+<rect x="855.0" y="641" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="676" font-size="17" text-anchor="middle" fill="#0f172a">AXELOS</text>
 </a>
-<line x1="1275.0" y1="560" x2="1275.0" y2="594" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="607" x2="1275.0" y2="641" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#何に届くことを目指すのか" aria-label="「P2M」の章へ"><title>「P2M」の章へ</title>
-<rect x="1145.0" y="594" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1275.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">P2M</text>
+<rect x="1145.0" y="641" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="676" font-size="17" text-anchor="middle" fill="#0f172a">P2M</text>
 </a>
-<line x1="12" y1="660" x2="840.0" y2="660" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="560" x2="12" y2="660" stroke="#6d28d9" stroke-width="2"/>
-<line x1="840.0" y1="660" x2="840.0" y2="694" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="707" x2="840.0" y2="707" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="607" x2="12" y2="707" stroke="#6d28d9" stroke-width="2"/>
+<line x1="840.0" y1="707" x2="840.0" y2="741" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#何に届くことを目指すのか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="710.0" y="694" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="840.0" y="729" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="710.0" y="741" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="840.0" y="776" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<path class="uml-link__edge" d="M20 784H1408L1420 796V872H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 784V796H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="818" font-size="17" text-anchor="start" fill="#0f172a">{どこにでも通じる最善の型と読まない}</text>
-<text x="36" y="850" font-size="17" text-anchor="start" fill="#0f172a">{仕立てを、好きな所だけ選ぶと読まない}</text>
-<polyline points="1076.6,504 1432,504 1432,828.0 1420,828.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 831H1408L1420 843V919H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 831V843H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="865" font-size="17" text-anchor="start" fill="#0f172a">{どこにでも通じる最善の型と読まない}</text>
+<text x="36" y="897" font-size="17" text-anchor="start" fill="#0f172a">{仕立てを、好きな所だけ選ぶと読まない}</text>
+<polyline points="1076.6,551 1432,551 1432,875.0 1420,875.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>プロジェクトマネジメントを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

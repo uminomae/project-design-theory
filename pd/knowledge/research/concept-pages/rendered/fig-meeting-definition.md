@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「会議」
-- 性質（属性）：「すること」「並んで動くもの」
+- 性質（属性）：「並んで動くもの」
 - つながり（関連）：「感情処理」
 - 制約：「異議が出ないことを、合意ができたこととは読まない」「意識のたとえの会議室を、人の集まる会議とは読まない」
 - 下位の組（言い方）：「辞書」「議事の規則（ロバート）」「組織の論（フォレット）」「小集団の研究（ベイルズ）」「会議の研究」「このサイトの一旦の定義」
@@ -16,9 +16,9 @@
 <p class="fig-title"><b>会議のクラス図</b> <a class="info-i" href="#fig-meeting-definition-props" aria-label="会議のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-meeting-definition" data-zoom data-zoom-title="会議のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 716" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="会議のクラス図。性質は二つ：することは、言葉を交わして、物事を決めたり、分かち合ったりする。並んで動くものは、参加した人の感情が、張りつめたり、ほどけたりする。言い方の下位は、辞書・議事の規則（ロバート）・組織の論（フォレット）・小集団の研究（ベイルズ）・会議の研究・このサイトの一旦の定義で、このサイトの一旦の定義を強めている。感情処理（決めながら、感情も処理する場になることがある、という見立て）につながる。制約は二つ：異議が出ないことを、合意ができたこととは読まない。意識のたとえの会議室を、人の集まる会議とは読まない。">
-<rect width="1440" height="716" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="238" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 705" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「会議」のクラスがあります。性質は、「並んで動くもの」（参加した人の感情が、張りつめたり、ほどけたりする）です。メソッドは、「会議する」（言葉を交わして、物事を決めたり、分かち合ったりする）です。下位の組「言い方」に、「辞書」「議事の規則（ロバート）」「組織の論（フォレット）」「小集団の研究（ベイルズ）」「会議の研究」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「感情処理」（決めながら、感情も処理する場になることがある（見立て））へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「異議が出ないことを、合意ができたこととは読まない」「意識のたとえの会議室を、人の集まる会議とは読まない」。">
+<rect width="1440" height="705" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="227" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">会議</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -26,15 +26,15 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#会議を一旦どう定義するか" aria-label="性質「すること」の章へ"><title>性質「すること」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">すること = 言葉を交わして、物事を決めたり、分かち合ったりす</text>
-<text class="uml-link__name" x="558.0" y="243" font-size="19" text-anchor="start" fill="#0f172a">る</text>
-</a>
 <a class="uml-link" href="#会議を一旦どう定義するか" aria-label="性質「並んで動くもの」の章へ"><title>性質「並んで動くもの」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="265" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">並んで動くもの = 参加した人の感情が、張りつめたり、</text>
-<text class="uml-link__name" x="558.0" y="323" font-size="19" text-anchor="start" fill="#0f172a">ほどけたりする</text>
+<rect class="uml-link__hit" x="546.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">並んで動くもの = 参加した人の感情が、張りつめたり、</text>
+<text class="uml-link__name" x="558.0" y="243" font-size="19" text-anchor="start" fill="#0f172a">ほどけたりする</text>
+</a>
+<line x1="540.0" y1="268" x2="1140.0" y2="268" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#会議を一旦どう定義するか" aria-label="メソッド「会議する」の章へ"><title>メソッド「会議する」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="275" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="309" font-size="19" text-anchor="start" fill="#0f172a">会議する()</text>
 </a>
 <a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -56,45 +56,45 @@
 <text class="uml-link__name" x="1307.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1140.0,134 1155.0,134 1155.0,148 1179.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,148 L1179.0,156.0 L1179.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,384 840.0,364.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,348 L848.0,364.0 L832.0,364.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="376" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="12" y1="384" x2="1275.0" y2="384" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="384" x2="405.0" y2="418" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,373 840.0,353.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,337 L848.0,353.0 L832.0,353.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="365" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="373" x2="1275.0" y2="373" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="373" x2="405.0" y2="407" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#会議はこれまでどう言われてきたか" aria-label="「辞書」の章へ"><title>「辞書」の章へ</title>
-<rect x="275.0" y="418" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="405.0" y="453" font-size="17" text-anchor="middle" fill="#0f172a">辞書</text>
+<rect x="275.0" y="407" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="442" font-size="17" text-anchor="middle" fill="#0f172a">辞書</text>
 </a>
-<line x1="695.0" y1="384" x2="695.0" y2="418" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="373" x2="695.0" y2="407" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#会議はこれまでどう言われてきたか" aria-label="「議事の規則（ロバート）」の章へ"><title>「議事の規則（ロバート）」の章へ</title>
-<rect x="565.0" y="418" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="453" font-size="17" text-anchor="middle" fill="#0f172a">議事の規則（ロバート）</text>
+<rect x="565.0" y="407" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="442" font-size="17" text-anchor="middle" fill="#0f172a">議事の規則（ロバート）</text>
 </a>
-<line x1="985.0" y1="384" x2="985.0" y2="418" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="373" x2="985.0" y2="407" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#会議はこれまでどう言われてきたか" aria-label="「組織の論（フォレット）」の章へ"><title>「組織の論（フォレット）」の章へ</title>
-<rect x="855.0" y="418" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="453" font-size="17" text-anchor="middle" fill="#0f172a">組織の論（フォレット）</text>
+<rect x="855.0" y="407" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="442" font-size="17" text-anchor="middle" fill="#0f172a">組織の論（フォレット）</text>
 </a>
-<line x1="1275.0" y1="384" x2="1275.0" y2="418" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="373" x2="1275.0" y2="407" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#会議はこれまでどう言われてきたか" aria-label="「小集団の研究（ベイルズ）」の章へ"><title>「小集団の研究（ベイルズ）」の章へ</title>
-<rect x="1145.0" y="418" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1275.0" y="453" font-size="17" text-anchor="middle" fill="#0f172a">小集団の研究（ベイルズ）</text>
+<rect x="1145.0" y="407" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="442" font-size="17" text-anchor="middle" fill="#0f172a">小集団の研究（ベイルズ）</text>
 </a>
-<line x1="12" y1="484" x2="985.0" y2="484" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="384" x2="12" y2="484" stroke="#6d28d9" stroke-width="2"/>
-<line x1="695.0" y1="484" x2="695.0" y2="518" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="473" x2="985.0" y2="473" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="373" x2="12" y2="473" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="473" x2="695.0" y2="507" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#会議はこれまでどう言われてきたか" aria-label="「会議の研究」の章へ"><title>「会議の研究」の章へ</title>
-<rect x="565.0" y="518" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="553" font-size="17" text-anchor="middle" fill="#0f172a">会議の研究</text>
+<rect x="565.0" y="507" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="542" font-size="17" text-anchor="middle" fill="#0f172a">会議の研究</text>
 </a>
-<line x1="985.0" y1="484" x2="985.0" y2="518" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="473" x2="985.0" y2="507" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#会議はこれまでどう言われてきたか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="855.0" y="518" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="985.0" y="553" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="855.0" y="507" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="985.0" y="542" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<path class="uml-link__edge" d="M20 608H1408L1420 620V696H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 608V620H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="642" font-size="17" text-anchor="start" fill="#0f172a">{異議が出ないことを、合意ができたこととは読まない}</text>
-<text x="36" y="674" font-size="17" text-anchor="start" fill="#0f172a">{意識のたとえの会議室を、人の集まる会議とは読まない}</text>
-<polyline points="1140.0,328 1432,328 1432,652.0 1420,652.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 597H1408L1420 609V685H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 597V609H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="631" font-size="17" text-anchor="start" fill="#0f172a">{異議が出ないことを、合意ができたこととは読まない}</text>
+<text x="36" y="663" font-size="17" text-anchor="start" fill="#0f172a">{意識のたとえの会議室を、人の集まる会議とは読まない}</text>
+<polyline points="1140.0,317 1432,317 1432,641.0 1420,641.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>会議を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

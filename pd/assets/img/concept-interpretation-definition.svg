@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 316" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 383" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
-<rect width="1440" height="316" fill="#ffffff"/>
-<rect x="650.0" y="110" width="380" height="134" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect width="1440" height="383" fill="#ffffff"/>
+<rect x="650.0" y="110" width="380" height="203" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">解釈</text>
 <rect x="650.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="725.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -12,6 +12,11 @@
 <a class="uml-link" href="#解釈を一旦どう定義するか" aria-label="性質「渡すもの」の章へ"><title>性質「渡すもの」の章へ</title>
 <rect class="uml-link__hit" x="656.0" y="185" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="668.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">渡すもの = 🚧 工事中</text>
+</a>
+<line x1="650.0" y1="244" x2="1030.0" y2="244" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#解釈を一旦どう定義するか" aria-label="メソッド「解釈する」の章へ"><title>メソッド「解釈する」の章へ</title>
+<rect class="uml-link__hit" x="656.0" y="251" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="285" font-size="19" text-anchor="start" fill="#0f172a">解釈する()</text>
 </a>
 <a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
 <rect x="20" y="98.0" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>

@@ -1311,6 +1311,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 構想のやり方（工事中・やり方）。七つの段の骨組み（2026-12-28）
+        ROOT / "knowledge/research/kousou-guide/READER-kousou-guide.md",
+        ROOT / "scripts/reader-kousou-guide-template.html",
+        ROOT / "reader/kousou-guide.html",
+        "flow",
+    ),
+    (
         # メタデザインを、名前で読み分ける（アダプタ・工事中）。一般の使われ方と、このサイトの「〇〇のメタデザイン」を用語で読み分ける（2026-12-26）
         ROOT / "knowledge/research/metadesign-names/READER-metadesign-names.md",
         ROOT / "scripts/reader-metadesign-names-template.html",

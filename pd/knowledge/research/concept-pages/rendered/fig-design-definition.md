@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「デザイン」
-- 性質（属性）：「向かう先」「働き」「配慮」「見た目の形」「二つの意味」
+- 性質（属性）：「向かう先」「見た目の形」「二つの意味」
 - つながり（関連）：「計画」「構想」「Love駆動開発」「プロジェクトデザイン」
 - 区別するもの：「デザイン思考」
 - 制約：「デザインを、見た目の形だけと読まない」「デザインを、段取りのパッケージだけと読まない」
@@ -17,9 +17,9 @@
 <p class="fig-title"><b>デザインのクラス図</b> <a class="info-i" href="#fig-design-definition-props" aria-label="デザインのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-design-definition" data-zoom data-zoom-title="デザインのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 736" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="デザインのクラス図。デザインは一般の語そのもの。性質は五つ：まだ無いものに向かう。発想し、姿と道筋を構想する。先々まで、多くの面に配慮して決める。意匠と計画が、一つの語に入る。見た目の形は、決めていく働きが表に現れた一面。下位の言い方は、辞書・語の来歴・デザインの研究・このサイトの一旦の定義（強めて描く）。計画・構想・Love駆動開発・プロジェクトデザインにつながり、デザイン思考（文脈で別のものを指す）とは区別する。創造の5段階への当てはめは保留。制約は二つ：デザインを見た目の形だけと読まない、段取りのパッケージだけと読まない。">
-<rect width="1440" height="736" fill="#ffffff"/>
-<rect x="603.4" y="110" width="473.2" height="358" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 708" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「デザイン」のクラスがあります。性質は、「向かう先」（まだ無いもの）、「見た目の形」（決めていく働きが、表に現れた一面）、「二つの意味」（意匠と計画が、一つの語に入る）です。メソッドは、「デザインする」（まだ無いものを発想し、姿と道筋を構想し、先々まで多くの面から配慮して決めていく）です。下位の組「言い方」に、「辞書」「語の来歴」「デザインの研究」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「計画」（厄介な問題を受ける）、「構想」（構想の働きと重なる）、「Love駆動開発」（起きうることまで構想する）、「プロジェクトデザイン」（進め方そのものに及ぶ）へ伸びます。区別の線が、「デザイン思考」（文脈で別のものを指す）へ伸びます。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「デザインを、見た目の形だけと読まない」「デザインを、段取りのパッケージだけと読まない」。">
+<rect width="1440" height="708" fill="#ffffff"/>
+<rect x="603.4" y="110" width="473.2" height="315" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">デザイン</text>
 <rect x="603.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="678.4" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -31,21 +31,18 @@
 <rect class="uml-link__hit" x="609.4" y="185" width="461.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="621.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">向かう先 = まだ無いもの</text>
 </a>
-<a class="uml-link" href="#デザインを一旦どう定義するか" aria-label="性質「働き」の章へ"><title>性質「働き」の章へ</title>
-<rect class="uml-link__hit" x="609.4" y="241" width="461.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="621.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">働き = 発想し、姿と道筋を構想する</text>
-</a>
-<a class="uml-link" href="#デザインを一旦どう定義するか" aria-label="性質「配慮」の章へ"><title>性質「配慮」の章へ</title>
-<rect class="uml-link__hit" x="609.4" y="297" width="461.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="621.4" y="331" font-size="19" text-anchor="start" fill="#0f172a">配慮 = 先々まで、多くの面に配慮して決める</text>
-</a>
 <a class="uml-link" href="#デザインを一旦どう定義するか" aria-label="性質「見た目の形」の章へ"><title>性質「見た目の形」の章へ</title>
-<rect class="uml-link__hit" x="609.4" y="353" width="461.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="621.4" y="387" font-size="19" text-anchor="start" fill="#0f172a">見た目の形 = 決めていく働きが、表に現れた一面</text>
+<rect class="uml-link__hit" x="609.4" y="241" width="461.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="621.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">見た目の形 = 決めていく働きが、表に現れた一面</text>
 </a>
 <a class="uml-link" href="#デザインはこれまでどう言われてきたか" aria-label="性質「二つの意味」の章へ"><title>性質「二つの意味」の章へ</title>
-<rect class="uml-link__hit" x="609.4" y="409" width="461.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="621.4" y="443" font-size="19" text-anchor="start" fill="#0f172a">二つの意味 = 意匠と計画が、一つの語に入る</text>
+<rect class="uml-link__hit" x="609.4" y="297" width="461.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="621.4" y="331" font-size="19" text-anchor="start" fill="#0f172a">二つの意味 = 意匠と計画が、一つの語に入る</text>
+</a>
+<line x1="603.4" y1="356" x2="1076.6" y2="356" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#デザインを一旦どう定義するか" aria-label="メソッド「デザインする」の章へ"><title>メソッド「デザインする」の章へ</title>
+<rect class="uml-link__hit" x="609.4" y="363" width="461.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="621.4" y="397" font-size="19" text-anchor="start" fill="#0f172a">デザインする()</text>
 </a>
 <a class="uml-link" href="plan.html" aria-label="計画のページへ"><title>計画のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -84,33 +81,33 @@
 <text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>
 </a>
 <polyline points="1076.6,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<polyline points="840,504 840.0,484.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,468 L848.0,484.0 L832.0,484.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="496" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="435.0" y1="504" x2="1245.0" y2="504" stroke="#6d28d9" stroke-width="2"/>
-<line x1="435.0" y1="504" x2="435.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,476 840.0,441.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,425 L848.0,441.0 L832.0,441.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="468" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="435.0" y1="476" x2="1245.0" y2="476" stroke="#6d28d9" stroke-width="2"/>
+<line x1="435.0" y1="476" x2="435.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#デザインを一旦どう定義するか" aria-label="「辞書」の章へ"><title>「辞書」の章へ</title>
-<rect x="315.0" y="538" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="435.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">辞書</text>
+<rect x="315.0" y="510" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="435.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">辞書</text>
 </a>
-<line x1="705.0" y1="504" x2="705.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
+<line x1="705.0" y1="476" x2="705.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#デザインを一旦どう定義するか" aria-label="「語の来歴」の章へ"><title>「語の来歴」の章へ</title>
-<rect x="585.0" y="538" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="705.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">語の来歴</text>
+<rect x="585.0" y="510" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="705.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">語の来歴</text>
 </a>
-<line x1="975.0" y1="504" x2="975.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
+<line x1="975.0" y1="476" x2="975.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#デザインの研究はデザインをどう扱ってきたか" aria-label="「デザインの研究」の章へ"><title>「デザインの研究」の章へ</title>
-<rect x="855.0" y="538" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="975.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">デザインの研究</text>
+<rect x="855.0" y="510" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="975.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">デザインの研究</text>
 </a>
-<line x1="1245.0" y1="504" x2="1245.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1245.0" y1="476" x2="1245.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#デザインを一旦どう定義するか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="1125.0" y="538" width="240" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="1245.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="1125.0" y="510" width="240" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="1245.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<path class="uml-link__edge" d="M20 628H1408L1420 640V716H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 628V640H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="662" font-size="17" text-anchor="start" fill="#0f172a">{デザインを、見た目の形だけと読まない}</text>
-<text x="36" y="694" font-size="17" text-anchor="start" fill="#0f172a">{デザインを、段取りのパッケージだけと読まない}</text>
-<polyline points="1076.6,448 1432,448 1432,672.0 1420,672.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 600H1408L1420 612V688H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 600V612H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="634" font-size="17" text-anchor="start" fill="#0f172a">{デザインを、見た目の形だけと読まない}</text>
+<text x="36" y="666" font-size="17" text-anchor="start" fill="#0f172a">{デザインを、段取りのパッケージだけと読まない}</text>
+<polyline points="1076.6,405 1432,405 1432,644.0 1420,644.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>デザインを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

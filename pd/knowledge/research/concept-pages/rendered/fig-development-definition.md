@@ -16,9 +16,9 @@
 <p class="fig-title"><b>開発のクラス図</b> <a class="info-i" href="#fig-development-definition-props" aria-label="開発のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-development-definition" data-zoom data-zoom-title="開発のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 584" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「開発」をクラスとして描き、辞書の語義・始まりと終わり・指すものの三つの属性と、辞書の開発・戦略の研究・このサイトの一旦の定義の三つの言い方、プロジェクト・創造・Love駆動開発への線、一つの制約を添えた図。">
-<rect width="1440" height="584" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="238" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 653" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「開発」のクラスがあります。性質は、「指すもの」（意図して進めるものも、意図しないまま育つものも、変わっていくものも）、「辞書の語義」（人が土地や資源や製品を変えていく行為。物事が開き始まる意味もある）です。メソッドは、「開発する」（土地や資源や製品を、意図して変えていく）です。下位の組「言い方」に、「辞書の開発」「戦略の研究」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「プロジェクト」（始まりと終わりを区切って行う取り組み）、「創造」（新しいものを初めて生み出すこと）、「Love駆動開発」（駆動源に駆動されて進む）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「開発を、意図して進める部分だけと読まない」。">
+<rect width="1440" height="653" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="307" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">開発</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -35,6 +35,11 @@
 <rect class="uml-link__hit" x="546.0" y="265" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 辞書の語義 = 人が土地や資源や製品を変えてい</text>
 <text class="uml-link__name" x="558.0" y="323" font-size="19" text-anchor="start" fill="#0f172a">く行為。物事が開き始まる意味もある</text>
+</a>
+<line x1="540.0" y1="348" x2="1140.0" y2="348" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#開発はこれまでどう言われてきたか" aria-label="メソッド「開発する」の章へ"><title>メソッド「開発する」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="355" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="389" font-size="19" text-anchor="start" fill="#0f172a">開発する()</text>
 </a>
 <a class="uml-link" href="project.html" aria-label="プロジェクトのページへ"><title>プロジェクトのページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -67,27 +72,27 @@
 <text class="uml-link__name" x="1307.0" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
 </a>
 <polyline points="1140.0,154 1169.0,154 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<polyline points="840,384 840.0,364.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,348 L848.0,364.0 L832.0,364.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="376" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="570.0" y1="384" x2="1110.0" y2="384" stroke="#6d28d9" stroke-width="2"/>
-<line x1="570.0" y1="384" x2="570.0" y2="418" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,453 840.0,433.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,417 L848.0,433.0 L832.0,433.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="445" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="570.0" y1="453" x2="1110.0" y2="453" stroke="#6d28d9" stroke-width="2"/>
+<line x1="570.0" y1="453" x2="570.0" y2="487" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#意図した戦略と意図されないまま実現した戦略" aria-label="「辞書の開発」の章へ"><title>「辞書の開発」の章へ</title>
-<rect x="450.0" y="418" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="570.0" y="453" font-size="17" text-anchor="middle" fill="#0f172a">辞書の開発</text>
+<rect x="450.0" y="487" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="570.0" y="522" font-size="17" text-anchor="middle" fill="#0f172a">辞書の開発</text>
 </a>
-<line x1="840.0" y1="384" x2="840.0" y2="418" stroke="#6d28d9" stroke-width="2"/>
+<line x1="840.0" y1="453" x2="840.0" y2="487" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#意図した戦略と意図されないまま実現した戦略" aria-label="「戦略の研究」の章へ"><title>「戦略の研究」の章へ</title>
-<rect x="720.0" y="418" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="840.0" y="453" font-size="17" text-anchor="middle" fill="#0f172a">戦略の研究</text>
+<rect x="720.0" y="487" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="840.0" y="522" font-size="17" text-anchor="middle" fill="#0f172a">戦略の研究</text>
 </a>
-<line x1="1110.0" y1="384" x2="1110.0" y2="418" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1110.0" y1="453" x2="1110.0" y2="487" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#意図した戦略と意図されないまま実現した戦略" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="990.0" y="418" width="240" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="1110.0" y="453" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="990.0" y="487" width="240" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="1110.0" y="522" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<path class="uml-link__edge" d="M20 508H1408L1420 520V564H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 508V520H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="542" font-size="17" text-anchor="start" fill="#0f172a">{開発を、意図して進める部分だけと読まない}</text>
-<polyline points="1140.0,328 1432,328 1432,536.0 1420,536.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 577H1408L1420 589V633H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 577V589H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="611" font-size="17" text-anchor="start" fill="#0f172a">{開発を、意図して進める部分だけと読まない}</text>
+<polyline points="1140.0,397 1432,397 1432,605.0 1420,605.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>開発を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
