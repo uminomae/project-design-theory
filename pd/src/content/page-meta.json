@@ -558,6 +558,9 @@
   "reader/project-pattern-facade.html": [
    "operations"
   ],
+  "reader/project-tdd.html": [
+   "interface"
+  ],
   "reader/project-word-misreadings.html": [
    "tests"
   ],

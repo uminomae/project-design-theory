@@ -3448,6 +3448,27 @@
       "zoom_title": "サービス設計12箇条とこのサイトをつなぐ図"
     },
     {
+      "id": "project-tdd-uml",
+      "page": "project-tdd",
+      "anchor": "READER-project-tdd.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-project-tdd.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-project-tdd.svg",
+      "alt": "«interface» 決めて、確かめて、次を決めるの図。操作は四つ：決めること・確かめること・合否を決めるもの・合わないとき。狭い意味のテスト駆動開発・受け入れテスト駆動開発・ファサードの作り方の三つが、それぞれ点線と白い三角で、この約束を満たす。",
+      "caption": "三つの進め方に同じ問いを当てる約束と、それを満たす進め方（表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-28",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "テスト駆動開発とプロジェクトデザインをつなぐ図"
+    },
+    {
       "id": "service-design-12-1-uml",
       "page": "service-design-12-1",
       "anchor": "READER-service-design-12-1.md の UML の印の近く（ページに開いて置く）",

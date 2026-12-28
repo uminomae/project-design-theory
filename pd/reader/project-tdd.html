@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/project-tdd.html を直接編集しないでください。
+  正本:   knowledge/research/project-tdd/READER-project-tdd.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「素朴なテスト駆動開発」のページです。ソフトウェアのテスト駆動開発を、広い意味で受けて、プロジェクトデザインの言葉に読み替えるページ（工事中）。決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方を、素朴なテスト駆動開発と呼ぶ。自動テストを先に書く狭い意味も残し、広い言い方と手順の歴史、手順に書くとこぼれるもの、ファサードの作り方との重なりと違い、呼べない所を並べる。名前は仮で、ソフトウェア開発で決まった用語ではない。つなぎ方と段階の表の推測は Claude。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="adapter">
+    <meta name="pd-dita-type" content="concept">
+    <meta name="pd-dita-note" content="読む：テスト駆動開発の広い意味を、進め方の作り方に当てて並べる説明。読み手が手順を行う形ではない">
+    <meta name="pd-adapts-hub" content="決めて、確かめて、次を決める">
+    <meta name="pd-adapts-members" content="狭い意味のテスト駆動開発 | 受け入れテスト駆動開発 | reader/project-pattern-facade.html">
+    <meta name="pd-adapts-ground" content="same-form | 決めてから、それでよかったかが返り、それで次を決める輪が、自動テストで進める開発にも、入口の言葉を見つける作り方にもある">
+    <title>素朴なテスト駆動開発 | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/project-tdd.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="ソフトウェアのテスト駆動開発を、広い意味で受けて、プロジェクトデザインの言葉に読み替えるページ（工事中）。決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方を、素朴なテスト駆動開発と呼ぶ。自動テストを先に書く狭い意味も残し、広い言い方と手順の歴史、手順に書くとこぼれるもの、ファサードの作り方との重なりと違い、呼べない所を並べる。名前は仮で、ソフトウェア開発で決まった用語ではない。">
+    <meta property="og:title" content="素朴なテスト駆動開発">
+    <meta property="og:description" content="ソフトウェアのテスト駆動開発を、広い意味で受けて、プロジェクトデザインの言葉に読み替えるページ（工事中）。決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方を、素朴なテスト駆動開発と呼ぶ。自動テストを先に書く狭い意味も残し、広い言い方と手順の歴史、手順に書くとこぼれるもの、ファサードの作り方との重なりと違い、呼べない所を並べる。名前は仮で、ソフトウェア開発で決まった用語ではない。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/project-tdd.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="素朴なテスト駆動開発">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-28">
+    <meta property="article:modified_time" content="2026-12-28">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "素朴なテスト駆動開発",
+          "description": "ソフトウェアのテスト駆動開発を、広い意味で受けて、プロジェクトデザインの言葉に読み替えるページ（工事中）。決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方を、素朴なテスト駆動開発と呼ぶ。自動テストを先に書く狭い意味も残し、広い言い方と手順の歴史、手順に書くとこぼれるもの、ファサードの作り方との重なりと違い、呼べない所を並べる。名前は仮で、ソフトウェア開発で決まった用語ではない。",
+          "keywords": "テスト駆動開発, TDD, テストオラクル, 受け入れテスト駆動開発, ファサード, しっくり感, 対象化, 発達段階, アダプタ, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/project-tdd.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/project-tdd.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-28",
+          "dateModified": "2026-12-28",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "テスト駆動開発"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「素朴なテスト駆動開発」のページです。ソフトウェアのテスト駆動開発を、広い意味で受けて、プロジェクトデザインの言葉に読み替えるページ（工事中）。決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方を、素朴なテスト駆動開発と呼ぶ。自動テストを先に書く狭い意味も残し、広い言い方と手順の歴史、手順に書くとこぼれるもの、ファサードの作り方との重なりと違い、呼べない所を並べる。名前は仮で、ソフトウェア開発で決まった用語ではない。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2026-12-28<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/project-tdd/READER-project-tdd.md">GitHub の原稿</a><br>
+                注記：名前は仮です。
+            </div>
+            <header class="reader-hero">
+                <h1>素朴なテスト駆動開発 <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">決めて、確かめて、次を決める</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="ptd-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、Claude が、ソフトウェアのテスト駆動開発とプロジェクトデザインをつなぎ、テスト駆動開発の言葉で、進め方の作り方を読み替えています。</p>
+<p>問い：図や言葉のように、機械では合否を決められないものを作るときも、テスト駆動開発と呼べるでしょうか。</p>
+<p>今のところの答え：広い意味でなら呼べます。決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方です。確かめるのは、人の感じでもかまいません。このサイトでは、これを素朴なテスト駆動開発と呼びます。</p>
+<p>骨格：広い意味と狭い意味を並べ、手順に書くと何がこぼれるかを見てから、定義を置き、ファサードの作り方に当てます。最後に、呼べない所と弱い所を見ます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>プロジェクトの入口に置く言葉を選ぶとき、合っているかを自動で確かめるテストは書けません。それでも、一つ決めるたびに確かめて、直しながら進むことはできます。この進め方を、テスト駆動開発の言葉で読むと、何が見えてくるでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>テスト駆動開発には、広い言い方と、狭い言い方があります。広い言い方の芯は、決めることと、フィードバックが返ることの間です。ここに合わせると、自動テストの無い仕事にも当てられます。</p>
+<p>ただ、何でも当たるわけではありません。何を確かめるのかを持っていて、返ってきたもので次の手が変わることが要ります。</p>
+</div>
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>進め方</th>
+<th>決めること</th>
+<th>確かめること</th>
+<th>合否を決めるもの</th>
+<th>合わないとき</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="進め方">狭い意味のテスト駆動開発</td>
+<td data-label="決めること">次に書くコード</td>
+<td data-label="確かめること">先に書いた自動テストが通るか</td>
+<td data-label="合否を決めるもの">機械</td>
+<td data-label="合わないとき">コードを直す</td>
+</tr>
+<tr>
+<td data-label="進め方">受け入れテスト駆動開発</td>
+<td data-label="決めること">次に作る機能</td>
+<td data-label="確かめること">関わる人が先に決めた条件を満たすか</td>
+<td data-label="合否を決めるもの">人か、機械</td>
+<td data-label="合わないとき">機能を直す</td>
+</tr>
+<tr>
+<td data-label="進め方">ファサードの作り方</td>
+<td data-label="決めること">指し示す言葉、線、上に置く言葉</td>
+<td data-label="確かめること">文として読めるか、しっくりくるか</td>
+<td data-label="合否を決めるもの">人</td>
+<td data-label="合わないとき">指し示す所や、つなぐ所へ戻る</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details id="fig-project-tdd-uml-props" data-peek hidden><summary>テスト駆動開発とプロジェクトデザインをつなぐ図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（«interface» と、それを満たす Realization）</li>
+<li>ページの種類（ナレッジタイプ）：アダプタ（adapter）</li>
+<li>約束（«interface»）の名：「決めて、確かめて、次を決める」</li>
+<li>操作：「決めること」「確かめること」「合否を決めるもの」「合わないとき」</li>
+<li>約束を満たすもの：「狭い意味のテスト駆動開発」「受け入れテスト駆動開発」「ファサードの作り方」</li>
+<li>読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>テスト駆動開発とプロジェクトデザインをつなぐ図</b> <a class="info-i" href="#fig-project-tdd-uml-props" aria-label="テスト駆動開発とプロジェクトデザインをつなぐ図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-project-tdd-uml" data-zoom data-zoom-title="テスト駆動開発とプロジェクトデザインをつなぐ図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 510" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» 決めて、確かめて、次を決めるの図。操作は四つ：決めること・確かめること・合否を決めるもの・合わないとき。狭い意味のテスト駆動開発・受け入れテスト駆動開発・ファサードの作り方の三つが、それぞれ点線と白い三角で、この約束を満たす。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="380" y="20" width="440" height="220" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
+<text x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">決めて、確かめて、次を決める</text>
+<line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
+<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">決めること()</text>
+<text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">確かめること()</text>
+<text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">合否を決めるもの()</text>
+<text x="398" y="224" font-size="18" text-anchor="start" fill="#0f172a">合わないとき()</text>
+<path d="M600.0,256 L600.0,418.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<path d="M540.0,338.0 L600.0,338.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#狭い意味のテスト駆動開発" aria-label="「狭い意味のテスト駆動開発」の章へ"><title>「狭い意味のテスト駆動開発」の章へ</title>
+<rect x="220.0" y="310" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="380.0" y="345" font-size="18" text-anchor="middle" fill="#0f172a">狭い意味のテスト駆動開発</text>
+</a>
+<path d="M660.0,338.0 L600.0,338.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#受け入れテスト駆動開発" aria-label="「受け入れテスト駆動開発」の章へ"><title>「受け入れテスト駆動開発」の章へ</title>
+<rect x="660.0" y="310" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="820.0" y="345" font-size="18" text-anchor="middle" fill="#0f172a">受け入れテスト駆動開発</text>
+</a>
+<path d="M540.0,418.0 L600.0,418.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#ファサードの作り方ではどう重なるか" aria-label="「ファサードの作り方」の章へ"><title>「ファサードの作り方」の章へ</title>
+<rect x="220.0" y="390" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="380.0" y="425" font-size="18" text-anchor="middle" fill="#0f172a">ファサードの作り方</text>
+</a>
+<path d="M590.0,256 L600.0,240 L610.0,256 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="600.0" y="490" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、それぞれの見方の章</text>
+</svg>
+<figcaption>三つの進め方に同じ問いを当てる約束と、それを満たす進め方（表から描いた図）</figcaption>
+</figure>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="広い意味と狭い意味" open><summary><h2 class="sec-h2">広い意味と、狭い意味</h2></summary><div class="secbody">
+
+
+<p>テスト駆動開発を広めたケント・ベックは、一人で両方を書いています。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>だれが</th>
+<th>どう書いたか</th>
+<th>使える所</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="だれが">ベック（2002 年の教科書の序文）</td>
+<td data-label="どう書いたか">決めることとフィードバックの間に気づいていることと、その間を操る技法</td>
+<td data-label="使える所">プログラミングの中で、進め方を自分で加減するとき</td>
+</tr>
+<tr>
+<td data-label="だれが">ベック（2023 年の「Canon TDD」）</td>
+<td data-label="どう書いたか">確かめる場面を並べ、一つずつ自動テストにして通し、要れば整え、一覧が空になるまでくり返す</td>
+<td data-label="使える所">何をすればテスト駆動開発なのかを、取り違えずに伝えるとき</td>
+</tr>
+<tr>
+<td data-label="だれが">和田卓人（2024 年の解説）</td>
+<td data-label="どう書いたか">自動テスト、開発者テスト、テストファーストは、どれも必要だが、それだけではテスト駆動開発にならない</td>
+<td data-label="使える所">似た言葉を混ぜずに話すとき</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>広い側では、ベック自身が、一週間、紙の上で設計してからテストで進める場合を挙げています。それも、間に気づいて手当てしているなら、テスト駆動開発だと答えました。</p>
+<p>このページは広い側に合わせます。図や言葉には、実行できるテストを書けないからです。狭い側も、コードを書くときや、違うものを混ぜずに話すときに要るので、外しません。</p>
+<h3 id="狭い意味のテスト駆動開発">狭い意味のテスト駆動開発</h3>
+<p>確かめる場面を一覧にし、一つを自動テストにして、失敗するのを見てから本体を書きます。合否は機械がすぐに返すので、間はとても短くなります。何度でも同じ答えが返ることが、強みです。</p>
+<h3 id="受け入れテスト駆動開発">受け入れテスト駆動開発</h3>
+<p>作る前に、立場の違う人が集まって、何ができれば受け入れられるかをテストケースとして書きます。人の手で確かめてもかまいません（ISTQB の教材、4.5.3 節）。機械でなく人が確かめる形が、ソフトウェア開発の側にもあります。</p>
+</div></details><details class="sec" id="手順に書くとこぼれるもの" open><summary><h2 class="sec-h2">手順に書くと、こぼれるもの</h2></summary><div class="secbody">
+
+
+<p><a id="ptd-spill"></a>広い言い方があったのに、なぜ手順のほうが定義として通るようになったのでしょうか。年の順に見ます。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>年</th>
+<th>起きたこと</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="年">2002</td>
+<td data-label="起きたこと">ベックの教科書の序文に、広い言い方と、二つのルール（自動テストが失敗したときだけ新しいコードを書く、重複を無くす）が、並んで載る</td>
+</tr>
+<tr>
+<td data-label="年">2006</td>
+<td data-label="起きたこと">ダン・ノースが、教えるたびに同じ混乱に出会うと書く。どこから始めるか、何をどこまでテストするかで、プログラマーがつまずいていた</td>
+</tr>
+<tr>
+<td data-label="年">2014</td>
+<td data-label="起きたこと">ハンソンが「TDD is dead」を書き、ベック、ファウラーと対談する。ベックは、どうフィードバックを得るかの問題だと話す（ファウラーの記録）</td>
+</tr>
+<tr>
+<td data-label="年">2023 年 11 月</td>
+<td data-label="起きたこと">ベックが、テスト駆動開発を一つの技法に決めたがる動きに首をかしげる。テスト、設計、プログラミング、協働、感情の扱いの五つを並べ、なぜ一つでなければならないのかと問う</td>
+</tr>
+<tr>
+<td data-label="年">2023 年 12 月</td>
+<td data-label="起きたこと">同じベックが、違うものを批判されないように、五つの手順を「Canon TDD」として書く</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>広い言い方が先にあって、あとから狭くなった、とは言い切れません。二つは初めから並んでいました。変わったのは、批判に答えるときに、手順のほうが定義として前に出たことです。</p>
+<p>「Canon TDD」には、手順に入らないものについての断りも付いています。プログラムのように見えるが、プログラムではない。次のテストを選ぶ力は、経験でしか身に付かない。この手順どおりにしなくてもかまわない。書いた本人は、こぼれるものに気づいていました。</p>
+<p>一方で、決めることとフィードバックの間、という 2002 年の言い方は、五つの手順の文章には出てきません。わざと外したのか、書きにくかったのかは、書かれていません。</p>
+<h3 id="正しいけれどそのとおりにはできない">正しいけれど、そのとおりにはできない</h3>
+<p>書かれた手順は、守られているのでしょうか。カラチとトゥルハンは、2018 年に研究をまとめて、二つの結果を紹介しています。</p>
+<ul>
+<li>開発者 416 人の作業を記録した調査では、テスト駆動開発をしていると答えたプロジェクトのうち、実際に従っていたのは 12% でした。</li>
+<li>作業のそばで記録を取った研究では、テストを先に書く人も、その前に、本体をどう書くかを考えていました。整える段は、よく飛ばされていました。</li>
+</ul>
+<p>二人は、守るか守らないかの二つではなく、人はその間を動きながら加減している、と見ています。</p>
+<h3 id="一つを選ぶとほかが消える">一つを選ぶと、ほかが消える</h3>
+<p>こぼれるわけは、手順に書きにくいことだけではなさそうです。ここからは、このサイトの見方での読みです。</p>
+<p>自分がいま何を見て「正しい」と決めているかは、その中にいるあいだは見えません。見えるようになることを、このサイトでは<a href="metacognition.html#mc-self-object">対象化</a>と呼びます。対象化できないと、目の前にあるものだけで正しさを決めることになります。足りないものがあることにも、気づけません。</p>
+<p>思考は、<a href="mind-in-thinking.html">心の影響を受けます</a>。早く決めて安心したい、間違いと言われたくない、という気持ちも、正しさの判断に入り込みます。そうして一つを選ぶと、選ばなかったものは、違うものとして消されやすくなります。</p>
+<p>自我の発達段階の論は、正しさの見え方が段階で変わると書いています。左の二列は「<a href="developmental-stages.html">自我の発達段階とは</a>」にまとめた、クック＝グロイターの記述です。右の列は Claude の推測です。</p>
+<div class="tablefit cols-3 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>正しさの見え方</th>
+<th>テスト駆動開発の手順は、どう読まれそうか</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段階">順応</td>
+<td data-label="正しさの見え方">属する集団や教えから受け取る</td>
+<td data-label="テスト駆動開発の手順は、どう読まれそうか">皆がしているなら、守るもの</td>
+</tr>
+<tr>
+<td data-label="段階">専門家</td>
+<td data-label="正しさの見え方">正しい答えとやり方は一つあり、自分はそれを知っている</td>
+<td data-label="テスト駆動開発の手順は、どう読まれそうか">正しいテスト駆動開発は一つ。外れたものは、テスト駆動開発ではない</td>
+</tr>
+<tr>
+<td data-label="段階">達成者</td>
+<td data-label="正しさの見え方">方法さえ確かなら、いつかは突き止められる</td>
+<td data-label="テスト駆動開発の手順は、どう読まれそうか">成果が出るなら使い、出ない所では変える</td>
+</tr>
+<tr>
+<td data-label="段階">多元</td>
+<td data-label="正しさの見え方">どの見方も相対的</td>
+<td data-label="テスト駆動開発の手順は、どう読まれそうか">どの定義も一つの見方。決めることのほうが難しい</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>専門家の読みでは、手順は正しくなるほど、例外を持てなくなります。一方、成果を出している人は、場面で加減しています。それで、正しいけれど、そのとおりにする人は少ない方法が残る、と読めます。</p>
+<p>これは読み方の話で、ベックやほかの論者がどの段階にいるかを言うものではありません。同じ人でも、批判を受けているときには、一つに決めたくなるのでしょう。</p>
+<h3 id="手順の作り方が手順から抜ける">手順の作り方が、手順から抜ける</h3>
+<p><a id="ptd-method-design"></a>抜けやすいものの一つが、その手順をどう作り、いつ作り直すか、です。手順の中に立って書くと、することは順に並べられます。手順そのものは、足もとにあって見えません。抜けていることも、手順を読むだけでは分かりません。</p>
+<p>「Canon TDD」の五つの手順にも、手順を変える段は入っていません。それは手順の外の断りに、進め方は自分で選ぶものとして書かれています。五つの手順だけを写して配ると、この断りが落ちます。</p>
+<p>このサイトは、デザインを三段に分け、進め方の作り方をいちばん上の段に置いています（「<a href="asis-tobe-loops.html#三段の見分け方">三段の見分け方</a>」）。手順を渡すときは、<a href="asis-tobe-loops.html#atl-when">いつ見直すか</a>も一緒に書いておくと、上の段へ戻る道が残ります。</p>
+<h3 id="選んだら外したものを書いておく">選んだら、外したものを書いておく</h3>
+<p>定義を一つ選ぶこと自体は、避けられません。話が通じなくなるからです。選んだときに、外したものと、それが要る場面を一緒に書いておくと、あとで戻れます。前の章の表に「使える所」の列を置いたのは、そのためです。</p>
+</div></details><details class="sec" id="素朴なテスト駆動開発を定める" open><summary><h2 class="sec-h2">素朴なテスト駆動開発を定める</h2></summary><div class="secbody">
+
+
+<p><a id="ptd-definition"></a><strong>素朴なテスト駆動開発は、何かを決めてから、それでよかったかが返ってくるまでの間を意識し、間が空きすぎないように確かめ、返ってきたもので次を決める進め方です。確かめるのは、機械でも、人でもかまいません。</strong></p>
+<p>「素朴な」は、道具や自動の仕組みが無くても始められる、という意味で付けました。</p>
+<p>ベックの言い方から広げた所は、二つあります。プログラミングの外へ出したことと、人の感じを合否の決め手に入れたことです。どちらも、このサイトの読み替えです。</p>
+<h3 id="三つがそろっているか">三つがそろっているか</h3>
+<ul>
+<li><strong>間を意識している：</strong>いま決めたことが合っていたかを、いつ、どうやって知るのかを考えている。</li>
+<li><strong>確かめることがある：</strong>何が起きたら合っていて、何が起きたら合わないのかを、問いとして持っている。書いておけるなら、作る前に書く。</li>
+<li><strong>次の手が変わる：</strong>合わないと分かったら、戻るか、直す。確かめても何も変わらないなら、テストは進め方を引っ張っていない。</li>
+</ul>
+<p>三つに分けたのは Claude の整理です。</p>
+<h3 id="しっくり感は合否を決める側に立つ">しっくり感は、合否を決める側に立つ</h3>
+<p>ソフトウェアテストでは、結果が合っているかを決めるものを、テストオラクルと呼びます。ソフトウェア工学の知識をまとめた SWEBOK は、オラクルは人でも機械でもよいとし、合否を決められないときは「判定不能」になるとも書いています。</p>
+<p>しっくりくるかを見る人は、このオラクルに当たると読めます。「しっくりこないが、わけはまだ言えない」ときは、不合格と決めずに、判定不能として持っておけます。持っておき方は「<a href="decision-guide.html">意思決定のやり方</a>」にあります。</p>
+<p>しっくり感だけでは、何を確かめるかは決まりません。確かめる問いのほうは、別に置きます。</p>
+</div></details><details class="sec" id="ファサードの作り方ではどう重なるか" open><summary><h2 class="sec-h2">ファサードの作り方では、どう重なるか</h2></summary><div class="secbody">
+
+
+<p><a id="ptd-facade"></a>「<a href="project-pattern-facade.html">プロジェクトのデザインパターン：ファサード</a>」は、込み入った営みの手前に置く、入口の言葉の見つけ方です。六つの手順のそれぞれに、確かめる問いが付いています。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>テスト駆動開発では</th>
+<th>ファサードの作り方では</th>
+<th>どこまで似ているか</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="テスト駆動開発では">確かめる場面を並べる</td>
+<td data-label="ファサードの作り方では">手順ごとの「確かめる問い」を、先に読む</td>
+<td data-label="どこまで似ているか">問いは初めから決まっている。場面を自分で足す所は、書かれていない</td>
+</tr>
+<tr>
+<td data-label="テスト駆動開発では">合わないことを見る</td>
+<td data-label="ファサードの作り方では">指し示せない、線に名前が付かない、しっくりこない</td>
+<td data-label="どこまで似ているか">よく似ている</td>
+</tr>
+<tr>
+<td data-label="テスト駆動開発では">合うように直す</td>
+<td data-label="ファサードの作り方では">言葉を言い直す、線を結び直す</td>
+<td data-label="どこまで似ているか">よく似ている</td>
+</tr>
+<tr>
+<td data-label="テスト駆動開発では">形を整える</td>
+<td data-label="ファサードの作り方では">似た名前の線から、隠れていた言葉を見つけて、図を描き直す</td>
+<td data-label="どこまで似ているか">直すことと整えることが、分かれていない</td>
+</tr>
+<tr>
+<td data-label="テスト駆動開発では">一覧が空になるまでくり返す</td>
+<td data-label="ファサードの作り方では">もう一巡しても、図がほとんど変わらなければ次へ進む</td>
+<td data-label="どこまで似ているか">止まる目印が違う</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>たとえば、町内の夏祭りを引き継ぐ入口を作るとします（Claude の例）。「会場」と「お金」を線で結び、「先に払う」と名前を付けます。続けて読んで意味が通れば、次の線へ進みます。「関係がある」としか書けなければ、その場で戻ります。</p>
+<p>一本ごとに確かめるので、間は短くてすみます。全部の線を引き終えてから見直すと、どこで外れたのかを探すことになります。</p>
+<p>デザインフローも、同じやり方で作られています（「<a href="asis-tobe-loops.html#作り方の流れ">プロジェクトデザインフローの作り方</a>」）。指し示せない、つなげない、しっくりこないと気づいたら、戻る道があります。</p>
+</div></details><details class="sec" id="呼べない所と弱い所" open><summary><h2 class="sec-h2">呼べない所と、弱い所</h2></summary><div class="secbody">
+
+
+<ul>
+<li><strong>終わりに一度だけ見てもらう：</strong>確かめてはいますが、作る途中の手は変わりません。素朴なテスト駆動開発とは呼びません。</li>
+<li><strong>とにかく試してみる：</strong>何を確かめるかが無いまま試すなら、当たりません。試しながら問いが見つかったら、そこから始められます。</li>
+<li><strong>あとから問いを足す：</strong>作ったあとで、出来たものに合わせて問いを書くと、合うに決まっています。次に作るときの問いとしてなら使えます。</li>
+</ul>
+<p>人が決め手になることには、弱さもあります。同じものを見ても、日によって、人によって、答えが変わります。作った人が自分で決めると、外れに気づきにくくもなります。機械で確かめられる所は機械に任せ、入口の言葉なら、初めて見る人にも使ってもらいます。</p>
+<p>ベックも、テストだけでは進められない仕事があると書いていました。挙げたのは、セキュリティと並行処理です。セキュリティについては、守り方への人の判断にも頼る、としています。</p>
+<p>名前の似た「<a href="ldd-concept.html">Love駆動開発</a>」は、目標や意欲がなぜ生まれるのかを探す論です。こちらは、決めたあとの確かめ方を扱います。</p>
+</div></details><details class="sec" id="保持論点"><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+<ul>
+<li>間は、どこまで長くても、手当てしていると言えるのか。</li>
+<li>しっくり感を待つ時間と、放っておいた時間は、どこで見分けられるのか。</li>
+<li>決め手になる人が二人いて、答えが割れたら、どちらに合わせるのか。</li>
+</ul>
+</div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+
+
+<p>このページの文責は Claude です。広い意味で使うことにしたのは、このサイトでの使い方で、ソフトウェア開発で決まった用語ではありません。名前は仮です。</p>
+<p>手順だけが残るわけを、対象化と、思考が心から受ける影響から読むことは、pjdhiro の見方をもとにしています。段階の表の右の列は、確かめた結果ではありません。</p>
+<p>ファサードの作り方との対応は、二つのページの文を並べて、Claude が当てました。効き目を測ったものではありません。</p>
+</div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+<ul>
+<li>Beck, K. (2002). <em>Test-Driven Development: By Example</em>. Addison-Wesley. 序文（<a href="https://ptgmedia.pearsoncmg.com/images/9780321146533/samplepages/0321146530.pdf">出版社の見本 PDF</a>）。引いた所：p.ix（二つのルール）、p.xii（決めることとフィードバックの間、一週間の紙の設計、テストだけでは進められない仕事）</li>
+<li>Beck, K.「<a href="https://newsletter.kentbeck.com/p/canon-tdd">Canon TDD</a>」（2023-12-11）</li>
+<li>Beck, K.「<a href="https://newsletter.kentbeck.com/p/tdd-outcomes">TDD Outcomes</a>」（2023-11-15）</li>
+<li>North, D.「<a href="https://dannorth.net/blog/introducing-bdd/">Introducing BDD</a>」（2006）</li>
+<li>Hansson, D. H.「<a href="https://dhh.dk/2014/tdd-is-dead-long-live-testing.html">TDD is dead. Long live testing.</a>」（2014-04-23）</li>
+<li>Fowler, M.「<a href="https://martinfowler.com/articles/is-tdd-dead/">Is TDD Dead?</a>」（2014）。対談の記録で、発言はファウラーの要約です</li>
+<li>Karac, I., &amp; Turhan, B. (2018). <a href="https://doi.org/10.1109/MS.2018.2801554">What Do We (Really) Know about Test-Driven Development?</a> <em>IEEE Software</em>, 35(4), 81–85。引いた所：pp.83–84（元の調査はそれぞれ別の論文で、ここでは二人のまとめで読みました）</li>
+<li>段階の書誌と頁は、「<a href="developmental-stages.html">自我の発達段階とは</a>」にあります</li>
+<li>和田卓人「<a href="https://t-wada.hatenablog.jp/entry/canon-tdd-by-kent-beck">【翻訳】テスト駆動開発の定義</a>」（2024-03-08）。引いた所：訳者の解説</li>
+<li>ISTQB (2024). <em>Certified Tester Foundation Level Syllabus</em> v4.0.1（<a href="https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf">PDF</a>）。引いた所：2.1.3 節（テストを先に書く開発）、4.5.3 節（受け入れテスト駆動開発）</li>
+<li>IEEE Computer Society. <em>Guide to the Software Engineering Body of Knowledge</em> v4（<a href="https://ieeecs-media.computer.org/media/education/swebok/swebok-v4.pdf">PDF</a>）。引いた所：5 章 1.2.7（テストオラクル）</li>
+</ul>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="project-pattern-facade.html">プロジェクトのデザインパターン：ファサード</a> ・
+                <a href="asis-tobe-loops.html">プロジェクトデザインフローの作り方</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

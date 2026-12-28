@@ -41,6 +41,9 @@
 <a class="reader-linkcard glow-link" href="project-pattern-facade.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトのデザインパターン：ファサード</span><span class="reader-linkcard__sub">何が大事かがまだ見えていないとき、一つずつ指し示し、線で結び、名前を付けて、入口になる言葉を見つけます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-pattern-facade.html</span></span>
 </a>
+<a class="reader-linkcard glow-link" href="project-tdd.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">素朴なテスト駆動開発（🚧 工事中）</span><span class="reader-linkcard__sub">一つ決めるたびに確かめ、返ってきたもので次を決める。ファサードの作り方を、テスト駆動開発の言葉で読みます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-tdd.html</span></span>
+</a>
 </div>
 
 ## それは何か — 概念を定義する
