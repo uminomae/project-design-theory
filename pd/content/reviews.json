@@ -1926,6 +1926,13 @@
         "commit": "dc1479d7b9a0c6e1b9b495aeae0d9c3a745b9f0b",
         "version": "1.007",
         "model": "Claude Fable 5.2"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-28",
+        "commit": "39e9b2e55e9c9e7f56b4de29435485f2678e4cfe",
+        "version": "1.008",
+        "model": "Claude Fable 5.2"
       }
     ],
     "project-word-misreadings.html": [
@@ -2482,6 +2489,13 @@
         "date": "2026-12-28",
         "commit": "dc1479d7b9a0c6e1b9b495aeae0d9c3a745b9f0b",
         "version": "1.005",
+        "model": "Claude Fable 5.2"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-28",
+        "commit": "39e9b2e55e9c9e7f56b4de29435485f2678e4cfe",
+        "version": "1.006",
         "model": "Claude Fable 5.2"
       }
     ],

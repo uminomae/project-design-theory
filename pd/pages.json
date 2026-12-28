@@ -2992,7 +2992,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.015",
+   "version": "1.016",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
@@ -7857,16 +7857,13 @@
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.008",
+   "version": "1.009",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/about.html",
-    "https://uminomae.github.io/project-design-theory/reader/decision-guide.html",
-    "https://uminomae.github.io/project-design-theory/reader/design.html",
-    "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html",
     "https://uminomae.github.io/project-design-theory/reader/test-driven-development.html"
    ],
    "adapts": {
@@ -10544,7 +10541,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.006",
+   "version": "1.007",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
