@@ -13,6 +13,7 @@
   図では、真ん中の箱を「名 : 型」に下線を引いた実例（モデルの層）にし、属性を「枠 = 値」で書く。
   下位の組（genset）は、実例の下位クラスにはできないので、網の層の「読みの並び」として、三角の無い点線でつなぐ。
 - <!--UML:attr 名 | 中身 | 種類-->：属性。種類（任意）は «» に入れて添える（たとえば、教科書の事実・模式図の約束・たとえ）。
+- <!--UML:op 名 | 中身-->：操作（メソッド・2026-12-28）。クラスのすること。名は「〜する」。図では、性質の下の段に「名()」と書く。中身は図に書かない。
 - <!--UML:assoc 相手 | 中身-->：Association。サイトの論の、ほかの Class とのつながり。
 - <!--UML:part 相手 | 読み-->：全体と部分（集約）。全体の側のページにだけ置く。部分の側の図には、道具がこの印を逆から引いて、
   全体の箱とひし形を描く（wholes()・2026-12-23）。部分の側に関連の印を重ねて置かない。
@@ -53,7 +54,7 @@ MARK = re.compile(r"<!--UML:([a-z]+) (.*?)-->")
 NEAR = re.compile(r"<!--\s*uml\s*[:：]\s*[^\s>]*", re.I)
 STRICT_HEAD = re.compile(r"<!--UML:[a-z]+ ")
 # 種類ごとの、| で区切る欄の数の最小と最大（設計書 §8.5 の印の一覧。scripts/check-uml-marks.py もここを引く）
-FIELDS = {"class": (1, 1), "define": (1, 1), "general": (1, 2), "individual": (1, 2), "attr": (2, 3), "assoc": (1, 3), "distinct": (1, 2),
+FIELDS = {"class": (1, 1), "define": (1, 1), "general": (1, 2), "individual": (1, 2), "attr": (2, 3), "op": (2, 2), "assoc": (1, 3), "distinct": (1, 2),
           "part": (1, 2),  # 全体と部分（試し 8・§8.5）
           "constraint": (1, 1), "genset": (2, 3), "instance": (2, 3), "sides": (2, 2),
           "operations": (1, 5), "on": (1, 2),  # やり方のページの印（§8.6。二つ目の欄と on は試し 6・三つ目の欄は試し 9・四つ目の欄は試し 10・五つ目の欄は試し 13）
@@ -95,7 +96,7 @@ def check_near(md):
 
 def parse(md):
     check_near(md)
-    m = {"class": None, "define": False, "general": [], "individual": [], "attr": [], "part": [], "assoc": [], "distinct": [], "constraint": [], "genset": [], "genset_none": None, "instance": [], "sides": []}
+    m = {"class": None, "define": False, "general": [], "individual": [], "attr": [], "op": [], "part": [], "assoc": [], "distinct": [], "constraint": [], "genset": [], "genset_none": None, "instance": [], "sides": []}
     refs = []  # 接続の印（関連の三つ目の欄・§8.5）：（相手, 参照している所の名）。確かめるのは uml_refs.py
     for kind, body in MARK.findall(md):
         if kind not in m or kind not in FIELDS:
@@ -404,7 +405,7 @@ def links(md, page):
 
     # 冒頭の性質の印で、題に名を含む章も無いものは、定義の章（部品の印 definition の章）へ
     defn = next((sec_at(i) for i, ln in enumerate(lines) if "<!--CP:definition-->" in ln), None)
-    out = {"page": {}, "attr": {}, "sub": {}, "iface": {}, "miss": []}
+    out = {"page": {}, "attr": {}, "op": {}, "sub": {}, "iface": {}, "miss": []}
     for i, ln in enumerate(lines):
         for kind, body in MARK.findall(ln):
             parts = [x.strip() for x in body.split("|")]
@@ -414,10 +415,10 @@ def links(md, page):
                     out["page"][parts[0]] = rel_url(here, u)
                 elif u != here or not here:
                     out["miss"].append(parts[0])
-            elif kind == "attr":
+            elif kind in ("attr", "op"):
                 t = sec_at(i) or sec_named(parts[0]) or defn
                 if t:
-                    out["attr"][parts[0]] = "#" + t
+                    out[kind][parts[0]] = "#" + t
                 else:
                     out["miss"].append(parts[0])
             elif kind == "genset" and parts[0] != NO_GENSET:
@@ -557,7 +558,7 @@ def line(pts, marker=None, dash=None, stroke=MID):
 
 def draw(m, L=None):
     """L は links() の行き先（無ければ、箱を包まない）"""
-    L = L or {"page": {}, "attr": {}, "sub": {}, "iface": {}}
+    L = L or {"page": {}, "attr": {}, "op": {}, "sub": {}, "iface": {}}
     # 左につながりの列がある図は、線のそばに読みを書く分だけ、真ん中と右を SH ずらす（読みは、箱の中でなく線のそばに置く・§8.11）
     SH = 240 if m["part"] or m["assoc"] or m["distinct"] or wholes(m["class"]) else 0
     W = 1200 + SH
@@ -581,7 +582,7 @@ def draw(m, L=None):
     ap = 56 if any(L["attr"].get(a) for a, _, _ in attrs) else 34
     # 性質は「名 = 中身」。「：」の後ろは型と読まれる（UML 2.5.1 §9.5.4）。記述の種類（ステレオタイプ）は名の前に置く（§12.3.4）
     row_of = lambda a, v, k: (f"«{k}» " if k else "") + (f"{a} = {v}" if v else a)
-    longest = max([len(m["class"]) * 26 + 36] + [em_width(row_of(*x), 19) + 40 for x in attrs])
+    longest = max([len(m["class"]) * 26 + 36] + [em_width(row_of(*x), 19) + 40 for x in attrs] + [em_width(n + "()", 19) + 40 for n, _ in m["op"]])
     cw = min(max(380, longest), 600)
     # 性質の行は、箱（幅 600 まで）に収まらなければ折り返す。行が増えた分（一行 24）だけ、その性質の段を高くする
     ind = m["individual"][0] if m["individual"] else None
@@ -591,6 +592,10 @@ def draw(m, L=None):
         rows_txt.append(wrap_text(row_of(a, v, k), 19, cw - 32))
     row_h = [ap + LH * (len(t) - 1) for t in rows_txt]
     ch = 78 + (sum(row_h) if attrs else ap)
+    ops = m["op"]  # 操作（メソッド）は、性質の下の段に「名()」と書く（§9.2.4・§9.6.4。2026-12-28）
+    op_top = ch
+    oh = 56 if any(L["op"].get(n) for n, _ in ops) else 34
+    ch += 13 + oh * len(ops) if ops else 0
     whole = wholes(m["class"])
     nleft = len(whole) + len(m["part"]) + len(m["assoc"]) + len(m["distinct"])
     if nleft > 5:  # 左の列が長いときは、クラスの箱を列の中ほどへ下げて、線を広げる
@@ -628,6 +633,14 @@ def draw(m, L=None):
             row.insert(0, f'<rect class="uml-link__hit" x="{cx - cw / 2 + 6}" y="{y0 - 6}" width="{cw - 12}" height="{row_h[i] - 2}" rx="4" fill="#ffffff" fill-opacity="0"/>')
         out += wrap(ah, f"性質「{a}」の章へ", row, name=1 if ah else 0)
         y0 += row_h[i]
+    if ops:
+        out.append(f'<line x1="{cx - cw / 2}" y1="{top + op_top}" x2="{cx + cw / 2}" y2="{top + op_top}" stroke="{NAVY}" stroke-width="2"/>')
+    for i, (n, _) in enumerate(ops):
+        oy, nh = top + op_top + 7 + oh * i, L["op"].get(n)
+        row = [text(cx - cw / 2 + 18, oy + oh // 2 + 6, n + "()", 19, anchor="start")]
+        if nh:
+            row.insert(0, f'<rect class="uml-link__hit" x="{cx - cw / 2 + 6}" y="{oy}" width="{cw - 12}" height="{oh - 2}" rx="4" fill="#ffffff" fill-opacity="0"/>')
+        out += wrap(nh, f"メソッド「{n}」の章へ", row, name=1 if nh else 0)
     if m["general"]:
         out.append(line([(cx, top), (cx, gy)], marker="tri", stroke=HUE["general"]))
         # 読みの文は矢印の右に置く。右の実現の線に届くなら、その手前で折り返す

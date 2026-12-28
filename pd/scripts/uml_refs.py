@@ -4,6 +4,7 @@
 - 形：<!--UML:assoc 相手 | 読み | クラス.プロパティ--> か <!--UML:assoc 相手 | 読み | クラス.手順()-->
 - クラスは、印を置いたページのクラスか、相手のクラスのどちらか。
 - プロパティ：性質・下位の組・実例の印の名。その名か中身に、もう一方のクラスの名がある。
+- メソッド：概念ページの操作の印（op）の名。その名か中身に、もう一方のクラスの名がある。
 - 手順：やり方のページの操作の名（番号は書かない）。その操作から、もう一方のクラスのページへリンクがある。
 印を足す・外すことはしない。引くのは scripts/check-uml-marks.py と uml_visible_marks.py。
 """
@@ -26,11 +27,13 @@ def split(ref):
 
 def collect(pages):
     """pages は（ページの名, 印を読む本文）の並び。クラスごとの、プロパティ・手順・ページの名"""
-    props, steps, slugs = {}, {}, {}
+    props, ops, steps, slugs = {}, {}, {}, {}
     for page, md in pages:
         if re.search(r"<!--UML:(?:class|define) ", md):
             c = uml_class_marks.parse(md)
             slugs.setdefault(c["class"], set()).add(page)
+            for name, body in c["op"]:
+                ops.setdefault(c["class"], {})[name] = body
             mine = props.setdefault(c["class"], {})
             for name, body in [(a, b) for a, b, _ in c["attr"]] + [(a, "・".join(b)) for a, b, _ in c["genset"]] + [(a, "・".join(b)) for a, b, _ in c["instance"]]:
                 mine[name] = f"{mine.get(name, '')}・{body}"
@@ -39,7 +42,7 @@ def collect(pages):
             slugs.setdefault(o["class"], set()).add(page)
             for name, _, links in o["ops"]:
                 steps.setdefault(o["class"], {}).setdefault(NUMBER.sub("", name), set()).update(links["use"] | links["assoc"])
-    return {"props": props, "steps": steps, "slugs": slugs}
+    return {"props": props, "ops": ops, "steps": steps, "slugs": slugs}
 
 
 def named(text, classes):
@@ -57,7 +60,12 @@ def fault(site, me, to, ref):
         return f"「{ref}」のクラスが、このページのクラス「{me}」でも相手「{to}」でもない"
     other = to if cls == me else me
     if step:
+        body = site["ops"].get(cls, {}).get(name)
+        if body is not None and other in named(f"{name}・{body}", site["slugs"]):
+            return None
         links = site["steps"].get(cls, {}).get(name)
+        if links is None and body is not None:
+            return f"メソッド「{cls}.{name}」の名と中身に、「{other}」が無い"
         if links is None:
             return f"「{cls}」に、手順「{name}」が無い"
         return None if links & site["slugs"].get(other, set()) else f"手順「{cls}.{name}」から、「{other}」のページへのリンクが無い"

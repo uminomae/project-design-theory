@@ -57,7 +57,7 @@ def graph(model):
 
     for n, c in classes.items():
         cl = (pages.get(c["slug"]) or {}).get("class") or {}
-        add(n, "concept", n, [f'{a["name"]} = {a["body"]}' if a.get("body") else a["name"] for a in cl.get("attr", []) if "工事中" not in (a.get("body") or "")])
+        add(n, "concept", n, [f'{a["name"]} = {a["body"]}' if a.get("body") else a["name"] for a in cl.get("attr", []) if "工事中" not in (a.get("body") or "")] + [o["name"] + "()" for o in cl.get("op", [])])
 
     def page(slug):
         if slug in by_slug:
