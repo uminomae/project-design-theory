@@ -1272,7 +1272,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.057",
+   "version": "1.058",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities.html",
@@ -1333,14 +1333,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/ability-as-output.html",
    "path": "pd/reader/ability-as-output.html",
-   "title": "個人の能力に見えるものに、周囲の環境の力は入っていないか？ | Project Design",
+   "title": "個人の能力を、周囲の環境の力につなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
-   "authorship": "pjdhiro-question",
+   "authorship": "pjdhiro-view",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.001",
+   "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html"
@@ -1352,6 +1352,9 @@
    "adapts": {
     "hub": "個人の能力に見えるものを、どう見るか",
     "members": [
+     "辞書・事典の「能力」",
+     "花形アナリストの研究",
+     "クイズの実験",
      "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html",
      "https://uminomae.github.io/project-design-theory/reader/decision-making.html"
     ],

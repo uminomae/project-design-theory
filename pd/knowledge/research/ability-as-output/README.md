@@ -1,6 +1,6 @@
-# 個人の能力に見えるものに、周囲の環境の力は入っていないか？（題は仮）
+# 個人の能力を、周囲の環境の力につなぐ
 
-正本は `READER-ability-as-output.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-ability-as-output-template.html`）→ `pd/reader/ability-as-output.html`。種類はアダプタ。工事中（noindex）。
+正本は `READER-ability-as-output.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-ability-as-output-template.html`）→ `pd/reader/ability-as-output.html`。種類はアダプタ。題はアダプタの決まりの形（つなぐ元＝個人の能力、つなぐ先＝周囲の環境の力）。工事中（noindex）。
 
 - 言うのは一点だけ：個人の能力に見えるもののうち、周囲の環境の力もあるかもしれない。能動性・大元の自分の側・五段階は扱わない。
 - 事典は、環境が能力を育て、能力が成果に表れる条件にもなると書く。常識の側を「周りを見ていない」と書かない。

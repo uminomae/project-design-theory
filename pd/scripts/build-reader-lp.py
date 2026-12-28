@@ -2214,7 +2214,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 個人の能力に見えるものに、周囲の環境の力は入っていないか？（アダプタ・工事中・題は仮）（2026-12-27）
+        # 個人の能力を、周囲の環境の力につなぐ（アダプタ・工事中）（2026-12-27）
         ROOT / "knowledge/research/ability-as-output/READER-ability-as-output.md",
         ROOT / "scripts/reader-ability-as-output-template.html",
         ROOT / "reader/ability-as-output.html",

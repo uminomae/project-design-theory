@@ -1059,9 +1059,9 @@
 <rect x="1010" y="3820.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#0f766e" stroke-width="1.1"/>
 <text class="uml-link__name" x="1017" y="3833.7" font-size="13" fill="#0f172a">AI 壁打ちを調査に使う</text>
 </a>
-<a class="uml-link" href="ability-as-output.html" aria-label="「個人の能力に見えるものに、周囲の環境の力は入っていないか？」のページへ"><title>「個人の能力に見えるものに、周囲の環境の力は入っていないか？」のページへ</title>
+<a class="uml-link" href="ability-as-output.html" aria-label="「個人の能力を、周囲の環境の力につなぐ」のページへ"><title>「個人の能力を、周囲の環境の力につなぐ」のページへ</title>
 <rect x="1340" y="3841.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1.1"/>
-<text class="uml-link__name" x="1347" y="3853.4" font-size="9.3" fill="#0f172a">個人の能力に見えるものに、周囲の環境の力は入っていな…</text>
+<text class="uml-link__name" x="1347" y="3854.7" font-size="13" fill="#0f172a">個人の能力を、周囲の環境の力につなぐ</text>
 </a>
 <path d="M1272,3850.0 C1306,3850.0 1306,3850.0 1340,3850.0" fill="none" stroke="#7c3aed" stroke-width="1.5"/>
 <a class="uml-link" href="decision-making.html" aria-label="「意思決定とは」のページへ"><title>「意思決定とは」のページへ</title>
