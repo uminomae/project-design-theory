@@ -114,7 +114,7 @@
 - 残る面：決まった日に決まった額を返す約束が残る。その負担は、進んだあとで見える
 
 参考：「[負債とは](debt.html)」の「[負債を、一旦どう定義するか](debt.html#db-definition)」「[会計の目と、金融の目の間](debt.html#db-two-eyes)」「[今と、先の間](debt.html#db-now-later)」
-<!--UML:assoc 負債 | 一旦の定義・会計の目と金融の目の間・今と先の間-->
+<!--UML:assoc 負債 | 一旦の定義・会計の目と金融の目の間・今と先の間 | 理解負債の清算.清算する()-->
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="debt.html">
