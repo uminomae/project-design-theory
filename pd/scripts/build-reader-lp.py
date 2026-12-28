@@ -2750,7 +2750,8 @@ def fold_sections(html: str) -> str:
                     f'<div class="reader-lens__guide">{m.group(2).strip()}</div></div>')
             body = body[:m.start()] + body[m.end():]
         close_part = "</details>" if part_folded and next_part else ""
-        sum_label = f'<h2 class="sec-h2">{label}</h2>'
+        import uml_visible_marks
+        sum_label = f'<h2 class="sec-h2">{label}</h2>{uml_visible_marks.heading_mark(body)}'
         out.append(
             f'<details class="sec" id="{hid}"{" open" if opened else ""}><summary>'
             f'{sum_label}</summary>'
@@ -2997,6 +2998,9 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     import summary_markup
     body_md, sm_files = summary_markup.expand(body_md)
     date_paths += [str(p) for p in sm_files]
+    # 性質とつながりの印を、段落の下と章題の隣に見せる（試し・2026-12-28。印は消さないので、図を描く前に呼ぶ）
+    import uml_visible_marks
+    body_md = uml_visible_marks.expand(body_md, OUT.stem)
     # 概念ページ（#248）：部品の印 <!--CP:…--> は消し、図の印 <!--FIGURE:id--> は concept-figures.json の live の図だけを差し込む
     import concept_pages_markup
     # 図のプロパティのページの種類の欄は、雛形の head のナレッジタイプの印から出す（2026-12-18）

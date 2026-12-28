@@ -979,5 +979,13 @@ body.reader-flow .ah-ref__kind {
     font-weight: 600;
 }
 body.reader-flow .reader-article a.info-i[href]:not(.reader-linkcard):not(.ac-card)::after { content: none; }  /* 読み方をほかのページから呼ぶ i にも、行き先の紙の印を重ねない（2026-12-25） */
+/* プロパティの印（試し・2026-12-28）：段落の下に、名とつながる相手を小さく出す。文の中には入れず、目立たせない */
+.reader-article p.uml-props {
+    margin: -0.6rem 0 1.2rem;
+    color: var(--mid);
+    font-family: var(--sans);
+    font-size: 0.75rem;
+    line-height: 1.6;
+}
 .reader-article a.info-i:hover,
 .reader-article a.info-i:focus-visible { color: var(--text, inherit); border-color: currentColor; }
