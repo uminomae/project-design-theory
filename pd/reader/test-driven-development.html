@@ -57,7 +57,7 @@
     <meta name="twitter:title" content="テスト駆動開発とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-28">
-    <meta property="article:modified_time" content="2026-12-28">
+    <meta property="article:modified_time" content="2026-12-29">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -78,7 +78,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "テスト駆動開発", "url": "https://uminomae.github.io/project-design-theory/reader/test-driven-development.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-28",
-          "dateModified": "2026-12-28",
+          "dateModified": "2026-12-29",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "テスト駆動開発"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -102,14 +102,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-28<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
                 最終レビュー：Claude Fable 5.2・2026-12-28・<a href="https://github.com/uminomae/project-design-theory/blob/4aca50d68fac61d7bb78a6efd05bcf6a3e80cf74/pd/knowledge/research/test-driven-development/READER-test-driven-development.md">ver. 1.009</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/test-driven-development/READER-test-driven-development.md">GitHub の原稿</a><br>
                 注記：「創造の5段階にあてはめると」「段階によって、どう受け取られるか」の二章と、名前をだれが初めに使ったかは、まだ工事中です。
             </div>
             <header class="reader-hero">
-                <h1>テスト駆動開発とは <span class="reader-version" data-reader-version="1.010" title="版。直すたびに 0.001 上がります">ver. 1.010</span></h1>
+                <h1>テスト駆動開発とは <span class="reader-version" data-reader-version="1.011" title="版。直すたびに 0.001 上がります">ver. 1.011</span></h1>
                 <p class="reader-subtitle">作る前に置いたテストが、次の一歩を決める</p>
             </header>
             <article class="reader-article prose-block">
@@ -139,6 +139,7 @@
 <li>クラス：「テスト駆動開発」</li>
 <li>何の一種か（汎化）：「開発」</li>
 <li>性質（属性）：「先に置くもの」「進み方」</li>
+<li>操作（やり方）：「LLM と、見て確かめながら作る」</li>
 <li>区別するもの：「テストファースト」「ソフトウェアテスト」</li>
 <li>制約：「全部のテストが通れば誤りが無い、と読まない」</li>
 <li>下位の組（言い方）：「隔たりを操る技法（ベック 2002）」「二つのルール（ベック 2002）」「五つの手順（ベック 2023）」「コーディングを導く（ISTQB）」「このサイトの一旦の定義」</li>
@@ -151,15 +152,15 @@
 <p class="fig-title"><b>テスト駆動開発のクラス図</b> <a class="info-i" href="#fig-test-driven-development-definition-props" aria-label="テスト駆動開発のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-test-driven-development-definition" data-zoom data-zoom-title="テスト駆動開発のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 716" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「テスト駆動開発」のクラスがあります。上に、開発が一般の語として置かれます。性質は、先に置くもの（どうなれば合っているかを書いたテスト）と、進み方（一つずつ。結果が返ってから、次を決める）です。下位の組「言い方」に、ベックの二つの言い方・五つの手順・ISTQB の説明・このサイトの一旦の定義が並びます。区別に、テストファーストとソフトウェアテストがあります。">
-<rect width="1440" height="716" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 785" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「テスト駆動開発」のクラスがあります。上に、開発が一般の語として置かれます。性質は、先に置くもの（どうなれば合っているかを書いたテスト）と、進み方（一つずつ。結果が返ってから、次を決める）です。下位の組「言い方」に、ベックの二つの言い方・五つの手順・ISTQB の説明・このサイトの一旦の定義が並びます。区別に、テストファーストとソフトウェアテストがあります。">
+<rect width="1440" height="785" fill="#ffffff"/>
 <a class="uml-link" href="development.html" aria-label="開発のページへ"><title>開発のページへ</title>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="840" y="68" font-size="22" text-anchor="middle" fill="#0f172a">開発</text>
 <path transform="translate(952 34) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="982" y="52" font-size="15" text-anchor="start" fill="#334155">一般の語</text>
-<rect x="574.9" y="190" width="530.2" height="190" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect x="574.9" y="190" width="530.2" height="259" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="234" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">テスト駆動開発</text>
 <rect x="574.9" y="104" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="649.9" y="121" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -174,6 +175,11 @@
 <a class="uml-link" href="#テスト駆動開発を一旦どう定義するか" aria-label="性質「進み方」の章へ"><title>性質「進み方」の章へ</title>
 <rect class="uml-link__hit" x="580.9" y="321" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="592.9" y="355" font-size="19" text-anchor="start" fill="#0f172a">進み方 = 一つずつ。結果が返ってから、次を決める</text>
+</a>
+<line x1="574.9" y1="380" x2="1105.1" y2="380" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#やり方" aria-label="やり方「LLM と、見て確かめながら作る」の章へ"><title>やり方「LLM と、見て確かめながら作る」の章へ</title>
+<rect class="uml-link__hit" x="580.9" y="387" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="592.9" y="421" font-size="19" text-anchor="start" fill="#0f172a">LLM と、見て確かめながら作る()</text>
 </a>
 <polyline points="840,190 840.0,106.0" fill="none" stroke="#1d4ed8" stroke-width="2"/><path d="M840,90 L848.0,106.0 L832.0,106.0 Z" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
 <text x="856" y="138" font-size="16" text-anchor="start" fill="#1d4ed8">テストの結果に導かれて進む、開発</text>
@@ -199,39 +205,39 @@
 <text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
 </a>
 <polyline points="1105.1,234 1144,234 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<polyline points="840,416 840.0,396.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,380 L848.0,396.0 L832.0,396.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="408" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="12" y1="416" x2="1275.0" y2="416" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="416" x2="405.0" y2="450" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,485 840.0,465.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,449 L848.0,465.0 L832.0,465.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="477" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="485" x2="1275.0" y2="485" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="485" x2="405.0" y2="519" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#テスト駆動開発はどう言われてきたか" aria-label="「隔たりを操る技法（ベック 2002）」の章へ"><title>「隔たりを操る技法（ベック 2002）」の章へ</title>
-<rect x="275.0" y="450" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="405.0" y="485" font-size="15" text-anchor="middle" fill="#0f172a">隔たりを操る技法（ベック 2002）</text>
+<rect x="275.0" y="519" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="554" font-size="15" text-anchor="middle" fill="#0f172a">隔たりを操る技法（ベック 2002）</text>
 </a>
-<line x1="695.0" y1="416" x2="695.0" y2="450" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="485" x2="695.0" y2="519" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#テスト駆動開発はどう言われてきたか" aria-label="「二つのルール（ベック 2002）」の章へ"><title>「二つのルール（ベック 2002）」の章へ</title>
-<rect x="565.0" y="450" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="485" font-size="17" text-anchor="middle" fill="#0f172a">二つのルール（ベック 2002）</text>
+<rect x="565.0" y="519" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="554" font-size="17" text-anchor="middle" fill="#0f172a">二つのルール（ベック 2002）</text>
 </a>
-<line x1="985.0" y1="416" x2="985.0" y2="450" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="485" x2="985.0" y2="519" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#テスト駆動開発はどう言われてきたか" aria-label="「五つの手順（ベック 2023）」の章へ"><title>「五つの手順（ベック 2023）」の章へ</title>
-<rect x="855.0" y="450" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="485" font-size="17" text-anchor="middle" fill="#0f172a">五つの手順（ベック 2023）</text>
+<rect x="855.0" y="519" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="554" font-size="17" text-anchor="middle" fill="#0f172a">五つの手順（ベック 2023）</text>
 </a>
-<line x1="1275.0" y1="416" x2="1275.0" y2="450" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="485" x2="1275.0" y2="519" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#テスト駆動開発はどう言われてきたか" aria-label="「コーディングを導く（ISTQB）」の章へ"><title>「コーディングを導く（ISTQB）」の章へ</title>
-<rect x="1145.0" y="450" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1275.0" y="485" font-size="17" text-anchor="middle" fill="#0f172a">コーディングを導く（ISTQB）</text>
+<rect x="1145.0" y="519" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="554" font-size="17" text-anchor="middle" fill="#0f172a">コーディングを導く（ISTQB）</text>
 </a>
-<line x1="12" y1="516" x2="840.0" y2="516" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="416" x2="12" y2="516" stroke="#6d28d9" stroke-width="2"/>
-<line x1="840.0" y1="516" x2="840.0" y2="550" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="585" x2="840.0" y2="585" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="485" x2="12" y2="585" stroke="#6d28d9" stroke-width="2"/>
+<line x1="840.0" y1="585" x2="840.0" y2="619" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#テスト駆動開発はどう言われてきたか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="710.0" y="550" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="840.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="710.0" y="619" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="840.0" y="654" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<path class="uml-link__edge" d="M20 640H1408L1420 652V696H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 640V652H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="674" font-size="17" text-anchor="start" fill="#0f172a">{全部のテストが通れば誤りが無い、と読まない}</text>
-<polyline points="1105.1,360 1432,360 1432,668.0 1420,668.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 709H1408L1420 721V765H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 709V721H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="743" font-size="17" text-anchor="start" fill="#0f172a">{全部のテストが通れば誤りが無い、と読まない}</text>
+<polyline points="1105.1,429 1432,429 1432,737.0 1420,737.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>テスト駆動開発を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -938,6 +944,21 @@
 
 <p>🚧 工事中です。</p>
 <p>他の単語は、<a href="mind-state-words.html">心の状態で誤解される言葉の案内</a>で見られます。</p>
+</div></details><details class="sec" id="やり方" open><summary><h2 class="sec-h2">やり方</h2></summary><div class="secbody">
+
+
+<p><a id="tdd-howto"></a>テスト駆動開発のやり方は、いくつもあります。ここには、その一つとして、LLM と対話しながら作る場合のやり方を短く置きます。どうなれば合っているかを先に書けないときに、人の判断をテストにして進めます。この進め方を、このサイトで何と呼ぶかは「<a href="project-tdd.html#ptd-scope">どれが当たるか</a>」で見ます。文は Claude の案です。</p>
+<details class="ps-sub" id="howto-llm" data-peek><summary>LLM と、見て確かめながら作る</summary><ol><li>頼む前に、だれが、何を見て判断するかを決めます。「初めて読む人が、用のある所を選べるか」のように、一文で書きます。</li><li>LLM に、小さく一つだけ作ってもらいます。</li><li>見て、「しっくりくる・しっくりこない・まだ分からない」のどれかを返します。わけが言えれば、一言添えます。</li><li>問いと返した答えを、LLM が次に読める所に書き残します。それを手がかりに、次の一つを頼みます。しっくりきたら、そこで止まります。</li></ol><p><strong>手に残るもの</strong><br>問いと答えの記録と、次に頼むこと。</p></details>
+
+<p>ほかのやり方は、外部のページに詳しく書かれています。知りたいことに合わせて選べます。</p>
+<ul>
+<li><strong>基本の手順を、日本語で読みたい：</strong>和田卓人「<a href="https://t-wada.hatenablog.jp/entry/canon-tdd-by-kent-beck">【翻訳】テスト駆動開発の定義</a>」。ケント・ベックの五つの手順の訳と、訳者の解説です。</li>
+<li><strong>進め方を、教科書で読みたい：</strong>ショアとウォーデン「<a href="https://www.jamesshore.com/v2/books/aoad2/test-driven_development">Test-Driven Development</a>」（英語）。著者が公開している、本の一章です。</li>
+<li><strong>もう動いているプログラムに、テストを足したい：</strong>フェザーズ「<a href="https://michaelfeathers.silvrback.com/characterization-testing">Characterization Testing</a>」（英語）。今の動きを写し取るテストの書き方です。</li>
+<li><strong>場面の言葉で、テストを書きたい：</strong>ノース「<a href="https://dannorth.net/blog/introducing-bdd/">Introducing BDD</a>」（英語）。「テスト」を「振る舞い」と言いかえたわけと、場面の書き方です。</li>
+<li><strong>画面の見た目を確かめたい：</strong>コールマン「<a href="https://www.chromatic.com/blog/visual-test-driven-development/">Visual Test Driven Development</a>」（英語）。場面を先に書き出し、画面が見本に合うかを目で見る進め方です。</li>
+<li><strong>AI エージェントの出来を確かめたい：</strong>Anthropic「<a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">Demystifying evals for AI agents</a>」（英語）。評価を先に作る開発の勧めと、三種の採点です。</li>
+</ul>
 </div></details><details class="sec" id="保持論点"><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
 <ul>
 <li>期待する結果を作る前に言葉にできないとき、人の判断をテストと呼ぶ論は、あるのか。</li>

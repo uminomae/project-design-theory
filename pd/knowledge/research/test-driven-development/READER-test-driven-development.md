@@ -450,6 +450,26 @@
 
 🚧 工事中です。
 
+## やり方
+
+<!--CP:howto-->
+<!--OPEN-->
+
+<a id="tdd-howto"></a>テスト駆動開発のやり方は、いくつもあります。ここには、その一つとして、LLM と対話しながら作る場合のやり方を短く置きます。どうなれば合っているかを先に書けないときに、人の判断をテストにして進めます。この進め方を、このサイトで何と呼ぶかは「[どれが当たるか](project-tdd.html#ptd-scope)」で見ます。文は Claude の案です。
+
+<!--UML:op LLM と、見て確かめながら作る-->
+
+<!--HOWTO-ITEM:test-driven-development.llm-->
+
+ほかのやり方は、外部のページに詳しく書かれています。知りたいことに合わせて選べます。
+
+- <strong>基本の手順を、日本語で読みたい：</strong>和田卓人「[【翻訳】テスト駆動開発の定義](https://t-wada.hatenablog.jp/entry/canon-tdd-by-kent-beck)」。ケント・ベックの五つの手順の訳と、訳者の解説です。
+- <strong>進め方を、教科書で読みたい：</strong>ショアとウォーデン「[Test-Driven Development](https://www.jamesshore.com/v2/books/aoad2/test-driven_development)」（英語）。著者が公開している、本の一章です。
+- <strong>もう動いているプログラムに、テストを足したい：</strong>フェザーズ「[Characterization Testing](https://michaelfeathers.silvrback.com/characterization-testing)」（英語）。今の動きを写し取るテストの書き方です。
+- <strong>場面の言葉で、テストを書きたい：</strong>ノース「[Introducing BDD](https://dannorth.net/blog/introducing-bdd/)」（英語）。「テスト」を「振る舞い」と言いかえたわけと、場面の書き方です。
+- <strong>画面の見た目を確かめたい：</strong>コールマン「[Visual Test Driven Development](https://www.chromatic.com/blog/visual-test-driven-development/)」（英語）。場面を先に書き出し、画面が見本に合うかを目で見る進め方です。
+- <strong>AI エージェントの出来を確かめたい：</strong>Anthropic「[Demystifying evals for AI agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)」（英語）。評価を先に作る開発の勧めと、三種の採点です。
+
 ## 保持論点
 
 <!--CP:open-questions-->
