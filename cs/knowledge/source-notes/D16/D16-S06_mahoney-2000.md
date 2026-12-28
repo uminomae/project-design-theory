@@ -13,7 +13,7 @@
 - **著者**: James Mahoney
 - **タイトル**: Path Dependence in Historical Sociology
 - **出典**: *Theory and Society* 2000, Vol. 29, No. 4, pp. 507-548
-- **DOI / URL**: 10.1023/A:1007113830879 / OA: http://archiv.soms.ethz.ch/teaching/OppFall09/MahoneyPathDependence.pdf (ETH mirror; JSTOR Stable URL: http://www.jstor.org/stable/3108585)
+- **DOI / URL**: 10.1023/A:1007113830879 / ETH の授業の頁の写し（権利は未確認）の Wayback の記録: https://web.archive.org/web/20261001081659/https://archiv.soms.ethz.ch/teaching/OppFall09/MahoneyPathDependence.pdf (元の URL http://archiv.soms.ethz.ch/teaching/OppFall09/MahoneyPathDependence.pdf は 2026-12-25 に応答なし; JSTOR Stable URL: http://www.jstor.org/stable/3108585)
 
 **書誌クロスチェック (cs#250 規律2)**: PDF 冒頭 "Path Dependence in Historical Sociology / Author(s): James Mahoney / Source: Theory and Society, Vol. 29, No. 4, (Aug., 2000), pp. 507-548 / Published by: Springer" および本文ヘッダ "Theory and Society 29: 507-548, 2000" が manifest 行（著者・年・誌名・巻号・頁）と完全一致。同定 OK。
 
