@@ -7952,7 +7952,7 @@
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.014",
+   "version": "1.015",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html"
@@ -10768,7 +10768,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.012",
+   "version": "1.013",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
