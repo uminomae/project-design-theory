@@ -598,22 +598,22 @@
       "id": "psyche-asis-loop-uml",
       "page": "psyche-asis-loop",
       "anchor": "READER-psyche-asis-loop.md の UML の印の近く（段 6・ページに開いて置く）",
-      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "purpose": "ページの印と章から、ページの中身を UML の図で一枚に見せる",
       "prompt": null,
       "inputs": [
-        "READER-psyche-asis-loop.md の UML の印と表・章"
+        "READER-psyche-asis-loop.md の UML の印と、章「手順」の番号の節"
       ],
       "status": "live",
       "image": "../assets/img/uml-psyche-asis-loop.svg",
-      "alt": "«interface» 手法で見たものを、五つの値で受け取る、の図。見る所は二つ：何を見るか、手法の、どこで見るか。恐れ・囚われ・耐性・圧・支えの五つが、点線と白い三角で、この約束を満たす。",
-      "caption": "一つの約束と、それを満たす五つの値（表から描いた図）",
+      "alt": "行う人は、心の動きを見る人。箱の中に、四つの操作を順に行う流れを描いた図。受け取ると、五つの値が次へ渡る。釣り合いを見ると、いまの状態が渡る。値を選ぶと、変わりうる値が渡る。先を考えると、移りうる先が出る。時がたち、値が変わったら、一巡する。",
+      "caption": "四つの手順で、何が次へ渡るか（印と章から描いた図）",
       "reading": null,
-      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
-      "updated": "2026-12-27",
+      "made_with": "pd/scripts/uml_practice_marks.py（正本 md の印と章から作る）",
+      "updated": "2026-12-28",
       "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
       "inline": true,
       "from_uml": true,
-      "zoom_title": "五つの値の図"
+      "zoom_title": "四つの手順の図"
     },
     {
       "id": "shape-of-debt-definition",

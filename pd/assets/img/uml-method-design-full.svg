@@ -553,11 +553,11 @@
 <rect x="680" y="2103.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
 <text class="uml-link__name" x="687" y="2116.7" font-size="13" fill="#0f172a">プロジェクトを設計する人のためのガイド</text>
 </a>
-<a class="uml-link" href="psyche-asis-loop.html" aria-label="「現状分析を、心の状態遷移につなぐ」のページへ"><title>「現状分析を、心の状態遷移につなぐ」のページへ</title>
-<rect x="1010" y="2124.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1.1"/>
-<text class="uml-link__name" x="1017" y="2137.7" font-size="13" fill="#0f172a">現状分析を、心の状態遷移につなぐ</text>
+<a class="uml-link" href="psyche-asis-loop.html" aria-label="「心の動きを、状態の移り変わりで見る（私の場合）」のページへ"><title>「心の動きを、状態の移り変わりで見る（私の場合）」のページへ</title>
+<rect x="1010" y="2124.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#0f766e" stroke-width="1.1"/>
+<text class="uml-link__name" x="1017" y="2136.9" font-size="10.8" fill="#0f172a">心の動きを、状態の移り変わりで見る（私の場合）</text>
 </a>
-<path d="M942,2133.0 C976,2133.0 976,2133.0 1010,2133.0" fill="none" stroke="#7c3aed" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,2133.0 C976,2133.0 976,2133.0 1010,2133.0" fill="none" stroke="#0f766e" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
 <a class="uml-link" href="situation-analysis.html" aria-label="「プロジェクトの現状を、どう分析するか」のページへ"><title>「プロジェクトの現状を、どう分析するか」のページへ</title>
 <rect x="680" y="2124.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
 <text class="uml-link__name" x="687" y="2137.7" font-size="13" fill="#0f172a">プロジェクトの現状を、どう分析するか</text>

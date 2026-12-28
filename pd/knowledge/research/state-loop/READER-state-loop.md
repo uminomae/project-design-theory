@@ -1,6 +1,6 @@
 # 心の状態遷移とは
 
-<!-- 下書き（2026-12-27）。reader/state-loop.html に組み立てる（noindex）。種類は自作ライブラリ（クラス）。言葉の意味だけを持つ。手順と物語の事例は project-pattern-state、手法からの渡し口は psyche-asis-loop、行き先の案内は state-loop-guide が持つ。当てはめの出どころは class-model/state_whole.json -->
+<!-- 下書き（2026-12-27）。reader/state-loop.html に組み立てる（noindex）。種類は自作ライブラリ（クラス）。言葉の意味だけを持つ。手順と物語の事例は project-pattern-state、手法の続きとして動きを見る手順は psyche-asis-loop、行き先の案内は state-loop-guide が持つ。当てはめの出どころは class-model/state_whole.json -->
 
 <div class="reader-lead glow-card" id="sl-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude がサイトの中の説明をつなぎ、心の状態遷移を解説しています。</p>
@@ -351,7 +351,7 @@ pjdhiro は、型とレベルの組み合わせを、人の種類でなく、い
 2. そばにいる人は、揺れを抱えていられそうか。時間や休みは足りているか。
 3. 次に起きうることのうち、確かめられるのは何か。
 
-一つの事例を自分で書き表すときと、書き表した例を見るときは「[プロジェクトのデザインパターン：ステート](project-pattern-state.html)」（工事中）が、心の現状分析の続きとして見るときは「[現状分析を、心の状態遷移につなぐ](psyche-asis-loop.html)」（工事中）が使えます。困りごとから選ぶときは「[心の状態遷移の案内](state-loop-guide.html)」（工事中）があります。
+一つの事例を自分で書き表すときと、書き表した例を見るときは「[プロジェクトのデザインパターン：ステート](project-pattern-state.html)」（工事中）が、心の現状分析の続きとして見るときは「[心の動きを、状態の移り変わりで見る（私の場合）](psyche-asis-loop.html)」（工事中）が使えます。困りごとから選ぶときは「[心の状態遷移の案内](state-loop-guide.html)」（工事中）があります。
 
 AI に相談するときも、同じ問いを渡せます。そのときは、「状態を一つに決めつけない」「書かれていない道を作らない」と添えます。
 

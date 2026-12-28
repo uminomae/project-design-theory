@@ -2193,7 +2193,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 現状分析を、心の状態遷移につなぐ（アダプタ・下書き。2026-12-27）
+        # 心の動きを、状態の移り変わりで見る（私の場合）（やり方・下書き。2026-12-27。2026-12-28 にアダプタから変えた）
         ROOT / "knowledge/research/psyche-asis-loop/READER-psyche-asis-loop.md",
         ROOT / "scripts/reader-psyche-asis-loop-template.html",
         ROOT / "reader/psyche-asis-loop.html",

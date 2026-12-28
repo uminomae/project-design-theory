@@ -8021,35 +8021,25 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html",
    "path": "pd/reader/psyche-asis-loop.html",
-   "title": "現状分析を、心の状態遷移につなぐ | Project Design",
+   "title": "心の動きを、状態の移り変わりで見る（私の場合） | Project Design",
    "lang": "ja",
-   "knowledgeType": "adapter",
+   "knowledgeType": "proc",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
-   "ditaType": "concept",
+   "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.025",
+   "version": "1.026",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/state-loop-guide.html"
+    "https://uminomae.github.io/project-design-theory/reader/state-loop-guide.html",
+    "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-state.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop.html"
-   ],
-   "adapts": {
-    "hub": "手法で見たものを、五つの値で受け取る",
-    "members": [
-     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
-     "https://uminomae.github.io/project-design-theory/reader/state-loop.html"
-    ],
-    "ground": {
-     "kind": "same-object",
-     "note": "一人の心を、心の現状分析手法はある時の現状として、心の状態遷移は状態の移り変わりとして見ている"
-    }
-   }
+   ]
   },
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary.html",
@@ -10302,7 +10292,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.004",
+   "version": "1.005",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html"
@@ -10335,7 +10325,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.017",
+   "version": "1.018",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -11021,6 +11011,7 @@
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-state.html",
     "https://uminomae.github.io/project-design-theory/reader/project.html",
     "https://uminomae.github.io/project-design-theory/reader/protected-holes.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-well-being.html",

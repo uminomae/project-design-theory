@@ -11,7 +11,7 @@
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「現状分析を、心の状態遷移につなぐ」のページです。心の現状は、何が変わるとどう動くのか。心の現状分析手法で見たものを、五つのプロパティ（恐れ・囚われ・耐性・圧・支え）の値で受け取り、心の状態遷移につなぐページ（工事中）。一つの場面での通し方と、意味・手順・物語の例への行き先を書いています。対応づけは Claude の案です。
+この文書は「心の動きを、状態の移り変わりで見る（私の場合）」のページです。いまの心の状態は、何が変わるとどう動くのか。pjdhiro の心の現状分析手法で見たものを、五つの値（恐れ・囚われ・耐性・圧・支え）で受け取り、次に移りうる先を考える四つの手順（工事中）。『走れメロス』の一つの場面で進めます。対応づけと手順は Claude の案です。
   文責は Claude。
   ============================================================================
 -->
@@ -34,24 +34,22 @@
     <meta name="pd-knowledge-place" content="src">
     <meta name="pd-knowledge-authorship" content="pjdhiro-question">
     <meta name="pd-page-status" content="draft">
-    <meta name="pd-knowledge-type" content="adapter">
-    <meta name="pd-dita-type" content="concept">
-    <meta name="pd-dita-note" content="読む：手法の見方を、五つの値で受け取る対応の説明。手順と物語の事例は持たない">
-    <meta name="pd-adapts-hub" content="手法で見たものを、五つの値で受け取る">
-    <meta name="pd-adapts-members" content="reader/psyche-asis.html | reader/state-loop.html">
-    <meta name="pd-adapts-ground" content="same-object | 一人の心を、心の現状分析手法はある時の現状として、心の状態遷移は状態の移り変わりとして見ている">
-    <title>現状分析を、心の状態遷移につなぐ | Project Design</title>
+    <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-dita-type" content="pdPractice">
+    <meta name="pd-dita-note" content="読む：pdPractice：手法で見た心のいまから、五つの値を受け取り、釣り合いを見て、変わりうる値を選び、移りうる先を考える四つの手順を順に進む">
+    <title>心の動きを、状態の移り変わりで見る（私の場合） | Project Design</title>
+    <meta name="pd-page-subject" content="pjdhiro-method">
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
-    <meta name="description" content="心の現状は、何が変わるとどう動くのか。心の現状分析手法で見たものを、五つのプロパティ（恐れ・囚われ・耐性・圧・支え）の値で受け取り、心の状態遷移につなぐページ（工事中）。一つの場面での通し方と、意味・手順・物語の例への行き先を書いています。対応づけは Claude の案です。">
-    <meta property="og:title" content="現状分析を、心の状態遷移につなぐ">
-    <meta property="og:description" content="心の現状は、何が変わるとどう動くのか。心の現状分析手法で見たものを、五つのプロパティ（恐れ・囚われ・耐性・圧・支え）の値で受け取り、心の状態遷移につなぐページ（工事中）。一つの場面での通し方と、意味・手順・物語の例への行き先を書いています。対応づけは Claude の案です。">
+    <meta name="description" content="いまの心の状態は、何が変わるとどう動くのか。pjdhiro の心の現状分析手法で見たものを、五つの値（恐れ・囚われ・耐性・圧・支え）で受け取り、次に移りうる先を考える四つの手順（工事中）。『走れメロス』の一つの場面で進めます。対応づけと手順は Claude の案です。">
+    <meta property="og:title" content="心の動きを、状態の移り変わりで見る（私の場合）">
+    <meta property="og:description" content="いまの心の状態は、何が変わるとどう動くのか。pjdhiro の心の現状分析手法で見たものを、五つの値（恐れ・囚われ・耐性・圧・支え）で受け取り、次に移りうる先を考える四つの手順（工事中）。『走れメロス』の一つの場面で進めます。対応づけと手順は Claude の案です。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="現状分析を、心の状態遷移につなぐ">
+    <meta name="twitter:title" content="心の動きを、状態の移り変わりで見る（私の場合）">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-27">
     <meta property="article:modified_time" content="2026-12-28">
@@ -67,9 +65,9 @@
       "@graph": [
         {
           "@type": "Article",
-          "headline": "現状分析を、心の状態遷移につなぐ",
-          "description": "心の現状は、何が変わるとどう動くのか。心の現状分析手法で見たものを、五つのプロパティ（恐れ・囚われ・耐性・圧・支え）の値で受け取り、心の状態遷移につなぐページ（工事中）。一つの場面での通し方と、意味・手順・物語の例への行き先を書いています。対応づけは Claude の案です。",
-          "keywords": "心の現状分析手法, 心の状態遷移, 状態遷移, 圧, 耐性, 心理的防衛, アダプタ, プロジェクトデザイン論",
+          "headline": "心の動きを、状態の移り変わりで見る（私の場合）",
+          "description": "いまの心の状態は、何が変わるとどう動くのか。pjdhiro の心の現状分析手法で見たものを、五つの値（恐れ・囚われ・耐性・圧・支え）で受け取り、次に移りうる先を考える四つの手順（工事中）。『走れメロス』の一つの場面で進めます。対応づけと手順は Claude の案です。",
+          "keywords": "心の現状分析手法, 心の状態遷移, 状態遷移, 圧, 耐性, 心理的防衛, やり方, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html",
           "inLanguage": "ja",
@@ -84,7 +82,7 @@
     }
     </script>
 </head>
-<body class="reader-flow">
+<body class="reader-flow" data-page-subject="pjdhiro-method">
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
@@ -92,7 +90,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「現状分析を、心の状態遷移につなぐ」のページです。心の現状は、何が変わるとどう動くのか。心の現状分析手法で見たものを、五つのプロパティ（恐れ・囚われ・耐性・圧・支え）の値で受け取り、心の状態遷移につなぐページ（工事中）。一つの場面での通し方と、意味・手順・物語の例への行き先を書いています。対応づけは Claude の案です。</p>
+        <p>これは「心の動きを、状態の移り変わりで見る（私の場合）」のページです。いまの心の状態は、何が変わるとどう動くのか。pjdhiro の心の現状分析手法で見たものを、五つの値（恐れ・囚われ・耐性・圧・支え）で受け取り、次に移りうる先を考える四つの手順（工事中）。『走れメロス』の一つの場面で進めます。対応づけと手順は Claude の案です。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -105,18 +103,18 @@
                 注記：スピード重視版です。完璧ではなく、随時更新中です。
             </div>
             <header class="reader-hero">
-                <h1>現状分析を、心の状態遷移につなぐ <span class="reader-version" data-reader-version="1.025" title="版。直すたびに 0.001 上がります">ver. 1.025</span></h1>
-                <p class="reader-subtitle">手法で見た心のいまを、五つの値で受け取る</p>
+                <h1>心の動きを、状態の移り変わりで見る（私の場合） <span class="reader-version" data-reader-version="1.026" title="版。直すたびに 0.001 上がります">ver. 1.026</span></h1>
+                <p class="reader-subtitle">手法で見た心のいまから、次に移りうる先を考える</p>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="pal-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>このページは、pjdhiro の依頼で Claude が、心の現状分析手法と心の状態遷移をつなぎ、手法で見たものを、五つの値に受け取る対応を書いています。</p>
-<p>問い：心の現状は、何が変わると、どう動くのでしょうか。</p>
-<p>今のところの答え：手法で見たものを、恐れ・囚われ・耐性・圧・支えの五つの値で受け取ると、いまの状態になります。圧と、耐性や支えとの釣り合いが動くと、囚われが強まったり、ゆるんだりして、状態が移ります。</p>
-<p>骨格：手法の見方から五つの値を受け取り、一つの場面で通してみます。それから、意味・手順・物語の例を持つページへ進みます。</p>
+<p>このページは、pjdhiro の心の現状分析手法で見た心のいまが、次にどこへ動きうるかを考える手順です。「私の場合」は、pjdhiro の場合のことで、手順は Claude が案として組みました。</p>
+<p>問い：いまの心の状態は、何が変わると、どう動くのでしょうか。</p>
+<p>今のところの答え：手法で見たものを、恐れ・囚われ・耐性・圧・支えの五つの値で書き、圧と、耐性や支えとの釣り合いを見ます。どの値が変わりうるかを一つ選ぶと、次に移りうる先を考えられます。</p>
+<p>骨格：五つの値を受け取る表を見てから、四つの手順を、『走れメロス』の一つの場面で進めます。</p>
 </div>
 
-<p>つないでいるのは、次の二つのページです。</p>
+<p>もとになるのは、次の二つのページです。手法の五つめの見方「力動で見る」の続きとして使います。力動は、心の中で、いくつもの力がせめぎ合って動くことです。</p>
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="psyche-asis.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
@@ -138,6 +136,7 @@
 <p>これは、『走れメロス』と『葬送のフリーレン』から読み取った見方で、いつ動くかまでは言えません。</p>
 </div>
 
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>本人の手法と Claude の案を分ける：五つの見方は pjdhiro の手法です。五つの値への対応づけと、四つの手順は Claude の案で、pjdhiro の手順として引かないでください。</li><li>診断に使わない：出てくる状態の名前と、移りうる先は、仮の見立てです。実在の人の心を、このページだけで決めないでください。</li><li>五つの値を言葉の印象で決めない：恐れ・囚われは、表のリンク先の説明を読んでから当ててください。分からない値は「読めない」と書いてください。</li><li>段階ごとの読みを一つに丸めない：「<a href="#pal-stages">発達の段階によって、このやり方はどう読まれるか</a>」は工事中です。書かれるまで、推測で補わないでください。</li></ul></details>
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
 <details class="sec" id="手法で見たものを五つのプロパティで受け取る" open><summary><h2 class="sec-h2">手法で見たものを、五つのプロパティで受け取る</h2></summary><div class="secbody">
 
@@ -152,89 +151,125 @@
 <tr><td data-label="プロパティ"><b>支え</b>（外部環境）</td><td data-label="何を見るか">人や機会などの外部資源。活用すると、耐性に効く</td><td data-label="手法の、どこで見るか">項目としては無い。負荷を外へ逃がす力や、回復の機会として書かれた所に当たる、と読んだ</td></tr>
 </tbody></table></div></div></div>
 
-<details id="fig-psyche-asis-loop-uml-props" data-peek hidden><summary>五つの値の図のプロパティ</summary>
+<p>残る三つの見方は、値にはなりません。</p>
+<ul>
+<li><strong><a href="psyche-asis.html#pa-zero">初期化する</a>と、<a href="psyche-asis.html#pa-merge">溶け込む</a>は、値を読む側の構えです。</strong> 見る人が揺れたままだと、値も揺れます。</li>
+<li><strong><a href="psyche-asis.html#pa-axes">力動で見る</a>は、値から動きを考える所です。</strong> 圧が穴にかかったとき、守り（防衛）へ寄るのか、健全な制御で扱えるのかを見ます。このページの手順は、ここから続きます。</li>
+</ul>
+</div></details><details class="sec" id="四つの手順" open><summary><h2 class="sec-h2">四つの手順</h2></summary><div class="secbody">
+
+
+<p><a id="pal-pass"></a>手順を行うのは、心の動きを見る人です。例は、『走れメロス』の、峠の下で力が尽きた場面です。二つめまでが現状分析で、三つめからが、状態遷移を足して見えるようになる所です。</p>
+<details id="fig-psyche-asis-loop-uml-props" data-peek hidden><summary>四つの手順の図のプロパティ</summary>
 
 <ul>
-<li>図の種類：UML のクラス図（«interface» と、それを満たす Realization）</li>
-<li>ページの種類（ナレッジタイプ）：アダプタ（adapter）</li>
-<li>約束（«interface»）の名：「手法で見たものを、五つの値で受け取る」</li>
-<li>操作：「何を見るか」「手法の、どこで見るか」</li>
-<li>約束を満たすもの：「恐れ」「囚われ」「耐性」「圧」「支え」</li>
-<li>読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し</li>
+<li>図の種類：UML のクラスの箱の中に、操作を順に行う流れ（アクティビティ図）を描いたもの</li>
+<li>ページの種類（ナレッジタイプ）：やり方（proc）</li>
+<li>クラス：「心の動きを見る」</li>
+<li>操作：「1. 受け取る」「2. 釣り合いを見る」「3. 値を選ぶ」「4. 先を考える」</li>
+<li>クラスを形にするページ：このページ（概念ページは無い）</li>
+<li>行う人：「心の動きを見る人」</li>
+<li>順に渡すもの：「五つの値」→「いまの状態」→「変わりうる値」→「移りうる先」。一巡：時がたち、値が変わった</li>
+<li>読み取り元：operations の印と、章・表</li>
 <li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
 </ul>
 </details>
 
-<p class="fig-title"><b>五つの値の図</b> <a class="info-i" href="#fig-psyche-asis-loop-uml-props" aria-label="五つの値の図のプロパティ"></a></p>
+<p class="fig-title"><b>四つの手順の図</b> <a class="info-i" href="#fig-psyche-asis-loop-uml-props" aria-label="四つの手順の図のプロパティ"></a></p>
 
-<figure class="glow-card reader-figure concept-figure" id="fig-psyche-asis-loop-uml" data-zoom data-zoom-title="五つの値の図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 518" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» 手法で見たものを、五つの値で受け取る、の図。見る所は二つ：何を見るか、手法の、どこで見るか。恐れ・囚われ・耐性・圧・支えの五つが、点線と白い三角で、この約束を満たす。">
+<figure class="glow-card reader-figure concept-figure" id="fig-psyche-asis-loop-uml" data-zoom data-zoom-title="四つの手順の図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 480" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="行う人は、心の動きを見る人。箱の中に、四つの操作を順に行う流れを描いた図。受け取ると、五つの値が次へ渡る。釣り合いを見ると、いまの状態が渡る。値を選ぶと、変わりうる値が渡る。先を考えると、移りうる先が出る。時がたち、値が変わったら、一巡する。">
 <rect width="100%" height="100%" fill="#ffffff"/>
-<a class="uml-link" href="#手法で見たものを五つのプロパティで受け取る" aria-label="約束「手法で見たものを、五つの値で受け取る」の章へ"><title>約束「手法で見たものを、五つの値で受け取る」の章へ</title>
-<rect x="380" y="20" width="440" height="148" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
-<text class="uml-link__name" x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">手法で見たものを、五つの値で受け取る</text>
-<line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
-<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">何を見るか()</text>
-<text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">手法の、どこで見るか()</text>
+<g transform="translate(0 130)">
+<rect x="20" y="16" width="1460" height="318" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750.0" y="50" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">心の動きを見る</text>
+<line x1="20" y1="68" x2="1480" y2="68" stroke="#334155" stroke-width="2"/>
+<circle cx="68" cy="236" r="13" fill="#0f172a"/>
+<path d="M81.0,236 H113.0 M104.0,230 L113.0,236 L104.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M115.0,236 L132.0,219 L149.0,236 L132.0,253 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<path d="M149.0,236 H173.0 M164.0,230 L173.0,236 L164.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#1-受け取る--見たものを五つの値で書く" aria-label="「1. 受け取る」の章へ"><title>「1. 受け取る」の章へ</title>
+<rect x="175.0" y="190.0" width="142.9" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="246.4" y="242.5" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. 受け取る()</text>
 </a>
-<path d="M600.0,184 L600.0,426.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<path d="M540.0,266.0 L600.0,266.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<a class="uml-link" href="#手法で見たものを五つのプロパティで受け取る" aria-label="「恐れ」の章へ"><title>「恐れ」の章へ</title>
-<rect x="220.0" y="238" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="380.0" y="273" font-size="18" text-anchor="middle" fill="#0f172a">恐れ</text>
+<path d="M317.9,236 H341.9 M332.9,230 L341.9,236 L332.9,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="343.9" y="204.0" width="92.9" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="390.3" y="242.5" font-size="18" text-anchor="middle" fill="#0f172a">五つの値</text>
+<path d="M436.8,236 H460.8 M451.8,230 L460.8,236 L451.8,242" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#2-釣り合いを見る--圧は耐性と支えに収まっているか" aria-label="「2. 釣り合いを見る」の章へ"><title>「2. 釣り合いを見る」の章へ</title>
+<rect x="462.8" y="190.0" width="142.9" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="534.2" y="231.7" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">2.</text>
+<text class="uml-link__name" x="534.2" y="251.2" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">釣り合いを見る()</text>
 </a>
-<path d="M660.0,266.0 L600.0,266.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<a class="uml-link" href="#手法で見たものを五つのプロパティで受け取る" aria-label="「囚われ」の章へ"><title>「囚われ」の章へ</title>
-<rect x="660.0" y="238" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="820.0" y="273" font-size="18" text-anchor="middle" fill="#0f172a">囚われ</text>
+<path d="M605.6,236 H629.6 M620.6,230 L629.6,236 L620.6,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="631.6" y="204.0" width="92.9" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="678.1" y="241.4" font-size="15" text-anchor="middle" fill="#0f172a">いまの状態</text>
+<path d="M724.5,236 H748.5 M739.5,230 L748.5,236 L739.5,242" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#3-値を選ぶ--何が変わりうるか" aria-label="「3. 値を選ぶ」の章へ"><title>「3. 値を選ぶ」の章へ</title>
+<rect x="750.5" y="190.0" width="142.9" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="821.9" y="242.5" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. 値を選ぶ()</text>
 </a>
-<path d="M540.0,346.0 L600.0,346.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<a class="uml-link" href="#手法で見たものを五つのプロパティで受け取る" aria-label="「耐性」の章へ"><title>「耐性」の章へ</title>
-<rect x="220.0" y="318" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="380.0" y="353" font-size="18" text-anchor="middle" fill="#0f172a">耐性</text>
+<path d="M893.4,236 H917.4 M908.4,230 L917.4,236 L908.4,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="919.4" y="204.0" width="92.9" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="965.8" y="230.8" font-size="18" text-anchor="middle" fill="#0f172a">変わりう</text>
+<text x="965.8" y="254.2" font-size="18" text-anchor="middle" fill="#0f172a">る値</text>
+<path d="M1012.2,236 H1036.2 M1027.2,230 L1036.2,236 L1027.2,242" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#4-先を考える--どこへ移りうるか残る値と一緒に見る" aria-label="「4. 先を考える」の章へ"><title>「4. 先を考える」の章へ</title>
+<rect x="1038.2" y="190.0" width="142.9" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="1109.7" y="241.4" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">4. 先を考える()</text>
 </a>
-<path d="M660.0,346.0 L600.0,346.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<a class="uml-link" href="#手法で見たものを五つのプロパティで受け取る" aria-label="「圧」の章へ"><title>「圧」の章へ</title>
-<rect x="660.0" y="318" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="820.0" y="353" font-size="18" text-anchor="middle" fill="#0f172a">圧</text>
-</a>
-<path d="M540.0,426.0 L600.0,426.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<a class="uml-link" href="#手法で見たものを五つのプロパティで受け取る" aria-label="「支え」の章へ"><title>「支え」の章へ</title>
-<rect x="220.0" y="398" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="380.0" y="433" font-size="18" text-anchor="middle" fill="#0f172a">支え</text>
-</a>
-<path d="M590.0,184 L600.0,168 L610.0,184 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
-<text x="600.0" y="498" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、表の一行ずつ</text>
+<path d="M1181.1,236 H1205.1 M1196.1,230 L1205.1,236 L1196.1,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="1207.1" y="204.0" width="92.9" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="1253.6" y="241.4" font-size="15" text-anchor="middle" fill="#0f172a">移りうる先</text>
+<path d="M1300.0,236 H1324.0 M1315.0,230 L1324.0,236 L1315.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M1326.0,236 L1343.0,219 L1360.0,236 L1343.0,253 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><text x="1362.0" y="224" font-size="16" fill="#334155">[else]</text>
+<path d="M1360.0,236 H1411.0 M1402.0,230 L1411.0,236 L1402.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<circle cx="1428.0" cy="236" r="15" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="1428.0" cy="236" r="9" fill="#0f172a"/>
+<path d="M1343.0,219 V122 H132.0 V217 M126.0,206 L132.0,217 L138.0,206" fill="none" stroke="#c2410c" stroke-width="2"/><text x="737.5" y="110" font-size="18" text-anchor="middle" fill="#c2410c">[時がたち、値が変わった]</text>
+</g>
+<g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="750.0" cy="24" r="11"/><path d="M750.0,35 V64 M730.0,46 H770.0 M750.0,64 L735.0,86 M750.0,64 L765.0,86"/></g>
+<text x="750.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">心の動きを見る人</text>
+<path d="M750.0,120 V144 M744.0,133 L750.0,144 L756.0,133" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<text x="764.0" y="139.0" font-size="15" fill="#0f766e">行う</text>
 </svg>
-<figcaption>一つの約束と、それを満たす五つの値（表から描いた図）</figcaption>
+<figcaption>四つの手順で、何が次へ渡るか（印と章から描いた図）</figcaption>
 </figure>
 
-<p>残る三つの見方は、値にはなりません。</p>
-<ul>
-<li><strong><a href="psyche-asis.html#pa-zero">初期化する</a>と、<a href="psyche-asis.html#pa-merge">溶け込む</a>は、値を読む側の構えです。</strong> 見る人が揺れたままだと、値も揺れます。</li>
-<li><strong><a href="psyche-asis.html#pa-axes">モデル化する</a>は、値から動きを考える所です。</strong> 圧が穴にかかったとき、守り（防衛）へ寄るのか、健全な制御で扱えるのかを見ます。<a href="state-loop.html">心の状態遷移</a>がつながるのは、ここです。</li>
-</ul>
-<h3 id="一つの場面で通してみる">一つの場面で、通してみる</h3>
-<p><a id="pal-pass"></a>『走れメロス』の、峠の下で力が尽きた場面を例にします。</p>
-<ol type="1">
-<li><strong>照らし合わせる：</strong> 「私は不信の徒では無い」と自分をかばっています。裏切り者になりうる自分を守れないことを、強く恐れていそうです。恐れと、強い囚われを受け取ります。</li>
-<li><strong>要因に分ける：</strong> 日没と友の命が、圧です。疲れ切って、耐性は尽きています。頼れる人もそばにいません。</li>
-<li><strong>モデル化する：</strong> 圧が耐性を超え、守りへ寄っています。最後は、運命のせいにして投げ出します。いまの状態は「守っている」です。</li>
-<li><strong>この先を考える：</strong> 眠りと水があれば、耐性は戻りそうです。けれども、囚われが強いままなら、走れるようになっても、守りは続くかもしれません。</li>
-</ol>
-<p>三つめまでが、現状分析です。四つめが、状態遷移を足して見えるようになる所です。実際の物語がどう動いたかは「<a href="project-pattern-state.html#pps-melos">『走れメロス』の例</a>」（工事中）でたどれます。</p>
+<h3 id="1-受け取る--見たものを五つの値で書く">1　受け取る — 見たものを、五つの値で書く</h3>
+<p>上の表を使い、見た場面を、恐れ・囚われ・耐性・圧・支えの五つの値で書きます。分からないものは「読めない」と書いて、空けておきます。</p>
+<p><strong>メロスの場面では：</strong> 「私は不信の徒では無い」と自分をかばっています。裏切り者になりうる自分を守れないことを、強く恐れていそうです。恐れと、強い囚われを受け取ります。日没と友の命が、圧です。疲れ切って、耐性は尽きています。頼れる人もそばにいません。</p>
+<h3 id="2-釣り合いを見る--圧は耐性と支えに収まっているか">2　釣り合いを見る — 圧は、耐性と支えに収まっているか</h3>
+<p>圧が、耐性と支えに収まっているかを見ます。そこに囚われの強さを合わせて、いまの状態を仮に置きます。</p>
+<p><strong>メロスの場面では：</strong> 圧が耐性を超え、守りへ寄っています。最後は、運命のせいにして投げ出します。いまの状態は「守っている」です。</p>
+<h3 id="3-値を選ぶ--何が変わりうるか">3　値を選ぶ — 何が変わりうるか</h3>
+<p>五つの値のうち、これから変わりうるものを、一つ選びます。圧が減るのか、耐性が戻るのか、支えが得られるのか、と順に当ててみます。</p>
+<p><strong>メロスの場面では：</strong> 眠りと水があれば、耐性は戻りそうです。</p>
+<h3 id="4-先を考える--どこへ移りうるか残る値と一緒に見る">4　先を考える — どこへ移りうるか、残る値と一緒に見る</h3>
+<p>選んだ値が変わったとき、状態がどこへ移りうるかを考えます。変わらずに残る値、とくに囚われの強さも一緒に見ます。先は一つに決めません。</p>
+<p><strong>メロスの場面では：</strong> 囚われが強いままなら、走れるようになっても、守りは続くかもしれません。圧が耐性に収まり、つらいまま抱えていられれば、囚われがゆるみはじめるかもしれません。</p>
+<p>時がたち、値が変わったら、一つめへ戻ります。実際の物語がどう動いたかは、「このあと、どこへ進むか」の章の、物語の例でたどれます。</p>
 </div></details><details class="sec" id="このあとどこへ進むか" open><summary><h2 class="sec-h2">このあと、どこへ進むか</h2></summary><div class="secbody">
 
 
-<p><a id="pal-next"></a>五つの値を受け取ったら、したいことに合わせて進みます。</p>
+<p><a id="pal-next"></a>四つの手順のあとは、したいことに合わせて進みます。</p>
 <ul>
 <li><strong>値の組み合わせに、名前を付けたい：</strong> 「<a href="state-loop.html#五つの状態">状態に、名前を付ける</a>」（工事中）に、いつも通り・揺れている・守っている・抱えている、の見分け方があります。</li>
 <li><strong>その場で、すばやく見たい：</strong> 「<a href="project-pattern-state.html#pps-quick">その場で、すばやく見る</a>」（工事中）に、七つの順があります。</li>
 <li><strong>一つの事例を、時間をかけて書き表したい：</strong> 「<a href="project-pattern-state.html#pps-steps">六つの手順</a>」（工事中）へ。Claude に手伝ってもらう<a href="project-pattern-state.html#pps-ask">入口</a>もあります。</li>
-<li><strong>物語の例で、動きを見たい：</strong> 「<a href="project-pattern-state.html#pps-stories">二つの物語で、やってみた</a>」（工事中）へ。現状と目標・成果の図（As-Is/To-Be 分析）に載せています。</li>
+<li><strong>物語の例で、動きを見たい：</strong> 「<a href="project-pattern-state.html#pps-stories">二つの物語で、やってみた</a>」（工事中）へ。メロスの続きは「<a href="project-pattern-state.html#pps-melos">『走れメロス』の例</a>」（工事中）にあります。現状と目標・成果の図（As-Is/To-Be 分析）に載せています。</li>
 </ul>
 <p>現状分析のほかの手法は「<a href="situation-analysis.html">プロジェクトの現状を、どう分析するか</a>」で見渡せます。</p>
+</div></details><details class="sec" id="使う前に" open><summary><h2 class="sec-h2">使う前に</h2></summary><div class="secbody">
+
+
+<ul>
+<li><strong>見る人が揺れているときは、先に整えます。</strong> 値は、見る側の状態でも揺れます。整え方は「<a href="psyche-asis.html#pa-zero">初期化する</a>」にあります。</li>
+<li><strong>出てくるのは、仮の見立てです。</strong> 診断ではありません。いつ動くかまでは言えません。</li>
+</ul>
+</div></details><details class="sec" id="発達の段階によってこのやり方はどう読まれるか" open><summary><h2 class="sec-h2">発達の段階によって、このやり方はどう読まれるか</h2></summary><div class="secbody">
+
+
+<p><a id="pal-stages"></a>🚧 工事中</p>
 </div></details><details class="sec" id="保持論点"><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
 <ul>
 <li>圧が耐性を超えたのに、囚われがまだ強まっていない所を、何と呼べばよいのでしょうか。いまは名前がありません。</li>
@@ -244,7 +279,7 @@
 </div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
 
 
-<p>このページの文責は Claude です。五つの見方は、pjdhiro のやり方です。五つの値への対応づけは、Claude の案です（2026-12-28）。『走れメロス』は、原文を読んで引きました。</p>
+<p>このページの文責は Claude です。五つの見方は、pjdhiro のやり方です。五つの値への対応づけと、四つの手順は、Claude の案です（2026-12-28）。『走れメロス』は、原文を読んで引きました。</p>
 </div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
 <ul>
 <li>太宰治「走れメロス」（<a href="https://www.aozora.gr.jp/cards/000035/files/1567_14913.html">青空文庫</a>。底本は『太宰治全集3』ちくま文庫、1988 年）</li>
