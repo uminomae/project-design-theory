@@ -11,7 +11,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="susumekata.html#ps-plan">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の目次 — 概論：計画とは</span><span class="reader-linkcard__sub">計画という語の、プロジェクトデザインの中での置き場。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#ps-plan</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の目次：計画とは</span><span class="reader-linkcard__sub">計画という語の、プロジェクトデザインの中での置き場。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#ps-plan</span></span>
 </a>
 </div>
 

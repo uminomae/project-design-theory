@@ -307,10 +307,10 @@ def dita_errs(paths):
     - 種類の外（outside）のページは、型の印を持たない。
     - ほかのページは、型の印 pd-dita-type（§6 の型のどれか）と根拠の印 pd-dita-note（文の頭に決め手：機械・読む・pjdhiro）を一つずつ持つ（DITA_PENDING は知らせだけ）。
     - 英語版（-en.html）は、日本語版と同じ型（EN_BEFORE_SPLIT は、訳した版の型のまま。知らせだけ）。
-    - 概念ページの台帳（concept-pages.json）で type が concept のページは pdTerm。"""
+    - 概念ページの台帳（concept-pages.json）で type が concept のページは pdTerm（根拠の印の頭が「読む」「pjdhiro」のページは、本文で決めた型のまま。2026-12-29）。"""
     sys.path.insert(0, os.path.join(REPO, "pd", "scripts"))
     from dita_table_markup import TYPE_NAMES
-    errs, warns, val = [], [], {}
+    errs, warns, val, why = [], [], {}, {}
     # 足した型の一覧は、設計書 §6 の型の表（| 型 | 元の型 | 定義 | …）の一列目と同じでなければ止める。元の型は DITA の型だけ
     d = open(os.path.join(REPO, "pd", "knowledge", "research", "site-about", "DESIGN-page-kinds.md"), encoding="utf-8").read()
     m = re.search(r"^\| 型 \| 元の型 \| 定義 \|.*?\n((?:\|.*\n)+)", d, re.M)
@@ -355,7 +355,7 @@ def dita_errs(paths):
             continue
         if len(n) != 1 or not re.match(r"(機械|読む|pjdhiro)：.", n[0]):
             errs.append(f"{rel}：DITA の根拠の印（pd-dita-note）が一つでないか、文の頭に決め手（機械・読む・pjdhiro）が無い")
-        val[rel] = t[0]
+        val[rel], why[rel] = t[0], n[0].split("：")[0] if n else "機械"
     for rel, v in val.items():
         if rel.endswith("-en.html"):
             ja = rel[: -len("-en.html")] + ".html"
@@ -367,7 +367,7 @@ def dita_errs(paths):
         cp = json.load(open(os.path.join(REPO, "pd", "knowledge", "research", "concept-pages", "concept-pages.json"), encoding="utf-8"))
         for p in cp.get("pages", []):
             h = p.get("html")
-            if p.get("type") == "concept" and h and h in val and val[h] != "pdTerm":
+            if p.get("type") == "concept" and h and h in val and val[h] != "pdTerm" and why[h] == "機械":
                 errs.append(f"{h}：概念ページの台帳に載るのに、DITA の型が pdTerm でない（{val[h]}）")
     except (OSError, ValueError):
         errs.append("概念ページの台帳（concept-pages.json）が読めない")

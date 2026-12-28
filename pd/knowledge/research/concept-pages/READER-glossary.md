@@ -11,7 +11,7 @@
 
 <p class="reader-lead"><span class="reader-lead__label">このページ</span>このサイトの概念ページで定義している語を、一つの並びにしたページです。語ごとに、概念ページの「一旦の定義」を置きます。定義がページの頭にある語は、その一文目を引きます。定義が章にある語は、その章へのリンクを置きます。くわしい定義と、その語がこれまでどう言われてきたかは、それぞれの概念ページにあります。</p>
 
-いまは 92 語のうち 66 語に、一旦の定義があります。まだ無い語は「🚧 工事中」としています。
+いまは 113 語のうち 66 語に、一旦の定義があります。まだ無い語は「🚧 工事中」としています。
 
 ## 語と、一旦の定義
 
@@ -81,6 +81,27 @@
 - **[エニアグラム](enneagram.html)**：一旦の定義は、章「[エニアグラムを、一旦どう定義するか](enneagram.html#エニアグラムを一旦どう定義するか)」にあります。
 - **[時間](time.html)**：🚧 一旦の定義は工事中
 - **[C4 モデル](c4-model.html)**：一旦の定義は、章「[C4 モデルを、一旦どう定義するか](c4-model.html#c4-モデルを一旦どう定義するか)」にあります。
+- **[類推](analogy.html)**：🚧 一旦の定義は工事中
+- **[角度](angle-rotation.html)**：🚧 一旦の定義は工事中
+- **[境界物](boundary-objects.html)**：🚧 一旦の定義は工事中
+- **[アインシュタイン＝ローゼン橋](einstein-rosen-bridge.html)**：🚧 一旦の定義は工事中
+- **[新しく注目されている能力](emerging-abilities.html)**：🚧 一旦の定義は工事中
+- **[感情の言われ方](emotion-history.html)**：🚧 一旦の定義は工事中
+- **[オイラーの式](euler-formula.html)**：🚧 一旦の定義は工事中
+- **[実行機能と作業記憶](executive-functions.html)**：🚧 一旦の定義は工事中
+- **[代数学の基本定理](fundamental-theorem-of-algebra.html)**：🚧 一旦の定義は工事中
+- **[思考・心理・身体知が分けられない能力](inseparable-abilities.html)**：🚧 一旦の定義は工事中
+- **[知能](intelligence-structure.html)**：🚧 一旦の定義は工事中
+- **[知識の境目](knowledge-boundaries.html)**：🚧 一旦の定義は工事中
+- **[人生の駆動源](life-drivers.html)**：🚧 一旦の定義は工事中
+- **[Love](love-history.html)**：🚧 一旦の定義は工事中
+- **[直交する軸](orthogonal-axis-tools.html)**：🚧 一旦の定義は工事中
+- **[回転の掛け算](rotation-multiplication.html)**：🚧 一旦の定義は工事中
+- **[社会の発達段階](society-stages.html)**：🚧 一旦の定義は工事中
+- **[引き算](subtraction-kinds.html)**：🚧 一旦の定義は工事中
+- **[思考を動かす構えと体力](thinking-dispositions.html)**：🚧 一旦の定義は工事中
+- **[測定で残らなかった能力の分け方](unsupported-ability-models.html)**：🚧 一旦の定義は工事中
+- **[プロジェクトデザイン](what-is-project-design.html)**：🚧 一旦の定義は工事中
 - **[UML](uml.html)**：一旦の定義は、章「[UML を、一旦どう定義するか](uml.html#uml-を一旦どう定義するか)」にあります。
 - **[DITA](dita.html)**：一旦の定義は、章「[DITA を、一旦どう定義するか](dita.html#dita-を一旦どう定義するか)」にあります。
 - **[負債の形](shape-of-debt.html)**：負債の形は、先へ進むために後に回した差が積もり、圧のかかる場面で表に出る、という成り行きです。

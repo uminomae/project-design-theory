@@ -551,9 +551,9 @@
    ]
   },
   "reader/about.html": {
-   "title": "このサイトの目次",
+   "title": "このサイトについて - 目次",
    "image": "assets/ogp/about.png",
-   "alt": "「このサイトの目次」。二つの群を、分かれる線がつなぐ図",
+   "alt": "「このサイトについて - 目次」。二つの群を、分かれる線がつなぐ図",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -803,6 +803,10 @@
   },
   "reader/boundary-objects.html": {
    "title": "境界物とは",
+   "image": "assets/ogp/boundary-objects.png",
+   "alt": "「境界物」のクラスの箱。性質の名は、住む所・満たすもの・柔らかさ",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -1587,6 +1591,10 @@
   },
   "reader/einstein-rosen-bridge.html": {
    "title": "アインシュタイン＝ローゼン橋とは",
+   "image": "assets/ogp/einstein-rosen-bridge.png",
+   "alt": "「アインシュタイン＝ローゼン橋」のクラスの箱。性質の名は、定義・通れるか・1935 年の名",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -1600,6 +1608,10 @@
   },
   "reader/emerging-abilities.html": {
    "title": "能力とは：新しく注目されている能力",
+   "image": "assets/ogp/emerging-abilities.png",
+   "alt": "「新しく注目されている能力」のクラスの箱。性質の名は、何か・付け直し・組み",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -1623,6 +1635,10 @@
   },
   "reader/emotion-history.html": {
    "title": "感情とは：感情は、どう言われてきたか",
+   "image": "assets/ogp/emotion-history.png",
+   "alt": "「感情の言われ方」のクラスの箱。性質の名は、範囲・一語が指すもの・日本語の呼び名",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -1838,6 +1854,10 @@
   },
   "reader/executive-functions.html": {
    "title": "能力とは：実行機能と作業記憶",
+   "image": "assets/ogp/executive-functions.png",
+   "alt": "「実行機能と作業記憶」のクラスの箱。性質の名は、筋・実行機能の向き・作業記憶の量",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -1994,7 +2014,7 @@
      "text": "このサイトの概念ページで定義している語を、一つの並びにしたページです。語ごとに、概念ページの「一旦の定義」を置きます。定義がページの頭にある語は、その一文目を引きます。定義が章にある語は、その章へのリンクを置きます。くわしい定義と、その語がこれまでどう言われてきたかは、それぞれの概念ページにあります。"
     },
     {
-     "text": "いまは 92 語のうち 66 語に、一旦の定義があります。まだ無い語は「🚧 工事中」としています。"
+     "text": "いまは 113 語のうち 66 語に、一旦の定義があります。まだ無い語は「🚧 工事中」としています。"
     }
    ]
   },
@@ -2328,6 +2348,10 @@
   },
   "reader/inseparable-abilities.html": {
    "title": "能力とは：思考・心理・身体知が分けられないところ",
+   "image": "assets/ogp/inseparable-abilities.png",
+   "alt": "「思考・心理・身体知が分けられないところ」のクラスの箱。性質の名は、見方・暗黙知・測定の側の暗黙知",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -2629,6 +2653,10 @@
   },
   "reader/knowledge-boundaries.html": {
    "title": "知識の境目とは",
+   "image": "assets/ogp/knowledge-boundaries.png",
+   "alt": "「知識の境目」のクラスの箱。性質の名は、要る共通の知識・当たり方・境目にある違い",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3118,6 +3146,10 @@
   },
   "reader/life-drivers.html": {
    "title": "駆動源とは：人生の駆動源は、何として見られてきたか",
+   "image": "assets/ogp/life-drivers.png",
+   "alt": "「人生の駆動源」のクラスの箱。性質の名は、北極星の所・駆動源の名・愛の名",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "text": "始まりは、このサイトを作っている pjdhiro の次の問いでした。"
@@ -4933,6 +4965,10 @@
   },
   "reader/society-stages.html": {
    "title": "自我の発達段階とは：人類や社会に、発達段階はあるのか",
+   "image": "assets/ogp/society-stages.png",
+   "alt": "「社会の段階」のクラスの箱。性質の名は、似て見える所・段階の語を使わない論",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -5193,6 +5229,10 @@
   },
   "reader/thinking-dispositions.html": {
    "title": "能力とは：思考を動かす構えと体力",
+   "image": "assets/ogp/thinking-dispositions.png",
+   "alt": "「思考を動かす構えと体力」のクラスの箱。性質の名は、定義",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -5459,6 +5499,10 @@
   },
   "reader/unsupported-ability-models.html": {
    "title": "能力とは：広く知られたが、測定で残らなかった分け方",
+   "image": "assets/ogp/unsupported-ability-models.png",
+   "alt": "「測定で残らなかった能力の分け方」のクラスの箱。性質の名は、広まり方・残らなかった所",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -5629,6 +5673,10 @@
   },
   "reader/what-is-project-design.html": {
    "title": "プロジェクトデザインとは",
+   "image": "assets/ogp/what-is-project-design.png",
+   "alt": "「プロジェクトデザイン」のクラスの箱。性質の名は、対象",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",

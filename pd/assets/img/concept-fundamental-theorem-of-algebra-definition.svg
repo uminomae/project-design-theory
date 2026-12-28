@@ -9,8 +9,14 @@
 <polyline points="651.8,70 651.8,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M643.8,94.0 L651.8,110 L659.8,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="661.8" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="576.8" y1="178" x2="1103.2" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="594.8" y="219" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 言うこと = n 次方程式は n 個の答え</text>
-<text x="594.8" y="275" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 平面で足りる = 外の数は要らない</text>
+<a class="uml-link" href="#代数学の基本定理を一旦どう定義するか" aria-label="性質「言うこと」の章へ"><title>性質「言うこと」の章へ</title>
+<rect class="uml-link__hit" x="582.8" y="185" width="514.4000000000001" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="594.8" y="219" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 言うこと = n 次方程式は n 個の答え</text>
+</a>
+<a class="uml-link" href="#代数学の基本定理を一旦どう定義するか" aria-label="性質「平面で足りる」の章へ"><title>性質「平面で足りる」の章へ</title>
+<rect class="uml-link__hit" x="582.8" y="241" width="514.4000000000001" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="594.8" y="275" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 平面で足りる = 外の数は要らない</text>
+</a>
 <a class="uml-link" href="#答えの数は次数と同じ" aria-label="性質「数え方」の章へ"><title>性質「数え方」の章へ</title>
 <rect class="uml-link__hit" x="582.8" y="297" width="514.4000000000001" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="594.8" y="331" font-size="19" text-anchor="start" fill="#0f172a">数え方 = 重なった答えも数える</text>

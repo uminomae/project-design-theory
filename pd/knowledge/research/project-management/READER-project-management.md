@@ -11,7 +11,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="susumekata.html#ps-pm">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の目次 — 概論：プロジェクトマネジメントとは</span><span class="reader-linkcard__sub">プロジェクトマネジメントという語の、プロジェクトデザインの中での置き場。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#ps-pm</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の目次：プロジェクトマネジメントとは</span><span class="reader-linkcard__sub">プロジェクトマネジメントという語の、プロジェクトデザインの中での置き場。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#ps-pm</span></span>
 </a>
 </div>
 

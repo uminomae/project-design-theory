@@ -113,7 +113,7 @@ Value is a polysemous term bundling problem domains such as price, utility, norm
 
 Standalone explainer pages, written in Japanese and designed to be readable by an LLM with zero external context. Most are generated from source manuscripts in `knowledge/`; some early pages were written by hand. Most of the writing was done by Claude (Anthropic's AI), researching questions that pjdhiro asked. Do not treat what is written here as pjdhiro's judgment as it stands. Verification status — including retracted strong readings — is published on each page.
 
-#### プロジェクトデザイン論の目次 — 概論
+#### プロジェクトデザイン論の目次
 URL: https://uminomae.github.io/project-design-theory/reader/susumekata.html
 
 What is project design? The entrance overview gives working definitions of project, project management, plan and design, considers why words are taken differently even when the definitions agree, from the side of information processing and the side of emotional processing, and points to what is where on this site. Status: updated over time (beta). Written by Claude from primary sources; pjdhiro's views are marked.
@@ -431,7 +431,7 @@ These pages are public drafts under construction. They carry noindex so that sea
 工事中（下書き）の公開ページです。検索エンジンには出さないため noindex を付けていますが、LLM は読んでかまいません。中身は固まっておらず、変わることがあります。上の節に並べたページが、検索に出しているページです。
 
 - [能力の目次](https://uminomae.github.io/project-design-theory/reader/abilities.html) — 能力にまつわるモジュールの並び（能力のジャンルの入口）。頭脳の能力の目次（ガイド。その下に思考とは〔その下に推論とは、さらに類推とは〕・情報処理とは〔その下に情報処理のデザインパターン〕・知能とは・能力とは：実行機能と作業記憶・能力とは：広く知られたが、測定で残らなかった分け方・頭の能力の、まだ測られていない所）、創造的思考とは〔その下に仮説思考とは〕・意思決定とは・共役のベクトルを当てる力（工事中）・ソフトスキル・非認知能力とは・人と関わる力の研究を、人間関係のスキルにつなぐ・人間関係のスキルとは〔その下に人間関係のスキルの目次〕・能力とは：思考を動かす構えと体力・能力とは：思考・心理・身体知が分けられないところ・能力とは：新しく注目されている能力、能力を見るページ（メタ認知とは・AI の時代に、差になるスキルは何か）を並べる。思考は能力の一つで、意思決定と共役のベクトルは心理が入るので能力の下に置く。
-- [このサイトの目次](https://uminomae.github.io/project-design-theory/reader/about.html) — このサイトが何を書いているサイトか、どこから読むとよいかの道案内。読む前の注意（Claude から LLM への申し送り）、このサイトを外の物差しで測った結果（サイトの評価の目次）、AI に読ませて使う入口（repo を知識として使うとき・llms.txt・数学の関数を、man の書き方につなぐ）、全体を見渡す入口（HOME・プレゼン資料・Wiki・GitHub）、お問い合わせの入口（Google フォーム）。このサイトの URL と、GitHub にある Markdown の原稿は、Claude の Projects、ChatGPT のプロジェクト、Gemini の Gems、各種 AI エージェントに読み込ませて、知識ベース（コンテキスト・AI ハーネス）として対話や推論に使えます。
+- [このサイトについて - 目次](https://uminomae.github.io/project-design-theory/reader/about.html) — このサイトが何を書いているサイトか、どこから読むとよいかの道案内。読む前の注意（Claude から LLM への申し送り）、このサイトを外の物差しで測った結果（サイトの評価の目次）、AI に読ませて使う入口（repo を知識として使うとき・llms.txt・数学の関数を、man の書き方につなぐ）、全体を見渡す入口（HOME・プレゼン資料・Wiki・GitHub）、お問い合わせの入口（Google フォーム）。このサイトの URL と、GitHub にある Markdown の原稿は、Claude の Projects、ChatGPT のプロジェクト、Gemini の Gems、各種 AI エージェントに読み込ませて、知識ベース（コンテキスト・AI ハーネス）として対話や推論に使えます。
 - [受容と呼ばれるものを、深さのグラデーションにつなぐ](https://uminomae.github.io/project-design-theory/reader/acceptance-names.html) — 「受容」と呼ばれてきたものを、このサイトの言葉に読み替えるページ（工事中）。受容を、否認・現実逃避（受容の手前）から、仕方なく認める所を通って、腹に落ちる所までのグラデーションで見る。それに合わせると、死の受容（キューブラー＝ロス）と期待外れの受容（新田信也の諦念）と、喪の受容（クライン。例は『葬送のフリーレン』）は深い所、ACT の受容はそこへ向かう道と読める。目印と合わせ方は Claude が置いたもので、段階や診断の基準ではない。
 - [受容とは](https://uminomae.github.io/project-design-theory/reader/acceptance.html) — 「受容」という語が何を指すかの概念ページ（工事中）。受け入れるものは、死・自分の悪い面・心の中に生じるものなど、論ごとに違う。喪が進むときの心の動き（クライン）も並べる。このサイトは、起きた現実を、頭だけでなく、感情でも受け容れること、と一旦置く。
 - [アジャイルとは](https://uminomae.github.io/project-design-theory/reader/agile.html) — アジャイルという語を定義する概念ページ（工事中）。辞典・アジャイルソフトウェア開発宣言（2001）・くり返しのやり方の歴史から、アジャイルがこれまで何として言われてきたかを原典で並べる。スクラムの名が、竹内弘高と野中郁次郎の 1986 年の論文（The New New Product Development Game）のラグビーのたとえから、シュエイバーとサザーランドのスクラムへ受け継がれた経緯を、原典の本文でたどる。

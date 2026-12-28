@@ -65,7 +65,7 @@
       "html": "pd/reader/psychological-safety.html",
       "words": ["psychological-safety", "psychological-safety-policy"],
       "figure_now": "no",
-      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "no", "sayings": "no", "origin": "yes", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "no", "in-this-site": "no", "howto": "no", "stage-reception": "yes", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "no", "sayings": "no", "origin": "yes", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "no", "howto": "no", "stage-reception": "yes", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
       "override": {
         "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "definition": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
@@ -83,7 +83,7 @@
       "html": "pd/reader/project.html",
       "words": ["susumekata-project", "susumekata-outcome"],
       "figure_now": "no",
-      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "no", "outline": "no", "definition": "yes", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "no", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "no", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "no", "facets": "no", "five-stages": "yes", "in-this-site": "no", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
         "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "shadow-details": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
@@ -188,7 +188,7 @@
       "html": "pd/reader/negative-capability.html",
       "words": [],
       "figure_now": "no",
-      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "no", "outline": "no", "definition": "no", "sayings": "no", "origin": "no", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "howto": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "no", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "no", "origin": "no", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "no", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
         "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "origin": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
@@ -264,7 +264,7 @@
       "html": "pd/reader/middle-voice.html",
       "words": [],
       "figure_now": "no",
-      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "howto": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "no", "sayings": "no", "origin": "no", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "no", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
       "override": {
         "summary": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
@@ -328,7 +328,7 @@
       "html": "pd/reader/anshin.html",
       "words": [],
       "figure_now": "no",
-      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "yes", "neighbors": "yes", "shadow-details": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "howto": "yes", "stage-reception": "no", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "no", "sayings": "no", "origin": "no", "why-cut-out": "yes", "research": "yes", "neighbors": "yes", "shadow-details": "no", "facets": "no", "five-stages": "yes", "in-this-site": "no", "howto": "yes", "stage-reception": "yes", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
         "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "origin": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
@@ -473,7 +473,7 @@
       "html": "pd/reader/beauty.html",
       "words": [],
       "figure_now": "no",
-      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "howto": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "yes", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "no", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "no", "facets": "no", "five-stages": "yes", "in-this-site": "no", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "yes", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
         "summary": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
@@ -542,7 +542,7 @@
       "html": "pd/reader/forgiveness-salvation.html",
       "words": [],
       "figure_now": "no",
-      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "yes", "neighbors": "no", "shadow-details": "no", "facets": "yes", "five-stages": "no", "in-this-site": "no", "howto": "yes", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "yes"},
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "no", "sayings": "no", "origin": "no", "why-cut-out": "yes", "research": "yes", "neighbors": "no", "shadow-details": "no", "facets": "yes", "five-stages": "yes", "in-this-site": "no", "howto": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "yes"},
       "override": {
         "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "origin": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
@@ -563,7 +563,7 @@
       "html": "pd/reader/gravity-well.html",
       "words": [],
       "figure_now": "no",
-      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "no", "outline": "no", "definition": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "facets": "no", "five-stages": "yes", "in-this-site": "no", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "yes", "figure-slot": "yes", "figure-reading": "yes", "open-questions": "no", "used-where": "yes", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "no", "sayings": "no", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "no", "facets": "no", "five-stages": "yes", "in-this-site": "no", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "yes", "figure-slot": "yes", "figure-reading": "yes", "open-questions": "yes", "used-where": "yes", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
         "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
@@ -584,7 +584,7 @@
       "html": "pd/reader/developmental-stages.html",
       "words": [],
       "figure_now": "no",
-      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "howto": "no", "stage-reception": "yes", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "no", "sayings": "no", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "no", "facets": "no", "five-stages": "yes", "in-this-site": "no", "howto": "no", "stage-reception": "yes", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
         "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
@@ -982,6 +982,380 @@
         "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-17）"},
         "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-17）"},
         "open-questions": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-17）"}
+      }
+    },
+    {
+      "id": "analogy",
+      "title": "類推とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/analogy/READER-analogy.md",
+      "html": "pd/reader/analogy.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "yes", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "no", "in-this-site": "yes", "howto": "yes", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "yes", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "definition": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "in-this-site": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "open-questions": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "summary": {"value": "no", "note": "畳みはあるが「🚧 工事中」だけ（2026-12-29）"}
+      }
+    },
+    {
+      "id": "angle-rotation",
+      "title": "角度とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/angle-rotation/READER-angle-rotation.md",
+      "html": "pd/reader/angle-rotation.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "yes", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "no", "in-this-site": "yes", "howto": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "definition": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "in-this-site": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "open-questions": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "how-made": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "summary": {"value": "no", "note": "畳みはあるが「🚧 工事中」だけ（2026-12-29）"}
+      }
+    },
+    {
+      "id": "boundary-objects",
+      "title": "境界物とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/boundary-objects/READER-boundary-objects.md",
+      "html": "pd/reader/boundary-objects.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "no", "in-this-site": "yes", "howto": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "sayings": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "in-this-site": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "summary": {"value": "no", "note": "畳みはあるが「🚧 工事中」だけ（2026-12-29）"}
+      }
+    },
+    {
+      "id": "einstein-rosen-bridge",
+      "title": "アインシュタイン＝ローゼン橋とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/einstein-rosen-bridge/READER-einstein-rosen-bridge.md",
+      "html": "pd/reader/einstein-rosen-bridge.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "no", "in-this-site": "yes", "howto": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "definition": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "open-questions": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "how-made": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "summary": {"value": "no", "note": "畳みはあるが「🚧 工事中」だけ（2026-12-29）"}
+      }
+    },
+    {
+      "id": "emerging-abilities",
+      "title": "能力とは：新しく注目されている能力",
+      "type": "concept",
+      "src": "pd/knowledge/research/emerging-abilities/READER-emerging-abilities.md",
+      "html": "pd/reader/emerging-abilities.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "yes", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "no", "outline": "no", "definition": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "howto": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "no", "used-where": "no", "reading-order": "yes", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {}
+    },
+    {
+      "id": "emotion-history",
+      "title": "感情とは：感情は、どう言われてきたか",
+      "type": "concept",
+      "src": "pd/knowledge/research/emotion/READER-emotion-history.md",
+      "html": "pd/reader/emotion-history.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "no", "outline": "no", "definition": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "howto": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "no", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {}
+    },
+    {
+      "id": "euler-formula",
+      "title": "オイラーの式とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/euler-formula/READER-euler-formula.md",
+      "html": "pd/reader/euler-formula.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "no", "in-this-site": "yes", "howto": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "definition": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "sayings": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "in-this-site": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "open-questions": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "how-made": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "summary": {"value": "no", "note": "畳みはあるが「🚧 工事中」だけ（2026-12-29）"}
+      }
+    },
+    {
+      "id": "executive-functions",
+      "title": "能力とは：実行機能と作業記憶",
+      "type": "concept",
+      "src": "pd/knowledge/research/executive-functions/READER-executive-functions.md",
+      "html": "pd/reader/executive-functions.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "yes", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "no", "in-this-site": "yes", "howto": "yes", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "yes", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "definition": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "in-this-site": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "open-questions": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "summary": {"value": "no", "note": "畳みはあるが「🚧 工事中」だけ（2026-12-29）"}
+      }
+    },
+    {
+      "id": "fundamental-theorem-of-algebra",
+      "title": "代数学の基本定理とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/fundamental-theorem-of-algebra/READER-fundamental-theorem-of-algebra.md",
+      "html": "pd/reader/fundamental-theorem-of-algebra.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "no", "in-this-site": "yes", "howto": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "definition": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "sayings": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "in-this-site": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "open-questions": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "how-made": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "summary": {"value": "no", "note": "畳みはあるが「🚧 工事中」だけ（2026-12-29）"}
+      }
+    },
+    {
+      "id": "inseparable-abilities",
+      "title": "能力とは：思考・心理・身体知が分けられないところ",
+      "type": "concept",
+      "src": "pd/knowledge/research/inseparable-abilities/READER-inseparable-abilities.md",
+      "html": "pd/reader/inseparable-abilities.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "yes", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "no", "outline": "no", "definition": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "no", "in-this-site": "no", "howto": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "no", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "override": {}
+    },
+    {
+      "id": "intelligence-structure",
+      "title": "知能とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/intelligence-structure/READER-intelligence-structure.md",
+      "html": "pd/reader/intelligence-structure.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "yes", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "no", "in-this-site": "yes", "howto": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "yes", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "definition": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "in-this-site": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "open-questions": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "summary": {"value": "no", "note": "畳みはあるが「🚧 工事中」だけ（2026-12-29）"}
+      }
+    },
+    {
+      "id": "knowledge-boundaries",
+      "title": "知識の境目とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/knowledge-boundaries/READER-knowledge-boundaries.md",
+      "html": "pd/reader/knowledge-boundaries.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "no", "in-this-site": "yes", "howto": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "yes", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "definition": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "in-this-site": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "open-questions": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "summary": {"value": "no", "note": "畳みはあるが「🚧 工事中」だけ（2026-12-29）"}
+      }
+    },
+    {
+      "id": "life-drivers",
+      "title": "駆動源とは：人生の駆動源は、何として見られてきたか",
+      "type": "concept",
+      "src": "pd/knowledge/research/life-drivers/READER-life-drivers.md",
+      "html": "pd/reader/life-drivers.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "no", "in-this-site": "yes", "howto": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "definition": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "in-this-site": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "open-questions": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "summary": {"value": "no", "note": "畳みはあるが「🚧 工事中」だけ（2026-12-29）"}
+      }
+    },
+    {
+      "id": "love-history",
+      "title": "Love とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/love-history/READER-love-history.md",
+      "html": "pd/reader/love-history.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "yes", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "no", "in-this-site": "yes", "howto": "yes", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "yes"},
+      "override": {
+        "definition": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "in-this-site": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "open-questions": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "summary": {"value": "no", "note": "畳みはあるが「🚧 工事中」だけ（2026-12-29）"}
+      }
+    },
+    {
+      "id": "orthogonal-axis-tools",
+      "title": "直交する軸とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/orthogonal-axis-tools/READER-orthogonal-axis-tools.md",
+      "html": "pd/reader/orthogonal-axis-tools.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "no", "in-this-site": "yes", "howto": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "definition": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "in-this-site": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "how-made": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "summary": {"value": "no", "note": "畳みはあるが「🚧 工事中」だけ（2026-12-29）"}
+      }
+    },
+    {
+      "id": "rotation-multiplication",
+      "title": "回転の掛け算とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/rotation-multiplication/READER-rotation-multiplication.md",
+      "html": "pd/reader/rotation-multiplication.html",
+      "words": [],
+      "figure_now": "yes",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "yes", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "no", "in-this-site": "yes", "howto": "yes", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "definition": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "sayings": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "in-this-site": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "open-questions": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "how-made": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "sources": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "summary": {"value": "no", "note": "畳みはあるが「🚧 工事中」だけ（2026-12-29）"}
+      }
+    },
+    {
+      "id": "society-stages",
+      "title": "自我の発達段階とは：人類や社会に、発達段階はあるのか",
+      "type": "concept",
+      "src": "pd/knowledge/research/society-stages/READER-society-stages.md",
+      "html": "pd/reader/society-stages.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "no", "in-this-site": "yes", "howto": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "yes"},
+      "override": {
+        "definition": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "in-this-site": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "how-made": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"}
+      }
+    },
+    {
+      "id": "subtraction-kinds",
+      "title": "引き算とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/subtraction-kinds/READER-subtraction-kinds.md",
+      "html": "pd/reader/subtraction-kinds.html",
+      "words": [],
+      "figure_now": "yes",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "no", "in-this-site": "yes", "howto": "yes", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "definition": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "in-this-site": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "open-questions": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "how-made": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "summary": {"value": "no", "note": "畳みはあるが「🚧 工事中」だけ（2026-12-29）"}
+      }
+    },
+    {
+      "id": "thinking-dispositions",
+      "title": "能力とは：思考を動かす構えと体力",
+      "type": "concept",
+      "src": "pd/knowledge/research/thinking-dispositions/READER-thinking-dispositions.md",
+      "html": "pd/reader/thinking-dispositions.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "yes", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "yes", "five-stages": "no", "in-this-site": "yes", "howto": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "yes", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "definition": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "in-this-site": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "open-questions": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "summary": {"value": "no", "note": "畳みはあるが「🚧 工事中」だけ（2026-12-29）"}
+      }
+    },
+    {
+      "id": "unsupported-ability-models",
+      "title": "能力とは：広く知られたが、測定で残らなかった分け方",
+      "type": "concept",
+      "src": "pd/knowledge/research/unsupported-ability-models/READER-unsupported-ability-models.md",
+      "html": "pd/reader/unsupported-ability-models.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "yes", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "no", "in-this-site": "yes", "howto": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "yes", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "definition": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "in-this-site": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "open-questions": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "summary": {"value": "no", "note": "畳みはあるが「🚧 工事中」だけ（2026-12-29）"}
+      }
+    },
+    {
+      "id": "what-is-project-design",
+      "title": "プロジェクトデザインとは",
+      "type": "concept",
+      "src": "pd/knowledge/research/what-is-project-design/READER-what-is-project-design.md",
+      "html": "pd/reader/what-is-project-design.html",
+      "words": ["susumekata"],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "no", "in-this-site": "yes", "howto": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "open-questions": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-29）"},
+        "summary": {"value": "no", "note": "畳みはあるが「🚧 工事中」だけ（2026-12-29）"}
       }
     },
     {
