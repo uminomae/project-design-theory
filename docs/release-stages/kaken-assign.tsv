@@ -267,6 +267,7 @@ page	value	-	reader/value.html	感情処理の処理の段の語を定義する�
 page	acceptance	-	reader/acceptance.html	感情処理の処理の段の語を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	state-loop-guide	-	reader/state-loop-guide.html	心の状態遷移の案内（目次。行き先だけなので区分に当てない）
 page	state-loop	-	reader/state-loop.html	心の状態遷移の概念ページ（自作ライブラリ・下書き。読者に出すと決まってから区分を当てる）
+page	psyche-dynamics	-	reader/psyche-dynamics.html	力動の概念ページ（標準ライブラリ・工事中。読者に出すと決まってから区分を当てる）
 page	psyche-asis-loop	-	reader/psyche-asis-loop.html	心の現状分析手法で見た一つの事例の動きを見せるアダプタ（下書き。読者に出すと決まってから区分を当てる）
 page	self-acceptance	-	reader/self-acceptance.html	自己受容の概念ページ（標準ライブラリ・工事中。読者に出すと決まってから区分を当てる）
 page	just-feeling	-	reader/just-feeling.html	ただ感じるの概念ページ（標準ライブラリ・工事中の下書き。読者に出すと決まってから区分を当てる）

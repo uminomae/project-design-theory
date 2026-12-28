@@ -2200,6 +2200,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 力動とは（標準ライブラリ・工事中）。いくつもの力のせめぎ合いとして心を見る言葉の意味だけを持つ（2026-12-28）
+        ROOT / "knowledge/research/psyche-dynamics/READER-psyche-dynamics.md",
+        ROOT / "scripts/reader-psyche-dynamics-template.html",
+        ROOT / "reader/psyche-dynamics.html",
+        "flow",
+    ),
+    (
         # ただ感じるとは（標準ライブラリ・工事中の下書き）。感じることを、指さすことの手前で切り出す（2026-12-26）
         ROOT / "knowledge/research/just-feeling/READER-just-feeling.md",
         ROOT / "scripts/reader-just-feeling-template.html",
