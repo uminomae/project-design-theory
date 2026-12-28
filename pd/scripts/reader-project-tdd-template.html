@@ -11,7 +11,7 @@
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「テスト駆動開発を、広義のテスト駆動開発につなぐ」のページです。「テスト駆動開発」を、このサイトの「広義のテスト駆動開発」につなぐページ（工事中）。広義とは、決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方。作る前にテストがあるか、合うかを見分けるのがプログラムか人かで境界線を引き、狭義・受け入れ・問いが先・素朴の四つに名前を付けて並べる。狭義と受け入れは、合うかを決めるものが作る前に書いてある。問いが先は、確かめる問いだけが先にある。素朴は、書いたテストが先に無く、しっくり感で見分ける。素朴は広義の一種で、広義の言い換えではない。受け入れテスト駆動開発は業界で使われる名前、ほかの三つはこのサイトの仮の名前。どの種類をほかのページのどこへつなぐかは、まだ決めていない。境界線と分け方は Claude の案。
+この文書は「テスト駆動開発を、広義のテスト駆動開発につなぐ」のページです。「テスト駆動開発」を、このサイトの「広義のテスト駆動開発」につなぐページ（工事中）。広義とは、決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方。合う・合わないの基準がどこから来るかを軸に種類を並べ、軸での位置をそのまま名前にする。決めごとが基準、すでにある物が基準、人の判断が基準の三つ。業界で名前の付いた種類（受け入れテスト駆動開発など）は、見つけた範囲では、どれも決めごとが基準に入る。しっくり感で選ぶ進め方は、人の判断が基準に置く。三つの名前はこのサイトの仮の名前。どの種類をほかのページのどこへつなぐかは、まだ決めていない。軸の選び方と名前は Claude の案。
   文責は Claude。
   ============================================================================
 -->
@@ -36,28 +36,28 @@
     <meta name="pd-page-status" content="draft">
     <meta name="pd-knowledge-type" content="adapter">
     <meta name="pd-dita-type" content="concept">
-    <meta name="pd-dita-note" content="読む：テスト駆動開発の種類を見分ける境界線と、種類ごとの名前の説明。読み手が手順を行う形ではない">
+    <meta name="pd-dita-note" content="読む：テスト駆動開発の種類を並べる軸と、種類ごとの名前の説明。読み手が手順を行う形ではない">
     <meta name="pd-adapts-hub" content="広義のテスト駆動開発">
-    <meta name="pd-adapts-members" content="reader/test-driven-development.html | 受け入れテスト駆動開発 | 問いが先のテスト駆動開発 | 素朴なテスト駆動開発">
-    <meta name="pd-adapts-ground" content="same-word | テスト駆動開発という一つの語が、テストが先にあるものにも、先に無いものにも使われうるので、境界線を引いて名前で読み分ける">
+    <meta name="pd-adapts-members" content="reader/test-driven-development.html | すでにある物が基準のテスト駆動開発 | 人の判断が基準のテスト駆動開発">
+    <meta name="pd-adapts-ground" content="same-word | テスト駆動開発という一つの語が、合うかの基準が決めごとから来るものにも、人の判断から来るものにも使われうるので、基準の出どころで名前を付けて読み分ける">
     <title>テスト駆動開発を、広義のテスト駆動開発につなぐ | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/project-tdd.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
-    <meta name="description" content="「テスト駆動開発」を、このサイトの「広義のテスト駆動開発」につなぐページ（工事中）。広義とは、決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方。作る前にテストがあるか、合うかを見分けるのがプログラムか人かで境界線を引き、狭義・受け入れ・問いが先・素朴の四つに名前を付けて並べる。">
+    <meta name="description" content="「テスト駆動開発」を、このサイトの「広義のテスト駆動開発」につなぐページ（工事中）。広義とは、決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方。合う・合わないの基準がどこから来るかを軸に種類を並べ、軸での位置をそのまま名前にする。決めごとが基準、すでにある物が基準、人の判断が基準の三つ。">
     <meta property="og:title" content="テスト駆動開発を、広義のテスト駆動開発につなぐ">
-    <meta property="og:description" content="「テスト駆動開発」を、このサイトの「広義のテスト駆動開発」につなぐページ（工事中）。広義とは、決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方。作る前にテストがあるか、合うかを見分けるのがプログラムか人かで境界線を引き、狭義・受け入れ・問いが先・素朴の四つに名前を付けて並べる。">
+    <meta property="og:description" content="「テスト駆動開発」を、このサイトの「広義のテスト駆動開発」につなぐページ（工事中）。広義とは、決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方。合う・合わないの基準がどこから来るかを軸に種類を並べ、軸での位置をそのまま名前にする。決めごとが基準、すでにある物が基準、人の判断が基準の三つ。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/project-tdd.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/project-tdd.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="広義のテスト駆動開発と、四つの種類の図">
+    <meta property="og:image:alt" content="広義のテスト駆動開発と、三つの種類の図">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/project-tdd.png">
     <meta name="twitter:title" content="テスト駆動開発を、広義のテスト駆動開発につなぐ">
-    <meta name="twitter:description" content="「テスト駆動開発」を、このサイトの「広義のテスト駆動開発」につなぐページ（工事中）。広義とは、決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方。作る前にテストがあるか、合うかを見分けるのがプログラムか人かで境界線を引き、狭義・受け入れ・問いが先・素朴の四つに名前を付けて並べる。">
+    <meta name="twitter:description" content="「テスト駆動開発」を、このサイトの「広義のテスト駆動開発」につなぐページ（工事中）。広義とは、決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方。合う・合わないの基準がどこから来るかを軸に種類を並べ、軸での位置をそのまま名前にする。決めごとが基準、すでにある物が基準、人の判断が基準の三つ。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-28">
     <meta property="article:modified_time" content="<!--UPDATED-->">
@@ -74,8 +74,8 @@
         {
           "@type": "Article",
           "headline": "テスト駆動開発を、広義のテスト駆動開発につなぐ",
-          "description": "「テスト駆動開発」を、このサイトの「広義のテスト駆動開発」につなぐページ（工事中）。広義とは、決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方。作る前にテストがあるか、合うかを見分けるのがプログラムか人かで境界線を引き、狭義・受け入れ・問いが先・素朴の四つに名前を付けて並べる。",
-          "keywords": "テスト駆動開発, TDD, 広義のテスト駆動開発, 狭義のテスト駆動開発, 受け入れテスト駆動開発, テストオラクル, しっくり感, アダプタ, プロジェクトデザイン論",
+          "description": "「テスト駆動開発」を、このサイトの「広義のテスト駆動開発」につなぐページ（工事中）。広義とは、決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方。合う・合わないの基準がどこから来るかを軸に種類を並べ、軸での位置をそのまま名前にする。決めごとが基準、すでにある物が基準、人の判断が基準の三つ。",
+          "keywords": "テスト駆動開発, TDD, 広義のテスト駆動開発, 受け入れテスト駆動開発, テストオラクル, しっくり感, アダプタ, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/project-tdd.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/project-tdd.html",
           "inLanguage": "ja",
@@ -98,7 +98,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「テスト駆動開発を、広義のテスト駆動開発につなぐ」のページです。「テスト駆動開発」を、このサイトの「広義のテスト駆動開発」につなぐページ（工事中）。広義とは、決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方。作る前にテストがあるか、合うかを見分けるのがプログラムか人かで境界線を引き、狭義・受け入れ・問いが先・素朴の四つに名前を付けて並べる。</p>
+        <p>これは「テスト駆動開発を、広義のテスト駆動開発につなぐ」のページです。「テスト駆動開発」を、このサイトの「広義のテスト駆動開発」につなぐページ（工事中）。広義とは、決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方。合う・合わないの基準がどこから来るかを軸に種類を並べ、軸での位置をそのまま名前にする。決めごとが基準、すでにある物が基準、人の判断が基準の三つ。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">

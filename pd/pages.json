@@ -2992,7 +2992,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.014",
+   "version": "1.015",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
@@ -7857,7 +7857,7 @@
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.005",
+   "version": "1.006",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html"
@@ -7873,13 +7873,12 @@
     "hub": "広義のテスト駆動開発",
     "members": [
      "https://uminomae.github.io/project-design-theory/reader/test-driven-development.html",
-     "受け入れテスト駆動開発",
-     "問いが先のテスト駆動開発",
-     "素朴なテスト駆動開発"
+     "すでにある物が基準のテスト駆動開発",
+     "人の判断が基準のテスト駆動開発"
     ],
     "ground": {
      "kind": "same-word",
-     "note": "テスト駆動開発という一つの語が、テストが先にあるものにも、先に無いものにも使われうるので、境界線を引いて名前で読み分ける"
+     "note": "テスト駆動開発という一つの語が、合うかの基準が決めごとから来るものにも、人の判断から来るものにも使われうるので、基準の出どころで名前を付けて読み分ける"
     }
    }
   },
@@ -10545,7 +10544,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.003",
+   "version": "1.004",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",

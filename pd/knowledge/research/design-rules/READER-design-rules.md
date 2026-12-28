@@ -42,7 +42,7 @@
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトのデザインパターン：ファサード</span><span class="reader-linkcard__sub">何が大事かがまだ見えていないとき、一つずつ指し示し、線で結び、名前を付けて、入口になる言葉を見つけます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-pattern-facade.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="project-tdd.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">テスト駆動開発を、広義のテスト駆動開発につなぐ（🚧 工事中）</span><span class="reader-linkcard__sub">テストが先にあるか、何が見分けるかで、テスト駆動開発の種類に名前を付けて読み分けます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-tdd.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">テスト駆動開発を、広義のテスト駆動開発につなぐ（🚧 工事中）</span><span class="reader-linkcard__sub">合う・合わないの基準がどこから来るかで、テスト駆動開発の種類に名前を付けて読み分けます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-tdd.html</span></span>
 </a>
 </div>
 
