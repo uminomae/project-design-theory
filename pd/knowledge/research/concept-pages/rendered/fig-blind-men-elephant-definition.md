@@ -4,7 +4,7 @@
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「群盲象を評す」
 - 性質（属性）：「形」「成り立つ条件」
-- 操作（やり方）：「触れた所を、並べる」
+- 操作（やり方）：「食い違う答えを、並べる」
 - 区別するもの：「構造類似」
 - 制約：「目の見えないことを、知らないことと読まない」「答えを集めれば、全体になると読まない」「別々のものを、一つの対象だと決めてかからない」
 - 下位の組（言い方）：「『ウダーナ』」「『大般涅槃経』」「サックスの詩」「国語辞典」「このサイトの一旦の定義」
@@ -36,9 +36,9 @@
 <text class="uml-link__name" x="611.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">成り立つ条件 = どの見方も、同じ対象に触れている</text>
 </a>
 <line x1="593.9" y1="300" x2="1086.1" y2="300" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#やり方" aria-label="やり方「触れた所を、並べる」の章へ"><title>やり方「触れた所を、並べる」の章へ</title>
+<a class="uml-link" href="#やり方" aria-label="やり方「食い違う答えを、並べる」の章へ"><title>やり方「食い違う答えを、並べる」の章へ</title>
 <rect class="uml-link__hit" x="599.9" y="307" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="611.9" y="341" font-size="19" text-anchor="start" fill="#0f172a">触れた所を、並べる()</text>
+<text class="uml-link__name" x="611.9" y="341" font-size="19" text-anchor="start" fill="#0f172a">食い違う答えを、並べる()</text>
 </a>
 <a class="uml-link" href="structural-similarity.html" aria-label="構造類似のページへ"><title>構造類似のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>

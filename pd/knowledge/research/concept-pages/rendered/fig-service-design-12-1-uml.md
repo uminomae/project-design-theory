@@ -3,9 +3,9 @@
 - 図の種類：UML のクラスの箱の中に、操作を順に行う流れ（アクティビティ図）を描いたもの
 - ページの種類（ナレッジタイプ）：やり方（proc）
 - クラス：「サービス設計12箇条」
-- 操作：「1. いま、だれの側から考えているかを見る」「2. 知っていることと、推測を分ける」「3. まだ入れていない利用者を足す」「4. 推測を、ありうることに広げて、見に行く」「5. 課題に名前を付けて、確かめてもらう」
+- 操作：「1. 自分の側に気づき、利用者の側に立つ」「2. 知っていることと、推測を分ける」「3. まだ入れていない利用者を足す」「4. 推測を、ありうることに広げて、見に行く」「5. 課題に名前を付けて、確かめてもらう」
 - 行う人：「サービスを作る人」
-- 順に渡すもの：「気持ちとつながった推測」→「推測の一覧」→「利用者の一覧」→「ありうることの幅」→「名前の付いた課題」。一巡：知らない人や、違う困りごとが出た
+- 順に渡すもの：「二つの側からの推測」→「推測の一覧」→「利用者の一覧」→「ありうることの幅」→「名前の付いた課題」。一巡：知らない人や、違う困りごとが出た
 - 読み取り元：operations の印と、章・表
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -26,16 +26,16 @@
 <line x1="20" y1="68" x2="880" y2="68" stroke="#334155" stroke-width="2"/>
 <circle cx="84" cy="122" r="13" fill="#0f172a"/><path d="M84,135 V181 M78,172 L84,181 L90,172" fill="none" stroke="#334155" stroke-width="2"/><path d="M67.0,200 L84.0,183 L101.0,200 L84.0,217 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
 <path d="M101.0,200 H121.0 M112.0,194 L121.0,200 L112.0,206" fill="none" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="#1-いまだれの側から考えているかを見る" aria-label="「1. いま、だれの側から考えているかを見る」の章へ"><title>「1. いま、だれの側から考えているかを見る」の章へ</title>
+<a class="uml-link" href="#1-自分の側に気づき利用者の側に立つ" aria-label="「1. 自分の側に気づき、利用者の側に立つ」の章へ"><title>「1. 自分の側に気づき、利用者の側に立つ」の章へ</title>
 <rect x="123.0" y="141.0" width="174.5" height="118" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
-<text class="uml-link__name" x="210.3" y="184.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">1. いま、</text>
-<text class="uml-link__name" x="210.3" y="206.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">だれの側から考えて</text>
-<text class="uml-link__name" x="210.3" y="228.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">いるかを見る()</text>
+<text class="uml-link__name" x="210.3" y="184.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">1.</text>
+<text class="uml-link__name" x="210.3" y="206.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">自分の側に気づき、</text>
+<text class="uml-link__name" x="210.3" y="228.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">利用者の側に立つ()</text>
 </a>
 <path d="M297.5,200 H317.5 M308.5,194 L317.5,200 L308.5,206" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="319.5" y="168.0" width="96.0" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
-<text x="367.5" y="196.2" font-size="13" text-anchor="middle" fill="#0f172a">気持ちとつな</text>
-<text x="367.5" y="213.1" font-size="13" text-anchor="middle" fill="#0f172a">がった推測</text>
+<text x="367.5" y="195.7" font-size="15" text-anchor="middle" fill="#0f172a">二つの側か</text>
+<text x="367.5" y="215.2" font-size="15" text-anchor="middle" fill="#0f172a">らの推測</text>
 <path d="M415.5,200 H435.5 M426.5,194 L435.5,200 L426.5,206" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#2-知っていることと推測を分ける" aria-label="「2. 知っていることと、推測を分ける」の章へ"><title>「2. 知っていることと、推測を分ける」の章へ</title>
 <rect x="437.5" y="141.0" width="174.5" height="118" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
@@ -91,5 +91,5 @@
 <path d="M450.0,120 V144 M444.0,133 L450.0,144 L456.0,133" fill="none" stroke="#0f766e" stroke-width="1.6"/>
 <text x="464.0" y="139.0" font-size="15" fill="#0f766e">行う</text>
 </svg>
-<figcaption>第1条の手順と、つながるページ（手順の節から描いた図）</figcaption>
+<figcaption>第1条の手順。5 のあとは、次の検討に渡します（手順の節から描いた図）</figcaption>
 </figure>
