@@ -9,7 +9,7 @@
 
 <p class="reader-summary__title">概要</p>
 
-<p class="reader-lead"><span class="reader-lead__label">このページ</span>公開のページを、プログラムの部品にたとえて分けた種類を、ナレッジタイプと呼びます。種類は二つの層で付けます。層 1 は、サイトのどの部分か（置き場）。層 2 は、その中で何をするか（働き）です。全部の公開ページの頭に、HTML の印 <code>pd-knowledge-type</code>（層 2）と <code>pd-knowledge-place</code>（層 1）として書いています。親は<a href="site-architecture.html">このサイトのページの種類</a>です。</p>
+<p class="reader-lead"><span class="reader-lead__label">このページ</span>公開のページを、プログラムの部品にたとえて分けた種類を、ナレッジタイプと呼びます。種類は二つの層で付けます。層 1 は、サイトのどの部分か（置き場）。層 2 は、その中で何をするか（働き）です。全部の公開ページの頭に、HTML の印 <code>pd-knowledge-type</code>（層 2）と <code>pd-knowledge-place</code>（層 1）として書いています。親は<a href="site-architecture.html">ページの種類の案内</a>です。</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>ページがプログラムの部品なら、どの部品が多いのでしょうか。</p>
 

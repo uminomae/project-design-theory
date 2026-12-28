@@ -16,14 +16,14 @@
 <text class="uml-link__name" x="40" y="327" font-size="15" fill="#0f172a">プロジェクトとは</text>
 <path transform="translate(310 302) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="project-guides.html" aria-label="「プロジェクトを設計する人のためのガイド」のページへ"><title>「プロジェクトを設計する人のためのガイド」のページへ</title>
+<a class="uml-link" href="project-guides.html" aria-label="「プロジェクトのガイドの案内」のページへ"><title>「プロジェクトのガイドの案内」のページへ</title>
 <rect x="30" y="352" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text class="uml-link__name" x="40" y="381" font-size="13" fill="#0f172a">プロジェクトを設計する人のためのガイド</text>
+<text class="uml-link__name" x="40" y="381" font-size="15" fill="#0f172a">プロジェクトのガイドの案内</text>
 <path transform="translate(310 356) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="situation-analysis.html" aria-label="「プロジェクトの現状を、どう分析するか」のページへ"><title>「プロジェクトの現状を、どう分析するか」のページへ</title>
+<a class="uml-link" href="situation-analysis.html" aria-label="「プロジェクトの現状分析の案内」のページへ"><title>「プロジェクトの現状分析の案内」のページへ</title>
 <rect x="30" y="406" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text class="uml-link__name" x="40" y="435" font-size="13" fill="#0f172a">プロジェクトの現状を、どう分析するか</text>
+<text class="uml-link__name" x="40" y="435" font-size="15" fill="#0f172a">プロジェクトの現状分析の案内</text>
 <path transform="translate(310 410) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <a class="uml-link" href="what-is-project-design.html" aria-label="「プロジェクトデザインとは」のページへ"><title>「プロジェクトデザインとは」のページへ</title>

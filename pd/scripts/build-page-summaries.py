@@ -32,6 +32,7 @@ OUT = PD / "src/content/page-summaries.json"
 MAX_BLOCK = 320  # description で代えるときだけの上限
 SITE_URL = "https://uminomae.github.io/project-design-theory/"
 DEFAULT_OG = {"assets/ogp/home.jpg"}  # サイト共通の既定の og 画像（HOME のもの）は、ほかのページの小窓に出さない
+SHARE_OG = PD / "knowledge/research/site-about/share-ogp.json"  # 種類ごとの形で描いた画像の控え（share_ogp.py）。小窓の題と同じ字なので出さない（2026-12-28）
 STILL = re.compile(r"\.(?:png|jpe?g|webp|avif|svg)$", re.I)
 
 # 兄弟の探究の頭（サイトの根からの道 → ファイル）
@@ -133,7 +134,8 @@ def image_of(path: Path, src: str, title: str) -> dict:
     og = meta_property(src, "og:image")
     if og.startswith(SITE_URL):
         rel = og[len(SITE_URL):]
-        if rel not in DEFAULT_OG and STILL.search(rel) and site_file(rel).exists():
+        drawn = {f"assets/ogp/{k}.png" for k in json.loads(SHARE_OG.read_text(encoding="utf-8"))}
+        if rel not in DEFAULT_OG | drawn and STILL.search(rel) and site_file(rel).exists():
             return sized({"image": rel, "alt": meta_property(src, "og:image:alt") or title},
                          meta_property(src, "og:image:width"), meta_property(src, "og:image:height"))
     start = src.find("<article")

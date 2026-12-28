@@ -58,11 +58,8 @@
 <text x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">ビッグファイブ</text>
 <text x="238" y="311.0" font-size="15" text-anchor="start" fill="#334155">質問紙で測る主な分け方</text>
 <polyline points="230,318.0 476,318.0 540.0,318.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="abilities.html" aria-label="能力のページへ"><title>能力のページへ</title>
 <rect x="20" y="376" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">能力</text>
-<path transform="translate(210 380) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
+<text x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">能力</text>
 <text x="238" y="395.0" font-size="15" text-anchor="start" fill="#334155">テストで測る力はその一部</text>
 <polyline points="230,402.0 476,402.0 540.0,402.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <polyline points="840,504 840.0,484.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,468 L848.0,484.0 L832.0,484.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>

@@ -1,4 +1,4 @@
-# プロジェクトのデザインパターンを見るページ
+# プロジェクトのデザインパターンの案内
 
 <div class="reader-lead glow-card" id="spp-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が、ソフトウェアのデザインパターンを、プロジェクトの進め方を設計する方法として使う、やり方のページを並べ、どこから読むかを案内しています。</p>

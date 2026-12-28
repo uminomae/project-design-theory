@@ -178,7 +178,7 @@ pjdhiro は、元記事の中で、この二つの節をいちばん重要と見
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/about.html#ai-に読ませて使う">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトについて：AI に読ませて使う</span><span class="reader-linkcard__sub">サイトと原稿を AI に読み込ませ、見方と判断の基準を推論の前提に使う入口。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/about.html#ai-に読ませて使う</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトの案内：AI に読ませて使う</span><span class="reader-linkcard__sub">サイトと原稿を AI に読み込ませ、見方と判断の基準を推論の前提に使う入口。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/about.html#ai-に読ませて使う</span></span>
 </a>
 </div>
 
@@ -196,7 +196,7 @@ pjdhiro は、元記事の中で、この二つの節をいちばん重要と見
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/susumekata.html#コミュニケーションという分からない概念">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の入口 — 概論：一方で、コミュニケーションという、よく分からない概念がある</span><span class="reader-linkcard__sub">教科書どおりにはいかない所に、情報処理（記号情報処理）と並ぶ感情処理を置く節。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#コミュニケーションという分からない概念</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の案内 — 概論：一方で、コミュニケーションという、よく分からない概念がある</span><span class="reader-linkcard__sub">教科書どおりにはいかない所に、情報処理（記号情報処理）と並ぶ感情処理を置く節。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#コミュニケーションという分からない概念</span></span>
 </a>
 </div>
 
@@ -234,7 +234,7 @@ pjdhiro は、元記事の中で、この二つの節をいちばん重要と見
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/design-flow.html#作業の中の入れ子">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインのフロー：作業の中の入れ子</span><span class="reader-linkcard__sub">やり方そのものにもフィードバックする入れ子と、下の端の全体（システム）。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-flow.html#作業の中の入れ子</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインのフローの案内：作業の中の入れ子</span><span class="reader-linkcard__sub">やり方そのものにもフィードバックする入れ子と、下の端の全体（システム）。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-flow.html#作業の中の入れ子</span></span>
 </a>
 </div>
 
@@ -415,7 +415,7 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方 ノート集</span><span class="reader-linkcard__sub">プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方の案内</span><span class="reader-linkcard__sub">プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html</span></span>
 </a>
 </div>
 
