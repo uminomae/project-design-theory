@@ -3502,10 +3502,6 @@
   },
   "reader/peirce-love-abduction.html": {
    "title": "パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐ",
-   "image": "assets/ogp/peirce-love-abduction.png",
-   "alt": "パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐ — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
-   "w": 1200,
-   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -5209,7 +5205,7 @@
   },
   "translations/buckle-history-of-civilization-ja.html": {
    "title": "バックル『イギリス文明史』（1857）の、統計が示す規則性の所を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "バックル『イギリス文明史』（1857）の、統計が示す規則性の所を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5230,7 +5226,7 @@
   },
   "translations/carus-onslaught-on-necessity-ja.html": {
    "title": "ケーラス「パース氏の必然論への猛攻」を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ケーラス「パース氏の必然論への猛攻」を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5255,7 +5251,7 @@
   },
   "translations/clausius-art-der-bewegung-ja.html": {
    "title": "クラウジウス「熱と呼ぶ運動の種類について」（1857）を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "クラウジウス「熱と呼ぶ運動の種類について」（1857）を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5276,7 +5272,7 @@
   },
   "translations/clausius-bewegende-kraft-der-warme-ja.html": {
    "title": "クラウジウス「熱の動力について」（1850）を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "クラウジウス「熱の動力について」（1850）を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5297,7 +5293,7 @@
   },
   "translations/darwin-historical-sketch-ja.html": {
    "title": "ダーウィン「歴史的概略」（『種の起源』第 3 版の巻頭）を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ダーウィン「歴史的概略」（『種の起源』第 3 版の巻頭）を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5318,7 +5314,7 @@
   },
   "translations/darwin-wallace-1858-ja.html": {
    "title": "ダーウィンとウォレスのリンネ協会の論文（1858）を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ダーウィンとウォレスのリンネ協会の論文（1858）を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5339,7 +5335,7 @@
   },
   "translations/draper-intellectual-development-ja.html": {
    "title": "ドレイパー『ヨーロッパの知的発展の歴史』（1863）の第 10 章「東方の信仰の時代」を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ドレイパー『ヨーロッパの知的発展の歴史』（1863）の第 10 章「東方の信仰の時代」を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5360,7 +5356,7 @@
   },
   "translations/hamilton-philosophy-of-the-unconditioned-ja.html": {
    "title": "ハミルトン「無条件者の哲学について」（1829）を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ハミルトン「無条件者の哲学について」（1829）を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5381,7 +5377,7 @@
   },
   "translations/helmholtz-erhaltung-der-kraft-ja.html": {
    "title": "ヘルムホルツ『力の保存について』（1847）を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ヘルムホルツ『力の保存について』（1847）を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5402,7 +5398,7 @@
   },
   "translations/herapath-mathematical-physics-ja.html": {
    "title": "ヘラパス『数理物理学』（1847）の、気体の運動論の所を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ヘラパス『数理物理学』（1847）の、気体の運動論の所を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5423,7 +5419,7 @@
   },
   "translations/herschel-quetelet-probabilities-ja.html": {
    "title": "ハーシェル「ケトレーの確率論」（1850）を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ハーシェル「ケトレーの確率論」（1850）を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5444,7 +5440,7 @@
   },
   "translations/james-substance-and-shadow-ja.html": {
    "title": "ジェイムズ（父）『実体と影』の「創造的な愛」の所を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ジェイムズ（父）『実体と影』の「創造的な愛」の所を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5465,7 +5461,7 @@
   },
   "translations/kolliker-darwinsche-schopfungstheorie-ja.html": {
    "title": "ケリカー「ダーウィンの創造説について」（1864）を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ケリカー「ダーウィンの創造説について」（1864）を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5486,7 +5482,7 @@
   },
   "translations/kronig-theorie-der-gase-ja.html": {
    "title": "クレーニッヒ「気体の理論の大要」（1856）を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "クレーニッヒ「気体の理論の大要」（1856）を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5507,7 +5503,7 @@
   },
   "translations/mandeville-grumbling-hive-ja.html": {
    "title": "マンデヴィル『蜂の寓話』（1714）の詩「ぶつぶつ言う蜂の巣」を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "マンデヴィル『蜂の寓話』（1714）の詩「ぶつぶつ言う蜂の巣」を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5528,7 +5524,7 @@
   },
   "translations/mansel-limits-of-religious-thought-ja.html": {
    "title": "マンセル『宗教的思考の限界』（1858）の序文を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "マンセル『宗教的思考の限界』（1858）の序文を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5549,7 +5545,7 @@
   },
   "translations/maxwell-dynamical-theory-of-gases-ja.html": {
    "title": "マクスウェル「気体の動力学的理論の例解」（1860）を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "マクスウェル「気体の動力学的理論の例解」（1860）を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5570,7 +5566,7 @@
   },
   "translations/mill-examination-of-hamilton-ja.html": {
    "title": "ミル『ハミルトン哲学の検討』（1865）の第 VII 章を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ミル『ハミルトン哲学の検討』（1865）の第 VII 章を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5591,7 +5587,7 @@
   },
   "translations/naegeli-abstammungslehre-ja.html": {
    "title": "ネーゲリ『由来論の機械論的・生理学的理論』（1884）の、序論と内的な原因の所を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ネーゲリ『由来論の機械論的・生理学的理論』（1884）の、序論と内的な原因の所を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5612,7 +5608,7 @@
   },
   "translations/newcomb-political-economy-ja.html": {
    "title": "ニューカム『政治経済学原理』の利己心と慈善の所を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ニューカム『政治経済学原理』の利己心と慈善の所を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5633,7 +5629,7 @@
   },
   "translations/peirce-evolutionary-love-ja.html": {
    "title": "パース「進化的な愛」を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "パース「進化的な愛」を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5654,7 +5650,7 @@
   },
   "translations/peirce-glassy-essence-ja.html": {
    "title": "パース「人間のガラスのような本質」を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "パース「人間のガラスのような本質」を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5679,7 +5675,7 @@
   },
   "translations/peirce-law-of-mind-ja.html": {
    "title": "パース「心の法則」を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "パース「心の法則」を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5704,7 +5700,7 @@
   },
   "translations/quetelet-lettres-probabilites-ja.html": {
    "title": "ケトレー『確率論についての書簡』（1846）の、平均と誤差の所を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ケトレー『確率論についての書簡』（1846）の、平均と誤差の所を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5725,7 +5721,7 @@
   },
   "translations/rankine-mechanical-action-of-heat-ja.html": {
    "title": "ランキン「熱の力学的作用について」（1850）を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ランキン「熱の力学的作用について」（1850）を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5746,7 +5742,7 @@
   },
   "translations/thomson-heat-ja.html": {
    "title": "トムソン「熱」（『ブリタニカ百科事典』第 9 版・1880）を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "トムソン「熱」（『ブリタニカ百科事典』第 9 版・1880）を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5771,7 +5767,7 @@
   },
   "translations/weismann-significance-of-sexual-reproduction-ja.html": {
    "title": "ヴァイスマン「自然選択の理論における有性生殖の意味」（1886）を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ヴァイスマン「自然選択の理論における有性生殖の意味」（1886）を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5792,7 +5788,7 @@
   },
   "translations/william-james-self-ja.html": {
    "title": "ウィリアム・ジェームズの「I と Me」を、原典で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ウィリアム・ジェームズの「I と Me」を、原典で読む",
    "w": 1200,
    "h": 630,
