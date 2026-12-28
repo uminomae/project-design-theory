@@ -28,15 +28,24 @@ def judge(hold,press):
     """囚われと、圧（耐性・支えと比べた大きさ）だけから、状態の名前を出す"""
     if hold=='強い': return '守っている'
     return {'小さい':'いつも通り','迫る':'揺れている','続くが、収まる':'抱えている'}.get(press)
+WEIGHT=('ゆるい','中くらい','強い')
+def arrow_ok(q):
+    """変わっている矢印は、囚われが前よりゆるみ、前後の場面の値とつながること"""
+    (k,v),=q['矢印'].items(); a,b=(WEIGHT.index(x) for x in v['判定']); hold=[WEIGHT.index(s['判定'][0]) for s in q['場面'].values()]; i=q['図']['arrowcol']
+    return b<a and hold[i-1]==a and (i>=len(hold) or hold[i]==b)
+def shown(q): return [s for s in q['場面'] if s not in q['図'].get('省く',[])]
 def cases():
     D=json.loads(SRC.read_text(encoding='utf-8'))
     for n,q in D['事例'].items():
         for k,v in list(q['場面'].items())+list(q['矢印'].items()):
             if [p for p in v if p!='判定']!=list(PROPS) or not all(v[p] for p in PROPS): sys.exit(f'{n}・{k}：五つのプロパティがそろっていない')
-            if '判定' in v and judge(*v['判定']) is None: sys.exit(f'{n}・{k}：名前の付かない組')
+        for k,v in q['場面'].items():
+            if judge(*v['判定']) is None: sys.exit(f'{n}・{k}：名前の付かない組')
+        if not arrow_ok(q): sys.exit(f'{n}：矢印の囚われが、ゆるむ向きでないか、前後の場面とつながらない')
+        if set(q['図'].get('省く',[]))-set(q['場面']): sys.exit(f'{n}：省く場面の名が、正本に無い')
     return D
 def draw(q):
-    d=q['図']; P=d['id']; tab,arr=q['場面'],q['矢印']; scenes=list(tab); A=list(arr)[0]
+    d=q['図']; P=d['id']; tab,arr=q['場面'],q['矢印']; scenes=shown(q); A=list(arr)[0]
     name=[judge(*tab[s]['判定']) for s in scenes]
     if len(scenes)+(1 if d.get('open') else 0)!=len(d['steps']): sys.exit('丸の数が、正本の場面の数と合わない')
     pa=lambda q,c,w,dash='':f'<path d="{q}" fill="none" stroke="{c}" stroke-width="{w}"'+(f' stroke-dasharray="{dash}"' if dash else '')+f' marker-end="url(#{P}{c[1:]})"/>'
@@ -59,7 +68,7 @@ def draw(q):
             L.append(pa(f"M{tx+4:.0f},{ty:.0f} Q{cx:.0f},{cy:.0f} {ex:.0f},{ey:.0f}",RUST,8 if last else 5,'14 7' if last else '10 6'))
             fx,fy=s.get('fat',[8,-84]); T+=block(tx+fx,ty+fy,['変わっている' if last else 'Falling']+s['falling'],RUST,'start')
     X=d['cols']; ends=X[1:]+[1262]; heads=[name[i] for i in range(len(scenes))]; colsrc=[tab[s] for s in scenes]
-    pos=d['arrowcol']; heads.insert(pos,'→ 変わっている'); colsrc.insert(pos,arr[A])
+    pos=sum(s in scenes for s in list(tab)[:d['arrowcol']]); heads.insert(pos,'→ 変わっている'); colsrc.insert(pos,arr[A])
     if len(X)!=len(heads): sys.exit('列の数が合わない')
     H=[22,22,38,38,38,38]; ys=[TOP]
     for h in H: ys.append(ys[-1]+h)
@@ -89,7 +98,7 @@ def draw(q):
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="{FONT}" role="img" aria-label="{alt}"><rect width="1280" height="720" fill="{W}"/><defs>{ms}</defs>'+'\n'.join(C+L+B+T)+'</svg>'
 def narrow(q):
     """狭い版。上から下へ、丸と矢印だけを並べる（五つのプロパティは、図の下の表で読む）"""
-    d=q['図']; P=d['id']+'n'; scenes=list(q['場面']); name=[judge(*q['場面'][s]['判定']) for s in scenes]; st=d['steps']; X=66; r=38; y=96; gap=226; b=[]
+    d=q['図']; P=d['id']+'n'; scenes=shown(q); name=[judge(*q['場面'][s]['判定']) for s in scenes]; st=d['steps']; X=66; r=38; y=96; gap=226; b=[]
     j=lambda v:''.join(v)
     b+=[t(12,28,d['title'],18,INK,True,'start',False),t(12,50,'上から下へ、目標に向かう',14,MID,False,'start',False)]
     for k,s in enumerate(st):
