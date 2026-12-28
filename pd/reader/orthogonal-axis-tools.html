@@ -53,7 +53,7 @@
     <meta name="twitter:title" content="直交する軸とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-27">
-    <meta property="article:modified_time" content="2026-12-23">
+    <meta property="article:modified_time" content="2026-12-28">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -73,7 +73,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/orthogonal-axis-tools.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-27",
-          "dateModified": "2026-12-23",
+          "dateModified": "2026-12-28",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "自然対数"}, {"@type": "Thing", "name": "直交"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -98,14 +98,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-23<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-28<br>
                 最終レビュー：全体：ChatGPT（GPT-6.2 Astra）・2026-12-01・<a href="https://github.com/uminomae/project-design-theory/blob/f85f986ae9d15f2a00cd0550f7cbf97f4bef71d1/pd/knowledge/research/orthogonal-axis-tools/READER-orthogonal-axis-tools.md">ver. 1.005</a>／差分だけ：ChatGPT（GPT-6.2 Astra）・2026-12-22・<a href="https://github.com/uminomae/project-design-theory/compare/a0b4b4039497...bf0acb292266">ver. 1.035→1.036 の変わった所</a>（「どう定義されてきたか」の章だけ）。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/orthogonal-axis-tools/READER-orthogonal-axis-tools.md">GitHub の原稿</a><br>
                 注記：このページは、pjdhiro が Claude に依頼して作りました。<b>pjdhiro のチェックは入っていません。</b>プロンプト一つで一度に出した文章と、品質は変わりません。
             </div>
             <header class="reader-hero">
-                <h1>直交する軸とは <span class="reader-version" data-reader-version="1.038" title="版。直すたびに 0.001 上がります">ver. 1.038</span></h1>
+                <h1>直交する軸とは <span class="reader-version" data-reader-version="1.039" title="版。直すたびに 0.001 上がります">ver. 1.039</span></h1>
                 <p class="reader-subtitle">自然対数と e は、はじめから円の平面と直交する軸を扱う道具だったのか</p>
             </header>
             <article class="reader-article prose-block">
@@ -123,6 +123,7 @@
 <li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
 <li>クラス：「直交する軸」</li>
 <li>性質（属性）：「扱う道具」「直交の定義」</li>
+<li>つながり（関連）：「オイラーの式」「回転の掛け算」</li>
 <li>制約：「位置と運動量の対を、直交と読まない（シンプレクティックの対）」「ミンコフスキーの直交を、教科書の内積の直交と同じものと読まない（自分自身と直交する 0 でないベクトルがある）」</li>
 <li>下位の組（直交の意味）：「ふつう（ユークリッド）の直交」「時間と空間（ミンコフスキー）の直交」「関数どうしの直交」</li>
 <li>読み取り元：ページに置いた class の印</li>
@@ -133,38 +134,52 @@
 <p class="fig-title"><b>直交する軸のクラス図</b> <a class="info-i" href="#fig-orthogonal-axis-tools-definition-props" aria-label="直交する軸のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-orthogonal-axis-tools-definition" data-zoom data-zoom-title="直交する軸のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 592" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「直交する軸」のクラスがあります。性質は、「扱う道具」（虚軸のほかにも、いくつもある）、「直交の定義」（隣り合う角が等しい（ユークリッド）・内積が 0（線形代数））です。下位の組「直交の意味」に、「ふつう（ユークリッド）の直交」「時間と空間（ミンコフスキー）の直交」「関数どうしの直交」が並びます。読み違えを止める二つの制約の注があります：「位置と運動量の対を、直交と読まない（シンプレクティックの対）」「ミンコフスキーの直交を、教科書の内積の直交と同じものと読まない（自分自身と直交する 0 でないベクトルがある）」。">
-<rect width="1200" height="592" fill="#ffffff"/>
-<rect x="300.0" y="110" width="600" height="214" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">直交する軸</text>
-<rect x="300.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="375.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
-<text x="375.0" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="375.0,70 375.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M367.0,94.0 L375.0,110 L383.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="385.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="300.0" y1="178" x2="900.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="318.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">扱う道具 = 虚軸のほかにも、いくつもある</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 592" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「直交する軸」のクラスがあります。性質は、「扱う道具」（虚軸のほかにも、いくつもある）、「直交の定義」（隣り合う角が等しい（ユークリッド）・内積が 0（線形代数））です。下位の組「直交の意味」に、「ふつう（ユークリッド）の直交」「時間と空間（ミンコフスキー）の直交」「関数どうしの直交」が並びます。つながりの線が、「オイラーの式」（速さ 1 で回る動き）、「回転の掛け算」（直角を生むもの）へ伸びます。読み違えを止める二つの制約の注があります：「位置と運動量の対を、直交と読まない（シンプレクティックの対）」「ミンコフスキーの直交を、教科書の内積の直交と同じものと読まない（自分自身と直交する 0 でないベクトルがある）」。">
+<rect width="1440" height="592" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="214" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">直交する軸</text>
+<rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="615.0" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<text x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">扱う道具 = 虚軸のほかにも、いくつもある</text>
 <a class="uml-link" href="#直交する軸はどう定義されてきたか" aria-label="性質「直交の定義」の章へ"><title>性質「直交の定義」の章へ</title>
-<rect class="uml-link__hit" x="306.0" y="241" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="318.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">直交の定義 = 隣り合う角が等しい（ユークリッド）・内積が</text>
-<text class="uml-link__name" x="318.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">0（線形代数）</text>
+<rect class="uml-link__hit" x="546.0" y="241" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">直交の定義 = 隣り合う角が等しい（ユークリッド）・内積が</text>
+<text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">0（線形代数）</text>
 </a>
-<polyline points="600,360 600.0,340.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M600,324 L608.0,340.0 L592.0,340.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="612" y="352" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 直交の意味</text>
-<line x1="330.0" y1="360" x2="870.0" y2="360" stroke="#6d28d9" stroke-width="2"/>
-<line x1="330.0" y1="360" x2="330.0" y2="394" stroke="#6d28d9" stroke-width="2"/>
-<rect x="210.0" y="394" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="330.0" y="429" font-size="15" text-anchor="middle" fill="#0f172a">ふつう（ユークリッド）の直交</text>
-<line x1="600.0" y1="360" x2="600.0" y2="394" stroke="#6d28d9" stroke-width="2"/>
-<rect x="480.0" y="394" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="600.0" y="429" font-size="12" text-anchor="middle" fill="#0f172a">時間と空間（ミンコフスキー）の直交</text>
-<line x1="870.0" y1="360" x2="870.0" y2="394" stroke="#6d28d9" stroke-width="2"/>
-<rect x="750.0" y="394" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="870.0" y="429" font-size="17" text-anchor="middle" fill="#0f172a">関数どうしの直交</text>
-<path class="uml-link__edge" d="M20 484H1168L1180 496V572H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1168 484V496H1180" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<a class="uml-link" href="euler-formula.html" aria-label="オイラーの式のページへ"><title>オイラーの式のページへ</title>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">オイラーの式</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">速さ 1 で回る動き</text>
+<polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="rotation-multiplication.html" aria-label="回転の掛け算のページへ"><title>回転の掛け算のページへ</title>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">回転の掛け算</text>
+<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">直角を生むもの</text>
+<polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="840,360 840.0,340.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,324 L848.0,340.0 L832.0,340.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="352" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 直交の意味</text>
+<line x1="570.0" y1="360" x2="1110.0" y2="360" stroke="#6d28d9" stroke-width="2"/>
+<line x1="570.0" y1="360" x2="570.0" y2="394" stroke="#6d28d9" stroke-width="2"/>
+<rect x="450.0" y="394" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="570.0" y="429" font-size="15" text-anchor="middle" fill="#0f172a">ふつう（ユークリッド）の直交</text>
+<line x1="840.0" y1="360" x2="840.0" y2="394" stroke="#6d28d9" stroke-width="2"/>
+<rect x="720.0" y="394" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="840.0" y="429" font-size="12" text-anchor="middle" fill="#0f172a">時間と空間（ミンコフスキー）の直交</text>
+<line x1="1110.0" y1="360" x2="1110.0" y2="394" stroke="#6d28d9" stroke-width="2"/>
+<rect x="990.0" y="394" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1110.0" y="429" font-size="17" text-anchor="middle" fill="#0f172a">関数どうしの直交</text>
+<path class="uml-link__edge" d="M20 484H1408L1420 496V572H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 484V496H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="518" font-size="17" text-anchor="start" fill="#0f172a">{位置と運動量の対を、直交と読まない（シンプレクティックの対）}</text>
 <text x="36" y="550" font-size="17" text-anchor="start" fill="#0f172a">{ミンコフスキーの直交を、教科書の内積の直交と同じものと読まない（自分自身と直交する 0 でないベクトルがある）}</text>
-<polyline points="900.0,304 1192,304 1192,528.0 1180,528.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1140.0,304 1432,304 1432,528.0 1420,528.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>直交する軸を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -320,7 +335,7 @@ for (const t of [2, 5, 10]) {
 
 
 <p><a id="oa-role"></a>円にも双曲線にも e が出てくるなら、直交する軸を立てているのは e なのでしょうか。e と i が、それぞれ何をしているかを分けて見ます。</p>
-<p><span class="step-mark step-mark--math">数学では</span>e<sup>iθ</sup> を θ で微分すると、i e<sup>iθ</sup> になります。動く向きは、今の位置に i を掛けた向き、つまり位置から 90 度回した向きで、速さは 1 です。e<sup>iθ</sup> は、単位円の上を速さ 1 で回ります。</p>
+<p><span class="step-mark step-mark--math">数学では</span>e<sup>iθ</sup> を θ で微分すると、i e<sup>iθ</sup> になります。動く向きは、今の位置に <a href="rotation-multiplication.html">i を掛けた</a>向き、つまり位置から 90 度回した向きで、速さは 1 です。e<sup>iθ</sup> は、<a href="euler-formula.html">単位円の上を速さ 1 で回ります</a>。</p>
 <p>底を b（b &gt; 0、b ≠ 1）に替えると、b<sup>iθ</sup> = e<sup>iθ ln b</sup> になります（主値で取ったとき）。これも単位円の上を回りますが、速さは |ln b| です。左回りに速さ 1 で回る底は、e だけです（1/e は、逆回りに速さ 1 で回ります）。</p>
 <p>e<sup>x + iy</sup> = e<sup>x</sup> · e<sup>iy</sup> と分けると、実の向き x は大きさの伸び縮みに、虚の向き y は回転になります。二つは、直交する二本の軸の上で、別々に働きます。ただし、大きさと回転にこう分かれることは、どの底 c &gt; 0（c ≠ 1）でも起きます。c<sup>x + iy</sup> = c<sup>x</sup> · c<sup>iy</sup> と分かれ、回る角が y ln c になるだけです。</p>
 <p>対数は掛け算を足し算に替える、片対数のグラフで指数の曲線が直線になる、という一般によく知られた働きも、底が 2 でも 10 でも成り立ちます。底の違いは、定数倍だけです。e だけに起きるのは、目盛がちょうど 1 にそろうことです（eˣ の傾きが x = 0 でちょうど 1）。円の上を回る速さが 1 になることも、双曲線の角が u = ln t になることも、同じ「目盛が 1 にそろう」ことの表れです。</p>

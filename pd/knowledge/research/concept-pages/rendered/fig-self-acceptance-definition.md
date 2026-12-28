@@ -4,6 +4,7 @@
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「自己受容」
 - 性質（属性）：「受け入れるもの」「このサイトが思い描くもの」「不安（成熟した受容として定義するとき）」
+- この概念を部分に持つもの（集約の全体）：「心理的ウェルビーイング」（六つの面の一つ）
 - つながり（関連）：「受容」「自己実現」
 - 区別するもの：「自尊心」
 - 制約：「自信があることを、自己受容と読まない」
@@ -17,8 +18,8 @@
 <p class="fig-title"><b>自己受容のクラス図</b> <a class="info-i" href="#fig-self-acceptance-definition-props" aria-label="自己受容のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-self-acceptance-definition" data-zoom data-zoom-title="自己受容のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 640" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「自己受容」のクラスがあります。性質は、「受け入れるもの」（良い面も悪い面も含めた、ありのままの自分）、「このサイトが思い描くもの」（見かけや頭の中だけでなく、腹に落ちている）、「不安（成熟した受容として定義するとき）」（出ても、共にいられる）です。下位の組「自己受容を何と見るか」に、「気づきがひとまとまりになること」「低い評価を認めること」「良い面も悪い面も認めること」「姿勢や過程」が並びます。つながりの線が、「受容」（自分に向く受容）、「自己実現」（最初の位置に置かれる）へ伸びます。区別の線が、「自尊心」（自分を高く評価すること）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「自信があることを、自己受容と読まない」。">
-<rect width="1440" height="640" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 650" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「自己受容」のクラスがあります。性質は、「受け入れるもの」（良い面も悪い面も含めた、ありのままの自分）、「このサイトが思い描くもの」（見かけや頭の中だけでなく、腹に落ちている）、「不安（成熟した受容として定義するとき）」（出ても、共にいられる）です。下位の組「自己受容を何と見るか」に、「気づきがひとまとまりになること」「低い評価を認めること」「良い面も悪い面も認めること」「姿勢や過程」が並びます。つながりの線が、「受容」（自分に向く受容）、「自己実現」（最初の位置に置かれる）へ伸びます。全体の「心理的ウェルビーイング」から、部分の線が届きます。区別の線が、「自尊心」（自分を高く評価すること）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「自信があることを、自己受容と読まない」。">
+<rect width="1440" height="650" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="294" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">自己受容</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -41,24 +42,31 @@
 <text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">不安（成熟した受容として定義するとき） = 出ても、</text>
 <text class="uml-link__name" x="558.0" y="379" font-size="19" text-anchor="start" fill="#0f172a">共にいられる</text>
 </a>
+<a class="uml-link" href="psychological-well-being.html" aria-label="心理的ウェルビーイングのページへ"><title>心理的ウェルビーイングのページへ</title>
+<rect x="20" y="98.0" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="131.0" font-size="14" text-anchor="middle" fill="#0f172a">心理的ウェルビーイング</text>
+<path transform="translate(210 102.0) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="256" y="117.0" font-size="15" text-anchor="start" fill="#334155">六つの面の一つとして持つ</text>
+<polyline points="254,124.0 476,124.0 540.0,124.0" fill="none" stroke="#15803d" stroke-width="2"/><path d="M230,124.0 L242,116.0 L254,124.0 L242,132.0 Z" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
 <a class="uml-link" href="acceptance.html" aria-label="受容のページへ"><title>受容のページへ</title>
-<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">受容</text>
-<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="182.0" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="215.0" font-size="20" text-anchor="middle" fill="#0f172a">受容</text>
+<path transform="translate(210 186.0) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">自分に向く受容</text>
-<polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="238" y="201.0" font-size="15" text-anchor="start" fill="#334155">自分に向く受容</text>
+<polyline points="230,208.0 476,208.0 540.0,208.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="self-realization.html" aria-label="自己実現のページへ"><title>自己実現のページへ</title>
-<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">自己実現</text>
-<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="266.0" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="299.0" font-size="20" text-anchor="middle" fill="#0f172a">自己実現</text>
+<path transform="translate(210 270.0) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">最初の位置に置かれる</text>
-<polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">自尊心</text>
-<text x="256" y="227.0" font-size="14" text-anchor="start" fill="#334155">«区別» 自分を高く評価すること</text>
-<polyline points="540.0,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<text x="238" y="285.0" font-size="15" text-anchor="start" fill="#334155">最初の位置に置かれる</text>
+<polyline points="230,292.0 476,292.0 540.0,292.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<rect x="20" y="350.0" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="383.0" font-size="20" text-anchor="middle" fill="#0f172a">自尊心</text>
+<text x="256" y="369.0" font-size="14" text-anchor="start" fill="#334155">«区別» 自分を高く評価すること</text>
+<polyline points="540.0,376.0 476,376.0 230,376.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,368.0 L230,376.0 L246.0,384.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1195.0 40H1408.0L1420.0 52V84H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1307.0" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
@@ -69,32 +77,32 @@
 <text class="uml-link__name" x="1307.0" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
 </a>
 <polyline points="1140.0,154 1169.0,154 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<polyline points="840,440 840.0,420.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,404 L848.0,420.0 L832.0,420.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="432" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 自己受容を何と見るか</text>
-<line x1="435.0" y1="440" x2="1245.0" y2="440" stroke="#6d28d9" stroke-width="2"/>
-<line x1="435.0" y1="440" x2="435.0" y2="474" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,450.0 840.0,420.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,404 L848.0,420.0 L832.0,420.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="442.0" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 自己受容を何と見るか</text>
+<line x1="435.0" y1="450.0" x2="1245.0" y2="450.0" stroke="#6d28d9" stroke-width="2"/>
+<line x1="435.0" y1="450.0" x2="435.0" y2="484.0" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#自己受容はこれまでどう言われてきたか" aria-label="「気づきがひとまとまりになること」の章へ"><title>「気づきがひとまとまりになること」の章へ</title>
-<rect x="315.0" y="474" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="435.0" y="509" font-size="14" text-anchor="middle" fill="#0f172a">気づきがひとまとまりになること</text>
+<rect x="315.0" y="484.0" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="435.0" y="519.0" font-size="14" text-anchor="middle" fill="#0f172a">気づきがひとまとまりになること</text>
 </a>
-<line x1="705.0" y1="440" x2="705.0" y2="474" stroke="#6d28d9" stroke-width="2"/>
+<line x1="705.0" y1="450.0" x2="705.0" y2="484.0" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#自己受容はこれまでどう言われてきたか" aria-label="「低い評価を認めること」の章へ"><title>「低い評価を認めること」の章へ</title>
-<rect x="585.0" y="474" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="705.0" y="509" font-size="17" text-anchor="middle" fill="#0f172a">低い評価を認めること</text>
+<rect x="585.0" y="484.0" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="705.0" y="519.0" font-size="17" text-anchor="middle" fill="#0f172a">低い評価を認めること</text>
 </a>
-<line x1="975.0" y1="440" x2="975.0" y2="474" stroke="#6d28d9" stroke-width="2"/>
+<line x1="975.0" y1="450.0" x2="975.0" y2="484.0" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#自己受容はこれまでどう言われてきたか" aria-label="「良い面も悪い面も認めること」の章へ"><title>「良い面も悪い面も認めること」の章へ</title>
-<rect x="855.0" y="474" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="975.0" y="509" font-size="16" text-anchor="middle" fill="#0f172a">良い面も悪い面も認めること</text>
+<rect x="855.0" y="484.0" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="975.0" y="519.0" font-size="16" text-anchor="middle" fill="#0f172a">良い面も悪い面も認めること</text>
 </a>
-<line x1="1245.0" y1="440" x2="1245.0" y2="474" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1245.0" y1="450.0" x2="1245.0" y2="484.0" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#自己受容はこれまでどう言われてきたか" aria-label="「姿勢や過程」の章へ"><title>「姿勢や過程」の章へ</title>
-<rect x="1125.0" y="474" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1245.0" y="509" font-size="17" text-anchor="middle" fill="#0f172a">姿勢や過程</text>
+<rect x="1125.0" y="484.0" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1245.0" y="519.0" font-size="17" text-anchor="middle" fill="#0f172a">姿勢や過程</text>
 </a>
-<path class="uml-link__edge" d="M20 564H1408L1420 576V620H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 564V576H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="598" font-size="17" text-anchor="start" fill="#0f172a">{自信があることを、自己受容と読まない}</text>
-<polyline points="1140.0,384 1432,384 1432,592.0 1420,592.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 574.0H1408L1420 586.0V630.0H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 574.0V586.0H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="608.0" font-size="17" text-anchor="start" fill="#0f172a">{自信があることを、自己受容と読まない}</text>
+<polyline points="1140.0,384 1432,384 1432,602.0 1420,602.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>自己受容を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

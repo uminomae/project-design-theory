@@ -154,7 +154,9 @@ for (const t of [2, 5, 10]) {
 
 <a id="oa-role"></a>円にも双曲線にも e が出てくるなら、直交する軸を立てているのは e なのでしょうか。e と i が、それぞれ何をしているかを分けて見ます。
 
-<span class="step-mark step-mark--math">数学では</span>e<sup>iθ</sup> を θ で微分すると、i e<sup>iθ</sup> になります。動く向きは、今の位置に i を掛けた向き、つまり位置から 90 度回した向きで、速さは 1 です。e<sup>iθ</sup> は、単位円の上を速さ 1 で回ります。
+<span class="step-mark step-mark--math">数学では</span>e<sup>iθ</sup> を θ で微分すると、i e<sup>iθ</sup> になります。動く向きは、今の位置に [i を掛けた](rotation-multiplication.html)向き、つまり位置から 90 度回した向きで、速さは 1 です。e<sup>iθ</sup> は、[単位円の上を速さ 1 で回ります](euler-formula.html)。
+<!--UML:assoc オイラーの式 | 速さ 1 で回る動き-->
+<!--UML:assoc 回転の掛け算 | 直角を生むもの-->
 
 底を b（b > 0、b ≠ 1）に替えると、b<sup>iθ</sup> = e<sup>iθ ln b</sup> になります（主値で取ったとき）。これも単位円の上を回りますが、速さは |ln b| です。左回りに速さ 1 で回る底は、e だけです（1/e は、逆回りに速さ 1 で回ります）。
 
