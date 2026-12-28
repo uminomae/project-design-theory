@@ -1,0 +1,9 @@
+{
+  "about": "試しの組。三本は農学・生態学の原典、control は五段階に当たらないはずの対照。pages は PDF の頁",
+  "items": [
+    {"id": "t1", "file": "D12_clements_1916_plant-succession.pdf", "pages": [[21, 29], [166, 190]]},
+    {"id": "t2", "file": "D12_gleason_1926_individualistic-concept.pdf", "pages": [[2, 21]]},
+    {"id": "t3", "file": "D12_bestelmeyer_2017_state-and-transition-models.pdf", "pages": [[1, 36]], "cut_after": ["^\\s*References\\s*$"]},
+    {"id": "t4", "file": "D28_bernardet-et-al_2019_lma-reliability.pdf", "pages": [[1, 21]], "cut_after": ["^\\s*Supporting information\\s*$", "^\\s*References\\s*$"], "control": true}
+  ]
+}
