@@ -200,7 +200,7 @@ A case of pjdhiro's way of layering several ways of seeing when analyzing the pr
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="psyche-asis-en.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">People Side of Current State Analysis: Five Views of the Mind</span><span class="reader-linkcard__sub">Initializing, merging, matching, splitting into factors, modeling. A case of pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">People Side of Current State Analysis: Five Views of the Mind</span><span class="reader-linkcard__sub">Initializing, merging, matching, splitting into factors, looking at the dynamics. A case of pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
 </a>
 </div>
 
@@ -362,7 +362,7 @@ Finance and accounting are tools that measure value with the yardstick of money.
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="psyche-asis-en.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">People Side of Current State Analysis: Five Views of the Mind</span><span class="reader-linkcard__sub">Initializing, merging, matching, splitting into factors, modeling. A case of pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">People Side of Current State Analysis: Five Views of the Mind</span><span class="reader-linkcard__sub">Initializing, merging, matching, splitting into factors, looking at the dynamics. A case of pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
 </a>
 </div>
 

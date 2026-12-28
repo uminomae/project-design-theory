@@ -232,10 +232,10 @@ HOME の流れの図で、作業の箱は、はじめ「構想する」「設計
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="design-rules.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインの方法のデザイン</span><span class="reader-linkcard__sub">方法を作るときと、作り直すときに使うものを集めた目次。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-rules.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインの方法の案内</span><span class="reader-linkcard__sub">方法を作るときと、作り直すときに使うものを集めた目次。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-rules.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="situation-analysis.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトの現状を、どう分析するか</span><span class="reader-linkcard__sub">As-Is/To-Be 分析を含む、現状を分析する手法の一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/situation-analysis.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトの現状分析の案内</span><span class="reader-linkcard__sub">As-Is/To-Be 分析を含む、現状を分析する手法の一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/situation-analysis.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="method-design.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトの進め方をデザインする</span><span class="reader-linkcard__sub">作るものと並べて、進め方そのものをデザインするやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/method-design.html</span></span>
@@ -262,6 +262,6 @@ HOME の流れの図で、作業の箱は、はじめ「構想する」「設計
 
 <details><summary>出典</summary>
 
-As-Is/To-Be 分析の来歴の出典は、「[プロジェクトの現状を、どう分析するか](situation-analysis.html#sa-asis-tobe)」にあります。
+As-Is/To-Be 分析の来歴の出典は、「[プロジェクトの現状分析の案内](situation-analysis.html#sa-asis-tobe)」にあります。
 
 </details>

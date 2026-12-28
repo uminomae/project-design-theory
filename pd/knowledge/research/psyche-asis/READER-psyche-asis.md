@@ -8,24 +8,24 @@
 <p>このページは、pjdhiro の見方を Claude がまとめ、目の前の人や自分の心のいまを、pjdhiro が五つの見方で見るやり方を、一つの事例として書いています。</p>
 <p>問い：人の心のいまの状態を、pjdhiro はどう見ているのでしょうか。</p>
 <p>今のところの答え：初期化する・溶け込むなどの五つの見方を、重ねて使います。</p>
-<p>骨格：初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化するを一章ずつ見て、狙いと使うときの注意、対処に役立つページへ進みます。</p>
+<p>骨格：初期化する・溶け込む・照らし合わせる・要因に分ける・力動で見るを一章ずつ見て、狙いと使うときの注意、対処に役立つページへ進みます。</p>
 </div>
 
 SWOT や PESTEL のような、プロジェクトの現状分析のフレームワークを探していた方には、別の案内のページがあります。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="situation-analysis.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトの現状を、どう分析するか — 現状分析の手法の案内</span><span class="reader-linkcard__sub">PESTEL・ファイブフォース・7S・As-Is・SWOT・BCG と心の現状分析手法を、見る所ごとに並べる（工事中）</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/situation-analysis.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトの現状分析の案内 — 手法を、何を見るかで分けて並べる</span><span class="reader-linkcard__sub">PESTEL・ファイブフォース・7S・As-Is・SWOT・BCG と心の現状分析手法を、見る所ごとに並べる（工事中）</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/situation-analysis.html</span></span>
 </a>
 </div>
 
 <p class="reader-summary__title">概要</p>
 
-このページは、pjdhiro の五つの見方を、一章に一つずつ見ていきます。初期化する（止観）から始め、溶け込む、照らし合わせる、要因に分ける、モデル化する、と続けます。そのあと、pjdhiro の狙いと、使うときの注意を置きます。終わりに、分析のあとの対処に役立つページを並べます。
+このページは、pjdhiro の五つの見方を、一章に一つずつ見ていきます。初期化する（止観）から始め、溶け込む、照らし合わせる、要因に分ける、力動で見る、と続けます。そのあと、pjdhiro の狙いと、使うときの注意を置きます。終わりに、分析のあとの対処に役立つページを並べます。
 
 <p>扱うのは、高尚な能力ではなく、日々の暮らしで使う、人類に普遍の能力です。</p>
 <p>言葉では記述しきれないので、群盲象を評すように、東洋の忍術の書、西洋の精神医学や臨床心理学の研究、幼児の育ちを願うアニメの歌の三つの視点で照らします。<!--出どころ:decisions 2026-12-11--></p>
-<p>三つは、pjdhiro が、なるべく相関の少ない、遠く離れたものを選びました。あいだは読む人の類推に任せ、そこを埋める見方は、目次「<a href="interpersonal-skills.html">人間関係のスキルのガイド</a>」からたどれます。<!--出どころ:付箋 i20261212033931rgz--></p>
+<p>三つは、pjdhiro が、なるべく相関の少ない、遠く離れたものを選びました。あいだは読む人の類推に任せ、そこを埋める見方は、目次「<a href="interpersonal-skills.html">人間関係のスキルの案内</a>」からたどれます。<!--出どころ:付箋 i20261212033931rgz--></p>
 <p>プログラミングにたとえるなら、心に湧いたものを止観で「ソレ」と指さしてオブジェクトにし、型・状態・メッセージ・ライブラリのように分けて記述していく、オブジェクト指向で書くのに似たやり方です（<a href="#pa-oo">狙いと注意の章のたとえ</a>）。<!--出どころ:decisions 2026-12-22--></p>
 
 <!--SUMMARY:psyche-asis:embed-->
@@ -43,7 +43,7 @@ SWOT や PESTEL のような、プロジェクトの現状分析のフレーム�
 - 番号は、その見方を**使う所**です。矢印は、**見る先**（対象）です。番号と矢印は、見方ごとに色を分けています。見る先の頭・心は自分の頭・心で、相手の頭・心は環境の側に入ります。
 - **1 初期化する**は、止観する私が使い、心と頭を見ます。
 - **2 溶け込む**は、心が使い、相手と、自分の心と頭を見ます。−i から相手までの円弧の外に、元の円の同一化の青緑の破線（境目が開く）を引いています。相手を見るときだけ使います。
-- **3 照らし合わせる・4 要因に分ける・5 モデル化する**は、頭が使い、心と相手（環境）を見ます。
+- **3 照らし合わせる・4 要因に分ける・5 力動で見る**は、頭が使い、心と相手（環境）を見ます。
 - 自分の心を見るときは、2 を外した四つです。
 
 </details>
@@ -55,7 +55,7 @@ SWOT や PESTEL のような、プロジェクトの現状分析のフレーム�
 <!--FIGURE:psyche-asis-uml-->
 
 <div class="reader-lead" id="pa-aim"><span class="reader-lead__label">広がり</span>
-<p><strong>ほかの分野では：</strong>人と関わる場面の現状分析に使うやり方です。起業家や経営者、それを支えるコンサルタントが、今の姿（As-Is）とありたい姿（To-Be）を並べて差を見るとき、このやり方は As-Is の側で、SWOT や ファイブフォースのような事業や市場を見るフレームワークに、関わる人と自分の心のいまを見る一つとして足して使えます。To-Be の側では、描いたありたい姿に、見る側の私欲が曇りとして混ざっていないかを確かめるときにも、同じ見方が働くかもしれません（<a href="#pa-caution">狙いと注意の章</a>の、行き過ぎにブレーキを踏むようなとき）。差を埋める段では、関わる人が変化をどう受け止めるかを見て、<a href="#pa-response">分析のあとの対処</a>（受容する・不安とともにあることを支える）へつなぐときにも使えるかもしれません。今の姿とありたい姿を並べる見方そのものは、<a href="situation-analysis.html#今の姿とありたい姿を並べる">プロジェクトの現状を、どう分析するか：今の姿と、ありたい姿を並べる</a>にあります。<!--出どころ:decisions 2026-12-21-->プロジェクトマネジメントでいう人間関係のスキル（PMBOK ガイド第 7 版の 2.2.4.4）に当たり（<a href="what-is-interpersonal-skills.html">人間関係のスキルとは</a>）、<!--出どころ:decisions 2026-12-12-->デザイン思考でいう共感の、pjdhiro のやり方でもあります（<a href="empathy.html">共感とは</a>）。<!--出どころ:decisions 2026-12-12-->起業家の意思決定の論、エフェクチュエーションとは、それを実際にやるときに足りなくなる、心を観る知識としてつながります（<a href="psyche-effectuation.html">エフェクチュエーションを実際にやるときの、細かな知識</a>）。<!--出どころ:decisions 2026-12-14-->成人の発達の研究では、キーガンが、親になること・パートナーであること・働くこと・多様になる社会で生きることを、ほとんどの大人が同時に取っている科目にたとえ、大人の生活の隠れたカリキュラムと呼びました。人と関わる場面は、そのどの科目にも出てきます（<a href="comprehension-debt.html#cd-kegan">理解負債の読み物の「キーガンが見た、大人の暮らしの課題」</a>）。<!--出どころ:付箋 i2026121709071619z--></p>
+<p><strong>ほかの分野では：</strong>人と関わる場面の現状分析に使うやり方です。起業家や経営者、それを支えるコンサルタントが、今の姿（As-Is）とありたい姿（To-Be）を並べて差を見るとき、このやり方は As-Is の側で、SWOT や ファイブフォースのような事業や市場を見るフレームワークに、関わる人と自分の心のいまを見る一つとして足して使えます。To-Be の側では、描いたありたい姿に、見る側の私欲が曇りとして混ざっていないかを確かめるときにも、同じ見方が働くかもしれません（<a href="#pa-caution">狙いと注意の章</a>の、行き過ぎにブレーキを踏むようなとき）。差を埋める段では、関わる人が変化をどう受け止めるかを見て、<a href="#pa-response">分析のあとの対処</a>（受容する・不安とともにあることを支える）へつなぐときにも使えるかもしれません。今の姿とありたい姿を並べる見方そのものは、<a href="situation-analysis.html#今の姿とありたい姿を並べる">プロジェクトの現状分析の案内：今の姿と、ありたい姿を並べる</a>にあります。<!--出どころ:decisions 2026-12-21-->プロジェクトマネジメントでいう人間関係のスキル（PMBOK ガイド第 7 版の 2.2.4.4）に当たり（<a href="what-is-interpersonal-skills.html">人間関係のスキルとは</a>）、<!--出どころ:decisions 2026-12-12-->デザイン思考でいう共感の、pjdhiro のやり方でもあります（<a href="empathy.html">共感とは</a>）。<!--出どころ:decisions 2026-12-12-->起業家の意思決定の論、エフェクチュエーションとは、それを実際にやるときに足りなくなる、心を観る知識としてつながります（<a href="psyche-effectuation.html">エフェクチュエーションを実際にやるときの、細かな知識</a>）。<!--出どころ:decisions 2026-12-14-->成人の発達の研究では、キーガンが、親になること・パートナーであること・働くこと・多様になる社会で生きることを、ほとんどの大人が同時に取っている科目にたとえ、大人の生活の隠れたカリキュラムと呼びました。人と関わる場面は、そのどの科目にも出てきます（<a href="comprehension-debt.html#cd-kegan">理解負債の読み物の「キーガンが見た、大人の暮らしの課題」</a>）。<!--出どころ:付箋 i2026121709071619z--></p>
 <p><strong>このサイトの論では：</strong>pjdhiro は、この手法を Love駆動のコミュニケーションと見ています。自己刷新という開発でもあり、他者との組織開発でもあり、創造の縁の段階でもある、と見ています（<a href="love-driven-dev.html">Love駆動開発</a>・<a href="../cs/">創造とは</a>）。<!--出どころ:付箋 i20261212040447hpy-->頭で扱う記号や情報も、信頼という感情に乗って流れているのかもしれません（<a href="knowledge-trust.html">知への信頼とは</a>）。<!--出どころ:decisions 2026-12-11--></p>
 </div>
 
@@ -420,7 +420,7 @@ ICD-11 のパーソナリティ障害の分類を紹介した論文は、次の�
 
 ### 穴・圧・耐性
 
-<div class="tablefit cols-3">
+<div class="tablefit cols-3" id="pa-inout">
 
 | 手がかり | 内か外か | 何か |
 |---|---|---|
@@ -439,6 +439,8 @@ ICD-11 のパーソナリティ障害の分類を紹介した論文は、次の�
 出典：[Zubin & Spring (1977)](https://doi.org/10.1037/0021-843X.86.2.103) *Journal of Abnormal Psychology* 86(2):103–126（共著者のスプリングが上げた誌面の写しで確認。109–110 頁と図 2）／バケツのたとえと批判は [Demke (2022)](https://doi.org/10.3389/fsoc.2022.833987) *Frontiers in Sociology* 7:833987（[PMC9168073](https://pmc.ncbi.nlm.nih.gov/articles/PMC9168073/) の本文で確認。要旨・節「Introduction」「Psychoeducation」「Discussion」）
 
 </details>
+
+<!--HOWTO-ITEM:psyche-asis.factors-->
 
 ### 耐性に重なるもの
 
@@ -514,7 +516,7 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="mind-state-words.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で言葉はどう誤解されるのか</span><span class="reader-linkcard__sub">同じ言葉が、発達の段階ごとに、どう受け止められるか</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で誤解される言葉の案内</span><span class="reader-linkcard__sub">同じ言葉が、発達の段階ごとに、どう受け止められるか</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html</span></span>
 </a>
 </div>
 
@@ -526,13 +528,13 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
   <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/2OEcwcdbntdN2Mv4hB4yJB" title="Spotifyで聴く 石井あみ「ハートにヒント！名探偵プリキュア！」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
 </aside>
 
-## pjdhiro は、三つの軸でモデル化する — 力動
+## pjdhiro は、力動で見る — 三つの軸
 
 <!--OPEN-->
 
 <!--UML:on 心の動き-->
 
-<a id="pa-axes"></a>五つめは、前の章で見た穴に力がかかったとき、心がどう動くかを、三つの軸のモデルに単純化・抽象化して、扱いやすくすることです。<!--出どころ:decisions 2026-12-11-->使うのは、感情の動きを 3D の球でたどる試作の、三つの軸です。出発点は、精神科医の新田信也の精神分析統合理論です。
+<a id="pjdhiro-は三つの軸でモデル化する--力動"></a><a id="pa-axes"></a>五つめは、力動で見ることです。ここでいう力動は、心の中で、いくつもの力がせめぎ合って動くことです。<!--出どころ:decisions 2026-12-28-->前の章で見た穴に力がかかったとき、心がどう動くかを、三つの軸のモデルに単純化・抽象化して、扱いやすくします。<!--出どころ:decisions 2026-12-11-->三つの軸は、力動を見るための道具です。感情の動きを 3D の球でたどる試作から取りました。出発点は、精神科医の新田信也の精神分析統合理論です。
 
 ### 三つの軸を、ひと続きに読む
 
@@ -575,9 +577,11 @@ pjdhiro は、三つの軸を、次のひと続きの流れとして読んでい
 
 <strong>pjdhiro の例：</strong>弱さが知られることの恐れは、恥不安として予期・警戒され、実際に恥を感じた時には、死を選ぶほどの強い感情になるかもしれません。<!--出どころ:発言 2026-12-10-->
 
+恐れを守ろうとする囚われが、強まったりゆるんだりすると、心の状態は移っていきます。何が変わると、どこへ移りうるのかは、次のページで見ています。
+
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="trust.html#ldd-emotion">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">信頼とは：信頼は、感情の中で、どこにあるのか</span><span class="reader-linkcard__sub">悪と弱を、防衛したいものと見る pjdhiro の言葉</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/trust.html#ldd-emotion</span></span>
+<a class="reader-linkcard glow-link" href="state-loop.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態遷移とは（工事中）</span><span class="reader-linkcard__sub">力の釣り合いが変わり、前と違う応じ方になること</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-loop.html</span></span>
 </a>
 </div>
 
@@ -595,7 +599,7 @@ pjdhiro は、心をこのように仕様と処理に分けると、一つの塊
 
 三つの軸より簡易なモデルとして、pjdhiro の図「エビにもあるだろうスイッチと、プルチックの感情の輪」があります。<!--出どころ:付箋 i20261212074033g6w-->隣り合う二つの混ざりのうち、攻撃性と畏敬を通る軸を生存の信号、愛と自責感を通る軸を信頼の信号とし、混ざりのほかの二組は点線にしています。
 
-<figure class="glow-card reader-figure" data-zoom data-zoom-title="pjdhiro の仮説"><img src="../assets/img/plutchik-two-switches-hypothesis.jpg" alt="仮説：二つのスイッチと、プルチックの感情の輪。プルチックの八つの基本の感情（喜び・受容・恐れ・驚き・悲しみ・嫌悪・怒り・予期）を円に並べ、隣り合う二つの混ざり（愛・忍従・畏敬・失望・自責感・軽蔑・攻撃性・楽観主義）を間に置く。攻撃性と畏敬を通る赤い軸が生存の信号（闘争と逃避）、愛と自責感を通る緑の軸が信頼の信号（信頼と嫌悪のような快・不快の精神的な信号）。混ざりのほかの二組、楽観主義と失望、忍従と軽蔑は点線。二本の軸の交わる所に、二つは同時に働き、入り込み合い、取り違えられる、と添える。軸の両側に、悪さと弱さ（心が防衛したいもの）、左下にゆるし（感謝と謝罪）、右上に救い。円の下に、体の内側から湧く信号（内受容感覚）がスイッチで、快いか不快か、落ち着いているか高ぶっているか、の大まかな感じとして言葉になる前に届き、感情の言葉はあとから当たる名前、と置く。" width="2048" height="2048" loading="lazy"><figcaption>pjdhiro の仮説：二つのスイッチと、プルチックの感情の輪</figcaption></figure>
+<figure class="glow-card reader-figure" id="pa-wheel" data-zoom data-zoom-title="pjdhiro の仮説"><img src="../assets/img/plutchik-two-switches-hypothesis.jpg" alt="仮説：二つのスイッチと、プルチックの感情の輪。プルチックの八つの基本の感情（喜び・受容・恐れ・驚き・悲しみ・嫌悪・怒り・予期）を円に並べ、隣り合う二つの混ざり（愛・忍従・畏敬・失望・自責感・軽蔑・攻撃性・楽観主義）を間に置く。攻撃性と畏敬を通る赤い軸が生存の信号（闘争と逃避）、愛と自責感を通る緑の軸が信頼の信号（信頼と嫌悪のような快・不快の精神的な信号）。混ざりのほかの二組、楽観主義と失望、忍従と軽蔑は点線。二本の軸の交わる所に、二つは同時に働き、入り込み合い、取り違えられる、と添える。軸の両側に、悪さと弱さ（心が防衛したいもの）、左下にゆるし（感謝と謝罪）、右上に救い。円の下に、体の内側から湧く信号（内受容感覚）がスイッチで、快いか不快か、落ち着いているか高ぶっているか、の大まかな感じとして言葉になる前に届き、感情の言葉はあとから当たる名前、と置く。" width="2048" height="2048" loading="lazy"><figcaption>pjdhiro の仮説：二つのスイッチと、プルチックの感情の輪</figcaption></figure>
 
 <details><summary>二つのスイッチの問いと、悪と弱</summary>
 
@@ -609,12 +613,6 @@ pjdhiro は、心をこのように仕様と処理に分けると、一つの塊
 
 <strong>pjdhiro の見方：</strong>悪と弱は防衛したいもの。これは新田信也から。不健全な防衛ではなく、健全な感情処理として、ゆるしと救いも。ゆるしとは感謝と謝罪。これも新田信也がヒント。
 
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="trust.html#信頼は感情の中でどこにあるのか">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">信頼とは：信頼は、感情の中で、どこにあるのか</span><span class="reader-linkcard__sub">二つのスイッチと、プルチックの感情の輪を詳しく</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/trust.html#信頼は感情の中でどこにあるのか</span></span>
-</a>
-</div>
-
 </details>
 
 ### ただし、記号で分けるだけでは足りない
@@ -625,6 +623,12 @@ pjdhiro は、次のように見ています。<!--出どころ:発言 2026-12-1
 - だから、記号で情報処理するだけでは、足りません<!--出どころ:発言 2026-12-11-->
 - 思考も、身体や心の信号が先に処理された、その上で動いています。通信の <a href="emotional-processing.html#ep-layers">OSI 参照モデル</a>にたとえるなら、思考はアプリケーション層で、物理層に近い信号の処理の影響を受けます<!--出どころ:発言 2026-12-11-->
 - 文字や知識だけでどうにかしようとしても、下の層は変わらない場合があります。知性化という防衛は、その一つの例です<!--出どころ:発言 2026-12-11-->
+
+モデルにした心のいまが、何が変わるとどう動くのかは、次の三つのページ（どれも工事中）で続けて見られます。
+
+- **力動という言葉の意味：** 「[力動とは](psyche-dynamics.html)」
+- **心の状態と、それが移ること：** 「[心の状態遷移とは](state-loop.html)」
+- **場面に当てて、次の動きを考えるやり方：** 「[心の動きを、状態の移り変わりで見る（私の場合）](psyche-asis-loop.html)」。『走れメロス』の一場面を例にしています
 
 <aside id="pa-listen-6" class="reader-listening glow-card" aria-labelledby="pa-listen-6-title">
   <h3 id="pa-listen-6-title" class="reader-listening__title">あわせて聴きたい</h3>
@@ -745,8 +749,6 @@ pjdhiro は、このたとえのもとになる体験を、読み物「[ジェ�
 
 湧いた感情を受け止めて渡すまでを、構造の順序で見たページは、「[感情処理のプロセス](emotional-processing-mine.html)」です。このページは、その論に基づく現場の一事例に当たります。
 
-このページは、心のいまを見ます。その状態が、何が変わるとどう動くのかは、『走れメロス』の一件を例に、「[心の現状は、どう動くのか](psyche-asis-loop.html)」（工事中）でたどっています。
-
 <p>「新田の言う制御と、シャインの言う心理的な安全は、どちらも、不安が湧いたあとに守りに戻らずに済む支えに当たるのかもしれません（Claude の読み）。」</p>
 
 <strong>pjdhiro の見方：</strong>不安という感情はとても大事。安心の逆でもない。<!--出どころ:付箋 i20261212082239xpt-->
@@ -780,11 +782,11 @@ pjdhiro は、このたとえのもとになる体験を、読み物「[ジェ�
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="mind-state-words.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で言葉はどう誤解されるのか</span><span class="reader-linkcard__sub">同じ言葉が、相手には違う意味で届いていると気づいたときに。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で誤解される言葉の案内</span><span class="reader-linkcard__sub">同じ言葉が、相手には違う意味で届いていると気づいたときに。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html</span></span>
 </a>
 </div>
 
-<p>上記のほかにも、対処に役立つページがあります。目次「<a href="interpersonal-skills.html">人間関係のスキルのガイド</a>」から、たどれます。</p>
+<p>上記のほかにも、対処に役立つページがあります。目次「<a href="interpersonal-skills.html">人間関係のスキルの案内</a>」から、たどれます。</p>
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="what-is-interpersonal-skills.html#is-why">
@@ -816,7 +818,7 @@ AI のプロジェクトの指示の欄（システムの指示）に貼ると�
 ### 一つに丸めない
 
 - 三つの題材（忍術の伝書・臨床の研究・アニメの歌）は、なるべく相関の少ない、遠く離れた極として置いています。どれか一つに寄せて、止観やマインドフルネスのこと、臨床の観察法、相手の隙を見抜く対人分析法、とだけ読まないでください
-- 三つの題材と、モデル化する章の三つの軸（悪と弱・防衛と制御・自と他）は、別のものです
+- 三つの題材と、力動で見る章の三つの軸（悪と弱・防衛と制御・自と他）は、別のものです
 - 五つの見方は、順に通す手順ではなく、重ねて使うものです
 - pjdhiro は、このページが指し示しているのは、覚える格言や正解の手引きではなく、離れたものを同時に置いた、その交点に湧く、言葉にしきれないものだ、と見ています。異なる文脈を一つの平均に押し込まず、あいだの緊張を保ったまま、推論に使ってください<!--出どころ:発言 2026-12-13-->
 
@@ -840,12 +842,12 @@ AI のプロジェクトの指示の欄（システムの指示）に貼ると�
 | 見たいこと | ページ |
 |---|---|
 | 人の心の、いまの状態 | このページ |
-| 見た状態が、このあとどう動きうるか | [心の現状は、どう動くのか](psyche-asis-loop.html)（工事中） |
+| 見た状態が、このあとどう動きうるか | [心の動きを、状態の移り変わりで見る（私の場合）](psyche-asis-loop.html)（工事中） |
 | 見る側の心を初期化する技そのもの | [止観とは](shikan.html) |
 | 湧いた感情を受け止めて渡すまでの、構造の順序 | [感情処理のプロセス](emotional-processing-mine.html) |
 | 感情処理という語の定義と、段ごとの解説 | [感情処理とは](emotional-processing.html) |
 | 体で湧く欠けや違和感を駆動源にする考え方 | [欠損駆動思考](../ks/) |
-| あいだを埋める、ほかのページ | ガイド「[人間関係のスキルのガイド](interpersonal-skills.html)」 |
+| あいだを埋める、ほかのページ | ガイド「[人間関係のスキルの案内](interpersonal-skills.html)」 |
 
 ## 保持論点
 

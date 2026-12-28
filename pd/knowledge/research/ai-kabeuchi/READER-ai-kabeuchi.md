@@ -330,7 +330,7 @@ AI の答えを確かめないまま受け取ってしまう傾向は、概念�
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">私というアプリを、読めるようにした一年</span><span class="reader-linkcard__sub">AI が膨らませたものを原典で削り、普通の言葉に直していった一年の軌跡。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="../reader/about.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトについて</span><span class="reader-linkcard__sub">サイトの原稿を、AI の知識ベースとして読み込ませて使う方法。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/about.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトの案内</span><span class="reader-linkcard__sub">サイトの原稿を、AI の知識ベースとして読み込ませて使う方法。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/about.html</span></span>
 </a>
 </div>
 
@@ -338,7 +338,7 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab.html?cat=ai-kabeuchi">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方 ノート集</span><span class="reader-linkcard__sub">プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの一覧。カテゴリで絞り、語で探し、並べ替えられます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html?cat=ai-kabeuchi</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方の案内</span><span class="reader-linkcard__sub">プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの一覧。カテゴリで絞り、語で探し、並べ替えられます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html?cat=ai-kabeuchi</span></span>
 </a>
 </div>
 

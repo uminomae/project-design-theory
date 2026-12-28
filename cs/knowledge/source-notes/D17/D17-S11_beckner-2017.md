@@ -13,7 +13,7 @@
 - **著者**: Clay Beckner, Janet B. Pierrehumbert, Jennifer Hay
 - **タイトル**: The Emergence of Linguistic Structure in an Online Iterated Learning Task
 - **出典**: Journal of Language Evolution, 2(2), 160-176, 2017
-- **DOI / URL**: https://academic.oup.com/jole/article/2/2/160/4080818
+- **DOI / URL**: https://academic.oup.com/jole/article/2/2/160/4080818 / オックスフォード大学の機関リポジトリの写し（CC BY）: https://ora.ox.ac.uk/objects/uuid:48356b4a-41c9-43c9-95b2-d231b197f3d5
 
 ## 2. 要旨（読んだ内容に基づく）
 
@@ -29,7 +29,7 @@
 
 ### 主張 2: 意味次元によって構造化の速度が異なる
 
-> "Shape dimension significantly outperformed color and number" (Results, Table 5)
+> "within-category similarity for shape outstrips the within-category similarity for color and number. There is indeed a significant effect for the shape dimension, compared with other dimensions on the same generation" (Results, Table 5 の前の段)
 
 形状次元は色や数の次元に比べて著しく速く構成性を獲得した（generation:dimension(shape) の交互作用係数 0.009, p<0.001）。これは学習者が特定の意味タイプを優先的に構造化する認知バイアスを持つことを示唆する。
 

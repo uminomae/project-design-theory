@@ -144,7 +144,7 @@ Love駆動開発の読み物で何を書いたかを、pjdhiro は、こう振�
 
 <details><summary>表：誤解を解く説明のページが生まれた日</summary>
 
-<table><tr><th>日</th><th>ページ・節</th></tr><tr><td>11-07</td><td><a href="../reader/developmental-stages.html">自我の発達段階とは</a>（前の repo から）</td></tr><tr><td>11-09</td><td>Love駆動開発の節「発達の段階で、何が脅威に見えるかが変わる」</td></tr><tr><td>11-22</td><td><a href="../reader/stages-defense.html">自我の発達段階と心理的防衛機制を、海の像で読む</a>・<a href="../reader/metacognition.html">メタ認知とは</a></td></tr><tr><td>12-02</td><td><a href="../reader/mind-state-words.html">心の状態で言葉はどう誤解されるのか</a></td></tr><tr><td>12-08</td><td><a href="../reader/knowledge-trust.html">知への信頼とは</a>・<a href="../reader/cognitive-surrender.html">認知の降伏とは</a></td></tr><tr><td>12-11</td><td><a href="../reader/trust.html">信頼とは</a></td></tr><tr><td>12-13</td><td><a href="../reader/business-words.html">事業の言葉は、どこで誤解されるか</a></td></tr><tr><td>12-17</td><td>Love駆動開発の節「段階によって、このやり方はどう読まれるか」</td></tr><tr><td>12-18</td><td><a href="../reader/intrinsic-motivation-misreadings.html">内発的動機の誤解を、欠けの駆動で解く</a></td></tr></table>
+<table><tr><th>日</th><th>ページ・節</th></tr><tr><td>11-07</td><td><a href="../reader/developmental-stages.html">自我の発達段階とは</a>（前の repo から）</td></tr><tr><td>11-09</td><td>Love駆動開発の節「発達の段階で、何が脅威に見えるかが変わる」</td></tr><tr><td>11-22</td><td><a href="../reader/stages-defense.html">自我の発達段階と心理的防衛機制を、海の像で読む</a>・<a href="../reader/metacognition.html">メタ認知とは</a></td></tr><tr><td>12-02</td><td><a href="../reader/mind-state-words.html">心の状態で誤解される言葉の案内</a></td></tr><tr><td>12-08</td><td><a href="../reader/knowledge-trust.html">知への信頼とは</a>・<a href="../reader/cognitive-surrender.html">認知の降伏とは</a></td></tr><tr><td>12-11</td><td><a href="../reader/trust.html">信頼とは</a></td></tr><tr><td>12-13</td><td><a href="../reader/business-words.html">事業の言葉は、どこで誤解されるか</a></td></tr><tr><td>12-17</td><td>Love駆動開発の節「段階によって、このやり方はどう読まれるか」</td></tr><tr><td>12-18</td><td><a href="../reader/intrinsic-motivation-misreadings.html">内発的動機の誤解を、欠けの駆動で解く</a></td></tr></table>
 
 </details>
 
@@ -188,7 +188,7 @@ Love駆動開発を書くことから、中心の読み物と、そこで使う�
 
 12 月 9 日に、冒頭で見た「プロジェクトデザインのフロー」の図を描きました。
 
-翌日の 12 月 10 日には、「<a href="../reader/situation-analysis.html">プロジェクトの現状を、どう分析するか</a>」のページを、図の語で書き直しました。今の姿（As-Is）を見ることを「現状を分析する」に、目指す姿（To-Be）を描くことを「構想する」に、差を埋めることを「設計する」に当てています。
+翌日の 12 月 10 日には、「<a href="../reader/situation-analysis.html">プロジェクトの現状分析の案内</a>」のページを、図の語で書き直しました。今の姿（As-Is）を見ることを「現状を分析する」に、目指す姿（To-Be）を描くことを「構想する」に、差を埋めることを「設計する」に当てています。
 
 12 月 10〜13 日の 4 日には、「<a href="../reader/psyche-asis.html">心の現状分析手法（私の場合）</a>」のページを 238 回直しました。フローの図で言えば、このページは、「自分」の心の側について「現状を分析する」所に当たります。このページは、2 章で引いた「頭脳による記号処理だけではないことも説明しなければならなかった」の続きでもあります。pjdhiro は、こう話しています。
 
@@ -345,7 +345,7 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方 ノート集</span><span class="reader-linkcard__sub">プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方の案内</span><span class="reader-linkcard__sub">プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html</span></span>
 </a>
 </div>
 
@@ -355,8 +355,8 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 このページが引いた、サイトのページと記録です。数は、repo の git の記録と、規約・台帳から数えました。
 
-- [プロジェクトデザイン論の入口 — 概論](../reader/susumekata.html)
-- [プロジェクトデザインのフロー — 自分から、作業を通って環境へ出る流れ](../reader/design-flow.html)
+- [プロジェクトデザイン論の案内 — 概論](../reader/susumekata.html)
+- [プロジェクトデザインのフローの案内 — 自分から、作業を通って環境へ出る流れ](../reader/design-flow.html)
 - [Love駆動開発と呼びたいもの β](../reader/love-driven-dev.html)
 - [ナレッジタイプとは](../reader/knowledge-type.html)
 - [このサイトを、UML で読む：論の概念と、ファイルと使われ方](../reader/site-uml.html)
@@ -366,14 +366,14 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 - [自我の発達段階とは](../reader/developmental-stages.html)
 - [自我の発達段階と心理的防衛機制を、海の像で読む](../reader/stages-defense.html)
 - [メタ認知とは](../reader/metacognition.html)
-- [心の状態で言葉はどう誤解されるのか](../reader/mind-state-words.html)
+- [心の状態で誤解される言葉の案内](../reader/mind-state-words.html)
 - [知への信頼とは](../reader/knowledge-trust.html)
 - [認知の降伏とは](../reader/cognitive-surrender.html)
 - [信頼とは](../reader/trust.html)
 - [事業の言葉は、どこで誤解されるか](../reader/business-words.html)
 - [内発的動機の誤解を、欠けの駆動で解く](../reader/intrinsic-motivation-misreadings.html)
 - [プロジェクトの進め方をデザインする — どの管理手法を採るか](../reader/method-design.html)
-- [プロジェクトの現状を、どう分析するか — 現状分析の手法の案内](../reader/situation-analysis.html)
+- [プロジェクトの現状分析の案内 — 手法を、何を見るかで分けて並べる](../reader/situation-analysis.html)
 - [心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例](../reader/psyche-asis.html)
 - [経営学の考え方は、どこまで効くか](../reader/management-drivers.html)
 - [感情処理とは](../reader/emotional-processing.html)

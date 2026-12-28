@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/listening-mind.html を直接編集しないでください。
+  正本:   knowledge/research/listening-mind/READER-listening-mind.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「話を聞いているあいだ、自分の心をどう保つか」のページです（工事中）。話を聞く人の心の保ち方を、一つずつ取り出して使える小さなやり方に分けたページ。分け方は Claude の案。相手の気持ちや段階を判定するためのものではない。
+  使いどき：人の話を聞くときに、焦り・もらい泣き・言い返したさなどをどう扱うかに迷ったとき。ほかのやり方のページから、一つだけを呼び出すとき。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-dita-type" content="pdPractice">
+    <meta name="pd-dita-note" content="読む：pdPractice：小さなやり方ごとに、呼ぶとき・すること・手に残るもの・もとにした見方を並べる">
+    <title>話を聞いているあいだ、自分の心をどう保つか | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/listening-mind.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="人の話を聞いているあいだ、自分の心の中で起きることをどう扱うか。いつもの静けさからずれを見る、だれのものかを一度疑う、寄って戻る、分からないまま一緒にいる、など、一つずつ取り出して使える小さなやり方に分けて並べる。">
+    <meta property="og:title" content="話を聞いているあいだ、自分の心をどう保つか">
+    <meta property="og:description" content="人の話を聞いているあいだ、自分の心の中で起きることをどう扱うか。いつもの静けさからずれを見る、だれのものかを一度疑う、寄って戻る、分からないまま一緒にいる、など、一つずつ取り出して使える小さなやり方に分けて並べる。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/listening-mind.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/listening-mind.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="「話を聞いているあいだ、自分の心をどう保つか」。二つの群を、一本の線が渡る図">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/listening-mind.png">
+    <meta name="twitter:title" content="話を聞いているあいだ、自分の心をどう保つか">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-28">
+    <meta property="article:modified_time" content="2026-12-28">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "話を聞いているあいだ、自分の心をどう保つか",
+          "description": "人の話を聞いているあいだ、自分の心の中で起きることをどう扱うか。いつもの静けさからずれを見る、だれのものかを一度疑う、寄って戻る、分からないまま一緒にいる、など、一つずつ取り出して使える小さなやり方に分けて並べる。",
+          "keywords": "傾聴, 聞き方, 自分の心, 共感, 情動伝染, 自他境界, 抱持, プロジェクトデザイン, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/listening-mind.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/listening-mind.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-28",
+          "dateModified": "2026-12-28",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "傾聴"}, {"@type": "Thing", "name": "共感"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。問いを出した"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「話を聞いているあいだ、自分の心をどう保つか」のページです（工事中）。人の話を聞いているあいだ、自分の心の中で起きることをどう扱うか。いつもの静けさからずれを見る、だれのものかを一度疑う、寄って戻る、分からないまま一緒にいる、など、一つずつ取り出して使える小さなやり方に分けて並べる。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-28<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/listening-mind/READER-listening-mind.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>話を聞いているあいだ、自分の心をどう保つか <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">一つずつ取り出して使える、小さなやり方</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="lm-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、人の話を聞くときの心の保ち方を、一つずつ取り出して使える小さなやり方に分けています。Claude が、このサイトの見方から組みました。</p>
+<p>問い：人の話を聞いているあいだ、自分の心の中で起きていることを、どう扱えばよいのでしょうか。</p>
+<p>今のところの答え：自分の揺れに気づき、相手に寄って戻り、聞いたあとに残ったものを片付けます。</p>
+<p>骨格：自分の心を見る、相手とのあいだで、聞いたあとで、の順に小さなやり方を並べ、つないで使う一例を置きます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>話を聞いていると、焦りが湧いたり、相手の気まずさが移ってきたりします。気づかないまま動くと、急いで助言したり、説き伏せたりしてしまいます。どうすれば、そうなる前に戻れるのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>相手の揺れは、聞く側にも移ることがあります。聞く側が揺れを抱えていられれば、相手の支えになります。守りに回って急がせると、圧になります（「<a href="state-loop.html#人と人では何が起きているか">心の状態遷移とは</a>」）。</p>
+<p>そこで、相手を動かそうとする前に、自分の側を見ます。全部を順に行う必要はありません。いま困っている所の一つを、表から選んで開けます。</p>
+</div>
+
+<details id="fig-listening-mind-uml-props" data-peek hidden><summary>話を聞くあいだの、小さなやり方の図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（クラスの操作と、操作が頼るページ）</li>
+<li>ページの種類（ナレッジタイプ）：やり方（proc）</li>
+<li>クラス：「聞く側の心の保ち方」</li>
+<li>操作：「自分の心を見る」「相手とのあいだで」「聞いたあとで」</li>
+<li>クラスを形にするページ：このページ（概念ページは無い）</li>
+<li>行う人：「話を聞く人」。向ける相手：「自分の心」・「相手とのあいだ」・「聞いたあとの自分」</li>
+<li>読み取り元：operations の印と、章・表</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>話を聞くあいだの、小さなやり方の図</b> <a class="info-i" href="#fig-listening-mind-uml-props" aria-label="話を聞くあいだの、小さなやり方の図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-listening-mind-uml" data-zoom data-zoom-title="話を聞くあいだの、小さなやり方の図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 608" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="話を聞く人が行う三つの操作の図。自分の心を見る・相手とのあいだで・聞いたあとで。それぞれに、小さなやり方を使う場面が並び、考え方を書いたページへ線がつながる。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="30" y="174" font-size="17" fill="#64748b">考え方を書いたページ 7 枚</text>
+<text x="1470" y="174" font-size="17" text-anchor="end" fill="#64748b">やり方を書いたページ 3 枚</text>
+<a class="uml-link" href="defense-mechanisms.html" aria-label="「心理的防衛機制とは」のページへ"><title>「心理的防衛機制とは」のページへ</title>
+<rect x="30" y="190" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="219" font-size="15" fill="#0f172a">心理的防衛機制とは</text>
+<path transform="translate(310 194) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="empathy.html" aria-label="「共感とは」のページへ"><title>「共感とは」のページへ</title>
+<rect x="30" y="244" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="273" font-size="15" fill="#0f172a">共感とは</text>
+<path transform="translate(310 248) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="emotional-processing.html" aria-label="「感情処理とは」のページへ"><title>「感情処理とは」のページへ</title>
+<rect x="30" y="298" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="327" font-size="15" fill="#0f172a">感情処理とは</text>
+<path transform="translate(310 302) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="holding.html" aria-label="「抱持とは」のページへ"><title>「抱持とは」のページへ</title>
+<rect x="30" y="352" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="381" font-size="15" fill="#0f172a">抱持とは</text>
+<path transform="translate(310 356) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="metacognition.html" aria-label="「メタ認知とは」のページへ"><title>「メタ認知とは」のページへ</title>
+<rect x="30" y="406" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="435" font-size="15" fill="#0f172a">メタ認知とは</text>
+<path transform="translate(310 410) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="self-other-boundary.html" aria-label="「自他境界とは」のページへ"><title>「自他境界とは」のページへ</title>
+<rect x="30" y="460" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="489" font-size="15" fill="#0f172a">自他境界とは</text>
+<path transform="translate(310 464) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="shikan.html" aria-label="「止観とは」のページへ"><title>「止観とは」のページへ</title>
+<rect x="30" y="514" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="40" y="543" font-size="15" fill="#0f172a">止観とは</text>
+<path transform="translate(310 518) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="fear-stages-use.html" aria-label="「恐れの見取りを、使うときに確かめること」のページへ"><title>「恐れの見取りを、使うときに確かめること」のページへ</title>
+<rect x="1170" y="190" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="1180" y="219" font-size="13" fill="#0f172a">恐れの見取りを、使うときに確かめること</text>
+<path transform="translate(1450 194) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="loss-first.html" aria-label="「何が失われないかを先に伝える」のページへ"><title>「何が失われないかを先に伝える」のページへ</title>
+<rect x="1170" y="244" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="1180" y="273" font-size="15" fill="#0f172a">何が失われないかを先に伝える</text>
+<path transform="translate(1450 248) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="psyche-asis.html" aria-label="「心の現状分析手法（私の場合）」のページへ"><title>「心の現状分析手法（私の場合）」のページへ</title>
+<rect x="1170" y="298" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text class="uml-link__name" x="1180" y="327" font-size="15" fill="#0f172a">心の現状分析手法（私の場合）</text>
+<path transform="translate(1450 302) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<path d="M600,354.5 C505,354.5 537,213.0 442,213.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M600,401.5 C505,401.5 537,213.0 442,213.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,213.0 H330" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,208.0 L330,213.0 L342,218.0" fill="none" stroke="#475569" stroke-width="1.5"/><circle cx="442" cy="213.0" r="3.5" fill="#475569"/><text x="390.0" y="208.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,354.5 C505,354.5 537,267.0 442,267.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M600,401.5 C505,401.5 537,267.0 442,267.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,267.0 H330" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,262.0 L330,267.0 L342,272.0" fill="none" stroke="#475569" stroke-width="1.5"/><circle cx="442" cy="267.0" r="3.5" fill="#475569"/><text x="390.0" y="262.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,448.5 C505,448.5 537,321.0 442,321.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,321.0 H330" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,316.0 L330,321.0 L342,326.0" fill="none" stroke="#15803d" stroke-width="1.5"/><text x="390.0" y="316.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,401.5 C505,401.5 537,375.0 442,375.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,375.0 H330" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,370.0 L330,375.0 L342,380.0" fill="none" stroke="#c2410c" stroke-width="1.5"/><text x="390.0" y="370.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,448.5 C505,448.5 537,429.0 442,429.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,429.0 H330" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,424.0 L330,429.0 L342,434.0" fill="none" stroke="#15803d" stroke-width="1.5"/><text x="390.0" y="424.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,401.5 C505,401.5 537,483.0 442,483.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,483.0 H330" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,478.0 L330,483.0 L342,488.0" fill="none" stroke="#c2410c" stroke-width="1.5"/><text x="390.0" y="478.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,354.5 C505,354.5 537,537.0 442,537.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,537.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,532.0 L330,537.0 L342,542.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="532.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M960,354.5 C1042,354.5 1014,213.0 1096,213.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M1096,213.0 H1170" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M1158,208.0 L1170,213.0 L1158,218.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="1129.0" y="208.0" font-size="13" text-anchor="middle" fill="#334155">«use»</text>
+<path d="M960,401.5 C1042,401.5 1014,267.0 1096,267.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M1096,267.0 H1170" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M1158,262.0 L1170,267.0 L1158,272.0" fill="none" stroke="#c2410c" stroke-width="1.5"/><text x="1129.0" y="262.0" font-size="13" text-anchor="middle" fill="#334155">«use»</text>
+<path d="M960,354.5 C1042,354.5 1014,321.0 1096,321.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M1096,321.0 H1170" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M1158,316.0 L1170,321.0 L1158,326.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="1129.0" y="316.0" font-size="13" text-anchor="middle" fill="#334155">«use»</text>
+<rect x="600" y="277.5" width="360" height="203" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="780.0" y="313.5" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">聞く側の心の保ち方</text>
+<line x1="600" y1="329.5" x2="960" y2="329.5" stroke="#334155" stroke-width="2"/>
+<rect x="600" y="343.5" width="6" height="22" fill="#1d4ed8"/>
+<rect x="954" y="343.5" width="6" height="22" fill="#1d4ed8"/>
+<a class="uml-link" href="#自分の心を見る" aria-label="「自分の心を見る」の章へ"><title>「自分の心を見る」の章へ</title>
+<rect class="uml-link__hit" x="607" y="333.5" width="346" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="616" y="360.5" font-size="18" fill="#0f172a">自分の心を見る(自分の心)<tspan fill="#64748b" font-size="15" dx="12">問い 3</tspan></text>
+</a>
+<rect x="600" y="390.5" width="6" height="22" fill="#c2410c"/>
+<rect x="954" y="390.5" width="6" height="22" fill="#c2410c"/>
+<a class="uml-link" href="#相手とのあいだで" aria-label="「相手とのあいだで」の章へ"><title>「相手とのあいだで」の章へ</title>
+<rect class="uml-link__hit" x="607" y="380.5" width="346" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="616" y="407.5" font-size="15" fill="#0f172a">相手とのあいだで(相手とのあいだ)<tspan fill="#64748b" font-size="15" dx="12">問い 4</tspan></text>
+</a>
+<rect x="600" y="437.5" width="6" height="22" fill="#15803d"/>
+<a class="uml-link" href="#聞いたあとで" aria-label="「聞いたあとで」の章へ"><title>「聞いたあとで」の章へ</title>
+<rect class="uml-link__hit" x="607" y="427.5" width="346" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="616" y="454.5" font-size="16" fill="#0f172a">聞いたあとで(聞いたあとの自分)<tspan fill="#64748b" font-size="15" dx="12">問い 2</tspan></text>
+</a>
+<g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="780.0" cy="24" r="11"/><path d="M780.0,35 V64 M760.0,46 H800.0 M780.0,64 L765.0,86 M780.0,64 L795.0,86"/></g>
+<text x="780.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">話を聞く人</text>
+<path d="M780.0,120 V275.5 M774.0,264.5 L780.0,275.5 L786.0,264.5" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<text x="794.0" y="204.75" font-size="15" fill="#0f766e">行う</text>
+</svg>
+<figcaption>小さなやり方を使う場面と、考え方のページ（表から描いた図）</figcaption>
+</figure>
+
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>小さなやり方の分け方と名前は、Claude の案です。数は閉じていません。</li><li>pjdhiro の実践そのものは「心の現状分析手法（私の場合）」にあります。このページを、pjdhiro の方法として引かないでください。</li><li>相手の気持ちや段階を判定するために使わないでください。見るのは、聞く側の心です。</li></ul></details>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="自分の心を見る" open><summary><h2 class="sec-h2">自分の心を見る</h2></summary><div class="secbody">
+
+
+<div class="tablefit ks-stack uml-ops">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>小さなやり方</th>
+<th>呼ぶとき</th>
+<th>やり方を書いたページ</th>
+<th>考え方を書いたページ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="小さなやり方"><a href="#lm-still">いつもの静けさから、ずれを見る</a></td>
+<td data-label="呼ぶとき">会う前。または、何かが湧いたとき</td>
+<td data-label="やり方を書いたページ"><a href="psyche-asis.html#pa-zero">心の現状分析手法</a></td>
+<td data-label="考え方を書いたページ"><a href="shikan.html">止観とは</a></td>
+</tr>
+<tr>
+<td data-label="小さなやり方"><a href="#lm-whose">だれのものかを、一度疑う</a></td>
+<td data-label="呼ぶとき">ふだんと違う感じが湧いたとき</td>
+<td data-label="やり方を書いたページ">—</td>
+<td data-label="考え方を書いたページ"><a href="empathy.html">共感とは</a></td>
+</tr>
+<tr>
+<td data-label="小さなやり方"><a href="#lm-own-guard">自分が守りに回っていないかを見る</a></td>
+<td data-label="呼ぶとき">急いで説明や助言をしたくなったとき</td>
+<td data-label="やり方を書いたページ"><a href="fear-stages-use.html">恐れの見取りを、使うときに確かめること</a></td>
+<td data-label="考え方を書いたページ"><a href="defense-mechanisms.html">心理的防衛機制とは</a></td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="ps-sub" id="lm-still" data-peek><summary>いつもの静けさから、ずれを見る</summary>
+
+<p><strong>呼ぶとき</strong><br>人に会う前。または、話の途中で何かが湧いたとき。</p>
+<p><strong>すること</strong><br></p>
+<ul><li>足の裏や呼吸を感じて、いまの自分がどんな具合かを覚えておきます。空腹や、近づく締切があるなら、それも入れます。</li><li>何かが湧いたら、覚えておいた具合との差を見ます。</li><li>良い悪いを決めずに、いったんそのまま感じます。それから「急いでいる」のように、心で指さします。</li></ul>
+
+<p><strong>手に残るもの</strong><br>湧いたものと、それを見ている自分とが、少し分かれた見え方。</p>
+<p><strong>もとにした見方</strong><br>心を空にする、という意味ではありません。ふだんの状態を覚えておき、<a href="shikan.html#sk-pjdhiro">そこからの差だけを見ます</a>。静かな海面なら、小さな白波にも気づけます。湧いたものを打ち消すことと、のみ込まれることのあいだに、<a href="just-feeling.html#感じることとのみ込まれることと感じないこと">ただ感じる</a>所があります。</p>
+</details>
+
+<details class="ps-sub" id="lm-whose" data-peek><summary>だれのものかを、一度疑う</summary>
+
+<p><strong>呼ぶとき</strong><br>その人といる時だけ、ふだんと違う感じが湧いたとき。</p>
+<p><strong>すること</strong><br></p>
+<ul><li>「これは自分のものか、相手から移ってきたものか」と、一度だけ問います。</li><li>答えは決めずに、「相手から来たものかもしれない」と持ったまま聞きます。</li><li>考えても分からないときは、自分がいま何をしたかを見ます。声が速くなった、話をさえぎった、などです。一緒に聞いた人がいれば、どう見えたかを尋ねます。</li></ul>
+
+<p><strong>手に残るもの</strong><br>「自分のもの」「相手のものかもしれない」「分からない」の、仮の分け方。</p>
+<p><strong>もとにした見方</strong><br>人の気持ちは、気づかないうちに<a href="empathy.html#気持ちがうつる情動伝染">移ってくることがあります</a>。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro のやり方：</strong>他者といるときに、その時だけイレギュラーなものが湧いたら、自分の内側から湧いたのか、他者から侵入されたものかを一度疑うようにしています。もちろん、それを確かめることはできません。</p>
+</blockquote>
+<p>自分の心を内側から見るだけでは届かない所がある、と心理学の総説は書いています。ほかの道として、他者の目と、自分の行動を見ることが挙がっています。ただし、どちらも簡単ではないとされます（<a href="https://doi.org/10.1146/annurev.psych.55.090902.141954">Wilson &amp; Dunn 2004</a>）。</p>
+<p>気持ちが移ってくる感じの無い人もいます。そのときは、相手の立場から<a href="empathy.html#相手の心を推し量る心の理論と視点取得">考えて推し量る</a>ほうから始められます。</p>
+</details>
+
+<details class="ps-sub" id="lm-own-guard" data-peek><summary>自分が守りに回っていないかを見る</summary>
+
+<p><strong>呼ぶとき</strong><br>急いで説明したくなった、言い返したくなった、早く終わらせたくなったとき。</p>
+<p><strong>すること</strong><br></p>
+<ul>
+<li>次の一言を、一呼吸だけ止めます。</li>
+<li>「いま、自分は何を失いそうだと感じたか」を問います。自分の案、評判、残り時間などが浮かぶかもしれません。</li>
+<li>浮かんだものは、仮の答えとして置いておきます。そのうえで、言うか、もう少し聞くかを選びます。</li>
+</ul>
+<p><strong>手に残るもの</strong><br>説き伏せる、引き下がる、のほかに、もう少し聞くという選び先。</p>
+<p><strong>もとにした見方</strong><br>心の守りは、<a href="defense-mechanisms.html#防衛はゆるむことがある">多くが不随意で、使っている本人にも見えにくい</a>ものです。守りに入ること自体は、悪いことではありません。気づかずに急がせると、相手には圧になります。湧いた不安は、<a href="anxiety.html#よりよく生きたいという欲望の裏森田正馬">取り除こうと注意を向けるほど強まる</a>、という見方もあります。消そうとはしません。何に触れたのかをもっと見たいときは、「<a href="fear-stages-use.html#使うときの手がかり">恐れの見取りを、使うときに確かめること</a>」が手がかりになります。</p>
+</details>
+
+</div></details><details class="sec" id="相手とのあいだで" open><summary><h2 class="sec-h2">相手とのあいだで</h2></summary><div class="secbody">
+
+
+<div class="tablefit ks-stack uml-ops">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>小さなやり方</th>
+<th>呼ぶとき</th>
+<th>やり方を書いたページ</th>
+<th>考え方を書いたページ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="小さなやり方"><a href="#lm-return">寄って、戻る</a></td>
+<td data-label="呼ぶとき">相手の側に入り込みすぎた、または件数のように見えてきたとき</td>
+<td data-label="やり方を書いたページ">—</td>
+<td data-label="考え方を書いたページ"><a href="self-other-boundary.html">自他境界とは</a></td>
+</tr>
+<tr>
+<td data-label="小さなやり方"><a href="#lm-unknown">分からないまま、一緒にいる</a></td>
+<td data-label="呼ぶとき">相手も自分も、何が問題か分からないとき</td>
+<td data-label="やり方を書いたページ">—</td>
+<td data-label="考え方を書いたページ"><a href="holding.html">抱持とは</a></td>
+</tr>
+<tr>
+<td data-label="小さなやり方"><a href="#lm-ease">守らなくてよい所をつくる</a></td>
+<td data-label="呼ぶとき">相手が身構えたとき</td>
+<td data-label="やり方を書いたページ"><a href="loss-first.html">何が失われないかを先に伝える</a></td>
+<td data-label="考え方を書いたページ"><a href="defense-mechanisms.html">心理的防衛機制とは</a></td>
+</tr>
+<tr>
+<td data-label="小さなやり方"><a href="#lm-tact">いつ、どう返すかを加減する</a></td>
+<td data-label="呼ぶとき">見えた気がして、言いたくなったとき</td>
+<td data-label="やり方を書いたページ">—</td>
+<td data-label="考え方を書いたページ"><a href="empathy.html">共感とは</a></td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="ps-sub" id="lm-return" data-peek><summary>寄って、戻る</summary>
+
+<p><strong>呼ぶとき</strong><br>相手の代わりに決めたくなったとき。苦しくて、離れたくなったとき。反対に、相手が件数の一つに見えてきたとき。</p>
+<p><strong>すること</strong><br></p>
+<ul>
+<li>相手の側から、どんな景色に見えているかを感じてみます。</li>
+<li>自分の見方へ戻り、「これは相手の焦り、これは自分の焦り」と分けます。</li>
+<li>また寄ります。戻りにくいと感じたら、時間を短くするか、ほかの人と代わります。</li>
+</ul>
+<p><strong>手に残るもの</strong><br>相手の側からの見え方と、自分の側からの見え方の、二つ。</p>
+<p><strong>もとにした見方</strong><br>精神分析家のフェレンツィは、聞く側の心は、寄ること、自分を見ること、判断することのあいだを<a href="empathy.html#寄ることと自分を見て判断することの揺れ">揺れ続ける</a>、と書きました。伸びても戻る、ゴムひものたとえです。戻ることは、つながりを切ることとは違い、<a href="self-other-boundary.html#分けて分け合う">分けて、分け合う</a>動きです。自分と相手の区別がぼやけると、苦しくなって退きたくなることがあります。それを共感による苦しみと呼び、<a href="empathy.html#相手のために感じる同情と思いやり">相手のために感じる思いやり</a>と分ける研究もあります。</p>
+</details>
+
+<details class="ps-sub" id="lm-unknown" data-peek><summary>分からないまま、一緒にいる</summary>
+
+<p><strong>呼ぶとき</strong><br>相手が何に困っているかを言えず、こちらも何を聞けばよいか分からなくなったとき。</p>
+<p><strong>すること</strong><br></p>
+<ul><li>分からないことを、分からないと置きます。名前や結論を急いで付けません。</li><li>「これではなさそうだ」と言えるものを、一つずつ分けていきます。</li><li>つらくなりすぎたら、その場を離れます。相手が話したくないときも、そこで終えます。</li></ul>
+
+<p><strong>手に残るもの</strong><br>まだ答えの無い問いと、これではなさそうだと分かったもの。</p>
+<p><strong>もとにした見方</strong><br>相手の分からなさを、聞く側も<a href="empathy.html#em-not-knowing">同じように体験している</a>のかもしれません。聞き方が悪かったとは限りません。すぐに解消せずに<a href="holding.html#抱持の二つの場合">抱えておく</a>と、輪郭が見えてくることがあります。抱えることが、<a href="state-loop.html">いつもよいとは限りません</a>。</p>
+</details>
+
+<details class="ps-sub" id="lm-ease" data-peek><summary>守らなくてよい所をつくる</summary>
+
+<p><strong>呼ぶとき</strong><br>「大丈夫です」と話が閉じた、言い訳が続いた、怒り出した、のように、相手が身構えたとき。</p>
+<p><strong>すること</strong><br></p>
+<ul>
+<li>先に、自分がいま揺れを抱えていられるかを見ます。急いでいるなら、そこから緩めます。</li>
+<li>理屈で突かずに、相手の言ったことを少し言い換えて聞き返します。</li>
+<li>話しても失われないものがあれば、先に伝えます。約束できることだけを言います。話さなくてもよい、とも伝えます。</li>
+</ul>
+<p><strong>手に残るもの</strong><br>話しても話さなくてもよい、という相手の選び先。</p>
+<p><strong>もとにした見方</strong><br><a href="defense-mechanisms.html#聞き返す聞き方は抵抗を呼びにくい">聞き返す聞き方は、抵抗を呼びにくい</a>、という面接の研究があります。伝え方は「<a href="loss-first.html">何が失われないかを先に伝える</a>」にあります。場は<a href="state-loop.html#人と人では何が起きているか">そこにいる人の状態でできている</a>、と見るので、聞く側の急ぎも、相手の身構えの一部になります。</p>
+</details>
+
+<details class="ps-sub" id="lm-tact" data-peek><summary>いつ、どう返すかを加減する</summary>
+
+<p><strong>呼ぶとき</strong><br>「この人は恥ずかしいのだ」のように、相手の気持ちが見えた気がして、言いたくなったとき。</p>
+<p><strong>すること</strong><br></p>
+<ul>
+<li>相手がまだ揺れているなら、待ちます。</li>
+<li>返すときは、見立てでなく、見えた動きを言います。「ここで、少し止まられたように見えました」。</li>
+<li>相手の受け取り方を見て、そこで止めるか、もう一言聞くかを決めます。</li>
+</ul>
+<p><strong>手に残るもの</strong><br>相手が、違うと言って直せる一言。</p>
+<p><strong>もとにした見方</strong><br>フェレンツィは、いつ、どんな形で伝えるかを決める力を加減と呼び、<a href="empathy.html#寄ることと自分を見て判断することの揺れ">共感する力のことだ</a>と書きました。見えた気がしても、当たっているとは限りません。見立ては<a href="psyche-asis.html#照らし合わせは手がかりまでにとどめる">手がかりまでにとどめます</a>。</p>
+</details>
+
+</div></details><details class="sec" id="聞いたあとで" open><summary><h2 class="sec-h2">聞いたあとで</h2></summary><div class="secbody">
+
+
+<div class="tablefit ks-stack uml-ops">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>小さなやり方</th>
+<th>呼ぶとき</th>
+<th>やり方を書いたページ</th>
+<th>考え方を書いたページ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="小さなやり方"><a href="#lm-pull">うれしく聞いた話と、早く済ませたかった話を比べる</a></td>
+<td data-label="呼ぶとき">書き留めを読み返すとき</td>
+<td data-label="やり方を書いたページ">—</td>
+<td data-label="考え方を書いたページ"><a href="metacognition.html">メタ認知とは</a></td>
+</tr>
+<tr>
+<td data-label="小さなやり方"><a href="#lm-digest">持ち越さず、消化する</a></td>
+<td data-label="呼ぶとき">会ったあとも、何かが残っているとき</td>
+<td data-label="やり方を書いたページ">—</td>
+<td data-label="考え方を書いたページ"><a href="emotional-processing.html">感情処理とは</a></td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="ps-sub" id="lm-pull" data-peek><summary>うれしく聞いた話と、早く済ませたかった話を比べる</summary>
+
+<p><strong>呼ぶとき</strong><br>聞いたことを読み返すとき。とくに、自分にもう案があるとき。</p>
+<p><strong>すること</strong><br></p>
+<ul>
+<li>うれしく聞いた話と、早く済ませたかった話に、別の印を付けます。</li>
+<li>二つを見比べて、自分がどちらへ引っ張られていたかを書き添えます。</li>
+<li>早く済ませたかった話を、一つだけ読み直します。</li>
+</ul>
+<p><strong>手に残るもの</strong><br>自分が引っ張られていた向きと、拾い直した話。</p>
+<p><strong>もとにした見方</strong><br>作りたい気持ちがあるから進めますが、見え方を引っ張ることもあります。気持ちを消そうとはせずに、<a href="psyche-asis.html#pa-zero">指さして</a>、聞いたことの横に並べます。</p>
+</details>
+
+<details class="ps-sub" id="lm-digest" data-peek><summary>持ち越さず、消化する</summary>
+
+<p><strong>呼ぶとき</strong><br>会ったあとも、怒りや重さが残っているとき。</p>
+<p><strong>すること</strong><br></p>
+<ul>
+<li>次へ移る前に、短い時間を空けます。</li>
+<li>残っているものを、だれかのせいにする前に、在るものとして感じます。</li>
+<li>二人で聞いたなら、それぞれに湧いたものを話します。相手の秘密は、外で話しません。</li>
+<li>続くようなら、一日に会う人数を減らし、休みを入れます。</li>
+</ul>
+<p><strong>手に残るもの</strong><br>次の人に会える具合。または、今日はここまでにする、という判断。</p>
+<p><strong>もとにした見方</strong><br>処理しきれないものは、溜まったり、<a href="emotional-processing-mine.html#出力--渡す溜まる漏れる">別の形で漏れたりします</a>。次の人に冷たくなる、といった形です。持ちこたえられる幅は、心がけだけでなく、<a href="psyche-asis.html#pa-load">体調や休む機会</a>でも変わります。</p>
+</details>
+
+</div></details><details class="sec" id="つないで使う--一つの例" open><summary><h2 class="sec-h2">つないで使う — 一つの例</h2></summary><div class="secbody">
+
+
+<details id="lm-case" data-peek open><summary>例 — 書類を持ち帰った人</summary>
+
+<p>Claude が作った例です。市役所の窓口を、申請のしかたを見直している担当者が後ろで見ています。書類を持ってきた人がいました。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>起きたこと</th>
+<th>そのときにしたこと</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="起きたこと">職員が大きな声で「世帯が分かれているんですか」と聞いた。その人は「また来ます」と言って出ていった。担当者は<span class="onomatopoeia">〈かっ〉</span>として、「職員の対応に問題」と書きかけた。いつもの自分なら、ここまで怒らない</td>
+<td data-label="そのときにしたこと"><a href="#lm-still">いつもの静けさから、ずれを見る</a></td>
+</tr>
+<tr>
+<td data-label="起きたこと">出ていった人の恥ずかしさが移ったのかもしれない。前に、自分が人前で家のことを聞かれた時の気持ちかもしれない。分からないまま持っておく</td>
+<td data-label="そのときにしたこと"><a href="#lm-whose">だれのものかを、一度疑う</a></td>
+</tr>
+<tr>
+<td data-label="起きたこと">職員の側にも寄ってみる。列は七人で、電話も鳴っている。大きな声は、急いでいる声にも聞こえてきた</td>
+<td data-label="そのときにしたこと"><a href="#lm-return">寄って、戻る</a></td>
+</tr>
+<tr>
+<td data-label="起きたこと">窓口が空いてから、見えたことだけを返す。「さっき、声が通るなと思って見ていました」。職員は「ああでもしないと、次の人が待てないんです」と言い、「家のことを聞くの、本当は嫌なんですよ」と続けた</td>
+<td data-label="そのときにしたこと"><a href="#lm-tact">いつ、どう返すかを加減する</a></td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>担当者は「職員の対応に問題」を消しました。出ていった人の気持ちは、まだ分からないままです。使ったのは、小さなやり方のうちの四つでした。</p>
+</details>
+
+</div></details><details class="sec" id="使う前に" open><summary><h2 class="sec-h2">使う前に</h2></summary><div class="secbody">
+
+
+<p><a id="lm-before"></a></p>
+<ul>
+<li><strong>もとの論の場</strong>：フェレンツィの論などは、治療の場について書かれたものです。ふだんの会話に当てたのは Claude の読みで、治療や診断のやり方ではありません。</li>
+<li><strong>湧いた感じを、証拠にしない</strong>：感じが強くても、相手の気持ちが分かったことにはなりません。相手に確かめるまで、仮のものとして持ちます。</li>
+<li><strong>相手を型に入れない</strong>：見るのは、聞く側の心です。</li>
+<li><strong>つらさが強いとき</strong>：相手でも自分でも、つらさが強いときは聞くのを止め、専門の人につなぎます。</li>
+</ul>
+</div></details><details class="sec" id="発達の段階によってこのやり方はどう読まれるか" open><summary><h2 class="sec-h2">発達の段階によって、このやり方はどう読まれるか</h2></summary><div class="secbody">
+
+
+<p><a id="lm-stages"></a>🚧 工事中</p>
+</div></details><details class="sec" id="保持論点"><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+<ul>
+<li>治療の場で書かれた聞く側の技能は、ふだんの仕事の会話に、どこまで当てはまるのか。</li>
+<li>移ってきたものか、自分のものかは、あとからなら確かめられるのか。</li>
+</ul>
+</div></details><details class="sec" id="このページについて"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+<p><a id="lm-method"></a>小さなやり方の分け方と名前は、Claude の案です。はじめは「<a href="service-design-12-1.html">サービス設計12箇条の第1条を、実際にやる</a>」の中に書いていました。ほかの場面でも同じことが要るので、取り出してここに置きました。使う中で要るものが出てきたら、足します。まだ実際の仕事の場では試していません。</p>
+<p>一つずつは、それだけを開いても使えるように書いています。呼ぶとき、すること、手に残るもの、もとにした見方、の四つの形です。</p>
+<p>ほかのページとの受け持ちは、次のように分けています。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>ページ</th>
+<th>受け持つこと</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="ページ">このページ</td>
+<td data-label="受け持つこと">話を聞いている最中と、そのあとに、することを一つずつ</td>
+</tr>
+<tr>
+<td data-label="ページ"><a href="psyche-asis.html">心の現状分析手法（私の場合）</a></td>
+<td data-label="受け持つこと">自分や相手の心のいまを見る、五つの見方の全体。pjdhiro の一事例</td>
+</tr>
+<tr>
+<td data-label="ページ"><a href="emotional-processing-mine.html">感情処理のプロセス</a></td>
+<td data-label="受け持つこと">感情が湧いてから渡すまでの、心の中の構造</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</div></details><details class="sec" id="出典" open><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+
+
+<p><a id="lm-sources"></a></p>
+<ul>
+<li>Wilson, T. D., &amp; Dunn, E. W. (2004). Self-knowledge: Its limits, value, and potential for improvement. <em>Annual Review of Psychology</em>, 55, 493–518. <a href="https://doi.org/10.1146/annurev.psych.55.090902.141954">doi:10.1146/annurev.psych.55.090902.141954</a></li>
+<li>ほかの論の出典は、リンク先のそれぞれのページにあります。</li>
+</ul>
+</div></details>
+            </article>
+            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-org.html">経営学と金融の案内</a><a class="reader-trail__prev" rel="prev" href="service-design-12-1.html">← 前へ：サービス設計12箇条の第1条を、実際にやる</a><a class="reader-trail__next" rel="next" href="service12-lib.html">次へ：サービス設計12箇条で使う、小さなやり方 →</a></p></nav>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="psyche-asis.html">心の現状分析手法（私の場合）</a> ・
+                <a href="emotional-processing-mine.html">感情処理のプロセス</a> ・
+                <a href="empathy.html">共感とは</a> ・
+                <a href="loss-first.html">何が失われないかを先に伝える</a> ・
+                <a href="service-design-12-1.html">サービス設計12箇条の第1条を、実際にやる</a> ・
+                <a href="interpersonal-skills.html">人間関係のスキル</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

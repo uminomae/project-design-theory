@@ -17,7 +17,7 @@
 
 ## 2. 要旨（読んだ内容に基づく）
 
-本論文は、現代の大規模・高次元データの解析にトポロジーと幾何学の手法を適用する方法を論じる。著者は、データ解析において（1）定性的情報の重要性、（2）距離関数の理論的正当化の欠如、（3）座標系の非自然性、（4）パラメータ選択よりも要約の価値、という4つの問題を提起し、これらにトポロジーが自然に対応できることを論じる。主要なツールとして persistent homology を導入し、点群データから simplicial complex を構築してホモロジーを計算する手法を詳述する。自然画像統計への応用例では、高次元画像パッチデータからトポロジー的構造（Klein bottle への埋め込み）を発見した事例を紹介する。
+本論文は、現代の大規模・高次元データの解析にトポロジーと幾何学の手法を適用する方法を論じる。著者は、データ解析において（1）定性的情報の重要性、（2）距離関数の理論的正当化の欠如、（3）座標系の非自然性、（4）パラメータ選択よりも要約の価値、という4つの問題を提起し、これらにトポロジーが自然に対応できることを論じる。主要なツールとして persistent homology を導入し、点群データから simplicial complex を構築してホモロジーを計算する手法を詳述する。自然画像統計への応用例では、高次元画像パッチデータからトポロジー的構造（three circle model と、Klein bottle のまわりへの密度の集中）を見いだした事例を紹介する。
 
 ## 3. 主要主張（原文引用付き）
 
@@ -27,7 +27,7 @@
 
 データの大域的構造を理解するためには、定量的な距離よりも、接続性やループ構造といった定性的な幾何学情報が重要であると主張する。
 
-### 主張 2: Persistent homology はパラメータ選択問題を解決する
+### 主張 2: Persistent homology は固定のしきい値を選ばずに済ませる
 
 > "The key to obtaining the desired homological information is to avoid selecting a fixed value of the threshhold epsilon, and instead to obtain a useful summary of the homological information for all the different values of epsilon at once. This philosophy is referred to as persistence" (p.265)
 
@@ -39,11 +39,11 @@
 
 パラメータの変化に対する不変量の振る舞いを、圏論的な関手性の概念で統一的に扱えることが、トポロジー的データ解析の数学的基盤となる。
 
-### 主張 4: 自然画像の空間には Klein bottle 構造が発見された
+### 主張 4: 高コントラストの画像パッチの密度分布の一部は Klein bottle のまわりに集中すると言える
 
-> "the H_2 barcode, suitably trimmed with Occam's razor, suggests a two-dimensional completion of the low-k persistent H_1 basis into a Klein bottle" (p.273-274)
+> "This would then give a reasonable qualitative description for a portion of the density distribution of the high contrast 3 × 3 image patches, in that it can be said to concentrate around a Klein bottle, but with strongly reduced density around the non-vertical and non-horizontal pure quadratic patches." (p.277)
 
-3x3 画像パッチの高次元空間において、persistent homology を用いた解析により、データが Klein bottle（非可向曲面）に自然に埋め込まれることが発見された。
+理論上の three circle model は Klein bottle（非可向曲面）に自然に埋め込まれる（p.274）。密度の低いパッチの近くの点を足した集まりでは、barcode から読んだベッチ数が Klein bottle の mod 2 のベッチ数と合った（p.277）。
 
 ## 4. 方法論
 
@@ -56,7 +56,7 @@
 
 | 段階 | 対応候補 | 強度 | 原文引用 |
 |------|---------|------|---------|
-| 1 場 (Field) | 高次元データの点群空間（まだ構造が見出されていない状態） | 弱 | "there is seemingly no coherent structure to be found" (p.274, Ghrist の引用だが Carlsson も同様の文脈で議論) |
+| 1 場 (Field) | 高次元データの点群空間（まだ構造が見出されていない状態） | 弱 | "the points are scattered throughout the 7-sphere, in the sense that no point on S^7 is very far from the set, but that the density appears to vary a great deal" (p.270) |
 | 2 波 (Wave) | パラメータ変化に伴う位相的特徴の「生成」と「消滅」 | 弱 | "long intervals in the output barcode indicate the presence of a homology class which 'persists' over a long range of parameter values, while short intervals indicate cycles which are 'born' at a given parameter value and then 'die' at a nearby parameter value" (p.269) |
 | 3 縁 (Relation) | simplicial complex の境界演算子が定義する接続関係 | 弱 | "Clustering should be thought of as the statistical counterpart to the geometric construction of the path-connected components of a space, which is the fundamental building block upon which algebraic topology is based" (p.257) |
 | 4 渦 (Vortex) | なし | なし | |

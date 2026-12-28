@@ -17,33 +17,33 @@
 
 ## 2. 要旨（読んだ内容に基づく）
 
-本論文は、ドーパミンニューロンの活動が報酬の予測誤差（prediction error）を符号化しているという実験的証拠と、それを説明する計算論的枠組み（TD学習モデル）を統合的に提示する。霊長類のドーパミンニューロンは、予測されていない報酬に対しては活性化し、予測通りの報酬には反応せず、予測された報酬が得られないと抑制されるという三様式の応答を示す。著者らは、これらの応答パターンがTD（temporal difference）学習アルゴリズムの予測誤差項と定量的に一致することを示し、ドーパミン信号が報酬予測の更新と適応的行動選択を駆動する「教師信号」として機能するという仮説を提唱する。
+本論文は、ドーパミンニューロンの活動が報酬の予測誤差（prediction error）を符号化しているように見えるという先行の実験の知見と、それを説明する計算論的枠組み（TD学習モデル）を統合的に提示する。霊長類のドーパミンニューロンは、予測されていない報酬に対しては活性化し、予測通りの報酬には反応せず、予測された報酬が得られないと抑制されるという三様式の応答を示す。著者らは、これらの応答パターンがTD（temporal difference）学習アルゴリズムの予測誤差項で読めると論じ、ドーパミン信号が報酬予測の更新と適応的行動選択を駆動する「教師信号」として機能するという仮説を提唱する。
 
 ## 3. 主要主張（原文引用付き）
 
 ### 主張 1: ドーパミンニューロンは報酬予測誤差を符号化する
 
-> "the phasic activation of dopaminergic neurons in the ventral tegmental area (VTA) and substantia nigra ... these neurons code a prediction error signal that ... measures the degree to which the current sensory state differs from the last sensory state" (p.1595)
+> "their outputs appear to code for a deviation or error between the actual reward received and predictions of the time and magnitude of reward" (p.1594)
 
-ドーパミンニューロンの位相的応答は、報酬そのものではなく、予測と実際の報酬との差分（予測誤差）を表現している。予測外の報酬で活性化し、予測通りなら無反応、予測された報酬の欠如で抑制される。
+ドーパミンニューロンの位相的応答は、報酬そのものではなく、予測と実際の報酬との差分（予測誤差）を表現しているように見える、と著者らは書く（appear to code。p.1594）。予測外の報酬で活性化し、予測通りなら無反応、予測された報酬の欠如で抑制される。モデルの側では、ドーパミンニューロンへの入力が、今の感覚の状態が直前の状態とどれだけ違うかを測る surprise signal の形で届く、という仮説を置いている（p.1596）。
 
 ### 主張 2: TD学習モデルがドーパミン応答パターンを再現する
 
-> "the TD model also accounts for changes in dopaminergic activity if the time of the reward is changed" (p.1595)
+> "The model also accounts for changes in dopaminergic activity if the time of the reward is changed" (p.1596)
 
-TD学習の誤差項 delta(t) = r(t) + gamma * V(t+1) - V(t) がドーパミンニューロンの三様式の応答パターン（活性化・無反応・抑制）を定量的に再現する。報酬のタイミング変化に対する応答も含めてモデルが説明可能である。
+TD学習の誤差項 delta(t) = r(t) + gamma * V(t+1) - V(t) がドーパミンニューロンの三様式の応答パターン（活性化・無反応・抑制）を再現する、と著者らは書く。報酬のタイミング変化に対する応答も含めてモデルが説明可能である。
 
 ### 主張 3: 条件刺激への応答の転移（blocking現象を含む）
 
 > "it appears that this form of learning is associated with a transfer of an appetitive or approach-eliciting component of the reward back to the sensory cue" (p.1593)
 
-学習が進むにつれ、ドーパミンニューロンの応答は報酬そのものから、報酬を予測する条件刺激の時点へと転移する。この現象はblockingとして知られ、TDモデルの予測誤差機構で自然に説明される。
+学習が進むにつれ、ドーパミンニューロンの応答は報酬そのものから、報酬を予測する条件刺激の時点へと転移する。モデルの中で育つ重みの並びは、blocking と二次条件づけという二つの行動上の効果の説明にもなる、と著者らは書く（p.1596）。
 
 ### 主張 4: ドーパミン信号は行動選択の「価値面」を構成する
 
-> "a useful map of the quality of different directions in the arena. This sort of 'value surface' for the arena when the creature is positioned" (p.1597)
+> "endow this simple 'creature' with a useful map of the quality of different directions in the arena" (p.1597)
 
-著者らは、TD予測に基づく価値関数が、生物が環境中で行動を選択する際の「価値面（value surface）」を構成し、報酬最大化のための行動方針を導くと論じている。
+著者らは、色ごとの三つの重みが、モデルの「生き物」に、取りうる行動を見積もるための一種の認知地図、「価値面（value surface）」を与えると書く（p.1597）。予測誤差が正の向きは、先の報酬が増えやすい向きとして使える。
 
 ## 4. 方法論
 
@@ -51,7 +51,7 @@ TD学習の誤差項 delta(t) = r(t) + gamma * V(t+1) - V(t) がドーパミン�
 
 1. **電気生理学的データ**: 霊長類（サル）のVTA・黒質のドーパミンニューロンからの単一ニューロン記録。古典的条件づけ課題における報酬予測誤差応答の記録（Schultzらの先行研究群）
 2. **計算論的モデル**: Rescorla-Wagner則およびTD学習アルゴリズム。感覚入力のタップ付き遅延線（tapped delay line）表現を用い、連続時間での予測誤差を定式化
-3. **シミュレーション**: ハチの採餌行動モデル（Fig. 4）。3色の花からなる環境での報酬量学習を、TD差分学習で実装し、最適行動戦略の獲得を示す
+3. **シミュレーション**: 動き回る「生き物」のモデル（Fig. 4）。報酬の量の違う三色のブロックを置いた場での学習を、TD 学習で実装し、色ごとの重みが向きの良し悪しの地図として働くことを示す（p.1596-1597）。ハチの採餌は、先行の研究として引かれている
 
 ## 5. 5段階との対応候補
 
@@ -59,7 +59,7 @@ TD学習の誤差項 delta(t) = r(t) + gamma * V(t+1) - V(t) がドーパミン�
 |------|---------|------|---------|
 | 1 場 (Field) | なし | なし | - |
 | 2 波 (Wave) | 予測誤差信号の揺らぎ | 弱 | "dopamine neurons respond with short, phasic activations when monkeys are presented with various appetitive stimuli" (p.1594) |
-| 3 縁 (Relation) | 条件刺激と報酬の境界での予測更新 | 弱 | "the phasic activation of dopamine neurons should place plasticity only to the onset of light" (p.1594) |
+| 3 縁 (Relation) | 条件刺激と報酬の境界での予測更新 | 弱 | "the dopamine neurons should respond phasically only to the onset of light 1" (p.1596) |
 | 4 渦 (Vortex) | なし | なし | - |
 | 5 束 (Bundle) | 価値面による行動方針の束化 | 弱 | "a useful map of the quality of different directions in the arena" (p.1597) |
 

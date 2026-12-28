@@ -23,31 +23,31 @@ Braudel は、人文社会科学全体が危機的状況にある中で、歴史
 
 ### 主張 1: 時間の複数性と longue duree の優位性
 
-> "une notion de plus en plus precise de la multiplicite du temps et de la valeur exceptionnelle du temps long. Cette derniere notion, plus que l'histoire elle-meme -- l'histoire aux cent visages -- devrait interesser les sciences sociales, nos voisines." (p. 727)
+> "une notion de plus en plus précise de la multiplicité du temps et de la valeur exceptionnelle du temps long. Cette dernière notion, plus que l'histoire elle-même — l'histoire aux cent visages — devrait intéresser les sciences sociales, nos voisines." (p. 727)
 
 Braudel は、歴史学が近年の研究を通じて獲得した最も重要な認識は、時間が複数の層から成り、とりわけ長い時間 (temps long) に特別な価値があるという理解だと述べる。この認識は歴史学そのものよりも、隣接する社会諸科学にとってこそ有益であると主張する。
 
 ### 主張 2: 出来事史 (histoire evenementielle) の批判
 
-> "le temps court est la plus capricieuse, la plus trompeuse des durees." (p. 728)
+> "le temps court est la plus capricieuse, la plus trompeuse des durées." (p. 728)
 
 短い時間（出来事の時間）は最も気まぐれで、最も欺瞞的な持続時間であるとする。新聞記事的な出来事の羅列は科学的反省に資する「厚み」を持たず、社会科学はむしろ出来事を恐れるとまで述べる。
 
 ### 主張 3: 構造としての longue duree の定義
 
-> "Par structure, les observateurs du social entendent une organisation, une coherence, des rapports assez fixes entre realites et masses sociales. Pour nous, historiens, une structure est sans doute assemblage, architecture, mais plus encore une realite que le temps use mal et vehicule tres longuement." (p. 731)
+> "Par structure, les observateurs du social entendent une organisation, une cohérence, des rapports assez fixes entre réalités et masses sociales. Pour nous, historiens, une structure est sans doute assemblage, architecture, mais plus encore une réalité que le temps use mal et véhicule très longuement." (p. 731)
 
 longue duree における「構造」とは、社会的現実と集団の間の比較的安定した関係であり、歴史家にとってはそれは時間が容易には磨耗させず、非常に長期にわたって運搬する現実である。地理的制約、精神的枠組み、文明の持続などがその具体例として挙げられる。
 
 ### 主張 4: モデルは longue duree の中で検証されねばならない
 
-> "la duree qu'ils impliquent dependent assez etroitement, a mon sens, leur signification et leur valeur d'explication." (p. 741)
+> "de la durée qu'ils impliquent dépendent assez étroitement, à mon sens, leur signification et leur valeur d'explication." (p. 741)
 
 Levi-Strauss の構造人類学モデルや数理社会科学のモデルを論じた上で、モデルの意味と説明価値はそれが含意する持続時間に密接に依存すると主張する。longue duree の中を循環するモデルこそが最も有効であり、短期モデルは限定的な価値しか持たないとする。
 
 ### 主張 5: 歴史学と社会学の時間観の根本的相違
 
-> "les temps des sociologues ne peut etre le notre; la structure profonde de notre metier y repugne." (p. 749)
+> "le temps des sociologues ne peut être le nôtre ; la structure profonde de notre métier y répugne." (p. 749)
 
 社会学者の時間と歴史家の時間は根本的に異なると述べる。社会学者は時間を任意に切断・停止し、共時的な「不動の映像」を作ろうとするが、歴史家の仕事の根本構造はそれを拒否する。この不一致こそが両分野の真の論争点であると指摘する。
 
@@ -64,9 +64,9 @@ Levi-Strauss の構造人類学モデルや数理社会科学のモデルを論�
 
 | 段階 | 対応候補 | 強度 | 原文引用 |
 |------|---------|------|---------|
-| 1 場 (Field) | longue duree の「構造」概念 -- 時間が容易には変えず長期にわたって持続する基底的現実。まだ分化していない「場」としてではなく、既に安定した構造として記述されている点で、5段階の「場」とは性質が異なる | 弱 | "une realite que le temps use mal et vehicule tres longuement" (p. 731) |
-| 2 波 (Wave) | conjoncture の概念 -- 10年、20年、50年単位の景気循環・社会変動の波。oscillation cyclique として明示的に記述される | 弱 | "la nouvelle histoire economique et sociale met au premier plan de sa recherche l'oscillation cyclique" (p. 727) |
-| 3 縁 (Relation) | 歴史学と社会科学の「境界」における対話と緊張。Braudel は学問間の frontiere での交流と衝突を論文全体の主題としている | 弱 | "engagees dans des chicanes sur les frontieres qui les separent, ou ne les separent pas, ou les separent mal des sciences voisines" (p. 725) |
+| 1 場 (Field) | longue duree の「構造」概念 -- 時間が容易には変えず長期にわたって持続する基底的現実。まだ分化していない「場」としてではなく、既に安定した構造として記述されている点で、5段階の「場」とは性質が異なる | 弱 | "une réalité que le temps use mal et véhicule très longuement" (p. 731) |
+| 2 波 (Wave) | conjoncture の概念 -- 10年、20年、50年単位の景気循環・社会変動の波。oscillation cyclique として明示的に記述される | 弱 | "La nouvelle histoire économique et sociale met au premier plan de sa recherche l'oscillation cyclique" (p. 727) |
+| 3 縁 (Relation) | 歴史学と社会科学の「境界」における対話と緊張。Braudel は学問間の frontiere での交流と衝突を論文全体の主題としている | 弱 | "engagées dans des chicanes sur les frontières qui les séparent, ou ne les séparent pas, ou les séparent mal des sciences voisines" (p. 725) |
 | 4 渦 (Vortex) | なし | なし | -- |
 | 5 束 (Bundle) | なし | なし | -- |
 

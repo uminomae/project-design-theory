@@ -23,7 +23,7 @@ Perelman は Hamilton の Ricci flow プログラム（`d/dt g_ij = -2 R_ij`）�
 
 ### 主張 1: Ricci flow は（ゲージ自由度のもとで）勾配流である
 
-Perelman は汎関数 F = ∫ (R + |∇f|²) e^{-f} dV を導入し、その第一変分を計算することで、（測度 dm = e^{-f} dV を固定すると）Ricci flow がこの汎関数の L² 勾配流になることを示す。これは Hamilton 以来の「Ricci flow は gradient-like であるべき」という予想を確認する結果である。
+Perelman は汎関数 F = ∫ (R + |∇f|²) e^{-f} dV を導入し、その第一変分を計算することで、（測度 dm = e^{-f} dV を固定すると）Ricci flow がこの汎関数の L² 勾配流になることを示す。これは、RG flow とのつながりが示唆する「Ricci flow は gradient-like のはず」という見込み（p.3）を確かめる結果である。
 
 > "Therefore, the symmetric tensor −(R_ij +∇_i∇_j f) is the L² gradient of the functional F^m = ∫(R + |∇f|²)dm, where now f denotes log(dV/dm). Thus given a measure m, we may consider the gradient flow (g_ij)_t = −2(R_ij +∇_i∇_j f) for F^m." (§1.1, p.5)
 
@@ -61,7 +61,7 @@ shrinking case（λ>0）を扱うため、Perelman は scale パラメータ τ 
 
 §13 で Perelman は 3次元での大域像をスケッチし、thick-thin 分解と、特異点での surgery を繰り返すことで幾何化予想に到達する戦略を示す。ただし surgery の技術的詳細は本論文外である。
 
-> "Then at the time T we can replace the tips of the horns by smooth caps and continue running the Ricci flow until the solution goes singular for the next time, etc.t. It turns out that those tips can be chosen in such a way that the need for the surgery will arise only finite number of times on every finite time interval." (§13.2, p.37)
+> "Then at the time T we can replace the tips of the horns by smooth caps and continue running the Ricci flow until the solution goes singular for the next time, e.t.c. It turns out that those tips can be chosen in such a way that the need for the surgery will arise only finite number of times on every finite time interval." (§13.2, p.37)
 
 > "Thus the topology of the original manifold can be reconstructed as a connected sum of manifolds, admitting a thick-thin decomposition as in 13.1, and quotients of S³ and S² × R." (§13.2, p.37–38)
 
@@ -69,7 +69,7 @@ shrinking case（λ>0）を扱うため、Perelman は scale パラメータ τ 
 
 ### 主張 6: RG flow との類似（哲学的動機）
 
-Perelman は Wilson の renormalization group (RG) flow との類比を明示し、Ricci flow を「空間をより小さいスケールで見るときの metric の階層の流れ」と解釈する。本論文の着想の一部はこの類比から来ていると述べる。
+Perelman は Wilson の renormalization group (RG) flow との類比を明示し、Ricci flow を「空間をより小さいスケールで見るときの metric の階層の流れ」と解釈する。この類比は Ricci flow が gradient-like のはずだと示唆する、と述べる（p.3）。Perelman はこの段を speculate と断っている。
 
 > "decreasing of t should correspond to looking at our Space through a microscope with higher resolution, where Space is now described not by some (riemannian or any other) metric, but by an hierarchy of riemannian metrics, connected by the Ricci flow equation." (§2, p.3)
 
@@ -83,7 +83,7 @@ Perelman の方法論は以下の組み合わせである:
 4. **反証法によるスケーリング議論**: no local collapsing 定理の証明は、collapse する球列を仮定して μ(g_ij(t_k), r_k²) → −∞ を導き、(3.4) の単調性と矛盾させる (§4.1, p.10)。
 5. **物理的類比による動機づけ**: canonical ensemble のエントロピーおよび Wilsonian RG flow との類比を明示し、汎関数の幾何学的「意味」を与える (§2, §5)。
 6. **Hamilton の既存結果の再利用**: Ivey–Hamilton の almost nonnegative curvature estimate、Hamilton の compactness theorem、differential Harnack 不等式など Hamilton プログラムの既存ツールを不可欠な補助として使う (Introduction §1, §3*)。
-7. **証明の粒度の意図的な非均等性**: §1–§10 は完全な証明を与え、§11–§13（3次元応用と幾何化）は sketch にとどめ、surgery の詳細は別稿に委ねる (§13.2, p.37)。
+7. **証明の粒度の意図的な非均等性**: §1–§10 は次元や曲率の制限の要らない結果を扱い、§13（幾何化予想の証明）は brief sketch にとどめ (Introduction §3, p.4)、surgery の詳細は別稿に委ねる (p.3)。
 
 ## 5. 5段階との対応候補
 
@@ -91,7 +91,7 @@ Perelman の方法論は以下の組み合わせである:
 |------|---------|------|---------|
 | 1 場 (Field) | Riemannian metric g_ij そのものを「場」と見なす見方。§2 で Wilsonian RG flow と結び、metric を「階層的に連なる場」として描く | 弱 | "Space is now described not by some (riemannian or any other) metric, but by an hierarchy of riemannian metrics, connected by the Ricci flow equation." (§2, p.3) |
 | 2 波 (Wave) | Ricci flow による metric の時間発展 `(g_ij)_t = −2 R_ij`。曲率に応じて metric が「揺れ」ながら進化する | 弱 | "the evolution equation (d/dt)g_ij(t) = −2 R_ij for a riemannian metric g_ij(t)" (Introduction §1, p.1) |
-| 3 縁 (Relation) | 有限時間特異点 T における曲率の集中と、neck の pinching — 部分が繋がる/切れる境界の出来事。no local collapsing 定理は「境界での崩壊」を禁じる | 弱 | "The most natural way of forming a singularity in finite time is by pinching an (almost) round cylindrical neck." (Introduction §2, p.2); "If M is closed and T < ∞, then g_ij(t) is not locally collapsing at T." (§4.1, p.10) |
+| 3 縁 (Relation) | 有限時間特異点 T における曲率の集中と、neck の pinching — 部分が繋がる/切れる境界の出来事。no local collapsing 定理は「境界での崩壊」を禁じる | 弱 | "The most natural way of forming a singularity in finite time is by pinching an (almost) round cylindrical neck." (Introduction §1, p.2); "If M is closed and T < ∞, then g_ij(t) is not locally collapsing at T." (§4.1, p.10) |
 | 4 渦 (Vortex) | ancient solution / blow-up limits の κ-noncollapsed 構造。特異点近傍で一つの「まとまり」として立ち上がるモデル幾何（S³, S²×R など） | 弱 | "(a subsequence of) the scalings of g_ij(t_k) at p_k with factors Q_k converges to a complete ancient solution to the Ricci flow, which is κ-noncollapsed on all scales for some κ > 0." (§4.2 Corollary, p.11); "either the curvature goes to infinity everywhere, and then M is a quotient of either S³ or S² × R, or the region of high curvature in g_ij(t) is the union of several necks and capped necks" (§13.2, p.37) |
 | 5 束 (Bundle) | thick-thin 分解と connected sum 表示 — 多様体が「複数の幾何の束」として再構成される（幾何化予想の帰結） | 弱 | "the manifold M admits a thick-thin decomposition M = M_thick ∪ M_thin" (§13.1, p.37); "Thus the topology of the original manifold can be reconstructed as a connected sum of manifolds, admitting a thick-thin decomposition as in 13.1, and quotients of S³ and S² × R." (§13.2, p.37–38) |
 

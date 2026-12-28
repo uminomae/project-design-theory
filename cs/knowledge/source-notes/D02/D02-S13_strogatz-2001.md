@@ -31,7 +31,7 @@
 
 ### 主張 2: 構造を単純化し動態を研究する — 結合振動子系の解析
 
-> "All the network topologies discussed so far — chains, grids, lattices and fully-connected graphs — have been completely regular (Fig. 3a, b). Those simple simplifications allowed us to focus on the complexity caused by the nonlinear dynamics of the nodes, without being burdened by any additional complexity in the network structure itself." (p.272)
+> "All the network topologies discussed so far — chains, grids, lattices and fully-connected graphs — have been completely regular (Fig. 3a, b). Those simple architectures allowed us to focus on the complexity caused by the nonlinear dynamics of the nodes, without being burdened by any additional complexity in the network structure itself." (p.272)
 
 簡素な規則ネットワーク上で結合振動子を解析することで、ノードの非線形動態のみに起因する集団挙動（同期、パターン形成、チャオス）を分離して研究できる。
 
@@ -45,13 +45,13 @@
 
 ### 主張 4: Small-world ネットワーク — 規則と無作為の中間にある普遍構造
 
-> "Watts and Strogatz studied a simple model that can be tuned through this middle ground: a regular lattice where the original links are replaced by random ones with some probability 0 ≤ φ ≤ 1. They found that the slightest bit of rewiring transforms the network into a 'small world', with short paths like the giant component of a random graph. Yet the network is much more highly clustered than a random graph, in the sense that if A is linked to B and B is linked to C, there is a greatly increased probability that A will also be linked to C (a property that sociologists call 'transitivity')." (p.273)
+> "Watts and Strogatz studied a simple model that can be tuned through this middle ground: a regular lattice where the original links are replaced by random ones with some probability 0 ≤ φ ≤ 1. They found that the slightest bit of rewiring transforms the network into a 'small world', with short paths between any two nodes, just as in the giant component of a random graph. Yet the network is much more highly clustered than a random graph, in the sense that if A is linked to B and B is linked to C, there is a greatly increased probability that A will also be linked to C (a property that sociologists call 'transitivity')." (p.272-273)
 
 正格子の一部リンクを確率 φ で無作為リンクに置換すると、わずかな置換率で平均経路長が短くなり（small-world 特性）、かつクラスタリング係数は規則格子並みに高く保たれる。実世界のネットワーク（神経系、送電網、社会ネットワーク）はこの「規則性と無作為性の中間」にある。
 
 ### 主張 5: スケールフリーネットワーク — 優先的付着によるべき則的次数分布
 
-> "In any real network, some nodes are more highly connected than others are. To quantify this effect, let pk denote the fraction of nodes that have k links. Here k is called the degree and pk is the degree distribution. The simplest random graph models predict a bell-shaped Poisson distribution for pk. But for many real networks, pk is highly skewed and decays much more slowly than a Poisson. [...] Taken literally, this form of heavy-tailed distribution would imply an infinite variance. In reality, there are a few nodes with many links. [...] Barabási and Jeong have dubbed these networks 'scale-free', by analogy with fractals, phase transitions and other situations where power laws arise and no single characteristic scale can be defined." (p.274)
+> "In any real network, some nodes are more highly connected than others are. To quantify this effect, let pk denote the fraction of nodes that have k links. Here k is called the degree and pk is the degree distribution. The simplest random graph models predict a bell-shaped Poisson distribution for pk. But for many real networks, pk is highly skewed and decays much more slowly than a Poisson. [...] Taken literally, this form of heavy-tailed distribution would imply an infinite variance. In reality, there are a few nodes with many links. [...] Barabási, Albert and Jeong have dubbed these networks 'scale-free', by analogy with fractals, phase transitions and other situations where power laws arise and no single characteristic scale can be defined." (p.274)
 
 > "The earliest work is due to Simon in 1955, now independently rediscovered by Barabási, Albert and Jeong. They showed that a heavy-tailed degree distribution emerges automatically from a stochastic growth model in which new nodes are added continuously and attach themselves preferentially to existing nodes, with probability proportional to the degree of the target node. Richly connected nodes get richer, and the result is pk ~ k^(−3)." (p.274)
 
@@ -59,7 +59,7 @@ WWW・代謝ネットワーク・電話呼び出しグラフなど多くの実�
 
 ### 主張 6: ネットワーク構造は機能に影響する — ロバスト性 vs 脆弱性
 
-> "Could there be a functional advantage to scale-free architecture? Albert, Jeong and Barabási suggested that scale-free networks are resistant to random failures because a few hubs dominate their topology (Fig. 3d). Any node that fails probably has a small degree [...] The flip side is that such networks are vulnerable to deliberate attacks on the hubs." (p.274)
+> "Could there be a functional advantage to scale-free architecture? Albert, Jeong and Barabási suggested that scale-free networks are resistant to random failures because a few hubs dominate their topology (Fig. 3d). Any node that fails probably has small degree [...] The flip side is that such networks are vulnerable to deliberate attacks on the hubs." (p.274)
 
 スケールフリー構造は偶発的故障に強い（大半の低次数ノードの故障では全体のトポロジーが崩れない）が、ハブへの意図的攻撃には脆弱である。構造と機能（創造的挙動）の不可分性がここで明示される。
 
@@ -77,10 +77,10 @@ WWW・代謝ネットワーク・電話呼び出しグラフなど多くの実�
 
 | 段階 | 対応候補 | 強度 | 原文引用 |
 |------|---------|------|---------|
-| 1 場 (Field) | 独立に動作するノード群の集合、および規則的な連結トポロジー（格子・鎖）。非動作前の「配線図」の可能空間 | 弱 | "All the network topologies discussed so far — chains, grids, lattices and fully-connected graphs — have been completely regular [...] Those simple simplifications allowed us to focus on the complexity caused by the nonlinear dynamics of the nodes, without being burdened by any additional complexity in the network structure itself." (p.272) |
-| 2 波 (Wave) | 結合の導入に伴う相互影響の芽生え、ノード間の位相ズレ・情報伝播の広がり | 弱 | "Suppose that many identical lasers are arranged side by side in a regular chain or ring, interacting with their neighbours by evanescent coupling or by overlap of their electric fields. Will the lasers lock their phases together spontaneously, or break up into a standing wave pattern, or beat each other into incoherence?" (p.269) |
-| 3 縁 (Relation) | 臨界結合強度 Kc での位相転移閾値 / small-world 再配線率 φ / scale-free 指数 γ=3 の成長境界 — 未決定性が「決まる」条件としての閾値群 | 強 | "the oscillators are desynchronized completely until the coupling strength K exceeds a critical value Kc. After that, the population splits into a partially synchronized state [...]" (p.271); "A phase transition occurs at m = n/2, where many clusters crosslink spontaneously to form a single giant component." (p.273) |
-| 4 渦 (Vortex) | 部分同期状態 r>0 の確立 / 巨大連結成分（giant component）の出現 / スケールフリーにおけるハブの成長 — 個として立ち上がる構造 | 強 | "a small cluster of oscillators suddenly 'freezes' into synchrony. For still greater coupling, all the oscillators become locked in phase and amplitude (Fig. 2)." (p.270); "giant component [...] contains on the order of n nodes (more precisely, its size scales linearly with n, as n→∞), while its closest rival contains only about log n nodes." (p.273) |
+| 1 場 (Field) | 独立に動作するノード群の集合、および規則的な連結トポロジー（格子・鎖）。非動作前の「配線図」の可能空間 | 弱 | "All the network topologies discussed so far — chains, grids, lattices and fully-connected graphs — have been completely regular [...] Those simple architectures allowed us to focus on the complexity caused by the nonlinear dynamics of the nodes, without being burdened by any additional complexity in the network structure itself." (p.272) |
+| 2 波 (Wave) | 結合の導入に伴う相互影響の芽生え、ノード間の位相ズレ・情報伝播の広がり | 弱 | "Now suppose that many identical lasers are arranged side by side in a regular chain or ring, interacting with their neighbours by evanescent coupling or by overlap of their electric fields. Will the lasers lock their phases together spontaneously, or break up into a standing wave pattern, or beat each other into incoherence?" (p.269) |
+| 3 縁 (Relation) | 臨界結合強度 Kc での位相転移閾値 / small-world 再配線率 φ / scale-free 指数 γ=3 の成長境界 — 未決定性が「決まる」条件としての閾値群 | 強 | "the oscillators are desynchronized completely until the coupling strength K exceeds a critical value Kc. After that, the population splits into a partially synchronized state [...]" (p.271); "A phase transition occurs at m = n/2, where many clusters crosslink spontaneously to form a single giant component." (p.272) |
+| 4 渦 (Vortex) | 部分同期状態 r>0 の確立 / 巨大連結成分（giant component）の出現 / スケールフリーにおけるハブの成長 — 個として立ち上がる構造 | 強 | "a small cluster of oscillators suddenly 'freezes' into synchrony. For still greater coupling, all the oscillators become locked in phase and amplitude (Fig. 2)." (p.271); "giant component [...] contains on the order of n nodes (more precisely, its size scales linearly with n, as n→∞), while its closest rival contains only about log n nodes." (p.272) |
 | 5 束 (Bundle) | スケールフリー次数分布 pk ~ k^(-γ) としての普遍構造、small-world のクラスタリング+短経路の二重性として残る統計構造 | 強 | "'scale-free', by analogy with fractals, phase transitions and other situations where power laws arise and no single characteristic scale can be defined." (p.274); "Watts and Strogatz conjectured that the same two properties — short paths and high clustering — would hold also for many natural and technological networks. Furthermore, they conjectured that dynamical systems coupled in this way would display enhanced signal propagation speed, synchronizability and computational power [...]" (p.273) |
 
 **判定基準**:

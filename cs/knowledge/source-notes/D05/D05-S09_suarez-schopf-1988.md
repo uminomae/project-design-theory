@@ -31,7 +31,7 @@ El Niño/南方振動（ENSO）の周期的変動を説明する単純な非線�
 
 > "A simple nonlinear model is proposed for the El Niño/Southern Oscillation (ENSO) phenomenon. Its key feature is the inclusion of oceanic wave transit effects through a negative, delayed feedback. A linear stability analysis and numerical results are presented to show that the period of the oscillation is typically several times the delay. It is argued such an effect can account for the long time scale of ENSO." (p.3283, Abstract)
 
-ENSOの周期が「遅延の数倍」という結論が核心。
+振動の周期が「典型的には遅延の数倍」という結論が核心。
 
 ### 主張 2: 遅延帰還を含む基本方程式
 

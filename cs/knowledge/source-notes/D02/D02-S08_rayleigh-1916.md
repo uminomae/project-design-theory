@@ -25,7 +25,7 @@ Rayleigh は Benard の実験（薄い流体層を下から加熱すると規則
 
 > "THE present is an attempt to examine how far the interesting results obtained by Benard in his careful and skilful experiments can be explained theoretically." (p.529)
 
-Rayleigh は論文の冒頭で、Benard が観察した薄い流体層における規則的セル構造の形成を理論的に説明することを目的として明示している。Benard は1mm程度の薄い流体層を均一温度の金属板上に置き、上面を自由面として実験を行い、セル状対流パターンを観察した。
+Rayleigh は論文の冒頭で、Benard が観察した薄い流体層における規則的セル構造の形成を理論的に説明することを目的として明示している。Benard は1mm程度の薄い流体層を均一温度の金属板上に置き、上面をたいてい自由面として実験を行い、セル状対流パターンを観察した。
 
 ### 主張 2: Boussinesq 近似による安定性解析
 
@@ -35,7 +35,7 @@ Rayleigh は論文の冒頭で、Benard が観察した薄い流体層におけ�
 
 ### 主張 3: 臨界条件と最大不安定性の波長
 
-> "The condition of instability is accordingly beta'gamma > 27pi^4 kappa nu / 4 zeta^4." (p.539, eq.44)
+> "The condition of instability when l, m, and s are all unrestricted is accordingly beta'gamma > 27pi^4 kappa nu / 4 zeta^4." (p.539, eq.44)
 
 粘性と熱伝導を考慮した場合、不安定性が生じるための臨界条件を導出した。この条件は温度勾配、重力による浮力効果、熱拡散率、動粘性係数、流体層厚さの関数であり、後に「Rayleigh 数」として知られる無次元数の起源となった。最大不安定性を持つ波長は流体層厚さの約2倍であることも示された（p.537, eq.28: lambda = 2 zeta）。
 

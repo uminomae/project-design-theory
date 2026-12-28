@@ -21,7 +21,7 @@
 </div>
 <!--UML:operations ファサード | プロジェクトをデザインする人 | このページ-->
 
-<figure class="glow-card reader-figure" data-zoom data-zoom-title="六つの手順"><img class="fig-compact fig-w30" src="../assets/img/project-pattern-facade-steps.svg" alt="六つの手順の見取り図。一、ノイズを減らし、周囲との差を出して、コントラストを強める。二、重要なことを一つずつ指し示し、丸を付ける。三、関係を線で結ぶ。四、線に関係の名前を付ける。五、くり返して、隠れていた丸を足す。六、しっくりくるものを上へ持ち上げ、横の線はリンクで残す。使った人が迷ったら、二か三へ戻る。" width="640" height="900" loading="lazy"><figcaption>六つの手順。コントラストを強めて丸を付け、線で結び、しっくりくるものを上に置きます。</figcaption></figure>
+<figure class="glow-card reader-figure" id="ppf-six" data-zoom data-zoom-title="六つの手順"><img class="fig-compact fig-w30" src="../assets/img/project-pattern-facade-steps.svg" alt="六つの手順の見取り図。一、ノイズを減らし、周囲との差を出して、コントラストを強める。二、重要なことを一つずつ指し示し、丸を付ける。三、関係を線で結ぶ。四、線に関係の名前を付ける。五、くり返して、隠れていた丸を足す。六、しっくりくるものを上へ持ち上げ、横の線はリンクで残す。使った人が迷ったら、二か三へ戻る。" width="640" height="900" loading="lazy"><figcaption>六つの手順。コントラストを強めて丸を付け、線で結び、しっくりくるものを上に置きます。</figcaption></figure>
 
 <!--FIGURE:project-pattern-facade-uml-->
 
@@ -197,7 +197,7 @@
 <tr><td>引き継ぎ</td><td>することを並べた一枚</td><td>手順書・記録・聞く相手</td></tr>
 </tbody></table></div></div>
 
-このサイトの目次「[心の動きを見るページ](shelf-mind.html)」も、同じ形です。題の横に一文だけを添え、本文は行き先のページに任せています。
+このサイトの目次「[心の動きの案内](shelf-mind.html)」も、同じ形です。題の横に一文だけを添え、本文は行き先のページに任せています。
 
 ## 成果事例 — プロジェクトデザインのフロー
 

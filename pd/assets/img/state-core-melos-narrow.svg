@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 1186" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img" aria-label="メロスの心の状態遷移（一日の単位）"><rect width="430" height="1186" fill="#ffffff"/><defs><marker id="cfmnN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="17" markerHeight="17" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e3a6e"/></marker><marker id="cfmnR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="17" markerHeight="17" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a04a2a"/></marker></defs><text x="12" y="28" font-size="18" fill="#0f172a" text-anchor="start" font-weight="700">メロスの心の状態遷移（一日の単位）</text>
+<text x="12" y="50" font-size="14" fill="#334155" text-anchor="start">上から下へ、目標に向かう</text>
+<circle cx="66" cy="110" r="38" fill="#eef2f7" stroke="#0f172a" stroke-width="3"/>
+<text x="66" y="106" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">いつも</text>
+<text x="66" y="126" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">通り</text>
+<text x="120" y="88" font-size="14" fill="#334155" text-anchor="start">現状（As-Is）</text>
+<text x="120" y="110" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">歌って歩く</text>
+<text x="120" y="131" font-size="14" fill="#334155" text-anchor="start">ゆっくり歩こう</text>
+<path d="M66,152 V210" stroke="#2e3a6e" stroke-width="6" marker-end="url(#cfmnN)"/>
+<text x="96" y="178" font-size="13" fill="#2e3a6e" text-anchor="start">能動</text>
+<text x="136" y="178" font-size="16" fill="#2e3a6e" text-anchor="start" font-weight="700">泳ぐ、走る</text>
+<text x="136" y="198" font-size="14" fill="#2e3a6e" text-anchor="start">川を渡り、峠へ</text>
+<path d="M66,218 V293" stroke="#a04a2a" stroke-width="4" stroke-dasharray="9 5" marker-end="url(#cfmnR)"/>
+<text x="96" y="236" font-size="13" fill="#a04a2a" text-anchor="start">Falling</text>
+<text x="96" y="257" font-size="16" fill="#a04a2a" text-anchor="start" font-weight="700">力が尽きる</text>
+<text x="96" y="276" font-size="14" fill="#a04a2a" text-anchor="start">がくりと膝を折る</text>
+<circle cx="66" cy="336" r="38" fill="#eef2f7" stroke="#0f172a" stroke-width="3"/>
+<text x="66" y="332" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">守って</text>
+<text x="66" y="352" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">いる</text>
+<text x="120" y="336" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">峠の下</text>
+<text x="120" y="357" font-size="14" fill="#334155" text-anchor="start">もう、どうでもいい</text>
+<path d="M66,378 V436" stroke="#2e3a6e" stroke-width="2.5" stroke-dasharray="3 5" marker-end="url(#cfmnN)"/>
+<text x="96" y="404" font-size="13" fill="#2e3a6e" text-anchor="start">能動</text>
+<text x="136" y="404" font-size="16" fill="#2e3a6e" text-anchor="start" font-weight="700">空</text>
+<text x="136" y="424" font-size="14" fill="#2e3a6e" text-anchor="start">まどろむ</text>
+<path d="M66,444 V519" stroke="#a04a2a" stroke-width="4" stroke-dasharray="9 5" marker-end="url(#cfmnR)"/>
+<text x="96" y="462" font-size="13" fill="#a04a2a" text-anchor="start">Falling</text>
+<text x="96" y="483" font-size="16" fill="#a04a2a" text-anchor="start" font-weight="700">希望が生れる</text>
+<text x="96" y="502" font-size="14" fill="#a04a2a" text-anchor="start">水を、一くち飲む</text>
+<circle cx="66" cy="562" r="38" fill="#eef2f7" stroke="#0f172a" stroke-width="3"/>
+<text x="66" y="558" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">守って</text>
+<text x="66" y="578" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">いる</text>
+<text x="120" y="562" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">泉のあと</text>
+<text x="120" y="583" font-size="14" fill="#334155" text-anchor="start">悪い夢だ、と遠ざける</text>
+<path d="M66,604 V662" stroke="#2e3a6e" stroke-width="6" marker-end="url(#cfmnN)"/>
+<text x="96" y="630" font-size="13" fill="#2e3a6e" text-anchor="start">能動</text>
+<text x="136" y="630" font-size="16" fill="#2e3a6e" text-anchor="start" font-weight="700">走る</text>
+<text x="136" y="650" font-size="14" fill="#2e3a6e" text-anchor="start">信頼に報いる</text>
+<path d="M66,670 V745" stroke="#a04a2a" stroke-width="4" stroke-dasharray="9 5" marker-end="url(#cfmnR)"/>
+<text x="96" y="688" font-size="13" fill="#a04a2a" text-anchor="start">Falling</text>
+<text x="96" y="709" font-size="16" fill="#a04a2a" text-anchor="start" font-weight="700">引かれる</text>
+<text x="96" y="728" font-size="14" fill="#a04a2a" text-anchor="start">大きいものの為に</text>
+<circle cx="66" cy="788" r="38" fill="#eef2f7" stroke="#0f172a" stroke-width="3"/>
+<text x="66" y="784" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">抱えて</text>
+<text x="66" y="804" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">いる</text>
+<text x="120" y="788" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">夕日の中</text>
+<text x="120" y="809" font-size="14" fill="#334155" text-anchor="start">まだ陽は沈まぬ</text>
+<path d="M66,830 V888" stroke="#2e3a6e" stroke-width="6" marker-end="url(#cfmnN)"/>
+<text x="96" y="856" font-size="13" fill="#2e3a6e" text-anchor="start">能動</text>
+<text x="136" y="856" font-size="16" fill="#2e3a6e" text-anchor="start" font-weight="700">打ち明ける</text>
+<text x="136" y="876" font-size="14" fill="#2e3a6e" text-anchor="start">刑場で、友に</text>
+<path d="M66,896 V971" stroke="#a04a2a" stroke-width="6" stroke-dasharray="9 5" marker-end="url(#cfmnR)"/>
+<text x="96" y="914" font-size="13" fill="#a04a2a" text-anchor="start">変わっている</text>
+<text x="96" y="935" font-size="16" fill="#a04a2a" text-anchor="start" font-weight="700">囚われがゆるむ</text>
+<text x="96" y="954" font-size="14" fill="#a04a2a" text-anchor="start">友が、受けとめる</text>
+<circle cx="66" cy="1014" r="38" fill="#ffffff" stroke="#334155" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="66" y="1020" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">？</text>
+<text x="120" y="1014" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">刑場のあと</text>
+<text x="120" y="1035" font-size="14" fill="#334155" text-anchor="start">材料から読めない</text>
+<rect x="12" y="1080" width="406" height="94" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="2.5"/>
+<text x="28" y="1108" font-size="15" fill="#0f172a" text-anchor="start" font-weight="700">目標・成果（To-Be）</text>
+<text x="28" y="1133" font-size="14.5" fill="#334155" text-anchor="start">はじめ：信実を見せる</text>
+<text x="28" y="1156" font-size="14.5" fill="#334155" text-anchor="start">途中から：もっと大きいもの</text></svg>

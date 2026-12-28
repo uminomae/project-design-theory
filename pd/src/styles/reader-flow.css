@@ -549,7 +549,34 @@ body.reader-flow .reader-article a[href]:not([href^="#"]):not(.reader-linkcard):
 /* ===== 小窓と戻るボタン（src/reader-peek.js・2026-11-20・pjdhiro「ページ内は戻ってこれないリンクが多いので読み続けるのがしんどい」） =====
    小窓：跳び先に data-peek が付いた説明を、跳ばずにその場で開く。<dialog> を .reader-article の中に置くので、本文の字・畳み・コードの形がそのまま効く。
    戻るボタン：ほかのページ内リンクで跳んだら左下に出す（右下は目次のボタン）。 */
-body.reader-flow .reader-article a.peek-link { text-decoration-style: dotted; text-underline-offset: 3px; }
+/* その場で小窓を開くリンク（2026-12-28）：ページが移るリンク（下線と紙の印）と一目で見分けられるよう、下線を外し、淡い地と窓の印にする。
+   クラスは JS（reader-peek.js・source-note.js）が付けるので、JS の無い画面では、実際に移るリンクの形のまま。図の箱（.uml-link）と i（.info-i）は自分の形を持つので外す */
+body.reader-flow .reader-article a.peek-link:not(.uml-link):not(.info-i):not(.reader-linkcard) {
+    --link-mark: var(--link-mark-peek);
+    padding: 0.12em 0.4em;
+    border-radius: 6px;
+    background-color: color-mix(in srgb, currentColor 9%, transparent);
+    text-decoration: none;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+    word-break: auto-phrase; /* 折り返すとき、終わりの一字だけが次の行に残らないように */
+}
+/* 表の中は行が詰まっているので、折り返した上下の地が重ならないようにする */
+body.reader-flow .reader-article td a.peek-link:not(.uml-link):not(.info-i):not(.reader-linkcard) { padding-block: 0; }
+/* 小さなやり方の早見の表（一列目が小窓の呼び出し）：名が細かく折れないよう、一列目を広く取る */
+@media (min-width: 601px) {
+    body.reader-flow .reader-article .tablefit.uml-ops:has(td:first-child > a.peek-link) :is(th, td):first-child { width: 32%; }
+}
+/* 小窓の中の、段の頭のラベル（.ps-sub の写し）。写しは中身だけなので、小窓の側で同じ形にする */
+body.reader-flow .reader-article .peek__body p > strong:first-child:has(+ br) { font-family: var(--sans); font-weight: 500; color: var(--navy); letter-spacing: 0.04em; }
+body.reader-flow .reader-article a.peek-link:not(.uml-link):not(.info-i):not(.reader-linkcard):hover { background-color: color-mix(in srgb, currentColor 18%, transparent); }
+body.reader-flow .reader-article a.peek-link:not(.uml-link):not(.info-i):not(.reader-linkcard)::after {
+    content: "\00a0";
+    padding-left: 0.75em;
+    background-color: currentColor;
+    -webkit-mask: var(--link-mark) right 55% / 0.85em 0.85em no-repeat;
+    mask: var(--link-mark) right 55% / 0.85em 0.85em no-repeat;
+}
 html.peek-open { overflow: hidden; }
 body.reader-flow .reader-article dialog.peek {
     width: min(720px, calc(100% - 32px));
@@ -595,6 +622,9 @@ body.reader-flow .reader-article .peek__link {
 }
 body.reader-flow .reader-article .peek__link-icon { flex: none; }
 body.reader-flow .reader-article .peek__link[hidden] { display: none; }
+body.reader-flow .reader-article .peek__prev[hidden] { display: none; }
+body.reader-flow .reader-article .peek__prev { flex: none; margin-left: -12px; }
+body.reader-flow .reader-article .peek__prev,
 body.reader-flow .reader-article .peek__close,
 body.reader-flow .jump-back button {
     min-width: 44px;
@@ -616,6 +646,13 @@ body.reader-flow .reader-article .peek__body img { max-width: 100%; height: auto
 body.reader-flow .reader-article .peek__foot { display: flex; justify-content: flex-end; padding: 8px 12px; border-top: 1px solid var(--glass-border-soft); }
 body.reader-flow .reader-article .peek__foot[hidden] { display: none; }
 body.reader-flow .reader-article .peek__go { min-height: 44px; padding: 0 16px; border: 1px solid var(--glass-border-faint); background: var(--glass-bg-faint); color: var(--navy); border-radius: 99px; font-size: 0.9rem; cursor: pointer; }
+body.reader-flow .reader-article :is(.peek__go, .peek__src)[hidden] { display: none; }
+/* 参照元（下の帯。押すと、もとのページの概要を小窓で開く）と、写した図表（2026-12-28） */
+body.reader-flow .reader-article .peek__src { flex: 1; margin: 0; padding: 6px 8px; font-size: 0.9rem; line-height: 1.8; }
+body.reader-flow .reader-article .peek__look p > strong:first-child { font-family: var(--sans); font-weight: 500; color: var(--navy); letter-spacing: 0.04em; }
+body.reader-flow .reader-article .peek__look figure { margin: 0 0 8px; padding: 8px; }
+body.reader-flow .reader-article .peek__look figure img { display: block; width: auto; max-width: 100%; max-height: 62vh; margin: 0 auto; }
+body.reader-flow .reader-article .peek__look-from { font-size: 0.85rem; }
 body.reader-flow .reader-article .peek__body pre { max-width: 100%; overflow-x: auto; }
 /* ほかのページに一か所だけ書いた中身を小窓で呼ぶリンク（reader-import.js・2026-11-26・人類の man） */
 body.reader-flow .reader-article a.peek__go { display: inline-flex; align-items: center; text-decoration: none; }
@@ -697,6 +734,9 @@ body.reader-flow .peek-dock.peek-dock--in-toc {
 body.reader-flow .peek-dock--in-toc .peek-dock__btn { box-shadow: none; }
 @media (max-width: 600px) {
     body.reader-flow .reader-article .peek__head { padding-left: 16px; }
+    /* 狭い幅では、題の場所を空けるため、写すボタンは印だけにする（名は aria-label にある・2026-12-28） */
+    body.reader-flow .reader-article .peek__link { min-width: 44px; min-height: 44px; padding: 0; justify-content: center; }
+    body.reader-flow .reader-article .peek__link span { display: none; }
     body.reader-flow .reader-article .peek__body { padding: 4px 16px 14px; }
 }
 
@@ -849,7 +889,7 @@ body.reader-flow .rmap-list li { margin: 0.2rem 0; }
 .mc-tools button.mc-tools__reset { border-style: dashed; margin-left: .4em; }
 .mc-tools button[hidden], .mc-none[hidden] { display: none; }
 .mc-none { margin: .2em 0 0; font-size: .9em; }
-/* 心の状態で言葉はどう誤解されるのか（mind-state-words.html）の言葉の畳み：題の下に、載っているページ・段階の数・最終更新を小さく出す（2026-12-07）。
+/* 心の状態で誤解される言葉の案内（mind-state-words.html）の言葉の畳み：題の下に、載っているページ・段階の数・最終更新を小さく出す（2026-12-07）。
    並べ替えの道具は .mc-tools を借りる */
 .msw-head { flex: 1 1 auto; min-width: 0; }
 .msw-meta { display: block; font-size: .78em; font-weight: 400; color: var(--mute); margin-top: .15em; }

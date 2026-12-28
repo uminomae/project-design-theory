@@ -59,7 +59,7 @@
 
 | 段階 | 対応候補 | 強度 | 原文引用 |
 |------|---------|------|---------|
-| 1 場 (Field) | 導入 (introduction): 場所・時・人物の提示、未分化な初期状態 | 強 | "it is the business of the introduction of drama to explain the place and time of the action... at once briefly characterize the environment" (p.117-118) |
+| 1 場 (Field) | 導入 (introduction): 場所・時・人物の提示、未分化な初期状態 | 強 | "it is the business of the introduction of the drama to explain the place and time of the action [...] it must at once briefly characterize the environment" (pp.117-118) |
 | 2 波 (Wave) | 興奮力 (exciting force) + 上昇 (rise): 行為の始動と緊張の増大 | 強 | "there arises a feeling or volition which becomes the occasion of what follows" (p.121); "a progressive intensity of interest" (p.128) |
 | 3 縁 (Relation) | 頂点 (climax): 上昇と下降の交点、対立する力の最大緊張 | 強 | "the climax naturally forms the middle point of a group of forces, which, darting in either direction, course upward and downward" (p.130) |
 | 4 渦 (Vortex) | 悲劇力 (tragic force) + 下降 (return/fall): 英雄の運命の逆転 | 弱 | "This tragic force must first receive attention. This beginning of the downward movement is best connected with the climax" (p.131) |

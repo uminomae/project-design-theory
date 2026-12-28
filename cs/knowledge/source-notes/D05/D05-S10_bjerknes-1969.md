@@ -52,7 +52,7 @@ SST 異常は surface flux anomalies ではなく、Ekman dynamics 由来の湧�
 
 ### 主張 5: Southern Oscillation の核心は Djakarta-Easter Island 間の気圧反相関
 
-> "The nodal line in the pressure oscillation is located over the western Pacific near 165°E. The equatorial pressure changes between consecutive Januaries in figures 2 to 6 also conform to that pattern."
+> "[...] the nodal line in the pressure oscillation is located over the western Pacific near 165°E. The equatorial pressure changes between consecutive Januaries in figures 2 to 6 also conform to that pattern."
 
 > "Walker did not have the Easter Island data and had to base his discussion on Santiago, Chile, where the negative correlation with Djakarta is not quite as impressive. The present author would suggest that the negative correlation at the approximate longitude of Easter Island but closer to the Equator, and thus out of reach of the extratropical disturbances, would show even better negative correlations than -0.8."
 
@@ -68,7 +68,7 @@ Walker (1923-1937) の統計的定義を動力学的 Walker Circulation と接�
 
 ### 主張 7: 南半球 winter における熱収支維持機構 (1963 年事例)
 
-> "This is what makes it possible for the positive sea-temperature anomalies in the west Pacific equatorial belt to survive a southern winter season as they did in 1963. The same condition of equatorial heat surplus that started in April 1963 thus remained long enough to vitalize the northern Hadley circulation in the northern winter of 1963-64."
+> "This is then also what makes it possible for the positive sea-temperature anomalies in the west Pacific equatorial belt to survive a southern winter season as they did in 1963. The same condition of equatorial heat surplus that started in April 1963 thus remained long enough to vitalize the northern Hadley circulation in the northern winter of 1963-64 [...]."
 
 赤道太平洋の熱異常が南半球の冬を越えて持続し、その後の北半球冬の Hadley 強化を招くという季節横断のメカニズム。ENSO の "phase-locking" 議論の萌芽。
 

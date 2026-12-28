@@ -1,4 +1,4 @@
-# Love と駆動源を見るページ
+# Love と駆動源の案内
 
 <div class="reader-lead glow-card" id="slv-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が、Love と呼ばれてきたもの、人生の駆動源、美を一つずつ見るページを集めて並べ、どこから読むかを案内しています。</p>
@@ -13,9 +13,9 @@
 
 いくつかのページは、[Love駆動開発と呼びたいもの β](love-driven-dev.html)の章から呼んでいます。創造の五段階そのものは、[創造とは](../cs/)で見ます。
 
-問いを立てて仮説を探す読み物（愛は、重力に似ていないか・起業家の漸化式と、ジュリア集合・パースの創造的な愛とアブダクションを、Love と呼びたいもので読む・時間とは：時間の向き - 僕の前に道はない）は、HOME の[探索ログ](../index.html#questions)に並べています。愛は、重力に似ていないかが使う物理のページ（重力の井戸とは ほか）は、[数と回転を見るページ](shelf-number.html)に並べています。
+問いを立てて仮説を探す読み物（愛は、重力に似ていないか・起業家の漸化式と、ジュリア集合・パースの創造的な愛とアブダクションを、Love と呼びたいもので読む・時間とは：時間の向き - 僕の前に道はない）は、HOME の[探索ログ](../index.html#questions)に並べています。愛は、重力に似ていないかが使う物理のページ（重力の井戸とは ほか）は、[数と回転の案内](shelf-number.html)に並べています。
 
-ほかの並びは、[心の動きを見るページ](shelf-mind.html)・[自我を見るページ](shelf-self.html)・[能力とは](abilities.html)・[数と回転を見るページ](shelf-number.html)・[経営学と金融を見るページ](shelf-org.html)・[AI 社会の諸問題](shelf-ai-society.html)・[原典を日本語で読む](shelf-translations.html)です。
+ほかの並びは、[心の動きの案内](shelf-mind.html)・[自我の案内](shelf-self.html)・[能力の案内](abilities.html)・[数と回転の案内](shelf-number.html)・[経営学と金融の案内](shelf-org.html)・[AI 社会の諸問題の案内](shelf-ai-society.html)・[原典の日本語訳の案内](shelf-translations.html)です。
 
 ## Love と呼ばれてきたもの
 

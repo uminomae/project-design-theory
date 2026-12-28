@@ -326,3 +326,8 @@ dialog.ask-page::backdrop {
         flex-basis: 100%;
     }
 }
+
+/* 本文の中の、頼む文の入ったボタン（<!--ASK-CLAUDE-->・2026-12-28）。リンクなので、下線と行き先の印を消す */
+.ask-page__prompt { margin: 1.2rem 0; }
+body.reader-flow .reader-article .ask-page__prompt a.ask-page__send { color: #1d2330; text-decoration: none; }
+body.reader-flow .reader-article .ask-page__prompt a.ask-page__send[href][target][rel]::after { content: none; }

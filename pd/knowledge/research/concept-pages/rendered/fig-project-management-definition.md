@@ -4,7 +4,7 @@
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「プロジェクトマネジメント」
 - 性質（属性）：「対象」「当てるもの」「届く先」「見ていく面」「進め方」「進め方の型」
-- つながり（関連）：「プロジェクトデザイン概論」
+- つながり（関連）：「プロジェクトデザイン論の案内」
 - 区別するもの：「日々のマネジメント」
 - 制約：「どこにでも通じる最善の型と読まない」「仕立てを、好きな所だけ選ぶと読まない」
 - 下位の組（言い方）：「PMI」「APM」「AXELOS」「P2M」「このサイトの一旦の定義」
@@ -17,7 +17,7 @@
 <p class="fig-title"><b>プロジェクトマネジメントのクラス図</b> <a class="info-i" href="#fig-project-management-definition-props" aria-label="プロジェクトマネジメントのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-project-management-definition" data-zoom data-zoom-title="プロジェクトマネジメントのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 892" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「プロジェクトマネジメント」のクラスがあります。性質は、「対象」（期限のある取り組み）、「当てるもの」（知識と技法と人の力）、「届く先」（合意した目的と条件のもとの成果）、「見ていく面」（時間・費用・範囲・品質など）、「進め方」（プロジェクトに合わせて選び、仕立てる）、「進め方の型」（予測型・適応型・組み合わせ）です。下位の組「言い方」に、「PMI」「APM」「AXELOS」「P2M」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「プロジェクトデザイン概論」（全体の中の語の置き場）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。区別の線が、「日々のマネジメント」（成果物と期間が限られる）へ伸びます。読み違えを止める二つの制約の注があります：「どこにでも通じる最善の型と読まない」「仕立てを、好きな所だけ選ぶと読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 892" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「プロジェクトマネジメント」のクラスがあります。性質は、「対象」（期限のある取り組み）、「当てるもの」（知識と技法と人の力）、「届く先」（合意した目的と条件のもとの成果）、「見ていく面」（時間・費用・範囲・品質など）、「進め方」（プロジェクトに合わせて選び、仕立てる）、「進め方の型」（予測型・適応型・組み合わせ）です。下位の組「言い方」に、「PMI」「APM」「AXELOS」「P2M」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「プロジェクトデザイン論の案内」（全体の中の語の置き場）へ伸びます。区別の線が、「日々のマネジメント」（成果物と期間が限られる）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「どこにでも通じる最善の型と読まない」「仕立てを、好きな所だけ選ぶと読まない」。">
 <rect width="1440" height="892" fill="#ffffff"/>
 <rect x="603.4" y="110" width="473.2" height="414" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">プロジェクトマネジメント</text>
@@ -42,8 +42,12 @@
 <rect class="uml-link__hit" x="609.4" y="465" width="461.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="621.4" y="499" font-size="19" text-anchor="start" fill="#0f172a">進め方の型 = 予測型・適応型・組み合わせ</text>
 </a>
+<a class="uml-link" href="susumekata.html" aria-label="プロジェクトデザイン論の案内のページへ"><title>プロジェクトデザイン論の案内のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="73.0" font-size="16" text-anchor="middle" fill="#0f172a">プロジェクトデザイン概論</text>
+<text class="uml-link__name" x="125.0" y="63.0" font-size="14" text-anchor="middle" fill="#0f172a">プロジェクトデザイン論</text>
+<text class="uml-link__name" x="125.0" y="80.0" font-size="14" text-anchor="middle" fill="#0f172a">の案内</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">全体の中の語の置き場</text>
 <polyline points="230,66.0 476,66.0 603.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>

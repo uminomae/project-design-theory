@@ -51,7 +51,7 @@ Hanslick は当時支配的だった「音楽は感情を表現・喚起する�
 
 ### 主張 5: 音楽は固有の論理を持ち、その論理は自然の基礎法則に根ざす
 
-> "The logic in music, which produces in us a feeling of satisfaction, rests on certain elementary laws of nature, which govern both the human organism and [external phenomena]."
+> "The logic in music, which produces in us a feeling of satisfaction, rests on certain elementary laws of nature, which govern both the human organism and the phenomena of sound."
 
 ドイツ語の "Satz"（楽節＝文）の比喩。音楽的「思考（thought）」は言語の文と同様に論理的完結を持ち、その論理は恣意でなく自然法則に基礎づけられる。創造の自律性と法則性の両立。
 

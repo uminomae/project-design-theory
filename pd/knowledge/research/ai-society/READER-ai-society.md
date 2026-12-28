@@ -1,4 +1,4 @@
-# AI 社会への変わり目
+# AI 社会への変わり目の案内
 
 <div class="reader-lead glow-card" id="as-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いに Claude が調べて答える形で、AI 社会への変わり目に関わるページを束ねています。</p>

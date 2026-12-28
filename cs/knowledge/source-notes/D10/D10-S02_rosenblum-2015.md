@@ -43,7 +43,7 @@ FOXP3 変異による IPEX 症候群や CTLA4 変異による免疫調節異常�
 
 ### 主張 4: 感染と自己免疫の関連は複雑であり、防御的にも促進的にも作用する
 
-> "Infections have long been suspected to trigger autoimmune reactions. Multiple theories have been proposed to explain this association, including epitope spreading, antigenic complementarity, and excessive innate pattern recognition receptor activation." (p.2229)
+> "Infections have long been suspected to trigger autoimmune reactions. Multiple theories have been proposed to explain this association, including epitope spreading, antigenic complementarity, and excessive innate/pattern recognition receptor activation." (p.2229)
 
 感染は自己免疫を誘発する場合がある一方、特定の感染症は自己免疫疾患に対して防御的に作用する場合もある（衛生仮説）。
 

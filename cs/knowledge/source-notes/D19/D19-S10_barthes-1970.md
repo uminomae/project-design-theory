@@ -60,7 +60,7 @@
 |------|---------|------|---------|
 | 1 場 (Field) | readerly text の「自然さ」: コードが不可視化され未分化に見える初期状態 | 弱 | "the 'naturalness' of ordinary language" (p.13) |
 | 2 波 (Wave) | HER コード: 謎の提起→遅延→解決という振動的構造 | 弱 | "enigma... question, its response, and the variety of chance events which can either formulate the question or delay its answer" (p.17) |
-| 3 縁 (Relation) | SYM コード: 対立項（A/B）の境界・関係 | 弱 | "linking at the start its two adversative terms (A/B) in the word daydream" (p.17) |
+| 3 縁 (Relation) | SYM コード: 対立項（A/B）の境界・関係 | 弱 | "linking at the start its two adversative terms (A/B) in the word *daydream*" (p.18) |
 | 4 渦 (Vortex) | なし | なし | — |
 | 5 束 (Bundle) | 5つのコードの収束: 各レクシアが複数コードの交点として「束ねられる」 | 弱 | "the networks are many and interact" (p.5); "a galaxy of signifiers" (p.5) |
 

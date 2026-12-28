@@ -44,27 +44,27 @@
 
 > "Lemma 2. Let G: J → R be continuous. Let I ⊂ J be a compact interval. Assume I ⊂ G(I). Then there is a point p ∈ I such that G(p) = p." (p.988)
 
-証明は Smale の "horseshoe example" における「区間の区間への写像を追跡する」手法に類似する（p.988, [13] 参照）。
+集合の列が互いにどう写されるかを追う技法は力学系の研究でよく使われ、Smale も "horseshoe example" でこの方法を使っている、と著者は書く（p.988, [13]）。
 
 ### 主張 4: 漸近的に周期的な点と Lorenz 型写像（カスプ写像）の対比
 
 > "We do not know when values of a begin to occur for which F in (3.1) has points which are not asymptotically periodic." (p.989)
 
-> "For such a function every periodic point is 'unstable' since for x near a periodic point y of period k, the kth iterate F^k(x) is further from y than x." (p.989)
+> "For such a function every periodic point is 'unstable' since for x near a periodic point y of period k, the kth iterate F^k(x) is further from y than x is." (p.989)
 
-F(x) = a x (1 − x) のロジスティック族（§3, eq.(3.1)）では、小さい a で「ほぼすべての点が漸近的周期」だが、a を大きくすると非漸近的周期の点が出現する。Lorenz の連続微分可能写像（図 2、テント型に近い）では |dF/dx| > 1 が成り立ち、全周期点が不安定になる。この対比が Theorem 2（§4）の動機になる。
+F(x) = a x (1 − x) の族（§3, eq.(3.1)）では、a が 1+√6 を少し超えるあたりまでは [0, 1] のどの点も漸近的に周期的だと著者はまとめる（p.988）。漸近的に周期的でない点がどの a から現れるかは分からないと書き、a = 3.627 ではそういう点があることを Theorem 1 から示す（p.989）。Lorenz が調べた図 2 の関数（区分的に連続微分可能）では、導関数のある所で式 (3.2) が成り立ち、どの周期点も不安定になる（p.989）。この対比が Theorem 2（§4）の動機になる。
 
-### 主張 5: Theorem 2 — 3 条件を満たす F については密度関数 g と不変測度が存在する（引用定理）
+### 主張 5: Theorem 2 — 3 条件を満たす F については密度関数 g が存在する（引用定理）
 
 > "Theorem 2. [5]. Let F: J → J satisfy the following conditions: 1) F is continuous. 2) Except at one point t ∈ J, F is twice continuously differentiable. 3) F satisfies (4.1). Then there exists a function g: J → [0, ∞), such that for almost all x ∈ J, g is the density of x. Also for almost all x ∈ J, L(x) = {y: g(y) > 0} which is an interval. Moreover, the set J_∞ = {y: g(y) > 0} is an interval, and L(x) = J_∞ for almost all x." (p.990)
 
-これは Lasota-Yorke（[5]）の先行結果の引用であり、Theorem 1 の反復挙動の「統計的な規則性」側を補完する。Theorem 1 が個別軌道の不規則性、Theorem 2 が統計的分布の規則性を保証する、という 2 層構造で論文は構成されている。
+これは著者たち自身の別の論文（[5] Li & Yorke, Ergodic transformations from an interval into itself。投稿中）の結果の引用で、証明は [8]（Lasota & Yorke 1973）の結果を使うと書かれている（p.990）。Theorem 1 の反復挙動の「統計的な規則性」側を補完する。Theorem 1 が個別軌道の不規則性、Theorem 2 が統計的分布の規則性を保証する、という 2 層構造で論文は構成されている。
 
 ## 4. 方法論
 
 - **道具**: 区間 J 上の連続写像の反復 F^n、中間値定理、コンパクト性
 - **証明技法**: 区間の系列 {I_n} に対して、各 I_n に写る先行区間 Q_n の入れ子列を構成し、その共通部分に不動点を取る（Lemma 1, 2 の組み合わせ）
-- **T1 の証明**: 任意の k について、K = [a, b], L = [b, c] の 2 区間に対し、「L, L, ..., L, K, L（長さ k）」の反復パターンで I_n を定義し、Lemma 1 から共通部分 Q に属する点 p_k が F^{k−1}(p_k) = b, F^k(p_k) ∈ K を満たすことを示す。このとき p_k は真の周期 k を持つ
+- **T1 の証明**: 任意の k について、K = [a, b], L = [b, c] の 2 区間に対し、I_n = L（n = 0, ..., k−2）、I_{k−1} = K を周期 k で繰り返す列を定義し、Lemma 1 の Q_n について Q_k ⊂ Q_0、F^k(Q_k) = Q_0 となることから、Lemma 2 で F^k の不動点 p_k を Q_k に取る。p_k の周期が k より小さいとすると F^{k−1}(p_k) = b が要り、F^{k+1}(p_k) ∈ L に反するので、p_k の周期は k である（p.988）
 - **T2 の証明**（Appendix 2）: 無数の sequence M' ∈ M_0 を構成し、各列に対応する点 x_r を ∩ Q_n に取る。各点は「Q のうち K か L かを可算列として追跡した履歴」で区別されるので非可算
 - **Appendix 1 の反例**: F(1)=3, F(2)=5, F(3)=4, F(4)=2, F(5)=1 で区間上に線形に拡張した写像が「周期 5 を持つが周期 3 を持たない」ことを、F^3 の不動点が [3, 4] 区間内に唯一存在することを示して証明する
 
@@ -73,14 +73,14 @@ F(x) = a x (1 − x) のロジスティック族（§3, eq.(3.1)）では、小�
 | 段階 | 対応候補 | 強度 | 原文引用 |
 |------|---------|------|---------|
 | 1 場 (Field) | 連続写像 F: J → J と区間 J — 「単一変数の反復」という最小構造 | 弱 | "the phenomenon can be described by a single number" (p.985) |
-| 2 波 (Wave) | 周期 2 の出現（Appendix 1 の例で a ∈ (3, 1+√6) での周期 2 の生成）、および d ≤ a < b < c の条件による「反転と復帰」の幾何 | 弱 | "there are two points of period 2 which we may call p and q" (p.989) |
+| 2 波 (Wave) | 周期 2 の出現（§3 の F(x) = a x (1 − x) で、a > 3 での周期 2 の点）、および d ≤ a < b < c の条件による「反転と復帰」の幾何 | 弱 | "there are also two points of period 2 which we may call p and q" (p.988) |
 | 3 縁 (Relation) | 「周期 3 の存在 → 全周期の存在」という境界条件。K = [a, b] と L = [b, c] の境界 b を介した相互作用（Lemma 1 の入れ子構成） | 強 | "let {I_n} be the sequence of intervals I_n = L for n = 0, ..., k−2 and I_{k−1} = K" (p.988) |
 | 4 渦 (Vortex) | 非可算カオス集合 S の立ち上がり — 周期軌道に吸収されない「個」の群 | 強 | "there is an uncountable set S ⊂ J (containing no periodic points), which satisfies ..." (p.987) |
-| 5 束 (Bundle) | Theorem 2 が保証する密度 g と不変測度 — 個別軌道は不規則だが統計分布は一意的にまとまる（引用定理のため著者の寄与ではない） | 弱 | "g is the density of x. Also for almost all x ∈ J, L(x) = {y: g(y) > 0} which is an interval" (p.990) |
+| 5 束 (Bundle) | Theorem 2 が保証する密度 g — 個別軌道は不規則だが統計分布は一意的にまとまる（別の論文 [5] から引いた定理で、この論文で示したものではない） | 弱 | "g is the density of x. Also for almost all x ∈ J, L(x) = {y: g(y) > 0} which is an interval" (p.990) |
 
 **判定の根拠**:
 - **強** と判定した Stage 3, 4 は、論文の中心主張 Theorem 1 そのものに対応する。Stage 3 は「境界 b を介した K と L の入れ子関係」という論文の証明構造に直結し、Stage 4 は「非可算カオス集合の創発」という主結果 T2 に直結する
-- **弱** と判定した Stage 1, 2, 5 は、論文が明示的に 5 段階モデルを意図していないため。Stage 5 は Lasota-Yorke の引用結果であり、本論文のオリジナル寄与ではないことに留意
+- **弱** と判定した Stage 1, 2, 5 は、論文が明示的に 5 段階モデルを意図していないため。Stage 5 は著者たちの別の論文 [5] の引用結果であり、本論文のオリジナル寄与ではないことに留意
 
 **注意**: 全 5 段階に形式的対応を当てはめたが、Stage 1, 2, 5 は「構造的読み替え」であり、Li-Yorke の意図そのものではない。本 wiki を evidence に使う際は Stage 3, 4 の対応のみを強い根拠として扱うこと。
 
@@ -89,8 +89,8 @@ F(x) = a x (1 − x) のロジスティック族（§3, eq.(3.1)）では、小�
 - 本論文は **区間上の 1 次元連続写像** を扱う。高次元系（ストレンジアトラクタ）や滑らかな力学系一般への拡張は別問題
 - Theorem 1 の T2 は「chaotic な非可算集合 S が存在する」ことを保証するが、**S の測度**（ルベーグ測度で正か 0 か）については何も言わない。観測可能な "カオス" かどうかは別途議論が必要
 - 論文は「chaos」という語を数学的定義語として固定しているのではなく、Lorenz [1] の文脈を受けた比喩的語彙として導入している（§1 末尾 "... which retained some of the chaotic aspects of the original flow"）
-- Appendix 1 が示すように、「周期 3」は「全周期」を含意するが、逆は成立しない。Sharkovsky の順序（より強い結果）への言及はない（1975 年時点では Sharkovsky 1964 の英訳が普及していなかった可能性を示唆）
-- Theorem 2 は本論文の定理ではなく **[5] Lasota-Yorke 先行研究** の引用である旨、明示されている
+- 「周期 3」は「周期 5」を含意するが、逆は成立しない（Appendix 1 は、周期 5 をもち周期 3 をもたない例）。Sharkovsky の順序（より強い結果）への言及はない
+- Theorem 2 は本論文で証明する定理ではなく、**[5]（Li & Yorke の別の論文。投稿中）** の結果として引かれている（p.990）
 
 ## 7. 未読解セクション
 

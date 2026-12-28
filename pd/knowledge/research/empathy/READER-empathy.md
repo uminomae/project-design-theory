@@ -836,7 +836,7 @@ pjdhiro の「全く同じ状態になってしまう」に近い原典の言葉
 
 原典には、これらを一つの表に並べたものは見つかっていません。次の表は、Claude が原典を並べて置いたものです。
 
-<div class="tablefit cols-3">
+<div class="tablefit cols-3" id="em-direction">
 
 | 名前 | 何が、どちらへ動くか | そのあと、どうなるか |
 |---|---|---|
@@ -911,6 +911,17 @@ pjdhiro の「全く同じ状態になってしまう」に近い原典の言葉
 出典：Freud, S. (1911) "Psychoanalytische Bemerkungen über einen autobiographisch beschriebenen Fall von Paranoia (Dementia paranoides)", *Jahrbuch für psychoanalytische und psychopathologische Forschungen* 3(1):9–68（[Internet Archive の走査](https://archive.org/details/jb319111)。国際精神分析大学ベルリンのコレクション。本文照合済。pp.58–59・63）／Freud, S. (1912) "Zur Dynamik der Übertragung", *Zentralblatt für Psychoanalyse* 2(4):167–173（[Internet Archive の走査](https://archive.org/details/zb219124)。同じコレクション。本文照合済。pp.167–168）／Freud, S. (1921) *Massenpsychologie und Ich-Analyse*. Leipzig, Wien, Zürich: Internationaler Psychoanalytischer Verlag（[Internet Archive の走査](https://archive.org/details/MassenpsychologieUndIch-analyse)。同じコレクション。本文照合済。pp.72・77）／Ferenczi, S. (1928) "Die Elastizität der psychoanalytischen Technik", *Internationale Zeitschrift für Psychoanalyse* 14(2):197–209（[Internet Archive の走査](https://archive.org/details/z1419282)。同じコレクション。本文照合済。pp.199・204–205・207–209）／Freud, S. (1910) "Die zukünftigen Chancen der psychoanalytischen Therapie", *Zentralblatt für Psychoanalyse* 1(1/2):1–9（[Internet Archive の走査](https://archive.org/details/zb1191012)。同じコレクション。本文照合済。p.4。Gegenübertragung の語）／Klein, M. (1946) "Notes on some schizoid mechanisms", *International Journal of Psycho-Analysis* [27:99–110](https://pep-web.org/browse/document/IJP.027.0099A)（PEP-Web の記録・本文は有料。[Internet Archive の誌面の走査](https://archive.org/details/ijp-27-1946-3-4)。同じコレクション。本文照合済。pp.102・104）／Heimann (1950)（上の章と同じ[誌面の走査](https://archive.org/details/international-journal-of-psychoanalysis_1950_31_part-1-2)。pp.81–83）／Freud (1912) "Ratschläge"（上の章と同じ[走査](https://archive.org/details/zb219129)。p.486）／Cook-Greuter (2013)（上の章と同じ[写し](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)。pp.31・33・60）／[Rogers (1957)](https://doi.org/10.1037/h0045357)（上の章と同じ写し）。独語と英語の原文を、OCR の文字で読みました。
 
 </details>
+
+## やり方
+
+<!--CP:howto-->
+<!--OPEN-->
+
+「[相手の心を推し量る、心の理論と視点取得](#相手の心を推し量る心の理論と視点取得)」の章から、することを取り出しました。会ったことのない相手や、まだ会う前の相手のことを考えるときに使えます。
+
+<!--UML:op 相手の場面に、身を置いて想像する-->
+
+<!--HOWTO-ITEM:empathy.imagine-->
 
 <!--PART:第五部|pjdhiro の場合-->
 

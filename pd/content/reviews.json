@@ -1985,6 +1985,15 @@
         "model": "Claude Fable 5.2"
       }
     ],
+    "psyche-asis-loop.html": [
+      {
+        "kind": "shikkuri",
+        "date": "2026-12-28",
+        "commit": "ab286c05dcbead2cc11a61b1c0ce9ff03d838d63",
+        "version": "1.022",
+        "who": "pjdhiro"
+      }
+    ],
     "psyche-asis-summary.html": [
       {
         "kind": "shikkuri",

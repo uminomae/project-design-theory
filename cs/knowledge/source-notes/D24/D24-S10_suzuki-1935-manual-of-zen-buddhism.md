@@ -12,12 +12,12 @@
 
 - **著者**: Daisetz Teitaro Suzuki (鈴木大拙)
 - **タイトル**: Manual of Zen Buddhism
-- **出典**: 初版 1935 (The Eastern Buddhist Society, Kyoto)、本 PDF は 1950 年版ベースのスキャン（NDL / Wikimedia Commons 由来、ローカルに part1/part2 で保存）
-- **DOI / URL**: ローカル `knowledge/raw/D24_suzuki_1935_manual-of-zen-buddhism_part{1,2}.pdf`
+- **出典**: 初版 1935 (The Eastern Buddhist Society, Kyoto)、本 PDF は 1935 年の京都版のスキャン（扉に「KYOTO / THE EASTERN BUDDHIST SOCIETY / Showa X (1935)」。NDL / Wikimedia Commons 由来、ローカルに part1/part2 で保存）
+- **DOI / URL**: https://dl.ndl.go.jp/pid/1676943 （国立国会図書館デジタルコレクション。インターネット公開・保護期間満了。全 147 コマ）。ローカル `knowledge/raw/D24_suzuki_1935_manual-of-zen-buddhism_part{1,2}.pdf`
 
 ## 2. 要旨（読んだ内容に基づく）
 
-本書は禅仏教の一次資料（経典抜粋、禅匠の偈・説法・戒語、十牛図、禅寺の仏像画解説）を集めたアンソロジーで、著者自身が独自論を展開する論考というより、禅の修行者および読者に対して核となる原典を翻訳・配列して提示する「手引き書（Manual）」である。本読解で確認できた part2 では、(i) 廓庵禅師の十牛図の後半 4 図（「任運」「相忘」「独照」「双泯」）の英訳と注解、(ii) 日本の禅匠（Daio 国師、Daito 国師、Kwanzan、Muso、Hakuin）の偈・戒語・説法の英訳、(iii) 禅寺に安置される仏像・菩薩・阿羅漢・護法神・歴史的人物像の図像学的解説、が収録されている。Suzuki は注釈を最小限に抑え、原典の翻訳そのものに禅理解の入口を担わせている。
+本書は禅仏教の一次資料（経典抜粋、禅匠の偈・説法・戒語、十牛図、禅寺の仏像画解説）を集めたアンソロジーで、著者自身が独自論を展開する論考というより、禅の修行者および読者に対して核となる原典を翻訳・配列して提示する「手引き書（Manual）」である。本読解で確認できた part2 では、(i) 十牛図の二つ目の版（「The Ten Oxherding Pictures, II」pp.162–171。作者の分からない版で、頌は普明。廓庵の版は pp.150–161）の後半 4 図（「任運」「相忘」「独照」「双泯」）の英訳と注解、(ii) 日本の禅匠（Daio 国師、Daito 国師、Kwanzan、Muso、Hakuin）の偈・戒語・説法の英訳、(iii) 禅寺に安置される仏像・菩薩・阿羅漢・護法神・歴史的人物像の図像学的解説、が収録されている。Suzuki は注釈を最小限に抑え、原典の翻訳そのものに禅理解の入口を担わせている。
 
 ## 3. 主要主張（原文引用付き）
 

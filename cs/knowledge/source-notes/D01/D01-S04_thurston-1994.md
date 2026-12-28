@@ -40,13 +40,13 @@ Thurston は「数学者は定理を証明する」という通念を退け、�
 
 > "Mathematicians have developed habits of communication that are often dysfunctional." (p.5)
 
-サブフィールド内部ではコミュニケーションが効率的に機能する一方、サブフィールド間では基本概念すら外国語のように通じないことを指摘する。コロキウムでは聴衆の大半が最初の5分で置き去りにされ、残り55分を黙って座っている (p.5)。書かれた論文では思考がシンボルと論理に翻訳され、元の洞察の質感が失われる (p.6)。
+サブフィールド内部ではコミュニケーションが効率的に機能する一方、サブフィールド間では基本概念すら外国語のように通じないことを指摘する。平均的なコロキウムでは聴衆の大半がほとんど何も得ず、おそらく最初の5分で置き去りにされ、残り55分を黙って座っている (p.5)。書かれた論文では思考がシンボルと論理に翻訳され、元の洞察の質感が失われる (p.6)。
 
 ### 主張 4: 証明の社会的機能は形式的正しさより理解の伝達にある
 
 > "When people are doing mathematics, the flow of ideas and the social standard of validity is much more reliable than formal documents. People are usually not very good in checking formal correctness of proofs, but they are quite good at detecting potential weaknesses or flaws in proofs." (p.9)
 
-数学的知識と妥当性の基準は、コミュニティの精神的・社会的プロセスによって進化すると述べる。Wiles のフェルマー予想の証明を例に、専門家がハイレベルなアイデアに基づいて正しさを迅速に判断した過程を紹介している (p.9)。
+数学的知識と妥当性の基準は、コミュニティの精神的・社会的プロセスによって進化すると述べる。Wiles のフェルマー予想の証明を例に、細部を確かめられるよりずっと前に、専門家がハイレベルなアイデアに基づいて、証明はおおむね正しいと早くから信じるようになった過程を紹介している (p.9)。
 
 ### 主張 5: フォリエーション理論における「生態学的」効果
 

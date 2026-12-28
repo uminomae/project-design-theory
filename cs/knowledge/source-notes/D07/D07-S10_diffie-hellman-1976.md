@@ -31,7 +31,7 @@
 
 > "We now suggest a new public key distribution system which has several advantages. First, it requires only one 'key' to be exchanged. Second, the cryptanalytic effort appears to grow exponentially in the effort of the legitimate users." (p.649)
 
-離散対数問題の計算困難性に基づく具体的な鍵交換方式を提案した。有限体 GF(q) 上の指数関数を利用し、Y = a^X mod q の形式で公開値を交換することで、盗聴者には計算困難な共有秘密鍵を生成できることを示した。
+離散対数問題の計算困難性に基づく具体的な鍵交換方式を提案した。有限体 GF(q) 上の指数関数を利用し、Y = a^X mod q の形式で公開値を交換することで、盗聴者には計算が難しいと見られる共有秘密鍵を生成できる方式を示した。安全は mod q の対数の計算の難しさの仮定に立つと原典は断っている（p.649）。
 
 ### 主張 3: 一方向関数とトラップドア関数の概念化
 
@@ -47,7 +47,7 @@
 
 ### 主張 5: 計算量理論と暗号学の接続
 
-> "The computational difficulty of a system whose encryption and decryption operations can be done in P time cannot be greater than NP." (p.653)
+> "The cryptanalytic difficulty of a system whose encryption and decryption operations can be done in P time cannot be greater than NP." (p.653)
 
 暗号システムの安全性を計算量理論の枠組みで議論し、NP完全問題との関係を論じた。暗号解読がNP完全であれば安全性の強力な根拠となるが、現時点ではそのような証明は得られていないと述べた。
 

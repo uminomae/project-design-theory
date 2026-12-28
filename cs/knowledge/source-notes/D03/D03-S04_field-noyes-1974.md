@@ -25,7 +25,7 @@
 
 > "The Belousov reaction mechanism of FKN can be best understood by recognizing that there are two different overall processes that can occur in the system. [...] Which process is dominant at a particular time or place depends upon the bromide ion concentration. Above a certain critical bromide ion concentration Process A occurs while below this critical bromide concentration Process B is dominant. Oscillations occur because Process A consumes bromide ion and thus inevitably leads to the onset of Process B which, by indirectly producing bromide ion, returns the system to control by Process A." (p.1878)
 
-> "at some point bromous acid is being produced by (R5) + 2(R6) at the same rate that it is being consumed by (R2), and at this critical bromide concentration the shift from Process A to Process B occurs. The mechanism predicts that [Br⁻]ₑᵣᵢₜᵢ𝒸ₐₗ = (k_R5/k_R2)[BrO₃⁻] and this quantity was indeed proportional only to [BrO₃⁻]." (p.1878)
+> "at some point bromous acid is being produced by (R5) + 2(R6) at the same rate that it is being consumed by (R2), and at this critical bromide concentration the shift from Process A to Process B occurs. The mechanism predicts that [Br⁻]ₑᵣᵢₜᵢ𝒸ₐₗ = (k_R5/k_R2)[BrO₃⁻]. FKN demonstrated experimentally that this quantity was indeed proportional only to [BrO₃⁻]." (p.1878)
 
 ブロマイド濃度の閾値で 2 つの過程が交代する。Process A は Br⁻ を消費するため、濃度が臨界値 [Br⁻]ₑᵣᵢₜᵢ𝒸ₐₗ を下回ると Process B に切り替わる。Process B は自己触媒的に HBrO₂ と Ce(IV) を増やし、最終的に再び Br⁻ を生成してシステムを Process A へ戻す。
 
@@ -49,13 +49,13 @@ Oregonator は 3 独立中間体 X, Y, Z と 5 素反応からなる。化学量
 
 > "The calculations described in the previous section and illustrated in Figs. 1–3 offer strong support for the general validity of the mechanism of the Belousov reaction proposed by Field, Körös, and Noyes. The oscillations observed in that reaction are so stable that it seemed probable the mechanism illustrated true limit cycle behavior." (p.1881)
 
-> "When integrations were carried out for more than one cycle, successive trajectories followed each other to within the 0.1 precision of the calculation. [...] It therefore appears that the solution to Eqs. (III) under the conditions employed here is a true limit cycle that not only demonstrates sustained oscillatory behavior but is also 'ergodic' in the sense that the system eventually evolves to the same periodic trajectory regardless of the initial condition." (p.1882)
+> "When integrations were carried out for more than one cycle, successive trajectories followed each other to within the 0.1 precision of the calculation. [...] It therefore appears that the solution to Eqs. (III) under the conditions employed here is a true limit cycle that not only demonstrates sustained oscillatory behavior but is also 'ergodic' in the sense that the system eventually evolves to the same periodic trajectory regardless of the initial condition." (p.1881-1882)
 
 無次元化された Oregonator 方程式系（IIIa-IIIc）を Runge-Kutta 予測子-修正子法で数値積分し、ln α-ln η 相平面に安定閉軌道が現れることを示した。システムが定常状態を含む任意の初期点から同じ軌道に収束する「エルゴード性」こそが、実 BZ 反応で観測される高度に安定した振動の数学的根拠である。周期は 48.75 秒で、実験値とよく一致する。
 
 ### 主張 4: Stiffly coupled approximation — 3 次元系を 2 次元系に簡約し既存理論の適用を可能にする
 
-> "For purposes of mathematical analysis, the Oregonator can be converted to a model of two independent variables by postulating that bromous acid is always present in a steady state concentration determined by the concentration of bromide ion. Then k_M2 ≫ k_M1 and k_M4 ≫ k_M5. Such a stiff coupling approximation is equivalent to setting dα/dτ = 0 in Eq. (IIIa). [...] The results in Fig. 1 indicate that this is a reasonable approximation throughout much of the cycle." (p.1882)
+> "For purposes of mathematical analysis, the Oregonator can be converted to a model of two independent variables by postulating that bromous acid is always present in a steady state concentration determined by the concentration of bromide ion. Then k_M2 ≫ k_M1 and k_M4 ≫ k_M3. Such a stiff coupling approximation is equivalent to setting dα/dτ = 0 in Eq. (IIIa). The results in Fig. 1 indicate that this is a reasonable approximation throughout much of the cycle." (p.1882)
 
 > "The Brusselator model [Eqs. (B1)–(B4)] involves only two intermediates, and a powerful mathematical machinery has been developed for limit cycle behavior of differential equations describing such two dimensional systems. When the state of a system can be described by a point in a phase plane, the well known theorems of Poincaré and Bendixson are applicable." (p.1882)
 
@@ -65,7 +65,7 @@ X の濃度が Y の関数として準定常的に決まるとする stiff 結�
 
 > "In order for a chemical system to exhibit oscillations, it is necessary that its steady state be unstable with respect to small perturbations. Such instability, however, does not guarantee limit cycle behavior." (p.1882)
 
-> "Finally, it is well known that oscillatory behavior requires the system to be far from equilibrium. We have clearly met that restriction by treating all reactions as irreversible. If reversibility were added to the calculations [...] the concentrations of A and B were allowed to be depleted, then it would be possible to explore the interesting behavior as an initially almost stable oscillating system degenerates to the required monotonic approach to ultimate equilibrium." (p.1884)
+> "Finally, it is well known that oscillatory behavior requires the system to be far from equilibrium. We have clearly met that restriction by treating all reactions as irreversible. If reversibility were added to the calculations [...] and the concentrations of A and B were allowed to be depleted, then it would be possible to explore the interesting behavior as an initially almost stable oscillating system degenerates to the required monotonic approach to ultimate equilibrium." (p.1884)
 
 定常状態が小擾乱に対して不安定であることは振動の必要条件。加えて系は遠非平衡でなければならない（本解析では全反応を不可逆として扱うことで満たされている）。Normal mode 解析により、f と k_M5 のパラメータ空間で不安定領域（Fig.6 の陰影部）が決定される。
 
@@ -92,7 +92,7 @@ Field & Noyes の方法は 3 層構造である:
 | 1 場 (Field) | 遠非平衡・開放系としての均質化学混合物（BrO₃⁻, H⁺, malonic acid, Ce(III) 供給下）。振動前の未分化な状態 | 弱 | "oscillatory behavior requires the system to be far from equilibrium. We have clearly met that restriction by treating all reactions as irreversible. If reversibility were added [...] an initially almost stable oscillating system degenerates to the required monotonic approach to ultimate equilibrium." (p.1884) |
 | 2 波 (Wave) | 定常状態に対する小擾乱の線形化と増幅 — Normal mode 解析で定常状態が不安定化する条件 | 強 | "In order for a chemical system to exhibit oscillations, it is necessary that its steady state be unstable with respect to small perturbations. [...] The response of a steady state to very small perturbations can be investigated by means of a normal mode analysis." (p.1882) |
 | 3 縁 (Relation) | 臨界ブロマイドイオン濃度 [Br⁻]ₑᵣᵢₜᵢ𝒸ₐₗ — Process A と Process B を切り替える明示的閾値 | 強 | "Which process is dominant at a particular time or place depends upon the bromide ion concentration. Above a certain critical bromide ion concentration Process A occurs while below this critical bromide concentration Process B is dominant." (p.1878); "[Br⁻]ₑᵣᵢₜᵢ𝒸ₐₗ = (k_R5/k_R2)[BrO₃⁻]" (p.1878) |
-| 4 渦 (Vortex) | 3 次元相空間上の安定リミットサイクル — 任意の初期条件から収束する閉軌道として「個として立ち上がる」自律的構造 | 強 | "the solution to Eqs. (III) under the conditions employed here is a true limit cycle that not only demonstrates sustained oscillatory behavior but is also 'ergodic' in the sense that the system eventually evolves to the same periodic trajectory regardless of the initial condition." (p.1882) |
+| 4 渦 (Vortex) | 3 次元相空間上の安定リミットサイクル — 任意の初期条件から収束する閉軌道として「個として立ち上がる」自律的構造 | 強 | "the solution to Eqs. (III) under the conditions employed here is a true limit cycle that not only demonstrates sustained oscillatory behavior but is also 'ergodic' in the sense that the system eventually evolves to the same periodic trajectory regardless of the initial condition." (p.1881-1882) |
 | 5 束 (Bundle) | Oregonator 抽象 — 特定の BZ 反応を超えた「振動を生む本質的特徴の組」として一般化された構造。普遍的な化学振動モデルとして以後広く適用される | 弱 | "The Oregonator (M1)–(M5) is derived from the more complicated FKN mechanism for the Belousov reaction. It is not intended that it reproduce in detail the behavior of the Belousov reaction, but it is intended that it possess the unique features that lead to oscillations in that reaction." (p.1884) |
 
 **判定基準**:

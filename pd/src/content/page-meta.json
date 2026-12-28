@@ -450,6 +450,9 @@
   "reader/life-drivers.html": [
    "class"
   ],
+  "reader/listening-mind.html": [
+   "operations"
+  ],
   "reader/looking-closer.html": [
    "class"
   ],
@@ -558,6 +561,9 @@
   "reader/project-pattern-facade.html": [
    "operations"
   ],
+  "reader/project-pattern-state.html": [
+   "operations"
+  ],
   "reader/project-tdd.html": [
    "interface"
   ],
@@ -574,13 +580,16 @@
    "operations"
   ],
   "reader/psyche-asis-loop.html": [
-   "interface"
+   "operations"
   ],
   "reader/psyche-asis-summary.html": [
    "operations"
   ],
   "reader/psyche-asis.html": [
    "operations"
+  ],
+  "reader/psyche-dynamics.html": [
+   "class"
   ],
   "reader/psyche-effectuation.html": [
    "operations"
@@ -639,6 +648,9 @@
   "reader/service-design-12.html": [
    "interface"
   ],
+  "reader/service12-lib.html": [
+   "operations"
+  ],
   "reader/shadow.html": [
    "class"
   ],
@@ -694,6 +706,9 @@
    "class"
   ],
   "reader/subtraction-kinds.html": [
+   "class"
+  ],
+  "reader/surrounding-power.html": [
    "class"
   ],
   "reader/survival-trust-signals.html": [
