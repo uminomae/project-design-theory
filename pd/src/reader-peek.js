@@ -332,7 +332,18 @@
       leadTarget = null;
       footEl.hidden = true;
       titleEl.textContent = a.getAttribute('data-peek-title') || el.getAttribute('data-peek-title') || '';
-      var k = document.importNode(el, true);
+      var k;
+      if (/^H[2-6]$/.test(el.tagName)) {
+        /* 跳び先が見出しなら、その節だけ（同じ段か上の段の見出しの手前まで）を写し、見出しを題にする（2026-12-28） */
+        var lv = +el.tagName.charAt(1), sib = el.nextElementSibling;
+        k = document.createElement('div');
+        while (sib && !(/^H[1-6]$/.test(sib.tagName) && +sib.tagName.charAt(1) <= lv)) {
+          /* 章の終わりの「あわせて聴きたい」は、節の中身ではないので写さない */
+          if (!sib.classList.contains('reader-listening')) k.appendChild(document.importNode(sib, true));
+          sib = sib.nextElementSibling;
+        }
+        if (!titleEl.textContent) titleEl.textContent = el.textContent.trim();
+      } else k = document.importNode(el, true);
       /* data-peek-mark="<id>"：写した中の、その id の所に印を付け、開いたらそこまで送る。
          周りも読めるよう、指した所を含む一段上を開き、読む人が番号で探せるようにする（2026-12-11・段階の特徴の記述） */
       var markId = a.getAttribute('data-peek-mark');
