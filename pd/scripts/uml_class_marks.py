@@ -14,6 +14,7 @@
   下位の組（genset）は、実例の下位クラスにはできないので、網の層の「読みの並び」として、三角の無い点線でつなぐ。
 - <!--UML:attr 名 | 中身 | 種類-->：属性。種類（任意）は «» に入れて添える（たとえば、教科書の事実・模式図の約束・たとえ）。
 - <!--UML:op 名 | 中身-->：操作（メソッド・2026-12-28）。クラスのすること。名は「〜する」。図では、性質の下の段に「名()」と書く。中身は図に書かない。
+  中身の無い <!--UML:op 名--> は、やり方の正本 pjdhiro-howto-lib.json の一件（名は JSON と同じ。howto_lib_markup.py が見る）。
 - <!--UML:assoc 相手 | 中身-->：Association。サイトの論の、ほかの Class とのつながり。
 - <!--UML:part 相手 | 読み-->：全体と部分（集約）。全体の側のページにだけ置く。部分の側の図には、道具がこの印を逆から引いて、
   全体の箱とひし形を描く（wholes()・2026-12-23）。部分の側に関連の印を重ねて置かない。
@@ -54,7 +55,7 @@ MARK = re.compile(r"<!--UML:([a-z]+) (.*?)-->")
 NEAR = re.compile(r"<!--\s*uml\s*[:：]\s*[^\s>]*", re.I)
 STRICT_HEAD = re.compile(r"<!--UML:[a-z]+ ")
 # 種類ごとの、| で区切る欄の数の最小と最大（設計書 §8.5 の印の一覧。scripts/check-uml-marks.py もここを引く）
-FIELDS = {"class": (1, 1), "define": (1, 1), "general": (1, 2), "individual": (1, 2), "attr": (2, 3), "op": (2, 2), "assoc": (1, 3), "distinct": (1, 2),
+FIELDS = {"class": (1, 1), "define": (1, 1), "general": (1, 2), "individual": (1, 2), "attr": (2, 3), "op": (1, 2), "assoc": (1, 3), "distinct": (1, 2),
           "part": (1, 2),  # 全体と部分（試し 8・§8.5）
           "constraint": (1, 1), "genset": (2, 3), "instance": (2, 3), "sides": (2, 2),
           "operations": (1, 5), "on": (1, 2),  # やり方のページの印（§8.6。二つ目の欄と on は試し 6・三つ目の欄は試し 9・四つ目の欄は試し 10・五つ目の欄は試し 13）
@@ -592,10 +593,12 @@ def draw(m, L=None):
         rows_txt.append(wrap_text(row_of(a, v, k), 19, cw - 32))
     row_h = [ap + LH * (len(t) - 1) for t in rows_txt]
     ch = 78 + (sum(row_h) if attrs else ap)
-    ops = m["op"]  # 操作（メソッド）は、性質の下の段に「名()」と書く（§9.2.4・§9.6.4。2026-12-28）
-    op_top = ch
-    oh = 56 if any(L["op"].get(n) for n, _ in ops) else 34
-    ch += 13 + oh * len(ops) if ops else 0
+    # 操作の区画（2026-12-28）：性質の下に線を引いて、やり方の名を並べる
+    LO = L.get("op", {})
+    op_txt = [wrap_text(o + "()", 19, cw - 32) for o, _ in m["op"]]
+    op_h = [(56 if LO.get(o) else 34) + LH * (len(t) - 1) for (o, _), t in zip(m["op"], op_txt)]
+    attr_bot = ch
+    ch += 13 + sum(op_h) if m["op"] else 0
     whole = wholes(m["class"])
     nleft = len(whole) + len(m["part"]) + len(m["assoc"]) + len(m["distinct"])
     if nleft > 5:  # 左の列が長いときは、クラスの箱を列の中ほどへ下げて、線を広げる
@@ -633,14 +636,18 @@ def draw(m, L=None):
             row.insert(0, f'<rect class="uml-link__hit" x="{cx - cw / 2 + 6}" y="{y0 - 6}" width="{cw - 12}" height="{row_h[i] - 2}" rx="4" fill="#ffffff" fill-opacity="0"/>')
         out += wrap(ah, f"性質「{a}」の章へ", row, name=1 if ah else 0)
         y0 += row_h[i]
-    if ops:
-        out.append(f'<line x1="{cx - cw / 2}" y1="{top + op_top}" x2="{cx + cw / 2}" y2="{top + op_top}" stroke="{NAVY}" stroke-width="2"/>')
-    for i, (n, _) in enumerate(ops):
-        oy, nh = top + op_top + 7 + oh * i, L["op"].get(n)
-        row = [text(cx - cw / 2 + 18, oy + oh // 2 + 6, n + "()", 19, anchor="start")]
-        if nh:
-            row.insert(0, f'<rect class="uml-link__hit" x="{cx - cw / 2 + 6}" y="{oy}" width="{cw - 12}" height="{oh - 2}" rx="4" fill="#ffffff" fill-opacity="0"/>')
-        out += wrap(nh, f"メソッド「{n}」の章へ", row, name=1 if nh else 0)
+    if m["op"]:
+        oy = top + attr_bot
+        out.append(f'<line x1="{cx - cw / 2}" y1="{oy}" x2="{cx + cw / 2}" y2="{oy}" stroke="{NAVY}" stroke-width="2"/>')
+        oy += 13
+        for (o, _), t, h in zip(m["op"], op_txt, op_h):
+            oh = LO.get(o)
+            row = [text(cx - cw / 2 + 18, oy + (h - LH * (len(t) - 1)) // 2 + LH * j, x, 19, anchor="start") for j, x in enumerate(t)]
+            if oh:
+                row[1:] = [r.replace("<text ", '<text class="uml-link__name" ', 1) for r in row[1:]]
+                row.insert(0, f'<rect class="uml-link__hit" x="{cx - cw / 2 + 6}" y="{oy - 6}" width="{cw - 12}" height="{h - 2}" rx="4" fill="#ffffff" fill-opacity="0"/>')
+            out += wrap(oh, f"メソッド「{o}」の章へ", row, name=1 if oh else 0)
+            oy += h
     if m["general"]:
         out.append(line([(cx, top), (cx, gy)], marker="tri", stroke=HUE["general"]))
         # 読みの文は矢印の右に置く。右の実現の線に届くなら、その手前で折り返す

@@ -4,6 +4,7 @@
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「仮説思考」
 - 性質（属性）：「駆動源の面」
+- メソッド：「説明を先に立てる」「推測を、仮説として置く」
 - つながり（関連）：「創造的思考」「Love駆動開発」
 - 区別するもの：「創る人の駆動源」
 - 制約：「生み出す推論か、確かめる方法か、仕事の進め方かの、どれか一つに決まっていると読まない」
@@ -17,9 +18,9 @@
 <p class="fig-title"><b>仮説思考のクラス図</b> <a class="info-i" href="#fig-hypothesis-thinking-definition-props" aria-label="仮説思考のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-hypothesis-thinking-definition" data-zoom data-zoom-title="仮説思考のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 649" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「仮説思考」のクラスがあります。性質は、「駆動源の面」（論ごとに違う七つの面）です。メソッドは、「説明を先に立てる」（まだ確かめていない説明を手がかりにして、考え進める）です。下位の組「言い方」に、「ヒューウェル」「パース」「デューイ」「哲学百科事典」「心理学辞典」「日本の事典」「内田和成」「人事の用語集」が並びます。つながりの線が、「創造的思考」（「生む」段に当たる）、「Love駆動開発」（駆動源を Love と見る見立て）へ伸びます。区別の線が、「創る人の駆動源」（創る人を動かす）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「生み出す推論か、確かめる方法か、仕事の進め方かの、どれか一つに決まっていると読まない」。">
-<rect width="1440" height="649" fill="#ffffff"/>
-<rect x="650.0" y="110" width="380" height="203" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 705" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「仮説思考」のクラスがあります。性質は、「駆動源の面」（論ごとに違う七つの面）です。メソッドは、「説明を先に立てる」（まだ確かめていない説明を手がかりにして、考え進める）、「推測を、仮説として置く」です。下位の組「言い方」に、「ヒューウェル」「パース」「デューイ」「哲学百科事典」「心理学辞典」「日本の事典」「内田和成」「人事の用語集」が並びます。つながりの線が、「創造的思考」（「生む」段に当たる）、「Love駆動開発」（駆動源を Love と見る見立て）へ伸びます。区別の線が、「創る人の駆動源」（創る人を動かす）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「生み出す推論か、確かめる方法か、仕事の進め方かの、どれか一つに決まっていると読まない」。">
+<rect width="1440" height="705" fill="#ffffff"/>
+<rect x="650.0" y="110" width="380" height="259" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">仮説思考</text>
 <rect x="650.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="725.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -35,6 +36,10 @@
 <a class="uml-link" href="#仮説思考を一旦どう定義するか" aria-label="メソッド「説明を先に立てる」の章へ"><title>メソッド「説明を先に立てる」の章へ</title>
 <rect class="uml-link__hit" x="656.0" y="251" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="668.0" y="285" font-size="19" text-anchor="start" fill="#0f172a">説明を先に立てる()</text>
+</a>
+<a class="uml-link" href="#やり方" aria-label="メソッド「推測を、仮説として置く」の章へ"><title>メソッド「推測を、仮説として置く」の章へ</title>
+<rect class="uml-link__hit" x="656.0" y="307" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="341" font-size="19" text-anchor="start" fill="#0f172a">推測を、仮説として置く()</text>
 </a>
 <a class="uml-link" href="creative-thinking.html" aria-label="創造的思考のページへ"><title>創造的思考のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -64,54 +69,54 @@
 <text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
 </a>
 <polyline points="1030.0,154 1144,154 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<polyline points="840,349 840.0,329.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,313 L848.0,329.0 L832.0,329.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="341" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="12" y1="349" x2="1275.0" y2="349" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="349" x2="405.0" y2="383" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,405 840.0,385.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,369 L848.0,385.0 L832.0,385.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="397" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="405" x2="1275.0" y2="405" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="405" x2="405.0" y2="439" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#仮説思考はこれまでどう言われてきたか" aria-label="「ヒューウェル」の章へ"><title>「ヒューウェル」の章へ</title>
-<rect x="275.0" y="383" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="405.0" y="418" font-size="17" text-anchor="middle" fill="#0f172a">ヒューウェル</text>
+<rect x="275.0" y="439" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="474" font-size="17" text-anchor="middle" fill="#0f172a">ヒューウェル</text>
 </a>
-<line x1="695.0" y1="349" x2="695.0" y2="383" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="405" x2="695.0" y2="439" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#パースは仮説を探究の第一段階に置いた" aria-label="「パース」の章へ"><title>「パース」の章へ</title>
-<rect x="565.0" y="383" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="418" font-size="17" text-anchor="middle" fill="#0f172a">パース</text>
+<rect x="565.0" y="439" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="474" font-size="17" text-anchor="middle" fill="#0f172a">パース</text>
 </a>
-<line x1="985.0" y1="349" x2="985.0" y2="383" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="405" x2="985.0" y2="439" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#仮説思考はこれまでどう言われてきたか" aria-label="「デューイ」の章へ"><title>「デューイ」の章へ</title>
-<rect x="855.0" y="383" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="418" font-size="17" text-anchor="middle" fill="#0f172a">デューイ</text>
+<rect x="855.0" y="439" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="474" font-size="17" text-anchor="middle" fill="#0f172a">デューイ</text>
 </a>
-<line x1="1275.0" y1="349" x2="1275.0" y2="383" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="405" x2="1275.0" y2="439" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#仮説思考はこれまでどう言われてきたか" aria-label="「哲学百科事典」の章へ"><title>「哲学百科事典」の章へ</title>
-<rect x="1145.0" y="383" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1275.0" y="418" font-size="17" text-anchor="middle" fill="#0f172a">哲学百科事典</text>
+<rect x="1145.0" y="439" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="474" font-size="17" text-anchor="middle" fill="#0f172a">哲学百科事典</text>
 </a>
-<line x1="12" y1="449" x2="1275.0" y2="449" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="349" x2="12" y2="449" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="449" x2="405.0" y2="483" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="505" x2="1275.0" y2="505" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="405" x2="12" y2="505" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="505" x2="405.0" y2="539" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#仮説思考はこれまでどう言われてきたか" aria-label="「心理学辞典」の章へ"><title>「心理学辞典」の章へ</title>
-<rect x="275.0" y="483" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="405.0" y="518" font-size="17" text-anchor="middle" fill="#0f172a">心理学辞典</text>
+<rect x="275.0" y="539" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="574" font-size="17" text-anchor="middle" fill="#0f172a">心理学辞典</text>
 </a>
-<line x1="695.0" y1="449" x2="695.0" y2="483" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="505" x2="695.0" y2="539" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#仮説思考はこれまでどう言われてきたか" aria-label="「日本の事典」の章へ"><title>「日本の事典」の章へ</title>
-<rect x="565.0" y="483" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="518" font-size="17" text-anchor="middle" fill="#0f172a">日本の事典</text>
+<rect x="565.0" y="539" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="574" font-size="17" text-anchor="middle" fill="#0f172a">日本の事典</text>
 </a>
-<line x1="985.0" y1="449" x2="985.0" y2="483" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="505" x2="985.0" y2="539" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#仮説思考はこれまでどう言われてきたか" aria-label="「内田和成」の章へ"><title>「内田和成」の章へ</title>
-<rect x="855.0" y="483" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="518" font-size="17" text-anchor="middle" fill="#0f172a">内田和成</text>
+<rect x="855.0" y="539" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="574" font-size="17" text-anchor="middle" fill="#0f172a">内田和成</text>
 </a>
-<line x1="1275.0" y1="449" x2="1275.0" y2="483" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="505" x2="1275.0" y2="539" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#仮説思考はこれまでどう言われてきたか" aria-label="「人事の用語集」の章へ"><title>「人事の用語集」の章へ</title>
-<rect x="1145.0" y="483" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1275.0" y="518" font-size="17" text-anchor="middle" fill="#0f172a">人事の用語集</text>
+<rect x="1145.0" y="539" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="574" font-size="17" text-anchor="middle" fill="#0f172a">人事の用語集</text>
 </a>
-<path class="uml-link__edge" d="M20 573H1408L1420 585V629H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 573V585H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="607" font-size="17" text-anchor="start" fill="#0f172a">{生み出す推論か、確かめる方法か、仕事の進め方かの、どれか一つに決まっていると読まない}</text>
-<polyline points="1030.0,293 1432,293 1432,601.0 1420,601.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 629H1408L1420 641V685H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 629V641H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="663" font-size="17" text-anchor="start" fill="#0f172a">{生み出す推論か、確かめる方法か、仕事の進め方かの、どれか一つに決まっていると読まない}</text>
+<polyline points="1030.0,349 1432,349 1432,657.0 1420,657.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>仮説思考を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

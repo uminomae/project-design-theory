@@ -37,7 +37,7 @@ SOC の受容には最小限の主張から最大限の主張まで4段階の入
 
 ### 主張 3: SOC の必要十分条件の提案
 
-> "Non-trivial scaling (finite size scaling; no dependence on a control parameter). Spatio-temporal power law correlations. Apparent self tuning to the critical point." (p.20)
+> "1. Non-trivial scaling (finite size scaling; no dependence on a control parameter). 2. Spatio-temporal power law correlations. 3. Apparent self tuning to the critical point (of a possibly identified, underlying continuous order phase transition)." (p.20)
 
 これら3つが「表現型」（必要条件）であり、十分条件（「遺伝型」）として非線形相互作用、アバランシ、時間スケール分離を挙げた。
 

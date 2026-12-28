@@ -14,7 +14,7 @@
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">C4 モデルとは</span><span class="reader-linkcard__sub">Simon Brown が作った、ソフトウェアの設計を段に分けて図にする方法を、公式サイトの本文で定義します</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/c4-model.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="site-architecture.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトのページの種類</span><span class="reader-linkcard__sub">ページの種類と、C4・UML・DITA で描いた構造を、四つの見方のページへ案内します</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-architecture.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">ページの種類の案内</span><span class="reader-linkcard__sub">ページの種類と、C4・UML・DITA で描いた構造を、四つの見方のページへ案内します</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-architecture.html</span></span>
 </a>
 </div>
 

@@ -75,7 +75,7 @@ Le Pichon の分析手順は明確に構造化されている:
 
 | 段階 | 対応候補 | 強度 | 原文引用 |
 |------|---------|------|---------|
-| 1 場 (Field) | spreading 以前の均一地殻（asthenosphere 上の tectosphere）。明示的な「場」としての記述は弱い | 弱 | "supports... the model of a rigid and mobile lithosphere (tectosphere) several tens of kilometers thick on top of a weak asthenosphere" (p.3693) |
+| 1 場 (Field) | spreading 以前の均一地殻（asthenosphere 上の tectosphere）。明示的な「場」としての記述は弱い | 弱 | "The results support [...] model of a rigid and mobile lithosphere (tectosphere) several tens of kilometers thick on top of a weak asthenosphere." (p.3693) |
 | 2 波 (Wave) | 中央海嶺での新地殻の連続的生成。海嶺から離れるにつれ生成される地殻の「波紋」 | 中 | "new crustal material may be added" (p.3661); 拡大速度 0.95-6 cm/yr で連続的に地殻が拡散 (Table 1) |
 | 3 縁 (Relation) | ブロック境界の 3 種類（rise, trench, fault）と 37 箇所の differential motion。海嶺と海溝の相互変換（Carlsberg ridge が Himalayan sink へ vector 変換） | 強 | "The pattern of movement... is consequently controlled not only by the directions of the driving stress pattern and the locations of zones of weakness where crust may part but also by the locations of the major sinks." (p.3679); Table 5 全体 |
 | 4 渦 (Vortex) | 6 大ブロックが独立した rotational vortex として球面上を運動する構造。Euler 回転軸が各ブロックの「個」を定める | 強 | "The parameters of rotation adopted for the calculation of the movements of the different blocks are underlined in the table." (p.3665); Table 4 全体 |

@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 700" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 769" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
-<rect width="1440" height="700" fill="#ffffff"/>
-<rect x="544.5" y="110" width="591.0" height="190" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect width="1440" height="769" fill="#ffffff"/>
+<rect x="544.5" y="110" width="591.0" height="259" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">群盲象を評す</text>
 <rect x="544.5" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="619.5" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -16,6 +16,11 @@
 <a class="uml-link" href="#群盲象を評すを一旦どう定義するか" aria-label="性質「成り立つ条件」の章へ"><title>性質「成り立つ条件」の章へ</title>
 <rect class="uml-link__hit" x="550.5" y="241" width="579.0" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="562.5" y="275" font-size="19" text-anchor="start" fill="#0f172a">成り立つ条件 = どの見方も、同じ対象に触れている</text>
+</a>
+<line x1="544.5" y1="300" x2="1135.5" y2="300" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#やり方" aria-label="メソッド「食い違う答えを、並べる」の章へ"><title>メソッド「食い違う答えを、並べる」の章へ</title>
+<rect class="uml-link__hit" x="550.5" y="307" width="579.0" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="562.5" y="341" font-size="19" text-anchor="start" fill="#0f172a">食い違う答えを、並べる()</text>
 </a>
 <a class="uml-link" href="structural-similarity.html" aria-label="構造類似のページへ"><title>構造類似のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -36,39 +41,39 @@
 <text class="uml-link__name" x="1304.5" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1135.5,134 1150.5,134 1150.5,148 1174.5,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1190.5,148 L1174.5,156.0 L1174.5,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,336 840.0,316.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,300 L848.0,316.0 L832.0,316.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="328" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="12" y1="336" x2="1275.0" y2="336" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="336" x2="405.0" y2="370" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,405 840.0,385.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,369 L848.0,385.0 L832.0,385.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="397" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="405" x2="1275.0" y2="405" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="405" x2="405.0" y2="439" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#群盲象を評すはこれまでどう言われてきたか" aria-label="「『ウダーナ』」の章へ"><title>「『ウダーナ』」の章へ</title>
-<rect x="275.0" y="370" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="405.0" y="405" font-size="17" text-anchor="middle" fill="#0f172a">『ウダーナ』</text>
+<rect x="275.0" y="439" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="474" font-size="17" text-anchor="middle" fill="#0f172a">『ウダーナ』</text>
 </a>
-<line x1="695.0" y1="336" x2="695.0" y2="370" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="405" x2="695.0" y2="439" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#群盲象を評すはこれまでどう言われてきたか" aria-label="「『大般涅槃経』」の章へ"><title>「『大般涅槃経』」の章へ</title>
-<rect x="565.0" y="370" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="405" font-size="17" text-anchor="middle" fill="#0f172a">『大般涅槃経』</text>
+<rect x="565.0" y="439" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="474" font-size="17" text-anchor="middle" fill="#0f172a">『大般涅槃経』</text>
 </a>
-<line x1="985.0" y1="336" x2="985.0" y2="370" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="405" x2="985.0" y2="439" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#群盲象を評すはこれまでどう言われてきたか" aria-label="「サックスの詩」の章へ"><title>「サックスの詩」の章へ</title>
-<rect x="855.0" y="370" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="405" font-size="17" text-anchor="middle" fill="#0f172a">サックスの詩</text>
+<rect x="855.0" y="439" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="474" font-size="17" text-anchor="middle" fill="#0f172a">サックスの詩</text>
 </a>
-<line x1="1275.0" y1="336" x2="1275.0" y2="370" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="405" x2="1275.0" y2="439" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#群盲象を評すはこれまでどう言われてきたか" aria-label="「国語辞典」の章へ"><title>「国語辞典」の章へ</title>
-<rect x="1145.0" y="370" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1275.0" y="405" font-size="17" text-anchor="middle" fill="#0f172a">国語辞典</text>
+<rect x="1145.0" y="439" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="474" font-size="17" text-anchor="middle" fill="#0f172a">国語辞典</text>
 </a>
-<line x1="12" y1="436" x2="840.0" y2="436" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="336" x2="12" y2="436" stroke="#6d28d9" stroke-width="2"/>
-<line x1="840.0" y1="436" x2="840.0" y2="470" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="505" x2="840.0" y2="505" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="405" x2="12" y2="505" stroke="#6d28d9" stroke-width="2"/>
+<line x1="840.0" y1="505" x2="840.0" y2="539" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#群盲象を評すはこれまでどう言われてきたか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="710.0" y="470" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="840.0" y="505" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="710.0" y="539" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="840.0" y="574" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<path class="uml-link__edge" d="M20 560H1408L1420 572V680H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 560V572H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="594" font-size="17" text-anchor="start" fill="#0f172a">{目の見えないことを、知らないことと読まない}</text>
-<text x="36" y="626" font-size="17" text-anchor="start" fill="#0f172a">{答えを集めれば、全体になると読まない}</text>
-<text x="36" y="658" font-size="17" text-anchor="start" fill="#0f172a">{別々のものを、一つの対象だと決めてかからない}</text>
-<polyline points="1135.5,280 1432,280 1432,620.0 1420,620.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 629H1408L1420 641V749H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 629V641H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="663" font-size="17" text-anchor="start" fill="#0f172a">{目の見えないことを、知らないことと読まない}</text>
+<text x="36" y="695" font-size="17" text-anchor="start" fill="#0f172a">{答えを集めれば、全体になると読まない}</text>
+<text x="36" y="727" font-size="17" text-anchor="start" fill="#0f172a">{別々のものを、一つの対象だと決めてかからない}</text>
+<polyline points="1135.5,349 1432,349 1432,689.0 1420,689.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>

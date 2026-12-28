@@ -47,7 +47,7 @@ Prigogine は熱力学第二法則のマクロ・ミクロ両面の新展開を�
 
 ### 主張 5: 力学と熱力学の相補性
 
-> "We therefore have a new and most interesting type of complementarity between dynamics and 'thermodynamics'." (p.280)
+> "We therefore have a new and most interesting type of complementarity between dynamics, which implies the knowledge of trajectories or wave functions, and thermodynamics, which implies entropy." (p.280)
 
 微視的エントロピー演算子 M と Liouville 演算子 L が非可換であることから、力学的記述（軌道/波動関数）と熱力学的記述（エントロピー）の間に相補性が存在する。
 

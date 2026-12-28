@@ -4,6 +4,7 @@
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「メタ認知」
 - 性質（属性）：「動き」「効く範囲」
+- メソッド：「自分の考えや感情を対象として見る」「気持ちに、名前を付ける」
 - この概念を部分に持つもの（集約の全体）：「感情処理」（感情メタ認知の段）
 - つながり（関連）：「自我の発達段階」「止観」
 - 区別するもの：「他者視点取得」
@@ -17,9 +18,9 @@
 <p class="fig-title"><b>メタ認知のクラス図</b> <a class="info-i" href="#fig-metacognition-definition-props" aria-label="メタ認知のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-metacognition-definition" data-zoom data-zoom-title="メタ認知のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 714" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「メタ認知」のクラスがあります。性質は、「動き」（中から見ていたものが対象になる）、「効く範囲」（他者の視点を取ることは段階で成長にも停滞にもなりうる（pjdhiro の見方））です。メソッドは、「自分の考えや感情を対象として見る」（考えていること・感じていることを、考えの対象にする）です。下位の組「言い方」に、「フラベル」「キーガンの主体と客体」「止観の指さし」が並びます。つながりの線が、「自我の発達段階」（何を対象にできるかが段階で違う）、「止観」（心で指さしていく）へ伸びます。区別の線が、「他者視点取得」（相手から見える物事を見る）へ伸びます。読み違えを止める三つの制約の注があります：「誰にとっても成長になる力と読まない」「他者の視点を、自分を指さす代わりと読まない」「周りの目に留まることを、メタ認知と読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 714" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「メタ認知」のクラスがあります。性質は、「動き」（中から見ていたものが対象になる）、「効く範囲」（他者の視点を取ることは段階で成長にも停滞にもなりうる（pjdhiro の見方））です。メソッドは、「自分の考えや感情を対象として見る」（考えていること・感じていることを、考えの対象にする）、「気持ちに、名前を付ける」です。下位の組「言い方」に、「フラベル」「キーガンの主体と客体」「止観の指さし」が並びます。つながりの線が、「自我の発達段階」（何を対象にできるかが段階で違う）、「止観」（心で指さしていく）へ伸びます。区別の線が、「他者視点取得」（相手から見える物事を見る）へ伸びます。読み違えを止める三つの制約の注があります：「誰にとっても成長になる力と読まない」「他者の視点を、自分を指さす代わりと読まない」「周りの目に留まることを、メタ認知と読まない」。">
 <rect width="1440" height="714" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="217" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect x="540.0" y="110" width="600" height="273" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">メタ認知</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -32,6 +33,10 @@
 <text x="558.0" y="266" font-size="19" text-anchor="start" fill="#0f172a">うる（pjdhiro の見方）</text>
 <line x1="540.0" y1="280" x2="1140.0" y2="280" stroke="#2e3a6e" stroke-width="2"/>
 <text x="558.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">自分の考えや感情を対象として見る()</text>
+<a class="uml-link" href="#やり方" aria-label="メソッド「気持ちに、名前を付ける」の章へ"><title>メソッド「気持ちに、名前を付ける」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="321" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">気持ちに、名前を付ける()</text>
+</a>
 <a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
 <rect x="20" y="98.0" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="131.0" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
@@ -56,8 +61,8 @@
 <rect x="20" y="350.0" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="383.0" font-size="20" text-anchor="middle" fill="#0f172a">他者視点取得</text>
 <text x="256" y="369.0" font-size="13" text-anchor="start" fill="#334155">«区別» 相手から見える物事を見る</text>
-<polyline points="540.0,313 476,376.0 230,376.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,368.0 L230,376.0 L246.0,384.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<polyline points="840,450.0 840.0,343.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,327 L848.0,343.0 L832.0,343.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="540.0,369 476,376.0 230,376.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,368.0 L230,376.0 L246.0,384.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="840,450.0 840.0,399.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,383 L848.0,399.0 L832.0,399.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="442.0" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="570.0" y1="450.0" x2="1110.0" y2="450.0" stroke="#6d28d9" stroke-width="2"/>
 <line x1="570.0" y1="450.0" x2="570.0" y2="484.0" stroke="#6d28d9" stroke-width="2"/>
@@ -79,7 +84,7 @@
 <text x="36" y="608.0" font-size="17" text-anchor="start" fill="#0f172a">{誰にとっても成長になる力と読まない}</text>
 <text x="36" y="640.0" font-size="17" text-anchor="start" fill="#0f172a">{他者の視点を、自分を指さす代わりと読まない}</text>
 <text x="36" y="672.0" font-size="17" text-anchor="start" fill="#0f172a">{周りの目に留まることを、メタ認知と読まない}</text>
-<polyline points="1140.0,307 1432,307 1432,634.0 1420,634.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1140.0,363 1432,363 1432,634.0 1420,634.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>メタ認知を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

@@ -23,13 +23,13 @@
 
 ### 主張 1: 微生物群集は遺伝子の共有プールとして機能する
 
-> "Rather than a discrete spectrum, we see a continuum of genomic possibilities, casting doubt on the validity of the fundamental concept of species, extended into the microbial world." (p.1)
+> "Rather than a discrete spectrum, we see a continuum of genomic possibilities, casting doubt on the validity of the fundamental concept of species, extended into the microbial realm." (p.1)
 
 環境ゲノミクスのデータにより、種の境界が不明確であること、微生物世界では遺伝子が群集全体で共有されていることが示されている。
 
 ### 主張 2: ウイルスは遺伝的革新と多様性の主要な源泉である
 
-> "Equally exciting is the growing realization that the virosphere plays an absolutely fundamental role in the biosphere on both immediate and long-term evolutionary timescales." (p.1)
+> "Equally exciting is the growing realization that the virosphere plays an absolutely fundamental role in the biosphere on both immediate and long-term evolutionary senses." (p.1)
 
 ウイルスは単なる病原体ではなく、遺伝子移動の媒介者として進化における中心的役割を果たしており、宿主とウイルスの相互作用が種の構造そのものに影響する。
 
@@ -47,9 +47,9 @@
 
 ### 主張 5: 「生物」の概念そのものが再考を要する
 
-> "But is such a situation, how valid is the very concept of an organism in isolation? If there is a continuity of energy flux, information, material transfer from the genome up through cells, communities, virospheres, and environment?" (p.1)
+> "In such a situation, how valid is the very concept of an organism in isolation? It seems that there is a continuity of energy flux, communication, informational transfer from the genome up through cells, community, virosphere, and environment." (p.1)
 
-エネルギー、情報、物質の流れがゲノムから細胞、群集、ウイルス圏、環境へと連続しているならば、孤立した「生物個体」という概念自体の妥当性が問われる。
+エネルギーの流れ、コミュニケーション、情報の伝達が、ゲノムから細胞、群集、ウイルス圏、環境へと連続しているように見える、と著者は書く。そのような状況では、孤立した「生物個体」という概念自体の妥当性が問われる。
 
 ## 4. 方法論
 

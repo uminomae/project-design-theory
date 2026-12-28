@@ -21,7 +21,7 @@
       {"on": ["page"], "ja": "環境と自分のあいだの下の端には、創造の探索のような、全体（システム）を横断する見方を置いています。"},
       {"on": ["page"], "ja": "凡例の二つは、状態と、状態から状態への移り（遷移）の対として読みます。このサイトは、Being と Doing を、プログラムのクラスの変数（状態）と関数（振る舞い）のようなものと見ています。どの部品も両方を持つので、図の一か所を囲む枠にせず、凡例と色で表しています。"},
       {"on": ["page"], "ja": "緑のラベルを押すと、まず行き先の概要が小窓で開きます。"},
-      {"on": ["home"], "ja": "詳しい読み方は、「<a href=\"./reader/design-flow.html\">プロジェクトデザインのフロー</a>」のページにあります。", "en": "For a fuller reading, see the page <a href=\"./reader/design-flow.html\">The flow of project design</a> (in Japanese)."}
+      {"on": ["home"], "ja": "詳しい読み方は、「<a href=\"./reader/design-flow.html\">プロジェクトデザインのフローの案内</a>」のページにあります。", "en": "For a fuller reading, see the page <a href=\"./reader/design-flow.html\">The flow of project design</a> (in Japanese)."}
     ]
   },
   "make": {

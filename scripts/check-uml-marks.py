@@ -183,7 +183,7 @@ def main():
             bad = True
         marked[page] = (rel, md, bad)
         # メソッドの章（20）
-        ops = re.findall(r"<!--UML:op ([^|]*?) *\|", md)
+        ops = re.findall(r"<!--UML:op ([^|>]*?) *\|", md)
         if ops:
             sec = "\n".join(re.findall(r"^## (?:やり方|Falling|作り方の流れ)[^\n]*\n(.*?)(?=^## |\Z)", md, re.M | re.S))
             sec = re.sub(r"<!--.*?-->", "", sec, flags=re.S)

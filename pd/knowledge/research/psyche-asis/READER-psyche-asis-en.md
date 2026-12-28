@@ -9,12 +9,12 @@ note: "Short English edition of READER-psyche-asis.md (condensed and translated 
 <p>This page is Claude's summary of pjdhiro's view, and describes, as one case, how pjdhiro uses five views to look at the present state of the mind of the person in front of pjdhiro, or of pjdhiro's own mind.</p>
 <p>Question: How does pjdhiro look at the present state of a person's mind?</p>
 <p>Answer for now: pjdhiro lays five views, such as initializing and merging, over one another.</p>
-<p>Outline: The page looks at initializing, merging, matching, splitting into factors and modeling, one chapter each, then goes on to the aim and the cautions for use, and to pages that help with responding.</p>
+<p>Outline: The page looks at initializing, merging, matching, splitting into factors and looking at the dynamics, one chapter each, then goes on to the aim and the cautions for use, and to pages that help with responding.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
 
-This page goes through pjdhiro's five views, one chapter each. It starts with initializing (shikan), and goes on to merging, matching, splitting into factors and modeling. After that come pjdhiro's aim and the cautions for use. At the end, it lists pages that help with responding after the analysis.
+This page goes through pjdhiro's five views, one chapter each. It starts with initializing (shikan), and goes on to merging, matching, splitting into factors and looking at the dynamics. After that come pjdhiro's aim and the cautions for use. At the end, it lists pages that help with responding after the analysis.
 
 <a id="pa-where"></a>**Where to use it.** In an As-Is/To-Be analysis, this page works on the As-Is side, beside the frameworks that look at the business and the market. It may help at times such as these.<!--出どころ:decisions 2026-12-22-->
 
@@ -27,7 +27,7 @@ This page goes through pjdhiro's five views, one chapter each. It starts with in
 - **Merge**: feel the situation from the department head's side for a while. Then come back, and look at the two separately
 - **Match**: hold the words "this will not work here" up against views of personality and development. What this gives is a clue
 - **Split into factors**: outside, there is the pressure of the deadline. Inside, there may be a fear of no longer being needed
-- **Model**: the fear may be the hole to protect, the opposition the defense, and the project team where that defense is directed
+- **Look at the dynamics**: the fear may be the hole to protect, the opposition the defense, and the project team where that defense is directed
 
 What goes on the As-Is side is a guess, written as a guess. It does not settle what kind of person the department head is.
 
@@ -36,16 +36,16 @@ What goes on the As-Is side is a guess, written as a guess. It does not settle w
 <p>pjdhiro chose three sources that are as uncorrelated and far apart as possible. The space between them is left to the reader's analogy; views that fill it can be found through the guide (<a href="interpersonal-skills.html">Interpersonal Skills</a>, in Japanese).<!--出どころ:付箋 i20261212033931rgz--></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-psyche-asis-flow" data-zoom>
-<img src="../assets/img/concept-psyche-asis-flow.svg" alt="Figure of the method, with labels in Japanese. The vertical axis is the layers of the mind: from the bottom, signals of body and mind, processing of feeling and cognition, and thought and words. The horizontal axis puts the self (the one who looks) on the left and the other person (the one looked at) on the right, with a dotted line for the boundary between them. On the self's side, 1 initialize (shikan: settle the looking mind to its baseline; looking first is the base) is a vertical band that covers mainly the signal and processing layers and reaches a little into the layer of thought and words. In the thought-and-words layer, from the left, sit 5 model (the three axes of dynamics: evil and weakness, defense and control, self and other), 4 split into factors (holes and tolerance inside, pressure outside) and 3 match (Enneagram: type = the hole one wants to protect, level = how strongly one is caught), handled as symbols. An arrow goes from the type in 3 to the holes in 4, an equals sign joins 4 and 5, and a dotted arrow from the band of 1 to 4 says it overlaps with tolerance. An arrow marked “look with 3” goes from 3 to the other person's words and actions (what can be seen) in the thought layer, and a dotted arrow marked “look with 4” goes from 4 to what is happening in the other person's mind (holes → defense and control → self and other) in the processing layer. 2 merge sits in the self's signal layer; an arc crosses the boundary into the other person's signals and returns, labelled “being able to come back → tolerance” (only when looking at another person). Pressure arrives from the outside (situations and events) on the right. At the bottom: the five views are not steps but are laid over one another; when looking at one's own mind, use the four without 2; ways of dealing with it are on the related pages." loading="lazy">
+<img src="../assets/img/concept-psyche-asis-flow.svg" alt="Figure of the method, with labels in Japanese. The vertical axis is the layers of the mind: from the bottom, signals of body and mind, processing of feeling and cognition, and thought and words. The horizontal axis puts the self (the one who looks) on the left and the other person (the one looked at) on the right, with a dotted line for the boundary between them. On the self's side, 1 initialize (shikan: settle the looking mind to its baseline; looking first is the base) is a vertical band that covers mainly the signal and processing layers and reaches a little into the layer of thought and words. In the thought-and-words layer, from the left, sit 5 look at the dynamics (split into factors such as pressure and the grip of protecting, and seen in combination), 4 split into factors (holes and tolerance inside, pressure outside) and 3 match (Enneagram: type = the hole one wants to protect, level = how strongly one is caught), handled as symbols. An arrow goes from the type in 3 to the holes in 4, an equals sign joins 4 and 5, and a dotted arrow from the band of 1 to 4 says it overlaps with tolerance. An arrow marked “look with 3” goes from 3 to the other person's words and actions (what can be seen) in the thought layer, and a dotted arrow marked “look with 4” goes from 4 to what is happening in the other person's mind (holes → defense and control → self and other) in the processing layer. 2 merge sits in the self's signal layer; an arc crosses the boundary into the other person's signals and returns, labelled “being able to come back → tolerance” (only when looking at another person). Pressure arrives from the outside (situations and events) on the right. At the bottom: the five views are not steps but are laid over one another; when looking at one's own mind, use the four without 2; ways of dealing with it are on the related pages." loading="lazy">
 </figure>
 
 <details open><summary>Figure notes</summary>
 
-<ul><li>The vertical axis is the layers of the mind. From the bottom: signals of body and mind, processing of feeling and cognition, and thought and words. The horizontal axis puts the self (the one who looks) on the left and the other person (the one looked at) on the right.</li><li><a href="#pa-zero">1 Initialize</a> (shikan) is the vertical band on the self's side. It settles the observer's mind into a calm baseline, and sees changes as departures from it. It is the base for the other four.</li><li><a href="#pa-merge">2 Merge</a> is used only when looking at another person. Thin the boundary and merge into the other, then come back and look at the two separately. Being able to come back is one part of tolerance.</li><li><a href="#pa-81">3 Match</a> holds what can be seen, such as the other person's words and actions, up against developmental stages and against the holes one wants to protect in personality.</li><li><a href="#pa-load">4 Split into factors</a> guesses what cannot be seen, happening in the other person's mind (holes → defense and control → self and other). The guess is split into the inside (holes, tolerance) and the outside (pressure).</li><li><a href="#pa-axes">5 Model</a> simplifies what was guessed into the three axes of dynamics (evil and weakness, defense and control, self and other).</li><li>The five are not steps but are laid over one another. When looking at one's own mind, use the four without 2. Then what is looked at is also oneself.</li></ul>
+<ul><li>The vertical axis is the layers of the mind. From the bottom: signals of body and mind, processing of feeling and cognition, and thought and words. The horizontal axis puts the self (the one who looks) on the left and the other person (the one looked at) on the right.</li><li><a href="#pa-zero">1 Initialize</a> (shikan) is the vertical band on the self's side. It settles the observer's mind into a calm baseline, and sees changes as departures from it. It is the base for the other four.</li><li><a href="#pa-merge">2 Merge</a> is used only when looking at another person. Thin the boundary and merge into the other, then come back and look at the two separately. Being able to come back is one part of tolerance.</li><li><a href="#pa-81">3 Match</a> holds what can be seen, such as the other person's words and actions, up against developmental stages and against the holes one wants to protect in personality.</li><li><a href="#pa-load">4 Split into factors</a> guesses what cannot be seen, happening in the other person's mind (holes → defense and control → self and other). The guess is split into the inside (holes, tolerance) and the outside (pressure).</li><li><a href="#pa-axes">5 Look at the dynamics</a> splits how what was guessed moves into factors, and sees them in combination.</li><li>The five are not steps but are laid over one another. When looking at one's own mind, use the four without 2. Then what is looked at is also oneself.</li></ul>
 
 </details>
 
-<details><summary>Key points — initialize, merge, match, split into factors, model, cautions, responses</summary>
+<details><summary>Key points — initialize, merge, match, split into factors, look at the dynamics, cautions, responses</summary>
 
 <div class="tablefit cols-2">
 
@@ -55,7 +55,7 @@ What goes on the As-Is side is a guess, written as a guess. It does not settle w
 | Merge | Only when looking at another person. Thin the boundary between oneself and the other, and merge into the other. Something like forming rapport. Merge once, then return later and look at the two separately |
 | Match | Match events, such as words and actions, against views of personality and development. The axis is the 81 situations made by crossing the nine Enneagram types (root fears and fixations) with the nine levels of health within each type. As a simpler version that can be tried without the book, Cook-Greuter's stages of adult development are used. The classification of personality disorders is added as another view. The close situations are not limited to one. See through the desires and fears that could be called gaps in the mind, including the defenses against them |
 | Split into factors | The core of the analysis. Split the phenomenon into internal factors, such as the kinds of fear (holes one wants to protect) and tolerance, and external factors, such as the environment, and guess the current situation. What is guessed is stated as a guess |
-| Model | Simplify and abstract it into a model of three axes, "evil and weakness", "defense and control" and "self and other", to make it easier to handle |
+| Look at the dynamics | See how the mind moves when force falls on the hole. Split the dynamics into factors and see them through their combination. Three dynamics are listed: the grip of protecting, the means of protecting, and two signals |
 
 </div>
 
@@ -72,7 +72,7 @@ What goes on the As-Is side is a guess, written as a guess. It does not settle w
 This page deals with looking at the current state of a person's mind. In <a href="design-flow.html">the flow of project design</a> (in Japanese), this corresponds to Analyze.
 
 <figure class="glow-card reader-figure concept-figure" id="fig-psyche-asis-views" data-zoom data-zoom-title="The five views of analyzing the mind's current state, placed on the skeleton of the design flow">
-<img src="../assets/img/concept-psyche-asis-views-en.svg" alt="The five views placed on the skeleton of the design flow. Inside the Self frame, the head-heart-body circles for input, processing and output stand in a column, with a vertical band for each view to their right. 1 initialize (shikan) covers input to processing, 4 split into factors (holes, tolerance, pressure) covers processing, and 3 match (Enneagram, developmental stages) and 5 model (three axes of dynamics) cover processing to output. 2 merge (self–other border) sits on the input arrow at the border between the Self and the environment, where the other person is. A thick arrow runs from the bands to Analyze in the work box, marked This page. In the legend below, a bracket groups 2, 3 and 4 with the note Holding: bear not knowing. A dashed line around Envision to Execute is marked Responses (related links)." loading="lazy">
+<img src="../assets/img/concept-psyche-asis-views-en.svg" alt="The five views placed on the skeleton of the design flow. Inside the Self frame, the head-heart-body circles for input, processing and output stand in a column, with a vertical band for each view to their right. 1 initialize (shikan) covers input to processing, 4 split into factors (holes, tolerance, pressure) covers processing, and 3 match (Enneagram, developmental stages) and 5 look at the dynamics (factors in combination) cover processing to output. 2 merge (self–other border) sits on the input arrow at the border between the Self and the environment, where the other person is. A thick arrow runs from the bands to Analyze in the work box, marked This page. In the legend below, a bracket groups 2, 3 and 4 with the note Holding: bear not knowing. A dashed line around Envision to Execute is marked Responses (related links)." loading="lazy">
 </figure>
 
 <details><summary>Figure notes</summary>
@@ -93,7 +93,7 @@ Laying the five views from the figure above on the circle of <a href="self-stage
 - The numbers show where each view is **used**. The arrows show **what it looks at** (the object). Each view has its own color for its number and arrows. The head and heart that are looked at are one's own; the other person's head and heart belong to the environment side.
 - **1 Initialize** is used by the observing self, and looks at the heart and the head.
 - **2 Merge** is used by the heart, and looks at the other person and at one's own heart and head. Outside the arc from −i to the other person runs the teal dashed line of identification from the original circle (the boundary opens). It is used only when looking at another person.
-- **3 Match, 4 Split into factors and 5 Model** are used by the head, and look at the heart and at the other person (the environment).
+- **3 Match, 4 Split into factors and 5 Look at the dynamics** are used by the head, and look at the heart and at the other person (the environment).
 - When looking at one's own mind, use the four without 2.
 
 </details>
@@ -256,13 +256,35 @@ pjdhiro lists things such as these.<!--出どころ:発言 2026-12-10-->
 - Words that stimulate the hole a person is protecting may arrive like blame or a threat, even when they are the same words
 - If pressure exceeds tolerance, both the way words are received and the way feelings are handled may lean toward defense
 
-## pjdhiro models with three axes — psychodynamics
+## pjdhiro looks at the dynamics
 
 <!--OPEN-->
 
-<a id="pa-axes"></a>The fifth is simplifying and abstracting the factors split in the previous step into a model of three axes, to make them easier to handle.<!--出どころ:発言 2026-12-10--> The three axes come from [a prototype that traces the movement of feelings on a 3D sphere](../content/experiments/emotion-sphere.html#visual-trial-title) (in Japanese). Its starting point is the psychoanalytic integration theory of the psychiatrist Shinya Nitta ([his website](https://www.seishin-bunseki.jp/category/2010409.html), in Japanese).
+<a id="pjdhiro-looks-at-the-dynamics--three-axes"></a><a id="pjdhiro-models-with-three-axes--psychodynamics"></a><a id="pa-axes"></a>The fifth is looking at the dynamics. Dynamics here (psychodynamics) means the movement that arises as many forces struggle with one another in the mind.<!--出どころ:decisions 2026-12-28--> This view looks at how the mind moves when force falls on the factors separated in the previous step. The dynamics are split into factors, and seen through their combination.<!--出どころ:decisions 2026-12-28-->
 
-### Reading the three axes as one flow
+### Which dynamics are being looked at
+
+The factors to use, and the movement that comes into view, change with the struggle one looks at. This page looks at three.
+
+<div class="tablefit cols-3">
+
+| Which dynamics | What struggles | What happens when it moves |
+|---|---|---|
+| Being caught up in protecting | The pressure that falls, against the tolerance and support that hold up | The grip of protecting tightens or loosens, and the state of the mind shifts |
+| The means of protecting | Whether the holes one wants to protect (evil and weakness) are guarded by defense or handled by control | It is directed toward oneself or toward others |
+| Two signals | The signal of survival and the signal of trust | They work at the same time and are mistaken for each other |
+
+</div>
+
+Splitting them into three and naming them is Claude's arrangement. The three see the same movement of the mind through different factors, and there are other dynamics too.
+
+### In pjdhiro's case: seeing the grip of protecting as shifts of state
+
+pjdhiro sees the first dynamics as shifts in the state of the mind. There are five factors: fear, pressure, tolerance, support, and the grip of protecting. Pressure pushes; tolerance and support hold up. When that balance changes, the grip tightens or loosens, and the way of responding can change. The details are in "[What are the state transitions of the mind?](state-loop.html)" (in Japanese, under construction).
+
+### The means of protecting: three axes
+
+The factors of the second are three axes: "evil and weakness", "defense and control" and "self and other". They come from [a prototype that traces the movement of feelings on a 3D sphere](../content/experiments/emotion-sphere.html#visual-trial-title) (in Japanese). Its starting point is the psychoanalytic integration theory of the psychiatrist Shinya Nitta ([his website](https://www.seishin-bunseki.jp/category/2010409.html), in Japanese). pjdhiro reads the three axes as one flow.
 
 <strong>pjdhiro's interpretation (translated by Claude):</strong> Evil and weakness are the holes one wants to protect. Not being able to protect them is seen as fear. To protect them, one uses psychological defense mechanisms or healthy control. These are directed toward oneself or toward others.<!--出どころ:発言 2026-12-10-->
 
@@ -275,6 +297,10 @@ pjdhiro lists things such as these.<!--出どころ:発言 2026-12-10-->
 | Self and other | Where the defense or control is directed. This is different from the direction of an action, and from where one is looking |
 
 </div>
+
+### Two signals: two switches
+
+The third uses the fewest factors: two switches, the signal of survival and the signal of trust. pjdhiro's figure of the two switches and Plutchik's wheel of emotions is in the [Japanese edition](psyche-asis.html#pa-axes).
 
 ### A comparison with program code
 
@@ -376,7 +402,7 @@ When you paste an instruction into an AI project's instruction field (system pro
 ### Do not fold it into one
 
 - The three sources (the ninja books, clinical research, and anime songs) are placed as poles as far apart and as little correlated as possible. Do not lean toward one of them and read the page only as shikan or mindfulness, as a clinical observation method, or as an interpersonal analysis for spotting the other's openings
-- The three sources are not the same as the three axes in the modeling chapter (evil and weakness, defense and control, self and other)
+- The three sources are not the same as the three axes in the chapter on looking at the dynamics (evil and weakness, defense and control, self and other)
 - The five ways of seeing are not steps to pass through in order; they are used overlapping
 - pjdhiro sees what this page points to as not a maxim to memorize or a manual of right answers, but as something that cannot be fully put into words, arising at the intersection where distant things are placed at once. Do not press different contexts into one average; keep the tension between them and use it in reasoning<!--出どころ:発言 2026-12-13-->
 

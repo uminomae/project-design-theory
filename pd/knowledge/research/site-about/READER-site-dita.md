@@ -14,7 +14,7 @@
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">DITA とは</span><span class="reader-linkcard__sub">OASIS が仕様を出している、技術文書を型を持つ topic に分けて書く仕組みを、DITA 1.3 の本文で定義します</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/dita.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="site-architecture.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトのページの種類</span><span class="reader-linkcard__sub">ページの種類と、C4・UML・DITA で描いた構造を、四つの見方のページへ案内します</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-architecture.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">ページの種類の案内</span><span class="reader-linkcard__sub">ページの種類と、C4・UML・DITA で描いた構造を、四つの見方のページへ案内します</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-architecture.html</span></span>
 </a>
 </div>
 

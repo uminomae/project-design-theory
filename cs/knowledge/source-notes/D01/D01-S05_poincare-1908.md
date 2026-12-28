@@ -18,7 +18,7 @@
 
 ## 2. 要旨（読んだ内容に基づく）
 
-Poincare は自身の Fuchsian 関数発見の体験を軸に、数学的発見の心理学的プロセスを記述する。発見は純粋に論理的な操作ではなく、意識的な準備作業、無意識による組み合わせの選別、突然の閃き、そして意識的な検証という段階を経る。無意識の作業が有効に機能する条件として、事前の意識的努力が不可欠であること、そして無意識が有用な組み合わせを選別する際に「特殊な美的感受性」が篩として働くことを論じている。
+Poincare は自身の Fuchsian 関数発見の体験を軸に、数学的発見の心理学的プロセスを記述する。発見は純粋に論理的な操作ではなく、意識的な準備作業、無意識による組み合わせの選別、突然の閃き、そして意識的な検証という段階を経る。無意識の作業が有効に機能する条件として、事前の意識的努力が不可欠であること、そして有用な組み合わせだけが意識に入るのは「特殊な美的感受性」が篩として働くからだ、という仮説を出している。
 
 ## 3. 主要主張（原文引用付き）
 
@@ -48,27 +48,27 @@ Poincare 自身は加算すら間違えると告白しつつ、数学的才能�
 
 ### 主張 5: 意識的努力なしに突然の閃きは生じない
 
-> "These sudden inspirations are never produced...except after some days of voluntary efforts which appeared absolutely fruitless...These efforts, however, were not as barren as one thought; they set the unconscious machine in motion, and without them it would not have worked at all" (p.56)
+> "These sudden inspirations are never produced [...] except after some days of voluntary efforts which appeared absolutely fruitless [...]. These efforts, however, were not as barren as one thought; they set the unconscious machine in motion, and without them it would not have worked at all" (p.56)
 
 Fuchsian 関数の各発見エピソードは全て、数日間の意識的な（しかし成果のない）努力の後に起きた。意識的作業は無意識の「機械」を始動させる前提条件である。
 
-### 主張 6: 無意識は単なる自動装置ではなく選別能力を持つ
+### 主張 6: 無意識が選別能力を持つという説は「第一の仮説」で、Poincare は受け入れをためらう
 
-> "The unconscious ego is in no way inferior to the conscious ego; it is not purely automatic; it is capable of discernment; it has tact and lightness of touch" (p.57)
+> "The following, then, presents itself as a first hypothesis. The subliminal ego is in no way inferior to the conscious ego; it is not purely automatic; it is capable of discernment; it has tact and lightness of touch" (p.57)
 
-無意識は機械的に全ての組み合わせを生成するのではなく、繊細な判断力を持って有用な組み合わせだけを意識に送り出す。
+Poincare はこれを第一の仮説として出し、肯定の答えは受け入れたくないと書く（"I should be loth to accept it"、p.58）。続けて、組み合わせはすべて subliminal ego の自動の働きで作られ、興味を引くものだけが意識に入る、という第二の見方を出す（p.58）。
 
 ### 主張 7: 美的感受性が無意識の篩として機能する
 
-> "The only explanation I can find is that the unimagined sensibility to which I have alluded plays the part of a sieve" (p.57)
+> "Thus it is this special aesthetic sensibility that plays the part of the delicate sieve of which I spoke above" (p.60)
 
-無意識が有用な組み合わせを選別できる理由は、「特殊な美的感受性」が篩の役割を果たすからだと Poincare は説明する。数学的に有用な組み合わせは美しいものであり、この美的感覚が選別基準となる。
+意識に入る組み合わせが有用なものに限られる理由は、「特殊な美的感受性」が篩の役割を果たすからだと Poincare は説明する。Poincare はこれを仮説として書く（"This is only a hypothesis"、p.60）。有用な組み合わせはまさに最も美しいものだ、とも書く（p.59）。
 
-### 主張 8: 数学的感受性とは隠れた類似を見抜く力である
+### 主張 8: 美しいと感じられるのは、要素が調和して並び、全体を楽に見渡せるもの
 
-> "This special sensibility...is the faculty of perceiving analogies...perceiving at a glance relations which would be imperceptible to a vulgar eye" (p.59)
+> "Those whose elements are harmoniously arranged so that the mind can, without effort, take in the whole without neglecting the details." (p.59)
 
-数学的才能の核心は、論理的計算力ではなく、隠れた類似性と関係を直観的に把握する感受性にある。
+この調和は美的な求めを満たすと同時に、数学の法則の予感を与える、と Poincare は書く（p.59）。
 
 ## 4. 方法論
 
@@ -83,8 +83,8 @@ Poincare は以下のアプローチを用いている:
 
 | 段階 | 対応候補 | 強度 | 原文引用 |
 |------|---------|------|---------|
-| 1 場 (Field) | 意識的作業以前の状態。多数の数学的要素が「壁に掛けられた原子」として静止している未分化状態 | 弱 | "The atoms are hooked on to the wall" (p.58) |
-| 2 波 (Wave) | 意識的な準備作業による撹拌。要素が動き始め組み合わせが試行される | 弱 | "A host of ideas kept surging in my head; I could almost feel them jostling one another" (p.53) |
+| 1 場 (Field) | 意識的作業以前の状態。多数の数学的要素が「壁に掛けられた原子」として静止している未分化状態 | 弱 | "these atoms are immovable; they are, so to speak, attached to the wall" (p.61) |
+| 2 波 (Wave) | 意識的な準備作業による撹拌。要素が動き始め組み合わせが試行される | 弱 | "A host of ideas kept surging in my head; I could almost feel them jostling one another" (pp.52-53) |
 | 3 縁 (Relation) | 遠く離れた領域の要素が接触し、予期しない関係が生まれる瞬間 | 弱 | "the most fruitful are often those which are formed of elements borrowed from widely separated domains" (p.51) |
 | 4 渦 (Vortex) | 突然の閃きにおいて、二つの要素が「安定した組み合わせ」として一つにまとまる瞬間 | 弱 | "until two of them coalesced, so to speak, to form a stable combination" (p.53) |
 | 5 束 (Bundle) | なし | なし | --- |

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 710" width="880" height="710" role="img" aria-labelledby="t d">
 <title id="t">The five views of the method, placed on the skeleton of the design flow</title>
-<desc id="d">Inside the Self frame, vertical bands stand to the right of the head-heart-body circles for input, processing and output. 1 initialize covers input to processing, 4 split into factors covers processing, and 3 match and 5 model cover processing to output. 2 merge sits on the input arrow at the border between the Self and the environment, where the other person is. A thick arrow runs from the bands to Analyze in the work box. A dashed line around Envision to Execute is marked Responses (related links): responses apply to the work, before the output.</desc>
+<desc id="d">Inside the Self frame, vertical bands stand to the right of the head-heart-body circles for input, processing and output. 1 initialize covers input to processing, 4 split into factors covers processing, and 3 match and 5 look at the dynamics cover processing to output. 2 merge sits on the input arrow at the border between the Self and the environment, where the other person is. A thick arrow runs from the bands to Analyze in the work box. A dashed line around Envision to Execute is marked Responses (related links): responses apply to the work, before the output.</desc>
 <style>text{font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",system-ui,sans-serif}</style>
 <rect width="880" height="710" fill="#ffffff"/>
 <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#c9692c"/></marker><marker id="ahp" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.6" markerHeight="3.6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#b0367a"/></marker></defs>
@@ -124,7 +124,7 @@
 <text x="50" y="579" font-size="10" fill="#1f2937">Split into factors — holes, tolerance (inner) / pressure (outer)</text>
 <circle cx="36" cy="592" r="8" fill="#1f8a5b"/>
 <text x="36" y="596" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
-<text x="50" y="596" font-size="10" fill="#1f2937">Model — the three axes of dynamics</text>
+<text x="50" y="596" font-size="10" fill="#1f2937">Look at the dynamics — factors in combination</text>
 <path d="M398 532 H404 V583 H398" fill="none" stroke="#b0367a" stroke-width="1.6"/>
 <text x="410" y="554" font-size="10" fill="#b0367a" font-weight="700">Holding:</text>
 <text x="410" y="566" font-size="10" fill="#b0367a" font-weight="700">bear not knowing</text>

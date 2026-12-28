@@ -937,6 +937,13 @@ PAGES = [
         "flow",
     ),
     (
+        # プロジェクトのデザインパターン：ステート（やり方・工事中・noindex・題は仮・2026-12-27）
+        ROOT / "knowledge/research/project-pattern-state/READER-project-pattern-state.md",
+        ROOT / "scripts/reader-project-pattern-state-template.html",
+        ROOT / "reader/project-pattern-state.html",
+        "flow",
+    ),
+    (
         # 創造の現状分析フレームワークの使い方：情報のデザインパターン（やり方・工事中・noindex・ほかのページからリンクしない・2026-12-26）
         ROOT / "knowledge/research/creation-framework-patterns/READER-creation-framework-patterns.md",
         ROOT / "scripts/reader-creation-framework-patterns-template.html",
@@ -1142,49 +1149,49 @@ PAGES = [
         "flow",
     ),
     (
-        # OMG の Essence に接続する：ガイドの目次から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        # Essence から引く、このサイトの案内：ガイドの目次から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
         ROOT / "knowledge/research/similar-guides/READER-guide-essence.md",
         ROOT / "scripts/reader-guide-essence-template.html",
         ROOT / "reader/guide-essence.html",
         "flow",
     ),
     (
-        # PMI の Disciplined Agile に接続する：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        # Disciplined Agile から引く、このサイトの案内：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
         ROOT / "knowledge/research/similar-guides/READER-guide-da.md",
         ROOT / "scripts/reader-guide-da-template.html",
         ROOT / "reader/guide-da.html",
         "flow",
     ),
     (
-        # IPMA の ICB4 に接続する：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        # ICB4 から引く、このサイトの案内：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
         ROOT / "knowledge/research/similar-guides/READER-guide-icb4.md",
         ROOT / "scripts/reader-guide-icb4-template.html",
         ROOT / "reader/guide-icb4.html",
         "flow",
     ),
     (
-        # Praxis Framework に接続する：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        # Praxis Framework から引く、このサイトの案内：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
         ROOT / "knowledge/research/similar-guides/READER-guide-praxis.md",
         ROOT / "scripts/reader-guide-praxis-template.html",
         ROOT / "reader/guide-praxis.html",
         "flow",
     ),
     (
-        # 欧州委員会の PM² に接続する：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        # PM² から引く、このサイトの案内：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
         ROOT / "knowledge/research/similar-guides/READER-guide-pm2.md",
         ROOT / "scripts/reader-guide-pm2-template.html",
         ROOT / "reader/guide-pm2.html",
         "flow",
     ),
     (
-        # デジタル庁の DS-120 に接続する：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        # DS-120 から引く、このサイトの案内：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
         ROOT / "knowledge/research/similar-guides/READER-guide-ds120.md",
         ROOT / "scripts/reader-guide-ds120-template.html",
         ROOT / "reader/guide-ds120.html",
         "flow",
     ),
     (
-        # 総務省の「プロジェクト憲章の作成」に接続する：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        # 「プロジェクト憲章の作成」から引く、このサイトの案内：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
         ROOT / "knowledge/research/similar-guides/READER-guide-charter.md",
         ROOT / "scripts/reader-guide-charter-template.html",
         ROOT / "reader/guide-charter.html",
@@ -1558,7 +1565,21 @@ PAGES = [
         "flow",
     ),
     (
-        # サービス設計12箇条の第1条を、実際にやる（工事中・やり方）。働きごとに分けた手順と窓口の例（2026-12-28）
+        # 話を聞いているあいだ、自分の心をどう保つか（工事中・やり方）。小さなやり方（#lm-<id>）を、ほかのページから小窓（data-peek-remote）で呼ぶ（2026-12-28）
+        ROOT / "knowledge/research/listening-mind/READER-listening-mind.md",
+        ROOT / "scripts/reader-listening-mind-template.html",
+        ROOT / "reader/listening-mind.html",
+        "flow",
+    ),
+    (
+        # サービス設計12箇条で使う、小さなやり方（工事中・やり方）。中身は pjdhiro-service12-lib.json から差し込む。条のページは <!--S12:id--> で小窓に呼ぶ（2026-12-28）
+        ROOT / "knowledge/research/pjdhiro-service12-lib/READER-service12-lib.md",
+        ROOT / "scripts/reader-service12-lib-template.html",
+        ROOT / "reader/service12-lib.html",
+        "flow",
+    ),
+    (
+        # サービス設計12箇条の第1条を、実際にやる（工事中・やり方）。条文の言葉を働きごとに分けた手順（2026-12-28）
         ROOT / "knowledge/research/service-design-12/READER-service-design-12-1.md",
         ROOT / "scripts/reader-service-design-12-1-template.html",
         ROOT / "reader/service-design-12-1.html",
@@ -2179,17 +2200,31 @@ PAGES = [
         "flow",
     ),
     (
-        # 心の状態遷移（自作ライブラリ・下書き）。人やチームの動きを、行き来する五つの状態で見る（2026-12-27）
+        # 心の状態遷移の案内（目次・工事中・題は仮）。三枚への入口（2026-12-27）
+        ROOT / "knowledge/research/reader-shelves/READER-state-loop-guide.md",
+        ROOT / "scripts/reader-state-loop-guide-template.html",
+        ROOT / "reader/state-loop-guide.html",
+        "flow",
+    ),
+    (
+        # 心の状態遷移とは（自作ライブラリ・下書き）。人やチームの動きを、行き来する五つの状態で見る（2026-12-27）
         ROOT / "knowledge/research/state-loop/READER-state-loop.md",
         ROOT / "scripts/reader-state-loop-template.html",
         ROOT / "reader/state-loop.html",
         "flow",
     ),
     (
-        # 心の現状は、どう動くのか（アダプタ・下書き・題は仮。2026-12-27）
+        # 心の動きを、状態の移り変わりで見る（私の場合）（やり方・下書き。2026-12-27。2026-12-28 にアダプタから変えた）
         ROOT / "knowledge/research/psyche-asis-loop/READER-psyche-asis-loop.md",
         ROOT / "scripts/reader-psyche-asis-loop-template.html",
         ROOT / "reader/psyche-asis-loop.html",
+        "flow",
+    ),
+    (
+        # 力動とは（標準ライブラリ・工事中）。いくつもの力のせめぎ合いとして心を見る言葉の意味だけを持つ（2026-12-28）
+        ROOT / "knowledge/research/psyche-dynamics/READER-psyche-dynamics.md",
+        ROOT / "scripts/reader-psyche-dynamics-template.html",
+        ROOT / "reader/psyche-dynamics.html",
         "flow",
     ),
     (
@@ -2204,6 +2239,13 @@ PAGES = [
         ROOT / "knowledge/research/self-acceptance/READER-self-acceptance.md",
         ROOT / "scripts/reader-self-acceptance-template.html",
         ROOT / "reader/self-acceptance.html",
+        "flow",
+    ),
+    (
+        # 「個人の能力と思われている周囲の力」とは（自作ライブラリ・工事中）（2026-12-27）
+        ROOT / "knowledge/research/surrounding-power/READER-surrounding-power.md",
+        ROOT / "scripts/reader-surrounding-power-template.html",
+        ROOT / "reader/surrounding-power.html",
         "flow",
     ),
     (
@@ -3001,6 +3043,14 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     import design_words_markup
     body_md, dw_files = design_words_markup.expand(body_md)
     date_paths += [str(p) for p in dw_files]
+    # サービス設計12箇条の小さなやり方（<!--S12:id-->）は、一つの JSON から差し込む（2026-12-28）
+    import service12_lib_markup
+    body_md, s12_files = service12_lib_markup.expand(body_md)
+    date_paths += [str(p) for p in s12_files]
+    # 概念ページのやり方（<!--HOWTO:id-->）は、一つの JSON から差し込む（2026-12-28）
+    import howto_lib_markup
+    body_md, ht_files = howto_lib_markup.expand(body_md)
+    date_paths += [str(p) for p in ht_files]
     # まとめ（2026-12-12）：<!--SUMMARY:page:page|embed--> を、正本の <page>-summary.json から組む。図の印を出すので、概念ページの前に呼ぶ
     import summary_markup
     body_md, sm_files = summary_markup.expand(body_md)
@@ -3008,6 +3058,10 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     # 性質の印を、段落の下と章題の隣に見せる（試し・2026-12-28。印は消さないので、図を描く前に呼ぶ）
     import uml_visible_marks
     body_md = uml_visible_marks.expand(body_md, OUT.stem)
+    # 頼む文の入った claude.ai を開くボタン <!--ASK-CLAUDE:ファイル | 字--> は、同じフォルダーの .txt から組む（2026-12-28）
+    import ask_claude_markup
+    body_md, ak_files = ask_claude_markup.expand(body_md, SRC)
+    date_paths += [str(p) for p in ak_files]
     # 概念ページ（#248）：部品の印 <!--CP:…--> は消し、図の印 <!--FIGURE:id--> は concept-figures.json の live の図だけを差し込む
     import concept_pages_markup
     # 図のプロパティのページの種類の欄は、雛形の head のナレッジタイプの印から出す（2026-12-18）
@@ -3186,6 +3240,9 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     page = page.replace("<!--BODY-->", html).replace("<!--UPDATED-->", UPDATED_MARK)
     page = mark_overview(page, STYLE)
     page = mark_overview_end(page)
+    # 専用の画像を持たないページの共有画像は、種類ごとの形で描いて head に入れる（scripts/share_ogp.py・2026-12-28）
+    import share_ogp
+    page = share_ogp.head(page, SRC.read_text(encoding="utf-8"), OUT)
     # 題の下の絵（og:image）を、「ざっくりいうと」の後に置く（2026-12-27）
     page = mark_og_image(page, OUT)
     page = mark_llm_handover(page, OUT.name)

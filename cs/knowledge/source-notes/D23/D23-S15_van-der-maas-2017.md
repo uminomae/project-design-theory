@@ -50,9 +50,9 @@ g 因子モデルは個人差をよく説明するが、潜在変数（g）の�
 
 ### 主張 5: ネットワークと心理測定の等価性（Ising ≡ IRT）
 
-> "The Ising model is equivalent to a special case of the multivariate 2-parameter logistic IRT [...] This is very interesting in the context of this paper, as the link between the Ising model and MIRT establishes a link between models of processes and mechanisms (in the form of networks) and the statistical methods to analyze individual differences (psychometrics)." (pp.9-10)
+> "In particular, these papers demonstrate the statistical equivalence between the Ising model and multidimensional item response theory (MIRT) models. [...] This is very interesting in the context of this paper, as the link between the Ising model and MIRT establishes a link between models of processes and mechanisms (in the form of networks) and the statistical methods to analyze individual differences (psychometrics)." (pp.9-10)
 
-強磁性を説明する Ising モデル（二値ノードの相互作用網）が多次元2パラメータ IRT と数学的に等価。これにより「機構のモデル（ネットワーク）」と「個人差の統計（心理測定）」が橋渡しされる。
+強磁性を説明する Ising モデル（二値ノードの相互作用網）が多次元2パラメータ IRT の特別な場合と等価（p.12）。これにより「機構のモデル（ネットワーク）」と「個人差の統計（心理測定）」が橋渡しされる。
 
 ### 主張 6: 同一ネットワークが連続的・離散的発達を生む（相転移）
 

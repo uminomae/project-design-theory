@@ -1015,11 +1015,11 @@
 
 </details>
 
-<details class="msw-word" data-yomi="すすめかたからみなおそう" data-updated="2026-12-25" data-page="2" data-page-title="プロジェクトデザイン概論" data-rows="8" data-basis="15"><summary><span class="msw-head">「進め方から見直そう」の受け取られ方<span class="msw-meta">プロジェクトデザイン概論・8 段階・最終更新 2026-12-25</span></span></summary>
+<details class="msw-word" data-yomi="すすめかたからみなおそう" data-updated="2026-12-25" data-page="2" data-page-title="プロジェクトデザイン論の案内" data-rows="8" data-basis="15"><summary><span class="msw-head">「進め方から見直そう」の受け取られ方<span class="msw-meta">プロジェクトデザイン論の案内・8 段階・最終更新 2026-12-25</span></span></summary>
 
 <div id="msw-word-susumekata-minaoshi" data-peek-title="「進め方から見直そう」の受け取られ方">
 
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="susumekata.html">プロジェクトデザイン概論</a>」</p>
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="susumekata.html">プロジェクトデザイン論の案内</a>」</p>
 
 根拠は、「<a href="mind-state-words.html#msw-word-susumekata" data-peek-remote>「プロジェクトデザイン」の受け取られ方</a>」の表の、同じ段階の行の記述です。
 

@@ -66,7 +66,7 @@ P3b は masked/unmasked paradigm で最も systematically conscious vs nonconsci
 
 > "The main anatomical premise of the GNW model is that it consists of 'a distributed set of cortical neurons characterized by their ability to receive from and send back to homologous neurons in other cortical areas horizontal projections through long-range excitatory axons mostly originating from the pyramidal cells of layers II and III'."
 
-> "Layer V PFC pyramidal neurons have as many as 16 times more spines in PFC than in V1, and, as a result, 'the highly spinous cells in prefrontal areas may integrate many more inputs from cells in areas such as V1, TE and 7a'."
+> "Layer PFC pyramidal neurons have as many as 16 times more spines in PFC than in V1 and, as a result, “the highly spinous cells in prefrontal areas may integrate many more inputs than cells in areas such as V1, TE, and 7a.” (Elston, 2000)." (著者稿 hal-00717254 の p.29)
 
 Cajal 1899-1904, von Economo 1929 の古典的 neuroanatomical observations と現代 DTI tractography の両方が GNW の long-distance fiber tracts を確認。
 
@@ -76,7 +76,7 @@ Cajal 1899-1904, von Economo 1929 の古典的 neuroanatomical observations と�
 
 > "Anesthesia. Anesthetic-induced loss of consciousness usually coincides with the disruption of activity in extensive regions of cerebral cortex, particularly the precuneus, posterior cingulate cortex, cuneus, localized regions of the lateral frontal and parietal cortices."
 
-> "Coma and vegetative state. Monti et al. (2010) observed essentially normal activations of distributed long-distance cortical networks during speech processing and mental imagery tasks, and one patient proved able to voluntarily control them to provide yes/no answers to simple personal questions."
+> "Using fMRI, a few patient initially classified as vegetative by clinical signs showed essentially normal activations of distributed long-distance cortical networks during speech processing and mental imagery tasks (Owen et al., 2006) and one patient proved able to voluntarily control them to provide yes/no answers to simple personal questions, […] (Monti et al.)." (著者稿 hal-00717254 の p.41)
 
 GNW は臨床 3 領域で testable prediction を提供: schizophrenia (NMDA 機能不全で disconnection)、anesthesia (cortical integration の disruption)、coma (residual consciousness の検出)。
 
