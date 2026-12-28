@@ -254,9 +254,11 @@ def compact_table(w, data):
             pp = "pp." if re.search(r"[–・,]", page) else "p."
             basis.append(f'<a href="stage-descriptions.html#stage-features-{sid}" data-peek-remote '
                          f'data-peek-mark="sf-{i}">{items[i]["label"]}</a>（{pp}{page}）')
+        # words[].lines：語の部分ごとに一文ずつ書いた推測は、文ごとに行を分ける（創造的心理・2026-12-28）
+        text = r["text"].replace("。", "。<br>") if w.get("lines") else r["text"]
         label = _stage_label(row, stages[sid], "ja")
         lines.append(_row([f'<a href="stage-descriptions.html#stage-features-{sid}" data-peek-remote>{label}</a>',
-                           f'{r["text"]}。<br>例：{html.escape(r["example"], quote=False)}', "<br>".join(basis)]))
+                           f'{text}。<br>例：{html.escape(r["example"], quote=False)}', "<br>".join(basis)]))
     return "\n".join(lines)
 
 
