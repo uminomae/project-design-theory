@@ -11,7 +11,7 @@
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「テスト駆動開発を、広義のテスト駆動開発につなぐ」のページです。「テスト駆動開発」を、このサイトの「広義のテスト駆動開発」につなぐページ（工事中）。広義とは、決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方。狭義のテスト駆動開発、受け入れテスト駆動開発、今の動きを写してから直す進め方、見た人が決めながら作る進め方などのうち、どれが当たるかを表と図で示す。業界で名前の付いた種類（受け入れテスト駆動開発など）は、見つけた範囲では、どれも決めごとが基準に入る。しっくり感で選ぶ進め方は、人の判断が基準に置く。三つの名前はこのサイトの仮の名前。どの種類をほかのページのどこへつなぐかは、まだ決めていない。軸の選び方と名前は Claude の案。
+この文書は「テスト駆動開発を、素朴なテスト駆動開発につなぐ」のページです。「テスト駆動開発」を、このサイトの「素朴なテスト駆動開発」につなぐページ（工事中）。図や言葉のように、どうなれば合っているかを作る前に書けないものを、一つずつ確かめながら作るやり方を、そう呼び分けます。何がテストになるかで三つに分けて名前を付け、ファサードパターンのやり方に当てます。三つの名前は、決めておいた答えがテストのテスト駆動開発・前の物がテストのテスト駆動開発・人の判断がテストのテスト駆動開発（素朴なテスト駆動開発）。名前は pjdhiro の見方をもとにしている。定義の文と、どの論がどこに入るかは、Claude の仮の案。人の判断をテストと呼ぶのは、このサイトでの広げた使い方で、概念ページの定義には入らない。
   文責は Claude。
   ============================================================================
 -->
@@ -36,28 +36,28 @@
     <meta name="pd-page-status" content="draft">
     <meta name="pd-knowledge-type" content="adapter">
     <meta name="pd-dita-type" content="concept">
-    <meta name="pd-dita-note" content="読む：広義のテスト駆動開発に、どの進め方が当たるかの説明。読み手が手順を行う形ではない">
-    <meta name="pd-adapts-hub" content="広義のテスト駆動開発">
-    <meta name="pd-adapts-members" content="reader/test-driven-development.html | すでにある物が基準のテスト駆動開発 | 人の判断が基準のテスト駆動開発">
-    <meta name="pd-adapts-ground" content="same-word | テスト駆動開発という一つの語が、合うかの基準が決めごとから来るものにも、人の判断から来るものにも使われうるので、基準の出どころで名前を付けて読み分ける">
-    <title>テスト駆動開発を、広義のテスト駆動開発につなぐ | Project Design</title>
+    <meta name="pd-dita-note" content="読む：素朴なテスト駆動開発に、何が当たるかの説明。読み手が手順を行う形ではない">
+    <meta name="pd-adapts-hub" content="決めて、確かめて、次を決める">
+    <meta name="pd-adapts-members" content="reader/test-driven-development.html | reader/project-pattern-facade.html">
+    <meta name="pd-adapts-ground" content="same-form | 決めてから、それでよかったかが返り、それで次を決める輪が、テストを先に書く開発にも、入口の言葉を見つけるやり方にもある">
+    <title>テスト駆動開発を、素朴なテスト駆動開発につなぐ | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/project-tdd.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
-    <meta name="description" content="「テスト駆動開発」を、このサイトの「広義のテスト駆動開発」につなぐページ（工事中）。広義とは、決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方。狭義のテスト駆動開発、受け入れテスト駆動開発、今の動きを写してから直す進め方、見た人が決めながら作る進め方などのうち、どれが当たるかを表と図で示す。">
-    <meta property="og:title" content="テスト駆動開発を、広義のテスト駆動開発につなぐ">
-    <meta property="og:description" content="「テスト駆動開発」を、このサイトの「広義のテスト駆動開発」につなぐページ（工事中）。広義とは、決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方。狭義のテスト駆動開発、受け入れテスト駆動開発、今の動きを写してから直す進め方、見た人が決めながら作る進め方などのうち、どれが当たるかを表と図で示す。">
+    <meta name="description" content="「テスト駆動開発」を、このサイトの「素朴なテスト駆動開発」につなぐページ（工事中）。図や言葉のように、どうなれば合っているかを作る前に書けないものを、一つずつ確かめながら作るやり方を、そう呼び分けます。何がテストになるかで三つに分けて名前を付け、ファサードパターンのやり方に当てます。">
+    <meta property="og:title" content="テスト駆動開発を、素朴なテスト駆動開発につなぐ">
+    <meta property="og:description" content="「テスト駆動開発」を、このサイトの「素朴なテスト駆動開発」につなぐページ（工事中）。図や言葉のように、どうなれば合っているかを作る前に書けないものを、一つずつ確かめながら作るやり方を、そう呼び分けます。何がテストになるかで三つに分けて名前を付け、ファサードパターンのやり方に当てます。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/project-tdd.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/project-tdd.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="広義のテスト駆動開発に当たる、五つの進め方の図">
+    <meta property="og:image:alt" content="三つのテスト駆動開発の図">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/project-tdd.png">
-    <meta name="twitter:title" content="テスト駆動開発を、広義のテスト駆動開発につなぐ">
-    <meta name="twitter:description" content="「テスト駆動開発」を、このサイトの「広義のテスト駆動開発」につなぐページ（工事中）。広義とは、決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方。狭義のテスト駆動開発、受け入れテスト駆動開発、今の動きを写してから直す進め方、見た人が決めながら作る進め方などのうち、どれが当たるかを表と図で示す。">
+    <meta name="twitter:title" content="テスト駆動開発を、素朴なテスト駆動開発につなぐ">
+    <meta name="twitter:description" content="「テスト駆動開発」を、このサイトの「素朴なテスト駆動開発」につなぐページ（工事中）。図や言葉のように、どうなれば合っているかを作る前に書けないものを、一つずつ確かめながら作るやり方を、そう呼び分けます。何がテストになるかで三つに分けて名前を付け、ファサードパターンのやり方に当てます。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-28">
     <meta property="article:modified_time" content="<!--UPDATED-->">
@@ -73,9 +73,9 @@
       "@graph": [
         {
           "@type": "Article",
-          "headline": "テスト駆動開発を、広義のテスト駆動開発につなぐ",
-          "description": "「テスト駆動開発」を、このサイトの「広義のテスト駆動開発」につなぐページ（工事中）。広義とは、決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方。狭義のテスト駆動開発、受け入れテスト駆動開発、今の動きを写してから直す進め方、見た人が決めながら作る進め方などのうち、どれが当たるかを表と図で示す。",
-          "keywords": "テスト駆動開発, TDD, 広義のテスト駆動開発, 受け入れテスト駆動開発, テストオラクル, しっくり感, アダプタ, プロジェクトデザイン論",
+          "headline": "テスト駆動開発を、素朴なテスト駆動開発につなぐ",
+          "description": "「テスト駆動開発」を、このサイトの「素朴なテスト駆動開発」につなぐページ（工事中）。図や言葉のように、どうなれば合っているかを作る前に書けないものを、一つずつ確かめながら作るやり方を、そう呼び分けます。何がテストになるかで三つに分けて名前を付け、ファサードパターンのやり方に当てます。",
+          "keywords": "テスト駆動開発, TDD, 素朴なテスト駆動開発, ファサードパターン, しっくり感, アダプタ, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/project-tdd.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/project-tdd.html",
           "inLanguage": "ja",
@@ -98,7 +98,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「テスト駆動開発を、広義のテスト駆動開発につなぐ」のページです。「テスト駆動開発」を、このサイトの「広義のテスト駆動開発」につなぐページ（工事中）。広義とは、決めてから、それでよかったかが返ってくるまでの間を意識し、返ってきたもので次を決める進め方。狭義のテスト駆動開発、受け入れテスト駆動開発、今の動きを写してから直す進め方、見た人が決めながら作る進め方などのうち、どれが当たるかを表と図で示す。</p>
+        <p>これは「テスト駆動開発を、素朴なテスト駆動開発につなぐ」のページです。「テスト駆動開発」を、このサイトの「素朴なテスト駆動開発」につなぐページ（工事中）。図や言葉のように、どうなれば合っているかを作る前に書けないものを、一つずつ確かめながら作るやり方を、そう呼び分けます。何がテストになるかで三つに分けて名前を付け、ファサードパターンのやり方に当てます。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -108,11 +108,11 @@
                 <!--LAST-REVIEW--><br>
                 <!--STATUS--><br>
                 <!--SOURCE--><br>
-                注記：どれが当たるかの判定と、種類の名前は仮です。
+                注記：定義の文と、どの論がどこに入るかの判定は仮です。
             </div>
             <header class="reader-hero">
-                <h1>テスト駆動開発を、広義のテスト駆動開発につなぐ</h1>
-                <p class="reader-subtitle">どの進め方が当たるかを、表と図で決める</p>
+                <h1>テスト駆動開発を、素朴なテスト駆動開発につなぐ</h1>
+                <p class="reader-subtitle">人の判断がテストになる作り方に、名前を付ける</p>
             </header>
             <article class="reader-article prose-block">
 <!--BODY-->

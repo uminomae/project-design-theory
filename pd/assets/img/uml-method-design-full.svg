@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="uml-system" viewBox="0 0 1622 4993" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="20" y="40.0" font-size="28" font-weight="bold" fill="#0f172a">「進め方のデザイン」から、サイト全体へのつながりの地図</text>
-<text x="20" y="74.0" font-size="17" fill="#334155">このサイトの読み物 265 枚のうち、このページからリンクをたどって、263 枚に届く。つながりは全部で 2262 組あり、線はいちばん近い道だけを描いている。UML の図ではない。</text>
+<text x="20" y="74.0" font-size="17" fill="#334155">このサイトの読み物 265 枚のうち、このページからリンクをたどって、263 枚に届く。つながりは全部で 2263 組あり、線はいちばん近い道だけを描いている。UML の図ではない。</text>
 <rect x="20" y="96" width="18" height="14" rx="3" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
 <text x="44" y="108.0" font-size="14" fill="#334155">標準ライブラリ</text>
 <rect x="166.0" y="96" width="18" height="14" rx="3" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
@@ -949,9 +949,9 @@
 <rect x="1010" y="3442.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1.1"/>
 <text class="uml-link__name" x="1017" y="3454.4" font-size="9.3" fill="#0f172a">このサイトで、デザインパターンはどこでどのように使わ…</text>
 </a>
-<a class="uml-link" href="project-tdd.html" aria-label="「テスト駆動開発を、広義のテスト駆動開発につなぐ」のページへ"><title>「テスト駆動開発を、広義のテスト駆動開発につなぐ」のページへ</title>
+<a class="uml-link" href="project-tdd.html" aria-label="「テスト駆動開発を、素朴なテスト駆動開発につなぐ」のページへ"><title>「テスト駆動開発を、素朴なテスト駆動開発につなぐ」のページへ</title>
 <rect x="1010" y="3463.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1.1"/>
-<text class="uml-link__name" x="1017" y="3475.9" font-size="10.8" fill="#0f172a">テスト駆動開発を、広義のテスト駆動開発につなぐ</text>
+<text class="uml-link__name" x="1017" y="3475.9" font-size="10.8" fill="#0f172a">テスト駆動開発を、素朴なテスト駆動開発につなぐ</text>
 </a>
 <a class="uml-link" href="structural-similarity.html" aria-label="「構造類似とは」のページへ"><title>「構造類似とは」のページへ</title>
 <rect x="1010" y="3484.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.1"/>

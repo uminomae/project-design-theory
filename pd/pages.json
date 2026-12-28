@@ -2992,7 +2992,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.016",
+   "version": "1.017",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
@@ -7850,32 +7850,32 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/project-tdd.html",
    "path": "pd/reader/project-tdd.html",
-   "title": "テスト駆動開発を、広義のテスト駆動開発につなぐ | Project Design",
+   "title": "テスト駆動開発を、素朴なテスト駆動開発につなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.009",
+   "version": "1.010",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/about.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html",
     "https://uminomae.github.io/project-design-theory/reader/test-driven-development.html"
    ],
    "adapts": {
-    "hub": "広義のテスト駆動開発",
+    "hub": "決めて、確かめて、次を決める",
     "members": [
      "https://uminomae.github.io/project-design-theory/reader/test-driven-development.html",
-     "すでにある物が基準のテスト駆動開発",
-     "人の判断が基準のテスト駆動開発"
+     "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html"
     ],
     "ground": {
-     "kind": "same-word",
-     "note": "テスト駆動開発という一つの語が、合うかの基準が決めごとから来るものにも、人の判断から来るものにも使われうるので、基準の出どころで名前を付けて読み分ける"
+     "kind": "same-form",
+     "note": "決めてから、それでよかったかが返り、それで次を決める輪が、テストを先に書く開発にも、入口の言葉を見つけるやり方にもある"
     }
    }
   },
@@ -10541,7 +10541,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.007",
+   "version": "1.008",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",

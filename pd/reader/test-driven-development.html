@@ -11,7 +11,7 @@
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「テスト駆動開発とは」のページです。テスト駆動開発という語を定義する概念ページ（工事中）。作る前に置いたテストの結果に導かれて、一つずつ作っていく開発のやり方。そこでいうテストの働きを、ふつうのソフトウェアテストと並べ、テストとテスト駆動開発の種類・言われ方・来歴・似た語・一つのテストの中身・言えないことを見る。
+この文書は「テスト駆動開発とは」のページです。テスト駆動開発という語を定義する概念ページ（工事中）。作る前に置いたテストの結果に導かれて、一つずつ作っていく開発のやり方。そこでいうテストの働きを、ふつうのソフトウェアテストと並べ、テストとテスト駆動開発の種類・言われ方・来歴・似た語・一つのテストの中身・人に任せる所・種類を分ける軸・言えないことを見る。
   標準ライブラリの概念ページ（2026-12-28）。ベックの 2002 年の序文と 2023 年の記事・和田卓人の解説・ISTQB・SWEBOK v4 は、Claude が公開の本文の当たる所を確かめた。
   文責は Claude。
   ============================================================================
@@ -42,9 +42,9 @@
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/test-driven-development.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
-    <meta name="description" content="テスト駆動開発という語を定義する概念ページ（工事中）。作る前に置いたテストの結果に導かれて、一つずつ作っていく開発のやり方。そこでいうテストの働きを、ふつうのソフトウェアテストと並べ、テストとテスト駆動開発の種類・言われ方・来歴・似た語・一つのテストの中身・言えないことを見る。">
+    <meta name="description" content="テスト駆動開発という語を定義する概念ページ（工事中）。作る前に置いたテストの結果に導かれて、一つずつ作っていく開発のやり方。そこでいうテストの働きを、ふつうのソフトウェアテストと並べ、テストとテスト駆動開発の種類・言われ方・来歴・似た語・一つのテストの中身・人に任せる所・種類を分ける軸・言えないことを見る。">
     <meta property="og:title" content="テスト駆動開発とは">
-    <meta property="og:description" content="テスト駆動開発という語を定義する概念ページ（工事中）。作る前に置いたテストの結果に導かれて、一つずつ作っていく開発のやり方。そこでいうテストの働きを、ふつうのソフトウェアテストと並べ、テストとテスト駆動開発の種類・言われ方・来歴・似た語・一つのテストの中身・言えないことを見る。">
+    <meta property="og:description" content="テスト駆動開発という語を定義する概念ページ（工事中）。作る前に置いたテストの結果に導かれて、一つずつ作っていく開発のやり方。そこでいうテストの働きを、ふつうのソフトウェアテストと並べ、テストとテスト駆動開発の種類・言われ方・来歴・似た語・一つのテストの中身・人に任せる所・種類を分ける軸・言えないことを見る。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/test-driven-development.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
@@ -66,7 +66,7 @@
         {
           "@type": "Article",
           "headline": "テスト駆動開発とは",
-          "description": "テスト駆動開発という語を定義する概念ページ（工事中）。作る前に置いたテストの結果に導かれて、一つずつ作っていく開発のやり方。そこでいうテストの働きを、ふつうのソフトウェアテストと並べ、テストとテスト駆動開発の種類・言われ方・来歴・似た語・一つのテストの中身・言えないことを見る。",
+          "description": "テスト駆動開発という語を定義する概念ページ（工事中）。作る前に置いたテストの結果に導かれて、一つずつ作っていく開発のやり方。そこでいうテストの働きを、ふつうのソフトウェアテストと並べ、テストとテスト駆動開発の種類・言われ方・来歴・似た語・一つのテストの中身・人に任せる所・種類を分ける軸・言えないことを見る。",
           "keywords": "テスト駆動開発, TDD, Test-Driven Development, テスト, ソフトウェアテスト, テストファースト, テストケース, テストオラクル, ケント・ベック, 和田卓人, ISTQB, SWEBOK, 概念ページ, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/test-driven-development.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/test-driven-development.html",
@@ -91,7 +91,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「テスト駆動開発とは」のページです。テスト駆動開発という語を定義する概念ページ（工事中）。作る前に置いたテストの結果に導かれて、一つずつ作っていく開発のやり方。そこでいうテストの働きを、ふつうのソフトウェアテストと並べ、テストとテスト駆動開発の種類・言われ方・来歴・似た語・一つのテストの中身・言えないことを見る。</p>
+        <p>これは「テスト駆動開発とは」のページです。テスト駆動開発という語を定義する概念ページ（工事中）。作る前に置いたテストの結果に導かれて、一つずつ作っていく開発のやり方。そこでいうテストの働きを、ふつうのソフトウェアテストと並べ、テストとテスト駆動開発の種類・言われ方・来歴・似た語・一つのテストの中身・人に任せる所・種類を分ける軸・言えないことを見る。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -104,7 +104,7 @@
                 注記：「創造の5段階にあてはめると」「段階によって、どう受け取られるか」の二章と、名前をだれが初めに使ったかは、まだ工事中です。
             </div>
             <header class="reader-hero">
-                <h1>テスト駆動開発とは <span class="reader-version" data-reader-version="1.007" title="版。直すたびに 0.001 上がります">ver. 1.007</span></h1>
+                <h1>テスト駆動開発とは <span class="reader-version" data-reader-version="1.008" title="版。直すたびに 0.001 上がります">ver. 1.008</span></h1>
                 <p class="reader-subtitle">作る前に置いたテストが、次の一歩を決める</p>
             </header>
             <article class="reader-article prose-block">
@@ -122,7 +122,7 @@
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 <p>この語が言うのは、作る前に置いたテストが、開発を駆動する、ということです。電卓の足し算なら、作る前に「2 と 3 を入れたら 5 が出る」と決めておきます。作ったものがテストに合わなければ、合うように作ります。合えば、次のテストを選びます。その前に、動きは変えずに、プログラムの書き方を整えることもあります。</p>
 <p>そこでいうテストは、ふつうのソフトウェアテストの一つで、期待どおりかを確かめます。違うのは、置く時と使い方です。作る前に置き、その答えで、次にすることを決めます。</p>
-<p>この語の言い方には、幅があります。広めたケント・ベックの 2002 年の教科書の序文には、広い言い方と、二つのルールの両方があります。2023 年の記事では、五つの手順として書いています。プログラムのほかにも広げた話は「<a href="project-tdd.html">テスト駆動開発を、広義のテスト駆動開発につなぐ</a>」で見ます。</p>
+<p>この語の言い方には、幅があります。広めたケント・ベックの 2002 年の教科書の序文には、広い言い方と、二つのルールの両方があります。2023 年の記事では、五つの手順として書いています。テスト駆動開発の種類を、このサイトでどう呼び分けるかは、<a href="project-tdd.html">アダプタのページ</a>で見ます。</p>
 </div>
 
 <details id="fig-test-driven-development-definition-props" data-peek hidden><summary>テスト駆動開発のクラス図のプロパティ</summary>
@@ -369,6 +369,7 @@
 
 <p><a id="tdd-origin"></a>この章で見るのは、やり方の来歴です。作る前にテストを書くことは、この名前より古くからありました。ラーマンとバシリは、くり返しながら少しずつ作るやり方の歴史をまとめています。くり返すやり方のもとは、1930 年代の品質管理の仕事で、1950 年代の飛行機 X-15 の開発でも使われました。その経験を持つ人の一部が、アメリカの有人宇宙飛行のマーキュリー計画に加わります。1960 年代の初めのこの計画では、ソフトウェアを、半日ほどの短い反復で作っていました。小さく足すたびに、その前にテストを計画して書いていました。</p>
 <p>ベックは、自分のしたことを「再発見」と呼んでいます。早くても 1994 年のことで、1995 年 10 月には人に見せていた、と書いています。教科書は 2002 年に出ました。題は <em>Test-Driven Development: By Example</em> です。</p>
+<p>反対する論も出ました。デイヴィッド・ハイネマイヤー・ハンソンは、2014 年に「TDD is dead. Long live testing.」という記事を書いています。テストを先に書くことは設計を傷めるとして退け、自動のテストは残しています。</p>
 <p>「テスト駆動開発」という名前をだれが初めに使ったかは、🚧 工事中です。</p>
 </div></details><details class="sec" id="なぜテスト駆動開発という語が切り出されたのか" open><summary><h2 class="sec-h2">なぜ、テスト駆動開発という語が切り出されたのか</h2></summary><div class="secbody">
 
@@ -415,7 +416,7 @@
 </div></details><details class="sec" id="テスト駆動開発の下に何が隠れているか" open><summary><h2 class="sec-h2">テスト駆動開発の下に、何が隠れているか</h2></summary><div class="secbody">
 
 
-<p>一つの名前の下にある、中身・種類・種類を分ける軸・効き目の研究・言えないことを、分けて見ます。</p>
+<p>一つの名前の下にある、中身・種類・人に任せる所・論の比べ・種類を分ける軸・効き目の研究・言えないことを、分けて見ます。</p>
 <h3 id="テストには何が入っているか">テストには何が入っているか</h3>
 <p><a id="tdd-details"></a>「テスト」の一語の下には、いくつかのものが入っています。ここでは四つに分けて見ます。電卓の足し算を作るとします。</p>
 <div class="tablefit cols-3">
@@ -502,7 +503,63 @@
 <li>機械で判定できず、人が見るときの手間を減らそうとするもの</li>
 </ul>
 <p>一つの基準が、ずっと同じ所にとどまるとは限りません。ほかの物から引き出した基準が、時とともに仕様の基準へ移ることもある、と論文は書いています。</p>
-<p>この四つを手がかりに、テスト駆動開発の種類を分けたものは「<a href="#tdd-axis">種類を、何で分けるか</a>」で見ます。</p>
+<p>テスト駆動開発の種類を分ける見方は「<a href="#tdd-axis">種類を、何で分けるか</a>」で見ます。</p>
+<h3 id="どこまでをテストで決めどこからを人に任せるか">どこまでをテストで決め、どこからを人に任せるか</h3>
+<p><a id="tdd-judge"></a>作るものには、テストで決められる所と、人の判断に任せる所があります。どちらがどれだけあるかは、作るものによって違います。会員登録の画面を作るとして、四つに分けます。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>合うか合わないかの決まり方</th>
+<th>登録の画面では</th>
+<th>先に書けるか</th>
+<th>テストか</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="合うか合わないかの決まり方">機械で決まる</td>
+<td data-label="登録の画面では">名前を空のまま送ると、送れない</td>
+<td data-label="先に書けるか">書ける</td>
+<td data-label="テストか">テスト</td>
+</tr>
+<tr>
+<td data-label="合うか合わないかの決まり方">決めておいた条件に、人が照らす</td>
+<td data-label="登録の画面では">見本のとおりに並んでいるか</td>
+<td data-label="先に書けるか">書ける</td>
+<td data-label="テストか">テスト</td>
+</tr>
+<tr>
+<td data-label="合うか合わないかの決まり方">人が、良いかどうかを判断する</td>
+<td data-label="登録の画面では">感じが良いか。使っていて気持ちがよいか</td>
+<td data-label="先に書けるか">見る観点は書ける。答えは書けない</td>
+<td data-label="テストか">テストではなく、人の判断</td>
+</tr>
+<tr>
+<td data-label="合うか合わないかの決まり方">その時には、決められない</td>
+<td data-label="登録の画面では">この画面で、会員が長く続けてくれるか</td>
+<td data-label="先に書けるか">予想は書ける。答えは、あとで分かる</td>
+<td data-label="テストか">まだ決められない</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>「テストか」の列は、このページの「<a href="#tdd-test">テストとは</a>」の定義に当てたものです。期待する結果を先に決めて、作っている間に突き合わせられる、上の二つがテストに当たります。四つ目は、予想を先に書けても、作っている間には答えが返りません。</p>
+<p>一つの画面にも、四つが混ざっています。画面や使い心地を作る仕事では、下の二つを、作ったあとで見ることになります。</p>
+<p>使い勝手の評価でも、人に残る所があると言われています。アイボリーとハーストは 2001 年に、使い勝手の評価を自動にする方法を広く調べました。自動の評価は、人による評価を補うもので、代わりにはならないとしています。使う人の満足のような主観の測り方は、自動の方法では予測しにくい、とも書いています。</p>
+<p>仕事の種類によっても違います。リッテルとウェバーは 1973 年に、街づくりや政策の計画の問題を、科学者や技術者が主に向き合ってきた問題と比べました。</p>
+<ul>
+<li><strong>科学者や技術者が主に向き合ってきた問題：</strong>すべきことがはっきりしていて、解けたかどうかも分かる。</li>
+<li><strong>計画の問題：</strong>答えは「正しいか、誤りか」でなく「良いか、悪いか」になる。人によって判断も違う。すぐにできるテストも、これで終わりというテストも無い。</li>
+</ul>
+<p>これは二つの仕事の、大まかな違いです。工学の仕事にも人の判断は残り、画面を作る仕事にもテストで決められる所があります。</p>
+<details class="acc"><summary>注 — 四つの分け方の出どころ</summary>
+
+<p>四つに分けたのは Claude の整理です。判定するのが人でも機械でもよいことと、決められない場合があることは、SWEBOK に拠っています。ただし SWEBOK の「決められない」は、テストの結果から合うか合わないかを言えない場合のことで、時がたたないと分からない場合に限りません。登録の画面の例も Claude が置きました。アイボリーとハーストの調べは 2001 年のもので、いまの AI による評価は入っていません。</p>
+</details>
+
 <h3 id="どんなテスト駆動開発があるか">どんなテスト駆動開発があるか</h3>
 <p><a id="tdd-kinds"></a>テスト駆動開発の中や、すぐ隣には、名前の付いた進め方があります。見つけた範囲で並べます。</p>
 <p>プログラムは、いくつもの部品が呼び合って動きます。初めの二つは、一つの部品を確かめるときに、相手の部品を本物にするか、代役にするかの違いです。</p>
@@ -558,55 +615,270 @@
 </ul>
 </details>
 
-<h3 id="種類を何で分けるか">種類を、何で分けるか</h3>
-<p><a id="tdd-axis"></a>名前の付いた種類は、それぞれ別の所を見て付けられています。そこで、一つの軸で並べ直します。軸は、<strong>合う・合わないの基準が、どこから来るか</strong>です。</p>
+<h3 id="論を同じ項目で比べる">論を、同じ項目で比べる</h3>
+<p><a id="tdd-compare"></a>ここまでに見た論に、いくつかを足して、同じ項目で並べます。「何と比べるか」と「いつ決まるか」の列を縦に見ると、種類の分かれ目が見えます。</p>
 <div class="tablefit ks-stack">
 
 <div class="tablewrap"><table>
 <thead>
 <tr>
-<th>基準の出どころ</th>
-<th>どんな基準か</th>
-<th>当たる進め方</th>
-<th>分かること</th>
+<th>論</th>
+<th>何と比べて、合うかを見るか</th>
+<th>それは、いつ決まるか</th>
+<th>見分けるのは</th>
+<th>何を確かめるか</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="基準の出どころ">決めごと</td>
-<td data-label="どんな基準か">こうあってほしいと、先に決めた結果や条件</td>
-<td data-label="当たる進め方">期待する結果を書いてから作る。上の「<a href="#tdd-kinds">どんなテスト駆動開発があるか</a>」の六つは、どれもここに入る</td>
-<td data-label="分かること">決めたとおりか</td>
+<td data-label="論">マーキュリー計画（1960 年代の初め）</td>
+<td data-label="何と比べて、合うかを見るか">前もって書いたテスト</td>
+<td data-label="それは、いつ決まるか">小さく足す前</td>
+<td data-label="見分けるのは">書いていない</td>
+<td data-label="何を確かめるか">ソフトウェア</td>
 </tr>
 <tr>
-<td data-label="基準の出どころ">すでにある物</td>
-<td data-label="どんな基準か">前の版や今の動きを、正しいかを問わずに写したもの</td>
-<td data-label="当たる進め方"><a href="#tdd-characterization">今の動きを写し取るテスト</a>を置いてから直す</td>
-<td data-label="分かること">前と同じか。前が正しかったかは分からない</td>
+<td data-label="論">ベックの広い言い方（2002）</td>
+<td data-label="何と比べて、合うかを見るか">書いていない</td>
+<td data-label="それは、いつ決まるか">書いていない</td>
+<td data-label="見分けるのは">書いていない</td>
+<td data-label="何を確かめるか">プログラミングで決めたこと</td>
 </tr>
 <tr>
-<td data-label="基準の出どころ">人の判断</td>
-<td data-label="どんな基準か">先に書いたものは無く、見た人が決める</td>
-<td data-label="当たる進め方">見本の無い画面を、目で見て決めながら作る</td>
-<td data-label="分かること">見た人が、合うと思えるか</td>
+<td data-label="論">ベックの二つのルール（2002）</td>
+<td data-label="何と比べて、合うかを見るか">自動テスト</td>
+<td data-label="それは、いつ決まるか">コードを書く前</td>
+<td data-label="見分けるのは">機械</td>
+<td data-label="何を確かめるか">プログラム</td>
+</tr>
+<tr>
+<td data-label="論">ベックの五つの手順（2023）</td>
+<td data-label="何と比べて、合うかを見るか">自動テストに書いた結果</td>
+<td data-label="それは、いつ決まるか">コードを書く前</td>
+<td data-label="見分けるのは">機械</td>
+<td data-label="何を確かめるか">プログラムの振る舞い</td>
+</tr>
+<tr>
+<td data-label="論">マーティンの三つの法則（2014）</td>
+<td data-label="何と比べて、合うかを見るか">失敗する単体テスト（部品のテスト）</td>
+<td data-label="それは、いつ決まるか">コードを書く前</td>
+<td data-label="見分けるのは">機械</td>
+<td data-label="何を確かめるか">プログラムの部品</td>
+</tr>
+<tr>
+<td data-label="論">ショアの教科書（第 2 版）</td>
+<td data-label="何と比べて、合うかを見るか">テストと、動かすとどうなるかの予想</td>
+<td data-label="それは、いつ決まるか">テストはコードを書く前。予想は、動かす前</td>
+<td data-label="見分けるのは">テストは機械、予想と比べるのは人</td>
+<td data-label="何を確かめるか">プログラムの振る舞い</td>
+</tr>
+<tr>
+<td data-label="論">ISTQB の教材（2024）</td>
+<td data-label="何と比べて、合うかを見るか">テストケース</td>
+<td data-label="それは、いつ決まるか">コードを書く前</td>
+<td data-label="見分けるのは">書いていない</td>
+<td data-label="何を確かめるか">プログラム</td>
+</tr>
+<tr>
+<td data-label="論">古典派</td>
+<td data-label="何と比べて、合うかを見るか">テストに書いた結果</td>
+<td data-label="それは、いつ決まるか">コードを書く前</td>
+<td data-label="見分けるのは">機械</td>
+<td data-label="何を確かめるか">部品。相手は、できるだけ本物</td>
+</tr>
+<tr>
+<td data-label="論">モック派</td>
+<td data-label="何と比べて、合うかを見るか">テストに書いた呼び出し方</td>
+<td data-label="それは、いつ決まるか">コードを書く前</td>
+<td data-label="見分けるのは">機械</td>
+<td data-label="何を確かめるか">部品。相手は、代役</td>
+</tr>
+<tr>
+<td data-label="論">受け入れテスト駆動開発</td>
+<td data-label="何と比べて、合うかを見るか">受け入れる条件から作ったテスト</td>
+<td data-label="それは、いつ決まるか">機能を作る前</td>
+<td data-label="見分けるのは">機械か人</td>
+<td data-label="何を確かめるか">使う人の求める働き</td>
+</tr>
+<tr>
+<td data-label="論">振る舞い駆動開発</td>
+<td data-label="何と比べて、合うかを見るか">ふだんの言葉で書いた振る舞い</td>
+<td data-label="それは、いつ決まるか">作る前</td>
+<td data-label="見分けるのは">機械</td>
+<td data-label="何を確かめるか">部品の振る舞いと、使う人の求める働き</td>
+</tr>
+<tr>
+<td data-label="論">評価駆動開発</td>
+<td data-label="何と比べて、合うかを見るか">できてほしいことを測る評価</td>
+<td data-label="それは、いつ決まるか">できるようになる前</td>
+<td data-label="見分けるのは">機械・AI・人</td>
+<td data-label="何を確かめるか">AI の働き</td>
+</tr>
+<tr>
+<td data-label="論">Visual TDD</td>
+<td data-label="何と比べて、合うかを見るか">デザインの見本</td>
+<td data-label="それは、いつ決まるか">作る前</td>
+<td data-label="見分けるのは">人の目</td>
+<td data-label="何を確かめるか">画面の見え方</td>
+</tr>
+<tr>
+<td data-label="論">今の動きを写し取るテスト</td>
+<td data-label="何と比べて、合うかを見るか">いまのプログラムが出した結果</td>
+<td data-label="それは、いつ決まるか">直す前に、動かして写す</td>
+<td data-label="見分けるのは">機械</td>
+<td data-label="何を確かめるか">今の動き</td>
+</tr>
+<tr>
+<td data-label="論">REPL 駆動の設計</td>
+<td data-label="何と比べて、合うかを見るか">書いていない。本番のデータで動かして、出たものを見る</td>
+<td data-label="それは、いつ決まるか">先に書く話は無い</td>
+<td data-label="見分けるのは">人</td>
+<td data-label="何を確かめるか">関数の結果</td>
+</tr>
+<tr>
+<td data-label="論">ハンソン（2014）</td>
+<td data-label="何と比べて、合うかを見るか">書いていない</td>
+<td data-label="それは、いつ決まるか">テストを先には書かない</td>
+<td data-label="見分けるのは">自動の回帰テストは認める</td>
+<td data-label="何を確かめるか">システム全体を重く見る</td>
 </tr>
 </tbody>
 </table></div>
 </div>
 
-<p>見分けるときは、二つの問いを順に当てます。</p>
-<ol type="1">
-<li><strong>見る前に、何と照らし合わせるかが、言葉か見本になっているか。</strong>頭の中にあるだけなら、人の判断です。言葉や見本が先にあれば、比べるのが人の目でも、人の判断には入れません。</li>
-<li><strong>なっているなら、それは、こうあってほしいと決めたものか、いまのありさまを写したものか。</strong>決めたものなら決めごと、写したものならすでにある物です。ほかの人が作ったレシピや書式も、「これに合わせる」と選んだなら、決めごとです。</li>
-</ol>
-<p>一つの仕事の中でも、種類は混ざります。たとえば、古い集計表を作り直すとします。前の表と同じ数が出るかを見るなら、すでにある物が基準です。「合計が請求書と合うこと」と決め、それに合わせて作るなら、決めごとが基準です。見やすいかを担当の人に見てもらうなら、人の判断が基準です。</p>
-<p>途中で移ることもあります。「見にくい」としか言えなかったわけが「一画面に収まること」と言葉になれば、次からは決めごととして先に書けます。</p>
-<details class="acc"><summary>注 — この軸の出どころ</summary>
+<p>「書いていない」は、読んだ本文に見つからなかったことを指します。表に足したのは、次の三つです。</p>
+<ul>
+<li><strong>マーティンの三つの法則：</strong>失敗するテストを先に書き、通るだけのコードを書く、という決まりです。</li>
+<li><strong>ショアの教科書：</strong>先を考えるのが難しいときは、試しに作って探り、そのあとテスト駆動開発で作り直す、と書いています。</li>
+<li><strong>REPL 駆動の設計：</strong>REPL は、一行打つとすぐに結果が出る道具です。そこで試しながら作ります。マーティンは、テスト駆動開発と比べて、次はテスト駆動開発に戻る、と書いています。</li>
+</ul>
+<details class="acc"><summary>注 — 表の出どころ</summary>
 
-<p>軸と三つの分け方は、バーほかの四つの分け方を手がかりに、Claude が組みかえた仮のものです。論文では、文書から引き出す基準も「ほかの物から」に入りますが、ここでは、文書に書いた望みを決めごとに入れました。「途中で止まらないか」のように、たいていの物に言えることから来る基準は、この三つに入れていません。</p>
+<p>比べる項目は、Claude が選びました。中身は、それぞれの原典の本文から取りました（下の「出典」）。</p>
 </details>
 
-<p>三つのうち、ふつうにテスト駆動開発と呼ばれるのは、決めごとが基準のものです。このサイトの「広義のテスト駆動開発」にどれが当たるかは「<a href="project-tdd.html#ptd-scope">どれが当たるか</a>」で見ます。</p>
+<h3 id="画面画像動画はどう確かめているか">画面・画像・動画は、どう確かめているか</h3>
+<p><a id="tdd-visual"></a>画面の見た目や、画像、動画は、合っているかを文で書きにくいものです。プログラムの画面と、画像や動画に分けて、同じ項目で並べます。画像と動画の評価は、テスト駆動開発の論ではありません。人が見て確かめるやり方の例として並べます。Storybook・Playwright・Jest は、画面やプログラムを確かめる道具です。ITU-T は、通信の取り決めを作る国際機関です。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>確かめ方</th>
+<th>何と比べて、合うかを見るか</th>
+<th>それは、いつ決まるか</th>
+<th>見分けるのは</th>
+<th>何を確かめるか</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="確かめ方">画面のテスト駆動開発（シュービン 2015）</td>
+<td data-label="何と比べて、合うかを見るか">下描きをもとに書いた、部品の位置と大きさの決まり</td>
+<td data-label="それは、いつ決まるか">画面を作る前</td>
+<td data-label="見分けるのは">機械</td>
+<td data-label="何を確かめるか">画面の配置</td>
+</tr>
+<tr>
+<td data-label="確かめ方">画面の写真を比べる（Storybook の手引き）</td>
+<td data-label="何と比べて、合うかを見るか">前に認めた画面の写真</td>
+<td data-label="それは、いつ決まるか">初めに、設計と照らして人が目で確かめてから</td>
+<td data-label="見分けるのは">違いを見つけるのは機械、わざと変えたのかを決めるのは人</td>
+<td data-label="何を確かめるか">画面の見え方</td>
+</tr>
+<tr>
+<td data-label="確かめ方">前に出たものと比べる（Playwright・Jest）</td>
+<td data-label="何と比べて、合うかを見るか">初めに動かしたときの、画面の写真や出力</td>
+<td data-label="それは、いつ決まるか">初めに動かしたとき</td>
+<td data-label="見分けるのは">違いを見つけるのは機械、わざと変えたのかを決めるのは人</td>
+<td data-label="何を確かめるか">画面の見え方や、出力</td>
+</tr>
+<tr>
+<td data-label="確かめ方">画面の見た目を目で見る（コスケラ 2007 の紹介文）</td>
+<td data-label="何と比べて、合うかを見るか">書いていない</td>
+<td data-label="それは、いつ決まるか">書いていない</td>
+<td data-label="見分けるのは">人の目</td>
+<td data-label="何を確かめるか">色や形の描かれ方と、配置</td>
+</tr>
+<tr>
+<td data-label="確かめ方">元の動画を見てから、続けて見る（ITU-T の勧告 P.910）</td>
+<td data-label="何と比べて、合うかを見るか">元の動画</td>
+<td data-label="それは、いつ決まるか">評価する前からある</td>
+<td data-label="見分けるのは">人</td>
+<td data-label="何を確かめるか">元と比べて、どれだけ悪く見えるか</td>
+</tr>
+<tr>
+<td data-label="確かめ方">動画を一つずつ見て点を付ける（ITU-T の勧告 P.910）</td>
+<td data-label="何と比べて、合うかを見るか">比べる相手は見せない</td>
+<td data-label="それは、いつ決まるか">見たとき</td>
+<td data-label="見分けるのは">人</td>
+<td data-label="何を確かめるか">動画の良さ。「とても良い」から「悪い」までの五段階</td>
+</tr>
+<tr>
+<td data-label="確かめ方">二つの動画から良いほうを選ぶ（AI が作る動画の評価・チャンほか 2024）</td>
+<td data-label="何と比べて、合うかを見るか">もう一つの動画。見る観点は、先に決めておく</td>
+<td data-label="それは、いつ決まるか">見たとき</td>
+<td data-label="見分けるのは">人</td>
+<td data-label="何を確かめるか">画質、動きの自然さ、頼んだ文に合うか、好みなど</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>画面では、見た目を分けて扱う例があります。コスケラの教科書の紹介文は、内側の働きはふつうにテスト駆動開発で作り、描かれ方と配置は、たいてい目で見るほうがよいとしています。画面の細かい位置までテストに書くと、少し見た目を変えただけで、多くのテストが壊れるからです。ただし、大まかな配置や、小さくはっきりした描画は、テストで確かめる例も挙げています。</p>
+<p>前の写真や出力と比べるやり方は、変わったかどうかを教えます。初めの画面が良かったかどうかは、別に確かめることになります。Jest の説明は、このやり方を、作り方を導くものではないとしています。</p>
+<p>動画を人が見るときは、一人の答えに頼らない工夫があります。P.910 は、条件をそろえた部屋で見るとき、一つの動画に 24 人以上の点を求めています。AI が作る動画の評価では、一組を五人が見ています。前もって手引きと例を読んだ人たちでは、調べた六つの観点のどれでも、読む前の人たちより答えがそろっていました。</p>
+<details class="acc"><summary>注 — 表の出どころと、読めた範囲</summary>
+
+<p>表の並べ方は Claude の整理です。コスケラの教科書は、出版社が公開している 8 章の紹介と質問集を読みました。章の本文は読めていません。チャンほかの論文は、評価の結果を述べた節の途中まで読みました。</p>
+</details>
+
+<h3 id="種類を何で分けるか">種類を、何で分けるか</h3>
+<p><a id="tdd-axis"></a>上の二つの表の項目のうち、ほとんどの論を一つの組に入れられたのは、「何と比べるか」と「いつ決まるか」を合わせた見方でした。<strong>どうなれば合っているかの答えは、作る前に、どこにあるか</strong>です。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>答えのある所</th>
+<th>どんなやり方か</th>
+<th>当たる論</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="答えのある所">書いてある</td>
+<td data-label="どんなやり方か">望む結果を、作る前に書くか、見本で置く</td>
+<td data-label="当たる論">マーキュリー計画、ベックの二つのルール、ベックの五つの手順、マーティン、ショア、ISTQB、古典派、モック派、受け入れテスト駆動開発、振る舞い駆動開発、評価駆動開発、Visual TDD、画面のテスト駆動開発</td>
+</tr>
+<tr>
+<td data-label="答えのある所">いまある物の中にある</td>
+<td data-label="どんなやり方か">前の物や元の物を写しておき、それと比べる</td>
+<td data-label="当たる論"><a href="#tdd-characterization">今の動きを写し取るテスト</a>、画面の写真を比べる、前に出たものと比べる、元の動画を見てから続けて見る</td>
+</tr>
+<tr>
+<td data-label="答えのある所">まだ、どこにも無い</td>
+<td data-label="どんなやり方か">作って、見て、そこで分かる</td>
+<td data-label="当たる論">REPL 駆動の設計、画面の見た目を目で見る、動画を一つずつ見て点を付ける、二つの動画から良いほうを選ぶ</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>三つ目の組には、答えがまだ無いものと、答えを先に書くとは言っていないものが、両方入っています。REPL 駆動の設計は、後のほうです。</p>
+<p>論のうち二つは、どこにも入りません。ベックの広い言い方は、答えがどこにあるかを決めていません。ハンソンは、テストを先に書くこと自体を退けています。</p>
+<p>読んだ範囲では、ベックの広い言い方を除くと、テスト駆動開発を名乗る論は、どれも「書いてある」に入りました。答えを先に書かない REPL 駆動の設計を、マーティンは、テスト駆動開発と別のものとして比べています。ショアは、テスト駆動開発の前に置く探りとして扱っています。フェザーズの記事も、写し取るテストをテスト駆動開発とは呼んでいません。</p>
+<p>三つ目の組でも、見る観点は先に決められます。動画の良さを選んでもらうときは、画質や動きの自然さといった観点を、見る人に先に伝えています。先に無いのは、どれが合っているかの答えです。</p>
+<p>一つの論や仕事の中でも、三つは混ざります。二つの動画を比べる評価でも、「頼んだ文に合うか」は、頼んだ文が先にあります。迷うときは、確かめることを一つずつ取り出して、答えのある所を見ます。</p>
+<p>たとえば、古い集計表を作り直すとします。「合計が請求書と合うこと」は、作る前に書けます。前の表と同じ数が出るかは、前の表から写して比べます。見やすいかは、作ってみるまで分かりません。</p>
+<p>途中で移ることもあります。「見にくい」としか言えなかったわけが「一画面に収まること」と言葉になれば、次からは先に書けます。</p>
+<p>ほかの項目では、うまく分かれませんでした。見分けるのが機械か人かで分けると、受け入れテスト駆動開発と評価駆動開発が、両方に入ります。テストが先かあとかで分けると、望む結果を書くテストと、今の動きを写すテストが、同じ組になります。</p>
+<details class="acc"><summary>注 — この軸の出どころ</summary>
+
+<p>軸と三つの分け方は、比べた表から Claude が取り出したものです。上で見た、バーほかの論文の四つの分け方も手がかりにしました。画面の写真を比べるやり方では、初めの一枚だけは、設計と照らして人が確かめています。ここでは、そのあとの比べ方で分けました。</p>
+</details>
+
+<p>それぞれを、このサイトで何と呼ぶかは「<a href="project-tdd.html#ptd-scope">どれが当たるか</a>」で見ます。</p>
 <h3 id="何が効いているのか">何が効いているのか</h3>
 <p><a id="tdd-evidence"></a>カラチとトゥルハンは 2018 年に研究をまとめ、小さくはっきりした仕事を、短くそろった間隔で進めることのほうが、テストを書く順番より、質と生産性に良く効くと書いています。拠り所に挙げているのは、39 人の実務者を調べた研究や、仕事の説明のしかたを変えて比べた、カラチとトゥルハン自身の実験です。</p>
 <p>同じ記事の表には、それまでの研究のまとめが六つ並んでいます。五つは、質が上がるとしています。残る一つは、上がるか変わらない、です。生産性は、四つが決まらないとし、二つは下がる側です。カラチとトゥルハンは、少なくとも、くり返して作るほかの進め方と比べて、テスト駆動開発がいつも良いという確かな証拠は無い、と結んでいます。</p>
@@ -629,7 +901,7 @@
 </div></details><details class="sec" id="プロジェクトデザインの中でどこにつながるか" open><summary><h2 class="sec-h2">プロジェクトデザインの中で、どこにつながるか</h2></summary><div class="secbody">
 
 
-<p><a id="tdd-site"></a>プロジェクトの図や言葉のように、期待する結果を先に書きにくいものまで広げた「広義のテスト駆動開発」は、「<a href="project-tdd.html">テスト駆動開発を、広義のテスト駆動開発につなぐ</a>」にあります。</p>
+<p><a id="tdd-site"></a>プロジェクトの図や言葉のように、期待する結果を先に書けないものを、一つずつ確かめながら作るやり方は、<a href="project-tdd.html">アダプタのページ</a>で扱います。</p>
 <p>このサイトでは「テストコード」を、使う前や使うときの確かめを書いたページの種類の名にも使っています（「<a href="knowledge-type.html">ナレッジタイプとは</a>」）。このページのテストとは、別のものです。</p>
 </div></details><details class="sec" id="段階によってどう受け取られるか" open><summary><h2 class="sec-h2">段階によって、どう受け取られるか</h2></summary><div class="secbody">
 
@@ -638,7 +910,7 @@
 <p>他の単語は、<a href="mind-state-words.html">心の状態で言葉はどう誤解されるのか</a>で見られます。</p>
 </div></details><details class="sec" id="保持論点"><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
 <ul>
-<li>期待する結果を、作る前に言葉にできないとき、それはテストと呼べるのか。</li>
+<li>期待する結果を作る前に言葉にできないとき、人の判断をテストと呼ぶ論は、ほかにあるのか。</li>
 <li>一つずつの「一つ」は、どこまで大きくしても、テスト駆動開発と呼べるのか。</li>
 </ul>
 </div></details><details class="sec" id="このページの作り方" open><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
@@ -657,6 +929,19 @@
 <li>Larman, C., &amp; Basili, V. R. (2003). <a href="https://doi.org/10.1109/MC.2003.1204375">Iterative and Incremental Development: A Brief History</a>. <em>Computer</em>, 36(6), 47–56。引いた所：1970 年より前の節</li>
 <li>Barr, E. T., Harman, M., McMinn, P., Shahbaz, M., &amp; Yoo, S. (2015). <a href="https://doi.org/10.1109/TSE.2014.2372785">The Oracle Problem in Software Testing: A Survey</a>. <em>IEEE Transactions on Software Engineering</em>, 41(5), 507–525（<a href="https://earlbarr.com/publications/testoracles.pdf">著者の公開版</a>）。引いた所：1 節・3.1 節（研究の四つの分け方）、6 節の初め（たいていのプログラムに言える基準）、5 節の初め（引き出した基準が移ること）、5.3 節（回帰テスト）</li>
 <li>Feathers, M.「<a href="https://michaelfeathers.silvrback.com/characterization-testing">Characterization Testing</a>」（2016-08-08）。引いた所：今の動きを写し取るテストの書き方、ずるのように思えることと、その値打ち</li>
+<li>Martin, R. C.「<a href="https://blog.cleancoder.com/uncle-bob/2014/12/17/TheCyclesOfTDD.html">The Cycles of TDD</a>」（2014-12-17）。引いた所：三つの法則</li>
+<li>Martin, R. C.「<a href="https://blog.cleancoder.com/uncle-bob/2020/05/27/ReplDrivenDesign.html">REPL Driven Design</a>」（2020-05-27）。引いた所：本番のデータで試す進め方、テスト駆動開発との比べ</li>
+<li>Shore, J., &amp; Warden, S. <em>The Art of Agile Development</em>（第 2 版）の「<a href="https://www.jamesshore.com/v2/books/aoad2/test-driven_development">Test-Driven Development</a>」の章（著者の公開版）。引いた所：進め方の段、予想と比べること、試しに作って探ってから作り直すこと</li>
+<li>Hansson, D. H.「<a href="https://dhh.dk/2014/tdd-is-dead-long-live-testing.html">TDD is dead. Long live testing.</a>」（2014-04-23）。引いた所：先に書くことを退けるわけ、残すテスト</li>
+<li>Shubin, I.「<a href="https://www.smashingmagazine.com/2015/04/visual-test-driven-development-responsive-interface-design/">Visual Test-Driven Development For Responsive Interface Design</a>」（2015-04-07）。引いた所：下描きを描いてテストを書く段</li>
+<li>Storybook「<a href="https://storybook.js.org/tutorials/ui-testing-handbook/react/en/visual-testing/">Visual testing in Storybook</a>」（UI Testing Handbook）。引いた所：目で確かめること、写真を比べること</li>
+<li>Playwright「<a href="https://playwright.dev/docs/test-snapshots">Visual comparisons</a>」。引いた所：初めの写真の作られ方</li>
+<li>Jest「<a href="https://jestjs.io/docs/snapshot-testing">Snapshot Testing</a>」。引いた所：初めの控えの作られ方、テスト駆動開発との関係についての問答</li>
+<li>Koskela, L. (2007). <em>Test Driven: Practical TDD and Acceptance TDD for Java Developers</em>. Manning. 8 章（<a href="https://www.manning.com/preview/test-driven/chapter-8">出版社の紹介</a>）。引いた所：章の紹介と質問集</li>
+<li>ITU-T (2023). <a href="https://www.itu.int/rec/T-REC-P.910-202310-S">Recommendation P.910</a>: <em>Subjective video quality assessment methods for multimedia applications</em>（2023 年 10 月版。いまは新しい版がある）。引いた所：8.1（一つずつ見る方法）、元の動画と比べる方法の節、10.1（人数）</li>
+<li>Zhang, T., et al. (2024). <a href="https://arxiv.org/abs/2406.08845">Rethinking Human Evaluation Protocol for Text-to-Video Models</a>. arXiv:2406.08845v4。引いた所：1 節、4.1〜4.3 節（観点、選び方、人数、答えのそろい方）</li>
+<li>Rittel, H. W. J., &amp; Webber, M. M. (1973). <a href="https://doi.org/10.1007/BF01405730">Dilemmas in a General Theory of Planning</a>. <em>Policy Sciences</em>, 4, 155–169。引いた所：二つの問題の比べ、計画の問題の性質の三つ目と四つ目</li>
+<li>Ivory, M. Y., &amp; Hearst, M. A. (2001). <a href="https://webtango.berkeley.edu/papers/ue-survey/p470-ivory.pdf">The State of the Art in Automating Usability Evaluation of User Interfaces</a>. <em>ACM Computing Surveys</em>, 33(4), 470–516。引いた所：1 節と、終わりの近くの、自動の評価では捉えられないもの</li>
 <li>Fowler, M.「<a href="https://martinfowler.com/bliki/ExploratoryTesting.html">Exploratory Testing</a>」（2019-11-18）。引いた所：探索的テストの説明</li>
 <li>Fowler, M.「<a href="https://martinfowler.com/articles/mocksArentStubs.html">Mocks Aren't Stubs</a>」（2007-01-02）。引いた所：Classical and Mockist Testing の節（二つの派、振る舞い駆動開発）</li>
 <li>North, D.「<a href="https://dannorth.net/blog/introducing-bdd/">Introducing BDD</a>」（2006）。引いた所：「テスト」を「振る舞い」と言いかえたわけ、場面の書き方</li>
