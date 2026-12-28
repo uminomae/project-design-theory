@@ -822,7 +822,7 @@
       "type": "concept",
       "src": "pd/knowledge/research/creative-mind/READER-creative-mind.md",
       "html": "pd/reader/creative-mind.html",
-      "words": [],
+      "words": ["creative-mind"],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "yes", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "howto": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {}

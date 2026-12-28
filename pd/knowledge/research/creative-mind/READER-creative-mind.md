@@ -681,8 +681,23 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 ## 発達の段階によって、どう受け取られうるか
 
 <!--CP:stage-reception-->
+<!--OPEN-->
 
-🚧 工事中です。
+<a id="cm-stages"></a>創造的心理を、このページでは「支えがあるので、急いで決めずにいられ、出てきたものを迎えられる状態」と置きました。同じ言葉を読んでも、「支え」や「決めずにいる」が何に聞こえるかは、受け取る人の発達の段階によって違うのかもしれません。根拠にしたクック＝グロイターの記述と、行ごとに並べます。受け取られ方は、このページの推測です。
+
+<div id="cm-stages-table" data-peek-title="「創造的心理」の受け取られ方">
+
+<!--WORD-TABLE:creative-mind-->
+
+</div>
+
+表のように分かれるのだとすると、「急いで決めなくてよい」と伝えるだけでは、待てるようになるとは限りません。放っておかれたように聞こえる人も、力の足りなさを言われたように聞こえる人もいそうです（見立て）。何が支えとして届くかは、「[支えを受け取れない時は](#cm-refuse)」で見ています。
+
+<details><summary>出典</summary>
+
+- Cook-Greuter, S. R. (2013). [Nine Levels of Increasing Embrace in Ego Development](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（著者が公開した刊行前の稿。Wayback の写し）。引いた所：表の各行の頁と p.74
+
+</details>
 
 ## 保持論点
 
