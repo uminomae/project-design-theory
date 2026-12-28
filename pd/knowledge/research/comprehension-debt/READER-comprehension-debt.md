@@ -91,7 +91,7 @@
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">理解負債とは：理解負債は、新しい差なのか</span><span class="reader-linkcard__sub">二人の書いたものと出典、語の出どころ、ほかの人の呼び方を見る概念ページ</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html#cdt-scale</span></span>
 </a>
 </div>
-<!--UML:assoc 理解負債 | 新しい差なのか-->
+<!--UML:assoc 理解負債 | 新しい差なのか | 理解負債の清算.問い-->
 
 ### コードの外にも、同じ形の差はあるのか
 

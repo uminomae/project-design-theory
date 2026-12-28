@@ -2,7 +2,7 @@
 
 決まりは設計書 DESIGN-page-kinds.md §8.5「プロパティの決め方」、部品は docs/DESIGN-RULES.md §16「プロパティの印」。
 - 段落の下：印の並びのすぐ後に、丸囲みの札「プロパティ」を一つ置き、脇に名を書く（p.uml-props）。押すと、その段落の名と中身が小窓で開く。
-- 接続の印（assoc の三つ目の欄）：段落の下に札「接続」を置き、脇に、参照している所の名と相手を書く。小窓は開かない。決まりは §8.5「接続の印」。
+- 接続の印（assoc の三つ目の欄）：段落の下（章題のすぐ下の印は、章の初めの段落の下）に札「接続」を置き、脇に、参照している所の名と相手を書く。小窓は開かない。決まりは §8.5「接続の印」。
 - 章：印のある章の終わりに小窓の中身を置く。章題の隣の i は、章を畳むとき（build-reader-lp.py の fold_sections）に heading_mark が付ける。
 印そのものは消さない（図を描くのに要る。消すのは concept_pages_markup.py）。印を足す・外すことはしない。
 """
@@ -52,6 +52,16 @@ def joint_rows(found):
     return "\n\n".join(f'<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">{a} → {b}</span></p>' for a, b in found)
 
 
+def under_first(part, rows):
+    """章題のすぐ下に置いた接続の印の札を、章の初めの段落の下に置く。段落が無ければ、章の終わり"""
+    blocks = re.split(r"\n{2,}", part.rstrip("\n"))
+    for k, b in enumerate(blocks):
+        text = [ln for ln in b.split("\n") if ln.strip() and not ln.startswith(("<!--", "#"))]
+        if text and not re.match(r"<(?:div|details|table|figure|ul|ol|/)|[|>]", text[0]):
+            return "\n\n".join(blocks[:k + 1] + [rows] + blocks[k + 1:]) + "\n\n"
+    return "\n\n".join(blocks + [rows]) + "\n\n"
+
+
 def row(pid, title, found):
     """段落の下の行：札と、その脇に名"""
     names = "・".join(n for n, _ in found)
@@ -70,7 +80,7 @@ def expand(md, page):
     parts = re.split(r"^(?=## )", md, flags=re.M)
     for i, part in enumerate(parts):
         found = marks(part) if shown else []
-        count = [0]
+        count, held = [0], []
 
         def put(m):
             out = [m.group(0).rstrip("\n")]
@@ -80,10 +90,14 @@ def expand(md, page):
                 pid = f"uml-props-{i}-{count[0]}"
                 out += [row(pid, title, here), window(pid, title, here)]
             linked = joints(m.group(0), me)
-            if linked:
+            if linked and not re.sub(r"^#.*$|<!--.*?-->|\s", "", part[:m.start()], flags=re.M):
+                held.extend(linked)
+            elif linked:
                 out.append(joint_rows(linked))
             return "\n\n".join(out) + "\n\n" if len(out) > 1 else m.group(0)
         part = RUN.sub(put, part)
+        if held:
+            part = under_first(part, joint_rows(held))
         if found and part.startswith("## "):
             part = part.rstrip("\n") + "\n\n" + window(f"uml-props-{i}", title, found) + "\n\n"
         parts[i] = part

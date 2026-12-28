@@ -22,7 +22,7 @@
 <!--FIGURE:what-is-project-design-definition-->
 
 一旦の定義の語（[プロジェクト](project.html)・[プロジェクトマネジメント](project-management.html)・[計画](plan.html)・[デザイン](design.html)）と、サイトのどこに何があるかは「[プロジェクトデザイン概論](susumekata.html)」にあります。
-<!--UML:assoc プロジェクト | 形と進め方をデザインする対象-->
+<!--UML:assoc プロジェクト | 形と進め方をデザインする対象 | プロジェクトデザイン.対象-->
 
 ## プロジェクトデザインは、何をデザインするのか
 
