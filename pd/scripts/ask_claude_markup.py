@@ -9,7 +9,7 @@ from urllib.parse import quote
 
 MARK = re.compile(r"<!--ASK-CLAUDE:([\w.-]+) \| ([^>\n]+?)-->")
 # claude.ai に渡す URL の長さの目安（仮）。約 9,700 字のリンクで頼む文が届いた（2026-12-28）。claude.ai の側の上限は、まだ確かめていない
-URL_MAX = 10000
+URL_MAX = 12000
 
 
 def expand(body, src):
