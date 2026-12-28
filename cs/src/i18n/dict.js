@@ -141,8 +141,8 @@ export const dict = {
     },
     en: {
         page: {
-            documentTitle: 'What Is Creation — What structure and process does something follow when it comes into being? | pjdhiro',
-            title: 'What Is Creation',
+            documentTitle: 'Exploring Creation — What structure and process does something follow when it comes into being? | pjdhiro',
+            title: 'Exploring Creation',
             sceneFallbackMessage: 'The 3D background failed to initialize. Content view is still available.',
             mainMenuAria: 'Main menu',
             toggleMenuAria: 'Toggle menu',
@@ -154,7 +154,7 @@ export const dict = {
                 modelSection: 'Creation is described in five stages. The definitions are provisional.',
                 reportsSection: 'These are the records of 30 fields. In each field, the theories are re-checked against their original sources.',
             },
-            topbarMainTitle: 'What Is Creation',
+            topbarMainTitle: 'Exploring Creation',
             introQuestion: 'What structure and process does something follow when it comes into being?',
             introBody: 'From mathematics to traditional knowledge, we read theories from 30 fields in their original sources and set side by side what opposed what, how they collided, how they were held together, and what remained. Many theories described a process in which a new form arises through opposition and collision. Forms that end without reaching a new form (one side wins, things harden, things fade) were also described within the same theories. Each theory is one facet, and as they are set side by side, the shape of five stages (Field, Wave, Edge, Vortex, Bundle) comes into view little by little.',
             introReaderBefore: 'The reader "',

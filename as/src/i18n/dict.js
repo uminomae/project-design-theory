@@ -55,7 +55,7 @@ export const dict = {
             topbarHomeLabel: 'KESSON-DRIVEN',
             topbarCreationLabel: 'CREATION',
             topbarHomeAria: 'Open Kesson-Driven Thinking',
-            topbarCreationAria: 'Open What Is Creation',
+            topbarCreationAria: 'Open Exploring Creation',
             topbarHandoverLabel: 'HANDOVER TO LLMS (JA)',
             topbarHandoverAria: 'A Handover Note from Claude to LLMs (reader, in Japanese)',
             topbarLoveLabel: 'LOVE-DRIVEN DEV',

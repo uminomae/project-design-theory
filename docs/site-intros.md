@@ -14,7 +14,7 @@
 | プロジェクトデザイン論（HOME・`pd/`） | プロジェクトデザイン論 | Project Design Theory | プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営み | The work of envisioning, designing and, while proceeding, remaking both the shape of a project and its way of proceeding itself | 概論の冒頭の一旦の定義（英語は `pd/llms.txt` の Site Overview） |
 | 意識とは（`as/`） | 意識とは | What Is Consciousness | 人は、何で世界を切り取っているのか。生き延びられるか（生存）と、つながっていられるか（信頼）の二つの信号から見る探究 | What do people cut the world with? An exploration through two signals: whether we can survive, and whether we can stay connected (trust) | 最初の画面の二行と、冒頭の二段落め |
 | 欠損駆動思考（`ks/`） | 欠損駆動思考 | Kesson-Driven Thinking | 記号の上では 0 と出るところで、人は何を感じているのか。欠けている感じや違和感を駆動源にする、思考や精神の構えを見る探究 | What do people sense where symbols read zero? An exploration of a stance of mind driven by a sense of lack or unease | 冒頭の二段落め |
-| 創造の探索（`cs/`） | 創造の探索 | What Is Creation | 物事が生まれるとき、どんな構造と過程をたどるのか。30 の分野の論を並べ、五つの段（場 → 波 → 縁 → 渦 → 束）で書く探究 | What structure and process does something follow when it comes into being? An exploration that sets theories from 30 fields side by side and writes them in five stages (Field → Wave → Edge → Vortex → Bundle) | 入口の組み直し（#73）が済んだら、その冒頭の問いに合わせて直す |
+| 創造の探索（`cs/`） | 創造の探索 | Exploring Creation | 物事が生まれるとき、どんな構造と過程をたどるのか。30 の分野の論を並べ、五つの段（場 → 波 → 縁 → 渦 → 束）で書く探究 | What structure and process does something follow when it comes into being? An exploration that sets theories from 30 fields side by side and writes them in five stages (Field → Wave → Edge → Vortex → Bundle) | 入口の組み直し（#73）が済んだら、その冒頭の問いに合わせて直す |
 
 ほかのサイトから Love駆動開発を一文で紹介するとき（部品のサイトの冒頭）は、「Love駆動開発の読み物は、人やプロジェクトを動かしているもの（駆動源）が何かを探しています。」と書く。「構想の手前で動いている見えないもの」とは書かない（`docs/rules/stance.md` 2-4。問いは駆動源で、構想の手前に置いていない）。
 

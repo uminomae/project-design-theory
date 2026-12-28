@@ -777,7 +777,7 @@ export const TRANSLATIONS = {
     "section.being.title": "What Is Happening - Being",
     "section.being.body":
       "To me, what happens in a project looks like this. In a field, a stable state like the sea before waves rise, differences arise as waves, unlike things meet and collide at the edge, a whole stands up as a vortex, and a new form remains as a bundle. I think it may look this way because I cut the world with two signals: whether I can survive (survival), and whether I can stay connected (trust). Consciousness, too, may be one of the vortices cut out in this way.",
-    "repo.creationModel": "What Is Creation",
+    "repo.creationModel": "Exploring Creation",
     "repo.creationModelDesc":
       "What structure and process does something follow when it comes into being? An exploration that sets theories from many fields side by side and writes them in stages",
     "repo.awarenessModel": "What Is Consciousness",
@@ -826,7 +826,7 @@ export const TRANSLATIONS = {
     "log.threeSeven.href": "./reader/three-and-seven-en.html",
     "log.waveVortex.q": "Is the universe made of \"things\" or of \"flows\"?",
     "log.waveVortex.a": "It checks how far physics and the history of ideas support the intuition that the universe is made of phenomena like vortices in the sea, keeping evidence, interpretation and conjecture apart.",
-    "log.waveVortex.t": "Vortices between waves (What Is Creation)",
+    "log.waveVortex.t": "Vortices between waves (Exploring Creation)",
     "doing.sub.environment": "Management science and finance",
     "doing.sub.abilities": "What Are Abilities",
     "doing.sub.emotional": "Movements of the mind",
@@ -1191,7 +1191,7 @@ export const TRANSLATIONS = {
     "howto.map.colContent": "Content Overview",
     "howto.map.pd":
       "Theory of project envisioning, design, and execution encompassing Falling, Being, and Doing",
-    "howto.map.cs.title": "What Is Creation",
+    "howto.map.cs.title": "Exploring Creation",
     "howto.map.cs":
       "What structure and process does something follow when it comes into being? An exploration that sets theories from many fields side by side and writes them in stages",
     "howto.map.as.title": "What Is Consciousness",

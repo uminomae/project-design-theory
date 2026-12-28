@@ -1,4 +1,4 @@
-# 創造の探索 / What Is Creation (Full Reference)
+# 創造の探索 / Exploring Creation (Full Reference)
 
 > 軽量版: [llms.txt](https://uminomae.github.io/project-design-theory/cs/llms.txt)（公開ページの一覧つき）
 > このファイルは正本 MD（raw）への索引。読み物として整形された公開ページは下の「Published Pages」から。

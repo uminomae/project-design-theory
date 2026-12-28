@@ -81,7 +81,7 @@ Each of [the blind men in the parable](../reader/blind-men-elephant.html) (in Ja
 
 Seen this way, a miss in an AI's answer is not in itself a reason to throw the answer away. One does not decide on one answer; one lines it up with other sides and looks.
 
-An example of actually lining up theories from many fields in this way is the "[Research history](../cs/reader/research-history.html)" of What Is Creation (in Japanese).
+An example of actually lining up theories from many fields in this way is the "[Research history](../cs/reader/research-history.html)" of Exploring Creation (in Japanese).
 
 ### Papers too are placed as scaffolding for viewpoints
 

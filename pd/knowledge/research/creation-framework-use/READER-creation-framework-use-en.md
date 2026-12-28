@@ -167,7 +167,7 @@ When you paste an instruction into an AI project's instruction field (system pro
 
 #### Other pages hold the definitions and the testing
 
-- The provisional definition of the five stages, and the testing of the hypothesis of stages, are in “[What Is Creation](../cs/?lang=en)”. The definition as a frame for analysis, and the section on the five words that opens in a small window, are on the page “[Current State Analysis Framework for Creation](creation-framework-en.html)”. If asked for the source, return these two separately
+- The provisional definition of the five stages, and the testing of the hypothesis of stages, are in “[Exploring Creation](../cs/?lang=en)”. The definition as a frame for analysis, and the section on the five words that opens in a small window, are on the page “[Current State Analysis Framework for Creation](creation-framework-en.html)”. If asked for the source, return these two separately
 - Do not cite the wording or the example on this page as the definition of the five stages or as a result of the testing
 
 #### What to return

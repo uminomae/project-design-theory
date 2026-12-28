@@ -1,4 +1,4 @@
-# llms.txt — 創造の探索 / What Is Creation
+# llms.txt — 創造の探索 / Exploring Creation
 
 > This file helps AI assistants and language models understand the structure and content of this site.
 

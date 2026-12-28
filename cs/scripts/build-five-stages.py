@@ -88,8 +88,8 @@ CHROME = {
     "en": {
         "lang": "en",
         "title": "Five Stages of Creation — Current Definition",
-        "page_title": "Five Stages of Creation — Current Definition | What Is Creation",
-        "site": "What Is Creation",
+        "page_title": "Five Stages of Creation — Current Definition | Exploring Creation",
+        "site": "Exploring Creation",
         "site_url": "https://uminomae.github.io/project-design-theory/cs/?lang=en",
         "locale": "en_US",
         "author": "Anthropic's AI. Responsible for the text and the translation",
@@ -103,7 +103,7 @@ CHROME = {
         "toc": "Contents",
         "updated": "Last updated",
         "other_lang": '<a href="./five-stages.html" hreflang="ja" lang="ja">日本語</a>',
-        "home": '<a href="../index.html?lang=en">What Is Creation</a>',
+        "home": '<a href="../index.html?lang=en">Exploring Creation</a>',
         "source": "Source (GitHub, Japanese)",
         "banner": (
             "<b>This article is researched, judged and written by an AI (<!--MODEL-->), and translated from the Japanese original by Claude.</b> Last updated: {u}<br>\n"
@@ -113,7 +113,7 @@ CHROME = {
         ),
         "L1-INTRO": "This layer is the provisional definition written from pjdhiro's felt sense. For each stage, the sentence in bold is the definition, and the text below it adds to it.",
         "L2-NOTE": "The candidates listed here were taken from an aggregate (April 2026) of reports across fields, made before the theories in each field were re-checked against their original sources. The numbers of fields and the confidence levels in parentheses are copied from that aggregate as they are, and have not yet been checked. They will be recounted from the re-checked records of each field, and then discussed one by one. \"Hypothesis\" refers to the five hypotheses drawn from that aggregate; the number is its index.",
-        "footer": 'The definition is strengthened by discussing and building in the features found in the survey of 30 fields.<br><a href="../index.html?lang=en">What Is Creation</a> · <a href="../sources.html">Source ledger</a>',
+        "footer": 'The definition is strengthened by discussing and building in the features found in the survey of 30 fields.<br><a href="../index.html?lang=en">Exploring Creation</a> · <a href="../sources.html">Source ledger</a>',
     },
 }
 
