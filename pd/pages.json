@@ -1272,7 +1272,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.060",
+   "version": "1.061",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities.html",
@@ -3815,7 +3815,7 @@
    "authorship": "claude-request",
    "ditaType": "glossgroup",
    "status": "draft",
-   "version": "1.077",
+   "version": "1.078",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -10439,14 +10439,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/surrounding-power.html",
    "path": "pd/reader/surrounding-power.html",
-   "title": "「周囲の力」とは | Project Design",
+   "title": "「個人の能力と思われている周囲の力」とは | Project Design",
    "lang": "ja",
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.001",
+   "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",

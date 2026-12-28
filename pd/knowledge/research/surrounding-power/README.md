@@ -1,4 +1,4 @@
-# 「周囲の力」とは
+# 「個人の能力と思われている周囲の力」とは
 
 正本は `READER-surrounding-power.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-surrounding-power-template.html`）→ `pd/reader/surrounding-power.html`。種類は自作ライブラリ（概念ページ）。工事中（noindex）。
 

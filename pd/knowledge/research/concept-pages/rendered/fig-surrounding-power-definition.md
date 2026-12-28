@@ -1,9 +1,9 @@
-<details id="fig-surrounding-power-definition-props" data-peek hidden><summary>周囲の力のクラス図のプロパティ</summary>
+<details id="fig-surrounding-power-definition-props" data-peek hidden><summary>個人の能力と思われている周囲の力のクラス図のプロパティ</summary>
 
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
-- クラス：「周囲の力」
-- 性質（属性）：「来る所」「見え方」
+- クラス：「個人の能力と思われている周囲の力」
+- 性質（属性）：「出どころ」「思われている能力」「見え方への影響」
 - 区別するもの：「能力」
 - 制約：「環境がすべてだ、と読まない」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
@@ -12,26 +12,31 @@
 
 </details>
 
-<p class="fig-title"><b>周囲の力のクラス図</b> <a class="info-i" href="#fig-surrounding-power-definition-props" aria-label="周囲の力のクラス図のプロパティ"></a></p>
+<p class="fig-title"><b>個人の能力と思われている周囲の力のクラス図</b> <a class="info-i" href="#fig-surrounding-power-definition-props" aria-label="個人の能力と思われている周囲の力のクラス図のプロパティ"></a></p>
 
-<figure class="glow-card reader-figure concept-figure" id="fig-surrounding-power-definition" data-zoom data-zoom-title="周囲の力のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 456" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「周囲の力」のクラスがあります。性質は、「来る所」（仲間・職場・役など、本人の周囲）と「見え方」（外からは、個人の能力に見える）です。「能力」（辞書と事典では、その人の中にある力）と区別する線が伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める制約の注が一つあります：「環境がすべてだ、と読まない」。">
-<rect width="1440" height="456" fill="#ffffff"/>
-<rect x="631.9" y="110" width="416.2" height="190" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">周囲の力</text>
-<rect x="631.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="706.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
-<text x="706.9" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="706.9,70 706.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M698.9,94.0 L706.9,110 L714.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="716.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="631.9" y1="178" x2="1048.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#周囲の力を一旦どう定義するか" aria-label="性質「来る所」の章へ"><title>性質「来る所」の章へ</title>
-<rect class="uml-link__hit" x="637.9" y="185" width="404.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="649.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">来る所 = 仲間・職場・役など、本人の周囲</text>
+<figure class="glow-card reader-figure concept-figure" id="fig-surrounding-power-definition" data-zoom data-zoom-title="個人の能力と思われている周囲の力のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 536" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「個人の能力と思われている周囲の力」のクラスがあります。性質は、「出どころ」（仲間・職場・役など、本人の周囲）、「思われている能力」（成績を出す力・素直さ・物知りさなど）、「見え方への影響」（いまある能力がよく見える・実際より高く見える）です。「能力」（辞書と事典では、その人の中にある力）と区別する線が伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める制約の注が一つあります：「環境がすべてだ、と読まない」。">
+<rect width="1440" height="536" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="270" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">個人の能力と思われている周囲の力</text>
+<rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="615.0" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#周囲の力を一旦どう定義するか" aria-label="性質「出どころ」の章へ"><title>性質「出どころ」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">出どころ = 仲間・職場・役など、本人の周囲</text>
 </a>
-<a class="uml-link" href="#周囲の力を一旦どう定義するか" aria-label="性質「見え方」の章へ"><title>性質「見え方」の章へ</title>
-<rect class="uml-link__hit" x="637.9" y="241" width="404.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="649.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">見え方 = 外からは、個人の能力に見える</text>
+<a class="uml-link" href="#周囲の力を一旦どう定義するか" aria-label="性質「思われている能力」の章へ"><title>性質「思われている能力」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="241" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">思われている能力 = 成績を出す力・素直さ・物知りさなど</text>
+</a>
+<a class="uml-link" href="#周囲の力を一旦どう定義するか" aria-label="性質「見え方への影響」の章へ"><title>性質「見え方への影響」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="297" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">見え方への影響 = いまある能力がよく見える・実際より高く見え</text>
+<text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">る</text>
 </a>
 <a class="uml-link" href="abilities.html" aria-label="能力のページへ"><title>能力のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -41,20 +46,20 @@
 <text x="256" y="35.0" font-size="10" text-anchor="start" fill="#334155">«区別» 辞書と事典では、その人の中にある</text>
 <text x="256" y="47.0" font-size="10" text-anchor="start" fill="#334155">力。周囲の力は、能力に見えるものの中の、</text>
 <text x="256" y="59.0" font-size="10" text-anchor="start" fill="#334155">周囲から来ている分</text>
-<polyline points="631.9,124 476,66.0 230,66.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,58.0 L230,66.0 L246.0,74.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="540.0,124 476,66.0 230,66.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,58.0 L230,66.0 L246.0,74.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>
+<path class="uml-link__edge" d="M1195.0 40H1408.0L1420.0 52V84H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1307.0" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>
 </a>
-<polyline points="1048.1,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1140.0,154 1169.0,154 1169.0,62 1195.0,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<path class="uml-link__edge" d="M1195.0 100H1408.0L1420.0 112V144H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 100V112H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1307.0" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
 </a>
-<polyline points="1048.1,154 1144,154 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<path class="uml-link__edge" d="M20 380H1408L1420 392V436H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 380V392H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="414" font-size="17" text-anchor="start" fill="#0f172a">{環境がすべてだ、と読まない}</text>
-<polyline points="1048.1,280 1432,280 1432,408.0 1420,408.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1140.0,154 1169.0,154 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 460H1408L1420 472V516H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 460V472H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="494" font-size="17" text-anchor="start" fill="#0f172a">{環境がすべてだ、と読まない}</text>
+<polyline points="1140.0,360 1432,360 1432,488.0 1420,488.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>「周囲の力」を、「能力」と見分ける（ページの印から描いた図）</figcaption>
 </figure>

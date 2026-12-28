@@ -2214,7 +2214,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 「周囲の力」とは（自作ライブラリ・工事中）（2026-12-27）
+        # 「個人の能力と思われている周囲の力」とは（自作ライブラリ・工事中）（2026-12-27）
         ROOT / "knowledge/research/surrounding-power/READER-surrounding-power.md",
         ROOT / "scripts/reader-surrounding-power-template.html",
         ROOT / "reader/surrounding-power.html",
