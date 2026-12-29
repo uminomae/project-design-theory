@@ -9,8 +9,8 @@ date: 2026-12-29
 <div class="reader-lead glow-card" id="lk-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude puts together pjdhiro's view and explains what the feeling that "something is missing" is.</p>
 <p>Question: what is the lack that one feels while unable to say what is missing?</p>
-<p>Answer for now: it may be the feeling that, although it comes out as 0 in symbols and thought, the body is receiving something.</p>
-<p>Outline: the page begins with the example of Hamlet, who let slip a bad feeling although he stood to lose nothing by the reckoning of gain and loss, and goes on to ways of putting lack, subtraction outside the number line, the beginning of conceiving, and when the lack turns away from creating.</p>
+<p>Answer for now: it may be the feeling that the body is receiving something, even when symbols and thought register 0.</p>
+<p>Outline: the page begins with the example of Hamlet, who let slip a bad feeling although, in terms of gain and loss, he had little to be troubled by, and goes on to ways of putting lack, subtraction outside the number line, the beginning of conceiving, and when the lack turns away from creating.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -18,8 +18,8 @@ date: 2026-12-29
 <p class="reader-lead"><span class="reader-lead__label">Question</span>People sometimes feel from inside that something is missing or does not fit. What is the lack that one feels while unable to say what is missing?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>It may be that people tend to feel it when thoughts and the mind part from the signals welling up in the body.</p>
-<p>This site does not fix lack in one sentence, but lines up a number of ways of putting it as aspects.</p>
+<p>People may tend to feel it when what they think and what goes on in their minds come apart from the signals welling up in the body.</p>
+<p>This site does not fix lack in one sentence, but lines up a number of ways of putting it, each showing one aspect.</p>
 </div>
 
 <details><summary>Key points — definition, this page's viewpoint, how firm it is</summary>
@@ -28,8 +28,8 @@ date: 2026-12-29
 
 | Item | Content |
 |---|---|
-| This page's definition | Not fixed in one sentence; pjdhiro's ways of putting it are lined up as aspects |
-| This page's viewpoint | Looks not at what is missing, but at the place where one feels that something is missing |
+| This page's definition | Not fixed in one sentence; pjdhiro's ways of putting it are lined up, each showing one aspect |
+| This page's viewpoint | Looks not at what is missing, but at the feeling that something is missing |
 | How firm it is | It is pjdhiro's reading and analogy. The Hamlet example has been checked in the English text of the play |
 
 </div>
@@ -40,13 +40,13 @@ date: 2026-12-29
 
 <!--OPEN-->
 
-People sometimes feel from inside that something is missing or does not fit. There are also times when, by the reckoning of gain and loss, nothing is a problem, and yet something is felt not to fit.
+People sometimes feel from inside that something is missing or does not fit. There are also times when nothing is a problem in terms of gain and loss, and yet something is felt not to fit.
 
-Near the end of Shakespeare's *Hamlet*, Prince Hamlet is asked to a fencing match. His opponent, Laertes, has had his father killed by Hamlet. The wager is between Laertes and the king, who is Hamlet's uncle. Hamlet says that if he loses he will gain nothing but shame and the odd hits, and he also thinks that he can win. Even so, he lets slip to his friend Horatio that he has a very bad feeling about his heart. He does not say what it is that feels bad.
+Near the end of Shakespeare's *Hamlet*, Prince Hamlet is asked to a fencing match. His opponent is Laertes, whose father Hamlet killed. The wager is between Laertes and the king, who is Hamlet's uncle. Hamlet says that if he loses he will gain nothing but shame and the odd hits, and he also thinks that he can win. Even so, he lets slip to his friend Horatio that he has a very bad feeling around his heart, in his chest. He does not say what it is that feels bad.
 
 Horatio tries to stop him, telling him to obey his mind if it dislikes anything. Hamlet goes to the match. Laertes takes up his foil, saying that he receives the love offered to him as love, and will not wrong it. That foil had been poisoned. It was a plot made with the king.
 
-Seen on the axis of gain and loss, there is hardly any reason to refuse the match. What went against him, this page reads, was rather on the axis of his relations with people: whether the other person could be trusted. Hamlet himself does not say so.
+Seen on the axis of gain and loss, there is hardly any reason to refuse the match. In this page's reading, what did not fit lay rather on the axis of his relations with people: whether the other person could be trusted. Hamlet himself does not say so.
 
 How does pjdhiro feel that lack in the body?
 
@@ -72,16 +72,16 @@ People sometimes feel this magnitude, which does not show up in numbers, as some
 
 <a id="lk-definition"></a>
 
-pjdhiro sees that when thoughts and the mind part from the signals welling up in the body, people tend to feel that something is lacking.
+pjdhiro sees that when what people think and what goes on in their minds come apart from the signals welling up in the body, they tend to feel that something is lacking.
 
-["Kesson-Driven Thinking"](https://uminomae.github.io/project-design-theory/ks/) (in Japanese) calls this lack *kesson* (a lack or deficit). It does not fix kesson in one sentence, but lines up pjdhiro's ways of putting it as aspects of kesson. The analogy in the previous chapter is one of them; others include "Among the things perceived on the real axis, something that was defined as zero because it was zero and treated as meaningless or valueless actually had meaning on the imaginary axis. I think something like that is kesson" and "Feeling a sense of something being off, or of lack. Error is one of those." (translated by Claude). Kesson is also something noticed through error against prediction.
+["Kesson-Driven Thinking"](https://uminomae.github.io/project-design-theory/ks/?lang=en) calls this lack *kesson* (a lack or deficit). It does not fix kesson in one sentence, but lines up pjdhiro's ways of putting it, each showing one aspect of kesson. The analogy in the previous chapter is one of them; others include "Among the things perceived on the real axis, something that was defined as zero because it was zero and treated as meaningless or valueless actually had meaning on the imaginary axis. I think something like that is kesson" and "Feeling a sense of something being off, or of lack. Error is one of those." (translated by Claude). Kesson is also something noticed when what happens differs from what one predicted.
 
-A lack may be felt when the anticipation of the signals of survival and trust and the experience part. It may be that, because what I want to call Love is driving, people cannot help passively feeling this lack.
+A lack may be felt when the signals of survival and trust that one expects differ from what one experiences. It may be that, because what pjdhiro wants to call Love is what drives, people come to feel this lack without meaning to.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="https://uminomae.github.io/project-design-theory/ks/">
+<a class="reader-linkcard glow-link" href="https://uminomae.github.io/project-design-theory/ks/?lang=en">
 <img class="reader-linkcard__thumb" src="../assets/thumbs/kesson-space.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Kesson-Driven Thinking (in Japanese)</span><span class="reader-linkcard__sub">A way of thinking that treats a sense of something being off, undefined requirements and weak signals as questions.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ks</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Kesson-Driven Thinking</span><span class="reader-linkcard__sub">A way of thinking that treats a sense of something being off, undefined requirements and weak signals as questions.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ks</span></span>
 </a>
 </div>
 
@@ -89,11 +89,11 @@ A lack may be felt when the anticipation of the signals of survival and trust an
 
 <!--OPEN-->
 
-The previous chapter wrote that kesson is also something noticed through error against prediction. An error is a subtraction: taking the difference between the expected value and the value that occurred. While looking with Claude for how to put kesson-driven thinking, the conversation once stopped going anywhere. pjdhiro later looked back on where it had got stuck like this.
+The previous chapter wrote that kesson is also something noticed when what happens differs from what one predicted. This difference, the error, is found by subtraction: taking the difference between the expected value and the value that occurred. While looking with Claude for how to put kesson-driven thinking, the conversation once stopped going anywhere. pjdhiro later looked back on where it had got stuck like this.
 
 <a id="ldd-subtraction"></a><strong>pjdhiro's look back (translated by Claude):</strong> I was doing subtraction. But it didn't feel right. It wasn't a one-dimensional number line, but Claude interpreted it that way and the conversation stopped going anywhere.
 
-Subtracting on a one-dimensional number line, the value on an axis standing at right angles does not show up in the difference. Subtraction outside the number line is laid out in the chapter of Kesson-Driven Thinking "[“I was doing subtraction. Outside the number line.”](https://uminomae.github.io/project-design-theory/ks/#ks-subtraction)" (in Japanese).
+Subtracting on a one-dimensional number line, the value on an axis standing at right angles does not show up in the difference. Subtraction outside the number line is laid out in the chapter of Kesson-Driven Thinking "[“I was subtracting. Outside the number line.”](https://uminomae.github.io/project-design-theory/ks/#ks-subtraction)" (in Japanese).
 
 ## Conceiving and planning begin from a lack
 
@@ -101,29 +101,29 @@ Subtracting on a one-dimensional number line, the value on an axis standing at r
 
 <a id="lk-plan"></a>The lack eventually becomes a problem to be solved. pjdhiro sees conceiving, design and planning as starting from here, and the problem solving beyond it as the range management studies has dealt with so far.
 
-Kesson-driven thinking is a stance of thinking and mind that takes the feeling of lack, or a sense of something being off, as its driving source. Its range, structure and process are still being explored.
+Kesson-driven thinking is a way of thinking, and a stance of mind, driven by such things as the feeling of lack or a sense of something being off. Its range, structure and process are still being explored.
 
-Kesson-driven thinking can also be called an attitude of picking up error as a question, or a feeling that there is something in a direction other than the aspect being seen. This may be one of the ways of thinking that Love-Driven Development needs. There may also be other means of touching what people cannot perceive.
+Kesson-driven thinking can also be called an attitude of taking up such a difference from what was predicted as a question, or a feeling that there is something in a direction other than the aspect being seen. This may be one of the ways of thinking that Love-Driven Development needs. There may also be other means of touching what people cannot perceive.
 
-<a id="ldd-hold"></a>"Kesson-Driven Thinking" calls holding on to it as a question without answering right away when one notices a kesson *hōji* (holding). The definition of holding and what supports it are gathered on the separate page "[What Is Holding (*hōji*)](holding.html)" (in Japanese).
+<a id="ldd-hold"></a>When one notices a kesson, one can keep it as a question without answering right away. "Kesson-Driven Thinking" calls this *hōji* (holding). The definition of holding and what supports it are gathered on the separate page "[What Is Holding (*hōji*)](holding.html)" (in Japanese).
 
 ## When the lack turns away from creating
 
 <!--OPEN-->
 
-<a id="ldd-kesson-drift"></a>The sense of lack does not always head toward creating. Descriptions of personality types offer one example. Riso and Hudson, in their 1996 book on the personality classification called the Enneagram, write that the type that lives toward art and beauty (Type Four) feels that something is missing in itself, yet cannot point to what it is (p.139).
+<a id="ldd-kesson-drift"></a>The sense of lack does not always head toward creating. Descriptions of personality types offer one example. Riso and Hudson, in their 1996 book on the personality classification called the Enneagram, write that people of the type that lives toward art and beauty (Type Four) feel that something is missing in themselves, yet cannot point to what it is (p.139).
 
-At the average levels, this sense of lack begins to turn from creating toward other ways of filling it. The type keeps creating, but the work becomes sporadic, and more of the creating comes to happen only in the imagination (pp.149–150). The type also tries to fill what is lost inside by intensifying the power that beautiful things have over the feelings (pp.149–150). When cornered, the type also comes to lean on others, trying to find someone who will love it and so cross the distance between itself and others (p.164).
+At the average levels, this sense of lack begins to turn from creating toward other ways of filling it. They keep creating, but the work becomes sporadic, and more of the creating comes to happen only in the imagination (pp.149–150). They also try to fill what is lost inside by intensifying the power that beautiful things have over the feelings (pp.149–150). When cornered, they also come to lean on others, trying to find someone who will love them and so cross the distance between themselves and others (p.164).
 
-In the healthy direction, the book writes, the type realizes itself by turning toward something objective beyond feeling and imagination, and what it makes becomes objective (pp.166–167). It also writes that inspired creativity can be sustained only within the act of creating (pp.144–145).
+In the healthy direction, the book writes, people of this type realize themselves by turning toward something objective beyond feeling and imagination, and what they make becomes objective (pp.166–167). It also writes that inspired creativity can be sustained only within the act of creating (pp.144–145).
 
-It can be read that the same lack may drive creating, and may also turn aside into imagination or leaning on others. The dividing line seems to lie in whether the lack is turned toward outward action or filled inside. This reading is Claude's analogy; Riso and Hudson do not write of the lack as a driving source. What kind of classification the Enneagram is is summarized in "[What Is the Enneagram](enneagram.html)" (in Japanese).
+It can be read that the same lack may drive creating, and may also turn aside into imagination or leaning on others. The dividing line seems to lie in whether the lack is turned toward outward action, or whether one tries to fill it inside. This reading is Claude's analogy; Riso and Hudson do not write of the lack as a driving source. What kind of classification the Enneagram is is summarized in "[What Is the Enneagram?](enneagram-en.html)".
 
 <details><summary>Reading guide: reading Riso and Hudson's Type Four in the original</summary>
 
 This is the place to read the book by Riso and Hudson touched on in this page yourself. Where to start reading is Claude's suggestion.
 
-<div class="tablefit">
+<div class="tablefit cols-3 ks-stack">
 
 | What to read | Where to start | Free copy |
 |---|---|---|
@@ -131,7 +131,7 @@ This is the place to read the book by Riso and Hudson touched on in this page yo
 
 </div>
 
-A reading of the same chapter from the side of what drives creation is in the Exploring Creation reader "[What drives creation?](https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html#cd-self-search)" (in Japanese). What kind of classification the Enneagram is is summarized in "What Is the Enneagram".
+A reading of the same chapter from the side of what drives creation is in the Exploring Creation reader "[What drives creation?](https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html#cd-self-search)" (in Japanese). What kind of classification the Enneagram is is summarized in "What Is the Enneagram?".
 
 </details>
 
@@ -141,7 +141,7 @@ A reading of the same chapter from the side of what drives creation is in the Ex
 
 🚧 Under construction.
 
-## Why was the word lack cut out?
+## Why was the word lack needed?
 
 <!--OPEN-->
 
@@ -151,7 +151,7 @@ A reading of the same chapter from the side of what drives creation is in the Ex
 
 <!--OPEN-->
 
-Lack is easily mistaken for the mismatch with the predictions that the brain makes moment by moment. Lack is about a length of time in which the person can notice it. The difference between the two is in the fold of "[Signals well up from inside the body](survival-trust-signals-en.html#ldd-body)".
+Lack is easily mistaken for the gap between the predictions the brain makes moment by moment and what it receives. Lack belongs to a span of time long enough for the person to notice it. The difference between the two is explained in the fold-out section of "[Signals well up from inside the body](survival-trust-signals-en.html#ldd-body)".
 
 ## Applied to the five stages of creation
 
@@ -163,7 +163,7 @@ Lack is easily mistaken for the mismatch with the predictions that the brain mak
 
 <!--OPEN-->
 
-- [Kesson-Driven Thinking](../ks/) (in Japanese): a stance of thinking and mind that takes the feeling of lack, or a sense of something being off, as its driving source. There, this lack is called kesson.
+- [Kesson-Driven Thinking](../ks/?lang=en): a way of thinking, and a stance of mind, driven by such things as the feeling of lack or a sense of something being off. There, this lack is called kesson.
 - [What I Want to Call Love](ldd-love-en.html#ldd-conclusion): sees the driving source of a project in lack, as the gap between Love and oneself.
 
 ## How might it be received, depending on the stage of development?
@@ -190,7 +190,7 @@ Lack is easily mistaken for the mismatch with the predictions that the brain mak
 
 <!--OPEN-->
 
-This page was made by moving the chapter "When signals and thoughts part, one feels a lack" in Part 3 of the reader "[What I Want to Call Love-Driven Development β](love-driven-dev-en.html)" and a fold in Part 5, and putting them together again in the order of the parts of a concept page. All of the ways of putting kesson are lined up in "[Kesson-Driven Thinking](../ks/#ks-felt)" (in Japanese).
+This page was made by moving the chapter "When signals and thoughts part, one feels a lack" in Part 3 of the reader "[What I Want to Call Love-Driven Development β](love-driven-dev-en.html)" and a fold-out section in Part 5 of the Japanese edition, and putting them together again in the order of the parts of a concept page. All of the ways of putting kesson are lined up in "[Kesson-Driven Thinking](../ks/?lang=en#ks-felt-en)".
 
 ## Sources
 
