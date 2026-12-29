@@ -2523,6 +2523,15 @@
         "note": "「どう定義されてきたか」の章だけ"
       }
     ],
+    "susumekata-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "f57126ba0f8f4f1ed619fbdb14c34446b685a209",
+        "version": "f57126ba0",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "susumekata.html": [
       {
         "kind": "ai",

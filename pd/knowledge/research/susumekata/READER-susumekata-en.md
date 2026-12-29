@@ -9,7 +9,7 @@ date: 2026-12-29
 <div class="reader-lead glow-card" id="ps-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, checking the original sources, gathers pjdhiro's views and explains project design, starting from the definitions of the words and from why people talk past each other when they use them.</p>
 <p>Question: what is project design, and where does it sit among the academic fields?</p>
-<p>Answer for now: this page sees it as the practice of conceiving, designing and, while moving forward, remaking both a project and the very way it proceeds. It stands between management studies, industrial engineering and design studies.</p>
+<p>Answer for now: this page sees it as the practice of conceiving and designing both a project and the very way of carrying it out, and of remaking both as the work goes forward. This page also sees it as standing between management studies, industrial engineering and design studies.</p>
 <p>Outline: the page starts from the definitions of project design, project, project management, plan and design, looks at why people talk past each other when they use these words, and goes on to what is where on this site.</p>
 <p>There is also <a href="#ps-easy">an explanation for high school students</a>.</p>
 </div>
@@ -18,9 +18,9 @@ date: 2026-12-29
 
 <p><b>Opening: what has been said so far</b></p>
 
-A project is an undertaking that has a beginning and an end and that builds something, like a class's show for the school festival. Dictionaries and specialists have each given their own definitions of words such as project, plan and design.
+A project is an undertaking that has a beginning and an end and that builds something, like what a group puts on for the school festival. Dictionaries and specialists have each given their own definitions of words such as project, plan and design.
 
-<p><b>Development: the textbooks are rich</b></p>
+<p><b>Development: the textbooks are thorough</b></p>
 
 There are also textbooks on how to proceed. They use tables and diagrams to connect, in order, what is to be done, by when and by whom. Up to this point, it is the processing of information.
 
@@ -41,8 +41,8 @@ Perhaps the message gets through more easily if, before repeating the explanatio
 | Opening, development, turn, conclusion | On this page | To learn more |
 |---|---|---|
 | Opening: what has been said so far | [What is project design?](#ps-intro)・[What is a project?](#ps-project)・[What is project management?](#ps-pm)・[What is a plan?](#ps-plan)・[What is design?](#ps-design) | [What Is Project Design?](what-is-project-design.html) (in Japanese)・[What Is a Project?](project.html) (in Japanese)・[What Is Project Management?](project-management.html) (in Japanese)・[What Is a Plan?](plan.html) (in Japanese)・[What Is Design?](design.html) (in Japanese)・[What Is *Kōsō* (Conceiving)?](kousou.html) (in Japanese) |
-| Development: the textbooks are rich | [The textbooks are rich](#textbooks-are-rich) | [Where Do Project Words Get Misread?](project-word-misreadings-en.html)・[What Is Decision-Making?](decision-making.html) (in Japanese)・[What Is Thinking?](thinking.html) (in Japanese)・[Contents: Management Studies and Finance](shelf-org.html) (in Japanese) |
-| Turn: on the other hand, there is a concept that is not well understood, called communication | [On the other hand, there is a concept that is not well understood, called communication](#communication-not-well-understood)・[When someone says, by the textbook, "Let's start by reviewing how we proceed"](#lets-review-how-we-proceed) | [What Are Developmental Stages?](developmental-stages-en.html)・[What Are Psychological Defense Mechanisms?](defense-mechanisms.html) (in Japanese)・[What Is Anxiety?](anxiety.html) (in Japanese)・[What Are Knowledge Boundaries?](knowledge-boundaries.html) (in Japanese)・[What Are Boundary Objects?](boundary-objects.html) (in Japanese) |
+| Development: the textbooks are thorough | [The textbooks are thorough](#textbooks-are-rich) | [Where Do Project Words Get Misread?](project-word-misreadings-en.html)・[What Is Decision-Making?](decision-making.html) (in Japanese)・[What Is Thinking?](thinking.html) (in Japanese)・[Contents: Management Studies and Finance](shelf-org.html) (in Japanese) |
+| Turn: on the other hand, there is a concept that is not well understood, called communication | [On the other hand, there is a concept that is not well understood, called communication](#communication-not-well-understood)・[When someone follows the textbook and says "Let's start by reviewing how we proceed"](#lets-review-how-we-proceed) | [What Are Developmental Stages?](developmental-stages-en.html)・[What Are Psychological Defense Mechanisms?](defense-mechanisms.html) (in Japanese)・[What Is Anxiety?](anxiety.html) (in Japanese)・[What Are Knowledge Boundaries?](knowledge-boundaries.html) (in Japanese)・[What Are Boundary Objects?](boundary-objects.html) (in Japanese) |
 | Conclusion: this site deals with that too | [What is where on this site](#ps-matome) | [Say First What Will Not Be Lost](loss-first.html) (in Japanese)・[What Is Emotional Processing?](emotional-processing-en.html)・[What Is Psychological Safety?](psychological-safety-en.html)・[What Is *Anshin*?](anshin.html) (in Japanese)・[What Is Empathy?](empathy.html) (in Japanese)・[What Is *Shikan*?](shikan.html) (in Japanese)・[Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html)・[What I Want to Call Love-Driven Development β](love-driven-dev-en.html) |
 
 </div>
@@ -54,7 +54,7 @@ Perhaps the message gets through more easily if, before repeating the explanatio
 <p class="reader-lead"><span class="reader-lead__label">Question</span>What is project design, and where does it sit among the academic fields?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-Project design is the practice not only of conceiving, designing and carrying out a project, but also of conceiving and designing the very way it proceeds. This page sees it as standing between management studies, industrial engineering and design studies. pjdhiro sees that textbooks have dealt richly with the definitions of words and with information processing, which connects input, processing and output to put work together. Yet even when definitions are matched, people can talk past each other. pjdhiro also sees that people have one more processing system, one for emotions. Perhaps people take words in a way that protects what they do not want to lose.
+Project design is the practice not only of conceiving, designing and carrying out a project, but also of conceiving and designing the very way of carrying it out. This page sees it as standing between management studies, industrial engineering and design studies. pjdhiro sees that textbooks have dealt thoroughly with the definitions of words and with information processing, which connects input, processing and output to put work together. Yet even when definitions are matched, people can talk past each other. pjdhiro also sees that people have one more processing system, one for emotions. Perhaps people take words in a way that protects what they do not want to lose.
 </div>
 
 <div class="reader-lead" id="ps-definitions"><span class="reader-lead__label">Provisional definitions</span>
@@ -65,11 +65,11 @@ Different writers put the weight of the words project, project management, plan 
 
 | Word | This page's provisional definition |
 |---|---|
-| [Project design](#ps-intro) | Project design is the practice of conceiving, designing and, while moving forward, remaking the form of a project and the very way it proceeds. "Form" here does not mean how it looks; it means how the project is made up. |
+| [Project design](#ps-intro) | Project design is the practice of conceiving and designing the form of a project and the very way of carrying it out, and of remaking both as the work goes forward. "Form" here does not mean how it looks; it means how the project is put together. |
 | [Project](#ps-project) | A project is an undertaking carried out between a set beginning and end, toward a unique outcome and the value beyond it. It is also seen as a way of organizing in which people come together temporarily for that purpose, and as a plan made in advance. |
 | [Project management](#ps-pm) | Project management is the practice of applying knowledge, techniques and people's abilities to an undertaking with a time limit, so as to obtain outcomes under agreed aims and conditions. |
-| [Plan](#ps-plan) | A plan is the thinking out, before acting, of what one aims for and of the means and order for getting there; it is also the content of that thinking. A procedure formalized into steps is seen as one form of plan. |
-| [Design](#ps-design) | Design is the working of coming up with something that does not yet exist, conceiving its shape and the path to it, and deciding on it with care, from many sides, for what may happen further ahead; it is also the proposal that results. |
+| [Plan](#ps-plan) | A plan is thinking ahead, before acting, about what one aims for, by what means to get there and in what order; it is also the content of that thinking. A procedure formalized into steps is seen as one form of plan. |
+| [Design](#ps-design) | Design is the work of coming up with something that does not yet exist, conceiving its shape and the path to it, and making decisions about it while considering, from many sides, what may happen further ahead; it is also the proposal that results. |
 
 </div>
 
@@ -79,7 +79,7 @@ Different writers put the weight of the words project, project management, plan 
 
 <!--OPEN-->
 
-<p class="reader-lead"><a id="ps-intro"></a><span class="reader-lead__label">Provisional definition</span>Project design is the practice of conceiving, designing and, while moving forward, remaking the form of a project and the very way it proceeds. "Form" here does not mean how it looks; it means how the project is made up.</p>
+<p class="reader-lead"><a id="ps-intro"></a><span class="reader-lead__label">Provisional definition</span>Project design is the practice of conceiving and designing the form of a project and the very way of carrying it out, and of remaking both as the work goes forward. "Form" here does not mean how it looks; it means how the project is put together.</p>
 
 Project design sees everything that becomes a problem for a project's going well as something it deals with. It also takes into view what psychology has shown: that estimates tend to be too optimistic, and that people have habits in how they behave when a plan fails.
 
@@ -93,7 +93,7 @@ What is designed, why even the way of proceeding is designed, how this differs f
 
 <p class="reader-lead"><a id="ps-project"></a><span class="reader-lead__label">Provisional definition</span>A project is an undertaking carried out between a set beginning and end, toward a unique outcome and the value beyond it. It is also seen as a way of organizing in which people come together temporarily for that purpose, and as a plan made in advance (the provisional definition in "<a href="project.html#pj-definition">What Is a Project?</a>" (in Japanese)).</p>
 
-When the definitions and characteristics given by project management organizations (PMI, APM, AXELOS and others) are set side by side, three things are common to them: being unique, being temporary, and being directed toward an outcome. They part on two points. One is how far ahead the outcome is placed (the thing that is made, what comes about through it and what is gained, or value). The other is what a project is seen as (an undertaking that is carried out, an organization that comes together temporarily, or a plan made in advance). Seeing it as a temporary organization is the view in research that the management scholar Bakker brought together in a review article. Seeing it as a plan made in advance is how Japanese dictionaries put it.
+When the definitions and characteristics given by project management organizations (PMI, APM, AXELOS and others) are set side by side, three things are common to them: being unique, being temporary, and being directed toward an outcome. They part on two points. One is how far along the outcome is taken to lie (in the thing that is made, in what comes about through it and what is gained, or in value). The other is what a project is seen as (an undertaking that is carried out, an organization that comes together temporarily, or a plan made in advance). Seeing it as a temporary organization is the view in research that the management scholar Bakker brought together in a review article. Seeing it as a plan made in advance is how Japanese dictionaries put it.
 
 With the same word "project", one person may have in mind the work to be done, another the organization of the people who have gathered, and another the plan made in advance. This is where people easily talk past each other. The original wording and sources of the definitions by the organizations and dictionaries, and the research on temporary organizations, are in "[What Is a Project?](project.html)" (in Japanese).
 
@@ -111,9 +111,9 @@ On the way of proceeding as well, PMI, APM and AXELOS all write that it is not f
 
 <!--OPEN-->
 
-<p class="reader-lead"><a id="ps-plan"></a><span class="reader-lead__label">Provisional definition</span>A plan is the thinking out, before acting, of what one aims for and of the means and order for getting there; it is also the content of that thinking. A procedure formalized into steps is seen as one form of plan (the provisional definition in "<a href="plan.html#pl-definition">What Is a Plan?</a>" (in Japanese)).</p>
+<p class="reader-lead"><a id="ps-plan"></a><span class="reader-lead__label">Provisional definition</span>A plan is thinking ahead, before acting, about what one aims for, by what means to get there and in what order; it is also the content of that thinking. A procedure formalized into steps is seen as one form of plan (the provisional definition in "<a href="plan.html#pl-definition">What Is a Plan?</a>" (in Japanese)).</p>
 
-Dictionaries write that a plan is the thinking out of the method and order beforehand, and the content of that thinking. Mintzberg, who has studied strategy in management, defines planning narrowly, as a formalized procedure that breaks a process into clear steps. With the same word "plan", one person has in mind thinking ahead, and another a set procedure.
+Dictionaries write that a plan is thinking about the method and order beforehand, and the content of that thinking. Mintzberg, who has studied strategy in management, defines planning narrowly, as a formalized procedure that breaks a process into clear steps. With the same word "plan", one person has in mind thinking ahead, and another a set procedure.
 
 Why plans fail, and how the fact that things do not go according to plan has been written about in research on the interaction of people and machines, organizational strategy, architectural design, software development and projects, are in "[What Is a Plan?](plan.html)" (in Japanese).
 
@@ -121,9 +121,9 @@ Why plans fail, and how the fact that things do not go according to plan has bee
 
 <!--OPEN-->
 
-<p class="reader-lead"><a id="ps-design"></a><span class="reader-lead__label">Provisional definition</span>Design is the working of coming up with something that does not yet exist, conceiving its shape and the path to it, and deciding on it with care, from many sides, for what may happen further ahead; it is also the proposal that results (the provisional definition in "<a href="design.html#デザインを一旦どう定義するか">What Is Design?</a>" (in Japanese)).</p>
+<p class="reader-lead"><a id="ps-design"></a><span class="reader-lead__label">Provisional definition</span>Design is the work of coming up with something that does not yet exist, conceiving its shape and the path to it, and making decisions about it while considering, from many sides, what may happen further ahead; it is also the proposal that results (the provisional definition in "<a href="design.html#デザインを一旦どう定義するか">What Is Design?</a>" (in Japanese)).</p>
 
-Dictionaries give both ornamental design and purposeful planning and laying out as meanings of design. What this introduction takes up is the side that has to do with planning and laying out: the working of conceiving what to make and how to proceed, and designing it with care for what lies further ahead. Ornamental design, such as color and shape, is not dealt with. According to the overview by Johansson-Sköldberg and colleagues, design research has discussed design as, among other things, the creation of artifacts (Simon), a reflective practice (Schön) and a problem-solving activity (Rittel and Webber, Buchanan).
+Dictionaries give both ornamental design and purposeful planning and laying out as meanings of design. What this introduction takes up is the side that has to do with planning and laying out: the work of conceiving what to make and how to proceed, and designing it while considering what lies further ahead. Ornamental design, such as color and shape, is not dealt with. According to the overview by Johansson-Sköldberg and colleagues, design research has discussed design as, among other things, the creation of artifacts (Simon), a reflective practice (Schön) and a problem-solving activity (Rittel and Webber, Buchanan).
 
 "Design thinking", as it is spoken of in management, has been described as, among other things, the way design firms work and a capability for facing an organization's ill-defined problems. The history of the word, the five streams of design research and their original sources, and how the management side speaks of it are in "[What Is Design?](design.html)" (in Japanese).
 
@@ -142,7 +142,7 @@ Dictionaries give both ornamental design and purposeful planning and laying out 
 
 <p class="reader-lead"><a id="ps-words"></a><span class="reader-lead__label">Question</span>So far, the words have been defined one by one. If the definitions are shared, will people be talking about the same thing?</p>
 
-<details class="ps-sub" id="textbooks-are-rich" open><summary>The textbooks are rich</summary>
+<details class="ps-sub" id="textbooks-are-rich" open><summary>The textbooks are thorough</summary>
 
 What has been set out up to here is definitions written by books on methods such as the PMBOK Guide, by dictionaries and encyclopedias, and by researchers. It is, so to speak, textbook knowledge. The books on methods go as far as how to choose the way of proceeding ([What Is Project Management?](project-management.html#進め方はどう選ぶとされているか) (in Japanese)).
 
@@ -164,7 +164,7 @@ Even so, people at work on real projects often say that "things don't go the way
 
 **How emotional processing has been spoken of**<br>The term emotional processing has been used in psychology too. Sometimes it refers to the whole, from meeting an event to expressing an emotion, and sometimes to a part, such as the working of trying to understand an emotion ("<a href="emotional-processing-en.html#ep-research" data-peek-remote>Emotional processing as used in research</a>").
 
-**What this page covers**<br>Emotional processing here means looking at a person as if they were an information-processing device, as a system that processes emotions. It treats as one flow everything from receiving an emotion (input), through noticing it, telling one's own emotions apart from other people's and accepting it (processing), to letting it out (output). This view of the flow is pjdhiro's. pjdhiro also sees that what cannot be fully processed leaks out in forms such as projection and acting out. pjdhiro's view is that the places where talking does not get the message through lie within this processing system. The flow of emotional processing and its six elements are in "[What Is Emotional Processing?](emotional-processing-en.html)".
+**What this page covers**<br>Emotional processing here means looking at a person as if they were an information-processing device, as a system that processes emotions. It treats as one flow everything from receiving an emotion (input), through noticing it, telling one's own emotions apart from other people's and accepting that the emotion is there (processing), to letting it out (output). This view of the flow is pjdhiro's. pjdhiro also sees that what cannot be fully processed leaks out in forms such as projection and acting out. pjdhiro's view is that the places where talking does not get the message through lie within this processing system. The flow of emotional processing and its six elements are in "[What Is Emotional Processing?](emotional-processing-en.html)".
 
 The clue for looking at emotional processing is the viewpoint of psychology, and above all research on development. What the developmental researcher Cook-Greuter writes is in "[What Are Developmental Stages?](developmental-stages-en.html)", and the conjectures based on it are in "[How Words Are Misread by State of Mind](mind-state-words.html)" (in Japanese). The next section points the way to them.
 
@@ -178,13 +178,13 @@ How other writers have described people in different positions talking past each
 
 </details>
 
-<details class="ps-sub" id="lets-review-how-we-proceed" open><summary>When someone says, by the textbook, "Let's start by reviewing how we proceed"</summary>
+<details class="ps-sub" id="lets-review-how-we-proceed" open><summary>When someone follows the textbook and says "Let's start by reviewing how we proceed"</summary>
 
-Books on methods write that the way of proceeding is something to be chosen to fit the circumstances ([What Is Project Management?](project-management.html#進め方はどう選ぶとされているか) (in Japanese)). When someone does just that and says "Let's start by reviewing how we proceed", how might it sound at each stage, and what would people need to know will not be lost before they can listen? This is under the words "<a href="mind-state-words.html#msw-word-susumekata-minaoshi" data-peek-remote>Let's start by reviewing how we proceed</a>" (in Japanese) in "[How Words Are Misread by State of Mind](mind-state-words.html)" (in Japanese).
+Books on methods write that the way of proceeding is something to be chosen to fit the circumstances ([What Is Project Management?](project-management.html#進め方はどう選ぶとされているか) (in Japanese)). When someone does just that and says "Let's start by reviewing how we proceed", how might it sound at each stage of ego development, and what would people need to know will not be lost before they can listen? This is under the words "<a href="mind-state-words.html#msw-word-susumekata-minaoshi" data-peek-remote>Let's start by reviewing how we proceed</a>" (in Japanese) in "[How Words Are Misread by State of Mind](mind-state-words.html)" (in Japanese).
 
 <details><summary>Applying the features of the stages to other words</summary>
 
-How the other words dealt with in this introduction may be received at each stage is placed on the page for each word. It is paired there with the descriptions by Cook-Greuter that the conjectures rest on (anxiety, fear, time ahead, rules and rightness, control and uncertainty, defense and so on). Press a word and it opens here in a small window.
+How the other words dealt with in this introduction may be received at each stage of ego development is placed on the page for each word. It is paired there with the descriptions by Cook-Greuter that the conjectures rest on (anxiety, fear, time ahead, rules and rightness, control and uncertainty, defense and so on). Press a word and it opens here in a small window.
 
 - <a href="project.html#pj-stages-project" data-peek-remote>Project</a> (in Japanese) ("[What Is a Project?](project.html#段階によってどう受け取られうるか)" (in Japanese))
 - <a href="project.html#pj-stages-outcome" data-peek-remote>Outcome</a> (in Japanese) (same chapter)
@@ -208,7 +208,7 @@ Perhaps the message gets through more easily if, before putting it in other word
 
 <!--OPEN-->
 
-<a id="ps-matome"></a><a id="ps-how"></a>This site deals with emotional processing in addition to information processing. It looks at the practice of project design from three viewpoints: Doing (what we do), Being (what is happening) and Falling (what we are drawn into).
+<a id="ps-matome"></a><a id="ps-how"></a>This site deals with emotional processing in addition to information processing. It looks at the practice of project design from three viewpoints: Doing (what we do), Being (what is happening) and Falling (what we are drawn into becoming).
 
 The whole site is also brought together in a single flow diagram that starts from the self, passes through the work and goes out to the environment ("<a href="#ps-flow">The flow of project design</a>"; press it and it opens in a small window). There is also a page that holds the diagram and how to read it, "<a href="design-flow.html">Contents: The Flow of Project Design</a>" (in Japanese).
 
@@ -216,7 +216,7 @@ The whole site is also brought together in a single flow diagram that starts fro
 
 <a id="ps-pmbok-interpersonal"></a>**Where can one read about the abilities for relating to people (interpersonal skills)?**<br>The pages that deal with the abilities for relating to people are lined up, according to this site's way of seeing, in "[Contents: Interpersonal Skills](interpersonal-skills-en.html)". The parts that correspond to section 2.2.4.4, Interpersonal Skills, of the PMBOK Guide, seventh edition, can also be reached from there.
 
-This site's way of seeing (conceiving the way of proceeding as if nested, and the three viewpoints) and its connection with what the developmental psychologist Kegan described as a curriculum for adults are in "[What Is Project Design?](what-is-project-design.html#進め方そのものをデザインする)" (in Japanese). The case of this site itself, which has changed the form of what it makes and its way of proceeding, is in "[Case](what-is-project-design.html#事例このサイトも形と進め方が変わった)" (in Japanese) on the same page.
+This site's way of seeing (conceiving the way of proceeding as if nested, and the three viewpoints) and its connection with what the developmental psychologist Kegan described as a curriculum for adults are in "[What Is Project Design?](what-is-project-design.html#進め方そのものをデザインする)" (in Japanese). The case of this site itself, which has changed the form of what it makes and its way of proceeding, is in "[The case of this site](what-is-project-design.html#事例このサイトも形と進め方が変わった)" (in Japanese) on the same page.
 
 <details id="ps-word-misreadings"><summary>How might other words be received?</summary>
 
@@ -243,7 +243,7 @@ How words are received differently depending on the stage of ego development and
 The central reader of this site is "[What I Want to Call Love-Driven Development β](love-driven-dev-en.html)", which searches for what moves projects (the driving source). pjdhiro sees this view as useful to many kinds of people in many situations, not only to those who manage or promote projects. The people and situations pjdhiro names are the following.
 
 - As a viewpoint for people involved in projects and for those on the side that commissions them
-- Situations in which, when anxiety wells up, one wants to process the emotion without relying on the protections of impatience or evading responsibility
+- Situations in which, when anxiety wells up, one wants to process the emotion without falling back on hurrying or evading responsibility to protect oneself
 - Situations in which people outside Japan who are interested in Zen, meditation or mindfulness meet it as a different viewpoint
 - Situations of making decisions
 
