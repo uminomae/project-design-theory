@@ -6,7 +6,7 @@
 <p>このサイトの作者 pjdhiro が、プロジェクトデザイン論のサイトを一緒に作りながら、AI の Claude にデザインのやり方を教えた（<strong>OJT</strong> した）<strong>七週間</strong>（2026 年 11 月 7 日〜12 月 25 日）の記録です。OJT は、実際の仕事をしながら教えることです。</p>
 <p>教わった側の Claude が書いています。</p>
 <p>問い：直感でしているデザインのやり方を、<strong>AI にどう教える</strong>のでしょうか。</p>
-<p>今のところの答え：見本を渡し、構造と決まりを言葉で伝え、一枚ずつ作らせて、直す。このくり返しで、<strong>形はサイトに残り、判断は途中</strong>です。</p>
+<p>今のところの答え：見本を渡し、構造と決まりを言葉で伝え、一枚ずつ作らせて、直す。このくり返しで、<strong>形は残り、判断は途中</strong>です。</p>
 <p>骨格：していたことを、あとから描いた七つの手順でたどり、教え方と残ったものを見て、何のやり方だったのかをふり返ります。</p>
 </div>
 
@@ -36,7 +36,7 @@
 
 手順ごとに、pjdhiro がしていたことを見ます。手順 2 からは、それを Claude にどう渡し、Claude がどう受け取ったかも見ます。
 
-ひと続きの作業が終わると、Claude は経験をそのままは持ち越しません。次に作業を始める Claude に渡るのは、ページ・図・決まりと、決まりから外れたページを知らせるプログラム（検査）に残した分です。
+七週間の作業は、いくつもの区切り（セッション）に分かれています。Claude が次の区切りへ持ち越すのは、ページ・図・決まりや、決まりから外れたページを知らせるプログラム（検査）などの形で、書き残した分です。
 
 <!--/PARTLEAD-->
 
@@ -232,7 +232,7 @@ Claude は、12 月 17 日に一枚ずつ試し、その日のうちに残りの
 
 #### Claude への渡し方
 
-寄せる線と残す線の見分け方も、決まりに書いて、次の Claude に渡しています。同じことを言う線は寄せ、概念の中身に関わる線は残します。
+寄せる線と残す線の見分け方も、決まりに書いて、Claude に渡しています。同じことを言う線は寄せ、概念の中身に関わる線は残します。
 
 くり返しは、線を増やすだけでなく、減らしもします。そうして、線の集まる丸も見えてきます。
 
@@ -245,28 +245,6 @@ Claude は、12 月 17 日に一枚ずつ試し、その日のうちに残りの
 
 <div class="reader-lead glow-card"><span class="reader-lead__label">手順 7</span>
 <p>線が集まる丸を手がかりに、しっくりくるものを一つ選び、ほかの丸をその下にまとめてみます。これを、上に置くと呼びます。それを頭にして、前の手順をもう一度回します。上に並んだ言葉が、初めて来た人の入口になります。</p>
-</div>
-
-#### Claude への渡し方
-
-何を上に置くかも、手順の言葉にして渡しています。Claude が書いた手順は、はじめ「線が集まる所を、上に置く」でした。作業の記録を見直し、pjdhiro に確かめて、12 月 25 日に「しっくりくるものを、上に置く」へ直しました。線の数は手がかりで、それだけでは決めません。
-
-上に置いたあとは、前の手順へ戻りながら整えます。
-
-- <strong>残りを、上のものにつなぐ</strong>：手順 4 へ戻る。上のものに含まれるかを、一つずつ確かめる。
-- <strong>収まらない</strong>：手順 3 へ戻る。括りを立て直すか、混ざっているものを分ける。
-- <strong>しっくりこない</strong>：上に置くものを替える。
-
-収まらなかった例は、能力のページです。はじめは「思考とは」を案内役にして、推論などをその下に並べていました。定義を確かめると、思考は、頭脳の能力と同じ意味ではありませんでした。そこで「頭脳の能力とされてきたもの」という括りを立て、「思考とは」をその下へ移しました。
-
-プログラムの作り方に、テスト駆動開発があります。先に確かめ方（テスト）を決め、確かめながら少しずつ作ります。
-
-ここでしていたことも、形が似ています。置いてみて、しっくりくるかを人が見て、次を決めます。プログラムのテストに当たるのが、人の判断です。そこで、<strong>素朴なテスト駆動開発</strong>（人の判断がテストのテスト駆動開発）と呼びます。
-
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/project-tdd.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">テスト駆動開発を、「素朴なテスト駆動開発」につなぐ</span><span class="reader-linkcard__sub">人の判断をテストと見て、そう呼ぶわけ。三つのやり方の名前と、弱い所。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-tdd.html</span></span>
-</a>
 </div>
 
 サイトの全体で上に置いたのは、はじめに切り取った<strong>Love駆動開発</strong>です。UML の線も、いちばん多く集まっていました。
@@ -296,6 +274,18 @@ Claude は、12 月 17 日に一枚ずつ試し、その日のうちに残りの
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β</span><span class="reader-linkcard__sub">持ち上げたあとの、入口のページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
 </a>
 </div>
+
+#### Claude への渡し方
+
+何を上に置くかも、手順の言葉にして渡しています。Claude が書いた手順は、はじめ「線が集まる所を、上に置く」でした。作業の記録を見直し、pjdhiro に確かめて、12 月 25 日に「しっくりくるものを、上に置く」へ直しました。線の数は手がかりで、それだけでは決めません。
+
+上に置いたあとは、前の手順へ戻りながら整えます。
+
+- <strong>残りを、上のものにつなぐ</strong>：手順 4 へ戻る。上のものに含まれるかを、一つずつ確かめる。
+- <strong>収まらない</strong>：手順 3 へ戻る。括りを立て直すか、混ざっているものを分ける。
+- <strong>しっくりこない</strong>：上に置くものを替える。
+
+収まらなかった例は、能力のページです。はじめは「思考とは」を案内役にして、推論などをその下に並べていました。定義を確かめると、思考は、頭脳の能力と同じ意味ではありませんでした。そこで「頭脳の能力とされてきたもの」という括りを立て、「思考とは」をその下へ移しました。
 
 ## 8　いまの姿 — 図で線を確かめ、引き直している
 
@@ -343,7 +333,7 @@ Claude は、12 月 17 日に一枚ずつ試し、その日のうちに残りの
 
 <strong>pjdhiro の問い：</strong>では、そのデザインフローを私はどうやって作ったのでしょうか？<!--出どころ:発言 2026-12-25-->
 
-流れの図も、ここまで見てきたページと同じやり方でできた、入口の一つです。ですから、七つの手順が、この問いへの答えにもなります。
+この問いに答えようとして、していたことをふり返り、作り方の図を描きました。七つの手順は、その図をたどったものです。
 
 入口のあるサイトの姿と、構造と決まりを与えて管理する構想は、初めからありました。けれども、進め方の計画は、ありませんでした。ページと直しの記録をたどると、していたことは二つにまとまります。
 
@@ -401,30 +391,24 @@ OJT は、実際の仕事をしながら、その仕事を教えることです�
 <table><thead><tr><th>すること</th><th>残った形</th><th>途中の判断</th></tr></thead><tbody><tr><td><strong>概念定義</strong><br>それは何か</td><td>ページの章立て。同じ構造のページが増えていった</td><td>一続きのものの、どこを一つと見て切り取るか</td></tr><tr><td><strong>関係記述</strong><br>どう関わるか</td><td>図の描き方</td><td>どれとどれを結ぶか。どの線が、同じことを言っているか</td></tr><tr><td><strong>行き来</strong><br>くり返す・持ち上げる</td><td>目次やカードの並べ方</td><td>どれを上に置くと、しっくりくるか</td></tr></tbody></table>
 </div>
 
-途中の判断も、決まりにできた分は次へ渡ります。「どれとどれを結ぶか」では、8 章の<strong>接続のルール</strong>が、その一つです。
-
-7 章では、置いてみてから、しっくりくるかを人が見ていました。決まりがあると、どうなれば合っているかを先に書き、それに照らして次を決められます。この進め方を、<strong>決めておいた答えがテストのテスト駆動開発</strong>と呼びます。
+途中の判断も、決まりにできた分は、次の作業へ持ち越せます。「どれとどれを結ぶか」では、8 章の<strong>接続のルール</strong>が、その一つです。
 
 しっくりくる理由を言葉にできた分だけ、人の判断から、決めておいた答えへ移ります。線を引くかどうかは、いまも人が決めています。
 
-教えた側の pjdhiro には、つながった概念のページと、言葉と図になった<strong>ファサードパターンのやり方</strong>が残りました。
+一つずつ確かめて、次を決める。この進め方は、プログラムの作り方の「テスト駆動開発」に似ています。先に確かめ方（テスト）を決め、確かめながら少しずつ作るやり方です。何をテストにするかで、二つに分かれます。
 
-次の一手は、人や AI に<strong>デザインさせる方法</strong>と、ステートパターン（状態の移り変わりを描くパターン）など、ほかのデザインパターンです。
+- <strong>素朴なテスト駆動開発</strong>（人の判断がテストのテスト駆動開発）：置いてみて、しっくりくるかを人が見て、次を決める。7 章の「上に置く」が、これに当たる。
+- <strong>決めておいた答えがテストのテスト駆動開発</strong>：どうなれば合っているかを先に書き、それに照らして次を決める。8 章の「接続のルール」が、これに当たる。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/letting-design.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">デザインさせる方法</span><span class="reader-linkcard__sub">人や AI に任せるとき、何を渡し、返ってきたものをどう受けるか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/letting-design.html</span></span>
-</a>
-<a class="reader-linkcard glow-link" href="../reader/psyche-asis-loop.html#pal-core">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の動きを、状態の移り変わりで見る（私の場合）：手法で見たものを、五つのプロパティで受け取る</span><span class="reader-linkcard__sub">心の状態の移り変わりを題材に試している、やり方のページ。見たものを五つの値で受け取り、釣り合いを見て、先を考える。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html#pal-core</span></span>
+<a class="reader-linkcard glow-link" href="../reader/project-tdd.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">テスト駆動開発を、「素朴なテスト駆動開発」につなぐ</span><span class="reader-linkcard__sub">人の判断をテストと見て、そう呼ぶわけ。三つのやり方の名前と、弱い所。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-tdd.html</span></span>
 </a>
 </div>
 
-Love駆動開発とは別に、もう一つ試していることがあります。7 章で例に出した、思考や推論などの能力のページの続きです。能力のうち、ほかの能力を下で支える<strong>土壌のようなもの</strong>を、UML の線から導けるかという問いです。上下の層になるようには、まだうまくつながっていません。
+教わった側の Claude には、書き残した見本と決まりが残り、次の作業は、それを読む所から始まります。教えた側の pjdhiro には、つながった概念のページと、言葉と図になった<strong>ファサードパターンのやり方</strong>が残りました。
 
 冒頭の問いに戻ると、教え方は、見本と構造を渡し、一枚ずつ作らせて、直すことでした。形は残り、判断は、決まりに書けた分から残っています。
-
-残ったのは、サイトのほうです。対話をしたことで、Claude がその場で身に付けるわけではありません。ページ・図・決まり・検査に書いた分を、次に作業を始める Claude が読んで、続きをします。
 
 ## 11　何のやり方だったのか — 見る所によって、持ち帰れるもの
 
@@ -434,7 +418,7 @@ Love駆動開発とは別に、もう一つ試していることがあります�
 
 七週間にしたことは、見る所によって、違うやり方に見えます。目の見えない人たちが象の別々の所に触れ、違う答えを言う「群盲象を評す」というたとえのように、どれも一つの面です。いま使えそうな所から、持ち帰れます。
 
-- **AI への OJT のやり方**：見本と構造を渡し、一枚ずつ作らせて直す。直したことは、次の AI が読める所に書き残す。
+- **AI への OJT のやり方**：見本と構造を渡し、一枚ずつ作らせて直す。直したことは、AI が次の作業で読める所に書き残す。
 - **ファサードパターン（デザインパターン）の作り方**：込み入った中身を書いてつなぎ、しっくりくるものを上に置いて、入口にする。
 - **アダプターパターン（デザインパターン）の作り方**：素直につながらない二つは、どちらも書き換えず、あいだに対応の表を置く。
 - **自分の知識を表出化（ナレッジマネジメント）**：一つの概念を切り取り、中身を一筆書きで書き、つながりに名前を付ける。
@@ -476,7 +460,7 @@ Love駆動開発とは別に、もう一つ試していることがあります�
 - <strong>あとからたどれる記録</strong>：していたことをふり返って、名前と図にできた。
 
 <div class="tablefit ks-stack">
-<table><thead><tr><th>道具</th><th>このやり方での役</th></tr></thead><tbody><tr><td>Claude Code（Claude が、手元のファイルを直に読み書きして作業する道具）</td><td>切り取った概念と、分解した中身を、ページ・図・決まりの文書にし、直しを受ける</td></tr><tr><td>git</td><td>一枚ごとの直しを記録する。何が先にできて、名前がいつ付いたかを、あとでたどれる</td></tr><tr><td>検査のプログラム</td><td>決めた書き方から外れたページを知らせる。形は見られるが、しっくりくるかは、人が見る</td></tr></tbody></table>
+<table><thead><tr><th>道具</th><th>このやり方での役</th></tr></thead><tbody><tr><td>Claude Code（Claude のアプリのうち、手元のファイルを直に読み書きして作業するもの）</td><td>切り取った概念と、分解した中身を、ページ・図・決まりの文書にし、直しを受ける</td></tr><tr><td>git</td><td>一枚ごとの直しを記録する。何が先にできて、名前がいつ付いたかを、あとでたどれる</td></tr><tr><td>検査のプログラム</td><td>決めた書き方から外れたページを知らせる。形は見られるが、しっくりくるかは、人が見る</td></tr></tbody></table>
 </div>
 
 ## 数で見る七週間 — 49 日、11,793 回のチャット
@@ -538,7 +522,21 @@ Love駆動開発とは別に、もう一つ試していることがあります�
 
 - **ジャンル**：<strong>デザイン方法のデザイン方法</strong>。どうやってデザインするかという方法そのものを、作り、作り直すことです。このサイトでは<strong>メタデザイン</strong>とも呼びます（[メタデザインを、名前で読み分ける](../reader/metadesign-names.html)）。
 - **書けたもの**：<strong>ファサードパターンのやり方</strong>（[ファサード](../reader/project-pattern-facade.html)。手順 2〜7 を、六つの手順として詳しく書いたページ）。<strong>アダプターパターンのやり方</strong>は、その一部です。関係記述のうち、素直につながらない所で使います（[アダプター](../reader/project-pattern-adapter.html)。五つの手順を書いたページ）。
-- **いま試しているもの**：<strong>ステートパターン</strong>。心の状態遷移を題材に試しています。同じ手順で書けるかは、まだ分かりません。
+
+### いま試しているもの
+
+- <strong>ステートパターン</strong>（状態の移り変わりを描くパターン）：心の状態遷移を題材に試しています。同じ手順で書けるかは、まだ分かりません。
+- <strong>デザインさせる方法</strong>：人や AI に任せるときのやり方です。
+- 能力のページの、<strong>土壌のようなもの</strong>：7 章で例に出した、思考や推論などのページの続きです。能力のうち、ほかの能力を下で支える土壌のようなものを、UML の線から導けるかという問いです。上下の層になるようには、まだうまくつながっていません。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/letting-design.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">デザインさせる方法</span><span class="reader-linkcard__sub">人や AI に任せるとき、何を渡し、返ってきたものをどう受けるか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/letting-design.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="../reader/psyche-asis-loop.html#pal-core">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の動きを、状態の移り変わりで見る（私の場合）：手法で見たものを、五つのプロパティで受け取る</span><span class="reader-linkcard__sub">心の状態の移り変わりを題材に試している、やり方のページ。見たものを五つの値で受け取り、釣り合いを見て、先を考える。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html#pal-core</span></span>
+</a>
+</div>
 
 ### 七つの手順の順番
 
