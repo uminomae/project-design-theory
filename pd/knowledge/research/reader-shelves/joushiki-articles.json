@@ -7,13 +7,8 @@
   ],
   "articles": [
     {"ja": "think-and-decide.html"},
-    {"ja": "good-intentions.html"}
+    {"ja": "good-intentions.html"},
+    {"ja": "who-moves-first.html"}
   ],
-  "coming": [
-    {
-      "title": "私が動くから、周りは動くのか",
-      "desc": "先に動いて見せれば、周りもついてくる。その見え方の隣に、別の動き方を探します。",
-      "categories": ["others", "work"]
-    }
-  ]
+  "coming": []
 }

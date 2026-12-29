@@ -2358,6 +2358,12 @@ PAGES = [
         "flow",
     ),
     (
+        ROOT / "knowledge/research/joushiki/READER-who-moves-first.md",
+        ROOT / "scripts/reader-who-moves-first-template.html",
+        ROOT / "joushiki/who-moves-first.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/reader-shelves/READER-shelf-joushiki.md",
         ROOT / "scripts/reader-shelf-joushiki-template.html",
         ROOT / "joushiki/shelf-joushiki.html",

@@ -104,7 +104,7 @@ def branch(m: "re.Match") -> str:
 def dots(m: "re.Match") -> str:
     pair = m.group(1).count("|") == 5
     total, *sets, cap = parts(m.group(1), 6 if pair else 4, "JO-DOTS")
-    total, cols, step = int(total), 25 if pair else 26, 10
+    total, cols, step = int(total), 25 if int(total) % 25 == 0 else 26, 10
     rows = -(-total // cols)
 
     def path(a: int, b: int) -> str:

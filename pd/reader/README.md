@@ -6,7 +6,7 @@
 
 AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-history`・`site-history-2`・`ai-42days-1`〜`3` とノート集 `shelf-ai-collab`）は、2026-12-18 に `pd/ai-collab/`（URL は `/ai-collab/`）へ移した。表の行は生成の元をまとめるために残す。古い URL は同じく `pd/redirects/reader/` の転送のページが送る。
 
-シリーズ「私の常識を疑ってみる」（`think-and-decide`・`good-intentions` と目次 `shelf-joushiki`）は、`pd/joushiki/` に作る（2026-12-29・`docs/rules/joushiki.md`）。
+シリーズ「私の常識を疑ってみる」（`think-and-decide`・`good-intentions`・`who-moves-first` と目次 `shelf-joushiki`）は、`pd/joushiki/` に作る（2026-12-29・`docs/rules/joushiki.md`）。
 
 | ページ | 正本（編集はこちら） | style |
 |---|---|---|
@@ -242,6 +242,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `debt-shapes.html` | `knowledge/research/debt-shapes/READER-debt-shapes.md`（技術・経営・心・理解の負債を、負債の形につなぐ・アダプタ・2026-12-20・工事中・noindex。技術的負債・マネジメントと組織の負債・自我の発達・理解負債・イノベーションのジレンマを同じ七つの欄で並べる。清算のページの比べる表を移した） |
 | `../joushiki/think-and-decide.html` | `knowledge/research/joushiki/READER-think-and-decide.md` | flow |
 | `../joushiki/good-intentions.html` | `knowledge/research/joushiki/READER-good-intentions.md` | flow |
+| `../joushiki/who-moves-first.html` | `knowledge/research/joushiki/READER-who-moves-first.md` | flow |
 | `../joushiki/shelf-joushiki.html` | `knowledge/research/reader-shelves/READER-shelf-joushiki.md`（カードは `joushiki-articles.json` と記事の HTML から `scripts/article_cards_markup.py` が組む） | flow |
 
 `archive/` には、入口と機械向けの案内から外した古い版をしまってある（`archive/README.md`。2026-11-10・Issue #111 で `energy-flow.html`＝「エネルギーの流れ」と、その比較用の実験版 `energy-flow-rhythm.html` を移した。`energy-flow.html` は生成の対象から外してある）。

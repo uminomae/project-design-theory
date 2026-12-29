@@ -238,7 +238,7 @@ def draw_joushiki(page: str, title: str, total: int, *ons: int) -> str:
     y = 234
     out += [f'<text x="76" y="{y + i * size * 1.25:.0f}" font-size="{size}" fill="{NAVY}">{esc(s)}</text>' for i, s in enumerate(lines)]
     top = y + (len(lines) - 1) * size * 1.25 + 66
-    cols = 26 if len(ons) == 1 else 20
+    cols = 20 if len(ons) > 1 else 25 if total % 25 == 0 else 26
     rows = -(-total // cols)
     step = min(1040 / (cols * len(ons) + 2 * (len(ons) - 1)), (590 - top) / rows)
     out += [f'<circle cx="{80 + step * (g * (cols + 2) + i % cols + .5):.1f}" cy="{top + step * (i // cols + .5):.1f}" r="{step * .3:.1f}" '

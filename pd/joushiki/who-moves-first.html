@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 joushiki/who-moves-first.html を直接編集しないでください。
+  正本:   knowledge/research/joushiki/READER-who-moves-first.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（Menu）＋ §16a（joushiki）。文の決まりは docs/rules/joushiki.md
+  - 工事中のあいだは noindex。HOME・sitemap.xml・llms.txt・サイト内検索にも入れない
+  - シリーズ「私の常識を疑ってみる」の三本め（2026-12-29）。日本語だけ
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「私が動くから、周りは動くのか」のページです（工事中）。シリーズ「私の常識を疑ってみる」の三本めで、pjdhiro の問いに Claude が答えます。今の答えは、周りは周りの側の理由で動いているようで、自分の動きはその理由に触れたときに届くのかもしれない、です。みなの中にもう同じものがあり、だれも始めていないときは、最初の一人の動きがよく届きそうだ、という場面も残します。答えの出所は、ページの途中の枝（jo-branch）が指すこのサイトのページにあります。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-question">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="other">
+    <meta name="pd-joushiki-categories" content="others work">
+    <meta name="pd-dita-type" content="pdInquiry">
+    <meta name="pd-dita-note" content="読む：自分が動くから周りは動くのか、という一つの問いを立て、場面・研究・見方・合う場面をたどって今の答えを置く">
+    <title>私が動くから、周りは動くのか — 自分が動けば周りも動く、と思えるとき | プロジェクトデザイン</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/joushiki/who-moves-first.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="自分が先に動けば、周りもついてくるのでしょうか。自分が動けば周りも動く、と思えるときに何が起きているのかを、夕日に命じた王様の話と、道で見上げる人の研究からたどります。">
+    <meta property="og:title" content="私が動くから、周りは動くのか — 自分が動けば周りも動く、と思えるとき">
+    <meta property="og:description" content="自分が先に動けば、周りもついてくるのでしょうか。自分が動けば周りも動く、と思えるときに何が起きているのかを、夕日に命じた王様の話と、道で見上げる人の研究からたどります。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/joushiki/who-moves-first.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/who-moves-first.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="題「私が動くから、周りは動くのか」と、100 の点のうち 27 が濃い図">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/who-moves-first.png">
+    <meta name="twitter:title" content="私が動くから、周りは動くのか — 自分が動けば周りも動く、と思えるとき">
+    <meta name="twitter:description" content="自分が先に動けば、周りもついてくるのでしょうか。自分が動けば周りも動く、と思えるときに何が起きているのかを、夕日に命じた王様の話と、道で見上げる人の研究からたどります。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2026-12-29">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <link rel="stylesheet" href="../src/styles/joushiki.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "プロジェクトデザイン", "item": "https://uminomae.github.io/project-design-theory/"},
+            {"@type": "ListItem", "position": 2, "name": "私の常識を疑ってみる", "item": "https://uminomae.github.io/project-design-theory/joushiki/shelf-joushiki.html"},
+            {"@type": "ListItem", "position": 3, "name": "私が動くから、周りは動くのか", "item": "https://uminomae.github.io/project-design-theory/joushiki/who-moves-first.html"}
+          ]
+        },
+        {
+          "@type": "Article",
+          "headline": "私が動くから、周りは動くのか — 自分が動けば周りも動く、と思えるとき",
+          "description": "自分が先に動けば、周りもついてくるのでしょうか。自分が動けば周りも動く、と思えるときに何が起きているのかを、夕日に命じた王様の話と、道で見上げる人の研究からたどります。",
+          "keywords": "自分が動けば周りも動く, 率先垂範, 周囲の力, リーダーシップ",
+          "url": "https://uminomae.github.io/project-design-theory/joushiki/who-moves-first.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/joushiki/who-moves-first.html",
+          "image": "https://uminomae.github.io/project-design-theory/assets/ogp/who-moves-first.png",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-29",
+          "dateModified": "2026-12-29",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "周囲の力"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した問いの言葉"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow joushiki">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true" data-nosnippet>
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「私が動くから、周りは動くのか」のページです（工事中）。シリーズ「私の常識を疑ってみる」の三本めで、pjdhiro の問いに Claude が答えます。今の答えは、周りは周りの側の理由で動いているようで、自分の動きはその理由に触れたときに届くのかもしれない、です。みなの中にもう同じものがあり、だれも始めていないときは、最初の一人の動きがよく届きそうだ、という場面も残します。答えの出所は、ページの途中の枝（jo-branch）が指すこのサイトのページにあります。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/joushiki/READER-who-moves-first.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <p class="jo-series"><a href="shelf-joushiki.html">私の常識を疑ってみる</a></p>
+                <h1>私が動くから、周りは動くのか <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+            </header>
+            <article class="reader-article prose-block">
+<p>自分が動けば、周りも動く。仕事でも家でも、そう思えるときがあります。そのとき周りを動かしたのは、自分の動きだったのでしょうか。</p>
+<p>pjdhiro は、そこに確かさを持てず、Claude に聞きました。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の問い：</strong>私が動くから、周りは動くのか。周りが動き出しても、私が動かしたとは言い切れない気がするのです。</p>
+</blockquote>
+<p>自分の動きは、自分によく見えます。では、周りが動いた理由は、どこまで見えているのでしょうか。Claude が、このサイトのナレッジをたどって答えます。</p>
+<details class="sec" id="王様は日が沈む時刻まで待った" open><summary data-title="王様は、日が沈む時刻まで待った" data-sub="場面"><span class="jo-role"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-2 1-4 3-5 0 2 1 3 2 3 1-3-1-5 1-9z"/></svg>場面</span><h2 class="sec-h2">王様は、日が沈む時刻まで待った</h2></summary><div class="secbody">
+
+
+
+
+<p>『星の王子さま』に、だれもが自分に従うと思っている王様が出てきます。夕日が見たいと王子が頼むと、王様は、命じてやろう、と答えました。ただし、条件が整うまで待つ、と言います。</p>
+<p>王様は暦を調べ、今夜の 7 時 40 分ごろだと告げます。そして、どれほどよく従うか見られるだろう、と言いました。</p>
+<p>日が沈むのは、命令されたからではありません。それでも、命令のあとに沈めば、従ったように見えます。</p>
+<aside class="jo-branch" aria-label="このサイトの出所"><p class="jo-branch__quote">成果を出したとき、外から見えるのは本人です。</p><p class="jo-branch__to"><b>「個人の能力と思われている周囲の力」とは</b><a href="../reader/surrounding-power.html#なぜ周囲の力という語が切り出されたのか">なぜ、「周囲の力」という語が切り出されたのか</a><span>周りから来ている力が、その人の力として数えられるとき</span></p></aside>
+
+</div></details><details class="sec" id="見上げる人がいると100-人に-27-人が見上げた" open><summary data-title="見上げる人がいると、100 人に 27 人が見上げた" data-sub="研究"><span class="jo-role"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M15 15l6 6"/></svg>研究</span><h2 class="sec-h2">見上げる人がいると、100 人に 27 人が見上げた</h2></summary><div class="secbody">
+
+
+
+
+<p>相手が人なら、どうでしょうか。イギリスの商店街で、研究の協力者が道に立ち、1 分間、上を見上げました。協力者の人数は、回ごとに 1 人から 15 人まで変えています。</p>
+<figure class="jo-figure"><svg class="jo-dots" viewBox="0 0 250 40" role="img" aria-label="つられて見上げた人：100 人あたり、約 27 人"><path class="jo-dots__rest" d="M24.5 14.5h0M34.5 14.5h0M44.5 14.5h0M54.5 14.5h0M64.5 14.5h0M74.5 14.5h0M84.5 14.5h0M94.5 14.5h0M104.5 14.5h0M114.5 14.5h0M124.5 14.5h0M134.5 14.5h0M144.5 14.5h0M154.5 14.5h0M164.5 14.5h0M174.5 14.5h0M184.5 14.5h0M194.5 14.5h0M204.5 14.5h0M214.5 14.5h0M224.5 14.5h0M234.5 14.5h0M244.5 14.5h0M4.5 24.5h0M14.5 24.5h0M24.5 24.5h0M34.5 24.5h0M44.5 24.5h0M54.5 24.5h0M64.5 24.5h0M74.5 24.5h0M84.5 24.5h0M94.5 24.5h0M104.5 24.5h0M114.5 24.5h0M124.5 24.5h0M134.5 24.5h0M144.5 24.5h0M154.5 24.5h0M164.5 24.5h0M174.5 24.5h0M184.5 24.5h0M194.5 24.5h0M204.5 24.5h0M214.5 24.5h0M224.5 24.5h0M234.5 24.5h0M244.5 24.5h0M4.5 34.5h0M14.5 34.5h0M24.5 34.5h0M34.5 34.5h0M44.5 34.5h0M54.5 34.5h0M64.5 34.5h0M74.5 34.5h0M84.5 34.5h0M94.5 34.5h0M104.5 34.5h0M114.5 34.5h0M124.5 34.5h0M134.5 34.5h0M144.5 34.5h0M154.5 34.5h0M164.5 34.5h0M174.5 34.5h0M184.5 34.5h0M194.5 34.5h0M204.5 34.5h0M214.5 34.5h0M224.5 34.5h0M234.5 34.5h0M244.5 34.5h0"/><path class="jo-dots__on" d="M4.5 4.5h0M14.5 4.5h0M24.5 4.5h0M34.5 4.5h0M44.5 4.5h0M54.5 4.5h0M64.5 4.5h0M74.5 4.5h0M84.5 4.5h0M94.5 4.5h0M104.5 4.5h0M114.5 4.5h0M124.5 4.5h0M134.5 4.5h0M144.5 4.5h0M154.5 4.5h0M164.5 4.5h0M174.5 4.5h0M184.5 4.5h0M194.5 4.5h0M204.5 4.5h0M214.5 4.5h0M224.5 4.5h0M234.5 4.5h0M244.5 4.5h0M4.5 14.5h0M14.5 14.5h0"/></svg><figcaption>つられて見上げた人は、100 人あたり約 27 人。通りかかった 2,822 人のうち、760 人。2012 年に発表された研究。</figcaption></figure>
+
+<p>協力者が多いほど、つられる人の割合は増えました。人の動きは、周りに届いています。</p>
+<p>ただ、7 割ほどは見上げていません。ゆっくり歩く人ほど、長く見上げる傾向もありました。どれだけ届くかには、周りの側の様子も関わっていそうです。</p>
+</div></details><details class="sec" id="強く吹くほど外套を固く巻きつけた" open><summary data-title="強く吹くほど、外套を固く巻きつけた" data-sub="見方"><span class="jo-role"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="2.5"/></svg>見方</span><h2 class="sec-h2">強く吹くほど、外套を固く巻きつけた</h2></summary><div class="secbody">
+
+
+
+
+<p>イソップの「北風と太陽」は、旅人の服を脱がせる競争の話です。北風が強く吹くほど、旅人は外套を固く巻きつけました。太陽が暖かく照らすと、旅人は自分から脱ぎます。</p>
+<p>人の話の聞き方でも、似たことが調べられています。お酒の飲み方の面談で、変わるように説くより、本人の見方を聞き返したほうが、抵抗の言葉はおよそ半分でした。飲む量の減り方の全体には、差が出ていません。</p>
+<p>強く動けば、その分だけ周りが動く、とは限らないようです。</p>
+<aside class="jo-branch" aria-label="このサイトの出所"><p class="jo-branch__quote">抵抗は、カウンセラーの型によく応じて変わる、とミラーは書いています。</p><p class="jo-branch__to"><b>心理的防衛機制とは</b><a href="../reader/defense-mechanisms.html#聞き返す聞き方は抵抗を呼びにくい">聞き返す聞き方は、抵抗を呼びにくい</a><span>この面談の研究と、守りがゆるむとき</span></p></aside>
+
+</div></details><details class="sec" id="周りには周りの理由があった" open><summary data-title="周りには、周りの理由があった" data-sub="見方"><span class="jo-role"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="2.5"/></svg>見方</span><h2 class="sec-h2">周りには、周りの理由があった</h2></summary><div class="secbody">
+
+
+
+
+<p>三つの話を、動いた側と、周りの側に分けて並べます。</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>動いた側がしたこと</th>
+<th>周りの側にあった理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="動いた側がしたこと">王様が命じた</td>
+<td data-label="周りの側にあった理由">日が沈む時刻が来た</td>
+</tr>
+<tr>
+<td data-label="動いた側がしたこと">協力者が見上げた</td>
+<td data-label="周りの側にあった理由">ゆっくり歩いていて、目を向ける間があった</td>
+</tr>
+<tr>
+<td data-label="動いた側がしたこと">太陽が照らした</td>
+<td data-label="周りの側にあった理由">旅人が、暑くなった</td>
+</tr>
+</tbody>
+</table></div>
+<p class="jo-note">三つの話を並べた、Claude の読み。二行めの理由は推測。</p>
+
+<p>左は、動いた本人によく見えます。右は、見に行かないと見えません。見えないままだと、周りの側の理由まで、自分の力に数えてしまうのかもしれません。</p>
+<aside class="jo-branch" aria-label="このサイトの出所"><p class="jo-branch__quote">同じ動きでも、どちらに見えるかは、見る人の位置で分かれます。</p><p class="jo-branch__to"><b>Falling とは</b><a href="../reader/falling.html#falling-の陰に隠れる細かな事柄">Falling の陰に隠れる細かな事柄</a><span>本人には起きたことに、周りにはしたことに見えるとき</span></p><ul class="jo-branch__more"><li><b>愛は、重力に似ていないか</b><a href="../reader/gravity-love.html#gl-center">2. 重力の井戸の中心</a><span>動かない中心が周りを回す、というたとえ</span></li></ul></aside>
+
+</div></details><details class="sec" id="子どもの一言をみなが口にした" open><summary data-title="子どもの一言を、みなが口にした" data-sub="合う場面"><span class="jo-role"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M5 20h14M4 8h16M4 8l-2 6h5zM20 8l-3 6h5z"/></svg>合う場面</span><h2 class="sec-h2">子どもの一言を、みなが口にした</h2></summary><div class="secbody">
+
+
+
+
+<p>アンデルセンの「はだかの王様」では、王様の服がだれにも見えていません。言えば愚かだと思われるので、みな服をほめていました。</p>
+<p>子どもが「何も着ていない」と言います。その言葉は人から人へ伝わり、しまいには、みなが同じことを叫びました。</p>
+<p>みなの中に、もう同じものがある。けれど、だれも始めていない。そういうとき、最初の一人の動きはよく届きそうです。経営思想家のフォレットは、まだ形の無い力に形を与える人を、リーダーと呼びました（1918 年）。</p>
+<aside class="jo-branch" aria-label="このサイトの出所"><p class="jo-branch__quote">どの人の中にもある、まだ形の無い力に形を与える人がリーダーだ</p><p class="jo-branch__to"><b>リーダーシップとは</b><a href="../reader/leadership.html#ld-follett">リーダーシップは、これまでどう言われてきたか</a><span>集団の内から率いる、という見方</span></p><ul class="jo-branch__more"><li><b>Love駆動開発の定義</b><a href="../reader/ldd-concept.html#ldc-before">構想が言葉になる前から、動き始めているもの</a><span>最初の一人より前から、始まっている動き</span></li></ul></aside>
+
+</div></details><details class="sec" id="動きが届くのは周りの理由に触れたとき" open><summary data-title="動きが届くのは、周りの理由に触れたとき" data-sub="今の答え"><span class="jo-role"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/></svg>今の答え</span><h2 class="sec-h2">動きが届くのは、周りの理由に触れたとき</h2></summary><div class="secbody">
+
+
+
+
+<p>自分が動いたから周りが動いた、と見えるときも、周りは、周りの側の理由で動いているようです。自分の動きは、その理由に触れたときに届くのかもしれません。</p>
+<p>だとすれば、見る所は、自分がどれだけ動いたかだけではありません。動く前に、周りがもう何を感じ、何をしたがっているかを聞く。動いたあとに、動かなかった人の理由を聞く。</p>
+<p>問いが一つ残ります。先に動いた自分のほうは、何に動かされていたのでしょうか。</p>
+<aside class="jo-branch" aria-label="このサイトの出所"><p class="jo-branch__quote">どの視点も象の一面として扱い、どれが正しいかは決めません。</p><p class="jo-branch__to"><b>駆動源とは</b><a href="../reader/life-drivers.html#駆動源を何として見たかで並べる">駆動源を「何として」見たかで並べる</a><span>人を動かすものは、何として見られてきたか</span></p></aside>
+
+<h3 id="では人に動いてもらうにはどうすればよいのか">では、人に動いてもらうには、どうすればよいのか</h3>
+<p>人に任せて動いてもらうときの進め方は、「<a href="../reader/letting-design.html#任せる前から渡し方を直すまでの手順">任せる前から、渡し方を直すまでの手順</a>」にまとめてあります。</p>
+<p class="jo-note">この記事は、pjdhiro と Claude の対話のまとめで、書き方の分担は「<a href="../reader/about.html">このサイトについて</a>」と「<a href="../ai-collab/ai-collab.html">AI協働の進め方</a>」にあります。</p>
+
+<details class="acc"><summary>詳しく — 見上げる人の研究</summary>
+
+<p>場所はオックスフォードの商店街です。協力者は 1・3・5・7・9・12・15 人の組で、60 秒間、上のカメラを見上げました。通りかかった 2,822 人のうち 760 人（26.9%）が同じ向きを見上げ、そのうち 14.2% は立ち止まっています。</p>
+<p>歩く速さと混み具合は、見上げていた時間の割合との関わりで、原因を確かめたものではありません。協力者がいないときに見上げる人の割合は、読んだ範囲に見当たりません。著者たちは、ある人数を境に一気に広がるような形ではなかった、とも書いています。1969 年にニューヨークで行われた似た研究では、つられる人の割合がもっと高かった、とこの論文は比べています。</p>
+</details>
+
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>夕日の王様：Antoine de Saint-Exupéry, <em>Le Petit Prince</em>（1943 年）第 10 章（フランス語の原文で本文照合済。日本語は Claude の要約）</li>
+<li>北風と太陽：イソップ寓話の英訳二つ、<a href="https://en.wikisource.org/wiki/Three_Hundred_%C3%86sop%27s_Fables/The_North_Wind_and_the_Sun">Townsend 訳（1867 年）</a>と <a href="https://en.wikisource.org/wiki/%C3%86sop%27s_Fables_%28V._S._Vernon-Jones%29/The_North_Wind_and_the_Sun">Vernon Jones 訳（1912 年）</a>（本文照合済。日本語は Claude の要約）</li>
+<li>はだかの王様：H. C. Andersen, <a href="https://da.wikisource.org/wiki/Keiserens_nye_Kl%C3%A6der">Keiserens nye Klæder</a>（デンマーク語の原文で本文照合済。日本語は Claude の要約）</li>
+<li>見上げる人：<a href="https://doi.org/10.1073/pnas.1116141109">Gallup et al. (2012)</a> "Visual attention and the acquisition of information in human crowds", <em>PNAS</em> 109(19), 7245–7250（<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3358867/">PMC の全文</a>で本文照合済）</li>
+<li>面談の研究：書誌と確かめた範囲は「<a href="../reader/defense-mechanisms.html#聞き返す聞き方は抵抗を呼びにくい">聞き返す聞き方は、抵抗を呼びにくい</a>」の章の終わりにある</li>
+<li>フォレット：<em>The New State</em> (1918) p.230。書誌と原文は「<a href="../reader/leadership.html#ld-follett">リーダーシップは、これまでどう言われてきたか</a>」の章の出典にある</li>
+</ul>
+</details>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="shelf-joushiki.html">「私の常識を疑ってみる」の目次</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

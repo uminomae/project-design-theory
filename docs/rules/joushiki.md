@@ -83,11 +83,6 @@
 - 見える題（h1）は問いだけ。検索の一覧とタブに出る題（title・og・twitter・JSON-LD）には、「 — 」のあとに副題を添える（2026-12-29）。副題は、人が検索に使う体験の側の言葉で書き、その言葉を本文でも一度は使う。
 - 説明文は問いから始め、答えは書かない（案）。機械向けの要約（`#llm-summary`）には答えがあるので、`data-nosnippet` を付ける。
 - パンくずは「プロジェクトデザイン › 私の常識を疑ってみる › 記事」。目次は `hasPart` に記事を並べる。
-- 三本めの案（中身が決まってから合わせ直す）：
-
-| 問い | URL の案 | 副題の案 | 説明文の案 |
-|---|---|---|---|
-| 私が動くから、周りは動くのか | `who-moves-first.html` | 自分が動けば周りも動く、と思えるとき | 自分が先に動けば、周りもついてくるのでしょうか。そう見える場面を残したまま、その隣で起きている別の動き方を、一つの場面と研究からたどります。 |
 
 ## 8. 新しい一本を足す
 
@@ -98,11 +93,11 @@
 3. `joushiki-articles.json` の `articles` に足し、`coming` から外す。目次の雛形の `hasPart` にも足す。
 4. `pd/reader/README.md` の表・`decisions.md` の行・（pjdhiro の言葉があれば）「出すと決めた本人の言葉」に足す。
 
-見本は一本め（`think-and-decide.html`）と二本め（`good-intentions.html`）。作る前に開いて並べる。
+見本は一本め（`think-and-decide.html`）・二本め（`good-intentions.html`）・三本め（`who-moves-first.html`）。作る前に開いて並べる。
 
 ## 9. 読者に出すとき
 
-今は三枚とも工事中で、検索にも一覧にも出さず、サイトへも送らない。読者に出すかは、ページを見て pjdhiro が決める。出すと決まったら、次を同じ commit でそろえる：
+今は四枚とも工事中で、検索にも一覧にも出さず、サイトへも送らない。読者に出すかは、ページを見て pjdhiro が決める。出すと決まったら、次を同じ commit でそろえる：
 
 - `.github/workflows/pages.yml` の `cp` と `scripts/publish-main.sh` の PATHS に `joushiki/` を足す。
 - `scripts/build-sitemaps.mjs`・`scripts/llms-drafts.mjs`・`pd/scripts/build-search-index.py`・`pd/scripts/home-coverage-check.py`・`pd/scripts/linkcard_thumbs.py`・`pd/scripts/site_shape_markup.py`・`pd/scripts/uml_model.py`・`scripts/check-home-toc.py`・`pd/scripts/build-design-flow-static.mjs` の置き場に足す。

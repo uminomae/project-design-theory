@@ -527,6 +527,15 @@
    ],
    "from": "description"
   },
+  "joushiki/who-moves-first.html": {
+   "title": "私が動くから、周りは動くのか",
+   "overview": [
+    {
+     "text": "自分が先に動けば、周りもついてくるのでしょうか。自分が動けば周りも動く、と思えるときに何が起きているのかを、夕日に命じた王様の話と、道で見上げる人の研究からたどります。"
+    }
+   ],
+   "from": "description"
+  },
   "ks/": {
    "title": "欠損駆動思考",
    "image": "ks/assets/ogp/ks.jpg",
