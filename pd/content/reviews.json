@@ -424,6 +424,15 @@
         "model": "Claude Fable 5.2"
       }
     ],
+    "comprehension-debt-term-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "d51e29264ba3f7ba0370f6ac38d4a7ec502944d3",
+        "version": "d51e29264",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "comprehension-debt-term.html": [
       {
         "kind": "ai",
