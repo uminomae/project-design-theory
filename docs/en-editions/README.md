@@ -22,7 +22,7 @@
 2. `python3 scripts/en-editions.py new <ページ> <置き場>`：英語版の正本・ひな形・登録・相互リンクができ、元の版が記録される。
 3. `python3 scripts/en-editions.py relink <ページ>`：ほかの英語版の「(in Japanese)」のリンクを向け直す。「手で見る」と出た行は手で直す。
 4. `python3 scripts/en-editions.py entry <ページ>`：HOME の英語の棚（`pd/src/content/site-data.mjs`）と `pd/llms.txt`・`pd/llms-full.txt` に、英語版への道を足す。
-5. `python3 scripts/en-editions.py build <ページ>`：そのページと索引だけを作り直す。ページの台帳は、終わりに一度 `python3 scripts/page-ledger.py`。 ほかの英語版のリンクを直したときは、そのページの名前も並べる。`ai-collab/` の英語版を組み直したら `shelf-ai-collab-en` も、`love-driven-dev-en` を組み直すなら `ldd-*-en` と `business-words-en` も並べる（カードと移した章の目印が、そのページから組まれるため）。
+5. `python3 scripts/en-editions.py build <ページ>`：そのページと索引だけを作り直す。ページの台帳は、終わりに一度 `python3 scripts/page-ledger.py`。 ほかの英語版のリンクを直したときは、そのページの名前も並べる。`ai-collab/` の英語版を組み直したら `shelf-ai-collab-en` も、`love-driven-dev-en` を組み直すなら `ldd-*-en` と `business-words-en` も並べる（カードと移した章の目印が、そのページから組まれるため）。 フローの図から指されるページなら、`python3 -I pd/scripts/build-design-flow-json.py` で図の英語の行き先も作り直す。互いにリンクする英語版は、組にして一度に足す（一枚ずつだとリンク切れになるため）。
 6. `python3 scripts/en-editions.py check <ページ>`：見出し・表の行・引用カード・出典・アンカーの数を日英で比べる。候補を知らせるだけで、commit は止めない。
 7. 点検の表（skill `public-page-review`）と画面（PC と 375px）。commit は一枚ずつ。
 
@@ -50,3 +50,14 @@
 - reading-directions：題は Notes from Claude to LLMs。「面」＝face、「最初に取りやすい読み」＝the reading Claude tends to take first、「対処」＝*taisho* (dealing with things)、「主体は私」の私は “I”。構想は conceiving のまま、リンク先の題に合わせて (vision) を添える。専用の共有画像は英語で描き直した。
 - psyche-effectuation：五つの原則の名と短い言い方は effectuation.org の原文。列の名は What to ask books and experts／Pages that give a method／Pages that explain the thinking。士業の名は日本の資格のまま英訳。「溶け込み、戻って、分けて見る」は英語版の psyche-asis-en に同じ節が無く、`#pa-merge` へ張った。LLM への申し送りは `llm-handover.json` の英語の行。
 - vibe-to-code：論文の英語は、日本語版と調べの記録に原文がある所だけ引用符で当て、ほかは趣旨にした（「あきらめたい気分だ」「確率の鏡」など）。英語の引用に添えた日本語訳の文は重なるので省き、「訳は Claude」は「英語の引用のほかは Claude の言葉」にした。HOME の棚には日本語版も無い。
+- susumekata：題は「目次」に合わせて Project Design Theory: Contents（HOME の英語の名も合わせた）。フローの図は `design-flow.js` が `lang="en"` を見て英語で描くので、日本語の静的な写しの印は置かない。ガイドの三列の表は、狭い幅で読めるように `ks-stack` を足した。キーガンの「大人のカリキュラム」は原文が見つからず、引用符を外した。
+- ai-cherny-12：ノートの題の頭「AI 協働状況のテスト」は AI Collaboration Status Test。チャーニーの投稿の中身は、英語の原文ではなく、日本語版の要約からの訳（引用符を付けない）。共有画像は、日本語版の絵の字を英語にした写し。
+- ai-comprehension-debt：題と章の「理解負債」は comprehension debt。段の数が一つ少ないのは、段階の表を組む印を英語の印に替えたため。共有画像は、日本語版の絵の字を英語にした写し。
+- psyche-asis-summary：題は People Side of Current State Analysis: Contents Page。手法の流れ図は、字が日本語のまま（alt にそう書いた）。英語の図は `psyche-asis` の図を英語にするときに合わせる。
+- asis-tobe-loops：図は `design-flow.js` が英語で描く（日本語の静的な写しは置かず、ひな形で読み込む）。畳みと段が一つずつ少ないのは、図の静的な写しと UML の図を置いていないため。
+- metadesign・letting-design：互いにリンクするので一度に足した。「デザインさせる」＝having others design、「任せる・渡す」＝entrust・hand over。五段階の図と UML の図は、英語版には置いていない。
+- decision-guide・decision-stopping・decision-circle：互いにリンクするので一度に足した。decision-circle の円の図は、図の中の字と凡例も英語にした。UML の図は、英語版には置いていない。
+- vulnerability・via-vulnerability・vulnerability-questions：互いにリンクするので一度に足した。vulnerability は日本語版と同じ工事中。五段階の図と UML の図は、英語版には置いていない。
+- interpersonal-skills・nemawashi・conflict・leadership・meeting・interpersonal-abilities・empathy-interpersonal・trust-interpersonal・psychological-safety-interpersonal：目次を通して互いにリンクするので一度に足した。根回し＝nemawashi、安心（仕組みの中の）＝assurance (*anshin*)。段階の表の小窓の一覧と UML の図は、英語版には置いていない。共有画像の題が長いときのために、share_ogp.py に小さい字の段を足した。
+- abilities・cognitive-abilities・unmeasured-abilities・surrounding-power・talent-management：目次を通して互いにリンクするので一度に足した。周りの力＝the power of the surroundings。日本語版だけのページの章を指すカードは、訳した題の後ろに (in Japanese) を付ける。
+- emotional-processing・emotional-processing-mine・knowledge-trust・interpretation・emotional-contagion・value・compassion・information-processing・information-processing-patterns・signal・symbolic-processing：感情処理と情報処理のページを軸に互いにリンクするので一度に足した。流れ図は英語の版を主に置き、日本語の版も下に残した。symbolic-processing のホールの "negotiated"・oppositional は原典の頁で未確認。

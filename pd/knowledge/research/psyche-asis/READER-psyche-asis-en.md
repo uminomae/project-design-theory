@@ -33,7 +33,7 @@ What goes on the As-Is side is a guess, written as a guess. It does not settle w
 
 <p>It deals not with a lofty ability, but with a plain ability that all people share and use in everyday life.</p>
 <p>Because it cannot be fully described in words, the page lights it from three viewpoints, like the blind men describing an elephant: Eastern books of the ninja arts, Western research in psychiatry and clinical psychology, and an anime song that wishes for the growth of young children.<!--出どころ:decisions 2026-12-11--></p>
-<p>pjdhiro chose three sources that are as uncorrelated and far apart as possible. The space between them is left to the reader's analogy; views that fill it can be found through the guide (<a href="interpersonal-skills.html">Interpersonal Skills</a>, in Japanese).<!--出どころ:付箋 i20261212033931rgz--></p>
+<p>pjdhiro chose three sources that are as uncorrelated and far apart as possible. The space between them is left to the reader's analogy; views that fill it can be found through the guide (<a href="interpersonal-skills-en.html">Interpersonal Skills</a>).<!--出どころ:付箋 i20261212033931rgz--></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-psyche-asis-flow" data-zoom>
 <img src="../assets/img/concept-psyche-asis-flow.svg" alt="Figure of the method, with labels in Japanese. The vertical axis is the layers of the mind: from the bottom, signals of body and mind, processing of feeling and cognition, and thought and words. The horizontal axis puts the self (the one who looks) on the left and the other person (the one looked at) on the right, with a dotted line for the boundary between them. On the self's side, 1 initialize (shikan: settle the looking mind to its baseline; looking first is the base) is a vertical band that covers mainly the signal and processing layers and reaches a little into the layer of thought and words. In the thought-and-words layer, from the left, sit 5 look at the dynamics (split into factors such as pressure and the grip of protecting, and seen in combination), 4 split into factors (holes and tolerance inside, pressure outside) and 3 match (Enneagram: type = the hole one wants to protect, level = how strongly one is caught), handled as symbols. An arrow goes from the type in 3 to the holes in 4, an equals sign joins 4 and 5, and a dotted arrow from the band of 1 to 4 says it overlaps with tolerance. An arrow marked “look with 3” goes from 3 to the other person's words and actions (what can be seen) in the thought layer, and a dotted arrow marked “look with 4” goes from 4 to what is happening in the other person's mind (holes → defense and control → self and other) in the processing layer. 2 merge sits in the self's signal layer; an arc crosses the boundary into the other person's signals and returns, labelled “being able to come back → tolerance” (only when looking at another person). Pressure arrives from the outside (situations and events) on the right. At the bottom: the five views are not steps but are laid over one another; when looking at one's own mind, use the four without 2; ways of dealing with it are on the related pages." loading="lazy">
@@ -99,8 +99,8 @@ Laying the five views from the figure above on the circle of <a href="self-stage
 </details>
 
 <div class="reader-lead" id="pa-aim"><span class="reader-lead__label">Scope</span>
-<p><strong>In other fields:</strong> this is a way of analyzing the current state where people are involved. When entrepreneurs and executives, and the consultants who support them, set the current state (As-Is) beside where they want to be (To-Be) and look at the gap, this way works on the As-Is side: it can be added to frameworks such as SWOT and Porter's five forces, which look at the business and the market, as one more that looks at the current state of the minds of the people involved and of one's own. On the To-Be side, the same way of looking may also help to check whether the observer's self-interest has crept into the picture of where to go, like a cloud over the mind (when stepping on the brakes against going too far, in <a href="#pa-caution">the chapter on aims and cautions</a>). While the gap is being closed, it may also help to see how the people involved take a change, and to lead into <a href="#pa-response">what to do after the analysis</a> (accepting, and supporting someone in living with anxiety). The way of setting the current state beside where one wants to be is on the page <a href="situation-analysis.html#今の姿とありたい姿を並べる">How to analyze the current state of a project: setting the current state beside where one wants to be</a> (in Japanese).<!--出どころ:decisions 2026-12-21--> It corresponds to what project management calls interpersonal skills (PMBOK Guide, 7th edition, 2.2.4.4) (<a href="interpersonal-skills.html">Interpersonal Skills</a>, in Japanese),<!--出どころ:decisions 2026-12-12--> and it is pjdhiro's way of empathizing, in the sense of empathy in design thinking (<a href="empathy.html">What Is Empathy</a>, in Japanese).<!--出どころ:decisions 2026-12-12--></p>
-<p><strong>In this site's theory:</strong> pjdhiro sees this method as Love-driven communication. pjdhiro also sees it as development in the sense of self-renewal, as organizational development with others, and as the Edge stage of creation (<a href="love-driven-dev-en.html">What I Want to Call Love-Driven Development</a>; <a href="../cs/">Exploring Creation</a>, in Japanese).<!--出どころ:付箋 i20261212040447hpy--> Even the symbols and information we think we handle with our heads may be flowing on an emotion called trust (<a href="knowledge-trust.html">What Is Trust in Knowledge</a>, in Japanese).<!--出どころ:decisions 2026-12-11--></p>
+<p><strong>In other fields:</strong> this is a way of analyzing the current state where people are involved. When entrepreneurs and executives, and the consultants who support them, set the current state (As-Is) beside where they want to be (To-Be) and look at the gap, this way works on the As-Is side: it can be added to frameworks such as SWOT and Porter's five forces, which look at the business and the market, as one more that looks at the current state of the minds of the people involved and of one's own. On the To-Be side, the same way of looking may also help to check whether the observer's self-interest has crept into the picture of where to go, like a cloud over the mind (when stepping on the brakes against going too far, in <a href="#pa-caution">the chapter on aims and cautions</a>). While the gap is being closed, it may also help to see how the people involved take a change, and to lead into <a href="#pa-response">what to do after the analysis</a> (accepting, and supporting someone in living with anxiety). The way of setting the current state beside where one wants to be is on the page <a href="situation-analysis.html#今の姿とありたい姿を並べる">How to analyze the current state of a project: setting the current state beside where one wants to be</a> (in Japanese).<!--出どころ:decisions 2026-12-21--> It corresponds to what project management calls interpersonal skills (PMBOK Guide, 7th edition, 2.2.4.4) (<a href="interpersonal-skills-en.html">Interpersonal Skills</a>),<!--出どころ:decisions 2026-12-12--> and it is pjdhiro's way of empathizing, in the sense of empathy in design thinking (<a href="empathy.html">What Is Empathy</a>, in Japanese).<!--出どころ:decisions 2026-12-12--></p>
+<p><strong>In this site's theory:</strong> pjdhiro sees this method as Love-driven communication. pjdhiro also sees it as development in the sense of self-renewal, as organizational development with others, and as the Edge stage of creation (<a href="love-driven-dev-en.html">What I Want to Call Love-Driven Development</a>; <a href="../cs/">Exploring Creation</a>, in Japanese).<!--出どころ:付箋 i20261212040447hpy--> Even the symbols and information we think we handle with our heads may be flowing on an emotion called trust (<a href="knowledge-trust-en.html">What Is Trust in Knowledge</a>).<!--出どころ:decisions 2026-12-11--></p>
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">Please note</span>
@@ -185,13 +185,13 @@ pjdhiro matches events against the 81 situations of Riso's Enneagram. The close 
 
 </div>
 
-<div class="ennea-grid" data-ennea-grid="../src/content/enneagram-81-en.json"><noscript><p><a href="enneagram.html#型の中の健全さの九つのレベル">The table of 81 is also on What Is the Enneagram (in Japanese).</a></p></noscript></div>
+<div class="ennea-grid" data-ennea-grid="../src/content/enneagram-81-en.json"><noscript><p><a href="enneagram-en.html#the-nine-levels-of-health-within-a-type">The table of 81 is also on What Is the Enneagram.</a></p></noscript></div>
 
 ### As a simpler version — looking at stages of development
 
 Trying Riso's Enneagram in detail takes the book. So, as a simpler version, this page introduces Cook-Greuter's stages of adult development.<!--出どころ:decisions 2026-12-14--> pjdhiro sees that the features of cognition at each stage of development can also look like personality, as ways in which fear appears, so a view that sorts fears by stage is also useful.<!--出どころ:発言 2026-12-10-->
 
-More: [What Are Developmental Stages: anxiety and defense at each stage](developmental-stages.html#ds-threat) (in Japanese) and [Cook-Greuter's stage descriptions: features of each stage](stage-descriptions-en.html#features-of-the-stages).
+More: [What Are Developmental Stages: anxiety and defense at each stage](developmental-stages-en.html#ds-threat) and [Cook-Greuter's stage descriptions: features of each stage](stage-descriptions-en.html#features-of-the-stages).
 
 ### Matching stops at clues
 
@@ -222,7 +222,7 @@ Sources: [Sutton (2012)](https://repository.mmu.ac.uk/articles/journal_contribut
 
 </details>
 
-More: [What Is the Enneagram](enneagram.html) (in Japanese).
+More: [What Is the Enneagram](enneagram-en.html).
 
 ## pjdhiro splits the phenomenon into internal and external factors — holes, pressure, tolerance
 
@@ -314,7 +314,7 @@ pjdhiro sees it as follows.<!--出どころ:発言 2026-12-10-->
 
 - For example, defense can also take in the energy of a love-like feeling, called transference. As with love, it cannot be understood just by knowing about it; it is understood by feeling it<!--出どころ:発言 2026-12-11-->
 - So processing information with symbols alone is not enough<!--出どころ:発言 2026-12-11-->
-- Thinking, too, runs on top of signals from the body and mind that have been processed first. In terms of the <a href="emotional-processing.html#ep-layers">OSI reference model</a> (in Japanese) of networking, thinking is the application layer, and it is affected by the processing of signals close to the physical layer<!--出どころ:発言 2026-12-11-->
+- Thinking, too, runs on top of signals from the body and mind that have been processed first. In terms of the <a href="emotional-processing-en.html#ep-layers">OSI reference model</a> of networking, thinking is the application layer, and it is affected by the processing of signals close to the physical layer<!--出どころ:発言 2026-12-11-->
 - Even when one tries to deal with things through words and knowledge alone, the lower layers may stay unchanged. The defense called intellectualization is one example<!--出どころ:発言 2026-12-11-->
 
 ## pjdhiro's aim, and cautions for use
@@ -335,7 +335,7 @@ pjdhiro sees it as follows.<!--出どころ:発言 2026-12-10-->
 
 This method may look as if it deals only with the mind. Yet it does not run separately from thinking with the head and solving problems with symbols.<!--出どころ:decisions 2026-12-12-->
 
-- **Within one person**: thinking runs on top of the results of processing signals from the body and mind (<a href="emotional-processing.html#ep-layers" data-peek-remote>the layers of the mind</a>, in Japanese)
+- **Within one person**: thinking runs on top of the results of processing signals from the body and mind (<a href="emotional-processing-en.html#ep-layers" data-peek-remote>the layers of the mind</a>)
 - **Between people**: knowledge is carried from person to person on trust (trust in knowledge, touched on in the scope at the top)
 - **Two metaphors**: both are metaphors. They face different directions, but in both the supporting side is hard for the person to see
 - **This method itself**: it is work with symbols: splitting into factors, telling specification from processing on the three axes, and training it like debugging
@@ -376,11 +376,11 @@ This method may look as if it deals only with the mind. Yet it does not run sepa
 <a id="pa-response"></a>For responding after the analysis, there are, for example, accepting, and supporting being with anxiety.<!--出どころ:発言 2026-12-10--> These pages are in Japanese.
 
 - [What Is Anxiety: returning to protection, or continuing to face it](anxiety.html#守りに戻るか向き合い続けるか) (in Japanese)
-- [What Is Emotional Processing](emotional-processing.html#ep-flow-table) (in Japanese)
-- [What Is Trust in Knowledge](knowledge-trust.html) (in Japanese)
+- [What Is Emotional Processing](emotional-processing-en.html#ep-flow-table)
+- [What Is Trust in Knowledge](knowledge-trust-en.html)
 - [How words are misunderstood depending on the state of the mind](mind-state-words.html) (in Japanese)
 
-There are more pages that help, beyond those above. They can be followed from the guide [Interpersonal skills](interpersonal-skills.html) (in Japanese).
+There are more pages that help, beyond those above. They can be followed from the guide [Interpersonal skills](interpersonal-skills-en.html).
 
 The full version of this page, with more on the ninja books and clinical research, is [in Japanese](psyche-asis.html).
 
@@ -427,7 +427,7 @@ The page also says that acceptance, inclusion and empathy often seem to work bet
 |---|---|
 | The present state of a person's mind | This page |
 | The technique of initializing the observer's mind itself | [What is shikan](shikan.html) (in Japanese) |
-| The structure of receiving, digesting and passing on emotions that arise | [The process of emotional processing](emotional-processing-mine.html) (in Japanese) |
-| What the term emotional processing means | [What is emotional processing](emotional-processing.html) (in Japanese) |
+| The structure of receiving, digesting and passing on emotions that arise | [The process of emotional processing](emotional-processing-mine-en.html) |
+| What the term emotional processing means | [What is emotional processing](emotional-processing-en.html) |
 | A way of thinking driven by the lack or discomfort felt in the body | [Kesson-driven thinking](../ks/) (in Japanese) |
-| Other pages that fill the space between | The guide [Interpersonal skills](interpersonal-skills.html) (in Japanese) |
+| Other pages that fill the space between | The guide [Interpersonal skills](interpersonal-skills-en.html) |

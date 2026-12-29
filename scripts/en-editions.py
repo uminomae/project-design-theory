@@ -237,7 +237,7 @@ date: {today}
   - English edition of {k}.html (translated by Claude, {today}). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
 -->""", t, count=1, flags=re.S)
     summ = f'This is the English edition ({word}; Japanese original: {k}.html, "{c["ja_title"]}") of "{c["title"]}". {desc}'
-    t = re.sub(r"<!--\n  =+\n  LLM READER.*?-->", lambda m: f"""<!--
+    t = re.sub(r"<!--\n(?:  =+\n)?  LLM READER.*?-->", lambda m: f"""<!--
   ============================================================================
   LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
   ============================================================================
@@ -287,7 +287,7 @@ date: {today}
     if c.get("alt_headline"):
         t = re.sub(r'"alternativeHeadline": "[^"]*"', lambda m: '"alternativeHeadline": ' + json.dumps(c["alt_headline"], ensure_ascii=False), t, count=1)
     # 章の名（hasPart）・パンくずの名は、日本語→英語の組で渡す
-    for a, b in {"プロジェクトデザイン論": "Project Design Theory", c["ja_title"]: c["title"], **c.get("names", {})}.items():
+    for a, b in {"プロジェクトデザイン": "Project Design", "プロジェクトデザイン論": "Project Design Theory", c["ja_title"]: c["title"], **c.get("names", {})}.items():
         t = t.replace(f'"name": {json.dumps(a, ensure_ascii=False)}', f'"name": {json.dumps(b, ensure_ascii=False)}')
     if c.get("contrib"):
         t = re.sub(r'"contributor": \{[^}]*\}', lambda m: '"contributor": ' + json.dumps({"@type": "Person", "name": "pjdhiro", "description": c["contrib"]}), t, count=1)
@@ -304,7 +304,7 @@ date: {today}
         return f'        <div class="lang-toggle" aria-label="{label}">\n{"".join(cells)}        </div>\n'
     t = re.sub(r' *<div class="lang-toggle".*?</div>\n', "", t, flags=re.S)
     t = sub1(t, btn, btn + toggle("Language switcher", "en"))
-    t = re.sub(r'(<div id="llm-summary".*?>)\n.*?\n    </div>', lambda m: m[1] + '\n        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>'
+    t = re.sub(r'(<div id="llm-summary"[^>]*>)\n.*?\n *</div>', lambda m: m[1] + '\n        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>'
                f'\n        <p>{html.escape(summ, quote=False)} {html.escape(c["orient"], quote=False)} Translated by Claude.</p>\n    </div>', t, count=1, flags=re.S)
     note = c["note"].strip() + " " if c.get("note") else ""
     t = re.sub(r'<div class="draft-banner">.*?</div>', lambda m: f'''<div class="draft-banner">
@@ -402,6 +402,13 @@ def relink(k: str, anchors: dict) -> None:
 
 def entry(k: str) -> None:
     title = html.unescape(re.search(r'og:title" content="([^"]*)', pages()[f"{k}-en"][1].read_text(encoding="utf-8")).group(1))
+    # 日本語版のひな形の頭に「英語版は無い」とあれば、英語版の名に替える
+    tpl = PD / f"scripts/reader-{k}-template.html"
+    if tpl.is_file():
+        old = tpl.read_text(encoding="utf-8")
+        new_ = re.sub(r"英語版は無い(?:（\d{4}-\d{2}-\d{2}）)?", f"英語版は {k}-en.html（{date.today()}）", old, count=1)
+        if new_ != old:
+            tpl.write_text(new_, encoding="utf-8")
     index, data = PD / "index.html", PD / "src/content/site-data.mjs"
     base = SITE.replace("reader/", pages()[k][2].parent.name + "/")
     h, d = index.read_text(encoding="utf-8"), data.read_text(encoding="utf-8")

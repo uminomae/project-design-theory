@@ -95,7 +95,7 @@
 | 構想 | conceiving（語そのものの話では *kōsō*, conceiving） |
 | 取り違え | misreading |
 | 定義の重心 | the weight of the definition |
-| プロジェクトデザイン論の目次 | Introduction to Project Design（HOME と同じ。日本語の題は 2026-12-29 に「目次」へ変わった） |
+| プロジェクトデザイン論の目次 | Project Design Theory: Contents（日本語の題が「目次」へ変わったのに合わせた。本文の「概論」は introduction のまま） |
 | メタデザイン | metadesign（フィッシャーとジャカルディの語は meta-design） |
 | 〇〇のメタデザイン | metadesign of X |
 | デザイン方法・デザイン方法論 | design method・design methodology |
@@ -130,3 +130,5 @@
 | 心の情報 | information of the mind |
 | 心の守り | the mind's protection |
 | 耳の痛い話 | unwelcome truth |
+| デザインさせる | having others design |
+| 任せる・渡す | entrust・hand over |

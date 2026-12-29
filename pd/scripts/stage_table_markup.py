@@ -160,9 +160,13 @@ COMMON_NOTE = "段階の上下は、優劣ではありません"
 
 TXT = {
     "ja": {"stage": "段階", "notes": "詳しく — {title}の表について", "page": "「[{t}]({p}.html)」の表です。",
+           "compact_reading": ("（推測）", "と例（推測）"), "page_ref": "（{}）", "example": "。<br>例：", "stages": "stage-descriptions.html",
+           "compact_note": "根拠の列は、記述に付けた見出しと、原典の頁です。押すと、その段階の短い要約と見出しの一覧が小窓で開きます。例は、場面を思い描くために Claude が作ったもので、これも推測です。",
            "features": '段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、'
                        '「<a href="{u}" data-peek-remote>段階の特徴</a>」の表にまとめています。'},
     "en": {"stage": "Stage", "notes": "More — about the table of {title}", "page": "The table on [{t}]({p}.html).",
+           "compact_reading": (" (inference)", ", with examples (inference)"), "page_ref": " ({})", "example": ".<br>Example: ", "stages": "stage-descriptions-en.html",
+           "compact_note": "The basis column shows the headings given to the statements and the pages of the original source. Pressing one opens, in a small window, a short summary of that stage and the list of its headings. The examples were made up by Claude to help picture the scene, and they too are inference.",
            "features": None},
 }
 
@@ -243,7 +247,8 @@ def compact_table(w, data):
     stages = {s["id"]: s for s in data["stages"]}
     readings = {r["id"]: r for r in data["readings"]}
     items = {it["id"]: it for it in data["items"]}
-    lines = [_row([TXT["ja"]["stage"], w["heads"]["reading"].replace("（推測）", "と例（推測）"), w["heads"]["basis"]]),
+    t = TXT[w["lang"]]
+    lines = [_row([t["stage"], w["heads"]["reading"].replace(*t["compact_reading"]), w["heads"]["basis"]]),
              "|---|---|---|"]
     for row in w["rows"]:
         r, sid = readings[row["reading"]], row["stage"]
@@ -253,11 +258,11 @@ def compact_table(w, data):
         for i in r["basis"]["items"]:
             page = items[i]["page"]
             pp = "pp." if re.search(r"[–・,]", page) else "p."
-            basis.append(f'<a href="stage-descriptions.html#stage-features-{sid}" data-peek-remote '
-                         f'data-peek-mark="sf-{i}">{items[i]["label"]}</a>（{pp}{page}）')
-        label = _stage_label(row, stages[sid], "ja")
-        lines.append(_row([f'<a href="stage-descriptions.html#stage-features-{sid}" data-peek-remote>{label}</a>',
-                           f'{r["text"]}。<br>例：{html.escape(r["example"], quote=False)}', "<br>".join(basis)]))
+            basis.append(f'<a href="{t["stages"]}#stage-features-{sid}" data-peek-remote '
+                         f'data-peek-mark="sf-{i}">{items[i]["label_en" if w["lang"] == "en" else "label"]}</a>{t["page_ref"].format(pp + page)}')
+        label = _stage_label(row, stages[sid], w["lang"])
+        lines.append(_row([f'<a href="{t["stages"]}#stage-features-{sid}" data-peek-remote>{label}</a>',
+                           f'{r["text"]}{t["example"]}{html.escape(r["example"], quote=False)}', "<br>".join(basis)]))
     return "\n".join(lines)
 
 
@@ -281,7 +286,7 @@ def word_md(wid, data):
         out += [extra, ""]
     notes = _notes(w)
     if w.get("compact"):
-        notes.insert(0, "根拠の列は、記述に付けた見出しと、原典の頁です。押すと、その段階の短い要約と見出しの一覧が小窓で開きます。例は、場面を思い描くために Claude が作ったもので、これも推測です。")
+        notes.insert(0, TXT[w["lang"]]["compact_note"])
     if notes:
         out += [f"<details><summary>{TXT[w['lang']]['notes'].format(title=w['title'])}</summary>", ""]
         for n in notes:

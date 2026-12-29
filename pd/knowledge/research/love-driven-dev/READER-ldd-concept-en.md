@@ -291,7 +291,7 @@ The view of Love-Driven Development also has a shape close to growth rings. A vo
 
 On this site, the reader "[What I Want to Call Love-Driven Development β](love-driven-dev-en.html)" follows Love-Driven Development part by part.
 
-Where the driving source enters the flow of a project is drawn in the box at the top of the figure "[The flow of project design](susumekata.html#ps-flow)" (in Japanese).
+Where the driving source enters the flow of a project is drawn in the box at the top of the figure "[The flow of project design](susumekata-en.html#ps-flow)".
 
 From the viewpoints of education, computer science, philosophy, Zen and mathematics, it is seen in "[Love-Driven Development: Seen from five viewpoints](ldd-viewpoints-en.html)".
 

@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 empathy-interpersonal-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <meta name="pd-adapts-ground" content="same-object | 共感と人間関係のスキルは、言葉と気持ちが相手に届く同じやりとりを語っていると読む。信頼の段は空いている">
     <title>共感を、人間関係のスキルにつなぐ | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/empathy-interpersonal.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/empathy-interpersonal.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/empathy-interpersonal-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="概念ページ「共感とは」を、人間関係のスキルの一旦の定義の四つの段（関係が内容を枠づける・受け取る人が読む・相手が、関係と時間の中で判定する・信頼が生まれる）につなぐページ。「共感とは」は相手の気持ちを感じ取る側から書かれ、情動伝染・心の理論と視点取得・誤解の章がはじめの三つの段に当たる。信頼の段に当たる章は無く、共感と信頼のつながりは「共感とは」の側で育てる問いとして置いた。">
@@ -94,6 +97,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="empathy-interpersonal.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="empathy-interpersonal-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -110,7 +117,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/empathy/READER-empathy-interpersonal.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>共感を、人間関係のスキルにつなぐ <span class="reader-version" data-reader-version="1.011" title="版。直すたびに 0.001 上がります">ver. 1.011</span></h1>
+                <h1>共感を、人間関係のスキルにつなぐ <span class="reader-version" data-reader-version="1.012" title="版。直すたびに 0.001 上がります">ver. 1.012</span></h1>
                 <p class="reader-subtitle">概念ページ「共感とは」を、四つの段につなぐ</p>
             </header>
             <article class="reader-article prose-block">

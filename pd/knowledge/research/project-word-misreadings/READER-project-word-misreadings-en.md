@@ -46,4 +46,4 @@ The two "may be taken this way" columns use words that appear in the text of the
 
 <!--OPEN-->
 
-This page is made of a passage moved, without changing its words, from the introduction to project design (2026-12-19). The provisional definitions are in "[Introduction to Project Design](susumekata.html#ps-definitions)" (in Japanese). Claude is responsible for the text.
+This page is made of a passage moved, without changing its words, from the introduction to project design (2026-12-19). The provisional definitions are in "[Project Design Theory: Contents](susumekata-en.html#ps-definitions)". Claude is responsible for the text.

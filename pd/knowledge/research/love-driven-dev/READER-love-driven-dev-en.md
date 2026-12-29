@@ -329,7 +329,7 @@ When irritation or anxiety wells up, people look for the person or event that ca
 
 The same direction has been measured within the home, too. For three weeks, 107 married couples measured their blood glucose every night before going to bed and stuck pins into a doll standing in for their spouse, according to how angry they were that day; the lower the blood glucose on a night, the more pins they stuck in. What differed was not the partner but the state of the body; part of the source of the irritation seems to have been hunger, a signal from inside the body. Whom a signal from inside the body is about, and what kind of feeling it is, are read on the spot, and can also be misread.
 
-As something pjdhiro wants to check through neurophenomenology, pjdhiro poses the following question about how those signals are tied between the body and consciousness. "Objects of metacognition" and "holding" in the question are words used as the axes that divide stages on the prerequisite page "[What are developmental stages?](developmental-stages.html#どこまでを包容しているか)" (in Japanese): what one can see as an object, and how much one can hold without dividing it off.
+As something pjdhiro wants to check through neurophenomenology, pjdhiro poses the following question about how those signals are tied between the body and consciousness. "Objects of metacognition" and "holding" in the question are words used as the axes that divide stages on the prerequisite page "[What are developmental stages?](developmental-stages-en.html#how-far-does-it-embrace)": what one can see as an object, and how much one can hold without dividing it off.
 
 <a id="ldd-body"></a><strong>pjdhiro's question (translated by Claude):</strong> What are the signals that tie the body and consciousness, with respect to the objects of metacognition and to holding them? This is very important, tangled up with the mystery of where mind and body connect.
 
@@ -569,7 +569,7 @@ pjdhiro wrote about the relation between how such movements come out and persona
 
 Psychoanalysis has called the mind's moves to protect itself from anxiety and pain defense mechanisms (each defense mechanism is gathered on the separate page "[What are psychological defense mechanisms?](defense-mechanisms.html)", in Japanese; under construction). Vaillant renamed these moves involuntary coping mechanisms and wrote that, like fever, they are not a sign of illness but a coping response. Which move comes out cannot be chosen, and is not visible to the person using it. Vaillant arranged defenses into levels and also placed that arrangement on a continuum of the maturity of personality. The difference between despairing, blaming others and accepting after an expectation is betrayed can also be read as a difference in how defense comes out. The fox that called the grapes sour can also be read not as having chosen an excuse, but as having been protected by such a move from the disappointment of not reaching them.
 
-What psychology has said about personality (the view that sorts into types and the view that measures traits, and how personality disorders are classified) is gathered on the separate page "[What is personality?](personality.html)", and how the Enneagram types and personality disorders resemble each other on "[What is the Enneagram?](enneagram.html)" (both in Japanese; under construction).
+What psychology has said about personality (the view that sorts into types and the view that measures traits, and how personality disorders are classified) is gathered on the separate page "[What is personality?](personality.html)", and how the Enneagram types and personality disorders resemble each other on "[What is the Enneagram?](enneagram-en.html)" (both in Japanese; under construction).
 
 <details><summary>Sources</summary>
 
@@ -658,7 +658,7 @@ When considering whether Love-Driven Development could be drawn as a diagram of 
 
 <a id="ldd-stages"></a><strong>pjdhiro's view (translated by Claude):</strong> The details and complexity this system can handle differ by stage of development. But the position of zero and the rough movement are the same. It looks like it will turn out to be something like that.
 
-Research on adult development writes that the mechanism by which people make meaning of themselves and the world is reorganized several times over a lifetime, and has called each of these a stage (see also: [What are developmental stages?](developmental-stages.html), in Japanese; a trial figure placing on a circle how the range of the self moves with the stages is "[Placing active, passive and Falling on the circle of development (trial)](self-stage-circle.html)", in Japanese). Cook-Greuter writes that the main anxieties and the defenses often used change from stage to stage.
+Research on adult development writes that the mechanism by which people make meaning of themselves and the world is reorganized several times over a lifetime, and has called each of these a stage (see also: [What are developmental stages?](developmental-stages-en.html); a trial figure placing on a circle how the range of the self moves with the stages is "[Placing active, passive and Falling on the circle of development (trial)](self-stage-circle.html)", in Japanese). Cook-Greuter writes that the main anxieties and the defenses often used change from stage to stage.
 
 As an overview, Cook-Greuter writes that defenses include those that come from the reflexes of flight, fight and freeze against bodily threats, and mental ones such as denial, projection and rationalization, and that both are indispensable for survival and for coping with stress. When the meaning-making mechanism is disturbed, people deny or do not pay attention in order to stay safely within what they know, and the greater the threat feels, the more they may harden their current view. It is written that, in general, the later the stage, the less need there is for defensive moves, but also that maladaptation and pathology can occur at any period.
 
@@ -672,7 +672,7 @@ The table below sums up that description stage by stage. The names of the stages
 
 Reading the table from top to bottom, the main anxiety from Conformist to Pluralist points toward losing where one now stands, and at Expert, Achiever and Pluralist also toward being pulled back to an earlier stage. At Self-protective the main anxiety is written as being eliminated, at Strategist as not being able to live by one's potential or one's cherished principles, and at Construct-aware as being understood by hardly anyone. In this view, the differences in what looks threatening and how one protects oneself lie on the side of the details and complexity one can handle, that is, of what one can take as an object and what one sees from within. Cook-Greuter writes that the relation to concepts such as love also looks different from stage to stage, and it can be read that what this reader wants to call Love may also be received as different things depending on the reader's stage.
 
-The descriptions of each stage, and how they correspond to the bands of the breadth-of-perspective screener, are in [Part 2 of the separate page "What are developmental stages?"](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる) (in Japanese).
+The descriptions of each stage, and how they correspond to the bands of the breadth-of-perspective screener, are in [Part 2 of the separate page "What are developmental stages?"](developmental-stages-en.html#what-looks-threatening-and-how-one-protects-oneself-changes-with-the-stage).
 
 <details><summary>Sources</summary>
 
@@ -720,7 +720,7 @@ Some research has found that how far similar feelings can be told apart differs 
 
 </div>
 
-Reading the table from top to bottom, the way feelings are distinguished changes from very coarse to discerning fine differences between similar feelings. The descriptions of each stage are also in [Part 2 of the separate page "What are developmental stages?"](developmental-stages.html#感情の言い表し方が段階で変わる) (in Japanese). And in a study in which 53 participants rated, for 14 days, the strongest feelings of each day with nine emotion words, people differed in whether they rated the words for feelings on the same side, pleasant or unpleasant, at different intensities, or lumped them together at similar intensities (Barrett et al., 2001). However, research measuring whether trust itself can be told apart from similar feelings has not yet been found.
+Reading the table from top to bottom, the way feelings are distinguished changes from very coarse to discerning fine differences between similar feelings. The descriptions of each stage are also in [Part 2 of the separate page "What are developmental stages?"](developmental-stages-en.html#how-feelings-are-put-into-words-changes-with-the-stage). And in a study in which 53 participants rated, for 14 days, the strongest feelings of each day with nine emotion words, people differed in whether they rated the words for feelings on the same side, pleasant or unpleasant, at different intensities, or lumped them together at similar intensities (Barrett et al., 2001). However, research measuring whether trust itself can be told apart from similar feelings has not yet been found.
 
 When thinking about the flow of Part 4, pjdhiro said this about what is difficult in this part.
 
@@ -1358,7 +1358,7 @@ At the average levels, this sense of lack begins to turn from creating toward ot
 
 In the healthy direction, the book writes, the type realizes itself by turning toward something objective beyond feeling and imagination, and what it makes becomes objective (pp.166–167). It also writes that inspired creativity can be sustained only within the act of creating (pp.144–145).
 
-It can be read that the same lack may drive creating, and may also turn aside into imagination or leaning on others. The dividing line seems to lie in whether the lack is turned toward outward action or filled inside. This reading is Claude's analogy; Riso and Hudson do not write of the lack as a driving source. What kind of classification the Enneagram is is summarized in "[What is the Enneagram?](enneagram.html)" (in Japanese).
+It can be read that the same lack may drive creating, and may also turn aside into imagination or leaning on others. The dividing line seems to lie in whether the lack is turned toward outward action or filled inside. This reading is Claude's analogy; Riso and Hudson do not write of the lack as a driving source. What kind of classification the Enneagram is is summarized in "[What is the Enneagram?](enneagram-en.html)".
 
 </details>
 
@@ -1455,10 +1455,10 @@ Sources: Mintzberg & Waters (1983) "The Mind of the Strategist(s)", in S. Srivas
 
 <details><summary>More — how development, projects and creation are generally placed</summary>
 
-<a id="ldd-development-nested"></a>The current definitions of project and plan are as follows (translated by Claude). The details are in "[An Introduction to Project Design](susumekata.html#ps-definitions)" (in Japanese).
+<a id="ldd-development-nested"></a>The current definitions of project and plan are as follows (translated by Claude). The details are in "[Project Design Theory: Contents](susumekata-en.html#ps-definitions)".
 
-- [Project](susumekata.html#ps-project): an undertaking with a set beginning and end, aimed at a unique result and the value beyond it. It may also be seen as a way people come together temporarily for it, or as a plan made in advance.
-- [Plan](susumekata.html#ps-plan): thinking out, before acting, what one aims at and the means and order of getting there, and also the content of that thinking. A formalized procedure divided into steps is seen as one form of planning.
+- [Project](susumekata-en.html#ps-project): an undertaking with a set beginning and end, aimed at a unique result and the value beyond it. It may also be seen as a way people come together temporarily for it, or as a plan made in advance.
+- [Plan](susumekata-en.html#ps-plan): thinking out, before acting, what one aims at and the means and order of getting there, and also the content of that thinking. A formalized procedure divided into steps is seen as one form of planning.
 
 Creation, in the dictionary, is "making something new for the first time by one's own ideas or skills" and "God making the universe and all things" (translated by Claude).
 
@@ -1468,7 +1468,7 @@ The three are sometimes placed as if nested. In a product development project, f
 
 <!--REF:Words and dictionaries-->
 
-Sources: (in Japanese) *Dejitaru Daijisen* and *Seisenban Nihon kokugo daijiten*, ["創造 (creation)"](https://kotobank.jp/word/%E5%89%B5%E9%80%A0) (checked against the text on Kotobank, 2026-11-10). The sources for the definitions of project and plan are in the folds of each chapter of [An Introduction to Project Design](susumekata.html#ps-definitions) (in Japanese).
+Sources: (in Japanese) *Dejitaru Daijisen* and *Seisenban Nihon kokugo daijiten*, ["創造 (creation)"](https://kotobank.jp/word/%E5%89%B5%E9%80%A0) (checked against the text on Kotobank, 2026-11-10). The sources for the definitions of project and plan are in the folds of each chapter of [Project Design Theory: Contents](susumekata-en.html#ps-definitions).
 
 </details>
 
@@ -1805,9 +1805,9 @@ Do not use it as a standard for judging, and do not recommend it. First write wh
 |---|---|
 | The drive that moves projects and people, and a way of seeing it | This page |
 | The present state of a person's mind | [People Side of Current State Analysis](psyche-asis-en.html) |
-| Knowing the whole of oneself or an organization from where it breaks | [Knowing the whole through vulnerability](via-vulnerability.html) (in Japanese) |
+| Knowing the whole of oneself or an organization from where it breaks | [Knowing the whole through vulnerability](via-vulnerability-en.html) |
 | The technique of calming the observer's mind | [What is shikan](shikan.html) (in Japanese) |
-| Receiving, sorting and digesting emotions that arise | [What is emotional processing](emotional-processing.html) (in Japanese) |
+| Receiving, sorting and digesting emotions that arise | [What is emotional processing](emotional-processing-en.html) |
 | The definition of Love-Driven Development, how it differs from the names of methods, and where the name came from (chapters of Parts 1, 7 and 8, moved out) | [Definition of Love-Driven Development](ldd-concept-en.html) |
 | What what I want to call Love is and is not, what aspects it has, and how it connects to the driving source of projects (chapters of Part 6, moved out) | [What I Want to Call Love](ldd-love-en.html) |
 | A way of checking the words and numbers one has received, its effects, and the situations where it is useful (chapters of Parts 7 and 8, moved out) | [Arranging the Input](ldd-input-en.html) |
@@ -1943,14 +1943,14 @@ How this year was traveled is laid out in another reader, "[A year of making the
 
 - [Theories and books that influenced pjdhiro](influences-en.html): lines up the theories and books that have influenced pjdhiro (psychology, management, philosophy, literature), with short explanations and pjdhiro's words, to be narrowed down by field or word (under construction).
 - [What is a gravity well?](gravity-well.html) (in Japanese): an explanation of the picture this page uses as an analogy.
-- [Breadth-of-perspective screener](stages-screener.html) (in Japanese): a tool for trying out the work of dividing oneself yourself.
+- [Breadth-of-perspective screener](stages-screener-en.html): a tool for trying out the work of dividing oneself yourself.
 - [How far do the ideas of management studies work?](management-drivers-en.html): looks at each way of thinking in the Part 1 table, by the situations where it works well and the misreadings likely when it is spread as the right answer.
 - [Mintzberg's schools, seen through driving sources and the flow of creation](mintzberg-schools-en.html): looks at the ten schools of strategy formation by what they see as the driving source and through the flow of the five stages of creation.
 - [What Is Psychological Safety](psychological-safety-en.html): looks at what the words psychological safety point to from two viewpoints, defense against anxiety and stages of development.
 - [What is the multiplication of rotations?](rotation-multiplication-en.html): prerequisite knowledge on the imaginary axis and the multiplication of rotation.
 - [What are psychological defense mechanisms?](defense-mechanisms.html) (in Japanese): looks at the mind's moves to protect itself, by what it protects against and how.
 - [What is personality?](personality.html) (in Japanese): what psychology has said about personality (the view that sorts into types and the view that measures traits, and how personality disorders are classified).
-- [What are developmental stages?](developmental-stages.html) (in Japanese): the stages of adult development, and what looks threatening at each stage and how one protects oneself.
+- [What are developmental stages?](developmental-stages-en.html): the stages of adult development, and what looks threatening at each stage and how one protects oneself.
 - [What is anshin?](anshin.html) (in Japanese): follows the word *anshin* (reassurance) in the order of its history.
 - [Peirce's creative love, and abduction](peirce-love-abduction.html) (in Japanese): looks at the main points of Peirce's "evolutionary love" and abduction, and places pjdhiro's view that what I want to call Love resembles Peirce's agapism.
 - [What is Love?](love-history.html) (in Japanese): lines up who called what Love, and when, from the full text of the original sources.

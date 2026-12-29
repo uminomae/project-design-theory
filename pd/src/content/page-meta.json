@@ -51,6 +51,9 @@
   "ai-collab/ai-42days-3.html": [
    "results"
   ],
+  "ai-collab/ai-cherny-12-en.html": [
+   "results"
+  ],
   "ai-collab/ai-cherny-12.html": [
    "results"
   ],
@@ -58,6 +61,9 @@
    "operations"
   ],
   "ai-collab/ai-collab.html": [
+   "operations"
+  ],
+  "ai-collab/ai-comprehension-debt-en.html": [
    "operations"
   ],
   "ai-collab/ai-comprehension-debt.html": [
@@ -87,6 +93,9 @@
   "reader/acceptance.html": [
    "class"
   ],
+  "reader/agile-en.html": [
+   "class"
+  ],
   "reader/agile.html": [
    "class"
   ],
@@ -100,6 +109,9 @@
    "class"
   ],
   "reader/anxiety.html": [
+   "class"
+  ],
+  "reader/asis-tobe-loops-en.html": [
    "class"
   ],
   "reader/asis-tobe-loops.html": [
@@ -138,6 +150,9 @@
   "reader/cognitive-surrender.html": [
    "class"
   ],
+  "reader/compassion-en.html": [
+   "class"
+  ],
   "reader/compassion.html": [
    "class"
   ],
@@ -148,6 +163,9 @@
    "class"
   ],
   "reader/comprehension-debt.html": [
+   "class"
+  ],
+  "reader/conflict-en.html": [
    "class"
   ],
   "reader/conflict.html": [
@@ -195,14 +213,23 @@
   "reader/debt.html": [
    "class"
   ],
+  "reader/decision-circle-en.html": [
+   "class"
+  ],
   "reader/decision-circle.html": [
    "class"
+  ],
+  "reader/decision-guide-en.html": [
+   "operations"
   ],
   "reader/decision-guide.html": [
    "operations"
   ],
   "reader/decision-making.html": [
    "class"
+  ],
+  "reader/decision-stopping-en.html": [
+   "interface"
   ],
   "reader/decision-stopping.html": [
    "interface"
@@ -217,6 +244,9 @@
    "class"
   ],
   "reader/development.html": [
+   "class"
+  ],
+  "reader/developmental-stages-en.html": [
    "class"
   ],
   "reader/developmental-stages.html": [
@@ -240,8 +270,17 @@
   "reader/emotion.html": [
    "class"
   ],
+  "reader/emotional-contagion-en.html": [
+   "class"
+  ],
   "reader/emotional-contagion.html": [
    "class"
+  ],
+  "reader/emotional-processing-en.html": [
+   "class"
+  ],
+  "reader/emotional-processing-mine-en.html": [
+   "operations"
   ],
   "reader/emotional-processing-mine.html": [
    "operations"
@@ -249,10 +288,16 @@
   "reader/emotional-processing.html": [
    "class"
   ],
+  "reader/empathy-interpersonal-en.html": [
+   "interface"
+  ],
   "reader/empathy-interpersonal.html": [
    "interface"
   ],
   "reader/empathy.html": [
+   "class"
+  ],
+  "reader/enneagram-en.html": [
    "class"
   ],
   "reader/enneagram.html": [
@@ -312,6 +357,12 @@
   "reader/influences.html": [
    "instances"
   ],
+  "reader/information-processing-en.html": [
+   "class"
+  ],
+  "reader/information-processing-patterns-en.html": [
+   "class"
+  ],
   "reader/information-processing-patterns.html": [
    "class"
   ],
@@ -330,8 +381,14 @@
   "reader/intelligence-structure.html": [
    "class"
   ],
+  "reader/interpersonal-abilities-en.html": [
+   "interface"
+  ],
   "reader/interpersonal-abilities.html": [
    "interface"
+  ],
+  "reader/interpretation-en.html": [
+   "class"
   ],
   "reader/interpretation.html": [
    "class"
@@ -361,6 +418,9 @@
    "results"
   ],
   "reader/knowledge-boundaries.html": [
+   "class"
+  ],
+  "reader/knowledge-trust-en.html": [
    "class"
   ],
   "reader/knowledge-trust.html": [
@@ -444,8 +504,14 @@
   "reader/ldd-viewpoints.html": [
    "class"
   ],
+  "reader/leadership-en.html": [
+   "class"
+  ],
   "reader/leadership.html": [
    "class"
+  ],
+  "reader/letting-design-en.html": [
+   "operations"
   ],
   "reader/letting-design.html": [
    "operations"
@@ -489,10 +555,16 @@
   "reader/material-checklist.html": [
    "tests"
   ],
+  "reader/meeting-en.html": [
+   "class"
+  ],
   "reader/meeting.html": [
    "class"
   ],
   "reader/metacognition.html": [
+   "class"
+  ],
+  "reader/metadesign-en.html": [
    "class"
   ],
   "reader/metadesign-names-en.html": [
@@ -504,14 +576,23 @@
   "reader/metadesign.html": [
    "class"
   ],
+  "reader/method-conditions-en.html": [
+   "tests"
+  ],
   "reader/method-conditions.html": [
    "tests"
+  ],
+  "reader/method-design-en.html": [
+   "operations"
   ],
   "reader/method-design.html": [
    "operations"
   ],
   "reader/method-frameworks.html": [
    "tests"
+  ],
+  "reader/method-stages-en.html": [
+   "operations"
   ],
   "reader/method-stages.html": [
    "operations"
@@ -535,6 +616,9 @@
    "class"
   ],
   "reader/negotiation.html": [
+   "class"
+  ],
+  "reader/nemawashi-en.html": [
    "class"
   ],
   "reader/nemawashi.html": [
@@ -615,6 +699,9 @@
   "reader/psychological-safety-en.html": [
    "class"
   ],
+  "reader/psychological-safety-interpersonal-en.html": [
+   "interface"
+  ],
   "reader/psychological-safety-interpersonal.html": [
    "interface"
   ],
@@ -684,6 +771,9 @@
   "reader/shikan.html": [
    "class"
   ],
+  "reader/signal-en.html": [
+   "class"
+  ],
   "reader/signal.html": [
    "class"
   ],
@@ -723,6 +813,9 @@
   "reader/stage-descriptions.html": [
    "class"
   ],
+  "reader/stages-defense-en.html": [
+   "interface"
+  ],
   "reader/stages-defense.html": [
    "interface"
   ],
@@ -735,17 +828,29 @@
   "reader/subtraction-kinds.html": [
    "class"
   ],
+  "reader/surrounding-power-en.html": [
+   "class"
+  ],
   "reader/surrounding-power.html": [
    "class"
   ],
   "reader/survival-trust-signals.html": [
    "class"
   ],
+  "reader/susumekata-en.html": [
+   "class"
+  ],
   "reader/susumekata.html": [
+   "class"
+  ],
+  "reader/symbolic-processing-en.html": [
    "class"
   ],
   "reader/symbolic-processing.html": [
    "class"
+  ],
+  "reader/talent-management-en.html": [
+   "results"
   ],
   "reader/talent-management.html": [
    "results"
@@ -768,6 +873,9 @@
   "reader/to-james.html": [
    "instances"
   ],
+  "reader/trust-interpersonal-en.html": [
+   "interface"
+  ],
   "reader/trust-interpersonal.html": [
    "interface"
   ],
@@ -780,13 +888,22 @@
   "reader/unconscious.html": [
    "class"
   ],
+  "reader/unmeasured-abilities-en.html": [
+   "class"
+  ],
   "reader/unmeasured-abilities.html": [
    "class"
   ],
   "reader/unsupported-ability-models.html": [
    "class"
   ],
+  "reader/value-en.html": [
+   "class"
+  ],
   "reader/value.html": [
+   "class"
+  ],
+  "reader/via-vulnerability-en.html": [
    "class"
   ],
   "reader/via-vulnerability.html": [
@@ -797,6 +914,12 @@
   ],
   "reader/vibe-to-code.html": [
    "results"
+  ],
+  "reader/vulnerability-en.html": [
+   "class"
+  ],
+  "reader/vulnerability-questions-en.html": [
+   "operations"
   ],
   "reader/vulnerability-questions.html": [
    "operations"

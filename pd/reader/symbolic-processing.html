@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 symbolic-processing-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -39,6 +40,8 @@
     <meta name="pd-dita-note" content="機械：一つだけ：概念ページの章の順（多くが工事中）。台帳に載る">
     <title>記号情報処理とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/symbolic-processing.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/symbolic-processing.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/symbolic-processing-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="このサイトが、広い意味の情報処理のうち、言葉・数・図のような記号の面を主に見た側面を、記号情報処理と呼ぶときの概念ページ（工事中・骨組みだけ）。感情処理と対になる。入力はメッセージ、処理は解読・解釈・符号化、出力はメッセージ。">
@@ -91,6 +94,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="symbolic-processing.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="symbolic-processing-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -108,7 +115,7 @@
                 注記：まだ途中のページです。🚧 の章は、工事中です。
             </div>
             <header class="reader-hero">
-                <h1>記号情報処理とは <span class="reader-version" data-reader-version="1.015" title="版。直すたびに 0.001 上がります">ver. 1.015</span></h1>
+                <h1>記号情報処理とは <span class="reader-version" data-reader-version="1.016" title="版。直すたびに 0.001 上がります">ver. 1.016</span></h1>
                 <p class="reader-subtitle">感情処理と対になる、記号の面を主に見た情報処理</p>
             </header>
             <article class="reader-article prose-block">

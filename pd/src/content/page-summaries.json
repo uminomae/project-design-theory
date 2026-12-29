@@ -104,7 +104,24 @@
      "label": "注意",
      "text": "一つの repo の一事例です。12 項目を repo に当てた読みと、四つの分け方は、Claude のものです。Cherny は、誰にでも合う一つのやり方は無い、と断っています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "AI Collaboration Status Test: A One-Person Repo Against the 12 Ways Boris Cherny, Creator of Claude Code, Uses It",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When the present way of using Claude Code that Boris Cherny wrote about is held, item by item, against a repo of one person and an AI, what is already there, what can be copied, and what is better not copied?"
+     },
+     {
+      "label": "Current answer",
+      "text": "For many items, something facing the same way was already there, such as documents of principles and steps for checking on screen. What was lacking was a means of finding places left unfixed that do not show on screen, a system for looking regularly at what piles up, and a review of how much procedure has to be read. These three were adopted. Running everything in the cloud, and leaving even approval to AI, were not copied. This is because some material exists only on the local machine, and because this is a repo where a person decides whether to publish. Whether the three that were adopted reduce errors has not been measured yet."
+     },
+     {
+      "label": "Note",
+      "text": "This is one case, from one repo. The reading that holds the 12 items against the repo, and the division into four, are Claude's. Cherny notes that there is no one way that suits everyone."
+     }
+    ]
+   }
   },
   "ai-collab/ai-collab.html": {
    "title": "AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方",
@@ -166,7 +183,24 @@
      "label": "注意",
      "text": "pjdhiro の実践の一事例です。負債の形での読み直しは、Claude の読みです。引用のカードが pjdhiro の言葉です。本人の見方をまとめた文は、文末で本人の見方だと分かるように書き、ほかの文は Claude が書いています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "AI and Comprehension Debt: See as a Whole Where to Borrow and Where to Repay",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When we team up with AI and make things fast, how should we carry the gap that opens when understanding cannot keep up with the speed of making (comprehension debt)?"
+     },
+     {
+      "label": "Current answer",
+      "text": "With comprehension debt, one looks at the balance of the whole: where to borrow and move ahead, and where to repay. On this site, pjdhiro writes the core of the theory and repays understanding there. The periphery is left to AI, and the work moves ahead with that part still borrowed. The power to repay is increased with rules and mechanisms that guide the AI (a harness). The part that cannot be repaid is marked as under construction, or placed in a layer that only AI reads (such as summaries for machines)."
+     },
+     {
+      "label": "Note",
+      "text": "This is one case from pjdhiro's practice. Rereading it in the form of debt is Claude's reading. The quoted cards are pjdhiro's words. Sentences that summarize pjdhiro's views are worded so that this is clear, and the other sentences are written by Claude."
+     }
+    ]
+   }
   },
   "ai-collab/ai-kabeuchi-self.html": {
    "title": "AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする",
@@ -548,7 +582,22 @@
     {
      "text": "国語辞典の「能力」は、物事を成し遂げることのできる力です。例には「能力を備える」「能力を発揮する」が挙がっています。百科事典の一つは、個人の中に形成されるもの、と説明しています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Contents: Abilities",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "How far into the mind and the body, besides the head, does what people \"can do\" extend? How much of it is what tests have measured?"
+     },
+     {
+      "text": "This page is a list of modules that have to do with abilities. What has been counted as cognitive ability (the working of \"thinking\", and intelligence, which has been measured as the differences between people in it) is one part of abilities. Among the names of abilities there are also stances of the mind, powers of the body, and abilities for relating to people. Each page can be read on its own. For pages not yet written, only the title and the question are placed here, without a link."
+     },
+     {
+      "text": "In a Japanese dictionary, nōryoku (ability) is the power to be able to accomplish things. Its examples include \"to be equipped with ability\" and \"to show one's ability\" (translated by Claude). One encyclopedia explains it as something formed within the individual."
+     }
+    ]
+   }
   },
   "reader/about.html": {
    "title": "このサイトの目次",
@@ -612,7 +661,20 @@
      "label": "今の答え",
      "text": "アジャイルは、一つの手法の名ではありません。2001 年に、XP・スクラムなどの軽量の開発手法の提唱者たちが集まり、共通の価値を「アジャイルソフトウェア開発宣言」にまとめたときに、まとめて名乗った名です。宣言は、計画に従うことにも価値を認めながら、変化への対応により価値を置く、と書きました。 代表の手法のスクラムの名は、ラグビーのスクラムから来ています。スクラムを作ったケン・シュエイバー（Ken Schwaber）は、1995 年に発表した論文で、竹内と野中の 1986 年の論文を挙げ、ラグビーのスクラムにちなんで自分たちの進め方をスクラムと呼ぶ、と書いています。竹内と野中の論文は、ソフトウェアでなく、日米の会社の新しい製品の開発を、ラグビーのたとえで書いたものでした。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Agile?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What does agile refer to, and where did the word come from?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Agile is not the name of one method. It is the name that advocates of lightweight development methods such as XP and Scrum took together in 2001, when they gathered and put their shared values into the \"Manifesto for Agile Software Development\". The manifesto wrote that, while there is value in following a plan, more value is placed on responding to change. The name of its representative method, Scrum, comes from the scrum in rugby. Ken Schwaber, who made Scrum, cites the 1986 paper by Takeuchi and Nonaka in a paper presented in 1995, and writes that they call their own way of proceeding Scrum after the scrum in rugby. The paper by Takeuchi and Nonaka was not about software; it described the development of new products at Japanese and American companies through an analogy with rugby."
+     }
+    ]
+   }
   },
   "reader/ai-society.html": {
    "title": "AI 社会への変わり目の目次",
@@ -742,7 +804,23 @@
      "label": "今の答え",
      "text": "することは、概念定義（それは何か、何を持つか）と、関係記述（二つがどう関わるか）の二つにまとまります。二つをくり返すと、線が集まる所が見えてきます。それを手がかりに、しっくりくるものを上に置きます。指し示せない所やつなげない所に当たったら、それが何かを分かる所へ戻ります。何を指し示し、どうつなぐかを変えると、できるデザインフローが変わります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "How the Project Design Flow Is Made",
+    "overview": [
+     {
+      "text": "This page deals with how the project design flow is made. From here on, it is called “how the design flow is made” for short. Of the three kinds of design on this site, it corresponds to the top one, 3 (how the design flow is made)."
+     },
+     {
+      "label": "Question",
+      "text": "This site's HOME has a diagram called the “design flow” (in Japanese), which draws the flow of project design. How, then, was this diagram itself made? And what does one change when one changes the way of making it?"
+     },
+     {
+      "label": "Current answer",
+      "text": "What one does comes down to two things: defining concepts (what is it, and what does it have?) and describing relations (how do two things bear on each other?). As the two are repeated, the places where lines meet come into view. With these as a clue, what feels right is put on top. On reaching something that cannot be pointed out or cannot be connected, one goes back to where one can understand what it is. When what is pointed out and how it is connected change, the design flow that results changes."
+     }
+    ]
+   }
   },
   "reader/beauty.html": {
    "title": "美とは",
@@ -954,7 +1032,28 @@
     {
      "text": "思考と知能が、どう並べて扱われてきたかは、「頭の能力の、まだ測られていない所」で見ています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Contents: Cognitive Abilities",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "How has what is counted as cognitive ability been divided up until now? Which ways of dividing it have stood the test of time and are trusted today, and what has not yet been measured?"
+     },
+     {
+      "text": "This page is a guide to the pages within \"Contents: Abilities\" that look at what has been counted as cognitive ability. The question of this page arose from the following view of pjdhiro's, in a conversation about how to sort out the abilities of thinking. The answers are written on each of the pages lined up here, by Claude from reading the original sources."
+     },
+     {
+      "text": "pjdhiro's view (translated by Claude): The classifications used in intelligence tests have been building up trust too. Those also look like they could be a useful reference."
+     },
+     {
+      "text": "Thinking (the working called \"to think\") and intelligence (what has been measured as the differences between people that show in that working) overlap, but they are not the same thing."
+     },
+     {
+      "text": "How thinking and intelligence have been treated side by side is looked at in \"What Has Not Yet Been Measured in Cognitive Abilities\"."
+     }
+    ]
+   }
   },
   "reader/cognitive-surrender.html": {
    "title": "認知の降伏とは",
@@ -988,7 +1087,20 @@
      "label": "今の答え",
      "text": "どちらも、苦しみに心を動かされ、それを和らげようとする所で重なります。仏教の論書は、苦を抜くことに、楽を与えることを並べ、すべての生きものへ広げようとします（これまでの言われ方）。心理学には、助けたいと思わせる感情と見る論や、自分にも向けられると見る論があります。このサイトは、両方にまたがる形で、一旦の定義を置いています。（一旦の定義）"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Compassion?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What does the word jihi refer to? Where do the jihi spoken of in Buddhism and what psychology calls compassion overlap, and where do they differ?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The two overlap in being moved by suffering and trying to relieve it. Buddhist treatises place giving ease beside removing suffering, and try to extend it to all living things (how it has been described). In psychology there are theories that see compassion as an emotion that makes one want to help, and theories that see it as something that can also be directed at oneself. This site places a provisional definition in a form that spans both. (Provisional definition)"
+     }
+    ]
+   }
   },
   "reader/competency-frameworks.html": {
    "title": "公的な能力の枠組みで測った、このサイトの範囲",
@@ -1085,7 +1197,20 @@
      "label": "今の答え",
      "text": "葛藤は、逆を向く動きが同時に働いて、どちらにも決まらずにいる状態です（一旦の定義）。心の中の葛藤と、人と人の対立は、同じ形をしています。人が置いた場が、相手の心の中に葛藤を生むことがあります。心の中で片づかないものが、人との対立として表に出ることもある、とこのページは見立てています（二つを照らし合わせると）。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Conflict?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What is conflict, and how are conflict within the mind and opposition between people connected?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Conflict is a state in which movements in opposite directions work at the same time and nothing is settled either way (provisional definition). Conflict within the mind and opposition between people have the same form. A situation that one person sets up can give rise to conflict within another person's mind. This page's reading is that what is not settled within the mind can also come out as opposition with other people (setting the two side by side)."
+     }
+    ]
+   }
   },
   "reader/consciousness-hypothesis.html": {
    "title": "心と身体の間の仮説",
@@ -1337,7 +1462,20 @@
      "label": "今の答え",
      "text": "仮案１では、人に見えているものを円の横軸に落ちた影、見えていないものを縦の成分とたとえます。決めると、影が残り、縦の成分は捨てられます。違和感は、捨てることになる量を知らせている、と置いてみます。 意思決定という語の意味と研究は「意思決定とは」にあります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Seeing the Act of Deciding with a Circle and Two Axes (Provisional Idea 1)",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What does the sense of something being off, felt when deciding, tell us?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Provisional Idea 1 likens what people can see to the shadow that falls on the horizontal axis of a circle, and what they cannot see to the vertical component. When one decides, the shadow remains and the vertical component is thrown away. The idea tries supposing that the sense of something being off tells us the amount that will be thrown away. The meaning of the term decision-making and the research on it are in \"What Is Decision-Making\" (in Japanese)."
+     }
+    ]
+   }
   },
   "reader/decision-guide.html": {
    "title": "意思決定のやり方",
@@ -1354,7 +1492,20 @@
      "label": "今の答え",
      "text": "はじめに、自分をそろえ、波が立ったことに気づき、それを分けます。受け取った言葉と相手を見て、多軸の価値に当て、残る違和感を見ます。そのあとで決め、動いて、また受けます。 意思決定という語が何を指すかは「意思決定とは」にあります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "How to Make a Decision",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When deciding one thing, what does one do, and in what order?"
+     },
+     {
+      "label": "Current answer",
+      "text": "First, settle oneself, notice that a wave has risen, and separate it. Look at the words received and at the other person, hold what was seen against values on many axes, and look at any remaining sense that something is off. After that, decide, act, and take in what comes back. What the word decision-making points to is in \"What Is Decision-Making\" (in Japanese)."
+     }
+    ]
+   }
   },
   "reader/decision-making.html": {
    "title": "意思決定とは",
@@ -1388,7 +1539,20 @@
      "label": "今の答え",
      "text": "見るのを止める所には、求める水準に届いたとき、状況の型を見分けたとき、制約が全部外れたとき、という答えがあります。決めたと言える所と、見直す所にも、論ごとの答えがあります。 違和感をいつまで持つかは、五つとも空きです。このサイトでは、状況によって変わり、正解の無い所と見ています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "When to Stop Looking, Decide, and Revisit: Five Theories of Decision-Making",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When deciding, when does one stop looking, when does one say it has been decided, and when does one revisit it?"
+     },
+     {
+      "label": "Current answer",
+      "text": "On where to stop looking, there are these answers: when the level one asks for has been reached, when the type of situation has been recognized, and when all the constraints have been removed. On where one can say it has been decided, and on where to revisit, there are also answers that differ by theory. How long to hold the sense that something is off is empty in all five. This site sees it as something that changes with the situation and has no right answer."
+     }
+    ]
+   }
   },
   "reader/defense-mechanisms.html": {
    "title": "心理的防衛機制とは",
@@ -1549,7 +1713,20 @@
      "label": "今の答え",
      "text": "成人の発達の研究は、段階を、何を対象として見られ、何の中から見ているかの違いとして書いてきました（オファロン・クック＝グロイター）。自分をどこまで対象として見られるかという点で、段階はメタ認知とはで見ている、自分の考えや感情を対象として見る働きと重なる、と読めます（Claude の読み）。同じ言葉が人によって違って届くわけの一つは、受け取る人のこの段階の違いにありそうです。pjdhiro は、段階を、扱える細部と複雑さが人によって違う情報処理系のようなもので、ゼロの位置や大まかな動きは同じものになりそう、と見ています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Are Developmental Stages?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Why is the same word taken in such completely different senses by different people?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Research on adult development has written of stages as differences in what one can look at as an object, and from inside what one is looking (O'Fallon, Cook-Greuter). In how far one can look at oneself as an object, the stages can be read as overlapping with the working looked at in What Is Metacognition (in Japanese), that of looking at one's own thoughts and feelings as objects (Claude's reading). One reason the same word arrives differently from person to person seems to lie in this difference of stage in the person receiving it. pjdhiro sees stages as something like information processing systems in which the detail and complexity that can be handled differ from person to person, while the position of zero and the rough movement seem likely to be the same."
+     }
+    ]
+   }
   },
   "reader/dita.html": {
    "title": "DITA とは",
@@ -1676,7 +1853,20 @@
      "label": "今の答え",
      "text": "ある人の感情が、自然に、多くは意識の外で、別の人に移ることです。pjdhiro は、これを感情処理の入力の段に置き、コミュニケーションの最初の入り口と書いています。（一旦の定義）"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Emotional Contagion?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What does this site mean by emotional contagion?"
+     },
+     {
+      "label": "Current answer",
+      "text": "It is one person's emotion passing to another person naturally, mostly outside awareness. pjdhiro places this at the input stage of emotional processing, and writes of it as the first entrance to communication. (provisional definition)"
+     }
+    ]
+   }
   },
   "reader/emotional-processing-mine.html": {
    "title": "感情処理のプロセス",
@@ -1693,7 +1883,20 @@
      "label": "今の答え",
      "text": "pjdhiro の論では、入力で、整え、気づき、相手から受け取ります。処理で、分けて知り、受け容れて抱え、消化します。出力で、渡します。処理しきれないものは、溜まったり漏れたりします。 これは構造の順序で、行動の手順とは別に見ます。同じ所を、止観で通る人も、ほかの行動で通る人もいるからです。 このページは「感情処理とは」と二つで一組です。向こうに語の定義と、流れの要素の解説を置いています。この論に基づく現場の一事例が、「心の現状分析手法（私の場合）」です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "The Process of Emotional Processing",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "From taking in an emotion that has arisen to passing it on, what things happen in the mind, and in what order?"
+     },
+     {
+      "label": "Current answer",
+      "text": "In pjdhiro's theory, in the input one settles oneself, notices, and receives from the other person. In the processing one divides and knows, accepts and holds, and digests. In the output one passes on. What cannot be fully processed accumulates or leaks. This is the order of the structure, and it is looked at separately from steps of action. This is because some people pass through the same place by shikan, and others by other actions. This page forms a pair with \"What Is Emotional Processing?\". The definition of the term and the explanation of the elements of the flow are placed there. One case in practice, based on this theory, is \"People Side of Current State Analysis: Five Views of the Mind\"."
+     }
+    ]
+   }
   },
   "reader/emotional-processing.html": {
    "title": "感情処理とは",
@@ -1710,7 +1913,20 @@
      "label": "今の答え",
      "text": "感情処理は、感情が湧く入力から出力までの、変換の流れです。感じたり、気づいて名づけたりするうちに、受けたものは形を変えて、言葉やふるまいとして外へ出ます。そのうち、ほかの体験や行動が妨げられない所まで収めていくものを、このページでは、望まれる感情処理と呼び分けます。心理学の研究では、この過程の全体を指すことも、感情を理解しようとする働きのような一部を指すこともあります。 このサイトでは、pjdhiro の整理に沿って、人から移ってくる感情を受け取る所から、解釈と慈悲を渡す所までを指して使います（このサイトでの使い方）。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Emotional Processing?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "In emotional processing, what is received, what is done, and what is passed on?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Emotional processing is a flow of transformation, from the input in which emotion arises to the output. In the course of being felt, noticed and named, what was received changes form and goes out as words and behavior. Within this, the kind that settles the emotion to the point where other experiences and behavior are not disrupted is called, on this page, desired emotional processing, to tell it apart. In psychological research, the term sometimes points to the whole of this process and sometimes to a part of it, such as the working of trying to understand one's emotions. On this site, following pjdhiro's arrangement, the term is used for everything from receiving the emotions that pass over from other people to passing on interpretation and compassion (how the term is used on this site)."
+     }
+    ]
+   }
   },
   "reader/empathy-interpersonal.html": {
    "title": "共感を、人間関係のスキルにつなぐ",
@@ -1727,7 +1943,20 @@
      "label": "今の答え",
      "text": "「共感とは」は、共感を、相手の気持ちを見たり思い描いたりして、相手と同じ形の気持ちを持ち、それが相手から来たと分かっている状態、と一旦置いています。相手の気持ちを感じ取る側から書かれた定義です。人間関係のスキルのやりとりでは、届ける側も受け取る側も、相手の気持ちを感じ取ります。 当たり方は、段によって違います。はじめの段には、表情や声や姿勢を通って気持ちがうつる、情動伝染が当たります。受け取る人が読む段には、相手の心の状態を推し量る心の理論と視点取得と、段階ごとに共感がどう受け取られうるかの表が当たります。相手が判定する段には、同じ出来事に同じ語が違う意味で当てられる、誤解の章が当たります。 空いているのは、信頼の段です。「共感とは」には、信頼の語が出てきません。共感が信頼にどうつながるのかは、このページでなく「共感とは」の側で育てる問いとして置きます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Reading Empathy Through the Four Stages of Interpersonal Skills",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "At which stages of interpersonal skills can what is written in the concept page \"What Is Empathy\" be used?"
+     },
+     {
+      "label": "Current answer",
+      "text": "\"What Is Empathy\" provisionally places empathy as the state in which, by seeing or imagining the other person's feelings, one has feelings of the same form as the other person's, and knows that they came from the other person. It is a definition written from the side that senses the other person's feelings. In the interactions of interpersonal skills, both the side that delivers and the side that receives sense the other person's feelings. How it applies differs by stage. At the first stage, what applies is emotional contagion, in which feelings pass over through facial expression, voice and posture. At the stage in which the person receiving reads, what applies is theory of mind and perspective-taking, which infer the other person's state of mind, and the table of how empathy may be received at each stage of development. At the stage in which the other person judges, what applies is the chapter on misunderstandings, in which the same term is applied to the same event with different meanings. What is empty is the stage of trust. The word trust does not appear in \"What Is Empathy\". How empathy links to trust is placed as a question to be developed not on this page but on the side of \"What Is Empathy\"."
+     }
+    ]
+   }
   },
   "reader/empathy.html": {
    "title": "共感とは",
@@ -1779,7 +2008,20 @@
      "label": "今の答え",
      "text": "エニアグラムは、人の性格を九つの型で描く類型です。どの型にも、根の恐れと根の願いがあり、強みと「囚われ」があります。エニアグラム研究所は、囚われを、自分の本質とのつながりを失った痛みに、感情の面で対処するやり方だと説明しています。リソとハドソンは、型の中に健全さの九つのレベルを置きました。パーソナリティ障害の型と対応させる見方はナランホのころからあり、数で調べた研究もあります。ただし、対応は一対一ではなく、確かめた研究はまだ少ないです。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is the Enneagram?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What kind of typology is the Enneagram, and how does it describe personality?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The Enneagram is a typology that describes people's personality with nine types. Every type has a root fear and a root desire, and has strengths and a \"passion\", something by which one is caught. The Enneagram Institute explains the passion as a way of dealing, on the side of emotion, with the pain of having lost the connection with one's own essence. Riso and Hudson placed nine levels of health within each type. The view that matches the types with the types of personality disorders has existed since the time of Naranjo, and there is also research that examined it with numbers. The match is not one to one, however, and there is still little research that has checked it."
+     }
+    ]
+   }
   },
   "reader/euler-formula.html": {
    "title": "オイラーの式とは",
@@ -2307,7 +2549,20 @@
      "label": "今ある手がかり",
      "text": "今は、記号の面からの読み方を三つ、同じ重さで並べています。このサイトの記号情報処理（解読・解釈・符号化）、ソフトウェアのデザインパターン、認知科学の記号処理です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Design Patterns of Information Processing",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What patterns are there in information processing, and seen from the side of symbols, what is each of them doing?"
+     },
+     {
+      "label": "Clues so far",
+      "text": "For now, three ways of reading from the side of symbols are lined up with the same weight: this site's symbolic information processing (decoding, interpretation, encoding), the design patterns of software, and the symbol processing of cognitive science."
+     }
+    ]
+   }
   },
   "reader/information-processing.html": {
    "title": "情報処理とは",
@@ -2324,7 +2579,20 @@
      "label": "今の答え",
      "text": "このサイトでは、情報処理を、信号を受けて、解き、ほかの形に変えて渡すことと置きます。信号は広い意味で使い、神経伝達物質やホルモン、神経の働き、視覚や聴覚の情報を伝える信号も含みます。情報処理には、記号情報処理と感情処理の二つの側面があります（一旦の定義）。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Information Processing?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Information processing, as this site uses the term, is receiving what, doing what, and passing on what?"
+     },
+     {
+      "label": "Current answer",
+      "text": "This site takes information processing to be receiving a signal, decoding it, changing it into another form and passing it on. Signal is used in a broad sense, and includes neurotransmitters and hormones, the workings of the nerves, and the signals that carry visual and auditory information. Information processing has two aspects, symbolic information processing and emotional processing (provisional definition)."
+     }
+    ]
+   }
   },
   "reader/inseparable-abilities.html": {
    "title": "能力とは：思考・心理・身体知が分けられないところ",
@@ -2421,7 +2689,23 @@
      "label": "今の答え",
      "text": "人と関わる力は、百年ほどのあいだに、少なくとも四つの見方で研究されてきました。一つ目は、頭の知能の一つとしてです。1920 年に心理学者のソーンダイクが社会的知能を知能の一つとして置きましたが、テストで測ると、言葉や一般の知能と分けにくい結果が多く出ました。二つ目は、感情を読んで使う知能としてです。1990 年に情動知能が、社会的知能の一部として定められました。三つ目は、技能と性格の特性としてです。学校と職場の枠組みが、共感・関係を築く力・協力のような名前を付けました。四つ目は、一人でなく集まりの性質としてです。2010 年には、集まりの成績に共通して現れる因子が報告され、2021 年の分析し直しでは、それを最も強く予測したのは集まりの協働の過程でした。人間関係のスキルの一旦の定義の四つの段（関係が内容を枠づける・受け取る人が読む・相手が、関係と時間の中で判定する・信頼が生まれる）で読み直すと、はじめの二つの段には、どの見方も触れていました。相手が判定する段は、情動知能に近い記述があるだけでした。信頼の段では、OECD が、人を信じる度合いを一人ずつ測っていました。信頼に値することを、その語で力として書いた原典は、このページで読んだ範囲には見当たりませんでした。 頭の知能の一つとして：社会的知能：名付けと、測る試みの百年です。 感情を読んで使う知能として：情動知能：社会的知能の一部として定められました。 比べる量でなく、持っている知識として：知能の語の、もう一つの意味からの見方です。 技能と性格の特性として：学校と職場の枠組み：社会情動的学習と、性格の特性の枠組みです。 一人の力から、集まりの性質へ：集団の知能と、場の話です。 相手の心を推し量る働き：心の理論・視点取得・共感のページへの道案内です。 並べて見えること：四つの見方を、人間関係のスキルの四つの問いで読み直します。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Connecting Research on Abilities for Relating to People with Interpersonal Skills",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "How have abilities for relating to people been divided, and how have they been studied, until now?"
+     },
+     {
+      "text": "Interpersonal skills is an everyday term. Outside research has measured such things under separate names, such as social intelligence, emotional intelligence, relationship skills and collective intelligence. When this site refers to them together, it says abilities for relating to people. The two point to the same place, but their contents do not match completely. Interpersonal skills are provisionally defined in \"What Are Interpersonal Skills?\". This page rereads outside research by turning the four stages of the provisional definition into questions, and shows in a table where the two overlap and where there are gaps."
+     },
+     {
+      "label": "Current answer",
+      "text": "Over about a hundred years, abilities for relating to people have been studied from at least four views. The first is as one of the intelligences of the head. In 1920 the psychologist Thorndike placed social intelligence as one kind of intelligence, but when it was measured by tests, many results came out in which it was hard to separate from verbal or general intelligence. The second is as an intelligence that reads and uses emotions. In 1990 emotional intelligence was defined as a part of social intelligence. The third is as skills and personality traits. Frameworks for schools and workplaces gave names such as empathy, the ability to build relationships, and cooperation. The fourth is as a property not of one person but of a group. In 2010 a factor that appears in common across the performance of groups was reported, and in a reanalysis in 2021 what predicted it most strongly was the process of collaboration in the group. When these are reread by the four stages of the provisional definition of interpersonal skills (the relationship frames the content; the person receiving reads; the other person judges, within the relationship and time; trust comes into being), every view touched on the first two stages. For the stage in which the other person judges, there were only descriptions close to it in emotional intelligence. At the stage of trust, the OECD measured, person by person, how far one trusts others. Within what was read for this page, no original source was found that wrote of being worthy of trust, in that word, as an ability. As one of the intelligences of the head: social intelligence: the naming, and a hundred years of attempts to measure it. As an intelligence that reads and uses emotions: emotional intelligence: it was defined as a part of social intelligence. Not as a quantity to compare, but as knowledge a person has: a view from another meaning of the word intelligence. As skills and personality traits: frameworks for schools and workplaces: social and emotional learning, and a framework of personality traits. From one person's ability to a property of groups: collective intelligence, and the setting. The working of inferring another person's mind: a signpost to the pages on theory of mind, perspective taking and empathy. What comes into view when they are lined up: the four views are reread through the four questions of interpersonal skills."
+     }
+    ]
+   }
   },
   "reader/interpersonal-skills.html": {
    "title": "人間関係のスキルの目次",
@@ -2434,7 +2718,16 @@
      "text": "人間関係のスキル（人と付き合い、関わり合うときに要る力）を扱うページの目次。概念ページ「人間関係のスキルとは」が挙げる、なぜ重要かの例（話が通じないときの感情の側面・心の守り・言葉の届き方・知識と信頼・信頼と安心）で括り、それぞれを扱うページへ案内する。"
     }
    ],
-   "from": "description"
+   "from": "description",
+   "en": {
+    "title": "Contents: Interpersonal Skills",
+    "overview": [
+     {
+      "text": "A contents page for the pages that deal with interpersonal skills (the abilities needed when getting along with people and dealing with one another). It groups them by the examples of why the skills matter given in the concept page \"What Are Interpersonal Skills?\" (the side of emotion when talk does not get through, t…"
+     }
+    ],
+    "from": "description"
+   }
   },
   "reader/interpretation.html": {
    "title": "解釈とは",
@@ -2451,7 +2744,20 @@
      "label": "今の答え",
      "text": "pjdhiro は、感情処理の出力を、解釈と慈悲の二つの語で書いています。解釈はその一つです。何を渡すかの一旦の定義は、工事中です。（一旦の定義）"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Interpretation?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "On this site, what does the output of emotional processing called interpretation refer to?"
+     },
+     {
+      "label": "Current answer",
+      "text": "pjdhiro writes of the output of emotional processing with two terms, interpretation and compassion. Interpretation is one of them. The provisional definition of what it passes on is under construction. (provisional definition)"
+     }
+    ]
+   }
   },
   "reader/intrinsic-motivation-misreadings.html": {
    "title": "内発的動機の誤解を、欠けの駆動につなぐ",
@@ -2678,7 +2984,20 @@
      "label": "今の答え",
      "text": "知への信頼は、知識が人から人へ伝わるときに、受け取る人が伝える人を信じ、伝える人がその信頼に値する、という関係です。哲学では、人に頼って信じることが合理的な信じ方の一つの形として論じられ、受け取る人が信頼することと、伝える人が信頼に値することの、両方が要るとされてきました。心理療法の研究では、受け取る側の構えとして書かれています。認知の研究は、頼っていることが本人に見えにくいことを示しています。 知識は、記号を扱う情報処理の側にあります。けれども、人から人へは、信頼という心の側に乗って運ばれます。このページは、知への信頼を、その二つが区別を残したままつながる所として置きます。pjdhiro は、知への信頼を、プロジェクトデザインを統合するときに頭脳と心をつなぐ、間にある概念の一つと見ています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Trust in Knowledge?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When knowledge passes from person to person, what is the trust at work there made of, and what does it connect with what?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Trust in knowledge is the relationship in which, when knowledge passes from person to person, the person receiving believes the person conveying, and the person conveying is worthy of that trust. In philosophy, believing by relying on others has been discussed as one form of rational belief, and both have been held to be needed: that the person receiving trusts, and that the person conveying is worthy of trust. In research on psychotherapy it is described as a stance on the side of the person receiving. Research on cognition shows that people find it hard to see that they are relying on others. Knowledge is on the side of information processing, which handles symbols. But from person to person it is carried on the side of the mind, on trust. This page places trust in knowledge as the place where those two connect while the distinction between them is kept. pjdhiro sees trust in knowledge as one of the concepts in between, which connect the head and the heart when project design is integrated."
+     }
+    ]
+   }
   },
   "reader/knowledge-type.html": {
    "title": "ナレッジタイプとは",
@@ -3073,7 +3392,20 @@
      "label": "今の答え",
      "text": "このページが本文を読めた原典では、リーダーシップを、率いる人ひとりの性質としてより、率いる人と集団のあいだで働くものとして書く言い方が目立ちます。フォレットは、率いる人は集団の内からしか率いられず、その力は集団を統合する力だ、と書きました（1918 年）。三隅二不二は、集団の目標の達成に向けて集団を動かす「集団状況的機能」と定め、目標の達成と集団の維持の二つの働きに分けました（1965 年）。 影響の向きで見ると、ここに並べた原典の多くは、集団や組織の内に向く影響を書いています。外に向く影響の章は、🚧 工事中です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Leadership?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What has leadership been said to be doing? Is it a power held by the one person who leads?"
+     },
+     {
+      "label": "Current answer",
+      "text": "In the original sources whose text could be read for this page, ways of writing about leadership as something that works between those who lead and the group stand out, more than as a trait of the one person who leads. Follett wrote that one can lead only from within the group, and that the power of leadership is the power of integrating the group (1918). Jyuji Misumi defined it as a \"group-situational function\" that moves a group toward achieving its goals, and divided it into two workings, achieving the goals and maintaining the group (1965). Seen by the direction of influence, many of the original sources lined up here write about influence directed inside a group or organization. The chapter on influence directed outside is 🚧 Under construction."
+     }
+    ]
+   }
   },
   "reader/letting-design.html": {
    "title": "デザインさせる方法",
@@ -3090,7 +3422,20 @@
      "label": "今の答え",
      "text": "任せる所と自分で持つ所を分け、狙いと範囲を渡します。やり方は、受け取る相手に合わせた細かさで渡します。いつやり方を見直すかの手がかりも渡しておくと、任せた人がいつもその場にいなくても、相手が気づけることが増えます。返ってきたものを受けて、渡し方のほうも直します。"
     }
-   ]
+   ],
+   "en": {
+    "title": "How to Have Others Design",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When, instead of designing oneself, one has people who report to one, companions or AI do the design, what should be handed over?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Separate what is entrusted from what one keeps for oneself, and hand over the aim and the range. Hand over the method at a level of detail that suits the one receiving it. If clues to when the method should be reviewed are handed over too, the other side can notice more often, even when the person who entrusted the work is not always there. Take in what comes back, and correct the way of handing over as well."
+     }
+    ]
+   }
   },
   "reader/life-drivers.html": {
    "title": "駆動源とは：人生の駆動源は、何として見られてきたか",
@@ -3380,7 +3725,20 @@
      "label": "今の答え",
      "text": "会議は、人が集まり、言葉を交わして、物事を決めたり、分かち合ったりする場です（一旦の定義）。話が進むと、参加した人の間に張りつめたものが生まれ、笑いや、ねぎらいでほどけていくことがあります。会議は、組織が感情を処理する場の一つでもある、とこのページは見立てています（決めることと、感情の動き）。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is a Meeting?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What is a meeting an occasion for doing?"
+     },
+     {
+      "label": "Current answer",
+      "text": "A meeting is an occasion where people gather and exchange words to decide things and share things (provisional definition). As the talk goes on, something tense arises among the people taking part, and sometimes it comes undone with laughter or words of appreciation. This page's reading is that a meeting is also one of the occasions on which an organization processes emotions (deciding and the movement of emotions)."
+     }
+    ]
+   }
   },
   "reader/metacognition.html": {
    "title": "メタ認知とは",
@@ -3436,7 +3794,7 @@
       "text": "On this site the word is used in this sense: metadesign of X = the method of designing the design method of X. A design method is whatever answers the question \"How do you design that?\" Design flows and Gantt charts are among them. In other theories, letting people join in the design, and technology going on to shape human perception, are also called metadesign. Each is given a different name here to keep them apart."
      },
      {
-      "text": "The terms were made on this site for telling the uses apart, and are not the words of the people who wrote the theories. They do not settle which use is correct, and one piece of work may fit several of the names. The original uses are explained in \"What Is Metadesign?\" (in Japanese). From here on, the subject is what was adjusted, and how, in order to use them on this site."
+      "text": "The terms were made on this site for telling the uses apart, and are not the words of the people who wrote the theories. They do not settle which use is correct, and one piece of work may fit several of the names. The original uses are explained in \"What Is Metadesign?\". From here on, the subject is what was adjusted, and how, in order to use them on this site."
      }
     ]
    }
@@ -3456,7 +3814,20 @@
      "label": "今の答え",
      "text": "この語は、一つの決まった手法の名にはなっていません。読んだ原典では、おもに二つのことを指しています。一つは、デザインの進め方そのものをデザインすることです。もう一つは、使う人が、使いながら自分で作り変えていける環境をデザインすることです。フィッシャーとジャカルディの 2006 年の論文は、この二つを一つの枠組みの中に置いています。 このサイトと重なるのは、おもに一つめです。二つめの、使う人が作り手になれる環境は、このサイトの「プロジェクトデザインの方法のデザイン」では主題にしていません。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Metadesign?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What has the word metadesign (also written meta-design) pointed to? Where does it overlap with what this site deals with, \"designing the method of project design\", and where does it differ?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The word has not become the name of one settled method. In the original sources that were read, it mainly points to two things. One is designing the way design itself proceeds. The other is designing an environment that the people who use it can remake for themselves as they use it. The 2006 paper by Fischer and Giaccardi places these two within one framework. What overlaps with this site is mainly the first. The second, an environment in which users can become makers, is not made a subject in this site's \"designing the method of project design\"."
+     }
+    ]
+   }
   },
   "reader/method-conditions.html": {
    "title": "プロジェクト手法の適用条件",
@@ -3473,7 +3844,20 @@
      "label": "今の答え",
      "text": "手法を出した論文や、手法を調べた論文の多くは、その手法が向く場と向かない場の条件を書いています。その条件には、要求の変わりやすさや規模のような環境の側と、開発者の知識と技能や経験のような人の側が入っています。ソフトウェア開発の実務家に 2017 年に聞いた国際調査（2019 年の論文）では、分析した回答の多く（732 件のうち 562 件）が、いくつかのやり方を組み合わせて使っている、と答えています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Conditions for Applying Project Methods",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "For what settings have the methods for proceeding with a project been written, in papers, to be suitable?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Many of the papers that put forward a method, and of the papers that studied one, write the conditions of the settings that suit the method and of those that do not. The conditions include some on the side of the environment, such as how easily requirements change and size, and some on the side of the people, such as the developers' knowledge, skills and experience. In an international survey that asked software development practitioners in 2017 (a paper of 2019), many of the responses analyzed (562 of 732) answer that they are using a combination of several approaches."
+     }
+    ]
+   }
   },
   "reader/method-design.html": {
    "title": "プロジェクトの進め方をデザインする",
@@ -3490,7 +3874,20 @@
      "label": "今の答え",
      "text": "このページでは、進め方をデザインすることを、プロジェクトの作業を、どの区切りで、どんな計画と決まりで、誰が決めて進めるかを、そのプロジェクトの状況に合わせて選び、組み、進めながら直していくこと、と置きます。手法の系譜を見ると、計画を先に立てる工夫と、くり返して少しずつ作る工夫は早くから並んでいて、後から出た手法ほど良い、とは読めません。いくつかの論文は、一つの手法で通すより、組み合わせることを勧めています。調査でも、多くの現場が組み合わせて使っていました。ただ、どの状況ならどの組み合わせ、という確かな規則は、このページで読んだ論文の上では、まだ立っていません。手法を出した論文や、手法を調べた論文の多くは、手法が向く場の条件を書いています。その条件には、要求の変わりやすさ・規模・高い確かさが要るかのような環境の側と、知識と技能・協働のような人の側があります。関わる人とどう合意するか、進み具合を何で測るかも、進め方といっしょに決まります。そこで、手法の系譜から候補を知ったうえで、状況を環境と人の両方から見立て、部品ごとに組み合わせ、進めながら直す、と考えます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Designing How a Project Proceeds",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "In project design, how should a project's way of proceeding (its management method) be chosen and put together?"
+     },
+     {
+      "label": "Current answer",
+      "text": "On this page, to design the way of proceeding means to choose, to fit the situation of that project, in what units the work of the project is divided, with what plans and rules it goes forward, and who decides; to put these together; and to correct them while proceeding. The lineage of methods shows that ways of making the plan first and ways of repeating and building little by little stood side by side from early on, and it cannot be read as saying that later methods are better. Several papers recommend combining methods over keeping to a single one. In surveys, too, many workplaces were using combinations. But a reliable rule saying which combination suits which situation has not yet been established in the papers read for this page. Many of the papers that put forward a method, or that studied one, write the conditions of the settings the method suits. Among those conditions are some on the side of the environment, such as how easily requirements change, size, and whether high assurance is needed, and some on the side of the people, such as knowledge and skills, and collaboration. How to reach agreement with the people involved, and by what to measure progress, are also decided together with the way of proceeding. So the page thinks of it this way: get to know the candidates from the lineage of methods, then read the situation from both the environment and the people, combine part by part, and correct while proceeding."
+     }
+    ]
+   }
   },
   "reader/method-frameworks.html": {
    "title": "経営学の分析の枠組みを、いつ・どう使うか",
@@ -3524,7 +3921,20 @@
      "label": "今の答え",
      "text": "手法を出した論文や、手法を調べた論文の多くは、その手法が向く場の条件を書いています。その条件には、要求の変わりやすさ・規模・高い確かさが要るかのような外の環境と並んで、知識と技能・計画への向き・同じ場所で協働するかのような人の側の条件も入っています（経験のあるチームかどうかを挙げる報告もあります）。また、いくつかの論文は、一つの手法で通すより、組み合わせることを勧めています。そこで、このページは、進め方を一つの型で選ばない案を置きます。区切りの長さ・計画の置き方・決まりの示し方・決め方・不安への手当て・振り返りの六つの進め方の部品に分け、メンバーの様子に合わせて部品ごとに組みます。条件に人の側が入っているので、メンバーの様子を読む手がかりに、成人の発達の研究が段階ごとに書いた記述を当てる余地があります。このページは、主にクック＝グロイター（2013 年、出版前の版）の記述を使い、一か所だけテリー・オファロン（2020 年）の記述を足します。段階を、組織や率い方と結んだ論は、前からあります。ルークとトーバートの論文、ラルーの本『ティール組織』、率い方を相手の段階に合わせることを説いたグレイヴズの講演などです（「段階と組織を結んできた研究」）。このページは、六つの部品ごとに組む手順の案を置きます。実際に組むときは、要求の変わりやすさなど、環境の条件を先に確かめます。環境の見立てと人の見立ての合わせ方にも案を置きましたが、確かめてはいません。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Designing the Way Forward from Members' Developmental Stages",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "To what should a project's way of proceeding (its management method) be fitted when it is chosen, and how should it be put together?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Many of the papers that put forward a method, or that studied one, write the conditions of the settings the method suits. Among those conditions, alongside the outside environment, such as how easily requirements change, size, and whether high assurance is needed, there are also conditions on the side of the people, such as knowledge and skills, an orientation toward planning, and whether they collaborate in the same place (some reports also name whether the team is experienced). Several papers also recommend combining methods over keeping to a single one. So this page puts forward the idea of not choosing the way of proceeding as a single pattern. It is divided into six parts of the way of proceeding, namely the length of the units, how the plan is set, how rules are shown, how to decide, care for anxiety, and looking back, and is put together part by part to fit how the members are. Since the side of the people is among the conditions, there is room to apply, as a clue for reading how the members are, the descriptions that research on adult development has written stage by stage. This page mainly uses the descriptions of Cook-Greuter (2013, prepublication version), and in one place adds a description by Terri O'Fallon (2020). Arguments linking the stages with organizations and ways of leading have existed for some time. They include a paper by Rooke and Torbert, Laloux's book *Reinventing Organizations*, and a talk by Graves that argued for fitting the way of leading to the stage of the other person (“[Research that has linked stages and organizations](#research-that-has-linked-stages-and-organizations)”). This page puts forward an idea for a procedure of putting things together for each of the six parts. When actually putting them together, the conditions of the environment, such as how easily requirements change, are checked first. The page also puts forward an idea for how to join the reading of the environment and the reading of the people, but it has not been tested."
+     }
+    ]
+   }
   },
   "reader/middle-voice.html": {
    "title": "中動とは",
@@ -3704,7 +4114,20 @@
      "label": "今の答え",
      "text": "根回しは、正式に決める前に、関わる人と非公式の場で個別に話し、合意を整えておくことです（一旦の定義）。もとは、木を移す前に根の周りを掘って、新しい細い根を出させておく手入れの名でした。人の根回しも、変化の前に時間をかけて、一人ずつの不安を受け止めておくこととして読める、とこのページは見立てています（木の根回しと、人の根回し）。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Nemawashi?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What does one do when one does nemawashi?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Nemawashi is talking individually, in informal settings, with the people involved before a formal decision, and getting agreement into shape (provisional definition). It was originally the name of a way of caring for a tree: before the tree is moved, the soil around its roots is dug so that it puts out new fine roots. This page's reading is that the nemawashi of people, too, can be read as taking time before a change and receiving the anxiety of each person, one by one (the nemawashi of trees and the nemawashi of people)."
+     }
+    ]
+   }
   },
   "reader/ninja-mind.html": {
    "title": "忍術の伝書に書かれた、心の持ち方",
@@ -4097,7 +4520,16 @@
      "text": "心の現状分析手法の、入口かつまとめのページ。人の心のいまの状態を、五つの見方（初期化する・溶け込む・照らし合わせる・要因に分ける・力動で見る）を関数のようにつないで同時に回して見る、pjdhiro の手法の図と表をまとめた。起業家や経営者、それを支えるコンサルタントが As-Is/To-Be 分析で今の姿を見るとき、関わる人と自分の心のいまを見るのに使う、pjdhiro の実践の一事例。詳しくは解説のページへ。"
     }
    ],
-   "from": "description"
+   "from": "description",
+   "en": {
+    "title": "People Side of Current State Analysis: Contents Page",
+    "overview": [
+     {
+      "text": "The way in to, and summary of, pjdhiro's method for analyzing the current state of the mind. It gathers the figures and tables of a method that looks at the present state of a person's mind by connecting five views (initialize, merge, match, split into factors, look at the dynamics) like functions and running them at…"
+     }
+    ],
+    "from": "description"
+   }
   },
   "reader/psyche-asis.html": {
    "title": "心の現状分析手法（私の場合）",
@@ -4144,7 +4576,7 @@
       "text": "Because it cannot be fully described in words, the page lights it from three viewpoints, like the blind men describing an elephant: Eastern books of the ninja arts, Western research in psychiatry and clinical psychology, and an anime song that wishes for the growth of young children."
      },
      {
-      "text": "pjdhiro chose three sources that are as uncorrelated and far apart as possible. The space between them is left to the reader's analogy; views that fill it can be found through the guide (Interpersonal Skills, in Japanese)."
+      "text": "pjdhiro chose three sources that are as uncorrelated and far apart as possible. The space between them is left to the reader's analogy; views that fill it can be found through the guide (Interpersonal Skills)."
      }
     ]
    }
@@ -4219,7 +4651,20 @@
      "label": "今の答え",
      "text": "「心理的安全性とは」は、信頼を相手についての期待、心理的安全を自分についての感じ、と分けています。心理的安全性の焦点は、ほかの人が自分を善意に解釈してくれるかどうか、という自分の側にあります。対人関係のリスクを取って話す側から、場がどう受け取るかを見る語です。人間関係のスキルの定義では、話す側は、言葉と情報を届ける側に当たります。 当たり方は、段によって違います。はじめの段には、新しいことを学んでも、自分らしさや、できるという感覚を失わずに済む、というシャイン（1995 年）の感じが当たります。チームで共有された信念とした 1999 年の定義も、ここに並びます。受け取る人が読む段には、同じ「心理的安全性を高めよう」が自我の発達段階によって違う守りの求めとして届くかもしれない、という推測の表が当たります。相手が判定する段には、脅威が無いことと安全の合図があることを分けて見る章が当たります。信頼が生まれる段には、信頼との違いの章が当たります。 ただし、信頼の段では向きが逆です。1999 年の定義は、心理的安全性の確信が、互いの尊重と信頼から生まれる、と置いています。信頼は、心理的安全性の土台の側にあります。話せる場から信頼がどう育つかは、「心理的安全性とは」にはまだ章がありません。この問いは、このページでなく「心理的安全性とは」の側で育てます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Reading Psychological Safety Through the Four Stages of Interpersonal Skills",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "At which stages of interpersonal skills can what is written in the concept page \"What Is Psychological Safety\" be used?"
+     },
+     {
+      "label": "Current answer",
+      "text": "\"What Is Psychological Safety\" tells trust and psychological safety apart: trust is an expectation about the other person, and psychological safety is a feeling about oneself. The focus of psychological safety is on one's own side: whether others will give oneself the benefit of the doubt. It is a term that looks, from the side of the person who takes an interpersonal risk and speaks, at how the setting will receive it. In the definition of interpersonal skills, the person speaking corresponds to the side that delivers words and information. How it applies differs by stage. At the first stage, what applies is the feeling, in Schein (1995), that one can learn something new without losing who one is or one's sense of competence. The 1999 definition, which made it a belief shared by the team, also stands here. At the stage in which the person receiving reads, what applies is the table inferring that the same \"Let's raise psychological safety\" may reach people as a request for different kinds of protection, depending on the stage of ego development. At the stage in which the other person judges, what applies is the chapter that looks separately at the absence of threat and the presence of cues of safety. At the stage in which trust comes into being, what applies is the chapter on the difference from trust. At the stage of trust, however, the direction is reversed. The 1999 definition places the confidence of psychological safety as stemming from mutual respect and trust. Trust is on the side of the foundation of psychological safety. As for how trust grows out of a place where people can speak, \"What Is Psychological Safety\" does not yet have a chapter. This question is to be developed not on this page but on the side of \"What Is Psychological Safety\"."
+     }
+    ]
+   }
   },
   "reader/psychological-safety.html": {
    "title": "心理的安全性とは",
@@ -4787,7 +5232,20 @@
      "label": "今の答え",
      "text": "このサイトでは、信号を広い意味で使います。身体の中を流れ、信号のように扱えるものは、全部信号と呼びます（一旦の定義）。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is a Signal?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What does this site refer to when it speaks of a signal?"
+     },
+     {
+      "label": "Current answer",
+      "text": "This site uses the word signal in a broad sense. Everything that flows through the body and can be treated like a signal is called a signal (provisional definition)."
+     }
+    ]
+   }
   },
   "reader/site-architecture.html": {
    "title": "ページの種類の目次",
@@ -5073,7 +5531,32 @@
      "label": "今の答え",
      "text": "まだ答えは出ていません。段階が違うと、同じ種類の穴の現れ方が違うのではないか、というのは Claude の仮の見立てで、確かめていない問いです。この問いと、守りたい穴の種類は、「自我の発達段階と性格を、恐れにつなぐ」で確かめていきます。🚧 工事中です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When the stage of the mind's growth differs, how do what the mind tries to protect, and the way it protects it, appear differently?"
+     },
+     {
+      "text": "pjdhiro's view (translated by Claude): If I were to take just one book with me to where a project is under way, I would choose the book that describes, for each type of Riso's Enneagram, the characteristic phenomena at nine levels of health."
+     },
+     {
+      "text": "Riso's Enneagram is a sketch that places nine levels of health within each of the nine types. The view of the levels is given in detail in the chapter \"The nine levels of health within a type\" of What Is the Enneagram?. On why other theories are still being looked for, pjdhiro says the following."
+     },
+     {
+      "text": "pjdhiro's view (translated by Claude): For me personally, Riso's Enneagram is enough. I have tried it for my own use, and it sits right with me. But it may be different for readers, and I am exploring other theories because I think that doing so may make things clearer, as with the blind men describing the elephant."
+     },
+     {
+      "text": "In order to layer other theories on as well, this page sets as its frame a single image that likens the mind to the sea: the holes one wants to protect, the rocks of defense that protect the holes, and the vortices that arise when the water strikes the rocks."
+     },
+     {
+      "label": "Current answer",
+      "text": "No answer has been reached yet. That the same kind of hole may appear differently when the stage differs is a provisional reading of Claude's, a question that has not been checked. This question, and the kinds of holes one wants to protect, will be checked in \"Reading Ego Development Stages and Personality from Fear\" (in Japanese). 🚧 Under construction."
+     }
+    ]
+   }
   },
   "reader/stages-screener.html": {
    "title": "ものの見方の広さスクリーナー",
@@ -5084,7 +5567,18 @@
     {
      "text": "こんな人に：自分のものの見方を確かめてみたい人／意味や生き方、孤独や死といった実存的な課題に向き合っている人／これまでの見方が通じなくなったと感じている人／非二元性や瞑想・内省に関心がある人"
     }
-   ]
+   ],
+   "en": {
+    "title": "Breadth-of-View Screener",
+    "overview": [
+     {
+      "text": "Standpoint, metacognition and inclusion: from which viewpoint one is looking, what one can see, and how much one includes in what one looks at. This is a screener that checks these three in one's usual way of thinking with 16 questions. In the bands 6.0 and 6.5, it also looks at whether there is a view in which what is limited neither by time nor by boundaries and everyday life are not divided into two. From the five options for each question, choose the one closest to your usual self. It takes about 5 minutes."
+     },
+     {
+      "text": "For people like these: people who want to check their own way of seeing things / people facing existential issues such as meaning, how to live, loneliness or death / people who feel that their way of seeing until now no longer works / people interested in nonduality, meditation or introspection"
+     }
+    ]
+   }
   },
   "reader/state-loop-guide.html": {
    "title": "心の状態遷移の目次",
@@ -5168,7 +5662,20 @@
      "label": "今の答え",
      "text": "よい成果を続けて出す人を見ると、その人に能力がある、と考えたくなります。けれども、その一部は、仲間や職場など、周囲から来ている力なのかもしれません。このサイトでは、それを「個人の能力と思われている周囲の力」と呼びます。長いので、ここから先は「周囲の力」と短く書きます。 本人の力が無い、という話ではありません。どこまでが本人の力で、どこからが周囲の力かは、成果を見ただけでは分けにくい、という話です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is the Power of the Surroundings Taken for Personal Ability?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What kind of power is \"the power of the surroundings taken for personal ability\"? Is the power of the surroundings not included in what looks like personal ability?"
+     },
+     {
+      "label": "Current answer",
+      "text": "When we see someone who keeps producing good results, we want to think that the person has ability. But part of it may be power coming from the surroundings, such as colleagues and the workplace. This site calls that \"the power of the surroundings taken for personal ability\". Because this is long, from here on it is written in short as \"the power of the surroundings\". This is not to say that the person has no power of their own. It is to say that how far it is the person's own power, and from where it is the power of the surroundings, is hard to divide just by looking at the results."
+     }
+    ]
+   }
   },
   "reader/survival-trust-signals.html": {
    "title": "生存と信頼の信号とは",
@@ -5202,7 +5709,24 @@
      "label": "一旦の定義",
      "text": "プロジェクト・プロジェクトマネジメント・計画・デザインの語は、論者ごとに重心が違うので、このページは、定義に共通する所から、それぞれを一旦定義しています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Project Design Theory: Contents",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What is project design, and where does it sit among the academic fields?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Project design is the practice not only of conceiving, designing and carrying out a project, but also of conceiving and designing the very way it proceeds. This page sees it as standing between management studies, industrial engineering and design studies. pjdhiro sees that textbooks have dealt richly with the definitions of words and with information processing, which connects input, processing and output to put work together. Yet even when definitions are matched, people can talk past each other. pjdhiro also sees that people have one more processing system, one for emotions. Perhaps people take words in a way that protects what they do not want to lose."
+     },
+     {
+      "label": "Provisional definitions",
+      "text": "Different writers put the weight of the words project, project management, plan and design in different places. This page therefore defines each of them provisionally, from what the definitions have in common."
+     }
+    ]
+   }
   },
   "reader/symbolic-processing.html": {
    "title": "記号情報処理とは",
@@ -5219,7 +5743,20 @@
      "label": "今の答え",
      "text": "記号情報処理は、広い意味の情報処理のうち、言葉・数・図のような記号の面を主に見た側面です。pjdhiro の流れ図では、入力はメッセージで、処理は解読・解釈・符号化で、出力はメッセージです（一旦の定義）。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Symbolic Information Processing?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "In symbolic information processing as this site uses the term, what is received, what is done, and what is passed on?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Symbolic information processing is the aspect of information processing in the broad sense that is seen mainly from the side of symbols such as words, numbers and figures. In pjdhiro's flow chart, the input is a message, the processing is decoding, interpretation and encoding, and the output is a message (provisional definition)."
+     }
+    ]
+   }
   },
   "reader/talent-management.html": {
    "title": "人材管理と、このサイトの読み物",
@@ -5236,7 +5773,20 @@
      "label": "今の答え",
      "text": "O*NET の定義を四つの働きに分けると、三つに、その働きの芯を主題にした節があります。育てるは「心理的安全性とは」、動機づけるは「内発的動機とは」、仕事を指揮するは「メンバーの自我の発達段階から、進め方をデザインする」です。人を見極めるは、人の力を測るときの歪みや、段階と働きぶりを結んだ研究に触れる節があるだけで、候補にとどまります。 世界経済フォーラムのスキルの表は、人材管理を一つのスキルのまま見て、その全体を主題にする節を探しました。報告がスキルの定義を載せていないためです。そこでは「候補」でした。このページは、O*NET の定義を借りて働きごとに分け、当て直しました。判定の単位が違うので、二つの結果は食い違いません。採用・評価・配置の手順や、人事の制度を説明するページは、見つけた範囲ではありません。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Talent Management, and the Readers of This Site",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Where on this site can one read what is useful when identifying the right people, developing them, motivating them and directing their work?"
+     },
+     {
+      "label": "Current answer",
+      "text": "When the O*NET definition is divided into four workings, three of them have a section whose main topic is the core of that working. For developing people it is in \"What Is Psychological Safety\", for motivating people in \"What Is Intrinsic Motivation?\", and for directing work in \"Designing the Way Forward from Members' Developmental Stages\". Identifying the right people stays at Candidate: there are only sections that touch on the distortions that arise when people's abilities are measured, and on research that linked stages with how people perform. The table of the World Economic Forum's skills looked at talent management as one undivided skill, and searched for a section whose main topic is the whole of it, because the report gives no definitions of the skills. There it was \"Candidate\". This page borrowed the O*NET definition, divided it by working and matched again. The unit of judgment differs, so the two results do not contradict each other. Within the range found, there is no page that explains procedures for hiring, evaluation or placement, or personnel systems."
+     }
+    ]
+   }
   },
   "reader/theory-frame.html": {
    "title": "プロジェクトデザインの枠",
@@ -5435,7 +5985,23 @@
     {
      "text": "人と関わる力の研究を同じ四つの段で読んだページは「人と関わる力の研究を、人間関係のスキルにつなぐ」です。二枚を並べると、どの段が研究で埋まり、どの段が概念の側で埋まるかが見えます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Reading Trust Through the Four Stages of Interpersonal Skills",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "At which stages of interpersonal skills can what is written in the concept page \"What Is Trust\" be used?"
+     },
+     {
+      "label": "Current answer",
+      "text": "\"What Is Trust\" writes of trust as a stance of the mind on the side that trusts. In the definition of interpersonal skills, the one who trusts is the other person, who receives the words. \"What Is Trust\" therefore applies to the four stages from the side of the person receiving. How it applies differs by stage. At the first stage, what applies is the view, in Love-Driven Development, of a signal of trust that stands beside survival. At the stage in which the person receiving reads, what applies is the chapter saying that the same \"I trust you\" points to different things from person to person. At the stage in which the other person judges, what applies is the distinction between assurance (anshin) within an arrangement and trust based on a judgment of the other person's character. At the stage in which trust comes into being, what applies is the provisional definition, and the questions left open without being put into the definition. What is empty is the side that is worthy of trust. On what it takes to be judged worthy of trust by the other person, \"What Is Trust\" does not yet have a chapter. This question is to be developed not on this page but on the side of \"What Is Trust\"."
+     },
+     {
+      "text": "The page that reads research on abilities for relating to people through the same four stages is \"Connecting Research on Abilities for Relating to People with Interpersonal Skills\". When the two pages are set side by side, one can see which stages are filled by research and which stages are filled from the side of concepts."
+     }
+    ]
+   }
   },
   "reader/trust.html": {
    "title": "信頼とは",
@@ -5519,7 +6085,23 @@
     {
      "text": "頭の能力とされてきたものを見るページの並びは、目次「頭脳の能力の目次」にあります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Has Not Yet Been Measured in Cognitive Abilities",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Within the ways of dividing what has been counted as cognitive ability, where is the part that has not yet been measured?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The three pages read the arrangements that divide abilities by the correlations among intelligence test scores (the general factor and CHC) and the line of literature on executive functions and working memory. In none of it is there an ability named the power to come up with a hypothesis. Researchers themselves also write that there are gaps in the classification. The hypothesis made by setting the literature of the three pages side by side is this: methods of measuring have picked up workings that differ from person to person and can be scored, as right or wrong or as a number, in a limited time, so the working of coming up with one hypothesis may not fit that form easily."
+     },
+     {
+      "text": "The list of pages that look at what has been counted as cognitive ability is in \"Contents: Cognitive Abilities\"."
+     }
+    ]
+   }
   },
   "reader/unsupported-ability-models.html": {
    "title": "能力とは：広く知られたが、測定で残らなかった分け方",
@@ -5556,7 +6138,20 @@
      "label": "今の答え",
      "text": "自分と人の、いろいろな感情や、善悪・好き嫌いのような込み入った心の動きから感じ取るものです。pjdhiro は、価値を多くの次元の釣り合いとして見て、感情処理の処理の段に置いています。（一旦の定義）"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Value?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "On this site, what does the stage of emotional processing called value refer to?"
+     },
+     {
+      "label": "Current answer",
+      "text": "It is something sensed out of the various emotions of oneself and others and out of intricate movements of the mind such as good and bad, liking and disliking. pjdhiro sees value as a balance of many dimensions, and places it at the processing stage of emotional processing. (provisional definition)"
+     }
+    ]
+   }
   },
   "reader/via-vulnerability.html": {
    "title": "脆弱性から、全体を知る",
@@ -5579,7 +6174,26 @@
      "label": "今の答え",
      "text": "壊れた所・し損じた所・異常な所から、ふだん見えない全体の形を知るやり方は、心理学と医学に古くからあります。工学で使われている例は、「脆弱性を見つめる問いと、使う先」にまとめました。フロイトは、結晶は落とすと、前もって決まった割れ目の筋に沿って割れる、とたとえました。このページは、それらを、脆弱性を見つめて全体を知る手法の一つとしてまとめます。主体が、脆弱性を自分から切り分けて対象として見る、という形をとるので、自己にも、チーム・組織・システムにも使えます。弱いところを補って強くなるための手法ではなく、知るための手法です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Knowing the Whole from Its Vulnerabilities",
+    "overview": [
+     {
+      "text": "Looking back, pjdhiro says that when thinking about what they themselves are, they have followed the weak places of the mind. They asked, as follows, whether this way of doing it has a name or a theory."
+     },
+     {
+      "text": "pjdhiro's question (translated by Claude): What am I? What am I like? As a way of doing that self-analysis, you could also say I have pursued it from the mind's vulnerabilities, which are like security holes. Is there any logic or academic theory for that way of doing it?"
+     },
+     {
+      "label": "Question",
+      "text": "Can the shape of a whole that usually cannot be seen be known from the places that break easily?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Ways of knowing the shape of a whole that usually cannot be seen, from the places where it broke, slipped or was abnormal, have long existed in psychology and medicine. Examples used in engineering are gathered in \"Questions for Looking at Vulnerability, and Where to Use Them\". Freud used the analogy of a crystal: when dropped, it breaks along lines of cleavage determined in advance. This page brings these together as one method of looking at vulnerabilities and knowing the whole. It takes the form of a subject separating a vulnerability from itself and looking at it as an object, so it can be used on the self, and also on teams, organizations and systems. It is not a method for making up for weak places and becoming stronger, but a method for knowing."
+     }
+    ]
+   }
   },
   "reader/vibe-to-code.html": {
    "title": "Vibe to Code と並べて見る、pjdhiro のやり方",
@@ -5634,7 +6248,20 @@
      "label": "今の答え",
      "text": "見つめるときの問いは六つあります。どこで壊れるか、そこで壊れるには全体がどんな形をしている必要があるか、別の壊れ方と照らしてもその見当は残るか、どんな力に対しての脆弱性か、見る人は全体の外にいるか中にいるか、見つめても責められない場か、です。自己に使うときは、見る者と見られる者が同じことが、いちばんの条件になります。チーム・組織・システムでは、事故や障害の分析として、同じ形が使われてきました。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Questions for Looking at Vulnerability, and Where to Use Them",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When looking at vulnerabilities in order to know the whole, what should one ask, and what should one take care over?"
+     },
+     {
+      "label": "Current answer",
+      "text": "There are six questions for looking. Where does it break? What shape must the whole have, for it to break there? When set beside another way of breaking, does that rough idea still stand? To what force is it a vulnerability? Is the one who looks outside the whole or inside it? Is this a setting where one is not blamed for looking? When they are used on the self, the foremost condition is that the one who looks and the one looked at are the same. On teams, organizations and systems, the same form has been used in the analysis of accidents and failures."
+     }
+    ]
+   }
   },
   "reader/vulnerability.html": {
    "title": "脆弱性とは",
@@ -5651,7 +6278,20 @@
      "label": "今の答え",
      "text": "アメリカ国立標準技術研究所（NIST）の指針は、脆弱性を、情報システムや手続きや実装の中にある、脅威の源に突かれうる弱さ、と定義しています。この定義は、弱さを、それを突く脅威の源と組にして書いています。このページは、そこから一歩進めて、脆弱性を、全体と、全体にかかる力との関係で決まるもの、と読みます。関係で決まるという所は、このページの読みです。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Vulnerability",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Is a vulnerability an inferior part, or a defect that should be fixed?"
+     },
+     {
+      "label": "Current answer",
+      "text": "A guide from the US National Institute of Standards and Technology (NIST) defines a vulnerability as a weakness in an information system, procedures or implementation that a threat source could exploit. This definition writes of the weakness as paired with the threat source that exploits it. This page goes one step further and reads a vulnerability as something determined by the relation between a whole and the forces acting on that whole. That it is determined by a relation is this page's reading."
+     }
+    ]
+   }
   },
   "reader/wef-2027-skills.html": {
    "title": "2032 年に求められるスキルと、このサイトの読み物",
@@ -5716,7 +6356,7 @@
      },
      {
       "label": "Current answer",
-      "text": "What corresponds to interpersonal skills has been called by many names, such as social intelligence, emotional intelligence and relationship skills. Soft skills is a broader name that includes them. Interpersonal skills is an everyday term. When this site refers together to what outside research has measured under separate names, such as social intelligence, interpersonal intelligence, emotional intelligence, relationship skills and collaboration, it says abilities for relating to people. The two point to the same place, but their contents do not match completely. This page provisionally defines interpersonal skills as an ability that each person acquires, the ability to interact with another person while handling both symbolic information processing and emotional processing (provisional definition). This page sees them as important because communication is not made of symbolic information processing alone. Emotional processing, which runs alongside, changes how words and knowledge come across. Putting the words in order is not enough, and each person needs the ability to handle both. For example, knowledge flows on trust in the person who conveys it (\"What is trust in knowledge?\", in Japanese). Also, even with the same words or knowledge, the way they are taken in changes with the stage of ego development of the person receiving them, and this may lead to misunderstanding (\"How words are misread by state of mind\", in Japanese). There are other examples. One is that emotions a person cannot fully process come out in behavior, and the people around are troubled (\"What Are Psychological Defense Mechanisms\", in Japanese)."
+      "text": "What corresponds to interpersonal skills has been called by many names, such as social intelligence, emotional intelligence and relationship skills. Soft skills is a broader name that includes them. Interpersonal skills is an everyday term. When this site refers together to what outside research has measured under separate names, such as social intelligence, interpersonal intelligence, emotional intelligence, relationship skills and collaboration, it says abilities for relating to people. The two point to the same place, but their contents do not match completely. This page provisionally defines interpersonal skills as an ability that each person acquires, the ability to interact with another person while handling both symbolic information processing and emotional processing (provisional definition). This page sees them as important because communication is not made of symbolic information processing alone. Emotional processing, which runs alongside, changes how words and knowledge come across. Putting the words in order is not enough, and each person needs the ability to handle both. For example, knowledge flows on trust in the person who conveys it (\"What is trust in knowledge?\"). Also, even with the same words or knowledge, the way they are taken in changes with the stage of ego development of the person receiving them, and this may lead to misunderstanding (\"How words are misread by state of mind\", in Japanese). There are other examples. One is that emotions a person cannot fully process come out in behavior, and the people around are troubled (\"What Are Psychological Defense Mechanisms\", in Japanese)."
      }
     ]
    }

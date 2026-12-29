@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 stages-defense-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -44,6 +45,8 @@
     <meta name="robots" content="noindex">
     <title>自我の発達段階と心理的防衛機制を、海の像につなぐ | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/stages-defense.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/stages-defense.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/stages-defense-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="心の育ちの段階が違うと、心が守ろうとするものと、その守り方はどう違って現れるのか。心理的防衛機制と、大人になってからの発達の段階を掛け合わせて見るページ。心を海にたとえた一枚の像（守りたい穴・防衛の岩・現れの渦）を骨に置き、一歩目はパーソナリティ障害の分類で入るという見方と、段階が違うと同じ穴の現れ方が違うのではないかという問いを置く。守りたい穴の種類は「自我の発達段階と性格を、恐れにつなぐ」にまとめている。防衛と発達の段階の研究から見えてきたことを書き足していく。工事中。">
     <meta property="og:title" content="自我の発達段階と心理的防衛機制を、海の像につなぐ">
@@ -90,6 +93,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="stages-defense.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="stages-defense-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

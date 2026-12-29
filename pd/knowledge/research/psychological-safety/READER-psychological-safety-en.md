@@ -52,7 +52,7 @@ For the side of the person who receives the term, there are descriptions of stag
 
 Each stage's anxiety and fear and its defenses are listed in <a href="stage-descriptions-en.html#stage-features" data-peek-remote>Stage features</a>. From these and from the descriptions of organizations, the next table infers how "Let's raise psychological safety" tends to sound.
 
-<a id="ps-stage-table"></a>The stages in the table below (Self-protective, Conformist, Expert…) are [stages of adult ego development](developmental-stages.html) (in Japanese). The same call to "raise psychological safety" may reach people as a request for different kinds of protection, depending on the stage of development of the person who hears it.
+<a id="ps-stage-table"></a>The stages in the table below (Self-protective, Conformist, Expert…) are [stages of adult ego development](developmental-stages-en.html). The same call to "raise psychological safety" may reach people as a request for different kinds of protection, depending on the stage of development of the person who hears it.
 
 <!--WORD-TABLE:psychological-safety-en-->
 
@@ -68,7 +68,7 @@ Cook-Greuter writes that, so that the stage names are not read as a ranking in w
 
 People are not fixed at one stage either. Nobody is 100% at one stage, and in the sentence-completion test she uses, a person's responses are said to span at least three stages (p.5). People may also fall back to earlier stages under stress, or because of life circumstances and environment (pp.5, 7).
 
-Stages are written about in more detail in [What Are Stages of Ego Development](developmental-stages.html) (in Japanese).
+Stages are written about in more detail in [What Are Stages of Ego Development](developmental-stages-en.html).
 
 Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) (checked in the text. pp.2, 4, 5, 6, 7, 9–10. Page numbers are those printed in the paper)
 
@@ -377,7 +377,7 @@ The two can be written of separately, but they are not apart. The 1999 definitio
 
 Trust itself is looked at in Parts 4 and 5 of [What I Want to Call Love-Driven Development](love-driven-dev-en.html#ldd-discern), side by side with expectation, faith, idealization, assurance and dependence, and attachment.
 
-A page that sets the chapters of this page against the four steps in a working definition of interpersonal skills, and finds trust placed on the side of the foundation, is [Reading psychological safety through the four steps of interpersonal skills](psychological-safety-interpersonal.html) (in Japanese, under construction).
+A page that sets the chapters of this page against the four steps in a working definition of interpersonal skills, and finds trust placed on the side of the foundation, is [Reading psychological safety through the four steps of interpersonal skills](psychological-safety-interpersonal-en.html) (in Japanese, under construction).
 
 Sources: [Edmondson (2002)](https://www.hbs.edu/ris/Publication%20Files/02-062_0b5726a8-443d-4629-9e75-736679b870fc.pdf) *Managing the risk of learning: Psychological safety in work teams*. HBS Working Paper 02-062 (checked in the text. pp.8–10) / [Terai, Morita & Yamagishi (2003)](https://doi.org/10.14966/jssp.KJ00004224827) p.173 (in Japanese) / [Schein (1995)](https://hdl.handle.net/1721.1/2581) pp.6–7
 

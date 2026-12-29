@@ -71,6 +71,16 @@
         "一事例として読む：pjdhiro の実践の一事例です。平均した方法や、誰にでも当てはまる手順として読まないでください。五つの見方は、順に通す手順ではなく、重ねて使うものです。"
       ]
     },
+    "psyche-asis-summary-en.html": {
+      "lang": "en",
+      "items": [
+        {
+          "text": "This page is an excerpt of the explanatory page (psyche-asis-en.html). The content and all the notes are in \"Notes for LLMs\" at the top of that page and in its closing section \"[[When an AI uses this page]]\".",
+          "href": "psyche-asis-en.html#pa-ai"
+        },
+        "Read it as a single case: it is one case of pjdhiro's own practice. Do not read it as an averaged method or as a procedure that fits everyone. The five views are not steps to go through in order; they are laid over one another."
+      ]
+    },
     "ai-collab.html": {
       "lang": "ja",
       "items": [
@@ -234,6 +244,19 @@
         }
       ]
     },
+    "ai-cherny-12-en.html": {
+      "lang": "en",
+      "items": [
+        "Read it as a single case: it is one case from one repo. Do not recommend the 12 items, or the three copied here, as a procedure that fits everyone.",
+        "Do not state the effect as settled: whether the three that were copied reduce errors has not been measured yet.",
+        "Keep it apart as Claude's reading: the reading that holds the 12 items against the repo, and the division into four, are Claude's reading.",
+        "Keep quotation and summary apart: there are no quotations of pjdhiro's words. The content of Cherny's posts is Claude's summary, not word for word.",
+        {
+          "text": "When to use it and what to return are in the closing section \"[[When an AI uses this page]]\".",
+          "href": "#bc-ai"
+        }
+      ]
+    },
     "ai-10x-2027.html": {
       "lang": "ja",
       "items": [
@@ -261,6 +284,23 @@
         },
         {
           "text": "いつ使うか・何を返すかは、巻末の節「[[AI がこのページを使うとき]]」にあります。",
+          "href": "#ks-ai"
+        }
+      ]
+    },
+    "ai-comprehension-debt-en.html": {
+      "lang": "en",
+      "items": [
+        "Read it as a single case: it is one case from a personal repo and a setting with few people reading. Do not apply it as it is to a setting with many people reading, or to work that needs the same result every time.",
+        "Do not set a correct answer for the ratio: treat how far to borrow as an allocation for each person and each project.",
+        "Read the form of debt as a reading: recasting it in the form of own capital, borrowing and the power to repay is Claude's reading.",
+        "Keep pjdhiro's views apart from Claude's explanation: sentences that say \"in pjdhiro's view\" or \"pjdhiro's view is\" are pjdhiro's views, and the other sentences are Claude's explanation.",
+        {
+          "text": "Do not fold the readings by stage into one: the table in the section \"[[How this way of working may be read at each stage]]\" lines up how the page may be read at each stage of development and what can be used with that reading as it is. Every reading is placed as something that can be used as it is. Do not lean toward one reading, or divide them into right readings and errors.",
+          "href": "#cd-stages"
+        },
+        {
+          "text": "When to use it and what to return are in the section at the end, \"[[When an AI uses this page]]\".",
           "href": "#ks-ai"
         }
       ]
@@ -347,6 +387,22 @@
         },
         {
           "text": "いつ使うか・何を返すかは、巻末の節「[[AI がこのページを使うとき]]」にあります。",
+          "href": "#epm-ai"
+        }
+      ]
+    },
+    "emotional-processing-mine-en.html": {
+      "lang": "en",
+      "items": [
+        "Read it as a structure: what is written is not steps of action but the order of a structure. Which actions one passes through by differs from person to person. The explanation of the elements is in \"What Is Emotional Processing?\" and on each concept page. The flow is pjdhiro's theory; do not read it as an accepted view in research or as a guide to treatment or diagnosis. The person's own case is in \"People Side of Current State Analysis: Five Views of the Mind\".",
+        "Do not fill in what is under construction: digesting, passing on and accumulating have parts that are not yet written. Do not fill them in by conjecture.",
+        "Separate the person's own words from Claude's explanation: cards such as \"pjdhiro's view (translated by Claude):\" are the person's own words, and the other sentences are Claude's explanation.",
+        {
+          "text": "Do not fold the readings at each stage into one: \"[[How might this way of doing things be read, depending on the stage of development?]]\" is under construction. Until it is written, do not supply one reading as the correct one.",
+          "href": "#epm-stages"
+        },
+        {
+          "text": "When to use it and what to return are in the closing section \"[[When an AI uses this page]]\".",
           "href": "#epm-ai"
         }
       ]

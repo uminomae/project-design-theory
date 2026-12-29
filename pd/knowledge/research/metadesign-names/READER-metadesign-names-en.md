@@ -16,11 +16,11 @@ date: 2026-12-29
 The two things being connected each have a page of their own.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="metadesign.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Metadesign? (in Japanese)</span><span class="reader-linkcard__sub">What has generally been called metadesign. What it points to differs from theory to theory.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/metadesign.html</span></span>
+<a class="reader-linkcard glow-link" href="metadesign-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Metadesign?</span><span class="reader-linkcard__sub">What has generally been called metadesign. What it points to differs from theory to theory.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/metadesign-en.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="asis-tobe-loops.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">How the Project Design Flow Is Made (in Japanese)</span><span class="reader-linkcard__sub">Three levels: the design, the design method, and how that method is made. This site's metadesign is the third.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html</span></span>
+<a class="reader-linkcard glow-link" href="asis-tobe-loops-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">How the Project Design Flow Is Made</span><span class="reader-linkcard__sub">Three levels: the design, the design method, and how that method is made. This site's metadesign is the third.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/asis-tobe-loops-en.html</span></span>
 </a>
 </div>
 
@@ -44,7 +44,7 @@ The two things being connected each have a page of their own.
 
 </div>
 
-The terms were made on this site for telling the uses apart, and are not the words of the people who wrote the theories. They do not settle which use is correct, and one piece of work may fit several of the names. The original uses are explained in "[What Is Metadesign?](metadesign.html)" (in Japanese). From here on, the subject is what was adjusted, and how, in order to use them on this site.
+The terms were made on this site for telling the uses apart, and are not the words of the people who wrote the theories. They do not settle which use is correct, and one piece of work may fit several of the names. The original uses are explained in "[What Is Metadesign?](metadesign-en.html)". From here on, the subject is what was adjusted, and how, in order to use them on this site.
 
 ## Metadesign of X
 
@@ -78,7 +78,7 @@ For a project that puts on an event, there are the following three levels. The e
 
 </div>
 
-What corresponds to 3 on this site is "[How the Project Design Flow Is Made](asis-tobe-loops.html)" (in Japanese).
+What corresponds to 3 on this site is "[How the Project Design Flow Is Made](asis-tobe-loops-en.html)".
 
 "Metadesign of X" is used only for level 3. The similar term "design methodology" can refer to discussion of the methods in 2 and also to discussion of how methods are made in 3, so the word alone does not settle which level is meant. It is too broad for naming the topic of this site, and is used only as a collective name for discussion of methods.
 
@@ -88,17 +88,17 @@ What corresponds to 3 on this site is "[How the Project Design Flow Is Made](asi
 
 | Topic | Who designs | On this site |
 |---|---|---|
-| The flow of the design flow | Oneself | What is being done while this site is made. It is written out in "[How the Project Design Flow Is Made](asis-tobe-loops.html)" (in Japanese) |
+| The flow of the design flow | Oneself | What is being done while this site is made. It is written out in "[How the Project Design Flow Is Made](asis-tobe-loops-en.html)" |
 | How to have AI do it | AI | The whole of the repository that holds this site, from its documents and rules to the mechanisms that put the AI to work (the harness), such as work procedures and automatic checks |
 | How to have readers do it | Readers | All the pages of this site, written for readers |
 
 </div>
 
-The first differs from the other two in what one acts on. When you do the designing yourself, you work on the thing being made. When you have others design, you work with the ones who design. You have to think about what to entrust, what to convey, how long to wait and at what point to judge, so a person who is good at design is not necessarily good at having others do it. The same holds when entrusting work to someone who reports to you. What one does when entrusting is set out in "[How to Have Others Design](letting-design.html)" (in Japanese; under construction).
+The first differs from the other two in what one acts on. When you do the designing yourself, you work on the thing being made. When you have others design, you work with the ones who design. You have to think about what to entrust, what to convey, how long to wait and at what point to judge, so a person who is good at design is not necessarily good at having others do it. The same holds when entrusting work to someone who reports to you. What one does when entrusting is set out in "[How to Have Others Design](letting-design-en.html)".
 
 The three nest inside one another. Readers too, if they rework the method they received to fit their own project, are doing metadesign themselves. If they design that method into a form that has the people who report to them, or AI, do it, then the readers are now on the side of having others do it. The table can be read once more with the reader put in place of "oneself".
 
-What the three have in common is the timing of reviewing the method. Having others do it means handing over not only the method but also how to see when that method should be reviewed. The clues are set out in "[When to review the method itself](asis-tobe-loops.html#atl-when)" (in Japanese).
+What the three have in common is the timing of reviewing the method. Having others do it means handing over not only the method but also how to see when that method should be reviewed. The clues are set out in "[When to review the method itself](asis-tobe-loops-en.html#atl-when)".
 
 ## Metadesign that lets people join in
 
@@ -129,7 +129,7 @@ It was not assigned to the three levels. What changes may be not one of the thre
 
 <!--OPEN-->
 
-Claude is responsible for the text of this page. pjdhiro decided the meaning of "metadesign of X", how it is used differently from "design methodology", the division of metadesign topics into three, the use of "design method" in a broad sense, and the reading of "metadesign that shapes human perception" as a matter of what is still uncertain about AI society. The other terms, the way the uses are divided, the way they are adjusted and the example of the event are Claude's proposals. Whether AI changes human cognition or the brain was not investigated on this page. What the original sources say is written within the range of the texts read for "[What Is Metadesign?](metadesign.html)" (in Japanese). Virilio's use is taken by way of Giaccardi's paper.
+Claude is responsible for the text of this page. pjdhiro decided the meaning of "metadesign of X", how it is used differently from "design methodology", the division of metadesign topics into three, the use of "design method" in a broad sense, and the reading of "metadesign that shapes human perception" as a matter of what is still uncertain about AI society. The other terms, the way the uses are divided, the way they are adjusted and the example of the event are Claude's proposals. Whether AI changes human cognition or the brain was not investigated on this page. What the original sources say is written within the range of the texts read for "[What Is Metadesign?](metadesign-en.html)". Virilio's use is taken by way of Giaccardi's paper.
 
 ## Sources
 

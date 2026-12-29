@@ -204,8 +204,8 @@ One thing to watch for, though: an AI tends to return a confident, specific answ
 People do not check all the knowledge they use by themselves; they take it in by trusting those who pass it on. This is looked at, together with how research has put it, in a concept page (under construction, in Japanese).
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/knowledge-trust.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Trust in Knowledge (in Japanese)</span><span class="reader-linkcard__sub">For when you look again at whom what you have understood rests on trusting.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/knowledge-trust.html</span></span>
+<a class="reader-linkcard glow-link" href="../reader/knowledge-trust-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Trust in Knowledge?</span><span class="reader-linkcard__sub">For when you look again at whom what you have understood rests on trusting.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/knowledge-trust-en.html</span></span>
 </a>
 </div>
 

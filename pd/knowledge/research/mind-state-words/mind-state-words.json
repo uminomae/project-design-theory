@@ -4222,6 +4222,101 @@
       }
     },
     {
+      "id": "ms-kugiri-en-impulsive",
+      "word": "ms-kugiri-en",
+      "stage": "impulsive",
+      "text": "Make the units short enough that the result can be seen on the spot. Put one thing to do in each unit, and show at once that it is finished. Show how to redo it when it does not go well, together, within the unit",
+      "basis": {
+        "items": [
+          "im-oth-1",
+          "im-control-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-kugiri-en-self-protective",
+      "word": "ms-kugiri-en",
+      "stage": "self-protective",
+      "text": "In each unit, set the work to do now and a form in which its result can be seen. Show long-term goals by tying them to the work within the unit",
+      "basis": {
+        "items": [
+          "tm-sp-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-kugiri-en-conformist",
+      "word": "ms-kugiri-en",
+      "stage": "conformist",
+      "text": "Repeat a set cycle in the same form each time. When changing the form of the units, give notice beforehand",
+      "basis": {
+        "items": [
+          "tm-conf",
+          "tm-conf-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-kugiri-en-expert",
+      "word": "ms-kugiri-en",
+      "stage": "expert",
+      "text": "Divide by coherent pieces of work, and make them long enough for procedures to be refined",
+      "basis": {
+        "items": [
+          "tm-ex",
+          "ex-eff"
+        ]
+      }
+    },
+    {
+      "id": "ms-kugiri-en-achiever",
+      "word": "ms-kugiri-en",
+      "stage": "achiever",
+      "text": "Place milestones for checking results along the way to a long-term goal. Measure the results at each milestone",
+      "basis": {
+        "items": [
+          "tm-ach",
+          "tm-ach-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-kugiri-en-pluralist",
+      "word": "ms-kugiri-en",
+      "stage": "pluralist",
+      "text": "Make the end of each unit a place both for checking results and for reviewing process and relationships",
+      "basis": {
+        "items": [
+          "tm-pl",
+          "pl-process"
+        ]
+      }
+    },
+    {
+      "id": "ms-kugiri-en-strategist",
+      "word": "ms-kugiri-en",
+      "stage": "strategist",
+      "text": "The units may differ from portion to portion. Layer a long purpose with short trials, and choose by the situation which portion to run at which length",
+      "basis": {
+        "items": [
+          "st-history",
+          "tm-st"
+        ]
+      }
+    },
+    {
+      "id": "ms-kugiri-en-construct-aware",
+      "word": "ms-kugiri-en",
+      "stage": "construct-aware",
+      "text": "Allow portions whose units are not decided beforehand, and divide them after seeing how they grow",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-seeds"
+        ]
+      }
+    },
+    {
       "id": "ms-keikaku-impulsive",
       "word": "ms-keikaku",
       "stage": "impulsive",
@@ -4230,6 +4325,101 @@
         "items": [
           "im-oth-2",
           "im-fear-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-keikaku-en-impulsive",
+      "word": "ms-keikaku-en",
+      "stage": "impulsive",
+      "text": "The person who leads holds the complexity of the whole plan. Show the members the one thing to do now and its procedure. As for preparing for forks ahead, show it on the spot when they come up",
+      "basis": {
+        "items": [
+          "im-oth-2",
+          "im-fear-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-keikaku-en-self-protective",
+      "word": "ms-keikaku-en",
+      "stage": "self-protective",
+      "text": "Show the whole plan to everyone, and then show clearly the one next thing to do now. Hand over the preparation for what may happen in the short form “if this happens, do this”",
+      "basis": {
+        "items": [
+          "tm-sp-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-keikaku-en-conformist",
+      "word": "ms-keikaku-en",
+      "stage": "conformist",
+      "text": "Show patterns and procedures first, and give everyone the same plan. Hand over the places that may change together with the procedure for when they do. If uncertainty is handed over as it is, it may be received as anxiety without a procedure",
+      "basis": {
+        "items": [
+          "conf-instr",
+          "conf-uncert"
+        ]
+      }
+    },
+    {
+      "id": "ms-keikaku-en-expert",
+      "word": "ms-keikaku-en",
+      "stage": "expert",
+      "text": "Those who know the matter investigate and plan. Since it tends to harden into one way of doing things, set a rule of writing out the premises in a form that can be doubted, and of lining up at least one alternative",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-eff"
+        ]
+      }
+    },
+    {
+      "id": "ms-keikaku-en-achiever",
+      "word": "ms-keikaku-en",
+      "stage": "achiever",
+      "text": "A plan worked backward from goals and deadlines suits. Write out the conditions under which one believes things can be moved as planned, and check them at the milestones (a list of risks, slack, dates for review)",
+      "basis": {
+        "items": [
+          "tm-ach-2",
+          "ach-control",
+          "tm-ach-3"
+        ]
+      }
+    },
+    {
+      "id": "ms-keikaku-en-pluralist",
+      "word": "ms-keikaku-en",
+      "stage": "pluralist",
+      "text": "Taking it that what lies ahead cannot be known, make a plan of small trials. Before a trial, decide the criteria for whether its result will change the direction",
+      "basis": {
+        "items": [
+          "tm-pl"
+        ]
+      }
+    },
+    {
+      "id": "ms-keikaku-en-strategist",
+      "word": "ms-keikaku-en",
+      "stage": "strategist",
+      "text": "Choose a pattern for each portion and combine them, and place within the plan the points at which the plan is recombined",
+      "basis": {
+        "items": [
+          "st-limits",
+          "st-paradox"
+        ]
+      }
+    },
+    {
+      "id": "ms-keikaku-en-construct-aware",
+      "word": "ms-keikaku-en",
+      "stage": "construct-aware",
+      "text": "Hold the plan as a provisional line, and set the places where results cannot be read as trials whose outcome is not guaranteed",
+      "basis": {
+        "items": [
+          "ca-uncert",
+          "ca-seeds"
         ]
       }
     },
@@ -4246,6 +4436,100 @@
       }
     },
     {
+      "id": "ms-kimari-en-impulsive",
+      "word": "ms-kimari-en",
+      "stage": "impulsive",
+      "text": "Show very few rules, in concrete form. Show beforehand what happens when they are not kept, and treat it the same way every time, so that the connection with the behavior can be understood. Also set, as a rule, a place and a procedure to return to when someone falls apart because things do not go as they want",
+      "basis": {
+        "items": [
+          "im-rules",
+          "im-control-1"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimari-en-self-protective",
+      "word": "ms-kimari-en",
+      "stage": "self-protective",
+      "text": "Keep the rules few and show them clearly. Show beforehand, the same to everyone, what is gained by keeping them and what happens when they are broken. Do not make exceptions for particular people",
+      "basis": {
+        "items": [
+          "sp-rules",
+          "sp-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimari-en-conformist",
+      "word": "ms-kimari-en",
+      "stage": "conformist",
+      "text": "Put the rules in writing and show them the same to everyone. Write how exceptions are handled beforehand, too. When rules differ from another team's, show this not as a difference in who is right but as a difference in the setting each is placed in",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-rules-2",
+          "conf-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimari-en-expert",
+      "word": "ms-kimari-en",
+      "stage": "expert",
+      "text": "Show rules as standards of quality, and leave room for people with the expertise to refine the procedures. Settle clashes between people with different expertise not by which is right but by what has to be satisfied (acceptance criteria)",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-right"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimari-en-achiever",
+      "word": "ms-kimari-en",
+      "stage": "achiever",
+      "text": "Show rules together with their purpose, and write into the rules the procedure for changing them (who, for what reason, and whom to tell)",
+      "basis": {
+        "items": [
+          "ach-rules"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimari-en-pluralist",
+      "word": "ms-kimari-en",
+      "stage": "pluralist",
+      "text": "Everyone makes the rules together, and they are shown as something that can be changed. On top of that, make just one point firm: until they are changed, they are kept",
+      "basis": {
+        "items": [
+          "pl-rules",
+          "pl-box"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimari-en-strategist",
+      "word": "ms-kimari-en",
+      "stage": "strategist",
+      "text": "Remake the rules themselves while proceeding, and add to each rule what thinking it came from",
+      "basis": {
+        "items": [
+          "st-rules"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimari-en-construct-aware",
+      "word": "ms-kimari-en",
+      "stage": "construct-aware",
+      "text": "Leave room to review even the yardstick that decides whether a rule is good or bad. In a group with many people at other stages, do not ask everyone for this review",
+      "basis": {
+        "items": [
+          "ca-rules"
+        ]
+      }
+    },
+    {
       "id": "ms-kimekata-impulsive",
       "word": "ms-kimekata",
       "stage": "impulsive",
@@ -4254,6 +4538,101 @@
         "items": [
           "im-oth-2",
           "im-fear-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimekata-en-impulsive",
+      "word": "ms-kimekata-en",
+      "stage": "impulsive",
+      "text": "The person who leads mainly carries the deciding. Hand decisions to members in a form that needs comparing in only one direction (choosing from two or three)",
+      "basis": {
+        "items": [
+          "im-oth-2",
+          "im-fear-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimekata-en-self-protective",
+      "word": "ms-kimekata-en",
+      "stage": "self-protective",
+      "text": "Make clear who decides, and show the reason for the decision and how each person's share was decided. Do not create forms in which things are decided out of sight",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-preocc"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimekata-en-conformist",
+      "word": "ms-kimekata-en",
+      "stage": "conformist",
+      "text": "Make clear who decides. Deciding by agreement tends to become an agreement in which objections go unsaid, so set, as a rule, time for voicing worries and objections before deciding",
+      "basis": {
+        "items": [
+          "conf-org",
+          "conf-def"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimekata-en-expert",
+      "word": "ms-kimekata-en",
+      "stage": "expert",
+      "text": "Mark out a range and entrust it. Within the range the person decides; for decisions that cross ranges, agree on the criteria first and then decide",
+      "basis": {
+        "items": [
+          "ex-oth-1",
+          "ex-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimekata-en-achiever",
+      "word": "ms-kimekata-en",
+      "stage": "achiever",
+      "text": "For work whose goal is shared, try leaving the way of doing it to the person in charge. Ask those to whom it was entrusted whether it is leaning toward deciding one-sidedly",
+      "basis": {
+        "items": [
+          "ach-oth-6",
+          "ach-control-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimekata-en-pluralist",
+      "word": "ms-kimekata-en",
+      "stage": "pluralist",
+      "text": "Make a place for gathering voices. At the same time, before discussing the content, decide the way of deciding itself (the deadline, who decides in the end, the procedure when agreement cannot be reached)",
+      "basis": {
+        "items": [
+          "pl-text",
+          "pl-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimekata-en-strategist",
+      "word": "ms-kimekata-en",
+      "stage": "strategist",
+      "text": "Change the way of deciding with the situation, and discern where to decide and where to entrust. Look at whether irritation when those entrusted do not follow one's own pattern is bringing back a form of deciding from above",
+      "basis": {
+        "items": [
+          "st-oth-7",
+          "st-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimekata-en-construct-aware",
+      "word": "ms-kimekata-en",
+      "stage": "construct-aware",
+      "text": "For a proposal from the person in charge, ask for that person's own reasons, and look at the limits of the proposal as well",
+      "basis": {
+        "items": [
+          "ca-oth-2"
         ]
       }
     },
@@ -4270,6 +4649,105 @@
       }
     },
     {
+      "id": "ms-fuan-en-impulsive",
+      "word": "ms-fuan-en",
+      "stage": "impulsive",
+      "text": "Anxiety may not come out in a form that has a name. Keep the people and the place that can be relied on in trouble always the same, and do not create forms that feel like being abandoned (leaving someone alone; dropping someone without a word)",
+      "basis": {
+        "items": [
+          "im-main",
+          "im-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "ms-fuan-en-self-protective",
+      "word": "ms-fuan-en",
+      "stage": "self-protective",
+      "text": "Keep shares, order and the criteria of evaluation open, and make fairness visible. When looking back on a failure, start not from whose fault it was but from the facts of what happened",
+      "basis": {
+        "items": [
+          "sp-main",
+          "sp-preocc",
+          "sp-def"
+        ]
+      }
+    },
+    {
+      "id": "ms-fuan-en-conformist",
+      "word": "ms-fuan-en",
+      "stage": "conformist",
+      "text": "Show everyone a role and a place where they belong, and do not leave anyone out. For evaluation, choose a form of recognition within the group over one that exposes a single person",
+      "basis": {
+        "items": [
+          "conf-main",
+          "conf-main-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-fuan-en-expert",
+      "word": "ms-fuan-en",
+      "stage": "expert",
+      "text": "Make it a rule that criticism is directed not at people but at work products and procedures. Provide a place where skill is recognized",
+      "basis": {
+        "items": [
+          "ex-main",
+          "ex-oth-2",
+          "ex-def"
+        ]
+      }
+    },
+    {
+      "id": "ms-fuan-en-achiever",
+      "word": "ms-fuan-en",
+      "stage": "achiever",
+      "text": "Show progress that can be measured. Counting only advances can hide deadlocks, so set a yardstick that also counts decisions to stop, go back or quit as results",
+      "basis": {
+        "items": [
+          "ach-dep",
+          "ach-fear-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-fuan-en-pluralist",
+      "word": "ms-fuan-en",
+      "stage": "pluralist",
+      "text": "Do not measure only by the yardstick of competition, and leave room by not binding too tightly to patterns. When cynicism continues, ask the person what they are stuck on, and restate the purpose",
+      "basis": {
+        "items": [
+          "pl-dep-a",
+          "pl-dep-b",
+          "pl-def"
+        ]
+      }
+    },
+    {
+      "id": "ms-fuan-en-strategist",
+      "word": "ms-fuan-en",
+      "stage": "strategist",
+      "text": "Share the purpose and the thinking that is valued, and set up roles in which the person's potential comes alive",
+      "basis": {
+        "items": [
+          "st-main",
+          "st-main-3"
+        ]
+      }
+    },
+    {
+      "id": "ms-fuan-en-construct-aware",
+      "word": "ms-fuan-en",
+      "stage": "construct-aware",
+      "text": "Provide someone who listens to the complexity as it is. Do not ask too much for explanations to be made short and tidy",
+      "basis": {
+        "items": [
+          "ca-main",
+          "ca-main-3"
+        ]
+      }
+    },
+    {
       "id": "ms-furikaeri-impulsive",
       "word": "ms-furikaeri",
       "stage": "impulsive",
@@ -4278,6 +4756,100 @@
         "items": [
           "im-emo-2",
           "im-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "ms-furikaeri-en-impulsive",
+      "word": "ms-furikaeri-en",
+      "stage": "impulsive",
+      "text": "Rather than asking for feelings in words, check together, in a visible form, what could be done and what could not. Also take as they are ways of saying it as the condition of the body (tired, angry)",
+      "basis": {
+        "items": [
+          "im-emo-2",
+          "im-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "ms-furikaeri-en-self-protective",
+      "word": "ms-furikaeri-en",
+      "stage": "self-protective",
+      "text": "Rather than asking about feelings, use a short form: show the result and decide the one next thing",
+      "basis": {
+        "items": [
+          "sp-emo-1",
+          "sp-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-furikaeri-en-conformist",
+      "word": "ms-furikaeri-en",
+      "stage": "conformist",
+      "text": "Problems are unlikely to come out when one asks “Are there any problems?”, so use a pattern that puts problems out as facts (numbers, what happened). Treat a problem as one of procedure, not of people",
+      "basis": {
+        "items": [
+          "conf-emo-1",
+          "conf-def"
+        ]
+      }
+    },
+    {
+      "id": "ms-furikaeri-en-expert",
+      "word": "ms-furikaeri-en",
+      "stage": "expert",
+      "text": "Carry it out as a review of procedures and quality. When dealing with a departure from the rules, check what happened before turning to feelings",
+      "basis": {
+        "items": [
+          "exp-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "ms-furikaeri-en-achiever",
+      "word": "ms-furikaeri-en",
+      "stage": "achiever",
+      "text": "Measure and review at the milestones, and reorient toward the next goal. Feelings and motives can also be included in looking back",
+      "basis": {
+        "items": [
+          "ach-emo-1",
+          "tm-ach-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-furikaeri-en-pluralist",
+      "word": "ms-furikaeri-en",
+      "stage": "pluralist",
+      "text": "Make it a looking back in which people share feelings and thoughts. At the end, place an exit: decide one thing to change next",
+      "basis": {
+        "items": [
+          "plu-emo-1",
+          "plu-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-furikaeri-en-strategist",
+      "word": "ms-furikaeri-en",
+      "stage": "strategist",
+      "text": "Make it a looking back that corrects the way of proceeding itself, and set the role of critic as a rule",
+      "basis": {
+        "items": [
+          "str-emo-1",
+          "st-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "ms-furikaeri-en-construct-aware",
+      "word": "ms-furikaeri-en",
+      "stage": "construct-aware",
+      "text": "Question the feelings and conclusions that came out once more on the spot, and then close",
+      "basis": {
+        "items": [
+          "ca-emo-2"
         ]
       }
     },
@@ -4936,6 +5508,91 @@
       }
     },
     {
+      "id": "knowledge-trust-en-self-protective",
+      "word": "knowledge-trust-en",
+      "stage": "self-protective",
+      "text": "What someone who must know says may be received first as something that might be a deception, and receiving knowledge by believing people may itself look dangerous",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-trust-en-conformist",
+      "word": "knowledge-trust-en",
+      "stage": "conformist",
+      "text": "It may be received as taking in knowledge without question, on the belief that the people above or everyone's way of doing things must know. Relying may not be felt as relying, and may look like a matter of course",
+      "basis": {
+        "items": [
+          "conf-def",
+          "conf-rules",
+          "conf-instr"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-trust-en-expert",
+      "word": "knowledge-trust-en",
+      "stage": "expert",
+      "text": "Even if one relies on others outside one's own specialty, relying on another person's understanding within it may look like something that damages one's own certainty. Whom to rely on may be decided by whether the other person's skill measures up to one's own standards",
+      "basis": {
+        "items": [
+          "ex-oth-1",
+          "ex-main-4"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-trust-en-achiever",
+      "word": "knowledge-trust-en",
+      "stage": "achiever",
+      "text": "It may be received as entrusting things to others in expectation of good results. Having entrusted them, the person may tend to estimate highly the degree to which they themselves can control the results",
+      "basis": {
+        "items": [
+          "ach-oth-6",
+          "ach-control"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-trust-en-pluralist",
+      "word": "knowledge-trust-en",
+      "stage": "pluralist",
+      "text": "Knowing by relying on authority or on the common sense of the world may look doubtful. Instead, one's own here-and-now experience may be what is relied on",
+      "basis": {
+        "items": [
+          "pl-distrust",
+          "plu-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-trust-en-strategist",
+      "word": "knowledge-trust-en",
+      "stage": "strategist",
+      "text": "It may be received as working out whom to rely on for knowing, and how far, by comparing a number of views. The person may rely on others while knowing the limits of what they themselves can control",
+      "basis": {
+        "items": [
+          "st-rules",
+          "st-limits"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-trust-en-construct-aware",
+      "word": "knowledge-trust-en",
+      "stage": "construct-aware",
+      "text": "It may be received from the place where knowing, too, is a construct made by people, and there is no foothold from which everything can be checked without relying on others",
+      "basis": {
+        "items": [
+          "ca-uncert",
+          "tm-ca"
+        ]
+      }
+    },
+    {
       "id": "thinking-self-protective",
       "word": "thinking",
       "stage": "self-protective",
@@ -5281,6 +5938,93 @@
       "word": "leadership",
       "stage": "construct-aware",
       "text": "リーダーシップは、決まった組織の役より、自分が人類への寄与と思う仕事の一つの形として受け取られるのかもしれない。済めば離れる役として",
+      "basis": {
+        "items": [
+          "ca-lead",
+          "ca-seeds"
+        ]
+      }
+    },
+    {
+      "id": "leadership-en-self-protective",
+      "word": "leadership-en",
+      "stage": "self-protective",
+      "text": "Leadership may be received as a power to know what others want and move them as one likes, or as a power to bind one's allies together and face the enemy",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "leadership-en-conformist",
+      "word": "leadership-en",
+      "stage": "conformist",
+      "text": "Leadership may be received less as something one has oneself than as something held by those above or those who lead, who give guidance",
+      "basis": {
+        "items": [
+          "conf-lead",
+          "conf-instr"
+        ]
+      }
+    },
+    {
+      "id": "leadership-en-expert",
+      "word": "leadership-en",
+      "stage": "expert",
+      "text": "Leadership may be received as a person of sure skill showing the correct way and having people follow that standard",
+      "basis": {
+        "items": [
+          "ex-lead",
+          "ex-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "leadership-en-achiever",
+      "word": "leadership-en",
+      "stage": "achiever",
+      "text": "Leadership may be received as a role to take on when needed in order to reach a goal. The person may see deciding for everyone's sake as the content of that role",
+      "basis": {
+        "items": [
+          "ach-lead",
+          "ach-control-2"
+        ]
+      }
+    },
+    {
+      "id": "leadership-en-pluralist",
+      "word": "leadership-en",
+      "stage": "pluralist",
+      "text": "Leadership may be received with hesitation, as a power of standing above others that clashes with values that prize equality and each person's voice",
+      "basis": {
+        "items": [
+          "pl-text",
+          "pl-love",
+          "pl-lead"
+        ]
+      }
+    },
+    {
+      "id": "leadership-en-strategist",
+      "word": "leadership-en",
+      "stage": "strategist",
+      "text": "Leadership may be received as a working that helps people grow and serves the larger system and future generations. Choosing which voices to heed in deciding may also be part of that working",
+      "basis": {
+        "items": [
+          "st-oth-3",
+          "st-lead",
+          "st-lead-2",
+          "st-lead-3"
+        ]
+      }
+    },
+    {
+      "id": "leadership-en-construct-aware",
+      "word": "leadership-en",
+      "stage": "construct-aware",
+      "text": "Leadership may be received less as a fixed role in an organization than as one form of the work one sees as one's contribution to humanity, and as a role to leave once it is done",
       "basis": {
         "items": [
           "ca-lead",
@@ -5777,6 +6521,104 @@
       }
     },
     {
+      "id": "conflict-en-self-protective",
+      "word": "conflict-en",
+      "stage": "self-protective",
+      "text": "Conflict may be received as a struggle for power between enemies and allies. Even being torn within one's own mind may look like something that happened because of someone else",
+      "basis": {
+        "items": [
+          "sp-oth-3",
+          "sp-def"
+        ]
+      }
+    },
+    {
+      "id": "conflict-en-conformist",
+      "word": "conflict-en",
+      "stage": "conformist",
+      "text": "Conflict may be received as something that must not happen among one's group. Even when a different opinion comes up, the person may treat it as if it had not happened, or try to have someone above decide",
+      "basis": {
+        "items": [
+          "conf-def",
+          "conf-boat",
+          "conf-diverse"
+        ]
+      }
+    },
+    {
+      "id": "conflict-en-expert",
+      "word": "conflict-en",
+      "stage": "expert",
+      "text": "Conflict may be received as a problem of deciding which side is right. Opposition to one's own idea may sound like blame aimed at one's whole self",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-crit"
+        ]
+      }
+    },
+    {
+      "id": "conflict-en-achiever",
+      "word": "conflict-en",
+      "stage": "achiever",
+      "text": "Conflict may be received as one of the problems to be solved on the way to the goal. The person can listen to opposing opinions, but may find it hard to choose to leave things undecided",
+      "basis": {
+        "items": [
+          "ach-trust",
+          "ach-society"
+        ]
+      }
+    },
+    {
+      "id": "conflict-en-pluralist",
+      "word": "conflict-en",
+      "stage": "pluralist",
+      "text": "Conflict may draw interest in itself, as differences coming into the open. While making room for every voice, it may also happen that no one can decide any longer",
+      "basis": {
+        "items": [
+          "pl-diff",
+          "pl-oth-4",
+          "pl-text"
+        ]
+      }
+    },
+    {
+      "id": "conflict-en-strategist",
+      "word": "conflict-en",
+      "stage": "strategist",
+      "text": "Conflict may be received as a tension that is always there between two values that depend on each other. The person may not hurry to settle on one side, and may also leave room for the other person's own way of resolving it",
+      "basis": {
+        "items": [
+          "st-design",
+          "st-paradox",
+          "st-oth-7"
+        ]
+      }
+    },
+    {
+      "id": "conflict-en-construct-aware",
+      "word": "conflict-en",
+      "stage": "construct-aware",
+      "text": "The person may first notice their own habit of naming something conflict and wanting to decide whether it is good or bad. They may accept the other person's way of resolving it while also seeing its limits",
+      "basis": {
+        "items": [
+          "ca-rules",
+          "ca-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "conflict-en-unitive",
+      "word": "conflict-en",
+      "stage": "unitive",
+      "text": "Conflict may be witnessed as a part of being, which need not be resolved or cancelled out",
+      "basis": {
+        "items": [
+          "un-conflict"
+        ]
+      }
+    },
+    {
       "id": "meeting-self-protective",
       "word": "meeting",
       "stage": "self-protective",
@@ -5870,6 +6712,107 @@
       "word": "meeting",
       "stage": "unitive",
       "text": "会議は、決まることも決まらないことも、過度に張りつめずに見届ける場として受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-goal",
+          "un-conflict"
+        ]
+      }
+    },
+    {
+      "id": "meeting-en-self-protective",
+      "word": "meeting-en",
+      "stage": "self-protective",
+      "text": "A meeting may be received as an occasion for seeing who holds power. The person may feel that if they speak their wishes or troubles aloud, others will take advantage of them",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "meeting-en-conformist",
+      "word": "meeting-en",
+      "stage": "conformist",
+      "text": "A meeting may be received as an occasion for confirming that one is there as one of the group. Even with a different idea, the person may not make waves, and may go along with what those above say",
+      "basis": {
+        "items": [
+          "conf-boat",
+          "conf-lead",
+          "conf-diverse"
+        ]
+      }
+    },
+    {
+      "id": "meeting-en-expert",
+      "word": "meeting-en",
+      "stage": "expert",
+      "text": "A meeting may be received as an occasion for showing the correct way of doing things. The person may listen to the other's words and then add their own opinion, and a criticism of a proposal they put forward may sound like a rebuke of their whole self",
+      "basis": {
+        "items": [
+          "ex-oth-3",
+          "ex-rules",
+          "ex-crit"
+        ]
+      }
+    },
+    {
+      "id": "meeting-en-achiever",
+      "word": "meeting-en",
+      "stage": "achiever",
+      "text": "A meeting may be received as an occasion for deciding, on the way to the goal. The person also takes an interest in people's feelings, but a meeting that ends without a decision may look like time slipping away",
+      "basis": {
+        "items": [
+          "ach-oth-2",
+          "ach-urgent",
+          "ach-society"
+        ]
+      }
+    },
+    {
+      "id": "meeting-en-pluralist",
+      "word": "meeting-en",
+      "stage": "pluralist",
+      "text": "A meeting may be received as something for making room for every voice. Interest may turn to the process and the relationships rather than the conclusion, and it may also happen that no one takes the lead and decides any longer",
+      "basis": {
+        "items": [
+          "pl-oth-4",
+          "pl-process",
+          "pl-text"
+        ]
+      }
+    },
+    {
+      "id": "meeting-en-strategist",
+      "word": "meeting-en",
+      "stage": "strategist",
+      "text": "A meeting may be received as an occasion for comparing different views and bringing them together, while choosing whose voices are needed. When strong feelings come out, the person may treat them as a clue to what should be looked at",
+      "basis": {
+        "items": [
+          "st-stake",
+          "st-rules",
+          "str-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "meeting-en-construct-aware",
+      "word": "meeting-en",
+      "stage": "construct-aware",
+      "text": "The person may be there while noticing that the purposes and divisions decided in the meeting are also things people made. They may also notice their own habit of wanting to decide at once whether something is good or bad",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-rules"
+        ]
+      }
+    },
+    {
+      "id": "meeting-en-unitive",
+      "word": "meeting-en",
+      "stage": "unitive",
+      "text": "A meeting may be received as an occasion for witnessing, without excessive tension, both what gets decided and what does not",
       "basis": {
         "items": [
           "un-goal",
@@ -6065,6 +7008,104 @@
       "word": "nemawashi",
       "stage": "unitive",
       "text": "根回しは、まとめようと力まずに、一人ひとりと会っておくこととして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-goal",
+          "un-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-en-self-protective",
+      "word": "nemawashi-en",
+      "stage": "self-protective",
+      "text": "Nemawashi may be received as a scheme going on where one cannot see it. When doing it oneself, it may be grasped as gaining more allies and making the first move",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-en-conformist",
+      "word": "nemawashi-en",
+      "stage": "conformist",
+      "text": "Nemawashi may be received as consideration for not making waves in front of everyone. On finding out that one was the only one not told, one may feel left out of the group",
+      "basis": {
+        "items": [
+          "conf-boat",
+          "conf-main",
+          "conf-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-en-expert",
+      "word": "nemawashi-en",
+      "stage": "expert",
+      "text": "Nemawashi may be received as a roundabout chore that a correct proposal would not need. Even when doing it, the person may tend to argue for the correctness of their own proposal rather than listen to the other person",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-oth-3",
+          "ex-solo"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-en-achiever",
+      "word": "nemawashi-en",
+      "stage": "achiever",
+      "text": "Nemawashi may be received as an arrangement for reaching the goal quickly. What was carried forward in the belief that it was for everyone may sometimes look to others like a one-sided decision",
+      "basis": {
+        "items": [
+          "ach-control-2",
+          "tm-ach-2"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-en-pluralist",
+      "word": "nemawashi-en",
+      "stage": "pluralist",
+      "text": "Nemawashi may be received with suspicion, as power at work where it is not in the open. At the same time, the person may see worth in hearing each voice in advance, one by one",
+      "basis": {
+        "items": [
+          "pl-rules-2",
+          "pl-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-en-strategist",
+      "word": "nemawashi-en",
+      "stage": "strategist",
+      "text": "Nemawashi may be received as choosing whose opinions are needed before deciding, and listening to them. The person may take care both to reach a settlement quickly and to keep differing voices",
+      "basis": {
+        "items": [
+          "st-stake",
+          "st-design"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-en-construct-aware",
+      "word": "nemawashi-en",
+      "stage": "construct-aware",
+      "text": "While going around talking in the belief that it is for the other person's sake, one may also notice within oneself a wish for the other person to change",
+      "basis": {
+        "items": [
+          "ca-shadow",
+          "ca-rules"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-en-unitive",
+      "word": "nemawashi-en",
+      "stage": "unitive",
+      "text": "Nemawashi may be received as meeting with each person beforehand, without straining to bring things together",
       "basis": {
         "items": [
           "un-goal",
@@ -6811,6 +7852,99 @@
       "example": "表がひとりで育ち始めたら、手を離す"
     },
     {
+      "id": "metadesign-en-self-protective",
+      "word": "metadesign-en",
+      "stage": "self-protective",
+      "text": "It may sound like talk about who holds the power to decide. Even if something is handed over with \"You are free to remake it\", the person is likely to be on guard for a hidden motive",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-rules"
+        ]
+      },
+      "example": "The person first checks, \"If I change it, won't I be blamed later?\""
+    },
+    {
+      "id": "metadesign-en-conformist",
+      "word": "metadesign-en",
+      "stage": "conformist",
+      "text": "The way of proceeding may look like something decided by those above or by the people who made it, and the person may be at a loss when told that they may change it themselves. They are likely to ask instead for clear instructions on how to use it",
+      "basis": {
+        "items": [
+          "conf-instr",
+          "conf-rules"
+        ]
+      },
+      "example": "Handed a table that can be freely corrected, the person asks, \"Please teach me the correct way to use it\""
+    },
+    {
+      "id": "metadesign-en-expert",
+      "word": "metadesign-en",
+      "stage": "expert",
+      "text": "It may be received as polishing the correct way of doing things still further. Parts that others have remade may look spoiled, and the person is likely to put them right themselves",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-delegate"
+        ]
+      },
+      "example": "The person puts a column that someone else added back to its original form"
+    },
+    {
+      "id": "metadesign-en-achiever",
+      "word": "metadesign-en",
+      "stage": "achiever",
+      "text": "It may be familiar, as reviewing the way of proceeding too for the sake of results. While the person can entrust work to people who go about it differently, they are also likely to think that they can foresee even how it will be used",
+      "basis": {
+        "items": [
+          "ach-frame",
+          "ach-oth-6",
+          "ach-control"
+        ]
+      },
+      "example": "The person agrees only on the goal, and leaves the way the table is used to each person"
+    },
+    {
+      "id": "metadesign-en-pluralist",
+      "word": "metadesign-en",
+      "stage": "pluralist",
+      "text": "The person may be moved more by everyone joining in the process of making than by the finished thing. In trying to hear every voice equally, it is also likely that no one decides any more",
+      "basis": {
+        "items": [
+          "pl-process",
+          "pl-text"
+        ]
+      },
+      "example": "The person goes on discussing whether to add a column, and the table is never settled"
+    },
+    {
+      "id": "metadesign-en-strategist",
+      "word": "metadesign-en",
+      "stage": "strategist",
+      "text": "It may be received as preparing the environment so that others can find their own way of solving things. Out of wishing them well, the person is also likely to overlook what is asked for by people who do not want to become makers",
+      "basis": {
+        "items": [
+          "st-oth-7",
+          "st-limits",
+          "st-recipient"
+        ]
+      },
+      "example": "The person sets out a few examples of use, and then waits for the other side's own devising"
+    },
+    {
+      "id": "metadesign-en-construct-aware",
+      "word": "metadesign-en",
+      "stage": "construct-aware",
+      "text": "The person may find it rewarding that things go on being remade even without them. The line that divides \"meta\" from \"design\" is also likely to look like something drawn by people",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-dispensable"
+        ]
+      },
+      "example": "When the table begins to grow by itself, the person lets go of it"
+    },
+    {
       "id": "letting-design-self-protective",
       "word": "letting-design",
       "stage": "self-protective",
@@ -6900,6 +8034,97 @@
         ]
       },
       "example": "手順書を渡しながら、「合わなければ捨ててください」と添える"
+    },
+    {
+      "id": "letting-design-en-self-protective",
+      "word": "letting-design-en",
+      "stage": "self-protective",
+      "text": "When entrusting, the person may read what the other side wants and try to move them skillfully. When entrusted, they are likely to look first at whether there is something in it for them. If they see a gain, they are likely to be quick to start",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-rules"
+        ]
+      },
+      "example": "The person asks, \"And what do I gain from it?\""
+    },
+    {
+      "id": "letting-design-en-conformist",
+      "word": "letting-design-en",
+      "stage": "conformist",
+      "text": "When entrusting, the person is likely to ask for things to be done according to rules and precedent. When entrusted, they find it easy to act if there are clear instructions, and being asked for corrections may sound like being blamed",
+      "basis": {
+        "items": [
+          "conf-instr",
+          "conf-feedback"
+        ]
+      },
+      "example": "The person checks, \"Is the same form as before all right?\""
+    },
+    {
+      "id": "letting-design-en-expert",
+      "word": "letting-design-en",
+      "stage": "expert",
+      "text": "When entrusting, the person is likely to want it done in their own way, and to take it back if it is not. When entrusted, it becomes a place to show their skill, and corrections may sound like criticism of that skill",
+      "basis": {
+        "items": [
+          "ex-delegate",
+          "ex-crit"
+        ]
+      },
+      "example": "The person redraws, by themselves and overnight, the drawing that was handed over"
+    },
+    {
+      "id": "letting-design-en-achiever",
+      "word": "letting-design-en",
+      "stage": "achiever",
+      "text": "When entrusting, the person is likely to agree on the goal and leave the method to the other side. For that very reason, they are also likely to think that they foresee things well, and to forget to hand over clues for reviewing",
+      "basis": {
+        "items": [
+          "ach-oth-6",
+          "ach-control"
+        ]
+      },
+      "example": "The person hands over only the goal and the deadline, and notices only later that things drifted along the way"
+    },
+    {
+      "id": "letting-design-en-pluralist",
+      "word": "letting-design-en",
+      "stage": "pluralist",
+      "text": "Both when entrusting and when entrusted, the person may value the process of deciding together. It is also likely to stay vague who decides",
+      "basis": {
+        "items": [
+          "pl-process",
+          "pl-text"
+        ]
+      },
+      "example": "The person says \"Let's all decide together\", and there is no one who decides"
+    },
+    {
+      "id": "letting-design-en-strategist",
+      "word": "letting-design-en",
+      "stage": "strategist",
+      "text": "When entrusting, the person is likely to be able to wait for the other side to find their own way. The wish for them to grow may come first, and it is also likely that a request for instructions right now is overlooked",
+      "basis": {
+        "items": [
+          "st-oth-7",
+          "st-recipient"
+        ]
+      },
+      "example": "The person asks back, \"What would you like to do?\", and the other side is at a loss"
+    },
+    {
+      "id": "letting-design-en-construct-aware",
+      "word": "letting-design-en",
+      "stage": "construct-aware",
+      "text": "The person may see things running without them as a sign that the entrusting is complete. The six moves handed over are also likely to look like one set of provisionally drawn lines",
+      "basis": {
+        "items": [
+          "ca-dispensable",
+          "ca-maps"
+        ]
+      },
+      "example": "While handing over the written procedure, the person adds, \"If it does not fit, please throw it away\""
     }
   ],
   "tables": {
@@ -7970,6 +9195,83 @@
         }
       ]
     },
+    "method-ai-comprehension-debt-en": {
+      "about": "method-ai-comprehension-debt の英語版（Claude の訳）。日本語の表を直したら、同じ作業で合わせる",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "Stage",
+          "type": "stage"
+        },
+        {
+          "head": "How it may be read",
+          "type": "text",
+          "key": "reading"
+        },
+        {
+          "head": "What can be used with that reading",
+          "type": "text",
+          "key": "use"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "label": "Impulsive",
+          "reading": "Rather than the term comprehension debt, the part that says leaving things to AI makes them fast to make is picked out and read",
+          "use": "Deciding on just one place to write oneself becomes an entrance to noticing where one is borrowing"
+        },
+        {
+          "stage": "self-protective",
+          "label": "Self-protective",
+          "reading": "Read as a way to get by without showing others what one does not understand",
+          "use": "The place for the part that cannot be repaid (the table of the form of money in Chapter 3) can be used as a ledger for keeping track, by oneself, of what one does not understand"
+        },
+        {
+          "stage": "conformist",
+          "label": "Conformist",
+          "reading": "Read as a set form in which one can feel at ease by leaving things to rules and checks",
+          "use": "The power to repay, in the table of the form of money in Chapter 3, can be used as a clue for looking again at a team's rules and checks"
+        },
+        {
+          "stage": "expert",
+          "label": "Expert",
+          "reading": "How the words debt and portfolio are applied, and how rough the counting in Chapter 4 is, are what is looked at",
+          "use": "The original notes can be reached from the folds marked Note, so the way of counting can be rechecked with one's own records"
+        },
+        {
+          "stage": "achiever",
+          "label": "Achiever",
+          "reading": "Read as a procedure for allocating borrowing in order to keep making things fast",
+          "use": "The division into core and periphery can be used as a check before deciding how far to leave things to AI"
+        },
+        {
+          "stage": "pluralist",
+          "label": "Pluralist",
+          "reading": "The part that says there is no correct answer for how far to borrow is read as an example of allocations that differ from person to person",
+          "use": "This site's allocation can be used as one example to set beside the allocation in one's own setting"
+        },
+        {
+          "stage": "strategist",
+          "label": "Strategist",
+          "reading": "Borrowing, the power to repay and the harness are read as a frame for putting together the whole system of people and AI",
+          "use": "It can be used as a map for finding from records, as in the table of rates of divergence in Chapter 4, where human judgment is needed, and for choosing what to move into rules and checks"
+        },
+        {
+          "stage": "construct-aware",
+          "label": "Construct-aware",
+          "reading": "Own capital, borrowing and the power to repay too are read as one way of cutting, made with the words of money",
+          "use": "The remaining questions in Chapter 5 can be used as questions to hold without closing them"
+        },
+        {
+          "stage": "unitive",
+          "label": "Unitive",
+          "reading": "Borrowing and repaying alike are received as they are, as part of the flow that people and AI make",
+          "use": "It can be used as a way of seeing that watches over where one is borrowing now and where one is repaying, without deciding whether the allocation is good or bad"
+        }
+      ]
+    },
     "method-ai-cherny-12": {
       "about": "やり方のページが段階ごとにどう読まれそうか。二つの列は Claude の推測で、言葉の受け取られ方（words）とは別の組。まとめのページには出さない",
       "page_check": "none",
@@ -8039,6 +9341,83 @@
         }
       ]
     },
+    "method-ai-cherny-12-en": {
+      "about": "method-ai-cherny-12 の英語版（Claude の訳・2026-12-29）。日本語の表を直したら、同じ作業で合わせる",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "Stage",
+          "type": "stage"
+        },
+        {
+          "head": "How it may be read",
+          "type": "text",
+          "key": "reading"
+        },
+        {
+          "head": "What can be used with that reading",
+          "type": "text",
+          "key": "use"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "label": "Impulsive",
+          "reading": "Drawn to the phrase \"how its maker uses it,\" and picks out only the items that look quick to try",
+          "use": "It becomes an entrance: choose one item of interest from the table of 12 and try it"
+        },
+        {
+          "stage": "self-protective",
+          "label": "Self-protective",
+          "reading": "Read in search of items that would make things easier if copied, and items that need not be done",
+          "use": "The results table in Chapter 7 can be used as a list for first taking out the items one does not need"
+        },
+        {
+          "stage": "conformist",
+          "label": "Conformist",
+          "reading": "Received as the right model to follow, because it is the way of the person who made Claude Code",
+          "use": "The table of 12 items can be used as a checklist for finding what is not yet in one's own place"
+        },
+        {
+          "stage": "expert",
+          "label": "Expert",
+          "reading": "Looks at how the check and the checklist are made, and at how rough the counting in Chapter 6 is",
+          "use": "The checking tool and the records of the numbers are in the public repo, so they can be rechecked with one's own hands"
+        },
+        {
+          "stage": "achiever",
+          "label": "Achiever",
+          "reading": "Read in order to choose which items would raise the results of one's own work",
+          "use": "The division into copy, change the form, and do not copy can be used as steps of judgment before adopting a tool"
+        },
+        {
+          "stage": "pluralist",
+          "label": "Pluralist",
+          "reading": "Read as differences between places, with the note that there is no one way that suits everyone at the core",
+          "use": "The difference between a team making product code and a one-person repo making text can be looked at beside one's own place"
+        },
+        {
+          "stage": "strategist",
+          "label": "Strategist",
+          "reading": "Read as a way of putting together a whole system: what to leave to AI, and where to keep human judgment",
+          "use": "The way Chapter 5 divides review and approval can be used as material for redrawing the boundaries in one's own system"
+        },
+        {
+          "stage": "construct-aware",
+          "label": "Construct-aware",
+          "reading": "The 12 items and the division into four are both read as one way of cutting things out",
+          "use": "The places where an item does not apply can be used as a clue for looking again at one's own yardstick"
+        },
+        {
+          "stage": "unitive",
+          "label": "Unitive",
+          "reading": "What was copied and what was not are both received as part of a flow in which the work of people and AI keeps changing form",
+          "use": "It can be used as one sheet for looking at the present form of one's own work, without deciding good or bad"
+        }
+      ]
+    },
     "emotion-naming": {
       "about": "感情を言い表す言葉の細かさ（Cook-Greuter 2013 の要約）。自我の発達段階とは と 信頼とは の両方が、ここから出す。items は重なる記述で、文のほうが広い行もある",
       "page_check": "none",
@@ -8099,6 +9478,76 @@
           "naming": [
             "ca-emo-2"
           ]
+        }
+      ]
+    },
+    "emotion-naming-en": {
+      "about": "emotion-naming の英語版（2026-12-29）。日本語の表を直したら、同じ作業で合わせる",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "Stage",
+          "type": "stage"
+        },
+        {
+          "head": "How feelings are put into words",
+          "type": "items",
+          "key": "naming"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "naming": [
+            "sp-emo-2"
+          ],
+          "label": "Self-protective"
+        },
+        {
+          "stage": "conformist",
+          "naming": [
+            "conf-emo-2",
+            "conf-emo-1"
+          ],
+          "label": "Conformist"
+        },
+        {
+          "stage": "expert",
+          "naming": [
+            "exp-emo-1"
+          ],
+          "label": "Expert"
+        },
+        {
+          "stage": "achiever",
+          "naming": [
+            "ach-emo-1",
+            "ach-emo-2"
+          ],
+          "label": "Achiever"
+        },
+        {
+          "stage": "pluralist",
+          "naming": [
+            "plu-emo-2"
+          ],
+          "label": "Pluralist"
+        },
+        {
+          "stage": "strategist",
+          "naming": [
+            "str-emo-1",
+            "str-emo-2"
+          ],
+          "label": "Strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "naming": [
+            "ca-emo-2"
+          ],
+          "label": "Construct-aware / Ego-aware"
         }
       ]
     },
@@ -10070,6 +11519,53 @@
       "kind": "test"
     },
     {
+      "id": "ms-kugiri-en",
+      "page": "method-stages-en",
+      "lang": "en",
+      "term": "The length of the units",
+      "title": "How to put together the length of the units",
+      "heads": {
+        "basis": "Source statements used as the basis",
+        "reading": "How to put it together (this page's reading)"
+      },
+      "notes": [],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "reading": "ms-kugiri-en-impulsive"
+        },
+        {
+          "stage": "self-protective",
+          "reading": "ms-kugiri-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "ms-kugiri-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "ms-kugiri-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "ms-kugiri-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "ms-kugiri-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "ms-kugiri-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "ms-kugiri-en-construct-aware"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "ms-keikaku",
       "page": "method-stages",
       "lang": "ja",
@@ -10112,6 +11608,53 @@
         {
           "stage": "construct-aware",
           "reading": "ms-keikaku-construct-aware"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "ms-keikaku-en",
+      "page": "method-stages-en",
+      "lang": "en",
+      "term": "How the plan is set",
+      "title": "How to put together the way the plan is set",
+      "heads": {
+        "basis": "Source statements used as the basis",
+        "reading": "How to put it together (this page's reading)"
+      },
+      "notes": [],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "reading": "ms-keikaku-en-impulsive"
+        },
+        {
+          "stage": "self-protective",
+          "reading": "ms-keikaku-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "ms-keikaku-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "ms-keikaku-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "ms-keikaku-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "ms-keikaku-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "ms-keikaku-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "ms-keikaku-en-construct-aware"
         }
       ],
       "kind": "test"
@@ -10164,6 +11707,53 @@
       "kind": "test"
     },
     {
+      "id": "ms-kimari-en",
+      "page": "method-stages-en",
+      "lang": "en",
+      "term": "How rules are shown",
+      "title": "How to put together the way rules are shown",
+      "heads": {
+        "basis": "Source statements used as the basis",
+        "reading": "How to put it together (this page's reading)"
+      },
+      "notes": [],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "reading": "ms-kimari-en-impulsive"
+        },
+        {
+          "stage": "self-protective",
+          "reading": "ms-kimari-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "ms-kimari-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "ms-kimari-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "ms-kimari-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "ms-kimari-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "ms-kimari-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "ms-kimari-en-construct-aware"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "ms-kimekata",
       "page": "method-stages",
       "lang": "ja",
@@ -10206,6 +11796,53 @@
         {
           "stage": "construct-aware",
           "reading": "ms-kimekata-construct-aware"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "ms-kimekata-en",
+      "page": "method-stages-en",
+      "lang": "en",
+      "term": "How to decide",
+      "title": "How to put together the way of deciding",
+      "heads": {
+        "basis": "Source statements used as the basis",
+        "reading": "How to put it together (this page's reading)"
+      },
+      "notes": [],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "reading": "ms-kimekata-en-impulsive"
+        },
+        {
+          "stage": "self-protective",
+          "reading": "ms-kimekata-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "ms-kimekata-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "ms-kimekata-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "ms-kimekata-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "ms-kimekata-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "ms-kimekata-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "ms-kimekata-en-construct-aware"
         }
       ],
       "kind": "test"
@@ -10258,6 +11895,53 @@
       "kind": "test"
     },
     {
+      "id": "ms-fuan-en",
+      "page": "method-stages-en",
+      "lang": "en",
+      "term": "Care for anxiety",
+      "title": "How to put together care for anxiety",
+      "heads": {
+        "basis": "Source statements used as the basis",
+        "reading": "How to put it together (this page's reading)"
+      },
+      "notes": [],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "reading": "ms-fuan-en-impulsive"
+        },
+        {
+          "stage": "self-protective",
+          "reading": "ms-fuan-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "ms-fuan-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "ms-fuan-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "ms-fuan-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "ms-fuan-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "ms-fuan-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "ms-fuan-en-construct-aware"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "ms-furikaeri",
       "page": "method-stages",
       "lang": "ja",
@@ -10300,6 +11984,53 @@
         {
           "stage": "construct-aware",
           "reading": "ms-furikaeri-construct-aware"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "ms-furikaeri-en",
+      "page": "method-stages-en",
+      "lang": "en",
+      "term": "Looking back",
+      "title": "How to put together looking back",
+      "heads": {
+        "basis": "Source statements used as the basis",
+        "reading": "How to put it together (this page's reading)"
+      },
+      "notes": [],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "reading": "ms-furikaeri-en-impulsive"
+        },
+        {
+          "stage": "self-protective",
+          "reading": "ms-furikaeri-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "ms-furikaeri-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "ms-furikaeri-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "ms-furikaeri-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "ms-furikaeri-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "ms-furikaeri-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "ms-furikaeri-en-construct-aware"
         }
       ],
       "kind": "test"
@@ -10573,6 +12304,52 @@
       "kind": "test"
     },
     {
+      "id": "knowledge-trust-en",
+      "page": "knowledge-trust-en",
+      "lang": "en",
+      "term": "\"Trust in knowledge\"",
+      "title": "How \"trust in knowledge\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How trust in knowledge may be received (inference)"
+      },
+      "notes": [
+        "The basis column shows those of the statements Cook-Greuter (2013) wrote for each stage (fear, defense, rules, self and others, control and uncertainty, time) that were the source of the inference in the same row. The division into facets shown in parentheses was added by this site. The author writes that the descriptions of the last two stages (Construct-aware and Unitive) are more provisional than those up to the Strategist, because few people fall there and they rest on a sentence completion test (p.74). Cook-Greuter does not write about trust in knowledge stage by stage. The inference column is this page's inference, from the basis in the same row, of what receiving knowledge by believing the person who conveys it is likely to be received as. How the conveying side (being worthy of trust) may be received has not yet been inferred. Within one stage, too, there can be a number of ways of receiving it.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "knowledge-trust-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "knowledge-trust-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "knowledge-trust-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "knowledge-trust-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "knowledge-trust-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "knowledge-trust-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "knowledge-trust-en-construct-aware"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "thinking",
       "page": "thinking",
       "lang": "ja",
@@ -10765,6 +12542,52 @@
           "stage": "construct-aware",
           "reading": "leadership-construct-aware",
           "label": "構成への気づき（Construct-aware／Ego-aware）"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "leadership-en",
+      "page": "leadership-en",
+      "lang": "en",
+      "term": "\"Leadership\"",
+      "title": "How \"leadership\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How leadership may be received (inference)"
+      },
+      "notes": [
+        "The basis column lines up, with the name of the facet, statements from Cook-Greuter's (2013) descriptions of each stage: those that use the words leader or leadership (the facet is \"Organizations\"), and those about how people relate to others and decide that are close to leading. The description of the Self-protective stage (pp.24–27) does not contain the words leader or leadership, so only how people relate to others is included. The inference column is Claude's inference, from the basis in the same row, of how the word leadership may be received. It is not something a researcher wrote about how the word \"leadership\" is received. The author writes that the descriptions of the last two stages (Construct-aware and Unitive) are more provisional than those up to the Strategist, because few people fit them and because they rest on a sentence completion test (p.74).",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "leadership-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "leadership-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "leadership-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "leadership-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "leadership-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "leadership-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "leadership-en-construct-aware"
         }
       ],
       "kind": "test"
@@ -11031,6 +12854,58 @@
       "kind": "test"
     },
     {
+      "id": "conflict-en",
+      "page": "conflict-en",
+      "lang": "en",
+      "term": "\"Conflict\"",
+      "title": "How \"conflict\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How conflict may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"conflict\" (<em>kattō</em>) may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The Conformist and Unitive rows are based on statements that directly describe how people face clashes. The other rows also use statements about how people relate to others, how they protect themselves, how they decide, and so on. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to conflict. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "conflict-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "conflict-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "conflict-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "conflict-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "conflict-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "conflict-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "conflict-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "conflict-en-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "meeting",
       "page": "meeting",
       "lang": "ja",
@@ -11079,6 +12954,58 @@
         {
           "stage": "unitive",
           "reading": "meeting-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "meeting-en",
+      "page": "meeting-en",
+      "lang": "en",
+      "term": "\"Meeting\"",
+      "title": "How \"meeting\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How a meeting may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"meeting\" (<em>kaigi</em>) may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The Pluralist and Strategist rows are based on statements that directly describe how decisions are made within a group. The other rows use statements about how people relate to others, how they protect themselves, how they decide, and so on. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to meetings. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "meeting-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "meeting-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "meeting-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "meeting-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "meeting-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "meeting-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "meeting-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "meeting-en-unitive"
         }
       ],
       "kind": "test"
@@ -11185,6 +13112,58 @@
         {
           "stage": "unitive",
           "reading": "nemawashi-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "nemawashi-en",
+      "page": "nemawashi-en",
+      "lang": "en",
+      "term": "\"Nemawashi\"",
+      "title": "How \"nemawashi\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How nemawashi may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"nemawashi\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The Strategist row is based on a statement that directly describes whose opinions are heard before deciding. The other rows use statements about how people relate to others, how they protect themselves, how they decide, and so on. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to nemawashi. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "nemawashi-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "nemawashi-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "nemawashi-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "nemawashi-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "nemawashi-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "nemawashi-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "nemawashi-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "nemawashi-en-unitive"
         }
       ],
       "kind": "test"
@@ -11598,6 +13577,53 @@
       "compact": true
     },
     {
+      "id": "metadesign-en",
+      "page": "metadesign-en",
+      "lang": "en",
+      "term": "\"Metadesign\"",
+      "title": "How \"metadesign\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How \"metadesign\" may be received (inference)"
+      },
+      "notes": [
+        "The basis column takes, from the stage-by-stage descriptions of Cook-Greuter (2013), statements on rules and rightness, entrusting work to others, how instructions are taken, and control, and lines them up by number and heading. The headings were given by Claude. The original source does not write about how the word metadesign is received. The author cautions that the description of the Construct-aware stage is more provisional than those up to the Strategist, because few people are at that stage and it relies on a sentence-completion test (p.74). The inference column is Claude's inference, applying the basis in the same row to the word \"metadesign\". The examples are made up, thought of in the setting of the shared list in the chapter above. Even within one stage there can be many ways of receiving it.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "metadesign-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "metadesign-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "metadesign-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "metadesign-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "metadesign-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "metadesign-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "metadesign-en-construct-aware"
+        }
+      ],
+      "kind": "test",
+      "compact": true
+    },
+    {
       "id": "letting-design",
       "page": "letting-design",
       "lang": "ja",
@@ -11641,6 +13667,53 @@
           "stage": "construct-aware",
           "reading": "letting-design-construct-aware",
           "label": "構成への気づき（Construct-aware／Ego-aware）"
+        }
+      ],
+      "kind": "test",
+      "compact": true
+    },
+    {
+      "id": "letting-design-en",
+      "page": "letting-design-en",
+      "lang": "en",
+      "term": "\"Entrusting\"",
+      "title": "How \"entrusting\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "What is likely to happen when entrusting and when being entrusted (inference)"
+      },
+      "notes": [
+        "The basis column takes, from the stage-by-stage descriptions of Cook-Greuter (2013), statements on entrusting work to others, how instructions and feedback are taken, and control, and lines them up by number and heading. The headings were given by Claude. Among these, the stages for which the original source has statements about entrusting work to others are the Expert and the Achiever. The author cautions that the description of the Construct-aware stage is more provisional than those up to the Strategist, because few people are at that stage and it relies on a sentence-completion test (p.74). The inference column is Claude's inference, applying the basis in the same row to situations of entrusting. The examples are made up. Even within one stage there can be many ways of receiving it.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "letting-design-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "letting-design-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "letting-design-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "letting-design-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "letting-design-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "letting-design-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "letting-design-en-construct-aware"
         }
       ],
       "kind": "test",
