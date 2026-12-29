@@ -8,22 +8,22 @@ date: 2026-12-29
 
 <div class="reader-lead glow-card" id="meeting-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, taking up a question from pjdhiro, looks into original sources and explains the concept of a meeting (<em>kaigi</em>, 会議).</p>
-<p>Question: what is a meeting an occasion for doing?</p>
-<p>Answer for now: it is an occasion where people gather and exchange words to decide things and share things, and this page sees the participants' emotions as moving too in the meantime, growing tense and coming undone.</p>
-<p>Outline: the page first places a provisional definition, looks at how meetings have been described and at the history of the word, and then looks at how deciding and the movement of emotions go on side by side.</p>
+<p>Question: what do people do in a meeting?</p>
+<p>Answer for now: it is an occasion where people gather and exchange words to decide things and share what they know or think; as they do, in this page's view, the participants' emotions also move, growing tense and easing.</p>
+<p>Outline: the page first gives a provisional definition, looks at how meetings have been described and at the history of the word, and then looks at how deciding and the movement of emotions go on side by side.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
 
-<p class="reader-lead"><span class="reader-lead__label">Question</span>What is a meeting an occasion for doing?</p>
+<p class="reader-lead"><span class="reader-lead__label">Question</span>What do people do in a meeting?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>A meeting is an occasion where people gather and exchange words to decide things and share things (<a href="#mt-definition">provisional definition</a>). As the talk goes on, something tense arises among the people taking part, and sometimes it comes undone with laughter or words of appreciation. This page's reading is that a meeting is also one of the occasions on which an organization processes emotions (<a href="#mt-link">deciding and the movement of emotions</a>).</p>
+<p>A meeting is an occasion where people gather and exchange words to decide things and share what they know or think (<a href="#mt-definition">provisional definition</a>). As the talk goes on, tension arises among the people taking part, and sometimes it eases with laughter or words of appreciation. This page's reading is that a meeting is also one of the occasions on which an organization processes emotions (<a href="#mt-link">deciding and the movement of emotions</a>).</p>
 </div>
 
 <details><summary>Key points — definition, this page's viewpoint, conditions where it works</summary>
 
-- **Definition**: an occasion where people gather and exchange words to decide things and share things (<a href="#mt-definition">provisional definition</a>).
+- **Definition**: an occasion where people gather and exchange words to decide things and share what they know or think (<a href="#mt-definition">provisional definition</a>).
 - **This page's viewpoint**: deciding and the movement of emotions are written about separately, and at the same time are seen as going on side by side within one meeting.
 - **Conditions where it works**: merely having gathered is not called a meeting. It is a word for when the people who have gathered are exchanging words about one matter.
 
@@ -33,9 +33,9 @@ date: 2026-12-29
 
 <!--OPEN-->
 
-<a id="mt-definition"></a>This page provisionally places a meeting as follows.
+<a id="mt-definition"></a>This page provisionally defines a meeting as follows.
 
-**A meeting is an occasion where people gather and exchange words about one matter, to decide things and share things. In the meantime the emotions of the people taking part also move, growing tense and coming undone.**
+**A meeting is an occasion where people gather and exchange words about one matter, to decide things and share what they know or think. As they do, the emotions of the people taking part also move, growing tense and easing.**
 
 Claude put this definition together from the original sources lined up in the chapters that follow. Gathering to exchange words, and deciding, were taken from dictionaries. Sharing was added following the purposes given by Mroz and colleagues in meeting research. The second sentence was taken from Bales, in research on small groups.
 
@@ -55,11 +55,11 @@ Conditions for a good meeting are not put into the definition either.
 
 **Theory of organizations: making together an idea that no one could have had alone.** In a book of 1918, Mary Parker Follett argued that "The object of a committee meeting is first of all to create a common idea." If the aim is only to convey one's own idea, writing a letter is enough. The idea that comes to B on hearing A speak is neither A's nor B's; it is the two mixed together. Follett saw the opinion of the majority, too, as different from the idea of the group in this sense.
 
-**Research on small groups: after deciding, the tension comes undone.** In a book of 1950, Robert Bales presented a method of sorting each act within a group into 12 kinds and counting them. Alongside acts such as giving an opinion and making a suggestion, these include acts such as showing tension, and joking and laughing.
+**Research on small groups: after deciding, the tension is relieved.** In a book of 1950, Robert Bales presented a method of sorting each act within a group into 12 kinds and counting them. Alongside acts such as giving an opinion and making a suggestion, these include acts such as showing tension, and joking and laughing.
 
 **Meeting research: taking the meeting itself as what is studied.** The 2015 chapter by Olien and colleagues writes that much of the research up to then had used meetings as a container for studying decisions and cohesion. Meeting research studies the very things that happen before, during and after a meeting. The 2018 review by Mroz and colleagues gave four main purposes of meetings: sharing information, solving problems and making decisions, developing and implementing the organization's strategy, and looking back on something that has ended.
 
-Even in the theories that put deciding at the center, it is taken as given that people are in the same place and move in response to one another's words.
+Even in the theories that put deciding at the center, it is taken as given that people take part in the same discussion and respond to one another's words.
 
 ## Where did *kaigi*, the Japanese word for meeting, come from?
 
@@ -69,22 +69,22 @@ Even in the theories that put deciding at the center, it is taken as given that 
 
 - **Originally a word from the Chinese classics**: it has sources in the *Shiji* (史記) and elsewhere. It was not, however, a single settled noun as it is now.
 - **The latter part of the Edo period**: a collection of writings in classical Chinese from 1745 is given as an early example in Japan. Examples from before that are said to be hard to find.
-- **The beginning of the Meiji era**: the Charter Oath of 1868 says, "Meetings shall be raised up widely, and all matters of state shall be decided by public discussion" (translated by Claude). This was the occasion for the word to spread rapidly, as an important process when deciding and carrying out things.
+- **The beginning of the Meiji era**: the Charter Oath of 1868 says, "Deliberative assemblies shall be widely established, and all matters of state shall be decided by public discussion" (translated by Claude). This was the occasion for the word to spread rapidly, as an important process when deciding and carrying out things.
 - **Like a word in fashion**: in 1879 the newspaper *Yomiuri Shimbun* carried an article saying that meetings were now all the rage, and that people said "meeting, meeting" for anything and everything.
 
 The spread of the word *kaigi* in Japan was tied to a new way of deciding, in which the affairs of the country were decided by public discussion.
 
-## Why was the word meeting cut out?
+## Why was the word meeting singled out?
 
 <!--OPEN-->
 
 <a id="mt-why"></a>Gathering to consult existed before the word *kaigi* spread.
 
-The Seventeen-Article Constitution, found in the *Nihon Shoki* (日本書紀) under the 12th year of Empress Suiko (604), teaches in Article 17 that things must not be decided by one person alone, and must always be discussed together with others. It goes on to say that small matters need not always be put to everyone. The reason given is that in large matters there may be error, and if people check with one another, it will accord with reason.
+The Seventeen-Article Constitution, found in the *Nihon Shoki* (日本書紀) under the 12th year of Empress Suiko (604), teaches in Article 17 that things must not be decided by one person alone, and must always be discussed together with everyone. It goes on to say that small matters need not always be put to everyone. The reason given is that in large matters there may be error, and if they are checked with everyone, what is decided will accord with reason.
 
 Villages and towns had *yoriai* (寄合, assemblies). According to *Kaitei Shinpan Sekai Daihyakka Jiten*, most village *yoriai* decided by unanimity. This was not, however, something so strict as to recognize anyone's right to refuse; the form was that if there was no particular objection to the conclusion drawn up by the person presiding, it was taken as unanimous. The same encyclopedia sees this as a method of deciding the will of the influential people as the will of the whole, without bringing the oppositions within the village into the open.
 
-This page reads the spread of the word *kaigi* in the Meiji era as perhaps coming from a need for a word that would rebuild, as public discussion, talks that had been settled by status and by the seating order of families. No original source that states this reading directly has been found.
+This page reads the spread of the word *kaigi* in the Meiji era as perhaps coming from a need for a word that would recast, as public discussion, talks that had been governed by status and by where each family ranked in the seating. No original source that states this reading directly has been found.
 
 In the latter half of the 20th century, a different omission comes into view. Although every organization has meetings, they had been seen only as a container for studying something else. Olien and colleagues write that it had been overlooked that what happens in the meeting itself shapes work, organizations and individuals.
 
@@ -100,8 +100,8 @@ Taking as an example a case in which about five people gather for an hour and su
 2. **Sizing up**: the situation is looked at in the light of each person's values, needs and wishes, and a common goal is set.
 3. **Looking for a way**: a method for bringing about the desired state is sought.
 4. **Deciding**: the course of action is settled.
-5. **Coming undone**: laughter and jokes come out, and the tension that has arisen up to then loosens.
-6. **Tying together again**: people show appreciation to one another, and the group comes together once more and ends.
+5. **Easing the tension**: laughter and jokes come out, and the tension that has built up eases.
+6. **Coming together again**: people show appreciation to one another, and the meeting ends with the group united once more.
 
 Bales notes that this is a highly idealized picture. In reality, any of the movements can happen at any time.
 
@@ -109,7 +109,7 @@ There are also things that are easily mistaken for a meeting.
 
 - **Chatting and lectures**: Olien and colleagues introduce a definition that treats a meeting as an exchange with more structure than a chat and less structure than a lecture.
 - **Majority vote**: if votes are counted, a conclusion comes out. Follett wrote that even if all five people agree, it cannot be said that a group idea has been made if someone, out of reserve or indifference, has not brought out their own idea.
-- **No objection being raised**: Nireka Adachi and colleagues write that the way of proceeding in which people are asked "Are there any objections?" is a set phrase for carrying a meeting along smoothly, and that at the same time it cannot be denied that it creates an atmosphere in which it is hard to voice opposition.
+- **No objection being raised**: Nireka Adachi and colleagues write that asking "Are there any objections?" is a stock procedure for carrying a meeting along smoothly, and that at the same time it cannot be denied that it creates an atmosphere in which it is hard to voice opposition.
 
 ## Setting deciding beside the movement of emotions
 
@@ -117,7 +117,7 @@ There are also things that are easily mistaken for a meeting.
 
 <a id="mt-link"></a>Deciding and the movement of emotions can be written about separately, but they go on side by side within one meeting. Here they are seen from three sides.
 
-**Deciding creates tension.** Bales saw the very process of solving a problem as creating tension among the people taking part. For a group to keep its balance, not only communicating and deciding but also loosening the tension and tying together again are needed. From observations up to then, Bales expects that acts that release tension are more frequent at the beginning and the end of a gathering than in the middle.
+**Deciding creates tension.** Bales saw the very process of solving a problem as creating tension among the people taking part. For a group to keep its balance, not only communicating and deciding but also relieving the tension and coming together again are needed. From observations up to then, Bales expects that acts that relieve tension are more frequent at the beginning and the end of a gathering than in the middle.
 
 **When emotions are hidden, how the meeting is received may also change.** Shanock and colleagues asked 178 working people in the United States how often they show, in meetings, emotions different from what they really feel. People who did so more often tended to answer that their meetings were not going well. The authors note that, from this way of studying it, it cannot be said which is the cause.
 
@@ -125,7 +125,7 @@ There are also things that are easily mistaken for a meeting.
 
 Not every meeting turns out this way. There are meetings that end with no emotion having come out, and meetings that end still tense.
 
-Sometimes a conclusion has been reached, and yet the same talk is brought up again and again. At such times, besides the way of deciding, whether there is tension left that has not come undone also becomes a place to look.
+Sometimes a conclusion has been reached, and yet the same talk is brought up again and again. At such times, besides the way of deciding, whether there is tension left that has not eased also becomes a place to look.
 
 ## Applied to the five stages of creation
 
@@ -159,7 +159,7 @@ Of these three, the definition on this page applies to the first two. The meetin
 
 <!--OPEN-->
 
-- **Hold a meeting**: exchange words, to decide things and share things.
+- **Hold a meeting**: exchange words, to decide things and share what they know or think.
 
 What to do in what order is 🚧 under construction.
 
@@ -175,9 +175,9 @@ What to do in what order is 🚧 under construction.
 
 <!--OPEN-->
 
-- How can one tell apart, on the spot, tension having come undone in a meeting and an important question having been put aside?
+- How can one tell apart, on the spot, tension having eased in a meeting and an important question having been put aside?
 - Where does a sense of something being off that was not put into words go after the meeting?
-- In meetings where faces cannot be seen, how does the movement that releases tension change?
+- In meetings where faces cannot be seen, how does the movement that relieves tension change?
 
 ## About this page
 
@@ -192,10 +192,10 @@ This page was written by Claude, who took up a question from pjdhiro and read th
 - 『日本書紀』 (*Nihon Shoki*), Book 22, under the 12th year of Empress Suiko, [Article 17 of the Seventeen-Article Constitution](https://zh.wikisource.org/wiki/%E6%97%A5%E6%9C%AC%E6%9B%B8%E7%B4%80/%E5%8D%B7%E7%AC%AC%E5%BB%BF%E4%BA%8C) (checked against the text on Wikisource). Original text: 「夫事不可獨断，必與衆宜論。少事是輕，不可必衆。」
 - Robert, H. M. (1915). [*Robert's Rules of Order Revised for Deliberative Assemblies*](https://archive.org/details/robertsrulesord00robegoog). Scott, Foresman. (A book, with no DOI. Checked against the text in the Internet Archive copy. The purpose of the rules is on p.13)
 - Follett, M. P. (1918). [*The New State: Group Organization the Solution of Popular Government*](https://archive.org/details/newstategrouporg00folluoft). Longmans, Green. (A book, with no DOI. Checked against the text in the Internet Archive copy of the 1923 printing. Making a common idea is on p.24, ideas mixing on p.25, and the opinion of the majority on pp.27–28.) Original text: "The object of a committee meeting is first of all to create a common idea." (p.24)
-- Bales, R. F. (1950). [*Interaction Process Analysis: A Method for the Study of Small Groups*](https://archive.org/details/interactionproce00bale). Addison-Wesley. (A book, with no DOI. Checked against the text in the Internet Archive copy of the 1951 printing. The stages of a meeting are on pp.11–12, and how acts that release tension appear on p.16)
+- Bales, R. F. (1950). [*Interaction Process Analysis: A Method for the Study of Small Groups*](https://archive.org/details/interactionproce00bale). Addison-Wesley. (A book, with no DOI. Checked against the text in the Internet Archive copy of the 1951 printing. The stages of a meeting are on pp.11–12, and how acts that relieve tension appear on p.16)
 - Olien, J. L., Rogelberg, S. G., Lehmann-Willenbrock, N., & Allen, J. A. (2015). [Exploring meeting science](https://research.vu.nl/ws/files/1075502/Chapter%202%20Olien%20et%20al%20Exploring%20Meeting%20Science.pdf). In *The Cambridge Handbook of Meeting Science*, pp. 12–19. Cambridge University Press. (Checked against the text in the author manuscript in the institutional repository of Vrije Universiteit Amsterdam. Page numbers are those of the manuscript: the definition is on p.20, and meetings as a container on pp.21–22)
 - Mroz, J. E., Allen, J. A., Verhoeven, D. C., & Shuffler, M. L. (2018). [Do we really need another meeting? The science of workplace meetings](https://doi.org/10.1177/0963721418776307). *Current Directions in Psychological Science* 27(6), 484–491. (Checked against the text in [the public copy at the U.S. National Science Foundation](https://par.nsf.gov/servlets/purl/10086888). The four purposes are in Table 1)
 - Shanock, L. R., Allen, J. A., Dunn, A. M., Baran, B. E., Scott, C. W., & Rogelberg, S. G. (2013). [Less acting, more doing: How surface acting relates to perceived meeting effectiveness and other employee outcomes](https://doi.org/10.1111/joop.12037). *Journal of Occupational and Organizational Psychology* 86(4), 457–476. (Checked against the text of [the public copy at the University of Nebraska at Omaha](https://digitalcommons.unomaha.edu/psychfacpub/110), read in the Wayback record)
-- 足立にれか・石川正純・岡本浩一 (Adachi et al.) (2003). 「[決議の規定因としての発話態度，決定ルールおよび集団サイズ](https://doi.org/10.3392/sociotechnica.1.278)」 (Attitude in speaking, decision rules and group size as determinants of resolutions), 『社会技術研究論文集』 1, 278–287. (In Japanese; checked against the text in the public version at J-STAGE. The set phrase for proceeding is on p.279)
+- 足立にれか・石川正純・岡本浩一 (Adachi et al.) (2003). 「[決議の規定因としての発話態度，決定ルールおよび集団サイズ](https://doi.org/10.3392/sociotechnica.1.278)」 (Motivation styles to speak out, decision rules, and group size as determinants of decision making: Simulation of meetings), 『社会技術研究論文集』 1, 278–287. (In Japanese; checked against the text in the public version at J-STAGE. The stock procedure is on p.279)
 
 </details>
