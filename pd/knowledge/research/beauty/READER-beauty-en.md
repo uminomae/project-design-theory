@@ -7,10 +7,10 @@ date: 2026-12-29
 # What Is Beauty?
 
 <div class="reader-lead glow-card" id="be-gist"><span class="reader-lead__label">In short</span>
-<p>On this page Claude answers a question from pjdhiro by looking into the sources. The page explains the concept of beauty, and in its later part asks whether three kinds of beauty can be gathered under one word.</p>
+<p>On this page Claude answers a question from pjdhiro by looking into the sources. The page explains the concept of beauty, and in its later part asks whether three beauties (that of a theory in a manga, that of Euler's equation, and that of the Japanese <em>sabi</em>) can be gathered under one word.</p>
 <p>Question: what happens when we feel that something is beautiful, and is there anything common to beauties of different kinds?</p>
-<p>Answer for now: it has been reported that the beauty of equations is at work in the same place in the brain as the beauty of pictures and music, but what the three beauties have in common is still at the stage of conjecture.</p>
-<p>Outline: the page starts from whether beauty is in the thing or in the one who looks. It goes on through Euler's equation, the sense of beauty that selects ideas, a poem that speaks by negation, and <em>sabi</em>, and asks whether three beauties can be gathered under one word.</p>
+<p>Answer for now: it has been reported that the brain responds to the beauty of equations in the same place as to the beauty of pictures and music, but what the three beauties above have in common is still at the stage of conjecture.</p>
+<p>Outline: the page starts from whether beauty is in the thing or in the one who looks. It goes on through Euler's equation, the sense of beauty that selects ideas, a poem that speaks by negation, and <em>sabi</em>, and asks whether the three beauties can be gathered under one word.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -22,7 +22,7 @@ date: 2026-12-29
 <p class="reader-lead"><span class="reader-lead__label">Question</span>What is happening when we feel that something is beautiful? Is beauty on the side of the thing, or on the side of the one who looks? Is there anything common to beauties of different kinds?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-Whether beauty is in the thing or in the one who looks is an old question. Hume introduced the view that beauty exists only in the mind that contemplates, and then argued that taste nevertheless has a standard. The equation that mathematicians rated the most beautiful was Euler's equation, and the place in the brain that works in proportion to how beautiful an equation is felt to be was the same place as for the beauty of pictures and music. That activity could not be explained by how well the equation was understood. The sense of beauty has also been written about as something that selects new ideas and draws people to them. A sonnet that speaks of love, and the Japanese <em>sabi</em>, are both told not by naming a single quality, but by negation, or by opposites that draw on each other. What the three beauties have in common is still at the stage of conjecture.
+Whether beauty is in the thing or in the one who looks is an old question. Hume introduced the view that beauty exists only in the mind that contemplates, and then argued that taste nevertheless has a standard. The equation that mathematicians rated the most beautiful was Euler's equation, and the place in the brain that was more active the more beautiful an equation was felt to be was the same place as for the beauty of pictures and music. That activity could not be explained by how well the equation was understood. The sense of beauty has also been written about as something that selects new ideas and draws people to them. A sonnet that speaks of love, and the Japanese <em>sabi</em>, are both described not by pinning them down to a single quality, but by negation, or by opposites that attract each other. What the three beauties have in common is still at the stage of conjecture.
 </div>
 
 <details><summary>Key points — definition, viewpoint, conditions under which it works</summary>
@@ -32,9 +32,9 @@ Whether beauty is in the thing or in the one who looks is an old question. Hume 
 | Item | Content |
 |---|---|
 | Where beauty is | Hume introduced the view that beauty exists only in the mind, and then took the joint verdict of excellent critics as the standard of taste and beauty |
-| The beauty of mathematics | Among 60 equations, the one that 15 mathematicians rated the most beautiful was Euler's equation. Across the 60 equations, the same place in the brain as for the beauty of pictures and music worked more strongly in proportion to how beautiful the equation was felt to be. That activity could not be explained by how well the equation was understood |
+| The beauty of mathematics | Among 60 equations, the one that 15 mathematicians rated the most beautiful was Euler's equation. Across the 60 equations, the same place in the brain as for the beauty of pictures and music was more active the more beautiful the equation was felt to be. That activity could not be explained by how well the equation was understood |
 | Beauty that moves ideas | Poincaré wrote that the sense of beauty sifts the combinations made by the unconscious. Peirce wrote that an idea draws a person by its beauty and stirs them to the depths of their nature |
-| Beauty that cannot be named outright | Sonnet 116 speaks of love by what it is not, and by a metaphor of a worth that cannot be measured. An encyclopedia explains <em>sabi</em> as a beauty in which what is old and withered and what is rich draw on each other |
+| Beauty that cannot be pinned down | Sonnet 116 speaks of love by what it is not, and by a metaphor of a worth that cannot be measured. An encyclopedia explains <em>sabi</em> as a beauty in which what is old and withered and what is rich attract each other |
 
 </div>
 
@@ -56,9 +56,9 @@ Whether beauty is in the thing or in the one who looks is an old question. Hume 
 
 In his essay “Of the Standard of Taste” of 1757, the Scottish philosopher David Hume introduces this view as the thinking of a certain species of philosophy. A judgment is right or wrong according to whether it agrees with a fact outside itself. But a feeling does not refer to anything outside itself, so all feelings are right. That is the thinking. From there it goes on to say that beauty is not a quality of things themselves, but exists only in the mind that contemplates them, and that each mind perceives a different beauty.
 
-Hume does not stop at this view. At the beginning of the essay he writes that it is natural to look for a rule by which the various feelings of people may be reconciled. He then argues that the true standard of taste and beauty is the joint verdict of critics who have strong sense and delicate feeling, are improved by practice, are perfected by comparison, and are cleared of prejudice. In this essay, the view that beauty is in the mind of the one who looks is placed as a starting point from which to go further.
+Hume does not stop at this view. At the beginning of the essay he writes that it is natural to look for a rule by which the various feelings of people may be reconciled. He then argues that the true standard of taste and beauty is the joint verdict of critics who have sound sense and delicate feeling, trained by practice and refined by comparison, and who are free of prejudice. In this essay, the view that beauty is in the mind of the one who looks is placed as a starting point from which to go further.
 
-Hume himself, just after this, writes as questions where such critics are to be found and how they are to be recognized. And he answers that these are questions of fact, not of feeling. When people disagree over whether someone has those qualities, he writes, they can only do as with other disputed questions: each brings the best arguments they can, all acknowledge that a standard exists in matters of fact, and they are indulgent toward those who judge differently.
+Hume himself, just after this, writes as questions where such critics are to be found and how they are to be recognized. And he answers that these are questions of fact, not of feeling. When people disagree over whether someone has those qualities, he writes, they can only do as with other disputed questions: each brings the best arguments they can, all acknowledge that there is a standard, namely the facts themselves, and they are indulgent toward those who judge differently.
 
 <details><summary>More — key sentences of the original</summary>
 
@@ -88,7 +88,7 @@ Sources: Hume, D. (1757) “Of the Standard of Taste”, *Four Dissertations*, p
 
 🚧 Under construction.
 
-## Why was the word beauty cut out?
+## Why was the word beauty needed?
 
 <!--OPEN-->
 
@@ -104,11 +104,11 @@ In an article of 2002, the mathematician Keith Devlin compared this equation to 
 
 In an article of 2007 in the physics magazine *Physics World*, Robert Crease cites the electrical engineer Paul Nahin, who said that this equation sets “the gold standard for mathematical beauty”. Crease located the value of such equations in showing concisely, with few parts, how things that seem scattered are bound in one unity.
 
-Beauty has also been measured by the working of the brain. In a study of 2014, the neuroscientist Semir Zeki, the mathematician Michael Atiyah and their colleagues asked 15 mathematicians to rate the beauty of 60 equations, and examined their brains while they were rating. The equation most consistently rated as beautiful was Euler's equation. Across the 60 equations, a place in the brain deep above the eyes (the medial orbitofrontal cortex) worked more strongly in proportion to how beautiful the equation was felt to be. Earlier research had shown that this place works when people feel the beauty of pictures and music.
+Beauty has also been measured through the activity of the brain. In a study of 2014, the neuroscientist Semir Zeki, the mathematician Michael Atiyah and their colleagues asked 15 mathematicians to rate the beauty of 60 equations, and examined their brains while they were rating. The equation most consistently rated as beautiful was Euler's equation. Across the 60 equations, a place in the brain deep above the eyes (the medial orbitofrontal cortex) was more active the more beautiful the equation was felt to be. Earlier research had shown that this place is active when people feel the beauty of pictures and music.
 
 The study also asked how well the equations were understood. Understanding and the rating of beauty were broadly correlated (for some people there was hardly any correlation), but they did not coincide. There were equations that people understood but did not rate as beautiful. And the activity of that place in the brain could not be explained by the degree of understanding; it could be explained by the experience of beauty alone. This can be read to mean that the beauty of mathematics, too, occurs as a feeling, separate from understanding.
 
-<details><summary>More — key sentences of the originals, and cases that did not fit</summary>
+<details><summary>More — key sentences of the originals, and cases where this did not hold</summary>
 
 <div class="tablefit cols-2">
 
@@ -121,7 +121,7 @@ The study also asked how well the equations were understood. Understanding and t
 
 </div>
 
-There are also cases that did not fit. In the study by Zeki and colleagues, the equation most consistently rated as ugly was Ramanujan's infinite series for 1/π. When 12 people who were not mathematicians were asked to rate the same equations, 9 of the 12 answered no to the question of whether they felt moved when they thought of especially beautiful equations. The authors conjecture that what these people rated as beautiful was probably due to how the equations look as shapes. On the side of the mathematicians, 9 of the 14 who answered the same question said yes without reservation, and 4 more said in other words that they were moved. One was unclear.
+There are also cases where this did not hold. In the study by Zeki and colleagues, the equation most consistently rated as ugly was Ramanujan's infinite series for 1/π. When 12 people who were not mathematicians were asked to rate the same equations, 9 of the 12 answered no to the question of whether they had an emotional response when they thought of a particularly beautiful equation. The authors conjecture that what these people rated as beautiful was probably due to how the equations look as shapes. On the side of the mathematicians, 9 of the 14 who answered the same question said yes without reservation, and 4 more described an emotional response in other words. One was unsure.
 
 The history of Euler's equation was read in the script of a lecture given in 2018 by the historian of mathematics Robin Wilson. Wilson writes that it is not known who first published the form e<sup>iπ</sup> + 1 = 0 explicitly, and that there is an early example in a French journal of around 1813. Devlin does not touch on how the sonnet captures the essence of love. The sonnet is placed as an example of a work that reaches the essence.
 
@@ -147,11 +147,11 @@ Wilson, R. (2018) “Euler's Pioneering Equation” (checked against the text of
 
 In his book *Science and Method* of 1908, the French mathematician Henri Poincaré looked back on his own mathematical discoveries. The unconscious makes a great many combinations. He puts forward the hypothesis that, of these, the only ones that rise into consciousness are those that touch a special sense of beauty known to mathematicians, and writes that this sense of beauty plays the part of a delicate sieve. On this view, whether an idea is beautiful selects it before it rises into consciousness. The account in this book is looked at in detail in the chapter of “[What Is Creative Thinking?](creative-thinking-en.html#ct-incubation)”.
 
-In a paper of the same year, 1908, the American philosopher Charles Sanders Peirce writes of a play of the mind that has no purpose (Pure Play). This play may take the form of contemplating beauty. It may also take the form of noticing some wonder in one of the three worlds of experience, or some connection between two of them, and speculating about its cause. Peirce named this speculating form Musement, and wrote that hypotheses are born in it. In Musement, a certain idea is first found as an attractive fancy. The more one goes on thinking about it, the more a response comes back from every part of the mind, because of its beauty. In time, he writes, the person is stirred to the depths of their nature by the beauty of the idea and by its august practicality. Here, beauty draws a person to an idea before argument does. This paper is also read in “[Peirce's creative love, and abduction](peirce-love-abduction-en.html#pa-musement)”.
+In a paper of the same year, 1908, the American philosopher Charles Sanders Peirce writes of a play of the mind that has no purpose (Pure Play). This play may take the form of contemplating beauty. It may also take the form of noticing some wonder in one of the three worlds of experience, or some connection between two of them, and speculating about its cause. Peirce named this speculating form Musement, and wrote that hypotheses are born in it. In Musement, a certain idea (in this paper, the idea that God is real) is first found as an attractive fancy. The more one goes on thinking about it, the more a response comes back from every part of the mind, because of its beauty. In time, he writes, a person who pursues the reflection single-mindedly is stirred to the depths of their nature by the beauty of the idea and by its august practicality. Here, beauty draws a person to an idea before argument does. This paper is also read in “[Connecting Peirce's Creative Love and Abduction with What pjdhiro Wants to Call Love](peirce-love-abduction-en.html#pa-musement)”.
 
 Both write of the sense of beauty as something that works at the point where it is decided which idea one turns toward.
 
-<a id="bt-beauty-driven"></a>On this site, the way of thinking that places this working at its core has been called Beauty-Driven Thinking (美駆動思考). It is a way of thinking that stands on the hypothesis that, in the process of creation, the sense of beauty plays the part of deciding where to head. It holds that judgment in making is led not only by logical correctness but also by beauty felt intuitively. Poincaré's sieve and Peirce's attraction can be read as descriptions, from the side of the classics, of the working that this hypothesis points to (this reading is Claude's).
+<a id="bt-beauty-driven"></a>On this site, the way of thinking that places this role of the sense of beauty at its core has been called Beauty-Driven Thinking (美駆動思考). It is a way of thinking that stands on the hypothesis that, in the process of creation, the sense of beauty plays the part of deciding where to head. It holds that judgment in making is led not only by logical correctness but also by beauty felt intuitively. Poincaré's sieve and Peirce's attraction can be read as earlier accounts, in classic works, of the role that this hypothesis points to (this reading is Claude's).
 
 <details><summary>More — key sentences of the originals</summary>
 
@@ -178,13 +178,13 @@ Peirce, C. S. (1908) “A Neglected Argument for the Reality of God”, *The Hib
 
 </details>
 
-<!--PART:Part 3|The beauty of what cannot be named outright-->
+<!--PART:Part 3|The beauty of what cannot be pinned down-->
 
 ## A poem that speaks of love by what it is not
 
-<a id="bt-sonnet"></a>Devlin referred to a Shakespearean sonnet that captures the essence of love. Among the sonnets, a widely read one is number 116.
+<a id="bt-sonnet"></a>Devlin compared the equation to a Shakespearean sonnet that captures the essence of love, without saying which one. One that has been widely read is number 116.
 
-Number 116, for example, has been read as a poem that defines what true love is. The text of the Folger Shakespeare Library, too, says in the line of introduction placed at the head of each sonnet that the speaker defines such a union as unchanging and eternal.
+Number 116, for example, has been read as a poem that defines what true love is. The text of the Folger Shakespeare Library, too, says in the line of introduction placed at the head of each sonnet that the speaker defines such a union, a union of minds, as unchanging and eternal.
 
 If we follow the words of the poem, it says what love is not before it says what love is. Love that alters when it sees the other person alter, and love that departs after the example of the one who departs, is not love. It then speaks of love in metaphors. Love is a mark that looks down on storms and is not shaken, and a star to wandering ships. The height of that star can be measured, but its worth is unknown. The poem then goes back to negation: love is not the fool of time.
 
@@ -192,7 +192,7 @@ Six annotated editions published from 1881 to 1924 agree in separating the heigh
 
 Among present-day studies, some read this poem not as a definition itself but as a poem that performs the impossibility of defining. In a paper of 2011, Mario Aquilina of the University of Malta writes that the speaker tries to show the essence of love by piling up negations, but that what is negated does not disappear and remains. Aquilina reads love as “definable only as a constant indefinable”, and this poem as a performance of the impossibility of defining love. The last two lines (if this is error and is proved against me, I never wrote anything, and no one ever loved) put forward truth not as a logical proof but, on this reading, as testimony.
 
-Number 116, read in this chapter as an example of a poem that captures the essence of love, does not name love by a single quality. It speaks by pointing to where love cannot be named outright.
+Number 116, read in this chapter as an example of a poem that captures the essence of love, does not pin love down to a single quality. It speaks by pointing to where love cannot be pinned down.
 
 <details><summary>More — key sentences of the originals, and other loves in the Sonnets</summary>
 
@@ -231,7 +231,7 @@ Aquilina, M. (2011) “‘Let me (not) read you’: Countersigning Shakespeare's
 
 *Sabi* is a Japanese word for a kind of beauty that grew from medieval writings on *waka* poetry to the *haikai* of Bashō. It is not a word that has been used for the beauty of theories. But when we read the explanations in encyclopedias, *sabi* is not a word for old things or lonely things in themselves either.
 
-It is often thought, for example, that *sabi* is the beauty of what is aged, lonely and quiet. The encyclopedia *Nihon dai hyakka zensho* (『日本大百科全書』) writes that *sabi* is not mere loneliness or oldness. It explains *sabi* as a beauty in which what is lonely and quiet grows quieter still, what has become old withers further, and within this there appears something faint and profound, or something rich and brilliant. What is old and withered and what is rich and brilliant are opposing elements. They draw on each other within one world and bring that world to life. *Sabi*, it says, can also be understood as a beauty of double structure, born from a working of the mind that in this way never ceases to move.
+It is often thought, for example, that *sabi* is the beauty of what is aged, lonely and quiet. The encyclopedia *Nihon dai hyakka zensho* (『日本大百科全書』) writes that *sabi* is not mere loneliness or oldness. It explains *sabi* as a beauty in which what is lonely and quiet grows quieter still, what has become old withers further, and within this there appears something faint and profound, something rich and expansive, or something splendid. What is old and withered and what is rich and splendid are opposing elements. They attract each other within one world and bring that world to life. *Sabi*, it says, can also be understood as a beauty of double structure, born from a working of the mind that in this way never ceases to move.
 
 The *Britannica kokusai dai hyakka jiten* (『ブリタニカ国際大百科事典』) cites words of Mukai Kyorai, a disciple of Bashō. *Sabi* is the color of a verse, and does not mean a verse that is quiet and lonely. It is like an old man: whether he puts on armor and works on the battlefield, or dresses in brocade and sits at a banquet, the figure of old age is there. The *Nihon dai hyakka zensho* writes that the *Kyoraishō* (『去来抄』) contains a story in which Bashō praised Kyorai's verse 「花守や白きかしらをつき合せ」 (the keepers of the blossoms, putting their white heads together; translated by Claude), saying that the color of *sabi* shows well in it.
 
@@ -245,7 +245,7 @@ The encyclopedias are in Japanese. The quotations are translated by Claude.
 
 | Item | What is written |
 |---|---|
-| The explanation of *sabi* | 「老いて枯れたものと、豊かで華麗なものは、相反する要素であるが、それらが一つの世界のなかで互いに引き合い、作用しあってその世界を活性化する」<br>Translation: What is old and withered and what is rich and splendid are opposing elements, but within one world they draw on each other, act on each other, and bring that world to life. (*Nihon dai hyakka zensho*, “さび”, by Zentarō Horikoshi) |
+| The explanation of *sabi* | 「老いて枯れたものと、豊かで華麗なものは、相反する要素であるが、それらが一つの世界のなかで互いに引き合い、作用しあってその世界を活性化する」<br>Translation: What is old and withered and what is rich and splendid are opposing elements, but within one world they attract each other, act on each other, and bring that world to life. (*Nihon dai hyakka zensho*, “さび”, by Zentarō Horikoshi) |
 | The color of a verse | 「さびは句の色なり。閑寂なる句をいふにあらず」<br>Translation: *Sabi* is the color of a verse. It does not mean a verse that is quiet and lonely. (*Kyoraishō*; read as quoted in *Britannica kokusai dai hyakka jiten, shōkōmoku jiten*, “さび”) |
 | From the Middle Ages to Bashō | An early example is Fujiwara no Shunzei's use of 「姿さびて」 (its form having *sabi*) as a word of praise in a judgment at a poetry contest. Shinkei made it one of the highest states of linked verse, and Bashō grasped it clearly as the noun *sabi* (*Nihon dai hyakka zensho*, “さび”) |
 | How the meaning of *wabi* shifted | At first it showed negative values such as being lonely or forlorn, but in the Middle Ages a positive value, as a beauty of the mind, was found in that state (*Hyakka jiten Mypedia*, “侘”) |
@@ -268,15 +268,15 @@ Sources (in Japanese): *Nihon dai hyakka zensho (Nipponica)*, “さび（寂）
 
 ## Can the three beauties be gathered under one word?
 
-<a id="bt-myo"></a>To the first question, Claude, the partner in the dialogue, offered three candidates for what they have in common: that a few principles bind many things together, that lack or blank space shows the essence, and the feeling of touching an order outside oneself. It then said that beauty is not a property of the object but an event that happens within cognition, and offered *myō* (妙, a subtle excellence beyond words) as a word close to it. Taking up one phrase in that answer, pjdhiro replied as follows.
+<a id="bt-myo"></a>To the first question, Claude, the partner in the dialogue, offered three candidates for what they have in common: that a few principles bind many things together, that lack or blank space shows the essence, and the feeling of touching an order outside oneself. It then said that beauty is not a property of the object but an event that happens within cognition, and offered the Japanese word *myō* (妙, roughly “subtle excellence”) as a word close to it. Taking up one phrase in that answer, pjdhiro replied as follows.
 
 <strong>pjdhiro's view (translated by Claude):</strong> The part saying that “the cognizing subject experiences the collapse of complexity and the exposure of the essence at the same time” felt important to me. And “*myō*” is good. I feel it also expresses the mean, balance, the origin 0.
 
 When the chapters so far are set side by side, three conjectures can be made. All of them are Claude's conjectures; the original sources do not say so.
 
-<b>First: binding together.</b> Devlin called it beauty that five numbers of different origins bind together and become a whole greater than the parts. An encyclopedia explains *sabi* as a beauty in which what is old and withered and what is rich draw on each other within one world. The beauty of theory felt by the characters of *Orb* and *sabi* have different origins, but they look alike in form: different things draw on each other within one.
+<b>First: binding together.</b> Devlin called it beauty that five numbers of different origins bind together and become a whole greater than the parts. An encyclopedia explains *sabi* as a beauty in which what is old and withered and what is rich attract each other within one world. The beauty of theory felt by the characters of *Orb* and *sabi* have different origins, but they look alike in form: different things attract each other within one whole.
 
-<b>Second: pointing to where something cannot be named outright.</b> Sonnet 116 enclosed love with negations and with a worth that cannot be measured. Beauty, too, seems at times to be spoken of by pointing to where it cannot be named outright, rather than by naming it with a single quality. The study by Zeki and colleagues can be set beside this. The activity of the brain tied to the beauty of mathematics could not be explained by the degree of understanding. Love-Driven Development, too, speaks of its driving source by what it is not, in the chapter “[What is what I want to call Love not?](ldd-love-en.html#ldd-love-not)”. It may be similar to number 116 in its form of speaking.
+<b>Second: pointing to where something cannot be pinned down.</b> Sonnet 116 enclosed love with negations and with a worth that cannot be measured. Beauty, too, seems at times to be spoken of by pointing to where it cannot be pinned down, rather than by pinning it down to a single quality. The study by Zeki and colleagues can be set beside this. The activity of the brain tied to the beauty of mathematics could not be explained by the degree of understanding. Love-Driven Development, too, speaks of its driving source by what it is not, in the chapter “[What is what I want to call Love not?](ldd-love-en.html#ldd-love-not)”. It may be similar to number 116 in its form of speaking.
 
 <b>Third: drawing in.</b> Poincaré's sense of beauty selected ideas before they rose into consciousness. Peirce's idea drew a person in by its beauty and stirred them to the depths of their nature. Love-Driven Development [sees Love both in its aspect as a force by which one feels drawn in and in its aspect as a property of a field](ldd-concept-en.html#ldd-answer). The drawing-in of beauty may be something that can be seen beside that aspect of force.
 
@@ -315,7 +315,7 @@ How the origin 0 that pjdhiro speaks of relates to these conjectures has not bee
 ## Held questions
 
 - Is there anything common to the three beauties? If there is, is it on the side of the object, or on the side of the one who looks?
-- Do the beauty of theory felt by the characters of *Orb* and *sabi* part according to whether or not they are tied to truth?
+- Do the beauty of theory felt by the characters of *Orb* and the beauty of *sabi* differ in whether they are tied to truth?
 - To which side does the sense of beauty belong: the movement that pushes from where something is lacking, or the movement in which what one does not yet have pulls?
 - Is the origin 0 that pjdhiro speaks of a point that is balanced and at rest, or a center that goes on turning?
 
