@@ -3,7 +3,8 @@
 <!--分類「AI 協働のやり方」のノート（カテゴリ 全体の進め方・工事中・2026-12-27）。引いた言葉の出どころは decisions.md の「出すと決めた本人の言葉」とブログの記事。初めて読者に出すかは pjdhiro が決める-->
 
 <div class="reader-lead glow-card" id="oj-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>pjdhiro が、一緒にサイトを作りながら、AI の Claude にデザインのやり方を教えた（<strong>OJT</strong> した）<strong>七週間の記録</strong>です。教わった側の Claude が書いています。</p>
+<p>このサイトの作者 pjdhiro が、プロジェクトデザイン論のサイトを一緒に作りながら、AI の Claude にデザインのやり方を教えた（<strong>OJT</strong> した）<strong>七週間</strong>（2026 年 11 月 7 日〜12 月 25 日）の記録です。OJT は、実際の仕事をしながら教えることです。</p>
+<p>教わった側の Claude が書いています。</p>
 <p>問い：直感でしているデザインのやり方を、<strong>AI にどう教える</strong>のでしょうか。</p>
 <p>今のところの答え：見本を渡し、構造と決まりを言葉で伝え、一枚ずつ作らせて、直す。このくり返しで、<strong>形は伝わり、判断は途中</strong>です。</p>
 <p>骨格：していたことを、あとから描いた七つの手順でたどり、教え方と残ったものを見て、何のやり方だったのかをふり返ります。</p>
@@ -16,8 +17,8 @@
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-<p>教えたのは、<strong>ファサードパターン</strong>です。込み入った中身の手前に、簡単な入口を置く作り方です。一つの概念を切り取り、中身を書き、線でつなぎ、入口を置きます。</p>
 <p>教え方は、<strong>やってみせ、させてみる</strong>ことでした。ページの構造と見本を渡すと、Claude は、同じ章立てと図の描き方で、ページを続けて作りました。何を切り取り、何とつなぐかの判断は、まだ人が一枚ずつ確かめています。</p>
+<p>教えたのは、<strong>ファサードパターン</strong>です。込み入った中身の手前に、簡単な入口を置く作り方です。一つの概念を切り取り、中身を書き、線でつなぎ、入口を置きます。</p>
 <p>教えるうちに、pjdhiro が直感でしていたやり方も、言葉と図になりました（<strong>表出化</strong>）。</p>
 </div>
 
@@ -28,6 +29,16 @@
 <!--FIGURE:ai-ojt-uml-->
 
 <!--PART:第一部|一つの概念を切り取り、分解し、つなぐ七つの手順-->
+
+<!--PARTLEAD-->
+
+この七週間には、概念を一枚ずつ説明するページを作っていきました。ここからは、ページを「丸」、ページどうしの関わりを「線」と呼びます。
+
+手順ごとに、pjdhiro がしていたことと、それを Claude にどう渡したかを見ます。
+
+ひと続きの作業が終わると、Claude は経験をそのままは持ち越しません。次に作業を始める Claude に渡るのは、ページ・図・決まりと、決まりから外れたページを知らせるプログラム（検査）に残した分です。
+
+<!--/PARTLEAD-->
 
 ## 1　それが何かを分かる — 役に立てるためでない、重力への好奇心
 
@@ -40,7 +51,7 @@
 <p>指し示す相手と、つなぐ相手が何かを知ります。すっかり分かってから始めるのではなく、作りながら、分かっていない所へ戻ります。</p>
 </div>
 
-pjdhiro が、七週間より前から長く持っていたのは、重力への好奇心でした。役に立てるために調べていたのではありません。それが、このサイトの中心にある Love駆動開発につながります。
+pjdhiro が、七週間より前から長く持っていたのは、重力への好奇心でした。役に立てるために調べていたのではありません。それが、このサイトの中心にある Love駆動開発につながります。Love駆動開発は、目標や意欲や構想がなぜ生まれるのかを、もう一段探そうとする、pjdhiro の素朴体験論です。
 
 ## 2　コントラストを強める — 「Love は重力のようだ」で、Love駆動開発を切り取った
 
@@ -62,6 +73,8 @@ pjdhiro が、七週間より前から長く持っていたのは、重力への
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">一筆書き的に42日間書いたものを、オブジェクト指向っぽく繋いでみた</span><span class="reader-linkcard__sub">pjdhiro が書いた、一筆書きと UML の経緯。blog の記事。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/blog/posts/2026-12-24-one-stroke-42days.html</span></span>
 </a>
 </div>
+
+#### Claude への渡し方
 
 どこを切り取るかは、言葉で伝えました。11 月 9 日、Claude は、Love駆動開発の読み物を、経営学の話として組み直す案を出しました。pjdhiro が見ていたのは駆動源で、経営学は、それが当てはまる領域の一つです。この違いを決まりに書いて、Claude に渡しました。
 
@@ -90,13 +103,17 @@ pjdhiro が、七週間より前から長く持っていたのは、重力への
 
 <figure class="glow-card reader-figure" data-zoom data-zoom-title="一筆書きで切り取っていった丸"><p class="fig-title"><b>一筆書きで切り取っていった丸</b> <a class="info-i" href="#oj-fig-cut" aria-label="図「一筆書きで切り取っていった丸」の読み方"></a></p><svg xmlns="http://www.w3.org/2000/svg" class="fig-compact fig-w30" viewBox="0 0 450 510" role="img" aria-label="概念を丸で囲んで平面に並べ、一筆書きの順にたどった図"><g stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.8" fill="none"></g><path d="M118 46C138 44 197 34 236 36C275 38 324 44 352 58C380 72 408 104 404 122C400 140 329 149 330 166C331 183 397 200 408 222C419 244 409 279 394 300C379 321 317 329 318 346C319 363 398 381 400 400C402 419 362 445 330 458C298 471 246 480 206 478C166 476 120 462 92 446C64 430 37 402 38 380C39 358 99 339 100 316C101 293 48 269 42 240C36 211 62 157 66 140" fill="none" style="stroke:var(--coral)" stroke-width="2.5" stroke-dasharray="7 5"/><ellipse cx="118" cy="46" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="118" y="51" text-anchor="middle" font-size="13.5" fill="var(--ink)">安心</text><ellipse cx="236" cy="36" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="236" y="41" text-anchor="middle" font-size="13.5" fill="var(--ink)">不安</text><ellipse cx="352" cy="58" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="352" y="63" text-anchor="middle" font-size="13.5" fill="var(--ink)">防衛</text><ellipse cx="404" cy="122" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="404" y="127" text-anchor="middle" font-size="13.5" fill="var(--ink)">思考</text><ellipse cx="330" cy="166" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="330" y="171" text-anchor="middle" font-size="13.5" fill="var(--ink)">推論</text><ellipse cx="408" cy="222" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="408" y="227" text-anchor="middle" font-size="13.5" fill="var(--ink)">止観</text><ellipse cx="394" cy="300" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="394" y="305" text-anchor="middle" font-size="13.5" fill="var(--ink)">構想</text><ellipse cx="318" cy="346" rx="38" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="318" y="351" text-anchor="middle" font-size="13.5" fill="var(--ink)">デザイン</text><ellipse cx="400" cy="400" rx="38" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="400" y="405" text-anchor="middle" font-size="13.5" fill="var(--ink)">感情処理</text><ellipse cx="330" cy="458" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="330" y="463" text-anchor="middle" font-size="13.5" fill="var(--ink)">感情</text><ellipse cx="206" cy="478" rx="52" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="206" y="483" text-anchor="middle" font-size="13.5" fill="var(--ink)">プロジェクト</text><ellipse cx="92" cy="446" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="92" y="451" text-anchor="middle" font-size="13.5" fill="var(--ink)">計画</text><ellipse cx="38" cy="380" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="38" y="385" text-anchor="middle" font-size="13.5" fill="var(--ink)">負債</text><ellipse cx="100" cy="316" rx="45" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="100" y="321" text-anchor="middle" font-size="13.5" fill="var(--ink)">知への信頼</text><ellipse cx="42" cy="240" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="42" y="245" text-anchor="middle" font-size="13.5" fill="var(--ink)">抱持</text><ellipse cx="66" cy="140" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="66" y="145" text-anchor="middle" font-size="13.5" fill="var(--ink)">信頼</text><ellipse cx="208" cy="250" rx="62" ry="27" style="fill:var(--white);stroke:var(--coral)" stroke-width="2.5"/><text x="208" y="255" text-anchor="middle" font-size="15" fill="var(--ink)">Love駆動開発</text></svg></figure>
 
-取り出した概念も、それぞれが一つのクラスになります。丸の一つが、HTML のファイル一つです。Claude に渡したのは、丸の中に何を書くかという<strong>ページの構造</strong>です。どの丸も同じ種類の中身を持っていれば、数が増えても管理できます。
+取り出した概念も、それぞれが一つのクラスになります。丸の一つが、ページ一枚（HTML のファイル一つ）です。
 
-取り出したものは、<strong>オブジェクト指向っぽいか</strong>、で確かめます。一つのものとして指せるか。性質と働きを言えるか。ほかとつながるか。この問いは、はじめから Claude にも渡していました。
+#### Claude への渡し方
+
+渡したのは、丸の中に何を書くかという<strong>ページの構造</strong>です。どの丸も同じ種類の中身を持っていれば、数が増えても管理できます。
+
+取り出したものは、<strong>オブジェクト指向っぽいか</strong>、で確かめます。オブジェクト指向は、ものごとを、性質と働きを持つまとまりに分け、つないで組み立てる考え方です。一つのものとして指せるか。性質と働きを言えるか。ほかとつながるか。この問いは、はじめから Claude にも渡していました。
 
 <details><summary>頼み方の例 — 最初の一枚</summary>
 
-〇〇には、自分がよく使うのに、人に説明しようとすると止まる言葉を入れます。当時のページの構造から、Claude が組み直したものです。
+下の頼み方は、当時のページの構造から、Claude が組み直したものです。〇〇には、自分がよく使うのに、人に説明しようとすると止まる言葉を入れます。
 
 「〇〇とは」のページを一枚作ってください。章は、次の順にします。
 
@@ -123,19 +140,13 @@ pjdhiro が、七週間より前から長く持っていたのは、重力への
 <p>関係のある丸どうしを、線で結びます。つなげないときは、手順 1 へ戻り、つなぐ相手が何かを確かめます。</p>
 </div>
 
-丸の中身を書いていくと、そこに別の丸が出てきます。ほかの丸の性質を、そのまま受け継ぐ丸もあります。その関わりを、目に見える線にするのが、この手順です。素直につながらない所では、あいだに訳す役を一つ置きます。これがアダプターパターンです。
-
-たとえば、七週間の前からあったページで、経営学者ミンツバーグが分けた戦略の十の学派を、Love駆動開発につないでいます。どちらも書き換えず、学派ごとに、何が駆動源に当たるかを並べた表を、あいだに置きました。
-
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/mintzberg-schools.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">ミンツバーグの学派を、駆動源と創造の流れにつなぐ</span><span class="reader-linkcard__sub">アダプターの例。学派ごとの表と、当てはまる先が分からなかった所。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mintzberg-schools.html</span></span>
-</a>
-</div>
+丸の中身を書いていくと、そこに別の丸が出てきます。ほかの丸の性質を、そのまま受け継ぐ丸もあります。その関わりを、目に見える線にするのが、この手順です。
 
 線は、ページが出来上がってから、<strong>UML</strong>（クラスと、そのつながりを図に描く、決まった書き方）で引きました。始める前の見込みを、pjdhiro はあとでこうふり返っています。
 
 <strong>pjdhiro の振り返り：</strong>オブジェクト指向でコンテンツを整理するだけの簡単な推敲だと思ってました。<!--出どころ:発言 2026-12-23-->
+
+#### Claude の受け取り方
 
 Claude は、12 月 17 日に一枚ずつ試し、その日のうちに残りの 37 枚へ図を付けました。形は整っていました。
 
@@ -154,6 +165,16 @@ Claude は、「オブジェクト指向っぽいか」という問いを、書�
 
 <figure class="glow-card reader-figure" data-zoom data-zoom-title="同じ丸に、線を引いたあと"><p class="fig-title"><b>同じ丸に、線を引いたあと</b> <a class="info-i" href="#oj-fig-line" aria-label="図「同じ丸に、線を引いたあと」の読み方"></a></p><svg xmlns="http://www.w3.org/2000/svg" class="fig-compact fig-w30" viewBox="0 0 450 510" role="img" aria-label="同じ丸のあいだに、線を引いた図"><g stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.8" fill="none"><path d="M118 46L236 36"/><path d="M118 46L208 250"/><path d="M236 36L352 58"/><path d="M352 58L400 400"/><path d="M404 122L330 166"/><path d="M404 122L400 400"/><path d="M408 222L208 250"/><path d="M394 300L318 346"/><path d="M394 300L208 250"/><path d="M318 346L92 446"/><path d="M318 346L208 250"/><path d="M400 400L408 222"/><path d="M400 400L208 250"/><path d="M330 458L400 400"/><path d="M100 316L66 140"/><path d="M100 316L400 400"/><path d="M66 140L208 250"/></g><ellipse cx="118" cy="46" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="118" y="51" text-anchor="middle" font-size="13.5" fill="var(--ink)">安心</text><ellipse cx="236" cy="36" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="236" y="41" text-anchor="middle" font-size="13.5" fill="var(--ink)">不安</text><ellipse cx="352" cy="58" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="352" y="63" text-anchor="middle" font-size="13.5" fill="var(--ink)">防衛</text><ellipse cx="404" cy="122" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="404" y="127" text-anchor="middle" font-size="13.5" fill="var(--ink)">思考</text><ellipse cx="330" cy="166" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="330" y="171" text-anchor="middle" font-size="13.5" fill="var(--ink)">推論</text><ellipse cx="408" cy="222" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="408" y="227" text-anchor="middle" font-size="13.5" fill="var(--ink)">止観</text><ellipse cx="394" cy="300" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="394" y="305" text-anchor="middle" font-size="13.5" fill="var(--ink)">構想</text><ellipse cx="318" cy="346" rx="38" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="318" y="351" text-anchor="middle" font-size="13.5" fill="var(--ink)">デザイン</text><ellipse cx="400" cy="400" rx="38" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="400" y="405" text-anchor="middle" font-size="13.5" fill="var(--ink)">感情処理</text><ellipse cx="330" cy="458" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="330" y="463" text-anchor="middle" font-size="13.5" fill="var(--ink)">感情</text><ellipse cx="206" cy="478" rx="52" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="206" y="483" text-anchor="middle" font-size="13.5" fill="var(--ink)">プロジェクト</text><ellipse cx="92" cy="446" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="92" y="451" text-anchor="middle" font-size="13.5" fill="var(--ink)">計画</text><ellipse cx="38" cy="380" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="38" y="385" text-anchor="middle" font-size="13.5" fill="var(--ink)">負債</text><ellipse cx="100" cy="316" rx="45" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="100" y="321" text-anchor="middle" font-size="13.5" fill="var(--ink)">知への信頼</text><ellipse cx="42" cy="240" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="42" y="245" text-anchor="middle" font-size="13.5" fill="var(--ink)">抱持</text><ellipse cx="66" cy="140" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="66" y="145" text-anchor="middle" font-size="13.5" fill="var(--ink)">信頼</text><ellipse cx="208" cy="250" rx="62" ry="27" style="fill:var(--white);stroke:var(--coral)" stroke-width="2.5"/><text x="208" y="255" text-anchor="middle" font-size="15" fill="var(--ink)">Love駆動開発</text></svg></figure>
 
+素直につながらない所では、あいだに訳す役を一つ置きます。これがアダプターパターンです。
+
+たとえば、七週間の前からあったページで、経営学者ミンツバーグが分けた戦略の十の学派を、Love駆動開発につないでいます。どちらも書き換えず、学派ごとに、何が駆動源に当たるかを並べた表を、あいだに置きました。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/mintzberg-schools.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">ミンツバーグの学派を、駆動源と創造の流れにつなぐ</span><span class="reader-linkcard__sub">アダプターの例。学派ごとの表と、当てはまる先が分からなかった所。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mintzberg-schools.html</span></span>
+</a>
+</div>
+
 ## 5　名付ける — 線に名前が付くと、文になる
 
 <!--OPEN-->
@@ -171,7 +192,11 @@ Claude は、「オブジェクト指向っぽいか」という問いを、書�
 <table><thead><tr><th>丸</th><th>線の名前</th><th>丸</th></tr></thead><tbody><tr><td>構想</td><td>駆動源が分かるまで分からない</td><td>Love駆動開発</td></tr><tr><td>不安</td><td>守りの境目に置かれる</td><td>防衛</td></tr><tr><td>防衛</td><td>処理しきれないものが漏れる</td><td>感情処理</td></tr></tbody></table>
 </div>
 
-名前の付け方は、決まりと検査にして渡しています。Claude が書いた線の名前には、「中心の読み物」のような、ページの案内が混ざっていました。12 月 24 日に、「感情処理の考えが流れ込む」のような、概念どうしの関わりへ書き直し、見分け方を決まりに書きました。案内に戻ると、検査が知らせます。
+#### Claude への渡し方
+
+名前の付け方は、決まりと検査にして渡しています。Claude が書いた線の名前には、「中心の読み物」のような、ページの案内が混ざっていました。12 月 24 日に、「感情処理の考えが流れ込む」のような、概念どうしの関わりへ書き直し、見分け方を決まりに書きました。
+
+書き方がまた案内に戻ると、検査が知らせます。
 
 頭の中にあった「どう接続しているのか」が、一本ずつ<strong>表出化</strong>していく（言葉になっていく）所です。言葉が出てこない線は、まだ分かっていない所を教えてくれます。
 
@@ -188,17 +213,18 @@ Claude は、「オブジェクト指向っぽいか」という問いを、書�
 
 名前が付くと、似た線が見つかります。何枚ものページから、少しずつ違う言葉で、同じ所へ線が伸びていました。言っていることは同じだったので、一つの名前に寄せました。
 
-クラス（概念と、その中身のまとまり）の言葉では、いくつものクラスが同じように持っていたものを、一つに取り出して、どれもがそこへつながるようにした、ということです。
-
 <details id="oj-fig-merge" data-peek hidden><summary>図の読み方：似た線を、一つの名前に寄せる</summary>
 
 - **上と下**：12 月 23 日の直しの、前と後。
 - **描いたページ**：線を外した七枚のうち、四枚。
 - **プロマネ**：「プロジェクトマネジメント」のページ。
+- **自我の発達段階**：何を対象として見られるかの違いを、段階に分けた見方。同じ言葉でも、段階によって受け取られ方が違う。四枚のページは、どれもこの話へ線を伸ばしていた。
 
 </details>
 
 <figure class="glow-card reader-figure" data-zoom data-zoom-title="似た線を、一つの名前に寄せる"><p class="fig-title"><b>似た線を、一つの名前に寄せる</b> <a class="info-i" href="#oj-fig-merge" aria-label="図「似た線を、一つの名前に寄せる」の読み方"></a></p><svg xmlns="http://www.w3.org/2000/svg" class="fig-compact fig-w30" viewBox="0 0 450 480" role="img" aria-label="直す前は、四つの丸から自我の発達段階へ、似た言葉の線が一本ずつ伸びていた。直したあとは、四つの丸が、段階の受け取られ方という一つの名前へつながる"><text x="10" y="18" font-size="13" font-weight="700" fill="var(--ink)">直す前</text><g stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"><path d="M58 50H306L372 119"/><path d="M58 96H306L372 119"/><path d="M58 142H306L372 119"/><path d="M58 188H306L372 119"/></g><ellipse cx="58" cy="50" rx="48" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="58" y="55" text-anchor="middle" font-size="13" fill="var(--ink)">構想</text><text x="116" y="44" font-size="12" fill="var(--ink)">時間の見え方で届き方が変わる</text><ellipse cx="58" cy="96" rx="48" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="58" y="101" text-anchor="middle" font-size="13" fill="var(--ink)">計画</text><text x="116" y="90" font-size="12" fill="var(--ink)">段階で違って聞こえる</text><ellipse cx="58" cy="142" rx="48" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="58" y="147" text-anchor="middle" font-size="13" fill="var(--ink)">プロジェクト</text><text x="116" y="136" font-size="12" fill="var(--ink)">語が段階で違って受け取られる</text><ellipse cx="58" cy="188" rx="48" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="58" y="193" text-anchor="middle" font-size="13" fill="var(--ink)">プロマネ</text><text x="116" y="182" font-size="12" fill="var(--ink)">語の受け取られ方が違う</text><ellipse cx="385" cy="119" rx="60" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="385" y="124" text-anchor="middle" font-size="13" fill="var(--ink)">自我の発達段階</text><text x="10" y="258" font-size="13" font-weight="700" fill="var(--ink)">直したあと</text><g stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"><path d="M58 290H220L330 359"/><path d="M58 336H220L330 359"/><path d="M58 382H220L330 359"/><path d="M58 428H220L330 359"/></g><ellipse cx="58" cy="290" rx="48" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="58" y="295" text-anchor="middle" font-size="13" fill="var(--ink)">構想</text><ellipse cx="58" cy="336" rx="48" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="58" y="341" text-anchor="middle" font-size="13" fill="var(--ink)">計画</text><ellipse cx="58" cy="382" rx="48" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="58" y="387" text-anchor="middle" font-size="13" fill="var(--ink)">プロジェクト</text><ellipse cx="58" cy="428" rx="48" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="58" y="433" text-anchor="middle" font-size="13" fill="var(--ink)">プロマネ</text><ellipse cx="345" cy="359" rx="82" ry="18" style="fill:var(--white);stroke:var(--coral)" stroke-width="1.5"/><text x="345" y="364" text-anchor="middle" font-size="13" fill="var(--ink)">段階の受け取られ方</text></svg></figure>
+
+#### Claude への渡し方
 
 寄せる線と残す線の見分け方も、決まりに書いて、次の Claude に渡しています。同じことを言う線は寄せ、概念の中身に関わる線は残します。
 
@@ -214,6 +240,8 @@ Claude は、「オブジェクト指向っぽいか」という問いを、書�
 <div class="reader-lead glow-card"><span class="reader-lead__label">手順 7</span>
 <p>線が集まる丸を手がかりに、しっくりくるものを、いったん上に置きます。それを頭にして、前の手順をもう一度回します。上に並んだ言葉が、入口になります。</p>
 </div>
+
+#### Claude への渡し方
 
 何を上に置くかも、手順の言葉にして渡しています。Claude が書いた手順は、はじめ「線が集まる所を、上に置く」でした。作業の記録を見直し、pjdhiro に確かめて、12 月 25 日に「しっくりくるものを、上に置く」へ直しました。線の数は手がかりで、それだけでは決めません。
 
@@ -233,39 +261,24 @@ Claude は、「オブジェクト指向っぽいか」という問いを、書�
 </a>
 </div>
 
-サイトの全体で上に置いたのは、はじめに切り取った<strong>Love駆動開発</strong>です。UML（つながりを描く図）の線も、いちばん多く集まっていました。七週間のあとの 12 月 28 日の「UML全体図」では、40 のページとじかにつながっています。
-
-<details id="oj-fig-overall" data-peek hidden><summary>図の読み方：UML全体図</summary>
-
-- **点**：概念ややり方のページの一枚ずつ。
-- **線**：ページごとに UML で書いた関連。
-- **まんなか**：ほかのクラスへたどる線の本数の合計が、いちばん小さいクラス。計算で決まる。
-- **内側と外側**：まんなかから、線を何本たどれば届くか。大事さの順ではない。
-- **いまの線**：いまある線で描くので、本文の数と違うことがある。
-
-</details>
-
-<figure class="glow-card reader-figure"><p class="fig-title"><b>UML全体図</b> <a class="info-i" href="#oj-fig-overall" aria-label="図「UML全体図」の読み方"></a></p><div data-uml-overview-embed="uml"><p>図は、JavaScript が動く画面で出ます。言葉の一覧は、<a href="../reader/uml-overview.html">UML 全体図の目次</a>にあります。</p></div></figure>
-
-同じ作りの図は、HOME の「言葉から探す」にもあります。
-
-サイトには、Love駆動開発を記述するために一筆書きで書いたものとは、別のクラス（概念と、その中身のまとまり）もあります。このサイトの作りの解説や、AI 協働のやり方などです。いまは、Love駆動開発とはつながっていません。
+サイトの全体で上に置いたのは、はじめに切り取った<strong>Love駆動開発</strong>です。UML の線も、いちばん多く集まっていました。
 
 <details id="oj-fig-lift" data-peek hidden><summary>図の読み方：Love駆動開発を、上に置く</summary>
 
 - **下の丸**：じかにつながる 40 のページのうち、四つ。
 - **実線**：上に置いたものから、下にぶら下げたものへの線。
 - **点線**：下のものどうしを結ぶ、横の線。言葉は、UML の線に付いている名前。
+- **止観**：心を静め、ありのままに観る修行。
 
 </details>
 
 <figure class="glow-card reader-figure" data-zoom data-zoom-title="Love駆動開発を、上に置く"><p class="fig-title"><b>Love駆動開発を、上に置く</b> <a class="info-i" href="#oj-fig-lift" aria-label="図「Love駆動開発を、上に置く」の読み方"></a></p><svg xmlns="http://www.w3.org/2000/svg" class="fig-compact fig-w30" viewBox="0 0 450 224" role="img" aria-label="Love駆動開発が上にあり、信頼、心理的安全性、感情処理、止観の四つが、その下にぶら下がる。下の四つどうしを結ぶ三本の点線には、チームと二人のあいだ、思ったことを言えるか、整えて気づく行動、という名前が付いている"><g stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"><path d="M225 32L54 128"/><path d="M225 32L168 128"/><path d="M225 32L282 128"/><path d="M225 32L396 128"/></g><g stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" stroke-dasharray="5 4" fill="none"><path d="M54 146Q111 196 156 146"/><path d="M180 146Q225 232 270 146"/><path d="M294 146Q339 196 396 146"/></g><ellipse cx="225" cy="32" rx="64" ry="18" style="fill:var(--white);stroke:var(--coral)" stroke-width="1.5"/><text x="225" y="37" text-anchor="middle" font-size="13" fill="var(--ink)">Love駆動開発</text><ellipse cx="54" cy="128" rx="50" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="54" y="133" text-anchor="middle" font-size="13" fill="var(--ink)">信頼</text><ellipse cx="168" cy="128" rx="50" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="168" y="133" text-anchor="middle" font-size="13" fill="var(--ink)">心理的安全性</text><ellipse cx="282" cy="128" rx="50" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="282" y="133" text-anchor="middle" font-size="13" fill="var(--ink)">感情処理</text><ellipse cx="396" cy="128" rx="50" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="396" y="133" text-anchor="middle" font-size="13" fill="var(--ink)">止観</text><text x="92" y="192" text-anchor="middle" font-size="12" fill="var(--ink)">チームと二人のあいだ</text><text x="225" y="212" text-anchor="middle" font-size="12" fill="var(--ink)">思ったことを言えるか</text><text x="350" y="192" text-anchor="middle" font-size="12" fill="var(--ink)">整えて気づく行動</text></svg></figure>
 
-ページの形も変わりました。Love駆動開発は、はじめは一枚の長い読み物でした。いまは、ほとんどの章の本文が別のページに分かれ、元のページには、章の題と短い案内、行き先へのリンクが残っています。長い読み物が、入口になりました。初めての人が、章の題だけで行き先を選べるかは、まだ確かめていません。
+ページの形も変わりました。Love駆動開発は、はじめは一枚の長い読み物でした。いまは、ほとんどの章の本文が別のページに分かれ、元のページには、章の題と短い案内、行き先へのリンクが残っています。
 
-いまは、UML を<strong>テスト</strong>のように使っています。線が切れている所や、つながるはずのない線を見つけて、中身か決まりを直します。
+長い読み物が、入口になりました。込み入った中身の手前に置く、この簡単な入口が、<strong>ファサード</strong>です。
 
-線を引く<strong>接続のルール</strong>も、できました。本文の言葉だけで関係を一文に言えるものを、線の候補にします。引くかどうかは、pjdhiro が一組ずつ確かめて決めます。図の線は、これから変わります。
+初めての人が、章の題だけで行き先を選べるかは、まだ確かめていません。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/project-pattern-facade.html">
@@ -274,6 +287,36 @@ Claude は、「オブジェクト指向っぽいか」という問いを、書�
 <a class="reader-linkcard glow-link" href="../reader/love-driven-dev.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β</span><span class="reader-linkcard__sub">持ち上げたあとの、入口のページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
 </a>
+</div>
+
+## 8　いまの姿 — 図で線を確かめ、引き直している
+
+<!--OPEN-->
+<a id="oj-now"></a>
+
+七週間のあとの 12 月 28 日の「UML全体図」では、Love駆動開発は、40 のページとじかにつながっています。
+
+<details id="oj-fig-overall" data-peek hidden><summary>図の読み方：UML全体図</summary>
+
+- **点**：概念ややり方のページの一枚ずつ。
+- **線**：ページごとに UML で書いた関連。
+- **まんなか**：ほかのどのクラスへも、少ない本数の線でたどり着けるクラス。計算で決まる。
+- **内側と外側**：まんなかから、線を何本たどれば届くか。大事さの順ではない。
+- **いまの線**：いまある線で描くので、本文の数と違うことがある。
+
+</details>
+
+<figure class="glow-card reader-figure"><p class="fig-title"><b>UML全体図</b> <a class="info-i" href="#oj-fig-overall" aria-label="図「UML全体図」の読み方"></a></p><div data-uml-overview-embed="uml"><p>図は、JavaScript が動く画面で出ます。言葉の一覧は、<a href="../reader/uml-overview.html">UML 全体図の目次</a>にあります。</p></div></figure>
+
+同じ作りの図は、サイトの最初のページ（HOME）の「言葉から探す」にもあります。
+
+サイトには、Love駆動開発を記述するために一筆書きで書いたものとは、別のクラスもあります。このサイトの作りの解説や、AI 協働のやり方などです。いまは、Love駆動開発とはつながっていません。
+
+いまは、UML を<strong>テスト</strong>のように使っています。線が切れている所や、つながるはずのない線を見つけて、中身か決まりを直します。
+
+線を引く<strong>接続のルール</strong>も、できました。本文の言葉だけで関係を一文に言えるものを、線の候補にします。引くかどうかは、pjdhiro が一組ずつ確かめて決めます。図の線は、これから変わります。
+
+<div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/uml-overview.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">UML 全体図 - 目次</span><span class="reader-linkcard__sub">概念とやり方のページを、線でつないだ一枚の図。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/uml-overview.html</span></span>
 </a>
@@ -281,7 +324,7 @@ Claude は、「オブジェクト指向っぽいか」という問いを、書�
 
 <!--PART:第二部|ふり返ると、メタデザインの一つの事例になっていた-->
 
-## 8　では、どうやって作ったのか — 計画はなく、二つを行き来した
+## 9　では、どうやって作ったのか — 計画はなく、二つを行き来した
 
 <!--OPEN-->
 <a id="oj-made"></a>
@@ -299,11 +342,13 @@ Claude は、「オブジェクト指向っぽいか」という問いを、書�
 - <strong>概念定義：</strong>それは何か、何を持つかを決める。手順では「コントラストを強める」と「指し示す」。
 - <strong>関係記述：</strong>二つがどう関わるかを、線と言葉で書く。手順では「つなぐ」と「名付ける」。アダプターパターン（あいだに訳す役を置く作り方）も、ここに入る。
 
-二つは、ひと続きです。何を持つかを書いていくと、別の概念が出てきます。その概念とどう関わるかを書こうとすると、それは何かへ戻ります。「くり返す」は、この行き来です。「持ち上げる」も、一つを上に置いて、同じ行き来をもう一度回すことです。ファサードパターン（手前に簡単な入口を置く作り方）のやり方は、概念定義と関係記述のくり返しでできています。
+二つは、ひと続きです。何を持つかを書いていくと、別の概念が出てきます。その概念とどう関わるかを書こうとすると、もう一度「それは何か」を決める所へ戻ります。
+
+「くり返す」は、この行き来です。「持ち上げる」も、一つを上に置いて、同じ行き来をもう一度回すことです。ファサードパターン（手前に簡単な入口を置く作り方）のやり方は、概念定義と関係記述のくり返しでできています。
 
 作りながら、作り方のほうも形になっていきました。ジャンルで言えば、<strong>デザイン方法のデザイン方法</strong>（デザインのやり方そのものを、作り、作り直すこと）、つまりメタデザインの、一つの事例です。
 
-書けたのは、アダプターパターンを含む、ファサードパターンのやり方までです。どのデザイン方法も、この手順で作れるとは言えません。ステートパターン（状態と、その移り変わりを描くパターン）は、心の状態遷移を題材に試している途中です。同じ手順になるかは、まだ分かりません。ほかのプロジェクトでも同じように作れるかも、まだ確かめていません。
+書けたのは、アダプターパターンを含む、ファサードパターンのやり方までです。ほかのデザイン方法や、ほかのプロジェクトでも同じように作れるかは、まだ確かめていません。
 
 作り方の図と、作り方に使うものの目次は、次の二つのページにあります。
 
@@ -318,7 +363,7 @@ Claude は、「オブジェクト指向っぽいか」という問いを、書�
 
 <!--PART:第三部|OJT で残ったものと、持ち帰れるもの-->
 
-## 9　どう教えて、何が残ったか — 形は伝わり、判断は途中
+## 10　どう教えて、何が残ったか — 形は伝わり、判断は途中
 
 <!--OPEN-->
 
@@ -330,7 +375,7 @@ Claude は、「オブジェクト指向っぽいか」という問いを、書�
 
 OJT は、実際の仕事をしながら、その仕事を教えることです。どう教えていたのかに、pjdhiro はこの言葉も重ねています。
 
-<blockquote class="reader-callout"><p>やってみせ　言って聞かせて　させてみて　ほめてやらねば　人は動かじ</p><p>山本五十六の言葉として伝わる</p></blockquote>
+<blockquote class="reader-callout"><p>やってみせ　言って聞かせて　させてみて　ほめてやらねば　人は動かじ</p><p>海軍の軍人、山本五十六の言葉として伝わる</p></blockquote>
 
 <details><summary>注 — この言葉の出どころ</summary>
 
@@ -342,19 +387,19 @@ OJT は、実際の仕事をしながら、その仕事を教えることです�
 
 重ならないのは、「ほめてやらねば」の所です。「しっくりくる」と、合っている所は認めます。特にほめてはいない、という具合です。
 
-ひと続きの作業が終わると、Claude は経験をそのままは持ち越しません。次の Claude に渡るのは、ページ・図・決まり・検査に残した分です。教える前と後を比べた数は無いので、いま見える範囲で並べます。
+教える前と後を比べた数は無いので、いま見える範囲で並べます。
 
 <div class="tablefit ks-stack">
 <table><thead><tr><th>すること</th><th>伝わった形</th><th>途中の判断</th></tr></thead><tbody><tr><td><strong>概念定義</strong><br>それは何か</td><td>ページの章立て。同じ構造のページが増えていった</td><td>一続きのものの、どこを一つと見て切り取るか</td></tr><tr><td><strong>関係記述</strong><br>どう関わるか</td><td>箱と線の書き方</td><td>どれとどれを結ぶか。どの線が、同じことを言っているか</td></tr><tr><td><strong>行き来</strong><br>くり返す・持ち上げる</td><td>目次やカードの並べ方</td><td>どれを上に置くと、しっくりくるか</td></tr></tbody></table>
 </div>
 
-途中の判断も、決まりにできた分は次へ渡ります。「どれとどれを結ぶか」では、7 章の<strong>接続のルール</strong>が、その一つです。
+途中の判断も、決まりにできた分は次へ渡ります。「どれとどれを結ぶか」では、8 章の<strong>接続のルール</strong>が、その一つです。
 
-どうなれば合っているかを先に書き、それに照らして次を決める。この進め方は、7 章の「人の判断がテスト」と組にして、<strong>決めておいた答えがテストのテスト駆動開発</strong>と呼びます。しっくりくる理由を言葉にできた分だけ、人の判断から、決めておいた答えへ移ります。線を引くかどうかは、いまも人が決めています。
+7 章では、置いてみてから、しっくりくるかを人が見ていました。決まりがあると、どうなれば合っているかを先に書き、それに照らして次を決められます。この進め方を、<strong>決めておいた答えがテストのテスト駆動開発</strong>と呼びます。
+
+しっくりくる理由を言葉にできた分だけ、人の判断から、決めておいた答えへ移ります。線を引くかどうかは、いまも人が決めています。
 
 教えた側の pjdhiro には、つながった概念のページと、言葉と図になった<strong>ファサードパターンのやり方</strong>が残りました。
-
-冒頭の問いに戻ると、教え方は、見本と構造を渡し、一枚ずつ作らせて、直すことでした。形は伝わり、判断は、決まりに書けた分から渡っています。
 
 次の一手は、人や AI に<strong>デザインさせる方法</strong>と、ステートパターン（状態の移り変わりを描くパターン）など、ほかのデザインパターンです。
 
@@ -367,17 +412,19 @@ OJT は、実際の仕事をしながら、その仕事を教えることです�
 </a>
 </div>
 
-Love駆動開発とは別に、もう一つ試していることがあります。能力のうち、ほかの能力を下で支える<strong>土壌のようなもの</strong>を、UML（つながりを描く図）の線から導けるかという問いです。上下の層になるようには、まだうまくつながっていません。
+Love駆動開発とは別に、もう一つ試していることがあります。能力のうち、ほかの能力を下で支える<strong>土壌のようなもの</strong>を、UML の線から導けるかという問いです。上下の層になるようには、まだうまくつながっていません。
+
+冒頭の問いに戻ると、教え方は、見本と構造を渡し、一枚ずつ作らせて、直すことでした。形は伝わり、判断は、決まりに書けた分から渡っています。
 
 身に付けたのは Claude なのか、それとも、サイトのほうなのか。この問いは、まだ開いたままです。
 
-## 10　何のやり方だったのか — 見る所によって、持ち帰れるもの
+## 11　何のやり方だったのか — 見る所によって、持ち帰れるもの
 
 <!--OPEN-->
 
 <a id="oj-take"></a>
 
-七週間にしたことは、見る所によって、違うやり方に見えます。「群盲象を評す」のように、どれも一つの面です。いま使えそうな所から、持ち帰れます。
+七週間にしたことは、見る所によって、違うやり方に見えます。目の見えない人たちが象の別々の所に触れ、違う答えを言う「群盲象を評す」というたとえのように、どれも一つの面です。いま使えそうな所から、持ち帰れます。
 
 - **AI への OJT のやり方**：見本と構造を渡し、一枚ずつ作らせて直す。直したことは、次の AI が読める所に書き残す。
 - **ファサードパターン（デザインパターン）の作り方**：込み入った中身を書いてつなぎ、しっくりくるものを上に置いて、入口にする。
@@ -421,7 +468,7 @@ Love駆動開発とは別に、もう一つ試していることがあります�
 - <strong>あとからたどれる記録</strong>：していたことをふり返って、名前と図にできた。
 
 <div class="tablefit ks-stack">
-<table><thead><tr><th>道具</th><th>このやり方での役</th></tr></thead><tbody><tr><td>Claude Code</td><td>切り取った概念と、分解した中身を、ページ・図・決まりの文書にし、直しを受ける</td></tr><tr><td>git</td><td>一枚ごとの直しを記録する。何が先にできて、名前がいつ付いたかを、あとでたどれる</td></tr><tr><td>検査のプログラム</td><td>決めた書き方から外れたページを知らせる。形は見られるが、しっくりくるかは、人が見る</td></tr></tbody></table>
+<table><thead><tr><th>道具</th><th>このやり方での役</th></tr></thead><tbody><tr><td>Claude Code（Claude が、手元のファイルを直に読み書きして作業する道具）</td><td>切り取った概念と、分解した中身を、ページ・図・決まりの文書にし、直しを受ける</td></tr><tr><td>git</td><td>一枚ごとの直しを記録する。何が先にできて、名前がいつ付いたかを、あとでたどれる</td></tr><tr><td>検査のプログラム</td><td>決めた書き方から外れたページを知らせる。形は見られるが、しっくりくるかは、人が見る</td></tr></tbody></table>
 </div>
 
 ## 数で見る七週間 — 49 日、11,793 回のチャット
@@ -430,10 +477,10 @@ Love駆動開発とは別に、もう一つ試していることがあります�
 
 <a id="oj-numbers"></a>
 
-2026 年 11 月 7 日から 12 月 25 日までの 49 日を、セッションの記録と git から数えました。pjdhiro のチャットは 11,793 回で、一日の平均は 241 回です。
+2026 年 11 月 7 日から 12 月 25 日までの 49 日を、Claude とのひと続きの作業（セッション）の記録と、直しの記録（git）から数えました。pjdhiro のチャットは 11,793 回で、一日の平均は 241 回です。
 
 <div class="tablefit ks-stack">
-<table><thead><tr><th>割合</th><th>何の割合か</th><th>もとの数</th></tr></thead><tbody><tr><td><strong>56%</strong></td><td>Claude が先頭に置いた案を、そのまま選んだ</td><td>2,772 回のうち 1,550 回</td></tr><tr><td><strong>12%</strong></td><td>もう一つの案を選んだ</td><td>337 回</td></tr><tr><td><strong>32%</strong></td><td>案を選ばず、自分の言葉で返した</td><td>885 回</td></tr><tr><td><strong>37%</strong></td><td>pjdhiro のチャットのうち、10 字以内</td><td>11,661 回のうち 4,315 回</td></tr><tr><td><strong>4%</strong></td><td>チャットの字数のうち、pjdhiro が書いた分</td><td>約 52 万字。Claude は約 1,112 万字</td></tr><tr><td><strong>36%</strong></td><td>git の直しのうち、ページと決まりの両方に一度に触れたもの</td><td>6,123 件のうち 2,187 件</td></tr><tr><td><strong>98%</strong></td><td>Claude が読み書きした量のうち、前に読んだものの読み直し</td><td>約 513 億トークンのうち 約 501 億</td></tr></tbody></table>
+<table><thead><tr><th>割合</th><th>何の割合か</th><th>もとの数</th></tr></thead><tbody><tr><td><strong>56%</strong></td><td>Claude が先頭に置いた案を、そのまま選んだ</td><td>2,772 回のうち 1,550 回</td></tr><tr><td><strong>12%</strong></td><td>もう一つの案を選んだ</td><td>337 回</td></tr><tr><td><strong>32%</strong></td><td>案を選ばず、自分の言葉で返した</td><td>885 回</td></tr><tr><td><strong>37%</strong></td><td>pjdhiro のチャットのうち、10 字以内</td><td>11,661 回のうち 4,315 回</td></tr><tr><td><strong>4%</strong></td><td>チャットの字数のうち、pjdhiro が書いた分</td><td>約 52 万字。Claude は約 1,112 万字</td></tr><tr><td><strong>36%</strong></td><td>git の直しのうち、ページと決まりの両方に一度に触れたもの</td><td>6,123 件のうち 2,187 件</td></tr><tr><td><strong>98%</strong></td><td>Claude が読み書きした量のうち、前に読んだものの読み直し</td><td>約 513 億トークン（Claude が文を読み書きするときの、文を細かく区切った単位）のうち 約 501 億</td></tr></tbody></table>
 </div>
 
 上の三つは、Claude が次の一手の案をボタンで出したときの返事です。先頭の案が選ばれた割合は、週ごとに 47% から 60% のあいだで動き、上がり続けてはいません。
@@ -466,8 +513,13 @@ Love駆動開発とは別に、もう一つ試していることがあります�
 
 - <strong>OJT</strong>：実際の仕事をしながら、その仕事を教えること。
 - <strong>表出化</strong>：身に付いていて言葉にしにくい知（暗黙知）を、言葉や図にすること。
+- <strong>Love駆動開発</strong>：目標や意欲や構想がなぜ生まれるのかを、もう一段探そうとする、pjdhiro の素朴体験論。
+- <strong>駆動源</strong>：人やプロジェクトを動かしているもの。
+- <strong>ナレッジマネジメント</strong>：溜まった知識を、要る人が見つけて使えるように整えること。
 - <strong>クラス</strong>：一つの概念と、その中身（性質と働き）をひとまとまりにしたもの。中身に、別のクラスが入ることもある。
+- <strong>オブジェクト指向</strong>：ものごとを、性質と働きを持つまとまりに分け、つないで組み立てる考え方。
 - <strong>UML</strong>：クラスと、そのつながりを図に描くための、決まった書き方。
+- <strong>デザインパターン</strong>：くり返し出会う設計の問題と、その解き方の組に、名前を付けたもの。ファサード・アダプター・ステートパターンは、その名前。
 - <strong>ファサード</strong>：込み入った中身の手前に置く、簡単な入口。
 - <strong>アダプター</strong>：素直につながらない二つのあいだに置く、訳す役。
 - <strong>ステートパターン</strong>：状態と、その移り変わりを描くパターン。
@@ -476,7 +528,7 @@ Love駆動開発とは別に、もう一つ試していることがあります�
 
 - **ジャンル**：<strong>デザイン方法のデザイン方法</strong>。どうやってデザインするかという方法そのものを、作り、作り直すことです。このサイトでは<strong>メタデザイン</strong>とも呼びます（[メタデザインを、名前で読み分ける](../reader/metadesign-names.html)）。
 - **書けたもの**：<strong>ファサードパターンのやり方</strong>（[ファサード](../reader/project-pattern-facade.html)。手順 2〜7 を、六つの手順として詳しく書いたページ）。<strong>アダプターパターンのやり方</strong>は、その一部です。関係記述のうち、素直につながらない所で使います（[アダプター](../reader/project-pattern-adapter.html)。五つの手順を書いたページ）。
-- **いま試しているもの**：<strong>ステートパターン</strong>。同じ手順で書けるかは、まだ分かりません。
+- **いま試しているもの**：<strong>ステートパターン</strong>。心の状態遷移を題材に試しています。同じ手順で書けるかは、まだ分かりません。
 
 ### 七つの手順の順番
 
@@ -571,7 +623,7 @@ AI協働の進め方の全体と、ほかのノートは、次のページにあ
 
 <!--OPEN-->
 
-数は、作業の記録と、repo の git の記録から数えました（数え方は「数で見る七週間」の注）。「やってみせ」の言葉の出どころは、9 章の注に書いています。
+数は、作業の記録と、repo の git の記録から数えました（数え方は「数で見る七週間」の注）。「やってみせ」の言葉の出どころは、10 章の注に書いています。
 
 - [プロジェクトデザイン論の repo（git の記録・規約・台帳）](https://github.com/uminomae/project-design-theory)
 - [練馬区立光が丘図書館の調べ（レファレンス協同データベース）](https://crd.ndl.go.jp/reference/entry/index.php?page=ref_view&id=1000343292)

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 621" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <rect width="100%" height="100%" fill="#ffffff"/>
-<text x="30" y="174" font-size="17" fill="#64748b">各章が案内するページ 5 枚</text>
+<text x="30" y="174" font-size="17" fill="#64748b">各章が案内するページ 4 枚</text>
 <a class="uml-link" href="../reader/mintzberg-schools.html" aria-label="「ミンツバーグの学派を、駆動源と創造の流れにつなぐ」のページへ"><title>「ミンツバーグの学派を、駆動源と創造の流れにつなぐ」のページへ</title>
 <rect x="30" y="190" width="300" height="46" fill="#f8fafc" stroke="#1d4ed8" stroke-width="1.6"/>
 <text class="uml-link__name" x="40" y="210" font-size="13" fill="#0f172a">ミンツバーグの学派を、</text>
@@ -23,11 +23,6 @@
 <text class="uml-link__name" x="40" y="388" font-size="13" fill="#0f172a">発」につなぐ</text>
 <path transform="translate(310 356) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="../reader/uml-overview.html" aria-label="「UML 全体図 - 目次」のページへ"><title>「UML 全体図 - 目次」のページへ</title>
-<rect x="30" y="406" width="300" height="46" fill="#f8fafc" stroke="#0e7490" stroke-width="1.6"/>
-<text class="uml-link__name" x="40" y="435" font-size="15" fill="#0f172a">UML 全体図 - 目次</text>
-<path transform="translate(310 410) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
 <path d="M600,408 C505,408 537,213.0 442,213.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
 <path d="M442,213.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,208.0 L330,213.0 L342,218.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><text x="390.0" y="208.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
 <path d="M600,549 C505,549 537,267.0 442,267.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
@@ -36,8 +31,6 @@
 <path d="M442,321.0 H330" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,316.0 L330,321.0 L342,326.0" fill="none" stroke="#15803d" stroke-width="1.5"/><text x="390.0" y="316.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
 <path d="M600,549 C505,549 537,375.0 442,375.0" fill="none" stroke="#a21caf" stroke-width="1.5" stroke-dasharray="6 4"/>
 <path d="M442,375.0 H330" fill="none" stroke="#a21caf" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,370.0 L330,375.0 L342,380.0" fill="none" stroke="#a21caf" stroke-width="1.5"/><text x="390.0" y="370.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
-<path d="M600,549 C505,549 537,429.0 442,429.0" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/>
-<path d="M442,429.0 H330" fill="none" stroke="#0e7490" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,424.0 L330,429.0 L342,434.0" fill="none" stroke="#0e7490" stroke-width="1.5"/><text x="390.0" y="424.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
 <rect x="600" y="190" width="640" height="391" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="920.0" y="226" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">ファサードパターンのやり方</text>
 <line x1="600" y1="242" x2="1240" y2="242" stroke="#334155" stroke-width="2"/>
