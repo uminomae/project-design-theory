@@ -1434,6 +1434,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/tdd-guide.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/test-driven-development.html</loc>
     <lastmod>2026-12-29</lastmod>
     <priority>0.5</priority>

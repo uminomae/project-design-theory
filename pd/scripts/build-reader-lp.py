@@ -2221,6 +2221,13 @@ PAGES = [
         "flow",
     ),
     (
+        # プロジェクトデザインのテスト駆動開発の目次（工事中・noindex・2026-12-29）
+        ROOT / "knowledge/research/reader-shelves/READER-tdd-guide.md",
+        ROOT / "scripts/reader-tdd-guide-template.html",
+        ROOT / "reader/tdd-guide.html",
+        "flow",
+    ),
+    (
         # 心の状態遷移の目次（工事中・題は仮）。三枚への入口（2026-12-27）
         ROOT / "knowledge/research/reader-shelves/READER-state-loop-guide.md",
         ROOT / "scripts/reader-state-loop-guide-template.html",

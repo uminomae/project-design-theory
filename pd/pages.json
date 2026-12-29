@@ -269,6 +269,7 @@
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html",
     "https://uminomae.github.io/project-design-theory/reader/symbolic-processing.html",
     "https://uminomae.github.io/project-design-theory/reader/talent-management.html",
+    "https://uminomae.github.io/project-design-theory/reader/tdd-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/test-driven-development.html",
     "https://uminomae.github.io/project-design-theory/reader/theory-frame.html",
     "https://uminomae.github.io/project-design-theory/reader/thinking-dispositions.html",
@@ -1641,6 +1642,7 @@
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
+    "https://uminomae.github.io/project-design-theory/reader/tdd-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html",
     "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
    ],
@@ -3009,9 +3011,10 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.023",
+   "version": "1.024",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/tdd-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
    ],
    "calls": [
@@ -3025,12 +3028,11 @@
     "https://uminomae.github.io/project-design-theory/reader/ldd-input.html",
     "https://uminomae.github.io/project-design-theory/reader/metadesign.html",
     "https://uminomae.github.io/project-design-theory/reader/method-design.html",
-    "https://uminomae.github.io/project-design-theory/reader/naive-tdd.html",
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html",
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html",
-    "https://uminomae.github.io/project-design-theory/reader/project-tdd.html",
     "https://uminomae.github.io/project-design-theory/reader/site-design-patterns.html",
     "https://uminomae.github.io/project-design-theory/reader/structural-similarity.html",
+    "https://uminomae.github.io/project-design-theory/reader/tdd-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/three-axes.html",
     "https://uminomae.github.io/project-design-theory/reader/uml.html",
     "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
@@ -7124,6 +7126,7 @@
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html",
     "https://uminomae.github.io/project-design-theory/reader/symbolic-processing.html",
     "https://uminomae.github.io/project-design-theory/reader/talent-management.html",
+    "https://uminomae.github.io/project-design-theory/reader/tdd-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/test-driven-development.html",
     "https://uminomae.github.io/project-design-theory/reader/theory-frame.html",
     "https://uminomae.github.io/project-design-theory/reader/thinking-dispositions.html",
@@ -7425,7 +7428,7 @@
    "version": "1.003",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
+    "https://uminomae.github.io/project-design-theory/reader/tdd-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
    ],
    "calls": [
@@ -7941,6 +7944,7 @@
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
     "https://uminomae.github.io/project-design-theory/reader/design-words.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-project-patterns.html",
+    "https://uminomae.github.io/project-design-theory/reader/tdd-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html",
     "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
    ],
@@ -8006,7 +8010,7 @@
    "version": "1.016",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/design-rules.html"
+    "https://uminomae.github.io/project-design-theory/reader/tdd-guide.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/about.html",
@@ -9957,6 +9961,7 @@
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html",
     "https://uminomae.github.io/project-design-theory/reader/symbolic-processing.html",
     "https://uminomae.github.io/project-design-theory/reader/talent-management.html",
+    "https://uminomae.github.io/project-design-theory/reader/tdd-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/test-driven-development.html",
     "https://uminomae.github.io/project-design-theory/reader/theory-frame.html",
     "https://uminomae.github.io/project-design-theory/reader/thinking-dispositions.html",
@@ -10808,6 +10813,30 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/tdd-guide.html",
+   "path": "pd/reader/tdd-guide.html",
+   "title": "プロジェクトデザインのテスト駆動開発の目次 | Project Design",
+   "lang": "ja",
+   "knowledgeType": "map",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdGuideMap",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/design-rules.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
+    "https://uminomae.github.io/project-design-theory/reader/naive-tdd.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-tdd.html",
+    "https://uminomae.github.io/project-design-theory/reader/test-driven-development.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/test-driven-development.html",
    "path": "pd/reader/test-driven-development.html",
    "title": "テスト駆動開発とは | Project Design",
@@ -10823,6 +10852,7 @@
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html",
+    "https://uminomae.github.io/project-design-theory/reader/tdd-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
    ],
    "calls": [

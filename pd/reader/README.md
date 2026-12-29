@@ -215,6 +215,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `psyche-asis-loop.html` | `knowledge/research/psyche-asis-loop/READER-psyche-asis-loop.md`（心の動きを、状態の移り変わりで見る（私の場合）・やり方・2026-12-27・下書き・noindex。図と表は `scripts/build-state-core-svg.py`） | flow |
 | `psyche-dynamics.html` | `knowledge/research/psyche-dynamics/READER-psyche-dynamics.md`（力動とは・標準ライブラリ・2026-12-28・工事中・noindex） | flow |
 | `state-loop-guide.html` | `knowledge/research/reader-shelves/READER-state-loop-guide.md`（心の状態遷移の目次・目次・2026-12-27・工事中・noindex。上の二枚と `project-pattern-state.html` への入口） | flow |
+| `tdd-guide.html` | `knowledge/research/reader-shelves/READER-tdd-guide.md`（プロジェクトデザインのテスト駆動開発の目次・目次・2026-12-29・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `project-pattern-adapter.html` | `knowledge/research/project-pattern-adapter/READER-project-pattern-adapter.md`（プロジェクトのデザインパターン：アダプター・やり方・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `project-pattern-facade.html` | `knowledge/research/project-pattern-facade/READER-project-pattern-facade.md`（プロジェクトのデザインパターン：ファサード・やり方・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `project-pattern-state.html` | `knowledge/research/project-pattern-state/READER-project-pattern-state.md`（プロジェクトのデザインパターン：ステート・やり方・2026-12-27・工事中・noindex・題は仮。図は `scripts/build-project-pattern-state-svg.py`） | flow |
