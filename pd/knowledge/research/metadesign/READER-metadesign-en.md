@@ -9,8 +9,8 @@ date: 2026-12-29
 <div class="reader-lead glow-card" id="md-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, at pjdhiro's request, looked into the original sources and explains the word metadesign.</p>
 <p>Question: what has the word metadesign pointed to?</p>
-<p>Answer for now: designing not the thing itself but the way design proceeds, or the environment in which people can join in design.</p>
-<p>Outline: the page puts a provisional definition first, looks at what metadesign has been called, where the word came from, why it was needed, how it is used in the age of AI and the words next to it, and goes on to where it overlaps with this site.</p>
+<p>Answer for now: designing the way design proceeds, or an environment in which people can take part in design.</p>
+<p>Outline: the page puts a provisional definition first, looks at what metadesign has been said to be, where the word came from, why it was needed, how it is used in the age of AI and how it differs from related terms, and goes on to where it overlaps with this site.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -22,14 +22,14 @@ date: 2026-12-29
 <p>What overlaps with this site is mainly the first. The second, an environment in which users can become makers, is not made a subject in this site's "designing the method of project design".</p>
 </div>
 
-<details><summary>Key points — definition, what it has been called, overlap with this site</summary>
+<details><summary>Key points — definition, what it has been said to be, overlap with this site</summary>
 
 <div class="tablefit cols-2">
 
 | Item | Content |
 |---|---|
-| This page's provisional definition | Taking as the object of design what comes before the thing to be made: the way design proceeds, or the environment in which people can join in design |
-| What it has been called | In applied fields, the "design of a design process". In the fields of art and information technology, the design of tools and environments with which users can make things themselves |
+| This page's provisional definition | Taking as the object of design what lies one step back from the thing being made: the way design proceeds, or an environment in which people can take part in design |
+| What it has been said to be | In applied fields, the "design of a design process". In the fields of art and information technology, the design of tools and environments with which users can make things themselves |
 | Overlap with this site | Taking the way of proceeding itself as something to review and make. Building environments in which users can become makers is not among the subjects of this site |
 
 </div>
@@ -42,11 +42,11 @@ date: 2026-12-29
 
 <a id="md-definition"></a>This page provisionally defines metadesign as follows.
 
-**Metadesign is taking as the object of design what comes before the thing to be made: the way design proceeds, or the environment in which people can join in design.**
+**Metadesign is taking as the object of design what lies one step back from the thing being made: the way design proceeds, or an environment in which people can take part in design.**
 
 This definition is drawn broadly, so that both of the two main directions seen in the table in the next chapter fit inside it. The use by Virilio in the same table, as a warning about technology, is not included.
 
-## What has metadesign been called so far?
+## What has metadesign been said to be so far?
 
 <!--OPEN-->
 
@@ -59,7 +59,7 @@ This definition is drawn broadly, so that both of the two main directions seen i
 | Youngblood (1986) | Creating context, not content. Making environments in which people can cultivate creative conversations and take charge of the context of their own cultural production |
 | De Kerckhove (1995) | Design that puts the tools, not the object being designed, in the hands of users. It defines not the process of interaction itself but the conditions under which the process takes place |
 | Virilio (1995) | A name for what comes after information technology has shaped human perception and cognition. Written in fear of its coming |
-| How it is rendered in applied fields | The "design of a design process". In graphic design and industrial design, handling the mechanisms that generate form from a higher level |
+| How it is rendered in applied fields | The "design of a design process". In graphic design and industrial design, working at a higher level, on the mechanisms that generate form |
 | Fischer and Giaccardi (2006) | A framework for defining and creating the social and technical foundations on which new forms of collaborative design can take place. Users become co-developers or co-designers |
 | Nakakoji (2011) | The design of information environments for supporting design activity |
 
@@ -71,7 +71,7 @@ Lined up, there appear to be two main directions: designing the way design proce
 
 What Virilio feared was a neurological form of design that shapes human perceptual and cognitive systems through information processing. It is the living human being reorganized to fit the model of a machine. People do not design things; people themselves become the object of design. Giaccardi also reports that the biologist Maturana opposed this, and rejected seeing the way human beings change as a fixed course of events (Giaccardi, 2005, p. 5).
 
-In the paper by Fischer and Giaccardi, the two directions overlap. The two authors also write that metadesign is a useful perspective for projects in which designing the design process is a main activity. At the end of the paper, they divide the meanings the word has gained in the course of its uses into three: designing design, designing together, and designing the in-between.
+In the paper by Fischer and Giaccardi, the two directions overlap. The two authors also write that meta-design is a useful perspective for projects in which designing the design process is a main activity. At the end of the paper, they divide the meanings the word has gained in the course of its uses into three: designing design, designing together, and designing the "in-between".
 
 ## Where did the word metadesign come from?
 
@@ -87,25 +87,25 @@ Giaccardi writes that the word has raised confusion every time it is used. It ap
 
 In Japan, a special issue of the Japanese Society for the Science of Design outlined the word in 2011 (Mizuno, 2014).
 
-## Why was the word metadesign cut out?
+## Why was a separate word, metadesign, needed?
 
 <!--OPEN-->
 
 <a id="md-why"></a>A tool that has been made sometimes turns out not to fit when it is used. However much one thinks before making it, not every situation of use can be predicted.
 
-This is where Fischer and Giaccardi start. At the time of making, what will happen at the time of use cannot be fully predicted. As users use a thing, they find places where what they need and what the tool does fail to match. Getting stuck there, the two write, becomes a source of new views and knowledge.
+This is where Fischer and Giaccardi start. At the time of making, what will happen at the time of use cannot be fully predicted. As users use a thing, they find places where what they need and what the tool does fail to match. Getting stuck there, the two write, can become a source of new insights and knowledge.
 
-If so, the work of the people who make things changes. They cannot finish by handing over a completed thing. The two authors name deliberately leaving things not fully made at the time of making as an activity that characterizes metadesign. It does not mean less work. In place of handing over a solution, it means making an environment in which the people who have the problem can create the solution themselves at the time of use.
+If so, the work of the people who make things changes. They cannot finish by handing over a completed thing. The two authors name it as an activity that characterizes metadesign to deliberately leave things unfinished at the time of making, so that users can go on designing them (underdesign). It does not mean less work. In place of handing over a solution, it means making an environment in which the people who have the problem can create the solution themselves at the time of use.
 
-It can be read that a word was needed to speak separately of the design of the thing itself and the design of the environment and the way of proceeding that come before it (this page's reading).
+This page's reading is that a separate word was needed in order to tell the design of the thing itself apart from the design of the environment and the way of proceeding that lie one step back from it.
 
-## How is something grown without being fully made?
+## How does something left unfinished on purpose go on growing?
 
 <!--OPEN-->
 
 <a id="md-ser"></a>Fischer and Giaccardi describe the process by which a large system grows in three phases. Taking the initials, it is called the SER model.
 
-1. **Seeding:** the people who make it and the people who will use it create a seed that is as well prepared as possible. A seed is a first body of material that is expected to grow as it is used.
+1. **Seeding:** the people who make it and the people who will use it create a seed that is as well prepared as possible. A seed is a starting collection that is expected to grow as it is used.
 2. **Evolutionary growth:** users add to the seed while solving their own problems. The people who made it are not directly involved. What is added sometimes does not connect well with the rest.
 3. **Reseeding:** the makers and the users deliberately organize what has grown and put it together again. What has been put together again becomes the next seed.
 
@@ -115,12 +115,12 @@ The same paper also has cases that do not go well. Systems that let users design
 
 <a id="md-ai"></a>Within the range that was read, it is used as a continuation of research on users remaking software for themselves (end-user development). Two examples are taken here from papers at a workshop in June 2026.
 
-- **Can users keep growing it?** Fogli and colleagues made a system in which caregivers create and revise treatment plans through conversation with a large language model (LLM). The direction, that users should be able to keep growing their own system, is the same as in metadesign until then. On top of that, they write that, to guard against the LLM's errors and against answers that change every time, it needs to be surrounded with mechanisms for checking.
-- **Can users make changes to it?** Fischer writes that an LLM is trained in one place, is hard to see into, and can hardly be changed from the side of its users. This conflicts with metadesign, which asks that users be able to grow a system. Of systems that use LLMs, Fischer asks, among other things, that it be known which version of which model is in use, and that the community using it be able to keep watch over it.
+- **Can users keep growing it?** Fogli and colleagues made a system in which caregivers create and revise treatment plans through conversation with a large language model (LLM). The direction, that users should be able to keep growing their own system, is the same as in metadesign until then. On top of that, they write that the system needs to put mechanisms for checking around the LLM, to guard against its errors and against answers that can differ from one time to the next.
+- **Can users make changes to it?** Fischer writes that LLMs are trained centrally, that it is hard to see how they work inside, and that their users can do very little to change them. This conflicts with metadesign, which asks that users be able to grow a system. Of systems that use LLMs, Fischer asks, among other things, that it be known which version of which model is in use, and that the community using it be able to keep watch over it.
 
 Both ask how to leave room for users to decide and to correct when the range entrusted to AI has widened (this page's reading).
 
-## Metadesign and the words next to it
+## Metadesign and related terms
 
 <!--OPEN-->
 
@@ -128,11 +128,11 @@ Both ask how to leave room for users to decide and to correct when the range ent
 
 <div class="tablefit cols-3">
 
-| Term | Where users are | When it mainly works |
+| Term | The role of users | When it is mainly at work |
 |---|---|---|
-| User-centered design | On the side that responds to the makers' proposals | At the time of making |
-| Participatory design | On the side that puts forward proposals together with the makers | At the time of making |
-| Metadesign | On the side that remakes it while using it | At the time of making and at the time of use |
+| User-centered design | Respond to the makers' proposals | At the time of making |
+| Participatory design | Put forward proposals together with the makers | At the time of making |
+| Metadesign | Remake it while using it | At the time of making and at the time of use |
 
 </div>
 
@@ -149,29 +149,29 @@ Both ask how to leave room for users to decide and to correct when the range ent
 
 <!--OPEN-->
 
-<a id="md-five"></a>Claude's reading: the process in which something handed over without being fully made grows in the hands of its users can perhaps be read as a process that goes once around the five stages of creation. Here it is tentatively applied to a list of belongings that several people share.
+<a id="md-five"></a>Claude's reading: the process in which something handed over unfinished on purpose grows in the hands of its users can perhaps be read as a process that goes once around the five stages of creation. Here it is tentatively applied to a table that several people use to list belongings.
 
-- **Field**: the list is used just as the person who made it had in mind.
+- **Field**: the table is used just as the person who made it had in mind.
 - **Wave**: the people using it begin to feel that it does not quite fit their own purposes.
-- **Edge**: there is something they want to write down, but no column to write it in. What the users need and what the list does collide, and their hands stop.
-- **Vortex**: a user adds a column, others who see it begin to use the list in another way, and the person who made it changes their thinking too. In the going back and forth, it becomes hard to tell who is the maker and who is the user.
-- **Bundle**: the added columns are put together again, and a new list comes out. Next time, use begins from there.
+- **Edge**: there is something they want to write down, but no column to write it in. What the users need and what the table does collide, and they come to a standstill.
+- **Vortex**: a user adds a column, others who see it begin to use the table in another way, and the person who made it changes their thinking too. In the going back and forth, it becomes hard to tell who is the maker and who is the user.
+- **Bundle**: the added columns are put together again, and a new table comes out. Next time, use begins from there.
 
-Getting stuck at the edge is what Fischer and Giaccardi wrote becomes a source of new views and knowledge. The bundle is close to what the two call "reseeding".
+The standstill at the edge corresponds to the getting stuck that Fischer and Giaccardi write can become a source of new insights and knowledge. The bundle is close to what the two call "reseeding".
 
-When the vortex will happen, and what form it will take, cannot be decided by the person who made the list. If columns cannot be added to it, things may also stay stopped at the edge. Read this way, what metadesign does is less to make a vortex than to prepare what comes before it, so that a vortex can happen.
+When the vortex will happen, and what form it will take, cannot be decided by the person who made the table. If columns cannot be added to it, things may also stay stopped at the edge. Read this way, what metadesign does is less to make a vortex than to prepare what comes before it, so that a vortex can happen.
 
 ## Where does it overlap with this site's "designing the method of project design"?
 
 <!--OPEN-->
 
-<a id="md-in-site"></a>This site deals with "[Designing the Method of Project Design](design-rules.html)" (in Japanese). Set beside metadesign, there are places where the two are alike.
+<a id="md-in-site"></a>This site deals with designing the method of project design, that is, with how a method for designing projects is itself made and revised ("[Project Design Methods: Contents](design-rules.html)", in Japanese). Set beside metadesign, there are places where the two are alike.
 
 <div class="tablefit cols-2">
 
 | Where they are alike | Where on this site |
 |---|---|
-| Taking the way of proceeding itself as the object of design | In "[Designing How a Project Proceeds](method-design-en.html)", the way of proceeding is chosen and put together part by part. "[How the Project Design Flow Is Made](asis-tobe-loops.html)" (in Japanese) goes as far as asking how a way of proceeding is made |
+| Taking the way of proceeding itself as the object of design | In "[Designing How a Project Proceeds](method-design-en.html)", the way of proceeding is chosen and put together part by part. "[How the Project Design Flow Is Made](asis-tobe-loops-en.html)" goes as far as asking how a way of proceeding is made |
 | Not making everything at the start, and correcting while using | On noticing a gap between what was decided and what happened, the range under review is widened in the order of design, method, and way of reviewing |
 
 </div>
@@ -220,11 +220,11 @@ Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http:/
 
 - Who first used this word, and what did it point to?
 - If the way design proceeds is to be designed, how is that way of proceeding designed? How far back is far enough?
-- When users do not want to become makers, does handing something over without fully making it help them?
+- When users do not want to become makers, does handing something over unfinished on purpose help them?
 
 ## How this page was made
 
-This page was written by Claude at pjdhiro's request (2026-12-26). Claude read the text of the papers and checked them (where only some sections were read, the sources say so). In the Japanese original, the translations are by Claude. The pages and the versions read are given in the sources. The division of what metadesign has been called into two directions, the reading of the overlap with this site, the application to the five stages of creation, and the ways of receiving it at each stage are Claude's proposals. Claude is responsible for the text.
+This page was written by Claude at pjdhiro's request (2026-12-26). Claude read the text of the papers and checked them (where only some sections were read, the sources say so). In the Japanese original, the translations are by Claude. The pages and the versions read are given in the sources. The division of what metadesign has been said to be into two directions, the reading of the overlap with this site, the application to the five stages of creation, and the ways of receiving it at each stage are Claude's proposals. Claude is responsible for the text.
 
 ## Sources
 

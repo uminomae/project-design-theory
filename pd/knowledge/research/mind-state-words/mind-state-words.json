@@ -8989,7 +8989,7 @@
       "id": "metadesign-en-self-protective",
       "word": "metadesign-en",
       "stage": "self-protective",
-      "text": "It may sound like talk about who holds the power to decide. Even if something is handed over with \"You are free to remake it\", the person is likely to be on guard for a hidden motive",
+      "text": "It may sound like talk about who holds the power to decide. Even if something is handed over with \"You are free to remake it\", the person may well be on guard for a hidden motive",
       "basis": {
         "items": [
           "sp-preocc",
@@ -9009,7 +9009,7 @@
           "conf-rules"
         ]
       },
-      "example": "Handed a table that can be freely corrected, the person asks, \"Please teach me the correct way to use it\""
+      "example": "Given a table that anyone is free to change, the person asks, \"Please show me the correct way to use it\""
     },
     {
       "id": "metadesign-en-expert",
@@ -9022,13 +9022,13 @@
           "ex-delegate"
         ]
       },
-      "example": "The person puts a column that someone else added back to its original form"
+      "example": "When someone else adds a column, the person puts it back the way it was"
     },
     {
       "id": "metadesign-en-achiever",
       "word": "metadesign-en",
       "stage": "achiever",
-      "text": "It may be familiar, as reviewing the way of proceeding too for the sake of results. While the person can entrust work to people who go about it differently, they are also likely to think that they can foresee even how it will be used",
+      "text": "It may feel familiar, as a way to get better results by reviewing how the work proceeds as well. While the person can entrust work to people who go about it differently, they may also come to think that they can foresee even how it will be used",
       "basis": {
         "items": [
           "ach-frame",
@@ -9036,13 +9036,13 @@
           "ach-control"
         ]
       },
-      "example": "The person agrees only on the goal, and leaves the way the table is used to each person"
+      "example": "The person has everyone agree on the goal, and leaves how the table is used up to each of them"
     },
     {
       "id": "metadesign-en-pluralist",
       "word": "metadesign-en",
       "stage": "pluralist",
-      "text": "The person may be moved more by everyone joining in the process of making than by the finished thing. In trying to hear every voice equally, it is also likely that no one decides any more",
+      "text": "The person may be moved more by everyone joining in the process of making than by the finished thing. In trying to hear every voice equally, the group may also end up with no one deciding",
       "basis": {
         "items": [
           "pl-process",
@@ -9055,7 +9055,7 @@
       "id": "metadesign-en-strategist",
       "word": "metadesign-en",
       "stage": "strategist",
-      "text": "It may be received as preparing the environment so that others can find their own way of solving things. Out of wishing them well, the person is also likely to overlook what is asked for by people who do not want to become makers",
+      "text": "It may be received as preparing the environment so that others can find their own way of solving things. In their eagerness to help, the person may also overlook what is asked for by people who do not want to become makers",
       "basis": {
         "items": [
           "st-oth-7",
@@ -9063,7 +9063,7 @@
           "st-recipient"
         ]
       },
-      "example": "The person sets out a few examples of use, and then waits for the other side's own devising"
+      "example": "The person sets out a few examples of use, and then waits to see what the others come up with"
     },
     {
       "id": "metadesign-en-construct-aware",
@@ -15483,7 +15483,7 @@
         "reading": "How \"metadesign\" may be received (inference)"
       },
       "notes": [
-        "The basis column takes, from the stage-by-stage descriptions of Cook-Greuter (2013), statements on rules and rightness, entrusting work to others, how instructions are taken, and control, and lines them up by number and heading. The headings were given by Claude. The original source does not write about how the word metadesign is received. The author cautions that the description of the Construct-aware stage is more provisional than those up to the Strategist, because few people are at that stage and it relies on a sentence-completion test (p.74). The inference column is Claude's inference, applying the basis in the same row to the word \"metadesign\". The examples are made up, thought of in the setting of the shared list in the chapter above. Even within one stage there can be many ways of receiving it.",
+        "The basis column takes, from the stage-by-stage descriptions of Cook-Greuter (2013), statements on rules and rightness, entrusting work to others, how instructions are taken, and control, and lines them up by number and heading. The headings were given by Claude. The original source does not write about how the word metadesign is received. The author cautions that the description of the Construct-aware stage is more provisional than those up to the Strategist, because few people are at that stage and it relies on a sentence-completion test (p.74). The inference column is Claude's inference, applying the basis in the same row to the word \"metadesign\". The examples are made up, thought of in the setting of the shared table in the chapter above. Even within one stage there can be many ways of receiving it.",
         "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either."
       ],
       "rows": [
