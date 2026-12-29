@@ -6146,7 +6146,7 @@
      },
      {
       "label": "Current answer",
-      "text": "The numerous ones are libraries, which write the meaning of terms, and how-to pages, which write procedures, are few (counted by the mark on each page, of the 297 public Japanese pages of pd, 171 are libraries [standard, self-made, external], 34 are adapters that connect them, and 26 are how-to pages). Every public page has been given a kind, and the number of pages in Other, which fit none of the kinds, is 1. Whether the lines between the kinds are drawn rightly has not been checked yet."
+      "text": "Library pages, which explain what terms mean, are numerous, and how-to pages, which set out steps to follow, are few (counted from the marks on the 297 public Japanese pages of pd, the project design part of this site: 171 are libraries [standard, self-made, external], 34 are adapters that connect them, and 26 are how-to pages). Every public page has been given a kind, and the number of pages in Other, which fit none of the kinds, is 1. Whether the lines between the kinds are drawn rightly has not been checked yet."
      }
     ]
    }
@@ -6206,7 +6206,7 @@
      },
      {
       "label": "Current answer",
-      "text": "The concepts of the theory were made into a figure of the definition on each concept page, with one concept as one class. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces. On the face of files, almost every page is a document that people read, made from a master source (439 of the 447 public HTML pages counted). On the face of use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. On the face between pages, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
+      "text": "Each concept of the theory was drawn as one class, in a figure of the definition on its concept page. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces: the site's files, how it is used, and how its pages connect with one another. As files, almost every page is a document that people read, made from a master source (439 of the 447 public HTML pages counted). In use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. As for how pages connect, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
      }
     ]
    }
