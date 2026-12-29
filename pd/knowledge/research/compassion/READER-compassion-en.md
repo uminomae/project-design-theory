@@ -13,7 +13,7 @@ date: 2026-12-29
 <p>Outline: the page starts from a provisional definition, looks at how compassion has been described in Buddhism and in psychology, at the origin of the word and at how it differs from similar feelings, and goes on to how the word is used within this site.</p>
 </div>
 
-The flow that has this word as one of its stages is on the following page.
+Where compassion fits in the flow of emotional processing is on the following page.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="emotional-processing-en.html">
@@ -65,7 +65,7 @@ The flow that has this word as one of its stages is on the following page.
 |---|---|---|
 | [*Visuddhimagga*](#cp-vism) (5th century) | Starts from a person who is suffering, and is extended to a dear person, a neutral person and a hostile person | The mind being moved by others' suffering. It works in the direction of allaying suffering |
 | [*Dà zhìdù lùn*](#cp-daichido) (Chinese translation from the beginning of the 5th century) | All sentient beings | Great *ji* gives ease, and great *hi* removes suffering |
-| [*Tannishō*, Article 4](#cp-tannisho) (around the end of the 13th century) | Beings, sentient beings | Pitying, grieving for and nurturing. To help all the way through as one would wish is very difficult |
+| [*Tannishō*, Article 4](#cp-tannisho) (around the end of the 13th century) | Beings, sentient beings | Feeling for beings, grieving for them and nurturing them. To help all the way through as one would wish is very difficult |
 | [Goetz and colleagues](#cp-goetz) (2010) | Another person who is suffering | An emotion that arises on witnessing suffering and makes one want to help |
 | [Neff](#cp-neff) (2003) | Oneself | Opening one's mind to one's own suffering as well, and trying to relieve it with kindness |
 
@@ -81,7 +81,7 @@ The flow that has this word as one of its stages is on the following page.
 
 <details><summary>More — the mind is moved by others' suffering (<em>Visuddhimagga</em>)</summary>
 
-<a id="cp-vism"></a>The *Visuddhimagga* is a treatise of the 5th century that brings together the practice of the Buddhism that was handed down in the south. This book explains the word *karuṇā* (悲, compassion) as what moves the hearts of good people when others are suffering. Compassion has the direction of allaying suffering, and it appears as not being able to bear others' suffering and as not being cruel.
+<a id="cp-vism"></a>The *Visuddhimagga* is a treatise of the 5th century that brings together the practices of the Buddhism that was transmitted southward. This book explains the word *karuṇā* (悲, compassion) as what moves the hearts of good people when others are suffering. Compassion has the direction of allaying suffering, and it appears as being unable to stand by while others suffer, and as not being cruel.
 
 Compassion is also written of as something to be cultivated. First, one looks at a person who is in the midst of suffering and wishes that this person might be freed from it. From there it is extended in order to a dear person, a neutral person and a hostile person.
 
@@ -89,13 +89,13 @@ Compassion is also written of as something to be cultivated. First, one looks at
 
 <details><summary>More — giving ease and removing suffering (<em>Dà zhìdù lùn</em>)</summary>
 
-<a id="cp-daichido"></a>The *Dà zhìdù lùn* is a treatise of Mahayana Buddhism. It divides the two in this way: great *ji* (大慈) gives ease to all sentient beings, and great *hi* (大悲) removes the suffering of all sentient beings. It also divides them into three by what they arise toward: that directed at living beings, that which arises knowing that things have no substance, and that which sets up no object to be directed at. The original text is in the chapter "[The compassion of Mahayana: giving ease and removing suffering](love-history.html#lh-karuna)" (in Japanese) of "What Is Love".
+<a id="cp-daichido"></a>The *Dà zhìdù lùn* is a treatise of Mahayana Buddhism. It divides the two in this way: great *ji* (大慈) gives ease to all sentient beings, and great *hi* (大悲) removes the suffering of all sentient beings. It also divides them into three by what they arise toward: that directed at living beings, that which arises when one knows that those beings have no substance of their own, and that which sets up no object to be directed at. The original text is in the chapter "[The compassion of Mahayana: giving ease and removing suffering](love-history.html#lh-karuna)" (in Japanese) of "What Is Love".
 
 </details>
 
-<details><summary>More — one cannot help all the way as one would wish (<em>Tannishō</em>)</summary>
+<details><summary>More — how hard it is to help all the way through as one would wish (<em>Tannishō</em>)</summary>
 
-<a id="cp-tannisho"></a>Article 4 of the *Tannishō* begins by saying that in *jihi* there is a *kawarime* (a point of difference) between the Path of Sages and the Pure Land. The *jihi* of the Path of Sages is to pity beings, to grieve for them and to nurture them. Yet, it says, to help all the way through as one would wish is very difficult. It therefore teaches the *jihi* of the Pure Land, in which one says the nembutsu, becomes a buddha and helps sentient beings as one wishes, and concludes that saying the nembutsu is itself the mind of great *jihi* that carries through to the end.
+<a id="cp-tannisho"></a>Article 4 of the *Tannishō* begins by saying that in *jihi* there is a *kawarime* (a point of difference) between the Path of Sages and the Pure Land. The *jihi* of the Path of Sages is to feel for beings, to grieve for them and to nurture them. Yet, it says, to help all the way through as one would wish is very difficult. It therefore teaches the *jihi* of the Pure Land, in which one says the nembutsu, becomes a buddha and helps sentient beings as one wishes, and concludes that saying the nembutsu is itself the mind of great *jihi* that carries through to the end.
 
 </details>
 
@@ -140,7 +140,7 @@ Looking only at how the words were formed, *ji* comes from being a friend, and c
 
 </details>
 
-## Why was the word compassion cut out?
+## Why was the word compassion singled out?
 
 <!--OPEN-->
 
@@ -157,7 +157,7 @@ Looking only at how the words were formed, *ji* comes from being a friend, and c
 | Similar feeling | How it differs | Whose theory |
 |---|---|---|
 | [Sinking into grief](#cp-grief) | The "near enemy" of compassion (*karuṇā*). It is similar, but is held to be the failure of compassion | *Visuddhimagga* |
-| [Carrying the suffering together](#cp-distress) | It can become so painful that one wants to withdraw. In compassion one is concerned for the other person and wants to help | Singer and Klimecki |
+| [Sharing the other person's suffering](#cp-distress) | The pain of it can make one want to withdraw. In compassion one is concerned for the other person and wants to help | Singer and Klimecki |
 | [Pity](#cp-pity) | One looks down on the other person, or sees them as cut off from oneself | Goetz and colleagues, Neff |
 
 </div>
@@ -168,9 +168,9 @@ Looking only at how the words were formed, *ji* comes from being a friend, and c
 
 </details>
 
-<details><summary>More — carrying the suffering together, and being concerned for the other person</summary>
+<details><summary>More — sharing the other person's suffering, and being concerned for them</summary>
 
-<a id="cp-distress"></a>In 2014 the neuroscientist Singer and the psychologist Klimecki divided the ways of responding to another's suffering into two. One is a way of responding in which one takes in too much of the suffering, finds it painful, and wants to withdraw from the situation to protect oneself. The other is compassion, a way of responding in which one does not carry the other's suffering together but is concerned for the other person and acts out of a wish for them to be better. Its relation to empathy is in the chapter "[Sympathy and compassion: feeling for the other person](empathy.html#em-compassion)" (in Japanese) of "What Is Empathy".
+<a id="cp-distress"></a>In 2014 the neuroscientist Singer and the psychologist Klimecki described two ways of responding that can follow from empathy with another's suffering. One is a way of responding in which one takes in too much of the suffering, finds it painful, and wants to withdraw from the situation to protect oneself. The other is compassion, a way of responding in which one does not share the other person's suffering but is concerned for them and acts out of a wish for their well-being. Its relation to empathy is in the chapter "[Sympathy and compassion: feeling for the other person](empathy.html#em-compassion)" (in Japanese) of "What Is Empathy".
 
 </details>
 
@@ -197,7 +197,7 @@ What is said to be broken down is the partiality over whose happiness one wishes
 
 <details><summary>More — extending it to all living things, and feeling it more easily for those who are close</summary>
 
-<a id="cp-range"></a>Buddhist treatises write of compassion as something to be extended to all living things. Goetz and colleagues predicted, from the viewpoint of evolution, that compassion has limits, and that it changes with whether the other person is close to oneself, whether the other person is to blame for the suffering, and whether one has the strength to take it on. They also cite research showing that people feel compassion more easily for those who are closer. One side writes of where compassion is to be extended as it is cultivated, and the other tries to explain what usually happens in people.
+<a id="cp-range"></a>Buddhist treatises write of compassion as something to be extended to all living things. Goetz and colleagues predicted, from the viewpoint of evolution, that compassion has limits, and that it changes with whether the other person is close to oneself, whether the other person is to blame for the suffering, and whether one feels able to cope with it. They also cite research showing that people feel compassion more easily for those who are closer. One side writes of where compassion is to be extended as it is cultivated, and the other tries to explain what usually happens in people.
 
 </details>
 
@@ -218,7 +218,7 @@ pjdhiro sees this compassion as follows.
 - **Directed at**: both the other person and oneself.
 - **What is passed on**: the very feeling of being moved by suffering and being concerned.
 
-Set against the provisional definition, this corresponds to the side of the mind, out of the mind and its working.
+The provisional definition has two sides, the mind and its working. What is passed on here corresponds to the side of the mind.
 
 Its place in the flow of emotional processing is in the stage "[Output, and what cannot be fully processed](emotional-processing-en.html#what-cannot-be-fully-processed)" of "What Is Emotional Processing?".
 
