@@ -993,6 +993,15 @@
         "base_version": "1.004"
       }
     ],
+    "fundamental-theorem-of-algebra-analogy-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "2db8a01f6e1626ef091c21ca394f4071ce164225",
+        "version": "2db8a01f6",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "fundamental-theorem-of-algebra-analogy.html": [
       {
         "kind": "ai",
