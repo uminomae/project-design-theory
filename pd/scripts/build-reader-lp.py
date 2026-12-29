@@ -851,6 +851,13 @@ PAGES = [
         "flow",
     ),
     (
+        # エフェクチュエーションを実際にやるときの、細かな知識の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/psyche-effectuation/READER-psyche-effectuation-en.md",
+        ROOT / "scripts/reader-psyche-effectuation-en-template.html",
+        ROOT / "reader/psyche-effectuation-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/reading-directions/READER-reading-directions.md",
         ROOT / "scripts/reader-reading-directions-template.html",
         ROOT / "reader/reading-directions.html",

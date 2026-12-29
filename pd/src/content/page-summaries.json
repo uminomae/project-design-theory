@@ -4185,7 +4185,24 @@
      "label": "注意",
      "text": "このページは、成功の手順書ではありません。ここに並べた知識を知らなくても成功する人はいますし、知っていても失敗する人もいます。知らなくてよいものも多くあります。やっている最中に、いま何が足りないかを探すときの手がかりとして使ってください。"
     }
-   ]
+   ],
+   "en": {
+    "title": "The Fine-Grained Knowledge It Takes to Put Effectuation into Practice",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When you actually practice effectuation, what fine-grained knowledge runs short? And where is it?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The principles of effectuation say what to do, but they are not steps that go as far as when, with whom and how. You are told to start with what you have, but it is not written how to count what you have. You are told to stake only what you can afford to lose, but the steps for working that out from your own household finances are not written. People without that knowledge cannot act according to the principles. This is where knowledge runs short. Of this, practical matters such as frameworks for analyzing the situation, planning funds, contracts and negotiation, and notifications and taxes can be answered by management textbooks. You can also turn to tax accountants and lawyers. What is moving you, how much you can lose before your mind no longer holds up, what the other person wants and fears, how your mind moves when you are surprised: general textbooks are thin on these. The originals name them as clues, but the passages read do not go as far as saying how to look at them. Many of the pages on this site deal with this part."
+     },
+     {
+      "label": "Caution",
+      "text": "This page is not a set of steps for success. Some people succeed without knowing what is set out here, and some fail even though they know it. Much of it is also fine not to know. Please use it as a clue for finding what is missing now, while you are in the middle of doing it."
+     }
+    ]
+   }
   },
   "reader/psychological-safety-interpersonal.html": {
    "title": "心理的安全性を、人間関係のスキルにつなぐ",

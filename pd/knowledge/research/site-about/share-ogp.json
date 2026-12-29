@@ -147,6 +147,7 @@
 "psyche-asis-loop": ["proc", "心の動きを、状態の移り変わりで見る（私の場合）", "手法で見た心のいまから、次に移りうる先を考える", 4],
 "psyche-dynamics": ["concept", "力動", ["力", "関わり方", "表に出るもの"]],
 "psyche-effectuation": ["proc", "エフェクチュエーションを実際にやるときの、細かな知識", "エフェクチュエーションの原則ごとに、実際にやるときに足りなくなる知識と、その在りかを並べる", 0],
+"psyche-effectuation-en": ["proc", "The Fine-Grained Knowledge It Takes to Put Effectuation into Practice", "For each principle of effectuation, the knowledge that runs short when you actually do it, and where to find it", 0],
 "psychological-safety": ["concept", "心理的安全性", ["定義", "守られるもの", "水準"]],
 "psychological-safety-interpersonal": ["adapter", "心理的安全性を、人間関係のスキルにつなぐ", "概念ページ「心理的安全性とは」を、四つの段につなぐ", 0],
 "psychological-well-being": ["concept", "心理的ウェルビーイング", ["面", "出どころ", "哲学の根"]],

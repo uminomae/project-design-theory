@@ -284,6 +284,11 @@ date: {today}
     if c.get("term"):
         t = re.sub(r'\n( *)"mainEntity": \{.*?\},\n', lambda m: "\n" + m[1] + '"mainEntity": ' + json.dumps(c["term"], ensure_ascii=False) + ",\n", t, count=1)
     t = re.sub(r'"author": \{[^}]*\}', '"author": {"@type": "Person", "name": "Claude", "description": "Anthropic\'s AI. Responsible for the text and the translation"}', t, count=1)
+    if c.get("alt_headline"):
+        t = re.sub(r'"alternativeHeadline": "[^"]*"', lambda m: '"alternativeHeadline": ' + json.dumps(c["alt_headline"], ensure_ascii=False), t, count=1)
+    # 章の名（hasPart）・パンくずの名は、日本語→英語の組で渡す
+    for a, b in {"プロジェクトデザイン論": "Project Design Theory", c["ja_title"]: c["title"], **c.get("names", {})}.items():
+        t = t.replace(f'"name": {json.dumps(a, ensure_ascii=False)}', f'"name": {json.dumps(b, ensure_ascii=False)}')
     if c.get("contrib"):
         t = re.sub(r'"contributor": \{[^}]*\}', lambda m: '"contributor": ' + json.dumps({"@type": "Person", "name": "pjdhiro", "description": c["contrib"]}), t, count=1)
     t = re.sub(r'\n *"isPartOf"', lambda m: f'\n          "isBasedOn": "{base}{k}.html",\n          "isPartOf"', t, count=1)
