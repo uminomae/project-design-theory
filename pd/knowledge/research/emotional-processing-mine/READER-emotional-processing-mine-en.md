@@ -31,7 +31,7 @@ date: 2026-12-29
 
 <a id="epm-steps"></a>What happens then is divided into three frames, input, processing and output, and within the frames it is gathered into a number of groups.
 
-<div class="tablefit">
+<div class="tablefit cols-2">
 
 | Frame | Group |
 |---|---|

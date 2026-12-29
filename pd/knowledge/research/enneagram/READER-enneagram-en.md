@@ -94,7 +94,7 @@ In the introduction to *Character and Neurosis*, Naranjo describes the core of c
 
 In an explanation for psychiatry residents, Alexander and Schnipke introduce the nine types as each having a root fear and a root desire ("basic fear" and "basic desire" in the original).
 
-<div class="tablefit">
+<div class="tablefit cols-3 ks-stack">
 
 | Type | Root fear | Root desire |
 |---|---|---|
@@ -228,7 +228,7 @@ There are others who wrote something close to this. According to Alexander and S
 
 There is also research that examined the relation between types and disorders with numbers. In Turkey, Yilmaz and colleagues gave 117 outpatients diagnosed with personality disorders a self-report scale that measures nine types, and a structured interview that looks at the 12 personality disorders of DSM-III-R (SCID-II). In their model of nine types (nine types of temperament), the list of features of each type closely resembles the nine types of the Enneagram (this page's reading). The body of the paper does not name the Enneagram, but its explanation of this model cites a 2014 paper by the same authors whose title speaks of going from the Enneagram to a model of nine types of temperament, as a proposal. As a result, the scores of every type correlated significantly with the score of at least one personality disorder (the total of the interview items). In multiple regression analysis, 19–41% of the variation in the scores of the types was explained by the scores of the personality disorders (adjusted values). The disorder with the largest positive correlation for each type (for types 2 and 4, the second largest as well) is as follows.
 
-<div class="tablefit">
+<div class="tablefit cols-3 ks-stack">
 
 | Type | Features given in the paper (excerpt) | Positive correlations (largest first) |
 |---|---|---|
@@ -279,7 +279,7 @@ Why do people of the same type look different from one another?
 
 According to the explanation of Riso and Hudson's Enneagram Institute, each of the nine types has nine stages, which it calls the "Levels of Development". From the top, they are three healthy, three average and three unhealthy.
 
-<div class="tablefit">
+<div class="tablefit cols-3 ks-stack">
 
 | Range | Level | Name |
 |---|---|---|
