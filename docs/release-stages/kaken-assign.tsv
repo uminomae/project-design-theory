@@ -191,7 +191,9 @@ page	shelf-self	-	reader/shelf-self.html	並び
 page	shelf-situation-analysis	-	reader/shelf-situation-analysis.html	並び
 page	shelf-translations	-	reader/shelf-translations.html	並び
 page	emotional-processing	10010 10030	reader/emotional-processing.html	感情処理の流れ（情動伝染・心理的境界・受容）と、処理しきれないものの防衛（投影・行動化）
+page	emotional-processing-en	-	reader/emotional-processing-en.html	英語版
 page	emotional-processing-mine	-	reader/emotional-processing-mine.html	やり方のページ（主に扱う小区分は置かない）
+page	emotional-processing-mine-en	-	reader/emotional-processing-mine-en.html	英語版
 page	self-other-boundary	10010 10030	reader/self-other-boundary.html	自他境界（自他の区別の発達と共感・愛着と自他の似かた・情動伝染）
 page	shikan	01020	reader/shikan.html	止観
 page	witness	01020	reader/witness.html	目撃者（sākṣin）の語の来歴と、ウパニシャッド・サーンキヤ・ヴェーダーンタ・ラマナの言い方（印度哲学）
@@ -283,6 +285,7 @@ page	conflict-en	-	reader/conflict-en.html	英語版
 page	knowledge-map	-	reader/knowledge-map.html	重要な概念を集めて分類しながら考える見取り（工事中。中身は呼ぶ先のページの側）
 page	debt	-	reader/debt.html	負債を貸し手と借り手の間の約束として見る概念（叩き台・工事中のため、区分は中身が入ってから当てる。候補は 07040 金融およびファイナンス・07080 会計学。図と詳しい読み方は理解負債の読み物の側）
 page	knowledge-trust	01010 10010 10030	reader/knowledge-trust.html	知識における依存と信頼（ハードウィグの認識論）・交換記憶と知識の共同体・認識の信頼（臨床心理）
+page	knowledge-trust-en	-	reader/knowledge-trust-en.html	英語版
 page	enneagram	-	reader/enneagram.html	エニアグラムの九つの型・研究の評価・健全さのレベルの概念（工事中のため、区分は中身が入ってから当てる）
 page	cognitive-surrender	-	reader/cognitive-surrender.html	AI の出力を確かめないまま受け取る傾向（認知の降伏）を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	fear-stages-personality	-	reader/fear-stages-personality.html	恐れを結び目に段階と性格をつなぐ探索中のノート（区分は中身が固まってから当てる）
@@ -295,9 +298,13 @@ page	psyche-effectuation	-	reader/psyche-effectuation.html	ノート：エフェ
 page	psyche-effectuation-en	-	reader/psyche-effectuation-en.html	英語版
 page	time	-	reader/time.html	時間を定義する概念（工事中・骨組みだけのため、区分は中身が入ってから当てる）
 page	information-processing	-	reader/information-processing.html	情報処理を定義する概念（工事中・骨組みだけのため、区分は中身が入ってから当てる）
+page	information-processing-en	-	reader/information-processing-en.html	英語版
 page	signal	-	reader/signal.html	情報処理が受ける信号を定義する概念（工事中・骨組みだけのため、区分は中身が入ってから当てる）
+page	signal-en	-	reader/signal-en.html	英語版
 page	emotional-contagion	-	reader/emotional-contagion.html	感情処理の入力の段の語を定義する概念（工事中のため、区分は中身が入ってから当てる）
+page	emotional-contagion-en	-	reader/emotional-contagion-en.html	英語版
 page	value	-	reader/value.html	感情処理の処理の段の語を定義する概念（工事中のため、区分は中身が入ってから当てる）
+page	value-en	-	reader/value-en.html	英語版
 page	acceptance	-	reader/acceptance.html	感情処理の処理の段の語を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	state-loop-guide	-	reader/state-loop-guide.html	心の状態遷移の目次（行き先だけなので区分に当てない）
 page	state-loop	-	reader/state-loop.html	心の状態遷移の概念ページ（自作ライブラリ・下書き。読者に出すと決まってから区分を当てる）
@@ -309,10 +316,14 @@ page	acceptance-names	-	reader/acceptance-names.html	「受容」の一語を、
 page	surrounding-power	-	reader/surrounding-power.html	「個人の能力と思われている周囲の力」を定義する概念（工事中。区分は読者に出すと決まってから当てる）
 page	surrounding-power-en	-	reader/surrounding-power-en.html	英語版
 page	interpretation	-	reader/interpretation.html	感情処理の出力の段の語を定義する概念（工事中のため、区分は中身が入ってから当てる）
+page	interpretation-en	-	reader/interpretation-en.html	英語版
 page	compassion	-	reader/compassion.html	感情処理の出力の段の語を定義する概念（工事中のため、区分は中身が入ってから当てる）
+page	compassion-en	-	reader/compassion-en.html	英語版
 page	human-information-processing	-	reader/human-information-processing.html	外の語（認知・情動と感情・神経の信号・内受容）を、信号と情報処理の切り口に読み替えるアダプタ（工事中・読者に出すと決まってから区分を当てる）
 page	symbolic-processing	-	reader/symbolic-processing.html	記号の面を主に見た情報処理を定義する概念（工事中・骨組みだけのため、区分は中身が入ってから当てる）
+page	symbolic-processing-en	-	reader/symbolic-processing-en.html	英語版
 page	information-processing-patterns	-	reader/information-processing-patterns.html	情報処理の型を記号の面から解説する読み物（工事中・骨組みだけのため、区分は中身が入ってから当てる）
+page	information-processing-patterns-en	-	reader/information-processing-patterns-en.html	英語版
 page	trust	-	reader/trust.html	信頼を分野ごとの言われ方で並べる概念（工事中・骨組みだけのため、区分は中身が入ってから当てる）
 page	ai-collab	-	ai-collab/ai-collab.html	AI 協働のやり方の正本（このサイトの書き方。pjdhiro の実践の一事例）。Love駆動開発の巻末から分けた。章は区分の「内容の例」の語を主題にしない（2026-12-14）
 page	ai-collab-en	-	ai-collab/ai-collab-en.html	英語版

@@ -1807,7 +1807,7 @@ Do not use it as a standard for judging, and do not recommend it. First write wh
 | The present state of a person's mind | [People Side of Current State Analysis](psyche-asis-en.html) |
 | Knowing the whole of oneself or an organization from where it breaks | [Knowing the whole through vulnerability](via-vulnerability-en.html) |
 | The technique of calming the observer's mind | [What is shikan](shikan.html) (in Japanese) |
-| Receiving, sorting and digesting emotions that arise | [What is emotional processing](emotional-processing.html) (in Japanese) |
+| Receiving, sorting and digesting emotions that arise | [What is emotional processing](emotional-processing-en.html) |
 | The definition of Love-Driven Development, how it differs from the names of methods, and where the name came from (chapters of Parts 1, 7 and 8, moved out) | [Definition of Love-Driven Development](ldd-concept-en.html) |
 | What what I want to call Love is and is not, what aspects it has, and how it connects to the driving source of projects (chapters of Part 6, moved out) | [What I Want to Call Love](ldd-love-en.html) |
 | A way of checking the words and numbers one has received, its effects, and the situations where it is useful (chapters of Parts 7 and 8, moved out) | [Arranging the Input](ldd-input-en.html) |

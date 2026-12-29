@@ -26,7 +26,7 @@ date: 2026-12-29
 
 <!--OPEN-->
 
-<a id="dg-steps"></a>The numbers are an order for reading. In practice the moves overlap and go back and forth. After acting, one returns to the first again. The clues for going back partway are lined up in "[When to review the method itself](asis-tobe-loops.html#atl-when)" (in Japanese). The order inside the first move was taken from the steps of "[The Process of Emotional Processing](emotional-processing-mine.html)" (in Japanese). The links from the first move to the fourth were provisionally placed by Claude.
+<a id="dg-steps"></a>The numbers are an order for reading. In practice the moves overlap and go back and forth. After acting, one returns to the first again. The clues for going back partway are lined up in "[When to review the method itself](asis-tobe-loops.html#atl-when)" (in Japanese). The order inside the first move was taken from the steps of "[The Process of Emotional Processing](emotional-processing-mine-en.html)". The links from the first move to the fourth were provisionally placed by Claude.
 
 ### 1. Settle, notice, and separate — preparation before deciding, and when a wave rises
 
@@ -36,9 +36,9 @@ date: 2026-12-29
 
 | What to do | How to do it | To know more |
 |---|---|---|
-| Settle | [The Process of Emotional Processing: settling](emotional-processing-mine.html#epm-1) (in Japanese) | The analogy of a quiet sea surface is in "[What Is Shikan](shikan.html#sk-pjdhiro)" (in Japanese) |
-| Notice | [The Process of Emotional Processing: noticing](emotional-processing-mine.html#epm-2) (in Japanese) | Emotions that pass over from other people are in "[What Is Emotional Contagion](emotional-contagion.html)" (in Japanese), and the signals received in "[What Is a Signal](signal.html)" (in Japanese) |
-| Separate | [The Process of Emotional Processing: separating and knowing](emotional-processing-mine.html#epm-3) (in Japanese) | "[What Is Metacognition](metacognition.html)" (in Japanese) and "[What Is the Self-Other Boundary?](self-other-boundary.html)" (in Japanese) |
+| Settle | [The Process of Emotional Processing: settling](emotional-processing-mine-en.html#epm-1) | The analogy of a quiet sea surface is in "[What Is Shikan](shikan.html#sk-pjdhiro)" (in Japanese) |
+| Notice | [The Process of Emotional Processing: noticing](emotional-processing-mine-en.html#epm-2) | Emotions that pass over from other people are in "[What Is Emotional Contagion](emotional-contagion-en.html)", and the signals received in "[What Is a Signal](signal-en.html)" |
+| Separate | [The Process of Emotional Processing: separating and knowing](emotional-processing-mine-en.html#epm-3) | "[What Is Metacognition](metacognition.html)" (in Japanese) and "[What Is the Self-Other Boundary?](self-other-boundary.html)" (in Japanese) |
 
 </div>
 
@@ -71,7 +71,7 @@ As for how to stop when looking at the other person's mind, "[People Side of Cur
 | What one wants to know | Page to read |
 |---|---|
 | How to look at value when deciding | [Love-Driven Development: Arranging the Input](ldd-input-en.html#ldd-use) |
-| The word value | [What Is Value](value.html) (in Japanese) |
+| The word value | [What Is Value](value-en.html) |
 | What can happen when only one yardstick is pursued | [The Self-Destruction of the Good](good-self-destruction.html#gs-target) (in Japanese) |
 
 </div>

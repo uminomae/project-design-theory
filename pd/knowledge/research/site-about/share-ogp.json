@@ -86,6 +86,7 @@
 "influences": ["log", "影響を受けた論", "なぞるように学びたい人へ", 0],
 "information-processing": ["concept", "情報処理", ["受けるもの", "信号の例", "別の呼び名"]],
 "information-processing-patterns": ["own-lib", "情報処理のデザインパターン", "記号の面から、処理の型を並べる", 0],
+"information-processing-patterns-en": ["own-lib", "Design Patterns of Information Processing", "Lining up patterns of processing from the side of symbols", 0],
 "insight": ["concept", "洞察", ["指すもの", "前提"]],
 "intelligence-structure": ["concept", "知能", ["いまの整理"]],
 "interpersonal-abilities": ["adapter", "人と関わる力の研究を、人間関係のスキルにつなぐ", "知能・感情・技能・集まりの、四つの見方から", 0],

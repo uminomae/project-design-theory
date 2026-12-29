@@ -160,6 +160,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 価値とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/value/READER-value-en.md",
+        ROOT / "scripts/reader-value-en-template.html",
+        ROOT / "reader/value-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/defense-mechanisms/READER-defense-mechanisms.md",
         ROOT / "scripts/reader-defense-mechanisms-template.html",
         ROOT / "reader/defense-mechanisms.html",
@@ -1375,10 +1382,24 @@ PAGES = [
         "flow",
     ),
     (
+        # 感情処理とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/emotional-processing/READER-emotional-processing-en.md",
+        ROOT / "scripts/reader-emotional-processing-en-template.html",
+        ROOT / "reader/emotional-processing-en.html",
+        "flow",
+    ),
+    (
         # 感情処理のプロセス。やり方のページ（proc・工事中・#282・2026-12-23）
         ROOT / "knowledge/research/emotional-processing-mine/READER-emotional-processing-mine.md",
         ROOT / "scripts/reader-emotional-processing-mine-template.html",
         ROOT / "reader/emotional-processing-mine.html",
+        "flow",
+    ),
+    (
+        # 感情処理のプロセスの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/emotional-processing-mine/READER-emotional-processing-mine-en.md",
+        ROOT / "scripts/reader-emotional-processing-mine-en-template.html",
+        ROOT / "reader/emotional-processing-mine-en.html",
         "flow",
     ),
     (
@@ -2218,6 +2239,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 知への信頼とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/knowledge-trust/READER-knowledge-trust-en.md",
+        ROOT / "scripts/reader-knowledge-trust-en-template.html",
+        ROOT / "reader/knowledge-trust-en.html",
+        "flow",
+    ),
+    (
         # 認知の降伏とは（工事中）。AI の出力を確かめないまま受け取る傾向を定義する概念ページ。
         # 理解負債の読み物の第十一章の畳み「AI の出力を確かめられるか」を分けた（2026-12-08）
         ROOT / "knowledge/research/cognitive-surrender/READER-cognitive-surrender.md",
@@ -2424,6 +2452,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 情報処理とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/information-processing/READER-information-processing-en.md",
+        ROOT / "scripts/reader-information-processing-en-template.html",
+        ROOT / "reader/information-processing-en.html",
+        "flow",
+    ),
+    (
         # 信号とは（工事中・骨組みだけ）。情報処理とはが受けるもの（身体の中を流れ、信号のように扱えるもの全部）を定義する概念ページ（2026-12-20）
         ROOT / "knowledge/research/signal/READER-signal.md",
         ROOT / "scripts/reader-signal-template.html",
@@ -2431,10 +2466,24 @@ PAGES = [
         "flow",
     ),
     (
+        # 信号とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/signal/READER-signal-en.md",
+        ROOT / "scripts/reader-signal-en-template.html",
+        ROOT / "reader/signal-en.html",
+        "flow",
+    ),
+    (
         # 情動伝染とは（工事中）。感情処理とはの入力の段の語を定義する概念ページ（2026-12-21）
         ROOT / "knowledge/research/emotional-contagion/READER-emotional-contagion.md",
         ROOT / "scripts/reader-emotional-contagion-template.html",
         ROOT / "reader/emotional-contagion.html",
+        "flow",
+    ),
+    (
+        # 情動伝染とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/emotional-contagion/READER-emotional-contagion-en.md",
+        ROOT / "scripts/reader-emotional-contagion-en-template.html",
+        ROOT / "reader/emotional-contagion-en.html",
         "flow",
     ),
     (
@@ -2515,10 +2564,24 @@ PAGES = [
         "flow",
     ),
     (
+        # 解釈とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/interpretation/READER-interpretation-en.md",
+        ROOT / "scripts/reader-interpretation-en-template.html",
+        ROOT / "reader/interpretation-en.html",
+        "flow",
+    ),
+    (
         # 慈悲とは（工事中）。感情処理とはの出力の段の語を定義する概念ページ（2026-12-21）
         ROOT / "knowledge/research/compassion/READER-compassion.md",
         ROOT / "scripts/reader-compassion-template.html",
         ROOT / "reader/compassion.html",
+        "flow",
+    ),
+    (
+        # 慈悲とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/compassion/READER-compassion-en.md",
+        ROOT / "scripts/reader-compassion-en-template.html",
+        ROOT / "reader/compassion-en.html",
         "flow",
     ),
     (
@@ -2537,11 +2600,25 @@ PAGES = [
         "flow",
     ),
     (
+        # 記号情報処理とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/symbolic-processing/READER-symbolic-processing-en.md",
+        ROOT / "scripts/reader-symbolic-processing-en-template.html",
+        ROOT / "reader/symbolic-processing-en.html",
+        "flow",
+    ),
+    (
         # 情報処理のデザインパターン（工事中・骨組みだけ）。情報処理の型を、記号の面から三つの読み方を同じ重さで並べて解説する読み物（2026-12-10）。
         # 章は型ごと（仮）。HOME は能力とはの棚の思考とはの隣に置く（能力とはの並びにも）
         ROOT / "knowledge/research/information-processing-patterns/READER-information-processing-patterns.md",
         ROOT / "scripts/reader-information-processing-patterns-template.html",
         ROOT / "reader/information-processing-patterns.html",
+        "flow",
+    ),
+    (
+        # 情報処理のデザインパターンの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/information-processing-patterns/READER-information-processing-patterns-en.md",
+        ROOT / "scripts/reader-information-processing-patterns-en-template.html",
+        ROOT / "reader/information-processing-patterns-en.html",
         "flow",
     ),
     (

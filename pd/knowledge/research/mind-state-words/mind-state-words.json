@@ -4936,6 +4936,91 @@
       }
     },
     {
+      "id": "knowledge-trust-en-self-protective",
+      "word": "knowledge-trust-en",
+      "stage": "self-protective",
+      "text": "What someone who must know says may be received first as something that might be a deception, and receiving knowledge by believing people may itself look dangerous",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-trust-en-conformist",
+      "word": "knowledge-trust-en",
+      "stage": "conformist",
+      "text": "It may be received as taking in knowledge without question, on the belief that the people above or everyone's way of doing things must know. Relying may not be felt as relying, and may look like a matter of course",
+      "basis": {
+        "items": [
+          "conf-def",
+          "conf-rules",
+          "conf-instr"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-trust-en-expert",
+      "word": "knowledge-trust-en",
+      "stage": "expert",
+      "text": "Even if one relies on others outside one's own specialty, relying on another person's understanding within it may look like something that damages one's own certainty. Whom to rely on may be decided by whether the other person's skill measures up to one's own standards",
+      "basis": {
+        "items": [
+          "ex-oth-1",
+          "ex-main-4"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-trust-en-achiever",
+      "word": "knowledge-trust-en",
+      "stage": "achiever",
+      "text": "It may be received as entrusting things to others in expectation of good results. Having entrusted them, the person may tend to estimate highly the degree to which they themselves can control the results",
+      "basis": {
+        "items": [
+          "ach-oth-6",
+          "ach-control"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-trust-en-pluralist",
+      "word": "knowledge-trust-en",
+      "stage": "pluralist",
+      "text": "Knowing by relying on authority or on the common sense of the world may look doubtful. Instead, one's own here-and-now experience may be what is relied on",
+      "basis": {
+        "items": [
+          "pl-distrust",
+          "plu-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-trust-en-strategist",
+      "word": "knowledge-trust-en",
+      "stage": "strategist",
+      "text": "It may be received as working out whom to rely on for knowing, and how far, by comparing a number of views. The person may rely on others while knowing the limits of what they themselves can control",
+      "basis": {
+        "items": [
+          "st-rules",
+          "st-limits"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-trust-en-construct-aware",
+      "word": "knowledge-trust-en",
+      "stage": "construct-aware",
+      "text": "It may be received from the place where knowing, too, is a construct made by people, and there is no foothold from which everything can be checked without relying on others",
+      "basis": {
+        "items": [
+          "ca-uncert",
+          "tm-ca"
+        ]
+      }
+    },
+    {
       "id": "thinking-self-protective",
       "word": "thinking",
       "stage": "self-protective",
@@ -11290,6 +11375,52 @@
         {
           "stage": "construct-aware",
           "reading": "knowledge-trust-construct-aware"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "knowledge-trust-en",
+      "page": "knowledge-trust-en",
+      "lang": "en",
+      "term": "\"Trust in knowledge\"",
+      "title": "How \"trust in knowledge\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How trust in knowledge may be received (inference)"
+      },
+      "notes": [
+        "The basis column shows those of the statements Cook-Greuter (2013) wrote for each stage (fear, defense, rules, self and others, control and uncertainty, time) that were the source of the inference in the same row. The division into facets shown in parentheses was added by this site. The author writes that the descriptions of the last two stages (Construct-aware and Unitive) are more provisional than those up to the Strategist, because few people fall there and they rest on a sentence completion test (p.74). Cook-Greuter does not write about trust in knowledge stage by stage. The inference column is this page's inference, from the basis in the same row, of what receiving knowledge by believing the person who conveys it is likely to be received as. How the conveying side (being worthy of trust) may be received has not yet been inferred. Within one stage, too, there can be a number of ways of receiving it.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "knowledge-trust-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "knowledge-trust-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "knowledge-trust-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "knowledge-trust-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "knowledge-trust-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "knowledge-trust-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "knowledge-trust-en-construct-aware"
         }
       ],
       "kind": "test"

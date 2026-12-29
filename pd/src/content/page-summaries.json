@@ -1074,7 +1074,20 @@
      "label": "今の答え",
      "text": "どちらも、苦しみに心を動かされ、それを和らげようとする所で重なります。仏教の論書は、苦を抜くことに、楽を与えることを並べ、すべての生きものへ広げようとします（これまでの言われ方）。心理学には、助けたいと思わせる感情と見る論や、自分にも向けられると見る論があります。このサイトは、両方にまたがる形で、一旦の定義を置いています。（一旦の定義）"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Compassion?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What does the word jihi refer to? Where do the jihi spoken of in Buddhism and what psychology calls compassion overlap, and where do they differ?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The two overlap in being moved by suffering and trying to relieve it. Buddhist treatises place giving ease beside removing suffering, and try to extend it to all living things (how it has been described). In psychology there are theories that see compassion as an emotion that makes one want to help, and theories that see it as something that can also be directed at oneself. This site places a provisional definition in a form that spans both. (Provisional definition)"
+     }
+    ]
+   }
   },
   "reader/competency-frameworks.html": {
    "title": "公的な能力の枠組みで測った、このサイトの範囲",
@@ -1814,7 +1827,20 @@
      "label": "今の答え",
      "text": "ある人の感情が、自然に、多くは意識の外で、別の人に移ることです。pjdhiro は、これを感情処理の入力の段に置き、コミュニケーションの最初の入り口と書いています。（一旦の定義）"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Emotional Contagion?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What does this site mean by emotional contagion?"
+     },
+     {
+      "label": "Current answer",
+      "text": "It is one person's emotion passing to another person naturally, mostly outside awareness. pjdhiro places this at the input stage of emotional processing, and writes of it as the first entrance to communication. (provisional definition)"
+     }
+    ]
+   }
   },
   "reader/emotional-processing-mine.html": {
    "title": "感情処理のプロセス",
@@ -1831,7 +1857,20 @@
      "label": "今の答え",
      "text": "pjdhiro の論では、入力で、整え、気づき、相手から受け取ります。処理で、分けて知り、受け容れて抱え、消化します。出力で、渡します。処理しきれないものは、溜まったり漏れたりします。 これは構造の順序で、行動の手順とは別に見ます。同じ所を、止観で通る人も、ほかの行動で通る人もいるからです。 このページは「感情処理とは」と二つで一組です。向こうに語の定義と、流れの要素の解説を置いています。この論に基づく現場の一事例が、「心の現状分析手法（私の場合）」です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "The Process of Emotional Processing",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "From taking in an emotion that has arisen to passing it on, what things happen in the mind, and in what order?"
+     },
+     {
+      "label": "Current answer",
+      "text": "In pjdhiro's theory, in the input one settles oneself, notices, and receives from the other person. In the processing one divides and knows, accepts and holds, and digests. In the output one passes on. What cannot be fully processed accumulates or leaks. This is the order of the structure, and it is looked at separately from steps of action. This is because some people pass through the same place by shikan, and others by other actions. This page forms a pair with \"What Is Emotional Processing?\". The definition of the term and the explanation of the elements of the flow are placed there. One case in practice, based on this theory, is \"People Side of Current State Analysis: Five Views of the Mind\"."
+     }
+    ]
+   }
   },
   "reader/emotional-processing.html": {
    "title": "感情処理とは",
@@ -1848,7 +1887,20 @@
      "label": "今の答え",
      "text": "感情処理は、感情が湧く入力から出力までの、変換の流れです。感じたり、気づいて名づけたりするうちに、受けたものは形を変えて、言葉やふるまいとして外へ出ます。そのうち、ほかの体験や行動が妨げられない所まで収めていくものを、このページでは、望まれる感情処理と呼び分けます。心理学の研究では、この過程の全体を指すことも、感情を理解しようとする働きのような一部を指すこともあります。 このサイトでは、pjdhiro の整理に沿って、人から移ってくる感情を受け取る所から、解釈と慈悲を渡す所までを指して使います（このサイトでの使い方）。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Emotional Processing?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "In emotional processing, what is received, what is done, and what is passed on?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Emotional processing is a flow of transformation, from the input in which emotion arises to the output. In the course of being felt, noticed and named, what was received changes form and goes out as words and behavior. Within this, the kind that settles the emotion to the point where other experiences and behavior are not disrupted is called, on this page, desired emotional processing, to tell it apart. In psychological research, the term sometimes points to the whole of this process and sometimes to a part of it, such as the working of trying to understand one's emotions. On this site, following pjdhiro's arrangement, the term is used for everything from receiving the emotions that pass over from other people to passing on interpretation and compassion (how the term is used on this site)."
+     }
+    ]
+   }
   },
   "reader/empathy-interpersonal.html": {
    "title": "共感を、人間関係のスキルにつなぐ",
@@ -2458,7 +2510,20 @@
      "label": "今ある手がかり",
      "text": "今は、記号の面からの読み方を三つ、同じ重さで並べています。このサイトの記号情報処理（解読・解釈・符号化）、ソフトウェアのデザインパターン、認知科学の記号処理です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Design Patterns of Information Processing",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What patterns are there in information processing, and seen from the side of symbols, what is each of them doing?"
+     },
+     {
+      "label": "Clues so far",
+      "text": "For now, three ways of reading from the side of symbols are lined up with the same weight: this site's symbolic information processing (decoding, interpretation, encoding), the design patterns of software, and the symbol processing of cognitive science."
+     }
+    ]
+   }
   },
   "reader/information-processing.html": {
    "title": "情報処理とは",
@@ -2475,7 +2540,20 @@
      "label": "今の答え",
      "text": "このサイトでは、情報処理を、信号を受けて、解き、ほかの形に変えて渡すことと置きます。信号は広い意味で使い、神経伝達物質やホルモン、神経の働き、視覚や聴覚の情報を伝える信号も含みます。情報処理には、記号情報処理と感情処理の二つの側面があります（一旦の定義）。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Information Processing?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Information processing, as this site uses the term, is receiving what, doing what, and passing on what?"
+     },
+     {
+      "label": "Current answer",
+      "text": "This site takes information processing to be receiving a signal, decoding it, changing it into another form and passing it on. Signal is used in a broad sense, and includes neurotransmitters and hormones, the workings of the nerves, and the signals that carry visual and auditory information. Information processing has two aspects, symbolic information processing and emotional processing (provisional definition)."
+     }
+    ]
+   }
   },
   "reader/inseparable-abilities.html": {
    "title": "能力とは：思考・心理・身体知が分けられないところ",
@@ -2627,7 +2705,20 @@
      "label": "今の答え",
      "text": "pjdhiro は、感情処理の出力を、解釈と慈悲の二つの語で書いています。解釈はその一つです。何を渡すかの一旦の定義は、工事中です。（一旦の定義）"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Interpretation?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "On this site, what does the output of emotional processing called interpretation refer to?"
+     },
+     {
+      "label": "Current answer",
+      "text": "pjdhiro writes of the output of emotional processing with two terms, interpretation and compassion. Interpretation is one of them. The provisional definition of what it passes on is under construction. (provisional definition)"
+     }
+    ]
+   }
   },
   "reader/intrinsic-motivation-misreadings.html": {
    "title": "内発的動機の誤解を、欠けの駆動につなぐ",
@@ -2854,7 +2945,20 @@
      "label": "今の答え",
      "text": "知への信頼は、知識が人から人へ伝わるときに、受け取る人が伝える人を信じ、伝える人がその信頼に値する、という関係です。哲学では、人に頼って信じることが合理的な信じ方の一つの形として論じられ、受け取る人が信頼することと、伝える人が信頼に値することの、両方が要るとされてきました。心理療法の研究では、受け取る側の構えとして書かれています。認知の研究は、頼っていることが本人に見えにくいことを示しています。 知識は、記号を扱う情報処理の側にあります。けれども、人から人へは、信頼という心の側に乗って運ばれます。このページは、知への信頼を、その二つが区別を残したままつながる所として置きます。pjdhiro は、知への信頼を、プロジェクトデザインを統合するときに頭脳と心をつなぐ、間にある概念の一つと見ています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Trust in Knowledge?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When knowledge passes from person to person, what is the trust at work there made of, and what does it connect with what?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Trust in knowledge is the relationship in which, when knowledge passes from person to person, the person receiving believes the person conveying, and the person conveying is worthy of that trust. In philosophy, believing by relying on others has been discussed as one form of rational belief, and both have been held to be needed: that the person receiving trusts, and that the person conveying is worthy of trust. In research on psychotherapy it is described as a stance on the side of the person receiving. Research on cognition shows that people find it hard to see that they are relying on others. Knowledge is on the side of information processing, which handles symbols. But from person to person it is carried on the side of the mind, on trust. This page places trust in knowledge as the place where those two connect while the distinction between them is kept. pjdhiro sees trust in knowledge as one of the concepts in between, which connect the head and the heart when project design is integrated."
+     }
+    ]
+   }
   },
   "reader/knowledge-type.html": {
    "title": "ナレッジタイプとは",
@@ -5050,7 +5154,20 @@
      "label": "今の答え",
      "text": "このサイトでは、信号を広い意味で使います。身体の中を流れ、信号のように扱えるものは、全部信号と呼びます（一旦の定義）。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is a Signal?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What does this site refer to when it speaks of a signal?"
+     },
+     {
+      "label": "Current answer",
+      "text": "This site uses the word signal in a broad sense. Everything that flows through the body and can be treated like a signal is called a signal (provisional definition)."
+     }
+    ]
+   }
   },
   "reader/site-architecture.html": {
    "title": "ページの種類の目次",
@@ -5512,7 +5629,20 @@
      "label": "今の答え",
      "text": "記号情報処理は、広い意味の情報処理のうち、言葉・数・図のような記号の面を主に見た側面です。pjdhiro の流れ図では、入力はメッセージで、処理は解読・解釈・符号化で、出力はメッセージです（一旦の定義）。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Symbolic Information Processing?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "In symbolic information processing as this site uses the term, what is received, what is done, and what is passed on?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Symbolic information processing is the aspect of information processing in the broad sense that is seen mainly from the side of symbols such as words, numbers and figures. In pjdhiro's flow chart, the input is a message, the processing is decoding, interpretation and encoding, and the output is a message (provisional definition)."
+     }
+    ]
+   }
   },
   "reader/talent-management.html": {
    "title": "人材管理と、このサイトの読み物",
@@ -5894,7 +6024,20 @@
      "label": "今の答え",
      "text": "自分と人の、いろいろな感情や、善悪・好き嫌いのような込み入った心の動きから感じ取るものです。pjdhiro は、価値を多くの次元の釣り合いとして見て、感情処理の処理の段に置いています。（一旦の定義）"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Value?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "On this site, what does the stage of emotional processing called value refer to?"
+     },
+     {
+      "label": "Current answer",
+      "text": "It is something sensed out of the various emotions of oneself and others and out of intricate movements of the mind such as good and bad, liking and disliking. pjdhiro sees value as a balance of many dimensions, and places it at the processing stage of emotional processing. (provisional definition)"
+     }
+    ]
+   }
   },
   "reader/via-vulnerability.html": {
    "title": "脆弱性から、全体を知る",
@@ -6099,7 +6242,7 @@
      },
      {
       "label": "Current answer",
-      "text": "What corresponds to interpersonal skills has been called by many names, such as social intelligence, emotional intelligence and relationship skills. Soft skills is a broader name that includes them. Interpersonal skills is an everyday term. When this site refers together to what outside research has measured under separate names, such as social intelligence, interpersonal intelligence, emotional intelligence, relationship skills and collaboration, it says abilities for relating to people. The two point to the same place, but their contents do not match completely. This page provisionally defines interpersonal skills as an ability that each person acquires, the ability to interact with another person while handling both symbolic information processing and emotional processing (provisional definition). This page sees them as important because communication is not made of symbolic information processing alone. Emotional processing, which runs alongside, changes how words and knowledge come across. Putting the words in order is not enough, and each person needs the ability to handle both. For example, knowledge flows on trust in the person who conveys it (\"What is trust in knowledge?\", in Japanese). Also, even with the same words or knowledge, the way they are taken in changes with the stage of ego development of the person receiving them, and this may lead to misunderstanding (\"How words are misread by state of mind\", in Japanese). There are other examples. One is that emotions a person cannot fully process come out in behavior, and the people around are troubled (\"What Are Psychological Defense Mechanisms\", in Japanese)."
+      "text": "What corresponds to interpersonal skills has been called by many names, such as social intelligence, emotional intelligence and relationship skills. Soft skills is a broader name that includes them. Interpersonal skills is an everyday term. When this site refers together to what outside research has measured under separate names, such as social intelligence, interpersonal intelligence, emotional intelligence, relationship skills and collaboration, it says abilities for relating to people. The two point to the same place, but their contents do not match completely. This page provisionally defines interpersonal skills as an ability that each person acquires, the ability to interact with another person while handling both symbolic information processing and emotional processing (provisional definition). This page sees them as important because communication is not made of symbolic information processing alone. Emotional processing, which runs alongside, changes how words and knowledge come across. Putting the words in order is not enough, and each person needs the ability to handle both. For example, knowledge flows on trust in the person who conveys it (\"What is trust in knowledge?\"). Also, even with the same words or knowledge, the way they are taken in changes with the stage of ego development of the person receiving them, and this may lead to misunderstanding (\"How words are misread by state of mind\", in Japanese). There are other examples. One is that emotions a person cannot fully process come out in behavior, and the people around are troubled (\"What Are Psychological Defense Mechanisms\", in Japanese)."
      }
     ]
    }

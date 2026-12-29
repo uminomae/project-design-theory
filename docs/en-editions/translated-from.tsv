@@ -10,6 +10,7 @@ ai-kabeuchi-self	4f5cd0dc425898fcf777694b2c223b46cff0420b	1.029	2026-12-18	履�
 asis-tobe-loops	9716c543590b4483cb685ae9a2f15c33e8652af7	1.036	2026-12-29
 business-words	555e04e07ab1c4b7a506f6f95416cfacec9719c2	1.003	2026-12-13	履歴から：英語版を足した commitが起点
 cognitive-abilities	25095dc56ade9287a00380df41c43e46f05c767c	1.051	2026-12-29
+compassion	b5ca7230948caf75f27e6f509b78f093e159e02d	1.019	2026-12-29
 conflict	649a1b567fbd3d9dd12353c3747718f5115afd0c	1.017	2026-12-29
 creation-framework	0d6c2ea48936be486a4b46f7727e04f776b7a11e	1.042	2026-12-27	履歴から：英語版を足した commitが起点
 creation-framework-use	d856eebce80c38ca7f7616e456e01b8ee84c0e51	1.034	2026-12-27	履歴から：英語版を足した commitが起点
@@ -17,13 +18,20 @@ creative-thinking	2f6ccb63e30dcd860f8efa5cbe2592bcbdaa9da3	1.057	2026-12-18	履�
 decision-circle	f6fd800bd35333377f4a092b02050b6edc3c0525	1.004	2026-12-29
 decision-guide	b6f4dfa4371c6a0470f6211a33fa468d8a09d4fe	1.011	2026-12-29
 decision-stopping	234314248981e21c21655fab95c03fada7927b11	1.006	2026-12-29
+emotional-contagion	788108d1660536face76577dcd0a31afe8978838	1.017	2026-12-29
+emotional-processing	d90cbb15800ebd9bef05c9298ae76c00e5d67e07	1.089	2026-12-29
+emotional-processing-mine	2cab95b6852c6bb7bbd789bfe919d447e7786657	1.014	2026-12-29
 empathy-interpersonal	102e11f15c8910993bf3887aaf69b21aea3fc8ee	1.012	2026-12-29
 gravity-love	285223fe04e4599afcd2d6f6afafb68311b957b8	-	2026-12-26	履歴から：日英を同じ commit で直した所。手書きの HTML が正本
 influences	991e201c8ebfbefa5907e44a82fef04b36d7cab9	1.041	2026-12-27	履歴から：英語版を足した commitが起点
+information-processing	d633747c7db60e789d74b958fe23ea66d5c2a50a	1.049	2026-12-29
+information-processing-patterns	371d93588059d0a9f3d98e8c2f597901d5214d92	1.025	2026-12-29
 insight	5b24f7573d42b510ae74a8351f673c03ea45174c	1.006	2026-12-18	履歴から：英語版を足した commitが起点
 interpersonal-abilities	12cfad9b9a11d0e7ec3bd95f510da9ed7990a72b	1.052	2026-12-29
 interpersonal-skills	1f891deb297c6d1a7a9a703fda364c33a1779662	1.069	2026-12-29
+interpretation	b58a14ca01d2a239524acd06708131cba5cd9280	1.016	2026-12-29
 intrinsic-motivation	fc67d6a16c717f4c8db8998908bbbbfbf97f443a	1.067	2026-12-26	履歴から：英語版を足した commitが起点
+knowledge-trust	6a04f4ed324bf931726a80f1ac49ee1fbd69e9ee	1.053	2026-12-29
 ldd-compare	0c517f6d49f276ebfb1a3582bf187dde71ad8a60	1.001	2026-12-23	履歴から：書いてある版 1.001が起点
 ldd-concept	cd2a9a19a8f0b9ccc9e2b39254526fbcfab9ade4	1.024	2026-12-23	履歴から：書いてある版 1.024が起点
 ldd-creation	91dcdc9345b3f9a454f208427a5e85f2cf44a8ba	1.001	2026-12-13	履歴から：英語版を足した commitが起点
@@ -56,13 +64,16 @@ reading-directions	444e749cddaec0d8a0881388548cc4717c4e5e30	1.084	2026-12-29
 rotation-multiplication	81d5f7889748f466fbef20251104a280e752f423	1.040	2026-12-26	履歴から：英語版を足した commitが起点
 saintification	241b42508cc7e0c52bfffaaf5de021db00f2b91d	1.014	2026-12-29
 shelf-ai-collab	9bf0fd80cf2a2f883e7f941638f8385a22450253	1.003	2026-12-14	履歴から：英語版を足した commitが起点
+signal	75ca522b06809336105d260cc8a95c7ce7fda9eb	1.017	2026-12-29
 stage-descriptions	1cd009b9d77efd8971ca1d22211627aded8bb00f	1.012	2026-12-29
 surrounding-power	041148e710f3d693aa14595fab42ddecf03ff0c7	1.007	2026-12-29
 susumekata	5c0a4f1a75f44a273d24dde7f965c1bf3c9e1515	1.184	2026-12-29
+symbolic-processing	a8bbf35da7dd9873d30b11bea0b916f705d87b2a	1.016	2026-12-29
 talent-management	7a185e7d1634ed47735e6b6e90f76f4ac717eed8	1.029	2026-12-29
 three-and-seven	67150e66c8d26fe7399f24ba6c89124120147d2a	1.056	2026-12-26	履歴から：書いてある版 1.054が起点
 trust-interpersonal	95d000bdd66be1b385a12ece7f18a247f6d5b839	1.011	2026-12-29
 unmeasured-abilities	9fda70c21eedfd75fbd2ffe2fa58fba99c759a6c	1.013	2026-12-29
+value	3ce07e652db1acd365bcb94ea25ce22bb2e4d077	1.018	2026-12-29
 via-vulnerability	f045b46eb65f8ee5d4cc0997ffa7114fae68d529	1.043	2026-12-29
 vibe-to-code	228b7ce16272147cd0390c2f0a73bd8092c5e337	1.044	2026-12-29
 vulnerability	dbb9229f5e22575156620fc82e1e8c428d87e206	1.018	2026-12-29

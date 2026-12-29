@@ -47,8 +47,8 @@ The first grouping is by the reasons why interpersonal relationships matter. The
 
 Lined up here are pages about noticing within oneself, and sensing between oneself and the other person, the side of emotion that moves alongside the side of information.
 
-- [What Is Emotional Processing?](emotional-processing.html) (in Japanese): the repeating flow of receiving emotions, sorting them out and digesting them.
-- [What Is Symbolic Information Processing?](symbolic-processing.html) (in Japanese): processing on the side of symbols such as words, numbers and diagrams, which runs alongside emotional processing. Processing in the broad sense that enfolds the two is looked at in "[What Is Information Processing?](information-processing.html)" (in Japanese), and the signals received there in "[What Is a Signal?](signal.html)" (in Japanese).
+- [What Is Emotional Processing?](emotional-processing-en.html): the repeating flow of receiving emotions, sorting them out and digesting them.
+- [What Is Symbolic Information Processing?](symbolic-processing-en.html): processing on the side of symbols such as words, numbers and diagrams, which runs alongside emotional processing. Processing in the broad sense that enfolds the two is looked at in "[What Is Information Processing?](information-processing-en.html)", and the signals received there in "[What Is a Signal?](signal-en.html)".
 - [What Is Metacognition?](metacognition.html) (in Japanese): what it is to see what is inside oneself as an object. It looks separately at making oneself an object and at seeing from the other person's position.
 - The chapter "[How far can one see one's own emotions as an object? — stages of development](emotion.html#自分の感情をどこまで対象として見られるか--発達の段階)" of "What Is Emotion?" (in Japanese): looks at how the way of putting emotions into words changes with the stage of development.
 - [What Is Shikan?](shikan.html) (in Japanese): looks, through the original texts and pjdhiro's words, at the practice of calming the mind and pointing one by one at what has arisen.
@@ -84,7 +84,7 @@ Lined up here are pages about what the mind protects itself from, and how.
 
 #### Knowledge is carried on trust in people
 
-- [What Is Trust in Knowledge?](knowledge-trust.html) (in Japanese): looks at the trust of the person receiving, and at the person conveying being worthy of trust, when knowledge passes from person to person.
+- [What Is Trust in Knowledge?](knowledge-trust-en.html): looks at the trust of the person receiving, and at the person conveying being worthy of trust, when knowledge passes from person to person.
 
 #### Trust and *anshin* can be written about separately, but perhaps cannot be cut apart
 
@@ -114,7 +114,7 @@ Lined up here are pages about what the mind protects itself from, and how.
 - [What Is Empathy?](empathy.html) (in Japanese): words that have pointed to sensing the other person's mind.
 - The chapter "[Theory of mind and perspective-taking, which infer the other person's mind](empathy.html#em-tom)" of "What Is Empathy?" (in Japanese): words for coming closer to the other person by thinking.
 - [What Is Psychological Safety](psychological-safety-en.html): whether people on a team can say what they think.
-- The chapter "[How can trust in knowledge be provisionally defined?](knowledge-trust.html#kt-definition)" of "What Is Trust in Knowledge?" (in Japanese): receiving knowledge carried on trust in people.
+- The chapter "[How can trust in knowledge be provisionally defined?](knowledge-trust-en.html#kt-definition)" of "What Is Trust in Knowledge?" (in Japanese): receiving knowledge carried on trust in people.
 
 #### Agreeing: bringing different ideas closer together
 
@@ -138,8 +138,8 @@ Lined up here are pages about what the mind protects itself from, and how.
 - [What Is Metacognition?](metacognition.html) (in Japanese): seeing what is inside oneself as an object.
 - The chapter "[How far can one see one's own emotions as an object? — stages of development](emotion.html#自分の感情をどこまで対象として見られるか--発達の段階)" of "What Is Emotion?" (in Japanese): that the way of putting emotions into words changes with the stage of development.
 - [What Is Shikan?](shikan.html) (in Japanese): the practice of calming the mind and pointing one by one at what has arisen.
-- [What Is Emotional Processing?](emotional-processing.html) (in Japanese): the flow of receiving emotions, sorting them out and digesting them.
-- [What Is Symbolic Information Processing?](symbolic-processing.html) (in Japanese): processing on the side of symbols, which runs alongside emotional processing.
+- [What Is Emotional Processing?](emotional-processing-en.html): the flow of receiving emotions, sorting them out and digesting them.
+- [What Is Symbolic Information Processing?](symbolic-processing-en.html): processing on the side of symbols, which runs alongside emotional processing.
 - [What Are Psychological Defense Mechanisms?](defense-mechanisms.html) (in Japanese): the movements by which the mind protects itself.
 - [What Is *Anshin*?](anshin.html) (in Japanese): *anshin*, which becomes both a foothold for loosening protection and a working that hardens it.
 - "[Love-Driven Development: What is the unconscious?](ldd-unconscious-en.html)", and the chapter "[Why are feelings that resemble trust hard to tell apart?](trust.html#信頼と似た感じはなぜ見分けにくいのか)" of "What Is Trust?" (in Japanese): trust, and similar feelings such as expectation, faith and idealization.

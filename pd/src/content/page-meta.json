@@ -147,6 +147,9 @@
   "reader/cognitive-surrender.html": [
    "class"
   ],
+  "reader/compassion-en.html": [
+   "class"
+  ],
   "reader/compassion.html": [
    "class"
   ],
@@ -261,8 +264,17 @@
   "reader/emotion.html": [
    "class"
   ],
+  "reader/emotional-contagion-en.html": [
+   "class"
+  ],
   "reader/emotional-contagion.html": [
    "class"
+  ],
+  "reader/emotional-processing-en.html": [
+   "class"
+  ],
+  "reader/emotional-processing-mine-en.html": [
+   "operations"
   ],
   "reader/emotional-processing-mine.html": [
    "operations"
@@ -336,6 +348,12 @@
   "reader/influences.html": [
    "instances"
   ],
+  "reader/information-processing-en.html": [
+   "class"
+  ],
+  "reader/information-processing-patterns-en.html": [
+   "class"
+  ],
   "reader/information-processing-patterns.html": [
    "class"
   ],
@@ -359,6 +377,9 @@
   ],
   "reader/interpersonal-abilities.html": [
    "interface"
+  ],
+  "reader/interpretation-en.html": [
+   "class"
   ],
   "reader/interpretation.html": [
    "class"
@@ -388,6 +409,9 @@
    "results"
   ],
   "reader/knowledge-boundaries.html": [
+   "class"
+  ],
+  "reader/knowledge-trust-en.html": [
    "class"
   ],
   "reader/knowledge-trust.html": [
@@ -729,6 +753,9 @@
   "reader/shikan.html": [
    "class"
   ],
+  "reader/signal-en.html": [
+   "class"
+  ],
   "reader/signal.html": [
    "class"
   ],
@@ -795,6 +822,9 @@
   "reader/susumekata.html": [
    "class"
   ],
+  "reader/symbolic-processing-en.html": [
+   "class"
+  ],
   "reader/symbolic-processing.html": [
    "class"
   ],
@@ -844,6 +874,9 @@
    "class"
   ],
   "reader/unsupported-ability-models.html": [
+   "class"
+  ],
+  "reader/value-en.html": [
    "class"
   ],
   "reader/value.html": [
