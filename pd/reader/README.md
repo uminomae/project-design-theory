@@ -186,7 +186,9 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `nondual.html` | `knowledge/research/nondual/READER-nondual.md`（不二（非二元）とは・2026-11-18。題は最初「見分けられるのに、切り離せないもの」で、同じ日に改めた。二つが見分けられるのに切り離せない〔非二元さ〕を表したものを、分野ごとに集めて随時追記していくページ。流れと形・生き物・自分という過程・ことばと芸術・西洋の思想・東洋と日本の古典の部に例を置き、巻末で創造の五段階の縁と渦の表に並べ直し、なじまなかった例を置く。照合の状態と追記の決まりは同ディレクトリ `README.md`。どこから参照されてもよい独立した読み物） | flow（トップと同じ Menu。**工事中＝noindex**） |
 | `decision-making.html` | `knowledge/research/decision-making/READER-decision-making.md`（意思決定とは・#176・2026-11-18。第一部＝語の定義・規範の理論〔ベルヌーイ・ラムジー・サヴェッジ・ナイト〕・反例〔アレ・エルズバーグ〕、第二部＝サイモンの満足化・カーネマンとトヴェルスキー・二つの思考と批判・クラインの現場の決め方・感情と体、第三部＝アリソン・ゴミ箱モデル・選ぶことの前と外、第四部＝面の表） |
 | `decision-circle.html` | `knowledge/research/decision-circle/READER-decision-circle.md`（決めることを、円と二つの軸で見る（仮案１）・2026-12-25・工事中・noindex・#293。もとは意思決定とはの巻末の章。仮の案で、定義は意思決定とはが受け持つ） | flow（トップと同じ Menu。**工事中＝noindex**） |
+| `decision-circle-en.html` | `knowledge/research/decision-circle/READER-decision-circle-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `decision-guide.html` | `knowledge/research/decision-guide/READER-decision-guide.md`（意思決定のやり方・2026-12-25・随時更新中・#293。部品のページを六つの動きの順に並べる、やり方のページ。漏れは工事中のまま見せる） | flow（トップと同じ Menu） |
+| `decision-guide-en.html` | `knowledge/research/decision-guide/READER-decision-guide-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（noindex。検索に出すかは pjdhiro の判定） |
 | `letting-design.html` | `knowledge/research/letting-design/READER-letting-design.md`（デザインさせる方法・2026-12-26・工事中・noindex。人や AI に任せるときの六つの動き） | flow（トップと同じ Menu。**工事中＝noindex**） |
 | `letting-design-en.html` | `knowledge/research/letting-design/READER-letting-design-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `via-vulnerability.html` | `knowledge/research/via-vulnerability/READER-via-vulnerability.md`（脆弱性から、全体を知る・2026-11-17。付箋帳 i20261117110157oae から。壊れやすい所から全体の形を知る手法を、病理から正常を知る論・し損じと錯視・損傷法とミルの差異法で支え、脆弱性を突く力との関係で置き〔NIST〕、主体が脆弱性を切り分けて見る構えと六つの問い、自己とチーム・組織・システムに使うときを見る。補うためでなく知るための手法。調べの記録は `love-driven-dev/SURVEY-self-via-vulnerability-20261117.md`、下書きは同ディレクトリ `DRAFT-knowing-through-vulnerability-20261117.md`） | flow（トップと同じ Menu。**工事中＝noindex**） |
@@ -251,6 +253,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `ai-comprehension-debt-en.html` | `knowledge/research/ai-comprehension-debt/READER-ai-comprehension-debt-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（noindex。検索に出すかは pjdhiro の判定） |
 | `psyche-asis-summary-en.html` | `knowledge/research/psyche-asis/READER-psyche-asis-summary-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（noindex。検索に出すかは pjdhiro の判定） |
 | `metadesign-en.html` | `knowledge/research/metadesign/READER-metadesign-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（noindex。検索に出すかは pjdhiro の判定） |
+| `decision-stopping-en.html` | `knowledge/research/decision-stopping/READER-decision-stopping-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 
 `archive/` には、入口と機械向けの案内から外した古い版をしまってある（`archive/README.md`。2026-11-10・Issue #111 で `energy-flow.html`＝「エネルギーの流れ」と、その比較用の実験版 `energy-flow-rhythm.html` を移した。`energy-flow.html` は生成の対象から外してある）。
 

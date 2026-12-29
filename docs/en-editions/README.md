@@ -56,3 +56,4 @@
 - psyche-asis-summary：題は People Side of Current State Analysis: Contents Page。手法の流れ図は、字が日本語のまま（alt にそう書いた）。英語の図は `psyche-asis` の図を英語にするときに合わせる。
 - asis-tobe-loops：図は `design-flow.js` が英語で描く（日本語の静的な写しは置かず、ひな形で読み込む）。畳みと段が一つずつ少ないのは、図の静的な写しと UML の図を置いていないため。
 - metadesign・letting-design：互いにリンクするので一度に足した。「デザインさせる」＝having others design、「任せる・渡す」＝entrust・hand over。五段階の図と UML の図は、英語版には置いていない。
+- decision-guide・decision-stopping・decision-circle：互いにリンクするので一度に足した。decision-circle の円の図は、図の中の字と凡例も英語にした。UML の図は、英語版には置いていない。

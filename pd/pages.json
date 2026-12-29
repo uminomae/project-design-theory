@@ -1693,9 +1693,9 @@
     "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/cs/reader/five-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
-    "https://uminomae.github.io/project-design-theory/reader/decision-circle.html",
-    "https://uminomae.github.io/project-design-theory/reader/decision-guide.html",
-    "https://uminomae.github.io/project-design-theory/reader/decision-stopping.html",
+    "https://uminomae.github.io/project-design-theory/reader/decision-circle-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/decision-guide-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/decision-stopping-en.html",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
@@ -2810,6 +2810,24 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/decision-circle-en.html",
+   "path": "pd/reader/decision-circle-en.html",
+   "title": "Seeing the Act of Deciding with a Circle and Two Axes (Provisional Idea 1) | Project Design",
+   "lang": "en",
+   "knowledgeType": "own-lib",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdInquiry",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/decision-making.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/decision-circle.html",
    "path": "pd/reader/decision-circle.html",
    "title": "決めることを、円と二つの軸で見る（仮案１） | プロジェクトデザイン",
@@ -2819,7 +2837,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdInquiry",
    "status": "draft",
-   "version": "1.003",
+   "version": "1.004",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
@@ -2828,6 +2846,45 @@
     "https://uminomae.github.io/project-design-theory/reader/decision-making.html",
     "https://uminomae.github.io/project-design-theory/reader/holding.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/reader/decision-guide-en.html",
+   "path": "pd/reader/decision-guide-en.html",
+   "title": "How to Make a Decision — Six Moves, from Before Deciding to After | Project Design",
+   "lang": "en",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdPractice",
+   "status": "beta",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ks/signal-layers.html",
+    "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
+    "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender.html",
+    "https://uminomae.github.io/project-design-theory/reader/decision-circle-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/decision-making.html",
+    "https://uminomae.github.io/project-design-theory/reader/decision-stopping-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-contagion.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-processing-mine.html",
+    "https://uminomae.github.io/project-design-theory/reader/good-self-destruction.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/lack.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-development-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/meeting.html",
+    "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
+    "https://uminomae.github.io/project-design-theory/reader/nemawashi.html",
+    "https://uminomae.github.io/project-design-theory/reader/no-road-ahead.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-other-boundary.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/signal.html",
+    "https://uminomae.github.io/project-design-theory/reader/value.html"
    ]
   },
   {
@@ -2840,7 +2897,7 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.010",
+   "version": "1.011",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
@@ -2909,6 +2966,43 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/decision-stopping-en.html",
+   "path": "pd/reader/decision-stopping-en.html",
+   "title": "When to Stop Looking, Decide, and Revisit: Five Theories of Decision-Making | Project Design",
+   "lang": "en",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "reference",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/decision-guide-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/decision-making.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
+    "https://uminomae.github.io/project-design-theory/reader/effectuation.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-conditions.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation-en.html"
+   ],
+   "adapts": {
+    "hub": "The four questions of when to stop",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/decision-guide.html",
+     "Satisficing (Simon 1978)",
+     "Decision-making on the scene (Klein 1993)",
+     "https://uminomae.github.io/project-design-theory/reader/effectuation.html",
+     "Last Planner (Ballard and Howell 2003)",
+     "Dynamic adaptive policy pathways (Haasnoot and colleagues 2013)"
+    ],
+    "ground": {
+     "kind": "frame",
+     "note": "The four questions of How to Make a Decision (how far to look before going on, how long to hold it, what it takes to say it has been decided, when to revisit) are put to five theories from different situations"
+    }
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/decision-stopping.html",
    "path": "pd/reader/decision-stopping.html",
    "title": "意思決定の五つの論を、止め時の問いにつなぐ | プロジェクトデザイン",
@@ -2918,7 +3012,7 @@
    "authorship": "claude-request",
    "ditaType": "reference",
    "status": "draft",
-   "version": "1.005",
+   "version": "1.006",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
@@ -6160,7 +6254,7 @@
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs-en.html"
    ],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/decision-circle.html",
+    "https://uminomae.github.io/project-design-theory/reader/decision-circle-en.html",
     "https://uminomae.github.io/project-design-theory/reader/heart-sutra.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-creation-en.html",
@@ -11945,7 +12039,7 @@
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
     "https://uminomae.github.io/project-design-theory/reader/creative-thinking-en.html",
     "https://uminomae.github.io/project-design-theory/reader/decision-making.html",
-    "https://uminomae.github.io/project-design-theory/reader/decision-stopping.html",
+    "https://uminomae.github.io/project-design-theory/reader/decision-stopping-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emerging-abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/emotion.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",

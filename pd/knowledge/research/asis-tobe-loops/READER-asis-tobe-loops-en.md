@@ -68,7 +68,7 @@ Handing over only “review it when a problem occurs” does not start a review 
 | The same mismatch comes up again after being fixed | Look at the method, not at the way of fixing | If earlier fixes are recorded, it can be noticed by counting |
 | The flow has no box to connect to ([an example](#an-example-the-analyze-box-was-missing)) | See whether something is missing from the flow | One can ask people to write down where they stopped when trying to connect |
 | Something cannot be pointed out or cannot be connected ([what it takes to do it](#what-it-takes-to-do-it)) | Go back to where one can understand what it is | That one has stopped can be conveyed. What is not understood tends to be something to look at together |
-| It does not feel right; [a sense that something is off](decision-circle.html) (in Japanese) remains | Do not decide at once; keep it as a question | How to notice it and how to keep it can be written down (the first and fourth moves in “[How to Make a Decision](decision-guide.html)”, in Japanese). What does not feel right differs from person to person |
+| It does not feel right; [a sense that something is off](decision-circle-en.html) remains | Do not decide at once; keep it as a question | How to notice it and how to keep it can be written down (the first and fourth moves in “[How to Make a Decision](decision-guide-en.html)”). What does not feel right differs from person to person |
 
 </div>
 
@@ -76,7 +76,7 @@ In the work of making this site with AI, the first clue has been made a rule. Wh
 
 What can be written down and handed over goes only as far as the clues for noticing. How long to keep a sense that something is off, and when to move on to a review, change with the situation, and pjdhiro sees no right answer to this. What comes after that is taken up by the loop in “[The Flow of Project Design](design-flow.html)” (in Japanese). Feedback comes back on what was put out into the environment; in response, the design is fixed, and the current state is analyzed again as well. This loop is run until the problem is solved.
 
-What other theories have written about the time to review is set out in “[When to Stop Looking, Decide, and Revisit](decision-stopping.html)” (in Japanese; under construction).
+What other theories have written about the time to review is set out in “[When to Stop Looking, Decide, and Revisit](decision-stopping-en.html)”.
 
 ### Supplement: seen in the order of moving forward
 

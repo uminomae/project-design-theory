@@ -1387,7 +1387,20 @@
      "label": "今の答え",
      "text": "仮案１では、人に見えているものを円の横軸に落ちた影、見えていないものを縦の成分とたとえます。決めると、影が残り、縦の成分は捨てられます。違和感は、捨てることになる量を知らせている、と置いてみます。 意思決定という語の意味と研究は「意思決定とは」にあります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Seeing the Act of Deciding with a Circle and Two Axes (Provisional Idea 1)",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What does the sense of something being off, felt when deciding, tell us?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Provisional Idea 1 likens what people can see to the shadow that falls on the horizontal axis of a circle, and what they cannot see to the vertical component. When one decides, the shadow remains and the vertical component is thrown away. The idea tries supposing that the sense of something being off tells us the amount that will be thrown away. The meaning of the term decision-making and the research on it are in \"What Is Decision-Making\" (in Japanese)."
+     }
+    ]
+   }
   },
   "reader/decision-guide.html": {
    "title": "意思決定のやり方",
@@ -1404,7 +1417,20 @@
      "label": "今の答え",
      "text": "はじめに、自分をそろえ、波が立ったことに気づき、それを分けます。受け取った言葉と相手を見て、多軸の価値に当て、残る違和感を見ます。そのあとで決め、動いて、また受けます。 意思決定という語が何を指すかは「意思決定とは」にあります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "How to Make a Decision",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When deciding one thing, what does one do, and in what order?"
+     },
+     {
+      "label": "Current answer",
+      "text": "First, settle oneself, notice that a wave has risen, and separate it. Look at the words received and at the other person, hold what was seen against values on many axes, and look at any remaining sense that something is off. After that, decide, act, and take in what comes back. What the word decision-making points to is in \"What Is Decision-Making\" (in Japanese)."
+     }
+    ]
+   }
   },
   "reader/decision-making.html": {
    "title": "意思決定とは",
@@ -1438,7 +1464,20 @@
      "label": "今の答え",
      "text": "見るのを止める所には、求める水準に届いたとき、状況の型を見分けたとき、制約が全部外れたとき、という答えがあります。決めたと言える所と、見直す所にも、論ごとの答えがあります。 違和感をいつまで持つかは、五つとも空きです。このサイトでは、状況によって変わり、正解の無い所と見ています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "When to Stop Looking, Decide, and Revisit: Five Theories of Decision-Making",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When deciding, when does one stop looking, when does one say it has been decided, and when does one revisit it?"
+     },
+     {
+      "label": "Current answer",
+      "text": "On where to stop looking, there are these answers: when the level one asks for has been reached, when the type of situation has been recognized, and when all the constraints have been removed. On where one can say it has been decided, and on where to revisit, there are also answers that differ by theory. How long to hold the sense that something is off is empty in all five. This site sees it as something that changes with the situation and has no right answer."
+     }
+    ]
+   }
   },
   "reader/defense-mechanisms.html": {
    "title": "心理的防衛機制とは",

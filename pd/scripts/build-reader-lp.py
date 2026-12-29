@@ -1503,6 +1503,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 決めることを、円と二つの軸で見る（仮案１）の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/decision-circle/READER-decision-circle-en.md",
+        ROOT / "scripts/reader-decision-circle-en-template.html",
+        ROOT / "reader/decision-circle-en.html",
+        "flow",
+    ),
+    (
         # 意思決定のやり方。やり方のページ（proc・工事中・#293・2026-12-25）
         ROOT / "knowledge/research/decision-guide/READER-decision-guide.md",
         ROOT / "scripts/reader-decision-guide-template.html",
@@ -1510,10 +1517,24 @@ PAGES = [
         "flow",
     ),
     (
+        # 意思決定のやり方の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/decision-guide/READER-decision-guide-en.md",
+        ROOT / "scripts/reader-decision-guide-en-template.html",
+        ROOT / "reader/decision-guide-en.html",
+        "flow",
+    ),
+    (
         # 意思決定の五つの論を、止め時の問いにつなぐ。意思決定のやり方の四つの問いを、五つの論に当てる（adapter・工事中・#293・2026-12-25）
         ROOT / "knowledge/research/decision-stopping/READER-decision-stopping.md",
         ROOT / "scripts/reader-decision-stopping-template.html",
         ROOT / "reader/decision-stopping.html",
+        "flow",
+    ),
+    (
+        # 意思決定の五つの論を、止め時の問いにつなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/decision-stopping/READER-decision-stopping-en.md",
+        ROOT / "scripts/reader-decision-stopping-en-template.html",
+        ROOT / "reader/decision-stopping-en.html",
         "flow",
     ),
     (
