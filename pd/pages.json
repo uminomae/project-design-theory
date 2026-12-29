@@ -1432,6 +1432,7 @@
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-loop-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
    ],
    "calls": [
@@ -7970,7 +7971,7 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-project-patterns.html",
@@ -7986,6 +7987,7 @@
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/design-patterns.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality.html",
     "https://uminomae.github.io/project-design-theory/reader/holding.html",
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html",
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html",
@@ -8133,7 +8135,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.032",
+   "version": "1.033",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-guide.html",
@@ -8243,7 +8245,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.002",
+   "version": "1.003",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -10451,12 +10453,13 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.010",
+   "version": "1.011",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html"
    ],
    "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/acceptance.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-framework.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
@@ -10485,7 +10488,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.026",
+   "version": "1.027",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
