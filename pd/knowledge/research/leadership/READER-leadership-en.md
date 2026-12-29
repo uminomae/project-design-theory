@@ -8,17 +8,17 @@ date: 2026-12-29
 
 <div class="reader-lead glow-card" id="ld-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, at pjdhiro's request, looks into the sources and explains the concept of leadership.</p>
-<p>Question: what has leadership been said to be doing?</p>
-<p>Answer for now: many of the original sources that could be read write of leadership as something that works between those who lead and the group, more than as a power of the one person who leads.</p>
-<p>Outline: the page first places a provisional definition, looks at how leadership has been described, the history of the word, how research has studied it and the direction of influence, and goes on to its meaning in project design and to the stages of development.</p>
+<p>Question: what has leadership been said to involve?</p>
+<p>Answer for now: many of the original sources that could be read write of leadership as something that happens between those who lead and the group, rather than as a power of the one person who leads.</p>
+<p>Outline: the page first gives a provisional definition, looks at how leadership has been described, the history of the word, how research has studied it and the direction of influence, and goes on to its meaning in project design and to the stages of development.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
 
-<p class="reader-lead"><span class="reader-lead__label">Question</span>What has leadership been said to be doing? Is it a power held by the one person who leads?</p>
+<p class="reader-lead"><span class="reader-lead__label">Question</span>What has leadership been said to involve? Is it a power held by the one person who leads?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>In the original sources whose text could be read for this page, ways of writing about leadership as something that works between those who lead and the group stand out, more than as a trait of the one person who leads. Follett wrote that one can lead only from within the group, and that the power of leadership is the power of integrating the group (1918). Jyuji Misumi defined it as a "group-situational function" that moves a group toward achieving its goals, and divided it into two workings, achieving the goals and maintaining the group (1965).</p>
+<p>In the original sources whose text could be read for this page, accounts of leadership as something that happens between those who lead and the group stand out more than accounts of it as a trait of the one person who leads. Follett wrote that one can lead only from within the group, and that the power of leadership is the power of integrating the group (1918). Jyuji Misumi defined it as a "group-situational function" that moves a group toward achieving its goals, and divided it into two functions, achieving the goals and maintaining the group (1965).</p>
 <p>Seen by the direction of influence, many of the original sources lined up here write about influence directed inside a group or organization. The chapter on influence directed outside is 🚧 Under construction.</p>
 </div>
 
@@ -26,7 +26,7 @@ date: 2026-12-29
 
 <div class="tablefit cols-2">
 
-| This page's definition | A working that, from within a group, works on people and brings together people's movements and involvement, so that the group heads toward what it aims for. It is seen not as a trait of the one person who leads but as something that works between those who lead and the group (placed provisionally, following the wording of Follett in 1918 and Misumi in 1965) |
+| This page's definition | What, from within a group, influences people and coordinates what they do and how they engage with one another, so that the group heads toward what it aims for. It is seen not as a trait of the one person who leads but as something that happens between those who lead and the group (placed provisionally, following the wording of Follett in 1918 and Misumi in 1965) |
 |---|---|
 | This page's viewpoint | Only what could be read in the original sources is lined up, on how leadership has been defined and on the main theories. The side of understanding people and conveying things to them is placed in the chapter on the direction of influence, and the relation to stages of development in the chapter on research and the chapter on how the word is received at each stage |
 | Conditions where it works | 🚧 Under construction |
@@ -39,9 +39,9 @@ date: 2026-12-29
 
 <!--OPEN-->
 
-<a id="ld-definition"></a>Following the wording of Follett (1918) and Misumi (1965), this page provisionally places leadership as follows.
+<a id="ld-definition"></a>Following the wording of Follett (1918) and Misumi (1965), this page provisionally defines leadership as follows.
 
-**Leadership is a working that, from within a group, works on people and brings together people's movements and involvement, so that the group heads toward what it aims for. It is seen not as a trait of the one person who leads but as something that works between those who lead and the group.**
+**Leadership is what, from within a group, influences people and coordinates what they do and how they engage with one another, so that the group heads toward what it aims for. It is seen not as a trait of the one person who leads but as something that happens between those who lead and the group.**
 
 ## How has leadership been described until now?
 
@@ -52,14 +52,14 @@ date: 2026-12-29
 What follows is how leadership is described in the original sources whose text could be read for this page. In the Japanese original, the translations from English and German are by Claude. In this English edition, the translations from German and Japanese are by Claude.
 
 <a id="ld-follett"></a>**Leading from within the group (Follett)**<br>
-Mary Parker Follett, an American political scientist and management thinker, wrote in "Leaders or Bosses", a chapter of the 1918 book *The New State*, that the leader guides the group and is at the same time guided by the group, and is always a part of the group. Follett goes on to write that no one can truly lead except from within (p.229). Follett also writes that the power of leadership is the power of integrating, and that this is the power which creates community (p.229). In Follett's wording, the skillful leader does not rely on personal force, and controls the group not by dominating it but by expressing it (p.230). Follett also writes that a leader is one who gives form to the still formless energy in every person (p.230).
+Mary Parker Follett, an American political scientist and management thinker, wrote in "Leaders or Bosses?", a chapter of the 1918 book *The New State*, that the leader guides the group and is at the same time guided by the group, and is always a part of the group. Follett goes on to write that no one can truly lead except from within (p.229). Follett also writes that the power of leadership is the power of integrating, and that this is the power which creates community (p.229). In Follett's wording, the skillful leader does not rely on personal force, and controls the group not by dominating it but by expressing it (p.230). Follett also writes that a leader is one who gives form to the still formless energy in every person (p.230).
 
 In the 1924 book *Creative Experience*, Follett wrote that the person with a genius for leadership is the one who can make articulate the whole of what is demanded (p.108). Follett also writes that what leaders and organizers should ask is not how to bring about the acceptance of an idea, but how to get into people's experience what will mean the construction of new habits (p.200).
 
 <a id="ld-misumi"></a>**A function directed toward the group's goals (Jyuji Misumi)**<br>
 In a report of 1965, the social psychologist Jyuji Misumi defined leadership as follows. It is a "group-situational function" that promotes the setting of the group's goals, motivates the members toward those goals, strengthens the interaction among members, raises the cohesiveness of the group, and makes it possible to use the group's resources effectively (p.83). Misumi also writes that leadership is considered as a situational function directed toward achieving the group's goals (p.83).
 
-A paper of the same year by Misumi and Toshiaki Tasaki divided this working into two. P is the initial of Performance (achieving the task). It is the working that advances the solving of the tasks of an organization or group and raises the efficiency and productivity of work. M is the initial of Maintenance. It is the working that releases destructive tensions within an organization or group, and maintains and strengthens human relations (p.1).
+A paper of the same year by Misumi and Toshiaki Tasaki divided this function into two. P is the initial of Performance (achieving the task). It is the function that advances the solving of the tasks of an organization or group and raises the efficiency and productivity of work. M is the initial of Maintenance. It is the function that relieves destructive tensions within an organization or group, and maintains and strengthens human relations (p.1).
 
 <a id="ld-greenleaf"></a>**Serving first (Greenleaf)**<br>
 In the 1970 essay "The Servant as Leader", Robert K. Greenleaf put forward the term servant-leadership. What could be read for this page is the version in which an academic journal published an excerpt of it in 2005. Greenleaf writes that becoming a servant-leader begins with the natural feeling that one wants to serve, to serve first, and that the conscious choice that comes after brings one to aspire to lead (p.25). The best test is to see whether those served grow as persons. Greenleaf asks whether, while being served, they become healthier, wiser, freer, more autonomous, and more likely themselves to become servants (pp.25–26).
@@ -68,13 +68,13 @@ In the 1970 essay "The Servant as Leader", Robert K. Greenleaf put forward the t
 
 <!--OPEN-->
 
-<a id="ld-origin"></a>According to Etymonline, an etymological dictionary of English, leader comes from the Old English *lædere* (one who leads, one who is first). The verb it comes from, *lædan*, means "to guide, to conduct". The word leadership has been in use since 1821, and at first referred to the "position of a leader, command". By the late 19th century, it is held, its sense had widened to "characteristics necessary to be a leader, capacity to lead".
+<a id="ld-origin"></a>According to Etymonline, an etymological dictionary of English, leader comes from the Old English *lædere* (one who leads, one who is first). The verb it comes from, *lædan*, means to guide or conduct. The word leadership has been in use since 1821, and at first referred to the "position of a leader, command". By the late 19th century, it is held, its sense had widened to "characteristics necessary to be a leader, capacity to lead".
 
-In *Wirtschaft und Gesellschaft* (Economy and Society) of 1922, the German sociologist Max Weber defined power (*Macht*) and domination (*Herrschaft*) separately. Power is the chance of being able to carry through one's own will within a social relationship even against resistance. Domination is the chance that a command with a certain content will be obeyed by specifiable persons (Chapter I, §16, p.28). On top of that, Weber defined charisma as a quality of a person that is regarded as out of the everyday, and wrote that because of that quality the person is regarded as a "leader" (*Führer*). Weber writes that whether the quality is really genuine is not asked, and that all that matters is how it is actually valued by those who follow the charisma, that is, the "adherents" (*Anhänger*) (Chapter III, §10, p.140).
+In *Wirtschaft und Gesellschaft* (Economy and Society) of 1922, the German sociologist Max Weber defined power (*Macht*) and domination (*Herrschaft*) separately. Power is the chance of being able to carry through one's own will within a social relationship even against resistance. Domination is the chance that a command with a certain content will be obeyed by specifiable persons (Chapter I, §16, p.28). On top of that, Weber defined charisma as a quality of a person that is regarded as out of the everyday, and wrote that because of that quality the person is regarded as a "leader" (*Führer*). Weber writes that it does not matter how the quality would be judged correctly from some objective standpoint, and that all that matters is how it is actually valued by those who follow the charisma, that is, the "adherents" (*Anhänger*) (Chapter III, §10, p.140).
 
 In Japanese, リーダーシップ (*rīdāshippu*) is used as a loanword written in katakana, and the title of Misumi's 1965 report also writes it in katakana, as 「リーダーシツプ」. How it shifted in relation to the Japanese words used to translate it (*shidōryoku*, the power to guide, *tōsotsu*, command, and others) is 🚧 Under construction.
 
-## Why was the word leadership cut out?
+## Why was the word leadership singled out?
 
 <!--OPEN-->
 
@@ -137,7 +137,7 @@ Applying them is on hold. It has not yet been judged whether leadership can be s
 
 <!--OPEN-->
 
-- **Working on people**: working on people from within the group.
+- **Influence people**: influence people from within the group.
 
 What to do in what order is 🚧 Under construction.
 
@@ -145,9 +145,9 @@ What to do in what order is 🚧 Under construction.
 
 <!--OPEN-->
 
-<a id="ld-stages"></a>That the same word is received differently depending on the stage of development of the person receiving it is a basic hypothesis placed by the readers of this site. Cook-Greuter, too, postulates that almost any concept can be looked at from a developmental view, from feedback to intimacy, power and spirit, and writes that what a concept means depends on the person who uses it and on that person's relationship with the concept (2013, p.11). Cook-Greuter also quotes Loevinger's words, "one person's coherence is another person's gibberish" (p.12). Here that hypothesis is applied to the word leadership.
+<a id="ld-stages"></a>That the same word is received differently depending on the stage of development of the person receiving it is one of the basic hypotheses behind the articles on this site. Cook-Greuter, too, postulates that almost any concept can be looked at from a developmental view, from feedback to intimacy, power and spirit, and writes that what a concept means depends on the person who uses it and on that person's relationship with the concept (2013, p.11). Cook-Greuter also quotes Loevinger's words, "one person's coherence is another person's gibberish" (p.12). Here that hypothesis is applied to the word leadership.
 
-The next table lines up, stage by stage, one pair to a row, the statements of the original source used as the basis for inference (places that use the words leader or leadership, and places on how people relate to others and how they decide) and the way of receiving inferred from them. The names of the stages follow those in this site's "<a href="stage-descriptions-en.html#stage-features" data-peek-remote>Stage features</a>".
+The next table lines up, stage by stage, one pair to a row, the statements of the original source used as the basis for inference (places that use the words leader or leadership, and places on how people relate to others and how they decide) and the way of receiving inferred from them. The names of the stages follow those in this site's "<a href="stage-descriptions-en.html#stage-features" data-peek-remote>Features of the stages</a>".
 
 <div id="ld-stages-table" data-peek-title="How &quot;leadership&quot; is received">
 
@@ -161,7 +161,7 @@ The next table lines up, stage by stage, one pair to a row, the statements of th
 
 <a id="ld-open"></a>
 
-- What was missing, so that the word leadership was cut out? What was it that could not be said with the words power and domination?
+- What was missing, so that the word leadership was singled out? What was it that could not be said with the words power and domination?
 - Is influence directed outside the organization (ties between people, trust, persuasion) to be seen as part of leadership, or as a neighboring ability?
 - How have the Japanese loanword for leadership and the words used to translate it, such as *shidōryoku* and *tōsotsu*, shifted over time?
 - Can leadership be seen as one process of the five stages of creation?
@@ -178,10 +178,10 @@ The next table lines up, stage by stage, one pair to a row, the statements of th
 - [Contents: Interpersonal Skills](interpersonal-skills-en.html#is-leadership): as one of the abilities for relating to people
 - [Skills Required in 2032, and the Readers of This Site](wef-2027-skills-en.html): the row "Leadership and social influence"
 
-<a id="ld-site-people"></a>Views on understanding people and working on them are on the following pages.
+<a id="ld-site-people"></a>Views on understanding people and influencing them are on the following pages.
 
 - [What Are Developmental Stages](developmental-stages-en.html): looks, from the stages of adult development, at why the same words are received by different people in different meanings
-- [Contents page for People Side of Current State Analysis](psyche-asis-summary.html) (in Japanese): one case from pjdhiro's practice, which looks at the present state of a person's mind by laying five views over one another (initialize, merge, match, split into factors, look at the dynamics). Within the current state analysis of project design, it is the part that corresponds to interpersonal skills
+- [People Side of Current State Analysis: Contents Page](psyche-asis-summary-en.html): one case from pjdhiro's practice, which looks at the present state of a person's mind by laying five views over one another (initialize, merge, match, split into factors, look at the dynamics). Within the current state analysis of project design, it is the part that corresponds to interpersonal skills
 - [Active, Passive, and Falling on the Circle of Self–Other and Cognition (Trial)](self-stage-circle.html) (in Japanese): a trial figure that places on one circle the difference between active (doing), passive (having something done to one) and Falling (being drawn, so that it ends up happening), and switches to how it looks at each stage of development
 - [What Is Intrinsic Motivation?](intrinsic-motivation-en.html): looks, in the original sources, at common misunderstandings of the theory of motivation that wells up from within
 - [What I Want to Call Love-Driven Development β](love-driven-dev-en.html): a reader that thinks about what drives people to begin a project. The part that checks it against the WEF's skills ([the skills that overlap](ldd-input-en.html#ldd-skills2030)) also touches on leadership and social influence
@@ -192,7 +192,7 @@ At pjdhiro's request, the word leadership was brought together on one page (2026
 
 ## Sources
 
-- [Follett (1918)](https://archive.org/details/cu31924016856209) *The New State: Group Organization the Solution of Popular Government*, Longmans, Green (checked against the text. A scan of a copy held by Cornell University Library, in the public domain in the United States. In the chapter "Leaders or Bosses", p.229 has "No one can truly lead except from within" and "The power of leadership is the power of integrating", and p.230 has "he controls his group not by dominating but by expressing it" and "He is a leader who gives form to the inchoate energy in every man").
+- [Follett (1918)](https://archive.org/details/cu31924016856209) *The New State: Group Organization the Solution of Popular Government*, Longmans, Green (checked against the text. A scan of a copy held by Cornell University Library, in the public domain in the United States. In the chapter "Leaders or Bosses?", p.229 has "No one can truly lead except from within" and "The power of leadership is the power of integrating", and p.230 has "he controls his group not by dominating but by expressing it" and "He is a leader who gives form to the inchoate energy in every man").
 - [Follett (1924)](https://archive.org/details/creativeexperien00foll) *Creative Experience*, Longmans, Green (checked against the text. A scan by the University of Florida libraries, which the university has confirmed to be out of copyright. p.108 has "The man who has a genius for leadership is the one who can make articulate the whole demand", and p.200 has "how can we get that into the experience of the people which will mean the construction of new habits?").
 - [Weber (1922)](https://archive.org/details/wirtschaftundges00webeuoft) *Wirtschaft und Gesellschaft*, J. C. B. Mohr (in German; checked against the text. A scan by the University of Toronto, in the public domain. Chapter I, §16, p.28 has "Macht bedeutet jede Chance, innerhalb einer sozialen Beziehung den eignen Willen auch gegen Widerstreben durchzusetzen" and "Herrschaft soll heißen die Chance, für einen Befehl bestimmten Inhalts bei angebbaren Personen Gehorsam zu finden". Chapter III, §10, p.140 has "„Charisma“ soll eine als außeralltäglich (…) geltende Qualität einer Persönlichkeit heißen" and "wie sie tatsächlich von den charismatisch Beherrschten, den „Anhängern“, bewertet wird").
 - [Winston & Patterson (2006)](https://webdev.regent.edu/acad/global/publications/ijls/new/vol1iss2/IJLSVol1Iss2_2006.pdf) "An Integrative Definition of Leadership", *International Journal of Leadership Studies* 1(2), 6–66 (checked against the text. The PDF of the issue placed by the publisher, Regent University. p.6 has "returned over 26,000 articles", and p.7 has "we reviewed l60 articles and books" [l60 is as in the original] and "categorized into 91 discrete dimensions").
