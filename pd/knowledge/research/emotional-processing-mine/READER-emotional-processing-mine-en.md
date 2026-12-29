@@ -7,7 +7,7 @@ date: 2026-12-29
 # The Process of Emotional Processing
 
 <div class="reader-lead glow-card" id="epm-gist"><span class="reader-lead__label">In short</span>
-<p>On this page Claude lays out pjdhiro's theory and looks at what happens from taking in an emotion that has arisen to passing it on, not as steps of action but as the order of a structure.</p>
+<p>On this page Claude lays out pjdhiro's theory and looks at what happens from taking in an emotion that has arisen to passing it on, not as steps to carry out but as the order of the structure: what happens in the mind.</p>
 <p>Question: from taking in an emotion that has arisen to passing it on, what things happen in the mind, and in what order?</p>
 <p>Answer for now: everything from settling oneself to passing on, and to accumulating or leaking, lines up in three frames, input, processing and output, and actions such as <em>shikan</em> (stopping and seeing) span several of these places.</p>
 <p>Outline: the page looks at the order of the structure frame by frame, and then at where in the structure the actions people take fall.</p>
@@ -18,7 +18,7 @@ date: 2026-12-29
 <p class="reader-lead"><span class="reader-lead__label">Question</span>From taking in an emotion that has arisen to passing it on, what things happen in the mind, and in what order?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>In pjdhiro's theory, in the input one settles oneself, notices, and receives from the other person. In the processing one divides and knows, accepts and holds, and digests. In the output one passes on. What cannot be fully processed accumulates or leaks.</p>
+<p>In pjdhiro's theory, in the input one settles oneself, notices, and receives from the other person. In the processing one divides and knows, accepts and holds, and digests. In the output one passes on what has been processed. What cannot be fully processed accumulates or leaks.</p>
 <p>This is the order of the structure, and it is looked at separately from steps of action. This is because some people pass through the same place by <em>shikan</em>, and others by other actions.</p>
 <p>This page forms a pair with "<a href="emotional-processing-en.html#ep-flow-table">What Is Emotional Processing?</a>". The definition of the term and the explanation of the elements of the flow are placed there. One case in practice, based on this theory, is "<a href="psyche-asis-en.html">People Side of Current State Analysis: Five Views of the Mind</a>".</p>
 </div>
@@ -95,7 +95,7 @@ This is the place where the emotion received changes form inside the mind.
 
 ### 4 Dividing and knowing (separation)
 
-<a id="epm-3"></a>What has arisen separates from where it was one with oneself, and what it is comes into view.
+<a id="epm-3"></a>What has arisen was one with oneself. It becomes separate from oneself, and what it is comes into view.
 
 <div class="tablefit ks-stack">
 
@@ -117,7 +117,7 @@ This is the place where the emotion received changes form inside the mind.
 |---|---|
 | The mind's protection loosens | [Defenses sometimes loosen](defense-mechanisms.html#防衛はゆるむことがある) (in Japanese) |
 | Weakness and badness, too, are accepted as things that are there | [What Is Acceptance?](acceptance.html) (in Japanese); [What Is Self-Acceptance?](self-acceptance.html) (in Japanese); [Reading Kinds of Acceptance by Depth](acceptance-names.html) (in Japanese) |
-| One stays holding what is not understood and what is unpleasant | [What Is Holding (*hōji*)](holding.html) (in Japanese); [What Is Anxiety](anxiety.html) (in Japanese) |
+| One goes on holding the not-knowing and the discomfort, as they are | [What Is Holding (*hōji*)](holding.html) (in Japanese); [What Is Anxiety](anxiety.html) (in Japanese) |
 | What was pointed at as "that" (ソレ, *sore*) and divided off is wrapped, as if bundled together, and becomes a concept | — |
 
 </div>
@@ -150,7 +150,7 @@ This is the place where the emotion that has been processed, and the emotion tha
 
 | What happens | Concept |
 |---|---|
-| It is passed on as interpretation | [What Is Interpretation](interpretation-en.html) (in Japanese; 🚧 Under construction) |
+| It is passed on as interpretation | [What Is Interpretation](interpretation-en.html) (🚧 Under construction) |
 | It is passed on as compassion | [What Is Compassion](compassion-en.html) |
 
 </div>
@@ -198,10 +198,10 @@ The next table places, on the structure, the actions for which this site has a p
 |---|---|---|
 | *Shikan* | Settling oneself; noticing; dividing and knowing | [People Side of Current State Analysis: initializing the observer's mind](psyche-asis-en.html#pa-zero) (in pjdhiro's case)<br>[Love-Driven Development: Training and Practice](ldd-practice-en.html) |
 | Merging into the other person, returning, and looking at the two separately | Receiving from the other person; dividing and knowing | [People Side of Current State Analysis: merging into the other](psyche-asis-en.html#pa-merge) (in pjdhiro's case) |
-| Thinking back over a dream | Accepting and holding | [Touching, in dreams, the side that does not go as one wishes](unconscious-en.html#ldd-dream) (in Japanese; in pjdhiro's case) |
+| Thinking back over a dream | Accepting and holding | [Touching, in dreams, the side that does not go as one wishes](unconscious-en.html#ldd-dream) (in pjdhiro's case) |
 | Digesting, as if it were one's own, what was felt as if fusing with the other person | Accepting and holding; digesting | [People Side of Current State Analysis: pages useful for responding](psyche-asis-en.html#pa-response) (in pjdhiro's case) |
 | When talking does not get through, saying first what will not be lost | Passing on | [Say first what will not be lost](loss-first-en.html) |
-| Checking whether one's reaction is leaning toward protection | Accumulating, leaking | [Checks for using the map of fear](fear-stages-use.html#使うときの手がかり) (in Japanese) |
+| Checking whether one's reaction is leaning toward protecting oneself | Accumulating, leaking | [Checks for using the map of fear](fear-stages-use.html#使うときの手がかり) (in Japanese) |
 
 </div>
 
@@ -231,7 +231,7 @@ The next table places, on the structure, the actions for which this site has a p
 
 - Do not cite it as an accepted view in research; write that it is pjdhiro's theory.
 - Do not treat the groups and their contents as complete.
-- Do not recommend the order of the structure as steps of action. Treat which actions one passes through by as something that differs from person to person.
+- Do not recommend the order of the structure as steps of action. Treat the actions by which people pass through the structure as differing from person to person.
 - Do not fill in by inference the places that are under construction.
 - Do not judge the reader's emotions by fitting them to the groups on this page.
 - Use "[What Is Emotional Processing?](emotional-processing-en.html)" when citing the definition of the term and the explanation of the elements of the flow, and "[People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html)" when citing the person's own case.
@@ -242,4 +242,4 @@ The next table places, on the structure, the actions for which this site has a p
 
 Claude put this page together from "感情処理" (emotional processing) on pjdhiro's blog and the pages under it on meditation and emotional contagion (January 2025), and from pjdhiro's words in the readers of this site. pjdhiro's words are quoted in cards.
 
-The three frames are the same as the flow in "What Is Emotional Processing?". Of the groups, settling oneself, noticing, dividing and knowing (separation), accepting and holding (inclusion), and digesting were decided by pjdhiro. The names of the other groups, what to put into the groups, and where in the structure actions fall are Claude's arrangement.
+The three frames are the same as the flow in "What Is Emotional Processing?". Of the groups, settling oneself, noticing, dividing and knowing (separation), accepting and holding (inclusion), and digesting were decided by pjdhiro. The names of the other groups, what to put into the groups, and where in the structure actions other than *shikan* fall are Claude's arrangement. That each part of *shikan* corresponds to a place in the structure is pjdhiro's view.
