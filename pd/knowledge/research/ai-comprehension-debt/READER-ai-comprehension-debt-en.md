@@ -7,22 +7,22 @@ date: 2026-12-29
 # AI and Comprehension Debt: See as a Whole Where to Borrow and Where to Repay
 
 <div class="reader-lead glow-card" id="ks-gist"><span class="reader-lead__label">In short</span>
-<p>On this page Claude gathers pjdhiro's views and introduces how this site, which is made with AI, carries the gap that opens when understanding cannot keep up with the speed of making (comprehension debt).</p>
-<p>Question: how should we carry the gap in understanding that widens the faster we make things with AI?</p>
-<p>Answer for now: repay in the core by writing it oneself, move ahead in the periphery by borrowing from AI, and increase the power to repay with rules and mechanisms that guide the AI.</p>
-<p>Outline: the page looks at comprehension debt as borrowing, allocates it between core and periphery, recasts it in the form of own capital, borrowing and the power to repay, looks at the counts in the records to see where human judgment is needed most, and closes with the questions that remain.</p>
+<p>On this page Claude gathers pjdhiro's views and introduces how this site, which is made with AI, manages the gap that opens when understanding cannot keep up with the speed of making (comprehension debt).</p>
+<p>Question: how should we manage the gap in understanding that widens the faster we make things with AI?</p>
+<p>Answer for now: pay down the debt in the core by writing it oneself, move ahead in the periphery on what is borrowed from AI, and increase the capacity to repay with rules and mechanisms that guide the AI.</p>
+<p>Outline: the page looks at comprehension debt as borrowing, allocates it between core and periphery, recasts it in financial terms (own capital, borrowing and the capacity to repay), looks at the counts in the records to see where human judgment is needed most, and closes with the questions that remain.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Question</span>
-When we team up with AI and make things fast, how should we carry the gap that opens when understanding cannot keep up with the speed of making (comprehension debt)?
+When we team up with AI and make things fast, how should we manage the gap that opens when understanding cannot keep up with the speed of making (comprehension debt)?
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>With comprehension debt, one looks at the balance of the whole: where to borrow and move ahead, and where to repay.</p>
-<p>On this site, pjdhiro writes the core of the theory and repays understanding there. The periphery is left to AI, and the work moves ahead with that part still borrowed.</p>
-<p>The power to repay is increased with rules and mechanisms that guide the AI (a harness). The part that cannot be repaid is marked as under construction, or placed in a layer that only AI reads (such as summaries for machines).</p>
+<p>With comprehension debt, one looks at the balance across the whole work: where to borrow and move ahead, and where to repay.</p>
+<p>On this site, pjdhiro pays down the debt in the core of the theory by writing it personally, so that understanding catches up there. The periphery is left to AI, and the work moves ahead with the debt there still outstanding.</p>
+<p>The capacity to repay is increased with rules and mechanisms that guide the AI (a harness). The part of the debt that cannot be repaid is marked as under construction, or placed in a layer that only AI reads (such as summaries for machines).</p>
 </div>
 
 <p class="reader-lead"><span class="reader-lead__label">Note</span>This is one case from pjdhiro's practice. Rereading it in the form of debt is Claude's reading. The quoted cards are pjdhiro's words. Sentences that summarize pjdhiro's views are worded so that this is clear, and the other sentences are written by Claude.</p>
@@ -31,7 +31,7 @@ When we team up with AI and make things fast, how should we carry the gap that o
 
 <!--OPEN-->
 
-When we team up with AI, the amount written exceeds the amount a person can read. On this site, the readers and the pages that translate original texts went from 13 to 198 between November 7 and December 17. The main writer is Claude. A gap opens in which the understanding of the person who made something cannot keep up with what was made. This gap is called <a href="../reader/comprehension-debt-term-en.html">comprehension debt</a>.
+When we team up with AI, the amount written exceeds the amount a person can read. Between November 7 and December 17, the number of pages on this site, counting its own articles and its translations of original texts, rose from 13 to 198. The main writer is Claude. A gap opens in which the understanding of the person who made something cannot keep up with what was made. This gap is called <a href="../reader/comprehension-debt-term-en.html">comprehension debt</a>.
 
 <details><summary>Note — where the numbers come from</summary><p>The page counts are in the note “<a href="ai-42days-1.html" hreflang="ja">42 days of AI collaboration, the record</a>” (in Japanese).</p></details>
 
@@ -41,7 +41,7 @@ This note looks at comprehension debt as borrowing. What it asks is where to bor
 
 <div class="tablefit cols-3">
 
-| What this chapter does | Pages that write the way of doing it | Pages that write the way of thinking |
+| What this chapter does | Pages that give a method | Pages that explain the thinking |
 |---|---|---|
 | Call the gap between what was made and the understanding of it comprehension debt | — | [What Is Comprehension Debt?](../reader/comprehension-debt-term-en.html) |
 | See comprehension debt as borrowing, from the side of repaying someday and the side of moving ahead | — | [Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt.html) (in Japanese) / [What is debt?](../reader/debt.html) (in Japanese) |
@@ -70,11 +70,11 @@ This division also shows in the number of revisions. The Love-Driven Development
 
 <details><summary>Note — where the numbers come from</summary><p>The periods of review by an outside AI and the numbers of revisions were counted from the history of the repo by the note “<a href="ai-42days-2.html" hreflang="ja">Use AI's weak points and write the core yourself</a>” (in Japanese).</p></details>
 
-On this site, the places where understanding is repaid and the places where it is borrowed are kept apart as core and periphery.
+On this site, the places where the debt of understanding is repaid and the places where it is taken on are kept apart as core and periphery.
 
 <div class="tablefit cols-3">
 
-| What this chapter does | Pages that write the way of doing it | Pages that write the way of thinking |
+| What this chapter does | Pages that give a method | Pages that explain the thinking |
 |---|---|---|
 | See as a whole which debts to take on and which to repay | — | [Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt.html) (in Japanese) |
 | Repay in the core by writing it oneself, and borrow in the periphery by leaving it to AI | [Use AI's weak points and write the core yourself](ai-42days-2.html) (in Japanese) | [What I Want to Call Love-Driven Development](../reader/love-driven-dev-en.html) |
@@ -82,7 +82,7 @@ On this site, the places where understanding is repaid and the places where it i
 
 </div>
 
-## 3. Recast it as own capital, borrowing and the power to repay
+## 3. Recast it as own capital, borrowing and the capacity to repay
 
 <!--OPEN-->
 
@@ -90,24 +90,24 @@ To decide on an allocation, one needs to know what counts as own capital and wha
 
 This site holds its rules, and the classification and blueprints of its pages, as what matters most. They are the rules by which Claude judges and acts on its own, and in pjdhiro's view the repo itself has become a harness that guides Claude.
 
-Lined up in the form of money, it looks like this.
+Put in financial terms, it looks like this.
 
-<div class="tablewrap"><table><tr><th>Form of money</th><th>On this site</th></tr><tr><td data-label="Form of money">Own capital</td><td data-label="On this site">The amount that pjdhiro alone can judge</td></tr><tr><td data-label="Form of money">Borrowing</td><td data-label="On this site">The part that AI has written and that has not yet been judged</td></tr><tr><td data-label="Form of money">Power to repay</td><td data-label="On this site">The harness. It is increased by moving human judgment into rules and checks</td></tr><tr><td data-label="Form of money">The part that cannot be repaid</td><td data-label="On this site">Marked as under construction. Placed in a layer that only AI reads</td></tr></table></div>
+<div class="tablewrap"><table><tr><th>Financial term</th><th>On this site</th></tr><tr><td data-label="Financial term">Own capital</td><td data-label="On this site">How much pjdhiro can judge single-handedly</td></tr><tr><td data-label="Financial term">Borrowing</td><td data-label="On this site">The part that AI has written and that has not yet been judged</td></tr><tr><td data-label="Financial term">Capacity to repay</td><td data-label="On this site">The harness. It is increased by moving human judgment into rules and checks</td></tr><tr><td data-label="Financial term">The part that cannot be repaid</td><td data-label="On this site">Marked as under construction. Placed in a layer that only AI reads</td></tr></table></div>
 
-In pjdhiro's view, AI is both the spear and the shield. AI produces debt, and it also produces the power to repay.
+In pjdhiro's view, AI is both the spear and the shield. AI produces debt, and it also produces the capacity to repay.
 
 In Claude's view, though, the shield can protect only the places that a machine can judge. Whether something sits right, and whether to publish it, are decided by pjdhiro.
 
-Seen in this form, the rules and blueprints are on the side of the power to repay. This is because, in place of a person judging things one by one, the rules and checks bring what Claude writes into line beforehand.
+Seen in this form, the rules and blueprints are on the side of the capacity to repay. This is because, in place of a person judging things one by one, the rules and checks bring what Claude writes into line beforehand.
 
-One part of the power to repay is the flow by which rules are turned into mechanisms. It is described in <a href="ai-10x-2027.html#ch-gov" hreflang="ja">the chapter on governance</a> of the note “AI collaboration status test” (in Japanese).
+One part of the capacity to repay is the flow by which rules are turned into mechanisms. It is described in <a href="ai-10x-2027.html#ch-gov" hreflang="ja">the chapter on governance</a> of the note “AI collaboration status test” (in Japanese).
 
 <div class="tablefit cols-3">
 
-| What this chapter does | Pages that write the way of doing it | Pages that write the way of thinking |
+| What this chapter does | Pages that give a method | Pages that explain the thinking |
 |---|---|---|
-| Recast it in the form of money (own capital, borrowing, the power to repay, the part that cannot be repaid) | — | [What is debt?](../reader/debt.html) (in Japanese) |
-| Move human judgment into rules and checks to increase the power to repay | [AI collaboration status test: the chapter on governance](ai-10x-2027.html#ch-gov) (in Japanese) | — |
+| Recast it in financial terms (own capital, borrowing, the capacity to repay, the part that cannot be repaid) | — | [What is debt?](../reader/debt.html) (in Japanese) |
+| Move human judgment into rules and checks to increase the capacity to repay | [AI collaboration status test: the chapter on governance](ai-10x-2027.html#ch-gov) (in Japanese) | — |
 | Mark the part that cannot be repaid as under construction, or place it in a layer that only AI reads | — | — |
 
 </div>
@@ -118,30 +118,30 @@ One part of the power to repay is the flow by which rules are turned into mechan
 
 <!--OPEN-->
 
-Where the borrowing is being repaid also shows in the records of the work. The note “Use AI's weak points and write the core yourself” took 1,048 session records from November 8 to December 18, matched them to the places in the flow of project design, and counted them. A divergence is a place where Claude's recommendation or prediction differed from pjdhiro's judgment.
+Where the borrowing is being repaid also shows in the records of the work. The note “Use AI's weak points and write the core yourself” took 1,048 session records from November 8 to December 18, matched them to the places in the flow of project design, and counted them. A mismatch is a place where Claude's recommendation or prediction differed from pjdhiro's judgment.
 
-<div class="tablewrap"><table><tr><th>Place in the flow</th><th>Divergences ÷ records</th></tr><tr><td data-label="Place in the flow">Self (head and heart)</td><td data-label="Divergences ÷ records" style="text-align:right">74%</td></tr><tr><td data-label="Place in the flow">Conceive</td><td data-label="Divergences ÷ records" style="text-align:right">71%</td></tr><tr><td data-label="Place in the flow">Design</td><td data-label="Divergences ÷ records" style="text-align:right">60%</td></tr><tr><td data-label="Place in the flow">Execute</td><td data-label="Divergences ÷ records" style="text-align:right">15%</td></tr><tr><td data-label="Place in the flow">Analyze the current state</td><td data-label="Divergences ÷ records" style="text-align:right">13%</td></tr><tr><td data-label="Place in the flow">Feedback and improvement</td><td data-label="Divergences ÷ records" style="text-align:right">3%</td></tr></table></div>
+<div class="tablewrap"><table><tr><th>Place in the flow</th><th>Mismatches ÷ records</th></tr><tr><td data-label="Place in the flow">Self (head and heart)</td><td data-label="Mismatches ÷ records" style="text-align:right">74%</td></tr><tr><td data-label="Place in the flow">Conceive</td><td data-label="Mismatches ÷ records" style="text-align:right">71%</td></tr><tr><td data-label="Place in the flow">Design</td><td data-label="Mismatches ÷ records" style="text-align:right">60%</td></tr><tr><td data-label="Place in the flow">Execute</td><td data-label="Mismatches ÷ records" style="text-align:right">15%</td></tr><tr><td data-label="Place in the flow">Analyze the current state</td><td data-label="Mismatches ÷ records" style="text-align:right">13%</td></tr><tr><td data-label="Place in the flow">Feedback and improvement</td><td data-label="Mismatches ÷ records" style="text-align:right">3%</td></tr></table></div>
 
-The rate of divergence is low for executing, analyzing, and feedback and improvement, and high for conceiving, designing and the self. It can be read that Claude's recommendations mostly went through in the places of writing, checking, and sorting errors into types and fixing them. In the places of deciding what to include, how to put it together and where to put it, pjdhiro's judgment often differed.
+The mismatch rate is low for executing, analyzing, and feedback and improvement, and high for conceiving, designing and the self. This can be read as showing that Claude's recommendations were accepted almost every time in the places of writing, checking, and sorting errors into types and fixing them. In the places of deciding what to include, how to put it together and where to put it, pjdhiro's judgment often differed from Claude's recommendation.
 
-<details><summary>Note — how to read the table</summary><p>The table picks out the places with high and low rates of divergence from the table in the original note, and reorders them. The numbers of matched records and of divergences, and the other places (driving source, meta, and the outside and environment), are in the original note. How records were matched to places and how divergences were counted are Claude's reading, and the numbers show an approximate shape.</p></details>
+<details><summary>Note — how to read the table</summary><p>The table picks out the places with high and low mismatch rates from the table in the original note, and reorders them. The numbers of matched records and of mismatches, and the three other places (driving source, meta, and external environment), are in the original note. How records were matched to places and how mismatches were counted are Claude's reading, and the numbers show only a rough pattern.</p></details>
 
-Claude reads this as showing that the places where much human judgment is needed and the places where work tends to move ahead on Claude's recommendation are also divided by place in the flow. A place with few divergences is not necessarily a place of borrowing that has not yet been judged.
+Claude reads this as showing that the places where much human judgment is needed and the places where work tends to move ahead on Claude's recommendation are also divided by place in the flow. A place with few mismatches is not necessarily a place where what AI wrote is still waiting to be judged.
 
 <div class="tablefit cols-3">
 
-| What this chapter does | Pages that write the way of doing it | Pages that write the way of thinking |
+| What this chapter does | Pages that give a method | Pages that explain the thinking |
 |---|---|---|
-| Match the records to places in the flow and count the rate of divergence | [Use AI's weak points and write the core yourself](ai-42days-2.html) (in Japanese) | — |
-| See from the rate of divergence where much human judgment is needed | — | — |
+| Match the records to places in the flow and count the mismatch rate | [Use AI's weak points and write the core yourself](ai-42days-2.html) (in Japanese) | — |
+| See from the mismatch rate where much human judgment is needed | — | — |
 
 </div>
 
-## 5. Is the power to repay keeping up?
+## 5. Is the capacity to repay keeping up?
 
 <!--OPEN-->
 
-Two things about this form are still not known. One is whether the power to repay is keeping up with the speed at which the debt grows; this has not been measured. The other is when, and from whom, the periphery that moved ahead on borrowing will demand payment. The reader “Will AI Settle the Comprehension Debt Built Up over Time?” lines up past examples and reads them as showing that the longer it took for harm to appear, the further those who paid were from those who made the thing.
+Two things about this form are still not known. One is whether the capacity to repay is keeping up with the speed at which the debt grows; this has not been measured. The other is when, and from whom, the periphery that moved ahead on borrowing will demand payment. The reader “Will AI Settle the Comprehension Debt Built Up over Time?” lines up past examples and reads them as showing that the longer it took for harm to appear, the further those who paid were from those who made the thing.
 
 ## The conditions for this way of working
 
@@ -149,13 +149,13 @@ Two things about this form are still not known. One is whether the power to repa
 
 This way of doing things runs on the following tools.
 
-<div class="tablewrap"><table><tr><th>Tool</th><th>Role in this way of doing things</th></tr><tr><td data-label="Tool">Claude Code</td><td data-label="Role in this way of doing things">The tool with which Claude writes on the local machine. The instructions read every time, and the mechanisms that run before and after Claude's actions (hooks), become the power to repay</td></tr><tr><td data-label="Tool">git</td><td data-label="Role in this way of doing things">The place where the history is kept. It retains which page was revised how many times, and this becomes material for counting borrowing and repayment</td></tr><tr><td data-label="Tool">GitHub</td><td data-label="Role in this way of doing things">The place where the public repo is kept. GitHub Actions runs the checks, and GitHub Pages serves the site</td></tr></table></div>
+<div class="tablewrap"><table><tr><th>Tool</th><th>Role in this way of doing things</th></tr><tr><td data-label="Tool">Claude Code</td><td data-label="Role in this way of doing things">The tool with which Claude writes on the local machine. The instructions read every time, and the mechanisms that run before and after Claude's actions (hooks), become the capacity to repay</td></tr><tr><td data-label="Tool">git</td><td data-label="Role in this way of doing things">The place where the history is kept. It retains which page was revised how many times, and this becomes material for counting borrowing and repayment</td></tr><tr><td data-label="Tool">GitHub</td><td data-label="Role in this way of doing things">The place where the public repo is kept. GitHub Actions runs the checks, and GitHub Pages serves the site</td></tr></table></div>
 
 There is no correct ratio for how far to borrow. In pjdhiro's view, it differs by person and by project.
 
-There are also conditions of the situation. In pjdhiro's view, this site is a personal repo, not many people read it yet, and it is not routine work that calls for reproducibility. That is why it can be used in a way that does not fear comprehension debt and applies the leverage of understanding (borrowing to move on a larger scale than one's own capital allows) to the full.
+There are also conditions of the situation. In pjdhiro's view, this site is a personal repo, not many people read it yet, and it is not routine work that calls for reproducibility. That is why pjdhiro can work without fearing comprehension debt and apply the leverage of understanding (borrowing to move on a larger scale than one's own capital allows) to the full.
 
-In a setting with many people reading, in a repo held together with others, or in work that needs the same result every time, more people pay when something misses. There, it may come to borrowing less and repaying in more places. How far this applies has not been checked yet.
+In a setting with many people reading, in a repo shared with others, or in work that needs the same result every time, more people pay when something goes wrong. There, it may be necessary to borrow less and repay in more places. How far this applies has not been checked yet.
 
 ## How this way of working may be read at each stage
 
@@ -177,7 +177,7 @@ In a setting with many people reading, in a repo held together with others, or i
 
 <details id="ks-ai-howto" data-peek hidden><summary>How to give this page to an AI</summary>
 
-For example, you might hand this page's URL or manuscript to Claude or ChatGPT and estimate, together with the AI, where in your own work to borrow understanding and where to repay it. What the AI should keep to when it does is drawn from the main text and listed in the next fold.
+For example, you might hand this page's URL or manuscript to Claude or ChatGPT and estimate, together with the AI, where in your own work to borrow understanding and where to repay it. What the AI should keep to when it does is drawn from the main text and listed in the next section, which opens when clicked.
 
 </details>
 
@@ -188,19 +188,19 @@ For example, you might hand this page's URL or manuscript to Claude or ChatGPT a
 - When you are making things fast with AI and feel that understanding cannot keep up with what is made
 - When you want to decide what to write yourself and what to leave to AI
 
-#### Do not fold it into one
+#### Do not reduce this to one answer
 
-- Do not set a correct answer for the ratio of borrowing. Treat it as an allocation for each person and each project
+- Do not treat any ratio of borrowing as the correct one. Treat it as an allocation for each person and each project
 - This is one case, from a personal repo. Do not apply it as it is to a setting with many people reading, or to work that needs the same result every time
 
 #### What to return
 
-- Return a proposal for where to borrow and where to repay, and proposals for rules and checks that could become the power to repay
+- Return a proposal for where to borrow and where to repay, and proposals for rules and checks that could become the capacity to repay
 - Leave it to the person to decide whether it sits right and whether to publish
 
 #### Keep pjdhiro's words apart from the AI's explanation
 
-- Sentences that summarize pjdhiro's views are worded so that this is clear. The other sentences are explanation written by Claude
+- The quoted cards are pjdhiro's own words, translated by Claude. In the text around them, sentences that summarize pjdhiro's views are worded so that this is clear. The other sentences are explanation written by Claude
 - Do not write an AI's summary back as pjdhiro's words
 
 </details>
@@ -222,7 +222,7 @@ For example, you might hand this page's URL or manuscript to Claude or ChatGPT a
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">42 days of AI collaboration, the approach: use AI's weak points and write the core yourself (in Japanese)</span><span class="reader-linkcard__sub">How core and periphery are divided, and how the work divides between AI and person as seen in the counts of the records.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-collab-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site</span><span class="reader-linkcard__sub">The overall approach: writing down divergences and turning rules into mechanisms.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site</span><span class="reader-linkcard__sub">The overall approach: writing down where judgments differed and turning rules into mechanisms.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html</span></span>
 </a>
 </div>
 
